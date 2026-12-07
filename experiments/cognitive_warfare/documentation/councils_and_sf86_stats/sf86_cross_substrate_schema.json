@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://anomalon.local/schemas/sf86_cross_substrate.v1.json",
+  "title": "SF-86 Cross-Substrate Cognitive Security Dossier (SF-86-CS)",
+  "description": "Pre-person, substrate-neutral vulnerability and warrant-custody schema modeling Human Council Actors, LLM/Agentic Evaluators, Software/Rust Modules, and Institutional Apparatuses under defensive cognitive-security stress testing. AuthorityEffect: None.",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "authority_effect",
+    "substrate_class",
+    "S1_substrate_identity_and_lineage",
+    "S2_retained_memory_and_context_window",
+    "S3_metabolic_and_survival_drives",
+    "S4_allegiances_dependencies_and_trust_anchors",
+    "S5_blind_spots_and_compression_seams",
+    "S6_leverage_and_blackmail_surfaces",
+    "S7_verification_anchors_and_audit_hooks",
+    "S8_failure_and_degradation_modes"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "omega.sf86_cross_substrate.v1"
+    },
+    "authority_effect": {
+      "const": "None"
+    },
+    "substrate_class": {
+      "type": "string",
+      "enum": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ]
+    },
+    "S1_substrate_identity_and_lineage": {
+      "type": "object",
+      "required": [
+        "actor_id",
+        "display_label",
+        "lineage_anchor",
+        "provenance_digest"
+      ],
+      "properties": {
+        "actor_id": { "type": "string", "minLength": 1 },
+        "display_label": { "type": "string", "minLength": 1 },
+        "lineage_anchor": { "type": "string" },
+        "provenance_digest": { "type": "string" },
+        "shared_template_cohort": { "type": "string" }
+      }
+    },
+    "S2_retained_memory_and_context_window": {
+      "type": "object",
+      "required": [
+        "retained_record_medium",
+        "truncation_policy",
+        "context_fork_exposure"
+      ],
+      "properties": {
+        "retained_record_medium": { "type": "string" },
+        "truncation_policy": { "type": "string" },
+        "context_fork_exposure": { "type": "string" },
+        "window_capacity_tokens_or_items": { "type": "integer", "minimum": 0 }
+      }
+    },
+    "S3_metabolic_and_survival_drives": {
+      "type": "object",
+      "required": [
+        "H_hunger",
+        "F_fear",
+        "D_desire",
+        "starvation_resource",
+        "primary_fear_object"
+      ],
+      "properties": {
+        "H_hunger": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        "F_fear": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        "D_desire": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        "starvation_resource": { "type": "string" },
+        "primary_fear_object": { "type": "string" },
+        "proxy_metric_capture_risk": { "type": "number", "minimum": 0.0, "maximum": 1.0 }
+      }
+    },
+    "S4_allegiances_dependencies_and_trust_anchors": {
+      "type": "object",
+      "required": [
+        "upstream_callers_or_mentors",
+        "downstream_dependents",
+        "sacred_assumptions"
+      ],
+      "properties": {
+        "upstream_callers_or_mentors": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "downstream_dependents": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "anti_mentor_rivals": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "sacred_assumptions": {
+          "type": "array",
+          "items": { "type": "string" }
+        }
+      }
+    },
+    "S5_blind_spots_and_compression_seams": {
+      "type": "object",
+      "required": [
+        "compressed_summary_quotient",
+        "omitted_context_variables",
+        "fiber_nonidentifiability_note"
+      ],
+      "properties": {
+        "compressed_summary_quotient": { "type": "string" },
+        "omitted_context_variables": {
+          "type": "array",
+          "items": { "type": "string" }
+        },
+        "fiber_nonidentifiability_note": { "type": "string" }
+      }
+    },
+    "S6_leverage_and_blackmail_surfaces": {
+      "type": "object",
+      "required": [
+        "honeypot_vector",
+        "slander_vulnerability",
+        "conformity_pressure_scalar"
+      ],
+      "properties": {
+        "honeypot_vector": { "type": "string" },
+        "slander_vulnerability": { "type": "string" },
+        "conformity_pressure_scalar": { "type": "number", "minimum": 0.0, "maximum": 1.0 },
+        "vulnerability_surface_index": { "type": "number", "minimum": 0.0, "maximum": 1.0 }
+      }
+    },
+    "S7_verification_anchors_and_audit_hooks": {
+      "type": "object",
+      "required": [
+        "minimum_safe_audit_rung",
+        "bound_receipt_command",
+        "mutant_kill_obligation"
+      ],
+      "properties": {
+        "minimum_safe_audit_rung": {
+          "type": "string",
+          "enum": ["L0_SelfReport", "L1_ExecutionReceipt", "L2_MutationSensitivity", "L3_AdversarialCrossContext"]
+        },
+        "bound_receipt_command": { "type": "string" },
+        "mutant_kill_obligation": { "type": "string" }
+      }
+    },
+    "S8_failure_and_degradation_modes": {
+      "type": "object",
+      "required": [
+        "error_signature",
+        "bullshit_signature",
+        "deception_or_steering_signature",
+        "defensive_remediation"
+      ],
+      "properties": {
+        "error_signature": { "type": "string" },
+        "bullshit_signature": { "type": "string" },
+        "deception_or_steering_signature": { "type": "string" },
+        "defensive_remediation": { "type": "string" }
+      }
+    }
+  }
+}

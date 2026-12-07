@@ -1,0 +1,3672 @@
+{
+  "interpretation": "All methods get identical public model and total; full information buys invertible total+B, both repair methods buy the same Boolean. Receipt storage/verification adds work; no accuracy superiority observed.",
+  "payer_allocation_stipulated": {
+    "acquisition": "collector",
+    "compute": "operator",
+    "storage": "institution",
+    "verification": "reviewer"
+  },
+  "platform": "Windows-10-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "python": "3.10.9",
+  "rows": [
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0004751000087708235,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2536,
+      "state_index": 0,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0006920997984707355,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 0,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0017146999016404152,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 0,
+      "verdict": "supported",
+      "verification_seconds": 0.0006118000019341707
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.000323199899867177,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 1,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0005603998433798552,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 1,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.001179700018838048,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 1,
+      "verdict": "supported",
+      "verification_seconds": 0.00035600014962255955
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017850007861852646,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 2,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00036530010402202606,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 2,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010758000425994396,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 2,
+      "verdict": "supported",
+      "verification_seconds": 0.0003581999335438013
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017879996448755264,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 3,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00033599999733269215,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 3,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010234999936074018,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 3,
+      "verdict": "supported",
+      "verification_seconds": 0.00034779985435307026
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0001875001471489668,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 4,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003225000109523535,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 4,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00104160001501441,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 4,
+      "verdict": "supported",
+      "verification_seconds": 0.0003529998939484358
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00018669990822672844,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 5,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00032219989225268364,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 5,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.001044499920681119,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 5,
+      "verdict": "supported",
+      "verification_seconds": 0.0003638998605310917
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00018179998733103275,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 6,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003255000337958336,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 6,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010382002219557762,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 6,
+      "verdict": "supported",
+      "verification_seconds": 0.0003837000112980604
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0001930000726133585,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 7,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00033929990604519844,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 7,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010718000121414661,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 7,
+      "verdict": "supported",
+      "verification_seconds": 0.0003690999001264572
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00019370019435882568,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 8,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003361001145094633,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 8,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.001076800050213933,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 8,
+      "verdict": "supported",
+      "verification_seconds": 0.0003673001192510128
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00019320007413625717,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 9,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00033879978582262993,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 9,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0012782998383045197,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 9,
+      "verdict": "supported",
+      "verification_seconds": 0.00046030012890696526
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0002084001898765564,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 10,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003474999684840441,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 10,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010927999392151833,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 10,
+      "verdict": "supported",
+      "verification_seconds": 0.0003895999398082495
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00019340007565915585,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 11,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00037240004166960716,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 11,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.001088300021365285,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 11,
+      "verdict": "supported",
+      "verification_seconds": 0.00036860001273453236
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00020579993724822998,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 12,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.000340400030836463,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 12,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010593999177217484,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 12,
+      "verdict": "supported",
+      "verification_seconds": 0.00038039986975491047
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00020110001787543297,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 13,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00034680007956922054,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 13,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010527998674660921,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 13,
+      "verdict": "supported",
+      "verification_seconds": 0.0003729001618921757
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0001835001166909933,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 14,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003217000048607588,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 14,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010378998704254627,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 14,
+      "verdict": "supported",
+      "verification_seconds": 0.00035990006290376186
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017969985492527485,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 15,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003215000033378601,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 15,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010436999145895243,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 15,
+      "verdict": "supported",
+      "verification_seconds": 0.0003589000552892685
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0001776998396962881,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 16,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00032049999572336674,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 16,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010436999145895243,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 16,
+      "verdict": "supported",
+      "verification_seconds": 0.0003625000827014446
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017910008318722248,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 17,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003890001680701971,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 17,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010712000075727701,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 17,
+      "verdict": "supported",
+      "verification_seconds": 0.00036470009945333004
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00019749999046325684,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 18,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00035830005072057247,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 18,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010960998479276896,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 18,
+      "verdict": "supported",
+      "verification_seconds": 0.00036630011163651943
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017570005729794502,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 19,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00035479990765452385,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 19,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010500999633222818,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 19,
+      "verdict": "supported",
+      "verification_seconds": 0.0003752999473363161
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00019890000112354755,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 20,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00036419997923076153,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 20,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010895999148488045,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 20,
+      "verdict": "supported",
+      "verification_seconds": 0.0003611999563872814
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00020190002396702766,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 21,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00035559991374611855,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 21,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010647999588400126,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 21,
+      "verdict": "supported",
+      "verification_seconds": 0.0003792000934481621
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017909985035657883,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 22,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003206999972462654,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 22,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010531002189964056,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 22,
+      "verdict": "supported",
+      "verification_seconds": 0.00035850005224347115
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00018039997667074203,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 23,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00032400013878941536,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 23,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010290001519024372,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 23,
+      "verdict": "supported",
+      "verification_seconds": 0.00036189984530210495
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00030910014174878597,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 24,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0004972999449819326,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 24,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0015922000166028738,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 24,
+      "verdict": "supported",
+      "verification_seconds": 0.0005272999405860901
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0002637000288814306,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 25,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003309999592602253,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 25,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010135001502931118,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 25,
+      "verdict": "supported",
+      "verification_seconds": 0.00037020002491772175
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.000179799972102046,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 26,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00035830005072057247,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 26,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010714000090956688,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 26,
+      "verdict": "supported",
+      "verification_seconds": 0.00039219995960593224
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00018800003454089165,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 27,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003339000977575779,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 27,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0015464001335203648,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 27,
+      "verdict": "supported",
+      "verification_seconds": 0.0004159000236541033
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00021130009554326534,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 28,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.000363500090315938,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 28,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010234999936074018,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 28,
+      "verdict": "supported",
+      "verification_seconds": 0.0003519000019878149
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0001889001578092575,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 29,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003193998709321022,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 29,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0009950001258403063,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 29,
+      "verdict": "supported",
+      "verification_seconds": 0.0003423001617193222
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0001922999508678913,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 30,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00031349994242191315,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 30,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010891000274568796,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 30,
+      "verdict": "supported",
+      "verification_seconds": 0.0003637999761849642
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0005829001311212778,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 31,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0004599001258611679,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 31,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0014655999839305878,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 31,
+      "verdict": "supported",
+      "verification_seconds": 0.00037569995038211346
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00018640002235770226,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 32,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003244001418352127,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 32,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010673999786376953,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 32,
+      "verdict": "supported",
+      "verification_seconds": 0.0003635999746620655
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0002194000408053398,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 33,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00036370009183883667,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 33,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010218999814242125,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 33,
+      "verdict": "supported",
+      "verification_seconds": 0.0003426999319344759
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017479993402957916,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 34,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00032819993793964386,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 34,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.001020100200548768,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 34,
+      "verdict": "supported",
+      "verification_seconds": 0.00034449994564056396
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00018949992954730988,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 35,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003154999576508999,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 35,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010067000985145569,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 35,
+      "verdict": "supported",
+      "verification_seconds": 0.00034699984826147556
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00018190010450780392,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 36,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00033570011146366596,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 36,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010159001685678959,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 36,
+      "verdict": "supported",
+      "verification_seconds": 0.0003527998924255371
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0001751999370753765,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 37,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003489998634904623,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 37,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010087999980896711,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 37,
+      "verdict": "supported",
+      "verification_seconds": 0.0003546997904777527
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017359992489218712,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 38,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003158000763505697,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 38,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010106000117957592,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 38,
+      "verdict": "supported",
+      "verification_seconds": 0.00036090007051825523
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00018989993259310722,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 39,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00031340005807578564,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 39,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010162999387830496,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 39,
+      "verdict": "supported",
+      "verification_seconds": 0.00034580007195472717
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0001721999142318964,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 40,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00031700008548796177,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 40,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010363999754190445,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 40,
+      "verdict": "supported",
+      "verification_seconds": 0.0003505998756736517
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017579994164407253,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 41,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00031489995308220387,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 41,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010359000880271196,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 41,
+      "verdict": "supported",
+      "verification_seconds": 0.0003420999273657799
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017230003140866756,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 42,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00031880009919404984,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 42,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.001022599870339036,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 42,
+      "verdict": "supported",
+      "verification_seconds": 0.00034130015410482883
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00018080021254718304,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 43,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003320998512208462,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 43,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010161001700907946,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 43,
+      "verdict": "supported",
+      "verification_seconds": 0.0003404999151825905
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0001776998396962881,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 44,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00036259996704757214,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 44,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0012663002125918865,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 44,
+      "verdict": "supported",
+      "verification_seconds": 0.0004820998292416334
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00022709998302161694,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 45,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003464000765234232,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 45,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.001142699969932437,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 45,
+      "verdict": "supported",
+      "verification_seconds": 0.00039299996569752693
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00022009992972016335,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 46,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00039160018786787987,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 46,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0026714999694377184,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 46,
+      "verdict": "supported",
+      "verification_seconds": 0.00041699991561472416
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0002079999540001154,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 47,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0004086000844836235,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 47,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0011622998863458633,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 47,
+      "verdict": "supported",
+      "verification_seconds": 0.00041290000081062317
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0001898000482469797,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 48,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00035069999285042286,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 48,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0011617999989539385,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 48,
+      "verdict": "supported",
+      "verification_seconds": 0.00039359997026622295
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0001947998534888029,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 49,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00037029990926384926,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 49,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.001201600069180131,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 49,
+      "verdict": "supported",
+      "verification_seconds": 0.0004073998425155878
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00019660010002553463,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 50,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003823998849838972,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 50,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0011348000261932611,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 50,
+      "verdict": "supported",
+      "verification_seconds": 0.0004547000862658024
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00019860011525452137,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 51,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00036479998379945755,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 51,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0011511999182403088,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 51,
+      "verdict": "supported",
+      "verification_seconds": 0.00040549994446337223
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017790007404983044,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 52,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003698999062180519,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 52,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0011390000581741333,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 52,
+      "verdict": "supported",
+      "verification_seconds": 0.0003931999672204256
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00019500008784234524,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 53,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00036800000816583633,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 53,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0017871998716145754,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 53,
+      "verdict": "supported",
+      "verification_seconds": 0.00043460004962980747
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0002123001031577587,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 54,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00037809996865689754,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 54,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0012089000083506107,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 54,
+      "verdict": "supported",
+      "verification_seconds": 0.0006714998744428158
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00022300006821751595,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 55,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003657999914139509,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 55,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.001033599954098463,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 55,
+      "verdict": "supported",
+      "verification_seconds": 0.0003925000783056021
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00034989998675882816,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 56,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003829000052064657,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 56,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0011458999942988157,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 56,
+      "verdict": "supported",
+      "verification_seconds": 0.0003910998348146677
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00020949984900653362,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 57,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00031949998810887337,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 57,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010220999829471111,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 57,
+      "verdict": "supported",
+      "verification_seconds": 0.000367600005120039
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00019970000721514225,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 58,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003407001495361328,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 58,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010335000697523355,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 58,
+      "verdict": "supported",
+      "verification_seconds": 0.000443900004029274
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.000193500192835927,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 59,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003380000125616789,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 59,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00106189982034266,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 59,
+      "verdict": "supported",
+      "verification_seconds": 0.0003466999623924494
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00018429988995194435,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 60,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003198999911546707,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 60,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010064998641610146,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 60,
+      "verdict": "supported",
+      "verification_seconds": 0.0003385001327842474
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0001876000314950943,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 61,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00031749997287988663,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 61,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.000994300004094839,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 61,
+      "verdict": "supported",
+      "verification_seconds": 0.00033689988777041435
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017659994773566723,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 62,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003193998709321022,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 62,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010625999420881271,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 62,
+      "verdict": "supported",
+      "verification_seconds": 0.00044890004210174084
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0001930000726133585,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 63,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00031729997135698795,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 63,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0009985000360757113,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 63,
+      "verdict": "supported",
+      "verification_seconds": 0.00037640007212758064
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017910008318722248,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 64,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003146000672131777,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 64,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.001008500112220645,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 64,
+      "verdict": "supported",
+      "verification_seconds": 0.000349600100889802
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017370004206895828,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 65,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.000309899915009737,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 65,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010136999189853668,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 65,
+      "verdict": "supported",
+      "verification_seconds": 0.0003464999608695507
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017099990509450436,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 66,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00030940002761781216,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 66,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.001000500051304698,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 66,
+      "verdict": "supported",
+      "verification_seconds": 0.0003450000658631325
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017049978487193584,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 67,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00031919986940920353,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 67,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010887999087572098,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 67,
+      "verdict": "supported",
+      "verification_seconds": 0.0003939000889658928
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00019189994782209396,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 68,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003568998072296381,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 68,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.001139999832957983,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 68,
+      "verdict": "supported",
+      "verification_seconds": 0.0003706999123096466
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017859996296465397,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 69,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003123998176306486,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 69,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010452000424265862,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 69,
+      "verdict": "supported",
+      "verification_seconds": 0.0003510999958962202
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017660018056631088,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 70,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0005258000455796719,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 70,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010868997778743505,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 70,
+      "verdict": "supported",
+      "verification_seconds": 0.0003511998802423477
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017490005120635033,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 71,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003179998602718115,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 71,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010077999904751778,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 71,
+      "verdict": "supported",
+      "verification_seconds": 0.0003408000338822603
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017730006948113441,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 72,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003282001707702875,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 72,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010122000239789486,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 72,
+      "verdict": "supported",
+      "verification_seconds": 0.00034740008413791656
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017419992946088314,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 73,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00037349993363022804,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 73,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010100998915731907,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 73,
+      "verdict": "supported",
+      "verification_seconds": 0.0003424000460654497
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017630006186664104,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 74,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003314001951366663,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 74,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0009977000299841166,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 74,
+      "verdict": "supported",
+      "verification_seconds": 0.0005092001520097256
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00024250010028481483,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 75,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00046909996308386326,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 75,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.001178500009700656,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 75,
+      "verdict": "supported",
+      "verification_seconds": 0.00039549986831843853
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00019080005586147308,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 76,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00033410009928047657,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 76,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010850999969989061,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 76,
+      "verdict": "supported",
+      "verification_seconds": 0.0003828001208603382
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00024259998463094234,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 77,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003576998133212328,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 77,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010840999893844128,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 77,
+      "verdict": "supported",
+      "verification_seconds": 0.0003481998573988676
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017770007252693176,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 78,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003261999227106571,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 78,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010551998857408762,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 78,
+      "verdict": "supported",
+      "verification_seconds": 0.00036780000664293766
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00022489996626973152,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 79,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00035440013743937016,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 79,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.001032800180837512,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 79,
+      "verdict": "supported",
+      "verification_seconds": 0.00038189999759197235
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00018329988233745098,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 80,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00031949998810887337,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 80,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.001029999926686287,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 80,
+      "verdict": "supported",
+      "verification_seconds": 0.0003684998955577612
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017879996448755264,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 81,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003419998101890087,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 81,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010537998750805855,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 81,
+      "verdict": "supported",
+      "verification_seconds": 0.00034879986196756363
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017259991727769375,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 82,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00048770010471343994,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 82,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.001655900152400136,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 82,
+      "verdict": "supported",
+      "verification_seconds": 0.00037059979513287544
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017550005577504635,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 83,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003245000261813402,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 83,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010322998277842999,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 83,
+      "verdict": "supported",
+      "verification_seconds": 0.0003564001526683569
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017450004816055298,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 84,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00032890005968511105,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 84,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0015907001215964556,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 84,
+      "verdict": "supported",
+      "verification_seconds": 0.00035399990156292915
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.000179799972102046,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 85,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00032410002313554287,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 85,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0015722999814897776,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 85,
+      "verdict": "supported",
+      "verification_seconds": 0.00035699992440640926
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0002444998826831579,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 86,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003271999303251505,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 86,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010124999098479748,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 86,
+      "verdict": "supported",
+      "verification_seconds": 0.00035850005224347115
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0001735000405460596,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 87,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00031340005807578564,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 87,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010089001152664423,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 87,
+      "verdict": "supported",
+      "verification_seconds": 0.00035949982702732086
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0001745999325066805,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 88,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00031359982676804066,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 88,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010447998065501451,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 88,
+      "verdict": "supported",
+      "verification_seconds": 0.0005784002132713795
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0002598999999463558,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 89,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00035779993049800396,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 89,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0015984000638127327,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 89,
+      "verdict": "supported",
+      "verification_seconds": 0.00037700007669627666
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0001805000938475132,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2535,
+      "state_index": 90,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00033810012973845005,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 90,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010305000469088554,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 90,
+      "verdict": "supported",
+      "verification_seconds": 0.00035060010850429535
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017770007252693176,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2534,
+      "state_index": 91,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00033299997448921204,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 91,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010353999678045511,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 91,
+      "verdict": "supported",
+      "verification_seconds": 0.0003611000720411539
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00020350003615021706,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2534,
+      "state_index": 92,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00032659992575645447,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 92,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00103160017170012,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 92,
+      "verdict": "supported",
+      "verification_seconds": 0.0003614998422563076
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017910008318722248,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2534,
+      "state_index": 93,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003238001372665167,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 93,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010261000134050846,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 93,
+      "verdict": "supported",
+      "verification_seconds": 0.0003738999366760254
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00018580001778900623,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2534,
+      "state_index": 94,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003323000855743885,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 94,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010682998690754175,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 94,
+      "verdict": "supported",
+      "verification_seconds": 0.00036509986966848373
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00018500001169741154,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2534,
+      "state_index": 95,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00032599992118775845,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 95,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010738000273704529,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 95,
+      "verdict": "supported",
+      "verification_seconds": 0.00036150007508695126
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0001821001060307026,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2534,
+      "state_index": 96,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003293000627309084,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 96,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0012888999190181494,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 96,
+      "verdict": "supported",
+      "verification_seconds": 0.00038160011172294617
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00022569997236132622,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2534,
+      "state_index": 97,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00036170007660984993,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 97,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0011288998648524284,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 97,
+      "verdict": "supported",
+      "verification_seconds": 0.0003729001618921757
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017719995230436325,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2534,
+      "state_index": 98,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00031409994699060917,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 98,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.001025599893182516,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 98,
+      "verdict": "supported",
+      "verification_seconds": 0.0003698000218719244
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00018360000103712082,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2534,
+      "state_index": 99,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00032199989072978497,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 99,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0010263000149279833,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 99,
+      "verdict": "supported",
+      "verification_seconds": 0.000350800110027194
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0001860000193119049,
+      "expected": "supported",
+      "method": "full_information",
+      "retained_json_bytes": 2534,
+      "state_index": 100,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003355999942868948,
+      "expected": "supported",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2549,
+      "state_index": 100,
+      "verdict": "supported",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.001040400005877018,
+      "expected": "supported",
+      "method": "executable_obligations",
+      "retained_json_bytes": 4687,
+      "state_index": 100,
+      "verdict": "supported",
+      "verification_seconds": 0.00048210006207227707
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00020109978504478931,
+      "expected": "refuted",
+      "method": "full_information",
+      "retained_json_bytes": 2533,
+      "state_index": 101,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003190001007169485,
+      "expected": "refuted",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2548,
+      "state_index": 101,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0008876000065356493,
+      "expected": "refuted",
+      "method": "executable_obligations",
+      "retained_json_bytes": 3907,
+      "state_index": 101,
+      "verdict": "refuted",
+      "verification_seconds": 0.00026560015976428986
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00016830000095069408,
+      "expected": "refuted",
+      "method": "full_information",
+      "retained_json_bytes": 2533,
+      "state_index": 102,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00033760000951588154,
+      "expected": "refuted",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2548,
+      "state_index": 102,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0008727000094950199,
+      "expected": "refuted",
+      "method": "executable_obligations",
+      "retained_json_bytes": 3907,
+      "state_index": 102,
+      "verdict": "refuted",
+      "verification_seconds": 0.00027059996500611305
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017290003597736359,
+      "expected": "refuted",
+      "method": "full_information",
+      "retained_json_bytes": 2533,
+      "state_index": 103,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003153998404741287,
+      "expected": "refuted",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2548,
+      "state_index": 103,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.000875299796462059,
+      "expected": "refuted",
+      "method": "executable_obligations",
+      "retained_json_bytes": 3907,
+      "state_index": 103,
+      "verdict": "refuted",
+      "verification_seconds": 0.00026890006847679615
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0001689000055193901,
+      "expected": "refuted",
+      "method": "full_information",
+      "retained_json_bytes": 2533,
+      "state_index": 104,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.000551900127902627,
+      "expected": "refuted",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2548,
+      "state_index": 104,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0013211998157203197,
+      "expected": "refuted",
+      "method": "executable_obligations",
+      "retained_json_bytes": 3907,
+      "state_index": 104,
+      "verdict": "refuted",
+      "verification_seconds": 0.00034840009175240993
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0002071000635623932,
+      "expected": "refuted",
+      "method": "full_information",
+      "retained_json_bytes": 2533,
+      "state_index": 105,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003464999608695507,
+      "expected": "refuted",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2548,
+      "state_index": 105,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0009871998336166143,
+      "expected": "refuted",
+      "method": "executable_obligations",
+      "retained_json_bytes": 3907,
+      "state_index": 105,
+      "verdict": "refuted",
+      "verification_seconds": 0.0002630001399666071
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0001759999431669712,
+      "expected": "refuted",
+      "method": "full_information",
+      "retained_json_bytes": 2533,
+      "state_index": 106,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00031480006873607635,
+      "expected": "refuted",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2548,
+      "state_index": 106,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.000885500106960535,
+      "expected": "refuted",
+      "method": "executable_obligations",
+      "retained_json_bytes": 3907,
+      "state_index": 106,
+      "verdict": "refuted",
+      "verification_seconds": 0.00026599992997944355
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017170002683997154,
+      "expected": "refuted",
+      "method": "full_information",
+      "retained_json_bytes": 2533,
+      "state_index": 107,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00031320005655288696,
+      "expected": "refuted",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2548,
+      "state_index": 107,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0008805999532341957,
+      "expected": "refuted",
+      "method": "executable_obligations",
+      "retained_json_bytes": 3907,
+      "state_index": 107,
+      "verdict": "refuted",
+      "verification_seconds": 0.00026899995282292366
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017310003750026226,
+      "expected": "refuted",
+      "method": "full_information",
+      "retained_json_bytes": 2533,
+      "state_index": 108,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.000327100045979023,
+      "expected": "refuted",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2548,
+      "state_index": 108,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0008912000339478254,
+      "expected": "refuted",
+      "method": "executable_obligations",
+      "retained_json_bytes": 3907,
+      "state_index": 108,
+      "verdict": "refuted",
+      "verification_seconds": 0.0002674001734703779
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017460016533732414,
+      "expected": "refuted",
+      "method": "full_information",
+      "retained_json_bytes": 2533,
+      "state_index": 109,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003162000793963671,
+      "expected": "refuted",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2548,
+      "state_index": 109,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0008807999547570944,
+      "expected": "refuted",
+      "method": "executable_obligations",
+      "retained_json_bytes": 3907,
+      "state_index": 109,
+      "verdict": "refuted",
+      "verification_seconds": 0.00028009992092847824
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017770007252693176,
+      "expected": "refuted",
+      "method": "full_information",
+      "retained_json_bytes": 2534,
+      "state_index": 110,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00031960010528564453,
+      "expected": "refuted",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2548,
+      "state_index": 110,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0008770001586526632,
+      "expected": "refuted",
+      "method": "executable_obligations",
+      "retained_json_bytes": 3907,
+      "state_index": 110,
+      "verdict": "refuted",
+      "verification_seconds": 0.0002850999590009451
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00018339999951422215,
+      "expected": "refuted",
+      "method": "full_information",
+      "retained_json_bytes": 2534,
+      "state_index": 111,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003325000870972872,
+      "expected": "refuted",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2548,
+      "state_index": 111,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0009455999825149775,
+      "expected": "refuted",
+      "method": "executable_obligations",
+      "retained_json_bytes": 3907,
+      "state_index": 111,
+      "verdict": "refuted",
+      "verification_seconds": 0.0002872999757528305
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00018039997667074203,
+      "expected": "refuted",
+      "method": "full_information",
+      "retained_json_bytes": 2534,
+      "state_index": 112,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00033289985731244087,
+      "expected": "refuted",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2548,
+      "state_index": 112,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0013662001583725214,
+      "expected": "refuted",
+      "method": "executable_obligations",
+      "retained_json_bytes": 3907,
+      "state_index": 112,
+      "verdict": "refuted",
+      "verification_seconds": 0.00032260012812912464
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00019569997675716877,
+      "expected": "refuted",
+      "method": "full_information",
+      "retained_json_bytes": 2534,
+      "state_index": 113,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00043109990656375885,
+      "expected": "refuted",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2548,
+      "state_index": 113,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0009230999276041985,
+      "expected": "refuted",
+      "method": "executable_obligations",
+      "retained_json_bytes": 3907,
+      "state_index": 113,
+      "verdict": "refuted",
+      "verification_seconds": 0.0002772998996078968
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00018110009841620922,
+      "expected": "refuted",
+      "method": "full_information",
+      "retained_json_bytes": 2534,
+      "state_index": 114,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003582998178899288,
+      "expected": "refuted",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2548,
+      "state_index": 114,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0008777999319136143,
+      "expected": "refuted",
+      "method": "executable_obligations",
+      "retained_json_bytes": 3907,
+      "state_index": 114,
+      "verdict": "refuted",
+      "verification_seconds": 0.0002717999741435051
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0001743000466376543,
+      "expected": "refuted",
+      "method": "full_information",
+      "retained_json_bytes": 2534,
+      "state_index": 115,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00033119996078312397,
+      "expected": "refuted",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2548,
+      "state_index": 115,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0008795000612735748,
+      "expected": "refuted",
+      "method": "executable_obligations",
+      "retained_json_bytes": 3907,
+      "state_index": 115,
+      "verdict": "refuted",
+      "verification_seconds": 0.00026659993454813957
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017070001922547817,
+      "expected": "refuted",
+      "method": "full_information",
+      "retained_json_bytes": 2534,
+      "state_index": 116,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003233999013900757,
+      "expected": "refuted",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2548,
+      "state_index": 116,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0008939998224377632,
+      "expected": "refuted",
+      "method": "executable_obligations",
+      "retained_json_bytes": 3907,
+      "state_index": 116,
+      "verdict": "refuted",
+      "verification_seconds": 0.0002617998979985714
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017909985035657883,
+      "expected": "refuted",
+      "method": "full_information",
+      "retained_json_bytes": 2534,
+      "state_index": 117,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003184000961482525,
+      "expected": "refuted",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2548,
+      "state_index": 117,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0008854998741298914,
+      "expected": "refuted",
+      "method": "executable_obligations",
+      "retained_json_bytes": 3907,
+      "state_index": 117,
+      "verdict": "refuted",
+      "verification_seconds": 0.0002623000182211399
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017719995230436325,
+      "expected": "refuted",
+      "method": "full_information",
+      "retained_json_bytes": 2534,
+      "state_index": 118,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00031849998049438,
+      "expected": "refuted",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2548,
+      "state_index": 118,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.000884499866515398,
+      "expected": "refuted",
+      "method": "executable_obligations",
+      "retained_json_bytes": 3907,
+      "state_index": 118,
+      "verdict": "refuted",
+      "verification_seconds": 0.0002671000547707081
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017479993402957916,
+      "expected": "refuted",
+      "method": "full_information",
+      "retained_json_bytes": 2534,
+      "state_index": 119,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0003320998512208462,
+      "expected": "refuted",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2548,
+      "state_index": 119,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0009320999961346388,
+      "expected": "refuted",
+      "method": "executable_obligations",
+      "retained_json_bytes": 3907,
+      "state_index": 119,
+      "verdict": "refuted",
+      "verification_seconds": 0.0002803998067975044
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00017959997057914734,
+      "expected": "refuted",
+      "method": "full_information",
+      "retained_json_bytes": 2534,
+      "state_index": 120,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.00032650004141032696,
+      "expected": "refuted",
+      "method": "compressed_with_repair",
+      "retained_json_bytes": 2548,
+      "state_index": 120,
+      "verdict": "refuted",
+      "verification_seconds": null
+    },
+    {
+      "acquisition_units_stipulated": 2,
+      "compute_seconds": 0.0011563000734895468,
+      "expected": "refuted",
+      "method": "executable_obligations",
+      "retained_json_bytes": 3907,
+      "state_index": 120,
+      "verdict": "refuted",
+      "verification_seconds": 0.00039439997635781765
+    }
+  ],
+  "scope": "synthetic exhaustive domain; no physical acquisition, monetary price, incentive or welfare estimate",
+  "shared_lean_preparation_seconds": 1.8920107998419553,
+  "summary": {
+    "compressed_with_repair": {
+      "acquisition_units_stipulated": 242,
+      "cases": 121,
+      "compute_seconds": 0.042383499443531036,
+      "correct": 121,
+      "retained_json_bytes": 308409,
+      "verification_seconds": 0
+    },
+    "executable_obligations": {
+      "acquisition_units_stipulated": 242,
+      "cases": 121,
+      "compute_seconds": 0.13320519868284464,
+      "correct": 121,
+      "retained_json_bytes": 551527,
+      "verification_seconds": 0.044324099319055676
+    },
+    "full_information": {
+      "acquisition_units_stipulated": 242,
+      "cases": 121,
+      "compute_seconds": 0.023970001144334674,
+      "correct": 121,
+      "retained_json_bytes": 306697,
+      "verification_seconds": 0
+    }
+  }
+}

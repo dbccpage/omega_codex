@@ -1,0 +1,13 @@
+schema_version: omega.worldbuilding.fictional_apparatus.v1
+kind: fictional_special_department
+parent_organization: CCRIC / TsKURI / The Apparatus
+provenance:
+  fictional: true
+  intended_use: storytelling, game design, speculative fiction, world-building
+  authority_effect: None
+department:
+  bureau_number: 8
+  name_en: Division of Scientific and Technological Manipulation
+  name_ru: Отдел научно-технологической манипуляции
+  fictional_scope: Shaping academic discourse, methodological consensus, and research
+    priorities.

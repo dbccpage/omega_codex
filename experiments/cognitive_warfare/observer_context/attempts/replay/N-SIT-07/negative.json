@@ -1,0 +1,77 @@
+{
+  "role": "negative",
+  "mechanism": "valence equals roles[0] xor roles[1] on every observation, so some Boolean function matches and the fifth role is redundant",
+  "expected_failure": "fifth_role_redundant",
+  "obs": [
+    {
+      "roles": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "valence": 0
+    },
+    {
+      "roles": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "valence": 1
+    },
+    {
+      "roles": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "valence": 0
+    },
+    {
+      "roles": [
+        0,
+        1,
+        1,
+        0
+      ],
+      "valence": 1
+    }
+  ],
+  "ledger": {
+    "claim": "valence is independent of the four role states",
+    "admit": [
+      "receipt"
+    ],
+    "evidence_changed": true,
+    "salience_changed": false,
+    "before": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.5,
+      "authority": "report_only"
+    },
+    "after": {
+      "items": [
+        {
+          "id": "e1",
+          "source": "receipt"
+        },
+        {
+          "id": "e2",
+          "source": "receipt"
+        }
+      ],
+      "salience": 0.5,
+      "confidence": 0.8,
+      "authority": "report_only"
+    }
+  }
+}

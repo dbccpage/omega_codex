@@ -1,0 +1,12 @@
+schema_version: omega.worldbuilding.fictional_apparatus.v1
+kind: fictional_special_department
+parent_organization: CCRIC / TsKURI / The Apparatus
+provenance:
+  fictional: true
+  intended_use: storytelling, game design, speculative fiction, world-building
+  authority_effect: None
+department:
+  bureau_number: 7
+  name_en: Division of Religious and Ideological Affairs
+  name_ru: Отдел религиозных и идеологических дел
+  fictional_scope: Theological narrative alignment and ideological orthodoxy monitoring.

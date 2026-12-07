@@ -1,0 +1,30 @@
+{
+  "scope": {
+    "source": "synthetic-oracle",
+    "snapshot": "synthetic-1",
+    "units": "reserve-unit",
+    "adapter": "reserves/1"
+  },
+  "observations": [
+    {
+      "body": {
+        "id": "total",
+        "scope": {
+          "source": "synthetic-oracle",
+          "snapshot": "synthetic-1",
+          "units": "reserve-unit",
+          "adapter": "reserves/1"
+        },
+        "field": "total",
+        "value": 100
+      },
+      "sha256": "f99ff1410de1c156f6fdaa033b0cd05f098f17a97aa3c85f00eaa36eb4b94da6"
+    }
+  ],
+  "proof": {
+    "theorem": "total_threshold",
+    "premises": []
+  },
+  "actor": "reviewer",
+  "compute_limit": 121
+}
