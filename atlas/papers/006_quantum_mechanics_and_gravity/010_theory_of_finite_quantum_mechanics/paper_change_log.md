@@ -101,3 +101,9 @@ Added the containerless-frontier extension connecting finite quantum mechanics (
 - Preserved pinned historical verification receipts and Part 2 TFQM DAG counts (`1,026` nodes, `1,034` routes, `1,078` records) unchanged.
 
 Review of this version corrected the directed Majorana bond away from equal hopping and pairing. The exact three-site Pfaffians distinguish hopping alone (0) from pairing alone (14) at the recorded parameters. The revised probability checks validate both retention branches. The factoring and fermion-sign papers now distinguish reflection coefficients from vectors, coordinate bounds from spectral bounds, and the finite identities from open factoring complexity questions.
+
+## Version 1.0.2-draft — 2026-12-07
+
+- §7.1.1 derives the sign of one fermion hop in the ordered occupation and antisymmetric particle bases. Two states with equal particle count give opposite signs.
+- §9.4.1 derives the variance of a controlled average-sign estimator and works a four-configuration example. The Ising, QSP and chemistry comparisons specify the observable and cost in each source.
+- The [claim ledger](paper_claim_ledger.md) records the two prose derivations as `TFQM-52` and `TFQM-53`. The [source manifest](../references/google_qm_qmc/sources.tsv) identifies the four deposited papers and three implementation guides.

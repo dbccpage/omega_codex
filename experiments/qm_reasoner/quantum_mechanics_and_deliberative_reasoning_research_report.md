@@ -16,7 +16,7 @@ We synthesize primary evidence from three foundational pillars:
 
 1. **Quantum Algorithms for Equational Reasoning** (*Rattacaso et al., Science Advances 2025/2026*, DOI: [10.1126/sciadv.aec2736](https://doi.org/10.1126/sciadv.aec2736), arXiv: [2508.21122](https://arxiv.org/abs/2508.21122)): Quantum normal form reduction, sparse graph Laplacian Hamiltonians over term rewriting systems, orbit state preparation ($|X_{S, \tilde{\omega}}\rangle$), and tensor-network Matrix Product State (MPS) simulations compressing up to $10^{28}$ equivalent symbolic expressions into 1 GB of classical memory.
 2. **Extreme Quantum Cognition Machines (EQCM) for Deliberative Decision Making** (*Romeo & Settino, arXiv: 2603.05430v2, 2026*): Non-commutative quantum probability, Maximum Entropy state encoding, input-dependent dynamical attention Hamiltonians $H(z)$, and linear readout layers for robust deliberative inference under contradictory and noisy multi-agent evidence.
-3. **Existing Omega Engine Rust Quantum Infrastructure** ([`omega_engines::quantum`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_engines/src/quantum/QUANTUM_ENGINES.md)): 1024-dimensional Semantic Geometry Engine, Dual-Gram eigensolver, Quantum Jensen-Shannon Divergence (QJSD), Quantum Fisher Information (QFI) velocity, Uhlmann/Jozsa fidelity, and `ReasoningDensity` trajectory analyzers.
+3. **Existing Omega Engine Rust Quantum Infrastructure** (`omega_engines::quantum` (`anomalon:omega_engine/crates_rs/omega_engines/src/quantum/QUANTUM_ENGINES.md`)): 1024-dimensional Semantic Geometry Engine, Dual-Gram eigensolver, Quantum Jensen-Shannon Divergence (QJSD), Quantum Fisher Information (QFI) velocity, Uhlmann/Jozsa fidelity, and `ReasoningDensity` trajectory analyzers.
 
 ### Claim Hygiene Assessment
 
@@ -141,21 +141,21 @@ graph TD
 
 ## 3. Pillar III: Existing Omega Engine Rust Quantum Infrastructure
 
-The Omega Engine already possesses an extensive suite of Rust quantum modules in [`omega_engine/crates_rs/omega_engines/src/quantum/`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_engines/src/quantum):
+The Omega Engine already possesses an extensive suite of Rust quantum modules in `omega_engine/crates_rs/omega_engines/src/quantum/` (`anomalon:omega_engine/crates_rs/omega_engines/src/quantum`):
 
 | Module | Core Responsibility | Key Observables & Capabilities |
 | :--- | :--- | :--- |
-| [`semantic_geometry_engine.rs`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_engines/src/quantum/semantic_geometry_engine.rs) | 1024-dimensional semantic geometry | Factorized density $\rho = \sum w_t \|v_t\rangle\langle v_t\|$, Dual-Gram eigensolver ($O(N^3)$ vs $O(1024^3)$), Quantum Jensen-Shannon Divergence (QJSD), Quantum Fisher Information (QFI) velocity, Uhlmann/Jozsa fidelity. |
-| [`reasoning_density.rs`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_engines/src/quantum/reasoning_density.rs) | LLM trace density diagnostics | Phase encoding `phi_binning`, state feature matrix $F$, Gram density $\rho = \frac{1}{N} F F^\dagger$, `DensityTrajectory` time series, $L_1$ coherence, von Neumann entropy. |
-| [`complex_quantum_density_engine.rs`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_engines/src/quantum/complex_quantum_density_engine.rs) | Complex state density matrices | Non-diagonal phase dynamics, trace preservation, purity diagnostics. |
-| [`residual_density_bridge.rs`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_engines/src/quantum/residual_density_bridge.rs) | $H_1$ topological residual mapping | Maps 1-cochains and boundary defects to density matrices without physical QM overclaims. |
-| [`process_matrix_engine.rs`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_engines/src/quantum/process_matrix_engine.rs) | Indefinite causal orders | Choi state representations, Born-rule process scoring, causal witnesses, quantum switch simulations. |
-| [`gomc_diagnostics.rs`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_engines/src/quantum/gomc_diagnostics.rs) | Obstruction management | Composed residual density, observer coarse-graining, Lyapunov-Grover gradient descent reports. |
+| `anomalon:omega_engine/crates_rs/omega_engines/src/quantum/semantic_geometry_engine.rs` | 1024-dimensional semantic geometry | Factorized density $\rho = \sum w_t \|v_t\rangle\langle v_t\|$, Dual-Gram eigensolver ($O(N^3)$ vs $O(1024^3)$), Quantum Jensen-Shannon Divergence (QJSD), Quantum Fisher Information (QFI) velocity, Uhlmann/Jozsa fidelity. |
+| `anomalon:omega_engine/crates_rs/omega_engines/src/quantum/reasoning_density.rs` | LLM trace density diagnostics | Phase encoding `phi_binning`, state feature matrix $F$, Gram density $\rho = \frac{1}{N} F F^\dagger$, `DensityTrajectory` time series, $L_1$ coherence, von Neumann entropy. |
+| `anomalon:omega_engine/crates_rs/omega_engines/src/quantum/complex_quantum_density_engine.rs` | Complex state density matrices | Non-diagonal phase dynamics, trace preservation, purity diagnostics. |
+| `anomalon:omega_engine/crates_rs/omega_engines/src/quantum/residual_density_bridge.rs` | $H_1$ topological residual mapping | Maps 1-cochains and boundary defects to density matrices without physical QM overclaims. |
+| `anomalon:omega_engine/crates_rs/omega_engines/src/quantum/process_matrix_engine.rs` | Indefinite causal orders | Choi state representations, Born-rule process scoring, causal witnesses, quantum switch simulations. |
+| `anomalon:omega_engine/crates_rs/omega_engines/src/quantum/gomc_diagnostics.rs` | Obstruction management | Composed residual density, observer coarse-graining, Lyapunov-Grover gradient descent reports. |
 
 ### Verified Test Evidence in Worktree
 
-- [`test_reasoning_density_full.rs`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_engines/tests/test_reasoning_density_full.rs): Verified phase-binning unit modulus, trace preservation $\operatorname{Tr}(\rho) = 1$, PSD non-negative eigenvalues ($\lambda_i \ge -10^{-9}$), and pure projector bounds.
-- [`semantic_geometry_1024_test.rs`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_engines/tests/semantic_geometry_1024_test.rs): Verified 1024-dim pure state entropy ($S=0$), orthogonal mixtures ($S=\ln 2$, purity $0.5$), exact QJSD symmetry, metric distance $d = \sqrt{D_{JS}}$, and exact Uhlmann fidelity.
+- `anomalon:omega_engine/crates_rs/omega_engines/tests/test_reasoning_density_full.rs`: Verified phase-binning unit modulus, trace preservation $\operatorname{Tr}(\rho) = 1$, PSD non-negative eigenvalues ($\lambda_i \ge -10^{-9}$), and pure projector bounds.
+- `anomalon:omega_engine/crates_rs/omega_engines/tests/semantic_geometry_1024_test.rs`: Verified 1024-dim pure state entropy ($S=0$), orthogonal mixtures ($S=\ln 2$, purity $0.5$), exact QJSD symmetry, metric distance $d = \sqrt{D_{JS}}$, and exact Uhlmann fidelity.
 
 ---
 
@@ -183,7 +183,7 @@ graph TD
 
 ### Pathway 1: Equational Term-Rewriting via Quantum Normal Form Reduction (Symbol Game & DDA Engine)
 
-- **Target Systems:** [`omega_engine_symbol_game`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine_symbol_game), `omega_symbol_game_runtime::dda`, `omega_symbol_game_runtime::bytecode`.
+- **Target Systems:** `anomalon:omega_engine_symbol_game`, `omega_symbol_game_runtime::dda`, `omega_symbol_game_runtime::bytecode`.
 - **Mechanism:**
   1. Map discrete deformation algebra (DDA) rewrite rules and typed AST substitution rules into local Hermitian operators $\hat{r}_l$ on $L$-qudit computational bases.
   2. Construct the sparse Graph Laplacian $\hat{L}_S = \sum (\hat{r}_l^2 - \hat{r}_l)$.
@@ -248,7 +248,7 @@ graph TD
 
 ## 6. Primary Source Citations
 
-1. **Rattacaso, D., Jaschke, D., Ballarin, M., Siloi, I., & Montangero, S.** (2025/2026). *Quantum algorithms for equational reasoning*. **Science Advances**, DOI: [10.1126/sciadv.aec2736](https://doi.org/10.1126/sciadv.aec2736), arXiv: [2508.21122](https://arxiv.org/abs/2508.21122), PMC: [PMC13178570](https://pmc.ncbi.nlm.nih.gov/articles/PMC13178570/). Local PDF: [`sciadv.aec2736.pdf`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine_product_planning_office/_project_anomalon_codename_woland/project_woland_docs/04_backlog_plans/quantum_algorithms_for_equational_reasoning.md).
-2. **Romeo, F., & Settino, J.** (2026). *Extreme Quantum Cognition Machines for Deliberative Decision Making*. **arXiv preprint**, arXiv: [2603.05430v2](https://arxiv.org/abs/2603.05430) [quant-ph]. Local PDF: [`2603.05430v2.pdf`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine_product_planning_office/_project_anomalon_codename_woland/project_woland_docs/04_backlog_plans/extreme_quantum_cognition_machines_for_deliberative_decision_making.md).
-3. **Omega Engine Quantum Module**: [`QUANTUM_ENGINES.md`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_engines/src/quantum/QUANTUM_ENGINES.md), [`semantic_geometry_engine.rs`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_engines/src/quantum/semantic_geometry_engine.rs), [`reasoning_density.rs`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_engines/src/quantum/reasoning_density.rs).
-4. **Omega Engine Test Suites**: [`test_reasoning_density_full.rs`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_engines/tests/test_reasoning_density_full.rs), [`semantic_geometry_1024_test.rs`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_engines/tests/semantic_geometry_1024_test.rs).
+1. **Rattacaso, D., Jaschke, D., Ballarin, M., Siloi, I., & Montangero, S.** (2025/2026). *Quantum algorithms for equational reasoning*. **Science Advances**, DOI: [10.1126/sciadv.aec2736](https://doi.org/10.1126/sciadv.aec2736), arXiv: [2508.21122](https://arxiv.org/abs/2508.21122), PMC: [PMC13178570](https://pmc.ncbi.nlm.nih.gov/articles/PMC13178570/). Local PDF: [`sciadv.aec2736.pdf`](quantum_algorithms_for_equational_reasoning.md).
+2. **Romeo, F., & Settino, J.** (2026). *Extreme Quantum Cognition Machines for Deliberative Decision Making*. **arXiv preprint**, arXiv: [2603.05430v2](https://arxiv.org/abs/2603.05430) [quant-ph]. Local PDF: [`2603.05430v2.pdf`](extreme_quantum_cognition_machines_for_deliberative_decision_making.md).
+3. **Omega Engine Quantum Module**: `anomalon:omega_engine/crates_rs/omega_engines/src/quantum/QUANTUM_ENGINES.md`, `anomalon:omega_engine/crates_rs/omega_engines/src/quantum/semantic_geometry_engine.rs`, `anomalon:omega_engine/crates_rs/omega_engines/src/quantum/reasoning_density.rs`.
+4. **Omega Engine Test Suites**: `anomalon:omega_engine/crates_rs/omega_engines/tests/test_reasoning_density_full.rs`, `anomalon:omega_engine/crates_rs/omega_engines/tests/semantic_geometry_1024_test.rs`.

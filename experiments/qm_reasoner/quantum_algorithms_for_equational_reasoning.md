@@ -5,7 +5,7 @@
 **DOI:** [10.1126/sciadv.aec2736](https://doi.org/10.1126/sciadv.aec2736)
 **arXiv:** [2508.21122](https://arxiv.org/abs/2508.21122)
 **PMC:** [PMC13178570](https://pmc.ncbi.nlm.nih.gov/articles/PMC13178570/)
-**PDF:** [sciadv.aec2736.pdf](file:///c:/Users/a343o/source/repos/anomalon/omega_engine/research/published/003_quantum_foundations/sciadv.aec2736.pdf)
+**PDF:** `sciadv.aec2736.pdf` (DOI: 10.1126/sciadv.aec2736, filed source PDF reference)
 
 ---
 

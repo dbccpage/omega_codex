@@ -6,9 +6,9 @@
 **Base snapshot:** `origin/main`  
 **AuthorityEffect:** `None`  
 **Council Governance:** `L3_logos_techne`  
-**Target Crates:** [`omega_quantum_physics`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_quantum_physics), [`omega_majorana`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_majorana), [`omega_measurement`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_measurement), [`omega_q`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_q), [`omega_mub`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_mub), [`omega_general_relativity`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_general_relativity), [`omega_engines`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_engines)  
+**Target Crates:** `anomalon:omega_engine/crates_rs/omega_quantum_physics`, `anomalon:omega_engine/crates_rs/omega_majorana`, `anomalon:omega_engine/crates_rs/omega_measurement`, `anomalon:omega_engine/crates_rs/omega_q`, `anomalon:omega_engine/crates_rs/omega_mub`, `anomalon:omega_engine/crates_rs/omega_general_relativity`, `anomalon:omega_engine/crates_rs/omega_engines`  
 **Source Python Estate:** `omega_engine/crates/quantum_physics/`, `omega_engine/crates/majorana/`, `omega_engine/crates/measurement/`, `omega_engine/crates/q/`, `omega_engine/crates/ontology_pd/`, `omega_engine/crates/observable/`, `omega_engine/crates/observer/` (69 Python files, ~13.5k lines)  
-**Lead Specialist Retinue:** [`rip-rust`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/.agents/skills/rip-rust/SKILL.md) & [`panep-math-and-physics-prof`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/.agents/skills/panep-math-and-physics-prof/SKILL.md)  
+**Lead Specialist Retinue:** `anomalon:.agents/skills/rip-rust/SKILL.md` & `anomalon:.agents/skills/panep-math-and-physics-prof/SKILL.md`  
 **Target Coverage:** $\ge 91\%$ across Unit, Integration, and E2E Harnesses  
 **Architectural Discipline:** Deep Modules (`codebase-design`), Clean Architecture, Density Matrix Positivity $\rho \ge 0$, Unit Trace $\text{Tr}(\rho)=1$, Uhlmann Fidelity, Non-Abelian Majorana Braiding  
 
@@ -53,7 +53,7 @@ Following the `codebase-design` framework:
   - `PovmMeasurement::measure(&self, rho: &DensityMatrix, rng_seed: u64) -> (usize, DensityMatrix)`
   - `MajoranaEngine::braid(&self, braid_word: &[BraidGenerator]) -> UnitaryOperator`
 - **Deep Encapsulated Implementation**:
-  - Encapsulates LAPACK-free pure-Rust hermitian Jacobi eigenvalue solvers for small $N \le 16$ with guaranteed precision and zero C-library dependencies.
+  - Encapsulates LAPACK-free pure-Rust hermitian Jacobi eigenvalue solvers for small $N \le 16$ with bounded numerical precision and zero C-library dependencies.
   - SIMD-vectorized complex arithmetic using AVX2/NEON intrinsics (`Complex<f64>`).
   - Cache-aligned representations for MUB matrices and Clifford group generators.
 - **The Deletion Test**: If `omega_quantum_physics` were deleted, every agent deliberation loop would have to re-implement matrix square roots, trace-normalization guards, and POVM collapse logic.

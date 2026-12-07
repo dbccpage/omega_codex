@@ -4,7 +4,7 @@
 
 This note specifies four finite-dimensional constructions that can sit in one deliberation record: a pooled density operator, a graph Laplacian built from Hermitian tripotent rewrites, a maximum-entropy readout with a ridge observable, and a seeded measurement. Every construction named here returns an envelope whose authority effect is `none`. A numerical score, a fidelity, or a measurement receipt is not a kernel certificate.
 
-The source specification mixed definitions, standard facts, and an uncompiled Lean sketch, and it called the whole mixture verified. This edition separates those layers. A claim is a definition, a written identity, a finite example, a standard fact used without proof, or an open obligation. The [claim ledger](paper_claim_ledger.md) is the index. The [change log](paper_change_log.md) records what changed from the 7 December source note. The longer filed notes are listed in [docs](docs/README.md).
+The source specification mixed definitions, standard facts, and an uncompiled Mathlib Lean sketch, and it called the whole mixture verified. This edition separates those layers. A claim is a definition, a written identity, a Core Lean `v4.33.0` theorem (`import Init` only, zero Mathlib), a finite rational example, a standard fact used without proof, or an open obligation. The [claim ledger](paper_claim_ledger.md) is the index. The [change log](paper_change_log.md) records what changed from the 7 December source note. The longer filed notes and the archived uncompiled Mathlib sketch are listed in [docs](docs/README.md).
 
 Nothing here is a claim about laboratory quantum hardware. The matrices are classical data. Dimension bounds such as $D \le 16$, $D = 2^m$, bond dimension $\chi$, and $D = 1024$ are instantiation choices from the source note, not theorems.
 
@@ -84,7 +84,7 @@ $$\lvert X \rvert = N \,\lvert \langle \mathrm{All} \vert X \rangle \rvert^2.$$
 
 That is the counting identity in the source. The check evaluates it on a $3$-element set with a $2$-element class. [QR10](paper_claim_ledger.md#qr10)
 
-Predicate filtering by an ancilla and postselection, and any contraction cost $O(L \chi^3)$, are left as descriptions from the source. This edition does not prove a runtime bound. [QR11](paper_claim_ledger.md#qr11)
+Predicate filtering by an ancilla and postselection, and any contraction cost $O(L \chi^3)$, are left as descriptions from the source. This edition establishes no runtime bound. [QR11](paper_claim_ledger.md#qr11)
 
 <a id="eqcm"></a>
 
@@ -126,9 +126,9 @@ A Majorana system, in the sense of this note, is a family of Hermitian matrices 
 
 $$\{\gamma_i, \gamma_j\} = 2\delta_{ij} I.$$
 
-The unitary $U_{ij} = \exp(\pi \gamma_i \gamma_j / 4)$ is then a defined braid candidate. This edition does not construct a representation and does not prove a topological invariant for it. [QR16](paper_claim_ledger.md#qr16)
+The unitary $U_{ij} = \exp(\pi \gamma_i \gamma_j / 4)$ is then a defined braid candidate. This edition constructs no representation and establishes no topological invariant for it. [QR16](paper_claim_ledger.md#qr16)
 
-Two orthonormal bases are mutually unbiased in dimension $d$ when every cross overlap has square $1/d$. A complete catalog has $d+1$ bases. Complete catalogs are a classical theorem for prime-power $d$. This note does not prove that theorem, does not exhibit a catalog, and does not decide composite dimensions. In particular it does not assert a complete set in dimension $6$, and it does not assert that no fourth basis exists there. [QR17](paper_claim_ledger.md#qr17)
+Two orthonormal bases are mutually unbiased in dimension $d$ when every cross overlap has square $1/d$. A complete catalog has $d+1$ bases. Complete catalogs are a classical theorem for prime-power $d$. This note neither re-derives that theorem nor exhibits a catalog, and does not decide composite dimensions. In particular it does not assert a complete set in dimension $6$, and it does not assert that no fourth basis exists there. [QR17](paper_claim_ledger.md#qr17)
 
 <a id="firewall"></a>
 
@@ -159,6 +159,6 @@ A bout record may carry the pooled state, its entropy, one orbit overlap, one re
 
 ## 8. Where the pieces live
 
-The unchecked Lean transcription of the source sketch is [lean4/QuantumReasoning.lean](lean4/QuantumReasoning.lean). It is not a Lake target, and this edition did not compile it. The rational examples are [code/qr_finite.py](code/qr_finite.py), exercised by [code/tests/test_qr_finite.py](code/tests/test_qr_finite.py).
+The checked Core Lean `v4.33.0` algebraic module (`import Init` only, `-DwarningAsError=true`, 8 public theorems, zero `sorry`, zero custom axioms) is [lean4/QuantumReasoningCore.lean](lean4/QuantumReasoningCore.lean). The uncompiled Mathlib specification sketch transcribed from the source note is archived beside the filed notes at [docs/quantum_reasoning_mathlib_sketch.lean](docs/quantum_reasoning_mathlib_sketch.lean) (outside Core Lean and Lake). The rational examples are [code/qr_finite.py](code/qr_finite.py), exercised with refusal controls by [code/tests/test_qr_finite.py](code/tests/test_qr_finite.py), and recorded in [evidence/qm_reasoner_verification_receipt.json](evidence/qm_reasoner_verification_receipt.json).
 
 The filed planning notes, the Romeo–Settino note, the Rattacaso–Jaschke–Ballarin–Siloi–Montangero paper, and the internal research report stay beside this edition. Their bibliographic details are in [docs/README.md](docs/README.md).

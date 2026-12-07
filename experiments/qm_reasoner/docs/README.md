@@ -9,5 +9,6 @@ The edition in [paper.md](../paper.md) is a correction of the 7 December 2026 sp
 | [extreme_quantum_cognition_machines_for_deliberative_decision_making.md](../extreme_quantum_cognition_machines_for_deliberative_decision_making.md) | Filed copy of the Romeo–Settino note on extreme quantum cognition machines. |
 | [quantum_algorithms_for_equational_reasoning.md](../quantum_algorithms_for_equational_reasoning.md) | Filed copy of Rattacaso, Jaschke, Ballarin, Siloi, and Montangero, *Science Advances*, DOI `10.1126/sciadv.aec2736`. |
 | [quantum_mechanics_and_deliberative_reasoning_research_report.md](../quantum_mechanics_and_deliberative_reasoning_research_report.md) | Internal research report `RESEARCH-QM-REASONING-001`. |
+| [quantum_reasoning_mathlib_sketch.lean](quantum_reasoning_mathlib_sketch.lean) | Archived uncompiled Mathlib specification sketch transcribed from the 7 December 2026 source note (outside Core Lean and Lake). |
 
-The unchecked Lean transcription is [QuantumReasoning.lean](../lean4/QuantumReasoning.lean). The rational examples are [qr_finite.py](../code/qr_finite.py).
+The compiled Core Lean `v4.33.0` (`import Init` only) algebraic core is [QuantumReasoningCore.lean](../lean4/QuantumReasoningCore.lean). The rational examples are [qr_finite.py](../code/qr_finite.py) with checks in [test_qr_finite.py](../code/tests/test_qr_finite.py) and receipt [qm_reasoner_verification_receipt.json](../evidence/qm_reasoner_verification_receipt.json).

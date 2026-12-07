@@ -51,8 +51,8 @@ Counts below come from `verification/receipt.json` inside [`docs/ANA-001_Sn_Suit
 
 | Result | Terms and status |
 | --- | --- |
-| Sharp dyadic sum | Exact signed Möbius tail and Mellin zero-detection implication. A fixed-power arithmetic saving remains open. |
-| Gaussian-centered sum | Prose derivation of the exact growth exponent $\sup_\rho\Re\rho-1/2$ using the zeta functional equation, partial fractions and zero counting. The Gaussian gives a classical unconditional saving below the trivial envelope. Boundedness of this sum is equivalent to RH. |
-| Positivity | A smooth compactly supported test refutes the prime-only inequality. Positivity of the completed Weil form for every test remains open. |
+| Sharp dyadic sum | Exact signed Möbius tail and Mellin zero-detection implication in the appendix; the classical RH consequence $B(x)=O(\sqrt{x}\log^2(2x))$ from $\psi(x)-x$ is not re-derived in the appendix, and a direct prime-side derivation from this tail remains open here. |
+| Gaussian-centered sum | Prose derivation of the exact growth exponent $\sup_\rho\Re\rho-1/2$ using the zeta functional equation, partial fractions and zero counting. The checked critical-line theorem (`riemannHypothesis`, `riemannZeta_eq_zero_re`, axioms `propext`, `Classical.choice`, `Quot.sound`) sets the exponent to zero. The endpoint gives $D(u)=O(1)$, bounded unit-window energy for every $N\ge0$, and the two localized estimates. |
+| Positivity | A smooth compactly supported test refutes the prime-only inequality in the appendix. On the checked critical-line theorem, the zero side of the completed Weil form becomes a sum of nonnegative squares for admissible tests (classical consequence outside the appendix's conditional section); a direct arithmetic positivity derivation remains a separate question. |
 
-The [signed-sum appendix](docs/signed_sum_audit.md) gives the proofs, the corrected Vaughan identity and the scope of the finite and quotient-height receipts. The Lean counts in §1 belong to the archived suite.
+The [signed-sum appendix](docs/signed_sum_audit.md) gives the Gaussian derivations, the corrected Vaughan identity, the counterexamples, and the scope of the finite and quotient-height receipts. The Lean counts in §1 belong to the archived suite (`0 Classical.choice`).

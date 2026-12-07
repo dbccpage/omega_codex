@@ -7,10 +7,11 @@ the claim ledger. They do not certify the general statements.
 from __future__ import annotations
 
 from fractions import Fraction
-
+from typing import Callable, Literal
 
 Matrix = list[list[Fraction]]
 Vector = list[Fraction]
+AuthorityEffect = Literal["none", "kernelCertified"]
 
 
 def zeros(n: int) -> Matrix:
@@ -30,14 +31,17 @@ def matmul(left: Matrix, right: Matrix) -> Matrix:
     return out
 
 
-def matsub(left: Matrix, right: Matrix) -> Matrix:
+def _mat_binop(left: Matrix, right: Matrix, op: Callable[[Fraction, Fraction], Fraction]) -> Matrix:
     n = len(left)
-    return [[left[i][j] - right[i][j] for j in range(n)] for i in range(n)]
+    return [[op(left[i][j], right[i][j]) for j in range(n)] for i in range(n)]
+
+
+def matsub(left: Matrix, right: Matrix) -> Matrix:
+    return _mat_binop(left, right, lambda a, b: a - b)
 
 
 def matadd(left: Matrix, right: Matrix) -> Matrix:
-    n = len(left)
-    return [[left[i][j] + right[i][j] for j in range(n)] for i in range(n)]
+    return _mat_binop(left, right, lambda a, b: a + b)
 
 
 def smul(scalar: Fraction, matrix: Matrix) -> Matrix:
@@ -54,6 +58,8 @@ def dot(left: Vector, right: Vector) -> Fraction:
 
 def edge_swap(n: int, i: int, j: int) -> Matrix:
     """Hermitian swap of two basis vectors. Off that pair the matrix is zero."""
+    if not (0 <= i < n and 0 <= j < n) or i == j:
+        raise ValueError("edge swap requires two distinct basis indices inside [0, n)")
     matrix = zeros(n)
     matrix[i][j] = Fraction(1)
     matrix[j][i] = Fraction(1)
@@ -71,7 +77,7 @@ def tripotent_identity_holds(rule: Matrix) -> bool:
     cube = matmul(square, rule)
     if cube != rule:
         return False
-    laplacian = matsub(square, rule)
+    laplacian = rule_laplacian(rule)
     return matmul(laplacian, laplacian) == smul(Fraction(2), laplacian)
 
 
@@ -110,8 +116,8 @@ def squared_uniform_overlap(left: set[int], right: set[int]) -> Fraction:
 
 def class_size_from_flat_state(dimension: int, members: set[int]) -> Fraction:
     """Return N |<All | X>|^2 for the uniform state of `members` in dimension N."""
-    if not members or any(item < 0 or item >= dimension for item in members):
-        raise ValueError("class must sit inside the dimension")
+    if dimension <= 0 or not members or any(item < 0 or item >= dimension for item in members):
+        raise ValueError("class must sit inside the positive dimension")
     indicator = [1 if index in members else 0 for index in range(dimension)]
     inner = sum(indicator)
     return Fraction(dimension * inner * inner, dimension * sum(indicator))
@@ -131,12 +137,13 @@ def ridge_weights() -> tuple[Fraction, Fraction]:
 
     Rows of X are (1, 0), (0, 1), (1, 1). Targets are 1, 1, 2. Ridge weight is 1.
     """
-    # X^T X + I = [[3, 1], [1, 3]], X^T t = (3, 3).
     determinant = Fraction(3) * Fraction(3) - Fraction(1) * Fraction(1)
     first = (Fraction(3) * Fraction(3) - Fraction(1) * Fraction(3)) / determinant
     second = (Fraction(3) * Fraction(3) - Fraction(3) * Fraction(1)) / determinant
     return first, second
 
 
-def envelope(effect: str, payload: str) -> tuple[str, str]:
+def envelope(effect: AuthorityEffect, payload: str) -> tuple[AuthorityEffect, str]:
+    if effect not in ("none", "kernelCertified"):
+        raise ValueError(f"unsupported authority effect: {effect!r}")
     return effect, payload

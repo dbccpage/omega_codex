@@ -1,0 +1,494 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/ClassicalActionWave.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/ClassicalActionWave.lean",
+      "sha256": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb"
+    },
+    "boundaries": [
+      "Commutative ring, derivations, phase-factor derivative law and constant mass are supplied hypotheses; exp, real functions and limits are not constructed. No vector potential, no metric M(x). The concrete counterexamples to the source's Lemma 3.1 are SymPy witnesses, not Lean theorems."
+    ],
+    "contract_urn": "urn:tfqm:classical-action-wave:lean4",
+    "evidence": [
+      {
+        "path": "lean4/ClassicalActionWave.lean",
+        "sha256": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb"
+      },
+      {
+        "path": "evidence/classical_action_wave/verification.json",
+        "sha256": "29fefa0c723e1c2d94b57a05c67b829e60adf80c48092e2364f2447e9c316bfa"
+      },
+      {
+        "path": "evidence/classical_action_wave/checks/classical_action_wave_check.py",
+        "sha256": "ae425ddd012839ffcab8ef292b65666ccdedea940ad333093366a96821f48a5a"
+      },
+      {
+        "path": "dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md",
+        "sha256": "7c0e0f26539e096e4a79821e7128633449b7c9a7c28aba7e673122ddef0f381a"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      }
+    ],
+    "owned_invariants": [
+      "Proves the exact Schrodinger residual identity a*S[aE] = E*(i h C - a^2 H + h^2 m^-1 a Lap a) in one and three dimensions, the exactness criterion (Schrodinger iff Lap a = 0 under the Hamilton-Jacobi and continuity equations), and additivity over finite branch sums, with exactness of a finite sum equivalent to the branch residuals summing to zero.",
+      "All 9 audited theorems compile with Lean core only (no Mathlib), zero sorry and no warnings, and depend only on propext, Classical.choice and Quot.sound.",
+      "AuthorityEffect is None."
+    ],
+    "purpose": "Formalize the exact Schrodinger residual of the classical-action wave sqrt(rho) exp(i phi/hbar) of Lohmiller and Slotine (Proc. R. Soc. A 482: 20250413), locating the term their Lemma 3.1 drops.",
+    "role": "Exact kernel-checked Lean 4 theorem module",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb",
+    "subject": "lean4/ClassicalActionWave.lean",
+    "symbols": [
+      "ClassicalActionWave.Derivation",
+      "ClassicalActionWave.schrodingerResidual",
+      "ClassicalActionWave.hamiltonJacobiResidual",
+      "ClassicalActionWave.continuityResidual",
+      "ClassicalActionWave.residual_identity",
+      "ClassicalActionWave.schrodinger_iff_amplitude_flat",
+      "ClassicalActionWave.residual_under_classical_equations",
+      "ClassicalActionWave.schrodingerResidual3",
+      "ClassicalActionWave.hamiltonJacobiResidual3",
+      "ClassicalActionWave.continuityResidual3",
+      "ClassicalActionWave.residual_identity3",
+      "ClassicalActionWave.schrodinger_iff_amplitude_harmonic3",
+      "ClassicalActionWave.residual_add",
+      "ClassicalActionWave.residual_sum",
+      "ClassicalActionWave.branch_sum_solves",
+      "ClassicalActionWave.branch_sum_solves_iff"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 3104,
+      "original_paths": [
+        "lean4/ClassicalActionWave.contract.score.yaml#classical-action-wave-2026-11-11-lean-8-theorems"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/ClassicalActionWave.lean\",\n    \"sha256\": \"939a7df9e6b88bbee75baf9ef7ea03498497d006c14073b9f8b8627c498b4018\"\n  },\n  \"boundaries\": [\n    \"Commutative ring, derivations, phase-factor derivative law and constant mass are supplied hypotheses; exp, real functions and limits are not constructed. No vector potential, no metric M(x). The concrete counterexamples to the source's Lemma 3.1 are SymPy witnesses, not Lean theorems.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:classical-action-wave:lean4\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ClassicalActionWave.lean\",\n      \"sha256\": \"939a7df9e6b88bbee75baf9ef7ea03498497d006c14073b9f8b8627c498b4018\"\n    },\n    {\n      \"path\": \"evidence/classical_action_wave/verification.json\",\n      \"sha256\": \"de3a42a17b457a44597b7642d5fb446817128fe9413f66cbe803d298e5bec7f3\"\n    },\n    {\n      \"path\": \"evidence/classical_action_wave/checks/classical_action_wave_check.py\",\n      \"sha256\": \"84549d8d0d9a7399b408814f372c1c19c85a11b8552f3af8e0a6ee3349420446\"\n    },\n    {\n      \"path\": \"dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md\",\n      \"sha256\": \"05dc051c4aa471b82e91869b36c1d79765f264dd029c6ca8989a2570887a4726\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Proves the exact Schrodinger residual identity a*S[aE] = E*(i h C - a^2 H + h^2 m^-1 a Lap a) in one and three dimensions, the exactness criterion (Schrodinger iff Lap a = 0 under the Hamilton-Jacobi and continuity equations), and additivity over finite branch sums.\",\n    \"All 8 audited theorems compile with Lean core only (no Mathlib), zero sorry and no warnings, and depend only on propext, Classical.choice and Quot.sound.\",\n    \"AuthorityEffect is None.\"\n  ],\n  \"purpose\": \"Formalize the exact Schrodinger residual of the classical-action wave sqrt(rho) exp(i phi/hbar) of Lohmiller and Slotine (Proc. R. Soc. A 482: 20250413), locating the term their Lemma 3.1 drops.\",\n  \"role\": \"Exact kernel-checked Lean 4 theorem module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"939a7df9e6b88bbee75baf9ef7ea03498497d006c14073b9f8b8627c498b4018\",\n  \"subject\": \"lean4/ClassicalActionWave.lean\",\n  \"symbols\": [\n    \"ClassicalActionWave.Derivation\",\n    \"ClassicalActionWave.schrodingerResidual\",\n    \"ClassicalActionWave.hamiltonJacobiResidual\",\n    \"ClassicalActionWave.continuityResidual\",\n    \"ClassicalActionWave.residual_identity\",\n    \"ClassicalActionWave.schrodinger_iff_amplitude_flat\",\n    \"ClassicalActionWave.residual_under_classical_equations\",\n    \"ClassicalActionWave.schrodingerResidual3\",\n    \"ClassicalActionWave.hamiltonJacobiResidual3\",\n    \"ClassicalActionWave.continuityResidual3\",\n    \"ClassicalActionWave.residual_identity3\",\n    \"ClassicalActionWave.schrodinger_iff_amplitude_harmonic3\",\n    \"ClassicalActionWave.residual_add\",\n    \"ClassicalActionWave.residual_sum\",\n    \"ClassicalActionWave.branch_sum_solves\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/ClassicalActionWave.lean",
+          "sha256": "939a7df9e6b88bbee75baf9ef7ea03498497d006c14073b9f8b8627c498b4018"
+        },
+        "boundaries": [
+          "Commutative ring, derivations, phase-factor derivative law and constant mass are supplied hypotheses; exp, real functions and limits are not constructed. No vector potential, no metric M(x). The concrete counterexamples to the source's Lemma 3.1 are SymPy witnesses, not Lean theorems."
+        ],
+        "contract_urn": "urn:tfqm:classical-action-wave:lean4",
+        "evidence": [
+          {
+            "path": "lean4/ClassicalActionWave.lean",
+            "sha256": "939a7df9e6b88bbee75baf9ef7ea03498497d006c14073b9f8b8627c498b4018"
+          },
+          {
+            "path": "evidence/classical_action_wave/verification.json",
+            "sha256": "de3a42a17b457a44597b7642d5fb446817128fe9413f66cbe803d298e5bec7f3"
+          },
+          {
+            "path": "evidence/classical_action_wave/checks/classical_action_wave_check.py",
+            "sha256": "84549d8d0d9a7399b408814f372c1c19c85a11b8552f3af8e0a6ee3349420446"
+          },
+          {
+            "path": "dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md",
+            "sha256": "05dc051c4aa471b82e91869b36c1d79765f264dd029c6ca8989a2570887a4726"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Proves the exact Schrodinger residual identity a*S[aE] = E*(i h C - a^2 H + h^2 m^-1 a Lap a) in one and three dimensions, the exactness criterion (Schrodinger iff Lap a = 0 under the Hamilton-Jacobi and continuity equations), and additivity over finite branch sums.",
+          "All 8 audited theorems compile with Lean core only (no Mathlib), zero sorry and no warnings, and depend only on propext, Classical.choice and Quot.sound.",
+          "AuthorityEffect is None."
+        ],
+        "purpose": "Formalize the exact Schrodinger residual of the classical-action wave sqrt(rho) exp(i phi/hbar) of Lohmiller and Slotine (Proc. R. Soc. A 482: 20250413), locating the term their Lemma 3.1 drops.",
+        "role": "Exact kernel-checked Lean 4 theorem module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "939a7df9e6b88bbee75baf9ef7ea03498497d006c14073b9f8b8627c498b4018",
+        "subject": "lean4/ClassicalActionWave.lean",
+        "symbols": [
+          "ClassicalActionWave.Derivation",
+          "ClassicalActionWave.schrodingerResidual",
+          "ClassicalActionWave.hamiltonJacobiResidual",
+          "ClassicalActionWave.continuityResidual",
+          "ClassicalActionWave.residual_identity",
+          "ClassicalActionWave.schrodinger_iff_amplitude_flat",
+          "ClassicalActionWave.residual_under_classical_equations",
+          "ClassicalActionWave.schrodingerResidual3",
+          "ClassicalActionWave.hamiltonJacobiResidual3",
+          "ClassicalActionWave.continuityResidual3",
+          "ClassicalActionWave.residual_identity3",
+          "ClassicalActionWave.schrodinger_iff_amplitude_harmonic3",
+          "ClassicalActionWave.residual_add",
+          "ClassicalActionWave.residual_sum",
+          "ClassicalActionWave.branch_sum_solves"
+        ]
+      },
+      "sha256": "11d1efaec96a94924bad25ed0cb0870417533eaafc63e8ac5d4637e965d36284"
+    },
+    {
+      "bytes": 3104,
+      "original_paths": [
+        "lean4/ClassicalActionWave.contract.score.yaml#classical-action-wave-2026-11-11-lean-8-theorems-r2"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/ClassicalActionWave.lean\",\n    \"sha256\": \"939a7df9e6b88bbee75baf9ef7ea03498497d006c14073b9f8b8627c498b4018\"\n  },\n  \"boundaries\": [\n    \"Commutative ring, derivations, phase-factor derivative law and constant mass are supplied hypotheses; exp, real functions and limits are not constructed. No vector potential, no metric M(x). The concrete counterexamples to the source's Lemma 3.1 are SymPy witnesses, not Lean theorems.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:classical-action-wave:lean4\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ClassicalActionWave.lean\",\n      \"sha256\": \"939a7df9e6b88bbee75baf9ef7ea03498497d006c14073b9f8b8627c498b4018\"\n    },\n    {\n      \"path\": \"evidence/classical_action_wave/verification.json\",\n      \"sha256\": \"9fb4c019c33be4d4b76bd172ee44e25923d1b6bd471d1b3d5fc474c8d1d30a93\"\n    },\n    {\n      \"path\": \"evidence/classical_action_wave/checks/classical_action_wave_check.py\",\n      \"sha256\": \"84549d8d0d9a7399b408814f372c1c19c85a11b8552f3af8e0a6ee3349420446\"\n    },\n    {\n      \"path\": \"dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md\",\n      \"sha256\": \"05dc051c4aa471b82e91869b36c1d79765f264dd029c6ca8989a2570887a4726\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Proves the exact Schrodinger residual identity a*S[aE] = E*(i h C - a^2 H + h^2 m^-1 a Lap a) in one and three dimensions, the exactness criterion (Schrodinger iff Lap a = 0 under the Hamilton-Jacobi and continuity equations), and additivity over finite branch sums.\",\n    \"All 8 audited theorems compile with Lean core only (no Mathlib), zero sorry and no warnings, and depend only on propext, Classical.choice and Quot.sound.\",\n    \"AuthorityEffect is None.\"\n  ],\n  \"purpose\": \"Formalize the exact Schrodinger residual of the classical-action wave sqrt(rho) exp(i phi/hbar) of Lohmiller and Slotine (Proc. R. Soc. A 482: 20250413), locating the term their Lemma 3.1 drops.\",\n  \"role\": \"Exact kernel-checked Lean 4 theorem module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"939a7df9e6b88bbee75baf9ef7ea03498497d006c14073b9f8b8627c498b4018\",\n  \"subject\": \"lean4/ClassicalActionWave.lean\",\n  \"symbols\": [\n    \"ClassicalActionWave.Derivation\",\n    \"ClassicalActionWave.schrodingerResidual\",\n    \"ClassicalActionWave.hamiltonJacobiResidual\",\n    \"ClassicalActionWave.continuityResidual\",\n    \"ClassicalActionWave.residual_identity\",\n    \"ClassicalActionWave.schrodinger_iff_amplitude_flat\",\n    \"ClassicalActionWave.residual_under_classical_equations\",\n    \"ClassicalActionWave.schrodingerResidual3\",\n    \"ClassicalActionWave.hamiltonJacobiResidual3\",\n    \"ClassicalActionWave.continuityResidual3\",\n    \"ClassicalActionWave.residual_identity3\",\n    \"ClassicalActionWave.schrodinger_iff_amplitude_harmonic3\",\n    \"ClassicalActionWave.residual_add\",\n    \"ClassicalActionWave.residual_sum\",\n    \"ClassicalActionWave.branch_sum_solves\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/ClassicalActionWave.lean",
+          "sha256": "939a7df9e6b88bbee75baf9ef7ea03498497d006c14073b9f8b8627c498b4018"
+        },
+        "boundaries": [
+          "Commutative ring, derivations, phase-factor derivative law and constant mass are supplied hypotheses; exp, real functions and limits are not constructed. No vector potential, no metric M(x). The concrete counterexamples to the source's Lemma 3.1 are SymPy witnesses, not Lean theorems."
+        ],
+        "contract_urn": "urn:tfqm:classical-action-wave:lean4",
+        "evidence": [
+          {
+            "path": "lean4/ClassicalActionWave.lean",
+            "sha256": "939a7df9e6b88bbee75baf9ef7ea03498497d006c14073b9f8b8627c498b4018"
+          },
+          {
+            "path": "evidence/classical_action_wave/verification.json",
+            "sha256": "9fb4c019c33be4d4b76bd172ee44e25923d1b6bd471d1b3d5fc474c8d1d30a93"
+          },
+          {
+            "path": "evidence/classical_action_wave/checks/classical_action_wave_check.py",
+            "sha256": "84549d8d0d9a7399b408814f372c1c19c85a11b8552f3af8e0a6ee3349420446"
+          },
+          {
+            "path": "dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md",
+            "sha256": "05dc051c4aa471b82e91869b36c1d79765f264dd029c6ca8989a2570887a4726"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Proves the exact Schrodinger residual identity a*S[aE] = E*(i h C - a^2 H + h^2 m^-1 a Lap a) in one and three dimensions, the exactness criterion (Schrodinger iff Lap a = 0 under the Hamilton-Jacobi and continuity equations), and additivity over finite branch sums.",
+          "All 8 audited theorems compile with Lean core only (no Mathlib), zero sorry and no warnings, and depend only on propext, Classical.choice and Quot.sound.",
+          "AuthorityEffect is None."
+        ],
+        "purpose": "Formalize the exact Schrodinger residual of the classical-action wave sqrt(rho) exp(i phi/hbar) of Lohmiller and Slotine (Proc. R. Soc. A 482: 20250413), locating the term their Lemma 3.1 drops.",
+        "role": "Exact kernel-checked Lean 4 theorem module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "939a7df9e6b88bbee75baf9ef7ea03498497d006c14073b9f8b8627c498b4018",
+        "subject": "lean4/ClassicalActionWave.lean",
+        "symbols": [
+          "ClassicalActionWave.Derivation",
+          "ClassicalActionWave.schrodingerResidual",
+          "ClassicalActionWave.hamiltonJacobiResidual",
+          "ClassicalActionWave.continuityResidual",
+          "ClassicalActionWave.residual_identity",
+          "ClassicalActionWave.schrodinger_iff_amplitude_flat",
+          "ClassicalActionWave.residual_under_classical_equations",
+          "ClassicalActionWave.schrodingerResidual3",
+          "ClassicalActionWave.hamiltonJacobiResidual3",
+          "ClassicalActionWave.continuityResidual3",
+          "ClassicalActionWave.residual_identity3",
+          "ClassicalActionWave.schrodinger_iff_amplitude_harmonic3",
+          "ClassicalActionWave.residual_add",
+          "ClassicalActionWave.residual_sum",
+          "ClassicalActionWave.branch_sum_solves"
+        ]
+      },
+      "sha256": "70bf7f6a7518b65fc6172f0e36d0a12af202e551925395a574eed03358779020"
+    },
+    {
+      "bytes": 3236,
+      "original_paths": [
+        "lean4/ClassicalActionWave.contract.score.yaml#classical-action-wave-2026-11-11-lean-9-theorems-review"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/ClassicalActionWave.lean\",\n    \"sha256\": \"bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb\"\n  },\n  \"boundaries\": [\n    \"Commutative ring, derivations, phase-factor derivative law and constant mass are supplied hypotheses; exp, real functions and limits are not constructed. No vector potential, no metric M(x). The concrete counterexamples to the source's Lemma 3.1 are SymPy witnesses, not Lean theorems.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:classical-action-wave:lean4\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ClassicalActionWave.lean\",\n      \"sha256\": \"bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb\"\n    },\n    {\n      \"path\": \"evidence/classical_action_wave/verification.json\",\n      \"sha256\": \"29fefa0c723e1c2d94b57a05c67b829e60adf80c48092e2364f2447e9c316bfa\"\n    },\n    {\n      \"path\": \"evidence/classical_action_wave/checks/classical_action_wave_check.py\",\n      \"sha256\": \"ae425ddd012839ffcab8ef292b65666ccdedea940ad333093366a96821f48a5a\"\n    },\n    {\n      \"path\": \"dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md\",\n      \"sha256\": \"7c0e0f26539e096e4a79821e7128633449b7c9a7c28aba7e673122ddef0f381a\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Proves the exact Schrodinger residual identity a*S[aE] = E*(i h C - a^2 H + h^2 m^-1 a Lap a) in one and three dimensions, the exactness criterion (Schrodinger iff Lap a = 0 under the Hamilton-Jacobi and continuity equations), and additivity over finite branch sums, with exactness of a finite sum equivalent to the branch residuals summing to zero.\",\n    \"All 9 audited theorems compile with Lean core only (no Mathlib), zero sorry and no warnings, and depend only on propext, Classical.choice and Quot.sound.\",\n    \"AuthorityEffect is None.\"\n  ],\n  \"purpose\": \"Formalize the exact Schrodinger residual of the classical-action wave sqrt(rho) exp(i phi/hbar) of Lohmiller and Slotine (Proc. R. Soc. A 482: 20250413), locating the term their Lemma 3.1 drops.\",\n  \"role\": \"Exact kernel-checked Lean 4 theorem module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb\",\n  \"subject\": \"lean4/ClassicalActionWave.lean\",\n  \"symbols\": [\n    \"ClassicalActionWave.Derivation\",\n    \"ClassicalActionWave.schrodingerResidual\",\n    \"ClassicalActionWave.hamiltonJacobiResidual\",\n    \"ClassicalActionWave.continuityResidual\",\n    \"ClassicalActionWave.residual_identity\",\n    \"ClassicalActionWave.schrodinger_iff_amplitude_flat\",\n    \"ClassicalActionWave.residual_under_classical_equations\",\n    \"ClassicalActionWave.schrodingerResidual3\",\n    \"ClassicalActionWave.hamiltonJacobiResidual3\",\n    \"ClassicalActionWave.continuityResidual3\",\n    \"ClassicalActionWave.residual_identity3\",\n    \"ClassicalActionWave.schrodinger_iff_amplitude_harmonic3\",\n    \"ClassicalActionWave.residual_add\",\n    \"ClassicalActionWave.residual_sum\",\n    \"ClassicalActionWave.branch_sum_solves\",\n    \"ClassicalActionWave.branch_sum_solves_iff\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/ClassicalActionWave.lean",
+          "sha256": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb"
+        },
+        "boundaries": [
+          "Commutative ring, derivations, phase-factor derivative law and constant mass are supplied hypotheses; exp, real functions and limits are not constructed. No vector potential, no metric M(x). The concrete counterexamples to the source's Lemma 3.1 are SymPy witnesses, not Lean theorems."
+        ],
+        "contract_urn": "urn:tfqm:classical-action-wave:lean4",
+        "evidence": [
+          {
+            "path": "lean4/ClassicalActionWave.lean",
+            "sha256": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb"
+          },
+          {
+            "path": "evidence/classical_action_wave/verification.json",
+            "sha256": "29fefa0c723e1c2d94b57a05c67b829e60adf80c48092e2364f2447e9c316bfa"
+          },
+          {
+            "path": "evidence/classical_action_wave/checks/classical_action_wave_check.py",
+            "sha256": "ae425ddd012839ffcab8ef292b65666ccdedea940ad333093366a96821f48a5a"
+          },
+          {
+            "path": "dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md",
+            "sha256": "7c0e0f26539e096e4a79821e7128633449b7c9a7c28aba7e673122ddef0f381a"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Proves the exact Schrodinger residual identity a*S[aE] = E*(i h C - a^2 H + h^2 m^-1 a Lap a) in one and three dimensions, the exactness criterion (Schrodinger iff Lap a = 0 under the Hamilton-Jacobi and continuity equations), and additivity over finite branch sums, with exactness of a finite sum equivalent to the branch residuals summing to zero.",
+          "All 9 audited theorems compile with Lean core only (no Mathlib), zero sorry and no warnings, and depend only on propext, Classical.choice and Quot.sound.",
+          "AuthorityEffect is None."
+        ],
+        "purpose": "Formalize the exact Schrodinger residual of the classical-action wave sqrt(rho) exp(i phi/hbar) of Lohmiller and Slotine (Proc. R. Soc. A 482: 20250413), locating the term their Lemma 3.1 drops.",
+        "role": "Exact kernel-checked Lean 4 theorem module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb",
+        "subject": "lean4/ClassicalActionWave.lean",
+        "symbols": [
+          "ClassicalActionWave.Derivation",
+          "ClassicalActionWave.schrodingerResidual",
+          "ClassicalActionWave.hamiltonJacobiResidual",
+          "ClassicalActionWave.continuityResidual",
+          "ClassicalActionWave.residual_identity",
+          "ClassicalActionWave.schrodinger_iff_amplitude_flat",
+          "ClassicalActionWave.residual_under_classical_equations",
+          "ClassicalActionWave.schrodingerResidual3",
+          "ClassicalActionWave.hamiltonJacobiResidual3",
+          "ClassicalActionWave.continuityResidual3",
+          "ClassicalActionWave.residual_identity3",
+          "ClassicalActionWave.schrodinger_iff_amplitude_harmonic3",
+          "ClassicalActionWave.residual_add",
+          "ClassicalActionWave.residual_sum",
+          "ClassicalActionWave.branch_sum_solves",
+          "ClassicalActionWave.branch_sum_solves_iff"
+        ]
+      },
+      "sha256": "b259fd18002d52d9fa3497ae4ae452e0edf1df74dcdd2918ff510afefb12a9bd"
+    }
+  ],
+  "current_contract": "b259fd18002d52d9fa3497ae4ae452e0edf1df74dcdd2918ff510afefb12a9bd",
+  "current_scoring": "a3aa6e357bf8a3e31d11cf527b3be856de66995a927a3327a4cca86da55fb561",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 3040,
+      "original_paths": [
+        "lean4/ClassicalActionWave.contract.score.yaml#classical-action-wave-2026-11-11-lean-8-theorems"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/ClassicalActionWave.lean\",\n    \"sha256\": \"939a7df9e6b88bbee75baf9ef7ea03498497d006c14073b9f8b8627c498b4018\"\n  },\n  \"assessment_id\": \"classical-action-wave-2026-11-11-lean-8-theorems\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Exact source identity and all 8 audited theorem declarations are bound to DAG nodes CAW-SCHRODINGER-RESIDUAL-IDENTITY, CAW-EXACTNESS-IFF-HARMONIC-AMPLITUDE and CAW-BRANCH-SUM-OF-EXACT-BRANCHES (TFQ-2623, TFQ-2624, TFQ-2626) with AuthorityEffect None.\",\n    \"G2\": \"Exact ring-identity proofs (Lean core grind) paired with an exact SymPy check of the same identity on arbitrary functions in evidence/classical_action_wave/checks.\",\n    \"G3\": \"Direct lean compilation of the module and per-theorem #print axioms audit of 8 theorems admit only propext, Classical.choice and Quot.sound, with 0 sorry and no warnings; comparator contracts in lean4/contract (group 5).\",\n    \"G4\": \"Theorem elaboration, axiom reports and the SymPy report recorded in evidence/classical_action_wave/verification.json by evidence/classical_action_wave/verify.py.\",\n    \"G5\": \"About 230-line formalization; every supplied structure (ring, derivations, phase law, inverses) is a named hypothesis, and the module docstring states what is supplied and what is derived.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T05:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ClassicalActionWave.lean\",\n      \"sha256\": \"939a7df9e6b88bbee75baf9ef7ea03498497d006c14073b9f8b8627c498b4018\"\n    },\n    {\n      \"path\": \"evidence/classical_action_wave/verification.json\",\n      \"sha256\": \"de3a42a17b457a44597b7642d5fb446817128fe9413f66cbe803d298e5bec7f3\"\n    },\n    {\n      \"path\": \"evidence/classical_action_wave/checks/classical_action_wave_check.py\",\n      \"sha256\": \"84549d8d0d9a7399b408814f372c1c19c85a11b8552f3af8e0a6ee3349420446\"\n    },\n    {\n      \"path\": \"dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md\",\n      \"sha256\": \"05dc051c4aa471b82e91869b36c1d79765f264dd029c6ca8989a2570887a4726\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Kernel-checked Lean 4 development with 8 per-declaration axiom audits recorded in evidence/classical_action_wave/verification.json and cross-checked by an exact SymPy replay.\",\n  \"open_higher_grade_findings\": [\n    \"Ring, derivations and phase-factor law remain supplied hypotheses; no real-analysis instance or concrete counterexample in Lean.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/ClassicalActionWave.lean",
+          "sha256": "939a7df9e6b88bbee75baf9ef7ea03498497d006c14073b9f8b8627c498b4018"
+        },
+        "assessment_id": "classical-action-wave-2026-11-11-lean-8-theorems",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Exact source identity and all 8 audited theorem declarations are bound to DAG nodes CAW-SCHRODINGER-RESIDUAL-IDENTITY, CAW-EXACTNESS-IFF-HARMONIC-AMPLITUDE and CAW-BRANCH-SUM-OF-EXACT-BRANCHES (TFQ-2623, TFQ-2624, TFQ-2626) with AuthorityEffect None.",
+          "G2": "Exact ring-identity proofs (Lean core grind) paired with an exact SymPy check of the same identity on arbitrary functions in evidence/classical_action_wave/checks.",
+          "G3": "Direct lean compilation of the module and per-theorem #print axioms audit of 8 theorems admit only propext, Classical.choice and Quot.sound, with 0 sorry and no warnings; comparator contracts in lean4/contract (group 5).",
+          "G4": "Theorem elaboration, axiom reports and the SymPy report recorded in evidence/classical_action_wave/verification.json by evidence/classical_action_wave/verify.py.",
+          "G5": "About 230-line formalization; every supplied structure (ring, derivations, phase law, inverses) is a named hypothesis, and the module docstring states what is supplied and what is derived."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T05:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/ClassicalActionWave.lean",
+            "sha256": "939a7df9e6b88bbee75baf9ef7ea03498497d006c14073b9f8b8627c498b4018"
+          },
+          {
+            "path": "evidence/classical_action_wave/verification.json",
+            "sha256": "de3a42a17b457a44597b7642d5fb446817128fe9413f66cbe803d298e5bec7f3"
+          },
+          {
+            "path": "evidence/classical_action_wave/checks/classical_action_wave_check.py",
+            "sha256": "84549d8d0d9a7399b408814f372c1c19c85a11b8552f3af8e0a6ee3349420446"
+          },
+          {
+            "path": "dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md",
+            "sha256": "05dc051c4aa471b82e91869b36c1d79765f264dd029c6ca8989a2570887a4726"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Kernel-checked Lean 4 development with 8 per-declaration axiom audits recorded in evidence/classical_action_wave/verification.json and cross-checked by an exact SymPy replay.",
+        "open_higher_grade_findings": [
+          "Ring, derivations and phase-factor law remain supplied hypotheses; no real-analysis instance or concrete counterexample in Lean."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "ff23a144205390cd37c6e221f9639d1b8cb85c0cd9ffde565bc24ec202ff7a6c"
+    },
+    {
+      "bytes": 3043,
+      "original_paths": [
+        "lean4/ClassicalActionWave.contract.score.yaml#classical-action-wave-2026-11-11-lean-8-theorems-r2"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/ClassicalActionWave.lean\",\n    \"sha256\": \"939a7df9e6b88bbee75baf9ef7ea03498497d006c14073b9f8b8627c498b4018\"\n  },\n  \"assessment_id\": \"classical-action-wave-2026-11-11-lean-8-theorems-r2\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Exact source identity and all 8 audited theorem declarations are bound to DAG nodes CAW-SCHRODINGER-RESIDUAL-IDENTITY, CAW-EXACTNESS-IFF-HARMONIC-AMPLITUDE and CAW-BRANCH-SUM-OF-EXACT-BRANCHES (TFQ-2623, TFQ-2624, TFQ-2626) with AuthorityEffect None.\",\n    \"G2\": \"Exact ring-identity proofs (Lean core grind) paired with an exact SymPy check of the same identity on arbitrary functions in evidence/classical_action_wave/checks.\",\n    \"G3\": \"Direct lean compilation of the module and per-theorem #print axioms audit of 8 theorems admit only propext, Classical.choice and Quot.sound, with 0 sorry and no warnings; comparator contracts in lean4/contract (group 5).\",\n    \"G4\": \"Theorem elaboration, axiom reports and the SymPy report recorded in evidence/classical_action_wave/verification.json by evidence/classical_action_wave/verify.py.\",\n    \"G5\": \"About 230-line formalization; every supplied structure (ring, derivations, phase law, inverses) is a named hypothesis, and the module docstring states what is supplied and what is derived.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T05:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ClassicalActionWave.lean\",\n      \"sha256\": \"939a7df9e6b88bbee75baf9ef7ea03498497d006c14073b9f8b8627c498b4018\"\n    },\n    {\n      \"path\": \"evidence/classical_action_wave/verification.json\",\n      \"sha256\": \"9fb4c019c33be4d4b76bd172ee44e25923d1b6bd471d1b3d5fc474c8d1d30a93\"\n    },\n    {\n      \"path\": \"evidence/classical_action_wave/checks/classical_action_wave_check.py\",\n      \"sha256\": \"84549d8d0d9a7399b408814f372c1c19c85a11b8552f3af8e0a6ee3349420446\"\n    },\n    {\n      \"path\": \"dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md\",\n      \"sha256\": \"05dc051c4aa471b82e91869b36c1d79765f264dd029c6ca8989a2570887a4726\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Kernel-checked Lean 4 development with 8 per-declaration axiom audits recorded in evidence/classical_action_wave/verification.json and cross-checked by an exact SymPy replay.\",\n  \"open_higher_grade_findings\": [\n    \"Ring, derivations and phase-factor law remain supplied hypotheses; no real-analysis instance or concrete counterexample in Lean.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/ClassicalActionWave.lean",
+          "sha256": "939a7df9e6b88bbee75baf9ef7ea03498497d006c14073b9f8b8627c498b4018"
+        },
+        "assessment_id": "classical-action-wave-2026-11-11-lean-8-theorems-r2",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Exact source identity and all 8 audited theorem declarations are bound to DAG nodes CAW-SCHRODINGER-RESIDUAL-IDENTITY, CAW-EXACTNESS-IFF-HARMONIC-AMPLITUDE and CAW-BRANCH-SUM-OF-EXACT-BRANCHES (TFQ-2623, TFQ-2624, TFQ-2626) with AuthorityEffect None.",
+          "G2": "Exact ring-identity proofs (Lean core grind) paired with an exact SymPy check of the same identity on arbitrary functions in evidence/classical_action_wave/checks.",
+          "G3": "Direct lean compilation of the module and per-theorem #print axioms audit of 8 theorems admit only propext, Classical.choice and Quot.sound, with 0 sorry and no warnings; comparator contracts in lean4/contract (group 5).",
+          "G4": "Theorem elaboration, axiom reports and the SymPy report recorded in evidence/classical_action_wave/verification.json by evidence/classical_action_wave/verify.py.",
+          "G5": "About 230-line formalization; every supplied structure (ring, derivations, phase law, inverses) is a named hypothesis, and the module docstring states what is supplied and what is derived."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T05:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/ClassicalActionWave.lean",
+            "sha256": "939a7df9e6b88bbee75baf9ef7ea03498497d006c14073b9f8b8627c498b4018"
+          },
+          {
+            "path": "evidence/classical_action_wave/verification.json",
+            "sha256": "9fb4c019c33be4d4b76bd172ee44e25923d1b6bd471d1b3d5fc474c8d1d30a93"
+          },
+          {
+            "path": "evidence/classical_action_wave/checks/classical_action_wave_check.py",
+            "sha256": "84549d8d0d9a7399b408814f372c1c19c85a11b8552f3af8e0a6ee3349420446"
+          },
+          {
+            "path": "dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md",
+            "sha256": "05dc051c4aa471b82e91869b36c1d79765f264dd029c6ca8989a2570887a4726"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Kernel-checked Lean 4 development with 8 per-declaration axiom audits recorded in evidence/classical_action_wave/verification.json and cross-checked by an exact SymPy replay.",
+        "open_higher_grade_findings": [
+          "Ring, derivations and phase-factor law remain supplied hypotheses; no real-analysis instance or concrete counterexample in Lean."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "a661a120a4a5ca6e1caed46bdbff4c5dcf4fb4afeb0abf0edc7142c343e856d3"
+    },
+    {
+      "bytes": 3047,
+      "original_paths": [
+        "lean4/ClassicalActionWave.contract.score.yaml#classical-action-wave-2026-11-11-lean-9-theorems-review"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/ClassicalActionWave.lean\",\n    \"sha256\": \"bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb\"\n  },\n  \"assessment_id\": \"classical-action-wave-2026-11-11-lean-9-theorems-review\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Exact source identity and all 9 audited theorem declarations are bound to DAG nodes CAW-SCHRODINGER-RESIDUAL-IDENTITY, CAW-EXACTNESS-IFF-HARMONIC-AMPLITUDE and CAW-BRANCH-SUM-OF-EXACT-BRANCHES (TFQ-2623, TFQ-2624, TFQ-2626) with AuthorityEffect None.\",\n    \"G2\": \"Exact ring-identity proofs (Lean core grind) paired with an exact SymPy check of the same identity on arbitrary functions in evidence/classical_action_wave/checks.\",\n    \"G3\": \"Direct lean compilation of the module and per-theorem #print axioms audit of 9 theorems admit only propext, Classical.choice and Quot.sound, with 0 sorry and no warnings; comparator contracts in lean4/contract (group 5).\",\n    \"G4\": \"Theorem elaboration, axiom reports and the SymPy report recorded in evidence/classical_action_wave/verification.json by evidence/classical_action_wave/verify.py.\",\n    \"G5\": \"About 245-line formalization; every supplied structure (ring, derivations, phase law, inverses) is a named hypothesis, and the module docstring states what is supplied and what is derived.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-11T05:30:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/ClassicalActionWave.lean\",\n      \"sha256\": \"bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb\"\n    },\n    {\n      \"path\": \"evidence/classical_action_wave/verification.json\",\n      \"sha256\": \"29fefa0c723e1c2d94b57a05c67b829e60adf80c48092e2364f2447e9c316bfa\"\n    },\n    {\n      \"path\": \"evidence/classical_action_wave/checks/classical_action_wave_check.py\",\n      \"sha256\": \"ae425ddd012839ffcab8ef292b65666ccdedea940ad333093366a96821f48a5a\"\n    },\n    {\n      \"path\": \"dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md\",\n      \"sha256\": \"7c0e0f26539e096e4a79821e7128633449b7c9a7c28aba7e673122ddef0f381a\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Kernel-checked Lean 4 development with 9 per-declaration axiom audits recorded in evidence/classical_action_wave/verification.json and cross-checked by an exact SymPy replay.\",\n  \"open_higher_grade_findings\": [\n    \"Ring, derivations and phase-factor law remain supplied hypotheses; no real-analysis instance or concrete counterexample in Lean.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/ClassicalActionWave.lean",
+          "sha256": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb"
+        },
+        "assessment_id": "classical-action-wave-2026-11-11-lean-9-theorems-review",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Exact source identity and all 9 audited theorem declarations are bound to DAG nodes CAW-SCHRODINGER-RESIDUAL-IDENTITY, CAW-EXACTNESS-IFF-HARMONIC-AMPLITUDE and CAW-BRANCH-SUM-OF-EXACT-BRANCHES (TFQ-2623, TFQ-2624, TFQ-2626) with AuthorityEffect None.",
+          "G2": "Exact ring-identity proofs (Lean core grind) paired with an exact SymPy check of the same identity on arbitrary functions in evidence/classical_action_wave/checks.",
+          "G3": "Direct lean compilation of the module and per-theorem #print axioms audit of 9 theorems admit only propext, Classical.choice and Quot.sound, with 0 sorry and no warnings; comparator contracts in lean4/contract (group 5).",
+          "G4": "Theorem elaboration, axiom reports and the SymPy report recorded in evidence/classical_action_wave/verification.json by evidence/classical_action_wave/verify.py.",
+          "G5": "About 245-line formalization; every supplied structure (ring, derivations, phase law, inverses) is a named hypothesis, and the module docstring states what is supplied and what is derived."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-11T05:30:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/ClassicalActionWave.lean",
+            "sha256": "bb70b0e2b5422e376cbcb29a6219c880adbbb6e3a207cc3d3ae9300ff2dc6afb"
+          },
+          {
+            "path": "evidence/classical_action_wave/verification.json",
+            "sha256": "29fefa0c723e1c2d94b57a05c67b829e60adf80c48092e2364f2447e9c316bfa"
+          },
+          {
+            "path": "evidence/classical_action_wave/checks/classical_action_wave_check.py",
+            "sha256": "ae425ddd012839ffcab8ef292b65666ccdedea940ad333093366a96821f48a5a"
+          },
+          {
+            "path": "dag/derivations/20_continuum_interface/tfq_2622_classical_action_waves_lohmiller_slotine_2026.md",
+            "sha256": "7c0e0f26539e096e4a79821e7128633449b7c9a7c28aba7e673122ddef0f381a"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Kernel-checked Lean 4 development with 9 per-declaration axiom audits recorded in evidence/classical_action_wave/verification.json and cross-checked by an exact SymPy replay.",
+        "open_higher_grade_findings": [
+          "Ring, derivations and phase-factor law remain supplied hypotheses; no real-analysis instance or concrete counterexample in Lean."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "a3aa6e357bf8a3e31d11cf527b3be856de66995a927a3327a4cca86da55fb561"
+    }
+  ]
+}

@@ -1,18 +1,18 @@
 # Specification: Quantum Deliberation & Density Geometry (`SPEC-OE-WOLAND-RUST-005`)
 
 **Triage Label:** `ready-for-agent`  
-**Parent Epic:** [`EPIC-OE-WOLAND-RUST-005`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine_product_planning_office/plans/epics/woland_epics/epic_oe_woland_rust_005_quantum_deliberation_and_density_geometry_plan.md)  
+**Parent Epic:** [`EPIC-OE-WOLAND-RUST-005`](epic_oe_woland_rust_005_quantum_deliberation_and_density_geometry_plan.md)  
 **Status:** `READY_FOR_IMPLEMENTATION`  
 **AuthorityEffect:** `None`  
 **Council Governance:** `L3_logos_techne`  
-**Author / Builder:** [`techne-code-soviet-builder`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/.agents/skills/techne-code-soviet-builder/SKILL.md) (Lev Landau Theoretical Minimum Style)  
-**Target Crates:** [`omega_quantum_physics`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_quantum_physics), [`omega_majorana`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_majorana), [`omega_measurement`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_measurement), [`omega_q`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_q), [`omega_mub`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_mub), [`omega_general_relativity`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_general_relativity), [`omega_engines`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates_rs/omega_engines)  
+**Author / Builder:** `anomalon:.agents/skills/techne-code-soviet-builder/SKILL.md` (Lev Landau Theoretical Minimum Style)  
+**Target Crates:** `anomalon:omega_engine/crates_rs/omega_quantum_physics`, `anomalon:omega_engine/crates_rs/omega_majorana`, `anomalon:omega_engine/crates_rs/omega_measurement`, `anomalon:omega_engine/crates_rs/omega_q`, `anomalon:omega_engine/crates_rs/omega_mub`, `anomalon:omega_engine/crates_rs/omega_general_relativity`, `anomalon:omega_engine/crates_rs/omega_engines`  
 
 ---
 
 ## Problem Statement
 
-Quantum deliberation and density matrix geometry in Python ([`omega_engine/crates/quantum_physics/`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates/quantum_physics), [`omega_engine/crates/majorana/`](file:///c:/Users/a343o/source/repos/anomalonpy-worktree/omega_engine/crates/majorana)) model multi-agent uncertainty and non-commutative belief pooling. The Python implementation suffers from:
+Quantum deliberation and density matrix geometry in Python (`omega_engine/crates/quantum_physics/` (`anomalon:omega_engine/crates/quantum_physics`), `omega_engine/crates/majorana/` (`anomalon:omega_engine/crates/majorana`)) model multi-agent uncertainty and non-commutative belief pooling. The Python implementation suffers from:
 
 1. **External C-Library / NumPy Overheads**: Heavy cross-language boundary marshalling for small matrix operations ($N \le 16$).
 2. **Positivity & Trace Invariant Drifts**: Numerical inaccuracies leading to negative eigenvalues or $\text{Tr}(\rho) \ne 1$, corrupting von Neumann entropy calculations $S(\rho) = -\text{Tr}(\rho \log \rho)$.
@@ -35,7 +35,7 @@ $$\text{Agent Belief } |\psi_k\rangle, p_k \xrightarrow{\text{Density Matrix}} \
 
 ## User Stories
 
-1. As a Deliberation Coordinator, I want density matrices with guaranteed positivity and unit trace, so that belief pooling entropy is mathematically valid.
+1. As a Deliberation Coordinator, I want density matrices with enforced positivity and unit trace, so that belief pooling entropy is mathematically valid.
 2. As a Security Auditor, I want deterministic PRNG seed injection for POVM measurement collapse, so that deliberation bouts are 100% reproducible.
 3. As a Topological Physicist, I want verified Majorana non-abelian braiding matrices, so that quantum state manipulation preserves topological invariants.
 4. As a Soviet Builder, I want exact negative control test matrices with verified mutation sensitivity and $\ge 91\%$ test coverage.

@@ -1,12 +1,12 @@
 # What a signed prime sum detects
 
-**Statement** For the Gaussian-centered von Mangoldt sum $D$ at modulus one, its least exponential growth rate as $u\to+\infty$ equals $\sup_\rho\Re\rho-1/2$, where $\rho$ ranges over the nontrivial zeros of $\zeta$. In particular, RH is equivalent to boundedness of this particular $D$ on $[0,\infty)$.
+**Statement** For the Gaussian-centered von Mangoldt sum $D$ at modulus one, its least exponential growth rate as $u\to+\infty$ equals $\sup_\rho\Re\rho-1/2$, where $\rho$ ranges over the nontrivial zeros of $\zeta$. The checked Alpöge–Sernau theorem sets this exponent to zero and the endpoint estimate gives boundedness on $[0,\infty)$.
 
-**Holds On (Terms)** Use the genuine von Mangoldt weights at every prime power, the Gaussian and continuous centering below, and the classical continuation, functional equation and zero counting estimates for the Riemann zeta function. All growth estimates here use an unbounded range of real cutoffs.
+**Holds On (Terms)** Use the genuine von Mangoldt weights at every prime power, the Gaussian and continuous centering below, and the classical continuation, functional equation and zero counting estimates for the Riemann zeta function. To evaluate the exponent we use the checked zeta critical-line theorem. All growth estimates here use an unbounded range of real cutoffs. [Checked theorem and terms](../../../../../experiments/riemann_hypo/docs/grh-replay.md)
 
 **Discharges / Extends** The sharp dyadic transform in the submitted paper detects every strip zero. Gaussian smoothing gives an absolutely convergent sum over the zeros and identifies the endpoint growth rate. It also makes estimates from shrinking classical zero-free regions stronger than direct transfer of the sharp prime number theorem error.
 
-**Counterexamples / Excluded Scope** The signed arithmetic estimate that would force that rate to be zero is open. The finite divisor probes, preserved determinants and translation-invariant pairings discussed below can each hold while their proposed conclusion fails.
+**Counterexamples / Excluded Scope** A direct derivation from the prime weights without the external critical-line theorem remains open in this project. The finite divisor probes, preserved determinants and translation-invariant pairings discussed below can each hold while their proposed conclusion fails.
 
 **Lean / Rust / Receipt Pointers** These are proofs in prose. The finite rival and the quotient-height construction have their own source receipts. The receipt for the ANA-001 archive covers the staged arithmetic suite. [Finite rival](../../../../../experiments/riemann_hypo/docs/grh-projection/paragraph_compression/GRH6_RESIDUAL.md) · [Quotient height](../../../../../experiments/riemann_hypo/docs/grh-projection/quotient-height.md) · [Suite scope](../paper_claim_ledger.md)
 
@@ -56,9 +56,23 @@ $$
  \min\{\alpha\in\mathbb R:D(u)=O(e^{\alpha u})\text{ as }u\to+\infty\}
  =\Theta-\tfrac12.
 $$
-By reflection of the zeros, each of the following is equivalent to RH: $D(u)=O(1)$, and $D(u)=O_\varepsilon(e^{\varepsilon u})$ for every $\varepsilon>0$. The equivalence does not give the arithmetic bound in either formulation.
+By reflection of the zeros, each of the following is equivalent to RH: $D(u)=O(1)$, and $D(u)=O_\varepsilon(e^{\varepsilon u})$ for every $\varepsilon>0$. We can now use the forward implication with the checked theorem.
 
-### Two unconditional estimates and what they use
+### Consequences on every window
+
+Alpöge’s theorem, in the compact proof checked in the replay, gives $w_\rho=i\gamma$ for every nontrivial zero. The sum in §2 is therefore bounded in absolute value by $\sum_\rho m_\rho e^{-\gamma^2}$, independently of $u$. Including the uniform contour remainder gives $D(u)=O(1)$ on $[0,\infty)$. [Rust kernel receipt](../../../../../experiments/riemann_hypo/docs/grh-rust-replay.json)
+
+For the discretely centered sum $S(u)=\sum_{n\ge1}(\Lambda(n)-1)n^{-1/2}G(u-\log n)$, the sum–integral comparison gives $S(u)-D(u)=O(e^{-u/2})$ for $u\ge1$, and both $S$ and $D$ are bounded on $[0,1]$. If $A_N$ is the nonnegative diagonal and $T_N=\sum_{h\ge1}T_N(h)$ the full signed off-diagonal in $\int_N^{N+1} S(u)^2\,du$, then for **every** integer window $N\ge0$,
+$$
+0\le A_N+T_N=O(1),\qquad T_N=-A_N+O(1).
+$$
+The prime number theorem gives $A_N/N\to 1/\sqrt{8\pi}$ for this unit window and this normalization of $G$. Consequently $T_N/N\to-1/\sqrt{8\pi}$ on the checked critical-line input. The signed off-diagonal cancels the linear diagonal to within a bounded remainder.
+
+Fugu's short-shift refinement uses $|T_N(h)|\le2A_N$. For fixed $0<\delta<1/2$ and $B_N=e^{(1-2\delta)N}$, taking $H_N=\lfloor B_N/(4A_N)\rfloor$ bounds the absolute short-shift sum by $B_N/2$. The far tail $h>L_N=e^{N+20\sqrt N}$ costs $O(e^{-2N})$. Subtracting these two ranges from the full signed sum gives $\sum_{H_N<h\le L_N}T_N(h)\le B_N/2-A_N+O(1)$ for all sufficiently large $N$. [Window identity](../../../../../experiments/riemann_hypo/docs/grh-fugu-attempt1/unit_window_prime_pairs.md) · [Diagonal asymptotic and shift bounds](../../../../../experiments/riemann_hypo/docs/grh-fugu-attempt2/signed_shift_ranges.md)
+
+The divisor-law inversion writes $Y(u)=D(u)+\gamma_E G(u)$ as a sum of $\mu(d)R(u-\log d)/\sqrt d$, with $R$ the forcing function defined in the linked derivation. The entire contribution from $|\log d-u|>20\sqrt u$ is $O(e^{-2u})$ in absolute value for all sufficiently large $u$, and the central sum is bounded on every compact prefix $0\le u\le u_0$. Thus the central signed sum equals $Y(u)+O(e^{-2u})=O(1)$ pointwise for every $u\ge0$, and its squared integral is $O(1)$ on every integer window $N\ge0$. [Divisor identity and tail estimate](../../../../../experiments/riemann_hypo/docs/grh-fugu-attempt2/divisor_law_inversion.md)
+
+### Estimates from classical shrinking zero-free regions
 
 Integration by parts against $d(\psi(e^t)-e^t)$ gives the signed identity
 $$
@@ -112,6 +126,6 @@ For a primitive Dirichlet character, the completed Weil form includes the archim
 
 For a character induced by a primitive $\chi^*$ the extra factors have the form $1-\chi^*(p)p^{-s}$ at omitted primes with $\chi^*(p)\ne0$. Their zeros have real part zero. For primitive characters the functional equation relates $\chi^*$ at $s$ to $\bar\chi^*$ at $1-s$, and complex conjugation returns the reflected zero $1-\bar\rho$ to the original character. Modulus one uses $\zeta$, including its pole at 1. The exponent calculation in §2 is for this modulus alone.
 
-**Open arithmetic step.** Prove directly from the genuine weights that $D(u)=O_\varepsilon(e^{\varepsilon u})$ for every $\varepsilon>0$ and all sufficiently large $u$. A first fixed exponent below $1/2$ would already give a fixed zero-free strip. The tail identity, contour shift and conditional energy arguments above establish exactly which inference would need a new estimate.
+**Independent proof question.** Can the genuine weights yield a direct estimate for $D$ without the critical-line theorem? The two localized sums describe possible routes to a second proof. The checked theorem already gives the uniform bounds above.
 
 **Provenance.** The original submission records the author’s sharp-cutoff derivation, the external consultation on Weil positivity and the finite numerical runs. This appendix incorporates the subsequent modulus-one Gaussian and Vaughan reviews. The analytic arguments above apply for unbounded cutoffs and have been reviewed in prose. [Submitted account at its original revision](https://github.com/dbccpage/omega_codex/blob/9c7c65cc35779f69d19d5afb276ac120a265c2ba/atlas/papers/000_anomalon_cosmos/ANA-001_sn/paper.md)

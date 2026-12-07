@@ -1,0 +1,307 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/BornGaussianRationalExtensionObstruction.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/BornGaussianRationalExtensionObstruction.lean",
+      "sha256": "aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33"
+    },
+    "boundaries": [
+      "General signed quadratic rigidity",
+      "General nonnegative quadratic rigidity"
+    ],
+    "contract_urn": "urn:tfqm:fq-gleason-qi3:borngaussianrationalextensionobstruction:l4d",
+    "evidence": [
+      {
+        "path": "evidence/lean_receipts/fq_gleason_qi3_assessment.json",
+        "sha256": "8950df08d718f687c5e8ba4b1bcf15e7b1a98d2b9bc4609abdf42c24c219e918"
+      },
+      {
+        "path": "evidence/lean_receipts/campaign_fq-gleason-qi3-frame-functions_lean_replay.json",
+        "sha256": "1405ac5deb39a9733df9e2a2b2950a985f6e9b2943b47ac670c46ff689c07bff"
+      },
+      {
+        "path": "evidence/lean_receipts/fq_gleason_qi3_validation.json",
+        "sha256": "db77a1ea905535c8b9fb12d80f6e53025338a2fad119bf066ddd1ad8a0451d7f"
+      },
+      {
+        "path": "dag/derivations/independent/fq-gleason-qi3-frame-functions.md",
+        "sha256": "b6f75235ab2f1d2a66a7ef925d09cb43beb284762f446208ae4a682117e4b0ef"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      }
+    ],
+    "owned_invariants": [
+      "The specified exotic rational-real ray function has no extension to a normalized Gaussian-rational frame function, even with signed rational values.",
+      "Every statement is limited to its explicit carrier and hypotheses; the broad classification target remains scoped to its declared DAG status with AuthorityEffect None."
+    ],
+    "purpose": "The specified exotic rational-real ray function has no extension to a normalized Gaussian-rational frame function, even with signed rational values.",
+    "role": "Exact kernel-checked Lean proof module",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33",
+    "subject": "lean4/BornGaussianRationalExtensionObstruction.lean",
+    "symbols": [
+      "BornFinite.GaussianExtension.no_prescribed_frame_function",
+      "BornFinite.GaussianExtension.no_exotic_extension"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 2013,
+      "original_paths": [
+        "lean4/BornGaussianRationalExtensionObstruction.contract.score.yaml#fq-gleason-qi3-20261028-borngaussianrationalextensionobstruction"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/BornGaussianRationalExtensionObstruction.lean\",\n    \"sha256\": \"aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33\"\n  },\n  \"boundaries\": [\n    \"General signed quadratic rigidity\",\n    \"General nonnegative quadratic rigidity\",\n    \"Production-level capability or repository acceptance\"\n  ],\n  \"contract_urn\": \"urn:tfqm:fq-gleason-qi3:borngaussianrationalextensionobstruction\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/fq_gleason_qi3_assessment.json\",\n      \"sha256\": \"63280afd3da4d54ac1528f1a4452a91eea5fc0432d00910d8563c645af7d10f5\"\n    },\n    {\n      \"path\": \"dag/research/campaign_fq-gleason-qi3-frame-functions_lean_replay.json\",\n      \"sha256\": \"87e059b9a0849439e5cefb84bbb59597d0777e6f2ad2a9c310fc3dd59bb76773\"\n    },\n    {\n      \"path\": \"dag/research/fq_gleason_qi3_validation.json\",\n      \"sha256\": \"bdac5a91b48aea469fa795c1c96d708c6a03c7a3b959e5b968687337b1969b32\"\n    },\n    {\n      \"path\": \"dag/derivations/independent/fq-gleason-qi3-frame-functions.md\",\n      \"sha256\": \"7bd2d063e88b4921a02925352ba3bd788820007d1a2a8cbc2fec5f48931ecf05\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"The specified exotic rational-real ray function has no extension to a normalized Gaussian-rational frame function, even with signed rational values.\",\n    \"Every statement is limited to its explicit carrier and hypotheses; the complete target remains OPEN.\"\n  ],\n  \"purpose\": \"The specified exotic rational-real ray function has no extension to a normalized Gaussian-rational frame function, even with signed rational values.\",\n  \"role\": \"Bounded exact Lean proof module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33\",\n  \"subject\": \"lean4/BornGaussianRationalExtensionObstruction.lean\",\n  \"symbols\": [\n    \"BornFinite.GaussianExtension.no_prescribed_frame_function\",\n    \"BornFinite.GaussianExtension.no_exotic_extension\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/BornGaussianRationalExtensionObstruction.lean",
+          "sha256": "aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33"
+        },
+        "boundaries": [
+          "General signed quadratic rigidity",
+          "General nonnegative quadratic rigidity",
+          "Production-level capability or repository acceptance"
+        ],
+        "contract_urn": "urn:tfqm:fq-gleason-qi3:borngaussianrationalextensionobstruction",
+        "evidence": [
+          {
+            "path": "dag/research/fq_gleason_qi3_assessment.json",
+            "sha256": "63280afd3da4d54ac1528f1a4452a91eea5fc0432d00910d8563c645af7d10f5"
+          },
+          {
+            "path": "dag/research/campaign_fq-gleason-qi3-frame-functions_lean_replay.json",
+            "sha256": "87e059b9a0849439e5cefb84bbb59597d0777e6f2ad2a9c310fc3dd59bb76773"
+          },
+          {
+            "path": "dag/research/fq_gleason_qi3_validation.json",
+            "sha256": "bdac5a91b48aea469fa795c1c96d708c6a03c7a3b959e5b968687337b1969b32"
+          },
+          {
+            "path": "dag/derivations/independent/fq-gleason-qi3-frame-functions.md",
+            "sha256": "7bd2d063e88b4921a02925352ba3bd788820007d1a2a8cbc2fec5f48931ecf05"
+          }
+        ],
+        "owned_invariants": [
+          "The specified exotic rational-real ray function has no extension to a normalized Gaussian-rational frame function, even with signed rational values.",
+          "Every statement is limited to its explicit carrier and hypotheses; the complete target remains OPEN."
+        ],
+        "purpose": "The specified exotic rational-real ray function has no extension to a normalized Gaussian-rational frame function, even with signed rational values.",
+        "role": "Bounded exact Lean proof module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33",
+        "subject": "lean4/BornGaussianRationalExtensionObstruction.lean",
+        "symbols": [
+          "BornFinite.GaussianExtension.no_prescribed_frame_function",
+          "BornFinite.GaussianExtension.no_exotic_extension"
+        ]
+      },
+      "sha256": "9464f0b83f54a5c18ac8060e430bb1f3b5773babfc59ebbcce8a43f7930ff5da"
+    },
+    {
+      "bytes": 2185,
+      "original_paths": [
+        "lean4/BornGaussianRationalExtensionObstruction.contract.score.yaml#fq-gleason-qi3-20261108-borngaussianrationalextensionobstruction-l4d"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/BornGaussianRationalExtensionObstruction.lean\",\n    \"sha256\": \"aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33\"\n  },\n  \"boundaries\": [\n    \"General signed quadratic rigidity\",\n    \"General nonnegative quadratic rigidity\"\n  ],\n  \"contract_urn\": \"urn:tfqm:fq-gleason-qi3:borngaussianrationalextensionobstruction:l4d\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/lean_receipts/fq_gleason_qi3_assessment.json\",\n      \"sha256\": \"8950df08d718f687c5e8ba4b1bcf15e7b1a98d2b9bc4609abdf42c24c219e918\"\n    },\n    {\n      \"path\": \"evidence/lean_receipts/campaign_fq-gleason-qi3-frame-functions_lean_replay.json\",\n      \"sha256\": \"1405ac5deb39a9733df9e2a2b2950a985f6e9b2943b47ac670c46ff689c07bff\"\n    },\n    {\n      \"path\": \"evidence/lean_receipts/fq_gleason_qi3_validation.json\",\n      \"sha256\": \"db77a1ea905535c8b9fb12d80f6e53025338a2fad119bf066ddd1ad8a0451d7f\"\n    },\n    {\n      \"path\": \"dag/derivations/independent/fq-gleason-qi3-frame-functions.md\",\n      \"sha256\": \"b6f75235ab2f1d2a66a7ef925d09cb43beb284762f446208ae4a682117e4b0ef\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"The specified exotic rational-real ray function has no extension to a normalized Gaussian-rational frame function, even with signed rational values.\",\n    \"Every statement is limited to its explicit carrier and hypotheses; the broad classification target remains scoped to its declared DAG status with AuthorityEffect None.\"\n  ],\n  \"purpose\": \"The specified exotic rational-real ray function has no extension to a normalized Gaussian-rational frame function, even with signed rational values.\",\n  \"role\": \"Exact kernel-checked Lean proof module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33\",\n  \"subject\": \"lean4/BornGaussianRationalExtensionObstruction.lean\",\n  \"symbols\": [\n    \"BornFinite.GaussianExtension.no_prescribed_frame_function\",\n    \"BornFinite.GaussianExtension.no_exotic_extension\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/BornGaussianRationalExtensionObstruction.lean",
+          "sha256": "aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33"
+        },
+        "boundaries": [
+          "General signed quadratic rigidity",
+          "General nonnegative quadratic rigidity"
+        ],
+        "contract_urn": "urn:tfqm:fq-gleason-qi3:borngaussianrationalextensionobstruction:l4d",
+        "evidence": [
+          {
+            "path": "evidence/lean_receipts/fq_gleason_qi3_assessment.json",
+            "sha256": "8950df08d718f687c5e8ba4b1bcf15e7b1a98d2b9bc4609abdf42c24c219e918"
+          },
+          {
+            "path": "evidence/lean_receipts/campaign_fq-gleason-qi3-frame-functions_lean_replay.json",
+            "sha256": "1405ac5deb39a9733df9e2a2b2950a985f6e9b2943b47ac670c46ff689c07bff"
+          },
+          {
+            "path": "evidence/lean_receipts/fq_gleason_qi3_validation.json",
+            "sha256": "db77a1ea905535c8b9fb12d80f6e53025338a2fad119bf066ddd1ad8a0451d7f"
+          },
+          {
+            "path": "dag/derivations/independent/fq-gleason-qi3-frame-functions.md",
+            "sha256": "b6f75235ab2f1d2a66a7ef925d09cb43beb284762f446208ae4a682117e4b0ef"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "The specified exotic rational-real ray function has no extension to a normalized Gaussian-rational frame function, even with signed rational values.",
+          "Every statement is limited to its explicit carrier and hypotheses; the broad classification target remains scoped to its declared DAG status with AuthorityEffect None."
+        ],
+        "purpose": "The specified exotic rational-real ray function has no extension to a normalized Gaussian-rational frame function, even with signed rational values.",
+        "role": "Exact kernel-checked Lean proof module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33",
+        "subject": "lean4/BornGaussianRationalExtensionObstruction.lean",
+        "symbols": [
+          "BornFinite.GaussianExtension.no_prescribed_frame_function",
+          "BornFinite.GaussianExtension.no_exotic_extension"
+        ]
+      },
+      "sha256": "e3b3d3e0c808b76419a32c1a53e5fc303a2e9150861ed7a9143f7408493f8d87"
+    }
+  ],
+  "current_contract": "e3b3d3e0c808b76419a32c1a53e5fc303a2e9150861ed7a9143f7408493f8d87",
+  "current_scoring": "fe138b6ac26ee7ffce85fafccabd891e3192e4ad6175236b9efe78a69647664b",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 3010,
+      "original_paths": [
+        "lean4/BornGaussianRationalExtensionObstruction.contract.score.yaml#fq-gleason-qi3-20261028-borngaussianrationalextensionobstruction"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/BornGaussianRationalExtensionObstruction.lean\",\n    \"sha256\": \"aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33\"\n  },\n  \"assessment_id\": \"fq-gleason-qi3-20261028-borngaussianrationalextensionobstruction\",\n  \"basis\": {\n    \"G1\": \"Exact source identity and named symbols are bound to the partial claims and statement-versus-theorem table. AuthorityEffect is None; the original target is not promoted.\",\n    \"G2\": \"Only exact integer, rational and Gaussian-rational expressions are used; the final kernel replay and independent arithmetic check support the stated obstruction.\",\n    \"G3\": \"Final build and fresh-import axiom audit use only propext, Classical.choice and Quot.sound; no unfinished proof assumption is admitted.\",\n    \"G4\": \"Successful full theorem replay, exported-statement review and independent exact verification are available. Lean lint warnings and the absence of a source-level mutation campaign limit this gate to D.\",\n    \"G5\": \"The module uses long repeated concrete frame proofs and generated arithmetic certificate steps. Structural line count is recorded; no unsupported imperative complexity score, heartbeat bound or production-performance claim is inferred.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-28T20:55:37.551662+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/fq_gleason_qi3_assessment.json\",\n      \"sha256\": \"63280afd3da4d54ac1528f1a4452a91eea5fc0432d00910d8563c645af7d10f5\"\n    },\n    {\n      \"path\": \"dag/research/campaign_fq-gleason-qi3-frame-functions_lean_replay.json\",\n      \"sha256\": \"87e059b9a0849439e5cefb84bbb59597d0777e6f2ad2a9c310fc3dd59bb76773\"\n    },\n    {\n      \"path\": \"dag/research/fq_gleason_qi3_validation.json\",\n      \"sha256\": \"bdac5a91b48aea469fa795c1c96d708c6a03c7a3b959e5b968687337b1969b32\"\n    },\n    {\n      \"path\": \"dag/derivations/independent/fq-gleason-qi3-frame-functions.md\",\n      \"sha256\": \"7bd2d063e88b4921a02925352ba3bd788820007d1a2a8cbc2fec5f48931ecf05\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Bounded exact-domain formal development: an explicit finite integer linear certificate proves nonextension of one specified real frame function. No classification of all Gaussian-rational frame functions is delivered.\",\n  \"mutation_accounting\": {\n    \"campaign\": \"No source-level mutation campaign performed. Certificate negative controls are reported separately in validation evidence.\",\n    \"detection_fraction\": null\n  },\n  \"open_higher_grade_findings\": [\n    \"Capability level is below the default repository floor; no exception is added.\",\n    \"Long concrete proof scripts or scoped declarative registration evidence do not establish production architecture.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/BornGaussianRationalExtensionObstruction.lean",
+          "sha256": "aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33"
+        },
+        "assessment_id": "fq-gleason-qi3-20261028-borngaussianrationalextensionobstruction",
+        "basis": {
+          "G1": "Exact source identity and named symbols are bound to the partial claims and statement-versus-theorem table. AuthorityEffect is None; the original target is not promoted.",
+          "G2": "Only exact integer, rational and Gaussian-rational expressions are used; the final kernel replay and independent arithmetic check support the stated obstruction.",
+          "G3": "Final build and fresh-import axiom audit use only propext, Classical.choice and Quot.sound; no unfinished proof assumption is admitted.",
+          "G4": "Successful full theorem replay, exported-statement review and independent exact verification are available. Lean lint warnings and the absence of a source-level mutation campaign limit this gate to D.",
+          "G5": "The module uses long repeated concrete frame proofs and generated arithmetic certificate steps. Structural line count is recorded; no unsupported imperative complexity score, heartbeat bound or production-performance claim is inferred."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-28T20:55:37.551662+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/fq_gleason_qi3_assessment.json",
+            "sha256": "63280afd3da4d54ac1528f1a4452a91eea5fc0432d00910d8563c645af7d10f5"
+          },
+          {
+            "path": "dag/research/campaign_fq-gleason-qi3-frame-functions_lean_replay.json",
+            "sha256": "87e059b9a0849439e5cefb84bbb59597d0777e6f2ad2a9c310fc3dd59bb76773"
+          },
+          {
+            "path": "dag/research/fq_gleason_qi3_validation.json",
+            "sha256": "bdac5a91b48aea469fa795c1c96d708c6a03c7a3b959e5b968687337b1969b32"
+          },
+          {
+            "path": "dag/derivations/independent/fq-gleason-qi3-frame-functions.md",
+            "sha256": "7bd2d063e88b4921a02925352ba3bd788820007d1a2a8cbc2fec5f48931ecf05"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Bounded exact-domain formal development: an explicit finite integer linear certificate proves nonextension of one specified real frame function. No classification of all Gaussian-rational frame functions is delivered.",
+        "mutation_accounting": {
+          "campaign": "No source-level mutation campaign performed. Certificate negative controls are reported separately in validation evidence.",
+          "detection_fraction": null
+        },
+        "open_higher_grade_findings": [
+          "Capability level is below the default repository floor; no exception is added.",
+          "Long concrete proof scripts or scoped declarative registration evidence do not establish production architecture."
+        ],
+        "profile": "Symbolic/Formal",
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "54e58facd2108beb0a8bf7de8737bd71f5daa0b67bf62109bf85f24b0f03f766"
+    },
+    {
+      "bytes": 2936,
+      "original_paths": [
+        "lean4/BornGaussianRationalExtensionObstruction.contract.score.yaml#fq-gleason-qi3-20261108-borngaussianrationalextensionobstruction-l4d"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/BornGaussianRationalExtensionObstruction.lean\",\n    \"sha256\": \"aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33\"\n  },\n  \"assessment_id\": \"fq-gleason-qi3-20261108-borngaussianrationalextensionobstruction-l4d\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"Exact source identity and named symbols are bound to the partial claims and statement-versus-theorem table. AuthorityEffect is None; the original target is not promoted.\",\n    \"G2\": \"Only exact integer, rational and Gaussian-rational expressions are used; the final kernel replay and independent arithmetic check support the stated obstruction.\",\n    \"G3\": \"Final build and fresh-import axiom audit use only propext, Classical.choice and Quot.sound; no unfinished proof assumption is admitted.\",\n    \"G4\": \"Successful full theorem replay, exported-statement review and independent exact verification are available. Lean lint warnings and the absence of a source-level mutation campaign limit this gate to D.\",\n    \"G5\": \"The module uses concrete frame proofs and generated arithmetic certificate steps. Structural line count is recorded; no unsupported imperative complexity score or heartbeat bound is inferred.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-08T06:55:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"evidence/lean_receipts/fq_gleason_qi3_assessment.json\",\n      \"sha256\": \"8950df08d718f687c5e8ba4b1bcf15e7b1a98d2b9bc4609abdf42c24c219e918\"\n    },\n    {\n      \"path\": \"evidence/lean_receipts/campaign_fq-gleason-qi3-frame-functions_lean_replay.json\",\n      \"sha256\": \"1405ac5deb39a9733df9e2a2b2950a985f6e9b2943b47ac670c46ff689c07bff\"\n    },\n    {\n      \"path\": \"evidence/lean_receipts/fq_gleason_qi3_validation.json\",\n      \"sha256\": \"db77a1ea905535c8b9fb12d80f6e53025338a2fad119bf066ddd1ad8a0451d7f\"\n    },\n    {\n      \"path\": \"dag/derivations/independent/fq-gleason-qi3-frame-functions.md\",\n      \"sha256\": \"b6f75235ab2f1d2a66a7ef925d09cb43beb284762f446208ae4a682117e4b0ef\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Exact kernel-checked Lean 4 development with a replay receipt binding the exact source bytes, per-declaration axiom audit, and independent exact rational verification.\",\n  \"open_higher_grade_findings\": [\n    \"No classification of all Gaussian-rational frame functions is claimed beyond the exhibited nonextension theorem.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/BornGaussianRationalExtensionObstruction.lean",
+          "sha256": "aa68f3cdf925dcbe35b7aa2d23f51bc9bf1171963f060c8540988e5c77b1fb33"
+        },
+        "assessment_id": "fq-gleason-qi3-20261108-borngaussianrationalextensionobstruction-l4d",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "Exact source identity and named symbols are bound to the partial claims and statement-versus-theorem table. AuthorityEffect is None; the original target is not promoted.",
+          "G2": "Only exact integer, rational and Gaussian-rational expressions are used; the final kernel replay and independent arithmetic check support the stated obstruction.",
+          "G3": "Final build and fresh-import axiom audit use only propext, Classical.choice and Quot.sound; no unfinished proof assumption is admitted.",
+          "G4": "Successful full theorem replay, exported-statement review and independent exact verification are available. Lean lint warnings and the absence of a source-level mutation campaign limit this gate to D.",
+          "G5": "The module uses concrete frame proofs and generated arithmetic certificate steps. Structural line count is recorded; no unsupported imperative complexity score or heartbeat bound is inferred."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-08T06:55:00+00:00",
+        "evidence": [
+          {
+            "path": "evidence/lean_receipts/fq_gleason_qi3_assessment.json",
+            "sha256": "8950df08d718f687c5e8ba4b1bcf15e7b1a98d2b9bc4609abdf42c24c219e918"
+          },
+          {
+            "path": "evidence/lean_receipts/campaign_fq-gleason-qi3-frame-functions_lean_replay.json",
+            "sha256": "1405ac5deb39a9733df9e2a2b2950a985f6e9b2943b47ac670c46ff689c07bff"
+          },
+          {
+            "path": "evidence/lean_receipts/fq_gleason_qi3_validation.json",
+            "sha256": "db77a1ea905535c8b9fb12d80f6e53025338a2fad119bf066ddd1ad8a0451d7f"
+          },
+          {
+            "path": "dag/derivations/independent/fq-gleason-qi3-frame-functions.md",
+            "sha256": "b6f75235ab2f1d2a66a7ef925d09cb43beb284762f446208ae4a682117e4b0ef"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Exact kernel-checked Lean 4 development with a replay receipt binding the exact source bytes, per-declaration axiom audit, and independent exact rational verification.",
+        "open_higher_grade_findings": [
+          "No classification of all Gaussian-rational frame functions is claimed beyond the exhibited nonextension theorem."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D"
+      },
+      "sha256": "fe138b6ac26ee7ffce85fafccabd891e3192e4ad6175236b9efe78a69647664b"
+    }
+  ]
+}

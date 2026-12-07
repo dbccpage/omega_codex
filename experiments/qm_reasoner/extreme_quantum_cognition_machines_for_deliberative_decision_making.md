@@ -12,7 +12,7 @@
 **Contact:** `<jacopo.settino@unical.it>`
 **arXiv:** [2603.05430v2](https://arxiv.org/abs/2603.05430) [quant-ph]
 **Keywords:** quantum extreme learning, quantum cognition, deliberative decision making, pattern classification
-**PDF:** [2603.05430v2.pdf](file:///c:/Users/a343o/source/repos/anomalon/omega_engine/research/published/003_quantum_foundations/2603.05430v2.pdf)
+**PDF:** `2603.05430v2.pdf` (arXiv:2603.05430v2, filed source PDF reference)
 
 ---
 

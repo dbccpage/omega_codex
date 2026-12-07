@@ -35,3 +35,9 @@
 ## 2026-12-07 — Review of the signed prime-sum derivation
 
 Integrated the submitted sharp dyadic argument with the modulus-one Gaussian derivation in the existing ANA-001 paper. The review records multiplicities in both residue formulas, proves the Gaussian endpoint exponent, and gives counterexamples to the shortened Vaughan identity and prime-only positivity. All three arguments are in prose. [Reviewed appendix and original submission](docs/signed_sum_audit.md)
+
+## 2026-12-07 — Apply the checked critical-line theorem
+
+Section 7 credits the Alpöge–Sernau proof and derives the uniform modulus-one Gaussian bound. The appendix carries it through the unit-window identity and both range estimates. [Modulus-one corollary](paper.md#7-a-signed-prime-sum-at-modulus-one) · [Rust kernel receipt](../../../../experiments/riemann_hypo/docs/grh-rust-replay.json)
+
+Fugu’s final review enlarged the short-shift cutoff. The appendix now derives the leading diagonal coefficient from the prime number theorem and states the corresponding signed cancellation on every sufficiently large window. [Diagonal and shift estimates](../../../../experiments/riemann_hypo/docs/grh-fugu-attempt2/signed_shift_ranges.md)

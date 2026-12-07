@@ -1,0 +1,404 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/CarrierTests.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/CarrierTests.lean",
+      "sha256": "04a79df058c590f57c63a222c1e5f8e3d8641c41d8e15c8fd28078a96c52f6cc"
+    },
+    "boundaries": [
+      "Exact rational arithmetic and finite examples only; no continuum, real-number or floating-point claim.",
+      "Substantive proof remains below the repository L4 capability floor; retained by an exact-hash finite_proof_example pin."
+    ],
+    "contract_urn": "urn:tfqm:lean:exactrat-port:CarrierTests",
+    "evidence": [
+      {
+        "path": "dag/research/exactrat_lean_replay.json",
+        "sha256": "b2d4ce776fedb01e4ce0aba5421a5bad3eecbe5501ebd6fcdbe4b09591072aa6"
+      }
+    ],
+    "owned_invariants": [
+      "Two-amplitude carrier example over QN: population shadows collide while futures separate, so no decoder from populations recovers the future."
+    ],
+    "purpose": "Two-amplitude carrier example over QN: population shadows collide while futures separate, so no decoder from populations recovers the future.",
+    "schema_id": "tfqm.source-contract.v1",
+    "symbols": [
+      "psi",
+      "populations",
+      "rotate",
+      "future",
+      "states_normalized",
+      "control_orthogonal",
+      "report_collision",
+      "future_answers",
+      "future_separates",
+      "no_population_decoder",
+      "present_question_descends",
+      "Assignment",
+      "sign",
+      "chsh",
+      "vertex_bound",
+      "mass",
+      "score",
+      "weighted_chsh_bound",
+      "bellNumerators",
+      "correlate",
+      "bellScore",
+      "bell_table_positive_normalized",
+      "bell_score_exact",
+      "bell_has_no_positive_joint_score",
+      "marginal",
+      "contextScore",
+      "context_score_from_marginals",
+      "score_from_contexts",
+      "alice",
+      "bob",
+      "bellNumerator",
+      "ExtendsBell",
+      "bell_has_no_positive_joint_extension",
+      "PureBlock",
+      "centralMass",
+      "pure_marginal_central_endpoint",
+      "central_mixture_has_no_pure_extension",
+      "fair_sector_mixture_obstructed",
+      "pure_sector_control",
+      "l5aProvenance"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 1565,
+      "original_paths": [
+        "lean4/CarrierTests.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CarrierTests.lean\",\n    \"sha256\": \"26fcd2664df464fa2744de6cb50290cefb7ef6df0f71eccdfa582ef335b4013a\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CarrierTests.lean\",\n      \"sha256\": \"26fcd2664df464fa2744de6cb50290cefb7ef6df0f71eccdfa582ef335b4013a\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"26fcd2664df464fa2744de6cb50290cefb7ef6df0f71eccdfa582ef335b4013a\",\n  \"subject\": \"lean4/CarrierTests.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CarrierTests.lean",
+          "sha256": "26fcd2664df464fa2744de6cb50290cefb7ef6df0f71eccdfa582ef335b4013a"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/CarrierTests.lean",
+            "sha256": "26fcd2664df464fa2744de6cb50290cefb7ef6df0f71eccdfa582ef335b4013a"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "26fcd2664df464fa2744de6cb50290cefb7ef6df0f71eccdfa582ef335b4013a",
+        "subject": "lean4/CarrierTests.lean"
+      },
+      "sha256": "bbc2a625e432c1e399f8fa169194c21bf59d111148be9e46adb2b9fbdbe0436b"
+    },
+    {
+      "bytes": 1565,
+      "original_paths": [
+        "lean4/CarrierTests.contract.score.yaml#source-coverage-baseline-v1"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CarrierTests.lean\",\n    \"sha256\": \"705e359df51873072a9292f509de0fdef30e8fc7b70567a5c7322f2af06208e1\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CarrierTests.lean\",\n      \"sha256\": \"705e359df51873072a9292f509de0fdef30e8fc7b70567a5c7322f2af06208e1\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"test or verification harness\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"26fcd2664df464fa2744de6cb50290cefb7ef6df0f71eccdfa582ef335b4013a\",\n  \"subject\": \"lean4/CarrierTests.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CarrierTests.lean",
+          "sha256": "705e359df51873072a9292f509de0fdef30e8fc7b70567a5c7322f2af06208e1"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/CarrierTests.lean",
+            "sha256": "705e359df51873072a9292f509de0fdef30e8fc7b70567a5c7322f2af06208e1"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "test or verification harness",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "26fcd2664df464fa2744de6cb50290cefb7ef6df0f71eccdfa582ef335b4013a",
+        "subject": "lean4/CarrierTests.lean"
+      },
+      "sha256": "bee9598e26715452d9f3e73cd0c059c2252686952cc33e423369ebe59c21a991"
+    },
+    {
+      "bytes": 2013,
+      "original_paths": [
+        "lean4/CarrierTests.contract.score.yaml#exactrat-port-CarrierTests"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CarrierTests.lean\",\n    \"sha256\": \"04a79df058c590f57c63a222c1e5f8e3d8641c41d8e15c8fd28078a96c52f6cc\"\n  },\n  \"boundaries\": [\n    \"Exact rational arithmetic and finite examples only; no continuum, real-number or floating-point claim.\",\n    \"Substantive proof remains below the repository L4 capability floor; retained by an exact-hash finite_proof_example pin.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:lean:exactrat-port:CarrierTests\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/exactrat_lean_replay.json\",\n      \"sha256\": \"b2d4ce776fedb01e4ce0aba5421a5bad3eecbe5501ebd6fcdbe4b09591072aa6\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Two-amplitude carrier example over QN: population shadows collide while futures separate, so no decoder from populations recovers the future.\"\n  ],\n  \"purpose\": \"Two-amplitude carrier example over QN: population shadows collide while futures separate, so no decoder from populations recovers the future.\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"symbols\": [\n    \"psi\",\n    \"populations\",\n    \"rotate\",\n    \"future\",\n    \"states_normalized\",\n    \"control_orthogonal\",\n    \"report_collision\",\n    \"future_answers\",\n    \"future_separates\",\n    \"no_population_decoder\",\n    \"present_question_descends\",\n    \"Assignment\",\n    \"sign\",\n    \"chsh\",\n    \"vertex_bound\",\n    \"mass\",\n    \"score\",\n    \"weighted_chsh_bound\",\n    \"bellNumerators\",\n    \"correlate\",\n    \"bellScore\",\n    \"bell_table_positive_normalized\",\n    \"bell_score_exact\",\n    \"bell_has_no_positive_joint_score\",\n    \"marginal\",\n    \"contextScore\",\n    \"context_score_from_marginals\",\n    \"score_from_contexts\",\n    \"alice\",\n    \"bob\",\n    \"bellNumerator\",\n    \"ExtendsBell\",\n    \"bell_has_no_positive_joint_extension\",\n    \"PureBlock\",\n    \"centralMass\",\n    \"pure_marginal_central_endpoint\",\n    \"central_mixture_has_no_pure_extension\",\n    \"fair_sector_mixture_obstructed\",\n    \"pure_sector_control\",\n    \"l5aProvenance\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CarrierTests.lean",
+          "sha256": "04a79df058c590f57c63a222c1e5f8e3d8641c41d8e15c8fd28078a96c52f6cc"
+        },
+        "boundaries": [
+          "Exact rational arithmetic and finite examples only; no continuum, real-number or floating-point claim.",
+          "Substantive proof remains below the repository L4 capability floor; retained by an exact-hash finite_proof_example pin."
+        ],
+        "contract_urn": "urn:tfqm:lean:exactrat-port:CarrierTests",
+        "evidence": [
+          {
+            "path": "dag/research/exactrat_lean_replay.json",
+            "sha256": "b2d4ce776fedb01e4ce0aba5421a5bad3eecbe5501ebd6fcdbe4b09591072aa6"
+          }
+        ],
+        "owned_invariants": [
+          "Two-amplitude carrier example over QN: population shadows collide while futures separate, so no decoder from populations recovers the future."
+        ],
+        "purpose": "Two-amplitude carrier example over QN: population shadows collide while futures separate, so no decoder from populations recovers the future.",
+        "schema_id": "tfqm.source-contract.v1",
+        "symbols": [
+          "psi",
+          "populations",
+          "rotate",
+          "future",
+          "states_normalized",
+          "control_orthogonal",
+          "report_collision",
+          "future_answers",
+          "future_separates",
+          "no_population_decoder",
+          "present_question_descends",
+          "Assignment",
+          "sign",
+          "chsh",
+          "vertex_bound",
+          "mass",
+          "score",
+          "weighted_chsh_bound",
+          "bellNumerators",
+          "correlate",
+          "bellScore",
+          "bell_table_positive_normalized",
+          "bell_score_exact",
+          "bell_has_no_positive_joint_score",
+          "marginal",
+          "contextScore",
+          "context_score_from_marginals",
+          "score_from_contexts",
+          "alice",
+          "bob",
+          "bellNumerator",
+          "ExtendsBell",
+          "bell_has_no_positive_joint_extension",
+          "PureBlock",
+          "centralMass",
+          "pure_marginal_central_endpoint",
+          "central_mixture_has_no_pure_extension",
+          "fair_sector_mixture_obstructed",
+          "pure_sector_control",
+          "l5aProvenance"
+        ]
+      },
+      "sha256": "ebf019b7839f92cc21e8bdf2865b525b404b7c124cae72262bfc6ecd82d5e915"
+    }
+  ],
+  "current_contract": "ebf019b7839f92cc21e8bdf2865b525b404b7c124cae72262bfc6ecd82d5e915",
+  "current_scoring": "6e78777f62532cd0e8cf3b27e8ac2f8caa4d555c7ed8aeb8bcedca2198b897ac",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 1566,
+      "original_paths": [
+        "lean4/CarrierTests.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CarrierTests.lean\",\n    \"sha256\": \"26fcd2664df464fa2744de6cb50290cefb7ef6df0f71eccdfa582ef335b4013a\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CarrierTests.lean\",\n      \"sha256\": \"26fcd2664df464fa2744de6cb50290cefb7ef6df0f71eccdfa582ef335b4013a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CarrierTests.lean",
+          "sha256": "26fcd2664df464fa2744de6cb50290cefb7ef6df0f71eccdfa582ef335b4013a"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/CarrierTests.lean",
+            "sha256": "26fcd2664df464fa2744de6cb50290cefb7ef6df0f71eccdfa582ef335b4013a"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "e4a18199fa67ea0aff7496cab244c1f8a1079433d5412f9fe1b1e2b38a535b31"
+    },
+    {
+      "bytes": 2037,
+      "original_paths": [
+        "lean4/CarrierTests.contract.score.yaml#source-coverage-baseline-v1"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CarrierTests.lean\",\n    \"sha256\": \"705e359df51873072a9292f509de0fdef30e8fc7b70567a5c7322f2af06208e1\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/CarrierTests.lean\",\n      \"sha256\": \"705e359df51873072a9292f509de0fdef30e8fc7b70567a5c7322f2af06208e1\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"rebound\": {\n    \"date\": \"2026-10-27\",\n    \"from_path\": \"lean4/CarrierTests.lean\",\n    \"from_sha256\": \"26fcd2664df464fa2744de6cb50290cefb7ef6df0f71eccdfa582ef335b4013a\",\n    \"note\": \"Rename-only rebind on 2026-10-27, authorized by the maintainer: lean4/Imported directory, namespace and header names changed (imported section of lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived.\"\n  },\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CarrierTests.lean",
+          "sha256": "705e359df51873072a9292f509de0fdef30e8fc7b70567a5c7322f2af06208e1"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/CarrierTests.lean",
+            "sha256": "705e359df51873072a9292f509de0fdef30e8fc7b70567a5c7322f2af06208e1"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "rebound": {
+          "date": "2026-10-27",
+          "from_path": "lean4/CarrierTests.lean",
+          "from_sha256": "26fcd2664df464fa2744de6cb50290cefb7ef6df0f71eccdfa582ef335b4013a",
+          "note": "Rename-only rebind on 2026-10-27, authorized by the maintainer: lean4/Imported directory, namespace and header names changed (imported section of lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived."
+        },
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "b6d287d943a84454a4003fe475fad4034fb70fc64f9b0c70e3edf1e739968115"
+    },
+    {
+      "bytes": 2029,
+      "original_paths": [
+        "lean4/CarrierTests.contract.score.yaml#exactrat-port-CarrierTests"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CarrierTests.lean\",\n    \"sha256\": \"04a79df058c590f57c63a222c1e5f8e3d8641c41d8e15c8fd28078a96c52f6cc\"\n  },\n  \"assessment_id\": \"exactrat-port-CarrierTests\",\n  \"basis\": {\n    \"G1\": \"Source inspected against its stated purpose; the exported statements are what the docstrings say, and the DAG nodes citing ExactRat.Frac (TFQ-0205, TFQ-0210, TFQ-0226) match the definitions.\",\n    \"G2\": \"Exact integer and natural arithmetic, quotient equality by cross-multiplication; no float or real number. Lean kernel replay passed.\",\n    \"G3\": \"Core Lean only. Admission scan clean (no sorry, admit, axiom, native_decide or unsafe); every theorem audited with Lean.collectAxioms uses at most propext, Classical.choice and Quot.sound.\",\n    \"G4\": \"Kernel replay of every module and a whole-file axiom audit are recorded. Mutation accounting and broader target coverage are not established.\",\n    \"G5\": \"Small, structurally recursive definitions with bounded proofs; no production lifecycle or performance claim.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-27T04:41:35.396799+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/exactrat_lean_replay.json\",\n      \"sha256\": \"b2d4ce776fedb01e4ce0aba5421a5bad3eecbe5501ebd6fcdbe4b09591072aa6\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Exact arithmetic structures with real inductive proofs (Research Grade / Bounded Domain). This assessment does not claim L4 production architecture.\",\n  \"open_higher_grade_findings\": [\n    \"Exact rational arithmetic and finite examples only; no continuum, real-number or floating-point claim.\",\n    \"Substantive proof remains below the repository L4 capability floor; retained by an exact-hash finite_proof_example pin.\"\n  ],\n  \"profile\": \"Exact\",\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CarrierTests.lean",
+          "sha256": "04a79df058c590f57c63a222c1e5f8e3d8641c41d8e15c8fd28078a96c52f6cc"
+        },
+        "assessment_id": "exactrat-port-CarrierTests",
+        "basis": {
+          "G1": "Source inspected against its stated purpose; the exported statements are what the docstrings say, and the DAG nodes citing ExactRat.Frac (TFQ-0205, TFQ-0210, TFQ-0226) match the definitions.",
+          "G2": "Exact integer and natural arithmetic, quotient equality by cross-multiplication; no float or real number. Lean kernel replay passed.",
+          "G3": "Core Lean only. Admission scan clean (no sorry, admit, axiom, native_decide or unsafe); every theorem audited with Lean.collectAxioms uses at most propext, Classical.choice and Quot.sound.",
+          "G4": "Kernel replay of every module and a whole-file axiom audit are recorded. Mutation accounting and broader target coverage are not established.",
+          "G5": "Small, structurally recursive definitions with bounded proofs; no production lifecycle or performance claim."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-27T04:41:35.396799+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/exactrat_lean_replay.json",
+            "sha256": "b2d4ce776fedb01e4ce0aba5421a5bad3eecbe5501ebd6fcdbe4b09591072aa6"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Exact arithmetic structures with real inductive proofs (Research Grade / Bounded Domain). This assessment does not claim L4 production architecture.",
+        "open_higher_grade_findings": [
+          "Exact rational arithmetic and finite examples only; no continuum, real-number or floating-point claim.",
+          "Substantive proof remains below the repository L4 capability floor; retained by an exact-hash finite_proof_example pin."
+        ],
+        "profile": "Exact",
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "6e78777f62532cd0e8cf3b27e8ac2f8caa4d555c7ed8aeb8bcedca2198b897ac"
+    }
+  ]
+}
