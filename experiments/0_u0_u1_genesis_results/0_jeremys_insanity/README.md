@@ -2,6 +2,8 @@
 
 > **Custody & Authority (`AuthorityEffect: None`):** Both folders capture **from-scratch, blind-to-repo-Lean** design drafts created before inspecting existing Lean modules in `omega_codex_1`. Neither subfolder carries operational authority or supersedes existing DAG claims.
 >
+> **S(N) / MSS-N Consolidation Notice:** Harvested `S(N)` / `MSS-N` formal theorems, ballot dispositions (`D1–D16`, `§6`), capacity/lift fences, and finite controls from `0_jeremys_insanity/` have been consolidated into [`../../anomalon_cosmos/sn_arithmetic/README.md`](../../anomalon_cosmos/sn_arithmetic/README.md) (`SnArithmetic.lean`). All historical subfolders under `0_jeremys_insanity/` remain intact here for receipt and SHA-256 custody.
+>
 > **Collection Hygiene:** No `prompt.md` or `receipts/` directory is placed at the `0_jeremys_insanity/` root so `experiments/0_u0_u1_genesis_results/verify.py` keeps the collection inventory clean.
 >
 > **Snapshot Status:** `gemini/` source and design docs are at **`v0.9`** (hardened through Self-Prompts 1–4 and Codex Round 2 consolidation of `OmegaLimits.lean`, `OpenTerms.lean`, `CapabilityTriad`, and `Endogenous` theorems — `130` theorems compiled under Lean `4.33.0` and `4.35.0` with `0` warnings and `0` `Classical.choice`; `.tex`/`.pdf` remain at `v0.8`). `glm/` is at **GLM 5.3 Flash Revision 2 (`v2`)**, compiled locally under Lean `4.33.0` and `4.35.0` and preserved verbatim as an external artifact.
