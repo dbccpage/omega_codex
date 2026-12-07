@@ -1,0 +1,41 @@
+{
+  "schema": "grh6.solution_dag.v1",
+  "acyclic": true,
+  "nodes": [
+    {
+      "id": "rival",
+      "degree": "C0",
+      "depends_on": [],
+      "statement": "H=2 rival matches through H, tail (H+2)/2^H=1, centered value is the majorant minus x, exact law fails at prime 3"
+    },
+    {
+      "id": "square-log",
+      "degree": "C1",
+      "depends_on": [],
+      "statement": "Signed square for one prime and two formal primes. Sibling of the rival. First inequality is -w <= w on 0 <= w."
+    },
+    {
+      "id": "report",
+      "degree": "report",
+      "depends_on": ["rival", "square-log"],
+      "equal_report_pair": [
+        "genuine divisor multiplier 1",
+        "rival multiplier 1/8 at prime 3"
+      ]
+    },
+    {
+      "id": "unmet-demand",
+      "degree": "unmet",
+      "depends_on": ["report"],
+      "statement": "The R bound and the strip remain unproved.",
+      "discharged": false
+    },
+    {
+      "id": "repair",
+      "degree": "R",
+      "depends_on": ["unmet-demand"],
+      "operation": "R",
+      "discharged": false
+    }
+  ]
+}

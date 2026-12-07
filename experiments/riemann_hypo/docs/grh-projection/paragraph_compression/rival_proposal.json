@@ -1,0 +1,42 @@
+{
+  "schema_version": "omega.agent_proposal.v1",
+  "item_id": "dda:rival-exact-law",
+  "work_packet_sha256": "192c15bb7b221eabf402a45b47f089dc3764cb660f9aedb437594c8ccbae0ee4",
+  "author": "grokgrh6",
+  "symbol_packets": [
+    {
+      "family": "cochain_obstruction",
+      "grammar": "cochain<x>"
+    },
+    {
+      "family": "code_rewrite",
+      "grammar": "code_rewrite<x>"
+    }
+  ],
+  "dda_candidate": {
+    "defect_traces": [
+      {
+        "defect_id": "exact-law",
+        "steps": [
+          {
+            "op": "R",
+            "outcome": "Executed",
+            "after_residual": [
+              true,
+              false
+            ],
+            "detail": "The H=2 rival matches the shared reports and fails the divisor law at prime 3. The signed square keeps its signs until -w <= w for 0 <= w. The unmet demand stays the R bound and the strip. Phi is unchanged. The analytic step is not discharged."
+          }
+        ]
+      }
+    ],
+    "imports": [],
+    "requested_terminal": "OpenObstruction"
+  },
+  "authority_effect": "None",
+  "nonclaims": [
+    "GTOC-1..8 are not globally proved",
+    "No CertifiedAuthority is minted",
+    "Agent artifacts have AuthorityEffect::None"
+  ]
+}
