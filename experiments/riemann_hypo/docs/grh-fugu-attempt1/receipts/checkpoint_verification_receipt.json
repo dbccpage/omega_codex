@@ -1,0 +1,65 @@
+{
+  "status": "PASS",
+  "exact_fraction_checks": {
+    "mobius_identity": {
+      "lhs": "4/5",
+      "rhs": "4/5",
+      "passed": true
+    },
+    "attempt_1b_falsifier": {
+      "order_0_at_s0": "0",
+      "order_1_derivative_at_s0": "-50",
+      "shifted_eval_delta_1_4_a_1_5": "200/9",
+      "passed": true
+    }
+  },
+  "attempt_1a_analytic_checks": {
+    "eq1_chi5_at_x3": [
+      {
+        "n": 0,
+        "abs_diff": "8.83957e-10"
+      },
+      {
+        "n": 1,
+        "abs_diff": "3.56773e-8"
+      },
+      {
+        "n": 2,
+        "abs_diff": "6.8317e-7"
+      },
+      {
+        "n": 3,
+        "abs_diff": "8.23872e-6"
+      }
+    ],
+    "li_chi5_conjugation_discrepancy_k1": "0.176672",
+    "eq14_non_even_zeta_diff": "3.14755e-16",
+    "eq14_non_even_chi5_diff": "1.09243e-18",
+    "xi1_0": "1.0",
+    "xi1_1": "1.0"
+  },
+  "codex_gaussian_D_checks": {
+    "principal_main_term_closed_form": true,
+    "imprimitive_chi10_vs_chi5": [
+      {
+        "u": "2.0",
+        "abs_diff": "0.066730029",
+        "abs_diff_times_exp_u_over_2": "0.18139102",
+        "formula_err": "8.14624e-13"
+      },
+      {
+        "u": "3.0",
+        "abs_diff": "0.019098898",
+        "abs_diff_times_exp_u_over_2": "0.085595323",
+        "formula_err": "5.97366e-11"
+      },
+      {
+        "u": "4.0",
+        "abs_diff": "0.002889307",
+        "abs_diff_times_exp_u_over_2": "0.021349252",
+        "formula_err": "2.65635e-9"
+      }
+    ],
+    "negative_laplace_z_055": "-0.7685926636"
+  }
+}
