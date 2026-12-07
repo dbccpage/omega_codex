@@ -6,7 +6,7 @@ ANA-000 is the pre-genesis design: what the parties can say before a host theory
 
 Historical names `U0`, `U1`, `μ`, `κ`, and `Admissible` stay as they are used below. This note does not assign ANA-001 or any later level.
 
-Evidence for the formal lines is the Chapter 1–3 Lean at commit `1bdb89977d`. The prose rounds quoted here are the files that stood in this directory at that commit.
+Evidence for the formal lines is the Chapter 1–3 Lean in [atlas/papers/000_genesis](../../../../../atlas/papers/000_genesis/README.md), including the boundary witnesses committed in `1d5fb2e26f`. The prose rounds quoted here are the files that stood in this directory at `1bdb89977d`.
 
 ## 1. “U0 cannot not be”
 
@@ -87,7 +87,7 @@ The Chapter 1 definitions separate four conditions.
 | `Sameness` | `Z (D x y)`, a relative indistinguishability under this comparison |
 | Identity | `x = y` in the host |
 
-`noSameness_ne_local` uses diagonal sameness at `x` and concludes `x ≠ y`. `sameness_does_not_entail_eq` is a two-point example where the comparison is zero and the points differ. `distinct_results_can_count_as_nothing` keeps symmetry, transitivity, diagonal zero, and `Nothingness` while `D false true` and `D true false` still differ. `ZeroRelation` has type `R → Prop`. It records which readouts count as zero. It does not delete the readouts or the points.
+`noSameness_ne_local` uses diagonal sameness at `x` and concludes `x ≠ y`. `sameness_does_not_entail_eq` is a two-point example where the comparison is zero and the points differ. `distinct_results_can_count_as_nothing` keeps symmetry, transitivity, diagonal zero, and `Nothingness` while `D false true` and `D true false` still differ. `ZeroRelation` has type `R → Prop`. It records which readouts count as zero. It does not delete the readouts or the points. `unadmitted_input_comparable` applies the same local lemma to `HostInput.missing` and `HostInput.declaredCarrier ()`. That comparison runs with no terms gate. It is not a derivation from `<>`, and it is not a folding rule.
 
 `singleton_nonzero_self` shows a one-point carrier whose self-comparison is nonzero once diagonal zero is dropped. An empty offer yields neither somethingness nor nothingness (`empty_offer_yields_neither`).
 
@@ -138,9 +138,9 @@ These two are the ANA-000 gaps. The S(n) and MSS-N gaps are at the end of [SN_MS
 
 ### Q1. Folding, after μ is already named
 
-Chapter 2 already says what its `μ` is. `mu1` is the length of an item list. `aritySum` sums the arities of new forms. On the regime `R2L`, which is supplied with two data and the requirement that 0 and 1 be separable, `mu2_unary_unique_R2L` says every valid two-item response of arity sum at most 1 is exactly `deltaU0` or `deltaU1`. Those two marks are swapped by `U0_U1_datum_swap_iso`. The items do not generate the endpoints.
+Chapter 2 already says what its `μ` is. `mu1` is the length of an item list. `aritySum` sums the arities of new forms. On the regime `R2L`, which is supplied with two data and the requirement that 0 and 1 be separable, `mu2_unary_unique_R2L` says every valid two-item response of arity sum at most 1 is exactly `deltaMarkedAlpha` or `deltaMarkedOmega`. Those two marks are the current names of the prompt archive's `U0` and `U1`. They are swapped by `markedAlpha_markedOmega_datum_swap_iso`. The items do not generate the endpoints.
 
-No file in Chapters 1–3 defines a fold, or a `κ`, that certifies a judgment and then withdraws a distinction. The `κ` in [NAMING_CONVENTION.md](../../../NAMING_CONVENTION.md) is a proposed name for a later repair map on a cochain quotient. Round 73 uses `κ` for a retest coefficient on an invented swatch table. Round 5 uses `μ` for a wetness response. Those are different jobs. `EvolutionStep.eliminate` resolves a supplied task at zero added glyphs and cannot lower `glyphCount`. `uniform_rule_erases_separation` can destroy separability while the instances remain. `ZeroRelation` does neither. Round 73 also keeps a further split: a map can drop a distinction in its output while the person who still sees that distinction has not lost it.
+No file in Chapters 1–3 defines a fold, or a `κ`, that certifies a judgment and then withdraws a distinction. Table E of the refuted register records that fence and leaves the folding contract open. It does not assign ANA-001. The `κ` in [NAMING_CONVENTION.md](../../../NAMING_CONVENTION.md) is a proposed name for a later repair map on a cochain quotient. Round 73 uses `κ` for a retest coefficient on an invented swatch table. Round 5 uses `μ` for a wetness response. Those are different jobs. `EvolutionStep.eliminate` resolves a supplied task at zero added glyphs and cannot lower `glyphCount`. `uniform_rule_erases_separation` adds `newRuleAll 0` after `markedAlpha` and loses separability of 0 and 1 while that mark's instances remain. `ZeroRelation` does neither. Round 73 also keeps a further split: a map can drop a distinction in its output while the person who still sees that distinction has not lost it.
 
 **The gap.** On terms stated before a host type is chosen, what does a fold do to the subject of the judgment? Which distinctions become unavailable to the parties afterward, and which comparisons are they still entitled to make?
 
@@ -148,7 +148,7 @@ No file in Chapters 1–3 defines a fold, or a `κ`, that certifies a judgment a
 
 ### Q3. A newly informative report
 
-`Resolves` in Chapter 3 says equal reports must carry equal needed answers. `Admissible` is a slot the caller fills. `rule1_elimination_nonvacuous` keeps `glyphCount := 2` on both stages, sets `rep := id` on `Bool`, and sets `addedGlyphs = 0`, while `forget` sends every new report back to `false`. The file therefore allows a report to become informative at zero added glyphs, and it also allows the lift to forget that report. The declared count does not move.
+`Resolves` in Chapter 3 says equal reports must carry equal needed answers. `Admissible` is a slot the caller fills. `rule1_elimination_nonvacuous` keeps `glyphCount := 2` on both stages, sets `rep := id` on `Bool`, and sets `addedGlyphs = 0`, while `forget` sends every new report back to `false`. The file therefore allows a report to become informative at zero added glyphs, and it also allows the lift to forget that report. `zeroGlyphStage` sets `glyphCount := 0`, `Expr := Bool`, and `rep := id`, and `zero_glyph_stage_resolves_bool_identity` says that stage resolves Boolean identity. A zero count can carry an informative report. The count is not what makes the report legitimate.
 
 **The gap.** Which terms permit a newly informative report? What distinguishes a legitimate new witness or instrument from writing the desired answer into `rep`?
 

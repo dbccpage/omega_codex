@@ -22,12 +22,12 @@ Executable proofs stay in their homes. This folder links them.
 | Topic | Where to check it |
 | --- | --- |
 | `<>` supplies no carrier element | [Ch01_GroundAndDiff.lean](../../../../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch01_GroundAndDiff.lean) `bare_literal_no_carrier_element` |
-| Sameness, nothingness, and inequality | same file: `noSameness_ne_local`, `sameness_does_not_entail_eq`, `distinct_results_can_count_as_nothing` |
-| Item minimum `(2, 1)` on a supplied pair | [Ch02_FibersAndU1.lean](../../../../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch02_FibersAndU1.lean) `mu1`, `aritySum`, `mu2_unary_unique_R2L` |
+| Sameness, nothingness, and inequality | same file: `noSameness_ne_local`, `sameness_does_not_entail_eq`, `distinct_results_can_count_as_nothing`, `unadmitted_input_comparable` |
+| Item minimum `(2, 1)` on a supplied pair | [Ch02_FibersAndU1.lean](../../../../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch02_FibersAndU1.lean) `mu1`, `aritySum`, `mu2_unary_unique_R2L`; the two marks are `markedAlpha` and `markedOmega` (prompt names `U0` and `U1`) |
 | Report collision | same file: `no_decoder_of_collision` |
-| Stage, lift, tower, equal costs | [Ch03_SnMssnCapacity.lean](../../../../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean) `Stage`, `WitnessTower`, `minimalLift_cost_unique` |
-| A count that is not a spelling | same file: `rule1_elimination_nonvacuous`, `resolves_blocks_constant_report_on_bool` |
-| Narrowed and open claims | [refuted_and_open_register.md](../../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md) Tables B and C |
+| Stage, lift, tower, equal costs | [Ch03_SnMssnCapacity.lean](../../../../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean) `Stage`, `WitnessTower`, `minimalLift_cost_unique`, `blind_tower_never_resolves` |
+| A count that is not a spelling | same file: `zero_glyph_stage_resolves_bool_identity`, `rule1_elimination_nonvacuous` |
+| Narrowed and open claims | [refuted_and_open_register.md](../../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md) Tables B, C, and E |
 | Eight later integration prompts and their answers | [collection README](../../../README.md), folders `01_mark-and-reader` through `08_frozen-genesis` |
 
 The manuscript and claim ledger live in [atlas/papers/000_genesis](../../../../../atlas/papers/000_genesis/README.md). Sibling notes [FINDINGS_AND_ROADMAP.md](../../../FINDINGS_AND_ROADMAP.md) and [NAMING_CONVENTION.md](../../../NAMING_CONVENTION.md) are proposals and inspections. Where they disagree with the Lean files above, the Lean files decide the formal claim.
