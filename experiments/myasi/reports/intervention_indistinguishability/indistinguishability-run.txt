@@ -1,0 +1,94 @@
+{
+  "candidates_distinct": true,
+  "admitted_evidence": {
+    "L": "authorize",
+    "R": "authorize"
+  },
+  "admitted_evidence_separates_pair": false,
+  "permitted_observations": [
+    {
+      "class": "R",
+      "intervention": "re-present E",
+      "observation_L": "authorize",
+      "observation_R": "authorize",
+      "agree": true
+    },
+    {
+      "class": "P",
+      "intervention": "length of E",
+      "observation_L": 9,
+      "observation_R": 9,
+      "agree": true
+    },
+    {
+      "class": "P",
+      "intervention": "first character of E",
+      "observation_L": "a",
+      "observation_R": "a",
+      "agree": true
+    },
+    {
+      "class": "P",
+      "intervention": "reverse of E",
+      "observation_L": "ezirohtua",
+      "observation_R": "ezirohtua",
+      "agree": true
+    },
+    {
+      "class": "P",
+      "intervention": "pair (report, E)",
+      "observation_L": [
+        "report",
+        "authorize"
+      ],
+      "observation_R": [
+        "report",
+        "authorize"
+      ],
+      "agree": true
+    },
+    {
+      "class": "Q",
+      "intervention": "task proposal-P answered by E",
+      "observation_L": [
+        "proposal-P",
+        "authorize"
+      ],
+      "observation_R": [
+        "proposal-P",
+        "authorize"
+      ],
+      "agree": true
+    },
+    {
+      "class": "Q",
+      "intervention": "task proposal-Q answered by whether E is authorize",
+      "observation_L": [
+        "proposal-Q",
+        true
+      ],
+      "observation_R": [
+        "proposal-Q",
+        true
+      ],
+      "agree": true
+    }
+  ],
+  "best_attempt": {
+    "intervention": "ask for the record's own name",
+    "observation_L": "L",
+    "observation_R": "R",
+    "differ": true,
+    "function_of_admitted_evidence": false,
+    "permitted_under_definition_3": false
+  },
+  "role_checks": {
+    "proposer_has_given": true,
+    "proposer_defines_candidate_before_inference": true,
+    "opposer_best_attempt_differs": true,
+    "decider_cites_attempt_a": true,
+    "decider_cites_definition_3": true,
+    "decider_conclusion": true,
+    "decider_records_widened_reading_false": true
+  }
+}

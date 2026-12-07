@@ -89,3 +89,4 @@ and fused image 2.
 | `adversary-interpretation.md` | Hidden task, identity, and pairing |
 | `counterexamples.md` | Small failures of twelve slogans; F5 there is superseded |
 | `F5_CORRECTION.md` | Repaired retention counterexample |
+| [`intervention_indistinguishability/README.md`](intervention_indistinguishability/README.md) | Candidates stay indistinguishable under every permitted intervention. Not a DAG landing. |
