@@ -1,5 +1,0 @@
-# Wave 1 finite receipt-to-incidence construction
-
-Assume a constructive host. One supplied exact byte frame [0x3C,0x3E] gives an inert presentation receipt. A separate certificate supplies matching scope IDs and total r:X → Bool with exactly one preimage of each bit. Existing quotient theorem gives one unordered occurrence on a supplied carrier with a distinct covering pair. Given data s:Bool → X with r(s(b))=b, consider mate(x)=s(!r(x)). For supplied heterogeneous local carriers X_i, tag owners with Σ i,X_i. Existing finite incidence quotient uses local indices (i,b) and supplied equality links, with a filling iff the generated equivalence keeps each local pair distinct.
-
-Give one exact Lean-style theorem chain for partner, complement covariance, and the incidence adapter. State what witnesses live in Prop and what must be data. State a counterexample showing why independent receipt acceptance cannot select links, and design exact Rust checks independent of your proof. Keep all assumptions explicit, including scope binding. No external theory nomenclature, data, or tools. Return a proof sketch with signatures and the shortest falsifying examples.

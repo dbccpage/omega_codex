@@ -1,2 +1,0 @@
-- 004_projection_obstruction
-- PO-004 — Extensive Correlation Information and Quantum-Host Defect Bounds

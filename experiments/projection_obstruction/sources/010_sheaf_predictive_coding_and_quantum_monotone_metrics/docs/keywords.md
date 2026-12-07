@@ -1,2 +1,0 @@
-- 004_projection_obstruction
-- PO-010 — Sheaf Cohomological Predictive Coding and Quantum Monotone Metrics
