@@ -12,10 +12,10 @@ from pathlib import Path
 
 def _find_repo_root(start: Path) -> Path:
     for candidate in start.parents:
-        if (candidate / "atlas" / "papers" / "000_genesis" / "code" / "grammar").is_dir():
+        if (candidate / "atlas" / "papers" / "000_anomalon_cosmos" / "ANA-003-GEN" / "code" / "grammar").is_dir():
             return candidate
     raise FileNotFoundError(
-        f"Could not locate atlas/papers/000_genesis/code/grammar above {start}"
+        f"Could not locate atlas/papers/000_anomalon_cosmos/ANA-003-GEN/code/grammar above {start}"
     )
 
 
@@ -24,7 +24,7 @@ REPO = _find_repo_root(HERE)
 SN_EBNF_PATH = HERE.parent / "grammar" / "sn.ebnf"
 CASES_PATH = HERE.parent / "grammar" / "sn_conformance_cases.json"
 
-GRAMMAR_DIR = REPO / "atlas/papers/000_genesis/code/grammar"
+GRAMMAR_DIR = REPO / "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/code/grammar"
 sys.path.insert(0, str(GRAMMAR_DIR))
 from check_grammars import Grammar
 

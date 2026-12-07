@@ -24,7 +24,7 @@
 
 | Source Estate | Planned Target Path | Disposition Status |
 | --- | --- | --- |
-| [`atlas/papers/000_genesis/`](../../000_genesis/README.md) (`Ch01_GroundAndDiff.lean`, `Ch02_FibersAndU1.lean`) | `lean4/`, `paper.md` | `PENDING` |
+| [`ANA-003-GEN/`](../ANA-003-GEN/README.md) *(relocated from `atlas/papers/000_genesis/`)* (`Ch01_GroundAndDiff.lean`, `Ch02_FibersAndU1.lean`) | `lean4/`, `paper.md` | `PENDING` |
 | [`fm/lean/AnomalonCosmos/`](../../../../fm/lean/SourceTaxonomy.md) (`Apartness*`, `Beginning`, `Minimality*`, `MinimalSeparation`, `Primitive*`) | `lean4/` | `PENDING` |
 | [`dag/derivations/01_pregenesis/`](../../../../dag/derivations/01_pregenesis/) & [`02_genesis/`](../../../../dag/derivations/02_genesis/README.md) | `paper_claim_ledger.md` | `PENDING` |
 | [`experiments/0_u0_u1_genesis_results/`](../../../../experiments/0_u0_u1_genesis_results/FINDINGS_AND_ROADMAP.md) (`u0_decision_memory/`, `finite_record_controls/`) | `code/`, `code/test/` | `PENDING` |

@@ -26,7 +26,7 @@
 
 | Source Estate | Planned Target Path | Disposition Status |
 | --- | --- | --- |
-| [`atlas/papers/000_genesis/`](../../000_genesis/README.md) (`Ch04_HorizonAndEndogenous.lean`, `code/grammar/check_grammars.py`) | `lean4/`, `code/`, `paper.md` | `PENDING` |
+| [`ANA-003-GEN/`](../ANA-003-GEN/README.md) *(relocated from `atlas/papers/000_genesis/`)* (`Ch04_HorizonAndEndogenous.lean`, `code/grammar/check_grammars.py`) | `lean4/`, `code/`, `paper.md` | `PENDING` |
 | [`dag/derivations/05_mssn_sn/`](../../../../dag/derivations/05_mssn_sn/README.md) (`TFQ-0333..0342`, `TFQ-0510..0535`) | `paper_claim_ledger.md` | `PENDING` |
 | [`education/`](education/README.md) *(relocated from `education/003_mssn/`)* & [`code/rust/`](../../../../code/rust/ARCHITECTURE.md) (`licensed_lift_gate.rs`) | `code/`, `paper_claim_ledger.md` | `RELOCATED / PENDING` |
 | [`ANA-001-SN`](../ANA-001-SN/paper.md) Questions 3–4 (multi-stage assembly & rival grammar/reader bounds) | `lean4/`, `paper.md` | `PENDING` |
