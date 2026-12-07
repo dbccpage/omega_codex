@@ -81,7 +81,7 @@ groups:
     - "experiments/mub_derivations/inventory/render_derivations_dag.py"
     - "experiments/mub_derivations/inventory/test_build.py"
     - "experiments/mub_derivations/inventory/test_dual_home_parity.py"
-  "Repository MUB mathematics and certificate tests":
+  "Repository MUB mathematics and verification":
     - "code/rust/math/mub/check_center_witness.py"
   "kits":
     - "experiments/mub_derivations/kits/d10-upgrade/d10_extension/d10_census_verify.py"

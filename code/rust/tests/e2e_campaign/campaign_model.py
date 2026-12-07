@@ -43,7 +43,7 @@ M1_M4_DEFERRED_MANIFEST_PATHS = (
     "sciences/physics/quantum_physics/electrodynamics/Cargo.toml",
     "wdp/Cargo.toml",
     "runtime/state/Cargo.toml",
-    "sciences/physics/quantum_physics/mub/Cargo.toml",
+    "math/mub/Cargo.toml",
 )
 
 M1_M4_PACKAGE_NAME_ALIASES = {

@@ -2385,8 +2385,7 @@ mod tests {
     use std::path::PathBuf;
 
     fn repo_cert_path() -> PathBuf {
-        PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-            .join("../../../lean4/MUB/v_eq_iu_compact_cover.json")
+        super::lean_mub_dir().join("v_eq_iu_compact_cover.json")
     }
 
     #[test]
@@ -2852,4 +2851,27 @@ mod tests {
             elapsed.as_millis()
         );
     }
+}
+
+#[cfg(test)]
+fn lean_mub_dir() -> std::path::PathBuf {
+    let manifest_dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    if let Some(parent) = manifest_dir.parent() {
+        let standalone_lean = parent.join("lean4");
+        if standalone_lean.is_dir() {
+            if standalone_lean.join("MUB/v_eq_iu_compact_cover.json").is_file()
+                && !standalone_lean.join("v_eq_iu_compact_cover.json").is_file()
+            {
+                return standalone_lean.join("MUB");
+            }
+            return standalone_lean;
+        }
+    }
+    for ancestor in manifest_dir.ancestors() {
+        let candidate = ancestor.join("fm/lean/Math/MUB");
+        if candidate.is_dir() {
+            return candidate;
+        }
+    }
+    manifest_dir.to_path_buf()
 }

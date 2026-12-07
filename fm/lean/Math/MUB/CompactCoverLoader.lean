@@ -1,5 +1,5 @@
 import Lean
-import MUB.CompactCoverCore
+import CompactCoverCore
 
 /-!
 # Elaboration of the deposited interval data

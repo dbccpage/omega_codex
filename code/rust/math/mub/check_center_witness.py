@@ -26,5 +26,5 @@ def fixture():
 
 
 if __name__ == "__main__":
-    if fixture() != Path(__file__).with_name("center_witness.txt").read_text():
+    if fixture() != (Path(__file__).parent / "tests/fixtures/center_witness.txt").read_text():
         sys.exit("center_witness.txt differs from the deposit")

@@ -21,7 +21,7 @@ source files.
 | Chromodynamics | [omega_qcd](quantum_physics/chromodynamics/Cargo.toml) |
 | Majorana models | [engine_majorana](quantum_physics/majorana/Cargo.toml) |
 | Fermion sign problem | [tfqm_fsp](quantum_physics/fermion_sign_problem/Cargo.toml) |
-| MUB applications/research | [omega_mub](quantum_physics/mub/Cargo.toml) |
+| MUB applications/research | [omega_mub](../../math/mub/Cargo.toml) |
 | Gleason verification | [tfqm_gleason_checks](quantum_physics/verification/gleason_checks/Cargo.toml) |
 
 ## Mathematical providers and chemistry

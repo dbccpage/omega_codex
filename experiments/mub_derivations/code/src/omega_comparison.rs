@@ -19,8 +19,11 @@
 //! finite-cover exclusion certificates for a fourth mutually unbiased vector,
 //! built only on the exact arithmetic above. Its certificates are local and
 //! vector-level; none of them bears on whether `MUB(6) = 3`.
+#[path = "apache_verifier.rs"]
 pub mod apache_verifier;
+#[path = "artifact_manifest.rs"]
 pub mod artifact_manifest;
+#[path = "d10_extension.rs"]
 pub mod d10_extension;
 #[path = "comparison_exact.rs"]
 pub mod exact;

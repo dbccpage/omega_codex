@@ -656,7 +656,6 @@ mod tests {
     use flate2::read::DeflateDecoder;
     use sha2::{Digest, Sha256};
     use std::io::Read;
-    use std::path::PathBuf;
 
     fn zip_member_sha256(bytes: &[u8], name: &str) -> Result<String, String> {
         let mut cursor = 0usize;
@@ -699,9 +698,7 @@ mod tests {
 
     #[test]
     fn deposited_witness_member_has_the_recorded_digest() {
-        let path = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join(
-            "../../../kits/one-equator-three-axes/proofs/T1-center-proof.zip",
-        );
+        let path = experiments_root().join("kits/one-equator-three-axes/proofs/T1-center-proof.zip");
         let bytes = std::fs::read(&path).unwrap_or_else(|err| panic!("read {}: {err}", path.display()));
         let digest = zip_member_sha256(&bytes, "input/mub6_t1_exact_attainment.py").expect("member");
         assert_eq!(digest, WITNESS_MEMBER_SHA256);
@@ -791,4 +788,21 @@ mod tests {
         assert_eq!(short_orbit.loci[0].ray_count, 35);
         assert!(short_orbit.loci[0].cubic_eval_rank < 36);
     }
+}
+
+#[cfg(test)]
+fn experiments_root() -> std::path::PathBuf {
+    let manifest_dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    if let Some(parent) = manifest_dir.parent() {
+        if parent.join("kits").is_dir() || parent.join("evidence").is_dir() {
+            return parent.to_path_buf();
+        }
+    }
+    for ancestor in manifest_dir.ancestors() {
+        let candidate = ancestor.join("experiments/mub_derivations");
+        if candidate.join("kits").is_dir() || candidate.join("evidence").is_dir() {
+            return candidate;
+        }
+    }
+    manifest_dir.to_path_buf()
 }

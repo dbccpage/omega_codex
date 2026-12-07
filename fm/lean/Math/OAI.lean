@@ -163,8 +163,6 @@ import Analysis.MatrixSigning.Main
 import Analysis.MetricEntropy.Main
 import Analysis.ModularRecovery.Main
 import Analysis.MumfordShah.CompactExclusion
-import Analysis.MutuallyUnbiased.Bases.ThreeMain
-import Analysis.MutuallyUnbiased.Main
 import Analysis.Naimark.Tracial
 import Analysis.NavierStokes.VelocitySpace
 import Analysis.NefAdjoint.FractionalDensity

@@ -1,5 +1,5 @@
-import MUB.QuantGapReduction
-import MUB.Tfqm.ExtensionCurvatureObstruction
+import QuantGapReduction
+import Tfqm_ExtensionCurvatureObstruction
 import Mathlib.Algebra.Polynomial.Basic
 import Mathlib.Algebra.Polynomial.Coeff
 import Mathlib.Algebra.Polynomial.Eval.Defs

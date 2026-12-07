@@ -148,36 +148,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "mub"
-version = "0.1.0"
-dependencies = [
- "flate2",
- "num-bigint",
- "num-integer",
- "num-rational",
- "num-traits",
- "serde",
- "serde_json",
- "sha2",
- "thiserror",
-]
-
-[[package]]
-name = "mub_n6_cover"
-version = "0.1.0"
-dependencies = [
- "num-bigint",
- "num-integer",
- "num-rational",
- "num-traits",
- "rayon",
- "serde",
- "serde_json",
- "sha2",
- "thiserror",
-]
-
-[[package]]
 name = "num-bigint"
 version = "0.4.8"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -224,11 +194,14 @@ version = "0.1.0"
 dependencies = [
  "flate2",
  "num-bigint",
+ "num-integer",
  "num-rational",
  "num-traits",
+ "rayon",
  "serde",
  "serde_json",
  "sha2",
+ "thiserror",
 ]
 
 [[package]]

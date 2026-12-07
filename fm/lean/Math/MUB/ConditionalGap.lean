@@ -791,6 +791,12 @@ theorem pow10_mul_pow10 (m n : Nat) : pow10 m * pow10 n = pow10 (m + n) := by
   unfold pow10
   exact (Nat.pow_add 10 m n).symm
 
+theorem pow10_le_pow10 {m n : Nat} (h : m ≤ n) : pow10 m ≤ pow10 n :=
+  Nat.pow_le_pow_right (by decide : 0 < 10) h
+
+theorem pow10_lt_pow10 {m n : Nat} (h : m < n) : pow10 m < pow10 n :=
+  Nat.pow_lt_pow_right (by decide : 1 < 10) h
+
 set_option exponentiation.threshold 13000 in
 theorem entry_l1_lt :
     1 + (pow10 10 + 156) * (8 * pow10 9) ^ 1258 < pow10 12600 := by
@@ -852,12 +858,11 @@ theorem leibniz_height (q : Nat) (hq : q ≤ N) :
     have := Nat.add_mul 156 12600 q
     omega
   have hadd : pow10 (156 * q) * pow10 (12600 * q) = pow10 (12756 * q) := by
-    rw [← hexp]
-    simp only [pow10]
-    rw [Nat.pow_add]
+    rw [pow10_mul_pow10, hexp]
   have hlast : pow10 (12756 * q) ≤ pow10 (12756 * N) :=
-    Nat.pow_le_pow_right (by decide : 0 < 10) (Nat.mul_le_mul_left 12756 hq)
-  exact Nat.le_trans (by simpa [hadd] using hmul) hlast
+    pow10_le_pow10 (Nat.mul_le_mul_left 12756 hq)
+  rw [hadd] at hmul
+  exact Nat.le_trans hmul hlast
 
 -- Positive rational roots. Real roots are not in this type.
 
@@ -1055,7 +1060,7 @@ theorem six_lt_two_N : 6 < 2 * N := by
 theorem margin_lt_shifted_pow : 181440 < pow10 (2 * N) := by
   have hsmall : 181440 < pow10 6 := by decide
   have hpow : pow10 6 < pow10 (2 * N) :=
-    Nat.pow_lt_pow_right (by decide : 1 < 10) six_lt_two_N
+    pow10_lt_pow10 six_lt_two_N
   exact Nat.lt_trans hsmall hpow
 
 theorem eta_sq : eta * eta = 1 / (pow10 (12758 * N) : Rat) := by

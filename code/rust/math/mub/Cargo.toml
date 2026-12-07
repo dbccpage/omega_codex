@@ -1,39 +1,152 @@
 [package]
-name = "omega_mub_math"
+name = "omega_mub"
 version = "0.1.0"
 edition = "2021"
 license = "Apache-2.0"
-description = "Exact mathematics of mutually unbiased bases"
+description = "Exact mathematics and verification suites of mutually unbiased bases"
+autobins = false
+autotests = false
+build = "build.rs"
 
 [lib]
-path = "lib.rs"
+name = "omega_mub"
+path = "src/lib.rs"
+doctest = false
+
+[features]
+default = ["omega_workspace"]
+omega_workspace = [
+    "dep:nalgebra",
+    "dep:linear_algebra",
+    "dep:engine_policy",
+    "dep:engine_kernel",
+    "dep:engine_functional",
+    "dep:engine_number_theory",
+    "dep:engine_wdp",
+    "dep:engine_types",
+    "dep:engine_contracts",
+    "dep:engine_homotopy_type_theory",
+    "dep:engine_pipelines",
+    "dep:engine_state",
+    "dep:engine_quantum_physics",
+    "dep:engine_solvers",
+    "dep:engine_certifiers",
+    "dep:engine_symbol_host_runtime",
+]
+external_mub_certificates = []
+# Positive isolation on the original 120 and 84 boxes remains a research check.
+szollosi_raw_isolation_research = []
+python = ["omega_workspace", "dep:pyo3"]
+extension-module = ["python", "pyo3/extension-module"]
+
+[[bin]]
+name = "mub_invariant_systems"
+path = "src/mub_invariant_systems.rs"
 
 [[bin]]
 name = "ct_seed_geometry"
-path = "ct_seed_geometry.rs"
+path = "src/ct_seed_geometry.rs"
+
+[[bin]]
+name = "mub_n6_cover"
+path = "src/mub_n6_cover.rs"
+
+[[bin]]
+name = "verify_global_certificate"
+path = "src/verify_global_certificate.rs"
+
+[[bin]]
+name = "mub_cover"
+path = "src/mub_cover.rs"
+
+[[bin]]
+name = "verify_approximate_triple_floor"
+path = "src/approximate_triple_floor.rs"
 
 [[test]]
 name = "cube_fibers_lean"
-path = "cube_fibers_lean.rs"
+path = "src/test_cube_fibers_lean.rs"
 
 [[test]]
 name = "interval_lean"
-path = "interval_lean.rs"
+path = "src/test_interval_lean.rs"
 
 [[test]]
 name = "published_deposit"
-path = "published_deposit.rs"
+path = "src/test_published_deposit.rs"
+
+[[test]]
+name = "global_certificate_target"
+path = "src/test_global_certificate_target.rs"
+
+[[test]]
+name = "mub_normalized_triples"
+path = "../../tests/mub/test_target_3_normalized_triples.rs"
+required-features = ["omega_workspace"]
+
+[[test]]
+name = "dita_torus_replay"
+path = "../../tests/mub/test_dita_torus_replay.rs"
+required-features = ["omega_workspace"]
+
+[[test]]
+name = "test_mub6_audit_remediations"
+path = "tests/test_mub6_audit_remediations.rs"
+required-features = ["omega_workspace"]
+
+[[test]]
+name = "invariant_systems_replay"
+path = "tests/invariant_systems_replay.rs"
+required-features = ["omega_workspace"]
+
+[[example]]
+name = "grade_one_remaining"
+path = "examples/grade_one_remaining.rs"
+required-features = ["omega_workspace"]
+
+[[example]]
+name = "grade_two_agent_six"
+path = "examples/grade_two_agent_six/main.rs"
+required-features = ["omega_workspace"]
 
 [dependencies]
-engine_combinatorics = { path = "../combinatorics" }
-engine_number_theory = { path = "../number_theory" }
 flate2 = "1"
-num-bigint = "0.4"
-num-rational = "0.4"
+num-bigint = { version = "0.4", features = ["serde"] }
+num-integer = "0.1"
+num-rational = { version = "0.4", features = ["serde"] }
 num-traits = "0.2"
+rayon = "1.11"
 serde = { version = "1", features = ["derive"] }
-serde_json = "1"
+serde_json = { version = "1", features = ["raw_value"] }
 sha2 = "0.10"
+thiserror = "2"
+
+nalgebra = { version = "0.33", optional = true }
+linear_algebra = { path = "../linear_algebra", optional = true }
+engine_policy = { path = "../../core/policy", optional = true }
+engine_kernel = { path = "../../core/kernel", optional = true }
+engine_functional = { path = "../../functional", optional = true }
+engine_number_theory = { path = "../number_theory", optional = true }
+engine_wdp = { path = "../../wdp", optional = true }
+engine_types = { path = "../../core/types", optional = true }
+engine_contracts = { path = "../../core/contracts", optional = true }
+engine_homotopy_type_theory = { path = "../homotopy_type_theory", optional = true }
+engine_pipelines = { path = "../../runtime/pipelines", optional = true }
+engine_state = { path = "../../runtime/state", optional = true }
+engine_quantum_physics = { path = "../../sciences/physics/quantum_physics", optional = true }
+engine_solvers = { path = "../../solvers", optional = true }
+engine_certifiers = { path = "../../core/certifiers", optional = true }
+engine_symbol_host_runtime = { path = "../../runtime/symbol_host_runtime", optional = true }
+pyo3 = { version = "0.29", optional = true }
+
+[dev-dependencies]
+engine_category_theory = { path = "../category_theory" }
+syn = { version = "2", features = ["full", "visit"] }
+proc-macro2 = { version = "1", features = ["span-locations"] }
+
+# Contract governance hook (build.rs); see governance/README.md.
+[build-dependencies]
+governance = { path = "../../governance" }
 
 [lints]
 workspace = true

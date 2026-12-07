@@ -1,4 +1,4 @@
-import MUB.Model
+import Model
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
 import Mathlib.LinearAlgebra.UnitaryGroup
 

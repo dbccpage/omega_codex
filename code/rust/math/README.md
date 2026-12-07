@@ -15,7 +15,7 @@ The crates listed here are members of the [Rust workspace](../Cargo.toml). For e
 | [Homotopy type theory](homotopy_type_theory/) | `engine_homotopy_type_theory` |
 | [Lie theory](lie_theory/) | `engine_lie_theory` |
 | [Linear algebra](linear_algebra/) | `linear_algebra` |
-| [Mutually unbiased bases](mub/) | `omega_mub_math` |
+| [Mutually unbiased bases](mub/) | `omega_mub` |
 | [Number theory](number_theory/) | `engine_number_theory` |
 | [Operad theory](operad_theory/) | `engine_operad_theory` |
 | [Sheaf theory](sheaf_theory/) | `engine_sheaf_theory` |

@@ -1,0 +1,70 @@
+{
+  "source_revision": "375396f99ad9747978c1863a9ff5450151a46ef3",
+  "command": "rustc --edition=2021 -O -C overflow-checks=yes src/local_witness.rs -o /tmp/mub-local-witness && /tmp/mub-local-witness",
+  "inputs": {
+    "near_fourier.txt": "d8499e34a2b79a3ba0075b759684791ff1a53122481ab667b91fac76a27845c3",
+    "reflected.txt": "edb4fbcb2687eb3b204cdaa6b4f7128f7981c21fc7cd23070f30b02456d15d9e"
+  },
+  "checker_sha256": "abecc58262ea5f176228cda1767ee8cad37fb23a08d6227daed9bd2b3013cddb",
+  "stdout": [
+    "hitting-box real-part floor: 50819336311360388/16187813296865280 > 3",
+    "feasible branch denominator: D > 801682596/100000000 > 8",
+    "reflected: 212 orthogonality edges, 544 unbiased edges, 12 candidates",
+    "  retained product edges [0, 0]; original masks [4, 12]; 36 one-product refutations",
+    "  selector 33/45; disjoint pairs 59; lower bound 9 constraints, 97 states",
+    "near_fourier: 644 orthogonality edges, 676 unbiased edges, 310 candidates",
+    "  retained product edges [0, 0]; original masks [19, 10]; 36 one-product refutations",
+    "  selector 23005/25200; disjoint pairs 24967; lower bound 7 constraints, 213 states"
+  ],
+  "retained_edges": {
+    "reflected": {
+      "refined": [
+        0,
+        0
+      ],
+      "deposited": [
+        4,
+        12
+      ]
+    },
+    "near_fourier": {
+      "refined": [
+        0,
+        0
+      ],
+      "deposited": [
+        19,
+        10
+      ]
+    }
+  },
+  "terms": [
+    "Existing hitting certificate on each of five closed seed balls",
+    "Feasible unit phasor and stated collars",
+    "Pinned labels and the specified refined 64-direction graphs"
+  ],
+  "additional_sources": {
+    "src/disjoint_products.rs": "631c9a3452af1fe0cc23cf19ab8151727fe35f9c97cf10d27a89dc69d691c8d0"
+  },
+  "disjoint_minimum": {
+    "reflected": {
+      "candidate_pairs_after_free_rejection": 59,
+      "constraints": 9,
+      "states": 97,
+      "routed": [
+        33,
+        45
+      ]
+    },
+    "near_fourier": {
+      "candidate_pairs_after_free_rejection": 24967,
+      "constraints": 7,
+      "states": 213,
+      "routed": [
+        23005,
+        25200
+      ]
+    }
+  },
+  "checker_path": "src/local_witness.rs"
+}

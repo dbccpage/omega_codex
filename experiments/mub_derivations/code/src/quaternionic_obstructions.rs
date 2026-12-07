@@ -1031,8 +1031,7 @@ pub(crate) fn axrows_box24(x: &[[Box24; 4]; 6]) -> Vec<Vec<Box24>> {
 /// Resolve the repository's `One_equator_three_axes_verification` directory for tests.
 #[cfg(test)]
 pub(crate) fn verification_package_root() -> PathBuf {
-    PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-        .join("../../../kits/one-equator-three-axes")
+    experiments_root().join("kits/one-equator-three-axes")
 }
 
 #[cfg(test)]
@@ -1148,4 +1147,21 @@ mod tests {
             "expected InvalidParameter for krawczyk negative radius, got: {err}"
         );
     }
+}
+
+#[cfg(test)]
+fn experiments_root() -> std::path::PathBuf {
+    let manifest_dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    if let Some(parent) = manifest_dir.parent() {
+        if parent.join("kits").is_dir() || parent.join("evidence").is_dir() {
+            return parent.to_path_buf();
+        }
+    }
+    for ancestor in manifest_dir.ancestors() {
+        let candidate = ancestor.join("experiments/mub_derivations");
+        if candidate.join("kits").is_dir() || candidate.join("evidence").is_dir() {
+            return candidate;
+        }
+    }
+    manifest_dir.to_path_buf()
 }

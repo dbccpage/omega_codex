@@ -47,8 +47,8 @@ use num_rational::BigRational;
 use num_traits::{One, Zero};
 use serde::Serialize;
 
-use crate::exact::cyclotomic::{icyc, omega as cyc_omega, ri, rq, sqrt2, sqrt3, Cyc};
-use crate::exact::interval::Interval;
+use crate::omega_comparison::exact::cyclotomic::{icyc, omega as cyc_omega, ri, rq, sqrt2, sqrt3, Cyc};
+use crate::omega_comparison::exact::interval::Interval;
 use enclosure::{
     cyc_re_im, ival_excludes, ival_point, ival_round_out, ival_sq, ival_width, Radicals,
 };

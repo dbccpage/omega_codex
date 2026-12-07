@@ -1,6 +1,6 @@
-import MUB.ApproxTripleFloor
-import MUB.Model
-import MUB.AgreementMargin
+import ApproxTripleFloor
+import Model
+import AgreementMargin
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.LinearCombination
 

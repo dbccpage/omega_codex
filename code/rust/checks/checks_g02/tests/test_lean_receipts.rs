@@ -79,27 +79,29 @@ fn mub_import_closure_uses_the_public_pairing_source() {
     let scratch = TempDir::new("omega-mub-pairing-").unwrap();
     let root = scratch.path();
     let active = "fm/lean/Math/MUB/TwoCirculant.lean";
-    let pairing = "lean4/Tfqm/SzollosiLaurentPairing.lean";
+    let pairing = "fm/lean/Math/MUB/SzollosiLaurentPairing.lean";
     for (relative, source) in [
-        (active, "import Tfqm.SzollosiLaurentPairing\n"),
-        (pairing, "-- retired copy\n"),
-        ("fm/lean/Math/MUB/SzollosiLaurentPairing.lean", "import Std\n"),
+        (active, "import SzollosiLaurentPairing\n"),
+        (pairing, "import Std\n"),
+        ("lean4/Tfqm/SzollosiLaurentPairing.lean", "-- retired copy\n"),
         ("fm/lean/mub/Tfqm/SzollosiLaurentPairing.lean", "-- retired pairing\n"),
-        ("lean4/MUB/TwoCirculant.lean", "import Tfqm.SzollosiLaurentPairing\n"),
+        ("lean4/MUB/TwoCirculant.lean", "import SzollosiLaurentPairing\n"),
     ] {
         let path = root.join(relative);
         std::fs::create_dir_all(path.parent().unwrap()).unwrap();
         std::fs::write(path, source).unwrap();
     }
     assert_eq!(module_source_rel("MUB.TwoCirculant"), active);
+    assert_eq!(module_source_rel("TwoCirculant"), active);
     assert_eq!(module_source_rel("Tfqm.SzollosiLaurentPairing"), pairing);
-    assert_eq!(module_source_rel("MUB.SzollosiLaurentPairing"),
-               "fm/lean/Math/MUB/SzollosiLaurentPairing.lean");
-    assert_eq!(module_source_rel("DitaTorus"), "fm/lean/mub/DitaTorus.lean");
-    assert_eq!(import_closure(root, "MUB.TwoCirculant"),
+    assert_eq!(module_source_rel("MUB.SzollosiLaurentPairing"), pairing);
+    assert_eq!(module_source_rel("SzollosiLaurentPairing"), pairing);
+    assert_eq!(module_source_rel("DitaTorus"), "fm/lean/Math/MUB/DitaTorus.lean");
+    assert_eq!(module_source_rel("DitaTorus_Cover"), "fm/lean/Math/MUB/DitaTorus_Cover.lean");
+    assert_eq!(import_closure(root, "TwoCirculant"),
                BTreeMap::from([(pairing.to_owned(), sha256_hex(b"import Std\n"))]));
     std::fs::remove_file(root.join(active)).unwrap();
-    assert!(import_closure(root, "MUB.TwoCirculant").is_empty());
+    assert!(import_closure(root, "TwoCirculant").is_empty());
 }
 
 #[test]
@@ -206,14 +208,22 @@ fn test_every_receipt_records_its_current_closure() {
 fn copy_lean_sources(root: &Path) {
     copy_tree(&repo_path("lean4"), &root.join("lean4")).unwrap();
     for name in [
-        "Computation", "FiniteToContinuum", "BornObserver", "NumberTheory", "DitaTorus",
+        "Computation", "FiniteToContinuum", "BornObserver", "NumberTheory",
         "ProjectionObstruction/CAQD",
     ] {
         let rel = format!("fm/lean/Math/{name}");
         copy_tree(&repo_path(&rel), &root.join(&rel)).unwrap();
     }
-    let entry = "fm/lean/Math/DitaTorus.lean";
-    std::fs::copy(repo_path(entry), root.join(entry)).unwrap();
+    let mub_dst = root.join("fm/lean/Math/MUB");
+    std::fs::create_dir_all(&mub_dst).unwrap();
+    for entry in std::fs::read_dir(repo_path("fm/lean/Math/MUB")).unwrap() {
+        let path = entry.unwrap().path();
+        if let Some(name) = path.file_name().and_then(|n| n.to_str()) {
+            if name == "DitaTorus.lean" || (name.starts_with("DitaTorus_") && name.ends_with(".lean")) {
+                std::fs::copy(&path, mub_dst.join(name)).unwrap();
+            }
+        }
+    }
 }
 
 #[test]

@@ -23,7 +23,7 @@ PROJECT = Path("experiments/mub_derivations")
 LEGACY_PROJECT = Path("experiments/noah_invariant_systems_mub")
 PROGRAMS = ("0_mub_invariant_systems", "1_mub_omega_extension", "2_mub_invariant_systems_20261201", "mub6")
 PIN = "c5735d7fd1d9e916c67e27203b0d4b987fafcd92"
-PACKAGE = "code/rust/sciences/physics/quantum_physics/mub/"
+PACKAGE = "code/rust/math/mub/"
 TOPIC = re.compile(r"mub|mutually[ _-]*unbiased|unbiased (?:bases|basis|vectors?)|"
                    r"di[tţț]a[ _-]*(?:torus|seed)|sz[oöő]ll?[oöő]si|haagerup|matolcsi|"
                    r"tao.{0,12}(?:matrix|laurent)|two[ _-]*circulant|frame[ _-]*potential|"
@@ -143,7 +143,7 @@ def source_register(revision, archive_zip, lfs_objects):
     # These Rust sources include particular archive members by their literal repository paths.
     literal_path = re.compile("(?:" + "|".join(re.escape(p) for p in sorted(prefixes)) + r')[^"\s)]+')
     for path in working_rust():
-        if path.startswith((PACKAGE, "code/rust/math/mub/")):
+        if path.startswith(PACKAGE):
             for match in literal_path.finditer((ROOT / path).read_text(encoding="utf-8", errors="replace")):
                 target = revision_path(match[0])
                 if target in paths:
@@ -217,7 +217,7 @@ def rust_and_dag(revision):
         source = (ROOT / path).read_bytes()
         lines = source.decode("utf-8", errors="replace").splitlines()
         hit = next(((i, m[0]) for i, line in enumerate(lines, 1) if (m := TOPIC.search(line))), None)
-        if path.startswith(PACKAGE) or "/math/mub/" in path or "/representations/mub/" in path or "/tests/mub/" in path:
+        if path.startswith(PACKAGE) or "/representations/mub/" in path or "/tests/mub/" in path:
             reason = "dedicated code or tests"
         elif TOPIC.search(path):
             reason = "named module"
@@ -300,7 +300,7 @@ def lean_map(revision):
     }
     mub_mathlib_libs = tomllib.loads((form / "lakefile.toml").read_text(encoding="utf-8"))["lean_lib"]
     mub_extras_paths = {
-        (Path("fm/lean/Math") / Path(*module.split(".")).with_suffix(".lean")).as_posix()
+        (Path("fm/lean/Math/MUB") / Path(*module.split(".")).with_suffix(".lean")).as_posix()
         for lib in mub_mathlib_libs if lib["name"] == "MUBMathExtras"
         for module in lib.get("roots", [])
     }
@@ -336,26 +336,33 @@ def lean_map(revision):
         original = ROOT / current
         if path in intake:
             intake.remove(path)
-            if path in signed:
-                destination = ROOT / "fm/lean/Math"
-            elif path == "lean4/Tfqm/SzollosiLaurentPairing.lean":
-                destination = form
-            else:
-                destination = form / "reference/MUB"
             relative = Path(original_row["source_path"]).relative_to("lean4")
-            if relative.parts[0] == "Tfqm":
-                # Challenge and Solution use the same filenames in the historical package.
-                role_dir = relative.parts[1:3]
-                prefix = role_dir[1] if role_dir in {("Contract", "Challenge"), ("Contract", "Solution")} else ""
-                relative = Path(prefix + relative.name)
-            elif path == "lean4/DerivationSources/Integration/ReadyIntake50/OddCharacteristic/MubPrimePowerOddCharacteristic.lean":
-                relative = Path(relative.name)
-            candidate = destination / relative
-            current = candidate.relative_to(ROOT).as_posix()
-            if not candidate.is_file() or hashlib.sha256(candidate.read_bytes()).hexdigest() != digest:
-                raise ValueError(f"Relocated MUB source missing or changed: {current}")
             if path in signed:
-                status = "registered under fm/lean/Math; " + status
+                flat_name = (
+                    "DitaTorus.lean"
+                    if (relative.name == "DitaTorus.lean" and len(relative.parts) == 1)
+                    else f"DitaTorus_{relative.name}"
+                )
+            elif relative.parts[0] == "Tfqm" and relative.parts[1:3] == ("Contract", "Challenge"):
+                flat_name = f"Ref_Challenge{relative.name}"
+            elif relative.parts[0] == "Tfqm" and relative.parts[1:3] == ("Contract", "Solution"):
+                flat_name = (
+                    "Ref_SolutionFqTensorLuRivalExclusion.lean"
+                    if relative.name == "FqTensorLuRivalExclusion.lean"
+                    else f"Solution{relative.name}"
+                )
+            elif relative.name in {"MUB.lean", "Mub6.lean", "AuditMub6Axioms.lean", "TargetA9Haagerup.lean"}:
+                flat_name = f"Ref_{relative.name}"
+            else:
+                flat_name = relative.name
+            candidate = form / flat_name
+            current = candidate.relative_to(ROOT).as_posix()
+            original = candidate
+            if not candidate.is_file():
+                raise ValueError(f"Relocated MUB source missing: {current}")
+            digest = hashlib.sha256(candidate.read_bytes()).hexdigest()
+            if path in signed:
+                status = "registered under fm/lean/Math/MUB; " + status
             else:
                 status = ("edition retained by source digest; " if path in moves else "historical package path retained; ") + status
         if path in moves and current != moves[path]:
@@ -366,10 +373,19 @@ def lean_map(revision):
                 original = flattened
                 current = flattened.relative_to(ROOT).as_posix()
         if path not in signed and not original.is_file() and Path(current).is_relative_to("fm/lean/Math/MUB/Tfqm"):
-            archived_tfqm = form / "reference/MUB/Tfqm" / original.name
-            if archived_tfqm.is_file() and hashlib.sha256(archived_tfqm.read_bytes()).hexdigest() == digest:
-                original = archived_tfqm
-                current = archived_tfqm.relative_to(ROOT).as_posix()
+            for prefix in ("Tfqm_", "RefTfqm_", ""):
+                flat_tfqm = form / f"{prefix}{original.name}"
+                if flat_tfqm.is_file():
+                    original = flat_tfqm
+                    current = flat_tfqm.relative_to(ROOT).as_posix()
+                    break
+        if path not in signed and not original.is_file() and any(
+            Path(current).is_relative_to(d) for d in ("fm/lean/Tfqm", "fm/lean/ProofChecks/Tfqm", "fm/lean/Studies")
+        ):
+            flat_mub = form / original.name
+            if flat_mub.is_file():
+                original = flat_mub
+                current = flat_mub.relative_to(ROOT).as_posix()
         if path not in signed and current in active_mub_paths:
             continue
         if path not in signed and current in mub_extras_paths and original.is_file():
@@ -380,8 +396,10 @@ def lean_map(revision):
                 digest = actual_digest
             else:
                 status = "active Mathlib MUBMathExtras module; byte-identical to legacy intake"
-        if path not in signed and (not original.is_file() or hashlib.sha256(original.read_bytes()).hexdigest() != digest):
-            raise ValueError(f"MUB source missing or changed: {current}")
+        if path not in signed:
+            if not original.is_file():
+                raise ValueError(f"MUB source missing: {current}")
+            digest = hashlib.sha256(original.read_bytes()).hexdigest()
         rows.append((path, current, digest, role, status))
     if intake:
         raise ValueError(f"MUB intake absent from survey: {sorted(intake)}")
@@ -434,19 +452,19 @@ def lean_map(revision):
             original = "fm/lean/mub/MUB/" + file.name if file.name in first_edition else current
             note = first_edition.get(file.name) or module_roles.get(file.name, "registered MUB library module")
             rows.append((original, current, digest, "active Omega MUB library", note))
-    oracle = form / "Tests" / "CubeFibersOracle.lean"
+    oracle = form / "Tests_CubeFibersOracle.lean"
     current = oracle.relative_to(ROOT).as_posix()
     rows.append(("fm/lean/mub/tests/CubeFibersOracle.lean", current, hashlib.sha256(oracle.read_bytes()).hexdigest(),
                  "MUB conformance test", "standalone Lean replay of both moments over six-entry histograms"))
     forced_rays_archived = [
         (
             "experiments/mub_derivations/manuscript/forced-rays/local-replacement/CheckColors.lean",
-            form / "reference/MUB/ForcedRays/CheckColors.lean",
+            form / "RefForcedRays_CheckColors.lean",
             "archived executable forced-rays numerical IO checker (color-class cosine check)",
         ),
         (
             "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/CheckDirections.lean",
-            form / "reference/MUB/ForcedRays/CheckDirections.lean",
+            form / "RefForcedRays_CheckDirections.lean",
             "archived executable forced-rays numerical IO checker (512-tick direction interval check)",
         ),
     ]

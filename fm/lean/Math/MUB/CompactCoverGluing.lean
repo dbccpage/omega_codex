@@ -1,4 +1,4 @@
-import MUB.CompactCoverCore
+import CompactCoverCore
 
 /-! Finite closed-cover gluing, independent of the field of phase parameters. -/
 namespace MUBFullBridge.CompactCover
