@@ -26,7 +26,6 @@ num-bigint = "0.4"
 num-rational = "0.4"
 num-traits = "0.2"
 num-integer = "0.1"
-omega_codex_kernels = { path = "../../core/omega_codex_kernels" }
 
 [dev-dependencies]
 engine_number_theory = { path = "../../math/number_theory" }

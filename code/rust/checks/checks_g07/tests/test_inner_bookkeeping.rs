@@ -7,8 +7,6 @@
 
 use num_rational::Ratio;
 use num_traits::Zero;
-use omega_codex_kernels::spine::information::gaussian_readout::{axis_sum, mix as mix_g2, swap as swap_g2, ZERO_GI};
-use omega_codex_kernels::spine::information::inner_bookkeeping::*;
 
 #[test]
 fn psd_box_census_m_vs_mprime_and_bookkeeping_predicates() {

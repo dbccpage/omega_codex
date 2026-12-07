@@ -2,7 +2,6 @@
 use codex_check_common::recorded_path;
 use codex_check_common::{repo_root, sha256_hex};
 use num_traits::{One, Zero};
-use omega_codex_kernels::{spine::succession::prefix_endpoint, wdp::linalg};
 use serde_json::Value;
 use std::{
     env, fs,

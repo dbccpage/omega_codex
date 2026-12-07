@@ -1,6 +1,3 @@
-use omega_codex_kernels::lggr_recovery::batch01::reports::{
-    delta, delta2, phone_totals, PHONE,
-};
 
 #[test]
 fn boolean_defects_stay_in_range_and_the_witnesses_separate() {

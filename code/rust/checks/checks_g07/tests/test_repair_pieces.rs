@@ -1,5 +1,5 @@
 //! Checks for DER-11030 (`WitnessedDifference.RepairPieces`, Rust module
-//! `omega_codex_kernels::spine::information::repair_pieces`).
+//! `spine::information::repair_pieces`).
 //!
 //! What is compared with what:
 //! - the number of conserved labellings in `{-1, 0, 1}` with acyclic zero set, found here with
@@ -16,10 +16,6 @@
 //! That the listed labellings are the pieces on every graph is the open statement OWE-9030.
 //! The agreement here is evidence on the graphs and loads run.
 
-use omega_codex_kernels::spine::information::repair_pieces::{
-    bouquet, complete, diamond, diamond_with_pendant_triangle, dot, figure_eight, k33, least_cost, max_piece, pieces,
-    prism, sum_abs, theta, triangle, wheel4, words, Graph,
-};
 
 fn lean_fixtures() -> Vec<(&'static str, Graph, usize)> {
     vec![

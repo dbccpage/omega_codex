@@ -13,16 +13,6 @@ use std::time::{Duration, SystemTime};
 
 use num_traits::Zero;
 
-use omega_codex_kernels::gauge_selection::gs000_coord_additivity::{check_coord_additivity_axioms, l1_norm};
-use omega_codex_kernels::gauge_selection::gs002_so_k::so_k_cycle_obstruction_norm;
-use omega_codex_kernels::gauge_selection::gs003_observer_geometries::{
-    helstrom_trace_distance_qubit, triangle_separation_benchmark,
-};
-use omega_codex_kernels::po::core_types::{q, qr, qv, RationalMatrix};
-use omega_codex_kernels::po::dual_certifier::{solve_projection_obstruction, verify_dual_witness_certificate};
-use omega_codex_kernels::po::higher_cell::HigherCellOperatorSpace;
-use omega_codex_kernels::po::receipts::{compiled_artifact_failures, olean_path, sha256_hex, verify_lean_receipt_file};
-use omega_codex_kernels::po::simplicial::SimplicialComplex;
 
 use super::unit::repo_root;
 
@@ -104,7 +94,6 @@ fn tetrahedron_degree2_zero_duality_gap() {
 #[test]
 fn existing_receipts_replay() {
     let root = repo_root();
-    use omega_codex_kernels::po::receipts::{parse_json, Json};
     let registry = parse_json(&fs::read_to_string(root.join("dag/derivations/integration/verification/lean_receipt_modules.json")).unwrap()).unwrap();
     let Some(Json::Array(modules)) = registry.get("modules") else {
         panic!("Lean receipt registry must list modules");

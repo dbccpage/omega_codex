@@ -10,7 +10,7 @@
 //!    `engine_number_theory::character_sums::verify_character_sum_identities` across
 //!    `Cyc12`, `Cyc24`, `Cyc5`, `Cyc28`, `Cyc44`, `Cyc52`, and `Cyc120`;
 //! 3. Prime Gauss sum norm `|g_p|^2 = p` and sign law `g_p^2 = (-1)^((p-1)/2) * p` cross-checked
-//!    between `omega_codex_kernels::...::gauss` and `engine_number_theory::cyclotomic_field::gauss_sum`;
+//!    between `...::gauss` and `engine_number_theory::cyclotomic_field::gauss_sum`;
 //! 4. Negative controls: zero-trace degeneracy, incompatible cyclotomic host refusal, and
 //!    even-characteristic (`p = 2`: `GF(4)`, `GF(8)`) failure of `|G(a, b)|^2 = q`.
 
@@ -26,11 +26,6 @@ use engine_number_theory::cyclotomic52::Cyc52;
 use engine_number_theory::cyclotomic_field::{gauss_sum, CyclotomicNumber};
 use engine_number_theory::finite_field::FiniteField;
 use engine_number_theory::rational::ri;
-use omega_codex_kernels::spine::information::phase_kernels::finite_field_gauss_norm::ExplicitFinField;
-use omega_codex_kernels::spine::information::phase_kernels::gauss_norm::gauss;
-use omega_codex_kernels::spine::information::phase_kernels::ring::{
-    conj, cyclic_mul, cyclotomic, equals_integer,
-};
 
 const CANONICAL_ODD_FIELDS: [(usize, usize, usize); 9] = [
     (3, 1, 3),

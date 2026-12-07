@@ -2,7 +2,6 @@
 
 use std::collections::{BTreeMap, BTreeSet};
 
-use omega_codex_kernels::wdp::chapters::ch16_spatial_curvature::function_descends_obstruction;
 
 #[test]
 fn sealed_receipt_and_two_mark_coboundaries() {

@@ -1,5 +1,5 @@
 //! Checks for DER-11500 (`PhaseKernels.QuadraticMassKeeping`, Rust module
-//! `omega_codex_kernels::spine::information::phase_kernels::quadratic_mass_keeping`).
+//! `spine::information::phase_kernels::quadratic_mass_keeping`).
 //!
 //! What is compared with what:
 //! - all `p^p` cost tables at p = 3, 5, 7: mass keeping holds exactly for the quadratic tables;
@@ -12,13 +12,6 @@
 //! Finite checks are evidence for the cases run; the statement for every odd prime is the Lean
 //! module.
 
-use omega_codex_kernels::spine::information::phase_kernels::quadratic_mass_keeping::{
-    census, gauss_counts, inverse_of_four_a, keeps_mass, keeps_mass_cyclotomic, plane_wave_lhs,
-    plane_wave_rhs, quadratic, quadratic_tables,
-};
-use omega_codex_kernels::spine::information::phase_kernels::ring::{
-    cyclotomic, eq_prime, md, rotate, vanishes,
-};
 
 #[test]
 fn census_p3_p5_p7_mass_keeping_iff_quadratic() {

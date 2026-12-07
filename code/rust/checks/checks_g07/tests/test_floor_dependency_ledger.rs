@@ -2,10 +2,6 @@
 //! (`WitnessedDifference.FloorDependencyLedger` and the elaborated-Expr floor census).
 
 use codex_check_common::{read_json, repo_path};
-use omega_codex_kernels::spine::floor_dependency_ledger::{
-    all_fin3_maps, check_at_most_one_closure, is_equivariant_partner_selector_fin3,
-    is_free_involution_fin3, row_within_constructive_ceiling, ClosedFormer, ModuleDependencyRow,
-};
 use std::collections::BTreeSet;
 
 const CENSUS_REL: &str = "dag/derivations/06_wdp/floor_dependency_ledger/elaborated_expr_census.json";

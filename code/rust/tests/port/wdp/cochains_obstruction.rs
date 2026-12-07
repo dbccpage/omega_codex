@@ -1,11 +1,6 @@
 //! Ports of test_cochains_unit.py, test_obstruction_unit.py,
 //! test_quotient_certificate_input_firewall.py, test_adversarial_certificate_mutations.py,
 //! test_adversarial_boundary_mutations.py, test_pipeline_cochain_to_obstruction.py.
-use omega_codex_kernels::wdp::cochains::*;
-use omega_codex_kernels::wdp::core_types::{rat, rint, Rat, RefusalCode};
-use omega_codex_kernels::wdp::discrete_gauge_and_topology::{edge_sign_gauge_transport, lggr_quotient_verdict};
-use omega_codex_kernels::wdp::obstruction::*;
-use omega_codex_kernels::wdp::sameness_and_refinement::antisymmetrized_excess;
 
 use super::common::{square, tetrahedron, triangle};
 

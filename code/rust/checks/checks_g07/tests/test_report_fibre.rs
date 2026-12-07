@@ -1,5 +1,5 @@
 //! Checks for DER-12800 (`BlackHoles.ReportFibre`, Rust module
-//! `omega_codex_kernels::spine::information::report_fibre`).
+//! `spine::information::report_fibre`).
 //!
 //! What is compared with what:
 //! - for every bijection `u` of `0..n` (n <= 5) and every report `r : 0..n -> 0..m` (m <= 3),
@@ -16,10 +16,6 @@
 //!
 //! Finite checks are evidence for the cases run; the general statements are the Lean module.
 
-use omega_codex_kernels::spine::information::report_fibre::{
-    after_step, apply_counts, count_box, fibre_sizes, injective_on_box, integer_inverse, inverse,
-    keeps_mass_on_box, mul2, read_back, reads_back,
-};
 
 fn permutations(n: usize) -> Vec<Vec<usize>> {
     if n == 0 {

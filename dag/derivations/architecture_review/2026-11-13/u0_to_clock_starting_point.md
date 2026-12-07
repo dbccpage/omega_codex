@@ -254,7 +254,7 @@ theorem three_fifths_boost_preserves_interval (t x : Q) :
       squaredInterval t x
 ```
 
-#### C. [`code/rust/src/wdp/clock_comparison.rs`](../code/rust/src/wdp/clock_comparison.rs) (`omega_codex_kernels::wdp::clock_comparison`)
+#### C. [`code/rust/src/wdp/clock_comparison.rs`](../code/rust/src/wdp/clock_comparison.rs) (`wdp::clock_comparison`)
 
 ```rust
 #[derive(Clone, Debug, PartialEq, Eq)]

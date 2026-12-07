@@ -1,5 +1,5 @@
 //! Finite checks for Stage 8 (`DER-14800`, `DER-14801`, `DER-14802`),
-//! Rust module `omega_codex_kernels::spine::information::reasoning_gates_stage8`.
+//! Rust module `spine::information::reasoning_gates_stage8`.
 //!
 //! Scope: exact integer replay of all four Stage 8 reasoning gates (Descent `DER-13002`,
 //! Closure `DER-13004`, Holonomy `DER-13003` + `DER-14500`, and Record-Relative
@@ -10,27 +10,6 @@
 //! converse and binary counterexample censuses (`DER-14802`, retiring `OWE-22` via
 //! `DISCHARGED_BY`), and checked arithmetic / domain boundary refusal receipts.
 
-use omega_codex_kernels::spine::information::reasoning_gates_stage8::{
-    actor_consistent_with_transcript, checked_sha256_hex, checked_walk_tally, ck_add_i128,
-    ck_add_i64, ck_add_u32, ck_add_usize, ck_div_i64, ck_div_usize, ck_get, ck_get_copied,
-    ck_get_mut, ck_i64_from_i128, ck_i64_from_usize, ck_mul_i128, ck_mul_i64, ck_mul_usize,
-    ck_neg_i128, ck_neg_i64, ck_pow_usize, ck_rem_i64, ck_rem_usize, ck_sub_i128, ck_sub_i64,
-    ck_sub_u32, ck_sub_usize, ck_u32_from_usize, ck_usize_from_i64, closure_eval_sharp_on_actor,
-    compare_first_demand_indices, direct_same_t_sharp_on_actor, eval_closure_gate,
-    eval_descent_gate, eval_determination_custody_gate, eval_holonomy_gate,
-    eval_record_determination, restricted_below_n_closure_eval, reunion_scream_graph_stage8,
-    run_adversarial_five_vector_audit, run_closure_two_report_census,
-    run_descent_function_space_census, run_determination_192_census,
-    run_fixed_report_readout_census, run_holonomy_triangle_and_parallel_census,
-    run_n4_three_positive_links_census, run_transcript_converse_census, run_unary_converse_census,
-    transcript_cls, transcript_cls_eval, transcript_closure_eval, verify_woland_cross_check,
-    BoundCheckerReceipt, ClaimBucketStage8, ClaimEnvelopeStage8, CustodyHopStage8,
-    DirectedTallyLink, DirectedWalkStep, FiniteRungRegime, GateKind, ObservationReportStage8,
-    ProbeEntryStage8, ReasoningRefusalDetail, RungEventStage8, StakeLabelStage8,
-    SuppliedTermStage8, MAX_GATE_RECORDS, MAX_HOLONOMY_LINKS, MAX_HOLONOMY_PLACES,
-    MAX_PROBE_RANGE, MAX_REGIME_ARITY, MAX_REGIME_DATA, MAX_REPORT_FAMILY,
-    MAX_WALK_STEPS_STAGE8,
-};
 
 #[test]
 fn der14800_descent_and_closure_function_space_and_copy_protocol_censuses() {

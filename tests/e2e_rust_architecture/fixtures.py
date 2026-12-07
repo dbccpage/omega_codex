@@ -1895,12 +1895,6 @@ def inject_f04_misplaced_core_physics(repo_root: Path) -> Path:
     return repo_root / "code/rust/core/types/q_continuum.rs"
 
 
-def inject_f05_root_kernel_monolith(repo_root: Path) -> Path:
-    """Inject retired `core/omega_codex_kernels` monolith crate and root `lib.rs`."""
-    _write_text(repo_root / "code/rust/lib.rs", "pub fn legacy_root() {}\n")
-    return _write_crate(repo_root / "code/rust", "core/omega_codex_kernels", "omega_codex_kernels")
-
-
 def inject_f05_spine_shim(repo_root: Path) -> Path:
     """Inject retired `code/rust/spine/signed_tensor_crossing.rs` shim."""
     return _write_text(

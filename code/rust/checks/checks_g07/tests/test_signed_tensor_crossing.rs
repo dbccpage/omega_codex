@@ -1,6 +1,6 @@
 //! Integration and cross-verification suite for Milestone M3 (`FI-04..FI-11`, `FI-13`, `FI-16`).
 //!
-//! Cross-checks `omega_codex_kernels::spine::signed_tensor_crossing` against:
+//! Cross-checks `spine::signed_tensor_crossing` against:
 //! 1. `linear_algebra::backend::basic_matrix::BasicMatrix` (`BigRational` and `Rational64` RREF,
 //!    pivot columns, kernel basis, and `admit_rank_nullity`),
 //! 2. Exhaustive `135,135`-tree (`n = 8`), `945`-tree (`n = 6`), and `15`-tree (`n = 4`) evaluation,
@@ -18,8 +18,6 @@ use linear_algebra::linear_algebra::rank::{
 use num_bigint::BigInt;
 use num_rational::{BigRational, Rational64};
 use num_traits::Zero;
-use omega_codex_kernels::spine::signed_tensor_crossing::*;
-use omega_codex_kernels::ExactRat;
 
 fn exact_rat_to_big_rational(r: ExactRat) -> BigRational {
     BigRational::new(BigInt::from(r.num()), BigInt::from(r.den()))

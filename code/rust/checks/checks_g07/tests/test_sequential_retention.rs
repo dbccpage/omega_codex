@@ -1,5 +1,5 @@
 //! Checks for DER-11010 (`WitnessedDifference.SequentialRetention`, Rust module
-//! `omega_codex_kernels::spine::information::sequential_retention`).
+//! `spine::information::sequential_retention`).
 //!
 //! What is compared with what:
 //! - `adequate` against `proper` (Lean `adequate_iff_proper`) for every summary into at most
@@ -16,10 +16,6 @@
 //! module. That the least count is a chromatic number is the definition of that number; the
 //! count against every later report at once is OWE-9010.
 
-use omega_codex_kernels::spine::information::sequential_retention::{
-    adequate, chromatic_number, conflict, has_loop, jointly_determined, least_summary, lookup,
-    parity_fixture, pentagon_fixture, proper, record_values, repeat_fixture, table_summary, State,
-};
 
 struct Rng(u64);
 impl Rng {

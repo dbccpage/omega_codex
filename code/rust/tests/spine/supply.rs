@@ -8,8 +8,6 @@
 //! fails. The Rust checks finite instances only; passing is evidence on the
 //! enumerated cases and not a proof of the Lean statement.
 
-use omega_codex_kernels::spine::floor::{homs, is_hom, maps, Ptd, Rel};
-use omega_codex_kernels::spine::supply::{der_400, der_401, der_402, der_403};
 
 fn preds(n: usize) -> Vec<Vec<bool>> {
     (0u32..(1 << n)).map(|bits| (0..n).map(|i| bits >> i & 1 == 1).collect()).collect()

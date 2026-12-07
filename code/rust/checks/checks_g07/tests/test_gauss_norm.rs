@@ -1,5 +1,5 @@
 //! Checks for DER-11501 (`PhaseKernels.GaussNorm`, Rust module
-//! `omega_codex_kernels::spine::information::phase_kernels::gauss_norm`).
+//! `spine::information::phase_kernels::gauss_norm`).
 //!
 //! What is compared with what:
 //! - `G G- = p` in `Z[z]` for every odd prime p <= 31, every `a != 0` and every `b`, zero read
@@ -8,8 +8,6 @@
 //! - controls for each term: `a = 0`, `p = 2`, and the composite modulus 9 with `a = 3`;
 //! - the Lean fixture in `F_7` with `z = 2` of order 3.
 
-use omega_codex_kernels::spine::information::phase_kernels::gauss_norm::{gauss, norm, ODD_PRIMES_TO_31};
-use omega_codex_kernels::spine::information::phase_kernels::ring::{cyclic_mul, cyclotomic, equals_integer, md};
 
 #[test]
 fn cyclotomic_polynomials_known_values() {

@@ -1,5 +1,5 @@
 //! Checks for DER-11000 (`Computation.PeelOneForm`, Rust module
-//! `omega_codex_kernels::spine::information::peel_one_form`).
+//! `spine::information::peel_one_form`).
 //!
 //! What is compared with what:
 //! - the fibre criterion (degree at most 2 on every coset of `K` iff the third-difference form
@@ -15,7 +15,6 @@
 //! independently of the tensor code under test. Finite checks are evidence for the cases
 //! run; the statement for all sizes is the Lean module, and the candidate count is OWE-9000.
 
-use omega_codex_kernels::spine::information::peel_one_form::{annihilator, branch_bound, rank, Form3};
 
 type Mono = (usize, usize, usize);
 

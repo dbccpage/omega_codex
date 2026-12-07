@@ -7,13 +7,9 @@
 #![allow(dead_code, unused_imports)]
 
 // Crate-root names that some mirror files reach through `crate::`.
-pub use omega_codex_kernels::{gcd_u128, ExactRat};
 
 #[path = "../../math/information_theory/succession"]
 mod succession {
-use omega_codex_kernels::spine::certificate_verifier;
-use omega_codex_kernels::spine::information::change_cost;
-use omega_codex_kernels::spine::own_language;
 pub mod regime4_no_return;
 pub mod relational_retention;
 pub mod naturals;

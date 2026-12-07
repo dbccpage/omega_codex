@@ -91,7 +91,7 @@ jobs:
           name: Test canonical integer roots in word inversion
           command: |
             cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_number_theory --lib rational::tests::integer_sqrt_
-            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_codex_kernels --lib spine::succession::canonical_start_word::
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 --lib spine::succession::canonical_start_word::
       - run:
           name: Test empty rational row reduction
           command: |
@@ -121,7 +121,7 @@ jobs:
           command: |
             cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_number_theory --lib cyclotomic::tests::test_gaussian
             cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_number_theory --lib scalar::tests::gaussian_rationals_form_a_field
-            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_codex_kernels --test port_po unit::gaussian
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 --test port_po unit::gaussian
       - run:
           name: Test canonical max-form LP verification
           command: |
@@ -139,9 +139,9 @@ jobs:
       - run:
           name: Test canonical probability for diagonal quantum states
           command: |
-            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_codex_kernels --lib gauge_selection::gs003_observer_geometries::ownership_tests::
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 --lib gauge_selection::gs003_observer_geometries::ownership_tests::
             cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p engine_finite_probability --lib simplex::tests::total_variation_
-            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 -p omega_codex_kernels --test port_po gs003
+            cargo test --locked --manifest-path code/rust/Cargo.toml -j 1 --test port_po gs003
 
   lean:
     docker:

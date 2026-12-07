@@ -4,10 +4,6 @@
 //! The overflow regressions run under both overflow-check settings
 //! (`cargo test` and `cargo test --release`).
 
-use omega_codex_kernels::spine::information::report_descent::{
-    descent_check, exactness, joint_states_needed, memory_states_needed, reunion_graph,
-    transport, walk_tally, DescentFailure, DescentRefusal, Exactness, GraphRefusal, LengthMismatch, Link,
-};
 
 #[test]
 fn reunion_report_fixtures() {

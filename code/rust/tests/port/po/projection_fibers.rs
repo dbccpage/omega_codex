@@ -2,7 +2,6 @@
 
 use std::collections::BTreeMap;
 
-use omega_codex_kernels::wdp::chapters::ch16_spatial_curvature::function_descends_obstruction;
 
 fn report(state: usize) -> usize {
     state / 2

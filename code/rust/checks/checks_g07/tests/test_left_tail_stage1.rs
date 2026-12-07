@@ -1,5 +1,5 @@
 //! Finite checks for Stage 1 (`DER-14100`, `DER-14101`, `DER-14102`), Rust module
-//! `omega_codex_kernels::spine::information::left_tail_stage1`.
+//! `spine::information::left_tail_stage1`.
 //!
 //! Scope: exact bounded integer censuses with typed refusal paths (`Refused`), zero floats:
 //! 1. Candidate 1 (`C_apart`, `n = 0..=4`): symmetric irreflexive witness tables paired with
@@ -21,17 +21,6 @@
 //!    two-ness entry formers), and exhaustive `Z/2`-equivariant fibre selector checks
 //!    separating equivariant `UniqueChoice` from `BinarySelection`.
 
-use omega_codex_kernels::spine::information::left_tail_stage1::{
-    all_z2_sets, apart_census_all, apart_census_at, audit_left_tail_yardstick, bill_cost,
-    bill_field_size, bill_lean_constructor, bill_verdict, ck_add, ck_add_i64, ck_div,
-    ck_i64_from_usize, ck_mul, ck_neg_i64, ck_pow, ck_rem, ck_shl_u32, ck_shr_u32, ck_sub, ck_u32,
-    ck_usize_from_u32, classify_unary_rewrite, count_equivariant_selectors, count_same_fibres,
-    cycle_descent_census, cycle_global_sections, equivariant_choice_census, eval_former_card,
-    former_ast_census, former_ast_depth, is_cotransitive, is_ends_swap, is_one_closed_ast,
-    is_tight, is_w0_prop, partner_census_all, partner_census_at, rewrite_census,
-    w0_type_bool_readout, FormerAst, LeftTailBill, LeftTailVerdict, Refused, RewriteClass,
-    RewriteMode, UnaryRule, Z2Set, ALL_LEFT_TAIL_BILLS,
-};
 
 #[test]
 fn candidate1_apart_census_exact_counts_and_countermodels() {
@@ -487,7 +476,7 @@ fn explicit_refusal_paths_overflow_domain_and_arity() {
         vec![false, false, false],
     ];
     assert_eq!(
-        omega_codex_kernels::spine::information::left_tail_stage1::count_w0_type_pointed(&asym),
+        spine::information::left_tail_stage1::count_w0_type_pointed(&asym),
         Ok(0)
     );
     assert_eq!(is_w0_prop(&asym, &[1, 0]), Ok(false));

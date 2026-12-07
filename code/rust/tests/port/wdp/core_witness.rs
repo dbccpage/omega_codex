@@ -1,11 +1,6 @@
 //! Ports of test_core_unit.py, test_witness_unit.py, test_adversarial_witness_mutations.py,
 //! plus SHA-256 vectors and digest parity with the Python implementation.
 
-use omega_codex_kernels::wdp::core_types::{rat, rint, GaussianRational, RefusalCode, Refused, Value};
-use omega_codex_kernels::wdp::digest::{canonical_json, payload_digest, sha256_hex};
-use omega_codex_kernels::wdp::witness::{
-    make_witness, verify_witness, ReaccessReceipt, Registration, WitnessReceipt,
-};
 
 fn map(entries: &[(&str, Value)]) -> Value {
     Value::Map(entries.iter().map(|(k, v)| ((*k).to_owned(), v.clone())).collect())

@@ -8,7 +8,6 @@
 //! ledger cites. They do not call, wrap or import the Python `lggr` app.
 
 pub use lggr_evaluation as evaluation;
-pub use omega_codex_kernels::lggr_recovery as recovery;
 pub mod repo;
 pub mod bell;
 pub mod canon;

@@ -1,11 +1,6 @@
 //! Exact clock comparison and conditional finite kinematics controls.
 
 use num_traits::Zero;
-use omega_codex_kernels::wdp::{
-    chapters::duration_sum,
-    clock_comparison::{closed_comparison_sum, MatchedReadouts},
-    rat, rint, Rat,
-};
 
 fn triangle() -> [MatchedReadouts; 3] {
     [

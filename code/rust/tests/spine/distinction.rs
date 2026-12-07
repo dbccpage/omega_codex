@@ -6,7 +6,6 @@
 //! A passing test is evidence on the finite cases enumerated here. The Lean
 //! modules named in `spine::distinction` are the proofs.
 
-use omega_codex_kernels::spine::distinction::*;
 use std::collections::BTreeSet;
 
 fn tuples(len: usize, k: usize) -> Vec<Vec<usize>> {

@@ -103,7 +103,7 @@ python3 -B governance/lean/math_ownership/caqd/replay.py --lean "$LEAN_433" --le
 cmp "$work/caqd.json" governance/lean/math_ownership/caqd/verification.json
 lake env lean --run fm/lean/MUB/Tests/CubeFibersOracle.lean > "$work/cube.tsv"
 cmp "$work/cube.tsv" code/rust/math/mub/cube_fibers_lean.tsv
-OMEGA_REQUIRE_LEAN_ARTIFACTS=1 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p omega_codex_kernels --test port_po
+OMEGA_REQUIRE_LEAN_ARTIFACTS=1 cargo test --offline --locked --manifest-path code/rust/Cargo.toml --test port_po
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --test test_lean_receipts
 python3 -B -m operations.dag.v2_tools.rebuild_f2_replay_sources --check
 ```

@@ -2,11 +2,6 @@
 //! test_canonical_chapters_pipeline.py.
 use std::collections::{BTreeMap, BTreeSet};
 
-use omega_codex_kernels::wdp::canonical_chapters::*;
-use omega_codex_kernels::wdp::chapters::*;
-use omega_codex_kernels::wdp::cochains::FiniteComplex;
-use omega_codex_kernels::wdp::core_types::{rat, rint, GaussianRational, Matrix, Rat, RefusalCode, Value};
-use omega_codex_kernels::wdp::obstruction::exact_quotient_l1;
 
 fn m(rows: &[&[i64]]) -> Matrix {
     rows.iter().map(|r| r.iter().map(|&x| rint(x)).collect()).collect()

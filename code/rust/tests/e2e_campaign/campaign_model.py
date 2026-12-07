@@ -501,17 +501,6 @@ def plan_crate_cargo_commands(
             ),
         ]
 
-    if actual_pkg == "omega_codex_kernels":
-        return [
-            CommandSpec(
-                name=f"tier4_{tier_name}_{actual_pkg}",
-                cmd=["cargo", "test", "--offline", "--locked", "-j", "1", "--manifest-path", str(root_manifest), "-p", actual_pkg, "--lib"],
-                command_kind="test",
-                min_expected_tests=1,
-                canonical_package=actual_pkg,
-            )
-        ]
-
     if has_lib and has_tests:
         return [
             CommandSpec(

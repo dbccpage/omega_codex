@@ -1,5 +1,5 @@
 //! Finite checks for Stage 5 (`DER-14500`, `DER-14501`, `DER-14502`, `DER-14503`),
-//! Rust module `omega_codex_kernels::spine::information::cohomology_stage5`.
+//! Rust module `spine::information::cohomology_stage5`.
 //!
 //! Scope: exact integer graph cohomology (`H^0`, `H^1`, spanning-forest chord
 //! cycle bases, and potential reconstruction), `Z/2` Cech context-cover ranks and
@@ -8,27 +8,6 @@
 //! complexes up to degree 6 with exact `i128` Bareiss and Smith Normal Form ranks,
 //! typed [`Refused`] paths, and zero floats.
 
-use omega_codex_kernels::spine::information::cohomology_stage5::{
-    alt_sign_i128, analyze_graph_cohomology, analyze_simplicial_cohomology, analyze_z2_cech,
-    audit_contextuality_instance, audit_report_closure_instance, bareiss_rank_i128,
-    check_h0_cocycle_and_component_constancy, checked_mat_mul_i128, ck_abs_i128, ck_add,
-    ck_add_i128, ck_add_i64, ck_div, ck_div_i128, ck_i128_from_i64, ck_i128_from_usize, ck_mul,
-    ck_mul_i128, ck_mul_i64, ck_neg_i128, ck_neg_i64, ck_rem, ck_rem_i128, ck_shl_usize,
-    ck_shr_usize, ck_sub, ck_sub_i128, ck_sub_i64, ck_u32, ck_u8_from_usize, ck_usize_from_i128,
-    ck_usize_from_u8, cochain1_from_chord_class, count_local_context_sections, delete_slot,
-    eval_h1_chord_class, eval_walk_tally, graph_coboundary0, graph_fixture_chain,
-    graph_fixture_cube_skeleton, graph_fixture_disconnected_4_3, graph_fixture_disconnected_5_5,
-    graph_fixture_petersen, graph_fixture_reunion, graph_fixture_tetrahedron_skeleton,
-    graph_fixture_two_comp_lean, replay_local_global_obstruction_schema,
-    smith_invariant_factors_i128, solve_exact_potential,
-    solve_z2_target, verify_all_even_odd_contexts_obstruction, verify_chord_basis_decomposition,
-    verify_delete_slot_comm, verify_der55_and_der206_adapters, verify_solid_simplex_cone_homotopy,
-    z2_dot, z2_fixture_four_context_even_control, z2_fixture_ghz, z2_fixture_mermin_peres,
-    z2_fixture_specker_triangle, z2_fixture_three_context_path_control, DirectedGraph, GraphLink,
-    LocalGlobalDomain, Refused, SimplicialComplex, Z2CechSystem, Z2TargetDecision,
-    MAX_CECH_CTXS, MAX_CECH_VARS, MAX_GRAPH_LINKS, MAX_GRAPH_PLACES, MAX_SIMPLICIAL_DIM,
-    MAX_SIMPLICIAL_VERTICES,
-};
 
 #[test]
 fn der14500_graph_cohomology_betti_ranks_chord_classes_and_potentials() {
@@ -744,18 +723,18 @@ fn stage5_checked_arithmetic_and_model_refusal_paths() {
 
     // Non-homomorphism FiniteWPath is refused at construction, and struct-literal
     // FiniteHFamily with mismatched arrow endpoints is refused by holonomy audit.
-    let xor = omega_codex_kernels::spine::information::witnessed_identity_stage3::stage3_xor_obs();
+    let xor = spine::information::witnessed_identity_stage3::stage3_xor_obs();
     let off =
-        omega_codex_kernels::spine::information::witnessed_identity_stage3::stage3_off_image_obs();
+        spine::information::witnessed_identity_stage3::stage3_off_image_obs();
     assert!(
-        omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteWPath::from_parts_checked(
+        spine::information::witnessed_identity_stage3::FiniteWPath::from_parts_checked(
             xor.clone(),
             xor.clone(),
-            omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteBij::from_fwd(
+            spine::information::witnessed_identity_stage3::FiniteBij::from_fwd(
                 vec![0, 1],
             )
             .expect("bij"),
-            omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteBij::from_fwd(
+            spine::information::witnessed_identity_stage3::FiniteBij::from_fwd(
                 vec![1, 0],
             )
             .expect("flip"),
@@ -763,21 +742,21 @@ fn stage5_checked_arithmetic_and_model_refusal_paths() {
         .is_err()
     );
     let mismatched_iso =
-        omega_codex_kernels::spine::information::witnessed_identity_stage3::FiniteWPath::id_path(
+        spine::information::witnessed_identity_stage3::FiniteWPath::id_path(
             &xor,
         )
         .expect("id_xor");
     let forged_fam =
-        omega_codex_kernels::spine::information::higher_categories_stage4::FiniteHFamily {
+        spine::information::higher_categories_stage4::FiniteHFamily {
             objects: vec![
-                omega_codex_kernels::spine::information::higher_categories_stage4::HeteroFamilyObj {
-                    car_tag: omega_codex_kernels::spine::information::higher_categories_stage4::CarrierTypeTag::BoolType,
-                    res_tag: omega_codex_kernels::spine::information::higher_categories_stage4::ReadoutTypeTag::BoolReadout,
+                spine::information::higher_categories_stage4::HeteroFamilyObj {
+                    car_tag: spine::information::higher_categories_stage4::CarrierTypeTag::BoolType,
+                    res_tag: spine::information::higher_categories_stage4::ReadoutTypeTag::BoolReadout,
                     obs: off,
                 },
             ],
             arrows: vec![
-                omega_codex_kernels::spine::information::higher_categories_stage4::DeclaredFamilyArrow {
+                spine::information::higher_categories_stage4::DeclaredFamilyArrow {
                     src: 0,
                     tgt: 0,
                     iso: mismatched_iso,
@@ -785,7 +764,7 @@ fn stage5_checked_arithmetic_and_model_refusal_paths() {
             ],
         };
     assert!(matches!(
-        omega_codex_kernels::spine::information::cohomology_stage5::audit_gauge_holonomy_instance(
+        spine::information::cohomology_stage5::audit_gauge_holonomy_instance(
             "forged_holonomy",
             &forged_fam,
             2
@@ -818,7 +797,7 @@ fn stage5_checked_arithmetic_and_model_refusal_paths() {
         links: vec![GraphLink { src: 99, tgt: 99, tally: 5 }],
     };
     assert!(matches!(
-        omega_codex_kernels::spine::information::cohomology_stage5::graph_d0_matrix(
+        spine::information::cohomology_stage5::graph_d0_matrix(
             &bad_self_loop_graph
         ),
         Err(Refused::InvalidModel { .. })

@@ -4,7 +4,6 @@
 pub mod canon;
 use serde_json::Value;
 use std::collections::BTreeMap;
-use omega_codex_kernels::{wdp_standalone_calculi::witnessed_reasoning::verify_report_collision_obstruction as obstruction, presentation::observers::{kernels::report_fiber_decoder,finite::canonical as classes},spine::information::decoder_minimax::error_states};
 #[derive(Clone,Debug,PartialEq,Eq)]
 pub struct Row { pub state_id:String,pub report:Value,pub query:Value }
 #[derive(Clone,Debug,PartialEq,Eq)]

@@ -1,19 +1,9 @@
 //! Checks for DER-15040..15042 (`BlackHoles.HappyThreeReadings`, Rust module
-//! `omega_codex_kernels::spine::information::happy_three_readings`).
+//! `spine::information::happy_three_readings`).
 
 use std::cmp::Ordering;
 use std::collections::BTreeMap;
 
-use omega_codex_kernels::spine::information::happy_mincut::{boundary_gens, rank_on};
-use omega_codex_kernels::spine::information::happy_three_readings::{
-    audit_cohomology_gate, audit_d5_orbits, audit_regge_to_cut_scope, build_cut_sides,
-    c3_complex, canonical_signed_boundary_gens20, check_cohomology_witness,
-    check_happy_baseline_counts, ck_div_i128, ck_get, contract_bell_pair, d5_map_interval,
-    d5_map_mask, d5_map_qubit, gf2_rank_u128, resew_sides, run_full_happy_audit,
-    run_symplectic_loss_control, run_unfiltered_bell_control, sew_full_happy_patch,
-    signed_group_contains, star6_complex, two_loop_one_face_complex, CheckedRat,
-    CochainComplexF2, CutRefused, SignedPauli,
-};
 
 #[test]
 fn signed_pauli_algebra_and_bell_y_transpose_reference() {

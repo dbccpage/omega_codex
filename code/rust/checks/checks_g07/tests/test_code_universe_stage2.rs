@@ -1,5 +1,5 @@
 //! Finite checks for Stage 2 (`DER-14200`, `DER-14201`, `DER-14202`), Rust module
-//! `omega_codex_kernels::spine::information::code_universe_stage2`.
+//! `spine::information::code_universe_stage2`.
 //!
 //! Scope: exact bounded censuses with typed refusal paths (`Refused`), zero floats:
 //! 1. Code Universe Evaluator (`DER-14200` / `OWE-201`): cardinality and witness-table
@@ -16,19 +16,6 @@
 //!    uniqueness on `occStep`, and bounded `RSt16 -> AggregateTotals` step homomorphism,
 //!    potential/mass preservation, and non-lifting aggregate step counterexamples.
 
-use omega_codex_kernels::spine::information::code_universe_stage2::{
-    add_w, audit_wtree_peano_and_addition, bijection_count, ck_add, ck_div, ck_factorial, ck_mul,
-    ck_pow, ck_rem, ck_shl_u32, ck_shr_u32, ck_sub, ck_u32, ck_usize_from_u32, coarse_equiv_table,
-    code_universe_census, construct_host_bijection, cyclic_two_state_census,
-    cyclic_two_state_solutions, discrete_equiv_table, enabled_step16_transitions, eval_ucode_card,
-    eval_ucode_witnesses, glue_term, is_aggregate_step, is_valid_bijection,
-    is_valid_monotone_host, is_valid_sim, no_floor, no_floor_strict, quotient_representatives,
-    record_totals_census, replay_owe34_translation_checks, rst_is_wf, rst_mass, rst_potential,
-    run_finite_sys, step_rec, succ_w, totals_mass, totals_of_rst, totals_potential,
-    trace_visited_cores, translate_history, ucode_arrow, ucode_prod, wtree_from_usize,
-    wtree_to_usize, zero_w, AggregateTotals, Atom16, CodeBijection, FiniteMonotoneHost, FiniteSim,
-    FiniteStepSystem, RSt16, Refused, Rel16, Step16Kind, UCode, WTree,
-};
 
 #[test]
 fn der14200_code_universe_no_floor_and_bijection_census() {

@@ -2,24 +2,6 @@ use std::fs;
 use std::path::{Path, PathBuf};
 use std::process::Command;
 
-use omega_codex_kernels::spine::information::learning_swarm_stage9::{
-    all_wf_contexts, at_most_n_bound, audit_with_woland, build_signed_receipt, canon_reps,
-    canonical_stage9_32_manifest_and_outcomes, canonical_stage9_claim_book, capped_eval_matrix,
-    capped_probe_next_query, ck_add_u64, ck_add_usize, ck_div_u64, ck_div_usize, ck_mul_usize,
-    ck_pow_usize, ck_shl_u64, ck_sub_usize, class_count, classify_and_route_prompt,
-    closure_eval_insufficiency_witnesses, count_distinct_classes, elevate_claim,
-    evaluate_swarm_batch, first_demand_index_general_opt, has_demand_general_bool, is_sharp_on_actor,
-    minimax_probe_depth, ordered_has_demand_unary_bool, run_capped_probe_proto,
-    run_capped_proto_18_cell_census, run_gen_binary_data3_census, run_mixed_arity_data2_census,
-    run_rep_list_invariance_census, run_unary_272_parity_census, separable_general_bool,
-    unary_separated_bool, validate_claim_ledger, verify_adaptive_lower_bound_on_proto,
-    verify_held_out_partition, AbstentionKindStage9, ClaimBookNodeStage9, LearningRefusalKind,
-    ObligationOutcomeKindStage9, ProbeEntryStage9, RungEventStage9, RungRegimeStage9,
-    StakeLabelStage9, SwarmClaimRecordStage9, SwarmClaimStatusStage9, ADAPTIVE_16_IDS_SHA256,
-    HELDOUT_16_IDS_SHA256, LEARNING_SWARM_FAMILY_SHA256, LEARNING_SWARM_MANIFEST_DOC_SHA256,
-    MANIFEST_32_IDS_SHA256,
-};
-use omega_codex_kernels::spine::information::reasoning_gates_stage8::checked_sha256_hex;
 
 fn worktree_root() -> PathBuf {
     PathBuf::from(env!("CARGO_MANIFEST_DIR"))

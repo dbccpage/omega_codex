@@ -1,5 +1,5 @@
 //! Checks for DER-11507 (`PhaseKernels.CayleyStep`, Rust module
-//! `omega_codex_kernels::spine::information::phase_kernels::cayley_step`).
+//! `spine::information::phase_kernels::cayley_step`).
 //!
 //! What is compared with what, all exact over `Z[i]`:
 //! - `euler_defect`: `W* W = d^2 I + H^2` for every self-adjoint `H` with entries in a box and
@@ -14,11 +14,6 @@
 //! - controls: a non-self-adjoint `H` breaks the Cayley step's unitarity, and dropping the
 //!   inverse (using `a` alone) is the Euler step, which is not unitary.
 
-use omega_codex_kernels::spine::information::phase_kernels::cayley_step::{
-    add, cayley, det, euler, h2, keeps, mul, projectors10, reverses, scalar, self_adjoint,
-    self_adjoint_box, smatrix, smatrix_identity, smul, spectral10, star, sub, unitary, Gi, I,
-    M2, MINUS_I,
-};
 
 #[test]
 fn euler_defect_on_a_box() {

@@ -1,5 +1,5 @@
 //! Finite checks for Stage 4 (`DER-14400`, `DER-14401`, `DER-14402`), Rust module
-//! `omega_codex_kernels::spine::information::higher_categories_stage4`.
+//! `spine::information::higher_categories_stage4`.
 //!
 //! Scope: exact bounded censuses, coherent 2-groupoid path-algebra replays,
 //! heterogeneous family walk-congruence replays, and `Bool`-graded monoidal
@@ -23,25 +23,6 @@
 //!    `TriangleXor`, `2` `PentagonXor /\ TriangleXor` = `{strictAssociator, xyz}`,
 //!    `4,096` rebracketing pairs, readout obstruction).
 
-use omega_codex_kernels::spine::information::higher_categories_stage4::{
-    bit_of_iso, check_aut_group_coherence, check_multi_object_pentagon_and_triangle,
-    check_pentagon_xor_wpath, check_triangle_xor_wpath, ck_add, ck_add_i64, ck_div,
-    ck_i64_from_usize, ck_mod_add, ck_mod_neg, ck_mul, ck_neg_i64, ck_pow, ck_rem, ck_shl_u32,
-    ck_shr_u32, ck_sub, ck_sub_i64, ck_u32, ck_u8_from_usize, ck_usize_from_u32, ck_usize_from_u8,
-    coboundary_of_table2, compact_assoc2, compact_hcomp2, compact_lunitor2, compact_refl2,
-    compact_runitor2, compact_symm2, compact_trans2, compact_wpath2_between, enumerate_bounded_walks,
-    iso_of_bit, monoidal_parity_readout_wpath, mut_table3, own_neg_table3,
-    rebracket_associator_wpath, related_closure_checked, related_closure_with_bounds,
-    replay_related_family_2groupoid, run_diff_obs_2groupoid_coherence_census,
-    run_eckmann_hilton_bigroupoid_census, run_monoidal_associator_census,
-    run_unary_presentation_2groupoid_coherence_census, strict_zero_table3,
-    verify_respects_equations, xyz_table3, BoolTable2, BoolTable3, CarrierTypeTag, CompactBij,
-    CompactWPath, CompactWPath2, DeclaredFamilyArrow, FiniteHFamily, FiniteWalk, HeteroFamilyObj,
-    ReadoutTypeTag, Refused, WalkEquation,
-};
-use omega_codex_kernels::spine::information::witnessed_identity_stage3::{
-    stage3_off_image_obs, stage3_xor_obs, FiniteWPath, Stage3DiffObs,
-};
 
 #[test]
 fn der14400_diff_obs_and_unary_presentation_pentagon_triangle_census() {
@@ -587,7 +568,7 @@ fn explicit_refusal_paths_overflow_domain_and_witness_mismatches() {
             iso: id_xor2,
         }],
     };
-    assert!(omega_codex_kernels::spine::information::higher_categories_stage4::enumerate_natural_sections(&forged_fam).is_err());
+    assert!(spine::information::higher_categories_stage4::enumerate_natural_sections(&forged_fam).is_err());
     assert!(related_closure_checked(&forged_fam, &[], 0).is_err());
 
     let bad_b2 = BoolTable2 { mask: 0x10 };

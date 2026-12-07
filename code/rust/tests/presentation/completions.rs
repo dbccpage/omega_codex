@@ -6,13 +6,6 @@
 //! check to fail. Passing tests are finite evidence for the listed instances
 //! only.
 
-use omega_codex_kernels::presentation::completions::characters as ch;
-use omega_codex_kernels::presentation::completions::characters::ExactScalars;
-use omega_codex_kernels::presentation::completions::component as co;
-use omega_codex_kernels::presentation::completions::constraints as cs;
-use omega_codex_kernels::presentation::completions::dyadic as dy;
-use omega_codex_kernels::presentation::completions::protected as pr;
-use omega_codex_kernels::ExactRat;
 
 fn abs_dist(a: &i128, b: &i128) -> i128 {
     (a - b).abs()

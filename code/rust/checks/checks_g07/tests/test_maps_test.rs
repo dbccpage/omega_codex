@@ -1,5 +1,5 @@
 //! Checks for DER-12200 (`OmegaCodex.ReadoutDescent`, Rust checker
-//! `omega_codex_kernels::presentation::maps_test`, runner `checks_g07::run_maps_test`).
+//! `presentation::maps_test`, runner `checks_g07::run_maps_test`).
 //!
 //! What is compared with what:
 //! - both receipts on disk against a fresh run, byte for byte;
@@ -15,9 +15,6 @@
 //!   (a binding check only; it supplies no verdict).
 
 use checks_g07::run_maps_test::{receipt, render, BUDGET, EXISTS_MAX, N_MAX, RECEIPTS};
-use omega_codex_kernels::presentation::maps_test::{
-    cyc, run, validate, zmod_packet, Claim, ClaimKind, Expect, Outcome, Packet, Witness, ZMOD_MODULE,
-};
 use std::path::PathBuf;
 
 fn repo_root() -> PathBuf {
@@ -205,7 +202,6 @@ fn lean_bindings_name_declarations_in_the_module() {
 // ---- DER-12201: histograms, Z[x]/(Φ_p) and F_l ----
 
 use checks_g07::run_maps_test::{hist_receipt, HIST_L_MAX, HIST_RECEIPT};
-use omega_codex_kernels::presentation::maps_test::{ev_mod, histogram_packet, histograms, phi_mod, HIST_MODULE};
 
 #[test]
 fn histogram_receipt_on_disk_matches_a_fresh_run() {
@@ -271,7 +267,6 @@ fn histogram_lean_bindings_name_declarations() {
 
 #[test]
 fn helpers_refuse_a_zero_modulus() {
-    use omega_codex_kernels::presentation::maps_test::reduction;
     assert_eq!(cyc(0, 3), None);
     assert_eq!(cyc(4, 0), None);
     assert_eq!(reduction(4, 0), None);
@@ -300,7 +295,6 @@ fn every_claim_carries_its_parameters() {
 // ---- DER-12202: existence of a compression off the terms (run 004) ----
 
 use checks_g07::run_maps_test::{exists_receipt, EXISTS_N_MAX, EXISTS_RECEIPT};
-use omega_codex_kernels::presentation::maps_test::zmod_exists_packet;
 
 #[test]
 fn exists_receipt_on_disk_matches_a_fresh_run_and_pinned_counts() {

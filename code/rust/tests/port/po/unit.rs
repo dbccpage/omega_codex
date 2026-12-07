@@ -9,21 +9,6 @@ use num_traits::{Signed, Zero};
 use engine_number_theory::cyclotomic::GaussianRat;
 use engine_number_theory::scalar::{divide, ScalarError};
 
-use omega_codex_kernels::gauge_selection::gs000_coord_additivity::{check_coord_additivity_axioms, l1_norm};
-use omega_codex_kernels::gauge_selection::gs001_m_compatible::order_reversal_check;
-use omega_codex_kernels::gauge_selection::gs002_so_k::so_k_cycle_obstruction_norm;
-use omega_codex_kernels::gauge_selection::gs003_observer_geometries::{
-    compute_triangle_observer_benchmark, helstrom_trace_distance, helstrom_trace_distance_qubit,
-    triangle_separation_benchmark,
-};
-use omega_codex_kernels::po::caqd::*;
-use omega_codex_kernels::po::core_types::{q, qr, qv, RationalMatrix, RefusalCode, Refused};
-use omega_codex_kernels::po::covering_edge::*;
-use omega_codex_kernels::po::dual_certifier::*;
-use omega_codex_kernels::po::higher_cell::HigherCellOperatorSpace;
-use omega_codex_kernels::po::receipts::{sha256_hex, verify_lean_receipt_file, Json};
-use omega_codex_kernels::po::relational_spacetime::*;
-use omega_codex_kernels::po::simplicial::SimplicialComplex;
 
 pub fn repo_root() -> PathBuf {
     std::path::Path::new(env!("CARGO_MANIFEST_DIR"))

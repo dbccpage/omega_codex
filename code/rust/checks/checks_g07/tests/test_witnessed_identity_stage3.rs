@@ -1,5 +1,5 @@
 //! Finite checks for Stage 3 (`DER-14300`, `DER-14301`, `DER-14302`), Rust module
-//! `omega_codex_kernels::spine::information::witnessed_identity_stage3`.
+//! `spine::information::witnessed_identity_stage3`.
 //!
 //! Scope: exact bounded censuses and path-algebra replays with typed refusal paths
 //! (`Refused`), zero floats:
@@ -16,21 +16,6 @@
 
 use std::collections::BTreeMap;
 
-use omega_codex_kernels::spine::identity as spine_identity;
-use omega_codex_kernels::spine::information::witnessed_identity_stage3::{
-    aut_orbit_report, checked_permutations, ck_add, ck_div, ck_factorial, ck_i64_from_usize,
-    ck_mul, ck_pow, ck_rem, ck_shl_u32, ck_shr_u32, ck_sub, ck_u32, ck_usize_from_u32,
-    compose_perm, derive_bwd_homotopies, diff_obs_hlevel_census, enumerate_lawful_diff_obs,
-    enumerate_lawful_diff_obs_bruteforce, enumerate_set_partitions, enumerate_unary_presentations,
-    hcomp2, identity_perm, invert_perm, is_aut_invariant_readout, is_checked_permutation,
-    is_fibre_constant, refl2, replay_readout_descent_and_crossing, replay_witnessed_groupoid_laws,
-    run_stage3_diff_obs_census_suite, run_stage3_unary_presentation_suite, stage3_off_image_obs,
-    stage3_proper_zero_rigid_obs, stage3_rigid_asym_obs, stage3_xor_obs, symm2, trans2,
-    transport_carrier_readout, transport_pair_readout, transport_res_readout,
-    verify_is_orbit_report, whisker_left, whisker_right, wpath2_between, FiniteBij, FiniteWPath,
-    FiniteWPath2, Refused, Stage3DiffObs, UnaryPresentation, ZeroMaskFilter,
-    REVIEWED_DIFF_OBS_BOUNDS,
-};
 
 fn hist(entries: &[(usize, usize)]) -> BTreeMap<usize, usize> {
     entries.iter().copied().collect()
@@ -468,8 +453,8 @@ fn explicit_refusal_paths_overflow_domain_and_malformed_models() {
     // Well-formed but unlawful Stage3DiffObs must be refused by orbit-report and descent helpers
     let unlawful_p = Stage3DiffObs::new_checked(1, 1, vec![0], 0).expect("well-formed");
     assert_eq!(unlawful_p.is_lawful(), Ok(false));
-    assert!(omega_codex_kernels::spine::information::witnessed_identity_stage3::aut_orbit_report(&unlawful_p).is_err());
-    assert!(omega_codex_kernels::spine::information::witnessed_identity_stage3::verify_is_orbit_report(&unlawful_p, &[0]).is_err());
+    assert!(spine::information::witnessed_identity_stage3::aut_orbit_report(&unlawful_p).is_err());
+    assert!(spine::information::witnessed_identity_stage3::verify_is_orbit_report(&unlawful_p, &[0]).is_err());
     assert!(is_aut_invariant_readout(&unlawful_p, &[1]).is_err());
 }
 
@@ -477,12 +462,6 @@ mod presentation_transport_boundary {
     //! OWE-350. Three enumerated fixtures, a noncommuting transport control
     //! and the retained-certificate boundary of the one-token fragment.
 
-    use omega_codex_kernels::spine::information::witnessed_identity_stage3::{
-        stage3_xor_obs, FiniteWPath, Stage3DiffObs,
-    };
-    use omega_codex_kernels::spine::own_language::{
-        check_word, decode_cert, decode_rules, decode_words, encode_input,
-    };
 
     #[test]
     fn both_maps_survive_even_outside_the_binary_readout_image() {

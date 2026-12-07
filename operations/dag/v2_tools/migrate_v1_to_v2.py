@@ -165,8 +165,6 @@ def resolve_rust_crate_target(
             return pkg, f"bin:{stem}"
         if parts[5:-1] == ["tests"]:
             return pkg, f"test:{stem}"
-    if check_rel.startswith("code/rust/src/"):
-        return "omega_codex_kernels", f"file:{stem}"
     return "workspace", f"file:{stem}"
 
 

@@ -2,22 +2,6 @@
 //! `SummarySufficiency`, `ContextualInconsistency`, `JointErrorLineage`, and
 //! `omega_solvers_terms_gate_bench`.
 
-use omega_codex_kernels::spine::information::contextual_inconsistency::{
-    decide_claim_book, is_locally_consistent, is_pairwise_consistent, three_context_xor_cycle,
-    BookDecision, ClaimContext,
-};
-use omega_codex_kernels::spine::information::joint_error_lineage::{
-    custody_verified_witness_count, effective_pair_witness_count, lineage_matches_log,
-    product_dist, rat_frac, shared_upstream_dist, CustodyEvent,
-};
-use omega_codex_kernels::spine::information::observation_identity::{witness_count, Report};
-use omega_codex_kernels::spine::information::omega_solvers_terms_gate_bench::{
-    evaluate_guarded_query, sha256_hex, verify_claim_terms_and_receipts, Claim, GateRefusal,
-    NodeBucket, Receipt, Terms,
-};
-use omega_codex_kernels::spine::information::summary_sufficiency::{
-    evaluate_from_summary, SummaryRefusal,
-};
 
 #[test]
 fn summary_sufficiency_admits_quotient_and_refuses_lossy_summary() {

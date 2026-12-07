@@ -24,7 +24,7 @@ cargo run -p lggr_derivations --bin lggr_derive      # re-derive the verdict of 
 | `minimax` | observer-fiber floor |
 | `bell` | CHSH, odd cycles, Mermin–Peres by exhaustive enumeration |
 | [evaluation](evaluation/lib.rs) | Named directed graphs from homology, matrix transport from holonomy, and path-kernel diagnostics |
-| [recovery](recovery/mod.rs) | Batch 01 finite witnesses, shared with `omega_codex_kernels::lggr_recovery` |
+| [recovery](recovery/mod.rs) | Batch 01 finite witnesses, shared with `lggr_recovery` |
 | `selectors` | host elimination rule (`atlas/retired_code/operations_swarm/selectors.py`) |
 | `chain`, `canon` | canonical JSON, SHA-256 and hash-chained event logs (`atlas/retired_code/operations_swarm/hashing.py`) |
 

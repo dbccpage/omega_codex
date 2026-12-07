@@ -1,12 +1,5 @@
 use num_bigint::{BigInt, BigUint};
 use num_traits::Zero;
-use omega_codex_kernels::gauge_selection::gs000_coord_additivity::l1_norm;
-use omega_codex_kernels::po::core_types::{q, qv};
-use omega_codex_kernels::po::dual_certifier::{
-    solve_projection_obstruction, verify_dual_witness_certificate,
-};
-use omega_codex_kernels::po::finite_signature::FiniteSignature;
-use omega_codex_kernels::po::simplicial::SimplicialComplex;
 
 fn check_certificate(complex: &SimplicialComplex, cochain: &[i64], signature: &FiniteSignature) {
     let w = qv(cochain);

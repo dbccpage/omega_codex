@@ -6,15 +6,6 @@ use std::process::Command;
 use std::time::Instant;
 
 use num_traits::Zero;
-use omega_codex_kernels::presentation::observers::behavioral::Moore;
-use omega_codex_kernels::presentation::observers::finite::{
-    canonical, factor_through, fiber_constant, same_kernel,
-};
-use omega_codex_kernels::presentation::sameness::{
-    all_words_agree, brute_force_distinguish, decide_same, lookup_budget, rounds, FinPres,
-};
-use omega_codex_kernels::spine::distinction::{push_rel, unary_congruent, unary_factor, FinKernel};
-use omega_codex_kernels::spine::information::ordered_field_calculus::{rational, Polynomial, Q};
 use serde_json::{json, Value};
 
 fn q_str(q: &Q) -> String {
@@ -325,7 +316,7 @@ fn run_stage1_fixture() -> Value {
     assert_eq!(count_classes(&energy_canon), 3);
     assert_eq!(count_classes(&hs_canon), 5);
 
-    let s2_on_pair = omega_codex_kernels::spine::distinction::Rel::from_fn(n, |a, b| {
+    let s2_on_pair = spine::distinction::Rel::from_fn(n, |a, b| {
         (a == idx_m1 && b == idx_p1) || (a == idx_p1 && b == idx_m1)
     });
     assert!(s2_on_pair.is_irreflexive());

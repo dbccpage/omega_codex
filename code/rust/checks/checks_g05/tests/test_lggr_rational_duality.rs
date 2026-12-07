@@ -2,7 +2,6 @@
 use codex_check_common::recorded_path;
 use codex_check_common::{repo_root, sha256_hex};
 use num_traits::{Signed, Zero};
-use omega_codex_kernels::po::lggr_l1 as target;
 use std::{
     env, fs,
     path::Path,

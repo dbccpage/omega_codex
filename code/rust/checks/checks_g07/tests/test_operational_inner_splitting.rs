@@ -1,15 +1,7 @@
-//! Exact verification tests for `omega_codex_kernels::spine::information::operational_inner_splitting`
+//! Exact verification tests for `spine::information::operational_inner_splitting`
 //! (`DER-12308`, mirroring `fm/lean/Math/WitnessedDifference/OperationalInnerSplitting.lean`).
 
 use num_rational::Ratio;
-use omega_codex_kernels::spine::information::inner_bookkeeping::{
-    is_isotropic, is_psd_triple, m_op, q_form, q_star, Q,
-};
-use omega_codex_kernels::spine::information::operational_inner_splitting::{
-    add_pair, archimedean_escape_witness, inner_swap_on_box, mix_phase_neg, mix_phase_pos,
-    mix_real, norm_sq_pair, polar_pair_qform, probe_indep_on_box, q_bilin, slot_disjoint,
-    slot_sign_flip_on_box, smul_pair, sub_pair,
-};
 
 #[test]
 fn five_way_operational_equivalence_and_reciprocity_across_psd_box() {

@@ -1,6 +1,5 @@
 [workspace]
 members = [
-    "core/omega_codex_kernels",
     "cognitive_warfare",
     "code_manipulation",
     "divergence",
@@ -84,7 +83,6 @@ members = [
     "sciences/physics/quantum_physics/chromodynamics",
 ]
 default-members = [
-    "core/omega_codex_kernels",
     "math/algebraic_fields",
     "math/homology",
     "divergence",
@@ -93,7 +91,6 @@ default-members = [
 resolver = "2"
 
 [workspace.dependencies]
-omega_codex_kernels = { path = "core/omega_codex_kernels" }
 num-rational = "0.4"
 num-bigint = "0.4"
 num-traits = "0.2"

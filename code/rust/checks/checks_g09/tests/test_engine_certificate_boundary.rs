@@ -1,9 +1,5 @@
 //! DER-15051: real Lean/Rust certificate comparison and semantic mutations.
 use checks_g09::lean_mutation::{gate_on, Harness, Mutation};
-use omega_codex_kernels::spine::information::engine_obstruction_gate::{
-    decide_table, verify_factor_witness, verify_min_residue_witness, AuthorityEffect,
-    FactorWitness, TableDecision, MAX_RECORDS,
-};
 
 const HARNESS: Harness = Harness::new(
     "fm/lean/WitnessedDifference/EngineCertificateBoundary.lean",

@@ -1,6 +1,6 @@
 # DER-16573 to DER-16578: Chalmers Unification Synthesis Mainline Paths 1–5
 
-This note records the mainline derivation nodes `DER-16573` through `DER-16578`, reconstructing the bounded synthesis of GR, SR, QM, and phenomenal-report distinctions from `experiments/chalmers/` into Lean 4.33.0 core (`WitnessedDifference.*`) and exact zero-float Rust kernels (`omega_codex_kernels::spine::information::*`, `omega_general_relativity::{metric_hinge_transport, exact_regge::refinement}`).
+This note records the mainline derivation nodes `DER-16573` through `DER-16578`, reconstructing the bounded synthesis of GR, SR, QM, and phenomenal-report distinctions from `experiments/chalmers/` into Lean 4.33.0 core (`WitnessedDifference.*`) and exact zero-float Rust kernels (`spine::information::*`, `omega_general_relativity::{metric_hinge_transport, exact_regge::refinement}`).
 
 Every node in this slice holds strictly on its declared `holds_on` terms (`S0_lean_core_host`, plus `ruler_presentation_terms` on `DER-16576`). Downstream open bridge obligations `OWE-10705`, `OWE-10706`, and `OWE-11004` remain `OWED`.
 

@@ -567,33 +567,6 @@ def _run_source_inventory_audit(rust_root: Path, *, profile: str = "full") -> di
         }
 
 
-def _omega_codex_kernels_test_cmd(rust_root: Path, root_manifest: Path) -> list[str]:
-    k_manifest = rust_root / "." / "core" / "omega_codex_kernels" / "Cargo.toml"
-    k_toml = t12.load_toml_strict(k_manifest)
-    test_names = [
-        t["name"]
-        for t in k_toml.get("test", [])
-        if isinstance(t, dict) and isinstance(t.get("name"), str) and t["name"]
-    ]
-    if not test_names:
-        raise ValueError(f"No [[test]] targets found in {k_manifest}")
-    cmd = [
-        "cargo",
-        "test",
-        "--offline",
-        "--locked",
-        "-j",
-        "1",
-        "--manifest-path",
-        str(root_manifest),
-        "-p",
-        "omega_codex_kernels",
-    ]
-    for name in test_names:
-        cmd.extend(["--test", name])
-    return cmd
-
-
 def run_tier4(
     rust_root: Path,
     repo_root: Path,
@@ -677,7 +650,7 @@ def run_tier4(
                     )
                 )
 
-    # 3. All 11 L7 integration suites + ALL omega_codex_kernels [[test]] targets
+    # 3. L7 integration suites
     for item in by_tier["L7_integration_and_replay_tests"]:
         mf = rust_root / item["target_path"] / "Cargo.toml"
         results.append(
@@ -688,28 +661,6 @@ def run_tier4(
                 env=env,
                 command_kind="test",
                 min_expected_tests=None,
-            )
-        )
-
-    k_manifest = rust_root / "." / "core" / "omega_codex_kernels" / "Cargo.toml"
-    if not k_manifest.is_file():
-        results.append(
-            {
-                "name": "tier4_omega_codex_kernels_tests",
-                "status": "FAIL",
-                "exit_code": 1,
-                "detail": f"Missing relocated omega_codex_kernels manifest: {k_manifest}",
-            }
-        )
-    else:
-        results.append(
-            _cargo_check_record(
-                "tier4_omega_codex_kernels_tests",
-                _omega_codex_kernels_test_cmd(rust_root, root_manifest),
-                cwd=rust_root,
-                env=env,
-                command_kind="test",
-                min_expected_tests=11,
             )
         )
 

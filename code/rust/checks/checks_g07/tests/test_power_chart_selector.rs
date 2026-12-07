@@ -1,5 +1,5 @@
 //! Checks for DER-12300 (`WitnessedDifference.PowerChartSelector`, Rust module
-//! `omega_codex_kernels::spine::information::power_chart_selector`).
+//! `spine::information::power_chart_selector`).
 //!
 //! What is compared with what:
 //! - for every weight pair in `1..=4` squared and exponent in `1..=5`, the set of scales in
@@ -16,9 +16,6 @@
 //!
 //! The boxes are finite. The statements for every integer state are the Lean module.
 
-use omega_codex_kernels::spine::information::power_chart_selector::{
-    c4_box, c4_norm, c4_re_l1, c4_transform, keeping_scales, keeps_weight_at, mix, swap, unit_has_preimage,
-};
 
 const BOUND: i64 = 3;
 const CMAX: i64 = 12;
@@ -95,12 +92,11 @@ fn four_point_parseval_and_l1() {
 #[test]
 #[should_panic(expected = "power_chart_selector: exact value out of the i64/i128 range")]
 fn abs_pow_overflow_stops_instead_of_wrapping() {
-    let _ = omega_codex_kernels::spine::information::power_chart_selector::abs_pow(i64::MIN, 3);
+    let _ = spine::information::power_chart_selector::abs_pow(i64::MIN, 3);
 }
 
 #[test]
 fn gi_norm_c4_norm_and_negative_bounds_do_not_wrap() {
-    use omega_codex_kernels::spine::information::power_chart_selector::gi_norm;
 
     assert!(keeps_weight_at(mix, 1, 2, 3, 5, i64::MIN));
     assert!(keeping_scales(mix, 1, 1, 2, i64::MIN, 3).is_empty());

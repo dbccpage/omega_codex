@@ -21,7 +21,6 @@ use checks_g10::pyjson::J;
 use codex_check_common::{repo_path, repo_root};
 use num_bigint::BigInt;
 use num_rational::BigRational;
-use omega_codex_kernels::{gauge_selection, po, wdp};
 use std::path::PathBuf;
 use std::process::{Command, Stdio};
 

@@ -3,15 +3,6 @@
 //! discrete_gauge_and_topology, and genesis_and_sn.
 use std::collections::{BTreeMap, BTreeSet};
 
-use omega_codex_kernels::wdp::core_types::{rat, rint, GaussianRational, Matrix, Rat, RefusalCode};
-use omega_codex_kernels::wdp::discrete_gauge_and_topology::*;
-use omega_codex_kernels::wdp::genesis_and_sn::*;
-use omega_codex_kernels::wdp::linalg::matmul;
-use omega_codex_kernels::wdp::observer_completion::*;
-use omega_codex_kernels::wdp::quantum_foundations::*;
-use omega_codex_kernels::wdp::rejection_and_compression::*;
-use omega_codex_kernels::wdp::sameness_and_refinement::*;
-use omega_codex_kernels::wdp::swap_coherence::*;
 
 use super::common::triangle;
 

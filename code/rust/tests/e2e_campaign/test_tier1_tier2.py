@@ -1596,32 +1596,6 @@ class Tier1Tests(unittest.TestCase):
         tfqm_ex = [x for x in excludes if "tfqm_import" in x]
         self.assertEqual(tfqm_ex, [], f"tfqm_import still in workspace.exclude: {tfqm_ex}")
 
-    def test_f2_02_omega_codex_kernels_relocated_with_tests(self) -> None:
-        k_manifest = self.rust_root / "." / "core" / "omega_codex_kernels" / "Cargo.toml"
-        self.assertTrue(k_manifest.is_file(), "src/core/omega_codex_kernels/Cargo.toml missing")
-        data = load_toml_strict(k_manifest)
-        self.assertEqual(data.get("package", {}).get("name"), "omega_codex_kernels")
-        tests = {t.get("name") for t in data.get("test", [])}
-        for req in (
-            "unit_kernels",
-            "integration_wdp_po",
-            "e2e_trimodal_pipeline",
-            "mutation_adversarial",
-            "port_wdp",
-            "port_po",
-            "port_genesis_bridges",
-            "port_quantum_supplements",
-            "port_standalone_calculi",
-            "presentation_observers",
-            "presentation_completions",
-            "spine_floor",
-            "spine_distinction",
-            "spine_supply",
-            "spine_succession",
-            "spine_information",
-        ):
-            self.assertIn(req, tests, f"omega_codex_kernels missing relocated [[test]] {req}")
-
     def test_f2_03_all_87_crate_paths_and_names_match_plan(self) -> None:
         layers = self.plan["workspace_layers"]
         self.assertEqual(len(layers), 87)
@@ -1959,12 +1933,11 @@ class Tier1Tests(unittest.TestCase):
 
     # --- F5: Option A Layout & Domain Extraction (6 tests) ---
 
-    def test_f5_01_src_core_10_crates_present(self) -> None:
+    def test_f5_01_src_core_crates_present(self) -> None:
         expected = {
             "constants": "constants",
             "kernel": "engine_kernel",
             "wire_primitives": "engine_wire_primitives",
-            "omega_codex_kernels": "omega_codex_kernels",
             "policy": "engine_policy",
             "types": "engine_types",
             "measurement": "engine_measurement",

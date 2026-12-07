@@ -39,7 +39,7 @@ Each historical proof receipt records its original `lean4` path and SHA-256. The
 ```sh
 lake build ProjectionObstruction
 OMEGA_REQUIRE_LEAN_ARTIFACTS=1 cargo test --offline --locked --manifest-path code/rust/Cargo.toml \
-  -p omega_codex_kernels --test port_po canonical_caqd_sources_verify_the_historical_receipts
+  --test port_po canonical_caqd_sources_verify_the_historical_receipts
 ```
 
 The placement replay at `d43b81f91093` compiled all six modules on the root package’s Lean 4.33.0 and on the standalone Math package’s Lean 4.34.1 with `autoImplicit=false`. Both reported the same 15 axiom sets. The standalone package’s external dependencies and patches require a separate full build. This replay establishes 4.36.0 compatibility for the six core-only CAQD modules. A shared 4.36.0 pin still requires compatible dependency revisions and package-level checks for the remaining libraries, their consumers and their receipts. [Root pin](../../../../../lean-toolchain) · [Math package pin](../../lean-toolchain)

@@ -3,18 +3,6 @@
 //! instances (including the Lean countermodels). `*_mutation_*` tests show the
 //! same checks failing when the instance is broken.
 
-use omega_codex_kernels::presentation::observers::adapters as ad;
-use omega_codex_kernels::presentation::observers::behavioral::Moore;
-use omega_codex_kernels::presentation::observers::faithful as fr;
-use omega_codex_kernels::presentation::observers::finite::{
-    all_maps, canonical, factor_through, fiber_constant, rank, same_kernel,
-};
-use omega_codex_kernels::presentation::observers::genesis as gen;
-use omega_codex_kernels::presentation::observers::histories as hi;
-use omega_codex_kernels::presentation::observers::kernels as ke;
-use omega_codex_kernels::presentation::observers::pair_transport as pt;
-use omega_codex_kernels::presentation::observers::reflection as cr;
-use omega_codex_kernels::presentation::observers::rewriting::{kleene, StepRelation};
 
 fn bools(bits: &[usize]) -> Vec<bool> {
     bits.iter().map(|&b| b == 1).collect()
@@ -2326,9 +2314,6 @@ fn finite_helpers_refuse_mismatched_carriers() {
 // refinement on the n x m product table. Finite checks only.
 // ---------------------------------------------------------------------------
 mod der_600 {
-    use omega_codex_kernels::presentation::sameness::{
-        all_words_agree, brute_force_distinguish, decide_same, lookup_budget, rounds, FinPres,
-    };
 
     fn parity(n: usize) -> FinPres {
         FinPres::new(n, vec![(0..n).map(|x| (x + 1) % n).collect()], (0..n).map(|x| (x % 2) as u64).collect()).unwrap()

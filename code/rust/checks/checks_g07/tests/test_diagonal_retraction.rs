@@ -1,5 +1,5 @@
 //! Checks for DER-12400 (`BornObserver.DiagonalRetraction`, Rust module
-//! `omega_codex_kernels::spine::information::diagonal_retraction`).
+//! `spine::information::diagonal_retraction`).
 //!
 //! What is compared with what:
 //! - retraction, idempotence, additivity and the fixed-point set of `cexp` on every 2 x 2
@@ -15,7 +15,6 @@
 //! Finite checks are evidence for the cases run; the statements for every `n` are the Lean
 //! module.
 
-use omega_codex_kernels::spine::information::diagonal_retraction::*;
 
 struct Rng(u64);
 impl Rng {

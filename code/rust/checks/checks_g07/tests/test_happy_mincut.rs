@@ -1,5 +1,5 @@
 //! Checks for DER-12801 (`BlackHoles.HappyMincut`, Rust module
-//! `omega_codex_kernels::spine::information::happy_mincut`).
+//! `spine::information::happy_mincut`).
 //!
 //! What is compared with what:
 //! - every local and pushed operator of the Lean patch lies in the 32-element stabilizer group
@@ -14,10 +14,6 @@
 //!
 //! The entropy formula for stabilizer states is a term; this is one finite patch, not RT.
 
-use omega_codex_kernels::spine::information::happy_mincut::{
-    boundary_gens, commute, entropies, local_block, mincut_by_search, mul, pentagon_group, push_x,
-    push_z, rank_on, P,
-};
 
 fn with_leg0(leg0: P, rest: &[P]) -> Vec<P> {
     let mut w = vec![leg0];

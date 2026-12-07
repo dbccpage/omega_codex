@@ -1,6 +1,6 @@
 //! Finite checks for Test 1c (`H_refinement` Reasoning leg + exploratory
 //! `H_participation`, `DER-15020`, `DER-15021`, `DER-15022`), Rust module
-//! `omega_codex_kernels::spine::information::residue_refinement`.
+//! `spine::information::residue_refinement`.
 //!
 //! Scope: Regime A fixed-record monotonicity, separating-step drop `>= 2` and
 //! `classCount` rise `>= 1`, `n - 1` sharpness, `(4,4,4,4,1,1,1,1)` multiplicity
@@ -16,14 +16,6 @@ use num_bigint::BigInt;
 use num_rational::BigRational;
 use num_traits::One;
 
-use omega_codex_kernels::spine::information::residue_refinement::{
-    audit_distinct_draws_sharpness, audit_drift_return_family, audit_mult20_countercheck,
-    audit_probabilistic_coverage, binomial_bigint, ck_add_usize, ck_mul_usize, ck_sub_usize,
-    compare_rationals, min_bits, rat_div_checked, rat_from_i128, rat_from_usize, rat_pow,
-    run_alternating_schedule, sample_decode, unvisited_record_count,
-    verify_without_replacement_grid, ContinuationTable, FamTable, Refused, MAX_BINOM_N,
-    MAX_CHANNELS, MAX_RECORDS, MAX_SAMPLE_DRAWS,
-};
 
 #[test]
 fn der15020_regime_a_monotonicity_sharpness_and_mult20_countercheck() {

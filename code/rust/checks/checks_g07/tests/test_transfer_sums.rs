@@ -1,5 +1,5 @@
 //! Checks for DER-11508 (`PhaseKernels.TransferSums`, Rust module
-//! `omega_codex_kernels::spine::information::phase_kernels::transfer_sums`).
+//! `spine::information::phase_kernels::transfer_sums`).
 //!
 //! What is compared with what, all on integer matrices:
 //! - `trace_bound`: `|Tr T^m| <= Tr |T|^m` for every 2 x 2 matrix with entries in `-2..=2` and
@@ -13,9 +13,6 @@
 //! - strict exactly when the census holds both a positive and a negative weight; a control
 //!   with every weight negative gives `|Tr T^m| = Tr |T|^m`.
 
-use omega_codex_kernels::spine::information::phase_kernels::transfer_sums::{
-    abs, apply, box_matrices, path_census, pow, sums, trace, triangle,
-};
 
 #[test]
 fn trace_and_entry_bounds_on_boxes() {

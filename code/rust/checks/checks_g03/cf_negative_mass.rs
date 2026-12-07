@@ -50,9 +50,6 @@ use codex_check_common::sha256_hex;
 use num_bigint::BigInt;
 use num_rational::BigRational;
 use num_traits::{One, Signed, Zero};
-use omega_codex_kernels::wdp::obstruction::{
-    solve_standard_lp, verify_standard_lp, LinearProgramSolution, DEFAULT_MAX_PIVOTS,
-};
 use std::collections::{BTreeMap, BTreeSet};
 use std::io::Write;
 use std::path::{Path, PathBuf};

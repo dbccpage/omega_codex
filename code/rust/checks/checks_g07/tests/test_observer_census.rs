@@ -9,7 +9,7 @@
 //!
 //! What is compared with what:
 //! - every number recomputed here in Rust, with the kernel-join functions of
-//!   `omega_codex_kernels::presentation::observers::kernels` (the mirror of DER-158), against
+//!   `presentation::observers::kernels` (the mirror of DER-158), against
 //!   the recorded legacy output, field by field;
 //! - for every pair of partitions of a carrier of size 2, 3 or 4: the existence of a
 //!   non-constant common invariant, by search over every partition, against the join not being
@@ -20,8 +20,6 @@
 //! with a recorded output. The observers on graphs are supplied; nothing is said about any
 //! system that is not one of these finite tables.
 
-use omega_codex_kernels::presentation::observers::finite::canonical;
-use omega_codex_kernels::presentation::observers::kernels::{is_common_invariant, is_constant, join_observer, kernel_le};
 use serde_json::{json, Value};
 use std::collections::BTreeMap;
 use std::path::Path;

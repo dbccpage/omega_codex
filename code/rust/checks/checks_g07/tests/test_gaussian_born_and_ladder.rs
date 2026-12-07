@@ -2,19 +2,6 @@
 //! `DER-12410` (`BornPresentationBridge`), and `DER-11101` (`TallyLadderFourRun`).
 
 use num_traits::Zero;
-use omega_codex_kernels::spine::information::born_presentation_bridge::{
-    born_weight, count_noncontextual_mermin_peres_assignments, h2_step, mat4_adj, mat4_id,
-    mat4_mul, mat4_neg_id, mermin_peres_grid,
-};
-use omega_codex_kernels::spine::information::gaussian_quadratic_selector::{
-    c4_mix, eval_q, finite_test_adversary_params, gi_neg, gi_turn, h2_mix, in_h2_image, is_psd,
-    is_quarter_turn_invariant, keeps_sylvester_weight, orbit_decomp, quad_non_sep, rat_frac,
-    rat_i128, seed_readout, sym_non_sep, Gi,
-};
-use omega_codex_kernels::spine::information::tally_ladder_four_run::{
-    check_no_rational_sq_half, check_retention_trajectory, four_run_gluing_residual, ladder_cap,
-    rat_frac as tl_frac, rat_i64 as tl_i64,
-};
 
 #[test]
 fn sylvester_psd_forms_keep_weight_at_n2_n4_n8_without_quarter_turn() {
@@ -226,9 +213,6 @@ fn tally_ladder_four_run_gluing_incommensurability_and_retention() {
 
 #[test]
 fn boundary_extremes_avoid_wrapping_across_gaussian_born_and_ladder() {
-    use omega_codex_kernels::spine::information::born_presentation_bridge::gi_conj as born_conj;
-    use omega_codex_kernels::spine::information::gaussian_quadratic_selector::h2_parent;
-    use omega_codex_kernels::spine::information::tally_ladder_four_run::four_run_step_energy;
 
     // Non-positive bound on check_no_rational_sq_half is vacuously true without wrapping -i64::MIN.
     assert!(check_no_rational_sq_half(0));

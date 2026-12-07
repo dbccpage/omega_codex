@@ -1,5 +1,5 @@
 //! Finite checks for Wave 2 Test 4 (`H_transfer`, `DER-15050`, `OWE-11000`),
-//! Rust module `omega_codex_kernels::spine::information::engine_obstruction_gate`.
+//! Rust module `spine::information::engine_obstruction_gate`.
 //!
 //! Verifies image-scoped `FactorWitness` (`n = 0` empty, unseen `None` lookup),
 //! unique lex-first `MinResidueWitness`, strict Stage A before Stage B precedence,
@@ -15,14 +15,6 @@ use std::process::Command;
 
 use sha2::{Digest, Sha256};
 
-use omega_codex_kernels::spine::information::engine_obstruction_gate::{
-    ck_add_usize, decide_table, evaluate_conjunction, evaluate_gate, pinned_test4_provenance,
-    validate_provenance_metadata, verify_factor_witness, verify_min_residue_witness,
-    verify_provenance_receipt, AuthorityEffect, ConjunctionDecision, CrossRepoTest4Provenance,
-    F2ParitySystem, GateDecision, ParityDecision, Refused, StageARefusal, TableDecision,
-    ANOMALON_COMMIT_SHA, ANOMALON_DRAFT_PR_URL, FROZEN_BENCHMARK_MANIFEST_SHA256,
-    MAX_PARITY_COLS, MAX_PARITY_ROWS, MAX_RECORDS, PINNED_DERIVATION_DAG_SHA256,
-};
 
 fn repo_root() -> PathBuf {
     // CARGO_MANIFEST_DIR is `<repo>/code/rust/src/checks/checks_g07`.
@@ -48,9 +40,6 @@ fn sha256_hex(bytes: &[u8]) -> String {
 
 #[test]
 fn independent_verifiers_refuse_oversized_tables_and_certificates() {
-    use omega_codex_kernels::spine::information::engine_obstruction_gate::{
-        FactorWitness, MinResidueWitness,
-    };
 
     let reports = vec![0u8; MAX_RECORDS + 1];
     let mut readouts = vec![0u8; MAX_RECORDS + 1];

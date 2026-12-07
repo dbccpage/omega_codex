@@ -2,7 +2,6 @@
 use num_bigint::BigInt;
 use num_rational::BigRational as Q;
 use num_traits::{One, Zero};
-use omega_codex_kernels::reconstruction_certificate::{check, Certificate, Matrix, Rejection};
 
 fn q(n: i64, d: i64) -> Q {
     Q::new(n.into(), d.into())

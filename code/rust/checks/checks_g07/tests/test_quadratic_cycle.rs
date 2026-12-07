@@ -1,5 +1,5 @@
 //! Checks for DER-11502 (`PhaseKernels.QuadraticCycle`, Rust module
-//! `omega_codex_kernels::spine::information::phase_kernels::quadratic_cycle`).
+//! `spine::information::phase_kernels::quadratic_cycle`).
 //!
 //! What is compared with what:
 //! - the least `t` with `K_a^t` scalar, p = 3, 5, 7, 11, 13, every `a`, against `p`;
@@ -9,10 +9,6 @@
 //! - `K K- = p`, `K^p = G(a)^p` (a scalar, not the identity); the linear term moves the
 //!   repeated mode to `-2b`.
 
-use omega_codex_kernels::spine::information::phase_kernels::quadratic_cycle::{
-    eigenphase, eigenvalue, is_scalar, kpow, least_period, mode_order, roots_census,
-};
-use omega_codex_kernels::spine::information::phase_kernels::ring::{conj, cyclic_mul, eq_prime, md, monomial};
 
 #[test]
 fn period_is_p_for_every_a() {

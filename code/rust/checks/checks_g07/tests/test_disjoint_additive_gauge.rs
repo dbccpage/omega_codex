@@ -1,5 +1,5 @@
 //! Checks for DER-11040 (`WitnessedDifference.DisjointAdditiveGauge`, Rust module
-//! `omega_codex_kernels::spine::information::disjoint_additive_gauge`).
+//! `spine::information::disjoint_additive_gauge`).
 //!
 //! What is compared with what, on vectors of length 2 and 3 with entries in `-3..=3`:
 //! - for five gauges, the two properties (additive on disjoint supports, homogeneous on each
@@ -15,10 +15,6 @@
 //! The box is finite. The statement for every integer vector of finite support is the Lean
 //! module.
 
-use omega_codex_kernels::spine::information::disjoint_additive_gauge::{
-    abs_of_sum, axis_homogeneous_on_box, axis_weights, box_vectors, disjoint_additive_on_box, l1, l2_squared, max_abs,
-    single, weighted_125, weighted_l1, Gauge,
-};
 
 const BOUND: i64 = 3;
 

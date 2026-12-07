@@ -1,5 +1,5 @@
 //! Finite checks for Test 2 (`DER-15030`, `DER-15031`, `DER-15032`, `DER-15033`),
-//! Rust module `omega_codex_kernels::spine::information::lorentz_sprinkling_obstruction`.
+//! Rust module `spine::information::lorentz_sprinkling_obstruction`.
 //!
 //! Scope:
 //! - `DER-15030`: finite boost-closure negative on `(t, x)` events (`CausalOrder` sign convention);
@@ -13,16 +13,6 @@
 //!   rank-pair boost invariance, and point-relabelling invariance;
 //! - 4 killed executable semantic mutations + typed [`Refused`] boundary checks.
 
-use omega_codex_kernels::spine::information::lorentz_sprinkling_obstruction::{
-    audit_escape_and_lattice, audit_finite_boost_orbit,
-    audit_identity_boost_nonzero_closed_counterexample, audit_no_tie_grid_to_rank_fibres,
-    boost_event, boosted_a, boosted_b, ck_add_i128, ck_div_i128, ck_mul_i128, doppler,
-    enumerate_grid_tuples_moments, enumerate_random_2d_order, escape_step_bound, event_tuple_hat_r,
-    gamma_grid_closed, is_normalized_boost, iter_boost, p_grid_closed, rank_pair_of_events,
-    rect_grid_order_frac, var_grid_closed, var_grid_dropped_overlap_mutant, CheckedRat,
-    ComparabilityMode, EventTx, Refused, MAX_BOOST_ITER_M, MAX_GRID_SAMPLE_N, MAX_GRID_TUPLES,
-    MAX_RANDOM_2D_N,
-};
 
 #[test]
 fn der15030_finite_boost_closure_and_distinct_orbits() {

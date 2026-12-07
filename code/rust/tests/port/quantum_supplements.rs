@@ -12,13 +12,6 @@
 
 use num_bigint::BigInt;
 use num_traits::{One, Signed, Zero};
-use omega_codex_kernels::wdp_quantum_supplements::capacity_bounds::pseudo_angle;
-use omega_codex_kernels::wdp_quantum_supplements::trotter_poly::{
-    characteristic_polynomial, closed_form_lambda_stag_m1, closed_form_lambda_stag_m2,
-    evaluate_polynomial, fock_car_operators, mat_eye, mat_mul, mat_trace, matrix_nullity_shift,
-    symmetric_inertia, trotter_characteristic_polynomial, QMatrix,
-};
-use omega_codex_kernels::wdp_quantum_supplements::*;
 
 fn g(n: i64) -> Gq {
     Gq::int(n)

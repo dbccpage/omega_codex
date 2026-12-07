@@ -3,13 +3,6 @@
 mod lggr_custody;
 use checks_g09::lean_mutation::{gate_on, run_captured, Compiled, Harness, Mutation, TempDir};
 use codex_check_common::{recorded_path, repo_root};
-use omega_codex_kernels::spine::information::f2_score_bounds::{
-    balanced_cap_poly, balanced_def_poly, certified_dyadic_lip_error_bound, cubic_cap_poly,
-    cubic_def_poly, poly_bounds_horner_recursive, poly_deriv_unit_bound, poly_rem_lip,
-    poly_score_lip, poly_score_unit_defect_lip, poly_unit_bound, quad_cap_poly, quad_def_poly,
-    score_comparison_text, score_modulus_at, score_slope, score_unit_defect_modulus_at,
-};
-use omega_codex_kernels::spine::information::ordered_field_calculus::rational;
 use std::{collections::BTreeSet, path::Path, process::Command, sync::OnceLock, time::Duration};
 
 const DIR: &str = "dag/derivations/09_information/f2_score_bounds";

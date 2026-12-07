@@ -5329,7 +5329,6 @@ def scan_twin_crates_and_misplaced_domains(rust_root: Path) -> list[RustScannerH
 
     retired_dirs = (
         ("twin_crate", "core/ooutwire_primitives", "Retired twin of core/wire_primitives"),
-        ("twin_crate", "core/omega_codex_kernels", "Retired root kernel monolith"),
         ("twin_crate", "math/algebraic_fields", "Retired twin of math/linear_algebra & number_theory"),
         ("twin_crate", "math/homology/tfqm", "Retired twin of math/homology"),
         ("twin_crate", "runtime/runtime/quantum", "Retired runtime/quantum twin"),

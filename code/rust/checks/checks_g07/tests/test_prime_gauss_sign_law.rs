@@ -8,8 +8,6 @@
 //! - Negative controls: `p = 2`, composite moduli `9` and `15`, and characteristic-2 `GF(4)` where
 //!   `g_3^- = g_3` despite `3 = 3 (mod 4)` because `2 * 3 = 0` in `GF(4)`.
 
-use omega_codex_kernels::spine::information::phase_kernels::gauss_norm::gauss;
-use omega_codex_kernels::spine::information::phase_kernels::ring::{cyclic_mul, cyclotomic, equals_integer};
 
 const ODD_PRIMES_TO_61: [usize; 17] = [
     3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61,
