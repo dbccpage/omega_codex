@@ -1,161 +1,428 @@
-# Compressed cosmos
+# Cosmos
 
-AuthorityEffect: None. This note is a side draft. It does not supersede a DAG claim, a register row, or a frozen archive. Nothing here has landed in the derivation DAG, in `lean4/`, or in Rust.
+AuthorityEffect: None.
 
-The file shape follows the gemini notebook: one prose note, one core Lean file, and Python that checks the Lean. Gemini’s theorems were not copied. There is no TeX and no PDF. `S(n)` and `MSS-N` are not defined in this note.
+This monograph is the consolidated reading of the Markdown sources under `glm/`, `genesis_original/`, `gemini/`, and `combined/`, together with the retained questions from `01_mark-and-reader` through `08_frozen-genesis`. The checked statements live in `cosmos.lean`. A result has force only on terms. The link that supplies terms is `supplies_terms`. The list on a claim is `holds_on`. A Receipt is the record of what was checked against those terms. Kernel declarations are not terms. `S(n)` is not defined in this file. A global MSS-N index is not chosen. ANA-001 is not assigned.
 
-The catalog of every absorbed file is `source_inventory.json` in this directory. Each row has the file name, the location, a summary taken from that file, and what the file contributes to the comparison pair called U0 in this draft. The JSON also records that `S(n)` and `MSS-N` have no definition in these sources.
+The folders `01_mark-and-reader` through `08_frozen-genesis` stay on disk. This file copies their distinctions. It does not replace their `prompt.md` bytes.
 
-## Question
+## How to read a claim
 
-Which statements in the grok packets are the same fact in prose and in Lean, and which readings are already killed, so that a short cosmos can state the first and exhibit the second?
+Each claim uses five fields.
 
-The prior condensation `experiments/grok_cosmos` on `origin/main` answered that question with six fresh statements. This directory absorbs that condensation and the grok packets. The six stay fresh. The kills stay kills.
+- Claim ID
+- Status
+- Holds On (Terms)
+- Lean Symbol
+- Obstructed Inference / Countermodel
 
-## Terms
+Status is one of `checked`, `open`, `killed`, or `merged`. `checked` means the named Lean symbol elaborates in `cosmos.lean` on Lean 4.33.0. `open` means the parties have not supplied the missing terms. `killed` means the named inference is refused by a checked countermodel or by an explicit fence. `merged` means a longer source development is accounted for by a smaller checked symbol, and the longer proof is not re-elaborated.
 
-A result has force only on terms: what must hold between the parties for it to count. Terms obtain only between the parties. There is no outside viewer, and the list of terms may stay open.
+## Ground and the integer witnesses
 
-Kernel axioms are not Terms. `propext`, `Classical.choice`, and `Quot.sound` are not supplied by a sentence in this note.
+### C-G01
 
-Four records stay separate:
+- Claim ID: C-G01
+- Status: checked
+- Holds On (Terms): a carrier type `X` and a comparison type `R` supplied by the parties
+- Lean Symbol: `g01DifferenceAndZeroRelation`
+- Obstructed Inference / Countermodel: defining `Difference` does not supply a zero test's extension
 
-- Formal distinction. `cosmos.lean` states the six fresh facts and two mismatch exhibits. Core Lean 4, `autoImplicit` false, no Mathlib, no `sorry`, no custom axiom.
-- Structural obstruction. A `KEEP_AS_KILL` packet, and the single `KILL` packet G06, block a stronger reading. The obstruction is the result. It is not rewritten as a positive theorem.
-- Operational specification. `cosmos.py` computes the same integers and the same failures. `primary()` is the entry. Two calls return the same dict.
-- Performed witnessing. This note records no experiment, no laboratory run, and no institutional act. Woland’s and Jesus’s acceptances of the source note add no theorem and grant no standing.
+`Difference X R` is `X → X → R`. `ZeroRelation R` is `R → Prop`.
 
-## U0 in this draft
+### C-G02
 
-U0 in this note is a label for the comparison pair, and only that pair. The seam notes and the theory note do not define a term U0. The string appears there inside paths.
+- Claim ID: C-G02
+- Status: checked
+- Holds On (Terms): a comparison `D` and a zero test `Z` on the same types
+- Lean Symbol: `g02SamenessIsZero`
+- Obstructed Inference / Countermodel: sameness is the zero test of `D`, and it is not a backlog count
 
-- `Difference X R` is `X → X → R`.
-- `ZeroRelation R` is `R → Prop`.
-- Sameness of an ordered pair is `Z (D x y)`.
+### C-G03
 
-That pair does not include a diagonal law, a symmetry law, or a wall. The one-point carrier with a constantly false zero test is a kept countermodel: the only point fails sameness with itself (G05). Diagonal zero plus a failed zero test yields inequality of the inputs, and the Boolean witness is `false ≠ true`. There is no converse (G03).
+- Claim ID: C-G03
+- Status: checked
+- Holds On (Terms): diagonal zero at `x`, and failure of the zero test on `D x y`
+- Lean Symbol: `g03DiagonalZeroSeparates`
+- Obstructed Inference / Countermodel: `g03BoolFalseNeTrue` is the Bool instance `false ≠ true`
 
-## S(n) and MSS-N
+### C-G05
 
-`S(n)` is not defined. `team_4_seam/proposals/G39/prose.md` says the packet does not build a cosmological ladder `S(n)` out of five integers, and that the neighboring gemini and glm openings are not values of those counters. `toe_sections/12_five_scores.md` uses `S(Q2)` as a name for the shared numeral `14/5`. That name is not a definition of `S(n)`.
+- Claim ID: C-G05
+- Status: killed
+- Holds On (Terms): the unit carrier with a comparison that never tests as zero
+- Lean Symbol: `diag_zero_failure_countermodel`
+- Obstructed Inference / Countermodel: `NoSameness` holds on `() = ()` when the diagonal zero test fails
 
-G39 stores two different 5-tuples. The prose table stores item cost 2, glyph tally 4, carrier cardinality 6, demand 1, and homological degree 0, that is `(2, 4, 6, 1, 0)`. `Witness.lean` and `example.py` store `(2, 3, 4, 5, 6)` and prove that this tuple is not constant. The arbiter file is the token `KEEP_AS_KILL` and does not choose between the tuples. `primary()["g39_records_agree"]` is `False`. Neither tuple is adopted as one sequence, as a formula for `g(m)`, or as `S(n)`.
+### C-G08
 
-`MSS-N` and `MSS(n)` are not defined here. G39 names the path `dag/derivations/05_mssn_sn/` and does not claim that a dossier there proves a fresh-glyph increment. The gemini notebook's `MSS(n)` language was not copied.
+- Claim ID: C-G08
+- Status: killed
+- Holds On (Terms): the relation `triRel` on `Fin 3`
+- Lean Symbol: `non_transitive_blocks_quotient`
+- Obstructed Inference / Countermodel: reflexivity and symmetry do not yield a single-label quotient
 
-## Fresh
+### C-Report
 
-These six are the same fact in the packet Lean and in `cosmos.lean`.
+- Claim ID: C-Report
+- Status: checked
+- Holds On (Terms): a report map and a demand map on one carrier
+- Lean Symbol: `not_eliminable_of_obstruction`
+- Obstructed Inference / Countermodel: equal reports with unequal demands block a report-only decoder. `no_single_report_matches_separated_targets` is the same block when sameness is symmetric and transitive
 
-1. G01. `Difference X R = X → X → R` and `ZeroRelation R = R → Prop`.
-2. G02. `Sameness D Z x y = Z (D x y)`.
-3. G03. If `Z (D x x)` and not `Z (D x y)`, then `x ≠ y`. The Bool witness is `false ≠ true`.
-4. G14. If `cellWidth ≤ 2 * eps`, `L ≤ (N : Int) * cellWidth`, and `0 ≤ (N : Int)`, then `L ≤ (N : Int) * (2 * eps)`. The example is `N = 4`, `cellWidth = 3`, `eps = 2`, `L = 12`.
-5. G21. `chsh(a, b, c, d) = a + b + c - d` and `chsh(1, 1, 1, -1) = 4`. Integer arithmetic.
-6. G22. `(14 : Int) * 14 < 8 * (5 * 5)`. The sides are 196 and 200.
+### C-Triangle
 
-## Exhibits that stay thrown out
+- Claim ID: C-Triangle
+- Status: checked
+- Holds On (Terms): the three edges of `Fin 3` and a 2-coloring of each edge
+- Lean Symbol: `triangle_local_edges_valid_but_no_global_2coloring`
+- Obstructed Inference / Countermodel: each edge has a local 2-coloring, and no global 2-coloring exists. This is the finite stand-in for the cover-indexing fence in §6 item 4. The longer bundle development `cover_refinement_preserves_drift` is merged here and is not re-elaborated
 
-`primary()` carries these failures. A passing check means the forbidden reading fails.
+### C-G14
 
-| Key | Value | What the value exhibits |
-| --- | --- | --- |
-| `g14_example` | `True` | Fresh covering example `(4, 3, 2, 12)` |
-| `g03_false_ne_true` | `True` | Fresh Bool witness |
-| `g21_chsh` | `4` | Fresh integer value of `chsh(1, 1, 1, -1)` |
-| `g22_left` | `196` | Fresh left side |
-| `g22_right` | `200` | Fresh right side |
-| `g22_holds` | `True` | Fresh comparison `196 < 200` |
-| `refused_ceiling_n100` | `False` | At `eps = 1`, `c0 = 0`, `c1 = 1`, `100 ≤ 2 + ceil((1 - 0) / 1)` fails. The proved shape is the product bound above. |
-| `g06_left_false_true_is_zero` | `True` | Left-input sheet: `D x y = x`, zero when the result is `false`, so `false` against `true` counts as zero |
-| `g06_ineq_false_true_is_zero` | `False` | Inequality sheet: `x != y`, so `false` against `true` does not count as zero |
-| `g06_sheets_agree` | `False` | G06 is `KILL` because the sheets differ. Neither sheet is adopted. |
-| `g23_same_as_g22` | `False` | `(196, 200)` and `(14, 10)` are different pairs |
-| `g39_records_agree` | `False` | The G39 prose 5-tuple and the G39 code 5-tuple differ |
+- Claim ID: C-G14
+- Status: checked
+- Holds On (Terms): nonnegative `N`, cell width at most `2 * eps`, and length at most `N * cellWidth`
+- Lean Symbol: `coveringInequality`
+- Obstructed Inference / Countermodel: `coveringExample` checks `N = 4`, cell width `3`, `eps = 2`, length `12`. The refused ceiling is a different shape
 
-G06 is not repaired. The Lean exhibit is `g06SheetsDisagree`. The pair exhibit is `g22PairNeG23Pair`.
+### C-Ceiling
 
-## Readings that stay killed
+- Claim ID: C-Ceiling
+- Status: killed
+- Holds On (Terms): the instance `n = 100`, `c0 = 0`, `c1 = 1`, `eps = 1`
+- Lean Symbol: `refusedCeilingN100`
+- Obstructed Inference / Countermodel: `100 ≤ 2 + ceil(1/1)` fails. For these positive integers the ceiling of `1/1` is `1`. This is the reading ported from `cosmos.py`
 
-The charter and the arbiters already killed these readings. This compression keeps the kill.
+### C-G21
 
-- A black-wall theorem. G10 is finite separation: two reports equal `false`, decisions `false` and `true`, and no `Bool → Bool` reproduces both rows.
-- One sequence made from item cost 2, `g(m)`, `carrierCard`, demand, and homological degree. See G39 above.
-- One census made by identifying the live-folder 151 with the archive census 151. G18 keeps the two records apart. Both sums can be 151 while the records differ.
-- One object made by identifying the Q2 correlators, the constant-loss score, monograph §19.11, the inequalities `14 * 14 < 8 * 25` and `14 > 10`, and the Wigner tuple. G21 through G28 keep those as separate arithmetic statements. G22 is `196 < 200`. G23 is `14 > 10`. They are not the same comparison.
-- The cover ceiling `2 + ceil((c1 - c0) / ε)`. The G14 product bound is the proved shape. The ceiling check at `N = 100` fails.
-- `receipt_verification_independent_of_jurisdiction` read as hash invariance. G15 is two constant-true verifiers with different jurisdiction and appeal bits.
-- Discharge of GEN-WDP-O01..O05, OWE-4264, DER-9304, OWE-05, the fifteen partial seeds, Tsirelson attainment, Born uniqueness, an all-temperature Meron limit, institutional standing, or a CODA, Prime, DDC, or PFP execution mandate. G29’s Lean fact is `(14 : Int) * 10 < 29 * 5`, which is `140 < 145`, and that comparison is not attainment of `2√2` and not the G22 gap. G30 stores `9 + 16 = 25` beside a scalar `1` and does not select the Born rule. G36 stores `verified = true` and `terminal = open` and does not discharge OWE-4264. G38’s executor slot is empty.
-- Reactivating WDP-P001-017, PGM-023, the Čech half of PGM-024, or the pentagon and bisimulation clauses of PGM-027.
-- A theorem added by joining `TOE.md`. The join adds no theorem. G06 remains `KILL`. This file is not `TOE.md`.
-- A zeta-zero theorem, an analytic `F(s)`, or a containerless-universe theorem copied from gemini. G16’s `F(s)` is one component of a class-count record at horizon two (`29771`). It is not in the fresh six.
+- Claim ID: C-G21
+- Status: checked
+- Holds On (Terms): the four integers `1, 1, 1, -1`
+- Lean Symbol: `g21`
+- Obstructed Inference / Countermodel: `chsh 1 1 1 (-1) = 4`. The weighted classical bound and the PR-box mass bounds are killed below, because later toolchains attached `Classical.choice` to those developments
 
-## Verdicts
+### C-G22
 
-Closed by the packet arbiters and by `TOE_BRIEF.md`. A `KEEP_AS_KILL` row is an obstruction. The mathematical opening of each packet is the `math_opening` field of `source_inventory.json`. The minimum Lean file carries G01, G02, G03, G14, G21, and G22 only. The other kept statements stay in the catalog.
+- Claim ID: C-G22
+- Status: checked
+- Holds On (Terms): the pair `(14 * 14, 8 * 5 * 5)` and the pair `(14, 2 * 5)`
+- Lean Symbol: `g22`
+- Obstructed Inference / Countermodel: `196 < 200`. `g23Pair` records `(14, 10)`. `g22PairNeG23Pair` records that the pairs differ
 
-| Id | Verdict | What the packet states |
-| --- | --- | --- |
-| G01 | KEEP | Difference and zero-relation, as abbreviations |
-| G02 | KEEP | Sameness is `Z(D(x, y))` |
-| G03 | KEEP | Diagonal zero and a failed zero test yield inequality; no converse |
-| G04 | KEEP | On `Bool`, pair equality, with `false` a nothingness witness against an offer of only `false` |
-| G05 | KEEP | The one-point carrier fails self-sameness under a false zero test |
-| G06 | KILL | Prose uses `D x y = x`; Lean uses `x != y` |
-| G07 | KEEP | A transcript of `Prod.fst` collides on `(false, false)` and `(false, true)` |
-| G08 | KEEP | Parties who read only the first coordinate miss the second |
-| G09 | KEEP | A right-factor switch leaves the `fst` inequality false and sends `snd` to true |
-| G10 | KEEP_AS_KILL | Equal reports, unequal decisions; finite separation |
-| G11 | KEEP | `DECIDE_0`, `DECIDE_1`, and abstain on `Int` |
-| G12 | KEEP | Separated cells decide the noisy endpoints |
-| G13 | KEEP | Overlap abstains; separation empties that interval |
-| G14 | KEEP | Covering product `L ≤ N * (2 * eps)` |
-| G15 | KEEP | Two constant-true verifiers, different jurisdiction and appeal bits |
-| G16 | KEEP | Class count `29771` at horizon two |
-| G17 | KEEP | `706440 = 4 * 21 * 841 * 10` at the one point `(4, 1, 1/10)` |
-| G18 | KEEP_AS_KILL | Archive 151 and live-folder 151 are different records |
-| G19 | KEEP | Five declaration names, and no sixth name `WD2-T1` |
-| G20 | KEEP_AS_KILL | A two-point cut has no cost field; annotations 0 and 2 differ |
-| G21 | KEEP | `chsh(1, 1, 1, -1) = 4` |
-| G22 | KEEP | `196 < 200` |
-| G23 | KEEP | `14 > 10` |
-| G24 | KEEP | Q2 signed sum `14/5`, as that row’s sum |
-| G25 | KEEP | Wigner signed sum `14/5`, and the row differs from Q2 |
-| G26 | KEEP | Section 19.11 signed sum `14/5`, and the row differs from Q2 |
-| G27 | KEEP | Constant loss `(3/20, 3/20, 3/20, 3/20)` differs from the Q2 tuple |
-| G28 | KEEP | The three tuples are pairwise unequal, and the two integer comparisons stay two statements |
-| G29 | KEEP_AS_KILL | `140 < 145` is not Tsirelson attainment |
-| G30 | KEEP_AS_KILL | `9 + 16 = 25` does not select the Born rule |
-| G31 | KEEP | Two carriers, one shared report, opposite decisions, no report-to-decision map |
-| G32 | KEEP | Evaluation true on both rows does not determine authorization |
-| G33 | KEEP | A coboundary on `Fin 3` has triangle sum 0; the constant loop `1` is not a coboundary |
-| G34 | KEEP | Open face count 0 and filled face count 1 on vertices `{0, 1, 2}`; a count |
-| G35 | KEEP | Five true fields do not determine the standing bit |
-| G36 | KEEP | `verified = true` and `terminal = open` leaves OWE-4264 undischarged |
-| G37 | KEEP_AS_KILL | The OWE-4264 tag and the no-total-decider tag are different records |
-| G38 | KEEP_AS_KILL | The executor slot is empty |
-| G39 | KEEP_AS_KILL | The code tuple `(2, 3, 4, 5, 6)` is not constant; it is not the prose tuple; it is not `S(n)` |
-| G40 | KEEP_AS_KILL | Finite report refusal on two rows; no handover |
+### C-G06
 
-`pd_sources/` is a migrated primitive-difference development (`PrimitiveDifference`, quotients, a finite cochain complex). It is catalogued. It is not imported, and none of its theorems is restated here. `REVIEW.md` on `origin/main` records an earlier check of the forty witnesses: ninety-nine named packet theorems elaborate with dependencies inside `{propext, Quot.sound}`, while `G24.g24`, `G25.g25`, and `G25.g25_tuples_differ` also report `Classical.choice` through `Rat`. Those three are not restated in `cosmos.lean`. The two Mathlib-dependent source modules are not restated either. The theory note `TOE.md`, `WOLAND.md`, and `JESUS.md` are catalogued. `WOLAND.md` and `JESUS.md` accept the note. The copied body of `TOE.md`, including `toe_sections/18_still_open.md`, still says they have not sat. Either reading adds no theorem.
+- Claim ID: C-G06
+- Status: killed
+- Holds On (Terms): the two sheets `leftCompare` and `ineqCompare` on `false` against `true`
+- Lean Symbol: `g06SheetsDisagree`
+- Obstructed Inference / Countermodel: the left sheet counts that pair as zero and the inequality sheet does not. Neither sheet is adopted
 
-## How to run
+### C-G39
 
-From the worktree root:
+- Claim ID: C-G39
+- Status: killed
+- Holds On (Terms): the prose 5-tuple and the code 5-tuple, kept as two records
+- Lean Symbol: `g39RecordsDisagree`
+- Obstructed Inference / Countermodel: prose `(2, 4, 6, 1, 0)` is not code `(2, 3, 4, 5, 6)`. `g39CodeFiveDistinct` records that the five code entries are pairwise distinct. Neither tuple is `S(n)`. The arbiter token remains `KEEP_AS_KILL`
 
-```
-py -3 experiments/0_u0_u1_genesis_results/0_jeremys_insanity/cosmos/cosmos.py
-py -3 experiments/0_u0_u1_genesis_results/0_jeremys_insanity/cosmos/test_cosmos.py
-lean experiments/0_u0_u1_genesis_results/0_jeremys_insanity/cosmos/cosmos.lean
-```
+### C-Cochain
 
-The Python module uses the standard library. The test file calls the module. The Lean file is a single core file.
+- Claim ID: C-Cochain
+- Status: checked
+- Holds On (Terms): three vertices, seven edges, two triangles on edges `(0,1,2)` and `(3,4,5)`, loop edge `6`
+- Lean Symbol: `cochainD1D0Zero`
+- Obstructed Inference / Countermodel: each of the six triangle-vertex entries of `d1` composed with `d0` is `0`. This is the identity ported from `combined.py`. The solver tape and its JSON receipt are not a mathematical witness and are not ported
 
-## Where the sources went
+## Pre-Genesis and OWE-05
 
-This branch removes both source trees:
+### C-OWE05
 
-- `experiments/0_u0_u1_genesis_results/0_jeremys_insanity/grok/`
-- `experiments/grok_cosmos/`
+- Claim ID: C-OWE05
+- Status: open
+- Holds On (Terms): `pg_r_gap_diamond_to_root_terms`, not supplied by the inscription
+- Lean Symbol: `owe05SingletonCarrierBlocksIrreflInhabited`
+- Obstructed Inference / Countermodel: on the unit carrier, no Boolean relation is both irreflexive and inhabited. `owe05RemainsOpen` is the same statement in `PreGenesis`. The bytes of length 2 do not supply an occurrence. Quiet "I am" stays open. A Receipt of a run does not discharge the obligation
 
-`source_inventory.json` is the record of what those files said. `gemini/`, `glm/`, `atlas/archive`, pin `e38945d`, and `documentation/grok_passes` stay where they are.
+Prompt `01_mark-and-reader` has no `prompt.md` on this tree. The present artifact is `owe05_woland_run.md`. The problem statement there asks what the inscription `<>` gives three readers, when places may be exchanged, and what would support "I witness you, and you witness me". The run records report `3c 3e` on both live and replay, with unequal demand answers. Parse with no grammar stays open. S(n) ground accepts one opaque token. MSS-N raw glyphs accepts and the word reading rejects, as the question's expected outcomes, and those outcomes are not a derivation. The two-place comparison stays open. The occurrence stays open. Phase 3, adding an occurrence row, fails generator traceability, conservativity, obstruction resolution, minimality, and replayability. The run stops with `REFUSED_UNLICENSED_LIFT`. Symmetry of `S2Bool = (0,1,1,0)` is not the pair of directed performances.
+
+The ten files under `experiments/0_u0_u1_genesis_results/dag/derivations/02_genesis_original_open/` stay open: `authorization_reduction.md`, `carrying_converse.md`, `glyph_spelling_bridge.md`, `mub_leaf_justification.md`, `owe05_occurrence.md`, `receipt_travel.md`, `responding_party.md`, `stopped_search_completion.md`, `u0_record_carrier.md`, and `update_at_z.md`.
+
+## Certified stage, lawful lift, capacity
+
+### C-Lift
+
+- Claim ID: C-Lift
+- Status: checked
+- Holds On (Terms): a `LawfulLift` whose `retract_iff` pins the section
+- Lean Symbol: `LawfulLift.retract_off_image_none`
+- Obstructed Inference / Countermodel: an expression outside the embed image retracts to `none`. `genesis_lawful_lift_rejects_off_image_fabrication` is that statement. `LawfulLift.sectionLaw`, `LawfulLift.embed_inj`, and `LawfulLift.preservesPrior` are the companion checks
+
+### C-Rule1
+
+- Claim ID: C-Rule1
+- Status: checked
+- Holds On (Terms): `addedGlyphs = 0` and the zero-cost surjectivity field
+- Lean Symbol: `rule1_elimination_nonvacuous`
+- Obstructed Inference / Countermodel: a zero-cost step can be inhabited when unused capacity is used. `no_zeroCost_lift_unit_to_bool` blocks a zero-cost step from `Unit` expressions to `Bool` expressions. `oracle_sum_cheat_blocked_by_zeroCost_surj` blocks `Sum.inl` from covering `E ⊕ (E × Y)`. `zeroCostDoesNotResolveBool` in `ForgetEmbedCompat` packages the unit-to-bool block
+
+### C-Resolve
+
+- Claim ID: C-Resolve
+- Status: checked
+- Holds On (Terms): `Resolves` means equal reports yield equal demands
+- Lean Symbol: `resolves_blocks_constant_report_on_bool`
+- Obstructed Inference / Countermodel: a constant `Unit` report does not resolve `id` on `Bool`. `repCompat_blocks_obstruction_resolution` records that forcing the new report to be the embed of the old report blocks resolution of an existing collision
+
+### C-Cost
+
+- Claim ID: C-Cost
+- Status: checked
+- Holds On (Terms): one extension class, one demand, and the admissible lifts the parties list
+- Lean Symbol: `minimalLift_cost_unique`
+- Obstructed Inference / Countermodel: two minimal admissible resolving lifts share one cost. `eliminate_not_minimalLift` says a zero-cost elimination and a positive minimal lift do not both stand. `stuck_not_resolvable` and `minimalLift_rules_out_zero_cost` are the companion blocks. Equal costs do not select which lift is next. That is §6 item 3
+
+### C-Capacity
+
+- Claim ID: C-Capacity
+- Status: checked
+- Holds On (Terms): `HasCapacity id` at `glyphCount = 1`
+- Lean Symbol: `hasCapacityIdOneForcesSubsingleton`
+- Obstructed Inference / Countermodel: `twoSeparatedDemandsRefuseIdCapOne` refuses `HasCapacity id` for `Fin 2` reported by `id` into a one-glyph stage. The general pigeonhole `fin_pigeonhole` is merged into this glyph-count-1 argument and is not re-elaborated
+
+### C-List
+
+- Claim ID: C-List
+- Status: checked
+- Holds On (Terms): reports that are lists of one glyph, length equal to the demand index, for `m ≥ 2`
+- Lean Symbol: `glm_unbounded_list_violates_genesis_hasCapacity`
+- Obstructed Inference / Countermodel: the length map separates `Fin m`, and `HasCapacity id` still fails because `List (Fin 1)` does not inject into `Fin 1`. `nil_ne_oneGlyphList` is the two expressions. This is the bridge that keeps diagonal unnamed-sayings, fixed-length capacity, and zero-fresh-glyph words apart (D14)
+
+## Subset-naming schedule
+
+`SubsetSchedule` is the GLM family in which each lift's fresh glyphs are bounded by `pow2` of the current stock. `lift_cap` is a modeling postulate of that family. It is not a law of `HasCapacity`. `Universe.S` is a subset-naming schedule count. It is not Codex `S(n)` and it is not `carrierCardPrefix`.
+
+### C-Pow
+
+- Claim ID: C-Pow
+- Status: checked
+- Holds On (Terms): the recursive definition `pow2 0 = 1` and `pow2 (n+1) = 2 * pow2 n`
+- Lean Symbol: `pow2OneLtThree`
+- Obstructed Inference / Countermodel: `pow2 1 < 3`. A one-glyph stock supports two patterns and does not meet a three-way separation inside this family (D13). `eliminate_floor` and `cost0_cannot_win` say every stock has backlog at least 1, so a cost-0 move does not empty the backlog (D3)
+
+### C-Frugal
+
+- Claim ID: C-Frugal
+- Status: checked
+- Holds On (Terms): a `Universe` with `ground`, `lift_min`, and `lift_cap`
+- Lean Symbol: `U_min_frugal`
+- Obstructed Inference / Countermodel: inside this family the frugal schedule `S n = n` pointwise minimizes backlog (D16). `S_one_forced`, `S_two_forced`, and `S_three_range` hold inside the family: `S 1 = 1`, `S 2 = 2`, and `S 3` is `3` or `4`. `frugalBacklogLedger` is `[1, 1, 2, 5, 12, 27, 58]`. `greedyBacklogLedger` is `[1, 1, 2, 12]`. Neither schedule is canon outside the family (D11)
+
+### C-Diagonal
+
+- Claim ID: C-Diagonal
+- Status: checked
+- Holds On (Terms): stock `s ≥ 1` and any map from `Fin (pow2 s)` to lists over `Fin s`
+- Lean Symbol: `diagonal`
+- Obstructed Inference / Countermodel: some list is missed. The witness uses glyph `0`, which the stock already has. The diagonal does not force a fresh glyph (D14)
+
+### C-Fabrication
+
+- Claim ID: C-Fabrication
+- Status: checked
+- Holds On (Terms): a `ScheduleLift` from 1 glyph to 2, whose retract is not pinned off-image
+- Lean Symbol: `glm_lift_allows_off_image_fabrication`
+- Obstructed Inference / Countermodel: the embed misses glyph `1`, and the retract still returns `some 0` there. `NON_DESCENT` is `none`, the marker a lawful retract uses off-image. The schedule lift does not have to use it
+
+### C-ScheduleFence
+
+- Claim ID: C-ScheduleFence
+- Status: killed
+- Holds On (Terms): frugal stock at rung 3, and the declared carrier prefix
+- Lean Symbol: `subsetScheduleFrugalNeCarrier`
+- Obstructed Inference / Countermodel: frugal `S 3 = 3` and `carrierCardPrefix` at index 3 is `2`
+
+## Killed identifications
+
+### C-Postnikov
+
+- Claim ID: C-Postnikov
+- Status: killed
+- Holds On (Terms): two recorded indices, not a reconstructed tower
+- Lean Symbol: `postnikovPi0Split`
+- Obstructed Inference / Countermodel: `snPi0 0 ≠ snPi0 1`. The review `10_review_findings_and_chain_arbitration.md` records that a Postnikov identification of the glyph tower is refused. This file does not build that tower. It keeps the split that blocks reading the two indices as one index. `SnCarrier` is a separate fence
+
+### C-SnCarrier
+
+- Claim ID: C-SnCarrier
+- Status: killed
+- Holds On (Terms): the declared prefix `(0, 1, 2, 2, 4, 5, 6)` and `baseCard g = 1 + g + 3 g^2`
+- Lean Symbol: `snCarrierNeBaseCard`
+- Obstructed Inference / Countermodel: index 1 of the prefix is not `baseCard 1`, and index 3 of the prefix is not `baseCard 1`. The prefix is not the subset-naming schedule
+
+### C-mssn
+
+- Claim ID: C-mssn
+- Status: killed
+- Holds On (Terms): the polynomial reading in `gemini/mssn_reading.md`, Layer 3 kept out of the finite core
+- Lean Symbol: `mssnSymmetryMissesHalf`
+- Obstructed Inference / Countermodel: the cleared factors `(4 * 1 - 4) = 0` and `(4 * 3 - 12) = 0` record zeros of `(4s - 1)(4s - 3)` at the quarter and at three quarters. The product `(4 * 1 - 2) * (4 * 1 - 6) = -4` records the scaled value at one half, which is not zero. Symmetry of that polynomial does not place a zero at one half. `H(s) = (2s - 1)^2` can vanish at one half, so a symmetric polynomial may vanish there. The four frozen target names `RiemannZetaZerosOnLine`, `DirichletLNonvanishingRightOfHalf`, `DirichletLZerosOnLine`, and `PrimitiveDirichletLZerosOnLine` are not checked here. D12 stays quarantined. The additive writings `2+2+2` and `3+3` of 6 are the source's finite separation of irreducibility from unique factorization; they are not re-derived as a theorem in this file and stay a prose fence of `mssn_reading`
+
+### C-CHSH-bound
+
+- Claim ID: C-CHSH-bound
+- Status: killed
+- Holds On (Terms): the integer sum only
+- Lean Symbol: `g21`
+- Obstructed Inference / Countermodel: `finite_chsh_bound`, `pr_box_no_global_distribution`, `pr_box_signed_negative_mass_lower_bound`, and `cosmos_chsh_exceeds_genesis_classical_bound` are not imported. The combined specification records `Classical.choice` on those four statements for toolchains after v4.33.0. G24 and G25 rational sheets stay excluded
+
+## Ballot D1–D16
+
+Dispositions from `combined/BALLOT_RESOLUTION.md`. Each row `holds_on` the sources that ballot names. None of these rows discharges a DAG node.
+
+| ID | Disposition | What the row keeps | Lean Symbol |
+| --- | --- | --- | --- |
+| D1 | Flipped, scoped | `Universe.S` is a subset-naming count and is not Codex `S(n)` or `carrierCardPrefix` | `subsetScheduleFrugalNeCarrier` |
+| D2 | Kept, dual reading | `g(0) = 0` on an empty carrier. Reading L: `<>` supplied only, 0 items. Reading F: `<>` an inert datum 0. The two readings stay side by side | `U_ground_one` |
+| D3 | Kept, revision 2 | `eliminate` does not dissolve a fiber collision. Cost 0 does not empty backlog | `eliminate_floor` |
+| D4 | Scoped to the schedule | `UofS S = pow2 S - S` is the schedule backlog, not an `ℕ^k` obligation vector | `U_min_frugal` |
+| D5 | Scoped | `pow2` counts stay inside `SubsetSchedule`. The core uses finite built records | `pow2OneLtThree` |
+| D6 | Flipped in shared prose | MSS-N in shared prose is Minimum Symbol System `(Σ_n, R_n)`. The typed ladder name inside the schedule namespace is not that index. No global index is chosen | `frugal_S` |
+| D7 | Kept | No outside viewer. Finite observers would be linked by coherent partial maps. The long `PartialTranslation` development is merged into this row and is not re-elaborated | `not_eliminable_of_obstruction` |
+| D8 | Scoped | `Stage.Expr` is a type parameter. `Fin` glyph indices stay inside the schedule and the list bridge | `glm_unbounded_list_violates_genesis_hasCapacity` |
+| D9 | Scoped | Theorems are about finite rungs. An infinite reading would be a filtered diagram and needs its own terms. No such diagram is built here | `S_three_range` |
+| D10 | Kept | Sayings in `diagonal` are finite lists | `diagonal` |
+| D11 | Scoped | Frugal and greedy are schedules inside the family. A selection policy is required before either is fixed | `frugalBacklogLedger` |
+| D12 | Quarantined | H1, H2, H3 and the zeta readings stay in Layer 3, disjoint from the finite core. This is the `mssn_reading` fence | `mssnSymmetryMissesHalf` |
+| D13 | Kept, revision 2 | `lift_cap` stays inside `Universe`. The `{a}` counterexample is `pow2 1 < 3`. It is not imported into `HasCapacity` | `pow2OneLtThree` |
+| D14 | Kept, revision 2 | Unnamed saying, fixed-length capacity, and zero-fresh-glyph words stay separate | `diagonal` |
+| D15 | Kept, revision 2 | `D : X → X → R` is not a backlog count. `U_ground_one` is an arithmetic fact about `pow2 0 - 0` | `g02SamenessIsZero` |
+| D16 | Settled inside the family | `U_min_frugal` pointwise minimizes backlog inside the schedule family | `U_min_frugal` |
+
+## §6
+
+The six items from `genesis_original` section 6, as the ballot records them.
+
+1. Stage floor. Use `g(0) = 0` on an empty carrier, and keep Reading L and Reading F. `U_ground_one` checks the schedule's ground backlog numeral `1`, which is not a one-state carrier and not an occurrence. `postnikovPi0Split` is not this floor.
+2. Multi-axis cost. Item count, fresh glyph types, and `HasCapacity` stay separate. `threeOneGlyphReports` records stock 1 against 3 demands. `wordLengthsSeparateWithOneGlyph` records lengths `1, 2, 3` for the words `a`, `aa`, `aaa` with one glyph type in that encoding. `glm_unbounded_list_violates_genesis_hasCapacity` is the capacity axis. Do not merge the three axes.
+3. Tie-break. `minimalLift_cost_unique` shares a cost and does not pick a next stage. No equivariant tie-break is assumed.
+4. Context and cover indexing. The shipped finite stand-in is `triangle_local_edges_valid_but_no_global_2coloring`. The source theorem `cover_refinement_preserves_drift` is merged into that stand-in and is not re-elaborated.
+5. Drivers of `N` to `N+1`. External arrival, a diagonal demand, and a dynamic context stay explicit. `diagonal` is only the unnamed-list statement. `N` to infinity is not a completed totality in this file.
+6. Pattern-makers. Indexed parties, no outside viewer. `not_eliminable_of_obstruction` is a collision between two points of one carrier. It does not add a spectator.
+
+## Prompts 01–08
+
+The prompt folders stay in place. What follows is the retained question, the distinction, and the countermodel.
+
+### 01_mark-and-reader
+
+- Claim ID: C-P01
+- Status: open
+- Holds On (Terms): the Woland run's report collision on live and replay
+- Lean Symbol: `owe05SingletonCarrierBlocksIrreflInhabited`
+- Obstructed Inference / Countermodel: see C-OWE05. Provider `prompt.md` files are absent. The run file is the artifact
+
+### 02_finite-completion
+
+- Claim ID: C-P02
+- Status: open
+- Holds On (Terms): DER-08, a store that already holds one requirement, and a search with no fresh move
+- Lean Symbol: `searchStoppedLeavesRequirement`
+- Obstructed Inference / Countermodel: fresh moves `0` with requirements `1` is not completion. Nothing given is not the same as one term already added. A prompt may allow only adding a term or an assertion. Equal reports that require different answers obstruct the task, which is `not_eliminable_of_obstruction`. The file `stopped_search_completion.md` stays open. The class-count bound in the packet is not re-derived here
+
+### 03_glyph-growth
+
+- Claim ID: C-P03
+- Status: checked as a separation of ledgers
+- Holds On (Terms): DER-07 and the alphabet `{a}`, plus the length reader for `a`, `aa`, `aaa`
+- Lean Symbol: `threeOneGlyphReports`
+- Obstructed Inference / Countermodel: three one-glyph reports against stock 1 leave a gap of 2. `wordLengthsSeparateWithOneGlyph` separates those words by length with the glyph-type numeral 1. Usual letter-renaming, a written refusal, two-term readings, and a coarser writing that forgets a difference are not one cost. `HasCapacity` is not a fresh-glyph count. `countLaw` says the new glyph count is the old count plus `addedGlyphs`. It does not say an addition undoes an earlier addition. `glyph_spelling_bridge.md` stays open
+
+### 04_read-and-update
+
+- Claim ID: C-P04
+- Status: checked as a separation
+- Holds On (Terms): DER-11, an old image, and a point that returns `NON_DESCENT`
+- Lean Symbol: `twoKeepOrders`
+- Obstructed Inference / Countermodel: the lists `[0, 1]` and `[1, 0]` differ, so two filing orders are not one record. `NON_DESCENT` is `none`. `LawfulLift.retract_off_image_none` is the update that does not invent an old expression off the image. A memory that retries a refused form is not the same as a refusal that was recorded. A leftover is not an assertion. `update_at_z.md` stays open
+
+### 05_who-answered
+
+- Claim ID: C-P05
+- Status: open
+- Holds On (Terms): OWE-05, two accounts, and the evidence each grip received
+- Lean Symbol: `owe05RemainsOpen`
+- Obstructed Inference / Countermodel: nonemptiness of a carrier does not identify a primitive. The unit block is the checked part. Testimony stays testimony. The prompt records an Astra conditional and a stronger Nemotron reading, and it records that Jeremy also supplied Fugu, Grok, DeepSeek, and GLM, unranked. This file does not rank them. Self-witnessing may need a further act. Silence does not settle the question. `responding_party.md` stays open
+
+### 06_woland-receipt
+
+- Claim ID: C-P06
+- Status: open
+- Holds On (Terms): DER-11 and DER-370, and the prompt's recorded 16-history fixture
+- Lean Symbol: `verifiedPairSplit`
+- Obstructed Inference / Countermodel: `4 * 9 = 36` is the arithmetic of the prompt's stated split between verified histories that wrote a record and verified histories that did not. The counts 13 and 4 are the prompt's recorded fixture. This consolidation did not re-execute that JSON. A Receipt is not a theorem and grants no standing. "I am" and "I was and now am" stay distinct. The twin-recognition paragraph in the prompt stays testimony. `receipt_travel.md` stays open. OWE-05 is not discharged
+
+### 07_mub-leaf
+
+- Claim ID: C-P07
+- Status: open
+- Holds On (Terms): the prompt's stated leaves of seed 2312, not a re-parse of `tree.json`
+- Lean Symbol: `thirdBitSeparatesLeaves`
+- Obstructed Inference / Countermodel: `(0,0,0,0)` differs from `(0,0,1,0)`. `classifiedCountsDiffer` records `4 ≠ 1`, the prompt's stated classified counts at `0010` and `0011`. Those counts were not recomputed from the archive in this pass. Several two-relation seeds can count multiplicity. That cost is not presence or absence, and it is not a glyph tally. Balance examples in the wider notes are not `S(n)` and are not imported. `mub_leaf_justification.md` stays open
+
+### 08_frozen-genesis
+
+- Claim ID: C-P08
+- Status: open
+- Holds On (Terms): DER-9304, pin `e38945d`, the concrete carrier of the second seed
+- Lean Symbol: `oneRenameMoves`
+- Obstructed Inference / Countermodel: `renameBit false = true` and `twoRenamesReturn` says a second rename of that bit returns to `false`. The size of a two-point carrier is unchanged by a swap of those points in this encoding. The carrying-map converse is not checked. `carrying_converse.md` stays open. An education gloss that an MSS-2 crosswalk equals a Genesis stage is not a theorem here. `snCarrierNeBaseCard` keeps the carrier prefix off the quadratic formula. Whole MSS-N and `S(n)` stay unnamed
+
+## Where the 22 Markdown sources went
+
+The tree holds these Markdown files in the four source folders, plus the previous `cosmos/cosmos.md`. The prompt's count of 23 is one higher than this listing. No file from the listing is dropped without a row.
+
+| Source | Disposition |
+| --- | --- |
+| `glm/jeremys_insanity.md` | Merged into the subset-schedule claims and D1–D16 |
+| `glm/jeremys_insanity_cot_incomplete.md` | Kept as an incomplete v1 testimony. It is not a second canon and not a checked proof |
+| `genesis_original/01_review_mark_and_reader.md` | Merged into C-OWE05 and C-P01 |
+| `genesis_original/02_review_finite_completion.md` | Merged into C-P02 |
+| `genesis_original/03_review_glyph_growth.md` | Merged into C-P03 and §6 item 2 |
+| `genesis_original/04_review_read_and_update.md` | Merged into C-P04 |
+| `genesis_original/05_review_who_answered.md` | Merged into C-P05 |
+| `genesis_original/06_review_woland_receipt.md` | Merged into C-P06 |
+| `genesis_original/07_review_mub_and_frozen.md` | Merged into C-P07 and C-P08 |
+| `genesis_original/08_review_atlas.md` | Custody note. The reading-set path it names is historical. This file does not retarget that review |
+| `genesis_original/09_review_authorization_records_reading_u0.md` | Merged as an open fence. `authorization_reduction.md` and `u0_record_carrier.md` stay open |
+| `genesis_original/10_review_findings_and_chain_arbitration.md` | Merged into C-Postnikov, C-OWE05, and the four-pillar separation |
+| `genesis_original/jeremys_insanity.md` | Merged into the certified-stage claims and §6 |
+| `gemini/CHANGELOG.md` | Editorial history. No finite witness beyond the claims above |
+| `gemini/compression_result.md` | Merged into C-mssn. Compression of the four zeta targets is not achieved |
+| `gemini/debate_record.md` | Testimony of a debate. It does not add a checked theorem |
+| `gemini/mssn_reading.md` | Killed as a core identification. See C-mssn and D12 |
+| `gemini/jeremys_insanity.md` | Merged with the genesis monograph. Later gemini-only developments (`lookahead_beats_greedy_tie`, certified-stage cap 4, cohomology of the 3-cycle, open-policy witness blindness) are merged by family into C-Cost, C-Capacity, C-Triangle, and C-OWE05, and are not re-elaborated |
+| `combined/BALLOT_RESOLUTION.md` | Kept as the D1–D16 and §6 tables in this file |
+| `combined/combined_spec.md` | Kept as the kill list for the choice-bearing bounds and as the scope fence |
+| `combined/README.md` | Merged into this hygiene section |
+| `cosmos/cosmos.md` (previous) | Replaced by this monograph. Its G01–G22 witnesses and the G39 kill are the claims above |
+
+`chain.py` and `open_owe05.py` are not on this checkout. `combined.py` imports both, so that module does not load here. Their witnesses were not invented. `cosmos.py` witnesses that were not already checked are `refusedCeilingN100`, `g39RecordsDisagree`, and `g39CodeFiveDistinct`. Ported from Python into Lean, and named above, are also `cochainD1D0Zero`, `pow2OneLtThree`, `glm_unbounded_list_violates_genesis_hasCapacity`, `glm_lift_allows_off_image_fabrication`, `frugalBacklogLedger`, `greedyBacklogLedger`, and `verifiedPairSplit`. Merged into that schedule family and not copied as separate theorems are GLM `U_grows`, `lift_grows_debt`, `backlog_delta_general`, `frugal_delta`, and `greedy_delta`. `verify_gemini_receipt.py`, `source_inventory.json`, `solver_run.json`, `genesis_obstruction_dag.json`, and `verification_receipt.json` are catalogs and tapes. They are not finite mathematical witnesses.
+
+## Claim hygiene
+
+### What it supports
+
+On the terms named in each claim, `cosmos.lean` checks the ground comparisons, the Bool separation, the two countermodels `diag_zero_failure_countermodel` and `non_transitive_blocks_quotient`, the report-collision block, the triangle coloring split, the covering example, the refused ceiling at 100, the integer CHSH sum 4, the pair separation of G22 from G23, the G06 sheet split, the G39 tuple split, the cochain composition on the six entries, the unit irreflexivity block, the lawful retract, the zero-cost unit-to-bool block, the unique minimal cost, the one-glyph capacity refusal, the unbounded-list bypass, the schedule floor and `U_min_frugal`, the diagonal missed list, the off-image schedule retract, and the three fences `postnikovPi0Split`, `snCarrierNeBaseCard`, and `mssnSymmetryMissesHalf`.
+
+### What it does not support
+
+It does not define `S(n)`. It does not choose a global MSS-N index. It does not assign ANA-001. It does not discharge OWE-05 or the other nine open files under `02_genesis_original_open`. It does not check the four zeta target names. It does not import the weighted CHSH bound or the PR-box mass bounds. It does not treat a Receipt as standing. It does not treat the prompt-06 counts 13 and 4, or the prompt-07 counts 4 and 1, as recomputed archives. It does not equate `Universe.S`, `carrierCardPrefix`, `g39Prose`, or `g39Code`. It does not supply an occurrence for `<>`.
+
+### Narrowest defensible claim
+
+The shipped Lean file is an Init-only record of these finite separations and fences, elaborated with no `sorry`, no `Classical.choice`, and no custom axiom. The monograph is the ballot, the eight prompt distinctions, and the kill list for the identifications the sources refused.
+
+### Next test needed
+
+Re-elaborate `cosmos.lean` with `lean -DwarningAsError=true` on `leanprover/lean4:v4.33.0` after any edit, and keep the `#print axioms` census free of `sorryAx`, `Classical.choice`, and any custom axiom. A later pass may re-elaborate one merged family at a time, starting from `fin_pigeonhole` or from `cover_refinement_preserves_drift`, on a stated term list. That pass is not this file.
