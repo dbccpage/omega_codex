@@ -1,0 +1,27 @@
+CODA-theory_of_finite_quantum_mechanics axiom dependency report
+Verification date: 2026-12-07
+Lean toolchain: leanprover/lean4:v4.35.0
+Build command: lake build
+Inspection result: actual #print axioms output from successful Lean invocation(s).
+Scope: Named declaration census for FiniteQM (lean4/FiniteQM.lean, lean4/FiniteQM/Witnesses.lean).
+Declarations listed: 16
+Declarations with no axioms: 13
+Declarations with axiom dependencies: 3
+Distinct axioms: Classical.choice, Quot.sound, l1_total_is_sum_of_born_values._native.native_decide.ax_1_1, propext
+
+'l1_total_is_sum_of_born_values' depends on axioms: [propext, Classical.choice, Quot.sound, l1_total_is_sum_of_born_values._native.native_decide.ax_1_1]
+'born_value_reencoding_3_4' does not depend on any axioms
+'phase_invisible_to_born' does not depend on any axioms
+'interference_not_l1' does not depend on any axioms
+'conditioning_mask_idempotent' does not depend on any axioms
+'product_factors_and_bell_does_not' does not depend on any axioms
+'path_sum_step_eq_kernel' does not depend on any axioms
+'population_shadow_columns' does not depend on any axioms
+'incidence_even' does not depend on any axioms
+'no_noncontextual_assignment' does not depend on any axioms
+'structure_does_not_mint_authority' does not depend on any axioms
+'seven_readings' does not depend on any axioms
+'mixer_permutes_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'quarter_permutes_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'column_sums_do_not_resolve_identity' does not depend on any axioms
+'population_table_is_not_an_amplitude_test' does not depend on any axioms
