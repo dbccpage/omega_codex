@@ -1,0 +1,2 @@
+{"uid": "mi_al:doc:agents_memory_confucius_sdk_pdf", "label": "Confucius Sdk", "tier": 2, "lambda_latch": "L50", "properties": {"source_file": "confucius_sdk.pdf", "source_path": "agents\\memory\\confucius_sdk.pdf", "content": null, "note": "pdf_content_not_extracted"}, "edges": []}
+{"uid": "mi_al:doc:agents_memory_zep_pdf", "label": "Zep", "tier": 2, "lambda_latch": "L50", "properties": {"source_file": "zep.pdf", "source_path": "agents\\memory\\zep.pdf", "content": null, "note": "pdf_content_not_extracted"}, "edges": []}

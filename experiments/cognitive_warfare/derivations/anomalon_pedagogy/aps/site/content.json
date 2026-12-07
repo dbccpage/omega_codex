@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "aps-delivery-demo",
+  "version": "0.1",
+  "status": "illustrative",
+  "title": "Same summary. Different story.",
+  "eyebrow": "A small idea you can test",
+  "promise": "Make a prediction. Change one thing. See what the summary leaves out.",
+  "boundary": "This is an arithmetic example showing the delivery format. It is not the author's quantum-mechanics material.",
+  "source_documents": [
+    {"id": "demo", "title": "Synthetic token-box example", "location": "Locally authored arithmetic fixture; no external scientific claim", "sha256": null, "approved": false}
+  ],
+  "threads": [
+    {"id": "T1", "body": "1/2 Two boxes both report 10 tokens. Does that mean the same thing is inside? Make your prediction, then open them. One small example of what a summary can hide.", "claim_ids": ["C1"], "target_beat": "notice"},
+    {"id": "T2", "body": "2/2 Now change the arrangement while the total stays fixed. What can the total tell you, and what can it never recover? Try the example, then choose the explanation or the math.", "claim_ids": ["C1"], "target_beat": "change"}
+  ],
+  "claims": [
+    {"id": "C1", "statement": "Different ordered pairs of nonnegative integers can have the same total.", "status": "illustrative", "source_id": "demo", "locator": "Pairs (2,8) and (8,2)", "approved": false, "boundary": "An arithmetic counterexample, not a derivation of quantum mechanics."}
+  ],
+  "beats": [
+    {
+      "id": "notice", "label": "The report", "kicker": "01 / MAKE A PREDICTION",
+      "title": "Same total. Same contents?", "setup": "These two boxes each report a total of 10 tokens. Before you look inside: must their left and right compartments match?",
+      "type": "choice", "visual": "boxes", "options": [
+        {"id": "must", "label": "They must match", "feedback": "A reasonable guess if the total is all you see. Open the boxes: one holds 2 left and 8 right; the other holds 8 left and 2 right. Both totals are 10."},
+        {"id": "could", "label": "They could differ", "feedback": "Exactly. One box holds 2 left and 8 right; the other holds 8 left and 2 right. Both totals are 10. The summary left out the arrangement."}
+      ], "answer_id": "could",
+      "reveal": "One report can describe more than one situation.",
+      "explanation": "The total answers how many tokens there are. It cannot answer how they are split between the compartments. The usefulness of a summary depends on the question you want to answer.",
+      "math": "Report r(a,b) = a + b. Then r(2,8) = 10 = r(8,2), although 2 is not 8. A decoder given only 10 cannot always recover the left compartment.",
+      "boundary": "This is information loss in a simple arithmetic example. No claim about quantum amplitudes is being made.",
+      "claim_ids": ["C1"], "prerequisites": [], "next": "change"
+    },
+    {
+      "id": "change", "label": "Change one thing", "kicker": "02 / TRY IT YOURSELF",
+      "title": "Move the tokens. Keep the total.", "setup": "Slide tokens from right to left. Watch which number changes and which one stays the same.",
+      "type": "allocation", "total": 10, "initial": 2,
+      "reveal": "The arrangement changes. The report does not.",
+      "explanation": "Every position of this control produces the same reported total. If a later task needs the left count, this report has thrown away useful information. More confidence in the total does not recover the missing detail.",
+      "math": "For left count x from 0 to 10, right count is 10 - x. The report is x + (10 - x) = 10 at every setting. This control implements only that arithmetic.",
+      "boundary": "A working interaction is not evidence for a scientific model. A physics version must use the author's approved calculation or checked fixture.",
+      "claim_ids": ["C1"], "prerequisites": ["notice"], "next": "transfer"
+    },
+    {
+      "id": "transfer", "label": "Take the idea", "kicker": "03 / USE IT SOMEWHERE NEW",
+      "title": "What would you keep?", "setup": "Tomorrow you need the right-compartment count. Which record is enough?",
+      "type": "choice", "visual": "none", "options": [
+        {"id": "total", "label": "Only the total", "feedback": "The total alone still leaves many possible splits. Keep the total and one compartment count, or keep both counts."},
+        {"id": "pair", "label": "Total + left count", "feedback": "Yes. Subtract the left count from the total to recover the right count. The right record depends on the later question."}
+      ], "answer_id": "pair",
+      "reveal": "Keep the information your next question needs.",
+      "explanation": "You have used the distinction in a new task. The quantum story can use this same delivery rhythm: a concrete prediction, a visible consequence, then a carefully sourced conceptual step. Its actual claims must come from the approved source documents.",
+      "math": "Right = total - left. The pair (total,left) determines the original pair (left,right). A total alone does not.",
+      "boundary": "This prototype demonstrates the reader experience. The L1-to-Everett narrative has not been loaded or approved here.",
+      "claim_ids": ["C1"], "prerequisites": ["notice"], "next": null
+    }
+  ]
+}

@@ -1,0 +1,495 @@
+[
+  {
+    "output": "cogwar-audit.txt",
+    "argv": [
+      "cargo",
+      "run",
+      "--locked",
+      "--quiet",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "--bin",
+      "audit_cogwar",
+      "--",
+      "--check"
+    ]
+  },
+  {
+    "output": "aps-demo-tests.txt",
+    "argv": [
+      "python",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "dag/derivations/anomalon_pedagogy/aps",
+      "-p",
+      "test_aps.py",
+      "-v"
+    ]
+  },
+  {
+    "output": "native-decision-tests.txt",
+    "argv": [
+      "cargo",
+      "test",
+      "--locked",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "--test",
+      "finite_decisions",
+      "--test",
+      "proof_obligations",
+      "--test",
+      "economics_benchmark"
+    ]
+  },
+  {
+    "output": "demo.json",
+    "argv": [
+      "cargo",
+      "run",
+      "--locked",
+      "--quiet",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "--bin",
+      "finite_decisions_demo"
+    ]
+  },
+  {
+    "output": "economics-v3-replay.json",
+    "argv": [
+      "cargo",
+      "run",
+      "--locked",
+      "--quiet",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "--bin",
+      "economics_benchmark",
+      "--",
+      "--replay",
+      "dag/derivations/publication_records/evidence/economics-v3-20261101"
+    ]
+  },
+  {
+    "output": "ranking-replay.json",
+    "argv": [
+      "cargo",
+      "run",
+      "--locked",
+      "--quiet",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "--bin",
+      "ranking_experiment",
+      "--",
+      "--replay",
+      "dag/derivations/publication_records/evidence/ranking-publication-20261101"
+    ]
+  },
+  {
+    "output": "longitudinal-replay.json",
+    "argv": [
+      "cargo",
+      "run",
+      "--locked",
+      "--quiet",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "--bin",
+      "longitudinal",
+      "--",
+      "--replay-frozen",
+      "dag/derivations/publication_records/evidence/longitudinal-publication-20261101",
+      "dag/derivations/publication_records/evidence/longitudinal-publication-source-20261101"
+    ]
+  },
+  {
+    "output": "longitudinal-v1-replay.json",
+    "argv": [
+      "cargo",
+      "run",
+      "--locked",
+      "--quiet",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "--bin",
+      "longitudinal",
+      "--",
+      "--replay-frozen-v1",
+      "dag/derivations/publication_records/evidence/longitudinal-20261101",
+      "dag/derivations/publication_records/evidence/longitudinal-v1-source-20261101"
+    ]
+  },
+  {
+    "output": "lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/Finite.lean"
+    ]
+  },
+  {
+    "output": "institution-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/Institution.lean"
+    ]
+  },
+  {
+    "output": "proof-obligations-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/ProofKnowledgeObligations.lean"
+    ]
+  },
+  {
+    "output": "minimum-rsi-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/MinimumRSI.lean"
+    ]
+  },
+  {
+    "output": "reserve-obligations-replay.json",
+    "argv": [
+      "cargo",
+      "run",
+      "--locked",
+      "--quiet",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "--bin",
+      "replay_reserve_obligations",
+      "--",
+      "--check"
+    ]
+  },
+  {
+    "output": "divergence-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/Divergence.lean"
+    ]
+  },
+  {
+    "output": "divergence-rust.txt",
+    "argv": [
+      "cargo",
+      "test",
+      "--offline",
+      "--quiet",
+      "--manifest-path",
+      "code/divergence/Cargo.toml"
+    ]
+  },
+  {
+    "output": "papers-007-008-replay.json",
+    "argv": [
+      "cargo",
+      "run",
+      "--locked",
+      "--quiet",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "--bin",
+      "replay_papers_007_008"
+    ]
+  },
+  {
+    "output": "papers-009-011-tests.txt",
+    "argv": [
+      "python",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "dag/derivations/papers_009_011",
+      "-p",
+      "test_papers_009_011.py",
+      "-v"
+    ]
+  },
+  {
+    "output": "papers-009-011-replay.json",
+    "argv": [
+      "python",
+      "-B",
+      "dag/derivations/papers_009_011/replay_papers_009_011.py"
+    ]
+  },
+  {
+    "output": "observer-context-replay.json",
+    "timeout_seconds": 600,
+    "argv": [
+      "python",
+      "-B",
+      "dag/derivations/observer_context_2026_11_15/replay_observer_context.py"
+    ]
+  },
+  {
+    "output": "inquiry-boundary-replay.json",
+    "argv": [
+      "cargo",
+      "run",
+      "--locked",
+      "--quiet",
+      "--manifest-path",
+      "code/rust/Cargo.toml",
+      "--bin",
+      "replay_inquiry_boundary"
+    ]
+  },
+  {
+    "output": "report-fibers-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/ReportFibers.lean"
+    ]
+  },
+  {
+    "output": "whole-fiber-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/WholeFiberAcceptance.lean"
+    ]
+  },
+  {
+    "output": "finite-prefix-budget-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/FinitePrefixBudget.lean"
+    ]
+  },
+  {
+    "output": "pairwise-global-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/PairwiseGlobalObstruction.lean"
+    ]
+  },
+  {
+    "output": "checked-archive-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/CheckedArchive.lean"
+    ]
+  },
+  {
+    "output": "fiber-minimax-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/FiberMinimax.lean"
+    ]
+  },
+  {
+    "output": "adaptive-queries-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/AdaptiveQueries.lean"
+    ]
+  },
+  {
+    "output": "intervention-planning-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/InterventionPlanning.lean"
+    ]
+  },
+  {
+    "output": "bounded-loss-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/BoundedLoss.lean"
+    ]
+  },
+  {
+    "output": "cochain-exactness-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/CochainExactness.lean"
+    ]
+  },
+  {
+    "output": "joint-report-stopping-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/JointReportStopping.lean"
+    ]
+  },
+  {
+    "output": "report-grounded-ranking-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/ReportGroundedRanking.lean"
+    ]
+  },
+  {
+    "output": "shared-report-ranking-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/SharedReportRanking.lean"
+    ]
+  },
+  {
+    "output": "latency-endpoints-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/LatencyEndpoints.lean"
+    ]
+  },
+  {
+    "output": "cap-bounded-elimination-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/CapBoundedElimination.lean"
+    ]
+  },
+  {
+    "output": "weighted-profile-defect-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/WeightedProfileDefect.lean"
+    ]
+  },
+  {
+    "output": "one-click-gluing-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/OneClickGluing.lean"
+    ]
+  },
+  {
+    "output": "rational-chsh-gluing-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/RationalChshGluing.lean"
+    ]
+  },
+  {
+    "output": "context-graph-boundary-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/ContextGraphBoundary.lean"
+    ]
+  },
+  {
+    "output": "finite-support-gluing-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/FiniteSupportGluing.lean"
+    ]
+  },
+  {
+    "output": "binary-cycle-feasibility-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/BinaryCycleFeasibility.lean"
+    ]
+  },
+  {
+    "output": "warrant-manipulation-residuals-lean.txt",
+    "argv": [
+      "lean",
+      "+leanprover/lean4:v4.35.0",
+      "lean4/WarrantManipulationResiduals.lean"
+    ]
+  },
+  {
+    "output": "code-manipulation-tests.txt",
+    "argv": [
+      "cargo",
+      "test",
+      "--locked",
+      "--quiet",
+      "--manifest-path",
+      "code/code_manipulation/Cargo.toml"
+    ],
+    "timeout_seconds": 180
+  },
+  {
+    "output": "code-manipulation-arena.json",
+    "argv": [
+      "cargo",
+      "run",
+      "--locked",
+      "--quiet",
+      "--manifest-path",
+      "code/code_manipulation/Cargo.toml",
+      "--bin",
+      "code_manipulation_arena"
+    ],
+    "timeout_seconds": 180
+  },
+  {
+    "output": "council-llm-harness-tests.txt",
+    "argv": [
+      "python",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "documentation/councils_and_sf86_stats",
+      "-p",
+      "test_*.py"
+    ]
+  },
+  {
+    "output": "cogwar-estate-check.txt",
+    "argv": [
+      "python",
+      "-B",
+      "documentation/councils_and_sf86_stats/verify_cogwar_estate.py"
+    ]
+  },
+  {
+    "output": "bell-neg-mass-next20-replay.txt",
+    "argv": [
+      "python",
+      "-B",
+      "dag/derivations/bell_neg_mass_next20/replay_next20.py"
+    ]
+  },
+  {
+    "output": "report-fibers-rust.txt",
+    "argv": [
+      "cargo",
+      "test",
+      "--locked",
+      "--quiet",
+      "--manifest-path",
+      "code/rust/Cargo.toml"
+    ],
+    "timeout_seconds": 300
+  }
+]

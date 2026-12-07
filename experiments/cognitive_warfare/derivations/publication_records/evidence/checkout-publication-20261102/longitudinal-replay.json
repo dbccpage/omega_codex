@@ -1,0 +1,7 @@
+{
+  "episodes": 360,
+  "rounds": 3600,
+  "transitions_queries_costs_and_custody": "checked",
+  "independent_history_interventions_and_truth": "checked",
+  "clocks": "retained, not reproduced"
+}

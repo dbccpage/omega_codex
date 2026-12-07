@@ -1,0 +1,219 @@
+{
+  "commands": [
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "output": "python-tests.txt"
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-B",
+        "-m",
+        "witnessed_decisions.demo"
+      ],
+      "exit_code": 0,
+      "output": "demo.json"
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-B",
+        "-m",
+        "witnessed_decisions.intuition"
+      ],
+      "exit_code": 0,
+      "output": "intuition.json"
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-B",
+        "-m",
+        "witnessed_decisions.institution_cli",
+        "demo"
+      ],
+      "exit_code": 0,
+      "output": "institution-demo.json"
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-B",
+        "-m",
+        "witnessed_decisions.comparison"
+      ],
+      "exit_code": 0,
+      "output": "comparison.json"
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-B",
+        "-m",
+        "witnessed_decisions.economics"
+      ],
+      "exit_code": 0,
+      "output": "economics.json"
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-B",
+        "tools/replay_economics_v3.py"
+      ],
+      "exit_code": 0,
+      "output": "economics-v3-replay.json"
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-B",
+        "-m",
+        "witnessed_decisions.ranking_experiment",
+        "--replay",
+        "evidence/ranking-publication-20261101"
+      ],
+      "exit_code": 0,
+      "output": "ranking-replay.json"
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-B",
+        "-m",
+        "witnessed_decisions.longitudinal",
+        "--replay",
+        "evidence/longitudinal-publication-20261101"
+      ],
+      "exit_code": 0,
+      "output": "longitudinal-replay.json"
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-B",
+        "tools/replay_longitudinal_v1.py"
+      ],
+      "exit_code": 0,
+      "output": "longitudinal-v1-replay.json"
+    },
+    {
+      "command": [
+        "lean",
+        "+leanprover/lean4:v4.35.0",
+        "lean/Finite.lean"
+      ],
+      "exit_code": 0,
+      "output": "lean.txt"
+    },
+    {
+      "command": [
+        "lean",
+        "+leanprover/lean4:v4.35.0",
+        "lean/Institution.lean"
+      ],
+      "exit_code": 0,
+      "output": "institution-lean.txt"
+    }
+  ],
+  "markdown_files": 49,
+  "links": "active paths and anchors; frozen archives excluded",
+  "sha256": {
+    ".gitattributes": "5feed0f34d2241ed922f25a3a6fc84b4a15e62886c749e7d30cdb9d462d205ad",
+    ".github/workflows/verify.yml": "65699a6d3bb98415722045a35b1030d4f4707e61f0a0c05d4f48bd30cf6433eb",
+    "CODEX_cognitive_warfare_research_expansion_2026-10-31.md": "2493d0b04453a6a39343cc0c3b0cd2957dc49b4758b2f0d56978e737801c0e60",
+    "dating_message_optimization_8_levels.md": "2b05deef612b2d3c452b795c233c172479681c4554798cced3ef7e98791bdccf",
+    "docs/claims.md": "c7e8295e72b5790758c8a7202c8b541b805ccd99e2f1594c86dc011b71b2ece6",
+    "docs/economics_protocol.md": "b2e3986048ced8512285bc4e6a8a620567894a2d1d3e57fdb419681230eee462",
+    "docs/economics_results_20261031.md": "17689fd4b92d805351da866bc8cbde8f2a8aea41db8b40e9bdeac3fa6a5ae662",
+    "docs/economics_review_20261101.md": "496706bb882b045f6ff3b9d005054f7bf263401455bf7affc4ee721d050012b0",
+    "docs/institution.md": "9064412af1be01050d450fd83a4e45ab7fbf049fb06ade3709c0f7535f52e9aa",
+    "docs/institution_report.md": "603155a3a859b9b83f6a2aad75f76fde78db5b0488fa09638d61d89c76de1358",
+    "docs/integration.md": "184a9f542f82ceed0cc99ededb6d70428a3e5af8c7cd7f9b7fd68391b33f0f4f",
+    "docs/longitudinal_protocol.md": "2bfe81b61a7f3ed66ec99e3762469d08c4006bb4ed854b98d56c478f812f0908",
+    "docs/longitudinal_results_20261101.md": "f799a7371a45e924a03070e90b7d988c0a0fdf43cdbd0cec223a623327de4518",
+    "docs/longitudinal_review_20261101.md": "e38e8cc13a0bccca6007378483c7a7d0cf09e3b64c4dcd7b156bfad99a512866",
+    "docs/programme.md": "5852ae0fa71ccdf5b51f3122c6360cb1de26c7929f7994afc1d8a1cca8d1cec6",
+    "docs/ranking_protocol.md": "ac33ec7097e34f96b50698eaf9ca3f869338ab02102a14b23408a0512435641a",
+    "docs/ranking_results_20261101.md": "bb7f61d73e3d2eae2a0dcc624ae8a8e94929016941eff67572cc8dd67cd75b3f",
+    "docs/ranking_review_20261101.md": "e21861ed8d8f3d6622a9b4dcbea9d5a8ed46e755330accf81747c7f62b91cc4b",
+    "docs/report.md": "0dc8faba965ffb66ae94576ee9827bf6db8b164975105b16bc134c88c3de7ebb",
+    "docs/research.md": "693571e3eff1b1a9dbcadfde17bb3bf61a1011d69b11b7c1e176f69e0392417f",
+    "docs/research_programme.md": "5132c42291b6653df9fdd1c95a81a20e7aaf9ab219c040aaab937a453107a8b8",
+    "docs/review_20261031.md": "d0583c3756342e8d396d674cfa8e1dfa7c8afee8886fc522e622a78fcceb67f4",
+    "docs/sources.md": "4eb1748cbfd2fff4618bc5650acdc05acd3335bce4dab8ef17f9766ac7d562bc",
+    "fixtures/institution.json": "bcefbcd7ed870b51710b7428d81c1ac19030804cded0bd10daead3ba330d99e2",
+    "fixtures/institution_cases.json": "c4fd5a3f1280e6f9ad6559a7823eca60efbd30284ef01f7f301e9bf69ecb9ecf",
+    "fixtures/presentations.json": "304fc2a35362a0b391e65bbd204872a18e58cbf241a675d35bfcdc07b04c23cc",
+    "lean/Finite.lean": "16d461c656249ead895deb217bc4127e47b8e41ebd587da821f308b40729abb2",
+    "lean/Institution.lean": "a69a8eb9caa12a5426d9c1c824d352c1d2c5f663d166cb1bd9796c31fe45f291",
+    "LEVIN-001_witnessed_constraint_repair_genesis_agentic_ai_2026-10-30.md": "26ac4ed89a046a348bd478e94f033bd38ec25fbd50077fcd316cb2067bc09088",
+    "LEVIN-002_wcgr_constraint_aware_tree_search_control_2026-10-30.md": "7edb01d6ea3fcbdad44215a831b264acfa75e9d100347d7c32ff85af71305a66",
+    "observer_relative_presentation_nonidentifiability_2026-10-30.md": "9018e568566a9fb28e6e52a6b8b0aa88fee2dc29a00bb3a02ce149f948c9257a",
+    "ORPNI-002_contextual_presentations_invariance_institutions_2026-10-30.md": "fb7ca0e02503d9475e916fbef83cb3278cfbc9548acbf992d349c171bd9dd6cf",
+    "proof_knowledge_obligations_mvp.md": "17062c40b6011e582b56d364d85f2ce07549ab8c73747b80ea14e6387a97859f",
+    "README.md": "728aab182272158e6469fde96a8bfe47d61a16cac465b527c64e79d0e84da66d",
+    "research/2026-10-31_development_review.md": "918553971ce291851d00bee6a0416bbe8978bf219c0d5dcdef943891281e33d0",
+    "research/2026-10-31_genesis_institutional_knowledge/00_supplied_synthesis.md": "917a8b257e344c2dca9e911839d18c211afeab69921382644e177a19678c7cd7",
+    "research/2026-10-31_genesis_institutional_knowledge/01_institutional_presentations_and_obligations.md": "1b396c0e9cd7b4e1bc75a1dd2815c2151c7e49b64ae2c050ea1bcc40276e8dd8",
+    "research/2026-10-31_genesis_institutional_knowledge/02_testimony_communication_and_authority.md": "31522f4d8db65b09e67b36a4640832e2cf039a13aebfc453da9b3a63fce8c7d1",
+    "research/2026-10-31_genesis_institutional_knowledge/03_consciousness_dreams_and_presentation.md": "c911a0d1f9a0ac2fe92a1b485a6ba22407e5892667fc2e3b8880ac4de8e322c8",
+    "research/2026-10-31_genesis_institutional_knowledge/04_quantum_and_computational_interpretation.md": "c4190198834e1de8672bff0a5f0460e272fd1f41c2124902fcb49ae40c18dd1c",
+    "research/2026-10-31_genesis_institutional_knowledge/05_programme_map_and_review_agenda.md": "cc87b5d404ea0d4e12124a2684df6f35a7328557c7aa4cf8efd76dea0927dee2",
+    "research/2026-10-31_genesis_institutional_knowledge/06_claims_sources_and_open_obligations.md": "25f0ab4ecd8b4494aa813a958f9f752c01f6ebf0255d8b29dd37ea5f008d348f",
+    "research/2026-10-31_genesis_institutional_knowledge/README.md": "89b6160cc3eb984039fc7bb4b133f709f0801c75feb077771c2469298e2e165a",
+    "research/2026-10-31_proof_obligations_and_witnessed_difference/01_proof_and_knowledge_obligations.md": "a0a3248440d7c4f19299c17b442a2ddb85e27c302aba1cd082762c567d99edaa",
+    "research/2026-10-31_proof_obligations_and_witnessed_difference/02_institutions_freedom_and_participation.md": "48c2dca2e19b90f900dccc47e503a384b1954e8fdd10c270023ce0bbad5e55eb",
+    "research/2026-10-31_proof_obligations_and_witnessed_difference/03_compression_and_communication.md": "f67ef2bae92d9227cabe38eff00b71df935e8e60dfe53689f97f96d429e3dd8d",
+    "research/2026-10-31_proof_obligations_and_witnessed_difference/04_foundations_and_witnessed_irreflexivity.md": "09f83310383e35588d391ecd5b053fa3ea276c28b6d4b948e9ab73e1156a08cc",
+    "research/2026-10-31_proof_obligations_and_witnessed_difference/05_source_and_novelty_ledger.md": "0fab3a5e1ff4cd1c5aa5623f342edb843779d78fcc3d98f64b8615e088d0badd",
+    "research/2026-10-31_proof_obligations_and_witnessed_difference/README.md": "95086d76085036aa73f045c7fa38aad8b7a19a3b10e1355cb533326aae12f4da",
+    "research/archive/dating_message_optimization_8_levels.original.md": "856fc084bd466888b90cc40886b97d2f8fe2fe516bc57d7817f31787cf061f1a",
+    "research/archive/local-before-institution/README.md": "0e60d4bc630dc07c6234bd50c1aa0e2339bb2df3c20fcefea4090644c477bfb8",
+    "research/archive/local-before-institution/research/2026-10-31_proof_obligations_and_witnessed_difference/01_proof_and_knowledge_obligations.md": "b5e26639cd7326a1f20a8fcef4452bac7b529a617e0aee46a6a4f64cce14e8c6",
+    "research/archive/local-before-institution/research/2026-10-31_proof_obligations_and_witnessed_difference/02_institutions_freedom_and_participation.md": "0608f7686ee8e693975cf25d3821ad97fc87a35d65de88a61d189d22479fbff2",
+    "research/archive/local-before-institution/research/2026-10-31_proof_obligations_and_witnessed_difference/03_compression_and_communication.md": "9718b4019ed3648528928e654669fca2ea3b0114d61adef6fc8c0adc2a954e49",
+    "research/archive/local-before-institution/research/2026-10-31_proof_obligations_and_witnessed_difference/04_foundations_and_witnessed_irreflexivity.md": "76417893a47ce23b03102bfb628cb7cebf77213b9e24aeaafad3c7b2b2e053e1",
+    "research/archive/local-before-institution/research/2026-10-31_proof_obligations_and_witnessed_difference/05_source_and_novelty_ledger.md": "eae6d9a499b4471fe8e1cebd462eef5ae9c45797c94443b8942a562d2235bbbb",
+    "research/archive/local-before-institution/research/2026-10-31_proof_obligations_and_witnessed_difference/README.md": "7b11703840ffe570153aae38bdfd201bb4fbae28bc3283598f722b23a481579d",
+    "research/archive/source-snapshots.json": "a22c677bb59def4fb823218c4e8501ef7d8c69f4a0ff086ecff01a0595405a67",
+    "research/README.md": "791e3ac4e2e46a4ed1d04a8755bf52d5f317a2fae92ea0d5401a5f1288839089",
+    "tests/test_economics_benchmark.py": "dd4e00cb590cdbecb131aaa0463b0ab90b8f32ca1d3adfa943371c8b0c7c6985",
+    "tests/test_finite.py": "c72576d2b841fc950782dbef3bb915447d79bfc0af5efefbda4124bfe90588b0",
+    "tests/test_institution.py": "abcee54fcd9b1d8932737563dc94655111bc7917340a0cd2eb79bd81253e542c",
+    "tests/test_longitudinal.py": "64e2f538bb8522bd2f5502e0cdf461637967c7ec1df469c2aecd5539be9cc9f1",
+    "tests/test_ranking.py": "8dfdac096fa3c1d769efd3e2e131d5c88b6413b8de7def1dedf22aca1feb95f5",
+    "tools/apply_metadata.py": "357ab2376c03d2aba09d99c560ff2ef0659e8f07cc1a327e6f59b421c3c5bae5",
+    "tools/replay_economics_v3.py": "abba8874bc2f0a8262b8dd29c46263737941f12fc6506165707371d5cc34921a",
+    "tools/replay_longitudinal_v1.py": "70e318dce44f7f4b89cd1e8aef5dc1f00d95ac89ec69090f55dde208ad81814c",
+    "tools/verify.py": "4e15b2994f79098ec87b0724b05c63aab6d3f48080b9f0c9dbfb40b3e138e603",
+    "witnessed_decisions/__init__.py": "860e23a62dbbcf0e096bb4912c9b5b22bb088252992a7b7f76a21a2b21d0dcad",
+    "witnessed_decisions/checker.py": "28169dfdad6ebf2333cf6020980eaa4b0ec928607ef839571fa8efeb8f73d089",
+    "witnessed_decisions/comparison.py": "099f916b5f7c4f89e92ee4250e70302af2b66c022c1ed7991c3f0781774c0d3d",
+    "witnessed_decisions/core.py": "e973b95d7af09f66c92e0649943e649edfc64dcc7588953b3d38fccb642529e1",
+    "witnessed_decisions/demo.py": "d2a88f1ba709dfefbb68b4bbc7af56e84364a2118ed1963b90a2abcd4bd88fc9",
+    "witnessed_decisions/economics.py": "7b3f3d392cdc2a417d9e6acafbab34cbbffae015c75217290296daf9c4c37dac",
+    "witnessed_decisions/economics_benchmark.py": "38cda4ab61912080e4b34ad32d6ab092dd9b1695b09c2efbefd885f7dd90070f",
+    "witnessed_decisions/economics_validation.py": "e3a9fa889b353279078da48078ba14a3553a633463515d8b5053d420c7777513",
+    "witnessed_decisions/institution.py": "eb47949d4be9f7c1694ead092e7df9e2697e24211e24cf4262325ad30d67ed05",
+    "witnessed_decisions/institution_checker.py": "d4a272ebcf79363f3ec9d8f2865696410fba354ef5eec5379472e562f7c0bfd2",
+    "witnessed_decisions/institution_cli.py": "6acf4f15b3b68ec951362bd1a56a022e932c55430185a26c48d12b8a3e330251",
+    "witnessed_decisions/intuition.py": "935280c6d0479722596e0d18d78a5d14950017c4e716d39c972b4e4019a0f5f6",
+    "witnessed_decisions/longitudinal.py": "154b1c8c4f6032802f67d7df884823cb14b984dcc623352d2d9da4051b734d94",
+    "witnessed_decisions/longitudinal_checker.py": "fa5781ddda21e9598af865ae99e42a4e4fe3bb79b5d62bf49f75e66dcb2c3855",
+    "witnessed_decisions/proofs.py": "f101cc3d56293cc94ecfef949202445511cc00ebd63d3315bc173003b976f8d6",
+    "witnessed_decisions/ranking_experiment.py": "6e9c70c527264ab4b19e14abd4dd49a58cd455bf1dcff882c772281bdb0be64d",
+    "witnessed_decisions/ranking_tasks.py": "b12c4acfcf17692c06ce17d53372eff7e0097bc7459f9515210feed7f397bd35",
+    "witnessed_decisions/ranking_worker.py": "4319b81b19d3e656a00defdebc3a4c952072f37a7c7d5a86abbc1205f98c0265"
+  }
+}

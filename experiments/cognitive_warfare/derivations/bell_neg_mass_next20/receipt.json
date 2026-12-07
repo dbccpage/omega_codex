@@ -1,0 +1,88 @@
+{
+  "source": "atlas/archive/003_bell_positive_extensions_and_projection_residuals/docs/source_inputs/glm_2026_10_23/BellNegMass.lean",
+  "source_sha256": "aa6f88de1acbbb791d426e9e7e3a1e1182d447c23fdac25a251d5e6e94e4ea45",
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "command": "python dag/derivations/bell_neg_mass_next20/replay_next20.py",
+  "declarations": [
+    {
+      "symbol": "qsum_succ",
+      "axiom_report": "'qsum_succ' does not depend on any axioms"
+    },
+    {
+      "symbol": "qsum_ext",
+      "axiom_report": "'qsum_ext' does not depend on any axioms"
+    },
+    {
+      "symbol": "qsum_add",
+      "axiom_report": "'qsum_add' depends on axioms: [propext, Quot.sound]"
+    },
+    {
+      "symbol": "qsum_one",
+      "axiom_report": "'qsum_one' depends on axioms: [propext, Quot.sound]"
+    },
+    {
+      "symbol": "qsum_const",
+      "axiom_report": "'qsum_const' depends on axioms: [propext, Quot.sound]"
+    },
+    {
+      "symbol": "qsum_mul_left",
+      "axiom_report": "'qsum_mul_left' depends on axioms: [propext]"
+    },
+    {
+      "symbol": "qsum_mul_right",
+      "axiom_report": "'qsum_mul_right' depends on axioms: [propext]"
+    },
+    {
+      "symbol": "qsum_le",
+      "axiom_report": "'qsum_le' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "symbol": "qsum_nonneg",
+      "axiom_report": "'qsum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    },
+    {
+      "symbol": "qsum_comm",
+      "axiom_report": "'qsum_comm' depends on axioms: [propext, Quot.sound]"
+    },
+    {
+      "symbol": "ite_as_mul",
+      "axiom_report": "'ite_as_mul' depends on axioms: [propext]"
+    },
+    {
+      "symbol": "mul_ite_swap",
+      "axiom_report": "'mul_ite_swap' depends on axioms: [propext]"
+    },
+    {
+      "symbol": "ite_add_mul",
+      "axiom_report": "'ite_add_mul' depends on axioms: [propext]"
+    },
+    {
+      "symbol": "max_split",
+      "axiom_report": "'max_split' depends on axioms: [propext, Quot.sound]"
+    },
+    {
+      "symbol": "K_pm1",
+      "axiom_report": "'K_pm1' does not depend on any axioms"
+    },
+    {
+      "symbol": "sumK_zero",
+      "axiom_report": "'sumK_zero' does not depend on any axioms"
+    },
+    {
+      "symbol": "cntK_neg",
+      "axiom_report": "'cntK_neg' does not depend on any axioms"
+    },
+    {
+      "symbol": "cardC",
+      "axiom_report": "'cardC' does not depend on any axioms"
+    },
+    {
+      "symbol": "matchK",
+      "axiom_report": "'matchK' does not depend on any axioms"
+    },
+    {
+      "symbol": "sumCoef_zero",
+      "axiom_report": "'sumCoef_zero' does not depend on any axioms"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "base": "7aca625c3b03e7d29b9d731f58085060750bf803",
+  "head": "ebf455859457412fb8a6a685b5fb97f236e6768e",
+  "remote_verified": "ebf455859457412fb8a6a685b5fb97f236e6768e",
+  "canonical_source_commit": "6047c917d944e8df241fc2b4c11811dc12727747",
+  "changed_paths": [
+    "Home.md",
+    "_Sidebar.md",
+    "Research-01-Actors-and-Witnessed-Decisions.md"
+  ],
+  "url": "https://github.com/dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence/wiki/Research-01-Actors-and-Witnessed-Decisions"
+}

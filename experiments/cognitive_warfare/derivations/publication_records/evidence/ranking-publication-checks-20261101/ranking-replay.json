@@ -1,0 +1,6 @@
+{
+  "trials": 5400,
+  "training_reproduced": true,
+  "safety_design_and_accounts": "checked",
+  "clocks": "retained and reconciled, not reproduced"
+}

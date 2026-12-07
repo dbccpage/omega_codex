@@ -1,0 +1,66 @@
+{
+  "python": "3.10.9 | packaged by Anaconda, Inc. | (main, Mar  1 2023, 18:18:15) [MSC v.1916 64 bit (AMD64)]",
+  "commands": [
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "output": "python-tests.txt"
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-m",
+        "witnessed_decisions.demo"
+      ],
+      "exit_code": 0,
+      "output": "demo.json"
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\anaconda3\\python.exe",
+        "-m",
+        "witnessed_decisions.intuition"
+      ],
+      "exit_code": 0,
+      "output": "intuition.json"
+    },
+    {
+      "command": [
+        "lean",
+        "+leanprover/lean4:v4.35.0",
+        "lean/Finite.lean"
+      ],
+      "exit_code": 0,
+      "output": "lean.txt"
+    }
+  ],
+  "local_links": "passed (paths only; remote URLs and fragments not checked)",
+  "sha256": {
+    "docs/claims.md": "fed37bb1eb1fee7fa0675d39853c6176d3e652d4e3d5fa7b8748f2b55f118904",
+    "docs/integration.md": "cd06a3616c04283ec6daba0496705c0c07628a17f0dd401f7cffdc113a9de70f",
+    "docs/research.md": "f7c52b6e6ad07da0ca105e61487956fc37dc9ddec91abf0cd5b0d84afa72ce88",
+    "docs/sources.md": "4eb1748cbfd2fff4618bc5650acdc05acd3335bce4dab8ef17f9766ac7d562bc",
+    "fixtures/institution.json": "bcefbcd7ed870b51710b7428d81c1ac19030804cded0bd10daead3ba330d99e2",
+    "fixtures/presentations.json": "304fc2a35362a0b391e65bbd204872a18e58cbf241a675d35bfcdc07b04c23cc",
+    "lean/Finite.lean": "16d461c656249ead895deb217bc4127e47b8e41ebd587da821f308b40729abb2",
+    "lean/lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "README.md": "443537f68eeadd7086bef1a219d76a1ca311a6a1250682e13a11734ce29d687c",
+    "tests/test_finite.py": "c72576d2b841fc950782dbef3bb915447d79bfc0af5efefbda4124bfe90588b0",
+    "tools/apply_metadata.py": "357ab2376c03d2aba09d99c560ff2ef0659e8f07cc1a327e6f59b421c3c5bae5",
+    "tools/verify.py": "ca7a035d5b2f15e800a7e64fd46e1ff5c4b59a86adbe790c48bf82e6366274bb",
+    "witnessed_decisions/__init__.py": "860e23a62dbbcf0e096bb4912c9b5b22bb088252992a7b7f76a21a2b21d0dcad",
+    "witnessed_decisions/checker.py": "28169dfdad6ebf2333cf6020980eaa4b0ec928607ef839571fa8efeb8f73d089",
+    "witnessed_decisions/core.py": "e973b95d7af09f66c92e0649943e649edfc64dcc7588953b3d38fccb642529e1",
+    "witnessed_decisions/demo.py": "d2a88f1ba709dfefbb68b4bbc7af56e84364a2118ed1963b90a2abcd4bd88fc9",
+    "witnessed_decisions/intuition.py": "935280c6d0479722596e0d18d78a5d14950017c4e716d39c972b4e4019a0f5f6"
+  },
+  "source_note_hash_check": "All four local note hashes checked against source map; corrected LEVIN-001 transcription only. Executable and proof input hashes unchanged."
+}

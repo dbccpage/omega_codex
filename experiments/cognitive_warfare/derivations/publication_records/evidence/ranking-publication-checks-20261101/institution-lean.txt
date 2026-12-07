@@ -1,0 +1,8 @@
+'Institution.witness_states' does not depend on any axioms
+'Institution.ambiguity' does not depend on any axioms
+'Institution.total_threshold' depends on axioms: [propext, Quot.sound]
+'Institution.no_total_readout' does not depend on any axioms
+'Institution.bit_suffices' depends on axioms: [propext]
+'Institution.transmission_no_promotion' does not depend on any axioms
+'Institution.revision_no_promotion' does not depend on any axioms
+'Institution.authorization_requires_both' depends on axioms: [propext]

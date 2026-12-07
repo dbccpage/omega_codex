@@ -1,0 +1,72 @@
+[
+  {
+    "repo": "dbccpage/omega_codex",
+    "description": "The Omega Codex: Difference, Structure, and the World. A systematic research exposition from Pre-Genesis and Genesis through S(n), MSS-N, WDP, mathematical structures, and physical models, with explicit assumptions, proofs, witnesses, and open obligations.",
+    "topics": [
+      "omega-codex",
+      "omega-engine",
+      "mathematical-foundations",
+      "primitive-difference",
+      "genesis",
+      "witnessed-difference",
+      "formal-epistemology",
+      "formal-methods",
+      "lean4",
+      "type-theory",
+      "category-theory",
+      "homotopy-type-theory",
+      "mathematical-physics",
+      "finite-mathematics",
+      "knowledge-representation",
+      "philosophy-of-science"
+    ]
+  },
+  {
+    "repo": "dbccpage/theory_of_adaptive_reasoning",
+    "description": "Research on adaptive reasoning and Witnessed Constraint-Guided Repair (WCGR): evidence-guided search, active observation, reachability, control, and explicit repair obligations. Connects Genesis and WDP to algorithms intended for integration into Anomalon's Omega Engine.",
+    "topics": [
+      "adaptive-reasoning",
+      "constraint-solving",
+      "constraint-guided-repair",
+      "active-learning",
+      "automated-reasoning",
+      "decision-theory",
+      "tree-search",
+      "reachability-analysis",
+      "control-theory",
+      "explainable-ai",
+      "agentic-ai",
+      "formal-methods",
+      "witnessed-difference",
+      "omega-engine",
+      "model-based-reasoning",
+      "counterexample-guided-refinement"
+    ]
+  },
+  {
+    "repo": "dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+    "description": "Research on actors, intuition, institutions, cognitive warfare, and limits of superintelligence: observer-relative presentations, information loss, witness costs, incentives, and defensible decisions. Developing an economics of knowledge, evidence, and institutional action.",
+    "topics": [
+      "cognitive-warfare",
+      "cognitive-science",
+      "embodied-artificial-intelligence",
+      "cognitive-modeling",
+      "cognitive-systems",
+      "artificial-super-intelligence",
+      "limits-of-intelligence",
+      "information-economics",
+      "institutional-economics",
+      "decision-theory",
+      "bounded-rationality",
+      "theory-of-actors",
+      "nash-equilibrium",
+      "presentation-families",
+      "relational-models",
+      "compression",
+      "epistemology",
+      "intuition",
+      "knowledge",
+      "omega-engine"
+    ]
+  }
+]

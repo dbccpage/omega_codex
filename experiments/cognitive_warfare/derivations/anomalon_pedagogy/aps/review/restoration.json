@@ -1,0 +1,134 @@
+{
+  "format": "aps-restoration/1",
+  "date": "2026-11-02",
+  "original_snapshot_commit": "4d4c408cdb690a1eb0c7efdd01c07d0607c3613d",
+  "scope": "Restore approved strategy and all drafts; correctness and custody fixes, no deployment or new scientific approval.",
+  "recovered_files": [
+    {
+      "path": "ANOMALON_PEDAGOGY_STRATEGY.md",
+      "recovered_sha256": "03b587157f7e158228d2928dfcad0d9979301ea45522d8178d0c42ff598f837f",
+      "reviewed_sha256": "d070ebe2288803e4821cddfae179a9dca80548329d8a08e045fa5e26930bcdaf",
+      "status": "review_fixed"
+    },
+    {
+      "path": "aps/CLAUDE_HANDOFF.md",
+      "recovered_sha256": "c058af1b7ab33837755c475704eadf1988c02b7f401467c1079900c091a7968e",
+      "reviewed_sha256": "c058af1b7ab33837755c475704eadf1988c02b7f401467c1079900c091a7968e",
+      "status": "unchanged"
+    },
+    {
+      "path": "aps/README.md",
+      "recovered_sha256": "2b42bff6a8b13e39fae784cde5e1c6e7fa9f616d6f2d69c61a7b9767129b3d2b",
+      "reviewed_sha256": "06db9f240e4a4187f8c83da1b5cecf16b5a3623921544baad22e6e37b4f569e1",
+      "status": "review_fixed"
+    },
+    {
+      "path": "aps/content_contract.md",
+      "recovered_sha256": "ebc71a298fcf130db16821fb5c815e86ba0302f9f37cad6f56eb4728282b5e38",
+      "reviewed_sha256": "1a3b78b7ef8dbf4be51d1f318a88f4bd351b5ca0154029e3d8bdcdd91b8de1db",
+      "status": "review_fixed"
+    },
+    {
+      "path": "aps/qm/companion.md",
+      "recovered_sha256": "ea498334be1a2d711ebbb558076c70bed79b213a6b1aabe34a5bcc82ca41dfa6",
+      "reviewed_sha256": "a454366904b49facf80728db22c592f8c853e1e31225c0c4a1e6d320d4c3aaca",
+      "status": "review_fixed"
+    },
+    {
+      "path": "aps/qm/supplement.md",
+      "recovered_sha256": "0a9be83ad1dae8a528741f08e62a9ae6a0f421965d5d2f938c9fb53a01320ce4",
+      "reviewed_sha256": "e8cfbe63e7a0c5ab910e13d4294a5847624ad2eeb6f6b56cbcb9bf0811e896cd",
+      "status": "review_fixed"
+    },
+    {
+      "path": "aps/qm/threads.md",
+      "recovered_sha256": "4aeb61b6a8fbc9bb0f5f6a133223b34b0f4cbb3885a747e15d49348eb05de9d6",
+      "reviewed_sha256": "c71d682b9504c11b031e62c4a8b337b407177e69efdab77a96cbd70e6176c32c",
+      "status": "review_fixed"
+    },
+    {
+      "path": "aps/review/build_inventory.py",
+      "recovered_sha256": "657af8dd1ef940db5428f28a099adc2bc06506cfc6620df657f58b14af0ea457",
+      "reviewed_sha256": "169c94804fd8a2a6f09a089d6fdc08ce83fddae435c54305badc9dbf2e9ee897",
+      "status": "review_fixed"
+    },
+    {
+      "path": "aps/review/inspect_media.py",
+      "recovered_sha256": "f001265aa9781e2298f69e06c2b26f9145f5e8537e0ea63f00363e18412fc406",
+      "reviewed_sha256": "cfe9affc181810141a212a0f92cccb2726504aafe48e0500913b8dd35d303d86",
+      "status": "review_fixed"
+    },
+    {
+      "path": "aps/review/lesson_001.md",
+      "recovered_sha256": "1b56a5ad88e3c6244c73e7dafa1a22a9e5700ef4c5f48a3cf5e113a7337fc5bd",
+      "reviewed_sha256": "ea99767877bb0c35a9be1462ab480f5d634352082176759e564a7f3afdfdcac8",
+      "status": "review_fixed"
+    },
+    {
+      "path": "aps/review/media_receipt.json",
+      "recovered_sha256": "0390f15f7904630bc6d2de2ed5089031d61c1a8c4c114da0af61e15a57354749",
+      "reviewed_sha256": "0390f15f7904630bc6d2de2ed5089031d61c1a8c4c114da0af61e15a57354749",
+      "status": "unchanged"
+    },
+    {
+      "path": "aps/review/source_manifest.json",
+      "recovered_sha256": "026dffecf8306702cf21ac057ef474c26b57bf477dd4233d0a6abe51f959fc34",
+      "reviewed_sha256": "026dffecf8306702cf21ac057ef474c26b57bf477dd4233d0a6abe51f959fc34",
+      "status": "unchanged"
+    },
+    {
+      "path": "aps/review/upstream_receipt.json",
+      "recovered_sha256": "be62999774f2c26332ffdd430d46ac16b935b1bd0f89797d395d4c730c6400c8",
+      "reviewed_sha256": "be62999774f2c26332ffdd430d46ac16b935b1bd0f89797d395d4c730c6400c8",
+      "status": "unchanged"
+    },
+    {
+      "path": "aps/site/build.py",
+      "recovered_sha256": "1d9452cf54cc4e7a84e0447f5763a343e29435be9fd3bee8ae71be1f1921e923",
+      "reviewed_sha256": "e5299f922d6d8bd6cc1fecfdae8d976a465a3f48108fd178918bcecf3a95c43a",
+      "status": "review_fixed"
+    },
+    {
+      "path": "aps/site/content.json",
+      "recovered_sha256": "6970a150feb8ffb8c964c9900b49f76c28656fa2131eac7a8c50d9162b72026a",
+      "reviewed_sha256": "6970a150feb8ffb8c964c9900b49f76c28656fa2131eac7a8c50d9162b72026a",
+      "status": "unchanged"
+    },
+    {
+      "path": "aps/site/dist/app.js",
+      "recovered_sha256": "b6f7975bd09d0138e64b71b546d269796c2fcfd17a7506958b0510fd9265d340",
+      "reviewed_sha256": "ae43924a786b6d67a17674275ef91e7d3bd877b651ed2367145478140dc853bc",
+      "status": "review_fixed"
+    },
+    {
+      "path": "aps/site/dist/index.html",
+      "recovered_sha256": "a4a6d62e5e2814bbe0cf059c3dfb78d10209d79d5684fb475af64c2d0dee11ae",
+      "reviewed_sha256": "a4a6d62e5e2814bbe0cf059c3dfb78d10209d79d5684fb475af64c2d0dee11ae",
+      "status": "unchanged"
+    },
+    {
+      "path": "aps/site/dist/styles.css",
+      "recovered_sha256": "5b582a73db87ef05f71ed2de92697baa2c5bad9a3d831271a51b9e82a0b2fcd4",
+      "reviewed_sha256": "5b582a73db87ef05f71ed2de92697baa2c5bad9a3d831271a51b9e82a0b2fcd4",
+      "status": "unchanged"
+    },
+    {
+      "path": "aps/strategy.md",
+      "recovered_sha256": "3ca11eb641cff750ed7a74af51530fe3a96601dac4726787f356e62ff4ed20a1",
+      "reviewed_sha256": "3feb2b5f8ab19e3a4324f6cee6c5e568b83eaf34af186aa391e9a0118277a47a",
+      "status": "review_fixed"
+    }
+  ],
+  "new_files": {
+    "aps/check_examples.py": "ceed7505872c8ea2e6263c2a66388e01bada39e8810177e48bc19dfe85ce183f",
+    "aps/review/report.md": "1d4b4b9a1db097fa647905f8643c1d25c60a7a17baeaa14ca1d28dffd607eef6",
+    "aps/site/README.md": "f79b95d1b1d21125a33abd111d90abfc975a63cb813521d2f5ddbce11adb7c3b",
+    "aps/site/build_receipt.json": "e2b0cc8335283f0c1bd007101e7dc1f06417d03c0527006c910085f23735f6a4",
+    "aps/site/dist/content.js": "9da4f67c0477c3353825f53187a2b8d5d1ed720d34a904600e6248bba301c84c",
+    "aps/site/dist/explanation.md": "2be77a271e213305c59d3b1023d7a4b2f204eb1b40793a867593a851c5d4d986",
+    "aps/site/dist/mathematics.md": "24634c64e302a22b83473bc18c5fdd1f36cfafb44bf5d0c9cb6a43856509bdb2",
+    "tests/test_aps.py": "fce8c3b06db6a283c6f71409f97c3fa3e629ceacc8b4be123a786c46751ea032"
+  },
+  "historical_receipts_retained": true,
+  "recovery_backup_retained": true
+}
