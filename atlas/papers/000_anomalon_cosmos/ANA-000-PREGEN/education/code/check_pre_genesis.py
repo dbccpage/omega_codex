@@ -17,10 +17,10 @@ from typing import TypedDict
 
 def _find_repo_root(start: Path) -> Path:
     for candidate in start.parents:
-        if (candidate / "atlas" / "papers" / "000_genesis" / "code" / "grammar").is_dir():
+        if (candidate / "atlas" / "papers" / "000_anomalon_cosmos" / "ANA-003-GEN" / "code" / "grammar").is_dir():
             return candidate
     raise FileNotFoundError(
-        f"Could not locate atlas/papers/000_genesis/code/grammar above {start}"
+        f"Could not locate atlas/papers/000_anomalon_cosmos/ANA-003-GEN/code/grammar above {start}"
     )
 
 
@@ -29,7 +29,7 @@ STRAND = HERE.parent
 REPO = _find_repo_root(HERE)
 EBNF_PATH = STRAND / "grammar" / "pre_genesis.ebnf"
 CASES_PATH = STRAND / "grammar" / "pre_genesis_conformance_cases.json"
-GRAMMAR_DIR = REPO / "atlas/papers/000_genesis/code/grammar"
+GRAMMAR_DIR = REPO / "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/code/grammar"
 if str(GRAMMAR_DIR) not in sys.path:
     sys.path.insert(0, str(GRAMMAR_DIR))
 

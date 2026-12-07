@@ -2,6 +2,20 @@
 
 # Change log: PO-033
 
+## 2026-12-07: experiment-source matching fixtures in §3.4 (non-release)
+
+- Replaced the open matching gap in §3.4 (`PO033-C6`, Edit 3) with performed
+  first-fit greedy edge-coloring fixtures from `sources/004` (`PO-004`, Lemma 5.1)
+  on $P_6$ (standard edge order, color classes $\{(0,1),(2,3),(4,5)\}$ and
+  $\{(1,2),(3,4)\}$, largest matching size $3 \ge \lceil 5/3 \rceil = 2$),
+  $K_{1,5}$ (largest matching $\{(0,1)\}$, meeting $\lceil 5/9 \rceil = 1$), and
+  partial active set $\{(0,1),(3,4)\}$ on $P_6$, checking vertex-disjointness,
+  active-set containment, and $(2\Delta-1)|M| \ge |A|$.
+- Retained $K=24g^2$ (local incident interaction strength) as an open import and
+  disjointness of the summed edges as a declared term (`AuthorityEffect: None.`).
+- Non-release manuscript edit only: PDF, TeX, claim-ledger YAML, and deposit
+  hashes were not regenerated.
+
 ## 2026-10-11: numerical-range review, version 1.0.1
 
 - Prevented intermediate overflow in finite trapezoidal means; unrepresentable

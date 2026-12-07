@@ -14,6 +14,9 @@ import pathlib
 from typing import Callable, Iterable, Sequence
 
 PACK_ROOT = pathlib.Path(__file__).resolve().parents[2]
+REPO_ROOT = next(
+    p for p in PACK_ROOT.parents if (p / "experiments").is_dir()
+)
 
 
 # ---------------------------------------------------------------------------
@@ -121,7 +124,7 @@ def check_u0_decision_memory_census(
     write_effects: frozenset[str] = frozenset({"APPLIED", "ACK_MISSING"}),
 ) -> dict[str, object]:
     """Recount the real committed U0 decision-memory histories (16 total, 13 Verified)."""
-    dm_dir = PACK_ROOT.parents[2] / "experiments" / "0_u0_u1_genesis_results" / "u0_decision_memory"
+    dm_dir = REPO_ROOT / "experiments" / "0_u0_u1_genesis_results" / "u0_decision_memory"
     rec_file = receipt_path or (dm_dir / "receipt.json")
     rev_file = review_path or (dm_dir / "reference_review.json")
 
