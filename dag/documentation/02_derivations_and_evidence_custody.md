@@ -67,7 +67,7 @@ python apps/codex_search/atlas/omega_memory.py check-card DER-52 dag/derivations
 - **Locations:** [`lean4/`](../../lean4/) (`667` core/derivation Lean files relocated from `dag/derivations/`, including scoped `DerivationSources/` projects) and [`fm/lean/`](../../fm/lean/).
 - **Axiom & dependency discipline:** `S0_lean_core_host` modules are verified under Lean `4.33.0` (`lean-toolchain`), zero `sorry`, zero `Classical.choice`, zero Mathlib, and allowed kernel axioms restricted to `propext` and `Quot.sound`.
 - The v2 inventory records 968 modules and 23,625 theorem checks. The 968 source/receipt comparisons yield 851 direct matches, 104 exact matches through documented relocations, and 13 source digest mismatches. Both SHA-256 values and the affected DAG IDs are available for each mismatch. [Lean inventory](../../dag/v2/indexes/lean_inventory.json) · [Receipt comparisons](../../dag/taxonomy/lean_source_bindings.tsv)
-- **Relocation integrity:** Modules moved during the PascalCase path migration (PR #557) retain historical digest resolution via [`dag/derivations/lean_receipt_relocations.json`](../../dag/derivations/lean_receipt_relocations.json) and [`dag/taxonomy/lean_migration_binding_audit.tsv`](../../dag/taxonomy/lean_migration_binding_audit.tsv).
+- **Relocation integrity:** Modules moved during the PascalCase path migration (PR #557) retain historical digest resolution via [`dag/derivations/lean_receipt_relocations.json`](../../dag/derivations/lean_receipt_relocations.json) (the historical migration binding audit table is preserved in Git history).
 
 ### 3.2 Rust Implementations, Checks, and `gated_execution_receipt/2`
 
