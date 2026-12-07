@@ -9,28 +9,30 @@
 
 ## Abstract
 
-This document recomposes the Omega Codex Genesis arc — from pre-differential ground `U0` and Primitive Difference `(X, D, Z)` through Pre-Genesis report fibers, `U1` regime separation, `S(n)` / `MSS-N` witness towers, Finite Obstruction Calculus, Signed Bell bounds, and Authorization Incompleteness into the typed handoff boundary of the Witnessed Difference Programme (`06_wdp`). Every result carries force only on its explicitly declared `Terms` (`holds_on` / `supplies_terms`), separates formal distinction, structural obstruction, operational specification, and performed witnessing, and states **(task, comparison class, cost measure)** on every minimum or lower bound. All eight chapters (`GCA-C1-01..06` through `GCA-C8-01..06`) are implemented and machine-checked across `251` Lean 4 public theorems and finite Python controls, while all inherited open obligations stay explicitly `OPEN` in [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md) and [claim_ledger.md](claim_ledger.md).
+This document recomposes the Omega Codex Genesis arc — from pre-differential ground `U0` and Primitive Difference `(X, D, Z)` through Pre-Genesis report fibers, endpoint-marking separation (`markedAlpha`/`markedOmega`), `S(n)` / `MSS-N` witness towers, Finite Obstruction Calculus, Signed Bell bounds, and Authorization Incompleteness into the typed handoff boundary of the Witnessed Difference Programme (`06_wdp`). Every result carries force only on its explicitly declared `Terms` (`holds_on` / `supplies_terms`), separates formal distinction, structural obstruction, operational specification, and performed witnessing, and states **(task, comparison class, cost measure)** on every minimum or lower bound.
+
+**Active Foundation vs. Deferred Scope:** Chapters 1–3 form the active core foundation (`ANA-000` conditional boundary lemmas, report obstruction, `S(n)` / `MSS-N` stage machinery, and the conditional finite-capacity appendix). Chapters 4–8 compile cleanly and stay preserved in-tree, but are deferred from the active foundation (none is required to compile Chapters 1–3; this is a scope boundary, not a dismissal of the deferred mathematics). Working distinction: **`MSS-N`** names the proposed whole system of terms, formation, comparison, witnesses, transitions, and costs, whereas **`S(n)`** names the sequence of stages whose advancement that system justifies; that connection is not yet completed in the current code, and `ANA-001` and later numbers remain unassigned. All eight chapters (`GCA-C1-01..06` through `GCA-C8-01..06`) are implemented and machine-checked across `255` Lean 4 public theorems and finite Python controls, while all inherited and foundation-review open obligations stay explicitly `OPEN` in [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md) and [claim_ledger.md](claim_ledger.md).
 
 ---
 
-## Executive Architecture Map (8 Chapters across Chunks 1–4)
+## Executive Architecture Map (Active Core Ch. 1–3; Deferred Scope Ch. 4–8)
 
 | Chapter | Title & Scope | Chunk | Status |
 | --- | --- | --- | --- |
-| **Chapter 1** | Containerless Ground, `U0` Cut & Primitive Difference `(X, D, Z)` (`GCA-C1-01..06`) | `Chunk 1` | `IMPLEMENTED` ([Ch01_GroundAndDiff.lean](lean4/GenesisAtlas/Ch01_GroundAndDiff.lean)) |
-| **Chapter 2** | Pre-Genesis Report Fibers, Homology & `U1` First Separation (`GCA-C2-01..06`) | `Chunk 1` | `IMPLEMENTED` ([Ch02_FibersAndU1.lean](lean4/GenesisAtlas/Ch02_FibersAndU1.lean)) |
-| **Chapter 3** | `S(n)` Witness Tower, `MSS-N` Grammar & Sharp Capacity (`GCA-C3-01..06`) | `Chunk 2` | `IMPLEMENTED` ([Ch03_SnMssnCapacity.lean](lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean)) |
-| **Chapter 4** | Dynamic Horizon, One-Copy Complementarity & Endogenous Self-Improvement (`GCA-C4-01..06`) | `Chunk 2` | `IMPLEMENTED` ([Ch04_HorizonAndEndogenous.lean](lean4/GenesisAtlas/Ch04_HorizonAndEndogenous.lean)) |
-| **Chapter 5** | Finite Obstruction Calculus, Multi-Observer Gluing & Cyclic Monodromy (`GCA-C5-01..06`) | `Chunk 3` | `IMPLEMENTED` ([Ch05_ObstructionAndGluing.lean](lean4/GenesisAtlas/Ch05_ObstructionAndGluing.lean)) |
-| **Chapter 6** | Signed Bell Reconstructions & Negative-Mass Bounds (`GCA-C6-01..06`) | `Chunk 3` | `IMPLEMENTED` ([Ch06_SignedBell.lean](lean4/GenesisAtlas/Ch06_SignedBell.lean)) |
-| **Chapter 7** | Authorization Incompleteness, Capability Triad & Open-Terms Depth (`GCA-C7-01..06`) | `Chunk 4` | `IMPLEMENTED` ([Ch07_AuthTriadOpenTerms.lean](lean4/GenesisAtlas/Ch07_AuthTriadOpenTerms.lean)) |
-| **Chapter 8** | Direct Typed Handoff into Witnessed Difference Programme (`06_wdp`) (`GCA-C8-01..06`) | `Chunk 4` | `IMPLEMENTED` ([Ch08_WdpInterface.lean](lean4/GenesisAtlas/Ch08_WdpInterface.lean)) |
+| **Chapter 1** | Containerless Ground, `U0` Cut & Primitive Difference `(X, D, Z)` (`GCA-C1-01..06`) | `Chunk 1` | `ACTIVE_CORE` ([Ch01_GroundAndDiff.lean](lean4/GenesisAtlas/Ch01_GroundAndDiff.lean)) |
+| **Chapter 2** | Pre-Genesis Report Fibers, Homology & Endpoint-Marking Separation (`GCA-C2-01..06`) | `Chunk 1` | `ACTIVE_CORE` ([Ch02_FibersAndU1.lean](lean4/GenesisAtlas/Ch02_FibersAndU1.lean)) |
+| **Chapter 3** | `S(n)` Witness Tower, `MSS-N` Grammar & Conditional Capacity (`GCA-C3-01..06`) | `Chunk 2` | `ACTIVE_CORE` ([Ch03_SnMssnCapacity.lean](lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean)) |
+| **Chapter 4** | Dynamic Horizon, One-Copy Complementarity & Endogenous Self-Improvement (`GCA-C4-01..06`) | `Chunk 2` | `DEFERRED_SCOPE` ([Ch04_HorizonAndEndogenous.lean](lean4/GenesisAtlas/Ch04_HorizonAndEndogenous.lean)) |
+| **Chapter 5** | Finite Obstruction Calculus, Multi-Observer Gluing & Cyclic Monodromy (`GCA-C5-01..06`) | `Chunk 3` | `DEFERRED_SCOPE` ([Ch05_ObstructionAndGluing.lean](lean4/GenesisAtlas/Ch05_ObstructionAndGluing.lean)) |
+| **Chapter 6** | Signed Bell Reconstructions & Negative-Mass Bounds (`GCA-C6-01..06`) | `Chunk 3` | `DEFERRED_SCOPE` ([Ch06_SignedBell.lean](lean4/GenesisAtlas/Ch06_SignedBell.lean)) |
+| **Chapter 7** | Authorization Incompleteness, Capability Triad & Open-Terms Depth (`GCA-C7-01..06`) | `Chunk 4` | `DEFERRED_SCOPE` ([Ch07_AuthTriadOpenTerms.lean](lean4/GenesisAtlas/Ch07_AuthTriadOpenTerms.lean)) |
+| **Chapter 8** | Direct Typed Handoff into Witnessed Difference Programme (`06_wdp`) (`GCA-C8-01..06`) | `Chunk 4` | `DEFERRED_SCOPE` ([Ch08_WdpInterface.lean](lean4/GenesisAtlas/Ch08_WdpInterface.lean)) |
 
 ---
 
 ## Chapter 1 — The Containerless Ground, `U0` Cut & Primitive Difference `(X, D, Z)`
 
-Chapter 1 separates raw byte ingress (`<>`), relational comparison `(X, D, Z)`, quotient obstruction under non-transitivity, minimal pointed irreflexivity (`D2` vs. `S2`), and the prose-only `U0` origin boundary. Formal claims compile in [lean4/GenesisAtlas/Ch01_GroundAndDiff.lean](lean4/GenesisAtlas/Ch01_GroundAndDiff.lean) (`32` public theorems, `0 sorry`, `0` custom `axiom` declarations, `0 Classical.choice`), paired with finite Python controls in [code/controls/chunk1_rungs01_controls.py](code/controls/chunk1_rungs01_controls.py).
+Chapter 1 separates raw byte ingress (`<>`), relational comparison `(X, D, Z)`, quotient obstruction under non-transitivity, minimal pointed irreflexivity (`D2` vs. `S2`), and the prose-only `U0` origin boundary. Formal claims compile in [lean4/GenesisAtlas/Ch01_GroundAndDiff.lean](lean4/GenesisAtlas/Ch01_GroundAndDiff.lean) (`33` public theorems, `0 sorry`, `0` custom `axiom` declarations, `0 Classical.choice`), paired with finite Python controls in [code/controls/chunk1_rungs01_controls.py](code/controls/chunk1_rungs01_controls.py).
 
 ### 1.1 `<>` Byte Ingress vs. Four-State Grammar (`GCA-C1-01`)
 
@@ -44,14 +46,15 @@ Chapter 1 separates raw byte ingress (`<>`), relational comparison `(X, D, Z)`, 
 
 ### 1.2 Local Relational `(X, D, Z)` Vocabulary (`GCA-C1-02`)
 
-- **`Claim ID` & `Status`:** `GCA-C1-02` — `DERIVED_CONSTRUCTIVE`.
-- **`Holds On (Terms)`:** Parties supply `(X : Type)`, difference map `D : X -> X -> R`, zero predicate `Z : R -> Prop`, and an offer predicate `against : X → Prop` for `Somethingness` and `Nothingness`. The separation lemma requires diagonal zero at the named endpoint `x`.
-- **`Lean / Code Receipt`:** [Ch01_GroundAndDiff.lean](lean4/GenesisAtlas/Ch01_GroundAndDiff.lean) — `noSameness_ne_local` (`[]`), `singleton_nonzero_self` (`[propext]`), `sameness_does_not_entail_eq` (`[]`), `distinct_results_can_count_as_nothing` (`[]`), `empty_offer_yields_neither` (`[]`), `alternatives_change_verdict` (`[propext]`), `nothingness_pairwise_of_symm_trans` (`[]`), `nothingness_iff_no_somethingness_of_stable` (`[]`).
+- **`Claim ID` & `Status`:** `GCA-C1-02` — `DERIVED_CONSTRUCTIVE` (conditional boundary lemmas; ANA-000 μ/κ admission/folding contract stays `OPEN`).
+- **`Holds On (Terms)`:** Parties supply `(X : Type)`, difference map `D : X -> X -> R`, zero predicate `Z : R -> Prop` (a predicate, not an erasing operation), and an offer predicate `against : X → Prop` for `Somethingness` and `Nothingness`. The separation lemma requires diagonal zero at the named endpoint `x`.
+- **`Lean / Code Receipt`:** [Ch01_GroundAndDiff.lean](lean4/GenesisAtlas/Ch01_GroundAndDiff.lean) — `noSameness_ne_local` (`[]`), `unadmitted_input_comparable` (`[]`), `singleton_nonzero_self` (`[propext]`), `sameness_does_not_entail_eq` (`[]`), `distinct_results_can_count_as_nothing` (`[]`), `empty_offer_yields_neither` (`[]`), `alternatives_change_verdict` (`[propext]`), `nothingness_pairwise_of_symm_trans` (`[]`), `nothingness_iff_no_somethingness_of_stable` (`[]`).
 - **`Obstructed Inference / Countermodel`:**
   1. Dropping diagonal zero leaves non-sameness without `x ≠ y` (`singleton_nonzero_self`).
   2. Diagonal zero at `x` gives `¬ Sameness D Z x y → x ≠ y` (`noSameness_ne_local`). The Boolean example `sameness_does_not_entail_eq` gives distinct endpoints that count as the same.
   3. Empty `against` yields neither `Nothingness` nor `Somethingness` (`empty_offer_yields_neither`); the reverse implication uses an inhabited offer and double-negation stability to derive `Nothingness` from `¬ Somethingness` (`nothingness_iff_no_somethingness_of_stable`).
-- **`Provenance & Boundary Link`:** Mirrors active `fm/lean/DifferenceVocabulary.lean` and Table B of [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md).
+  4. `(X, D, Z)` carries no built-in admission gate (`unadmitted_input_comparable` separates `HostInput.missing` from `HostInput.declaredCarrier ()`): these results are conditional boundary lemmas proved after the host supplies types, functions, logic, equality, and comparison data, not derived from `<>`. The ANA-000 μ/κ admission-and-folding contract stays `OPEN`.
+- **`Provenance & Boundary Link`:** Mirrors active `fm/lean/DifferenceVocabulary.lean` and Tables B & E of [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md).
 
 Keeping the zero predicate `Z : R -> Prop` explicit isolates what sameness does and does not license. Even under diagonal zero, symmetry, and transitivity of `Sameness`, raw values `D x y` can still differ (`distinct_results_can_count_as_nothing`), and the offer predicate controls whether `Nothingness` or `Somethingness` holds at the same point (`alternatives_change_verdict`).
 
@@ -93,9 +96,9 @@ Keeping the zero predicate `Z : R -> Prop` explicit isolates what sameness does 
 
 ---
 
-## Chapter 2 — Pre-Genesis Report Fibers, Homology Retraction & `U1` First Separation
+## Chapter 2 — Pre-Genesis Report Fibers, Function-Diagram Retraction & Endpoint-Marking Separation
 
-Chapter 2 formalizes when an answer descends through a report (`FactorsOnImage`), replaces historical `Classical.choice` extraction on finite domains with constructive search, contrasts homological cycle survival under chain retraction against edge attachment erasure, establishes the constructive cost-2 unary minimum `(2, 1)` on the `U1` 5-field `(D, F, I, U, Q)` regime, separates asymmetric `(2, 1)` from symmetric `(3, 2)` exchange, and pins `BypassContact` occasion-bound warranting. All `34` Lean theorems live in [lean4/GenesisAtlas/Ch02_FibersAndU1.lean](lean4/GenesisAtlas/Ch02_FibersAndU1.lean) with zero `Classical.choice` and zero `sorry`.
+Chapter 2 formalizes when an answer descends through a report (`FactorsOnImage`), replaces historical `Classical.choice` extraction on finite domains with constructive search, records the function-diagram `ChainComplex1` retraction results alongside an explicit fence blocking `NonZeroHomology1` from being read as ordinary nonzero homology, establishes the constructive cost-2 unary item minimum `(2, 1)` on the 5-field `(D, F, I, U, Q)` endpoint-marking regime (`markedAlpha` / `markedOmega`), separates asymmetric `(2, 1)` from symmetric `(3, 2)` exchange, and pins `BypassContact` occasion-bound warranting. All `35` Lean theorems live in [lean4/GenesisAtlas/Ch02_FibersAndU1.lean](lean4/GenesisAtlas/Ch02_FibersAndU1.lean) with zero `Classical.choice` and zero `sorry`.
 
 ### 2.1 Report Fibers, Collisions & Choice-Free Finite Factorization (`GCA-C2-01`)
 
@@ -110,36 +113,36 @@ Chapter 2 formalizes when an answer descends through a report (`FactorsOnImage`)
 
 ### 2.2 Pre-Genesis 1-Complex Chain Retraction vs. Attachment Erasure (`GCA-C2-02`)
 
-- **`Claim ID` & `Status`:** `GCA-C2-02` — `DERIVED_CONSTRUCTIVE`.
-- **`Holds On (Terms)`:** Two `ChainComplex1` records have maps `d2` and `d1` with `d1 (d2 b) = zero0`. Both maps in `ChainRetraction1` commute with the boundaries and preserve the specified zeros. Their composite is the identity in degree one.
-- **`Lean / Code Receipt`:** [Ch02_FibersAndU1.lean](lean4/GenesisAtlas/Ch02_FibersAndU1.lean) — `retraction_injective_on_cycles` (`[]`), `retraction_preserves_nonzero_homology` (`[]`), `attachment_kills_cycle_keeping_names` (`[]`).
-- **`Obstructed Inference / Countermodel`:** A degree-one cycle outside the image of `d2` retains that property under inclusion. In `openLoopComplex`, degree two is `Empty`. In `filledLoopComplex`, degree two is `Int` and `d2` is the identity. The degree-one element `1` becomes a boundary. Both examples use `Int` in degrees zero and one.
-- **`Provenance & Boundary Link`:** Reconstructs `E-07`, `WDP-P001-007..013`, and the Betti `(1,1) -> (1,0,0)` cycle-filling boundary without adding any ungrounded cyclotomic/category claim.
+- **`Claim ID` & `Status`:** `GCA-C2-02` — `DERIVED_CONSTRUCTIVE` (function-diagram results only; fenced against ordinary nonzero-homology reading).
+- **`Holds On (Terms)`:** Two `ChainComplex1` records have maps `d2` and `d1` with `d1 (d2 b) = zero0` (types and functions only, without additive chain-group structure). Both maps in `ChainRetraction1` commute with the boundaries and preserve the specified zeros. Their composite is the identity in degree one.
+- **`Lean / Code Receipt`:** [Ch02_FibersAndU1.lean](lean4/GenesisAtlas/Ch02_FibersAndU1.lean) — `retraction_injective_on_cycles` (`[]`), `retraction_preserves_nonzero_homology` (`[]`), `attachment_kills_cycle_keeping_names` (`[]`), `zero_is_nonzero_homology_on_open_loop` (`[]`).
+- **`Obstructed Inference / Countermodel`:** A degree-one cycle outside the image of `d2` retains that property under inclusion. In `openLoopComplex`, degree two is `Empty`. In `filledLoopComplex`, degree two is `Int` and `d2` is the identity, making `1` a boundary. **Interpretation fence:** because `ChainComplex1` lacks additive chain-group structure and `openLoopComplex.C2 = Empty`, even `0 : Int` satisfies `NonZeroHomology1 openLoopComplex 0` (`zero_is_nonzero_homology_on_open_loop`); do not import `NonZeroHomology1` into `ANA-000` as an ordinary nonzero-homology claim.
+- **`Provenance & Boundary Link`:** Reconstructs `E-07`, `WDP-P001-007..013`, and Table E of [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md).
 
-### 2.3 `U1` 5-Field `(D, F, I, U, Q)` Regime & Cost-1 Insufficiency on `R2L` (`GCA-C2-03`)
+### 2.3 Endpoint-Marking 5-Field `(D, F, I, U, Q)` Regime & Cost-1 Insufficiency on `R2L` (`GCA-C2-03`)
 
-- **`Claim ID` & `Status`:** `GCA-C2-03` — `DERIVED_CONSTRUCTIVE` (exact minimum under bounded comparison class).
+- **`Claim ID` & `Status`:** `GCA-C2-03` — `DERIVED_CONSTRUCTIVE` (exact item minimum under bounded comparison class; does not count generation of the two starting endpoints).
 - **`Holds On (Terms)`:**
-  - **Task:** Separate the initial collapsed pair `(0, 1)` on `R2L = ⟨data := 2, forms := [], insts := [], rules := [], reqs := [(0, 1)]⟩`.
+  - **Task:** Separate the already-present pair `(0, 1)` on `R2L = ⟨data := 2, forms := [], insts := [], rules := [], reqs := [(0, 1)]⟩`.
   - **Comparison Class:** Sequences `δ : List Item` over `{newDatum, newForm a (a ≥ 1), newInst f args, newRuleAll f}` valid under `validResponse R2L 0 1 δ`.
   - **Cost Measure:** Item count `mu1 δ = δ.length`.
 - **`Lean / Code Receipt`:** [Ch02_FibersAndU1.lean](lean4/GenesisAtlas/Ch02_FibersAndU1.lean) — `no_insts_no_separation` (`[propext]`), `applyDelta_single` (`[propext]`), `applyDelta_pair` (`[propext, Quot.sound]`), `cost1_insufficient_R2L` (`[propext]`), `validResponse_R2L` (`[propext]`), `reversed_order_fails` (`[propext]`); Python check over the bounded item menu in [test_chunk1_rungs01.py](code/tests/test_chunk1_rungs01.py) (`test_u1_r2l_minimality_and_mutation_controls`).
 - **`Obstructed Inference / Countermodel`:** Zero 1-item deltas yield a separable state on `R2L` (`cost1_insufficient_R2L`), because `newInst` cannot precede `newForm` (`reversed_order_fails`), and states with `insts = []` cannot separate `(0, 1)` (`no_insts_no_separation`). The dependency census for `applyDelta_pair` lists `propext` and `Quot.sound`.
 - **`Provenance & Boundary Link`:** Reconstructs `E-03` / `WDP-P000-007` and `003_u1_genesis/lean4/Derivation/Minimality.lean`.
 
-### 2.4 Cost-2 Unary Minimum `(2, 1)`, Datum-Swap Iso, Binary Responses `(2, 2)` & Erasure (`GCA-C2-04`)
+### 2.4 Cost-2 Unary Item Minimum `(2, 1)`, `markedAlpha`/`markedOmega` Swap Iso, Binary Responses `(2, 2)` & Erasure (`GCA-C2-04`)
 
-- **`Claim ID` & `Status`:** `GCA-C2-04` — `DERIVED_CONSTRUCTIVE` (with `S(2) -> S(3)` glyph-spelling bridge kept `OPEN`).
+- **`Claim ID` & `Status`:** `GCA-C2-04` — `DERIVED_CONSTRUCTIVE` (item minimum only; `S(2) -> S(3)` glyph-spelling bridge kept `OPEN`).
 - **`Holds On (Terms)`:**
-  - **Task:** Separate `(0, 1)` on `R2L` with minimal secondary arity cost among length-2 responses.
+  - **Task:** Separate `(0, 1)` on `R2L` (which already contains two data and a separation requirement) with minimal secondary arity cost among length-2 responses.
   - **Comparison Class:** Valid 2-item sequences `δ = [a, b]` under `validResponse R2L 0 1 δ`.
-  - **Cost Measure:** Lexicographic `(mu1 δ, aritySum δ)`.
-- **`Lean / Code Receipt`:** [Ch02_FibersAndU1.lean](lean4/GenesisAtlas/Ch02_FibersAndU1.lean) — `deltaU0_valid`, `deltaU1_valid`, `deltaBL_valid`, `deltaBD_valid`, `mu2_unary_unique_R2L`, `U0_U1_datum_swap_iso` (all `[propext, Quot.sound]`), `uniform_rule_erases_separation` (`[propext]`); Python check `test_u1_r2l_minimality_and_mutation_controls` in [test_chunk1_rungs01.py](code/tests/test_chunk1_rungs01.py).
+  - **Cost Measure:** Lexicographic `(mu1 δ, aritySum δ)` — two construction items (`newForm`, `newInst`) and unary arity; does not count generation of the original endpoints.
+- **`Lean / Code Receipt`:** [Ch02_FibersAndU1.lean](lean4/GenesisAtlas/Ch02_FibersAndU1.lean) — `deltaMarkedAlpha_valid`, `deltaMarkedOmega_valid`, `deltaBL_valid`, `deltaBD_valid`, `mu2_unary_unique_R2L`, `markedAlpha_markedOmega_datum_swap_iso` (all `[propext, Quot.sound]`), `uniform_rule_erases_separation` (`[propext]`); Python check `test_u1_r2l_minimality_and_mutation_controls` in [test_chunk1_rungs01.py](code/tests/test_chunk1_rungs01.py).
 - **`Obstructed Inference / Countermodel`:**
-  1. Requiring `aritySum [a, b] ≤ 1` isolates the two responses `deltaU0` and `deltaU1` (`(2, 1)`) uniquely via constructive pattern elimination (`mu2_unary_unique_R2L`), and swapping the data carries each regime’s instances to the other’s (`U0_U1_datum_swap_iso`). `RegimeIso` checks inverse data equations and instance membership in both directions. The swap reverses the ordered requirement `(0,1)`. Relaxing arity sum to `2` admits binary responses `deltaBL` and `deltaBD` at `(2, 2)`.
-  2. Appending `newRuleAll 0` after `deltaU0` collapses separation while keeping data/insts intact (`uniform_rule_erases_separation`, `TFQ-0385` / `WDP-P000-017`).
-  3. As logged in Table A and Table C of [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md), this `(2, 1)` item minimum does **not** settle `k ≥ 1` fresh glyph types without a separate spelling/reader term (`S(2) -> S(3)` remains `OPEN`).
-- **`Provenance & Boundary Link`:** Reconstructs `WDP-P000-008`, `mu2_unique`, `isoU1U0`, and `TFQ-0385` (`UniformRuleErasesSeparation`).
+  1. Requiring `aritySum [a, b] ≤ 1` isolates the two endpoint-marking responses `deltaMarkedAlpha` and `deltaMarkedOmega` (`(2, 1)`, formerly named `deltaU0`/`deltaU1`) uniquely via constructive pattern elimination (`mu2_unary_unique_R2L`). Their resulting regimes `markedAlpha` and `markedOmega` (formerly `U0`/`U1`) are two marked alternatives related by datum swap (`markedAlpha_markedOmega_datum_swap_iso`), NOT the foundational passage from `U₀` to `U₁`. `RegimeIso` checks inverse data equations and instance membership in both directions; the swap reverses the ordered requirement `(0,1)`. Relaxing arity sum to `2` admits binary responses `deltaBL` and `deltaBD` at `(2, 2)`.
+  2. Appending `newRuleAll 0` after `deltaMarkedAlpha` collapses separation while keeping data/insts intact (`uniform_rule_erases_separation`, `TFQ-0385` / `WDP-P000-017`).
+  3. As logged in Tables A, C, and E of [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md), this `(2, 1)` item minimum does **not** settle `k ≥ 1` fresh glyph types without a separate spelling/reader term (`S(2) -> S(3)` remains `OPEN`).
+- **`Provenance & Boundary Link`:** Reconstructs `WDP-P000-008`, `mu2_unique`, `isoU1U0`, `TFQ-0385` (`UniformRuleErasesSeparation`), and Table E (`markedAlpha`/`markedOmega` rename).
 
 ### 2.5 Asymmetric `(2, 1)` vs. Distinct Symmetric Endpoint-Exchange Task `(3, 2)` (`GCA-C2-05`)
 
@@ -162,9 +165,9 @@ Chapter 2 formalizes when an answer descends through a report (`FactorsOnImage`)
 
 ---
 
-## Chapter 3 — `S(n)` Witness Tower, `MSS-N` Grammar & Sharp Capacity
+## Chapter 3 — `S(n)` Witness Tower, `MSS-N` Grammar & Conditional Capacity
 
-Chapter 3 enforces a three-way boundary between Sense (a) wire section–retraction maps, Sense (b) symmetric actions and alphabet-size separation, and `S(n)` witness-tower glyph accounting, pins mandatory `Table B` refutations (`TFQ-0520`, `MSS-2 ≠ S(2)`, inert `snImport`), and formalizes hardened `LawfulLift`, external `Resolves`, three-way `EvolutionStep`, constructive `fin_pigeonhole`, sharp capacity `HasCapacity`, and exponential `pow2` backlog growth. All `49` public theorems compile in [lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean](lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean) (`0 sorry`, `0 Classical.choice`, `0` custom `axiom` declarations), paired with Python finite controls in [code/controls/chunk2_sn_endogenous_controls.py](code/controls/chunk2_sn_endogenous_controls.py).
+Chapter 3 enforces a three-way boundary between Sense (a) wire section–retraction maps, Sense (b) symmetric actions and alphabet-size separation, and `S(n)` witness-tower glyph accounting, pins mandatory `Table B` refutations (`TFQ-0520`, `MSS-2 ≠ S(2)`, inert `snImport`), and formalizes `LawfulLift`, external `Resolves`, three-way `EvolutionStep`, constructive `fin_pigeonhole`, conditional capacity `HasCapacity`, and exponential `pow2` backlog growth — together with explicit boundary witnesses showing that `glyphCount` is currently declared accounting and `WitnessTower` does not yet force progress. All `51` public theorems compile in [lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean](lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean) (`0 sorry`, `0 Classical.choice`, `0` custom `axiom` declarations), paired with Python finite controls in [code/controls/chunk2_sn_endogenous_controls.py](code/controls/chunk2_sn_endogenous_controls.py).
 
 ### 3.1 Sense (a) Section–Retraction, Demand Accounting & Pre-Repair Defects (`GCA-C3-01`)
 
@@ -190,26 +193,29 @@ Chapter 3 enforces a three-way boundary between Sense (a) wire section–retract
 - **`Obstructed Inference / Countermodel`:** `snPi0 0 = 0 ≠ 1 = snPi0 1` refutes single-space Postnikov identification (`TFQ-0520`); `MSS-2 ≠ S(2)` and no alphabet size `g` matches stage `0` or stage `2` of `baseCard` (`table_ne_base_stage_zero`, `mss2_ne_s2_base`, `no_alphabet_matches_stages_one_two`); and an `.openStatus` import box holds on a 1-point model with empty apartness (`sn_import_does_not_derive_apart`).
 - **`Provenance & Boundary Link`:** Reconstructs `TFQ-0520`, `TFQ-0510`, `TFQ-0528`, `SnCarrierPfp.lean`, and `FINDINGS_AND_ROADMAP.md` (`004_genesis_ongoing` seeds `1–10`, `16`, `22–25` remain `OPEN`).
 
-### 3.4 Hardened `Stage`, `LawfulLift`, Anti-Cheat `zeroCost_surj` & External `Resolves` (`GCA-C3-04`)
+### 3.4 `Stage`, `LawfulLift`, Anti-Cheat `zeroCost_surj`, `Resolves` & Declared-Accounting / Tower Boundaries (`GCA-C3-04`)
 
-- **`Claim ID` & `Status`:** `GCA-C3-04` — `DERIVED_CONSTRUCTIVE`.
-- **`Holds On (Terms)`:** Finite-glyph `Stage X`, `LawfulLift S S'` carrying `retract_iff`, `zeroCost_surj`, and `forget_rep`, and external separation predicate `Resolves need S'`.
-- **`Lean / Code Receipt`:** [Ch03_SnMssnCapacity.lean](lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean) — `not_eliminable_of_obstruction`, `LawfulLift.sectionLaw`, `LawfulLift.embed_inj`, `LawfulLift.retract_off_image_none`, `LawfulLift.preservesPrior`, `no_zeroCost_lift_unit_to_bool`, `oracle_sum_cheat_blocked_by_zeroCost_surj`, `rule1_elimination_nonvacuous`, `repCompat_blocks_obstruction_resolution`, `resolves_blocks_constant_report_on_bool` (all `[]`).
-- **`Obstructed Inference / Countermodel`:** `zeroCost_surj` blocks smuggled `Unit → Bool` or `E → E ⊕ (E × Y)` capacity at zero glyph cost while leaving unused-capacity elimination inhabited (`rule1_elimination_nonvacuous`); forcing `S'.rep x = l.embed (S.rep x)` blocks resolving existing obstructions (`repCompat_blocks_obstruction_resolution`).
-- **`Provenance & Boundary Link`:** Reconstructs `experiments/0_u0_u1_genesis_results/0_jeremys_insanity/gemini/jeremys_insanity.lean` §3 (`Prompts 5 & 9`).
+- **`Claim ID` & `Status`:** `GCA-C3-04` — `DERIVED_CONSTRUCTIVE` (with `glyphCount` spelling/reader and `WitnessTower`-to-`EvolutionStep` connection `OPEN`).
+- **`Holds On (Terms)`:** Supplied `Stage X` (`glyphCount : Nat`, arbitrary `Expr`, `rep : X → Expr`), `LawfulLift S S'` carrying `retract_iff`, `zeroCost_surj`, and `forget_rep`, external separation predicate `Resolves need S'`, and `WitnessTower X` carrying `stage` and `liftAt` only.
+- **`Lean / Code Receipt`:** [Ch03_SnMssnCapacity.lean](lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean) — `not_eliminable_of_obstruction`, `LawfulLift.sectionLaw`, `LawfulLift.embed_inj`, `LawfulLift.retract_off_image_none`, `LawfulLift.preservesPrior`, `no_zeroCost_lift_unit_to_bool`, `oracle_sum_cheat_blocked_by_zeroCost_surj`, `rule1_elimination_nonvacuous`, `repCompat_blocks_obstruction_resolution`, `resolves_blocks_constant_report_on_bool`, `zero_glyph_stage_resolves_bool_identity`, `blind_tower_never_resolves` (all `[]`).
+- **`Obstructed Inference / Countermodel`:**
+  1. `zeroCost_surj` blocks smuggled `Unit → Bool` or `E → E ⊕ (E × Y)` capacity at zero glyph cost while leaving unused-capacity elimination inhabited (`rule1_elimination_nonvacuous`); forcing `S'.rep x = l.embed (S.rep x)` blocks resolving existing obstructions (`repCompat_blocks_obstruction_resolution`).
+  2. `glyphCount` is currently declared accounting with no spelling or reader relating it to `Expr`: `zeroGlyphStage` (`glyphCount := 0, Expr := Bool, rep := id`) resolves Boolean identity (`zero_glyph_stage_resolves_bool_identity`). Before claiming a genuine glyph minimum, `MSS-N` must specify what counts as a glyph, how expressions are formed and read, and which new information an admissible change can obtain (`OPEN`).
+  3. `WitnessTower` supplies stages and lawful lifts without attaching demand, admissibility, resolution, minimality, or productivity conditions: `blindTower` inhabits `WitnessTower` yet fails `Resolves id` at every stage (`blind_tower_never_resolves`). Connecting `EvolutionStep` certificates to `WitnessTower` stays `OPEN`.
+- **`Provenance & Boundary Link`:** Reconstructs `experiments/0_u0_u1_genesis_results/0_jeremys_insanity/gemini/jeremys_insanity.lean` §3 (`Prompts 5 & 9`) and Table E of [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md).
 
 ### 3.5 Three-Way `EvolutionStep` & Unique Minimal Lift Cost (`GCA-C3-05`)
 
-- **`Claim ID` & `Status`:** `GCA-C3-05` — `DERIVED_CONSTRUCTIVE`.
+- **`Claim ID` & `Status`:** `GCA-C3-05` — `DERIVED_CONSTRUCTIVE` (folding / erasure / cancellation contract stays `OPEN`).
 - **`Holds On (Terms)`:**
   - **Task:** Resolve demand `need : X -> Y` from base stage `S`.
   - **Comparison Class:** All lifts `l : LawfulLift S S'` satisfying `C.Admissible S' l` and `Resolves need S'`.
-  - **Cost Measure:** `l.addedGlyphs : Nat`.
+  - **Cost Measure:** Declared `l.addedGlyphs : Nat` (additive count law `g' = g + addedGlyphs`).
 - **`Lean / Code Receipt`:** [Ch03_SnMssnCapacity.lean](lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean) — `eliminate_not_minimalLift` (`[propext, Quot.sound]`), `stuck_not_resolvable` (`[]`), `minimalLift_rules_out_zero_cost` (`[propext, Quot.sound]`), `minimalLift_cost_unique` (`[propext, Quot.sound]`).
-- **`Obstructed Inference / Countermodel`:** The three `EvolutionStep` branches (`eliminate`, `minimalLift`, `stuck`) are mutually incompatible for one `(S, need, C)`, and any two admissible resolving `minimalLift` witnesses under `C` agree on their minimal added glyph cost (`minimalLift_cost_unique`).
-- **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §3 (`Jeremy's Two Laws` + explicit `stuck` boundary).
+- **`Obstructed Inference / Countermodel`:** The three `EvolutionStep` branches (`eliminate`, `minimalLift`, `stuck`) are mutually incompatible for one `(S, need, C)`, and any two admissible resolving `minimalLift` witnesses under `C` agree on their minimal `addedGlyphs` (`minimalLift_cost_unique`). **Erasure/folding fence:** `eliminate` means zero added glyphs (`addedGlyphs = 0` under `g' = g + addedGlyphs`) and `LawfulLift.preservesPrior` preserves prior report separations; it cannot reduce the glyph inventory or merge previously distinct reports. Folding, cancellation, or collapse needs its own explicit contract (`OPEN`).
+- **`Provenance & Boundary Link`:** Reconstructs `gemini/jeremys_insanity.lean` §3 (`Jeremy's Two Laws` + explicit `stuck` boundary) and Table E of [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md).
 
-### 3.6 Sharp Capacity Lower Bound, Cantor Diagonal & `pow2` Backlog Growth (`GCA-C3-06`)
+### 3.6 Conditional Capacity Lower Bound, Cantor Diagonal & `pow2` Backlog Growth (`GCA-C3-06`)
 
 - **`Claim ID` & `Status`:** `GCA-C3-06` — `DERIVED_CONSTRUCTIVE`.
 - **`Holds On (Terms)`:**
@@ -452,7 +458,7 @@ Chapter 7 formalizes report-only authorization inadequacy, class-relative termin
 
 ## Chapter 8 — Direct Typed Interface into the Witnessed Difference Programme (`06_wdp`)
 
-Chapter 8 specifies the machine-checked typed boundary handed from the reconstructed Genesis arc directly to `dag/derivations/06_wdp`: `WD2` Moore-machine horizon equivalence, `WDP-CH14`/`CH15` five-field institutional packets, the exact `GEN-WDP-73` bounded arena census (`29,771`), `TFQ-0581` affine abstention and linear covering bound (no fabricated ceiling), `TFQ-0570` / `TFQ-0566` / `TFQ-0555` antisymmetry controls, and explicit `openObligation` frontier preservation. Formal claims compile in [lean4/GenesisAtlas/Ch08_WdpInterface.lean](lean4/GenesisAtlas/Ch08_WdpInterface.lean) (`22` public theorems: `14` `[]`, `2` `[propext]`, `6` `[propext, Quot.sound]`, `0 sorry`, `0` custom `axiom`s, `0 Classical.choice` under pinned `v4.33.0`), and all `251` theorems across `Ch01`–`Ch08` pass [Audit_AllAxioms.lean](lean4/GenesisAtlas/Audit_AllAxioms.lean) under `v4.33.0` and `v4.35.0` (`-DwarningAsError=true`).
+Chapter 8 specifies the machine-checked typed boundary handed from the reconstructed Genesis arc directly to `dag/derivations/06_wdp`: `WD2` Moore-machine horizon equivalence, `WDP-CH14`/`CH15` five-field institutional packets, the exact `GEN-WDP-73` bounded arena census (`29,771`), `TFQ-0581` affine abstention and linear covering bound (no fabricated ceiling), `TFQ-0570` / `TFQ-0566` / `TFQ-0555` antisymmetry controls, and explicit `openObligation` frontier preservation. Formal claims compile in [lean4/GenesisAtlas/Ch08_WdpInterface.lean](lean4/GenesisAtlas/Ch08_WdpInterface.lean) (`22` public theorems: `14` `[]`, `2` `[propext]`, `6` `[propext, Quot.sound]`, `0 sorry`, `0` custom `axiom`s, `0 Classical.choice` under pinned `v4.33.0`), and all `255` theorems across `Ch01`–`Ch08` pass [Audit_AllAxioms.lean](lean4/GenesisAtlas/Audit_AllAxioms.lean) under `v4.33.0` (`-DwarningAsError=true`).
 
 ### 8.1 `WD2` Finite Moore-Machine Horizon Relations & Factored Reports (`GCA-C8-01`)
 
@@ -511,13 +517,13 @@ Chapter 8 specifies the machine-checked typed boundary handed from the reconstru
 
 - **Worked Examples:** [docs/worked_examples_appendix.md](docs/worked_examples_appendix.md) — tabular index pairing finite Python control outputs across Chapters 1–8 with their compiled Lean 4 modules.
 - **Cutover & Caller Retirement Runbook:** [docs/cutover_runbook.md](docs/cutover_runbook.md) — post-review sequence covering the `354` `editable_active` paths in [docs/caller_impact_audit.tsv](docs/caller_impact_audit.tsv), non-mutation fences for `34` `frozen_or_hash_locked` paths, legacy removal over the `2,537` rows in [docs/provenance_crosswalk.tsv](docs/provenance_crosswalk.tsv), and legacy `test_witness_tower.py` disposition.
-- **Automated Verification Entrypoints:** [code/verify_lean4_atlas.py](code/verify_lean4_atlas.py) (`leanprover/lean4:v4.33.0` + `--also-v435`), [code/verify_atlas_bindings.py](code/verify_atlas_bindings.py) (`48`/`251`/`16`/`13` 1-to-1 checks + [test_atlas_bindings.py](code/tests/test_atlas_bindings.py)), and [code/verify_chunk0_custody.py](code/verify_chunk0_custody.py).
+- **Automated Verification Entrypoints:** [code/verify_lean4_atlas.py](code/verify_lean4_atlas.py) (`leanprover/lean4:v4.33.0` + `--also-v435`), [code/verify_atlas_bindings.py](code/verify_atlas_bindings.py) (`48`/`255`/`16`/`13` 1-to-1 checks + [test_atlas_bindings.py](code/tests/test_atlas_bindings.py)), and [code/verify_chunk0_custody.py](code/verify_chunk0_custody.py).
 
 ---
 
 ## Claim Hygiene Summary
 
-1. **What it supports:** Constructive Lean 4 compilation (`leanprover/lean4:v4.33.0` and `leanprover/lean4:v4.35.0`, `-DwarningAsError=true`) of all `251` public theorems across [Ch01_GroundAndDiff.lean](lean4/GenesisAtlas/Ch01_GroundAndDiff.lean) (`32`), [Ch02_FibersAndU1.lean](lean4/GenesisAtlas/Ch02_FibersAndU1.lean) (`34`), [Ch03_SnMssnCapacity.lean](lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean) (`49`), [Ch04_HorizonAndEndogenous.lean](lean4/GenesisAtlas/Ch04_HorizonAndEndogenous.lean) (`17`), [Ch05_ObstructionAndGluing.lean](lean4/GenesisAtlas/Ch05_ObstructionAndGluing.lean) (`36`), [Ch06_SignedBell.lean](lean4/GenesisAtlas/Ch06_SignedBell.lean) (`15`), [Ch07_AuthTriadOpenTerms.lean](lean4/GenesisAtlas/Ch07_AuthTriadOpenTerms.lean) (`46`), and [Ch08_WdpInterface.lean](lean4/GenesisAtlas/Ch08_WdpInterface.lean) (`22`); complete `#print axioms` census in [Audit_AllAxioms.lean](lean4/GenesisAtlas/Audit_AllAxioms.lean) (`0 Classical.choice`, `0 sorryAx`, `0` custom `axiom`s under pinned `v4.33.0`; `11/251` pull `Classical.choice` transitively through `v4.35.0` `Init` internals); `1-to-1` machine verification across `48` claims, `251` theorems, `16` Python chunk tests, `2` binding tests, and `13` register tokens; and documented worked examples + post-PR cutover runbook.
-2. **What it does not support:** Modifying or deleting any of the `2,537` legacy files or `354` `editable_active` external callers before explicit human PR review/cutover approval, Hilbert/Tsirelson attainment in Chapter 6, CH11 Lean credit for `(0, 6, 4)`, `TFQ-0581` ceiling capacity, or discharge of any `13` typed `.openObligation` frontier items (`owe05`, `glyphSpellingBridge`, `seeds15Partial`, `genWdpO01..O05`, `owe06Window`, `owe4264`, `tfq0330`, `owe350`, `r7Img10`).
-3. **Narrowest defensible claim:** On their stated `Terms`, the additive Chunk 0–6 atlas establishes `GCA-C1-01..06` through `GCA-C8-01..06` across `251` Lean theorems (`0 Classical.choice` on pinned `v4.33.0`) and `18` Atlas Python unit tests while preserving all `2,537` baseline legacy files untouched and keeping all `13` open obligations and refutations intact.
-4. **Next test needed:** Run the final post-edit gate sweep (`verify_lean4_atlas.py --also-v435`, `verify_atlas_bindings.py`, `unittest`, `verify_chunk0_custody.py --check-callers`, `check_slices.py`, `test_verify.py`, `test_chain.py`) before human PR review of Chunks 2–6.
+1. **What it supports:** Constructive Lean 4 compilation (`leanprover/lean4:v4.33.0`, `-DwarningAsError=true`) of all `255` public theorems across [Ch01_GroundAndDiff.lean](lean4/GenesisAtlas/Ch01_GroundAndDiff.lean) (`33`), [Ch02_FibersAndU1.lean](lean4/GenesisAtlas/Ch02_FibersAndU1.lean) (`35`), [Ch03_SnMssnCapacity.lean](lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean) (`51`), [Ch04_HorizonAndEndogenous.lean](lean4/GenesisAtlas/Ch04_HorizonAndEndogenous.lean) (`17`), [Ch05_ObstructionAndGluing.lean](lean4/GenesisAtlas/Ch05_ObstructionAndGluing.lean) (`36`), [Ch06_SignedBell.lean](lean4/GenesisAtlas/Ch06_SignedBell.lean) (`15`), [Ch07_AuthTriadOpenTerms.lean](lean4/GenesisAtlas/Ch07_AuthTriadOpenTerms.lean) (`46`), and [Ch08_WdpInterface.lean](lean4/GenesisAtlas/Ch08_WdpInterface.lean) (`22`); complete `#print axioms` census in [Audit_AllAxioms.lean](lean4/GenesisAtlas/Audit_AllAxioms.lean) (`0 Classical.choice`, `0 sorryAx`, `0` custom `axiom`s under pinned `v4.33.0`); `1-to-1` machine verification across `48` claims, `255` theorems, `16` Python chunk tests, `2` binding tests, and `13` register tokens; and documented worked examples + post-PR cutover runbook.
+2. **What it does not support:** Modifying or deleting any of the `2,537` legacy files or `354` `editable_active` external callers before explicit human PR review/cutover approval, Hilbert/Tsirelson attainment in Chapter 6, CH11 Lean credit for `(0, 6, 4)`, `TFQ-0581` ceiling capacity, treating `markedAlpha`/`markedOmega` as the foundational `U₀ → U₁` passage, treating `NonZeroHomology1` as ordinary nonzero homology, treating `glyphCount` as a spelled glyph minimum, treating `WitnessTower` as forced progress, equating `eliminate` with folding/collapse, or discharging any `13` typed `.openObligation` frontier items (`owe05`, `glyphSpellingBridge`, `seeds15Partial`, `genWdpO01..O05`, `owe06Window`, `owe4264`, `tfq0330`, `owe350`, `r7Img10`) or the `ANA-000` admission/folding contract.
+3. **Narrowest defensible claim:** On their stated `Terms`, the atlas establishes `GCA-C1-01..06` through `GCA-C8-01..06` across `255` Lean theorems (`0 Classical.choice` on pinned `v4.33.0`) and `18` Atlas Python unit tests — with Chapters 1–3 as the active core foundation (including four explicit boundary witnesses) and Chapters 4–8 in deferred scope — while preserving all `2,537` baseline legacy files untouched and keeping all open obligations and refutations intact.
+4. **Next test needed:** Draft and test the `ANA-000` admission/folding contract (one explicit judgment, one transformation, and a witness of what survives or fails) before connecting `EvolutionStep` certificates into the first justified `S(n)` tower step.

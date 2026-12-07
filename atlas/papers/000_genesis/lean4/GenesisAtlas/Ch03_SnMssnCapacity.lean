@@ -714,6 +714,20 @@ theorem resolves_blocks_constant_report_on_bool :
   intro hRes
   exact Bool.noConfusion (hRes false true rfl)
 
+/-- Boundary witness: `glyphCount` is declared accounting with no spelling or reader
+    relating it to `Expr`, so a zero-glyph stage can resolve Boolean identity. -/
+def zeroGlyphStage : Stage.{0, 0} Bool :=
+  { glyphCount := 0, Expr := Bool, rep := id }
+
+theorem zero_glyph_stage_resolves_bool_identity :
+    Resolves (id : Bool → Bool) zeroGlyphStage :=
+  fun _ _ h => h
+
+/-- Three-way step classification for `(S, need, C)`.
+    Note: `eliminate` resolves with zero added glyphs (`g' = g + addedGlyphs`, `addedGlyphs = 0`)
+    and `LawfulLift.preservesPrior` preserves prior report separations; it cannot reduce the
+    glyph inventory or merge previously distinct reports. Erasure, folding, cancellation, or
+    collapse requires its own explicit contract (`OPEN`). -/
 inductive EvolutionStep {X : Type u} {Y : Type w}
     (S : Stage.{u, v} X) (need : X → Y) (C : ExtensionClass X Y S need) where
   | eliminate
@@ -779,12 +793,42 @@ theorem minimalLift_cost_unique {X : Type u} {Y : Type w}
   have h21 : k₂ ≤ l₁.addedGlyphs := min₂ S₁ l₁ ha₁ hr₁
   omega
 
+/-- Supplied sequence of stages and lawful lifts.
+    Boundary: `WitnessTower` does not attach demand, admissibility, resolution, minimality,
+    or productivity certificates (`EvolutionStep` carries those separately; connecting them
+    remains `OPEN`). -/
 structure WitnessTower (X : Type u) : Type (max u (v + 1)) where
   stage : Nat → Stage.{u, v} X
   liftAt : ∀ n, LawfulLift (stage n) (stage (n + 1))
 
 def glyphTally {X : Type u} (T : WitnessTower.{u, v} X) (n : Nat) : Nat :=
   (T.stage n).glyphCount
+
+/-- Boundary witness: a constant uninformative stage and identity lift inhabit `WitnessTower`
+    while failing to resolve `id : Bool → Bool` at every stage. -/
+def blindStage : Stage.{0, 0} Bool :=
+  { glyphCount := 0, Expr := Unit, rep := fun _ => () }
+
+def blindLift : LawfulLift blindStage blindStage where
+  addedGlyphs := 0
+  countLaw := rfl
+  glyphEmbed := id
+  glyphEmbed_inj := fun _ _ h => h
+  embed := id
+  retract := some
+  retract_iff := fun _ _ =>
+    ⟨fun h => (Option.some.inj h).symm, fun h => congrArg some h.symm⟩
+  zeroCost_surj := fun _ => Function.surjective_id
+  forget := id
+  forget_rep := fun _ => rfl
+
+def blindTower : WitnessTower.{0, 0} Bool :=
+  { stage := fun _ => blindStage, liftAt := fun _ => blindLift }
+
+theorem blind_tower_never_resolves (n : Nat) :
+    ¬ Resolves (id : Bool → Bool) (blindTower.stage n) := by
+  intro h
+  exact Bool.noConfusion (h false true rfl)
 
 theorem bounded_capacity_forces_obstruction {n : Nat} (rep : Fin (n + 1) → Fin n) :
     (∃ _ : Obstruction (ReportTask.mk rep id), True) ∧

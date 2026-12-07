@@ -21,8 +21,8 @@ class AtlasBindingsTests(unittest.TestCase):
     def test_live_repository_bindings_exact(self) -> None:
         summary = vab.verify_repository_bindings(GENESIS_DIR)
         self.assertEqual(summary["claims"], 48)
-        self.assertEqual(summary["theorems"], 251)
-        self.assertEqual(summary["audit_directives"], 251)
+        self.assertEqual(summary["theorems"], 255)
+        self.assertEqual(summary["audit_directives"], 255)
         self.assertEqual(summary["chunk_tests"], 16)
         self.assertEqual(summary["register_tokens"], 13)
 

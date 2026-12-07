@@ -15,8 +15,8 @@
 
 ## Lean 4 Formalization (`lean4/GenesisAtlas/`)
 
-- **Chapters 1–8:** `Ch01_GroundAndDiff.lean` (`32` theorems), `Ch02_FibersAndU1.lean` (`34`), `Ch03_SnMssnCapacity.lean` (`49`), `Ch04_HorizonAndEndogenous.lean` (`17`), `Ch05_ObstructionAndGluing.lean` (`36`), `Ch06_SignedBell.lean` (`15`), `Ch07_AuthTriadOpenTerms.lean` (`46`), and `Ch08_WdpInterface.lean` (`22`).
-- **Complete Footprint Census:** [lean4/GenesisAtlas/Audit_AllAxioms.lean](lean4/GenesisAtlas/Audit_AllAxioms.lean) (`251` `#print axioms` directives; `0 Classical.choice`, `0 sorryAx`, and `0` custom `axiom` declarations under pinned `v4.33.0`).
+- **Chapters 1–8 (`Ch01`–`Ch03` active core; `Ch04`–`Ch08` deferred scope):** `Ch01_GroundAndDiff.lean` (`33` theorems), `Ch02_FibersAndU1.lean` (`35`), `Ch03_SnMssnCapacity.lean` (`51`), `Ch04_HorizonAndEndogenous.lean` (`17`), `Ch05_ObstructionAndGluing.lean` (`36`), `Ch06_SignedBell.lean` (`15`), `Ch07_AuthTriadOpenTerms.lean` (`46`), and `Ch08_WdpInterface.lean` (`22`).
+- **Complete Footprint Census:** [lean4/GenesisAtlas/Audit_AllAxioms.lean](lean4/GenesisAtlas/Audit_AllAxioms.lean) (`255` `#print axioms` directives; `0 Classical.choice`, `0 sorryAx`, and `0` custom `axiom` declarations under pinned `v4.33.0`).
 
 ## Executable Controls, Grammar Helper & Verifiers (`code/`)
 
@@ -39,7 +39,7 @@
 
 ## Claim Hygiene Summary
 
-1. **What it supports:** Unified `34`-file steady-state layout under `atlas/papers/000_genesis/`, compiling `251` public Lean 4 theorems (`0 Classical.choice`, `0 sorryAx`, `0` custom `axiom`s under pinned `v4.33.0`), `48/48` claim bindings, `18/18` Atlas unit tests, and preserved EBNF helper [check_grammars.py](code/grammar/check_grammars.py).
-2. **What it does not support:** Discharging any of the `13` typed `.openObligation` frontier items, Hilbert/Tsirelson attainment in Chapter 6, CH11 Lean credit for `(0, 6, 4)`, or `TFQ-0581` ceiling capacity.
-3. **Narrowest defensible claim:** On their stated `Terms`, this package indexes and verifies the recomposed `8`-chapter Genesis-to-WDP spine (`251` Lean theorems and `18` Python unit tests) while keeping every retired legacy file hash-pinned at `10f3346a48` in [docs/provenance_crosswalk.tsv](docs/provenance_crosswalk.tsv).
+1. **What it supports:** Unified `34`-file steady-state layout under `atlas/papers/000_genesis/`, compiling `255` public Lean 4 theorems (`0 Classical.choice`, `0 sorryAx`, `0` custom `axiom`s under pinned `v4.33.0`), `48/48` claim bindings, `18/18` Atlas unit tests, and preserved EBNF helper [check_grammars.py](code/grammar/check_grammars.py).
+2. **What it does not support:** Discharging any of the `13` typed `.openObligation` frontier items, the `ANA-000` admission/folding contract, Hilbert/Tsirelson attainment in Chapter 6, CH11 Lean credit for `(0, 6, 4)`, or `TFQ-0581` ceiling capacity.
+3. **Narrowest defensible claim:** On their stated `Terms`, this package indexes and verifies the recomposed `8`-chapter Genesis-to-WDP spine (`255` Lean theorems — `Ch01`–`Ch03` active core with explicit boundary witnesses, `Ch04`–`Ch08` deferred scope — and `18` Python unit tests) while keeping every retired legacy file hash-pinned at `10f3346a48` in [docs/provenance_crosswalk.tsv](docs/provenance_crosswalk.tsv).
 4. **Next test needed:** Run `verify_lean4_atlas.py --also-v435`, `verify_atlas_bindings.py`, `unittest`, and `verify_chunk0_custody.py --check-callers` whenever any file under `atlas/papers/000_genesis/` changes.
