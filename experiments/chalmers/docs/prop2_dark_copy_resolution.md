@@ -32,8 +32,6 @@ The mechanized theorems check trace invariance on declared product terms and ide
 
 ---
 
-A phase hidden from a bystander can still affect a participant’s later measurement. Gemini Carbon’s four-phase example makes this operational difference explicit and shows why it leaves the constitutive-presence question open. [Phase records and the disturbance test](phase_records.md)
-
 ## 3. Systematic Evaluation of Non-Constitutive Candidate Escapes
 
 | Candidate Escape Route | Lean `4.33.0` & Python Result | Countermodel / Premise Gap (`(task, comparison class, cost)`) |

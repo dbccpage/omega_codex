@@ -1,4 +1,8 @@
 {
+  "AuthorityEffect": "None",
+  "status": "PASS",
+  "exit_code": 0,
+  "command": "python experiments/chalmers/code/python/check_unified_package.py --lean-module experiments/chalmers/lean4/review/PhaseRecords.lean",
   "lean_version": {
     "version": "4.33.0",
     "commit": "d8b18978322de05a8f3dba51ef03cf5461676c17"
@@ -13,8 +17,33 @@
     {
       "path": "experiments/chalmers/lean4/review/PhaseRecords.lean",
       "namespace": "Chalmers.PhaseRecords",
-      "sha256": "00bb7410c73fcab70071057362f25782e1fff16ef54378c80ab6c273d9b72f9c",
+      "sha256": "368296daadac1cefb845ffaa02db5e7450e0287043becc9a2f399843235f9cf2",
       "theorem_count": 5
     }
-  ]
+  ],
+  "chalmers_core_sha256": "a69ba30fc986f7e219cbf32232e0327bd7990fd5eaa93ba367635fb5d5577b72",
+  "theorem_axioms": {
+    "Chalmers.PhaseRecords.undisturbed_pointer": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Chalmers.PhaseRecords.mid_marginals": [],
+    "Chalmers.PhaseRecords.phase_and_path_records": [],
+    "Chalmers.PhaseRecords.fixed_axes_separate": [],
+    "Chalmers.PhaseRecords.x_alone_collides": []
+  },
+  "negative_control_identity_mark": {
+    "mutation": "replace `def mark (\u03c8 : State) : State := fun q w b => \u03c8 q w (Bool.xor b w)` with `def mark (\u03c8 : State) : State := \u03c8`",
+    "lean_exit_code": 1,
+    "rejected_as_expected": true,
+    "first_error_line": "PhaseRecordsMutant.lean:246:27: error: Application type mismatch: The argument"
+  },
+  "clock_rational_check": {
+    "moving_arm_proper_time": "32",
+    "resting_unit_lapse_proper_time": "40",
+    "resting_varied_lapse_proper_time": "25",
+    "moving_minus_resting_unit_lapse": "-8",
+    "moving_minus_resting_varied_lapse": "7",
+    "static_boost_difference": "95/512"
+  }
 }

@@ -1,6 +1,8 @@
 import Init
 import ChalmersCore
 
+set_option autoImplicit false
+
 /-!
 Exact phase and path records for the four Bell preparations in Gemini Carbon's
 Chalmers proposal. Vectors omit the common normalization factor. The apparatus
