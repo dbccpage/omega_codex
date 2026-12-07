@@ -2,6 +2,8 @@
 
 <!-- markdownlint-configure-file { "MD013": false } -->
 
+The prompt archive that used to sit at `atlas/archive/000_genesis` is now a short reading set for ANA-000, S(n), and MSS-N: [reading order](atlas/archive/000_genesis/README.md). The rounds and seed prompts remain at commit `1bdb89977d6b9c05ac2942b101346630e58d1f88`.
+
 ## Read from U0 toward the cosmos
 
 Start with the fold-and-swap exercise, then follow the worked chapters. Each starts with a prediction, gives the terms for checking it, and names what the result is enough to establish. The filing and grip chapters supply the examples that the later chapters build on.
