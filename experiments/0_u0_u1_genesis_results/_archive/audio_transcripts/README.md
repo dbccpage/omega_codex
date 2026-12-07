@@ -1,4 +1,4 @@
-# `0_jeremys_insanity/audio/` — Verbatim Transcripts of External Audio Tracks
+# `_archive/audio_transcripts/` — Verbatim Transcripts of External Audio Tracks
 
 > **Custody & Authority (`AuthorityEffect: None`):** These four files are verbatim Markdown transcripts of generated two-host audio discussions (`uploaded_media_*.m4a`, omitted from Git as binary media blobs) uploaded during this session. Spoken phrasing inside `## Verbatim Transcript` is preserved faithfully as heard; the transcripts carry no operational authority and do not supersede repository code, Lean 4 formalizations, or DAG claims.
 

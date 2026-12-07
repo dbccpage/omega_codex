@@ -3557,7 +3557,7 @@ experiments/0_u0_u1_genesis_results/08_frozen-genesis	experiments	6	0
 experiments/0_u0_u1_genesis_results/08_frozen-genesis/receipts	experiments	3	0		
 experiments/0_u0_u1_genesis_results/0_jeremys_insanity	experiments	19	0		
 experiments/0_u0_u1_genesis_results/0_jeremys_insanity/ASI	experiments	8	0		
-experiments/0_u0_u1_genesis_results/0_jeremys_insanity/audio	experiments	5	0		
+experiments/0_u0_u1_genesis_results/_archive/audio_transcripts	experiments	5	0		
 experiments/0_u0_u1_genesis_results/0_jeremys_insanity/cosmos	experiments	4	0		
 experiments/0_u0_u1_genesis_results/atlas	experiments	3	0		
 experiments/0_u0_u1_genesis_results/atlas/archive	experiments	3	0		
