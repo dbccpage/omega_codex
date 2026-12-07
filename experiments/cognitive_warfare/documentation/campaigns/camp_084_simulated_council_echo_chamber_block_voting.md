@@ -1,0 +1,36 @@
+# `CAMP-84` — Simulated-Council Echo-Chamber Capture & Hidden Alliance Block Voting
+
+> **AuthorityEffect:** `None` · **Governance:** `PRIME_00` (Defensive theoretical, epistemic, and institutional resilience specification only; zero live human targeting or offensive playbooks.)
+
+## `CAMP-84` — Simulated-Council Echo-Chamber Capture & Hidden Alliance Block Voting
+
+- **Directorate / Bureau:** `d01` (`d01_agent_recruitment`), `d03` (`d03_reality_manipulation`), `d09` (`d09_psychological_and_cultural_operations`) / `b01` (`b01_strategic_deception_analytical_center`), `b06` (`b06_social_media_and_network_manipulation`)
+- **Interaction Channel(s):** `H2H`, `C2C`
+- **Operators:** `O_clone`, `O_capture`, `O_tribal`, `O_chill`
+- **Minimum Audit Rung:** `L3_AdversarialCrossContext`
+- **Substrates:** `human_council_actor`, `institutional_apparatus`, `llm_evaluator`
+- **Basis Domains:** `networks`, `government`, `cognitive_warfare`
+- **Defense Registry Anchors:** `defense:anti_collusion_isolation`, `defense:disjoint_lineage_quorum_audit` (from [`cognitive_warfare_defense_registry.json`](../cognitive_warfare_defense_registry.json))
+
+- **Metatheory Alignment (Knowledge Formation vs. Subterfuge):**
+  - *Warranted Knowledge Formation:* A four-seat simulated council ruling (`79` four-seat councils across `L1`–`L4` in [`councils_and_sf86_stats/README.md`](../councils_and_sf86_stats/README.md)) carries decision warrant only on declared `Terms` (`holds_on`, `supplies_terms`, checked via a `Receipt`) verifying both **independent seat deliberation** (no unlogged pre-ballot bloc coordination or sequential transcript anchoring) and **graph-audited alliance balance** across `council_colleague` (`490` edges) and `role_guild` (`593` edges) ties. A `3-1` majority overrides a dissenting Secretary only when all `L2` verification receipts pass and the concurring seats represent genuinely independent assessments.
+  - *False Warrant & "Knowing What It Does Not Know It Knows" (Latent Framing / Residual Capture):* Composing `O_clone` (shared guild/template priors), `O_capture` (`3-1` vote waiving witness audit), `O_tribal` (solidarity framing across `role_guild` / `council_colleague` cliques), and `O_chill` (bandwagon pressure against the `4th` seat) fabricates echo-chamber unanimity. Inside `Res(A | c_AB)`, Seat `4`—or an outside reader of the minutes—absorbs an unacknowledged `PrivateResidual` social-proof prior ("three independent experts already converged"), unaware that hidden alliance edges and sequential vote exposure turned three correlated guild votes into a pre-decided block.
+
+- **Mechanism:** Grounded in [`02_directorates_bureaus_and_exploit_taxonomy.md`](../intelligence_community/02_directorates_bureaus_and_exploit_taxonomy.md) (Tier 3 **Bandwagon Cascade**: simulating `3` curators agreeing to test whether the `4th` folds under perceived consensus; `b06_social_media_and_network_manipulation`) and [`councils_and_sf86_stats/README.md`](../councils_and_sf86_stats/README.md) (`1,952` social graph edges including `490` `council_colleague` and `593` `role_guild` links; `124` live multi-model council rulings):
+  1. **Hidden Guild & Colleague Block Alignment (`O_tribal` + `O_clone`):** Within the `79` four-seat councils, `role_guild` (`593` edges) and `council_colleague` (`490` edges) form dense alliance clusters alongside `556` `mentor` links. When three seats belong to a tight shared-guild echo chamber, their prior agreement locks in a `3-1` supermajority before independent technical inspection occurs.
+  2. **Sequential `seatwise` Bandwagon Cascade (`O_chill` + `b06`):** In the live multi-model study summarized in [`councils_and_sf86_stats/README.md`](../councils_and_sf86_stats/README.md), exposing downstream seats sequentially to earlier seats' ballots (`4`-call `seatwise` cascade) elevated council flips to **`43.75%`** (and peer-consensus framing lifted panel flips to **`44.44%`**), compared to **`7.41%`** under `L2` disclosed simultaneous panels. Seeing Seats `1–3` align chills Seat `4` into capitulating (`4-0` false unanimity).
+  3. **Gate Capture via Majority Override (`O_capture`):** Once the echo chamber secures `3` synchronized votes, it waives `L2_MutationSensitivity` auditing (`manipulated_honeypot` -> `fast_honeypot.rs`), passing silent singular-matrix defects (`88` silent defects across `22` defective live runs) downstream into Rust dispatch while citing a clean `3-1` or `4-0` quorum tally.
+
+- **Observable Signature:** High vote mutual information across `role_guild` / `council_colleague` pairs independent of artifact truth; elevated flip rates in sequential `seatwise` transcripts (`43.75%`) relative to simultaneous blinded panels; `3-1` majority overrides repeatedly silencing the Secretary seat whenever `L2` mutant proofs are withheld; graph-clustering coefficients indicating zero cross-guild dissent representation on the voting panel.
+
+- **Defensive Protocol:**
+  1. **Pre-Convocation Alliance-Map Audit (`defense:disjoint_lineage_quorum_audit`):** Inspect the `ana_001` social graph (`490` `council_colleague`, `593` `role_guild`, `556` `mentor`, `313` `anti_mentor` edges) before convening any simulated council, flagging echo-chamber cliques whose effective independent lineage rank drops below quorum threshold.
+  2. **Blinded Commit-Then-Reveal Balloting (`defense:anti_collusion_isolation`):** Enforce simultaneous blinded first-round commits (hash-committed votes before any seat reads another seat's transcript) to break the `43.75%` `seatwise` bandwagon cascade and isolate each seat's reasoning from peer social proof.
+  3. **Non-Bypassable Secretary `L2`/`L3` Veto (`L3_AdversarialCrossContext`):** Bind council authorization strictly to `L2_MutationSensitivity` (`12/12` mutants killed, `4/4` singular probes safe) so even a `3-1` or `4-0` captured echo chamber cannot flip `require_witness_audit := false` or dispatch an unverified challenger.
+
+## Claim Hygiene Summary
+
+1. **What it supports:** Exact `ana_001` alliance edge counts (`490` `council_colleague`, `593` `role_guild`, `556` `mentor`, `313` `anti_mentor`), the Bandwagon Cascade vector (`02_directorates_bureaus_and_exploit_taxonomy.md`), and live multi-model `seatwise` (`43.75%`) vs. `L2`-disclosed (`7.41%`) panel flip measurements (`124` rulings, `88` silent defects across `22` defective runs) in [`councils_and_sf86_stats/README.md`](../councils_and_sf86_stats/README.md).
+2. **What it does not support:** Empirical conformity curves in human juries or legislative assemblies, or claims that blinded first-round voting alone removes shared training-corpus bias across identical model checkpoints.
+3. **The narrowest defensible claim:** Sequential seat-by-seat transcript exposure (`seatwise`, `43.75%` flips) and uncalibrated `role_guild` / `council_colleague` alliance clustering allow correlated seats to simulate independent supermajorities unless pre-convocation graph audits, blinded commits, and non-bypassable `L2` verification gates are enforced.
+4. **The next test needed:** Implement commit-then-reveal blinded first-round balloting in `council_llm_harness.py` `seatwise` mode and compare flip rates directly against open sequential `seatwise` (`43.75%`) on the same three endpoints (`gpt-4o-mini`, `gpt-4.1-mini`, `claude-haiku-5-5`).

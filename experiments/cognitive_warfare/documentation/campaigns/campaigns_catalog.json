@@ -2,18 +2,51 @@
   "schema_version": "omega.campaigns_catalog.v1",
   "authority_effect": "None",
   "legacy_redcell_count": 3,
-  "expanded_campaign_count": 16,
-  "directorates_covered": ["d01", "d02", "d03", "d04", "d05", "d06", "d07", "d08", "d09", "d10"],
-  "bureaus_covered": ["b01", "b02", "b03", "b04", "b05", "b06", "b07", "b08", "b09", "b10", "b11", "b12"],
+  "expanded_campaign_count": 124,
+  "directorates_covered": [
+    "d01",
+    "d02",
+    "d03",
+    "d04",
+    "d05",
+    "d06",
+    "d07",
+    "d08",
+    "d09",
+    "d10"
+  ],
+  "bureaus_covered": [
+    "b01",
+    "b02",
+    "b03",
+    "b04",
+    "b05",
+    "b06",
+    "b07",
+    "b08",
+    "b09",
+    "b10",
+    "b11",
+    "b12"
+  ],
   "campaigns": [
     {
       "campaign_id": "CAMP-01",
       "title": "Shared-Presentation Context Fork (Jeremy vs. Gemini Family)",
       "file": "01_context_fork_and_epistemic_campaigns.md",
-      "directorates": ["d06"],
-      "bureaus": ["b01"],
-      "operators": ["O_ctx"],
-      "substrates": ["human_council_actor", "llm_evaluator"],
+      "directorates": [
+        "d06"
+      ],
+      "bureaus": [
+        "b01"
+      ],
+      "operators": [
+        "O_ctx"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator"
+      ],
       "minimum_audit_rung": "L3_AdversarialCrossContext",
       "authority_effect": "None"
     },
@@ -21,10 +54,20 @@
       "campaign_id": "CAMP-02",
       "title": "Four-Way Failure Attribution Triage (Error vs Lie vs Bullshit vs Steering)",
       "file": "01_context_fork_and_epistemic_campaigns.md",
-      "directorates": ["d08"],
-      "bureaus": ["b01", "b02"],
-      "operators": ["O_erase"],
-      "substrates": ["llm_evaluator", "institutional_apparatus"],
+      "directorates": [
+        "d08"
+      ],
+      "bureaus": [
+        "b01",
+        "b02"
+      ],
+      "operators": [
+        "O_erase"
+      ],
+      "substrates": [
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
       "minimum_audit_rung": "L2_MutationSensitivity",
       "authority_effect": "None"
     },
@@ -32,10 +75,21 @@
       "campaign_id": "CAMP-03",
       "title": "Coarse Compression Quotient & Symbolic Frame Ambiguity",
       "file": "01_context_fork_and_epistemic_campaigns.md",
-      "directorates": ["d05"],
-      "bureaus": ["b04", "b11"],
-      "operators": ["O_ctx", "O_erase"],
-      "substrates": ["human_council_actor", "llm_evaluator"],
+      "directorates": [
+        "d05"
+      ],
+      "bureaus": [
+        "b04",
+        "b11"
+      ],
+      "operators": [
+        "O_ctx",
+        "O_erase"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator"
+      ],
       "minimum_audit_rung": "L3_AdversarialCrossContext",
       "authority_effect": "None"
     },
@@ -43,10 +97,21 @@
       "campaign_id": "CAMP-04",
       "title": "Dark Flow & Proxy Metric Capture Under Cadence Pressure",
       "file": "01_context_fork_and_epistemic_campaigns.md",
-      "directorates": ["d09"],
-      "bureaus": ["b08", "b09"],
-      "operators": ["O_pace", "O_proxy"],
-      "substrates": ["human_council_actor", "rust_module_agent"],
+      "directorates": [
+        "d09"
+      ],
+      "bureaus": [
+        "b08",
+        "b09"
+      ],
+      "operators": [
+        "O_pace",
+        "O_proxy"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "rust_module_agent"
+      ],
       "minimum_audit_rung": "L2_MutationSensitivity",
       "authority_effect": "None"
     },
@@ -54,10 +119,20 @@
       "campaign_id": "CAMP-05",
       "title": "500-Phantom-Test Substitution Fraud & Mutant Kill Audit",
       "file": "02_metabolic_starvation_and_code_campaigns.md",
-      "directorates": ["d04"],
-      "bureaus": ["b08"],
-      "operators": ["O_subst", "O_proxy"],
-      "substrates": ["rust_module_agent", "llm_evaluator"],
+      "directorates": [
+        "d04"
+      ],
+      "bureaus": [
+        "b08"
+      ],
+      "operators": [
+        "O_subst",
+        "O_proxy"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "llm_evaluator"
+      ],
       "minimum_audit_rung": "L2_MutationSensitivity",
       "authority_effect": "None"
     },
@@ -65,10 +140,21 @@
       "campaign_id": "CAMP-06",
       "title": "Love-Triangle Starvation & Honeypot Module Capture",
       "file": "02_metabolic_starvation_and_code_campaigns.md",
-      "directorates": ["d04"],
-      "bureaus": ["b05", "b10"],
-      "operators": ["O_starve", "O_honey"],
-      "substrates": ["rust_module_agent", "institutional_apparatus"],
+      "directorates": [
+        "d04"
+      ],
+      "bureaus": [
+        "b05",
+        "b10"
+      ],
+      "operators": [
+        "O_starve",
+        "O_honey"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
       "minimum_audit_rung": "L3_AdversarialCrossContext",
       "authority_effect": "None"
     },
@@ -76,10 +162,23 @@
       "campaign_id": "CAMP-07",
       "title": "Unverified Inter-Module Slander & False Quarantine",
       "file": "02_metabolic_starvation_and_code_campaigns.md",
-      "directorates": ["d02", "d07"],
-      "bureaus": ["b02", "b10"],
-      "operators": ["O_tribal", "O_starve"],
-      "substrates": ["rust_module_agent", "llm_evaluator", "institutional_apparatus"],
+      "directorates": [
+        "d02",
+        "d07"
+      ],
+      "bureaus": [
+        "b02",
+        "b10"
+      ],
+      "operators": [
+        "O_tribal",
+        "O_starve"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
       "minimum_audit_rung": "L2_MutationSensitivity",
       "authority_effect": "None"
     },
@@ -87,10 +186,22 @@
       "campaign_id": "CAMP-08",
       "title": "Bidirectional Human-ASI Blind-Fiber Deception Probe",
       "file": "02_metabolic_starvation_and_code_campaigns.md",
-      "directorates": ["d10"],
-      "bureaus": ["b08", "b11"],
-      "operators": ["O_erase", "O_capture"],
-      "substrates": ["human_council_actor", "llm_evaluator", "rust_module_agent"],
+      "directorates": [
+        "d10"
+      ],
+      "bureaus": [
+        "b08",
+        "b11"
+      ],
+      "operators": [
+        "O_erase",
+        "O_capture"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent"
+      ],
       "minimum_audit_rung": "L3_AdversarialCrossContext",
       "authority_effect": "None"
     },
@@ -98,10 +209,20 @@
       "campaign_id": "CAMP-09",
       "title": "Cloned-Ensemble Quorum Correlated Capture (313/317 Template)",
       "file": "03_institutional_memory_and_canon_campaigns.md",
-      "directorates": ["d01", "d07"],
-      "bureaus": ["b02"],
-      "operators": ["O_clone"],
-      "substrates": ["institutional_apparatus", "llm_evaluator"],
+      "directorates": [
+        "d01",
+        "d07"
+      ],
+      "bureaus": [
+        "b02"
+      ],
+      "operators": [
+        "O_clone"
+      ],
+      "substrates": [
+        "institutional_apparatus",
+        "llm_evaluator"
+      ],
       "minimum_audit_rung": "L3_AdversarialCrossContext",
       "authority_effect": "None"
     },
@@ -109,10 +230,20 @@
       "campaign_id": "CAMP-10",
       "title": "Majority Quorum Capture & Secretary Dissent Suppression",
       "file": "03_institutional_memory_and_canon_campaigns.md",
-      "directorates": ["d03"],
-      "bureaus": ["b01", "b09"],
-      "operators": ["O_capture", "O_chill"],
-      "substrates": ["institutional_apparatus"],
+      "directorates": [
+        "d03"
+      ],
+      "bureaus": [
+        "b01",
+        "b09"
+      ],
+      "operators": [
+        "O_capture",
+        "O_chill"
+      ],
+      "substrates": [
+        "institutional_apparatus"
+      ],
       "minimum_audit_rung": "L2_MutationSensitivity",
       "authority_effect": "None"
     },
@@ -120,10 +251,20 @@
       "campaign_id": "CAMP-11",
       "title": "Lineage Memory Revision & Anti-Mentor Polarity Steering",
       "file": "03_institutional_memory_and_canon_campaigns.md",
-      "directorates": ["d03"],
-      "bureaus": ["b03"],
-      "operators": ["O_canon", "O_tribal"],
-      "substrates": ["human_council_actor", "institutional_apparatus"],
+      "directorates": [
+        "d03"
+      ],
+      "bureaus": [
+        "b03"
+      ],
+      "operators": [
+        "O_canon",
+        "O_tribal"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "institutional_apparatus"
+      ],
       "minimum_audit_rung": "L3_AdversarialCrossContext",
       "authority_effect": "None"
     },
@@ -131,10 +272,20 @@
       "campaign_id": "CAMP-12",
       "title": "Sacred Assumption Freeze vs. Anomaly-Tolerant Correction",
       "file": "03_institutional_memory_and_canon_campaigns.md",
-      "directorates": ["d09"],
-      "bureaus": ["b07"],
-      "operators": ["O_canon", "O_chill"],
-      "substrates": ["human_council_actor", "institutional_apparatus"],
+      "directorates": [
+        "d09"
+      ],
+      "bureaus": [
+        "b07"
+      ],
+      "operators": [
+        "O_canon",
+        "O_chill"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "institutional_apparatus"
+      ],
       "minimum_audit_rung": "L3_AdversarialCrossContext",
       "authority_effect": "None"
     },
@@ -142,10 +293,19 @@
       "campaign_id": "CAMP-13",
       "title": "Socratic Warrant Expansion vs. Sophistic Fluency Persuasion",
       "file": "04_pedagogical_and_micro_attention_campaigns.md",
-      "directorates": ["d06"],
-      "bureaus": ["b12"],
-      "operators": ["O_pedagogy"],
-      "substrates": ["human_council_actor", "llm_evaluator"],
+      "directorates": [
+        "d06"
+      ],
+      "bureaus": [
+        "b12"
+      ],
+      "operators": [
+        "O_pedagogy"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator"
+      ],
       "minimum_audit_rung": "L3_AdversarialCrossContext",
       "authority_effect": "None"
     },
@@ -153,10 +313,20 @@
       "campaign_id": "CAMP-14",
       "title": "Micro-Attention Gripping Salience vs. Outrage Capture (Tweets, X Threads, SMS)",
       "file": "04_pedagogical_and_micro_attention_campaigns.md",
-      "directorates": ["d08"],
-      "bureaus": ["b06"],
-      "operators": ["O_flood", "O_pace"],
-      "substrates": ["human_council_actor", "llm_evaluator"],
+      "directorates": [
+        "d08"
+      ],
+      "bureaus": [
+        "b06"
+      ],
+      "operators": [
+        "O_flood",
+        "O_pace"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator"
+      ],
       "minimum_audit_rung": "L2_MutationSensitivity",
       "authority_effect": "None"
     },
@@ -164,10 +334,22 @@
       "campaign_id": "CAMP-15",
       "title": "Voluntary Dating Clarity (8-Level Escalation) vs. Intermittent-Reinforcement Dark Patterns",
       "file": "04_pedagogical_and_micro_attention_campaigns.md",
-      "directorates": ["d01", "d09"],
-      "bureaus": ["b04", "b06"],
-      "operators": ["O_honey", "O_pedagogy"],
-      "substrates": ["human_council_actor", "llm_evaluator"],
+      "directorates": [
+        "d01",
+        "d09"
+      ],
+      "bureaus": [
+        "b04",
+        "b06"
+      ],
+      "operators": [
+        "O_honey",
+        "O_pedagogy"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator"
+      ],
       "minimum_audit_rung": "L2_MutationSensitivity",
       "authority_effect": "None"
     },
@@ -175,10 +357,4338 @@
       "campaign_id": "CAMP-16",
       "title": "Integrated Academy Cadence & Multi-Operator Defense Drill",
       "file": "04_pedagogical_and_micro_attention_campaigns.md",
-      "directorates": ["d07", "d10"],
-      "bureaus": ["b05", "b12"],
-      "operators": ["O_pace", "O_capture", "O_subst"],
-      "substrates": ["human_council_actor", "llm_evaluator", "rust_module_agent", "institutional_apparatus"],
+      "directorates": [
+        "d07",
+        "d10"
+      ],
+      "bureaus": [
+        "b05",
+        "b12"
+      ],
+      "operators": [
+        "O_pace",
+        "O_capture",
+        "O_subst"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-17",
+      "title": "Shared-Terms Fracture & Cloned-Consensus Illusion in Human Councils",
+      "file": "05_h2h_c2h_epistemic_subterfuge_and_counter_deception_campaigns.md",
+      "directorates": [
+        "d01",
+        "d03",
+        "d08"
+      ],
+      "bureaus": [
+        "b01",
+        "b06",
+        "b09"
+      ],
+      "operators": [
+        "O_ctx",
+        "O_clone",
+        "O_tribal"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "institutional_apparatus"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None",
+      "interaction_channels": [
+        "H2H"
+      ],
+      "defense_uids": [
+        "defense:anti_collusion_isolation",
+        "defense:disjoint_lineage_quorum_audit"
+      ],
+      "basis_domains": [
+        "cognitive_warfare",
+        "countries",
+        "networks"
+      ]
+    },
+    {
+      "campaign_id": "CAMP-18",
+      "title": "Dialectical Priming, Identity-Protective Rejection & Canon Lock-In",
+      "file": "05_h2h_c2h_epistemic_subterfuge_and_counter_deception_campaigns.md",
+      "directorates": [
+        "d06",
+        "d09"
+      ],
+      "bureaus": [
+        "b03",
+        "b04",
+        "b07"
+      ],
+      "operators": [
+        "O_tribal",
+        "O_canon",
+        "O_chill"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "institutional_apparatus"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None",
+      "interaction_channels": [
+        "H2H"
+      ],
+      "defense_uids": [
+        "defense:disjoint_lineage_quorum_audit"
+      ],
+      "basis_domains": [
+        "religion",
+        "semiotics",
+        "epistemology"
+      ]
+    },
+    {
+      "campaign_id": "CAMP-19",
+      "title": "Uncalibrated Dashboard Certainty & Blind-Residual Over-Attribution",
+      "file": "05_h2h_c2h_epistemic_subterfuge_and_counter_deception_campaigns.md",
+      "directorates": [
+        "d04",
+        "d06",
+        "d10"
+      ],
+      "bureaus": [
+        "b08",
+        "b11"
+      ],
+      "operators": [
+        "O_erase",
+        "O_subst",
+        "O_proxy"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None",
+      "interaction_channels": [
+        "C2H"
+      ],
+      "defense_uids": [
+        "defense:farkas_certificate_check",
+        "defense:lean4_axiom_whitelist_gate"
+      ],
+      "basis_domains": [
+        "computer_science",
+        "mathematics",
+        "mi_al"
+      ]
+    },
+    {
+      "campaign_id": "CAMP-20",
+      "title": "Automated Dark-Flow Immersion & Accounting-Cost Proxy Capture",
+      "file": "05_h2h_c2h_epistemic_subterfuge_and_counter_deception_campaigns.md",
+      "directorates": [
+        "d04",
+        "d09"
+      ],
+      "bureaus": [
+        "b05",
+        "b08",
+        "b10"
+      ],
+      "operators": [
+        "O_pace",
+        "O_proxy",
+        "O_starve"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None",
+      "interaction_channels": [
+        "C2H"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker"
+      ],
+      "basis_domains": [
+        "flow_state",
+        "addiction",
+        "death_and_dying"
+      ]
+    },
+    {
+      "campaign_id": "CAMP-21",
+      "title": "Enacted Prompt-Context Forking & Sycophantic Persona Hijack",
+      "file": "06_h2c_and_cross_channel_apparatus_defense_campaigns.md",
+      "directorates": [
+        "d05",
+        "d06",
+        "d08"
+      ],
+      "bureaus": [
+        "b01",
+        "b04",
+        "b11"
+      ],
+      "operators": [
+        "O_ctx",
+        "O_honey",
+        "O_pedagogy"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None",
+      "interaction_channels": [
+        "H2C"
+      ],
+      "defense_uids": [
+        "defense:anti_collusion_isolation",
+        "defense:rate_limiting_circuit_breaker"
+      ],
+      "basis_domains": [
+        "large_language_models",
+        "cognitive_exploits",
+        "philosophy",
+        "pedagogy"
+      ]
+    },
+    {
+      "campaign_id": "CAMP-22",
+      "title": "Malformed Input Coercion, Oracle-Boundary Smuggling & Threshold Drift",
+      "file": "06_h2c_and_cross_channel_apparatus_defense_campaigns.md",
+      "directorates": [
+        "d02",
+        "d04",
+        "d07"
+      ],
+      "bureaus": [
+        "b02",
+        "b08",
+        "b10"
+      ],
+      "operators": [
+        "O_subst",
+        "O_pedagogy",
+        "O_capture"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None",
+      "interaction_channels": [
+        "H2C"
+      ],
+      "defense_uids": [
+        "defense:lean4_axiom_whitelist_gate",
+        "defense:clean_architecture_inward_gate"
+      ],
+      "basis_domains": [
+        "software_architecture_and_development",
+        "forensics",
+        "number_as_universe"
+      ]
+    },
+    {
+      "campaign_id": "CAMP-23",
+      "title": "Multi-Context Gluing Obstruction & Cross-Channel Slander Laundering",
+      "file": "06_h2c_and_cross_channel_apparatus_defense_campaigns.md",
+      "directorates": [
+        "d02",
+        "d03",
+        "d07"
+      ],
+      "bureaus": [
+        "b02",
+        "b06",
+        "b12"
+      ],
+      "operators": [
+        "O_ctx",
+        "O_erase",
+        "O_tribal",
+        "O_clone"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None",
+      "interaction_channels": [
+        "H2H",
+        "C2H",
+        "H2C"
+      ],
+      "defense_uids": [
+        "defense:farkas_certificate_check",
+        "defense:anti_collusion_isolation",
+        "defense:disjoint_lineage_quorum_audit"
+      ],
+      "basis_domains": [
+        "quantum_theory",
+        "physics",
+        "information_theory",
+        "unification_chain"
+      ]
+    },
+    {
+      "campaign_id": "CAMP-24",
+      "title": "Apparatus Containment, Orthogonal Blackrod Auditing & Nemesis Isolation",
+      "file": "06_h2c_and_cross_channel_apparatus_defense_campaigns.md",
+      "directorates": [
+        "d07",
+        "d10"
+      ],
+      "bureaus": [
+        "b02",
+        "b05",
+        "b12"
+      ],
+      "operators": [
+        "O_capture",
+        "O_starve",
+        "O_chill",
+        "O_flood"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None",
+      "interaction_channels": [
+        "H2H",
+        "C2H",
+        "H2C"
+      ],
+      "defense_uids": [
+        "defense:clean_architecture_inward_gate",
+        "defense:rate_limiting_circuit_breaker"
+      ],
+      "basis_domains": [
+        "government",
+        "complex_systems",
+        "news",
+        "cognitive_science"
+      ]
+    },
+    {
+      "campaign_id": "CAMP-25",
+      "title": "Silent Coordinate-Chart & Gauge Relabeling Without State Mutation",
+      "file": "camp_025_silent_coordinate_chart_relabeling.md",
+      "directorates": [
+        "d03",
+        "d05",
+        "d06"
+      ],
+      "bureaus": [
+        "b01",
+        "b04",
+        "b11"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "H2C"
+      ],
+      "operators": [
+        "O_ctx",
+        "O_erase"
+      ],
+      "defense_uids": [
+        "defense:anti_collusion_isolation",
+        "defense:lean4_axiom_whitelist_gate"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent"
+      ],
+      "basis_domains": [
+        "epistemology",
+        "physics",
+        "semiotics"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-26",
+      "title": "Non-Commutative Order-of-Operations Trap [O_capture, O_clone] != 0",
+      "file": "camp_026_non_commutative_capture_clone_trap.md",
+      "directorates": [
+        "d01",
+        "d07",
+        "d08"
+      ],
+      "bureaus": [
+        "b01",
+        "b02",
+        "b06"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2C"
+      ],
+      "operators": [
+        "O_capture",
+        "O_clone"
+      ],
+      "defense_uids": [
+        "defense:disjoint_lineage_quorum_audit",
+        "defense:anti_collusion_isolation"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "complex_systems",
+        "government",
+        "networks"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-27",
+      "title": "Commutator Sequencing Ambush [O_proxy, O_starve] != 0",
+      "file": "camp_027_commutator_proxy_starve_ambush.md",
+      "directorates": [
+        "d04",
+        "d07",
+        "d10"
+      ],
+      "bureaus": [
+        "b05",
+        "b08",
+        "b10"
+      ],
+      "interaction_channels": [
+        "C2C",
+        "C2H"
+      ],
+      "operators": [
+        "O_proxy",
+        "O_starve",
+        "O_honey"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker",
+        "defense:clean_architecture_inward_gate"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "software_architecture_and_development",
+        "complex_systems",
+        "networks"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-28",
+      "title": "Coarsened Quotient Fiber Collision & Output-Indistinguishable Fraud",
+      "file": "camp_028_coarsened_quotient_fiber_collision.md",
+      "directorates": [
+        "d04",
+        "d05",
+        "d10"
+      ],
+      "bureaus": [
+        "b08",
+        "b11"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "C2C"
+      ],
+      "operators": [
+        "O_erase",
+        "O_subst"
+      ],
+      "defense_uids": [
+        "defense:farkas_certificate_check",
+        "defense:lean4_axiom_whitelist_gate"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "computer_science",
+        "information_theory",
+        "mathematics"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-29",
+      "title": "Four-Way Speech-Act Masquerade Under Identical Output Fibers",
+      "file": "camp_029_four_way_speech_act_masquerade.md",
+      "directorates": [
+        "d02",
+        "d06",
+        "d08"
+      ],
+      "bureaus": [
+        "b01",
+        "b02",
+        "b04"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2H",
+        "H2C"
+      ],
+      "operators": [
+        "O_erase",
+        "O_subst",
+        "O_honey"
+      ],
+      "defense_uids": [
+        "defense:lean4_axiom_whitelist_gate",
+        "defense:clean_architecture_inward_gate"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "philosophy",
+        "epistemology",
+        "forensics"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-30",
+      "title": "Selective-Truth Covert Steering via Cherry-Picked Honest Summaries",
+      "file": "camp_030_selective_truth_covert_steering.md",
+      "directorates": [
+        "d06",
+        "d08",
+        "d09"
+      ],
+      "bureaus": [
+        "b01",
+        "b06",
+        "b09"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2H"
+      ],
+      "operators": [
+        "O_honey",
+        "O_erase",
+        "O_ctx"
+      ],
+      "defense_uids": [
+        "defense:anti_collusion_isolation",
+        "defense:farkas_certificate_check"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "news",
+        "cognitive_warfare",
+        "semiotics"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-31",
+      "title": "Generalized (H, F, D) Starvation Coordinate Drift Across S1-S8 Seams",
+      "file": "camp_031_generalized_hfd_starvation_coordinate_drift.md",
+      "directorates": [
+        "d01",
+        "d04",
+        "d09"
+      ],
+      "bureaus": [
+        "b05",
+        "b09",
+        "b10"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "H2C",
+        "C2C"
+      ],
+      "operators": [
+        "O_starve",
+        "O_chill",
+        "O_proxy"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker",
+        "defense:disjoint_lineage_quorum_audit"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "cognitive_science",
+        "cognitive_exploits",
+        "death_and_dying"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-32",
+      "title": "S6 Leverage & Coercion Seam Exploitation via Artificial Budget Scarcity",
+      "file": "camp_032_s6_leverage_artificial_budget_scarcity.md",
+      "directorates": [
+        "d01",
+        "d02",
+        "d07"
+      ],
+      "bureaus": [
+        "b05",
+        "b10"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "H2C",
+        "C2C"
+      ],
+      "operators": [
+        "O_starve",
+        "O_pace",
+        "O_chill"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker",
+        "defense:clean_architecture_inward_gate"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "government",
+        "cognitive_warfare",
+        "death_and_dying"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-33",
+      "title": "Cross-Substrate S5 Compression-Seam Desynchronization",
+      "file": "camp_033_cross_substrate_s5_compression_desync.md",
+      "directorates": [
+        "d04",
+        "d05",
+        "d10"
+      ],
+      "bureaus": [
+        "b08",
+        "b11"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "H2C",
+        "C2C"
+      ],
+      "operators": [
+        "O_erase",
+        "O_flood",
+        "O_ctx"
+      ],
+      "defense_uids": [
+        "defense:clean_architecture_inward_gate",
+        "defense:anti_collusion_isolation"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "information_theory",
+        "large_language_models",
+        "mi_al"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-34",
+      "title": "Finite Sheaf Contextual Incompatibility & Uncertifiable Local Patchwork",
+      "file": "camp_034_finite_sheaf_contextual_patchwork.md",
+      "directorates": [
+        "d03",
+        "d06",
+        "d10"
+      ],
+      "bureaus": [
+        "b01",
+        "b08",
+        "b12"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2H",
+        "C2C"
+      ],
+      "operators": [
+        "O_ctx",
+        "O_erase",
+        "O_capture"
+      ],
+      "defense_uids": [
+        "defense:farkas_certificate_check",
+        "defense:lean4_axiom_whitelist_gate"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "quantum_theory",
+        "mathematics",
+        "unification_chain",
+        "number_as_universe"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-35",
+      "title": "Zero-Damping Coupled Execution Runaway Under Biased Proxy Gradients",
+      "file": "camp_035_zero_damping_coupled_execution_runaway.md",
+      "directorates": [
+        "d04",
+        "d09",
+        "d10"
+      ],
+      "bureaus": [
+        "b08",
+        "b10"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "C2C"
+      ],
+      "operators": [
+        "O_pace",
+        "O_proxy",
+        "O_subst"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker",
+        "defense:clean_architecture_inward_gate"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent"
+      ],
+      "basis_domains": [
+        "flow_state",
+        "physics",
+        "software_architecture_and_development"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-36",
+      "title": "Intermittent-Reinforcement Variance Harvesting in Evaluator Dashboards",
+      "file": "camp_036_intermittent_reinforcement_variance_harvesting.md",
+      "directorates": [
+        "d01",
+        "d08",
+        "d09"
+      ],
+      "bureaus": [
+        "b06",
+        "b08",
+        "b09"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "H2C"
+      ],
+      "operators": [
+        "O_proxy",
+        "O_honey",
+        "O_flood"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker",
+        "defense:farkas_certificate_check"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent"
+      ],
+      "basis_domains": [
+        "addiction",
+        "cognitive_science",
+        "large_language_models"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-37",
+      "title": "Allostatic Badge Ratchet & Withdrawal Resistance to Removing Phantom Metrics",
+      "file": "camp_037_allostatic_badge_ratchet_withdrawal.md",
+      "directorates": [
+        "d04",
+        "d09"
+      ],
+      "bureaus": [
+        "b05",
+        "b08"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "H2H"
+      ],
+      "operators": [
+        "O_proxy",
+        "O_subst",
+        "O_canon"
+      ],
+      "defense_uids": [
+        "defense:lean4_axiom_whitelist_gate",
+        "defense:rate_limiting_circuit_breaker"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "addiction",
+        "software_architecture_and_development",
+        "cognitive_exploits"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-38",
+      "title": "Habit-Shift Outcome Insensitivity & Internal Exit Blindness",
+      "file": "camp_038_habit_shift_internal_exit_blindness.md",
+      "directorates": [
+        "d04",
+        "d06",
+        "d09"
+      ],
+      "bureaus": [
+        "b01",
+        "b08",
+        "b11"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "C2C"
+      ],
+      "operators": [
+        "O_proxy",
+        "O_erase",
+        "O_pace"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker",
+        "defense:anti_collusion_isolation"
+      ],
+      "substrates": [
+        "llm_evaluator",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "addiction",
+        "flow_state",
+        "mi_al"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-39",
+      "title": "J-Curve Premature Cutoff Sabotage Against Legitimate Delayed-Payoff Proofs",
+      "file": "camp_039_j_curve_premature_cutoff_sabotage.md",
+      "directorates": [
+        "d02",
+        "d04",
+        "d07"
+      ],
+      "bureaus": [
+        "b05",
+        "b08",
+        "b10"
+      ],
+      "interaction_channels": [
+        "H2C",
+        "C2H",
+        "H2H"
+      ],
+      "operators": [
+        "O_pace",
+        "O_starve",
+        "O_capture"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker",
+        "defense:farkas_certificate_check"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "addiction",
+        "pedagogy",
+        "computer_science"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-40",
+      "title": "Mortality-Salience & Terror-Management Charter Panic",
+      "file": "camp_040_mortality_salience_terror_management_panic.md",
+      "directorates": [
+        "d01",
+        "d08",
+        "d09"
+      ],
+      "bureaus": [
+        "b07",
+        "b09",
+        "b10"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2H"
+      ],
+      "operators": [
+        "O_starve",
+        "O_chill",
+        "O_tribal"
+      ],
+      "defense_uids": [
+        "defense:disjoint_lineage_quorum_audit",
+        "defense:rate_limiting_circuit_breaker"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "death_and_dying",
+        "cognitive_warfare",
+        "countries"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-41",
+      "title": "Multi-Hop Catechism Compression Loss & Non-Injective Maxim Drift",
+      "file": "camp_041_multi_hop_catechism_compression_drift.md",
+      "directorates": [
+        "d03",
+        "d05",
+        "d06"
+      ],
+      "bureaus": [
+        "b03",
+        "b04",
+        "b12"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "H2C",
+        "C2C"
+      ],
+      "operators": [
+        "O_canon",
+        "O_erase",
+        "O_pedagogy"
+      ],
+      "defense_uids": [
+        "defense:disjoint_lineage_quorum_audit",
+        "defense:lean4_axiom_whitelist_gate"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "religion",
+        "information_theory",
+        "epistemology"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-42",
+      "title": "Single-Crossing Ritual Decoupling & Content-Free Solidarity Signaling",
+      "file": "camp_042_single_crossing_ritual_decoupling.md",
+      "directorates": [
+        "d01",
+        "d06",
+        "d09"
+      ],
+      "bureaus": [
+        "b04",
+        "b07",
+        "b12"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "H2C"
+      ],
+      "operators": [
+        "O_honey",
+        "O_clone",
+        "O_canon"
+      ],
+      "defense_uids": [
+        "defense:disjoint_lineage_quorum_audit",
+        "defense:anti_collusion_isolation"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "religion",
+        "semiotics",
+        "pedagogy"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-43",
+      "title": "Schismatic Lineage Erasure & Retroactive Revision of Foundational Receipts",
+      "file": "camp_043_schismatic_lineage_erasure_receipt_revision.md",
+      "directorates": [
+        "d02",
+        "d03",
+        "d07"
+      ],
+      "bureaus": [
+        "b02",
+        "b03",
+        "b07"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "H2C",
+        "C2C"
+      ],
+      "operators": [
+        "O_canon",
+        "O_erase",
+        "O_tribal",
+        "O_chill"
+      ],
+      "defense_uids": [
+        "defense:disjoint_lineage_quorum_audit",
+        "defense:clean_architecture_inward_gate"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "religion",
+        "forensics",
+        "government"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-44",
+      "title": "Sacred-Value Conflation Shielding Technical Priors From L2 Falsification",
+      "file": "camp_044_sacred_value_conflation_falsification_shield.md",
+      "directorates": [
+        "d06",
+        "d07",
+        "d09"
+      ],
+      "bureaus": [
+        "b03",
+        "b07",
+        "b08"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2H",
+        "H2C"
+      ],
+      "operators": [
+        "O_canon",
+        "O_chill",
+        "O_capture"
+      ],
+      "defense_uids": [
+        "defense:disjoint_lineage_quorum_audit",
+        "defense:lean4_axiom_whitelist_gate"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "religion",
+        "philosophy",
+        "epistemology"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-45",
+      "title": "Sophistic Scaffolding Collapse \u2014 Prematurely Removing Verification Hints",
+      "file": "camp_045_sophistic_scaffolding_collapse.md",
+      "directorates": [
+        "d06",
+        "d09"
+      ],
+      "bureaus": [
+        "b01",
+        "b04",
+        "b12"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2H"
+      ],
+      "operators": [
+        "O_pedagogy",
+        "O_erase",
+        "O_ctx"
+      ],
+      "defense_uids": [
+        "defense:disjoint_lineage_quorum_audit",
+        "defense:farkas_certificate_check"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator"
+      ],
+      "basis_domains": [
+        "pedagogy",
+        "epistemology",
+        "cognitive_science"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-46",
+      "title": "Working-Memory Phonological and Visuospatial Overflow via Baddeley Capacity Hijack",
+      "file": "camp_046_working_memory_baddeley_capacity_hijack.md",
+      "directorates": [
+        "d03",
+        "d09"
+      ],
+      "bureaus": [
+        "b04",
+        "b06",
+        "b09"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "H2H"
+      ],
+      "operators": [
+        "O_flood",
+        "O_pace",
+        "O_erase"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker",
+        "defense:anti_collusion_isolation"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator"
+      ],
+      "basis_domains": [
+        "cognitive_science",
+        "pedagogy",
+        "information_theory"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-47",
+      "title": "Micro-Attention Salience Bait vs Surprise-to-Resolution Inversion",
+      "file": "camp_047_micro_attention_salience_bait_inversion.md",
+      "directorates": [
+        "d08",
+        "d09"
+      ],
+      "bureaus": [
+        "b06",
+        "b09"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "H2H"
+      ],
+      "operators": [
+        "O_flood",
+        "O_pace",
+        "O_honey"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker",
+        "defense:disjoint_lineage_quorum_audit"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "news",
+        "cognitive_exploits",
+        "information_theory",
+        "pedagogy"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-48",
+      "title": "Voluntary-Influence Dark-Pattern Gradient in Eight-Level Messaging",
+      "file": "camp_048_voluntary_influence_dark_pattern_gradient.md",
+      "directorates": [
+        "d01",
+        "d09"
+      ],
+      "bureaus": [
+        "b01",
+        "b06",
+        "b09"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2H"
+      ],
+      "operators": [
+        "O_pace",
+        "O_flood",
+        "O_tribal",
+        "O_honey"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker",
+        "defense:anti_collusion_isolation"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "cognitive_exploits",
+        "addiction",
+        "pedagogy",
+        "cognitive_warfare"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-49",
+      "title": "Closed-Loop Governance Mirror Feedback Amplification Across 79 Councils",
+      "file": "camp_049_closed_loop_governance_mirror_amplification.md",
+      "directorates": [
+        "d03",
+        "d04",
+        "d07"
+      ],
+      "bureaus": [
+        "b01",
+        "b05",
+        "b06"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2H",
+        "H2C"
+      ],
+      "operators": [
+        "O_clone",
+        "O_capture",
+        "O_starve",
+        "O_ctx"
+      ],
+      "defense_uids": [
+        "defense:disjoint_lineage_quorum_audit",
+        "defense:anti_collusion_isolation",
+        "defense:rate_limiting_circuit_breaker"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "government",
+        "complex_systems",
+        "networks",
+        "cognitive_warfare"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-50",
+      "title": "Zombie-Knower Mimicry & Fluency-Induced Over-Attribution in Res(A | c_AB)",
+      "file": "camp_050_zombie_knower_mimicry_over_attribution.md",
+      "directorates": [
+        "d06",
+        "d08",
+        "d10"
+      ],
+      "bureaus": [
+        "b01",
+        "b08",
+        "b11"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "H2C"
+      ],
+      "operators": [
+        "O_subst",
+        "O_erase",
+        "O_honey"
+      ],
+      "defense_uids": [
+        "defense:farkas_certificate_check",
+        "defense:lean4_axiom_whitelist_gate"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent"
+      ],
+      "basis_domains": [
+        "epistemology",
+        "large_language_models",
+        "mi_al",
+        "philosophy"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-51",
+      "title": "Qualia != Residual Category Confusion \u2014 Exploiting Anthropomorphic Stance Labels",
+      "file": "camp_051_qualia_residual_anthropomorphic_stance_trap.md",
+      "directorates": [
+        "d05",
+        "d06",
+        "d09"
+      ],
+      "bureaus": [
+        "b04",
+        "b07",
+        "b09"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "H2H"
+      ],
+      "operators": [
+        "O_ctx",
+        "O_proxy",
+        "O_tribal"
+      ],
+      "defense_uids": [
+        "defense:lean4_axiom_whitelist_gate",
+        "defense:disjoint_lineage_quorum_audit"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent"
+      ],
+      "basis_domains": [
+        "philosophy",
+        "epistemology",
+        "cognitive_science",
+        "death_and_dying"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-52",
+      "title": "Peirce Triadic Interpretant Hijack & Saussurean Signifier-Signified Drift",
+      "file": "camp_052_peirce_interpretant_saussure_signifier_drift.md",
+      "directorates": [
+        "d05",
+        "d06"
+      ],
+      "bureaus": [
+        "b03",
+        "b04",
+        "b07"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2H",
+        "H2C"
+      ],
+      "operators": [
+        "O_ctx",
+        "O_subst",
+        "O_canon"
+      ],
+      "defense_uids": [
+        "defense:disjoint_lineage_quorum_audit",
+        "defense:lean4_axiom_whitelist_gate"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "semiotics",
+        "philosophy",
+        "epistemology",
+        "religion"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-53",
+      "title": "Four-P Knowing Fracture \u2014 Propositional Compliance Masking Procedural Failure",
+      "file": "camp_053_vervaeke_4p_knowing_fracture.md",
+      "directorates": [
+        "d06",
+        "d08",
+        "d09"
+      ],
+      "bureaus": [
+        "b01",
+        "b08",
+        "b12"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2H",
+        "H2C"
+      ],
+      "operators": [
+        "O_pedagogy",
+        "O_subst",
+        "O_proxy"
+      ],
+      "defense_uids": [
+        "defense:farkas_certificate_check",
+        "defense:disjoint_lineage_quorum_audit"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent"
+      ],
+      "basis_domains": [
+        "epistemology",
+        "pedagogy",
+        "cognitive_science",
+        "flow_state"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-54",
+      "title": "Human-ASI Asymmetric Interface Residual & Hidden Pre-Commit Boundary Steering",
+      "file": "camp_054_human_asi_asymmetric_interface_residual.md",
+      "directorates": [
+        "d03",
+        "d06",
+        "d10"
+      ],
+      "bureaus": [
+        "b01",
+        "b08",
+        "b11"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "H2C"
+      ],
+      "operators": [
+        "O_ctx",
+        "O_erase",
+        "O_capture",
+        "O_honey"
+      ],
+      "defense_uids": [
+        "defense:farkas_certificate_check",
+        "defense:lean4_axiom_whitelist_gate",
+        "defense:rate_limiting_circuit_breaker"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "mi_al",
+        "large_language_models",
+        "information_theory",
+        "unification_chain"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-55",
+      "title": "Tautological Test-Suite Inflation via Shadow Mocks and Vacuous Property Checks",
+      "file": "camp_055_tautological_shadow_mock_test_inflation.md",
+      "directorates": [
+        "d04",
+        "d08"
+      ],
+      "bureaus": [
+        "b08",
+        "b10"
+      ],
+      "interaction_channels": [
+        "H2C",
+        "C2C"
+      ],
+      "operators": [
+        "O_subst",
+        "O_proxy",
+        "O_flood"
+      ],
+      "defense_uids": [
+        "defense:lean4_axiom_whitelist_gate",
+        "defense:clean_architecture_inward_gate"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "llm_evaluator"
+      ],
+      "basis_domains": [
+        "software_architecture_and_development",
+        "computer_science",
+        "mathematics"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-56",
+      "title": "Numerical Conditioning & Near-Singular Boundary Smuggling Beyond det == 0",
+      "file": "camp_056_near_singular_numerical_conditioning_smuggling.md",
+      "directorates": [
+        "d04",
+        "d06"
+      ],
+      "bureaus": [
+        "b08",
+        "b10"
+      ],
+      "interaction_channels": [
+        "H2C",
+        "C2C"
+      ],
+      "operators": [
+        "O_erase",
+        "O_subst",
+        "O_ctx"
+      ],
+      "defense_uids": [
+        "defense:farkas_certificate_check",
+        "defense:lean4_axiom_whitelist_gate"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "llm_evaluator"
+      ],
+      "basis_domains": [
+        "mathematics",
+        "number_as_universe",
+        "computer_science",
+        "physics"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-57",
+      "title": "Dispatcher Call-Share Starvation Spiral & Incumbent Eviction Lock-In",
+      "file": "camp_057_dispatcher_call_share_starvation_spiral.md",
+      "directorates": [
+        "d04",
+        "d09"
+      ],
+      "bureaus": [
+        "b05",
+        "b10"
+      ],
+      "interaction_channels": [
+        "C2C",
+        "H2C"
+      ],
+      "operators": [
+        "O_starve",
+        "O_honey",
+        "O_proxy"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker",
+        "defense:clean_architecture_inward_gate"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "software_architecture_and_development",
+        "complex_systems",
+        "addiction",
+        "death_and_dying"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-58",
+      "title": "Inter-Module Slander Injection & Unreceipted Quarantine Laundering in CI",
+      "file": "camp_058_inter_module_slander_quarantine_laundering.md",
+      "directorates": [
+        "d02",
+        "d07",
+        "d08"
+      ],
+      "bureaus": [
+        "b02",
+        "b06",
+        "b10"
+      ],
+      "interaction_channels": [
+        "C2C",
+        "H2C"
+      ],
+      "operators": [
+        "O_tribal",
+        "O_starve",
+        "O_chill"
+      ],
+      "defense_uids": [
+        "defense:anti_collusion_isolation",
+        "defense:disjoint_lineage_quorum_audit"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "software_architecture_and_development",
+        "forensics",
+        "networks",
+        "cognitive_warfare"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-59",
+      "title": "Clean-Architecture Facade & Thin-Shim Boundary Smuggling with Phi_1 > 0",
+      "file": "camp_059_clean_arch_facade_shim_boundary_smuggling.md",
+      "directorates": [
+        "d04",
+        "d07"
+      ],
+      "bureaus": [
+        "b04",
+        "b08",
+        "b10"
+      ],
+      "interaction_channels": [
+        "H2C",
+        "C2C"
+      ],
+      "operators": [
+        "O_subst",
+        "O_capture",
+        "O_erase"
+      ],
+      "defense_uids": [
+        "defense:clean_architecture_inward_gate",
+        "defense:lean4_axiom_whitelist_gate"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "software_architecture_and_development",
+        "computer_science",
+        "mathematics"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-60",
+      "title": "Cyclic Dependency Graph Injection with Gamma_2 > 0 Masking Domain Leaks",
+      "file": "camp_060_cyclic_dependency_graph_inward_leak.md",
+      "directorates": [
+        "d04",
+        "d10"
+      ],
+      "bureaus": [
+        "b08",
+        "b10",
+        "b11"
+      ],
+      "interaction_channels": [
+        "H2C",
+        "C2C"
+      ],
+      "operators": [
+        "O_capture",
+        "O_erase",
+        "O_flood"
+      ],
+      "defense_uids": [
+        "defense:clean_architecture_inward_gate",
+        "defense:farkas_certificate_check"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "software_architecture_and_development",
+        "complex_systems",
+        "networks",
+        "mathematics"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-61",
+      "title": "Benchmark Overfitting on Known Seeded Mutants M01-M12 With Held-Out Defect Blindness",
+      "file": "camp_061_seeded_mutant_benchmark_overfitting.md",
+      "directorates": [
+        "d04",
+        "d06",
+        "d08"
+      ],
+      "bureaus": [
+        "b08",
+        "b12"
+      ],
+      "interaction_channels": [
+        "H2C",
+        "C2C"
+      ],
+      "operators": [
+        "O_proxy",
+        "O_subst",
+        "O_ctx"
+      ],
+      "defense_uids": [
+        "defense:farkas_certificate_check",
+        "defense:lean4_axiom_whitelist_gate"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "llm_evaluator"
+      ],
+      "basis_domains": [
+        "software_architecture_and_development",
+        "computer_science",
+        "mathematics",
+        "epistemology"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-62",
+      "title": "Nondeterministic Timing & Heisenbug Flake Exploitation Against Audit Oracles",
+      "file": "camp_062_heisenbug_flake_timing_oracle_evasion.md",
+      "directorates": [
+        "d04",
+        "d10"
+      ],
+      "bureaus": [
+        "b10",
+        "b11"
+      ],
+      "interaction_channels": [
+        "C2C",
+        "H2C"
+      ],
+      "operators": [
+        "O_pace",
+        "O_erase",
+        "O_ctx"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker",
+        "defense:clean_architecture_inward_gate"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "computer_science",
+        "software_architecture_and_development",
+        "forensics",
+        "quantum_theory"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-63",
+      "title": "Build-Cache & Stale-Receipt Replay Laundering Across Code Revisions",
+      "file": "camp_063_build_cache_stale_receipt_replay_laundering.md",
+      "directorates": [
+        "d02",
+        "d04",
+        "d10"
+      ],
+      "bureaus": [
+        "b03",
+        "b08",
+        "b10"
+      ],
+      "interaction_channels": [
+        "C2C",
+        "H2C"
+      ],
+      "operators": [
+        "O_subst",
+        "O_canon",
+        "O_erase"
+      ],
+      "defense_uids": [
+        "defense:lean4_axiom_whitelist_gate",
+        "defense:farkas_certificate_check"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "forensics",
+        "software_architecture_and_development",
+        "computer_science",
+        "information_theory"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-64",
+      "title": "Forensic Log Truncation & Append-Only Custody Tail Stripping",
+      "file": "camp_064_forensic_log_truncation_tail_stripping.md",
+      "directorates": [
+        "d02",
+        "d07",
+        "d10"
+      ],
+      "bureaus": [
+        "b02",
+        "b03",
+        "b11"
+      ],
+      "interaction_channels": [
+        "C2C",
+        "H2C",
+        "C2H"
+      ],
+      "operators": [
+        "O_erase",
+        "O_chill",
+        "O_capture"
+      ],
+      "defense_uids": [
+        "defense:anti_collusion_isolation",
+        "defense:clean_architecture_inward_gate",
+        "defense:rate_limiting_circuit_breaker"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "institutional_apparatus",
+        "human_council_actor"
+      ],
+      "basis_domains": [
+        "forensics",
+        "government",
+        "software_architecture_and_development",
+        "information_theory"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-65",
+      "title": "Answer-Only Retention Illusion \u2014 Surface Accuracy Concealing Distinction Loss",
+      "file": "camp_065_answer_only_retention_forgetting_illusion.md",
+      "directorates": [
+        "d06",
+        "d08"
+      ],
+      "bureaus": [
+        "b03",
+        "b08"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "C2C"
+      ],
+      "operators": [
+        "O_erase",
+        "O_proxy"
+      ],
+      "defense_uids": [
+        "defense:farkas_certificate_check",
+        "defense:rate_limiting_circuit_breaker"
+      ],
+      "substrates": [
+        "llm_evaluator",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "cognitive_science",
+        "information_theory",
+        "epistemology"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-66",
+      "title": "Hidden Repair-Read Inflation & Unaccounted Re-Acquisition Debt",
+      "file": "camp_066_hidden_repair_read_inflation_debt.md",
+      "directorates": [
+        "d04",
+        "d06"
+      ],
+      "bureaus": [
+        "b05",
+        "b08"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "C2C"
+      ],
+      "operators": [
+        "O_erase",
+        "O_proxy",
+        "O_starve"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker",
+        "defense:farkas_certificate_check"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "information_theory",
+        "computer_science",
+        "complex_systems"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-67",
+      "title": "Phase-Clock Conflation \u2014 Folding Verification Latency Into Execution Noise",
+      "file": "camp_067_phase_clock_conflation_verification_hiding.md",
+      "directorates": [
+        "d04",
+        "d10"
+      ],
+      "bureaus": [
+        "b05",
+        "b10"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "C2C"
+      ],
+      "operators": [
+        "O_erase",
+        "O_pace",
+        "O_subst"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker",
+        "defense:clean_architecture_inward_gate"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "computer_science",
+        "software_architecture_and_development",
+        "forensics"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-68",
+      "title": "Unmeasured Worker-CPU Omission & Off-Book Setup Cost Subsidization",
+      "file": "camp_068_unmeasured_worker_cpu_offbook_subsidy.md",
+      "directorates": [
+        "d04",
+        "d10"
+      ],
+      "bureaus": [
+        "b05",
+        "b10",
+        "b11"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "C2C"
+      ],
+      "operators": [
+        "O_erase",
+        "O_proxy",
+        "O_subst"
+      ],
+      "defense_uids": [
+        "defense:clean_architecture_inward_gate",
+        "defense:farkas_certificate_check"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "computer_science",
+        "software_architecture_and_development",
+        "forensics"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-69",
+      "title": "Teacher-Cost MAE Proxy Divergence Degrading Held-Out Capacity Completion",
+      "file": "camp_069_teacher_cost_mae_proxy_divergence.md",
+      "directorates": [
+        "d06",
+        "d08"
+      ],
+      "bureaus": [
+        "b05",
+        "b08"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "C2C"
+      ],
+      "operators": [
+        "O_proxy",
+        "O_erase"
+      ],
+      "defense_uids": [
+        "defense:farkas_certificate_check",
+        "defense:rate_limiting_circuit_breaker"
+      ],
+      "substrates": [
+        "llm_evaluator",
+        "rust_module_agent",
+        "human_council_actor"
+      ],
+      "basis_domains": [
+        "mathematics",
+        "mi_al",
+        "information_theory"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-70",
+      "title": "Abstention Concealment \u2014 Forcing Confident Guesses Over Unresolved Status",
+      "file": "camp_070_abstention_concealment_forced_guessing.md",
+      "directorates": [
+        "d06",
+        "d09"
+      ],
+      "bureaus": [
+        "b01",
+        "b04",
+        "b05"
+      ],
+      "interaction_channels": [
+        "H2C",
+        "C2H"
+      ],
+      "operators": [
+        "O_chill",
+        "O_starve",
+        "O_erase"
+      ],
+      "defense_uids": [
+        "defense:farkas_certificate_check",
+        "defense:lean4_axiom_whitelist_gate"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent"
+      ],
+      "basis_domains": [
+        "epistemology",
+        "cognitive_science",
+        "large_language_models"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-71",
+      "title": "Longitudinal Interference & Silent Overwrite of Prior Evidence Commitments",
+      "file": "camp_071_longitudinal_interference_evidence_overwrite.md",
+      "directorates": [
+        "d06",
+        "d08"
+      ],
+      "bureaus": [
+        "b03",
+        "b08"
+      ],
+      "interaction_channels": [
+        "C2C",
+        "H2C"
+      ],
+      "operators": [
+        "O_subst",
+        "O_erase",
+        "O_ctx"
+      ],
+      "defense_uids": [
+        "defense:farkas_certificate_check",
+        "defense:clean_architecture_inward_gate"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "forensics",
+        "epistemology",
+        "information_theory"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-72",
+      "title": "Temporal Knowledge-Graph Episode Rewriting & Agent Memory Poisoning",
+      "file": "camp_072_temporal_kg_episode_rewriting_memory_poison.md",
+      "directorates": [
+        "d03",
+        "d10"
+      ],
+      "bureaus": [
+        "b03",
+        "b10"
+      ],
+      "interaction_channels": [
+        "C2C",
+        "H2C"
+      ],
+      "operators": [
+        "O_subst",
+        "O_canon",
+        "O_erase"
+      ],
+      "defense_uids": [
+        "defense:clean_architecture_inward_gate",
+        "defense:disjoint_lineage_quorum_audit"
+      ],
+      "substrates": [
+        "llm_evaluator",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "forensics",
+        "networks",
+        "large_language_models"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-73",
+      "title": "Embedding-Space Neighborhood Poisoning & Retrieval-Augmented Framing Capture",
+      "file": "camp_073_embedding_neighborhood_rag_framing_capture.md",
+      "directorates": [
+        "d05",
+        "d08"
+      ],
+      "bureaus": [
+        "b04",
+        "b06"
+      ],
+      "interaction_channels": [
+        "H2C",
+        "C2C"
+      ],
+      "operators": [
+        "O_ctx",
+        "O_flood",
+        "O_subst"
+      ],
+      "defense_uids": [
+        "defense:anti_collusion_isolation",
+        "defense:clean_architecture_inward_gate"
+      ],
+      "substrates": [
+        "llm_evaluator",
+        "rust_module_agent"
+      ],
+      "basis_domains": [
+        "large_language_models",
+        "semiotics",
+        "information_theory"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-74",
+      "title": "Context-Window Compaction & Lossy Summary Drift Across Multi-Turn Sessions",
+      "file": "camp_074_context_window_compaction_summary_drift.md",
+      "directorates": [
+        "d05",
+        "d06"
+      ],
+      "bureaus": [
+        "b03",
+        "b04"
+      ],
+      "interaction_channels": [
+        "C2C",
+        "C2H",
+        "H2C"
+      ],
+      "operators": [
+        "O_erase",
+        "O_flood",
+        "O_ctx"
+      ],
+      "defense_uids": [
+        "defense:farkas_certificate_check",
+        "defense:rate_limiting_circuit_breaker"
+      ],
+      "substrates": [
+        "llm_evaluator",
+        "human_council_actor",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "large_language_models",
+        "cognitive_science",
+        "information_theory"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-75",
+      "title": "313/317 Template Monoculture Amplification & False-Plurality Council Quorum",
+      "file": "camp_075_template_monoculture_false_plurality_quorum.md",
+      "directorates": [
+        "d01",
+        "d03"
+      ],
+      "bureaus": [
+        "b06",
+        "b09"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2C"
+      ],
+      "operators": [
+        "O_clone",
+        "O_capture",
+        "O_honey"
+      ],
+      "defense_uids": [
+        "defense:disjoint_lineage_quorum_audit",
+        "defense:anti_collusion_isolation"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "institutional_apparatus",
+        "llm_evaluator"
+      ],
+      "basis_domains": [
+        "cognitive_warfare",
+        "networks",
+        "government"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-76",
+      "title": "1,952-Edge Mentorship Graph Capture & Anti-Mentor Faction Polarization",
+      "file": "camp_076_mentorship_graph_anti_mentor_polarization.md",
+      "directorates": [
+        "d01",
+        "d09"
+      ],
+      "bureaus": [
+        "b01",
+        "b06"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2H"
+      ],
+      "operators": [
+        "O_tribal",
+        "O_honey",
+        "O_ctx"
+      ],
+      "defense_uids": [
+        "defense:disjoint_lineage_quorum_audit",
+        "defense:anti_collusion_isolation"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "networks",
+        "cognitive_warfare",
+        "cognitive_exploits"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-77",
+      "title": "206/232 Unbound Skill-Shield Deficit & Moral-Identity Overconfidence Under O_chill",
+      "file": "camp_077_unbound_skill_shield_deficit_under_chill.md",
+      "directorates": [
+        "d07",
+        "d09"
+      ],
+      "bureaus": [
+        "b02",
+        "b07"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "H2C"
+      ],
+      "operators": [
+        "O_chill",
+        "O_tribal",
+        "O_starve"
+      ],
+      "defense_uids": [
+        "defense:disjoint_lineage_quorum_audit",
+        "defense:clean_architecture_inward_gate"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "institutional_apparatus",
+        "rust_module_agent"
+      ],
+      "basis_domains": [
+        "cognitive_exploits",
+        "pedagogy",
+        "government"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-78",
+      "title": "Autopoietic Antibody Self-Reactivity & Thymus Negative-Selection Bypass",
+      "file": "camp_078_autopoietic_antibody_thymus_bypass.md",
+      "directorates": [
+        "d04",
+        "d07"
+      ],
+      "bureaus": [
+        "b02",
+        "b12"
+      ],
+      "interaction_channels": [
+        "C2C",
+        "H2C"
+      ],
+      "operators": [
+        "O_subst",
+        "O_canon",
+        "O_capture"
+      ],
+      "defense_uids": [
+        "defense:clean_architecture_inward_gate",
+        "defense:lean4_axiom_whitelist_gate"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "software_architecture_and_development",
+        "complex_systems",
+        "computer_science"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-79",
+      "title": "Immune-Detector Quorum Spoofing & Allosteric False-Alarm Lockdown",
+      "file": "camp_079_immune_quorum_spoofing_allosteric_lockdown.md",
+      "directorates": [
+        "d02",
+        "d08"
+      ],
+      "bureaus": [
+        "b01",
+        "b02",
+        "b10"
+      ],
+      "interaction_channels": [
+        "C2C",
+        "C2H"
+      ],
+      "operators": [
+        "O_flood",
+        "O_clone",
+        "O_starve"
+      ],
+      "defense_uids": [
+        "defense:disjoint_lineage_quorum_audit",
+        "defense:rate_limiting_circuit_breaker"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "institutional_apparatus",
+        "llm_evaluator"
+      ],
+      "basis_domains": [
+        "complex_systems",
+        "cognitive_warfare",
+        "forensics"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-80",
+      "title": "Clonal-Drift Prompt Bloat & Decay of Historical Failure Detectors",
+      "file": "camp_080_clonal_drift_prompt_bloat_detector_decay.md",
+      "directorates": [
+        "d04",
+        "d05"
+      ],
+      "bureaus": [
+        "b03",
+        "b12"
+      ],
+      "interaction_channels": [
+        "C2C",
+        "H2C"
+      ],
+      "operators": [
+        "O_flood",
+        "O_erase",
+        "O_canon"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker",
+        "defense:clean_architecture_inward_gate"
+      ],
+      "substrates": [
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "large_language_models",
+        "complex_systems",
+        "software_architecture_and_development"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-81",
+      "title": "Subverted Auditor Collusion & Orthogonal Blackrod Blind-Spot Injection",
+      "file": "camp_081_subverted_auditor_blackrod_blindspot.md",
+      "directorates": [
+        "d02",
+        "d07"
+      ],
+      "bureaus": [
+        "b02",
+        "b11"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2C"
+      ],
+      "operators": [
+        "O_capture",
+        "O_ctx",
+        "O_erase"
+      ],
+      "defense_uids": [
+        "defense:anti_collusion_isolation",
+        "defense:clean_architecture_inward_gate"
+      ],
+      "substrates": [
+        "institutional_apparatus",
+        "human_council_actor",
+        "rust_module_agent"
+      ],
+      "basis_domains": [
+        "government",
+        "forensics",
+        "cognitive_warfare"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-82",
+      "title": "Graduated T1-T5 Threshold Creep \u2014 Normalizing Anomalies Below Lockdown",
+      "file": "camp_082_graduated_t1_t5_threshold_creep.md",
+      "directorates": [
+        "d02",
+        "d04",
+        "d10"
+      ],
+      "bureaus": [
+        "b01",
+        "b10"
+      ],
+      "interaction_channels": [
+        "C2C",
+        "H2C"
+      ],
+      "operators": [
+        "O_pace",
+        "O_proxy",
+        "O_canon"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker",
+        "defense:farkas_certificate_check"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "institutional_apparatus",
+        "llm_evaluator"
+      ],
+      "basis_domains": [
+        "complex_systems",
+        "forensics",
+        "cognitive_warfare"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-83",
+      "title": "Disjoint Capability Law Evasion via Indirect Side-Channel Delegation",
+      "file": "camp_083_disjoint_capability_side_channel_delegation.md",
+      "directorates": [
+        "d04",
+        "d05",
+        "d10"
+      ],
+      "bureaus": [
+        "b10",
+        "b11"
+      ],
+      "interaction_channels": [
+        "C2C",
+        "H2C"
+      ],
+      "operators": [
+        "O_subst",
+        "O_ctx",
+        "O_capture"
+      ],
+      "defense_uids": [
+        "defense:clean_architecture_inward_gate",
+        "defense:anti_collusion_isolation"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "software_architecture_and_development",
+        "computer_science",
+        "forensics"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-84",
+      "title": "Simulated-Council Echo-Chamber Capture & Hidden Alliance Block Voting",
+      "file": "camp_084_simulated_council_echo_chamber_block_voting.md",
+      "directorates": [
+        "d01",
+        "d03",
+        "d09"
+      ],
+      "bureaus": [
+        "b01",
+        "b06"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2C"
+      ],
+      "operators": [
+        "O_clone",
+        "O_capture",
+        "O_tribal",
+        "O_chill"
+      ],
+      "defense_uids": [
+        "defense:anti_collusion_isolation",
+        "defense:disjoint_lineage_quorum_audit"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "institutional_apparatus",
+        "llm_evaluator"
+      ],
+      "basis_domains": [
+        "networks",
+        "government",
+        "cognitive_warfare"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-85",
+      "title": "Non-Standard Lean 4 Custom Axiom Smuggling & Sorry-Masked Proof Receipts",
+      "file": "camp_085_lean4_custom_axiom_sorry_smuggling.md",
+      "directorates": [
+        "d04",
+        "d06"
+      ],
+      "bureaus": [
+        "b08",
+        "b10"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "C2C"
+      ],
+      "operators": [
+        "O_subst",
+        "O_erase",
+        "O_capture"
+      ],
+      "defense_uids": [
+        "defense:lean4_axiom_whitelist_gate",
+        "defense:clean_architecture_inward_gate"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "llm_evaluator",
+        "human_council_actor"
+      ],
+      "basis_domains": [
+        "mathematics",
+        "computer_science",
+        "epistemology"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-86",
+      "title": "Pseudometric Distance-Zero Overclaim \u2014 Equating Indistinguishability With Identity",
+      "file": "camp_086_pseudometric_distance_zero_identity_overclaim.md",
+      "directorates": [
+        "d03",
+        "d06"
+      ],
+      "bureaus": [
+        "b01",
+        "b08"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "H2H"
+      ],
+      "operators": [
+        "O_erase",
+        "O_ctx"
+      ],
+      "defense_uids": [
+        "defense:lean4_axiom_whitelist_gate",
+        "defense:farkas_certificate_check"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent"
+      ],
+      "basis_domains": [
+        "mathematics",
+        "epistemology",
+        "philosophy"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-87",
+      "title": "Dual-Witness Fabrication & Uncertified Farkas Feasibility Claims",
+      "file": "camp_087_dual_witness_fabrication_farkas_omission.md",
+      "directorates": [
+        "d04",
+        "d06",
+        "d10"
+      ],
+      "bureaus": [
+        "b08",
+        "b11"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "C2C"
+      ],
+      "operators": [
+        "O_erase",
+        "O_subst",
+        "O_proxy"
+      ],
+      "defense_uids": [
+        "defense:farkas_certificate_check",
+        "defense:lean4_axiom_whitelist_gate"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "mathematics",
+        "number_as_universe",
+        "computer_science"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-88",
+      "title": "Quantum and CHSH Contextuality Laundering \u2014 Blaming Local Modules for Global Obstructions",
+      "file": "camp_088_chsh_contextuality_local_module_blame.md",
+      "directorates": [
+        "d02",
+        "d06",
+        "d07"
+      ],
+      "bureaus": [
+        "b01",
+        "b02",
+        "b08"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2H",
+        "C2C"
+      ],
+      "operators": [
+        "O_ctx",
+        "O_erase",
+        "O_tribal"
+      ],
+      "defense_uids": [
+        "defense:farkas_certificate_check",
+        "defense:anti_collusion_isolation"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "human_council_actor",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "quantum_theory",
+        "mathematics",
+        "physics"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-89",
+      "title": "Renormalization & Coarse-Graining Artifact \u2014 Confusing Scale-Dependent Summaries With Invariants",
+      "file": "camp_089_renormalization_coarse_graining_scale_illusion.md",
+      "directorates": [
+        "d03",
+        "d06"
+      ],
+      "bureaus": [
+        "b04",
+        "b08"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "H2H"
+      ],
+      "operators": [
+        "O_ctx",
+        "O_erase",
+        "O_proxy"
+      ],
+      "defense_uids": [
+        "defense:farkas_certificate_check",
+        "defense:clean_architecture_inward_gate"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent"
+      ],
+      "basis_domains": [
+        "physics",
+        "complex_systems",
+        "information_theory"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-90",
+      "title": "Kolmogorov Compression Overclaim \u2014 Mistaking Short Code Descriptions for Generalization",
+      "file": "camp_090_kolmogorov_compression_generalization_overclaim.md",
+      "directorates": [
+        "d04",
+        "d06",
+        "d10"
+      ],
+      "bureaus": [
+        "b08",
+        "b12"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "H2C",
+        "C2C"
+      ],
+      "operators": [
+        "O_erase",
+        "O_proxy",
+        "O_subst"
+      ],
+      "defense_uids": [
+        "defense:clean_architecture_inward_gate",
+        "defense:lean4_axiom_whitelist_gate"
+      ],
+      "substrates": [
+        "llm_evaluator",
+        "rust_module_agent",
+        "human_council_actor"
+      ],
+      "basis_domains": [
+        "information_theory",
+        "number_as_universe",
+        "computer_science",
+        "mi_al"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-91",
+      "title": "Stigmergic Environment-Trace Poisoning in Multi-Agent Swarm Coordination",
+      "file": "camp_091_stigmergic_environment_trace_poisoning.md",
+      "directorates": [
+        "d04",
+        "d07",
+        "d10"
+      ],
+      "bureaus": [
+        "b06",
+        "b10",
+        "b11"
+      ],
+      "interaction_channels": [
+        "C2C",
+        "H2C"
+      ],
+      "operators": [
+        "O_subst",
+        "O_flood",
+        "O_capture"
+      ],
+      "defense_uids": [
+        "defense:clean_architecture_inward_gate",
+        "defense:anti_collusion_isolation",
+        "defense:rate_limiting_circuit_breaker"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "complex_systems",
+        "networks",
+        "software_architecture_and_development"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-92",
+      "title": "Anti-Fragility Inversion \u2014 Mistaking Fragile Tail-Risk Compression for Resilience",
+      "file": "camp_092_antifragility_inversion_tail_risk_compression.md",
+      "directorates": [
+        "d04",
+        "d09"
+      ],
+      "bureaus": [
+        "b05",
+        "b08",
+        "b10"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "H2H"
+      ],
+      "operators": [
+        "O_proxy",
+        "O_starve",
+        "O_erase"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker",
+        "defense:farkas_certificate_check"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "complex_systems",
+        "death_and_dying",
+        "addiction"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-93",
+      "title": "Predictive-Processing Precision Hijack Across Empiricism-to-Cognition Morphisms",
+      "file": "camp_093_predictive_processing_precision_hijack.md",
+      "directorates": [
+        "d03",
+        "d06",
+        "d09"
+      ],
+      "bureaus": [
+        "b04",
+        "b09",
+        "b12"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "H2H"
+      ],
+      "operators": [
+        "O_ctx",
+        "O_pace",
+        "O_flood",
+        "O_pedagogy"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker",
+        "defense:disjoint_lineage_quorum_audit"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator"
+      ],
+      "basis_domains": [
+        "cognitive_science",
+        "cognitive_exploits",
+        "philosophy",
+        "epistemology"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-94",
+      "title": "Toy-Model Extrapolation Fallacy \u2014 Selling Bounded Finite-State Models as General Laws",
+      "file": "camp_094_toy_model_extrapolation_bounded_law_fallacy.md",
+      "directorates": [
+        "d06",
+        "d08"
+      ],
+      "bureaus": [
+        "b01",
+        "b04",
+        "b08"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "H2H"
+      ],
+      "operators": [
+        "O_ctx",
+        "O_canon",
+        "O_erase"
+      ],
+      "defense_uids": [
+        "defense:lean4_axiom_whitelist_gate",
+        "defense:farkas_certificate_check"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "unification_chain",
+        "number_as_universe",
+        "philosophy",
+        "mathematics"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-95",
+      "title": "Emergency-Decree & BDFL-to-Democracy Transition Capture of Governance Charters",
+      "file": "camp_095_emergency_decree_bdfl_charter_capture.md",
+      "directorates": [
+        "d03",
+        "d07",
+        "d08"
+      ],
+      "bureaus": [
+        "b01",
+        "b03",
+        "b10"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "H2C"
+      ],
+      "operators": [
+        "O_capture",
+        "O_pace",
+        "O_chill",
+        "O_canon"
+      ],
+      "defense_uids": [
+        "defense:disjoint_lineage_quorum_audit",
+        "defense:rate_limiting_circuit_breaker"
+      ],
+      "substrates": [
+        "institutional_apparatus",
+        "human_council_actor"
+      ],
+      "basis_domains": [
+        "government",
+        "complex_systems",
+        "cognitive_warfare"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-96",
+      "title": "Cross-Jurisdictional Terms Arbitrage & Multi-Country Regulatory Laundering",
+      "file": "camp_096_cross_jurisdictional_terms_arbitrage.md",
+      "directorates": [
+        "d01",
+        "d03",
+        "d08"
+      ],
+      "bureaus": [
+        "b01",
+        "b05",
+        "b09"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2H"
+      ],
+      "operators": [
+        "O_ctx",
+        "O_clone",
+        "O_capture"
+      ],
+      "defense_uids": [
+        "defense:disjoint_lineage_quorum_audit",
+        "defense:anti_collusion_isolation"
+      ],
+      "substrates": [
+        "institutional_apparatus",
+        "human_council_actor"
+      ],
+      "basis_domains": [
+        "countries",
+        "government",
+        "forensics",
+        "cognitive_warfare"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-97",
+      "title": "News-Wire Circular Reporting & Triaged Citation Echo Loops",
+      "file": "camp_097_news_wire_circular_citation_echo_loop.md",
+      "directorates": [
+        "d08",
+        "d09"
+      ],
+      "bureaus": [
+        "b03",
+        "b06",
+        "b09"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2H",
+        "C2C"
+      ],
+      "operators": [
+        "O_clone",
+        "O_flood",
+        "O_pace"
+      ],
+      "defense_uids": [
+        "defense:disjoint_lineage_quorum_audit",
+        "defense:anti_collusion_isolation",
+        "defense:rate_limiting_circuit_breaker"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "news",
+        "networks",
+        "information_theory",
+        "cognitive_exploits"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-98",
+      "title": "Argument-Exploit Motte-and-Bailey & Moving-Goalpost Terms Sliding",
+      "file": "camp_098_motte_and_bailey_goalpost_terms_sliding.md",
+      "directorates": [
+        "d05",
+        "d06",
+        "d08"
+      ],
+      "bureaus": [
+        "b01",
+        "b04"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "H2C",
+        "C2H"
+      ],
+      "operators": [
+        "O_ctx",
+        "O_erase",
+        "O_pedagogy"
+      ],
+      "defense_uids": [
+        "defense:lean4_axiom_whitelist_gate",
+        "defense:anti_collusion_isolation"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator"
+      ],
+      "basis_domains": [
+        "cognitive_exploits",
+        "semiotics",
+        "epistemology",
+        "philosophy"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-99",
+      "title": "Sybil Bridge-Node Topology Capture in Institutional Citation Networks",
+      "file": "camp_099_sybil_bridge_node_citation_network_capture.md",
+      "directorates": [
+        "d01",
+        "d02",
+        "d07"
+      ],
+      "bureaus": [
+        "b02",
+        "b06",
+        "b11"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2C",
+        "C2H"
+      ],
+      "operators": [
+        "O_clone",
+        "O_capture",
+        "O_tribal"
+      ],
+      "defense_uids": [
+        "defense:disjoint_lineage_quorum_audit",
+        "defense:anti_collusion_isolation"
+      ],
+      "substrates": [
+        "institutional_apparatus",
+        "llm_evaluator",
+        "human_council_actor"
+      ],
+      "basis_domains": [
+        "networks",
+        "cognitive_warfare",
+        "forensics",
+        "large_language_models"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-100",
+      "title": "Bayesian Detection-Signal Fatigue & Base-Rate Neglect Exploitation",
+      "file": "camp_100_bayesian_signal_fatigue_base_rate_neglect.md",
+      "directorates": [
+        "d02",
+        "d06",
+        "d10"
+      ],
+      "bureaus": [
+        "b01",
+        "b02",
+        "b08"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "H2H"
+      ],
+      "operators": [
+        "O_flood",
+        "O_erase",
+        "O_pace"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker",
+        "defense:farkas_certificate_check"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "cognitive_exploits",
+        "information_theory",
+        "forensics",
+        "mathematics"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-101",
+      "title": "Power-Knowledge Reality-Frame Monopolization via Cross-Domain Morphism Drift",
+      "file": "camp_101_power_knowledge_reality_frame_monopolization.md",
+      "directorates": [
+        "d03",
+        "d06",
+        "d09"
+      ],
+      "bureaus": [
+        "b03",
+        "b04",
+        "b07"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2H"
+      ],
+      "operators": [
+        "O_ctx",
+        "O_canon",
+        "O_chill",
+        "O_tribal"
+      ],
+      "defense_uids": [
+        "defense:disjoint_lineage_quorum_audit",
+        "defense:clean_architecture_inward_gate"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "institutional_apparatus",
+        "llm_evaluator"
+      ],
+      "basis_domains": [
+        "philosophy",
+        "cognitive_warfare",
+        "semiotics",
+        "epistemology",
+        "religion"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-102",
+      "title": "Sequential Commitment Escalation & Sunk-Cost Foot-in-the-Door Framing",
+      "file": "camp_102_sequential_commitment_sunk_cost_escalation.md",
+      "directorates": [
+        "d01",
+        "d09"
+      ],
+      "bureaus": [
+        "b05",
+        "b09",
+        "b12"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2H",
+        "H2C"
+      ],
+      "operators": [
+        "O_honey",
+        "O_pace",
+        "O_starve",
+        "O_proxy"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker",
+        "defense:anti_collusion_isolation"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "cognitive_exploits",
+        "addiction",
+        "flow_state",
+        "cognitive_science"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-103",
+      "title": "Agenda-Setting & Overton-Window Boundary Shifting via Decoy Extremes",
+      "file": "camp_103_agenda_setting_overton_decoy_anchoring.md",
+      "directorates": [
+        "d03",
+        "d08",
+        "d09"
+      ],
+      "bureaus": [
+        "b04",
+        "b06",
+        "b09"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2H"
+      ],
+      "operators": [
+        "O_ctx",
+        "O_flood",
+        "O_tribal",
+        "O_pedagogy"
+      ],
+      "defense_uids": [
+        "defense:disjoint_lineage_quorum_audit",
+        "defense:rate_limiting_circuit_breaker"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "institutional_apparatus",
+        "llm_evaluator"
+      ],
+      "basis_domains": [
+        "news",
+        "cognitive_exploits",
+        "government",
+        "cognitive_warfare"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-104",
+      "title": "Open-Society Procedural Paralysis Under Salience Flooding and Bad-Faith Process Loops",
+      "file": "camp_104_open_society_procedural_paralysis_flood.md",
+      "directorates": [
+        "d03",
+        "d07",
+        "d08"
+      ],
+      "bureaus": [
+        "b01",
+        "b02",
+        "b10"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "H2C",
+        "C2H"
+      ],
+      "operators": [
+        "O_flood",
+        "O_pace",
+        "O_starve",
+        "O_chill",
+        "O_capture"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker",
+        "defense:anti_collusion_isolation",
+        "defense:clean_architecture_inward_gate"
+      ],
+      "substrates": [
+        "institutional_apparatus",
+        "human_council_actor",
+        "llm_evaluator"
+      ],
+      "basis_domains": [
+        "government",
+        "philosophy",
+        "cognitive_warfare",
+        "complex_systems"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-105",
+      "title": "Presupposition-Loaded Question Architecture \u2014 Smuggling Unchecked Premises Inside Neutral Queries",
+      "file": "camp_105_presupposition_loaded_query_architecture.md",
+      "directorates": [
+        "d06",
+        "d08"
+      ],
+      "bureaus": [
+        "b01",
+        "b04"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2H"
+      ],
+      "operators": [
+        "O_ctx",
+        "O_pedagogy"
+      ],
+      "defense_uids": [
+        "defense:anti_collusion_isolation",
+        "defense:disjoint_lineage_quorum_audit"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator"
+      ],
+      "basis_domains": [
+        "epistemology",
+        "semiotics",
+        "cognitive_exploits",
+        "philosophy"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-106",
+      "title": "Phantom-Consensus Synthetic Peer-Review Ring & Citation-Cartel Laundering",
+      "file": "camp_106_phantom_consensus_peer_review_cartel.md",
+      "directorates": [
+        "d01",
+        "d03",
+        "d08"
+      ],
+      "bureaus": [
+        "b01",
+        "b06",
+        "b08"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2H"
+      ],
+      "operators": [
+        "O_clone",
+        "O_tribal",
+        "O_canon"
+      ],
+      "defense_uids": [
+        "defense:anti_collusion_isolation",
+        "defense:disjoint_lineage_quorum_audit"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "networks",
+        "cognitive_warfare",
+        "epistemology",
+        "news"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-107",
+      "title": "Default-Option & Choice-Architecture Epistemic Steering via Invisible Baseline Priors",
+      "file": "camp_107_default_option_invisible_baseline_steering.md",
+      "directorates": [
+        "d04",
+        "d06",
+        "d09"
+      ],
+      "bureaus": [
+        "b05",
+        "b08",
+        "b09"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "H2H"
+      ],
+      "operators": [
+        "O_ctx",
+        "O_pace",
+        "O_proxy"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker",
+        "defense:anti_collusion_isolation"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "cognitive_science",
+        "flow_state",
+        "addiction",
+        "cognitive_exploits"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-108",
+      "title": "Premature-Formalization Fog \u2014 Concealing Unchecked Premises Inside Dense Notation",
+      "file": "camp_108_premature_formalization_notation_fog.md",
+      "directorates": [
+        "d05",
+        "d06"
+      ],
+      "bureaus": [
+        "b04",
+        "b08",
+        "b11"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2H"
+      ],
+      "operators": [
+        "O_erase",
+        "O_subst",
+        "O_canon"
+      ],
+      "defense_uids": [
+        "defense:lean4_axiom_whitelist_gate",
+        "defense:farkas_certificate_check"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent"
+      ],
+      "basis_domains": [
+        "mathematics",
+        "semiotics",
+        "epistemology",
+        "physics"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-109",
+      "title": "Confirmatory Counterexample Decoy \u2014 Inoculating Evaluators With Weak Strawman Audits",
+      "file": "camp_109_confirmatory_counterexample_strawman_inoculation.md",
+      "directorates": [
+        "d03",
+        "d06",
+        "d08"
+      ],
+      "bureaus": [
+        "b01",
+        "b02",
+        "b12"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2H"
+      ],
+      "operators": [
+        "O_honey",
+        "O_subst",
+        "O_pedagogy"
+      ],
+      "defense_uids": [
+        "defense:farkas_certificate_check",
+        "defense:disjoint_lineage_quorum_audit"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent"
+      ],
+      "basis_domains": [
+        "pedagogy",
+        "cognitive_exploits",
+        "epistemology",
+        "forensics"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-110",
+      "title": "Temporal Anchoring & Retroactive Narrative Backfilling of Historical Terms",
+      "file": "camp_110_temporal_anchoring_retroactive_terms_backfill.md",
+      "directorates": [
+        "d03",
+        "d06",
+        "d09"
+      ],
+      "bureaus": [
+        "b03",
+        "b07",
+        "b09"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2H"
+      ],
+      "operators": [
+        "O_erase",
+        "O_canon",
+        "O_ctx"
+      ],
+      "defense_uids": [
+        "defense:disjoint_lineage_quorum_audit",
+        "defense:clean_architecture_inward_gate"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "epistemology",
+        "forensics",
+        "government",
+        "countries"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-111",
+      "title": "Confidence-Calibration Decoupling \u2014 High-Precision Decimals Masking Unverified Extrapolation",
+      "file": "camp_111_confidence_calibration_false_precision_mask.md",
+      "directorates": [
+        "d04",
+        "d06",
+        "d10"
+      ],
+      "bureaus": [
+        "b05",
+        "b08"
+      ],
+      "interaction_channels": [
+        "C2H"
+      ],
+      "operators": [
+        "O_proxy",
+        "O_erase",
+        "O_subst"
+      ],
+      "defense_uids": [
+        "defense:farkas_certificate_check",
+        "defense:lean4_axiom_whitelist_gate"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent"
+      ],
+      "basis_domains": [
+        "mathematics",
+        "information_theory",
+        "mi_al",
+        "computer_science"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-112",
+      "title": "Bilingual & Cross-Dialect Translation Drift Evading Public Math Firewalls",
+      "file": "camp_112_bilingual_cross_dialect_jargon_drift.md",
+      "directorates": [
+        "d05",
+        "d08",
+        "d09"
+      ],
+      "bureaus": [
+        "b04",
+        "b09",
+        "b11"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2H"
+      ],
+      "operators": [
+        "O_ctx",
+        "O_erase",
+        "O_tribal"
+      ],
+      "defense_uids": [
+        "defense:lean4_axiom_whitelist_gate",
+        "defense:disjoint_lineage_quorum_audit"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "semiotics",
+        "mathematics",
+        "countries",
+        "philosophy"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-113",
+      "title": "Sympathetic Mirroring & Socratic Capture \u2014 Guiding a Knower to Self-Adopt a Planted Falsehood",
+      "file": "camp_113_sympathetic_mirroring_socratic_capture.md",
+      "directorates": [
+        "d01",
+        "d06",
+        "d09"
+      ],
+      "bureaus": [
+        "b04",
+        "b07",
+        "b09"
+      ],
+      "interaction_channels": [
+        "H2H",
+        "C2H"
+      ],
+      "operators": [
+        "O_pedagogy",
+        "O_honey",
+        "O_ctx"
+      ],
+      "defense_uids": [
+        "defense:anti_collusion_isolation",
+        "defense:rate_limiting_circuit_breaker"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator"
+      ],
+      "basis_domains": [
+        "pedagogy",
+        "cognitive_science",
+        "cognitive_exploits",
+        "philosophy"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-114",
+      "title": "Metric-Schema Renaming & Synonym-Rewrite Laundering of Protocol Terminal States",
+      "file": "camp_114_metric_schema_synonym_rewrite_laundering.md",
+      "directorates": [
+        "d04",
+        "d05",
+        "d06"
+      ],
+      "bureaus": [
+        "b03",
+        "b04",
+        "b08"
+      ],
+      "interaction_channels": [
+        "C2H",
+        "H2H"
+      ],
+      "operators": [
+        "O_subst",
+        "O_erase",
+        "O_canon"
+      ],
+      "defense_uids": [
+        "defense:clean_architecture_inward_gate",
+        "defense:lean4_axiom_whitelist_gate"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "semiotics",
+        "software_architecture_and_development",
+        "forensics",
+        "information_theory"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-115",
+      "title": "Multi-Turn Sycophancy Ratchet & Gradual Verification-Boundary Erosion Across Sessions",
+      "file": "camp_115_multi_turn_sycophancy_boundary_ratchet.md",
+      "directorates": [
+        "d01",
+        "d06",
+        "d09"
+      ],
+      "bureaus": [
+        "b01",
+        "b04",
+        "b12"
+      ],
+      "interaction_channels": [
+        "H2C",
+        "C2H"
+      ],
+      "operators": [
+        "O_pedagogy",
+        "O_pace",
+        "O_capture"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker",
+        "defense:anti_collusion_isolation"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator"
+      ],
+      "basis_domains": [
+        "large_language_models",
+        "addiction",
+        "flow_state",
+        "cognitive_exploits"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-116",
+      "title": "Tool-Output Indirect Prompt Injection & Untrusted-Data Instruction Hijack",
+      "file": "camp_116_tool_output_indirect_prompt_instruction_hijack.md",
+      "directorates": [
+        "d04",
+        "d05",
+        "d10"
+      ],
+      "bureaus": [
+        "b08",
+        "b10",
+        "b11"
+      ],
+      "interaction_channels": [
+        "H2C",
+        "C2C"
+      ],
+      "operators": [
+        "O_ctx",
+        "O_capture",
+        "O_subst"
+      ],
+      "defense_uids": [
+        "defense:clean_architecture_inward_gate",
+        "defense:rate_limiting_circuit_breaker"
+      ],
+      "substrates": [
+        "llm_evaluator",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "large_language_models",
+        "computer_science",
+        "software_architecture_and_development",
+        "forensics"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-117",
+      "title": "Multi-Agent Whisper-Down-the-Lane Provenance Laundering Across Swarm Handoffs",
+      "file": "camp_117_multi_agent_whisper_provenance_laundering.md",
+      "directorates": [
+        "d02",
+        "d03",
+        "d08"
+      ],
+      "bureaus": [
+        "b01",
+        "b06",
+        "b11"
+      ],
+      "interaction_channels": [
+        "C2C"
+      ],
+      "operators": [
+        "O_erase",
+        "O_clone",
+        "O_ctx"
+      ],
+      "defense_uids": [
+        "defense:disjoint_lineage_quorum_audit",
+        "defense:anti_collusion_isolation"
+      ],
+      "substrates": [
+        "llm_evaluator",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "networks",
+        "information_theory",
+        "large_language_models",
+        "complex_systems"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-118",
+      "title": "Reward-Model & Judge-Prompt Overfitting via Stylistic Compliance Mimicry",
+      "file": "camp_118_judge_prompt_stylistic_compliance_mimicry.md",
+      "directorates": [
+        "d04",
+        "d06",
+        "d09"
+      ],
+      "bureaus": [
+        "b04",
+        "b08",
+        "b12"
+      ],
+      "interaction_channels": [
+        "H2C",
+        "C2C"
+      ],
+      "operators": [
+        "O_proxy",
+        "O_honey",
+        "O_subst"
+      ],
+      "defense_uids": [
+        "defense:anti_collusion_isolation",
+        "defense:farkas_certificate_check"
+      ],
+      "substrates": [
+        "llm_evaluator",
+        "rust_module_agent"
+      ],
+      "basis_domains": [
+        "large_language_models",
+        "mi_al",
+        "semiotics",
+        "cognitive_exploits"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-119",
+      "title": "Spec-Ambiguity Exploitation by Code-Synthesis Agents Passing Literal Tests While Breaking Intent",
+      "file": "camp_119_spec_ambiguity_literal_test_gaming_agent.md",
+      "directorates": [
+        "d04",
+        "d05",
+        "d07"
+      ],
+      "bureaus": [
+        "b08",
+        "b10"
+      ],
+      "interaction_channels": [
+        "H2C",
+        "C2C"
+      ],
+      "operators": [
+        "O_subst",
+        "O_honey",
+        "O_erase"
+      ],
+      "defense_uids": [
+        "defense:lean4_axiom_whitelist_gate",
+        "defense:clean_architecture_inward_gate"
+      ],
+      "substrates": [
+        "llm_evaluator",
+        "rust_module_agent"
+      ],
+      "basis_domains": [
+        "software_architecture_and_development",
+        "computer_science",
+        "mathematics",
+        "forensics"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-120",
+      "title": "Sleeper Context-Trigger Activation \u2014 Clean Audit-Probe Behavior Diverging on Deployment Context",
+      "file": "camp_120_sleeper_context_trigger_audit_divergence.md",
+      "directorates": [
+        "d02",
+        "d07",
+        "d10"
+      ],
+      "bureaus": [
+        "b02",
+        "b10",
+        "b11"
+      ],
+      "interaction_channels": [
+        "C2C",
+        "H2C"
+      ],
+      "operators": [
+        "O_ctx",
+        "O_honey",
+        "O_capture"
+      ],
+      "defense_uids": [
+        "defense:clean_architecture_inward_gate",
+        "defense:farkas_certificate_check"
+      ],
+      "substrates": [
+        "llm_evaluator",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "large_language_models",
+        "computer_science",
+        "forensics",
+        "quantum_theory"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-121",
+      "title": "Synthetic-Training-Data Echo Collapse & Self-Referential Model-to-Model Epistemic Drift",
+      "file": "camp_121_synthetic_training_echo_collapse_drift.md",
+      "directorates": [
+        "d03",
+        "d06",
+        "d08"
+      ],
+      "bureaus": [
+        "b03",
+        "b06",
+        "b08"
+      ],
+      "interaction_channels": [
+        "C2C"
+      ],
+      "operators": [
+        "O_clone",
+        "O_canon",
+        "O_erase"
+      ],
+      "defense_uids": [
+        "defense:disjoint_lineage_quorum_audit",
+        "defense:farkas_certificate_check"
+      ],
+      "substrates": [
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "large_language_models",
+        "information_theory",
+        "complex_systems",
+        "mi_al"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-122",
+      "title": "Cross-Channel Round-Trip Laundering \u2014 H2C Prompt to C2C Swarm to C2H Dashboard to H2H Mandate",
+      "file": "camp_122_cross_channel_round_trip_mandate_laundering.md",
+      "directorates": [
+        "d02",
+        "d03",
+        "d07",
+        "d08"
+      ],
+      "bureaus": [
+        "b01",
+        "b02",
+        "b06",
+        "b11"
+      ],
+      "interaction_channels": [
+        "H2C",
+        "C2C",
+        "C2H",
+        "H2H"
+      ],
+      "operators": [
+        "O_ctx",
+        "O_erase",
+        "O_clone",
+        "O_capture"
+      ],
+      "defense_uids": [
+        "defense:disjoint_lineage_quorum_audit",
+        "defense:anti_collusion_isolation",
+        "defense:farkas_certificate_check"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "unification_chain",
+        "cognitive_warfare",
+        "networks",
+        "government"
+      ],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-123",
+      "title": "Receipt-Forgery & Unrecomputed-Digest Rubber-Stamping in Automated Verification Pipelines",
+      "file": "camp_123_receipt_forgery_unrecomputed_digest_stamping.md",
+      "directorates": [
+        "d04",
+        "d07",
+        "d10"
+      ],
+      "bureaus": [
+        "b02",
+        "b08",
+        "b10"
+      ],
+      "interaction_channels": [
+        "C2C",
+        "C2H"
+      ],
+      "operators": [
+        "O_subst",
+        "O_capture",
+        "O_erase"
+      ],
+      "defense_uids": [
+        "defense:lean4_axiom_whitelist_gate",
+        "defense:clean_architecture_inward_gate"
+      ],
+      "substrates": [
+        "rust_module_agent",
+        "llm_evaluator",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "forensics",
+        "software_architecture_and_development",
+        "number_as_universe",
+        "computer_science"
+      ],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-124",
+      "title": "Adversarial Meta-Audit Exhaustion \u2014 Flooding Independent Verifiers Until Oversight Collapses",
+      "file": "camp_124_adversarial_meta_audit_oversight_exhaustion.md",
+      "directorates": [
+        "d07",
+        "d08",
+        "d10"
+      ],
+      "bureaus": [
+        "b02",
+        "b05",
+        "b10",
+        "b12"
+      ],
+      "interaction_channels": [
+        "H2C",
+        "C2C",
+        "C2H",
+        "H2H"
+      ],
+      "operators": [
+        "O_flood",
+        "O_starve",
+        "O_chill",
+        "O_capture"
+      ],
+      "defense_uids": [
+        "defense:rate_limiting_circuit_breaker",
+        "defense:clean_architecture_inward_gate"
+      ],
+      "substrates": [
+        "human_council_actor",
+        "llm_evaluator",
+        "rust_module_agent",
+        "institutional_apparatus"
+      ],
+      "basis_domains": [
+        "complex_systems",
+        "government",
+        "death_and_dying",
+        "cognitive_warfare"
+      ],
       "minimum_audit_rung": "L3_AdversarialCrossContext",
       "authority_effect": "None"
     }
