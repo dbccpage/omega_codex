@@ -13,8 +13,8 @@ use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
 use thiserror::Error;
 
-use crate::hadamard::{flat_vector_from_5_cycles, normalized_overlap_sq};
-use crate::interval::ScaleR;
+use crate::n6_cover::hadamard::{flat_vector_from_5_cycles, normalized_overlap_sq};
+use crate::n6_cover::interval::ScaleR;
 
 pub const SCHEMA_EXACT_COVER_TREE_V1: &str = "ExactCoverTreeV1";
 
@@ -894,7 +894,7 @@ fn rat_box_to_5d_flat_vector(
     label: &RatBox,
     idx: usize,
     tag: WitnessTag,
-) -> Result<[crate::interval::ScaleZ; 6], CoverError> {
+) -> Result<[crate::n6_cover::interval::ScaleZ; 6], CoverError> {
     let bounds = label.to_big_bounds()?;
     if bounds.len() != 5 {
         return Err(CoverError::InvalidWitness {
@@ -915,7 +915,7 @@ fn rat_box_to_5d_flat_vector(
 }
 
 fn check_label_self_exclusion(
-    vecs: &[[crate::interval::ScaleZ; 6]],
+    vecs: &[[crate::n6_cover::interval::ScaleZ; 6]],
 ) -> Result<(), CoverError> {
     let sixth = BigRational::new(BigInt::one(), BigInt::from(6u32));
     for (idx, v) in vecs.iter().enumerate() {
@@ -2100,9 +2100,9 @@ mod tests {
         assert!(verify_cover_tree(&valid_cert).is_ok());
 
         // Replay must reject a positive collar too small for the advertised target.
-        let target = crate::dita_torus_global::default_eps_target();
+        let target = crate::n6_cover::dita_torus_global::default_eps_target();
         assert!(matches!(
-            crate::dita_torus_global::verify_dita_torus_tile_slice(&valid_cert, &target),
+            crate::n6_cover::dita_torus_global::verify_dita_torus_tile_slice(&valid_cert, &target),
             Err(CoverError::InvalidWitness {
                 tag: WitnessTag::QuartetBipartiteCliqueExclusion,
                 ..
@@ -2116,7 +2116,7 @@ mod tests {
             valid_cert.tree.clone(),
             valid_cert.tree.clone(),
         );
-        assert!(crate::dita_torus_global::extract_lean_slice(&malformed).is_err());
+        assert!(crate::n6_cover::dita_torus_global::extract_lean_slice(&malformed).is_err());
 
         let overclaimed_leaf = CoverNode::leaf(
             valid_domain.clone(),

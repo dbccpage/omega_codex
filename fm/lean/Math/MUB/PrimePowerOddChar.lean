@@ -349,7 +349,7 @@ theorem sumF_addLeft {FT RT : Type} (F : FinField FT) (R : StarDomain RT)
     (fun x => by rw [← F.add_assoc, F.add_neg_cancel, F.zero_add])
     f
 
-private theorem sumList_add {RT : Type} (R : StarDomain RT) :
+private theorem sumList_add {α RT : Type} (R : StarDomain RT) :
     ∀ (l : List α) (f g : α → RT),
       sumList R (l.map fun x => R.add (f x) (g x)) =
         R.add (sumList R (l.map f)) (sumList R (l.map g))
@@ -366,12 +366,12 @@ private theorem sumList_add {RT : Type} (R : StarDomain RT) :
     apply congrArg (R.add X)
     rw [← R.add_assoc Y S T, R.add_comm Y S, R.add_assoc S Y T]
 
-private theorem sumList_zero {RT : Type} (R : StarDomain RT) :
+private theorem sumList_zero {α RT : Type} (R : StarDomain RT) :
     ∀ (l : List α), sumList R (l.map fun _ => R.zero) = R.zero
   | [] => rfl
   | _ :: as => by simp only [List.map_cons, sumList, sumList_zero R as, R.zero_add]
 
-private theorem sumList_comm {RT : Type} (R : StarDomain RT) :
+private theorem sumList_comm {α β RT : Type} (R : StarDomain RT) :
     ∀ (l₁ : List α) (l₂ : List β) (f : α → β → RT),
       sumList R (l₁.map fun a => sumList R (l₂.map fun b => f a b)) =
         sumList R (l₂.map fun b => sumList R (l₁.map fun a => f a b))
@@ -417,7 +417,7 @@ theorem star_sumF {FT RT : Type} (F : FinField FT) (R : StarDomain RT) (f : FT �
   rw [star_sumList R, List.map_map]
   rfl
 
-private theorem sumList_const_one {RT : Type} (R : StarDomain RT) :
+private theorem sumList_const_one {α RT : Type} (R : StarDomain RT) :
     ∀ (l : List α), sumList R (l.map fun _ => R.one) = R.ofNat l.length
   | [] => rfl
   | _ :: as => by

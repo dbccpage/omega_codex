@@ -1406,11 +1406,7 @@ mod tests {
 
     #[test]
     fn streaming_zip_file_archive_matches_bytes_archive_and_digest() {
-        let kit = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-            .ancestors()
-            .nth(3)
-            .expect("repo root")
-            .join("kits/one-equator-three-axes/kits/isolated-equality.zip");
+        let kit = experiments_root().join("kits/one-equator-three-axes/kits/isolated-equality.zip");
         assert!(detect_lfs_pointer_file(&kit).expect("stat ok").is_none());
         let file_sha = sha256_reader(File::open(&kit).unwrap()).expect("sha256_reader");
         let raw = std::fs::read(&kit).expect("read");
@@ -1631,11 +1627,7 @@ mod tests {
 
     #[test]
     fn zip_file_archive_concurrent_positioned_reads_under_thread_scope() {
-        let kit = std::path::PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-            .ancestors()
-            .nth(3)
-            .expect("repo root")
-            .join("kits/one-equator-three-axes/kits/isolated-equality.zip");
+        let kit = experiments_root().join("kits/one-equator-three-axes/kits/isolated-equality.zip");
         let raw = std::fs::read(&kit).expect("read kit bytes");
         let in_mem = ZipBytesArchive::from_bytes(&raw).expect("open bytes zip");
         let streamed = ZipFileArchive::open(&kit).expect("open file zip");
@@ -1667,4 +1659,20 @@ mod tests {
             }
         });
     }
+}
+
+fn experiments_root() -> std::path::PathBuf {
+    let manifest_dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    if let Some(parent) = manifest_dir.parent() {
+        if parent.join("kits").is_dir() || parent.join("evidence").is_dir() {
+            return parent.to_path_buf();
+        }
+    }
+    for ancestor in manifest_dir.ancestors() {
+        let candidate = ancestor.join("experiments/mub_derivations");
+        if candidate.join("kits").is_dir() || candidate.join("evidence").is_dir() {
+            return candidate;
+        }
+    }
+    manifest_dir.to_path_buf()
 }

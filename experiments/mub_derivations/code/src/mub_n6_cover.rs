@@ -12,12 +12,12 @@ use std::path::{Path, PathBuf};
 use std::process::ExitCode;
 use std::time::Instant;
 
-use mub_n6_cover::cover_tree::{ExactCoverTreeV1, ExactRat};
-use mub_n6_cover::dita_torus_global::{
+use omega_mub::n6_cover::cover_tree::{ExactCoverTreeV1, ExactRat};
+use omega_mub::n6_cover::dita_torus_global::{
     default_eps_cert, extract_lean_slice, generate_dita_torus_global_cover,
     verify_dita_torus_global_cover, verify_dita_torus_tile_slice,
 };
-use mub_n6_cover::dita_witness::verify_dita_witnesses;
+use omega_mub::n6_cover::dita_witness::verify_dita_witnesses;
 use sha2::{Digest, Sha256};
 
 fn usage() -> ! {
@@ -121,7 +121,7 @@ fn run() -> Result<(), Box<dyn Error>> {
         "dita-global" => {
             let mut eps_num: Option<i64> = None;
             let mut eps_den: Option<i64> = None;
-            let directory = mub_n6_cover::artifact_directory(&std::env::current_dir()?);
+            let directory = omega_mub::n6_cover::artifact_directory(&std::env::current_dir()?);
             let mut out_path = directory.join("dita_torus_global_cover.json");
             let mut slice_path = directory.join("dita_torus_lean_slice.json");
             let mut compact = false;

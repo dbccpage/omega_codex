@@ -1,4 +1,4 @@
-import MUB.CoverTreeSoundness
+import CoverTreeSoundness
 
 /-!
 # MUBN6Full.ReflectedSlices

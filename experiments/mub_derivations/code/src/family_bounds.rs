@@ -354,11 +354,7 @@ mod tests {
     };
 
     fn kits_dir() -> PathBuf {
-        PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-            .ancestors()
-            .nth(3)
-            .expect("repo root")
-            .join("kits/one-equator-three-axes/kits")
+        super::experiments_root().join("kits/one-equator-three-axes/kits")
     }
 
     #[test]
@@ -733,4 +729,21 @@ mod tests {
             .expect_err("tampered localizer cap center must fail join_caps");
         assert!(err_join.contains("join_caps"), "unexpected err: {err_join}");
     }
+}
+
+#[cfg(test)]
+fn experiments_root() -> std::path::PathBuf {
+    let manifest_dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    if let Some(parent) = manifest_dir.parent() {
+        if parent.join("kits").is_dir() || parent.join("evidence").is_dir() {
+            return parent.to_path_buf();
+        }
+    }
+    for ancestor in manifest_dir.ancestors() {
+        let candidate = ancestor.join("experiments/mub_derivations");
+        if candidate.join("kits").is_dir() || candidate.join("evidence").is_dir() {
+            return candidate;
+        }
+    }
+    manifest_dir.to_path_buf()
 }

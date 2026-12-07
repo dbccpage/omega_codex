@@ -9,7 +9,7 @@ use num_bigint::BigInt;
 use num_rational::BigRational;
 use num_traits::{One, Signed, Zero};
 
-use crate::exact::cyclotomic::ri;
+use crate::omega_comparison::exact::cyclotomic::ri;
 
 /// Basis product table: `B[i]*B[j] = (k, m)` meaning `m * B[k]`
 /// (`sqrt2*sqrt3 = sqrt6`, `sqrt2*sqrt6 = 2 sqrt3`, ...).

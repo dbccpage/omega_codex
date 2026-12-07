@@ -1,5 +1,5 @@
-import MUB.Model
-import MUB.GlobalGapWitness
+import Model
+import GlobalGapWitness
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.LinearCombination
 

@@ -1,11 +1,11 @@
 //! Quantitative cross-overlap witnesses on the deposited Fourier–Diţă labels.
 //! The ray-to-label traversal is checked separately by `verify_dita_torus_global_cover`.
 
-use crate::cover_tree::{
+use crate::n6_cover::cover_tree::{
     verify_cover_tree, CertWitness, CoverError, CoverNode, ExactCoverTreeV1, ExactRat, RatBox,
     RatInterval, WitnessTag,
 };
-use crate::dita_torus_global::full_dita_domain;
+use crate::n6_cover::dita_torus_global::full_dita_domain;
 use num_rational::BigRational;
 use rayon::prelude::*;
 

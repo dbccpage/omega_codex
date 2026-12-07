@@ -1,4 +1,4 @@
-import MUB.ForcedRay
+import ForcedRay
 
 open MUB.ForcedRay
 

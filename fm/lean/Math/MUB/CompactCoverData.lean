@@ -1,5 +1,5 @@
-import MUB.CompactCoverLoader
-import MUB.CompactCoverGluing
+import CompactCoverLoader
+import CompactCoverGluing
 
 namespace MUBFullBridge.CompactCover
 set_option maxRecDepth 20000

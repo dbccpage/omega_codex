@@ -22,13 +22,13 @@ class LeanInventoryTests(unittest.TestCase):
         expected = {
             "fm/lean/mub/MUB/CenterLocus.lean": "fm/lean/Math/MUB/CenterLocus.lean",
             "fm/lean/mub/MUB/FramePotential.lean": "fm/lean/Math/MUB/FramePotential.lean",
-            "fm/lean/mub/tests/CubeFibersOracle.lean": "fm/lean/Math/MUB/Tests/CubeFibersOracle.lean",
+            "fm/lean/mub/tests/CubeFibersOracle.lean": "fm/lean/Math/MUB/Tests_CubeFibersOracle.lean",
             "lean4/Tfqm/Contract/Challenge/Mub6Balanced648Quadratic.lean":
-                "fm/lean/Math/MUB/reference/MUB/ChallengeMub6Balanced648Quadratic.lean",
+                "fm/lean/Math/MUB/Ref_ChallengeMub6Balanced648Quadratic.lean",
             "lean4/Tfqm/Contract/Solution/Mub6Balanced648Quadratic.lean":
-                "fm/lean/Math/MUB/reference/MUB/SolutionMub6Balanced648Quadratic.lean",
+                "fm/lean/Math/MUB/SolutionMub6Balanced648Quadratic.lean",
             "lean4/DerivationSources/Integration/ReadyIntake50/OddCharacteristic/MubPrimePowerOddCharacteristic.lean":
-                "fm/lean/Math/MUB/reference/MUB/MubPrimePowerOddCharacteristic.lean",
+                "fm/lean/Math/MUB/MubPrimePowerOddCharacteristic.lean",
         }
         for original, dest in expected.items():
             with self.subTest(original=original):

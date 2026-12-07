@@ -16,7 +16,7 @@ PINS = {
     "quaternionic_obstructions/circles_compact_cover.rs": "5a9d28b52fc089864bf2abe081fe1d810aea432dbb2aec998ed85778cdb037d6",
     "quaternionic_obstructions/pluecker_kernel.rs": "4f41ae2f7098800e9b7f54e6d24013cc56988e4a3ec8135e094d6a9930964c3a",
 }
-COVER = "experiments/mub_derivations/lean4/MUB/v_eq_iu_compact_cover.json"
+COVER = "experiments/mub_derivations/lean4/v_eq_iu_compact_cover.json"
 COVER_SHA = "db548f56be67ffd6f3a056a890d1b49293d6d1cb3cd10ac53b8420cdde716ca7"
 MANIFEST = """[package]
 name = "circle_seam_probe"

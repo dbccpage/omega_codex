@@ -4,7 +4,7 @@ import Mathlib.Analysis.CStarAlgebra.Matrix
 import Mathlib.Analysis.InnerProductSpace.SingularValues
 import Mathlib.LinearAlgebra.Matrix.SchurComplement
 import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
-import MUB.CenterGramBridge
+import CenterGramBridge
 
 /-!
 # Shifted Hermitian Sylvester Criterion, Frobenius/Weyl Perturbation & `CenterGramBridge`

@@ -2078,11 +2078,7 @@ mod tests {
     use std::path::PathBuf;
 
     fn t1_center_zip_path() -> PathBuf {
-        PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-            .ancestors()
-            .nth(3)
-            .expect("repo root")
-            .join("kits/one-equator-three-axes/proofs/T1-center-proof.zip")
+        super::experiments_root().join("kits/one-equator-three-axes/proofs/T1-center-proof.zip")
     }
 
     #[test]
@@ -2295,4 +2291,21 @@ mod tests {
         .is_err());
         assert!(ZipBytesArchive::from_bytes(b"not a zip archive").is_err());
     }
+}
+
+#[cfg(test)]
+fn experiments_root() -> std::path::PathBuf {
+    let manifest_dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    if let Some(parent) = manifest_dir.parent() {
+        if parent.join("kits").is_dir() || parent.join("evidence").is_dir() {
+            return parent.to_path_buf();
+        }
+    }
+    for ancestor in manifest_dir.ancestors() {
+        let candidate = ancestor.join("experiments/mub_derivations");
+        if candidate.join("kits").is_dir() || candidate.join("evidence").is_dir() {
+            return candidate;
+        }
+    }
+    manifest_dir.to_path_buf()
 }

@@ -1,9 +1,83 @@
-[workspace]
-resolver = "2"
-members = ["crates/mub_math", "crates/mub_n6_cover", "crates/omega-comparison"]
-
-[workspace.package]
+[package]
+name = "omega_mub_math"
+version = "0.1.0"
+edition = "2021"
 license = "Apache-2.0"
+description = "Exact mathematics and zero-float verifiers of mutually unbiased bases"
+autobins = false
+autotests = false
+
+[workspace]
+
+[lib]
+name = "omega_mub"
+path = "src/lib.rs"
+doctest = false
+
+[features]
+default = []
+omega_workspace = []
+external_mub_certificates = []
+szollosi_raw_isolation_research = []
+python = []
+extension-module = []
+
+[[bin]]
+name = "mub_invariant_systems"
+path = "src/mub_invariant_systems.rs"
+
+[[bin]]
+name = "ct_seed_geometry"
+path = "src/ct_seed_geometry.rs"
+
+[[bin]]
+name = "mub_n6_cover"
+path = "src/mub_n6_cover.rs"
+
+[[bin]]
+name = "verify_global_certificate"
+path = "src/verify_global_certificate.rs"
+
+[[bin]]
+name = "mub_cover"
+path = "src/mub_cover.rs"
+
+[[bin]]
+name = "verify_approximate_triple_floor"
+path = "src/approximate_triple_floor.rs"
+
+[[test]]
+name = "cube_fibers_lean"
+path = "src/test_cube_fibers_lean.rs"
+
+[[test]]
+name = "interval_lean"
+path = "src/test_interval_lean.rs"
+
+[[test]]
+name = "published_deposit"
+path = "src/test_published_deposit.rs"
+
+[[test]]
+name = "global_certificate_target"
+path = "src/test_global_certificate_target.rs"
+
+[dependencies]
+flate2 = "1"
+num-bigint = { version = "0.4", features = ["serde"] }
+num-integer = "0.1"
+num-rational = { version = "0.4", features = ["serde"] }
+num-traits = "0.2"
+rayon = "1.11"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["raw_value"] }
+sha2 = "0.10"
+thiserror = "2"
+
+[profile.dev]
+debug = 0
+opt-level = 2
+incremental = false
 
 [profile.release]
 overflow-checks = true

@@ -3,8 +3,8 @@
 //! Columns are stored as numerators with their squared normalization factors.
 //! This keeps every squared probability in Q(zeta_120).
 
-use omega_mub_math::arithmetic::cyclotomic120::{sqrt5_120, Cyc120 as Z};
-use omega_mub_math::arithmetic::rational::{ri, rq, Rational};
+use omega_mub::arithmetic::cyclotomic120::{sqrt5_120, Cyc120 as Z};
+use omega_mub::arithmetic::rational::{ri, rq, Rational};
 use std::array;
 
 struct Ray {

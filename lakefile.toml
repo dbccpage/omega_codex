@@ -74,7 +74,27 @@ defaultTargets = [
 
 [[lean_lib]]
 name = "DitaTorus"
-srcDir = "fm/lean/Math"
+srcDir = "fm/lean/Math/MUB"
+roots = ["DitaTorus"]
+globs = [
+  "DitaTorus",
+  "DitaTorus_Algebra",
+  "DitaTorus_Arithmetic",
+  "DitaTorus_Boxes",
+  "DitaTorus_Cover",
+  "DitaTorus_Encoding",
+  "DitaTorus_Frames",
+  "DitaTorus_Seeds",
+  "DitaTorus_Soundness",
+  "DitaTorus_Tiles0",
+  "DitaTorus_Tiles1",
+  "DitaTorus_Tiles2",
+  "DitaTorus_Tiles3",
+  "DitaTorus_Tiles4",
+  "DitaTorus_Tiles5",
+  "DitaTorus_Tiles6",
+  "DitaTorus_Tiles7",
+]
 
 [[lean_lib]]
 name = "PrimitiveDifference"
@@ -988,48 +1008,43 @@ roots = [
 
 [[lean_lib]]
 name = "MUBPairingImplementation"
-srcDir = "fm/lean/Math"
-roots = ["MUB.SzollosiLaurentPairing"]
-
-[[lean_lib]]
-name = "MUBPairingSource"
-srcDir = "fm/lean/Compatibility"
-roots = ["Tfqm.SzollosiLaurentPairing"]
+srcDir = "fm/lean/Math/MUB"
+roots = ["SzollosiLaurentPairing"]
 
 [[lean_lib]]
 name = "MUB"
-srcDir = "fm/lean/Math"
+srcDir = "fm/lean/Math/MUB"
 roots = [
-  "MUB.AgreementMargin",
-  "MUB.CenterLocus",
-  "MUB.CubeFibers",
-  "MUB.FramePotential",
-  "MUB.TwoCirculant",
-  "MUB.QuaternionicMUB6",
-  "MUB.IsolatedWall",
-  "MUB.CenterGramBridge",
-  "MUB.IsolatedLocus",
-  "MUB.QuaternionicObstructions",
-  "MUB.ExceptionalCorners",
-  "MUB.OpenAIFiniteBridge",
-  "MUB.DimensionTenStabilizer",
-  "MUB.PrimePowerOddChar",
-  "MUB.WeylHeisenbergD6",
-  "MUB.SmallDimensionMUB",
-  "MUB.TaoLaurentRing",
-  "MUB.TensorComposition",
-  "MUB.FiniteCornerReduction",
-  "MUB.CombinatorialGluing",
-  "MUB.ConditionalGap",
-  "MUB.FourierLandingBypass",
-  "MUB.Tfqm.TotalUnimodularity",
-  "MUB.Tfqm.SparseLanding",
-  "MUB.Tfqm.SparseLandingGeneral",
-  "MUB.Tfqm.L1CellBisectionBridge",
-  "MUB.ForcedRay",
-  "MUB.TwoProducts",
-  "MUB.QuartetLanding",
-  "MUB.ApproxTripleFloor",
+  "AgreementMargin",
+  "CenterLocus",
+  "CubeFibers",
+  "FramePotential",
+  "TwoCirculant",
+  "QuaternionicMUB6",
+  "IsolatedWall",
+  "CenterGramBridge",
+  "IsolatedLocus",
+  "QuaternionicObstructions",
+  "ExceptionalCorners",
+  "OpenAIFiniteBridge",
+  "DimensionTenStabilizer",
+  "PrimePowerOddChar",
+  "WeylHeisenbergD6",
+  "SmallDimensionMUB",
+  "TaoLaurentRing",
+  "TensorComposition",
+  "FiniteCornerReduction",
+  "CombinatorialGluing",
+  "ConditionalGap",
+  "FourierLandingBypass",
+  "Tfqm_TotalUnimodularity",
+  "Tfqm_SparseLanding",
+  "Tfqm_SparseLandingGeneral",
+  "Tfqm_L1CellBisectionBridge",
+  "ForcedRay",
+  "TwoProducts",
+  "QuartetLanding",
+  "ApproxTripleFloor",
 ]
 
 # Track N2 (HYP-N2-M0 / HYP-N2-M1): Fermat numbers, Goldbach coprimality, Euler-Lucas congruence; core only.

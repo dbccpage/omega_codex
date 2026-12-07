@@ -1,4 +1,4 @@
-import MUB.CombinatorialGluing
+import CombinatorialGluing
 
 namespace MUB.CombinatorialGluing
 

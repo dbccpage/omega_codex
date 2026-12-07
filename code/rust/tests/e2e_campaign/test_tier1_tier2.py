@@ -96,7 +96,7 @@ M1_M4_DEFERRED_OWNER_PREFIXES = (
     "runtime/runtime",
     "runtime/state",
     "runtime/symbol_host_runtime",
-    "sciences/physics/quantum_physics/mub",
+    "math/mub",
 )
 M1_M4_DEFERRED_TFQM_MANIFESTS = frozenset({
     "Cargo.toml",

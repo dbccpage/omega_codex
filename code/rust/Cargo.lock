@@ -1926,21 +1926,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "mub_n6_cover"
-version = "0.1.0"
-dependencies = [
- "num-bigint",
- "num-integer",
- "num-rational",
- "num-traits",
- "rayon",
- "serde",
- "serde_json",
- "sha2 0.10.9",
- "thiserror",
-]
-
-[[package]]
 name = "nalgebra"
 version = "0.33.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2331,29 +2316,14 @@ dependencies = [
  "num-integer",
  "num-rational",
  "num-traits",
- "omega_mub_math",
  "proc-macro2",
  "pyo3",
+ "rayon",
  "serde",
  "serde_json",
  "sha2 0.10.9",
  "syn 2.0.119",
  "thiserror",
-]
-
-[[package]]
-name = "omega_mub_math"
-version = "0.1.0"
-dependencies = [
- "engine_combinatorics",
- "engine_number_theory",
- "flate2",
- "num-bigint",
- "num-rational",
- "num-traits",
- "serde",
- "serde_json",
- "sha2 0.10.9",
 ]
 
 [[package]]

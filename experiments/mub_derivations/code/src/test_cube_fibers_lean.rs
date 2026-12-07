@@ -2,9 +2,9 @@
 //! `lake build MUB.CubeFibers`, then
 //! `lake env lean --run fm/lean/Math/MUB/Tests/CubeFibersOracle.lean > code/rust/math/mub/cube_fibers_lean.tsv`.
 
-use omega_mub_math::arithmetic::enumeration::weak_compositions;
-use omega_mub_math::arithmetic::{cyclotomic::Cyc12, rational::ri};
-use omega_mub_math::cube_fibers::verify_sixth_root_cube_fibers;
+use omega_mub::arithmetic::enumeration::weak_compositions;
+use omega_mub::arithmetic::{cyclotomic::Cyc12, rational::ri};
+use omega_mub::cube_fibers::verify_sixth_root_cube_fibers;
 use sha2::{Digest, Sha256};
 use std::collections::BTreeMap;
 
@@ -84,18 +84,28 @@ fn check_oracle(table: &str) -> Result<(), String> {
 #[test]
 fn source_bound_lean_moments_match_the_rust_census() {
     // Hash LF text so the check also works in a CRLF checkout.
-    let module = include_str!("../../lean4/MUB/CubeFibers.lean");
-    let oracle = include_str!("../../lean4/MUB/Tests/CubeFibersOracle.lean");
+    let lean_dir = lean_mub_dir();
+    let module = std::fs::read_to_string(lean_dir.join("CubeFibers.lean"))
+        .expect("read CubeFibers.lean");
+    let oracle = std::fs::read_to_string(lean_dir.join("Tests_CubeFibersOracle.lean"))
+        .expect("read Tests_CubeFibersOracle.lean");
     for (source, expected) in [
         (module, "2ae886b605b4739fb8e4e9aeb6eec681a4af9e8059da5187a5f5fd36f5cf74d8"),
-        (oracle, "2e08c622bcbc37b5b01dec9add6791641996f84ba0875cfa65d330557c4c044b"),
+        (oracle, "52b1af22fd0fa22582bb27831d057237f376ba9ae78ef91c8c82715af7726a22"),
     ] {
         let digest = Sha256::digest(source.replace("\r\n", "\n"));
         assert_eq!(format!("{digest:x}"), expected);
     }
+    let toolchain_path = if lean_dir.join("lean-toolchain").is_file() {
+        lean_dir.join("lean-toolchain")
+    } else {
+        lean_dir.parent().expect("lean parent").join("lean-toolchain")
+    };
     assert_eq!(
-        include_str!("../../lean4/lean-toolchain").trim(),
-        "leanprover/lean4:v4.33.0"
+        std::fs::read_to_string(toolchain_path)
+            .expect("read lean-toolchain")
+            .trim(),
+        "leanprover/lean4:v4.36.0"
     );
     check_oracle(FIXTURE).unwrap();
 }
@@ -121,4 +131,26 @@ fn rejects_a_changed_moment_and_missing_or_duplicate_keys() {
         check_oracle(&duplicated),
         Err(format!("duplicate histogram {CONTROL}"))
     );
+}
+
+fn lean_mub_dir() -> std::path::PathBuf {
+    let manifest_dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    if let Some(parent) = manifest_dir.parent() {
+        let standalone_lean = parent.join("lean4");
+        if standalone_lean.is_dir() {
+            if standalone_lean.join("MUB/v_eq_iu_compact_cover.json").is_file()
+                && !standalone_lean.join("v_eq_iu_compact_cover.json").is_file()
+            {
+                return standalone_lean.join("MUB");
+            }
+            return standalone_lean;
+        }
+    }
+    for ancestor in manifest_dir.ancestors() {
+        let candidate = ancestor.join("fm/lean/Math/MUB");
+        if candidate.is_dir() {
+            return candidate;
+        }
+    }
+    manifest_dir.to_path_buf()
 }

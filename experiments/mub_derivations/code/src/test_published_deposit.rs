@@ -1,7 +1,7 @@
 //! Opt-in replay of the published wall, its row margins and the isolated equality locus.
 use std::path::PathBuf;
 
-use omega_mub_math::{isolated_locus, isolated_wall, published_ratios};
+use omega_mub::{isolated_locus, isolated_wall, published_ratios};
 
 #[test]
 #[ignore = "requires the v1.3 Zenodo deposit and its extracted baseline evidence"]

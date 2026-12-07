@@ -1,4 +1,4 @@
-import MUB.IntervalSoundness
+import IntervalSoundness
 
 /-!
 # MUBN6Full.CoverTreeSoundness

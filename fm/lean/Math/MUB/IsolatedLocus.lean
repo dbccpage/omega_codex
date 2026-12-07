@@ -1,5 +1,5 @@
 import Std
-import MUB.IsolatedWall
+import IsolatedWall
 
 /-!
 Combinatorial bidegree dimensions, split-prime root witnesses, exact 72-element

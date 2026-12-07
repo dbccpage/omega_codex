@@ -6,17 +6,12 @@ import json
 from pathlib import Path
 import subprocess
 
-if __package__:
-    from .check_dual_home_parity import standalone_cover_path, standalone_math_path
-else:
-    from check_dual_home_parity import standalone_cover_path, standalone_math_path
-
 HERE = Path(__file__).resolve().parents[1]
 ROOT = HERE.parents[1]
 EXPERIMENT = HERE.relative_to(ROOT).as_posix()
-DESTINATIONS = {"Rust": "code/src", "Python": "code/python", "Lean": "lean4"}
+DESTINATIONS = {"Rust": "code", "Python": "code/python", "Lean": "lean4"}
 ENTRYPOINTS = {
-    "Rust": "code/rust/sciences/physics/quantum_physics/mub/bin/mub_invariant_systems.rs",
+    "Rust": "code/rust/math/mub/src/mub_invariant_systems.rs",
     "Python": f"{EXPERIMENT}/code/python/mub_invariant_systems.py",
     "Lean": "lakefile.toml",
 }
@@ -28,13 +23,10 @@ def table(relative):
 
 
 def rust_copies(groups):
-    for group, prefix, adapt in (
-        ("Repository MUB mathematics and certificate tests", "code/rust/math/mub", standalone_math_path),
-        ("Dimension-six cover verifier", "code/rust/math/mub", standalone_cover_path),
-    ):
-        for source in sorted(groups.get(group, [])):
-            destination = adapt(Path(source).relative_to(prefix))
-            yield source, f"{EXPERIMENT}/code/{destination.as_posix()}"
+    for source in sorted(groups.get("Repository MUB mathematics and verification", [])):
+        if source.startswith("code/rust/math/mub/src/") and source.endswith(".rs"):
+            rel = Path(source).relative_to("code/rust/math/mub")
+            yield source, f"{EXPERIMENT}/code/{rel.as_posix()}"
 
 
 def inventories():
@@ -54,12 +46,8 @@ def inventories():
             collection = path[len(EXPERIMENT) + 1:].split("/")[0]
             role = {"code": "Program interface and parity checks", "inventory": "Program inventories",
                     "archive": "Archived source"}.get(collection, collection)
-        elif path.startswith("code/rust/math/mub/n6_"):
-            role = "Dimension-six cover verifier"
         elif path.startswith("code/rust/math/mub/"):
-            role = "Repository MUB mathematics and certificate tests"
-        elif path.startswith("code/rust/sciences/physics/quantum_physics/mub/"):
-            role = "Repository physics, native controls and command line"
+            role = "Repository MUB mathematics and verification"
         elif path == "code/rust/wdp/ddc/mub_cochain.rs":
             role = "WDP cochain obstruction search and proof obligations (engine_wdp)"
         elif path in lean:

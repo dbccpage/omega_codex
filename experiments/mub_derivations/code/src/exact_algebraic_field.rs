@@ -8,8 +8,8 @@
 use num_rational::BigRational;
 use num_traits::Zero;
 
-use crate::exact::interval::Interval;
-use crate::exact::real_algebraic_number::RealAlgebraicNumber;
+use crate::omega_comparison::exact::interval::Interval;
+use crate::omega_comparison::exact::real_algebraic_number::RealAlgebraicNumber;
 
 /// Sparse multiplication rule: basis_i * basis_j contributes `coeff` to basis_k.
 #[derive(Clone, Debug)]

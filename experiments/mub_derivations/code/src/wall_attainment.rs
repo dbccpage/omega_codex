@@ -13,7 +13,7 @@
 //! the float room modules) and the evidence-JSON emission are out of scope — the
 //! passing test is the verification artifact.
 
-use crate::exact::cyclotomic::{c1, icyc, pos_quad, ri, rq, sqrt2, sqrt3, sqrt6, Cyc, L1};
+use crate::omega_comparison::exact::cyclotomic::{c1, icyc, pos_quad, ri, rq, sqrt2, sqrt3, sqrt6, Cyc, L1};
 
 // --- witness data (exact constants over K) --------------------------------
 
