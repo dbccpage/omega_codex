@@ -44,6 +44,7 @@ atlas/papers/000_anomalon_cosmos/
 │   ├── docs/
 │   └── education/            # Relocated MSS-N strand (formerly education/003_mssn/)
 ├── ANA-003-GEN/              # Level 3: Genesis unified atlas (relocated from atlas/papers/000_genesis/)
+│   └── education/            # Relocated U1 Genesis strand (formerly education/004_u1_genesis/)
 └── ANA-004_wdp/              # Level 4: Witnessed Difference Programme (tentative; depends on ANA-003)
 ```
 

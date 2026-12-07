@@ -8,7 +8,7 @@
 
 **Counterexamples / Excluded Scope.** A singleton with an always-nonzero comparison shows why a negative comparison alone needs reflexive-zero evidence to prove inequality. The table (+,+,+,-) passes the first fibre and fails the second under the same operation. Reflection preserves both {1/2} and {1/4,3/4}. These cases obstruct transferring identity, a fibre verdict or a critical-line conclusion without the additional law.
 
-**Lean / Rust / Receipt Pointers.** [Lean module](../../lean4/MirrorWitnessTransport.lean), [finite exact checks](../../code/check_mirror_witnesses.py), [verification receipt](verification.json), [API manifest](receipts.json), [exact prompts](prompts.md) and [supplied text](supplied_fugu_max.txt).
+**Lean / Rust / Receipt Pointers.** [Lean module](../../../lean4/MirrorWitnessTransport.lean), [finite exact checks](../../code/check_mirror_witnesses.py), [verification receipt](verification.json), [API manifest](receipts.json), [exact prompts](prompts.md) and [supplied text](supplied_fugu_max.txt).
 
 | Prompt | Checked conclusion | Premise carrying the result |
 | --- | --- | --- |
@@ -30,8 +30,8 @@ The finite character result relates to primitive-character reduction in the Diri
 Run from the repository root with the pinned Lean 4.35.0 toolchain and Python 3.
 
 ```sh
-(cd education/002_sn/lean4 && lake build SnPresentation)
-python -B education/002_sn/code/check_mirror_witnesses.py
+(cd atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4 && lake build SnPresentation)
+python -B atlas/papers/000_anomalon_cosmos/ANA-001-SN/education/code/check_mirror_witnesses.py
 ```
 
 The new logical receipt theorems use no axioms. The sign-transport and finite descent proofs report at most `propext` and `Quot.sound`. The verification receipt binds these checks to source digests. The API manifest records model identifiers, prompt hashes, statuses and usage. Full response objects are preserved losslessly as gzip files.

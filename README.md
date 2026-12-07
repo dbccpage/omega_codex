@@ -4,7 +4,7 @@ Genesis to Cosmos studies: one home for the developing account of marks, questio
 
 ## New here?
 
-[U1 Genesis](education/004_u1_genesis/README.md) brings together the historical lessons and the reconstruction. Its [beginner wiki](education/004_u1_genesis/start_here/README.md) teaches each idea through a toy you can hold, then gives the project's exact statement, its status and its limits. It needs no mathematics beyond school arithmetic.
+[U1 Genesis](atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/README.md) brings together the historical lessons and the reconstruction. Its [beginner wiki](atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/start_here/README.md) teaches each idea through a toy you can hold, then gives the project's exact statement, its status and its limits. It needs no mathematics beyond school arithmetic.
 
 ## Setup and review
 

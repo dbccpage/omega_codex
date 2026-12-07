@@ -1,6 +1,6 @@
 # Majorana models and readouts
 
-The [Majorana monograph](the_majorana_problem.md) and its [claim ledger](the_majorana_problem_claim_ledger.md) cover the finite models in this archive. The [Microsoft Majorana paper](microsoft_majorana_problem.md) and its [claim ledger](qm_212_microsoft_majorana_problem_claim_ledger.md) track which conclusions the available observations support.
+The [Majorana monograph](the_majorana_problem.md) and its [claim ledger](the_majorana_problem_claim_ledger.md) cover the finite models in this archive. The [Microsoft Majorana paper](microsoft_majorana_problem.md) and its [claim ledger](qm_212_microsoft_majorana_problem_claim_ledger.md) track which conclusions the available observations support. The local readout note is [finite_readout_program.md](finite_readout_program.md). The moved GF(2) engine is [code/python/omega_engine_majorana](code/python/omega_engine_majorana). Integer replays are [code/python/readout_replay.py](code/python/readout_replay.py) and [code/rust/readout_replay.rs](code/rust/readout_replay.rs). The 2×2 distance check is [lean4/MajoranaTorusDistance.lean](lean4/MajoranaTorusDistance.lean).
 
 ## Equal ring spectra, opposite boundary-parity products
 

@@ -1,0 +1,185 @@
+{
+  "status": "PASS",
+  "checked_utc": "2026-12-07T07:36:00.104750+00:00",
+  "scope": "Fresh small models and conditional theorems; original repository proofs were not replayed.",
+  "compiler": {
+    "version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "binary_sha256": "e8baaa71855a616dc351028f3ad2200051b0671f423a1696a100e809302d5550",
+    "flags": [
+      "-DwarningAsError=true"
+    ]
+  },
+  "lean_source": {
+    "file": "GenesisExamples.lean",
+    "sha256": "49ccf58a5e0ef1d7ab718d13c05ba79fb9bdbbb1c8634b284888568d8c336987",
+    "lines": 319
+  },
+  "theorem_count": 41,
+  "all_named_theorems_audited": true,
+  "axiom_footprints": {
+    "GenesisExamples.Progress.collapsed_of_no_tests": [],
+    "GenesisExamples.Progress.distinct_and_collapsed": [],
+    "GenesisExamples.Progress.unary_mark_separates": [],
+    "GenesisExamples.Progress.obstruction_iff_demand": [],
+    "GenesisExamples.Progress.demanded_pair_obstructed": [],
+    "GenesisExamples.Progress.no_demand_quiescent": [],
+    "GenesisExamples.Progress.quiescent_with_distinct_collapsed_pair": [],
+    "GenesisExamples.Progress.strict_decrease_budget": [],
+    "GenesisExamples.Progress.rounds_le_initial_budget": [],
+    "GenesisExamples.Progress.rounds_le_supplied_pair_budget": [],
+    "GenesisExamples.Difference.ne_of_local_refusal": [],
+    "GenesisExamples.Difference.singleton_assertion": [],
+    "GenesisExamples.Difference.host_ne_without_relation": [],
+    "GenesisExamples.Difference.preserved_edge_ne": [],
+    "GenesisExamples.Difference.no_decoder": [],
+    "GenesisExamples.Difference.changed_result_requires_changed_support": [],
+    "GenesisExamples.Difference.output_can_escape_support": [],
+    "GenesisExamples.Difference.D2_collapses_iff": [],
+    "GenesisExamples.Difference.S2_collapses_iff": [],
+    "GenesisExamples.Difference.same_collapse_test": [],
+    "GenesisExamples.Difference.D2_preserving_rigid": [],
+    "GenesisExamples.Difference.S2_swap": [],
+    "GenesisExamples.Difference.D2_not_swap": [],
+    "GenesisExamples.Difference.swap_invariant_cannot_separate": [],
+    "GenesisExamples.Difference.swap_has_no_fixed_point": [],
+    "GenesisExamples.Difference.deterministic_id_equivariant": [],
+    "GenesisExamples.Boundary.same_boundary_different_filling": [],
+    "GenesisExamples.Boundary.complete_boundary_does_not_force_face": [],
+    "GenesisExamples.Boundary.boundary_squared_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "GenesisExamples.Boundary.opposite_orientation_squared_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "GenesisExamples.Boundary.tetrahedron_euler_counts": [],
+    "GenesisExamples.Boundary.nested_address_example": [],
+    "GenesisExamples.EdgeReplay.one_swap_changes": [],
+    "GenesisExamples.EdgeReplay.two_swaps_return": [],
+    "GenesisExamples.EdgeReplay.swap_is_reverse": [],
+    "GenesisExamples.EdgeReplay.reverse_is_fresh": [
+      "propext"
+    ],
+    "GenesisExamples.EdgeReplay.append_reverse_commutes_with_swap": [],
+    "GenesisExamples.EdgeReplay.concrete_sizes": [],
+    "GenesisExamples.EdgeReplay.concrete_gap": [],
+    "GenesisExamples.EdgeReplay.swapped_gap": [],
+    "GenesisExamples.EdgeReplay.same_cost_different_edge": []
+  },
+  "no_source_axiom_declarations": true,
+  "compile_stdout": "'GenesisExamples.Progress.collapsed_of_no_tests' does not depend on any axioms\n'GenesisExamples.Progress.distinct_and_collapsed' does not depend on any axioms\n'GenesisExamples.Progress.unary_mark_separates' does not depend on any axioms\n'GenesisExamples.Progress.obstruction_iff_demand' does not depend on any axioms\n'GenesisExamples.Progress.demanded_pair_obstructed' does not depend on any axioms\n'GenesisExamples.Progress.no_demand_quiescent' does not depend on any axioms\n'GenesisExamples.Progress.quiescent_with_distinct_collapsed_pair' does not depend on any axioms\n'GenesisExamples.Progress.strict_decrease_budget' does not depend on any axioms\n'GenesisExamples.Progress.rounds_le_initial_budget' does not depend on any axioms\n'GenesisExamples.Progress.rounds_le_supplied_pair_budget' does not depend on any axioms\n'GenesisExamples.Difference.ne_of_local_refusal' does not depend on any axioms\n'GenesisExamples.Difference.singleton_assertion' does not depend on any axioms\n'GenesisExamples.Difference.host_ne_without_relation' does not depend on any axioms\n'GenesisExamples.Difference.preserved_edge_ne' does not depend on any axioms\n'GenesisExamples.Difference.no_decoder' does not depend on any axioms\n'GenesisExamples.Difference.changed_result_requires_changed_support' does not depend on any axioms\n'GenesisExamples.Difference.output_can_escape_support' does not depend on any axioms\n'GenesisExamples.Difference.D2_collapses_iff' does not depend on any axioms\n'GenesisExamples.Difference.S2_collapses_iff' does not depend on any axioms\n'GenesisExamples.Difference.same_collapse_test' does not depend on any axioms\n'GenesisExamples.Difference.D2_preserving_rigid' does not depend on any axioms\n'GenesisExamples.Difference.S2_swap' does not depend on any axioms\n'GenesisExamples.Difference.D2_not_swap' does not depend on any axioms\n'GenesisExamples.Difference.swap_invariant_cannot_separate' does not depend on any axioms\n'GenesisExamples.Difference.swap_has_no_fixed_point' does not depend on any axioms\n'GenesisExamples.Difference.deterministic_id_equivariant' does not depend on any axioms\n'GenesisExamples.Boundary.same_boundary_different_filling' does not depend on any axioms\n'GenesisExamples.Boundary.complete_boundary_does_not_force_face' does not depend on any axioms\n'GenesisExamples.Boundary.boundary_squared_zero' depends on axioms: [propext, Quot.sound]\n'GenesisExamples.Boundary.opposite_orientation_squared_zero' depends on axioms: [propext, Quot.sound]\n'GenesisExamples.Boundary.tetrahedron_euler_counts' does not depend on any axioms\n'GenesisExamples.Boundary.nested_address_example' does not depend on any axioms\n'GenesisExamples.EdgeReplay.one_swap_changes' does not depend on any axioms\n'GenesisExamples.EdgeReplay.two_swaps_return' does not depend on any axioms\n'GenesisExamples.EdgeReplay.swap_is_reverse' does not depend on any axioms\n'GenesisExamples.EdgeReplay.reverse_is_fresh' depends on axioms: [propext]\n'GenesisExamples.EdgeReplay.append_reverse_commutes_with_swap' does not depend on any axioms\n'GenesisExamples.EdgeReplay.concrete_sizes' does not depend on any axioms\n'GenesisExamples.EdgeReplay.concrete_gap' does not depend on any axioms\n'GenesisExamples.EdgeReplay.swapped_gap' does not depend on any axioms\n'GenesisExamples.EdgeReplay.same_cost_different_edge' does not depend on any axioms\n",
+  "compile_stderr": "",
+  "inputs": [
+    {
+      "file": "astra-01.json",
+      "sha256": "460fe490fcaee035a97e267503adaa2fe806ed7f058406941308cbb7e7244ca1",
+      "bytes": 1153,
+      "words": 64
+    },
+    {
+      "file": "01_19l57g1_structure_from_obstruction.md",
+      "sha256": "f79bd64895aa441526692fc97a83db32922809ac678cb60d5a96edcd05b22846",
+      "bytes": 27076,
+      "words": 4387
+    },
+    {
+      "file": "04_containerless_greenfield_derivation_primitive_difference.md",
+      "sha256": "391a1ab94b80a804a8218cb2b2fb9af85dac4cdfc056737e7879f4d0ef64a603",
+      "bytes": 27943,
+      "words": 4482
+    },
+    {
+      "file": "fugu-01.json",
+      "sha256": "eb7836172df692df64aa5dc02b8eefffdbd978895b135122189f3a02ee124ccd",
+      "bytes": 731,
+      "words": 46
+    },
+    {
+      "file": "nemotron-01.json",
+      "sha256": "a7595ab34a14a85bcd61e6c69f099d5f9ed16fbc84a3290150d198ea9747ca7c",
+      "bytes": 1113,
+      "words": 59
+    },
+    {
+      "file": "02_greenfield_derivation_emergence_vs_metatheory_cost(1).md",
+      "sha256": "92b587ffb3b1d2f28a3b238861e365502a1c7dea1d770d4ce2e3835ae8865aa6",
+      "bytes": 28146,
+      "words": 4412
+    },
+    {
+      "file": "nemotron.md",
+      "sha256": "1f181f6938f341ecf218aa68a94133dbb2feeb04a78c6d4e36588b2fb8f27c97",
+      "bytes": 7525,
+      "words": 902
+    },
+    {
+      "file": "README(20261207-072403).md",
+      "sha256": "1957d9e719fa53f9cdb2341f6975e833e6b73ee90c7370fa4582af30ab752263",
+      "bytes": 3069,
+      "words": 369
+    },
+    {
+      "file": "astra.md",
+      "sha256": "feafc64c37a6cece9a106c508e13a847db6ec288f93884db11dfe60d38f9759b",
+      "bytes": 4449,
+      "words": 539
+    },
+    {
+      "file": "03_primitive_difference_irreflexivity_and_choice_cost.md",
+      "sha256": "36e67478d2c7ab4377f0ca7dff073eeea487b3aabf400ba0e5605234566f8be5",
+      "bytes": 26250,
+      "words": 4147
+    },
+    {
+      "file": "prompt(1).md",
+      "sha256": "345e1b0cc3bd4135b7e047eb5c03284942e82c06ce94c36c3e2512e90d33dd38",
+      "bytes": 23419,
+      "words": 2533
+    }
+  ],
+  "source_topics": {
+    "Progress": [
+      "Track01:54-102,172-178,280-308",
+      "Track02:176-200"
+    ],
+    "Difference": [
+      "Track03:138-194,220-256,296-358",
+      "Track04:180-212,240-260,282-322"
+    ],
+    "Boundary": [
+      "Track01:216-266",
+      "Track02:216-220,248-274",
+      "Track04:376-408"
+    ],
+    "EdgeReplay": [
+      "prompt(1).md:181-185,198-201,212-215",
+      "astra.md:7"
+    ]
+  },
+  "reported_only": [
+    "inert-seed original calculus",
+    "supply_no_op",
+    "mu1/mu2 optimality classification",
+    "original dimension-indexed ladder",
+    "two-capability recording cost"
+  ],
+  "open_or_unspecified": [
+    "infinite continuation",
+    "F1 choice-cost conservation",
+    "general carrying-map/reachability criterion"
+  ],
+  "omitted": [
+    "Repeated transcript dialogue and metaphors",
+    "Physical extrapolations without supplied definitions",
+    "Provider request metadata",
+    "Unexecutable theorem #eval commands",
+    "Unsupported CI or historical execution claims"
+  ],
+  "generation_receipts": "Prompt/answer hashes match the provided generation records; these are not mathematical proof receipts.",
+  "math_sheet": {
+    "file": "GENESIS_MATH.md",
+    "sha256": "4b8545ae9564126ccdbf99f38e6318b03a2304320eb8fc6dc108e65d47d6242a",
+    "words": 851
+  }
+}

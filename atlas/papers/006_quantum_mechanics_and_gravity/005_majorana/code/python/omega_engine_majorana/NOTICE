@@ -1,0 +1,7 @@
+Omega Majorana GF(2) Terminalizer
+Copyright 2026 Jeremy H. Carroll
+
+This project demonstrates finite algebraic terminalization of declared
+GF(2) parity/coherence carriers. It does not claim physical Majorana
+hardware construction, physical Majorana zero-mode generation, or quantum
+speedup.

@@ -1,7 +1,7 @@
 # ANA-001: S(n) — Reports, Counting, and Arithmetic Extensions
 
 - **Level ID:** `ANA-001`
-- **Status:** `DRAFT / SUITE DOCS INGESTED` (`lean4/` and `code/` unpacking pending from archive [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip); upstream archive receipt recorded `PASS` under Lean `v4.33.0`)
+- **Status:** `DRAFT / SUITE DOCS & LEAN4 INTEGRATED` ([`lean4/`](lean4/lakefile.lean) houses the integrated 6-module `SnPresentation` Lake package built from former `education/lean4/` + `SnArithmetic.lean`; archived suite modules remain in [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) with `code/` unpacking still pending)
 - **Depends On:** [`ANA-000-PREGEN`](../ANA-000-PREGEN/paper.md) (interface boundary currently supplied externally rather than derived from emptiness)
 - **Holds On (Terms):** Lean `v4.33.0` dependent type theory (`Init`-only; `propext` and `Quot.sound` where noted), explicitly declared value/expression representations (`Tally`, `BalInt`, `SnGauss`, `SnGaussRat`), and explicitly declared task, capacity, and encoding policies
 - **Source Suite Artifacts:** [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) · [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md)
@@ -80,7 +80,7 @@ The packaged `verification/receipt.json` inside [`docs/ANA-001_Sn_Suite.zip`](do
 | Custom module axioms / `sorryAx` / `Classical.choice` | `None found` |
 | Exact finite Python check groups (`verify.py`) | `7` passed (including singleton omission & Heron `x = 1/10` counterexample) |
 
-Note: [`lean4/`](lean4/.gitkeep), [`code/`](code/.gitkeep), and [`code/test/`](code/test/.gitkeep) in this folder are currently empty skeletons awaiting unpacked placement from [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) and local replay.
+Note: [`lean4/`](lean4/lakefile.lean) now integrates the five `SnPresentation` modules formerly under `education/lean4/` (`SnSyntax.lean`, `SnCarrier.lean`, `SnTheorems.lean`, `SnOffImage.lean`, `MirrorWitnessTransport.lean`) together with [`SnArithmetic.lean`](lean4/SnArithmetic.lean) (relocated from `experiments/anomalon_cosmos/sn_arithmetic/`, which has been removed) and builds via `lake build` (`leanprover/lean4:v4.35.0`, `Init`-only, zero `sorryAx`, zero `Classical.choice`, zero custom axioms). [`code/`](code/.gitkeep) and [`code/test/`](code/test/.gitkeep) remain empty skeletons awaiting unpacked placement from [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip).
 
 ---
 
@@ -97,9 +97,9 @@ Top three priorities highlighted for the next round (all 7 listed in [`docs/ANA-
 ## 6. Claim-Hygiene Summary
 
 1. **What it supports:** Reorganization of the `ANA-001` `S(n)` suite into [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md) and [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip), relocation of the `S(n)` educational strand (`166` files) from `education/002_sn/` into [`education/`](education/README.md) alongside the folder scaffold here, recording five concrete mathematical/naming repairs and an archive verification receipt covering `14` Lean modules (`416` explicit public theorems, `0` custom/`sorryAx`/`Classical.choice`) and `7` finite Python check groups.
-2. **What it does not support:** Derivation of `ANA-000` Pre-Genesis carriers from nothing, a general positive-glyph lower bound across unrestricted encodings, convergence of Heron iteration, analytic zeta claims, or local unpacked execution inside [`lean4/`](lean4/.gitkeep) / [`code/`](code/.gitkeep) (not yet extracted from the zip).
-3. **Narrowest defensible claim:** Under the declared host, carrier representations, and policy terms documented in [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md), the packaged `ANA-001` archive preserves the repaired `S(n)` / `MSS-N` models, counterexamples, and arithmetic extension ladder with its scope boundaries intact inside [`docs/`](docs/ANA-001_Sn.md), while [`education/`](education/README.md) houses the relocated educational `S(n)` corpus.
-4. **Next test needed:** Extract/reconcile [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) into [`lean4/`](lean4/.gitkeep), [`code/`](code/.gitkeep), and [`code/test/`](code/test/.gitkeep) (or link directly per project decision), run `verify.py --lean <lean>` locally, and tackle open Question 1 (initial admission transition).
+2. **What it does not support:** Derivation of `ANA-000` Pre-Genesis carriers from nothing, a general positive-glyph lower bound across unrestricted encodings, convergence of Heron iteration, analytic zeta claims, or unpacked execution inside [`code/`](code/.gitkeep) (not yet extracted from the zip).
+3. **Narrowest defensible claim:** Under the declared host, carrier representations, and policy terms documented in [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md), the packaged `ANA-001` archive preserves the repaired `S(n)` / `MSS-N` models, counterexamples, and arithmetic extension ladder with its scope boundaries intact inside [`docs/`](docs/ANA-001_Sn.md), [`lean4/`](lean4/lakefile.lean) builds the integrated 6-module `Init`-only Lake package (`SnSyntax`, `SnCarrier`, `SnTheorems`, `SnOffImage`, `MirrorWitnessTransport`, `SnArithmetic`), and [`education/`](education/README.md) houses the relocated educational `S(n)` corpus.
+4. **Next test needed:** Extract/reconcile [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) into [`lean4/`](lean4/lakefile.lean), [`code/`](code/.gitkeep), and [`code/test/`](code/test/.gitkeep) (or link directly per project decision), run `verify.py --lean <lean>` locally, and tackle open Question 1 (initial admission transition).
 
 ## 7. A signed prime sum at modulus one
 
