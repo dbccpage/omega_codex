@@ -10,12 +10,12 @@
 | [`tests/test_mssn_codec.py`](tests/test_mssn_codec.py) | Codec and conformance tests. |
 
 The shared S(n) Python models and the curriculum runner live once, in
-[`../../002_sn/code/`](../../002_sn/code/README.md). The byte-identical copies
+[`../../../ANA-001-SN/education/code/`](../../../ANA-001-SN/education/code/README.md). The byte-identical copies
 that used to sit here were removed on 2026-10-06.
 
 ```bash
-py -3.12 education/003_mssn/code/check_mssn.py
-py -3.12 -m pytest education/003_mssn/code/tests/test_mssn_codec.py
+py -3.12 atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/code/check_mssn.py
+py -3.12 -m pytest atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/code/tests/test_mssn_codec.py
 ```
 
 `serialize_mssn` checks the public-profile AST by reparsing its exact output.

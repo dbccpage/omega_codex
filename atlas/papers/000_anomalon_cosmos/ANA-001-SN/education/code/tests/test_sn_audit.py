@@ -16,9 +16,16 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
+def _find_repo_root(start: Path) -> Path:
+    for candidate in start.parents:
+        if (candidate / "atlas" / "papers" / "000_genesis").is_dir():
+            return candidate
+    raise FileNotFoundError(f"Could not locate atlas/papers/000_genesis above {start}")
+
+
 HERE = Path(__file__).resolve().parent
 CODE_DIR = HERE.parent
-REPO = HERE.parents[3]
+REPO = _find_repo_root(HERE)
 NORMAL_FORMS_DIR = CODE_DIR.parent / "normal_forms"
 SCHEMA_PATH = NORMAL_FORMS_DIR / "normal_form_contract_schema.yaml"
 

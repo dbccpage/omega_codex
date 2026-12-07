@@ -27,9 +27,9 @@ policy authority; the calls demonstrate their separation only.
 From the repository root, with Python 3.10+ and pytest/PyYAML installed:
 
 ```sh
-python -m pytest education/002_sn/code/tests -q
-python education/002_sn/code/check_sn.py
-python education/002_sn/code/sn_audit.py contracts --schema education/002_sn/normal_forms/normal_form_contract_schema.yaml education/002_sn/normal_forms/nf.*.yaml
+python -m pytest atlas/papers/000_anomalon_cosmos/ANA-001-SN/education/code/tests -q
+python atlas/papers/000_anomalon_cosmos/ANA-001-SN/education/code/check_sn.py
+python atlas/papers/000_anomalon_cosmos/ANA-001-SN/education/code/sn_audit.py contracts --schema atlas/papers/000_anomalon_cosmos/ANA-001-SN/education/normal_forms/normal_form_contract_schema.yaml atlas/papers/000_anomalon_cosmos/ANA-001-SN/education/normal_forms/nf.*.yaml
 ```
 
 On Windows select the installed interpreter, for example `py -3.12`, and
