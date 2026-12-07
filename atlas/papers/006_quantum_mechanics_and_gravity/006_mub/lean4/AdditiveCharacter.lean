@@ -4,7 +4,7 @@ import Mathlib.Tactic.Ring
 
 /-!
 MUB additive-character cancellation (with `SharedKernel` finite-sum cancellation
-inlined directly so `Math/MUB` and `experiments/mub_derivations/lean4` compile
+inlined directly so `Math/MUB` and `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/lean4` compile
 without cross-tree imports).
 -/
 

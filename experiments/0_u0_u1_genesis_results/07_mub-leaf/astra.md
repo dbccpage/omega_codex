@@ -66,7 +66,7 @@ Reproduction commands from the repository root, **not executed here**:
 ```sh
 python3 -B -m unittest discover -s atlas/archive/000_genesis/code/tests \
   -p test_witness_tower.py -k test_seed_2312_coordinate_projections
-python3 -B experiments/mub_derivations/code/python/check_parity.py --ct-seed-geometry
+python3 -B atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/python/check_parity.py --ct-seed-geometry
 ```
 
 Precisely what the successful projections transport is the truth of **“this original seed-2312 leaf has a pattern marked `CLASSIFIED`.”** Neither a pattern selector nor a successful geometry-and-branch replay follows from that Boolean. Another ball requires checking its own records, report fibers and geometric coverage. A claim for all admissible reference pairs additionally needs a cover of those pairs with valid branch and pattern checks throughout; enumerating every four-bit word of this one seed does not supply it.

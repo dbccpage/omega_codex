@@ -1635,7 +1635,7 @@ def build_clean_target_repo(base_dir: Path, *, generate_lockfile: bool = True) -
         ),
     )
     _write_text(
-        base_dir / "experiments/mub_derivations/inventory/check_dual_home_parity.py",
+        base_dir / "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/check_dual_home_parity.py",
         '"""Synthetic parity checker scoped to math/mub/math and math/mub/n6_cover."""\n'
         "from pathlib import Path\n"
         "ROOT = Path(__file__).resolve().parents[3]\n"

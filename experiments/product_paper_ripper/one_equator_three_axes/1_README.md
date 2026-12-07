@@ -37,7 +37,7 @@ The claim graph also pins the individual TeX inputs, compiled bibliography, mani
 From the repository root, on an edition containing the December folder, run the following with Python 3.11 or newer, SymPy and SciPy. The review used SymPy 1.14.0 and SciPy 1.17.0. The three controls change a normalized probability profile, remove one candidate’s exclusion and set a strict cubic bound to its threshold. Each must be rejected.
 
 ```sh
-paper=experiments/mub_derivations/2_mub_invariant_systems_20261201
+paper=atlas/papers/006_quantum_mechanics_and_gravity/006_mub/2_mub_invariant_systems_20261201
 case_dir=experiments/product_paper_ripper/one_equator_three_axes
 python -B "$case_dir/8_checks.py" --paper "$paper" --selftest
 ```

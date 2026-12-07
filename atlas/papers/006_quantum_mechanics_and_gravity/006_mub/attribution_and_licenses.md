@@ -61,7 +61,7 @@ Exact arithmetic: `607 - 168 - 10 = 429` (`pinned_manifest_rows` in the [disposi
 | [Canonical `mub_n6_cover`](../../code/rust/math/mub/n6_cover/Cargo.toml) | Apache-2.0 | All direct dependencies are registry packages. The manifest has no repository path dependencies. |
 | [Standalone `omega_mub_math`, `mub_n6_cover` and comparison crate](code/Cargo.toml) | Apache-2.0 | All external packages in the standalone lockfile come from the crates.io registry. The local arithmetic module takes the place of the canonical math engine dependencies. The port notices remain with the flat sources. |
 
-A package’s Apache-2.0 declaration describes that package. Dependency licenses are recorded separately in the resolved package manifests. The [standalone source inventory](code/src/sources.yaml) maps the flat copies to the canonical repository paths.
+A package’s Apache-2.0 declaration describes that package. Dependency licenses are recorded separately in the resolved package manifests. The [standalone source inventory](code/sources.yaml) maps the flat copies to the canonical repository paths.
 
 ---
 

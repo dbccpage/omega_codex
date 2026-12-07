@@ -114,7 +114,7 @@ def run(omega):
     if not __debug__:
         raise ValueError("run with Python assertions enabled")
     identities = check_identities()
-    base = omega / "experiments/mub_derivations"
+    base = omega / "atlas/papers/006_quantum_mechanics_and_gravity/006_mub"
     src = base / "code/python"
     for name, digests in OMEGA_CHECKERS.items():
         if sha256((src / name).read_bytes()).hexdigest() not in digests:

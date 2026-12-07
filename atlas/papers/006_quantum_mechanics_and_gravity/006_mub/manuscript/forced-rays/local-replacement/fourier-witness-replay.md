@@ -7,7 +7,7 @@ The two checks use the same 36,636,590-byte input. Its file SHA-256 is `347f32a1
 Run from a checkout of `87b22190d8c76e4d424b35944ad2b67f39e5597f`. On this run every build input in the standalone crate was compared against its blob ID at that commit. Rust `1.100.0 (0ef1bc386 2026-11-09)` and Cargo `1.100.0 (3acc79c0c 2026-11-05)` were used with the locked dependencies and four Rayon workers.
 
 ```sh
-input=experiments/mub_derivations/lean4/MUB/dita_torus_global_cover.json
+input=atlas/papers/006_quantum_mechanics_and_gravity/006_mub/lean4/MUB/dita_torus_global_cover.json
 printf '%s  %s\n' 347f32a19ac6ce42a2d84ddecaeffd188107950f5688798d843594c139757a25 "$input" | sha256sum -c -
 cargo build --release --locked --offline --manifest-path code/rust/math/mub_n6_cover/Cargo.toml
 RAYON_NUM_THREADS=4 MUB_PROGRESS=1 code/rust/math/mub_n6_cover/target/release/mub_n6_cover \

@@ -1,15 +1,15 @@
 {
   "schema_version": "1.0.0",
   "authority_effect": "None",
-  "program": "experiments/mub_derivations",
+  "program": "atlas/papers/006_quantum_mechanics_and_gravity/006_mub",
   "baseline_git_head": "436db19bbf4a61ff4bef50d4aeebfa0d5f2f43ed",
   "merged_prs": [848, 881, 892, 900, 901, 903, 943, 945],
   "related_dags": [
     "experiments/product_paper_ripper/mub6_classification/2_dag.json",
-    "experiments/mub_derivations/mub6/research/mub6_roadmap.md",
-    "experiments/mub_derivations/inventory/dag_nodes.tsv"
+    "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/mub6_roadmap.md",
+    "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/dag_nodes.tsv"
   ],
-  "target_question": "Establish N(6) = 3 (equivalently N(6) < 4 given certified N(6) >= 3) and extract experiments/mub_derivations as a standalone Apache-2.0 / CC BY 4.0 dual-language (Rust + Python + Lean 4) repository.",
+  "target_question": "Establish N(6) = 3 (equivalently N(6) < 4 given certified N(6) >= 3) and extract atlas/papers/006_quantum_mechanics_and_gravity/006_mub as a standalone Apache-2.0 / CC BY 4.0 dual-language (Rust + Python + Lean 4) repository.",
   "nodes": [
     {
       "id": "DAG-01",
@@ -26,7 +26,7 @@
         "fm/lean/MUB/TensorComposition.lean",
         "fm/lean/MUB/TwoCirculant.lean",
         "code/rust/math/mub/openai_bridge.rs",
-        "experiments/mub_derivations/code/python/mub_invariant_systems.py"
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/python/mub_invariant_systems.py"
       ],
       "depends_on": []
     },
@@ -149,8 +149,8 @@
         "Explicit counterexamples showing truncated defect proxies and finite point samples cannot certify continuum nonexistence"
       ],
       "evidence_paths": [
-        "experiments/mub_derivations/paper_claim_ledger.md",
-        "experiments/mub_derivations/mub6/research/mub6_roadmap.md",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/paper_claim_ledger.md",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/mub6_roadmap.md",
         "code/rust/sciences/physics/quantum_physics/mub/runtime_adapter.rs"
       ],
       "depends_on": []
@@ -184,7 +184,7 @@
         "Exact rational/interval evaluation of split rules and leaf elimination inequalities from the defining equations",
         "Negative control mutating a valid leaf and confirming verifier refusal"
       ],
-      "evidence_paths": ["experiments/product_paper_ripper/mub6_classification/evidence/b2312-replay.json", "experiments/product_paper_ripper/mub6_classification/evidence/b2312/geometry.md", "code/rust/math/mub/ct_seed_geometry.rs", "experiments/mub_derivations/code/python/ct_seed_geometry.py", "experiments/mub_derivations/kits/seed-2312-fixed-cap/side-bridge.json"],
+      "evidence_paths": ["experiments/product_paper_ripper/mub6_classification/evidence/b2312-replay.json", "experiments/product_paper_ripper/mub6_classification/evidence/b2312/geometry.md", "code/rust/math/mub/ct_seed_geometry.rs", "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/python/ct_seed_geometry.py", "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/kits/seed-2312-fixed-cap/side-bridge.json"],
       "depends_on": ["CT-01"]
     },
     {
@@ -278,7 +278,7 @@
       "claim_ids": ["MUB-26"],
       "title": "One fixed phase box forces a quartet obstruction on five named seed regions",
       "holds_on": ["Pinned CWT whole-seed enclosures and Stage C guard", "Rational overlap floor above 1/6 and exact outside-graph six-clique search"],
-      "evidence_paths": ["experiments/mub_derivations/kits/seed-2312-fixed-cap/audit.json", "experiments/mub_derivations/kits/seed-2312-fixed-cap/seed-1912-second-16.json", "experiments/mub_derivations/kits/seed-2312-fixed-cap/check_1912.py", "experiments/mub_derivations/manuscript/forced-rays/local-replacement/data/normal-form.json", "experiments/mub_derivations/manuscript/forced-rays/local-replacement/data/results.json"],
+      "evidence_paths": ["atlas/papers/006_quantum_mechanics_and_gravity/006_mub/kits/seed-2312-fixed-cap/audit.json", "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/kits/seed-2312-fixed-cap/seed-1912-second-16.json", "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/kits/seed-2312-fixed-cap/check_1912.py", "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscript/forced-rays/local-replacement/data/normal-form.json", "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscript/forced-rays/local-replacement/data/results.json"],
       "depends_on": []
     },
     {
@@ -288,7 +288,7 @@
       "claim_ids": ["MUB-27"],
       "title": "Minimum eight-ray hitting set for the 16 standard Fourier completions, with local transport",
       "holds_on": ["Grassl Theorem 2 exhausts the 16 completions", "Exact overlap spectrum and compactness of U(6)"],
-      "evidence_paths": ["experiments/mub_derivations/manuscript/forced-rays/mub-forced-cap-two-page-proof.pdf", "experiments/mub_derivations/kits/fourier-eight-rays/check_fourier.py"],
+      "evidence_paths": ["atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscript/forced-rays/mub-forced-cap-two-page-proof.pdf", "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/kits/fourier-eight-rays/check_fourier.py"],
       "depends_on": []
     },
     {
@@ -298,7 +298,7 @@
       "claim_ids": ["MUB-28"],
       "title": "Two products of phase regions exclude a quartet on two Fourier–Diţă collars",
       "holds_on": ["Pinned closed parameter tiles, 3/2000 componentwise collar and either full ray cover; Fourier-centered 1/200 box uses its own five-phase replay", "Two-product hitting on every deposited candidate pairing and the certified normalized gap"],
-      "evidence_paths": ["experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/box-results.json", "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/fiber-results.json", "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/coverage-results.json", "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/edge-results.json", "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/regions.json"],
+      "evidence_paths": ["atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscript/forced-rays/local-replacement/region-pairs/box-results.json", "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscript/forced-rays/local-replacement/region-pairs/fiber-results.json", "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscript/forced-rays/local-replacement/region-pairs/coverage-results.json", "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscript/forced-rays/local-replacement/region-pairs/edge-results.json", "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscript/forced-rays/local-replacement/region-pairs/regions.json"],
       "depends_on": []
     },
     {
@@ -308,7 +308,7 @@
       "claim_ids": ["MUB-26", "MUB-27", "MUB-28"],
       "title": "Land at least one transition of every hypothetical quartet in a chart with a forced-ray certificate",
       "holds_on": ["At least one transition per hypothetical quartet lands up to equivalence with consistent basis gauges", "Every candidate pair of completions hits a common indexed pair of regions with cross-overlap separated from 1/6"],
-      "evidence_paths": ["experiments/mub_derivations/manuscript/forced-rays/proof-tasks.md"],
+      "evidence_paths": ["atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscript/forced-rays/proof-tasks.md"],
       "depends_on": ["RAY-SEEDS", "RAY-FOURIER", "RAY-TILES"]
     },
     {
@@ -406,10 +406,10 @@
         "100% SHA-256 reconciliation across 429 live entries and 607 historical PIN manifest rows"
       ],
       "evidence_paths": [
-        "experiments/mub_derivations/paper.md",
-        "experiments/mub_derivations/paper_claim_ledger.md",
-        "experiments/mub_derivations/ATTRIBUTION_AND_LICENSES.md",
-        "experiments/mub_derivations/monograph_disposition.jsonl"
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/paper.md",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/paper_claim_ledger.md",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/ATTRIBUTION_AND_LICENSES.md",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/monograph_disposition.jsonl"
       ],
       "depends_on": []
     },
@@ -422,7 +422,7 @@
       "holds_on": [
         "Preserved SHA-256 provenance map and explicit Noah Erlwein (Apache-2.0 / CC BY 4.0) + Jeremy H. Carroll attribution"
       ],
-      "evidence_paths": ["experiments/mub_derivations/inventory/check_decomposition_bijection.py", "experiments/mub_derivations/monograph_disposition.jsonl", "experiments/mub_derivations/archive/source_manifest.tsv"],
+      "evidence_paths": ["atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/check_decomposition_bijection.py", "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/monograph_disposition.jsonl", "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/source_manifest.tsv"],
       "depends_on": ["REFAC-00"]
     },
     {
@@ -430,12 +430,12 @@
       "kind": "refactoring",
       "status": "PARTIAL",
       "claim_ids": [],
-      "title": "100% Rust <-> Python calculation parity and standalone Apache-2.0 Rust + Lean duplication inside experiments/mub_derivations",
+      "title": "100% Rust <-> Python calculation parity and standalone Apache-2.0 Rust + Lean duplication inside atlas/papers/006_quantum_mechanics_and_gravity/006_mub",
       "holds_on": [
-        "Zero PolyForm-Noncommercial-1.0.0 crate dependencies in standalone experiments/mub_derivations/code/rust",
+        "Zero PolyForm-Noncommercial-1.0.0 crate dependencies in standalone atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/rust",
         "Automated parity tests between standalone mub_derivations and omega_codex code/rust/math/mub + fm/lean/MUB"
       ],
-      "evidence_paths": ["experiments/mub_derivations/inventory/check_dual_home_parity.py", "experiments/mub_derivations/lean4/lakefile.toml", "experiments/mub_derivations/code/rust/Cargo.toml", "experiments/mub_derivations/code/python/check_parity.py", "experiments/mub_derivations/code/python/circle_cover.py"],
+      "evidence_paths": ["atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/check_dual_home_parity.py", "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/lean4/lakefile.toml", "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/rust/Cargo.toml", "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/python/check_parity.py", "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/python/circle_cover.py"],
       "depends_on": ["REFAC-01", "REFAC-03"]
     },
     {
@@ -447,7 +447,7 @@
       "holds_on": [
         "Retain the upstream MIT copyright and permission notice with the distributed verification materials"
       ],
-      "evidence_paths": ["experiments/mub_derivations/docs/literature_radar_2026_12.md"],
+      "evidence_paths": ["atlas/papers/006_quantum_mechanics_and_gravity/006_mub/docs/literature_radar_2026_12.md"],
       "depends_on": []
     }
   ]

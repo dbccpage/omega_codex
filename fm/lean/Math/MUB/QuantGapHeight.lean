@@ -8,7 +8,7 @@ import Mathlib.Algebra.Polynomial.Degree.TrailingDegree
 /-!
 # MUB.QuantGapHeight (`Q6-HEIGHT`)
 
-Formalizes Section 3 of `experiments/mub_derivations/quantitative-gap/proof.md`:
+Formalizes Section 3 of `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/quantitative-gap/proof.md`:
 1. `q6N := 9 ^ 156` and `q6N_lt_pow10 : q6N < 10 ^ 156`.
 2. `q6_exists_cube_min`: compactness attainment of the minimum `μ = min_{Cube156} F > 0`
    via `ExtensionCurvatureObstruction.exists_min_on_compact`.

@@ -14,7 +14,7 @@ fn default_verif_pkg_dir() -> Result<PathBuf, String> {
         .chain([Path::new(env!("CARGO_MANIFEST_DIR"))])
     {
         for ancestor in start.ancestors() {
-            for prefix in ["", "experiments/mub_derivations"] {
+            for prefix in ["", "atlas/papers/006_quantum_mechanics_and_gravity/006_mub"] {
                 let kit = ancestor.join(prefix).join("kits/one-equator-three-axes");
                 if kit.join("kits/boundary.zip").is_file() {
                     return Ok(kit);

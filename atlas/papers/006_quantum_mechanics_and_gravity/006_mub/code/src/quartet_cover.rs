@@ -386,7 +386,7 @@ mod tests {
             _ => manifest_dir
                 .ancestors()
                 .find_map(|p| {
-                    let c = p.join("experiments/mub_derivations/evidence/classification");
+                    let c = p.join("atlas/papers/006_quantum_mechanics_and_gravity/006_mub/evidence/classification");
                     c.join(name).is_file().then_some(c)
                 })
                 .unwrap_or_else(|| {

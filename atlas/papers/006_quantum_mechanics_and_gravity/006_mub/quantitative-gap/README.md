@@ -50,7 +50,7 @@ Two other answers proposed much larger gaps. The Welch-bound argument asserts an
 From the repository root, use Python with `openai`, `anthropic`, and `python-dotenv` installed, and point the runner at your private credential file and a fresh output directory. It issues each selected request once. Use a new output path to record a new attempt.
 
 ~~~powershell
-python -B experiments/mub_derivations/quantitative-gap/run_swarm.py --env-file /path/to/.env --run-dir /path/to/new/run astra:03_effective_cube groq:05_witness_audit
+python -B atlas/papers/006_quantum_mechanics_and_gravity/006_mub/quantitative-gap/run_swarm.py --env-file /path/to/.env --run-dir /path/to/new/run astra:03_effective_cube groq:05_witness_audit
 ~~~
 
 The existing classification results and their certificate scope are documented by Cárdenes Wuttig–Tindall. The present work proves the quantitative implication using those source results. The remaining task for removing the computer-assisted input is a proof of the order-three symmetry of exact triples. [Triple classification and certificate scope](https://arxiv.org/html/2611.06917v1)

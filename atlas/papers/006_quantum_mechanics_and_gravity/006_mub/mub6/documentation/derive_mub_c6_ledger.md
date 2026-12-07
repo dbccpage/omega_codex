@@ -34,7 +34,7 @@ Region: Existence only: three mutually unbiased orthonormal bases of C^6 already
 
 Survey status: certified_in_repo
 
-Artifact: C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/experiments/mub_derivations/mub6/documentation/theorem_mub6_lower_bound_kronecker_construction.md
+Artifact: C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/documentation/theorem_mub6_lower_bound_kronecker_construction.md
 
 Bound: N(6) >= 3
 
@@ -52,11 +52,11 @@ Computation: python -c with fractions only, exit 0. Elements a+bω with ω^2=-1-
 
 Files read:
 - C:/Users/a343o/Downloads/grok_mub.md
-- C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/experiments/mub_derivations/mub6/documentation/theorem_mub6_lower_bound_kronecker_construction.md
-- C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/experiments/mub_derivations/mub6/research/five_derivations_20261015/verify_symbolic.py
-- C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/experiments/mub_derivations/mub6/research/five_derivations_20261015/test_symbolic.py
-- C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/experiments/mub_derivations/mub6/research/five_derivations_20261015/derivations.md
-- C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/experiments/mub_derivations/mub6/research/prompt05_campaign_checks.md
+- C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/documentation/theorem_mub6_lower_bound_kronecker_construction.md
+- C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/five_derivations_20261015/verify_symbolic.py
+- C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/five_derivations_20261015/test_symbolic.py
+- C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/five_derivations_20261015/derivations.md
+- C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/prompt05_campaign_checks.md
 - C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/code/rust/sciences/physics/quantum_physics/mub/native/mub6_prompt05_campaign_checks.rs
 - C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/code/rust/math/number_theory/cyclotomic.rs
 
@@ -88,7 +88,7 @@ Artifact: C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/code/rust/mat
 
 Bound: none
 
-Opened dita_torus_global.rs: its stated claim is exact QuartetBipartiteCliqueExclusion on [-1/12,0]x[0,1/6] plus an L^inf collar, not a quantitative gap. Constants are eps_cert=3/2000 and eps_target=1/1000; the code checks eps_cert^2>2*eps_target^2. Those rationals give (3/2000)^2-2*(1/1000)^2=1/4000000, but the file does not state that difference as an overlap deviation from 1/6. whole_domain_search_and_replay is ignored. fm/lean/MUB/dita_torus_global_cover.json has domain that rectangle and min_margin 15/549755813888; MUBN6Full.md calls the 5D ray tree not kernel-replayed, and experiments/mub_derivations/paper.md still marks the whole-domain certificate OPEN. That leaf margin is not a stated |p-1/6|>1/1000000 bound. ReflectedSlices.lean is one tile, a [0,1/64]^5 corner against one column, and a conditional exact non-extension. DitaTorus.six_seed_neighborhood_gap is six seeds and one flat vector with band 1/40000. None is the full region: four orthonormal bases, a monomial transition or entrywise ±1/1000 of some F^T(a,b), and some squared overlap more than 1/1000000 from 1/6. The collar check and dita_fourier_tile.json are not that theorem.
+Opened dita_torus_global.rs: its stated claim is exact QuartetBipartiteCliqueExclusion on [-1/12,0]x[0,1/6] plus an L^inf collar, not a quantitative gap. Constants are eps_cert=3/2000 and eps_target=1/1000; the code checks eps_cert^2>2*eps_target^2. Those rationals give (3/2000)^2-2*(1/1000)^2=1/4000000, but the file does not state that difference as an overlap deviation from 1/6. whole_domain_search_and_replay is ignored. fm/lean/MUB/dita_torus_global_cover.json has domain that rectangle and min_margin 15/549755813888; MUBN6Full.md calls the 5D ray tree not kernel-replayed, and atlas/papers/006_quantum_mechanics_and_gravity/006_mub/paper.md still marks the whole-domain certificate OPEN. That leaf margin is not a stated |p-1/6|>1/1000000 bound. ReflectedSlices.lean is one tile, a [0,1/64]^5 corner against one column, and a conditional exact non-extension. DitaTorus.six_seed_neighborhood_gap is six seeds and one flat vector with band 1/40000. None is the full region: four orthonormal bases, a monomial transition or entrywise ±1/1000 of some F^T(a,b), and some squared overlap more than 1/1000000 from 1/6. The collar check and dita_fourier_tile.json are not that theorem.
 
 Derivation:
 
@@ -113,7 +113,7 @@ Files read:
 - C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/fm/lean/Math/DitaTorus.lean
 - C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/fm/lean/Math/DitaTorus/Seeds.lean
 - C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/fm/lean/MUB/dita_torus_lean_slice.json
-- C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/experiments/mub_derivations/paper.md
+- C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/atlas/papers/006_quantum_mechanics_and_gravity/006_mub/paper.md
 
 Blocked: Missing step: for every orthonormal quartet in U(6)^4 with some transition monomial or entrywise within 1/1000 of some F^T(a,b), exhibit some squared overlap more than 1/1000000 from 1/6. The collar slack, the conditional 1/40000 transport, the six-seed flat-vector band, the one-tile exact corner exclusion, and the unreplayed rectangle JSON do not do that. Citing Cárdenes Wuttig–Tindall, or eta=2^(-2^700), does not close this slice.
 

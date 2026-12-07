@@ -9,7 +9,7 @@ import shutil
 import tempfile
 
 PROJECT = Path(__file__).resolve().parents[1]
-PREFIX = "experiments/mub_derivations/"
+PREFIX = "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/"
 PIN_PREFIX = "experiments/noah_invariant_systems_mub/"
 PIN_MANIFEST = "efda826a0ebb9a7e60c5eddeaa89a3c4a4dbdfeb6b14eae964e51a064f148d3c"
 M5_IDENTITIES = "3d74e92626050ea98a07ab8add4c875c6f2e1b4658f68f90ab3d2b75095bed37"

@@ -8,7 +8,6 @@ evidence/** -text
 docs/omega-extension/** -text
 docs/**/*.jsonl -text
 docs/mub6/**/*.jsonl -whitespace
-code/docs/omega-comparison-provenance.md -text
 code/python/d10/** -text
 archive/originals/** -text -diff -whitespace
 archive/omega-extension.gitattributes -text
@@ -16,12 +15,12 @@ archive/source_manifest.tsv -text
 kits/LICENSE-CC-BY-4.0 -whitespace
 
 # Mirrored source and fixture bytes participate in dual-home verification.
-lean4/MUB/** -text
-lean4/Tfqm/** -text
-lean4/reference/MUB/** -text
+lean4/*.lean -text
+lean4/*.json -text
+lean4/lakefile.toml -text
+lean4/lean-toolchain -text
 code/src/** -text
 code/tests/fixtures/** -text
-code/crates/** -text
 code/DESIGN.md -text -whitespace
 code/src/openai_bridge.rs whitespace=-blank-at-eof
 

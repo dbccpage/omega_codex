@@ -18,7 +18,7 @@ The optional exact coefficient expansion uses a C++17 compiler and GMP developme
 python3 replay.py /path/to/reader-v15.zip --expanded 32
 ```
 
-The tested ZIP had 301,462,145 bytes and SHA-256 `5633a9d19991a6e4bf3e518e349615986ecd6529ba8723a465f5e0718be3add1`. The input hashes below agree with `experiments/mub_derivations/code/python/published_ratios.py` at `c4ab577e0b439645a0b7fcb53dab04fa0c7441f6`. The original checker's version in the ZIP agrees with the pinned June checker after CRLF normalization.
+The tested ZIP had 301,462,145 bytes and SHA-256 `5633a9d19991a6e4bf3e518e349615986ecd6529ba8723a465f5e0718be3add1`. The input hashes below agree with `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/python/published_ratios.py` at `c4ab577e0b439645a0b7fcb53dab04fa0c7441f6`. The original checker's version in the ZIP agrees with the pinned June checker after CRLF normalization.
 
 | Input | Bytes | SHA-256 |
 |---|---:|---|

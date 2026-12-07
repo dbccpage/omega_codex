@@ -9,7 +9,7 @@ import re
 import subprocess
 
 EXPERIMENT = Path(__file__).resolve().parents[1]
-ROOT = EXPERIMENT.parents[1]
+ROOT = EXPERIMENT.parents[3]
 DAG = EXPERIMENT / "derivations_dag.json"
 PAPER = EXPERIMENT / "derivations_dag.md"
 
@@ -76,7 +76,7 @@ def render(dag):
         "[The indexed witness](#q6-witness) proves an explicit gap on imported symmetry and single-ray terms. "
         "The quantitative landing and direct polynomial routes remain open for an independent proof. "
         "[What remains](docs/what_remains.md) · [Dependency record](derivations_dag.json)", "",
-        "Rebuild this edition with `python3 -B experiments/mub_derivations/inventory/render_derivations_dag.py`. "
+        "Rebuild this edition with `python3 -B atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/render_derivations_dag.py`. "
         "Add `--check` to compare it to the JSON and check the linked source declarations.", "",
     ]
     for node in dag["nodes"]:

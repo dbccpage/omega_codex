@@ -11,7 +11,7 @@ import subprocess
 import tomllib
 
 HERE = Path(__file__).resolve().parents[1]
-ROOT = HERE.parents[1]
+ROOT = HERE.parents[3]
 LEAN = ROOT / "fm/lean"
 COVER = ROOT / "code/rust/math/mub"
 CODE = HERE / "code"

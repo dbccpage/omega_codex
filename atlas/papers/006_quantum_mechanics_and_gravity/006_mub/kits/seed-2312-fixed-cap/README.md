@@ -90,14 +90,14 @@ rustc --edition 2021 -O graph_check.rs -o /tmp/mub-graph-check
 python -B audit.py --rust /tmp/mub-graph-check
 ~~~
 
-For regeneration, let CWT name a checkout of NoFourMUBS at ab10f340db18562797139a8e8cd2abc72aaf9fb4 and OMEGA a checkout of omega_codex at 84bbe2b1871576304c9a66c3ded32b4be4f09b4d. The tree SHA-256 is 51469cd5125493d5af8f73ff0205b4acf455ee1d1e471fdc056941a20bdcadbc. The full atlas SHA-256 is 33ad9798eb7a5585c486f2427a6b223867a43b308b7f184467b4cd5956bd8baf. The certifier verifies its source manifest on import. The fixed-cap check uses Arb and the upstream guarded binary64 predicates for the cover, then exact integer graph searches and a rational overlap bound. [CWT source](https://github.com/JoeyT1994/NoFourMUBS/tree/ab10f340db18562797139a8e8cd2abc72aaf9fb4) · [Omega sources and evidence](https://github.com/dbccpage/omega_codex/tree/84bbe2b1871576304c9a66c3ded32b4be4f09b4d/experiments/mub_derivations)
+For regeneration, let CWT name a checkout of NoFourMUBS at ab10f340db18562797139a8e8cd2abc72aaf9fb4 and OMEGA a checkout of omega_codex at 84bbe2b1871576304c9a66c3ded32b4be4f09b4d. The tree SHA-256 is 51469cd5125493d5af8f73ff0205b4acf455ee1d1e471fdc056941a20bdcadbc. The full atlas SHA-256 is 33ad9798eb7a5585c486f2427a6b223867a43b308b7f184467b4cd5956bd8baf. The certifier verifies its source manifest on import. The fixed-cap check uses Arb and the upstream guarded binary64 predicates for the cover, then exact integer graph searches and a rational overlap bound. [CWT source](https://github.com/JoeyT1994/NoFourMUBS/tree/ab10f340db18562797139a8e8cd2abc72aaf9fb4) · [Omega sources and evidence](https://github.com/dbccpage/omega_codex/tree/84bbe2b1871576304c9a66c3ded32b4be4f09b4d/atlas/papers/006_quantum_mechanics_and_gravity/006_mub)
 
 ~~~sh
 python -m venv .venv
 . .venv/bin/activate
 python -m pip install numpy==2.2.6 scipy==1.17.0 python-flint==0.9.0
 python -B fixed_cap.py "$CWT" --parent --graphs replay-graphs
-EVIDENCE="$OMEGA/experiments/mub_derivations/evidence/ct/b2312"
+EVIDENCE="$OMEGA/atlas/papers/006_quantum_mechanics_and_gravity/006_mub/evidence/ct/b2312"
 python -B leaf_projection.py "$EVIDENCE"
 python -B side_bridge.py "$OMEGA"
 python -B fixed_cap.py "$CWT" "$EVIDENCE" --graphs replay-graphs

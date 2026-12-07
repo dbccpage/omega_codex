@@ -45,7 +45,7 @@ def main() -> int:
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     checkout, out = args.checkout.resolve(), args.out.resolve()
-    root = Path(__file__).resolve().parents[3]
+    root = Path(__file__).resolve().parents[5]
     source = root / "lean4/research_programs/mub6"
     archive_bytes = args.archive.read_bytes()
     require(sha256(archive_bytes) == ARCHIVE_SHA256, "External archive digest mismatch")

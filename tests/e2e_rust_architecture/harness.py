@@ -8492,7 +8492,7 @@ def _check_zed_witnessed_pairs_consumer(repo_root: Path) -> ConsumerCheckResult:
 
 
 def _check_dual_home_parity_consumer(repo_root: Path) -> ConsumerCheckResult:
-    rel = "experiments/mub_derivations/inventory/check_dual_home_parity.py"
+    rel = "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/check_dual_home_parity.py"
     path = repo_root / rel
     if not path.is_file():
         return ConsumerCheckResult(rel, False, (f"Missing {rel}",), {})
@@ -8533,7 +8533,7 @@ def _check_dual_home_parity_consumer(repo_root: Path) -> ConsumerCheckResult:
     readme = mub_dir / "README.md"
     if readme.is_file():
         r_text = _read_utf8_no_bom(readme)
-        if "experiments/mub_derivations/code/rust/mub_n6_cover" in r_text:
+        if "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/rust/mub_n6_cover" in r_text:
             errors.append("code/rust/math/mub/README.md contains broken link to code/rust/mub_n6_cover")
     return ConsumerCheckResult(rel, len(errors) == 0, tuple(errors), {})
 

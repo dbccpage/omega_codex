@@ -1242,7 +1242,7 @@ class TestHarnessSelfCheck(unittest.TestCase):
                 ),
                 encoding="utf-8",
             )
-            parity_py = repo_root / "experiments/mub_derivations/inventory/check_dual_home_parity.py"
+            parity_py = repo_root / "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/check_dual_home_parity.py"
             parity_py.write_text(
                 '# fake comment: math/mub/math and math/mub/n6_cover\nCOVER = "code/rust/math/mub"\n',
                 encoding="utf-8",
@@ -1256,7 +1256,7 @@ class TestHarnessSelfCheck(unittest.TestCase):
             self.assertFalse(cons["zed_witnessed_pairs"].valid)
             self.assertFalse(cons["apps/codex_reader/chat_api/infrastructure/rust_gate_adapter.py"].valid)
             self.assertFalse(cons["apps/codex_search/atlas/infrastructure/git_dag_projection.py"].valid)
-            self.assertFalse(cons["experiments/mub_derivations/inventory/check_dual_home_parity.py"].valid)
+            self.assertFalse(cons["atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/check_dual_home_parity.py"].valid)
             self.assertFalse(cons["operations/dag/taxonomy/reviewed_language_pairs.json"].valid)
 
         # 2. Expanded inject_f09_private_primitive, inject_f07_n6_cover_float_token("as f64"), and arch-gate strict
@@ -1474,7 +1474,7 @@ class TestHarnessSelfCheck(unittest.TestCase):
         # 1. Consumer checks: valid MUB_ROOT / "math" accepted; all bypasses rejected
         with tempfile.TemporaryDirectory(prefix="omega_self22_cons_") as tmp:
             repo_root = fixtures.build_clean_target_repo(Path(tmp), generate_lockfile=False)
-            parity_py = repo_root / "experiments/mub_derivations/inventory/check_dual_home_parity.py"
+            parity_py = repo_root / "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/check_dual_home_parity.py"
             parity_py.write_text(
                 'MUB_ROOT = ROOT / "code/rust/math/mub"\n'
                 'MATH_DIR = MUB_ROOT / "math"\n'
@@ -1482,7 +1482,7 @@ class TestHarnessSelfCheck(unittest.TestCase):
                 encoding="utf-8",
             )
             cons_ok = {c.consumer: c for c in harness.verify_consumer_paths(repo_root)}
-            self.assertTrue(cons_ok["experiments/mub_derivations/inventory/check_dual_home_parity.py"].valid)
+            self.assertTrue(cons_ok["atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/check_dual_home_parity.py"].valid)
 
             for bad_parity in (
                 'COVER = ROOT / "code/rust/math/mub"\nMSG = "math/mub/math and math/mub/n6_cover"\n',
@@ -1491,7 +1491,7 @@ class TestHarnessSelfCheck(unittest.TestCase):
                 parity_py.write_text(bad_parity, encoding="utf-8")
                 c_bad = {c.consumer: c for c in harness.verify_consumer_paths(repo_root)}
                 self.assertFalse(
-                    c_bad["experiments/mub_derivations/inventory/check_dual_home_parity.py"].valid,
+                    c_bad["atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/check_dual_home_parity.py"].valid,
                     msg=bad_parity,
                 )
 
@@ -1809,7 +1809,7 @@ class TestHarnessSelfCheck(unittest.TestCase):
             self.assertEqual(len(esc_hits), 2)
 
             # 4. All 5 hardened consumer checks (valid forms + subtle spoofs)
-            parity_py = repo_root / "experiments/mub_derivations/inventory/check_dual_home_parity.py"
+            parity_py = repo_root / "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/check_dual_home_parity.py"
             for valid_parity in (
                 (
                     'MUB_ROOT = ROOT / "code/rust/math/mub"\n'
@@ -2012,7 +2012,7 @@ class TestHarnessSelfCheck(unittest.TestCase):
             self.assertEqual([h.line_no for h in br_hits], [1, 2, 3, 4, 5])
 
             # 4. Gap 3: 5 consumer AST & gates.toml precision fixes
-            parity_py = repo_root / "experiments/mub_derivations/inventory/check_dual_home_parity.py"
+            parity_py = repo_root / "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/check_dual_home_parity.py"
             for valid_p in (
                 (
                     'MUB_ROOT = ROOT / "code/rust/math/mub"\n'
@@ -2313,7 +2313,7 @@ class TestHarnessSelfCheck(unittest.TestCase):
         # 3. Round 6 consumer AST, glob.glob, Starred unpack, AugAssign, Attribute reads, and gates.toml
         with tempfile.TemporaryDirectory(prefix="omega_self25_cons_") as tmp:
             repo_root = fixtures.build_clean_target_repo(Path(tmp), generate_lockfile=False)
-            parity_py = repo_root / "experiments/mub_derivations/inventory/check_dual_home_parity.py"
+            parity_py = repo_root / "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/check_dual_home_parity.py"
             for valid_p in (
                 (
                     'MUB_ROOT = ROOT / "code/rust/math/mub"\n'
@@ -2687,7 +2687,7 @@ class TestHarnessSelfCheck(unittest.TestCase):
         # 2. Cross-method self.* propagation, private read attrs, non-poisoning, os.fspath, and gates.toml
         with tempfile.TemporaryDirectory(prefix="omega_self26_cons_") as tmp:
             repo_root = fixtures.build_clean_target_repo(Path(tmp), generate_lockfile=False)
-            parity_py = repo_root / "experiments/mub_derivations/inventory/check_dual_home_parity.py"
+            parity_py = repo_root / "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/check_dual_home_parity.py"
             for valid_p in (
                 (
                     "class ParityChecker:\n"
@@ -3207,7 +3207,7 @@ class TestHarnessSelfCheck(unittest.TestCase):
                 gates_toml.write_text(bad_g, encoding="utf-8")
                 self.assertFalse(harness._check_gates_toml_consumer(repo_root).valid, msg=bad_g)
 
-            parity_py = repo_root / "experiments/mub_derivations/inventory/check_dual_home_parity.py"
+            parity_py = repo_root / "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/check_dual_home_parity.py"
             for valid_p in (
                 (
                     "class ParityChecker:\n"

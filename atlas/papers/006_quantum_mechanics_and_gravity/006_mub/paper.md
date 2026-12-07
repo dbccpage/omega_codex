@@ -400,7 +400,7 @@ The root Lean `v4.33.0` library [`MUB`](../../fm/lean/Math/MUB/README.md) regist
 
 Together with [`Tfqm.SzollosiLaurentPairing`](../../fm/lean/Compatibility/Tfqm/SzollosiLaurentPairing.lean) ([implementation](../../fm/lean/Math/MUB/SzollosiLaurentPairing.lean), `7` kernel `thmInfo`) and the 17 relocated [`fm/lean/Math/DitaTorus*`](../../fm/lean/Math/DitaTorus.lean) modules (`375` kernel `thmInfo`), **38 active core-only Lean modules** are audited under `Lean.collectAxioms` with zero custom or unsound dependencies. The [Mathlib package](../../fm/lean/Math/MUB/lakefile.toml) pins v4.36.0 and serves the MUBN6Full and MUBFullBridge targets alongside the imported OpenAI `OAI.MUB6` Mathlib collection under [`fm/lean/Math/Analysis/MutuallyUnbiased/`](../../fm/lean/Math/Analysis/MutuallyUnbiased/Results/Bounds.lean).
 
-**Disjoint 305-file historical Lean estate accounting (`fm/lean/Math/MUB/source_map.tsv`, 326 rows = 305 historical + 20 active `MUB.*` + 1 oracle):** Every one of the 305 pinned survey candidates (`experiments/mub_derivations/mub6/` contains 0 `.lean` files) is accounted for cleanly: `17` active `DitaTorus` + `7` active in other core-only Lake targets (`MUBPairingSource`, `WitnessedDifference`, `PhaseKernels`, `fm/lean`) + `14` frozen historical `public-export/lean/` evidence (`0_`/`1_` consolidated to 7 files) + `33` `Challenge*` `sorry`-bearing stubs (never registered) + `16` migrated/ported into F16 companion modules + `163` Mathlib-bound retained read-only with provenance (including [`MubOpenAIBridge.lean`](../../fm/lean/Math/MUB/reference/MUB/MubOpenAIBridge.lean)) + `1` unresolved non-MUB (`SourceReadouts.lean`) + `45` opaque `Gluing`-schema retained read-only + `9` other legacy Mathlib-free TFQM support = **`305` (100%)**. All 159 historical Lean intake copies under `fm/lean/MUB/` stay byte-identical to `PIN = c5735d7f`.
+**Disjoint 305-file historical Lean estate accounting (`fm/lean/Math/MUB/source_map.tsv`, 326 rows = 305 historical + 20 active `MUB.*` + 1 oracle):** Every one of the 305 pinned survey candidates (`atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/` contains 0 `.lean` files) is accounted for cleanly: `17` active `DitaTorus` + `7` active in other core-only Lake targets (`MUBPairingSource`, `WitnessedDifference`, `PhaseKernels`, `fm/lean`) + `14` frozen historical `public-export/lean/` evidence (`0_`/`1_` consolidated to 7 files) + `33` `Challenge*` `sorry`-bearing stubs (never registered) + `16` migrated/ported into F16 companion modules + `163` Mathlib-bound retained read-only with provenance (including [`MubOpenAIBridge.lean`](../../fm/lean/Math/MUB/reference/MUB/MubOpenAIBridge.lean)) + `1` unresolved non-MUB (`SourceReadouts.lean`) + `45` opaque `Gluing`-schema retained read-only + `9` other legacy Mathlib-free TFQM support = **`305` (100%)**. All 159 historical Lean intake copies under `fm/lean/MUB/` stay byte-identical to `PIN = c5735d7f`.
 
 #### Sovereign Rust architecture & cross-platform portability
 
@@ -411,18 +411,18 @@ Together with [`Tfqm.SzollosiLaurentPairing`](../../fm/lean/Compatibility/Tfqm/S
 
 ### 13. Running the program
 
-The standalone Cargo workspace is at `experiments/mub_derivations/code/Cargo.toml`. Its three crates use the flat files in `code/src`. [Source and copy map](code/src/sources.yaml) · [Standalone commands](code/README.md)
+The standalone Cargo workspace is at `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/Cargo.toml`. Its three crates use the flat files in `code/src`. [Source and copy map](code/sources.yaml) · [Standalone commands](code/README.md)
 
 For the forced-ray proofs, start with the [Fourier verifier](kits/fourier-eight-rays/README.md) or the [four-seed graph replay](kits/seed-2312-fixed-cap/README.md#replay). The [reading edition](manuscript/forced-rays/README.md) includes the publication build command.
 
-Use the [Rust map](code/src/sources.yaml), [Python map](code/python/sources.yaml), and [Lean map](lean4/sources.yaml) to locate physical repository sources (all repository-relative). Run from the repository root with the pinned toolchains (`Lean 4.33.0`, Rust workspace cache, Python 3.11+):
+Use the [Rust map](code/sources.yaml), [Python map](code/python/sources.yaml), and [Lean map](lean4/sources.yaml) to locate physical repository sources (all repository-relative). Run from the repository root with the pinned toolchains (`Lean 4.33.0`, Rust workspace cache, Python 3.11+):
 
 ```sh
 cargo run --locked --offline --manifest-path code/rust/Cargo.toml -p omega_mub --bin mub_invariant_systems -- cube-fibers
-python3 experiments/mub_derivations/code/python/mub_invariant_systems.py cube-fibers
-python3 experiments/mub_derivations/code/python/reference.py cube-fibers
-python3 experiments/mub_derivations/code/python/check_parity.py
-python3 experiments/mub_derivations/inventory/language_maps.py --check
+python3 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/python/mub_invariant_systems.py cube-fibers
+python3 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/python/reference.py cube-fibers
+python3 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/python/check_parity.py
+python3 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/language_maps.py --check
 ```
 
 Set `MUB_INVARIANT_SYSTEMS_BIN` to an existing compatible binary to run the native-backed Python wrapper without Cargo. Five shared calculations carry independent standard-library Python parity checks ([`reference.py`](code/python/reference.py) · [`check_parity.py`](code/python/check_parity.py)):

@@ -2302,7 +2302,7 @@ fn experiments_root() -> std::path::PathBuf {
         }
     }
     for ancestor in manifest_dir.ancestors() {
-        let candidate = ancestor.join("experiments/mub_derivations");
+        let candidate = ancestor.join("atlas/papers/006_quantum_mechanics_and_gravity/006_mub");
         if candidate.join("kits").is_dir() || candidate.join("evidence").is_dir() {
             return candidate;
         }

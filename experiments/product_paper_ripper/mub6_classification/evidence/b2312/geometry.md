@@ -17,7 +17,7 @@ Here `r` is also the child's circumradius because each of its four half-edges ha
 From the repository root run
 
 ```sh
-python3 -B experiments/mub_derivations/code/python/check_parity.py --ct-seed-geometry
+python3 -B atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/python/check_parity.py --ct-seed-geometry
 ```
 
 Both verifiers require a positive seed radius and exactly four center coordinates in every chart. They rejected zero and negative seed radii and a fifth coordinate added to either center. Both checked all 16 cells of the deposited seed. On the first cell they rejected a leaf radius reduced to the seed radius and a face moved inward by exactly `1/10^12` in chart coordinates. These controls mutate the mathematical inputs after the archive checks. The matching refusal codes were `cell_not_contained` and `incomplete_split`.

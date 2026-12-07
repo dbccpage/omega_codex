@@ -7,7 +7,7 @@ from pathlib import Path
 import subprocess
 
 HERE = Path(__file__).resolve().parents[1]
-ROOT = HERE.parents[1]
+ROOT = HERE.parents[3]
 EXPERIMENT = HERE.relative_to(ROOT).as_posix()
 DESTINATIONS = {"Rust": "code", "Python": "code/python", "Lean": "lean4"}
 ENTRYPOINTS = {

@@ -1,7 +1,7 @@
 [
   {
     "pair_id": "mub-six-entry-cube-fibers",
-    "paper": "experiments/mub_derivations/paper_claim_ledger.md",
+    "paper": "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/paper_claim_ledger.md",
     "claim_id": "MUB-11",
     "dag_ids": [],
     "lean": {
