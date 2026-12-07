@@ -12,7 +12,7 @@ interface need not erase the differences among those profiles.
 
 ## Reuse the compiler and contract estate
 
-The [AutoP grammar](../../../../experiments/omega_simplex_autop/grammar/atp_grammar.ebnf) already declares structures,
+The [AutoP grammar](../../../../atlas/papers/omega_simplex_autop/grammar/atp_grammar.ebnf) already declares structures,
 transformations, witnesses and obligations and labels future constructs.
 Its proof bodies are opaque. The [compiler root](../../../../code/rust/autop/auto_p/lib.rs)
 also labels several deleted-subsystem stubs. The
