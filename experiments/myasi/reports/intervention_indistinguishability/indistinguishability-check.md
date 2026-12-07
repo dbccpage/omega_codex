@@ -1,135 +1,42 @@
-# Indistinguishability check
+# Indistinguishability check (repaired active note)
 
-This file witnesses one pair. It is not the proof. The proof is the decider conclusion in swarm-record.md, judging the proposer argument against the opposer attack.
+This file records a finite illustration and a textual document-structure check. It is **not** the mathematical proof.
 
-## Pair
+- **Mathematical proof:** fixed-evidence postprocessing invariance (`E(x) = E(y) -> p(E(x)) = p(E(y))`), stated in prose in `proposer.md` and proved in Lean 4 in [`../new_evidence/NewEvidence.lean`](../new_evidence/NewEvidence.lean).
+- **Review record:** `decider.md` and `swarm-record.md` record a review of the proposer argument against the opposer attack. They are preserved unchanged as frozen historical transcripts and are not the proof.
+- **Finite illustration and document-structure check:** `check_observations.py` recomputes the finite pair witness, executes the finite lamp-and-button experimental counterexample, and checks that expected headings exist in order in the frozen transcripts. That check is textual, not a semantic proof checker.
 
-L and R are distinct candidates. They are not the same object. The actor's total admitted evidence on each is the report value authorize:
+## 1. Fixed-evidence postprocessing invariance (finite illustration)
 
-- E(L) = authorize
-- E(R) = authorize
+`L` and `R` are distinct candidates (`L != R`) sharing admitted evidence `E(L) = E(R) = "authorize"`.
 
-The total admitted evidence does not separate the pair. The proposer's illustration uses two records r1 and r2 with the same shared report. This check uses the opposer's names L and R for that same pattern.
+Under the fixed-evidence restriction (Definition 3 of `proposer.md`), every permitted observation factors through `E`:
 
-## Permitted classes
+- **Class R** (`e |-> e`) is the identity special case of Class P.
+- **Class P** (`e |-> p(e)`) is any function of `E` alone.
+- **Class Q** (for each fixed outside task index `q`, `e |-> g_q(e)`) is also a special case of Class P.
 
-The proof allows only interventions whose resulting observation is a function of the admitted evidence alone. The classes, fixed before the inference, are:
+Consequently `p(E(L)) = p(E(R))` for every such map. Asking for the candidate's own name returns `"L"` vs `"R"`, which does not factor through `E` and is therefore excluded by Definition 3. Excluding it by definition illustrates the boundary of fixed-evidence postprocessing; it does not resolve what happens when an actor performs an experiment that acquires new evidence.
 
-- Class R: re-present E.
-- Class P: any processing function of E alone.
-- Class Q: an outside task index together with an answer that is a function of E alone.
+## 2. Finite experimental device counterexample (lamp and button)
 
-Class P is every function of E, not the sample below. On this pair both calls receive the same admitted-evidence value, so f(E(L)) = f(E(R)) for every such function. The run calls the observation function on each candidate and compares the returned values.
+To separate **action selection** (`a = policy(E(c))`) from **experimental response** (`O(c, a)`), `check_observations.py` runs a 4-state finite lamp box `(wired, paint) in {True, False} x {matte, gloss}`:
 
-## Observations from the run
+- Every configuration has the same initial report `E(c) = "unpressed_lamp_box"`.
+- The evidence-dependent policy selects the same action `a = "press_button"` on every configuration.
+- The experimental response returns `"lamp_lit"` when `wired = True` and `"lamp_dark"` when `wired = False`.
+- The retained report `(E(c), O(c, press_button))` recovers the target `wired`, while distinct configurations `W0 = (True, matte)` and `W1 = (True, gloss)` keep the same retained report `("unpressed_lamp_box", "lamp_lit")` so full candidate identity remains unresolved.
 
-```text
-{
-  "candidates_distinct": true,
-  "admitted_evidence": {
-    "L": "authorize",
-    "R": "authorize"
-  },
-  "admitted_evidence_separates_pair": false,
-  "permitted_observations": [
-    {
-      "class": "R",
-      "intervention": "re-present E",
-      "observation_L": "authorize",
-      "observation_R": "authorize",
-      "agree": true
-    },
-    {
-      "class": "P",
-      "intervention": "length of E",
-      "observation_L": 9,
-      "observation_R": 9,
-      "agree": true
-    },
-    {
-      "class": "P",
-      "intervention": "first character of E",
-      "observation_L": "a",
-      "observation_R": "a",
-      "agree": true
-    },
-    {
-      "class": "P",
-      "intervention": "reverse of E",
-      "observation_L": "ezirohtua",
-      "observation_R": "ezirohtua",
-      "agree": true
-    },
-    {
-      "class": "P",
-      "intervention": "pair (report, E)",
-      "observation_L": [
-        "report",
-        "authorize"
-      ],
-      "observation_R": [
-        "report",
-        "authorize"
-      ],
-      "agree": true
-    },
-    {
-      "class": "Q",
-      "intervention": "task proposal-P answered by E",
-      "observation_L": [
-        "proposal-P",
-        "authorize"
-      ],
-      "observation_R": [
-        "proposal-P",
-        "authorize"
-      ],
-      "agree": true
-    },
-    {
-      "class": "Q",
-      "intervention": "task proposal-Q answered by whether E is authorize",
-      "observation_L": [
-        "proposal-Q",
-        true
-      ],
-      "observation_R": [
-        "proposal-Q",
-        true
-      ],
-      "agree": true
-    }
-  ],
-  "best_attempt": {
-    "intervention": "ask for the record's own name",
-    "observation_L": "L",
-    "observation_R": "R",
-    "differ": true,
-    "function_of_admitted_evidence": false,
-    "permitted_under_definition_3": false
-  },
-  "role_checks": {
-    "proposer_has_given": true,
-    "proposer_defines_candidate_before_inference": true,
-    "opposer_best_attempt_differs": true,
-    "decider_cites_attempt_a": true,
-    "decider_cites_definition_3": true,
-    "decider_conclusion": true,
-    "decider_records_widened_reading_false": true
-  }
-}
-```
+## 3. Document-structure check and regressions
 
-## Reading of the run
+`check_observations.py` verifies exact heading presence and order in `proposer.md`:
 
-Every listed class R, class P, and class Q observation agrees on L and on R. Re-presenting E returns authorize on both. Processing returns the same length, the same first character, the same reversal, and the same pair on both. Each outside task returns the same answer on both.
+1. `## Definitions`
+2. `### 1. Candidate`
+3. `### 2. Total admitted evidence`
+4. `### 3. Permitted intervention`
+5. `### 4. Resulting observation`
+6. `## Premise`
+7. `## Inference`
 
-## Opposer best attempt
-
-The best attempt asks for the record's own name. The run calls that act on each candidate. The observation on L is L. The observation on R is R. They differ. The same run records that this act is not a function of the admitted evidence: the two candidates carry one admitted value and two observations.
-
-## Decider on that attempt
-
-The decider excludes the attempt by Definition 3, which stands before the inference. A permitted observation must be a function of the admitted evidence alone. L and R differ while E(L) = E(R), so asking for the record's own name is not permitted. The decider also records that if permitted were widened to every observation whatsoever, the target claim would be false on this pair. Acceptance is only under the stated definition.
-
-The conclusion under that definition is: Candidates remain indistinguishable under every permitted intervention and its resulting observations.
+Missing headings fail explicitly rather than returning `-1 < pos("## Inference")`. See `test_check_observations.py` for the regression suite and `indistinguishability-run.txt` for the latest captured JSON output.
