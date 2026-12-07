@@ -415,6 +415,9 @@ end GRH.RivalWitness
 
 #print axioms GRH.RivalWitness.factor_agrees_through_height
 #print axioms GRH.RivalWitness.factor_tail
+#print axioms GRH.RivalWitness.rat_two_pow_three
+#print axioms GRH.RivalWitness.prefix_mono
+#print axioms GRH.RivalWitness.three_past_height
 #print axioms GRH.RivalWitness.factor_two_pos
 #print axioms GRH.RivalWitness.factor_three_pos
 #print axioms GRH.RivalWitness.factor_two_le

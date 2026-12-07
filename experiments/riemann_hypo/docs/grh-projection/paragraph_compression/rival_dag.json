@@ -12,8 +12,16 @@
         "integer index upper bound on log p"
       ],
       "evidence": [
-        "RivalWitness.lean#selected_envelope_lt_three",
-        "RivalWitness.lean#exact_law_fails_at_three"
+        {
+          "path": "RivalWitness.lean",
+          "line": 400,
+          "declaration": "GRH.RivalWitness.selected_envelope_lt_three"
+        },
+        {
+          "path": "RivalWitness.lean",
+          "line": 311,
+          "declaration": "GRH.RivalWitness.exact_law_fails_at_three"
+        }
       ],
       "reopen_when": "A proof about the real prime sum needs the logarithm comparison in GRH6_RESIDUAL.md."
     },
