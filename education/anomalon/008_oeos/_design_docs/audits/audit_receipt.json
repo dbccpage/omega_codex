@@ -1,0 +1,44 @@
+{
+  "receipt_id": "omega.oeos.reconciliation.audit_receipt.pr82.v1",
+  "schema_version": "omega.oeos.reconciliation.audit_receipt.v1",
+  "authority_effect": "None",
+  "timestamp_utc": "2026-08-16T03:24:30Z",
+  "base_commit": "863ded333ec7b23d55cda4745472d2e8c60b5222",
+  "base_tree": "d508e79ff7e4913025079d4fa8c0c8e1fd709cf6",
+  "input_digest_domain": "sha256(git blob bytes at base_commit; no worktree EOL conversion)",
+  "pr82_head": "2b2c2438c4e980e13fdb80e677f457e57a8ba1a7",
+  "pr82_merge": "d851665077faeeb8845e404e1d214a9a43fcc5ca",
+  "findings_count": 8,
+  "audit_verdict": "RECONCILIATION_AUDIT_PASS",
+  "tool_bindings": {
+    "python_version": "3.14.2",
+    "pytest_version": "9.0.2",
+    "git_base": "863ded333ec7b23d55cda4745472d2e8c60b5222"
+  },
+  "input_hashes": {
+    ".agents/AGENTS.md": "727e78a67f23942dfafab2b8974fadc3caf401726cefce8333fc0117d60b2266",
+    ".agents/README.md": "a89728a7a141087305a3a7f68259d12e6f82cc4b4837262450705c44a65518e4",
+    ".agents/operad/agent_capability_slices.json": "2f0ad3a2aa007723a6300477a544e5b03afb7d640729d3e8d402639d804949bc",
+    ".agents/operad/operad_signature.json": "e1b6433a3e40cfca2eb03776124255ee572cff040d7ee8b0e9f7dd35268547f2",
+    ".agents/registry/compatibility-epoch.yaml": "0f85f8c67f087d6d77d5fc96b3ff92c962d0e8f9678d72408e63706bf595c2eb",
+    ".agents/workflows/contract_compliance_audit_workflow.json": "c20934c91e0d7fd0bc7ba6d23d3b068f13b4e82477de9ceb64cd3d8ebba16abd",
+    ".agents/workflows/cppms_commit_sync_workflow.json": "3e9ebdbf30329c3ec17c718f42b4c22a62eacc58e6ef7977041f5336cb2f1600",
+    ".agents/workflows/paper_proof_release_workflow.json": "52c507420939dc4a7cdc2631f9b477cf5b32cd7c74b06b5a57d3e2d44a69d1cf",
+    "omega_engine/crates/domain/shared_kernel/__init__.py": "f9887b7d6b6835516e88451c44d65188fe6588c1dd75815a679573530baf8078",
+    "omega_engine/crates/prompt_civilization/domain/models.py": "f9ceeedb675ba2ec35e25bef3e8f843b566c5034234ffbfbe779a43f27afc43d",
+    "omega_engine/kernel/higher_operad/__init__.py": "b9d2ca3512b704f6fe10242884d9fec7692ef7941e79a1f64407fa5571b7a1a6",
+    "omega_engine_governance/contracts/contracts_oeos/oeos_contract_registry.v1.json": "a9c8ff7e3f1c58b657463c2d6e2799218a3073dd103ff2e40e319ccca3a6ee28",
+    "omega_engine_governance/contracts/contracts_oeos/registry.py": "bf90bb65bc43b5b8fde5816af9e47c05cc2250cc8563d304ead57be66984e67a",
+    "omega_engine_operating_system/README.md": "e04123ecc2eacb5908438f2dc1dcbb9adcb6977b666d0dfd9175f2cbe3be9393",
+    "omega_engine_product_planning_office/_project_anomalon_codename_woland/project_woland_docs/01_architecture/oeos/adr_0001_oeos_host_boundary_and_system_waist.md": "f67994aa467b3e54a32ff9a42a61ed9fafc5554613608cec6eb83ec7c2eecd16"
+  },
+  "output_hashes": {
+    "source_freeze.json": "528fc93eb8b0951fc6835e97bc1c6af91225b389c2300ae618478cf8ed9fb4d0",
+    "ownership_report.json": "4169f7749d5619fa3ac44c9c8373401cc37c381e5bd04e6ee0f8011be7691cd5",
+    "ownership_adr_proposal.md": "2e07147ab64871b8d6a9f8a3f4d524ebdefc0ba489e6f8ed40f6ddfce2661114"
+  },
+  "authority_nonclaims": [
+    "Compiling or verifying this audit bundle does not issue authority, execute machine effects, promote claims, mutate runtime schemas, or activate cutover.",
+    "LocalGreen in this audit bundle does not imply GlobalGreen or constitutional admission."
+  ]
+}
