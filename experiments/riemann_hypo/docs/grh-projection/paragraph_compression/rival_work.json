@@ -1,0 +1,72 @@
+{
+  "schema_version": "omega.agent_work.v1",
+  "item_id": "dda:rival-exact-law",
+  "carrier": {
+    "id": "rival-exact-law",
+    "coefficient_ring": "F2"
+  },
+  "c0": [
+    "v0"
+  ],
+  "c1": [
+    "e0",
+    "e1"
+  ],
+  "c2": [
+    "f0"
+  ],
+  "d0": [
+    [
+      true
+    ],
+    [
+      true
+    ]
+  ],
+  "d1": [
+    [
+      true,
+      true
+    ]
+  ],
+  "zero_rel": "d1*d0=0",
+  "defects": [
+    {
+      "defect_id": "exact-law",
+      "residual": [
+        true,
+        false
+      ]
+    }
+  ],
+  "allowed_operations": [
+    "R"
+  ],
+  "oracle_policy": "route",
+  "evidence_ceiling": "AuthorityEffect::None",
+  "packet_refs": [
+    "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/GRH6_RESIDUAL.md",
+    "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/RivalWitness.lean",
+    "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/SignedStep.lean",
+    "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/rival_dag.json"
+  ],
+  "write_surface": [
+    "experiments/riemann_hypo/docs/grh-projection/paragraph_compression/rival_ddc_trace.jsonl"
+  ],
+  "budgets": {
+    "max_wall_seconds": 60,
+    "max_changed_files": 1,
+    "max_diff_bytes": 200000,
+    "max_repairs": 2
+  },
+  "nonclaims": [
+    "GTOC-1..8 are not globally proved",
+    "No CertifiedAuthority is minted",
+    "Agent artifacts have AuthorityEffect::None"
+  ],
+  "terminal_policy": {
+    "allow_survivor": false,
+    "require_terminal_op": false
+  },
+  "adequate": true
+}
