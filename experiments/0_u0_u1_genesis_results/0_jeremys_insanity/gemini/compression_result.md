@@ -39,7 +39,13 @@ The coefficient bound at `2/3` is OPEN. A root strictly between `2/3` and `4/5` 
 
 ## Compression
 
-Source compression: NOT ACHIEVED. No contest score was computed.
+| Measurement axis | Frozen baseline (`grh-compact`) | Genesis candidate (`gemini/`) | Status |
+| --- | --- | --- | --- |
+| Official source score | `49,372` ([frozen README](https://github.com/dbccpage/omega_codex/blob/e26692eb1f2cf2e2d9f5996686f19f965c7f944d/experiments/riemann_hypo/lean4/grh-compact/README.md)) | None produced (no candidate scored) | `NOT ACHIEVED` |
+| Dependency closure | Imports `Mathlib` via `Statements.lean` / `Main.lean` | `FiveControls.lean` / `jeremys_insanity.lean` (`import Init` / core Lean, not a reduction of the 4 targets) | `NOT ACHIEVED` |
+| Target / assumption equivalence | Declares `RiemannZetaZerosOnLine`, `DirichletLNonvanishingRightOfHalf`, `DirichletLZerosOnLine`, `PrimitiveDirichletLZerosOnLine` | Finite controls separate symmetry, unique writing, recovery, and report collision; no realization map onto the 4 target types | `NOT ACHIEVED` |
+
+Source compression: NOT ACHIEVED. No contest score was computed for Genesis (`49,372` belongs solely to the frozen `grh-compact` submission).
 
 Dependency compression: NOT ACHIEVED. The new file is `import Init`. It is not a smaller cone for the four propositions, and it does not remove the Mathlib import of `Statements.lean`.
 
@@ -47,10 +53,10 @@ Mathematical compression: NOT ACHIEVED for the four propositions. The organizing
 
 ## Receipt
 
-Author's receipt for Lean 4.33.0, `import Init`. Command: `lean experiments/0_u0_u1_genesis_results/lean4/FiveControls.lean`. Exit code 0. Printed axioms are `propext`, `Classical.choice`, and `Quot.sound`, or no axioms. No `sorryAx`.
+Author's receipt for Lean 4.33.0, `import Init`: `lean experiments/0_u0_u1_genesis_results/lean4/FiveControls.lean` (exit code `0`, axioms `propext`, `Classical.choice`, `Quot.sound` or none, no `sorryAx`). Note: `FiveControls.lean` was not recompiled in this `gemini/` pass (`O063` tracks `gemini/jeremys_insanity.lean`, which is separately verified in [verification_receipt.json](verification_receipt.json)).
 
-Python: `experiments/0_u0_u1_genesis_results/code/five_controls.py` and `test_five_controls.py`. The unit test calls `evaluate()`.
+Python: `experiments/0_u0_u1_genesis_results/code/five_controls.py` and `test_five_controls.py`. The unit test calls `evaluate()` and passed under `py -3.12 -B -m unittest -v test_five_controls.py` (see [verification_receipt.json](verification_receipt.json)).
 
 ## Frontier
 
-The Genesis approach leaves open a derivation of the four targets, an improvement to `star_inequality`, the `2/3` coefficient bound, and transport to `HeightLe`. No score was computed for this approach. The identification of the supplied MSS-N notes with a derivation of the four targets is REFUTED on the evidence reviewed in [the MSS-N reading](mssn_reading.md).
+The Genesis approach leaves open a derivation of the four targets, an improvement to `star_inequality`, the `2/3` coefficient bound (`limsup |a_n|^{1/n} ≤ 2/3` remains a distinct quantitative obligation with no proved typed derivation), and a typed functorial transport from the rational `UnequalLiftProduct` charge identity onto `HeightLe` of `chainDeterminant`. No score was computed for this approach. The identification of the supplied MSS-N notes with a derivation of the four targets is REFUTED on the evidence reviewed in [the MSS-N reading](mssn_reading.md).
