@@ -20,14 +20,14 @@ in-repo copies under `atlas/`. That edit changed 379 files.
 identities, counts and inventory digest at import, and under `post_import_edits` the folder
 renames and each edited file with its original and current sha256.
 
-[U1 Genesis](004_u1_genesis/README.md) brings the introductory toys, primitives, ongoing readings, foundations and language into a single course. Its [source guide](004_u1_genesis/history_and_reconstruction.md) compares the historical editions with the reconstruction at the two grips. For the earlier sequence, read [Pre-Genesis](001_pregenesis/README.md), [S(n)](002_sn/README.md) and [MSS-N](003_mssn/README.md). The import counts below refer to the recorded editions.
+[U1 Genesis](004_u1_genesis/README.md) brings the introductory toys, primitives, ongoing readings, foundations and language into a single course. Its [source guide](004_u1_genesis/history_and_reconstruction.md) compares the historical editions with the reconstruction at the two grips. For the earlier sequence, read [Pre-Genesis](../atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/README.md), [S(n)](../atlas/papers/000_anomalon_cosmos/ANA-001-SN/education/README.md) and [MSS-N](../atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/README.md). The import counts below refer to the recorded editions.
 
 | Folder | Stage | Files |
 | --- | --- | ---: |
 | [000_u0_eschaton](000_u0_eschaton/README.md) | U0 first-person experience | 1 guide and 6 lessons, written here |
-| [001_pregenesis](001_pregenesis/README.md) | Pre-Genesis | 22 imported |
-| [002_sn](002_sn/README.md) | S(n) | 97 imported |
-| [003_mssn](003_mssn/README.md) | MSS-N | 346 imported |
+| [001_pregenesis (moved to ANA-000-PREGEN/education)](../atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/README.md) | Pre-Genesis | 22 imported |
+| [002_sn (moved to ANA-001-SN/education)](../atlas/papers/000_anomalon_cosmos/ANA-001-SN/education/README.md) | S(n) | 97 imported |
+| [003_mssn (moved to ANA-002-MSSN/education)](../atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/README.md) | MSS-N | 346 imported |
 | [004_u1_genesis](004_u1_genesis/README.md) | U1 Genesis | 346 teaching files brought together here, plus the entrance and source guide |
 | ↳ [Start here](004_u1_genesis/start_here/README.md) | Toys and reading aids | 24 at consolidation |
 | ↳ [Primitives](004_u1_genesis/primitives/README.md) | Frozen derivation and Eschaton lessons | 158 at import, 241 at consolidation |
@@ -43,7 +43,7 @@ The three strands came from the numbered folders in the
 [pre-move education tree](https://github.com/dbccpage/omega_codex/tree/8fde2d2793a6e77f1d27480f93fa16d904efc966/education).
 The import manifest preserves their earlier locations and digests.
 
-For current links from the teaching strands to the DAG, the Atlas and the archived reviews, see the [Genesis evidence crosswalk](../atlas/papers/000_genesis/docs/provenance_crosswalk.md).
+For current links from the teaching strands to the DAG, the Atlas and the archived reviews, see the [Genesis evidence crosswalk](../atlas/papers/000_anomalon_cosmos/ANA-003-GEN/docs/provenance_crosswalk.md).
 
 ## Dependencies and replay limits
 
@@ -51,9 +51,9 @@ The folders retain executable source as well as prose: Python, Lean, Rust, SQL
 and notebooks. The three strand checkers are:
 
 ```sh
-python education/001_pregenesis/code/check_pre_genesis.py
-python education/002_sn/code/check_sn.py
-python education/003_mssn/code/check_mssn.py
+python atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/code/check_pre_genesis.py
+python atlas/papers/000_anomalon_cosmos/ANA-001-SN/education/code/check_sn.py
+python atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/code/check_mssn.py
 ```
 
 They use the retained in-repo recognizer. Old test

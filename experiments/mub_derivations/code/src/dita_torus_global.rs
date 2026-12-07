@@ -17,12 +17,12 @@ use num_traits::{One, Signed};
 use rayon::prelude::*;
 use serde::{Deserialize, Serialize};
 
-use crate::cover_tree::{
+use crate::n6_cover::cover_tree::{
     verify_cover_tree, CertWitness, CoverError, CoverNode, CoverReceipt, ExactCoverTreeV1,
     ExactRat, RatBox, RatInterval, WitnessTag,
 };
-use crate::hadamard::{flat_vector_from_5_cycles, normalized_overlap_sq, rat_i64, ComplexMatrix6};
-use crate::interval::{exp_2pi_i, ScaleR, ScaleZ, I256};
+use crate::n6_cover::hadamard::{flat_vector_from_5_cycles, normalized_overlap_sq, rat_i64, ComplexMatrix6};
+use crate::n6_cover::interval::{exp_2pi_i, ScaleR, ScaleZ, I256};
 
 /// Precomputed 1D dyadic circle table depth (`2^10 = 1024` intervals at finest level).
 const CIRCLE_TABLE_MAX_DEPTH: u8 = 10;
@@ -1879,7 +1879,7 @@ fn verify_quartet_leaf_5d_cover(
                     let mut mid_excluded = false;
                     for c in 0..6 {
                         let col = mat.col(c);
-                        let nsq_mid = crate::hadamard::unnormalized_overlap_sq(&col, &mid_v);
+                        let nsq_mid = crate::n6_cover::hadamard::unnormalized_overlap_sq(&col, &mid_v);
                         if nsq_mid.hi <= lo_inner || nsq_mid.lo >= hi_inner {
                             mid_excluded = true;
                             break;
@@ -2242,7 +2242,7 @@ mod tests {
         let vertices: Vec<_> = (0..clusters.len()).collect();
         let mut count = 0;
         assert!(
-            crate::cover_tree::any_six_clique(&vertices, &ortho_adj, &mut Vec::new(), &mut |_| {
+            crate::n6_cover::cover_tree::any_six_clique(&vertices, &ortho_adj, &mut Vec::new(), &mut |_| {
                 count += 1;
                 count == 16
             }),
@@ -2269,7 +2269,7 @@ mod tests {
     #[ignore = "whole-domain research run; use the release profile"]
     fn whole_domain_search_and_replay() {
         let eps = default_eps_cert();
-        let cert_path = crate::artifact_directory(std::path::Path::new(env!("CARGO_MANIFEST_DIR")))
+        let cert_path = crate::n6_cover::artifact_directory(std::path::Path::new(env!("CARGO_MANIFEST_DIR")))
             .join("dita_torus_global_cover.json");
 
         // Verify the emitted certificate on disk if present; otherwise generate fresh.
@@ -2287,7 +2287,7 @@ mod tests {
 
     #[test]
     fn generator_reproduces_the_deposited_lean_slice() {
-        let directory = crate::artifact_directory(std::path::Path::new(env!("CARGO_MANIFEST_DIR")));
+        let directory = crate::n6_cover::artifact_directory(std::path::Path::new(env!("CARGO_MANIFEST_DIR")));
         let deposited = std::fs::read_to_string(directory.join("dita_torus_lean_slice.json"))
             .expect("read the deposited Dita slice");
         let expected = ExactCoverTreeV1::from_json(&deposited)

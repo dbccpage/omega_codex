@@ -10,7 +10,7 @@
 
 use std::path::PathBuf;
 
-use mub::artifact_manifest::{
+use omega_mub::omega_comparison::artifact_manifest::{
     verify_global_certificate_in, GlobalCertificateReplayError,
 };
 

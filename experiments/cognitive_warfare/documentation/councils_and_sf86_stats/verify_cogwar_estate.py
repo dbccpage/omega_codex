@@ -81,14 +81,20 @@ def check_sf86_custody() -> list[str]:
             errors.append(f"Missing dossier listed in manifest: {entry['path']}")
             continue
         raw = target.read_bytes()
-        if len(raw) != entry["byte_length"]:
-            errors.append(f"Byte length mismatch on {entry['path']}")
-        if hashlib.sha256(raw).hexdigest() != entry["sha256"]:
-            errors.append(f"SHA-256 mismatch on {entry['path']}")
+        lf = raw.replace(b"\r\n", b"\n")
+        raw_ok = len(raw) == entry["byte_length"] and hashlib.sha256(raw).hexdigest() == entry["sha256"]
+        lf_ok = len(lf) == entry["byte_length"] and hashlib.sha256(lf).hexdigest() == entry["sha256"]
+        if not (raw_ok or lf_ok):
+            errors.append(f"Byte length or SHA-256 mismatch on {entry['path']}")
 
     for sf in sorted(SF86_DIR.glob("cc_*_v1.0.yaml")):
         mirror = DOSSIERS_DIR / sf.name
-        if not mirror.is_file() or sf.read_bytes() != mirror.read_bytes():
+        if not mirror.is_file():
+            errors.append(f"Byte mismatch between {sf.name} and ana_000/{sf.name}")
+            continue
+        sf_raw = sf.read_bytes()
+        mir_raw = mirror.read_bytes()
+        if sf_raw != mir_raw and sf_raw.replace(b"\r\n", b"\n") != mir_raw.replace(b"\r\n", b"\n"):
             errors.append(f"Byte mismatch between {sf.name} and ana_000/{sf.name}")
 
     return errors
@@ -144,30 +150,181 @@ def check_taxonomy_and_campaigns() -> list[str]:
     basis_domains = {item["domain"] for item in basis_doc.get("basis_registry", [])}
 
     tax_doc = json.loads((TAXONOMY_DIR / "taxonomy_registry.json").read_text(encoding="utf-8"))
-    op_count = sum(len(lvl.get("operators", [])) for lvl in tax_doc.get("levels", []))
-    if op_count != 14:
-        errors.append(f"Expected 14 taxonomy operators across 3 levels, found {op_count}")
+    valid_ops = {
+        op["id"] for lvl in tax_doc.get("levels", []) for op in lvl.get("operators", [])
+    }
+    if len(valid_ops) != 14:
+        errors.append(f"Expected 14 taxonomy operators across 3 levels, found {len(valid_ops)}")
     mapped_domains = {item["domain"] for item in tax_doc.get("basis_domains_mapped", [])}
     if mapped_domains != basis_domains:
         errors.append(
             f"Taxonomy 27-domain mismatch: missing={sorted(basis_domains - mapped_domains)}, extra={sorted(mapped_domains - basis_domains)}"
         )
 
+    schema_doc = json.loads((STATS_DIR / "sf86_cross_substrate_schema.json").read_text(encoding="utf-8"))
+    valid_substrates = set(schema_doc.get("properties", {}).get("substrate_class", {}).get("enum", []))
+    valid_rungs = set(
+        schema_doc.get("properties", {})
+        .get("S7_verification_anchors_and_audit_hooks", {})
+        .get("properties", {})
+        .get("minimum_safe_audit_rung", {})
+        .get("enum", [])
+    )
+
+    def_doc = json.loads(
+        (REPO_ROOT / "documentation/cognitive_warfare_defense_registry.json").read_text(
+            encoding="utf-8"
+        )
+    )
+    valid_defenses = {d["uid"] for d in def_doc.get("defenses", [])}
+    valid_channels = {"H2H", "C2H", "H2C", "C2C"}
+
     camp_doc = json.loads((CAMPAIGNS_DIR / "campaigns_catalog.json").read_text(encoding="utf-8"))
+    if camp_doc.get("schema_version") != "omega.campaigns_catalog.v1":
+        errors.append("campaigns_catalog.json schema_version mismatch")
+    if camp_doc.get("authority_effect") != "None":
+        errors.append("campaigns_catalog.json authority_effect != None")
+    if camp_doc.get("expanded_campaign_count") != 124:
+        errors.append(
+            f"Expected expanded_campaign_count == 124, found {camp_doc.get('expanded_campaign_count')}"
+        )
+
     camps = camp_doc.get("campaigns", [])
-    if len(camps) != 16:
-        errors.append(f"Expected 16 defensive campaigns, found {len(camps)}")
+    if len(camps) != 124:
+        errors.append(f"Expected 124 defensive campaigns, found {len(camps)}")
+    expected_ids = [f"CAMP-{i:02d}" for i in range(1, 125)]
+    actual_ids = [c.get("campaign_id") for c in camps]
+    if actual_ids != expected_ids:
+        errors.append(f"Campaign ID sequence mismatch: {actual_ids}")
+
     dirs_seen = {d for c in camps for d in c.get("directorates", [])}
     burs_seen = {b for c in camps for b in c.get("bureaus", [])}
+    ops_seen = {o for c in camps for o in c.get("operators", [])}
+    subs_seen = {s for c in camps for s in c.get("substrates", [])}
     expected_dirs = {f"d{i:02d}" for i in range(1, 11)}
     expected_burs = {f"b{i:02d}" for i in range(1, 13)}
     if dirs_seen != expected_dirs:
         errors.append(f"Directorate coverage incomplete: {sorted(expected_dirs - dirs_seen)}")
     if burs_seen != expected_burs:
         errors.append(f"Bureau coverage incomplete: {sorted(expected_burs - burs_seen)}")
+    if ops_seen != valid_ops:
+        errors.append(f"Operator coverage mismatch: missing={sorted(valid_ops - ops_seen)}")
+    if subs_seen != valid_substrates:
+        errors.append(f"Substrate coverage mismatch: missing={sorted(valid_substrates - subs_seen)}")
+
+    md_cache: dict[str, str] = {}
+    channels_seen: set[str] = set()
+    defenses_seen: set[str] = set()
+    domains_seen: set[str] = set()
+    metatheory_slice = {f"CAMP-{i:02d}" for i in range(17, 25)}
+    expanded_slice = {f"CAMP-{i:02d}" for i in range(25, 125)}
+    slice_dirs: set[str] = set()
+    slice_burs: set[str] = set()
+    slice_ops: set[str] = set()
+    slice_subs: set[str] = set()
+    exp_dirs: set[str] = set()
+    exp_burs: set[str] = set()
+    exp_ops: set[str] = set()
+    exp_subs: set[str] = set()
+    exp_chans: set[str] = set()
+    exp_defs: set[str] = set()
+    exp_doms: set[str] = set()
+    exp_files: set[str] = set()
+
     for c in camps:
+        cid = c.get("campaign_id", "")
         if c.get("authority_effect") != "None":
-            errors.append(f"Campaign {c.get('campaign_id')} authority_effect != None")
+            errors.append(f"Campaign {cid} authority_effect != None")
+        fname = c.get("file", "")
+        fpath = CAMPAIGNS_DIR / fname
+        if not fname or not fpath.is_file():
+            errors.append(f"Campaign {cid} references missing markdown file: {fname}")
+        else:
+            if fname not in md_cache:
+                md_cache[fname] = fpath.read_text(encoding="utf-8")
+            if f"## `{cid}`" not in md_cache[fname]:
+                errors.append(f"Campaign {cid} heading '## `{cid}`' missing in {fname}")
+
+        c_ops = set(c.get("operators", []))
+        if not c_ops or not c_ops.issubset(valid_ops):
+            errors.append(f"Campaign {cid} invalid operators: {sorted(c_ops - valid_ops)}")
+        c_subs = set(c.get("substrates", []))
+        if not c_subs or not c_subs.issubset(valid_substrates):
+            errors.append(f"Campaign {cid} invalid substrates: {sorted(c_subs - valid_substrates)}")
+        if c.get("minimum_audit_rung") not in valid_rungs:
+            errors.append(f"Campaign {cid} invalid minimum_audit_rung: {c.get('minimum_audit_rung')}")
+
+        is_new_slice = cid in metatheory_slice
+        is_expanded = cid in expanded_slice
+        if is_new_slice:
+            slice_dirs.update(c.get("directorates", []))
+            slice_burs.update(c.get("bureaus", []))
+            slice_ops.update(c_ops)
+            slice_subs.update(c_subs)
+        if is_expanded:
+            exp_dirs.update(c.get("directorates", []))
+            exp_burs.update(c.get("bureaus", []))
+            exp_ops.update(c_ops)
+            exp_subs.update(c_subs)
+            exp_chans.update(c.get("interaction_channels", []))
+            exp_defs.update(c.get("defense_uids", []))
+            exp_doms.update(c.get("basis_domains", []))
+            num = int(cid.split("-")[1])
+            expected_prefix = f"camp_{num:03d}_"
+            if not fname.startswith(expected_prefix):
+                errors.append(f"Campaign {cid} file {fname!r} must start with {expected_prefix!r}")
+            if fname in exp_files:
+                errors.append(f"Campaign {cid} reuses dedicated file {fname!r}")
+            exp_files.add(fname)
+        if is_new_slice or is_expanded:
+            for req_key in ("interaction_channels", "defense_uids", "basis_domains"):
+                if not isinstance(c.get(req_key), list) or not c.get(req_key):
+                    errors.append(f"Campaign {cid} missing non-empty {req_key}")
+
+        if "interaction_channels" in c:
+            chans = set(c.get("interaction_channels", []))
+            if not chans.issubset(valid_channels):
+                errors.append(f"Campaign {cid} invalid interaction_channels: {sorted(chans - valid_channels)}")
+            channels_seen.update(chans)
+        if "defense_uids" in c:
+            defs = set(c.get("defense_uids", []))
+            if not defs.issubset(valid_defenses):
+                errors.append(f"Campaign {cid} invalid defense_uids: {sorted(defs - valid_defenses)}")
+            defenses_seen.update(defs)
+        if "basis_domains" in c:
+            doms = set(c.get("basis_domains", []))
+            if not doms.issubset(basis_domains):
+                errors.append(f"Campaign {cid} invalid basis_domains: {sorted(doms - basis_domains)}")
+            domains_seen.update(doms)
+
+    if channels_seen != valid_channels:
+        errors.append(f"Interaction channel coverage incomplete: {sorted(valid_channels - channels_seen)}")
+    if defenses_seen != valid_defenses:
+        errors.append(f"Defense UID coverage incomplete: {sorted(valid_defenses - defenses_seen)}")
+    if domains_seen != basis_domains:
+        errors.append(f"Basis domain coverage incomplete: {sorted(basis_domains - domains_seen)}")
+    if slice_dirs != expected_dirs:
+        errors.append(f"CAMP-17..24 directorate coverage incomplete: {sorted(expected_dirs - slice_dirs)}")
+    if slice_burs != expected_burs:
+        errors.append(f"CAMP-17..24 bureau coverage incomplete: {sorted(expected_burs - slice_burs)}")
+    if slice_ops != valid_ops:
+        errors.append(f"CAMP-17..24 operator coverage incomplete: {sorted(valid_ops - slice_ops)}")
+    if slice_subs != valid_substrates:
+        errors.append(f"CAMP-17..24 substrate coverage incomplete: {sorted(valid_substrates - slice_subs)}")
+    if exp_dirs != expected_dirs:
+        errors.append(f"CAMP-25..124 directorate coverage incomplete: {sorted(expected_dirs - exp_dirs)}")
+    if exp_burs != expected_burs:
+        errors.append(f"CAMP-25..124 bureau coverage incomplete: {sorted(expected_burs - exp_burs)}")
+    if exp_ops != valid_ops:
+        errors.append(f"CAMP-25..124 operator coverage incomplete: {sorted(valid_ops - exp_ops)}")
+    if exp_subs != valid_substrates:
+        errors.append(f"CAMP-25..124 substrate coverage incomplete: {sorted(valid_substrates - exp_subs)}")
+    if exp_chans != valid_channels:
+        errors.append(f"CAMP-25..124 channel coverage incomplete: {sorted(valid_channels - exp_chans)}")
+    if exp_defs != valid_defenses:
+        errors.append(f"CAMP-25..124 defense coverage incomplete: {sorted(valid_defenses - exp_defs)}")
+    if exp_doms != basis_domains:
+        errors.append(f"CAMP-25..124 basis domain coverage incomplete: {sorted(basis_domains - exp_doms)}")
 
     return errors
 
@@ -362,10 +519,15 @@ def main() -> int:
         for e in all_errors:
             print(e, file=sys.stderr)
         return 1
+    camp_count = len(
+        json.loads((CAMPAIGNS_DIR / "campaigns_catalog.json").read_text(encoding="utf-8")).get(
+            "campaigns", []
+        )
+    )
     print(
-        "cogwar-estate-check OK: 317 SF-86 dossiers SHA-256 matched, 79/80 councils, "
-        "27 basis domains, 16 campaigns across 12 bureaus, 9 codex monographs, "
-        "4 deterministic fixtures, 124 live council rulings, and 0 Claim Hygiene violations."
+        f"cogwar-estate-check OK: 317 SF-86 dossiers SHA-256 matched, 79/80 councils, "
+        f"27 basis domains, {camp_count} campaigns across 12 bureaus, 9 codex monographs, "
+        f"4 deterministic fixtures, 124 live council rulings, and 0 Claim Hygiene violations."
     )
     return 0
 

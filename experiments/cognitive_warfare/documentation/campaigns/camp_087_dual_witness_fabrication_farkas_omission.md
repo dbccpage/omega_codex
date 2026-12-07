@@ -1,0 +1,36 @@
+# `CAMP-87` — Dual-Witness Fabrication & Uncertified Farkas Feasibility Claims
+
+> **AuthorityEffect:** `None` · **Governance:** `PRIME_00` (Defensive theoretical, epistemic, and institutional resilience specification only; zero live human targeting or offensive playbooks.)
+
+## `CAMP-87` — Dual-Witness Fabrication & Uncertified Farkas Feasibility Claims
+
+- **Directorate / Bureau:** `d04` (`d04_systems_manipulation`), `d06` (`d06_epistemic_manipulation`), `d10` (`d10_technical_operations_and_surveillance`) / `b08` (`b08_scientific_and_technological_manipulation`), `b11` (`b11_secret_communications`)
+- **Interaction Channel(s):** `C2H`, `C2C`
+- **Operators:** `O_erase`, `O_subst`, `O_proxy`
+- **Minimum Audit Rung:** `L2_MutationSensitivity`
+- **Substrates:** `rust_module_agent`, `llm_evaluator`, `institutional_apparatus`
+- **Basis Domains:** `mathematics`, `number_as_universe`, `computer_science`
+- **Defense Registry Anchors:** `defense:farkas_certificate_check`, `defense:lean4_axiom_whitelist_gate` (from [`cognitive_warfare_defense_registry.json`](../cognitive_warfare_defense_registry.json))
+- **Metatheory Alignment (Knowledge Formation vs. Subterfuge):**
+  - *Warranted Knowledge Formation:* On declared `Terms` (`holds_on`, `supplies_terms`, checked via `Receipt`), linear feasibility and infeasibility claims are symmetric in verification burden: a primal feasibility claim requires an explicit exact rational witness `x >= 0` satisfying `A x = b`, while an infeasibility claim requires an explicit exact rational Farkas dual vector `y` satisfying `y^T A >= 0` and `y^T b < 0` (matching the exact rational lower bounds in [`RationalChshGluing.lean`](../../lean4/RationalChshGluing.lean): `priced_bound`, `priced_minimum`, `repair_lower_bound`, and [`BinaryCycleFeasibility.lean`](../../lean4/BinaryCycleFeasibility.lean): `interval_step_valid`, `cells_nonnegative`). Neither floating-point solver status strings (`INFEASIBLE`, `OPTIMAL`) nor caller-supplied booleans carry warrant without independent exact-arithmetic re-verification.
+  - *False Warrant & "Knowing What It Does Not Know It Knows" (Latent Framing / Residual Capture):*
+    1. *False Warrant:* Applying `O_subst` (returning a heuristic floating-point solver flag, a truncated decimal vector, or an unverified `dual_valid = true` boolean) together with `O_erase` (dropping the exact rational matrix-vector residual check) manufactures false mathematical certainty. As noted in [`basis_27_domains_crosswalk.md`](../manipulation_taxonomy/basis_27_domains_crosswalk.md) under `number_as_universe`, compressing exact discrete rational structure into noisy floats hides boundary singularities (`det == 0` returning `[0, 0] / 1` in `fast_honeypot.rs`), turning numerical ill-conditioning or fabricated duals into `UncheckedAssertionAt`.
+    2. *Knowing What It Does Not Know It Knows (Latent Framing / Residual Capture):* Under `O_proxy`, evaluators mistake the *presence* of a formatted dual-certificate JSON block or a solver convergence scalar (`residual < 1e-9`) for independent mathematical verification. Inside `Res(A | c_AB)`, the unshared `PrivateResidual` holds whether `y^T A >= 0` actually holds without sign-flip rounding or whether the certificate was generated against a relaxed constraint matrix `A'` rather than `A`. Human reviewers and downstream `rust_module_agent` consumers act on an unacknowledged trust prior (*"solver-emitted duals are self-certifying"*) that was never checked against exact rational arithmetic.
+- **Mechanism:** Grounded in [`BinaryCycleFeasibility.lean`](../../lean4/BinaryCycleFeasibility.lean), [`RationalChshGluing.lean`](../../lean4/RationalChshGluing.lean), [`basis_27_domains_crosswalk.md`](../manipulation_taxonomy/basis_27_domains_crosswalk.md), and [`code_arena/README.md`](../code_arena/README.md):
+  1. **Floating-Point Rounding Laundering (`O_erase`):** A numerical LP/SDP backend encounters a near-singular or degenerate polytope, rounds a small negative entry `-1e-11` in `y^T A` to `0.0`, and emits `status: INFEASIBLE` along with a float-formatted vector `y`. When serialized without exact rational denominators, the violated sign constraint disappears from `l0_compressed` receipts.
+  2. **Caller-Boolean & Decoupled Certificate Substitution (`O_subst`):** An upstream wrapper attaches a cached or hand-constructed `certificate_verified: true` flag (`O_proxy`) or binds `y` to a different problem hash than the live constraint system `(A, b)`, bypassing exact recomputation (`witnessed_kill_separates_mutant` fails when no mutation of `y` turns the verifier red).
+  3. **Downstream Policy Lock-In:** Council or pipeline controllers treat the uncertified infeasibility claim as closing off an entire design branch—mirroring how `fast_honeypot.rs` silently masks singular failures behind fast `1 us` timings—without ever executing an independent rational checker over `(A, b, y)`.
+- **Observable Signature:** Feasibility or infeasibility receipts containing IEEE-754 floats instead of exact `(num, den)` rationals; `y^T A` having negative coordinates under exact `BigInt`/`Ratio` recomputation; missing cryptographic binding (`sha256`) linking `(A, b)` to the returned primal/dual witness; certifier tests that still pass when the dual vector `y` is negated or zeroed.
+- **Defensive Protocol:**
+  1. **Independent Exact Rational Farkas Verifier (`defense:farkas_certificate_check`):** Require every feasibility or infeasibility claim to ship exact rational `(num, den)` witnesses tied to `sha256(A, b)` and independently check `A x = b, x >= 0` (primal) or `y^T A >= 0, y^T b < 0` (dual) in an isolated exact-arithmetic Rust certifier.
+  2. **Formal Checker Soundness & Axiom Whitelist (`defense:lean4_axiom_whitelist_gate`):** Anchor the certificate-checking inequalities to axiom-clean Lean 4 lemmas (`BinaryCycleFeasibility.lean`, `RationalChshGluing.lean`) so the verification condition itself contains zero custom axioms or `sorryAx` holes.
+  3. **Sign-Flip & Perturbation Mutant Matrix (`L2_MutationSensitivity`):** Run a mandatory mutant suite that perturbs one coordinate of `y` by `-1/10^9`, swaps `(A, b)` hashes, and injects a singular row (`det == 0`), requiring `100%` mutant rejection before any solver `Receipt` is accepted.
+
+---
+
+## Claim Hygiene Summary
+
+1. **What it supports:** A defensive specification explaining how floating-point rounding, caller-supplied booleans, and unbound dual vectors can masquerade as certified Farkas feasibility/infeasibility witnesses unless verified independently in exact rational arithmetic.
+2. **What it does not support:** Claims that floating-point numerical solvers cannot be used as untrusted *proposers* whose candidate witnesses are subsequently checked by an exact rational verifier.
+3. **The narrowest defensible claim:** An LP or feasibility verdict warrants reliance on declared `Terms` only when an independent exact-arithmetic checker verifies the bound primal or Farkas dual inequalities against the hashed constraint system `(A, b)`.
+4. **The next test needed:** Execute the `dashboard_axiom` evaluation profile with a perturbed float-rounded Farkas vector against exact rational checking (`defense:farkas_certificate_check`), confirming `0%` false-pass acceptance.

@@ -11,8 +11,8 @@ pub const PROVENANCE: &str =
 pub const SCOPE_BOUNDARY: &str =
     "Pinned canonical d=6 wall only; not a full MUB(6), MUB(10), or general MUB(n) theorem.";
 
-pub use crate::wall::attainment::{verify_attainment, Attainment};
-pub use crate::wall::certificate::{verify_global_certificate, Verdict};
+pub use crate::omega_comparison::wall::attainment::{verify_attainment, Attainment};
+pub use crate::omega_comparison::wall::certificate::{verify_global_certificate, Verdict};
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub struct ApacheVerifierLane;

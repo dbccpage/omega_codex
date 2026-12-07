@@ -11,8 +11,8 @@
 
 use std::time::Instant;
 
-use mub::exact::interval::Interval;
-use mub::finite_cover::{
+use omega_mub::omega_comparison::exact::interval::Interval;
+use omega_mub::omega_comparison::finite_cover::{
     canonical_triple, cover_region, full_region, verify_triple_exact, TripleEnclosure, VectorBox,
 };
 use num_rational::BigRational;
@@ -95,7 +95,7 @@ fn main() {
         let from: u32 = arg("--from", "0").parse().expect("--from");
         let to: u32 = arg("--to", "1024").parse().expect("--to");
         assert!(from < to && to <= N_CELLS, "cell range out of bounds");
-        let mut agg: Option<mub::finite_cover::CoverReport> = None;
+        let mut agg: Option<omega_mub::omega_comparison::finite_cover::CoverReport> = None;
         for code in from..to {
             let r = cover_region(sign_cell_region(prec, code), &enc, depth, nodes);
             agg = Some(match agg {

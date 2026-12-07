@@ -9,7 +9,6 @@ members = [
     "math/linear_algebra",
     "math/number_theory",
     "math/mub",
-    "math/mub/n6_cover",
     "math/homotopy_type_theory",
     "math/fusion_categories",
     "functional",
@@ -70,7 +69,6 @@ members = [
     "runtime/runtime",
     "runtime/state",
     "runtime/symbol_host_runtime",
-    "sciences/physics/quantum_physics/mub",
     "auth_incompleteness",
     "sciences/physics/quantum_physics/fermion_sign_problem",
     "sciences/physics/quantum_physics/field_theory/dressing_field_method",
@@ -142,7 +140,7 @@ engine_higher_category_theory = { path = "math/higher_category_theory" }
 engine_homotopy_type_theory = { path = "math/homotopy_type_theory" }
 lggr_evaluation = { path = "lggr/evaluation" }
 engine_majorana = { path = "sciences/physics/quantum_physics/majorana" }
-omega_mub = { path = "sciences/physics/quantum_physics/mub" }
+omega_mub = { path = "math/mub" }
 engine_operad_theory = { path = "math/operad_theory" }
 engine_sheaf_theory = { path = "math/sheaf_theory" }
 engine_wdp = { path = "wdp" }
@@ -169,6 +167,9 @@ opt-level = 2
 opt-level = 2
 
 [profile.dev.package.omega_qed]
+opt-level = 2
+
+[profile.dev.package.omega_mub]
 opt-level = 2
 
 [profile.release]

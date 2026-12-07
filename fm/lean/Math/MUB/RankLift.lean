@@ -5,8 +5,8 @@ import Mathlib.LinearAlgebra.FiniteDimensional.Lemmas
 import Mathlib.LinearAlgebra.Dimension.Constructions
 import Mathlib.Data.ZMod.Basic
 import Mathlib.Data.Complex.Basic
-import MUB.IsolatedLocus
-import MUB.CenterLocus
+import IsolatedLocus
+import CenterLocus
 
 /-!
 # Modular Minor Rank-Lifting, Rank–Nullity & Locus Bridges

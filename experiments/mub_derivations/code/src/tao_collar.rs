@@ -43,8 +43,8 @@ use num_bigint::BigInt;
 use num_rational::BigRational;
 use num_traits::{Signed, Zero};
 
-use crate::hadamard::{Eisenstein, EisensteinMatrix6};
-use crate::interval::pi_rational_bounds;
+use crate::n6_cover::hadamard::{Eisenstein, EisensteinMatrix6};
+use crate::n6_cover::interval::pi_rational_bounds;
 
 /// Atlas rows named as the five strict seeds. Index identifiers only.
 pub const STRICT_SEEDS: [u32; 5] = [1912, 1923, 2206, 2312, 2343];
@@ -585,13 +585,29 @@ pub fn strict_seed_gate(header: &str, rows: &[StrictSeedRow; 5]) -> StrictSeedGa
 #[cfg(test)]
 mod tests {
     use super::*;
-    use crate::hadamard::{TAO_EXPONENT, TAO_EXPONENT_PERMUTED};
-    use std::path::PathBuf;
+    use crate::n6_cover::hadamard::{TAO_EXPONENT, TAO_EXPONENT_PERMUTED};
 
     fn balls_tsv() -> String {
-        let path = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join(
-            "../../../../../experiments/product_paper_ripper/mub6_classification/evidence/balls.tsv",
-        );
+        let manifest_dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+        let standalone = manifest_dir
+            .parent()
+            .map(|p| p.join("evidence/classification/balls.tsv"));
+        let path = match standalone {
+            Some(file) if file.is_file() => file,
+            _ => manifest_dir
+                .ancestors()
+                .find_map(|p| {
+                    let c = p.join("experiments/mub_derivations/evidence/classification/balls.tsv");
+                    c.is_file().then_some(c)
+                })
+                .unwrap_or_else(|| {
+                    manifest_dir
+                        .ancestors()
+                        .find(|p| p.join("experiments/product_paper_ripper").is_dir())
+                        .expect("repo root")
+                        .join("experiments/product_paper_ripper/mub6_classification/evidence/balls.tsv")
+                }),
+        };
         std::fs::read_to_string(&path)
             .unwrap_or_else(|err| panic!("read {}: {err}", path.display()))
     }

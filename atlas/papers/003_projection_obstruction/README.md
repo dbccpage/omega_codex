@@ -13,18 +13,18 @@ Recorded against origin/main `4f9bbaa6fd4964331298f910837adefda7f7ed47`. The pac
 | Source | Where it now sits |
 | --- | --- |
 | Foundations paper | Its controls are the source rows below. The closed-but-not-exact sentence and the continuum reading stay in the source. |
-| Physics paper | Remainder boundary and the triangle counterexample in 070. Matching gap in 080. Swap identity in 050. Plane split in 120. Network and channel claims stay in the source. |
-| Computation paper | Left in the source. Fiber constancy is already stated for other terms in `atlas/papers/007_computation_and_information`. The stop-bit pairs and the witness-construction cost stay open. |
+| Physics paper | Off-diagonal remainder replay and the triangle counterexample in 070. Matching fixtures in 080 ($K=24g^2$ stays open). Swap identity in 050. Plane split in 120. Network and channel claims stay in the source. |
+| Computation paper | Left in the source. Fiber constancy is already stated for other terms in `atlas/papers/007_computation_and_information`. The stop-bit pairs and the witness-construction costs are fixtures in 130; the undecidability transport stays open. |
 | Sources 002 and the probability receipt | The $(1,-1,-1,1)/8$ receipt and the three-bit support are boundaries in 010. The $\Omega(N)$ tally is not imported. |
-| Source 004 | Left in the source until a matching on a path and a star is an input and an output. 080 records that gap. |
-| Source 005 | The two-time remainder is quoted beside 070 Proposition 6.2. The mixed coefficient was already that proposition. The integral remainder was not replayed. |
+| Source 004 | Left in the source. 080 §3.4 records the matching fixtures on a path and a star as an input and an output. The coefficient $K=24g^2$ stays an open import. |
+| Source 005 | The two-time remainder is quoted beside 070 Proposition 6.2. The mixed coefficient was already that proposition. The off-diagonal replay and the third-order expansion now sit beside it. |
 | Source 010 | The $(1,1,-2)$ counterexample is in 070. The network, Čech, and monotone-metric claims stay in the source. |
 | Source 014 | The weighted-maximum bound and the least-squares obstruction are in 060. The Riemann-springboard reading stays in the source. |
-| Source 017 | The zero-differential obstruction is in 070. The matrix script is still an open check. |
+| Source 017 | The zero-differential obstruction is in 070. The matrix script is replayed there over the rationals. |
 | Source 018 | The integer-versus-rational cokernel of $[2]$ is in 060 and 070. The relational ratio is not imported. |
 | Source 020 | The finite swap identity is in 050. The adequacy bounds are not imported. |
 | Source 021 | The plane split is in 120. The superspace reading stays without the absent Regge script. |
-| Sources 022 and 023 | Left in the source. No completed run and no refused run are in those folders. |
+| Sources 022 and 023 | Left in the source (no completed or refused runs live in those folders). Concrete machine fixtures and witness costs sit in 130; HQ-1–HQ-9 and undecidability transport stay open. |
 | Walk A and the J repair tickets | Left in the walk. |
 | Walk B through D, F, and the observer notes | Short fences in 010, 060, and 070. |
 | Walk E and the J011 spine | Target statements and countermodels in 110. Not a close, and not a rewrite of 010. |

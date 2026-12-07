@@ -1,0 +1,37 @@
+# ANA-001-SN Change Log
+
+**AuthorityEffect:** None.
+
+---
+
+## 2026-12-07 — Suite Ingestion & Paper Scaffold (`ANA-001-SN`)
+
+- **Created folder structure:** `atlas/papers/000_anomalon_cosmos/ANA-001-SN/` with [`lean4/`](lean4/.gitkeep), [`code/`](code/.gitkeep), [`code/test/`](code/test/.gitkeep), and `docs/`.
+- **Moved/copied supplied attachments into [`docs/`](docs/ANA-001_Sn.md):**
+  - [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md) (`32,358` bytes, SHA-256 `f2e72a40e803fd8d1b8d6882e8b4b969b3f9ccc559841dd9a812ee3a481a22c1`) — byte-identical to upload `ANA-001_Sn.md`.
+  - [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) (`170,237` bytes, SHA-256 `eb188849b466544b8af88ed2df9122caf16a42ff530210002ac19311bb5a5a4b`) — byte-identical to upload `ANA-001_Sn_Suite.zip`.
+- **Authored suite paper, claim ledger, and changelog:**
+  - [`paper.md`](paper.md) — incorporates suite summary, 12+2 module map, separation of commitments, five substantive fixes, archive Lean `4.33.0` receipt metrics (`14` modules, `416` explicit public theorems, `908` total audited constants, `7` Python check groups, `0` custom/`sorryAx`/`Classical.choice`), and top follow-up priorities.
+  - [`paper_claim_ledger.md`](paper_claim_ledger.md) — registers `ANA001-PRE` through `ANA001-OPT`, renamed theorems, and open questions `Q-01..Q-07`.
+  - [`paper_change_log.md`](paper_change_log.md) — this log.
+- **Recorded upstream corrections carried inside `ANA-001_Sn_Suite.zip` (prior to local unpacking):**
+  1. Excluded duplicate `SnTower_legacy.lean` and incomplete stub `PrimitiveDifference(4).lean`; added direct self-contained proofs in `ReportBoundary.lean`.
+  2. Repaired first-report independence witness (`cm_fa_drop_report_only_singleton`).
+  3. Replaced vacuous starting-stage example with `empty_expr_no_lawful_lift_to_unit`.
+  4. Renamed three image-absence theorems (`neg_one_not_in_tally_image`, `imaginary_unit_not_in_integer_image`, `half_not_in_gaussian_integer_image`).
+  5. Clarified `witness_carrying_image_has_decoder` and paired `heron_step_residual` with the `x = 1/10` residual-growth finite control.
+- **Pending next step:** Decide whether to extract `ANA-001_Sn_Suite.zip` modules directly into `lean4/` & `code/` (and run local `verify.py`) or refactor into compressed single-file targets, and resolve open questions `Q-01`..`Q-03`.
+
+## 2026-12-07 — Relocate `education/002_sn/` to `ANA-001-SN/education/`
+
+- **Moved educational `S(n)` strand (`166` files) via `git mv`:** `education/002_sn/` -> [`education/`](education/README.md).
+- **Updated depth-sensitive Python repo-root lookup after moving from depth 2 to depth 5:**
+  - [`education/code/check_sn.py`](education/code/check_sn.py) — replaced fixed `HERE.parents[2]` with `_find_repo_root` scanning ancestor directories for `atlas/papers/000_genesis/code/grammar`.
+  - [`education/code/tests/test_sn_audit.py`](education/code/tests/test_sn_audit.py) — replaced fixed `HERE.parents[3]` with `_find_repo_root` scanning ancestor directories for `atlas/papers/000_genesis`.
+  - [`education/code/README.md`](education/code/README.md) — updated example commands to `atlas/papers/000_anomalon_cosmos/ANA-001-SN/education/...`.
+- **Updated active navigation links:** [`../README.md`](../README.md), [`paper.md`](paper.md), and [`../../../../education/README.md`](../../../../education/README.md), leaving historical provenance manifests, `dag/`, `000_genesis/`, and experimental logs untouched.
+- **Local verification after move:** Checked `education/code/check_sn.py`, `education/code/check_mirror_witnesses.py`, and `education/code/tests/` (`pytest -q`).
+
+## 2026-12-07 — Review of the signed prime-sum derivation
+
+Integrated the submitted sharp dyadic argument with the modulus-one Gaussian derivation in the existing ANA-001 paper. The review records multiplicities in both residue formulas, proves the Gaussian endpoint exponent, and gives counterexamples to the shortened Vaughan identity and prime-only positivity. All three arguments are in prose. [Reviewed appendix and original submission](docs/signed_sum_audit.md)

@@ -1,12 +1,14 @@
 # Anomalon Cosmos (`atlas/papers/000_anomalon_cosmos/`)
 
 **AuthorityEffect:** None.  
-**Status:** Draft Rebuild Outline. `ANA-001_sn/paper.md` is a prose draft. Lean levels remain `0/5` populated.  
-**Legacy Baseline Reference (Read-Only Sources):** [`atlas/papers/000_genesis/`](../000_genesis/README.md), [`fm/lean/`](../../../fm/lean/), [`code/rust/`](../../../code/rust/ARCHITECTURE.md), [`dag/`](../../../dag/README.md), [`experiments/0_u0_u1_genesis_results/`](../../../experiments/0_u0_u1_genesis_results/README.md), and [`experiments/anomalon_cosmos/sn_arithmetic/`](../../../experiments/anomalon_cosmos/sn_arithmetic/README.md).
+**Status:** Draft Rebuild Outline & Level Index (`ANA-000-PREGEN`, `ANA-001-SN`, `ANA-002-MSSN` scaffolded; `ANA-001-SN` docs & paper ingested).  
+**Legacy Baseline Reference (Read-Only Sources):** [`ANA-003-GEN/`](ANA-003-GEN/README.md) *(relocated from `atlas/papers/000_genesis/`)*, [`fm/lean/`](../../../fm/lean/), [`code/rust/`](../../../code/rust/ARCHITECTURE.md), [`dag/`](../../../dag/README.md), [`experiments/0_u0_u1_genesis_results/`](../../../experiments/0_u0_u1_genesis_results/README.md), and [`experiments/anomalon_cosmos/sn_arithmetic/`](../../../experiments/anomalon_cosmos/sn_arithmetic/README.md).
 
 This folder is the single target home for compressing the Anomalon Cosmos core ladder—formerly split across `U0`, `U1`, `Pre-Genesis`, `S(n)`, `MSS-N`, Finite Obstruction Calculus, Authorization Incompleteness, and `WDP`—into one small, non-redundant hierarchy. Existing folders remain untouched read-only sources until each level is transferred and verified.
 
 All claims and transitions in this rebuild hold strictly **on terms** (`Terms`, `holds_on`, `supplies_terms`, checked by `Receipt`). Nothing in this outline assigns final scope off the declared terms.
+
+The ANA-001 arithmetic appendix studies what a signed prime sum can detect about the zeros of zeta and where the independent cancellation argument stops. [Signed prime sums at modulus one](ANA-001-SN/docs/signed_sum_audit.md)
 
 ---
 
@@ -17,36 +19,37 @@ All claims and transitions in this rebuild hold strictly **on terms** (`Terms`, 
 ```text
 atlas/papers/000_anomalon_cosmos/
 ├── README.md                 # This master outline, intake map, and per-level template
-├── ANA-000_pre_genesis/      # Level 0: Ground, (X, D, Z), U0 -> First Admission -> U1
+├── ANA-000-PREGEN/           # Level 0: Ground, (X, D, Z), U0 -> First Admission -> U1
 │   ├── paper.md
-│   ├── ANA_000.lean
-│   ├── verify.py
-│   └── receipt.json
-├── ANA-001_sn/               # Level 1: S(n) forced lifts, capacity, glyph accounting
+│   ├── paper_claim_ledger.md
+│   ├── paper_change_log.md
+│   ├── lean4/
+│   ├── code/test/
+│   ├── docs/
+│   └── education/            # Relocated Pre-Genesis strand (formerly education/001_pregenesis/)
+├── ANA-001-SN/               # Level 1: S(n) reports, counting, capacity, arithmetic extensions
 │   ├── paper.md
-│   ├── ANA_001.lean
-│   ├── verify.py
-│   └── receipt.json
-├── ANA-002_mss_n/            # Level 2: MSS-N grammars, finite horizon, endogenous limits
+│   ├── paper_claim_ledger.md
+│   ├── paper_change_log.md
+│   ├── lean4/
+│   ├── code/test/
+│   ├── docs/                 # ANA-001_Sn.md & ANA-001_Sn_Suite.zip
+│   └── education/            # Relocated S(n) strand (formerly education/002_sn/)
+├── ANA-002-MSSN/             # Level 2: MSS-N grammars, finite horizon, endogenous limits
 │   ├── paper.md
-│   ├── ANA_002.lean
-│   ├── verify.py
-│   └── receipt.json
-├── ANA-003_tbd/              # Level 3: Open slot (see §2 Options A/B before naming)
-│   ├── paper.md
-│   ├── ANA_003.lean
-│   ├── verify.py
-│   └── receipt.json
+│   ├── paper_claim_ledger.md
+│   ├── paper_change_log.md
+│   ├── lean4/
+│   ├── code/test/
+│   ├── docs/
+│   └── education/            # Relocated MSS-N strand (formerly education/003_mssn/)
+├── ANA-003-GEN/              # Level 3: Genesis unified atlas (relocated from atlas/papers/000_genesis/)
 └── ANA-004_wdp/              # Level 4: Witnessed Difference Programme (tentative; depends on ANA-003)
-    ├── paper.md
-    ├── ANA_004.lean
-    ├── verify.py
-    └── receipt.json
 ```
 
 ### Hard Compression & Lean Rules
 
-1. **Four-File Ceiling per `ANA-NNN` Level:** Each populated level ships at most `paper.md`, `ANA_NNN.lean`, `verify.py`, and `receipt.json`. No auxiliary prose folders, duplicated `tests/` harnesses, or unarchived scratch files inside `atlas/papers/000_anomalon_cosmos/`.
+1. **Consistent Per-Level Layout (`paper.md`, `paper_claim_ledger.md`, `paper_change_log.md`, `lean4/`, `code/test/`, `docs/`):** Keep each `ANA-NNN-*` folder compact; place source archives/guides in `docs/`, `Init`-only Lean modules in `lean4/`, deterministic verifiers in `code/` + `code/test/`, and zero scratch clutter.
 2. **One Lean File per Level (`Init`-Only, Acyclic Imports):**
    - Pin `leanprover/lean4:v4.33.0`, compile with `-DwarningAsError=true`.
    - Zero `sorry`, zero `Classical.choice`, and zero custom `axiom` declarations (`propext` and `Quot.sound` only when needed).
@@ -61,9 +64,9 @@ atlas/papers/000_anomalon_cosmos/
 
 | Level | Working Title | Core Formal Content (Target Minimum) | Key Killed Claims & Open Bridges Kept Separate | Status |
 | --- | --- | --- | --- | --- |
-| **`ANA-000`** | **Pre-Genesis** | Containerless ground `<>`; typed difference kernel `(X, D, Z)` (`ZeroEquivalence` / `DiffObs`) & quotient descent (`unary_descends_iff`); `U0` cut; non-transitive 3-point control (`G3`); `S2` ($C_2$-torsor) vs. pointed `D2`; 4-term first-admission forcing (`T_report`, `T_retain`, `T_distinct`, `T_renew`); `U1` `(D, F, I, U, Q)` with cost-2 unary minimum `(2, 1)`. | Keeps U0 phenomenology prose non-formal; keeps `OWE-05` (`<>` byte-to-occurrence binding) explicitly `OPEN`; keeps non-UIP univalence obstruction (`OWE-350`) open. | `PENDING` |
-| **`ANA-001`** | **`S(n)`** | Stage `glyphCount` & capacity (`HasCapacity`); hardened `LawfulLift` (`retract_off_image_none`, `preservesPrior`, `zeroCost_surj` anti-cheat); pigeonhole capacity lower bounds; discrete naming pressure $S(n)$; variable-length coding vs. fixed-glyph bounds; greedy vs. frugal lookahead tie-breaks. | **Kills:** Postnikov tower identification (`snPi0 0 ≠ snPi0 1`, `TFQ-0520`), hardcoded `SnCarrier` mismatch against $1 + g + 3g^2$, diagonalization `+1` overclaim (`D14`), and global promotion of `SubsetSchedule` ($S(n+1) \le 2^{S(n)}$) outside its subset family (`D13`). The 2026-12-07 prose draft adds that a realization does not admit a successor, and that a single-prime height obstruction or a finite-audit rival is not a Riemann zero. Identification of an S(n) index with a zero ordinate stays `OPEN`. | `DRAFT prose` |
-| **`ANA-002`** | **`MSS-N`** | Expressive Minimum Symbol System at budget `N`; strict `MSS-2 ≠ S(2)` separation; inert import firewall (`snImport`/`mssnImport` depth `D = 0`); finite-horizon Moore/tree stabilization (`SameReportTree ↔ obsTrajectory`); one-copy disturbance (`disturb_no_xor_recovery`); endogenous self-revision separating build/calibrate moves from invariant bounds. | Keeps `TFQ-0514` (`Item`-cost `(2, 1)` to EBNF glyph-count $g(m)$ bridge) explicitly tracked as `OPEN` until closed or dropped; keeps raw Rust `licensed_lift_gate` parity noted. | `PENDING` |
+| **`ANA-000`** ([`ANA-000-PREGEN`](ANA-000-PREGEN/paper.md)) | **Pre-Genesis** | Containerless ground `<>`; typed difference kernel `(X, D, Z)` (`ZeroEquivalence` / `DiffObs`) & quotient descent (`unary_descends_iff`); `U0` cut; non-transitive 3-point control (`G3`); `S2` ($C_2$-torsor) vs. pointed `D2`; 4-term first-admission forcing (`T_report`, `T_retain`, `T_distinct`, `T_renew`); `U1` `(D, F, I, U, Q)` with cost-2 unary minimum `(2, 1)`. | Keeps U0 phenomenology prose non-formal; keeps `OWE-05` (`<>` byte-to-occurrence binding) explicitly `OPEN`; keeps non-UIP univalence obstruction (`OWE-350`) open. | `SKELETON` |
+| **`ANA-001`** ([`ANA-001-SN`](ANA-001-SN/paper.md)) | **`S(n)`** | Stage `glyphCount` & capacity (`HasCapacity`); hardened `LawfulLift` (`retract_off_image_none`, `preservesPrior`, `zeroCost_surj` anti-cheat); pigeonhole capacity lower bounds; discrete naming pressure $S(n)$; variable-length coding vs. fixed-glyph bounds; lookahead tie-breaks; packaged `S(n)` suite (`12+2` modules in [`ANA-001_Sn_Suite.zip`](ANA-001-SN/docs/ANA-001_Sn_Suite.zip)). | **Kills:** Postnikov tower identification (`snPi0 0 ≠ snPi0 1`, `TFQ-0520`), hardcoded `SnCarrier` mismatch against $1 + g + 3g^2$, diagonalization `+1` overclaim (`D14`), and global promotion of `SubsetSchedule` ($S(n+1) \le 2^{S(n)}$) outside its subset family (`D13`). | `DOCS_INGESTED` |
+| **`ANA-002`** ([`ANA-002-MSSN`](ANA-002-MSSN/paper.md)) | **`MSS-N`** | Expressive Minimum Symbol System at budget `N`; strict `MSS-2 ≠ S(2)` separation; inert import firewall (`snImport`/`mssnImport` depth `D = 0`); finite-horizon Moore/tree stabilization (`SameReportTree ↔ obsTrajectory`); one-copy disturbance (`disturb_no_xor_recovery`); endogenous self-revision separating build/calibrate moves from invariant bounds. | Keeps `TFQ-0514` (`Item`-cost `(2, 1)` to EBNF glyph-count $g(m)$ bridge) explicitly tracked as `OPEN` until closed or dropped; keeps raw Rust `licensed_lift_gate` parity noted. | `SKELETON` |
 | **`ANA-003`** | **`?` *(Open Slot)*** | **Design decision required before populating.** See Options A and B below. | Must settle whether `Finite Obstruction Calculus` and `Authorization Incompleteness` merge at `ANA-003` or split across `ANA-003` and `ANA-004`. | `OPEN_DECISION` |
 | **`ANA-004`** | **`WDP` *(Tentative)*** | Witnessed Difference Programme interface: unified 4-pillar finite calculus (ordered-field finite FTC, simplicial $\partial^2 = 0$, constructive `Int` $H^1$/$\ell^1$ repair duality, `LocalGlobalSystem` / `WLEM` `fork5`), observer completion, `Claim/Terms/Receipt` splice ledgers (`splice_ok_iff`), and runtime gate bindings (`CODA`/`DDC`/`PFP`). | Keeps external grant signature placeholder (`layer8_fda.rs`), live provenance attestation (`OWE-11001`), and `R7`/`IMG-10` self-hosting boundaries explicitly `OPEN`. (Shifts to `ANA-005` if `ANA-003` Option B is chosen.) | `TENTATIVE` |
 | **`ANA-005+`** | **Downstream Frontier *(Parking Lot)*** | Everything downstream of the core WDP spine stays quarantined from `ANA-000..004`: Finite-to-Continuum (`Z[i] → Q[i] → R_Cauchy → C`), Finite QM / Born / `MUB6`, Regge Gravity / Lattice Gauge, Computation / TM Clocks, Cognitive Warfare / PFP Pilots, and Riemann / Dirichlet Zeta controls. | Prevents physics analogies, continuum completions, or agent experiments from leaking back as fake foundations. | `DEFERRED` |
@@ -87,8 +90,8 @@ This table maps every active estate that will be compressed piece by piece into 
 
 | Source Estate | Exact Repo Path(s) | Primary Landing Target(s) | Intake Action |
 | --- | --- | --- | --- |
-| **Unified Atlas Draft (`000_genesis`)** | [`atlas/papers/000_genesis/`](../000_genesis/README.md) (`Ch01`–`Ch08`, `paper.md`, `docs/refuted_and_open_register.md`) | `ANA-000`..`ANA-004` | Compress `8` Lean chapters (`251` theorems) + `34` files down to 1 lean module + 1 paper per level; retire redundant crosswalks once cut over. |
-| **Root Lean Corpus (`fm/lean` & `education`)** | [`fm/lean/`](../../../fm/lean/), [`education/001_pregenesis/`](../../../education/001_pregenesis/), [`002_sn/`](../../../education/002_sn/), [`003_mssn/`](../../../education/003_mssn/), [`8_witnessed_difference_programme/`](../../../education/8_witnessed_difference_programme/) | `ANA-000`..`ANA-004`, `ANA-005+` | Pull only load-bearing definitions/theorems; bridge the 4 disjoint FOC pillars (`LocalCalculus`, `BoundaryCancellation`, `Obstruction`, `LocalGlobalObstructionSchema`) inside `ANA_004.lean`; drop wrapper/archive duplicates. |
+| **Unified Atlas Draft (`ANA-003-GEN`, formerly `000_genesis`)** | [`ANA-003-GEN/`](ANA-003-GEN/README.md) (`Ch01`–`Ch08`, `paper.md`, `docs/refuted_and_open_register.md`) | `ANA-000`..`ANA-004` | Compress `8` Lean chapters (`251` theorems) + `34` files down to 1 lean module + 1 paper per level; retire redundant crosswalks once cut over. |
+| **Root Lean Corpus (`fm/lean` & `education`)** | [`fm/lean/`](../../../fm/lean/), [`ANA-000-PREGEN/education/`](ANA-000-PREGEN/education/README.md) *(relocated from `education/001_pregenesis/`)*, [`ANA-001-SN/education/`](ANA-001-SN/education/README.md) *(relocated from `education/002_sn/`)*, [`ANA-002-MSSN/education/`](ANA-002-MSSN/education/README.md) *(relocated from `education/003_mssn/`)*, [`8_witnessed_difference_programme/`](../../../education/8_witnessed_difference_programme/) | `ANA-000`..`ANA-004`, `ANA-005+` | Pull only load-bearing definitions/theorems; bridge the 4 disjoint FOC pillars (`LocalCalculus`, `BoundaryCancellation`, `Obstruction`, `LocalGlobalObstructionSchema`) inside `ANA_004.lean`; drop wrapper/archive duplicates. |
 | **Rust Engine (`code/rust/`)** | [`code/rust/core/`](../../../code/rust/core/), `genesis_tm`, `auth_incompleteness`, [`code/rust/wdp/`](../../../code/rust/wdp/), `checks/checks_g01..g10`, `three_role_gate` | `ANA-000`, `ANA-003`, `ANA-004` | Link sovereign Rust executables/checks inside `verify.py` / `receipt.json` where parity matters (`wire_primitives`, `auth_incompleteness`, `wdp`, `coda/layer1..8`), without duplicating prose. |
 | **Derivation DAG (`dag/`)** | [`dag/derivation_dag.json`](../../../dag/README.md), [`dag/derivations/01_pregenesis/`](../../../dag/derivations/01_pregenesis/), [`02_genesis/`](../../../dag/derivations/02_genesis/), [`03_finite_obstruction/`](../../../dag/derivations/03_finite_obstruction/), [`04_authorization/`](../../../dag/derivations/04_authorization/), [`05_mssn_sn/`](../../../dag/derivations/05_mssn_sn/), [`06_wdp/`](../../../dag/derivations/06_wdp/), [`08_spine/`](../../../dag/derivations/08_spine/) | `ANA-000`..`ANA-004` (`07+` → `ANA-005+`) | Reconcile `DER-*` / `TFQ-*` / open `OWE-*` IDs into each level's intake table; preserve open obligations honestly rather than dropping them. |
 | **Experiments & Harvested `S(N)`** | [`experiments/0_u0_u1_genesis_results/`](../../../experiments/0_u0_u1_genesis_results/FINDINGS_AND_ROADMAP.md), [`0_jeremys_insanity/`](../../../experiments/0_u0_u1_genesis_results/0_jeremys_insanity/README.md), [`experiments/anomalon_cosmos/sn_arithmetic/`](../../../experiments/anomalon_cosmos/sn_arithmetic/README.md) | `ANA-000`, `ANA-001`, `ANA-002`, `ANA-005+` | Move first-admission + `Ch03`/harvested `S(N)` controls (`LawfulLift`, lookahead ties, Postnikov/`SnCarrier` kills, `SubsetSchedule` fence) into `ANA-000`/`ANA-001`/`ANA-002`; park `BalInt`/`Z[i]`/`Q[i]` algebraic ladder in `ANA-005+` unless pulled by an explicit obstruction. |
@@ -159,16 +162,16 @@ Track every compressed artifact from `000_genesis/`, `fm/lean/`, `code/rust/`, `
 ## 5. Rebuild Sequence (One Slice at a Time)
 
 1. **Decide `ANA-003` (`?`):** Pick Option A (`Obstruction, Gluing & Authorization`, keeping `ANA-004 = WDP`) or Option B (split `FOC` and `Auth`, moving `WDP` to `ANA-005`).
-2. **Populate `ANA-000_pre_genesis/`:** Compress `Ch01`, `Ch02`, `FirstAdmission`, `01_pregenesis`, and `02_genesis` (with `OWE-05` & `U0`/`<>` boundaries preserved).
-3. **Populate `ANA-001_sn/`:** Compress `Ch03` capacity, `S(n)` witness tower, lookahead controls, and the `Postnikov`/`SnCarrier`/`D13`/`D14` kills. A prose draft is now in `paper.md`. Its Lean module, `verify.py`, and `receipt.json` are not yet shipped. Riemann and Dirichlet notes in that draft are an appendix, not a native stage.
-4. **Populate `ANA-002_mss_n/`:** Compress `MSS-N`, `MSS-2 ≠ S(2)`, finite horizon, one-copy disturbance, endogenous self-revision, and inert imports (`D = 0`).
-5. **Populate `ANA-003` & `ANA-004` (`WDP`):** Land the resolved `ANA-003` module(s) and the unified `WDP` spine (`FOC` bridge + `Claim/Terms/Receipt` + Rust parity hooks), updating the status column in §2 after each verified `receipt.json`.
+2. **Unpack & close `ANA-001-SN/`:** Unpack or bind [`ANA-001_Sn_Suite.zip`](ANA-001-SN/docs/ANA-001_Sn_Suite.zip) into `lean4/` & `code/`, replay `verify.py`, and settle Question 1 (initial admission) + Question 2 (obstruction-to-repair transport).
+3. **Populate `ANA-000-PREGEN/`:** Compress `Ch01`, `Ch02`, `FirstAdmission`, `01_pregenesis`, and `02_genesis` (with `OWE-05` & `U0`/`<>` boundaries preserved).
+4. **Populate `ANA-002-MSSN/`:** Compress `MSS-N`, `MSS-2 ≠ S(2)`, finite horizon, one-copy disturbance, endogenous self-revision, and inert imports (`D = 0`).
+5. **Populate `ANA-003` & `ANA-004` (`WDP`):** Land the resolved `ANA-003` module(s) and the unified `WDP` spine (`FOC` bridge + `Claim/Terms/Receipt` + Rust parity hooks), updating the status column in §2 after each local verification.
 
 ---
 
 ## 6. Claim-Hygiene Summary
 
-1. **What it supports:** A single-folder structural outline (`atlas/papers/000_anomalon_cosmos/README.md`) defining the 5-level `ANA-000..004` hierarchy, hard 4-file compression rules, `ANA-003` Option A/B split choice, source-estate intake map, and copy-ready per-level template.
-2. **What it does not support:** Any compiled Lean theorems, verified Rust parity, or a completed migration inside `atlas/papers/000_anomalon_cosmos/`. Lean levels remain `0/5`. `ANA-001_sn/paper.md` is prose only and does not identify an S(n) stage with a zero.
-3. **Narrowest defensible claim:** This file establishes an `AuthorityEffect: None` architectural index and reusable fill-in skeleton grounded in currently present repository estates (`000_genesis/`, `fm/lean/`, `code/rust/`, `dag/`, `experiments/`) without modifying any source archive.
-4. **Next test needed:** Resolve the `ANA-003` slot (`Option A` vs. `Option B`), then build and verify `ANA-000_pre_genesis/` (`lean -DwarningAsError=true ANA_000.lean`, `verify.py`, and `receipt.json`).
+1. **What it supports:** Scaffolded folder hierarchy (`ANA-000-PREGEN/`, `ANA-001-SN/`, `ANA-002-MSSN/` with `lean4/`, `code/`, `code/test/`, `docs/`, `paper.md`, `paper_claim_ledger.md`, `paper_change_log.md`) plus ingested `ANA-001` suite documentation (`ANA-001_Sn.md` and `ANA-001_Sn_Suite.zip`).
+2. **What it does not support:** Local execution of compiled Lean/Python targets inside the newly created `lean4/` and `code/` folders (which await extraction/wiring), or resolution of `ANA-003` and `ANA-000..004` open bridges.
+3. **Narrowest defensible claim:** Establishes an `AuthorityEffect: None` structural index, per-level folder skeleton, and ingested `ANA-001` documentation package under `atlas/papers/000_anomalon_cosmos/` without mutating source archives.
+4. **Next test needed:** Resolve the `ANA-003` slot (`Option A` vs. `Option B`), extract or connect `ANA-001_Sn_Suite.zip` inside `ANA-001-SN/lean4/` and `code/`, and run local verification.

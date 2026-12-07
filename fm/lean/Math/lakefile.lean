@@ -191,6 +191,26 @@ lean_lib OmegaCodexMathImports where
     `ZeroEquivalence]
 
 lean_lib DitaTorus where
+  srcDir := "MUB"
+  globs := #[
+    .one `DitaTorus,
+    .one `DitaTorus_Algebra,
+    .one `DitaTorus_Arithmetic,
+    .one `DitaTorus_Boxes,
+    .one `DitaTorus_Cover,
+    .one `DitaTorus_Encoding,
+    .one `DitaTorus_Frames,
+    .one `DitaTorus_Seeds,
+    .one `DitaTorus_Soundness,
+    .one `DitaTorus_Tiles0,
+    .one `DitaTorus_Tiles1,
+    .one `DitaTorus_Tiles2,
+    .one `DitaTorus_Tiles3,
+    .one `DitaTorus_Tiles4,
+    .one `DitaTorus_Tiles5,
+    .one `DitaTorus_Tiles6,
+    .one `DitaTorus_Tiles7
+  ]
   leanOptions := #[⟨`autoImplicit, true⟩]
 lean_lib born_observer where
   leanOptions := #[⟨`autoImplicit, true⟩]

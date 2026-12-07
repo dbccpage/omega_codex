@@ -3,50 +3,50 @@
   "sources": {
     "code/rust/Cargo.lock": {
       "path": "code/rust/Cargo.lock",
-      "sha256": "3c1b1da63700f677ac1b1dbe9c60810f09bc8ed937827605501453d34067e7b7"
+      "sha256": "6c7f9040e4acea32f7c7482babcf9561983375437d81572e22c7e415aad56a70"
     },
     "code/rust/src/core/kernel/src/interval.rs": {
       "path": "code/rust/core/kernel/interval.rs",
       "sha256": "8ef0038d21954d85580e75a863c3c5c212b05b234eba3470f0d28368334f10db"
     },
     "code/rust/src/mub/dita_torus_replay.rs": {
-      "path": "code/rust/sciences/physics/quantum_physics/mub/dita_torus_replay.rs",
+      "path": "code/rust/math/mub/src/dita_torus_replay.rs",
       "sha256": "87c4412f558aed886640672e7514b4b5f336dfd09211ada915a633694f8ee99d"
     },
     "code/rust/src/mub/native/d6_exact_curvature_cochain.rs": {
-      "path": "code/rust/sciences/physics/quantum_physics/mub/native/d6_exact_curvature_cochain.rs",
+      "path": "code/rust/math/mub/src/d6_exact_curvature_cochain.rs",
       "sha256": "6bc54bfe8df3a0d066eb37d010fa1a314576e4fd08a2e784d28a342fd6fdf287"
     },
     "code/rust/src/mub/native/mub6_cover.rs": {
-      "path": "code/rust/sciences/physics/quantum_physics/mub/native/mub6_cover.rs",
+      "path": "code/rust/math/mub/src/mub6_cover.rs",
       "sha256": "86dec653407fc9e7ade803935a28d9fe0b4598b5e3c4604a8c394d9ab22f37bc"
     },
     "code/rust/src/mub/native/mub6_cover_run.rs": {
-      "path": "code/rust/sciences/physics/quantum_physics/mub/native/mub6_cover_run.rs",
+      "path": "code/rust/math/mub/src/mub6_cover_run.rs",
       "sha256": "a680c4cc647bca1670653de347745f1a7f8a786154396eb549ec9065934ab8c8"
     },
     "code/rust/src/mub/native/mub6_cyclotomic_enclosure.rs": {
-      "path": "code/rust/sciences/physics/quantum_physics/mub/native/mub6_cyclotomic_enclosure.rs",
+      "path": "code/rust/math/mub/src/mub6_cyclotomic_enclosure.rs",
       "sha256": "200c6be44dbe22a3cf97944ff6a897fd761987b55e7b3b3df27709b7e205afe3"
     },
     "code/rust/src/mub/native/mub6_dita_seed_cover.rs": {
-      "path": "code/rust/sciences/physics/quantum_physics/mub/native/mub6_dita_seed_cover.rs",
+      "path": "code/rust/math/mub/src/mub6_dita_seed_cover.rs",
       "sha256": "6aeba7cef02e57a054c4d8235a679863e312d998be9abd0afb3b28b7af13b15d"
     },
     "code/rust/src/mub/native/mub6_f6_chart.rs": {
-      "path": "code/rust/sciences/physics/quantum_physics/mub/native/mub6_f6_chart.rs",
+      "path": "code/rust/math/mub/src/mub6_f6_chart.rs",
       "sha256": "ff7e0d77797de3d4879df1e8f750d80465c51767c1cee97d4534fcc4f94c980e"
     },
     "code/rust/src/mub/native/mub6_f6_external_b3.rs": {
-      "path": "code/rust/sciences/physics/quantum_physics/mub/native/mub6_f6_external_b3.rs",
+      "path": "code/rust/math/mub/src/mub6_f6_external_b3.rs",
       "sha256": "357a96d49668830e04689bc8c84399cf82c263c75f0974844b95f387f5fd10b8"
     },
     "code/rust/src/mub/native/mub6_field.rs": {
-      "path": "code/rust/sciences/physics/quantum_physics/mub/native/mub6_field.rs",
+      "path": "code/rust/math/mub/src/mub6_field.rs",
       "sha256": "20081e24e17de4bbb1f32ae9848fba869d20dc08f18c0dd5e67eee8c7646247f"
     },
     "code/rust/src/mub/native/mub6_interval_cover.rs": {
-      "path": "code/rust/sciences/physics/quantum_physics/mub/native/mub6_interval_cover.rs",
+      "path": "code/rust/math/mub/src/mub6_interval_cover.rs",
       "sha256": "48e28d6f97e0773f7848971a18347145d5620bb9de7434bfedd1280f3c165413"
     },
     "code/rust/src/number_theory/src/cyclotomic.rs": {
@@ -59,7 +59,7 @@
     },
     "code/rust/tests/mub/test_dita_torus_replay.rs": {
       "path": "code/rust/tests/mub/test_dita_torus_replay.rs",
-      "sha256": "6d5485864ec600e00b33ae01c9c8adf3c34089896466dd7e2e46eeebf207a4e3"
+      "sha256": "483bc0d37466cd29fc6f651ad162cb03b217a529c3d9c8372c5cefaf6e05ebba"
     }
   }
 }

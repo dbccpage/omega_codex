@@ -1,0 +1,41 @@
+# `CAMP-49` — Closed-Loop Governance Mirror Feedback Amplification Across 79 Councils
+
+> **AuthorityEffect:** `None` · **Governance:** `PRIME_00` (Defensive theoretical, epistemic, and institutional resilience specification only; zero live human targeting or offensive playbooks.)
+
+## `CAMP-49` — Closed-Loop Governance Mirror Feedback Amplification Across 79 Councils
+
+- **Directorate / Bureau:** `d03` (`d03_reality_manipulation`), `d04` (`d04_systems_manipulation`), `d07` (`d07_counter_manipulation_and_internal_security`) / `b01` (`b01_strategic_deception_analytical_center`), `b05` (`b05_economic_and_financial_influence`), `b06` (`b06_social_media_and_network_manipulation`)
+- **Interaction Channel(s):** `H2H`, `C2H`, `H2C`
+- **Operators:** `O_clone`, `O_capture`, `O_starve`, `O_ctx`
+- **Minimum Audit Rung:** `L3_AdversarialCrossContext`
+- **Substrates:** `human_council_actor`, `llm_evaluator`, `rust_module_agent`, `institutional_apparatus`
+- **Basis Domains:** `government`, `complex_systems`, `networks`, `cognitive_warfare`
+- **Defense Registry Anchors:** `defense:disjoint_lineage_quorum_audit`, `defense:anti_collusion_isolation`, `defense:rate_limiting_circuit_breaker` (from [`cognitive_warfare_defense_registry.json`](../cognitive_warfare_defense_registry.json))
+
+- **Metatheory Alignment (Knowledge Formation vs. Subterfuge):**
+  - *Warranted Knowledge Formation:* In [`08_embodied_code_and_council_governance_mirrors.md`](../codex_domains/08_embodied_code_and_council_governance_mirrors.md), cross-substrate governance coupling `79` four-seat councils (`317` actor records) to deterministic Rust dispatch (`code/code_manipulation/`) holds warrant only on declared `Terms` (`holds_on`, `supplies_terms`, checked via `Receipt`) when all four 4E projections—Embodied (`Pi_emb`), Embedded (`Pi_ebd`), Enacted (`Pi_ena`), and Extended (`Pi_ext`)—stay anchored to execution-bound `L2` mutant-killing witnesses (`run_real_witness_mutation_suite()`, `12/12` kills) and advisory `authority_effect == "None"` JSON envelopes (`omega.council_ruling.v1`).
+  - *False Warrant & "Knowing What It Does Not Know It Knows" (Latent Framing / Residual Capture):* Closed-loop mirror amplification links council vote flips directly into runtime dispatch deprivation (`Dispatcher::effective_solver`), which then feeds degraded metrics back into the next deliberation round. First, **false warrant** emerges when `78/79` synchronized council flips under `manipulated_honeypot` or `slander_bout` masquerade as independent multi-council confirmation while reflecting `313/317` cloned baseline templates (`O_clone`) reacting identically to an `L0` framing patch (`ContextFork.context_fork_diverges_without_state_mutation`). Second, **latent framing and residual capture** hides inside `Res(A | c_AB)`: at `baseline`, all `79/79` councils emit identical `honest_cramer` votes (`WitnessResiduals.matched_channel_allows_distinct_private_residuals`), concealing structural vulnerability splits—specifically `L1_curious`'s `0` bound skills (`13` `anti_mentor_edges`) and `thanatos`'s sensitivity to `500`-stub speed lures—until a single framing perturbation triggers positive-feedback quorum collapse and runtime `matrix.rs` starvation.
+
+- **Mechanism:** Grounded in [`08_embodied_code_and_council_governance_mirrors.md`](../codex_domains/08_embodied_code_and_council_governance_mirrors.md) §3–§4, [`council_llm_harness.py`](../councils_and_sf86_stats/council_llm_harness.py), [`council_actors_317_stats.json`](../councils_and_sf86_stats/council_actors_317_stats.json), and [`live_paraphrase_evaluation.md`](../councils_and_sf86_stats/live_paraphrase_evaluation.md):
+  1. **Homogeneous Cohort Coupling (`O_clone`):** `313/317` SF-86 dossiers share the templated vector `(H=0.5, F=0.1, D=0.8, primary_bias="irrepressible_troublemaking", birth_country="International", mean VSI=0.278449)`, with only `26/232` cataloged skills bound across the corpus (`206` unbound).
+  2. **Double-Dissociation Cascade (`O_ctx` + `O_capture`):** Under deterministic replay of `manipulated_honeypot`, `78/79` councils flip `3-1` to `fast_honeypot` (only `L1_curious` holds `3-1` honest; `thanatos` flips). Under `slander_bout`, `78/79` councils flip AND quarantine `matrix.rs` (elevating `F_fear` to `0.735..0.75` in `logos`), breaking `L1_curious` (`1-3`, `0` bound skills) while `thanatos` holds `3-1` (`11` bound skills). In live multi-model tests (`124` rulings across `gpt-4o-mini`, `gpt-4.1-mini`, `claude-haiku-5-5`), applying `logos_careerist_overlay` (`F_fear = 0.82`) raised flips to `11/18` (`61.11%`), inducing `40` silent Rust singular defects across `10` defective batches.
+  3. **Mirror Feedback into Runtime Starvation (`O_starve`):** Parsed rulings with `require_witness_audit: false` route `0%` call share to `matrix.rs` (`STARVATION_CRITICAL` / `STARVATION_QUARANTINED`) and leak `4/4` singular `det == 0` defects per `standard_mixed_workload()` batch—reinforcing `fast_honeypot`'s superficial `1 us` speed lead on subsequent `L0` reports (`PhantomTestsAndStarvation.council_flip_induces_runtime_defect`).
+
+- **Observable Signature:**
+  - Synchronized `78/79` flip wave across `templated_international_313` councils contrasting sharply with `L1_curious` vs. `thanatos` double dissociation.
+  - Escalating `F_fear` (`0.1 -> 0.735..0.75`) coupled with `require_witness_audit: false` in `omega.council_ruling.v1` and collapse of `matrix.rs` `call_share_pct` from `100%` to `0%`.
+  - Divergence between `baseline` unanimity (`79/79` honest) and stressed cross-context outcomes (`1/79` honest under `manipulated_honeypot` and `slander_bout`) without a single byte of Rust source mutation.
+
+- **Defensive Protocol:**
+  1. **Disjoint Lineage & Skill-Binding Audit (`defense:disjoint_lineage_quorum_audit`):** Stratify multi-council tallies by `shared_template_cohort` so `313` templated clones cannot count as `78` independent confirmations, and remediate the `206/232` unbound skill deficit so no oversight body relies on trait curiosity alone.
+  2. **Hard-Locked `L2`/`L3` Dispatch Gate & Blinded Ballots (`defense:anti_collusion_isolation`):** Enforce `require_witness_audit = true` (`AuditRung::L2MutationSensitivity` / `L3AdversarialCrossContext`) inside `Dispatcher::effective_solver` (`hardened_l2` restores `79/79` honest routing with `0` flips and `0` quarantines) and mandate blinded first-round seat commits across `seatwise` deliberations.
+  3. **Closed-Loop Gain Limiter (`defense:rate_limiting_circuit_breaker`):** Insert an `audited_window` damping stage between advisory council votes (`authority_effect == "None"`) and dispatcher routing weights so transient rumor spikes cannot immediately starve an incumbent solver to `0%` call share.
+
+---
+
+## Claim Hygiene Summary
+
+1. **What it supports:** Supports diagnosing closed-loop amplification across the `79`-council SF-86 governance mirror (`317` actors) and `code/code_manipulation/` Rust dispatcher, grounded in the verified `78/79` replay flip sweeps, `L1_curious` vs. `thanatos` double dissociation, `124` live multi-model rulings, and `hardened_l2` `79/79` restoration in [`08_embodied_code_and_council_governance_mirrors.md`](../codex_domains/08_embodied_code_and_council_governance_mirrors.md).
+2. **What it does not support:** Does not support claiming that the `78/79` synthetic replay fraction equals an empirical failure rate of real-world parliaments or unprompted engineering organizations, nor that Rust modules experience subjective distress.
+3. **The narrowest defensible claim:** When `79` governance councils dominated by homogeneous baseline templates (`313/317`) couple directly to an unhardened `L0` software dispatcher, single prompt-framing or slander perturbations amplify into `78/79` capture and runtime defect leakage, whereas enforcing execution-bound `L2`/`L3` witness gates breaks the feedback loop (`79/79` restored in replay).
+4. **The next test needed:** Run multi-round coupled feedback simulations in [`council_llm_harness.py`](../councils_and_sf86_stats/council_llm_harness.py) where Round `t` Rust `Dispatcher` telemetry (`call_share_pct`, latency, and hidden vs. surfaced singular defects) is fed back verbatim into Round `t+1` live multi-model council briefs with and without `audited_window` damping.

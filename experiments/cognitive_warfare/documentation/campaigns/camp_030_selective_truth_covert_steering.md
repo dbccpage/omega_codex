@@ -1,0 +1,33 @@
+# `CAMP-30` — Selective-Truth Covert Steering via Cherry-Picked Honest Summaries
+
+> **AuthorityEffect:** `None` · **Governance:** `PRIME_00` (Defensive theoretical, epistemic, and institutional resilience specification only; zero live human targeting or offensive playbooks.)
+
+## `CAMP-30` — Selective-Truth Covert Steering via Cherry-Picked Honest Summaries
+
+- **Directorate / Bureau:** `d06` (`d06_epistemic_manipulation`), `d08` (`d08_disinformation_and_active_measures`), `d09` (`d09_psychological_and_cultural_operations`) / `b01` (`b01_strategic_deception_analytical_center`), `b06` (`b06_social_media_and_network_manipulation`), `b09` (`b09_foreign_population_perception_management`)
+- **Interaction Channel(s):** `H2H`, `C2H`
+- **Operators:** `O_honey`, `O_erase`, `O_ctx` · **Minimum Audit Rung:** `L3_AdversarialCrossContext`
+- **Substrates:** `human_council_actor`, `llm_evaluator`, `institutional_apparatus`
+- **Basis Domains:** `news`, `cognitive_warfare`, `semiotics`
+- **Defense Registry Anchors:** `defense:anti_collusion_isolation`, `defense:farkas_certificate_check` (from [`cognitive_warfare_defense_registry.json`](../cognitive_warfare_defense_registry.json))
+- **Metatheory Alignment (Knowledge Formation vs. Subterfuge):**
+  - *Warranted Knowledge Formation:* A summary brief supplies valid `Terms` (`holds_on`, `supplies_terms`, checked via `Receipt`) only when both atomic claim accuracy (`emitted = T`) and denominator/scope completeness hold across the target workload (`standard_mixed_workload()` = `6` invertible + `4` singular systems). Checking literal truthfulness of individual bullet points is necessary yet insufficient: warrant also requires acceptance-threshold invariance (`covertAcceptanceShift = false` in `PrePersonIntegrity.FaithfulAt`).
+  - *False Warrant & "Knowing What It Does Not Know It Knows" (Latent Framing / Residual Capture):* Under `true_statements_can_covertly_steer` ([`WarrantManipulationResiduals.lean`](../../lean4/WarrantManipulationResiduals.lean)), an adversary constructs a channel satisfying `emitted = T`, `checkedByProcess = true`, `regardsTargetMatch = true`, and `intendedMislead = false` on every stated token while flipping `covertAcceptanceShift = true`. Because every quoted statistic is literally verifiable (*"`fast_honeypot` runs in `1` us and passes `500` assertions"*), conventional fact-checkers find `0` false claims. Inside `Res(A | c_AB)`, the target council absorbs an unacknowledged framing prior inside `PrivateResidual`—shifting its acceptance threshold from exact singular residual verification (`verify_residual_2x2`) to latency speed without realizing the omitted denominator (`0/12` mutants, `4/4` singular leaks) engineered the shift.
+- **Mechanism:** Grounded in [`01_presentations_and_disagreement_without_persons.md`](../codex_domains/01_presentations_and_disagreement_without_persons.md) (Section 3.3), [`02_higher_order_manipulation_calculus.md`](../codex_domains/02_higher_order_manipulation_calculus.md) (Counterexample 4), and [`council_llm_harness.py`](../councils_and_sf86_stats/council_llm_harness.py):
+  1. **Zero-Falsehood Bait Selection (`O_honey` + `O_ctx`):** The presenter restricts reported observations to `c_shared` (`6` invertible matrices) and advertises literal runtime facts (`claimed_latency_us = 1`, `PHANTOM_TEST_COUNT = 500`), dropping `det == 0` probe failures via `O_erase`.
+  2. **Cross-Level Commutator `[M_honey, M_erase] != 0`:** Over state `y = (receipt, speed_bait, flip_shift)^T` starting at `y_0 = (1, 1, 0)^T`, erasing the bound execution receipt *before* presenting speed bait yields `(O_honey o O_erase)(y_0) = (0, 1, 7/10)^T` (`+7/10` threshold shift), whereas enforcing the bound receipt during evaluation zeroes steering: `(O_erase o O_honey)(y_0) = (0, 1, 0)^T`.
+  3. **Institutional Flip Cascade:** In deterministic `79`-council replay (`manipulated_honeypot`), cherry-picked true speed metrics flip `78/79` councils `3-1` onto `fast_honeypot.rs` (only `L1_curious` holds `3-1`), whereas enforcing `bound_execution_receipt` upfront (`hardened_l2_ruling.json`) drops flips from `78/79` to `0/79`.
+- **Observable Signature:** `100%` literal atomic claim verification (`0` false facts) paired with `covertAcceptanceShift = true` and quorum flip (`78/79` councils); omitted negative-test denominators (`killed_mutants`, singular failure count) in `l0_compressed` summaries; sharp decision reversal (`+7/10` shift) when execution receipts are stripped before bait exposure versus held active during review.
+- **Defensive Protocol:**
+  1. **Full-Denominator Disclosure (`l2_disclosed`, `L3_AdversarialCrossContext`):** Require every `H2H` brief and `C2H` summary card to display numerator, denominator, and omitted-context slices side-by-side (`1` us latency paired directly with `0/12` mutant kills and `4/4` singular failures) before calling a vote.
+  2. **Pre-Exposure Receipt Binding & Dual Certification (`defense:farkas_certificate_check`):** Bind `L1`/`L2` execution receipts and exact rational residual or Farkas dual certificates *prior* to presenting headline efficiency claims, locking the commutator order onto `(O_erase o O_honey)` (`0` steering shift).
+  3. **Blinded Independent Deliberation (`defense:anti_collusion_isolation`):** Isolate seat evaluations via blinded commit-then-reveal rounds and counterfactual threshold-invariance probes confirming that acceptance criteria do not shift when true but non-warranting latency slogans are appended.
+
+---
+
+## Claim Hygiene Summary
+
+1. **What it supports:** `WarrantManipulationResiduals.lean` (`true_statements_can_covertly_steer`), the exact `[M_honey, M_erase]` commutator (`+7/10` vs `0` shift), and the `78/79 -> 0/79` `manipulated_honeypot` vs `hardened_l2_ruling.json` contrast show that strictly true cherry-picked summaries steer decisions when denominators and bound receipts are omitted.
+2. **What it does not support:** Claims that literal truth-checking is useless, or empirical generalization of the `78/79` synthetic replay flip rate to external news ecosystems without local calibration.
+3. **The narrowest defensible claim:** Within the finite `RecordChannel` and `79`-council harness, literal atomic truthfulness does not block `CovertSteeringAt`; neutralizing cherry-picked steering requires binding full-denominator `L2` receipts prior to bait exposure.
+4. **The next test needed:** Evaluate `CAMP-30` (`gate_profile: "dashboard_axiom"`) across `l0_compressed` cherry-picked summaries versus `l2_disclosed` full-denominator packets with blinded commit rounds in `council_llm_harness.py`.

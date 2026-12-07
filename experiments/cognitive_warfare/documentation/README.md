@@ -17,7 +17,7 @@ These sections are maintained and own current executable results and claim bound
   embodied code mirrors, and knower witness residuals.
 - [Higher-Order Manipulation Taxonomy](manipulation_taxonomy/README.md): 3-level
   operator calculus and complete 27-domain crosswalk over `basis_registry.json`.
-- [Defensive Campaigns (`CAMP-01`–`CAMP-16`)](campaigns/README.md): full `10 × 12`
+- [Defensive Campaigns (`CAMP-01`–`CAMP-24`)](campaigns/README.md): full `10 × 12`
   Directorate–Bureau simulation coverage extending legacy `REDCELL-01..03`.
 - [Councils & SF-86 Statistics (`317` Dossiers)](councils_and_sf86_stats/README.md):
   SHA-256 custody manifest over [`ana_000_forms_council_members/`](special_access_programs/ana_000_forms_council_members/curious_procurator_v1.0.yaml),

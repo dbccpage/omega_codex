@@ -1,0 +1,420 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,longtable}
+\newtheorem{claim}{Claim}
+\title{Cosmos}
+\author{AuthorityEffect: None.}
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Consolidated finite record of the glm, genesis\_original, gemini, and combined
+sources, with the retained questions from prompts 01 through 08.
+A result has force only on terms. Kernel declarations are not terms.
+$S(n)$ is not defined. A global MSS-N index is not chosen. ANA-001 is not assigned.
+\end{abstract}
+
+\section{How to read a claim}
+Each claim has five fields: Claim ID, Status, Holds On (Terms), Lean Symbol,
+and Obstructed Inference / Countermodel.
+Status is checked, open, killed, or merged.
+The Lean symbols below occur in \texttt{cosmos.lean}.
+
+\section{Ground and the integer witnesses}
+
+\begin{claim}[C-G01]
+Status: checked.
+Holds On (Terms): a carrier type and a comparison type supplied by the parties.
+Lean Symbol: \texttt{g01DifferenceAndZeroRelation}.
+Difference is a comparison $X \to X \to R$, and the zero test is $R \to \mathrm{Prop}$.
+\end{claim}
+
+\begin{claim}[C-G02]
+Status: checked.
+Holds On (Terms): one comparison and one zero test.
+Lean Symbol: \texttt{g02SamenessIsZero}.
+Sameness is the zero test of the comparison. It is not a backlog count (D15).
+\end{claim}
+
+\begin{claim}[C-G03]
+Status: checked.
+Holds On (Terms): diagonal zero at one point and failure of the zero test off that point.
+Lean Symbol: \texttt{g03DiagonalZeroSeparates}.
+The Bool instance is \texttt{g03BoolFalseNeTrue}.
+\end{claim}
+
+\begin{claim}[C-G05]
+Status: killed.
+Holds On (Terms): the unit carrier whose comparison never tests as zero.
+Lean Symbol: \texttt{diag\_zero\_failure\_countermodel}.
+NoSameness holds on identical unit points when the diagonal zero test fails.
+\end{claim}
+
+\begin{claim}[C-G08]
+Status: killed.
+Holds On (Terms): \texttt{triRel} on $\mathrm{Fin}\,3$.
+Lean Symbol: \texttt{non\_transitive\_blocks\_quotient}.
+Reflexivity and symmetry do not yield a single-label quotient.
+\end{claim}
+
+\begin{claim}[C-Report]
+Status: checked.
+Holds On (Terms): one report map and one demand map.
+Lean Symbol: \texttt{not\_eliminable\_of\_obstruction}.
+Equal reports with unequal demands block a report-only decoder.
+\end{claim}
+
+\begin{claim}[C-Triangle]
+Status: checked.
+Holds On (Terms): the three edges of $\mathrm{Fin}\,3$.
+Lean Symbol: \texttt{triangle\_local\_edges\_valid\_but\_no\_global\_2coloring}.
+Each edge has a local 2-coloring, and no global 2-coloring exists.
+This is the finite stand-in for \S6 item 4.
+The source theorem \texttt{cover\_refinement\_preserves\_drift} is merged into this stand-in.
+\end{claim}
+
+\begin{claim}[C-G14]
+Status: checked.
+Holds On (Terms): nonnegative $N$, cell width at most $2\varepsilon$, length at most $N$ times the cell width.
+Lean Symbol: \texttt{coveringInequality}.
+\texttt{coveringExample} uses $N=4$, cell width $3$, $\varepsilon=2$, length $12$.
+\end{claim}
+
+\begin{claim}[C-Ceiling]
+Status: killed.
+Holds On (Terms): $n=100$, $c_0=0$, $c_1=1$, $\varepsilon=1$.
+Lean Symbol: \texttt{refusedCeilingN100}.
+The ceiling reading $100 \le 2 + \lceil 1/1 \rceil$ fails.
+Ported from \texttt{cosmos.py}.
+\end{claim}
+
+\begin{claim}[C-G21]
+Status: checked.
+Holds On (Terms): the integers $1,1,1,-1$.
+Lean Symbol: \texttt{g21}.
+\texttt{chsh} of those integers is $4$.
+The weighted classical bound is not imported.
+\end{claim}
+
+\begin{claim}[C-G22]
+Status: checked.
+Holds On (Terms): the pairs $(14\cdot 14,\ 8\cdot 5\cdot 5)$ and $(14,\ 2\cdot 5)$.
+Lean Symbol: \texttt{g22}.
+$196 < 200$. \texttt{g22PairNeG23Pair} records that the pairs differ.
+\texttt{g23Pair} records $(14,10)$.
+\end{claim}
+
+\begin{claim}[C-G06]
+Status: killed.
+Holds On (Terms): \texttt{leftCompare} and \texttt{ineqCompare} on false against true.
+Lean Symbol: \texttt{g06SheetsDisagree}.
+The sheets disagree. Neither sheet is adopted.
+\end{claim}
+
+\begin{claim}[C-G39]
+Status: killed.
+Holds On (Terms): the prose 5-tuple and the code 5-tuple.
+Lean Symbol: \texttt{g39RecordsDisagree}.
+Prose $(2,4,6,1,0)$ is not code $(2,3,4,5,6)$.
+\texttt{g39CodeFiveDistinct} records five distinct code entries.
+Neither tuple is $S(n)$. The token remains KEEP\_AS\_KILL.
+\end{claim}
+
+\begin{claim}[C-Cochain]
+Status: checked.
+Holds On (Terms): three vertices, seven edges, two triangles.
+Lean Symbol: \texttt{cochainD1D0Zero}.
+The six triangle-vertex entries of $d_1 \circ d_0$ are $0$.
+Ported from \texttt{combined.py}. The solver JSON is not ported.
+\end{claim}
+
+\section{Pre-Genesis and OWE-05}
+
+\begin{claim}[C-OWE05]
+Status: open.
+Holds On (Terms): \texttt{pg\_r\_gap\_diamond\_to\_root\_terms}, not supplied by the inscription.
+Lean Symbol: \texttt{owe05SingletonCarrierBlocksIrreflInhabited}.
+On the unit carrier, no Boolean relation is both irreflexive and inhabited.
+\texttt{owe05RemainsOpen} restates that block in \texttt{PreGenesis}.
+The bytes of the inscription do not supply an occurrence.
+\texttt{occurrenceFromBytes} checks the shared report $(60,62)$, nonempty live acts, empty replay acts, and that the byte decoder does not separate those acts.
+\texttt{freeOrbitVerdicts} is the xor vector $(0,1,1,0)$, and that vector is not the byte report.
+\texttt{reciprocalPairResolves}, \texttt{orderReversalAgrees}, \texttt{samePartyBlocked}, \texttt{missingFieldsBlocked}, and \texttt{mismatchedOccasionBlocked} check a reciprocal pair, order reversal, distinct parties, missing fields, and a mismatched occasion.
+Those checks do not discharge OWE-05.
+A Receipt does not discharge OWE-05.
+\end{claim}
+
+Prompt \texttt{01\_mark-and-reader} has no \texttt{prompt.md} on this tree.
+The artifact is \texttt{owe05\_woland\_run.md}.
+Live and replay share the byte report and differ on the demand.
+The occurrence stays open. The run stops at \texttt{REFUSED\_UNLICENSED\_LIFT}.
+
+The ten files under \texttt{02\_genesis\_original\_open} stay open:
+authorization reduction, carrying converse, glyph spelling bridge,
+MUB leaf justification, OWE-05 occurrence, receipt travel,
+responding party, stopped-search completion, U0 record carrier, and update at $z$.
+
+\section{Certified stage, lawful lift, capacity}
+
+\begin{claim}[C-Lift]
+Status: checked.
+Holds On (Terms): a lawful lift whose retract is pinned by \texttt{retract\_iff}.
+Lean Symbol: \texttt{LawfulLift.retract\_off\_image\_none}.
+An expression outside the embed image retracts to none.
+\texttt{genesis\_lawful\_lift\_rejects\_off\_image\_fabrication} is that statement.
+\end{claim}
+
+\begin{claim}[C-Rule1]
+Status: checked.
+Holds On (Terms): added glyphs equal to $0$, with zero-cost surjectivity.
+Lean Symbol: \texttt{rule1\_elimination\_nonvacuous}.
+A zero-cost step can be inhabited.
+\texttt{no\_zeroCost\_lift\_unit\_to\_bool} blocks a zero-cost step from Unit expressions to Bool expressions.
+\texttt{zeroCostDoesNotResolveBool} in \texttt{ForgetEmbedCompat} packages that block.
+\end{claim}
+
+\begin{claim}[C-Resolve]
+Status: checked.
+Holds On (Terms): equal reports yield equal demands.
+Lean Symbol: \texttt{resolves\_blocks\_constant\_report\_on\_bool}.
+A constant Unit report does not resolve the identity on Bool.
+\end{claim}
+
+\begin{claim}[C-Cost]
+Status: checked.
+Holds On (Terms): one extension class and the admissible lifts the parties list.
+Lean Symbol: \texttt{minimalLift\_cost\_unique}.
+Two minimal resolving lifts share one cost and do not select a next stage (\S6 item 3).
+\texttt{eliminate\_not\_minimalLift} separates a zero-cost elimination from a positive minimal lift.
+\end{claim}
+
+\begin{claim}[C-Capacity]
+Status: checked.
+Holds On (Terms): \texttt{HasCapacity} at glyph count $1$.
+Lean Symbol: \texttt{hasCapacityIdOneForcesSubsingleton}.
+\texttt{twoSeparatedDemandsRefuseIdCapOne} refuses that capacity for two demands reported by the identity.
+The general pigeonhole is merged into this argument.
+\end{claim}
+
+\begin{claim}[C-List]
+Status: checked.
+Holds On (Terms): list reports of one glyph, for $m \ge 2$.
+Lean Symbol: \texttt{glm\_unbounded\_list\_violates\_genesis\_hasCapacity}.
+Lengths separate the demands, and \texttt{HasCapacity} still fails (D14).
+\end{claim}
+
+\section{Subset-naming schedule}
+\texttt{SubsetSchedule} is the family whose fresh glyphs are bounded by \texttt{pow2} of the current stock.
+\texttt{lift\_cap} is a modeling postulate of that family.
+\texttt{Universe.S} is not Codex $S(n)$ and is not the carrier prefix.
+
+\begin{claim}[C-Pow]
+Status: checked.
+Holds On (Terms): the recursive powers of two.
+Lean Symbol: \texttt{pow2OneLtThree}.
+$\mathrm{pow2}\,1 < 3$ (D13).
+\texttt{eliminate\_floor} says every stock has backlog at least $1$ (D3).
+\end{claim}
+
+\begin{claim}[C-Frugal]
+Status: checked.
+Holds On (Terms): a schedule with ground, a positive lift step, and the cap.
+Lean Symbol: \texttt{U\_min\_frugal}.
+Inside the family the frugal schedule minimizes backlog (D16).
+Forced openings: $S(1)=1$, $S(2)=2$, and $S(3)$ is $3$ or $4$.
+Frugal backlog on rungs $0$ through $6$ is $1,1,2,5,12,27,58$.
+Greedy backlog on rungs $0$ through $3$ is $1,1,2,12$.
+\end{claim}
+
+\begin{claim}[C-Diagonal]
+Status: checked.
+Holds On (Terms): stock at least $1$ and any map into finite lists over that stock.
+Lean Symbol: \texttt{diagonal}.
+Some list is missed. The witness uses a glyph the stock already has.
+It does not force a fresh glyph (D14).
+\end{claim}
+
+\begin{claim}[C-Fabrication]
+Status: checked.
+Holds On (Terms): a schedule lift from $1$ glyph to $2$ whose retract is not pinned off-image.
+Lean Symbol: \texttt{glm\_lift\_allows\_off\_image\_fabrication}.
+The embed misses glyph $1$, and the retract still returns the old glyph there.
+\texttt{NON\_DESCENT} is none.
+\end{claim}
+
+\begin{claim}[C-ScheduleFence]
+Status: killed.
+Holds On (Terms): frugal stock at rung $3$, and the declared carrier prefix.
+Lean Symbol: \texttt{subsetScheduleFrugalNeCarrier}.
+Frugal $S(3)=3$ and the prefix at index $3$ is $2$.
+\end{claim}
+
+\section{Killed identifications}
+
+\begin{claim}[C-Postnikov]
+Status: killed.
+Holds On (Terms): two recorded indices, not a reconstructed tower.
+Lean Symbol: \texttt{postnikovPi0Split}.
+\texttt{snPi0} at $0$ differs from \texttt{snPi0} at $1$.
+Postnikov identification of the glyph tower stays refused.
+\end{claim}
+
+\begin{claim}[C-SnCarrier]
+Status: killed.
+Holds On (Terms): prefix $(0,1,2,2,4,5,6)$ and $1+g+3g^{2}$.
+Lean Symbol: \texttt{snCarrierNeBaseCard}.
+Index $1$ and index $3$ of the prefix differ from \texttt{baseCard} at $1$.
+\end{claim}
+
+\begin{claim}[C-mssn]
+Status: killed.
+Holds On (Terms): the polynomial reading in \texttt{mssn\_reading}, Layer 3 kept out of the finite core.
+Lean Symbol: \texttt{mssnSymmetryMissesHalf}.
+Cleared factors record zeros at the quarter and at three quarters, and a nonzero scaled value at one half.
+D12 stays quarantined. The four frozen zeta target names are not checked here.
+\end{claim}
+
+\begin{claim}[C-CHSH-bound]
+Status: killed.
+Holds On (Terms): the integer sum only.
+Lean Symbol: \texttt{g21}.
+\texttt{finite\_chsh\_bound}, \texttt{pr\_box\_no\_global\_distribution},
+\texttt{pr\_box\_signed\_negative\_mass\_lower\_bound}, and
+\texttt{cosmos\_chsh\_exceeds\_genesis\_classical\_bound} are not imported.
+\end{claim}
+
+\section{Ballot D1--D16}
+
+\begin{center}
+\small
+\begin{longtable}{llp{6.2cm}l}
+\toprule
+ID & Disposition & What the row keeps & Lean Symbol \\
+\midrule
+\endhead
+D1 & Flipped, scoped & Schedule count is not Codex $S(n)$ & \texttt{subsetScheduleFrugalNeCarrier} \\
+D2 & Kept, dual reading & $g(0)=0$, Reading L and Reading F & \texttt{U\_ground\_one} \\
+D3 & Kept, revision 2 & Cost $0$ does not empty backlog & \texttt{eliminate\_floor} \\
+D4 & Scoped & Schedule backlog is not an obligation vector & \texttt{U\_min\_frugal} \\
+D5 & Scoped & Powers of two stay in the schedule & \texttt{pow2OneLtThree} \\
+D6 & Flipped in shared prose & MSS-N is Minimum Symbol System $(\Sigma_n,R_n)$ & \texttt{frugal\_S} \\
+D7 & Kept & No outside viewer & \texttt{not\_eliminable\_of\_obstruction} \\
+D8 & Scoped & Expressions are a type parameter & \texttt{glm\_unbounded\_list\_violates\_genesis\_hasCapacity} \\
+D9 & Scoped & Finite rungs only & \texttt{S\_three\_range} \\
+D10 & Kept & Sayings are finite lists & \texttt{diagonal} \\
+D11 & Scoped & Frugal and greedy need a selection policy & \texttt{frugalBacklogLedger} \\
+D12 & Quarantined & \texttt{mssn\_reading} Layer 3 stays out & \texttt{mssnSymmetryMissesHalf} \\
+D13 & Kept, revision 2 & Cap stays inside the schedule & \texttt{pow2OneLtThree} \\
+D14 & Kept, revision 2 & Three cost axes stay apart & \texttt{diagonal} \\
+D15 & Kept, revision 2 & Comparison is not a backlog count & \texttt{g02SamenessIsZero} \\
+D16 & Settled in the family & Frugal minimizes backlog there & \texttt{U\_min\_frugal} \\
+\bottomrule
+\end{longtable}
+\end{center}
+
+\section{\S6}
+\begin{enumerate}
+\item Stage floor. Use $g(0)=0$ on an empty carrier, and keep Reading L and Reading F.
+      \texttt{U\_ground\_one} is the schedule ground numeral $1$, not an occurrence.
+\item Multi-axis cost. Item count, fresh glyph types, and \texttt{HasCapacity} stay separate.
+      \texttt{threeOneGlyphReports} and \texttt{wordLengthsSeparateWithOneGlyph} are the glyph-growth controls.
+\item Tie-break. \texttt{minimalLift\_cost\_unique} shares a cost and does not pick a next stage.
+\item Context and cover indexing. The finite stand-in is the triangle coloring split.
+\item Drivers of $N$ to $N+1$ stay explicit. Passage to infinity is not a completed totality here.
+\item Pattern-makers are indexed parties. There is no outside viewer.
+\end{enumerate}
+
+\section{Prompts 01--08}
+
+\begin{claim}[C-P01 \texttt{01\_mark-and-reader}]
+Status: open. Lean Symbol: \texttt{owe05SingletonCarrierBlocksIrreflInhabited}.
+The inscription does not supply an occurrence. See C-OWE05.
+\end{claim}
+
+\begin{claim}[C-P02 \texttt{02\_finite-completion}]
+Status: open. Lean Symbol: \texttt{searchStoppedLeavesRequirement}.
+Zero fresh moves with one requirement is not completion.
+\end{claim}
+
+\begin{claim}[C-P03 \texttt{03\_glyph-growth}]
+Status: checked as a separation of ledgers.
+Lean Symbol: \texttt{threeOneGlyphReports}.
+Three one-glyph reports against stock $1$ leave a gap of $2$.
+Lengths $1,2,3$ are a different axis from glyph types.
+\end{claim}
+
+\begin{claim}[C-P04 \texttt{04\_read-and-update}]
+Status: checked as a separation.
+Lean Symbol: \texttt{twoKeepOrders}.
+The lists $(0,1)$ and $(1,0)$ differ.
+\texttt{NON\_DESCENT} is none, and a lawful retract does not invent an old expression off the image.
+\end{claim}
+
+\begin{claim}[C-P05 \texttt{05\_who-answered}]
+Status: open. Lean Symbol: \texttt{owe05RemainsOpen}.
+Nonemptiness does not identify a primitive. Testimony stays testimony.
+\end{claim}
+
+\begin{claim}[C-P06 \texttt{06\_woland-receipt}]
+Status: open. Lean Symbol: \texttt{verifiedPairSplit}.
+\texttt{verifiedPairSplit} computes the 16-row fixture: 13 verified rows, 4 writers, and 36 cross pairs.
+A Receipt is not a theorem and grants no standing.
+\end{claim}
+
+\begin{claim}[C-P07 \texttt{07\_mub-leaf}]
+Status: open. Lean Symbol: \texttt{thirdBitSeparatesLeaves}.
+The address $(0,0,0,0)$ differs from $(0,0,1,0)$.
+\texttt{classifiedCountsDiffer} records $4 \neq 1$ as stated by the prompt, not recomputed from the archive.
+\end{claim}
+
+\begin{claim}[C-P08 \texttt{08\_frozen-genesis}]
+Status: open. Lean Symbol: \texttt{oneRenameMoves}.
+One rename moves the bit. \texttt{twoRenamesReturn} brings it back.
+The carrying-map converse stays open. \texttt{snCarrierNeBaseCard} keeps the prefix off the quadratic formula.
+\end{claim}
+
+\section{Where the 22 Markdown sources went}
+The four source folders hold 21 Markdown files, and the previous \texttt{cosmos.md} is the 22nd.
+Each is kept, merged, or killed in \texttt{cosmos.md}.
+\texttt{chain.py}, \texttt{test\_chain.py}, \texttt{open\_owe05.py}, and \texttt{test\_open\_owe05.py} are in commit \texttt{4385a09}.
+Commit \texttt{28c611b42e} deleted them. They were present before that deletion.
+The finite checks ported from those files are \texttt{verifiedPairSplit}, \texttt{occurrenceFromBytes}, \texttt{freeOrbitVerdicts}, \texttt{reciprocalPairResolves}, \texttt{orderReversalAgrees}, \texttt{samePartyBlocked}, \texttt{missingFieldsBlocked}, and \texttt{mismatchedOccasionBlocked}.
+Python witnesses ported into Lean are the refused ceiling, the G39 split, the cochain identity,
+the three-way cap, the list bypass, the off-image retract, and the two backlog ledgers.
+GLM \texttt{U\_grows}, \texttt{lift\_grows\_debt}, \texttt{backlog\_delta\_general},
+\texttt{frugal\_delta}, and \texttt{greedy\_delta} are merged into that schedule family
+and are not copied as separate theorems.
+Merged by name and not re-elaborated:
+\texttt{no\_static\_next\_predictor},
+\texttt{no\_static\_next\_need\_decoder},
+\texttt{sender\_view\_k2\_needs\_three\_tags},
+\texttt{joint\_adequate\_while\_each\_observer\_obstructed},
+\texttt{pairwise\_coherent\_triple\_monodromy\_fails},
+\texttt{disturb\_no\_xor\_recovery},
+\texttt{know\_without\_certify\_gap},
+\texttt{action\_coupled\_self\_certification\_blocked},
+and \texttt{mirror\_pooling\_cannot\_recover\_handedness}.
+Killed as a Python port, and not identified with \texttt{cochainD1D0Zero}:
+the combined labels \(X_0\) through \(X_4\) for \((\phi_1,\gamma_2,\mathrm{branch})\),
+from \((7/1,6/1,\mathrm{ActiveClosureFailure})\) through \((0/1,0/1,\mathrm{Exact})\).
+That rational progression was not re-executed.
+
+\section{Claim hygiene}
+
+\subsection{What it supports}
+On the terms named in each claim, \texttt{cosmos.lean} checks the separations and fences listed above.
+
+\subsection{What it does not support}
+It does not define $S(n)$, choose a global MSS-N index, assign ANA-001, discharge OWE-05,
+check the four zeta target names, import the weighted CHSH bound, or treat a Receipt as standing.
+
+\subsection{Narrowest defensible claim}
+The Lean file is an Init-only record of these finite separations and fences, with no \texttt{sorry},
+no \texttt{Classical.choice}, and no custom axiom.
+
+\subsection{Next test needed}
+Re-elaborate \texttt{cosmos.lean} with warnings as errors on Lean~4.33.0 after any edit,
+and keep the axiom census free of \texttt{sorryAx}, \texttt{Classical.choice}, and any custom axiom.
+
+\end{document}

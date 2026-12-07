@@ -10,7 +10,7 @@ use serde_json::Value;
 use std::fs;
 use std::path::Path;
 
-use crate::artifact_manifest::{check_manifest_hashes, ManifestCheckError};
+use crate::omega_comparison::artifact_manifest::{check_manifest_hashes, ManifestCheckError};
 
 pub const SOURCE_ZENODO_RECORD: &str = "20682233";
 pub const SOURCE_DOI: &str = "10.5281/zenodo.20682233";
@@ -318,13 +318,13 @@ fn contains_non_null(value: &Value) -> bool {
 mod tests {
     use super::*;
 
-    fn crate_root() -> &'static Path {
-        Path::new(concat!(env!("CARGO_MANIFEST_DIR"), "/../../.."))
+    fn crate_root() -> std::path::PathBuf {
+        super::experiments_root()
     }
 
     #[test]
     fn d10_extension_binds_published_baseline_to_local_improvements() {
-        let report = d10_extension_report(crate_root()).expect("d10 extension report");
+        let report = d10_extension_report(&crate_root()).expect("d10 extension report");
 
         assert_eq!(report.source_zenodo_record, "20682233");
         assert_eq!(report.source_doi, "10.5281/zenodo.20682233");
@@ -356,7 +356,7 @@ mod tests {
 
     #[test]
     fn d10_extension_keeps_mub10_authority_closed() {
-        let report = d10_extension_report(crate_root()).expect("d10 extension report");
+        let report = d10_extension_report(&crate_root()).expect("d10 extension report");
 
         assert_eq!(
             report.authority,
@@ -371,4 +371,21 @@ mod tests {
             .iter()
             .any(|claim| claim.contains("not a MUB(10) existence or nonexistence theorem")));
     }
+}
+
+#[cfg(test)]
+fn experiments_root() -> std::path::PathBuf {
+    let manifest_dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    if let Some(parent) = manifest_dir.parent() {
+        if parent.join("kits").is_dir() || parent.join("evidence").is_dir() {
+            return parent.to_path_buf();
+        }
+    }
+    for ancestor in manifest_dir.ancestors() {
+        let candidate = ancestor.join("experiments/mub_derivations");
+        if candidate.join("kits").is_dir() || candidate.join("evidence").is_dir() {
+            return candidate;
+        }
+    }
+    manifest_dir.to_path_buf()
 }
