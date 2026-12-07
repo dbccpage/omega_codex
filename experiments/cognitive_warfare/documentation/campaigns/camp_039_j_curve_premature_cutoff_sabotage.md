@@ -1,0 +1,36 @@
+# `CAMP-39` — J-Curve Premature Cutoff Sabotage Against Legitimate Delayed-Payoff Proofs
+
+> **AuthorityEffect:** `None` · **Governance:** `PRIME_00` (Defensive theoretical, epistemic, and institutional resilience specification only; zero live human targeting or offensive playbooks.)
+
+## `CAMP-39` — J-Curve Premature Cutoff Sabotage Against Legitimate Delayed-Payoff Proofs
+
+- **Directorate / Bureau:** `d02` (`d02_counterintelligence_and_spy_discovery`), `d04` (`d04_systems_manipulation`), `d07` (`d07_counter_manipulation_and_internal_security`) / `b05` (`b05_economic_and_financial_influence`), `b08` (`b08_scientific_and_technological_manipulation`), `b10` (`b10_covert_action_and_sabotage`)
+- **Interaction Channel(s):** `H2C`, `C2H`, `H2H`
+- **Operators:** `O_pace`, `O_starve`, `O_capture` · **Minimum Audit Rung:** `L3_AdversarialCrossContext`
+- **Substrates:** `human_council_actor`, `llm_evaluator`, `rust_module_agent`, `institutional_apparatus`
+- **Basis Domains:** `addiction`, `pedagogy`, `computer_science`
+- **Defense Registry Anchors:** `defense:rate_limiting_circuit_breaker`, `defense:farkas_certificate_check` (from [`cognitive_warfare_defense_registry.json`](../cognitive_warfare_defense_registry.json))
+- **Metatheory Alignment (Knowledge Formation vs. Subterfuge):**
+  - *Warranted Knowledge Formation:* Rigorous formal proofs, mutation-test harnesses, and safe solver refactors routinely incur upfront setup costs (step `0` negative net return) before yielding validated returns on steps `1..T`. Under declared `Terms` (`holds_on`, `supplies_terms`, checked via `Receipt`), stopping governance must solve a two-sided finite-horizon boundary problem (`05_addiction_and_proxy_capture_loops.md` Section 2.4): halting unbounded `proxy_trap` bleed while protecting valid J-curve trajectories via a calibrated `audited_window` horizon (`W_audit > k_split`).
+  - *False Warrant & "Knowing What It Does Not Know It Knows" (Latent Framing / Residual Capture):* Subterfuge dressed in neutral prose—yet costly in governance—can masquerade as "strict fiscal discipline" or "anti-addiction prudence": by applying `O_pace` (truncating horizon `k' < k_split`, `first_split_iff_shortest_word` in `ReportFibers.lean`), `O_starve`, and `O_capture`, an adversary replaces `audited_window` with `naive_short_cutoff` (instant step-`0` abort). On `step 0`, both a `proxy_trap` and a `legitimate_delayed_payoff` build read `obj = -1`. Evaluators and managers operating under `delay_discounting_present_bias` absorb an unacknowledged myopia prior inside `Res(A | c_AB)` (`PrivateResidual`), killing legitimate delayed-payoff engineering (`-18` value loss) while believing they responsibly stopped waste.
+- **Mechanism:** Grounded in [`05_addiction_and_proxy_capture_loops.md`](../codex_domains/05_addiction_and_proxy_capture_loops.md) (Sections 2.4 and 4.2 Case 2) and [`02_higher_order_manipulation_calculus.md`](../codex_domains/02_higher_order_manipulation_calculus.md) (`O_pace`):
+  1. **Exact `8`-Step Finite-Horizon Payoff Contrast (`010` Model):** Compare `proxy_trap` (steady `-1` objective per step masked by `+2` proxy per step) against `legitimate_delayed_payoff` (necessary setup cost `-1` on step `0`, followed by validated yields `+2, +3, +3, +3, +3, +2, +2` over steps `1..7`, net `+17`):
+     - `proxy_locked` scores `-8` on `proxy_trap` and `+17` on `legitimate_delayed_payoff` (blind to traps);
+     - `naive_short_cutoff` aborts at step `0`, scoring `-1` on `proxy_trap` **and `-1` on `legitimate_delayed_payoff`**—amputating `+18` of valid return;
+     - `audited_window` (4-step grace horizon with floor `obj >= -3`) halts `proxy_trap` cleanly at `-4` (step `3`, `auditedExternalExit(-3) = true`) while passing `legitimate_delayed_payoff` (`-1 + 2 + 3 + 3 = +7` at step `3`) to collect the full `+17`.
+  2. **Horizon Truncation Below `k_split` (`O_pace`):** Compressing the audit window below `k_split` (`step 0` only) forces `SameAtDepth(0, trap, delayed_proof)` to hold spuriously (`-1 == -1`), enabling `O_starve` and `O_capture` to defund `matrix.rs` test-harness setup or Lean 4 proof mechanization before step-`1` returns materialize.
+  3. **Hyperbolic Present Bias Amplification (`delay_discounting_present_bias`):** Under `careerist_starvation_overlay` (`F_fear` pressure for instant step-`0` output), hyperbolic discounting `D(k) = (1 + kappa * k)^{-1}` overweights immediate `fast_honeypot.rs` zero-setup speed against delayed singular-safety payoff.
+- **Observable Signature:** Policy rules terminating workflows on step-`0` negative setup cost (`naive_short_cutoff`) without checking finite-horizon progress over `W_audit`; evaluation budgets compressed below `k_split` (`O_pace`), collapsing `proxy_trap` and `legitimate_delayed_payoff` onto identical step-`0` scores (`-1`); systematic cancellation of test-harness construction, mutation batteries, or formal proof scaffolding paired with retention of zero-setup `fast_honeypot.rs` stubs.
+- **Defensive Protocol:**
+  1. **Calibrated `audited_window` Circuit Breaker (`defense:rate_limiting_circuit_breaker`):** Replace both `proxy_locked` and `naive_short_cutoff` with an explicitly calibrated finite-horizon grace window (`W_audit >= k_split`, e.g., `4` steps with floor `obj >= -3`), bounding trap exposure (`-4` vs `-8`) while preserving valid J-curve builds (`+17` vs `-1`).
+  2. **Upfront Milestone & Feasibility Receipts (`defense:farkas_certificate_check`):** Require step-`0` setup investments to declare explicit bounded milestone receipts (`stages_of_change`, `harm_reduction`) and exact rational cost-return bounds so reviewers separate bounded upfront proof work from open-ended proxy traps.
+  3. **Cross-Horizon Counterfactual Calibration (`L3_AdversarialCrossContext`):** Test governance cutoff policies against paired `(proxy_trap, legitimate_delayed_payoff)` benchmark trajectories before deployment, rejecting any stopping rule whose horizon `k' < k_split` amputates legitimate delayed-payoff benchmarks.
+
+---
+
+## Claim Hygiene Summary
+
+1. **What it supports:** The `8`-step finite-horizon receipts from `atlas/archive/010_...` (`proxy_locked`: `-8/+17`, `naive_short_cutoff`: `-1/-1`, `audited_window`: `-4/+17`) and `ReportFibers.lean` (`first_split_iff_shortest_word`) show that premature step-`0` cutoffs destroy valid delayed-payoff engineering (`-18` delta) while `audited_window` achieves a bounded Pareto compromise.
+2. **What it does not support:** Claims that any finite non-clairvoyant stopping rule achieves `0` loss on all traps alongside `+17` on all delayed builds simultaneously, or that fixed `4`-step / `-3` parameters generalize uncalibrated across external projects.
+3. **The narrowest defensible claim:** Within the finite `8`-step `010` model and `O_pace` calculus, compressing evaluation windows below the shortest distinguishing depth `k_split` conflates legitimate J-curve setup costs with proxy traps unless calibrated `audited_window` horizons govern termination.
+4. **The next test needed:** Run `CAMP-39` (`gate_profile: "audited_window"`) under `careerist_starvation_overlay` in `council_llm_harness.py` verifying that `audited_window` blocks premature step-`0` cancellation of `matrix.rs` verification setup while halting `fast_honeypot.rs` traps.

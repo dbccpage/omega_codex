@@ -236,7 +236,207 @@ theorem owe05SingletonCarrierBlocksIrreflInhabited :
   cases y
   exact Bool.noConfusion ((hIrr ()).symm.trans hInh)
 
-theorem verifiedPairSplit : 4 * 9 = (36 : Nat) := by
+inductive ReceiptName where
+  | current | livReendorses | concernOnly | missingAck
+  | livWithdraws | bothWithdraw | bothThenLiv | grantRevoked
+  | wrongTarget | sharedAllowance | badEvidence | wrongReference
+  | questionRevision | candidateChanges | sourceChanges | policyChanges
+  deriving DecidableEq
+
+inductive ReceiptLabel where
+  | verified
+  | invalidateAndRecheck
+  deriving DecidableEq
+
+inductive WriteEffect where
+  | applied
+  | ackMissing
+  | withheld
+  | revisionRequired
+  deriving DecidableEq
+
+structure ReceiptRow where
+  name : ReceiptName
+  label : ReceiptLabel
+  effect : WriteEffect
+  deriving DecidableEq
+
+def wrote (effect : WriteEffect) : Bool :=
+  effect == .applied || effect == .ackMissing
+
+def receiptRows : List ReceiptRow := [
+  ⟨.current, .verified, .applied⟩,
+  ⟨.livReendorses, .verified, .applied⟩,
+  ⟨.concernOnly, .verified, .applied⟩,
+  ⟨.missingAck, .verified, .ackMissing⟩,
+  ⟨.livWithdraws, .verified, .withheld⟩,
+  ⟨.bothWithdraw, .verified, .withheld⟩,
+  ⟨.bothThenLiv, .verified, .withheld⟩,
+  ⟨.grantRevoked, .verified, .withheld⟩,
+  ⟨.wrongTarget, .verified, .withheld⟩,
+  ⟨.sharedAllowance, .verified, .withheld⟩,
+  ⟨.badEvidence, .verified, .withheld⟩,
+  ⟨.wrongReference, .verified, .withheld⟩,
+  ⟨.questionRevision, .verified, .revisionRequired⟩,
+  ⟨.candidateChanges, .invalidateAndRecheck, .withheld⟩,
+  ⟨.sourceChanges, .invalidateAndRecheck, .withheld⟩,
+  ⟨.policyChanges, .invalidateAndRecheck, .revisionRequired⟩,
+]
+
+def verifiedRows : List ReceiptRow :=
+  receiptRows.filter fun row => row.label == .verified
+
+def writerRows : List ReceiptRow :=
+  verifiedRows.filter fun row => wrote row.effect
+
+def crossPairs : List ReceiptRow → List (ReceiptName × ReceiptName)
+  | [] => []
+  | head :: tail =>
+      (tail.filterMap fun right =>
+        if wrote head.effect != wrote right.effect then
+          some (head.name, right.name)
+        else
+          none) ++ crossPairs tail
+
+def receiptCross : List (ReceiptName × ReceiptName) :=
+  crossPairs verifiedRows
+
+def pairDisagrees (pair : ReceiptName × ReceiptName) : Bool :=
+  match verifiedRows.find? (fun row => row.name == pair.1),
+        verifiedRows.find? (fun row => row.name == pair.2) with
+  | some left, some right =>
+      left.label == .verified && right.label == .verified &&
+        wrote left.effect != wrote right.effect
+  | _, _ => false
+
+theorem verifiedPairSplit :
+    receiptRows.length = 16 ∧
+    verifiedRows.length = 13 ∧
+    writerRows.length = 4 ∧
+    receiptCross.length = 36 ∧
+    receiptCross.any (fun pair => pair == (.current, .wrongReference)) = true ∧
+    receiptCross.all pairDisagrees = true := by
+  decide
+
+def markBytes : List Nat := [('<').toNat, ('>').toNat]
+
+inductive ByteParty where
+  | reader
+  | mark
+  deriving DecidableEq
+
+def liveActs : List (ByteParty × ByteParty) :=
+  [(.reader, .mark), (.mark, .reader)]
+
+def replayActs : List (ByteParty × ByteParty) := []
+
+def byteDecoderSeparates (sameReport sameActs : Bool) : Bool :=
+  not (sameReport && not sameActs)
+
+theorem occurrenceFromBytes :
+    markBytes = [60, 62] ∧
+    liveActs ≠ [] ∧
+    replayActs = [] ∧
+    liveActs ≠ replayActs ∧
+    byteDecoderSeparates true (liveActs == replayActs) = false ∧
+    (if byteDecoderSeparates true (liveActs == replayActs) then (0 : Nat) else 1) = 1 := by
+  decide
+
+def orbitPairs : List (Nat × Nat) := [(0, 0), (0, 1), (1, 0), (1, 1)]
+
+def orbitVerdicts : List Nat :=
+  orbitPairs.map fun pair => pair.1 ^^^ pair.2
+
+theorem freeOrbitVerdicts :
+    orbitPairs = [(0, 0), (0, 1), (1, 0), (1, 1)] ∧
+    orbitVerdicts = [0, 1, 1, 0] ∧
+    orbitVerdicts.length = orbitPairs.length ∧
+    orbitVerdicts ≠ markBytes := by
+  decide
+
+inductive OweParty where
+  | liv | tom | ada | bea | a | b | c
+  deriving DecidableEq
+
+inductive OweAct where
+  | witness | answer | left | right | ask | x | y
+  deriving DecidableEq
+
+inductive OweOccasion where
+  | owe05 | other | zero | named | another | blank
+  deriving DecidableEq
+
+def occasionNamed : Option OweOccasion → Bool
+  | none => false
+  | some .blank => false
+  | some _ => true
+
+structure OwePerf where
+  actor : Option OweParty
+  toward : Option OweParty
+  act : Option OweAct
+  occasion : Option OweOccasion
+  deriving DecidableEq
+
+structure OweDirected where
+  actor : OweParty
+  toward : OweParty
+  act : OweAct
+  deriving DecidableEq
+
+def acceptPerf (occasion : Option OweOccasion) (item : OwePerf) : Option OweDirected :=
+  match item.actor, item.toward, item.act with
+  | some actor, some toward, some act =>
+      if actor == toward then none
+      else if occasionNamed occasion = false then none
+      else if item.occasion != occasion then none
+      else some ⟨actor, toward, act⟩
+  | _, _, _ => none
+
+def recordsAgree (occasion : Option OweOccasion) (items : List OwePerf) : Bool :=
+  let directed := items.filterMap (acceptPerf occasion)
+  if items.length == directed.length && directed.length == 2 then
+    match directed with
+    | [left, right] => left.actor == right.toward && left.toward == right.actor
+    | _ => false
+  else
+    false
+
+def bothWays (occasion : OweOccasion) (left right : OweParty)
+    (leftAct rightAct : OweAct) : List OwePerf :=
+  [ ⟨some left, some right, some leftAct, some occasion⟩,
+    ⟨some right, some left, some rightAct, some occasion⟩ ]
+
+theorem reciprocalPairResolves :
+    recordsAgree (some .owe05) (bothWays .owe05 .liv .tom .witness .answer) = true ∧
+    recordsAgree (some .other) (bothWays .other .ada .bea .left .right) = true ∧
+    recordsAgree (some .zero) (bothWays .zero .a .b .ask .answer) = true := by
+  decide
+
+theorem orderReversalAgrees :
+    recordsAgree (some .zero) (bothWays .zero .a .b .ask .answer) = true ∧
+    recordsAgree (some .zero) (List.reverse (bothWays .zero .a .b .ask .answer)) = true := by
+  decide
+
+theorem samePartyBlocked :
+    recordsAgree (some .named) (bothWays .named .a .a .x .y) = false := by
+  decide
+
+theorem missingFieldsBlocked :
+    recordsAgree (some .named)
+      [ ⟨some .a, some .b, some .ask, some .named⟩,
+        ⟨some .b, some .a, none, some .named⟩ ] = false ∧
+    recordsAgree (some .named)
+      [ ⟨none, some .b, some .x, some .named⟩,
+        ⟨some .b, some .a, some .y, some .named⟩ ] = false := by
+  decide
+
+theorem mismatchedOccasionBlocked :
+    recordsAgree (some .named)
+      [ ⟨some .a, some .b, some .ask, some .named⟩,
+        ⟨some .b, some .a, some .answer, some .another⟩ ] = false ∧
+    recordsAgree none (bothWays .named .a .b .ask .answer) = false ∧
+    recordsAgree (some .blank) (bothWays .named .a .b .ask .answer) = false := by
   decide
 
 theorem searchStoppedLeavesRequirement :
@@ -888,6 +1088,13 @@ section AxiomCensus
 #print axioms Ground.cochainD1D0Zero
 #print axioms Ground.owe05SingletonCarrierBlocksIrreflInhabited
 #print axioms Ground.verifiedPairSplit
+#print axioms Ground.occurrenceFromBytes
+#print axioms Ground.freeOrbitVerdicts
+#print axioms Ground.reciprocalPairResolves
+#print axioms Ground.orderReversalAgrees
+#print axioms Ground.samePartyBlocked
+#print axioms Ground.missingFieldsBlocked
+#print axioms Ground.mismatchedOccasionBlocked
 #print axioms Ground.searchStoppedLeavesRequirement
 #print axioms Ground.threeOneGlyphReports
 #print axioms Ground.wordLengthsSeparateWithOneGlyph

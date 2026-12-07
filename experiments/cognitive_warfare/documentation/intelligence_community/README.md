@@ -18,7 +18,7 @@ For maintained monographs, pre-person operator theory, statistical audits across
 
 - [`codex_domains/README.md`](../codex_domains/README.md) — 9 Codex-scale domain monographs (`01`–`09`)
 - [`manipulation_taxonomy/README.md`](../manipulation_taxonomy/README.md) — 3-level pre-person operator calculus & 27-domain crosswalk
-- [`campaigns/README.md`](../campaigns/README.md) — `16` defensive campaigns covering all `10` Directorates and `12` Bureaus (`CAMP-01`–`CAMP-16`)
+- [`campaigns/README.md`](../campaigns/README.md) — `24` defensive campaigns covering all `10` Directorates and `12` Bureaus (`CAMP-01`–`CAMP-24`)
 - [`councils_and_sf86_stats/README.md`](../councils_and_sf86_stats/README.md) — `317` SF-86 multidimensional dataset, SF-86-CS, and dual-mode harness
 - [`code_arena/README.md`](../code_arena/README.md) — 4E starvation, slander, and 500-phantom-test Rust/Council arena
 - [`special_access_programs/ana_000_forms_council_members/`](../special_access_programs/ana_000_forms_council_members/curious_procurator_v1.0.yaml) — Imported `317` SF-86 actor dossiers
