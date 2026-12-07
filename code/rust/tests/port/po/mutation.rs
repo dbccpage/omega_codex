@@ -11,17 +11,6 @@ use num_bigint::BigUint;
 use num_rational::BigRational;
 use num_traits::{Signed, Zero};
 
-use omega_codex_kernels::gauge_selection::gs000_coord_additivity::*;
-use omega_codex_kernels::gauge_selection::gs001_m_compatible::*;
-use omega_codex_kernels::gauge_selection::gs002_so_k::*;
-use omega_codex_kernels::gauge_selection::gs003_observer_geometries::*;
-use omega_codex_kernels::po::caqd::{adapt_cluster_partition, trapezoidal_defect_bound, QuantumCluster};
-use omega_codex_kernels::po::core_types::{q, qr, qv, RationalMatrix, RefusalCode};
-use omega_codex_kernels::po::covering_edge::{evaluate_prime002_budget, FinitePoset};
-use omega_codex_kernels::po::dual_certifier::*;
-use omega_codex_kernels::po::higher_cell::HigherCellOperatorSpace;
-use omega_codex_kernels::po::relational_spacetime::RelationalSpacetimeComplex;
-use omega_codex_kernels::po::simplicial::SimplicialComplex;
 
 use super::unit::cluster;
 
@@ -30,7 +19,7 @@ use super::unit::cluster;
 #[test]
 fn adversarial_caqd_mutations() {
     let r = vec![qv(&[1]), qv(&[1])];
-    let msg = |e: Result<BigRational, omega_codex_kernels::po::core_types::Refused>| e.unwrap_err().message;
+    let msg = |e: Result<BigRational, po::core_types::Refused>| e.unwrap_err().message;
     assert!(msg(trapezoidal_defect_bound(&r, &qv(&[0, 1]), &q(-1))).contains("cannot be negative"));
     assert!(msg(trapezoidal_defect_bound(&r, &qv(&[1, 0]), &q(1))).contains("Non-monotone"));
     assert!(msg(trapezoidal_defect_bound(&[qv(&[1])], &qv(&[0, 1]), &q(1))).contains("length must match"));

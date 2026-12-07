@@ -1,5 +1,5 @@
 //! Finite checks for Gate 0 (`H_correspondence`, `DER-15009`), Rust module
-//! `omega_codex_kernels::spine::information::finite_correspondence_gate`.
+//! `spine::information::finite_correspondence_gate`.
 //!
 //! Scope: generic finite translation-descent and collision auditing, positive
 //! shared-schema binary status vs domain-tag collision, exhaustive `14,400`-pair
@@ -9,15 +9,6 @@
 //! admissible Regge squared-link collisions and `TFQM@8938928218` port replay,
 //! typed [`Refused`] paths, and zero floats.
 
-use omega_codex_kernels::spine::information::finite_correspondence_gate::{
-    audit_finite_translation, audit_nonabelian_shadow_collisions,
-    audit_regge_to_cut_correspondence, ck_add_i128, ck_div_i128, ck_mul_i128, ck_neg_i128,
-    ck_sub_usize, sq_area_subdivision_defect, sq_area_subdivision_sum,
-    verify_commutator_plaquette_exact_shadow, CheckedRat, CollisionWitness, GraphCutPresentation,
-    Perm5, Refused, ReggeSqLinkPres, TriSqLinks, V4, MAX_BOUQUET_GRID_BOUND, MAX_REGGE_HINGES,
-    MAX_TRANSLATION_CARRIER,
-};
-use omega_codex_kernels::spine::information::happy_mincut::mincut_by_search;
 
 #[test]
 fn gate0_finite_translation_descent_and_shared_schema_boundary() {

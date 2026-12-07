@@ -4,7 +4,6 @@ mod lggr_custody;
 use codex_check_common::{repo_root, sha256_hex};
 use num_rational::BigRational as Q;
 use num_traits::{Signed, ToPrimitive, Zero};
-use omega_codex_kernels::spine::information::lggr_minimax as target;
 use std::{
     env, fs,
     path::Path,

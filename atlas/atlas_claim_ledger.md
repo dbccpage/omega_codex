@@ -44966,7 +44966,7 @@ In fm/lean/Reasoning/JointErrorLineage.lean, discharges OWE-11001: characterizes
 
 **DERIVED** · `LEAN4_AND_RUST_VERIFIED` · Authority and receipts
 
-Ports DER-13000 through DER-13012 into anomalon omega_engine/crates_rs/omega_solvers/src/cert_claim_terms_gate.rs (mirrored in omega_codex_kernels::spine::information::omega_solvers_terms_gate_bench) with custody-lineage theorems honest_relay_matches_custody and source_dropping_relay_caught, benchmarking honest claims against seven dishonest/lossy failure modes with zero false accepts and zero floating point. Live end-to-end Woland bout transcripts remain scoped in OWE-11000.
+Ports DER-13000 through DER-13012 into anomalon omega_engine/crates_rs/omega_solvers/src/cert_claim_terms_gate.rs (mirrored in spine::information::omega_solvers_terms_gate_bench) with custody-lineage theorems honest_relay_matches_custody and source_dropping_relay_caught, benchmarking honest claims against seven dishonest/lossy failure modes with zero false accepts and zero floating point. Live end-to-end Woland bout transcripts remain scoped in OWE-11000.
 
 - [DAG](../dag/derivation_dag.json) · [Derivation](../dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md) · [Lean](../lean4/Reasoning/JointErrorLineage.lean) · [Lean receipt](../dag/derivations/12_reasoning/evidence/lean_receipts/reasoning_joint_error_lineage_verification.json) · [Rust module](../code/rust/src/spine/information/omega_solvers_terms_gate_bench.rs) · [Rust check](../code/rust/src/checks/checks_g07/tests/test_reasoning_m10_gates.rs).
 - Terms: `S0_lean_core_host` (from [OWE-01](#owe-01))

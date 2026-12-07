@@ -1045,9 +1045,6 @@ pub(crate) fn try_resolve_runner(root: &Path, check_rel: &str) -> Result<Option<
     Ok(None)
 }
 
-/// The package name of the kernel crate in `code/rust`.
-pub const KERNEL_PACKAGE: &str = "omega_codex_kernels";
-
 /// The name of the `[[test]]` target of a Cargo manifest whose `path` is `path`.
 pub fn kernel_test_name(manifest: &str, path: &str) -> Option<String> {
     let value = |line: &str, key: &str| -> Option<String> {

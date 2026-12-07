@@ -2,13 +2,6 @@
 use codex_check_common::recorded_path;
 use codex_check_common::{repo_root, sha256_hex};
 use num_traits::{Signed, Zero};
-use omega_codex_kernels::{
-    po::lggr_l1,
-    wdp::{
-        cochains::{d0_matrix, d1_matrix, FiniteComplex},
-        obstruction::{self, DiagnosticClass},
-    },
-};
 use serde_json::Value;
 use std::{
     env, fs,

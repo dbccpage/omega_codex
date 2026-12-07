@@ -1,6 +1,6 @@
 //! Exact rational and cyclotomic-quotient checks for Test 1a (`DER-15000`, `DER-15001`,
 //! `DER-15002`, `OWE-120`), Rust module
-//! `omega_codex_kernels::spine::information::discrete_schrodinger_refinement`.
+//! `spine::information::discrete_schrodinger_refinement`.
 //!
 //! Zero floating point; checked integer arithmetic and exact `BigRational` / `Cyclo4p` /
 //! exact-Sturm rational isolating intervals (`<= 2^{-20}`).
@@ -8,16 +8,6 @@
 use num_bigint::BigInt;
 use num_rational::BigRational;
 use num_traits::{One, Zero};
-use omega_codex_kernels::spine::information::discrete_schrodinger_refinement::{
-    audit_der15000_case, audit_der15001_prime, audit_der15002_first_quadrant,
-    audit_der15002_rational_gap, audit_out_of_band_sampling, audit_shrinking_gap_rational_family,
-    cancellation_gap_bound, cayley1, certify_small_angle_root_p, ck_add_usize, ck_mul_usize,
-    ck_sub_usize, dense_k_n4_mat,
-    fourier_mode_n4, mean_norm_sq, mutant_gapless_cancellation_refused,
-    mutant_omitted_factor_two_fails, mutant_reversed_fourier_sign_fails,
-    mutant_unnormalized_k_violates_unitarity, pow2_bigint, rat_frac, rat_i64, rat_pow, rat_usize,
-    Cyclo4p, GaussMat, GaussRat, RatInterval, Refused,
-};
 
 #[test]
 fn der15000_cayley_time_and_spatial_doubling_and_one_mode() {

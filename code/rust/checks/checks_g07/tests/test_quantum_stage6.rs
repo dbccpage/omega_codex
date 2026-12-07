@@ -1,5 +1,5 @@
 //! Finite checks for Stage 6 (`DER-14600`, `DER-14601`, `DER-14602`, `DER-14603`),
-//! Rust module `omega_codex_kernels::spine::information::quantum_stage6`.
+//! Rust module `spine::information::quantum_stage6`.
 //!
 //! Scope: exact `729`-form integer binary quadratic census and `TwoMoves` `L1`
 //! countermodels (`OWE-10304`, `OWE-15`, `OWE-14`, `DER-13001`), Gaussian-integer
@@ -9,26 +9,6 @@
 //! retractions across Mermin-Peres, GHZ, and Specker (`DER-116`, `DER-14501`),
 //! typed [`Refused`] paths, and zero floats.
 
-use omega_codex_kernels::spine::information::cohomology_stage5::{
-    analyze_graph_cohomology, solve_exact_potential, z2_fixture_four_context_even_control,
-    z2_fixture_ghz, z2_fixture_mermin_peres, z2_fixture_specker_triangle,
-    z2_fixture_three_context_path_control, Z2CechSystem,
-};
-use omega_codex_kernels::spine::information::quantum_stage6::{
-    audit_candidate_readouts, audit_quadratic_path_holonomy, build_quad_diamond_graph,
-    build_quad_middle_graph, build_time_sliced_lattice_graph, check_l1_probe_indep_grid,
-    checked_sym_range_i64, ck_abs_i128, ck_abs_i64, ck_add, ck_add_i128, ck_add_i64, ck_div,
-    ck_div_i128, ck_div_i64, ck_gcd_i64, ck_i128_from_i64, ck_i128_from_usize, ck_i64_from_i128,
-    ck_i64_from_usize, ck_mul, ck_mul_i128, ck_mul_i64, ck_neg_i128, ck_neg_i64, ck_rem,
-    ck_rem_euclid_i128, ck_rem_i128, ck_rem_i64, ck_shl_usize, ck_shr_usize, ck_sub, ck_sub_i128,
-    ck_sub_i64, ck_u32, ck_u8_from_usize, ck_usize_from_i128, ck_usize_from_i64, ck_usize_from_u8,
-    exhaust_classical_retraction_census, hamming_weight_bits, q_coupled_form,
-    replay_l1_pair_two_moves, run_quad_form_729_census, verify_dephase_and_phase_sum_n2_n3,
-    verify_observation_identity_vs_mixing, verify_q_coupled_sq_completion, z2_xor_vec,
-    CandidateReadoutAudit, CandidateReadoutKind, CheckedGaussInt, ClassicalZ2Retraction, GaussMat,
-    IntQuadForm, Refused, MAX_EXHAUSTIVE_RETRACT_CTXS, MAX_GAUSS_MAT_DIM, MAX_GRID_EVAL_BOUND,
-    MAX_QUAD_COEFF_BOUND, MAX_SLICE_STATES, MAX_SLICE_STEPS,
-};
 
 #[test]
 fn der14600_quadratic_form_729_census_and_two_moves_countermodels() {

@@ -3,15 +3,6 @@
 //! Rust signatures take exact types only.
 use std::collections::{BTreeMap, BTreeSet};
 
-use omega_codex_kernels::wdp::chapters::*;
-use omega_codex_kernels::wdp::cochains::complete_graph_cycle_rank;
-use omega_codex_kernels::wdp::core_types::{rat, rint, AuthorityEffect, RefusalCode, Value};
-use omega_codex_kernels::wdp::discrete_gauge_and_topology::*;
-use omega_codex_kernels::wdp::genesis_and_sn::{all_pairs_count, demand_step};
-use omega_codex_kernels::wdp::obstruction::{compute_obstruction_signature, DiagnosticClass};
-use omega_codex_kernels::wdp::quantum_foundations::{pythagorean_phase_unit, pythagorean_power_mod5};
-use omega_codex_kernels::wdp::rejection_and_compression::detect_sharp_horizon_collision;
-use omega_codex_kernels::wdp::witness::{make_witness, verify_witness, Registration};
 
 use super::common::triangle;
 

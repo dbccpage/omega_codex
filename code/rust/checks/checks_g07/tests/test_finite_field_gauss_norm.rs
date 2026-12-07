@@ -2,10 +2,6 @@
 //! (Slice 1 port of GRH `GaussSumModulusOfLattice.gauss_abs`; checks Gram identities in `OWE-3003`,
 //! discharges `OWE-3127`, and covers the prime-power / linear-character portion of `OWE-3123`).
 
-use omega_codex_kernels::spine::information::phase_kernels::finite_field_gauss_norm::{
-    cyclic_group_gauss_norm_and_radical, ExplicitFinField,
-};
-use omega_codex_kernels::spine::information::phase_kernels::ring::{cyclotomic, equals_integer};
 
 #[test]
 fn odd_prime_and_prime_power_fields_mub_and_gauss_norm() {

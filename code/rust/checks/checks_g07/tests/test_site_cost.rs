@@ -1,5 +1,5 @@
 //! Checks for DER-11506 (`PhaseKernels.SiteCost`, Rust module
-//! `omega_codex_kernels::spine::information::phase_kernels::site_cost`).
+//! `spine::information::phase_kernels::site_cost`).
 //!
 //! What is compared with what:
 //! - the potential `v` never changes a row pairing (all `v` at p = 3 and 5, exact counts);
@@ -15,12 +15,6 @@
 //! - the Lean fixtures at p = 3 and the controls: a one-site bump in `alpha`, a drift that is
 //!   not a bijection.
 
-use omega_codex_kernels::spine::information::phase_kernels::place_cost_p5::keeps_mass;
-use omega_codex_kernels::spine::information::phase_kernels::ring::is_zero_prime;
-use omega_codex_kernels::spine::information::phase_kernels::site_cost::{
-    column_census, drift_census, functions, pair_counts, predicted, row_census, shift_invariant,
-    site_table,
-};
 
 fn factorial(n: usize) -> usize {
     (1..=n).product()

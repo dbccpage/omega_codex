@@ -273,7 +273,6 @@ fn write_bound_kernel_fixture(name: &str) -> PathBuf {
     let receipt = obj(vec![
         ("verified", J::Bool(true)),
         ("authority_effect", s("None")),
-        ("crate_name", s("omega_codex_kernels")),
         ("debug_tests_passed", J::Bool(true)),
         ("release_tests_passed", J::Bool(true)),
         ("file_sha256", obj(sha_entries)),
@@ -285,7 +284,7 @@ fn write_bound_kernel_fixture(name: &str) -> PathBuf {
 }
 
 #[test]
-fn rust_mechanization_positive_control_accepts_all_8_bound_files() {
+fn rust_mechanization_positive_control_accepts_all_bound_files() {
     let root = write_bound_kernel_fixture("pos");
     let info = match verify_rust_mechanization(
         &root,
@@ -306,7 +305,6 @@ fn rust_mechanization_positive_control_accepts_all_8_bound_files() {
 #[test]
 fn rust_mechanization_negative_controls_detect_single_file_mutation() {
     for (idx, target) in [
-        "code/rust/core/omega_codex_kernels/Cargo.toml",
         "code/rust/Cargo.toml",
         "code/rust/Cargo.lock",
     ]

@@ -1,5 +1,4 @@
 //! Host-rule checks for C32–C34, including the out-of-model witness.
-use omega_codex_kernels::lggr_recovery::batch01::host::{Decision, Space};
 
 #[test]
 fn c32_in_model_never_false_accepts_or_rejects() {

@@ -156,7 +156,7 @@ pub enum GateDecision<Q, A> {
 /// types (such as floating-point wrappers) cannot satisfy the finite table boundary:
 ///
 /// ```compile_fail
-/// use omega_codex_kernels::spine::information::engine_obstruction_gate::decide_table;
+/// use spine::information::engine_obstruction_gate::decide_table;
 /// #[derive(Clone, PartialEq)]
 /// struct PartialOnly(u8);
 /// let _ = decide_table(&[PartialOnly(0)], &[0u8]);

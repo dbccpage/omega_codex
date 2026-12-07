@@ -1,5 +1,5 @@
 //! Checks for DER-11504 (`PhaseKernels.HbarTurnQuantum`, Rust module
-//! `omega_codex_kernels::spine::information::phase_kernels::hbar_turn_quantum`).
+//! `spine::information::phase_kernels::hbar_turn_quantum`).
 //!
 //! What is compared with what:
 //! - exact mass keeping in `Z[zeta_M]` (reduction modulo `Phi_M`) against the arithmetic test
@@ -10,10 +10,6 @@
 //! - control: at N = 5, `A = 1` and `A = 2` both keep mass with denominator 5 and give
 //!   different readouts, so the coefficient phase is not forced.
 
-use omega_codex_kernels::spine::information::phase_kernels::hbar_turn_quantum::{
-    least_units, mass_keeping, orth, readout, well_defined,
-};
-use omega_codex_kernels::spine::information::phase_kernels::ring::{cyclotomic, gcd};
 
 #[test]
 fn cyclotomic_sanity() {

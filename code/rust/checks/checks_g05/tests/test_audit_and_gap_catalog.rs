@@ -129,7 +129,7 @@ fn audit_structure_and_hygiene_controls() {
 fn unit_reference_rules_for_python_and_rust_oracles() {
     let tmp = checks_g05::claim_scope_receipts::TempDir::new("unitref").unwrap();
     let root = tmp.path();
-    std::fs::write(root.join("u.rs"), "use omega_codex_kernels::wdp_standalone_calculi::*;\nuse k::wdp::obstruction;\n").unwrap();
+    std::fs::write(root.join("u.rs"), "use wdp_standalone_calculi::*;\nuse k::wdp::obstruction;\n").unwrap();
     std::fs::write(root.join("u.py"), "from wdp.standalone_calculi import x\nimport wdp.obstruction\n").unwrap();
     let refs = |unit: &str, oracle: &str| audit::unit_test_references_oracle(unit, oracle, root);
     assert!(refs("u.rs", "code/rust/wdp_standalone_calculi/witnessed_reasoning.rs"));

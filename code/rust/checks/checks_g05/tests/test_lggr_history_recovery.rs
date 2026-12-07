@@ -1,7 +1,6 @@
 //! C06-C10: real Lean replay, source/canonical runtime parity and original fixtures.
 use codex_check_common::recorded_path;
 use codex_check_common::{repo_root, sha256_hex};
-use omega_codex_kernels::spine::succession::lggr_history as target;
 use serde_json::{json, Value};
 use std::{
     env, fs,

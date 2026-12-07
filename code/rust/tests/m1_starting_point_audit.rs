@@ -11,21 +11,6 @@ use std::sync::atomic::{AtomicU64, Ordering};
 
 use num_bigint::BigInt;
 use num_traits::{Signed, Zero};
-use omega_codex_kernels::{
-    po::receipts::{parse_json as po_parse_json, verify_lean_receipt_file, Json, FORBIDDEN_AXIOMS},
-    wdp::{
-        chapters::{check_exact_path_independence, duration_sum},
-        clock_comparison::{closed_comparison_sum, MatchedReadouts},
-        cochains::{check_nilpotence_d1_d0, d0_matrix, d1_matrix, FiniteComplex},
-        digest::sha256_hex as kernel_sha256_hex,
-        linalg::{matmul, nullspace, rank},
-        obstruction::{compute_obstruction_signature, verify_quotient_certificate, DiagnosticClass},
-        rat, rint,
-        witness::{make_witness, verify_witness, Registration},
-        Matrix, Outcome, Rat, RefusalCode, Refused, Value,
-    },
-    DirectedEdge, ExactRat, FiniteComplex2D, OrientedTriangle,
-};
 
 fn repo_root() -> PathBuf {
     Path::new(env!("CARGO_MANIFEST_DIR"))
@@ -925,7 +910,7 @@ fn dual_sha256_hex(data: &[u8]) -> Outcome<String> {
     Ok(d_ind)
 }
 
-/// Strict exact RFC 8259 JSON parser into `omega_codex_kernels::wdp::Value` (integers, bools, nulls,
+/// Strict exact RFC 8259 JSON parser into `wdp::Value` (integers, bools, nulls,
 /// strings, arrays, objects; refuses floats, leading-zero integers, duplicate object keys, lone
 /// UTF-16 surrogates, excessive nesting, and malformed syntax with `RefusalCode::InvalidInput`).
 struct JsonParser<'a> {

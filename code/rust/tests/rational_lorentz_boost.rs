@@ -1,7 +1,6 @@
 //! Exact rational checks for the 3/5 Lorentz boost and the two clock histories.
 
 use num_traits::Signed;
-use omega_codex_kernels::wdp::{chapters::duration_sum, rat, rint, Rat};
 
 type Coordinates = (Rat, Rat);
 

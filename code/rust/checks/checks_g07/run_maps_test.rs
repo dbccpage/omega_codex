@@ -1,12 +1,11 @@
 //! DER-12200: the first execution of the Milestone 2 maps test on the Z/n family.
 //!
-//! Builds the packet `omega_codex_kernels::presentation::maps_test::zmod_packet`, runs the
+//! Builds the packet `presentation::maps_test::zmod_packet`, runs the
 //! checker on every claim and writes the receipt: the domain and bound, the terms, the
 //! counts by expectation and outcome, every disagreement, and the retained counterexamples.
 //! The receipt in the repository is compared byte for byte with a fresh run by
 //! `tests/test_maps_test.rs`.
 
-use omega_codex_kernels::presentation::maps_test::{run, zmod_packet, ClaimKind, Expect, Outcome, Packet, Witness};
 use serde_json::{json, Value};
 use std::collections::BTreeMap;
 
@@ -124,7 +123,7 @@ pub fn receipt_for(packet: &Packet) -> Result<Value, String> {
     Ok(json!({
         "node": "DER-12200",
         "lean_module": "OmegaCodex.ReadoutDescent",
-        "checker": "omega_codex_kernels::presentation::maps_test",
+        "checker": "presentation::maps_test",
         "family": packet.family,
         "domain": {"n_max": N_MAX, "exists_search_n_max": EXISTS_MAX, "budget_per_claim_lookups": packet.budget_per_claim},
         "terms": packet.terms,
@@ -172,7 +171,6 @@ pub const HIST_RECEIPT: &str = "dag/derivations/06_wdp/maps_test/evidence/histog
 pub const HIST_L_MAX: u64 = 50;
 
 pub fn hist_receipt() -> Value {
-    use omega_codex_kernels::presentation::maps_test::histogram_packet;
     let packet = histogram_packet(HIST_L_MAX, BUDGET);
     let reports = run(&packet).expect("the histogram packet validates");
     let mut counts: BTreeMap<String, u64> = BTreeMap::new();
@@ -202,7 +200,7 @@ pub fn hist_receipt() -> Value {
                         let f = &packet.maps[match c.kind { ClaimKind::Descent { map } => map, _ => unreachable!() }];
                         let p = c.params["p"] as usize;
                         let k = c.params["k"];
-                        let hs = omega_codex_kernels::presentation::maps_test::histograms(p, k);
+                        let hs = presentation::maps_test::histograms(p, k);
                         flat_refuted.push(json!(format!("{}: {:?} and {:?} share report {}", c.id, hs[*x], hs[*y], f.table[*x])));
                     }
                 }
@@ -218,7 +216,7 @@ pub fn hist_receipt() -> Value {
         "node": "DER-12201",
         "run": "003",
         "lean_module": "OmegaCodex.HistogramDescent",
-        "checker": "omega_codex_kernels::presentation::maps_test",
+        "checker": "presentation::maps_test",
         "family": packet.family,
         "domain": {"phases_and_count_bound": [[3, 4], [5, 3], [7, 2]], "primes_below": HIST_L_MAX, "budget_per_claim_lookups": packet.budget_per_claim},
         "terms": packet.terms,
@@ -240,7 +238,6 @@ pub const EXISTS_RECEIPT: &str = "dag/derivations/06_wdp/maps_test/evidence/zmod
 pub const EXISTS_N_MAX: usize = 24;
 
 pub fn exists_receipt() -> Value {
-    use omega_codex_kernels::presentation::maps_test::zmod_exists_packet;
     let packet = zmod_exists_packet(EXISTS_N_MAX, BUDGET);
     let reports = run(&packet).expect("the existence packet validates");
     let mut counts: BTreeMap<String, u64> = BTreeMap::new();
@@ -281,7 +278,7 @@ pub fn exists_receipt() -> Value {
         "run": "004",
         "lean_module": "OmegaCodex.ReadoutDescent",
         "lean_theorem": "compression_exists_iff_general",
-        "checker": "omega_codex_kernels::presentation::maps_test",
+        "checker": "presentation::maps_test",
         "family": packet.family,
         "domain": {"n_max": EXISTS_N_MAX, "budget_per_claim_lookups": packet.budget_per_claim},
         "terms": packet.terms,

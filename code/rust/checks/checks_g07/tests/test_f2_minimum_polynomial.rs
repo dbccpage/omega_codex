@@ -2,7 +2,6 @@
 use codex_check_common::recorded_path;
 use checks_g09::lean_mutation::{Compiled, TempDir, run_captured};
 use codex_check_common::{repo_root, sha256_hex};
-use omega_codex_kernels::spine::information::ordered_field_calculus::comparison_text;
 use std::{env, fs, path::Path, process::Command, time::Duration};
 
 const DIR: &str = "dag/derivations/09_information/f2_minimum_polynomial";

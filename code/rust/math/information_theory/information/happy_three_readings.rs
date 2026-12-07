@@ -118,7 +118,7 @@ pub fn ck_bit(q: usize) -> Result<u128, CutRefused> {
 /// Direct struct literal construction is rejected because `num` and `den` are private:
 ///
 /// ```compile_fail
-/// use omega_codex_kernels::spine::information::happy_three_readings::CheckedRat;
+/// use spine::information::happy_three_readings::CheckedRat;
 /// let _unreduced = CheckedRat { num: 2, den: 4 };
 /// ```
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]

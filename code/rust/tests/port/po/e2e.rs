@@ -7,17 +7,6 @@ use std::collections::BTreeMap;
 use num_bigint::BigUint;
 use num_traits::{Signed, Zero};
 
-use omega_codex_kernels::po::caqd::{adapt_cluster_partition, trapezoidal_defect_bound};
-use omega_codex_kernels::po::core_types::{q, qr, qv};
-use omega_codex_kernels::po::covering_edge::{
-    compute_operator_cocycle_bianchi, evaluate_prime002_budget, CurvatureCochain, FinitePoset,
-};
-use omega_codex_kernels::po::dual_certifier::{
-    classify_diagnostic_trichotomy, solve_projection_obstruction, verify_dual_witness_certificate,
-    DiagnosticTrichotomy,
-};
-use omega_codex_kernels::po::relational_spacetime::RelationalSpacetimeComplex;
-use omega_codex_kernels::po::simplicial::SimplicialComplex;
 
 use super::unit::cluster;
 

@@ -3,7 +3,7 @@
 //!
 //! Every stored `expected` block is recomputed from the fixture's admitted states,
 //! evidence, response, authority and obligations by the kernel functions of
-//! `omega_codex_kernels::spine::information::accountability` (the mirror of
+//! `spine::information::accountability` (the mirror of
 //! `fm/lean/WitnessedDifference/AccountabilityInstances.lean`) and compared whole. The
 //! negative controls then plant one wrong entry at a time in a copy of the file and
 //! require the comparison to fail, so the comparison is known to be able to fail.
@@ -12,10 +12,6 @@
 //! specification, and authority is compared as supplied labels only.
 
 use codex_check_common::read_json;
-use omega_codex_kernels::spine::information::accountability::{
-    class_verdict, correct_response, handoff, terminal, Authority, Block, HandoffFault, Owed, Resolution, Response,
-    Terminal, Verdict,
-};
 use serde_json::{json, Value};
 
 const FILE: &str = "dag/derivations/integration/accountability_fixtures.json";

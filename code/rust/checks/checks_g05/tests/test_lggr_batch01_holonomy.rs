@@ -1,6 +1,3 @@
-use omega_codex_kernels::lggr_recovery::batch01::holonomy::{
-    abs_i64, closed_walk_sums_to_zero, coboundary, sum, within_tolerances,
-};
 
 #[test]
 fn closed_walk_cancels_and_a_broken_return_does_not() {

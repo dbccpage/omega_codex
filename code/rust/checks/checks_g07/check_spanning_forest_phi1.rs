@@ -1,5 +1,5 @@
 //! Exact finite check: a spanning-forest oracle for Phi_1 against the repository's own
-//! exact solver `omega_codex_kernels::wdp::exact_quotient_l1`, on seeded small weighted
+//! exact solver `wdp::exact_quotient_l1`, on seeded small weighted
 //! graphs.
 //!
 //! Phi_1(c) = min over potentials s of D(s) = sum_e w_e |c_e - (s(v) - s(u))| for claims c
@@ -51,7 +51,7 @@
 //! anything about the idempotent projection P_S of the source (not carried). DAG node
 //! DER-51 (fm/lean/Math/WitnessedDifference/Obstruction.lean).
 //!
-//! The reference solver is `omega_codex_kernels::wdp::exact_quotient_l1`.
+//! The reference solver is `wdp::exact_quotient_l1`.
 //!
 //! AuthorityEffect: None; finite rational check.
 
@@ -285,7 +285,6 @@ mod with_reference {
     use super::*;
     use crate::check_complexity_small_instances::pyrandom::{PyRandom, P_0_5, P_0_6};
     use crate::pyjson::{obj, Style, J};
-    use omega_codex_kernels::wdp::{exact_quotient_l1, verify_quotient_certificate, FiniteComplex, QuotientCertificate};
 
     pub struct Differential {
         pub value: Rat,

@@ -4472,7 +4472,7 @@ pub fn verify_hadamard_ccz_and_deg2_dichotomy(
 }
 
 // ============================================================================
-// 6. Focused Unit Tests (`omega_codex_kernels::spine::signed_tensor_crossing`)
+// 6. Focused Unit Tests (`spine::signed_tensor_crossing`)
 // ============================================================================
 
 #[cfg(test)]

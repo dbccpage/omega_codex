@@ -1,5 +1,5 @@
 //! Checks for DER-11503 (`PhaseKernels.RootOrderForced`, Rust module
-//! `omega_codex_kernels::spine::information::phase_kernels::root_order_forced`).
+//! `spine::information::phase_kernels::root_order_forced`).
 //!
 //! What is compared with what:
 //! - cyclotomic polynomials by exact division against known values;
@@ -12,8 +12,6 @@
 //!
 //! The Lean module decides the small censuses by `decide`; this file runs the larger ranges.
 
-use omega_codex_kernels::spine::information::phase_kernels::ring::{cyclotomic, vanishes};
-use omega_codex_kernels::spine::information::phase_kernels::root_order_forced::{census, mass_keep, self_compose};
 
 #[test]
 fn cyclotomic_sanity() {

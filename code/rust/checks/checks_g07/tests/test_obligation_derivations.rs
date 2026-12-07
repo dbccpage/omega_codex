@@ -2,10 +2,6 @@
 
 mod forest_repair {
     use num_bigint::BigInt;
-    use omega_codex_kernels::spine::information::forest_repair::*;
-    use omega_codex_kernels::spine::information::repair_pieces::{
-        diamond, figure_eight, max_piece, pieces, theta, words, Graph,
-    };
 
     #[test]
     fn forests_and_dual_pieces_agree() {
@@ -44,10 +40,6 @@ mod forest_repair {
 mod rational_circuit {
     use num_rational::BigRational;
     use num_traits::{One, Zero};
-    use omega_codex_kernels::spine::information::phase_kernels::qi_matrix_cayley::{
-        qi_from_i64, qi_zero, QiMat,
-    };
-    use omega_codex_kernels::spine::information::rational_circuit::*;
     #[test]
     fn entangled_readout_and_error_budget() {
         let mut state = vec![qi_zero(); 4];
@@ -90,11 +82,6 @@ mod rational_circuit {
 }
 
 mod place_orbits {
-    use omega_codex_kernels::spine::information::phase_kernels::{
-        place_cost_p5::{keeps_mass, self_composes, square_counts, Table},
-        place_orbits::{representative, visit_representatives},
-        ring::{eq_prime, is_zero_prime, rotate},
-    };
     use std::collections::BTreeSet;
 
     #[test]

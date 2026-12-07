@@ -1,6 +1,3 @@
-use omega_codex_kernels::{
-    DirectedEdge, DualCirculationWitness, ExactRat, FiniteComplex2D, OrientedTriangle,
-};
 use std::collections::BTreeMap;
 
 #[test]

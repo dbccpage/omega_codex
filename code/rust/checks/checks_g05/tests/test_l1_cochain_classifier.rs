@@ -9,8 +9,6 @@
 use checks_g05::cycle_balance_phi1::{q, qf, qmat, qvec, QMat, Q};
 use checks_g05::l1_cochain_classifier as m;
 use num_traits::{One, Signed, Zero};
-use omega_codex_kernels::wdp::cochains::FiniteComplex;
-use omega_codex_kernels::wdp::obstruction::exact_quotient_l1;
 use std::process::Command;
 
 const BIN: &str = env!("CARGO_BIN_EXE_check_l1_cochain_classifier");
@@ -259,7 +257,7 @@ fn every_single_entry_move_of_the_k9_dual_is_refused() {
 }
 
 /// Cross-check against the solver that produced the certificate literals (now the ported
-/// kernel `omega_codex_kernels::wdp`). It is independent of the checker in the module,
+/// kernel `wdp`). It is independent of the checker in the module,
 /// not of the literals; the check that does not depend on any solver is weak duality in
 /// `verify_l1_certificate`.
 #[test]

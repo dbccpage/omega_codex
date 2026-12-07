@@ -6,9 +6,6 @@
 //! Lean laws: tags, duplicates and relays of bound reports change nothing, and
 //! the count is at most the number of bound reports.
 
-use omega_codex_kernels::spine::information::observation_identity::{
-    bind, bound_count, two_witnesses, witness_count, Report, Unbound,
-};
 
 fn rep(tag: &str, predicate: &str, span: Option<(u64, u64)>, lineage: &[&str]) -> Report {
     Report {

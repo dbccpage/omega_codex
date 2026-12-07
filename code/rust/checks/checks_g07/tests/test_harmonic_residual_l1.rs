@@ -1,5 +1,5 @@
 //! Checks for DER-11020 (`WitnessedDifference.HarmonicResidualL1`, Rust module
-//! `omega_codex_kernels::spine::information::harmonic_residual_l1`). Discharges OWE-3464.
+//! `spine::information::harmonic_residual_l1`). Discharges OWE-3464.
 //!
 //! What is compared with what, for every scale `c` in `-3..=3`:
 //! - on the 3-cycle with claim `(3c, 0, 0)`: the least cost found by search over a box of
@@ -14,9 +14,6 @@
 //! The search covers potentials with entries in `-13..=13`; the Lean module carries every
 //! integer potential.
 
-use omega_codex_kernels::spine::information::harmonic_residual_l1::{
-    balanced, balanced_residuals_in_box, cost, least_cost_in_box, residual, triangle, two_triangles,
-};
 
 const BOUND: i64 = 13;
 

@@ -1,5 +1,4 @@
 //! Independent checks for the batch-01 history arithmetic, plus rejected mutations.
-use omega_codex_kernels::lggr_recovery::batch01::histories as h;
 
 #[test]
 fn telescope_matches_endpoint_on_a_box() {

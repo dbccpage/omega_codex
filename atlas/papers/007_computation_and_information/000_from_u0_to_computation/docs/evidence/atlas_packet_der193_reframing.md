@@ -17,7 +17,7 @@
 3. **Depth-2 Graph & `missing_evidence_warnings` (`12` warnings)**:
    - Direct edges on `DER-193`: `OWE-01 --[supplies_terms]--> DER-193` and `DER-01 --[extends_to]--> DER-193` (`fm/lean/PrimitiveDifference.lean:L1–L189`).
    - Raw `dag/derivation_dag.json` entries for `DER-193`, `DER-12901`, and `DER-9800` retain legacy `code/rust/src/checks/...` paths (`U0C-31`), relocated in-tree to `code/rust/checks/checks_g02/bin/check_primitive_difference.rs`, `code/rust/checks/checks_g07/tests/test_complexity_small_instances.rs`, and `code/rust/checks/checks_g09/tests/test_signed_sum_count_mutations.rs`.
-   - `DER-44983`, `DER-44988`, `DER-44990`, `DER-44991`, and `DER-44992` carry verified Lean `4.33.0` receipts without registered Rust checks in `dag/derivation_dag.json`; M3 adds sovereign Rust coverage in `omega_codex_kernels::spine::signed_tensor_crossing`, `checks_g07`, and `checks_g09`.
+   - `DER-44983`, `DER-44988`, `DER-44990`, `DER-44991`, and `DER-44992` carry verified Lean `4.33.0` receipts without registered Rust checks in `dag/derivation_dag.json`; M3 adds sovereign Rust coverage in `spine::signed_tensor_crossing`, `checks_g07`, and `checks_g09`.
 
 ---
 

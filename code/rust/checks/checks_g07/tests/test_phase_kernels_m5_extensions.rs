@@ -3,22 +3,6 @@
 //! `QiMatrixCayley`, and `ClassicalBranchResidual`.
 
 use num_traits::Zero;
-use omega_codex_kernels::spine::information::phase_kernels::classical_branch_residual::{
-    discrete_laplacian, gauss_series, local_dirichlet, qi_real, rat_frac, rat_i64,
-    stationary_schrod_residual, TruncSeriesQi,
-};
-use omega_codex_kernels::spine::information::phase_kernels::destination_cost::exhaustive_dest_equivalence;
-use omega_codex_kernels::spine::information::phase_kernels::place_quadratic_calculus::{
-    check_place_quad_instance, predicted_place_quad,
-};
-use omega_codex_kernels::spine::information::phase_kernels::qi_matrix_cayley::{
-    euler_step, qi_from_i64, qi_is_zero, vec_norm_sq, QiMat,
-};
-use omega_codex_kernels::spine::information::phase_kernels::root_order_all_moduli::{
-    anchored_costs, n2_self_compose_diag_vanishes, n4_even_rival_cost, predicted_n2,
-    shift_cost_keeps_mass, strip_prime,
-};
-use omega_codex_kernels::spine::information::phase_kernels::site_cost::functions;
 
 #[test]
 fn root_order_all_moduli_n2_odd_primes_and_n4_even_rival() {

@@ -46,9 +46,9 @@
     "rust": {
       "path": "code/rust/presentation/observers/kernels.rs",
       "symbols": [
-        {"name": "omega_codex_kernels::presentation::observers::kernels::decide_from_section", "line": 273},
-        {"name": "omega_codex_kernels::presentation::observers::kernels::factors_through", "line": 247},
-        {"name": "omega_codex_kernels::presentation::observers::kernels::mixed_fiber", "line": 258}
+        {"name": "presentation::observers::kernels::decide_from_section", "line": 273},
+        {"name": "presentation::observers::kernels::factors_through", "line": 247},
+        {"name": "presentation::observers::kernels::mixed_fiber", "line": 258}
       ],
       "sha256": "47b8495522f84b18f01269b39dc70085fa35750100b3e3fa99cd3abfc8c982b3"
     },
@@ -61,7 +61,6 @@
       "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_factorization_authorization_boundary_verification.json",
       "governance/lean4/ProjectionObstruction/Factorization/AuthorizationBoundary.contract.score.yaml",
       "governance/rust/records/src/presentation/observers/kernels.rs/record.contract.score.yaml",
-      "code/rust/core/omega_codex_kernels/Cargo.toml",
       "code/rust/tests/presentation/observers.rs"
     ]
   }

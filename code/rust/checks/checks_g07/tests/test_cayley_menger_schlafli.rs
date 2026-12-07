@@ -3,13 +3,6 @@
 
 use num_bigint::BigInt;
 use num_traits::{One, Signed, Zero};
-use omega_codex_kernels::spine::information::cayley_menger_schlafli::{
-    audit_closed_surface_gauss_bonnet, audit_flat_torus_cap, audit_hemisphere_net,
-    audit_schwarz_lantern, audit_stellar_regge_hessian, det_checked, evaluate_schlafli,
-    leading_minors_checked, mat_inv, q_int, q_ratio, quad_ext_contains_sqrt, sqrt_interval,
-    verify_lifted_triangle_identity, verify_schlafli_bridge_geometric_laws, GeoRefused, QuadExt,
-    RatInterval, SqLinkTable, Q,
-};
 use std::collections::BTreeMap;
 
 fn make_sym_table(dim: usize, upper: &[(usize, usize, Q)]) -> SqLinkTable {

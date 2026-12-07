@@ -15,28 +15,6 @@
 use num_bigint::BigInt;
 use num_rational::BigRational;
 
-use omega_codex_kernels::wdp_genesis_bridges::adapter_completeness::unique_factorization_iff;
-use omega_codex_kernels::wdp_genesis_bridges::admission_count::every_step_mass_monotone;
-use omega_codex_kernels::wdp_genesis_bridges::character_quotient::{
-    annihilator_mod, double_annihilator_mod, subgroup_le_double_annihilator,
-};
-use omega_codex_kernels::wdp_genesis_bridges::context_floor::mask_plugs_to_tuple;
-use omega_codex_kernels::wdp_genesis_bridges::foundational_bridges::inscription_distinct_marks_apart;
-use omega_codex_kernels::wdp_genesis_bridges::guarded_chain::add_vec_sub_vec_cancel;
-use omega_codex_kernels::wdp_genesis_bridges::legacy_adapters::repair_invariance_annihilation;
-use omega_codex_kernels::wdp_genesis_bridges::local_observation::blind_observer_collision;
-use omega_codex_kernels::wdp_genesis_bridges::observer_future_compression::rational_rank;
-use omega_codex_kernels::wdp_genesis_bridges::original_observer::history_update_append;
-use omega_codex_kernels::wdp_genesis_bridges::policy_adapter::infimum_reindex_iff;
-use omega_codex_kernels::wdp_genesis_bridges::presentation_completion::relative_control_fiber_constant;
-use omega_codex_kernels::wdp_genesis_bridges::presentation_duality::character_lipschitz_bound;
-use omega_codex_kernels::wdp_genesis_bridges::primitive_floor::endpoints_apart;
-use omega_codex_kernels::wdp_genesis_bridges::proposal_admission::factorization_iff_fiber_constancy;
-use omega_codex_kernels::wdp_genesis_bridges::refinement_factorization::factorization_requires_kernel;
-use omega_codex_kernels::wdp_genesis_bridges::schedule_topology::prefix_safe_schedule;
-use omega_codex_kernels::wdp_genesis_bridges::self_reference::linked_report_available;
-use omega_codex_kernels::wdp_genesis_bridges::source25_transport::verify_source25_transport;
-use omega_codex_kernels::wdp_genesis_bridges::*;
 
 fn q(n: i64, d: i64) -> BigRational {
     BigRational::new(BigInt::from(n), BigInt::from(d))

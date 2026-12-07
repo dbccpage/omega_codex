@@ -1,5 +1,4 @@
 //! Fixtures from code/python/tests/conftest.py.
-use omega_codex_kernels::wdp::cochains::FiniteComplex;
 
 pub fn triangle() -> FiniteComplex {
     FiniteComplex::new(vec![0, 1, 2], vec![(0, 1), (1, 2), (0, 2)]).with_faces(vec![(0, 1, 2)])

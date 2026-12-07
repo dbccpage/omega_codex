@@ -1,7 +1,3 @@
-use omega_codex_kernels::{
-    replay_admission_ledger, DirectedEdge, ExactRat, FiniteComplex2D,
-    FourStateTable, LedgerEvent, OrientedTriangle, PrimeTriadResidue,
-};
 
 #[test]
 fn test_exact_rat_reduction_and_arithmetic() {

@@ -1,8 +1,5 @@
 //! Independent oracle for OWE-9010. Enumerate equality partitions of record,
 //! query, later report and summary, including the empty carrier.
-use omega_codex_kernels::spine::information::sequential_retention::{
-    adequate, jointly_determined, least_universal_summary, State,
-};
 
 fn partitions(n: usize) -> Vec<Vec<u32>> {
     let mut rows = vec![Vec::new()];

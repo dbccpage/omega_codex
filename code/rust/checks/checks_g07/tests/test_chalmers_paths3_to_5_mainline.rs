@@ -1,10 +1,10 @@
 //! Exact zero-float mainline integration replay for Chalmers Unification Paths 3–5:
 //! - Path 3 (`DER-16576`): `fm/lean/WitnessedDifference/CechToHolonomyBridge.lean` +
-//!   `omega_codex_kernels::spine::information::cech_to_holonomy_bridge`.
+//!   `spine::information::cech_to_holonomy_bridge`.
 //! - Path 4 (`DER-16577`): `fm/lean/WitnessedDifference/DyadicEncounterHandover.lean` +
-//!   `omega_codex_kernels::spine::information::dyadic_encounter_handover`.
+//!   `spine::information::dyadic_encounter_handover`.
 //! - Path 5 (`DER-16578`): `fm/lean/WitnessedDifference/ReggeRenormalizationGate.lean` +
-//!   `omega_codex_kernels::spine::information::regge_renormalization_gate` +
+//!   `spine::information::regge_renormalization_gate` +
 //!   `omega_general_relativity::exact_regge::refinement::freudenthal_refine_16`.
 //!
 //! Holds on declared `terms` (`Terms`, `supplies_terms`, `holds_on`); does not assert
@@ -14,22 +14,6 @@ use codex_check_common::repo_root;
 use num_bigint::BigInt;
 use num_rational::BigRational;
 use num_traits::Zero;
-use omega_codex_kernels::spine::information::cech_to_holonomy_bridge::{
-    c5_mixed_reference_entries, c5_regions, c5_report, c5_stabilizer_expectation,
-    c5_stabilizer_raw, ch07_canonical_19_sectors, closed_loop_p_plus_num4, evaluate_ch07_sectors,
-    q, regauge_prepared, verify_c5_cech_obstruction, verify_ch07_19_sector_triangle,
-    verify_tidal_1296_and_no_z2_hom, C5State, PhaseMu4, PlaquetteConn, QSqrt2,
-    Refused as BridgeRefused, S3,
-};
-use omega_codex_kernels::spine::information::dyadic_encounter_handover::{
-    audit_dyadic_handover, check_no_signalling_2x2, coin_table_2x2,
-    hostile_drop_survives_nt_bijection_witness, o_coord, q_pub, sig_table_2x2, CANONICAL_SHEET,
-    MISMATCHED_SHEET, Refused as HandoverRefused,
-};
-use omega_codex_kernels::spine::information::regge_renormalization_gate::{
-    dyadic_ricci_recovered, irregular_deficit_per_area, shape_regularity_negative_controls,
-    tri_sq_holonomy_gate, Refused as RenormRefused, TriSqState,
-};
 use omega_general_relativity::exact_regge::refinement::freudenthal_refine_16;
 
 fn strip_lean_comments(src: &str) -> String {

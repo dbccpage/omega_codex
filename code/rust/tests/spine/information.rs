@@ -6,8 +6,6 @@
 #![allow(dead_code, unused_imports)]
 
 // Crate-root names that some mirror files reach through `crate::`.
-pub use omega_codex_kernels::{gcd_u128, ExactRat};
-pub use omega_codex_kernels::information_theory as spine;
 
 #[path = "../../math/information_theory/information"]
 mod information {

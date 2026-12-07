@@ -3,7 +3,6 @@ use std::sync::atomic::{AtomicBool, AtomicUsize, Ordering};
 use std::sync::Mutex;
 use std::time::Instant;
 
-use omega_codex_kernels::presentation::observers::behavioral::Moore;
 use serde_json::{json, Value};
 
 struct CountingAlloc;

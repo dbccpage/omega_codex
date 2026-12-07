@@ -7,10 +7,6 @@
 //! `<node>_mutation_*` shows that a deliberately wrong variant of a check
 //! fails. Passing is evidence on the enumerated cases only.
 
-use omega_codex_kernels::spine::floor::{
-    der_03, der_102, der_331, der_333, der_335, der_86, der_87, homs, is_hom, is_initial_up_to, is_injective, maps,
-    primitive_terms_floor as paf, tfq_0453, tfq_0537, Ptd, Rel,
-};
 
 /// All relations on carriers of `lo..=hi` points.
 fn rels(lo: usize, hi: usize) -> Vec<Rel> {

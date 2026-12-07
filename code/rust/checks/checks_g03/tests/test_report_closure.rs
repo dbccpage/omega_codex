@@ -2,9 +2,6 @@
 //! integers against `fm/lean/Math/Reasoning/ReportClosure.lean`, with the `n - |q(X)|`
 //! refinement bound checked exhaustively and its sharpness on indicators.
 
-use omega_codex_kernels::spine::information::report_closure::{
-    closure_check, image_size, refine, ClosureRefusal, ReportLengthMismatch, Residue,
-};
 
 #[test]
 fn lean_fixtures() {

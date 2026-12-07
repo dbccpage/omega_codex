@@ -1,14 +1,6 @@
 //! Integration checks for Milestone 8 (`DER-12802`, `FibreSizeInvariance`)
 //! and Milestone 9 (`DER-12910`, `PhiOneDichotomyFixtures`).
 
-use omega_codex_kernels::spine::information::fibre_size_invariance::{
-    collision_pairs, conjugate_readout, fibre_size, invert_permutation, max_fibre_size,
-};
-use omega_codex_kernels::spine::information::phi_one_dichotomy_fixtures::{
-    brute_force_k4_integer_potential, check_k4_totally_unimodular_3x3,
-    check_zero_gap_certificate, coboundary_residual, folded_non_unimodular_gap,
-    k4_reduced_coboundary, l1_norm_rat, rat_i64,
-};
 
 #[test]
 fn reversible_steps_preserve_report_fibres_while_merge_inflates_collisions() {
@@ -89,7 +81,7 @@ fn phi_one_dichotomy_k4_unimodularity_certificate_vs_search_and_folded_gap() {
     );
     assert!(std::panic::catch_unwind(|| folded_non_unimodular_gap(-1)).is_err());
     assert!(std::panic::catch_unwind(|| {
-        omega_codex_kernels::spine::information::phi_one_dichotomy_fixtures::det3_i64([
+        spine::information::phi_one_dichotomy_fixtures::det3_i64([
             [i64::MAX, 0, 0],
             [0, 2, 0],
             [0, 0, 1],

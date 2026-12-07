@@ -1,5 +1,5 @@
 //! Finite checks for Stage 10 (`DER-14900` and `DER-14901`),
-//! Rust module `omega_codex_kernels::spine::own_language_stage10`.
+//! Rust module `spine::own_language_stage10`.
 //!
 //! Scope: exact integer replay of the Held-Out-Hash-Bound Self-Update
 //! Adoption Gate (`DER-14900`), chain transitivity, contract bridge, all five
@@ -12,22 +12,6 @@
 
 use std::collections::BTreeSet;
 
-use omega_codex_kernels::spine::own_language::{check as own_check, Rules, Word};
-use omega_codex_kernels::spine::own_language_stage10::{
-    active_count, adopt_chain_bool, adopt_update_bool, all_marks_ok, check_via_checker_rules,
-    checker_rules, ck_add_u32, ck_add_u64, ck_add_usize, ck_div_u64, ck_div_usize, ck_mul_u64,
-    ck_mul_usize, ck_sub_u32, ck_sub_u64, ck_sub_usize, ck_u32_from_usize, ck_u64_from_usize,
-    ck_usize_from_u32, ck_usize_from_u64, encode_checker_word, encode_nat, encode_rules,
-    encode_word, evaluate_self_update_chain, evaluate_self_update_gate, execute_checker_zipper,
-    held_out_disjoint_bool, replay_checker_steps_full, run_adoption_grid_256_census,
-    run_diagonal_16_census, run_exhaustive_small_parity_census, stage10_positive_chain,
-    step_word_once, unverified_elevation_count, valid_snapshot_bool, BatchOutcomeKindStage10,
-    ClaimRecordStage10, ClaimStatusStage10, HeldOutEvalRecordStage10,
-    HeldOutPartitionStage10, Mark, RuleLookupTable, Stage10RefusalKind, TwoStateEvalTable,
-    ALL_ACTIVE_MARKS, ALL_LEFT_ACTIVE_MARKS, ALL_PASSIVE_MARKS, ALL_RIGHT_ACTIVE_MARKS,
-    CHECKER_RULES_EXPECTED_LEN, DEFAULT_CHECKER_STEP_LIMIT, MARK_ALPHABET_SIZE, MAX_UNARY_MARK,
-    STAGE10_ANCHOR_HASH,
-};
 
 #[test]
 fn der14900_adoption_gate_chain_refusals_and_contracts() {

@@ -324,7 +324,6 @@ dependencies = [
  "num-integer",
  "num-rational",
  "num-traits",
- "omega_codex_kernels",
  "regex",
  "serde",
  "serde_json",
@@ -359,7 +358,6 @@ dependencies = [
  "num-integer",
  "num-rational",
  "num-traits",
- "omega_codex_kernels",
  "serde_json",
  "sha2 0.10.9",
 ]
@@ -389,7 +387,6 @@ dependencies = [
  "num-integer",
  "num-rational",
  "num-traits",
- "omega_codex_kernels",
  "omega_general_relativity",
  "serde_json",
  "sha2 0.10.9",
@@ -413,7 +410,6 @@ name = "checks_g09"
 version = "0.1.0"
 dependencies = [
  "codex_check_common",
- "omega_codex_kernels",
  "serde_json",
  "sha2 0.10.9",
 ]
@@ -427,7 +423,6 @@ dependencies = [
  "num-bigint",
  "num-rational",
  "num-traits",
- "omega_codex_kernels",
 ]
 
 [[package]]
@@ -775,7 +770,6 @@ name = "energy_slope_harness"
 version = "0.1.0"
 dependencies = [
  "num-traits",
- "omega_codex_kernels",
  "serde_json",
 ]
 
@@ -1771,7 +1765,6 @@ dependencies = [
  "num-bigint",
  "num-rational",
  "num-traits",
- "omega_codex_kernels",
  "serde_json",
  "sha2 0.10.9",
 ]
@@ -2212,19 +2205,6 @@ dependencies = [
  "engine_homology",
  "engine_number_theory",
  "nalgebra",
-]
-
-[[package]]
-name = "omega_codex_kernels"
-version = "0.1.0"
-dependencies = [
- "engine_finite_probability",
- "engine_number_theory",
- "linear_algebra",
- "num-bigint",
- "num-integer",
- "num-rational",
- "num-traits",
 ]
 
 [[package]]

@@ -1,5 +1,4 @@
 //! Independent checks for batch-01 finite fixtures, including rejected mutations.
-use omega_codex_kernels::lggr_recovery::batch01::finite as f;
 
 #[test]
 fn shapley_efficiency_symmetry_dummy_and_fixture() {

@@ -13,7 +13,6 @@ name = "energy_slope_harness"
 version = "0.1.0"
 dependencies = [
  "num-traits",
- "omega_codex_kernels",
  "serde_json",
 ]
 
@@ -66,16 +65,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "071dfc062690e90b734c0b2273ce72ad0ffa95f0c74596bc250dcfd960262841"
 dependencies = [
  "autocfg",
-]
-
-[[package]]
-name = "omega_codex_kernels"
-version = "0.1.0"
-dependencies = [
- "num-bigint",
- "num-integer",
- "num-rational",
- "num-traits",
 ]
 
 [[package]]

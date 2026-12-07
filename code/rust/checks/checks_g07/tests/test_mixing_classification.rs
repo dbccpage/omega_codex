@@ -1,6 +1,6 @@
 //! Checks for DER-12301 (`WitnessedDifference.MixingClassification`) and DER-12302
 //! (`WitnessedDifference.WeightKeepingNotForced`), Rust module
-//! `omega_codex_kernels::spine::information::mixing_classification`.
+//! `spine::information::mixing_classification`.
 //!
 //! What is compared with what (exact integers, no floats):
 //! - the six forms of the source table keep weight at scale 2 on every pair of Gaussian
@@ -22,10 +22,6 @@
 //!   scales are exactly `{1, 2}` with the full nine-row table of the source (Lean
 //!   `no_common_scale`).
 
-use omega_codex_kernels::spine::information::mixing_classification::{
-    decode, gaussian_box, in_c, in_d, keeps_at, mix, nonneg_on_box, psd, qf, qloc, quarter_turn_on_box, r1,
-    r1_scales, s17, six_form_checks, u_pert,
-};
 
 #[test]
 fn six_forms_pass_14406_checks() {
@@ -130,10 +126,6 @@ fn r1_is_additive_but_has_no_common_scale() {
 //   reads 26 -> 101 at (5,0,0,0) (Lean `h4_perturbation_witness`); the source's small table.
 
 mod sign_matrices {
-    use omega_codex_kernels::spine::information::mixing_classification::{
-        apply, cyclic_sampled_census, gram, hadamard_form_checks, qf, readout, scalar, sign_matrix_census_4,
-        sylvester, u_pert, weighted_gram, zero_one_i_states, Mat, P,
-    };
 
     fn square(t: &Mat) -> Mat {
         let n = t.len();
@@ -214,9 +206,6 @@ mod sign_matrices {
 //   entries in -1..=1, so depth does not force the square.
 
 mod inner_separability {
-    use omega_codex_kernels::spine::information::mixing_classification::{
-        depth_block_keeps, form_law_on_box, gaussian_box, m_map, m_prime, q3, qf, quarter_turn_on_box,
-    };
 
     #[test]
     fn split_square_doubles() {
@@ -275,9 +264,6 @@ mod inner_separability {
 }
 
 mod unit_calibration {
-    use omega_codex_kernels::spine::information::mixing_classification::{
-        e_norm, gaussian_box, m_map, mark, coprime_weight_on_lattice, value_gcd_on_box,
-    };
 
     #[test]
     fn rescaling_keeps_the_laws() {
@@ -321,9 +307,6 @@ mod unit_calibration {
 /// Review of 2026-11-18: values outside the fixed-width range give an explicit out-of-range
 /// result or stop, never a verdict. Run in debug and with `--release`.
 mod range_boundary {
-    use omega_codex_kernels::spine::information::mixing_classification::{
-        keeps_at, psd, qf, try_keeps_at, try_qf, OutOfRange,
-    };
 
     fn norm(z: (i64, i64)) -> i128 {
         qf(1, 0, 1, z)
@@ -360,7 +343,6 @@ mod range_boundary {
 
 /// Review of 2026-11-18: a non-orthogonal sign matrix can keep a signed additive summary.
 mod signed_summary {
-    use omega_codex_kernels::spine::information::mixing_classification::{apply, gaussian_box, gram, scalar, Mat};
 
     #[test]
     fn all_ones_keeps_the_real_part_sum() {

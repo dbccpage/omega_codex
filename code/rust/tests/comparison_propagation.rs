@@ -1,8 +1,6 @@
 use num_bigint::BigInt;
 use num_rational::BigRational as Q;
 use num_traits::{One, Zero};
-use omega_codex_kernels::comparison_propagation::*;
-use omega_codex_kernels::po::core_types::RationalMatrix as Matrix;
 
 fn q(n: i64) -> Q {
     Q::from_integer(n.into())

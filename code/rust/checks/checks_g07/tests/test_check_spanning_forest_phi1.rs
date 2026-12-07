@@ -1,5 +1,5 @@
 //! Tests for the check_spanning_forest_phi1 module. FINITE_COMPUTATION, PFP@8050c66.
-//! The reference solver is `omega_codex_kernels::wdp::exact_quotient_l1`.
+//! The reference solver is `wdp::exact_quotient_l1`.
 
 use checks_g07::check_spanning_forest_phi1 as m;
 use m::{rat, Claims};
@@ -40,7 +40,6 @@ fn oracle_refusals_without_reference() {
 mod with_reference {
     use super::*;
     use checks_g07::pyjson::J;
-    use omega_codex_kernels::wdp::{exact_quotient_l1, FiniteComplex};
     use std::sync::OnceLock;
 
     fn computed() -> &'static m::Counts {

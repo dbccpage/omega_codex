@@ -7,7 +7,6 @@
 
 use num_rational::Ratio;
 use num_traits::Zero;
-use omega_codex_kernels::spine::information::gaussian_readout::*;
 
 #[test]
 fn orbit_ray_decomposition_and_depth_sum_on_box() {

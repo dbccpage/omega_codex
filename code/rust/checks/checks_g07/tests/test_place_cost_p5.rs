@@ -1,5 +1,5 @@
 //! Checks for DER-11505 (`PhaseKernels.PlaceCostP5`, Rust module
-//! `omega_codex_kernels::spine::information::phase_kernels::place_cost_p5`).
+//! `spine::information::phase_kernels::place_cost_p5`).
 //!
 //! What is compared with what:
 //! - the place-dependent kernel `W(x, y) = x sigma(y)` at p = 5 keeps mass, and its mixed
@@ -16,11 +16,6 @@
 //! Elements of `Z[z]`, `z` of exact prime order `p`, are count vectors equal exactly when
 //! their difference is constant (`Phi_p = 1 + x + ... + x^(p-1)`).
 
-use omega_codex_kernels::spine::information::phase_kernels::place_cost_p5::{
-    all_dephased_mass_tables_p5, conjugated_quadratic_table, keeps_mass, mixed, perms, self_composes,
-    sigma_table, Table, SIGMA,
-};
-use omega_codex_kernels::spine::information::phase_kernels::ring::{eq_prime, is_zero_prime, rotate};
 
 #[test]
 fn counterexample_keeps_mass() {

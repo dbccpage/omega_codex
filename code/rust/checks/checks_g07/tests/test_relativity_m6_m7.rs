@@ -2,23 +2,6 @@
 //! `CausalOrder`, `NoSignallingCore`, `MyrheimMeyer`, and `FiniteGravityObstructions`.
 
 use num_traits::Signed;
-use omega_codex_kernels::spine::information::causal_order::{
-    apply_boost, is_normalized_orthochronous_boost, is_strict_poset, rat_frac, rat_i64, reach_in,
-    spacelike, squared_interval, timelike_lt,
-};
-use omega_codex_kernels::spine::information::finite_gravity_obstructions::{
-    count_zp3_closures_of_five_odd_holonomies, dot3, dot4, fold_turn_4, fold_turn_4_v4,
-    k5_abelian_bianchi_residual, k5_regge_bone_gradient, open_block_slab_bulk_and_ghy,
-    sourced_box_action_residual, two_by_two_plaquette_loop,
-};
-use omega_codex_kernels::spine::information::myrheim_meyer::{
-    classify_dim, diamond_ordering_fraction_closed, diamond_ordering_fraction_enum, hasse_cover,
-    mobius_matrix_topological, transitive_closure, zeta_matrix,
-};
-use omega_codex_kernels::spine::information::no_signalling_core::{
-    chsh_num, deterministic_local_box, is_valid_box, pr_box, satisfies_no_signalling,
-    signalling_box,
-};
 
 #[test]
 fn causal_order_cone_boost_invariance_and_spacelike_phenomena() {

@@ -1,5 +1,5 @@
 //! Finite checks for Stage 7 (`DER-14700`, `DER-14701`, `DER-14702`, `DER-14703`),
-//! Rust module `omega_codex_kernels::spine::information::relativity_stage7`.
+//! Rust module `spine::information::relativity_stage7`.
 //!
 //! Scope: exact `6,561`-matrix integer 1+1 cone-keeping vs interval-preserving census,
 //! `quad11` calibration, and `dilate(2)` / `t^4 - x^4` countermodels (`OWE-10600`),
@@ -10,29 +10,6 @@
 //! 2-adic vs discrete modular character censuses (`OWE-47`), typed [`Refused`] paths,
 //! and zero floats.
 
-use omega_codex_kernels::spine::information::cohomology_stage5::{
-    analyze_graph_cohomology, eval_h1_chord_class, solve_exact_potential, GraphLink, WalkStep,
-};
-use omega_codex_kernels::spine::information::relativity_stage7::{
-    audit_cone_interval_countermodels, audit_scalar_vs_spinor_walks, build_bounded_rational_axis,
-    build_det_shift_step_graph, build_spinor_diamond_graph, build_spinor_forward_cone_graph,
-    build_spinor_full_step_graph, build_square_plaquette_frame_graph, checked_sym_range_i64,
-    ck_abs_i128, ck_abs_i64, ck_add, ck_add_i128, ck_add_i64, ck_add_u64, ck_div, ck_div_i128,
-    ck_div_i64, ck_gcd_i128, ck_gcd_i64, ck_i128_from_i64, ck_i128_from_u64, ck_i128_from_usize,
-    ck_i64_from_i128, ck_i64_from_u64, ck_i64_from_usize, ck_mul, ck_mul_i128, ck_mul_i64,
-    ck_mul_u64, ck_neg_i128, ck_neg_i64, ck_pow2_u64, ck_rem, ck_rem_euclid_i128,
-    ck_rem_euclid_i64, ck_rem_i128, ck_rem_i64, ck_rem_u64, ck_shl_usize, ck_shr_usize, ck_sub,
-    ck_sub_i128, ck_sub_i64, ck_sub_u64, ck_u32, ck_u64_from_i128, ck_u64_from_i64,
-    ck_u64_from_usize, ck_u8_from_usize, ck_usize_from_i128, ck_usize_from_i64, ck_usize_from_u64,
-    ck_usize_from_u8, enumerate_affine_perms_mod_prime, eval_mod_char,
-    is_two_adic_continuous_mod_char, run_cone_matrix_6561_census, run_fold_turn4_plaquette_census,
-    run_mod_char_census, run_quad11_calibration_census, run_s5_plaquette_14400_census,
-    standard_basis_v4, two_part_of_positive, verify_dyadic_thread_group_and_third, CheckedGaussInt,
-    CheckedRat, DyadicThreadPrefix, FinitePerm, FrameGraph, IntMat2, IntOp4, Refused,
-    TwoCompSpinorState, V4Vec, MAX_CHAR_DYADIC_EXP, MAX_CHAR_MODULUS, MAX_CONE_MATRIX_BOUND,
-    MAX_DYADIC_LEVEL, MAX_PERM_DEGREE, MAX_QUAD11_COEFF_BOUND, MAX_RAT_DEN_BOUND, MAX_RAT_NUM_BOUND,
-    MAX_WALK_MODULUS, MAX_WALK_STEPS,
-};
 
 #[test]
 fn der14700_cone_matrix_6561_census_quad11_and_countermodels() {
@@ -288,7 +265,7 @@ fn der14702_scalar_vs_spinor_walk_step_graph_cohomology_and_norm() {
     assert_eq!(h1_coords[0].abs(), 1);
     assert!(matches!(
         solve_exact_potential(&diamond, &d_coh, &nonexact_w),
-        Err(omega_codex_kernels::spine::information::cohomology_stage5::Refused::NonExactCochain { .. })
+        Err(spine::information::cohomology_stage5::Refused::NonExactCochain { .. })
     ));
 }
 
@@ -465,7 +442,7 @@ fn stage7_checked_arithmetic_and_model_refusal_paths() {
     let id3 = FinitePerm::identity(3).expect("id3");
     assert!(matches!(id2.trans(&id3), Err(Refused::InvalidModel { .. })));
 
-    let g1 = omega_codex_kernels::spine::information::cohomology_stage5::DirectedGraph::new_checked(
+    let g1 = spine::information::cohomology_stage5::DirectedGraph::new_checked(
         2,
         vec![GraphLink {
             src: 0,

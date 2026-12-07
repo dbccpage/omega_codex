@@ -12,16 +12,6 @@
 
 use num_bigint::{BigInt, BigUint};
 use num_rational::BigRational;
-use omega_codex_kernels::wdp_standalone_calculi::axiom_auditor::*;
-use omega_codex_kernels::wdp_standalone_calculi::calculi::*;
-use omega_codex_kernels::wdp_standalone_calculi::dual_witness_lps::*;
-use omega_codex_kernels::wdp_standalone_calculi::lean_text::*;
-use omega_codex_kernels::wdp_standalone_calculi::prime_triad_router::*;
-use omega_codex_kernels::wdp_standalone_calculi::pyjson::{dumps_sorted, parse, Json};
-use omega_codex_kernels::wdp_standalone_calculi::receipt_verifiers::*;
-use omega_codex_kernels::wdp_standalone_calculi::sha256::sha256_hex;
-use omega_codex_kernels::wdp_standalone_calculi::witnessed_reasoning::*;
-use omega_codex_kernels::wdp_standalone_calculi::RefusalCode;
 use std::collections::{BTreeMap, BTreeSet};
 use std::path::{Path, PathBuf};
 
