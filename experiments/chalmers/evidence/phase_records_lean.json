@@ -1,0 +1,20 @@
+{
+  "lean_version": {
+    "version": "4.33.0",
+    "commit": "d8b18978322de05a8f3dba51ef03cf5461676c17"
+  },
+  "module_count": 1,
+  "theorem_count": 5,
+  "axiom_free_theorem_count": 4,
+  "propext_only_theorem_count": 0,
+  "propext_and_quot_sound_theorem_count": 1,
+  "disallowed_axiom_count": 0,
+  "modules": [
+    {
+      "path": "experiments/chalmers/lean4/review/PhaseRecords.lean",
+      "namespace": "Chalmers.PhaseRecords",
+      "sha256": "00bb7410c73fcab70071057362f25782e1fff16ef54378c80ab6c273d9b72f9c",
+      "theorem_count": 5
+    }
+  ]
+}
