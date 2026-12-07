@@ -1,0 +1,47 @@
+{
+  "seat": "fugu_max",
+  "requested_model": "fugu-max",
+  "protocol": "responses_stream",
+  "effort": "high",
+  "prompt_file": "prompts/prompt_2b_fugu_max.md",
+  "prompt_sha256": "25b7b69f6a967df92efc1b81751e1bc4326c1546a15e7a7c84fdf1d399cba62c",
+  "started_utc": "2026-12-07T09:15:55.803689+00:00",
+  "status": "completed",
+  "response_id": "resp-96c966cd286b",
+  "event_counts": {
+    "response.created": 1,
+    "response.in_progress": 17,
+    "response.output_item.added": 2,
+    "response.reasoning_summary_part.added": 1,
+    "response.reasoning_summary_text.delta": 15971,
+    "response.reasoning_summary_text.done": 1,
+    "response.reasoning_summary_part.done": 1,
+    "response.output_item.done": 2,
+    "response.content_part.added": 1,
+    "response.output_text.delta": 1033,
+    "response.output_text.done": 1,
+    "response.content_part.done": 1,
+    "response.completed": 1
+  },
+  "returned_model": "fugu-max",
+  "incomplete_details": null,
+  "usage": {
+    "input_tokens": 2363,
+    "input_tokens_details": {
+      "cached_tokens": 0,
+      "orchestration_input_cached_tokens": 0,
+      "orchestration_input_tokens": 0
+    },
+    "output_tokens": 44715,
+    "output_tokens_details": {
+      "reasoning_tokens": 41513,
+      "orchestration_output_tokens": 0
+    },
+    "total_tokens": 47078
+  },
+  "ended_utc": "2026-12-07T09:20:23.193506+00:00",
+  "elapsed_seconds": 267.385,
+  "output_file": "attempt_2b_fugu_max.md",
+  "output_bytes": 9771,
+  "output_sha256": "78505fedadd645d14c03cebf3c90870fa66679259ad6a6649cf18a3886593f1d"
+}

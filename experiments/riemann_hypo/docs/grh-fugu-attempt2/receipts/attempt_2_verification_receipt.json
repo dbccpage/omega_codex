@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "working_precision_dps": 25,
+  "artifact_custody": {
+    "attempt_2a": {
+      "response_id": "resp-b74f9f80f1bd",
+      "model": "fugu-ultra-v2.0",
+      "prompt_sha256_verified": true,
+      "output_sha256_verified": true,
+      "output_bytes": 21702
+    },
+    "attempt_2b": {
+      "response_id": "resp-96c966cd286b",
+      "model": "fugu-max",
+      "prompt_sha256_verified": true,
+      "output_sha256_verified": true,
+      "output_bytes": 9771
+    }
+  },
+  "vaughan_and_amplifier_exact": {
+    "exact_vaughan_checked_up_to_n": 600,
+    "uv_pairs_verified": [
+      [
+        5,
+        5
+      ],
+      [
+        7,
+        11
+      ],
+      [
+        10,
+        15
+      ]
+    ],
+    "edge_2p_checked": 202,
+    "eq51_amplifier_uniqueness_verified": true
+  },
+  "attempt_2a_vaughan_poisson_and_plancherel": {
+    "eq33_vaughan_poisson_u3_D_direct": "-0.0363042992621",
+    "eq33_vaughan_poisson_u3_D_eq33": "-0.0363042992621",
+    "eq33_abs_diff": "9.00851e-24",
+    "eq33_J0_B_UV": "-0.3360860344",
+    "eq33_T_II": "-0.3285285756",
+    "eq33_R_I": "-0.3274258319",
+    "eq12_plancherel_chi5_sigma1_lhs": "0.02013764683",
+    "eq12_plancherel_chi5_sigma1_rhs": "0.02013770615",
+    "eq12_plancherel_abs_diff": "5.93205e-8"
+  },
+  "attempt_2b_mechanisms": {
+    "maass_selberg_exact_fraction_im_lambda": "4239/2000",
+    "jacobi_theta_t_nonzero_C_direct": "5.87251717973",
+    "jacobi_theta_t_nonzero_C_conv": "5.87251717973",
+    "jacobi_theta_abs_diff": "0.0",
+    "twisted_bn_mellin_diff_M4000": "0.000575904",
+    "bn_riesz_norm_sq_exact": "2.5"
+  }
+}
