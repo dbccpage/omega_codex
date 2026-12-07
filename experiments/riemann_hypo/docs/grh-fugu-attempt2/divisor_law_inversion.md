@@ -2,13 +2,13 @@
 
 **Statement** The Gaussian-centered prime sum solves an exact dilation equation with an explicitly computable, rapidly decreasing right-hand side. Its Möbius inverse is absolutely localizable to $|\log d-u|\le20\sqrt u$ up to $O(e^{-2u})$. The checked critical-line theorem bounds the central signed sum uniformly, since the complete inverse is $D+\gamma_E G$ and the omitted tail tends to zero. [Modulus-one corollary](../../../../atlas/papers/000_anomalon_cosmos/ANA-001-SN/paper.md#7-a-signed-prime-sum-at-modulus-one)
 
-**Holds On (Terms)** Use real log cutoffs, $\Lambda(1)=0$, the ordinary Möbius function, the zeta functional equation and the normalized Gaussian $G(v)=e^{-v^2/4}/\sqrt{4\pi}$. $\gamma_E$ denotes Euler's constant. Write $w_u(x)=x^{-1/2}G(u-\log x)$ for $x\ge1$.
+**Holds On (Terms)** Use real log cutoffs, $\Lambda(1)=0$, the ordinary Möbius function, the zeta functional equation and the normalized Gaussian $G(v)=e^{-v^2/4}/\sqrt{4\pi}$. $\gamma_E$ denotes Euler's constant. Write $w_u(x)=x^{-1/2}G(u-\log x)$ for $x\ge1$. The uniform bound on the central signed sum additionally uses the checked zeta critical-line theorem (`riemannHypothesis`, `riemannZeta_eq_zero_re`; `propext`, `Classical.choice`, `Quot.sound`). [Checked theorem and terms](../grh-replay.md)
 
 **Discharges / Extends** Gives the discrete and continuous dilation factors, the endpoint-correct partial summation formula, and the order of vanishing of the forcing at a multiple zero. The Gaussian bound below supplies the tail justification missing from the submitted inversion argument.
 
 **Counterexamples / Excluded Scope** Small forcing does not control its inverse where the multiplier vanishes. A bound for sharp Mertens sums is sufficient input. Its endpoint does not follow by holomorphy alone.
 
-**Lean / Rust / Receipt Pointers** Prose derivation extending the [modulus-one transform](https://github.com/dbccpage/omega_codex/blob/06d04c2762af051a187644fa99ace1aa56a2ceae/atlas/papers/000_anomalon_cosmos/ANA-001-SN/docs/signed_sum_audit.md#L36-L56) and the [unit-window norm](../grh-fugu-attempt1/unit_window_prime_pairs.md). The nine Lean declarations in this checkpoint concern the listed algebraic identities.
+**Lean / Rust / Receipt Pointers** Prose derivation extending the [modulus-one transform](https://github.com/dbccpage/omega_codex/blob/06d04c2762af051a187644fa99ace1aa56a2ceae/atlas/papers/000_anomalon_cosmos/ANA-001-SN/docs/signed_sum_audit.md#L36-L56) and the [unit-window norm](../grh-fugu-attempt1/unit_window_prime_pairs.md), using the [Rust kernel receipt](../grh-rust-replay.json) for the uniform central-band bound. The nine Lean declarations in this checkpoint concern the listed algebraic identities.
 
 ## Exact forcing
 

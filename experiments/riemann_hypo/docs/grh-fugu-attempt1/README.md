@@ -17,7 +17,7 @@ $$
  \mathrm{GRH}(\chi^*)\quad\Longleftrightarrow\quad
  \limsup_{n\to\infty}|B_{n,\chi}(x)|^{1/n}\le1.
 $$
-The Laguerre generating function gives the prime formula for each fixed $n$ by absolute convergence near $z=0$. The uniform growth bound as $n\to\infty$ remains open. [Attempt 1A, equations (1)–(8)](attempt_1a_fugu_ultra_v2.md)
+The Laguerre generating function gives the prime formula for each fixed $n$ by absolute convergence near $z=0$. A direct prime-side derivation of the uniform growth bound as $n\to\infty$ remains open here; at modulus one it follows from the checked critical-line theorem. [Attempt 1A, equations (1)–(8)](attempt_1a_fugu_ultra_v2.md) · [Modulus-one corollary](../../../../atlas/papers/000_anomalon_cosmos/ANA-001-SN/paper.md#7-a-signed-prime-sum-at-modulus-one)
 
 The derivative convention in §4 requires the negative power of $w_\rho=1-1/\rho$ in the symmetrically summed Li formula. For an individual zero factor, $s_1(z)-\rho=(1-\rho)(1-z/w_\rho)/(1-z)$. Its logarithmic derivative has coefficient $1-w_\rho^{-k}$ at degree $k-1$. Reflection $\rho\mapsto1-\bar\rho$ sends $w_\rho$ to $1/\bar w_\rho$, so using the positive power conjugates the symmetrically summed value and preserves its real part.
 

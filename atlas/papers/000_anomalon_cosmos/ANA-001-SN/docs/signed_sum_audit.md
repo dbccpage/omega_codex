@@ -62,7 +62,7 @@ By reflection of the zeros, each of the following is equivalent to RH: $D(u)=O(1
 
 Alpöge’s theorem, in the compact proof checked in the replay, gives $w_\rho=i\gamma$ for every nontrivial zero. The sum in §2 is therefore bounded in absolute value by $\sum_\rho m_\rho e^{-\gamma^2}$, independently of $u$. Including the uniform contour remainder gives $D(u)=O(1)$ on $[0,\infty)$. [Rust kernel receipt](../../../../../experiments/riemann_hypo/docs/grh-rust-replay.json)
 
-For the discretely centered sum $S(u)=\sum_{n\ge1}(\Lambda(n)-1)n^{-1/2}G(u-\log n)$, the sum–integral comparison gives $S(u)-D(u)=O(e^{-u/2})$ for $u\ge1$. If $A_N$ is the nonnegative diagonal and $T_N=\sum_{h\ge1}T_N(h)$ the full signed off-diagonal in $\int_N^{N+1} S(u)^2\,du$, then
+For the discretely centered sum $S(u)=\sum_{n\ge1}(\Lambda(n)-1)n^{-1/2}G(u-\log n)$, the sum–integral comparison gives $S(u)-D(u)=O(e^{-u/2})$ for $u\ge1$, and both $S$ and $D$ are bounded on $[0,1]$. If $A_N$ is the nonnegative diagonal and $T_N=\sum_{h\ge1}T_N(h)$ the full signed off-diagonal in $\int_N^{N+1} S(u)^2\,du$, then for **every** integer window $N\ge0$,
 $$
 0\le A_N+T_N=O(1),\qquad T_N=-A_N+O(1).
 $$
@@ -70,7 +70,7 @@ The prime number theorem gives $A_N/N\to 1/\sqrt{8\pi}$ for this unit window and
 
 Fugu's short-shift refinement uses $|T_N(h)|\le2A_N$. For fixed $0<\delta<1/2$ and $B_N=e^{(1-2\delta)N}$, taking $H_N=\lfloor B_N/(4A_N)\rfloor$ bounds the absolute short-shift sum by $B_N/2$. The far tail $h>L_N=e^{N+20\sqrt N}$ costs $O(e^{-2N})$. Subtracting these two ranges from the full signed sum gives $\sum_{H_N<h\le L_N}T_N(h)\le B_N/2-A_N+O(1)$ for all sufficiently large $N$. [Window identity](../../../../../experiments/riemann_hypo/docs/grh-fugu-attempt1/unit_window_prime_pairs.md) · [Diagonal asymptotic and shift bounds](../../../../../experiments/riemann_hypo/docs/grh-fugu-attempt2/signed_shift_ranges.md)
 
-The divisor-law inversion writes $Y(u)=D(u)+\gamma_E G(u)$ as a sum of $\mu(d)R(u-\log d)/\sqrt d$, with $R$ the forcing function defined in the linked derivation. The entire contribution from $|\log d-u|>20\sqrt u$ is $O(e^{-2u})$ in absolute value. Thus the central signed sum equals $Y(u)+O(e^{-2u})=O(1)$ pointwise for all sufficiently large $u$. Its squared integral on every sufficiently large unit window is $O(1)$ as well. [Divisor identity and tail estimate](../../../../../experiments/riemann_hypo/docs/grh-fugu-attempt2/divisor_law_inversion.md)
+The divisor-law inversion writes $Y(u)=D(u)+\gamma_E G(u)$ as a sum of $\mu(d)R(u-\log d)/\sqrt d$, with $R$ the forcing function defined in the linked derivation. The entire contribution from $|\log d-u|>20\sqrt u$ is $O(e^{-2u})$ in absolute value for all sufficiently large $u$, and the central sum is bounded on every compact prefix $0\le u\le u_0$. Thus the central signed sum equals $Y(u)+O(e^{-2u})=O(1)$ pointwise for every $u\ge0$, and its squared integral is $O(1)$ on every integer window $N\ge0$. [Divisor identity and tail estimate](../../../../../experiments/riemann_hypo/docs/grh-fugu-attempt2/divisor_law_inversion.md)
 
 ### Estimates from classical shrinking zero-free regions
 
