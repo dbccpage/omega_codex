@@ -1,253 +1,127 @@
 # Golden Rust Workspace Architecture (`code/rust`)
 
-**Status:** Active target architecture (Slice 3 — `L4 sciences/` & `L5
-protocol/` Consolidation)
-**AuthorityEffect:** None. Human specification and clean-architecture taxonomy;
-operational enforcement lives in `Cargo.toml`, compiler/Clippy lints, and
-compiled Rust tests (`code/rust/checks/` and `code/rust/governance/`).
+**Status:** Active Consolidation (M1.1 Baseline & Inventory Complete; M1.2 Gate Planned; M2–M5 Target Architecture Active at revision `d0dd225b6e2d6523910cacb44b763dbc64e9c7cd`)  
+**AuthorityEffect:** None. Human specification and clean-architecture taxonomy; operational enforcement lives in `Cargo.toml`, compiler/Clippy lints, and compiled Rust tests (`code/rust/checks/` and `code/rust/governance/`).
 
-Cargo manifests declare their library and binary entry points explicitly.
-Physics lives under [sciences/physics](sciences/physics/). The [math crate index](math/README.md)
-lists its thirteen packages and the information theory module of `omega_codex_kernels`.
+Cargo manifests declare their library and binary entry points explicitly. Complete file-by-file current-vs-target mapping (`4,940` files: `4,828` `.rs` + `112` `.toml`) lives in [rust_file_inventory.md](rust_file_inventory.md) and aligns with [PROJECT.md](../../PROJECT.md). Physics lives under [sciences/physics](sciences/physics/README.md); the [math crate index](math/README.md) tracks the `17` current math packages (`16` `Cargo.toml` manifests across `15` top-level `math/` directories—`math/mub/` hosts both `omega_mub_math` and `mub_n6_cover`—plus `information_theory/` under `omega_codex_kernels`, displayed across `16` subject rows) and their Tier 1a / Tier 1b target layout; MUB exclusivity lives under [math/mub](math/mub/README.md).
 
 ---
 
 ## 1. Purpose
 
-`omega_codex/code/rust` is the single canonical Rust workspace consolidating all
-Omega Codex, Anomalon (`omega_engine/crates_rs`), Proposal Fidelity Protocol
-(`proposal_fidelity_protocol_pfp/code/rust`), and legacy TFQM
-(`theory_of_finite_quantum_mechanics/code/rust`) Rust estates without duplicate
-twin crates or mechanical prefix clones.
+`omega_codex/code/rust` is the single canonical Rust workspace consolidating all Omega Codex, Anomalon, Proposal Fidelity Protocol (PFP), and legacy TFQM Rust estates without duplicate twin crates, cross-crate `include!`/`#[path]` escapes, or inverted dependency edges.
+
+At baseline (`95` workspace members + `13` non-workspace `Cargo.toml` manifests), legacy directory placement (`L0–L7`) contains boundary leaks and twin crates (`omega_ooutwire_primitives`, `algebraic_fields`, `math/homology/tfqm/`, `omega_codex_kernels` root `lib.rs`, `runtime/runtime/quantum/`, scattered MUB code, and unintegrated `tests/*.toml`). M2–M5 resolve these into the **8-Tier Target Architecture (`Tier 0` .. `Tier 7`, with `Tier 1` split `1a`/`1b`: `9` topological labels)**.
 
 ---
 
-## 2. Eight-Layer Clean Architecture & Inward Dependency Rule
+## 2. Eight-Tier Class-Based Inheritance Model & Strict Inward Dependency Rule
 
-Dependencies MUST point **strictly inward**: `L8 -> L7 -> L6 -> L5 -> L4 -> L3
--> L2 -> L1 -> L0`.
-No crate in layer $L_k$ may depend on any crate in layer $L_j$ with $j > k$.
+The target layout follows an **8-tier class-based inheritance model** (`Tiers 0..7`, with `Tier 1` split into `Tier 1a` base mathematics and `Tier 1b` derived mathematics + MUB containment):
+- Foundational `math/` base crates act as base classes; higher `math/` derived crates (`Tier 1b`) and `compute/` (`Tier 2`) build downward on them.
+- `sciences/` (`Tier 3`: `physics/`, `chemistry/`, `biology/`, `economics/`, `machine_learning/`) builds **strictly ON** `math/` + `compute/`, never alongside them or below them.
+- Dependencies MUST point **strictly inward**:
 
-**L0/L1 Boundary Clarification:** `L0` (`core/`) crates have zero dependencies
-on `L2–L8` (and `engine_contracts` MUST NOT depend on `engine_replay`,
-`engine_state`, or `L2–L8`). Strictly acyclic edges from `L0` to pure `L1` math
-kernels (`linear_algebra`, `engine_functional`, `engine_category_theory`) that
-carry zero dependency back onto `L0` governance crates are permitted where
-schemas or replay/types embed exact algebraic types.
+`Tier 7 -> Tier 6 -> Tier 5 -> Tier 4 -> Tier 3 -> Tier 2 -> Tier 1b -> Tier 1a -> Tier 0`
 
-### L0
+No crate in `Tier k` may depend (via `[dependencies]`, `[dev-dependencies]`, `include!`, `#[path]`, or out-of-tree `[[test]]`) on any crate or file in `Tier j` with `j > k`, on `Tier 1a -> Tier 1b` inside `math/`, or on `Tier 0 -> Tier 1a+`. (Tier 6 `[build-dependencies] governance` contract hooks—`governance::verify_crate_contracts!()` in 18 workspace crates—remain permitted build-time hooks.) Zero loose `.rs` files remain at `code/rust/*.rs` and zero cross-directory `#[path]`/`include!` smuggling is permitted.
 
-Folder / scope: `core/`
+### Tier 0 — Pure Core Substrates (`core/`) — `337` target entries
+- **Scope:** `constants`, `engine_kernel`, `engine_types`, `engine_wire_primitives` (single canonical owner after retiring `omega_ooutwire_primitives`), `engine_policy`, `engine_contracts`, `engine_measurement`.
+- **Invariants:** Pure value objects, exact canonical digests/JCS, policy/contract schemas, and 19L57G1 core primitives. Zero dependencies on `Tier 1a–7` (including zero `[dev-dependencies]` or `#[path]` escapes into `Tier 1a–7`).
+- **Planned M2 Extractions & Dissolutions:**
+  - Dissolve root `lib.rs` (`omega_codex_kernels`) and `core/omega_codex_kernels/Cargo.toml` (`ExactRat`, `gcd_u128`, `gcd_i128`, `u128_mul_wide`, `i128_mul_wide` -> `math/number_theory/`, `wdp/`/`po/`/`presentation/` -> `domains/`, `information_theory/` -> `math/information_theory/`, attaching `foundations/gauge_selection` & `supplements` [`wdp_quantum_supplements`] inside `sciences/physics/quantum_physics/lib.rs`, and updating `checks_g10/Cargo.toml` + `bin/check_wave2_and_po.rs:24,100` & `tests/port/`).
+  - Retire `core/ooutwire_primitives/` (`75` files: `69` `.rs` twins [`50` root module twins, `2` binaries, `17` `alpha_projection_obstruction/` twins] + `1` `Cargo.toml` = `70` retired + `5` unique tests preserved under `core/wire_primitives/tests/` plus `fixtures/po000_mechanization_run.json`, while retiring `RECEIPT.txt` and extracting `alpha_projection_obstruction/` + `receipts/alpha_projection_obstruction.txt` to `domains/po/` [rewiring `crate::certificate` -> `engine_wire_primitives::certificate` & `main.rs` -> `tfqm_po`] and `sciences/physics/` while updating `mod.rs:107-108,898-900`).
+  - Relocate `core/certifiers/` (`11` -> `compute/certifiers/` + `fixtures/c005_decode_checks_golden.json`, `2` meron files -> `sciences/physics/`) and `core/replay/` (`19` -> `compute/replay/` + `data/semconv_genai_pin.json`).
+  - Extract non-core DTOs from `core/types/` (`8` functional -> `compute/functional/`, `3` physics -> `sciences/physics/`, `3` nalgebra LA -> `math/linear_algebra/`, `6` NT -> `math/number_theory/`, `3` homology -> `math/homology/`; detach all `23` `pub mod`s and all `7` extracted `pub use` re-exports in `core/types/lib.rs:117-130,179-183,188,189,194,202-208`, decouple `core/types/coherence_world.rs:2` from `everett_dag_state` & `core/types/witness.rs:79` from `engine_number_theory::rational::checked_positive_gcd_i64`, and update `crate::authority::AuthorityEffect` in extracted `detector_adequacy.rs:8` & `prime.rs:6` plus external callers in `lggr/evaluation/{adequacy,bound_measurement,prime_seam,verified_continuation_context_v2}.rs`, `runtime/runtime/everett.rs`, `solvers/cert_channel_capacity.rs`, and `core/contracts/contract_descriptors.rs`). Keep `core/types/q_continuum.rs` in `Tier 0` for generic Q-layer DTOs (`lines 11–1440`, incl. `QInputKind`, `ProbeKind`, `ObstructionKind`, `AuthorityStrength`, `TerminalStatus`) because verified `rg` callers prove `core/types/status_vocabulary.rs:9` (`use crate::q_continuum::TerminalStatus;`), `core/types/lib.rs:77,164`, contract schemas (`status_vocabulary.md:53`, `omega_q_admission.contract.yaml:26`), and `9` `wdp/coda/q/*.rs` files consume them while `0` `sciences/` callers exist; M2 partially extracts ONLY `qm_holonomy_descent_witnesses` (`lines 1452–1538`) and `holonomy_ladder_descent_ledger` (`lines 1551–1597` + tests, decoupling `wdp/coda/q/descent.rs:2,64`) to `sciences/physics/` (scoping `PROJECT.md:41` & the `misplaced_core_domain` check on `core/types/q_continuum.rs` in `tests/e2e_rust_architecture/harness.py` to those QM/GR witness functions so `status_vocabulary.rs` avoids a `Tier 0 -> Tier 3` inversion).
+  - Extract `classify_exact` out of `core/policy/trichotomy.rs:65` (keeping `ObstructionDiagnosticClass`, `TrichotomyRefusal`, `CertifiedExactTrichotomy`, and `TrichotomyOutcome` in `Tier 0` so `core/policy/closure_regime.rs:9,27` stays intact, and migrating all `11` external `classify_exact` callers across `core/certifiers/`, `core/contracts/functional_property_witnesses.rs:104,148,154,172`, `runtime/pipelines/loop_step.rs:662,693,748`, `solvers/`, `wdp/`, plus `contract_descriptors.rs:1058-1070` -> `engine_functional`); decouple `core/contracts/council_canon.rs` from `engine_category_theory` (`L0->L1`) and `functional_property_witnesses.rs` dev-deps; expose `pub mod jcs;` + `pub fn admit_exact_json` in `core/kernel/{lib,jcs}.rs`; decouple `core/wire_primitives/census.rs` from `tools/test_scan_links.rs`.
 
-Canonical crates: `constants`, `engine_kernel`, `engine_types`,
-`engine_wire_primitives`, `engine_policy`, `engine_contracts`,
-`engine_certifiers`, `engine_measurement`, `engine_replay`,
-`omega_codex_kernels`, `omega_ooutwire_primitives`
+### Tier 1a — Base Mathematics (`math/` base) — `695` target entries
+- **Crates:** `engine_combinatorics`, `engine_number_theory`, `linear_algebra`, `engine_homotopy_type_theory`, `engine_category_theory`, `engine_homology`, `engine_information_theory` (promoted from `math/information_theory/` with `151` staying `.rs` files + new `Cargo.toml`/`lib.rs` in M2), `engine_operad_theory`.
+- **Invariants:** Depend ONLY on `Tier 0` and earlier `Tier 1a` base crates; zero dependencies on `Tier 1b–7` (`[dev-dependencies]`/`[[test]]` included).
+- **Planned M2 Extractions & Deduplication:**
+  - Retire `math/algebraic_fields/` (`25` LA twin files into `math/linear_algebra/` [retiring `provider.rs` `ProviderTransport`/`provider_error` wrapper] plus `1` pinned `build.rs` hook retired into `governance/hook/build.rs` = `26` retired twin files + `12` unique number-theory modules into `math/number_theory/` [adding `[dependencies] serde_json` `arbitrary_precision` + `raw_value` in `math/number_theory/Cargo.toml`, co-relocating unused `fixtures/field_extensions/*.json` (`10` files; `0` repo callers) -> `math/number_theory/fixtures/field_extensions/`] + `1` `entropy_dichotomy.rs` into `sciences/physics/quantum_physics/information/` + `1` `json_admission.rs` `consolidate` into `core/kernel/jcs.rs` = `40`); remove `#[path = "cyclo_density.rs"]` at `entropy_dichotomy.rs:8–9` (plus `#[path]`s at `cyclo_density.rs:10–13`, `spectral_factors.rs:11`, `compositum_deg.rs:2-8`, `field_factors.rs:2-3`, `quintic_split.rs:11-14`, `splitting_deg.rs:2-5`), retire `algebraic_fields/scalars.rs` checked-scalar protocol (`RationalConstructionError`, `validate_rational`, checked `qr`) into `math/number_theory/rational.rs` (hash helpers `hash_bigint`/`hash_rational` live in `engine_homology::scalar` once `math/homology/tfqm/` retires), expose `pub mod {cyclo_density, poly_roots, spectral_factors};` (with `pub(crate)` visibility & `first_mismatch` decoupled in `cyclo_density.rs:897`) and `ExactRat`/`gcd_*`/`*_mul_wide` from `math/number_theory/lib.rs`, migrate `super::json_admission` in `compositum_deg.rs:580` & `entropy_dichotomy.rs:1547`, `poly_roots` at `entropy_dichotomy.rs:1507,1509`, `crate::linear_algebra::*` / `admit_exact_json` in `field_factors.rs:633`, `field_squares.rs:529`, rewire `gaussian_identities.rs:1,3,8,9,36` & `u1_phase_completion.rs:19-22` onto `engine_number_theory::{cyclotomic::GaussianRat, rational::{Rational as Q, ri as q, validate_rational, RationalConstructionError}, scalar::ScalarError}` + `linear_algebra::scalars::Semiring`, `bareiss_det -> exact_field::rational_bareiss` in `tier3_cross_layer_stubs.rs:13`, migrate all `20` `sciences/physics/quantum_physics/*.rs` `algebraic_fields` callers (`lib.rs`, `suites.rs`, `discrete_time_stone.rs`, `bridge.rs`, `born_{effect,hermitian}_valuation.rs`, `hilbert_lift_completion.rs`, `inner_product_uniqueness.rs`, `entropy_{bounds,solver}.rs`, `finite_wigner.rs`, `verification/{domain_checks,qm_suite,quantum_packet,report_fiber}.rs`, and `campaigns/{axiom_selection,everett,gleason,norm_frontier,quantum_correlation}.rs`) -> `linear_algebra::{backend::basic_matrix::*, exact_field::{matrix, elimination, ordered, involution, rational_bareiss, ExactFieldError}, image_kernel, smith_normal_form, scalars::{Field, Ring, Semiring}}` / `engine_number_theory::{rational, cyclotomic::GaussianRat, scalar::ScalarError}` / `crate::information::entropy_dichotomy` (replacing `ExactMatrix` in `qm_suite.rs` with `BasicMatrix<GaussianRat>`, updating `gleason.rs:337` ordered `Inertia` `.negative() == 0` -> `.negative == 0`/`.is_positive_semidefinite()`, and merging `SmithLimits`/`smith_normal_form_with_limits` & `admitted_smith_challenges` into `math/linear_algebra/smith_normal_form.rs` for `checks_g02/bin/check_grade_one_finite_fixtures.rs:30,33`), and remove (do not migrate) the redundant `From<ExactFieldError>` shims in `math/lie_theory/lib.rs:167-189` (with `algebraic_fields_error_tests`) & `general_relativity/lib.rs:137-142` (`lorentz.rs:75` & `simplicial_dynamics.rs:40` already derive `#[from] linear_algebra::exact_field::ExactFieldError`).
+  - Retire `math/homology/tfqm/` (`19` twins + `LICENSE` -> `math/homology/`), extract `transition_scorer.rs` & `observed_2category.rs` -> `compute/functional/`.
+  - Extract `linear_algebra/regge_exact/` (`5`) & `density.rs` (`1`) -> `sciences/physics/` (and decouple `linear_algebra/{contract_property_witnesses.rs:105, packed_hermitian.rs:12}` from `density`); internalize `math/number_theory` & `linear_algebra` external `[[test]]` targets.
+  - Extract `category_theory/{density_matrix_functor,agent_functor,mssn_functor_bridge}.rs`, `operad_theory/{kernel,applications}/`, and `information_theory/` domain/physics modules (`25` LGGR, `11` QM, `7` GR, `5` WDP = `48` extracted `.rs` out of `199`; rewire all `13` internal `super::`/`crate::spine::` callers in moving `information_theory/` modules + `quantum_stage6.rs:22,28`, `relativity_stage7.rs:25,29-30` [adding `engine_information_theory` & `engine_quantum_physics` to `general_relativity/Cargo.toml`], `happy_three_readings.rs:16`, `learning_swarm_stage9.rs:12`, `8` moving + `5` staying `ExactRat`/`gcd_u128` files, `7` staying `crate::spine::` files via `pub use self as spine;`, and `5` moving `presentation/` files incl. `dyadic.rs:4` `u128_mul_wide, ExactRat`; extract `finite_correspondence_gate.rs:20,904-1083` [`audit_regge_to_cut_correspondence`] to `Tier 3` or trait-decouple `happy_mincut::mincut_by_search` so `Tier 1a` never depends upward on `Tier 3`; update `checks_g03/tests/test_terms_ledger.rs`, `checks_g07/tests/test_learning_swarm_stage9.rs:556`, and `checks_g09/tests/support/lggr_custody.rs:10,20-21`).
+  - Extract `combinatorics/mub_configurations.rs` -> `math/mub/math/` (M3; rewire `mub_configurations.rs:8` `crate::weyl_systems` -> `engine_combinatorics::weyl_systems`).
 
-Responsibility: Pure value objects, exact rational/cyclotomic/interval scalars,
-canonical JSON serialization (JCS), receipt envelopes, policy & contract
-schemas, append logs, 19L57G1 core primitives. Zero dependencies on layers L2–L8
-(strictly acyclic L1 math-kernel edges only).
+### Tier 1b — Derived Mathematics & MUB Containment (`math/` derived + `math/mub/`) — `367` target entries *(plus `11` MUB `runtime_bridge/` files classified under `math` `domain_category` at `Tier 5` = `1,073` total `math` entries)*
+- **Crates:** `engine_higher_category_theory`, `engine_fusion_categories`, `engine_lie_theory` (retaining shared Heisenberg/Weyl prerequisites), `engine_holonomy`, `engine_sheaf_theory`, `engine_finite_probability`, and MUB exclusivity crates (`mub_n6_cover`, `omega_mub_math`, `omega_mub`).
+- **Planned M2–M3 Extractions:** Break `math/holonomy -> engine_functional` and `math/sheaf_theory -> engine_solvers/engine_functional` (`empirical_presheaf/` + `epistemic_observer.rs` -> `domains/wdp/`); extract `42` QM foundation `.rs` files (`17` examples + `25` modules, rewiring `cabello_obstruction.rs:5`, `dynamics_exact.rs:575`, `rational_spectrum_entropy.rs:7-8,242,251`, `spectral_majorization.rs:6-7,60-70,140-141`, `rational_bell_replay.rs:5`, and the `16` other QM examples -> `engine_quantum_physics`) and `57` PFP control `.rs` files (`28` examples + `29` modules, rewiring `pfp_wdp_{growth_no_repair,quotient_sequence}.rs` and all `28` PFP examples -> `engine_wdp`, relocating `math/finite_probability/Cargo.toml:27-38` `[[example]]`s + registering examples in destination crates with `autoexamples = false`, and updating `checks_g02` + `tests/ready_followup.rs:53,56,59,63,66` [where `53,56,59` move while `63,66` stay in `engine_finite_probability`]) out of `math/finite_probability/` (retaining `20` `.rs` + `1` `Cargo.toml` = `21` pure probability files, incl. `cech_f2_replay.rs`, out of `120`).
 
-### L1
+#### MUB Exclusivity Policy (M3) & Lowercase Directory Rationale
+All MUB-specific Rust code resides exclusively under lowercase **`code/rust/math/mub/`** across four distinct subcrates (`252` tracked live files = `249` `.rs` + `3` `.toml`, plus `1` new `math/mub/runtime_bridge/Cargo.toml` created in M3 = `253` post-M3, plus companion non-`.rs` data files `DESIGN.md` & `dita_fourier_tile.json` -> `n6_cover/`, `center_witness.txt`, `cube_fibers_lean.tsv`, & `check_center_witness.py` [update `.parents[4]` -> `.parents[5]`] -> `math/`, `sciences/physics/quantum_physics/mub/` assets `fixtures/*.json` [`20` compile-time `include_str!` JSON files], `INVARIANT_SYSTEMS.md`, and `runs/` [`runs/mub6/szollosi_triad_search_receipt.json`] -> `systems/`, `7` moving non-artifact `tests/mub/` files [`tests/mub/{.gitattributes, fixture_receipt*.json (5), fixtures/mub_moment_sdp_ledger_fixtures.json}`] -> `math/mub/systems/tests/`, while **`code/rust/tests/mub/artifacts/` (`8` files: `.gitattributes` + `7` pinned `.json` files totaling `247,288` B) and `tests/mub_target_a{2,8,10,12}_*_receipt.json` (`4`) stay preserved in place at `code/rust/tests/` per `PROJECT.md:92`**, coordinated with `experiments/mub_derivations/inventory/check_dual_home_parity.py:16,157-158,191-207`, `experiments/mub_derivations/inventory/language_maps.py:19,57-64`, and `code/rust/Cargo.toml` [`"math/mub" -> "math/mub/math"`, `"sciences/physics/quantum_physics/mub" -> "math/mub/systems"`, `"math/mub/runtime_bridge"`, and `omega_mub`/`omega_mub_math`/`omega_mub_bridge` workspace deps]):
+1. `math/mub/n6_cover/` (`mub_n6_cover`, **Tier 1b**, Apache-2.0, `11` files = `10` `.rs` + `1` `.toml`): zero-float 256-bit cover engine (`n6_cover/Cargo.toml` + `10` `n6_*.rs` files + `DESIGN.md` & `dita_fourier_tile.json`; dual-home synced with `experiments/mub_derivations/code/crates/mub_n6_cover/`).
+2. `math/mub/math/` (`omega_mub_math`, **Tier 1b**, Apache-2.0, `43` files = `42` `.rs` + `1` `.toml`): exact cyclotomic/quartet/center-locus/wall math kernels + `center_witness.txt`/`cube_fibers_lean.tsv`/`check_center_witness.py` + `mub_configurations.rs` (`engine_combinatorics` + `engine_number_theory` workspace deps only, adding `thiserror = "2"` for `mub_configurations.rs:10,16` and `pub mod mub_configurations;` in `math/mub/math/lib.rs` for `openai_bridge.rs:1468`, coordinated with `check_dual_home_parity.py` / `experiments/mub_derivations/code/crates/mub_math/Cargo.toml`; update `.ancestors().nth(4)` -> `.nth(5)` and `4 ../` -> `5 ../`).
+3. `math/mub/systems/` (`omega_mub`, **Tier 1b**, Apache-2.0, `187` files = `186` `.rs` + `1` `.toml`): MUB systems (`mub/{lib,mod}.rs` also exposing `#[path = "representations/mub.rs"] pub mod mub;`, `pub mod tomography;`, `pub mod mub_reports;`, and `pub mod feasibility_wall;`; rewiring `mub/native/mod.rs:7` -> `pub use crate::mub::carrier;`, `mub/native/char_two_parametric_gate.rs:4-7` -> `crate::mub::finite_projector_control::*`, `mub/native/d10_phase_a.rs:8` -> `crate::mub::d10_controls::build_d10_product_three_mubs`, `mub/native/extension.rs:4-33`, `mub_reports.rs:1,4-5`, `tomography.rs:38`, and `d{6,10}_gtfoc*` `lines 3-6`; updating `Cargo.toml` `[dependencies]` depths `../../../../ -> ../../../`, `omega_mub_math -> ../math`, `mub_n6_cover -> ../n6_cover`, adding `engine_lie_theory` for `representations/mub/{char_two.rs:29, non_cyclic_falser.rs:14}`, and adding `[dev-dependencies] tempfile = "3"` for `validator_tests.rs:325,347`), `representations/mub*` (`26`; extracting `representations/mub.rs:558-1009` `representations_cross_verify` test to `Tier 7` / `runtime_bridge/` to prevent `Tier 1b -> Tier 3` inversion and rewiring `hilbert_transport.rs:51,690` -> `linear_algebra::exact_field / omega_mub_math / local self-adjoint check`), `measurement/tomography.rs` (`1`; updating `runtime/runtime/qm_engine_bridge.rs:9` & adding `omega_mub` dep to `runtime/runtime/Cargo.toml`), `verification/campaigns/mub_reports.rs` (`1`), `functional/mub_feasibility_wall.rs` (`1`), `tests/mub/*` (`4`) + paired `tests/validator_tests.rs` (`1`; detaching `tests/fixture_register.rs:4` `#[path]`, updating `validator_tests.rs:351-355` `compiled_candidate_binding` `join("../../..")` & `lines 393,411` `join("../../..") -> join("../../../../..")`, `lines 395,412`, `fixture_receipts.rs:236,239,249` [preserving `("omega_engine/crates_rs/tests/omega_mub/artifacts/", "code/rust/tests/mub/artifacts/")` before mapping non-artifact `omega_mub/` -> `code/rust/math/mub/systems/tests/`], `test_dita_torus_replay.rs:30-32,42-44,56-66`, `tests/mub/fixture_receipt*.json`, `governance/policy.json:564-567`, `test_e2e_t2_gov_boundaries.py:96-103`, `governance/baseline.json:899`, `governance/rust/records/`, and `sources.yaml:463`), and `wdp/tests/derivation_controls/` MUB6 controls (`4`; detached from `wdp/tests/derivation_controls/mod.rs`, registering `[[test]]` entries in `math/mub/systems/Cargo.toml` alongside `tests/fixture_receipts.rs`), plus co-relocated non-.rs assets `fixtures/*.json` (`20` compile-time `include_str!` JSON files loaded by `mub6_fixtures.rs:131,144`), `INVARIANT_SYSTEMS.md`, and `runs/` (`runs/mub6/szollosi_triad_search_receipt.json`); trait-inverts `solvers`/`certifiers` (across `11` `mub6_*.rs` + `d6_exact_tangent_obstruction.rs` files), decouples `engine_functional::phi1` (`mub6_global_gluing.rs:553,571`) & `engine_wdp::ddc` (`mub6_basis_extension_packet.rs:7,286,315,337`), notes external `../mub/public-export/evidence` `CARGO_MANIFEST_DIR` checks in `local_transport.rs:292` & `global_atlas.rs:370`, updates `CARGO_MANIFEST_DIR` artifact depths (incl. `5 ../ -> 3 ../` in `mub6_basis_extension_packet.rs:410-413` & `mub6_moduli_atlas.rs:35-38`, and `../../tests/mub/artifacts -> ../../../tests/mub/artifacts` across `mub6_*.rs`/`mub_*.rs` for in-place `code/rust/tests/mub/artifacts/`), and drops `wdp`/`runtime`/`quantum_physics` deps.
+4. `math/mub/runtime_bridge/` (`omega_mub_bridge`, **Tier 5 leaf**, `11` `.rs` files + new `Cargo.toml` created in M3 declaring **`14`** downward workspace deps: `omega_mub`, `omega_mub_math`, `engine_types`, `engine_policy`, `engine_contracts`, `engine_number_theory`, `linear_algebra`, `engine_category_theory`, `engine_homotopy_type_theory`, `engine_functional`, `engine_solvers`, `engine_quantum_physics` [for `examples/grade_*`], `engine_wdp`, `engine_state`, plus external deps `num-bigint`, `num-integer`, `num-rational`, `num-traits`, `serde`, `serde_json`, `sha2`, `thiserror`, optional `pyo3` [`python`/`extension-module` features], and `[build-dependencies] governance` if using workspace build hook): `runtime_adapter.rs`, `deep_run/{mod,tests}.rs` (noting `tests.rs:27,99` external `../mub/public-export/evidence` check), `bin/mub_deep_run.rs` (from `sciences/physics/quantum_physics/mub/bin/mub_deep_run.rs`), `python.rs`, `tests/invariant_systems_replay.rs` (resolving `line 123` `env!("CARGO_BIN_EXE_mub_invariant_systems")` cross-package Cargo break in M3 by invoking `cargo run --offline --locked -p omega_mub --bin mub_invariant_systems` / pre-built sibling binary, or splitting `lines 1-251, 280-529` CLI tests into `math/mub/systems/tests/` while keeping `lines 253-278` `runtime_adapter` test in `math/mub/runtime_bridge/tests/`), `mub_cochain.rs` (from `wdp/ddc/mub_cochain.rs`, rewiring `line 11 crate::ddc -> engine_wdp::ddc`), plus the `4` MUB-coupled Cargo `[[example]]` files from `sciences/physics/quantum_physics/mub/examples/` (`grade_one_remaining.rs` and `grade_two_agent_six/{main,mub,wdp}.rs`); rewire `crate::` -> `omega_mub::` in `deep_run/*`/`python.rs`/`runtime_adapter.rs`, all `43` `engine_quantum_physics::mub::* -> omega_mub::mub::*` sites across `deep_run/mod.rs` (`20`), `deep_run/tests.rs` (`14`), and `invariant_systems_replay.rs` (`9` + `lines 497-498`), and `omega_mub::{deep_run,runtime_adapter}` -> `omega_mub_bridge::{...}` in `mub_deep_run.rs:4` & `invariant_systems_replay.rs:255`; zero `Tier 1b` MUB crate may depend on `runtime_bridge/` and zero MUB files/code exist outside `code/rust/math/mub/`.
 
-Folder / scope: `*` (Math)
+**Lowercase `code/rust/math/mub/` Rationale (vs. the requested `code\rust\math\MUB` path):** The workspace retains canonical lowercase `code/rust/math/mub/` rather than introducing an uppercase `MUB` directory because: (a) `code/rust/Cargo.toml` sets `[workspace.lints.rust] non_snake_case = "deny"`, (b) `.agents/AGENTS.md` enforces lowercase filenames and forbids cross-component path case collisions on Windows NTFS, and (c) existing tracked paths (`code/rust/math/mub/`, `reviewed_language_pairs.json`, `check_dual_home_parity.py`, and CI manifests) all bind `math/mub/`. Shared non-MUB algebraic prerequisites (`math/lie_theory/{heisenberg,weyl_operators}.rs` and `math/number_theory/cyclotomic*.rs`) remain in their base `math/` crates; no MUB implementation code remains in `sciences/physics/` (and `composition_tensor_mub.rs` is renamed to `composition_tensor.rs`; `quantum_physics/lib.rs`, `campaigns/mod.rs`, `math/combinatorics/lib.rs`, `functional/lib.rs`, `wdp/ddc/mod.rs`, and `quantum_physics/mub/{lib,mod}.rs` detach moved MUB `pub mod`/`pub use` exports, while `symbol_host.rs:774-811` `build_mub6_det_cycle`, `campaigns/carrier.rs:7,30-47` `carrier_d3_mub_tomography` [decoupling `verify_d3_carrier_state_count` `lines 125, 129-139` & `#[cfg(test)] line 279` synchronously with `tests/finite_qm_integration_tests.rs:1,142-146`], `finite_field_gauss_norm.rs`, `composite_mub.rs`, `legacy_suites.rs:141,242-292,640-655`, `qm_suite.rs`, `finite_qm_expressibility_and_measurement.rs:635-676`, and `ch05_quantum_carriers.rs:157,178` + `tests/port/wdp/chapters.rs:173,176` are extracted or decoupled in M3).
 
-Canonical crates: `linear_algebra`, `algebraic_fields`, `engine_number_theory`,
-`engine_combinatorics`, `engine_category_theory`,
-`engine_higher_category_theory`, `engine_homotopy_type_theory`,
-`engine_fusion_categories`, `engine_functional`, `engine_lie_theory`,
-`engine_operad_theory`, `engine_homology`, `engine_sheaf_theory`,
-`engine_holonomy`, `engine_finite_probability`, `engine_solvers`
+### Tier 2 — Compute & Solver Engines (`compute/`) — `151` target entries
+- **Crates:** `compute/certifiers/` (`engine_certifiers`), `compute/replay/` (`engine_replay`), `compute/functional/` (`engine_functional`, absorbing `core/types/` DTOs & `core/policy/trichotomy::classify_exact` + co-relocating `functional/{LICENSE,tests/fixtures/{functional_factory_vectors,state_trace_distance}.json}`, while exporting `operator_theory/` + `5` QM files + `tests/fixtures/finite_hermitian_spectrum.json` to `sciences/physics/`, `mub_feasibility_wall.rs` to `math/mub/systems/`, and `ast_dependency_complex.rs` [`+ ast_dependency_complex_golden.json`] to `governance/`), `compute/solvers/` (`engine_solvers` + `zed/` [`+ cert_cohomology_c011_golden.json` & `zed/{Cargo.lock,README.md}`] minus `solver_gauge_yang_mills`, `solver_quantum_lefschetz_thimble`, `solver_crn_deficiency`, `router_swarm_learning_client`, and decoupling the live `Tier 2 -> Tier 4` upward dependency **`engine_solvers -> lggr_evaluation`** at `solvers/Cargo.toml:31` by moving `solvers/cert_lggr_soundness.rs:34-37` `pub use lggr_evaluation::lggr_v::*` & test `985-1002` to `domains/lggr/` / `tests/`, keeping generic blind-spot/capacity math for `solvers/cert_channel_capacity.rs:21` in `compute/solvers/` in M4), and `compute/atpu/omega_atpu/` (`omega_atpu` pure compute engine + `README.md` & `hdl/**` [`22` tracked files]; `atpu_c5*` hardware/firmware hosts relocate to `Tier 5 platform/`).
 
-Responsibility: Exact matrix/polynomial/field algebra, homological & categorical
-structures, optimization/projection solvers.
+### Tier 3 — Domain Sciences (`sciences/`) — `825` target entries (`613` `physics` + `212` `other_sciences`)
+- **Physics (`sciences/physics/`, `613` entries):** `engine_quantum_physics`, `omega_qed`, `omega_qcd`, `engine_majorana`, `tfqm_fsp`, `tfqm_ravera_dfm`, `tfqm_chsh_norm_admission`, `tfqm_classical_action_wave`, `tfqm_tensor_composition`, `tfqm_gleason_checks` (break `L3->L7` dep on `codex_check_common`), `omega_general_relativity`, `null-cone-replay`, `least_action_replay` (break `L3->L6` dep on `governance`). Absorbs physics extractions from `core/`, `math/`, `functional/`, `solvers/`, `wdp/` (`instrument_adapter` -> update `wdp/measurement_packet.rs:34` & `wdp/examples/finite_derivations.rs:28`), `lggr/` (`bell` -> update `tests/lggr/derivations.rs:4`), and `runtime/` (retiring `runtime/runtime/quantum/` & `operator_algebra_engine.rs` QM duplicates; updating `runtime/runtime/obstruction_branch_search.rs:9` -> `crate::diagnostics::residual_density_bridge`), updates all `6` moved `rust_file` paths in `verification/textbook_problems.rs` (`Q02` line `428`, `Q23` line `449`, `Q29` line `455`, `Q33` line `459`, `Q34` line `460`, `Q40` line `466`) synchronously with `tests/qm_atlas_loc.rs`, while exporting all MUB crates/modules to `math/mub/`.
+- **Other Sciences (`212` entries):** `sciences/biology` (`omega_biology`), `sciences/chemistry` (`omega_chemistry` + `crn_deficiency.rs`), `sciences/economics` (`omega_economics`), `sciences/machine_learning` (`omega_machine_learning`). Note `186` of `207` current `.rs` files across these four crates carry `human_llm_best_effort_slop` scaffold markers scheduled for M4 audit/pruning.
 
-### L2
+### Tier 4 — Research Domain Programmes (`domains/`) — `817` target entries
+- **Crates:** `domains/wdp/` (`engine_wdp` + root WDP modules + `empirical_presheaf/` + `57` PFP controls + `LICENSE`/`po000_24g2.md`/`fixtures/*`), `domains/po/`, `domains/presentation/`, `domains/lggr/` (`lggr_derivations` + `lggr_evaluation` + `README.md`), `domains/cognitive_warfare/` (`inquiry-boundary`), `domains/auth_incompleteness/` (`tfqm_auth_incompleteness` + `Cargo.lock`), `domains/code_manipulation/` (`code_manipulation` + `fixtures/*.json`), `domains/divergence/` (`perception-divergence`), `domains/genesis_tm/` (`tfqm_genesis_tm`), `domains/variety_fisher/` (`tfqm_variety_fisher`), `domains/variety_graph/` (`tfqm_variety_graph`).
 
-Folder / scope: `*` (Physics & WDP)
+### Tier 5 — Platform, Protocol & Execution Hosts (`platform/` + `math/mub/runtime_bridge/`) — `554` target entries (`543` `platform` + `11` `math` MUB `runtime_bridge/` leaf)
+- **Crates:** `platform/protocol/` (`omega_intelligence`, `omega_sandbox`, `omega_operad_canon` [updating `render.rs:8` `JSON_PATH` + `canon/operad_canon.json`], `omega_operads`, `omega_epistemic_immune_system` consolidating `pfp_immune` & `prompt_civilization/immune`, `omega_prompt_civilization`, `pfp_operads`, `omega_obstruction_transfer`, `tfqm_three_role_gate`, `operad_kernel/` + all protocol `tests/fixtures/`, `receipts/`, and `examples/`), `platform/runtime/` (`engine_lifts`, `engine_pipelines`, `engine_runtime`, `engine_state`, `engine_symbol_host_runtime` [owning `f2.rs`, decoupling `grade_two_pauli.rs`'s dual `#[path]`s and extracting `stabilizer/` to `Tier 3` in M4], `diagnostics/`, `router_swarm_learning_client.rs`, all `LICENSE`/`fixtures/`/`catalog/`/`pfp_gate/`/`aggregate_rules/` assets, and eliminating `runtime/runtime/tests/math_ownership_gcd_consumers.rs`'s `27` upward `L5 -> L7` `#[path]` inclusions in M5), `platform/autop/` (`auto_p` + `contracts/nf.classical.bcnf.yaml`, `omega_autop_s1`, `omega_autop_s2` + `README.md`/`contract.json`/`examples/*`; updating hardcoded `"code/rust/autop/autop_s{1,2}..."` receipt paths in `s3_support/mod.rs:301-315` with `s3_lean_receipt.json`), `platform/atpu_c5*` (`omega_atpu_c5`, `omega_atpu_c5_protocol`, `omega_atpu_c5_firmware` + `memory.x`/`README.md`/`LICENSE-rp-rs-MIT`; `depth delta = 0` on `atpu/atpu_c5/` -> `platform/atpu_c5/` so `.ancestors().nth(4)` / `4 ../` stay unchanged while updating hardcoded `"code/rust/atpu/atpu_c5*"` receipt paths in `firmware_bundle.rs:33` & `lean.rs:243-257` with `firmware/manifest.json` & `s4_circuit_lean_receipt.json`), and leaf `math/mub/runtime_bridge/` (`omega_mub_bridge`, `11` `.rs` files including `bin/mub_deep_run.rs`, `mub_cochain.rs`, and the `4` MUB-coupled `quantum_physics/mub/examples/`).
 
-Canonical crates: `engine_quantum_physics`, `omega_qed`,
-`omega_general_relativity`, `omega_mub`, `engine_majorana`, `engine_wdp` (at `wdp/`),
-`lggr_derivations`, `lggr_evaluation` (unified with `epk`)
+### Tier 6 — Governance & Tooling (`governance/` & `tools/`) — `29` target entries
+- **Crates & Files:** Workspace root `Cargo.toml` (`build.rs` dissolved; root `.gitkeep`, `Cargo.lock`, `Makefile`, `inventory.jsonl` remain at `code/rust/`), `governance` (adding `ast_dependency_complex.rs` and the compiled `arch-gate` binary in M1.2; fixing `validate_architecture.rs` in `core/contracts/`; retiring duplicate `math/algebraic_fields/build.rs` hook into `governance/hook/build.rs` in M2), `tools/energy_slope_harness`, `tools/first_things_review`, `tools/der117_bridge` (`der117_bellman_bridge`), `tools/source_inventory.rs`, `tools/test_scan_links.rs`, and frozen `tools/archive/`.
+- **`tools/der117_bridge/` Reconciliation:** Stays in `Tier 6 tools/` matching [PROJECT.md](../../PROJECT.md) and `DER-9135` (`dag/v2/nodes/1e/der-9135.json`); M5 removes/decouples its `Tier 7` `checks_g06` dependency (extracting reusable `acquisition_minimax` logic or decoupling the bridge). (`tools/lean_receipt_closure.rs` moves to `Tier 7 checks/checks_g03/bin/lean_receipt_closure.rs`.)
 
-Responsibility: Finite QM, MUB6 covers, QED, discrete GR, Majorana, WDP/LGGR/EPK
-engines.
-
-### L3
-
-Folder / scope: `*` (Derivations)
-
-Canonical crates: `tfqm_genesis_tm`, `tfqm_gleason_checks`,
-`tfqm_chsh_norm_admission`, `tfqm_classical_action_wave`, `tfqm_fsp`,
-`tfqm_ravera_dfm`, `tfqm_three_role_gate`, `tfqm_variety_fisher`,
-`tfqm_variety_graph`, `least_action_replay`, `tfqm_auth_incompleteness`,
-`tfqm_tensor_composition`, `inquiry-boundary`, `perception-divergence`,
-`code_manipulation`
-
-Responsibility: Omega Codex derivation-specific witnesses and replay crates
-bound to DAG derivation nodes.
-
-### L4
-
-Folder / scope: `sciences/`
-
-Canonical crates: `omega_biology`, `omega_chemistry`, `omega_economics`,
-`omega_machine_learning`
-
-Responsibility: Domain sciences imported from Anomalon without duplicate copies.
-
-### L5
-
-Folder / scope: `protocol/`
-
-Canonical crates: `omega_intelligence`, `omega_sandbox`, `omega_operad_canon`,
-`omega_operads`, `omega_epistemic_immune_system`, `omega_prompt_civilization`
-(unified with `prompt_evolution`), `pfp_immune`, `pfp_operads`,
-`omega_obstruction_transfer` (`pfp_runtime` is superseded by canonical L6
-`engine_symbol_host_runtime` using canonical L0
-`core/contracts/corpus/contracts_pfp/` and
-`core/contracts/build_support/contract_shapes_build.rs`; PFP `pfp_runtime`
-test/alias reconciliation plus `pfp` & `core_adversary` -> `omega_woland` are
-deferred to L6 / Slice 4)
-
-Responsibility: Protocol, operadic composition, epistemic immune, and
-isolation-seam crates deduplicated across Anomalon, PFP, and OC.
-
-### L6
-
-Folder / scope: `runtime/`
-
-Canonical crates: `omega_engines`, `omega_symbol_game`,
-`engine_symbol_host_runtime` (single canonical Symbol Game / PFP runtime
-unifying Anomalon `omega_symbol_game_runtime` and PFP `pfp_runtime`),
-`omega_woland` (unifying Anomalon `omega_woland` & PFP `core_adversary`),
-`omega_woland_bench`, `pfp`, `auto_p`, `omega_autop_s1`, `omega_autop_s2`,
-`omega_atpu_c5*`, `omega_atpu`, `engine_lifts`, `engine_pipelines`,
-`engine_runtime`, `engine_state`, `omega_search`, `omega_prompt_workbench`,
-`omega_mcp_client`, `alpha_engine`, `omega_task_harness`, `omega_id_run`,
-`omega_terminalizers`, `omega_wdp_action_host`
-
-Responsibility: Execution runtimes, swarm orchestration, hardware/formal
-pipelines, Symbol Game host runtime.
-
-### L7
-
-Folder / scope: `tools/`
-
-Canonical crates: `governance`, `pfp_cli`, `pfp_native_sidecar_host`,
-`energy_slope_harness`, `first_things_review`, `der117_bridge`,
-`omega_language_census`, `omega_context_verify`
-
-Responsibility: CLI tools, sidecar hosts, governance contract/score checker, and
-review harnesses.
-
-### L8
-
-Folder / scope: `checks/` & `tests/`
-
-Canonical crates: `checks_g01`–`checks_g10`, `codex_check_common`,
-`normal_forms`, `e2e_campaign`, consolidated `tests/`
-
-Responsibility: Repository-wide DAG, Lean, receipt, and regression verifiers.
+### Tier 7 — Repository Checks & Test Harnesses (`checks/` & `tests/`) — `1,165` target entries
+- **Crates:** `checks_g01`–`checks_g10`, `codex_check_common`, `normal_forms` (internalizing `6` duplicated `tests/normal_forms_*` wrappers into `checks/normal_forms/tests/`), unified `tests/` (`e2e_campaign`, consolidating `13` non-workspace `tests/*.toml` manifests and retiring `4` byte-identical `tests/tfqm_*` twins, while relocating MUB fixture receipt tests `tests/mub/*` + `tests/validator_tests.rs` to `math/mub/systems/tests/` and detaching `tests/fixture_register.rs` `#[path]` in M3). Eliminates `runtime/runtime/tests/math_ownership_gcd_consumers.rs`'s `27` `#[path]`s, repairs/retires pre-existing broken `#[path]` targets in `checks_g03/tests/finite_chain_clock.rs`, `checks_g05/tests/test_lggr_*.rs`, and `tests/tfqm_fqm_archive/publication.rs` (`4` missing `atlas/archive/` targets) in M5, and updates live path checks in `checks_g03/tests/test_terms_ledger.rs`, `checks_g03/validate.rs` (`CW_CRATE_TESTS`), `checks_g05/{audit_wdp_derivation_papers,claim_scope_receipts}.rs`, `checks_g06/tests/test_local_ci.rs` (synced with `gates.toml`), `checks_g07/tests/test_learning_swarm_stage9.rs:556`, `checks_g09/tests/support/lggr_custody.rs`, `checks/common/python_port.rs:101`, and `tests/qm_atlas_loc.rs` synchronously across M2–M5.
 
 ---
 
-## 3. Deduplication & Naming Policy
+## 3. Anti-Duplication, Manifest & Move Invariants
 
-1. **One canonical crate per domain:** Twin crates differing only by `engine_*`
-   / `omega_*` / `core_*` prefixes and mechanical `// Origin:` / `// Claim:
-   urn:...` stamps are merged once into the single canonical crate in
-   `code/rust`.
-2. **Strip mechanical rebranding on import:** Rewrite internal `omega_*` /
-   `core_*` crate imports to the canonical `omega_codex` package names, preserve
-   pure LF (`\n`), and remove stale external `// Origin: omega_engine/...` or
-   `// Origin: engine/...` comments rather than preserving artificial forks.
-3. **Transition aliases only in `[workspace.dependencies]`:** When importing
-   downstream crates that reference `omega_*` or `core_*` package names, map
-   aliases cleanly in `code/rust/Cargo.toml` (`omega_kernel = { package =
-   "engine_kernel", path = "core/kernel" }`) rather than duplicating crates or
-   breaking downstream callers.
-4. **Clean tests & hygiene:** Centralized governance records live outside
-   `code/rust/` under `governance/rust/records/` (managed via
-   `governance/rust/make_contract.py` and `code/rust/Makefile`), keeping
-   `code/rust/` free of `.contract.score.yaml` / `.doc.yaml` sidecars.
+1. **Single canonical mathematical & wire owners:** No crate may privately redefine canonical primitives (`ExactRat`, `Rational`, `Interval`, `RationalInterval`, `GaussianRat`/`GaussianRational`, `EisensteinRat`/`EisensteinInt`/`Eisenstein`, `Cyc*`/`Cyclotomic*`, `BasicMatrix`, `ExactMatrix`, `RationalMatrix`, `F2Matrix`, `Gf2Matrix`, `gcd_*`, `rref`, `row_reduce`, `pyjson`), which belong strictly in `math/number_theory`, `math/linear_algebra`, `math/homology`, `core/kernel`, or `checks/common/`. Twin crates (`omega_ooutwire_primitives`, `algebraic_fields`, `math/homology/tfqm/`, `runtime/runtime/quantum/`, `tests/tfqm_*` twins) and root `omega_codex_kernels` `lib.rs` are retired/dissolved.
+2. **`directory_moves.tsv` 1-hop non-overlapping invariant:** Any move manifest (such as `code/rust/math/directory_moves.tsv`) must define valid 2-column TSV entries (`old`, `new`) with `old != new`, zero chained multi-hop paths, and non-overlapping directory prefixes (`!new.starts_with(&(old + "/")) && !old.starts_with(&(new + "/"))`), matching the collision-free target map in [rust_file_inventory.md](rust_file_inventory.md).
+3. **Workspace `[lints]` inheritance & clippy compliance:** Workspace root `Cargo.toml` enforces `[workspace.lints.rust]` (`non_snake_case`, `non_camel_case_types`, `non_upper_case_globals` = `"deny"`), while `governance/clippy.toml` governs complexity/nesting; M5 adds `[lints] workspace = true` across all remaining member `Cargo.toml`s (currently `92` manifests emit `missing_lints_inheritance` warnings).
+4. **Pure UTF-8 without BOM, pure LF (`\n`), no mechanical rebranding stamps, and zero smuggling:** Strip stale `// Origin:` / `// Claim:` duplication forks cleanly, keep centralized governance records outside `code/rust/` under `governance/rust/records/`, and eliminate every cross-crate `#[path]` and `include!` escape.
 
 ---
 
-## 4. Receipt & DAG Pin Policy
+## 4. Normative Executable Enforcement Contract (Planned in M1.2)
 
-Several paths under `code/rust/` are pinned by live executable verifiers and
-committed cryptographic receipts:
+> **Status Notice:** The executable enforcement binaries specified below are **planned for Milestone M1.2**; they are **not yet compiled or executed in M1.1**. Prose in this document carries `AuthorityEffect: None`.
 
-- `operations/cicd/gates.toml` (`rust_build`, `autop_s1`, `autop_s2`,
-  `autop_s3`, `atpu_s4`, `atpu_s4_firmware`, `lggr_rust`, `cw_*`,
-  `tfqm_ravera_dfm`)
-
-- `dag/derivations/integration/verification/rust_kernels_verification.json`
-  (`code/rust/Cargo.toml`, `Cargo.lock`,
-  `src/core/omega_codex_kernels/Cargo.toml`, `src/lib.rs`,
-  `tests/{unit,integration,e2e,mutation}/...`)
-
-- `dag/derivations/integration/dita_torus_replay/replay.omega-mub.json`
-  (`Cargo.lock`, `src/core/kernel/src/interval.rs`, `src/mub/...`,
-  `src/number_theory/...`, `tests/mub/test_dita_torus_replay.rs`)
-
-- `dag/derivation_dag.json` and `dag/tripartite_correspondence_audit.json`
-
-- `code/rust/src/checks/checks_g01`–`checks_g10`
-
-The user-authorized physics reorganization and source-folder removal changed
-these filesystem locations. Historical receipts and manifests retain their
-original paths and hashes. Rust receipts that relied on the retired physics
-ledgers need a current path and a matching digest for verification.
-Affected receipt and governance binding updates remain follow-up work.
+1. **`governance::arch_gate` & `arch-gate` CLI (`code/rust/governance/`):**
+   - **CLI:** `arch-gate [--root <REPO_ROOT>] [--mode <strict|baseline>] [--baseline <PATH>] [--format <text|json>] [--cargo-metadata <PATH>]` (defaults: `--root .`, `--mode baseline`, `--baseline code/rust/governance/arch_baseline.json`, `--format text`; fail-closed exit `0` clean, `1` gate violation, `2` usage/IO/metadata error).
+   - **Lint Purity:** Enforces `governance/lib.rs` attributes (`#![forbid(unsafe_code)]`, `#![deny(missing_docs, clippy::unwrap_used, clippy::expect_used, clippy::indexing_slicing, clippy::panic, clippy::arithmetic_side_effects)]`) and `governance/clippy.toml` under `cargo clippy --offline --locked --manifest-path code/rust/Cargo.toml -p governance --all-targets -- -D warnings`.
+   - **Deterministic Rules Checked:**
+     * *Tier DAG & Smuggling:* `tier_inversion`, `intra_math_inversion`, `path_smuggling`, `out_of_tree_target`, `loose_root_rs` (mapping workspace crates from `cargo metadata` to Tiers `0..7` / `1a` / `1b` / `math/mub/runtime_bridge` leaf).
+     * *MUB Exclusivity:* `mub_outside_canonical_dir` and `mub_upward_dep` (exempting shared prerequisites in `math/lie_theory/{heisenberg,weyl_operators}` and `math/number_theory/cyclotomic*`, non-implementation contract/claim ledgers, and `governance/arch_gate`).
+     * *Anti-Duplication:* `duplicate_primitive` and `twin_crate` across private redefinitions of canonical math/wire primitives and twin manifests.
+     * *Workspace Hygiene:* `missing_workspace_lints` (`[lints] workspace = true`) and `directory_moves_overlap` (1-hop non-overlapping `directory_moves.tsv` check).
+   - **Baseline Ratchet:** `code/rust/governance/arch_baseline.json` pins M1 pre-refactor findings so `--mode baseline` fails immediately on any newly introduced violation while `--mode strict` tracks burn-down across M2–M5 to zero findings.
+2. **`validate_architecture` Binary (`code/rust/core/contracts/`):**
+   - Registered as `[[bin]] name = "validate_architecture"` (`path = "validate_architecture.rs"`) in `code/rust/core/contracts/Cargo.toml` with legacy `contracts/rust` and `crates/` paths repaired to `code/rust/` in M1.2.
 
 ---
 
-## 5. Consolidation Roadmap
+## 5. Receipt & DAG Pin Policy
 
-Full machine-readable inventory and twin diffs live in
-`governance/rust/manifests/golden_rust_audit.json` and
-`governance/rust/manifests/golden_rust_audit.md`.
+Several paths under `code/rust/` are referenced by executable CI gates (`operations/cicd/gates.toml`), historical verification receipts (`dag/derivations/integration/verification/rust_kernels_verification.json`, `dag/derivations/integration/dita_torus_replay/replay.omega-mub.json`), and DAG records (`dag/derivation_dag.json`, `dag/tripartite_correspondence_audit.json`, `dag/v2/nodes/**`).
 
-1. **Slice 1 (merged):** `ARCHITECTURE.md` + `L0 core/` unification
-   (`engine_kernel`, `engine_types`, `engine_policy`, `engine_replay`,
-   `engine_certifiers`, `engine_contracts`) + `omega_ooutwire_primitives` import
-   from PFP.
-2. **Slice 2 (merged, #532):** `L1 math/` & `L2 physics/` unification — deferred
-   `engine_types` exact-rational diagnostics (`diagnostic_vector`,
-   `xi_diagnostic`, `dual_witness`) paired with `engine_functional`
-   (`ast_dependency_complex`, `regime_obstruction`, `quantum_gaps`, `xi`,
-   `norms`, `phi1`), `engine_solvers` (`cert_claim_terms_gate`,
-   `cert_cohomology_c011`, `cert_reasoning_gates`,
-   `router_swarm_learning_client`, `solver_f2_cubic_fibre_peel`),
-   `lggr_evaluation` (`witnesses`), and `engine_wdp` (`action_observation`,
-   `institution`, `institution_ic`, `mutation_suite`,
-   `observation_cost::parse_canonical_rational`, `bin/obl04_correspondence`, and
-   `omega_ooutwire_primitives` dependency).
-3. **Slice 3 (current):** `L4 sciences/` (`omega_biology`, `omega_chemistry`,
-   `omega_economics`, `omega_machine_learning`) & `L5 protocol/`
-   (`omega_intelligence`, `omega_sandbox`, `omega_operad_canon`,
-   `omega_operads`, `omega_epistemic_immune_system`, `omega_prompt_civilization`
-   unified with `runtime/prompt_evolution`, `pfp_immune`, `pfp_operads`,
-   `omega_obstruction_transfer`). PFP `pfp_runtime` (alongside its
-   `contracts_pfp`/`contract_shapes_build.rs` duplicates) is superseded by
-   canonical L6 `engine_symbol_host_runtime` (`runtime/symbol_host_runtime`) and
-   canonical L0 `core/contracts/`, with PFP `pfp_runtime` test/alias
-   reconciliation, `pfp` (which depends on L6
-   `omega_engines`/`engine_pipelines`), and PFP `core_adversary` (a 95-file twin
-   of L6 `omega_woland`, which depends on L6 `engine_symbol_host_runtime`)
-   deferred to Slice 4 to preserve strict inward dependencies and avoid
-   duplicate twin crates.
-4. **Slice 4 (next):** `L6 runtime/` & `L7 tools/` (`omega_engines`,
-   `omega_woland` unifying PFP `core_adversary`'s `000a750b0` operad-canon
-   delta, `pfp` + `pfp_runtime` test/alias reconciliation against
-   `engine_symbol_host_runtime`, `omega_symbol_game`, `omega_search`,
-   `omega_prompt_workbench`, `omega_mcp_client`, `alpha_engine`, `omega_*`
-   harnesses, `pfp_cli`, `pfp_native_sidecar_host`; note `auto_p` under
-   `autop/auto_p` and `omega_atpu` under `atpu/omega_atpu` already landed on
-   `main` in PR `#543`).
-5. **Slice 5:** Orphan / standalone workspace cleanup (`tests/` deduplication,
-   remaining unique TFQM MUB/six_module/l4a_six artifacts), `code/rust`
-   clippy/unwrap hardening, and coordinated DAG/receipt updates.
+Historical receipts and manifests retain their pinned paths and hashes unchanged. When M2–M5 relocate live workspace crates (such as `omega_codex_kernels`, `omega_mub`, `zed`, `lggr`, `atpu`, `autop`, `inquiry-boundary`, or `tfqm_ravera_dfm`), the same migration milestone must coordinate `operations/cicd/gates.toml` and live verification bindings, leaving historical frozen receipts intact.
+
+---
+
+## 6. Consolidation Roadmap
+
+Full baseline findings and current-vs-target file dispositions live in [PROJECT.md](../../PROJECT.md), [rust_file_inventory.md](rust_file_inventory.md), and the historical audit snapshot [governance/rust/manifests/golden_rust_audit.md](../../governance/rust/manifests/golden_rust_audit.md).
+
+1. **M1 (Active — Baseline & Architecture Gate):** Populate `/opt/cargo` offline cache, capture baseline `check`/`clippy`/`test`/`governance-check` status, update architecture docs & complete `4,940`-file `rust_file_inventory.md` (`M1.1`), and implement compiled Rust `arch-gate` + repair `validate_architecture.rs` (`M1.2`).
+2. **M2 (Core & Math Foundation Cleanup):** Break all `Tier 0 -> Tier 1a+` and `Tier 1a/1b -> Tier 2+` upward dependencies, retire `omega_ooutwire_primitives`, `algebraic_fields`, and `math/homology/tfqm/`, promote `engine_information_theory`, detach `core/types/lib.rs`'s `23` `pub mod` & `7` `pub use` re-exports, migrate `core/policy/trichotomy::classify_exact` callers & `algebraic_fields` callers (`20` `quantum_physics/*.rs` files -> `linear_algebra::{backend::basic_matrix, exact_field::*, image_kernel, scalars}` / `engine_number_theory::{rational, GaussianRat}`, removing redundant `From<ExactFieldError>` shims in `math/lie_theory/lib.rs:167-189` & `general_relativity/lib.rs:137-142`), update `contract_descriptors.rs` & `checks/` live `information_theory/` checks, and dissolve root `omega_codex_kernels` `lib.rs`.
+3. **M3 (MUB Exclusivity Containment):** Consolidate all `252` tracked live MUB files (`249` `.rs` + `3` `.toml`, plus `1` new `math/mub/runtime_bridge/Cargo.toml` = `253` post-M3) exclusively under `math/mub/{n6_cover, math, systems, runtime_bridge}` (with companion non-`.rs` assets `DESIGN.md` & `dita_fourier_tile.json` -> `n6_cover/`, `center_witness.txt`, `cube_fibers_lean.tsv`, & `check_center_witness.py` -> `math/`, `sciences/physics/quantum_physics/mub/` `fixtures/*.json` [`20` files], `INVARIANT_SYSTEMS.md`, & `runs/` -> `systems/`, and `7` moving non-artifact `tests/mub/` files -> `math/mub/systems/tests/`, while **`code/rust/tests/mub/artifacts/` [`8` files] and `tests/mub_target_a*_receipt.json` [`4`] stay preserved in place per `PROJECT.md:92`**), update `code/rust/Cargo.toml` (`"math/mub" -> "math/mub/math"`, `"sciences/physics/quantum_physics/mub" -> "math/mub/systems"`, `"math/mub/runtime_bridge"`), update `runtime/runtime/{Cargo.toml,qm_engine_bridge.rs:9}` (`tomography -> omega_mub::tomography`), remove MUB code/exports from `sciences/physics/`, `math/combinatorics/`, `functional/`, `runtime/symbol_host_runtime/`, `wdp/`, and `tests/`, update `governance/{policy,baseline}.json` & `test_e2e_t2_gov_boundaries.py`, and sync `check_dual_home_parity.py`, `experiments/mub_derivations/inventory/language_maps.py:19,57-64`, & standalone `mub_n6_cover`.
+4. **M4 (Compute & Sciences Consolidation):** Relocate `functional/`, `solvers/`, `atpu/omega_atpu/`, `core/certifiers/`, `core/replay/` (plus companion non-`.rs` assets) to `Tier 2 compute/`; consolidate `sciences/physics/` (breaking `L3->L6/L7` edges, retiring `runtime/runtime/quantum/` twins, co-relocating `finite_hermitian_spectrum.json`, updating `wdp` `instrument_adapter` callers) and audit `186` `other_sciences` slop scaffolds.
+5. **M5 (Domains, Platform, Checks/Tests & Workspace Hardening):** Populate `Tier 4 domains/` and `Tier 5 platform/` (with all companion `.json`/`.yaml`/`.md`/`Cargo.lock`/`.atp`/`.autop`/`memory.x` assets and `operad_canon/render.rs:8` `JSON_PATH`), unify `Tier 7 checks/` & `tests/` (consolidating `13` standalone `tests/*.toml`s and `6` `normal_forms_*` wrappers, decoupling `der117_bridge` from `checks_g06`, updating `checks_g03/validate.rs`, `checks_g05/`, `checks_g06/test_local_ci.rs`, `checks/common/python_port.rs`, `textbook_problems.rs` & `tests/qm_atlas_loc.rs`, and fixing broken `checks_g03`/`checks_g05` test paths), add `[lints] workspace = true`, and tighten `arch-gate` to 0 violations.

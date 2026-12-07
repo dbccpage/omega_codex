@@ -1,42 +1,43 @@
 # Physics
 
-The Rust physics area is rooted here. Quantum topics live beneath
-[quantum_physics](quantum_physics/Cargo.toml); general relativity lives beneath
-[relativity/general_relativity](relativity/general_relativity/Cargo.toml).
+**AuthorityEffect:** None. Index of current `code/rust/sciences/physics/` crates and their target M2–M4 consolidation under [ARCHITECTURE.md](../../ARCHITECTURE.md) (`Tier 3`).
 
-The quantum library groups states, observables, measurement, foundations,
-dynamics, channels, information, computing, many-body systems, matter,
-scattering, gravity, representations and verification into subject folders.
+The Rust physics area is rooted here. Quantum topics live beneath [quantum_physics](quantum_physics/Cargo.toml); general relativity lives beneath [relativity/general_relativity](relativity/general_relativity/Cargo.toml); action-replay verification lives beneath [verification/least_action_replay](verification/least_action_replay/Cargo.toml).
 
-Existing Cargo package names remain in use. The workspace manifest supplies
-their new locations. Rust module declarations point directly to the grouped
-source files.
+The quantum library groups states, observables, measurement, foundations, dynamics, channels, information, computing, many-body systems, matter, scattering, gravity, representations, and verification into subject folders. Existing Cargo package names remain in use (`14` manifests currently under `sciences/physics/`; `13` remain here after M3 relocates `omega_mub`).
 
-## Quantum packages
+## Current Physics Packages
 
-| Subject | Package manifest |
-| --- | --- |
-| Core QM | [engine_quantum_physics](quantum_physics/Cargo.toml) |
-| Electrodynamics | [omega_qed](quantum_physics/electrodynamics/Cargo.toml) |
-| Chromodynamics | [omega_qcd](quantum_physics/chromodynamics/Cargo.toml) |
-| Majorana models | [engine_majorana](quantum_physics/majorana/Cargo.toml) |
-| Fermion sign problem | [tfqm_fsp](quantum_physics/fermion_sign_problem/Cargo.toml) |
-| MUB applications/research | [omega_mub](quantum_physics/mub/Cargo.toml) |
-| Gleason verification | [tfqm_gleason_checks](quantum_physics/verification/gleason_checks/Cargo.toml) |
+### Quantum packages (`11` manifests under `quantum_physics/`)
 
-## Mathematical providers and chemistry
+| Subject | Cargo package | Package manifest | Target tier & migration notes |
+|---|---|---|---|
+| Core QM | `engine_quantum_physics` | [Cargo.toml](quantum_physics/Cargo.toml) | `Tier 3` — drops `algebraic_fields` twin (`20` callers) & external `tests/` `[[test]]` paths in M2/M4; attaches `gauge_selection` & `wdp_quantum_supplements` in `quantum_physics/lib.rs` + absorbs `17` QM examples (`[[example]]` targets) & `engine_information_theory` dep in M2 and `quantum_foundations` in M4 |
+| Electrodynamics | `omega_qed` | [electrodynamics/Cargo.toml](quantum_physics/electrodynamics/Cargo.toml) | `Tier 3` — stays (detach out-of-tree `[[test]] fqcd_strong_coupling_area_law_test` `lines 37–39` -> Tier 7 `tests/` in M4/M5) |
+| Chromodynamics | `omega_qcd` | [chromodynamics/Cargo.toml](quantum_physics/chromodynamics/Cargo.toml) | `Tier 3` — stays |
+| Majorana models | `engine_majorana` | [majorana/Cargo.toml](quantum_physics/majorana/Cargo.toml) | `Tier 3` — stays (detach out-of-tree `[[test]] majorana_syndrome_readout` `lines 31–33` -> Tier 7 `tests/` in M4/M5) |
+| Fermion sign problem | `tfqm_fsp` | [fermion_sign_problem/Cargo.toml](quantum_physics/fermion_sign_problem/Cargo.toml) | `Tier 3` — absorbs `sign_graph_types.rs` & `meron_*.rs` in M2; removes/re-homes `2` out-of-tree `retire_twin` `[[test]]` entries (`lines 25–31`) in M4/M5 |
+| Dressing field method | `tfqm_ravera_dfm` | [field_theory/dressing_field_method/Cargo.toml](quantum_physics/field_theory/dressing_field_method/Cargo.toml) | `Tier 3` — stays |
+| CHSH norm terms | `tfqm_chsh_norm_admission` | [foundations/chsh_norm_admission/Cargo.toml](quantum_physics/foundations/chsh_norm_admission/Cargo.toml) | `Tier 3` — stays |
+| Semiclassical action wave | `tfqm_classical_action_wave` | [semiclassical/classical_action_wave/Cargo.toml](quantum_physics/semiclassical/classical_action_wave/Cargo.toml) | `Tier 3` — stays |
+| Tensor composition | `tfqm_tensor_composition` | [states/tensor_composition/Cargo.toml](quantum_physics/states/tensor_composition/Cargo.toml) | `Tier 3` — stays |
+| Gleason verification | `tfqm_gleason_checks` | [verification/gleason_checks/Cargo.toml](quantum_physics/verification/gleason_checks/Cargo.toml) | `Tier 3` — breaks `L3 -> L7` `codex_check_common` dep in M4 |
+| MUB applications/research | `omega_mub` | [mub/Cargo.toml](quantum_physics/mub/Cargo.toml) | **Current only — M3 relocates** to [`math/mub/systems/`](../../math/mub/README.md) (`Tier 1b` + `Tier 5` `runtime_bridge/`) |
 
-General operator, spectral and norm mathematics lives in
-[functional/operator_theory](../../functional/operator_theory/mod.rs).
-Scalar and circle arithmetic lives in algebraic_fields and number_theory;
-category, fusion, probability and solver routines live in their math crates.
+### Relativity & Verification packages (`3` manifests)
 
-Quantum chemistry lives in
-[chemistry/quantum](../chemistry/quantum/quantum_chemistry.rs), applying QM
-to molecular structure and dynamics. Chemical application code stays with
-chemistry.
+| Subject | Cargo package | Package manifest | Target tier & migration notes |
+|---|---|---|---|
+| Discrete general relativity | `omega_general_relativity` | [relativity/general_relativity/Cargo.toml](relativity/general_relativity/Cargo.toml) | `Tier 3` — absorbs `math/linear_algebra/regge_exact/` + `relativity_stage7.rs` (adding `engine_information_theory` & `engine_quantum_physics` deps, dropping `algebraic_fields` + removing redundant `lib.rs:137-142` `From` shim) in M2 |
+| Null-cone replay | `null-cone-replay` | [relativity/null_cone_replay/Cargo.toml](relativity/null_cone_replay/Cargo.toml) | `Tier 3` — stays |
+| Least-action replay | `least_action_replay` | [verification/least_action_replay/Cargo.toml](verification/least_action_replay/Cargo.toml) | `Tier 3` — breaks `L3 -> L6` `governance` runtime dep in M4 |
+
+## MUB Exclusivity & Domain Boundaries (M2–M4)
+
+- **MUB exclusivity (M3):** All MUB crates and modules currently under `sciences/physics/quantum_physics/` (`quantum_physics/mub/` [incl. `mub/native/{char_two_parametric_gate.rs:4-7, d10_phase_a.rs:8}` -> `crate::mub::*`], `representations/mub.rs` & `representations/mub/*` [extracting `representations/mub.rs:558-1009` `representations_cross_verify` test to `Tier 7` / `runtime_bridge/` to prevent `Tier 1b -> Tier 3` inversion], `measurement/tomography.rs` [`tomography.rs:38`; updating `runtime/runtime/qm_engine_bridge.rs:9` & `runtime/runtime/Cargo.toml`], and `verification/campaigns/mub_reports.rs` [`mub_reports.rs:1,4-5`]) relocate to [math/mub/](../../math/mub/README.md) (`systems/`, with `deep_run/`, `bin/mub_deep_run.rs`, `runtime_adapter.rs`, `python.rs`, `tests/invariant_systems_replay.rs`, and the `4` MUB-coupled `quantum_physics/mub/examples/` [`grade_one_remaining.rs`, `grade_two_agent_six/{main,mub,wdp}.rs`] routed to `math/mub/runtime_bridge/`, keeping `0` MUB examples in `tests/examples/` and preserving `code/rust/tests/mub/artifacts/` in place per `PROJECT.md:92`). Drop/retarget moved MUB exports in `quantum_physics/lib.rs` (`lines 228–229, 263–264, 285–286, 304, 310, 312–318`), `quantum_physics/mub/{lib,mod}.rs`, and `verification/campaigns/mod.rs` (`lines 18, 57`; plus `line 1` `advanced_targets` in M2, updating `tests/suite_report.rs:144,162,203,238–255` `NAMES.len() == 93`). All partial MUB implementations and direct callers—`verification/campaigns/carrier.rs` (`Dimension3MubTomography` & `carrier_d3_mub_tomography()` lines `7, 30–47`, decoupling `verify_d3_carrier_state_count` `lines 125, 129–139` & `#[cfg(test)] line 279` synchronously with caller `tests/finite_qm_integration_tests.rs:1,142–146`), `verification/campaigns/composite_mub.rs` (`verify_d6_product_mubs` lines `72–81`, fourth-MUB search `validate_fourth_mub_budget`/`candidate_phase_vector`/`is_candidate_unbiased`/`search_fourth_mub_d6` lines `83–158`, `Block05ExecutionReport` MUB fields lines `187–190`, and MUB tests lines `260–273`), `verification/legacy_suites.rs` (`run_target_22_mub_tomography` lines `141, 242–292`, `run_all_targets_and_c250` lines `640–655`, & `mub`/`tomography`/`mub_reports` imports lines `24, 28, 255, 654`), `verification/qm_suite.rs` (`verify_mub_exhaustive`, `FiniteQmSuiteReport` MUB/Clifton-Kent fields & `mub`/`tomography`/`mub_reports` callers), and `verification/quantum_import_finite_maps/finite_qm_expressibility_and_measurement.rs` (`build_qutrit_mubs` & `check_mub_orthogonality_and_overlap` lines `635–676`, incl. line `662`)—are extracted to `math/mub/systems/` (or decoupled via `omega_mub`), while non-MUB `states/composition_tensor_mub.rs` is renamed to `composition_tensor.rs`. Update all `6` moved `rust_file` entries in `verification/textbook_problems.rs` (`Q02` line `428`, `Q23` line `449`, `Q29` line `455`, `Q33` line `459`, `Q34` line `460`, `Q40` line `466`) synchronously with `tests/qm_atlas_loc.rs` (`lines 183–193` & `dag/derivations/qm_problem_and_proof_atlas.md`).
+- **Incoming physics extractions (M2/M4):** Physics modules currently scattered outside `sciences/physics/` move here under M2 and M4 (`core/types/{everett_dag_state,evaluation_trajectory,sign_graph_types}.rs`, ONLY `qm_holonomy_descent_witnesses` & `holonomy_ladder_descent_ledger` `lines 1452–1597` from `core/types/q_continuum.rs` [keeping generic Q-layer DTOs `lines 11–1440` in `Tier 0` for `status_vocabulary.rs:9` & `9` `wdp/coda/q/` callers], `core/certifiers/meron_*.rs`, `core/wire_primitives/alpha_projection_obstruction/{quantum_lattice,numeric}.rs`, `math/linear_algebra/{regge_exact/,linear_algebra/density.rs}`, `math/algebraic_fields/entropy_dichotomy.rs` [removing `#[path = "cyclo_density.rs"]` at lines `8–9`, migrating `super::json_admission` at line `1547` & `poly_roots` at `lines 1507,1509`, and migrating `suites.rs:158-244` plus all `19` other `quantum_physics/*.rs` `algebraic_fields` callers to `linear_algebra::{backend::basic_matrix, exact_field::*, image_kernel, scalars::{Field, Ring, Semiring}}` / `engine_number_theory::{rational, cyclotomic::GaussianRat, scalar::ScalarError}` / `crate::information::entropy_dichotomy`, replacing `ExactMatrix` with `BasicMatrix<GaussianRat>`, updating `gleason.rs:337` ordered `Inertia` `.negative() == 0` -> `.negative == 0`/`.is_positive_semidefinite()`, and dropping `ProviderTransport`/`provider_error`], `math/category_theory/density_matrix_functor.rs`, `math/information_theory/` `11` QM + `7` GR files + extracted `audit_regge_to_cut_correspondence` (`finite_correspondence_gate.rs:20,904-1083`), `math/finite_probability` `42` QM foundation files [`17` examples + `25` modules; rewiring `cabello_obstruction.rs:5`, `dynamics_exact.rs:575`, `rational_spectrum_entropy.rs`, `spectral_majorization.rs:60-70`, and all `17` QM examples incl. `rational_bell_replay.rs:5`], `functional/operator_theory/` + `5` QM modules + `tests/fixtures/finite_hermitian_spectrum.json`, `solvers/solver_{gauge_yang_mills,quantum_lefschetz_thimble}.rs`, `wdp/{instrument_adapter,quantum_foundations,quantum_geometries}.rs`, `lggr/bell.rs`, and `runtime/symbol_host_runtime/stabilizer/` [switching `stabilizer/solver.rs` from `crate::f2::F2Matrix` to `math/number_theory::gf2` and decoupling BOTH `f2.rs` (`Tier 3 -> Tier 5` `#[path]` at line 3) and `stabilizer/mod.rs` (line 5) in `quantum_physics/examples/grade_two_pauli.rs`]; `gauge_selection` & `supplements` [`wdp_quantum_supplements`] attach in `quantum_physics/lib.rs` on M2 `omega_codex_kernels` dissolution; duplicated `runtime/runtime/quantum/` QM shells are retired). `verification/campaigns/advanced_targets.rs` moves to `math/number_theory/tests/` in M2.
+- **Mathematical providers & chemistry:** General operator, spectral, and norm mathematics lives in [functional/operator_theory](../../functional/operator_theory/mod.rs) (scheduled to join `quantum_physics/` in M4). Scalar and circle arithmetic lives in `engine_number_theory::{rational, GaussianRat}` (and `linear_algebra::{backend::basic_matrix, exact_field::*, image_kernel}` once `algebraic_fields` twins retire in M2); category, fusion, probability, and solver routines live in their respective `math/` and `compute/` crates. Quantum chemistry lives in [chemistry/quantum/quantum_chemistry.rs](../chemistry/quantum/quantum_chemistry.rs); chemical application code stays with `sciences/chemistry/`.
 
 ## Relocation record
 
-The original relocation records, migration scripts, and validation report are available at the
-[publication commit](https://github.com/dbccpage/omega_codex/tree/f93c3b893ced4b0ba0b20ea955aa6211a51a95dd/code/rust/physics_inventory).
+The original relocation records, migration scripts, and validation report are available at the [publication commit](https://github.com/dbccpage/omega_codex/tree/f93c3b893ced4b0ba0b20ea955aa6211a51a95dd/code/rust/physics_inventory). Complete per-file current-to-target mappings live in [rust_file_inventory.md](../../rust_file_inventory.md).
