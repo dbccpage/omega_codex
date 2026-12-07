@@ -1,0 +1,321 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/GaugeFoundationChecks.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/GaugeFoundationChecks.lean",
+      "sha256": "68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "Topological trivial circle bundle and section; free/transitive product fiber algebra; actual affine matrix Lie subalgebra with disjoint commuting sector spans and nonzero cross bracket; overlapping Abelian sectors; component cocycle identities; distinct homotopic real maps; scalar derivative operators with additivity/Leibniz and failure of reconstruction from one section. Principal-connection curvature and physical identifications remain written bridges.",
+      "Full engineering assessment remains incomplete.",
+      "Checkpoint engineering assessment is limited to this source. Full manuscript formalization, final semantic coverage and production qualification remain open."
+    ],
+    "contract_id": "gauge_foundation_checks_lean_4",
+    "evidence": [
+      {
+        "path": "lean4/GaugeFoundationChecks.lean",
+        "sha256": "68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42"
+      },
+      {
+        "path": "education/complete_and_unified_gauge_theory_with_gravity/foundation_lean_receipt.json",
+        "sha256": "7e477cfb5c65b8fadee826b44f2915ff598b108d3b03378f453cd21fa16726fe"
+      },
+      {
+        "path": "education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json",
+        "sha256": "07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05"
+      }
+    ],
+    "operations": {
+      "GaugeFoundationChecks.affineAlgebra": "Kernel-checked declaration GaugeFoundationChecks.affineAlgebra",
+      "GaugeFoundationChecks.affine_cross_bracket_nonzero": "Kernel-checked declaration GaugeFoundationChecks.affine_cross_bracket_nonzero",
+      "GaugeFoundationChecks.affine_matrix_lie": "Kernel-checked declaration GaugeFoundationChecks.affine_matrix_lie",
+      "GaugeFoundationChecks.affine_members_decompose": "Kernel-checked declaration GaugeFoundationChecks.affine_members_decompose",
+      "GaugeFoundationChecks.affine_sector_spans_disjoint": "Kernel-checked declaration GaugeFoundationChecks.affine_sector_spans_disjoint",
+      "GaugeFoundationChecks.circle_bundle_has_global_chart": "Kernel-checked declaration GaugeFoundationChecks.circle_bundle_has_global_chart",
+      "GaugeFoundationChecks.circle_section_continuous": "Kernel-checked declaration GaugeFoundationChecks.circle_section_continuous",
+      "GaugeFoundationChecks.circle_section_projects": "Kernel-checked declaration GaugeFoundationChecks.circle_section_projects",
+      "GaugeFoundationChecks.commuting_sectors_need_not_be_disjoint": "Kernel-checked declaration GaugeFoundationChecks.commuting_sectors_need_not_be_disjoint",
+      "GaugeFoundationChecks.constantToIdentity": "Kernel-checked declaration GaugeFoundationChecks.constantToIdentity",
+      "GaugeFoundationChecks.distinct_maps_are_homotopic": "Kernel-checked declaration GaugeFoundationChecks.distinct_maps_are_homotopic",
+      "GaugeFoundationChecks.each_affine_sector_commutes": "Kernel-checked declaration GaugeFoundationChecks.each_affine_sector_commutes",
+      "GaugeFoundationChecks.line_derivative_add": "Kernel-checked declaration GaugeFoundationChecks.line_derivative_add",
+      "GaugeFoundationChecks.line_derivative_leibniz": "Kernel-checked declaration GaugeFoundationChecks.line_derivative_leibniz",
+      "GaugeFoundationChecks.line_derivative_one": "Kernel-checked declaration GaugeFoundationChecks.line_derivative_one",
+      "GaugeFoundationChecks.line_derivative_zero": "Kernel-checked declaration GaugeFoundationChecks.line_derivative_zero",
+      "GaugeFoundationChecks.line_derivatives_distinct": "Kernel-checked declaration GaugeFoundationChecks.line_derivatives_distinct",
+      "GaugeFoundationChecks.product_cocycle_splits": "Kernel-checked declaration GaugeFoundationChecks.product_cocycle_splits",
+      "GaugeFoundationChecks.product_fiber_unique_translation": "Kernel-checked declaration GaugeFoundationChecks.product_fiber_unique_translation",
+      "GaugeFoundationChecks.zero_second_sector_has_zero_cross_bracket": "Kernel-checked declaration GaugeFoundationChecks.zero_second_sector_has_zero_cross_bracket"
+    },
+    "owned_invariants": [
+      "Scope is limited to the declarations or computations actually checked.",
+      "Measurements and physical identifications remain supplied.",
+      "No whole-manuscript or repository acceptance."
+    ],
+    "purpose": "Topological trivial circle bundle and section; free/transitive product fiber algebra; actual affine matrix Lie subalgebra with disjoint commuting sector spans and nonzero cross bracket; overlapping Abelian sectors; component cocycle identities; distinct homotopic real maps; scalar derivative operators with additivity/Leibniz and failure of reconstruction from one section. Principal-connection curvature and physical identifications remain written bridges.",
+    "role": "Lean 4 formal source module",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42",
+    "subject": "lean4/GaugeFoundationChecks.lean"
+  },
+  "contract_history": [
+    {
+      "bytes": 4767,
+      "original_paths": [],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GaugeFoundationChecks.lean\",\n    \"sha256\": \"68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Topological trivial circle bundle and section; free/transitive product fiber algebra; actual affine matrix Lie subalgebra with disjoint commuting sector spans and nonzero cross bracket; overlapping Abelian sectors; component cocycle identities; distinct homotopic real maps; scalar derivative operators with additivity/Leibniz and failure of reconstruction from one section. Principal-connection curvature and physical identifications remain written bridges.\",\n    \"Full engineering assessment remains incomplete.\"\n  ],\n  \"contract_id\": \"gauge_foundation_checks_lean_4\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/GaugeFoundationChecks.lean\",\n      \"sha256\": \"68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/foundation_lean_receipt.json\",\n      \"sha256\": \"7e477cfb5c65b8fadee826b44f2915ff598b108d3b03378f453cd21fa16726fe\"\n    }\n  ],\n  \"operations\": {\n    \"GaugeFoundationChecks.affineAlgebra\": \"Kernel-checked declaration GaugeFoundationChecks.affineAlgebra\",\n    \"GaugeFoundationChecks.affine_cross_bracket_nonzero\": \"Kernel-checked declaration GaugeFoundationChecks.affine_cross_bracket_nonzero\",\n    \"GaugeFoundationChecks.affine_matrix_lie\": \"Kernel-checked declaration GaugeFoundationChecks.affine_matrix_lie\",\n    \"GaugeFoundationChecks.affine_members_decompose\": \"Kernel-checked declaration GaugeFoundationChecks.affine_members_decompose\",\n    \"GaugeFoundationChecks.affine_sector_spans_disjoint\": \"Kernel-checked declaration GaugeFoundationChecks.affine_sector_spans_disjoint\",\n    \"GaugeFoundationChecks.circle_bundle_has_global_chart\": \"Kernel-checked declaration GaugeFoundationChecks.circle_bundle_has_global_chart\",\n    \"GaugeFoundationChecks.circle_section_continuous\": \"Kernel-checked declaration GaugeFoundationChecks.circle_section_continuous\",\n    \"GaugeFoundationChecks.circle_section_projects\": \"Kernel-checked declaration GaugeFoundationChecks.circle_section_projects\",\n    \"GaugeFoundationChecks.commuting_sectors_need_not_be_disjoint\": \"Kernel-checked declaration GaugeFoundationChecks.commuting_sectors_need_not_be_disjoint\",\n    \"GaugeFoundationChecks.constantToIdentity\": \"Kernel-checked declaration GaugeFoundationChecks.constantToIdentity\",\n    \"GaugeFoundationChecks.distinct_maps_are_homotopic\": \"Kernel-checked declaration GaugeFoundationChecks.distinct_maps_are_homotopic\",\n    \"GaugeFoundationChecks.each_affine_sector_commutes\": \"Kernel-checked declaration GaugeFoundationChecks.each_affine_sector_commutes\",\n    \"GaugeFoundationChecks.line_derivative_add\": \"Kernel-checked declaration GaugeFoundationChecks.line_derivative_add\",\n    \"GaugeFoundationChecks.line_derivative_leibniz\": \"Kernel-checked declaration GaugeFoundationChecks.line_derivative_leibniz\",\n    \"GaugeFoundationChecks.line_derivative_one\": \"Kernel-checked declaration GaugeFoundationChecks.line_derivative_one\",\n    \"GaugeFoundationChecks.line_derivative_zero\": \"Kernel-checked declaration GaugeFoundationChecks.line_derivative_zero\",\n    \"GaugeFoundationChecks.line_derivatives_distinct\": \"Kernel-checked declaration GaugeFoundationChecks.line_derivatives_distinct\",\n    \"GaugeFoundationChecks.product_cocycle_splits\": \"Kernel-checked declaration GaugeFoundationChecks.product_cocycle_splits\",\n    \"GaugeFoundationChecks.product_fiber_unique_translation\": \"Kernel-checked declaration GaugeFoundationChecks.product_fiber_unique_translation\",\n    \"GaugeFoundationChecks.zero_second_sector_has_zero_cross_bracket\": \"Kernel-checked declaration GaugeFoundationChecks.zero_second_sector_has_zero_cross_bracket\"\n  },\n  \"owned_invariants\": [\n    \"Scope is limited to the declarations or computations actually checked.\",\n    \"Measurements and physical identifications remain supplied.\",\n    \"No whole-manuscript or repository acceptance.\"\n  ],\n  \"purpose\": \"Topological trivial circle bundle and section; free/transitive product fiber algebra; actual affine matrix Lie subalgebra with disjoint commuting sector spans and nonzero cross bracket; overlapping Abelian sectors; component cocycle identities; distinct homotopic real maps; scalar derivative operators with additivity/Leibniz and failure of reconstruction from one section. Principal-connection curvature and physical identifications remain written bridges.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42\",\n  \"subject\": \"lean4/GaugeFoundationChecks.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GaugeFoundationChecks.lean",
+          "sha256": "68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Topological trivial circle bundle and section; free/transitive product fiber algebra; actual affine matrix Lie subalgebra with disjoint commuting sector spans and nonzero cross bracket; overlapping Abelian sectors; component cocycle identities; distinct homotopic real maps; scalar derivative operators with additivity/Leibniz and failure of reconstruction from one section. Principal-connection curvature and physical identifications remain written bridges.",
+          "Full engineering assessment remains incomplete."
+        ],
+        "contract_id": "gauge_foundation_checks_lean_4",
+        "evidence": [
+          {
+            "path": "lean4/GaugeFoundationChecks.lean",
+            "sha256": "68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/foundation_lean_receipt.json",
+            "sha256": "7e477cfb5c65b8fadee826b44f2915ff598b108d3b03378f453cd21fa16726fe"
+          }
+        ],
+        "operations": {
+          "GaugeFoundationChecks.affineAlgebra": "Kernel-checked declaration GaugeFoundationChecks.affineAlgebra",
+          "GaugeFoundationChecks.affine_cross_bracket_nonzero": "Kernel-checked declaration GaugeFoundationChecks.affine_cross_bracket_nonzero",
+          "GaugeFoundationChecks.affine_matrix_lie": "Kernel-checked declaration GaugeFoundationChecks.affine_matrix_lie",
+          "GaugeFoundationChecks.affine_members_decompose": "Kernel-checked declaration GaugeFoundationChecks.affine_members_decompose",
+          "GaugeFoundationChecks.affine_sector_spans_disjoint": "Kernel-checked declaration GaugeFoundationChecks.affine_sector_spans_disjoint",
+          "GaugeFoundationChecks.circle_bundle_has_global_chart": "Kernel-checked declaration GaugeFoundationChecks.circle_bundle_has_global_chart",
+          "GaugeFoundationChecks.circle_section_continuous": "Kernel-checked declaration GaugeFoundationChecks.circle_section_continuous",
+          "GaugeFoundationChecks.circle_section_projects": "Kernel-checked declaration GaugeFoundationChecks.circle_section_projects",
+          "GaugeFoundationChecks.commuting_sectors_need_not_be_disjoint": "Kernel-checked declaration GaugeFoundationChecks.commuting_sectors_need_not_be_disjoint",
+          "GaugeFoundationChecks.constantToIdentity": "Kernel-checked declaration GaugeFoundationChecks.constantToIdentity",
+          "GaugeFoundationChecks.distinct_maps_are_homotopic": "Kernel-checked declaration GaugeFoundationChecks.distinct_maps_are_homotopic",
+          "GaugeFoundationChecks.each_affine_sector_commutes": "Kernel-checked declaration GaugeFoundationChecks.each_affine_sector_commutes",
+          "GaugeFoundationChecks.line_derivative_add": "Kernel-checked declaration GaugeFoundationChecks.line_derivative_add",
+          "GaugeFoundationChecks.line_derivative_leibniz": "Kernel-checked declaration GaugeFoundationChecks.line_derivative_leibniz",
+          "GaugeFoundationChecks.line_derivative_one": "Kernel-checked declaration GaugeFoundationChecks.line_derivative_one",
+          "GaugeFoundationChecks.line_derivative_zero": "Kernel-checked declaration GaugeFoundationChecks.line_derivative_zero",
+          "GaugeFoundationChecks.line_derivatives_distinct": "Kernel-checked declaration GaugeFoundationChecks.line_derivatives_distinct",
+          "GaugeFoundationChecks.product_cocycle_splits": "Kernel-checked declaration GaugeFoundationChecks.product_cocycle_splits",
+          "GaugeFoundationChecks.product_fiber_unique_translation": "Kernel-checked declaration GaugeFoundationChecks.product_fiber_unique_translation",
+          "GaugeFoundationChecks.zero_second_sector_has_zero_cross_bracket": "Kernel-checked declaration GaugeFoundationChecks.zero_second_sector_has_zero_cross_bracket"
+        },
+        "owned_invariants": [
+          "Scope is limited to the declarations or computations actually checked.",
+          "Measurements and physical identifications remain supplied.",
+          "No whole-manuscript or repository acceptance."
+        ],
+        "purpose": "Topological trivial circle bundle and section; free/transitive product fiber algebra; actual affine matrix Lie subalgebra with disjoint commuting sector spans and nonzero cross bracket; overlapping Abelian sectors; component cocycle identities; distinct homotopic real maps; scalar derivative operators with additivity/Leibniz and failure of reconstruction from one section. Principal-connection curvature and physical identifications remain written bridges.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42",
+        "subject": "lean4/GaugeFoundationChecks.lean"
+      },
+      "sha256": "fe3e5fd097127799f0dabc1b5b64e8adfbf15220259c74d70eae37e41bafe64e"
+    },
+    {
+      "bytes": 5137,
+      "original_paths": [
+        "lean4/GaugeFoundationChecks.contract.score.yaml#nielsen-checkpoint-20261114-GaugeFoundationChecks"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GaugeFoundationChecks.lean\",\n    \"sha256\": \"68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Topological trivial circle bundle and section; free/transitive product fiber algebra; actual affine matrix Lie subalgebra with disjoint commuting sector spans and nonzero cross bracket; overlapping Abelian sectors; component cocycle identities; distinct homotopic real maps; scalar derivative operators with additivity/Leibniz and failure of reconstruction from one section. Principal-connection curvature and physical identifications remain written bridges.\",\n    \"Full engineering assessment remains incomplete.\",\n    \"Checkpoint engineering assessment is limited to this source. Full manuscript formalization, final semantic coverage and production qualification remain open.\"\n  ],\n  \"contract_id\": \"gauge_foundation_checks_lean_4\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/GaugeFoundationChecks.lean\",\n      \"sha256\": \"68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/foundation_lean_receipt.json\",\n      \"sha256\": \"7e477cfb5c65b8fadee826b44f2915ff598b108d3b03378f453cd21fa16726fe\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json\",\n      \"sha256\": \"07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05\"\n    }\n  ],\n  \"operations\": {\n    \"GaugeFoundationChecks.affineAlgebra\": \"Kernel-checked declaration GaugeFoundationChecks.affineAlgebra\",\n    \"GaugeFoundationChecks.affine_cross_bracket_nonzero\": \"Kernel-checked declaration GaugeFoundationChecks.affine_cross_bracket_nonzero\",\n    \"GaugeFoundationChecks.affine_matrix_lie\": \"Kernel-checked declaration GaugeFoundationChecks.affine_matrix_lie\",\n    \"GaugeFoundationChecks.affine_members_decompose\": \"Kernel-checked declaration GaugeFoundationChecks.affine_members_decompose\",\n    \"GaugeFoundationChecks.affine_sector_spans_disjoint\": \"Kernel-checked declaration GaugeFoundationChecks.affine_sector_spans_disjoint\",\n    \"GaugeFoundationChecks.circle_bundle_has_global_chart\": \"Kernel-checked declaration GaugeFoundationChecks.circle_bundle_has_global_chart\",\n    \"GaugeFoundationChecks.circle_section_continuous\": \"Kernel-checked declaration GaugeFoundationChecks.circle_section_continuous\",\n    \"GaugeFoundationChecks.circle_section_projects\": \"Kernel-checked declaration GaugeFoundationChecks.circle_section_projects\",\n    \"GaugeFoundationChecks.commuting_sectors_need_not_be_disjoint\": \"Kernel-checked declaration GaugeFoundationChecks.commuting_sectors_need_not_be_disjoint\",\n    \"GaugeFoundationChecks.constantToIdentity\": \"Kernel-checked declaration GaugeFoundationChecks.constantToIdentity\",\n    \"GaugeFoundationChecks.distinct_maps_are_homotopic\": \"Kernel-checked declaration GaugeFoundationChecks.distinct_maps_are_homotopic\",\n    \"GaugeFoundationChecks.each_affine_sector_commutes\": \"Kernel-checked declaration GaugeFoundationChecks.each_affine_sector_commutes\",\n    \"GaugeFoundationChecks.line_derivative_add\": \"Kernel-checked declaration GaugeFoundationChecks.line_derivative_add\",\n    \"GaugeFoundationChecks.line_derivative_leibniz\": \"Kernel-checked declaration GaugeFoundationChecks.line_derivative_leibniz\",\n    \"GaugeFoundationChecks.line_derivative_one\": \"Kernel-checked declaration GaugeFoundationChecks.line_derivative_one\",\n    \"GaugeFoundationChecks.line_derivative_zero\": \"Kernel-checked declaration GaugeFoundationChecks.line_derivative_zero\",\n    \"GaugeFoundationChecks.line_derivatives_distinct\": \"Kernel-checked declaration GaugeFoundationChecks.line_derivatives_distinct\",\n    \"GaugeFoundationChecks.product_cocycle_splits\": \"Kernel-checked declaration GaugeFoundationChecks.product_cocycle_splits\",\n    \"GaugeFoundationChecks.product_fiber_unique_translation\": \"Kernel-checked declaration GaugeFoundationChecks.product_fiber_unique_translation\",\n    \"GaugeFoundationChecks.zero_second_sector_has_zero_cross_bracket\": \"Kernel-checked declaration GaugeFoundationChecks.zero_second_sector_has_zero_cross_bracket\"\n  },\n  \"owned_invariants\": [\n    \"Scope is limited to the declarations or computations actually checked.\",\n    \"Measurements and physical identifications remain supplied.\",\n    \"No whole-manuscript or repository acceptance.\"\n  ],\n  \"purpose\": \"Topological trivial circle bundle and section; free/transitive product fiber algebra; actual affine matrix Lie subalgebra with disjoint commuting sector spans and nonzero cross bracket; overlapping Abelian sectors; component cocycle identities; distinct homotopic real maps; scalar derivative operators with additivity/Leibniz and failure of reconstruction from one section. Principal-connection curvature and physical identifications remain written bridges.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42\",\n  \"subject\": \"lean4/GaugeFoundationChecks.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GaugeFoundationChecks.lean",
+          "sha256": "68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Topological trivial circle bundle and section; free/transitive product fiber algebra; actual affine matrix Lie subalgebra with disjoint commuting sector spans and nonzero cross bracket; overlapping Abelian sectors; component cocycle identities; distinct homotopic real maps; scalar derivative operators with additivity/Leibniz and failure of reconstruction from one section. Principal-connection curvature and physical identifications remain written bridges.",
+          "Full engineering assessment remains incomplete.",
+          "Checkpoint engineering assessment is limited to this source. Full manuscript formalization, final semantic coverage and production qualification remain open."
+        ],
+        "contract_id": "gauge_foundation_checks_lean_4",
+        "evidence": [
+          {
+            "path": "lean4/GaugeFoundationChecks.lean",
+            "sha256": "68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/foundation_lean_receipt.json",
+            "sha256": "7e477cfb5c65b8fadee826b44f2915ff598b108d3b03378f453cd21fa16726fe"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json",
+            "sha256": "07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05"
+          }
+        ],
+        "operations": {
+          "GaugeFoundationChecks.affineAlgebra": "Kernel-checked declaration GaugeFoundationChecks.affineAlgebra",
+          "GaugeFoundationChecks.affine_cross_bracket_nonzero": "Kernel-checked declaration GaugeFoundationChecks.affine_cross_bracket_nonzero",
+          "GaugeFoundationChecks.affine_matrix_lie": "Kernel-checked declaration GaugeFoundationChecks.affine_matrix_lie",
+          "GaugeFoundationChecks.affine_members_decompose": "Kernel-checked declaration GaugeFoundationChecks.affine_members_decompose",
+          "GaugeFoundationChecks.affine_sector_spans_disjoint": "Kernel-checked declaration GaugeFoundationChecks.affine_sector_spans_disjoint",
+          "GaugeFoundationChecks.circle_bundle_has_global_chart": "Kernel-checked declaration GaugeFoundationChecks.circle_bundle_has_global_chart",
+          "GaugeFoundationChecks.circle_section_continuous": "Kernel-checked declaration GaugeFoundationChecks.circle_section_continuous",
+          "GaugeFoundationChecks.circle_section_projects": "Kernel-checked declaration GaugeFoundationChecks.circle_section_projects",
+          "GaugeFoundationChecks.commuting_sectors_need_not_be_disjoint": "Kernel-checked declaration GaugeFoundationChecks.commuting_sectors_need_not_be_disjoint",
+          "GaugeFoundationChecks.constantToIdentity": "Kernel-checked declaration GaugeFoundationChecks.constantToIdentity",
+          "GaugeFoundationChecks.distinct_maps_are_homotopic": "Kernel-checked declaration GaugeFoundationChecks.distinct_maps_are_homotopic",
+          "GaugeFoundationChecks.each_affine_sector_commutes": "Kernel-checked declaration GaugeFoundationChecks.each_affine_sector_commutes",
+          "GaugeFoundationChecks.line_derivative_add": "Kernel-checked declaration GaugeFoundationChecks.line_derivative_add",
+          "GaugeFoundationChecks.line_derivative_leibniz": "Kernel-checked declaration GaugeFoundationChecks.line_derivative_leibniz",
+          "GaugeFoundationChecks.line_derivative_one": "Kernel-checked declaration GaugeFoundationChecks.line_derivative_one",
+          "GaugeFoundationChecks.line_derivative_zero": "Kernel-checked declaration GaugeFoundationChecks.line_derivative_zero",
+          "GaugeFoundationChecks.line_derivatives_distinct": "Kernel-checked declaration GaugeFoundationChecks.line_derivatives_distinct",
+          "GaugeFoundationChecks.product_cocycle_splits": "Kernel-checked declaration GaugeFoundationChecks.product_cocycle_splits",
+          "GaugeFoundationChecks.product_fiber_unique_translation": "Kernel-checked declaration GaugeFoundationChecks.product_fiber_unique_translation",
+          "GaugeFoundationChecks.zero_second_sector_has_zero_cross_bracket": "Kernel-checked declaration GaugeFoundationChecks.zero_second_sector_has_zero_cross_bracket"
+        },
+        "owned_invariants": [
+          "Scope is limited to the declarations or computations actually checked.",
+          "Measurements and physical identifications remain supplied.",
+          "No whole-manuscript or repository acceptance."
+        ],
+        "purpose": "Topological trivial circle bundle and section; free/transitive product fiber algebra; actual affine matrix Lie subalgebra with disjoint commuting sector spans and nonzero cross bracket; overlapping Abelian sectors; component cocycle identities; distinct homotopic real maps; scalar derivative operators with additivity/Leibniz and failure of reconstruction from one section. Principal-connection curvature and physical identifications remain written bridges.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42",
+        "subject": "lean4/GaugeFoundationChecks.lean"
+      },
+      "sha256": "8b0d7c131d78d2d18541362608475343e5f2c700ea661234c1a057db0d98a937"
+    }
+  ],
+  "current_contract": "8b0d7c131d78d2d18541362608475343e5f2c700ea661234c1a057db0d98a937",
+  "current_scoring": "653433a2e2dfd5625cd498a2eb51942750fda5e1e68611f354e40d73e0726dc3",
+  "history_order": "Append order; earlier records preserved.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2156,
+      "original_paths": [],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GaugeFoundationChecks.lean\",\n    \"sha256\": \"68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42\"\n  },\n  \"assessment_id\": \"gauge_foundation_checks_lean_4_incomplete\",\n  \"assessment_status\": \"incomplete_bounded_checks_recorded\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-13T21:12:37.332425+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/GaugeFoundationChecks.lean\",\n      \"sha256\": \"68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/foundation_lean_receipt.json\",\n      \"sha256\": \"7e477cfb5c65b8fadee826b44f2915ff598b108d3b03378f453cd21fa16726fe\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Topological trivial circle bundle and section; free/transitive product fiber algebra; actual affine matrix Lie subalgebra with disjoint commuting sector spans and nonzero cross bracket; overlapping Abelian sectors; component cocycle identities; distinct homotopic real maps; scalar derivative operators with additivity/Leibniz and failure of reconstruction from one section. Principal-connection curvature and physical identifications remain written bridges.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GaugeFoundationChecks.lean",
+          "sha256": "68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42"
+        },
+        "assessment_id": "gauge_foundation_checks_lean_4_incomplete",
+        "assessment_status": "incomplete_bounded_checks_recorded",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-13T21:12:37.332425+00:00",
+        "evidence": [
+          {
+            "path": "lean4/GaugeFoundationChecks.lean",
+            "sha256": "68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/foundation_lean_receipt.json",
+            "sha256": "7e477cfb5c65b8fadee826b44f2915ff598b108d3b03378f453cd21fa16726fe"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Topological trivial circle bundle and section; free/transitive product fiber algebra; actual affine matrix Lie subalgebra with disjoint commuting sector spans and nonzero cross bracket; overlapping Abelian sectors; component cocycle identities; distinct homotopic real maps; scalar derivative operators with additivity/Leibniz and failure of reconstruction from one section. Principal-connection curvature and physical identifications remain written bridges.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "2500f026e1e2cc249da7f729da0487769d55399446d1a9de094010125db0e73e"
+    },
+    {
+      "bytes": 3526,
+      "original_paths": [
+        "lean4/GaugeFoundationChecks.contract.score.yaml#nielsen-checkpoint-20261114-GaugeFoundationChecks"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GaugeFoundationChecks.lean\",\n    \"sha256\": \"68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42\"\n  },\n  \"assessment_id\": \"nielsen-checkpoint-20261114-GaugeFoundationChecks\",\n  \"basis\": {\n    \"G1\": \"Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.\",\n    \"G2\": \"Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.\",\n    \"G3\": \"Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.\",\n    \"G4\": \"All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.\",\n    \"G5\": \"Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-14T05:27:10.886381+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/GaugeFoundationChecks.lean\",\n      \"sha256\": \"68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json\",\n      \"sha256\": \"07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/checkpoint_lean_validation.json\",\n      \"sha256\": \"2c1325a1b3f6f5d899d259cd14749ce4758c6529b55ec36f3de145842a2bda04\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Topological trivial circle bundle and section; free/transitive product fiber algebra; actual affine matrix Lie subalgebra with disjoint commuting sector spans and nonzero cross bracket; overlapping Abelian sectors; component cocycle identities; distinct homotopic real maps; scalar derivative operators with additivity/Leibniz and failure of reconstruction from one section. Principal-connection curvature and physical identifications remain written bridges. Bounded review support, not production architecture.\",\n  \"open_higher_grade_findings\": [\n    \"Levels describe bounded utility/research scope; no L4 production qualification is asserted.\",\n    \"These are engineering assessments of helper sources, not ratings of the paper or author.\",\n    \"A completed assessment means each gate was assessed; it does not mean the scientific review is complete.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GaugeFoundationChecks.lean",
+          "sha256": "68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42"
+        },
+        "assessment_id": "nielsen-checkpoint-20261114-GaugeFoundationChecks",
+        "basis": {
+          "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+          "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+          "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+          "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+          "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-14T05:27:10.886381+00:00",
+        "evidence": [
+          {
+            "path": "lean4/GaugeFoundationChecks.lean",
+            "sha256": "68138740cb6557e54cce1af902cb70e351f9aa9d31460ea7483650e256cbbd42"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json",
+            "sha256": "07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/checkpoint_lean_validation.json",
+            "sha256": "2c1325a1b3f6f5d899d259cd14749ce4758c6529b55ec36f3de145842a2bda04"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Topological trivial circle bundle and section; free/transitive product fiber algebra; actual affine matrix Lie subalgebra with disjoint commuting sector spans and nonzero cross bracket; overlapping Abelian sectors; component cocycle identities; distinct homotopic real maps; scalar derivative operators with additivity/Leibniz and failure of reconstruction from one section. Principal-connection curvature and physical identifications remain written bridges. Bounded review support, not production architecture.",
+        "open_higher_grade_findings": [
+          "Levels describe bounded utility/research scope; no L4 production qualification is asserted.",
+          "These are engineering assessments of helper sources, not ratings of the paper or author.",
+          "A completed assessment means each gate was assessed; it does not mean the scientific review is complete."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "653433a2e2dfd5625cd498a2eb51942750fda5e1e68611f354e40d73e0726dc3"
+    }
+  ]
+}

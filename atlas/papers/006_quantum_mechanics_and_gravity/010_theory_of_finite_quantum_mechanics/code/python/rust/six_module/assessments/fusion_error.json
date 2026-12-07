@@ -1,0 +1,322 @@
+{
+  "schema_version": "1.0.0",
+  "AuthorityEffect": "None",
+  "artifact": {
+    "path": "code/rust/src/fusion_categories/error.rs",
+    "sha256": "67f005d8f3fbb1284b4544c86a952fd6e092251fe6c7ac395f9e12df41efb0e6",
+    "language": "Rust"
+  },
+  "level": "L1",
+  "level_basis": "Tagged diagnostic data and four direct conversions; this does not implement fusion mathematics or a failure-recovery architecture.",
+  "formal_specification": {
+    "profile": "Non-Numeric",
+    "claim_urn": "urn:tfqm:fusion:typed-diagnostic-routing:v1",
+    "domain": "All constructible FusionError records and wrapped provider/domain defects. Numeric fields are witnesses supplied by callers, not validated by this enum.",
+    "behavior": [
+      "Preserve exact provider payload and transparent Display/source delegation.",
+      "Preserve exact algebraic provider payload and transparent Display/source delegation.",
+      "Preserve exact scalar provider payload and transparent Display/source delegation.",
+      "Preserve matrix provider payload, prefix Display with matrix storage, expose matrix as Error::source.",
+      "Render every local diagnostic with its actual named fields and nested defect prefix; no fabricated context or lost numeric witness.",
+      "Three transparent variants forward their provider source, Matrix returns the wrapped error, and local/domain-defect variants have no source. Nested defects are data payloads, not #[source] chains.",
+      "Derived structural value semantics retain the entire discriminant/payload; formatting itself does not assert the reported defect is true."
+    ]
+  },
+  "symbol_map": {
+    "RingDefect::from": {
+      "line": 102,
+      "signature": "fn from(defect: RingDefect) -> Self",
+      "body": "{\n        Self::Ring(defect)\n    }",
+      "obligation": "Wrap the owned RingDefect in its matching FusionError variant without altering or discarding payload. No validation, arithmetic or allocation is introduced."
+    },
+    "CategoryDefect::from": {
+      "line": 108,
+      "signature": "fn from(defect: CategoryDefect) -> Self",
+      "body": "{\n        Self::Category(defect)\n    }",
+      "obligation": "Wrap the owned CategoryDefect in its matching FusionError variant without altering or discarding payload. No validation, arithmetic or allocation is introduced."
+    },
+    "BraidedDefect::from": {
+      "line": 114,
+      "signature": "fn from(defect: BraidedDefect) -> Self",
+      "body": "{\n        Self::Braided(defect)\n    }",
+      "obligation": "Wrap the owned BraidedDefect in its matching FusionError variant without altering or discarding payload. No validation, arithmetic or allocation is introduced."
+    },
+    "ModularDefect::from": {
+      "line": 120,
+      "signature": "fn from(defect: ModularDefect) -> Self",
+      "body": "{\n        Self::Modular(defect)\n    }",
+      "obligation": "Wrap the owned ModularDefect in its matching FusionError variant without altering or discarding payload. No validation, arithmetic or allocation is introduced."
+    }
+  },
+  "generated_operations": {
+    "From<ExactFieldError>": {
+      "obligation": "Preserve exact provider payload and transparent Display/source delegation.",
+      "origin": "derive(Debug,Clone,PartialEq,Eq,thiserror::Error) and field attributes"
+    },
+    "From<AlgebraicRealError>": {
+      "obligation": "Preserve exact algebraic provider payload and transparent Display/source delegation.",
+      "origin": "derive(Debug,Clone,PartialEq,Eq,thiserror::Error) and field attributes"
+    },
+    "From<ScalarError>": {
+      "obligation": "Preserve exact scalar provider payload and transparent Display/source delegation.",
+      "origin": "derive(Debug,Clone,PartialEq,Eq,thiserror::Error) and field attributes"
+    },
+    "From<MatrixError>": {
+      "obligation": "Preserve matrix provider payload, prefix Display with matrix storage, expose matrix as Error::source.",
+      "origin": "derive(Debug,Clone,PartialEq,Eq,thiserror::Error) and field attributes"
+    },
+    "Display": {
+      "obligation": "Render every local diagnostic with its actual named fields and nested defect prefix; no fabricated context or lost numeric witness.",
+      "origin": "derive(Debug,Clone,PartialEq,Eq,thiserror::Error) and field attributes"
+    },
+    "Error::source": {
+      "obligation": "Three transparent variants forward their provider source, Matrix returns the wrapped error, and local/domain-defect variants have no source. Nested defects are data payloads, not #[source] chains.",
+      "origin": "derive(Debug,Clone,PartialEq,Eq,thiserror::Error) and field attributes"
+    },
+    "Clone/PartialEq/Eq/Debug": {
+      "obligation": "Derived structural value semantics retain the entire discriminant/payload; formatting itself does not assert the reported defect is true.",
+      "origin": "derive(Debug,Clone,PartialEq,Eq,thiserror::Error) and field attributes"
+    }
+  },
+  "invariant_argument": [
+    "Each explicit From body is exactly one matching enum constructor, retaining its entire owned defect. Rust enum constructors preserve fields and discriminate wrappers; no arithmetic, narrowing, search or exception suppression occurs.",
+    "All thiserror attributes were read against all 23 variants: three transparent provider wrappers, four prefixed domain wrappers, one matrix #[from] source wrapper and 15 local field-bearing diagnostics. Native challenges instantiate all variants, all eight From conversions, field-rich payloads, maximum-u128 display, clone/equality and explicit source behavior.",
+    "Direct conversions are constant work and allocate nothing; Display/Clone delegate payload-dependent work. Arbitrary string length and provider formatting/clone costs are outside an allocator or runtime guarantee. The enum is forgeable data and never treated as a mathematical certificate."
+  ],
+  "failure_paths": {
+    "RingDefect::from": "Wrap the owned RingDefect in its matching FusionError variant without altering or discarding payload. No validation, arithmetic or allocation is introduced.",
+    "CategoryDefect::from": "Wrap the owned CategoryDefect in its matching FusionError variant without altering or discarding payload. No validation, arithmetic or allocation is introduced.",
+    "BraidedDefect::from": "Wrap the owned BraidedDefect in its matching FusionError variant without altering or discarding payload. No validation, arithmetic or allocation is introduced.",
+    "ModularDefect::from": "Wrap the owned ModularDefect in its matching FusionError variant without altering or discarding payload. No validation, arithmetic or allocation is introduced."
+  },
+  "trust_boundary": "Rust enum/derive semantics, pinned thiserror proc macro and actual wrapped provider error implementations. Display/Clone/source behavior of providers is trusted and content-bound. No catch-all conversion or recovery is introduced.",
+  "consumer_review": [
+    "All actual fusion modules use this shared nominal enum, including typed ? conversions from native exact-field/matrix/scalar providers. The native fixtures compile whole packages, preserving nominal type composition; both canonical roots replay against the same source.",
+    "Constructors accept arbitrary witness values; consumers must establish the underlying failure condition. Diagnostic data alone authorizes no proof/score promotion.",
+    "Local declaration-preservation bridge for the existing diagnostic L1A review, backed by current actual-root compilation/replay. No equivalence of the full modular implementation, fresh error mutation execution or modular-file grade is inferred.",
+    "The category provider has changed while this subject source remains byte-identical. checkpoint-015/category-provider-context.json binds unchanged public/type/test boundaries, the complete mathematical preservation argument and current52-test runs through both actual roots. This refresh is not a new mutation execution."
+  ],
+  "assurance_limits": [
+    "AuthorityEffect: None. This L1 utility preserves diagnostics; it does not establish whether a reported defect holds.",
+    "Derive-generated bodies are explicitly audited and native-challenged; the AST metric counts the four authored conversion bodies only. No compiler expansion theorem, provider-wide safety grade or general crash-freedom theorem is claimed."
+  ],
+  "open_findings": [],
+  "evaluation_timestamp": "2026-10-20T17:41:45.347921+00:00",
+  "reviewer": "Codex explicit exact scalar/typed-diagnostic source and generated-operation review",
+  "rubric_sha256": "6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de",
+  "gates": {
+    "G1": "A",
+    "G2": "A",
+    "G3": "A",
+    "G4": "A",
+    "G5": "A"
+  },
+  "proof_receipts": [],
+  "proof_correspondence": {
+    "Rust sum constructor semantics": "Each explicit body is one matching owned variant constructor; this is source-level refinement reasoning, not a new kernel or MIR theorem."
+  },
+  "context_inputs": [
+    {
+      "path": "code/rust/src/fusion_categories/error.rs",
+      "sha256": "67f005d8f3fbb1284b4544c86a952fd6e092251fe6c7ac395f9e12df41efb0e6"
+    },
+    {
+      "path": "code/rust/src/fusion_categories/fusion_ring.rs",
+      "sha256": "3ca09b760cb523f8c6dbe80779612ebac2fcae907065897df1816838b3748655"
+    },
+    {
+      "path": "code/rust/src/fusion_categories/fusion_category.rs",
+      "sha256": "16d447b3dd75bd7186831eb8d1080416349d39abc80ffb974cd4b8bfed5700da"
+    },
+    {
+      "path": "code/rust/src/fusion_categories/braided.rs",
+      "sha256": "5ee24d08f33ab758d4f0eb8befabb2f54668344c3caa9c6f5d0bbda7fbc82ff2"
+    },
+    {
+      "path": "code/rust/src/fusion_categories/modular.rs",
+      "sha256": "aba2ed0e56a32a0fd6017e9084666e4673c4448a6a96d21f9a160d5f11539cda"
+    },
+    {
+      "path": "code/rust/src/fusion_categories/Cargo.toml",
+      "sha256": "d68660b699c301e6d482ea910972e58e5ef9243a68b7ea9749b3de660809b5e9"
+    }
+  ],
+  "basis": {
+    "G1": [
+      {
+        "profile": "Non-Numeric",
+        "claim_urn": "urn:tfqm:fusion:typed-diagnostic-routing:v1",
+        "domain": "All constructible FusionError records and wrapped provider/domain defects. Numeric fields are witnesses supplied by callers, not validated by this enum.",
+        "behavior": [
+          "Preserve exact provider payload and transparent Display/source delegation.",
+          "Preserve exact algebraic provider payload and transparent Display/source delegation.",
+          "Preserve exact scalar provider payload and transparent Display/source delegation.",
+          "Preserve matrix provider payload, prefix Display with matrix storage, expose matrix as Error::source.",
+          "Render every local diagnostic with its actual named fields and nested defect prefix; no fabricated context or lost numeric witness.",
+          "Three transparent variants forward their provider source, Matrix returns the wrapped error, and local/domain-defect variants have no source. Nested defects are data payloads, not #[source] chains.",
+          "Derived structural value semantics retain the entire discriminant/payload; formatting itself does not assert the reported defect is true."
+        ]
+      },
+      "All actual fusion modules use this shared nominal enum, including typed ? conversions from native exact-field/matrix/scalar providers. The native fixtures compile whole packages, preserving nominal type composition; both canonical roots replay against the same source.",
+      "Constructors accept arbitrary witness values; consumers must establish the underlying failure condition. Diagnostic data alone authorizes no proof/score promotion.",
+      "Authored source and generated-operation mapping, original-source/rubric digests, frozen full-package copies and all evidence references are SHA-256 bound. AuthorityEffect remains None.",
+      "The category provider has changed while this subject source remains byte-identical. checkpoint-015/category-provider-context.json binds unchanged public/type/test boundaries, the complete mathematical preservation argument and current52-test runs through both actual roots. This refresh is not a new mutation execution."
+    ],
+    "G2": [
+      "Each explicit From body is exactly one matching enum constructor, retaining its entire owned defect. Rust enum constructors preserve fields and discriminate wrappers; no arithmetic, narrowing, search or exception suppression occurs.",
+      "All thiserror attributes were read against all 23 variants: three transparent provider wrappers, four prefixed domain wrappers, one matrix #[from] source wrapper and 15 local field-bearing diagnostics. Native challenges instantiate all variants, all eight From conversions, field-rich payloads, maximum-u128 display, clone/equality and explicit source behavior.",
+      "Direct conversions are constant work and allocate nothing; Display/Clone delegate payload-dependent work. Arbitrary string length and provider formatting/clone costs are outside an allocator or runtime guarantee. The enum is forgeable data and never treated as a mathematical certificate."
+    ],
+    "G3": [
+      "Rust enum/derive semantics, pinned thiserror proc macro and actual wrapped provider error implementations. Display/Clone/source behavior of providers is trusted and content-bound. No catch-all conversion or recovery is introduced.",
+      "Wrap the owned RingDefect in its matching FusionError variant without altering or discarding payload. No validation, arithmetic or allocation is introduced.",
+      "Wrap the owned CategoryDefect in its matching FusionError variant without altering or discarding payload. No validation, arithmetic or allocation is introduced.",
+      "Wrap the owned BraidedDefect in its matching FusionError variant without altering or discarding payload. No validation, arithmetic or allocation is introduced.",
+      "Wrap the owned ModularDefect in its matching FusionError variant without altering or discarding payload. No validation, arithmetic or allocation is introduced.",
+      "AuthorityEffect: None. This L1 utility preserves diagnostics; it does not establish whether a reported defect holds.",
+      "Derive-generated bodies are explicitly audited and native-challenged; the AST metric counts the four authored conversion bodies only. No compiler expansion theorem, provider-wide safety grade or general crash-freedom theorem is claimed."
+    ],
+    "G4": [
+      "Actual full-package subject replay passes controls before/after; all 9 designated semantic faults are killed with zero survivors, equivalent, invalid, inconclusive or unrun outcomes. Independent fixture basis and nominal provider composition are frozen.",
+      "Both canonical fusion crate roots pass all 52 tests against current sources. This is scoped fusion evidence, not the main Rust workspace result.",
+      {
+        "Rust sum constructor semantics": "Each explicit body is one matching owned variant constructor; this is source-level refinement reasoning, not a new kernel or MIR theorem."
+      }
+    ],
+    "G5": [
+      "Direct conversions are constant work and allocate nothing; Display/Clone delegate payload-dependent work. Arbitrary string length and provider formatting/clone costs are outside an allocator or runtime guarantee. The enum is forgeable data and never treated as a mathematical certificate.",
+      "Rust enum/derive semantics, pinned thiserror proc macro and actual wrapped provider error implementations. Display/Clone/source behavior of providers is trusted and content-bound. No catch-all conversion or recovery is introduced.",
+      "Calibrated authored bodies: 4; source maxima below all A thresholds. Macro-generated scalar methods receive a separate exact-substitution and calibrated 32-body check. Diagnostic generated derives are an explicitly reviewed TCB, not invisible measured bodies."
+    ]
+  },
+  "native_summary": {
+    "path": "evidence/quality/six_module/20261020T025926Z-fusion-error/summary.json",
+    "sha256": "f121bb2b3e253b7e8c0672c2b5b91d007743f66d38f8acff33c8f00221112c04"
+  },
+  "native_mutations": {
+    "path": "evidence/quality/six_module/20261020T025926Z-fusion-error/mutations.json",
+    "sha256": "f29b5ea824b54feb33b7b2b47868bb9f6b2f2c6107b038b22dc6113ffd0c883e"
+  },
+  "native_dependencies": {
+    "path": "evidence/quality/six_module/20261020T025926Z-fusion-error/dependency_receipt.json",
+    "sha256": "d5ac9690a5972003d91a20521e01a02dc8b909aa6d79ea46124c26c7857104f0"
+  },
+  "native_sources": {
+    "path": "evidence/quality/six_module/20261020T025926Z-fusion-error/source_manifest.json",
+    "sha256": "12f9813a0eaa59e8992451e6c6eda89578b8d26cabd04fc4496294df37afd2d9"
+  },
+  "native_policy": {
+    "path": "evidence/quality/six_module/20261020T025926Z-fusion-error/fusion_error_boundaries.json",
+    "sha256": "b4da30f76c1e368e4f5d0c1d49d477ceaff3209e1fdfbc3ffb293f228fe8c286"
+  },
+  "native_fixture": {
+    "path": "evidence/quality/six_module/20261020T025926Z-fusion-error/fusion_error_challenges.rs",
+    "sha256": "cbf68bd93058e970e255acc60d24930a9288a11423fd7f6776cb2211b71cc41d"
+  },
+  "native_runner": {
+    "path": "evidence/quality/six_module/20261020T025926Z-fusion-error/run_fusion_roots.py",
+    "sha256": "46203f34876cec4b4ae4ef378eed7e6933e5e7b77b4d42fa8b8372db4c6bbf0c"
+  },
+  "native_support_sources": {
+    "path": "evidence/quality/six_module/20261020T025926Z-fusion-error/support_sources.json",
+    "sha256": "fdf81a2f007d864ebb5ff6cbf4c149239c11e548bfa11091518990f90340dc94"
+  },
+  "metric_receipt": {
+    "path": "evidence/quality/category_homology/20261020T025927Z-metrics/receipt.json",
+    "sha256": "c8518c5e512a12b014d6dba6dd8a58aa17b913649cd31423a074731ae827d181"
+  },
+  "metric_output": {
+    "path": "evidence/quality/category_homology/20261020T025927Z-metrics/metrics.json",
+    "sha256": "9995286a39fab3b21d0f6c4296f6ac11a58dc167c7062a9f2873c756a273f500"
+  },
+  "metric_sources": {
+    "path": "evidence/quality/category_homology/20261020T025927Z-metrics/source_manifest.json",
+    "sha256": "a9432fe795927e25b4507f5efcbf48fc16d8d29e085845af5316184f06483c4c"
+  },
+  "evidence": [
+    {
+      "path": "code/rust/quality/six_module/fusion_error_source_review.json",
+      "sha256": "90045f62afc8cebda688f61cd2184269846bebddd19ebb66f569813a1e834ded"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T030025Z-fusion-audit/receipt.json",
+      "sha256": "b625fdeaa1729e93857fb98f2597bb691d8fc5c7fc53c98af65440446a6bab67"
+    },
+    {
+      "path": "evidence/quality/six_module/checkpoint-010/repair-history.json",
+      "sha256": "621e140491862194227298045b4c7d21689a708e867d981fe1bbd74295694d36"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T025926Z-fusion-error/summary.json",
+      "sha256": "f121bb2b3e253b7e8c0672c2b5b91d007743f66d38f8acff33c8f00221112c04"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T025926Z-fusion-error/mutations.json",
+      "sha256": "f29b5ea824b54feb33b7b2b47868bb9f6b2f2c6107b038b22dc6113ffd0c883e"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T025926Z-fusion-error/dependency_receipt.json",
+      "sha256": "d5ac9690a5972003d91a20521e01a02dc8b909aa6d79ea46124c26c7857104f0"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T025926Z-fusion-error/source_manifest.json",
+      "sha256": "12f9813a0eaa59e8992451e6c6eda89578b8d26cabd04fc4496294df37afd2d9"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T025926Z-fusion-error/fusion_error_boundaries.json",
+      "sha256": "b4da30f76c1e368e4f5d0c1d49d477ceaff3209e1fdfbc3ffb293f228fe8c286"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T025926Z-fusion-error/fusion_error_challenges.rs",
+      "sha256": "cbf68bd93058e970e255acc60d24930a9288a11423fd7f6776cb2211b71cc41d"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T025926Z-fusion-error/run_fusion_roots.py",
+      "sha256": "46203f34876cec4b4ae4ef378eed7e6933e5e7b77b4d42fa8b8372db4c6bbf0c"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T025926Z-fusion-error/support_sources.json",
+      "sha256": "fdf81a2f007d864ebb5ff6cbf4c149239c11e548bfa11091518990f90340dc94"
+    },
+    {
+      "path": "evidence/quality/category_homology/20261020T025927Z-metrics/receipt.json",
+      "sha256": "c8518c5e512a12b014d6dba6dd8a58aa17b913649cd31423a074731ae827d181"
+    },
+    {
+      "path": "evidence/quality/category_homology/20261020T025927Z-metrics/metrics.json",
+      "sha256": "9995286a39fab3b21d0f6c4296f6ac11a58dc167c7062a9f2873c756a273f500"
+    },
+    {
+      "path": "evidence/quality/category_homology/20261020T025927Z-metrics/source_manifest.json",
+      "sha256": "a9432fe795927e25b4507f5efcbf48fc16d8d29e085845af5316184f06483c4c"
+    },
+    {
+      "path": "evidence/quality/six_module/checkpoint-012/error-provider-declaration.json",
+      "sha256": "ba457419caacac28933e300f5a435961a8ab97901421bc134972b618b1c058ec"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T035434Z-fusion-audit/receipt.json",
+      "sha256": "f1e2e982794b4722e978ac5f0a063263e5f703a5afdb88d5fec9e869a965e4ad"
+    },
+    {
+      "path": "evidence/quality/six_module/checkpoint-015/category-provider-context.json",
+      "sha256": "1b3113632a72a11787cb7182d6abf01eee2fd504e2f0ec4a6d01974f0fad3951"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T173354Z-fusion-audit/receipt.json",
+      "sha256": "783f57f3b71b74011b80a3dca29cb1f8c3ddabbc33b33a6bd0f850fe529ab715"
+    },
+    {
+      "path": "code/rust/quality/six_module/context_refresh.py",
+      "sha256": "bb1f169af2ed876868f136f23f65f92613ec7a1b3d2bbd756e6ea746d529bb7d"
+    }
+  ],
+  "provider_declaration_refresh": {
+    "path": "evidence/quality/six_module/checkpoint-012/error-provider-declaration.json",
+    "sha256": "ba457419caacac28933e300f5a435961a8ab97901421bc134972b618b1c058ec"
+  },
+  "provider_context_refresh": {
+    "path": "evidence/quality/six_module/checkpoint-015/category-provider-context.json",
+    "sha256": "1b3113632a72a11787cb7182d6abf01eee2fd504e2f0ec4a6d01974f0fad3951"
+  }
+}

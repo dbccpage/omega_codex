@@ -1,0 +1,135 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/TraceNormCptpMonotone.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/TraceNormCptpMonotone.lean",
+      "sha256": "76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364"
+    },
+    "boundaries": [
+      "Channels are taken in Kraus (operator-sum) form, shown trace preserving, Hermiticity preserving and completely positive in the module; the converse Choi-Kraus inclusion is not used. The trace norm of a Hermitian matrix is the sum of the absolute values of its Mathlib eigenvalues. No physical claim."
+    ],
+    "contract_id": "fq-trace-norm-from-cptp-monotonicity-lean-v1",
+    "evidence": [
+      {
+        "path": "lean4/TraceNormCptpMonotone.lean",
+        "sha256": "76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+      }
+    ],
+    "owned_invariants": [
+      "Every exported declaration in lean4/TraceNormCptpMonotone.lean elaborates with zero sorry and only the kernel axioms propext, Classical.choice and Quot.sound, with AuthorityEffect: None."
+    ],
+    "purpose": "Lean proof of DAG node FQ-TRACE-NORM-FROM-CPTP-MONOTONICITY: a family of norms on Herm_0(n, C) monotone under every Kraus-form channel M_n(C) -> M_m(C) is one positive multiple of the trace norm in every dimension.",
+    "schema_id": "tfqm.source-contract.v1"
+  },
+  "contract_history": [
+    {
+      "bytes": 1387,
+      "original_paths": [
+        "lean4/TraceNormCptpMonotone.contract.score.yaml#fq-trace-norm-from-cptp-monotonicity-lean-v1"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/TraceNormCptpMonotone.lean\",\n    \"sha256\": \"76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364\"\n  },\n  \"boundaries\": [\n    \"Channels are taken in Kraus (operator-sum) form, shown trace preserving, Hermiticity preserving and completely positive in the module; the converse Choi-Kraus inclusion is not used. The trace norm of a Hermitian matrix is the sum of the absolute values of its Mathlib eigenvalues. No physical claim.\"\n  ],\n  \"contract_id\": \"fq-trace-norm-from-cptp-monotonicity-lean-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/TraceNormCptpMonotone.lean\",\n      \"sha256\": \"76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"owned_invariants\": [\n    \"Every exported declaration in lean4/TraceNormCptpMonotone.lean elaborates with zero sorry and only the kernel axioms propext, Classical.choice and Quot.sound, with AuthorityEffect: None.\"\n  ],\n  \"purpose\": \"Lean proof of DAG node FQ-TRACE-NORM-FROM-CPTP-MONOTONICITY: a family of norms on Herm_0(n, C) monotone under every Kraus-form channel M_n(C) -> M_m(C) is one positive multiple of the trace norm in every dimension.\",\n  \"schema_id\": \"tfqm.source-contract.v1\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/TraceNormCptpMonotone.lean",
+          "sha256": "76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364"
+        },
+        "boundaries": [
+          "Channels are taken in Kraus (operator-sum) form, shown trace preserving, Hermiticity preserving and completely positive in the module; the converse Choi-Kraus inclusion is not used. The trace norm of a Hermitian matrix is the sum of the absolute values of its Mathlib eigenvalues. No physical claim."
+        ],
+        "contract_id": "fq-trace-norm-from-cptp-monotonicity-lean-v1",
+        "evidence": [
+          {
+            "path": "lean4/TraceNormCptpMonotone.lean",
+            "sha256": "76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "owned_invariants": [
+          "Every exported declaration in lean4/TraceNormCptpMonotone.lean elaborates with zero sorry and only the kernel axioms propext, Classical.choice and Quot.sound, with AuthorityEffect: None."
+        ],
+        "purpose": "Lean proof of DAG node FQ-TRACE-NORM-FROM-CPTP-MONOTONICITY: a family of norms on Herm_0(n, C) monotone under every Kraus-form channel M_n(C) -> M_m(C) is one positive multiple of the trace norm in every dimension.",
+        "schema_id": "tfqm.source-contract.v1"
+      },
+      "sha256": "4ef654b6e3b9bd0576b45cad6c43c37f2388698371906ef2bfb40f1d148f31b7"
+    }
+  ],
+  "current_contract": "4ef654b6e3b9bd0576b45cad6c43c37f2388698371906ef2bfb40f1d148f31b7",
+  "current_scoring": "7fe8b609bf9896429c72d627218474b07a445992ad944d722808104ee1bff08a",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2141,
+      "original_paths": [
+        "lean4/TraceNormCptpMonotone.contract.score.yaml#fq-trace-norm-from-cptp-monotonicity-lean-v1"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/TraceNormCptpMonotone.lean\",\n    \"sha256\": \"76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364\"\n  },\n  \"assessment_id\": \"fq-trace-norm-from-cptp-monotonicity-lean-v1\",\n  \"assessment_status\": \"complete\",\n  \"basis\": {\n    \"G1\": \"The module header maps the paper statement (finite_quantum_mechanics.md section 11.3) to the theorem traceNorm_of_cptp_monotone and tags each definition as supplied or derived.\",\n    \"G2\": \"Exact symbolic arithmetic over C and R with Mathlib's spectral theorem; no floating point.\",\n    \"G3\": \"Explicit scope fence (Kraus-form channels, Hermitian trace norm) and a per-declaration kernel axiom audit in the replay receipt.\",\n    \"G4\": \"Verified by lake build of the lean_lib TraceNormCptpMonotone (zero sorry, zero custom axioms); receipt evidence/lean_receipts/campaign_fq-trace-norm-from-cptp-monotonicity_lean_replay.json.\",\n    \"G5\": \"Short lemma chain with bounded nesting inside one namespace; two explicit channel constructions.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-08T08:10:58+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/TraceNormCptpMonotone.lean\",\n      \"sha256\": \"76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L4\",\n  \"level_basis\": \"Lean proof of the full theorem for every dimension n and every Kraus-form channel, built and axiom-audited in this change.\",\n  \"open_higher_grade_findings\": [\n    \"Choi-Kraus (every CPTP map has a Kraus form) is not formalized; it is not needed for the stated implication.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L4D\",\n  \"support_exception\": false\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/TraceNormCptpMonotone.lean",
+          "sha256": "76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364"
+        },
+        "assessment_id": "fq-trace-norm-from-cptp-monotonicity-lean-v1",
+        "assessment_status": "complete",
+        "basis": {
+          "G1": "The module header maps the paper statement (finite_quantum_mechanics.md section 11.3) to the theorem traceNorm_of_cptp_monotone and tags each definition as supplied or derived.",
+          "G2": "Exact symbolic arithmetic over C and R with Mathlib's spectral theorem; no floating point.",
+          "G3": "Explicit scope fence (Kraus-form channels, Hermitian trace norm) and a per-declaration kernel axiom audit in the replay receipt.",
+          "G4": "Verified by lake build of the lean_lib TraceNormCptpMonotone (zero sorry, zero custom axioms); receipt evidence/lean_receipts/campaign_fq-trace-norm-from-cptp-monotonicity_lean_replay.json.",
+          "G5": "Short lemma chain with bounded nesting inside one namespace; two explicit channel constructions."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-08T08:10:58+00:00",
+        "evidence": [
+          {
+            "path": "lean4/TraceNormCptpMonotone.lean",
+            "sha256": "76bce2d8b9bd12d0731d9c771cec01c51446f321a2bab7e3f4930e6e29f43364"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L4",
+        "level_basis": "Lean proof of the full theorem for every dimension n and every Kraus-form channel, built and axiom-audited in this change.",
+        "open_higher_grade_findings": [
+          "Choi-Kraus (every CPTP map has a Kraus form) is not formalized; it is not needed for the stated implication."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L4D",
+        "support_exception": false
+      },
+      "sha256": "7fe8b609bf9896429c72d627218474b07a445992ad944d722808104ee1bff08a"
+    }
+  ]
+}
