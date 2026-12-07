@@ -38,4 +38,4 @@ In the recorded run the executor wrote once. A read of the target found the expe
 
 The original run records fifteen histories. The reference review replayed them and added B, the mismatched citation. Its five rounds used 35 fixture submissions. All the participants’ responses in those rounds were supplied as fixtures. Which record would you hand a partner who wanted to check B for themselves?
 
-[Original outcomes](../../../atlas/archive/000_genesis/000_u0_eschaton/decision_memory/receipt.json) · [Mismatched-citation receipt](../../../atlas/archive/000_genesis/000_u0_eschaton/decision_memory/reference_review.json) · [Replay instructions](../../../atlas/archive/000_genesis/000_u0_eschaton/decision_memory/README.md#woland-study-and-receipt) · [Back to U0](../README.md)
+[Original outcomes](../../../experiments/0_u0_u1_genesis_results/u0_decision_memory/receipt.json) · [Mismatched-citation receipt](../../../experiments/0_u0_u1_genesis_results/u0_decision_memory/reference_review.json) · [Replay instructions](../../../experiments/0_u0_u1_genesis_results/u0_decision_memory/README.md) · [Back to U0](../README.md)

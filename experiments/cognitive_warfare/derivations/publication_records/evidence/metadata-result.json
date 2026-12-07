@@ -1,0 +1,210 @@
+[
+  {
+    "repo": "dbccpage/omega_codex",
+    "changed": [],
+    "blocked": {
+      "description": "gh: Resource not accessible by personal access token (HTTP 403)",
+      "topics": "gh: Resource not accessible by personal access token (HTTP 403)"
+    },
+    "before": {
+      "full_name": "dbccpage/omega_codex",
+      "description": null,
+      "topics": [],
+      "visibility": "public",
+      "homepage": null,
+      "default_branch": "main",
+      "has_wiki": true,
+      "has_pages": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "archived": false,
+      "has_issues": true,
+      "has_projects": true,
+      "allow_merge_commit": true,
+      "allow_squash_merge": false,
+      "allow_rebase_merge": true,
+      "allow_auto_merge": false
+    },
+    "after": {
+      "full_name": "dbccpage/omega_codex",
+      "description": null,
+      "topics": [],
+      "visibility": "public",
+      "homepage": null,
+      "default_branch": "main",
+      "has_wiki": true,
+      "has_pages": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "archived": false,
+      "has_issues": true,
+      "has_projects": true,
+      "allow_merge_commit": true,
+      "allow_squash_merge": false,
+      "allow_rebase_merge": true,
+      "allow_auto_merge": false
+    }
+  },
+  {
+    "repo": "dbccpage/theory_of_adaptive_reasoning",
+    "changed": [],
+    "blocked": {
+      "description": "gh: Resource not accessible by personal access token (HTTP 403)",
+      "topics": "gh: Resource not accessible by personal access token (HTTP 403)"
+    },
+    "before": {
+      "full_name": "dbccpage/theory_of_adaptive_reasoning",
+      "description": null,
+      "topics": [],
+      "visibility": "public",
+      "homepage": null,
+      "default_branch": "main",
+      "has_wiki": true,
+      "has_pages": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "archived": false,
+      "has_issues": true,
+      "has_projects": true,
+      "allow_merge_commit": true,
+      "allow_squash_merge": true,
+      "allow_rebase_merge": true,
+      "allow_auto_merge": false
+    },
+    "after": {
+      "full_name": "dbccpage/theory_of_adaptive_reasoning",
+      "description": null,
+      "topics": [],
+      "visibility": "public",
+      "homepage": null,
+      "default_branch": "main",
+      "has_wiki": true,
+      "has_pages": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "archived": false,
+      "has_issues": true,
+      "has_projects": true,
+      "allow_merge_commit": true,
+      "allow_squash_merge": true,
+      "allow_rebase_merge": true,
+      "allow_auto_merge": false
+    }
+  },
+  {
+    "repo": "dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+    "changed": [],
+    "blocked": {
+      "description": "gh: Resource not accessible by personal access token (HTTP 403)",
+      "topics": "gh: Resource not accessible by personal access token (HTTP 403)"
+    },
+    "before": {
+      "full_name": "dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+      "description": "Cog Ops, Counter Ops, 4e Cog Sci, Philosophy of Mind and Manipulation, Theory of Actors, Institutions, Info, Knowledge, and Wisdom",
+      "topics": [
+        "artificial-super-intelligence",
+        "cognitive-modeling",
+        "cognitive-neuroscience",
+        "cognitive-science",
+        "cognitive-systems",
+        "cognitive-warfare",
+        "compression",
+        "embodied-artificial-intelligence",
+        "flow-state",
+        "information",
+        "knowledge",
+        "limits-of-intelligence",
+        "mind",
+        "nash-equilibrium",
+        "presentation",
+        "presentation-families",
+        "relational-models",
+        "war-and-conflict",
+        "wisdom"
+      ],
+      "visibility": "private",
+      "homepage": "www.anomalon.com",
+      "default_branch": "main",
+      "has_wiki": true,
+      "has_pages": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "archived": false,
+      "has_issues": true,
+      "has_projects": true,
+      "allow_merge_commit": true,
+      "allow_squash_merge": false,
+      "allow_rebase_merge": true,
+      "allow_auto_merge": false
+    },
+    "after": {
+      "full_name": "dbccpage/cognitive_warfare_actors_institutions_and_the_limits_of_superintelligence",
+      "description": "Cog Ops, Counter Ops, 4e Cog Sci, Philosophy of Mind and Manipulation, Theory of Actors, Institutions, Info, Knowledge, and Wisdom",
+      "topics": [
+        "artificial-super-intelligence",
+        "cognitive-modeling",
+        "cognitive-neuroscience",
+        "cognitive-science",
+        "cognitive-systems",
+        "cognitive-warfare",
+        "compression",
+        "embodied-artificial-intelligence",
+        "flow-state",
+        "information",
+        "knowledge",
+        "limits-of-intelligence",
+        "mind",
+        "nash-equilibrium",
+        "presentation",
+        "presentation-families",
+        "relational-models",
+        "war-and-conflict",
+        "wisdom"
+      ],
+      "visibility": "private",
+      "homepage": "www.anomalon.com",
+      "default_branch": "main",
+      "has_wiki": true,
+      "has_pages": false,
+      "permissions": {
+        "admin": true,
+        "maintain": true,
+        "push": true,
+        "triage": true,
+        "pull": true
+      },
+      "archived": false,
+      "has_issues": true,
+      "has_projects": true,
+      "allow_merge_commit": true,
+      "allow_squash_merge": false,
+      "allow_rebase_merge": true,
+      "allow_auto_merge": false
+    }
+  }
+]

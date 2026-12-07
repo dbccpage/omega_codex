@@ -1,3 +1,5 @@
+<!-- Experiment-source controls, 2026-12-06. Not a release. The PDF, TeX, claim-ledger YAML, and deposit hashes were not regenerated. -->
+
 <!-- markdownlint-disable MD013 -->
 
 # Change Log — PO-001: Covering-Edge Descent Complexes and Coherence Defects

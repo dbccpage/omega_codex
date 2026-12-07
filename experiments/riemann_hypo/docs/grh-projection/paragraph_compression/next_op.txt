@@ -1,0 +1,1 @@
+From `|χ| ≤ 1`, bound each higher-power contribution by `m log p`: for every Dirichlet character `χ`, every prime `p`, and `m = higherCount p x`, the absolute value of `∑_{k ≥ 2, p^k ≤ x} χ(p^k) log p` is at most `m log p`. The analytic step is not discharged.

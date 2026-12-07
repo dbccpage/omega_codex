@@ -34,15 +34,15 @@ In accordance with strict constructive principles:
 
 ### Lean 4 Theorems
 - [`declaration obligation: deltaU0_valid inside the declared response grammar`](../../code/lean4/)
-- [`atlas/papers/000_genesis/003_u1_genesis/lean4/Derivation/Minimality.lean`](../../../atlas/papers/000_genesis/003_u1_genesis/lean4/Derivation/Minimality.lean)
-- [`atlas/papers/000_genesis/003_u1_genesis/lean4/Derivation/Minimality.lean::U0_separable`](../../../atlas/papers/000_genesis/003_u1_genesis/lean4/Derivation/Minimality.lean)
-- [`atlas/papers/000_genesis/003_u1_genesis/lean4/Derivation/Minimality.lean::deltaU0_valid`](../../../atlas/papers/000_genesis/003_u1_genesis/lean4/Derivation/Minimality.lean)
+- [`atlas/papers/000_genesis/003_u1_genesis/lean4/Derivation/Minimality.lean`](../../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch02_FibersAndU1.lean)
+- [`atlas/papers/000_genesis/003_u1_genesis/lean4/Derivation/Minimality.lean::U0_separable`](../../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch02_FibersAndU1.lean)
+- [`atlas/papers/000_genesis/003_u1_genesis/lean4/Derivation/Minimality.lean::deltaU0_valid`](../../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch02_FibersAndU1.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - [`missing obligation: minima.rs must record item cost two without dropping ties`](../../code/rust/src/)
 - [`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche12_pg_l1_fq_gp_second_witness_certificates_witness`](../../code/rust/src/)
 - [`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness`](../../code/rust/src/)
-- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/minima.rs`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/minima.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/minima.rs`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
 
 ---
 

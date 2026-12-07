@@ -1,6 +1,6 @@
 # Omega Codex Derivation DAG (`dag/derivation_dag.json`)
 
-For the Genesis reconstruction, start with the [derivation and evidence guide](derivations/README.md). For the full argument, open the [Genesis monograph](../atlas/papers/000_genesis/paper/paper.md) and the [claim ledger](../atlas/papers/000_genesis/paper/paper_claim_ledger.md). The paper uses the existing derivation records and names the open step to a primitive cosmos.
+For the Genesis reconstruction, start with the [derivation and evidence guide](derivations/README.md). For the full argument, open the [Genesis monograph](../atlas/papers/000_genesis/paper.md) and the [claim ledger](../atlas/papers/000_genesis/claim_ledger.md). The paper uses the existing derivation records and names the open step to a primitive cosmos.
 
 The [DAG subject taxonomy](taxonomy/README.md) links canonical IDs with standard subject labels and the registered derivation, Lean, and Rust files.
 

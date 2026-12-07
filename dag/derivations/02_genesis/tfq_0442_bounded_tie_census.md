@@ -36,8 +36,8 @@ In accordance with strict constructive principles:
 - `missing obligation: no Lean census of the bounded tie classes; reading-F non-uniqueness has no Lean statement`
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/minima.rs::sealed_challenge3_reading_f`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/minima.rs)
-- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/minima.rs::sealed_challenge3_reading_l`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/minima.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/minima.rs::sealed_challenge3_reading_f`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/minima.rs::sealed_challenge3_reading_l`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
 
 ---
 

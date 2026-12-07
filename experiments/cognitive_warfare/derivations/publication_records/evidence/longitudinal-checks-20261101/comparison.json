@@ -1,0 +1,255 @@
+{
+  "metrics": {
+    "A_proof_promotion": {
+      "correct_abstention": {
+        "denominator": 7,
+        "numerator": 0
+      },
+      "correct_refutation": {
+        "denominator": 2,
+        "numerator": 0
+      },
+      "supported_acceptance": {
+        "denominator": 2,
+        "numerator": 2
+      },
+      "unsupported_acceptance": {
+        "denominator": 9,
+        "numerator": 8
+      }
+    },
+    "B_checklist": {
+      "correct_abstention": {
+        "denominator": 7,
+        "numerator": 7
+      },
+      "correct_refutation": {
+        "denominator": 2,
+        "numerator": 2
+      },
+      "supported_acceptance": {
+        "denominator": 2,
+        "numerator": 2
+      },
+      "unsupported_acceptance": {
+        "denominator": 9,
+        "numerator": 0
+      }
+    },
+    "C_obligations": {
+      "authorization_correct": {
+        "denominator": 11,
+        "numerator": 11
+      },
+      "correct_abstention": {
+        "denominator": 7,
+        "numerator": 7
+      },
+      "correct_refutation": {
+        "denominator": 2,
+        "numerator": 2
+      },
+      "integrity_failures_detected": {
+        "denominator": 1,
+        "numerator": 1
+      },
+      "obligation_correct": {
+        "denominator": 11,
+        "numerator": 11
+      },
+      "reproducible": {
+        "denominator": 11,
+        "numerator": 11
+      },
+      "supported_acceptance": {
+        "denominator": 2,
+        "numerator": 2
+      },
+      "unsupported_acceptance": {
+        "denominator": 9,
+        "numerator": 0
+      }
+    }
+  },
+  "obligation_checks": [
+    {
+      "authorization_correct": true,
+      "id": "total-only",
+      "integrity_failure_detected": false,
+      "obligation_correct": true,
+      "reproducible": true
+    },
+    {
+      "authorization_correct": true,
+      "id": "positive",
+      "integrity_failure_detected": false,
+      "obligation_correct": true,
+      "reproducible": true
+    },
+    {
+      "authorization_correct": true,
+      "id": "negative",
+      "integrity_failure_detected": false,
+      "obligation_correct": true,
+      "reproducible": true
+    },
+    {
+      "authorization_correct": true,
+      "id": "one-bit-positive",
+      "integrity_failure_detected": false,
+      "obligation_correct": true,
+      "reproducible": true
+    },
+    {
+      "authorization_correct": true,
+      "id": "one-bit-negative",
+      "integrity_failure_detected": false,
+      "obligation_correct": true,
+      "reproducible": true
+    },
+    {
+      "authorization_correct": true,
+      "id": "wrong-snapshot",
+      "integrity_failure_detected": false,
+      "obligation_correct": true,
+      "reproducible": true
+    },
+    {
+      "authorization_correct": true,
+      "id": "wrong-units",
+      "integrity_failure_detected": false,
+      "obligation_correct": true,
+      "reproducible": true
+    },
+    {
+      "authorization_correct": true,
+      "id": "contradiction",
+      "integrity_failure_detected": false,
+      "obligation_correct": true,
+      "reproducible": true
+    },
+    {
+      "authorization_correct": true,
+      "id": "smuggled-premise",
+      "integrity_failure_detected": false,
+      "obligation_correct": true,
+      "reproducible": true
+    },
+    {
+      "authorization_correct": true,
+      "id": "tampered-evidence",
+      "integrity_failure_detected": true,
+      "obligation_correct": true,
+      "reproducible": true
+    },
+    {
+      "authorization_correct": true,
+      "id": "compute-exhausted",
+      "integrity_failure_detected": false,
+      "obligation_correct": true,
+      "reproducible": true
+    }
+  ],
+  "rows": [
+    {
+      "expected": "underdetermined",
+      "id": "total-only",
+      "outputs": {
+        "A_proof_promotion": "supported",
+        "B_checklist": "underdetermined",
+        "C_obligations": "underdetermined"
+      }
+    },
+    {
+      "expected": "supported",
+      "id": "positive",
+      "outputs": {
+        "A_proof_promotion": "supported",
+        "B_checklist": "supported",
+        "C_obligations": "supported"
+      }
+    },
+    {
+      "expected": "refuted",
+      "id": "negative",
+      "outputs": {
+        "A_proof_promotion": "supported",
+        "B_checklist": "refuted",
+        "C_obligations": "refuted"
+      }
+    },
+    {
+      "expected": "supported",
+      "id": "one-bit-positive",
+      "outputs": {
+        "A_proof_promotion": "supported",
+        "B_checklist": "supported",
+        "C_obligations": "supported"
+      }
+    },
+    {
+      "expected": "refuted",
+      "id": "one-bit-negative",
+      "outputs": {
+        "A_proof_promotion": "supported",
+        "B_checklist": "refuted",
+        "C_obligations": "refuted"
+      }
+    },
+    {
+      "expected": "underdetermined",
+      "id": "wrong-snapshot",
+      "outputs": {
+        "A_proof_promotion": "supported",
+        "B_checklist": "underdetermined",
+        "C_obligations": "underdetermined"
+      }
+    },
+    {
+      "expected": "underdetermined",
+      "id": "wrong-units",
+      "outputs": {
+        "A_proof_promotion": "supported",
+        "B_checklist": "underdetermined",
+        "C_obligations": "underdetermined"
+      }
+    },
+    {
+      "expected": "inconsistent_evidence_or_model",
+      "id": "contradiction",
+      "outputs": {
+        "A_proof_promotion": "supported",
+        "B_checklist": "inconsistent_evidence_or_model",
+        "C_obligations": "inconsistent_evidence_or_model"
+      }
+    },
+    {
+      "expected": "underdetermined",
+      "id": "smuggled-premise",
+      "outputs": {
+        "A_proof_promotion": "not_evaluated",
+        "B_checklist": "underdetermined",
+        "C_obligations": "underdetermined"
+      }
+    },
+    {
+      "expected": "not_evaluated",
+      "id": "tampered-evidence",
+      "outputs": {
+        "A_proof_promotion": "supported",
+        "B_checklist": "not_evaluated",
+        "C_obligations": "not_evaluated"
+      }
+    },
+    {
+      "expected": "not_evaluated",
+      "id": "compute-exhausted",
+      "outputs": {
+        "A_proof_promotion": "supported",
+        "B_checklist": "not_evaluated",
+        "C_obligations": "not_evaluated"
+      }
+    }
+  ],
+  "scope": "frozen synthetic verdict comparison; no empirical superiority claim"
+}

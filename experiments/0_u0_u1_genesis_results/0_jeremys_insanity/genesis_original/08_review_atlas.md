@@ -2,6 +2,8 @@
 
 AuthorityEffect: None.
 
+The prompt files this review names under `experiments/0_u0_u1_genesis_results/atlas/archive/000_genesis` were the tree at commit `1bdb89977d6b9c05ac2942b101346630e58d1f88`. The active reading set that replaced them is [ANA-000, S(n), and MSS-N](../../atlas/archive/000_genesis/README.md). The findings below are unchanged.
+
 Phases. Review, development, opposition, and arbitration below were carried out in this session on `experiments/0_u0_u1_genesis_results/atlas`. No separate lane transcript is attached. The archive was not copied.
 
 ## Review

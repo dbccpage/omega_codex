@@ -33,7 +33,7 @@ In accordance with strict constructive principles:
 - [`lean4/Imported/GenesisDerivation/Paper.lean::policy_terminal_separates`](../../../lean4/Imported/GenesisDerivation/Paper.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/closure.rs::the_fixpoint_is_empty_and_genesis_has_no_demand`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/closure.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/closure.rs::the_fixpoint_is_empty_and_genesis_has_no_demand`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
 
 ---
 

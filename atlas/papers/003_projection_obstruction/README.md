@@ -1,5 +1,34 @@
+<!-- markdownlint-disable MD013 -->
+
 # Projection obstruction
 
 AuthorityEffect: None.
 
 The manuscripts in this band keep their own folders. The [proposal fidelity archive](../008_proposal_fidelity_protocol/README.md) links here from its reading guide and does not rewrite them.
+
+## Experiment sources
+
+Recorded against origin/main `4f9bbaa6fd4964331298f910837adefda7f7ed47`. The packages under `experiments/projection_obstruction` stay there. None was deleted: no source file was byte-identical to a host manuscript. Lexical search used `omega_library.search_lexical` only. The DAG searches in the placement notes ran on snapshot `a97fc6d1c2b2a60dfb54cbfe5d4346925c2068d4`, which is not this revision. PDF, TeX, claim-ledger YAML, and deposit hashes of the edited packages were not regenerated.
+
+| Source | Where it now sits |
+| --- | --- |
+| Foundations paper | Its controls are the source rows below. The closed-but-not-exact sentence and the continuum reading stay in the source. |
+| Physics paper | Remainder boundary and the triangle counterexample in 070. Matching gap in 080. Swap identity in 050. Plane split in 120. Network and channel claims stay in the source. |
+| Computation paper | Left in the source. Fiber constancy is already stated for other terms in `atlas/papers/007_computation_and_information`. The stop-bit pairs and the witness-construction cost stay open. |
+| Sources 002 and the probability receipt | The $(1,-1,-1,1)/8$ receipt and the three-bit support are boundaries in 010. The $\Omega(N)$ tally is not imported. |
+| Source 004 | Left in the source until a matching on a path and a star is an input and an output. 080 records that gap. |
+| Source 005 | The two-time remainder is quoted beside 070 Proposition 6.2. The mixed coefficient was already that proposition. The integral remainder was not replayed. |
+| Source 010 | The $(1,1,-2)$ counterexample is in 070. The network, Čech, and monotone-metric claims stay in the source. |
+| Source 014 | The weighted-maximum bound and the least-squares obstruction are in 060. The Riemann-springboard reading stays in the source. |
+| Source 017 | The zero-differential obstruction is in 070. The matrix script is still an open check. |
+| Source 018 | The integer-versus-rational cokernel of $[2]$ is in 060 and 070. The relational ratio is not imported. |
+| Source 020 | The finite swap identity is in 050. The adequacy bounds are not imported. |
+| Source 021 | The plane split is in 120. The superspace reading stays without the absent Regge script. |
+| Sources 022 and 023 | Left in the source. No completed run and no refused run are in those folders. |
+| Walk A and the J repair tickets | Left in the walk. |
+| Walk B through D, F, and the observer notes | Short fences in 010, 060, and 070. |
+| Walk E and the J011 spine | Target statements and countermodels in 110. Not a close, and not a rewrite of 010. |
+| Walk G replica notes | Fence in 020. CE5 stays open. |
+| Walk G030 | Left in the walk. The note states no cardinal bound. |
+| Walk H | The missing $C^2$ middle tier is named in 010 §3.4. The Lipschitz transfer and the chart criterion were already in 010. |
+| `J011_vs_estate_paper.md` | Kept. It compares an older manuscript than 010 version 6.9.26. |

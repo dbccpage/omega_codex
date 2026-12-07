@@ -27,7 +27,7 @@ last_verified: 2026-10-08
 
 **Pin:** `dbccpage/H3V7N5QF` at `5d9488324ce976817987bd83a28d901371cfc073`.
 
-**Package:** [`genesis_ongoing`](../../../../atlas/archive/000_genesis/004_genesis_ongoing).
+**Package:** [`genesis_ongoing`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md).
 
 ![Level 02: when an identification makes `xrx`](../_images/genesis_ongoing_02_loop_ban_mss002.svg)
 
@@ -48,9 +48,9 @@ The working notes contrast intrinsic state illegality with external gate obstruc
 
 ## Files
 
-- [`lean4/H3V7N5QF/Basic.lean`](../../../../atlas/archive/000_genesis/004_genesis_ongoing/lean4/H3V7N5QF/Basic.lean)
-- [`code/xry/changes.py`](../../../../atlas/archive/000_genesis/004_genesis_ongoing/code/xry/changes.py)
-- [`paper/sixth/paper.md`](../../../../atlas/archive/000_genesis/004_genesis_ongoing/paper/sixth/paper.md)
-- [`paper/seventeenth/paper.md`](../../../../atlas/archive/000_genesis/004_genesis_ongoing/paper/seventeenth/paper.md)
-- [`research/sixth/reading_the_seed.md`](../../../../atlas/archive/000_genesis/004_genesis_ongoing/research/sixth/reading_the_seed.md)
-- [`research/seventeenth/reading_the_seed.md`](../../../../atlas/archive/000_genesis/004_genesis_ongoing/research/seventeenth/reading_the_seed.md)
+- [`lean4/H3V7N5QF/Basic.lean`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- [`code/xry/changes.py`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- [`paper/sixth/paper.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- [`paper/seventeenth/paper.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- [`research/sixth/reading_the_seed.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- [`research/seventeenth/reading_the_seed.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)

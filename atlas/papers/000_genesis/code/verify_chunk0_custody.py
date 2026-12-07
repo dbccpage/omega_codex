@@ -38,20 +38,40 @@ CALLER_PATTERNS = (
     "000_genesis",
 )
 
-EXPECTED_ADDITIVE_FILES = {
+EXPECTED_STEADY_STATE_FILES = {
+    "atlas/papers/000_genesis/README.md",
     "atlas/papers/000_genesis/change_log.md",
     "atlas/papers/000_genesis/claim_ledger.md",
     "atlas/papers/000_genesis/code/controls/chunk1_rungs01_controls.py",
+    "atlas/papers/000_genesis/code/controls/chunk2_sn_endogenous_controls.py",
+    "atlas/papers/000_genesis/code/controls/chunk3_foc_bell_controls.py",
+    "atlas/papers/000_genesis/code/controls/chunk4_auth_wdp_controls.py",
+    "atlas/papers/000_genesis/code/grammar/check_grammars.py",
+    "atlas/papers/000_genesis/code/tests/test_atlas_bindings.py",
     "atlas/papers/000_genesis/code/tests/test_chunk1_rungs01.py",
+    "atlas/papers/000_genesis/code/tests/test_chunk2_sn_endogenous.py",
+    "atlas/papers/000_genesis/code/tests/test_chunk3_foc_bell.py",
+    "atlas/papers/000_genesis/code/tests/test_chunk4_auth_wdp.py",
+    "atlas/papers/000_genesis/code/verify_atlas_bindings.py",
     "atlas/papers/000_genesis/code/verify_chunk0_custody.py",
+    "atlas/papers/000_genesis/code/verify_lean4_atlas.py",
     "atlas/papers/000_genesis/docs/architecture_blueprint.md",
     "atlas/papers/000_genesis/docs/caller_impact_audit.md",
     "atlas/papers/000_genesis/docs/caller_impact_audit.tsv",
+    "atlas/papers/000_genesis/docs/cutover_runbook.md",
     "atlas/papers/000_genesis/docs/provenance_crosswalk.md",
     "atlas/papers/000_genesis/docs/provenance_crosswalk.tsv",
     "atlas/papers/000_genesis/docs/refuted_and_open_register.md",
+    "atlas/papers/000_genesis/docs/worked_examples_appendix.md",
+    "atlas/papers/000_genesis/lean4/GenesisAtlas/Audit_AllAxioms.lean",
     "atlas/papers/000_genesis/lean4/GenesisAtlas/Ch01_GroundAndDiff.lean",
     "atlas/papers/000_genesis/lean4/GenesisAtlas/Ch02_FibersAndU1.lean",
+    "atlas/papers/000_genesis/lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean",
+    "atlas/papers/000_genesis/lean4/GenesisAtlas/Ch04_HorizonAndEndogenous.lean",
+    "atlas/papers/000_genesis/lean4/GenesisAtlas/Ch05_ObstructionAndGluing.lean",
+    "atlas/papers/000_genesis/lean4/GenesisAtlas/Ch06_SignedBell.lean",
+    "atlas/papers/000_genesis/lean4/GenesisAtlas/Ch07_AuthTriadOpenTerms.lean",
+    "atlas/papers/000_genesis/lean4/GenesisAtlas/Ch08_WdpInterface.lean",
     "atlas/papers/000_genesis/paper.md",
 }
 
@@ -182,43 +202,44 @@ def verify_phase_a_baseline(repo_root: pathlib.Path, check_callers: bool) -> dic
 def verify_phase_b_current_tree(repo_root: pathlib.Path, baseline_tree: dict[str, tuple[str, int]]) -> None:
     genesis_dir = repo_root / "atlas/papers/000_genesis"
 
-    # 1. Every baseline file still exists with identical Git blob SHA-1
-    for rel_path, (expected_sha, expected_size) in baseline_tree.items():
-        disk_path = repo_root / rel_path
-        if not disk_path.is_file():
-            raise AssertionError(f"Missing baseline file in current tree: {rel_path}")
-        raw = disk_path.read_bytes()
-        # Account for git core.autocrlf conversion when computing blob hash vs stored LF blob
-        actual_sha = git_blob_sha1(raw)
-        if actual_sha != expected_sha:
-            normalized_sha = git_blob_sha1(raw.replace(b"\r\n", b"\n"))
-            if normalized_sha != expected_sha:
-                raise AssertionError(
-                    f"Modified baseline file {rel_path}: expected {expected_sha}, got {actual_sha}"
-                )
-        elif len(raw) != expected_size:
-            raise AssertionError(f"Size drift on {rel_path}: {len(raw)} != {expected_size}")
-    print(f"PHASE_B_BASELINE_PRESERVED_OK: all {len(baseline_tree)} legacy files untouched")
+    # 1. Every legacy baseline file (except steady-state README.md) is retired post-cutover, and
+    #    current files under atlas/papers/000_genesis/ equal EXPECTED_STEADY_STATE_FILES 1-to-1.
+    disallowed = [
+        p.relative_to(repo_root).as_posix()
+        for p in genesis_dir.rglob("*")
+        if p.name == "__pycache__" or p.suffix == ".olean"
+    ]
+    if disallowed:
+        raise AssertionError(f"Disallowed build/cache artifacts under 000_genesis: {disallowed}")
 
-    # 2. Current tree files under atlas/papers/000_genesis/ equal baseline U expected Chunk 0/0.1 additive files
     current_files = {
         p.relative_to(repo_root).as_posix()
         for p in genesis_dir.rglob("*")
-        if p.is_file() and "__pycache__" not in p.parts
+        if p.is_file()
     }
-    additive = current_files - set(baseline_tree)
-    if additive != EXPECTED_ADDITIVE_FILES:
-        raise AssertionError(f"Unexpected additive file set: got={sorted(additive)} expected={sorted(EXPECTED_ADDITIVE_FILES)}")
-    print(f"PHASE_B_ADDITIVE_OK: {len(additive)} declared Chunk 0-1 files added")
+    if current_files != EXPECTED_STEADY_STATE_FILES:
+        extra = sorted(current_files - EXPECTED_STEADY_STATE_FILES)[:10]
+        missing = sorted(EXPECTED_STEADY_STATE_FILES - current_files)[:10]
+        raise AssertionError(
+            f"Steady-state tree mismatch ({len(current_files)} vs {len(EXPECTED_STEADY_STATE_FILES)}): "
+            f"extra={extra}, missing={missing}"
+        )
+    retired_present = sorted((current_files & set(baseline_tree)) - {"atlas/papers/000_genesis/README.md"})
+    if retired_present:
+        raise AssertionError(f"Retired baseline file(s) still present: {retired_present[:10]}")
+    print(
+        f"PHASE_B_STEADY_STATE_OK: {len(current_files)} steady-state files match 1-to-1 "
+        f"({len(baseline_tree) - 1} retired legacy files removed)"
+    )
 
-    # 3. Mandatory Grok-Pass rejection records are present in workspace
+    # 2. Mandatory Grok-Pass rejection records are present in workspace
     for rec in MANDATORY_REJECTION_RECORDS:
         if not (repo_root / rec).is_file():
             raise AssertionError(f"Missing mandatory rejection record: {rec}")
     print(f"PHASE_B_REJECTION_RECORDS_OK: all {len(MANDATORY_REJECTION_RECORDS)} records present")
 
-    # 4. Chunk 0 Markdown hygiene, Terms, relative link resolution, and 4-point checks
-    md_files = sorted(f for f in EXPECTED_ADDITIVE_FILES if f.endswith(".md"))
+    # 3. Steady-state Markdown hygiene, Terms, relative link resolution, and 4-point checks
+    md_files = sorted(f for f in EXPECTED_STEADY_STATE_FILES if f.endswith(".md"))
     for rel_md in md_files:
         p = repo_root / rel_md
         text = p.read_text(encoding="utf-8")
@@ -246,7 +267,7 @@ def verify_phase_b_current_tree(repo_root: pathlib.Path, baseline_tree: dict[str
             if not resolved.exists():
                 raise AssertionError(f"Broken relative link '{target}' in {rel_md} -> {resolved}")
 
-    print(f"PHASE_B_MD_AUDIT_OK: all {len(md_files)} Chunk 0-1 markdown files passed hygiene/links/4-point checks")
+    print(f"PHASE_B_MD_AUDIT_OK: all {len(md_files)} steady-state markdown files passed hygiene/links/4-point checks")
 
 
 def main() -> int:

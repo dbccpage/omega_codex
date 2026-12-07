@@ -1,0 +1,42 @@
+{
+  "schema_version": "omega.agent_proposal.v1",
+  "item_id": "dda:residue-square-cross-term",
+  "work_packet_sha256": "35a8cd9b60047df5061096f767d77ef81c48ae6f732bbd9d3b8bb4500f370e3e",
+  "author": "grokgrh5",
+  "symbol_packets": [
+    {
+      "family": "cochain_obstruction",
+      "grammar": "cochain<x>"
+    },
+    {
+      "family": "code_rewrite",
+      "grammar": "code_rewrite<x>"
+    }
+  ],
+  "dda_candidate": {
+    "defect_traces": [
+      {
+        "defect_id": "cross-term",
+        "steps": [
+          {
+            "op": "R",
+            "outcome": "Executed",
+            "after_residual": [
+              true,
+              false
+            ],
+            "detail": "From |χ| ≤ 1, bound each higher-power contribution by m log p. The analytic step is not discharged. Phi is unchanged."
+          }
+        ]
+      }
+    ],
+    "imports": [],
+    "requested_terminal": "OpenObstruction"
+  },
+  "authority_effect": "None",
+  "nonclaims": [
+    "GTOC-1..8 are not globally proved",
+    "No CertifiedAuthority is minted",
+    "Agent artifacts have AuthorityEffect::None"
+  ]
+}

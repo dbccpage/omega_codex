@@ -1,0 +1,87 @@
+{
+  "schema": "grh6.solution_dag.v1",
+  "acyclic": true,
+  "nodes": [
+    {
+      "id": "rival",
+      "degree": "C0",
+      "depends_on": [],
+      "statement": "The multipliers agree through 2 and differ at 3. For every cutoff N≥2 and every selector, the scaled envelope including the head is strictly below 3·2^N.",
+      "holds_on": [
+        "dyadic rational multiplier",
+        "integer index upper bound on log p"
+      ],
+      "evidence": [
+        {
+          "path": "RivalWitness.lean",
+          "line": 400,
+          "declaration": "GRH.RivalWitness.selected_envelope_lt_three"
+        },
+        {
+          "path": "RivalWitness.lean",
+          "line": 311,
+          "declaration": "GRH.RivalWitness.exact_law_fails_at_three"
+        }
+      ],
+      "reopen_when": "A proof about the real prime sum needs the logarithm comparison in GRH6_RESIDUAL.md."
+    },
+    {
+      "id": "square-log",
+      "degree": "formal rational calculation",
+      "depends_on": [],
+      "statement": "The exact rational square expansion and two mod-5 products are local algebraic controls. The mod-4 even term at 2 vanishes.",
+      "reopen_when": "A signed sum over an unbounded cutoff and an inequality transferring its saving to the remainder are supplied."
+    },
+    {
+      "id": "report",
+      "degree": "report",
+      "depends_on": [
+        "rival"
+      ],
+      "inputs": [
+        "genuine multiplier",
+        "height-2 rival multiplier"
+      ],
+      "equal_report": "Both multipliers at the only audited prime, 2, equal 1.",
+      "demand": "Return the multiplier at 3.",
+      "outputs": [
+        "1",
+        "1/8"
+      ],
+      "entails": "An added observation at 3 distinguishes this pair.",
+      "reopen_when": "Test a new report on the family of all audit heights."
+    },
+    {
+      "id": "finite-probes",
+      "degree": "arithmetic argument",
+      "depends_on": [
+        "report"
+      ],
+      "statement": "For any finite set of prescribed divisor checks choose H beyond every probe. The rival passes all probes and its centered prime sum drifts linearly.",
+      "evidence": [
+        "GRH6_RESIDUAL.md#what-another-prime-check-could-establish"
+      ],
+      "reopen_when": "Use an arithmetic law uniformly at unbounded indices."
+    },
+    {
+      "id": "unmet-demand",
+      "degree": "unmet",
+      "depends_on": [
+        "finite-probes",
+        "square-log"
+      ],
+      "statement": "First open case: square-root-scale cancellation in the centered signed hyperbola remainder at modulus one. All characters and the return to the zeros are also open.",
+      "discharged": false
+    },
+    {
+      "id": "repair",
+      "degree": "binary gate",
+      "depends_on": [
+        "unmet-demand"
+      ],
+      "operation": "R",
+      "discharged": false,
+      "statement": "Single residual projection on the fixed binary packet. The gate returns OpenObstruction."
+    }
+  ]
+}

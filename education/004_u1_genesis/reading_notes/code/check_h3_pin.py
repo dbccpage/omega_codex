@@ -19,13 +19,6 @@ HERE = Path(__file__).resolve().parent
 PIN_FILE = HERE / "h3_origin_main_5d948832.lstree"
 
 
-def repo_root() -> Path:
-    for parent in HERE.parents:
-        if (parent / ".git").exists():
-            return parent
-    raise SystemExit("repository root not found")
-
-
 class PinError(Exception):
     """The pin list is not a unique path-to-blob table."""
 
@@ -79,9 +72,14 @@ def differences(root: Path) -> list[str]:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--root", type=Path, help="H3 source directory (default: the teaching mirror)")
+    parser.add_argument(
+        "--root",
+        type=Path,
+        required=True,
+        help="H3 source directory (required; the legacy mirror under 000_genesis was retired at 10f3346a48).",
+    )
     args = parser.parse_args()
-    root = args.root if args.root is not None else repo_root() / "atlas/archive/000_genesis/004_genesis_ongoing"
+    root = args.root
     problems = differences(root)
     if problems:
         print(f"pin {PIN_COMMIT} failed: {len(problems)}")

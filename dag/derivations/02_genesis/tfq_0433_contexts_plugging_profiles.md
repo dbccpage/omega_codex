@@ -40,8 +40,8 @@ In accordance with strict constructive principles:
 - [`lean4/Imported/GenesisDerivation/Derivation/Basic.lean::wfCtx`](../../../lean4/Imported/GenesisDerivation/Derivation/Basic.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/context.rs::contexts`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/context.rs)
-- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/profile.rs::profile`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/profile.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/context.rs::contexts`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/profile.rs::profile`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
 
 ---
 

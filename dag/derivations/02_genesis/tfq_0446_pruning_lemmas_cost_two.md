@@ -37,8 +37,8 @@ In accordance with strict constructive principles:
 - [`lean4/Imported/GenesisDerivation/Derivation/RuleBridge.lean::rule_item_never_minimal`](../../../lean4/Imported/GenesisDerivation/Derivation/RuleBridge.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/enumeration.rs::iter_cost2_deltas`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/enumeration.rs)
-- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/enumeration.rs::pruned_and_unpruned_agree_on_valid_deltas`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/enumeration.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/enumeration.rs::iter_cost2_deltas`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/enumeration.rs::pruned_and_unpruned_agree_on_valid_deltas`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
 
 ---
 

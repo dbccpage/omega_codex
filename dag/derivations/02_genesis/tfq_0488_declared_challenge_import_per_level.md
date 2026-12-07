@@ -37,7 +37,7 @@ In accordance with strict constructive principles:
 - `missing obligation: no Lean statement of a per-level import ledger; the class-relative exclusion G1Class.g1_class_exclusion motivates it (TFQ-0487)`
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/outside.rs::Outside`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/outside.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/outside.rs::Outside`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
 
 ---
 

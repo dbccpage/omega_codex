@@ -41,7 +41,7 @@ In accordance with strict constructive principles:
 - [`fm/lean/Studies/GenesisContextDecision.lean::GenesisContextDecision.witness_sound`](../../../lean4/GenesisContextDecision.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/context.rs::contexts`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/context.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/context.rs::contexts`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
 
 ---
 

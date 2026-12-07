@@ -36,8 +36,8 @@ In accordance with strict constructive principles:
 - [`lean4/Imported/GenesisDerivation/Derivation/TransitionTransport.lean::validCount_rename`](../../../lean4/Imported/GenesisDerivation/Derivation/TransitionTransport.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/automorphism.rs::orbits_are_equivariant_under_renaming`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/automorphism.rs)
-- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/automorphism.rs::pair_orbits`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/automorphism.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/automorphism.rs::orbits_are_equivariant_under_renaming`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/automorphism.rs::pair_orbits`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
 
 ---
 

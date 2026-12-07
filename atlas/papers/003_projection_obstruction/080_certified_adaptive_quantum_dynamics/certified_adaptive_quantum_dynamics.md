@@ -185,7 +185,7 @@ $\operatorname{TC}_b(\rho)\ge\sum_{e\text{ in matching}}I_b(a:b)$.
 Quantum Pinsker gives $I_b(a:b)\ge D_e(t)^2/(2\ln b)$.
 The assumed edge estimate yields $D_e(t)\ge\nu t/2$ on the stated interval. Substitute and sum. $\square$
 
-No global $K=24g^2$ is derived here from a bound on one edge Hamiltonian: neighborhood terms and the actual remainder analysis must be accounted for. The edge estimate is a hypothesis, not a consequence of the code or Lean files. This implication bounds total correlation; it does not establish a bond-dimension lower bound or a numerical truncation rate.
+No global $K=24g^2$ is derived here from a bound on one edge Hamiltonian: neighborhood terms and the actual remainder analysis must be accounted for. The edge estimate is a hypothesis, not a consequence of the code or Lean files. This implication bounds total correlation; it does not establish a bond-dimension lower bound or a numerical truncation rate. The extensive-correlation source asks what may be summed over disjoint edges. Its numeric skeleton does not take a matching as input or return one as output. Until a matching on a short path and a star is an input and an output, that sum is not a theorem of this subsection. The coefficient $K=24g^2$ remains an open import. Disjointness of the summed edges stays a term. AuthorityEffect: None.
 
 ## 4. Adaptive numerical prototype (PO033-C4)
 

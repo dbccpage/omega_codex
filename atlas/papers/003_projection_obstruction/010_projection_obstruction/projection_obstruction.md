@@ -88,7 +88,7 @@ The progression from full many-body dynamics to local and cohomological diagnost
 4. **Induced 1-cochains:**
    - *Rate diagnostic:* instantaneous local leakage $\omega_e^{\mathrm{rate}} = q_e(n_e) \in V_e$ induced by linear observation maps $q_e$ on normal velocity $n_e$. For identity observation maps, this yields the normal leakage rate $\nu_e = \lVert n_e\rVert_1$.
    - *State diagnostic:* finite-time correlation defect $\omega_e^{\mathrm{state}}(t) = \rho_e(t) - \rho_a(t)\otimes\rho_b(t)$, whose trace-norm magnitude is $D_e(t) = \lVert\omega_e^{\mathrm{state}}(t)\rVert_1$.
-5. **Quotient obstruction vs. coboundary:** given a coboundary differential $d_0:C^0\to C^1$, the repair-minimized quotient seminorm $\Phi([\omega])=\inf_{\alpha\in C^0}\lVert\omega-d_0\alpha\rVert_1$ vanishes if and only if $\omega=d_0\alpha$ is exact (in finite dimensions).
+5. **Quotient obstruction vs. coboundary:** given a coboundary differential $d_0:C^0\to C^1$, the repair-minimized quotient seminorm $\Phi([\omega])=\inf_{\alpha\in C^0}\lVert\omega-d_0\alpha\rVert_1$ vanishes if and only if $\omega=d_0\alpha$ is exact (in finite dimensions). That finite-dimensional equivalence uses the coboundary of the declared complex. A request for a ledger of executed repair effects is a different term: observation maps and repair maps stay distinct. A nonclosed image is a countermodel to reading distance zero as exactness outside this finite case. One primal-dual certificate for one weighted $\ell^1$ instance does not discharge a general existence claim, and repairable mass $R$ stays undefined.
 6. **Global edge aggregation and short-time connection:** under replica additivity (RE3) and singleton calibration (RE5), local edge diagnostics aggregate via unweighted $\ell^1$ summation:
    - the total instantaneous rate tally is $\sum_{e\in E} \nu_e$;
    - the total finite-time state correlation defect is $C(t) = \sum_{e\in E} D_e(t)$;
@@ -114,6 +114,9 @@ We consider quantum spin lattices and general Banach state spaces under nonlinea
 ### 2.1 State Space and Product Retraction
 
 Let $X$ denote the real Banach space of Hermitian trace-class operators on a composite Hilbert space $\mathcal{H}_V = \bigotimes_{v\in V}\mathcal{H}_v$ equipped with the trace norm $\lVert\cdot\rVert_1$. Let $\mathcal{A}_1 = \{\rho \in X : \operatorname{Tr}\rho = 1\}$ denote the affine hyperplane of trace-one Hermitian operators, with parallel subspace of trace-zero Hermitian variations $\mathcal{A}_0 = \{\Delta \in X : \operatorname{Tr}\Delta = 0\}$. The convex physical state space is $\mathcal{S}(\mathcal{H}_V) = \{\rho \in \mathcal{A}_1 : \rho \ge 0\}$.
+
+The trace norm on this space is a declared structure. A set-theoretic distinction of two marks does not by itself supply this norm, or a weaker seminorm.
+
 
 The **physical product state manifold** $\mathcal{M} = \{\bigotimes_{v\in V}\rho_v : \rho_v \in \mathcal{S}(\mathcal{H}_v)\}$ forms a smooth submanifold on the interior of the state space (where states have full local rank), with rank boundaries on singular strata (§§5.10.2 and 5.11.1), embedded in the smooth affine product variety $\mathcal{M}_{\mathrm{aff}} = \{\bigotimes_{v\in V}\sigma_v : \sigma_v \in \mathcal{A}_1(\mathcal{H}_v)\}$. On physical density states, the canonical **product retraction**
 $$
@@ -200,6 +203,9 @@ Throughout the paper we distinguish three residual objects associated with $(X, 
    $$S_{t+s}(m) - S_t(S_s(m)),$$
    which measures the failure of the projected family $S_t = \Pi \circ T_t|_{\mathcal{M}}$ to form an exact semigroup on $\mathcal{M}$ (delegated to companion study **PO-034**).
 
+These three displayed formulas are not one theorem. The $C^1$ little-o expansion and the bounded-generator $C^3$ expansion do not display a separate middle tier, a second-derivative term in $A^2$ with a $C^2$ remainder $o(t^2)$. The discrete composition defect of a supplied section, recorded in the set-theoretic note in this band, is not this semigroup defect. The two-time expansion of the projected-family defect is discussed under Proposition 6.2 of the higher-cell companion. This taxonomy does not identify that coefficient with a memory kernel. AuthorityEffect: None.
+
+
 The short-time quantum correlation bounds of §5 analyze objects 1 and 2 directly on each two-site subsystem.
 
 ---
@@ -271,7 +277,7 @@ $$ J_{\{e\}}(x_e)=j_e(x_e). $$
    $$
    RE1, RE2, and RE4 are unnecessary for this last implication.
 
-*Observer Selection Framing.* RE3 supplies separability across disjoint replicas, while RE5 calibrates singleton terms; together, RE3+RE5 force the edgewise sum of the declared singleton gauges $j_e(x_e)$. The theorem identifies the exact observer axioms under which an $\ell^1$ edge tally is selected, rather than deriving a fiber norm from graph topology alone. In Lean 4, item 4 is mechanized as `ReplicaHierarchy.unweighted_sum_of_replicaAdditive_of_singleton_calibration` in `lean4/po000_l001_replica_hierarchy.lean`, and the singleton algebraic cores of items 2 and 3 are mechanized in `lean4/po000_l005_weighted_hierarchy.lean` (`PO000.WeightedHierarchy.singleton_aggregator_linear`, `singleton_weight_pos`, and `orbit_weights_equal`).
+*Observer Selection Framing.* RE3 supplies separability across disjoint replicas, while RE5 calibrates singleton terms; together, RE3+RE5 force the edgewise sum of the declared singleton gauges $j_e(x_e)$. The theorem identifies the exact observer axioms under which an $\ell^1$ edge tally is selected, rather than deriving a fiber norm from graph topology alone. The weighted $\ell^1$ gauge and its norm are imports. One attained finite value does not discharge a general existence certificate for a $\Phi_1$ optimum. The walk's one-axiom-drop countermodels stay with the coordinate-wise companion, and the unrestricted five-way independence claim stays withdrawn. AuthorityEffect: None. In Lean 4, item 4 is mechanized as `ReplicaHierarchy.unweighted_sum_of_replicaAdditive_of_singleton_calibration` in `lean4/po000_l001_replica_hierarchy.lean`, and the singleton algebraic cores of items 2 and 3 are mechanized in `lean4/po000_l005_weighted_hierarchy.lean` (`PO000.WeightedHierarchy.singleton_aggregator_linear`, `singleton_weight_pos`, and `orbit_weights_equal`).
 
 *Proof.* Because
 $$
@@ -394,6 +400,9 @@ state distinguishes marginal consistency from product independence.
 Bell extension imposes a further requirement across measurement contexts
 (§7.10); neither this positive product defect nor a closed marginal
 section settles it.
+
+**Probability receipt, a different carrier.** Beside that density-matrix control, a four-outcome probability vector can keep both one-node marginals at $(1/2,1/2)$ while the receipt against the uniform product is $(1,-1,-1,1)/8$. On that receipt the absolute sum is $1/2$ and the total variation is $1/4$. The product distribution has receipt zero. Absolute sum and total variation are different costs. This does not change the trace-norm defect $D=1$ above and does not identify the two states. It has no governance or harm reading. AuthorityEffect: None. The subtraction is the written arithmetic in `experiments/projection_obstruction/sources/002_projection_residuals_ai_governance`; it was not re-executed here.
+
 
 ### 4.4 Scope of the Characterization and Related Frameworks
 
@@ -2819,6 +2828,9 @@ for sx in ((0.0, 0.0), (1.0, 0.0), (0.0, -2.0), (3.0, 4.0)):
 1. **Represented defect norm versus quotient obstruction.** Every quantity $I(s)$ in §7.4 is the $\ell^1$ compatibility defect norm of a declared section $s\in C^0$ (§7.3.3). Because $\Delta(s)=d_0 s$ is a coboundary by definition (level 3 of §7.2), its quotient semi-norm vanishes identically: $\Phi([\Delta(s)])=0$. Thus the three-patch example of Proposition 7.4.5 exhibits a section with $I(s)>0$ and $\Phi([\Delta(s)])=0$. Section 7.4.10 below complements this by exhibiting an explicit non-exact 1-cochain $\omega\in C^1$ on the two-edge carrier with strictly positive quotient norm $\Phi([\omega])=2>0$.
 2. **Notation for sheaf Laplacians.** Whenever a Hilbert-space completion is introduced on a finite carrier, we write $L_0 := d_0^{*} d_0$ for the 0-cochain Hodge Laplacian so as not to collide with the covering-edge coboundary operator $\Delta$ of §7.3.3.
 
+3. **What the walk still does not settle.** The three-patch witness remains a countermodel to the claim that All-Green implies raw tally zero. It is not a necessity theorem for every observer family. Green dashboards do not by themselves decide detector adequacy, and raw tally together with All-Green does not decide the repair-quotient distance. The three levels in §7.2, an induced cochain, a quotient seminorm, and exhibited exactness, are not the three predicates "observable descent failure," "a nonzero cohomology class," and "absence of a natural section." AuthorityEffect: None.
+
+
 #### 7.4.9 Lean 4 formalization of the visibility-gap propositions
 
 The results of §7.4 are mechanized in `lean4/po000_l004_observer_visibility.lean`:
@@ -3252,6 +3264,8 @@ Both the onset window and the prefactors are independent of the ring size $n$. F
 Along this trajectory, all nonempty $Z$-only moments vanish, so every proper-partition product in the three-site connected scalar cumulant of $(Z_{j-1},X_j,Z_{j+1})$ vanishes and the connected cumulant coincides with $\omega_j(\rho_n(t))$, with leading coefficient $-4J^2$ and Steiner length $\tau=2$.
 
 At the graph-state time $t_* =\pi/(4|J|)$, all pairwise product defects vanish while the three-body cochain obstruction attains its maximum $\Phi(\omega(\rho_n(t_*))) = 1$. This phenomenon extends to general higher-degree interaction graphs as follows.
+
+**Three-bit classical boundary.** The uniform distribution on $\{000,011,101,110\}$ has fair one-node marginals and independent uniform pair marginals, so every pair residual is zero, while the joint is not the three-bit product. This is a classical boundary beside the pair blindness above. It is not Corollary 7.11, and it is not a governance theorem. AuthorityEffect: None.
 
 **Theorem 7.12 (Higher-Degree Graph-State Minimax Theorem).** Let $G=(V,E)$ be a finite simple graph with minimum degree $d_{\min} \ge 2$. Evolve the initial product state $|+\rangle^{\otimes |V|}$ under the Ising Hamiltonian $H = J \sum_{\{u,v\}\in E} Z_u Z_v$ ($J \ne 0$) to the graph-state time $t_* = \pi/(4|J|)$, with unitary $U(t_*) = e^{-it_* H}$.
 Then:

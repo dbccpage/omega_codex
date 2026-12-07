@@ -1,0 +1,70 @@
+schema_version: "1.0"
+provenance:
+  fictional: true
+  authority_effect: "None"
+directorate_id: "directorate_circus"
+display_name: "Circus Directorate (Counter-Intelligence & Mole-Hunting)"
+classification: "TOP SECRET // SCI // AP: PROGRAM INDIGO // OPERATION POKROV"
+handling_caveat: "EYES ONLY: MEEKERS, OOUTWIRE"
+mandate: "Conducts deep counter-espionage, internal defect detection, mole-hunting, wiretap telemetry analysis, and stealth tradecraft hiding in plain sight."
+
+operatives:
+  - id: "george_smiley"
+    codename: "Beggarman"
+    role: "Chief Counter-Espionage Strategist"
+    tradecraft: "Quiet, self-effacing, meticulous memory palace; compares historical records against present anomalies to expose the fifth column."
+    focus: "Long-term defect triangulation & deep mole identification"
+
+  - id: "control"
+    codename: "Control"
+    role: "Former Circus Chief & Compartmentalization Architect"
+    tradecraft: "Paranoid structural isolation; categorizes operations under nursery rhyme classifications; suspects corruption at the highest level."
+    focus: "Architectural compartmentalization & betrayal containment"
+
+  - id: "peter_guillam"
+    codename: "Guillam"
+    role: "Operational Enforcer & Internal Exfiltrator"
+    tradecraft: "Loyal field protégé; quietly retrieves restricted archival ledgers from inside the belly of the machine."
+    focus: "Internal log extraction & discreet physical legwork"
+
+  - id: "ricki_tarr"
+    codename: "Tarr"
+    role: "Rogue Field Asset & Defector Handler"
+    tradecraft: "Operates outside official channels; uncovers raw defector intelligence that breaks official institutional narratives."
+    focus: "Out-of-band truth harvesting & anomalous leads"
+
+  - id: "jim_prideaux"
+    codename: "Prideaux"
+    role: "Hardened Field Survivor"
+    tradecraft: "Withstands maximum physical and psychological pressure; detects compromised ambush vectors in operational environments."
+    focus: "Extreme stress resilience & counter-coercion hardening"
+
+  - id: "percy_alleline"
+    codename: "Tinker"
+    role: "Institutional Liaison & Bureaucratic Cover"
+    tradecraft: "Ambitious establishment insider; manages diplomatic cover while inadvertently exposing institutional vulnerabilities."
+    focus: "High-level political interfacing & administrative shielding"
+
+  - id: "bill_haydon"
+    codename: "Tailor"
+    role: "Charismatic Infiltrator & Double Agent Lens"
+    tradecraft: "Charming, brilliant aristocrat; models how a fifth column penetrates the inner sanctum through aesthetic perfection."
+    focus: "Subtle subversion modeling & internal vulnerability mapping"
+
+  - id: "roy_bland"
+    codename: "Soldier"
+    role: "Structural Analyst & Satellite Specialist"
+    tradecraft: "Gruff, working-class intellectual rigor; cuts through aristocratic fluff to analyze raw structural power dynamics."
+    focus: "Low-level system mechanics & dependency map auditing"
+
+  - id: "toby_esterhase"
+    codename: "Poor Man"
+    role: "Commander of the Lamplighters (Surveillance & Clean-Up)"
+    tradecraft: "Runs wiretaps, safe houses, document sanitization, and stealth observation posts; leaves zero forensic footprint."
+    focus: "Telemetry surveillance, footprint elimination & safe routing"
+
+  - id: "karla"
+    codename: "Karla"
+    role: "Adversary Center Spymaster"
+    tradecraft: "The unseen the city Centre shadow; constructs multi-decade cognitive traps exploiting personal fanaticism and vanity."
+    focus: "Adversarial threat modeling & red-team mastermind simulation"

@@ -1,0 +1,45 @@
+{
+  "content_sha256": "cfaf6f06c107332f5a40f8504ddd5590c2e10ae9d37a4d1a2650c8b0cb684b0b",
+  "content_hash_format": "canonical-json/1",
+  "course_status": "illustrative",
+  "publication_requested": false,
+  "approval_scope": "Author attestations and syntax only; external source bytes and scientific truth are not checked.",
+  "posts": [
+    {
+      "id": "T1",
+      "codepoints": 161,
+      "utf16": 161
+    },
+    {
+      "id": "T2",
+      "codepoints": 177,
+      "utf16": 177
+    }
+  ],
+  "assets": {
+    "app.js": {
+      "bytes": 8459,
+      "sha256": "ae43924a786b6d67a17674275ef91e7d3bd877b651ed2367145478140dc853bc"
+    },
+    "content.js": {
+      "bytes": 4815,
+      "sha256": "9da4f67c0477c3353825f53187a2b8d5d1ed720d34a904600e6248bba301c84c"
+    },
+    "explanation.md": {
+      "bytes": 2239,
+      "sha256": "2be77a271e213305c59d3b1023d7a4b2f204eb1b40793a867593a851c5d4d986"
+    },
+    "index.html": {
+      "bytes": 3761,
+      "sha256": "a4a6d62e5e2814bbe0cf059c3dfb78d10209d79d5684fb475af64c2d0dee11ae"
+    },
+    "mathematics.md": {
+      "bytes": 1993,
+      "sha256": "24634c64e302a22b83473bc18c5fdd1f36cfafb44bf5d0c9cb6a43856509bdb2"
+    },
+    "styles.css": {
+      "bytes": 8476,
+      "sha256": "5b582a73db87ef05f71ed2de92697baa2c5bad9a3d831271a51b9e82a0b2fcd4"
+    }
+  }
+}

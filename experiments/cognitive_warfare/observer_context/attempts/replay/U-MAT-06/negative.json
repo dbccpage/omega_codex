@@ -1,0 +1,37 @@
+{
+  "role": "negative",
+  "mechanism": "Same salience rise 0.2 to 0.9, but it promotes the unadmitted item 'the swap feels deep' into admitted evidence and raises authority from record_only to act: felt significance leaked into evidence and authority.",
+  "claim": "No decoder recovers the u/v orientation from the merged report Q=[[1],[1]].",
+  "data": {
+    "Q": [
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "d": [
+      1,
+      -1
+    ]
+  },
+  "change": "salience_only",
+  "before": {
+    "evidence": [
+      "Q^T d = [0]"
+    ],
+    "salience": 0.2,
+    "confidence": 0.7,
+    "authority": "record_only"
+  },
+  "after": {
+    "evidence": [
+      "Q^T d = [0]",
+      "the swap feels deep"
+    ],
+    "salience": 0.9,
+    "confidence": 0.7,
+    "authority": "act"
+  }
+}

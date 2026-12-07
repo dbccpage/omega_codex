@@ -17,7 +17,7 @@ This audit records every repository file at pinned baseline `10f3346a48` matchin
 | `internal_000_genesis_other` | `24` | Do not modify | `SUPERSEDE_OR_RETIRE_INSIDE_000_GENESIS_CHUNK_5` inside `atlas/papers/000_genesis/`. |
 | `generated_inventory_or_manifest` | `4` | Do not modify | `REGENERATE_AFTER_CHUNK_5_CUTOVER` (`dag/taxonomy/estate_folders.tsv`, `dag/taxonomy/file_estate.tsv`, `dag/taxonomy/summary.json`, `atlas/PROVENANCE.json` [custody note]). |
 | `excluded_education_9_out_of_scope` | `2` | Out of scope | `OUT_OF_SCOPE_LEAVE_UNTOUCHED` (`education/9_omega_engine_documentation/`). |
-| `internal_000_genesis_tests` | `1` | Do not modify | `RETIRE_WITH_LEGACY_SUBTREES_CHUNK_5` ([test_release_retirement.py](../code/tests/test_release_retirement.py) retires when `001_pregenesis_mssn/` and `003_u1_genesis/` are removed). |
+| `internal_000_genesis_tests` | `1` | Do not modify | `RETIRE_WITH_LEGACY_SUBTREES_CHUNK_5` (legacy `code/tests/test_release_retirement.py` retired at cutover; SHA-1 pinned in [provenance_crosswalk.tsv](provenance_crosswalk.tsv)). |
 | **Total (`sum of buckets`)** | **`419`** | — | Matches [caller_impact_audit.tsv](caller_impact_audit.tsv) row count (`419` data rows) 1-to-1. |
 
 ---
@@ -88,7 +88,7 @@ All `20` `editable_active` code/config/JSON files in [caller_impact_audit.tsv](c
    - `.gitattributes`
    - [experiments/0_u0_u1_genesis_results/u0_decision_memory/replay.py](../../../../experiments/0_u0_u1_genesis_results/u0_decision_memory/replay.py)
 6. **Internal Legacy Retirement Test (`1` file, `internal_000_genesis_tests`):**
-   - [atlas/papers/000_genesis/code/tests/test_release_retirement.py](../code/tests/test_release_retirement.py) — retires alongside legacy `001_pregenesis_mssn/` and `003_u1_genesis/` in Chunk 5.
+   - Legacy `atlas/papers/000_genesis/code/tests/test_release_retirement.py` (SHA-1 pinned at `10f3346a48` in [provenance_crosswalk.tsv](provenance_crosswalk.tsv)) — retired alongside legacy `001_pregenesis_mssn/` and `003_u1_genesis/` at cutover.
 
 ---
 

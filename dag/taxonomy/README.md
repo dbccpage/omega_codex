@@ -4,7 +4,7 @@ The [Lean source register](../../fm/lean/SourceTaxonomy.md) resolves the origina
 
 The [subject crosswalk](dag_subjects.tsv) joins every canonical ID in [the derivation DAG](../derivation_dag.json) to its title, research route, recorded status, and subject review. Start from the ID. Use the [artifact index](artifact_references.tsv) to see the linked documents, Lean sources, Rust modules, checks, adapters, and receipts. The [folder index](estate_folders.tsv) and [file inventory](file_estate.tsv) support reverse lookup across all covered roots. The [derivation folder index](derivation_folders.tsv) provides the same path and DAG lookup in a derivation-only table.
 
-The Eschaton edition updates the file and folder inventories for its four archive directories. The [paper concordance](../../atlas/papers/000_genesis/docs/sources.md) identifies the historical editions used by the derivation records. The supplied-path comparison remains tied to its original Git revision.
+The Eschaton edition updates the file and folder inventories for its four archive directories. The [paper concordance](../../atlas/papers/000_genesis/docs/provenance_crosswalk.md) identifies the historical editions used by the derivation records. The supplied-path comparison remains tied to its original Git revision.
 
 For a particular commit, the source crosswalk follows an Atlas claim through its native DAG record, derivation documents, source hashes and governance envelopes. It also supports lookup by source path and comparison with the published PostgreSQL edition. [Lean and Rust crosswalk commands](../../documentation/dag/03_taxonomy_and_subject_classification.md#6-trace-a-claim-to-its-lean-and-rust-sources)
 

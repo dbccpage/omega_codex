@@ -82,7 +82,7 @@ class Chunk1Rungs01Tests(unittest.TestCase):
         self.assertEqual(sens["disagreeing_verified_pairs_count"], 30)
 
         # Synthetic mutation check on JSON copy: mutating wrong_reference from Verified drops to 12
-        dm_dir = ctrl.PACK_ROOT / "000_u0_eschaton" / "decision_memory"
+        dm_dir = ctrl.PACK_ROOT.parents[2] / "experiments" / "0_u0_u1_genesis_results" / "u0_decision_memory"
         with tempfile.TemporaryDirectory() as tmpdir:
             mutated_rev = json.loads((dm_dir / "reference_review.json").read_text(encoding="utf-8"))
             mutated_rev["new_histories"]["wrong_reference"]["finding"] = "Rejected"
@@ -102,7 +102,7 @@ class Chunk1Rungs01Tests(unittest.TestCase):
         res = ctrl.check_u1_r2l_minimality()
         self.assertFalse(res["cost0_valid"])
         self.assertEqual(res["cost1_valid_count"], 0)
-        self.assertTrue(res["cost2_arity_le1_matches_u0_u1"])
+        self.assertTrue(res["cost2_arity_le1_matches_marked_alternatives"])
         self.assertTrue(res["delta_bl_valid"])
         self.assertTrue(res["delta_bd_valid"])
         self.assertGreaterEqual(res["cost2_arity2_valid_count"], 2)
@@ -110,9 +110,9 @@ class Chunk1Rungs01Tests(unittest.TestCase):
         self.assertFalse(res["erased_separable"])
         self.assertTrue(res["exchange_valid"])
         self.assertEqual(res["exchange_cost"], (3, 2))
-        self.assertEqual(len(res["u0_insts"]), 1)
+        self.assertEqual(len(res["marked_alpha_insts"]), 1)
 
-        unary = ctrl.apply_delta(ctrl.R2L, ctrl.DELTA_U0)
+        unary = ctrl.apply_delta(ctrl.R2L, ctrl.DELTA_MARKED_ALPHA)
         self.assertEqual(ctrl.apply_item(unary, ("newInst", 0, (0,))), unary)
         both = ctrl.apply_item(unary, ("newInst", 0, (1,)))
         self.assertFalse(ctrl.separable(both, 0, 1))

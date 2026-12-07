@@ -1,0 +1,11 @@
+# Memory-update correspondence
+
+Let $m$ encode world states into memory, $d$ decode reports, and $q$ be the world report. For each action $a$, let $F_a$ update the world and $U_a$ update memory. [Theorem 4 in the archived monograph](../../../atlas/archive/000_relational_reasoning_and_rsi_impossibility/relational_reasoning_and_rsi_impossibility_monograph.md#31-a-sufficient-implementation-contract) gives the one-step equation $m(F_a(s))=U_a(m(s))$ and the current-report equation $d(m(s))=q(s)$.
+
+[ReportFibers.lean](../../../lean4/ReportFibers.lean) proves the encoded execution equation $m(F_w(s))=U_w(m(s))$ by induction on the action word $w$. The empty word gives the identity. In a nonempty word, the single-action equation matches the states after its first action and the induction hypothesis matches the remaining run. Decoding then gives $d(U_w(m(s)))=q(F_w(s))$. Equal initial memories consequently produce identical future reports.
+
+The Boolean example stores $(b,a)$ for world state $(a,b)$, reads the second stored component, and permits identity and swap in both carriers. Lean checks the commuting equation and report agreement under all words. It also checks that first-bit memory gives the same initial record for $(0,0)$ and $(0,1)$ even though their first-component reports after swap differ. All six active declarations report no axiom dependencies.
+
+The [Rust checker](../../../code/rust/src/memory_updates.rs) validates the domains of both transition tables and directly checks the two equations on all declared world states and actions. A failed equation returns its state and, for an update mismatch, the action. The [tests](../../../code/rust/tests/memory_updates.rs) replay the Boolean example and compare the checker against an independent prefix simulation in all 1,024 combinations of two-state encoder, decoder, report, world update and memory update maps for one action. The empty and singleton words already recover the two contract equations under this comparison. The Lean proof extends them to arbitrary finite words in the declared deterministic model.
+
+Replay with `lean +leanprover/lean4:v4.35.0 lean4/ReportFibers.lean` and `cargo test --locked --manifest-path code/rust/Cargo.toml`.

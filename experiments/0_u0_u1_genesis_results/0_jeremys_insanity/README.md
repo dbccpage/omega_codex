@@ -2,6 +2,8 @@
 
 > **Custody & Authority (`AuthorityEffect: None`):** Both folders capture **from-scratch, blind-to-repo-Lean** design drafts created before inspecting existing Lean modules in `omega_codex_1`. Neither subfolder carries operational authority or supersedes existing DAG claims.
 >
+> **S(N) / MSS-N Consolidation Notice:** Harvested `S(N)` / `MSS-N` formal theorems, ballot dispositions (`D1–D16`, `§6`), capacity/lift fences, and finite controls from `0_jeremys_insanity/` have been consolidated into [`../../anomalon_cosmos/sn_arithmetic/README.md`](../../anomalon_cosmos/sn_arithmetic/README.md) (`SnArithmetic.lean`). All historical subfolders under `0_jeremys_insanity/` remain intact here for receipt and SHA-256 custody.
+>
 > **Collection Hygiene:** No `prompt.md` or `receipts/` directory is placed at the `0_jeremys_insanity/` root so `experiments/0_u0_u1_genesis_results/verify.py` keeps the collection inventory clean.
 >
 > **Snapshot Status:** `gemini/` source and design docs are at **`v0.9`** (hardened through Self-Prompts 1–4 and Codex Round 2 consolidation of `OmegaLimits.lean`, `OpenTerms.lean`, `CapabilityTriad`, and `Endogenous` theorems — `130` theorems compiled under Lean `4.33.0` and `4.35.0` with `0` warnings and `0` `Classical.choice`; `.tex`/`.pdf` remain at `v0.8`). `glm/` is at **GLM 5.3 Flash Revision 2 (`v2`)**, compiled locally under Lean `4.33.0` and `4.35.0` and preserved verbatim as an external artifact.
@@ -20,7 +22,7 @@
 | **GLM 5.3 Flash (`v2`)** | [glm/jeremys_insanity.md](glm/jeremys_insanity.md) | GLM Revision 2 blind rebuild (`Revision log`, `Part I–XII`, Decision Ledger `D1–D16`; preserved verbatim) | Current (`v2`) |
 | **GLM 5.3 Flash (`v2`)** | [glm/jeremys_insanity.lean](glm/jeremys_insanity.lean) | Standalone `583`-line core Lean 4 formalization (`41` theorems + `3` `example` checks, `0 sorry`, `0` custom axioms, `0` `Classical.choice` under Lean `4.33.0` and `4.35.0`) | Verified (`v2`, preserved verbatim) |
 | **GLM 5.3 Flash (`v1`)** | [glm/jeremys_insanity_cot_incomplete.md](glm/jeremys_insanity_cot_incomplete.md) | Saved raw partial reasoning trace preceding GLM's `v1` files | Reference snapshot |
-| **Grok** | [grok/CHARTER.md](grok/CHARTER.md) | Third side draft. Forty finite packets under four teams. `AuthorityEffect: None`. Not a compiled cosmos yet. | In progress |
+| **Cosmos** | [cosmos/cosmos.md](cosmos/cosmos.md) · [Lean](cosmos/cosmos.lean) · [catalog](cosmos/source_inventory.json) | Compressed record of the grok packets and of `experiments/grok_cosmos`. Six fresh integer statements, with the killed readings left as failed checks. `AuthorityEffect: None`. | Side draft. Both source trees are removed on this branch. |
 | **Audio Transcripts** | [audio/README.md](audio/README.md) | Four verbatim transcripts (`01_*`–`04_*`, `739` turns, `14,505` spoken words) of external `.m4a` audio discussions (`AuthorityEffect: None`) | Reference archive |
 | **ASI Responses** | [ASI/README.md](ASI/README.md) | Prompt ([asi_prompt.md](ASI/asi_prompt.md)) and per-LLM external answers ([deepseek.md](ASI/deepseek.md), [astra6_2_max.md](ASI/astra6_2_max.md) + compiled [OpenTerms.lean](ASI/OpenTerms.lean), [fugu.md](ASI/fugu.md), [fugu_asi_limits.md](ASI/fugu_asi_limits.md), [nemotron.md](ASI/nemotron.md); `AuthorityEffect: None`) | Reference archive |
 

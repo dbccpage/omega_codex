@@ -52,7 +52,7 @@ $$
 
 Thus Proposition 1 specializes directly. A validity bit that splits a zero class cannot descend to $q_P$. When a supplied bit is constant on zero classes, quotient elimination defines a bit on those classes and yields the required equality when composed with $q_P$. The positive construction here uses the quotient eliminator and the supplied constancy proof. It acts directly on the classes. [Quotient correspondence, obstruction, and construction](../../../fm/lean/U1/19L57G1/PDBridge.lean) · [Stage 04 report-erasure record](../../../dag/derivations/04_authorization/tfq_0332_hold_the_paper_0_report_erasure_boundary_as_a_supplied_factorization_and_leave.md)
 
-The specialization uses a setoid quotient and a supplied validity bit. No cochain complex, geometric residual, or physical observer is required in this proof. A full reconstruction from the frozen Genesis source to Paper 0 would need to identify the terms under which its marks, comparisons, and derived report correspond to the inputs of the finite theorem. EA:000.001.001 records that source-level correspondence as an open obligation. [Genesis evidence crosswalk](../../../atlas/archive/000_genesis/docs/evidence_crosswalk.md)
+The specialization uses a setoid quotient and a supplied validity bit. No cochain complex, geometric residual, or physical observer is required in this proof. A full reconstruction from the frozen Genesis source to Paper 0 would need to identify the terms under which its marks, comparisons, and derived report correspond to the inputs of the finite theorem. EA:000.001.001 records that source-level correspondence as an open obligation. [Genesis evidence crosswalk](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
 
 ## 4. Decision policy and replay
 

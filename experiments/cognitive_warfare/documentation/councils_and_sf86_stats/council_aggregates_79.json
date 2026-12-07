@@ -1,0 +1,3640 @@
+{
+  "schema_version": "omega.council_aggregates.v1",
+  "authority_effect": "None",
+  "reconciliation_of_node_counts": {
+    "total_actor_dossiers": 317,
+    "distinct_council_ids_in_dossiers": 80,
+    "four_seat_councils": 79,
+    "single_seat_apex_lambda_omega": [
+      "lambda_omega"
+    ],
+    "legacy_l1_to_l4_roster_note_76": "documentation/councils_fibration_projection.md notes an earlier 76-council sum (1 L1 + 2 L2 + 9 L3/L3.5 + 64 L4 = 76); the imported ana_000 corpus decomposes as 1 L0 singleton (lambda_omega, 1 seat) + 1 L1 (cc, 4 seats) + 1 L1 (Curious Tier, L1_curious, 4 seats) + 2 L2 (logos, nous) + 11 L3 (aletheia, dianoia, erc, ergon, glossa, kybernesis, mimesis, oikonomia, panepistimion, sadc, thanatos) + 64 L4 = 80 distinct council_id entries totaling 79 four-seat councils (316 actors) plus 1 apex singleton (lambda_omega) = 317 actor dossiers."
+  },
+  "tier_distribution_councils": {
+    "L0": 1,
+    "L1": 1,
+    "L1 (Curious Tier)": 1,
+    "L2": 2,
+    "L3": 11,
+    "L4": 64
+  },
+  "councils": [
+    {
+      "council_id": "L1_curious",
+      "council_name": "The Curious Council",
+      "tier": "L1 (Curious Tier)",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "unique_curious_4",
+      "mean_H_hunger": 0.475,
+      "mean_F_fear": 0.35,
+      "mean_D_desire": 0.7125,
+      "mean_vsi": 0.318675,
+      "max_vsi": 0.36425,
+      "total_anti_mentor_edges": 13,
+      "total_directed_edges": 30,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 4,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_cc_seat01_procurator",
+          "vsi": 0.314287
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_cc_seat02_first_curator",
+          "vsi": 0.36425
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_cc_seat03_second_curator",
+          "vsi": 0.300625
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_cc_seat04_secretary",
+          "vsi": 0.295538
+        }
+      ]
+    },
+    {
+      "council_id": "aegidion",
+      "council_name": "Aegidion Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.3125,
+      "max_vsi": 0.32375,
+      "total_anti_mentor_edges": 17,
+      "total_directed_edges": 35,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_aegidion_procurator",
+          "vsi": 0.30875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_aegidion_first_curator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_aegidion_second_curator",
+          "vsi": 0.32375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_aegidion_secretary",
+          "vsi": 0.32375
+        }
+      ]
+    },
+    {
+      "council_id": "aisthesis",
+      "council_name": "Aisth\u0113sis Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.3425,
+      "max_vsi": 0.39875,
+      "total_anti_mentor_edges": 29,
+      "total_directed_edges": 48,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_aisthesis_procurator",
+          "vsi": 0.39875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_aisthesis_first_curator",
+          "vsi": 0.30875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_aisthesis_second_curator",
+          "vsi": 0.39875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_aisthesis_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "aletheia",
+      "council_name": "Aletheia",
+      "tier": "L3",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.32,
+      "max_vsi": 0.33875,
+      "total_anti_mentor_edges": 19,
+      "total_directed_edges": 39,
+      "bound_skills": [
+        "aletheia-corpus-integrity-ledger",
+        "aletheia-phantom-citation-auditor"
+      ],
+      "bound_skills_count": 2,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_aletheia_procurator",
+          "vsi": 0.30875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_aletheia_first_curator",
+          "vsi": 0.30875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_aletheia_second_curator",
+          "vsi": 0.32375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_aletheia_secretary",
+          "vsi": 0.33875
+        }
+      ]
+    },
+    {
+      "council_id": "aletheuein",
+      "council_name": "Aletheuein Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.3125,
+      "max_vsi": 0.35375,
+      "total_anti_mentor_edges": 17,
+      "total_directed_edges": 37,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_aletheuein_procurator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_aletheuein_first_curator",
+          "vsi": 0.30875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_aletheuein_second_curator",
+          "vsi": 0.35375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_aletheuein_secretary",
+          "vsi": 0.30875
+        }
+      ]
+    },
+    {
+      "council_id": "analusis",
+      "council_name": "Analusis Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.30125,
+      "max_vsi": 0.32375,
+      "total_anti_mentor_edges": 14,
+      "total_directed_edges": 35,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_analusis_procurator",
+          "vsi": 0.30875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_analusis_first_curator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_analusis_second_curator",
+          "vsi": 0.32375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_analusis_secretary",
+          "vsi": 0.27875
+        }
+      ]
+    },
+    {
+      "council_id": "apodeixis",
+      "council_name": "Apodeixis Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.2975,
+      "max_vsi": 0.30875,
+      "total_anti_mentor_edges": 13,
+      "total_directed_edges": 29,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_apodeixis_procurator",
+          "vsi": 0.30875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_apodeixis_first_curator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_apodeixis_second_curator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_apodeixis_secretary",
+          "vsi": 0.29375
+        }
+      ]
+    },
+    {
+      "council_id": "athanatoi",
+      "council_name": "Athanatoi Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.3125,
+      "max_vsi": 0.38375,
+      "total_anti_mentor_edges": 17,
+      "total_directed_edges": 33,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_athanatoi_procurator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_athanatoi_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_athanatoi_second_curator",
+          "vsi": 0.38375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_athanatoi_secretary",
+          "vsi": 0.30875
+        }
+      ]
+    },
+    {
+      "council_id": "automaton",
+      "council_name": "Automaton Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.30875,
+      "max_vsi": 0.35375,
+      "total_anti_mentor_edges": 16,
+      "total_directed_edges": 33,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_automaton_procurator",
+          "vsi": 0.35375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_automaton_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_automaton_second_curator",
+          "vsi": 0.30875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_automaton_secretary",
+          "vsi": 0.30875
+        }
+      ]
+    },
+    {
+      "council_id": "cc",
+      "council_name": "The Curious Council",
+      "tier": "L1",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.28625,
+      "max_vsi": 0.29375,
+      "total_anti_mentor_edges": 10,
+      "total_directed_edges": 30,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_cc_procurator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_cc_first_curator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_cc_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_cc_secretary",
+          "vsi": 0.29375
+        }
+      ]
+    },
+    {
+      "council_id": "charis",
+      "council_name": "Charis Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.305,
+      "max_vsi": 0.32375,
+      "total_anti_mentor_edges": 15,
+      "total_directed_edges": 30,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_charis_procurator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_charis_first_curator",
+          "vsi": 0.32375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_charis_second_curator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_charis_secretary",
+          "vsi": 0.32375
+        }
+      ]
+    },
+    {
+      "council_id": "chrematismos",
+      "council_name": "Chrematismos Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.29375,
+      "max_vsi": 0.33875,
+      "total_anti_mentor_edges": 12,
+      "total_directed_edges": 29,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_chrematismos_procurator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_chrematismos_first_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_chrematismos_second_curator",
+          "vsi": 0.33875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_chrematismos_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "dialogos",
+      "council_name": "Dialogos Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.29375,
+      "max_vsi": 0.30875,
+      "total_anti_mentor_edges": 12,
+      "total_directed_edges": 26,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_dialogos_procurator",
+          "vsi": 0.30875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_dialogos_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_dialogos_second_curator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_dialogos_secretary",
+          "vsi": 0.30875
+        }
+      ]
+    },
+    {
+      "council_id": "dianoia",
+      "council_name": "Dianoia",
+      "tier": "L3",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.2825,
+      "max_vsi": 0.29375,
+      "total_anti_mentor_edges": 9,
+      "total_directed_edges": 24,
+      "bound_skills": [
+        "dianoia-dime",
+        "dianoia-visual-diagram-verifier"
+      ],
+      "bound_skills_count": 2,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_dianoia_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_dianoia_first_curator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_dianoia_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_dianoia_secretary",
+          "vsi": 0.29375
+        }
+      ]
+    },
+    {
+      "council_id": "didaskalia",
+      "council_name": "Didaskalia Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.275,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 7,
+      "total_directed_edges": 23,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_didaskalia_procurator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_didaskalia_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_didaskalia_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_didaskalia_secretary",
+          "vsi": 0.27875
+        }
+      ]
+    },
+    {
+      "council_id": "dikaiosyne",
+      "council_name": "Dikaiosyn\u0113 Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.30125,
+      "max_vsi": 0.32375,
+      "total_anti_mentor_edges": 14,
+      "total_directed_edges": 30,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_dikaiosyne_procurator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_dikaiosyne_first_curator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_dikaiosyne_second_curator",
+          "vsi": 0.32375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_dikaiosyne_secretary",
+          "vsi": 0.29375
+        }
+      ]
+    },
+    {
+      "council_id": "drama",
+      "council_name": "Drama Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.28625,
+      "max_vsi": 0.29375,
+      "total_anti_mentor_edges": 10,
+      "total_directed_edges": 25,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_drama_procurator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_drama_first_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_drama_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_drama_secretary",
+          "vsi": 0.29375
+        }
+      ]
+    },
+    {
+      "council_id": "eikon",
+      "council_name": "Eikon Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.27125,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 6,
+      "total_directed_edges": 22,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_eikon_procurator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_eikon_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_eikon_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_eikon_secretary",
+          "vsi": 0.27875
+        }
+      ]
+    },
+    {
+      "council_id": "eilikrineia",
+      "council_name": "Eilikrineia Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.29,
+      "max_vsi": 0.32375,
+      "total_anti_mentor_edges": 11,
+      "total_directed_edges": 24,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_eilikrineia_procurator",
+          "vsi": 0.32375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_eilikrineia_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_eilikrineia_second_curator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_eilikrineia_secretary",
+          "vsi": 0.27875
+        }
+      ]
+    },
+    {
+      "council_id": "epignosis",
+      "council_name": "Epign\u014dsis Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.2825,
+      "max_vsi": 0.29375,
+      "total_anti_mentor_edges": 9,
+      "total_directed_edges": 23,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_epignosis_procurator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_epignosis_first_curator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_epignosis_second_curator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_epignosis_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "episkope",
+      "council_name": "Episkop\u0113 Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.29,
+      "max_vsi": 0.30875,
+      "total_anti_mentor_edges": 11,
+      "total_directed_edges": 26,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_episkope_procurator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_episkope_first_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_episkope_second_curator",
+          "vsi": 0.30875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_episkope_secretary",
+          "vsi": 0.27875
+        }
+      ]
+    },
+    {
+      "council_id": "epistatai",
+      "council_name": "Epistatai Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.2825,
+      "max_vsi": 0.30875,
+      "total_anti_mentor_edges": 9,
+      "total_directed_edges": 27,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_epistatai_procurator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_epistatai_first_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_epistatai_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_epistatai_secretary",
+          "vsi": 0.30875
+        }
+      ]
+    },
+    {
+      "council_id": "erc",
+      "council_name": "Epistemics Research Council",
+      "tier": "L3",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.29,
+      "max_vsi": 0.30875,
+      "total_anti_mentor_edges": 11,
+      "total_directed_edges": 26,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_erc_procurator",
+          "vsi": 0.30875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_erc_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_erc_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_erc_secretary",
+          "vsi": 0.30875
+        }
+      ]
+    },
+    {
+      "council_id": "ergasterion",
+      "council_name": "Ergast\u0113rion Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.30125,
+      "max_vsi": 0.33875,
+      "total_anti_mentor_edges": 14,
+      "total_directed_edges": 28,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_ergasterion_procurator",
+          "vsi": 0.33875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_ergasterion_first_curator",
+          "vsi": 0.30875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_ergasterion_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_ergasterion_secretary",
+          "vsi": 0.27875
+        }
+      ]
+    },
+    {
+      "council_id": "ergon",
+      "council_name": "Ergon",
+      "tier": "L3",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.275,
+      "max_vsi": 0.29375,
+      "total_anti_mentor_edges": 7,
+      "total_directed_edges": 21,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_ergon_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_ergon_first_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_ergon_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_ergon_secretary",
+          "vsi": 0.29375
+        }
+      ]
+    },
+    {
+      "council_id": "eudaimonia",
+      "council_name": "Eudaimonia Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.275,
+      "max_vsi": 0.29375,
+      "total_anti_mentor_edges": 7,
+      "total_directed_edges": 22,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_eudaimonia_procurator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_eudaimonia_first_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_eudaimonia_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_eudaimonia_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "euresis",
+      "council_name": "Eur\u0113sis Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.28625,
+      "max_vsi": 0.30875,
+      "total_anti_mentor_edges": 10,
+      "total_directed_edges": 23,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_euresis_procurator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_euresis_first_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_euresis_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_euresis_secretary",
+          "vsi": 0.30875
+        }
+      ]
+    },
+    {
+      "council_id": "exetasis",
+      "council_name": "Exetasis Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.27125,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 6,
+      "total_directed_edges": 19,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_exetasis_procurator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_exetasis_first_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_exetasis_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_exetasis_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "glossa",
+      "council_name": "Glossa",
+      "tier": "L3",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.275,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 7,
+      "total_directed_edges": 19,
+      "bound_skills": [
+        "glossa-claim-hygiene-linter",
+        "glossa-public-math-dialect-firewall"
+      ],
+      "bound_skills_count": 2,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_glossa_procurator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_glossa_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_glossa_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_glossa_secretary",
+          "vsi": 0.27875
+        }
+      ]
+    },
+    {
+      "council_id": "gnosis",
+      "council_name": "Gnosis Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.27875,
+      "max_vsi": 0.29375,
+      "total_anti_mentor_edges": 8,
+      "total_directed_edges": 22,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_gnosis_procurator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_gnosis_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_gnosis_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_gnosis_secretary",
+          "vsi": 0.29375
+        }
+      ]
+    },
+    {
+      "council_id": "hermeneia",
+      "council_name": "Herm\u0113neia Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.27125,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 6,
+      "total_directed_edges": 20,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_hermeneia_procurator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_hermeneia_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_hermeneia_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_hermeneia_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "homologia",
+      "council_name": "Homologia Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.275,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 7,
+      "total_directed_edges": 20,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_homologia_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_homologia_first_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_homologia_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_homologia_secretary",
+          "vsi": 0.27875
+        }
+      ]
+    },
+    {
+      "council_id": "hoplomachia",
+      "council_name": "Hoplomachia Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.27875,
+      "max_vsi": 0.29375,
+      "total_anti_mentor_edges": 8,
+      "total_directed_edges": 22,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_hoplomachia_procurator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_hoplomachia_first_curator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_hoplomachia_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_hoplomachia_secretary",
+          "vsi": 0.27875
+        }
+      ]
+    },
+    {
+      "council_id": "kanon",
+      "council_name": "Kanon Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.2675,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 5,
+      "total_directed_edges": 18,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_kanon_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_kanon_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_kanon_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_kanon_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "katalogos",
+      "council_name": "Katalogos Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.27875,
+      "max_vsi": 0.29375,
+      "total_anti_mentor_edges": 8,
+      "total_directed_edges": 21,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_katalogos_procurator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_katalogos_first_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_katalogos_second_curator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_katalogos_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "kataskeue",
+      "council_name": "Kataskeu\u0113 Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.2675,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 5,
+      "total_directed_edges": 20,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_kataskeue_procurator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_kataskeue_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_kataskeue_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_kataskeue_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "kinesis",
+      "council_name": "Kinesis Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.27125,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 6,
+      "total_directed_edges": 19,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_kinesis_procurator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_kinesis_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_kinesis_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_kinesis_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "krisis",
+      "council_name": "Krisis Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.275,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 7,
+      "total_directed_edges": 20,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_krisis_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_krisis_first_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_krisis_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_krisis_secretary",
+          "vsi": 0.27875
+        }
+      ]
+    },
+    {
+      "council_id": "kriterion",
+      "council_name": "Krit\u0113rion Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.27125,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 6,
+      "total_directed_edges": 19,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_kriterion_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_kriterion_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_kriterion_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_kriterion_secretary",
+          "vsi": 0.27875
+        }
+      ]
+    },
+    {
+      "council_id": "kybernesis",
+      "council_name": "Kybernesis",
+      "tier": "L3",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.27875,
+      "max_vsi": 0.29375,
+      "total_anti_mentor_edges": 8,
+      "total_directed_edges": 22,
+      "bound_skills": [
+        "kybernesis-public-post-cadence",
+        "kybernesis-yaml-contract-dual-home-sync"
+      ],
+      "bound_skills_count": 2,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_kybernesis_procurator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_kybernesis_first_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_kybernesis_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_kybernesis_secretary",
+          "vsi": 0.27875
+        }
+      ]
+    },
+    {
+      "council_id": "lambda_omega",
+      "council_name": "\u039b_\u03a9 (The Anomalon)",
+      "tier": "L0",
+      "seat_count": 1,
+      "is_four_seat_council": false,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.27875,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 2,
+      "total_directed_edges": 4,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 1,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_lambda_omega_procurator",
+          "vsi": 0.27875
+        }
+      ]
+    },
+    {
+      "council_id": "logismos",
+      "council_name": "Logismos Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.275,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 7,
+      "total_directed_edges": 21,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_logismos_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_logismos_first_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_logismos_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_logismos_secretary",
+          "vsi": 0.27875
+        }
+      ]
+    },
+    {
+      "council_id": "logos",
+      "council_name": "The Logos Council",
+      "tier": "L2",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.27125,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 6,
+      "total_directed_edges": 19,
+      "bound_skills": [
+        "logos-operad-registry-coherence"
+      ],
+      "bound_skills_count": 1,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_logos_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_logos_first_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_logos_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_logos_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "manteia",
+      "council_name": "Manteia Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.275,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 7,
+      "total_directed_edges": 20,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_manteia_procurator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_manteia_first_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_manteia_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_manteia_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "mechane",
+      "council_name": "Mechan\u0113 Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.27125,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 6,
+      "total_directed_edges": 20,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_mechane_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_mechane_first_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_mechane_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_mechane_secretary",
+          "vsi": 0.27875
+        }
+      ]
+    },
+    {
+      "council_id": "merismos",
+      "council_name": "Merismos Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.2675,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 5,
+      "total_directed_edges": 18,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_merismos_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_merismos_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_merismos_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_merismos_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "metron",
+      "council_name": "Metron Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.2675,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 5,
+      "total_directed_edges": 17,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_metron_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_metron_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_metron_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_metron_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "metronomos",
+      "council_name": "Metronomos Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.275,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 7,
+      "total_directed_edges": 19,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_metronomos_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_metronomos_first_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_metronomos_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_metronomos_secretary",
+          "vsi": 0.27875
+        }
+      ]
+    },
+    {
+      "council_id": "mimesis",
+      "council_name": "Mimesis Council",
+      "tier": "L3",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.2675,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 5,
+      "total_directed_edges": 18,
+      "bound_skills": [
+        "mimesis-external-forum-voice"
+      ],
+      "bound_skills_count": 1,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_mimesis_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_mimesis_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_mimesis_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_mimesis_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "mneme",
+      "council_name": "Mn\u0113m\u0113 Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.27125,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 6,
+      "total_directed_edges": 18,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_mneme_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_mneme_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_mneme_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_mneme_secretary",
+          "vsi": 0.27875
+        }
+      ]
+    },
+    {
+      "council_id": "morphopoios",
+      "council_name": "Morphopoios Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.2675,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 5,
+      "total_directed_edges": 18,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_morphopoios_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_morphopoios_first_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_morphopoios_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_morphopoios_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "mythos",
+      "council_name": "Mythos Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.2675,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 5,
+      "total_directed_edges": 18,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_mythos_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_mythos_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_mythos_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_mythos_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "nemesis",
+      "council_name": "Nemesis Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.27125,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 6,
+      "total_directed_edges": 20,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_nemesis_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_nemesis_first_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_nemesis_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_nemesis_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "noesis",
+      "council_name": "No\u0113sis Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.27125,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 6,
+      "total_directed_edges": 18,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_noesis_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_noesis_first_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_noesis_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_noesis_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "nous",
+      "council_name": "The Nous Council (Upper Council)",
+      "tier": "L2",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.27875,
+      "max_vsi": 0.29375,
+      "total_anti_mentor_edges": 8,
+      "total_directed_edges": 20,
+      "bound_skills": [
+        "nous-clinical-formulation-sandbox",
+        "nous-deliberation-alliance-map"
+      ],
+      "bound_skills_count": 2,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_nous_procurator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_nous_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_nous_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_nous_secretary",
+          "vsi": 0.27875
+        }
+      ]
+    },
+    {
+      "council_id": "oikologia",
+      "council_name": "Oikologia Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.26375,
+      "max_vsi": 0.26375,
+      "total_anti_mentor_edges": 4,
+      "total_directed_edges": 23,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_oikologia_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_oikologia_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_oikologia_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_oikologia_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "oikonomia",
+      "council_name": "Oikonomia Council",
+      "tier": "L3",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.26375,
+      "max_vsi": 0.26375,
+      "total_anti_mentor_edges": 4,
+      "total_directed_edges": 16,
+      "bound_skills": [
+        "oikonomia-legibility-roi",
+        "oikonomia-product-manager",
+        "oikonomia-promote-ooutwire"
+      ],
+      "bound_skills_count": 3,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_oikonomia_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_oikonomia_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_oikonomia_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_oikonomia_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "orthotes",
+      "council_name": "Orthot\u0113s Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.2675,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 5,
+      "total_directed_edges": 17,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_orthotes_procurator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_orthotes_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_orthotes_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_orthotes_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "panepistimion",
+      "council_name": "Panepistimion",
+      "tier": "L3",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.27125,
+      "max_vsi": 0.29375,
+      "total_anti_mentor_edges": 6,
+      "total_directed_edges": 18,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_panepistimion_procurator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_panepistimion_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_panepistimion_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_panepistimion_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "phaneron",
+      "council_name": "Phaneron Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.26375,
+      "max_vsi": 0.26375,
+      "total_anti_mentor_edges": 4,
+      "total_directed_edges": 16,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_phaneron_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_phaneron_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_phaneron_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_phaneron_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "phantasia",
+      "council_name": "Phantasia Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.26375,
+      "max_vsi": 0.26375,
+      "total_anti_mentor_edges": 4,
+      "total_directed_edges": 17,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_phantasia_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_phantasia_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_phantasia_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_phantasia_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "phobos",
+      "council_name": "Phobos Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.26375,
+      "max_vsi": 0.26375,
+      "total_anti_mentor_edges": 4,
+      "total_directed_edges": 16,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_phobos_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_phobos_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_phobos_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_phobos_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "phone",
+      "council_name": "Ph\u014dn\u0113 Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.26375,
+      "max_vsi": 0.26375,
+      "total_anti_mentor_edges": 4,
+      "total_directed_edges": 17,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_phone_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_phone_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_phone_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_phone_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "phylake",
+      "council_name": "Phylak\u0113 Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.26375,
+      "max_vsi": 0.26375,
+      "total_anti_mentor_edges": 4,
+      "total_directed_edges": 16,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_phylake_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_phylake_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_phylake_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_phylake_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "poiesis",
+      "council_name": "Poiesis Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.27125,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 6,
+      "total_directed_edges": 18,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_poiesis_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_poiesis_first_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_poiesis_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_poiesis_secretary",
+          "vsi": 0.27875
+        }
+      ]
+    },
+    {
+      "council_id": "rhetra",
+      "council_name": "Rh\u0113tra Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.2675,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 5,
+      "total_directed_edges": 17,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_rhetra_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_rhetra_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_rhetra_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_rhetra_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "rhythmos",
+      "council_name": "Rhythmos Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.26375,
+      "max_vsi": 0.26375,
+      "total_anti_mentor_edges": 4,
+      "total_directed_edges": 16,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_rhythmos_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_rhythmos_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_rhythmos_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_rhythmos_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "sadc",
+      "council_name": "Software Architecture and Development Council",
+      "tier": "L3",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.26375,
+      "max_vsi": 0.26375,
+      "total_anti_mentor_edges": 4,
+      "total_directed_edges": 16,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_sadc_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_sadc_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_sadc_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_sadc_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "schema_team",
+      "council_name": "Sch\u0113ma Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.26375,
+      "max_vsi": 0.26375,
+      "total_anti_mentor_edges": 4,
+      "total_directed_edges": 16,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_schema_team_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_schema_team_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_schema_team_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_schema_team_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "scholarchia",
+      "council_name": "Scholarchia Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.2675,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 5,
+      "total_directed_edges": 17,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_scholarchia_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_scholarchia_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_scholarchia_second_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_scholarchia_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "skia",
+      "council_name": "Skia Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.27125,
+      "max_vsi": 0.29375,
+      "total_anti_mentor_edges": 6,
+      "total_directed_edges": 18,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_skia_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_skia_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_skia_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_skia_secretary",
+          "vsi": 0.29375
+        }
+      ]
+    },
+    {
+      "council_id": "sumboulion",
+      "council_name": "Sumboulion Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.26375,
+      "max_vsi": 0.26375,
+      "total_anti_mentor_edges": 4,
+      "total_directed_edges": 16,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_sumboulion_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_sumboulion_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_sumboulion_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_sumboulion_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "syllogismos",
+      "council_name": "Syllogismos Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.2675,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 5,
+      "total_directed_edges": 17,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_syllogismos_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_syllogismos_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_syllogismos_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_syllogismos_secretary",
+          "vsi": 0.27875
+        }
+      ]
+    },
+    {
+      "council_id": "synthesis_d",
+      "council_name": "Synthesis Dianoia Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.2675,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 5,
+      "total_directed_edges": 18,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_synthesis_d_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_synthesis_d_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_synthesis_d_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_synthesis_d_secretary",
+          "vsi": 0.27875
+        }
+      ]
+    },
+    {
+      "council_id": "synthesis_t",
+      "council_name": "Synthesis Techne Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.2675,
+      "max_vsi": 0.27875,
+      "total_anti_mentor_edges": 5,
+      "total_directed_edges": 20,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_synthesis_t_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_synthesis_t_first_curator",
+          "vsi": 0.27875
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_synthesis_t_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_synthesis_t_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "technitai",
+      "council_name": "Technitai Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.27125,
+      "max_vsi": 0.29375,
+      "total_anti_mentor_edges": 6,
+      "total_directed_edges": 23,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_technitai_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_technitai_first_curator",
+          "vsi": 0.29375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_technitai_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_technitai_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "technologos",
+      "council_name": "Technologos Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.26375,
+      "max_vsi": 0.26375,
+      "total_anti_mentor_edges": 4,
+      "total_directed_edges": 15,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_technologos_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_technologos_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_technologos_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_technologos_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "thanatos",
+      "council_name": "Thanatos",
+      "tier": "L3",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.26375,
+      "max_vsi": 0.26375,
+      "total_anti_mentor_edges": 4,
+      "total_directed_edges": 16,
+      "bound_skills": [
+        "thanatos-adversarial-receipt-audit",
+        "thanatos-aegidion-network-security",
+        "thanatos-anti-dime",
+        "thanatos-append-only-log-truncation-auditor",
+        "thanatos-countermeasure-binding-repair",
+        "thanatos-exploit-indicator-coverage",
+        "thanatos-human-promotion-firewall",
+        "thanatos-intelligence-officer",
+        "thanatos-nemesis",
+        "thanatos-public-claim-bs-firewall",
+        "thanatos-skill-security-spector"
+      ],
+      "bound_skills_count": 11,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_thanatos_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_thanatos_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_thanatos_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_thanatos_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "time_econ",
+      "council_name": "Tim\u0113 Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.26375,
+      "max_vsi": 0.26375,
+      "total_anti_mentor_edges": 4,
+      "total_directed_edges": 16,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_time_econ_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_time_econ_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_time_econ_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_time_econ_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    },
+    {
+      "council_id": "zetesis",
+      "council_name": "Z\u0113t\u0113sis Team",
+      "tier": "L4",
+      "seat_count": 4,
+      "is_four_seat_council": true,
+      "template_cohort": "templated_international_313",
+      "mean_H_hunger": 0.5,
+      "mean_F_fear": 0.1,
+      "mean_D_desire": 0.8,
+      "mean_vsi": 0.26375,
+      "max_vsi": 0.26375,
+      "total_anti_mentor_edges": 4,
+      "total_directed_edges": 16,
+      "bound_skills": [],
+      "bound_skills_count": 0,
+      "distinct_voice_hashes": 4,
+      "distinct_hunger_objects": 1,
+      "seats": [
+        {
+          "seat": 1,
+          "role_key": "procurator",
+          "actor_id": "actor_zetesis_procurator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 2,
+          "role_key": "first_curator",
+          "actor_id": "actor_zetesis_first_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 3,
+          "role_key": "second_curator",
+          "actor_id": "actor_zetesis_second_curator",
+          "vsi": 0.26375
+        },
+        {
+          "seat": 4,
+          "role_key": "secretary",
+          "actor_id": "actor_zetesis_secretary",
+          "vsi": 0.26375
+        }
+      ]
+    }
+  ]
+}

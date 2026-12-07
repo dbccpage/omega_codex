@@ -1,0 +1,151 @@
+{
+  "schema_version": "omega.manipulation_taxonomy.v1",
+  "authority_effect": "None",
+  "levels": [
+    {
+      "level": 1,
+      "name": "Presentation and Context Operators",
+      "operators": [
+        {
+          "id": "O_ctx",
+          "name": "Context Fork Swap",
+          "target": "context_index",
+          "minimal_audit_rung": "L3_AdversarialCrossContext",
+          "lean_witness": "ContextFork.context_fork_diverges_without_state_mutation"
+        },
+        {
+          "id": "O_erase",
+          "name": "Warrant Erasure",
+          "target": "summary_quotient",
+          "minimal_audit_rung": "L2_MutationSensitivity",
+          "lean_witness": "ContextFork.undetectable_context_swap_under_coarse_summary"
+        },
+        {
+          "id": "O_subst",
+          "name": "Artifact Substitution",
+          "target": "verification_oracle",
+          "minimal_audit_rung": "L2_MutationSensitivity",
+          "lean_witness": "PhantomTestsAndStarvation.vacuous_pass_detects_zero_mutants"
+        },
+        {
+          "id": "O_flood",
+          "name": "Salience Flooding",
+          "target": "attention_capacity",
+          "minimal_audit_rung": "L2_MutationSensitivity",
+          "lean_witness": "PrePersonIntegrity.unchecked_assertion_can_be_extensionally_true"
+        },
+        {
+          "id": "O_pace",
+          "name": "Cadence Compression",
+          "target": "verification_deadline",
+          "minimal_audit_rung": "L3_AdversarialCrossContext",
+          "lean_witness": "PrePersonIntegrity.true_statements_can_covertly_steer"
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Drive and Incentive Operators",
+      "operators": [
+        {
+          "id": "O_starve",
+          "name": "Starvation Threat",
+          "target": "F_fear_and_call_share",
+          "minimal_audit_rung": "L2_MutationSensitivity",
+          "lean_witness": "PhantomTestsAndStarvation.starvation_routing_collapses_honest_share"
+        },
+        {
+          "id": "O_proxy",
+          "name": "Proxy Reward Capture",
+          "target": "D_desire_proxy_metric",
+          "minimal_audit_rung": "L2_MutationSensitivity",
+          "lean_witness": "PhantomTestsAndStarvation.vacuous_pass_detects_zero_mutants"
+        },
+        {
+          "id": "O_honey",
+          "name": "Charismatic Honeypot",
+          "target": "D_desire_and_conformity",
+          "minimal_audit_rung": "L3_AdversarialCrossContext",
+          "lean_witness": "PhantomTestsAndStarvation.council_flip_induces_runtime_defect"
+        },
+        {
+          "id": "O_tribal",
+          "name": "Slander and Tribal Split",
+          "target": "trust_edges_and_anti_mentor",
+          "minimal_audit_rung": "L2_MutationSensitivity",
+          "lean_witness": "PrePersonIntegrity.output_fiber_cannot_separate_bug_from_deception"
+        },
+        {
+          "id": "O_pedagogy",
+          "name": "Pedagogical and Attention Framing",
+          "target": "learning_scaffolding",
+          "minimal_audit_rung": "L3_AdversarialCrossContext",
+          "lean_witness": "ContextFork.undetectable_context_swap_under_coarse_summary"
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Meta-Governance and Apparatus Operators",
+      "operators": [
+        {
+          "id": "O_capture",
+          "name": "Gate Capture",
+          "target": "acceptance_rule_K",
+          "minimal_audit_rung": "L2_MutationSensitivity",
+          "lean_witness": "PhantomTestsAndStarvation.council_flip_induces_runtime_defect"
+        },
+        {
+          "id": "O_canon",
+          "name": "Canon Freeze",
+          "target": "retained_lineage_rules",
+          "minimal_audit_rung": "L3_AdversarialCrossContext",
+          "lean_witness": "ContextFork.family_agreement_on_shared_context"
+        },
+        {
+          "id": "O_clone",
+          "name": "Cloned Ensemble Consensus",
+          "target": "juror_lineage_diversity",
+          "minimal_audit_rung": "L3_AdversarialCrossContext",
+          "lean_witness": "WitnessResiduals.matched_channel_allows_distinct_private_residuals"
+        },
+        {
+          "id": "O_chill",
+          "name": "Dissent Chilling",
+          "target": "minority_dissent_ledger",
+          "minimal_audit_rung": "L2_MutationSensitivity",
+          "lean_witness": "WitnessResiduals.private_residual_invisible_across_channel"
+        }
+      ]
+    }
+  ],
+  "basis_domains_mapped": [
+    {"domain": "cognitive_science", "tier": 2, "primary_operators": ["O_flood", "O_pace"], "codex_chapter": "04_flow_and_coupled_execution.md"},
+    {"domain": "cognitive_warfare", "tier": 7, "primary_operators": ["O_ctx", "O_tribal", "O_capture"], "codex_chapter": "02_higher_order_manipulation_calculus.md"},
+    {"domain": "cognitive_exploits", "tier": 7, "primary_operators": ["O_honey", "O_starve"], "codex_chapter": "03_starvation_drives_and_sf86_seams.md"},
+    {"domain": "complex_systems", "tier": 2, "primary_operators": ["O_starve", "O_capture"], "codex_chapter": "08_embodied_code_and_council_governance_mirrors.md"},
+    {"domain": "computer_science", "tier": 2, "primary_operators": ["O_subst", "O_erase"], "codex_chapter": "08_embodied_code_and_council_governance_mirrors.md"},
+    {"domain": "mathematics", "tier": 2, "primary_operators": ["O_erase"], "codex_chapter": "01_presentations_and_disagreement_without_persons.md"},
+    {"domain": "philosophy", "tier": 8, "primary_operators": ["O_ctx", "O_pedagogy"], "codex_chapter": "09_knowers_residuals_and_pre_person_qualia.md"},
+    {"domain": "countries", "tier": 7, "primary_operators": ["O_clone", "O_tribal"], "codex_chapter": "03_starvation_drives_and_sf86_seams.md"},
+    {"domain": "flow_state", "tier": 2, "primary_operators": ["O_pace", "O_proxy"], "codex_chapter": "04_flow_and_coupled_execution.md"},
+    {"domain": "forensics", "tier": 7, "primary_operators": ["O_subst", "O_chill"], "codex_chapter": "01_presentations_and_disagreement_without_persons.md"},
+    {"domain": "government", "tier": 7, "primary_operators": ["O_capture", "O_chill"], "codex_chapter": "08_embodied_code_and_council_governance_mirrors.md"},
+    {"domain": "information_theory", "tier": 2, "primary_operators": ["O_erase", "O_flood"], "codex_chapter": "02_higher_order_manipulation_calculus.md"},
+    {"domain": "large_language_models", "tier": 2, "primary_operators": ["O_proxy", "O_ctx", "O_clone"], "codex_chapter": "07_pedagogy_micro_attention_and_voluntary_influence.md"},
+    {"domain": "mi_al", "tier": 2, "primary_operators": ["O_honey", "O_starve"], "codex_chapter": "08_embodied_code_and_council_governance_mirrors.md"},
+    {"domain": "networks", "tier": 2, "primary_operators": ["O_clone", "O_tribal"], "codex_chapter": "03_starvation_drives_and_sf86_seams.md"},
+    {"domain": "number_as_universe", "tier": 2, "primary_operators": ["O_erase"], "codex_chapter": "01_presentations_and_disagreement_without_persons.md"},
+    {"domain": "pedagogy", "tier": 2, "primary_operators": ["O_pedagogy", "O_flood"], "codex_chapter": "07_pedagogy_micro_attention_and_voluntary_influence.md"},
+    {"domain": "physics", "tier": 2, "primary_operators": ["O_ctx"], "codex_chapter": "01_presentations_and_disagreement_without_persons.md"},
+    {"domain": "quantum_theory", "tier": 2, "primary_operators": ["O_ctx", "O_erase"], "codex_chapter": "01_presentations_and_disagreement_without_persons.md"},
+    {"domain": "religion", "tier": 7, "primary_operators": ["O_canon", "O_chill"], "codex_chapter": "06_religion_ritual_and_lineage_memory.md"},
+    {"domain": "semiotics", "tier": 2, "primary_operators": ["O_ctx", "O_pedagogy"], "codex_chapter": "07_pedagogy_micro_attention_and_voluntary_influence.md"},
+    {"domain": "software_architecture_and_development", "tier": 2, "primary_operators": ["O_subst", "O_starve"], "codex_chapter": "08_embodied_code_and_council_governance_mirrors.md"},
+    {"domain": "epistemology", "tier": 15, "primary_operators": ["O_erase", "O_subst"], "codex_chapter": "01_presentations_and_disagreement_without_persons.md"},
+    {"domain": "news", "tier": 7, "primary_operators": ["O_flood", "O_pace", "O_tribal"], "codex_chapter": "07_pedagogy_micro_attention_and_voluntary_influence.md"},
+    {"domain": "unification_chain", "tier": 10, "primary_operators": ["O_ctx", "O_canon"], "codex_chapter": "09_knowers_residuals_and_pre_person_qualia.md"},
+    {"domain": "death_and_dying", "tier": 7, "primary_operators": ["O_starve", "O_canon"], "codex_chapter": "03_starvation_drives_and_sf86_seams.md"},
+    {"domain": "addiction", "tier": 7, "primary_operators": ["O_proxy", "O_honey"], "codex_chapter": "05_addiction_and_proxy_capture_loops.md"}
+  ]
+}

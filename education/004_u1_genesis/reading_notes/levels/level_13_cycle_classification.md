@@ -25,7 +25,7 @@ last_verified: 2026-10-08
 
 **Pin:** `dbccpage/H3V7N5QF` at `5d9488324ce976817987bd83a28d901371cfc073`.
 
-**Package:** [`genesis_ongoing`](../../../../atlas/archive/000_genesis/004_genesis_ongoing).
+**Package:** [`genesis_ongoing`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md).
 
 ![Level 13: `Reach5.cycles`](../_images/genesis_ongoing_13_cycle_classification.svg)
 
@@ -39,7 +39,7 @@ The same shape is stated again for later carriers: `Reach6.cycles`, `Reach7.cycl
 
 ## Files
 
-- [`lean4/Fifth/Reach.lean`](../../../../atlas/archive/000_genesis/004_genesis_ongoing/lean4/Fifth/Reach.lean)
-- [`lean4/Ninth/Reach.lean`](../../../../atlas/archive/000_genesis/004_genesis_ongoing/lean4/Ninth/Reach.lean)
-- [`lean4/Sixteenth/Reach.lean`](../../../../atlas/archive/000_genesis/004_genesis_ongoing/lean4/Sixteenth/Reach.lean)
-- [`paper/fifth/paper.md`](../../../../atlas/archive/000_genesis/004_genesis_ongoing/paper/fifth/paper.md)
+- [`lean4/Fifth/Reach.lean`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- [`lean4/Ninth/Reach.lean`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- [`lean4/Sixteenth/Reach.lean`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- [`paper/fifth/paper.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)

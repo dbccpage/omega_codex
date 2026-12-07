@@ -80,13 +80,26 @@ def Nothingness {X R : Type} (D : Difference X R) (Z : ZeroRelation R)
   (∃ y, against y) ∧ ∀ y, against y → Sameness D Z x y
 
 /-- Contrapositive of diagonal zero (`x = y → Z (D x y)`), NOT of `Z (D x y) → x = y`:
-    a nonzero comparison separates the two named endpoints locally. -/
+    a nonzero comparison separates the two named endpoints locally.
+    These lemmas are proved after the host supplies types, functions, logic, equality,
+    and comparison data (`Z : R → Prop` is a predicate, not an erasing operation);
+    the ANA-000 μ/κ admission-and-folding contract is not implemented here. -/
 theorem noSameness_ne_local {X R : Type} (D : Difference X R) (Z : ZeroRelation R)
     {x y : X} (hdiag : Sameness D Z x x) (hdiff : NoSameness D Z x y) : x ≠ y := by
   intro heq
   apply hdiff
   subst heq
   exact hdiag
+
+/-- Boundary witness: `(X, D, Z)` has no built-in admission gate, so `noSameness_ne_local`
+    accepts an unadmitted `HostInput.missing` alongside `HostInput.declaredCarrier ()`. -/
+theorem unadmitted_input_comparable :
+    (HostInput.missing : HostInput Unit) ≠ HostInput.declaredCarrier () :=
+  noSameness_ne_local
+    (fun a b : HostInput Unit => parseMark a == parseMark b)
+    (fun b => b = true)
+    rfl
+    (fun h => Bool.noConfusion h)
 
 /-- Dropping diagonal zero permits a one-point carrier with nonzero self-comparison. -/
 theorem singleton_nonzero_self :

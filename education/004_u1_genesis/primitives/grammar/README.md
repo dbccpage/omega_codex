@@ -3,7 +3,7 @@
 **AuthorityEffect:** None.
 
 `genesis.ebnf` is written in the EBNF subset of
-[`check_grammars.py`](../../../../atlas/archive/000_genesis/001_pregenesis_mssn/code/grammar/check_grammars.py):
+[`check_grammars.py`](../../../../atlas/papers/000_genesis/code/grammar/check_grammars.py):
 `=`, `;`, `,`, `|`, `{ }`, `[ ]`, `( )`, `(* *)` comments and double-quoted
 terminals; lowercase rule names; exact full-length matching with no whitespace
 skipping; no nullable repetition. Its master start is `genesis_statement`; the

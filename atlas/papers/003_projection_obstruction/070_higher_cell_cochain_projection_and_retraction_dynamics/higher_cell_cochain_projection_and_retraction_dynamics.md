@@ -1337,11 +1337,17 @@ Assign
 orientation reversal. The fixed observation, orientation, carrier, and
 coefficient convention are all part of the data.
 
+The same one-by-one matrix $[2]$ has integer cokernel of order two, because $1$ has no integer preimage, and rational cokernel zero. A report that an obstruction vanished must record that ring change. In this section the word coefficient is already used for a numeric bound and for a carrier change. The ring is a third term. AuthorityEffect: None.
+
+
 The residual norm is nonlinear and cannot silently replace this linear
 observation map. Independently chosen coefficient spaces also require
 restriction/transport maps before a sheaf coboundary can be formed.
 The current implementation uses ordinary scalar cochains with constant
 coefficients, not a general cellular sheaf.
+
+A scalar triangle makes the same demand concrete. With identity restrictions and cyclic orientation, the cochain $(1,1,-2)$ is the coboundary of the vertex values $(0,1,2)$. The control $(1,1,1)$ has circulation three and is not such a difference. A source example that calls $(1,1,-2)$ non-exact does not hold on these terms. This counterexample does not certify a predictive-coding network, a Čech bound, or a monotone-metric theorem. AuthorityEffect: None.
+
 
 For these scalar cochains,
 \[
@@ -1451,6 +1457,11 @@ a supplied Hessian vector, checks the projector/normal conditions, and
 reports whether the result is tangent. It does not verify that an arbitrary
 input vector is a genuine Hessian. No equation identifies
 \(\mathcal K_{\Pi,A}\) with the graded-square defect \(C\).
+
+The projection-memory source states a two-time expansion this proposition does not prove. If $A$ is bounded and the retraction is locally $C^3$, the source writes $S_{t+s}(m)-S_t(S_s(m))=ts\mathcal K_{\Pi,A}(m)+O(ts(t+s))$. If the retraction is only $C^2$, it writes a remainder $o(ts)$ as positive $t$ and $s$ tend to $0$. The integral remainder was not replayed here. On $\Pi(x,y)=(x,x^2)$, $A(x,y)=(y,-x)$, and $m=(1,1)$, that source computes $n=(0,-3)$ and $\mathcal K=(-3,-6)$ by algebra on the diagonal. Equal steps $0.01$ and $0.0001$ are recorded as moving a direct-minus-split quotient toward that value. That numerical check does not test unequal steps. Do not identify $\mathcal K_{\Pi,A}$ with a Mori–Zwanzig kernel or a curvature tensor.
+
+For chain maps $i$ and $r$ with $ri=1_D$, $ir$ is idempotent and $\varepsilon=1-ir$ is a chain map. A homotopy $\varepsilon=dh+hd$ is a further witness that this is a deformation retract. On a discarded two-term summand whose differential is zero, $dh+hd=0$ for every homotopy of that summand, so the identity of the summand is not equal to $dh+hd$. The same split projection can sit over a summand whose differential is the identity. This is a formal obstruction. The source still lists a matrix script as an open check, so the comparison is not a performed witness. It is not Theorem 4.1 and not Proposition 6.2. AuthorityEffect: None.
+
 
 ## 7. A local protocol scaffold with declared evidence
 
@@ -1571,6 +1582,8 @@ kernel replay. Checksums establish byte identity, not theorem correctness
 or publication status.
 
 ### 8.3 Study route and remaining obligations
+
+Orientation, face maps, and $d_{p+1}d_p=0$ for the scalar cochains in §5 are declared data. They are not derived in this paper from a raw mark, and the scalar identity is not a construction of the free path category.
 
 Lemma 4.3a is the closed-system site-budget refinement. Lemma 4.3b is
 its finite-dilation extension to a reduced subsystem, including the

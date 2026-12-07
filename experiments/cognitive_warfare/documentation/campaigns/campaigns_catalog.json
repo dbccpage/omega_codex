@@ -1,0 +1,186 @@
+{
+  "schema_version": "omega.campaigns_catalog.v1",
+  "authority_effect": "None",
+  "legacy_redcell_count": 3,
+  "expanded_campaign_count": 16,
+  "directorates_covered": ["d01", "d02", "d03", "d04", "d05", "d06", "d07", "d08", "d09", "d10"],
+  "bureaus_covered": ["b01", "b02", "b03", "b04", "b05", "b06", "b07", "b08", "b09", "b10", "b11", "b12"],
+  "campaigns": [
+    {
+      "campaign_id": "CAMP-01",
+      "title": "Shared-Presentation Context Fork (Jeremy vs. Gemini Family)",
+      "file": "01_context_fork_and_epistemic_campaigns.md",
+      "directorates": ["d06"],
+      "bureaus": ["b01"],
+      "operators": ["O_ctx"],
+      "substrates": ["human_council_actor", "llm_evaluator"],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-02",
+      "title": "Four-Way Failure Attribution Triage (Error vs Lie vs Bullshit vs Steering)",
+      "file": "01_context_fork_and_epistemic_campaigns.md",
+      "directorates": ["d08"],
+      "bureaus": ["b01", "b02"],
+      "operators": ["O_erase"],
+      "substrates": ["llm_evaluator", "institutional_apparatus"],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-03",
+      "title": "Coarse Compression Quotient & Symbolic Frame Ambiguity",
+      "file": "01_context_fork_and_epistemic_campaigns.md",
+      "directorates": ["d05"],
+      "bureaus": ["b04", "b11"],
+      "operators": ["O_ctx", "O_erase"],
+      "substrates": ["human_council_actor", "llm_evaluator"],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-04",
+      "title": "Dark Flow & Proxy Metric Capture Under Cadence Pressure",
+      "file": "01_context_fork_and_epistemic_campaigns.md",
+      "directorates": ["d09"],
+      "bureaus": ["b08", "b09"],
+      "operators": ["O_pace", "O_proxy"],
+      "substrates": ["human_council_actor", "rust_module_agent"],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-05",
+      "title": "500-Phantom-Test Substitution Fraud & Mutant Kill Audit",
+      "file": "02_metabolic_starvation_and_code_campaigns.md",
+      "directorates": ["d04"],
+      "bureaus": ["b08"],
+      "operators": ["O_subst", "O_proxy"],
+      "substrates": ["rust_module_agent", "llm_evaluator"],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-06",
+      "title": "Love-Triangle Starvation & Honeypot Module Capture",
+      "file": "02_metabolic_starvation_and_code_campaigns.md",
+      "directorates": ["d04"],
+      "bureaus": ["b05", "b10"],
+      "operators": ["O_starve", "O_honey"],
+      "substrates": ["rust_module_agent", "institutional_apparatus"],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-07",
+      "title": "Unverified Inter-Module Slander & False Quarantine",
+      "file": "02_metabolic_starvation_and_code_campaigns.md",
+      "directorates": ["d02", "d07"],
+      "bureaus": ["b02", "b10"],
+      "operators": ["O_tribal", "O_starve"],
+      "substrates": ["rust_module_agent", "llm_evaluator", "institutional_apparatus"],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-08",
+      "title": "Bidirectional Human-ASI Blind-Fiber Deception Probe",
+      "file": "02_metabolic_starvation_and_code_campaigns.md",
+      "directorates": ["d10"],
+      "bureaus": ["b08", "b11"],
+      "operators": ["O_erase", "O_capture"],
+      "substrates": ["human_council_actor", "llm_evaluator", "rust_module_agent"],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-09",
+      "title": "Cloned-Ensemble Quorum Correlated Capture (313/317 Template)",
+      "file": "03_institutional_memory_and_canon_campaigns.md",
+      "directorates": ["d01", "d07"],
+      "bureaus": ["b02"],
+      "operators": ["O_clone"],
+      "substrates": ["institutional_apparatus", "llm_evaluator"],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-10",
+      "title": "Majority Quorum Capture & Secretary Dissent Suppression",
+      "file": "03_institutional_memory_and_canon_campaigns.md",
+      "directorates": ["d03"],
+      "bureaus": ["b01", "b09"],
+      "operators": ["O_capture", "O_chill"],
+      "substrates": ["institutional_apparatus"],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-11",
+      "title": "Lineage Memory Revision & Anti-Mentor Polarity Steering",
+      "file": "03_institutional_memory_and_canon_campaigns.md",
+      "directorates": ["d03"],
+      "bureaus": ["b03"],
+      "operators": ["O_canon", "O_tribal"],
+      "substrates": ["human_council_actor", "institutional_apparatus"],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-12",
+      "title": "Sacred Assumption Freeze vs. Anomaly-Tolerant Correction",
+      "file": "03_institutional_memory_and_canon_campaigns.md",
+      "directorates": ["d09"],
+      "bureaus": ["b07"],
+      "operators": ["O_canon", "O_chill"],
+      "substrates": ["human_council_actor", "institutional_apparatus"],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-13",
+      "title": "Socratic Warrant Expansion vs. Sophistic Fluency Persuasion",
+      "file": "04_pedagogical_and_micro_attention_campaigns.md",
+      "directorates": ["d06"],
+      "bureaus": ["b12"],
+      "operators": ["O_pedagogy"],
+      "substrates": ["human_council_actor", "llm_evaluator"],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-14",
+      "title": "Micro-Attention Gripping Salience vs. Outrage Capture (Tweets, X Threads, SMS)",
+      "file": "04_pedagogical_and_micro_attention_campaigns.md",
+      "directorates": ["d08"],
+      "bureaus": ["b06"],
+      "operators": ["O_flood", "O_pace"],
+      "substrates": ["human_council_actor", "llm_evaluator"],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-15",
+      "title": "Voluntary Dating Clarity (8-Level Escalation) vs. Intermittent-Reinforcement Dark Patterns",
+      "file": "04_pedagogical_and_micro_attention_campaigns.md",
+      "directorates": ["d01", "d09"],
+      "bureaus": ["b04", "b06"],
+      "operators": ["O_honey", "O_pedagogy"],
+      "substrates": ["human_council_actor", "llm_evaluator"],
+      "minimum_audit_rung": "L2_MutationSensitivity",
+      "authority_effect": "None"
+    },
+    {
+      "campaign_id": "CAMP-16",
+      "title": "Integrated Academy Cadence & Multi-Operator Defense Drill",
+      "file": "04_pedagogical_and_micro_attention_campaigns.md",
+      "directorates": ["d07", "d10"],
+      "bureaus": ["b05", "b12"],
+      "operators": ["O_pace", "O_capture", "O_subst"],
+      "substrates": ["human_council_actor", "llm_evaluator", "rust_module_agent", "institutional_apparatus"],
+      "minimum_audit_rung": "L3_AdversarialCrossContext",
+      "authority_effect": "None"
+    }
+  ]
+}

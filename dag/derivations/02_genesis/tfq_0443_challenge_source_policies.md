@@ -36,7 +36,7 @@ In accordance with strict constructive principles:
 - `missing obligation: no Lean statement of the closure policy; Lean states the selection-free transition relation and its transport (TFQ-0444)`
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/closure.rs::closure_challenge_orbits`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/closure.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/closure.rs::closure_challenge_orbits`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
 
 ---
 

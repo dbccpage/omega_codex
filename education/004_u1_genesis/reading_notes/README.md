@@ -24,7 +24,7 @@ last_verified: 2026-10-11
 
 **AuthorityEffect:** None.
 
-This directory is the education reading of [`dbccpage/H3V7N5QF`](https://github.com/dbccpage/H3V7N5QF) at `5d9488324ce976817987bd83a28d901371cfc073`. The [frozen edition](https://github.com/dbccpage/H3V7N5QF/tree/5d9488324ce976817987bd83a28d901371cfc073) records the original tree. The [teaching mirror](../../../atlas/archive/000_genesis/004_genesis_ongoing) contains later edits. The 15 XRY source and manuscript inputs used by the three notebooks matched the frozen Git blobs when this course was assembled.
+This directory is the education reading of [`dbccpage/H3V7N5QF`](https://github.com/dbccpage/H3V7N5QF) at `5d9488324ce976817987bd83a28d901371cfc073`. The [frozen edition](https://github.com/dbccpage/H3V7N5QF/tree/5d9488324ce976817987bd83a28d901371cfc073) records the original tree. The [teaching mirror](../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md) contains later edits. The 15 XRY source and manuscript inputs used by the three notebooks matched the frozen Git blobs when this course was assembled.
 
 - [`genesis_ongoing.md`](genesis_ongoing.md) — the 25 manuscripts, the base ledger rows, the H1–H3 climbing map, and comprehensive synthesis of the research working notes (`research/notes.md`, `research/reading_the_seed.md`, `research/*/reading_the_seed.md`, `research/identification_only.py`).
 - [`levels/`](levels/) — 22 sourced level pages enriched with direct research crosswalks and algebraic rationale.

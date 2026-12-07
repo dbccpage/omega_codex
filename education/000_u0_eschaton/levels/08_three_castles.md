@@ -30,4 +30,4 @@ Write the measured width on the sticker. The two 11 cm castles receive the same 
 
 </details>
 
-[Sandcastle comparison and the grouping rule](../../../atlas/archive/000_genesis/000_u0_eschaton/U0_CURRENT.md#when-do-two-sandcastles-count-as-the-same) · [Next lesson · Which box can you cross off?](09_cross_off_a_box.md)
+[Sandcastle comparison and the grouping rule](../../../atlas/papers/000_genesis/paper.md) · [Next lesson · Which box can you cross off?](09_cross_off_a_box.md)

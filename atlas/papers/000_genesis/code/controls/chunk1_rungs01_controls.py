@@ -2,7 +2,7 @@
 
 Python standard library only, zero mocks/stubs, zero fallback digests. Mirrors
 the core structures in `GenesisAtlas.Ch01` and `GenesisAtlas.Ch02` and loads the
-committed `000_u0_eschaton/decision_memory/` receipts directly from disk.
+committed `experiments/0_u0_u1_genesis_results/u0_decision_memory/` receipts directly from disk.
 """
 
 from __future__ import annotations
@@ -121,7 +121,7 @@ def check_u0_decision_memory_census(
     write_effects: frozenset[str] = frozenset({"APPLIED", "ACK_MISSING"}),
 ) -> dict[str, object]:
     """Recount the real committed U0 decision-memory histories (16 total, 13 Verified)."""
-    dm_dir = PACK_ROOT / "000_u0_eschaton" / "decision_memory"
+    dm_dir = PACK_ROOT.parents[2] / "experiments" / "0_u0_u1_genesis_results" / "u0_decision_memory"
     rec_file = receipt_path or (dm_dir / "receipt.json")
     rev_file = review_path or (dm_dir / "reference_review.json")
 
@@ -186,13 +186,13 @@ def check_finite_fiber_factorization() -> dict[str, object]:
 
 
 # ---------------------------------------------------------------------------
-# Ch. 2.3: U1 5-Field Regime `(D, F, I, U, Q)` & Cost-2 Unary Minimum `(2, 1)`
+# Ch. 2.3: Endpoint-Marking 5-Field Regime `(D, F, I, U, Q)` & Cost-2 Unary Minimum `(2, 1)`
 # ---------------------------------------------------------------------------
 
 
 @dataclass(frozen=True)
 class Regime:
-    """5-field finite U1 regime mirroring `GenesisAtlas.Ch02.Regime`."""
+    """5-field finite endpoint-marking regime mirroring `GenesisAtlas.Ch02.Regime`."""
 
     data: int
     forms: tuple[int, ...]
@@ -204,8 +204,8 @@ class Regime:
 R2L = Regime(data=2, forms=(), insts=(), rules=(), reqs=((0, 1),))
 
 Item = tuple[object, ...]
-DELTA_U0: tuple[Item, ...] = (("newForm", 1), ("newInst", 0, (0,)))
-DELTA_U1: tuple[Item, ...] = (("newForm", 1), ("newInst", 0, (1,)))
+DELTA_MARKED_ALPHA: tuple[Item, ...] = (("newForm", 1), ("newInst", 0, (0,)))
+DELTA_MARKED_OMEGA: tuple[Item, ...] = (("newForm", 1), ("newInst", 0, (1,)))
 DELTA_BL: tuple[Item, ...] = (("newForm", 2), ("newInst", 0, (0, 1)))
 DELTA_BD: tuple[Item, ...] = (("newForm", 2), ("newInst", 0, (0, 0)))
 DELTA_EXCHANGE: tuple[Item, ...] = (("newForm", 2), ("newInst", 0, (0, 1)), ("newInst", 0, (1, 0)))
@@ -303,20 +303,20 @@ def check_u1_r2l_minimality() -> dict[str, object]:
         if arity_sum((a, b)) == 2 and valid_response(R2L, 0, 1, (a, b))
     ]
     reversed_res = apply_delta(R2L, (("newInst", 0, (0,)), ("newForm", 1)))
-    erased_state = apply_delta(R2L, DELTA_U0 + (("newRuleAll", 0),))
+    erased_state = apply_delta(R2L, DELTA_MARKED_ALPHA + (("newRuleAll", 0),))
     erased_separable = None if erased_state is None else separable(erased_state, 0, 1)
     exchange_valid = valid_response(R2L, 0, 1, DELTA_EXCHANGE)
     exchange_cost = (len(DELTA_EXCHANGE), arity_sum(DELTA_EXCHANGE))
 
-    # Distinct from symmetric endpoint exchange: U0 satisfies one-slot asymmetric requirement
-    u0_state = apply_delta(R2L, DELTA_U0)
-    u0_insts = None if u0_state is None else u0_state.insts
+    # Distinct from symmetric endpoint exchange: markedAlpha satisfies one-slot asymmetric requirement
+    marked_alpha_state = apply_delta(R2L, DELTA_MARKED_ALPHA)
+    marked_alpha_insts = None if marked_alpha_state is None else marked_alpha_state.insts
 
     return {
         "cost0_valid": cost0_valid,
         "cost1_valid_count": len(cost1_valid),
         "cost2_arity_le1_valid": cost2_arity_le1_valid,
-        "cost2_arity_le1_matches_u0_u1": set(cost2_arity_le1_valid) == {DELTA_U0, DELTA_U1},
+        "cost2_arity_le1_matches_marked_alternatives": set(cost2_arity_le1_valid) == {DELTA_MARKED_ALPHA, DELTA_MARKED_OMEGA},
         "delta_bl_valid": valid_response(R2L, 0, 1, DELTA_BL),
         "delta_bd_valid": valid_response(R2L, 0, 1, DELTA_BD),
         "cost2_arity2_valid_count": len(cost2_arity2_valid),
@@ -324,7 +324,7 @@ def check_u1_r2l_minimality() -> dict[str, object]:
         "erased_separable": erased_separable,
         "exchange_valid": exchange_valid,
         "exchange_cost": exchange_cost,
-        "u0_insts": u0_insts,
+        "marked_alpha_insts": marked_alpha_insts,
     }
 
 

@@ -47,7 +47,7 @@ In accordance with strict constructive principles:
 - [`lean4/PregenesisKItemDeltaGrammar.lean::well_formed_singles_are`](../../../lean4/PregenesisKItemDeltaGrammar.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/enumeration.rs::iter_cost2_deltas`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/enumeration.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/enumeration.rs::iter_cost2_deltas`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
 
 ---
 

@@ -1,0 +1,13 @@
+# Coverage of time-varying endpoint comparisons
+
+The archived correction withdraws a refusal deadline inferred from change inside a latency window. The fixed-lag counterexample suggests looking at which times the probes actually connect. [Archived correction](../../../atlas/archive/research/source_repo_support/quantum_relational_rsi/REVIEW_CORRECTIONS_2026_10_24.md), [fixed-lag results](../latency_endpoints/README.md)
+
+For one report stream \(r_t\), put an undirected edge \(\{s,t\}\) whenever a supplied probe compares \(r_s\) with \(r_t\). The edges may arise from changing lags, multiple receivers of the same stream, or missing probes. Each edge imposes equality, which propagates along any finite path. Conversely, constancy on each connected component implies equality on every tested pair. There are no further compulsory equalities: if \(a\) and \(b\) are disconnected, the binary trace that is one on the component of \(a\) and zero elsewhere passes all tests while separating \(a\) from \(b\). This establishes the exact criterion for any report alphabet containing two values.
+
+On a prefix \(0,\ldots,T\), if every positive tick \(t\le T\) is tested against some earlier tick \(s<t\), induction connects the whole prefix to zero. This covers clipping under a positive lag at every tick. Without that coverage, a lag bound alone allows distinct components. Take \(r_t=t\bmod 2\) and lag two at even ticks and four at odd ticks. Every complete window joins reports of the same parity, and every adjacent report changes. The lag is positive and at most four. A deadline inferred solely from an interior change therefore fails even under nonconstant bounded lags and a comparison at every tick once the windows are complete. A refusal rule triggered by an endpoint mismatch needs an actual tested inequality.
+
+[Lean](../../../lean4/LatencyEndpoints.lean) proves the equivalence and its binary separation witness on arbitrary comparison graphs, and checks the prefix criterion and changing-lag example. [Rust](../../../code/rust/src/latency_endpoints.rs) labels each component of a finite comparison graph by its least tick. These labels satisfy all the tested equalities and separate all disconnected components. A caller can build the comparison pairs using the same source-tick convention as endpoint replay. The [tests](../../../code/rust/tests/latency_endpoints.rs) check all 64 undirected graphs on four ticks against every binary trace, and exercise incomplete windows, clipping, isolated vertices, repeated comparisons, and out-of-range endpoints.
+
+~~~text
+cargo run --locked --quiet --manifest-path code/rust/Cargo.toml --bin verify_repository
+~~~

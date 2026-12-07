@@ -1,0 +1,44 @@
+test_bounds (test_economics_benchmark.EconomicsBenchmarkTests) ... ok
+test_empty_or_unbound_run_cannot_pass_replay (test_economics_benchmark.EconomicsBenchmarkTests) ... ok
+test_equal_acquisition_and_balanced_order (test_economics_benchmark.EconomicsBenchmarkTests) ... ok
+test_independent_audit_rejects_wrong_verdict_and_mandate (test_economics_benchmark.EconomicsBenchmarkTests) ... ok
+test_representation_repair_and_byte_accounting (test_economics_benchmark.EconomicsBenchmarkTests) ... ok
+test_semantic_replay_reconciles_accounts_design_and_transcript (test_economics_benchmark.EconomicsBenchmarkTests) ... ok
+test_adaptive_can_be_cheaper_than_fixed (test_finite.FiniteTests) ... ok
+test_budget_and_no_solution_separate (test_finite.FiniteTests) ... ok
+test_exact_costs_fixed_and_adaptive (test_finite.FiniteTests) ... ok
+test_fiber_criterion_exhaustive_policy_enumeration (test_finite.FiniteTests) ... ok
+test_intuition_shift_and_no_false_pruning (test_finite.FiniteTests) ... ok
+test_no_mandate_and_receipt_tampering (test_finite.FiniteTests) ... ok
+test_pairwise_misses_triple (test_finite.FiniteTests) ... ok
+test_reject_invalid_model_inputs (test_finite.FiniteTests) ... ok
+test_reverse_countermodels_and_receipts (test_finite.FiniteTests) ... ok
+test_task_switch_aggregation_and_constant_map (test_finite.FiniteTests) ... ok
+test_two_state_oracle_against_independent_closed_form (test_finite.FiniteTests) ... ok
+test_bad_integrity_types_and_budget (test_institution.InstitutionTests) ... ok
+test_checker_independence (test_institution.InstitutionTests) ... ok
+test_checker_rejects_unavailable_proof_even_if_rehashed (test_institution.InstitutionTests) ... ok
+test_complete_demo (test_institution.InstitutionTests) ... ok
+test_enlargement_destroys_support (test_institution.InstitutionTests) ... ok
+test_frozen_branches (test_institution.InstitutionTests) ... ok
+test_frozen_comparison (test_institution.InstitutionTests) ... ok
+test_historical_breach_requires_complete_typed_correspondence (test_institution.InstitutionTests) ... ok
+test_inconsistent_and_empty (test_institution.InstitutionTests) ... ok
+test_malformed_receipt_shapes_fail_closed (test_institution.InstitutionTests) ... ok
+test_model_checker_changes_supersession (test_institution.InstitutionTests) ... ok
+test_numeric_witness_and_history_types_are_exact (test_institution.InstitutionTests) ... ok
+test_proof_does_not_promote_or_smuggle_premise (test_institution.InstitutionTests) ... ok
+test_proof_receipt_cannot_mutate_registry_cache (test_institution.InstitutionTests) ... ok
+test_request_shapes_and_receipt_input_isolation (test_institution.InstitutionTests) ... ok
+test_revision_withdrawal_revocation_and_replay (test_institution.InstitutionTests) ... ok
+test_scope_rejected_without_discharge (test_institution.InstitutionTests) ... ok
+test_statement_registry_rejects_source_drift (test_institution.InstitutionTests) ... ok
+test_tampered_receipt_even_rehashed (test_institution.InstitutionTests) ... ok
+test_timeout_is_not_refutation (test_institution.InstitutionTests) ... ok
+test_transfer_correspondence_no_hindsight (test_institution.InstitutionTests) ... ok
+test_wrong_actor_and_waiver (test_institution.InstitutionTests) ... ok
+
+----------------------------------------------------------------------
+Ran 39 tests in 6.409s
+
+OK

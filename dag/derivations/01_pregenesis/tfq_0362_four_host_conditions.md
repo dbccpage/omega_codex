@@ -8,7 +8,7 @@
 
 ## 1. Abstract & Formal Statement
 
-[Eschaton claim E-01](../../../atlas/papers/000_genesis/paper/paper_claim_ledger.md#e-01).
+[Eschaton claim E-01](../../../atlas/papers/000_genesis/claim_ledger.md).
 
 Historical ledger row WDP-P000-001, read in atlas/papers/000_genesis/003_u1_genesis/code/fixtures/historical_claim_ledger.md, separates absent input, the empty word, literal <>, and an admitted ground. The same four-row table is in opened Pre-Genesis paper.md section 1 and Genesis paper.md section 1. An absent option payload is not an object-level empty word, and a grammar start need not accept that empty word. The finite statement still required is four distinct host conditions with an explicit premise that the host can represent absence. Later code must not collapse those four rows into one carrier.
 

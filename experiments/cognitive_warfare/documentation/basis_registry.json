@@ -1,0 +1,145 @@
+{
+  "schema_version": "omega.cognition.basis_registry.v1",
+  "authority_effect": "None",
+  "basis_registry": [
+    {
+      "domain": "cognitive_science",
+      "path": ".anomalon/cognition/universal_basis/basis_cognitive_science.jsonl",
+      "tier": 2
+    },
+    {
+      "domain": "cognitive_warfare",
+      "path": ".anomalon/cognition/universal_basis/basis_cognitive_warfare.jsonl",
+      "tier": 7
+    },
+    {
+      "domain": "cognitive_exploits",
+      "path": ".anomalon/cognition/universal_basis/basis_cognitive_exploits.jsonl",
+      "tier": 7
+    },
+    {
+      "domain": "complex_systems",
+      "path": ".anomalon/cognition/universal_basis/basis_complex_systems.jsonl",
+      "tier": 2
+    },
+    {
+      "domain": "computer_science",
+      "path": ".anomalon/cognition/universal_basis/basis_computer_science.jsonl",
+      "tier": 2
+    },
+    {
+      "domain": "mathematics",
+      "path": ".anomalon/cognition/universal_basis/basis_mathematics.jsonl",
+      "tier": 2
+    },
+    {
+      "domain": "philosophy",
+      "path": ".anomalon/cognition/universal_basis/basis_philosophy.jsonl",
+      "tier": 8
+    },
+    {
+      "domain": "countries",
+      "path": ".anomalon/cognition/universal_basis/basis_countries.jsonl",
+      "tier": 7
+    },
+    {
+      "domain": "flow_state",
+      "path": ".anomalon/cognition/universal_basis/basis_flow_state.jsonl",
+      "tier": 2
+    },
+    {
+      "domain": "forensics",
+      "path": ".anomalon/cognition/universal_basis/basis_forensics.jsonl",
+      "tier": 7
+    },
+    {
+      "domain": "government",
+      "path": ".anomalon/cognition/universal_basis/basis_government.jsonl",
+      "tier": 7
+    },
+    {
+      "domain": "information_theory",
+      "path": ".anomalon/cognition/universal_basis/basis_information_theory.jsonl",
+      "tier": 2
+    },
+    {
+      "domain": "large_language_models",
+      "path": ".anomalon/cognition/universal_basis/basis_large_language_models.jsonl",
+      "tier": 2
+    },
+    {
+      "domain": "mi_al",
+      "path": ".anomalon/cognition/universal_basis/basis_mi_al.jsonl",
+      "tier": 2
+    },
+    {
+      "domain": "networks",
+      "path": ".anomalon/cognition/universal_basis/basis_networks.jsonl",
+      "tier": 2
+    },
+    {
+      "domain": "number_as_universe",
+      "path": ".anomalon/cognition/universal_basis/basis_number_as_universe.jsonl",
+      "tier": 2
+    },
+    {
+      "domain": "pedagogy",
+      "path": ".anomalon/cognition/universal_basis/basis_pedagogy.jsonl",
+      "tier": 2
+    },
+    {
+      "domain": "physics",
+      "path": ".anomalon/cognition/universal_basis/basis_physics.jsonl",
+      "tier": 2
+    },
+    {
+      "domain": "quantum_theory",
+      "path": ".anomalon/cognition/universal_basis/basis_quantum_theory.jsonl",
+      "tier": 2
+    },
+    {
+      "domain": "religion",
+      "path": ".anomalon/cognition/universal_basis/basis_religion.jsonl",
+      "tier": 7
+    },
+    {
+      "domain": "semiotics",
+      "path": ".anomalon/cognition/universal_basis/basis_semiotics.jsonl",
+      "tier": 2
+    },
+    {
+      "domain": "software_architecture_and_development",
+      "path": ".anomalon/cognition/universal_basis/basis_software_architecture_and_development.jsonl",
+      "tier": 2
+    },
+    {
+      "domain": "epistemology",
+      "path": ".anomalon/cognition/universal_basis/basis_epistemology.jsonl",
+      "tier": 15
+    },
+    {
+      "domain": "news",
+      "path": ".anomalon/cognition/universal_basis/basis_news.jsonl",
+      "tier": 7
+    },
+    {
+      "domain": "unification_chain",
+      "path": ".anomalon/cognition/universal_basis/basis_unification_chain.jsonl",
+      "tier": 10
+    },
+    {
+      "domain": "death_and_dying",
+      "path": ".anomalon/cognition/universal_basis/basis_death_and_dying.jsonl",
+      "tier": 7
+    },
+    {
+      "domain": "addiction",
+      "path": ".anomalon/cognition/universal_basis/basis_addiction.jsonl",
+      "tier": 7
+    }
+  ],
+  "morphisms": {
+    "path": ".anomalon/cognition/universal_basis/universal_morphisms.jsonl",
+    "description": "Adjacency map connecting all domains; L169 structural equivalence"
+  }
+}

@@ -1,0 +1,34 @@
+=== oriented edge-task systems, n<=3, min_reports vs chi ===
+n=1 oriented systems 1
+n=2 oriented systems 3
+n=3 oriented systems 27
+=== triple task, three distinct answers, n=3 ===
+tasks=[[(0, 0), (1, 1), (2, 2)]] edges=[(0, 1), (0, 2), (1, 2)] chi=3 min_reports=3 rho=(0, 1, 2)
+=== partial domains, answers differ across tasks ===
+tasks=[[(0, 0)], [(1, 1)]] edges=[] chi=1 min_reports=1 rho=(0, 0)
+=== C5 ===
+singleton edge (0, 1) min_reports=2 chi=2 rho=(0, 1, 0, 0, 0)
+singleton edge (1, 2) min_reports=2 chi=2 rho=(0, 0, 1, 0, 0)
+singleton edge (2, 3) min_reports=2 chi=2 rho=(0, 0, 0, 1, 0)
+singleton edge (3, 4) min_reports=2 chi=2 rho=(0, 0, 0, 0, 1)
+singleton edge (4, 0) min_reports=2 chi=2 rho=(0, 0, 0, 0, 1)
+C5 family min_reports=3 chi=3 feasible_rho=(0, 1, 0, 1, 2) proper_2_colorings=0
+one infeasible rho in {0,1}^5: (0, 0, 0, 0, 0) (proper 2-colorings counted 0 of 32)
+=== inherited reports, every graph n<=4, every r in {0,1}^n ===
+n=1 graphs=1 r-pairs=2
+n=2 graphs=2 r-pairs=8
+n=3 graphs=8 r-pairs=64
+n=4 graphs=64 r-pairs=1024
+inherited mismatches 0 tag mismatches 0
+=== swapped answers on one pair (not a graph-level impossibility) ===
+tasks=[[(0, 0), (1, 1)], [(0, 1), (1, 0)]] edges=[(0, 1)] chi=2 min_reports=2 rho=(0, 1) feasible=True
+DOCUMENT: a single task cannot list the same vertex twice, so 'two answers for one vertex inside one task' is not a task in this model and is not encoded. Two separate tasks on the same pair with swapped answers still yield one conflict edge. chi=2 and a 2-report decoder is feasible, because feasibility is per task: a report group inside each task is single-answer, even though the tasks disagree about which answer vertex 0 (and vertex 1) gets. Cross-task answer clash is not a conflict-graph phenomenon and does not make min_reports undefined.
+=== SUMMARY ===
+oriented_systems_nle3 31
+equality_systems_including_triple_partial_c5_swapped 40
+graphs_whose_chi_was_compared_to_min_reports 75
+graph_r_pairs_inherited 1098
+mismatch_count 0
+inherited_fail 0
+tag_fail 0
+all_assertions_passed True

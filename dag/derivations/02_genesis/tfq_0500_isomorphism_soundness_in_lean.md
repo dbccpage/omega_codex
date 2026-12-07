@@ -39,7 +39,7 @@ In accordance with strict constructive principles:
 - [`lean4/PregenesisIsomorphismSoundness.lean::pgwIsoSwapInvolutive`](../../../lean4/PregenesisIsomorphismSoundness.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
-- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/canonical.rs::canonical_bruteforce`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/canonical.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/canonical.rs::canonical_bruteforce`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
 
 ---
 

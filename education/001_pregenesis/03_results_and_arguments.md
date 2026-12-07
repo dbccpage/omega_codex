@@ -110,7 +110,7 @@ full-history replay produced "Verified." and "Retracted." in response to
 Prompt 17. Their supplied contexts differed. This contrast motivates the
 theorem; it is not an independently checked pair with equal complete auditor
 inputs and different adopted states
-([T2 981 to 1031](../../atlas/archive/000_genesis/003_u1_genesis/docs/sources/pre_genesis/sources/trial_2_transcript.txt#L981)).
+([T2 981 to 1031](../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)).
 
 **Sufficient summaries.** On a finite declared history population H, a
 reconstruction function exists on the image π(H) exactly when σ is constant
@@ -128,7 +128,7 @@ The later TFQM source review records the independently reconstructed
 [`PregenConstructive`](../../lean4/Tfqm/PregenConstructive.lean) proof on
 these terms. See the [teaching Lean source](lean4/ListedHistorySummary.lean),
 the [scope note](docs/listed_history_summary_note.md), and the
-[atlas ledger’s broader report criterion](../../atlas/archive/000_genesis/paper/paper_claim_ledger.md#e-02).
+[atlas ledger’s broader report criterion](../../atlas/papers/000_genesis/claim_ledger.md).
 
 ## 7. Context fidelity
 

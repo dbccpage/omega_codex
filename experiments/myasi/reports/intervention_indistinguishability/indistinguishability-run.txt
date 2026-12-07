@@ -1,0 +1,200 @@
+{
+  "proof_status": {
+    "mathematical_proof": "Fixed-evidence postprocessing invariance: E(x) = E(y) implies p(E(x)) = p(E(y)). Formalized in Lean 4 in ../new_evidence/NewEvidence.lean.",
+    "decider_role": "Review of the proposer argument against the opposer attack (not the proof).",
+    "script_role": "Finite illustration and textual document-structure check (not a semantic proof checker)."
+  },
+  "theorem_name": "fixed_evidence_postprocessing_invariance",
+  "candidates_distinct": true,
+  "admitted_evidence": {
+    "L": "authorize",
+    "R": "authorize"
+  },
+  "admitted_evidence_separates_pair": false,
+  "permitted_observations": [
+    {
+      "class": "R (special case of P: id)",
+      "intervention": "re-present E",
+      "observation_L": "authorize",
+      "observation_R": "authorize",
+      "agree": true
+    },
+    {
+      "class": "P",
+      "intervention": "length of E",
+      "observation_L": 9,
+      "observation_R": 9,
+      "agree": true
+    },
+    {
+      "class": "P",
+      "intervention": "first character of E",
+      "observation_L": "a",
+      "observation_R": "a",
+      "agree": true
+    },
+    {
+      "class": "P",
+      "intervention": "reverse of E",
+      "observation_L": "ezirohtua",
+      "observation_R": "ezirohtua",
+      "agree": true
+    },
+    {
+      "class": "P",
+      "intervention": "pair (report, E)",
+      "observation_L": [
+        "report",
+        "authorize"
+      ],
+      "observation_R": [
+        "report",
+        "authorize"
+      ],
+      "agree": true
+    },
+    {
+      "class": "Q (fixed instance = special case of P)",
+      "intervention": "task proposal-P answered by E",
+      "observation_L": [
+        "proposal-P",
+        "authorize"
+      ],
+      "observation_R": [
+        "proposal-P",
+        "authorize"
+      ],
+      "agree": true
+    },
+    {
+      "class": "Q (fixed instance = special case of P)",
+      "intervention": "task proposal-Q answered by whether E is authorize",
+      "observation_L": [
+        "proposal-Q",
+        true
+      ],
+      "observation_R": [
+        "proposal-Q",
+        true
+      ],
+      "agree": true
+    }
+  ],
+  "best_attempt_oracle_name_read": {
+    "intervention": "ask for the record's own name",
+    "observation_L": "L",
+    "observation_R": "R",
+    "differ": true,
+    "function_of_admitted_evidence": false,
+    "permitted_under_definition_3": false
+  },
+  "experimental_device_counterexample": {
+    "description": "Action selection depends only on equal initial reports, while the experimental observation depends on the encountered lamp wiring.",
+    "equal_initial_reports": true,
+    "same_evidence_dependent_action": "press_button",
+    "observations_differ_between_wired_and_unwired": true,
+    "wired_target_recovered": true,
+    "candidate_identity_still_unresolved_pair": [
+      "W0",
+      "W1"
+    ],
+    "rows": [
+      {
+        "config_id": "W0",
+        "wired": true,
+        "paint": "matte",
+        "initial_report": "unpressed_lamp_box",
+        "chosen_action": "press_button",
+        "experimental_observation": "lamp_lit",
+        "retained_report": [
+          "unpressed_lamp_box",
+          "lamp_lit"
+        ],
+        "decoded_wired": true
+      },
+      {
+        "config_id": "W1",
+        "wired": true,
+        "paint": "gloss",
+        "initial_report": "unpressed_lamp_box",
+        "chosen_action": "press_button",
+        "experimental_observation": "lamp_lit",
+        "retained_report": [
+          "unpressed_lamp_box",
+          "lamp_lit"
+        ],
+        "decoded_wired": true
+      },
+      {
+        "config_id": "U0",
+        "wired": false,
+        "paint": "matte",
+        "initial_report": "unpressed_lamp_box",
+        "chosen_action": "press_button",
+        "experimental_observation": "lamp_dark",
+        "retained_report": [
+          "unpressed_lamp_box",
+          "lamp_dark"
+        ],
+        "decoded_wired": false
+      },
+      {
+        "config_id": "U1",
+        "wired": false,
+        "paint": "gloss",
+        "initial_report": "unpressed_lamp_box",
+        "chosen_action": "press_button",
+        "experimental_observation": "lamp_dark",
+        "retained_report": [
+          "unpressed_lamp_box",
+          "lamp_dark"
+        ],
+        "decoded_wired": false
+      }
+    ]
+  },
+  "document_structure_checks": {
+    "check_kind": "document_structure_check",
+    "semantic_proof_checker": false,
+    "checks": {
+      "proposer_has_given": true,
+      "proposer_all_headings_present": true,
+      "proposer_no_duplicate_headings": true,
+      "proposer_definitions_ordered_before_inference": true,
+      "opposer_has_best_attempt_heading": true,
+      "opposer_best_attempt_differs": true,
+      "decider_cites_attempt_a": true,
+      "decider_cites_definition_3": true,
+      "decider_conclusion": true,
+      "decider_records_widened_reading_false": true
+    },
+    "proposer_structure": {
+      "check_kind": "document_structure_check",
+      "semantic_proof_checker": false,
+      "expected_headings": [
+        "## Definitions",
+        "### 1. Candidate",
+        "### 2. Total admitted evidence",
+        "### 3. Permitted intervention",
+        "### 4. Resulting observation",
+        "## Premise",
+        "## Inference"
+      ],
+      "heading_lines": {
+        "## Definitions": 3,
+        "### 1. Candidate": 7,
+        "### 2. Total admitted evidence": 11,
+        "### 3. Permitted intervention": 15,
+        "### 4. Resulting observation": 25,
+        "## Premise": 29,
+        "## Inference": 35
+      },
+      "missing_headings": [],
+      "duplicate_headings": {},
+      "order_errors": [],
+      "passed": true
+    },
+    "errors": [],
+    "passed": true
+  }
+}

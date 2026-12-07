@@ -1,5 +1,5 @@
 /-!
-# Jeremy's Insanity — Containerless Comparison, Obstructions, and Minimal Lifts (v0.9)
+# Jeremy's Insanity — Containerless Comparison, Obstructions, and Minimal Lifts (v1.0)
 
 From-scratch formalization using core Lean 4 only (no Mathlib, no `sorry`,
 no custom axioms). Constructed before inspecting existing repository Lean files.
@@ -2692,8 +2692,68 @@ theorem know_without_certify_gap (Msg : Type) (verify : Bool → Msg → Bool)
 
 def anchoredCheck (w : BitPair) (claimed : Bool) : Bool := claimed == w.2
 
-/-- Positive control: adding a case-anchored check relation makes `1`-bit certification from
-    `Prover` (`send w := w.2`) both sound and complete. -/
+/-- Observation-indexed verifier soundness: every accepted message implies `w.2 = true`,
+    making explicit which observation map `obs : BitPair → Obs` the verifier can access. -/
+def ObsVerifierSound {Obs Msg : Type} (obs : BitPair → Obs)
+    (verify : Obs → Msg → Bool) : Prop :=
+  ∀ (w : BitPair) (m : Msg), verify (obs w) m = true → w.2 = true
+
+def ObsVerifierComplete {Obs Msg : Type} (obs : BitPair → Obs)
+    (verify : Obs → Msg → Bool) (send : BitPair → Msg) : Prop :=
+  ∀ w : BitPair, w.2 = true → verify (obs w) (send w) = true
+
+theorem obsVerifierSound_fst_iff {Msg : Type} (verify : Bool → Msg → Bool) :
+    ObsVerifierSound Prod.fst verify ↔ VerifierSound verify :=
+  Iff.rfl
+
+theorem obsVerifierComplete_fst_iff {Msg : Type} (verify : Bool → Msg → Bool)
+    (send : BitPair → Msg) :
+    ObsVerifierComplete Prod.fst verify send ↔ VerifierComplete verify send :=
+  Iff.rfl
+
+/-- Claim-correctness contract for Boolean messages: acceptance implies `claimed = w.2`
+    (satisfied by both `(true, true)` and `(false, false)`). -/
+def AnchoredClaimCorrect (verify : BitPair → Bool → Bool) : Prop :=
+  ∀ (w : BitPair) (claimed : Bool), verify w claimed = true → claimed = w.2
+
+theorem anchoredCheck_claim_correct : AnchoredClaimCorrect anchoredCheck := by
+  intro ⟨_, b⟩ m hChk
+  cases b <;> cases m <;> simp [anchoredCheck] at hChk ⊢
+
+theorem anchoredCheck_claim_complete (w : BitPair) :
+    anchoredCheck w w.2 = true := by
+  rcases w with ⟨_, b⟩
+  cases b <;> rfl
+
+/-- O050 review counterexample: `anchoredCheck` accepts `claimed = false` in both
+    false-truth worlds `(false, false)` and `(true, false)`, so it is NOT positive-sound. -/
+theorem anchoredCheck_false_world_counterexample :
+    anchoredCheck (false, false) false = true ∧ (false, false).2 = false ∧
+    anchoredCheck (true, false) false = true ∧ (true, false).2 = false := by
+  decide
+
+/-- Positive-certification Boolean checker anchored to `BitPair`: accepts iff
+    `claimed = true` and `claimed == w.2`. -/
+def anchoredPositiveCheck (w : BitPair) (claimed : Bool) : Bool :=
+  claimed && (claimed == w.2)
+
+theorem anchoredPositiveCheck_sound : ObsVerifierSound id anchoredPositiveCheck := by
+  intro ⟨_, b⟩ m hChk
+  cases b <;> cases m <;> simp [anchoredPositiveCheck] at hChk ⊢
+
+theorem anchoredPositiveCheck_complete :
+    ObsVerifierComplete id anchoredPositiveCheck Prod.snd := by
+  intro ⟨_, b⟩ hb
+  subst hb
+  rfl
+
+theorem anchoredPositiveCheck_rejects_false_world :
+    anchoredPositiveCheck (false, false) false = false ∧
+    anchoredPositiveCheck (true, false) false = false := by
+  decide
+
+/-- Preserved weaker positive control (`v0.9`): assuming `w.2 = true` in the second branch,
+    `anchoredCheck w m = true` implies `m = true`. -/
 theorem certify_succeeds_with_anchored_witness :
     (∀ w : BitPair, w.2 = true → anchoredCheck w (Prod.snd w) = true) ∧
     (∀ (w : BitPair) (m : Bool), anchoredCheck w m = true → w.2 = true → m = true) := by
@@ -2814,8 +2874,9 @@ def asymRep (s : MirrorState) : Bool := s.2
 
 theorem echoRep_inv (s : MirrorState) : echoRep (mirrorInv s) = echoRep s := rfl
 
-/-- **Mirror Receipt Transversality (FUGU witness):** pooling `k` copies of `σ`-invariant
-    `echoRep` resolves person (`s.1`) yet cannot recover `σ`-anti-invariant handedness (`s.2`). -/
+/-- **Mirror Receipt Transversality (FUGU witness, O058 qualified):** pooling `k` copies of
+    `σ`-invariant `echoRep` resolves person (`s.1`) when `0 < k`, yet cannot recover
+    `σ`-anti-invariant handedness (`s.2`) for any `k : Nat`. -/
 theorem mirror_pooling_cannot_recover_handedness (k : Nat) (dec : (Fin k → Bool) → Bool) :
     ¬ (∀ s : MirrorState, dec (fun _ => echoRep s) = s.2) := by
   intro hGood
@@ -2825,6 +2886,23 @@ theorem mirror_pooling_cannot_recover_handedness (k : Nat) (dec : (Fin k → Boo
   rw [hF] at hT
   exact absurd hT (by decide)
 
+/-- O058 zero-copy boundary: at `k = 0`, pooling empty echo tuples also fails to recover `s.1`. -/
+theorem mirror_zero_copies_cannot_recover_person (dec : (Fin 0 → Bool) → Bool) :
+    ¬ (∀ s : MirrorState, dec (fun _ => echoRep s) = s.1) := by
+  intro hGood
+  have hF := hGood (false, false)
+  have hT := hGood (true, false)
+  have hEq : (fun _ : Fin 0 => echoRep (false, false)) = (fun _ : Fin 0 => echoRep (true, false)) := by
+    funext i
+    exact Fin.elim0 i
+  rw [hEq, hT] at hF
+  exact absurd hF (by decide)
+
+/-- O058 positive projection theorem: for `0 < k`, reading coordinate `0` recovers person (`s.1`). -/
+theorem mirror_positive_copies_recover_person (k : Nat) (hk : 0 < k) :
+    ∃ dec : (Fin k → Bool) → Bool, ∀ s : MirrorState, dec (fun _ => echoRep s) = s.1 :=
+  ⟨fun f => f ⟨0, hk⟩, fun _ => rfl⟩
+
 theorem mirror_transverse_channel_resolves :
     ∀ s : MirrorState, (echoRep s, asymRep s) = s := by
   intro ⟨p, h⟩
@@ -2832,5 +2910,1003 @@ theorem mirror_transverse_channel_resolves :
 
 end Endogenous
 
-end JeremysInsanity
+/-! ## 15. Certified Capacity, Operational Acquisition, Preservation Compatibility, and Decoding (`v1.0`, O023/O024/O055/O030) -/
 
+section StageContracts
+
+/-- O023 witness: an uncertified `LawfulLift` at `addedGlyphs = 1` can jump from `Unit`
+    to `Fin 4` (`glyphCount`: `1 → 2`), violating `HasCapacity id` at the target stage. -/
+theorem uncertified_unit_to_fin4_lawfulLift :
+    let S : Stage.{0, 0} (Fin 4) := { glyphCount := 1, Expr := Unit, rep := fun _ => () }
+    let S' : Stage.{0, 0} (Fin 4) := { glyphCount := 2, Expr := Fin 4, rep := id }
+    ∃ l : LawfulLift S S', l.addedGlyphs = 1 ∧ Resolves id S' ∧ ¬ HasCapacity id S' := by
+  let S : Stage.{0, 0} (Fin 4) := { glyphCount := 1, Expr := Unit, rep := fun _ => () }
+  let S' : Stage.{0, 0} (Fin 4) := { glyphCount := 2, Expr := Fin 4, rep := id }
+  refine ⟨{
+    addedGlyphs := 1
+    countLaw := rfl
+    glyphEmbed := Fin.castSucc
+    glyphEmbed_inj := fun ⟨_, _⟩ ⟨_, _⟩ h => by
+      simp only [Fin.castSucc, Fin.castAdd, Fin.castLE, Fin.mk.injEq] at h
+      exact Fin.ext h
+    embed := fun _ => ⟨0, by decide⟩
+    retract := fun e' => if e'.val = 0 then some () else none
+    retract_iff := fun e' e => by
+      cases e
+      rcases e' with ⟨k, hk⟩
+      match k with
+      | 0 => simp
+      | 1 | 2 | 3 =>
+        constructor
+        · intro h; simp at h
+        · intro h; have hv := congrArg Fin.val h; simp at hv
+      | _ + 4 => omega
+    zeroCost_surj := fun h => absurd h (by decide)
+    forget := fun _ => ()
+    forget_rep := fun _ => rfl
+  }, rfl, fun _ _ h => h, ?_⟩
+  intro hCap
+  have hLe := capacity_lower_bound_of_resolves hCap (fun _ _ h => h)
+  exact absurd hLe (by decide)
+
+/-- A stage certified inside a declared grammar/capacity envelope `cap : Nat → Nat`. -/
+structure CertifiedStage (cap : Nat → Nat) (X : Type u) : Type (max u (v + 1)) where
+  stage : Stage.{u, v} X
+  code : stage.Expr → Fin (cap stage.glyphCount)
+  code_inj : Function.Injective code
+
+theorem CertifiedStage.hasCapacity {cap : Nat → Nat} {X : Type u}
+    (cs : CertifiedStage.{u, v} cap X) : HasCapacity cap cs.stage :=
+  ⟨cs.code, cs.code_inj⟩
+
+/-- Under the certified `cap(g) = g` envelope, no stage with `glyphCount = 2` resolves `Fin 4`. -/
+theorem certified_unit_to_fin4_rejected_under_id_cap
+    (cs : CertifiedStage.{0, 0} id (Fin 4)) (hg : cs.stage.glyphCount = 2) :
+    ¬ Resolves (id : Fin 4 → Fin 4) cs.stage := by
+  intro hRes
+  have hLe := capacity_lower_bound_of_resolves cs.hasCapacity hRes
+  change 4 ≤ cs.stage.glyphCount at hLe
+  rw [hg] at hLe
+  exact absurd hLe (by decide)
+
+/-- Positive control under `cap(g) = g`: at `glyphCount = 4`, a certified stage resolves `Fin 4`. -/
+theorem certified_fin4_resolves_at_cap4 :
+    ∃ cs : CertifiedStage.{0, 0} id (Fin 4),
+      cs.stage.glyphCount = 4 ∧ Resolves (id : Fin 4 → Fin 4) cs.stage :=
+  ⟨{ stage := { glyphCount := 4, Expr := Fin 4, rep := id }
+     code := id
+     code_inj := fun _ _ h => h }, rfl, fun _ _ h => h⟩
+
+/-- O024: an operational acquisition receipt connecting a `LawfulLift` to an executable
+    `Operational.ReplyTree` program over an explicit `ReplySystem`. -/
+structure OperationalLift {X A O : Type} (sys : Operational.ReplySystem X A O)
+    (S S' : Stage.{0, 0} X) where
+  lift : LawfulLift S S'
+  actionDepth : Nat
+  prog : Operational.ReplyTree A O S'.Expr actionDepth
+  acquires : ∀ x, Operational.evalTree sys prog x = S'.rep x
+
+/-- Negative control (O024): without `.buildInstrument`, no finite `WorldAct` program on
+    `Endogenous.ambientSys` acquires `targetA` from uncalibrated states `(a, false, false)`. -/
+theorem noBuild_cannot_acquire_bitA {d : Nat}
+    (prog : Operational.ReplyTree Endogenous.WorldAct (Option Bool) Bool d)
+    (hNo : Endogenous.NoBuildAction prog) :
+    ¬ (∀ s : Endogenous.AmbientState,
+        Operational.evalTree Endogenous.ambientSys prog s = s.1) := by
+  intro hAcq
+  have hEq := Endogenous.present_arrangement_blind_to_A prog hNo false
+  rw [hAcq (false, false, false), hAcq (true, false, false)] at hEq
+  exact Bool.noConfusion hEq
+
+/-- Positive control (O024): `Endogenous.calibrateAndInspectA` supplies a `2`-action
+    operational acquisition receipt for the zero-glyph `targetA` refinement. -/
+def buildAndInspect_operational_lift_bitA :
+    let S : Stage.{0, 0} Endogenous.AmbientState :=
+      { glyphCount := 2, Expr := Bool, rep := fun _ => false }
+    let S' : Stage.{0, 0} Endogenous.AmbientState :=
+      { glyphCount := 2, Expr := Bool, rep := fun s => s.1 }
+    OperationalLift Endogenous.ambientSys S S' :=
+  let S : Stage.{0, 0} Endogenous.AmbientState :=
+    { glyphCount := 2, Expr := Bool, rep := fun _ => false }
+  let S' : Stage.{0, 0} Endogenous.AmbientState :=
+    { glyphCount := 2, Expr := Bool, rep := fun s => s.1 }
+  { lift := {
+      addedGlyphs := 0
+      countLaw := rfl
+      glyphEmbed := id
+      glyphEmbed_inj := fun _ _ h => h
+      embed := id
+      retract := some
+      retract_iff := fun e' e => by
+        constructor
+        · intro h; injection h with hEq; exact hEq.symm
+        · intro h; subst h; rfl
+      zeroCost_surj := fun _ b => ⟨b, rfl⟩
+      forget := fun _ => false
+      forget_rep := fun _ => rfl
+    }
+    actionDepth := 2
+    prog := Endogenous.calibrateAndInspectA
+    acquires := Endogenous.endogenous_self_improvement_unlocks_A }
+
+/-- O055 witness: `retract` and `forget` can disagree on the same embedded expression
+    while all `LawfulLift` fields hold (`retract (embed false) = some false`, `forget (embed false) = true`). -/
+theorem retract_forget_divergence_witness :
+    let S : Stage.{0, 0} Bool := { glyphCount := 2, Expr := Bool, rep := id }
+    let S' : Stage.{0, 0} Bool := { glyphCount := 2, Expr := Bool, rep := Bool.not }
+    ∃ l : LawfulLift S S',
+      l.addedGlyphs = 0 ∧
+      l.retract (l.embed false) = some false ∧
+      l.forget (l.embed false) = true := by
+  let S : Stage.{0, 0} Bool := { glyphCount := 2, Expr := Bool, rep := id }
+  let S' : Stage.{0, 0} Bool := { glyphCount := 2, Expr := Bool, rep := Bool.not }
+  refine ⟨{
+    addedGlyphs := 0
+    countLaw := rfl
+    glyphEmbed := id
+    glyphEmbed_inj := fun _ _ h => h
+    embed := id
+    retract := some
+    retract_iff := fun e' e => by
+      constructor
+      · intro h; injection h with hEq; exact hEq.symm
+      · intro h; subst h; rfl
+    zeroCost_surj := fun _ b => ⟨b, rfl⟩
+    forget := Bool.not
+    forget_rep := fun b => by cases b <;> rfl
+  }, rfl, rfl, rfl⟩
+
+/-- Stronger semantic compatibility: `forget` inverts `embed` on every old expression. -/
+def ForgetEmbedCompat {X : Type u} {S S' : Stage.{u, v} X} (l : LawfulLift S S') : Prop :=
+  ∀ e : S.Expr, l.forget (l.embed e) = e
+
+/-- Full `ForgetEmbedCompat` combined with `addedGlyphs = 0` forces `repCompat`. -/
+theorem forget_embed_and_zeroCost_forces_repCompat {X : Type u} {S S' : Stage.{u, v} X}
+    (l : LawfulLift S S') (hZero : l.addedGlyphs = 0) (hCompat : ForgetEmbedCompat l) :
+    ∀ x : X, S'.rep x = l.embed (S.rep x) := by
+  intro x
+  rcases l.zeroCost_surj hZero (S'.rep x) with ⟨e, he⟩
+  have hf : l.forget (l.embed e) = l.forget (S'.rep x) := congrArg l.forget he
+  rw [hCompat e, l.forget_rep x] at hf
+  rw [← hf, he]
+
+/-- Consequently, full `ForgetEmbedCompat` at zero cost blocks resolving any static obstruction
+    (ruling out `rule1_elimination_nonvacuous` under that stronger contract). -/
+theorem forget_embed_and_zeroCost_blocks_obstruction_resolution {X : Type u} {Y : Type w}
+    {S S' : Stage.{u, v} X} {need : X → Y}
+    (l : LawfulLift S S') (hZero : l.addedGlyphs = 0) (hCompat : ForgetEmbedCompat l)
+    (obs : Obstruction (ReportTask.mk S.rep need)) :
+    ¬ Resolves need S' :=
+  repCompat_blocks_obstruction_resolution l
+    (forget_embed_and_zeroCost_forces_repCompat l hZero hCompat) obs
+
+/-- Restricting `forget ∘ embed = id` to the attained old image `S.rep` holds for the
+    `rule1_elimination_nonvacuous` fiber-splitting lift (`S.rep _ = false`). -/
+theorem image_restricted_forget_embed_allows_rule1_split :
+    let S : Stage.{0, 0} Bool := { glyphCount := 2, Expr := Bool, rep := fun _ => false }
+    let S' : Stage.{0, 0} Bool := { glyphCount := 2, Expr := Bool, rep := id }
+    ∃ l : LawfulLift S S',
+      l.addedGlyphs = 0 ∧
+      (∀ x : Bool, l.forget (l.embed (S.rep x)) = S.rep x) ∧
+      Resolves id S' := by
+  let S : Stage.{0, 0} Bool := { glyphCount := 2, Expr := Bool, rep := fun _ => false }
+  let S' : Stage.{0, 0} Bool := { glyphCount := 2, Expr := Bool, rep := id }
+  refine ⟨{
+    addedGlyphs := 0
+    countLaw := rfl
+    glyphEmbed := id
+    glyphEmbed_inj := fun _ _ h => h
+    embed := id
+    retract := some
+    retract_iff := fun e' e => by
+      constructor
+      · intro h; injection h with hEq; exact hEq.symm
+      · intro h; subst h; rfl
+    zeroCost_surj := fun _ b => ⟨b, rfl⟩
+    forget := fun _ => false
+    forget_rep := fun _ => rfl
+  }, rfl, fun _ => rfl, fun _ _ h => h⟩
+
+/-- O030 counterexample: on `X = Empty, Expr = Unit, Y = Empty`, fiber constancy `Resolves`
+    holds vacuously, yet no total decoder `Unit → Empty` exists (`¬ Eliminable`). -/
+theorem resolves_not_implies_eliminable_empty :
+    let S : Stage.{0, 0} Empty := { glyphCount := 0, Expr := Unit, rep := Empty.elim }
+    Resolves (Empty.elim : Empty → Empty) S ∧
+      ¬ Eliminable (ReportTask.mk S.rep (Empty.elim : Empty → Empty)) := by
+  refine ⟨fun x => Empty.elim x, ?_⟩
+  rintro ⟨decode, _⟩
+  exact Empty.elim (decode ())
+
+/-- Constructive decoder over a complete finite `Roster X`, `[DecidableEq P]`, and default `y₀`. -/
+def decodeFromRoster {X P Y : Type} [DecidableEq P]
+    (xs : Operational.Roster X) (y₀ : Y) (rep : X → P) (need : X → Y) (p : P) : Y :=
+  match xs.find (fun x => rep x = p) with
+  | .hit x _ => need x
+  | .miss _ => y₀
+
+theorem resolves_implies_eliminable_of_roster {X P Y : Type} [DecidableEq P]
+    (xs : Operational.Roster X) (y₀ : Y) (S : Stage.{0, 0} X)
+    (repProj : S.Expr → P) (need : X → Y)
+    (hRes : ∀ x y, repProj (S.rep x) = repProj (S.rep y) → need x = need y) :
+    Eliminable (ReportTask.mk (fun x => repProj (S.rep x)) need) := by
+  refine ⟨decodeFromRoster xs y₀ (fun x => repProj (S.rep x)) need, fun x => ?_⟩
+  unfold decodeFromRoster
+  cases hFind : xs.find (fun y => repProj (S.rep y) = repProj (S.rep x)) with
+  | hit y hy => exact hRes y x hy
+  | miss hNo => exact False.elim (hNo x rfl)
+
+/-- If an incoming `Obstruction` witnesses inhabitance of `X` and `Y`, no separate default `y₀`
+    is needed to turn `Resolves` into `Eliminable` over a complete finite roster. -/
+theorem resolves_implies_eliminable_of_roster_and_obstruction {X Y : Type}
+    (xs : Operational.Roster X) (S S' : Stage.{0, 0} X) [DecidableEq S'.Expr]
+    (need : X → Y) (obs : Obstruction (ReportTask.mk S.rep need))
+    (hRes : Resolves need S') :
+    Eliminable (ReportTask.mk S'.rep need) :=
+  resolves_implies_eliminable_of_roster xs (need obs.x) S' id need hRes
+
+/-- Sigma-witnessed attained image: restricting decoding to pairs carrying an explicit preimage
+    `(p, ⟨x, rfl⟩)` eliminates `need` constructively without `Roster` or `Classical.choice`. -/
+abbrev SigmaRepImage {X : Type u} {P : Type v} (rep : X → P) :=
+  Sigma fun p : P => { x : X // rep x = p }
+
+theorem resolves_gives_sigma_image_decoder {X : Type u} {P : Type v} {Y : Type w}
+    (rep : X → P) (need : X → Y)
+    (_hRes : ∀ x y, rep x = rep y → need x = need y) :
+    ∃ decode : SigmaRepImage rep → Y,
+      ∀ x : X, decode ⟨rep x, ⟨x, rfl⟩⟩ = need x :=
+  ⟨fun img => need img.2.val, fun _ => rfl⟩
+
+end StageContracts
+
+/-! ## 16. Forced Witness Towers, Action Timing, Bounded Solver, Adapters, Lookahead & Growth (`v1.0`) -/
+
+section ForcedTowerAndSolver
+
+/-- O025 negative control: a constant tower with zero-cost identity lifts inhabits `WitnessTower`. -/
+def constantTower {X : Type u} (S : Stage.{u, v} X) : WitnessTower.{u, v} X where
+  stage := fun _ => S
+  liftAt := fun _ => {
+    addedGlyphs := 0
+    countLaw := rfl
+    glyphEmbed := id
+    glyphEmbed_inj := fun _ _ h => h
+    embed := id
+    retract := some
+    retract_iff := fun e' e => by
+      constructor
+      · intro h; injection h with hEq; exact hEq.symm
+      · intro h; subst h; rfl
+    zeroCost_surj := fun _ e => ⟨e, rfl⟩
+    forget := id
+    forget_rep := fun _ => rfl
+  }
+
+theorem constant_tower_inhabits_witnessTower {X : Type u} (S : Stage.{u, v} X) :
+    ∀ n : Nat, ((constantTower S).liftAt n).addedGlyphs = 0 :=
+  fun _ => rfl
+
+/-- Exact cumulative glyph tally identity from `countLaw` (O025). -/
+def sumAddedGlyphs {X : Type u} (T : WitnessTower.{u, v} X) : Nat → Nat
+  | 0 => 0
+  | n + 1 => sumAddedGlyphs T n + (T.liftAt n).addedGlyphs
+
+theorem glyphTally_eq_init_plus_sum {X : Type u} (T : WitnessTower.{u, v} X) :
+    ∀ n : Nat, glyphTally T n = glyphTally T 0 + sumAddedGlyphs T n
+  | 0 => rfl
+  | n + 1 => by
+    have ih := glyphTally_eq_init_plus_sum T n
+    have hLaw := (T.liftAt n).countLaw
+    unfold glyphTally sumAddedGlyphs
+    rw [hLaw]
+    unfold glyphTally at ih
+    omega
+
+/-- A forced minimal-lift edge receipt: identifies the active demand, incoming obstruction,
+    admitted extension class, positive minimal cost `k > 0`, and lower-bound proof. -/
+structure ForcedStepReceipt {X : Type u} {Y : Type w}
+    (S S' : Stage.{u, v} X) (lift : LawfulLift S S') where
+  need : X → Y
+  incomingObs : Obstruction (ReportTask.mk S.rep need)
+  extClass : ExtensionClass.{u, v, w} X Y S need
+  k : Nat
+  kPos : 0 < k
+  exactCost : lift.addedGlyphs = k
+  admitted : extClass.Admissible S' lift
+  resolved : Resolves need S'
+  minimal : ∀ (S₀ : Stage.{u, v} X) (l₀ : LawfulLift S S₀),
+    extClass.Admissible S₀ l₀ → Resolves need S₀ → k ≤ l₀.addedGlyphs
+
+/-- Any zero-cost lift fails `ForcedStepReceipt` (`k > 0`). -/
+theorem constant_step_not_forced {X : Type u} {Y : Type w}
+    {S S' : Stage.{u, v} X} {l : LawfulLift S S'} (hZero : l.addedGlyphs = 0) :
+    @ForcedStepReceipt X Y S S' l → False := by
+  intro r
+  have hk := r.kPos
+  have hc := r.exactCost
+  omega
+
+/-- An `N`-step forced witness tower prefix over uniform demand type `Y`. -/
+structure ForcedWitnessPrefix (X : Type u) (Y : Type w) (N : Nat) : Type (max u (v + 1) (w + 1)) where
+  tower : WitnessTower.{u, v} X
+  edge : (n : Fin N) →
+    @ForcedStepReceipt X Y (tower.stage n.val) (tower.stage (n.val + 1)) (tower.liftAt n.val)
+
+private def idCapClass {X : Type} (S : Stage.{0, 0} X) (need : X → Bool) :
+    ExtensionClass.{0, 0, 0} X Bool S need where
+  Admissible := fun S' _ => HasCapacity id S'
+
+private def idCapClassFin3 {X : Type} (S : Stage.{0, 0} X) (need : X → Fin 3) :
+    ExtensionClass.{0, 0, 0} X (Fin 3) S need where
+  Admissible := fun S' _ => HasCapacity id S'
+
+/-- Concrete 2-step forced witness tower prefix on `Fin 3` under `HasCapacity id`:
+    `glyphCount` grows `1 → 2 → 3` with incoming obstructions and proved minimal increments `1`. -/
+def twoStepForcedFin3 : ForcedWitnessPrefix (Fin 3) (Fin 3) 2 :=
+  let S0 : Stage.{0, 0} (Fin 3) := { glyphCount := 1, Expr := Fin 1, rep := fun _ => 0 }
+  let S1 : Stage.{0, 0} (Fin 3) :=
+    { glyphCount := 2, Expr := Fin 2, rep := fun i => if i.val = 0 then 0 else 1 }
+  let S2 : Stage.{0, 0} (Fin 3) := { glyphCount := 3, Expr := Fin 3, rep := id }
+  let l01 : LawfulLift S0 S1 := {
+    addedGlyphs := 1
+    countLaw := rfl
+    glyphEmbed := Fin.castSucc
+    glyphEmbed_inj := fun ⟨_, _⟩ ⟨_, _⟩ h => by
+      simp only [Fin.castSucc, Fin.castAdd, Fin.castLE, Fin.mk.injEq] at h
+      exact Fin.ext h
+    embed := fun _ => 0
+    retract := fun e' => if e'.val = 0 then some 0 else none
+    retract_iff := fun e' e => by
+      have he : e = 0 := Fin.ext (by omega)
+      subst he
+      rcases e' with ⟨k, hk⟩
+      match k with
+      | 0 => simp
+      | 1 =>
+        constructor
+        · intro h; simp at h
+        · intro h; have hv := congrArg Fin.val h; simp at hv
+      | _ + 2 => omega
+    zeroCost_surj := fun h => absurd h (by decide)
+    forget := fun _ => 0
+    forget_rep := fun _ => rfl
+  }
+  let l12 : LawfulLift S1 S2 := {
+    addedGlyphs := 1
+    countLaw := rfl
+    glyphEmbed := Fin.castSucc
+    glyphEmbed_inj := fun ⟨_, _⟩ ⟨_, _⟩ h => by
+      simp only [Fin.castSucc, Fin.castAdd, Fin.castLE, Fin.mk.injEq] at h
+      exact Fin.ext h
+    embed := Fin.castSucc
+    retract := fun e' => match e'.val with
+      | 0 => some 0
+      | 1 => some 1
+      | _ => none
+    retract_iff := fun e' e => by
+      rcases e' with ⟨k', hk'⟩
+      rcases e with ⟨k, hk⟩
+      match k', k with
+      | 0, 0 | 1, 1 => simp [Fin.castSucc]
+      | 0, 1 | 1, 0 =>
+        constructor
+        · intro h; injection h with hEq; have hv := congrArg Fin.val hEq; simp at hv
+        · intro h; have hv := congrArg Fin.val h; simp [Fin.castSucc] at hv
+      | 2, 0 | 2, 1 =>
+        constructor
+        · intro h; cases h
+        · intro h; have hv := congrArg Fin.val h; simp [Fin.castSucc] at hv
+      | _ + 3, _ | _, _ + 2 => omega
+    zeroCost_surj := fun h => absurd h (by decide)
+    forget := fun e' => if e'.val = 0 then 0 else 1
+    forget_rep := fun i => by
+      rcases i with ⟨k, hk⟩
+      match k with
+      | 0 | 1 | 2 => rfl
+      | _ + 3 => omega
+  }
+  let lId2 : LawfulLift S2 S2 := (constantTower S2).liftAt 0
+  let tower : WitnessTower.{0, 0} (Fin 3) := {
+    stage := fun n => match n with | 0 => S0 | 1 => S1 | _ => S2
+    liftAt := fun n => match n with | 0 => l01 | 1 => l12 | _ + 2 => lId2
+  }
+  let need0 : Fin 3 → Fin 3 := fun i => if i.val = 0 then 0 else 1
+  let need1 : Fin 3 → Fin 3 := id
+  let r0 : ForcedStepReceipt S0 S1 l01 := {
+    need := need0
+    incomingObs := { x := 0, y := 1, sameRep := rfl, diffNeed := by decide }
+    extClass := idCapClassFin3 S0 need0
+    k := 1
+    kPos := by decide
+    exactCost := rfl
+    admitted := ⟨id, fun _ _ h => h⟩
+    resolved := fun i j h => by
+      rcases i with ⟨ki, _⟩
+      rcases j with ⟨kj, _⟩
+      match ki, kj with
+      | 0, 0 | 1, 1 | 1, 2 | 2, 1 | 2, 2 => rfl
+      | 0, 1 | 0, 2 | 1, 0 | 2, 0 => simp [S1] at h
+      | _ + 3, _ | _, _ + 3 => omega
+    minimal := fun S₀ l₀ hAdm hRes => by
+      cases hc : l₀.addedGlyphs with
+      | zero =>
+        have hSurj := l₀.zeroCost_surj hc
+        rcases hSurj (S₀.rep 0) with ⟨e0, he0⟩
+        rcases hSurj (S₀.rep 1) with ⟨e1, he1⟩
+        have heEq : e0 = e1 := Fin.ext (by omega)
+        rw [heEq, he1] at he0
+        have hEqNeed := hRes 0 1 he0.symm
+        exact absurd hEqNeed (by decide)
+      | succ k' => exact Nat.succ_le_succ (Nat.zero_le k')
+  }
+  let r1 : ForcedStepReceipt S1 S2 l12 := {
+    need := need1
+    incomingObs := { x := 1, y := 2, sameRep := rfl, diffNeed := by decide }
+    extClass := idCapClassFin3 S1 need1
+    k := 1
+    kPos := by decide
+    exactCost := rfl
+    admitted := ⟨id, fun _ _ h => h⟩
+    resolved := fun _ _ h => h
+    minimal := fun S₀ l₀ hAdm hRes => by
+      cases hc : l₀.addedGlyphs with
+      | zero =>
+        have hLe := capacity_lower_bound_of_resolves hAdm hRes
+        change 3 ≤ S₀.glyphCount at hLe
+        have hCnt : S₀.glyphCount = 2 := by rw [l₀.countLaw, hc]
+        rw [hCnt] at hLe
+        exact absurd hLe (by decide)
+      | succ k' => exact Nat.succ_le_succ (Nat.zero_le k')
+  }
+  { tower := tower
+    edge := fun n => match n with
+      | ⟨0, _⟩ => r0
+      | ⟨1, _⟩ => r1
+      | ⟨n' + 2, h⟩ => False.elim (Nat.not_lt_of_ge (Nat.le_add_left 2 n') h) }
+
+/-- O040: `selectorSys` reveals the selector bit initially; choosing `a = sel`
+    preserves `secret` for the next read, while `a ≠ sel` erases it. -/
+def selectorSys : DynamicSystem Operational.BitPair Bool Bool where
+  rep := Prod.fst
+  step := fun x a => if a == x.1 then (x.2, x.2) else (false, false)
+
+theorem legacy_adaptive_depth1_fails_selector :
+    ¬ ∃ s : AdaptiveStrategy Bool Bool Bool 1,
+        ∀ x : Operational.BitPair, evalStrategy selectorSys s x = x.2 := by
+  rintro ⟨s, hGood⟩
+  cases s with
+  | act a next =>
+    cases a with
+    | false =>
+      have h0 := hGood (true, false)
+      have h1 := hGood (true, true)
+      have hSame : evalStrategy selectorSys (.act false next) (true, false) =
+          evalStrategy selectorSys (.act false next) (true, true) := by
+        simp [evalStrategy, selectorSys]
+      rw [h0, h1] at hSame
+      exact Bool.noConfusion hSame
+    | true =>
+      have h0 := hGood (false, false)
+      have h1 := hGood (false, true)
+      have hSame : evalStrategy selectorSys (.act true next) (false, false) =
+          evalStrategy selectorSys (.act true next) (false, true) := by
+        simp [evalStrategy, selectorSys]
+      rw [h0, h1] at hSame
+      exact Bool.noConfusion hSame
+
+/-- Read-then-act adaptive strategy: the current action `choose (sys.rep x)` may depend
+    on the current report before stepping `sys`. -/
+inductive ReadThenActStrategy (A P Y : Type) : Nat → Type where
+  | decide (ans : P → Y) : ReadThenActStrategy A P Y 0
+  | act {t : Nat} (choose : P → A) (next : P → ReadThenActStrategy A P Y t) :
+      ReadThenActStrategy A P Y (t + 1)
+
+def evalReadThenAct {X A P Y : Type} (sys : DynamicSystem X A P) :
+    {t : Nat} → ReadThenActStrategy A P Y t → X → Y
+  | 0, .decide ans, x => ans (sys.rep x)
+  | _ + 1, .act choose next, x =>
+    let p := sys.rep x
+    evalReadThenAct sys (next p) (sys.step x (choose p))
+
+/-- Positive control (O040): `ReadThenActStrategy` recovers `secret` on `selectorSys` at depth 1. -/
+theorem readThenAct_depth1_recovers_selector :
+    ∃ s : ReadThenActStrategy Bool Bool Bool 1,
+      ∀ x : Operational.BitPair, evalReadThenAct selectorSys s x = x.2 :=
+  ⟨.act id (fun _ => .decide id), fun ⟨sel, sec⟩ => by
+    cases sel <;> cases sec <;> rfl⟩
+
+/-- Every legacy `AdaptiveStrategy` simulates faithfully inside `ReadThenActStrategy`
+    via constant current-action maps. -/
+def embedLegacyStrategy {A P Y : Type} :
+    {t : Nat} → AdaptiveStrategy A P Y t → ReadThenActStrategy A P Y t
+  | 0, .decide ans => .decide ans
+  | _ + 1, .act a next => .act (fun _ => a) (fun p => embedLegacyStrategy (next p))
+
+theorem embedLegacyStrategy_correct {X A P Y : Type} (sys : DynamicSystem X A P) :
+    ∀ {t : Nat} (s : AdaptiveStrategy A P Y t) (x : X),
+      evalReadThenAct sys (embedLegacyStrategy s) x = evalStrategy sys s x
+  | 0, .decide _, _ => rfl
+  | _ + 1, .act _ next, x =>
+    embedLegacyStrategy_correct sys (next (sys.rep x)) (sys.step x _)
+
+/-- O026: Finite executable depth-1 candidate grammar (`initAct` from initial view,
+    `decide` from `(initial view, reply)`). -/
+structure Depth1Prog (V A O Y : Type) where
+  initAct : V → A
+  decide : V → O → Y
+
+def evalDepth1Prog {X V A O Y : Type}
+    (sys : Operational.ReplySystem X A O) (view : X → V)
+    (p : Depth1Prog V A O Y) (x : X) : Y :=
+  let v := view x
+  p.decide v (sys.reply x (p.initAct v))
+
+def allBoolFns : List (Bool → Bool) :=
+  [fun _ => false, fun _ => true, id, Bool.not]
+
+theorem allBoolFns_complete (f : Bool → Bool) : f ∈ allBoolFns := by
+  cases hf0 : f false <;> cases hf1 : f true
+  · have hEq : f = (fun _ => false) := funext fun b => by cases b <;> assumption
+    subst hEq; simp [allBoolFns]
+  · have hEq : f = id := funext fun b => by cases b <;> assumption
+    subst hEq; simp [allBoolFns]
+  · have hEq : f = Bool.not := funext fun b => by cases b <;> assumption
+    subst hEq; simp [allBoolFns]
+  · have hEq : f = (fun _ => true) := funext fun b => by cases b <;> assumption
+    subst hEq; simp [allBoolFns]
+
+def boolFnRoster : Operational.Roster (Bool → Bool) where
+  elems := allBoolFns
+  complete := allBoolFns_complete
+
+def depth1UnitProgRoster : Operational.Roster (Depth1Prog Unit Bool Bool Bool) where
+  elems := [false, true].flatMap fun a =>
+    allBoolFns.map fun d => { initAct := fun _ => a, decide := fun _ => d }
+  complete := fun p => by
+    simp only [List.mem_flatMap, List.mem_map]
+    refine ⟨p.initAct (), ?_, p.decide (), allBoolFns_complete _, ?_⟩
+    · cases p.initAct () <;> simp
+    · cases p with | mk ia dc =>
+      have h1 : (fun _ : Unit => ia ()) = ia := funext fun _ => rfl
+      have h2 : (fun _ : Unit => dc ()) = dc := funext fun _ => rfl
+      simp [h1, h2]
+
+def depth1BoolProgRoster : Operational.Roster (Depth1Prog Bool Bool Bool Bool) where
+  elems := allBoolFns.flatMap fun ia =>
+    allBoolFns.flatMap fun d0 =>
+      allBoolFns.map fun d1 =>
+        { initAct := ia, decide := fun v o => if v then d1 o else d0 o }
+  complete := fun p => by
+    simp only [List.mem_flatMap, List.mem_map]
+    refine ⟨p.initAct, allBoolFns_complete _, p.decide false, allBoolFns_complete _,
+      p.decide true, allBoolFns_complete _, ?_⟩
+    cases p with | mk ia dc =>
+      have hd : (fun v o => if v then dc true o else dc false o) = dc := by
+        funext v o; cases v <;> rfl
+      simp [hd]
+
+inductive BoundedSearchReceipt (X V A O Y : Type)
+    (sys : Operational.ReplySystem X A O) (view : X → V) (need : X → Y) where
+  | solved (prog : Depth1Prog V A O Y)
+      (ok : ∀ x, evalDepth1Prog sys view prog x = need x)
+  | blocked (refute : (prog : Depth1Prog V A O Y) →
+      { x : X // evalDepth1Prog sys view prog x ≠ need x })
+
+inductive IncompleteSearchOutcome (α : Type) where
+  | decided (res : α)
+  | open_incomplete (reason : String)
+
+def solveBoundedDepth1 {X V A O Y : Type} [DecidableEq Y]
+    (xs : Operational.Roster X) (ps : Operational.Roster (Depth1Prog V A O Y))
+    (sys : Operational.ReplySystem X A O) (view : X → V) (need : X → Y) :
+    BoundedSearchReceipt X V A O Y sys view need :=
+  match ps.find (fun p => ∀ x ∈ xs.elems, evalDepth1Prog sys view p x = need x) with
+  | .hit p ok => .solved p (fun x => ok x (xs.complete x))
+  | .miss no => .blocked (fun p =>
+      match xs.find (fun x => evalDepth1Prog sys view p x ≠ need x) with
+      | .hit x hx => ⟨x, hx⟩
+      | .miss noX => False.elim (no p (fun x _ =>
+          Decidable.byContradiction (fun hNe => noX x hNe))))
+
+def selectorReplySys : Operational.ReplySystem Operational.BitPair Bool Bool where
+  step := fun x a => if a == x.1 then (x.2, x.2) else (false, false)
+  reply := fun x a => if a == x.1 then x.2 else false
+
+/-- O026 synthesized solved receipt: bounded enumeration over all 64 depth-1 programs
+    returns a verified winning policy on `selectorReplySys`. -/
+def bounded_solver_selector_receipt :
+    BoundedSearchReceipt Operational.BitPair Bool Bool Bool Bool
+      selectorReplySys Prod.fst Prod.snd :=
+  solveBoundedDepth1 Operational.pairRoster depth1BoolProgRoster
+    selectorReplySys Prod.fst Prod.snd
+
+theorem bounded_solver_selector_solved :
+    ∃ p, ∀ x : Operational.BitPair, evalDepth1Prog selectorReplySys Prod.fst p x = x.2 := by
+  cases h : bounded_solver_selector_receipt with
+  | solved p ok => exact ⟨p, ok⟩
+  | blocked refute =>
+    let pGood : Depth1Prog Bool Bool Bool Bool := { initAct := id, decide := fun _ o => o }
+    have hBad := (refute pGood).property
+    have hOk : evalDepth1Prog selectorReplySys Prod.fst pGood (refute pGood).val =
+        (refute pGood).val.2 := by
+      rcases (refute pGood).val with ⟨a, b⟩
+      cases a <;> cases b <;> rfl
+    exact absurd hOk hBad
+
+/-- O026 synthesized blocked receipt: bounded enumeration over all 8 depth-1 programs
+    for `disturbSys` returns a constructive per-candidate counterexample against `pairXor`. -/
+def bounded_solver_disturb_xor_receipt :
+    BoundedSearchReceipt Operational.BitPair Unit Bool Bool Bool
+      Operational.disturbSys (fun _ => ()) Operational.pairXor :=
+  solveBoundedDepth1 Operational.pairRoster depth1UnitProgRoster
+    Operational.disturbSys (fun _ => ()) Operational.pairXor
+
+theorem bounded_solver_disturb_xor_blocked :
+    ∀ p : Depth1Prog Unit Bool Bool Bool,
+      ∃ x : Operational.BitPair,
+        evalDepth1Prog Operational.disturbSys (fun _ => ()) p x ≠ Operational.pairXor x := by
+  cases h : bounded_solver_disturb_xor_receipt with
+  | solved p ok =>
+    exact False.elim (Operational.disturb_no_xor_recovery (d := 1)
+      (.ask (p.initAct ()) (fun o => .done (d := 0) (p.decide () o)))
+      (fun x => by simpa [evalDepth1Prog, Operational.evalTree] using ok x))
+  | blocked refute =>
+    intro p
+    exact ⟨(refute p).val, (refute p).property⟩
+
+/-- O017: Shared demand/compatibility interface uniting static, dynamic, and gluing tasks. -/
+structure DemandInterface (D : Type u) (Sol : Type v) where
+  Compat : D → Sol → Prop
+
+def GlobalSolution {D : Type u} {Sol : Type v} (I : DemandInterface D Sol) : Prop :=
+  ∃ s : Sol, ∀ d : D, I.Compat d s
+
+def UnifiedObstruction {D : Type u} {Sol : Type v} (I : DemandInterface D Sol) : Prop :=
+  ¬ GlobalSolution I
+
+def staticAdapter {X : Type u} {P : Type v} {Y : Type w}
+    (T : ReportTask X P Y) : DemandInterface X (P → Y) where
+  Compat x dec := dec (T.rep x) = T.need x
+
+theorem staticAdapter_obstructed_iff {X : Type u} {P : Type v} {Y : Type w}
+    (T : ReportTask X P Y) :
+    UnifiedObstruction (staticAdapter T) ↔ ¬ Eliminable T :=
+  Iff.rfl
+
+def dynamicAdapter {X : Type u} {A : Type v} {P : Type w}
+    (sys : DynamicSystem X A P) : DemandInterface (X × A) (P → A → P) where
+  Compat xa pred := pred (sys.rep xa.1) xa.2 = sys.rep (sys.step xa.1 xa.2)
+
+theorem dynamicAdapter_obstructed_of_obstruction {X : Type u} {A : Type v} {P : Type w}
+    {sys : DynamicSystem X A P} (obs : DynamicObstruction sys) :
+    UnifiedObstruction (dynamicAdapter sys) := by
+  rintro ⟨pred, hAll⟩
+  exact no_static_next_predictor obs ⟨pred, fun s a => hAll (s, a)⟩
+
+def triangleGluingAdapter : DemandInterface (Fin 3) (Fin 3 → Bool) where
+  Compat e c := match e.val with
+    | 0 => c 0 ≠ c 1
+    | 1 => c 1 ≠ c 2
+    | _ => c 2 ≠ c 0
+
+theorem triangleGluingAdapter_locally_valid_globally_obstructed :
+    (∀ e : Fin 3, ∃ c : Fin 3 → Bool, triangleGluingAdapter.Compat e c) ∧
+    UnifiedObstruction triangleGluingAdapter := by
+  have hTri := triangle_local_edges_valid_but_no_global_2coloring
+  refine ⟨fun e => ?_, ?_⟩
+  · rcases e with ⟨k, hk⟩
+    cases k with
+    | zero => exact hTri.1
+    | succ k' =>
+      cases k' with
+      | zero => exact hTri.2.1
+      | succ k'' =>
+        cases k'' with
+        | zero => exact hTri.2.2.1
+        | succ k''' => exact False.elim (Nat.not_lt_of_ge (Nat.le_add_left 3 k''') hk)
+  · rintro ⟨c, hAll⟩
+    exact hTri.2.2.2 ⟨c, hAll 0, hAll 1, hAll 2⟩
+
+/-- O028: 4-point greedy-tie lookahead separation (`Fin 4`). Both `liftA` (`{0,2}|{1,3}`)
+    and `liftB` (`{0,3}|{1,2}`) satisfy Stage-0 `{0≠1, 2≠3}` using 2 report classes (`1` added
+    glyph under `cap(g)=g+1`), whereas adding Stage-1 `{0≠2}` forces `liftA` to ≥3 classes
+    (`2` added glyphs) while `liftB` stays at 2 classes (`1` added glyph). -/
+def greedyTieRepA (i : Fin 4) : Bool := (i.val == 1) || (i.val == 3)
+def greedyTieRepB (i : Fin 4) : Bool := (i.val == 1) || (i.val == 2)
+
+theorem lookahead_beats_greedy_tie :
+    (greedyTieRepA 0 ≠ greedyTieRepA 1 ∧ greedyTieRepA 2 ≠ greedyTieRepA 3) ∧
+    (greedyTieRepB 0 ≠ greedyTieRepB 1 ∧ greedyTieRepB 2 ≠ greedyTieRepB 3) ∧
+    (greedyTieRepA 0 = greedyTieRepA 2) ∧
+    (greedyTieRepB 0 ≠ greedyTieRepB 2) ∧
+    (∀ S' : Stage.{0, 0} (Fin 4), HasCapacity id S' →
+      (∀ x y, S'.rep x = S'.rep y → greedyTieRepA x = greedyTieRepA y) →
+      S'.rep 0 ≠ S'.rep 2 →
+      3 ≤ S'.glyphCount) := by
+  refine ⟨by decide, by decide, rfl, by decide, ?_⟩
+  intro S' hCap hRef h02
+  let idx3 : Fin 3 → Fin 4 := fun i => ⟨i.val, Nat.lt_trans i.isLt (by decide)⟩
+  let S3 : Stage.{0, 0} (Fin 3) :=
+    { glyphCount := S'.glyphCount, Expr := S'.Expr, rep := fun i => S'.rep (idx3 i) }
+  have hRes3 : ∀ a b : Fin 3, S3.rep a = S3.rep b → a = b := by
+    intro a b hRep
+    rcases a with ⟨ka, ha⟩
+    rcases b with ⟨kb, hb⟩
+    cases ka with
+    | zero =>
+      cases kb with
+      | zero => rfl
+      | succ kb' =>
+        cases kb' with
+        | zero =>
+          have hGA := hRef 0 1 hRep
+          exact absurd hGA (by decide)
+        | succ kb'' =>
+          cases kb'' with
+          | zero => exact absurd hRep h02
+          | succ _ => exact absurd hb (by omega)
+    | succ ka' =>
+      cases ka' with
+      | zero =>
+        cases kb with
+        | zero =>
+          have hGA := hRef 1 0 hRep
+          exact absurd hGA (by decide)
+        | succ kb' =>
+          cases kb' with
+          | zero => rfl
+          | succ kb'' =>
+            cases kb'' with
+            | zero =>
+              have hGA := hRef 1 2 hRep
+              exact absurd hGA (by decide)
+            | succ _ => exact absurd hb (by omega)
+      | succ ka'' =>
+        cases ka'' with
+        | zero =>
+          cases kb with
+          | zero => exact absurd hRep.symm h02
+          | succ kb' =>
+            cases kb' with
+            | zero =>
+              have hGA := hRef 2 1 hRep
+              exact absurd hGA (by decide)
+            | succ kb'' =>
+              cases kb'' with
+              | zero => rfl
+              | succ _ => exact absurd hb (by omega)
+        | succ _ => exact absurd ha (by omega)
+  exact capacity_lower_bound_of_resolves (m := 3) (cap := id) (S' := S3) hCap hRes3
+
+/-- O029: On a fixed finite domain (`Fin 3`), an injective report stabilizes — no static
+    obstruction can arise for any target `need : Fin 3 → Y`. -/
+theorem fin3_maximal_injective_stabilizes {P : Type u} {Y : Type w}
+    (rep : Fin 3 → P) (hInj : Function.Injective rep) (need : Fin 3 → Y) :
+    ¬ Nonempty (Obstruction (ReportTask.mk rep need)) := by
+  rintro ⟨obs⟩
+  apply obs.diffNeed
+  exact congrArg need (hInj obs.sameRep)
+
+/-- O029 internal non-stalling driver: given any expression representation `f : S.Expr → (S.Expr → Bool)`,
+    the Cantor diagonal predicate is not classified by `f` (stalls if that diagonal predicate
+    is excluded from admitted demands). -/
+theorem cantor_demand_driver_step {X : Type u} (S : Stage.{u, v} X)
+    (f : S.Expr → (S.Expr → Bool)) :
+    ∃ g : S.Expr → Bool, ∀ e : S.Expr, f e ≠ g :=
+  cantor_no_surjection f
+
+end ForcedTowerAndSolver
+
+/-! ## 17. Interpretation Bridges: Partial Triple Coverage, PR Context Tables, and Graph `H¹` (`v1.0`, O033/O056/O057) -/
+
+section InterpretationBridges
+
+/-- O033: Separate loop definedness (coverage) from closure on defined loops. -/
+def TripleLoopDefined {P₁ : Type u} {P₂ : Type v} {P₃ : Type w}
+    (t12 : PartialTranslation P₁ P₂)
+    (t23 : PartialTranslation P₂ P₃)
+    (t31 : PartialTranslation P₃ P₁) : Prop :=
+  ∀ p : P₁, ∃ q : P₁, Option.bind (Option.bind (t12.r12 p) t23.r12) t31.r12 = some q
+
+def TripleClosedOnDefined {P₁ : Type u} {P₂ : Type v} {P₃ : Type w}
+    (t12 : PartialTranslation P₁ P₂)
+    (t23 : PartialTranslation P₂ P₃)
+    (t31 : PartialTranslation P₃ P₁) : Prop :=
+  ∀ p q : P₁, Option.bind (Option.bind (t12.r12 p) t23.r12) t31.r12 = some q → q = p
+
+theorem tripleCoherent_iff_defined_and_closed {P₁ : Type u} {P₂ : Type v} {P₃ : Type w}
+    (t12 : PartialTranslation P₁ P₂)
+    (t23 : PartialTranslation P₂ P₃)
+    (t31 : PartialTranslation P₃ P₁) :
+    TripleCoherent t12 t23 t31 ↔
+      TripleLoopDefined t12 t23 t31 ∧ TripleClosedOnDefined t12 t23 t31 := by
+  constructor
+  · intro hTrip
+    refine ⟨fun p => ⟨p, hTrip p⟩, fun p q hEq => ?_⟩
+    rw [hTrip p] at hEq
+    injection hEq with hPQ
+    exact hPQ.symm
+  · rintro ⟨hDef, hCls⟩ p
+    rcases hDef p with ⟨q, hq⟩
+    rw [hCls p q hq] at hq
+    exact hq
+
+theorem allNone_triple_closed_not_defined :
+    let tNone : PartialTranslation Unit Unit := { r12 := fun _ => none, r21 := fun _ => none }
+    Coherent tNone ∧
+    TripleClosedOnDefined tNone tNone tNone ∧
+    ¬ TripleLoopDefined tNone tNone tNone ∧
+    ¬ TripleCoherent tNone tNone tNone := by
+  let tNone : PartialTranslation Unit Unit := { r12 := fun _ => none, r21 := fun _ => none }
+  refine ⟨?_, ?_, ?_, ?_⟩
+  · intro _ _
+    constructor <;> intro h <;> cases h
+  · intro _ _ h
+    cases h
+  · intro hDef
+    rcases hDef () with ⟨_, h⟩
+    cases h
+  · intro hTrip
+    have h0 := hTrip ()
+    cases h0
+
+theorem mod3_monodromy_defined_not_closed :
+    let t12 : PartialTranslation (Fin 3) (Fin 3) := { r12 := some, r21 := some }
+    let t23 : PartialTranslation (Fin 3) (Fin 3) := { r12 := some, r21 := some }
+    let t31 : PartialTranslation (Fin 3) (Fin 3) :=
+      { r12 := fun i => some ⟨(i.val + 1) % 3, Nat.mod_lt _ (by decide)⟩
+        r21 := fun j => some ⟨(j.val + 2) % 3, Nat.mod_lt _ (by decide)⟩ }
+    TripleLoopDefined t12 t23 t31 ∧ ¬ TripleClosedOnDefined t12 t23 t31 := by
+  let t12 : PartialTranslation (Fin 3) (Fin 3) := { r12 := some, r21 := some }
+  let t23 : PartialTranslation (Fin 3) (Fin 3) := { r12 := some, r21 := some }
+  let t31 : PartialTranslation (Fin 3) (Fin 3) :=
+    { r12 := fun i => some ⟨(i.val + 1) % 3, Nat.mod_lt _ (by decide)⟩
+      r21 := fun j => some ⟨(j.val + 2) % 3, Nat.mod_lt _ (by decide)⟩ }
+  refine ⟨fun p => ⟨⟨(p.val + 1) % 3, Nat.mod_lt _ (by decide)⟩, rfl⟩, ?_⟩
+  intro hCls
+  have h10 : (⟨1, by decide⟩ : Fin 3) = 0 := hCls 0 ⟨1, by decide⟩ rfl
+  exact absurd (congrArg Fin.val h10) (by decide)
+
+/-- O056: Scaled-integer PR context probability tables (denominator `2`), with shared
+    marginals and no-signalling consistency verified explicitly across all four contexts. -/
+def prCtxEq (a b : Bool) : Nat := if a == b then 1 else 0
+def prCtxNe (a b : Bool) : Nat := if a != b then 1 else 0
+
+def ctxSum (t : Bool → Bool → Nat) : Nat :=
+  t false false + t false true + t true false + t true true
+
+def ctxMargA (t : Bool → Bool → Nat) (a : Bool) : Nat :=
+  t a false + t a true
+
+def ctxMargB (t : Bool → Bool → Nat) (b : Bool) : Nat :=
+  t false b + t true b
+
+def ctxCorr (t : Bool → Bool → Nat) : Int :=
+  (t false false : Int) * (bSign false * bSign false) +
+  (t false true : Int) * (bSign false * bSign true) +
+  (t true false : Int) * (bSign true * bSign false) +
+  (t true true : Int) * (bSign true * bSign true)
+
+theorem pr_context_tables_normalized :
+    ctxSum prCtxEq = 2 ∧ ctxSum prCtxNe = 2 := by
+  decide
+
+theorem pr_context_tables_no_signalling :
+    (∀ a : Bool, ctxMargA prCtxEq a = 1 ∧ ctxMargA prCtxNe a = 1) ∧
+    (∀ b : Bool, ctxMargB prCtxEq b = 1 ∧ ctxMargB prCtxNe b = 1) := by
+  refine ⟨fun a => by cases a <;> decide, fun b => by cases b <;> decide⟩
+
+theorem pr_context_tables_correlators :
+    ctxCorr prCtxEq = 2 ∧ ctxCorr prCtxNe = -2 := by
+  decide
+
+/-- O056 ratio statement under positive net signed total `0 < W`: `N / W < 1/2` (`2 * N < W`)
+    is ruled out for any signed PR representation, while `codexSignedPR` attains `W = 16 > 0, N = 8`. -/
+theorem pr_box_signed_strict_half_impossible (v : Assign → Int) (W : Nat)
+    (_hPos : 0 < W)
+    (hSum : sumInt v allAssigns = (W : Int))
+    (h00 : sumSignedWeighted v corrE00 allAssigns = (W : Int))
+    (h01 : sumSignedWeighted v corrE01 allAssigns = (W : Int))
+    (h10 : sumSignedWeighted v corrE10 allAssigns = (W : Int))
+    (h11 : sumSignedWeighted v corrE11 allAssigns = -(W : Int)) :
+    ¬ (2 * sumWeights (fun σ => intNegPart (v σ)) allAssigns < W) := by
+  have hLe := pr_box_signed_negative_mass_lower_bound v W hSum h00 h01 h10 h11
+  omega
+
+/-- O057: Explicit `ℤ/2ℤ` graph cochain equivalence and `H¹` quotient objects for `Path₃` and `C₃`. -/
+def path3CohomEq (d₁ d₂ : Bool × Bool) : Prop :=
+  ∃ f : Fin 3 → Bool, pathDiff f = (Bool.xor d₁.1 d₂.1, Bool.xor d₁.2 d₂.2)
+
+theorem path3CohomEq_refl (d : Bool × Bool) : path3CohomEq d d := by
+  refine ⟨fun _ => false, ?_⟩
+  rcases d with ⟨a, b⟩
+  cases a <;> cases b <;> rfl
+
+theorem path3CohomEq_symm {d₁ d₂ : Bool × Bool} (h : path3CohomEq d₁ d₂) :
+    path3CohomEq d₂ d₁ := by
+  rcases h with ⟨f, hf⟩
+  refine ⟨f, ?_⟩
+  rcases d₁ with ⟨a₁, b₁⟩
+  rcases d₂ with ⟨a₂, b₂⟩
+  cases a₁ <;> cases b₁ <;> cases a₂ <;> cases b₂ <;> simp_all [Bool.xor_comm]
+
+theorem path3CohomEq_trans {d₁ d₂ d₃ : Bool × Bool}
+    (_h₁₂ : path3CohomEq d₁ d₂) (_h₂₃ : path3CohomEq d₂ d₃) :
+    path3CohomEq d₁ d₃ :=
+  path_every_1cochain_is_coboundary (Bool.xor d₁.1 d₃.1, Bool.xor d₁.2 d₃.2)
+
+def path3CohomSetoid : Setoid (Bool × Bool) :=
+  ⟨path3CohomEq, ⟨path3CohomEq_refl, path3CohomEq_symm, path3CohomEq_trans⟩⟩
+
+abbrev H1Path3 := Quotient path3CohomSetoid
+
+/-- `H¹(Path₃; ℤ/2ℤ) ≅ 0`: every two 1-cochains on the 3-vertex path represent the same class. -/
+theorem h1Path3_subsingleton : ∀ c₁ c₂ : H1Path3, c₁ = c₂ := by
+  intro c₁ c₂
+  refine Quotient.inductionOn₂ c₁ c₂ (fun d₁ d₂ => Quotient.sound ?_)
+  exact path_every_1cochain_is_coboundary (Bool.xor d₁.1 d₂.1, Bool.xor d₁.2 d₂.2)
+
+def cycle3Xor (d : Bool × Bool × Bool) : Bool :=
+  Bool.xor (Bool.xor d.1 d.2.1) d.2.2
+
+def cycle3CohomEq (d₁ d₂ : Bool × Bool × Bool) : Prop :=
+  ∃ f : Fin 3 → Bool,
+    cycle3Delta f = (Bool.xor d₁.1 d₂.1, Bool.xor d₁.2.1 d₂.2.1, Bool.xor d₁.2.2 d₂.2.2)
+
+theorem cycle3CohomEq_iff (d₁ d₂ : Bool × Bool × Bool) :
+    cycle3CohomEq d₁ d₂ ↔ cycle3Xor d₁ = cycle3Xor d₂ := by
+  constructor
+  · rintro ⟨f, hf⟩
+    have hEven := (cycle3_coboundary_iff_even _).mp ⟨f, hf⟩
+    rcases d₁ with ⟨a₁, b₁, c₁⟩
+    rcases d₂ with ⟨a₂, b₂, c₂⟩
+    cases a₁ <;> cases b₁ <;> cases c₁ <;>
+    cases a₂ <;> cases b₂ <;> cases c₂ <;>
+    simp_all [cycle3Xor]
+  · intro hXor
+    apply (cycle3_coboundary_iff_even _).mpr
+    rcases d₁ with ⟨a₁, b₁, c₁⟩
+    rcases d₂ with ⟨a₂, b₂, c₂⟩
+    cases a₁ <;> cases b₁ <;> cases c₁ <;>
+    cases a₂ <;> cases b₂ <;> cases c₂ <;>
+    simp_all [cycle3Xor]
+
+def cycle3CohomSetoid : Setoid (Bool × Bool × Bool) where
+  r := cycle3CohomEq
+  iseqv :=
+    { refl := fun d => (cycle3CohomEq_iff d d).mpr rfl
+      symm := fun {d₁ d₂} h => (cycle3CohomEq_iff d₂ d₁).mpr ((cycle3CohomEq_iff d₁ d₂).mp h).symm
+      trans := fun {d₁ d₂ d₃} h₁₂ h₂₃ =>
+        (cycle3CohomEq_iff d₁ d₃).mpr
+          (((cycle3CohomEq_iff d₁ d₂).mp h₁₂).trans ((cycle3CohomEq_iff d₂ d₃).mp h₂₃)) }
+
+abbrev H1Cycle3 := Quotient cycle3CohomSetoid
+
+def h1Cycle3ToBool : H1Cycle3 → Bool :=
+  Quotient.lift cycle3Xor (fun _ _ h => (cycle3CohomEq_iff _ _).mp h)
+
+def boolToH1Cycle3 (b : Bool) : H1Cycle3 :=
+  Quotient.mk cycle3CohomSetoid (b, false, false)
+
+/-- `H¹(C₃; ℤ/2ℤ) ≅ Bool`: explicit quotient isomorphism preserving the nonzero single-defect class. -/
+theorem h1Cycle3_equiv_bool :
+    (∀ c : H1Cycle3, boolToH1Cycle3 (h1Cycle3ToBool c) = c) ∧
+    (∀ b : Bool, h1Cycle3ToBool (boolToH1Cycle3 b) = b) := by
+  constructor
+  · intro c
+    refine Quotient.inductionOn c (fun d => Quotient.sound ?_)
+    apply (cycle3CohomEq_iff _ _).mpr
+    rcases d with ⟨d0, d1, d2⟩
+    cases d0 <;> cases d1 <;> cases d2 <;> rfl
+  · intro b
+    cases b <;> rfl
+
+theorem h1Cycle3_single_defect_nonzero :
+    Quotient.mk cycle3CohomSetoid (true, false, false) ≠
+    Quotient.mk cycle3CohomSetoid (false, false, false) := by
+  intro hEq
+  have hBool := congrArg h1Cycle3ToBool hEq
+  exact Bool.noConfusion hBool
+
+end InterpretationBridges
+
+end JeremysInsanity

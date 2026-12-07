@@ -1,0 +1,107 @@
+{
+  "action": {
+    "version": 1,
+    "fixture_sha256": "06b8c4e6e40be19d6e93b216277c166188f47bd94617fc2af0f498c527d4025c",
+    "assumptions": [
+      "enumerated finite family",
+      "deterministic truthful test table",
+      "true model in family",
+      "stipulated action permissions; mandate separate",
+      "positive integer observation costs"
+    ],
+    "target": "action",
+    "budget": 1,
+    "replay": "python -m witnessed_decisions.demo",
+    "status": "certified",
+    "worst_cost": 1,
+    "tree": {
+      "test": "t1",
+      "children": {
+        "0": {
+          "models": [
+            "m1"
+          ],
+          "action": "a"
+        },
+        "1": {
+          "models": [
+            "m2",
+            "m3"
+          ],
+          "action": "c"
+        }
+      }
+    }
+  },
+  "identity": {
+    "version": 1,
+    "fixture_sha256": "06b8c4e6e40be19d6e93b216277c166188f47bd94617fc2af0f498c527d4025c",
+    "assumptions": [
+      "enumerated finite family",
+      "deterministic truthful test table",
+      "true model in family",
+      "stipulated action permissions; mandate separate",
+      "positive integer observation costs"
+    ],
+    "target": "identity",
+    "budget": 11,
+    "replay": "python -m witnessed_decisions.demo",
+    "status": "certified",
+    "worst_cost": 11,
+    "tree": {
+      "test": "t1",
+      "children": {
+        "0": {
+          "models": [
+            "m1"
+          ],
+          "action": null
+        },
+        "1": {
+          "test": "t2",
+          "children": {
+            "0": {
+              "models": [
+                "m2"
+              ],
+              "action": null
+            },
+            "1": {
+              "models": [
+                "m3"
+              ],
+              "action": null
+            }
+          }
+        }
+      }
+    }
+  },
+  "fixed_action_cost": 1,
+  "fixed_identity_cost": 11,
+  "conflict_hyperedges": [
+    [
+      "m1",
+      "m2",
+      "m3"
+    ]
+  ],
+  "no_mandate": {
+    "status": "no_action_mandate",
+    "action": "c",
+    "residual_models": [
+      "m2",
+      "m3"
+    ],
+    "spent": 1
+  },
+  "task_switch": {
+    "today_sufficient": true,
+    "tomorrow_sufficient": false,
+    "retained_receipt_repairs": true,
+    "individual_x_knows_parity": false,
+    "individual_y_knows_parity": false,
+    "joint_knows_parity": true,
+    "constant_knows_parity": false
+  }
+}
