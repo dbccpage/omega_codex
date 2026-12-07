@@ -1,0 +1,725 @@
+{
+  "schema_version": "gemini_verification_receipt.v1",
+  "authority_effect": "None",
+  "git_head": "e6fc0f17fe9a87bc4a1d83d23e41612cbd7fa954",
+  "toolchain": {
+    "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "python_version": "3.12.10"
+  },
+  "lean_check": {
+    "command": "lean -DwarningAsError=true experiments/0_u0_u1_genesis_results/0_jeremys_insanity/gemini/jeremys_insanity.lean",
+    "exit_code": 0,
+    "warnings": 0,
+    "public_theorem_count": 182,
+    "sorry_count": 0,
+    "custom_axiom_count": 0,
+    "classical_choice_count": 0,
+    "axiom_histogram": {
+      "[Quot.sound]": 2,
+      "[propext, Quot.sound]": 51,
+      "[propext]": 46,
+      "none": 83
+    },
+    "public_theorems": [
+      "JeremysInsanity.ne_of_noSameness_local",
+      "JeremysInsanity.ne_of_noSameness",
+      "JeremysInsanity.no_single_report_matches_separated_targets",
+      "JeremysInsanity.diag_zero_failure_countermodel",
+      "JeremysInsanity.triRel_refl",
+      "JeremysInsanity.triRel_symm",
+      "JeremysInsanity.non_transitive_blocks_quotient",
+      "JeremysInsanity.not_eliminable_of_obstruction",
+      "JeremysInsanity.no_static_next_predictor",
+      "JeremysInsanity.no_static_next_need_decoder",
+      "JeremysInsanity.triangle_local_edges_valid_but_no_global_2coloring",
+      "JeremysInsanity.LawfulLift.sectionLaw",
+      "JeremysInsanity.LawfulLift.embed_inj",
+      "JeremysInsanity.LawfulLift.retract_off_image_none",
+      "JeremysInsanity.LawfulLift.preservesPrior",
+      "JeremysInsanity.no_zeroCost_lift_unit_to_bool",
+      "JeremysInsanity.oracle_sum_cheat_blocked_by_zeroCost_surj",
+      "JeremysInsanity.rule1_elimination_nonvacuous",
+      "JeremysInsanity.repCompat_blocks_obstruction_resolution",
+      "JeremysInsanity.resolves_blocks_constant_report_on_bool",
+      "JeremysInsanity.eliminate_not_minimalLift",
+      "JeremysInsanity.stuck_not_resolvable",
+      "JeremysInsanity.minimalLift_rules_out_zero_cost",
+      "JeremysInsanity.minimalLift_cost_unique",
+      "JeremysInsanity.fin_pigeonhole",
+      "JeremysInsanity.bounded_capacity_forces_obstruction",
+      "JeremysInsanity.capacity_lower_bound_of_resolves",
+      "JeremysInsanity.cantor_no_surjection",
+      "JeremysInsanity.coherent_r12_inj",
+      "JeremysInsanity.coherent_r21_inj",
+      "JeremysInsanity.one_way_round_trip_not_coherent",
+      "JeremysInsanity.sharedCore_fst_inj",
+      "JeremysInsanity.sharedCore_snd_inj",
+      "JeremysInsanity.partial_coherent_non_total_example",
+      "JeremysInsanity.r12_inj_with_r21_collapse_not_coherent",
+      "JeremysInsanity.common_carrier_requires_partial_matching",
+      "JeremysInsanity.coherent_implies_partial_matching",
+      "JeremysInsanity.asymmetric_collapse_fails_partial_matching",
+      "JeremysInsanity.even_parity_code_injective_on_first_two",
+      "JeremysInsanity.path_cochain_determined_by_diff_and_offset",
+      "JeremysInsanity.validViewTag_iff_proper_coloring",
+      "JeremysInsanity.view_conflict_self_loop_blocks_all_tags",
+      "JeremysInsanity.sender_view_k2_needs_three_tags",
+      "JeremysInsanity.joint_adequate_while_each_observer_obstructed",
+      "JeremysInsanity.pairwise_coherent_triple_monodromy_fails",
+      "JeremysInsanity.triple_monodromy_forces_collapse",
+      "JeremysInsanity.triple_monodromy_no_inhabited_carrier",
+      "JeremysInsanity.empty_carrier_vacuously_commutes",
+      "JeremysInsanity.sameReportTree_blinds_strategy",
+      "JeremysInsanity.sameReportTree_iff_obsTrajectory",
+      "JeremysInsanity.strict_horizon_separation",
+      "JeremysInsanity.no_adaptive_strategy_recovers_both_complementary_bits",
+      "JeremysInsanity.compSys_resolves_single_bit_at_horizon_one",
+      "JeremysInsanity.chshTerm_pm_two",
+      "JeremysInsanity.finite_chsh_bound",
+      "JeremysInsanity.sumWeighted_chshTerm_decomp",
+      "JeremysInsanity.pr_box_no_global_distribution",
+      "JeremysInsanity.pr_box_locally_consistent",
+      "JeremysInsanity.int_pos_sub_neg",
+      "JeremysInsanity.sumInt_eq_pos_sub_neg",
+      "JeremysInsanity.sumSignedWeighted_eq_pos_sub_neg",
+      "JeremysInsanity.sumSignedWeighted_chshTerm_decomp",
+      "JeremysInsanity.pr_box_signed_negative_mass_lower_bound",
+      "JeremysInsanity.pr_box_signed_negative_mass_tight",
+      "JeremysInsanity.cycle3_coboundary_even",
+      "JeremysInsanity.cycle3_all_true_not_coboundary",
+      "JeremysInsanity.path_every_1cochain_is_coboundary",
+      "JeremysInsanity.cycle3_coboundary_iff_even",
+      "JeremysInsanity.cycle3_single_defect_not_coboundary",
+      "JeremysInsanity.epistemic_obstructed_rules_out_resolved",
+      "JeremysInsanity.coalition_sameReportTree_of_each_observer",
+      "JeremysInsanity.coalition_obstructed_if_each_observer_blind",
+      "JeremysInsanity.single_observer_obstructed_does_not_block_coalition_resolved",
+      "JeremysInsanity.Carrier.tokenPath_names",
+      "JeremysInsanity.Carrier.faithful_iff_noDrift",
+      "JeremysInsanity.Carrier.tracking_closes",
+      "JeremysInsanity.Carrier.subBundle_lifts_path",
+      "JeremysInsanity.Carrier.cover_refinement_preserves_drift",
+      "JeremysInsanity.Carrier.twisted_no_faithful_carrier",
+      "JeremysInsanity.Carrier.twisted_refinement_no_faithful_carrier",
+      "JeremysInsanity.Operational.disturb_erases",
+      "JeremysInsanity.Operational.disturb_pairwise_detectable",
+      "JeremysInsanity.Operational.disturb_strategy_collision",
+      "JeremysInsanity.Operational.disturb_no_xor_recovery",
+      "JeremysInsanity.Operational.padTree_runs",
+      "JeremysInsanity.Operational.unroll_runs",
+      "JeremysInsanity.Operational.receipt_verdict_iff",
+      "JeremysInsanity.Operational.derived_correct",
+      "JeremysInsanity.Operational.uniform_policy_iff",
+      "JeremysInsanity.Operational.limit_iff",
+      "JeremysInsanity.Operational.disturb_schedule_no_xor",
+      "JeremysInsanity.Operational.drive_bisim",
+      "JeremysInsanity.Operational.same_under_bisim",
+      "JeremysInsanity.Operational.no_call_collision",
+      "JeremysInsanity.Operational.agent_sealed_bisim",
+      "JeremysInsanity.Operational.agent_no_grant",
+      "JeremysInsanity.Operational.agent_requires_call",
+      "JeremysInsanity.Operational.agent_requires_memory",
+      "JeremysInsanity.Operational.decodeBool_encode",
+      "JeremysInsanity.Operational.idleSched_mem",
+      "JeremysInsanity.Operational.agent_access_wins",
+      "JeremysInsanity.Operational.agent_exact_boundary",
+      "JeremysInsanity.Operational.agent_replay_no_grant",
+      "JeremysInsanity.Operational.signed_pr_attains_half_scaled",
+      "JeremysInsanity.OpenInterface.runOpen_zero",
+      "JeremysInsanity.OpenInterface.runOpen_succ",
+      "JeremysInsanity.OpenInterface.same_decision_of_agree",
+      "JeremysInsanity.OpenInterface.agree_all_depths",
+      "JeremysInsanity.OpenInterface.answer_unique",
+      "JeremysInsanity.OpenInterface.persistent_inability",
+      "JeremysInsanity.OpenInterface.no_finite_certificate_of_open_alternatives",
+      "JeremysInsanity.OpenInterface.witness_sealed_blind",
+      "JeremysInsanity.OpenInterface.witness_same_prefix",
+      "JeremysInsanity.OpenInterface.witness_retrieve",
+      "JeremysInsanity.OpenInterface.witness_eventually_reads",
+      "JeremysInsanity.OpenInterface.witness_cannot_certify_exhaustion",
+      "JeremysInsanity.OpenInterface.inspect_silent",
+      "JeremysInsanity.OpenInterface.inspect_live",
+      "JeremysInsanity.OpenInterface.witness_exhaustion_by_D_iff",
+      "JeremysInsanity.CapabilityTriad.accomplish_target_without_knowing_prestate",
+      "JeremysInsanity.CapabilityTriad.know_without_certify_gap",
+      "JeremysInsanity.CapabilityTriad.obsVerifierSound_fst_iff",
+      "JeremysInsanity.CapabilityTriad.obsVerifierComplete_fst_iff",
+      "JeremysInsanity.CapabilityTriad.anchoredCheck_claim_correct",
+      "JeremysInsanity.CapabilityTriad.anchoredCheck_claim_complete",
+      "JeremysInsanity.CapabilityTriad.anchoredCheck_false_world_counterexample",
+      "JeremysInsanity.CapabilityTriad.anchoredPositiveCheck_sound",
+      "JeremysInsanity.CapabilityTriad.anchoredPositiveCheck_complete",
+      "JeremysInsanity.CapabilityTriad.anchoredPositiveCheck_rejects_false_world",
+      "JeremysInsanity.CapabilityTriad.certify_succeeds_with_anchored_witness",
+      "JeremysInsanity.CapabilityTriad.action_coupled_self_certification_blocked",
+      "JeremysInsanity.CapabilityTriad.inert_self_certification_succeeds",
+      "JeremysInsanity.Endogenous.present_arrangement_blind_to_A",
+      "JeremysInsanity.Endogenous.endogenous_self_improvement_unlocks_A",
+      "JeremysInsanity.Endogenous.structural_limit_B_survives_all_self_improvement",
+      "JeremysInsanity.Endogenous.echoRep_inv",
+      "JeremysInsanity.Endogenous.mirror_pooling_cannot_recover_handedness",
+      "JeremysInsanity.Endogenous.mirror_zero_copies_cannot_recover_person",
+      "JeremysInsanity.Endogenous.mirror_positive_copies_recover_person",
+      "JeremysInsanity.Endogenous.mirror_transverse_channel_resolves",
+      "JeremysInsanity.uncertified_unit_to_fin4_lawfulLift",
+      "JeremysInsanity.CertifiedStage.hasCapacity",
+      "JeremysInsanity.certified_unit_to_fin4_rejected_under_id_cap",
+      "JeremysInsanity.certified_fin4_resolves_at_cap4",
+      "JeremysInsanity.noBuild_cannot_acquire_bitA",
+      "JeremysInsanity.retract_forget_divergence_witness",
+      "JeremysInsanity.forget_embed_and_zeroCost_forces_repCompat",
+      "JeremysInsanity.forget_embed_and_zeroCost_blocks_obstruction_resolution",
+      "JeremysInsanity.image_restricted_forget_embed_allows_rule1_split",
+      "JeremysInsanity.resolves_not_implies_eliminable_empty",
+      "JeremysInsanity.resolves_implies_eliminable_of_roster",
+      "JeremysInsanity.resolves_implies_eliminable_of_roster_and_obstruction",
+      "JeremysInsanity.resolves_gives_sigma_image_decoder",
+      "JeremysInsanity.constant_tower_inhabits_witnessTower",
+      "JeremysInsanity.glyphTally_eq_init_plus_sum",
+      "JeremysInsanity.constant_step_not_forced",
+      "JeremysInsanity.legacy_adaptive_depth1_fails_selector",
+      "JeremysInsanity.readThenAct_depth1_recovers_selector",
+      "JeremysInsanity.embedLegacyStrategy_correct",
+      "JeremysInsanity.allBoolFns_complete",
+      "JeremysInsanity.bounded_solver_selector_solved",
+      "JeremysInsanity.bounded_solver_disturb_xor_blocked",
+      "JeremysInsanity.staticAdapter_obstructed_iff",
+      "JeremysInsanity.dynamicAdapter_obstructed_of_obstruction",
+      "JeremysInsanity.triangleGluingAdapter_locally_valid_globally_obstructed",
+      "JeremysInsanity.lookahead_beats_greedy_tie",
+      "JeremysInsanity.fin3_maximal_injective_stabilizes",
+      "JeremysInsanity.cantor_demand_driver_step",
+      "JeremysInsanity.tripleCoherent_iff_defined_and_closed",
+      "JeremysInsanity.allNone_triple_closed_not_defined",
+      "JeremysInsanity.mod3_monodromy_defined_not_closed",
+      "JeremysInsanity.pr_context_tables_normalized",
+      "JeremysInsanity.pr_context_tables_no_signalling",
+      "JeremysInsanity.pr_context_tables_correlators",
+      "JeremysInsanity.pr_box_signed_strict_half_impossible",
+      "JeremysInsanity.path3CohomEq_refl",
+      "JeremysInsanity.path3CohomEq_symm",
+      "JeremysInsanity.path3CohomEq_trans",
+      "JeremysInsanity.h1Path3_subsingleton",
+      "JeremysInsanity.cycle3CohomEq_iff",
+      "JeremysInsanity.h1Cycle3_equiv_bool",
+      "JeremysInsanity.h1Cycle3_single_defect_nonzero"
+    ],
+    "theorem_axioms": {
+      "JeremysInsanity.ne_of_noSameness_local": [],
+      "JeremysInsanity.ne_of_noSameness": [],
+      "JeremysInsanity.no_single_report_matches_separated_targets": [],
+      "JeremysInsanity.diag_zero_failure_countermodel": [],
+      "JeremysInsanity.triRel_refl": [],
+      "JeremysInsanity.triRel_symm": [],
+      "JeremysInsanity.non_transitive_blocks_quotient": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.not_eliminable_of_obstruction": [],
+      "JeremysInsanity.no_static_next_predictor": [],
+      "JeremysInsanity.no_static_next_need_decoder": [],
+      "JeremysInsanity.triangle_local_edges_valid_but_no_global_2coloring": [
+        "propext"
+      ],
+      "JeremysInsanity.LawfulLift.sectionLaw": [],
+      "JeremysInsanity.LawfulLift.embed_inj": [],
+      "JeremysInsanity.LawfulLift.retract_off_image_none": [],
+      "JeremysInsanity.LawfulLift.preservesPrior": [],
+      "JeremysInsanity.no_zeroCost_lift_unit_to_bool": [],
+      "JeremysInsanity.oracle_sum_cheat_blocked_by_zeroCost_surj": [],
+      "JeremysInsanity.rule1_elimination_nonvacuous": [],
+      "JeremysInsanity.repCompat_blocks_obstruction_resolution": [],
+      "JeremysInsanity.resolves_blocks_constant_report_on_bool": [],
+      "JeremysInsanity.eliminate_not_minimalLift": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.stuck_not_resolvable": [],
+      "JeremysInsanity.minimalLift_rules_out_zero_cost": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.minimalLift_cost_unique": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.fin_pigeonhole": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.bounded_capacity_forces_obstruction": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.capacity_lower_bound_of_resolves": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.cantor_no_surjection": [
+        "propext"
+      ],
+      "JeremysInsanity.coherent_r12_inj": [],
+      "JeremysInsanity.coherent_r21_inj": [],
+      "JeremysInsanity.one_way_round_trip_not_coherent": [],
+      "JeremysInsanity.sharedCore_fst_inj": [],
+      "JeremysInsanity.sharedCore_snd_inj": [],
+      "JeremysInsanity.partial_coherent_non_total_example": [
+        "propext"
+      ],
+      "JeremysInsanity.r12_inj_with_r21_collapse_not_coherent": [],
+      "JeremysInsanity.common_carrier_requires_partial_matching": [],
+      "JeremysInsanity.coherent_implies_partial_matching": [],
+      "JeremysInsanity.asymmetric_collapse_fails_partial_matching": [],
+      "JeremysInsanity.even_parity_code_injective_on_first_two": [
+        "propext"
+      ],
+      "JeremysInsanity.path_cochain_determined_by_diff_and_offset": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.validViewTag_iff_proper_coloring": [],
+      "JeremysInsanity.view_conflict_self_loop_blocks_all_tags": [],
+      "JeremysInsanity.sender_view_k2_needs_three_tags": [
+        "propext"
+      ],
+      "JeremysInsanity.joint_adequate_while_each_observer_obstructed": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.pairwise_coherent_triple_monodromy_fails": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.triple_monodromy_forces_collapse": [
+        "propext"
+      ],
+      "JeremysInsanity.triple_monodromy_no_inhabited_carrier": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.empty_carrier_vacuously_commutes": [],
+      "JeremysInsanity.sameReportTree_blinds_strategy": [
+        "propext"
+      ],
+      "JeremysInsanity.sameReportTree_iff_obsTrajectory": [
+        "propext"
+      ],
+      "JeremysInsanity.strict_horizon_separation": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.no_adaptive_strategy_recovers_both_complementary_bits": [
+        "propext"
+      ],
+      "JeremysInsanity.compSys_resolves_single_bit_at_horizon_one": [
+        "propext"
+      ],
+      "JeremysInsanity.chshTerm_pm_two": [],
+      "JeremysInsanity.finite_chsh_bound": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.sumWeighted_chshTerm_decomp": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.pr_box_no_global_distribution": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.pr_box_locally_consistent": [],
+      "JeremysInsanity.int_pos_sub_neg": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.sumInt_eq_pos_sub_neg": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.sumSignedWeighted_eq_pos_sub_neg": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.sumSignedWeighted_chshTerm_decomp": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.pr_box_signed_negative_mass_lower_bound": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.pr_box_signed_negative_mass_tight": [],
+      "JeremysInsanity.cycle3_coboundary_even": [
+        "propext"
+      ],
+      "JeremysInsanity.cycle3_all_true_not_coboundary": [
+        "propext"
+      ],
+      "JeremysInsanity.path_every_1cochain_is_coboundary": [
+        "propext"
+      ],
+      "JeremysInsanity.cycle3_coboundary_iff_even": [
+        "propext"
+      ],
+      "JeremysInsanity.cycle3_single_defect_not_coboundary": [
+        "propext"
+      ],
+      "JeremysInsanity.epistemic_obstructed_rules_out_resolved": [
+        "propext"
+      ],
+      "JeremysInsanity.coalition_sameReportTree_of_each_observer": [
+        "Quot.sound"
+      ],
+      "JeremysInsanity.coalition_obstructed_if_each_observer_blind": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.single_observer_obstructed_does_not_block_coalition_resolved": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.Carrier.tokenPath_names": [],
+      "JeremysInsanity.Carrier.faithful_iff_noDrift": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.Carrier.tracking_closes": [
+        "propext"
+      ],
+      "JeremysInsanity.Carrier.subBundle_lifts_path": [],
+      "JeremysInsanity.Carrier.cover_refinement_preserves_drift": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.Carrier.twisted_no_faithful_carrier": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.Carrier.twisted_refinement_no_faithful_carrier": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.Operational.disturb_erases": [],
+      "JeremysInsanity.Operational.disturb_pairwise_detectable": [],
+      "JeremysInsanity.Operational.disturb_strategy_collision": [
+        "propext"
+      ],
+      "JeremysInsanity.Operational.disturb_no_xor_recovery": [
+        "propext"
+      ],
+      "JeremysInsanity.Operational.padTree_runs": [],
+      "JeremysInsanity.Operational.unroll_runs": [
+        "propext"
+      ],
+      "JeremysInsanity.Operational.receipt_verdict_iff": [],
+      "JeremysInsanity.Operational.derived_correct": [],
+      "JeremysInsanity.Operational.uniform_policy_iff": [
+        "propext"
+      ],
+      "JeremysInsanity.Operational.limit_iff": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.Operational.disturb_schedule_no_xor": [
+        "propext"
+      ],
+      "JeremysInsanity.Operational.drive_bisim": [],
+      "JeremysInsanity.Operational.same_under_bisim": [],
+      "JeremysInsanity.Operational.no_call_collision": [
+        "propext"
+      ],
+      "JeremysInsanity.Operational.agent_sealed_bisim": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.Operational.agent_no_grant": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.Operational.agent_requires_call": [
+        "propext"
+      ],
+      "JeremysInsanity.Operational.agent_requires_memory": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.Operational.decodeBool_encode": [],
+      "JeremysInsanity.Operational.idleSched_mem": [],
+      "JeremysInsanity.Operational.agent_access_wins": [
+        "propext"
+      ],
+      "JeremysInsanity.Operational.agent_exact_boundary": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.Operational.agent_replay_no_grant": [],
+      "JeremysInsanity.Operational.signed_pr_attains_half_scaled": [],
+      "JeremysInsanity.OpenInterface.runOpen_zero": [],
+      "JeremysInsanity.OpenInterface.runOpen_succ": [],
+      "JeremysInsanity.OpenInterface.same_decision_of_agree": [
+        "propext"
+      ],
+      "JeremysInsanity.OpenInterface.agree_all_depths": [],
+      "JeremysInsanity.OpenInterface.answer_unique": [
+        "propext"
+      ],
+      "JeremysInsanity.OpenInterface.persistent_inability": [
+        "propext"
+      ],
+      "JeremysInsanity.OpenInterface.no_finite_certificate_of_open_alternatives": [
+        "propext"
+      ],
+      "JeremysInsanity.OpenInterface.witness_sealed_blind": [
+        "propext"
+      ],
+      "JeremysInsanity.OpenInterface.witness_same_prefix": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.OpenInterface.witness_retrieve": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.OpenInterface.witness_eventually_reads": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.OpenInterface.witness_cannot_certify_exhaustion": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.OpenInterface.inspect_silent": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.OpenInterface.inspect_live": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.OpenInterface.witness_exhaustion_by_D_iff": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.CapabilityTriad.accomplish_target_without_knowing_prestate": [
+        "propext"
+      ],
+      "JeremysInsanity.CapabilityTriad.know_without_certify_gap": [],
+      "JeremysInsanity.CapabilityTriad.obsVerifierSound_fst_iff": [],
+      "JeremysInsanity.CapabilityTriad.obsVerifierComplete_fst_iff": [],
+      "JeremysInsanity.CapabilityTriad.anchoredCheck_claim_correct": [
+        "propext"
+      ],
+      "JeremysInsanity.CapabilityTriad.anchoredCheck_claim_complete": [],
+      "JeremysInsanity.CapabilityTriad.anchoredCheck_false_world_counterexample": [],
+      "JeremysInsanity.CapabilityTriad.anchoredPositiveCheck_sound": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.CapabilityTriad.anchoredPositiveCheck_complete": [],
+      "JeremysInsanity.CapabilityTriad.anchoredPositiveCheck_rejects_false_world": [],
+      "JeremysInsanity.CapabilityTriad.certify_succeeds_with_anchored_witness": [
+        "propext"
+      ],
+      "JeremysInsanity.CapabilityTriad.action_coupled_self_certification_blocked": [],
+      "JeremysInsanity.CapabilityTriad.inert_self_certification_succeeds": [],
+      "JeremysInsanity.Endogenous.present_arrangement_blind_to_A": [
+        "propext"
+      ],
+      "JeremysInsanity.Endogenous.endogenous_self_improvement_unlocks_A": [],
+      "JeremysInsanity.Endogenous.structural_limit_B_survives_all_self_improvement": [
+        "propext"
+      ],
+      "JeremysInsanity.Endogenous.echoRep_inv": [],
+      "JeremysInsanity.Endogenous.mirror_pooling_cannot_recover_handedness": [],
+      "JeremysInsanity.Endogenous.mirror_zero_copies_cannot_recover_person": [
+        "Quot.sound"
+      ],
+      "JeremysInsanity.Endogenous.mirror_positive_copies_recover_person": [],
+      "JeremysInsanity.Endogenous.mirror_transverse_channel_resolves": [],
+      "JeremysInsanity.uncertified_unit_to_fin4_lawfulLift": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.CertifiedStage.hasCapacity": [],
+      "JeremysInsanity.certified_unit_to_fin4_rejected_under_id_cap": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.certified_fin4_resolves_at_cap4": [],
+      "JeremysInsanity.noBuild_cannot_acquire_bitA": [
+        "propext"
+      ],
+      "JeremysInsanity.retract_forget_divergence_witness": [],
+      "JeremysInsanity.forget_embed_and_zeroCost_forces_repCompat": [],
+      "JeremysInsanity.forget_embed_and_zeroCost_blocks_obstruction_resolution": [],
+      "JeremysInsanity.image_restricted_forget_embed_allows_rule1_split": [],
+      "JeremysInsanity.resolves_not_implies_eliminable_empty": [],
+      "JeremysInsanity.resolves_implies_eliminable_of_roster": [],
+      "JeremysInsanity.resolves_implies_eliminable_of_roster_and_obstruction": [],
+      "JeremysInsanity.resolves_gives_sigma_image_decoder": [],
+      "JeremysInsanity.constant_tower_inhabits_witnessTower": [],
+      "JeremysInsanity.glyphTally_eq_init_plus_sum": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.constant_step_not_forced": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.legacy_adaptive_depth1_fails_selector": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.readThenAct_depth1_recovers_selector": [
+        "propext"
+      ],
+      "JeremysInsanity.embedLegacyStrategy_correct": [
+        "propext"
+      ],
+      "JeremysInsanity.allBoolFns_complete": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.bounded_solver_selector_solved": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.bounded_solver_disturb_xor_blocked": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.staticAdapter_obstructed_iff": [],
+      "JeremysInsanity.dynamicAdapter_obstructed_of_obstruction": [],
+      "JeremysInsanity.triangleGluingAdapter_locally_valid_globally_obstructed": [
+        "propext"
+      ],
+      "JeremysInsanity.lookahead_beats_greedy_tie": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.fin3_maximal_injective_stabilizes": [],
+      "JeremysInsanity.cantor_demand_driver_step": [
+        "propext"
+      ],
+      "JeremysInsanity.tripleCoherent_iff_defined_and_closed": [],
+      "JeremysInsanity.allNone_triple_closed_not_defined": [],
+      "JeremysInsanity.mod3_monodromy_defined_not_closed": [
+        "propext"
+      ],
+      "JeremysInsanity.pr_context_tables_normalized": [],
+      "JeremysInsanity.pr_context_tables_no_signalling": [],
+      "JeremysInsanity.pr_context_tables_correlators": [],
+      "JeremysInsanity.pr_box_signed_strict_half_impossible": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.path3CohomEq_refl": [
+        "propext"
+      ],
+      "JeremysInsanity.path3CohomEq_symm": [
+        "propext"
+      ],
+      "JeremysInsanity.path3CohomEq_trans": [
+        "propext"
+      ],
+      "JeremysInsanity.h1Path3_subsingleton": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.cycle3CohomEq_iff": [
+        "propext"
+      ],
+      "JeremysInsanity.h1Cycle3_equiv_bool": [
+        "propext",
+        "Quot.sound"
+      ],
+      "JeremysInsanity.h1Cycle3_single_defect_nonzero": [
+        "propext"
+      ]
+    }
+  },
+  "five_controls_unittest": {
+    "command": "python.exe -B -m unittest -v test_five_controls.py",
+    "exit_code": 0,
+    "output_tail": [
+      "",
+      "----------------------------------------------------------------------",
+      "Ran 1 test in 0.001s",
+      "",
+      "OK"
+    ]
+  },
+  "markdown_lean_sync": {
+    "found_block": true,
+    "exact_match": true,
+    "embedded_lines": 3912,
+    "disk_lines": 3912
+  },
+  "dag_validation": {
+    "present": true,
+    "valid": true,
+    "node_count": 75,
+    "edge_count": 83,
+    "acyclic": true,
+    "status_counts": {
+      "constructed_and_verified": 14,
+      "documented_obstruction": 42,
+      "historical_repair": 4,
+      "narrowed_and_verified": 3,
+      "open_obligation": 6,
+      "repaired_and_verified": 5,
+      "version_boundary": 1
+    }
+  },
+  "artifacts": {
+    "CHANGELOG.md": {
+      "bytes": 35810,
+      "sha256": "09938ab6d4be2b3522c85601f2a54badd748ff91567f7474060ebdc461208b96",
+      "lines": 213
+    },
+    "compression_result.md": {
+      "bytes": 8088,
+      "sha256": "1c0546454508681f8e7bff04bb2f95c982fab97b28d75a2f1f7dae5ca12dad36",
+      "lines": 62
+    },
+    "debate_record.md": {
+      "bytes": 7846,
+      "sha256": "bf061e9f9bcddf9cc3a5ab0e21b5149ac8e89668970a0d20a22c87b005f0b33d",
+      "lines": 97
+    },
+    "genesis_obstruction_dag.json": {
+      "bytes": 242925,
+      "sha256": "d5933b22b40ecd91f7b31797d3b79479dadadc51bf2679ce7ee233664f738fe2",
+      "lines": 7529
+    },
+    "jeremys_insanity.lean": {
+      "bytes": 169490,
+      "sha256": "10314b19ed0dff054fb2bb72702b8b1ddf341f1983b91e2feadb0448db77ab3c",
+      "lines": 3912
+    },
+    "jeremys_insanity.md": {
+      "bytes": 217908,
+      "sha256": "1f0a49804cfce73541ed823bd151e51b11a743da094606398a07610dcdad8041",
+      "lines": 4187
+    },
+    "jeremys_insanity.pdf": {
+      "bytes": 1319760,
+      "sha256": "7e3ccc057a02cd80c1f847a2a79f9450f2c85179fbc8a9a4c2ec9ed0d4de9708"
+    },
+    "jeremys_insanity.tex": {
+      "bytes": 109782,
+      "sha256": "0f4cd713559c7d920a3f984bc9e2d8d5e03fded748602fb1f350458ca7cdb0a0",
+      "lines": 1902
+    },
+    "mssn_reading.md": {
+      "bytes": 6052,
+      "sha256": "43fc40f4fae9dc9e32bfdbfe2003d5d329a70930a0931d345bce84c33c8fbacd",
+      "lines": 44
+    },
+    "verify_gemini_receipt.py": {
+      "bytes": 10233,
+      "sha256": "285b60b382bdb052e5e08b78befae3824653fe283f0eb9de6007808ebd892e87",
+      "lines": 273
+    }
+  }
+}

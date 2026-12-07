@@ -78,3 +78,20 @@ p1 states the forcing claim, the countermodel `H`, and the repair that lowers th
 q3 states the three checks, the countermodel at `3/4`, and the repair that keeps the four sentences OPEN.
 
 The `2/3` coefficient bound stays OPEN. `HeightLe` transport stays OPEN. The exchange produced no new score. Status of the Text C identification: REFUTED.
+
+---
+
+## Provenance Addendum (`2026-12-06` — O073 Traceability)
+
+Preserving lines 1–80 above verbatim as the original debate summary, this addendum maps each proposal ID to its concrete proposition and records unavailable legacy aliases honestly:
+
+| Proposal ID | Concrete Claim / Target Reference | Mathematical Verdict | Arbiter Line | Unavailable / Legacy Alias Note |
+| --- | --- | --- | --- | --- |
+| `p1` | Symmetry of `F(s)=(4s-1)(4s-3)` forces a zero on `Re(s)=1/2` + kernel compression claim | Forcing claim `REFUTED` by `F(1/4)=F(3/4)=0, F(1/2)=-1`; `H(s)=(2s-1)^2` shows one nonzero sample is insufficient | `repair` (`5` rounds) | — |
+| `p2` | Rational charge biconditional `k·ΣB ≤ E` (`UnequalLiftProduct`) and `<2,3>` non-unique factorization (`6=2+2+2=3+3`) | Rational arithmetic `PROVED`; "<2,3> irreducibility gives UFD" `REFUTED`; `HeightLe` transport stays `OPEN` | `accept` (`4` rounds) | — |
+| `p3` | `N`-copy / E8 dimension sharpens `star_inequality` and bare `B(s)` satisfies `s ↔ 4-s` | No improvement (`D.m` cancels); bare `B(s)` symmetry `REFUTED` | `return-to-start` (`5` rounds) | — |
+| `q1` | Completed `Φ(s) = R(s)Λ₀(s)Λ₀(s-3)` satisfies `Φ(s)=Φ(4-s)` using classical `Λ₀` functional equation, vs. bare `B(s)` failure | `Φ(s)=Φ(4-s)` derived analytically from classical `Λ₀`/`Γ` identities; `B(6)-B(-2) ≠ 0` | `accept` (`4` rounds) | — |
+| `Frontier` | Claim equating finite checks / notes with an argument closing the 4 GRH targets | Identification `REFUTED`; the 4 targets stay `OPEN` | `return-to-start` (`3` rounds) | `Text B` (line 55) is an undefined legacy alias from the external exchange; underlying transcript is unavailable in this repository |
+| `q3` | Polynomial check, `6`, and report pair do not uniformly refute the 4 targets (`1/4` vs. `1/2`, `F(3/4)=0`) | Non-closure holds for those checks only; the 4 targets stay `OPEN` | `repair` (`3` rounds) | — |
+| `q2` | Unadvanced draft on an integer pair sum | Not evaluated (`0` rounds, no counterproposal) | None | Not one of the five controls |
+| `Cycles` | Summary of `p1`, `q3`, and remaining open items (`2/3` bound, `HeightLe`) | Identification of `Text C` with a closing argument `REFUTED` | Summary section | `Text C` (line 80) is an undefined legacy alias from the external exchange; underlying transcript is unavailable in this repository |
