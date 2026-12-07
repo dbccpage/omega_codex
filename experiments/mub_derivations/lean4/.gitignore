@@ -1,5 +1,4 @@
 .lake/
-/lake-manifest.json
 build/
 *.olean
 *.ilean

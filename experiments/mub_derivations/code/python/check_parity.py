@@ -20,7 +20,12 @@ import reference
 RETIRED_REPORTS = COLLECTION / "evidence/rust-replacement-parity.json"
 CLASSIFICATION_EVIDENCE = COLLECTION / "evidence/classification"
 CLASSIFICATION_INPUTS = ("balls.tsv", "fourier-shell.json", "seed-summary.json", "jaswal-assembly-lists.zip")
-CIRCLE_CERTIFICATE = COLLECTION / "lean4/MUB/v_eq_iu_compact_cover.json"
+_FLAT_CIRCLE_CERTIFICATE = COLLECTION / "lean4/v_eq_iu_compact_cover.json"
+CIRCLE_CERTIFICATE = (
+    _FLAT_CIRCLE_CERTIFICATE
+    if _FLAT_CIRCLE_CERTIFICATE.is_file()
+    else COLLECTION / "lean4/MUB/v_eq_iu_compact_cover.json"
+)
 QUATERNIONIC_ARCHIVES = {"fixed-pair": "fixed-pair-v1.4.zip", "regular": "quaternionic-regular.zip"}
 
 
@@ -68,13 +73,17 @@ def check_geometry():
     commands = {}
     for home in available_homes():
         if home == "canonical":
-            manifest, variable = CANONICAL, "MUB_CT_GEOMETRY_BIN"
+            manifest, package, variable = CANONICAL, "omega_mub", "MUB_CT_GEOMETRY_BIN"
         else:
-            manifest, variable = COLLECTION / "code/Cargo.toml", "MUB_STANDALONE_CT_GEOMETRY_BIN"
+            manifest, package, variable = (
+                COLLECTION / "code/Cargo.toml",
+                "omega_mub_math",
+                "MUB_STANDALONE_CT_GEOMETRY_BIN",
+            )
         binary = os.environ.get(variable)
         commands[home] = [binary] if binary else [
             "cargo", "run", "--quiet", "--locked", "--offline", "--manifest-path",
-            str(manifest), "-p", "omega_mub_math", "--bin", "ct_seed_geometry",
+            str(manifest), "-p", package, "--bin", "ct_seed_geometry",
         ]
     packet = geometry.read_packet()
     origin = [0]*4

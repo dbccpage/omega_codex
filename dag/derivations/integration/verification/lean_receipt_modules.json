@@ -9094,8 +9094,8 @@
         "propext"
       ],
       "imports": [
-        "DitaTorus.Cover",
-        "DitaTorus.Seeds"
+        "DitaTorus_Cover",
+        "DitaTorus_Seeds"
       ],
       "receipt": "dag/derivations/integration/dita_torus_replay/DitaTorus.relocated.json"
     },

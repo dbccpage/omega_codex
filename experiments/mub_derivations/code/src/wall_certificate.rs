@@ -21,8 +21,8 @@ use num_bigint::{BigInt, Sign};
 use num_rational::BigRational;
 use num_traits::{One, Signed, ToPrimitive, Zero};
 
-use crate::exact::cyclotomic::rq;
-use crate::exact::f4::{Cf4, F4, F4_MULT};
+use crate::omega_comparison::exact::cyclotomic::rq;
+use crate::omega_comparison::exact::f4::{Cf4, F4, F4_MULT};
 
 /// Dimension of the lift / the certificate matrix Q.
 pub const N_LIFT: usize = 441;
@@ -1122,7 +1122,7 @@ mod tests {
     #[test]
     #[ignore = "loads the real ~86MB Q; place it in public-export/evidence/ or run the CLI against research/published"]
     fn real_d6_certificate() {
-        let evdir = std::path::Path::new(concat!(env!("CARGO_MANIFEST_DIR"), "/../../..")).join("kits/isolated-wall/evidence");
+        let evdir = experiments_root().join("kits/isolated-wall/evidence");
         let present = evdir.join("global-wall-certificate-Q-exact.json").exists()
             || evdir
                 .join("global-wall-certificate-Q-exact.json.gz")
@@ -1134,4 +1134,21 @@ mod tests {
         let v = verify_global_certificate(&evdir).expect("real d6 certificate verifies");
         assert_eq!(v.det_prime % 120, 119);
     }
+}
+
+#[cfg(test)]
+fn experiments_root() -> std::path::PathBuf {
+    let manifest_dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    if let Some(parent) = manifest_dir.parent() {
+        if parent.join("kits").is_dir() || parent.join("evidence").is_dir() {
+            return parent.to_path_buf();
+        }
+    }
+    for ancestor in manifest_dir.ancestors() {
+        let candidate = ancestor.join("experiments/mub_derivations");
+        if candidate.join("kits").is_dir() || candidate.join("evidence").is_dir() {
+            return candidate;
+        }
+    }
+    manifest_dir.to_path_buf()
 }

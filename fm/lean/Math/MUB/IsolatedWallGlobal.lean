@@ -7,8 +7,8 @@ import Mathlib.Analysis.Matrix.Spectrum
 import Mathlib.LinearAlgebra.Matrix.Gershgorin
 import Mathlib.LinearAlgebra.Matrix.Trace
 import Mathlib.LinearAlgebra.Matrix.NonsingularInverse
-import MUB.IsolatedWall
-import MUB.RankLift
+import IsolatedWall
+import RankLift
 
 /-!
 # Canonical Isolated Triple `T₀`, Pure-State Attainment, Mixed-State Obstruction & SOS Bridge

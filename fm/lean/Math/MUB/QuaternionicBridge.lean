@@ -1,4 +1,4 @@
-import MUB.RaysAndCharts
+import RaysAndCharts
 import Mathlib.Analysis.Complex.Basic
 import Mathlib.Analysis.Normed.Operator.NormedSpace
 import Mathlib.Data.Complex.BigOperators

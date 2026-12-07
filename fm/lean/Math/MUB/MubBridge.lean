@@ -1,6 +1,6 @@
 import Mathlib.Analysis.InnerProductSpace.Basic
 import Mathlib.Algebra.Quaternion
-import MUB.IsolatedWall
+import IsolatedWall
 
 /-!
 Smoke-test module for `MUBFullBridge`, verifying that Mathlib prebuilt `.olean`s

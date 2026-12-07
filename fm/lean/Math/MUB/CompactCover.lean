@@ -1,6 +1,6 @@
-import MUB.CompactCoverData
-import MUB.CompactCoverGluing
-import MUB.QuaternionicBridge
+import CompactCoverData
+import CompactCoverGluing
+import QuaternionicBridge
 
 /-!
 # Gluing the equal-sign circle certificate

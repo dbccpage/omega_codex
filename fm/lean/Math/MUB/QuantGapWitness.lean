@@ -1,8 +1,8 @@
-import MUB.IntervalSoundness
-import MUB.GlobalGapWitness
-import MUB.QuantGapReduction
-import MUB.QuantGapTriples
-import MUB.QuantGapHeight
+import IntervalSoundness
+import GlobalGapWitness
+import QuantGapReduction
+import QuantGapTriples
+import QuantGapHeight
 
 /-!
 # MUB.QuantGapWitness (`Q6-BOUND`, `Q6-WITNESS`)

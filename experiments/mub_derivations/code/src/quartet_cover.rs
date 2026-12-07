@@ -375,11 +375,28 @@ pub fn union_closes_u6(_ledger: &IndexLedger) -> bool {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use std::path::PathBuf;
 
     fn evidence_file(name: &str) -> String {
-        let path = PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-            .join("../../../../../experiments/product_paper_ripper/mub6_classification/evidence");
+        let manifest_dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+        let standalone = manifest_dir
+            .parent()
+            .map(|p| p.join("evidence/classification"));
+        let path = match standalone {
+            Some(dir) if dir.join(name).is_file() => dir,
+            _ => manifest_dir
+                .ancestors()
+                .find_map(|p| {
+                    let c = p.join("experiments/mub_derivations/evidence/classification");
+                    c.join(name).is_file().then_some(c)
+                })
+                .unwrap_or_else(|| {
+                    manifest_dir
+                        .ancestors()
+                        .find(|p| p.join("experiments/product_paper_ripper").is_dir())
+                        .expect("repo root")
+                        .join("experiments/product_paper_ripper/mub6_classification/evidence")
+                }),
+        };
         let file = path.join(name);
         std::fs::read_to_string(&file)
             .unwrap_or_else(|err| panic!("read {}: {err}", file.display()))
