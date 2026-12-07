@@ -7,11 +7,11 @@ This is a reading line over the folder's relative-state route. It is separate fr
 
 ## Start
 
-The shared U0 comparison is the pair of maps D: X → X → R and Z: R → Prop in [virtual work from primitive difference](../virtual_work_from_difference.md). N(x, y) := Z(D(x, y)) is the zero test. A mark and that zero test do not, in this folder, produce complex amplitudes, the exponent 2, a tensor product, or a partial trace.
+The shared U0 comparison is the pair of maps D: X → X → R and Z: R → Prop in [virtual work from primitive difference](../ana_001_to_dynamics/virtual_work_from_difference.md). N(x, y) := Z(D(x, y)) is the zero test. A mark and that zero test do not, in this folder, produce complex amplitudes, the exponent 2, a tensor product, or a partial trace.
 
-The Everett notes start once those structures are imported. [everett_from_weights_math_only.md](../everett/everett_from_weights_math_only.md) labels complex amplitudes, the exponent 2, unitary mixing, the tensor product, the partial trace, and the prediction map's trace rule as imports. The folder statement of the bound is in [the package README](../README.md) and is repeated below. The route that the notes do trace is weights, then amplitudes, then records, then relative states, and then the question whether worlds are required.
+The Everett notes start once those structures are imported. [everett_from_weights_math_only.md](../ana_001_to_everettian_qm/everett_from_weights_math_only.md) labels complex amplitudes, the exponent 2, unitary mixing, the tensor product, the partial trace, and the prediction map's trace rule as imports. The folder statement of the bound is in [the package README](../archive/README.md) and is repeated below. The route that the notes do trace is weights, then amplitudes, then records, then relative states, and then the question whether worlds are required.
 
-The two-route reading is the one in [the Everett folder README](../everett/README.md): two routes, one exit, and a record. Each strip is a fresh run of the same two-route experiment. An unread path record suppresses interference at the exit. In an ideal reversible experiment, controlling every record permits a joint test that reveals the coherence again. Loss of contrast in the exit counts alone has several possible causes.
+The two-route reading is the one in [the Everett folder README](../ana_001_to_everettian_qm/README.md): two routes, one exit, and a record. Each strip is a fresh run of the same two-route experiment. An unread path record suppresses interference at the exit. In an ideal reversible experiment, controlling every record permits a joint test that reveals the coherence again. Loss of contrast in the exit counts alone has several possible causes.
 
 ## Steps
 
@@ -25,7 +25,7 @@ The two-route reading is the one in [the Everett folder README](../everett/READM
 
 5. Refinement preserves the parent weight. Branch counting reproduces the Born weights exactly when a finite equal-weight fine-graining exists, which the note gives for rational weights and refuses for the exhibited irrational pair ((5 + √5) / 10, (5 − √5) / 10). The note says this blocks naive branch counting and does not refute Everett. The decomposition into terms is not canonical: the same vector is Σ |i⟩|i⟩ / √2 in the computational basis and in the |±⟩ basis. Record orthogonality is what the note uses to pick terms, and it is stated as approximate.
 
-6. Worlds. Let W be the predicate that every term c_i |i⟩ |E_i⟩ |O_i⟩ with c_i ≠ 0 is an actual world. The note's prediction map Pred sends a state, a unitary, and a measurement to the trace probabilities. W is not an argument of Pred, so adjoining W and adjoining its negation leave Pred unchanged. That is a statement about the formula. Worlds are not needed and not excluded. The note's own negative list matches that verdict: no refutation of W, no proof that W is the only consistent reading, no derivation of the branch measure from branch structure, and no exact preferred basis. [where_to_contest_multiverse_realism.md](../everett/where_to_contest_multiverse_realism.md) says you can decline the reading and you cannot refute it: the world-predicate is not an argument of the trace, and relabelling the terms as worlds adds no prediction. The audit sentence in [everett_draft_audit.md](../everett/everett_draft_audit.md) is the same verdict: collapse is not needed for the predictions; worlds are not needed and not excluded.
+6. Worlds. Let W be the predicate that every term c_i |i⟩ |E_i⟩ |O_i⟩ with c_i ≠ 0 is an actual world. The note's prediction map Pred sends a state, a unitary, and a measurement to the trace probabilities. W is not an argument of Pred, so adjoining W and adjoining its negation leave Pred unchanged. That is a statement about the formula. Worlds are not needed and not excluded. The note's own negative list matches that verdict: no refutation of W, no proof that W is the only consistent reading, no derivation of the branch measure from branch structure, and no exact preferred basis. [where_to_contest_multiverse_realism.md](../ana_001_to_everettian_qm/where_to_contest_multiverse_realism.md) says you can decline the reading and you cannot refute it: the world-predicate is not an argument of the trace, and relabelling the terms as worlds adds no prediction. The audit sentence in [everett_draft_audit.md](../ana_001_to_everettian_qm/everett_draft_audit.md) is the same verdict: collapse is not needed for the predictions; worlds are not needed and not excluded.
 
 ## Terms
 
@@ -37,7 +37,7 @@ Agent-level notions are not arguments of Pred. The note gives them the same stat
 
 ## Checked and paper
 
-Rows tagged derived in the Everett note are numerically checked by [check_everett.py](../everett/check_everett.py), as that note's header states. The unequal-weight fringe scan, the weighted trace distance, and the rational unitary dilation of the dephasing channel are in [test_measurement_boundaries.py](../everett/test_measurement_boundaries.py). The Everett README points at the native Rust checks in [measurement.rs](../../../code/rust/tests/tfqm_everett/measurement.rs). This program does not rerun those checks.
+Rows tagged derived in the Everett note are numerically checked by [check_everett.py](../ana_001_to_everettian_qm/check_everett.py), as that note's header states. The unequal-weight fringe scan, the weighted trace distance, and the rational unitary dilation of the dephasing channel are in [test_measurement_boundaries.py](../ana_001_to_everettian_qm/test_measurement_boundaries.py). The Everett README points at the native Rust checks in [measurement.rs](../../../code/rust/tests/tfqm_everett/measurement.rs). This program does not rerun those checks.
 
 The reduced-state formula is a written derivation in the note under the imported tensor and partial-trace structure. The note says the DAG node for that contact is computationally checked, and that its Lean item is a literal identity, so the note does not label the general formula as a kernel theorem. Kernel names in the note's evidence table belong to the repositories that note cites. They are not rerun here.
 
@@ -47,17 +47,17 @@ The worlds sentence is a statement about the formula of Pred, which the note tag
 
 This program does not derive Born probabilities, Everett's interpretation, Bell correlations, or physical laws from marks alone.
 
-The relative-state route is what the folder provides. Marks alone do not derive Everett's interpretation. Worlds are not needed and not excluded, and this program does not close either side. The historical sentence in [start_here.md](../start_here.md) stays in place. This program is new text beside that package.
+The relative-state route is what the folder provides. Marks alone do not derive Everett's interpretation. Worlds are not needed and not excluded, and this program does not close either side. The historical sentence in [start_here.md](../archive/start_here.md) stays in place. This program is new text beside that package.
 
 The double-slit account, including the three non-establishments for that experiment, is the separate double-slit program.
 
 ## Sources
 
-- [virtual_work_from_difference.md](../virtual_work_from_difference.md), U0 comparison
-- [everett/README.md](../everett/README.md), two-route records
-- [everett_from_weights_math_only.md](../everett/everett_from_weights_math_only.md), §§0–7
-- [everett_draft_audit.md](../everett/everett_draft_audit.md), worlds verdict
-- [where_to_contest_multiverse_realism.md](../everett/where_to_contest_multiverse_realism.md)
-- [check_everett.py](../everett/check_everett.py)
-- [test_measurement_boundaries.py](../everett/test_measurement_boundaries.py)
+- [virtual_work_from_difference.md](../ana_001_to_dynamics/virtual_work_from_difference.md), U0 comparison
+- [everett/README.md](../ana_001_to_everettian_qm/README.md), two-route records
+- [everett_from_weights_math_only.md](../ana_001_to_everettian_qm/everett_from_weights_math_only.md), §§0–7
+- [everett_draft_audit.md](../ana_001_to_everettian_qm/everett_draft_audit.md), worlds verdict
+- [where_to_contest_multiverse_realism.md](../ana_001_to_everettian_qm/where_to_contest_multiverse_realism.md)
+- [check_everett.py](../ana_001_to_everettian_qm/check_everett.py)
+- [test_measurement_boundaries.py](../ana_001_to_everettian_qm/test_measurement_boundaries.py)
 - [measurement.rs](../../../code/rust/tests/tfqm_everett/measurement.rs)

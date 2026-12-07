@@ -17,6 +17,7 @@ BOUND = (
 )
 
 REQUIRED_PROGRAMS = (
+    "continuum",
     "hamilton-jacobi",
     "everettian-qm",
     "double-slit",
@@ -37,7 +38,8 @@ def repo_root(start: Path) -> Path:
             candidate
             / "experiments"
             / "hamilton_noether_sources"
-            / "virtual_work_from_difference.md"
+            / "programs"
+            / "check_programs.py"
         )
         if marker.is_file():
             return candidate
@@ -137,6 +139,28 @@ def check_common(text: str, messages: list[str], label: str) -> None:
     bound_body = section(text, "Bound") or ""
     if BOUND not in bound_body:
         fail(messages, f"{label}: Bound section lacks the package non-derivation sentence")
+
+
+def check_continuum(text: str, messages: list[str]) -> None:
+    lowered = text.lower()
+    if "2^n" not in lowered or "inverse-of-three" not in lowered:
+        fail(messages, "continuum: dyadic orders or inverse-of-three counterthread is absent")
+    if "nested" not in lowered or "r^{-1}(\\{t\\})" not in compact(text):
+        fail(messages, "continuum: nested reading fibres identity is absent")
+    if "pontryagin" not in lowered or "discrete" not in lowered or "circle" not in lowered:
+        fail(messages, "continuum: Pontryagin discrete-versus-circle topology choice is absent")
+    if "pc-1" not in lowered or "1/(6n^2)" not in compact(lowered):
+        fail(messages, "continuum: PC-1 or sharp square-readout budget is absent")
+    if "circle_haar.lean" not in text or "owe-48" not in lowered:
+        fail(messages, "continuum: circle_haar.lean or OWE-48 boundary is absent")
+    if "meron_source_response.py" not in text or "meron_wilsonian_bridge.py" not in text:
+        fail(messages, "continuum: meron bridge scripts are absent")
+    if "owe-10" not in lowered or "remains open" not in lowered:
+        fail(messages, "continuum: OWE-10 open realization status is absent")
+    if claims_continuous_is_lean_checked(text):
+        fail(messages, "continuum: continuous results are reported as Lean-checked")
+    if section(text, "Counterexamples") is None:
+        fail(messages, "continuum: missing Counterexamples section")
 
 
 def check_hamilton_jacobi(text: str, messages: list[str]) -> None:
@@ -294,7 +318,7 @@ def main(argv: list[str]) -> int:
     root = repo_root(here)
     found, messages = load_programs(here)
     link_rows: list[tuple[str, str, str, str]] = []
-    readme = root / "experiments" / "hamilton_noether_sources" / "README.md"
+    readme = root / "experiments" / "hamilton_noether_sources" / "archive" / "README.md"
     if not readme.is_file() or BOUND not in read_text(readme):
         fail(messages, "folder README does not state the package bound")
     for program_id, (path, role, text) in sorted(found.items()):
@@ -308,7 +332,9 @@ def main(argv: list[str]) -> int:
         link_rows.extend(resolve_links(path, text, root))
         if program_id in REQUIRED_PROGRAMS and role != "program":
             fail(messages, f"{program_id} is not a program")
-        if program_id == "hamilton-jacobi" and role == "program":
+        if program_id == "continuum" and role == "program":
+            check_continuum(text, messages)
+        elif program_id == "hamilton-jacobi" and role == "program":
             check_hamilton_jacobi(text, messages)
         elif program_id == "everettian-qm" and role == "program":
             check_everett(text, messages)
@@ -341,6 +367,14 @@ def main(argv: list[str]) -> int:
         "PROGRAM_SET: " + " ".join(found_ids),
         "ROLES: " + " ".join(f"{program_id}={roles[program_id]}" for program_id in found_ids),
         "BOUND_VERDICT: " + ("pass" if passed else "fail"),
+        "CONTINUUM: "
+        + (
+            "pass dyadic-and-inverse-of-three=present nested-fibres=present "
+            "pontryagin-topologies=present pc1-and-square-budget=present "
+            "circle-haar-and-owe48=present meron-bridges=present owe10-open=present"
+            if passed
+            else "fail"
+        ),
         "HAMILTON_JACOBI: "
         + (
             "pass finite-append=present continuous-endpoint=present "

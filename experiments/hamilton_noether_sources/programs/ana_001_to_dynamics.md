@@ -7,7 +7,7 @@ This is a reading line over the folder as it stands. It follows virtual work int
 
 ## Start
 
-The U0 comparison in [virtual work from primitive difference](../virtual_work_from_difference.md) is two maps, D: X → X → R and Z: R → Prop. N(x, y) := Z(D(x, y)) tests whether a comparison registers as zero. Virtual work specifies, in addition, what varies, what is held fixed, and how a variation gives a signed scalar response. With those terms exposed, the note derives the discrete momentum equation and the Euler–Lagrange and Hamilton equations. The picture sequence in [math sheet v5](../math_sheet_v5.md) then supplies area-preserving Hamiltonian motion and one Noether example.
+The U0 comparison in [virtual work from primitive difference](../ana_001_to_dynamics/virtual_work_from_difference.md) is two maps, D: X → X → R and Z: R → Prop. N(x, y) := Z(D(x, y)) tests whether a comparison registers as zero. Virtual work specifies, in addition, what varies, what is held fixed, and how a variation gives a signed scalar response. With those terms exposed, the note derives the discrete momentum equation and the Euler–Lagrange and Hamilton equations. The picture sequence in [math sheet v5](../ana_001_to_dynamics/math_sheet_v5.md) then supplies area-preserving Hamiltonian motion and one Noether example.
 
 ## Steps
 
@@ -35,7 +35,7 @@ $$
 
 The boundary term vanishes. Stationarity for every compactly supported interior variation is the Euler–Lagrange equation \dot p = L_q. A separately supplied force covector f gives the Lagrange–d'Alembert condition and \dot p = L_q + f. For f = 0, on a local smooth branch v = v(t, q, p) of p = L_v, H = p · v − L satisfies \dot q = H_p and \dot p = -H_q. Along such a solution \dot H = H_t, so the chosen H is conserved when H_t = 0.
 
-4. Picture-sheet Hamiltonian motion ([math sheet v5](../math_sheet_v5.md), rows 6 and 7). Supply a state plane with conjugate coordinates q, p and area ω = dq ∧ dp. For a time-independent C^1 vector field X = (u, v) whose local flow preserves every small oriented area, ∂_q u + ∂_p v = 0, so α = u dp − v dq is closed. On a simply connected patch, α = dH gives q̇ = H_p and ṗ = −H_q. H is local and unique up to a constant. The sampled shears illustrate the hypothesis. Row 7 chooses H = (q² + p²) / 2, hence q̇ = p and ṗ = −q, with the displayed rotation q(t) = q_0 cos t + p_0 sin t, p(t) = p_0 cos t − q_0 sin t. Smaller snapshots alone do not prove continuity or select a generator.
+4. Picture-sheet Hamiltonian motion ([math sheet v5](../ana_001_to_dynamics/math_sheet_v5.md), rows 6 and 7). Supply a state plane with conjugate coordinates q, p and area ω = dq ∧ dp. For a time-independent C^1 vector field X = (u, v) whose local flow preserves every small oriented area, ∂_q u + ∂_p v = 0, so α = u dp − v dq is closed. On a simply connected patch, α = dH gives q̇ = H_p and ṗ = −H_q. H is local and unique up to a constant. The sampled shears illustrate the hypothesis. Row 7 chooses H = (q² + p²) / 2, hence q̇ = p and ṗ = −q, with the displayed rotation q(t) = q_0 cos t + p_0 sin t, p(t) = p_0 cos t − q_0 sin t. Smaller snapshots alone do not prove continuity or select a generator.
 
 5. Noether example (rows 8 and 9). Switch to H = p^{2}/2, with Φ_t(q, p) = (q + tp, p). Translations T_a(q, p) = (q + a, p) preserve ω and H and commute with Φ_t. Both orderings in the sheet start at (2, 0.65), use a = 1.5 and t = 1, and end at (4.15, 0.65). Translation pairs with ω to give dp, so its charge is p, and ṗ = −H_q = 0. For S = ∫(p q̇ − H) dt, independent interior variations with δq = 0 at the endpoints give Hamilton's equations. Constant translations preserve S and map endpoint data to translated data. Noether conservation holds on stationary trajectories.
 
@@ -65,10 +65,10 @@ This program refuses the identification of this motion with the algebraic genera
 
 This program does not derive Born probabilities, Everett's interpretation, Bell correlations, or physical laws from marks alone.
 
-That sentence is the package bound in [the folder README](../README.md). The sheet states the same limit in its own words: the sheets do not derive the Born rule, Everett, Bell, a unique Hilbert geometry, or physical laws. The historical sentence in [start_here.md](../start_here.md) stays in place. This program is new text beside that package.
+That sentence is the package bound in [the folder README](../archive/README.md). The sheet states the same limit in its own words: the sheets do not derive the Born rule, Everett, Bell, a unique Hilbert geometry, or physical laws. The historical sentence in [start_here.md](../archive/start_here.md) stays in place. This program is new text beside that package.
 
 ## Sources
 
-- [virtual_work_from_difference.md](../virtual_work_from_difference.md), §§1, 2, and 4
-- [math_sheet_v5.md](../math_sheet_v5.md), rows 6–9 and the separate algebraic route
+- [virtual_work_from_difference.md](../ana_001_to_dynamics/virtual_work_from_difference.md), §§1, 2, and 4
+- [math_sheet_v5.md](../ana_001_to_dynamics/math_sheet_v5.md), rows 6–9 and the separate algebraic route
 - [VirtualWork.lean](../../../fm/lean/Math/MathematicalPhysics/VirtualWork.lean), cited finite checks

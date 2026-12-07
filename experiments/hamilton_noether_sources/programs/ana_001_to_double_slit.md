@@ -7,9 +7,9 @@ This is a reading line over the folder's double-slit notes. It is separate from 
 
 ## Start
 
-The shared U0 comparison is the pair of maps D: X → X → R and Z: R → Prop in [virtual work from primitive difference](../virtual_work_from_difference.md). N(x, y) := Z(D(x, y)) is the zero test. The double-slit notes do not derive the screen rule from that pair.
+The shared U0 comparison is the pair of maps D: X → X → R and Z: R → Prop in [virtual work from primitive difference](../ana_001_to_dynamics/virtual_work_from_difference.md). N(x, y) := Z(D(x, y)) is the zero test. The double-slit notes do not derive the screen rule from that pair.
 
-[The research receipt](../everett/double_slit_research_receipt.md) states the imports the public note relies on: complex amplitudes, the squared-size rule, the tensor-product combined state, and the partial trace. The receipt's residual obligation is that the paper can report what that formalism predicts and cannot claim that any of it follows from primitive difference. No audited source in the receipt bridges a report-fiber criterion to physical decoherence, so the public note keeps that idea as plain-language bookkeeping.
+[The research receipt](../ana_001_to_double_slit/double_slit_research_receipt.md) states the imports the public note relies on: complex amplitudes, the squared-size rule, the tensor-product combined state, and the partial trace. The receipt's residual obligation is that the paper can report what that formalism predicts and cannot claim that any of it follows from primitive difference. No audited source in the receipt bridges a report-fiber criterion to physical decoherence, so the public note keeps that idea as plain-language bookkeeping.
 
 ## Steps
 
@@ -57,7 +57,7 @@ The (1, 1) versus (1, −1) comparison uses the public note's own reading of tha
 
 ## Checked and paper
 
-[check_math.py](../everett/check_math.py) is the receipt's numerical verification of the equations in the public note. [test_measurement_boundaries.py](../everett/test_measurement_boundaries.py) checks unequal-weight visibility, an exact rational unitary dilation of dephasing, and coherent reversal of distributed records. The receipt and the Everett README both say these are computational checks, not new Lean proofs and not experimental evidence for collapse. Equal record overlap alone does not fix visibility without the path weights. This program does not rerun those scripts.
+[check_math.py](../ana_001_to_double_slit/check_math.py) is the receipt's numerical verification of the equations in the public note. [test_measurement_boundaries.py](../ana_001_to_everettian_qm/test_measurement_boundaries.py) checks unequal-weight visibility, an exact rational unitary dilation of dephasing, and coherent reversal of distributed records. The receipt and the Everett README both say these are computational checks, not new Lean proofs and not experimental evidence for collapse. Equal record overlap alone does not fix visibility without the path weights. This program does not rerun those scripts.
 
 The overlap formula is presented in the public note as standard quantum mechanics, with the physics citations listed there. The receipt says the reduced-state formula has written conditional proofs and no general Lean statement in the audited sources.
 
@@ -65,13 +65,13 @@ The overlap formula is presented in the public note as standard quantum mechanic
 
 This program does not derive Born probabilities, Everett's interpretation, Bell correlations, or physical laws from marks alone.
 
-The public note's three non-establishments stand: consciousness, simulation, and many worlds. The relative-state program is the separate line for Everett's reading of records. The historical sentence in [start_here.md](../start_here.md) stays in place. This program is new text beside that package.
+The public note's three non-establishments stand: consciousness, simulation, and many worlds. The relative-state program is the separate line for Everett's reading of records. The historical sentence in [start_here.md](../archive/start_here.md) stays in place. This program is new text beside that package.
 
 ## Sources
 
-- [virtual_work_from_difference.md](../virtual_work_from_difference.md), U0 comparison
-- [double_slit_measurement_and_interpretation.md](../everett/double_slit_measurement_and_interpretation.md)
-- [double_slit_research_receipt.md](../everett/double_slit_research_receipt.md)
-- [everett/README.md](../everett/README.md), status of the computational checks
-- [check_math.py](../everett/check_math.py)
-- [test_measurement_boundaries.py](../everett/test_measurement_boundaries.py)
+- [virtual_work_from_difference.md](../ana_001_to_dynamics/virtual_work_from_difference.md), U0 comparison
+- [double_slit_measurement_and_interpretation.md](../ana_001_to_double_slit/double_slit_measurement_and_interpretation.md)
+- [double_slit_research_receipt.md](../ana_001_to_double_slit/double_slit_research_receipt.md)
+- [everett/README.md](../ana_001_to_everettian_qm/README.md), status of the computational checks
+- [check_math.py](../ana_001_to_double_slit/check_math.py)
+- [test_measurement_boundaries.py](../ana_001_to_everettian_qm/test_measurement_boundaries.py)
