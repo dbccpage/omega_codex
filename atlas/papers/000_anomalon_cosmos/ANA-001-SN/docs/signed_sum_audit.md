@@ -66,7 +66,9 @@ For the discretely centered sum $S(u)=\sum_{n\ge1}(\Lambda(n)-1)n^{-1/2}G(u-\log
 $$
 0\le A_N+T_N=O(1),\qquad T_N=-A_N+O(1).
 $$
-This gives a uniform **upper** bound for $T_N$. For each fixed $0<\delta<1/2$, remove the short shifts $h\le H_N=\lfloor e^{(1-2\delta)N}/(1+N)^2\rfloor$ and the far tail $h>L_N=e^{N+20\sqrt N}$. Their absolute costs are $O(e^{(1-2\delta)N})$ and $O(e^{-2N})$. Subtracting them proves $\sum_{H_N<h\le L_N} T_N(h)\le C_\delta e^{(1-2\delta)N}$ for every sufficiently large $N$. [Window identity](../../../../../experiments/riemann_hypo/docs/grh-fugu-attempt1/unit_window_prime_pairs.md) · [Shift bounds](../../../../../experiments/riemann_hypo/docs/grh-fugu-attempt2/signed_shift_ranges.md)
+The prime number theorem gives $A_N/N\to 1/\sqrt{8\pi}$ for this unit window and this normalization of $G$. Consequently $T_N/N\to-1/\sqrt{8\pi}$ on the checked critical-line input. The signed off-diagonal cancels the linear diagonal to within a bounded remainder.
+
+Fugu's short-shift refinement uses $|T_N(h)|\le2A_N$. For fixed $0<\delta<1/2$ and $B_N=e^{(1-2\delta)N}$, taking $H_N=\lfloor B_N/(4A_N)\rfloor$ bounds the absolute short-shift sum by $B_N/2$. The far tail $h>L_N=e^{N+20\sqrt N}$ costs $O(e^{-2N})$. Subtracting these two ranges from the full signed sum gives $\sum_{H_N<h\le L_N}T_N(h)\le B_N/2-A_N+O(1)$ for all sufficiently large $N$. [Window identity](../../../../../experiments/riemann_hypo/docs/grh-fugu-attempt1/unit_window_prime_pairs.md) · [Diagonal asymptotic and shift bounds](../../../../../experiments/riemann_hypo/docs/grh-fugu-attempt2/signed_shift_ranges.md)
 
 The divisor-law inversion writes $Y(u)=D(u)+\gamma_E G(u)$ as a sum of $\mu(d)R(u-\log d)/\sqrt d$, with $R$ the forcing function defined in the linked derivation. The entire contribution from $|\log d-u|>20\sqrt u$ is $O(e^{-2u})$ in absolute value. Thus the central signed sum equals $Y(u)+O(e^{-2u})=O(1)$ pointwise for all sufficiently large $u$. Its squared integral on every sufficiently large unit window is $O(1)$ as well. [Divisor identity and tail estimate](../../../../../experiments/riemann_hypo/docs/grh-fugu-attempt2/divisor_law_inversion.md)
 

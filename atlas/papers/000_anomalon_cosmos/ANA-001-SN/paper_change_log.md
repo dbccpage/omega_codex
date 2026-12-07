@@ -39,3 +39,5 @@ Integrated the submitted sharp dyadic argument with the modulus-one Gaussian der
 ## 2026-12-07 — Apply the checked critical-line theorem
 
 Section 7 credits the Alpöge–Sernau proof and derives the uniform modulus-one Gaussian bound. The appendix carries it through the unit-window identity and both range estimates. [Modulus-one corollary](paper.md#7-a-signed-prime-sum-at-modulus-one) · [Rust kernel receipt](../../../../experiments/riemann_hypo/docs/grh-rust-replay.json)
+
+Fugu’s final review enlarged the short-shift cutoff. The appendix now derives the leading diagonal coefficient from the prime number theorem and states the corresponding signed cancellation on every sufficiently large window. [Diagonal and shift estimates](../../../../experiments/riemann_hypo/docs/grh-fugu-attempt2/signed_shift_ranges.md)
