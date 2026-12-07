@@ -1,7 +1,7 @@
 """Reproducible verifier for GRH Attempt 2 (Fugu Ultra v2.0 + Fugu Max) and review repairs.
 
 Verifies:
-1. Byte-size and SHA-256 custody of both deposited prompts and verbatim transcripts
+1. SHA-256 custody of both deposited prompts and transcripts, and transcript byte counts
    against their sanitized Sakana API receipts (LF-normalized).
 2. Exact Z-module Vaughan identity across n = 1..600 and three (U, V) pairs,
    including the explicit n = 2p edge case, plus Eq. (51) amplifier prime-product uniqueness.
@@ -41,11 +41,14 @@ def sha256_lf(path: Path) -> tuple[int, str]:
 def check_artifact_custody() -> dict:
     checks = {}
     pairs = [
-        ("attempt_2a", "receipts/attempt_2a_fugu_ultra_v2_receipt.json"),
-        ("attempt_2b", "receipts/attempt_2b_fugu_max_receipt.json"),
+        ("attempt_2a", "attempt_2a_fugu_ultra_v2"),
+        ("attempt_2b", "attempt_2b_fugu_max"),
     ]
-    for label, rec_rel in pairs:
-        rec = json.loads((HERE / rec_rel).read_text(encoding="utf-8"))
+    for label, stem in pairs:
+        rec = json.loads((HERE / "receipts" / f"{stem}_receipt.json").read_text(encoding="utf-8"))
+        require(rec["output_file"] == f"{stem}.md", f"{label} unexpected output path")
+        prompt_name = stem.replace("attempt_", "prompt_", 1)
+        require(rec["prompt_file"] == f"prompts/{prompt_name}.md", f"{label} unexpected prompt path")
         prompt_path = HERE / rec["prompt_file"]
         output_path = HERE / rec["output_file"]
         _, prompt_hash = sha256_lf(prompt_path)
@@ -258,7 +261,7 @@ def check_attempt_2a_vaughan_poisson_and_plancherel() -> dict:
 
     def freq_integrand(t: mp.mpf) -> mp.mpf:
         s = mp.mpc(mp.mpf("0.5") + sig, t)
-        ld = -mp.diff(lambda w: mp.log(L5(w)), s)
+        ld = -mp.diff(L5, s) / L5(s)
         return mp.exp(2 * (sig * sig - t * t)) * (abs(ld) ** 2)
 
     rhs_planch = (1 / (2 * mp.pi)) * mp.quad(freq_integrand, [-8, 0, 8])
@@ -285,11 +288,12 @@ def check_attempt_2b_mechanisms() -> dict:
     expected_im = (gamma / 2) * (1 - beta)
     require(im_lam == expected_im, f"Maass-Selberg Im(lambda) mismatch: {im_lam} != {expected_im}")
 
-    b = {1: 1, 2: 2, 5: 1}
-    c_map: dict[int, int] = {}
+    # A complex coefficient makes the two orientations of the shift distinguishable.
+    b = {1: 1, 2: 2, 5: mp.j}
+    c_map: dict[int, mp.mpc] = {}
     for j, bj in b.items():
         for k, bk in b.items():
-            c_map[j - k] = c_map.get(j - k, 0) + bj * bk
+            c_map[j - k] = c_map.get(j - k, 0) + bj * mp.conj(bk)
     d_ord = 4
     t_val = mp.mpf("0.3")
     u_val = mp.mpf("2.7")
@@ -312,6 +316,7 @@ def check_attempt_2b_mechanisms() -> dict:
     C_conv = (1 / (2 * mp.pi)) * mp.quad(lambda th: P_trig(th) * theta_ker(th + t_val * (u_val + 1)), [0, 2 * mp.pi])
     theta_err = abs(C_direct - C_conv)
     require(theta_err < mp.mpf("1e-20"), f"Jacobi theta convolution mismatch: {theta_err}")
+    require(abs(mp.im(C_direct)) < mp.mpf("1e-20"), "Expected a real principal coefficient")
     require(C_conv > 0, "Expected strictly positive Jacobi theta leading coefficient")
 
     s_bn = mp.mpc("0.8", "1.2")
@@ -325,9 +330,11 @@ def check_attempt_2b_mechanisms() -> dict:
     bn_err = abs(mellin_num - L5_val / s_bn)
     require(bn_err < mp.mpf("2e-3"), f"Twisted BN Mellin mismatch: {bn_err}")
 
+    # A model point for the power-vector integral. No zero is assumed here.
     rho_off = mp.mpc("0.7", "1.2")
     norm_sq = mp.quad(lambda u: mp.exp(-u) * abs(mp.exp(-u * (mp.conj(rho_off) - 1))) ** 2, [0, mp.inf])
-    expected_norm_sq = 1 / (2 * rho_off.real - 1)
+    exact_norm_sq = 1 / (2 * beta - 1)
+    expected_norm_sq = mp.mpf(exact_norm_sq.numerator) / exact_norm_sq.denominator
     require(abs(norm_sq - expected_norm_sq) < mp.mpf("1e-18"), "Riesz norm mismatch")
 
     return {
@@ -336,13 +343,15 @@ def check_attempt_2b_mechanisms() -> dict:
         "jacobi_theta_t_nonzero_C_conv": mp.nstr(C_conv.real, 12),
         "jacobi_theta_abs_diff": mp.nstr(theta_err, 6),
         "twisted_bn_mellin_diff_M4000": mp.nstr(bn_err, 6),
-        "bn_riesz_norm_sq_exact": mp.nstr(norm_sq, 10),
+        "bn_riesz_norm_sq_exact": str(exact_norm_sq),
+        "bn_riesz_norm_sq_observed": mp.nstr(norm_sq, 10),
     }
 
 
 def main() -> int:
     report = {
         "status": "PASS",
+        "mpmath_version": mp.__version__,
         "working_precision_dps": mp.mp.dps,
         "artifact_custody": check_artifact_custody(),
         "vaughan_and_amplifier_exact": check_exact_vaughan_and_amplifier(),
