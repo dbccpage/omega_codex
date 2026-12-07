@@ -7,9 +7,9 @@ This is a reading line over the folder as it stands. It does not edit the histor
 
 ## Start
 
-The U0 comparison in [virtual work from primitive difference](../virtual_work_from_difference.md) is two maps, D: X → X → R and Z: R → Prop. They test whether a comparison registers as zero: N(x, y) := Z(D(x, y)), and A(x, y) := ¬N(x, y). The note's opening says that once one also specifies what varies, what is held fixed, and how a variation gives a signed scalar response, the same terms support two Hamilton–Jacobi forms. One composes attained finite costs. The other differentiates the action of a smooth family of trajectories.
+The U0 comparison in [virtual work from primitive difference](../ana_001_to_dynamics/virtual_work_from_difference.md) is two maps, D: X → X → R and Z: R → Prop. They test whether a comparison registers as zero: N(x, y) := Z(D(x, y)), and A(x, y) := ¬N(x, y). The note's opening says that once one also specifies what varies, what is held fixed, and how a variation gives a signed scalar response, the same terms support two Hamilton–Jacobi forms. One composes attained finite costs. The other differentiates the action of a smooth family of trajectories.
 
-The source reading named in that note uses the two archives at checkout `390666474738618844c1e81340a08f6ebf44ee05`. Genesis §§1–2, as cited there, distinguish a missing input, an empty word, a mark, and a supplied carrier, and record the comparison, zero predicate, and equivalence terms used for a report quotient. See [Genesis §§1–2](../../../atlas/archive/000_genesis/paper/paper.md).
+The source reading named in that note uses the two archives at checkout `390666474738618844c1e81340a08f6ebf44ee05`. Genesis §§1–2, as cited there, distinguish a missing input, an empty word, a mark, and a supplied carrier, and record the comparison, zero predicate, and equivalence terms used for a report quotient. See [Genesis §§1–2](../../../atlas/papers/000_genesis/paper.md).
 
 ## Steps
 
@@ -57,10 +57,10 @@ A non-differentiable pointwise minimum is blocked. A stationary branch may fail 
 
 This program does not derive Born probabilities, Everett's interpretation, Bell correlations, or physical laws from marks alone.
 
-That sentence is the package bound in [the folder README](../README.md). The historical sentence in [start_here.md](../start_here.md) stays in place: the v5 work sits outside the shared repository, and the supplied papers were not edited. This program is new text beside that package.
+That sentence is the package bound in [the folder README](../archive/README.md). The historical sentence in [start_here.md](../archive/start_here.md) stays in place: the v5 work sits outside the shared repository, and the supplied papers were not edited. This program is new text beside that package.
 
 ## Sources
 
-- [virtual_work_from_difference.md](../virtual_work_from_difference.md), opening and §§1, 3, and 5
+- [virtual_work_from_difference.md](../ana_001_to_dynamics/virtual_work_from_difference.md), opening and §§1, 3, and 5
 - [VirtualWork.lean](../../../fm/lean/Math/MathematicalPhysics/VirtualWork.lean), cited finite check
-- [Genesis paper §§1–2](../../../atlas/archive/000_genesis/paper/paper.md), as cited by the virtual-work note
+- [Genesis paper §§1–2](../../../atlas/papers/000_genesis/paper.md), as cited by the virtual-work note
