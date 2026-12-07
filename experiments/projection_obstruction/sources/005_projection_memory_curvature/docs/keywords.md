@@ -1,2 +1,0 @@
-- 004_projection_obstruction
-- ** Projection-Memory Curvature and Non-Markovian Compression
