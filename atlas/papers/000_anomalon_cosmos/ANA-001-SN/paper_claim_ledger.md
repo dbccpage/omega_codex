@@ -51,8 +51,8 @@ Counts below come from `verification/receipt.json` inside [`docs/ANA-001_Sn_Suit
 
 | Result | Terms and status |
 | --- | --- |
-| Sharp dyadic sum | Exact signed Möbius tail and Mellin zero-detection implication. A fixed-power arithmetic saving remains open. |
-| Gaussian-centered sum | Prose derivation of the exact growth exponent $\sup_\rho\Re\rho-1/2$ using the zeta functional equation, partial fractions and zero counting. The Gaussian gives a classical unconditional saving below the trivial envelope. Boundedness of this sum is equivalent to RH. |
-| Positivity | A smooth compactly supported test refutes the prime-only inequality. Positivity of the completed Weil form for every test remains open. |
+| Sharp dyadic sum | Exact signed Möbius tail and Mellin zero-detection implication. The classical RH estimate for $\psi(x)-x$ gives $B(x)=O(\sqrt{x}\log^2(2x))$. A direct proof from this tail remains open here. |
+| Gaussian-centered sum | Prose derivation of the exact growth exponent $\sup_\rho\Re\rho-1/2$ using the zeta functional equation, partial fractions and zero counting. The checked critical-line theorem sets the exponent to zero. The endpoint gives $D(u)=O(1)$, bounded unit-window energy and the two localized estimates. |
+| Positivity | A smooth compactly supported test refutes the prime-only inequality. For the completed Weil form, the checked critical-line theorem makes the zero side a sum of nonnegative squares for admissible tests. A direct arithmetic positivity proof remains a separate question. |
 
 The [signed-sum appendix](docs/signed_sum_audit.md) gives the proofs, the corrected Vaughan identity and the scope of the finite and quotient-height receipts. The Lean counts in §1 belong to the archived suite.

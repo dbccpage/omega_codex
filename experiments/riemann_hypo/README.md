@@ -2,6 +2,7 @@
 
 | Start here | What it contains |
 | --- | --- |
+| [Modulus-one corollary](../../atlas/papers/000_anomalon_cosmos/ANA-001-SN/paper.md#7-a-signed-prime-sum-at-modulus-one) | Paper §7 and its analytic appendix derive the bounded Gaussian prime sum and its unit-window consequences from the checked critical-line theorem. |
 | [Dirichlet GRH replay](docs/grh-replay.md) | The five theorem statements, local Rust kernel comparison, exact arithmetic tests, and terms for further compression. |
 | [Primitive differences, quotient height, and auxiliary primes](docs/grh-projection/) | Three studies of the compact GRH estimate, with a Lean counterexample and exact rational checks. |
 | [Compact Lean source](lean4/grh-compact/) and [comparison of editions](docs/grh-compression.md) | The accepted 49,372-point entry and a reproducible comparison with three other editions. |

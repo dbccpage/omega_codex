@@ -6,7 +6,7 @@
 
 **Discharges / Extends** Proves the short-shift estimate, sums the infinite Gaussian tail, and gives upper and lower bounds for the absolute cost of a representative interior block. The spectral comparison uses the already derived window theorem.
 
-**Counterexamples / Excluded Scope** A fixed cutoff in logarithmic coordinates does not truncate a Gaussian. A bound on a count of exceptional zeros permits a single exceptional zero. No fixed saving for the middle band has been proved.
+**Counterexamples / Excluded Scope** A fixed cutoff in logarithmic coordinates does not truncate a Gaussian. A bound on a count of exceptional zeros permits a single exceptional zero. The paper obtains the one-sided middle-band saving by applying the checked critical-line theorem and subtracting the two tails. A direct estimate using the middle-band correlations remains open here. [Modulus-one corollary](../../../../atlas/papers/000_anomalon_cosmos/ANA-001-SN/paper.md#7-a-signed-prime-sum-at-modulus-one)
 
 **Lean / Rust / Receipt Pointers** Prose proofs. [Unit-window theorem and diagonal estimate](../grh-fugu-attempt1/unit_window_prime_pairs.md) · [Gaussian explicit formula and unconditional estimates](https://github.com/dbccpage/omega_codex/blob/06d04c2762af051a187644fa99ace1aa56a2ceae/atlas/papers/000_anomalon_cosmos/ANA-001-SN/docs/signed_sum_audit.md#L36-L75)
 
@@ -43,7 +43,7 @@ On $X\le m\le2X$ and $\sqrt X<h\le X$, the integrated product of the two Gaussia
 
 On the subrectangle $X\le m\le5X/4$, $3X/2\le n\le7X/4$, the four terms in $(\Lambda(m)-1)(\Lambda(n)-1)$ each have unsigned aggregate of order $X$ after weighting, by the prime number theorem in fixed-ratio intervals. The linear and constant terms therefore matter at leading order. A saving for a single subrectangle would be interesting, but the signed total can also use cancellation across its boundaries.
 
-The precise remaining target is
+The estimate for the middle band is
 $$
  \sum_{H_N<h\le L_N}T_N(h)\le C_\delta e^{(1-2\delta)N}\qquad(N\ge N_\delta).
 $$
