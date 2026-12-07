@@ -6,7 +6,7 @@
 
 **Discharges / Extends** Gives the exact strength of averaging over one unit of log cutoff. Removes the continuous main term at a uniform, explicit cost and separates the diagonal contribution.
 
-**Counterexamples / Excluded Scope** Cancellation of a reflected pair at its midpoint says nothing about this integral. A proof of the signed off-diagonal bound below at any fixed exponent in the stated range remains open.
+**Counterexamples / Excluded Scope** Cancellation of a reflected pair at its midpoint says nothing about this integral. The checked critical-line theorem and the identity below give a uniform upper bound for the full signed off-diagonal. A direct proof from prime pairs remains open here. [Modulus-one corollary](../../../../atlas/papers/000_anomalon_cosmos/ANA-001-SN/paper.md#7-a-signed-prime-sum-at-modulus-one)
 
 **Lean / Rust / Receipt Pointers** The derivation is in prose. The finite Python receipt in this checkpoint tests the earlier transcripts. [Merged analytic inputs, lines 36–75](https://github.com/dbccpage/omega_codex/blob/06d04c2762af051a187644fa99ace1aa56a2ceae/atlas/papers/000_anomalon_cosmos/ANA-001-SN/docs/signed_sum_audit.md#L36-L75)
 
@@ -57,7 +57,7 @@ $$
 $$
 The diagonal satisfies $0\le A_N\ll(1+N)^2$. To see this, split at integer log bins $j\le\log n<j+1$. On each bin, $\sum 1/n=O(1)$ and $(\Lambda(n)-1)^2\le(j+2)^2$. The squared Gaussian on the bin and the unit window is bounded by a constant times $\exp[-(\max\{|j-N|-1,0\})^2/2]$. Sum over $j\ge0$.
 
-Consequently, for fixed $0<\alpha<1/2$, the remaining estimate has the **one-sided** form
+Consequently, for fixed $0<\alpha<1/2$, the equivalent estimate has the **one-sided** form
 $$
  T_N\le C_\alpha e^{2\alpha N}\qquad(N\ge N_\alpha).
 $$
@@ -65,4 +65,4 @@ Necessity follows from $T_N\le A_N+T_N$ and the norm comparison. Sufficiency fol
 
 countermodel: The isolated pair $P(z)=1/(z-a)+1/(z+a)$ with real $a\ne0$ has $P(0)=0$ and $P'(0)=-2/a^2$. Its squared modulus at any regular real shift $\delta\ne0$ is positive.
 
-obstructs: A point evaluation that cancels two principal parts cannot rule out all estimates of positive quadratic quantities. The window implication above identifies an estimate of exactly the requisite strength. Deriving that estimate from the genuine prime weights is the open step.
+obstructs: A point evaluation that cancels two principal parts cannot rule out all estimates of positive quadratic quantities. The window implication above identifies an estimate of exactly the requisite strength. An independent derivation using the genuine prime weights alone would give a second route.

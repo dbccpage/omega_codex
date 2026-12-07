@@ -2,7 +2,7 @@
 
 **AuthorityEffect:** None.
 
-The [additive-shift review](signed_shift_ranges.md) proves absolute bounds for the short shifts and the infinite far tail. The [divisor-law review](divisor_law_inversion.md) localizes the signed Möbius inverse to a central range. Either remaining signed estimate, at one fixed saving on every large window, would yield a fixed-width zero-free strip at modulus one.
+The [additive-shift review](signed_shift_ranges.md) establishes absolute bounds for the short shifts and the infinite far tail. The [divisor-law review](divisor_law_inversion.md) localizes the signed Möbius inverse to a central range. Both estimates follow from the checked Alpöge–Sernau proof at modulus one. A derivation of either estimate from the weights alone would give an independent proof of a fixed-width strip. [Modulus-one corollary](../../../../atlas/papers/000_anomalon_cosmos/ANA-001-SN/paper.md#7-a-signed-prime-sum-at-modulus-one)
 
 **Statement** Two genuinely distinct Attempt 2 routes on the shared Gaussian prime discrepancy $D_\chi(u)$ — (2A) Dirichlet Plancherel $L^2$ energy, a multiplicative large-sieve upper bound, exact corrected Vaughan–Poisson decomposition, and family-to-individual amplification; and (2B) character-group multiplicative positivity ($\chi^0, \chi^1, \chi^2$), automorphic Maass–Selberg $L^2(\Gamma_0(q)\backslash\mathbb{H})$ conservation, and twisted Beurling–Nyman $L^2(0,1]$ projection — establish unconditional observability, a mean-square upper bound over a growing family, and exact structural barriers, without yielding a non-circular proof of full Dirichlet GRH or any fixed power saving $|D_\chi(u)| \ll e^{\alpha u}$ ($\alpha < \tfrac{1}{2}$) for a single character.
 
@@ -43,7 +43,7 @@ $$D_\chi(u) := \sum_{n\ge 2}\frac{\chi(n)\Lambda(n)}{\sqrt{n}}\,G(u-\log n) - \d
    - For all $u \ge 0$ and $Q \ge 2$, dyadic Chebyshev bounds, the multiplicative large sieve, and Minkowski's inequality give
      $$\sum_{q \le Q}\ \sideset{}{^*}\sum_{\chi \bmod q} |D_\chi(u)|^2 \ll (Q^2 + e^u)(1 + u), \qquad \int_0^U \sum_{q\le Q}\ \sideset{}{^*}\sum_{\chi \bmod q} |D_\chi(u)|^2\,du \ll Q^2(U^2 + U) + U e^U.$$
    - At $Q \asymp e^{u/2}$, the root-mean-square over $\mathfrak{N}(Q) \asymp Q^2$ primitive characters is $O(\sqrt{u+1})$.
-   - *Arrow supplied:* Unconditional arithmetic positivity and a family mean-square upper bound from primes and character orthogonality; leaves individual fixed-character cancellation open (matching the modulus-one signed prime-pair target in [unit_window_prime_pairs.md](../grh-fugu-attempt1/unit_window_prime_pairs.md)).
+   - *Arrow supplied:* Unconditional arithmetic positivity and a family mean-square upper bound from primes and character orthogonality; supplies no individual fixed-character saving on its own (matching the modulus-one signed prime-pair target in [unit_window_prime_pairs.md](../grh-fugu-attempt1/unit_window_prime_pairs.md)).
 
 3. **Exact Vaughan–Poisson Decomposition & Amplification Scaling Barrier (Attempt 2A, Eqs. 23–52):**
    - With exact divisor convolution $\mu_{\le V} * \Lambda_{\le U} * \mathbf{1}$ (verified on $n = 1..600$ and $n = 2p = 202$), for $N = e^u$ and $U, V, UV \le N^{1-\varepsilon}$,
@@ -71,7 +71,7 @@ Across Attempts 1 and 2 (four orthogonal genuine arithmetic routes: Laguerre-Mö
 3. **Character-group positivity principal-pole barrier:** $\Re s_{\text{principal}} = \tfrac{1}{2} > \beta - \tfrac{1}{2}$ for every $\beta < 1$ (with $C_{P,d,t}(u) \ge c_0 m_{d,t} > 0$ for all $t \neq 0$).
 4. **Twisted Beurling–Nyman completeness:** $d_\chi = \inf_{P_K} \|\mathbf{1}_{(0,1]} - \sum_{k=1}^K a_k h_\chi(k\cdot)\|_{L^2(0,1]} \stackrel{?}{=} 0$.
 
-The fixed-character saving remains open. The two signed estimates linked above state exactly what would suffice at modulus one.
+These attempted proofs leave a direct fixed-character saving unresolved. The modulus-one paper obtains the stronger uniform bound from the checked proof.
 
 ---
 
@@ -83,7 +83,7 @@ For the scalar Maass–Selberg calculation the constant term of the residue at a
 
 ## 3. Claim Hygiene & Reproduction
 
-The Python replay compares both prompts and outputs against their recorded digests. It checks an exact integer valuation-vector identity on the deposited finite range and numerical values for specified truncations. The reviewed theta example uses a complex coefficient so that reversing the translation changes the answer. The Riesz norm of the model vector is $5/2$ by rational arithmetic and is also evaluated by quadrature. Neither numerical agreement nor the generic family bound proves the open signed estimate.
+The Python replay compares both prompts and outputs against their recorded digests. It checks an exact integer valuation-vector identity on the deposited finite range and numerical values for specified truncations. The reviewed theta example uses a complex coefficient so that reversing the translation changes the answer. The Riesz norm of the model vector is $5/2$ by rational arithmetic and is also evaluated by quadrature. Neither numerical agreement nor the generic family bound establishes a direct prime-side saving.
 
 Core Lean 4.33.0 checked nine public algebraic declarations with warnings treated as errors. The concrete fractional witness after clearing denominators uses no axioms. The other eight print exactly `propext`, `Classical.choice` and `Quot.sound`. These theorems cover the integer Möbius numerator identity, the general and concrete reflected-pair numerators, the cleared amplifier inequality, paired signed energy, the principal-pole exponent comparison, two Laplacian numerator identities and the zero-distance implication under its stated inequality. The general analytic estimates and both new range reductions are proved in prose.
 
