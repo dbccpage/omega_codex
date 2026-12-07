@@ -1,5 +1,0 @@
-If the self-comparison of `x` counts as zero, and the ordered comparison of `x` with `y` does not, then `x` and `y` are not the same input. The check uses that one diagonal row and the one failed zero test. It does not use symmetry or transitivity (`fm/lean/DifferenceVocabulary.lean` lines 28–33).
-
-What the check supports. Inequality of the two inputs, on those two rows. If the inputs were the same element, the ordered pair would be the self-pair, and the failed zero test would contradict the diagonal row.
-
-What the check does not support. The converse, that a zero comparison makes the inputs equal. A failed zero test with the diagonal row absent: on the one-point carrier the constantly false predicate refuses the only self-comparison, and there is still only one point (`fm/lean/PrimitiveVocabulary.lean` lines 35–39). A goal beyond the two inputs. The pass inventory states the same drop: diagonal zero gives inequality from no-sameness, and there is no converse (`documentation/grok_passes/grok_passes_0-4_results.md` lines 16–17 and 40–41).
