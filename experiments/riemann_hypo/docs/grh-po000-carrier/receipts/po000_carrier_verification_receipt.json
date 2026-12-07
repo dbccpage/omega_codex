@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "working_precision_dps": 40,
+  "artifact_custody": {
+    "attempt_p1": {
+      "response_id": "resp-5895d36e9874",
+      "model": "fugu-ultra-v2.0",
+      "prompt_sha256_verified": true,
+      "output_sha256_verified": true,
+      "output_bytes": 20458
+    },
+    "attempt_p2": {
+      "response_id": "resp-59c28627d120",
+      "model": "fugu-max",
+      "prompt_sha256_verified": true,
+      "output_sha256_verified": true,
+      "output_bytes": 15680
+    },
+    "attempt_p3": {
+      "response_id": "resp-6f62c5c8883c",
+      "model": "fugu-ultra-v2.0",
+      "prompt_sha256_verified": true,
+      "output_sha256_verified": true,
+      "output_bytes": 25152
+    }
+  },
+  "p1_exact_rationals": {
+    "B_1_4": "11/315",
+    "tag_norm2": "326/315",
+    "pair_distance2": "2/15",
+    "B_quad_err": "0.0",
+    "P4_idempotent": true,
+    "shift_norm_attained": "3/2048"
+  },
+  "p2_p3_exact_rationals": {
+    "p2_beta_3_5_shift": "1/20",
+    "p3_U4_orthogonal_and_pythagorean": true,
+    "quotient_shear_hensel_depth_6_verified": true,
+    "shear_projector_full_rank_1_over_1025": "1/1025"
+  },
+  "p3_scattering_and_inner_functions": {
+    "tilde_phi_1": "0.954929658551372014613302580235",
+    "tilde_phi_1_minus_3_over_pi": "1.14794e-41",
+    "theta0_max_on_grid": "0.9953915838",
+    "theta0_bdry_max_err": "2.29589e-41",
+    "R_chi5_half": "0.9959593139531121093606338486 + 0.08980559531591707448838903036j",
+    "R_chi5_half_err_vs_formula": "2.0089e-41",
+    "R_chi5_fe_err": "3.61174e-42",
+    "theta_chi5_max_on_grid": "0.9798873409",
+    "R_chi2_half_limit": "1.0",
+    "R_chi2_half_err_vs_1": "3.13114e-13"
+  }
+}
