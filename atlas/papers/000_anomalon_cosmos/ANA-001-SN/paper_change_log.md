@@ -6,7 +6,7 @@
 
 ## 2026-12-07 — Suite Ingestion & Paper Scaffold (`ANA-001-SN`)
 
-- **Created folder structure:** `atlas/papers/000_anomalon_cosmos/ANA-001-SN/` with [`lean4/`](lean4/.gitkeep), [`code/`](code/.gitkeep), [`code/test/`](code/test/.gitkeep), and `docs/`.
+- **Created folder structure:** `atlas/papers/000_anomalon_cosmos/ANA-001-SN/` with [`lean4/`](lean4/lakefile.lean), [`code/`](code/.gitkeep), [`code/test/`](code/test/.gitkeep), and `docs/`.
 - **Moved/copied supplied attachments into [`docs/`](docs/ANA-001_Sn.md):**
   - [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md) (`32,358` bytes, SHA-256 `f2e72a40e803fd8d1b8d6882e8b4b969b3f9ccc559841dd9a812ee3a481a22c1`) — byte-identical to upload `ANA-001_Sn.md`.
   - [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) (`170,237` bytes, SHA-256 `eb188849b466544b8af88ed2df9122caf16a42ff530210002ac19311bb5a5a4b`) — byte-identical to upload `ANA-001_Sn_Suite.zip`.
@@ -41,3 +41,9 @@ Integrated the submitted sharp dyadic argument with the modulus-one Gaussian der
 Section 7 credits the Alpöge–Sernau proof and derives the uniform modulus-one Gaussian bound. The appendix carries it through the unit-window identity and both range estimates. [Modulus-one corollary](paper.md#7-a-signed-prime-sum-at-modulus-one) · [Rust kernel receipt](../../../../experiments/riemann_hypo/docs/grh-rust-replay.json)
 
 Fugu’s final review enlarged the short-shift cutoff. The appendix now derives the leading diagonal coefficient from the prime number theorem and states the corresponding signed cancellation on every sufficiently large window. [Diagonal and shift estimates](../../../../experiments/riemann_hypo/docs/grh-fugu-attempt2/signed_shift_ranges.md)
+
+## 2026-12-07 — Integrate `education/lean4` and `SnArithmetic.lean` into `ANA-001-SN/lean4`
+
+- Moved all 8 files from `ANA-001-SN/education/lean4/` (`SnSyntax.lean`, `SnCarrier.lean`, `SnTheorems.lean`, `SnOffImage.lean`, `MirrorWitnessTransport.lean`, `lakefile.lean`, `lake-manifest.json`, `lean-toolchain`) into [`lean4/`](lean4/lakefile.lean) via `git mv`, removed `lean4/.gitkeep`, and deleted the now-empty `education/lean4/` directory.
+- Moved `experiments/anomalon_cosmos/sn_arithmetic/SnArithmetic.lean` into [`lean4/SnArithmetic.lean`](lean4/SnArithmetic.lean), registered `` `SnArithmetic `` in [`lean4/lakefile.lean`](lean4/lakefile.lean), and deleted `experiments/anomalon_cosmos/sn_arithmetic/`.
+- Verified `lake build` inside `atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/` (`leanprover/lean4:v4.35.0`, all 6 roots built, exit 0, zero `sorryAx`, zero `Classical.choice`, zero custom axioms) and updated active links across `education/README.md`, `education/code/README.md`, `education/docs/mirror_witnesses_20261204/README.md`, `../README.md`, `paper.md`, `paper_claim_ledger.md`, and `experiments/0_u0_u1_genesis_results/0_jeremys_insanity/README.md`.

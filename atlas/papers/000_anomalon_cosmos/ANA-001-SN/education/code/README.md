@@ -15,7 +15,7 @@ production mathematics are owned by the canonical Rust crates. See
 | [sn_codec.py](sn_codec.py) | Flat AST parsing/rendering; integer stage values normalize leading zeroes. |
 | [sn_audit.py](sn_audit.py) | Explicit-profile syntax, spelling-preserving tagged codec, finite relation/colouring checks and YAML shape validation. |
 | [check_sn.py](check_sn.py) | EBNF conformance against cases SN_001–SN_085. |
-| [../lean4](../lean4/SnTheorems.lean) | Declared finite carriers and syntax; source-typed old-image law. |
+| [../../lean4](../../lean4/SnTheorems.lean) | Declared finite carriers and syntax; source-typed old-image law (integrated into `ANA-001-SN/lean4/`). |
 
 Passing grammar tests does not verify the semantic examples E10–E21.
 `AdjunctionCochain.verify_counit` is a legacy name for a section/retraction
@@ -34,6 +34,7 @@ python atlas/papers/000_anomalon_cosmos/ANA-001-SN/education/code/sn_audit.py co
 
 On Windows select the installed interpreter, for example `py -3.12`, and
 expand the YAML path list if the shell does not expand wildcards. The Lean
-package pins its toolchain in `lean-toolchain`; run `lake build` in `lean4/`
-with that toolchain. Proof compilation checks these local definitions, not
-an unstated cross-language correspondence.
+package pins its toolchain in `../../lean4/lean-toolchain`; run `lake build` in
+`atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/` with that toolchain. Proof
+compilation checks these local definitions, not an unstated cross-language
+correspondence.

@@ -7,4 +7,4 @@ package «sn_presentation» where
 @[default_target]
 lean_lib «SnPresentation» where
   srcDir := "."
-  roots := #[`SnSyntax, `SnCarrier, `SnTheorems, `SnOffImage, `MirrorWitnessTransport]
+  roots := #[`SnSyntax, `SnCarrier, `SnTheorems, `SnOffImage, `MirrorWitnessTransport, `SnArithmetic]

@@ -41,7 +41,7 @@ admitted data. Supply and admission remain distinct operations.
 | [levels](levels/README.md) | Lessons 00–06 and finite mathematical examples 07–21 |
 | [grammar](grammar/sn_guide.md) | Flat EBNF and explicit recursive audit profile |
 | [code](code/README.md) | Small Python models, syntax checks and tests |
-| [lean4](lean4/SnTheorems.lean) | Typed syntax, declared finite carriers and image-recovery proofs |
+| [../lean4](../lean4/SnTheorems.lean) | Typed syntax, declared finite carriers, image-recovery, mirror-witness, and `S(n)` arithmetic Lean modules (integrated into `ANA-001-SN/lean4/`) |
 | [normal_forms](normal_forms/README.md) | Draft contract specifications and schema |
 | [domains](domains/README.md) | Declared database, protocol and geometric applications |
 | [_images](_images) | Schematics retained with the corresponding lesson identifiers |
