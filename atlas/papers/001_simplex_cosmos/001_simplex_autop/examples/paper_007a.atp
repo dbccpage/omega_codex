@@ -1,0 +1,686 @@
+// Paper 007a: Born Rule and Hilbert Space Emergence from L1 Phase Averaging
+// Domain: Quantum Foundations / Categorical Descent — Born redundancy, lift/descent
+// Dependency: Paper Alpha, Paper 001, Paper 003, Paper 006
+//
+// Bridge staging:
+//   Core obstruction calculus (Papers α–004)
+//   → density lift (Paper 006: h₁ → ρ(h₁), Ξ = ||ρ(h₁) - ρ(φ*)||₁)
+//   → Born reconstruction (Paper 007a Layer A: w → √w·e^{iθ} → |c|² = w)
+//   → contextuality / measurement descent (Layer B: interpretive)
+//   → quantum dynamics only as conditional extension (Layer C: conjecture)
+//
+// Three-layer classification:
+//   Layer A (Rigorous)  — Theorem + Redundancy
+//   Layer B (Interpretive) — Measurement as fixed-point descent
+//   Layer C (Conditional) — Many-worlds branch blockade conjecture
+//
+// Claim classification:
+//   PROOF:
+//     Born redundancy under HilbertLift/DescentMap.
+//     Phase gauge invariance.
+//     L1 additive sector normalization.
+//   CERTIFY:
+//     Finite density matrices are PSD, trace-one.
+//     Trace distance bounds.
+//     Dual witness Ξ certificates.
+//   OBSERVE:
+//     Measurement fixed-point descent.
+//     Decoherence simulations.
+//     Phase averaging Monte Carlo.
+//     Branch blockade / many-worlds claims.
+//
+// Target contract:
+//   proof        → Lean4 theorem
+//   certify      → Rust runtime verifier (finite concrete data only)
+//   countermodel → Lean4 existential witness
+//   observe      → Python experiment only
+
+// ── Typed Functionals ───────────────────────────────────────────────
+functional SectorWeight : NonNegativeReal
+functional PhiClass : CohomologicalNorm
+functional QuantumXi : TraceDistance
+functional MeasurementCommutatorGap : TraceDistance
+observable Phase : GaugeOnly
+
+// ── Lawfulness Boundary ─────────────────────────────────────────────
+// Core rule: Born probabilities are not primitive.
+// They are the descent shadow of nonnegative obstruction weights.
+law QuantumBridgeLawfulness where
+  forbid born_rule as primitive in Core
+  forbid collapse_postulate in Core
+  forbid many_worlds_branching in Core
+  forbid l2_norm in Core
+  forbid interference in Core
+  forbid phase_dependent in Core
+  allow HilbertLift as representation
+  allow DescentMap as observable_shadow
+  allow trace_distance as Xi_compatible
+  allow only SectorWeight PhiClass QuantumXi as ontic_functionals
+
+// ════════════════════════════════════════════════════════════════════
+// LAYER A: WEIGHTS, LIFTS, AND BORN RECONSTRUCTION (Rigorous)
+// ════════════════════════════════════════════════════════════════════
+
+// ////////////////////////////////////////////////////////////////////////////
+// A.S2 -- Theorem 2.1: Direct Normalization
+// ////////////////////////////////////////////////////////////////////////////
+proposition DirectNormalization where
+  variable Gamma : FiniteSet(Sector)
+  variable w : Gamma -> NonNegativeReal
+
+  assume nonnegative : forall gamma, w(gamma) >= 0
+  assume nontrivial : exists gamma, w(gamma) > 0
+
+  conclude probability_law :
+    forall gamma,
+      P_l1(gamma) = w(gamma) / sum(eta in Gamma, w(eta))
+      and P_l1(gamma) >= 0
+      and sum(gamma in Gamma, P_l1(gamma)) = 1
+
+  proof normalization : lean DirectNormalization
+
+// ////////////////////////////////////////////////////////////////////////////
+// A.S3 -- Proposition 3.1: Nonlinear Aggregation for p > 1
+// ////////////////////////////////////////////////////////////////////////////
+proposition L1AdditiveUniqueness where
+  variable p : R
+
+  assume p_valid : p >= 1
+  assume disjoint_additivity :
+    forall x y, disjoint(x, y) implies
+      lp_norm(x + y, p) = lp_norm(x, p) + lp_norm(y, p)
+
+  conclude p_equals_one : p = 1
+  proof additivity_collapse : lean L1AdditiveUniqueness
+
+  countermodel PGT1Subadditive where
+    witness p = 2
+    witness x = unit_vector(1)
+    witness y = unit_vector(2)
+    satisfies nonnegative
+    violates disjoint_additivity
+    maps lean theorem SubadditivityWitness
+
+// ////////////////////////////////////////////////////////////////////////////
+// A.S4 -- Section 4: Categorical Formalization: Lift and Descent Maps
+// ////////////////////////////////////////////////////////////////////////////
+operator HilbertLift : (NonNegativeWeights, PhaseAngles) -> ComplexAmplitudes where
+  HilbertLift(w, theta) = sqrt(w) * exp(i * theta)
+  emits rust
+  forbid acceptance
+
+operator DescentMap : ComplexAmplitudes -> NonNegativeWeights where
+  DescentMap(c) = abs(c) ** 2
+  emits rust
+
+  proof roundtrip :
+    forall w theta,
+      DescentMap(HilbertLift(w, theta)) = w
+
+// ////////////////////////////////////////////////////////////////////////////
+// A.S4 -- Theorem 4.2: Hilbert-Lift Redundancy
+// ////////////////////////////////////////////////////////////////////////////
+proposition BornRedundancy where
+  variable Gamma : FiniteSet(Sector)
+  variable w : Gamma -> NonNegativeReal
+  variable theta : Gamma -> R
+
+  assume nonnegative : forall gamma, w(gamma) >= 0
+  assume nontrivial : exists gamma, w(gamma) > 0
+
+  conclude born_equals_l1 :
+    forall gamma,
+      let c = HilbertLift(w, theta) in
+      P_Born(gamma, c) = P_l1(gamma, w)
+
+  proof redundancy : lean BornRedundancy
+
+// ////////////////////////////////////////////////////////////////////////////
+// A.S4.1 -- Section 4.1: Descent Equivalence and the Quotient Factorization
+// ////////////////////////////////////////////////////////////////////////////
+law PhaseGauge where
+  proof gauge_invariance :
+    forall c theta,
+      DescentMap(exp(i * theta) * c) = DescentMap(c)
+
+  proof lift_equivalence :
+    forall w theta1 theta2,
+      DescentMap(HilbertLift(w, theta1)) = DescentMap(HilbertLift(w, theta2))
+
+// ////////////////////////////////////////////////////////////////////////////
+// A.S5 -- Theorem 5.1: Phase-Averaged Shadow of the Lifted Encoding
+// ////////////////////////////////////////////////////////////////////////////
+proposition PhaseAveragedShadow where
+  variable Gamma : FiniteSet(Sector)
+  variable w : Gamma -> NonNegativeReal
+  variable u : Gamma -> Complex
+
+  conclude haar_expectation :
+    E_haar(abs(inner(u, psi(theta)))^2) =
+      sum(gamma in Gamma, abs(u(gamma))^2 * w(gamma))
+
+  proof phase_average : lean PhaseAveragedShadow
+
+  observe haar_monte_carlo(w, u, n_samples, epsilon) :
+    abs(E_haar_mc(w, u, n_samples) - sum(abs(u)^2 * w)) < epsilon
+
+// ════════════════════════════════════════════════════════════════════
+// BRIDGE: Density Lift ↔ Quantum (Paper 006 Connection)
+// ════════════════════════════════════════════════════════════════════
+// Paper 006 defines: h₁ → ρ(h₁), φ* → ρ(φ*), Ξ = ||ρ(h₁) - ρ(φ*)||₁
+// Paper 007a extends: sector weights w → amplitudes c = √w·e^{iθ} → |c|² = w
+// The bridge is: ρ(h₁) IS a density matrix (PSD, trace-one), so the
+// density lift lands in the same space as quantum states.
+
+// ////////////////////////////////////////////////////////////////////////////
+// Bridge.S1 -- DensityLiftBridge: Paper 006 ρ → Quantum State Space
+// ////////////////////////////////////////////////////////////////////////////
+operator DensityLiftBridge : EdgeCochains -> DensityMatrix where
+  DensityLiftBridge(h1) = rho_l1(h1)
+  emits rust
+  // rho_l1 is already proven PSD, trace-one, rank-1 (Paper 006)
+  // This bridge says: rho(h1) lies in the same mathematical space as density matrices.
+  // It matches the state space of finite-dimensional quantum systems, but no physical identification is implied.
+  proof quantum_compatible :
+    forall h1, h1 != 0 implies
+      positive_semidefinite(rho_l1(h1))
+      and trace(rho_l1(h1)) = 1
+
+// ////////////////////////////////////////////////////////////////////////////
+// Bridge.S2 -- QuantumXi Certificate: Trace Distance in Quantum Terms
+// ////////////////////////////////////////////////////////////////////////////
+certify QuantumXiCertificate(h1, phi_star) where
+  condition rho_h1_valid : positive_semidefinite(rho_l1(h1)) and trace(rho_l1(h1)) = 1
+  condition rho_phi_valid : positive_semidefinite(rho_l1(phi_star)) and trace(rho_l1(phi_star)) = 1
+  condition trace_distance_bounded : QuantumXi(h1, phi_star) >= 0 and QuantumXi(h1, phi_star) <= 2
+  emits rust
+
+// ////////////////////////////////////////////////////////////////////////////
+// Bridge.S3 -- Sector Weights as Density Diagonal
+// ////////////////////////////////////////////////////////////////////////////
+// When h₁ has nonneg components, sector weights w = |h_e| / ||h||₁
+// produce a diagonal density matrix diag(w).
+// HilbertLift(w, θ) creates amplitudes; DescentMap recovers w.
+// This is the same roundtrip as ρ(h₁) restricted to the diagonal.
+proof sector_weight_compatibility :
+  forall h1 theta,
+    let w = abs(h1) / l1_norm(h1) in
+    DescentMap(HilbertLift(w, theta)) = w
+    and sum(w) = 1
+
+// ════════════════════════════════════════════════════════════════════
+// L2 FORCING: Why Hilbert Space Is Not Optional
+// ════════════════════════════════════════════════════════════════════
+// L1 cannot support interference:
+//   ||a + b||₁ = ||a||₁ + ||b||₁ (disjoint: no cancellation)
+// The minimal reversible extension of L1 that allows:
+//   (1) additive mass (L1 stays visible)
+//   (2) cancellation (interference)
+//   (3) reversibility (no information loss before measurement)
+// uniquely selects the quadratic descent: p_e = |ψ_e|²
+// because only |a+b|² = |a|² + |b|² + 2Re(a*b) has bilinear cross terms.
+// For p ≠ 2, |a+b|^p has no clean bilinear structure.
+//
+// The resulting loop:
+//   L1 (mass) → √ lift → L2 (amplitudes) → |·|² descent → L1 (mass)
+//
+// Hilbert space = the reversible pre-image of L1 obstruction under √-lift.
+
+// ////////////////////////////////////////////////////////////////////////////
+// Bridge.S4 -- Conditional Quadratic Descent by Interference and Mass Conservation
+// ////////////////////////////////////////////////////////////////////////////
+proposition ConditionalQuadraticDescent where
+  assume reversible_linear_operators : exists U, linear(U) and reversible(U)
+  assume positive_mass : forall psi, D(psi) >= 0
+  assume bilinear_interference_structure :
+    D(a + b) = D(a) + D(b) + Cross(a, b)
+  assume normalization_compatibility :
+    forall U psi, is_unitary(U) implies sum(D(U * psi)) = sum(D(psi))
+
+  conclude descent_is_quadratic :
+    D(psi) = abs(psi)^2
+
+  proof quadratic_selected : lean ConditionalQuadraticDescent
+
+  proof boundary :
+    Hilbert_space_is_not_uniquely_forced
+    and quadratic_forms_are_naturally_selected_under_reversible_interference
+
+observe p_not_2_breaks_unitary_mass(p, U, psi, epsilon) :
+  p != 2 implies
+    abs(sum(abs(U * psi)^p) - sum(abs(psi)^p)) > epsilon
+
+// ════════════════════════════════════════════════════════════════════
+// A.S6: DFT UNIQUENESS AND NON-NORMALITY (Tier 1 Promotion)
+// ════════════════════════════════════════════════════════════════════
+
+// ////////////////////////////////////////////////////////////////////////////
+// A.S6 -- DFT Uniqueness for Cyclic Shift
+// ////////////////////////////////////////////////////////////////////////////
+proposition DFTUniqueness where
+  variable N : Nat
+  assume N_valid : N >= 2
+  assume cyclic_shift : S = shift_operator(Z_N)
+
+  conclude dft_basis_unique :
+    eigenbasis(S) = DFT_basis(N) up to phase_permutation
+
+  proof dft_uniqueness : lean DFTUniqueness
+
+observe transform_falsification(T, N, epsilon) :
+  T != DFT_basis(N) implies
+    diagonalization_error(T, shift_operator(Z_N)) > epsilon
+
+// ////////////////////////////////////////////////////////////////////////////
+// A.S7 -- Non-Normality Forces Complex Representation
+// ////////////////////////////////////////////////////////////////////////////
+// Pure cyclic shift S is unitary (hence normal), but has complex eigenvalues.
+// The physical transport operator T = (1/π)S + ε·diag is non-normal.
+// Non-normality forces complex eigenbasis.
+proposition NonNormalForcesComplex where
+  variable S : LinearOperator
+
+  assume non_normal : commutator(S, adjoint(S)) != 0
+
+  conclude complex_required :
+    real_diagonalization(S) fails
+    and exists complex_eigenbasis(S)
+
+  proof non_normal_forces_complex : lean NonNormalForcesComplex
+
+observe cyclic_shift_complex_eigenvalues(N, epsilon) :
+  N >= 3 implies
+    exists k, abs(imag(eigenvalue(shift_operator(Z_N), k))) > epsilon
+
+// ////////////////////////////////////////////////////////////////////////////
+// A.Observe -- Quantum Validation Harnesses
+// ////////////////////////////////////////////////////////////////////////////
+observe double_slit_interference(params, epsilon) :
+  simulated_pattern(params) matches interference_reference(params, epsilon)
+
+observe bell_violation(params, epsilon) :
+  CHSH_value(params) > 2 + epsilon
+
+observe group_stability(group, G, steps, epsilon) :
+  defect_transport_converges(group, G, steps, epsilon)
+
+// ////////////////////////////////////////////////////////////////////////////
+// Bridge.S5 -- Unitary Lift Law
+// ////////////////////////////////////////////////////////////////////////////
+// Unitaries = mass-preserving automorphisms of the L2 envelope of L1 obstruction.
+// U does not repair h₁. U redistributes obstruction mass reversibly.
+// Three layers:
+//   L1 layer:        conserved observable obstruction mass
+//   Hilbert layer:   reversible phase-bearing redistribution (unitaries)
+//   Evaluator layer: irreversible accepted descent (Φ₁ or Ξ descends)
+
+law UnitaryLiftLaw where
+  proof mass_conservation :
+    forall U h1 theta,
+      is_unitary(U)
+      implies l2_norm_sq(U * HilbertLift(abs(h1) / l1_norm(h1), theta))
+              = l2_norm_sq(HilbertLift(abs(h1) / l1_norm(h1), theta))
+
+  proof unitarity_forced :
+    forall U,
+      (forall psi, l2_norm_sq(U * psi) = l2_norm_sq(psi))
+      implies adjoint(U) * U = identity
+
+  proof descended_weights_valid :
+    forall U h1 theta,
+      is_unitary(U) implies
+        let psi_prime = U * HilbertLift(abs(h1) / l1_norm(h1), theta) in
+        forall e, DescentMap(psi_prime)(e) >= 0
+        and sum(DescentMap(psi_prime)) = 1
+
+// ════════════════════════════════════════════════════════════════════
+// CATEGORICAL STRUCTURE: Lift/Descent Functors
+// ════════════════════════════════════════════════════════════════════
+
+// ////////////////////////////////////////////////////////////////////////////
+// Cat.S2 -- Descent Equivalence Relation
+// ////////////////////////////////////////////////////////////////////////////
+// c ~ c'  iff  |c_gamma|^2 = |c'_gamma|^2  for all gamma
+// D_Gamma factors through the quotient: D = D_bar ∘ q
+proof descent_factors_through_quotient :
+  forall c c',
+    descent_equivalent(c, c')
+    implies DescentMap(c) = DescentMap(c')
+
+// ////////////////////////////////////////////////////////////////////////////
+// Cat.S3 -- Lemma 3.1: Row-Sparsity of Descent-Compatible Maps
+// ////////////////////////////////////////////////////////////////////////////
+proposition RowSparsityLemma where
+  variable U : LinearMap(Complex^Gamma, Complex^Gamma')
+
+  assume descent_compatible :
+    forall c c',
+      descent_equivalent(c, c')
+      implies descent_equivalent(U(c), U(c'))
+
+  conclude row_sparse :
+    forall j, at_most_one_nonzero(row(U, j))
+
+  proof sparsity : lean RowSparsityLemma
+
+  proof structural_limitation :
+    not_all_linear_maps_preserve_descent_equivalence
+    and descent_compatibility_strictly_forces_row_sparsity
+
+  certify RowSparsityCheck(U) where
+    condition sparse : is_row_sparse(U)
+    emits rust
+
+  observe descent_compatibility_test(U, c, num_trials, tol) :
+    descent_compatible_empirical(U, c, num_trials, tol)
+
+// ////////////////////////////////////////////////////////////////////////////
+// Cat.S4 -- Weight Category and Descent Functor
+// ////////////////////////////////////////////////////////////////////////////
+// Objects: (Gamma, w) with w in R_>=0^Gamma
+// Morphisms: modulus-dependent row-sparse operations (permutations, scalings)
+// Functor D : Lift_comp -> Wt
+//   On objects: D(Gamma, c) = (Gamma, |c|^2)
+//   On morphisms: D(U)(|c|^2) = |U(c)|^2  (well-defined by row-sparsity)
+
+correspondence DescentFunctor : LiftComp <-> WeightCategory where
+  proof functorial :
+    forall U V,
+      D(V compose U) = D(V) compose D(U)
+
+  proof section_property :
+    forall w theta,
+      D(L(w, theta)) = w
+
+// ////////////////////////////////////////////////////////////////////////////
+// Cat.S5 -- Lift as Section Choice
+// ////////////////////////////////////////////////////////////////////////////
+// L(w; theta)_gamma = sqrt(w_gamma) * e^{i theta_gamma}
+// For each theta: D ∘ L_theta = id_W
+
+proof lift_section :
+  forall w theta,
+    DescentMap(HilbertLift(w, theta)) = w
+
+// ////////////////////////////////////////////////////////////////////////////
+// Cat.S6 -- Proposition A.1: Conditional Quadratic Uniqueness
+// ////////////////////////////////////////////////////////////////////////////
+proposition QuadraticUniqueness where
+  variable F : Map(Complex^Gamma, NonNegativeReal^Gamma)
+
+  assume orthogonal_additivity :
+    forall c_A c_B,
+      orthogonal(c_A, c_B)
+      implies F(c_A + c_B) = F(c_A) + F(c_B)
+  assume phase_invariance :
+    forall c theta,
+      F(exp(i * theta) * c) = F(c)
+  assume continuity : continuous(F)
+  assume positivity : forall c, F(c) >= 0
+
+  // Note: additionally requires Gleason structure for N >= 3
+  assume gleason_applicable : dim(Gamma) >= 3
+
+  conclude quadratic_form :
+    forall c gamma, F(c)(gamma) = k * abs(c(gamma))^2
+
+  proof gleason_projection : lean GleasonQuadratic
+
+// ════════════════════════════════════════════════════════════════════
+// LAYER B: MEASUREMENT, INTERFERENCE, AND NONCOMMUTATIVITY
+// ════════════════════════════════════════════════════════════════════
+//
+// Obstruction ontology:
+//   ω₁        observed incompatibility
+//   d₀α*      best classical repair
+//   h₁        irreducible remainder (pre-state tension, NOT a quantum state)
+//   ρ(h₁)     state shadow (first place obstruction becomes state-like)
+//   φ*        optimal measurement/context witness (dual observer)
+//   ρ(φ*)     observer shadow
+//   Ξ         measurement mismatch (how far witness is from obstruction)
+//
+// Key insight:
+//   h₁ is not "like" a quantum state.  h₁ is pre-state tension.
+//   ρ(h₁) is the first place the obstruction becomes state-like.
+//   φ* is the dual observer.
+//   Ξ measures mismatch between what the obstruction IS and how it can be WITNESSED.
+
+// ////////////////////////////////////////////////////////////////////////////
+// B.S7 -- Section 7: The Mathematical Dictionary: L2 Hodge Shadow vs. L1 Native Split
+// ////////////////////////////////////////////////////////////////////////////
+// L2 (Hodge):  delta = B f2* + h2    (orthogonal projection, observe only)
+// L1 (Native): delta = B f1* + r1    (quotient-minimizing primal split)
+// Bridge:      L2 closure: B^T h2 = 0
+//              L1 closure: B^T p* = 0  (dual witness replaces harmonic)
+
+observe l2_hodge_shadow(delta, epsilon) :
+  l2_norm(delta - exact_l2(delta) - harmonic_l2(delta)) < epsilon
+
+observe l1_native_split(delta, epsilon) :
+  l1_norm(delta - exact_l1(delta) - irr_l1(delta)) < epsilon
+
+// ////////////////////////////////////////////////////////////////////////////
+// B.S8 -- Section 8: Measurement as Fixed-Point Descent
+// ////////////////////////////////////////////////////////////////////////////
+// Measurement is not wavefunction collapse. Not many worlds.
+// Measurement = drive Ξ → 0 while Φ₁ is fixed.
+// That is: align the witness with the obstruction.
+//
+// Φ₁ asks: is there irreducible obstruction?
+// Ξ asks: has the witness aligned with it?
+//
+// "Measurement" = the alignment process: ρ(h₁) → ρ(φ*)
+// When Ξ = 0, the witness has locked onto the obstruction.
+
+evaluator WitnessLockingEvaluator where
+  certify WitnessAlignment(prev, curr) where
+    condition phi_fixed : abs(PhiClass(curr) - PhiClass(prev)) < tol
+    condition xi_decreasing : QuantumXi(curr) < QuantumXi(prev)
+    emits rust
+
+observe fixed_point_convergence(T, delta, N, epsilon) :
+  l1_norm(T^N(delta) - T^(N+1)(delta)) < epsilon
+
+observe witness_locking(omega, N, epsilon) :
+  let trajectory = iterate_dual_driven(omega, N) in
+    QuantumXi(trajectory(N)) < epsilon
+    and abs(PhiClass(trajectory(N)) - PhiClass(trajectory(N-1))) < epsilon
+
+// ////////////////////////////////////////////////////////////////////////////
+// B.S8.1 -- Section 8.1: Conditional Quadratic Lift
+// ////////////////////////////////////////////////////////////////////////////
+// Hilbert space is the square-root presentation of L1 obstruction mass.
+//
+// ψ_e = sign(h_e) sqrt(|h_e| / ||h||₁)   →   |ψ_e|² = |h_e| / ||h||₁
+//
+// Born is literally the square-root encoding of normalized L1 obstruction.
+// Phase is not primitive probability.
+// Phase is bookkeeping for cancellation geometry before L1 descent.
+//
+// The QM engine is the loop:
+//   L1 → sqrt lift → complex interference → |·|² descent → L1
+//
+// Interference = signed obstruction cancellation before descent to weights:
+//   (√a·e^{iθ_a} + √b·e^{iθ_b})²  contains cross terms.
+//   In obstruction language: phase encodes cancellation geometry.
+
+proof born_is_normalized_obstruction :
+  forall h1, h1 != 0 implies
+    let psi = sign(h1) * sqrt(abs(h1) / l1_norm(h1)) in
+    forall e, abs(psi(e))^2 = abs(h1(e)) / l1_norm(h1)
+
+observe interference_cross_terms(a, b, theta_a, theta_b) :
+  let c = sqrt(a) * exp(i * theta_a) + sqrt(b) * exp(i * theta_b) in
+    abs(c)^2 = a + b + 2 * sqrt(a * b) * cos(theta_a - theta_b)
+
+observe interference_vanishes_incoherent(a, b, n_samples, epsilon) :
+  abs(E_haar(abs(sqrt(a) * exp(i * theta) + sqrt(b) * exp(i * phi))^2) - (a + b)) < epsilon
+
+// ////////////////////////////////////////////////////////////////////////////
+// B.S8.3 -- Section 8.3: Commutator as Lift-Project Path Mismatch
+// ////////////////////////////////////////////////////////////////////////////
+// Two witnesses A, B applied in different orders produce different residuals:
+//   h_AB = residual after applying witness A then witness B
+//   h_BA = residual after applying witness B then witness A
+//
+// K(A,B,ω) := ||ρ(h_AB) - ρ(h_BA)||₁
+//
+// QM appears when K > 0  (order-dependent obstruction descent)
+// Classicality appears when K = 0  (order-independent / globally glueable)
+//
+// Noncommutativity = path-dependent obstruction repair.
+// [A,B] ≠ 0 means: different obstruction residues after different
+// witness alignments.
+//
+// The commutator at density level:
+//   Δ_AB = ||ρ(h_AB) - ρ(h_BA)||₁
+//
+// classical = globally glueable / order-independent repair
+// quantum = order-dependent obstruction descent
+
+operator WitnessComposition : (Witness, Witness, EdgeCochains) -> EdgeCochains where
+  WitnessComposition(A, B, omega) = apply_witness(B, apply_witness(A, omega))
+  emits rust
+  forbid acceptance
+
+certify CommutatorGapCertificate(A, B, omega) where
+  condition h_AB_valid : well_formed(residual(apply_witness(B, apply_witness(A, omega))))
+  condition h_BA_valid : well_formed(residual(apply_witness(A, apply_witness(B, omega))))
+  condition gap_nonneg : MeasurementCommutatorGap(A, B, omega) >= 0
+  emits rust
+
+// K = 0 implies classical (commuting witnesses)
+proof classical_iff_commuting :
+  forall A B omega,
+    MeasurementCommutatorGap(A, B, omega) = 0
+    implies rho(residual(apply_witness(B, apply_witness(A, omega))))
+            = rho(residual(apply_witness(A, apply_witness(B, omega))))
+
+observe noncommutative_gap(A, B, omega, epsilon) :
+  MeasurementCommutatorGap(A, B, omega) > epsilon
+
+observe commutative_collapse(A, B, omega, epsilon) :
+  MeasurementCommutatorGap(A, B, omega) < epsilon
+
+// ////////////////////////////////////////////////////////////////////////////
+// B.S10a -- Operational Commutator Gap Requires Exponentiated Contexts
+// ////////////////////////////////////////////////////////////////////////////
+// Raw Pauli matrices are self-inverse (X²=I), so XY differs from YX
+// only by global phase → K(X,Y;ψ) = 0 for all ψ.
+// Exponentiated unitaries exp(iθA) break this degeneracy.
+
+operator ContextUnitary : HermitianWitness -> UnitaryWitness where
+  ContextUnitary(A, theta) = exp(i * theta * A)
+  emits rust
+  forbid acceptance
+
+observe raw_pauli_global_phase_collapse(A, B, psi, epsilon) :
+  raw_self_inverse(A) and raw_self_inverse(B)
+  implies MeasurementCommutatorGap(A, B, psi) < epsilon
+
+observe exponentiated_context_gap(A, B, thetaA, thetaB, psi, epsilon) :
+  let U_A = ContextUnitary(A, thetaA) in
+  let U_B = ContextUnitary(B, thetaB) in
+    operator_commutator_norm(U_A, U_B) > epsilon
+    and MeasurementCommutatorGap(U_A, U_B, psi) > epsilon
+
+// ////////////////////////////////////////////////////////////////////////////
+// B.S11 -- Commutator in Lifted Form (Unitary Lift)
+// ////////////////////////////////////////////////////////////////////////////
+// With unitary lifts U_A, U_B:
+//   ψ_AB := U_B · U_A · ψ
+//   ψ_BA := U_A · U_B · ψ
+// Both have identical L2 norm (both unitary).
+// Commutator is invisible until projection:
+//   ||ψ_AB||₂ = ||ψ_BA||₂  (always)
+// Mismatch only appears after descent:
+//   K(A,B;ψ) := || |ψ_AB|² - |ψ_BA|² ||₁
+
+proof commutator_invisible_before_projection :
+  forall U_A U_B psi,
+    is_unitary(U_A) and is_unitary(U_B)
+    implies l2_norm(U_B * U_A * psi) = l2_norm(U_A * U_B * psi)
+
+proof observable_commutator_implies :
+  forall U_A U_B,
+    // If [U_A, U_B] != 0 and the projection separates their action
+    (U_A * U_B != U_B * U_A) and projection_separates_action(U_A, U_B)
+    implies exists psi,
+      l1_norm(DescentMap(U_B * U_A * psi) - DescentMap(U_A * U_B * psi)) > 0
+
+// ////////////////////////////////////////////////////////////////////////////
+// B.S8.4 -- Section 8.4: Decoherence as Phase Destruction
+// ////////////////////////////////////////////////////////////////////////////
+// Decoherence = erase off-diagonal phase correlations.
+// CORRECTION: decoherence in basis E does NOT universally kill commutators
+// measured in a different basis. This is a genuine quantum fact.
+//
+// What IS proven:
+//   - Maximally mixed state (I/d) has K=0 for all operators.
+//   - Decoherence basis-reduces commutator gap on average.
+//   - Decoherence in a mismatched basis may leave K > 0.
+//
+// Complete chain:
+//   lift(ψ) → unitary evolution → commutator effects
+//   → decoherence → reduces K → full mixing kills K
+//
+// quantum = pre-decoherence lifted regime
+// classical = post-decoherence L1 regime (limit: maximally mixed)
+
+operator Decoherence : DensityMatrix -> DensityMatrix where
+  Decoherence(rho) = diagonal(rho)
+  emits rust
+  forbid acceptance
+
+proof maximally_mixed_commutator_zero :
+  forall U_A U_B dim,
+    is_unitary(U_A) and is_unitary(U_B)
+    implies MeasurementCommutatorGapDensity(U_A, U_B, identity(dim) / dim) = 0
+
+observe decoherence_reduces_average_gap(ensemble, basis, epsilon) :
+  average_K(decohere_in_basis(ensemble, basis))
+    <= average_K(ensemble) + epsilon
+
+observe basis_decoherence_not_absolute(U_A, U_B, rho, basis, epsilon) :
+  MeasurementCommutatorGapDensity(U_A, U_B, decohere_in_basis(rho, basis)) > epsilon
+
+// ////////////////////////////////////////////////////////////////////////////
+// B.S13 -- Wild-Horse Descent (observe only — not certified)
+// ////////////////////////////////////////////////////////////////////////////
+// Phi_1 descends naturally under random dual-driven edge perturbations
+// without an evaluator. Physics-like, but not yet theorem.
+
+observe wild_horse_phi_descent(seed, steps, epsilon) :
+  Phi1(final(seed, steps)) < Phi1(initial(seed)) - epsilon
+
+// ════════════════════════════════════════════════════════════════════
+// LAYER C: MANY-WORLDS BRANCH BLOCKADE (Conditional/Conjecture)
+// ════════════════════════════════════════════════════════════════════
+
+// ////////////////////////////////////////////////////////////////////////////
+// C.S9 -- Section 9: Geometric Definitions for Stable Sub-worlds
+// ////////////////////////////////////////////////////////////////////////////
+// Definition 8.1: Identity-supporting class [delta] != 0 with Phi([delta]) > 0
+//                 localized over a globally non-exact cycle C ⊆ G
+//
+// Definition 8.2: Non-duplicable minimal support — any edge partition
+//                 E(C) = E_A ⊔ E_B produces acyclic components
+//
+// Definition 8.3: Admissible branch localization — partition G into
+//                 (G_A, G_B) with pi_A, pi_B projections, requiring
+//                 Phi(pi_A(delta)) > 0 and Phi(pi_B(delta)) > 0
+
+// ////////////////////////////////////////////////////////////////////////////
+// C.S9 -- Conjecture 8.1: Functorial Localization Failure for Non-Duplicable Support
+// ////////////////////////////////////////////////////////////////////////////
+// This is a CONJECTURE, not a theorem. Marked as observe only.
+
+observe branch_blockade_witness(G, cycle, partition, epsilon) :
+  let (G_A, G_B) = partition in
+    minimal_support_cycle(G, cycle)
+    and Phi(pi_A(delta, G_A)) < epsilon
+    and Phi(pi_B(delta, G_B)) < epsilon
+
+observe cycle_partition_breaks_support(G, cycle, n_partitions) :
+  forall partition in enumerate_partitions(G, cycle, n_partitions),
+    acyclic(partition.A) or acyclic(partition.B)

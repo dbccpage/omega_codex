@@ -1,0 +1,403 @@
+// Paper Alpha: Primitive Axiomatics of Cohomological Obstruction Theory
+// Version: v003 (Foundation Hardening)
+// Domain: Cohomology / Presheaf Theory — Conditional Rigidity, R_cl Flow, M-Compatible Gauges
+// Dependency: L020 (Category Basics), L028 (Homological Algebra)
+//
+// Target contract:
+//   proof   → Lean4 theorem
+//   certify → Rust runtime verifier (finite concrete data only)
+//   observe → Python experiment only
+
+// ── Typed Functionals ───────────────────────────────────────────────
+functional PhiRaw       : L1Norm                // inf_f |δ - d₀f|_J
+functional Phi1         : CohomologicalNorm     // quotient norm = ||[δ]||_{C¹/im(d₀)}
+functional Gamma2       : ClosureRuptureNorm    // ||d₁ h₁||₁
+functional Omega2       : SignedClosureCharge   // d₁ h₁ (signed)
+functional RclRatio     : Real                  // Γ₂ / Φ₁
+functional Xi           : Real                  // representative distortion (Paper 006, opaque here)
+functional ObsTotal     : Real                  // Obs_O(δ) = A({j_e(δ_e)}_e)
+
+// ── Observer Triple (§1.4) ──────────────────────────────────────────
+structure Observer where
+  aggregation   : AggregationLaw            // A : multiset(R≥0) → R≥0
+  monoid        : TransformationMonoid      // M = {M_e ⊂ End(D_e)}_e
+  gauge         : LocalGaugeFamily          // J = {j_e : D_e → R≥0}_e
+
+// ── Lawfulness Boundary ─────────────────────────────────────────────
+law PaperAlphaLawfulness where
+  forbid arbitrary_gauge in Core
+  forbid heuristic_score in Core
+  forbid l2_norm in Core  // ℓ² is a distinct observer, not core
+  allow only PhiRaw Phi1 Gamma2 RclRatio Xi as descent_functionals
+
+// ////////////////////////////////////////////////////////////////////////////
+// §1.0 -- Carrier-General Defect Systems
+// ////////////////////////////////////////////////////////////////////////////
+operator PrimitiveDifference : GenericCarrier -> PhiRaw where
+  PrimitiveDifference(s) = l1_norm(coboundary(s))
+  emits rust
+  requires lean theorem PrimitiveDifferenceFaithful
+
+  proof scalar_limit_strictness :
+    forall s, phi_raw(s) = 0 implies s_is_global_section
+
+  // Carrier-general: K assigns local state spaces F(v),
+  // evaluative comparisons r_{b,a} : F(b) → F(a),
+  // edge defect δ_e(s) ∈ D_e,
+  // faithful gauge j_e : D_e → R≥0.
+  // Scalar ℝ model recovered under antisymmetry + linearity + faithfulness.
+
+// ////////////////////////////////////////////////////////////////////////////
+// §1.1 -- Trace Instrumentation Bridge (Lawvere Shadow)
+// ////////////////////////////////////////////////////////////////////////////
+correspondence TraceInstrumentation : PartialEvaluationTrace <-> ObstructionCarrier where
+  loop_inconsistency(tau) = unclosed_dependency_cycles(tau)
+  status STRUCTURAL_CONJECTURE  // Not a derivation of Φ₁ from undecidability
+
+  proof shadow_mapping :
+    forall tau, non_exact_trace(tau) implies Phi1(tau) > 0
+    // Phi1 measures metric shadow of recorded evaluation failure,
+    // NOT abstract undecidability itself.
+
+  certify TraceObstructionPositive(tau) where
+    condition metric_shadow : Phi1(tau) > 0
+    emits rust
+
+// ////////////////////////////////////////////////////////////////////////////
+// §1.2 -- Evaluation Preorder Emergence
+// ////////////////////////////////////////////////////////////////////////////
+presheaf BanachPresheaf(EvaluationPreorder) where
+  section local_observation : BanachPresheaf(EvaluationPreorder)
+  section strict_restriction : BanachPresheaf(EvaluationPreorder)
+  status MODEL_DERIVED  // requires reflexive-transitive closure + nerve choice
+
+  // Forcing chain:
+  //   localization → dependency → reflexivity + transitivity
+  //   → Evaluation Preorder → finite directed graph P = (V, E)
+  //
+  // Simplicial structure:
+  //   0-simplices = V (observation sites)
+  //   1-simplices = E (pairwise comparisons)
+  //   2-simplices = S₂(P) (triple consistency)
+
+  proof simplicial_mapping : forall P, induces_cochain_sequence(P)
+
+  certify CohomologyCarrierComputes(P, s) where
+    condition topological_edge_count : len(coboundary(s)) = num_edges(P)
+    emits rust
+
+// ////////////////////////////////////////////////////////////////////////////
+// §1.3 -- Cohomological Split + ΦΓR Obstruction Signature
+// ////////////////////////////////////////////////////////////////////////////
+cohomology CohomologicalSplit : BanachPresheaf -> BanachPresheaf where
+  CohomologicalSplit(s) = decompose_h1(s)
+  emits rust
+
+  // Quotient magnitude:
+  //   Φ₁ := ||[δ]||_{C¹/im(d₀)} = inf_f ||δ - d₀f||_J
+  //   h₁ := δ - d₀f*
+
+  proof h1_exactness_kernel :
+    forall s, exact(s) implies Phi1(s) = 0
+
+  // Residual Quotient Space:
+  //   Q¹(P) := C¹(P) / im(d₀)
+  //   κ¹ : Q¹(P) → C²(P), κ¹([h]) := d₁h  (well-defined by d₁∘d₀ = 0)
+
+  // Core Sector Split:
+  //   closed sector:  ZQ¹(P) = ker(κ¹) = H¹(P)
+  //   open sector:    im(κ¹) = Curv¹(P) ⊂ C²(P)
+
+  // Exact Sequence:
+  //   0 → H¹(P) → Q¹(P) --κ¹--> im(d₁) → 0
+
+// -- Two-Axis Obstruction Signature (Φ₁, Γ₂) --
+definition PhiGammaSignature where
+  Phi1_def(h)  = inf_alpha norm(h + d0(alpha), 1)  // irreducible quotient mass
+  Gamma2_def(h) = norm(d1(h), 1)                     // closure-failure mass
+  Omega2_def(h) = d1(h)                              // signed closure charge
+
+// Theorem E — ΦΓ Obstruction Signature Bounds
+theorem PhiGammaBounds where
+  forall h in Q1(P),
+    Phi1(h) >= 0                                               // (1)
+    Gamma2(h) >= 0                                             // (1)
+    Phi1(h) = 0 iff h = 0 in Q1(P)                            // (2)
+    Gamma2(h) = 0 iff h in H1(P)                               // (3)
+    Gamma2(h) <= norm_op(d1, 1_to_1) * Phi1(h)                // (4)
+    // (5) No universal positive lower bound Γ₂ ≥ c·Φ₁ when H¹ ≠ 0
+  maps lean theorem PhiGammaSignatureBounds
+
+// -- Closure Ratio --
+definition ClosureRatio where
+  R_cl(h) = Gamma2(h) / Phi1(h)         // when Phi1 > 0
+  r_cl(h) = R_cl(h) / norm_op(d1, 1_to_1)  // normalized to [0,1]
+
+theorem ClosureRatioBound where
+  forall h in Q1(P), Phi1(h) > 0 implies
+    0 <= R_cl(h) <= norm_op(d1, 1_to_1)
+  maps lean theorem ClosureRatioBounded
+
+// -- R_cl-Controlled Dynamics (Guardrail Flow) --
+certify RclGuardedDescent(X_prev, X_next, R_max) where
+  // Gate: R_cl must not exceed bound
+  condition closure_guard : RclRatio(X_next) <= R_max
+
+  // Lexicographic acceptance:
+  // A. Φ₁ strict descent + R_cl ≤ R_max
+  condition phi_descent : Phi1(X_next) < Phi1(X_prev)
+
+  // OR B. Φ₁ unchanged + Γ₂ strict descent
+  // OR C. Φ₁ unchanged + Γ₂ unchanged + Ξ strict descent
+
+  emits rust
+  maps lean theorem GuardedDescentConvergence
+
+// Theorem — R_cl Guarded Descent Convergence
+theorem RclGuardedDescentConvergence where
+  given sequence {X_t} satisfying
+    Phi1(X_{t+1}) < Phi1(X_t)
+    RclRatio(X_{t+1}) <= R_max
+  conclude
+    Phi_t is strictly_decreasing
+    Gamma_t <= R_max * Phi_t
+    Phi_t -> 0 implies Gamma_t -> 0
+    // Cannot converge to vanishing Φ₁ with nonzero Γ₂
+  maps lean theorem RclGuardedDescentConvergence
+
+// Flow Types Classification
+enumeration FlowType where
+  stable_repair     = Phi_decreases and R_decreases
+  quotient_only     = Phi_decreases and R_stable
+  dangerous_repair  = Phi_decreases and R_increases
+  closure_repair    = Phi_stable and Gamma_decreases
+  bad_transition    = Phi_increases
+
+// Adaptive Damage Budget
+constraint AdaptiveDamageBudget(lambda) where
+  R_next <= R_curr + lambda * (Phi_curr - Phi_next) / Phi_curr
+  // Closure-ratio damage must be paid for by quotient descent
+
+// ////////////////////////////////////////////////////////////////////////////
+// §1.4 -- Conditional Rigidity (Disjoint Observer Consistency)
+// ////////////////////////////////////////////////////////////////////////////
+proposition L1ConditionalRigidity where
+  variable obs : Observer(AggregationLaw, TransformationMonoid, GaugeFamily)
+
+  assume RE         : ReplicaExtensive(obs)
+  assume MaxSym     : MaximalSymmetry(obs)     // M_e = End_b(V_e)
+  assume Scalar     : ScalarStalk(obs)
+  assume Decompose  : EdgeDecomposable(obs)
+
+  conclude terminal_l1 :
+    exists alpha, alpha > 0 and obs = alpha * l1_norm
+
+  proof unique_aggregation : lean Aczel_Disjoint_Consistency
+  // Aczél's theorem + RE + decomposability + homogeneity + convexity
+  // forces g linear, hence additive → ℓ¹ over edges.
+
+// Theorem 003-A — Conditional ℓ¹ Aggregation from Replica Additivity
+theorem ConditionalL1Aggregation where
+  given aggregation A satisfying
+    edge_decomposability
+    permutation_invariance
+    positive_homogeneity
+    convexity
+    replica_extensivity
+  conclude A({a_e}) = sum_e(a_e)
+  maps lean theorem ConditionalL1FromRE
+
+// Theorem F — Disjoint Additivity Characterization
+theorem DisjointAdditivityCharacterization where
+  given J continuous, positively_homogeneous, monotone,
+        decomposable, defined_on_finite_disjoint_unions
+  conclude
+    additive_over_disjoint implies RE
+    RE_identical_replicas implies disjoint_additivity
+      only_after associativity_axiom
+  maps lean theorem DisjointAdditivityIffRE
+
+// Observer Class Taxonomy
+enumeration ObserverClass where
+  O_RE     = aggregation_sum          satisfies_RE true
+  O_max    = aggregation_max          satisfies_RE false
+  O_avg    = aggregation_mean         satisfies_RE false
+  O_sat    = aggregation_capped_sum   satisfies_RE false
+  O_corr   = aggregation_cross_terms  satisfies_RE false
+  O_lp     = aggregation_lp_compress  satisfies_RE false  // p > 1
+
+observe l2_subadditive_violation(epsilon) :
+  exists A, abs(J(A_union_A) - 1.414 * J(A)) < epsilon
+
+// ////////////////////////////////////////////////////////////////////////////
+// §1.5 -- M-Compatible Obstruction Theory Classification
+// ////////////////////////////////////////////////////////////////////////////
+// Parent framework: M-compatible theory. ℓ¹ = terminal/maximal-symmetry case.
+
+definition MCompatibleGauge where
+  variable V_e : BanachSpace
+  variable M_e : Monoid(End(V_e))
+  variable j_e : V_e -> R_nonneg
+
+  axiom compatibility  : forall T in M_e, j_e(T(x)) <= norm(T) * j_e(x)
+  axiom faithfulness   : j_e(x) = 0 iff x = 0
+  axiom homogeneity    : j_e(lambda * x) = abs(lambda) * j_e(x)
+  axiom subadditivity  : j_e(x + y) <= j_e(x) + j_e(y)
+
+  // Global diagnostic: J_M(δ) = Σ_e j_e(δ_e)
+
+// Theorem A — Gauge Order Reversal
+theorem GaugeOrderReversal where
+  given M1 subset M2 subset End_b(V)
+  conclude Gauge(V, M2) subset Gauge(V, M1)
+  // Increasing symmetry reduces allowed gauge class
+  maps lean theorem GaugeOrderReversal
+
+// Theorem B — Maximal Symmetry Rigidity
+theorem MaximalSymmetryRigidity where
+  given M = End_b(V), j faithful homogeneous subadditive M_compatible
+  conclude exists c > 0, j(x) = c * norm(x)
+  maps lean theorem MaxSymRigidity
+
+// Theorem C — Additive Maximal-Symmetry Obstruction
+theorem AdditiveMaxSymObstruction where
+  given V_e with M_e = End_b(V_e)
+  conclude J(delta) = sum_e(c_e * norm(delta_e))
+  // Edge-transitive → c_e = c uniformly
+  maps lean theorem AddMaxSymObstruction
+
+// Theorem D-1 — Graph Automorphism Symmetry
+theorem GraphAutomorphismSymmetry where
+  given E partitioned into automorphism_orbits O_1..O_k
+  conclude J(delta) = sum_i(c_i * sum_{e in O_i}(norm(delta_e)))
+  // Uniform ℓ¹ only when graph is edge-transitive
+  maps lean theorem GraphAutSymmetry
+
+// Theorem D-2 — Signed-Permutation Stalk Symmetry
+theorem SignedPermutationSymmetry where
+  given V = R^k, M = signed_permutation_group
+  conclude compatible_gauges = symmetric_unconditional_norms
+  // Admits ℓ¹, ℓ², ℓ^∞ — does NOT force pure ℓ¹
+  maps lean theorem SignedPermSymmetry
+
+// Theorem D-3 — Diagonal Contractions
+theorem DiagonalContractions where
+  given V = R^k, M = diag_contraction_monoid
+  conclude compatible_gauges = unconditional_coordinatewise_monotone
+  // Admits weighted ℓ^p, Orlicz, polyhedral gauges
+  maps lean theorem DiagContractions
+
+// -- Non-ℓ¹ Models (Observe Only) --
+
+// Model I: Vector-valued bond defects J_{2,1}
+observe vector_mixed_norm(G, omega) :
+  Phi21(G, omega) = inf_alpha sum_e norm2(omega_e - d0_alpha_e)
+  // ℓ¹(E; ℓ²(R^k)) — RE outer, SO(k) inner
+
+observe vector_mixed_triangle_experiment :
+  // Triangle: ω₀₁=(1,0), ω₁₂=(0,1), ω₂₀=(0,0)
+  // Prediction A (scalar ℓ¹): Φ = 2
+  // Prediction B (J_{2,1}):   Φ = √2 ≈ 1.414
+  // Discrepancy: √2 — falsifiable fork
+  scalar_l1_prediction = 2.0
+  vector_j21_prediction = 1.414
+
+// Model II: Quantum trace-norm inconsistency
+observe quantum_cptp_norm(rho, sigma) :
+  trace_distance(rho, sigma) <= 1.0
+  // ℓ¹(E; T₁(H)) — RE outer, trace-norm inner
+  // Dual witnesses: bounded divergence-free observable fields
+  // Helstrom effect operators for traceless residuals
+
+// ////////////////////////////////////////////////////////////////////////////
+// §1.6 -- Dual Observability: ℓ¹–ℓ^∞ Strong Duality
+// ////////////////////////////////////////////////////////////////////////////
+// Theorem (Dual Observability):
+//   Φ([δ]) = min_f ||δ - d₀f||₁ = max_φ {⟨φ, δ⟩ : ||φ||_∞ ≤ 1, d₀*φ = 0}
+//
+//   primal: minimize over gauge (remove what can be fixed)
+//   dual:   maximize observable inconsistency (detect what cannot)
+//
+//   ℓ¹ defines the obstruction.
+//   ℓ^∞ defines the detector.
+
+certify DualWitnessCertificate(phi, h1, Phi1) where
+  condition div_free     : d0_adjoint(phi) = 0
+  condition linf_bounded : linf_norm(phi) <= 1
+  condition saturation   : pairing(phi, h1) = Phi1
+  emits rust
+  maps lean theorem L1StrongDuality
+
+observe numerical_gap(epsilon) :
+  forall G omega, abs(primal(G, omega) - dual(G, omega)) <= epsilon
+
+// ////////////////////////////////////////////////////////////////////////////
+// §1.7 -- Audit: What Is Derived and What Is Injected
+// ////////////////////////////////////////////////////////////////////////////
+// DERIVED WITHIN STATED ASSUMPTIONS:
+//   - Primitive difference D(x,y) = y − x           (antisymmetry + linearity + faithfulness)
+//   - Positive obstruction can occur                  (non-exact edge fields; Lawvere traces)
+//   - Evaluation Preorder P                           (reflexive-transitive closure)
+//   - Simplicial structure from P                     (chosen nerve/thickening)
+//   - Cochain complex C⁰ → C¹ → C²                  (simplicial + coboundary)
+//   - d₁ ∘ d₀ = 0                                    (antisymmetry of D + simplicial identities)
+//   - Decomposition δ = d₀f* + h₁                    (quotient norm + attainment)
+//   - Additive aggregation J(δ) = Σ j_e              (RE + decomposability + regularity)
+//   - Maximal-symmetry local gauge = scalar norm      (maximal bounded-linear functoriality)
+//   - Dual Φ = max ⟨φ,δ⟩                             (LP strong duality on finite graphs)
+//   - ker(B^T) = observable circulation space         (algebraic transpose constraint)
+//
+// INJECTED (explicit assumptions):
+//   - Scalar carrier (ℝ)                              (§1.0)
+//   - Banach stalk F(x)                               (§1.5)
+//   - Cartesian closure for Lawvere                   (§1.1)
+//   - Edge-decomposable aggregation                   (§1.4)
+//   - Attainment of inf as min                        (finite-dim or closedness)
+//
+// NOT CLAIMED:
+//   - Full quantum mechanics from obstruction calculus
+//   - Born rule from Φ natively
+//   - Lorentz invariance, gauge groups, or physical coupling constants
+//   - Universal applicability beyond finite edge-local evaluation systems
+
+// ////////////////////////////////////////////////////////////////////////////
+// S1.8 -- MSS-N SymSys Physical Bridges & Genesis Sequence
+// ////////////////////////////////////////////////////////////////////////////
+
+definition FilteredSimplicialGenesis where
+  axiom sequence : 
+    Void -> Node -> LinearPath -> Cycle -> DegenerateFace -> ActiveFace -> LockedSimplex
+  
+  axiom mass_insight :
+    Mass is proportional to l1_norm of ActiveFace
+    and emerges when a 1_chain is forced to bound a 2_chain with nonzero area
+
+  axiom higgs_mapping :
+    MexicanHat = DegenerateFace -> ActiveFace
+    Goldstone = residual LinearPath on boundary of ActiveFace
+    HiggsBoson = quantum of DegenerateFace -> ActiveFace
+    MassAcquisition = LinearPath OP ActiveFace = LockedSimplex
+    PhotonMasslessness = Area of DegenerateFace = 0
+
+proposition ThirdObstructionConjecture where
+  status STRUCTURAL_CONJECTURE
+
+  assume H0_bound : H0 > 0 implies distinction
+  assume H1_bound : H1 > 0 implies cycle irreducibility
+  conclude H2_bound :
+    H2 > 0 implies a 2_cycle with no 3_chain bounding it
+    and Self_Modeling iff exists alpha in H2 tracking H1 classes
+    and Gauge_Freedom is trivialization of the same H2 class
+
+proposition TimeAsFailedResolution where
+  assume persistent_obstruction : inf_t Phi1(U_t) > 0
+  conclude time_nature :
+    Time is byproduct of failed resolution attempts
+    and Novelty = ker_dn / im_dn_plus_1
+
+definition MSS_N_Operator where
+  axiom operator_signature : 
+    OP maps S_n cross S_m to S_{n+m} modulo equivalence
+  
+  axiom coboundary_identity : 
+    OP is equivalent to coboundary delta from C^n to C^{n+1}

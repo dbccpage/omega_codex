@@ -1,0 +1,52 @@
+// Paper 002b: CPTP-Invariant Obstruction Theory Trace-Norm Geometry and Quantum Dual Witnesses
+// Domain: Quantum Dynamics / Presheaf Cohomology — trace norm, quantum duality
+// Dependency: Paper 002, Paper Alpha
+//
+// Target contract:
+//   proof        -> Lean4 theorem
+//   certify      -> Rust runtime verifier
+//   observe      -> Python experiment only
+
+// -- Typed Functionals -------------------------------------------------------
+functional TraceDistanceGauge : QuantumDistinguishabilityMonotone
+functional PhiTrace : QuantumQuotientNorm
+
+// ////////////////////////////////////////////////////////////////////////////
+// S2 -- Theorem: Conditional Trace-Norm Rigidity for CPTP-Compatible Gauges
+// ////////////////////////////////////////////////////////////////////////////
+proposition ConditionalTraceRigidity where
+  variable j_n : Gauge(HermitianTraceZero)
+
+  assume A1 : FaithfulConvexHomogeneousSubadditive(j_n)
+  assume A2 : CPTPMonotonicity(j_n)
+  assume A3 : UnitaryInvariance(j_n)
+  assume A4 : TensorStability(j_n)
+  assume A5 : ClassicalReduction(j_n)
+
+  conclude trace_distance :
+    forall X, j_n(X) = 0.5 * trace_norm(X)
+
+  proof spectral_reduction : lean Theorem_Trace_Rigidity
+
+  proof observer_branch :
+    PaperGS001b_establishes_the_quantum_observer_branch
+    and outer_aggregation_is_l1_over_edges
+    and inner_stalk_gauge_is_trace_norm_on_Hermitian_trace_zero_operators
+    and dual_witnesses_are_bounded_divergence_free_operator_fields
+
+  proof boundary :
+    This_proves_trace_norm_obstruction_geometry_for_CPTP_compatible_quantum_carriers
+    and does_not_prove_arbitrary_graph_circulations_are_physical_POVMs
+    and does_not_prove_scalar_obstruction_calculus_derives_quantum_mechanics
+
+// ////////////////////////////////////////////////////////////////////////////
+// S4 -- Theorem 4.1: Quantum Dual Witness Formulation
+// ////////////////////////////////////////////////////////////////////////////
+certify QuantumDualWitness(M, delta, alpha_star) where
+  let h = delta - d0(alpha_star)
+  condition divergence_free : d0_adjoint(M) = 0
+  // Note: The 0.5 normalization from the trace distance is absorbed into the effect convention.
+  condition op_bounded : forall e, op_norm(M(e)) <= 1
+  condition saturation : pairing(M, h) = PhiTrace(delta)
+  emits rust
+  maps lean theorem QuantumDualWitnessFormulation
