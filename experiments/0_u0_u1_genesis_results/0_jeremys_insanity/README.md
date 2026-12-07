@@ -17,6 +17,6 @@ Questions from `01_mark-and-reader` through `08_frozen-genesis` are copied into 
 
 No `prompt.md` or `receipts/` directory sits at this root, so `experiments/0_u0_u1_genesis_results/verify.py` keeps the collection inventory clean.
 
-A separate note on `S(n)` arithmetic lives at [../../anomalon_cosmos/sn_arithmetic/README.md](../../anomalon_cosmos/sn_arithmetic/README.md). This folder does not assign ANA-001 and does not choose a global MSS-N index. `S(n)` is not defined in `cosmos.lean`.
+The `S(n)` arithmetic Lean formalization (formerly under `experiments/anomalon_cosmos/sn_arithmetic/`) now lives in [`atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/SnArithmetic.lean`](../../../atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/SnArithmetic.lean) alongside [`ANA-001-SN/paper.md`](../../../atlas/papers/000_anomalon_cosmos/ANA-001-SN/paper.md). This folder does not assign ANA-001 and does not choose a global MSS-N index. `S(n)` is not defined in `cosmos.lean`.
 
 The source trees `glm/`, `genesis_original/`, `gemini/`, and `combined/` are removed. What was kept, merged, ported from Python into Lean, or deleted is recorded in [cosmos/cosmos.md](cosmos/cosmos.md).

@@ -1,7 +1,7 @@
 # ANA-001-SN Claim Ledger
 
 - **Level ID:** `ANA-001`
-- **Status:** `ARCHIVE RECEIPT RECORDED` (`lean4/` & `code/` extraction pending; source package in [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip))
+- **Status:** `ARCHIVE RECEIPT RECORDED / LEAN4 INTEGRATED` ([`lean4/`](lean4/lakefile.lean) integrates the 5 `SnPresentation` modules from former `education/lean4/` and `SnArithmetic.lean`; archived suite modules remain in [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip))
 - **AuthorityEffect:** None.
 
 ---
