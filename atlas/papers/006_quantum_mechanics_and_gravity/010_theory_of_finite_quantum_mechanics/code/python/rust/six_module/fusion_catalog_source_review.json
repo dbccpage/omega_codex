@@ -1,0 +1,227 @@
+{
+  "schema_version": "1.0.0",
+  "AuthorityEffect": "None",
+  "artifact": {
+    "path": "code/rust/src/fusion_categories/catalog.rs",
+    "sha256": "0aa0caac8a1af06d892120b3f1b1b49a81620d76239768d205f2e79358ed687b",
+    "language": "Rust"
+  },
+  "level": "L4",
+  "level_basis": "Bounded exact recipe API with deliberate shape/root admission, full signed-input handling, private phase invariants, typed provider composition and cached resource-aware construction; no general foundational category certificate architecture.",
+  "formal_specification": {
+    "profile": "Exact",
+    "claim_urn": "urn:tfqm:fusion:catalog:bounded-exact-data:v1",
+    "domain": "Any public recipe type K satisfying the declared lawful exact field/root protocol. Pointed inputs are borrowed finite moduli and square signed-i64 exponent matrices, optional names; constructors admit factors>=2 and product<=32. Nontrivial fixed recipes additionally require their exact roots/sqrt2/phi. Typed refusals are part of the API.",
+    "behavior": [
+      "Compose FusionCategory, BraidedFusionCategory and RibbonFusionCategory admissions in that order; propagate the first typed error and return only the admitted owned value.",
+      "Build the rank-three Ising recipe using an admitted sqrt(2) and sixteenth roots; propagate field, symbol and ribbon validation failures.",
+      "For the admitted Ising ring and nonzero sqrt(2), construct its fixed gauge F blocks; invert sqrt(2) once and propagate inversion or symbol-shape refusal.",
+      "Construct the fixed Ising R values from roots with exponents -1,3,4 of order16 and -1; propagate missing-field and symbol errors.",
+      "Build the rank-two Fibonacci recipe using the admitted golden ratio and tenth roots; propagate all provider admissions.",
+      "For the admitted Fibonacci ring and golden ratio phi, use phi-1 and its negative in the fixed gauge block; no claim of a unitary gauge conversion.",
+      "Set the two nontrivial Fibonacci R channels to tenth roots with exponents -4 and3; propagate missing-field and symbol errors.",
+      "Build rank-two semion with the nontrivial -1 associator and i braiding; require the field and ordinary category/ribbon checks.",
+      "Admit group factors/product, square exponent shape and names; reduce signed coefficients before requesting only the required root subgroup, then build the bilinear R values and unit dimensions through ordinary category/ribbon checks.",
+      "Require exactly factors rows and factors columns per row; rows refuse first, then the first ragged row reports its actual column count.",
+      "Euclidean gcd for unsigned inputs; gcd(0,b)=b and gcd(a,0)=a; callers of reduced_coefficient provide a positive denominator.",
+      "Private domain: left/right admitted factors 2..32. Reduce any i64 coefficient modulo gcd(left,right) before dividing numerator/denominator by their gcd; denominator stays positive, including zero residue.",
+      "Private PhasePlan constructor requires admitted factors with product<=32 and a square exponent matrix. Use the lcm of reduced denominators and rescale each reduced numerator to that common order.",
+      "Private matching digit vectors and admitted PhasePlan: sum weight_ij*x_i*y_j modulo positive plan.order. Rank<=5, digits<=31 and weights<=31 keep the unsigned sum below2^20.",
+      "Private order1..32: admit an exact generator once and generate precisely order powers from one; missing field refuses before symbol construction.",
+      "Instantiate the fixed [2,2] upper off-diagonal bicharacter and labels 1,e,m,eps through pointed_braided.",
+      "Instantiate the fixed [2,2] diagonal/upper bicharacter and labels 1,f1,f2,f3 through pointed_braided.",
+      "Check usize-to-i64 conversion, require n>=2, then admit [n,n] through the group/rank bounds and the fixed bicharacter. The recipe name does not establish an independent categorical center theorem.",
+      "Instantiate a one-factor bicharacter for arbitrary signed k through pointed_braided; n=0/1 and rank>32 refuse; k divisible by n requires only the trivial root subgroup."
+    ]
+  },
+  "symbol_map": {
+    "module::ribbon": {
+      "line": 7,
+      "signature": "fn ribbon<K: FusionScalar>(\n    ring: FusionRing,\n    f: FSymbols<K>,\n    r: RSymbols<K>,\n    dimensions: Vec<K>,\n) -> Result<RibbonFusionCategory<K>, FusionError>",
+      "body": "{\n    let category = FusionCategory::new(ring, f)?;\n    RibbonFusionCategory::try_new(BraidedFusionCategory::new(category, r)?, dimensions)\n}",
+      "obligation": "Compose FusionCategory, BraidedFusionCategory and RibbonFusionCategory admissions in that order; propagate the first typed error and return only the admitted owned value."
+    },
+    "module::ising": {
+      "line": 17,
+      "signature": "pub fn ising<K: FusionScalar>() -> Result<RibbonFusionCategory<K>, FusionError>",
+      "body": "{\n    let ring = FusionRing::ising()?;\n    let sqrt2 = sqrt_two::<K>()?;\n    let f = ising_f(&ring, &sqrt2)?;\n    let r = ising_r(&ring)?;\n    ribbon(ring, f, r, vec![K::one(), sqrt2, K::one()])\n}",
+      "obligation": "Build the rank-three Ising recipe using an admitted sqrt(2) and sixteenth roots; propagate field, symbol and ribbon validation failures."
+    },
+    "module::ising_f": {
+      "line": 25,
+      "signature": "fn ising_f<K: FusionScalar>(ring: &FusionRing, sqrt2: &K) -> Result<FSymbols<K>, FusionError>",
+      "body": "{\n    let inverse = omega_number_theory::scalar::inverse(sqrt2).map_err(FusionError::from)?;\n    let negative = inverse.neg();\n    let minus_one = K::one().neg();\n    FSymbols::from_fn(ring, |labels, e, f| match (labels, e, f) {\n        ([1, 1, 1, 1], 2, 2) => negative.clone(),\n        ([1, 1, 1, 1], _, _) => inverse.clone(),\n        ([1, 2, 1, 2] | [2, 1, 2, 1], _, _) => minus_one.clone(),\n        _ => K::one(),\n    })\n}",
+      "obligation": "For the admitted Ising ring and nonzero sqrt(2), construct its fixed gauge F blocks; invert sqrt(2) once and propagate inversion or symbol-shape refusal."
+    },
+    "module::ising_r": {
+      "line": 37,
+      "signature": "fn ising_r<K: FusionScalar>(ring: &FusionRing) -> Result<RSymbols<K>, FusionError>",
+      "body": "{\n    let minus_1 = root_of_unity::<K>(16, -1)?;\n    let three = root_of_unity::<K>(16, 3)?;\n    let minus_i = root_of_unity::<K>(16, 4)?.neg();\n    let minus_one = K::one().neg();\n    RSymbols::from_fn(ring, |labels| match labels {\n        [1, 1, 0] => minus_1.clone(),\n        [1, 1, 2] => three.clone(),\n        [1, 2, 1] | [2, 1, 1] => minus_i.clone(),\n        [2, 2, 0] => minus_one.clone(),\n        _ => K::one(),\n    })\n}",
+      "obligation": "Construct the fixed Ising R values from roots with exponents -1,3,4 of order16 and -1; propagate missing-field and symbol errors."
+    },
+    "module::fibonacci": {
+      "line": 51,
+      "signature": "pub fn fibonacci<K: FusionScalar>() -> Result<RibbonFusionCategory<K>, FusionError>",
+      "body": "{\n    let ring = FusionRing::fibonacci()?;\n    let phi = golden_ratio::<K>()?;\n    let f = fibonacci_f(&ring, &phi)?;\n    let r = fibonacci_r(&ring)?;\n    ribbon(ring, f, r, vec![K::one(), phi])\n}",
+      "obligation": "Build the rank-two Fibonacci recipe using the admitted golden ratio and tenth roots; propagate all provider admissions."
+    },
+    "module::fibonacci_f": {
+      "line": 59,
+      "signature": "fn fibonacci_f<K: FusionScalar>(ring: &FusionRing, phi: &K) -> Result<FSymbols<K>, FusionError>",
+      "body": "{\n    let inverse = phi.sub(&K::one());\n    let negative = inverse.neg();\n    FSymbols::from_fn(ring, |labels, e, f| match (labels, e, f) {\n        ([1, 1, 1, 1], 0, 0) | ([1, 1, 1, 1], 1, 0) => inverse.clone(),\n        ([1, 1, 1, 1], 1, 1) => negative.clone(),\n        _ => K::one(),\n    })\n}",
+      "obligation": "For the admitted Fibonacci ring and golden ratio phi, use phi-1 and its negative in the fixed gauge block; no claim of a unitary gauge conversion."
+    },
+    "module::fibonacci_r": {
+      "line": 69,
+      "signature": "fn fibonacci_r<K: FusionScalar>(ring: &FusionRing) -> Result<RSymbols<K>, FusionError>",
+      "body": "{\n    let minus_four = root_of_unity::<K>(10, -4)?;\n    let three = root_of_unity::<K>(10, 3)?;\n    RSymbols::from_fn(ring, |labels| match labels {\n        [1, 1, 0] => minus_four.clone(),\n        [1, 1, 1] => three.clone(),\n        _ => K::one(),\n    })\n}",
+      "obligation": "Set the two nontrivial Fibonacci R channels to tenth roots with exponents -4 and3; propagate missing-field and symbol errors."
+    },
+    "module::semion": {
+      "line": 79,
+      "signature": "pub fn semion<K: FusionScalar>() -> Result<RibbonFusionCategory<K>, FusionError>",
+      "body": "{\n    let ring = FusionRing::semion()?;\n    let minus_one = K::one().neg();\n    let f = FSymbols::from_fn(&ring, |labels, _, _| {\n        if labels == [1, 1, 1, 1] {\n            minus_one.clone()\n        } else {\n            K::one()\n        }\n    })?;\n    let i = root_of_unity::<K>(4, 1)?;\n    let r = RSymbols::from_fn(&ring, |labels| {\n        if labels == [1, 1, 0] {\n            i.clone()\n        } else {\n            K::one()\n        }\n    })?;\n    ribbon(ring, f, r, vec![K::one(), K::one()])\n}",
+      "obligation": "Build rank-two semion with the nontrivial -1 associator and i braiding; require the field and ordinary category/ribbon checks."
+    },
+    "module::pointed_braided": {
+      "line": 100,
+      "signature": "pub fn pointed_braided<K: FusionScalar>(\n    moduli: &[usize],\n    exponents: &[Vec<i64>],\n    names: Option<Vec<String>>,\n) -> Result<RibbonFusionCategory<K>, FusionError>",
+      "body": "{\n    let group = AbelianGroup::new(moduli)?;\n    check_exponent_shape(exponents, moduli.len())?;\n    let plan = PhasePlan::new(moduli, exponents);\n    let order = group.order();\n    let ring = FusionRing::pointed(moduli, names)?;\n    // Admit the actual root subgroup before expensive symbol construction.\n    let roots = phase_roots::<K>(plan.order)?;\n    let digits = (0..order)\n        .map(|x| group.digits(x))\n        .collect::<Result<Vec<_>, _>>()?;\n    let f = FSymbols::trivial(&ring)?;\n    let r = RSymbols::from_fn(&ring, |[x, y, _]| {\n        roots[plan.exponent(&digits[x], &digits[y])].clone()\n    })?;\n    ribbon(ring, f, r, (0..order).map(|_| K::one()).collect())\n}",
+      "obligation": "Admit group factors/product, square exponent shape and names; reduce signed coefficients before requesting only the required root subgroup, then build the bilinear R values and unit dimensions through ordinary category/ribbon checks."
+    },
+    "module::check_exponent_shape": {
+      "line": 122,
+      "signature": "fn check_exponent_shape(exponents: &[Vec<i64>], factors: usize) -> Result<(), FusionError>",
+      "body": "{\n    if exponents.len() != factors {\n        return Err(FusionError::ListLength {\n            what: \"rows of bicharacter exponents\",\n            expected: factors,\n            got: exponents.len(),\n        });\n    }\n    if let Some(row) = exponents.iter().find(|row| row.len() != factors) {\n        return Err(FusionError::ListLength {\n            what: \"columns of bicharacter exponents\",\n            expected: factors,\n            got: row.len(),\n        });\n    }\n    Ok(())\n}",
+      "obligation": "Require exactly factors rows and factors columns per row; rows refuse first, then the first ragged row reports its actual column count."
+    },
+    "module::gcd": {
+      "line": 140,
+      "signature": "fn gcd(mut a: usize, mut b: usize) -> usize",
+      "body": "{\n    while b != 0 {\n        (a, b) = (b, a % b);\n    }\n    a\n}",
+      "obligation": "Euclidean gcd for unsigned inputs; gcd(0,b)=b and gcd(a,0)=a; callers of reduced_coefficient provide a positive denominator."
+    },
+    "module::reduced_coefficient": {
+      "line": 147,
+      "signature": "fn reduced_coefficient(coefficient: i64, left: usize, right: usize) -> (usize, usize)",
+      "body": "{\n    // Private admitted moduli are 2..=32; the residue is at most 31.\n    let denominator = gcd(left, right);\n    let numerator = coefficient.rem_euclid(denominator as i64) as usize;\n    let common = gcd(numerator, denominator);\n    (numerator / common, denominator / common)\n}",
+      "obligation": "Private domain: left/right admitted factors 2..32. Reduce any i64 coefficient modulo gcd(left,right) before dividing numerator/denominator by their gcd; denominator stays positive, including zero residue."
+    },
+    "PhasePlan::new": {
+      "line": 161,
+      "signature": "fn new(moduli: &[usize], exponents: &[Vec<i64>]) -> Self",
+      "body": "{\n        // Caller established product(moduli)<=32 and the square exponent shape.\n        let mut order = 1;\n        for (i, row) in exponents.iter().enumerate() {\n            for (j, &coefficient) in row.iter().enumerate() {\n                let (_, denominator) = reduced_coefficient(coefficient, moduli[i], moduli[j]);\n                order = order / gcd(order, denominator) * denominator;\n            }\n        }\n        let weights = exponents\n            .iter()\n            .enumerate()\n            .map(|(i, row)| {\n                row.iter()\n                    .enumerate()\n                    .map(|(j, &coefficient)| {\n                        let (numerator, denominator) =\n                            reduced_coefficient(coefficient, moduli[i], moduli[j]);\n                        numerator * (order / denominator)\n                    })\n                    .collect()\n            })\n            .collect();\n        Self { order, weights }\n    }",
+      "obligation": "Private PhasePlan constructor requires admitted factors with product<=32 and a square exponent matrix. Use the lcm of reduced denominators and rescale each reduced numerator to that common order."
+    },
+    "PhasePlan::exponent": {
+      "line": 187,
+      "signature": "fn exponent(&self, left: &[usize], right: &[usize]) -> usize",
+      "body": "{\n        let mut total = 0;\n        for (row, &x) in self.weights.iter().zip(left) {\n            for (&weight, &y) in row.iter().zip(right) {\n                total += weight * x * y;\n            }\n        }\n        total % self.order\n    }",
+      "obligation": "Private matching digit vectors and admitted PhasePlan: sum weight_ij*x_i*y_j modulo positive plan.order. Rank<=5, digits<=31 and weights<=31 keep the unsigned sum below2^20."
+    },
+    "module::phase_roots": {
+      "line": 198,
+      "signature": "fn phase_roots<K: FusionScalar>(order: usize) -> Result<Vec<K>, FusionError>",
+      "body": "{\n    let generator = root_of_unity::<K>(order as u32, 1)?;\n    let mut roots = Vec::with_capacity(order);\n    roots.push(K::one());\n    for i in 1..order {\n        let next = roots[i - 1].mul(&generator);\n        roots.push(next);\n    }\n    Ok(roots)\n}",
+      "obligation": "Private order1..32: admit an exact generator once and generate precisely order powers from one; missing field refuses before symbol construction."
+    },
+    "module::toric_code": {
+      "line": 209,
+      "signature": "pub fn toric_code<K: FusionScalar>() -> Result<RibbonFusionCategory<K>, FusionError>",
+      "body": "{\n    pointed_braided(\n        &[2, 2],\n        &[vec![0, 1], vec![0, 0]],\n        Some([\"1\", \"e\", \"m\", \"eps\"].map(String::from).to_vec()),\n    )\n}",
+      "obligation": "Instantiate the fixed [2,2] upper off-diagonal bicharacter and labels 1,e,m,eps through pointed_braided."
+    },
+    "module::three_fermion": {
+      "line": 217,
+      "signature": "pub fn three_fermion<K: FusionScalar>() -> Result<RibbonFusionCategory<K>, FusionError>",
+      "body": "{\n    pointed_braided(\n        &[2, 2],\n        &[vec![1, 1], vec![0, 1]],\n        Some([\"1\", \"f1\", \"f2\", \"f3\"].map(String::from).to_vec()),\n    )\n}",
+      "obligation": "Instantiate the fixed [2,2] diagonal/upper bicharacter and labels 1,f1,f2,f3 through pointed_braided."
+    },
+    "module::quantum_double_cyclic": {
+      "line": 225,
+      "signature": "pub fn quantum_double_cyclic<K: FusionScalar>(\n    n: usize,\n) -> Result<RibbonFusionCategory<K>, FusionError>",
+      "body": "{\n    let i64_n = i64::try_from(n).map_err(|_| FusionError::Overflow {\n        context: \"the order of a quantum double\",\n    })?;\n    if i64_n < 2 {\n        return Err(FusionError::RankOutOfRange {\n            rank: n,\n            max: crate::fusion_ring::MAX_RANK,\n        });\n    }\n    pointed_braided(&[n, n], &[vec![0, 1], vec![0, 0]], None)\n}",
+      "obligation": "Check usize-to-i64 conversion, require n>=2, then admit [n,n] through the group/rank bounds and the fixed bicharacter. The recipe name does not establish an independent categorical center theorem."
+    },
+    "module::cyclic_pointed": {
+      "line": 240,
+      "signature": "pub fn cyclic_pointed<K: FusionScalar>(\n    n: usize,\n    k: i64,\n) -> Result<RibbonFusionCategory<K>, FusionError>",
+      "body": "{\n    pointed_braided(&[n], &[vec![k]], None)\n}",
+      "obligation": "Instantiate a one-factor bicharacter for arbitrary signed k through pointed_braided; n=0/1 and rank>32 refuse; k divisible by n requires only the trivial root subgroup."
+    }
+  },
+  "generated_operations": {
+    "PhasePlan ownership": {
+      "obligation": "Private order/weights own the reduced plan, are not publicly constructible or mutable and are dropped normally. No public proof token is exported.",
+      "origin": "Rust private ownership / explicit derive attributes in bound source"
+    }
+  },
+  "invariant_argument": [
+    "Admission/size: AbelianGroup::new checks each factor>=2, checked product<=32 and copies factors only after acceptance. Thus a public admitted list has at most5 factors and each factor<=32, including the empty list with unit group of order1. Square exponent admission precedes private PhasePlan indexing; group.digits produces exactly that many digits, each below its matching factor.",
+    "Signed exactness: let g=gcd(m_i,m_j)>0 and r=b_ij rem_euclid g, so0<=r<g for every i64, including MIN/MAX. c=gcd(r,g)>0, numerator=r/c and denominator=g/c are reduced, denominator divides both factors, and r=0 gives(0,1). These usize casts/divisions therefore neither narrow a large signed input nor divide by zero.",
+    "Root order: every reduced denominator divides a factor and hence product(moduli). Inductively its lcm L also divides that positive product, so1<=L<=32. The lcm update (L/gcd(L,d))*d is the exact lcm, with intermediate/result<=32. Each weight numerator*(L/d)<L. Roots are powers of one admitted generator of this actual order, not an unnecessarily large nominal conductor.",
+    "Mixed-radix transport: d_ij divides both m_i,m_j. For w_ij=a_ij*(L/d_ij), both w_ij*m_i and w_ij*m_j are integer multiples of L. Replacing digits by their group-coordinate residues therefore leaves sum w_ij*x_i*y_j modulo L unchanged. Bilinearity descends to the actual product of cyclic groups; it is not merely bilinearity on a single common ZMod carrier. Basis-coordinate pairs isolate individual coefficient phases, so their reduced orders generate exactly the lcm subgroup.",
+    "Phase safety: at most25 summands have w,x,y<32, hence each<32768 and the sum<=819175<2^20, within 32/64-bit usize. L stays positive, so modulo and roots[index] are safe. Matching vector lengths are private caller preconditions established at the only production call, not an admission claim for arbitrary malformed private fixtures.",
+    "Law composition: ribbon calls FusionCategory::new then BraidedFusionCategory::new then RibbonFusionCategory::try_new. The first two establish symbol layout/invertibility and commutative R support; try_new calls braided.validate, which calls category.validate and both direct/mirror hexagon scans, then checks dimensions, unit/nonzero/dual-invariant twists and ribbon monodromy. Successful public recipe output has passed these provider checks, not just record allocation.",
+    "Named recipes: Ising uses dimensions(1,sqrt2,1), F_sigma=[1,1;1,-1]/sqrt2, its stated off-block signs and the listed16th-root R phases. Fibonacci uses dimensions(1,phi), fixed gauge F=[phi-1,1;phi-1,1-phi] and10th-root phases; (phi-1)^2+(phi-1)=1 ensures that block squares to I. This gauge is not advertised as orthonormal. Semion uses the -1 associator and i phase. Toric/three-fermion/double/cyclic wrappers select exactly the recorded bicharacter/labels; recipe names do not prove a classification or Drinfeld-center equivalence.",
+    "Ownership/cost: the phase plan uses O(r^2 log32) integer work and O(r^2) weights, caching exactlyL roots and n digit vectors in O(L+nr) storage. R lookup uses O(r^2) small-integer work and one necessary owned field clone per admitted R entry. Powers do not allocate intermediate field vectors per pair; the final unused root multiplication is absent. Two coefficient passes avoid an extra reduced-coefficient table. Fixed F/R helper closures clone only coefficients required for owned output entries.",
+    "Provider cost boundary: ring construction/validation, sparse F/R storage, exact block inversions, pentagon/hexagon traversal and dimension/ribbon validation remain their actual content-pinned provider algorithms and default admissions. The category provider preflights logical storage and label/law work using DEFAULT_CATEGORY_LIMITS(2^20 elements,2^28 scalar-work units); rank and multiplicity-free bounds keep its widened counts safe. This review does not replace those costs with a misleading O(r^2) total or promise every rank32 recipe fits every field/resource policy."
+  ],
+  "failure_paths": {
+    "module::ribbon": "Compose FusionCategory, BraidedFusionCategory and RibbonFusionCategory admissions in that order; propagate the first typed error and return only the admitted owned value. All lower-provider typed errors propagate; failed owned intermediate state is dropped without returning an admitted ribbon value.",
+    "module::ising": "Build the rank-three Ising recipe using an admitted sqrt(2) and sixteenth roots; propagate field, symbol and ribbon validation failures. All lower-provider typed errors propagate; failed owned intermediate state is dropped without returning an admitted ribbon value.",
+    "module::ising_f": "For the admitted Ising ring and nonzero sqrt(2), construct its fixed gauge F blocks; invert sqrt(2) once and propagate inversion or symbol-shape refusal. All lower-provider typed errors propagate; failed owned intermediate state is dropped without returning an admitted ribbon value.",
+    "module::ising_r": "Construct the fixed Ising R values from roots with exponents -1,3,4 of order16 and -1; propagate missing-field and symbol errors. All lower-provider typed errors propagate; failed owned intermediate state is dropped without returning an admitted ribbon value.",
+    "module::fibonacci": "Build the rank-two Fibonacci recipe using the admitted golden ratio and tenth roots; propagate all provider admissions. All lower-provider typed errors propagate; failed owned intermediate state is dropped without returning an admitted ribbon value.",
+    "module::fibonacci_f": "For the admitted Fibonacci ring and golden ratio phi, use phi-1 and its negative in the fixed gauge block; no claim of a unitary gauge conversion. All lower-provider typed errors propagate; failed owned intermediate state is dropped without returning an admitted ribbon value.",
+    "module::fibonacci_r": "Set the two nontrivial Fibonacci R channels to tenth roots with exponents -4 and3; propagate missing-field and symbol errors. All lower-provider typed errors propagate; failed owned intermediate state is dropped without returning an admitted ribbon value.",
+    "module::semion": "Build rank-two semion with the nontrivial -1 associator and i braiding; require the field and ordinary category/ribbon checks. All lower-provider typed errors propagate; failed owned intermediate state is dropped without returning an admitted ribbon value.",
+    "module::pointed_braided": "Admit group factors/product, square exponent shape and names; reduce signed coefficients before requesting only the required root subgroup, then build the bilinear R values and unit dimensions through ordinary category/ribbon checks. All lower-provider typed errors propagate; failed owned intermediate state is dropped without returning an admitted ribbon value.",
+    "module::check_exponent_shape": "Require exactly factors rows and factors columns per row; rows refuse first, then the first ragged row reports its actual column count. All lower-provider typed errors propagate; failed owned intermediate state is dropped without returning an admitted ribbon value.",
+    "module::gcd": "Infallible private helper under its explicitly admitted size/shape/matching-digit preconditions; no public malformed-plan admission is claimed.",
+    "module::reduced_coefficient": "Infallible private helper under its explicitly admitted size/shape/matching-digit preconditions; no public malformed-plan admission is claimed.",
+    "PhasePlan::new": "Infallible private helper under its explicitly admitted size/shape/matching-digit preconditions; no public malformed-plan admission is claimed.",
+    "PhasePlan::exponent": "Infallible private helper under its explicitly admitted size/shape/matching-digit preconditions; no public malformed-plan admission is claimed.",
+    "module::phase_roots": "Private order1..32: admit an exact generator once and generate precisely order powers from one; missing field refuses before symbol construction. All lower-provider typed errors propagate; failed owned intermediate state is dropped without returning an admitted ribbon value.",
+    "module::toric_code": "Instantiate the fixed [2,2] upper off-diagonal bicharacter and labels 1,e,m,eps through pointed_braided. All lower-provider typed errors propagate; failed owned intermediate state is dropped without returning an admitted ribbon value.",
+    "module::three_fermion": "Instantiate the fixed [2,2] diagonal/upper bicharacter and labels 1,f1,f2,f3 through pointed_braided. All lower-provider typed errors propagate; failed owned intermediate state is dropped without returning an admitted ribbon value.",
+    "module::quantum_double_cyclic": "Check usize-to-i64 conversion, require n>=2, then admit [n,n] through the group/rank bounds and the fixed bicharacter. The recipe name does not establish an independent categorical center theorem. All lower-provider typed errors propagate; failed owned intermediate state is dropped without returning an admitted ribbon value.",
+    "module::cyclic_pointed": "Instantiate a one-factor bicharacter for arbitrary signed k through pointed_braided; n=0/1 and rank>32 refuse; k divisible by n requires only the trivial root subgroup. All lower-provider typed errors propagate; failed owned intermediate state is dropped without returning an admitted ribbon value."
+  },
+  "trust_boundary": "Lawful immutable characteristic-zero exact field values, rational embedding, compatible conjugation and root generators; honest optional rational/sign projections. FusionScalar is an open protocol and cannot enforce those laws for arbitrary client implementations. Rust/compiler, pinned thiserror and exact matrix/ring/category/ribbon/scalar providers are explicit dependencies. Logical element/operation counts exclude scalar bit length, comparison/clone cost, allocator metadata and OS memory. No arbitrary client panic or allocator-totality theorem is asserted.",
+  "consumer_review": [
+    "lib.rs and mod.rs export the same catalog source; the repository root re-exports the local tfqm package, whose Cargo manifest binds actual external number-theory/matrix path dependencies. No consumer inherits a completed grade.",
+    "The two local tests in braided.rs use Ising materialization; current canonical both-root suites compile those exact callers. The catalog fixture directly exercises all public recipe wrappers, signed extremes, missing fields, shape priority and an empty group.",
+    "All final constructors call the actual provider chain reviewed above; a law-invalid fixed recipe cannot bypass pentagon/hexagon/dimension/ribbon admission. Generic custom field/root choices may validly refuse. No public API promises every field or pointed braiding is nondegenerate.",
+    "Catalog does not call this producer. ModularData callers in the preserved SU2 tests are unchanged and replay all supported levels against the current implementation in both actual roots. Old catalog/modular mutation receipts remain old executions; this bridge establishes their unchanged consumer boundary and current composition, not a new mutation replay or general Rust refinement.",
+    "The category provider has changed while this subject source remains byte-identical. checkpoint-015/category-provider-context.json binds unchanged public/type/test boundaries, the complete mathematical preservation argument and current52-test runs through both actual roots. This refresh is not a new mutation execution."
+  ],
+  "assurance_limits": [
+    "AuthorityEffect: None. These are bounded exact construction/checking/computation APIs; no physical authority, publication or whole-workspace verification is inferred.",
+    "Lawful immutable characteristic-zero exact field values, rational embedding, compatible conjugation and root generators; honest optional rational/sign projections. FusionScalar is an open protocol and cannot enforce those laws for arbitrary client implementations. Rust/compiler, pinned thiserror and exact matrix/ring/category/ribbon/scalar providers are explicit dependencies. Logical element/operation counts exclude scalar bit length, comparison/clone cost, allocator metadata and OS memory. No arbitrary client panic or allocator-totality theorem is asserted.",
+    "The19 clean Lean declarations establish the specified arithmetic, finite-sum and actual-matrix model facts. Rust-to-model representation correspondence, mixed-radix quotient transport and provider composition are explicitly reviewed source arguments, not extracted/MIR proofs. No A+ crash-freedom or scalar bit-cost claim.",
+    "Catalog names identify fixed algebraic recipes. Provider validation is recorded literally; no unitary-gauge, all-braiding classification or categorical-center realization theorem is asserted. Signed phases use compatible root embeddings; arbitrary custom scalar laws remain assumptions."
+  ],
+  "proof_correspondence": {
+    "signed_phase_period/reduced_phase_order/reduced_denominator_divides": "Model justification for signed residue and exact root order after coefficient reduction; nonzero admitted group factors and coordinate-denominator divisibility are discharged in the source argument.",
+    "lcm_stays_bounded/integer_phase_sum_bound": "Inductive lcm divisibility and the25-term integer envelope; source review supplies the actual moduli product and term bounds.",
+    "phase_add_left/right,phase_sub_left/right,quadratic_balancing": "Finite bilinear and quadratic identities in common ZMod L. The mixed-cyclic quotient transport is the explicit divisibility source argument above, not an unproved claim that the Lean carrier is already the Rust group.",
+    "zero_divisor_refused/admitted_division": "Checked-division model; actual provider inverse/typed-error behavior is content-bound and natively exercised."
+  },
+  "origin_mapping": {
+    "origin": "The actual fixed recipes and gauge in the bound source, individually mapped and challenged against independent raw-phase/field-value oracles; no external classification/center claim."
+  },
+  "open_findings": [],
+  "operation_inventory": {
+    "path": "code/rust/quality/six_module/modular_catalog_operation_contracts.json",
+    "sha256": "c91bf9b0a36e1774a6ae7ffcd99d4748cc16935cf6c1a469599b35ef1664bc46"
+  },
+  "consumer_context_refresh": {
+    "path": "evidence/quality/six_module/checkpoint-014/su2-consumer-context.json",
+    "sha256": "4316c9ce28a6b3d6b3489e1402c71d98681b712eed900b4a9062c61fcd2267ba"
+  },
+  "provider_context_refresh": {
+    "path": "evidence/quality/six_module/checkpoint-015/category-provider-context.json",
+    "sha256": "1b3113632a72a11787cb7182d6abf01eee2fd504e2f0ec4a6d01974f0fad3951"
+  }
+}

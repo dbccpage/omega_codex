@@ -1,0 +1,734 @@
+{
+  "schema_version": "1.0.0",
+  "AuthorityEffect": "None",
+  "artifact": {
+    "path": "code/rust/src/fusion_categories/modular.rs",
+    "sha256": "aba2ed0e56a32a0fd6017e9084666e4673c4448a6a96d21f9a160d5f11539cda",
+    "language": "Rust"
+  },
+  "level": "L4",
+  "level_basis": "Intentional exact modular-data construction/checking and derived-invariant API with private aligned carriers, explicit verification/admission priorities, bounded rank, exact output restrictions and eliminated repeated field/matrix work. Both raw and verified construction use the same type, so this is L4 rather than a sealed L5 certificate architecture.",
+  "formal_specification": {
+    "profile": "Exact",
+    "claim_urn": "urn:tfqm:fusion:modular:bounded-exact-data:v1",
+    "domain": "Admitted immutable ribbon records with lawful exact scalar value semantics and compatible conjugation/root data. Fresh ModularData has rank1..32 and aligned private carriers. Public methods compute their exact displayed formulas or return typed failures; modular/physical interpretation is conditional as specified, with optional positive global dimension D and any u32 genus.",
+    "behavior": [
+      "Compute exact S_ab=(theta_a theta_b)^-1 sum_c N(a,b*,c)d_c theta_c from admitted ribbon data, then clone owned inputs and retain D^2 and p+. This constructor alone does not verify modularity.",
+      "Private aligned ring/dimension/twist vectors from an admitted ribbon value: cache inverse twists, d*theta and dual labels, then fill the n-by-n balancing matrix; propagate checked inversion, label and matrix errors.",
+      "Compute total+m*value: zero moves total, one adds without scalar embedding, larger m must fit i64 before exact embedding or returns Overflow.",
+      "Private admitted labels and values length=ring.rank: sum_c N(a,b,c)*values[c] using checked multiplicity conversion.",
+      "Build through from_ribbon and call verify before returning; the same public type also has an unchecked-with-respect-to-modularity constructor, so it is not a sealed certificate type.",
+      "Borrow the ring rank established by ring admission, at most32.",
+      "Borrow the immutable admitted ring; no mutable access is granted.",
+      "Borrow the retained immutable dimension vector aligned with ring labels.",
+      "Borrow the retained immutable twist vector aligned with ring labels.",
+      "Borrow the retained immutable square balancing matrix.",
+      "Borrow the exact sum of squared ribbon dimensions.",
+      "Borrow the exact positive Gauss sum supplied by ribbon data; no independent positivity assertion.",
+      "Return the raw D^2 field element only; this method computes no logarithm or physical entropy.",
+      "Return a fresh diagonal matrix of twists, propagating matrix allocation/domain errors.",
+      "Return the exact zero-one charge conjugation matrix C_ab=[dual(a)=b].",
+      "Private admitted ring: directly construct scale*C without an unscaled intermediate; propagate label/matrix errors.",
+      "Construct scale times the rank-dimensional identity directly; propagate matrix errors.",
+      "Require equal shapes; then return the first unequal entry in row-major order, or None for equal matrices.",
+      "Refuse in fixed order: zero D^2, asymmetry, deficient rank, S^2!=D^2 C, SS^dagger!=D^2 I, (ST)^3!=p+S^2, first Verlinde defect. Success establishes these checks only.",
+      "Use first_difference and map the first unequal coordinate to the supplied typed modular defect; propagate shape errors.",
+      "Scan the strict upper triangle in lexicographic order, refusing the first asymmetric pair.",
+      "Compute exact provider rank and refuse rank<size, carrying actual and expected ranks.",
+      "Compute the actual matrix square and compare to D^2 C; return the square for reuse after equality succeeds.",
+      "Compute S times its actual conjugate transpose and compare to D^2 I; no plain-transpose substitution.",
+      "Construct (ST)_ab=S_ab*theta_b by column scaling without a dense diagonal multiplication.",
+      "Form (ST)^3 using two actual matrix products and compare row-major to p+ times the supplied S^2.",
+      "Delegate the bounded full defect computation to the admitted ring provider and report its first triple; do not claim a category realization theorem.",
+      "Divide p+^2 by D^2, require its advertised root data (n,k), return exact rational4k/n. Physical angle interpretation requires a compatible canonical complex root embedding.",
+      "Require supplied D squares to stored D^2, then decide D>0, then divide p+ by D and require root data; return exact8k/n. Wrong square, nonpositive and undecidable sign have distinct priority.",
+      "Require label<rank; compute the second indicator sum using cached d_b*theta_b^2 and d_c/theta_c^2; divide by D^2 and admit exactly -1,0,1.",
+      "Private aligned retained vectors: precompute (d_b theta_b^2,d_b/theta_b^2), propagating checked division refusal.",
+      "Private admitted labels and rank-aligned weights: compute sum_c N(b,c,a)*weights[b].0*weights[c].1, skipping zero coefficients.",
+      "Map exact values1,-1,0 to i8; reject every other field value with FrobeniusSchur{label}.",
+      "Admit genus exponent before field arithmetic; compute sum_a(D^2/d_a^2)^(g-1), grouping equal squares, and return only an exact nonnegative integer. Nonrational, fractional and negative outputs refuse.",
+      "For any u32 genus compute i64(genus)-1, require absolute value<=MAX_SCALAR_EXPONENT, otherwise return Budget before scalar work.",
+      "Group exactly equal dimension squares with positive u64 counts, at most rank<=32; replace each square by checked D^2/square without a second ratio buffer."
+    ]
+  },
+  "symbol_map": {
+    "ModularData::from_ribbon": {
+      "line": 49,
+      "signature": "pub fn from_ribbon(ribbon: &RibbonFusionCategory<K>) -> Result<Self, FusionError>",
+      "body": "{\n        let s_tilde = Self::ribbon_s_matrix(ribbon.ring(), ribbon.dimensions(), ribbon.twists())?;\n        Ok(Self {\n            ring: ribbon.ring().clone(),\n            dimensions: ribbon.dimensions().to_vec(),\n            twists: ribbon.twists().to_vec(),\n            s_tilde,\n            d_squared: ribbon.global_dimension_squared(),\n            p_plus: ribbon.gauss_sum(),\n        })\n    }",
+      "obligation": "Compute exact S_ab=(theta_a theta_b)^-1 sum_c N(a,b*,c)d_c theta_c from admitted ribbon data, then clone owned inputs and retain D^2 and p+. This constructor alone does not verify modularity."
+    },
+    "ModularData::ribbon_s_matrix": {
+      "line": 61,
+      "signature": "fn ribbon_s_matrix(\n        ring: &FusionRing,\n        dimensions: &[K],\n        twists: &[K],\n    ) -> Result<BasicMatrix<K>, FusionError>",
+      "body": "{\n        let n = ring.rank();\n        let inverses = twists\n            .iter()\n            .map(|theta| omega_number_theory::scalar::inverse(theta).map_err(FusionError::from))\n            .collect::<Result<Vec<_>, _>>()?;\n        let weighted = dimensions\n            .iter()\n            .zip(twists)\n            .map(|(d, t)| d.mul(t))\n            .collect::<Vec<_>>();\n        let duals = (0..n)\n            .map(|b| ring.dual(b))\n            .collect::<Result<Vec<_>, _>>()?;\n        BasicMatrix::try_from_fn_result(n, n, |a, b| {\n            let total = Self::fusion_sum(ring, a, duals[b], &weighted)?;\n            Ok(total.mul(&inverses[a]).mul(&inverses[b]))\n        })\n    }",
+      "obligation": "Private aligned ring/dimension/twist vectors from an admitted ribbon value: cache inverse twists, d*theta and dual labels, then fill the n-by-n balancing matrix; propagate checked inversion, label and matrix errors."
+    },
+    "ModularData::add_multiple": {
+      "line": 85,
+      "signature": "fn add_multiple(total: K, value: &K, multiplicity: u64) -> Result<K, FusionError>",
+      "body": "{\n        match multiplicity {\n            0 => Ok(total),\n            1 => Ok(total.add(value)),\n            _ => {\n                let weight = omega_number_theory::scalar::from_i64::<K>(\n                    i64::try_from(multiplicity).map_err(|_| FusionError::Overflow {\n                        context: \"embedding a fusion coefficient\",\n                    })?,\n                );\n                Ok(total.add(&weight.mul(value)))\n            }\n        }\n    }",
+      "obligation": "Compute total+m*value: zero moves total, one adds without scalar embedding, larger m must fit i64 before exact embedding or returns Overflow."
+    },
+    "ModularData::fusion_sum": {
+      "line": 100,
+      "signature": "fn fusion_sum(ring: &FusionRing, a: usize, b: usize, values: &[K]) -> Result<K, FusionError>",
+      "body": "{\n        let mut total = K::zero();\n        for (c, value) in values.iter().enumerate() {\n            total = Self::add_multiple(total, value, ring.n(a, b, c))?;\n        }\n        Ok(total)\n    }",
+      "obligation": "Private admitted labels and values length=ring.rank: sum_c N(a,b,c)*values[c] using checked multiplicity conversion."
+    },
+    "ModularData::verified": {
+      "line": 108,
+      "signature": "pub fn verified(ribbon: &RibbonFusionCategory<K>) -> Result<Self, FusionError>",
+      "body": "{\n        let data = Self::from_ribbon(ribbon)?;\n        data.verify()?;\n        Ok(data)\n    }",
+      "obligation": "Build through from_ribbon and call verify before returning; the same public type also has an unchecked-with-respect-to-modularity constructor, so it is not a sealed certificate type."
+    },
+    "ModularData::rank": {
+      "line": 114,
+      "signature": "pub fn rank(&self) -> usize",
+      "body": "{\n        self.ring.rank()\n    }",
+      "obligation": "Borrow the ring rank established by ring admission, at most32."
+    },
+    "ModularData::ring": {
+      "line": 118,
+      "signature": "pub fn ring(&self) -> &FusionRing",
+      "body": "{\n        &self.ring\n    }",
+      "obligation": "Borrow the immutable admitted ring; no mutable access is granted."
+    },
+    "ModularData::dimensions": {
+      "line": 122,
+      "signature": "pub fn dimensions(&self) -> &[K]",
+      "body": "{\n        &self.dimensions\n    }",
+      "obligation": "Borrow the retained immutable dimension vector aligned with ring labels."
+    },
+    "ModularData::twists": {
+      "line": 126,
+      "signature": "pub fn twists(&self) -> &[K]",
+      "body": "{\n        &self.twists\n    }",
+      "obligation": "Borrow the retained immutable twist vector aligned with ring labels."
+    },
+    "ModularData::s_tilde": {
+      "line": 130,
+      "signature": "pub fn s_tilde(&self) -> &BasicMatrix<K>",
+      "body": "{\n        &self.s_tilde\n    }",
+      "obligation": "Borrow the retained immutable square balancing matrix."
+    },
+    "ModularData::d_squared": {
+      "line": 134,
+      "signature": "pub fn d_squared(&self) -> &K",
+      "body": "{\n        &self.d_squared\n    }",
+      "obligation": "Borrow the exact sum of squared ribbon dimensions."
+    },
+    "ModularData::p_plus": {
+      "line": 138,
+      "signature": "pub fn p_plus(&self) -> &K",
+      "body": "{\n        &self.p_plus\n    }",
+      "obligation": "Borrow the exact positive Gauss sum supplied by ribbon data; no independent positivity assertion."
+    },
+    "ModularData::topological_entanglement_entropy_dimension_squared": {
+      "line": 142,
+      "signature": "pub fn topological_entanglement_entropy_dimension_squared(&self) -> &K",
+      "body": "{\n        &self.d_squared\n    }",
+      "obligation": "Return the raw D^2 field element only; this method computes no logarithm or physical entropy."
+    },
+    "ModularData::t_matrix": {
+      "line": 146,
+      "signature": "pub fn t_matrix(&self) -> Result<BasicMatrix<K>, FusionError>",
+      "body": "{\n        matrix::diagonal(&self.twists).map_err(FusionError::from)\n    }",
+      "obligation": "Return a fresh diagonal matrix of twists, propagating matrix allocation/domain errors."
+    },
+    "ModularData::charge_conjugation": {
+      "line": 150,
+      "signature": "pub fn charge_conjugation(&self) -> Result<BasicMatrix<K>, FusionError>",
+      "body": "{\n        self.scaled_charge_conjugation(&K::one())\n    }",
+      "obligation": "Return the exact zero-one charge conjugation matrix C_ab=[dual(a)=b]."
+    },
+    "ModularData::scaled_charge_conjugation": {
+      "line": 154,
+      "signature": "fn scaled_charge_conjugation(&self, scale: &K) -> Result<BasicMatrix<K>, FusionError>",
+      "body": "{\n        let n = self.rank();\n        BasicMatrix::try_from_fn_result(n, n, |a, b| {\n            Ok(if self.ring.dual(a)? == b {\n                scale.clone()\n            } else {\n                K::zero()\n            })\n        })\n    }",
+      "obligation": "Private admitted ring: directly construct scale*C without an unscaled intermediate; propagate label/matrix errors."
+    },
+    "ModularData::scaled_identity": {
+      "line": 165,
+      "signature": "fn scaled_identity(&self, scale: &K) -> Result<BasicMatrix<K>, FusionError>",
+      "body": "{\n        let n = self.rank();\n        BasicMatrix::try_from_fn(n, n, |a, b| if a == b { scale.clone() } else { K::zero() })\n            .map_err(FusionError::from)\n    }",
+      "obligation": "Construct scale times the rank-dimensional identity directly; propagate matrix errors."
+    },
+    "ModularData::first_difference": {
+      "line": 171,
+      "signature": "fn first_difference(\n        left: &BasicMatrix<K>,\n        right: &BasicMatrix<K>,\n    ) -> Result<Option<(usize, usize)>, FusionError>",
+      "body": "{\n        if left.shape() != right.shape() {\n            return Err(FusionError::Shape {\n                operation: \"comparing modular matrices\",\n                left: left.shape(),\n                right: right.shape(),\n            });\n        }\n        for a in 0..left.rows() {\n            for b in 0..left.cols() {\n                if left.get_ref(a, b)? != right.get_ref(a, b)? {\n                    return Ok(Some((a, b)));\n                }\n            }\n        }\n        Ok(None)\n    }",
+      "obligation": "Require equal shapes; then return the first unequal entry in row-major order, or None for equal matrices."
+    },
+    "ModularData::verify": {
+      "line": 192,
+      "signature": "pub fn verify(&self) -> Result<(), FusionError>",
+      "body": "{\n        if self.d_squared.is_zero() {\n            return Err(FusionError::Modular(ModularDefect::ZeroGlobalDimension));\n        }\n        self.verify_symmetry()?;\n        self.verify_nondegenerate()?;\n        let squared = self.verify_square()?;\n        self.verify_unitarity()?;\n        self.verify_relation(&squared)?;\n        self.verify_verlinde()\n    }",
+      "obligation": "Refuse in fixed order: zero D^2, asymmetry, deficient rank, S^2!=D^2 C, SS^dagger!=D^2 I, (ST)^3!=p+S^2, first Verlinde defect. Success establishes these checks only."
+    },
+    "ModularData::require_equal": {
+      "line": 204,
+      "signature": "fn require_equal(\n        left: &BasicMatrix<K>,\n        right: &BasicMatrix<K>,\n        defect: impl FnOnce(usize, usize) -> ModularDefect,\n    ) -> Result<(), FusionError>",
+      "body": "{\n        if let Some((a, b)) = Self::first_difference(left, right)? {\n            return Err(FusionError::Modular(defect(a, b)));\n        }\n        Ok(())\n    }",
+      "obligation": "Use first_difference and map the first unequal coordinate to the supplied typed modular defect; propagate shape errors."
+    },
+    "ModularData::verify_symmetry": {
+      "line": 215,
+      "signature": "fn verify_symmetry(&self) -> Result<(), FusionError>",
+      "body": "{\n        for a in 0..self.rank() {\n            for b in a + 1..self.rank() {\n                if self.s_tilde.get_ref(a, b)? != self.s_tilde.get_ref(b, a)? {\n                    return Err(FusionError::Modular(ModularDefect::NotSymmetric { a, b }));\n                }\n            }\n        }\n        Ok(())\n    }",
+      "obligation": "Scan the strict upper triangle in lexicographic order, refusing the first asymmetric pair."
+    },
+    "ModularData::verify_nondegenerate": {
+      "line": 226,
+      "signature": "fn verify_nondegenerate(&self) -> Result<(), FusionError>",
+      "body": "{\n        let rank = elimination::rank(&self.s_tilde).map_err(FusionError::from)?;\n        if rank < self.rank() {\n            return Err(FusionError::Modular(ModularDefect::Degenerate {\n                rank,\n                size: self.rank(),\n            }));\n        }\n        Ok(())\n    }",
+      "obligation": "Compute exact provider rank and refuse rank<size, carrying actual and expected ranks."
+    },
+    "ModularData::verify_square": {
+      "line": 237,
+      "signature": "fn verify_square(&self) -> Result<BasicMatrix<K>, FusionError>",
+      "body": "{\n        let squared = matrix::multiply(&self.s_tilde, &self.s_tilde).map_err(FusionError::from)?;\n        Self::require_equal(\n            &squared,\n            &self.scaled_charge_conjugation(&self.d_squared)?,\n            |a, b| ModularDefect::SSquared { a, b },\n        )?;\n        Ok(squared)\n    }",
+      "obligation": "Compute the actual matrix square and compare to D^2 C; return the square for reuse after equality succeeds."
+    },
+    "ModularData::verify_unitarity": {
+      "line": 247,
+      "signature": "fn verify_unitarity(&self) -> Result<(), FusionError>",
+      "body": "{\n        let actual = matrix::multiply(\n            &self.s_tilde,\n            &involution::adjoint(&self.s_tilde).map_err(FusionError::from)?,\n        )\n        .map_err(FusionError::from)?;\n        Self::require_equal(&actual, &self.scaled_identity(&self.d_squared)?, |a, b| {\n            ModularDefect::Unitarity { a, b }\n        })\n    }",
+      "obligation": "Compute S times its actual conjugate transpose and compare to D^2 I; no plain-transpose substitution."
+    },
+    "ModularData::st_matrix": {
+      "line": 258,
+      "signature": "fn st_matrix(&self) -> Result<BasicMatrix<K>, FusionError>",
+      "body": "{\n        let n = self.rank();\n        BasicMatrix::try_from_fn_result(n, n, |a, b| {\n            Ok(self.s_tilde.get_ref(a, b)?.mul(&self.twists[b]))\n        })\n    }",
+      "obligation": "Construct (ST)_ab=S_ab*theta_b by column scaling without a dense diagonal multiplication."
+    },
+    "ModularData::verify_relation": {
+      "line": 265,
+      "signature": "fn verify_relation(&self, squared: &BasicMatrix<K>) -> Result<(), FusionError>",
+      "body": "{\n        let st = self.st_matrix()?;\n        let square = matrix::multiply(&st, &st).map_err(FusionError::from)?;\n        let cube = matrix::multiply(&square, &st).map_err(FusionError::from)?;\n        let expected = matrix::scale(squared, &self.p_plus).map_err(FusionError::from)?;\n        Self::require_equal(&cube, &expected, |a, b| ModularDefect::Relation { a, b })\n    }",
+      "obligation": "Form (ST)^3 using two actual matrix products and compare row-major to p+ times the supplied S^2."
+    },
+    "ModularData::verify_verlinde": {
+      "line": 273,
+      "signature": "fn verify_verlinde(&self) -> Result<(), FusionError>",
+      "body": "{\n        if let Some(&[a, b, c]) = self\n            .ring\n            .verlinde_defects(&self.s_tilde, &self.d_squared)?\n            .first()\n        {\n            return Err(FusionError::Modular(ModularDefect::Verlinde { a, b, c }));\n        }\n        Ok(())\n    }",
+      "obligation": "Delegate the bounded full defect computation to the admitted ring provider and report its first triple; do not claim a category realization theorem."
+    },
+    "ModularData::central_charge_mod_4": {
+      "line": 284,
+      "signature": "pub fn central_charge_mod_4(&self) -> Result<Rational, FusionError>",
+      "body": "{\n        let ratio =\n            omega_number_theory::scalar::divide(&self.p_plus.mul(&self.p_plus), &self.d_squared)\n                .map_err(FusionError::from)?;\n        let (n, k) = root_of_unity_data(&ratio).ok_or(FusionError::NotInSubfield {\n            what: \"p_+^2 / D^2\",\n            expected: \"a root of unity\",\n        })?;\n        Ok(Rational::new(\n            BigInt::from(4 * u64::from(k)),\n            BigInt::from(n),\n        ))\n    }",
+      "obligation": "Divide p+^2 by D^2, require its advertised root data (n,k), return exact rational4k/n. Physical angle interpretation requires a compatible canonical complex root embedding."
+    },
+    "ModularData::central_charge_mod_8": {
+      "line": 298,
+      "signature": "pub fn central_charge_mod_8(&self, total_dimension: &K) -> Result<Rational, FusionError>",
+      "body": "{\n        if total_dimension.mul(total_dimension) != self.d_squared {\n            return Err(FusionError::Modular(ModularDefect::WrongGlobalDimension));\n        }\n        match total_dimension.real_sign() {\n            Some(Ordering::Greater) => {}\n            Some(_) => return Err(FusionError::Modular(ModularDefect::NonPositiveDimension)),\n            None => {\n                return Err(FusionError::SignUndecided {\n                    context: \"the global dimension D\",\n                })\n            }\n        }\n        let ratio = omega_number_theory::scalar::divide(&self.p_plus, total_dimension)\n            .map_err(FusionError::from)?;\n        let (n, k) = root_of_unity_data(&ratio).ok_or(FusionError::NotInSubfield {\n            what: \"p_+ / D\",\n            expected: \"a root of unity\",\n        })?;\n        Ok(Rational::new(\n            BigInt::from(8 * u64::from(k)),\n            BigInt::from(n),\n        ))\n    }",
+      "obligation": "Require supplied D squares to stored D^2, then decide D>0, then divide p+ by D and require root data; return exact8k/n. Wrong square, nonpositive and undecidable sign have distinct priority."
+    },
+    "ModularData::frobenius_schur_indicator": {
+      "line": 323,
+      "signature": "pub fn frobenius_schur_indicator(&self, a: usize) -> Result<i8, FusionError>",
+      "body": "{\n        let n = self.rank();\n        if a >= n {\n            return Err(FusionError::Label { label: a, rank: n });\n        }\n        let weights = self.indicator_weights()?;\n        let mut total = K::zero();\n        for b in 0..n {\n            total = total.add(&self.indicator_row(a, b, &weights)?);\n        }\n        let value = omega_number_theory::scalar::divide(&total, &self.d_squared)\n            .map_err(FusionError::from)?;\n        Self::indicator_result(a, &value)\n    }",
+      "obligation": "Require label<rank; compute the second indicator sum using cached d_b*theta_b^2 and d_c/theta_c^2; divide by D^2 and admit exactly -1,0,1."
+    },
+    "ModularData::indicator_weights": {
+      "line": 338,
+      "signature": "fn indicator_weights(&self) -> Result<Vec<(K, K)>, FusionError>",
+      "body": "{\n        self.dimensions\n            .iter()\n            .zip(&self.twists)\n            .map(|(d, t)| {\n                let square = t.mul(t);\n                Ok((\n                    d.mul(&square),\n                    omega_number_theory::scalar::divide(d, &square).map_err(FusionError::from)?,\n                ))\n            })\n            .collect()\n    }",
+      "obligation": "Private aligned retained vectors: precompute (d_b theta_b^2,d_b/theta_b^2), propagating checked division refusal."
+    },
+    "ModularData::indicator_row": {
+      "line": 352,
+      "signature": "fn indicator_row(&self, a: usize, b: usize, weights: &[(K, K)]) -> Result<K, FusionError>",
+      "body": "{\n        let mut total = K::zero();\n        for (c, (_, right)) in weights.iter().enumerate() {\n            let multiplicity = self.ring.n(b, c, a);\n            if multiplicity == 0 {\n                continue;\n            }\n            total = Self::add_multiple(total, &weights[b].0.mul(right), multiplicity)?;\n        }\n        Ok(total)\n    }",
+      "obligation": "Private admitted labels and rank-aligned weights: compute sum_c N(b,c,a)*weights[b].0*weights[c].1, skipping zero coefficients."
+    },
+    "ModularData::indicator_result": {
+      "line": 364,
+      "signature": "fn indicator_result(a: usize, value: &K) -> Result<i8, FusionError>",
+      "body": "{\n        if *value == K::one() {\n            Ok(1)\n        } else if *value == K::one().neg() {\n            Ok(-1)\n        } else if value.is_zero() {\n            Ok(0)\n        } else {\n            Err(FusionError::Modular(ModularDefect::FrobeniusSchur {\n                label: a,\n            }))\n        }\n    }",
+      "obligation": "Map exact values1,-1,0 to i8; reject every other field value with FrobeniusSchur{label}."
+    },
+    "ModularData::ground_state_degeneracy": {
+      "line": 378,
+      "signature": "pub fn ground_state_degeneracy(&self, genus: u32) -> Result<BigInt, FusionError>",
+      "body": "{\n        let exponent = Self::genus_exponent(genus)?;\n        let mut total = K::zero();\n        for (ratio, multiplicity) in self.dimension_ratios()? {\n            let value =\n                omega_number_theory::scalar::power(&ratio, exponent).map_err(FusionError::from)?;\n            total = Self::add_multiple(total, &value, multiplicity)?;\n        }\n        let rational = total.to_rational().ok_or(FusionError::NotInSubfield {\n            what: \"the ground-state degeneracy\",\n            expected: \"a rational number\",\n        })?;\n        if !rational.is_integer() || rational < Rational::from_integer(BigInt::from(0)) {\n            return Err(FusionError::NotInSubfield {\n                what: \"the ground-state degeneracy\",\n                expected: \"a non-negative integer\",\n            });\n        }\n        Ok(rational.to_integer())\n    }",
+      "obligation": "Admit genus exponent before field arithmetic; compute sum_a(D^2/d_a^2)^(g-1), grouping equal squares, and return only an exact nonnegative integer. Nonrational, fractional and negative outputs refuse."
+    },
+    "ModularData::genus_exponent": {
+      "line": 398,
+      "signature": "fn genus_exponent(genus: u32) -> Result<i64, FusionError>",
+      "body": "{\n        let exponent = i64::from(genus) - 1;\n        let requested = exponent.unsigned_abs();\n        let limit = omega_number_theory::scalar::MAX_SCALAR_EXPONENT;\n        if requested > limit {\n            return Err(FusionError::Budget {\n                what: \"ground-state exponent\",\n                requested: requested as u128,\n                limit: limit as u128,\n            });\n        }\n        Ok(exponent)\n    }",
+      "obligation": "For any u32 genus compute i64(genus)-1, require absolute value<=MAX_SCALAR_EXPONENT, otherwise return Budget before scalar work."
+    },
+    "ModularData::dimension_ratios": {
+      "line": 412,
+      "signature": "fn dimension_ratios(&self) -> Result<Vec<(K, u64)>, FusionError>",
+      "body": "{\n        let mut squares: Vec<(K, u64)> = Vec::new();\n        for d in &self.dimensions {\n            let square = d.mul(d);\n            if let Some((_, count)) = squares.iter_mut().find(|(s, _)| *s == square) {\n                *count += 1;\n            } else {\n                squares.push((square, 1));\n            }\n        }\n        for (square, _) in &mut squares {\n            *square = omega_number_theory::scalar::divide(&self.d_squared, square)\n                .map_err(FusionError::from)?;\n        }\n        Ok(squares)\n    }",
+      "obligation": "Group exactly equal dimension squares with positive u64 counts, at most rank<=32; replace each square by checked D^2/square without a second ratio buffer."
+    }
+  },
+  "generated_operations": {
+    "ModularData::Clone/Debug/PartialEq": {
+      "obligation": "Derives preserve the same private ring, aligned vectors, matrix and exact values under scalar value semantics; cloning has payload-dependent cost and does not run verify.",
+      "origin": "Rust private ownership / explicit derive attributes in bound source"
+    },
+    "ModularDefect::Debug/Clone/Copy/PartialEq/Eq/Display/Error": {
+      "obligation": "Derives preserve the literal discriminant/witness and render the declared ten diagnostic variants. They perform no arithmetic validation. The unchanged declaration is covered by the diagnostic source review/bridge and nominal-type native composition.",
+      "origin": "Rust private ownership / explicit derive attributes in bound source"
+    }
+  },
+  "invariant_argument": [
+    "Carrier: ModularData fields are private and have no public mutator or Deserialize. from_ribbon is the only fresh public construction path and retains an admitted ring of rank1..32, aligned dimensions/twists and an n-by-n matrix; Clone preserves alignment under scalar value semantics. Its borrowed getters cannot resize those carriers. verified adds verify but returns the same type, so an arbitrary value of the type is not a sealed modularity certificate.",
+    "Balancing: precompute inv(theta_a),d_c*theta_c and b*. Each entry is inv(theta_a)*inv(theta_b)*sum_c N(a,b*,c)d_c*theta_c, without dropping multiplicities. The source convention equals the published N(a*,b) form by simultaneous duality N(a,b*)^c=N(a*,b)^(c*), d_(c*)=d_c and theta_(c*)=theta_c. The cyclic3 Fourier witness detects accidental omission of the dual; self-dual examples alone cannot establish that convention.",
+    "Coefficient safety: add_multiple preserves zero/one directly and admits u64->i64 before embedding larger coefficients. Public ribbon rings are multiplicity-free, but the helper still refuses a forged extreme coefficient. Every public genus is u32, so i64(genus)-1 lies in[-1,4294967294]. Its unsigned absolute value is computed before comparing to the pinned scalar exponent bound. Label and shape admission precede private indexing.",
+    "Ordered verification: after D^2!=0, the strict upper triangle yields the first asymmetric pair, exact rank then checks nondegeneracy, actual multiplication checks S^2=D^2*C, and actual conjugate transpose checks SS^dagger=D^2*I. Column scaling constructs ST and two ordered products construct its cube; equality to p+S^2 precedes the first provider Verlinde triple. Matrix mismatches scan row-major; shape disagreement is typed, never zip-truncated.",
+    "Root-index results: root_of_unity_data requires an advertised order1..4096 and scans powers until finding equality; its reduced(n,k) has0<=k<n. Multipliers4/8 are widened to u64 before multiplication and are bounded by32760. Rational denominators are positive and numerator/denominator remain BigInt. Mod8 additionally checks suppliedD^2, then a decidable positive sign before division. A returned root index is an angle in the advertised generator; canonical complex embeddings are additional hypotheses for physical central-charge terminology.",
+    "Second indicator: aligned cached u_b=d_b*theta_b^2 and v_c=d_c/theta_c^2 give sum_bc N(b,c,a)u_b v_c/D^2. The field factorization equals the raw squared-ratio formula; zero multiplicities skip unnecessary products, nonzero coefficients use checked embedding. Exactly1,-1,0 are admitted as i8; every other exact result carries FrobeniusSchur{label}. This computation is available on raw data too, so its mathematical interpretation is conditional on the required modular-category hypotheses.",
+    "Genus sum: group dimension squares by exact equality, preserving the total count n and positive counts<=32; replace each key in place with D^2/square. Equal squares yield equal ratios, so summing count*ratio^(g-1) equals the literal per-label sum in a lawful characteristic-zero field. The genus budget refuses before any grouping/division/power, zero denominators remain typed, and rational projection then nonnegative-integrality admission precedes BigInt extraction. Raw from_ribbon data is allowed, so a successful number is the specified exact formula; a physical state-space interpretation requires additional mathematical hypotheses.",
+    "Logical cost: balancing is O(n^3) field work with O(n^2) output and O(n) caches; inverses/dual lookups occur once per label. verify uses O(n^3) rank/products plus the existing O(n^4) full Verlinde defect provider, retaining up to O(n^3) defect triples. Reusing S^2 and direct ST/scaled C/I construction avoids unused unscaled/diagonal matrices and generic exponentiation products. Keeping the full provider result before first() is a limitation of the reused API, not a claim of streaming or an allocation-free provider.",
+    "Indicator work is O(n^2) with O(n) weights and no per-channel inverse. Genus grouping is O(n^2) equality work/O(n) retained pairs, one division and O(log(|g-1|+1)) repeated-squaring work per distinct square; the pinned provider exponent limit is2^20. Root lookup uses at most4096 scalar steps. Matrix constructors admit at most1024 entries due to the ring rank bound, even when the called default matrix APIs use UNLIMITED logical policies. Arbitrary field coefficient bit growth, allocation failure and operation implementation costs remain outside these bounds."
+  ],
+  "failure_paths": {
+    "ModularData::from_ribbon": "Compute exact S_ab=(theta_a theta_b)^-1 sum_c N(a,b*,c)d_c theta_c from admitted ribbon data, then clone owned inputs and retain D^2 and p+. This constructor alone does not verify modularity. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::ribbon_s_matrix": "Private aligned ring/dimension/twist vectors from an admitted ribbon value: cache inverse twists, d*theta and dual labels, then fill the n-by-n balancing matrix; propagate checked inversion, label and matrix errors. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::add_multiple": "Compute total+m*value: zero moves total, one adds without scalar embedding, larger m must fit i64 before exact embedding or returns Overflow. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::fusion_sum": "Private admitted labels and values length=ring.rank: sum_c N(a,b,c)*values[c] using checked multiplicity conversion. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::verified": "Build through from_ribbon and call verify before returning; the same public type also has an unchecked-with-respect-to-modularity constructor, so it is not a sealed certificate type. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::rank": "Infallible immutable getter under the retained carrier invariant; returns a borrowed view/value without allocating or certifying modularity.",
+    "ModularData::ring": "Infallible immutable getter under the retained carrier invariant; returns a borrowed view/value without allocating or certifying modularity.",
+    "ModularData::dimensions": "Infallible immutable getter under the retained carrier invariant; returns a borrowed view/value without allocating or certifying modularity.",
+    "ModularData::twists": "Infallible immutable getter under the retained carrier invariant; returns a borrowed view/value without allocating or certifying modularity.",
+    "ModularData::s_tilde": "Infallible immutable getter under the retained carrier invariant; returns a borrowed view/value without allocating or certifying modularity.",
+    "ModularData::d_squared": "Infallible immutable getter under the retained carrier invariant; returns a borrowed view/value without allocating or certifying modularity.",
+    "ModularData::p_plus": "Infallible immutable getter under the retained carrier invariant; returns a borrowed view/value without allocating or certifying modularity.",
+    "ModularData::topological_entanglement_entropy_dimension_squared": "Infallible immutable getter under the retained carrier invariant; returns a borrowed view/value without allocating or certifying modularity.",
+    "ModularData::t_matrix": "Return a fresh diagonal matrix of twists, propagating matrix allocation/domain errors. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::charge_conjugation": "Return the exact zero-one charge conjugation matrix C_ab=[dual(a)=b]. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::scaled_charge_conjugation": "Private admitted ring: directly construct scale*C without an unscaled intermediate; propagate label/matrix errors. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::scaled_identity": "Construct scale times the rank-dimensional identity directly; propagate matrix errors. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::first_difference": "Require equal shapes; then return the first unequal entry in row-major order, or None for equal matrices. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::verify": "Refuse in fixed order: zero D^2, asymmetry, deficient rank, S^2!=D^2 C, SS^dagger!=D^2 I, (ST)^3!=p+S^2, first Verlinde defect. Success establishes these checks only. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::require_equal": "Use first_difference and map the first unequal coordinate to the supplied typed modular defect; propagate shape errors. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::verify_symmetry": "Scan the strict upper triangle in lexicographic order, refusing the first asymmetric pair. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::verify_nondegenerate": "Compute exact provider rank and refuse rank<size, carrying actual and expected ranks. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::verify_square": "Compute the actual matrix square and compare to D^2 C; return the square for reuse after equality succeeds. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::verify_unitarity": "Compute S times its actual conjugate transpose and compare to D^2 I; no plain-transpose substitution. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::st_matrix": "Construct (ST)_ab=S_ab*theta_b by column scaling without a dense diagonal multiplication. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::verify_relation": "Form (ST)^3 using two actual matrix products and compare row-major to p+ times the supplied S^2. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::verify_verlinde": "Delegate the bounded full defect computation to the admitted ring provider and report its first triple; do not claim a category realization theorem. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::central_charge_mod_4": "Divide p+^2 by D^2, require its advertised root data (n,k), return exact rational4k/n. Physical angle interpretation requires a compatible canonical complex root embedding. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::central_charge_mod_8": "Require supplied D squares to stored D^2, then decide D>0, then divide p+ by D and require root data; return exact8k/n. Wrong square, nonpositive and undecidable sign have distinct priority. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::frobenius_schur_indicator": "Require label<rank; compute the second indicator sum using cached d_b*theta_b^2 and d_c/theta_c^2; divide by D^2 and admit exactly -1,0,1. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::indicator_weights": "Private aligned retained vectors: precompute (d_b theta_b^2,d_b/theta_b^2), propagating checked division refusal. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::indicator_row": "Private admitted labels and rank-aligned weights: compute sum_c N(b,c,a)*weights[b].0*weights[c].1, skipping zero coefficients. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::indicator_result": "Map exact values1,-1,0 to i8; reject every other field value with FrobeniusSchur{label}. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::ground_state_degeneracy": "Admit genus exponent before field arithmetic; compute sum_a(D^2/d_a^2)^(g-1), grouping equal squares, and return only an exact nonnegative integer. Nonrational, fractional and negative outputs refuse. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::genus_exponent": "For any u32 genus compute i64(genus)-1, require absolute value<=MAX_SCALAR_EXPONENT, otherwise return Budget before scalar work. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+    "ModularData::dimension_ratios": "Group exactly equal dimension squares with positive u64 counts, at most rank<=32; replace each square by checked D^2/square without a second ratio buffer. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned."
+  },
+  "trust_boundary": "Lawful immutable characteristic-zero exact field values, rational embedding, compatible conjugation and root generators; honest optional rational/sign projections. FusionScalar is an open protocol and cannot enforce those laws for arbitrary client implementations. Rust/compiler, pinned thiserror and exact matrix/ring/category/ribbon/scalar providers are explicit dependencies. Logical element/operation counts exclude scalar bit length, comparison/clone cost, allocator metadata and OS memory. No arbitrary client panic or allocator-totality theorem is asserted.",
+  "consumer_review": [
+    "lib.rs/mod.rs export the same module; su2_level.rs tests call ModularData::verified and mod4 charge through all supported levels1..6. The existing canonical52-test roots include that real caller. The separate QM toric report uses an unrelated integer ground_state_degeneracy field, not this API.",
+    "The private data fields and shared type mean callers must choose verified or call verify when modular checks are required. Immutable getters and Clone preserve shape, but no consumer may infer a fresh sealed certificate from the struct name.",
+    "Native fixtures independently check non-self-dual cyclic3 Fourier matrices, raw indicator rows, Ising/Fibonacci/semion/toric charges and genus values, all ordered defect stages and raw forged diagnostic boundaries. This is finite scoped evidence, not the full workspace or a reconstruction/classification theorem.",
+    "Catalog does not call this producer. ModularData callers in the preserved SU2 tests are unchanged and replay all supported levels against the current implementation in both actual roots. Old catalog/modular mutation receipts remain old executions; this bridge establishes their unchanged consumer boundary and current composition, not a new mutation replay or general Rust refinement.",
+    "The category provider has changed while this subject source remains byte-identical. checkpoint-015/category-provider-context.json binds unchanged public/type/test boundaries, the complete mathematical preservation argument and current52-test runs through both actual roots. This refresh is not a new mutation execution."
+  ],
+  "assurance_limits": [
+    "AuthorityEffect: None. These are bounded exact construction/checking/computation APIs; no physical authority, publication or whole-workspace verification is inferred.",
+    "Lawful immutable characteristic-zero exact field values, rational embedding, compatible conjugation and root generators; honest optional rational/sign projections. FusionScalar is an open protocol and cannot enforce those laws for arbitrary client implementations. Rust/compiler, pinned thiserror and exact matrix/ring/category/ribbon/scalar providers are explicit dependencies. Logical element/operation counts exclude scalar bit length, comparison/clone cost, allocator metadata and OS memory. No arbitrary client panic or allocator-totality theorem is asserted.",
+    "The19 clean Lean declarations establish the specified arithmetic, finite-sum and actual-matrix model facts. Rust-to-model representation correspondence, mixed-radix quotient transport and provider composition are explicitly reviewed source arguments, not extracted/MIR proofs. No A+ crash-freedom or scalar bit-cost claim.",
+    "from_ribbon constructs data; verified adds the named runtime checks. S/T constraints alone are not a category realization theorem or a distinct L5 certificate type.",
+    "The entropy-named accessor returns raw D^2 only. Root indices and exact genus/indicator formulas have physical meanings only under the additional modular-category/canonical-embedding hypotheses; no logarithm or physical entropy is computed."
+  ],
+  "proof_correspondence": {
+    "cached_balancing": "Commutative-field identity for cached inverse twists; actual vector alignment and provider failure behavior are source/native obligations.",
+    "indicator_factorization": "Exact equality between cached weights and the raw squared-twist-ratio summand, not an axiom asserting all indicators are in[-1,1]. The runtime admission checks that result set.",
+    "grouped_genus_sum/equal_square_ratio": "Replicated per-label powers sum to multiplicity-weighted groups and equal squares yield equal ratios; the Rust grouping partition/count invariant is separately reviewed.",
+    "right_diagonal_entry": "Actual finite Matrix multiplication by diagonal twists equals column scaling; no unintended pointwise product convention.",
+    "phase_angle_bounds/genus_exponent_fits": "Rational root-index interval and u32-to-i64 exponent envelope; positivity/root metadata and actual scalar exponent policy are source-bound conditions, not physical interpretations.",
+    "zero_divisor_refused/admitted_division": "Model refusal/admission of division; pinned scalar provider and native zero-denominator controls cover the implementation boundary."
+  },
+  "origin_mapping": {
+    "primary_source": {
+      "title": "On classification of modular categories by rank",
+      "authors": [
+        "Bruillard",
+        "Ng",
+        "Rowell",
+        "Wang"
+      ],
+      "version": "arXiv:1507.05139v2,22March2016",
+      "url": "https://arxiv.org/pdf/1507.05139",
+      "checked": "Official arXiv PDF read; no local PDF byte attestation claimed."
+    },
+    "mapping": [
+      "Section2.1.2 equation2.2: balancing convention, transported by simultaneous duality.",
+      "Section2.1.3 modular group relations; section2.1.5 equation2.13 specialized to second indicators.",
+      "Definition2.2 separates realizable modular data from a list of necessary algebraic checks."
+    ],
+    "limit": "Formula provenance only; the cited paper is not evidence of Rust refinement or physical realizability."
+  },
+  "open_findings": [],
+  "operation_inventory": {
+    "path": "code/rust/quality/six_module/modular_catalog_operation_contracts.json",
+    "sha256": "c91bf9b0a36e1774a6ae7ffcd99d4748cc16935cf6c1a469599b35ef1664bc46"
+  },
+  "evaluation_timestamp": "2026-10-20T17:41:45.382028+00:00",
+  "reviewer": "Codex explicit source, invariant/failure/provider/consumer and bounded-cost review; independent native/model evidence",
+  "rubric_sha256": "6ee94fcc05012701184da584f062ec235917c15f8e068718a4968a1ed00bb6de",
+  "gates": {
+    "G1": "A",
+    "G2": "A",
+    "G3": "A",
+    "G4": "A",
+    "G5": "A"
+  },
+  "context_inputs": [
+    {
+      "path": "code/rust/src/fusion_categories/catalog.rs",
+      "sha256": "0aa0caac8a1af06d892120b3f1b1b49a81620d76239768d205f2e79358ed687b"
+    },
+    {
+      "path": "code/rust/src/fusion_categories/modular.rs",
+      "sha256": "aba2ed0e56a32a0fd6017e9084666e4673c4448a6a96d21f9a160d5f11539cda"
+    },
+    {
+      "path": "code/rust/src/fusion_categories/fusion_ring.rs",
+      "sha256": "3ca09b760cb523f8c6dbe80779612ebac2fcae907065897df1816838b3748655"
+    },
+    {
+      "path": "code/rust/src/fusion_categories/fusion_category.rs",
+      "sha256": "16d447b3dd75bd7186831eb8d1080416349d39abc80ffb974cd4b8bfed5700da"
+    },
+    {
+      "path": "code/rust/src/fusion_categories/braided.rs",
+      "sha256": "5ee24d08f33ab758d4f0eb8befabb2f54668344c3caa9c6f5d0bbda7fbc82ff2"
+    },
+    {
+      "path": "code/rust/src/fusion_categories/scalar.rs",
+      "sha256": "67e0c8679e0843208179ae1b9522daccbd5a87e8e3d7b8d5dead1706680b5bb8"
+    },
+    {
+      "path": "code/rust/src/fusion_categories/error.rs",
+      "sha256": "67f005d8f3fbb1284b4544c86a952fd6e092251fe6c7ac395f9e12df41efb0e6"
+    },
+    {
+      "path": "code/rust/src/fusion_categories/su2_level.rs",
+      "sha256": "af787b188a128945bf2d980113d492a725b0771548f96c71e1d61e23c17f00e8"
+    },
+    {
+      "path": "code/rust/src/fusion_categories/lib.rs",
+      "sha256": "2e5ec53704ac51f6e0c51facad9f3ca8322296681b0d9700a1701d97f0cb7f89"
+    },
+    {
+      "path": "code/rust/src/fusion_categories/mod.rs",
+      "sha256": "ee0714484ee8dde3d8101b737b1d086ec0fac2d59442bbc1a99d1ab1eee33d7b"
+    },
+    {
+      "path": "code/rust/src/fusion_categories/Cargo.toml",
+      "sha256": "d68660b699c301e6d482ea910972e58e5ef9243a68b7ea9749b3de660809b5e9"
+    },
+    {
+      "path": "code/rust/Cargo.toml",
+      "sha256": "3085a37668527cbaddeeb087b4be204f22983a85ac6fb8657e6f2d3e2bf020d2"
+    },
+    {
+      "path": "code/rust/src/lib.rs",
+      "sha256": "06c94a48399e77727edc334bd6746accf01a1b3a5fc89f4bfc1db9ebc636c252"
+    }
+  ],
+  "proof_receipts": [
+    {
+      "path": "evidence/quality/category_homology/20261020T142450Z-modular-catalog-proof/receipt.json",
+      "sha256": "e09b32e00a527368860795c72ac1cfab3f2025f94314f9b91b8c3cbe650b281a",
+      "proof": "code/rust/quality/category_homology/proofs/ModularCatalog.lean",
+      "mathlib_root": "lean4/.lake/packages/mathlib"
+    }
+  ],
+  "basis": {
+    "G1": [
+      {
+        "profile": "Exact",
+        "claim_urn": "urn:tfqm:fusion:modular:bounded-exact-data:v1",
+        "domain": "Admitted immutable ribbon records with lawful exact scalar value semantics and compatible conjugation/root data. Fresh ModularData has rank1..32 and aligned private carriers. Public methods compute their exact displayed formulas or return typed failures; modular/physical interpretation is conditional as specified, with optional positive global dimension D and any u32 genus.",
+        "behavior": [
+          "Compute exact S_ab=(theta_a theta_b)^-1 sum_c N(a,b*,c)d_c theta_c from admitted ribbon data, then clone owned inputs and retain D^2 and p+. This constructor alone does not verify modularity.",
+          "Private aligned ring/dimension/twist vectors from an admitted ribbon value: cache inverse twists, d*theta and dual labels, then fill the n-by-n balancing matrix; propagate checked inversion, label and matrix errors.",
+          "Compute total+m*value: zero moves total, one adds without scalar embedding, larger m must fit i64 before exact embedding or returns Overflow.",
+          "Private admitted labels and values length=ring.rank: sum_c N(a,b,c)*values[c] using checked multiplicity conversion.",
+          "Build through from_ribbon and call verify before returning; the same public type also has an unchecked-with-respect-to-modularity constructor, so it is not a sealed certificate type.",
+          "Borrow the ring rank established by ring admission, at most32.",
+          "Borrow the immutable admitted ring; no mutable access is granted.",
+          "Borrow the retained immutable dimension vector aligned with ring labels.",
+          "Borrow the retained immutable twist vector aligned with ring labels.",
+          "Borrow the retained immutable square balancing matrix.",
+          "Borrow the exact sum of squared ribbon dimensions.",
+          "Borrow the exact positive Gauss sum supplied by ribbon data; no independent positivity assertion.",
+          "Return the raw D^2 field element only; this method computes no logarithm or physical entropy.",
+          "Return a fresh diagonal matrix of twists, propagating matrix allocation/domain errors.",
+          "Return the exact zero-one charge conjugation matrix C_ab=[dual(a)=b].",
+          "Private admitted ring: directly construct scale*C without an unscaled intermediate; propagate label/matrix errors.",
+          "Construct scale times the rank-dimensional identity directly; propagate matrix errors.",
+          "Require equal shapes; then return the first unequal entry in row-major order, or None for equal matrices.",
+          "Refuse in fixed order: zero D^2, asymmetry, deficient rank, S^2!=D^2 C, SS^dagger!=D^2 I, (ST)^3!=p+S^2, first Verlinde defect. Success establishes these checks only.",
+          "Use first_difference and map the first unequal coordinate to the supplied typed modular defect; propagate shape errors.",
+          "Scan the strict upper triangle in lexicographic order, refusing the first asymmetric pair.",
+          "Compute exact provider rank and refuse rank<size, carrying actual and expected ranks.",
+          "Compute the actual matrix square and compare to D^2 C; return the square for reuse after equality succeeds.",
+          "Compute S times its actual conjugate transpose and compare to D^2 I; no plain-transpose substitution.",
+          "Construct (ST)_ab=S_ab*theta_b by column scaling without a dense diagonal multiplication.",
+          "Form (ST)^3 using two actual matrix products and compare row-major to p+ times the supplied S^2.",
+          "Delegate the bounded full defect computation to the admitted ring provider and report its first triple; do not claim a category realization theorem.",
+          "Divide p+^2 by D^2, require its advertised root data (n,k), return exact rational4k/n. Physical angle interpretation requires a compatible canonical complex root embedding.",
+          "Require supplied D squares to stored D^2, then decide D>0, then divide p+ by D and require root data; return exact8k/n. Wrong square, nonpositive and undecidable sign have distinct priority.",
+          "Require label<rank; compute the second indicator sum using cached d_b*theta_b^2 and d_c/theta_c^2; divide by D^2 and admit exactly -1,0,1.",
+          "Private aligned retained vectors: precompute (d_b theta_b^2,d_b/theta_b^2), propagating checked division refusal.",
+          "Private admitted labels and rank-aligned weights: compute sum_c N(b,c,a)*weights[b].0*weights[c].1, skipping zero coefficients.",
+          "Map exact values1,-1,0 to i8; reject every other field value with FrobeniusSchur{label}.",
+          "Admit genus exponent before field arithmetic; compute sum_a(D^2/d_a^2)^(g-1), grouping equal squares, and return only an exact nonnegative integer. Nonrational, fractional and negative outputs refuse.",
+          "For any u32 genus compute i64(genus)-1, require absolute value<=MAX_SCALAR_EXPONENT, otherwise return Budget before scalar work.",
+          "Group exactly equal dimension squares with positive u64 counts, at most rank<=32; replace each square by checked D^2/square without a second ratio buffer."
+        ]
+      },
+      {
+        "primary_source": {
+          "title": "On classification of modular categories by rank",
+          "authors": [
+            "Bruillard",
+            "Ng",
+            "Rowell",
+            "Wang"
+          ],
+          "version": "arXiv:1507.05139v2,22March2016",
+          "url": "https://arxiv.org/pdf/1507.05139",
+          "checked": "Official arXiv PDF read; no local PDF byte attestation claimed."
+        },
+        "mapping": [
+          "Section2.1.2 equation2.2: balancing convention, transported by simultaneous duality.",
+          "Section2.1.3 modular group relations; section2.1.5 equation2.13 specialized to second indicators.",
+          "Definition2.2 separates realizable modular data from a list of necessary algebraic checks."
+        ],
+        "limit": "Formula provenance only; the cited paper is not evidence of Rust refinement or physical realizability."
+      },
+      "lib.rs/mod.rs export the same module; su2_level.rs tests call ModularData::verified and mod4 charge through all supported levels1..6. The existing canonical52-test roots include that real caller. The separate QM toric report uses an unrelated integer ground_state_degeneracy field, not this API.",
+      "The private data fields and shared type mean callers must choose verified or call verify when modular checks are required. Immutable getters and Clone preserve shape, but no consumer may infer a fresh sealed certificate from the struct name.",
+      "Native fixtures independently check non-self-dual cyclic3 Fourier matrices, raw indicator rows, Ising/Fibonacci/semion/toric charges and genus values, all ordered defect stages and raw forged diagnostic boundaries. This is finite scoped evidence, not the full workspace or a reconstruction/classification theorem.",
+      "The category provider has changed while this subject source remains byte-identical. checkpoint-015/category-provider-context.json binds unchanged public/type/test boundaries, the complete mathematical preservation argument and current52-test runs through both actual roots. This refresh is not a new mutation execution."
+    ],
+    "G2": [
+      "Carrier: ModularData fields are private and have no public mutator or Deserialize. from_ribbon is the only fresh public construction path and retains an admitted ring of rank1..32, aligned dimensions/twists and an n-by-n matrix; Clone preserves alignment under scalar value semantics. Its borrowed getters cannot resize those carriers. verified adds verify but returns the same type, so an arbitrary value of the type is not a sealed modularity certificate.",
+      "Balancing: precompute inv(theta_a),d_c*theta_c and b*. Each entry is inv(theta_a)*inv(theta_b)*sum_c N(a,b*,c)d_c*theta_c, without dropping multiplicities. The source convention equals the published N(a*,b) form by simultaneous duality N(a,b*)^c=N(a*,b)^(c*), d_(c*)=d_c and theta_(c*)=theta_c. The cyclic3 Fourier witness detects accidental omission of the dual; self-dual examples alone cannot establish that convention.",
+      "Coefficient safety: add_multiple preserves zero/one directly and admits u64->i64 before embedding larger coefficients. Public ribbon rings are multiplicity-free, but the helper still refuses a forged extreme coefficient. Every public genus is u32, so i64(genus)-1 lies in[-1,4294967294]. Its unsigned absolute value is computed before comparing to the pinned scalar exponent bound. Label and shape admission precede private indexing.",
+      "Ordered verification: after D^2!=0, the strict upper triangle yields the first asymmetric pair, exact rank then checks nondegeneracy, actual multiplication checks S^2=D^2*C, and actual conjugate transpose checks SS^dagger=D^2*I. Column scaling constructs ST and two ordered products construct its cube; equality to p+S^2 precedes the first provider Verlinde triple. Matrix mismatches scan row-major; shape disagreement is typed, never zip-truncated.",
+      "Root-index results: root_of_unity_data requires an advertised order1..4096 and scans powers until finding equality; its reduced(n,k) has0<=k<n. Multipliers4/8 are widened to u64 before multiplication and are bounded by32760. Rational denominators are positive and numerator/denominator remain BigInt. Mod8 additionally checks suppliedD^2, then a decidable positive sign before division. A returned root index is an angle in the advertised generator; canonical complex embeddings are additional hypotheses for physical central-charge terminology.",
+      "Second indicator: aligned cached u_b=d_b*theta_b^2 and v_c=d_c/theta_c^2 give sum_bc N(b,c,a)u_b v_c/D^2. The field factorization equals the raw squared-ratio formula; zero multiplicities skip unnecessary products, nonzero coefficients use checked embedding. Exactly1,-1,0 are admitted as i8; every other exact result carries FrobeniusSchur{label}. This computation is available on raw data too, so its mathematical interpretation is conditional on the required modular-category hypotheses.",
+      "Genus sum: group dimension squares by exact equality, preserving the total count n and positive counts<=32; replace each key in place with D^2/square. Equal squares yield equal ratios, so summing count*ratio^(g-1) equals the literal per-label sum in a lawful characteristic-zero field. The genus budget refuses before any grouping/division/power, zero denominators remain typed, and rational projection then nonnegative-integrality admission precedes BigInt extraction. Raw from_ribbon data is allowed, so a successful number is the specified exact formula; a physical state-space interpretation requires additional mathematical hypotheses.",
+      "Logical cost: balancing is O(n^3) field work with O(n^2) output and O(n) caches; inverses/dual lookups occur once per label. verify uses O(n^3) rank/products plus the existing O(n^4) full Verlinde defect provider, retaining up to O(n^3) defect triples. Reusing S^2 and direct ST/scaled C/I construction avoids unused unscaled/diagonal matrices and generic exponentiation products. Keeping the full provider result before first() is a limitation of the reused API, not a claim of streaming or an allocation-free provider.",
+      "Indicator work is O(n^2) with O(n) weights and no per-channel inverse. Genus grouping is O(n^2) equality work/O(n) retained pairs, one division and O(log(|g-1|+1)) repeated-squaring work per distinct square; the pinned provider exponent limit is2^20. Root lookup uses at most4096 scalar steps. Matrix constructors admit at most1024 entries due to the ring rank bound, even when the called default matrix APIs use UNLIMITED logical policies. Arbitrary field coefficient bit growth, allocation failure and operation implementation costs remain outside these bounds."
+    ],
+    "G3": [
+      "Lawful immutable characteristic-zero exact field values, rational embedding, compatible conjugation and root generators; honest optional rational/sign projections. FusionScalar is an open protocol and cannot enforce those laws for arbitrary client implementations. Rust/compiler, pinned thiserror and exact matrix/ring/category/ribbon/scalar providers are explicit dependencies. Logical element/operation counts exclude scalar bit length, comparison/clone cost, allocator metadata and OS memory. No arbitrary client panic or allocator-totality theorem is asserted.",
+      "Compute exact S_ab=(theta_a theta_b)^-1 sum_c N(a,b*,c)d_c theta_c from admitted ribbon data, then clone owned inputs and retain D^2 and p+. This constructor alone does not verify modularity. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Private aligned ring/dimension/twist vectors from an admitted ribbon value: cache inverse twists, d*theta and dual labels, then fill the n-by-n balancing matrix; propagate checked inversion, label and matrix errors. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Compute total+m*value: zero moves total, one adds without scalar embedding, larger m must fit i64 before exact embedding or returns Overflow. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Private admitted labels and values length=ring.rank: sum_c N(a,b,c)*values[c] using checked multiplicity conversion. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Build through from_ribbon and call verify before returning; the same public type also has an unchecked-with-respect-to-modularity constructor, so it is not a sealed certificate type. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Infallible immutable getter under the retained carrier invariant; returns a borrowed view/value without allocating or certifying modularity.",
+      "Infallible immutable getter under the retained carrier invariant; returns a borrowed view/value without allocating or certifying modularity.",
+      "Infallible immutable getter under the retained carrier invariant; returns a borrowed view/value without allocating or certifying modularity.",
+      "Infallible immutable getter under the retained carrier invariant; returns a borrowed view/value without allocating or certifying modularity.",
+      "Infallible immutable getter under the retained carrier invariant; returns a borrowed view/value without allocating or certifying modularity.",
+      "Infallible immutable getter under the retained carrier invariant; returns a borrowed view/value without allocating or certifying modularity.",
+      "Infallible immutable getter under the retained carrier invariant; returns a borrowed view/value without allocating or certifying modularity.",
+      "Infallible immutable getter under the retained carrier invariant; returns a borrowed view/value without allocating or certifying modularity.",
+      "Return a fresh diagonal matrix of twists, propagating matrix allocation/domain errors. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Return the exact zero-one charge conjugation matrix C_ab=[dual(a)=b]. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Private admitted ring: directly construct scale*C without an unscaled intermediate; propagate label/matrix errors. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Construct scale times the rank-dimensional identity directly; propagate matrix errors. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Require equal shapes; then return the first unequal entry in row-major order, or None for equal matrices. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Refuse in fixed order: zero D^2, asymmetry, deficient rank, S^2!=D^2 C, SS^dagger!=D^2 I, (ST)^3!=p+S^2, first Verlinde defect. Success establishes these checks only. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Use first_difference and map the first unequal coordinate to the supplied typed modular defect; propagate shape errors. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Scan the strict upper triangle in lexicographic order, refusing the first asymmetric pair. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Compute exact provider rank and refuse rank<size, carrying actual and expected ranks. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Compute the actual matrix square and compare to D^2 C; return the square for reuse after equality succeeds. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Compute S times its actual conjugate transpose and compare to D^2 I; no plain-transpose substitution. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Construct (ST)_ab=S_ab*theta_b by column scaling without a dense diagonal multiplication. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Form (ST)^3 using two actual matrix products and compare row-major to p+ times the supplied S^2. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Delegate the bounded full defect computation to the admitted ring provider and report its first triple; do not claim a category realization theorem. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Divide p+^2 by D^2, require its advertised root data (n,k), return exact rational4k/n. Physical angle interpretation requires a compatible canonical complex root embedding. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Require supplied D squares to stored D^2, then decide D>0, then divide p+ by D and require root data; return exact8k/n. Wrong square, nonpositive and undecidable sign have distinct priority. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Require label<rank; compute the second indicator sum using cached d_b*theta_b^2 and d_c/theta_c^2; divide by D^2 and admit exactly -1,0,1. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Private aligned retained vectors: precompute (d_b theta_b^2,d_b/theta_b^2), propagating checked division refusal. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Private admitted labels and rank-aligned weights: compute sum_c N(b,c,a)*weights[b].0*weights[c].1, skipping zero coefficients. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Map exact values1,-1,0 to i8; reject every other field value with FrobeniusSchur{label}. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Admit genus exponent before field arithmetic; compute sum_a(D^2/d_a^2)^(g-1), grouping equal squares, and return only an exact nonnegative integer. Nonrational, fractional and negative outputs refuse. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "For any u32 genus compute i64(genus)-1, require absolute value<=MAX_SCALAR_EXPONENT, otherwise return Budget before scalar work. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "Group exactly equal dimension squares with positive u64 counts, at most rank<=32; replace each square by checked D^2/square without a second ratio buffer. Checked scalar/matrix/provider errors propagate unchanged through FusionError; no partial data or rounded value is returned.",
+      "AuthorityEffect: None. These are bounded exact construction/checking/computation APIs; no physical authority, publication or whole-workspace verification is inferred.",
+      "Lawful immutable characteristic-zero exact field values, rational embedding, compatible conjugation and root generators; honest optional rational/sign projections. FusionScalar is an open protocol and cannot enforce those laws for arbitrary client implementations. Rust/compiler, pinned thiserror and exact matrix/ring/category/ribbon/scalar providers are explicit dependencies. Logical element/operation counts exclude scalar bit length, comparison/clone cost, allocator metadata and OS memory. No arbitrary client panic or allocator-totality theorem is asserted.",
+      "The19 clean Lean declarations establish the specified arithmetic, finite-sum and actual-matrix model facts. Rust-to-model representation correspondence, mixed-radix quotient transport and provider composition are explicitly reviewed source arguments, not extracted/MIR proofs. No A+ crash-freedom or scalar bit-cost claim.",
+      "from_ribbon constructs data; verified adds the named runtime checks. S/T constraints alone are not a category realization theorem or a distinct L5 certificate type.",
+      "The entropy-named accessor returns raw D^2 only. Root indices and exact genus/indicator formulas have physical meanings only under the additional modular-category/canonical-embedding hypotheses; no logarithm or physical entropy is computed."
+    ],
+    "G4": [
+      "Independent4-test current control and restored control pass around all30 designated critical source faults; all30 killed with zero survived/equivalent/invalid/inconclusive/unrun. Exact compiled substitutions, support copies, logs and source/dependency hashes are retained.",
+      "Both actual fusion roots pass52 tests each against these unchanged production/provider bytes, including actual SU2/braid callers. No source projections or nominal-type stubs.",
+      {
+        "cached_balancing": "Commutative-field identity for cached inverse twists; actual vector alignment and provider failure behavior are source/native obligations.",
+        "indicator_factorization": "Exact equality between cached weights and the raw squared-twist-ratio summand, not an axiom asserting all indicators are in[-1,1]. The runtime admission checks that result set.",
+        "grouped_genus_sum/equal_square_ratio": "Replicated per-label powers sum to multiplicity-weighted groups and equal squares yield equal ratios; the Rust grouping partition/count invariant is separately reviewed.",
+        "right_diagonal_entry": "Actual finite Matrix multiplication by diagonal twists equals column scaling; no unintended pointwise product convention.",
+        "phase_angle_bounds/genus_exponent_fits": "Rational root-index interval and u32-to-i64 exponent envelope; positivity/root metadata and actual scalar exponent policy are source-bound conditions, not physical interpretations.",
+        "zero_divisor_refused/admitted_division": "Model refusal/admission of division; pinned scalar provider and native zero-denominator controls cover the implementation boundary."
+      },
+      "The rejected initial Lean proof, expected-failing archived recipe and empty/resource-refused campaigns remain separately retained with no passing credit. The full source review supplies universal invariant reasoning beyond finite samples."
+    ],
+    "G5": [
+      "All36 authored production bodies have calibrated maxima CCN9/cognitive7/nesting3.",
+      "Logical cost: balancing is O(n^3) field work with O(n^2) output and O(n) caches; inverses/dual lookups occur once per label. verify uses O(n^3) rank/products plus the existing O(n^4) full Verlinde defect provider, retaining up to O(n^3) defect triples. Reusing S^2 and direct ST/scaled C/I construction avoids unused unscaled/diagonal matrices and generic exponentiation products. Keeping the full provider result before first() is a limitation of the reused API, not a claim of streaming or an allocation-free provider.",
+      "Indicator work is O(n^2) with O(n) weights and no per-channel inverse. Genus grouping is O(n^2) equality work/O(n) retained pairs, one division and O(log(|g-1|+1)) repeated-squaring work per distinct square; the pinned provider exponent limit is2^20. Root lookup uses at most4096 scalar steps. Matrix constructors admit at most1024 entries due to the ring rank bound, even when the called default matrix APIs use UNLIMITED logical policies. Arbitrary field coefficient bit growth, allocation failure and operation implementation costs remain outside these bounds.",
+      "Lawful immutable characteristic-zero exact field values, rational embedding, compatible conjugation and root generators; honest optional rational/sign projections. FusionScalar is an open protocol and cannot enforce those laws for arbitrary client implementations. Rust/compiler, pinned thiserror and exact matrix/ring/category/ribbon/scalar providers are explicit dependencies. Logical element/operation counts exclude scalar bit length, comparison/clone cost, allocator metadata and OS memory. No arbitrary client panic or allocator-totality theorem is asserted."
+    ]
+  },
+  "native_summary": {
+    "path": "evidence/quality/six_module/20261020T145819Z-fusion-modular/summary.json",
+    "sha256": "31d362a4b349dc875c6d6af1eb57b625b653e27ec03ac633bef96998f20ec58d"
+  },
+  "native_mutations": {
+    "path": "evidence/quality/six_module/20261020T145819Z-fusion-modular/mutations.json",
+    "sha256": "f6a2299e84c46ed8c4f57c008502fc3bc9459e38337015745fc0a2e02b36e8ba"
+  },
+  "native_dependencies": {
+    "path": "evidence/quality/six_module/20261020T145819Z-fusion-modular/dependency_receipt.json",
+    "sha256": "759b83fbde2bc4d51002eb2554e32dbda5c6bfcc4941997ae64a218ee0f5cfa8"
+  },
+  "native_sources": {
+    "path": "evidence/quality/six_module/20261020T145819Z-fusion-modular/source_manifest.json",
+    "sha256": "3fc79d3b81533600934f2fe3f4eb06c1ea593b83c252f041e0d5d63e8fb19d7b"
+  },
+  "native_policy": {
+    "path": "evidence/quality/six_module/20261020T145819Z-fusion-modular/fusion_modular_boundaries.json",
+    "sha256": "399b1f0dd112fad1d281ed803c64847574d364cbe774d01e37a9b47a40e55d2f"
+  },
+  "native_fixture": {
+    "path": "evidence/quality/six_module/20261020T145819Z-fusion-modular/fusion_modular_challenges.rs",
+    "sha256": "02162a95d404ba4e69e072d601d18a0d65cb993a573ff0278d207ccb07a8833b"
+  },
+  "native_runner": {
+    "path": "evidence/quality/six_module/20261020T145819Z-fusion-modular/run_fusion_roots.py",
+    "sha256": "d136e133a4ba629d44984be45be6a2e7c54ca1b0a87c7e1f3837cc3431721cf7"
+  },
+  "native_support_sources": {
+    "path": "evidence/quality/six_module/20261020T145819Z-fusion-modular/support_sources.json",
+    "sha256": "e11a5d5b97074ea2d578fdf689d803a0b7501ca96afa8a3eb562e83bf44282d3"
+  },
+  "metric_receipt": {
+    "path": "evidence/quality/category_homology/20261020T035433Z-metrics/receipt.json",
+    "sha256": "e1c84042c8a588cc96351d3ff16302d50d1cf786da90d5a059f05a81242a7461"
+  },
+  "metric_output": {
+    "path": "evidence/quality/category_homology/20261020T035433Z-metrics/metrics.json",
+    "sha256": "348c1e27246759bfc1218d2cadcaa414bbd87f5dbd7de1c21f41d4981d81f43e"
+  },
+  "metric_sources": {
+    "path": "evidence/quality/category_homology/20261020T035433Z-metrics/source_manifest.json",
+    "sha256": "4618f877d4922e13601cea0b42084b68ba74067eb16a5022151ed605abff65fc"
+  },
+  "evidence": [
+    {
+      "path": "code/rust/quality/six_module/fusion_modular_source_review.json",
+      "sha256": "f1c94f4ea4431c9a4a7415fdd0b875a5282d793cd47c6890a3c10f9daeca724a"
+    },
+    {
+      "path": "code/rust/quality/six_module/modular_catalog_operation_contracts.json",
+      "sha256": "c91bf9b0a36e1774a6ae7ffcd99d4748cc16935cf6c1a469599b35ef1664bc46"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T035434Z-fusion-audit/receipt.json",
+      "sha256": "f1e2e982794b4722e978ac5f0a063263e5f703a5afdb88d5fec9e869a965e4ad"
+    },
+    {
+      "path": "evidence/quality/category_homology/20261020T142450Z-modular-catalog-proof/receipt.json",
+      "sha256": "e09b32e00a527368860795c72ac1cfab3f2025f94314f9b91b8c3cbe650b281a"
+    },
+    {
+      "path": "evidence/quality/six_module/checkpoint-012/review-history.json",
+      "sha256": "e54706c471e5c200f2c0dab6e58357b00e3a16ef512da6851a90a18d9a9fac26"
+    },
+    {
+      "path": "evidence/quality/six_module/checkpoint-012/native-custody-check.json",
+      "sha256": "885ea0e8b72eb332a6133b5c60c6af1813c38b1fce1b0b62bfe438a913279383"
+    },
+    {
+      "path": "evidence/quality/six_module/checkpoint-012/validation.json",
+      "sha256": "26fdc9293c6314ba262105d398e0a7456c76273fbb56d0acfe7fc5aadb8c9b0c"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T145819Z-fusion-modular/summary.json",
+      "sha256": "31d362a4b349dc875c6d6af1eb57b625b653e27ec03ac633bef96998f20ec58d"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T145819Z-fusion-modular/mutations.json",
+      "sha256": "f6a2299e84c46ed8c4f57c008502fc3bc9459e38337015745fc0a2e02b36e8ba"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T145819Z-fusion-modular/dependency_receipt.json",
+      "sha256": "759b83fbde2bc4d51002eb2554e32dbda5c6bfcc4941997ae64a218ee0f5cfa8"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T145819Z-fusion-modular/source_manifest.json",
+      "sha256": "3fc79d3b81533600934f2fe3f4eb06c1ea593b83c252f041e0d5d63e8fb19d7b"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T145819Z-fusion-modular/fusion_modular_boundaries.json",
+      "sha256": "399b1f0dd112fad1d281ed803c64847574d364cbe774d01e37a9b47a40e55d2f"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T145819Z-fusion-modular/fusion_modular_challenges.rs",
+      "sha256": "02162a95d404ba4e69e072d601d18a0d65cb993a573ff0278d207ccb07a8833b"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T145819Z-fusion-modular/run_fusion_roots.py",
+      "sha256": "d136e133a4ba629d44984be45be6a2e7c54ca1b0a87c7e1f3837cc3431721cf7"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T145819Z-fusion-modular/support_sources.json",
+      "sha256": "e11a5d5b97074ea2d578fdf689d803a0b7501ca96afa8a3eb562e83bf44282d3"
+    },
+    {
+      "path": "evidence/quality/category_homology/20261020T035433Z-metrics/receipt.json",
+      "sha256": "e1c84042c8a588cc96351d3ff16302d50d1cf786da90d5a059f05a81242a7461"
+    },
+    {
+      "path": "evidence/quality/six_module/checkpoint-014/su2-consumer-context.json",
+      "sha256": "4316c9ce28a6b3d6b3489e1402c71d98681b712eed900b4a9062c61fcd2267ba"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T170116Z-fusion-audit/receipt.json",
+      "sha256": "2bee34c08ee35b5aded528dc7984b297eb8e003e0ac0a76f5dfd4ed83cd884c6"
+    },
+    {
+      "path": "evidence/quality/six_module/checkpoint-015/category-provider-context.json",
+      "sha256": "1b3113632a72a11787cb7182d6abf01eee2fd504e2f0ec4a6d01974f0fad3951"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T173354Z-fusion-audit/receipt.json",
+      "sha256": "783f57f3b71b74011b80a3dca29cb1f8c3ddabbc33b33a6bd0f850fe529ab715"
+    },
+    {
+      "path": "code/rust/quality/six_module/context_refresh.py",
+      "sha256": "bb1f169af2ed876868f136f23f65f92613ec7a1b3d2bbd756e6ea746d529bb7d"
+    }
+  ],
+  "consumer_context_refresh": {
+    "path": "evidence/quality/six_module/checkpoint-014/su2-consumer-context.json",
+    "sha256": "4316c9ce28a6b3d6b3489e1402c71d98681b712eed900b4a9062c61fcd2267ba"
+  },
+  "provider_context_refresh": {
+    "path": "evidence/quality/six_module/checkpoint-015/category-provider-context.json",
+    "sha256": "1b3113632a72a11787cb7182d6abf01eee2fd504e2f0ec4a6d01974f0fad3951"
+  }
+}

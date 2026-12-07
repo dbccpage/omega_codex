@@ -1,0 +1,434 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/PregenesisPythonLeanCarrierBridge.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "AuthorityEffect": "None",
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/PregenesisPythonLeanCarrierBridge.lean",
+      "sha256": "e992180ffde9fe7bf921f6396ac6dc5f20ecaec1f2adf9577707dfa1267380ce"
+    },
+    "boundaries": [
+      "AuthorityEffect: None. Original campaign target remains open or imported.",
+      "Capability is assessed from delivered code. This artifact is below the substantive L4 floor."
+    ],
+    "contract_urn": "urn:tfqm:independent-pr-review:PregenesisPythonLeanCarrierBridge",
+    "owned_invariants": [
+      "Two closed imported Lean histories replay to the stated distinct regimes. This is not a refinement proof connecting Python execution to Lean semantics, token erasure, or license binding."
+    ],
+    "symbols": [
+      "pgwHistoryL_replays",
+      "pgwHistoryF_replays",
+      "pgwR2L_ne_R2F",
+      "pgwReplay_ne",
+      "pgwData_counts",
+      "pgwReqs",
+      "pgwEmpty_carriers",
+      "pgwHistory_lengths"
+    ]
+  },
+  "contract_history": [
+    {
+      "bytes": 935,
+      "original_paths": [
+        "lean4/CampaignPgwPythonLeanCarrierBridge.contract.score.yaml#independent-pr-review-2026-10-24"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CampaignPgwPythonLeanCarrierBridge.lean\",\n    \"sha256\": \"096d8f363f7190fcf8f5d9cb4058b440307229794ae2507c1d7bf87d827740f3\"\n  },\n  \"boundaries\": [\n    \"AuthorityEffect: None. Original campaign target remains open or imported.\",\n    \"Capability is assessed from delivered code. This artifact is below the substantive L4 floor.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:independent-pr-review:CampaignPgwPythonLeanCarrierBridge\",\n  \"owned_invariants\": [\n    \"Two closed imported Lean histories replay to the stated distinct regimes. This is not a refinement proof connecting Python execution to Lean semantics, token erasure, or license binding.\"\n  ],\n  \"symbols\": [\n    \"pgwHistoryL_replays\",\n    \"pgwHistoryF_replays\",\n    \"pgwR2L_ne_R2F\",\n    \"pgwReplay_ne\",\n    \"pgwData_counts\",\n    \"pgwReqs\",\n    \"pgwEmpty_carriers\",\n    \"pgwHistory_lengths\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CampaignPgwPythonLeanCarrierBridge.lean",
+          "sha256": "096d8f363f7190fcf8f5d9cb4058b440307229794ae2507c1d7bf87d827740f3"
+        },
+        "boundaries": [
+          "AuthorityEffect: None. Original campaign target remains open or imported.",
+          "Capability is assessed from delivered code. This artifact is below the substantive L4 floor."
+        ],
+        "contract_urn": "urn:tfqm:independent-pr-review:CampaignPgwPythonLeanCarrierBridge",
+        "owned_invariants": [
+          "Two closed imported Lean histories replay to the stated distinct regimes. This is not a refinement proof connecting Python execution to Lean semantics, token erasure, or license binding."
+        ],
+        "symbols": [
+          "pgwHistoryL_replays",
+          "pgwHistoryF_replays",
+          "pgwR2L_ne_R2F",
+          "pgwReplay_ne",
+          "pgwData_counts",
+          "pgwReqs",
+          "pgwEmpty_carriers",
+          "pgwHistory_lengths"
+        ]
+      },
+      "sha256": "9f3a3e97ce09cea97eeef354cc53d2bd3a13ca28c640eebcb1fa9b6bced14f78"
+    },
+    {
+      "bytes": 933,
+      "original_paths": [
+        "lean4/PregenesisPythonLeanCarrierBridge.contract.score.yaml#independent-pr-review-final-campaign-checks-2026-10-24"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/PregenesisPythonLeanCarrierBridge.lean\",\n    \"sha256\": \"096d8f363f7190fcf8f5d9cb4058b440307229794ae2507c1d7bf87d827740f3\"\n  },\n  \"boundaries\": [\n    \"AuthorityEffect: None. Original campaign target remains open or imported.\",\n    \"Capability is assessed from delivered code. This artifact is below the substantive L4 floor.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:independent-pr-review:PregenesisPythonLeanCarrierBridge\",\n  \"owned_invariants\": [\n    \"Two closed imported Lean histories replay to the stated distinct regimes. This is not a refinement proof connecting Python execution to Lean semantics, token erasure, or license binding.\"\n  ],\n  \"symbols\": [\n    \"pgwHistoryL_replays\",\n    \"pgwHistoryF_replays\",\n    \"pgwR2L_ne_R2F\",\n    \"pgwReplay_ne\",\n    \"pgwData_counts\",\n    \"pgwReqs\",\n    \"pgwEmpty_carriers\",\n    \"pgwHistory_lengths\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/PregenesisPythonLeanCarrierBridge.lean",
+          "sha256": "096d8f363f7190fcf8f5d9cb4058b440307229794ae2507c1d7bf87d827740f3"
+        },
+        "boundaries": [
+          "AuthorityEffect: None. Original campaign target remains open or imported.",
+          "Capability is assessed from delivered code. This artifact is below the substantive L4 floor."
+        ],
+        "contract_urn": "urn:tfqm:independent-pr-review:PregenesisPythonLeanCarrierBridge",
+        "owned_invariants": [
+          "Two closed imported Lean histories replay to the stated distinct regimes. This is not a refinement proof connecting Python execution to Lean semantics, token erasure, or license binding."
+        ],
+        "symbols": [
+          "pgwHistoryL_replays",
+          "pgwHistoryF_replays",
+          "pgwR2L_ne_R2F",
+          "pgwReplay_ne",
+          "pgwData_counts",
+          "pgwReqs",
+          "pgwEmpty_carriers",
+          "pgwHistory_lengths"
+        ]
+      },
+      "sha256": "f561f927142947bf23c55c02eddec450cdc69a8a0c16b41b2610004ee756e2b4"
+    },
+    {
+      "bytes": 933,
+      "original_paths": [
+        "lean4/PregenesisPythonLeanCarrierBridge.contract.score.yaml#independent-pr-review-final-campaign-checks-2026-10-24"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/PregenesisPythonLeanCarrierBridge.lean\",\n    \"sha256\": \"e992180ffde9fe7bf921f6396ac6dc5f20ecaec1f2adf9577707dfa1267380ce\"\n  },\n  \"boundaries\": [\n    \"AuthorityEffect: None. Original campaign target remains open or imported.\",\n    \"Capability is assessed from delivered code. This artifact is below the substantive L4 floor.\"\n  ],\n  \"contract_urn\": \"urn:tfqm:independent-pr-review:PregenesisPythonLeanCarrierBridge\",\n  \"owned_invariants\": [\n    \"Two closed imported Lean histories replay to the stated distinct regimes. This is not a refinement proof connecting Python execution to Lean semantics, token erasure, or license binding.\"\n  ],\n  \"symbols\": [\n    \"pgwHistoryL_replays\",\n    \"pgwHistoryF_replays\",\n    \"pgwR2L_ne_R2F\",\n    \"pgwReplay_ne\",\n    \"pgwData_counts\",\n    \"pgwReqs\",\n    \"pgwEmpty_carriers\",\n    \"pgwHistory_lengths\"\n  ]\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/PregenesisPythonLeanCarrierBridge.lean",
+          "sha256": "e992180ffde9fe7bf921f6396ac6dc5f20ecaec1f2adf9577707dfa1267380ce"
+        },
+        "boundaries": [
+          "AuthorityEffect: None. Original campaign target remains open or imported.",
+          "Capability is assessed from delivered code. This artifact is below the substantive L4 floor."
+        ],
+        "contract_urn": "urn:tfqm:independent-pr-review:PregenesisPythonLeanCarrierBridge",
+        "owned_invariants": [
+          "Two closed imported Lean histories replay to the stated distinct regimes. This is not a refinement proof connecting Python execution to Lean semantics, token erasure, or license binding."
+        ],
+        "symbols": [
+          "pgwHistoryL_replays",
+          "pgwHistoryF_replays",
+          "pgwR2L_ne_R2F",
+          "pgwReplay_ne",
+          "pgwData_counts",
+          "pgwReqs",
+          "pgwEmpty_carriers",
+          "pgwHistory_lengths"
+        ]
+      },
+      "sha256": "9445835ccab123b1215184b6086c8d98a95cefa8b5aebadebc1a26bc1dd0418b"
+    }
+  ],
+  "current_contract": "9445835ccab123b1215184b6086c8d98a95cefa8b5aebadebc1a26bc1dd0418b",
+  "current_scoring": "f2dd0df69cb3da64262130fbd3260bf49642d06310ba4c97c593ecde1f194b86",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2630,
+      "original_paths": [
+        "lean4/CampaignPgwPythonLeanCarrierBridge.contract.score.yaml#independent-pr-review-2026-10-24"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CampaignPgwPythonLeanCarrierBridge.lean\",\n    \"sha256\": \"096d8f363f7190fcf8f5d9cb4058b440307229794ae2507c1d7bf87d827740f3\"\n  },\n  \"assessment_id\": \"independent-pr-review-2026-10-24\",\n  \"basis\": {\n    \"G1\": \"Declaration types were read against the narrowed review; physical identifications and larger target claims are explicitly excluded.\",\n    \"G2\": \"Exact formal arithmetic over the stated carriers; supplied tables/formulas remain supplied. See per-declaration types and independent replay.\",\n    \"G3\": \"Kernel elaboration and axiom output, with only the three admitted standard axioms. No added sorry/admit/axiom/native_decide/unsafe is permitted.\",\n    \"G4\": \"Fresh module and independent-check outputs are bound in the cited receipt. No new mutation campaign was run; zero new mutants, detection ratio null. Legacy six-kill summaries lack full diagnostic attribution and are not a current independent mutation certificate.\",\n    \"G5\": \"Manual structural review: this is a table, elementary model, or bounded-domain algebra library, not a checked production certificate/admission lifecycle. No claim to A/B maintainability metrics is made.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-24T22:29:08.658263+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/pr_320_independent_review_validation.json\",\n      \"sha256\": \"8c213ed7972a4bc71c1688e09fb850d8bacd9432099c9d8e34c6d0a304d93b08\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-24_pr-320-independent.md\",\n      \"sha256\": \"08c01b32cf9d2f9591c7bb399d3da17ffa8a8ace63a31a3d861b21ccbd1853bc\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"level_basis\": \"Two closed imported Lean histories replay to the stated distinct regimes. This is not a refinement proof connecting Python execution to Lean semantics, token erasure, or license binding. SCORING section 2: literal tables/elementary examples and bounded domain theorem developments do not acquire production architecture from their subject or theorem count.\",\n  \"mutation_accounting\": {\n    \"detection_fraction\": null,\n    \"equivalent\": 0,\n    \"generated\": 0,\n    \"inconclusive\": 0,\n    \"invalid\": 0,\n    \"killed\": 0,\n    \"survived\": 0,\n    \"unrun\": 0\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CampaignPgwPythonLeanCarrierBridge.lean",
+          "sha256": "096d8f363f7190fcf8f5d9cb4058b440307229794ae2507c1d7bf87d827740f3"
+        },
+        "assessment_id": "independent-pr-review-2026-10-24",
+        "basis": {
+          "G1": "Declaration types were read against the narrowed review; physical identifications and larger target claims are explicitly excluded.",
+          "G2": "Exact formal arithmetic over the stated carriers; supplied tables/formulas remain supplied. See per-declaration types and independent replay.",
+          "G3": "Kernel elaboration and axiom output, with only the three admitted standard axioms. No added sorry/admit/axiom/native_decide/unsafe is permitted.",
+          "G4": "Fresh module and independent-check outputs are bound in the cited receipt. No new mutation campaign was run; zero new mutants, detection ratio null. Legacy six-kill summaries lack full diagnostic attribution and are not a current independent mutation certificate.",
+          "G5": "Manual structural review: this is a table, elementary model, or bounded-domain algebra library, not a checked production certificate/admission lifecycle. No claim to A/B maintainability metrics is made."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-24T22:29:08.658263+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/pr_320_independent_review_validation.json",
+            "sha256": "8c213ed7972a4bc71c1688e09fb850d8bacd9432099c9d8e34c6d0a304d93b08"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-24_pr-320-independent.md",
+            "sha256": "08c01b32cf9d2f9591c7bb399d3da17ffa8a8ace63a31a3d861b21ccbd1853bc"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "level_basis": "Two closed imported Lean histories replay to the stated distinct regimes. This is not a refinement proof connecting Python execution to Lean semantics, token erasure, or license binding. SCORING section 2: literal tables/elementary examples and bounded domain theorem developments do not acquire production architecture from their subject or theorem count.",
+        "mutation_accounting": {
+          "detection_fraction": null,
+          "equivalent": 0,
+          "generated": 0,
+          "inconclusive": 0,
+          "invalid": 0,
+          "killed": 0,
+          "survived": 0,
+          "unrun": 0
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "1bb38defe4322d79022a5d4b4c7a5dc38d824aab8f59c55524495d849c0648f8"
+    },
+    {
+      "bytes": 2981,
+      "original_paths": [
+        "lean4/CampaignPgwPythonLeanCarrierBridge.contract.score.yaml#independent-pr-review-final-campaign-checks-2026-10-24"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/CampaignPgwPythonLeanCarrierBridge.lean\",\n    \"sha256\": \"096d8f363f7190fcf8f5d9cb4058b440307229794ae2507c1d7bf87d827740f3\"\n  },\n  \"assessment_id\": \"independent-pr-review-final-campaign-checks-2026-10-24\",\n  \"basis\": {\n    \"G1\": \"Declaration types were read against the narrowed review; physical identifications and larger target claims are explicitly excluded.\",\n    \"G2\": \"Exact formal arithmetic over the stated carriers; supplied tables/formulas remain supplied. See per-declaration types and independent replay.\",\n    \"G3\": \"Kernel elaboration and axiom output, with only the three admitted standard axioms. No added sorry/admit/axiom/native_decide/unsafe is permitted.\",\n    \"G4\": \"Fresh module and independent-check outputs are bound in the cited receipt. No new mutation campaign was run; zero new mutants, detection ratio null. Legacy six-kill summaries lack full diagnostic attribution and are not a current independent mutation certificate.\",\n    \"G5\": \"Manual structural review: this is a table, elementary model, or bounded-domain algebra library, not a checked production certificate/admission lifecycle. No claim to A/B maintainability metrics is made.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-24T23:51:41.706883+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/pr_320_independent_review_validation.json\",\n      \"sha256\": \"8c213ed7972a4bc71c1688e09fb850d8bacd9432099c9d8e34c6d0a304d93b08\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-24_pr-320-independent.md\",\n      \"sha256\": \"08c01b32cf9d2f9591c7bb399d3da17ffa8a8ace63a31a3d861b21ccbd1853bc\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-24_pr-320-campaign-checks.md\",\n      \"sha256\": \"cdf13de5a27bc4e6b9a96f5ff19e63bff145e89f0df2beee209bd778008cf8c8\"\n    },\n    {\n      \"path\": \"dag/research/pr_320_campaign_pipeline.json\",\n      \"sha256\": \"e5a86b648330857d829eb338627ff663f9a286c35253b8038caa651dbdfe94dd\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"level_basis\": \"Two closed imported Lean histories replay to the stated distinct regimes. This is not a refinement proof connecting Python execution to Lean semantics, token erasure, or license binding. SCORING section 2: literal tables/elementary examples and bounded domain theorem developments do not acquire production architecture from their subject or theorem count.\",\n  \"mutation_accounting\": {\n    \"detection_fraction\": null,\n    \"equivalent\": 0,\n    \"generated\": 0,\n    \"inconclusive\": 0,\n    \"invalid\": 0,\n    \"killed\": 0,\n    \"survived\": 0,\n    \"unrun\": 0\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/CampaignPgwPythonLeanCarrierBridge.lean",
+          "sha256": "096d8f363f7190fcf8f5d9cb4058b440307229794ae2507c1d7bf87d827740f3"
+        },
+        "assessment_id": "independent-pr-review-final-campaign-checks-2026-10-24",
+        "basis": {
+          "G1": "Declaration types were read against the narrowed review; physical identifications and larger target claims are explicitly excluded.",
+          "G2": "Exact formal arithmetic over the stated carriers; supplied tables/formulas remain supplied. See per-declaration types and independent replay.",
+          "G3": "Kernel elaboration and axiom output, with only the three admitted standard axioms. No added sorry/admit/axiom/native_decide/unsafe is permitted.",
+          "G4": "Fresh module and independent-check outputs are bound in the cited receipt. No new mutation campaign was run; zero new mutants, detection ratio null. Legacy six-kill summaries lack full diagnostic attribution and are not a current independent mutation certificate.",
+          "G5": "Manual structural review: this is a table, elementary model, or bounded-domain algebra library, not a checked production certificate/admission lifecycle. No claim to A/B maintainability metrics is made."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-24T23:51:41.706883+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/pr_320_independent_review_validation.json",
+            "sha256": "8c213ed7972a4bc71c1688e09fb850d8bacd9432099c9d8e34c6d0a304d93b08"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-24_pr-320-independent.md",
+            "sha256": "08c01b32cf9d2f9591c7bb399d3da17ffa8a8ace63a31a3d861b21ccbd1853bc"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-24_pr-320-campaign-checks.md",
+            "sha256": "cdf13de5a27bc4e6b9a96f5ff19e63bff145e89f0df2beee209bd778008cf8c8"
+          },
+          {
+            "path": "dag/research/pr_320_campaign_pipeline.json",
+            "sha256": "e5a86b648330857d829eb338627ff663f9a286c35253b8038caa651dbdfe94dd"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "level_basis": "Two closed imported Lean histories replay to the stated distinct regimes. This is not a refinement proof connecting Python execution to Lean semantics, token erasure, or license binding. SCORING section 2: literal tables/elementary examples and bounded domain theorem developments do not acquire production architecture from their subject or theorem count.",
+        "mutation_accounting": {
+          "detection_fraction": null,
+          "equivalent": 0,
+          "generated": 0,
+          "inconclusive": 0,
+          "invalid": 0,
+          "killed": 0,
+          "survived": 0,
+          "unrun": 0
+        },
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "5102d5fc51e86184de37e9b7507fbd0a7d276effad17d5f94138af5eacb158ae"
+    },
+    {
+      "bytes": 3427,
+      "original_paths": [
+        "lean4/PregenesisPythonLeanCarrierBridge.contract.score.yaml#independent-pr-review-final-campaign-checks-2026-10-24"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/PregenesisPythonLeanCarrierBridge.lean\",\n    \"sha256\": \"096d8f363f7190fcf8f5d9cb4058b440307229794ae2507c1d7bf87d827740f3\"\n  },\n  \"assessment_id\": \"independent-pr-review-final-campaign-checks-2026-10-24\",\n  \"basis\": {\n    \"G1\": \"Declaration types were read against the narrowed review; physical identifications and larger target claims are explicitly excluded.\",\n    \"G2\": \"Exact formal arithmetic over the stated carriers; supplied tables/formulas remain supplied. See per-declaration types and independent replay.\",\n    \"G3\": \"Kernel elaboration and axiom output, with only the three admitted standard axioms. No added sorry/admit/axiom/native_decide/unsafe is permitted.\",\n    \"G4\": \"Fresh module and independent-check outputs are bound in the cited receipt. No new mutation campaign was run; zero new mutants, detection ratio null. Legacy six-kill summaries lack full diagnostic attribution and are not a current independent mutation certificate.\",\n    \"G5\": \"Manual structural review: this is a table, elementary model, or bounded-domain algebra library, not a checked production certificate/admission lifecycle. No claim to A/B maintainability metrics is made.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-24T23:51:41.706883+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/pr_320_independent_review_validation.json\",\n      \"sha256\": \"4343807dcdd52266d76f27bdc49e7dd2310c550dee82d6e0721eeba4930af49d\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-24_pr-320-independent.md\",\n      \"sha256\": \"08c01b32cf9d2f9591c7bb399d3da17ffa8a8ace63a31a3d861b21ccbd1853bc\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-24_pr-320-campaign-checks.md\",\n      \"sha256\": \"cdf13de5a27bc4e6b9a96f5ff19e63bff145e89f0df2beee209bd778008cf8c8\"\n    },\n    {\n      \"path\": \"dag/research/pr_320_campaign_pipeline.json\",\n      \"sha256\": \"fd0a9f64ce3b08d51a6d057b9c6bb4a02f4cae605734f9d5a3d27c70d3e260ef\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"level_basis\": \"Two closed imported Lean histories replay to the stated distinct regimes. This is not a refinement proof connecting Python execution to Lean semantics, token erasure, or license binding. SCORING section 2: literal tables/elementary examples and bounded domain theorem developments do not acquire production architecture from their subject or theorem count.\",\n  \"mutation_accounting\": {\n    \"detection_fraction\": null,\n    \"equivalent\": 0,\n    \"generated\": 0,\n    \"inconclusive\": 0,\n    \"invalid\": 0,\n    \"killed\": 0,\n    \"survived\": 0,\n    \"unrun\": 0\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rebound\": {\n    \"date\": \"2026-10-27\",\n    \"from_path\": \"lean4/CampaignPgwPythonLeanCarrierBridge.lean\",\n    \"from_sha256\": \"096d8f363f7190fcf8f5d9cb4058b440307229794ae2507c1d7bf87d827740f3\",\n    \"note\": \"Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived.\"\n  },\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/PregenesisPythonLeanCarrierBridge.lean",
+          "sha256": "096d8f363f7190fcf8f5d9cb4058b440307229794ae2507c1d7bf87d827740f3"
+        },
+        "assessment_id": "independent-pr-review-final-campaign-checks-2026-10-24",
+        "basis": {
+          "G1": "Declaration types were read against the narrowed review; physical identifications and larger target claims are explicitly excluded.",
+          "G2": "Exact formal arithmetic over the stated carriers; supplied tables/formulas remain supplied. See per-declaration types and independent replay.",
+          "G3": "Kernel elaboration and axiom output, with only the three admitted standard axioms. No added sorry/admit/axiom/native_decide/unsafe is permitted.",
+          "G4": "Fresh module and independent-check outputs are bound in the cited receipt. No new mutation campaign was run; zero new mutants, detection ratio null. Legacy six-kill summaries lack full diagnostic attribution and are not a current independent mutation certificate.",
+          "G5": "Manual structural review: this is a table, elementary model, or bounded-domain algebra library, not a checked production certificate/admission lifecycle. No claim to A/B maintainability metrics is made."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-24T23:51:41.706883+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/pr_320_independent_review_validation.json",
+            "sha256": "4343807dcdd52266d76f27bdc49e7dd2310c550dee82d6e0721eeba4930af49d"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-24_pr-320-independent.md",
+            "sha256": "08c01b32cf9d2f9591c7bb399d3da17ffa8a8ace63a31a3d861b21ccbd1853bc"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-24_pr-320-campaign-checks.md",
+            "sha256": "cdf13de5a27bc4e6b9a96f5ff19e63bff145e89f0df2beee209bd778008cf8c8"
+          },
+          {
+            "path": "dag/research/pr_320_campaign_pipeline.json",
+            "sha256": "fd0a9f64ce3b08d51a6d057b9c6bb4a02f4cae605734f9d5a3d27c70d3e260ef"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "level_basis": "Two closed imported Lean histories replay to the stated distinct regimes. This is not a refinement proof connecting Python execution to Lean semantics, token erasure, or license binding. SCORING section 2: literal tables/elementary examples and bounded domain theorem developments do not acquire production architecture from their subject or theorem count.",
+        "mutation_accounting": {
+          "detection_fraction": null,
+          "equivalent": 0,
+          "generated": 0,
+          "inconclusive": 0,
+          "invalid": 0,
+          "killed": 0,
+          "survived": 0,
+          "unrun": 0
+        },
+        "profile": "Symbolic/Formal",
+        "rebound": {
+          "date": "2026-10-27",
+          "from_path": "lean4/CampaignPgwPythonLeanCarrierBridge.lean",
+          "from_sha256": "096d8f363f7190fcf8f5d9cb4058b440307229794ae2507c1d7bf87d827740f3",
+          "note": "Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived."
+        },
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "fa833bf32379d5915260c9049f1a4330bbaa620c1de8a99e343f78579358094f"
+    },
+    {
+      "bytes": 3472,
+      "original_paths": [
+        "lean4/PregenesisPythonLeanCarrierBridge.contract.score.yaml#independent-pr-review-final-campaign-checks-2026-10-24"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/PregenesisPythonLeanCarrierBridge.lean\",\n    \"sha256\": \"e992180ffde9fe7bf921f6396ac6dc5f20ecaec1f2adf9577707dfa1267380ce\"\n  },\n  \"assessment_id\": \"independent-pr-review-final-campaign-checks-2026-10-24\",\n  \"basis\": {\n    \"G1\": \"Declaration types were read against the narrowed review; physical identifications and larger target claims are explicitly excluded.\",\n    \"G2\": \"Exact formal arithmetic over the stated carriers; supplied tables/formulas remain supplied. See per-declaration types and independent replay.\",\n    \"G3\": \"Kernel elaboration and axiom output, with only the three admitted standard axioms. No added sorry/admit/axiom/native_decide/unsafe is permitted.\",\n    \"G4\": \"Fresh module and independent-check outputs are bound in the cited receipt. No new mutation campaign was run; zero new mutants, detection ratio null. Legacy six-kill summaries lack full diagnostic attribution and are not a current independent mutation certificate.\",\n    \"G5\": \"Manual structural review: this is a table, elementary model, or bounded-domain algebra library, not a checked production certificate/admission lifecycle. No claim to A/B maintainability metrics is made.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-10-24T23:51:41.706883+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"dag/research/pr_320_independent_review_validation.json\",\n      \"sha256\": \"1ab5d868c3f1d557c9554bc8caeea8edef43c0b2008ae3f4f76b0dc8abc1f9a0\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-24_pr-320-independent.md\",\n      \"sha256\": \"08c01b32cf9d2f9591c7bb399d3da17ffa8a8ace63a31a3d861b21ccbd1853bc\"\n    },\n    {\n      \"path\": \"docs/overclaim/reviews/2026-10-24_pr-320-campaign-checks.md\",\n      \"sha256\": \"cdf13de5a27bc4e6b9a96f5ff19e63bff145e89f0df2beee209bd778008cf8c8\"\n    },\n    {\n      \"path\": \"dag/research/pr_320_campaign_pipeline.json\",\n      \"sha256\": \"fd0a9f64ce3b08d51a6d057b9c6bb4a02f4cae605734f9d5a3d27c70d3e260ef\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"D\",\n    \"G2\": \"D\",\n    \"G3\": \"D\",\n    \"G4\": \"D\",\n    \"G5\": \"D\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L2\",\n  \"level_basis\": \"Two closed imported Lean histories replay to the stated distinct regimes. This is not a refinement proof connecting Python execution to Lean semantics, token erasure, or license binding. SCORING section 2: literal tables/elementary examples and bounded domain theorem developments do not acquire production architecture from their subject or theorem count.\",\n  \"mutation_accounting\": {\n    \"detection_fraction\": null,\n    \"equivalent\": 0,\n    \"generated\": 0,\n    \"inconclusive\": 0,\n    \"invalid\": 0,\n    \"killed\": 0,\n    \"survived\": 0,\n    \"unrun\": 0\n  },\n  \"profile\": \"Symbolic/Formal\",\n  \"rebound\": {\n    \"date\": \"2026-10-27\",\n    \"from_path\": \"lean4/PregenesisPythonLeanCarrierBridge.lean\",\n    \"from_sha256\": \"096d8f363f7190fcf8f5d9cb4058b440307229794ae2507c1d7bf87d827740f3\",\n    \"note\": \"Rename-only rebind on 2026-10-27, authorized by the maintainer: lean4/Imported directory, namespace and header names changed (imported section of lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived.\"\n  },\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L2D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/PregenesisPythonLeanCarrierBridge.lean",
+          "sha256": "e992180ffde9fe7bf921f6396ac6dc5f20ecaec1f2adf9577707dfa1267380ce"
+        },
+        "assessment_id": "independent-pr-review-final-campaign-checks-2026-10-24",
+        "basis": {
+          "G1": "Declaration types were read against the narrowed review; physical identifications and larger target claims are explicitly excluded.",
+          "G2": "Exact formal arithmetic over the stated carriers; supplied tables/formulas remain supplied. See per-declaration types and independent replay.",
+          "G3": "Kernel elaboration and axiom output, with only the three admitted standard axioms. No added sorry/admit/axiom/native_decide/unsafe is permitted.",
+          "G4": "Fresh module and independent-check outputs are bound in the cited receipt. No new mutation campaign was run; zero new mutants, detection ratio null. Legacy six-kill summaries lack full diagnostic attribution and are not a current independent mutation certificate.",
+          "G5": "Manual structural review: this is a table, elementary model, or bounded-domain algebra library, not a checked production certificate/admission lifecycle. No claim to A/B maintainability metrics is made."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-10-24T23:51:41.706883+00:00",
+        "evidence": [
+          {
+            "path": "dag/research/pr_320_independent_review_validation.json",
+            "sha256": "1ab5d868c3f1d557c9554bc8caeea8edef43c0b2008ae3f4f76b0dc8abc1f9a0"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-24_pr-320-independent.md",
+            "sha256": "08c01b32cf9d2f9591c7bb399d3da17ffa8a8ace63a31a3d861b21ccbd1853bc"
+          },
+          {
+            "path": "docs/overclaim/reviews/2026-10-24_pr-320-campaign-checks.md",
+            "sha256": "cdf13de5a27bc4e6b9a96f5ff19e63bff145e89f0df2beee209bd778008cf8c8"
+          },
+          {
+            "path": "dag/research/pr_320_campaign_pipeline.json",
+            "sha256": "fd0a9f64ce3b08d51a6d057b9c6bb4a02f4cae605734f9d5a3d27c70d3e260ef"
+          }
+        ],
+        "gates": {
+          "G1": "D",
+          "G2": "D",
+          "G3": "D",
+          "G4": "D",
+          "G5": "D"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L2",
+        "level_basis": "Two closed imported Lean histories replay to the stated distinct regimes. This is not a refinement proof connecting Python execution to Lean semantics, token erasure, or license binding. SCORING section 2: literal tables/elementary examples and bounded domain theorem developments do not acquire production architecture from their subject or theorem count.",
+        "mutation_accounting": {
+          "detection_fraction": null,
+          "equivalent": 0,
+          "generated": 0,
+          "inconclusive": 0,
+          "invalid": 0,
+          "killed": 0,
+          "survived": 0,
+          "unrun": 0
+        },
+        "profile": "Symbolic/Formal",
+        "rebound": {
+          "date": "2026-10-27",
+          "from_path": "lean4/PregenesisPythonLeanCarrierBridge.lean",
+          "from_sha256": "096d8f363f7190fcf8f5d9cb4058b440307229794ae2507c1d7bf87d827740f3",
+          "note": "Rename-only rebind on 2026-10-27, authorized by the maintainer: lean4/Imported directory, namespace and header names changed (imported section of lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived."
+        },
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "41f114724413adcc3c1dea465e027531a5665bbf65e748bc02f4005d2e90660f"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L2D"
+      },
+      "sha256": "f2dd0df69cb3da64262130fbd3260bf49642d06310ba4c97c593ecde1f194b86"
+    }
+  ]
+}

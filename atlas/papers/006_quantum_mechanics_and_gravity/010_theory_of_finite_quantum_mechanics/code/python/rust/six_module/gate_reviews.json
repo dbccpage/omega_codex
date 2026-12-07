@@ -1,0 +1,82 @@
+{
+  "code/rust/src/combinatorics/enumeration.rs": {
+    "path": "code/rust/quality/six_module/assessments/enumeration.json",
+    "sha256": "731d5ebc730c7131a3b732ed62361d4191769cdbdc1d1bf6c3a752780120429e"
+  },
+  "code/rust/src/combinatorics/cartesian_words.rs": {
+    "path": "code/rust/quality/six_module/assessments/cartesian_words.json",
+    "sha256": "8b035900ceb41c6b61c48f31a1ca5f598d9765f5afdbe8770e3689979003be00"
+  },
+  "code/rust/src/combinatorics/partitions.rs": {
+    "path": "code/rust/quality/six_module/assessments/partitions.json",
+    "sha256": "225adfe75edf65de8a0c244131545d15819293841ff339dabbd6a121b09ef2b4"
+  },
+  "code/rust/src/combinatorics/color_constraints.rs": {
+    "path": "code/rust/quality/six_module/assessments/color_constraints.json",
+    "sha256": "ffdd2ae6d0eaa2d95e0caac9a130af12a2c656a0700035d6e8c1da21ec61dcb6"
+  },
+  "code/rust/src/combinatorics/finite_geometry.rs": {
+    "path": "code/rust/quality/six_module/assessments/finite_geometry.json",
+    "sha256": "b89c8838f0b7eae3ac7b0d43a5e07903a48fc69529f29ab31eadc7808441226b"
+  },
+  "code/rust/src/combinatorics/weyl_systems.rs": {
+    "path": "code/rust/quality/six_module/assessments/weyl_systems.json",
+    "sha256": "383e8c01a7660087d775603419dd93a6fb69dfab016cbcf664a17cbec271a6e5"
+  },
+  "code/rust/src/combinatorics/mub_configurations.rs": {
+    "path": "code/rust/quality/six_module/assessments/mub_configurations.json",
+    "sha256": "3a303f51005f40f364fc36347246f457c4ddf648f8746aae351b37f1a1f078b2"
+  },
+  "code/rust/src/combinatorics/lib.rs": {
+    "path": "code/rust/quality/six_module/assessments/lib.json",
+    "sha256": "0036c9e8ddec64a45d99237996e055ea51850e996f909c079cd0756460328eff"
+  },
+  "code/rust/src/combinatorics/mod.rs": {
+    "path": "code/rust/quality/six_module/assessments/mod.json",
+    "sha256": "085109412ee1b6bf581bc9864c24b365bf240e16c61031b838ffb3b284aff6dd"
+  },
+  "code/rust/src/fusion_categories/lib.rs": {
+    "path": "code/rust/quality/six_module/assessments/fusion_lib.json",
+    "sha256": "b545c928378e79922a46f4e18b9a69315df5fb5eb18e974d0e8bc7f26c48c616"
+  },
+  "code/rust/src/fusion_categories/mod.rs": {
+    "path": "code/rust/quality/six_module/assessments/fusion_mod.json",
+    "sha256": "7b586725b02027bca3239b0c37fd43aaefb3792ea9c401571f0aa9a384728905"
+  },
+  "code/rust/src/fusion_categories/fusion_ring.rs": {
+    "path": "code/rust/quality/six_module/assessments/fusion_ring.json",
+    "sha256": "c7ffbc23313ed328757657dd86043f17f788cad7db85fdd0a8067d8ca571dcdc"
+  },
+  "code/rust/src/fusion_categories/scalar.rs": {
+    "path": "code/rust/quality/six_module/assessments/fusion_scalar.json",
+    "sha256": "79697c2d2c2390e96a3c5a70de36aee3b61b2179dfdad874a22b4a63ee4dacb7"
+  },
+  "code/rust/src/fusion_categories/error.rs": {
+    "path": "code/rust/quality/six_module/assessments/fusion_error.json",
+    "sha256": "5a770b7e565dfd647be6e06d436bde042ee8bd33e27d5ce8d4dbddedfad017e4"
+  },
+  "code/rust/src/fusion_categories/braid_group.rs": {
+    "path": "code/rust/quality/six_module/assessments/fusion_braid_group.json",
+    "sha256": "5f0915644f911a9ddb78861f0310bb0b1d5e7cebf048b20a862544b563332ce9"
+  },
+  "code/rust/src/fusion_categories/yang_baxter.rs": {
+    "path": "code/rust/quality/six_module/assessments/fusion_yang_baxter.json",
+    "sha256": "2e91c3678f8df09f8418c04f09002584ed0e416d607d05e009fe5addbc7b61bf"
+  },
+  "code/rust/src/fusion_categories/catalog.rs": {
+    "path": "code/rust/quality/six_module/assessments/fusion_catalog.json",
+    "sha256": "9501434871fc5f9c1170a2b4c6533e3cb72a1136852a64b61d8d7702808909d5"
+  },
+  "code/rust/src/fusion_categories/modular.rs": {
+    "path": "code/rust/quality/six_module/assessments/fusion_modular.json",
+    "sha256": "99c594c19b83c635836f015a64f518ee0c10fa958b977b2474d2e69b647e0b2b"
+  },
+  "code/rust/src/fusion_categories/su2_level.rs": {
+    "path": "code/rust/quality/six_module/assessments/fusion_su2_level.json",
+    "sha256": "58b76d67078ddd63a5aaaf4399655af3812e6d6c9bd7b4dc105e810111bc61b8"
+  },
+  "code/rust/src/fusion_categories/fusion_category.rs": {
+    "path": "code/rust/quality/six_module/assessments/fusion_fusion_category.json",
+    "sha256": "06741ea8115c209e2af10d899fdaa0e99166321d67eb4da464bccf7f796aa068"
+  }
+}

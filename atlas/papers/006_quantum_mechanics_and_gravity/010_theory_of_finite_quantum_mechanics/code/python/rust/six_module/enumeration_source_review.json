@@ -1,0 +1,331 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": {
+    "path": "code/rust/src/combinatorics/enumeration.rs",
+    "sha256": "7e952dc5fe3b1322f286093c674393735bacdae9c281efc8e687ce5691e5cb8c",
+    "language": "Rust"
+  },
+  "symbol_map": {
+    "CombinatoricsError::violated_invariant": {
+      "line": 34,
+      "signature": "pub fn violated_invariant(&self) -> &'static str",
+      "body": "{\n        match self {\n            Self::BudgetExceeded { .. } => \"emitted cardinality stays inside the caller budget\",\n            Self::ArgumentTooLarge { .. } => \"argument stays inside the admitted exact bound\",\n        }\n    }",
+      "obligation": "Map the two raw error variants to their exact declared invariant strings; no claim that arbitrary raw error fields were admitted."
+    },
+    "CombinatoricsError::measured_parameters": {
+      "line": 41,
+      "signature": "pub fn measured_parameters(&self) -> Vec<(&'static str, String)>",
+      "body": "{\n        match self {\n            Self::BudgetExceeded {\n                what,\n                requested,\n                limit,\n            } => vec![\n                (\"what\", (*what).to_owned()),\n                (\"requested\", requested.to_string()),\n                (\"limit\", limit.to_string()),\n            ],\n            Self::ArgumentTooLarge {\n                what,\n                argument,\n                max,\n            } => vec![\n                (\"what\", (*what).to_owned()),\n                (\"argument\", argument.to_string()),\n                (\"max\", max.to_string()),\n            ],\n        }\n    }",
+      "obligation": "Return the exact ordered diagnostic key/value pairs for either variant using decimal formatting. Formatting is observational and does not admit an error record as a certificate."
+    },
+    "factorial": {
+      "line": 65,
+      "signature": "pub fn factorial(n: usize) -> Result<BigUint, CombinatoricsError>",
+      "body": "{\n    if n > MAX_FACTORIAL_ARGUMENT {\n        return Err(CombinatoricsError::ArgumentTooLarge {\n            what: \"factorial\",\n            argument: u64::try_from(n).unwrap_or(u64::MAX),\n            max: u64::try_from(MAX_FACTORIAL_ARGUMENT).unwrap_or(u64::MAX),\n        });\n    }\n    let mut product = BigUint::one();\n    for i in 2..=n {\n        product *= BigUint::from(i);\n    }\n    Ok(product)\n}",
+      "obligation": "Reject n>20000 before arithmetic, otherwise return exactly n! as BigUint, including 0!=1."
+    },
+    "binomial": {
+      "line": 80,
+      "signature": "pub fn binomial(n: u64, k: u64) -> Result<BigUint, CombinatoricsError>",
+      "body": "{\n    if k > n {\n        return Ok(BigUint::zero());\n    }\n    let m = k.min(n - k);\n    if m > MAX_BINOMIAL_CHOICE {\n        return Err(CombinatoricsError::ArgumentTooLarge {\n            what: \"binomial\",\n            argument: m,\n            max: MAX_BINOMIAL_CHOICE,\n        });\n    }\n    let mut result = BigUint::one();\n    for i in 1..=m {\n        result *= BigUint::from(n - m + i);\n        result /= BigUint::from(i);\n    }\n    Ok(result)\n}",
+      "obligation": "Return zero for k>n. Otherwise reduce to m=min(k,n-k), reject m>16384, and compute exact choose(n,k) by the integral multiplicative recurrence. No float or truncation error is admitted."
+    },
+    "budget": {
+      "line": 100,
+      "signature": "fn budget(what: &'static str, requested: &BigUint, limit: usize) -> Result<(), CombinatoricsError>",
+      "body": "{\n    if *requested > BigUint::from(limit) {\n        Err(CombinatoricsError::BudgetExceeded {\n            what,\n            requested: requested.clone(),\n            limit,\n        })\n    } else {\n        Ok(())\n    }\n}",
+      "obligation": "Compare exact BigUint requested cardinality against the usize limit. Equality is allowed; only a larger request returns BudgetExceeded with a cloned exact request."
+    },
+    "next_permutation": {
+      "line": 112,
+      "signature": "pub fn next_permutation(items: &mut [usize]) -> bool",
+      "body": "{\n    let n = items.len();\n    if n < 2 {\n        return false;\n    }\n    let mut i = n - 1;\n    while i > 0 && items[i - 1] >= items[i] {\n        i -= 1;\n    }\n    if i == 0 {\n        return false;\n    }\n    let mut j = n - 1;\n    while items[j] <= items[i - 1] {\n        j -= 1;\n    }\n    items.swap(i - 1, j);\n    items[i..].reverse();\n    true\n}",
+      "obligation": "On an arbitrary mutable usize word, return the next lexicographic distinct permutation of its multiset. If no successor exists, return false and leave the slice unchanged. Find the longest decreasing suffix and swap the pivot with the rightmost greater item, then reverse only that suffix."
+    },
+    "next_combination": {
+      "line": 133,
+      "signature": "pub fn next_combination(combination: &mut [usize], n: usize) -> bool",
+      "body": "{\n    let k = combination.len();\n    if k > n || combination.iter().any(|&c| c >= n) || combination.windows(2).any(|w| w[0] >= w[1])\n    {\n        return false;\n    }\n    let mut i = k;\n    while i > 0 {\n        i -= 1;\n        if combination[i] < n - k + i {\n            combination[i] += 1;\n            for j in (i + 1)..k {\n                combination[j] = combination[j - 1] + 1;\n            }\n            return true;\n        }\n    }\n    false\n}",
+      "obligation": "Reject invalid, out-of-range or non-increasing coordinates with false and no mutation. For a valid sorted k-subset of 0..n, increment the rightmost coordinate below n-k+i and rebuild its minimal increasing suffix; terminal or empty subsets return false unchanged."
+    },
+    "permutations": {
+      "line": 153,
+      "signature": "pub fn permutations(n: usize, limit: usize) -> Result<Vec<Vec<usize>>, CombinatoricsError>",
+      "body": "{\n    Ok(Permutations::new(n, limit)?.collect())\n}",
+      "obligation": "Collect the admitted Permutations iterator. The row count limit is checked before allocation; output ownership and allocator availability remain explicit caller/runtime boundaries."
+    },
+    "combinations": {
+      "line": 157,
+      "signature": "pub fn combinations(\n    n: usize,\n    k: usize,\n    limit: usize,\n) -> Result<Vec<Vec<usize>>, CombinatoricsError>",
+      "body": "{\n    Ok(Combinations::new(n, k, limit)?.collect())\n}",
+      "obligation": "Collect the admitted Combinations iterator; preserve its cardinality, width, zero-result convention and error order."
+    },
+    "weak_compositions": {
+      "line": 165,
+      "signature": "pub fn weak_compositions(\n    total: usize,\n    parts: usize,\n    limit: usize,\n) -> Result<Vec<Vec<usize>>, CombinatoricsError>",
+      "body": "{\n    admit_width(\"weak composition parts\", parts)?;\n    let count = if parts == 0 {\n        if total == 0 {\n            BigUint::one()\n        } else {\n            BigUint::zero()\n        }\n    } else {\n        let upper = total\n            .checked_add(parts - 1)\n            .and_then(|s| u64::try_from(s).ok())\n            .ok_or(CombinatoricsError::ArgumentTooLarge {\n                what: \"weak_compositions\",\n                argument: u64::MAX,\n                max: u64::MAX - 1,\n            })?;\n        binomial(upper, u64::try_from(parts - 1).unwrap_or(u64::MAX))?\n    };\n    budget(\"weak compositions\", &count, limit)?;\n    budget(\n        \"weak composition cells\",\n        &(count * BigUint::from(parts)),\n        MAX_COMPOSITION_CELLS,\n    )?;\n    Ok(collect_compositions(total, parts))\n}",
+      "obligation": "First admit parts<=4096. Compute exact stars-and-bars count, with zero parts giving one empty row exactly when total is zero. Reject checked upper-index overflow or excessive binomial choice, then reject row count above caller limit, then exact count*parts above 1048576 cells. Only then enumerate rows lexicographically with nonnegative entries summing to total."
+    },
+    "admit_width": {
+      "line": 197,
+      "signature": "fn admit_width(what: &'static str, width: usize) -> Result<(), CombinatoricsError>",
+      "body": "{\n    if width > MAX_ENUMERATION_WIDTH {\n        return Err(CombinatoricsError::ArgumentTooLarge {\n            what,\n            argument: u64::try_from(width).unwrap_or(u64::MAX),\n            max: MAX_ENUMERATION_WIDTH as u64,\n        });\n    }\n    Ok(())\n}",
+      "obligation": "Accept equality at width 4096; reject larger widths with ArgumentTooLarge carrying the declared operation and width, before any output vector allocation."
+    },
+    "collect_compositions": {
+      "line": 208,
+      "signature": "fn collect_compositions(total: usize, parts: usize) -> Vec<Vec<usize>>",
+      "body": "{\n    if parts == 0 {\n        return if total == 0 { vec![vec![]] } else { vec![] };\n    }\n    let mut out = Vec::new();\n    let mut current = vec![0; parts];\n    current[parts - 1] = total;\n    loop {\n        out.push(current.clone());\n        if !next_composition(&mut current) {\n            return out;\n        }\n    }\n}",
+      "obligation": "Private admitted inputs only. Handle zero parts directly; otherwise start at [0,...,total], emit each row and apply the iterative lexicographic successor. Constant call-stack depth, one width-sized scratch vector, and one required owned clone per output row."
+    },
+    "next_composition": {
+      "line": 226,
+      "signature": "fn next_composition(current: &mut [usize]) -> bool",
+      "body": "{\n    let Some(pivot) = current[1..].iter().rposition(|&value| value != 0) else {\n        return false;\n    };\n    let index = pivot + 1;\n    let remaining = current[index] - 1;\n    current[index] = 0;\n    current[index - 1] += 1;\n    let last = current.len() - 1;\n    current[last] = remaining;\n    true\n}",
+      "obligation": "Private nonempty admitted row only. Locate the rightmost positive coordinate after the first, move one unit to its predecessor, and put the remainder in the final slot. The suffix was zero; preserve sum, positivity, width and lexicographic order. Return false exactly at [total,0,...,0]."
+    },
+    "Permutations::new": {
+      "line": 246,
+      "signature": "pub fn new(n: usize, limit: usize) -> Result<Self, CombinatoricsError>",
+      "body": "{\n        let size = factorial(n)?;\n        budget(\"permutations\", &size, limit)?;\n        Ok(Self {\n            current: Some((0..n).collect()),\n            started: false,\n        })\n    }",
+      "obligation": "Compute admitted exact factorial, then check row budget before allocating [0,..,n). Own a private initial state; the first item exists also at n=0."
+    },
+    "Permutations::next": {
+      "line": 259,
+      "signature": "fn next(&mut self) -> Option<Vec<usize>>",
+      "body": "{\n        let current = self.current.as_mut()?;\n        if !self.started {\n            self.started = true;\n            return Some(current.clone());\n        }\n        if next_permutation(current) {\n            Some(current.clone())\n        } else {\n            self.current = None;\n            None\n        }\n    }",
+      "obligation": "Emit the initial word once, then each next permutation exactly once; set current=None at exhaustion and remain exhausted on repeated next calls. Clone returns independently owned iterator state."
+    },
+    "Combinations::new": {
+      "line": 282,
+      "signature": "pub fn new(n: usize, k: usize, limit: usize) -> Result<Self, CombinatoricsError>",
+      "body": "{\n        let size = binomial(\n            u64::try_from(n).unwrap_or(u64::MAX),\n            u64::try_from(k).unwrap_or(u64::MAX),\n        )?;\n        budget(\"combinations\", &size, limit)?;\n        if k <= n {\n            admit_width(\"combination width\", k)?;\n        }\n        Ok(Self {\n            n,\n            current: if k > n { None } else { Some((0..k).collect()) },\n            started: false,\n        })\n    }",
+      "obligation": "Compute admitted binomial, check row budget, and only for nonempty mathematical families check k<=4096 before allocating [0,..,k). k>n creates an exhausted iterator even for huge k. Exact equality of n and k does not bypass width admission."
+    },
+    "Combinations::next": {
+      "line": 302,
+      "signature": "fn next(&mut self) -> Option<Vec<usize>>",
+      "body": "{\n        let current = self.current.as_mut()?;\n        if !self.started {\n            self.started = true;\n            return Some(current.clone());\n        }\n        if next_combination(current, self.n) {\n            Some(current.clone())\n        } else {\n            self.current = None;\n            None\n        }\n    }",
+      "obligation": "Emit initial subset once, then each successor; clear state on exhaustion. Empty subset is one row when k=0, while k>n starts exhausted. Returned rows are owned."
+    },
+    "to_u64": {
+      "line": 317,
+      "signature": "pub fn to_u64(count: &BigUint) -> Option<u64>",
+      "body": "{\n    count.to_u64()\n}",
+      "obligation": "Return Some exact value only when the BigUint fits u64; larger counts return None without truncation."
+    }
+  },
+  "invariant_argument": [
+    "Factorial maintains product=i! after processing i. Binomial maintains result=choose(n-m+i,i); multiplying by n-m+i then dividing by i is integral by the standard subset-counting identity. BigUint multiplication cannot wrap; n-m+i<=n and i>=1 prevent machine overflow and zero division. Choice m is bounded before the loop. No factorial or binomial value is converted approximately.",
+    "Permutation suffix search first proves n>=2, then maintains 0<=i<n while decreasing it. If i=0, no successor exists and the word has not been touched. Otherwise a greater suffix element exists because items[i]>items[i-1]; the decreasing j search must stop at or above i. The swap and reversal are in range and construct the least lexicographic greater multiset permutation. Iteration therefore terminates on the finite family without repeats.",
+    "Combination validation precedes n-k subtraction. For a valid increasing subset, coordinate i is at most n-k+i<=n-1. A strict smaller-than guard makes increment safe and leaves room for every reconstructed suffix coordinate. Lexicographic successor is therefore total on admitted slices, strictly increasing until the final subset, and preserves cardinality and bounds. Invalid input returns false without writes.",
+    "Weak-composition zero-part cases are explicit. Positive parts satisfy the stars-and-bars bijection between nonnegative rows summing to total and subsets of total+parts-1 positions; upper-index addition is checked before binomial. Width is bounded before counting, row count before cells, and exact BigUint cell count before scratch/output allocation. Count zero implies no emitted rows; parts zero with total zero emits precisely one empty row.",
+    "In an admitted nonempty composition row, every entry is at most total and the sum is total. The chosen rightmost positive coordinate after index zero has only zeros to its right. Removing that coordinate, transferring one unit left and moving its remainder to the last coordinate preserves total. The predecessor is strictly below total before increment, so even total=usize::MAX cannot overflow. This is exactly the next lexicographic row: keep the longest possible prefix, increase its last mutable coordinate minimally, and minimize the suffix by concentrating its sum at the final coordinate. The terminal row has all mass in coordinate zero. Every row occurs once, and the finite admitted count bounds traversal.",
+    "Private iterator fields cannot be replaced by callers. Constructors check domain, row budget and owned-width bounds before vector construction. Clone preserves these invariants. Iterator failure/exhaustion clears state; raw error records and diagnostic strings do not certify mathematical models. No deserialization, unsafe block, arbitrary callback or unchecked public model constructor appears.",
+    "Weak compositions retain at most 1048576 scalar cells and a width<=4096 scratch row, with constant call-stack depth instead of recursive depth=parts. On the tested 64-bit target a conservative row-header overhead is at most 24 times the cell bound, plus scalar cells and scratch. This is a logical storage bound, not an allocator or process-memory guarantee. Eager permutations/combinations honor caller row limits; their aggregate memory budget is not promised independently of caller limits. Lazy iterators keep only one bounded row; each emitted row is necessarily owned.",
+    "Derived thiserror formatting, Debug/Clone/Eq, concrete Vec and BigUint operations are standard-library/compiler/dependency trust. The source metric parser does not expand their implementations. No Rust/MIR proof or cross-repository provider attestation is claimed. Native exact oracles and source invariant arguments remain distinct from machine-checked mathematical proof."
+  ],
+  "consumer_review": [
+    "Actual combinatorics providers cartesian_words and partitions use CombinatoricsError/factorial; crate_certificate checks fixed small counts. The full local 44-test crate passes unchanged provider paths.",
+    "Root Cargo also names external omega_combinatorics in the_symbol_game, while the local crate is tfqm_combinatorics. WDP, number_theory and QM imports of omega_combinatorics therefore do not establish a consumer build against this local repair. Their external provider is not changed.",
+    "The new width and cell refusals intentionally narrow formerly unbounded or panicking requests. Public signatures and previously admitted ordered results within these bounds are preserved. No blanket backward-compatible admission claim.",
+    "All actual local sibling providers and the crate root are source-pinned, together with the umbrella manifest. Exact import search identifies external omega users in WDP genesis_gauge_result, number_theory polynomial_factorization, QM finite_spinfoam_model and finite_geometry_host; their manifests resolve to the external the_symbol_game crate. Only pinned interface inspection is claimed for them.",
+    "Boundary controls now also cover n=20000 factorial admission, symmetric u64::MAX choose values, the admitted central choice m=16384 and refusal at 16385, constructor budget refusal, exact first error, and terminal successors at usize::MAX. All 44 canonical tests and nine unmodified copied-subject tests pass; all 20 designated faults are detected.",
+    "After the Cartesian caller changes from cloning to taking its private current word, the full 44-test actual crate and enumeration fault replay are repeated on the current package. Enumeration itself remains byte-identical; 20/20 faults remain detected.",
+    "The partition provider now uses borrowed DP additions, explicit DFS frames and conservative cell admission. Enumeration is byte-identical, and its refreshed 20-fault replay and all 44 actual package tests pass on that current provider."
+  ],
+  "assurance_limits": [
+    "AuthorityEffect: None. The exact arithmetic/refusal model is checked independently of Rust compilation.",
+    "No extracted Rust/MIR refinement or machine-checked allocator/crash-freedom theorem. Source invariants and native controls connect the explicit model to implementation.",
+    "The replay covers the actual standalone combinatorics crate and one-fault enumeration copies. It does not compile the entire workspace or any external omega provider.",
+    "Eager permutation and combination collections respect caller row limits; aggregate memory remains caller-controlled. Weak composition cells and owned iterator widths have explicit hard admission bounds.",
+    "The static PROVENANCE mutation-count text is a legacy annotation. The source-bound current recipe and full six-outcome ledger are authoritative for this assessment."
+  ],
+  "metrics": {
+    "source_sha256": "7e952dc5fe3b1322f286093c674393735bacdae9c281efc8e687ce5691e5cb8c",
+    "function_count": 18,
+    "maxima": {
+      "ccn": 8,
+      "cognitive_upper_bound": 9,
+      "control_nesting": 3
+    },
+    "structural_ceiling": "A",
+    "opaque_macros": [],
+    "evidence": [
+      {
+        "path": "evidence/quality/category_homology/20261019T234440Z-metrics/receipt.json",
+        "sha256": "03df3573e6a77794536643199962307d8ca92f1509bcb1e19e8dfbd960e29df3"
+      },
+      {
+        "path": "evidence/quality/category_homology/20261019T234440Z-metrics/metrics.json",
+        "sha256": "f1cd57a774df89c14758566aa0ea903e2b5cbdd5c47f0e536eedd525b9e891cc"
+      },
+      {
+        "path": "evidence/quality/category_homology/20261019T234440Z-metrics/six_module_scope.json",
+        "sha256": "0b99240b77472cd2cf34918eb6eb25ce5679cb4d8c4886a153e4d9bf5b8b27bf"
+      }
+    ],
+    "scope": "Calibrated declared Rust source metrics only. A structural ceiling is not an awarded G5 grade; allocation/cost, library and macro review remain separate."
+  },
+  "evidence": [
+    {
+      "path": "evidence/quality/six_module/20261020T003517Z-enumeration/summary.json",
+      "sha256": "6384bb064bafbd49d3aa30edfb7bfea1c16c9cdb1b41bf679a2a273483f398ea"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T003517Z-enumeration/mutations.json",
+      "sha256": "6ff4c5516aecc8ae0d50db97aab5a388857083620f7c94f58b259eeeeb214dfd"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T003517Z-enumeration/control.log",
+      "sha256": "fb3579021e6b8f5e60f3b02541637526f986423741307d94606dbfa7a2740535"
+    },
+    {
+      "path": "evidence/quality/category_homology/20261019T235854Z-finite-enumeration-proof/receipt.json",
+      "sha256": "e4cfe73bb1ef6891f5b7049914eaa08f9bab1d3c0c486505ac32a2c557967986",
+      "proof": "code/rust/quality/category_homology/proofs/FiniteEnumeration.lean",
+      "mathlib_root": "lean4/.lake/packages/mathlib"
+    },
+    {
+      "path": "evidence/quality/category_homology/20261019T234440Z-metrics/receipt.json",
+      "sha256": "03df3573e6a77794536643199962307d8ca92f1509bcb1e19e8dfbd960e29df3"
+    }
+  ],
+  "proof_correspondence": {
+    "factorial_exact": [
+      "factorial",
+      "Loop product after iteration i is i!; empty product is 1."
+    ],
+    "binomial_step": [
+      "binomial",
+      "Each source loop multiplies the previous choose value before exact division by positive i."
+    ],
+    "binomial_step_integral": [
+      "binomial",
+      "The numerator has no discarded remainder."
+    ],
+    "binomial_loop_exact": [
+      "binomial",
+      "Inductive offset recurrence equals choose(offset+i,i)."
+    ],
+    "binomial_final": [
+      "binomial",
+      "At m iterations the offset n-m yields choose(n,m)."
+    ],
+    "symmetric_choice": [
+      "binomial",
+      "m=min(k,n-k) does not change the mathematical value when k<=n."
+    ],
+    "choose_outside": [
+      "binomial",
+      "The explicit k>n return is the standard zero convention."
+    ],
+    "numerator_fits": [
+      "binomial",
+      "m<=n and i<=m imply n-m+i<=n<=u64::MAX before BigUint conversion."
+    ],
+    "composition_count": [
+      "weak_compositions",
+      "For positive parts the stars-and-bars number is multichoose(parts,total). The row/multiset bijection and lexicographic storage correspondence are separately reviewed."
+    ],
+    "no_parts_nonzero": [
+      "weak_compositions",
+      "Positive total with no parts has zero rows."
+    ],
+    "empty_composition": [
+      "weak_compositions",
+      "Zero total and no parts has one empty row."
+    ],
+    "admission_exact": [
+      "weak_compositions",
+      "After successful exact count construction the width, row and cell bounds characterize resource acceptance. Checked count-overflow/choice errors remain an earlier separate typed path."
+    ],
+    "width_first": [
+      "admit_width",
+      "Width refusal precedes count/output allocation."
+    ],
+    "rows_before_cells": [
+      "weak_compositions",
+      "A failing row budget precedes a failing cell budget, once count exists."
+    ],
+    "cells_refused": [
+      "weak_compositions",
+      "An exact count*parts above the cap refuses before scratch/output construction."
+    ],
+    "pivot_sum": [
+      "next_composition",
+      "All coordinates after the selected positive pivot are zero. Removing the pivot, transferring one unit left and placing the remainder at the end preserves the total."
+    ],
+    "pivot_increment_fits": [
+      "next_composition",
+      "The positive pivot and sum bound protect the predecessor increment even at usize::MAX."
+    ],
+    "pivot_remainder_lt": [
+      "next_composition",
+      "rposition selects a nonzero coordinate, hence subtraction cannot underflow."
+    ],
+    "subset_increment_fits": [
+      "next_combination",
+      "Only validated increasing subsets enter this branch; increment stays below n."
+    ]
+  },
+  "review_status": "All five gates explicitly reviewed; structural eligibility, native sensitivity, mathematical model and source/caller correspondence remain separate evidence.",
+  "context_inputs": [
+    {
+      "path": "code/rust/src/combinatorics/enumeration.rs",
+      "sha256": "7e952dc5fe3b1322f286093c674393735bacdae9c281efc8e687ce5691e5cb8c"
+    },
+    {
+      "path": "code/rust/src/combinatorics/cartesian_words.rs",
+      "sha256": "b49ba3a662945a1a52006311d08de1c627d00170953340887ec01c10e9445331"
+    },
+    {
+      "path": "code/rust/src/combinatorics/partitions.rs",
+      "sha256": "e7680fd6947bfe812d444243159fb68d9f5d6c9b5905b04667aa690117b0fd79"
+    },
+    {
+      "path": "code/rust/src/combinatorics/lib.rs",
+      "sha256": "864fbe85c5ab6fb02b933d30ff72190aa0b2956538170ec151bd3c29676f682c"
+    },
+    {
+      "path": "code/rust/src/combinatorics/mod.rs",
+      "sha256": "2dae3faff20c8917f015fb9543f4d708fbc1cf7545cb40817547d91e2b7ce35f"
+    },
+    {
+      "path": "code/rust/src/combinatorics/Cargo.toml",
+      "sha256": "ac6d43d03b50acfb3bcaae0eb71c6555666c91e343ac83688518c58e7105b950"
+    },
+    {
+      "path": "code/rust/Cargo.toml",
+      "sha256": "3085a37668527cbaddeeb087b4be204f22983a85ac6fb8657e6f2d3e2bf020d2"
+    },
+    {
+      "path": "code/rust/src/lib.rs",
+      "sha256": "06c94a48399e77727edc334bd6746accf01a1b3a5fc89f4bfc1db9ebc636c252"
+    },
+    {
+      "path": "code/rust/src/wdp/genesis_gauge_result.rs",
+      "sha256": "62947526d64f4a0853dc46dc56b1c5a71ccd6178e397b66f1d1ea58245d294f4"
+    },
+    {
+      "path": "code/rust/src/wdp/Cargo.toml",
+      "sha256": "2d919c5024d4ee3354783721507924fa1b1a90fa876d5f8e6f06dd6cf35df30f"
+    },
+    {
+      "path": "code/rust/src/number_theory/polynomial_factorization.rs",
+      "sha256": "358b8f0efd3a371094fbe43e041e9ab3b050eff7a41bc62daca7047d7e2c4e51"
+    },
+    {
+      "path": "code/rust/src/number_theory/Cargo.toml",
+      "sha256": "0d21ed1da190628cacdeb2b015c682919ec2dd5ca6c3c55413ae26ca3dfdc8b9"
+    },
+    {
+      "path": "code/rust/src/qm/domain/finite_spinfoam_model.rs",
+      "sha256": "cfd4f9bc534cd4bc357c4f04bbbe7372389cc74c0c90bc36c582e02e5afff1bd"
+    },
+    {
+      "path": "code/rust/src/qm/campaigns/finite_geometry_host.rs",
+      "sha256": "f77e605d1153eb5aec6d90784d89668101f5009d0ae4d8a5fd655513d5ba16b3"
+    }
+  ]
+}

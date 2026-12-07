@@ -1,0 +1,411 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/U1QuadraticTowerAndCayleyStone.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/U1QuadraticTowerAndCayleyStone.lean",
+      "sha256": "e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+      "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+    ],
+    "contract_id": "source-coverage-baseline-v1",
+    "evidence": [
+      {
+        "path": "lean4/U1QuadraticTowerAndCayleyStone.lean",
+        "sha256": "e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55"
+      },
+      {
+        "path": "SCORING.md",
+        "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+      }
+    ],
+    "operations": {
+      "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+      "source_identity": "The exact source bytes identified by subject and source_sha256."
+    },
+    "owned_invariants": [
+      "The companion identifies one source path and its exact current SHA-256 digest.",
+      "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+    ],
+    "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+    "role": "Lean 4 formal source module",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "660009a462e0569e2e02c8e8c61826b502394dc86b88faa566864052bdcf5c35",
+    "subject": "lean4/U1QuadraticTowerAndCayleyStone.lean"
+  },
+  "contract_history": [
+    {
+      "bytes": 2159,
+      "original_paths": [
+        "lean4/U1QuadraticTowerAndCayleyStone.lean.contract.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/U1QuadraticTowerAndCayleyStone.lean\nsource_sha256: 660009a462e0569e2e02c8e8c61826b502394dc86b88faa566864052bdcf5c35\nauthority_effect: None\ncontract_urn: urn:finite-qm:pfp:u1-phase-completion:660009a462e0569e2e02\nsymbols:\n- cayleyAlpha\n- cayleyBeta\n- cayleyDenom\n- cayleyDenom_ge_one\n- cayleyDenom_ne_zero\n- cayleyDenom_pos\n- cayleyStep\n- cayleyStep_comm\n- cayleyStep_comp_pole\n- cayleyStep_comp_regular\n- cayleyStep_dagger_eq_neg\n- cayleyStep_det_eq_one\n- cayleyStep_pauliX_half\n- cayleyStep_pauliY_half\n- cayleyStep_pauliZ_half\n- cayleyStep_preserves_born_trace\n- cayleyStep_resolvent_left\n- cayleyStep_resolvent_right\n- cayleyStep_unitary_left\n- cayleyStep_unitary_right\n- cayleyStep_zero\n- conj\n- dagger\n- det\n- embedRatTower\n- iUnit\n- idMat\n- iterCircleSq\n- linComb\n- linComb_mul\n- map_iterCircleSq\n- map_ringCircleMul\n- minusItH\n- minusItH_dagger\n- mul\n- mul_assoc\n- mul_conj_eq_norm\n- mul_id_left\n- negIdMat\n- nextC\n- nextHalf\n- nextS\n- nextV\n- nextW\n- next_double_im\n- next_double_re\n- next_half_inv\n- next_on_circle\n- next_radical_components\n- next_v_inv\n- next_w_inv\n- norm\n- normSq\n- normSq_nonneg\n- ofBase\n- ofBase_add\n- ofBase_mul\n- ofBase_one\n- ofBase_sub\n- ofHermitian\n- ofHermitian_dagger\n- ofRat\n- one\n- pauliX\n- pauliY\n- pauliZ\n- plusItH\n- plusItH_mul_minusItH\n- radGen\n- radGen_sq\n- radicand\n- ringCircleMul\n- smulRat\n- step\n- toHermitian\n- toMat\n- towerCirclePoint\n- towerCirclePoint_sq_eq_prev\n- towerState_on_circle\n- towerState_pow_two_pow_eq_u345\n- tower_level_one_explicit\n- tower_level_two_radicand_and_sine\n- tr\n- tr_mul_comm\n- u345BaseState\n- zero\nowned_invariants:\n- Only the literal definitions and the declared exact replay contract of this source are claimed.\n- Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical\n  target.\nboundaries:\n- Algebraic 2^m-division quadratic tower and rational-parameter discrete Cayley steps; continuum 1-parameter\n  Stone group differentiation/exponentiation remains an external analytic bridge.\nevidence:\n- dag/results/FQ-GAP-U1-CIRCLE/runs/20261020T223000Z_u1_phase_completion_lean/README.md\n",
+      "record": {
+        "authority_effect": "None",
+        "boundaries": [
+          "Algebraic 2^m-division quadratic tower and rational-parameter discrete Cayley steps; continuum 1-parameter Stone group differentiation/exponentiation remains an external analytic bridge."
+        ],
+        "contract_urn": "urn:finite-qm:pfp:u1-phase-completion:660009a462e0569e2e02",
+        "evidence": [
+          "dag/results/FQ-GAP-U1-CIRCLE/runs/20261020T223000Z_u1_phase_completion_lean/README.md"
+        ],
+        "owned_invariants": [
+          "Only the literal definitions and the declared exact replay contract of this source are claimed.",
+          "Source bytes and kernel/native receipts are retained; labels do not admit a mathematical or physical target."
+        ],
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "660009a462e0569e2e02c8e8c61826b502394dc86b88faa566864052bdcf5c35",
+        "subject": "lean4/U1QuadraticTowerAndCayleyStone.lean",
+        "symbols": [
+          "cayleyAlpha",
+          "cayleyBeta",
+          "cayleyDenom",
+          "cayleyDenom_ge_one",
+          "cayleyDenom_ne_zero",
+          "cayleyDenom_pos",
+          "cayleyStep",
+          "cayleyStep_comm",
+          "cayleyStep_comp_pole",
+          "cayleyStep_comp_regular",
+          "cayleyStep_dagger_eq_neg",
+          "cayleyStep_det_eq_one",
+          "cayleyStep_pauliX_half",
+          "cayleyStep_pauliY_half",
+          "cayleyStep_pauliZ_half",
+          "cayleyStep_preserves_born_trace",
+          "cayleyStep_resolvent_left",
+          "cayleyStep_resolvent_right",
+          "cayleyStep_unitary_left",
+          "cayleyStep_unitary_right",
+          "cayleyStep_zero",
+          "conj",
+          "dagger",
+          "det",
+          "embedRatTower",
+          "iUnit",
+          "idMat",
+          "iterCircleSq",
+          "linComb",
+          "linComb_mul",
+          "map_iterCircleSq",
+          "map_ringCircleMul",
+          "minusItH",
+          "minusItH_dagger",
+          "mul",
+          "mul_assoc",
+          "mul_conj_eq_norm",
+          "mul_id_left",
+          "negIdMat",
+          "nextC",
+          "nextHalf",
+          "nextS",
+          "nextV",
+          "nextW",
+          "next_double_im",
+          "next_double_re",
+          "next_half_inv",
+          "next_on_circle",
+          "next_radical_components",
+          "next_v_inv",
+          "next_w_inv",
+          "norm",
+          "normSq",
+          "normSq_nonneg",
+          "ofBase",
+          "ofBase_add",
+          "ofBase_mul",
+          "ofBase_one",
+          "ofBase_sub",
+          "ofHermitian",
+          "ofHermitian_dagger",
+          "ofRat",
+          "one",
+          "pauliX",
+          "pauliY",
+          "pauliZ",
+          "plusItH",
+          "plusItH_mul_minusItH",
+          "radGen",
+          "radGen_sq",
+          "radicand",
+          "ringCircleMul",
+          "smulRat",
+          "step",
+          "toHermitian",
+          "toMat",
+          "towerCirclePoint",
+          "towerCirclePoint_sq_eq_prev",
+          "towerState_on_circle",
+          "towerState_pow_two_pow_eq_u345",
+          "tower_level_one_explicit",
+          "tower_level_two_radicand_and_sine",
+          "tr",
+          "tr_mul_comm",
+          "u345BaseState",
+          "zero"
+        ]
+      },
+      "sha256": "72eec3ef750dee596cd778f8c603dbeb5cfec5507910708ea6467f4543488fc5"
+    },
+    {
+      "bytes": 1618,
+      "original_paths": [
+        "lean4/U1QuadraticTowerAndCayleyStone.contract.score.yaml#coverage-contract"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/U1QuadraticTowerAndCayleyStone.lean\",\n    \"sha256\": \"660009a462e0569e2e02c8e8c61826b502394dc86b88faa566864052bdcf5c35\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/U1QuadraticTowerAndCayleyStone.lean\",\n      \"sha256\": \"660009a462e0569e2e02c8e8c61826b502394dc86b88faa566864052bdcf5c35\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"660009a462e0569e2e02c8e8c61826b502394dc86b88faa566864052bdcf5c35\",\n  \"subject\": \"lean4/U1QuadraticTowerAndCayleyStone.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/U1QuadraticTowerAndCayleyStone.lean",
+          "sha256": "660009a462e0569e2e02c8e8c61826b502394dc86b88faa566864052bdcf5c35"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/U1QuadraticTowerAndCayleyStone.lean",
+            "sha256": "660009a462e0569e2e02c8e8c61826b502394dc86b88faa566864052bdcf5c35"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "660009a462e0569e2e02c8e8c61826b502394dc86b88faa566864052bdcf5c35",
+        "subject": "lean4/U1QuadraticTowerAndCayleyStone.lean"
+      },
+      "sha256": "0df0d3107ff89ab385d542154b10abf023e78af0ba04583f1803a059f57c2f26"
+    },
+    {
+      "bytes": 1618,
+      "original_paths": [
+        "lean4/U1QuadraticTowerAndCayleyStone.contract.score.yaml#source-coverage-baseline-v1"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/U1QuadraticTowerAndCayleyStone.lean\",\n    \"sha256\": \"e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.\",\n    \"A completed engineering score requires evidence at the applicable public boundary under SCORING.md.\"\n  ],\n  \"contract_id\": \"source-coverage-baseline-v1\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/U1QuadraticTowerAndCayleyStone.lean\",\n      \"sha256\": \"e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55\"\n    },\n    {\n      \"path\": \"SCORING.md\",\n      \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n    }\n  ],\n  \"operations\": {\n    \"scope_boundary\": \"This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.\",\n    \"source_identity\": \"The exact source bytes identified by subject and source_sha256.\"\n  },\n  \"owned_invariants\": [\n    \"The companion identifies one source path and its exact current SHA-256 digest.\",\n    \"AuthorityEffect is None; no scientific, mathematical, or release authority is promoted.\"\n  ],\n  \"purpose\": \"Pin this source artifact to the repository-wide contract-scoring population.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"660009a462e0569e2e02c8e8c61826b502394dc86b88faa566864052bdcf5c35\",\n  \"subject\": \"lean4/U1QuadraticTowerAndCayleyStone.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/U1QuadraticTowerAndCayleyStone.lean",
+          "sha256": "e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "No exported claim mapping, dependency audit, semantic review, failure review, or verification result is inferred from source shape.",
+          "A completed engineering score requires evidence at the applicable public boundary under SCORING.md."
+        ],
+        "contract_id": "source-coverage-baseline-v1",
+        "evidence": [
+          {
+            "path": "lean4/U1QuadraticTowerAndCayleyStone.lean",
+            "sha256": "e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55"
+          },
+          {
+            "path": "SCORING.md",
+            "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+          }
+        ],
+        "operations": {
+          "scope_boundary": "This baseline establishes coverage and custody only; it does not certify semantics, safety, proof validity, or tests.",
+          "source_identity": "The exact source bytes identified by subject and source_sha256."
+        },
+        "owned_invariants": [
+          "The companion identifies one source path and its exact current SHA-256 digest.",
+          "AuthorityEffect is None; no scientific, mathematical, or release authority is promoted."
+        ],
+        "purpose": "Pin this source artifact to the repository-wide contract-scoring population.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "660009a462e0569e2e02c8e8c61826b502394dc86b88faa566864052bdcf5c35",
+        "subject": "lean4/U1QuadraticTowerAndCayleyStone.lean"
+      },
+      "sha256": "6e740951a836876ccf2fb15a47c8d1af80783102830564632583e9335c873f6f"
+    }
+  ],
+  "current_contract": "6e740951a836876ccf2fb15a47c8d1af80783102830564632583e9335c873f6f",
+  "current_scoring": "62a267b73828c1f22199bb742e510bb6a7bdd30d2e767cee27cf98b0312efc37",
+  "history_order": "Import/append order; no missing assessment dates are invented.",
+  "legacy_paths": {
+    "lean4/U1QuadraticTowerAndCayleyStone.lean.contract.yaml": "72eec3ef750dee596cd778f8c603dbeb5cfec5507910708ea6467f4543488fc5",
+    "lean4/U1QuadraticTowerAndCayleyStone.lean.score.yaml": "a332b034b3a693ae70973b95963f70a5de6c6ebbb35240bd9d6ce18346f0749e"
+  },
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 923,
+      "original_paths": [
+        "lean4/U1QuadraticTowerAndCayleyStone.lean.score.yaml"
+      ],
+      "raw_utf8": "schema_id: finite-qm.code-companion.v1\nsubject: lean4/U1QuadraticTowerAndCayleyStone.lean\nsource_sha256: 660009a462e0569e2e02c8e8c61826b502394dc86b88faa566864052bdcf5c35\nauthority_effect: None\nrubric: SCORING.md v2.0.0 section1.4\ncapability_level: null\nengineering_grade: null\ncomposite_score: null\nassessment_status: formal_scoring_not_performed\ngates:\n  G1:\n    grade: null\n    status: formal_scoring_not_performed\n  G2:\n    grade: null\n    status: formal_scoring_not_performed\n  G3:\n    grade: null\n    status: formal_scoring_not_performed\n  G4:\n    grade: null\n    status: formal_scoring_not_performed\n  G5:\n    grade: null\n    status: formal_scoring_not_performed\nrefusal_reason: A five-gate engineering-grade assessment was not performed; kernel, native and custody\n  receipts support only their stated bounded scopes.\nevidence:\n- dag/results/FQ-GAP-U1-CIRCLE/runs/20261020T223000Z_u1_phase_completion_lean/README.md\n",
+      "record": {
+        "assessment_status": "formal_scoring_not_performed",
+        "authority_effect": "None",
+        "capability_level": null,
+        "composite_score": null,
+        "engineering_grade": null,
+        "evidence": [
+          "dag/results/FQ-GAP-U1-CIRCLE/runs/20261020T223000Z_u1_phase_completion_lean/README.md"
+        ],
+        "gates": {
+          "G1": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G2": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G3": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G4": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          },
+          "G5": {
+            "grade": null,
+            "status": "formal_scoring_not_performed"
+          }
+        },
+        "refusal_reason": "A five-gate engineering-grade assessment was not performed; kernel, native and custody receipts support only their stated bounded scopes.",
+        "rubric": "SCORING.md v2.0.0 section1.4",
+        "schema_id": "finite-qm.code-companion.v1",
+        "source_sha256": "660009a462e0569e2e02c8e8c61826b502394dc86b88faa566864052bdcf5c35",
+        "subject": "lean4/U1QuadraticTowerAndCayleyStone.lean"
+      },
+      "sha256": "a332b034b3a693ae70973b95963f70a5de6c6ebbb35240bd9d6ce18346f0749e"
+    },
+    {
+      "bytes": 1602,
+      "original_paths": [
+        "lean4/U1QuadraticTowerAndCayleyStone.contract.score.yaml#coverage-score"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/U1QuadraticTowerAndCayleyStone.lean\",\n    \"sha256\": \"660009a462e0569e2e02c8e8c61826b502394dc86b88faa566864052bdcf5c35\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/U1QuadraticTowerAndCayleyStone.lean\",\n      \"sha256\": \"660009a462e0569e2e02c8e8c61826b502394dc86b88faa566864052bdcf5c35\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/U1QuadraticTowerAndCayleyStone.lean",
+          "sha256": "660009a462e0569e2e02c8e8c61826b502394dc86b88faa566864052bdcf5c35"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/U1QuadraticTowerAndCayleyStone.lean",
+            "sha256": "660009a462e0569e2e02c8e8c61826b502394dc86b88faa566864052bdcf5c35"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "9ce3030f4be9c1ede434a75d8a29ec5a4c49b12121afef2b3d58e6a61b895180"
+    },
+    {
+      "bytes": 2045,
+      "original_paths": [
+        "lean4/U1QuadraticTowerAndCayleyStone.contract.score.yaml#source-coverage-baseline-v1"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/U1QuadraticTowerAndCayleyStone.lean\",\n    \"sha256\": \"e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55\"\n  },\n  \"assessment_id\": \"source-coverage-baseline-v1\",\n  \"assessment_status\": \"incomplete_static_coverage_only\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-10-21T00:00:00+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/U1QuadraticTowerAndCayleyStone.lean\",\n      \"sha256\": \"e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"rebound\": {\n    \"date\": \"2026-10-27\",\n    \"from_path\": \"lean4/U1QuadraticTowerAndCayleyStone.lean\",\n    \"from_sha256\": \"660009a462e0569e2e02c8e8c61826b502394dc86b88faa566864052bdcf5c35\",\n    \"note\": \"Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived.\"\n  },\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/U1QuadraticTowerAndCayleyStone.lean",
+          "sha256": "e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55"
+        },
+        "assessment_id": "source-coverage-baseline-v1",
+        "assessment_status": "incomplete_static_coverage_only",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-10-21T00:00:00+00:00",
+        "evidence": [
+          {
+            "path": "lean4/U1QuadraticTowerAndCayleyStone.lean",
+            "sha256": "e89dc4485bffa69d0d7718ed3367b7a4bca45f4e0c4447cdd20fd352d1505a55"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Only source identity and scope coverage were audited. All five SCORING.md gates require independent evidence.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "rebound": {
+          "date": "2026-10-27",
+          "from_path": "lean4/U1QuadraticTowerAndCayleyStone.lean",
+          "from_sha256": "660009a462e0569e2e02c8e8c61826b502394dc86b88faa566864052bdcf5c35",
+          "note": "Rename-only rebind on 2026-10-27, authorized by the maintainer: module and namespace names changed (lean4/RENAMES.json); the grades, level and completion flag are copied unchanged from the previous assessment and were not re-derived."
+        },
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "4dddbe35dcf5bcaae1f14fe166f4b3f154bf61149cffbb36907f63c30ca68297"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "62a267b73828c1f22199bb742e510bb6a7bdd30d2e767cee27cf98b0312efc37"
+    }
+  ]
+}

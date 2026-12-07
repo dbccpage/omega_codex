@@ -1,0 +1,621 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": {
+    "path": "code/rust/src/fusion_categories/fusion_ring.rs",
+    "sha256": "3ca09b760cb523f8c6dbe80779612ebac2fcae907065897df1816838b3748655",
+    "language": "Rust"
+  },
+  "symbol_map": {
+    "module::admit_rank": {
+      "line": 18,
+      "signature": "fn admit_rank(rank: usize) -> Result<(), FusionError>",
+      "body": "{\n    if rank == 0 || rank > MAX_RANK {\n        return Err(FusionError::RankOutOfRange {\n            rank,\n            max: MAX_RANK,\n        });\n    }\n    Ok(())\n}",
+      "obligation": "Admit exactly 1..=32 before constructor-owned allocation; reject zero/excessive ranks with both actual rank and maximum."
+    },
+    "module::flatten_multiplicities": {
+      "line": 29,
+      "signature": "fn flatten_multiplicities<const R: usize>(n: &[[[u64; R]; R]; R]) -> Vec<u64>",
+      "body": "{\n    let mut flat = Vec::with_capacity(R * R * R);\n    flat.extend(\n        n.iter()\n            .flat_map(|plane| plane.iter().flat_map(|row| row.iter().copied())),\n    );\n    flat\n}",
+      "obligation": "Private bounded-R caller: reserve exactly R cubed entries and preserve row-major plane/row/column order without vector growth. Public array construction admits R first; catalog calls use fixed R=2 or 3."
+    },
+    "AbelianGroup::new": {
+      "line": 69,
+      "signature": "pub fn new(moduli: &[usize]) -> Result<Self, FusionError>",
+      "body": "{\n        let mut order: usize = 1;\n        for &m in moduli {\n            if m < 2 {\n                return Err(FusionError::RankOutOfRange {\n                    rank: m,\n                    max: MAX_RANK,\n                });\n            }\n            order = order.checked_mul(m).ok_or(FusionError::Overflow {\n                context: \"sizing an abelian group\",\n            })?;\n            if order > MAX_RANK {\n                return Err(FusionError::RankOutOfRange {\n                    rank: order,\n                    max: MAX_RANK,\n                });\n            }\n        }\n        Ok(Self {\n            moduli: moduli.to_vec(),\n            order,\n        })\n    }",
+      "obligation": "Consume a borrowed factor list. Require each factor>=2, checked-multiply its prefix order, then require prefix order<=32 before copying moduli. Empty factors give the trivial order-one group. Report the first invalid factor, product overflow or excessive prefix order."
+    },
+    "AbelianGroup::moduli": {
+      "line": 94,
+      "signature": "pub fn moduli(&self) -> &[usize]",
+      "body": "{\n        &self.moduli\n    }",
+      "obligation": "Borrow the private, admitted factor list without mutation."
+    },
+    "AbelianGroup::order": {
+      "line": 98,
+      "signature": "pub fn order(&self) -> usize",
+      "body": "{\n        self.order\n    }",
+      "obligation": "Return its exact private product, at least one and at most 32."
+    },
+    "AbelianGroup::check_label": {
+      "line": 102,
+      "signature": "fn check_label(&self, label: usize) -> Result<(), FusionError>",
+      "body": "{\n        if label >= self.order {\n            return Err(FusionError::Label {\n                label,\n                rank: self.order,\n            });\n        }\n        Ok(())\n    }",
+      "obligation": "Accept precisely labels below order, including the empty-product case; reject equality/above before coordinate arithmetic."
+    },
+    "AbelianGroup::digits": {
+      "line": 112,
+      "signature": "pub fn digits(&self, label: usize) -> Result<Vec<usize>, FusionError>",
+      "body": "{\n        self.check_label(label)?;\n        let mut rest = label;\n        Ok(self\n            .moduli\n            .iter()\n            .map(|&m| {\n                let digit = rest % m;\n                rest /= m;\n                digit\n            })\n            .collect())\n    }",
+      "obligation": "Admit the label then repeatedly divide/remainder by each positive modulus, producing least-significant-factor-first digits. Final remainder is zero and every digit is within its factor."
+    },
+    "AbelianGroup::label": {
+      "line": 126,
+      "signature": "pub fn label(&self, digits: &[usize]) -> Result<usize, FusionError>",
+      "body": "{\n        if digits.len() != self.moduli.len() {\n            return Err(FusionError::ListLength {\n                what: \"digits\",\n                expected: self.moduli.len(),\n                got: digits.len(),\n            });\n        }\n        let mut label = 0usize;\n        let mut stride = 1usize;\n        for (&digit, &m) in digits.iter().zip(&self.moduli) {\n            if digit >= m {\n                return Err(FusionError::Label {\n                    label: digit,\n                    rank: m,\n                });\n            }\n            label += digit * stride;\n            stride *= m;\n        }\n        Ok(label)\n    }",
+      "obligation": "Check exact digit length before checking each digit bound. Encode the weighted sum with prefix-product strides; all prefixes and the final label fit below order<=32."
+    },
+    "AbelianGroup::add": {
+      "line": 149,
+      "signature": "pub fn add(&self, a: usize, b: usize) -> Result<usize, FusionError>",
+      "body": "{\n        self.check_label(a)?;\n        self.check_label(b)?;\n        let (mut left, mut right, mut label, mut stride) = (a, b, 0usize, 1usize);\n        for &m in &self.moduli {\n            label += ((left % m + right % m) % m) * stride;\n            left /= m;\n            right /= m;\n            stride *= m;\n        }\n        Ok(label)\n    }",
+      "obligation": "Admit a then b, stream their admitted residues into the same mixed-radix encoding, and perform componentwise modular addition without allocating digit vectors."
+    },
+    "AbelianGroup::negate": {
+      "line": 162,
+      "signature": "pub fn negate(&self, a: usize) -> Result<usize, FusionError>",
+      "body": "{\n        self.check_label(a)?;\n        let (mut rest, mut label, mut stride) = (a, 0usize, 1usize);\n        for &m in &self.moduli {\n            label += ((m - rest % m) % m) * stride;\n            rest /= m;\n            stride *= m;\n        }\n        Ok(label)\n    }",
+      "obligation": "Admit the label and stream modular negatives into the encoding, using (m-digit)%m so zero remains zero, with no heap allocation."
+    },
+    "FusionTable::new": {
+      "line": 182,
+      "signature": "pub fn new(rank: usize, multiplicities: Vec<u64>) -> Result<Self, FusionError>",
+      "body": "{\n        admit_rank(rank)?;\n        let names = (0..rank).map(|label| label.to_string()).collect();\n        Self::with_names(rank, names, multiplicities)\n    }",
+      "obligation": "Admit rank before generating default names, then delegate shape/name validation. Default name strings label indices; they are metadata, not mathematical identifiers."
+    },
+    "FusionTable::with_names": {
+      "line": 188,
+      "signature": "pub fn with_names(\n        rank: usize,\n        names: Vec<String>,\n        multiplicities: Vec<u64>,\n    ) -> Result<Self, FusionError>",
+      "body": "{\n        admit_rank(rank)?;\n        let expected = rank * rank * rank;\n        if multiplicities.len() != expected {\n            return Err(FusionError::TableShape {\n                rank,\n                expected,\n                got: multiplicities.len(),\n            });\n        }\n        if names.len() != rank {\n            return Err(FusionError::ListLength {\n                what: \"label names\",\n                expected: rank,\n                got: names.len(),\n            });\n        }\n        Ok(Self {\n            rank,\n            names,\n            n: multiplicities,\n        })\n    }",
+      "obligation": "Admit rank, then exactly rank cubed coefficients, then exactly rank names. Own the shaped nonnegative-u64 tensor and arbitrary strings privately; this raw table constructor does not assert fusion laws or uniqueness/nonemptiness of name strings."
+    },
+    "FusionTable::from_array": {
+      "line": 216,
+      "signature": "pub fn from_array<const R: usize>(n: [[[u64; R]; R]; R]) -> Result<Self, FusionError>",
+      "body": "{\n        admit_rank(R)?;\n        let flat = flatten_multiplicities(&n);\n        Self::new(R, flat)\n    }",
+      "obligation": "Admit const R before flattening the caller-owned array. Use the exact-capacity row-major helper, then the ordinary constructor."
+    },
+    "FusionTable::rank": {
+      "line": 222,
+      "signature": "pub fn rank(&self) -> usize",
+      "body": "{\n        self.rank\n    }",
+      "obligation": "Return the immutable admitted tensor rank."
+    },
+    "FusionTable::names": {
+      "line": 226,
+      "signature": "pub fn names(&self) -> &[String]",
+      "body": "{\n        &self.names\n    }",
+      "obligation": "Return shared read-only metadata; numerical labels determine all algebra."
+    },
+    "FusionTable::check": {
+      "line": 230,
+      "signature": "fn check(&self, label: usize) -> Result<usize, FusionError>",
+      "body": "{\n        if label < self.rank {\n            Ok(label)\n        } else {\n            Err(FusionError::Label {\n                label,\n                rank: self.rank,\n            })\n        }\n    }",
+      "obligation": "Admit label<rank; return the exact label or a typed Label error."
+    },
+    "FusionTable::at": {
+      "line": 241,
+      "signature": "fn at(&self, a: usize, b: usize, c: usize) -> u64",
+      "body": "{\n        self.n\n            .get((a * self.rank + b) * self.rank + c)\n            .copied()\n            .unwrap_or(0)\n    }",
+      "obligation": "Private bounded-label lookup computes (a*r+b)*r+c. Production callers prove a,b,c<r; flattened index<r cubed<=32768. The zero get fallback is defensive, not validation of arbitrary oversized indices."
+    },
+    "FusionTable::multiplicity": {
+      "line": 248,
+      "signature": "pub fn multiplicity(&self, a: usize, b: usize, c: usize) -> Result<u64, FusionError>",
+      "body": "{\n        Ok(self.at(self.check(a)?, self.check(b)?, self.check(c)?))\n    }",
+      "obligation": "Admit a then b then c at the public boundary and return the exact u64 coefficient."
+    },
+    "FusionTable::associativity_sum": {
+      "line": 252,
+      "signature": "fn associativity_sum(&self, first: impl Fn(usize) -> (u64, u64)) -> Option<u128>",
+      "body": "{\n        (0..self.rank).try_fold(0u128, |acc, e| {\n            let (x, y) = first(e);\n            acc.checked_add(u128::from(x).checked_mul(u128::from(y))?)\n        })\n    }",
+      "obligation": "Private bounded-r loop: convert both u64 factors to u128, checked-multiply and checked-add. Individual products fit u128; aggregate overflow refuses rather than wraps."
+    },
+    "FusionTable::unique_dual": {
+      "line": 259,
+      "signature": "fn unique_dual(&self, a: usize) -> Result<usize, usize>",
+      "body": "{\n        let mut found = None;\n        for b in 0..self.rank {\n            let multiplicity = self.at(a, b, 0);\n            if multiplicity > 0 {\n                if found.is_some() || multiplicity != 1 {\n                    return Err(a);\n                }\n                found = Some(b);\n            }\n        }\n        found.ok_or(a)\n    }",
+      "obligation": "For fixed bounded a, find the unique b with nonzero unit coefficient, requiring coefficient exactly one. Reject a on multiple hits, coefficient>1 or no hit."
+    },
+    "FusionTable::dual_labels": {
+      "line": 273,
+      "signature": "fn dual_labels(&self) -> Result<Vec<usize>, usize>",
+      "body": "{\n        let mut dual = Vec::with_capacity(self.rank);\n        for a in 0..self.rank {\n            dual.push(self.unique_dual(a)?);\n        }\n        for a in 0..self.rank {\n            let back = dual.get(dual.get(a).copied().unwrap_or(a)).copied();\n            if back != Some(a) {\n                return Err(a);\n            }\n        }\n        Ok(dual)\n    }",
+      "obligation": "Collect candidate duals in a order, then require dual(dual(a))=a for every a. All collected labels are below rank. Return the first offending a."
+    },
+    "FusionTable::first_unit_defect": {
+      "line": 287,
+      "signature": "fn first_unit_defect(&self) -> Option<RingDefect>",
+      "body": "{\n        (0..self.rank)\n            .find(|&label| {\n                (0..self.rank).any(|c| {\n                    let expected = u64::from(c == label);\n                    self.at(0, label, c) != expected || self.at(label, 0, c) != expected\n                })\n            })\n            .map(|label| RingDefect::Unit { label })\n    }",
+      "obligation": "Check both left and right unit-zero laws against delta(c,label), scanning labels then c; report the first bad label."
+    },
+    "FusionTable::first_commutativity_defect": {
+      "line": 298,
+      "signature": "fn first_commutativity_defect(&self) -> Option<RingDefect>",
+      "body": "{\n        (0..self.rank)\n            .flat_map(|left| (left + 1..self.rank).map(move |right| (left, right)))\n            .find(|&(left, right)| {\n                (0..self.rank).any(|c| self.at(left, right, c) != self.at(right, left, c))\n            })\n            .map(|(left, right)| RingDefect::Commutativity { left, right })\n    }",
+      "obligation": "Scan left<right in order and report the first pair with any unequal outcome coefficient. This optional test is not imposed by FusionRing::try_new."
+    },
+    "FusionTable::associativity_defect_at": {
+      "line": 307,
+      "signature": "fn associativity_defect_at(\n        &self,\n        a: usize,\n        b: usize,\n        c: usize,\n        d: usize,\n    ) -> Option<RingDefect>",
+      "body": "{\n        let left = self.associativity_sum(|e| (self.at(a, b, e), self.at(e, c, d)));\n        let right = self.associativity_sum(|f| (self.at(b, c, f), self.at(a, f, d)));\n        match (left, right) {\n            (Some(left), Some(right)) if left != right => Some(RingDefect::Associativity {\n                labels: (a, b, c),\n                outcome: d,\n                left,\n                right,\n            }),\n            (Some(_), Some(_)) => None,\n            _ => Some(RingDefect::Overflow { labels: (a, b, c) }),\n        }\n    }",
+      "obligation": "At one bounded (a,b,c,d), compute both exact checked-u128 convolution sums. Return the two actual unequal values or an Overflow diagnostic; return None only for two successful equal sums."
+    },
+    "FusionTable::associativity_defect_for_pair": {
+      "line": 328,
+      "signature": "fn associativity_defect_for_pair(&self, a: usize, b: usize) -> Option<RingDefect>",
+      "body": "{\n        for c in 0..self.rank {\n            for d in 0..self.rank {\n                if let Some(defect) = self.associativity_defect_at(a, b, c, d) {\n                    return Some(defect);\n                }\n            }\n        }\n        None\n    }",
+      "obligation": "For fixed a,b, scan c then d ascending and preserve the first exact mismatch/overflow witness."
+    },
+    "FusionTable::first_associativity_defect": {
+      "line": 339,
+      "signature": "fn first_associativity_defect(&self) -> Option<RingDefect>",
+      "body": "{\n        for a in 0..self.rank {\n            for b in 0..self.rank {\n                if let Some(defect) = self.associativity_defect_for_pair(a, b) {\n                    return Some(defect);\n                }\n            }\n        }\n        None\n    }",
+      "obligation": "Scan a then b and delegate c,d; helper factoring preserves the full original lexicographic witness order."
+    },
+    "FusionTable::first_duality_defect": {
+      "line": 350,
+      "signature": "fn first_duality_defect(&self) -> Option<RingDefect>",
+      "body": "{\n        self.dual_labels()\n            .err()\n            .map(|label| RingDefect::Duality { label })\n    }",
+      "obligation": "Map the first failed dual candidate/involution to a Duality defect without changing the label."
+    },
+    "FusionTable::reciprocity_defect_for_pair": {
+      "line": 356,
+      "signature": "fn reciprocity_defect_for_pair(&self, dual: &[usize], a: usize, b: usize) -> Option<usize>",
+      "body": "{\n        let a_star = dual.get(a).copied().unwrap_or(a);\n        let b_star = dual.get(b).copied().unwrap_or(b);\n        (0..self.rank).find(|&c| {\n            let here = self.at(a, b, c);\n            here != self.at(a_star, c, b) || here != self.at(c, b_star, a)\n        })\n    }",
+      "obligation": "Private in-range candidate-dual entries, with missing entries falling back to their original labels: find first c violating either Frobenius coefficient equality. Production passes the complete admitted dual list."
+    },
+    "FusionTable::first_reciprocity_defect": {
+      "line": 365,
+      "signature": "fn first_reciprocity_defect(&self, dual: &[usize]) -> Option<RingDefect>",
+      "body": "{\n        for a in 0..self.rank {\n            for b in 0..self.rank {\n                if let Some(c) = self.reciprocity_defect_for_pair(dual, a, b) {\n                    return Some(RingDefect::Reciprocity { labels: (a, b, c) });\n                }\n            }\n        }\n        None\n    }",
+      "obligation": "Scan a,b ascending and report the first c reciprocity witness. Internal caller establishes bounded candidate dual entries."
+    },
+    "FusionTable::first_defect": {
+      "line": 376,
+      "signature": "pub fn first_defect(&self) -> Option<RingDefect>",
+      "body": "{\n        self.first_unit_defect()\n            .or_else(|| self.first_commutativity_defect())\n            .or_else(|| self.first_noncommutative_remainder())\n    }",
+      "obligation": "Check unit, optional commutativity, then associativity/overflow, duality and reciprocity in that exact priority order."
+    },
+    "FusionTable::first_defect_allowing_noncommutative": {
+      "line": 382,
+      "signature": "pub fn first_defect_allowing_noncommutative(&self) -> Option<RingDefect>",
+      "body": "{\n        self.first_unit_defect()\n            .or_else(|| self.first_noncommutative_remainder())\n    }",
+      "obligation": "Check unit and all remaining based-ring laws without requiring commutativity. Noncommutative finite group rings are intentionally admitted."
+    },
+    "FusionTable::first_noncommutative_remainder": {
+      "line": 387,
+      "signature": "fn first_noncommutative_remainder(&self) -> Option<RingDefect>",
+      "body": "{\n        self.first_associativity_defect()\n            .or_else(|| self.first_duality_defect())\n            .or_else(|| {\n                let dual = self.dual_labels().ok()?;\n                self.first_reciprocity_defect(&dual)\n            })\n    }",
+      "obligation": "Check associativity/overflow first, duality next, then reciprocity with recomputed admitted duals. No failed law yields a successful certificate."
+    },
+    "FusionTable::validate": {
+      "line": 396,
+      "signature": "pub fn validate(&self) -> Result<FusionRing, FusionError>",
+      "body": "{\n        FusionRing::try_new(self.clone())\n    }",
+      "obligation": "Clone this borrowed raw table into the owned validated-ring constructor. The owned table copy is required by the returned Ring API; failure leaves the borrowed input unchanged."
+    },
+    "FusionTable::charge_counts": {
+      "line": 400,
+      "signature": "pub fn charge_counts(&self, label: usize, copies: usize) -> Result<Vec<BigUint>, FusionError>",
+      "body": "{\n        let label = self.check(label)?;\n        if copies > MAX_FUSION_WORD {\n            return Err(FusionError::Budget {\n                what: \"fusion word length\",\n                requested: copies as u128,\n                limit: MAX_FUSION_WORD as u128,\n            });\n        }\n        self.admit_path_work(std::iter::repeat(label).take(copies))?;\n        Ok(self.path_counts(std::iter::repeat(label).take(copies)))\n    }",
+      "obligation": "Admit label first, then copies<=16384, then conservative scalar-bit work. Only then compute exact right-fusion counts from the unit via the repeated label, including zero copies."
+    },
+    "FusionTable::charge_counts_u64": {
+      "line": 413,
+      "signature": "pub fn charge_counts_u64(&self, label: usize, copies: usize) -> Result<Vec<u64>, FusionError>",
+      "body": "{\n        self.charge_counts(label, copies)?\n            .iter()\n            .map(|count| {\n                count.to_u64().ok_or(FusionError::Overflow {\n                    context: \"narrowing a fusion-path count to u64\",\n                })\n            })\n            .collect()\n    }",
+      "obligation": "Compute the same admitted exact counts, then checked-narrow every entry. Refuse any count outside u64 and discard partial converted output."
+    },
+    "FusionTable::unit_counts": {
+      "line": 424,
+      "signature": "fn unit_counts(&self) -> Vec<BigUint>",
+      "body": "{\n        (0..self.rank)\n            .map(|c| {\n                if c == 0 {\n                    BigUint::one()\n                } else {\n                    BigUint::zero()\n                }\n            })\n            .collect()\n    }",
+      "obligation": "Create exactly rank BigUint counts with one in slot zero and zeros elsewhere; this is the empty-word state."
+    },
+    "FusionTable::path_growth": {
+      "line": 436,
+      "signature": "fn path_growth(&self, w: usize) -> u32",
+      "body": "{\n        let max_sum = (0..self.rank)\n            .map(|a| {\n                (0..self.rank)\n                    .map(|c| u128::from(self.at(a, w, c)))\n                    .sum::<u128>()\n            })\n            .max()\n            .unwrap_or(0);\n        if max_sum <= 1 {\n            0\n        } else {\n            128 - (max_sum - 1).leading_zeros()\n        }\n    }",
+      "obligation": "For one admitted label compute D=max_a sum_c N(a,w,c) in u128. Return zero for D<=1, otherwise ceil(log2 D) using leading zeros of D-1. D<=32*(2^64-1)<2^69."
+    },
+    "FusionTable::admit_path_work": {
+      "line": 452,
+      "signature": "fn admit_path_work(&self, labels: impl Iterator<Item = usize>) -> Result<(), FusionError>",
+      "body": "{\n        let mut growths = [None; MAX_RANK];\n        let (mut bits, mut work) = (1u128, 0u128);\n        let cells = (self.rank * self.rank) as u128;\n        for w in labels {\n            work += cells * (bits + 64);\n            if work > MAX_FUSION_PATH_WORK {\n                return Err(FusionError::Budget {\n                    what: \"fusion path scalar-bit work\",\n                    requested: work,\n                    limit: MAX_FUSION_PATH_WORK,\n                });\n            }\n            let growth = *growths[w].get_or_insert_with(|| self.path_growth(w));\n            bits += u128::from(growth);\n        }\n        Ok(())\n    }",
+      "obligation": "Private bounded-length, prevalidated labels only. Keep a fixed stack cache of label growths. Charge r squared*(prefix_bits+64) per step, reject at the first cumulative charge>2^32, and advance prefix_bits by that label growth. Equality is admitted. This conservative scalar-bit envelope is not a CPU-cycle or heap-byte bound."
+    },
+    "FusionTable::step_into": {
+      "line": 471,
+      "signature": "fn step_into(&self, counts: &[BigUint], w: usize, next: &mut [BigUint])",
+      "body": "{\n        for value in next.iter_mut() {\n            value.set_zero();\n        }\n        for (a, count) in counts.iter().take(self.rank).enumerate() {\n            if count.is_zero() {\n                continue;\n            }\n            for (c, value) in next.iter_mut().enumerate() {\n                let multiplicity = self.at(a, w, c);\n                if multiplicity != 0 {\n                    *value += count * multiplicity;\n                }\n            }\n        }\n    }",
+      "obligation": "Private rank-length disjoint count/output buffers and admitted w: clear the output, skip zero counts and zero coefficients, and sum count[a]*N(a,w,c) exactly using scalar-u64 multiplication. No coefficient BigUint copies or output-vector allocation occurs here."
+    },
+    "FusionTable::path_counts": {
+      "line": 488,
+      "signature": "fn path_counts(&self, labels: impl Iterator<Item = usize>) -> Vec<BigUint>",
+      "body": "{\n        let mut counts = self.unit_counts();\n        let mut next = Vec::new();\n        for w in labels {\n            if next.is_empty() {\n                next = vec![BigUint::zero(); self.rank];\n            }\n            self.step_into(&counts, w, &mut next);\n            std::mem::swap(&mut counts, &mut next);\n        }\n        counts\n    }",
+      "obligation": "Private previously admitted iterator: start at the unit, allocate the second rank-length buffer only if a step exists, clear/fill then swap buffers. Preserve right-multiplication word order; return owned final counts without cloning."
+    },
+    "FusionTable::ising": {
+      "line": 501,
+      "signature": "pub fn ising() -> Self",
+      "body": "{\n        let n = [\n            [[1, 0, 0], [0, 1, 0], [0, 0, 1]],\n            [[0, 1, 0], [1, 0, 1], [0, 1, 0]],\n            [[0, 0, 1], [0, 1, 0], [1, 0, 0]],\n        ];\n        let flat = flatten_multiplicities(&n);\n        Self {\n            rank: 3,\n            names: [\"1\", \"sigma\", \"psi\"].map(String::from).to_vec(),\n            n: flat,\n        }\n    }",
+      "obligation": "Return the literal rank-three, 27-entry Ising tensor and three fixed names. Literal dimensions satisfy the raw-table representation invariant; validated-ring construction is separate."
+    },
+    "FusionRing::try_new": {
+      "line": 523,
+      "signature": "pub fn try_new(table: FusionTable) -> Result<Self, FusionError>",
+      "body": "{\n        if let Some(defect) = table.first_defect_allowing_noncommutative() {\n            return Err(FusionError::Ring(defect));\n        }\n        let dual = table\n            .dual_labels()\n            .map_err(|label| FusionError::Ring(RingDefect::Duality { label }))?;\n        Ok(Self { table, dual })\n    }",
+      "obligation": "Own a raw shaped table, reject its first noncommutative-allowing law/overflow defect, then store its admitted involutive dual list privately. Success certifies a bounded based ring, not categorical realizability."
+    },
+    "FusionRing::rank": {
+      "line": 533,
+      "signature": "pub fn rank(&self) -> usize",
+      "body": "{\n        self.table.rank\n    }",
+      "obligation": "Return the certified carrier rank."
+    },
+    "FusionRing::names": {
+      "line": 537,
+      "signature": "pub fn names(&self) -> &[String]",
+      "body": "{\n        &self.table.names\n    }",
+      "obligation": "Borrow its owned label-name metadata."
+    },
+    "FusionRing::unit": {
+      "line": 541,
+      "signature": "pub fn unit(&self) -> usize",
+      "body": "{\n        0\n    }",
+      "obligation": "Return the designated numeric unit label zero."
+    },
+    "FusionRing::table": {
+      "line": 545,
+      "signature": "pub fn table(&self) -> &FusionTable",
+      "body": "{\n        &self.table\n    }",
+      "obligation": "Borrow the raw table read-only; callers cannot mutate the certified representation."
+    },
+    "FusionRing::dual": {
+      "line": 549,
+      "signature": "pub fn dual(&self, a: usize) -> Result<usize, FusionError>",
+      "body": "{\n        self.table.check(a)?;\n        self.dual.get(a).copied().ok_or(FusionError::Label {\n            label: a,\n            rank: self.table.rank,\n        })\n    }",
+      "obligation": "Admit the public label and return its stored in-range dual; preserve typed defensive missing-entry failure."
+    },
+    "FusionRing::multiplicity": {
+      "line": 557,
+      "signature": "pub fn multiplicity(&self, a: usize, b: usize, c: usize) -> Result<u64, FusionError>",
+      "body": "{\n        self.table.multiplicity(a, b, c)\n    }",
+      "obligation": "Delegate the three-label admission and exact coefficient access."
+    },
+    "FusionRing::n": {
+      "line": 561,
+      "signature": "pub(crate) fn n(&self, a: usize, b: usize, c: usize) -> u64",
+      "body": "{\n        self.table.at(a, b, c)\n    }",
+      "obligation": "Crate-only bounded-label coefficient access for validated consumer loops. This fast path does not admit arbitrary raw labels; consumers must establish all three bounds."
+    },
+    "FusionRing::fuse": {
+      "line": 565,
+      "signature": "pub fn fuse(&self, a: usize, b: usize) -> Result<Vec<usize>, FusionError>",
+      "body": "{\n        self.table.check(a)?;\n        self.table.check(b)?;\n        Ok((0..self.table.rank)\n            .filter(|&c| self.table.at(a, b, c) > 0)\n            .collect())\n    }",
+      "obligation": "Admit a then b and return each c with positive coefficient, once in ascending order. This is support, not an expanded multiplicity list."
+    },
+    "FusionRing::is_commutative": {
+      "line": 573,
+      "signature": "pub fn is_commutative(&self) -> bool",
+      "body": "{\n        self.table.first_commutativity_defect().is_none()\n    }",
+      "obligation": "Report whether every tensor pair commutes, without changing the noncommutative Ring type invariant."
+    },
+    "FusionRing::is_multiplicity_free": {
+      "line": 577,
+      "signature": "pub fn is_multiplicity_free(&self) -> bool",
+      "body": "{\n        self.table.n.iter().all(|&m| m <= 1)\n    }",
+      "obligation": "Return true exactly when every nonnegative coefficient is at most one."
+    },
+    "FusionRing::is_pointed": {
+      "line": 581,
+      "signature": "pub fn is_pointed(&self) -> bool",
+      "body": "{\n        (0..self.rank()).all(|a| {\n            (0..self.rank()).all(|b| {\n                (0..self.rank()).try_fold(0u64, |acc, c| acc.checked_add(self.table.at(a, b, c)))\n                    == Some(1)\n            })\n        })\n    }",
+      "obligation": "Return true exactly when every product has total coefficient one. checked-u64 row-sum overflow makes the result false, never a spurious one."
+    },
+    "FusionRing::fusion_paths": {
+      "line": 590,
+      "signature": "pub fn fusion_paths(&self, word: &[usize], target: usize) -> Result<BigUint, FusionError>",
+      "body": "{\n        let counts = self.fusion_path_counts(word)?;\n        self.table.check(target)?;\n        Ok(counts.into_iter().nth(target).unwrap_or_else(BigUint::zero))\n    }",
+      "obligation": "Compute the admitted word counts first, then admit target, preserving word-error-before-target priority. Move the selected BigUint out of the owned count vector without cloning. Invalid target may follow bounded valid-word computation."
+    },
+    "FusionRing::fusion_path_counts": {
+      "line": 596,
+      "signature": "pub fn fusion_path_counts(&self, word: &[usize]) -> Result<Vec<BigUint>, FusionError>",
+      "body": "{\n        if word.len() > MAX_FUSION_WORD {\n            return Err(FusionError::Budget {\n                what: \"fusion word length\",\n                requested: word.len() as u128,\n                limit: MAX_FUSION_WORD as u128,\n            });\n        }\n        for &w in word {\n            self.table.check(w)?;\n        }\n        self.table.admit_path_work(word.iter().copied())?;\n        Ok(self.table.path_counts(word.iter().copied()))\n    }",
+      "obligation": "Reject word length>16384 before inspecting labels; validate every label before work admission and BigUint allocation; then compute the exact counts with two reusable buffers."
+    },
+    "FusionRing::fusion_matrix": {
+      "line": 611,
+      "signature": "pub fn fusion_matrix(&self, a: usize) -> Result<Vec<Vec<BigInt>>, FusionError>",
+      "body": "{\n        self.table.check(a)?;\n        Ok((0..self.rank())\n            .map(|b| {\n                (0..self.rank())\n                    .map(|c| BigInt::from(self.table.at(a, b, c)))\n                    .collect()\n            })\n            .collect())\n    }",
+      "obligation": "Admit a, then return integer matrix rows b/columns c with entries N(a,b,c); no truncating scalar representation."
+    },
+    "FusionRing::rational_fusion_matrix": {
+      "line": 622,
+      "signature": "fn rational_fusion_matrix(\n        &self,\n        a: usize,\n    ) -> Result<BasicMatrix<omega_number_theory::rational::Rational>, FusionError>",
+      "body": "{\n        self.table.check(a)?;\n        BasicMatrix::try_from_fn_with_limit(\n            self.rank(),\n            self.rank(),\n            MAX_RANK * MAX_RANK,\n            |b, c| {\n                omega_number_theory::rational::Rational::from_integer(BigInt::from(\n                    self.table.at(a, b, c),\n                ))\n            },\n        )\n        .map_err(FusionError::from)\n    }",
+      "obligation": "Admit a before allocation; construct the same row-major entries directly as exact rationals through a bounded flat BasicMatrix builder. Avoid a temporary integer matrix and nested conversion vectors."
+    },
+    "FusionRing::integral_coefficients": {
+      "line": 640,
+      "signature": "fn integral_coefficients(\n        values: Vec<omega_number_theory::rational::Rational>,\n    ) -> Result<Vec<BigInt>, FusionError>",
+      "body": "{\n        values\n            .into_iter()\n            .map(|q| {\n                if q.is_integer() {\n                    Ok(q.to_integer())\n                } else {\n                    Err(FusionError::Polynomial(\n                        \"characteristic polynomial coefficient is not integral\",\n                    ))\n                }\n            })\n            .collect()\n    }",
+      "obligation": "Require each provider rational coefficient to be integral before conversion to BigInt; reject an unexpected fractional coefficient with a typed Polynomial error instead of truncating it."
+    },
+    "FusionRing::characteristic_polynomial": {
+      "line": 657,
+      "signature": "pub fn characteristic_polynomial(&self, a: usize) -> Result<Vec<BigInt>, FusionError>",
+      "body": "{\n        Self::integral_coefficients(characteristic_polynomial::characteristic_polynomial(\n            &self.rational_fusion_matrix(a)?,\n        )?)\n    }",
+      "obligation": "Build the exact integral fusion matrix in rational representation, obtain its monic characteristic polynomial from the pinned provider, and pass all coefficients through the integrality gate. Coefficients are returned constant-first."
+    },
+    "FusionRing::frobenius_perron_dimension": {
+      "line": 663,
+      "signature": "pub fn frobenius_perron_dimension(&self, a: usize) -> Result<RealAlgebraic, FusionError>",
+      "body": "{\n        largest_real_root(&self.characteristic_polynomial(a)?).map_err(FusionError::from)\n    }",
+      "obligation": "Return the provider-certified largest real root of the integral nonnegative fusion matrix characteristic polynomial, or propagate its explicit algebraic budget/domain error. Perron-Frobenius identifies this root as the FP dimension; success is not promised beyond provider budgets."
+    },
+    "FusionRing::global_dimension_squared": {
+      "line": 667,
+      "signature": "pub fn global_dimension_squared(&self) -> Result<RealAlgebraic, FusionError>",
+      "body": "{\n        let r = self.rank();\n        let mut total = matrix::zeros::<omega_number_theory::rational::Rational>(r, r)?;\n        for a in 0..r {\n            let a_star = self.dual(a)?;\n            let left = self.rational_fusion_matrix(a)?;\n            let right = self.rational_fusion_matrix(a_star)?;\n            total = matrix::add(&total, &matrix::multiply(&left, &right)?)?;\n        }\n        largest_real_root(&Self::integral_coefficients(\n            characteristic_polynomial::characteristic_polynomial(&total)?,\n        )?)\n        .map_err(FusionError::from)\n    }",
+      "obligation": "Form the exact ordered sum over a of N_a*N_dual(a), obtain its checked integral characteristic polynomial, and return its largest real root or provider error. The based-ring positive character identifies it with sum of squared FP dimensions; no fusion category or physical authority follows."
+    },
+    "FusionRing::verlinde_defects": {
+      "line": 682,
+      "signature": "pub fn verlinde_defects<K: FusionScalar>(\n        &self,\n        s_tilde: &BasicMatrix<K>,\n        d_squared: &K,\n    ) -> Result<Vec<[usize; 3]>, FusionError>",
+      "body": "{\n        let r = self.rank();\n        if s_tilde.shape() != (r, r) {\n            return Err(FusionError::Shape {\n                operation: \"Verlinde check\",\n                left: s_tilde.shape(),\n                right: (r, r),\n            });\n        }\n        let d_inverse =\n            omega_number_theory::scalar::inverse(d_squared).map_err(FusionError::from)?;\n        let mut first_row_inverse = Vec::with_capacity(r);\n        for x in 0..r {\n            first_row_inverse.push(\n                omega_number_theory::scalar::inverse(s_tilde.get_ref(0, x)?)\n                    .map_err(FusionError::from)?,\n            );\n        }\n        let mut defects = Vec::new();\n        for a in 0..r {\n            for b in 0..r {\n                self.collect_verlinde_pair(\n                    s_tilde,\n                    &first_row_inverse,\n                    &d_inverse,\n                    a,\n                    b,\n                    &mut defects,\n                )?;\n            }\n        }\n        Ok(defects)\n    }",
+      "obligation": "For a lawful exact FusionScalar with compatible integer embedding/conjugation, reject wrong S shape before inversions, then invert d_squared and each first-row entry in order. Scan a,b,c lexicographically, collecting precisely unequal field identities; do not claim that S is itself modular/unitary."
+    },
+    "FusionRing::verlinde_value": {
+      "line": 720,
+      "signature": "fn verlinde_value<K: FusionScalar>(\n        &self,\n        s_tilde: &BasicMatrix<K>,\n        weights: &[K],\n        d_inverse: &K,\n        a: usize,\n        b: usize,\n        c: usize,\n    ) -> Result<K, FusionError>",
+      "body": "{\n        let mut total = K::zero();\n        for (x, weight) in weights.iter().enumerate() {\n            let term = s_tilde\n                .get_ref(a, x)?\n                .mul(s_tilde.get_ref(b, x)?)\n                .mul(&s_tilde.get_ref(c, x)?.conjugate())\n                .mul(weight);\n            total = total.add(&term);\n        }\n        Ok(total.mul(d_inverse))\n    }",
+      "obligation": "For one admitted triple and rank-length weights, sum in x order S[a,x]*S[b,x]*conjugate(S[c,x])/S[0,x], then multiply by d_squared inverse. Preserve typed matrix errors; field operations are the declared lawful-scalar TCB."
+    },
+    "FusionRing::collect_verlinde_pair": {
+      "line": 741,
+      "signature": "fn collect_verlinde_pair<K: FusionScalar>(\n        &self,\n        s_tilde: &BasicMatrix<K>,\n        weights: &[K],\n        d_inverse: &K,\n        a: usize,\n        b: usize,\n        defects: &mut Vec<[usize; 3]>,\n    ) -> Result<(), FusionError>",
+      "body": "{\n        for c in 0..self.rank() {\n            let value = self.verlinde_value(s_tilde, weights, d_inverse, a, b, c)?;\n            let expected = omega_number_theory::scalar::from_i64::<K>(\n                i64::try_from(self.table.at(a, b, c)).map_err(|_| FusionError::Overflow {\n                    context: \"embedding a fusion coefficient\",\n                })?,\n            );\n            if value != expected {\n                defects.push([a, b, c]);\n            }\n        }\n        Ok(())\n    }",
+      "obligation": "Scan c in order, compute the formula value, then checked-convert the u64 coefficient to i64 for field embedding. On overflow return the exact embedding error and expose no partial defects; otherwise append each mismatch."
+    },
+    "FusionRing::z_n": {
+      "line": 764,
+      "signature": "pub fn z_n(n: usize) -> Result<Self, FusionError>",
+      "body": "{\n        Self::pointed(&[n], None)\n    }",
+      "obligation": "Construct the admitted cyclic pointed ring for n=2..32; zero/one or excessive n refuse through group admission before naming. The trivial group is available through empty moduli."
+    },
+    "FusionRing::pointed": {
+      "line": 768,
+      "signature": "pub fn pointed(moduli: &[usize], names: Option<Vec<String>>) -> Result<Self, FusionError>",
+      "body": "{\n        let group = AbelianGroup::new(moduli)?;\n        let order = group.order();\n        let mut n = vec![0u64; order * order * order];\n        for a in 0..order {\n            for b in 0..order {\n                let c = group.add(a, b)?;\n                if let Some(slot) = n.get_mut((a * order + b) * order + c) {\n                    *slot = 1;\n                }\n            }\n        }\n        let names = names.unwrap_or_else(|| (0..order).map(|k| k.to_string()).collect());\n        Self::try_new(FusionTable::with_names(order, names, n)?)\n    }",
+      "obligation": "Admit the mixed-radix abelian group, allocate its bounded tensor and fill one product outcome using allocation-free group addition. Default or caller-supplied names are checked by the table constructor; validate all based-ring laws before return."
+    },
+    "FusionRing::ising": {
+      "line": 784,
+      "signature": "pub fn ising() -> Result<Self, FusionError>",
+      "body": "{\n        Self::try_new(FusionTable::ising())\n    }",
+      "obligation": "Validate the literal Ising table through the ordinary certified constructor."
+    },
+    "FusionRing::fibonacci": {
+      "line": 788,
+      "signature": "pub fn fibonacci() -> Result<Self, FusionError>",
+      "body": "{\n        let n = [[[1, 0], [0, 1]], [[0, 1], [1, 1]]];\n        let names = [\"1\", \"tau\"].map(String::from).to_vec();\n        let flat = flatten_multiplicities(&n);\n        Self::try_new(FusionTable::with_names(2, names, flat)?)\n    }",
+      "obligation": "Construct and validate the literal rank-two tensor with tau squared=1+tau and the two metadata names. No approximate golden ratio is used."
+    },
+    "FusionRing::semion": {
+      "line": 795,
+      "signature": "pub fn semion() -> Result<Self, FusionError>",
+      "body": "{\n        Self::pointed(&[2], Some([\"1\", \"s\"].map(String::from).to_vec()))\n    }",
+      "obligation": "Return the named pointed Z2 fusion ring; braiding/spin data are outside this file."
+    },
+    "FusionRing::toric_code": {
+      "line": 799,
+      "signature": "pub fn toric_code() -> Result<Self, FusionError>",
+      "body": "{\n        Self::pointed(\n            &[2, 2],\n            Some([\"1\", \"e\", \"m\", \"eps\"].map(String::from).to_vec()),\n        )\n    }",
+      "obligation": "Return the named pointed Z2-by-Z2 fusion ring only."
+    },
+    "FusionRing::three_fermion": {
+      "line": 806,
+      "signature": "pub fn three_fermion() -> Result<Self, FusionError>",
+      "body": "{\n        Self::pointed(\n            &[2, 2],\n            Some([\"1\", \"f1\", \"f2\", \"f3\"].map(String::from).to_vec()),\n        )\n    }",
+      "obligation": "Return the same Z2-by-Z2 fusion multiplicities with different metadata names; no fermion statistics or braiding is certified here."
+    },
+    "FusionRing::su2_level": {
+      "line": 813,
+      "signature": "pub fn su2_level(k: usize) -> Result<Self, FusionError>",
+      "body": "{\n        let rank = k.checked_add(1).ok_or(FusionError::Overflow {\n            context: \"sizing an SU(2) fusion ring\",\n        })?;\n        if k == 0 || rank > MAX_RANK {\n            return Err(FusionError::RankOutOfRange {\n                rank,\n                max: MAX_RANK,\n            });\n        }\n        let mut n = vec![0u64; rank * rank * rank];\n        for i in 0..rank {\n            for j in 0..rank {\n                Self::fill_su2_product(&mut n, rank, k, i, j);\n            }\n        }\n        let names = (0..rank).map(|i| format!(\"j={i}/2\")).collect();\n        Self::try_new(FusionTable::with_names(rank, names, n)?)\n    }",
+      "obligation": "checked_add k+1 first, reject k=0 or rank>32 before allocation, then fill all bounded SU2 triangle/parity products, attach names and validate the complete based ring. Admitted levels are 1..31, with typed Overflow at usize::MAX."
+    },
+    "FusionRing::fill_su2_product": {
+      "line": 833,
+      "signature": "fn fill_su2_product(n: &mut [u64], rank: usize, k: usize, i: usize, j: usize)",
+      "body": "{\n        let low = i.abs_diff(j);\n        let high = (i + j).min((2 * k) - (i + j));\n        for l in low..=high {\n            if (i + j + l) % 2 == 0 {\n                if let Some(slot) = n.get_mut((i * rank + j) * rank + l) {\n                    *slot = 1;\n                }\n            }\n        }\n    }",
+      "obligation": "Private admitted k/rank/i/j: set exactly labels from abs(i-j) to min(i+j,2k-i-j) of even i+j+l parity. i+j<=2k makes subtraction exact; bounded labels make flattened slots valid."
+    },
+    "FusionRing::rep_s3": {
+      "line": 845,
+      "signature": "pub fn rep_s3() -> Result<Self, FusionError>",
+      "body": "{\n        let n = [\n            [[1, 0, 0], [0, 1, 0], [0, 0, 1]],\n            [[0, 1, 0], [1, 0, 0], [0, 0, 1]],\n            [[0, 0, 1], [0, 0, 1], [1, 1, 1]],\n        ];\n        let flat = flatten_multiplicities(&n);\n        Self::try_new(FusionTable::with_names(\n            3,\n            [\"1\", \"sgn\", \"std\"].map(String::from).to_vec(),\n            flat,\n        )?)\n    }",
+      "obligation": "Construct and validate the fixed representation-ring tensor with unit, sign and standard labels; this is the commutative representation ring, distinct from the noncommutative S3 group-ring challenge."
+    }
+  },
+  "review_status": "Complete explicit source invariant, failure, consumer and cost review; no automatic grade from replay counts.",
+  "failure_paths": {
+    "module::admit_rank": "Admit exactly 1..=32 before constructor-owned allocation; reject zero/excessive ranks with both actual rank and maximum.",
+    "module::flatten_multiplicities": "Private bounded-R caller: reserve exactly R cubed entries and preserve row-major plane/row/column order without vector growth. Public array construction admits R first; catalog calls use fixed R=2 or 3.",
+    "AbelianGroup::new": "Consume a borrowed factor list. Require each factor>=2, checked-multiply its prefix order, then require prefix order<=32 before copying moduli. Empty factors give the trivial order-one group. Report the first invalid factor, product overflow or excessive prefix order.",
+    "AbelianGroup::moduli": "Borrow the private, admitted factor list without mutation.",
+    "AbelianGroup::order": "Return its exact private product, at least one and at most 32.",
+    "AbelianGroup::check_label": "Accept precisely labels below order, including the empty-product case; reject equality/above before coordinate arithmetic.",
+    "AbelianGroup::digits": "Admit the label then repeatedly divide/remainder by each positive modulus, producing least-significant-factor-first digits. Final remainder is zero and every digit is within its factor.",
+    "AbelianGroup::label": "Check exact digit length before checking each digit bound. Encode the weighted sum with prefix-product strides; all prefixes and the final label fit below order<=32.",
+    "AbelianGroup::add": "Admit a then b, stream their admitted residues into the same mixed-radix encoding, and perform componentwise modular addition without allocating digit vectors.",
+    "AbelianGroup::negate": "Admit the label and stream modular negatives into the encoding, using (m-digit)%m so zero remains zero, with no heap allocation.",
+    "FusionTable::new": "Admit rank before generating default names, then delegate shape/name validation. Default name strings label indices; they are metadata, not mathematical identifiers.",
+    "FusionTable::with_names": "Admit rank, then exactly rank cubed coefficients, then exactly rank names. Own the shaped nonnegative-u64 tensor and arbitrary strings privately; this raw table constructor does not assert fusion laws or uniqueness/nonemptiness of name strings.",
+    "FusionTable::from_array": "Admit const R before flattening the caller-owned array. Use the exact-capacity row-major helper, then the ordinary constructor.",
+    "FusionTable::rank": "Return the immutable admitted tensor rank.",
+    "FusionTable::names": "Return shared read-only metadata; numerical labels determine all algebra.",
+    "FusionTable::check": "Admit label<rank; return the exact label or a typed Label error.",
+    "FusionTable::at": "Private bounded-label lookup computes (a*r+b)*r+c. Production callers prove a,b,c<r; flattened index<r cubed<=32768. The zero get fallback is defensive, not validation of arbitrary oversized indices.",
+    "FusionTable::multiplicity": "Admit a then b then c at the public boundary and return the exact u64 coefficient.",
+    "FusionTable::associativity_sum": "Private bounded-r loop: convert both u64 factors to u128, checked-multiply and checked-add. Individual products fit u128; aggregate overflow refuses rather than wraps.",
+    "FusionTable::unique_dual": "For fixed bounded a, find the unique b with nonzero unit coefficient, requiring coefficient exactly one. Reject a on multiple hits, coefficient>1 or no hit.",
+    "FusionTable::dual_labels": "Collect candidate duals in a order, then require dual(dual(a))=a for every a. All collected labels are below rank. Return the first offending a.",
+    "FusionTable::first_unit_defect": "Check both left and right unit-zero laws against delta(c,label), scanning labels then c; report the first bad label.",
+    "FusionTable::first_commutativity_defect": "Scan left<right in order and report the first pair with any unequal outcome coefficient. This optional test is not imposed by FusionRing::try_new.",
+    "FusionTable::associativity_defect_at": "At one bounded (a,b,c,d), compute both exact checked-u128 convolution sums. Return the two actual unequal values or an Overflow diagnostic; return None only for two successful equal sums.",
+    "FusionTable::associativity_defect_for_pair": "For fixed a,b, scan c then d ascending and preserve the first exact mismatch/overflow witness.",
+    "FusionTable::first_associativity_defect": "Scan a then b and delegate c,d; helper factoring preserves the full original lexicographic witness order.",
+    "FusionTable::first_duality_defect": "Map the first failed dual candidate/involution to a Duality defect without changing the label.",
+    "FusionTable::reciprocity_defect_for_pair": "Private in-range candidate-dual entries, with missing entries falling back to their original labels: find first c violating either Frobenius coefficient equality. Production passes the complete admitted dual list.",
+    "FusionTable::first_reciprocity_defect": "Scan a,b ascending and report the first c reciprocity witness. Internal caller establishes bounded candidate dual entries.",
+    "FusionTable::first_defect": "Check unit, optional commutativity, then associativity/overflow, duality and reciprocity in that exact priority order.",
+    "FusionTable::first_defect_allowing_noncommutative": "Check unit and all remaining based-ring laws without requiring commutativity. Noncommutative finite group rings are intentionally admitted.",
+    "FusionTable::first_noncommutative_remainder": "Check associativity/overflow first, duality next, then reciprocity with recomputed admitted duals. No failed law yields a successful certificate.",
+    "FusionTable::validate": "Clone this borrowed raw table into the owned validated-ring constructor. The owned table copy is required by the returned Ring API; failure leaves the borrowed input unchanged.",
+    "FusionTable::charge_counts": "Admit label first, then copies<=16384, then conservative scalar-bit work. Only then compute exact right-fusion counts from the unit via the repeated label, including zero copies.",
+    "FusionTable::charge_counts_u64": "Compute the same admitted exact counts, then checked-narrow every entry. Refuse any count outside u64 and discard partial converted output.",
+    "FusionTable::unit_counts": "Create exactly rank BigUint counts with one in slot zero and zeros elsewhere; this is the empty-word state.",
+    "FusionTable::path_growth": "For one admitted label compute D=max_a sum_c N(a,w,c) in u128. Return zero for D<=1, otherwise ceil(log2 D) using leading zeros of D-1. D<=32*(2^64-1)<2^69.",
+    "FusionTable::admit_path_work": "Private bounded-length, prevalidated labels only. Keep a fixed stack cache of label growths. Charge r squared*(prefix_bits+64) per step, reject at the first cumulative charge>2^32, and advance prefix_bits by that label growth. Equality is admitted. This conservative scalar-bit envelope is not a CPU-cycle or heap-byte bound.",
+    "FusionTable::step_into": "Private rank-length disjoint count/output buffers and admitted w: clear the output, skip zero counts and zero coefficients, and sum count[a]*N(a,w,c) exactly using scalar-u64 multiplication. No coefficient BigUint copies or output-vector allocation occurs here.",
+    "FusionTable::path_counts": "Private previously admitted iterator: start at the unit, allocate the second rank-length buffer only if a step exists, clear/fill then swap buffers. Preserve right-multiplication word order; return owned final counts without cloning.",
+    "FusionTable::ising": "Return the literal rank-three, 27-entry Ising tensor and three fixed names. Literal dimensions satisfy the raw-table representation invariant; validated-ring construction is separate.",
+    "FusionRing::try_new": "Own a raw shaped table, reject its first noncommutative-allowing law/overflow defect, then store its admitted involutive dual list privately. Success certifies a bounded based ring, not categorical realizability.",
+    "FusionRing::rank": "Return the certified carrier rank.",
+    "FusionRing::names": "Borrow its owned label-name metadata.",
+    "FusionRing::unit": "Return the designated numeric unit label zero.",
+    "FusionRing::table": "Borrow the raw table read-only; callers cannot mutate the certified representation.",
+    "FusionRing::dual": "Admit the public label and return its stored in-range dual; preserve typed defensive missing-entry failure.",
+    "FusionRing::multiplicity": "Delegate the three-label admission and exact coefficient access.",
+    "FusionRing::n": "Crate-only bounded-label coefficient access for validated consumer loops. This fast path does not admit arbitrary raw labels; consumers must establish all three bounds.",
+    "FusionRing::fuse": "Admit a then b and return each c with positive coefficient, once in ascending order. This is support, not an expanded multiplicity list.",
+    "FusionRing::is_commutative": "Report whether every tensor pair commutes, without changing the noncommutative Ring type invariant.",
+    "FusionRing::is_multiplicity_free": "Return true exactly when every nonnegative coefficient is at most one.",
+    "FusionRing::is_pointed": "Return true exactly when every product has total coefficient one. checked-u64 row-sum overflow makes the result false, never a spurious one.",
+    "FusionRing::fusion_paths": "Compute the admitted word counts first, then admit target, preserving word-error-before-target priority. Move the selected BigUint out of the owned count vector without cloning. Invalid target may follow bounded valid-word computation.",
+    "FusionRing::fusion_path_counts": "Reject word length>16384 before inspecting labels; validate every label before work admission and BigUint allocation; then compute the exact counts with two reusable buffers.",
+    "FusionRing::fusion_matrix": "Admit a, then return integer matrix rows b/columns c with entries N(a,b,c); no truncating scalar representation.",
+    "FusionRing::rational_fusion_matrix": "Admit a before allocation; construct the same row-major entries directly as exact rationals through a bounded flat BasicMatrix builder. Avoid a temporary integer matrix and nested conversion vectors.",
+    "FusionRing::integral_coefficients": "Require each provider rational coefficient to be integral before conversion to BigInt; reject an unexpected fractional coefficient with a typed Polynomial error instead of truncating it.",
+    "FusionRing::characteristic_polynomial": "Build the exact integral fusion matrix in rational representation, obtain its monic characteristic polynomial from the pinned provider, and pass all coefficients through the integrality gate. Coefficients are returned constant-first.",
+    "FusionRing::frobenius_perron_dimension": "Return the provider-certified largest real root of the integral nonnegative fusion matrix characteristic polynomial, or propagate its explicit algebraic budget/domain error. Perron-Frobenius identifies this root as the FP dimension; success is not promised beyond provider budgets.",
+    "FusionRing::global_dimension_squared": "Form the exact ordered sum over a of N_a*N_dual(a), obtain its checked integral characteristic polynomial, and return its largest real root or provider error. The based-ring positive character identifies it with sum of squared FP dimensions; no fusion category or physical authority follows.",
+    "FusionRing::verlinde_defects": "For a lawful exact FusionScalar with compatible integer embedding/conjugation, reject wrong S shape before inversions, then invert d_squared and each first-row entry in order. Scan a,b,c lexicographically, collecting precisely unequal field identities; do not claim that S is itself modular/unitary.",
+    "FusionRing::verlinde_value": "For one admitted triple and rank-length weights, sum in x order S[a,x]*S[b,x]*conjugate(S[c,x])/S[0,x], then multiply by d_squared inverse. Preserve typed matrix errors; field operations are the declared lawful-scalar TCB.",
+    "FusionRing::collect_verlinde_pair": "Scan c in order, compute the formula value, then checked-convert the u64 coefficient to i64 for field embedding. On overflow return the exact embedding error and expose no partial defects; otherwise append each mismatch.",
+    "FusionRing::z_n": "Construct the admitted cyclic pointed ring for n=2..32; zero/one or excessive n refuse through group admission before naming. The trivial group is available through empty moduli.",
+    "FusionRing::pointed": "Admit the mixed-radix abelian group, allocate its bounded tensor and fill one product outcome using allocation-free group addition. Default or caller-supplied names are checked by the table constructor; validate all based-ring laws before return.",
+    "FusionRing::ising": "Validate the literal Ising table through the ordinary certified constructor.",
+    "FusionRing::fibonacci": "Construct and validate the literal rank-two tensor with tau squared=1+tau and the two metadata names. No approximate golden ratio is used.",
+    "FusionRing::semion": "Return the named pointed Z2 fusion ring; braiding/spin data are outside this file.",
+    "FusionRing::toric_code": "Return the named pointed Z2-by-Z2 fusion ring only.",
+    "FusionRing::three_fermion": "Return the same Z2-by-Z2 fusion multiplicities with different metadata names; no fermion statistics or braiding is certified here.",
+    "FusionRing::su2_level": "checked_add k+1 first, reject k=0 or rank>32 before allocation, then fill all bounded SU2 triangle/parity products, attach names and validate the complete based ring. Admitted levels are 1..31, with typed Overflow at usize::MAX.",
+    "FusionRing::fill_su2_product": "Private admitted k/rank/i/j: set exactly labels from abs(i-j) to min(i+j,2k-i-j) of even i+j+l parity. i+j<=2k makes subtraction exact; bounded labels make flattened slots valid.",
+    "FusionRing::rep_s3": "Construct and validate the fixed representation-ring tensor with unit, sign and standard labels; this is the commutative representation ring, distinct from the noncommutative S3 group-ring challenge."
+  },
+  "invariant_argument": [
+    "Carrier and storage invariant: every raw table has 1<=rank<=32, exactly rank cubed nonnegative-u64 entries and rank arbitrary name strings. Names are metadata only. Unit is numeric label zero. All table/ring/group representation fields are private with shared views and owned clones, so safe public code cannot forge or mutate a certified carrier. Literal Ising data separately have rank 3, 27 entries and three names.",
+    "Group invariant: each factor is at least two; the checked prefix product stays <=32 before moduli are copied, so an admitted factor list has length<=5 and every arithmetic prefix fits usize on the compiled 64-bit target (also 32-bit). Empty moduli give order one. Division/remainder decodes digits; the prefix weighted sum encodes them and is always below the next prefix product. This proves round-trip, modular addition and negation. Direct streaming operations remove digit-vector allocations; digit-vector APIs still return their necessary owned outputs.",
+    "Coefficient lookup invariant: admitted a,b,c<r give flattened index (a*r+b)*r+c<r cubed<=32768. Every public label method checks its arguments before lookup; crate-only n and private helpers have explicit bounded-label preconditions. Law loops, admitted duals, generated group products, vector shapes and prevalidated words establish those bounds internally. A get fallback is not advertised as safe validation of arbitrary usize indices.",
+    "Law admission invariant: raw shaping alone asserts no fusion laws. The checker tests both unit laws, optional commutativity, all associativity coefficients, unique unit-pair duals with involution, then both reciprocity equalities. All loops are finite and scans preserve a,b,c,d lexicographic priority. u64 products fit u128 (kernel bound); checked sums either are exact or refuse. No wrapped result can certify a law. try_new intentionally uses the noncommutative path, so a successful Ring carries exactly a bounded unital based-ring invariant rather than commutativity or categorical realizability.",
+    "Closure of the declared based-ring structure: nonnegative coefficients extend bilinearly to the free integer module, unit/associativity hold on basis elements and hence all elements, and the unit coefficient supplies the standard basis pairing. Reciprocity plus dual involution gives N(a,b,c)=N(b_star,a_star,c_star), so the basis involution is anti-multiplicative and L_a transpose=L_a_star. The source law gates discharge these hypotheses; no realization by associators or braidings is assumed.",
+    "Path invariant: the empty word has one path at unit zero. At each word label w, next[c]=sum_a counts[a]*N(a,w,c), which counts the disjoint choices of previous endpoint and each multiplicity channel. This is right-fusion order, independently tested on a noncommutative S3 group ring. The kernel proves the exact finite matrix-product and concatenation form of this recurrence. All counts use BigUint; zeros are skipped without changing the sum, and two disjoint rank-length buffers are cleared then swapped. The second vector is allocated only when needed, and selected target counts are moved, not cloned.",
+    "Work invariant: for each admitted w, D_w=max_a sum_c N(a,w,c)<2^69 is computed exactly in u128. path_growth is zero for D<=1 and otherwise ceil(log2 D) from leading zeros of D-1. If the current total path mass has at most prefix_bits bits, then after this step it has at most prefix_bits+growth bits. Each intermediate output sum is at most total_input_mass*(2^64-1), so charging r squared*(prefix_bits+64) covers the declared scalar-bit envelope. The source admits the first prefix at equality to 2^32 and refuses the first greater charge before BigUint work. A stack cache computes each label growth once. Preflight is O(r cubed+word length) scalar metadata work, outside this deliberately abstract bit-work charge.",
+    "Failure/size invariant: repeated-label counting checks label, then copies<=16384, then bit work. Mixed words check length, then all labels, then bit work before count-vector allocation. Private iterators are finite copies of that same admitted immutable sequence. prefix_bits<=1+69*16384 and all preflight work arithmetic fits u128. Late invalid labels now refuse before prefix arithmetic. Oversized-word and coefficient-growth work refusals are typed Budget values; they intentionally narrow formerly impractical requests. They are not CPU-cycle, byte-precise heap or OS-memory guarantees.",
+    "Narrowing invariant: u64 path outputs are produced only by checked conversion after the exact count is computed. Rational spectral coefficients pass is_integer before to_integer; an unexpected fractional provider coefficient is a typed Polynomial error. Generic Verlinde expected coefficients are embedded only after u64-to-i64 admission, otherwise the entire local defect list is discarded with Overflow. No float, rounding, saturation or silent quotient truncation appears in admitted paths.",
+    "Matrix/spectral invariant: fusion_matrix(a)[b,c]=N(a,b,c), and the rational matrix builder lifts these same integers directly into one bounded flat buffer. The checked characteristic polynomial is monic and constant-first. The kernel proves characteristic-polynomial compatibility with Int-to-Rat embedding. Exact algebraic-root computation uses the pinned provider limits (degree 64, coefficient bits 4096, refinement steps 16384) and may return their typed errors even for an otherwise admitted ring. Successful results are certified rational/quadratic/isolated-root carriers, not floating approximations. The FP identification is justified by the separately recorded finite spectral argument, not by pretending the Rust or Perron-Frobenius theorem was extracted into Lean.",
+    "Verlinde invariant: for lawful exact FusionScalar operations, compatible integer/rational embedding and conjugation, the method checks the r-by-r shape first, then d_squared inverse, then the first-row inverses. It evaluates sum_x S[a,x]*S[b,x]*conjugate(S[c,x])/S[0,x]/d_squared in the original order and compares to the admitted coefficient in that field. It reports all mismatches lexicographically; an empty result proves these finite field identities only, not unitarity/nondegeneracy of S or existence of a modular category. Exactness/lawfulness and operation costs of caller-defined scalar implementations are explicit TCB assumptions, not runtime properties conferred by an open marker trait.",
+    "Catalog invariant: pointed tables use the actual admitted abelian group addition; Fibonacci, Ising and S3 representation tables are explicit finite tensors passed through ordinary validation. Semion/toric/three-fermion names refer to fusion multiplicities only, with no spin/braiding claim. SU2 accepts exactly k=1..31 after checked k+1; its admitted i,j<=k imply i+j<=2k, and triangle/parity filling is exact with bounded row-major indices. Constructor rank, shape and name errors remain ordered and constructor-owned allocation follows rank admission.",
+    "Lifecycle/cost invariant: every Result failure drops local work and returns no partial certified object, count vector, spectral coefficient vector or defect list. Borrowed inputs are not written by this module; effects of arbitrary scalar implementations belong to their declared TCB. Cloning a borrowed table into a returned owned ring is required by the API. Law validation uses O(r fifth) bounded u128 operations; group operations are O(number of factors); preflight uses O(r cubed+L); admitted DP uses two O(r)-value buffers and at most the declared scalar-bit envelope. Spectral matrix/characteristic/root methods use bounded matrix dimensions and pinned provider budgets; generic Verlinde uses O(r fourth) scalar operations plus input-field bit costs. No allocation for digit intermediates, coefficient BigUint copies, per-step count vectors, temporary integer-to-rational matrices, target-count clones or repeated flat-table growth remains. All 74 bodies meet measured maxima 10/9/3."
+  ],
+  "consumer_review": [
+    "Exact search finds based-ring use in fusion_category, braided, modular, catalog and SU2 helpers. Their coefficient loops use carrier ranks or their own admitted symbol/path labels; crate-only n retains an explicit bounded-index precondition. These support source bytes are frozen in actual package copies and the complete canonical suites compile/replay the current compositions. No grade for these other modules is inherited.",
+    "Public root re-export is the local tfqm_fusion_categories package, as declared by the repository Cargo.toml/src/lib.rs. Group constructors, exact field/root providers and scalar protocols are included in dependency content custody. Whole-workspace success and cross-repository origin attestation are not claimed.",
+    "Independent controls cover all 6561 rank-two tensors over coefficients 0,1,2, 81 isolated Ising coefficient changes, explicit ordered S3 permutation composition, enumerated fusion paths, group codec boundaries, Leibniz determinant polynomial expansion, exact spectral examples, real toric and complex cyclic Fourier/Verlinde identities, seven SU2 levels by triangle inequalities, integer conversion failures and exact resource thresholds. The final 29-fault campaign kills every designated fault with zero in all five other outcomes."
+  ],
+  "assurance_limits": [
+    "AuthorityEffect: None. This file delivers bounded based rings and exact algorithms/checks, not associators, categorical realizability, braiding/spin statistics, a classification theorem or physical authority.",
+    "Lean proves the listed arithmetic/matrix/admission facts. The complete Rust refinement, allocator behavior and finite PF interpretation are explicit source arguments; the latter uses the cited primary mathematical result and is not represented as a new kernel theorem.",
+    "Trust includes Rust/compiler, standard allocation, num_bigint/num_rational, BasicMatrix/exact-field implementations and exact algebraic-root isolation. Spectral provider budgets can refuse. Generic scalar lawfulness, compatible embedding/conjugation, and its arithmetic bit costs are a caller/domain assumption, not a sealed security guarantee.",
+    "The 2^32 scalar-bit envelope is a conservative cost model with fixed rank/word caps, not measured CPU time or heap bytes; custom field operations and OS memory exhaustion are not controlled by it. Refusals of large-growth path requests are intentional new admission behavior.",
+    "Crate-only n and private helpers require their documented label/shape/iterator preconditions; public entry points establish them. No arbitrary internal misuse or unsafe client mutation is covered.",
+    "Native scope is actual full fusion packages and both canonical crate roots, with all support sources content-bound. No main-workspace validation or origin/authority attestation is inferred. Historical passing intermediate sources and the rejected first matrix model remain distinct, without relabeling."
+  ],
+  "proof_correspondence": {
+    "advance_matrix": "The exact right-fusion recurrence is a finite Nat vector-matrix product.",
+    "matrix_word_product": "Ordered DP is the actual matrix product of word transitions, not pointwise function multiplication.",
+    "empty_word": "Empty input preserves the unit-state vector.",
+    "word_concatenation": "Sequential word processing composes the admitted prefix state correctly.",
+    "total_mass": "Summing endpoints equals a sum of input counts times output row sums.",
+    "mass_bound": "A maximum row sum bounds total mass growth after one transition.",
+    "power_growth_bound": "The source ceil-log2 bound supplies a power-of-two mass envelope.",
+    "coefficient_square_bound": "Every u64 coefficient product fits u128; aggregate addition is separately checked.",
+    "rank_row_bound": "The row sum of at most 32 u64 coefficients fits below 2^69.",
+    "mixed_radix_digit": "Admitted digit extraction recovers its residue in a prefix encoding.",
+    "integer_charpoly_embedding": "Actual integer-matrix characteristic polynomials commute with rational embedding.",
+    "charge_monotone": "Nonnegative step charges cannot reduce prior work.",
+    "charge_acceptance": "The source strict greater-than refusal admits exactly the closed budget interval.",
+    "prefix_failure_stays": "Once a prefix exceeds budget no later positive work can repair it."
+  },
+  "spectral_argument": {
+    "reference": {
+      "title": "Etingof, Nikshych and Ostrik, On fusion categories, Annals of Mathematics 162 (2005), Section 8",
+      "url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v162-n2-p01.pdf",
+      "locations": [
+        "Theorem 8.1",
+        "Theorem 8.2",
+        "Proposition 8.5"
+      ],
+      "scope": "Finite nonnegative-matrix eigenvalue and unital based-ring positive-character facts; no authority effect or categorical realization is imported."
+    },
+    "argument": "The checked tensor is a unital based ring. Its nonnegative multiplication matrices have a common strictly positive eigenvector with FP eigenvalues d_a; transpose duality gives d_a=d_a_star. Thus sum_a L_a L_a_star has that positive eigenvector with eigenvalue sum_a d_a squared. The positive-vector clause of the Perron-Frobenius theorem identifies this with its largest nonnegative, hence largest real, eigenvalue. This establishes the D-squared convention used here; it does not identify spherical categorical dimensions or construct a category."
+  },
+  "metrics": {
+    "receipt": {
+      "path": "evidence/quality/category_homology/20261020T022450Z-metrics/receipt.json",
+      "sha256": "ee5857448baba4aa1e35579397e89928686a52cb43b8fa69aa5175692cc64386"
+    },
+    "functions": 74,
+    "max_ccn": 10,
+    "max_cognitive": 9,
+    "max_nesting": 3
+  },
+  "evidence": [
+    {
+      "path": "evidence/quality/six_module/20261020T030131Z-fusion-fusion_ring/summary.json",
+      "sha256": "37b9d74d12963dc64dd02479075f1b9207aa45cf4d1819e2df039ab8233369f8"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T030131Z-fusion-fusion_ring/support_sources.json",
+      "sha256": "aec185f80d096bf92e34ade3dc0d0b87ded305d61849b33f9eaced6ed8ccab67"
+    },
+    {
+      "path": "evidence/quality/six_module/20261020T030025Z-fusion-audit/receipt.json",
+      "sha256": "b625fdeaa1729e93857fb98f2597bb691d8fc5c7fc53c98af65440446a6bab67"
+    },
+    {
+      "path": "evidence/quality/category_homology/20261020T021854Z-fusion-ring-model-proof/receipt.json",
+      "sha256": "aec7ad6a1be3cd2e6dcde6f054428777e62c7e62699c06c82252673b333b8f30"
+    },
+    {
+      "path": "evidence/quality/category_homology/20261020T013747Z-fusion-admission-proof/receipt.json",
+      "sha256": "7f8f7cfb78034273a278df1eb220406c5c838a03bff84f1710bc0301c9b4122e"
+    }
+  ],
+  "provider_refresh": "Scalar exponent normalization changed with 18 detected scalar faults and eight clean arithmetic model declarations. This unchanged based-ring source is replayed with all 29 ring faults and both canonical fusion roots against current provider bytes; the prior review/evidence remains archived in checkpoint-010/previous."
+}

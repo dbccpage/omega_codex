@@ -1,0 +1,390 @@
+{
+  "AuthorityEffect": "None",
+  "artifact": "lean4/GaugeBlackHoleRegularityObstructions.lean",
+  "assurance": "Current score recorded by score_scope_contracts.py record; grades are the assessor's, checked against SCORING.md by review.",
+  "contract": {
+    "artifact": {
+      "language": "Lean 4",
+      "path": "lean4/GaugeBlackHoleRegularityObstructions.lean",
+      "sha256": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39"
+    },
+    "authority_effect": "None",
+    "boundaries": [
+      "Thirty-three declarations: normalized oscillatory expansion and exact printed-table arithmetic; an entropy bound for arbitrary nonnegative real probabilities and its existing entropy interface; area/count asymptotic mismatch; proposed Page-function arithmetic; tensor-count obstruction; reused product-state/partial-trace witnesses; erasure Kraus identities and noninjectivity; actual differentiable zeta rescaling, kernel-dependent scale shift and divergent unconstrained zero-mode integral; conditional vacuum equation of state. Physical states, operators, cosmology and evaporation dynamics remain supplied hypotheses or open constructions.",
+      "Checkpoint engineering assessment is limited to this source. Full manuscript formalization, final semantic coverage and production qualification remain open."
+    ],
+    "contract_id": "gauge_black_hole_regularity_obstructions",
+    "evidence": [
+      {
+        "path": "lean4/GaugeBlackHoleRegularityObstructions.lean",
+        "sha256": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39"
+      },
+      {
+        "path": "education/complete_and_unified_gauge_theory_with_gravity/black_hole_regularity_lean_receipt.json",
+        "sha256": "e4f60bb475e06c4c4edf1a07b9c8ca37fe93a306ca67537178ae4193fb9f02b8"
+      },
+      {
+        "path": "lean4/EntropyDichotomy.lean",
+        "sha256": "6bc9bc70f4328a35208832f5754cbffb2ac646cd8323d16d5dc0647b75f7f96c"
+      },
+      {
+        "path": "lean4/NoSignalling.lean",
+        "sha256": "8ed77c83d7025f24c76b0e38bd24d7eaa86f5a6569ef414a0321bad6efb182b2"
+      },
+      {
+        "path": "education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json",
+        "sha256": "07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05"
+      }
+    ],
+    "operations": {
+      "area_level_relation": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.area_level_relation",
+      "claimed_area_leading_ratio": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.claimed_area_leading_ratio",
+      "entropy_term_upper": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.entropy_term_upper",
+      "erase_not_injective": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.erase_not_injective",
+      "erase_two_distinct_pure_inputs": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.erase_two_distinct_pure_inputs",
+      "erasure_Kraus_completeness": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.erasure_Kraus_completeness",
+      "existing_entropy_bound": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.existing_entropy_bound",
+      "expansion_normalization": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.expansion_normalization",
+      "finite_entropy_bound": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.finite_entropy_bound",
+      "logarithmic_count_sublinear": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.logarithmic_count_sublinear",
+      "logdet_scale_shift": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.logdet_scale_shift",
+      "nonzero_kernel_scale_dependence": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.nonzero_kernel_scale_dependence",
+      "oscillation_at_zero": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.oscillation_at_zero",
+      "oscillation_derivative": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.oscillation_derivative",
+      "oscillation_positive": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.oscillation_positive",
+      "printed_density_fractions_normalized": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.printed_density_fractions_normalized",
+      "productProjector_idempotent": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.productProjector_idempotent",
+      "productProjector_marginal": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.productProjector_marginal",
+      "productProjector_normalized": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.productProjector_normalized",
+      "product_spectrum_entropy_zero": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.product_spectrum_entropy_zero",
+      "product_state_not_proposed_Page": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.product_state_not_proposed_Page",
+      "proposedPage_endpoints": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.proposedPage_endpoints",
+      "proposedPage_odd_two_peaks": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.proposedPage_odd_two_peaks",
+      "proposedPage_reflection": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.proposedPage_reflection",
+      "quoted_Hubble_combined_variance_ratios": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.quoted_Hubble_combined_variance_ratios",
+      "quoted_Hubble_intervals_disjoint": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.quoted_Hubble_intervals_disjoint",
+      "scaledZeta_derivative": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.scaledZeta_derivative",
+      "table_normalization_counterexample": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.table_normalization_counterexample",
+      "tensor_count_exceeds_initial": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.tensor_count_exceeds_initial",
+      "unconstrained_zero_mode_integral_diverges": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.unconstrained_zero_mode_integral_diverges",
+      "vacuum_equation_of_state": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.vacuum_equation_of_state",
+      "zero_density_ratio_not_minus_one": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.zero_density_ratio_not_minus_one",
+      "zero_kernel_scale_independence": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.zero_kernel_scale_independence"
+    },
+    "owned_invariants": [
+      "The listed declarations compile with only the displayed standard axioms.",
+      "No admitted proof is present.",
+      "The stated mathematical scope is not extended to unformalized differential geometry."
+    ],
+    "purpose": "Check concrete mathematical steps and obstructions in the manuscript expansion, black-hole entropy and regularity claims on pp.186-195.",
+    "role": "Lean 4 formal source module",
+    "schema_id": "tfqm.source-contract.v1",
+    "source_sha256": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39",
+    "subject": "lean4/GaugeBlackHoleRegularityObstructions.lean"
+  },
+  "contract_history": [
+    {
+      "bytes": 6595,
+      "original_paths": [],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GaugeBlackHoleRegularityObstructions.lean\",\n    \"sha256\": \"041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Thirty-three declarations: normalized oscillatory expansion and exact printed-table arithmetic; an entropy bound for arbitrary nonnegative real probabilities and its existing entropy interface; area/count asymptotic mismatch; proposed Page-function arithmetic; tensor-count obstruction; reused product-state/partial-trace witnesses; erasure Kraus identities and noninjectivity; actual differentiable zeta rescaling, kernel-dependent scale shift and divergent unconstrained zero-mode integral; conditional vacuum equation of state. Physical states, operators, cosmology and evaporation dynamics remain supplied hypotheses or open constructions.\",\n    \"Full engineering assessment and manuscript formalization remain incomplete.\"\n  ],\n  \"contract_id\": \"gauge_black_hole_regularity_obstructions\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/GaugeBlackHoleRegularityObstructions.lean\",\n      \"sha256\": \"041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/black_hole_regularity_lean_receipt.json\",\n      \"sha256\": \"e4f60bb475e06c4c4edf1a07b9c8ca37fe93a306ca67537178ae4193fb9f02b8\"\n    },\n    {\n      \"path\": \"lean4/EntropyDichotomy.lean\",\n      \"sha256\": \"6bc9bc70f4328a35208832f5754cbffb2ac646cd8323d16d5dc0647b75f7f96c\"\n    },\n    {\n      \"path\": \"lean4/NoSignalling.lean\",\n      \"sha256\": \"8ed77c83d7025f24c76b0e38bd24d7eaa86f5a6569ef414a0321bad6efb182b2\"\n    }\n  ],\n  \"operations\": {\n    \"area_level_relation\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.area_level_relation\",\n    \"claimed_area_leading_ratio\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.claimed_area_leading_ratio\",\n    \"entropy_term_upper\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.entropy_term_upper\",\n    \"erase_not_injective\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.erase_not_injective\",\n    \"erase_two_distinct_pure_inputs\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.erase_two_distinct_pure_inputs\",\n    \"erasure_Kraus_completeness\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.erasure_Kraus_completeness\",\n    \"existing_entropy_bound\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.existing_entropy_bound\",\n    \"expansion_normalization\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.expansion_normalization\",\n    \"finite_entropy_bound\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.finite_entropy_bound\",\n    \"logarithmic_count_sublinear\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.logarithmic_count_sublinear\",\n    \"logdet_scale_shift\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.logdet_scale_shift\",\n    \"nonzero_kernel_scale_dependence\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.nonzero_kernel_scale_dependence\",\n    \"oscillation_at_zero\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.oscillation_at_zero\",\n    \"oscillation_derivative\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.oscillation_derivative\",\n    \"oscillation_positive\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.oscillation_positive\",\n    \"printed_density_fractions_normalized\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.printed_density_fractions_normalized\",\n    \"productProjector_idempotent\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.productProjector_idempotent\",\n    \"productProjector_marginal\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.productProjector_marginal\",\n    \"productProjector_normalized\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.productProjector_normalized\",\n    \"product_spectrum_entropy_zero\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.product_spectrum_entropy_zero\",\n    \"product_state_not_proposed_Page\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.product_state_not_proposed_Page\",\n    \"proposedPage_endpoints\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.proposedPage_endpoints\",\n    \"proposedPage_odd_two_peaks\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.proposedPage_odd_two_peaks\",\n    \"proposedPage_reflection\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.proposedPage_reflection\",\n    \"quoted_Hubble_combined_variance_ratios\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.quoted_Hubble_combined_variance_ratios\",\n    \"quoted_Hubble_intervals_disjoint\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.quoted_Hubble_intervals_disjoint\",\n    \"scaledZeta_derivative\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.scaledZeta_derivative\",\n    \"table_normalization_counterexample\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.table_normalization_counterexample\",\n    \"tensor_count_exceeds_initial\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.tensor_count_exceeds_initial\",\n    \"unconstrained_zero_mode_integral_diverges\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.unconstrained_zero_mode_integral_diverges\",\n    \"vacuum_equation_of_state\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.vacuum_equation_of_state\",\n    \"zero_density_ratio_not_minus_one\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.zero_density_ratio_not_minus_one\",\n    \"zero_kernel_scale_independence\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.zero_kernel_scale_independence\"\n  },\n  \"owned_invariants\": [\n    \"The listed declarations compile with only the displayed standard axioms.\",\n    \"No admitted proof is present.\",\n    \"The stated mathematical scope is not extended to unformalized differential geometry.\"\n  ],\n  \"purpose\": \"Check concrete mathematical steps and obstructions in the manuscript expansion, black-hole entropy and regularity claims on pp.186-195.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39\",\n  \"subject\": \"lean4/GaugeBlackHoleRegularityObstructions.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GaugeBlackHoleRegularityObstructions.lean",
+          "sha256": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Thirty-three declarations: normalized oscillatory expansion and exact printed-table arithmetic; an entropy bound for arbitrary nonnegative real probabilities and its existing entropy interface; area/count asymptotic mismatch; proposed Page-function arithmetic; tensor-count obstruction; reused product-state/partial-trace witnesses; erasure Kraus identities and noninjectivity; actual differentiable zeta rescaling, kernel-dependent scale shift and divergent unconstrained zero-mode integral; conditional vacuum equation of state. Physical states, operators, cosmology and evaporation dynamics remain supplied hypotheses or open constructions.",
+          "Full engineering assessment and manuscript formalization remain incomplete."
+        ],
+        "contract_id": "gauge_black_hole_regularity_obstructions",
+        "evidence": [
+          {
+            "path": "lean4/GaugeBlackHoleRegularityObstructions.lean",
+            "sha256": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/black_hole_regularity_lean_receipt.json",
+            "sha256": "e4f60bb475e06c4c4edf1a07b9c8ca37fe93a306ca67537178ae4193fb9f02b8"
+          },
+          {
+            "path": "lean4/EntropyDichotomy.lean",
+            "sha256": "6bc9bc70f4328a35208832f5754cbffb2ac646cd8323d16d5dc0647b75f7f96c"
+          },
+          {
+            "path": "lean4/NoSignalling.lean",
+            "sha256": "8ed77c83d7025f24c76b0e38bd24d7eaa86f5a6569ef414a0321bad6efb182b2"
+          }
+        ],
+        "operations": {
+          "area_level_relation": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.area_level_relation",
+          "claimed_area_leading_ratio": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.claimed_area_leading_ratio",
+          "entropy_term_upper": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.entropy_term_upper",
+          "erase_not_injective": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.erase_not_injective",
+          "erase_two_distinct_pure_inputs": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.erase_two_distinct_pure_inputs",
+          "erasure_Kraus_completeness": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.erasure_Kraus_completeness",
+          "existing_entropy_bound": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.existing_entropy_bound",
+          "expansion_normalization": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.expansion_normalization",
+          "finite_entropy_bound": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.finite_entropy_bound",
+          "logarithmic_count_sublinear": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.logarithmic_count_sublinear",
+          "logdet_scale_shift": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.logdet_scale_shift",
+          "nonzero_kernel_scale_dependence": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.nonzero_kernel_scale_dependence",
+          "oscillation_at_zero": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.oscillation_at_zero",
+          "oscillation_derivative": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.oscillation_derivative",
+          "oscillation_positive": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.oscillation_positive",
+          "printed_density_fractions_normalized": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.printed_density_fractions_normalized",
+          "productProjector_idempotent": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.productProjector_idempotent",
+          "productProjector_marginal": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.productProjector_marginal",
+          "productProjector_normalized": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.productProjector_normalized",
+          "product_spectrum_entropy_zero": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.product_spectrum_entropy_zero",
+          "product_state_not_proposed_Page": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.product_state_not_proposed_Page",
+          "proposedPage_endpoints": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.proposedPage_endpoints",
+          "proposedPage_odd_two_peaks": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.proposedPage_odd_two_peaks",
+          "proposedPage_reflection": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.proposedPage_reflection",
+          "quoted_Hubble_combined_variance_ratios": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.quoted_Hubble_combined_variance_ratios",
+          "quoted_Hubble_intervals_disjoint": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.quoted_Hubble_intervals_disjoint",
+          "scaledZeta_derivative": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.scaledZeta_derivative",
+          "table_normalization_counterexample": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.table_normalization_counterexample",
+          "tensor_count_exceeds_initial": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.tensor_count_exceeds_initial",
+          "unconstrained_zero_mode_integral_diverges": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.unconstrained_zero_mode_integral_diverges",
+          "vacuum_equation_of_state": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.vacuum_equation_of_state",
+          "zero_density_ratio_not_minus_one": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.zero_density_ratio_not_minus_one",
+          "zero_kernel_scale_independence": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.zero_kernel_scale_independence"
+        },
+        "owned_invariants": [
+          "The listed declarations compile with only the displayed standard axioms.",
+          "No admitted proof is present.",
+          "The stated mathematical scope is not extended to unformalized differential geometry."
+        ],
+        "purpose": "Check concrete mathematical steps and obstructions in the manuscript expansion, black-hole entropy and regularity claims on pp.186-195.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39",
+        "subject": "lean4/GaugeBlackHoleRegularityObstructions.lean"
+      },
+      "sha256": "231de8702ffe798339644b52936dbb670f477ec94a23f40c319f5f854d5ce2b0"
+    },
+    {
+      "bytes": 6882,
+      "original_paths": [
+        "lean4/GaugeBlackHoleRegularityObstructions.contract.score.yaml#nielsen-checkpoint-20261114-GaugeBlackHoleRegularityObstructions"
+      ],
+      "raw_utf8": "{\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GaugeBlackHoleRegularityObstructions.lean\",\n    \"sha256\": \"041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39\"\n  },\n  \"authority_effect\": \"None\",\n  \"boundaries\": [\n    \"Thirty-three declarations: normalized oscillatory expansion and exact printed-table arithmetic; an entropy bound for arbitrary nonnegative real probabilities and its existing entropy interface; area/count asymptotic mismatch; proposed Page-function arithmetic; tensor-count obstruction; reused product-state/partial-trace witnesses; erasure Kraus identities and noninjectivity; actual differentiable zeta rescaling, kernel-dependent scale shift and divergent unconstrained zero-mode integral; conditional vacuum equation of state. Physical states, operators, cosmology and evaporation dynamics remain supplied hypotheses or open constructions.\",\n    \"Checkpoint engineering assessment is limited to this source. Full manuscript formalization, final semantic coverage and production qualification remain open.\"\n  ],\n  \"contract_id\": \"gauge_black_hole_regularity_obstructions\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/GaugeBlackHoleRegularityObstructions.lean\",\n      \"sha256\": \"041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/black_hole_regularity_lean_receipt.json\",\n      \"sha256\": \"e4f60bb475e06c4c4edf1a07b9c8ca37fe93a306ca67537178ae4193fb9f02b8\"\n    },\n    {\n      \"path\": \"lean4/EntropyDichotomy.lean\",\n      \"sha256\": \"6bc9bc70f4328a35208832f5754cbffb2ac646cd8323d16d5dc0647b75f7f96c\"\n    },\n    {\n      \"path\": \"lean4/NoSignalling.lean\",\n      \"sha256\": \"8ed77c83d7025f24c76b0e38bd24d7eaa86f5a6569ef414a0321bad6efb182b2\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json\",\n      \"sha256\": \"07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05\"\n    }\n  ],\n  \"operations\": {\n    \"area_level_relation\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.area_level_relation\",\n    \"claimed_area_leading_ratio\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.claimed_area_leading_ratio\",\n    \"entropy_term_upper\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.entropy_term_upper\",\n    \"erase_not_injective\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.erase_not_injective\",\n    \"erase_two_distinct_pure_inputs\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.erase_two_distinct_pure_inputs\",\n    \"erasure_Kraus_completeness\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.erasure_Kraus_completeness\",\n    \"existing_entropy_bound\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.existing_entropy_bound\",\n    \"expansion_normalization\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.expansion_normalization\",\n    \"finite_entropy_bound\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.finite_entropy_bound\",\n    \"logarithmic_count_sublinear\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.logarithmic_count_sublinear\",\n    \"logdet_scale_shift\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.logdet_scale_shift\",\n    \"nonzero_kernel_scale_dependence\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.nonzero_kernel_scale_dependence\",\n    \"oscillation_at_zero\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.oscillation_at_zero\",\n    \"oscillation_derivative\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.oscillation_derivative\",\n    \"oscillation_positive\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.oscillation_positive\",\n    \"printed_density_fractions_normalized\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.printed_density_fractions_normalized\",\n    \"productProjector_idempotent\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.productProjector_idempotent\",\n    \"productProjector_marginal\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.productProjector_marginal\",\n    \"productProjector_normalized\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.productProjector_normalized\",\n    \"product_spectrum_entropy_zero\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.product_spectrum_entropy_zero\",\n    \"product_state_not_proposed_Page\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.product_state_not_proposed_Page\",\n    \"proposedPage_endpoints\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.proposedPage_endpoints\",\n    \"proposedPage_odd_two_peaks\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.proposedPage_odd_two_peaks\",\n    \"proposedPage_reflection\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.proposedPage_reflection\",\n    \"quoted_Hubble_combined_variance_ratios\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.quoted_Hubble_combined_variance_ratios\",\n    \"quoted_Hubble_intervals_disjoint\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.quoted_Hubble_intervals_disjoint\",\n    \"scaledZeta_derivative\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.scaledZeta_derivative\",\n    \"table_normalization_counterexample\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.table_normalization_counterexample\",\n    \"tensor_count_exceeds_initial\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.tensor_count_exceeds_initial\",\n    \"unconstrained_zero_mode_integral_diverges\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.unconstrained_zero_mode_integral_diverges\",\n    \"vacuum_equation_of_state\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.vacuum_equation_of_state\",\n    \"zero_density_ratio_not_minus_one\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.zero_density_ratio_not_minus_one\",\n    \"zero_kernel_scale_independence\": \"Kernel-checked declaration GaugeBlackHoleRegularityObstructions.zero_kernel_scale_independence\"\n  },\n  \"owned_invariants\": [\n    \"The listed declarations compile with only the displayed standard axioms.\",\n    \"No admitted proof is present.\",\n    \"The stated mathematical scope is not extended to unformalized differential geometry.\"\n  ],\n  \"purpose\": \"Check concrete mathematical steps and obstructions in the manuscript expansion, black-hole entropy and regularity claims on pp.186-195.\",\n  \"role\": \"Lean 4 formal source module\",\n  \"schema_id\": \"tfqm.source-contract.v1\",\n  \"source_sha256\": \"041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39\",\n  \"subject\": \"lean4/GaugeBlackHoleRegularityObstructions.lean\"\n}\n",
+      "record": {
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GaugeBlackHoleRegularityObstructions.lean",
+          "sha256": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39"
+        },
+        "authority_effect": "None",
+        "boundaries": [
+          "Thirty-three declarations: normalized oscillatory expansion and exact printed-table arithmetic; an entropy bound for arbitrary nonnegative real probabilities and its existing entropy interface; area/count asymptotic mismatch; proposed Page-function arithmetic; tensor-count obstruction; reused product-state/partial-trace witnesses; erasure Kraus identities and noninjectivity; actual differentiable zeta rescaling, kernel-dependent scale shift and divergent unconstrained zero-mode integral; conditional vacuum equation of state. Physical states, operators, cosmology and evaporation dynamics remain supplied hypotheses or open constructions.",
+          "Checkpoint engineering assessment is limited to this source. Full manuscript formalization, final semantic coverage and production qualification remain open."
+        ],
+        "contract_id": "gauge_black_hole_regularity_obstructions",
+        "evidence": [
+          {
+            "path": "lean4/GaugeBlackHoleRegularityObstructions.lean",
+            "sha256": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/black_hole_regularity_lean_receipt.json",
+            "sha256": "e4f60bb475e06c4c4edf1a07b9c8ca37fe93a306ca67537178ae4193fb9f02b8"
+          },
+          {
+            "path": "lean4/EntropyDichotomy.lean",
+            "sha256": "6bc9bc70f4328a35208832f5754cbffb2ac646cd8323d16d5dc0647b75f7f96c"
+          },
+          {
+            "path": "lean4/NoSignalling.lean",
+            "sha256": "8ed77c83d7025f24c76b0e38bd24d7eaa86f5a6569ef414a0321bad6efb182b2"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json",
+            "sha256": "07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05"
+          }
+        ],
+        "operations": {
+          "area_level_relation": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.area_level_relation",
+          "claimed_area_leading_ratio": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.claimed_area_leading_ratio",
+          "entropy_term_upper": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.entropy_term_upper",
+          "erase_not_injective": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.erase_not_injective",
+          "erase_two_distinct_pure_inputs": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.erase_two_distinct_pure_inputs",
+          "erasure_Kraus_completeness": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.erasure_Kraus_completeness",
+          "existing_entropy_bound": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.existing_entropy_bound",
+          "expansion_normalization": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.expansion_normalization",
+          "finite_entropy_bound": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.finite_entropy_bound",
+          "logarithmic_count_sublinear": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.logarithmic_count_sublinear",
+          "logdet_scale_shift": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.logdet_scale_shift",
+          "nonzero_kernel_scale_dependence": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.nonzero_kernel_scale_dependence",
+          "oscillation_at_zero": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.oscillation_at_zero",
+          "oscillation_derivative": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.oscillation_derivative",
+          "oscillation_positive": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.oscillation_positive",
+          "printed_density_fractions_normalized": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.printed_density_fractions_normalized",
+          "productProjector_idempotent": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.productProjector_idempotent",
+          "productProjector_marginal": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.productProjector_marginal",
+          "productProjector_normalized": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.productProjector_normalized",
+          "product_spectrum_entropy_zero": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.product_spectrum_entropy_zero",
+          "product_state_not_proposed_Page": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.product_state_not_proposed_Page",
+          "proposedPage_endpoints": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.proposedPage_endpoints",
+          "proposedPage_odd_two_peaks": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.proposedPage_odd_two_peaks",
+          "proposedPage_reflection": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.proposedPage_reflection",
+          "quoted_Hubble_combined_variance_ratios": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.quoted_Hubble_combined_variance_ratios",
+          "quoted_Hubble_intervals_disjoint": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.quoted_Hubble_intervals_disjoint",
+          "scaledZeta_derivative": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.scaledZeta_derivative",
+          "table_normalization_counterexample": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.table_normalization_counterexample",
+          "tensor_count_exceeds_initial": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.tensor_count_exceeds_initial",
+          "unconstrained_zero_mode_integral_diverges": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.unconstrained_zero_mode_integral_diverges",
+          "vacuum_equation_of_state": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.vacuum_equation_of_state",
+          "zero_density_ratio_not_minus_one": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.zero_density_ratio_not_minus_one",
+          "zero_kernel_scale_independence": "Kernel-checked declaration GaugeBlackHoleRegularityObstructions.zero_kernel_scale_independence"
+        },
+        "owned_invariants": [
+          "The listed declarations compile with only the displayed standard axioms.",
+          "No admitted proof is present.",
+          "The stated mathematical scope is not extended to unformalized differential geometry."
+        ],
+        "purpose": "Check concrete mathematical steps and obstructions in the manuscript expansion, black-hole entropy and regularity claims on pp.186-195.",
+        "role": "Lean 4 formal source module",
+        "schema_id": "tfqm.source-contract.v1",
+        "source_sha256": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39",
+        "subject": "lean4/GaugeBlackHoleRegularityObstructions.lean"
+      },
+      "sha256": "28c384e7520d97b7d0b4a22af11e4776a78fb64b4847adf98d3648e7bfbedcbb"
+    }
+  ],
+  "current_contract": "28c384e7520d97b7d0b4a22af11e4776a78fb64b4847adf98d3648e7bfbedcbb",
+  "current_scoring": "55d1ba3ca5b0d0716caed58763e412c16df5cab260308c369ad61f633aba6b36",
+  "history_order": "Append order; earlier records preserved.",
+  "legacy_paths": {},
+  "schema_version": "tfqm.contract-score.v1",
+  "scoring_history": [
+    {
+      "bytes": 2260,
+      "original_paths": [],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GaugeBlackHoleRegularityObstructions.lean\",\n    \"sha256\": \"041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39\"\n  },\n  \"assessment_id\": \"black_hole_regularity_kernel_checks_incomplete\",\n  \"assessment_status\": \"incomplete_kernel_check_recorded\",\n  \"composite_grade\": null,\n  \"evaluation_timestamp\": \"2026-11-13T16:57:28.428976+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/GaugeBlackHoleRegularityObstructions.lean\",\n      \"sha256\": \"041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/black_hole_regularity_lean_receipt.json\",\n      \"sha256\": \"e4f60bb475e06c4c4edf1a07b9c8ca37fe93a306ca67537178ae4193fb9f02b8\"\n    },\n    {\n      \"path\": \"lean4/EntropyDichotomy.lean\",\n      \"sha256\": \"6bc9bc70f4328a35208832f5754cbffb2ac646cd8323d16d5dc0647b75f7f96c\"\n    },\n    {\n      \"path\": \"lean4/NoSignalling.lean\",\n      \"sha256\": \"8ed77c83d7025f24c76b0e38bd24d7eaa86f5a6569ef414a0321bad6efb182b2\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": null,\n    \"G2\": null,\n    \"G3\": null,\n    \"G4\": null,\n    \"G5\": null\n  },\n  \"grade_ceiling\": \"A+\",\n  \"is_complete\": false,\n  \"level\": \"L1\",\n  \"level_assessment\": \"provisional static lower bound only; no capability certification is claimed\",\n  \"limiting_reason\": \"Thirty-three kernel checks passed with only the permitted axioms. Two existing local implementations are reused and source-bound. Physical reductions, full claim mapping, empirical provenance and complete engineering assessment remain open.\",\n  \"profile\": \"Symbolic/Formal\",\n  \"profile_status\": \"preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification\",\n  \"required_for_completion\": [\n    \"G1 claim and provenance mapping\",\n    \"G2 semantic and numeric discipline review\",\n    \"G3 failure/trust-boundary review\",\n    \"G4 boundary-appropriate proof or test receipt\",\n    \"G5 language-appropriate structural and resource review\"\n  ],\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": null\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GaugeBlackHoleRegularityObstructions.lean",
+          "sha256": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39"
+        },
+        "assessment_id": "black_hole_regularity_kernel_checks_incomplete",
+        "assessment_status": "incomplete_kernel_check_recorded",
+        "composite_grade": null,
+        "evaluation_timestamp": "2026-11-13T16:57:28.428976+00:00",
+        "evidence": [
+          {
+            "path": "lean4/GaugeBlackHoleRegularityObstructions.lean",
+            "sha256": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/black_hole_regularity_lean_receipt.json",
+            "sha256": "e4f60bb475e06c4c4edf1a07b9c8ca37fe93a306ca67537178ae4193fb9f02b8"
+          },
+          {
+            "path": "lean4/EntropyDichotomy.lean",
+            "sha256": "6bc9bc70f4328a35208832f5754cbffb2ac646cd8323d16d5dc0647b75f7f96c"
+          },
+          {
+            "path": "lean4/NoSignalling.lean",
+            "sha256": "8ed77c83d7025f24c76b0e38bd24d7eaa86f5a6569ef414a0321bad6efb182b2"
+          }
+        ],
+        "gates": {
+          "G1": null,
+          "G2": null,
+          "G3": null,
+          "G4": null,
+          "G5": null
+        },
+        "grade_ceiling": "A+",
+        "is_complete": false,
+        "level": "L1",
+        "level_assessment": "provisional static lower bound only; no capability certification is claimed",
+        "limiting_reason": "Thirty-three kernel checks passed with only the permitted axioms. Two existing local implementations are reused and source-bound. Physical reductions, full claim mapping, empirical provenance and complete engineering assessment remain open.",
+        "profile": "Symbolic/Formal",
+        "profile_status": "preliminary static classification; Gate G2 remains unassessed and this is not a semantic profile certification",
+        "required_for_completion": [
+          "G1 claim and provenance mapping",
+          "G2 semantic and numeric discipline review",
+          "G3 failure/trust-boundary review",
+          "G4 boundary-appropriate proof or test receipt",
+          "G5 language-appropriate structural and resource review"
+        ],
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": null
+      },
+      "sha256": "2c9aeb3e4ce0d9fa66dcb1c2178338efb1c528b91afdb2d5d170ecf268621abc"
+    },
+    {
+      "bytes": 3248,
+      "original_paths": [
+        "lean4/GaugeBlackHoleRegularityObstructions.contract.score.yaml#nielsen-checkpoint-20261114-GaugeBlackHoleRegularityObstructions"
+      ],
+      "raw_utf8": "{\n  \"AuthorityEffect\": \"None\",\n  \"artifact\": {\n    \"language\": \"Lean 4\",\n    \"path\": \"lean4/GaugeBlackHoleRegularityObstructions.lean\",\n    \"sha256\": \"041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39\"\n  },\n  \"assessment_id\": \"nielsen-checkpoint-20261114-GaugeBlackHoleRegularityObstructions\",\n  \"basis\": {\n    \"G1\": \"Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.\",\n    \"G2\": \"Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.\",\n    \"G3\": \"Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.\",\n    \"G4\": \"All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.\",\n    \"G5\": \"Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed.\"\n  },\n  \"composite_grade\": \"D\",\n  \"evaluation_timestamp\": \"2026-11-14T05:27:10.886381+00:00\",\n  \"evidence\": [\n    {\n      \"path\": \"lean4/GaugeBlackHoleRegularityObstructions.lean\",\n      \"sha256\": \"041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json\",\n      \"sha256\": \"07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05\"\n    },\n    {\n      \"path\": \"education/complete_and_unified_gauge_theory_with_gravity/checkpoint_lean_validation.json\",\n      \"sha256\": \"2c1325a1b3f6f5d899d259cd14749ce4758c6529b55ec36f3de145842a2bda04\"\n    }\n  ],\n  \"gates\": {\n    \"G1\": \"C\",\n    \"G2\": \"C\",\n    \"G3\": \"C\",\n    \"G4\": \"D\",\n    \"G5\": \"C\"\n  },\n  \"grade_ceiling\": \"D\",\n  \"is_complete\": true,\n  \"level\": \"L3\",\n  \"level_basis\": \"Check concrete mathematical steps and obstructions in the manuscript expansion, black-hole entropy and regularity claims on pp.186-195. Bounded review support, not production architecture.\",\n  \"open_higher_grade_findings\": [\n    \"Levels describe bounded utility/research scope; no L4 production qualification is asserted.\",\n    \"These are engineering assessments of helper sources, not ratings of the paper or author.\",\n    \"A completed assessment means each gate was assessed; it does not mean the scientific review is complete.\"\n  ],\n  \"profile\": \"Symbolic/Formal\",\n  \"rubric\": {\n    \"path\": \"SCORING.md\",\n    \"sha256\": \"16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a\"\n  },\n  \"schema_version\": \"2.0.0\",\n  \"score_token\": \"L3D\"\n}\n",
+      "record": {
+        "AuthorityEffect": "None",
+        "artifact": {
+          "language": "Lean 4",
+          "path": "lean4/GaugeBlackHoleRegularityObstructions.lean",
+          "sha256": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39"
+        },
+        "assessment_id": "nielsen-checkpoint-20261114-GaugeBlackHoleRegularityObstructions",
+        "basis": {
+          "G1": "Source-bound contract, module scope comments and existing finding guide distinguish the declared mathematical statement from the written geometric/physical bridge. No paper-wide theorem or node promotion is claimed.",
+          "G2": "Exact symbolic definitions use the declared Lean/Mathlib domains. Fresh elaboration checks the propositions, including their explicit hypotheses. Supplied physical constants and geometric interpretations are not thereby established.",
+          "G3": "Every requested axiom report was matched, including axiom-free declarations. Dependencies stay within propext, Classical.choice and Quot.sound. Installed cached Mathlib is trusted; no cold rebuild is claimed.",
+          "G4": "All declarations in this module were freshly elaborated. The current review still lacks exhaustive independent correspondence for every paper claim; source-level mutation and alternate-kernel campaigns were not performed. Linter warnings, where present, are retained. This conservative D is a documented coverage limitation, not an assertion of a failed proof.",
+          "G5": "Finite source module with reusable Mathlib lemmas and acyclic local imports; line counts, declared heartbeat settings and observed elaboration duration are recorded. Measured heartbeat counts and production resource bounds are not claimed."
+        },
+        "composite_grade": "D",
+        "evaluation_timestamp": "2026-11-14T05:27:10.886381+00:00",
+        "evidence": [
+          {
+            "path": "lean4/GaugeBlackHoleRegularityObstructions.lean",
+            "sha256": "041c17b629af5883edbee2b4fec27e28608378913efd220e6e3b12eb43be0f39"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/checkpoint_source_assessments.json",
+            "sha256": "07b8f6bbfecf1e83d1682f4cd705739d724207a1df7b429adb0f5f05c8d47a05"
+          },
+          {
+            "path": "education/complete_and_unified_gauge_theory_with_gravity/checkpoint_lean_validation.json",
+            "sha256": "2c1325a1b3f6f5d899d259cd14749ce4758c6529b55ec36f3de145842a2bda04"
+          }
+        ],
+        "gates": {
+          "G1": "C",
+          "G2": "C",
+          "G3": "C",
+          "G4": "D",
+          "G5": "C"
+        },
+        "grade_ceiling": "D",
+        "is_complete": true,
+        "level": "L3",
+        "level_basis": "Check concrete mathematical steps and obstructions in the manuscript expansion, black-hole entropy and regularity claims on pp.186-195. Bounded review support, not production architecture.",
+        "open_higher_grade_findings": [
+          "Levels describe bounded utility/research scope; no L4 production qualification is asserted.",
+          "These are engineering assessments of helper sources, not ratings of the paper or author.",
+          "A completed assessment means each gate was assessed; it does not mean the scientific review is complete."
+        ],
+        "profile": "Symbolic/Formal",
+        "rubric": {
+          "path": "SCORING.md",
+          "sha256": "16f775f1135c3e8f6e72d05ef0249eb1b8dd7bdeec9b8dace15be4e6dbc4601a"
+        },
+        "schema_version": "2.0.0",
+        "score_token": "L3D"
+      },
+      "sha256": "55d1ba3ca5b0d0716caed58763e412c16df5cab260308c369ad61f633aba6b36"
+    }
+  ]
+}

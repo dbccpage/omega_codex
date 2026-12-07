@@ -1,0 +1,17 @@
+{
+  "AuthorityEffect": "None",
+  "status": "superseded_by_complete_ring_review",
+  "previous_partial_review": {
+    "path": "evidence/quality/six_module/checkpoint-009/previous/fusion_boundary_review.json",
+    "sha256": "cd5d328408bd883fd32fc2087fdaca24d0c5599f22e68ce1ed68e0f584530464"
+  },
+  "complete_source_review": {
+    "path": "code/rust/quality/six_module/fusion_ring_source_review.json",
+    "sha256": "2ef46fe5bd62fc8191b96a5c0cf1811628ef3cc70518215e2f88fbb57ade7d7e"
+  },
+  "complete_assessment": {
+    "path": "code/rust/quality/six_module/assessments/fusion_ring.json",
+    "sha256": "6ea3e0def7cfca70d6d164444a598a2f6014c85cdb991454f3e2857128f34057"
+  },
+  "scope": "Original repair/partial-review bytes remain preserved; current exact aggregate helpers and bounded ring have separate complete assessments. No categorical authority or whole-goal completion is inferred."
+}
