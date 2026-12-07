@@ -1,13 +1,13 @@
 """Reproducible verifier for GRH Attempt 1 (Fugu Ultra v2.0 + Fugu Max) and Codex Gaussian D_chi(u).
 
 Uses exact fractions.Fraction for algebraic identities and falsifiers, and mpmath for
-high-precision analytic verification. Fails closed under `python -O` (no bare asserts).
+finite high-precision numerical comparisons. Fails closed under `python -O` (no bare asserts).
 """
 from __future__ import annotations
 
 from fractions import Fraction
 import json
-import math
+import hashlib
 from pathlib import Path
 
 import mpmath as mp
@@ -20,18 +20,18 @@ def require(cond: bool, msg: str) -> None:
         raise RuntimeError(f"VERIFICATION_FAILED: {msg}")
 
 
-def von_mangoldt(m: int) -> float:
+def von_mangoldt(m: int) -> mp.mpf:
     if m < 2:
-        return 0.0
+        return mp.mpf(0)
     n = m
     p = 2
     while p * p <= n:
         if n % p == 0:
             while n % p == 0:
                 n //= p
-            return math.log(p) if n == 1 else 0.0
+            return mp.log(p) if n == 1 else mp.mpf(0)
         p += 1
-    return math.log(m)
+    return mp.log(m)
 
 
 def chi5_complex(n: int) -> mp.mpc:
@@ -93,7 +93,17 @@ def run_exact_fraction_checks() -> dict:
     rhs = (2 * x_f - 1) * (2 * sig_f - 1)
     require(lhs == rhs, f"Mobius identity failed: {lhs} != {rhs}")
 
-    # Attempt 1B Corollary 3 exact falsification
+    # Character orthogonality on a finite q=3 example, including two terms
+    # in one unit residue class and one term at a nonunit.
+    coeff = {1: 2, 2: -1, 3: 11, 4: -3}
+    principal, quadratic = (0, 1, 1), (0, 1, -1)
+    family = sum(sum(a * ch[n % 3] for n, a in coeff.items()) ** 2
+                 for ch in (principal, quadratic))
+    grouped = 2 * sum(a * b for n, a in coeff.items() for k, b in coeff.items()
+                      if n % 3 == k % 3 and n % 3 != 0)
+    require(family == grouped == 4, "Character-orthogonality example failed")
+
+    # The rational pair is evaluated in isolation.
     val_0 = Fraction(1, -a_f) + Fraction(1, a_f)
     val_1 = -Fraction(1, (-a_f) ** 2) - Fraction(1, a_f ** 2)
     delta = Fraction(1, 4)
@@ -104,6 +114,8 @@ def run_exact_fraction_checks() -> dict:
 
     return {
         "mobius_identity": {"lhs": str(lhs), "rhs": str(rhs), "passed": True},
+        "q3_family_sum": family,
+        "q3_residue_class_sum": grouped,
         "attempt_1b_falsifier": {
             "order_0_at_s0": str(val_0),
             "order_1_derivative_at_s0": str(val_1),
@@ -169,6 +181,7 @@ def run_attempt_1a_analytic_checks() -> dict:
         return (1 / (1 - z) ** 2) * mp.diff(lambda w: mp.log(xi_chi5(w, conj=False)), s)
 
     r_s = mp.mpf("0.08")
+    # Illustrative single-pole model, independent of the sampled zero list.
     rho0 = mp.mpc("0.5", "6.183578195")
     b1_0 = sum(F_x1(r_c * mp.expj(2 * mp.pi * k / n_quad)) for k in range(n_quad)) / n_quad
     lam1_deriv = sum(
@@ -221,12 +234,15 @@ def run_attempt_1a_analytic_checks() -> dict:
         if vals[i] < vals[i - 1] and vals[i] < vals[i + 1] and vals[i] < 0.5:
             try:
                 r = mp.findroot(lambda w: L_chi5(w, conj=False), mp.mpc("0.5", ts[i]))
+                require(abs(L_chi5(r)) < mp.mpf("1e-20"), "Inaccurate chi5 root candidate")
                 if abs(r.real - mp.mpf("0.5")) < 1e-6 and all(abs(r - z) > 1e-3 for z in zeros5):
                     zeros5.append(r)
-            except Exception:
-                pass
+            except ValueError:
+                continue
     zeros5.sort(key=lambda z: float(z.imag))
-    t_pos = [z.imag for z in zeros5 if z.imag > 0][0]
+    positive_heights = [z.imag for z in zeros5 if z.imag > 0]
+    require(bool(positive_heights), "No positive chi5 sample root found")
+    t_pos = min(positive_heights)
     sig5 = mp.mpf("0.5")
     omega5 = -t_pos
 
@@ -251,35 +267,40 @@ def run_attempt_1a_analytic_checks() -> dict:
     err_chi5 = abs(zside5 - (cond5 + gam5 - pr5))
     require(err_chi5 < mp.mpf("1e-15"), f"Eq. (14) chi5 mismatch: {err_chi5}")
 
+    endpoints = [mp.limit(xi_zeta, s) for s in (0, 1)]
+    require(all(abs(v - 1) < mp.mpf("1e-25") for v in endpoints), "xi endpoints must equal 1")
     return {
         "eq1_chi5_at_x3": eq1,
-        "li_chi5_conjugation_discrepancy_k1": mp.nstr(abs(b1_0 - mp.conj(lam1_deriv)), 6),
+        "sampled_chi5_roots": len(zeros5),
+        "li_derivative_vs_conjugate_k1": mp.nstr(abs(b1_0 - mp.conj(lam1_deriv)), 6),
         "eq14_non_even_zeta_diff": mp.nstr(err_zeta, 6),
         "eq14_non_even_chi5_diff": mp.nstr(err_chi5, 6),
-        "xi1_0": mp.nstr(mp.limit(xi_zeta, 0), 10),
-        "xi1_1": mp.nstr(mp.limit(xi_zeta, 1), 10),
+        "xi1_0": mp.nstr(endpoints[0], 10),
+        "xi1_1": mp.nstr(endpoints[1], 10),
     }
 
 
 def run_codex_gaussian_D_checks() -> dict:
+    n_max = 40000
     for u_val in ["2.5", "-3.0"]:
         u = mp.mpf(u_val)
-        q_val = mp.quad(lambda y: mp.exp(y / 2) * G_gauss(u - y), [0, 30])
+        q_val = mp.quad(lambda y: mp.exp(y / 2) * G_gauss(u - y), [0, mp.inf])
         c_val = main_term_principal(u)
         require(abs(q_val - c_val) < mp.mpf("1e-20"), f"Principal main term mismatch at u={u_val}")
 
     imprim = []
     for u_val in ["2.0", "3.0", "4.0"]:
         u = mp.mpf(u_val)
-        d5 = D_chi(u, chi5_complex, is_principal=False)
-        d10 = D_chi(u, chi10_imprim, is_principal=False)
+        d5 = D_chi(u, chi5_complex, is_principal=False, n_max=n_max)
+        d10 = D_chi(u, chi10_imprim, is_principal=False, n_max=n_max)
         diff = d10 - d5
-        exact_diff = -sum(
+        # Same finite cutoff as D_chi. Only powers of 2 are omitted by chi10.
+        correction = -sum(
             (mp.mpc(0, 1) ** k) * mp.log(2) / mp.power(2, mp.mpf(k) / 2) * G_gauss(u - k * mp.log(2))
-            for k in range(1, 40)
+            for k in range(1, n_max.bit_length()) if abs(u - k * mp.log(2)) <= 12
         )
-        ferr = abs(diff - exact_diff)
-        require(ferr < mp.mpf("1e-8"), f"Imprimitive diff formula mismatch at u={u_val}: {ferr}")
+        ferr = abs(diff - correction)
+        require(ferr < mp.mpf("1e-25"), f"Imprimitive diff formula mismatch at u={u_val}: {ferr}")
         imprim.append({
             "u": u_val,
             "abs_diff": mp.nstr(abs(diff), 8),
@@ -300,9 +321,27 @@ def run_codex_gaussian_D_checks() -> dict:
     }
 
 
+def check_transcripts() -> dict:
+    directory = Path(__file__).resolve().parent
+    result = {}
+    for stem in ("attempt_1a_fugu_ultra_v2", "attempt_1b_fugu_max"):
+        meta = json.loads((directory / "receipts" / f"{stem}_receipt.json").read_bytes())
+        name = f"{stem}.md"
+        require(meta["output_file"] == name, f"Wrong transcript name for {stem}")
+        payload = (directory / name).read_bytes().replace(b"\r\n", b"\n")
+        digest = hashlib.sha256(payload).hexdigest()
+        require(len(payload) == meta["output_bytes"] and digest == meta["output_sha256"],
+                f"Transcript digest or byte count mismatch for {name}")
+        result[name] = digest
+    return result
+
+
 def main() -> int:
     report = {
         "status": "PASS",
+        "mpmath_version": mp.__version__,
+        "decimal_working_precision": mp.mp.dps,
+        "transcript_lf_sha256": check_transcripts(),
         "exact_fraction_checks": run_exact_fraction_checks(),
         "attempt_1a_analytic_checks": run_attempt_1a_analytic_checks(),
         "codex_gaussian_D_checks": run_codex_gaussian_D_checks(),

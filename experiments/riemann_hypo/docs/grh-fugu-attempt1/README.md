@@ -1,52 +1,58 @@
-# GRH Fugu Ultra v2.0 + Fugu Max Attempt 1 Checkpoint
+# Dirichlet GRH, Attempt 1 checkpoint
 
-**AuthorityEffect:** None.
+**Statement** Attempt 1A gives a coefficient criterion for each primitive Dirichlet character. Attempt 1B gives the exact cancellation of an isolated reflected pair at its midpoint. For the modulus-one Gaussian, a uniform unit-window mean-square bound would exclude each zero beyond the corresponding vertical line. [Mean-square proof and signed prime-pair target](unit_window_prime_pairs.md)
 
-This checkpoint records Attempt 1 of an independent Dirichlet GRH investigation targeting the conservation equation
+**Holds On (Terms)** Attempt 1A uses the Euler product on $\Re s>1$, the classical primitive completion and functional equation, and the Taylor series about $z=0$ with real $x>1$. Attempt 1B uses finite character orthogonality and the two indicated principal parts. The Gaussian window result uses the zeta transform and left-tail estimate from [the merged signed-sum audit](https://github.com/dbccpage/omega_codex/blob/06d04c2762af051a187644fa99ace1aa56a2ceae/atlas/papers/000_anomalon_cosmos/ANA-001-SN/docs/signed_sum_audit.md#L36-L75).
 
-$$(2\Re\rho - 1)\,\mathcal{E}_{\chi,\rho} = 0, \qquad \mathcal{E}_{\chi,\rho} > 0$$
+**Discharges / Extends** The transfer retains zero multiplicities. The review corrects the complex Li coefficient convention, gives the imprimitive Gaussian estimate at every cutoff, and isolates a signed off-diagonal inequality at modulus one.
 
-and the shared Gaussian-smoothed prime discrepancy observable $D_\chi(u)$ recorded alongside PR `#1078` (`06d04c2762`, `atlas/papers/000_anomalon_cosmos/ANA-001_sn/paper.md`). **GRH is not proved here.** Every file below is verified by executable exact-rational (`fractions.Fraction`) and high-precision (`mpmath`) checks, with raw model transcripts and sanitized API telemetry receipts preserved for review before Attempt 2 results are evaluated.
+**Counterexamples / Excluded Scope** A midpoint value of zero can coexist with a nonzero first derivative and a positive squared modulus at a shifted point. Attempt 1 supplies neither a fixed-power cancellation estimate nor a positive conserved arithmetic energy representing all zeros.
 
-## Five-Field Claim Summary
+**Lean / Rust / Receipt Pointers** The general identities are reviewed in prose. The [Python verifier](check_attempt_1_and_gaussian_D.py) records exact rational examples, transcript hashes, and finite numerical comparisons. [Reviewed receipt](receipts/reviewed_verification_receipt.json) · [Original submitted receipt](receipts/checkpoint_verification_receipt.json)
 
-- **Source:** Live Attempt 1 runs on `fugu-ultra-v2.0` (`xhigh`, `resp-b2afd7a7d4b6`) and `fugu-max` (`high`, `resp-0fa0ddcbf632`), cross-checked against `experiments/riemann_hypo/docs/CURRENT_STATUS.md`, `experiments/riemann_hypo/docs/grh-projection/README.md`, and `06d04c2762` (`ANA-001_sn/paper.md`).
-- **Statement:** Attempt 1A establishes an unconditional Laguerre-Möbius prime transfer equivalence ($\mathrm{GRH}(\chi^*) \iff \limsup_{n\to\infty}|B_{n,\chi}(x)|^{1/n} \le 1$) and verifies the characterwise non-even Weil explicit formula on both $\zeta(s)$ and complex $\chi_5$, while failing to supply a positive conserved norm; Attempt 1B verifies character-orthogonality PSD positivity and 0th-order paired cancellation of $L'/L$ at $s_0 = \tfrac12 + it$; and the shared Gaussian observable $D_\chi(u)$ satisfies exact imprimitive-to-primitive transfer $D_\chi(u) - D_{\chi^*}(u) = O_q(e^{-u/2})$ on $u \ge 0$.
-- **Holds On (Terms):** Classical analytic properties of primitive and imprimitive Dirichlet $L$-functions (Euler product on $\Re s > 1$, meromorphic continuation, functional equation $\xi_{\chi^*}(s) = \varepsilon_{\chi^*}\xi_{\bar\chi^*}(1-s)$), exact rational arithmetic (`fractions.Fraction`), and 30-digit `mpmath` evaluation on finite test cases ($\zeta$, complex $\chi_5$, imprimitive $\chi_{10}$).
-- **Discharges / Extends:** Establishes executable checks for Attempt 1A Eq. (1) and Eq. (14), catches a concrete complex-character Li conjugation defect in Attempt 1A §4, refutes the broad no-go overclaim in Attempt 1B Corollary 3, and extends the Gaussian discrepancy check to complex and imprimitive characters.
-- **Counterexamples / Excluded Scope:**
-  - `countermodel:` complex character $\chi_5$ ($\chi_5(2) = i$) at $k = 1$, where $[z^0]\frac{d}{dz}\log\xi_{\chi_5}(1/(1-z))$ matches $\sum_\rho [1 - (1-1/\rho)^{-1}]$ to $2.1 \times 10^{-37}$ and differs from $\sum_\rho [1 - (1-1/\rho)^1]$ by `0.176672` in the imaginary part; `obstructs:` equating the series/derivative Li definition with $\sum_\rho [1 - (1-1/\rho)^n]$ for non-real $\chi^* \neq \bar\chi^*$ (real parts still agree).
-  - `countermodel:` exact rational evaluation at $a = 1/5, \delta = 1/4$ where $\frac{1}{-a} + \frac{1}{a} = 0$ (0th order), while $-\frac{1}{(-a)^2} - \frac{1}{a^2} = -50 \neq 0$ (1st derivative) and $\frac{1}{\delta - a} + \frac{1}{\delta + a} = \frac{200}{9} \neq 0$ (shifted evaluation); `obstructs:` Attempt 1B Corollary 3's claim that 0th-order cancellation at $s_0 = \tfrac12 + it$ renders every PSD family functional blind to off-line pairs.
-  - `countermodel:` Laplace transform of $D(u)$ at $z = 0.55$ equals `-0.7685926636 < 0`; `obstructs:` declaring $D(u)$ everywhere nonnegative.
+## Attempt 1A. What the prime transfer detects
 
-## Summary of Attempt 1 Runs & Audit Findings
+For $s_x(z)=[x+(x-1)z]/(1-z)$ let $B_{n,\chi}(x)$ be the Taylor coefficients of $s_x'(z)(\xi'_{\chi^*}/\xi_{\chi^*})(s_x(z))$. The open unit disk maps onto $\Re s>1/2$. A zero of multiplicity $m$ gives a simple pole of residue $+m$ at $z=(\rho-x)/(\rho+x-1)$. Cauchy–Hadamard and reflection within the same character therefore give
+$$
+ \mathrm{GRH}(\chi^*)\quad\Longleftrightarrow\quad
+ \limsup_{n\to\infty}|B_{n,\chi}(x)|^{1/n}\le1.
+$$
+The Laguerre generating function gives the prime formula for each fixed $n$ by absolute convergence near $z=0$. The uniform growth bound as $n\to\infty$ remains open. [Attempt 1A, equations (1)–(8)](attempt_1a_fugu_ultra_v2.md)
 
-| Artifact | Model / Config | Telemetry | Verified Findings | Caught Defects / Remaining Gaps |
-| --- | --- | --- | --- | --- |
-| [attempt_1a_fugu_ultra_v2.md](attempt_1a_fugu_ultra_v2.md) | `fugu-ultra-v2.0` (`xhigh`, SSE) | `888.8s`, `23,949` out (`18,406` reasoning), `39,823` orch-in / `69,852` orch-out | Eq. (1) Laguerre-prime transfer germ verified on complex $\chi_5$ (`x=3`, `diff <= 8.2e-6`); Eq. (14) non-even Weil formula verified to `3.15e-16` ($\zeta$) and `1.09e-18` ($\chi_5$). | §4 Li zero sum has conjugate imaginary sign for complex $\chi^* \neq \bar\chi^*$ (`diff = 0.176672` at $k=1$ on $\chi_5$). Fails at Eq. (11)/(16): no prime-derived positive conservation law. |
-| [attempt_1b_fugu_max.md](attempt_1b_fugu_max.md) | `fugu-max` (`high`, SSE) | `145.9s`, `24,392` out (`21,435` reasoning), `0` orch | Theorem 1 character-orthogonality PSD identity and Eq. (4) 0th-order point cancellation $1/(-a) + 1/a = 0$ at $s_0 = \tfrac12 + it$. | Corollary 3 overclaims a no-go theorem for all PSD family functionals; refuted by 1st derivative (`-50`) and shifted evaluation (`200/9`). |
-| [check_attempt_1_and_gaussian_D.py](check_attempt_1_and_gaussian_D.py) | Local Python 3 (`Fraction` + `mpmath`) | Fail-closed (`python -O -B`) | Verifies all Attempt 1A/1B checks plus Codex Gaussian $D_\chi(u)$ principal main term (`diff < 1e-20`), imprimitive $\chi_{10}$ vs primitive $\chi_5$ (`O(e^{-u/2})`, `formula_err < 1e-8`), and negative Laplace value at $z=0.55$. | Finite-sample checks confirm identities and counterexamples; they do not establish an asymptotic growth bound on $D_\chi(u)$. |
+The derivative convention in §4 requires the negative power of $w_\rho=1-1/\rho$ in the symmetrically summed Li formula. For an individual zero factor, $s_1(z)-\rho=(1-\rho)(1-z/w_\rho)/(1-z)$. Its logarithmic derivative has coefficient $1-w_\rho^{-k}$ at degree $k-1$. Reflection $\rho\mapsto1-\bar\rho$ sends $w_\rho$ to $1/\bar w_\rho$, so using the positive power conjugates the symmetrically summed value and preserves its real part.
 
-## Files in This Checkpoint
+countermodel: At $k=1$ for the odd complex character $\chi_5(2)=i$, the two numerical derivative evaluations agree and the distance to the conjugate is about $0.176672$. The checker separately verifies the negative-power convention on one model pole.
 
-- [attempt_1a_fugu_ultra_v2.md](attempt_1a_fugu_ultra_v2.md) — verbatim Attempt 1A transcript (`fugu-ultra-v2.0`, `xhigh`).
-- [attempt_1b_fugu_max.md](attempt_1b_fugu_max.md) — verbatim Attempt 1B transcript (`fugu-max`, `high`).
-- [check_attempt_1_and_gaussian_D.py](check_attempt_1_and_gaussian_D.py) — standalone reproducible verifier (`fractions.Fraction` + `mpmath`, fail-closed under `-O`).
-- [receipts/attempt_1a_fugu_ultra_v2_receipt.json](receipts/attempt_1a_fugu_ultra_v2_receipt.json) — sanitized Sakana API receipt for Attempt 1A.
-- [receipts/attempt_1b_fugu_max_receipt.json](receipts/attempt_1b_fugu_max_receipt.json) — sanitized Sakana API receipt for Attempt 1B.
-- [receipts/checkpoint_verification_receipt.json](receipts/checkpoint_verification_receipt.json) — deterministic output of `python -O -B check_attempt_1_and_gaussian_D.py`.
+obstructs: Equating the two complex Li conventions can reverse the imaginary part. The replay does not sum the full multiset of character zeros.
 
-## Claim Hygiene Summary
+## Attempt 1B. What one evaluation forgets
 
-1. **What this checkpoint supports:** Exact algebraic and 30-digit analytic verification of Attempt 1A Eq. (1) and Eq. (14), identification of the complex-character Li conjugation bug in Attempt 1A §4, exact rational refutation of Attempt 1B Corollary 3's broad no-go overclaim, and verification of the Gaussian discrepancy $D_\chi(u)$ principal closed form and imprimitive $O_q(e^{-u/2})$ transfer on tested characters.
-2. **What it does not support:** Any proof of RH or Dirichlet GRH, any unconditional fixed power saving $|D_\chi(u)| \ll e^{\alpha u}$ with $\alpha < \tfrac12$, or any claim that `experiments/riemann_hypo/lean4/grh-compact/src` was altered (it remains frozen and untouched).
-3. **Narrowest defensible claim:** Attempt 1 confirms observability of every strip zero in both the Laguerre-Möbius transfer germ and the Gaussian discrepancy $D_\chi(u)$ (including complex, principal, and imprimitive cases) while leaving the positive conservation / growth-bound arrow open and isolating two concrete defects in the Attempt 1 transcripts.
-4. **Next test needed:** Audit Attempt 2A (Plancherel $L^2$ energy, Multiplicative Large Sieve, amplification, and corrected Vaughan $md \mid n$ on $D_\chi(u)$) and Attempt 2B (character-group multiplicative positivity, Maass–Selberg $L^2$, and twisted Beurling–Nyman on $L^2(0,1]$) against exact rational and analytic falsifiers.
+Finite character orthogonality gives $\sum_\chi|\sum_n a_n\chi(n)|^2=\varphi(q)\sum_{r\in(\mathbb Z/q)^\times}|\sum_{n\equiv r\bmod q}a_n|^2$. This is a positive family identity. For a reflected pair of common multiplicity $m$, its own contribution to $L'/L$ in coordinates centered at the midpoint is $P(z)=m[(z-a)^{-1}+(z+a)^{-1}]$. If another zero occurs at the midpoint, the full logarithmic derivative has a pole there. Other regular terms can also contribute to a squared modulus.
 
-## Reproduce
+countermodel: For $m=1$, $a=1/5$ and $\delta=1/4$, the exact values are $P(0)=0$, $P'(0)=-50$ and $P(\delta)=200/9$. In particular $|P(\delta)|^2>0$.
 
-From the repository root:
+obstructs: The midpoint calculation cannot imply the universal blindness claimed in Corollary 3. The shifted value describes the isolated pair. For a Hermitian hyperbolic plane the eigenvalue partner preserving the cross pairing is $1/\bar\lambda$. The transcript's reciprocal formula holds for real $\lambda$. Its central-moment discussion also switches between normalized and unnormalized character sums. Neither assertion supplies a bound on the window energy. [Attempt 1B, theorems 1–2 and corollary 3](attempt_1b_fugu_max.md)
 
-```sh
+## Gaussian transfer for an induced character
+
+Set $G(v)=e^{-v^2/4}/\sqrt{4\pi}$ and $D_\chi(u)=\sum_{n\ge2}\Lambda(n)\chi(n)n^{-1/2}G(u-\log n)-\mathbf1_{\chi\ {\rm principal}}\int_1^\infty x^{-1/2}G(u-\log x)\,dx$. The principal integral is $\tfrac12 e^{u/2+1/4}\operatorname{erfc}(-(u+1)/2)$ by completing the square.
+
+For $\chi$ modulo $q$ induced by $\chi^*$ of conductor $f$, the main terms agree. Exactly the prime powers over $p\mid q$, $p\nmid f$ are removed. Thus
+$$
+ D_\chi(u)-D_{\chi^*}(u)
+ =-\sum_{\substack{p\mid q\\p\nmid f}}\log p
+ \sum_{k\ge1}\chi^*(p)^k p^{-k/2}G(u-k\log p).
+$$
+Multiplying by $e^{u/2}$ replaces $p^{-k/2}G(u-k\log p)$ by $e^{1/4}G(u-k\log p-1)$. In absolute value the sum in $k$ is bounded by the periodization of that Gaussian on the lattice $(\log p)\mathbb Z$, a continuous bounded periodic function by uniform convergence on one period. There are finitely many omitted primes. This proves $D_\chi-D_{\chi^*}=O_q(e^{-u/2})$ for every $u\ge0$. The matched-cutoff comparison for $\chi_{10}$ and $\chi_5$ checks the finite identity at three inputs.
+
+## Reproduce the checkpoint
+
+Use Python 3 and mpmath 1.3.0. Run from the repository root.
+
+~~~sh
 python -O -B experiments/riemann_hypo/docs/grh-fugu-attempt1/check_attempt_1_and_gaussian_D.py
-```
+~~~
+
+The [reviewed receipt](receipts/reviewed_verification_receipt.json) gives working precision, transcript hashes and measured discrepancies. The source compares four Laguerre coefficients at $x=3$, two truncated non-even Weil sums, the normalized zeta endpoints, and the sign of the centered Laplace transform at $z=0.55$. The $\chi_5$ root search samples the critical line and certifies no completeness or truncation error. Thirty decimal places describe the working precision. Each displayed discrepancy is an observed difference between the specified finite evaluations. No finite run decides the asymptotic targets.
+
+The two model transcripts and their [Attempt 1A](receipts/attempt_1a_fugu_ultra_v2_receipt.json) and [Attempt 1B](receipts/attempt_1b_fugu_max_receipt.json) run records are preserved as submitted. The checker verifies the deposited output bytes with LF line endings against their sizes and SHA-256 digests. The input prompts referenced by the run records were not deposited in this checkpoint. The [original verifier](https://github.com/dbccpage/omega_codex/blob/663bc3315292d1def58a76612b1153f1b6660989/experiments/riemann_hypo/docs/grh-fugu-attempt1/check_attempt_1_and_gaussian_D.py) produced the submitted receipt.

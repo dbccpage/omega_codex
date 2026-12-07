@@ -1,0 +1,74 @@
+{
+  "status": "PASS",
+  "mpmath_version": "1.3.0",
+  "decimal_working_precision": 30,
+  "transcript_lf_sha256": {
+    "attempt_1a_fugu_ultra_v2.md": "c0afc98fd91421ad47bd4fb3972fc714045acf89d5e873789e2d2c637eed2f60",
+    "attempt_1b_fugu_max.md": "95227bf482d143056a0649cdcfa5230b7dc6edceb2d9fa7d2b91e952338c0919"
+  },
+  "exact_fraction_checks": {
+    "mobius_identity": {
+      "lhs": "4/5",
+      "rhs": "4/5",
+      "passed": true
+    },
+    "q3_family_sum": 4,
+    "q3_residue_class_sum": 4,
+    "attempt_1b_falsifier": {
+      "order_0_at_s0": "0",
+      "order_1_derivative_at_s0": "-50",
+      "shifted_eval_delta_1_4_a_1_5": "200/9",
+      "passed": true
+    }
+  },
+  "attempt_1a_analytic_checks": {
+    "eq1_chi5_at_x3": [
+      {
+        "n": 0,
+        "abs_diff": "8.83957e-10"
+      },
+      {
+        "n": 1,
+        "abs_diff": "3.56773e-8"
+      },
+      {
+        "n": 2,
+        "abs_diff": "6.8317e-7"
+      },
+      {
+        "n": 3,
+        "abs_diff": "8.23872e-6"
+      }
+    ],
+    "sampled_chi5_roots": 16,
+    "li_derivative_vs_conjugate_k1": "0.176672",
+    "eq14_non_even_zeta_diff": "3.16411e-16",
+    "eq14_non_even_chi5_diff": "4.75431e-26",
+    "xi1_0": "1.0",
+    "xi1_1": "1.0"
+  },
+  "codex_gaussian_D_checks": {
+    "principal_main_term_closed_form": true,
+    "imprimitive_chi10_vs_chi5": [
+      {
+        "u": "2.0",
+        "abs_diff": "0.066730029",
+        "abs_diff_times_exp_u_over_2": "0.18139102",
+        "formula_err": "8.2685e-32"
+      },
+      {
+        "u": "3.0",
+        "abs_diff": "0.019098898",
+        "abs_diff_times_exp_u_over_2": "0.085595323",
+        "formula_err": "3.51344e-32"
+      },
+      {
+        "u": "4.0",
+        "abs_diff": "0.002889307",
+        "abs_diff_times_exp_u_over_2": "0.021349252",
+        "formula_err": "4.74784e-32"
+      }
+    ],
+    "negative_laplace_z_055": "-0.7685926636"
+  }
+}
