@@ -1,0 +1,2 @@
+For every integer `q ≥ 1`, every Dirichlet character `χ` modulo `q`, and every real `x ≥ 2`,
+`|∑_{p^k ≤ x, k ≥ 2} χ(p^k) log p| ≤ √x log x`.
