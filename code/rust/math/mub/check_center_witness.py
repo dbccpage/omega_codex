@@ -8,7 +8,7 @@ from zipfile import ZipFile
 
 def fixture():
     repo = Path(__file__).resolve().parents[4]
-    kit = repo / "experiments/mub_derivations/kits/one-equator-three-axes"
+    kit = repo / "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/kits/one-equator-three-axes"
     archive = kit / "proofs/T1-center-proof.zip"
     member = "input/mub6_t1_exact_attainment.py"
     with ZipFile(archive) as deposited:

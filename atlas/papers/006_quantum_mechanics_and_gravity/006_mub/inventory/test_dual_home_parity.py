@@ -22,7 +22,7 @@ class StandalonePackages(unittest.TestCase):
             parity.CODE / "tests/fixtures/cube_fibers_lean.tsv",
             audit_axioms,
             parity.HERE / "archive/source_manifest.tsv",
-            parity.HERE.parent / "product_paper_ripper/mub6_classification/evidence/balls.tsv",
+            parity.ROOT / "experiments/product_paper_ripper/mub6_classification/evidence/balls.tsv",
         ]
         for path in paths:
             relative = path.relative_to(parity.ROOT).as_posix()

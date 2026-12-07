@@ -18,8 +18,8 @@ try:
 except ModuleNotFoundError:  # Python 3.8–3.10
     import tomli as tomllib
 
-ROOT = Path(__file__).resolve().parents[3]
-PROJECT = Path("experiments/mub_derivations")
+ROOT = Path(__file__).resolve().parents[5]
+PROJECT = Path("atlas/papers/006_quantum_mechanics_and_gravity/006_mub")
 LEGACY_PROJECT = Path("experiments/noah_invariant_systems_mub")
 PROGRAMS = ("0_mub_invariant_systems", "1_mub_omega_extension", "2_mub_invariant_systems_20261201", "mub6")
 PIN = "c5735d7fd1d9e916c67e27203b0d4b987fafcd92"
@@ -458,12 +458,12 @@ def lean_map(revision):
                  "MUB conformance test", "standalone Lean replay of both moments over six-entry histograms"))
     forced_rays_archived = [
         (
-            "experiments/mub_derivations/manuscript/forced-rays/local-replacement/CheckColors.lean",
+            "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscript/forced-rays/local-replacement/CheckColors.lean",
             form / "RefForcedRays_CheckColors.lean",
             "archived executable forced-rays numerical IO checker (color-class cosine check)",
         ),
         (
-            "experiments/mub_derivations/manuscript/forced-rays/local-replacement/region-pairs/CheckDirections.lean",
+            "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscript/forced-rays/local-replacement/region-pairs/CheckDirections.lean",
             form / "RefForcedRays_CheckDirections.lean",
             "archived executable forced-rays numerical IO checker (512-tick direction interval check)",
         ),

@@ -51,7 +51,7 @@ This audit records every repository file at pinned baseline `10f3346a48` matchin
 | 23 | `education/8_witnessed_difference_programme` | `1` | WDP education pointer |
 | 24 | `education/README.md` | `1` | Education overview index |
 | 25 | `experiments/hamilton_noether_sources` | `1` | Hamilton-Noether cross-reference |
-| 26 | `experiments/mub_derivations` | `1` | MUB derivations cross-reference |
+| 26 | `atlas/papers/006_quantum_mechanics_and_gravity/006_mub` | `1` | MUB derivations cross-reference |
 | 27 | `experiments/projection_obstruction` | `1` | Projection obstruction cross-reference |
 | 28 | `experiments/riemann_hypo` | `1` | Riemann/GRH cross-reference |
 | — | **Sum across all `28` areas** | **`354`** | Equals `editable_active` total (`354`) with `0` omitted files. |

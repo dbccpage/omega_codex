@@ -2,7 +2,7 @@
 
 **AuthorityEffect:** None.
 
-Companion to the [monograph](../paper.md). Each regular file in the reviewed edition has a corresponding entry here. The 169 original/extension pairs share one row each. The links open the surviving copy. Original bytes, including line endings, are available at [revision 365a377](https://github.com/dbccpage/omega_codex/tree/365a377bea69e144fc0ebacd21646d61a21b590b/experiments/mub_derivations). The [kit concordance](verification-kits.md) continues inside the compressed deposits.
+Companion to the [monograph](../paper.md). Each regular file in the reviewed edition has a corresponding entry here. The 169 original/extension pairs share one row each. The links open the surviving copy. Original bytes, including line endings, are available at [revision 365a377](https://github.com/dbccpage/omega_codex/tree/365a377bea69e144fc0ebacd21646d61a21b590b/atlas/papers/006_quantum_mechanics_and_gravity/006_mub). The [kit concordance](verification-kits.md) continues inside the compressed deposits.
 
 
 ## Original wall and Omega extension

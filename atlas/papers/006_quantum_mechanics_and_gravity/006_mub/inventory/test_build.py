@@ -2,7 +2,7 @@ import csv
 import unittest
 from unittest.mock import patch
 
-from experiments.mub_derivations.inventory import build
+from atlas.papers.006_quantum_mechanics_and_gravity.006_mub.inventory import build
 
 
 class LeanInventoryTests(unittest.TestCase):
@@ -47,7 +47,7 @@ class LeanInventoryTests(unittest.TestCase):
 
 class DecompositionTests(unittest.TestCase):
     def test_dispositions_cover_both_original_editions(self):
-        from experiments.mub_derivations.inventory import check_decomposition_bijection as check
+        from atlas.papers.006_quantum_mechanics_and_gravity.006_mub.inventory import check_decomposition_bijection as check
         rows, pin = check.load_editions()
         self.assertEqual((len(rows), len(pin)), (429, 607))
         for name in build.PROGRAMS[:3]:
@@ -61,7 +61,7 @@ class DecompositionTests(unittest.TestCase):
         from hashlib import sha256
         from pathlib import Path
         from tempfile import TemporaryDirectory
-        from experiments.mub_derivations.inventory import check_decomposition_bijection as check
+        from atlas.papers.006_quantum_mechanics_and_gravity.006_mub.inventory import check_decomposition_bijection as check
         with TemporaryDirectory() as temp:
             source = Path(temp) / "receipt"
             source.write_bytes(b"125")

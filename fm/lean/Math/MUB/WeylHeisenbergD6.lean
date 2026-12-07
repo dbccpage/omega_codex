@@ -394,7 +394,7 @@ theorem hs_orth (p q r s : Fin 6) :
 -- Copyright (c) 2026 Invariant Systems
 -- Apache-2.0 §4(b) modification notice: derived from Noah Erlwein / Invariant
 -- Systems' Zenodo 20682233 `public-export/lean/Mub6Lemmas/{RookBound,IChingBoardCap}.lean`
--- (license text in `experiments/mub_derivations/0_mub_invariant_systems/public-export/LICENSE`),
+-- (license text in `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/0_mub_invariant_systems/public-export/LICENSE`),
 -- modified by namespacing under `MUB.WeylHeisenbergD6` alongside Section 1's
 -- `Z[zeta_6]` algebra, renaming `smul` to `smul6`, and marking internal sweep
 -- witnesses `private`.

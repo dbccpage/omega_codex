@@ -2,7 +2,7 @@
 
 **AuthorityEffect:** None. Index of the consolidated `omega_mub` Rust crate and replay commands under `code/rust/math/mub/` ([ARCHITECTURE.md](../../ARCHITECTURE.md), [rust_file_inventory.md](../../rust_file_inventory.md), [DESIGN.md](DESIGN.md)).
 
-The unified `omega_mub` crate under `code/rust/math/mub` owns the standalone exact kernels (`omega_mub` library, `n6_cover` module, and `omega_comparison` module) as well as the `omega_workspace` exact cyclotomic (`Cyc24`) verification suites and `mub_invariant_systems` command. All Rust sources live directly under [`src/`](src) and match `experiments/mub_derivations/code/src/` byte-for-byte. [Library root](src/lib.rs) · [CLI](src/mub_invariant_systems.rs) · [Earlier replay protocol](INVARIANT_SYSTEMS.md)
+The unified `omega_mub` crate under `code/rust/math/mub` owns the standalone exact kernels (`omega_mub` library, `n6_cover` module, and `omega_comparison` module) as well as the `omega_workspace` exact cyclotomic (`Cyc24`) verification suites and `mub_invariant_systems` command. All Rust sources live directly under [`src/`](src) and match `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/src/` byte-for-byte. [Library root](src/lib.rs) · [CLI](src/mub_invariant_systems.rs) · [Earlier replay protocol](INVARIANT_SYSTEMS.md)
 
 | Module | Input and result |
 | --- | --- |
@@ -32,11 +32,11 @@ cargo run --locked --offline --manifest-path code/rust/Cargo.toml -p omega_mub -
 cargo test --locked --offline --manifest-path code/rust/Cargo.toml -p omega_mub --lib
 ```
 
-The [paper](../../../../experiments/mub_derivations/paper.md) explains the mathematics. The [job-by-job implementation plan](../../../../experiments/mub_derivations/paper_change_log.md) tracks which December calculations still use the author's verifier. For the optional Lean library run `lake build MUB` from the repository root. [Formal source and migration index](../../../../fm/lean/Math/MUB/README.md)
+The [paper](../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/paper.md) explains the mathematics. The [job-by-job implementation plan](../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/paper_change_log.md) tracks which December calculations still use the author's verifier. For the optional Lean library run `lake build MUB` from the repository root. [Formal source and migration index](../../../../fm/lean/Math/MUB/README.md)
 
 ## Replaying the deposited certificates
 
-The Rust modules adapt Noah Erlwein’s verification software and proof data. The December package identifies his software under Apache-2.0 and his explanatory text under CC BY 4.0. The fixed-pair and v1.3 inputs carry their published notices. [December attribution and licenses](../../../../experiments/mub_derivations/kits/one-equator-three-axes/LICENSE.md) · [v1.3 deposit](https://doi.org/10.5281/zenodo.24637309)
+The Rust modules adapt Noah Erlwein’s verification software and proof data. The December package identifies his software under Apache-2.0 and his explanatory text under CC BY 4.0. The fixed-pair and v1.3 inputs carry their published notices. [December attribution and licenses](../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/kits/one-equator-three-axes/LICENSE.md) · [v1.3 deposit](https://doi.org/10.5281/zenodo.24637309)
 
 ```sh
 git lfs pull --include='**/kits/family-minimum.zip'
@@ -46,12 +46,12 @@ lake build MUB
 cargo test --release --locked --offline --manifest-path code/rust/Cargo.toml -p omega_mub --test interval_lean -- --ignored
 ```
 
-## Standalone Dual Home (`experiments/mub_derivations/code`)
+## Standalone Dual Home (`atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code`)
 
-All `src/*.rs` files in `code/rust/math/mub/src/` (including `n6_cover` and the standalone exact kernels) are mirrored 1:1 by filename and SHA-256 into [experiments/mub_derivations/code/src](../../../../experiments/mub_derivations/code/src) with standalone manifest [experiments/mub_derivations/code/Cargo.toml](../../../../experiments/mub_derivations/code/Cargo.toml) (zero workspace `engine_*` dependencies). Run standalone offline tests with:
+All `src/*.rs` files in `code/rust/math/mub/src/` (including `n6_cover` and the standalone exact kernels) are mirrored 1:1 by filename and SHA-256 into [atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/src](../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/src) with standalone manifest [atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/Cargo.toml](../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/Cargo.toml) (zero workspace `engine_*` dependencies). Run standalone offline tests with:
 
 ```sh
-cargo test --offline --locked --manifest-path experiments/mub_derivations/code/Cargo.toml
+cargo test --offline --locked --manifest-path atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/Cargo.toml
 ```
 
 See [ARCHITECTURE.md](../../ARCHITECTURE.md) and [rust_file_inventory.md](../../rust_file_inventory.md) for the workspace-wide tiering roadmap.
