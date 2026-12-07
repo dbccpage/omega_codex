@@ -1,7 +1,0 @@
-The narrow claim survives. The pair actually used is `(false, false)` and `(false, true)`. A transcript that stores only the first component sends both inputs to `false`. No function from one `Bool` back to a pair can return both inputs for that same bit: the two inputs differ, because their second components are `false` and `true`. That is finite collision of a one-bit report, the same shape as a readout that agrees while the task does not (`fm/lean/ReportCollision.lean` lines 25–30; `fm/lean/WitnessedComparison.lean` lines 50–63).
-
-The claim is too wide if the stored bit is the second component, which is the collision the brief allows as optional. On this pair the second components are `false` and `true`. They do not collide. The record that sends `false` to `(false, false)` and `true` to `(false, true)` returns each input from its own bit. A transcript of the second component does record which of these two inputs occurred.
-
-The claim is also too wide if "cannot record both inputs" is read as "no transcript can store the pair." The transcript that stores both components returns `(false, false)` for the first input and `(false, true)` for the second. The obstruction is the colliding one-bit report, not every record.
-
-This packet does not show the different fact that one constant affirmative transcript fails to warrant both parties (`fm/lean/PrimitiveVocabulary.lean` lines 86–90). Equal first bits are not that transcript, and they are not a black-wall theorem.
