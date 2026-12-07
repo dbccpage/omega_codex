@@ -12,7 +12,7 @@ interval-additive prefixes. The denominator-cleared series
 `pairSum N ≤ 2^(N+1)` is `∑_{m=1}^{N} m/2^m ≤ 2`. The tail after height 2 is the
 ratio `(H+2)/2^H`, and `tail_unit_at_height` says that ratio equals 1. The head
 prime is multiplied by `rivalFactor`, which equals 1 at that prime. Their sum is
-the majorant. The centered value is that majorant minus `x`. For every `m ≥ 1`
+the majorant. Subtracting a center from that majorant gives an upper bound on the centered sum. For every `m ≥ 1`
 and every constant `C` the defect from the majorant beats `C x^{(m-1)/m}`. At the
 prime `3 > 2` the rival multiplier is `1/8`, so the divisor identity fails for
 every nonzero formal logarithm. This refutes an inference from the shared
@@ -380,7 +380,38 @@ theorem reports_match_and_law_splits (log3 : Rat) (hlog : log3 ≠ 0) :
   refine ⟨factor_agrees_through_height 2 (by decide), factor_two_pos, factor_three_pos,
     factor_two_le, factor_three_le, exact_law_fails_at_three log3 hlog⟩
 
+/-- Numerator of the selected tail at cutoff k+2 and denominator 2^(k+2).
+    The summand for a retained index n is n/2^n. -/
+def selectedTail (keep : Nat → Bool) : Nat → Nat
+  | 0 => 0
+  | k + 1 => 2 * selectedTail keep k + (if keep (k+3) then k+3 else 0)
+
+theorem selected_tail_budget (keep : Nat → Bool) (k : Nat) :
+    selectedTail keep k + (k+4) ≤ 2^(k+2) := by
+  induction k with
+  | zero => change 0 + 4 ≤ 2^2; decide
+  | succ k ih =>
+    change 2 * selectedTail keep k + (if keep (k+3) then k+3 else 0) +
+      (k+1+4) ≤ 2^((k+2)+1)
+    rw [Nat.pow_succ]
+    split <;> omega
+
+/-- Including the head bound 2 gives a strict finite upper bound 3. -/
+theorem selected_envelope_lt_three (keep : Nat → Bool) (k : Nat) :
+    2 * 2^(k+2) + selectedTail keep k < 3 * 2^(k+2) := by
+  have h := selected_tail_budget keep k
+  omega
+
+/-- At cutoff 8 the retained tail indices are 3, 5 and 7. -/
+theorem selected_at_eight :
+    2 * 2^8 + selectedTail (fun n => n == 3 || n == 5 || n == 7) 6 = 662 := by
+  decide
+
 end GRH.RivalWitness
+
+#print axioms GRH.RivalWitness.selected_tail_budget
+#print axioms GRH.RivalWitness.selected_envelope_lt_three
+#print axioms GRH.RivalWitness.selected_at_eight
 
 #print axioms GRH.RivalWitness.factor_agrees_through_height
 #print axioms GRH.RivalWitness.factor_tail
@@ -415,4 +446,4 @@ end GRH.RivalWitness
 #print axioms GRH.RivalWitness.slots_split_past_height
 #print axioms GRH.RivalWitness.reports_match_and_law_splits
 
-#eval IO.println s!"H={GRH.RivalWitness.auditHeight} agreement_through_H factor2={GRH.RivalWitness.rivalFactor 2} genuine2={GRH.RivalWitness.genuineFactor 2} prefix2_genuine={GRH.RivalWitness.prefixSum GRH.RivalWitness.genuineSlot 2} prefix2_head={GRH.RivalWitness.prefixSum GRH.RivalWitness.headSlot 2} tail_numerator={GRH.RivalWitness.auditHeight + 2} tail_denominator={2 ^ GRH.RivalWitness.auditHeight} pairSum4={GRH.RivalWitness.pairSum 4} head_cleared_4={2 ^ 4} tail_cleared_4={GRH.RivalWitness.pairSum 4 - 2 ^ 4} tail_formula_4={2 ^ 4 - (4 + 2)} head_contribution={GRH.RivalWitness.headContribution} tail_contribution={GRH.RivalWitness.tailContribution} majorant={GRH.RivalWitness.rivalMajorant} majorant_nat={GRH.RivalWitness.rivalMajorantNat} centered_at_8={GRH.RivalWitness.rivalMajorant - (8 : Rat)} centered_shift={-((8 : Rat) - GRH.RivalWitness.rivalMajorant)} prime_past_H=3 factor3={GRH.RivalWitness.rivalFactor 3} genuine3={GRH.RivalWitness.genuineFactor 3} exact_law_fails law_left={GRH.RivalWitness.rivalFactor 3 * (3 : Rat)} law_right={GRH.RivalWitness.genuineFactor 3 * (3 : Rat)} prefix3_genuine={GRH.RivalWitness.prefixSum GRH.RivalWitness.genuineSlot 3} prefix3_head={GRH.RivalWitness.prefixSum GRH.RivalWitness.headSlot 3} concrete_defect={(8 - GRH.RivalWitness.rivalMajorantNat) ^ 2} concrete_bound={1 * (8 : Nat) ^ 1}"
+#eval IO.println s!"H={GRH.RivalWitness.auditHeight} agreement_through_H factor2={GRH.RivalWitness.rivalFactor 2} genuine2={GRH.RivalWitness.genuineFactor 2} prefix2_genuine={GRH.RivalWitness.prefixSum GRH.RivalWitness.genuineSlot 2} prefix2_head={GRH.RivalWitness.prefixSum GRH.RivalWitness.headSlot 2} tail_numerator={GRH.RivalWitness.auditHeight + 2} tail_denominator={2 ^ GRH.RivalWitness.auditHeight} pairSum4={GRH.RivalWitness.pairSum 4} head_cleared_4={2 ^ 4} tail_cleared_4={GRH.RivalWitness.pairSum 4 - 2 ^ 4} tail_formula_4={2 ^ 4 - (4 + 2)} head_contribution={GRH.RivalWitness.headContribution} tail_contribution={GRH.RivalWitness.tailContribution} majorant={GRH.RivalWitness.rivalMajorant} majorant_nat={GRH.RivalWitness.rivalMajorantNat} envelope_minus_8={GRH.RivalWitness.rivalMajorant - (8 : Rat)} envelope_shift={-((8 : Rat) - GRH.RivalWitness.rivalMajorant)} prime_past_H=3 factor3={GRH.RivalWitness.rivalFactor 3} genuine3={GRH.RivalWitness.genuineFactor 3} exact_law_fails law_left={GRH.RivalWitness.rivalFactor 3 * (3 : Rat)} law_right={GRH.RivalWitness.genuineFactor 3 * (3 : Rat)} prefix3_genuine={GRH.RivalWitness.prefixSum GRH.RivalWitness.genuineSlot 3} prefix3_head={GRH.RivalWitness.prefixSum GRH.RivalWitness.headSlot 3} concrete_defect={(8 - GRH.RivalWitness.rivalMajorantNat) ^ 2} concrete_bound={1 * (8 : Nat) ^ 1}"

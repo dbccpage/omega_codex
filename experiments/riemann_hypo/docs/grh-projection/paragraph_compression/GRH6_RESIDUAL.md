@@ -1,34 +1,45 @@
-# GRH6 residual
+# What finite divisor checks can decide
 
-CLAIM-RH stays open. The frozen compact sources were not edited.
+**Statement** At height 2 the rival multiplier agrees with the genuine multiplier up to the cutoff and differs at the prime 3. Its prime-only logarithmic sum stays bounded. More generally, even a finite collection of exact divisor-law checks can be passed by a rival whose centered prime sum has linear drift.
 
-## Strongest new proved statement
+**Holds On (Terms)** The arithmetic control uses the ordinary real logarithm and integer prime powers. The two Lean modules use natural numbers, rational scalars and a pair of rationals for a character-table example. The gate has a separate two-edge binary carrier.
 
-At audit height H = 2, `rivalFactor` is 1 for p ≤ 2 and 1/2^p for p > 2. It agrees with the genuine multiplier 1 through H. It is positive at the primes 2 and 3. The cleared pointwise ceiling is 1 ≤ 2^p. Every Nat weight has interval-additive prefixes, and the genuine slots and the head slot agree through n = 2. The cleared series satisfies pairSum N ≤ 2^(N+1), the head through m = 2 is 1, and the tail after height 2 has formula (H+2)/2^H = 1. The prime-only majorant is headPrime times rivalFactor at that prime, plus that cleared tail. The two pieces evaluate to 2 and 1, so the majorant is 3 and the centered value is the majorant minus x. For every integer m ≥ 1 and every constant C there is an x with (x - rivalMajorantNat)^m > C x^(m-1). At the prime 3 > 2 the multiplier is 1/8, so for every nonzero formal logarithm the divisor product differs from the genuine product. This refutes an inference from the shared reports. It is not a bound on the genuine primes.
+**Discharges / Extends** The supplied adversarial construction now has a kernel-checked finite envelope at height 2. The argument for arbitrary finite divisor probes below is in ordinary mathematics.
 
-The signed step past the divisor form of (log n)^2 keeps the signs on one formal prime and on a product of two formal primes. The first inequality is -w ≤ w for every rational w with 0 ≤ w. The mod-5 character keeps the component identity χ(2)χ(3) = χ(1). The principal character modulo 4 sends 2 to 0, and the Lambda identity at 2 stays 0 + log 2 = log 2.
+**Counterexamples / Excluded Scope** The genuine Dirichlet-character remainder and its implication for zeros remain open on this independent route.
 
-## First open line
+**Lean / Rust / Receipt Pointers** [Finite envelope](RivalWitness.lean) · [Formal sign and character controls](SignedStep.lean) · [Search DAG](rival_dag.json) · [Gate input](rival_work.json) · [Gate proposal](rival_proposal.json)
 
-Unproved. No declaration states it, and it is not a theorem of this run.
+## The finite envelope and the actual sum
 
-For every integer q ≥ 1, every Dirichlet character χ modulo q, every ε > 0, and every real x ≥ 2, the remainder R_χ(x) satisfies |R_χ(x)| ≤ C_{q,ε} x^{1/2+ε}.
+Write $a_H(p)=1$ for $p\le H$ and $a_H(p)=2^{-p}$ otherwise. At $H=2$ and real $x\ge2$ let $N=\lfloor x\rfloor$. The actual prime sum obeys
+$$
+0\le\widetilde\theta_2(x)=\log 2+\sum_{2<p\le N}2^{-p}\log p
+<2+\sum_{2<p\le N}p2^{-p}<3.
+$$
+The strict first comparison uses $\log p<p$. For the second, the numerator of the selected tail with denominator $2^N$ is initially zero at $N=2$. Each step doubles it and adds $n$ if the new index $n$ is selected. For every Boolean selector, Lean proves that its numerator plus $N+2$ is at most $2^N$. Selecting the primes gives the displayed inequality. The bound applies at each real cutoff because the sum depends only on its floor.
 
-Also unproved, with the same status: for every modulus N ≥ 1, every Dirichlet character χ modulo N, and every complex s with 0 < Re s < 1, L(s, χ) = 0 implies Re s = 1/2. The principal pole at s = 1, the Euler factors of an imprimitive character, and reflection by the conjugate primitive character stay part of that unmet statement. The Init-only checker has no Mathlib character and no real logarithm, and this run did not form a theorem with those quantifiers.
+At cutoff 8 the selected numerator **including the head bound** is $662$ at denominator $256$, or $331/128$. The actual sum is $\log 2+(\log 3)/8+(\log 5)/32+(\log 7)/128$. The printed $-5$ is $3-8$. With the center $x-1$ used by the GRH mission, the actual discrepancy at 8 is strictly below $331/128-7=-565/128$. The output fields `law_left` and `law_right` instantiate a formal rational input at 3. The prime-3 theorem works for every nonzero rational input.
 
-## Failed routes
+## What another prime check could establish
 
-Skip these on a later run.
+countermodel: Given a finite audit of cutoffs and divisor identities, take $H$ at least 2 and at least every integer or cutoff tested. Define $\widetilde\Lambda_H(p^j)=a_H(p)\log p$ for $j\ge1$, and zero elsewhere. Every divisor of each audited integer lies below or at $H$. All audited weights, prefixes and divisor sums therefore agree with the genuine ones. The first prime beyond $H$ has a different multiplier. Beyond $H$, the entire prime tail is bounded by $\sum_{n>H}n2^{-n}$, so $\widetilde\theta_H(x)-(x-1)=-x+O_H(1)$.
 
-1. Inferring the square-root bound from agreement through H, positivity, the pointwise ceiling, and interval additivity. The rival has all four, and its centered sum is -x + O_H(1).
-2. Treating the supplied hyperbola split, or the supplied 4q J log(2x) remainder, as the new step.
-3. Treating the signed square identity as a bound on R_χ. The square sits at a larger scale, and a smooth weight can hide the single-prime factor 2^{-p}.
-4. Transferring a saving on (log n)^2, or on the integer diagonal, back to the character sum of Λ(n). That transfer is unproved.
-5. Using -w ≤ w, or |χ| ≤ 1, as a discharge of the analytic step.
-6. Citing the frozen compact endpoints.
+obstructs: Prefix agreement, support, positivity, the pointwise ceiling, additivity, and any fixed finite list of divisor-law checks together cannot imply the square-root bound for all sequences satisfying those reports. The real von Mangoldt sequence additionally satisfies the divisor law at every integer. The hard inference is extracting a quantitative bound from genuine arithmetic.
 
-S(n) is used only as the existing presentation-cost comparison `same_demand_different_presentation`. It is not a zero locator.
+## Which calculations reached the remainder?
 
-## One next operation
+The two rational polynomial expansions and the inequality $-w\le w$ for $w\ge0$ contain no sum over a growing range. The mod-5 calculations evaluate two character-table products. The mod-4 example sets the even term to zero at the integer 2. These are checks of signs and local factors. The submitted modules prove no estimate for the genuine signed remainder at any unbounded range of cutoffs.
 
-At the prime 3, compare the genuine divisor identity, whose multiplier is 1, with the rival product whose multiplier is 1/8. Keep the genuine identity, and refuse any continuation that substitutes the rival multiplier inside R_χ. That comparison distinguishes the genuine survivor from the rival. It does not prove the open bound.
+For a concrete first open case, take modulus one, $J=\lfloor\sqrt x\rfloor$, $K=\lfloor x/(J+1)\rfloor$, $M(y)=\sum_{d\le y}\mu(d)$ and $g(y)=y\log y-y+1$. The remainder after the supplied hyperbola split is
+$$
+R_1(x)=\sum_{k\le K}\log k\,[M(x/k)-M(J)]
++\sum_{d\le J}\mu(d)g(x/d)-(x-1).
+$$
+The next operation is to derive a bound for these signed terms **together**, keeping the centering contribution, over an unbounded range of $x$. State the saving and its uniformity at the first inequality. Rechecking the multiplier at 3 reproduces `exact_law_fails_at_three`. The full target requires, for each $q\ge1$ and each $\varepsilon>0$, a finite $C_{q,\varepsilon}$ bounding $|R_\chi(x)|/x^{1/2+\varepsilon}$ for all characters modulo $q$ and all real $x\ge2$, followed by the analytic implication for their zeros.
+
+## Replay scope
+
+With the pinned Lean toolchain, run `lean -DwarningAsError=true RivalWitness.lean` and `lean -DwarningAsError=true SignedStep.lean` here. The modules print theorem dependencies. Run `dda_gate verify --work-packet rival_work.json --proposal rival_proposal.json` for the binary packet. It checks one residual projection and returns `Pass / OpenObstruction` with promotion disabled.
+
+The [submitted tape](rival_ddc_trace.jsonl) is historical evidence. Its two refusal rows change state, its final projection follows a refusal without a restart, and it omits the Woland opening sequence. The `C1` label records a sibling calculation. The tape supplies no cochain lift. Its single-operation gate receipt does not certify the five-row history or its analytic prose.

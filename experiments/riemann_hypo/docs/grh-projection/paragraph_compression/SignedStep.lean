@@ -23,7 +23,7 @@ equals `χ(1)` on both components. That identity stays an equality.
 
 Imprimitive change: the principal character modulo 4 sends every even integer
 to `0`, including `2`, while the von Mangoldt identity at `2` is still
-`0 + log 2 = log 2`. The weighted divisor sum therefore drops the Euler factor.
+`0 + log 2 = log 2`. The displayed finite sum therefore omits the term at 2. An Euler product identity would also require a theorem about the L-function.
 The Lambda identity itself is unchanged.
 -/
 
@@ -122,4 +122,4 @@ end GRH.SignedStep
 #print axioms GRH.SignedStep.imprimitive_weighted_sum
 #print axioms GRH.SignedStep.imprimitive_drops_euler
 
-#eval IO.println s!"signed_square_kept prime_and_two_primes first_sign_drop=-w<=w exact_range=every_Rat_w_with_0_le_w not_a_bound_on_R complex_change chi5_2=({(GRH.SignedStep.chi5 2).re},{(GRH.SignedStep.chi5 2).im}) chi5_3=({(GRH.SignedStep.chi5 3).re},{(GRH.SignedStep.chi5 3).im}) chi5_4=({(GRH.SignedStep.chi5 4).re},{(GRH.SignedStep.chi5 4).im}) mul_2_3=({(GRH.SignedStep.cmul (GRH.SignedStep.chi5 2) (GRH.SignedStep.chi5 3)).re},{(GRH.SignedStep.cmul (GRH.SignedStep.chi5 2) (GRH.SignedStep.chi5 3)).im}) component_identity_kept imprimitive_change chi_mod4_1={GRH.SignedStep.chiPrincipalMod4 1} chi_mod4_2={GRH.SignedStep.chiPrincipalMod4 2} lambda_identity_unchanged euler_factor_dropped"
+#eval IO.println s!"signed_square_kept prime_and_two_primes first_sign_drop=-w<=w exact_range=every_Rat_w_with_0_le_w not_a_bound_on_R complex_change chi5_2=({(GRH.SignedStep.chi5 2).re},{(GRH.SignedStep.chi5 2).im}) chi5_3=({(GRH.SignedStep.chi5 3).re},{(GRH.SignedStep.chi5 3).im}) chi5_4=({(GRH.SignedStep.chi5 4).re},{(GRH.SignedStep.chi5 4).im}) mul_2_3=({(GRH.SignedStep.cmul (GRH.SignedStep.chi5 2) (GRH.SignedStep.chi5 3)).re},{(GRH.SignedStep.cmul (GRH.SignedStep.chi5 2) (GRH.SignedStep.chi5 3)).im}) component_identity_kept imprimitive_change chi_mod4_1={GRH.SignedStep.chiPrincipalMod4 1} chi_mod4_2={GRH.SignedStep.chiPrincipalMod4 2} lambda_identity_unchanged finite_even_term_zero"
