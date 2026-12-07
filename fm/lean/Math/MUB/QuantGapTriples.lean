@@ -1,5 +1,5 @@
-import MUB.Model
-import MUB.QuantGapReduction
+import Model
+import QuantGapReduction
 import Mathlib.LinearAlgebra.UnitaryGroup
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.LinearCombination

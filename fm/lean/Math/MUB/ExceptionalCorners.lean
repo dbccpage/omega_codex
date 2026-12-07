@@ -143,7 +143,17 @@ theorem triples_nodup : triples.Nodup := by decide
 theorem triples_complete :
     ∀ i j k : Fin 6, i.val < j.val → j.val < k.val →
       (i.val, j.val, k.val) ∈ triples := by
-  decide
+  have h : ((List.finRange 6).all fun i =>
+      (List.finRange 6).all fun j =>
+        (List.finRange 6).all fun k =>
+          !(i.val < j.val && j.val < k.val) || (i.val, j.val, k.val) ∈ triples) = true := by
+    decide
+  intro i j k hij hjk
+  have hi := List.all_eq_true.mp h i (List.mem_finRange i)
+  have hj := List.all_eq_true.mp hi j (List.mem_finRange j)
+  have hk := List.all_eq_true.mp hj k (List.mem_finRange k)
+  simp [hij, hjk] at hk
+  exact hk
 
 theorem triples_sound :
     ∀ t ∈ triples, t.1 < t.2.1 ∧ t.2.1 < t.2.2 ∧ t.2.2 < 6 := by

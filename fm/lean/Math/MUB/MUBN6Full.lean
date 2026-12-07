@@ -1,5 +1,5 @@
-import MUB.Smoke
-import MUB.Model
-import MUB.IntervalSoundness
-import MUB.CoverTreeSoundness
-import MUB.ReflectedSlices
+import Smoke
+import Model
+import IntervalSoundness
+import CoverTreeSoundness
+import ReflectedSlices

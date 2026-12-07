@@ -7,7 +7,7 @@ use std::path::Path;
 use serde::Serialize;
 use sha2::{Digest, Sha256};
 
-use crate::apache_verifier::{verify_global_certificate, Verdict};
+use crate::omega_comparison::apache_verifier::{verify_global_certificate, Verdict};
 
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize)]
 pub enum ArtifactLane {
@@ -298,18 +298,18 @@ fn sha256_file(path: &Path) -> Result<String, String> {
 mod tests {
     use super::*;
 
-    fn crate_root() -> &'static Path {
-        Path::new(concat!(env!("CARGO_MANIFEST_DIR"), "/../../.."))
+    fn crate_root() -> std::path::PathBuf {
+        super::experiments_root()
     }
 
     #[test]
     fn checked_manifest_hashes_match_present_receipts() {
-        check_manifest_hashes(crate_root()).expect("checked manifest hashes");
+        check_manifest_hashes(&crate_root()).expect("checked manifest hashes");
     }
 
     #[test]
     fn global_certificate_target_is_non_ignored_and_terminalizes_missing_artifacts() {
-        match global_certificate_target_status(crate_root()) {
+        match global_certificate_target_status(&crate_root()) {
             GlobalCertificateStatus::Ready => {}
             GlobalCertificateStatus::MissingArtifacts(missing) => {
                 assert!(missing.iter().any(|m| m
@@ -321,4 +321,21 @@ mod tests {
             }
         }
     }
+}
+
+#[cfg(test)]
+fn experiments_root() -> std::path::PathBuf {
+    let manifest_dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    if let Some(parent) = manifest_dir.parent() {
+        if parent.join("kits").is_dir() || parent.join("evidence").is_dir() {
+            return parent.to_path_buf();
+        }
+    }
+    for ancestor in manifest_dir.ancestors() {
+        let candidate = ancestor.join("experiments/mub_derivations");
+        if candidate.join("kits").is_dir() || candidate.join("evidence").is_dir() {
+            return candidate;
+        }
+    }
+    manifest_dir.to_path_buf()
 }

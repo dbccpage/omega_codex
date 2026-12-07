@@ -1,4 +1,4 @@
-import Tfqm.SzollosiLaurentPairing
+import SzollosiLaurentPairing
 
 /-!
 Laurent exponents for M = [ A B ; B* -A* ], with six independent unit

@@ -104,17 +104,39 @@ pub fn module_config(module: &str) -> Result<ModuleConfig, String> {
 
 /// Source identity used by reviewed receipts. Resolve it with recorded_lean_path before reading.
 pub fn module_source_rel(module: &str) -> String {
-    // The reviewed Diţă receipts still name the lowercase paths in the relocation map.
-    if module == "DitaTorus" || module.starts_with("DitaTorus.") {
-        let recorded = format!("fm/lean/mub/{}.lean", module.replace('.', "/"));
-        if codex_check_common::current_lean_source(&recorded) != recorded {
-            return recorded;
-        }
+    if module == "DitaTorus" || module.starts_with("DitaTorus_") || module.starts_with("DitaTorus.") {
+        let flat = if module == "DitaTorus" {
+            "DitaTorus".to_string()
+        } else {
+            format!(
+                "DitaTorus_{}",
+                module.trim_start_matches("DitaTorus_").trim_start_matches("DitaTorus.")
+            )
+        };
+        return format!("fm/lean/Math/MUB/{flat}.lean");
     }
-    // The Tfqm pairing import keeps its receipt identity and resolves to the shared MUB body.
-    if matches!(module, "MUB.AgreementMargin" | "MUB.CenterLocus" | "MUB.CubeFibers"
-        | "MUB.SzollosiLaurentPairing" | "MUB.FramePotential" | "MUB.QuaternionicMUB6" | "MUB.TwoCirculant") {
-        return format!("fm/lean/Math/{}.lean", module.replace('.', "/"));
+    if module == "Tfqm.SzollosiLaurentPairing" {
+        return "fm/lean/Math/MUB/SzollosiLaurentPairing.lean".to_string();
+    }
+    if matches!(
+        module,
+        "AgreementMargin"
+            | "CenterLocus"
+            | "CubeFibers"
+            | "SzollosiLaurentPairing"
+            | "FramePotential"
+            | "QuaternionicMUB6"
+            | "TwoCirculant"
+            | "MUB.AgreementMargin"
+            | "MUB.CenterLocus"
+            | "MUB.CubeFibers"
+            | "MUB.SzollosiLaurentPairing"
+            | "MUB.FramePotential"
+            | "MUB.QuaternionicMUB6"
+            | "MUB.TwoCirculant"
+    ) {
+        let flat = module.strip_prefix("MUB.").unwrap_or(module);
+        return format!("fm/lean/Math/MUB/{flat}.lean");
     }
     codex_check_common::lean_module_source(module)
 }

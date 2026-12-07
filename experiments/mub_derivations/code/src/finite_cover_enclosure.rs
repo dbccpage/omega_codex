@@ -13,8 +13,8 @@ use num_bigint::BigInt;
 use num_rational::BigRational;
 use num_traits::{One, Signed, Zero};
 
-use crate::exact::cyclotomic::Cyc;
-use crate::exact::interval::Interval;
+use crate::omega_comparison::exact::cyclotomic::Cyc;
+use crate::omega_comparison::exact::interval::Interval;
 
 /// A degenerate interval `[x, x]`.
 pub fn ival_point(x: BigRational) -> Interval {
@@ -163,7 +163,7 @@ pub fn rat_abs(x: &BigRational) -> BigRational {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use crate::exact::cyclotomic::{icyc, ri, sqrt2 as cyc_sqrt2, Cyc};
+    use crate::omega_comparison::exact::cyclotomic::{icyc, ri, sqrt2 as cyc_sqrt2, Cyc};
 
     fn rad() -> Radicals {
         Radicals::new(40)

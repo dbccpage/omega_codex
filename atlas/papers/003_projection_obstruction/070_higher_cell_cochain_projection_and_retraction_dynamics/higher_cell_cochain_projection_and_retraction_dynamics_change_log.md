@@ -2,6 +2,27 @@
 
 # PO-034 change log
 
+## 2026-12-07: non-release Section 6 witness updates (PO-005 and PO-017)
+
+Non-release manuscript edit to Section 6 of
+`higher_cell_cochain_projection_and_retraction_dynamics.md`:
+
+- **Edit 1 (PO-005 off-diagonal semigroup-defect replay):** Replaced the
+  Proposition 6.2 boundary paragraph with the explicit formulas for
+  $\mathfrak M_{t,s}$, the third-order two-variable Taylor expansion and
+  fourth-order terms, the step-order asymmetry observation, the 50-digit
+  replay along six off-diagonal paths, and the uniform $120\times 120$ grid
+  supremum $6.96$ over $(0,0.01]^2$.
+- **Edit 2 (PO-017 rational matrix homotopy witness):** Replaced the
+  retraction-homotopy open-script paragraph with the explicit two-degree
+  $\mathbb{Q}$-matrix complex ($d_S\in\{0,1\}$), block-algebra verification
+  of $dh+hd=0$ for $d_S=0$, and exact values $\Phi_{\mathrm{ret}}(\varepsilon)=2$
+  (for $d_S=0$) and $\Phi_{\mathrm{ret}}(\varepsilon)=0$ (for $d_S=1$) under the
+  entrywise $\ell^1$ matrix norm.
+
+PDF, TeX, claim-ledger YAML, and deposit hashes were not regenerated.
+Authority effect: None.
+
 ## 2026-10-11: release-receipt consolidation
 
 The adjacent release-validation JSON now lives in `docs/release_receipt_2026-10-10.json`,

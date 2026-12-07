@@ -43,7 +43,7 @@ The three strands came from the numbered folders in the
 [pre-move education tree](https://github.com/dbccpage/omega_codex/tree/8fde2d2793a6e77f1d27480f93fa16d904efc966/education).
 The import manifest preserves their earlier locations and digests.
 
-For current links from the teaching strands to the DAG, the Atlas and the archived reviews, see the [Genesis evidence crosswalk](../atlas/papers/000_genesis/docs/provenance_crosswalk.md).
+For current links from the teaching strands to the DAG, the Atlas and the archived reviews, see the [Genesis evidence crosswalk](../atlas/papers/000_anomalon_cosmos/ANA-003-GEN/docs/provenance_crosswalk.md).
 
 ## Dependencies and replay limits
 

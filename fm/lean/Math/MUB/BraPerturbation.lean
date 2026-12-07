@@ -1,4 +1,4 @@
-import MUB.RaysAndCharts
+import RaysAndCharts
 import Mathlib.Analysis.CStarAlgebra.Matrix
 import Mathlib.Data.Fin.VecNotation
 import Mathlib.Data.Complex.BigOperators

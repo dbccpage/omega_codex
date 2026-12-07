@@ -18,7 +18,7 @@
 use num_bigint::BigInt;
 use num_rational::BigRational;
 
-use crate::interval::{dot_z, exp_2pi_i, omega_roots, ScaleR, ScaleZ};
+use crate::n6_cover::interval::{dot_z, exp_2pi_i, omega_roots, ScaleR, ScaleZ};
 
 /// Canonical Tao 6x6 exponent matrix modulo 3 (matches `OAI.MUB6.taoExponent` in Lean).
 /// Entry `(j, k)` represents `omega^{TAO_EXPONENT[j][k]}` with `omega = exp(2*pi*i/3)`.

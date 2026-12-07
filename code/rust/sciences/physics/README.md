@@ -4,11 +4,11 @@
 
 The Rust physics area is rooted here. Quantum topics live beneath [quantum_physics](quantum_physics/Cargo.toml); general relativity lives beneath [relativity/general_relativity](relativity/general_relativity/Cargo.toml); action-replay verification lives beneath [verification/least_action_replay](verification/least_action_replay/Cargo.toml).
 
-The quantum library groups states, observables, measurement, foundations, dynamics, channels, information, computing, many-body systems, matter, scattering, gravity, representations, and verification into subject folders. Existing Cargo package names remain in use (`14` manifests currently under `sciences/physics/`; `13` remain here after M3 relocates `omega_mub`).
+The quantum library groups states, observables, measurement, foundations, dynamics, channels, information, computing, many-body systems, matter, scattering, gravity, representations, and verification into subject folders. Existing Cargo package names remain in use (`13` manifests under `sciences/physics/` after `omega_mub` relocated to `code/rust/math/mub/`).
 
 ## Current Physics Packages
 
-### Quantum packages (`11` manifests under `quantum_physics/`)
+### Quantum packages (`10` manifests under `quantum_physics/`)
 
 | Subject | Cargo package | Package manifest | Target tier & migration notes |
 |---|---|---|---|
@@ -22,7 +22,7 @@ The quantum library groups states, observables, measurement, foundations, dynami
 | Semiclassical action wave | `tfqm_classical_action_wave` | [semiclassical/classical_action_wave/Cargo.toml](quantum_physics/semiclassical/classical_action_wave/Cargo.toml) | `Tier 3` — stays |
 | Tensor composition | `tfqm_tensor_composition` | [states/tensor_composition/Cargo.toml](quantum_physics/states/tensor_composition/Cargo.toml) | `Tier 3` — stays |
 | Gleason verification | `tfqm_gleason_checks` | [verification/gleason_checks/Cargo.toml](quantum_physics/verification/gleason_checks/Cargo.toml) | `Tier 3` — breaks `L3 -> L7` `codex_check_common` dep in M4 |
-| MUB applications/research | `omega_mub` | [mub/Cargo.toml](quantum_physics/mub/Cargo.toml) | **Current only — M3 relocates** to [`math/mub/systems/`](../../math/mub/README.md) (`Tier 1b` + `Tier 5` `runtime_bridge/`) |
+| MUB applications/research | `omega_mub` | [math/mub/Cargo.toml](../../math/mub/Cargo.toml) | **Relocated** to [`code/rust/math/mub/`](../../math/mub/README.md) (synced 1:1 with `experiments/mub_derivations/code/src/`) |
 
 ### Relativity & Verification packages (`3` manifests)
 

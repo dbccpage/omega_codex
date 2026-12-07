@@ -18,9 +18,11 @@ from pathlib import Path
 
 def _find_repo_root(start: Path) -> Path:
     for candidate in start.parents:
-        if (candidate / "atlas" / "papers" / "000_genesis").is_dir():
+        if (candidate / "atlas" / "papers" / "000_anomalon_cosmos" / "ANA-003-GEN").is_dir():
             return candidate
-    raise FileNotFoundError(f"Could not locate atlas/papers/000_genesis above {start}")
+    raise FileNotFoundError(
+        f"Could not locate atlas/papers/000_anomalon_cosmos/ANA-003-GEN above {start}"
+    )
 
 
 HERE = Path(__file__).resolve().parent

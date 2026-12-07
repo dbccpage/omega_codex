@@ -2,7 +2,7 @@
 
 **AuthorityEffect:** None.  
 **Status:** Draft Rebuild Outline & Level Index (`ANA-000-PREGEN`, `ANA-001-SN`, `ANA-002-MSSN` scaffolded; `ANA-001-SN` docs & paper ingested).  
-**Legacy Baseline Reference (Read-Only Sources):** [`atlas/papers/000_genesis/`](../000_genesis/README.md), [`fm/lean/`](../../../fm/lean/), [`code/rust/`](../../../code/rust/ARCHITECTURE.md), [`dag/`](../../../dag/README.md), [`experiments/0_u0_u1_genesis_results/`](../../../experiments/0_u0_u1_genesis_results/README.md), and [`experiments/anomalon_cosmos/sn_arithmetic/`](../../../experiments/anomalon_cosmos/sn_arithmetic/README.md).
+**Legacy Baseline Reference (Read-Only Sources):** [`ANA-003-GEN/`](ANA-003-GEN/README.md) *(relocated from `atlas/papers/000_genesis/`)*, [`fm/lean/`](../../../fm/lean/), [`code/rust/`](../../../code/rust/ARCHITECTURE.md), [`dag/`](../../../dag/README.md), [`experiments/0_u0_u1_genesis_results/`](../../../experiments/0_u0_u1_genesis_results/README.md), and [`experiments/anomalon_cosmos/sn_arithmetic/`](../../../experiments/anomalon_cosmos/sn_arithmetic/README.md).
 
 This folder is the single target home for compressing the Anomalon Cosmos core ladder—formerly split across `U0`, `U1`, `Pre-Genesis`, `S(n)`, `MSS-N`, Finite Obstruction Calculus, Authorization Incompleteness, and `WDP`—into one small, non-redundant hierarchy. Existing folders remain untouched read-only sources until each level is transferred and verified.
 
@@ -41,7 +41,7 @@ atlas/papers/000_anomalon_cosmos/
 │   ├── code/test/
 │   ├── docs/
 │   └── education/            # Relocated MSS-N strand (formerly education/003_mssn/)
-├── ANA-003_tbd/              # Level 3: Open slot (see §2 Options A/B before naming)
+├── ANA-003-GEN/              # Level 3: Genesis unified atlas (relocated from atlas/papers/000_genesis/)
 └── ANA-004_wdp/              # Level 4: Witnessed Difference Programme (tentative; depends on ANA-003)
 ```
 
@@ -88,7 +88,7 @@ This table maps every active estate that will be compressed piece by piece into 
 
 | Source Estate | Exact Repo Path(s) | Primary Landing Target(s) | Intake Action |
 | --- | --- | --- | --- |
-| **Unified Atlas Draft (`000_genesis`)** | [`atlas/papers/000_genesis/`](../000_genesis/README.md) (`Ch01`–`Ch08`, `paper.md`, `docs/refuted_and_open_register.md`) | `ANA-000`..`ANA-004` | Compress `8` Lean chapters (`251` theorems) + `34` files down to 1 lean module + 1 paper per level; retire redundant crosswalks once cut over. |
+| **Unified Atlas Draft (`ANA-003-GEN`, formerly `000_genesis`)** | [`ANA-003-GEN/`](ANA-003-GEN/README.md) (`Ch01`–`Ch08`, `paper.md`, `docs/refuted_and_open_register.md`) | `ANA-000`..`ANA-004` | Compress `8` Lean chapters (`251` theorems) + `34` files down to 1 lean module + 1 paper per level; retire redundant crosswalks once cut over. |
 | **Root Lean Corpus (`fm/lean` & `education`)** | [`fm/lean/`](../../../fm/lean/), [`ANA-000-PREGEN/education/`](ANA-000-PREGEN/education/README.md) *(relocated from `education/001_pregenesis/`)*, [`ANA-001-SN/education/`](ANA-001-SN/education/README.md) *(relocated from `education/002_sn/`)*, [`ANA-002-MSSN/education/`](ANA-002-MSSN/education/README.md) *(relocated from `education/003_mssn/`)*, [`8_witnessed_difference_programme/`](../../../education/8_witnessed_difference_programme/) | `ANA-000`..`ANA-004`, `ANA-005+` | Pull only load-bearing definitions/theorems; bridge the 4 disjoint FOC pillars (`LocalCalculus`, `BoundaryCancellation`, `Obstruction`, `LocalGlobalObstructionSchema`) inside `ANA_004.lean`; drop wrapper/archive duplicates. |
 | **Rust Engine (`code/rust/`)** | [`code/rust/core/`](../../../code/rust/core/), `genesis_tm`, `auth_incompleteness`, [`code/rust/wdp/`](../../../code/rust/wdp/), `checks/checks_g01..g10`, `three_role_gate` | `ANA-000`, `ANA-003`, `ANA-004` | Link sovereign Rust executables/checks inside `verify.py` / `receipt.json` where parity matters (`wire_primitives`, `auth_incompleteness`, `wdp`, `coda/layer1..8`), without duplicating prose. |
 | **Derivation DAG (`dag/`)** | [`dag/derivation_dag.json`](../../../dag/README.md), [`dag/derivations/01_pregenesis/`](../../../dag/derivations/01_pregenesis/), [`02_genesis/`](../../../dag/derivations/02_genesis/), [`03_finite_obstruction/`](../../../dag/derivations/03_finite_obstruction/), [`04_authorization/`](../../../dag/derivations/04_authorization/), [`05_mssn_sn/`](../../../dag/derivations/05_mssn_sn/), [`06_wdp/`](../../../dag/derivations/06_wdp/), [`08_spine/`](../../../dag/derivations/08_spine/) | `ANA-000`..`ANA-004` (`07+` → `ANA-005+`) | Reconcile `DER-*` / `TFQ-*` / open `OWE-*` IDs into each level's intake table; preserve open obligations honestly rather than dropping them. |

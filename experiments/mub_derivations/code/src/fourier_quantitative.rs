@@ -445,7 +445,6 @@ pub fn mul_rational_unit(phase: &RatComplex, z: &RatComplex) -> Option<RatComple
 mod tests {
     use super::*;
     use std::io::Read;
-    use std::path::PathBuf;
 
     fn monomial_quartet() -> [Basis6; 4] {
         [
@@ -485,8 +484,7 @@ mod tests {
 
     #[test]
     fn declared_header_min_margin_is_below_eps() {
-        let path = PathBuf::from(env!("CARGO_MANIFEST_DIR"))
-            .join("../../../lean4/MUB/dita_torus_global_cover.json");
+        let path = lean_mub_dir().join("dita_torus_global_cover.json");
         let mut file = std::fs::File::open(&path)
             .unwrap_or_else(|err| panic!("open {}: {err}", path.display()));
         let file_len = file.metadata().expect("cover metadata").len();
@@ -608,4 +606,27 @@ mod tests {
         let not_bases = [model.clone(), model.clone(), model.clone(), model];
         assert!(select_monomial_gap(&not_bases).is_none());
     }
+}
+
+#[cfg(test)]
+fn lean_mub_dir() -> std::path::PathBuf {
+    let manifest_dir = std::path::Path::new(env!("CARGO_MANIFEST_DIR"));
+    if let Some(parent) = manifest_dir.parent() {
+        let standalone_lean = parent.join("lean4");
+        if standalone_lean.is_dir() {
+            if standalone_lean.join("MUB/v_eq_iu_compact_cover.json").is_file()
+                && !standalone_lean.join("v_eq_iu_compact_cover.json").is_file()
+            {
+                return standalone_lean.join("MUB");
+            }
+            return standalone_lean;
+        }
+    }
+    for ancestor in manifest_dir.ancestors() {
+        let candidate = ancestor.join("fm/lean/Math/MUB");
+        if candidate.is_dir() {
+            return candidate;
+        }
+    }
+    manifest_dir.to_path_buf()
 }
