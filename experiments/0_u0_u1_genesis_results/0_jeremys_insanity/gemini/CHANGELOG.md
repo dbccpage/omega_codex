@@ -4,6 +4,32 @@ Tracks every revision to Gemini's from-scratch containerless universe design bef
 
 ---
 
+## `v1.0` — 2026-12-06 (Three-Step Obstruction DAG Repair Pass: Contract Fixes, Capacity & Acquisition Receipts, Bounded Solver, and Interpretation Bridges)
+
+- **Lean formalization extended to `§15–§17` (`182` public theorems total: `73` `v0.8` + `57` `v0.9` + `52` `v1.0`, `3913` lines, zero warnings under Lean `4.33.0 -DwarningAsError=true`, `0 sorry`, `0` custom assumptions, `0` `Classical.choice`: `83` none, `46` `[propext]`, `2` `[Quot.sound]`, `51` `[propext, Quot.sound]`):**
+  1. **Batch 1 — Concrete Contract & Boundary Repairs (`O050`, `O058`):**
+     - `CapabilityTriad` (`O050`): added `anchoredCheck_false_world_counterexample`, observation-indexed `ObsVerifierSound` / `ObsVerifierComplete` (`obsVerifierSound_fst_iff`, `obsVerifierComplete_fst_iff`), `AnchoredClaimCorrect` (`anchoredCheck_claim_correct`, `anchoredCheck_claim_complete`), and `anchoredPositiveCheck` (`anchoredPositiveCheck_sound`, `anchoredPositiveCheck_complete`, `anchoredPositiveCheck_rejects_false_world`), while preserving `certify_succeeds_with_anchored_witness` under its actual `w.2 = true` branch.
+     - `Endogenous` (`O058`): qualified mirror pooling docstring by `0 < k`, added `mirror_zero_copies_cannot_recover_person`, and proved `mirror_positive_copies_recover_person`.
+  2. **Batch 2 — Capacity, Operational Acquisition, Preservation & Decoding (`§15`, `O023`, `O024`, `O055`, `O030`):**
+     - `O023`: exhibited `uncertified_unit_to_fin4_lawfulLift`, added `CertifiedStage`, proved `certified_unit_to_fin4_rejected_under_id_cap` and `certified_fin4_resolves_at_cap4`.
+     - `O024`: added `OperationalLift` pairing `LawfulLift` with a `ReplyTree` acquisition program (`noBuild_cannot_acquire_bitA` negative control vs. `buildAndInspect_operational_lift_bitA` positive control).
+     - `O055`: exhibited `retract_forget_divergence_witness`, proved `forget_embed_and_zeroCost_forces_repCompat` and `forget_embed_and_zeroCost_blocks_obstruction_resolution`, contrasted with `image_restricted_forget_embed_allows_rule1_split`.
+     - `O030`: proved `resolves_not_implies_eliminable_empty`, constructive `decodeFromRoster` (`resolves_implies_eliminable_of_roster`, `resolves_implies_eliminable_of_roster_and_obstruction`), and `SigmaRepImage` (`resolves_gives_sigma_image_decoder`).
+  3. **Batch 3 — Forced Towers, Action Timing, Bounded Solver, Adapters, Lookahead & Growth (`§16`, `O025`, `O026`, `O040`, `O017`, `O028`, `O029`):**
+     - `O025`: proved `constant_tower_inhabits_witnessTower`, `constant_step_not_forced`, `glyphTally_eq_init_plus_sum`, and constructed `ForcedStepReceipt` / `ForcedWitnessPrefix` / `twoStepForcedFin3` (`1 → 2 → 3` under `HasCapacity id`).
+     - `O040`: formalized `selectorSys`, `legacy_adaptive_depth1_fails_selector`, `ReadThenActStrategy` (`readThenAct_depth1_recovers_selector`), and `embedLegacyStrategy_correct`.
+     - `O026`: built finite `Depth1Prog` candidate grammar with complete `Roster`s, executable `solveBoundedDepth1`, `IncompleteSearchOutcome`, and synthesized receipts `bounded_solver_selector_solved` and `bounded_solver_disturb_xor_blocked`.
+     - `O017`, `O028`, `O029`: added `DemandInterface` adapters (`staticAdapter`, `dynamicAdapter`, `triangleGluingAdapter`), `lookahead_beats_greedy_tie` on `Fin 4`, `fin3_maximal_injective_stabilizes`, and `cantor_demand_driver_step`.
+  4. **Batch 4 — Interpretation Bridges (`§17`, `O033`, `O056`, `O057`):**
+     - `O033`: decomposed `TripleCoherent` (`tripleCoherent_iff_defined_and_closed`), separating `allNone_triple_closed_not_defined` from `mod3_monodromy_defined_not_closed`.
+     - `O056`: added scaled-integer PR context tables `prCtxEq` / `prCtxNe` (`pr_context_tables_normalized`, `pr_context_tables_no_signalling`, `pr_context_tables_correlators`) and `pr_box_signed_strict_half_impossible` for `0 < W`.
+     - `O057`: added $\mathbb{Z}/2\mathbb{Z}$ graph cohomology quotients `H1Path3` (`h1Path3_subsingleton`) and `H1Cycle3` (`h1Cycle3_equiv_bool`, `h1Cycle3_single_defect_nonzero`).
+- **Prose, Support Docs, DAG & Reproducible Receipt:**
+  - Updated `jeremys_insanity.md` to `v1.0` (applying `O018` host ledger, `O060`–`O062` exact fixes, new `§4d`, verbatim `§5` Lean sync, and `§7`).
+  - Updated `compression_result.md` (3-column baseline vs. Genesis compression ledger for `O072`, `O068`, `O070`) and appended `O073` Provenance Addendum to `debate_record.md` without altering lines 1–80.
+  - Added [genesis_obstruction_dag.json](genesis_obstruction_dag.json) (`74` nodes, `82` acyclic `use_before` edges), [verify_gemini_receipt.py](verify_gemini_receipt.py), and [verification_receipt.json](verification_receipt.json).
+  - **Artifacts scope note (`O059`):** `gemini/jeremys_insanity.tex` and `gemini/jeremys_insanity.pdf` remain preserved historical `v0.8` snapshots (`O074` tracks any future optional `v1.0` PDF rebuild).
+
 ## `v0.9` — 2026-12-06 (Codex Round 2 Consolidation: `Carrier`, `Operational`, `OpenInterface`, `CapabilityTriad`, and `Endogenous` Self-Improvement)
 
 - **Lean formalization extended to `§10–§14` (`130` public theorems total, `2836` lines, zero warnings under `-DwarningAsError=true` on both Lean `4.33.0` and `4.35.0`, `0 sorry`, `0` custom assumptions, `0` `Classical.choice`: `57` none, `34` `[propext]`, `1` `[Quot.sound]`, `38` `[propext, Quot.sound]`):**
