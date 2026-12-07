@@ -1,0 +1,27 @@
+
+[project]
+name = "omega-engine-majorana"
+version = "0.1.0"
+description = "GF(2) parity obstruction terminalizer with replayable certificates"
+requires-python = ">=3.11"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Jeremy H. Carroll" }]
+
+[project.scripts]
+omega-majorana-demo = "demos.demo:main"
+omega-majorana-terminalize = "omega_engine_majorana.terminalizer:main"
+omega-majorana-dashboard = "omega_engine_majorana.dashboard:main"
+omega-majorana-homology = "omega_engine_majorana.arithmos.homology:main"
+omega-majorana-diff = "omega_engine_majorana.diff:main"
+omega-majorana-trace = "omega_engine_majorana.trace:main"
+omega-majorana-ambiguity-demo = "demos.ambiguity_demo:main"
+omega-majorana-tgp-demo = "omega_engine_majorana.tgp_demo:main"
+omega-majorana-gallery = "demos.gallery_demo:main"
+omega-majorana-ising-demo = "omega_engine_majorana.ising_demo:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+exclude = ["artifacts*", "tests*", "docs*", "demos*"]

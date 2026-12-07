@@ -2,16 +2,18 @@
 
 AuthorityEffect: None.
 
-The consolidated record in this folder is the quartet under `cosmos/`.
+The consolidated record in this folder is `cosmos/`: the monograph, its TeX and PDF, the Lean files, and the Python checks.
 
 | File | Role |
 | --- | --- |
-| [cosmos/cosmos.md](cosmos/cosmos.md) | Monograph: ballot D1–D16, §6, the eight prompt distinctions, and the compression ledger |
-| [cosmos/cosmos.lean](cosmos/cosmos.lean) | Init-only Lean 4 file, elaborated on `leanprover/lean4:v4.33.0` |
+| [cosmos/cosmos.md](cosmos/cosmos.md) | Monograph: ballot D1–D16, §6, the eight prompt distinctions, the ANA-000 / S(n) / MSS-N reading set, the authorization toy, the finite-fuel interface, the glyph-capacity counts, the school door, and the compression ledger |
+| [cosmos/cosmos.lean](cosmos/cosmos.lean) | Init-only ground file, elaborated on `leanprover/lean4:v4.33.0`. This compression did not edit it |
 | [cosmos/cosmos.tex](cosmos/cosmos.tex) | LaTeX rendering of that monograph |
 | [cosmos/cosmos.pdf](cosmos/cosmos.pdf) | PDF compiled from `cosmos.tex` |
+| [cosmos/AuthorizationCore.lean](cosmos/AuthorizationCore.lean), [OpenTerms.lean](cosmos/OpenTerms.lean), [QuotientReport.lean](cosmos/QuotientReport.lean), [ReportMinimum.lean](cosmos/ReportMinimum.lean), [GlyphCapacity.lean](cosmos/GlyphCapacity.lean), [GenesisExamples.lean](cosmos/GenesisExamples.lean), [OmegaCodexSheet.lean](cosmos/OmegaCodexSheet.lean) | Lean files for the authorization toy, the finite-fuel interface, the quotient decoder, the 5-cycle width, the glyph-capacity counts, the audio-sheet models, and the OmegaCodex excerpt |
+| [cosmos/cosmos_checks.py](cosmos/cosmos_checks.py) | Recomputes the toy split, the sample demand count, the class integers, the fuel tuple, the Euler sums, the two-swap costs, and the OmegaCodex integers |
 
-`ASI/`, `audio/`, and [0_woland_retinue_solver.md](0_woland_retinue_solver.md) are unchanged by this consolidation. The ASI prompt and answers remain [ASI/README.md](ASI/README.md), [ASI/asi_prompt.md](ASI/asi_prompt.md), [ASI/deepseek.md](ASI/deepseek.md), [ASI/astra6_2_max.md](ASI/astra6_2_max.md), [ASI/OpenTerms.lean](ASI/OpenTerms.lean), [ASI/fugu.md](ASI/fugu.md), [ASI/fugu_asi_limits.md](ASI/fugu_asi_limits.md), and [ASI/nemotron.md](ASI/nemotron.md). The audio index is [audio/README.md](audio/README.md).
+`audio/` now holds the condensed sheet [audio/GENESIS_MATH.md](audio/GENESIS_MATH.md), [audio/GenesisExamples.lean](audio/GenesisExamples.lean), the Lean 4.33.0 pin, and [audio/verification.json](audio/verification.json). The four verbatim transcripts and their index are in [../_archive/audio_transcripts/](../_archive/audio_transcripts/). [0_woland_retinue_solver.md](0_woland_retinue_solver.md) stays in this folder. The ASI prompt and answers stay in this folder: [ASI/README.md](ASI/README.md), [ASI/asi_prompt.md](ASI/asi_prompt.md), [ASI/deepseek.md](ASI/deepseek.md), [ASI/astra6_2_max.md](ASI/astra6_2_max.md), [ASI/OpenTerms.lean](ASI/OpenTerms.lean), [ASI/fugu.md](ASI/fugu.md), [ASI/fugu_asi_limits.md](ASI/fugu_asi_limits.md), and [ASI/nemotron.md](ASI/nemotron.md). The copy elaborated with the monograph is [cosmos/OpenTerms.lean](cosmos/OpenTerms.lean). The audio-sheet copy elaborated with the monograph is [cosmos/GenesisExamples.lean](cosmos/GenesisExamples.lean). The OmegaCodex excerpt is [cosmos/OmegaCodexSheet.lean](cosmos/OmegaCodexSheet.lean). The four source modules stay at `fm/lean/Math/OmegaCodex/`.
 
 Questions from `01_mark-and-reader` through `08_frozen-genesis` are copied into the monograph. Those folders stay in the parent collection. Their `prompt.md` bytes are not rewritten here. `01_mark-and-reader` has no `prompt.md`.
 

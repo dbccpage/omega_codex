@@ -2,7 +2,7 @@
 
 <!-- markdownlint-configure-file { "MD013": false } -->
 
-The prompt archive that used to sit at `atlas/archive/000_genesis` is now a short reading set for ANA-000, S(n), and MSS-N: [reading order](atlas/archive/000_genesis/README.md). The rounds and seed prompts remain at commit `1bdb89977d6b9c05ac2942b101346630e58d1f88`.
+The prompt archive that used to sit at `atlas/archive/000_genesis` is now the ANA-000, S(n), and MSS-N reading set inside [cosmos](0_jeremys_insanity/cosmos/cosmos.md#ana-000-reading). The rounds and seed prompts remain at commit `1bdb89977d6b9c05ac2942b101346630e58d1f88`.
 
 ## Read from U0 toward the cosmos
 
@@ -34,9 +34,9 @@ This is a research perspective on the whole programme. The reading path asks at 
 
 | Read in this order | Try this first |
 | --- | --- |
-| [U0 and the cut](../../education/000_u0_eschaton/levels/07_swap_the_names.md) | Exchange the names on the slip. Find what the exchange preserves. |
+| [U0 and the cut](_archive/education_000_u0_eschaton/levels/07_swap_the_names.md) | Exchange the names on the slip. Find what the exchange preserves. |
 | [Pre-Genesis](../../education/001_pregenesis/README.md) and [U1 Genesis](../../fm/lean/U1/README.md) | Which terms come with the mark? In U1’s two-entry run, keep the entries and remove the instance that tells their readings apart. |
-| [What a record keeps](../../education/000_u0_eschaton/levels/10_does_tom_still_stand.md) and [who may use it](authorization_incompleteness/README.md) | Give Liv and Tom two sheets with the same joint verdict. Try Liv’s next filing on both. Then ask who may act on a checked receipt. |
+| [What a record keeps](_archive/education_000_u0_eschaton/levels/10_does_tom_still_stand.md) and [who may use it](authorization_incompleteness/README.md) | Give Liv and Tom two sheets with the same joint verdict. Try Liv’s next filing on both. Then ask who may act on a checked receipt. |
 | [MSS-N and S(n)](../../atlas/papers/000_genesis/docs/worked_examples_appendix.md) | Parse `<>` under two grammars. Name the task and the cost before you claim that a new glyph is necessary. |
 | [Witnessed Difference](../../dag/derivations/06_wdp/der_158_wdp_kernel_join_common_invariant_alignment.md) | Let one reader merge A with B and another merge B with C. See what any report available to either reader must forget. |
 | [Weights](../../dag/derivations/07_l1_emergence/README.md), [motion](../hamilton_noether_sources/start_here.md), and [curvature](../../atlas/archive/006_quantum_mechanics_and_gravity/000_general_relativity/REGGE_WALK.md) | Price a change on two differently weighted edges. Then follow the added terms in the free-particle and Regge models. |

@@ -28,6 +28,7 @@ EDUCATION_ROOTS = (
     "education/002_sn/",
     "education/003_mssn/",
     "education/004_u1_genesis/",
+    "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/",
 )
 ROOTS = (ATLAS, *DERIVATION_ROOTS, *EDUCATION_ROOTS)
 LINKED_SOURCES = frozenset({

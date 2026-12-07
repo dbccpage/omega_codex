@@ -26,6 +26,10 @@
 - **Finite Controls & Tests (`16` tests):** `code/controls/` (`chunk1`–`chunk4`) & `code/tests/` (`test_chunk1`–`test_chunk4`).
 - **Shared EBNF Recognizer Helper:** [code/grammar/check_grammars.py](code/grammar/check_grammars.py) (used by the active `education/` grammar conformance checkers).
 
+## Teaching strand (`education/`)
+
+`education/` is the U1 Genesis course. On 2026-12-07 it moved from `experiments/0_u0_u1_genesis_results/_archive/education_004_u1_genesis`. Its former path was `education/004_u1_genesis`. The entrance is [education/README.md](education/README.md). This tree is the teaching strand. It is outside the 34-file steady-state package counted below.
+
 ## Documentation & Custody Registers (`docs/`)
 
 - [docs/architecture_blueprint.md](docs/architecture_blueprint.md) — authorized `10`-root corpus census and `8`-chapter target architecture.
