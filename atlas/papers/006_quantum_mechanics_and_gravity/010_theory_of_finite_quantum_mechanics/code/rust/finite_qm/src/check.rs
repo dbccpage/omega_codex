@@ -98,6 +98,9 @@ impl<'a> Parser<'a> {
                 loop {
                     let key = self.parse_string()?;
                     self.eat(b':')?;
+                    if fields.iter().any(|(existing, _)| existing == &key) {
+                        return Err(format!("duplicate JSON key {key}"));
+                    }
                     let value = self.parse_value()?;
                     fields.push((key, value));
                     match self.peek().ok_or("unterminated object")? {
@@ -361,7 +364,19 @@ pub fn check_join(join_path: &Path, lean_dir: &Path, monograph_path: &Path) -> R
     let root = parse_json(&join_text)?;
     let claims = arr(get(obj(&root)?, "claims")?)?;
     let monograph = monograph_claims(&mono_text)?;
-    let mut sources = String::new();
+    // Each FQ section identifies its primary Lean declaration first on its Witness line.
+    let mut witnesses = HashMap::new();
+    let mut current = None;
+    for line in mono_text.lines() {
+        if line.starts_with('#') {
+            current = line.strip_prefix("### ").filter(|id| id.starts_with("FQ-"));
+        } else if let (Some(id), Some(row)) = (current, line.strip_prefix("- Witness:")) {
+            let name = row.split('`').nth(1).ok_or_else(|| format!("{id} missing witness name"))?;
+            if witnesses.insert(id, name).is_some() {
+                return Err(format!("duplicate witness row for {id}"));
+            }
+        }
+    }
     let mut decls: Vec<(String, String, String)> = Vec::new();
     for entry in fs::read_dir(lean_dir).map_err(|err| err.to_string())? {
         let entry = entry.map_err(|err| err.to_string())?;
@@ -371,14 +386,11 @@ pub fn check_join(join_path: &Path, lean_dir: &Path, monograph_path: &Path) -> R
         }
         let text = fs::read_to_string(&path).map_err(|err| err.to_string())?;
         collect_decls(&text, &mut decls);
-        sources.push_str(&text);
-        sources.push('\n');
     }
     let root_lean = lean_dir.join("../FiniteQM.lean");
     if root_lean.exists() {
         let text = fs::read_to_string(&root_lean).map_err(|err| err.to_string())?;
         collect_decls(&text, &mut decls);
-        sources.push_str(&text);
     }
     let mut seen = HashSet::new();
     let mut mechanized = 0u64;
@@ -404,6 +416,9 @@ pub fn check_join(join_path: &Path, lean_dir: &Path, monograph_path: &Path) -> R
             Value::String(name) => Some(name.clone()),
             _ => return Err(format!("{id} lean field is not a string or null")),
         };
+        if lean_name.as_deref().is_none() || lean_name.as_deref() != witnesses.get(id.as_str()).copied() {
+            return Err(format!("{id} declaration differs from the monograph witness"));
+        }
         if claim_type == "mechanized" {
             mechanized += 1;
             let name = lean_name.ok_or_else(|| format!("{id} mechanized claim has no lean name"))?;
@@ -423,8 +438,18 @@ pub fn check_join(join_path: &Path, lean_dir: &Path, monograph_path: &Path) -> R
             }
         } else {
             let marker = as_str(get(fields, "marker")?)?;
-            if !sources.contains(marker) {
-                return Err(format!("{id} marker {marker} not in Lean sources"));
+            let marker_name = if id == "FQ-HILBERT" {
+                // The witness is a structure and its status string has a separate declaration.
+                "hilbertRepresentationMarker"
+            } else {
+                witnesses[id.as_str()]
+            };
+            let expected = format!("\"{marker}\"");
+            if !decls.iter().any(|(kind, name, body)| {
+                kind == "def" && name == marker_name &&
+                    strip_lean_comments(body).split_once(":=").is_some_and(|(_, rhs)| rhs.trim() == expected)
+            }) {
+                return Err(format!("{id} marker differs from the value of {marker_name}"));
             }
             if let Some(name) = lean_name {
                 if decls.iter().any(|(kind, decl, _)| kind == "theorem" && decl == &name) {

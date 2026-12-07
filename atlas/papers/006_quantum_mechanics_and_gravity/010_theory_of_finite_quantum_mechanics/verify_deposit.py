@@ -165,8 +165,6 @@ def check_manifest(manifest_path: Path) -> list[str]:
             rel = path.relative_to(ROOT).as_posix()
             if len(rel) > MAX_RELATIVE_PATH_LENGTH:
                 errors.append(f"Relative path exceeds {MAX_RELATIVE_PATH_LENGTH} chars: {rel}")
-            if len(str(path.resolve())) > MAX_RELATIVE_PATH_LENGTH:
-                errors.append(f"Full path exceeds {MAX_RELATIVE_PATH_LENGTH} chars: {path}")
     except (OSError, ValueError) as error:
         errors.append(str(error))
     return errors

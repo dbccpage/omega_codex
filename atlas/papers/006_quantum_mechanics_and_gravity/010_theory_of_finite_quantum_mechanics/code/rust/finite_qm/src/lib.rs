@@ -14,14 +14,17 @@ impl Gauss {
     }
 
     pub fn norm_sq(self) -> i64 {
-        self.re * self.re + self.im * self.im
+        self.checked_norm_sq().expect("squared modulus exceeds i64")
+    }
+
+    pub fn checked_norm_sq(self) -> Result<i64, WitnessError> {
+        let re = self.re.checked_mul(self.re).ok_or(WitnessError::Overflow)?;
+        let im = self.im.checked_mul(self.im).ok_or(WitnessError::Overflow)?;
+        re.checked_add(im).ok_or(WitnessError::Overflow)
     }
 
     pub fn add(self, other: Self) -> Self {
-        Self {
-            re: self.re + other.re,
-            im: self.im + other.im,
-        }
+        self.checked_add(other).expect("Gaussian sum exceeds i64")
     }
 
     pub fn checked_add(self, other: Self) -> Result<Self, WitnessError> {
@@ -56,7 +59,7 @@ pub enum WitnessError {
     Overflow,
 }
 
-fn gcd(mut a: i64, mut b: i64) -> i64 {
+fn gcd(mut a: i128, mut b: i128) -> i128 {
     while b != 0 {
         let t = a % b;
         a = b;
@@ -70,15 +73,15 @@ impl Rational {
         if den == 0 {
             return Err(WitnessError::BadDenominator);
         }
-        let (mut n, mut d) = (num, den);
+        let (mut n, mut d) = (i128::from(num), i128::from(den));
         if d < 0 {
-            n = n.checked_neg().ok_or(WitnessError::Overflow)?;
+            n = -n;
             d = -d;
         }
         let g = gcd(n, d);
         Ok(Self {
-            num: n / g,
-            den: d / g,
+            num: i64::try_from(n / g).map_err(|_| WitnessError::Overflow)?,
+            den: i64::try_from(d / g).map_err(|_| WitnessError::Overflow)?,
         })
     }
 
@@ -102,7 +105,7 @@ pub fn born_l1_reencoding(amps: &[Gauss]) -> Result<Vec<Rational>, WitnessError>
     if amps.is_empty() {
         return Err(WitnessError::Empty);
     }
-    let weights: Vec<i64> = amps.iter().map(|a| a.norm_sq()).collect();
+    let weights: Vec<i64> = amps.iter().map(|a| a.checked_norm_sq()).collect::<Result<_, _>>()?;
     let total: i64 = weights.iter().try_fold(0i64, |acc, w| acc.checked_add(*w)).ok_or(WitnessError::Overflow)?;
     if total == 0 {
         return Err(WitnessError::ZeroMass);
@@ -122,8 +125,8 @@ pub struct CrossTerm {
 
 /// Two-path coherent weight against the ℓ1 sum of the separate weights.
 pub fn two_path_interference(a: Gauss, b: Gauss) -> Result<CrossTerm, WitnessError> {
-    let coherent = a.add(b).norm_sq();
-    let l1_sum = a.norm_sq().checked_add(b.norm_sq()).ok_or(WitnessError::Overflow)?;
+    let coherent = a.checked_add(b)?.checked_norm_sq()?;
+    let l1_sum = a.checked_norm_sq()?.checked_add(b.checked_norm_sq()?).ok_or(WitnessError::Overflow)?;
     let cross = coherent.checked_sub(l1_sum).ok_or(WitnessError::Overflow)?;
     Ok(CrossTerm {
         coherent,
@@ -194,8 +197,8 @@ pub fn sector_add(left: Sector, right: Sector) -> Result<Sector, WitnessError> {
 pub fn born_total(sector: Sector) -> Result<i64, WitnessError> {
     sector
         .a
-        .norm_sq()
-        .checked_add(sector.b.norm_sq())
+        .checked_norm_sq()?
+        .checked_add(sector.b.checked_norm_sq()?)
         .ok_or(WitnessError::Overflow)
 }
 
@@ -231,8 +234,8 @@ pub fn gate_triple(sector: Sector) -> Result<(i64, i64, i64), WitnessError> {
     let q2 = im_ab.checked_mul(2).ok_or(WitnessError::Overflow)?;
     let q3 = sector
         .a
-        .norm_sq()
-        .checked_sub(sector.b.norm_sq())
+        .checked_norm_sq()?
+        .checked_sub(sector.b.checked_norm_sq()?)
         .ok_or(WitnessError::Overflow)?;
     Ok((q1, q2, q3))
 }
@@ -325,7 +328,7 @@ pub struct Edge {
 }
 
 fn accumulate(dim: usize, edges: &[Edge], state: &[i64], by_target_filter: bool) -> Result<Vec<i64>, WitnessError> {
-    if state.len() != dim {
+    if state.len() != dim || edges.iter().any(|edge| edge.from >= dim || edge.to >= dim) {
         return Err(WitnessError::OutOfRange);
     }
     let mut out = vec![0i64; dim];
@@ -333,9 +336,6 @@ fn accumulate(dim: usize, edges: &[Edge], state: &[i64], by_target_filter: bool)
         for target in 0..dim {
             let mut acc = 0i64;
             for edge in edges.iter().filter(|edge| edge.to == target) {
-                if edge.from >= dim || edge.to >= dim {
-                    return Err(WitnessError::OutOfRange);
-                }
                 let term = edge.weight.checked_mul(state[edge.from]).ok_or(WitnessError::Overflow)?;
                 acc = acc.checked_add(term).ok_or(WitnessError::Overflow)?;
             }
@@ -343,9 +343,6 @@ fn accumulate(dim: usize, edges: &[Edge], state: &[i64], by_target_filter: bool)
         }
     } else {
         for edge in edges {
-            if edge.from >= dim || edge.to >= dim {
-                return Err(WitnessError::OutOfRange);
-            }
             let term = edge.weight.checked_mul(state[edge.from]).ok_or(WitnessError::Overflow)?;
             out[edge.to] = out[edge.to].checked_add(term).ok_or(WitnessError::Overflow)?;
         }
@@ -402,7 +399,7 @@ pub fn kraus_resolution(ops: &[Kraus]) -> Result<KrausResolution, WitnessError> 
         for inn in 0..2 {
             for out in 0..2 {
                 column_sums[inn] = column_sums[inn]
-                    .checked_add(op.matrix[out][inn].norm_sq())
+                    .checked_add(op.matrix[out][inn].checked_norm_sq()?)
                     .ok_or(WitnessError::Overflow)?;
             }
         }
@@ -435,7 +432,7 @@ pub fn channel_population_shadow(ops: &[Kraus]) -> Result<[[Rational; 2]; 2], Wi
         for out in 0..2 {
             for inn in 0..2 {
                 nums[out][inn] = nums[out][inn]
-                    .checked_add(op.matrix[out][inn].norm_sq())
+                    .checked_add(op.matrix[out][inn].checked_norm_sq()?)
                     .ok_or(WitnessError::Overflow)?;
             }
         }

@@ -11,6 +11,19 @@ This package contains the consolidated **Theory of Finite Quantum Mechanics (TFQ
 
 Passing package checks establishes byte integrity and exact finite algebraic consistency on the declared discrete cases and mechanized Lean declarations. It does not establish continuum Hilbert space, continuum QED/QCD, continuum quantum gravity, or unstated physical interpretations. Where results depend on external terms (such as Born uniqueness, Gleason continuity, CPTP lifting, or product-rule derivations), those terms and scope fences are named explicitly in `paper.md` and `paper_claim_ledger.md`.
 
+## Reading the original alongside this edition
+
+The preceding v1.0.2 consolidated paper, the retained v0.55 manuscript, and the 32-node FQ companion have different coverage. The nine numbered chapters and all 53 earlier TFQM claim IDs carry into this edition. The original v0.55 text gives the longer constructions and the record of withdrawn inferences.
+
+| Subject | Where to read the argument |
+| --- | --- |
+| Finite presentations, evidence, and continuity boundaries | Original §§1–7 and consolidated §§1–4, 7, 9 |
+| Public corrections, conductor bounds, and the Tiles mixed state | Original §§8–10 and consolidated §§5.1, 9.1 |
+| Six principal results, from zero-sensitive descent to the rational power test | Original §11 and consolidated §§2.3, 3.2, 4.1–4.3, 5.2 |
+| Reproduction, conditional updates, record erasure, and classical-storage limits | Original §§12–13 and consolidated §§5.3, 7–8 |
+
+The FQ companion distinguishes a Born value for specified weights from uniqueness of that rule. Its all-triples third-order law remains a supplied term. Of the 32 FQ bindings, 13 refer to theorems. The remaining bindings locate a representation or record the status of a claim. The separate 61-row TFQM ledger covers a broader body of work. [Original v0.55 paper](docs/finite_quantum_mechanics.md) · [Earlier consolidated paper](https://github.com/dbccpage/omega_codex/blob/aa43d02f5264403da4ac2e6a4ebeeef5954127f1/atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/paper.md) · [FQ companion](docs/sources/finite_qm_monograph_fq.md) · [Current claim ledger](paper_claim_ledger.md)
+
 ## Directory Layout
 
 - `paper.md` — Consolidated TFQM monograph (Version 1.1.0, `[TFQM-01]`–`[TFQM-61]`).
@@ -18,7 +31,7 @@ Passing package checks establishes byte integrity and exact finite algebraic con
 - `paper_change_log.md` — Relocation, integration, and verification provenance log.
 - `paper_math_spine.md`, `paper_math_spine.json` — Canonical equation spine extracted via Pandoc AST.
 - `docs/` — Companion expositions (`finite_carriers_to_born.md`, `finite_dynamics_and_action.md`, `finite_quantum_mechanics.md`), frozen v0.55.0 historical ledger (`finite_quantum_mechanics_claim_ledger.md`), metadata sheets (`descriptions.md`, `keywords.md`, `references.md`, `fsp_references.md`, `claim_code_map.yaml`, `lean_claim_map.md`), and integrated reading chains/sources (`docs/sources/`).
-- `lean4/` — Standalone Lean 4.35.0 `FiniteQM` kernel (`FiniteQM.lean`, `FiniteQM/Witnesses.lean`, `FiniteQM/Fences.lean`, `claim_join.json`, `Census.lean`, `axiom_report.txt`).
+- `lean4/finite_qm_core/` — Standalone Lean 4.35.0 `FiniteQM` kernel (`FiniteQM.lean`, `FiniteQM/Witnesses.lean`, `FiniteQM/Fences.lean`, `claim_join.json`, `Census.lean`, `axiom_report.txt`).
 - `code/rust/finite_qm/` — Standalone stdlib Rust verification crate (`finite_qm_witness`, `dag_check`, `lean_join_check`).
 - `code/rust/` — Standalone exact-integer controls (`review_controls.rs`, `sign_controls.rs`).
 - `code/python/` — 19 relocated Python controls (6 stdlib-only runnable scripts plus 13 `finite_qm`-dependent scripts).
@@ -54,7 +67,7 @@ py -3.12 verify_deposit.py --lean --test code/tests/test_finite_qm_package.py
 Requires Lean 4.35.0 (`lean4/finite_qm_core/lean-toolchain`) and `lake`:
 
 ```powershell
-lake -d lean4 build
+lake -d lean4/finite_qm_core build
 py -3.12 tools/replay_lean_axiom_census.py --replay .
 ```
 
@@ -66,7 +79,7 @@ Requires `cargo` / `rustc`:
 cargo test --offline --locked --manifest-path code/rust/finite_qm/Cargo.toml
 cargo run --offline --locked --manifest-path code/rust/finite_qm/Cargo.toml --bin finite_qm_witness
 cargo run --offline --locked --manifest-path code/rust/finite_qm/Cargo.toml --bin dag_check -- docs/sources/fq_derivation_dag.json docs/sources/finite_qm_monograph_fq.md
-cargo run --offline --locked --manifest-path code/rust/finite_qm/Cargo.toml --bin lean_join_check -- lean4/finite_qm_core/claim_join.json lean4/FiniteQM docs/sources/finite_qm_monograph_fq.md
+cargo run --offline --locked --manifest-path code/rust/finite_qm/Cargo.toml --bin lean_join_check -- lean4/finite_qm_core/claim_join.json lean4/finite_qm_core/FiniteQM docs/sources/finite_qm_monograph_fq.md
 ```
 
 Standalone exact controls (compile to a temporary directory outside the package):
@@ -90,7 +103,7 @@ py -3.12 -B code/python/symanzik_two_forest_bphz_control.py
 
 ### 5. PDF Rendering and Release Archive
 
-Rendering `paper.tex` and `paper.pdf` via `py -3.12 scripts/build_pdf.py` requires `pandoc`, `xelatex` (with Latin Modern fonts), and `pdftotext` on `PATH`. On hosts without `xelatex`, `build_pdf.py` exits with a non-zero status and reports the missing external binary; unbuilt PDFs are excluded from `MANIFEST.sha256` and `SHA256SUMS`.
+Rendering `paper.tex` and `paper.pdf` via `py -3.12 scripts/build_pdf.py` requires `pandoc`, `xelatex` (with Latin Modern and DejaVu Sans Mono fonts), and `pdftotext` on `PATH`. On hosts without `xelatex`, `build_pdf.py` exits with a non-zero status and reports the missing external binary; unbuilt PDFs are excluded from `MANIFEST.sha256` and `SHA256SUMS`.
 
 To assemble the deterministic release archive from `SHA256SUMS`:
 

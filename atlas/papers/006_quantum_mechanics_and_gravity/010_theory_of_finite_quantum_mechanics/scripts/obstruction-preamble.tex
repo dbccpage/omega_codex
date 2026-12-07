@@ -6,10 +6,10 @@
 \usepackage{fontspec}
 \usepackage{unicode-math}
 \setmainfont{Latin Modern Roman}
-\setmonofont{Latin Modern Mono}[Scale=0.85]
+\setmonofont{DejaVu Sans Mono}[Scale=0.80]
 \setmathfont{Latin Modern Math}
 
-\usepackage{amsmath,amssymb,amsthm}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
 \usepackage[margin=1in]{geometry}
 \usepackage{longtable,booktabs,array}
 \usepackage{microtype}
@@ -43,3 +43,6 @@
 \vfuzz=0pt
 \hbadness=10000
 \vbadness=10000
+
+% A filename or declaration can be wider than its table cell.
+\usepackage{seqsplit}

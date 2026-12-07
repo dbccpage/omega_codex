@@ -2,9 +2,9 @@
 
 Bidirectional mapping between monograph claim ledger IDs (`[TFQM-NN]`) and Lean 4 formal declarations across the standalone package kernel (`lean4/finite_qm_core/FiniteQM.lean`, Lean 4.35.0 core) and connected repository modules (`fm/lean/`, `experiments/rsabreak/lean4/`, sibling `004_sign_problem_fermions/lean4/`, `005_majorana/lean4/`).
 
-## Standalone Package Kernel (`lean4/FiniteQM/`)
+## Standalone Package Kernel (`lean4/finite_qm_core/FiniteQM/`)
 
-| Claim ID | `FQ-*` Node | Lean 4 Declaration (`lean4/FiniteQM/`) | Kind / Status | Axiom Dependency |
+| Claim ID | `FQ-*` Node | Lean 4 Declaration (`lean4/finite_qm_core/FiniteQM/`) | Kind / Status | Axiom Dependency |
 | :--- | :--- | :--- | :--- | :--- |
 | `TFQM-55` | `FQ-RIVAL` | `seven_readings` | Mechanized Theorem | None (Lean 4.35.0 core `decide`) |
 | `TFQM-55` | `FQ-RIVAL` | `mixer_permutes_triple` | Mechanized Theorem | `propext`, `Classical.choice`, `Quot.sound` (Lean 4.35.0 core `grind`) |

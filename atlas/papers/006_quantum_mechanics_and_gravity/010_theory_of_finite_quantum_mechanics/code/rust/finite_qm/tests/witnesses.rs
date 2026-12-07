@@ -212,7 +212,7 @@ fn gutted_one_equals_one_theorems_fail_the_join() {
     let dir = std::env::temp_dir().join(format!("fq-join-gap-{}", std::process::id()));
     let lean = dir.join("Lean");
     std::fs::create_dir_all(&lean).unwrap();
-    let monograph = "### FQ-L1\n- Type: mechanized\n### FQ-CPTP\n- Type: mechanized\n";
+    let monograph = "### FQ-L1\n- Type: mechanized\n- Witness: Lean `l1_total_is_sum_of_born_values`.\n### FQ-CPTP\n- Type: mechanized\n- Witness: Lean `population_shadow_columns`.\n";
     let join = r#"{"claims":[
         {"id":"FQ-L1","type":"mechanized","lean":"l1_total_is_sum_of_born_values","marker":null},
         {"id":"FQ-CPTP","type":"mechanized","lean":"population_shadow_columns","marker":null}
@@ -255,4 +255,34 @@ fn shipped_join_matches_lean_sources() {
     assert_eq!(report.fenced_as_proved, 0);
     assert_eq!(report.claim_count, report.monograph_count);
     assert!(report.mechanized > 0);
+}
+
+#[test]
+fn exact_witnesses_refuse_out_of_range_arithmetic_and_edges() {
+    use finite_qm::{Rational, WitnessError};
+    let huge = Gauss::real(1_i64 << 32);
+    assert_eq!(born_l1_reencoding(&[huge, Gauss::real(1)]), Err(WitnessError::Overflow));
+    assert_eq!(two_path_interference(huge, huge), Err(WitnessError::Overflow));
+    assert_eq!(Rational::new(2, i64::MIN), Rational::new(-1, 1_i64 << 62));
+    assert_eq!(Rational::new(1, i64::MIN), Err(WitnessError::Overflow));
+    let edges = [Edge { from: 0, to: 1, weight: 1 }];
+    assert_eq!(kernel_action(1, &edges, &[1]), Err(WitnessError::OutOfRange));
+    assert_eq!(path_sum_step(1, &edges, &[1]), Err(WitnessError::OutOfRange));
+}
+
+#[test]
+fn join_cannot_borrow_another_claims_witness_or_marker() {
+    let join = repo_file(&["lean4", "finite_qm_core", "claim_join.json"]);
+    let lean = repo_file(&["lean4", "finite_qm_core", "FiniteQM"]);
+    let mono = repo_file(&["docs", "sources", "finite_qm_monograph_fq.md"]);
+    let original = std::fs::read_to_string(join).unwrap();
+    let copy = std::env::temp_dir().join(format!("fq-wrong-binding-{}.json", std::process::id()));
+    for (old, new, error) in [
+        ("phase_invisible_to_born", "interference_not_l1", "differs from the monograph witness"),
+        ("fence:luders-not-derived", "fence:full-separability-open", "marker differs"),
+    ] {
+        std::fs::write(&copy, original.replace(old, new)).unwrap();
+        assert!(check_join(&copy, &lean, &mono).unwrap_err().contains(error));
+    }
+    std::fs::remove_file(copy).unwrap();
 }

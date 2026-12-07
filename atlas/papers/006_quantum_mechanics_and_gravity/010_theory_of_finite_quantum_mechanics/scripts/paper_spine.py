@@ -2,7 +2,7 @@
 """Canonical equation spine and source-bound document build (stdlib + Pandoc/XeLaTeX).
 
 Syntax custody is not a proof. This module never assigns mathematical truth.
-Copied unchanged into standalone paper packages; the application imports this source.
+Package edition adapted for the identifiers and link labels in the TFQM tables.
 """
 from __future__ import annotations
 
@@ -228,6 +228,19 @@ def build(root: Path) -> dict:
         header += run(["pandoc", "-f", "markdown", "-t", "latex"], row).strip() + "\\par\n"
     header += "\\end{center}\n"
     rendered = copy.deepcopy(ast)
+    # GitHub retains leading section numbers in anchors. Pandoc strips them.
+    chapters = {}
+    for _, node in nodes(rendered):
+        if node["t"] == "Header" and node["c"][0] == 2:
+            label = node["c"][2][0]
+            if label["t"] == "Str" and re.fullmatch(r"[1-9][0-9]*\.", label["c"]):
+                chapters["§" + label["c"][:-1]] = node["c"][1][0]
+    for _, node in nodes(rendered):
+        if node["t"] == "Link" and node["c"][2][0].startswith("#"):
+            label = node["c"][1]
+            if len(label) == 1 and label[0]["t"] == "Str" and label[0]["c"] in chapters:
+                node["c"][2][0] = "#" + chapters[label[0]["c"]]
+
     # PDF named destinations identify occurrences without adding mathematical tokens.
     # A destination locates a rendering; it does not prove its symbolic equivalence.
     for index, ((_, node), occurrence) in enumerate(zip(formulas(rendered), verified["occurrences"], strict=True), 1):
@@ -240,6 +253,14 @@ def build(root: Path) -> dict:
                "--include-in-header", str(root / "scripts/obstruction-preamble.tex")], json.dumps(rendered))
     tex = re.sub(r"\\phantomsection\\label\{(math-E[0-9]+-[0-9]+)\}",
                  lambda m: r"\hypertarget{" + m[1] + "}{}", tex)
+    # Long literal identifiers need break opportunities in narrow table cells.
+    # Restrict this to simple texttt arguments, preserving nested TeX commands.
+    identifier = re.compile(r"\\texttt\{((?:[\w./:-]|\\_){16,})\}")
+    tex = "\n".join(
+        line if r"\texorpdfstring" in line or r"\section{" in line
+        else identifier.sub(lambda m: r"\texttt{\seqsplit{" + m[1] + "}}", line)
+        for line in tex.split("\n")
+    )
     tex = f"% manuscript-sha256: {verified['manuscript_sha256']}\n% spine-sha256: {verified['spine_sha256']}\n" + tex
     compare_math(ast, parse(tex, "latex"))
     # UTF-8 text retains Markdown math delimiters and code fences. Removing
