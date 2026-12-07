@@ -1,5 +1,5 @@
 /-
-Provenance: experiments/0_u0_u1_genesis_results/0_jeremys_insanity/audio/GenesisExamples.lean
+Provenance: experiments/0_u0_u1_genesis_results/0_jeremys_insanity/cosmos/genesis_math/GenesisExamples.lean
 Statements unchanged. Init only. AuthorityEffect: None.
 -/
 /-!

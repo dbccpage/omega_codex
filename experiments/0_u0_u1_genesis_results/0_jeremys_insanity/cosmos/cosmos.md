@@ -148,6 +148,58 @@ Prompt `01_mark-and-reader` has no `prompt.md` on this tree. The present artifac
 
 The ten files under `experiments/0_u0_u1_genesis_results/dag/derivations/02_genesis_original_open/` stay open: `authorization_reduction.md`, `carrying_converse.md`, `glyph_spelling_bridge.md`, `mub_leaf_justification.md`, `owe05_occurrence.md`, `receipt_travel.md`, `responding_party.md`, `stopped_search_completion.md`, `u0_record_carrier.md`, and `update_at_z.md`.
 
+## Reading path and finite records
+
+AuthorityEffect: None.
+
+Five folders become findable here. A result has force only on terms. The link that supplies terms is `supplies_terms`. The list on a claim is `holds_on`. A Receipt is the record of what was checked against those terms. A Receipt is not standing and is not a theorem.
+
+- `experiments/0_u0_u1_genesis_results/reading_path/`
+- `experiments/0_u0_u1_genesis_results/_archive/education_000_u0_eschaton/`
+- `experiments/0_u0_u1_genesis_results/finite_record_controls/`
+- `experiments/0_u0_u1_genesis_results/03_glyph-growth/`
+- `experiments/0_u0_u1_genesis_results/04_read-and-update/`
+
+The twelve-lesson folder is the paper door under C-School. Glyph growth and read-and-update keep the paragraphs under C-P03 and C-P04. This section does not define `S(n)`, does not choose a global MSS-N index, does not assign ANA-001, does not discharge OWE-05 or OWE-10200, and does not answer Q1, Q2, Q3, Q4, or Q5. Prompts 01–08 stay on disk. This section does not replace their `prompt.md` bytes. `experiments/0_u0_u1_genesis_results/u0_decision_memory/`, `experiments/0_u0_u1_genesis_results/code/five_controls.py`, and `experiments/0_u0_u1_genesis_results/lean4/FiveControls.lean` stay outside. A seat tried to import them. They are not these five folders.
+
+`check_slices.py`, `history.rs`, `tensor.rs`, `recorder.rs`, `cosmos_checks.py`, and `test_myasi.py` check the carriers written in those files. They are not theorems about every larger carrier.
+
+### C-Read00
+
+- Claim ID: C-Read00
+- Status: open
+- Holds On (Terms): a supplied index of two names, the Bool report on that index, and the equality table on that index. A map from the index onto every occupant is not supplied.
+- Lean Symbol: none in this folder
+- Obstructed Inference / Countermodel: The shared report is index 0 false and index 1 true. Record A names `p` and `q`. Record B adds an unindexed occupant `z` with report false and keeps every indexed reading. Indexed readings agree. "Each bit has exactly one occupant" holds on A and fails on B. Occupant counts on the false report and the true report are (1, 1) on A and (2, 1) on B. A pair covers A. No pair covers B. This blocks the inference that the index covers every carrier. `occurrenceFromBytes` is a different split. `bound_license_iff_coverage` is not a declaration in this folder. The cited module is not in this checkout. That biconditional is not adopted, and it does not discharge OWE-05. `check_slices.py` records this split on the carriers written in that file.
+
+No further reading-path row is opened. On the square, a shared parity bit is not one shared partner, and that split is not C-Triangle. A reported minimum cost is not an edit, and an edit rule is not a permission under C-Auth. A sign product is not `cochainD1D0Zero`, and it does not select the priced edge. Chapter 02 does not open a second grip answer beside C-School and C-P05. The fresh-glyph count in the reading notes is not a definition of `S(n)` and is not an answer to Q5. Chapter 06 has no claim row. `tetrahedron_euler_counts` is not that comparison. The calibration that chapter leaves open stays open.
+
+### C-Hist
+
+- Claim ID: C-Hist
+- Status: open
+- Holds On (Terms): a hidden state of two bits; a supplied update, any of the 16 linear maps over the field with two elements; a supplied reader, any of the four scalar linear maps; initial state unavailable. Task: exact next-bit prediction on every initial state. Comparison class: those 64 systems. Cost: how many consecutive readings a deterministic decoder may use, including the most recent.
+- Lean Symbol: none in this folder
+- Obstructed Inference / Countermodel: One reading leaves the next bit open on the swap row. Masks on that row, printed high bit first, are low row `10`, high row `01`, and reader `01`. States `00` and `10` share reading 0, then read 0 and 1. The source file states a census of least width 0 on 16 systems, width 1 on 24, and width 2 on 24, and it states that 40 of the 64 systems predict the next bit from one reading and that all 64 do so from two. Those counts were not recomputed here. The four-state AND filing sheets stay outside the 64. `FiniteRecords.two_readings_predict` is outside this folder. It states a two-reading decoder equality on the supplied coefficients. It does not state the census, and this row does not restate it. This row is not `no_static_next_predictor`. OWE-05 is not discharged.
+
+### C-Tensor
+
+- Claim ID: C-Tensor
+- Status: open
+- Holds On (Terms): entries in the rationals; three indices, each ranging over four named coordinates. The multiplication tensor uses the coefficients of the trace of ABC, with matrix coordinates in row-major order. The diagonal tensor has a 1 exactly when all three indices agree. Each cut flattens one index against the other two. Fixing a coordinate is a second measurement. Task: separate the two named tensors. Comparison class: those two tensors and the named coordinate slices in the source file. Cost: the cut-rank triple, and, separately, the slice-rank triple. This cost is neither a reading width nor a reset count.
+- Lean Symbol: none in this folder
+- Obstructed Inference / Countermodel: The source file states, and this pass did not recompute, that both tensors have cut ranks (4, 4, 4), and that fixing the first index at coordinate 0 leaves slice ranks (2, 2, 2) and (1, 1, 1). Equality of the three cut ranks leaves that slice measurement open. There is no Lean symbol for this cut-rank pair in this folder. No tensor declaration lives in `FiniteRecords.lean`. The pair is not `quotient_decoder_iff`. `tensor.rs` checks the named tensors written in that file.
+
+### C-Cell
+
+- Claim ID: C-Cell
+- Status: open
+- Holds On (Terms): a fresh write fills one blank cell; a reset frees one occupied cell. Task: finish w fresh writes, and, as a separate task, return to empty. Comparison class: every legal choice of cell and every ordering of those operations. Capacity zero permits only zero writes. Cost: the number of resets. On these terms the source file states that a run uses at least max(0, w - C) resets, and that a return to empty uses w resets.
+- Lean Symbol: none in this folder
+- Obstructed Inference / Countermodel: The floor counts occupancy. It is not a heat measurement. A heat sentence in the source README was not measured and is not this floor. Those reset counts were not recomputed here. `FiniteRecords.cell_balance`, `FiniteRecords.reset_floor`, and `FiniteRecords.empty_end_resets` are outside this folder. This claim is not `OpenTerms.no_finite_certificate` and is not C-Price. `recorder.rs` checks the write caps written in that file.
+
+The history census, the rational cut-rank pair, and the inductive cell resets stay three costs. The four-state AND filing sheets stay outside the 64 systems. They do not replace `twoKeepOrders`.
+
 ## Certified stage, lawful lift, capacity
 
 ### C-Lift
@@ -338,6 +390,8 @@ The prompt folders stay in place. What follows is the retained question, the dis
 - Lean Symbol: `threeOneGlyphReports`
 - Obstructed Inference / Countermodel: three one-glyph reports against stock 1 leave a gap of 2. `wordLengthsSeparateWithOneGlyph` separates those words by length with the glyph-type numeral 1. Usual letter-renaming, a written refusal, two-term readings, and a coarser writing that forgets a difference are not one cost. `HasCapacity` is not a fresh-glyph count. `countLaw` says the new glyph count is the old count plus `addedGlyphs`. It does not say an addition undoes an earlier addition. `glyph_spelling_bridge.md` stays open
 
+The files `astra.md`, `fugu.md`, and `nemotron.md` beside the frozen prompt are unranked reports. AuthorityEffect: None. `threeOneGlyphReports` is only the numeral gap, and `wordLengthsSeparateWithOneGlyph` is the length list. The length reader on `a`, `aa`, and `aaa` attains three at fresh-type count zero. Astra and Fugu record fresh-type numeral 0 on the length-table spelling. Nemotron records numeral 1. Those numerals are not one cost. The archived minimum of two counts items in a response grammar, not glyph types. Erasing the boundary is a failed spelling of that one construction. Extra premises are not terms of DER-07. Fugu leaves the native glyph minimum unresolved. This blocks the inference that every encoding needs a new glyph. The five counts stay separate: item cost, the `glyphCount` field, `HasCapacity`, the stage-table prefix, and the `pow2` backlog. `glyph_spelling_bridge.md` stays open. The C-Myasi S(2) to S(3) bridge stays open and is not Q5. Q1, Q2, Q3, Q4, and Q5 stay unanswered. This paragraph does not define `S(n)`, does not choose a global MSS-N index, and does not assign ANA-001.
+
 ### 04_read-and-update
 
 - Claim ID: C-P04
@@ -345,6 +399,10 @@ The prompt folders stay in place. What follows is the retained question, the dis
 - Holds On (Terms): DER-11, an old image, and a point that returns `NON_DESCENT`
 - Lean Symbol: `twoKeepOrders`
 - Obstructed Inference / Countermodel: the lists `[0, 1]` and `[1, 0]` differ, so two filing orders are not one record. `NON_DESCENT` is `none`. `LawfulLift.retract_off_image_none` is the update that does not invent an old expression off the image. A memory that retries a refused form is not the same as a refusal that was recorded. A leftover is not an assertion. `update_at_z.md` stays open
+
+On the sheets in `experiments/0_u0_u1_genesis_results/_archive/education_000_u0_eschaton/levels/11_which_keep_is_zero.md`, one order accepts the withdrawal that cites 0, and the other refuses it and leaves the sheet unchanged; after the keep IDs are erased, the stance bits and the next number can agree, and a reader of only the next number and the stance bits is one counterexample shape, not a result that every translation fails, and `twoKeepOrders` remains the checked separation, the inequality of the two lists.
+
+A decoder of the old image is not a check of the update at `z`; the old-image law with `r(z) = NON_DESCENT` does not fix a transition at `z`, which blocks the inference that every translation commutes; `LawfulLift.sectionLaw` reads an embedded expression back; this file does not replay `retain_advance`; `NON_DESCENT` is not a recorded refusal; and `update_at_z.md` stays open.
 
 ### 05_who-answered
 
@@ -745,7 +803,7 @@ The school pages and the Myasi probe add a door and two finite splits. They do n
 - Lean Symbol: none
 - Obstructed Inference / Countermodel: a toy is not a check. The toy index prints six status words that this monograph does not use. Those pages still print an older name for what this file calls terms
 
-`education/000_u0_eschaton` is a paper course of twelve lessons. Lesson 1 saves one word for two touches. That classroom is the same block as `not_eliminable_of_obstruction`. Lesson 6 asks whose stroke reached the grip. ANA-000 already keeps that question and does not open a second answer. `education/004_u1_genesis/start_here` is the toy door. Toy 11 uses the label `S(n)` for a stage ledger. This file does not adopt that sentence as a definition. Odd rings and three castles are already C-Triangle and C-G08.
+The paper course of twelve lessons is `experiments/0_u0_u1_genesis_results/_archive/education_000_u0_eschaton`. Those pages are not source files in this folder. The twelve lessons are a paper door. Lesson 1 saves one word for two touches. That classroom is the same block as `not_eliminable_of_obstruction`. Lesson 6 asks whose stroke reached the grip. ANA-000 already keeps that question and does not open a second answer. Lesson 8's stickers are not `triRel`. The equal-width sticker rule is a different term. Lesson 10, not lesson 11, is the wider paper reading. Both sheets file Liv's keep at 0 and Tom's keep at 1, then Liv withdraws 0. One sheet leaves the next line open. The other files Tom's withdrawal of 1. The joint answers diverge after Liv keeps next. That comparison blocks the inference that every lesson is a theorem. The same sheets are a comparison. They are not a second proof of an existing joint-decision claim. Lesson 12 separates a verified finding from permission to write. The Lean symbol stays none. The toy door is `atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education`. Toy 11 uses the label `S(n)` for a stage ledger. This file does not adopt that sentence as a definition. Odd rings and three castles are already C-Triangle and C-G08. Q1, Q2, Q3, Q4, and Q5 stay unanswered.
 
 ### C-Glyph
 
@@ -779,7 +837,7 @@ This pass ran `python experiments/myasi/test_myasi.py` before the move and the s
 
 <a id="audio-sheet"></a>
 
-`audio/GENESIS_MATH.md` condenses the four archived transcripts and the edge notes named in `audio/verification.json`. The same four files sit in `genesis_math/` in this folder, with the recorded hashes left unchanged. The Lean copy cited below is the root `GenesisExamples.lean`. `cosmos.lean` is not edited. The comparison class for a minimum, the F1 choice-cost statement, and the general carrying criterion stay in C-AudioOpen.
+`genesis_math/GENESIS_MATH.md` condenses the four archived transcripts and the edge notes named in `genesis_math/verification.json`. Those four files are the packet in this folder, with the recorded hashes left unchanged. The Lean copy cited below is the root `GenesisExamples.lean`. `cosmos.lean` is not edited. The comparison class for a minimum, the F1 choice-cost statement, and the general carrying criterion stay in C-AudioOpen.
 
 ### C-Collapse
 
@@ -944,9 +1002,9 @@ The tree holds these Markdown files in the four source folders, plus the previou
 | `code/rust/auth_incompleteness/` | Executable packet crate at `_archive/auth_incompleteness_crate`. Cargo refused a member above `code/rust`, so the member line was removed. From that archived manifest, 8 carrier tests and 24 replay tests passed. The governance hook printed a skip, not a pass. The stored replay script was not re-run, and its three hash mismatches stay open |
 | `experiments/myasi/` | Probe limits under C-Myasi. `ReportMinimum.lean` is copied and elaborated. `NewEvidence.lean` stays archived because `total_decoder_iff` uses `Classical.choice` |
 | `experiments/myasi/reports/glyphs.md` | Costs (a), (b), and (c), and the class-relative third symbol, under C-Glyph |
-| `education/000_u0_eschaton/` | Twelve-lesson door under C-School. Lesson 6 remains the grip question already in ANA-000 |
+| `experiments/0_u0_u1_genesis_results/_archive/education_000_u0_eschaton/` | Twelve-lesson door under C-School. Archived reading, not source files in this folder. Lesson 6 remains the grip question already in ANA-000 |
 | `education/004_u1_genesis/` | Toy index under C-School. Toy 11's stage label is not a definition of `S(n)` |
-| `0_jeremys_insanity/audio/` | Sheet composed as C-Collapse through C-TwoSwap, with C-AudioOpen left open. The four packet files also sit in `genesis_math/`. Root `GenesisExamples.lean` is the elaborated copy. Transcripts stay in `_archive/audio_transcripts/` |
+| `0_jeremys_insanity/cosmos/genesis_math/` | Sheet composed as C-Collapse through C-TwoSwap, with C-AudioOpen left open. The four packet files are this directory. Root `GenesisExamples.lean` is the elaborated copy. Transcripts stay in `_archive/audio_transcripts/` |
 
 Those rows now live under `experiments/0_u0_u1_genesis_results/_archive/` as `ASI`, `authorization_incompleteness`, `AnomalonCosmos_Authorization`, `auth_incompleteness_crate`, `myasi` (with `reports/glyphs.md` inside it), and `education_000_u0_eschaton`. The U1 teaching tree `education_004_u1_genesis` now lives at `atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education`. Prompts 01–08 stay in the collection. Their bytes were not rewritten. `source_catalog.yaml` was not rewritten.
 
