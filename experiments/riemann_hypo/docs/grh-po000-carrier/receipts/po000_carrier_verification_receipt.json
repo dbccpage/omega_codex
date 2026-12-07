@@ -1,6 +1,12 @@
 {
+  "AuthorityEffect": "None",
   "status": "PASS",
+  "exit_code": 0,
+  "command": "python -O -B experiments/riemann_hypo/docs/grh-po000-carrier/check_po000_carrier.py",
+  "python_version": "3.14.2",
+  "mpmath_version": "1.3.0",
   "working_precision_dps": 40,
+  "scope": "SHA-256 prompt/transcript custody (P1-P3), exact rational witnesses, and 40-digit q=1 and q=5 even/odd 2x2 scattering-matrix checks",
   "artifact_custody": {
     "attempt_p1": {
       "response_id": "resp-5895d36e9874",
@@ -32,8 +38,12 @@
     "P4_idempotent": true,
     "shift_norm_attained": "3/2048"
   },
-  "p2_p3_exact_rationals": {
-    "p2_beta_3_5_shift": "1/20",
+  "p2_exact_rationals": {
+    "p2_beta_3_5_z_rho": "-1/5",
+    "p2_beta_3_5_z_partner": "-3/10",
+    "p2_beta_3_5_shift": "1/20"
+  },
+  "p3_exact_rationals": {
     "p3_U4_orthogonal_and_pythagorean": true,
     "quotient_shear_hensel_depth_6_verified": true,
     "shear_projector_full_rank_1_over_1025": "1/1025"
@@ -45,9 +55,15 @@
     "theta0_bdry_max_err": "2.29589e-41",
     "R_chi5_half": "0.9959593139531121093606338486 + 0.08980559531591707448838903036j",
     "R_chi5_half_err_vs_formula": "2.0089e-41",
-    "R_chi5_fe_err": "3.61174e-42",
+    "Phi_chi5_2x2_fe_err": "1.68163e-40",
+    "Phi_chi5_2x2_unitarity_err": "2.0663e-40",
     "theta_chi5_max_on_grid": "0.9798873409",
-    "R_chi2_half_limit": "1.0",
-    "R_chi2_half_err_vs_1": "3.13114e-13"
+    "theta_chi5_bdry_max_err": "9.18355e-41",
+    "Phi_chi2_2x2_fe_err": "1.27486e-41",
+    "Phi_chi2_2x2_unitarity_err": "4.59177e-41",
+    "theta_chi2_max_on_grid": "0.9844676096",
+    "theta_chi2_bdry_max_err": "2.29589e-41",
+    "R_chi2_half_exact_limit": "1.0",
+    "R_chi2_half_err_vs_1": "2.29589e-41"
   }
 }
