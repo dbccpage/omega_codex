@@ -6,6 +6,7 @@ use std::path::PathBuf;
 use std::process::{Command, Output};
 
 const PIN: &str = "217130a61a1c591d42f746f7508ffa27b6f7b03b";
+const BASELINE_PIN: &str = "10f3346a481c132021f9f1745357cba772fbfb43";
 
 fn checked(output: Output) -> Result<Vec<u8>, String> {
     if output.status.success() {
@@ -48,12 +49,22 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
                     .output()?,
             )?
         } else {
-            let dir = if module.starts_with("Derivation.") {
-                "atlas/papers/000_genesis/003_u1_genesis/lean4"
+            if module.starts_with("Derivation.") {
+                let git_rel = format!(
+                    "{BASELINE_PIN}:atlas/papers/000_genesis/003_u1_genesis/lean4/{}",
+                    rel.to_string_lossy().replace('\\', "/")
+                );
+                checked(
+                    Command::new("git")
+                        .arg("-C")
+                        .arg(&root)
+                        .args(["show", &git_rel])
+                        .output()?,
+                )?
             } else {
-                "lean4/Reasoning/GradeTwo/ReceiverSource"
-            };
-            fs::read(root.join(dir).join(&rel))?
+                let file_name = rel.file_name().ok_or("missing NaturalSections file name")?;
+                fs::read(root.join("fm/lean/Archive").join(file_name))?
+            }
         };
         if format!("{:x}", Sha256::digest(&bytes)) != sha {
             return Err(format!("source digest mismatch: {module}").into());

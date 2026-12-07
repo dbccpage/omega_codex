@@ -32,14 +32,14 @@ In accordance with strict constructive principles:
 ### Lean 4 Theorems
 - [`declaration obligation: collapsed_observation_barrier stays tied to equal profiles and does not invent a separating tag`](../../code/lean4/)
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_collapse_barrier_protected_questions_and_l1_kkt_trace_embed`](../../code/lean4/)
-- [`atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Paper.lean`](../../../atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Paper.lean)
-- [`atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Paper.lean::collapsed_observation_barrier`](../../../atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Paper.lean)
+- [`atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Paper.lean`](../../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch02_FibersAndU1.lean)
+- [`atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Paper.lean::collapsed_observation_barrier`](../../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch02_FibersAndU1.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - [`missing obligation: a quotient-barrier check in crate pre_mssn_preservation`](../../code/rust/src/)
 - [`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche12_pg_l1_fq_gp_second_witness_certificates_witness`](../../code/rust/src/)
 - [`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness`](../../code/rust/src/)
-- [`atlas/papers/000_genesis/001_pregenesis_mssn/code/rust/src/main.rs`](../../../atlas/papers/000_genesis/001_pregenesis_mssn/code/rust/src/main.rs)
+- [`atlas/papers/000_genesis/001_pregenesis_mssn/code/rust/src/main.rs`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
 
 ---
 

@@ -33,14 +33,14 @@ In accordance with strict constructive principles:
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_root_coproduct_inert_diamond_and_six_operation_separation`](../../code/lean4/)
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_six_operations_and_primdiff_admission_gate`](../../code/lean4/)
 - [`missing declaration obligation: six operation names beside supply_no_op in Derivation/Inertia.lean`](../../code/lean4/)
-- [`atlas/papers/000_genesis/003_u1_genesis/lean4/Derivation/Inertia.lean`](../../../atlas/papers/000_genesis/003_u1_genesis/lean4/Derivation/Inertia.lean)
+- [`atlas/papers/000_genesis/003_u1_genesis/lean4/Derivation/Inertia.lean`](../../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch02_FibersAndU1.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - [`missing obligation: six named operations in wire_primitives rather than one event enum that merges them`](../../code/rust/src/)
 - [`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche11_admitted_primitives_definitions_and_imported_assumptions_witness`](../../code/rust/src/)
 - [`external:sha256:63dc3909386d4a32498607106a9027513733615c73a0d0bc7985b4cf48f1c7f4::verify_tranche5_full_dag_177_node_coverage_witness`](../../code/rust/src/)
-- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/event.rs`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/event.rs)
-- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/supply.rs`](../../../atlas/papers/000_genesis/003_u1_genesis/code/rust/src/supply.rs)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/event.rs`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
+- [`atlas/papers/000_genesis/003_u1_genesis/code/rust/src/supply.rs`](../../../atlas/papers/000_genesis/docs/provenance_crosswalk.md)
 
 ---
 

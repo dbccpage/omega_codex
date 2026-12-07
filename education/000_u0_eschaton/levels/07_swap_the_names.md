@@ -31,4 +31,4 @@ Both messages read A, A. The crease is still on your paper. Your partner’s cop
 
 The paper supplies two places you can point to. U0 writes `<>` for the distinction, with neither side first. The exercise gives no way to infer an order of events, who felt something, or whether any particular encounter occurred from that sign alone. If someone says only “I am,” which two experiences, if any, have they offered to compare?
 
-[The archive’s Primitive Difference table](../../../atlas/archive/000_genesis/000_u0_eschaton/U0_CURRENT.md#primitive-difference) · [Binary comparison in Lean](../../../lean4/PrimitiveDifference.lean) · [Next lesson · Can three castles share a label?](08_three_castles.md)
+[The archive’s Primitive Difference table](../../../atlas/papers/000_genesis/paper.md) · [Binary comparison in Lean](../../../lean4/PrimitiveDifference.lean) · [Next lesson · Can three castles share a label?](08_three_castles.md)

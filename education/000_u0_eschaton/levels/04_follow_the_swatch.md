@@ -24,4 +24,4 @@ Imagine Bob adds, “The color stayed put, but I looked again, doubtfully.” Th
 
 **Give Bob the last word.** Before showing him the table, ask, “Did comparing the squares help you show me what mattered, or did it make you look differently?” Keep his wording with his take. “Neither swatch carries the difference” tells you something about the instrument he was offered. “I’ll pass” leaves his judgment open. Give those answers separate spaces on the sheet.
 
-[Round 66](../../../atlas/archive/000_genesis/000_u0_eschaton/prompt_66.md) · [Round 68](../../../atlas/archive/000_genesis/000_u0_eschaton/prompt_68.md) · [Replay the swatch rules](../../../atlas/archive/000_genesis/000_u0_eschaton/U0_ROUNDS_66_75_CHECKS.py) · [Next lesson](05_six_frames_of_waiting.md)
+[Round 66](../../../atlas/papers/000_genesis/paper.md) · [Round 68](../../../atlas/papers/000_genesis/paper.md) · [Replay the swatch rules](../../../atlas/papers/000_genesis/paper.md) · [Next lesson](05_six_frames_of_waiting.md)

@@ -9,7 +9,7 @@ core is one grammar file, a codec, and a short paper whose proofs you can do by
 hand. The 101-level atlas around it is a list of targets, not of results.
 
 **Prerequisite:** [`002_s_n`](../002_sn/curriculum.md).
-**Main reading:** [Omega Codex Eschaton](../../atlas/archive/000_genesis/paper/paper.md),
+**Main reading:** [Omega Codex Eschaton](../../atlas/papers/000_genesis/paper.md),
 [`grammar/mssn.ebnf`](grammar/mssn.ebnf), [`reading_guide.md`](reading_guide.md),
 and the [publication review](publication_review.md).
 

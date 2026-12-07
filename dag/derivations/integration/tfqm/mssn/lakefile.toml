@@ -4,8 +4,8 @@ defaultTargets = ["DemandAndRecovery"]
 
 [[lean_lib]]
 name = "Paper001"
-srcDir = "../../../../../atlas/papers/000_genesis/002_sn_mssn/lean4"
+srcDir = "../../../../../fm/lean/Archive"
 
 [[lean_lib]]
 name = "DemandAndRecovery"
-srcDir = "../../../../../lean4/DerivationSources/Integration/Tfqm/Mssn"
+srcDir = "../../../../../fm/lean/ProofChecks/DerivationSources/Integration/Tfqm/Mssn"

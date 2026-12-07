@@ -24,4 +24,4 @@ Adding gives 2 against 2. Squaring gives 4 against 2, so the second rule prefers
 
 **Ask before playback.** “What, if anything, were you waiting for?” Liv can reject the word *waiting*. Preserve her answer and Tom’s separately before they discuss the clip. The takes and replies above are teaching examples.
 
-[Round 70](../../../atlas/archive/000_genesis/000_u0_eschaton/prompt_70.md) · [Round 71](../../../atlas/archive/000_genesis/000_u0_eschaton/prompt_71.md) · [Check the frame calculations](../../../atlas/archive/000_genesis/000_u0_eschaton/U0_ROUNDS_66_75_CHECKS.py) · [Next lesson](06_whose_stroke_reached_me.md)
+[Round 70](../../../atlas/papers/000_genesis/paper.md) · [Round 71](../../../atlas/papers/000_genesis/paper.md) · [Check the frame calculations](../../../atlas/papers/000_genesis/paper.md) · [Next lesson](06_whose_stroke_reached_me.md)

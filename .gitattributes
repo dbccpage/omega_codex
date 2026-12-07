@@ -2613,8 +2613,3 @@ fm/lean/SmallMatrixFixtures.lean text eol=lf
 /atlas/papers/007_computation_and_information/000_from_u0_to_computation/papers/deepseek.md -text
 /atlas/papers/007_computation_and_information/000_from_u0_to_computation/papers/fugu.md -text
 /atlas/papers/007_computation_and_information/000_from_u0_to_computation/papers/gemini_carbon_high.md -text
-
-# Provider prompt and answer records retain the bytes used for the run receipts.
-/atlas/papers/000_genesis/000_u0_eschaton/prompt_*.md -text -whitespace
-# Preserve the archived checker receipt with its original CRLF bytes.
-/atlas/papers/000_genesis/000_u0_eschaton/genesis/refutation_queue_receipt.json -text whitespace=trailing-space,space-before-tab,cr-at-eol

@@ -38,4 +38,4 @@ Only the third. The first supplies no reading. The second establishes a blank in
 
 </details>
 
-[The box and its inspection terms](../../../atlas/archive/000_genesis/000_u0_eschaton/U0_CURRENT.md#which-box-can-you-cross-off) · [Alice’s attendance](../../../atlas/archive/000_genesis/000_u0_eschaton/U0_CURRENT.md#did-alice-attend) · [Next lesson · Does Tom still stand?](10_does_tom_still_stand.md)
+[The box and its inspection terms](../../../atlas/papers/000_genesis/paper.md) · [Alice’s attendance](../../../atlas/papers/000_genesis/paper.md) · [Next lesson · Does Tom still stand?](10_does_tom_still_stand.md)

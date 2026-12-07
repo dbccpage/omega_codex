@@ -1,8 +1,8 @@
 # Omega Codex Cosmos Atlas: From `U0` Ground and Primitive Difference to the Witnessed Difference Programme
 
 **AuthorityEffect:** None.
-**Status:** Chunk 6 Complete Additive Package (Chapters 1–8, `Audit_AllAxioms`, cross-artifact bindings, Lean CI runner, worked examples, and cutover runbook ready for human PR review; all `2,537` legacy files untouched until explicit cutover).
-**Baseline Revision:** `origin/main` at `10f3346a48`; Chunk 1 merged at `2908430856`; Chunks 2–5 stacked cleanly (`0677155560`, `e528ed253b`, `fd47c4d4c9`, `44092a54f9`).
+**Status:** Steady-State Unified Manuscript (post-cutover recomposition; Chunks 0–6 merged and legacy subtrees retired with SHA-1 pin at `10f3346a48`).
+**Baseline Revision:** `origin/main` at `10f3346a48` (retired baseline in [docs/provenance_crosswalk.tsv](docs/provenance_crosswalk.tsv)); steady-state cutover executed off `d0dd225b6e`.
 **Pinned Lean Toolchain:** `leanprover/lean4:v4.33.0` (`Init`-only; checked identically under `v4.33.0` and `v4.35.0` with `-DwarningAsError=true`).
 
 ---
@@ -86,7 +86,7 @@ Keeping the zero predicate `Z : R -> Prop` explicit isolates what sameness does 
 ### 1.6 `U0` Quiet `"I am"` Boundary & Decision-Memory Census (`GCA-C1-06`)
 
 - **`Claim ID` & `Status`:** `GCA-C1-06` — `FINITE_CONTROL` (decision-memory census) + `OPEN` (phenomenological origin / quiet `"I am"`).
-- **`Holds On (Terms)`:** Committed artifacts [000_u0_eschaton/decision_memory/receipt.json](000_u0_eschaton/decision_memory/receipt.json) (`15` prior histories) and [000_u0_eschaton/decision_memory/reference_review.json](000_u0_eschaton/decision_memory/reference_review.json) (`wrong_reference` added, `16` total), classifying write effects by `effect ∈ {"APPLIED", "ACK_MISSING"}`.
+- **`Holds On (Terms)`:** Committed artifacts [receipt.json](../../../experiments/0_u0_u1_genesis_results/u0_decision_memory/receipt.json) (`15` prior histories) and [reference_review.json](../../../experiments/0_u0_u1_genesis_results/u0_decision_memory/reference_review.json) (`wrong_reference` added, `16` total), classifying write effects by `effect ∈ {"APPLIED", "ACK_MISSING"}`.
 - **`Lean / Code Receipt`:** Python census [chunk1_rungs01_controls.py](code/controls/chunk1_rungs01_controls.py) `check_u0_decision_memory_census` verified by [test_chunk1_rungs01.py](code/tests/test_chunk1_rungs01.py) (`test_u0_decision_memory_real_census_and_sensitivity`): `16` histories total, `13` `"Verified"`, `4` Verified writes (`concern_only`, `current`, `liv_reendorses`, `missing_ack`), `9` Verified non-writes (`question_revision` stays `REVISION_REQUIRED`), yielding `36` unordered disagreeing Verified pairs (`4 × 9`).
 - **`Obstructed Inference / Countermodel`:** Reclassifying `ACK_MISSING` drops Verified writes to `3` and disagreeing pairs to `30` (`test_u0_decision_memory_real_census_and_sensitivity`). Separately, writing `0` already adds a comparison, so any formal cut inside unwritten awareness (`U0` quiet `"I am"`) oversteps this formal layer and remains `OPEN`.
 - **`Provenance & Boundary Link`:** Reconciles Grok Pass `grok_passes_0-4_results.md` §2 Pass 1 (`Decision memory census` and `Quiet "I am"` rows) directly against on-disk JSON bytes.

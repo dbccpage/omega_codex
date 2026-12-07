@@ -48,7 +48,7 @@ Start with:
 - `omega_engine_education/documentation/030_the_symbol_game_proposal_fidelity_protocol_pfp/modes/mode_01_hieroglyphics_and_glyph_alphabets/contract.yaml`
 - The same mode directory's `wire_representations.md` and `examples.md`
 - `atlas/archive/000_genesis/paper/paper.md`
-- The MSS-N README and [Omega Codex Eschaton](../../../atlas/archive/000_genesis/paper/paper.md), especially the distinction between an atlas
+- The MSS-N README and [Omega Codex Eschaton](../../../atlas/papers/000_genesis/paper.md), especially the distinction between an atlas
   row, a presentation and a licensed Genesis lift.
 - `omega_engine_education/documentation/030_the_symbol_game_proposal_fidelity_protocol_pfp/grammar/pfp.ebnf` and the other registered
   grammar profiles; inspect their checkers before changing compatibility.

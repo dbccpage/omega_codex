@@ -35,12 +35,12 @@ In accordance with strict constructive principles:
 ### Lean 4 Theorems
 - [`declaration obligation: chain_retraction_cannot_kill on a declared ChainFragment`](../../code/lean4/)
 - [`lean4/quantum_mechanics/DerivationDagQMClosure.lean::QuantumMechanics.DerivationDagQMClosure.pg_to_sn_and_wdp_route_chain_composition`](../../code/lean4/)
-- [`atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Homology.lean::induced_homology_injective`](../../../atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Homology.lean)
-- [`atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Paper.lean`](../../../atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Paper.lean)
-- [`atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Paper.lean::chain_retraction_cannot_kill`](../../../atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Paper.lean)
-- [`atlas/papers/000_genesis/002_sn_mssn/lean4/Paper001.lean::homology_injective_of_chain_retraction`](../../../atlas/papers/000_genesis/002_sn_mssn/lean4/Paper001.lean)
-- [`atlas/papers/000_genesis/002_sn_mssn/lean4/Paper001.lean::triangle_retraction_impossible`](../../../atlas/papers/000_genesis/002_sn_mssn/lean4/Paper001.lean)
-- [`atlas/papers/000_genesis/002_sn_mssn/lean4/Paper001.lean::two_point_retraction_impossible`](../../../atlas/papers/000_genesis/002_sn_mssn/lean4/Paper001.lean)
+- [`atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Homology.lean::induced_homology_injective`](../../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch01_GroundAndDiff.lean)
+- [`atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Paper.lean`](../../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch02_FibersAndU1.lean)
+- [`atlas/papers/000_genesis/001_pregenesis_mssn/lean4/Paper.lean::chain_retraction_cannot_kill`](../../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch02_FibersAndU1.lean)
+- [`atlas/papers/000_genesis/002_sn_mssn/lean4/Paper001.lean::homology_injective_of_chain_retraction`](../../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean)
+- [`atlas/papers/000_genesis/002_sn_mssn/lean4/Paper001.lean::triangle_retraction_impossible`](../../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean)
+- [`atlas/papers/000_genesis/002_sn_mssn/lean4/Paper001.lean::two_point_retraction_impossible`](../../../atlas/papers/000_genesis/lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean)
 
 ### Sovereign Rust Certifiers (Exact Rational Arithmetic)
 - [`missing obligation: chain-retraction check for the two-point graph and the attached triangle in crate pre_mssn_preservation`](../../code/rust/src/)

@@ -25,7 +25,7 @@ last_verified: 2026-10-08
 
 **Pin:** `dbccpage/H3V7N5QF` at `5d9488324ce976817987bd83a28d901371cfc073`.
 
-**Package:** [`genesis_ongoing`](../../../../atlas/archive/000_genesis/004_genesis_ongoing).
+**Package:** [`genesis_ongoing`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md).
 
 ![Level 18: leftover feedback, `Reach16.unbounded`](../_images/genesis_ongoing_18_leftovers_unboundedness.svg)
 
@@ -46,7 +46,7 @@ The working notes for the sixteenth derivation (`research/sixteenth/reading_the_
 
 ## Files
 
-- [`paper/tenth/paper.md`](../../../../atlas/archive/000_genesis/004_genesis_ongoing/paper/tenth/paper.md)
-- [`paper/sixteenth/paper.md`](../../../../atlas/archive/000_genesis/004_genesis_ongoing/paper/sixteenth/paper.md)
-- [`research/sixteenth/reading_the_seed.md`](../../../../atlas/archive/000_genesis/004_genesis_ongoing/research/sixteenth/reading_the_seed.md)
-- [`lean4/Sixteenth/Reach.lean`](../../../../atlas/archive/000_genesis/004_genesis_ongoing/lean4/Sixteenth/Reach.lean)
+- [`paper/tenth/paper.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- [`paper/sixteenth/paper.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- [`research/sixteenth/reading_the_seed.md`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)
+- [`lean4/Sixteenth/Reach.lean`](../../../../atlas/papers/000_genesis/docs/refuted_and_open_register.md)

@@ -16,7 +16,7 @@ Point to the spreading touch in each row. Your friend needs different answers. A
 
 </details>
 
-You have just tested a **comparison**. If the question was “Did both get the label *wet*?”, your record was enough. If it was “Which description came first?”, you needed the participant’s wording tied to each touch. The two histories are invented. They show how the loss can happen even when a person is speaking accurately. Lean’s `oneWordTwoDescriptions` checks the smaller step that two distinct descriptions can yield the same word. [Teaching proof](../../../fm/lean/U0/U0Beginning.lean) · [Round 5 and the proposed wetness tests](../../../atlas/archive/000_genesis/000_u0_eschaton/prompt_5.md#review-summary)
+You have just tested a **comparison**. If the question was “Did both get the label *wet*?”, your record was enough. If it was “Which description came first?”, you needed the participant’s wording tied to each touch. The two histories are invented. They show how the loss can happen even when a person is speaking accurately. Lean’s `oneWordTwoDescriptions` checks the smaller step that two distinct descriptions can yield the same word. [Teaching proof](../../../fm/lean/U0/U0Beginning.lean) · [Round 5 and the proposed wetness tests](../../../atlas/papers/000_genesis/paper.md)
 
 You can write the whole test on one line. Let $r$ be the saved words and $q$ the answer to “Which touch was spreading?” The slips give $r(A)=r(B)$ and $q(A)\ne q(B)$. Any reader given only $r$ would have to give the same answer on both slips. That is why even a perfect reader of this record would sometimes be wrong.
 
@@ -29,4 +29,4 @@ Give each take an identifier. Keep Liv’s description and her answer to “Woul
 
 </details>
 
-[Liv’s rehearsal](../../../atlas/archive/000_genesis/000_u0_eschaton/participation/README.md) · [Next lesson · One seeing, two readings](02_one_seeing.md)
+[Liv’s rehearsal](../../../atlas/papers/000_genesis/paper.md) · [Next lesson · One seeing, two readings](02_one_seeing.md)

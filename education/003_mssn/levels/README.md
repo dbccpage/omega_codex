@@ -17,7 +17,7 @@ source_paths:
 
 **AuthorityEffect:** None.\
 **Framework:** Minimal Symbol System (MSS-N) Normative Architecture\
-**Active combined manuscript:** [Omega Codex Eschaton](../../../atlas/archive/000_genesis/paper/paper.md)\
+**Active combined manuscript:** [Omega Codex Eschaton](../../../atlas/papers/000_genesis/paper.md)\
 **Total Stages:** 101 Stages ($N=0 \dots 100$)
 
 ---

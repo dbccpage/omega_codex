@@ -5,6 +5,14 @@
 
 ---
 
+## Cutover PR — 2026-12-06 (Legacy Subtree Retirement, Steady-State Layout & External Caller Retargets)
+
+- **Branch:** `genesis-cosmos-atlas-cutover` off `origin/main` (`d0dd225b6e`).
+- **Authorized Cutover Summary:**
+  1. Preserved shared EBNF recognizer [code/grammar/check_grammars.py](code/grammar/check_grammars.py), retargeted [code/controls/chunk1_rungs01_controls.py](code/controls/chunk1_rungs01_controls.py) & [code/tests/test_chunk1_rungs01.py](code/tests/test_chunk1_rungs01.py) to `experiments/0_u0_u1_genesis_results/u0_decision_memory/`, and made `experiments/0_u0_u1_genesis_results/u0_decision_memory/replay.py` self-contained.
+  2. Retired legacy subtrees (`000_u0_eschaton/`, `001_pregenesis_mssn/`, `002_sn_mssn/`, `003_u1_genesis/`, `004_genesis_ongoing/`, `paper/`, legacy `code/`/`lean4/`/`docs/` files, and `.gitkeep`), promoted steady-state [README.md](README.md) (`34` total files under `atlas/papers/000_genesis/`), and updated [code/verify_chunk0_custody.py](code/verify_chunk0_custody.py) Phase B for post-cutover steady-state enforcement.
+  3. Retargeted live external callers across `.gitattributes`, Rust checks (`checks_g02`, `checks_g03`, `checks_g07`), `dag/derivations/integration/tfqm/mssn/lakefile.toml`, `education/` scripts & YAMLs, and `554` editable Markdown links across `163` files while keeping all `34` `frozen_or_hash_locked` paths and `2` excluded `education/9_*` paths untouched; left `dag/taxonomy/` untouched because `operations/dag/taxonomy/catalogue.py check --revision origin/main` exits `1` upstream (`ValueError: Compared statement changed for OWE-18: DER-14801`).
+
 ## Chunk 6 — 2026-12-06 (Worked Examples Appendix, Cutover Runbook & Final Full `--check-callers` Audit)
 
 - **Branch:** `genesis-cosmos-atlas-chunk-6` stacked on Chunk 5 (`44092a54f9`).
@@ -68,7 +76,7 @@
 - **Branch:** `genesis-cosmos-atlas-chunk-0-corrections` off merged Chunk 0 `origin/main` (`786d6cfd1f`).
 - **Changeset (`3` verbatim rejection records committed, `1` Python verifier + `1` caller TSV added, `5` Chunk 0 `.md` files updated; `0` baseline legacy files modified or deleted):**
   1. **Three wording/preservation corrections:**
-     - Split `PGM-031` out of the blanket withdrawal row in [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md) into `WITHDRAWN; FINITE DIFFUSION RETAINED` matching [paper/paper_claim_ledger.md#L144](paper/paper_claim_ledger.md#L144).
+     - Split `PGM-031` out of the blanket withdrawal row in [docs/refuted_and_open_register.md](docs/refuted_and_open_register.md) into `WITHDRAWN; FINITE DIFFUSION RETAINED` matching `paper/paper_claim_ledger.md` line 144 (SHA-1 pinned in [docs/provenance_crosswalk.tsv](docs/provenance_crosswalk.tsv)).
      - Clarified in Table B that $\neg Z(D(x, y)) \Rightarrow x \neq y$ (`noSameness_ne`) is the contrapositive of diagonal zero ($x = y \Rightarrow Z(D(x, y))$), not of $Z(D(x, y)) \Rightarrow x = y$.
      - Updated [docs/architecture_blueprint.md](docs/architecture_blueprint.md) line 19 from `0 custom declarations` to `0` custom `axiom` declarations.
   2. **Regenerated caller census & per-file TSV:** Re-ran the pinned `10f3346a48` census adding the `"000_genesis"` pattern, emitted [docs/caller_impact_audit.tsv](docs/caller_impact_audit.tsv) (`419` rows), and reconciled [docs/caller_impact_audit.md](docs/caller_impact_audit.md) with zero area truncation (`354` `editable_active` files across all `28` areas summing to `419` total).
@@ -86,14 +94,14 @@
   5. [docs/caller_impact_audit.md](docs/caller_impact_audit.md) — Full-repo reference census (`395` matching files classified into `347` `editable_active`, `26` `frozen_or_hash_locked`, `18` `internal_000_genesis_other`, `2` `generated_inventory_or_manifest`, `2` `excluded_education_9_out_of_scope`, `1` `internal_000_genesis_tests`), flagging the `16` high-priority Rust/Python/Lean/script callers to update before Chunk 5 cutover.
   6. [claim_ledger.md](claim_ledger.md) — Canonical 5-field claim record schema and reserved `GCA-C1-*`..`GCA-C8-*` bands (`0` premature `DERIVED` claims).
   7. `change_log.md` — This Chunk 0 log.
-- **Note on Legacy Subtrees:** All pre-existing files under `atlas/papers/000_genesis/` (`000_u0_eschaton/`, `001_pregenesis_mssn/`, `002_sn_mssn/`, `003_u1_genesis/`, `004_genesis_ongoing/`, `paper/`, `code/`, `docs/`, `lean4/`, `README.md`, `.gitkeep`) are preserved unmodified in Chunk 0; earlier monograph revision history remains in [paper/paper_change_log.md](paper/paper_change_log.md) until Chunk 5 cutover.
+- **Note on Legacy Subtrees:** All pre-existing files under `atlas/papers/000_genesis/` (`000_u0_eschaton/`, `001_pregenesis_mssn/`, `002_sn_mssn/`, `003_u1_genesis/`, `004_genesis_ongoing/`, `paper/`, `code/`, `docs/`, `lean4/`, `README.md`, `.gitkeep`) were preserved unmodified in Chunks 0–6 and retired cleanly in the Cutover PR (`10f3346a48` blobs indexed in [docs/provenance_crosswalk.tsv](docs/provenance_crosswalk.tsv)).
 - **Next Gate:** Review and merge Chunk 0 PR #1 to `main`, then branch `genesis-cosmos-atlas-chunk-1` off updated `origin/main` to begin Chunk 1 (`Ch01`–`Ch02` Lean + finite controls + Chapters 1–2 of `paper.md`).
 
 ---
 
 ## Claim Hygiene Summary
 
-1. **What it supports:** Accurate, receipt-backed custody across Chunk 0 (`7`), Chunk 0.1 (`2`), Chunk 1 (`5`), Chunk 2 (`4`), Chunk 3 (`4`), Chunk 4 (`5`), Chunk 5 (`3`), and Chunk 6 (`2`) additive files (`32` total under `atlas/papers/000_genesis/`, with `0` deletions or baseline edits to the `2,537` legacy files), automated `48`-claim / `251`-theorem / `16`-test cross-binding checks, dual-toolchain Lean CI runner, worked examples appendix, and steady-state cutover runbook.
-2. **What it does not support:** Executing legacy deletions or external caller edits prior to explicit human cutover approval, or discharging any `13` open obligations.
-3. **Narrowest defensible claim:** Chunks 0–6 complete the self-contained additive Genesis Cosmos Atlas package (`251` Lean theorems with `0 Classical.choice` on pinned `v4.33.0`, `18` new Atlas Python unit tests, `32` additive custody files) with all `2,537` baseline legacy files untouched.
-4. **Next test needed:** Run the complete post-edit verification suite (`verify_lean4_atlas.py --also-v435`, `verify_atlas_bindings.py`, `unittest`, `verify_chunk0_custody.py --check-callers`, `check_slices.py`, `test_verify.py`, `test_chain.py`) and present stacked PR push commands for user review.
+1. **What it supports:** Post-cutover steady-state package (`34` tracked files under `atlas/papers/000_genesis/`), `251` Lean 4 theorems (`0 Classical.choice`, `0 sorryAx`, `0` custom `axiom`s on pinned `v4.33.0`), `48/48` 1-to-1 claim bindings, `18/18` Atlas unit tests, and retargeted external Rust/Lake/Python/Markdown callers.
+2. **What it does not support:** Modifying any `34` `frozen_or_hash_locked` files, `education/9_*` paths, `dag/taxonomy/` (blocked upstream on `origin/main` by `OWE-18: DER-14801`), or discharging any `13` typed `.openObligation` frontier items.
+3. **Narrowest defensible claim:** Cutover replaces legacy subtrees under `atlas/papers/000_genesis/` with the `34`-file steady-state package while preserving every legacy SHA-1 at `10f3346a48` and updating active callers.
+4. **Next test needed:** Run `verify_lean4_atlas.py --also-v435`, `verify_atlas_bindings.py`, `unittest`, `verify_chunk0_custody.py --check-callers`, `education/` grammar checks, targeted `cargo test`/`build` + `check_grade_two_receiver`, and safety intersection checks before committing.

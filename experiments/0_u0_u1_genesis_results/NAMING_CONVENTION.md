@@ -12,7 +12,7 @@ This document proposes a unified symbol and naming convention for **new prose, r
 ## 1. Active Naming Collisions Observed Across the Repository
 
 1. **`S(n)` / `Sn` / `S_n` (Three Unrelated Meanings)**:
-   - Author's original cumulative glyph count at lift event `n` ([`sn_mssn_witness_tower.md`](../../atlas/archive/000_genesis/docs/sn_mssn_witness_tower.md));
+   - Author's original cumulative glyph count at lift event `n` ([`sn_mssn_witness_tower.md`](../../atlas/papers/000_genesis/docs/worked_examples_appendix.md));
    - Stage-indexed wire presentation grammar `S(0)..S(6)` with hardcoded tables in [`SnCarrierPfp.lean`](../../fm/lean/Tfqm/SnCarrierPfp.lean) and archived `SnCarrier.lean`;
    - Symmetric relation `S2` (`x ≠ y`) and symmetric groups `S3`, $S_n$ in [`U1/PrimDiff.lean`](../../fm/lean/U1/PrimDiff.lean) and [`ChalmersCoreBridge.lean`](../../fm/lean/ChalmersCoreBridge.lean).
 2. **`U0` / `U1` (Two Meanings)**:
