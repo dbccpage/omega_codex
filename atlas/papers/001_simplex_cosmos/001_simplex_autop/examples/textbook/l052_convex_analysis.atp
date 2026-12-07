@@ -1,0 +1,45 @@
+// L052: Convex Analysis
+// Domain: Optimization & Geometry — Convex sets, Legendre-Fenchel duality, proximal operators
+// Dependency: L014 (Optimization), L005 (Differentiation)
+//
+// Mapping:
+//   operator convex_function    -> f: R^n -> R with f(tx + (1-t)y) <= tf(x) + (1-t)f(y)
+//   morphism legendre_fenchel   -> f*(p) = sup_x {<p,x> - f(x)}, conjugate duality
+//   operator subdifferential    -> ∂f(x) = {g : f(y) >= f(x) + <g, y-x> ∀y}
+//   operator proximal           -> prox_f(x) = argmin_y {f(y) + (1/2)||y-x||^2}
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Convex Function — Epigraph Characterization
+// ////////////////////////////////////////////////////////////////////////////
+operator convex_function : Real -> Real where
+  convex_function(f) = epigraph_convex
+  proof jensen_inequality : forall f convex t in_0_1, f_t_x_plus_1_minus_t_y_leq_combination
+  proof epigraph : forall f, f_convex_iff_epi_f_convex_set
+  proof first_order_condition : forall f differentiable, f_y_geq_f_x_plus_grad_f_dot_y_minus_x
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Legendre-Fenchel Conjugate — Duality
+// ////////////////////////////////////////////////////////////////////////////
+morphism legendre_fenchel : Real -> Real where
+  legendre_fenchel(f) = f_star
+  proof involution : forall f convex_lsc, f_star_star_eq_f
+  proof youngs_inequality : forall x p, inner_x_p_leq_f_x_plus_f_star_p
+  proof gradient_duality : forall f smooth_convex, grad_f_star_eq_inv_grad_f
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Subdifferential — Generalized Gradient
+// ////////////////////////////////////////////////////////////////////////////
+operator subdifferential : Real -> Real where
+  subdifferential(f, x) = partial_f_x
+  proof nonempty_interior : forall f convex x in_int_dom, partial_f_x_nonempty
+  proof monotone : forall g1 in_partial_f_x1 g2 in_partial_f_x2, inner_g1_minus_g2_x1_minus_x2_geq_0
+  proof convex_iff : forall f, 0_in_partial_f_x_iff_x_minimizes_f
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Proximal Operator — Moreau Decomposition
+// ////////////////////////////////////////////////////////////////////////////
+operator proximal : Real -> Real where
+  proximal(f, x) = prox_f_x
+  proof moreau_decomposition : forall f, x_eq_prox_f_x_plus_prox_f_star_x
+  proof firmly_nonexpansive : forall x y, norm_prox_x_minus_prox_y_leq_inner_bound
+  proof fixed_point : forall x, x_eq_prox_f_x_iff_x_minimizes_f

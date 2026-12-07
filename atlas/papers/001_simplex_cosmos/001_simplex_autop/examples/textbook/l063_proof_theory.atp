@@ -1,0 +1,47 @@
+// L063: Proof Theory
+// Domain: Logic — Sequent calculus, cut elimination, Hauptsatz, proof complexity
+// Dependency: L033 (Logic & Model Theory), L046 (Type Theory)
+//
+// Mapping:
+//   category SequentCalculus    -> proof system with sequents Γ ⊢ Δ
+//   operator cut_elimination    -> removes Cut rule preserving provability
+//   morphism proof_transform    -> structural transformations on proof trees
+//   sheaf ProofComplexity       -> size/depth measures of proofs
+
+// ////////////////////////////////////////////////////////////////////////////
+// 1. Sequent Calculus — Proof System
+// ////////////////////////////////////////////////////////////////////////////
+category SequentCalculus where
+  object Axiom
+  object Weakening
+  object ImplicationLeft
+  object ImplicationRight
+  object Cut
+  proof identity_axiom : forall A, A_proves_A
+  proof structural_rules : forall Gamma, weakening_and_contraction_admissible
+
+// ////////////////////////////////////////////////////////////////////////////
+// 2. Cut Elimination — Hauptsatz
+// ////////////////////////////////////////////////////////////////////////////
+operator cut_elimination : SequentCalculus -> SequentCalculus where
+  cut_elimination(proof_with_cuts) = cut_free_proof
+  proof hauptsatz : forall proof_P, cut_free_P_prime_with_same_conclusion
+  proof termination : forall P, cut_elimination_always_terminates
+  proof subformula_property : forall cut_free, every_formula_is_subformula_of_conclusion
+
+// ////////////////////////////////////////////////////////////////////////////
+// 3. Proof Transformation — Structural Moves
+// ////////////////////////////////////////////////////////////////////////////
+morphism proof_transform : SequentCalculus -> SequentCalculus where
+  proof_transform(P) = P_prime
+  proof soundness : forall transform, conclusion_preserved
+  proof skeletal_matrix : forall cut_free_P, reduces_to_minimal_skeletal_form
+
+// ////////////////////////////////////////////////////////////////////////////
+// 4. Proof Complexity
+// ////////////////////////////////////////////////////////////////////////////
+sheaf ProofComplexity(Formulas) where
+  section proof_length : ProofComplexity(Formulas)
+  section proof_depth : ProofComplexity(Formulas)
+  proof speed_up : forall cut_rule, can_exponentially_shorten_proofs
+  proof lower_bound : remark_some_tautologies_require_exponential_proof_length

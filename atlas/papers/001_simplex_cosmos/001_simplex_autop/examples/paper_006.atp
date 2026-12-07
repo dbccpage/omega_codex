@@ -1,0 +1,158 @@
+// Paper 006: Canonical Density Lift and Dual-Witness Xi
+// Domain: LP Duality / Cohomological Descent — density lift, Xi functional
+// Dependency: Paper 004, Paper 003
+//
+// Target contract:
+//   proof      → Lean4 theorem
+//   certify    → Rust runtime verifier
+//   evaluator  → scoped acceptance block (owns accept/reject)
+//   observe    → Python experiment only
+
+// ── Typed Functionals ───────────────────────────────────────────────
+functional PhiPrimal : CohomologicalNorm
+functional Xi : (EdgeCochains, EdgeCochains) -> Real where
+  // Canonical definition of the alignment functional
+  Xi(h1, phi_star) = l1_norm(rho(h1) - rho(phi_star))
+  // Evaluated on omega via its irreducible residual and dual witness
+  Xi(omega) = Xi(h1(omega), phi_star(omega))
+  emits rust
+
+functional RhoL1 : DensityMatrix
+
+// ── Lawfulness Boundary ─────────────────────────────────────────────
+law PaperFOC003Lawfulness where
+  forbid l2_norm in Core
+  forbid heuristic_score in Core
+  forbid acceptance in Solver
+  allow only PhiPrimal Xi as descent_functionals
+
+law DensityProjective where
+  // rho is projectively invariant: scaling does not change density
+  proof projective_invariance :
+    forall v c, c > 0 implies rho(v) = rho(c * v)
+
+// ////////////////////////////////////////////////////////////////////////////
+// S3 -- Section 3: Conditional L1-to-Density Lift
+// ////////////////////////////////////////////////////////////////////////////
+operator DensityLift : EdgeCochains -> RhoL1 where
+  // rho is a normalized (nonlinear) projection of the linear lift F0
+  DensityLift(r) = normalize(F0(r))
+  emits rust
+  
+  proof psd : forall r, positive_semidefinite(DensityLift(r))
+  proof trace_one : forall r, r != 0 implies trace(DensityLift(r)) = 1
+  proof zero_rule : forall r, r = 0 implies DensityLift(r) = None
+  proof scale_invariant : forall r c, c > 0 implies DensityLift(c * r) = DensityLift(r)
+
+  proof representation_boundary :
+    rho_is_normalized_representation_induced_by_l1_structure
+    and Xi_is_trace_metric_on_representation
+    and no_physical_interpretation_is_implied
+
+// ////////////////////////////////////////////////////////////////////////////
+// S5 -- Section 5: The Primal-Dual Representative Distortion Xi Functional
+// ////////////////////////////////////////////////////////////////////////////
+certify XiBounds(omega) where
+  condition lower : Xi(omega) >= 0
+  condition upper : Xi(omega) <= 2
+  
+  constraint XiDomain where
+    condition require_evaluation_domain : PhiPrimal(omega) > 0
+    condition define_zero_fallback : PhiPrimal(omega) = 0 implies Xi(omega) = 0
+  emits rust
+
+certify XiZeroProportional(h1, phi) where
+  condition proportional :
+    exists c, c > 0 and phi = c * h1
+  condition zero : Xi(h1, phi) = 0
+  emits rust
+
+  proof perfect_dual_alignment :
+    Xi(h1, phi) = 0 iff perfectly_aligned(phi, h1)
+  proof misalignment_meaning :
+    Xi(h1, phi) > 0 implies dual_witness_not_structurally_aligned_with_residual
+
+// ////////////////////////////////////////////////////////////////////////////
+// S4 -- Section 4.2: Tie-Broken Primal Selection
+// ////////////////////////////////////////////////////////////////////////////
+operator PhiSolver : Graph -> PhiPrimal where
+  PhiSolver(G, omega) = min_f(l1_norm(omega - d0(f)))
+  emits rust
+  requires lean theorem PhiSolverCorrectness
+  proof strong_duality :
+    forall finite G omega,
+      primal_feasible(G, omega) and dual_feasible(G, omega)
+      implies primal(G, omega) = dual(G, omega)
+  proof zero_on_path : forall path omega_exact, PhiPrimal(path, omega_exact) = 0
+
+// ////////////////////////////////////////////////////////////////////////////
+// S4 -- Section 4.3: Tie-Broken Dual Selection
+// ////////////////////////////////////////////////////////////////////////////
+certify DualSolverCertificate(phi, omega, f_star) where
+  // h1 = omega - d0(f_star) is the irreducible residual
+  condition divergence_free : transpose(d0) * phi = 0
+  condition inf_bounded : inf_norm(phi) <= 1
+  condition saturation : pairing(phi, omega - d0(f_star)) = PhiPrimal(omega)
+  emits rust
+  maps lean theorem L1DualCertificate
+
+// ////////////////////////////////////////////////////////////////////////////
+// S7 -- Section 7: Structural Correspondence to Trace-Distance Duality
+// ////////////////////////////////////////////////////////////////////////////
+correspondence StrongDuality : PhiPrimal <-> DualPhi where
+  proof zero_gap :
+    forall finite G omega,
+      primal_feasible(G, omega) and dual_feasible(G, omega)
+      implies primal(G, omega) = dual(G, omega)
+
+  observe numerical_gap(G, omega, epsilon) :
+    abs(primal(G, omega) - dual(G, omega)) <= epsilon
+
+// ////////////////////////////////////////////////////////////////////////////
+// S6 -- Section 6: Acceptance Law (Descent Step)
+// ////////////////////////////////////////////////////////////////////////////
+operator DescentStep : EdgeCochains -> EdgeCochains where
+  DescentStep(f, phi) = step_dual_driven(f, phi)
+  emits rust
+  forbid acceptance
+
+// ////////////////////////////////////////////////////////////////////////////
+// S6 -- Section 6: Acceptance Law (Descent Evaluator)
+// ////////////////////////////////////////////////////////////////////////////
+evaluator DescentEvaluator where
+  certify AcceptanceLaw(s_new, s_old) where
+    condition primary : PhiPrimal(s_new) < PhiPrimal(s_old)
+    condition secondary : PhiPrimal(s_new) = PhiPrimal(s_old) and Xi(s_new) < Xi(s_old)
+    emits rust
+
+// ////////////////////////////////////////////////////////////////////////////
+// S6 -- Convergence Observations (observe only)
+// ////////////////////////////////////////////////////////////////////////////
+observe phi_convergence(trajectory, epsilon) :
+  PhiPrimal(trajectory_final) < epsilon
+
+observe duality_maintained(step, epsilon) :
+  gap(step) < epsilon
+
+// ////////////////////////////////////////////////////////////////////////////
+// S8 -- Full Pipeline Integration
+// ////////////////////////////////////////////////////////////////////////////
+proposition FullPipeline where
+  assume graph : forall G, well_formed(G)
+  assume omega : forall omega, cochain_on(omega, G)
+  conclude witness : forall G omega, exists w, certified_witness(w, G, omega)
+  proof primitive_consistency : forall s, phi_raw(s) = PhiPrimal(coboundary(s))
+
+  certify PipelineContract(G, omega) where
+    condition dual_verified :
+      exists phi f_star,
+        certified(DualSolverCertificate(phi, omega, f_star))
+    condition every_step_accepted :
+      forall t, accepted_by(DescentEvaluator, state(t + 1), state(t))
+    emits rust
+
+  observe coboundary_split_consistency(s, epsilon) :
+    abs(PhiPrimal(split(s)) - PhiPrimal(s)) < epsilon
+
+  observe five_node_pipeline(G5, epsilon) :
+    pipeline_passes(G5, epsilon)

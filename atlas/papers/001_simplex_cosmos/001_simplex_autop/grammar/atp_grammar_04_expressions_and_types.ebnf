@@ -1,0 +1,177 @@
+(* ================================================================== *)
+(* AutoP (.atp) Formal Grammar — EBNF Specification                   *)
+(* Part 4 of 5: Body Productions, Types, Expressions (§9–§14)        *)
+(* ================================================================== *)
+(* Series:                                                             *)
+(*   01 — Lexical Grammar & Syntactic Skeleton (§1–§2)                 *)
+(*   02 — Core Declarations (§3–§4)                                    *)
+(*   03 — Extensions (§5–§8)                                           *)
+(*   04 — Body Productions, Types, Expressions (§9–§14) [this file]   *)
+(*   05 — Quarantine, Status Matrix, Roadmap (§15–§18)                *)
+(* ================================================================== *)
+
+(* ================================================================== *)
+(* ================================================================== *)
+
+body_sections_proofs = { section_decl | proof_decl | certify_decl | observe_decl } ;
+
+body_equations_proofs = { equation | proof_decl | certify_decl | observe_decl } ;
+
+section_decl = "section" , name , { dependent_param } , ":" , type_expr ;
+
+proof_decl  = "proof" , name , [ "[" , ident , "]" ] , ":" , proof_statement ;
+
+(* 9.1b Target Annotations — attach to any declaration *)
+(* These specify which backend(s) a declaration compiles to.         *)
+target_annotation = emits_clause | requires_clause | maps_clause ;
+emits_clause    = "emits" , target_name ;
+requires_clause = "requires" , target_name , [ "theorem" | "verifier" ] , ident ;
+maps_clause     = "maps" , target_name , [ "theorem" | "verifier" ] , ident ;
+target_name     = "lean" | "rust" | "python" ;
+
+(* Consumes tokens until a stop token *)
+proof_statement = { token - stop_token } ;
+
+stop_token  = "section" | "proof" | "rule" | "left" | "right" | "unit" | "counit"
+            | "triangle_left" | "triangle_right" | "swap" | "associator"
+            | "disjoint" | "realization" | "manifold" | "morphism" | "sheaf"
+            | "adjunction" | "tensor" | "orbit" | "functor" | "natural"
+            | "category" | "object" | "component"
+            | "operad" | "bundle" | "topos" | "presheaf"
+            | "cohomology" | "operator" | "type" | "structure" | "involution" | "sector"
+            | "subobject_classifier" | "predicate" | "law" | "partner"
+            | "diagram" | "network" | "deploy" | "module" | "invariant" | "include"
+            (* Phase 1 stop tokens *)
+            | "algebra" | "operation" | "axiom" | "bound" | "detect"
+            | "complex" | "degree" | "boundary"
+            | "proposition" | "assume" | "conclude"
+            (* Phase 2 stop tokens *)
+            | "cell"
+            (* Phase 3 stop tokens *)
+            | "universe" | "inductive" | "constructor"
+            (* Phase 4 stop tokens *)
+            | "site" | "cover" | "stack" | "descent"
+            (* Phase 5 stop tokens *)
+            | "tqft" | "defect" | "correspondence" | "sheaf_functor"
+            (* Phase 6 stop tokens *)
+            | "certify" | "observe" | "functional" | "condition"
+            | "require" | "forbid" | "allow" | "emits" | "requires" | "maps"
+            | "countermodel" | "witness" | "satisfies" | "violates"
+            | "evaluator" | "observable" | "variable"
+            (* Phase 7 stop tokens *)
+            | "theorem" | "statement" | "python_witness" | "failure_mode" | "error_bound"
+            | "contract" | "obligation" | "invalid"
+            | eof ;
+
+adjoint_arm = name , ":" , product_type , "->" , product_type ;
+
+(* 9.1 Parameter Lists *)
+(* Simple: bare identifiers. Typed: identifiers with type annotations. *)
+param_list       = "(" , param , { "," , param } , ")" ;
+param            = ident , [ ":" , type_expr ] ;
+
+(* Example:                                                            *)
+(*   Simple:  sheaf Stack(T) where ...                                 *)
+(*   Typed:   algebra Monoid(G : Type) where ...                       *)
+
+(* ================================================================== *)
+(* 10. Type Expression Grammar                                         *)
+(* ================================================================== *)
+
+name        = ident | name_keyword ;
+name_keyword = "empty" | "unit" | "counit" | "left" | "right"
+             | "disjoint" | "realization" | "intersect" | "forall"
+             | "exists" | "object" | "component" | "id" | "refl" ;
+
+quantified_type = "forall" , ident , { ident } , ":" , type_expr ;
+
+type_expr    = quantified_type
+             | product_type , [ "->" , type_expr ] ;
+
+product_type = atom_type , { "*" , atom_type } ;
+
+atom_type    = "Id" , "(" , type_expr , "," , expr , "," , expr , ")"
+             | "equiv" , "(" , type_expr , "," , type_expr , ")"
+             | "transport" , "(" , type_expr , "," , expr , "," , expr , ")"
+             | "ap" , "(" , expr , "," , expr , ")"      (* action on paths *)
+             | "J" , "(" , type_expr , "," , expr , "," , expr , ")"  (* path induction *)
+             | "unit"
+             | "refl"
+             | ident , [ "[" , ident , { "," , ident } , "]" ] , [ "(" , type_expr , { "," , type_expr } , ")" ]
+             | "(" , type_expr , ")" ;
+
+(* ================================================================== *)
+(* 11. Expression Grammar (for morphism/orbit equations)               *)
+(* ================================================================== *)
+
+equation    = expr , "=" , expr ;
+
+(* 11.1 Expression Precedence Hierarchy (lowest to highest) *)
+(*                                                          *)
+(*   1. Composition:    a >>> b (then), a ∘ b (after)       *)
+(*   2. Tensor (Par.):  a || b                              *)
+(*   3. Additive:       a + b, a - b                        *)
+(*   4. Multiplicative: a * b, a / b                        *)
+(*   5. Power:          a ^ b  (right-associative)          *)
+(*   6. Unary:          -a (negation)                       *)
+(*   7. Base:           ident, int, f(x), (a, b), (expr)    *)
+
+expr        = compose_expr ;
+compose_expr = tensor_expr , { (">>>" | "∘") , tensor_expr } ;
+tensor_expr = add_expr , { "||" , add_expr } ;
+add_expr    = mul_expr , { ("+" | "-") , mul_expr } ;
+mul_expr    = pow_expr , { ("*" | "/") , pow_expr } ;
+pow_expr    = base_expr , [ "^" , pow_expr ] ;          (* right-associative *)
+
+base_expr   = "-" , base_expr                              (* unary negation *)
+            | "let" , ident , "=" , expr , "in" , expr     (* variable binding *)
+            | ident , "(" , [ expr , { "," , expr } ] , ")" (* application *)
+            | "(" , expr , "," , [ expr , { "," , expr } ] , ")" (* tuple *)
+            | "(" , expr , ")"                             (* grouping *)
+            | int_lit                                      (* integer *)
+            | "id"                                         (* identity morphism *)
+            | "refl"                                       (* reflexivity *)
+            | "ap" , "(" , expr , "," , expr , ")"         (* action on paths *)
+            | "J" , "(" , expr , "," , expr , "," , expr , ")" (* path induction *)
+            | ident ;                                      (* variable *)
+
+(* ================================================================== *)
+(* 12. Graph Declaration (structural observation)                      *)
+(* ================================================================== *)
+(* Status: [PROPOSED]                                                  *)
+(* Constraint graph topology for structural observation.               *)
+(* DIAGNOSTIC ONLY — graphs are passive data, not search spaces.       *)
+
+graph_decl  = "graph" , ident , "{" ,
+              { vertex_decl | edge_decl } ,
+              "}" ;
+vertex_decl = "vertex" , ident , ":" , type_expr ;
+edge_decl   = "edge" , ident , "->" , ident , [ ":" , type_expr ] ;
+
+(* ================================================================== *)
+(* 13. String Literal [PROPOSED]                                       *)
+(* ================================================================== *)
+(* Quoted strings for diagram node labels and annotations.             *)
+string_lit  = '"' , { any_char - '"' } , '"' ;
+
+(* ================================================================== *)
+(* 14. Design Decision: Norm Notation                                  *)
+(* ================================================================== *)
+(* ||h||_1 conflicts with the || (tensor/parallel) operator.           *)
+(* Use function-call syntax instead:                                   *)
+(*   l1_norm(h), l2_norm(h), inf_norm(h)                               *)
+(* Already supported by the expression grammar (Section 11).           *)
+
+(* ================================================================== *)
+(* 15. QUARANTINED — DO NOT IMPLEMENT                                  *)
+(* ================================================================== *)
+(* The following constructs are PERMANENTLY QUARANTINED.               *)
+(* They encode hidden objectives, search policies, or evaluator        *)
+(* semantics that violate the core architectural law:                   *)
+(*                                                                     *)
+(*   AutoP describes STRUCTURES and TRANSFORMATIONS.                   *)
+(*   It does NOT decide truth, optimize, or search.                    *)
+(*                                                                     *)
+(* Any future proposal to implement these MUST first demonstrate       *)
+(* that they are purely structural with zero control-flow semantics.   *)
+(* ================================================================== *)

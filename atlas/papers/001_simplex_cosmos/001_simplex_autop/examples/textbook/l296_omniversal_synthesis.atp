@@ -1,0 +1,23 @@
+// L296: Omniversal Synthesis (The Final Diagnostic)
+// Domain: Meta-Mathematics / Computability Theory
+// Tier: 17 (Ultimate)
+//
+// This is the terminal sequence of the main 1-300 Lambda range before hitting the Meta-Architecture.
+// Here, the L1 norm classifications (from L291 / Paper 002) are compiled into the complete diagnostic.
+// It integrates the doubly projective l1 norms (across edges and stalks) into a unified invariant
+// that bounds the Wittgenstein Event Horizon.
+
+category OmniversalDiagnostic where
+  object ProjectedNorm
+  morphism synthesize : ProjectedNorm * ProjectedNorm -> ProjectedNorm
+
+functor Synthesizer : SemanticUniverse -> OmniversalDiagnostic where
+  object UncomputableTruth -> ProjectedNorm
+
+adjunction SynthesisHorizon where
+  left Synthesizer : SemanticUniverse -> OmniversalDiagnostic
+  right Inclusion : OmniversalDiagnostic -> SemanticUniverse
+  
+  // The synthesis is strictly lossy; it only retains the l1 aggregated norm of the uncomputable stalk.
+  unit : forall s, Inclusion(Synthesizer(s)) != s
+  counit : forall c, Synthesizer(Inclusion(c)) = c
