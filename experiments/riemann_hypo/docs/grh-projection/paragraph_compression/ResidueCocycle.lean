@@ -9,13 +9,13 @@ set_option autoImplicit false
 Every difference `A = d1 E` is closed. Among primitives of that report, the
 normalization `F(1) = 0` selects `E` once `E(1) = 0`.
 
-At modulus `1` there is one residue, so a change of basis does not change
-the demand. The closed report `A(m,n) = n - m` has primitive `F(n) = n - 1`.
+At modulus `1` there is one residue, so reindexing the residue labels fixes
+the single coordinate. The closed report `A(m,n) = n - m` has primitive `F(n) = n - 1`.
 That primitive grows linearly, so closure alone is not a square-root budget.
 
-The excluded property is prime-power support. `F(n+1) - F(n)` for the linear
-primitive is `1` at every `n`, including the step into `6`, and `6` is not a
-prime power. A von Mangoldt increment is zero off prime powers.
+The raw von Mangoldt sum has zero increment at 6. Subtracting the principal
+main term `n - 1` changes that increment to `-1`; the linear control gives
+`+1`. The finite observation example below tests exactly what closure forgets.
 -/
 
 namespace GRH.ResidueCocycle
@@ -152,9 +152,7 @@ theorem linear_step_one (n : Nat) : step linearF n = 1 := by
   simp [step, linearF]
   grind
 
-/-- Equal closure reports, incompatible outputs.
-`linearA` is closed and its normalized primitive steps by `1` at `6`.
-A prime-power-supported increment cannot take that step. -/
+/-- One closed control with a positive increment at the non-prime-power 6. -/
 theorem linear_pair_against_prime_support :
     d2 linearA 0 5 6 = 0 ∧ step linearF 5 = 1 ∧ ¬ IsPrimePower (5 + 1) := by
   refine ⟨?_, ?_, ?_⟩
@@ -168,6 +166,60 @@ theorem two_class_square (f1 f3 : Rat) :
     ((f1 + f3) ^ 2 + (f1 - f3) ^ 2) = 2 * (f1 ^ 2 + f3 ^ 2) := by
   grind
 
+inductive Control where
+  | flat | linear | delayed
+  deriving DecidableEq, Repr
+
+def profile : Control → Nat → Rat
+  | .flat, _ => 0
+  | .linear, n => linearF n
+  | .delayed, n => ((n - 2 : Nat) : Rat)
+
+def closureReport (c : Control) : Rat := d2 (d1 (profile c)) 0 5 6
+def sample (n : Nat) (c : Control) : Bool := decide (0 < profile c n)
+def demandedStep (c : Control) : Rat := step (profile c) 5
+
+theorem no_closure_decoder :
+    ¬ ∃ decode : Rat → Rat, ∀ c : Control, decode (closureReport c) = demandedStep c := by
+  rintro ⟨decode, h⟩
+  have same : closureReport .flat = closureReport .linear := by decide +kernel
+  have eq := (h .flat).symm.trans ((congrArg decode same).trans (h .linear))
+  exact (by decide +kernel : demandedStep .flat ≠ demandedStep .linear) eq
+
+theorem sample_two_decodes_original (c : Control) (hc : c ≠ .delayed) :
+    (if sample 2 c then (1 : Rat) else 0) = demandedStep c := by
+  cases c <;> first | contradiction | decide +kernel
+
+theorem sample_two_collision :
+    closureReport .flat = closureReport .delayed ∧
+    sample 2 .flat = sample 2 .delayed ∧ demandedStep .flat ≠ demandedStep .delayed := by
+  decide +kernel
+
+theorem sample_three_decodes_extended (c : Control) :
+    (if sample 3 c then (1 : Rat) else 0) = demandedStep c := by
+  cases c <;> decide +kernel
+
+theorem binary_closed_iff_diagonal (a b : Bool) :
+    (a ^^ b) = false ↔ ∃ u : Bool, (u, u) = (a, b) := by
+  cases a <;> cases b <;> decide
+
+/-- A commuting transport that distinguishes both old face values cannot
+turn the submitted residual into a coboundary of a target complex. -/
+theorem no_face_faithful_repair {V E F : Type} (d₀ : V → E) (d₁ : E → F)
+    (edge : Bool × Bool → E) (face : Bool → F)
+    (complex : ∀ v, d₁ (d₀ v) = face false)
+    (commutes : ∀ a b, d₁ (edge (a, b)) = face (a ^^ b))
+    (faithful : face true ≠ face false) :
+    ¬ ∃ v, d₀ v = edge (true, false) := by
+  rintro ⟨v, hv⟩
+  apply faithful
+  exact (commutes true false).symm.trans ((congrArg d₁ hv).symm.trans (complex v))
+
+-- Input table for the finite report-refinement replay.
+#eval do
+  for (name, c) in [("flat", Control.flat), ("linear", .linear), ("delayed", .delayed)] do
+    IO.println s!"WOLAND_OBS {name} {closureReport c} {sample 2 c} {sample 3 c} {demandedStep c}"
+
 end GRH.ResidueCocycle
 
 #print axioms GRH.ResidueCocycle.d2_d1_zero
@@ -178,3 +230,9 @@ end GRH.ResidueCocycle
 #print axioms GRH.ResidueCocycle.six_not_prime_power
 #print axioms GRH.ResidueCocycle.linear_pair_against_prime_support
 #print axioms GRH.ResidueCocycle.two_class_square
+#print axioms GRH.ResidueCocycle.no_closure_decoder
+#print axioms GRH.ResidueCocycle.sample_two_decodes_original
+#print axioms GRH.ResidueCocycle.sample_two_collision
+#print axioms GRH.ResidueCocycle.sample_three_decodes_extended
+#print axioms GRH.ResidueCocycle.binary_closed_iff_diagonal
+#print axioms GRH.ResidueCocycle.no_face_faithful_repair

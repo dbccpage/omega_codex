@@ -73,7 +73,7 @@ AuthorityEffect: None.
 
 ## 4. Kernel `#print axioms` Census (`GRHParagraphCompression`, Lean `v4.33.0`)
 
-The first four rows are the default [Lake targets](lakefile.toml). The remaining five are standalone Lean 4.33.0 modules.
+The first four rows are the default [Lake targets](lakefile.toml). The remaining eight are standalone Lean 4.33.0 modules.
 
 | Module | Namespace | Exported Highlights | `#print axioms` Foundational Set |
 |---|---|---|---|
@@ -86,11 +86,14 @@ The first four rows are the default [Lake targets](lakefile.toml). The remaining
 | [`UnequalLiftProduct.lean`](UnequalLiftProduct.lean) | `GRH.UnequalLiftProduct` | Standalone `import Init` file, not a `lakefile.toml` target (`charge_total`, `aggregate_lift_budget`, `boundary_sum_eq_fourth`, `unequal_shares_pay_once`, `excess_split_fails`, `scalar_added_at_boundary`). Not a `HeightLe` transport of `heightLe_chainDeterminant_one_div`. | `boundary_sum_eq_fourth`, `unequal_shares_pay_once`, `excess_split_fails`: `[propext, Classical.choice, Quot.sound]` |
 | [`PrimeMomentDisplacement.lean`](PrimeMomentDisplacement.lean) | `GRH.PrimeMomentDisplacement` | Standalone `import Init` file, not a `lakefile.toml` target (`c_scaled`, `c_two_sided`, `reflection_does_not_force_Z`, `real_disk_iff`, `fiveFourths_outside_unit`, `unit_circle_edge`; the magnitude estimate `coefficientRootLeTwoThirds` on an arithmetic coefficient sequence remains open) | `c_two_sided`, `reflection_does_not_force_Z`, `control_not_two_thirds`, `real_disk_iff`: `[propext, Classical.choice, Quot.sound]` |
 | [DirichletC0.lean](DirichletC0.lean) | `GRH.DirichletC0` | A finite rational list has zero total squared displacement exactly when all entries equal `1/2`. The two cycle flags cannot decode both readouts. The residue functions modulo four have period sums `0` and `2`. [Displacement controls](DIRICHLET_C0.md) · [All-cutoff unweighted character bound and replay](CHI4_LAMBDA.md) | `total_zero_iff_all_on_line` uses `propext`, `Classical.choice`, and `Quot.sound`. `same_modulus_residue_control` uses no axioms. |
+| [HigherPowerMajorant.lean](HigherPowerMajorant.lean) | `GRH.HigherPower` | Bounds a caller-supplied list under the logarithm, contribution and square-root terms. | [Replay and dependencies](residue_square_receipt.json) |
+| [ResidueCocycle.lean](ResidueCocycle.lean) | `GRH.ResidueCocycle` | Equal closure reports can require distinct increments. Two finite rosters test successive observations. | [Woland audit and replay](RESIDUE_SQUARE.md) |
+| [DiagonalBudget.lean](DiagonalBudget.lean) | `GRH.DiagonalBudget` | Natural-number bound for the dyadic logarithm after clearing powers. | [Failure and dependency DAG](residue_square_obstruction_dag.json) |
 
-Run the five standalone modules from this directory with the pinned toolchain.
+Run the eight standalone modules from this directory with the pinned toolchain.
 
 ```sh
-for module in ForcedPrimeGenerator ProjectionObstructionLink UnequalLiftProduct PrimeMomentDisplacement DirichletC0; do
+for module in ForcedPrimeGenerator ProjectionObstructionLink UnequalLiftProduct PrimeMomentDisplacement DirichletC0 HigherPowerMajorant ResidueCocycle DiagonalBudget; do
   lean -DwarningAsError=true "$module.lean" || exit 1
 done
 ```

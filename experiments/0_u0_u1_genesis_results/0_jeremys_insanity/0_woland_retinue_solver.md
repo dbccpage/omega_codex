@@ -214,7 +214,7 @@ Record **every** step using ONLY the closed 8-letter alphabet $\mathcal{A}_{\mat
 
 ## 5. Required Output Format
 
-Return your answer as **four core sections** in this exact order (plus the optional **Acyclic Obstruction DAG & Source-Bound Verification Receipt** when auditing or updating a multi-document corpus):
+Return the four core sections below, in order, and one acyclic solution DAG for every problem. An open or refused run also returns its DAG. Include a source-bound verification receipt for a multi-document audit or an executable replay.
 
 1. **WIR & Obstruction Summary**
    - Concrete `(a, b)` witness (`report(a) = report(b)` and `Demand(a) != Demand(b)`) and/or `(D, Z)` failed-sameness table, gluing witness, or bounded-search counterexample
@@ -281,7 +281,16 @@ Return your answer as **four core sections** in this exact order (plus the optio
    - Narrowest defensible claim
    - Next executable replay / check needed
 
-### Optional Companion Artifacts (Multi-Document Corpus Audits)
+### Solution DAG for every run
 
-- **Single Acyclic Obstruction DAG (`genesis_obstruction_dag.json`):** Deduplicate repeated claims across artifacts into one node per distinct obstruction or obligation (`id`, `title`, `status`, `demand`, `obstruction`, `witness`, `sources` pinned to commit/blob SHA + line/page spans, `first_attempt`, `preserve`), connected by acyclic `use_before` edges (`A -> B` means consider/discharge `A` before work on `B`). When a repair exposes a new obstruction, append a new dependent node rather than introducing cycles.
+Return the graph inline or save it with the problem. A direct solution can have one node and zero edges. Use one node per distinct claim, obstruction or obligation under stated terms. Keep the node ID, demand, terms, outcome, witness, source locators, first attempted repair and what that repair preserves. Pin repository evidence to a revision or blob and a line span. For a problem supplied directly by the user, identify the input and the witness within it. Record chronology in the DDC tape. A `use_before` edge orders work or evidence, and every edge must name two existing nodes. Check for cycles.
+
+Keep failed branches and their counterexamples as regression controls. Before retrying, match the demand, report, carrier, available observations and repair class against the prior node. Under the same terms, reuse a proved impossibility witness. An incomplete search records which candidates were tried and which remain. Each failed node states what would justify reopening it. A changed roster, new observable or stronger lemma starts a dependent node. Recheck the old witness on the new terms.
+
+Within the declared operation and cost budgets, proceed to a Mode 3A report refinement when the old report fails, a new observation is available and the refined decoder passes its controls. A Mode 3B structural lift may proceed autonomously once all nine gates pass. Link the exhaustion witness, transport, loss ledger, target replay and descent to the original demand. If a gate is missing, keep the lift open and name the missing evidence. A local success resolves only its own node.
+
+[Worked example with a failed decoder, an enlarged roster and a refused structural lift](../../riemann_hypo/docs/grh-projection/paragraph_compression/RESIDUE_SQUARE.md)
+
+### Verification receipt
+
 - **Source-Bound Verification Receipt (`verification_receipt.json`):** Bind Git revision, file SHA-256 digests, exact toolchain (`lean --version`), executed commands, exit codes, full public theorem/test list, and per-theorem `#print axioms` report (`0 sorryAx`, custom axioms, `Classical.choice` count). Report author-claimed checks, inspected proofs, finite Python/eval controls, and fresh kernel replays separately.

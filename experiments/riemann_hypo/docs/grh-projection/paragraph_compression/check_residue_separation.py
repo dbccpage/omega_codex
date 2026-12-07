@@ -1,8 +1,8 @@
 """Separate the Lean type, the unproved aggregate, and the one next operation.
 
-The note and the saved residual are concatenations of three fields. The checker
-fails when those fields share a sentence or when seq 7's witness is not the
-next-operation file.
+The three evidence sections must match their source fields. The historical tape
+is checked for its sequence, hashes and authority. The Woland replay audits its
+operation laws separately.
 """
 
 from __future__ import annotations
@@ -10,6 +10,7 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -22,16 +23,6 @@ TRACE = HERE / "residue_square_ddc_trace.jsonl"
 PROPOSAL = HERE / "residue_square_proposal.json"
 LEAN = HERE / "HigherPowerMajorant.lean"
 
-STOP = """\
-`GRH.DiagonalBudget.diagonal_fits` is the integer inequality `(x * (log₂ x) ^ 2) ^ k ≤ ((4 * k) ^ 2) ^ k * x ^ (k + 2)`. It does not state `∑_{p ≤ x} (log p) ^ 2`.
-
-`GRH.ResidueCocycle.linear_pair_against_prime_support` is the equal-report pair: `d₂` of `A(m, n) = n - m` on `(0, 5, 6)` is `0`, the step at `5` is `1`, and `6` is not a prime power.
-
-`GRH.AggregateLiftBudget.same_demand_different_presentation` compares presentation cost. `charge 1 1 0 [4]` equals `charge 1 1 0 [3, 1]`. This comparison does not locate a zero.
-
-The distinct-prime same-class sum is a later cancellation. This argument stops before a theorem of the boxed square-sum, and before a theorem that every Dirichlet zero in the open strip has real part `1/2`. `CLAIM-RH` stays open.\
-"""
-
 
 def read_text(path: Path) -> str:
     data = path.read_bytes()
@@ -41,44 +32,30 @@ def read_text(path: Path) -> str:
 
 
 def render(lemma: str, unproved: str, next_op: str) -> str:
-    def body(text: str) -> str:
-        return text.strip("\n")
-
-    parts = [
-        "# Residue-class square: where the argument stops",
-        "",
-        "## Strongest proved lemmas",
-        "",
-        body(lemma),
-        "",
-        "## First unproved line",
-        "",
-        body(unproved),
-        "",
-        "## One next operation",
-        "",
-        body(next_op),
-        "",
-        "## Stop line",
-        "",
-        STOP,
-        "",
-    ]
-    return "\n".join(parts)
+    # Only these three sections are generated. Keep the review prose in Markdown.
+    sections = re.split(r"(?=^### )", read_text(NOTE), flags=re.MULTILINE)
+    fields = dict(zip(
+        ["### Strongest proved lemmas", "### First unproved line", "### One next operation"],
+        [lemma, unproved, next_op], strict=True,
+    ))
+    seen = []
+    for index, section in enumerate(sections):
+        heading = section.partition("\n")[0]
+        if heading in fields:
+            ending = "\n" if index == len(sections) - 1 else "\n\n"
+            sections[index] = heading + "\n\n" + fields[heading].strip("\n") + ending
+            seen.append(heading)
+    if seen != list(fields):
+        fail("missing, duplicated or reordered evidence section")
+    return "".join(sections)
 
 
 def extract_lemma_sig(log: str) -> str:
     log = log.replace("\r\n", "\n").replace("\r", "\n")
-    blocks: list[str] = []
-    rest = log
-    while "LEMMA_SIG_BEGIN" in rest:
-        _, _, rest = rest.partition("LEMMA_SIG_BEGIN")
-        body, found, rest = rest.partition("LEMMA_SIG_END")
-        if not found:
-            raise SystemExit("LEMMA_SIG_BEGIN without LEMMA_SIG_END")
-        blocks.append(body.strip("\n"))
-    if len(blocks) < 2:
-        raise SystemExit(f"expected two LEMMA_SIG blocks, found {len(blocks)}")
+    markers = re.findall(r"^LEMMA_SIG_(BEGIN|END)$", log, flags=re.MULTILINE)
+    if markers != ["BEGIN", "END", "BEGIN", "END"]:
+        fail("expected exactly two complete Lean signature blocks")
+    blocks = re.findall(r"^LEMMA_SIG_BEGIN\n(.*?)\nLEMMA_SIG_END$", log, re.MULTILINE | re.DOTALL)
     if any(block != blocks[0] for block in blocks):
         raise SystemExit("LEMMA_SIG blocks from the two Lean runs disagree")
     if blocks[0] == "":
@@ -151,7 +128,11 @@ def check(residual: Path, lean_log: Path) -> None:
     for banned in ("hchar", "floor_le_sqrt", "sqrtLog", "Law", "assumes"):
         if banned in unproved:
             fail(f"unproved_line.txt contains {banned}")
-    if "√x log x" not in unproved or "χ" not in unproved:
+    expected_bound = (
+        "For every integer `q ≥ 1`, every Dirichlet character `χ` modulo `q`, and every real `x ≥ 2`,"
+        "\n`|∑_{p^k ≤ x, k ≥ 2} χ(p^k) log p| ≤ √x log x`."
+    )
+    if unproved.strip() != expected_bound:
         fail("unproved_line.txt dropped the aggregate inequality")
     if "m log p" not in next_op or "|χ|" not in next_op:
         fail("next_op.txt dropped the per-prime operation")
@@ -163,9 +144,9 @@ def check(residual: Path, lean_log: Path) -> None:
     if "not discharged" not in next_op:
         fail("next_op.txt does not keep the analytic step refused")
     if note != expected:
-        fail("RESIDUE_SQUARE.md is not the concatenation of the three fields")
+        fail("RESIDUE_SQUARE.md evidence sections differ from their source fields")
     if saved != expected:
-        fail("residual is not the concatenation of the three fields")
+        fail("residual differs from the rendered note")
     if "assumes that bound" in note or "assumes that bound" in saved:
         fail("the hchar aggregate identification is still in the note")
     lean_src = read_text(LEAN)
@@ -177,7 +158,16 @@ def check(residual: Path, lean_log: Path) -> None:
     if "E" in letters:
         fail(f"trace marks a step discharged: {letters}")
     prev = None
-    for row in rows:
+    after = None
+    for seq, row in enumerate(rows, 1):
+        if type(row["seq"]) is not int or row["seq"] != seq or row["authority_effect"] != "None":
+            fail(f"row {seq} has an invalid sequence or authority effect")
+        if after is not None and row["before_state"] != after:
+            fail(f"row {seq} is disconnected from its predecessor")
+        after = row["after_state"]
+        expected_reason = "REFUSED_DETECTOR_INADEQUATE" if row["letter"] == "M" else None
+        if row["refusal_reason"] != expected_reason:
+            fail(f"row {seq} has an unexpected refusal reason")
         if row_hash(row) != row["step_hash"]:
             fail(f"seq {row['seq']} step_hash does not match its fields")
         if row["prev_step_hash"] != prev:
@@ -194,6 +184,15 @@ def check(residual: Path, lean_log: Path) -> None:
     if seq7["witness"] != next_op:
         fail("seq 7 witness is not the exact bytes of next_op.txt")
     proposal = json.loads(read_text(PROPOSAL))
+    work = HERE / "residue_square_work.json"
+    if proposal["work_packet_sha256"] != hashlib.sha256(work.read_bytes()).hexdigest():
+        fail("proposal is bound to a different work packet")
+    candidate = proposal["dda_candidate"]
+    traces = candidate["defect_traces"]
+    if (proposal["authority_effect"] != "None" or candidate["imports"] or
+            candidate["requested_terminal"] != "OpenObstruction" or len(traces) != 1 or
+            len(traces[0]["steps"]) != 1 or traces[0]["defect_id"] != "cross-term"):
+        fail("proposal exceeds the single recorded projection")
     detail = proposal["dda_candidate"]["defect_traces"][0]["steps"][0]["detail"]
     if "hchar" in detail or "floor_le_sqrt" in detail or discharged_as_success(detail):
         fail("proposal detail identifies hchar with the aggregate or discharges the step")
@@ -202,11 +201,12 @@ def check(residual: Path, lean_log: Path) -> None:
     if proposal["dda_candidate"]["defect_traces"][0]["steps"][0]["op"] != "R":
         fail("proposal operation is not R")
     print("separation_ok")
+    print("historical tape hashes checked; Rust proposal covers only R")
     print(f"letters={letters}")
     print("seq2=M REFUSED_DETECTOR_INADEQUATE")
     print("seq7=R witness=next_op.txt")
-    print("note=concatenation")
-    print("residual=concatenation")
+    print("note=evidence sections matched")
+    print("residual=rendered note matched")
 
 
 def main() -> None:
@@ -217,6 +217,8 @@ def main() -> None:
     args = parser.parse_args()
     if args.render:
         dumped = extract_lemma_sig(read_text(args.lean_log))
+        if args.residual.resolve() in {path.resolve() for path in (LEMMA, UNPROVED, NEXT, TRACE, PROPOSAL, LEAN, args.lean_log)}:
+            fail("residual output aliases a verification input")
         LEMMA.write_bytes(dumped.encode("utf-8"))
         text = render(read_text(LEMMA), read_text(UNPROVED), read_text(NEXT))
         NOTE.write_bytes(text.encode("utf-8"))
