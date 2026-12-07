@@ -6,9 +6,9 @@
 
 **Author:** Jeremy H. Carroll
 
-**Date:** 2026-12-04
+**Date:** 2026-12-07
 
-**Version:** 1.0.1-draft
+**Version:** 1.0.2-draft
 
 **License:** Creative Commons Attribution 4.0 International (CC-BY-4.0)
 
@@ -16,7 +16,7 @@
 
 **AuthorityEffect:** None. (Draft manuscript consolidated from pinned repository sources; companion claim bindings live in [paper_claim_ledger.md](paper_claim_ledger.md) and edit/relocation provenance in [paper_change_log.md](paper_change_log.md).)
 
-Every substantive claim in this monograph carries an inline ledger identifier `[TFQM-01]` through `[TFQM-51]` and one evidentiary tag:
+Every substantive claim in this monograph carries an inline ledger identifier `[TFQM-01]` through `[TFQM-53]` and one evidentiary tag:
 
 - **Derived [Lean 4]**: mechanized in the cited Lean 4 declaration(s) on disk; earlier `lean4/` corpus theorems reflect archived Lean 4.33.0 / 4.35.0 verification receipts cited in the ledger, while the three 2026-12-04 containerless-frontier modules (`ContainerlessFactoringKernel.lean`, `MajoranaReadoutObstructions.lean`, `ContainerlessSignPushforward.lean`) were compiled live with Lean 4.33.0 and axiom-audited via `#print axioms`.
 - **Derived [prose]**: established by a written mathematical argument from explicitly stated hypotheses.
@@ -287,6 +287,30 @@ Beyond the core Born and dynamics stages, the TFQM graph and connected Rust/Lean
 3. **Mutually Unbiased Bases $\mathrm{MUB}(6)$ (`MUTUALLY_UNBIASED_BASES`, 68 records; `omega_mub_math`, `omega_mub`, `AuditMub6Axioms.lean`):** `[TFQM-36]`
    - Finite exhaustion excludes $864$ non-cyclic candidates against the fixed Weyl triad (`MUB6`), proves an affine third-basis existence counterexample to `MUB6-AFFINE-FIBER-THIRD-BASIS` (**Refuted**), and runs Szöllősi triad / Tao obstruction solvers in exact cyclotomic/rational interval arithmetic without resolving the open continuous $\mathrm{MUB}(6)$ $N(6)=3$ existence conjecture (`23` stage nodes remain **Open**).
 
+#### 7.1.1 One fermion hop in two representations
+
+**Statement** `[TFQM-52]` (**Derived [prose]**). Identify an occupation state with occupied modes $I=\{i_1<\cdots<i_\eta\}$ with the normalized exterior basis vector $e_I=e_{i_1}\wedge\cdots\wedge e_{i_\eta}$. For distinct modes $j,k$ with $j\in I$ and $k\notin I$,
+
+$$
+a_k^\dagger a_j e_I
+= (-1)^{\#\{i\in I:\min(j,k)<i<\max(j,k)\}}\,
+  e_{(I\setminus\{j\})\cup\{k\}}.
+$$
+
+An empty source or occupied target gives zero. To see the sign, annihilate $j$ at its position in the ordered wedge, then insert $k$ from the left and restore the order. Each operation counts the occupied modes below its index at that step. Modes below both indices count twice, and each occupied mode strictly between counts once. These are the two Jordan–Wigner parity factors. Lee et al. display the same intervening string of $Z$ operators for a hop plus its adjoint in Appendix A, Eq. (A3). Su et al. describe the antisymmetric particle-register sector on pp. 7–8. [Lee et al.](../references/google_qm_qmc/papers/lee-2021-tensor-hypercontraction.pdf) · [Su et al.](../references/google_qm_qmc/papers/su-2021-first-quantization.pdf)
+
+**Holds On (Terms)** Fix an orthonormal one-particle basis, its mode order and the phases of the ordered wedge basis. To compare a chemistry circuit with the local Fock code, identify the spin orbitals explicitly. The P450 specification assigns orbital $p$ the wires $2p,2p+1$. [Wire convention and operator definitions](https://github.com/google-deepmind/formal-quantum-computation/blob/489edc7039aa4cdded53724b39ea90e33d2c88b4/QuantumComputationSpecs/Primitives/THCFactorization.lean#L62-L91)
+
+**Discharges / Extends** This identifies the matrix element used in the fermion-sign calculation of §7.1 and fixes the convention for the Majorana operators $a_j+a_j^\dagger$ and $i(a_j^\dagger-a_j)$. Under a basis sign change $e_I\mapsto\epsilon_I e_I$, $\epsilon_I\in\{-1,1\}$, the matrix element for $I\to J$ gains $\epsilon_J\epsilon_I$. Around a closed sequence of nonzero hops these factors multiply to one. To infer an ensemble average sign one still needs the weights and the sum over configurations in the chosen presentation. [Finite-graph weights](../004_sign_problem_fermions/fermion_sign_on_finite_graphs.md)
+
+**Counterexamples / Excluded Scope**
+
+countermodel: In the same two-particle sector, $a_2^\dagger a_0$ sends $e_0\wedge e_1$ to $-e_1\wedge e_2$ and $e_0\wedge e_3$ to $+e_2\wedge e_3$.
+
+obstructs: Knowing the particle count and the two endpoints alone cannot determine the sign in the ordered basis.
+
+**Lean / Rust / Receipt Pointers** The local Rust test checks the occupation masks on six modes. The upstream P450 Lean solution separately proves anticommutation and preservation of the fixed-electron-number sector. [Six-mode Rust test](../../../../code/rust/sciences/physics/quantum_physics/fermion_sign_problem/tests/jordan_wigner_hop_sign.rs) · [Pinned Lean declarations](../references/google_qm_qmc/README.md#majorana-parity-and-the-sign-of-a-hop)
+
 ### 7.2 Three-Layer Finite Maps (`QM-207`–`QM-231`) and Extended SM/QFT/Gravity Controls
 
 Sections 5.2 and 13.8.4–13.8.8 of [finite_quantum_mechanics.md](docs/finite_quantum_mechanics.md) decompose `25` structured physics domains (`QM-207`–`QM-231`) into three explicit layers: **(i)** an exact algebraic invariant over $\mathbb{Q}$ or $\mathbb{Q}(\zeta_N)$ (Layer 1), **(ii)** a Cauchy completion, direct limit, or certified `BigRational` interval enclosure (Layer 2), and **(iii)** named residual physical/experimental constants (Layer 3). Their executable Python and Rust controls now live in [`code/python/`](code/python/electroweak_dfm_weinberg_control.py) and [`code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps.rs`](../../../../code/rust/sciences/physics/quantum_physics/verification/quantum_import_finite_maps.rs) (`[TFQM-37]`–`[TFQM-43]`):
@@ -385,6 +409,33 @@ Across `Terms`-indexed finite models without an ambient continuous Hilbert or sp
 - **`[TFQM-49]` Exact dyadic quantum factoring without continuous rotations (Derived [Lean 4] + Witnessed + Supplied):** The uniform poly-size factoring construction over $\{ \mathrm{NOT}, \mathrm{CNOT}, \mathrm{Toffoli}, H, S \}$ with amplitudes in $\mathbb{Z}[i, 1/\sqrt{2}]$ and dyadic registers $Q = 2^{16n}$ (`279-01`, Theorem 1.1) sharpens `TFQ-0006` Import #3: continuous $U(1)$ rotations are required for continuous Stone flows and rational half-steps, **not** for exact probability-$1$ quantum integer factoring. Core Lean 4.33.0 ([`ContainerlessFactoringKernel.lean`](../../../../experiments/rsabreak/lean4/ContainerlessFactoringKernel.lean)) proves the exact shift-overlap identity (`openai_279_lemma32_exact`), the scalar coefficients for quarter-success reflection and the nonzero residual coefficient outside $p=1/4$ (a residual component also needs a nonzero bad vector) (`openai_279_exact_quarter_amplification`, `openai_279_non_quarter_residual`), the scaled arithmetic identity given a dyadic decomposition (`openai_279_lemma51_dyadic_completion`), and the inability of `ZeroSumFree` carriers (`Nat`/`Bool`, `DER-44992`) to represent cancellation (`nat_zero_sum_free_no_cancel`, `bool_or_zero_sum_free`), cross-checked by [`containerless_frontier_checks.py`](../../../../experiments/rsabreak/code/tests/containerless_frontier_checks.py); Appendix A primality and analytic Fourier bounds remain Supplied upstream theorems from `279-01`.
 - **`[TFQM-50]` Signed pushforwards unify Majorana readout obstructions and fermion-sign / continuum Coulomb limits (Derived [Lean 4] + Witnessed + Supplied):** Over signed integer pushforwards (`Int`), [`MajoranaReadoutObstructions.lean`](../005_majorana/lean4/MajoranaReadoutObstructions.lean) mechanizes the $2 \times 2$ $\mathbb{F}_2$ torus syndrome/loop obstruction (`torus_syndrome_detector_inadequate`, `torus_no_syndrome_only_decoder`, `torus_one_bit_insufficient`), lifts the $L = 2..12$ Kitaev-ring test universally to all $L = m + 2 \ge 2$ (`kitaev_ring_equal_sq_all_L`, `pfaffian_onsite`, `pfaffian_intersite`, `kitaev_ring_parity_product_separates_all_L`) plus the 3-site gap-closing zero control (`kitaev_ring_3_gap_closing_pfaffian_zero`), and proves QSP $\theta = 0$ phase blindness (`qsp_zero_theta_phase_blind`). Simultaneously, [`ContainerlessSignPushforward.lean`](../004_sign_problem_fermions/lean4/ContainerlessSignPushforward.lean) separates `Nat` positive support from cancelling `Int` pushforwards (`nat_pushforward_zero_iff_all_zero`, `int_pushforward_cancels_nonzero`), proves non-bipartite 9-cycle contact obstruction (`odd_cycle_9_not_two_colorable` vs `even_cycle_8_two_colorable`), and mechanizes the Schur bound on the first coordinate and the counterexample to a projection-only spectral bound (`projected_lower_bound_fails_without_complement_gap`, `schur_square_completion_lower_bound`). Physical Majorana hardware packets (`QM_212-C1`) remain Open, $\Phi_1$ repair in general is NP-hard (`QM_212-C15`), and clamped-nuclei spinful continuum Coulomb ground-state approximation with binary or unit nuclear charges is QMA-hard with unit promise gap $b - a \ge 1$ (`275-01`, `275-02`).
 - **`[TFQM-51]` Uniform classical factoring and `OWE-51` (`P` vs `NP`) remain outside finite witness descent (Derived [Lean 4] + Witnessed + Derived [prose] + Supplied):** In [`ContainerlessFactoringKernel.lean`](../../../../experiments/rsabreak/lean4/ContainerlessFactoringKernel.lean), `ring_lifting_nontrivial_sqrt_splits`, `openai_142_even_degree_orientation_obstruction`, `openai_378_remark44_separation`, `openai_378_lemma51_p2_mod4`, and `openai_378_lemma52_trunc2_mod4` capture the finite ring-lifting, orientation-parity, linear-check, and modulo-$4$ Beigel–Tarui truncation witnesses. The [factoring paper](../../../../experiments/rsabreak/paper.md) records the remaining dependencies. Source `142-01` imports companion [21], Theorem 1.2. In `378-01`, Corollary C.2 requires constant output locality and Theorem D.1 bounds a tensor contraction from above. A suitable factoring reduction and its size remain open. A superpolynomial deterministic classical factoring lower bound would imply $P\ne NP$ via bounded-divisor decisions in $NP$. The converse remains open. The finite witnesses establish neither complexity claim.
+
+#### 9.4.1 Frontier comparisons in quantum simulation
+
+**Statement** `[TFQM-53]` (**Derived [prose]**). Sample a finite real signed ensemble from $|W|/Z_{\rm abs}$ with $Z_{\rm abs}>0$. Let $S=\operatorname{sgn}W$ and couple it to a real control $C$ with known mean $m$. For a fixed coefficient $b$, $F_b=S-b(C-m)$ estimates the same mean $\mu=Z/Z_{\rm abs}$ and obeys
+
+$$
+\operatorname{Var}(F_b)=1-\mu^2-2b\operatorname{Cov}(S,C)+b^2\operatorname{Var}(C).
+$$
+
+Centering the control gives the mean identity. Expanding the square gives the variance. For independent draws with $\operatorname{Var}(C)>0$, the variance per draw is minimized at $b=\operatorname{Cov}(S,C)/\operatorname{Var}(C)$. For example, give four configurations equal absolute weight, with $S=(1,1,1,-1)$ and $C=(1,1,-1,-1)$. Then $m=0$, $\mu=1/2$, and $b=1/2$ reduces the variance from $3/4$ to $1/2$ while preserving the average sign.
+
+**Holds On (Terms)** The joint sampler must reproduce the signed model's absolute-weight marginal and the declared control mean. The formula uses finite second moments. For a stationary Markov chain with absolutely summable autocovariances, the variance of its sample mean times the draw count tends to $\sigma_b^2=\sum_{k\in\mathbb Z}\operatorname{Cov}(F_{b,0},F_{b,k})$. For a fixed mean cost $w_b$ per draw, compare $w_b\sigma_b^2$ at the same target mean. This charges the work of the control as well as correlations between draws. Piponi, Hoffman and Sountsov construct coupled chains for continuous HMC targets. A discrete fermion chain needs its own coupling and cost measurement. [*Hamiltonian Monte Carlo Swindles*, §§2–3](../references/google_qm_qmc/papers/piponi-2020-hamiltonian-monte-carlo-swindles.pdf)
+
+**Discharges / Extends** This gives §7.1 a criterion for comparing estimators. There the meron calculation pairs configurations of equal absolute weight and opposite sign, and the Hubbard calculation proves determinant positivity in specified sectors. On the four-site fixture of §7.1, $\mu=19/27$, so the plain sign mean from $n$ independent draws has relative variance $(1-\mu^2)/(n\mu^2)=368/(361n)$. This gives a concrete baseline for a proposed coupled sampler. Yang et al.'s classical Ising benchmark measures updates for positive Boltzmann weights, where $S=1$ and the sign variance is already zero. [Meron fixture](../002_sign_problem_meron/README.md) · [Hubbard sectors](../004_sign_problem_fermions/fermion_sign_on_finite_graphs.md#5-protected-determinant-sectors) · [Ising TPU implementation and paper](../references/google_qm_qmc/docs/ising-tpu.md)
+
+**Counterexamples / Excluded Scope**
+
+countermodel: An independent nonconstant control has zero covariance with $S$, so every nonzero $b$ increases the single-draw variance.
+
+obstructs: An auxiliary observable of known mean alone supplies no variance saving or speedup on a signed ensemble.
+
+**Lean / Rust / Receipt Pointers** The estimator identity and four-configuration example above are calculations in prose. The existing sign controls check the finite ensemble identities used for comparison. [Sign controls](code/rust/sign_controls.rs) · [Source editions and digests](../references/google_qm_qmc/sources.tsv)
+
+Two further comparisons specify which output a simulation or an experiment actually determines.
+
+- **Calibration.** At zero swap angle $\theta$, the phase $\varphi$ is undetermined in the QSP calibration guide's perfect controlled-Z example. The TFQM analogue in `[TFQM-50]` is a pair of finite rings with identical single-particle spectra and opposite products of ground-state parities at the two boundary twists. The shared mathematical test asks whether the requested quantity is constant on inputs giving the same observed data. The ring experiment would require parity information at both twists. [Calibration procedure](../references/google_qm_qmc/docs/qsp-calibration.md) · [Finite ring comparison](../005_majorana/README.md#equal-ring-spectra-opposite-boundary-parity-products)
+- **Circuit verification.** Shirobokov et al. give P450 ground-energy and stopping-power examples with comparator commands and resource estimates. To reuse a result, identify the Hamiltonian, input sector and error tolerance in its specification, then quote the circuit cost in the resource model that was checked. For P450, §7.1.1 supplies the operator convention. The external checks and their reported costs retain their upstream status here. [Shirobokov et al.](../references/google_qm_qmc/papers/shirobokov-2026-formally-verified-quantum-programs.pdf) · [Comparator commands](../references/google_qm_qmc/docs/discoveries.md) · [Specification and solution revisions](../references/google_qm_qmc/README.md#majorana-parity-and-the-sign-of-a-hop)
 
 ---
 
