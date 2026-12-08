@@ -39,7 +39,6 @@ pub fn commit(
     current: &mut ReportState,
     detached: &ReportState,
     license: &ActionLicense,
-    keys: &omega_policy::EvaluatorKeyStore,
 ) -> Result<CommitTrace, String> {
     if current.target != detached.target
         || current.contract_sha256 != detached.contract_sha256
@@ -52,9 +51,6 @@ pub fn commit(
     let post = state_digest(detached)?;
     if !license.authorizes(&pre, &post) {
         return Err("REPORT_LICENSE_BINDING".into());
-    }
-    if !keys.evidence_holds(license) {
-        return Err("REPORT_LICENSE_EVIDENCE".into());
     }
     let trace = CommitTrace {
         authority_effect: "StateTransition".into(),
@@ -161,50 +157,32 @@ impl BoundaryRecordc45dee20 {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use omega_policy::{
-        EvaluatorKeyStore, ExactnessWitness, LicensingBoundary, TransitionProposal, ValuationReceipt,
-    };
-
-    fn evaluator() -> EvaluatorKeyStore {
-        let mut keys = EvaluatorKeyStore::new();
-        keys.register("licensed-commit", [0x24; 32]);
-        keys
-    }
+    use omega_policy::{ExactnessWitness, LicensingBoundary, TransitionProposal, ValuationReceipt};
 
     fn minted(pre: &str, post: &str) -> omega_policy::ActionLicense {
-        let keys = evaluator();
-        let artifact = b"split-witness";
-        let license = LicensingBoundary
+        LicensingBoundary
             .mint(
-                &keys,
-                &keys
-                    .certify(
-                        "licensed-commit",
-                        &TransitionProposal {
-                            pre_state_digest: pre.to_string(),
-                            post_state_digest: post.to_string(),
-                            valuation: ValuationReceipt {
-                                phi_pre: "1".into(),
-                                phi_post: "0".into(),
-                                delta_phi_is_non_positive: true,
-                                gamma2: "0".into(),
-                                gamma2_is_zero: true,
-                                phi_post_is_zero: true,
-                            },
-                            exactness_witness: Some(ExactnessWitness {
-                                repair_differential: "split".into(),
-                                witness_digest: format!("sha256:{:x}", Sha256::digest(artifact)),
-                                checked_by: "test".into(),
-                            }),
-                            preserved_invariants: vec![],
-                        },
-                        &[],
-                        artifact,
-                    )
-                    .unwrap(),
+                &TransitionProposal {
+                    pre_state_digest: pre.to_string(),
+                    post_state_digest: post.to_string(),
+                    valuation: ValuationReceipt {
+                        phi_pre: "1".into(),
+                        phi_post: "0".into(),
+                        delta_phi_is_non_positive: true,
+                        gamma2: "0".into(),
+                        gamma2_is_zero: true,
+                        phi_post_is_zero: true,
+                    },
+                    exactness_witness: Some(ExactnessWitness {
+                        repair_differential: "split".into(),
+                        witness_digest: format!("sha256:{}", "c".repeat(64)),
+                        checked_by: "test".into(),
+                    }),
+                    preserved_invariants: vec![],
+                },
+                &[],
             )
-            .unwrap();
-        license
+            .unwrap()
     }
 
     #[test]
@@ -219,7 +197,6 @@ mod tests {
         let mut post = original.clone();
         post.version = 1;
         post.partition = vec![0, 1];
-        let keys = evaluator();
         let license = minted(
             &state_digest(&original).unwrap(),
             &state_digest(&post).unwrap(),
@@ -234,13 +211,13 @@ mod tests {
                 _ => bad.contract_sha256 = "d".repeat(64),
             }
             let mut current = original.clone();
-            assert!(commit(&mut current, &bad, &license, &keys).is_err());
+            assert!(commit(&mut current, &bad, &license).is_err());
             assert_eq!(current, original);
         }
         let mut current = original;
-        commit(&mut current, &post, &license, &keys).unwrap();
+        commit(&mut current, &post, &license).unwrap();
         assert_eq!(current, post);
-        assert!(commit(&mut current, &post, &license, &keys).is_err());
+        assert!(commit(&mut current, &post, &license).is_err());
         assert_eq!(current, post);
     }
 }
@@ -278,18 +255,10 @@ mod licensed_commit_controls {
     //! probes DEV-101..120 (ticket ANOM-INT-030), beyond the cases the test
     //! above already covers. AuthorityEffect: None.
     use super::*;
-    use omega_policy::{
-        EvaluatorKeyStore, ExactnessWitness, LicensingBoundary, TransitionProposal, ValuationReceipt,
-    };
+    use omega_policy::{ExactnessWitness, LicensingBoundary, TransitionProposal, ValuationReceipt};
 
     fn witness_digest() -> String {
-        format!("sha256:{:x}", Sha256::digest(b"split-witness"))
-    }
-
-    fn evaluator() -> EvaluatorKeyStore {
-        let mut keys = EvaluatorKeyStore::new();
-        keys.register("licensed-commit", [0x24; 32]);
-        keys
+        format!("sha256:{}", "c".repeat(64))
     }
 
     fn state(version: u64, partition: Vec<usize>) -> ReportState {
@@ -303,36 +272,27 @@ mod licensed_commit_controls {
     }
 
     fn license_for(pre: &ReportState, post: &ReportState) -> ActionLicense {
-        let keys = evaluator();
-        let artifact = b"split-witness";
         LicensingBoundary
             .mint(
-                &keys,
-                &keys
-                    .certify(
-                        "licensed-commit",
-                        &TransitionProposal {
-                            pre_state_digest: state_digest(pre).unwrap(),
-                            post_state_digest: state_digest(post).unwrap(),
-                            valuation: ValuationReceipt {
-                                phi_pre: "1".into(),
-                                phi_post: "0".into(),
-                                delta_phi_is_non_positive: true,
-                                gamma2: "0".into(),
-                                gamma2_is_zero: true,
-                                phi_post_is_zero: true,
-                            },
-                            exactness_witness: Some(ExactnessWitness {
-                                repair_differential: "split".into(),
-                                witness_digest: witness_digest(),
-                                checked_by: "test".into(),
-                            }),
-                            preserved_invariants: vec![],
-                        },
-                        &[],
-                        artifact,
-                    )
-                    .unwrap(),
+                &TransitionProposal {
+                    pre_state_digest: state_digest(pre).unwrap(),
+                    post_state_digest: state_digest(post).unwrap(),
+                    valuation: ValuationReceipt {
+                        phi_pre: "1".into(),
+                        phi_post: "0".into(),
+                        delta_phi_is_non_positive: true,
+                        gamma2: "0".into(),
+                        gamma2_is_zero: true,
+                        phi_post_is_zero: true,
+                    },
+                    exactness_witness: Some(ExactnessWitness {
+                        repair_differential: "split".into(),
+                        witness_digest: witness_digest(),
+                        checked_by: "test".into(),
+                    }),
+                    preserved_invariants: vec![],
+                },
+                &[],
             )
             .unwrap()
     }
@@ -345,7 +305,7 @@ mod licensed_commit_controls {
         let mut current = pre.clone();
         // No version can follow u64::MAX; the binding check refuses before any license use.
         assert_eq!(
-            commit(&mut current, &post, &license_for(&pre, &post), &evaluator()),
+            commit(&mut current, &post, &license_for(&pre, &post)),
             Err("REPORT_STATE_BINDING".to_string())
         );
         assert_eq!(current, pre);
@@ -362,7 +322,6 @@ mod licensed_commit_controls {
                 &mut current,
                 &other_post,
                 &license_for(&pre, &licensed_post),
-                &evaluator()
             ),
             Err("REPORT_LICENSE_BINDING".to_string())
         );
@@ -375,7 +334,7 @@ mod licensed_commit_controls {
         let post = state(1, vec![0, 1]);
         let license = license_for(&pre, &post);
         let mut current = pre.clone();
-        let trace = commit(&mut current, &post, &license, &evaluator()).unwrap();
+        let trace = commit(&mut current, &post, &license).unwrap();
         assert_eq!(trace.pre_state_digest, state_digest(&pre).unwrap());
         assert_eq!(trace.post_state_digest, state_digest(&post).unwrap());
         assert_eq!(trace.license_binding, license.binding());

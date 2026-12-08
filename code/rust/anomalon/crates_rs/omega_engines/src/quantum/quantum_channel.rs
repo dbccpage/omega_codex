@@ -2,6 +2,8 @@
 // An f64 Kraus defect does not admit a channel. Exact admission is
 // `omega_quantum_physics::exact_channel::ExactKrausChannel`.
 
+pub use omega_quantum_physics::exact_channel::ExactKrausChannel;
+
 use crate::quantum::density_error::DensityMatrixError;
 use crate::quantum::density_matrix::{CMatrix, DensityMatrix};
 

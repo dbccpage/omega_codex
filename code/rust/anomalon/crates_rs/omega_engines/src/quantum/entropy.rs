@@ -23,7 +23,7 @@ pub fn is_converging_checked(
     window: usize,
 ) -> Result<bool, EntropyError> {
     if !tolerance.is_finite() || tolerance < 0.0 {
-        return Err(EntropyError::InvalidTolerance(tolerance.to_string()));
+        return Err(EntropyError::InvalidTolerance(tolerance));
     }
     if window == 0 {
         return Err(EntropyError::InvalidWindow(window));
