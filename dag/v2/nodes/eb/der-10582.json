@@ -43,13 +43,13 @@
       "target": "test:m31_replay_institution"
     },
     {
-      "content_sha256": "2e8ebcee9d95cb6b310571a66e6c812c01a5ea94288715d1196881bd51ac2b87",
+      "content_sha256": "b73028b00085221abbd2f7ec3e4b5241d6127a6b868e7ee39896f3ea60888ce3",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10582_replay_institution.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "9721df2fd3f76a9cd52c79aa5b3f42f32de2f18dd43ded904e13def4cfb9464b",
+      "content_sha256": "f869723d7cb4661a6163149b9452b630397b6d866f6da4ba50e3b87b7ccd8183",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/astra_DER-10582_audit.json",
       "role": "document_reference"

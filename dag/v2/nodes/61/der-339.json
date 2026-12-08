@@ -44,13 +44,13 @@
       "target": "test:test_editable_chord_square"
     },
     {
-      "content_sha256": "2218497ee8d1a523a5511e7fd23315f57331e73d138482aec1781cda1977666d",
+      "content_sha256": "486a86d77a242426d3cc4bf40af5a80195f2dda0e43e9fd68ef08e470ff63777",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/der_339_priced_hidden_chord_square.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4a10744c03d81dc5c042e6df0fe679b0e35190400b572e30104b433cd981bb22",
+      "content_sha256": "7f54ba78183947d7ce524dfa2a51728e951df01d727727d87db430c832a4277a",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/der_340_priced_observation.md",
       "role": "document_reference"

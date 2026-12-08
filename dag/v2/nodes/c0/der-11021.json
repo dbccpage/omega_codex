@@ -41,13 +41,13 @@
       "target": "test:test_observer_census_mutations"
     },
     {
-      "content_sha256": "47b8495522f84b18f01269b39dc70085fa35750100b3e3fa99cd3abfc8c982b3",
+      "content_sha256": "2f131736a9d6c56285d263621b252c0915fd726baa712971d4d0b4134faf8a30",
       "kind": "local_disk",
       "path": "code/rust/presentation/observers/kernels.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "3130f0b10c9e301fb4287c7faf8ed2259b283900c743d7db76acaa0349fdc118",
+      "content_sha256": "d3e124b286a41a8739ee28b5f20a579ad4073313a641a58a606ab0f532fac5d9",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_11021_observer_census.md",
       "role": "document_reference"

@@ -66,13 +66,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c899c06aee04bb0164769e27d4133e326bab836f94877d318c1aa8e06d82ba1d",
+      "content_sha256": "a880fbf1050dcd0e3c600d8553a36c746cf3a3b50a662d67802a40cebd432998",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_151_observer_coverage_bound_blind_mode_countermodels.md",
       "role": "document_reference"

@@ -44,13 +44,13 @@
       "target": "test:test_phase_kernels_m5_extensions"
     },
     {
-      "content_sha256": "e33367c9200cd0decb2d4dd3c472e2e0c32e0bdd77e57eb0263d39972dc3e820",
+      "content_sha256": "24cf7091fc55e5781a00ff1391eba0046e7c76975684a7be0933f3b105383e7d",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/phase_kernels/place_quadratic_calculus.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "26616f08f3214f09a1cb4dc1af1607c10d8c7e3526b20744dff6e61c5fed5d08",
+      "content_sha256": "dc7fce4761abfad7de8fdd0ef32254cbec958b5d196c83b309abd0f77a5fbb45",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/phase_kernels/der_11510_schrodinger_extensions.md",
       "role": "document_reference"

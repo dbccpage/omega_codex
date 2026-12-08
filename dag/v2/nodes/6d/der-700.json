@@ -51,13 +51,13 @@
       "target": "test:test_check_presentation_identity"
     },
     {
-      "content_sha256": "486bca2d7cfb8106a7d46b501ae17c28ff290ac2e831b01e1bb3324e9d2da5eb",
+      "content_sha256": "e12a552ea4a64207dbfb1e4c20181b50232975488cdd8fb3da4159ee29492cd7",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/identity.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "434481f5394250523ba87dd009c3b712a80c63b5973b8ef940dc40877da4a8f8",
+      "content_sha256": "fe2ba5545610530f63e8ee73362a4f667525ee6e0b32bd5612781ccd1b6da137",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_700_presentation_isomorphism_record_laws.md",
       "role": "document_reference"

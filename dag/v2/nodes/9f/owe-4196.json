@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "40c94d3f2b17a4034d638a63d610d2fc38b4a1480d174da41d2944ca1b437392",
+      "content_sha256": "533a2006426de90f594637715647f62b33a9e8c2435073697bfb38eba1b3baf8",
       "kind": "local_disk",
       "path": "dag/derivations/integration/benchmarks/2026-11-14_hyp_b1_quotient/README.md",
       "role": "document_reference"

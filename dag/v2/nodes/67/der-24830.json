@@ -22,7 +22,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "461b745a90d7336b6668b5974d69f8dbf4060a36eee97c5522e82b70e0bfbbb9",
+      "content_sha256": "4ef1a009123149780603c75557652e82a9e3af751e34ef73b99e8d2c91d03e8e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md",
       "role": "document_reference"

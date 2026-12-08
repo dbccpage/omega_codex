@@ -25,7 +25,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "adeb024cd6a16e064d183aa9594d5de113dadd1bc6ce5a7a13bf32daaa5c0052",
+      "content_sha256": "e5c5fe9c5d0d82cf446b3cdb2d88bedd78c5b175f2afd22bb94202cda65ff522",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9142_rational_multiplicity_normalization.md",
       "role": "document_reference"

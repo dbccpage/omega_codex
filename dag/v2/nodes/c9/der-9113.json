@@ -45,7 +45,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "545274c4f7460d26d704a5deab4a2a4c131c228ebafbe31ce03f9534489413b7",
+      "content_sha256": "5b1c90a8a8bbc287d5152aa9a5b6c526e2ba8fedecbfbaa61e3d6c33690b9d5e",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/lggr_two_rate_dashboard.rs",
       "role": "rust_implementation"
@@ -57,7 +57,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5cebe71991f8d99415c9b9abcf13676fae1839c15be37c4ca955ef697aee909a",
+      "content_sha256": "ce291894a924500fe83af4bbcd5b5b3160dd1c0bfea922c3fc2259a5f55a24c0",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9113/evidence/source_custody.json",
       "role": "document_reference"

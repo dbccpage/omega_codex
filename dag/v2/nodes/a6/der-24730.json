@@ -23,7 +23,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "9be5e330cac132df2ac5eb615fc7fad164a592aaded573ff5acb23fe2630aeef",
+      "content_sha256": "c38dde1148ad4d9444e36fa78b7eed0170019a550e02bbca53e393302d33d709",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_08_categories_hott_operads_chunk_g3_top_a_2.md",
       "role": "document_reference"

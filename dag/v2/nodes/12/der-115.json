@@ -63,7 +63,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -99,7 +99,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "dfc107b0332fd5f8befa61df6efa5f868e68796c7a35279392f944e138a8da2c",
+      "content_sha256": "059741ccef1591af9e73206939dff8f40854f16bb5f22e71cc0cf12b5cd0e2fa",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_rational_duality/inputs.json",
       "role": "document_reference"

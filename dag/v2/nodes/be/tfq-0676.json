@@ -49,13 +49,13 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "1d1862a0816871374a6207bba258bde67e1b6bcfbaf63fe3195fb3ae603ead9a",
+      "content_sha256": "f54884c6375e3a1bf7e3e6f515274b2327d93dfc433ec7b17c3ec50621fb0a33",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0676_wdp_sc29_meron_thermo_limit_kotecky_preiss_convergence.md",
       "role": "document_reference"

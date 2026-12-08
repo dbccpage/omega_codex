@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "f38372de7099cfdd8d35b96257767e56609e99d9b4f5fc2cf82673d79547a92c",
+      "content_sha256": "ced0c55e188872759d460e4641466ff021d9967d5a133dae30d07918e9c10ffb",
       "kind": "local_disk",
       "path": "dag/derivations/08_l1_to_l2/der_12303_sign_matrix_mixing.md",
       "role": "document_reference"

@@ -20,7 +20,7 @@
       ]
     },
     {
-      "content_sha256": "29e70bcfcfa106c352b287b833342dd042650e1ad539c8cd9fec618d35497eb4",
+      "content_sha256": "989ff951fa056e92bd2dc81fe043aaf1ae620f68cf231afca3be25619334ac05",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_4/README.md",
       "role": "document_reference"

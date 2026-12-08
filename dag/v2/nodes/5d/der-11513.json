@@ -93,7 +93,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "26616f08f3214f09a1cb4dc1af1607c10d8c7e3526b20744dff6e61c5fed5d08",
+      "content_sha256": "dc7fce4761abfad7de8fdd0ef32254cbec958b5d196c83b309abd0f77a5fbb45",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/phase_kernels/der_11510_schrodinger_extensions.md",
       "role": "document_reference"

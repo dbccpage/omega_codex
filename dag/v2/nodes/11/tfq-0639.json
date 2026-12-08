@@ -77,13 +77,13 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e857d0297cea8e08295a7aaecf1b4690120b457efdf003fed09c6750bd1759e9",
+      "content_sha256": "28b9e924b37911d9713bdc0e353d6c72555f3f78872582d37cd1f40ebff2f29b",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0639_wdp_gb14_guarded_chain_transport_additive_vector_cancellation.md",
       "role": "document_reference"

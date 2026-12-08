@@ -74,7 +74,7 @@
       "target": "test:spine_supply"
     },
     {
-      "content_sha256": "21eff05124ff03f1e9f14a9ca5986ac00bfec859e675d52339f73e58271f1ac8",
+      "content_sha256": "4ebf06e5148ef7923fbb0b5e703322337a7694bfb5d89aea6db19c79d1911e70",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/supply.rs",
       "role": "rust_implementation"
@@ -86,7 +86,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "cb84e9d75bd6b327b5fe8813b1fd4805b615c4937a90a39f6bb40eccbca87a03",
+      "content_sha256": "e5dd6504ed27baeccb978546e19134e007f6b54abfbf1f9c58b5df930be7b480",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_401_twoness_supply_embedded_bool_three_classes.md",
       "role": "document_reference"

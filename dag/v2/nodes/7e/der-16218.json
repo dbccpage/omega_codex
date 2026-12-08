@@ -59,7 +59,7 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "10163e048b67d9d3dd1bf6720547a334a8972653144d485fd93bcdbd5d7ffb9c",
+      "content_sha256": "047bc9c08d5851dce74af1b125ee990757ea9cfd723f098f617461dbe5d022a3",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/sign_matrix_classification.rs",
       "role": "rust_implementation"
@@ -71,7 +71,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b33a125b6c6dd0c0fab0070a861ce298438a2ad2ab2132bf2fa1a4731adb6e03",
+      "content_sha256": "24a62648c66ee327a49019b3376cbf3849b6bd6ad06ece4ed76602c9115c945d",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16218_sign_matrix_classification.md",
       "role": "document_reference"

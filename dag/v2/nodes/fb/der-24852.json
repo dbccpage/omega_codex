@@ -22,7 +22,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "f5ab181e19331fcfa21e5d021e92449a4c414788a36540c45056a1526eeb37c4",
+      "content_sha256": "ce71aa4bd41590067da56f700e4f6ac2fe2037862264a41b2ce343ce67a1116b",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md",
       "role": "document_reference"

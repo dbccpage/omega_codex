@@ -53,19 +53,19 @@
       "target": "test:spine_information"
     },
     {
-      "content_sha256": "1657ab8f2ef5c68697f3a580b135b40599cf7162b3fca89904c03afafc2ec51a",
+      "content_sha256": "09df50d1ddb7cd9bbcd6be8a0002a0c01cc93d50dea664cc975f8e368a35a0c1",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/report_grounded_improvement.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d5e1d600a66dd6dd08e4ff6aaaef5d3562e98c764ff68921743a9953b1c31416",
+      "content_sha256": "a0c230fb5cb560fb7be408e811b7070a636b30320e2352447bc8d3d279adf5cd",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_154_report_grounded_improvement_charged_horizon.md",
       "role": "document_reference"

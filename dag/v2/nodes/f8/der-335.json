@@ -89,19 +89,19 @@
       "target": "test:spine_floor"
     },
     {
-      "content_sha256": "989153b6d0b7ec722cc305f0906b480f4b0f3f0d73d3eba086960dced0d4f5fb",
+      "content_sha256": "8493f537d0daddcc1256118004454e189f84bece842fc102286c0a784fc38dd0",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/floor.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5271ecf3295dbf41a15ee8f8c5be9dc212ca8e333141f462e35bc099bd098beb",
+      "content_sha256": "b001275997b7be8d0e8d0a51b52b9d1b07f10dd2a41786c88cedc26ac5f7089e",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_morphism_classes.md",
       "role": "document_reference"

@@ -42,19 +42,19 @@
       "target": "test:spine_information"
     },
     {
-      "content_sha256": "a48a4e3010c3a7751f8b9b09d99182a2855d81891641394aebd60c07385f189c",
+      "content_sha256": "a3869f32281e9ef4801d85318d6adc1ceb49c5a0eebfdae889c8a5fef8fe857b",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/probe_acquisition.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "b80c37ef1b30460f5d47cc70bf7c0dadb4f5001486329929bb4929ccf6914e5a",
+      "content_sha256": "3dbb58257f4d09c35bccc03b752a6a1b36242cae23ed4546c6524de26c21cedd",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "af916bec95032ead1f1b45b65434d3f484ea55c24250d53d7e8f286324c3e9ea",
+      "content_sha256": "6142c80f4b37030df08beb1fbf44ead4684b05d2ac4f805036f05b3557cab3f2",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_171_probe_acquisition_census.md",
       "role": "document_reference"

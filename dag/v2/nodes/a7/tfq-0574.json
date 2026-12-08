@@ -72,19 +72,19 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "13d710a216aac6a1dbb9af254d2438242e284a8df056a5bb67e74871c2f542b1",
+      "content_sha256": "8f381c4f4d46306eb637b67b3aa0e0c66b8c62ec85641d035dce2d6b66240ecb",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/rejection_reuse.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "923af2dd569635cab34f156f6dd9e3c1a638ddf9152592fc8cff62a58c0f2a83",
+      "content_sha256": "4bd9a1aa5088d3b402f27c4b8c315dfaaeecef4a6799b1946c0b7c15c6f2dde0",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0574_wdp_out_4_rejection_rule_reuse.md",
       "role": "document_reference"

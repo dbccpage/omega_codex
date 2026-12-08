@@ -93,19 +93,19 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "7abc1b36d47c891c586d39ae608b6c8b215bd47956dab55ca3840816fda406e4",
+      "content_sha256": "5cb65737ddc768d49aa3b73fcc3d283eebd2a337c5135cca68ba63da6cc8d24a",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/additive_tensor_completion.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "49e9b8ec013789ef87ff764f411243c9734a54ba3c0d3c3e45c50d419b41265d",
+      "content_sha256": "486a8f978f1de65f47e7e63e0e43264f210e4c89959678d2a1bc371ba7fe2efe",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0648_wdp_sc01_additive_tensor_completion_grothendieck.md",
       "role": "document_reference"

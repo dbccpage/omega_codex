@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "63408b0222c5dfc2683733c4732c85694f7c515bf5ba1ee323605805ac20f3f7",
+      "content_sha256": "71925482cccaba22191ccc7399e7df48d02ba458e912823a5acebf582df34158",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/owe_19_probe_acquisition_at_most_n_classes_count.md",
       "role": "document_reference"

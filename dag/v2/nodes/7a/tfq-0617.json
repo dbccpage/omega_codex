@@ -162,13 +162,13 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "0fa3ab472a275f06d8e0e32bad71d3a2caf4e23509e4c5f9c882c5b06046b1d8",
+      "content_sha256": "3e6f602b2e4bbe6b815139909b5669edb55cebd7818a0685586a3e133f215d0e",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0617_wdp_qs03_finite_hermitianization_sesquilinear_pairing.md",
       "role": "document_reference"

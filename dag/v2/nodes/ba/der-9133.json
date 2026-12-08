@@ -33,7 +33,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "85b0a4a02977ec0acaeaff4498502ddd7534f7f2d61a5db0bf8f59718815952a",
+      "content_sha256": "1c5fe2092c2124ad05629c350cbc92c8889ae3a72b7b244aae9d5da0c515cf35",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/f2_minimum_polynomial/README.md",
       "role": "document_reference"

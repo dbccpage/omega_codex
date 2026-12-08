@@ -51,7 +51,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "c5e3a2bc3df2f6651acb6c117e508a3110f48383c1c848867b9f3dffa8ec8b62",
+      "content_sha256": "275a1cc5e911241f124c8a3f25efb30ee4bfd4fe0d47967bb1dbd8263d939205",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_17_wdp_ch04_no_outside_and_diagonal_tower.md",
       "role": "document_reference"

@@ -57,13 +57,13 @@
       "target": "test:test_witnessed_identity_stage3_mutations"
     },
     {
-      "content_sha256": "49fa3e565e2b6b48eb7b79a159ff9205625654cfc34395d21b983645e429f7c4",
+      "content_sha256": "c93cda2b8d958e40a7b0ccfc7cfeb6e5b831898a061269cbaf1b45b8372869e4",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/witnessed_identity_stage3.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "5d2c18e85279b7401e199bef736c76c0ab035c67375bae9092b36ba30c99b26d",
+      "content_sha256": "922ca1c58b2291091069f44dae1150c4b639ad2880978757271b8f0840bc5858",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14300_witnessed_identity_stage3.md",
       "role": "document_reference"

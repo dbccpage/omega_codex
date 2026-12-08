@@ -71,19 +71,19 @@
       "target": "test:spine_information"
     },
     {
-      "content_sha256": "a48a4e3010c3a7751f8b9b09d99182a2855d81891641394aebd60c07385f189c",
+      "content_sha256": "a3869f32281e9ef4801d85318d6adc1ceb49c5a0eebfdae889c8a5fef8fe857b",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/probe_acquisition.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "742b608423371b9ed0d27c2ccda5312f6b173919afe4f2af4828ad845d3231c2",
+      "content_sha256": "83528ce777d79226f3160e1b2905d5c05daf851d6e429d8d78689d0fe8adef08",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_122_probe_acquisition_cost_exact.md",
       "role": "document_reference"

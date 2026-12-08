@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
+      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -13,13 +13,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "content_sha256": "6756d532994eb0351585aace8821073a4380f800789158baa5775e91f24f4f29",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_100/results.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4f51a6a1e6fefdc02268b0c2137695ab8915a52f75345f0181447be5e2a896a2",
+      "content_sha256": "765f960b811cc036ec1cfecc5fc4868df883c8ada9e7dd7af38184a6541a16ea",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/owe_3095/README.md",
       "role": "document_reference"

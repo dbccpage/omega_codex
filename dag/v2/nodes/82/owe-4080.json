@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "d4bcaee18327ac00bcdc6ec2faac94b5ae516568baee4e1c7c63ab5dc3eb08d2",
+      "content_sha256": "51b11abf1052a1c14efc079f0090b37b35068aa1780172b3ef046b7d27e19689",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/owe_36_leftover_classification_totality.md",
       "role": "document_reference"

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "580155d95186e62314dfefbc0be85f8814a394a83be63708e92f6e5107095153",
+      "content_sha256": "6101ea2affab83c0f9087cd2fbe8c6bd2087eebf438a028b1a1cea6d66235b74",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_72_wdp_batch_10_canonical_transport_synthesis.md",
       "role": "document_reference"

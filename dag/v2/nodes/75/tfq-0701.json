@@ -45,19 +45,19 @@
       "target": "test:port_standalone_calculi"
     },
     {
-      "content_sha256": "47b8495522f84b18f01269b39dc70085fa35750100b3e3fa99cd3abfc8c982b3",
+      "content_sha256": "2f131736a9d6c56285d263621b252c0915fd726baa712971d4d0b4134faf8a30",
       "kind": "local_disk",
       "path": "code/rust/presentation/observers/kernels.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a4a43a62a802accbfc26b07195465382ff56032c9f5459338bb7f3dc87158d68",
+      "content_sha256": "ce656b02ad21f8022226c1ece5a70125f49897d7747a8c6e6b5bd3e7506f1e1d",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0701_transfer_laws_observer_lift_compatibility_and_countermodels.md",
       "role": "document_reference"

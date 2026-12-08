@@ -44,13 +44,13 @@
       "target": "test:test_black_holes_and_phi1_m8_m9"
     },
     {
-      "content_sha256": "a3e02310c34921f4b3ffc11bcdd66dda0756bafb9c2032daf544b0ee26001ccc",
+      "content_sha256": "5bac62f1a8ddd21ea13be3e246fcd6b85443a15d787ae60394ff1cc50c4a43aa",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/fibre_size_invariance.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "6274ba5a18bae755585d19311dba7d74d09f8921d6c4c9268a7167351dc793c9",
+      "content_sha256": "e0010c40d440963f1c09302752f826a5a6f0fa24c3ccf8484ec5f258361824c5",
       "kind": "local_disk",
       "path": "dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md",
       "role": "document_reference"

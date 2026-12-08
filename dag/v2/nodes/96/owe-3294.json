@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "a3798fa1ca493e0af98e72e354d6ff9ee2c883a7b32399ff149681f51b6d8986",
+      "content_sha256": "4c6ec4883c35bdc251c981c8e0c764a6af9527daa842aed462f5e82357936639",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/WAVEB_REPORT.md",
       "role": "document_reference"

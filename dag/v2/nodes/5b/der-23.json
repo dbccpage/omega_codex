@@ -74,25 +74,25 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "e37219a756d315d8906530371826f9c2392b3cc56b0c62092d267ef29299ae48",
+      "content_sha256": "3fe8e8a7521e7273766f88a1c19eca8515db5efe217ed754db2be0f5905a6424",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/generator_trace.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "01fa3d217073807e6a45190b8da19859807d7908ae373ac8ef27fade02d3057b",
+      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b3b451165b65b87a9ee5279a3a008e7464bfa63419e18a24ada99f1f85f8e6cb",
+      "content_sha256": "0f8042e1a55a26fdd612db757c575c23b73b2047d213b85265a12643f4eaa76e",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_23_slice_ix_supplied_generator_trace_and_radius_profile_collision.md",
       "role": "document_reference"

@@ -45,25 +45,25 @@
       "target": "test:spine_information"
     },
     {
-      "content_sha256": "ef9aec8777668dd13add434edf4552acc3da0c3b0738d47cdc78cf386161bc67",
+      "content_sha256": "085affa8503f4c6febeb1e759f6fc306a3a7f97d958b6b090ae862ab934aa7b2",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/counting_account.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "01fa3d217073807e6a45190b8da19859807d7908ae373ac8ef27fade02d3057b",
+      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "3148515e9ef0924fb713da07aa500cb6eedd5b00a2048ae03e54c42df983533d",
+      "content_sha256": "20f4d471ec9e103c7406258a8719d384e6aaa3774a0f116e9d3e511423bc419e",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_79_wdp_witness_capacity_violation_and_bound.md",
       "role": "document_reference"

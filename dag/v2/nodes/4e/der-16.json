@@ -43,7 +43,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "f41f4d00e301bb74d17037ea46981df643d8802a141fdcbd22391eed5dc7357a",
+      "content_sha256": "b603f92349f57534d48463ecae3ac56e472838b213058a06fb5d7e37b2a4cf3e",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_16_wdp_ch03_constitutional_initiality_and_retract.md",
       "role": "document_reference"

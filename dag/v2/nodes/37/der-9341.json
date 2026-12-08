@@ -20,7 +20,7 @@
       ]
     },
     {
-      "content_sha256": "f6165d546fc26d0a7390d3a3955fddfc1c77572862f6b33d1ef09cda98ec7f9d",
+      "content_sha256": "fe42cfc56f6522ab74caf096ecd24b35ccdbe7dd2deb47d92a6b063885c6a338",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9321_twentieth.md",
       "role": "document_reference"

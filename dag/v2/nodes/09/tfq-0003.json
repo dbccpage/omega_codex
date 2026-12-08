@@ -56,7 +56,7 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -95,7 +95,7 @@
       "kind": "local_disk",
       "role": "rust_fixture",
       "path": "code/rust/tests/port/po/finite_signature.rs",
-      "content_sha256": "29df78e6e7b4620b6d3ae744ae3799166f06e94b9bd3465f99261f95f9749f30"
+      "content_sha256": "398597041bd3e778a7c220eab9a3f087c7b482b9d63621aa1e1953daf8164ee2"
     }
   ],
   "bucket": "DERIVED",

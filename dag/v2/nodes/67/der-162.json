@@ -112,19 +112,19 @@
       "target": "test:test_lggr_detector_recovery"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "19608f10b485048e33f9b08bfb2c50aa6c210a9762699b94b7e3b038e0ee78b8",
+      "content_sha256": "aeb917cf043ec9c3f5b3b4af991288a3ea4c1bbc302faa607e2f6206b12fdc47",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_semantic_recovery/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "8c4c879abc2cfa8b02a6d1ad546466f68dc8c5d7070c6ad4f720441615dda5ef",
+      "content_sha256": "0c663eee74572e72b82c8db227f0bdc52ea3bdaf24ae4970a420611183d8a8fc",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_semantic_recovery/recovery.json",
       "role": "document_reference"
@@ -142,7 +142,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "6e4e080ebbaa26a5db178dcf41683c1e4bee8b423929dc9c7941fa5479819695",
+      "content_sha256": "867a54911baea75ab3a224d80cfaecb2a02c258ff0c039860abfda9422e0f915",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_carrier_recovery/recovery.json",
       "role": "document_reference"
@@ -166,7 +166,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "28e9264f436ce685a4c254e81ac164e3257c48f4d6b05593c92e19abff5dc526",
+      "content_sha256": "cf7077cdae51be9993d26734b590cce524cfd639e1c91747d1cf1478e5d988e8",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_detector_recovery/recovery.json",
       "role": "document_reference"

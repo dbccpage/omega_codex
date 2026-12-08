@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "169dbc197dec8ebf3d1a17409558517ce722c9498f27dde3caa797cda1741637",
+      "content_sha256": "36102bcb2990f5c7909ca6a4cabd5b2671bb4005ccd5a49a5811d34971e1ec95",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0539_wdp_seven_witness_roles.md",
       "role": "document_reference"

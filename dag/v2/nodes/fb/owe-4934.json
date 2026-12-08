@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "c37f2bd651d57c87ec0d2150c16a5302de371d26f1762790b510c67c18bcdfc1",
+      "content_sha256": "d46476e2b95b6f895454ae1cf21bdef2ef8f1838bc0b89caacd3dd3c13c34346",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent4_grade_two_genesis/manifest.tsv",
       "role": "document_reference"

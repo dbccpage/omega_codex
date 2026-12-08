@@ -7,13 +7,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "content_sha256": "11a1e8f7741e5c617b647e2618425eff577923f868fabd852bd0804f98c9a102",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5d2c18e85279b7401e199bef736c76c0ab035c67375bae9092b36ba30c99b26d",
+      "content_sha256": "922ca1c58b2291091069f44dae1150c4b639ad2880978757271b8f0840bc5858",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14300_witnessed_identity_stage3.md",
       "role": "document_reference"

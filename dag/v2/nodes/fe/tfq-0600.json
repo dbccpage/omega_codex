@@ -47,13 +47,13 @@
       "target": "test:test_projection_factor_boolean"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "38a58334d5b102a268828426001c97480b207ddcc4a66124f3743b1864e669d8",
+      "content_sha256": "7ceb76682b087beb0a517be0f393bff93efb883e97f4dc624230217330a4f8b9",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/tfq_0600_po000_projection_obstruction_for_factorized_states.md",
       "role": "document_reference"
@@ -65,7 +65,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b8db11154f00ff0a867a53f06cf05849f6c1933693af0c8854d3e555187bfa68",
+      "content_sha256": "f6b0144ad7add934e2711209eae8dd943b9cfe291d319cc3aadcc001bfef73f3",
       "kind": "local_disk",
       "path": "atlas/papers/003_projection_obstruction/010_projection_obstruction/projection_obstruction.md",
       "role": "document_reference"

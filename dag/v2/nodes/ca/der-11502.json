@@ -72,7 +72,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "d2ab66dd2e9fd0cf5c38a84df16aaa9a2aefb8c2c3d1925f9c9b2ab72cded5e4",
+      "content_sha256": "4056bc2ee2c5ba70c0518db6a5a39559dea2bd301f1410e076593eea10ac0860",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/schrodinger_from_terms.md",
       "role": "document_reference"

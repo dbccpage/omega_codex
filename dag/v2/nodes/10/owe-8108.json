@@ -7,13 +7,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18a465a26b76a23297154074c61933f517327985ef973415b375d99383cf898",
+      "content_sha256": "a9100ef53189f3d9a68cfceab33c584d09de4dde73e8484b783f9f9f975fa3c4",
       "kind": "local_disk",
       "path": "atlas/papers/005_local_green_global_red_lggr/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "content_sha256": "6465b62af80e56f23a60b98c4b37574aa5e71024d9d55e5966374379e6df7667",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_thousand/results.tsv",
       "role": "document_reference"

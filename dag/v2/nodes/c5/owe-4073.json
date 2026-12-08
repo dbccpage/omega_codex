@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "093cd4ba47c4715143c3eba82bb3cf39b71ab45096832aad8355eb55fede215d",
+      "content_sha256": "5eaa0717615889c0a9d859d549e76f11c89d767e60cdd7cd734c277659f0c4a5",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0594_wdp_ch17_finite_weighted_histories_grothendieck.md",
       "role": "document_reference"

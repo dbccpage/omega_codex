@@ -1,19 +1,19 @@
 {
   "artifacts": [
     {
-      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "content_sha256": "11a1e8f7741e5c617b647e2618425eff577923f868fabd852bd0804f98c9a102",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "11f5136baf26a7692ade13328ea4e66d4952ae6fb93f840e81c87a7059427dfd",
+      "content_sha256": "bf9397ac09afde42cfa69512d54516526dd99a2d3cf158f5289fb04b1111019c",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/owe_34_translation_event_list_selection_rule.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c91fb62613d210d88a3a9971c9f25982b1297f2fb9a134f5dbcc98f6cb3a5330",
+      "content_sha256": "4b6396ba2c8253ade0a4cb8b22ffe993ce419e1fa7935d569f9e493398a0f6f8",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14200_code_universe_stage2.md",
       "role": "document_reference"

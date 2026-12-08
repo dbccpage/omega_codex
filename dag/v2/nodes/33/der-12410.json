@@ -45,13 +45,13 @@
       "target": "test:test_gaussian_born_and_ladder"
     },
     {
-      "content_sha256": "35d672df541ec4454f07c1e7b9d5286670525ce68b9259b5f97e7dbb07672baf",
+      "content_sha256": "189db4731a57dfbb733dd02a602e7663bd9fe842c7f19fa3c87a9a05752c1263",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/born_presentation_bridge.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "33d44f348b0fdf6ff3b1dc664972b047ce23118b2f882ece95fbb79450c782b5",
+      "content_sha256": "03b54a087a3e2e4f2aea4065fa6a01a2aa338acf1acbedd5e6a8f353dd6e7731",
       "kind": "local_disk",
       "path": "dag/derivations/08_l1_to_l2/der_12410_born_presentation_bridge.md",
       "role": "document_reference"

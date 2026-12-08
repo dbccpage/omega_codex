@@ -56,19 +56,19 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "dda0522bc47e6a9fdc76523256fa54401bc3d99a4fe71c8ea8238ca1f350a8a4",
+      "content_sha256": "58cbd00308e461bcc70214145a76c32ae45e80a24502a69efce7305dc115f41b",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/rung_counts.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7b3bf008ea011f7506089a60879e46040d8828035fa55c28e90cbbd805fe3a0b",
+      "content_sha256": "ef3b45bd754508535bc33320b7eebe9f74ba4cf06fe50d7e002bc87d55339360",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_139_rung_succession_count_exact_changing.md",
       "role": "document_reference"

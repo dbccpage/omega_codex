@@ -1,19 +1,19 @@
 {
   "artifacts": [
     {
-      "content_sha256": "21923f104e218cf4e518a02c44e94d46008c7576f5a3b72240cdeadac4a4ab21",
+      "content_sha256": "27fc611252a56f6c782a4324a5c0e66a34af18851ff95fc29b2a486b6e10d291",
       "kind": "local_disk",
       "path": "dag/derivations/08_finite_to_continuum/cubical_agda_track.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5d2c18e85279b7401e199bef736c76c0ab035c67375bae9092b36ba30c99b26d",
+      "content_sha256": "922ca1c58b2291091069f44dae1150c4b639ad2880978757271b8f0840bc5858",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14300_witnessed_identity_stage3.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "99ed2b0f3b208a46adcaa4cf44be3e9c1b8aeae266e6f5be3913cb2b8ea3239e",
+      "content_sha256": "38f73a31dfb6104e5daed067713fbe9da1ee70aa8d98b591a86a47219648c06c",
       "kind": "local_disk",
       "path": "fm/agda/README.md",
       "role": "document_reference"

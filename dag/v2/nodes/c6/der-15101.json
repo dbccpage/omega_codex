@@ -19,7 +19,7 @@
       ]
     },
     {
-      "content_sha256": "58a453412e10c5b87ae16939e465f47920dc848d03b113203e41ebdc75b88aae",
+      "content_sha256": "038b7178e7ed7a0106ca968e530dc4028f8a2a3959d3893ade6716a1a3f524cd",
       "kind": "local_disk",
       "path": "code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/lib.rs",
       "role": "rust_implementation"
@@ -31,7 +31,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "ee541d89f6fca1efe9716c46cc3aded625c3b88b34c9b258a3441745e6b4c036",
+      "content_sha256": "8251170877d384871c4132f9c6f304736d8f6b9c9ca6132e17751f55971c1ed3",
       "kind": "local_disk",
       "path": "code/rust/sciences/physics/quantum_physics/semiclassical/classical_action_wave/wave.rs",
       "role": "rust_implementation"

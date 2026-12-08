@@ -75,19 +75,19 @@
       "target": "test:spine_information"
     },
     {
-      "content_sha256": "decf0252e59a00e11985fc722cda87be3c3c59623ecbdd9c474de571e540f764",
+      "content_sha256": "28563efa669b4232fbe2711029a3d55a25581e8e4caebe577fb4477d51161e15",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/accountability.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "303c14d819e1d5ec1729d130105696698681fdca9e321e6713844fedfd421e73",
+      "content_sha256": "5b86fe12b4b5e5ed1e898f681c2ea7cea481c18d1fcbc870ac172d8fca824f2e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/der_349_accountability_instances.md",
       "role": "document_reference"

@@ -73,13 +73,13 @@
       "target": "test:test_inner_bookkeeping_mutations"
     },
     {
-      "content_sha256": "30e53427e3fa870393f215bdcba30a018d313c0a9a53963106dc87152952aae5",
+      "content_sha256": "493da21432188a449a59d2c1085a63294d79e5539a026a2d1e3c8fb911dbb02f",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/inner_bookkeeping.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "5cf5cd06981c128db0ae4b64f8355413bef6c1e05a8f9ea75bbcfbeafb24df15",
+      "content_sha256": "ad5bc8429e7bb986f7665977340626ae011be7efc67e08cd58f567fecbc89237",
       "kind": "local_disk",
       "path": "dag/derivations/08_l1_to_l2/der_12307_inner_bookkeeping.md",
       "role": "document_reference"

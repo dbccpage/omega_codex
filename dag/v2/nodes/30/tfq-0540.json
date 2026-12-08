@@ -35,13 +35,13 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e7f89eef7eaceda547560945bf48f88f08a1d7c320246f8c26ad59f747c51c38",
+      "content_sha256": "914b1d9b641a65794e9c97431b792566d180f2de155d934ed429e3bdc9b7b3b9",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0540_wdp_asymmetry_injection_ledger.md",
       "role": "document_reference"

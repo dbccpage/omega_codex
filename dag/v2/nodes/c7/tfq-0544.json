@@ -80,13 +80,13 @@
       "target": "test:test_l1_cochain_classifier"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "14c82be75df9bc964ebaa1c2c3b1d00542f01f4b985557b6a9936c57a348bea9",
+      "content_sha256": "abd51f9e8a9d06df0c8c314a6080062ed2374f6e9b9137b75a60dabcaa569379",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0544_wdp_phi_well_defined_l1_duality.md",
       "role": "document_reference"

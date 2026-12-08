@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "27829c7fdacdf60674884597490063d3828910525f11f380b995edab38e78a70",
+      "content_sha256": "23ac716ca2e133ce545e30b91f7853212d30ed09de9f199d2a4465e6a3fb7fde",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/route/witnessed_non_sameness_to_interference.md",
       "role": "document_reference"

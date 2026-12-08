@@ -27,7 +27,7 @@
       "target": "test:test_receipt_admission"
     },
     {
-      "content_sha256": "1b7346ce778adadc78034d7260e188f5fd4dcb896cca8dcdab82dd98e3204ee8",
+      "content_sha256": "a85b39c1565a88d8701385c05073ac5d6f85e4a418bb3539e4cba096a620e46b",
       "kind": "local_disk",
       "path": "code/rust/checks/checks_g07/check_admission_replay.rs",
       "role": "rust_implementation"

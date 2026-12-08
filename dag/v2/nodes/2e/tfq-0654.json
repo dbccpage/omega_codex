@@ -46,19 +46,19 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "632b8a9c40043a901006f7047f4ffcd70d9d1355476519f23b82fef95911ce40",
+      "content_sha256": "346d020be322fd6bca0e133c4289cd83a3efccbf1051e32af324e05fb40dd51c",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/certified_progress.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "be3ff533ce20be4f7062e2dae34a5c733117b1e0297703869c8815478c6e7dae",
+      "content_sha256": "727e80a4b2dce5cc5d00e84b11e7bc6f4640ef6b6a045f6b2b55b4990d72b94a",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0654_wdp_sc07_exact_progress_quotient_fiber_laws.md",
       "role": "document_reference"

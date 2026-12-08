@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "4456ba1f772130743e48286d896ee6e79c13bb20f68da9d9779095c65ad6a7da",
+      "content_sha256": "8934056d92588199ae5d74b22fe9fff3c47d449cce6a5652c2ecec635323d48b",
       "kind": "local_disk",
       "path": "dag/derivations/08_l1_to_l2/der_12304_inner_separability.md",
       "role": "document_reference"

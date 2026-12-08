@@ -25,13 +25,13 @@
       "target": "test:grade_two_fixtures"
     },
     {
-      "content_sha256": "5cd8724eb9ab1c2cb4d751e1cf5164005f65478987d784847023806aa6a8baa6",
+      "content_sha256": "d384088833193a096f061e1a9def48fa86a3e423a519c6c2d60b629a558f659a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d420865fda68a669c0662db93e16e9df6084bb017b4697d7aa75940ee61156a5",
+      "content_sha256": "a3c09431260139770ad2cc9fc82d48b31086d08402c77c246f87391eb84fd69c",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md",
       "role": "document_reference"

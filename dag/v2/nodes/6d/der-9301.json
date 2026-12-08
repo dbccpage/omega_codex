@@ -78,7 +78,7 @@
       "target": "test:h3_seed_fourteen_fifteen_nineteen"
     },
     {
-      "content_sha256": "f1fe718ee00036b44ffcf05180f54a23edd470e94aa337d9ca2d6faba7c8c2c6",
+      "content_sha256": "fa6f71feff7a764a3464100f04fcd0feac68301c56a87ef474067234f0b74720",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9301_fourteen_family.md",
       "role": "document_reference"

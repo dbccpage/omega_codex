@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "c91fb62613d210d88a3a9971c9f25982b1297f2fb9a134f5dbcc98f6cb3a5330",
+      "content_sha256": "4b6396ba2c8253ade0a4cb8b22ffe993ce419e1fa7935d569f9e493398a0f6f8",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14200_code_universe_stage2.md",
       "role": "document_reference"

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "b5013f7e2a9e38528b0eff89ffac43e05176832e4b28053a9e1d73c76a99e896",
+      "content_sha256": "26d74da3ce221d35d9d0bcf7b9c31e04fc5e7012fb45d5369ff8ef994f99b7f2",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_40_wdp_context_reflection_kernel_refinement.md",
       "role": "document_reference"

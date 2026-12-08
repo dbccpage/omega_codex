@@ -67,7 +67,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "e256fe2c206509342070c8586d528980b269ae23cd60da8a221728153d515f65",
+      "content_sha256": "2aaaa423cfb7348949d1847066942e785dfd2b345530bf211a4b5303263126ea",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/floor_and_joints/der_11301_corner_holonomy.md",
       "role": "document_reference"

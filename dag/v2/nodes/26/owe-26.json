@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "content_sha256": "11a1e8f7741e5c617b647e2618425eff577923f868fabd852bd0804f98c9a102",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ed4679bdf596815497170753777126714640d2f7733c659448cad04201540523",
+      "content_sha256": "e872c7382bca3e8e29905a7cc144c0ba82530fac1d30f3bb4051f6c3559349cb",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/owe_26_feedback_record_carrying_criterion_sufficiency.md",
       "role": "document_reference"

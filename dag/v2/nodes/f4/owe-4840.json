@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "5acc0636504e5ef0f1da3fd8708907499f79b65e9f4a30d85592b8acc489f030",
+      "content_sha256": "dbfb5b7b0a9c5af74a15e16233ba4d59e5a03f0eead1b7c1fcc63b07fc7140e7",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_10_contracts_types_solvers.md",
       "role": "document_reference"

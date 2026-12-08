@@ -103,13 +103,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "7a7c1de16f9be812f49205fbb11ca2950ca08ff006a0c35a0b24871728e29ac9",
+      "content_sha256": "de6b65c1ce43700a209e27b0f44882460efed0924d82f17bc46eb3de442bdb2c",
       "kind": "local_disk",
       "path": "code/rust/presentation/observers/behavioral.rs",
       "role": "rust_adapter"
     },
     {
-      "content_sha256": "c54b3cd3b525d5477491172aaef08b9f18fb10c85eb38395e73993b1d009a778",
+      "content_sha256": "5eb1e5a13da2b9d6c457ad96591bb3b6eb9584bb1af1525dffa004f6607d8882",
       "kind": "local_disk",
       "path": "code/rust/presentation/observers/rewriting.rs",
       "role": "rust_adapter"

@@ -45,13 +45,13 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "49cfc6245a78710f6bb1a81e36d33b1b827097ffe558aa0286fae98d100169b4",
+      "content_sha256": "abf2e19926d1b6e30839e9a49264807d1aa9e4d75434076c015ad1a5aba7ed39",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0671_wdp_sc24_complex_growth_subdivision_residual_invariance.md",
       "role": "document_reference"

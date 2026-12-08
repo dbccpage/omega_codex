@@ -27,7 +27,7 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "1a33c1fdd4f0db0ece52581b0bf7f54a74a919d752f6de05060985746d0e8f0d",
+      "content_sha256": "f3416a8a0e6cfb39430616dda300c4e1cd9131070420cdc7bb9a1969db175856",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/anonymous_witness_step.rs",
       "role": "rust_implementation"

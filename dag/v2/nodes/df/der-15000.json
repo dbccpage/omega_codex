@@ -273,13 +273,13 @@
       "target": "test:test_discrete_schrodinger_refinement_mutations"
     },
     {
-      "content_sha256": "74d6bcec9737bb80302db757985f07382406e54966ff0310650289205a794a91",
+      "content_sha256": "5794e30f1a0bcfd82ff75c5f8e9e2b7da95c22b8af3f29398edda94eb995e178",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/discrete_schrodinger_refinement.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "1128ff1a4cdfa789055ca96d95c389386fc95d67d059462c89b078b984ef8148",
+      "content_sha256": "a0adc87d99d4ce775beb774f8bd88952d2ba70f3fdc6540303d70f6e3bdf4fdb",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_15000_cayley_refinement.md",
       "role": "document_reference"

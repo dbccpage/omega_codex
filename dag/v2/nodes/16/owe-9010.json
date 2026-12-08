@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "e85c94cf1a604309182b2fdc67c471252093900f5a11f23a34f0a9e790f317fb",
+      "content_sha256": "c7db468368d9320960383a8f3faea4467e94455489b44bdf7fcc97f5da3c3c4f",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_11010_sequential_retention.md",
       "role": "document_reference"

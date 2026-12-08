@@ -18,7 +18,7 @@
       ]
     },
     {
-      "content_sha256": "2d55d1eb103f4cb7e7673ff2e09903ed98925ccf9b0b13dcb7f5d167684d3aea",
+      "content_sha256": "4aaa144cfe1868baaba5cd9211a69bd16bdedadc72935154e9addd1eb4675709",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9322_twentyfirst.md",
       "role": "document_reference"

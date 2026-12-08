@@ -48,13 +48,13 @@
       "target": "test:test_relativity_m6_m7"
     },
     {
-      "content_sha256": "1d8103b1d0a0f1ab8bcfc73881122a3163ebc063415b442a7a4e40b127138b8d",
+      "content_sha256": "16cf2e0aad4b8e0fead2bf9054035587dc379cc91f3019d8585ff5177aa13b66",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/myrheim_meyer.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "07331cb522efb45fb2deebcf5c1475e6aca0f5d25c58d46c8f0473e114152f79",
+      "content_sha256": "3929f426afa043eb5c64f39ae680939acd2f4702efb3431fc6a627ee04e3e3b1",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_12610_special_relativity_slices.md",
       "role": "document_reference"

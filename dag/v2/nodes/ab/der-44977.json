@@ -58,7 +58,7 @@
       ]
     },
     {
-      "content_sha256": "34a9765de6f3f8e7242ae2412cdbc6ecad5df85cf6bee5600108475e139d3420",
+      "content_sha256": "e3481cce0dfddd135757f8f5552a57a98220048643fed6bf4d0839a059b2bea3",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44977_witnessed_difference_erasure.md",
       "role": "document_reference"

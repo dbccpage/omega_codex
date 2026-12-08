@@ -53,19 +53,19 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "0f599fa53846665459c9e68d273a89f50352fd8f93c4c64aabd4a254aaf50e30",
+      "content_sha256": "c43e6ed9da19b529cb7873157899336aea00cfcd53eec5a5e22923d3e3e4538b",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/lggr_zero_gate.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "d95e9a516f79d406cd780b5b3469fbf2024979470e01ad82dac1c90e3de8d7e7",
+      "content_sha256": "64a1e700c2f5ee68550c2b511d4825b3f026adcfb15d9e72ddf8971832287ae9",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9110_lggr_i_e6_zero_gate.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "1bfde7e817bbafc70e2920c736c33a86b13e2fd72c57d4cefc1b855d67aff3bd",
+      "content_sha256": "26ba5c75ff197f12ceb4d6538a3a410bf9b310a7681a5ecfe866892f660c2fd1",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9110/evidence/source_custody.json",
       "role": "document_reference"

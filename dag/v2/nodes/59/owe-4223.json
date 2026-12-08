@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "d5db5dfdb6b00a2279ab97d03e67a9bdf9e16dd4a476edbc05b202148513ce62",
+      "content_sha256": "c85066577965948fa378a322b46b7a005522ecb8b1170378ff9a5313cc7d66d1",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/ledgers/PFP_LEDGER.md",
       "role": "document_reference"

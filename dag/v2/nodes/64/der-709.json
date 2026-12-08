@@ -42,7 +42,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "088f651901e4e9b296ef9ce8e2cc26c15571e27d24d790494ed000c8acb492b9",
+      "content_sha256": "8204e7216bd7fcfbaafa92d6099b5609e5594d7b508a839560b16d04695e3a3d",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_709_tagged_carrier.md",
       "role": "document_reference"

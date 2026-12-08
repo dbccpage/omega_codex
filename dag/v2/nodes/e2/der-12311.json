@@ -35,13 +35,13 @@
       "target": "test:test_gaussian_born_and_ladder"
     },
     {
-      "content_sha256": "19a36bb9e7e518c8b39fe1e9ea8a11a5e1270291c88a767ed5109d8901ac5b5c",
+      "content_sha256": "03d69d76a5881b2c87cabad597fafb6a4f666b3af7ea766125d1e2bd2d04e34b",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/gaussian_quadratic_selector.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "41fce6dab6c246c2b4a8f339fe63dc877b2c0ec45ecc20fe9d0aa801576b98f5",
+      "content_sha256": "2648d516c20eebaa5bc40de5bea3aae93b0d16c3be4ec668b7eb68219d6406d7",
       "kind": "local_disk",
       "path": "dag/derivations/08_l1_to_l2/der_12310_gaussian_quadratic_selector.md",
       "role": "document_reference"

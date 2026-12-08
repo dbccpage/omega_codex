@@ -83,19 +83,19 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "9fc5b9ea7113ac17db011eabc850c175012b10644b990e1382a6c53b83055189",
+      "content_sha256": "fbbe4c93666854f2d7f71b8cbc26a675035a0a278d5588e15567bc599f966f56",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/cancellation.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "cd8442d5b60604e7deeb33a9105c927bbe777f12d6763baed69adeecb6735ac5",
+      "content_sha256": "56ecd41885f011afdc4b59076730a6034aafa0656cf9d027e835de3b4a953e26",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_129_cancellation_certificate_domination.md",
       "role": "document_reference"

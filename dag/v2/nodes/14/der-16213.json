@@ -35,7 +35,7 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "5e640a143788f8de70dcfbf07792c1cffa9adb2bd84a3efbef3aac596d1ff3dc",
+      "content_sha256": "c8417265d58a5cb0132c4284958cea805d8797162e2500e885236566de2d1d90",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/disjoint_matrix.rs",
       "role": "rust_implementation"

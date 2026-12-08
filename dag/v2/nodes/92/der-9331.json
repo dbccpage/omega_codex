@@ -22,7 +22,7 @@
       ]
     },
     {
-      "content_sha256": "8146bf8968110b36719a085cd95ede334bdf235db77e39f008ab8372e4b3f2c8",
+      "content_sha256": "364ad7b0103789e0480db3d16f63dc5080682eb867fe7d394e7c731487d8c6d6",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9316_fourteenth.md",
       "role": "document_reference"

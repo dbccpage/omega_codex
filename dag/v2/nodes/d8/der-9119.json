@@ -69,7 +69,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "c2d8a7667fc5cfd573c94e0cd38f43a50b0023f34876603c0f140393b281643c",
+      "content_sha256": "673a09130dd418c5745a2e90f2e2775dc4f95c0489baa8cf8eba0ed2f1785917",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/lggr_defect_kind.rs",
       "role": "rust_implementation"
@@ -81,7 +81,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a008c8e44884a6082136fa09b5291fff9211d522e2c20129a42be738829db09d",
+      "content_sha256": "1434388dfb159db4ed888a7df7ea5aa320edbb51ca44bced45571925c8ae88cf",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9119/evidence/source_custody.json",
       "role": "document_reference"

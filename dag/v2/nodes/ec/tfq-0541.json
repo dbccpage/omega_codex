@@ -64,25 +64,25 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "7a7c1de16f9be812f49205fbb11ca2950ca08ff006a0c35a0b24871728e29ac9",
+      "content_sha256": "de6b65c1ce43700a209e27b0f44882460efed0924d82f17bc46eb3de442bdb2c",
       "kind": "local_disk",
       "path": "code/rust/presentation/observers/behavioral.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "6102cc56aeb35ec67cabf46d7b126465b049ec366c55e7a52344c82df9939750",
+      "content_sha256": "8ce6881803017fb08cc9463fb44acc617f9f6c777c599f330ebd841974fe3aa3",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/finite_distinction.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "67725b0ef155776afdd87af44b56faa0bb54b4276968a9c3066a670f26f2d475",
+      "content_sha256": "bda5c83d9c48da80e21b097ed9a98b7f109fdaa22a9326fa0b1eb67650932df8",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0541_wdp_retention_packet.md",
       "role": "document_reference"

@@ -35,7 +35,7 @@
       "target": "test:h3_discharge_sixth"
     },
     {
-      "content_sha256": "2042ad4340e546f385d66c73d492f8ca3f528440d4de9fde81a485b5e1396b93",
+      "content_sha256": "ac7bfac1f4f5ddce816fa5efd4be0e03af64f0e9b1febf4743a86bc4a953be6a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9308_sixth.md",
       "role": "document_reference"

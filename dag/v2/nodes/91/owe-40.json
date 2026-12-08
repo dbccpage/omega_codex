@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "content_sha256": "11a1e8f7741e5c617b647e2618425eff577923f868fabd852bd0804f98c9a102",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f7b534d196c557d826e0a91418348d5116d95ed45c85959ad40a416a051590e0",
+      "content_sha256": "f421270c0d3ee420d36a3d6f087f5893c122fa15aefaf2b531f6fe889a41e5d7",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/owe_40_exhaustion_step_keep_on_rung_regimes.md",
       "role": "document_reference"

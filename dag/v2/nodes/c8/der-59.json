@@ -66,25 +66,25 @@
       "target": "test:test_wdp_layer6_suites"
     },
     {
-      "content_sha256": "3b0424e9a409c885db10a3487c5a7a5710c47462704ca69dd40ca4cd5acad2f1",
+      "content_sha256": "d60681dce380235c576802be3cb7560bdd14b7d57e602986a5c123622094fa61",
       "kind": "local_disk",
       "path": "code/rust/presentation/observers/adapters.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "01fa3d217073807e6a45190b8da19859807d7908ae373ac8ef27fade02d3057b",
+      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "43268f1d1407470793e9305ad7aa44ac531a76e6e44b52bb5d025e85d5be520c",
+      "content_sha256": "4f13ef54f1b148f804908ee013639dc15f95293dec6e4cda29a87d0777056312",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_59_wdp_observer_adapter_completeness_and_readout_factorization.md",
       "role": "document_reference"

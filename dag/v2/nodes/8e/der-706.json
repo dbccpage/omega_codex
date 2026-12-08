@@ -40,7 +40,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "21c75817033a1ab4af94c6161bf4165cf62ee0ac23eb95c27712066d74d59e21",
+      "content_sha256": "e95026b84756f07f25138b815575654ee5d5c004b871cadfd8d04234239938d3",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_706_rebuild_oneway.md",
       "role": "document_reference"

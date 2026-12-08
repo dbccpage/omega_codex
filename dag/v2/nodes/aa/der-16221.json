@@ -30,7 +30,7 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "e6026ac2db799635bc3bdbbf13900462f5eba5e3244321d5ecd6c49f063d0fdb",
+      "content_sha256": "a5da431a63b15a5eefcf73816a82dce55259c6cac94d5885534d16be0ef79086",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/refined_mark_pairs.rs",
       "role": "rust_implementation"
@@ -42,7 +42,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "75f96ec2cc93c1aae717012753409add6bb51cea6dbf4f5d95e327dfcafd52bd",
+      "content_sha256": "72aa34aea91519c0cc9d2edbd1a1cdc8121cba22657d1a3346d2d5a0609c04aa",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16221_refined_mark_pairs.md",
       "role": "document_reference"

@@ -87,13 +87,13 @@
       "target": "test:spine_information"
     },
     {
-      "content_sha256": "c8a8565ab57afa63db17449571ef8266fd7e4a2c87f65ddf67ceed663d17b1fa",
+      "content_sha256": "838262a3d6988c98e897c18e24a6da56c34ac6b7df54ff38513f177ab767d3fc",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/pair_scalars.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "2531a7c78be0bef3bb52695fb4e8bf836db00b0e8da859f1087fc96b1f61516e",
+      "content_sha256": "968ec72dc6cb71eddfb1bf1cf40aa2f67617bfe390d40e5dec0424d3f5295f62",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/one_way_of_seeing/02_glossary.md",
       "role": "document_reference"
@@ -117,7 +117,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "fbb2f156e6da9f30c5923b85b1cf20ca80f0c3a81b409f5a2e5c03e5481e9f39",
+      "content_sha256": "6a86211b3021c5e3eaba5df3a84b6c9343bb0d71bb25929861156b646ee9acc6",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_85_ows_bridge_pair_scalars_readout_nonselection_and_one_mechanism.md",
       "role": "document_reference"

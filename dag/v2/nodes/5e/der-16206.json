@@ -25,7 +25,7 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "e44099c70b7519a0851380e605eb6f76cf560fce98e8bfe985dc9acf573f2d4e",
+      "content_sha256": "ecf1266c2b29361207966cb8e7b3dd4f60bfaa6f19335772ee07cb403d542ed6",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/shift_minimum_bounds.rs",
       "role": "rust_implementation"

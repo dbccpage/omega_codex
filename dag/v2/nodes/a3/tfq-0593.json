@@ -41,13 +41,13 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e29e0a6f0868a76274c434902cca881e0de9bd74f2eb225fb1e407375b7ae4b0",
+      "content_sha256": "ffe562fe3bd0924ee5311f429d9906dc1142c01530d7002270364b8d546ee7e6",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0593_wdp_ch16_spatial_curved_complex_retraction.md",
       "role": "document_reference"

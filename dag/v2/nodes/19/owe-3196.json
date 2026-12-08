@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "de0bdcc7466a2f4da84c20274a0784c7b27fc0964ba6c62816c1ef9390dcc97c",
+      "content_sha256": "195e051cb73c9d5cfa4452ffc79eb10cad419d3aeeeec5fdb746c909a5c2182f",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/zero_equivalence.md",
       "role": "document_reference"
@@ -13,7 +13,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "content_sha256": "6756d532994eb0351585aace8821073a4380f800789158baa5775e91f24f4f29",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_100/results.json",
       "role": "document_reference"

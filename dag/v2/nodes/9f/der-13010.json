@@ -39,13 +39,13 @@
       "target": "test:test_reasoning_m10_gates"
     },
     {
-      "content_sha256": "8b52b48f2fc14bca8b202421b611dcb06445ba54df8977eba4057957c83a9935",
+      "content_sha256": "ff57a0a23f191dd3b538ee248d54b0e5e94a6b1246bcb46005e9ad857e0e41d5",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/summary_sufficiency.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "6274ba5a18bae755585d19311dba7d74d09f8921d6c4c9268a7167351dc793c9",
+      "content_sha256": "e0010c40d440963f1c09302752f826a5a6f0fa24c3ccf8484ec5f258361824c5",
       "kind": "local_disk",
       "path": "dag/derivations/12_reasoning/der_13010_nonlying_engine_and_m8_m9.md",
       "role": "document_reference"

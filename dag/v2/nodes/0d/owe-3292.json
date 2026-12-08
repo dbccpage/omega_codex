@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "fd1d44c3b2d87ac5350559f4b2b11c0f558b2132acd473d15380690cf71668bc",
+      "content_sha256": "afd6005283edf1809e54961641f7f540de62f8cb58e02773329f1d4da0ddc136",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/WAVEA_REPORT.md",
       "role": "document_reference"

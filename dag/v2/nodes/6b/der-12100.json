@@ -52,7 +52,7 @@
       "target": "test:test_former_closure_mutations"
     },
     {
-      "content_sha256": "4561eee15753d2cc61bdfc4c0007a38380fb1d4bfe5f8971922811c6207bdc13",
+      "content_sha256": "8f41da66125793b6a10c7f1c24c3bae6d89fcbe4d13b0915afda6d5c63c0fd46",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/milestones/m1_left_side/former_closure/README.md",
       "role": "document_reference"

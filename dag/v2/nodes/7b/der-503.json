@@ -38,7 +38,7 @@
       "target": "test:test_owe41_counterexample_mutations"
     },
     {
-      "content_sha256": "dde20148d97ed49e50f22359fc6db8dd89d068ed4d8e6d1fcd75cbd44d2d8bb7",
+      "content_sha256": "bdab26b391bae55cc3bcf7272d04f6fb0c9fdafb9b859daa42ef3d8d3bbe32fd",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/owe_41_obstruction_readings_cost_bound_attainment_every_target.md",
       "role": "document_reference"

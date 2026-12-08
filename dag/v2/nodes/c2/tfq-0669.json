@@ -56,19 +56,19 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "b1b3383e89d3d3c76e26b0b1eb0736ba39ed903c6c0f07e0194eb12cf9e8350f",
+      "content_sha256": "27dfa1f0c4c8d81c3afcbab2aa79eec9d112d53b88a1c2bf86722da7983e1143",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/retention_choices.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b17e10ca308a0e27cc16ec935cdb09fb0a62914d1674365107966f9d41cb3561",
+      "content_sha256": "a30ffabe45145b969005c5e0d78860335adb6bb441e9f5618d3d3decb58b9c8f",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0669_wdp_sc22_retention_choices_word_forward_compatibility.md",
       "role": "document_reference"

@@ -40,7 +40,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "63fd6466e08d8140667496a9328b5bf4ed7f70d7d067f85eada594e34334f123",
+      "content_sha256": "f4b90ab6e98272eb09ff73b83abcccdb836556a89e436dbeecb27cfa79c4980d",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_09_wdp_ch02_five_mode_refusal_hierarchy.md",
       "role": "document_reference"

@@ -53,13 +53,13 @@
       "target": "test:spine_information"
     },
     {
-      "content_sha256": "e2e40b3135858a1bad83cf879b265fabe1fe84a143813a44365424fc5e59e952",
+      "content_sha256": "ad7268c0ead31b9ac690f82056d5e121ae005d8111a80fe41873f7fdef405816",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/cech_to_holonomy_bridge.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "1bd805408159b8ae93d1545cb9b44a59a57884b1818ca1338c9f99f4235350c4",
+      "content_sha256": "c6c25bd3e54e1928b8f0bdd3b1e04d64924ed06df7f4be0dfa897a89cebec237",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
       "role": "document_reference"

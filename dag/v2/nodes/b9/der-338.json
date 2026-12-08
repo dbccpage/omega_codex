@@ -32,7 +32,7 @@
       "target": "test:test_editable_chord_square"
     },
     {
-      "content_sha256": "fec13a02bc69b310b2ae4707ec43b38b930493b3b12e3bfa6214b68b2187de07",
+      "content_sha256": "a8b2c363a896a8c4d0ca726dfe11f214ea5cd2ffa1ee3e1ea8ae2b530cc3ddd4",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/der_338_hidden_chord_square.md",
       "role": "document_reference"

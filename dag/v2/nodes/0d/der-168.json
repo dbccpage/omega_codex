@@ -43,19 +43,19 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "86fe4365d91ca96039601000e0dc5aa6edce273be3c39e6311eda493694b56af",
+      "content_sha256": "60167f9946deb9b7f569b0fc95cd2b714d57ae4bdc7d168aba087323a4d7d18a",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/prefix_threads.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "b80c37ef1b30460f5d47cc70bf7c0dadb4f5001486329929bb4929ccf6914e5a",
+      "content_sha256": "3dbb58257f4d09c35bccc03b752a6a1b36242cae23ed4546c6524de26c21cedd",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "0270da0851d11349422cbeb08d480c9db829cbca5df00bc56c151c0104f960c4",
+      "content_sha256": "fcf2041fadfed8f0b4b5e71a8a64708d39cfecda0c59f80734bbf69f9857442a",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_168_orbit_periodicity_census.md",
       "role": "document_reference"

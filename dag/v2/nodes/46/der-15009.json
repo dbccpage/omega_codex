@@ -78,13 +78,13 @@
       "target": "test:test_finite_correspondence_gate_mutations"
     },
     {
-      "content_sha256": "95922830aa4fd9ea30a3f7a984c58835b58252b0171e22e3b2aecde05d26580a",
+      "content_sha256": "aee8bdbeea513997198c7c8a4bccee177de6945e8c4304875fa3cb46b9df4701",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/finite_correspondence_gate.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "d89e64f506d539a6935e778f65920cf519002115219ccf1ded1b45674d2e8e9b",
+      "content_sha256": "d682b3683a6f0ed219135e6b9c782efbf5197091804c442525368c73c2cb4e84",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_15009_finite_correspondence_gate.md",
       "role": "document_reference"

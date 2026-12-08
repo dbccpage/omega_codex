@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "303c14d819e1d5ec1729d130105696698681fdca9e321e6713844fedfd421e73",
+      "content_sha256": "5b86fe12b4b5e5ed1e898f681c2ea7cea481c18d1fcbc870ac172d8fca824f2e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/der_349_accountability_instances.md",
       "role": "document_reference"

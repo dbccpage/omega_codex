@@ -54,13 +54,13 @@
       "target": "test:h3_seed_seventh_eighth"
     },
     {
-      "content_sha256": "855d6a48b17eb515f63220c17c7fc7a785648abff3bce644e813b3446e3847c4",
+      "content_sha256": "48cf8341869d5882830cae2847ba421d3c6ad69a0170317227aabe75a466bfb6",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9309_seventh.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "29d4f3591aaaa968b2b52aa0fc23eedcf15e9d5cc0640f276fe1208e2377d09e",
+      "content_sha256": "3e97f39c8669e299c3e987cc832a99d064881467795692a4f56fc4f0b05c80e1",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9310_eighth.md",
       "role": "document_reference"

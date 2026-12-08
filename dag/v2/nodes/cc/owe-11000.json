@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "3770360eb7735c1a201cd196c7bfa4503c8fc31455fd187284225eb22058d3f6",
+      "content_sha256": "e89591f9fbfadc6848ea604f8d94202d80b1b205d6d53aa71a16721182a72394",
       "kind": "local_disk",
       "path": "dag/derivations/12_reasoning/der_13000_claim_terms.md",
       "role": "document_reference"

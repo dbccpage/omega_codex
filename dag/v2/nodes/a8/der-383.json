@@ -39,7 +39,7 @@
       "role": "rust_verification_receipt"
     },
     {
-      "content_sha256": "3e341a4426353bae3fe53246560951d92d860d3132523e50337bb4cf98aab4e3",
+      "content_sha256": "40f76c465702b846c049b3dc70bdeda5bfec4bf27fd6b8df55a245a8bc8c0aed",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/effect_ack_crash/README.md",
       "role": "document_reference"

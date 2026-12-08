@@ -58,25 +58,25 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "13586c370ac7d77f194177867b0bf9825e4ff8b82fca6830c3325411d216a7c0",
+      "content_sha256": "47d0fa8c2b1fcfc0b12ef1b570f71a50bebf48efce1613c151ec55e68918b6d0",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/quadratic_path_sum.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "64a09d10121a3de1d0c61791fa344ccc012626dd4981e366fa1c13045e79f7ca",
+      "content_sha256": "99f87211c026ca6161c4916fefb5af2a1b1149aab3f2192dcb87d387649b7e21",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_347/evidence/wdp_quadratic_path_sum.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "606a864d7443b520db17ed0d9a40fb39c2713fed3921d0fddf4520dec7d6b9e3",
+      "content_sha256": "942b88e48d299a34c77853afe5328954f8e97a1be130107931a6f8cdf7c847e2",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_347_quadratic_middle_sum.md",
       "role": "document_reference"

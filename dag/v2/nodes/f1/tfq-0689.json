@@ -51,7 +51,7 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "174ac97637f0782242e2af57c3066ea36bab8360e03d177ba1a264ac3fd6113b",
+      "content_sha256": "51a4013eb82d931dd5b5dfbb841d8f3f38363d64d9ef5e724f15a59f8ce0e837",
       "kind": "local_disk",
       "note": "counterexample to the sum_div field, not a mirror of an established law",
       "path": "code/rust/math/information_theory/succession/finite_carrier_core.rs",
@@ -59,19 +59,19 @@
       "symbol": "sum_div_field_holds_only_on_small_carriers"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ac3db91da4fe81efa9e3a7aa38fd28b1d0e666cadde314645330ff422811b2cf",
+      "content_sha256": "83998decb5e91c2135a51be0eb16fcb18d784e9e3679fdc042ef420ebd5be4ad",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0689_wdp_core_finite_carrier_swap_and_summation_primitives.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e414e869cd04a30dd16d85ad3aac86f40d11daab2fe6294759f4655a55cc18c7",
+      "content_sha256": "6fc3f665db9552b3aaefcb1ea039a4bfe029b906961d0ecbed08e2c3cc586f39",
       "kind": "local_disk",
       "path": "code/rust/wdp/core_types.rs",
       "role": "tfq_primary_rust_module"

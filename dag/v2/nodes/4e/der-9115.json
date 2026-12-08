@@ -49,7 +49,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "24e5dc992fc68014836278d72ed1fc60e2875e2652d968c9c99392fa4bd055b9",
+      "content_sha256": "10bf33ca15c8a70ecfb7adf5cd6a7cd931064594bc5ebb75f5dd92739d3fca6c",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/lggr_ngd_exposure.rs",
       "role": "rust_implementation"
@@ -61,7 +61,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "09034c6d2217d43debe9cdc8f7ad2af1b55dcd7d8cbad2ca676f9e69a421e67c",
+      "content_sha256": "05491676165867291ecce99c6e8489598361ce2117ebce46391f2cd096a089b2",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9115/evidence/source_custody.json",
       "role": "document_reference"

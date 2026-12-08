@@ -46,7 +46,7 @@
       "target": "test:test_editable_chord_square"
     },
     {
-      "content_sha256": "f69c41175dc25856f6deaacb8d5cc078298639a7d13f950763eab0d8c7f199d8",
+      "content_sha256": "5390f70dc1968ed1f0c689016bf398141ab719f0c91422b1e3f11e1e7b109bc4",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/der_342_editable_chord_square.md",
       "role": "document_reference"

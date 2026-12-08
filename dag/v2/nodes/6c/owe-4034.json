@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "974c809a725d092baf0af3c6854c442f6ed2e0dd2b742c6212b16224b592ac14",
+      "content_sha256": "0dca2e6b9fa73bc2790effb849e8e44398b91b316b689554b09c554aef196b87",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_73_wdp_batch_11_obstruction_and_window_synthesis.md",
       "role": "document_reference"

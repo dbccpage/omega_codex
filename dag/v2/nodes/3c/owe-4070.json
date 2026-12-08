@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "0dd369f983cbeca5b090a7c10e060814a4e30f8e83795d826c59fbe6c56fed83",
+      "content_sha256": "ac6eb62299284070684377a7b96a056d2d3889c2cb53e0ed49985e434073042a",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0545_wdp_closure_needs_degree.md",
       "role": "document_reference"

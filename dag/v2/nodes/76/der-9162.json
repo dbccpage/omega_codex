@@ -67,7 +67,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "bbcb941b1f3200276990476f18a7b751b19036993e64e5ee93809b27eea37fac",
+      "content_sha256": "b2d85b30715a72c502464c1b5ba934fe47cccfa41f3ed5d6309ac8f6f1531b7c",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/der_9162_transport_identifiability.md",
       "role": "document_reference"

@@ -51,7 +51,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "0bfbfed6d5ae41ccdc6e81f0a9047ffe000f9e8b00a30b960a330e4c1b3ea9fa",
+      "content_sha256": "2b7f89e4e5b52ce411c652c59254c45052d28d776665134f3de05fac08d2a911",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/proof_reuse.json",
       "role": "document_reference"
@@ -63,7 +63,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "99093d35bebd0c4192d2383b93bab50bd2180603bc53a2690a0823e258f614cf",
+      "content_sha256": "9ebcc01fdca8f9e728afe645aa9acb50d0d9355d83a6920ffb35a5a019b256c1",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_i_p2_synthetic_figures/remote_correspondence.json",
       "role": "document_reference"

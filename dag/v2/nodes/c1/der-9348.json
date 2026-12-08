@@ -16,7 +16,7 @@
       ]
     },
     {
-      "content_sha256": "01c679ad8ac2bd398c31dd713f4e4356f63814832273e9058fa8e1b8b41de917",
+      "content_sha256": "5b779cd9d02a0051780439739dfeac26366048f6427fd1a2ab44953947db9752",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/ARCHIVE_GATE.md",
       "role": "document_reference"

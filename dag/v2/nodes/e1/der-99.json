@@ -84,13 +84,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "642b97dec6d9318f5bfc26f000ae5bce10d294f41a48579f27f5cefd60861c0c",
+      "content_sha256": "321feaec039b80107cf6978800b1ceea3f6879808f3bafa58e452f17d83dab5d",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_99_two_relation_change_cost_equals_size.md",
       "role": "document_reference"

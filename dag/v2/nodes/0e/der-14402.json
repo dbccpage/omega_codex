@@ -65,13 +65,13 @@
       "target": "test:test_higher_categories_stage4_mutations"
     },
     {
-      "content_sha256": "78b8e8aed1101f8eee73e27527ef8e00a892ca00ae8bdc22bdebac13e4674f87",
+      "content_sha256": "e684f51fb5ff2e554cb5bebb26934cb30afd590ab8757305fefb6ba5d7fe8f54",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/higher_categories_stage4.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "ae1d070fc61122e2e503262ec3d4658119a2566fcd4ef9db646faa9588ecc039",
+      "content_sha256": "c59348a01d917d94c6f8418bbd12acf089217c96802f51041bdbeefb415cc0f7",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14400_higher_categories_stage4.md",
       "role": "document_reference"

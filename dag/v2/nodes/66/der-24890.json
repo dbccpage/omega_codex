@@ -9,13 +9,13 @@
       "target": "bin:check_grade_two_receiver"
     },
     {
-      "content_sha256": "5cd8724eb9ab1c2cb4d751e1cf5164005f65478987d784847023806aa6a8baa6",
+      "content_sha256": "d384088833193a096f061e1a9def48fa86a3e423a519c6c2d60b629a558f659a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5d38a734a1c0e373a357dbf4d58969ea8d5df5ac7a4c2c13b2711859a1a6919e",
+      "content_sha256": "0dfd8ff05e7469a560c90eb38a02d21a89dbc3d82a4a57c2878c01e1c0d978c3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
       "role": "document_reference"

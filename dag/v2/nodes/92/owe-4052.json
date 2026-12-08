@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "1756ac10be73689b401ad2ec911ff8cd5b6c6d8dcbbd32763a4f153e691e5357",
+      "content_sha256": "b83fb0e8e9108c204963f1bd0b4505bfba2c8b7bd5aed022154d89ce8b56f695",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_relabel_noether.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "content_sha256": "6465b62af80e56f23a60b98c4b37574aa5e71024d9d55e5966374379e6df7667",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_thousand/results.tsv",
       "role": "document_reference"

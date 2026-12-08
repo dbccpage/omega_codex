@@ -67,13 +67,13 @@
       "target": "test:test_engine_obstruction_gate_mutations"
     },
     {
-      "content_sha256": "a4def0979d0824a59a267d3a1da4f900402b2b38b25d67a0b28dce60a1e204a1",
+      "content_sha256": "de31705634cb49e9e935984a27dd67634d62818b394d7019c0fc7b589ae851d0",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/engine_obstruction_gate.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "7e738935e3f4113e38e8718c91e1a528beece129b8c8515b5a3a73fb525533bf",
+      "content_sha256": "dd9ac637737a23579f3dda52b9ab792f349fad572092404fb0425d013abb2a69",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_15050_engine_obstruction_gate.md",
       "role": "document_reference"

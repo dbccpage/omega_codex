@@ -48,13 +48,13 @@
       "target": "test:m33_replay_situated_practice"
     },
     {
-      "content_sha256": "4909483f8eb8557df3f8b0136ff84063889a96efe6f7ac12abafc60b121fbbc6",
+      "content_sha256": "f23b4a37a1238ad12f23b45138bb24da792e2c0827fdd88495972483e246ccda",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10584_replay_situated_practice.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "2a290f7cfb0b251e26aed76e16d7cfaab67e81a2486d20eab432955d8988a1f9",
+      "content_sha256": "f640f1e0a48bfdc419e82ced757446328446de84c4e40f269848666dbb66763f",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/astra_DER-10584_audit.json",
       "role": "document_reference"

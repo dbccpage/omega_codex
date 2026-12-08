@@ -35,7 +35,7 @@
       "target": "test:h3_discharge_tenth"
     },
     {
-      "content_sha256": "e253e1fd7d5d76345dd36c88efb6ec6e43cb62cabb7ed0b4240c85c5081b55d9",
+      "content_sha256": "f3d96e53b3a27624620bd30be459f58fb921ed74cdfd25af00072a11be0606ff",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9312_tenth.md",
       "role": "document_reference"

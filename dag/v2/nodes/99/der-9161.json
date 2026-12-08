@@ -36,7 +36,7 @@
       "target": "test:test_bell_fragment_boundary_lp"
     },
     {
-      "content_sha256": "4ddf1c9ef2675dd3d791be827630ae3eae51d711a33f08b858b61c5fac67e75d",
+      "content_sha256": "36f4709af4bc148540f1f49b49085a7d485b5989c78f0e62c74099aaed5025b5",
       "kind": "local_disk",
       "path": "code/rust/checks/checks_g03/cf_negative_mass.rs",
       "role": "rust_implementation"

@@ -46,7 +46,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "741935f9c0823edb1d8cf57a82bee0113f15ab7063eef21ba19cb76bb2680293",
+      "content_sha256": "d9688951d7fbc0dd27c21ad42e89816afa3755b153314c70583f5432840a0b30",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_704_unordered_pointing.md",
       "role": "document_reference"

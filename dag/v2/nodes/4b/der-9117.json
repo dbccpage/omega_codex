@@ -56,7 +56,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "0c6df5f5893754568a452750d7a3ba6232bdf42ed1251d377a748a893aa088fc",
+      "content_sha256": "1f2cd386e4ccf9a4d59387bd77bb15b91ec5b3c940cff4e75e00f2a6cfbb11c0",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/lggr_packet_insufficiency.rs",
       "role": "rust_implementation"
@@ -68,7 +68,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "7e636a300be409c9b7afd2c5ac4d53d079a0b963ffcfcb6dfea4887883f70867",
+      "content_sha256": "785c3831119fca6c7f9d9b5fe40b21d3a46a43fb0b00c9e0a5a93fde6ebfb20c",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9117/evidence/source_custody.json",
       "role": "document_reference"

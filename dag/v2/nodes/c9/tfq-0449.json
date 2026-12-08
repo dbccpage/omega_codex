@@ -50,19 +50,19 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "5160a6320af671d9f4e8c3ad59fdab4005216f714d3eeddc1015da478bfca71e",
+      "content_sha256": "2eb4a4e432ca2ba2bfbd43ac5b6762c18b34804fad19450304c95cd1b11184cb",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/demand_closure.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a266f1e28599a0594a2cba8ffb9da818779d68e563b6650a905ae6dad9ee4624",
+      "content_sha256": "22b350e55073d973d8f8c3e7a0fd7c4c27c6cd86aaf615aec8118dba8f2a75ae",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0449_closed_baseline_terminates.md",
       "role": "document_reference"

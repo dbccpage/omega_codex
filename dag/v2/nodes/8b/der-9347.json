@@ -72,31 +72,31 @@
       ]
     },
     {
-      "content_sha256": "01c679ad8ac2bd398c31dd713f4e4356f63814832273e9058fa8e1b8b41de917",
+      "content_sha256": "5b779cd9d02a0051780439739dfeac26366048f6427fd1a2ab44953947db9752",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/ARCHIVE_GATE.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c37a00464dc01a5629de8992e65ca423678165ae22f1b27d3099286693c706b9",
+      "content_sha256": "dd28b3b15d61121cc898612e967ca3bb11535b8aa006cba1064a1581635be705",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9319_eighteenth.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "89e906bf3bac52d38643b6bd513a75ba976e99f644d725bab571c5f9fd91ef86",
+      "content_sha256": "59c98768c96dfde1d50fce6d6560232d1e45a3477294a8c8e87c3b960a418098",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9320_nineteenth.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f6165d546fc26d0a7390d3a3955fddfc1c77572862f6b33d1ef09cda98ec7f9d",
+      "content_sha256": "fe42cfc56f6522ab74caf096ecd24b35ccdbe7dd2deb47d92a6b063885c6a338",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9321_twentieth.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "2d55d1eb103f4cb7e7673ff2e09903ed98925ccf9b0b13dcb7f5d167684d3aea",
+      "content_sha256": "4aaa144cfe1868baaba5cd9211a69bd16bdedadc72935154e9addd1eb4675709",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9322_twentyfirst.md",
       "role": "document_reference"

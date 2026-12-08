@@ -71,7 +71,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "9198429cf7eddc8ed91e9581d982ca3b25ae1de41f0909d0b305cc6626ee32fc",
+      "content_sha256": "e84425cb03f8a10cff705bb322a6fb6ec8c788fe96f7f6148c1b543c32dfc468",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9127/evidence/source_custody.json",
       "role": "document_reference"
@@ -101,7 +101,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "30b5c97fa3a2348afae0ac4a06dd48ade585ba404224d0643a0529260ee7d7ea",
+      "content_sha256": "129d7da893503c47d60228c3b9768323ffaeeb7618aeb4835b9979a64192d1a0",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9127/numerical_port/source_custody.json",
       "role": "document_reference"

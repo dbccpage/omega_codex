@@ -76,13 +76,13 @@
       "target": "test:test_happy_three_readings_mutations"
     },
     {
-      "content_sha256": "f8e0b17740e44326c4d91be888d330158ba32e59a1c743f2f5539efb09ff2b78",
+      "content_sha256": "076bf9c013106468cf774cad4a7d30c23b58a8d2ee1676adc4ca9833cb90dcbd",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/happy_three_readings.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "faa3f116737e14081151976847e249fa789153a53869bc034cc578e36098c1a6",
+      "content_sha256": "4b3f1b1a1104e6678e427dce39fd7ee38e3af082b81e73579af9eb0d124e8e90",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_15042_happy_mechanisms_orbits.md",
       "role": "document_reference"

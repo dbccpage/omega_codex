@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "ac6bc716d7c7aee93c66ae1948f734ad1ac84afae9168cb6e076f1b59a503dfc",
+      "content_sha256": "7c05244ab5dfc2ad4a92fbdff7ca7e43dc43575af3991e739dc534aede96a8f4",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/maps_test/README.md",
       "role": "document_reference"

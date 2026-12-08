@@ -54,7 +54,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "e622ce8a3da08e93bddccaccc18053e6a36127d816fc07d1f6ae36e061c2c822",
+      "content_sha256": "c2a1b909d9d5690d3e1200a63ace62b4254703c762bfe5e17330444fbfd15fd6",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/lggr_global_failure.rs",
       "role": "rust_implementation"
@@ -66,7 +66,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "c86e3b86ef30f6d555d58d8d1917df3fb11d2a2c69e179a09f73c98cc2c7cbed",
+      "content_sha256": "8d461e2a412b7fcf6a72d6e592c213c770ebd07ce35bee0e8b75c09b8c8b2936",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9122/evidence/source_custody.json",
       "role": "document_reference"

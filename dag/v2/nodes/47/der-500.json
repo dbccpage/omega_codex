@@ -126,7 +126,7 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "da95947539c354682f7ed06ff8f0c79b040bb5fd01e298dc24f2e9f17e4108fb",
+      "content_sha256": "af39efec15e99aab152edd05849bfcb3219f1c3914c07c473b7b55852b5496cc",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/naturals.rs",
       "role": "rust_implementation"
@@ -138,7 +138,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "851764eab4980304386b1039eeae8f4c1a777348a721b9fecd69cd7e3b70fa3c",
+      "content_sha256": "60030322f0f44d9a59ace236c4605c76154fb0a8649d949f70159a29a19b5b4a",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_500_naturals_from_succession.md",
       "role": "document_reference"

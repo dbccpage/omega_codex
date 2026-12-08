@@ -58,13 +58,13 @@
       "target": "test:test_stake_demand_inertia_mutations"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "2b904507e0d9bec599792081b83c13fd90371d5cdf1222bb7f54b6935d91dec6",
+      "content_sha256": "79dec59b75e507d7dc7fe99dec0013e31f60560fc5f4f8a1f788ce25dde17ec1",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_136_stake_demand_inertia_wf_contexts.md",
       "role": "document_reference"

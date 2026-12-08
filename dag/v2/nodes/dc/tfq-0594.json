@@ -42,19 +42,19 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "086612704084b27f70ae4d2835ba7605ae87a00c0c10897f3eb5293e46a155f4",
+      "content_sha256": "2ecc3214818e03da835f924a8e993ec00c0490d04ca7949fd49c0b81bb1ea076",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/semiring_lumpability.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "093cd4ba47c4715143c3eba82bb3cf39b71ab45096832aad8355eb55fede215d",
+      "content_sha256": "5eaa0717615889c0a9d859d549e76f11c89d767e60cdd7cd734c277659f0c4a5",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0594_wdp_ch17_finite_weighted_histories_grothendieck.md",
       "role": "document_reference"

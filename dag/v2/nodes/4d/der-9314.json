@@ -37,7 +37,7 @@
       "target": "test:h3_discharge_twelfth"
     },
     {
-      "content_sha256": "5d691b1ac4abd116fae505250734346f4f9241b68d84290b91b2c2c5daec4f8e",
+      "content_sha256": "7fa9b67309857d351288286d9df6abfc3fb9841defab840a3e2c6b8fb4fa7ff9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9314_twelfth.md",
       "role": "document_reference"

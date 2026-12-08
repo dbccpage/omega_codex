@@ -33,7 +33,7 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "868be2b4b6d5f3b4f140ce9fb1f4da093ec7b58257cf33833344d9d45b584fa0",
+      "content_sha256": "2e5031635e10d57ae2679e97bb6ef0a000d30bd7678bff1c7efd2fa08c8372cf",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/finite_host_principles.rs",
       "role": "rust_implementation"

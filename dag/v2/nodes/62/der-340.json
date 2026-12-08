@@ -132,25 +132,25 @@
       "target": "test:test_priced_observation_mutations"
     },
     {
-      "content_sha256": "4a10744c03d81dc5c042e6df0fe679b0e35190400b572e30104b433cd981bb22",
+      "content_sha256": "7f54ba78183947d7ce524dfa2a51728e951df01d727727d87db430c832a4277a",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/der_340_priced_observation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "8d689ffda737f78674c00beef3a97b131b34704f8f3a31a482e0df4c334877fe",
+      "content_sha256": "e7230ab07bfbe6f35f85327f5cb9521e0c150fca4476b76d3d025f2a609a29bf",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c23757ddf38c1d5584bea6cc7fed2a14b35d34be6e8b8e6335fc1229adbbaf3f",
+      "content_sha256": "35aff336dc21cbe7d9e5ba8d402659fe1425e0e554432ed0d1578cf46484ad00",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation_statement_digests.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "16979282d63afafc3a6cb8297029c2415be8e6959a0a81ecbaaebfb5854b4778",
+      "content_sha256": "ae5cee75c98808bf2cc3e413a6d4db20585bb9dd8d668ae4ed22f7480e7ce5f9",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json",
       "role": "document_reference"

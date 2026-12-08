@@ -68,13 +68,13 @@
       "target": "test:test_cayley_menger_schlafli_mutations"
     },
     {
-      "content_sha256": "935f16830b096d3e3413236df277ec52d4e15cef4f1a21b886bd7e95aa2a4a01",
+      "content_sha256": "691af0179233731a5a1fc3022b4c16b2ca3b19583303263f0d09d8cd0401ab06",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/cayley_menger_schlafli.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "9da4fbd0d9a295c8399899b201e1a8e586767568cea0fe8dd6a73ccfeec7968a",
+      "content_sha256": "5a25b9ede04932e4202f31ca95e515f316c430ac95e0824de5d61eb99a442ae3",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_15011_rational_schlafli_stiffness.md",
       "role": "document_reference"

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "02b8b40b91ef94f0e53075962d0f19a700bc3400a0270c73225658721200d06c",
+      "content_sha256": "7d1bee69a27a57ff5aca72232d879a609514a10418d9be13f1cfdc3c5e422104",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_146_identification_undo_bare_criterion.md",
       "role": "document_reference"

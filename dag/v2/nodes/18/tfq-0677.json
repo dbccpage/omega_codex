@@ -44,19 +44,19 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "63ba0bd43a68fef00be7d3b0aaf5f457d0636cb2b3ce2e4405848ff1dae663b7",
+      "content_sha256": "93c17bf23c49c960065333f867654c5f56f7c4d0e0f7af027f44b07103700097",
       "kind": "local_disk",
       "path": "code/rust/presentation/observers/reflection.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "06b74b3fe75296753033ad21ec3e72893ef4e3e60505b9c71ba513a58a72244c",
+      "content_sha256": "a5b3725ee5c4d1673bf7dbefe992e36638a0cac9d349310264773c614aa8f43b",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0677_wdp_sc30_context_reflection_coarsening_completion.md",
       "role": "document_reference"

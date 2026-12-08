@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "f28c16076cc396a209bf94b15b3757321a3ec067f014dd521f1bfd6dc690f973",
+      "content_sha256": "a3e32152d22f03aaf5fbdb0d6067347c780dbed8d8a2157e8302f5178f46965a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/source_reviews/2026-11-10-wdpbatch2-rp2-docstring-correction.md",
       "role": "document_reference"

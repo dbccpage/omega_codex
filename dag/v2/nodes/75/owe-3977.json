@@ -7,13 +7,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "741935f9c0823edb1d8cf57a82bee0113f15ab7063eef21ba19cb76bb2680293",
+      "content_sha256": "d9688951d7fbc0dd27c21ad42e89816afa3755b153314c70583f5432840a0b30",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_704_unordered_pointing.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a1ae86c5a531687b99e4507ad1cd4409c7b7accae7daa611826fab315b5fea14",
+      "content_sha256": "a9a1c2ac58cf5413a6a499d3389ad6ca15c36d3d5e329532c9e2cd3b359d12fc",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_705_one_way_reading.md",
       "role": "document_reference"

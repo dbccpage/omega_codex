@@ -120,7 +120,7 @@
       "target": "test:h3_seed_eleventh_thirteenth"
     },
     {
-      "content_sha256": "220e918cea42c97f82a23823a1288f6eb1a1f6276333548232f75274cb90ddc4",
+      "content_sha256": "331ed451f0a30e532063aa087c9500beff5ee1d16940e2a61e52ba45cd5bb332",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9300_eleventh_thirteenth.md",
       "role": "document_reference"

@@ -47,25 +47,25 @@
       "target": "test:spine_information"
     },
     {
-      "content_sha256": "d0c5e4b78f1ae7b899ae651ded7027f56152d9f8602dbaf2fc2694d3262ff043",
+      "content_sha256": "94937a3328301d50ab85b8b640195338da3844ddc22ca021fb97eb14c977d8b2",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/window_capacity.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "01fa3d217073807e6a45190b8da19859807d7908ae373ac8ef27fade02d3057b",
+      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d676ed2551613dd15070ecf55229d0b9635ff002b75617dcccdaef8d4c4d0278",
+      "content_sha256": "9e4f2f04f89516e07060c56a390a4dbd7476f9b471caf7830b02258072016fc7",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_26_slice_xi_multi_round_capacity_scaling_and_adaptive_horizon.md",
       "role": "document_reference"

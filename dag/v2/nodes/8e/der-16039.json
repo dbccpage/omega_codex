@@ -34,7 +34,7 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "c2373be17414da7b85c979610537e5d2fdcaf293cc4836cbd99040f1c8897cba",
+      "content_sha256": "19b5e69fe221753a790abd297633fdbb1ecd8078f27195782390f9b50109175a",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/stake_menu_transport.rs",
       "role": "rust_implementation"

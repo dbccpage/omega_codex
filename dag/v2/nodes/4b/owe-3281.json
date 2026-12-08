@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "5bfa40b033dae4a0f8f77d4a09e23d3403d909ba1f7086b03d153e07c890d77e",
+      "content_sha256": "0601613dd1641cca34a8c781f20b4ee6a27947f7c55c4e4f26636311b83a553e",
       "kind": "local_disk",
       "path": "dag/derivations/architecture_review/2026-11-13/architecture_foundations_review_2026-11-13.md",
       "role": "document_reference"

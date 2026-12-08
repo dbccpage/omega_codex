@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "225e2d47d5a495fc8063668bba5b4e47e9453dad1367abe9bfd8e727d5da9523",
+      "content_sha256": "ced3236498c18d227df6f7905dbfa7e82dabfd95c12df636de7f825ca1061b4d",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_43_wdp_observer_descent_kernel_factors.md",
       "role": "document_reference"

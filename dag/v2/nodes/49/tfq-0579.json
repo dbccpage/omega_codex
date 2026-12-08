@@ -64,13 +64,13 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "34c3b71d916ed62ec3396329f0f8df552bfb3d65f8c75ed2a8dd85149f6093ff",
+      "content_sha256": "ea5a797faded9659f7eabb532e89944c339c19260a1a45d25a561aa52ae31ee4",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0579_wdp_born_rule_nonselection.md",
       "role": "document_reference"

@@ -36,7 +36,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "40aa08c09a989ce7c3e8b257a7791d6814847ee7672fee2afbaaf1b768c980fd",
+      "content_sha256": "4b800cc48117ce216aa8ae95457e107ab2c5f0f6ce70ba5dafaa939e36c771f3",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_13_oq_02_rt_04_simplicial_coboundary_and_vortex.md",
       "role": "document_reference"

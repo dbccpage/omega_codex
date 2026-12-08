@@ -28,7 +28,7 @@
       "target": "test:h3_discharge_twentyfourth"
     },
     {
-      "content_sha256": "46ecccd5d7cd65a246c2dec3c45bdefe4f5081fa32f3539e8e7f3fa8fa4a08c3",
+      "content_sha256": "d6bbbc895d6c02b2e71b822118e46d67bc6c89bd25df4a8b1f7aa8ca5649820c",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9325_twentyfourth.md",
       "role": "document_reference"

@@ -5,7 +5,7 @@
 - **Depends On:** [`ANA-000-PREGEN`](../ANA-000-PREGEN/paper.md) (interface boundary currently supplied externally via explicit `Terms` rather than derived from emptiness; `OWE-05` external semantic license stays `OPEN`)
 - **Canonical Reading Path:** [Cosmos Index](../README.md) · Previous: [`ANA-000-PREGEN`](../ANA-000-PREGEN/paper.md) · Next: [`ANA-002-MSSN`](../ANA-002-MSSN/paper.md) · Ledger: [`paper_claim_ledger.md`](paper_claim_ledger.md)
 - **Holds On (Terms):** Lean `v4.33.0` / `v4.35.0` dependent type theory (`Init`-only for §§1–6; `propext` and `Quot.sound` where noted), explicitly declared value/expression representations (`Tally`, `BalInt`, `SnGauss`, `SnGaussRat`), and explicitly declared `(task, allowed reports, comparison class, cost measure)` policies (Section 7's classical analytic appendix separately uses Lean `4.35.0` + Mathlib `56a005855e`)
-- **Source Suite Artifacts:** [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) · [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md) · [`docs/signed_sum_audit.md`](docs/signed_sum_audit.md)
+- **Source Suite Artifacts:** [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) · [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md) · [`docs/sn_definition_and_review_notes.md`](docs/sn_definition_and_review_notes.md) · [`docs/signed_sum_audit.md`](docs/signed_sum_audit.md)
 - **Education Strand:** [`education/`](education/README.md) *(relocated from `education/002_sn/`, `166` files)*
 - **AuthorityEffect:** None.
 
@@ -20,6 +20,14 @@
 3. **Number of glyph occurrences** (word length) in an expression.
 
 **Strict Separation from `MSS-N` (`ANA-002-MSSN`):** Inside [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip), `Framework.lean` uses the phrase "MSS-N framework" locally for its single-step `HasCapacity`/`LawfulLift` stage bounds. Across the canonical Cosmos ladder, however, **`S(n)`** (`ANA-001-SN`) and **`MSS-N`** (`ANA-002-MSSN`) are strictly distinct tracks: `S(n)` studies stage-indexed capacity, finite counting, report collisions (`ReportBoundary`), and arithmetic carrier extensions (`Tally -> BalInt -> Z[i] -> Q(i)`), whereas `MSS-N` (`ANA-002-MSSN`) is the externally designed 101-row specification atlas (`TFQ-0528..0535`, Ascent Triad, EBNF grammars, `MssnObstructionDetector`, and finite-horizon `SameReportTree`), with `MSS-2 != S(2)`.
+
+### Obstruction-Guided Presentation Formulation (`P_n`, `g_n`, `delta_n`, and `m_{A,c}`)
+
+More broadly, **`S(n)` is an obstruction-guided development of presentations** rather than a single unparametrized numerical recurrence (see [`docs/sn_definition_and_review_notes.md`](docs/sn_definition_and_review_notes.md)):
+
+- Separate the stage presentation $P_n$ (its grammar, operations, readout, and retained commitments), its glyph stock $g_n$, and the extension increment $\delta_n$ (so $g_{n+1} = g_n + \delta_n$ under retention; if a convention writes $S(n) = g(P_n)$ for stock, $P_n$ keeps its own symbol).
+- For a fixed starting presentation $P$, demand $\nu : X \to Y$, permitted response class $\mathcal A$, and cost $c$, define the local minimum $m_{\mathcal A, c}(P, \nu) = \inf \{ c(L) : L : P \rightsquigarrow P',\; L \in \mathcal A,\; P' \text{ resolves } \nu \} \in \mathbb N \cup \{\infty\}$. Fixing $P$ avoids replacing an obstructed report with an unobstructed one of the same budget (`a, b, c` 3-case control in [`docs/sn_definition_and_review_notes.md`](docs/sn_definition_and_review_notes.md#c-minimization-must-fix-the-actual-starting-presentation)), and separating glyph, word-length, observation, and tool costs reflects `one_glyph_words_exceed_identity_capacity` and `zeroCost_can_gain_report_information` in [`Anomalon.lean`](../../../../experiments/0_u0_u1_genesis_results/0_jeremys_insanity/cosmos/Anomalon.lean).
+- **Source-version and analytic boundary notes:** Integrated [`lean4/SnArithmetic.lean`](lean4/SnArithmetic.lean) (lines 5–7) retains an older header deferring `ANA-001` assignment alongside unsplit declarations, whereas [`paper.md`](paper.md) assigns `ANA-001` to `S(n)` and [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md) documents the repaired archived suite. Separately, [`lean4/MirrorWitnessTransport.lean`](lean4/MirrorWitnessTransport.lean) makes no analytic GRH claim; §7's classical analytic appendix invokes an imported critical-line result outside the `Init`-only `S(n)` suite.
 
 Across `ANA-001` §§1–6, every construction separates four layers:
 1. **Formal distinction:** `IsApart`, `Tally`, `BalInt`, `SnGauss`, `SnGaussRat`, `HasCapacity`, and `LawfulLift`.
@@ -63,6 +71,10 @@ Every minimum or lower bound in `ANA-001` carries its full quadruple:
 | `first_four_terms_force_second_distinct_report` | Report empty repertoire then retained-repertoire count | Supplied report carrier under the 4 `FirstReports` terms | Carriers satisfying `Report`, `Retain`, `Preserve & Distinguish`, `Renew` | Distinct report elements (`>= 2`) |
 | `ch03_counting_forces_minimal_lift` | Separate `Fin (n + 2)` from `Fin (n + 1)` | Injective codes under `HasCapacity cap` (`cap(g) = g`) | Admissible `LawfulLift`s with `zeroCost_surj` & `Resolves` | `addedGlyphs : Nat` (`= 1`, attained) |
 | `g1_exact_threshold` (`docs/ANA-001_Sn.md` §7 Policy 1) | Distinguish `n` distinct answers | Exactly one glyph per answer (`word length = 1`) | Total injections `Fin n -> Alphabet` | Alphabet size `|Alphabet| >= n` |
+| `g3_binary_width_lower_bound` (`lean4/SnArithmetic.lean`) | Distinguish `n` answers at fixed width `L` | Fixed-width binary words `Fin L -> Bool` (2-glyph alphabet) | Injections `Fin n -> (Fin L -> Bool)` | Word length `L >= ceil(log_2 n)` (lower bound; matching encoder constructs optimum) |
+| `listRep_injective` / `one_glyph_words_exceed_identity_capacity` (`Anomalon.lean`) | Distinguish `m` values by length | Length-distinguished 1-glyph words (`a, aa, aaa`) | Unary word encoders (excluded from `HasCapacity id`) | Alphabet size `1` (word length unbounded) |
+| `faithful_iff_proper`, `single_edge_minimum_two`, `c5_minimum_three` (`Anomalon.lean`) | Separate demanded pairs `D(x, y)` | Finite proper colorings of demand graph `D` | Report maps satisfying `D(x, y) -> q(x) != q(y)` | Chromatic number (`2` on edge, `3` on 5-cycle `C5`) |
+| Canonical coarsest refinement `q*(x) = (q(x), nu(x))` | Preserve fixed start `q` and resolve `nu` | Quotient-factoring reports `r` (`q = f o r`, `nu = g o r`) | Refinements anchored at the actual starting `q` | Realized image size `|im r| >= |im(q, nu)|` |
 | 2-glyph prefix encoders (`docs/ANA-001_Sn.md` §7 Policies 2, 5, 7, 9) | Injectively encode `Tally`, `BalInt`, `SnGauss`, `SnGaussRat` | Variable-length delimited words | Prefix-free encoders over `{0, 1}` | Alphabet size `2` (word length unbounded) |
 | `SubsetSchedule` (`TowerPolicies.lean`) | Track backlog on subset-naming family | Declared initial seed `S_0` and subset-naming transitions | `SubsetSchedule` family only (fails arbitrary schedules) | Backlog `2^S - S` |
 
@@ -138,6 +150,12 @@ obstructs: Recovering dropped distinctions by post-processing `q` or treating `w
 ## 6. Verification Summary & Next Priorities
 
 Inside [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip), `verification/receipt.json` records a `PASS` run under Lean `4.33.0` (`-DwarningAsError=true`): `14` Lean modules (`12` substantive + `2` aggregates), `416` explicit public theorems (`201` empty axioms, `39` `propext`, `42` `Quot.sound`, `134` both; `0` custom/`sorryAx`/`Classical.choice`), `492` Lean-generated support constants (`908` audited total), and `7` passed finite Python check groups (`verify.py`). Separately, [`lean4/`](lean4/lakefile.lean) integrates the 6-module `SnPresentation` Lake package (`SnSyntax.lean`, `SnCarrier.lean`, `SnTheorems.lean`, `SnOffImage.lean`, `MirrorWitnessTransport.lean`, [`SnArithmetic.lean`](lean4/SnArithmetic.lean)) under `leanprover/lean4:v4.35.0` (`Init`-only, zero `sorryAx`, zero `Classical.choice`, zero custom axioms), while [`code/`](code/.gitkeep) and [`code/test/`](code/test/.gitkeep) await unpacked placement from [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip).
+
+**Next Mathematical Slice Targets** ([`docs/sn_definition_and_review_notes.md` §7](docs/sn_definition_and_review_notes.md#7-source-version-drift-and-next-mathematical-slice)):
+1. Synchronize `(P_n, g_n, delta_n, m_{A,c})` notation across `ANA-001-SN` and update the stale deferral header in [`lean4/SnArithmetic.lean`](lean4/SnArithmetic.lean).
+2. Define a single certified demand-response record (starting presentation, demand, permitted responses, preservation terms, resolving witness, and lower-bound certificate).
+3. Connect obstructed starting stages directly to their canonical repairs (`Q-02`).
+4. Assemble a finite multi-stage development tracking domain transport and retained obligations (`Q-03`), targeting the local optimality form: *"This obstruction, at this presentation, is resolved by this lawful extension, and every cheaper permitted response fails."*
 
 ---
 

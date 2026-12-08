@@ -29,13 +29,13 @@
       "target": "test:identity_across_presentations"
     },
     {
-      "content_sha256": "62c1b97f4930ec7f4f962364d69596965ea3ef22ad3e9d5d8324164a8344d46a",
+      "content_sha256": "001e091ade95ca44d3e5cbd6cf3d715751fcf586069f25b6bb95b481676301a3",
       "kind": "local_disk",
       "path": "code/rust/cognitive_warfare/identity_across_presentations.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "989f01562b915afcbe630afd7dd1f95932ce964e85e9111f4ae72b46f6a35eda",
+      "content_sha256": "81cd19b217c9f610985e6fa4d15cda42f92caa07cd3e0ae05d3abb9b42d1d29c",
       "kind": "local_disk",
       "path": "dag/derivations/test_civ/der_10604_identity_across_presentations.md",
       "role": "document_reference"

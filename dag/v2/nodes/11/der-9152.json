@@ -61,7 +61,7 @@
       "target": "test:test_repair_mass_bridge"
     },
     {
-      "content_sha256": "c0e37df93f4f6148f4281724f10263bf2afdb1d3b48d6a595165eafd8301ca9b",
+      "content_sha256": "3c8168fb57295281dd7ae327adc71dd1e947344414da63f979a11b9f65df8255",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/repair_mass_bridge/README.md",
       "role": "document_reference"

@@ -26,7 +26,7 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "47651d3ce26ae0b089e5e77ec63c454ecca40570b781daef3fb724a796e1a6ff",
+      "content_sha256": "b7f0e09eb6f57ce78ec70e105f671f0b539a445460ec762ca8f804f0951a1481",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/contract_correspondence.rs",
       "role": "rust_implementation"

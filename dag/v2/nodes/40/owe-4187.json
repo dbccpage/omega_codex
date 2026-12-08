@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "a78f08bc5ae25c20f28a02955658a18b26eb75ac937b0108d14e31bf1074a459",
+      "content_sha256": "1045f70538c2c26d3d31332651207b5ccbde2983e357bfbfac5a37be01ed2ebb",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/owe_43_window_capacity_threshold_matching_construction.md",
       "role": "document_reference"

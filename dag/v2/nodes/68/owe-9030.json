@@ -15,7 +15,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "db2be877508f96eaacff90896044c067dae63f1711416f3d843cb13886a61fa1",
+      "content_sha256": "c72d7c45691d3bcab8776c52d82f2b74922307ade16686228f919156f9d1e507",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_11030_repair_pieces.md",
       "role": "document_reference"

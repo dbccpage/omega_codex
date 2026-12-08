@@ -81,7 +81,7 @@
       "target": "test:h3_discharge_fifth"
     },
     {
-      "content_sha256": "4d560227448db4105d0663fac300697cd016caaff1e20dbf6abc3dda0c54e270",
+      "content_sha256": "fd82e5f47b25009d5e4561f437e1f861f3b9f553fc535803a83d9827cac5f740",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9307_fifth.md",
       "role": "document_reference"

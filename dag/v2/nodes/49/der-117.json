@@ -78,13 +78,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "75db72b0c018888bfb25a2e4815014887166f88919b16333764598107f7a0424",
+      "content_sha256": "b734e1e69739cf2d13cb60067d3deb7171fbcac0ead54ded74cd45015601cdd4",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_117_action_sufficiency_helly2_act1_id11.md",
       "role": "document_reference"

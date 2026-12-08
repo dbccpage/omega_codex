@@ -36,13 +36,13 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e7b29e312c29c1dc083ba7cad0a1885fb8caa91e65a77befd810106470ace1d3",
+      "content_sha256": "eb9c34d26fd3f62687297598d80861d83c5fac7912590d82ff6e730ef3dcaf75",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0621_wdp_qs07_rational_phase_boundary_measurement_bounds.md",
       "role": "document_reference"

@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "content_sha256": "11a1e8f7741e5c617b647e2618425eff577923f868fabd852bd0804f98c9a102",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "63408b0222c5dfc2683733c4732c85694f7c515bf5ba1ee323605805ac20f3f7",
+      "content_sha256": "71925482cccaba22191ccc7399e7df48d02ba458e912823a5acebf582df34158",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/owe_19_probe_acquisition_at_most_n_classes_count.md",
       "role": "document_reference"

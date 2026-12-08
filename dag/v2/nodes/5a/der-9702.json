@@ -94,13 +94,13 @@
       "target": "test:test_f2_fundamental_calculus"
     },
     {
-      "content_sha256": "7d8421258fe3dc7daf29284c00e3697b39bdf619bdbab502fed5001a0603729b",
+      "content_sha256": "fdf68ec81b0eddc8c2f4a34616da2c59338116f03be471ff423309374ff394c5",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/f2_fundamental_calculus/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d5a210cd3f2ee11c323644e0bb08fdb0134ca5b3f033fad20a29116480c007ea",
+      "content_sha256": "d44302f038f46e20f437664f9a713686969a65601b69fb1cc6330a221d6e5813",
       "kind": "local_disk",
       "path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/test_f2_fundamental_calculus.json",
       "role": "rust_verification_receipt"

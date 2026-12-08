@@ -30,7 +30,7 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "7560f4063fa14aa4bffed97ae41b47f517e8416dd58a71c62ebd2a31d8e2453d",
+      "content_sha256": "eb3dcec5cd4f4536d0c971fb1f5ff8e92d60d7be87b2b6d0219594ea72f67307",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/orbit_edit_clock.rs",
       "role": "rust_implementation"
@@ -42,7 +42,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "3de4ad24ef0ed916de072b0535d31813e2ad1de334ea1ff6d17dc4b6f2fe9f9d",
+      "content_sha256": "06160a063229cf16e6a364888f584d2a1f3678c21d14a8f580369a2772d7c364",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16225_orbit_edit_clock.md",
       "role": "document_reference"

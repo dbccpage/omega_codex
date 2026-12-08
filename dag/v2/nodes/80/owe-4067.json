@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "a8abd7a171b349690398cb55cc894f66760fcb0bf7a575e7e625272c3aa5d048",
+      "content_sha256": "b02e802f04b82c920e6159f2ad72e5d55d3b0e711fb0f6445f97f8840f51068e",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0538_wdp_quotient_defect_root_p.md",
       "role": "document_reference"

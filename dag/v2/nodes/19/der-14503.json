@@ -91,13 +91,13 @@
       "target": "test:test_cohomology_stage5_mutations"
     },
     {
-      "content_sha256": "0ec14e7aa9ab96a92f0a6ca251df5b3246d76614541dfa800d71aa5f1538ea2f",
+      "content_sha256": "b82beb13d68c7a222f8ce90c6d707158fca0ee0a0cd3e60b08b62f5eae7039c8",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/cohomology_stage5.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "a99fe0e8a4c701fc8831f28c6b7b1a378eaa5a4f46114f132465189d410a38b9",
+      "content_sha256": "c7d7d55c36f06c09e8acc87b9439f234883df8db80a3fe343feeee8118be1c40",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14500_cohomology_stage5.md",
       "role": "document_reference"

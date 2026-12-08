@@ -37,7 +37,7 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "ef3892e88f802948391df9d030c07a047a86a393149caa0b6fe5e1f80b953c05",
+      "content_sha256": "c4fcdc218a6afd6c928b9c0a3ca0ede6efe31f1e61819d45d2675e5d0575b2a9",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/regime4_no_return.rs",
       "role": "rust_implementation"
@@ -55,7 +55,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a2c23e0ba5b7120794186998293f4aedddade89ee11c3cc8086d72eec8379a65",
+      "content_sha256": "805c9361e30a2c5f80b43ef728d402236cc2caf76d03578ecf65f8bbc30bfb0f",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_18_wdp_ch06_monotonic_no_return.md",
       "role": "document_reference"

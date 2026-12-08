@@ -96,19 +96,19 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "dda0522bc47e6a9fdc76523256fa54401bc3d99a4fe71c8ea8238ca1f350a8a4",
+      "content_sha256": "58cbd00308e461bcc70214145a76c32ae45e80a24502a69efce7305dc115f41b",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/rung_counts.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "170971f7f1d9d629a65638bd18d53645d9866c2050b89da688ca0c89b7aa0177",
+      "content_sha256": "262d4f0ec85a27f575940a69a1ccfc665125235f898c326a020b683f3cdedee7",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_134_rung_round_counts_growth_rest_split.md",
       "role": "document_reference"

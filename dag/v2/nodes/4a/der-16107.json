@@ -26,7 +26,7 @@
       "target": "test:spine_information"
     },
     {
-      "content_sha256": "c28ab83a54d5b7e5d2ac1bafcf30cfd86f18d957609e49775dc9c1a67de9cc67",
+      "content_sha256": "30f0fa6cd55e8861612b7f3920b76242b3d546d5b2e6042d231f3a3c33b02981",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/sequential_retention.rs",
       "role": "rust_implementation"

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "5d68b71e3f2d6072f3bac13de54e6b678a817005ddb8c380b5529c8c235474ff",
+      "content_sha256": "2c24e11dba580690dfd62bd46179a80c3b7754409523501b045bf31435d5113e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md",
       "role": "document_reference"

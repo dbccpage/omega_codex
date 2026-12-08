@@ -165,7 +165,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "f5c68022201a9c9663373b2a21de87ffa95ea46188e37f4088f5036ba54d0296",
+      "content_sha256": "91ce00f7762ced9ac9dc61590cad0d88d402e7fd05e7b593d1c4c52a186ae3e5",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/m13_rust_port.md",
       "role": "document_reference"

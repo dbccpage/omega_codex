@@ -31,7 +31,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "912e6d5c640fb414b4b4d3bbb3f380f05c8616b79f4d53b7308e96d7d284a601",
+      "content_sha256": "71c9bdfc5c62b31072bc0c74471bef218f5bc96830a40f8a2a636745628ef3eb",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_14_oq_07_rt_11_l1_weight_symmetry.md",
       "role": "document_reference"

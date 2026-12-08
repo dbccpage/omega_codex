@@ -50,25 +50,25 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "385f68ec62e58802b542db1b1c3f9a72539fd872dfff5b34daa7ed11900b1dd3",
+      "content_sha256": "02d6b24836c3a1ca0f55b128850f6ba29cf2a2ffef75c69eece73b046e7270e8",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/relabel_noether.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "1756ac10be73689b401ad2ec911ff8cd5b6c6d8dcbbd32763a4f153e691e5357",
+      "content_sha256": "b83fb0e8e9108c204963f1bd0b4505bfba2c8b7bd5aed022154d89ce8b56f695",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_relabel_noether.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5e0c68028bfd9ef93bff04c2e528f09dc6cc88187bc5928703af84093b3203d7",
+      "content_sha256": "e940fbea3dcee2288719964ab0525aa7f13ffc0e9027e773c0450aceb48702a4",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_348_relabel_noether.md",
       "role": "document_reference"

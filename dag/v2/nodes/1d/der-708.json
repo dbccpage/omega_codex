@@ -44,7 +44,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "f260aa0ccb0ff3d20e5fb24e8983b5d5fc238a024b2b6f7c87d48f5f2c6c3c7b",
+      "content_sha256": "5f93ed67f4c24ae6b117655e54c897bad8d9ed251785f86f7e93f4b482d2d2c6",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_708_link_census.md",
       "role": "document_reference"

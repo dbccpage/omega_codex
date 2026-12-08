@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "adf382262d1a0c70c71b30f8f01a0d4d8b6621ecd82639feb25e460e3f9add48",
+      "content_sha256": "e1aafec72fc844dfd64b80dd040fdde4458a21b510b89c3aa11a08226a9ef863",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md",
       "role": "document_reference"
