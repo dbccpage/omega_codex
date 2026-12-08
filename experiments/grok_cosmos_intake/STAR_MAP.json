@@ -1,0 +1,834 @@
+{
+  "revision": "8719c7fdefbd94d23939c9a26d1910395d2e36c8",
+  "scales": [
+    "galactic",
+    "constellation",
+    "system",
+    "stellar",
+    "molecular",
+    "quark"
+  ],
+  "link_kinds": [
+    "derivation",
+    "supplied_terms",
+    "formalization",
+    "implementation",
+    "checking",
+    "transport",
+    "composition",
+    "counterexample",
+    "historical_provenance",
+    "proposed_connection"
+  ],
+  "nodes": [
+    {
+      "id": "cosmos",
+      "scale": "galactic",
+      "title": "Anomalon Cosmos paper tree",
+      "status": "existing",
+      "source": "atlas/papers/000_anomalon_cosmos/README.md:1-7",
+      "note": ""
+    },
+    {
+      "id": "dag-estate",
+      "scale": "galactic",
+      "title": "Derivation dossiers and generated DAG",
+      "status": "existing",
+      "source": "dag/derivation_dag.json top-level keys nodes, edges",
+      "note": ""
+    },
+    {
+      "id": "lean-spine",
+      "scale": "galactic",
+      "title": "fm/lean/AnomalonCosmos Init-only spine",
+      "status": "existing",
+      "source": "atlas/papers/000_anomalon_cosmos/README.md:100-102",
+      "note": ""
+    },
+    {
+      "id": "rust-wdp",
+      "scale": "galactic",
+      "title": "engine_wdp live Rust crate",
+      "status": "existing",
+      "source": "code/rust/wdp/Cargo.toml:1-152",
+      "note": "autobins, autoexamples, and autotests are false. Targets are the explicit tables. File read through line 152."
+    },
+    {
+      "id": "companion-swarm",
+      "scale": "galactic",
+      "title": "experiments/anomalon companion swarm",
+      "status": "existing",
+      "source": "atlas/papers/000_anomalon_cosmos/README.md:141-146",
+      "note": "Outside the four corpus roots. Claim handling is existing in experiments/anomalon/swarm/README.md:7 and :12. Workers, observations, memory, prompts, routing, and evaluators are not stated there, so they are proposed. Institutions are not swarm contents in that README. Recursive update is stated; the label self-updates is not."
+    },
+    {
+      "id": "intake-swarm",
+      "scale": "galactic",
+      "title": "This intake's provider workers",
+      "status": "existing",
+      "source": "experiments/grok_cosmos_intake/receipts/swarm_receipts.json",
+      "note": "Intake evidence. Not a derivation-DAG node."
+    },
+    {
+      "id": "ANA-000",
+      "scale": "constellation",
+      "title": "Pre-Genesis <> to OWE-05",
+      "status": "existing",
+      "source": "atlas/papers/000_anomalon_cosmos/README.md:26",
+      "note": ""
+    },
+    {
+      "id": "ANA-001",
+      "scale": "constellation",
+      "title": "S(n) reporting and arithmetic",
+      "status": "existing",
+      "source": "atlas/papers/000_anomalon_cosmos/README.md:27",
+      "note": ""
+    },
+    {
+      "id": "ANA-002",
+      "scale": "constellation",
+      "title": "MSS-N atlas",
+      "status": "existing",
+      "source": "atlas/papers/000_anomalon_cosmos/README.md:28",
+      "note": ""
+    },
+    {
+      "id": "ANA-003",
+      "scale": "constellation",
+      "title": "GenesisAtlas eight chapters",
+      "status": "existing",
+      "source": "atlas/papers/000_anomalon_cosmos/README.md:29",
+      "note": ""
+    },
+    {
+      "id": "ANA-004",
+      "scale": "constellation",
+      "title": "Witnessed Difference Programme",
+      "status": "existing",
+      "source": "atlas/papers/000_anomalon_cosmos/README.md:30",
+      "note": ""
+    },
+    {
+      "id": "ANA-005",
+      "scale": "constellation",
+      "title": "Local Green, Global Red",
+      "status": "existing",
+      "source": "atlas/papers/000_anomalon_cosmos/README.md:31",
+      "note": ""
+    },
+    {
+      "id": "ANA-006",
+      "scale": "constellation",
+      "title": "Cognitive operations and institutions",
+      "status": "existing",
+      "source": "atlas/papers/000_anomalon_cosmos/README.md:32",
+      "note": ""
+    },
+    {
+      "id": "spine-rungs",
+      "scale": "constellation",
+      "title": "codex_spine rungs R1-R7",
+      "status": "existing",
+      "source": "dag/codex_spine.json schema omega_codex.codex_spine/1; 7 rungs; 3401 assignments",
+      "note": ""
+    },
+    {
+      "id": "taxonomy-summary",
+      "scale": "constellation",
+      "title": "Taxonomy canonical node count",
+      "status": "existing",
+      "source": "dag/taxonomy/summary.json canonical_nodes 4802",
+      "note": ""
+    },
+    {
+      "id": "xy-pair",
+      "scale": "system",
+      "title": "Running pair (x, y) with shared report and split answer",
+      "status": "existing",
+      "source": "atlas/papers/000_anomalon_cosmos/README.md:126-139",
+      "note": ""
+    },
+    {
+      "id": "ddc-alphabet",
+      "scale": "system",
+      "title": "DdcOp alphabet",
+      "status": "existing",
+      "source": "code/rust/core/types/ddc_op.rs:21-41",
+      "note": ""
+    },
+    {
+      "id": "ddc-f2-contract",
+      "scale": "system",
+      "title": "F2 agent contract",
+      "status": "existing",
+      "source": "code/rust/wdp/ddc/agent_contract.rs:1-22",
+      "note": ""
+    },
+    {
+      "id": "layer8",
+      "scale": "system",
+      "title": "Layer8Fda external-grant firewall",
+      "status": "existing",
+      "source": "atlas/papers/000_anomalon_cosmos/CLAIM_LEDGER.md AC-04-10",
+      "note": ""
+    },
+    {
+      "id": "mub-runner",
+      "scale": "system",
+      "title": "MUB quantitative-gap model runner",
+      "status": "existing",
+      "source": "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/quantitative-gap/run_swarm.py:17-31",
+      "note": ""
+    },
+    {
+      "id": "twin-crates",
+      "scale": "system",
+      "title": "ooutwire_primitives and wire_primitives",
+      "status": "existing",
+      "source": "atlas/papers/000_anomalon_cosmos/ESTATE_INVENTORY.md:70-88",
+      "note": ""
+    },
+    {
+      "id": "OWE-05",
+      "scale": "stellar",
+      "title": "Occurrence license from the mark remains open",
+      "status": "existing",
+      "source": "atlas/papers/000_anomalon_cosmos/README.md:155; dag/derivations/owe_05_occurrence_license/README.md:1-9",
+      "note": ""
+    },
+    {
+      "id": "TFQ-0520",
+      "scale": "stellar",
+      "title": "Postnikov S(n) tower identification refuted",
+      "status": "existing",
+      "source": "atlas/papers/000_anomalon_cosmos/README.md:157",
+      "note": ""
+    },
+    {
+      "id": "MSS-2",
+      "scale": "stellar",
+      "title": "MSS-2 = S(2) refuted",
+      "status": "existing",
+      "source": "atlas/papers/000_anomalon_cosmos/README.md:158",
+      "note": ""
+    },
+    {
+      "id": "DER-52",
+      "scale": "stellar",
+      "title": "Three-window gluing",
+      "status": "existing",
+      "source": "atlas/papers/000_anomalon_cosmos/CLAIM_LEDGER.md AC-03-01",
+      "note": ""
+    },
+    {
+      "id": "GEN-WDP-O01",
+      "scale": "stellar",
+      "title": "Open WDP programme obligations",
+      "status": "existing",
+      "source": "atlas/papers/000_anomalon_cosmos/README.md:163",
+      "note": ""
+    },
+    {
+      "id": "ledger-scope",
+      "scale": "stellar",
+      "title": "Claim ledger stops at ANA-004",
+      "status": "existing",
+      "source": "atlas/papers/000_anomalon_cosmos/CLAIM_LEDGER.md:1-5",
+      "note": ""
+    },
+    {
+      "id": "unique-fibers",
+      "scale": "molecular",
+      "title": "UniqueFibers report is a supplied term",
+      "status": "existing",
+      "source": "atlas/papers/000_anomalon_cosmos/README.md:19",
+      "note": ""
+    },
+    {
+      "id": "nilpotence",
+      "scale": "molecular",
+      "title": "d1 composed with d0 equals 0",
+      "status": "existing",
+      "source": "atlas/papers/000_anomalon_cosmos/CLAIM_LEDGER.md AC-03-02",
+      "note": ""
+    },
+    {
+      "id": "active-ops",
+      "scale": "molecular",
+      "title": "Agent contract active letters are a subset of the alphabet",
+      "status": "existing",
+      "source": "code/rust/wdp/ddc/agent_contract.rs:17",
+      "note": ""
+    },
+    {
+      "id": "mark-bytes",
+      "scale": "quark",
+      "title": "Mark bytes 0x3C 0x3E",
+      "status": "existing",
+      "source": "atlas/papers/000_anomalon_cosmos/README.md:17",
+      "note": ""
+    },
+    {
+      "id": "f2-refusal",
+      "scale": "quark",
+      "title": "coefficient_ring other than F2 is refused",
+      "status": "existing",
+      "source": "code/rust/wdp/ddc/agent_contract.rs:236",
+      "note": ""
+    },
+    {
+      "id": "count-split",
+      "scale": "quark",
+      "title": "4802 DAG nodes versus 3401 spine assignments",
+      "status": "existing",
+      "source": "dag/taxonomy/summary.json; dag/derivation_dag.json nodes_len; dag/codex_spine.json assignments",
+      "note": ""
+    },
+    {
+      "id": "inventory-pin",
+      "scale": "quark",
+      "title": "Estate inventory baseline commit is not this HEAD",
+      "status": "existing",
+      "source": "atlas/papers/000_anomalon_cosmos/ESTATE_INVENTORY.md:10-14",
+      "note": ""
+    },
+    {
+      "id": "cosmos-assembly",
+      "scale": "system",
+      "title": "Registered engine_wdp bin cosmos_assembly",
+      "status": "existing",
+      "source": "code/rust/wdp/Cargo.toml [[bin]] name = cosmos_assembly",
+      "note": "Two runs exited 0 with identical stdout. The route stops on Decision::Collision under report forgotten. OWE-05 stays open."
+    },
+    {
+      "id": "actor-contract",
+      "scale": "system",
+      "title": "F2 agent work packet",
+      "status": "existing",
+      "source": "code/rust/wdp/ddc/agent_contract.rs",
+      "note": "Assembly accepted an F2 packet and refused allowed_operations containing C."
+    },
+    {
+      "id": "institution-entry",
+      "scale": "system",
+      "title": "Institution signatures",
+      "status": "existing",
+      "source": "code/rust/wdp/institution.rs",
+      "note": "sig_eq(0,0)=true and sig_eq(0,1)=false on the supplied two-point institution."
+    },
+    {
+      "id": "finite-qm-contract",
+      "scale": "system",
+      "title": "FiniteQmContractV1 smoke fixture",
+      "status": "existing",
+      "source": "code/rust/wdp/coda/q/finite_qm_types.rs",
+      "note": "Smoke hash matched the pinned SHA-256. Not a MUB(6) classification."
+    },
+    {
+      "id": "lean-swarm-contract",
+      "scale": "system",
+      "title": "SwarmClaimLedgerContract",
+      "status": "existing",
+      "source": "fm/lean/AnomalonCosmos/WitnessedDifference/SwarmClaimLedgerContract.lean",
+      "note": "Source reference. Lake was not run."
+    },
+    {
+      "id": "lean-adoption-gate",
+      "scale": "system",
+      "title": "SelfUpdateAdoptionGate",
+      "status": "existing",
+      "source": "fm/lean/AnomalonCosmos/WitnessedDifference/SelfUpdateAdoptionGate.lean",
+      "note": "Source reference. Lake was not run."
+    },
+    {
+      "id": "lggr-composition",
+      "scale": "system",
+      "title": "LGGR composition_case",
+      "status": "existing",
+      "source": "code/rust/lggr/finite_cases.rs",
+      "note": "singles [true, true], global false, evaluator_defect -1. An implementation join, not a mathematical derivation."
+    }
+  ],
+  "links": [
+    {
+      "source": "ANA-000",
+      "target": "ANA-001",
+      "kind": "transport",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "atlas/papers/000_anomalon_cosmos/README.md:113-115",
+      "note": "The reading path transports the same (x, y) pair. Directory order is not a derivation."
+    },
+    {
+      "source": "ANA-001",
+      "target": "ANA-002",
+      "kind": "transport",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "atlas/papers/000_anomalon_cosmos/README.md:115-116",
+      "note": ""
+    },
+    {
+      "source": "ANA-002",
+      "target": "ANA-003",
+      "kind": "transport",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "atlas/papers/000_anomalon_cosmos/README.md:116-117",
+      "note": ""
+    },
+    {
+      "source": "ANA-003",
+      "target": "ANA-004",
+      "kind": "transport",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "atlas/papers/000_anomalon_cosmos/README.md:117-118",
+      "note": ""
+    },
+    {
+      "source": "ANA-004",
+      "target": "ANA-005",
+      "kind": "transport",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "atlas/papers/000_anomalon_cosmos/README.md:118-119",
+      "note": ""
+    },
+    {
+      "source": "ANA-005",
+      "target": "ANA-006",
+      "kind": "transport",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "atlas/papers/000_anomalon_cosmos/README.md:119-120",
+      "note": ""
+    },
+    {
+      "source": "OWE-05",
+      "target": "unique-fibers",
+      "kind": "supplied_terms",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "atlas/papers/000_anomalon_cosmos/README.md:19",
+      "note": "The external license that would supply the carrier and UniqueFibers from raw bytes is open."
+    },
+    {
+      "source": "ANA-000",
+      "target": "OWE-05",
+      "kind": "derivation",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "atlas/papers/000_anomalon_cosmos/README.md:155",
+      "note": "Conditional bridge only. beginningBill follows from supplied Licensed terms. The license itself is not derived."
+    },
+    {
+      "source": "TFQ-0520",
+      "target": "ANA-001",
+      "kind": "counterexample",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "atlas/papers/000_anomalon_cosmos/README.md:157",
+      "note": "snPi0 0 = 0 != 1 = snPi0 1, as recorded in the README."
+    },
+    {
+      "source": "MSS-2",
+      "target": "ANA-001",
+      "kind": "counterexample",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "atlas/papers/000_anomalon_cosmos/README.md:158",
+      "note": ""
+    },
+    {
+      "source": "ANA-003",
+      "target": "DER-52",
+      "kind": "formalization",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "atlas/papers/000_anomalon_cosmos/CLAIM_LEDGER.md AC-03-01",
+      "note": ""
+    },
+    {
+      "source": "DER-52",
+      "target": "rust-wdp",
+      "kind": "implementation",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "atlas/papers/000_anomalon_cosmos/CLAIM_LEDGER.md AC-03-01 Rust column",
+      "note": ""
+    },
+    {
+      "source": "layer8",
+      "target": "rust-wdp",
+      "kind": "implementation",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "atlas/papers/000_anomalon_cosmos/CLAIM_LEDGER.md AC-04-10",
+      "note": ""
+    },
+    {
+      "source": "ddc-alphabet",
+      "target": "ddc-f2-contract",
+      "kind": "checking",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "code/rust/wdp/ddc/agent_contract.rs:1-22",
+      "note": "The contract checks an F2 packet. It does not check every letter of DdcOp."
+    },
+    {
+      "source": "taxonomy-summary",
+      "target": "dag-estate",
+      "kind": "composition",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "dag/taxonomy/summary.json canonical_nodes 4802 equals derivation_dag nodes length 4802",
+      "note": "Same count. This is a comparison of two records, not a proof that every node was reread."
+    },
+    {
+      "source": "spine-rungs",
+      "target": "taxonomy-summary",
+      "kind": "counterexample",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "dag/codex_spine.json has 3401 assignments; taxonomy canonical_nodes is 4802",
+      "note": "The generated spine assignment count is not the taxonomy node count."
+    },
+    {
+      "source": "ledger-scope",
+      "target": "ANA-006",
+      "kind": "historical_provenance",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "CLAIM_LEDGER.md:3 versus README.md:5",
+      "note": "Both statements are in this revision. The ledger's older scope is not overwritten by the README."
+    },
+    {
+      "source": "inventory-pin",
+      "target": "cosmos",
+      "kind": "historical_provenance",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "ESTATE_INVENTORY.md:10-14",
+      "note": "Inventory baseline 0f84e121 is not HEAD 8719c7fd."
+    },
+    {
+      "source": "companion-swarm",
+      "target": "ANA-006",
+      "kind": "proposed_connection",
+      "status": "proposed",
+      "citation_is_derivation": false,
+      "evidence": "README.md:141-146",
+      "note": "The README calls experiments/anomalon a companion track. That citation is not a derivation into ANA-006."
+    },
+    {
+      "source": "mub-runner",
+      "target": "rust-wdp",
+      "kind": "proposed_connection",
+      "status": "proposed",
+      "citation_is_derivation": false,
+      "evidence": "run_swarm.py:17-31",
+      "note": "The MUB runner is not the engine_wdp assembly and is not the Gemini / free-OpenRouter / Fugu Max mix."
+    },
+    {
+      "source": "intake-swarm",
+      "target": "dag-estate",
+      "kind": "proposed_connection",
+      "status": "proposed",
+      "citation_is_derivation": false,
+      "evidence": "this intake",
+      "note": "Provider readings are evidence. They are not inserted as DAG nodes."
+    },
+    {
+      "source": "twin-crates",
+      "target": "rust-wdp",
+      "kind": "composition",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "ESTATE_INVENTORY.md:85-88",
+      "note": "Both crates stay live because their Event types are nominally distinct."
+    },
+    {
+      "source": "xy-pair",
+      "target": "layer8",
+      "kind": "transport",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "README.md:137 and CLAIM_LEDGER.md section 2 row 5",
+      "note": ""
+    },
+    {
+      "source": "mark-bytes",
+      "target": "OWE-05",
+      "kind": "supplied_terms",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "owe_05 README.md:9 and cosmos README.md:17",
+      "note": ""
+    },
+    {
+      "source": "nilpotence",
+      "target": "layer8",
+      "kind": "formalization",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "CLAIM_LEDGER.md AC-03-02 and AC-04-10",
+      "note": ""
+    },
+    {
+      "source": "f2-refusal",
+      "target": "ddc-f2-contract",
+      "kind": "checking",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "agent_contract.rs:236",
+      "note": ""
+    },
+    {
+      "source": "count-split",
+      "target": "spine-rungs",
+      "kind": "checking",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "parsed JSON counts at this revision",
+      "note": ""
+    },
+    {
+      "source": "active-ops",
+      "target": "ddc-alphabet",
+      "kind": "implementation",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "agent_contract.rs:17 versus ddc_op.rs:77",
+      "note": "E,R,I,M,T are active in the contract. C, Lambda, and D remain in the alphabet."
+    },
+    {
+      "source": "GEN-WDP-O01",
+      "target": "ANA-004",
+      "kind": "derivation",
+      "status": "proposed",
+      "citation_is_derivation": false,
+      "evidence": "README.md:163",
+      "note": "The obligations are open. A derivation that closed them is not in the packet."
+    },
+    {
+      "source": "ANA-006",
+      "target": "companion-swarm",
+      "kind": "historical_provenance",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "evidence": "README.md:32 and README.md:141",
+      "note": "Institutional and cognitive material is in ANA-006. The Moscow swarm is a separate cited tree."
+    },
+    {
+      "source": "nilpotence",
+      "target": "rust-wdp",
+      "kind": "derivation",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "label": "mathematical derivation",
+      "evidence": "The stated finite relation d1*d0=0. The assembly driver does not add a derivation.",
+      "note": "mathematical derivation"
+    },
+    {
+      "source": "cosmos-assembly",
+      "target": "xy-pair",
+      "kind": "implementation",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "label": "implementation",
+      "evidence": "edges [0,0,0] for both, anchors 0 and 1, Decision::Collision report forgotten.",
+      "note": "implementation"
+    },
+    {
+      "source": "cosmos-assembly",
+      "target": "lggr-composition",
+      "kind": "implementation",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "label": "implementation",
+      "evidence": "composition_case from the same bin. Not a mathematical derivation.",
+      "note": "implementation"
+    },
+    {
+      "source": "cosmos-assembly",
+      "target": "finite-qm-contract",
+      "kind": "historical_provenance",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "label": "source reference",
+      "evidence": "FiniteQmContractV1 smoke hash matched. MUB classification not minted.",
+      "note": "source reference"
+    },
+    {
+      "source": "cosmos-assembly",
+      "target": "lean-swarm-contract",
+      "kind": "historical_provenance",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "label": "source reference",
+      "evidence": "Cited by the bin. Not executed.",
+      "note": "source reference"
+    },
+    {
+      "source": "cosmos-assembly",
+      "target": "lean-adoption-gate",
+      "kind": "historical_provenance",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "label": "source reference",
+      "evidence": "Cited by the bin. Not executed.",
+      "note": "source reference"
+    },
+    {
+      "source": "cosmos-assembly",
+      "target": "actor-contract",
+      "kind": "checking",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "label": "implementation",
+      "evidence": "F2 packet accepted. Letter C refused as outside E/R/I/M/T.",
+      "note": "implementation"
+    },
+    {
+      "source": "cosmos-assembly",
+      "target": "institution-entry",
+      "kind": "checking",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "label": "implementation",
+      "evidence": "Institution::sig_eq on carrier {0,1}.",
+      "note": "implementation"
+    },
+    {
+      "source": "cosmos-assembly",
+      "target": "companion-swarm",
+      "kind": "historical_provenance",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "label": "source reference",
+      "evidence": "experiments/anomalon/swarm/README.md. Swarm kernel letter E has authority None.",
+      "note": "source reference"
+    },
+    {
+      "source": "cosmos-assembly",
+      "target": "mub-runner",
+      "kind": "historical_provenance",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "label": "source reference",
+      "evidence": "006_mub request and receipt machinery cited. Provider mix not added to the runner.",
+      "note": "source reference"
+    },
+    {
+      "source": "cosmos-assembly",
+      "target": "OWE-05",
+      "kind": "proposed_connection",
+      "status": "proposed",
+      "citation_is_derivation": false,
+      "label": "open bridge",
+      "evidence": "The run prints OWE-05=OPEN. The external license is not discharged.",
+      "note": "open bridge"
+    },
+    {
+      "source": "cosmos-assembly",
+      "target": "layer8",
+      "kind": "checking",
+      "status": "existing",
+      "citation_is_derivation": false,
+      "label": "implementation",
+      "evidence": "RouteClosedResidual without a grant. RouteRefused EXTERNAL_GRANT_VERIFIER_UNAVAILABLE with a grant. Token none.",
+      "note": "implementation"
+    }
+  ],
+  "open_edges": [
+    {
+      "id": "OWE-05-license",
+      "status": "open",
+      "why": "Raw <> does not supply (X, report, UniqueFibers). The conditional bridge stays.",
+      "source": "atlas/papers/000_anomalon_cosmos/README.md:155"
+    },
+    {
+      "id": "GEN-WDP-O01-O05",
+      "status": "open",
+      "why": "Layer8Fda refuses an unverified external grant. Programme obligations stay open.",
+      "source": "atlas/papers/000_anomalon_cosmos/README.md:163"
+    },
+    {
+      "id": "ledger-versus-readme-scope",
+      "status": "open",
+      "why": "CLAIM_LEDGER.md says the spine stops at ANA-004. README.md includes ANA-005 and ANA-006.",
+      "source": "CLAIM_LEDGER.md:3 and README.md:5"
+    },
+    {
+      "id": "spine-versus-dag-count",
+      "status": "open",
+      "why": "codex_spine assignments are 3401. derivation_dag nodes and taxonomy canonical_nodes are 4802.",
+      "source": "dag/codex_spine.json and dag/taxonomy/summary.json"
+    },
+    {
+      "id": "ddc-beyond-f2",
+      "status": "open",
+      "why": "The agent contract refuses a non-F2 coefficient ring and does not license carrier-changing lifts.",
+      "source": "code/rust/wdp/ddc/agent_contract.rs:1-6"
+    },
+    {
+      "id": "mub-provider-mix",
+      "status": "open",
+      "why": "run_swarm.py has no Gemini seat, no fugu-max seat, and no written price. experiments/anomalon/README.md:32 is a different opposition-panel sentence.",
+      "source": "run_swarm.py:17-31"
+    },
+    {
+      "id": "lake-lib-not-package",
+      "status": "open",
+      "why": "AnomalonCosmos is a [[lean_lib]] of package Eschaton and of package omega_codex. It is not a Lake package and it is not a default target of Eschaton.",
+      "source": "fm/lean/lakefile.toml:1-3 and :637-639; lakefile.toml:1737-1740"
+    },
+    {
+      "id": "diag-form-boundary",
+      "status": "open",
+      "why": "ANA-004 README says reconstruction_certificate accepts diag(1, -1). The live guard comment says non-Toeplitz diag(1, -1) is rejected with NotIsometric. Neither sentence was executed.",
+      "source": "ANA-004-WDP/README.md:263-269 and code/rust/wdp/tests/reconstruction_certificate_guard.rs:4-9"
+    },
+    {
+      "id": "lggr-omega-epk-absent",
+      "status": "open",
+      "why": "ANA-005 README names omega_epk at a path that is not in this worktree. code/rust/lggr package lggr_derivations is the tree on disk. Volume counts I-VII, six directories, and I-VIII are not reconciled.",
+      "source": "ANA-005-LGGR/README.md:41-44 and :75; atlas README.md:94 and :119"
+    }
+  ],
+  "citation_rule": "A citation is not a derivation. citation_is_derivation is false on every link in this map.",
+  "intake_swarm": {
+    "status": "intake_evidence",
+    "inserted_into_derivation_dag": false,
+    "workers": [
+      "w1-gemini",
+      "w2-hydrogen",
+      "w3-nvidia-nemotron",
+      "w4-openrouter-nemotron-free",
+      "w5-fugu-max",
+      "w6-fugu-ultra-v2",
+      "w7-lean-rust-reader",
+      "w8-interface-reader"
+    ]
+  },
+  "estate_swarm_roles": {
+    "sources": [
+      "experiments/anomalon/README.md",
+      "experiments/anomalon/swarm/README.md"
+    ],
+    "workers": "proposed_not_stated",
+    "observations": "proposed_not_stated",
+    "memory": "proposed_not_stated",
+    "prompts": "proposed_not_stated",
+    "routing": "proposed_not_stated",
+    "evaluators": "proposed_not_stated",
+    "claim_handling": "existing",
+    "claim_handling_span": "experiments/anomalon/swarm/README.md:7 and :12",
+    "institutions": "not_stated_as_swarm_contents",
+    "institutions_note": "ANA-006 holds institutional warrant. experiments/anomalon/README.md:82 marks experiments/pfp/institutions ABSENT_ON_DISK.",
+    "self_updates": "phrase_not_used",
+    "self_updates_note": "swarm/README.md:18 and :20 state a small recursive update with stasis and recursive improvement."
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "gemini": {
+    "model": "gemini-3.5-flash-lite",
+    "http_status": 200,
+    "response_id": "t9kXa6L4CNru5NoPs6LQ4Qc"
+  },
+  "openrouter_free": {
+    "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+    "http_status": 200,
+    "response_id": "gen-1796725203-A36sEE5y0edeDba2ukaM"
+  },
+  "fugu_max": {
+    "model": "fugu-max",
+    "http_status": 200,
+    "response_id": "resp-2fd0f8f13f5f"
+  },
+  "fugu_ultra": {
+    "model": "fugu-ultra-v2.0",
+    "http_status": 0,
+    "response_id": "",
+    "max_output_tokens": 4096,
+    "prior": "32768_and_16384_read_timeout"
+  }
+}

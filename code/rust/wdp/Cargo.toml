@@ -20,6 +20,7 @@ engine_types = { path = "../core/types" }
 engine_certifiers = { path = "../core/certifiers" }
 nalgebra = "0.33"
 engine_epk = { package = "lggr_evaluation", path = "../lggr/evaluation" }
+lggr_derivations = { path = "../lggr" }
 engine_measurement = { path = "../core/measurement" }
 num-bigint = { version = "0.4", features = ["serde"] }
 num-rational = { version = "0.4", features = ["serde"] }
@@ -150,3 +151,7 @@ path = "bin/wdp_guarded_history.rs"
 [[bin]]
 name = "wdp_guarded_search"
 path = "bin/wdp_guarded_search.rs"
+
+[[bin]]
+name = "cosmos_assembly"
+path = "bin/cosmos_assembly.rs"

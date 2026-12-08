@@ -1,0 +1,285 @@
+{
+  "calls": [
+    {
+      "worker_id": "w1-gemini",
+      "provider": "gemini",
+      "model": "gemini-3.5-flash-lite",
+      "requested_max_tokens_initial": 32768,
+      "accepted_max_tokens": 32768,
+      "attempts": [
+        {
+          "requested_max_tokens": 32768,
+          "http_status": 404,
+          "rejected": false,
+          "error_excerpt": "{\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-pro is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",\n    \"status\": \"NOT_FOUND\"\n  }\n}\n",
+          "model": "gemini-2.5-pro"
+        },
+        {
+          "requested_max_tokens": 32768,
+          "http_status": 503,
+          "rejected": false,
+          "error_excerpt": "{\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+          "model": "gemini-3.8-flash"
+        },
+        {
+          "requested_max_tokens": 32768,
+          "http_status": 404,
+          "rejected": false,
+          "error_excerpt": "{\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).\",\n    \"status\": \"NOT_FOUND\"\n  }\n}\n",
+          "model": "gemini-2.5-flash"
+        },
+        {
+          "requested_max_tokens": 32768,
+          "http_status": 429,
+          "rejected": true,
+          "error_excerpt": "{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-3.1-pro, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-3.1-pro, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google",
+          "model": "gemini-pro-latest"
+        },
+        {
+          "requested_max_tokens": 16384,
+          "http_status": 429,
+          "rejected": true,
+          "error_excerpt": "{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-3.1-pro, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-3.1-pro, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google",
+          "model": "gemini-pro-latest"
+        },
+        {
+          "requested_max_tokens": 8192,
+          "http_status": 429,
+          "rejected": true,
+          "error_excerpt": "{\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_input_token_count, limit: 0, model: gemini-3.1-pro, description: Generate content input tokens per minute limit exceeded on Free Tier. See https://aistudio.google.com/docs/rate-limits.\\n* Quota exceeded for metric: generativelanguage.googleapis.com/generate_content_free_tier_requests, limit: 0, model: gemini-3.1-pro, description: Generate content requests per minute limit exceeded on Free Tier. See https://aistudio.google",
+          "model": "gemini-pro-latest"
+        },
+        {
+          "requested_max_tokens": 32768,
+          "http_status": 200,
+          "rejected": false,
+          "error_excerpt": null,
+          "model": "gemini-3.5-flash-lite"
+        }
+      ],
+      "prompt_sha256": "6061163fe45ead305bc713ac9b58d924512a1d370bcea33d3c30095be07edeb4",
+      "http_status": 200,
+      "response_id": "uM4Xa8jXMtOfytMP6NSVgAI",
+      "response_identity": "uM4Xa8jXMtOfytMP6NSVgAI",
+      "response_sha256": "6aeab0d2cb7ea77427d3e98b157f83c6f36a62d59723e1efa5f0eb3d1a6e3418",
+      "response_chars": 573,
+      "started_utc": "2026-12-08T09:32:40.647587+00:00",
+      "finished_utc": "2026-12-08T09:32:48.764150+00:00",
+      "usage": {
+        "promptTokenCount": 1068,
+        "candidatesTokenCount": 175,
+        "totalTokenCount": 1243,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1068
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "output_excerpt": "```json\n{\n  \"distinctions\": [\n    \"formal distinction\",\n    \"structural obstruction\",\n    \"operational specification\",\n    \"performed witnessing\"\n  ],\n  \"crosswalk\n\": {\n    \"before admission and demand\": \"NOT IN PACKET\"\n  },\n  \"claims\": [\n    {\n      \"Statement\": \"Four layers stay separate in the Cosmos README\",\n      \"Holds On\": \"Terms, holds_on, supplies_terms\",\n      \"Discharges / Extends\": \"NOT IN PACKET\",\n      \"Counterexamples / Excluded Scope\": \"NOT IN PACKET\",\n      \"Lean / Rust / Receipt Pointers\": \"atlas/papers/000_anomalon_cosmos/README.md\"\n    }\n  ]\n}\n```",
+      "model_note": "gemini-2.5-pro and gemini-2.5-flash returned HTTP 404 for new users. gemini-3.8-flash returned HTTP 503 high demand. gemini-pro-latest returned HTTP 429 at 32768, 16384, and 8192. This attempt uses gemini-3.5-flash-lite, named by the gemini-2.5-flash 404. Hydrogen stayed gemini-4-hydrogen. No other seat was called again."
+    },
+    {
+      "worker_id": "w2-hydrogen",
+      "provider": "gemini",
+      "model": "gemini-4-hydrogen",
+      "requested_max_tokens_initial": 32768,
+      "accepted_max_tokens": 32768,
+      "attempts": [
+        {
+          "requested_max_tokens": 32768,
+          "http_status": 200,
+          "rejected": false,
+          "error_excerpt": null
+        }
+      ],
+      "prompt_sha256": "2a29f53daf8e1cf197e24af4f1e8c69a72f2dc101c820b947fde3a5e1ee66634",
+      "http_status": 200,
+      "response_id": "qcsXa9OEEfn8wbUP1dmlOA",
+      "response_identity": "qcsXa9OEEfn8wbUP1dmlOA",
+      "response_sha256": "0dbda6ed1e190bece31d190db0cdb0cc1f47e0e1507c7176e438268f41e9073f",
+      "response_chars": 3112,
+      "started_utc": "2026-12-08T09:19:36.722286+00:00",
+      "finished_utc": "2026-12-08T09:20:09.505395+00:00",
+      "usage": {
+        "promptTokenCount": 1110,
+        "candidatesTokenCount": 1047,
+        "totalTokenCount": 11361,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1110
+          }
+        ],
+        "candidatesTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1047
+          }
+        ],
+        "thoughtsTokenCount": 9204,
+        "serviceTier": "standard"
+      },
+      "output_excerpt": "```json\n{\n  \"verdicts\": [\n    {\n      \"item\": \"estate inventory may be partial or sampled\",\n      \"status\": \"corrected\",\n      \"count_or_quote\": \"ESTATE_INVENTORY.md says its baseline was measured at 0f84e12180488bcec74f097e903b8b11d2851739, not at 8719c7fd. Its base counts are atlas 3617, dag/derivations 11412, fm/lean/AnomalonCosmos 698, code/rust/wdp 416, and it states a later post-merge atlas figure of 5720. At pinned revision 8719c7fdefbd94d23939c9a26d1910395d2e36c8, git ls-files counts are atlas/papers/000_anomalon_cosmos 5720, dag/derivations 11416, fm/lean/AnomalonCosmos 706, code/rust/wdp 419, total 18261 paths, 17047 distinct git blobs.\"\n    },\n    {\n      \"item\": \"taxonomy summary and generated spine counts may differ\",\n      \"status\": \"verified\",\n      \"count_or_quote\": \"dag/taxonomy/summary.json canonical_nodes is 4802 and canonical_edges is 11231; dag/derivation_dag.json nodes length 4802 and edges length 11231; dag/codex_spine.json has 7 rungs, 7 bands, and 3401 assignment keys (with dag/derivations git ls-files count 11416).\"\n    },\n    {\n      \"item\": \"some paths predate the latest consolidation\",\n      \"status\": \"NOT IN PACKET\",\n      \"count_or_quote\": \"NOT IN PACKET\"\n    },\n    {\n      \"item\": \"OWE-05 may still be open\",\n      \"status\": \"verified\",\n      \"count_or_quote\": \"OWE-05 is explicitly OPEN: the external license that would supply (X, report, UniqueFibers) from raw bytes <> is not discharged.\"\n    },\n    {\n      \"item\": \"the DDC agent contract may check only a particular F2 case\",\n      \"status\": \"verified\",\n      \"count_or_quote\": \"code/rust/wdp/ddc/agent_contract.rs lines 1-6 say the verifier checks packet bytes, the F2 cochain identity, operation laws, defects, and the terminal state, and that carrier-changing operations route to OracleNeeded. ACTIVE_OPERATIONS is E, R, I, M, T. coefficient_ring other than F2 is refused. (code/rust/core/types/ddc_op.rs defines DdcOp letters E, R, C, I, Lambda, D, M, T and says AuthorityEffect is None.)\"\n"
+    },
+    {
+      "worker_id": "w3-nvidia-nemotron",
+      "provider": "nvidia",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "requested_max_tokens_initial": 32768,
+      "accepted_max_tokens": 32768,
+      "attempts": [
+        {
+          "requested_max_tokens": 32768,
+          "http_status": 200,
+          "rejected": false,
+          "error_excerpt": null
+        }
+      ],
+      "prompt_sha256": "a86a06f74b424d356ffd05c868b2235bd51c871fc48204d2d4ffde8fe3e95a96",
+      "http_status": 200,
+      "response_id": "chatcmpl-cfcd714a-8d64-4e6c-b501-d1afc802fc39",
+      "response_identity": "chatcmpl-cfcd714a-8d64-4e6c-b501-d1afc802fc39",
+      "response_sha256": "62df1768155699905bf9fc25b6185f1842ca9715d66ad5d80173f89a451f8c16",
+      "response_chars": 5869,
+      "started_utc": "2026-12-08T09:19:36.735543+00:00",
+      "finished_utc": "2026-12-08T09:20:45.380684+00:00",
+      "usage": {
+        "prompt_tokens": 1048,
+        "completion_tokens": 4282,
+        "total_tokens": 5330,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 2250
+        }
+      },
+      "output_excerpt": "{\n  \"reuse\": {\n    \"cargo\": {\n      \"package\": \"engine_wdp\",\n      \"autobins\": false,\n      \"autoexamples\": false,\n      \"autotests\": false,\n      \"lib_path\": \"lib.rs\",\n      \"explicit_bin_and_example_targets\": true\n    },\n    \"ddc_contract\": {\n      \"coefficient_ring\": \"F2_only\",\n      \"active_operations\": [\"E\", \"R\", \"I\", \"M\", \"T\"],\n      \"ddc_op_alphabet\": [\"E\", \"R\", \"C\", \"I\", \"Lambda\", \"D\", \"M\", \"T\"],\n      \"authority_effect\": \"None\",\n      \"carrier_changing_routes_to\": \"OracleNeeded\",\n      \"verifier_checks\": [\"packet_bytes\", \"F2_cochain_identity\", \"operation_laws\", \"defects\", \"terminal_state\"]\n    },\n    \"spine\": {\n      \"rungs\": [\"ANA-000-PREGEN\", \"ANA-001\", \"ANA-002\", \"ANA-003\", \"ANA-004\", \"ANA-005\", \"ANA-006-COGOPS\"],\n      \"codex_spine_schema\": \"omega_codex.codex_spine/1\",\n      \"bands\": 7,\n      \"assignment_keys\": 3401\n    },\n    \"dag\": {\n      \"derivation_dag_nodes\": 4802,\n      \"derivation_dag_edges\": 11231,\n      \"taxonomy_canonical_nodes\": 4802,\n      \"taxonomy_canonical_edges\": 11231\n    },\n    \"lean\": {\n      \"path\": \"fm/lean/AnomalonCosmos\",\n      \"file_count_at_pinned\": 706\n    },\n    \"twin_crates\": [\"ooutwire_primitives\", \"wire_primitives\"],\n    \"swarm_seats\": [\"astra (OpenAI)\", \"fugu (api.sakana.ai, fugu-ultra-v2.0)\", \"groq\", \"deepseek (openrouter)\", \"sonnet_router (openrouter, anthropic/claude-sonnet-5.5)\", \"sonnet (Anthropic)\", \"kimi (NVIDIA)\", \"nemotron (NVIDIA, nvidia/nemotron-3-ultra-55b-a55b)\"]\n  },\n  \"obstruction\": {\n    \"OWE-05\": \"OPEN: external license supplying (X, report, UniqueFibers) from raw bytes <> not discharged\",\n    \"TFQ-0520\": \"REFUTED\",\n    \"MSS-2\": \"REFUTED (MSS-2 = S(2))\",\n    \"Layer8Fda\": \"OPEN\",\n    \"GEN-WDP-O01_through_O05\": \"OPEN\",\n    \"experiments_anomalon\": \"companion swarm track outside paper tree\"\n  },\n  \"interfaces\": {\n    \"code/rust/wdp/Cargo.toml\": \"engine_wdp crate manifest with explicit bin/example targets, autotests=false\",\n    \"code/rust/wdp/lib.rs\": \"library entry point (path from Cargo.toml)\",\n    \"code/rus"
+    },
+    {
+      "worker_id": "w4-openrouter-nemotron-free",
+      "provider": "openrouter",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "requested_max_tokens_initial": 32768,
+      "accepted_max_tokens": 32768,
+      "attempts": [
+        {
+          "requested_max_tokens": 32768,
+          "http_status": 200,
+          "rejected": false,
+          "error_excerpt": null
+        }
+      ],
+      "prompt_sha256": "14e6d5583442cf3dab46528fc297ab07a67e24a6cbc6021c9d6e6249b4ed963a",
+      "http_status": 200,
+      "response_id": "gen-1796721577-HPFi9oIWlTHfp3dooeUW",
+      "response_identity": "gen-1796721577-HPFi9oIWlTHfp3dooeUW",
+      "response_sha256": "79043668d0f7f5c89ae0b2e5bf5c1483367dfb532934ad9c921d42c5932de065",
+      "response_chars": 16673,
+      "started_utc": "2026-12-08T09:19:36.750686+00:00",
+      "finished_utc": "2026-12-08T09:20:53.908826+00:00",
+      "usage": {
+        "prompt_tokens": 1080,
+        "completion_tokens": 5783,
+        "total_tokens": 6863,
+        "cost": 0,
+        "is_byok": false,
+        "prompt_tokens_details": {
+          "cached_tokens": 0,
+          "cache_write_tokens": 0,
+          "audio_tokens": 0,
+          "video_tokens": 0
+        },
+        "cost_details": {
+          "upstream_inference_cost": 0,
+          "upstream_inference_prompt_cost": 0,
+          "upstream_inference_completions_cost": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 381,
+          "image_tokens": 0,
+          "audio_tokens": 0
+        }
+      },
+      "output_excerpt": "{\n  \"nodes\": [\n    {\n      \"id\": \"rev-8719c7f\",\n      \"label\": \"git revision 8719c7fdefbd94d23939c9a26d1910395d2e36c8\",\n      \"scale\": \"galactic\"\n    },\n    {\n      \"id\": \"anomalon-cosmos\",\n      \"label\": \"AnomalonCosmos project\",\n      \"scale\": \"galactic\"\n    },\n    {\n      \"id\": \"atlas-papers\",\n      \"label\": \"atlas/papers (5720 paths)\",\n      \"scale\": \"constellation\"\n    },\n    {\n      \"id\": \"dag-derivations\",\n      \"label\": \"dag/derivations (11416 paths)\",\n      \"scale\": \"constellation\"\n    },\n    {\n      \"id\": \"fm-lean-anomalon\",\n      \"label\": \"fm/lean/AnomalonCosmos (706 paths)\",\n      \"scale\": \"constellation\"\n    },\n    {\n      \"id\": \"code-rust-wdp\",\n      \"label\": \"code/rust/wdp (419 paths)\",\n      \"scale\": \"constellation\"\n    },\n    {\n      \"id\": \"spine-ana000-ana006\",\n      \"label\": \"Spine ANA-000-PREGEN through ANA-006-COGOPS\",\n      \"scale\": \"system\"\n    },\n    {\n      \"id\": \"owe-05\",\n      \"label\": \"OWE-05 (OPEN: external license for (X, report, UniqueFibers))\",\n      \"scale\": \"system\"\n    },\n    {\n      \"id\": \"tfq-0520\",\n      \"label\": \"TFQ-0520 (REFUTED)\",\n      \"scale\": \"system\"\n    },\n    {\n      \"id\": \"mss-2\",\n      \"label\": \"MSS-2 = S(2) (REFUTED)\",\n      \"scale\": \"system\"\n    },\n    {\n      \"id\": \"layer8fda\",\n      \"label\": \"Layer8Fda (OPEN)\",\n      \"scale\": \"system\"\n    },\n    {\n      \"id\": \"gen-wdp-o01-o05\",\n      \"label\": \"GEN-WDP-O01..O05 (OPEN)\",\n      \"scale\": \"system\"\n    },\n    {\n      \"id\": \"experiments-anomalon\",\n      \"label\": \"experiments/anomalon (companion swarm track)\",\n      \"scale\": \"system\"\n    },\n    {\n      \"id\": \"readme-000\",\n      \"label\": \"atlas/papers/000_anomalon_cosmos/README.md\",\n      \"scale\": \"stellar\"\n    },\n    {\n      \"id\": \"estate-inventory\",\n      \"label\": \"ESTATE_INVENTORY.md (baseline 0f84e12)\",\n      \"scale\": \"stellar\"\n    },\n    {\n      \"id\": \"taxonomy-summary\",\n      \"label\": \"dag/taxonomy/summary.json (4802 nodes, 11231 edges)\",\n      \"scale\": \"stellar\"\n    },\n    {\n      \"id\": \"derivation-dag\",\n      \"lab"
+    },
+    {
+      "worker_id": "w5-fugu-max",
+      "provider": "sakana",
+      "model": "fugu-max",
+      "requested_max_tokens_initial": 32768,
+      "accepted_max_tokens": 32768,
+      "attempts": [
+        {
+          "requested_max_tokens": 32768,
+          "http_status": 200,
+          "rejected": false,
+          "error_excerpt": null
+        }
+      ],
+      "prompt_sha256": "b3e737a290375b917428c13e312257d39643d170db681b9c775ee17c2d40f2d4",
+      "http_status": 200,
+      "response_id": "resp-71554125fbd7",
+      "response_identity": "resp-71554125fbd7",
+      "response_sha256": "6dc1eec06c55c28a8b606c27089c86f412f25a69b1092c66cc76dc4bbeba5487",
+      "response_chars": 2522,
+      "started_utc": "2026-12-08T09:19:36.964087+00:00",
+      "finished_utc": "2026-12-08T09:20:04.169277+00:00",
+      "usage": {
+        "input_tokens": 1078,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "orchestration_input_cached_tokens": 0,
+          "orchestration_input_tokens": 0
+        },
+        "output_tokens": 4938,
+        "output_tokens_details": {
+          "orchestration_output_tokens": 0,
+          "reasoning_tokens": 4182
+        },
+        "total_tokens": 6016
+      },
+      "output_excerpt": "{\"claims\":[{\"Statement\":\"OWE-05 is explicitly OPEN: the external license that would supply (X, report, UniqueFibers) from raw bytes <> is not discharged.\",\"Holds On\":\"README spine claims: Terms, holds_on, supplies_terms; OWE-05 status in README table.\",\"Discharges / Extends\":\"NOT IN PACKET beyond the statement that the external license is not discharged.\",\"Counterexamples / Excluded Scope\":\"The raw-bytes <> to (X, report, UniqueFibers) licensing step is excluded from what is discharged.\",\"Lean / Rust / Receipt Pointers\":\"NOT IN PACKET; README is the only pointer.\",\"source\":\"atlas/papers/000_anomalon_cosmos/README.md at pinned revision 8719c7fdefbd94d23939c9a26d1910395d2e36c8\",\"remaining_join\":\"External license supplying (X, report, UniqueFibers) from raw bytes <>.\"},{\"Statement\":\"NOT IN PACKET: no shared (x, y) report pair is stated; OWE-05 instead names an undischarged external license supplying (X, report, UniqueFibers) from raw bytes <>.\",\"Holds On\":\"NOT IN PACKET for a shared (x, y) report pair; only the OWE-05 tuple is present.\",\"Discharges / Extends\":\"NOT IN PACKET.\",\"Counterexamples / Excluded Scope\":\"NOT IN PACKET.\",\"Lean / Rust / Receipt Pointers\":\"NOT IN PACKET.\",\"source\":\"Packet silence on (x, y); OWE-05 tuple only in atlas/papers/000_anomalon_cosmos/README.md at pinned revision 8719c7fdefbd94d23939c9a26d1910395d2e36c8\",\"remaining_join\":\"Provide evidence for the shared (x, y) report pair; otherwise only the OWE-05 external-license join remains.\"},{\"Statement\":\"MSS-2 = S(2) is REFUTED.\",\"Holds On\":\"README table at pinned revision.\",\"Discharges / Extends\":\"NOT IN PACKET; no dependency or discharge relation is stated.\",\"Counterexamples / Excluded Scope\":\"The packet states only REFUTED; no counterexample, proof, or excluded scope is supplied.\",\"Lean / Rust / Receipt Pointers\":\"NOT IN PACKET.\",\"source\":\"atlas/papers/000_anomalon_cosmos/README.md at pinned revision 8719c7fdefbd94d23939c9a26d1910395d2e36c8\",\"remaining_join\":\"Counterexample/proof and any Lean/Rus"
+    },
+    {
+      "worker_id": "w6-fugu-ultra-v2",
+      "provider": "sakana",
+      "model": "fugu-ultra-v2.0",
+      "requested_max_tokens_initial": 32768,
+      "accepted_max_tokens": 32768,
+      "attempts": [
+        {
+          "requested_max_tokens": 32768,
+          "http_status": 200,
+          "rejected": false,
+          "error_excerpt": null
+        }
+      ],
+      "prompt_sha256": "588fe177f708347d60df5da92a158d7f679ceb6254e35e866668d7919e3b1db9",
+      "http_status": 200,
+      "response_id": "resp-b57f73c05d0f",
+      "response_identity": "resp-b57f73c05d0f",
+      "response_sha256": "bd14068ba7ac8984177c47bec4fb799c55778a5e996530a5ae9fe85234bf2116",
+      "response_chars": 21465,
+      "started_utc": "2026-12-08T09:19:37.061029+00:00",
+      "finished_utc": "2026-12-08T09:29:33.741186+00:00",
+      "usage": {
+        "input_tokens": 1221,
+        "input_tokens_details": {
+          "cached_tokens": 0,
+          "orchestration_input_cached_tokens": 3129,
+          "orchestration_input_tokens": 43698
+        },
+        "output_tokens": 12142,
+        "output_tokens_details": {
+          "orchestration_output_tokens": 49535,
+          "reasoning_tokens": 7355
+        },
+        "total_tokens": 13363
+      },
+      "output_excerpt": "{\n  \"assembly_tasks\": [\n    {\n      \"id\": \"A1\",\n      \"order\": 1,\n      \"task\": \"Create a revision-qualified estate ledger.\",\n      \"components_to_reuse\": [\n        \"Pinned revision 8719c7fdefbd94d23939c9a26d1910395d2e36c8\",\n        \"ESTATE_INVENTORY.md\",\n        \"atlas/papers/000_anomalon_cosmos\",\n        \"dag/derivations\",\n        \"fm/lean/AnomalonCosmos\",\n        \"code/rust/wdp\"\n      ],\n      \"concrete_obstruction\": \"ESTATE_INVENTORY.md describes baseline revision 0f84e12180488bcec74f097e903b8b11d2851739, not the pinned revision. Mixing its counts with the pinned counts would create a false snapshot, and tracked paths are not the same measure as distinct git blobs.\",\n      \"smallest_useful_connection\": \"Keep separate, revision-labeled inventory rows. Record the pinned counts as 5720, 11416, 706, and 419 paths, totaling 18261 paths and 17047 distinct blobs. Retain the older counts only under their own baseline revision and treat the later atlas figure of 5720 as numeric corroboration for that root alone.\",\n      \"check\": [\n        \"The four pinned path counts sum to 18261.\",\n        \"The distinct-blob value is recorded separately as 17047.\",\n        \"The older counts 3617, 11412, 698, and 416 remain attributed only to revision 0f84e12180488bcec74f097e903b8b11d2851739.\",\n        \"No per-file change or ancestry claim is inferred from the aggregate counts.\"\n      ],\n      \"enables_next_cosmos_part\": \"Revision-safe intake for the formal-distinction estate and subsequent spine assembly.\",\n      \"not_in_packet\": [\n        \"NOT IN PACKET: the ancestry relationship between the two revisions.\",\n        \"NOT IN PACKET: the identities of added, removed, changed, or duplicate paths.\"\n      ]\n    },\n    {\n      \"id\": \"A2\",\n      \"order\": 2,\n      \"task\": \"Install a spine, layer, and claim-status register.\",\n      \"components_to_reuse\": [\n        \"atlas/papers/000_anomalon_cosmos/README.md\",\n        \"The revision-qualified estate ledger from A1\"\n      ],\n      \"concrete_obstru"
+    }
+  ]
+}
