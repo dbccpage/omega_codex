@@ -35,7 +35,11 @@ moscow_top_level_plans:
   - name: GROK_WOLAND_SWARM_CONSOLIDATION_PROMPT.md
     location: experiments/anomalon/GROK_WOLAND_SWARM_CONSOLIDATION_PROMPT.md
     category: delegated_swarm_prompt
-    summary: "Source-grounded execution prompt for Grok to inventory 789 files and 7 concepts across architecture_review, swarm, qm_reasoner, and myasi into one experiments/woland_swarm folder using two 10-subagent teams (Lean 4 v4.33.0, Python 3.12, winning paper, and losing-ideas register)."
+    summary: "Master consolidation prompt, 7 modular subprompts, and 4-track External API Dispatch Template for Grok / subagents / external API models covering Moscow, Woland, PFP, PCIV, Operads, EIS, CogOps, OEOS, LGGR, Gov/Ops, omega_engine_v0, 000_oepfp..009_oeops, architecture_review, swarm, qm_reasoner, myasi, swarm3_pilots, Genesis Controls, and 178 read-only reference files across 2,622 indexed non-cache files."
+  - name: MASTER_FILE_LIST.tsv
+    location: experiments/anomalon/MASTER_FILE_LIST.tsv
+    category: machine_readable_map
+    summary: "Complete TSV file list with SHA-256 hashes, byte counts, and file_kind classification for all 2,622 non-cache files across experiments/anomalon (including SELF_FILE), every directory/file referenced in GROK_WOLAND_SWARM_CONSOLIDATION_PROMPT.md, and 178 explicit read-only reference files."
   - name: DESIGN_FILE_MAP.yaml
     location: experiments/anomalon/DESIGN_FILE_MAP.yaml
     category: machine_readable_map
