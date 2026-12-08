@@ -1,0 +1,9 @@
+name = "wolandSwarm"
+version = "0.1.0"
+defaultTargets = ["WolandSwarmCore", "WolandSwarmMachine"]
+
+[[lean_lib]]
+name = "WolandSwarmCore"
+
+[[lean_lib]]
+name = "WolandSwarmMachine"

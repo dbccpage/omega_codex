@@ -1,0 +1,198 @@
+authority_effect: None
+authorized_by: None
+terms:
+  holds_on:
+    - experiments/woland_swarm/paper.md
+    - experiments/woland_swarm/lean4/WolandSwarmCore.lean
+    - experiments/woland_swarm/lean4/WolandSwarmMachine.lean
+    - experiments/woland_swarm/code/tests/test_woland_swarm.py
+    - experiments/woland_swarm/code/tests/test_adversarial_bypasses.py
+    - experiments/woland_swarm/verification_receipt.json
+  supplies_terms: one OPEN row per paper claim WS-01 through WS-12, each naming the theorem and test function opened for that sentence
+  master_file_list_note: experiments/anomalon/MASTER_FILE_LIST.tsv was opened at the header; a search for experiments/woland_swarm/ returned no row
+receipt:
+  path: experiments/woland_swarm/verification_receipt.json
+  lean_ok: true
+  pytest_ok: true
+  lean_exit_code: 0
+  pytest_exit_code: 0
+  pytest_passed: 28
+  sorry_present: false
+  custom_axiom_present: false
+  kernel_axioms_seen:
+    - propext
+    - Quot.sound
+  row_checked_allowed: false
+  reason: paper sentences are wider than the named pairs, so no row is checked even though lean_ok and pytest_ok are true
+paper_edited: false
+claims:
+  - id: WS-01
+    status: OPEN
+    paper: experiments/woland_swarm/paper.md
+    paper_line: 160
+    theorem: WolandSwarmMachine.passedLocally_does_not_force_joint_or_authorized
+    theorem_path: experiments/woland_swarm/lean4/WolandSwarmMachine.lean
+    theorem_lines: "136-140"
+    axioms: []
+    test: test_passed_locally_does_not_set_authorized
+    test_path: experiments/woland_swarm/code/tests/test_adversarial_bypasses.py
+    test_lines: "403-408"
+    holds_on: local-clear bit theorem and the Python local_clear_receipt test
+    supplies_terms: passedLocally true, holdsJointly false, and authorized false on localClearReceipt; the test adds authorized_by None and does not assert holdsJointly
+    downgrade: line 160 also covers core holds_on and the absence of a kernel-certified host step; lines 158 and 162 deny a lake run, a pytest run, and the test file
+  - id: WS-02
+    status: OPEN
+    paper: experiments/woland_swarm/paper.md
+    paper_line: 170
+    theorem: NONE_OPENED
+    theorem_path: ""
+    theorem_lines: ""
+    axioms: []
+    test: test_five_seat_blind_seal_hides_raw_text
+    test_path: experiments/woland_swarm/code/tests/test_woland_swarm.py
+    test_lines: "348-404"
+    holds_on: the five-seat seal test
+    supplies_terms: seal waits for both proposal outcomes; the sealed view omits the two raw texts; echoing construct raw text into critique raises RAW_TEXT_TO_INTEGRATE
+    downgrade: no opened theorem states the five seats; the test does not assert the seat-name tuple; design lines cited by the paper were not opened
+  - id: WS-03
+    status: OPEN
+    paper: experiments/woland_swarm/paper.md
+    paper_line: 180
+    theorem: NONE_OPENED
+    theorem_path: ""
+    theorem_lines: ""
+    axioms: []
+    test: NONE_OPENED
+    test_path: ""
+    test_lines: ""
+    holds_on: both Lean files and both test files, with no seven-stage theorem or test
+    supplies_terms: no pair
+    downgrade: the seven-stage identification and the refusal to merge other stage counts have no opened theorem and no opened test
+  - id: WS-04
+    status: OPEN
+    paper: experiments/woland_swarm/paper.md
+    paper_line: 190
+    theorem: NONE_OPENED
+    theorem_path: ""
+    theorem_lines: ""
+    axioms: []
+    test: test_eight_letter_tape_reaches_terminal_t
+    test_path: experiments/woland_swarm/code/tests/test_woland_swarm.py
+    test_lines: "211-299"
+    holds_on: the eight-letter tape test; move_four is a different statement and is not the named theorem
+    supplies_terms: CLOSED_TAPE is the eight names with Lambda; normalize_letter maps Lambda and the Greek letter to Lambda; the string CP raises closed_alphabet
+    downgrade: no theorem states the tape; the test does not quantify over every string outside the set and does not read a live motif
+  - id: WS-05
+    status: OPEN
+    paper: experiments/woland_swarm/paper.md
+    paper_line: 200
+    theorem: NONE_OPENED
+    theorem_path: ""
+    theorem_lines: ""
+    axioms: []
+    test: test_sandbox_returns_isolation_unavailable
+    test_path: experiments/woland_swarm/code/tests/test_woland_swarm.py
+    test_lines: "995-1021"
+    holds_on: the sandbox test; host_effect_is_none and runHost_effect were opened and speak about HostStep, not the Python seam
+    supplies_terms: sandbox_result returns IsolationUnavailable with command_executed false, isolation_applied false, and authorized_by None; offline_seam at cost 5 returns ISOLATION_UNAVAILABLE at PRE_DISPATCH_REFUSED
+    downgrade: the zero-math shell, the proposed crate names, and the Cargo name search are outside the test; the HostStep theorems are a different object
+  - id: WS-06
+    status: OPEN
+    paper: experiments/woland_swarm/paper.md
+    paper_line: 210
+    theorem: NONE_OPENED
+    theorem_path: ""
+    theorem_lines: ""
+    axioms: []
+    test: test_two_signal_collapse_does_not_take_both_signals_path
+    test_path: experiments/woland_swarm/code/tests/test_woland_swarm.py
+    test_lines: "582-614"
+    holds_on: the test assertion on controls[0].authority_effect; run_declared_controls lines 623-720 were opened because the test calls that function
+    supplies_terms: the test body states authority_effect None on controls[0]; the callee check requires collapsed id A and distinct order payloads or it raises
+    downgrade: quotient_factorization_iff is the report-fiber quotient, not the workflow quotient; the three strata and the open colour and float repairs are outside the test body
+  - id: WS-07
+    status: OPEN
+    paper: experiments/woland_swarm/paper.md
+    paper_line: 220
+    theorem: NONE_OPENED
+    theorem_path: ""
+    theorem_lines: ""
+    axioms: []
+    test: test_two_signal_collapse_does_not_take_both_signals_path
+    test_path: experiments/woland_swarm/code/tests/test_woland_swarm.py
+    test_lines: "582-614"
+    holds_on: that test and test_signal_two_alone_is_not_defensive_lockdown at test_adversarial_bypasses.py lines 337-361
+    supplies_terms: signal 2 alone with severity CRITICAL is TWO_SIGNAL_COLLAPSE and both_signals_path false; both signals at HIGH and observer HOST are QUARANTINED; both signals at LOW and observer HOST use DEFENSIVE_LOCKDOWN on the both-signals path only
+    downgrade: no theorem states the gate; LOSS-025 and the open live-path edit were not opened
+  - id: WS-08
+    status: OPEN
+    paper: experiments/woland_swarm/paper.md
+    paper_line: 230
+    theorem: NONE_OPENED
+    theorem_path: ""
+    theorem_lines: ""
+    axioms: []
+    test: test_genome_has_eight_fields_and_protected_span_refuses_overlap
+    test_path: experiments/woland_swarm/code/tests/test_woland_swarm.py
+    test_lines: "662-691"
+    holds_on: the genome test; a search of operad_eis_pciv.py found no UNMEASURED_CURVATURE
+    supplies_terms: PromptGenomeV1 has 8 fields, authority_effect None, birth_custody Wild, and a protected-span overlap raises PROTECTED_SPAN_MUTATION_REFUSED
+    downgrade: the witnessed causal edge, Fraction(0) precedent attenuation, and fail-closed curvature are outside the named test
+  - id: WS-09
+    status: OPEN
+    paper: experiments/woland_swarm/paper.md
+    paper_line: 240
+    theorem: WolandSwarmMachine.demandStep_eq
+    theorem_path: experiments/woland_swarm/lean4/WolandSwarmMachine.lean
+    theorem_lines: "62"
+    axioms: []
+    test: test_demand_step_uses_s_minus_d_plus_b
+    test_path: experiments/woland_swarm/code/tests/test_woland_swarm.py
+    test_lines: "148-188"
+    holds_on: demandStep_eq and s_next on one int triple and one Fraction triple
+    supplies_terms: demandStep s d b = s - d + b on Int; s_next(5, 2, 1) is int 4; s_next of Fraction(5, 2), Fraction(1, 2), Fraction(1, 2) is Fraction 5/2
+    downgrade: line 240 also states move routing, an xrx keep, local-clear authorized false, and runHost at AuthorityEffect.none; test_xrx_change_is_refused does not state the prior demand integer
+  - id: WS-10
+    status: OPEN
+    paper: experiments/woland_swarm/paper.md
+    paper_line: 250
+    theorem: NONE_OPENED
+    theorem_path: ""
+    theorem_lines: ""
+    axioms: []
+    test: test_three_state_ledger_refuses_outcome_unknown_refund
+    test_path: experiments/woland_swarm/code/tests/test_woland_swarm.py
+    test_lines: "459-539"
+    holds_on: that test and test_outcome_unknown_does_not_refund at test_adversarial_bypasses.py lines 304-335
+    supplies_terms: preflight spend is int 0 with model_calls 0; OutcomeUnknown refund raises OUTCOME_UNKNOWN_NO_REFUND and keeps the hold; settle stores int spend 12; authorized_by is None
+    downgrade: no theorem states the ledger; line 250 says OutcomeUnknown has no refund method, while the tests call refund and record the refusal
+  - id: WS-11
+    status: OPEN
+    paper: experiments/woland_swarm/paper.md
+    paper_line: 260
+    theorem: WolandSwarmCore.coordinate_sum_collision
+    theorem_path: experiments/woland_swarm/lean4/WolandSwarmCore.lean
+    theorem_lines: "98-101"
+    axioms: []
+    test: test_float_values_are_refused_on_canonical_paths
+    test_path: experiments/woland_swarm/code/tests/test_woland_swarm.py
+    test_lines: "760-794"
+    holds_on: the collision theorem and the float tests; lggr_defect_neg_one at Core lines 507-509 was opened and has no matching pytest assert
+    supplies_terms: coordSum of (0, 0) equals coordSum of (1, -1) and vectorZero differs; the float tests refuse float, NaN, and Inf on the channels they call
+    downgrade: one sentence joins the float refusals, the collision, and defect -1, then says no toolchain Receipt exists; the opened Receipt has lean_ok true and pytest_ok true, and neither half covers the other half
+  - id: WS-12
+    status: OPEN
+    paper: experiments/woland_swarm/paper.md
+    paper_line: 270
+    theorem: NONE_OPENED
+    theorem_path: ""
+    theorem_lines: ""
+    axioms: []
+    test: NONE_OPENED
+    test_path: ""
+    test_lines: ""
+    holds_on: both Lean files and both test files; LOSING_IDEAS.md was not opened
+    supplies_terms: no pair
+    downgrade: line 270 places LOSS rows outside the winning stack without an opened theorem or test; line 272 calls this ledger PROPOSED_NEW_ARTIFACT
+checked_count: 0
+open_count: 12
