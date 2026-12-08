@@ -1448,7 +1448,9 @@
           "unchanged_seed_mathematically_supported_now": false,
           "reason": "Freeze opposing candidate arguments then check named QM claims. Finite modal/attack-graph checkers do not verify symbolic derivations."
         },
-        "runner_class": "AdversaryTribunal"
+        "runner_class": "AdversaryTribunal",
+        "host_check_source": "../../code/rust/protocol/pfp_operads/families/wf15.rs",
+        "host_check_tests": "../../code/rust/protocol/pfp_operads/tests/layers678.rs"
       },
       {
         "id": "WF16",
@@ -1841,7 +1843,9 @@
           "unchanged_seed_mathematically_supported_now": false,
           "reason": "One seed can generate exploratory failure rules, but disjoint held-out transfer cannot be measured by repeatedly solving the same seed."
         },
-        "runner_class": "FailureDerivedRuleTransfer"
+        "runner_class": "FailureDerivedRuleTransfer",
+        "host_check_source": "../../code/rust/protocol/pfp_operads/families/wf19.rs",
+        "host_check_tests": "../../code/rust/protocol/pfp_operads/tests/layers678.rs"
       },
       {
         "id": "WF20",
@@ -2215,7 +2219,9 @@
           "unchanged_seed_mathematically_supported_now": false,
           "reason": "Use preregistered fixed-seed arms and explicit budgets; empirical population cost/accuracy conclusions need a declared item bank and repetitions."
         },
-        "runner_class": "CertifiedCostLadder"
+        "runner_class": "CertifiedCostLadder",
+        "host_check_source": "../../code/rust/protocol/pfp_operads/families/wf22.rs",
+        "host_check_tests": "../../code/rust/protocol/pfp_operads/tests/layers678.rs"
       },
       {
         "id": "WF23",
@@ -2703,7 +2709,9 @@
           "unchanged_seed_mathematically_supported_now": false,
           "reason": "Roles may review a frozen candidate, but l1 cochain descent needs a legitimate task-specific residual. No role or arbiter can self-certify QM."
         },
-        "runner_class": "EightRoleAuditDialogue"
+        "runner_class": "EightRoleAuditDialogue",
+        "host_check_source": "../../code/rust/protocol/pfp_operads/families/wf28.rs",
+        "host_check_tests": "../../code/rust/protocol/pfp_operads/tests/layers678.rs"
       },
       {
         "id": "WF29",
@@ -3170,7 +3178,9 @@
           "unchanged_seed_mathematically_supported_now": false,
           "reason": "Future-faithful compression requires a finite declared state/transition model and retention of all branch obligations; equal diagnostics do not prove equal mathematical content."
         },
-        "runner_class": "FutureFaithfulCompression"
+        "runner_class": "FutureFaithfulCompression",
+        "host_check_source": "../../code/rust/protocol/pfp_operads/families/wf34.rs",
+        "host_check_tests": "../../code/rust/protocol/pfp_operads/tests/layers678.rs"
       },
       {
         "id": "WF35",
@@ -3411,7 +3421,9 @@
           "unchanged_seed_mathematically_supported_now": false,
           "reason": "Harness evolution needs fresh confirmation and untouched transfer panels. Tuning and grading on one seed cannot establish these claims."
         },
-        "runner_class": "EvidenceBoundHarnessEvolution"
+        "runner_class": "EvidenceBoundHarnessEvolution",
+        "host_check_source": "../../code/rust/protocol/pfp_operads/families/wf37.rs",
+        "host_check_tests": "../../code/rust/protocol/pfp_operads/tests/layers678.rs"
       },
       {
         "id": "WF38",
@@ -3731,7 +3743,9 @@
           "unchanged_seed_mathematically_supported_now": false,
           "reason": "No detector was admitted by the described work. Calibrate each proposed QM detector over declared classes; finite calibration completeness needs its own class assumptions."
         },
-        "runner_class": "DetectorAdequacyTwoSignal"
+        "runner_class": "DetectorAdequacyTwoSignal",
+        "host_check_source": "../../code/rust/protocol/pfp_operads/families/wf41.rs",
+        "host_check_tests": "../../code/rust/protocol/pfp_operads/tests/layers678.rs"
       },
       {
         "id": "WF42",
@@ -4359,7 +4373,9 @@
           "unchanged_seed_mathematically_supported_now": false,
           "reason": "Use explicitly typed stage/mode contracts and the unchanged QM query; existing proposal reports zero campaign cases, so it supplies no new effect estimate."
         },
-        "runner_class": "QueryPreservationCampaign"
+        "runner_class": "QueryPreservationCampaign",
+        "host_check_source": "../../code/rust/protocol/pfp_operads/families/wf49.rs",
+        "host_check_tests": "../../code/rust/protocol/pfp_operads/tests/layers678.rs"
       },
       {
         "id": "WF51",
@@ -4434,7 +4450,9 @@
         "pilot_python_sources": [],
         "pilot_test_sources": [],
         "file_count": 1,
-        "runner_class": "ExclusionHypothesisRetest"
+        "runner_class": "ExclusionHypothesisRetest",
+        "host_check_source": "../../code/rust/protocol/pfp_operads/families/wf51.rs",
+        "host_check_tests": "../../code/rust/protocol/pfp_operads/tests/layers678.rs"
       },
       {
         "id": "WF55",
