@@ -1,6 +1,7 @@
 name = "wolandSwarm"
 version = "0.1.0"
 defaultTargets = ["WolandSwarmCore", "WolandSwarmMachine"]
+moreLeanArgs = ["-DwarningAsError=true"]
 
 [[lean_lib]]
 name = "WolandSwarmCore"

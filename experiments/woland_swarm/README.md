@@ -23,14 +23,14 @@ Live World B ownership stays on `code/rust/protocol/` and `code/rust/runtime/sym
 
 ## What this map does not place inside the executable
 
-Math crates stay behind an optional adapter, not on the default shell. The seven-act retinue, the OEARS stage count, and the Teamwork stage count are not merged (`RQ-WOL-04` is OPEN). The seven-stage perimeter is the check perimeter, not a claim that those three schedulers share hysteresis bounds. Production signing stays outside the repo (`DX1` is OPEN). `experiments/woland_swarm/lean4` and `experiments/woland_swarm/code/tests` are `PROPOSED_NEW_ARTIFACT` until another seat writes them. `omega_retinue_specs` is `PROPOSED_NEW_ARTIFACT` (`WOL-DEC-01` is OPEN).
+Math crates stay behind an optional adapter, not on the default shell. The seven-act retinue, the OEARS stage count, and the Teamwork stage count are not merged (`RQ-WOL-04` is OPEN). The seven-stage perimeter is the check perimeter, not a claim that those three schedulers share hysteresis bounds. Production signing stays outside the repo (`DX1` is OPEN). `omega_retinue_specs` is `PROPOSED_NEW_ARTIFACT` (`WOL-DEC-01` is OPEN).
 
 ## Reproduction
 
-These are the only reproduction commands. Run the first from `experiments/woland_swarm/lean4` with toolchain `leanprover/lean4:v4.33.0`:
+These are the only reproduction commands. Run the first from `experiments/woland_swarm/lean4` with toolchain `leanprover/lean4:v4.33.0` (`lakefile.toml` enforces `-DwarningAsError=true`):
 
 ```
-lake build -DwarningAsError=true
+lake build --wfail
 ```
 
 Then, from the repo root, run:
@@ -39,11 +39,11 @@ Then, from the repo root, run:
 py -3.12 -m pytest -q experiments/woland_swarm/code/tests --basetemp=experiments/woland_swarm/.pytest_tmp
 ```
 
-The verifier deletes `experiments/woland_swarm/.pytest_tmp` after that command. This seat did not run either command.
+The verifier deletes `experiments/woland_swarm/.pytest_tmp` after that command. The recorded toolchain output lives in `experiments/woland_swarm/verification_receipt.json` (this map is not itself a `Receipt`).
 
 ## Claim boundary
 
-1. **What this supports:** A disk-backed architecture map of the eight-part winning stack, the AuthorityEffect None firewall, and the two reproduction commands above.
-2. **What it does not support:** That `lake build` or pytest has run, that the Lean or Python trees exist yet, that OPEN rows in the decision register are repaired, that World C crates compile, or that this map promotes any result.
+1. **What this supports:** A disk-backed architecture map of the eight-part winning stack, the AuthorityEffect None firewall, and the two reproduction commands above for `experiments/woland_swarm/lean4` and `experiments/woland_swarm/code/tests`.
+2. **What it does not support:** That OPEN rows in the decision register are repaired, that World C crates compile, or that this map promotes any result (toolchain execution evidence resides in `verification_receipt.json`, not this map).
 3. **Narrowest defensible claim:** On the stated `Terms`, `woland_swarm` is specified as the thin zero-math boundary plus the five-seat protocol, seven-stage perimeter, eight-letter DDC tape, four-move witness tower, three-stratum operads, two-signal danger gate, and three-state budget ledger, with `authorized_by` None.
-4. **Next test needed:** Write the `PROPOSED_NEW_ARTIFACT` Lean and Python trees, run the two commands above, delete `experiments/woland_swarm/.pytest_tmp`, and store the command output as a `Receipt` with `AuthorityEffect: None`.
+4. **Next test needed:** Re-run the two commands above after any edit to `experiments/woland_swarm/lean4` or `experiments/woland_swarm/code`, delete `experiments/woland_swarm/.pytest_tmp`, and update `experiments/woland_swarm/verification_receipt.json` with `AuthorityEffect: None`.

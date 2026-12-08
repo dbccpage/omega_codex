@@ -281,7 +281,7 @@ base_prompt += "Write both outputs into experiments/woland_swarm/_survey/readonl
 base_prompt += "If the commands cannot run, write BASELINE_UNAVAILABLE and set ok false. Do not modify those estates. ";
 let baseline = agent(base_prompt, #{
     label: "readonly-baseline",
-    capability_mode: "read-only",
+    capability_mode: "execute",
     output_schema: status_schema,
     phase: "Survey",
 });
@@ -357,7 +357,7 @@ a2_prompt += "Read experiments/anomalon/MOSCOW_SYSTEM_MAP.md, experiments/anomal
 a2_prompt += "Write DECISION_CLOSURE_REGISTER.md with one row each for D-wo_005-1, W-02, W-03, W-04, W-05, OP-DEC-01 through OP-DEC-06, EIS-DEC-01 through EIS-DEC-06, PCIV-DEC-01 through PCIV-DEC-05, WOL-DEC-01, WOL-DEC-02, COG-DEC-01, COG-DEC-02, OS-DEC-01, OS-DEC-02, DX1, RQ-WOL-04, OBS-03, OBS-04, OBS-06, OBS-07, OBS-10, OBS-11, CHAL-12, and Wave 1 manifest drift. ";
 a2_prompt += "Each row has disposition CLOSED or OPEN, the file you opened, the narrow claim, what the row does not support, and the next test if OPEN. Do not close an item you did not find on disk. ";
 a2_prompt += "The winning stack in the register is a thin zero-math woland executable boundary, a five-seat blind protocol named Construct Discriminate Check Critique Integrate, a seven-stage perimeter, an eight-letter DDC tape, a four-move witness tower, three-stratum operads, a two-signal danger gate, and a three-state budget ledger. ";
-a2_prompt += "README.md is an architecture map plus these reproduction commands and no others: lake build from experiments/woland_swarm/lean4 with leanprover/lean4:v4.33.0 and warningAsError, then py -3.12 -m pytest -q experiments/woland_swarm/code/tests with an explicit basetemp under experiments/woland_swarm/.pytest_tmp that the verifier deletes. ";
+a2_prompt += "README.md is an architecture map plus these reproduction commands and no others: lake build --wfail from experiments/woland_swarm/lean4 with leanprover/lean4:v4.33.0, then py -3.12 -m pytest -q experiments/woland_swarm/code/tests with an explicit basetemp under experiments/woland_swarm/.pytest_tmp that the verifier deletes. ";
 a2_prompt += "State AuthorityEffect None and the four-part claim boundary in both files. ";
 
 let b5_prompt = fence(spec_path);

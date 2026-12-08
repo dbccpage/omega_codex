@@ -404,5 +404,7 @@ def test_passed_locally_does_not_set_authorized() -> None:
     bind = getattr(machine, "local_clear_receipt")
     receipt = bind()
     assert getattr(receipt, "passedLocally") is True
+    assert getattr(receipt, "holdsJointly") is False
     assert getattr(receipt, "authorized") is False
+    assert getattr(receipt, "actuallyRan") is True
     assert getattr(receipt, "authorized_by") is None
