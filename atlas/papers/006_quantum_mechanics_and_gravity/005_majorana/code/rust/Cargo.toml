@@ -1,0 +1,30 @@
+[package]
+autotests = false
+name = "omega_majorana"
+version = "0.1.0"
+edition = "2021"
+description = "Majorana GF(2) parity schedule diagnostics + lattice play complexes (AuthorityEffect None; not GTLA terminalizer)"
+license = "PolyForm-Noncommercial-1.0.0"
+authors = ["Anomalon Contributors"]
+
+[dependencies]
+linear_algebra = { path = "../../../../../../code/rust/math/linear_algebra" }
+engine_number_theory = { path = "../../../../../../code/rust/math/number_theory" }
+engine_lie_theory = { path = "../../../../../../code/rust/math/lie_theory" }
+engine_functional = { path = "../../../../../../code/rust/functional" }
+num-traits = "0.2"
+thiserror = "2"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+[dev-dependencies]
+engine_fusion_categories = { path = "../../../../../../code/rust/math/fusion_categories" }
+engine_homology = { path = "../../../../../../code/rust/math/homology" }
+
+[[test]]
+name = "majorana_parity_algebra"
+path = "tests/majorana_parity_algebra.rs"
+
+[lib]
+name = "omega_majorana"
+path = "src/lib.rs"
