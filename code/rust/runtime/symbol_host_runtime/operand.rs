@@ -96,10 +96,62 @@ pub enum OperandFilterRefusal {
         operand_id: String,
         status: OperandStatus,
     },
+    SizeValidationFailed {
+        operand_id: String,
+        reason: String,
+    },
     ColourMismatch {
         expected_target: String,
         actual_target: String,
     },
+}
+
+/// Fail-closed variant of [`select_operands_for_injection`] (`OBS-05`): returns a typed
+/// [`OperandFilterRefusal`] whenever an operand is not `Promoted`, fails size validation, or
+/// mismatches `target_colour`, while preserving the `<= 3` operand / `<= 1200` token cap.
+pub fn select_operands_for_injection_checked<'a>(
+    operands: &'a [SkillOperandV1],
+    target_colour: Option<&str>,
+) -> Result<Vec<&'a SkillOperandV1>, OperandFilterRefusal> {
+    let mut selected: Vec<&'a SkillOperandV1> = Vec::new();
+    let mut total_tokens: u64 = 0;
+
+    for op in operands {
+        if op.status != OperandStatus::Promoted {
+            return Err(OperandFilterRefusal::UnpromotedOperandRefused {
+                operand_id: op.operand_id.clone(),
+                status: op.status,
+            });
+        }
+
+        if let Err(err) = op.validate_size() {
+            return Err(OperandFilterRefusal::SizeValidationFailed {
+                operand_id: op.operand_id.clone(),
+                reason: format!("{err:?}"),
+            });
+        }
+
+        if let Some(target) = target_colour {
+            if op.target_colour != target {
+                return Err(OperandFilterRefusal::ColourMismatch {
+                    expected_target: target.to_string(),
+                    actual_target: op.target_colour.clone(),
+                });
+            }
+        }
+
+        if selected.len() >= MAX_INJECTED_OPERANDS {
+            break;
+        }
+        if total_tokens + op.token_estimate > MAX_TOTAL_INJECTED_TOKENS {
+            break;
+        }
+
+        selected.push(op);
+        total_tokens += op.token_estimate;
+    }
+
+    Ok(selected)
 }
 
 /// Selects eligible operands to inject into a candidate generation prompt.
@@ -178,5 +230,72 @@ mod l4_mutation_checks_7458fae1 {
         let invalid: Result<u64, &'static str> = Err("invalid boundary mutant");
         assert!(valid.is_ok());
         assert!(invalid.is_err());
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn sample_operand(id: &str, status: OperandStatus, target_colour: &str, tokens: u64) -> SkillOperandV1 {
+        let text = "check witness".to_string();
+        SkillOperandV1 {
+            operand_id: id.to_string(),
+            title: id.to_string(),
+            description: "sample".to_string(),
+            source_colour: "Open".to_string(),
+            target_colour: target_colour.to_string(),
+            ddc_motif: "A".to_string(),
+            content_bytes_len: text.len() as u64,
+            token_estimate: tokens,
+            status,
+            prompt_injection_text: text,
+            replay_evidence_hash: "0".repeat(64),
+            authority_effect: "None".to_string(),
+        }
+    }
+
+    #[test]
+    fn checked_selector_refuses_unpromoted_and_colour_mismatch() {
+        let cand = sample_operand("op_cand", OperandStatus::Candidate, "Open", 50);
+        assert_eq!(
+            select_operands_for_injection_checked(&[cand], Some("Open")),
+            Err(OperandFilterRefusal::UnpromotedOperandRefused {
+                operand_id: "op_cand".to_string(),
+                status: OperandStatus::Candidate,
+            })
+        );
+
+        let supp = sample_operand("op_supp", OperandStatus::Suppressed, "Open", 50);
+        assert_eq!(
+            select_operands_for_injection_checked(&[supp], Some("Open")),
+            Err(OperandFilterRefusal::UnpromotedOperandRefused {
+                operand_id: "op_supp".to_string(),
+                status: OperandStatus::Suppressed,
+            })
+        );
+
+        let wrong_colour = sample_operand("op_blue", OperandStatus::Promoted, "Closed", 50);
+        assert_eq!(
+            select_operands_for_injection_checked(&[wrong_colour], Some("Open")),
+            Err(OperandFilterRefusal::ColourMismatch {
+                expected_target: "Open".to_string(),
+                actual_target: "Closed".to_string(),
+            })
+        );
+    }
+
+    #[test]
+    fn checked_selector_admits_promoted_within_bounds() {
+        let ops = vec![
+            sample_operand("op1", OperandStatus::Promoted, "Open", 400),
+            sample_operand("op2", OperandStatus::Promoted, "Open", 400),
+            sample_operand("op3", OperandStatus::Promoted, "Open", 400),
+            sample_operand("op4", OperandStatus::Promoted, "Open", 100),
+        ];
+        let picked = select_operands_for_injection_checked(&ops, Some("Open")).unwrap();
+        assert_eq!(picked.len(), 3);
+        assert_eq!(picked[0].operand_id, "op1");
+        assert_eq!(picked[2].operand_id, "op3");
     }
 }

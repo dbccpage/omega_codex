@@ -1,0 +1,202 @@
+schema_version: moscow.wave1_decomposition_manifest.v1
+topic: pciv
+tier: tier1
+authority_effect: None
+genesis_effect: None
+
+terms:
+  holds_on:
+    - "experiments/anomalon/pciv/DESIGN.md"
+    - "experiments/anomalon/PHASE2_RESEARCH_DESIGN.md"
+    - "experiments/anomalon/wave0_spine_lock.json"
+    - "Direct read-only disk inspection of owned_pfp_paths, owned_woland_paths, world_b_rust_owners, world_c_rust_references, read_only_dependencies, and negative_controls_retained in omega_codex_1"
+  supplies_terms: >
+    Disjoint Wave 1 Topic 4 (pciv) decomposition ownership manifest, verified disk file counts,
+    exact-integer reserve policies (60/30/10 and 60/25/15), Two-Graph causal vs RetrievedPrecedent
+    separation contracts, Tier 2 empirical gating (omega_prompt_workbench, AST UNMEASURED_CURVATURE),
+    retained negative/null controls, and open decision checkpoints PCIV-DEC-01 through PCIV-DEC-05.
+  receipt_note: >
+    All counts, contracts, PageRank scores, and empirical gate receipts operate under AuthorityEffect: None
+    and do not confer theorem validity or human authorization.
+
+owned_pfp_paths:
+  - path: experiments/pfp/pciv
+    kind: directory
+    file_count: 144
+    count_mode: excluding_pycache
+    observed_pycache_files: 8
+    disposition: reconcile_stub_readme_and_deposited_tree
+    notes: >
+      144 non-cache files on disk (7-line v0.0 README.md stub + 143 deposited Python/test/doc files);
+      experiments/pfp/pciv/lean4 and experiments/pfp/pciv/code are absent on disk.
+  - path: experiments/pfp/pfp_core/civilization.py
+    kind: file
+    file_count: 1
+    count_mode: all_files
+    disposition: reconcile_with_world_b_prompt_civilization
+    notes: >
+      209-line ecology module implementing witnessed Lineage, least-fixed-point taint,
+      and 4-axis Pareto + 60/30/10 PopulationPolicyV1 selection.
+  - path: experiments/pfp/code/rust/core_prompt_civilization
+    kind: directory
+    file_count: 45
+    count_mode: all_files
+    disposition: frozen_archival_reference
+    notes: >
+      Frozen archival Rust copy per wave0_spine_lock.json D-wo_005-1;
+      superseded by code/rust/protocol/prompt_civilization.
+  - path: experiments/pfp/docs/07_EXPANSION_PLAN_PCIV.md
+    kind: file
+    file_count: 1
+    count_mode: all_files
+    disposition: retain_as_pciv_expansion_basis
+    notes: >
+      Canonical PCIV expansion plan documenting Three-World architecture, OBS-09/CHAL-09,
+      60/30/10 vs 60/25/15, and PCIV-DEC-01..05.
+
+owned_woland_paths:
+  - path: experiments/woland/design/03_PCIV_AND_EIS_LIFECYCLE.md
+    kind: file
+    file_count: 1
+    count_mode: all_files
+    disposition: shared_pciv_eis_lifecycle_spec
+  - path: experiments/woland/design/P3_PCIV_AND_EIS_LIFECYCLE.md
+    kind: file
+    file_count: 1
+    count_mode: all_files
+    disposition: shared_pciv_eis_pillar3_spec
+
+world_b_rust_owners:
+  - path: code/rust/protocol/prompt_civilization
+    kind: directory
+    file_count: 51
+    rs_file_count: 45
+    count_mode: all_files
+    cargo_package: omega_prompt_civilization
+    workspace_alias: engine_prompt_evolution
+    disposition: authoritative_world_b_owner
+    notes: >
+      51 total files (45 .rs source/test files + Cargo.toml + 5 JSON fixtures in tests/fixtures/);
+      contains ExactPageRankSolverV1 (17/20, row_reduce), PopulationPolicyV1 (60/30/10),
+      LineageGraphV1, CochainResidualV1, and ProtectedSpanV1.
+
+world_c_rust_references:
+  - path: code/rust/anomalon/crates_rs/omega_prompt_workbench
+    kind: directory
+    file_count: 22
+    count_mode: all_files
+    status: UNCOMPILED_UNVERIFIED
+    tier: tier2
+    disposition: quarantined_tier2_reference_pending_empirical_gate
+    notes: >
+      22 files copied from sibling anomalon repo; unwired from code/rust/Cargo.toml per D-wo_005-1
+      and gated in Tier 2 behind exact solver receipts and held-out delta > 0 over direct_with_public_checks.
+
+read_only_dependencies:
+  - path: experiments/pfp/pfp_data
+    kind: directory
+    file_count: 35
+    count_mode: all_files
+    primary_owner: pfp
+    disposition: read_only_lineage_fixture_corpus
+    corpus_partition:
+      yaml_seeds_kept: 5
+      verified_md_witnesses_kept: 2
+      compiler_failure_md_roots: 2
+      prompt_lineage_roots: 7
+      quarantined_rejected_logs: 19
+    notes: >
+      Topic 2 (pfp) retains primary ownership of experiments/pfp/pfp_data per PHASE2_RESEARCH_DESIGN.md §2.1.
+      PCIV reads only the 5 YAML seeds, 2 host-verified .md witnesses, 2 compiler-failure .md roots,
+      and 7 prompt/lineage roots (with hv_keys=[] replies stripped); 19 REJECTED logs remain quarantined.
+  - path: code/rust/protocol/pfp_immune
+    kind: directory
+    file_count: 3
+    count_mode: all_files
+    disposition: read_only_consumer_and_port
+  - path: code/rust/runtime/symbol_host_runtime
+    kind: directory
+    file_count: 81
+    count_mode: all_files
+    disposition: read_only_turn_wire_dependency
+  - path: experiments/woland/06_RUST_CRATES_MATH_OPERADS_IMMUNE_PCIV.md
+    kind: file
+    file_count: 1
+    count_mode: all_files
+    disposition: read_only_architecture_note
+  - path: experiments/pfp/plans/05_pciv_v0_migration_plan.md
+    kind: file
+    file_count: 1
+    count_mode: all_files
+    disposition: read_only_historical_plan_60_25_15_reference
+  - path: experiments/pfp/plans/06_pciv_v0_to_v1rc_7day_plan.md
+    kind: file
+    file_count: 1
+    count_mode: all_files
+    disposition: read_only_historical_plan_reference
+  - path: education/anomalon/004_oepciv
+    kind: directory
+    file_count: 76
+    count_mode: all_files
+    disposition: read_only_pedagogical_specification_level07_60_25_15
+  - path: experiments/anomalon/wave0_spine_lock.json
+    kind: file
+    file_count: 1
+    count_mode: all_files
+    disposition: read_only_wave0_spine_lock
+
+open_decisions:
+  - id: PCIV-DEC-01
+    topic: OBS-09_and_CHAL-09_prompt_artifact_exactness
+    summary: >
+      Wave 0 W-03 repaired engine_symbol_host_runtime (u64 magnitude, Open/Closed/Exact colours);
+      confirm cross-pillar Python/Rust parity and no-float wire sign-off.
+    default_option: A
+  - id: PCIV-DEC-02
+    topic: ecological_reserve_preset_60_30_10_vs_60_25_15
+    summary: >
+      Parameterize PopulationPolicyV1 with Core603010 (60/30/10) default for pfp_immune/civilization.py
+      and Level07_602515 (60/25/15) preset for education/004_oepciv Level 07 replay.
+    default_option: A
+  - id: PCIV-DEC-03
+    topic: unmeasured_curvature_fail_closed_gate
+    summary: >
+      Keep LamarckianLoopService.extract_cochain_from_ast failing closed with UNMEASURED_CURVATURE
+      unless paired with an exact core_functional/core_solvers (phi1, gamma2, xi) witness receipt.
+    default_option: A
+  - id: PCIV-DEC-04
+    topic: experiments_pfp_pciv_stub_and_deposited_tree_reconciliation
+    summary: >
+      Update the 7-line experiments/pfp/pciv/README.md stub to index the 143 deposited files and
+      live code/rust/protocol/prompt_civilization; place future Lean 4 work in fm/lean/.
+    default_option: A
+  - id: PCIV-DEC-05
+    topic: pfp_data_35_file_lineage_fixture_quarantine
+    summary: >
+      Consume only the 5 YAML seeds, 2 host-verified .md witnesses, 2 compiler-failure .md roots,
+      and 7 lineage roots (excluding hv_keys=[] replies); keep 19 REJECTED logs quarantined.
+    default_option: A
+
+negative_controls_retained:
+  - id: WF52
+    path: experiments/pfp/workflows/wf52_finite_qm_benchmark/README.md
+    file_count: 1
+    count_mode: all_files
+    finding: >
+      0/24 error-free mathematical answers across frozen live attempts (88/100 peak vs 83/100 direct)
+      and NATIVE_BINARY_CHANGED custody failure.
+  - id: WF53
+    path: experiments/pfp/workflows/wf53_industry_replacement_benchmark/README.md
+    file_count: 1
+    count_mode: all_files
+    finding: >
+      Zero offline delivery delta: pfp_eis_pciv_regulated == direct_with_public_checks
+      (6/7 on t1/t2/t4, 5/6 on t3); decide() holds only on host danger.
+  - id: GUEST_SHOWCASE_V1RC.md
+    path: experiments/pfp/docs/GUEST_SHOWCASE_V1RC.md
+    file_count: 1
+    count_mode: all_files
+    cited_historical_path: experiments/pfp/plans/GUEST_SHOWCASE_V1RC.md
+    finding: >
+      Zero holdout delta in 6-arm sealed curriculum replay (full loop == PFP alone);
+      .github/workflows/deploy_showcase_v1rc.yml and experiments/pfp/lean4/PfpKernel.lean absent on disk.

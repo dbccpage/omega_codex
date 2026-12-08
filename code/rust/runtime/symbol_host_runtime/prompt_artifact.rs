@@ -252,6 +252,59 @@ fn colour(value: &Value) -> Result<&str, String> {
     Ok(value)
 }
 
+fn is_valid_finite_json_number_token(token: &str) -> bool {
+    let bytes = token.as_bytes();
+    let mut idx = 0;
+    if bytes.get(idx) == Some(&b'-') {
+        idx += 1;
+    }
+    if idx >= bytes.len() {
+        return false;
+    }
+    if bytes[idx] == b'0' {
+        idx += 1;
+        if bytes.get(idx).is_some_and(u8::is_ascii_digit) {
+            return false;
+        }
+    } else if bytes[idx].is_ascii_digit() {
+        while bytes.get(idx).is_some_and(u8::is_ascii_digit) {
+            idx += 1;
+        }
+    } else {
+        return false;
+    }
+    if bytes.get(idx) == Some(&b'.') {
+        idx += 1;
+        let frac_start = idx;
+        while bytes.get(idx).is_some_and(u8::is_ascii_digit) {
+            idx += 1;
+        }
+        if idx == frac_start {
+            return false;
+        }
+    }
+    if matches!(bytes.get(idx), Some(b'e' | b'E')) {
+        idx += 1;
+        if matches!(bytes.get(idx), Some(b'+' | b'-')) {
+            idx += 1;
+        }
+        let exp_start = idx;
+        while bytes.get(idx).is_some_and(u8::is_ascii_digit) {
+            idx += 1;
+        }
+        if idx == exp_start {
+            return false;
+        }
+        let Ok(exp) = token[exp_start..idx].parse::<u64>() else {
+            return false;
+        };
+        if exp > 1000 {
+            return false;
+        }
+    }
+    idx == bytes.len()
+}
+
 fn normalize_hint_magnitude(raw: &Value) -> Result<Value, String> {
     if raw.is_null() {
         return Ok(Value::Null);
@@ -259,16 +312,13 @@ fn normalize_hint_magnitude(raw: &Value) -> Result<Value, String> {
     let number = raw
         .as_number()
         .ok_or("magnitude must be a number or null")?;
-    let finite = number
-        .to_string()
-        .parse::<f64>()
-        .map_err(|_| "magnitude must be finite")?;
-    if !finite.is_finite() {
-        return Err("magnitude must be finite".into());
-    }
-    if let Ok(integer) = number.to_string().parse::<num_bigint::BigInt>() {
+    let raw_str = number.to_string();
+    if let Ok(integer) = raw_str.parse::<num_bigint::BigInt>() {
         return serde_json::from_str(&integer.to_string())
             .map_err(|_| "invalid integer magnitude".into());
+    }
+    if !is_valid_finite_json_number_token(&raw_str) {
+        return Err("magnitude must be finite".into());
     }
     Ok(raw.clone())
 }
@@ -1067,6 +1117,37 @@ mod l4_boundary_tests_c168439a {
         assert_eq!(
             BoundaryErrorc168439a::CapacityZero.violated_invariant(),
             "capacity_bound >= 1"
+        );
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn normalize_hint_magnitude_accepts_exact_large_ints_and_bounded_decimals() {
+        let huge = format!("1{}", "0".repeat(400));
+        let huge_val: Value = serde_json::from_str(&huge).unwrap();
+        let norm_huge = normalize_hint_magnitude(&huge_val).unwrap();
+        assert_eq!(norm_huge.to_string(), huge);
+
+        let dec: Value = serde_json::from_str("0.125").unwrap();
+        assert_eq!(normalize_hint_magnitude(&dec).unwrap(), dec);
+
+        let exp_ok: Value = serde_json::from_str("1e1000").unwrap();
+        assert!(normalize_hint_magnitude(&exp_ok).is_ok());
+
+        let exp_too_large: Value = serde_json::from_str("1e1001").unwrap();
+        assert_eq!(
+            normalize_hint_magnitude(&exp_too_large).unwrap_err(),
+            "magnitude must be finite"
+        );
+
+        let non_num = Value::String("1.0".to_string());
+        assert_eq!(
+            normalize_hint_magnitude(&non_num).unwrap_err(),
+            "magnitude must be a number or null"
         );
     }
 }

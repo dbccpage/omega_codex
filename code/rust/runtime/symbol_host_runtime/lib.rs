@@ -147,11 +147,12 @@ pub use lean_verify::{
     audit_lean_verification, parse_print_axioms, scan_lean_sources, LeanAuditRequest,
     LeanScanReport, LeanScanRequest, LeanVerificationReceipt, SourceFileEntry, SourceFinding,
     DEFAULT_AXIOM_POLICY, DEFAULT_FORBIDDEN_CONSTRUCTS, LEAN_SCAN_REPORT_SCHEMA,
-    LEAN_VERIFICATION_RECEIPT_SCHEMA,
+    LEAN_VERIFICATION_RECEIPT_SCHEMA, MANDATORY_FORBIDDEN_CONSTRUCTS,
 };
 pub use modular::least_non_negative_residue;
 pub use operand::{
-    render_operand_prompt_block, select_operands_for_injection, OperandFilterRefusal,
+    render_operand_prompt_block, select_operands_for_injection,
+    select_operands_for_injection_checked, OperandFilterRefusal,
     OperandStatus, OperandValidationError, SkillOperandV1, MAX_INJECTED_OPERANDS,
     MAX_OPERAND_BYTES, MAX_OPERAND_TOKENS, MAX_TOTAL_INJECTED_TOKENS,
 };

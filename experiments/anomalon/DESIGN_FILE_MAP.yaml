@@ -39,7 +39,11 @@ moscow_top_level_plans:
   - name: tests/test_wave0_spine_and_transport.py
     location: experiments/anomalon/tests/test_wave0_spine_and_transport.py
     category: wave0_regression_test
-    summary: "Zero-mock pytest regression suite verifying wave0_spine_lock.json schema, DESIGN_FILE_MAP.yaml paths, 1,274-row inventory.tsv parity, static AST target of live_openrouter_transport.py:9, and LiveOpenRouterSymbolGameTransport fail-closed guards."
+    summary: "Zero-mock pytest regression suite verifying wave0_spine_lock.json schema, DESIGN_FILE_MAP.yaml paths, 1,232-row inventory.tsv parity, static AST target of live_openrouter_transport.py:9, and LiveOpenRouterSymbolGameTransport fail-closed guards."
+  - name: tests/test_wave2_c1_gluing_and_negative_controls.py
+    location: experiments/anomalon/tests/test_wave2_c1_gluing_and_negative_controls.py
+    category: wave2_regression_test
+    summary: "Zero-mock Wave 2 pytest regression suite verifying W-02 adversary_swarm._digest float/type refusals, RQ-OP-02 pfp_operads ImmuneScreenPort & 45-family parity, 6 mandatory negative controls, and cross-pillar C1 contract gluing."
 
 moscow_component_designs:
   - name: woland/DESIGN.md
@@ -70,6 +74,92 @@ moscow_component_designs:
     location: experiments/anomalon/operating_system/DESIGN.md
     category: component_design
     summary: "OEOS runtime design covering RustSymbolGameHost/SymgamHost/RustSandboxHost FFI surfaces, 12 MiB tempfile vs daemon latency trade-off, provider_http_file secret isolation, _ic/ custody routing, omega_sandbox IsolationUnavailable, and RuntimeRequestV2/RuntimeOutcomeV2 sketch."
+
+wave1_decomposition_artifacts:
+  - name: woland/DECOMPOSITION_MANIFEST.yaml
+    location: experiments/anomalon/woland/DECOMPOSITION_MANIFEST.yaml
+    category: wave1_decomposition_manifest
+    summary: "Disjoint Wave 1 decomposition inventory and disposition tags for Topic 1 (woland)."
+  - name: woland/contracts.py
+    location: experiments/anomalon/woland/contracts.py
+    category: wave1_contracts
+    summary: "Executable Woland v0.1 contracts: WolandBoutRequestV1 allowlist, split PRE_DISPATCH_REFUSED vs POST_DISPATCH_UNKNOWN ledger, SwarmSpecializationV1 narrowing, and WOL-DEC-01/02 records."
+  - name: woland/tests/test_wave1_woland.py
+    location: experiments/anomalon/woland/tests/test_wave1_woland.py
+    category: wave1_tests
+    summary: "Zero-mock Wave 1 pytest suite verifying woland manifest counts, allowlist guards, ledger phases, and RQ-WOL-01..04."
+  - name: pfp/DECOMPOSITION_MANIFEST.yaml
+    location: experiments/anomalon/pfp/DECOMPOSITION_MANIFEST.yaml
+    category: wave1_decomposition_manifest
+    summary: "Disjoint Wave 1 decomposition inventory and disposition tags for Topic 2 (pfp)."
+  - name: pfp/contracts.py
+    location: experiments/anomalon/pfp/contracts.py
+    category: wave1_contracts
+    summary: "Executable PFP v0.1 contracts: StimulusProjectionV1 allowlist filter and float-free CanonicalJsonProfileV1 (omega-canonical-v1 / rfc8785-jcs)."
+  - name: pfp/tests/test_wave1_pfp.py
+    location: experiments/anomalon/pfp/tests/test_wave1_pfp.py
+    category: wave1_tests
+    summary: "Zero-mock Wave 1 pytest suite verifying pfp manifest counts, StimulusProjectionV1, W-02 float rejection, and retained negative controls."
+  - name: operads/DECOMPOSITION_MANIFEST.yaml
+    location: experiments/anomalon/operads/DECOMPOSITION_MANIFEST.yaml
+    category: wave1_decomposition_manifest
+    summary: "Disjoint Wave 1 decomposition inventory and disposition tags for Topic 3 (operads)."
+  - name: operads/contracts.py
+    location: experiments/anomalon/operads/contracts.py
+    category: wave1_contracts
+    summary: "Executable Operads v0.1 contracts: ImmuneScreenPort Protocol decoupled from EIS internals plus exact Fraction BigRationalThresholdGateV1."
+  - name: operads/tests/test_wave1_operads.py
+    location: experiments/anomalon/operads/tests/test_wave1_operads.py
+    category: wave1_tests
+    summary: "Zero-mock Wave 1 pytest suite verifying operads manifest counts, AST EIS-isolation, ImmuneScreenPort, and OP-DEC-06 exact arithmetic."
+  - name: pciv/DECOMPOSITION_MANIFEST.yaml
+    location: experiments/anomalon/pciv/DECOMPOSITION_MANIFEST.yaml
+    category: wave1_decomposition_manifest
+    summary: "Disjoint Wave 1 decomposition inventory and disposition tags for Topic 4 (pciv)."
+  - name: pciv/contracts.py
+    location: experiments/anomalon/pciv/contracts.py
+    category: wave1_contracts
+    summary: "Executable PCIV v0.1 contracts: PopulationPolicyV1 exact integer reserve partitioning, TwoGraphEdgeV1, and Tier2EmpiricalGateV1."
+  - name: pciv/tests/test_wave1_pciv.py
+    location: experiments/anomalon/pciv/tests/test_wave1_pciv.py
+    category: wave1_tests
+    summary: "Zero-mock Wave 1 pytest suite verifying pciv manifest counts, reserve invariants, RetrievedPrecedent invariance, and Tier 2 gating."
+  - name: eis/DECOMPOSITION_MANIFEST.yaml
+    location: experiments/anomalon/eis/DECOMPOSITION_MANIFEST.yaml
+    category: wave1_decomposition_manifest
+    summary: "Disjoint Wave 1 decomposition inventory and disposition tags for Topic 5 (eis)."
+  - name: eis/contracts.py
+    location: experiments/anomalon/eis/contracts.py
+    category: wave1_contracts
+    summary: "Executable EIS v0.1 contracts: TwoSignalDangerGateV1 failing closed on TWO_SIGNAL_COLLAPSE, TregFdpCheckV1, and HillConsensusCheckV1."
+  - name: eis/tests/test_wave1_eis.py
+    location: experiments/anomalon/eis/tests/test_wave1_eis.py
+    category: wave1_tests
+    summary: "Zero-mock Wave 1 pytest suite verifying eis manifest counts, 4-state TwoSignalDangerGateV1 truth table, ImmuneScreenPort compatibility, and FDP bounds."
+  - name: cog_ops/DECOMPOSITION_MANIFEST.yaml
+    location: experiments/anomalon/cog_ops/DECOMPOSITION_MANIFEST.yaml
+    category: wave1_decomposition_manifest
+    summary: "Disjoint Wave 1 Tier 2 decomposition inventory and disposition tags for Topic 6 (cog_ops)."
+  - name: cog_ops/contracts.py
+    location: experiments/anomalon/cog_ops/contracts.py
+    category: wave1_contracts
+    summary: "Executable Tier 2 CogOps v0.1 contracts: CogOpsProbeEnvelopeV1, WolandBoutPayloadV1 allowlist projection, EXECUTION_UNAVAILABLE dispatch, and CountermeasureUidBindingV1."
+  - name: cog_ops/tests/test_wave1_cog_ops.py
+    location: experiments/anomalon/cog_ops/tests/test_wave1_cog_ops.py
+    category: wave1_tests
+    summary: "Zero-mock Wave 1 pytest suite verifying cog_ops manifest paths, allowlist filtering, absent-Woland fail-closed dispatch, and UID bijection."
+  - name: operating_system/DECOMPOSITION_MANIFEST.yaml
+    location: experiments/anomalon/operating_system/DECOMPOSITION_MANIFEST.yaml
+    category: wave1_decomposition_manifest
+    summary: "Disjoint Wave 1 decomposition inventory and disposition tags for Topic 7 (operating_system)."
+  - name: operating_system/contracts.py
+    location: experiments/anomalon/operating_system/contracts.py
+    category: wave1_contracts
+    summary: "Executable OEOS v0.1 contracts: RuntimeRequestV2/RuntimeOutcomeV2/RuntimeRefusalV1, OeosFfiSeamCatalogV1, safe_relative_ic_path, and fail-closed SandboxPostureV1."
+  - name: operating_system/tests/test_wave1_operating_system.py
+    location: experiments/anomalon/operating_system/tests/test_wave1_operating_system.py
+    category: wave1_tests
+    summary: "Zero-mock Wave 1 pytest suite verifying OEOS manifest counts, RuntimeRequestV2 dispatch phases, Windows _ic/ path guards, and IsolationUnavailable posture."
 
 rust_copy_inventory:
   - name: RUST_COPY_INVENTORY.md

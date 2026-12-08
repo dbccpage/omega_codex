@@ -17,8 +17,8 @@ This Phase 1 snapshot copies Rust crates, missing crate modules, test suites, ro
   - `37` under `[EXTERNAL_ANOMALON] omega_engine_ppo/architecture_review/swarm3/` (copied under `code/rust/anomalon/swarm3_pilots/`)
   - `1` text reference `[EXTERNAL_ANOMALON] omega_engine_pfp/workflows/wf0002/reference/ddc_alphabet.rs.txt`, which already has a counterpart in `omega_codex_1` at `experiments/pfp/pfp/workflows/wf0002/reference/ddc_alphabet.rs.txt` and was therefore not duplicated here.
 - **Comparison rule for matched crates and matched test subdirs:**
-  - Out of `56` non-test crates in `[EXTERNAL_ANOMALON] omega_engine/crates_rs/`, `13` crates have no counterpart crate in `code/rust/` (`absent_crate`), `2` runtime crates (`omega_engines`, `omega_symbol_game_runtime`) have diverged counterparts under `code/rust/runtime/` and are included as dependency snapshots for `omega_symbol_game` (`matched_but_diverged_snapshot`), and `41` crates match counterparts in `code/rust/`.
-  - Across the `41` matched crates, `42` `.rs` files have basenames absent across all of `code/rust/` (outside `code/rust/anomalon/`), plus `pfp_immune/src/lib.rs` (since `code/rust/protocol/pfp_immune/` carries `main.rs` without a `lib.rs`), totaling `43` files (`matched_crate_missing_file`) across `9` crates.
+  - Out of `53` remaining non-test crates from `[EXTERNAL_ANOMALON] omega_engine/crates_rs/` (`alpha_engine`, `omega_quantum_physics`, and `omega_mub` were deleted by user request after Wave 1, removing `42` files and updating the retained total from `1,274` to `1,232`), `12` crates have no counterpart crate in `code/rust/` (`absent_crate`), `2` runtime crates (`omega_engines`, `omega_symbol_game_runtime`) have diverged counterparts under `code/rust/runtime/` and are included as dependency snapshots for `omega_symbol_game` (`matched_but_diverged_snapshot`), and `39` crates match counterparts in `code/rust/`.
+  - Across the remaining matched crates, `15` `.rs` files (`omega_contracts`, `omega_operad_canon`, `omega_policy`, `omega_solvers`, `omega_wdp`, `pfp_immune`, `pfp_operads`) correspond to `16` copied `matched_crate_missing_file` items (`omega_quantum_physics` `1` file and `omega_mub` `26` files removed; `pfp_immune/src/lib.rs` included).
   - Across the `57` subdirectories of `[EXTERNAL_ANOMALON] omega_engine/crates_rs/tests/`, `20` directories represent absent-crate, shared workspace, or diverged-snapshot test suites (`18` `absent_crate_or_shared_test` directories plus `tests/Cargo.toml`, and `2` `matched_but_diverged_snapshot_test` directories), while the remaining `37` matched-crate test directories yield `404` `.rs` test files whose basenames are absent across `code/rust/` (`matched_crate_missing_test`).
 
 ---
@@ -31,14 +31,14 @@ Every copied file under `code/rust/anomalon/` (excluding `inventory.tsv` and `RU
 |---|---|---:|---:|---:|
 | `workspace_reference_snapshot` | Reference `Cargo.toml` and `Cargo.lock` from `[EXTERNAL_ANOMALON] omega_engine/crates_rs/` | 2 | 0 | 77,788 |
 | `absent_root_file` | Root Rust files in `[EXTERNAL_ANOMALON] omega_engine/crates_rs/` absent from `code/rust/` | 2 | 2 | 46,266 |
-| `absent_crate` | 13 full non-test crates absent from `code/rust/` | 385 | 361 | 14,017,458 |
+| `absent_crate` | 12 full non-test crates absent from `code/rust/` (`alpha_engine` deleted post-Wave 1) | 370 | 348 | 13,929,868 |
 | `matched_but_diverged_snapshot` | 2 diverged runtime snapshot crates (`omega_engines`, `omega_symbol_game_runtime`) | 121 | 111 | 2,887,635 |
-| `matched_crate_missing_file` | 43 missing `.rs` files across 9 matched crates | 43 | 43 | 599,927 |
+| `matched_crate_missing_file` | 16 missing `.rs` files across 7 matched crates (`omega_quantum_physics`, `omega_mub` deleted post-Wave 1) | 16 | 16 | 180,508 |
 | `absent_crate_or_shared_test` | `tests/Cargo.toml` + 18 absent-crate/shared workspace test subdirectories | 245 | 175 | 22,579,974 |
 | `matched_but_diverged_snapshot_test` | 2 diverged runtime test subdirectories (`tests/omega_engines`, `tests/omega_symbol_game_runtime`) | 35 | 32 | 1,143,746 |
 | `matched_crate_missing_test` | 404 missing-basename `.rs` test files across 37 matched-crate test subdirectories | 404 | 404 | 5,773,683 |
 | `swarm3_pilot_archive` | 2 Swarm3 pilot Rust crates + 27 run `.rs` snippets under `swarm3_pilots/` | 37 | 33 | 242,420 |
-| **Total** | **All copied artifacts under `code/rust/anomalon/`** | **1,274** | **1,161** | **47,368,897** |
+| **Total** | **All retained copied artifacts under `code/rust/anomalon/`** | **1,232** | **1,121** | **46,861,888** |
 
 ---
 
@@ -186,8 +186,8 @@ Copied from `[EXTERNAL_ANOMALON] omega_engine_ppo/architecture_review/swarm3/` t
 
 ## 7. Verification Summary
 
-- **Exact byte & SHA-256 parity:** Every copied file (`1,274` files, `47,368,897` bytes) was hashed with SHA-256 on both source and destination and verified byte-identical after writing.
-- **1-to-1 bijection:** `inventory.tsv` contains `1,274` data rows matching the exact set of files under `code/rust/anomalon/` excluding `inventory.tsv` and `RUST_COPY_INVENTORY.md`.
+- **Exact byte & SHA-256 parity:** Every retained copied file (`1,232` files, `46,861,888` bytes; `alpha_engine`, `omega_quantum_physics`, and `omega_mub` deleted after Wave 1) was hashed with SHA-256 and verified against `inventory.tsv`.
+- **1-to-1 bijection:** `inventory.tsv` contains `1,232` data rows matching the exact set of files under `code/rust/anomalon/` excluding `inventory.tsv` and `RUST_COPY_INVENTORY.md`.
 - **Workspace isolation:** `code/rust/Cargo.toml` and `code/rust/Cargo.lock` were not modified, and `code/rust/anomalon/` is not registered in the active Cargo workspace.
 
 ---
@@ -196,5 +196,5 @@ Copied from `[EXTERNAL_ANOMALON] omega_engine_ppo/architecture_review/swarm3/` t
 
 1. **What this supports:** Every file recorded in `code/rust/anomalon/inventory.tsv` exists on disk under `code/rust/anomalon/` as a byte-identical, SHA-256-checked copy of its declared source path in `C:\Users\a343o\source\repos\anomalon` (commit `5b766e181b8d00f8dcfd88a8e36a2a45ca412497`, superseding Stage-1 baseline `1ccfd859ccfd9f074571f4a463ada4dd6c7b280e` after external checkout at `00:43:21Z`), covering the `13` absent crates, `2` diverged runtime snapshot crates, `43` missing `.rs` modules across matched crates, `280` full-copy test suite files, `404` missing-basename `.rs` tests, `4` workspace/root reference files, and `37` Swarm3 pilot Rust files.
 2. **What it does not support:** It does not establish that `code/rust/anomalon/` compiles cleanly inside `code/rust/`, that diverged matched crates share identical implementations with `code/rust/`, or that all non-`.rs` test fixtures in the `37` matched-crate test directories were copied.
-3. **Narrowest defensible claim:** `code/rust/anomalon/` contains an exact, unbuilt, SHA-256-verified snapshot of `1,274` Rust-related files (`47,368,897` bytes) missing or diverged from `code/rust/`, indexed 1-to-1 by `code/rust/anomalon/inventory.tsv`.
+3. **Narrowest defensible claim:** `code/rust/anomalon/` contains an exact, unbuilt, SHA-256-verified snapshot of `1,232` retained Rust-related files (`46,861,888` bytes) missing or diverged from `code/rust/`, indexed 1-to-1 by `code/rust/anomalon/inventory.tsv`.
 4. **Next test needed:** Independent verifier replay of `inventory.tsv` SHA-256 and byte-length checks against `C:\Users\a343o\source\repos\anomalon` and `BASELINE.json`, followed in Phase 2 by targeted Cargo integration and API reconciliation for each crate family before wiring any crate into `code/rust/Cargo.toml`.

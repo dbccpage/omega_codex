@@ -1,0 +1,257 @@
+schema_version: moscow.wave1_decomposition_manifest.v1
+topic: operads
+tier: tier1
+authority_effect: None
+genesis_effect: None
+terms:
+  holds_on: >-
+    Direct read-only disk inspection of omega_codex_1@0f84e12180
+    (experiments/pfp/operads/, experiments/pfp/pfp_core/,
+    experiments/pfp/code/rust/, experiments/pfp/docs/05_EXPANSION_PLAN_OPERADS.md,
+    experiments/woland/, code/rust/protocol/, code/rust/math/operad_theory/,
+    code/rust/anomalon/crates_rs/, and experiments/anomalon/wave0_spine_lock.json).
+  supplies_terms: >-
+    Disjoint Wave 1 Topic 3 (operads) ownership manifest, verified disk file
+    counts, dual-origin overlay documentation, World B/C Rust reconciliation map,
+    open human decisions (OP-DEC-01..06, D-wo_005-1), and retained negative controls.
+
+counting_convention: >-
+  file_count excludes Python bytecode cache directories (__pycache__,
+  .pytest_cache) for deterministic cross-run counts; raw_disk_file_count is
+  recorded wherever cache files exist on disk.
+
+owned_pfp_paths:
+  - path: experiments/pfp/operads
+    kind: directory
+    file_count: 2190
+    raw_disk_file_count: 2273
+    cache_excluded_files: 83
+    disposition: retain_dual_origin_split
+    dual_origin_overlay:
+      overlay_a_v0_kernel:
+        description: >-
+          Isolated omega_codex v0.0 C_10 kernel with Lean 4.33.0 formal module
+          (import Init only, 0 sorry, 52 theorems), 11 pure-stdlib Python modules,
+          parity_vectors.json, and standalone Rust crate (#![forbid(unsafe_code)]).
+        subpaths:
+          - path: experiments/pfp/operads/lean4
+            file_count: 2
+          - path: experiments/pfp/operads/code
+            file_count: 34
+      overlay_b_deposited_tree:
+        description: >-
+          Deposited proposal_fidelity_protocol_pfp tree (skills, patterns,
+          receipts, skill_operad, domain, catalog, registry, redesign docs).
+        notable_subdirectories:
+          - path: experiments/pfp/operads/skills
+            file_count: 573
+          - path: experiments/pfp/operads/patterns
+            file_count: 198
+          - path: experiments/pfp/operads/receipts
+            file_count: 622
+          - path: experiments/pfp/operads/skill_operad
+            file_count: 119
+          - path: experiments/pfp/operads/domain
+            file_count: 75
+          - path: experiments/pfp/operads/catalog
+            file_count: 53
+          - path: experiments/pfp/operads/registry
+            file_count: 16
+  - path: experiments/pfp/pfp_core/workflow_families
+    kind: directory
+    file_count: 31
+    raw_disk_file_count: 50
+    cache_excluded_files: 19
+    disposition: port_remaining_wf19_wf41_wf51_to_world_b_and_align_layer7_layer8
+    notes: >-
+      Registers 48 families in registry.py (36 HostedFamily + 3 CLI wf55..wf57
+      + 9 Python WorkflowFamily classes across layer7.py and layer8.py).
+  - path: experiments/pfp/pfp_core/operad_ledger.py
+    kind: file
+    file_count: 1
+    disposition: retain_thin_adapter_route_via_oeos_ffi
+  - path: experiments/pfp/pfp_core/operad_pipe.py
+    kind: file
+    file_count: 1
+    disposition: retain_thin_adapter_over_canonical_quotient
+  - path: experiments/pfp/code/rust/pfp_operads
+    kind: directory
+    file_count: 292
+    rs_count: 137
+    disposition: archive_provenance_superseded_by_world_b_code_rust_protocol_pfp_operads
+    notes: "Frozen historical snapshot with 36 wf* modules (World B has 42)."
+  - path: experiments/pfp/code/rust/core_operads
+    kind: directory
+    file_count: 11
+    rs_count: 10
+    disposition: archive_provenance_superseded_by_world_b_code_rust_protocol_operads
+  - path: experiments/pfp/code/rust/core_operad_canon
+    kind: directory
+    file_count: 8
+    rs_count: 6
+    disposition: archive_provenance_superseded_by_world_b_code_rust_protocol_operad_canon
+  - path: experiments/pfp/docs/05_EXPANSION_PLAN_OPERADS.md
+    kind: file
+    file_count: 1
+    disposition: retain_canonical_upstream_reference
+
+owned_woland_paths:
+  - path: experiments/woland/06_RUST_CRATES_MATH_OPERADS_IMMUNE_PCIV.md
+    kind: file
+    file_count: 1
+    slice: "Operads sections (§1 M4 crate accounting, §2.1 tier topology, §2.2 PyO3/CLI seams, §3.1 operads ecosystem)"
+    disposition: absorb_operads_slices_into_anomalon_operads
+  - path: experiments/woland/design/02_EXACT_OPERADS_AND_REUSE.md
+    kind: file
+    file_count: 1
+    disposition: absorb_exact_operad_and_reuse_spec_read_only_source
+  - path: experiments/woland/design/P2_EXACT_OPERADS_AND_REUSE.md
+    kind: file
+    file_count: 1
+    disposition: absorb_pillar2_contract_and_refusal_spec_read_only_source
+
+world_b_rust_owners:
+  - path: code/rust/protocol/operad_canon
+    crate_name: omega_operad_canon
+    file_count: 8
+    rs_count: 6
+    disposition: canonical_live_owner_c10_and_operad_types
+  - path: code/rust/protocol/operads
+    crate_name: omega_operads
+    file_count: 35
+    rs_count: 26
+    disposition: canonical_live_owner_quotient_skill_garden_and_immune_ports
+    pending_repairs:
+      - "OBS-10 / OP-DEC-06: replace f64 in skill_garden.rs with integer microseconds and BigRational cross-multiplication"
+      - "OP-DEC-01: bind omega_operad_canon dependency for C_10 port parity"
+  - path: code/rust/protocol/pfp_operads
+    crate_name: pfp_operads
+    file_count: 170
+    rs_count: 149
+    wf_module_count: 42
+    disposition: canonical_live_owner_42_wf_modules_and_pfp_operad_bin
+    pending_repairs:
+      - "OP-DEC-03 / RQ-OP-02: retire 348-line families/immune.rs onto ImmuneScreenPort / pfp_immune without omega_epistemic_immune_system Cargo dep"
+      - "OP-DEC-04 / RQ-OP-02: host wf19, wf41, wf51 to reach 45 HostedFamily + 3 CLI = 48/48 parity"
+  - path: code/rust/protocol/obstruction_transfer
+    crate_name: omega_obstruction_transfer
+    file_count: 8
+    rs_count: 3
+    disposition: canonical_live_owner_l1_l5_ddc_transfer_replay
+  - path: code/rust/math/operad_theory
+    crate_name: engine_operad_theory
+    file_count: 38
+    rs_count: 35
+    disposition: canonical_live_owner_5tier_theory_and_estate_kernel
+    pending_repairs:
+      - "OBS-03 / OP-DEC-05 / RQ-OP-03: close OperadColour::new behind admit_colour / C_10 (UNDECLARED_COLOUR) and replace starts_with('id_') in OperationId::is_identity"
+
+world_c_rust_references:
+  - path: code/rust/anomalon/crates_rs/omega_operad_canon
+    present_on_disk: true
+    file_count: 1
+    files:
+      - code/rust/anomalon/crates_rs/omega_operad_canon/tests/wire_reader.rs
+    disposition: wave2_port_wire_reader_test_into_world_b
+  - path: code/rust/anomalon/crates_rs/omega_operads
+    present_on_disk: false
+    file_count: 0
+    disposition: absent_on_disk_all_basenames_matched_in_world_b
+    notes: >-
+      Zero missing files were copied from anomalon/omega_engine/crates_rs/omega_operads
+      into code/rust/anomalon/crates_rs/omega_operads because all .rs basenames
+      already matched code/rust/protocol/operads/ per RUST_COPY_INVENTORY.md.
+  - path: code/rust/anomalon/crates_rs/pfp_operads
+    present_on_disk: true
+    file_count: 1
+    files:
+      - code/rust/anomalon/crates_rs/pfp_operads/tests/wire_reader.rs
+    disposition: wave2_port_wire_reader_test_into_world_b
+
+read_only_dependencies:
+  - dependency: ImmuneScreenPort
+    provider_topic: eis
+    local_contract_path: experiments/anomalon/operads/contracts.py
+    invariant: >-
+      Operads consumes ImmuneScreenPort as a narrow structural protocol with
+      zero imports from eis internals and zero Cargo dependency on
+      omega_epistemic_immune_system (RQ-OP-02, OPP-11).
+  - dependency: experiments/pfp/pfp_core/shared_modules
+    provider_topic: pfp
+    paths:
+      - experiments/pfp/pfp_core/fidelity.py
+      - experiments/pfp/pfp_core/funnel_v1rc.py
+      - experiments/pfp/pfp_core/legacy_importer.py
+      - experiments/pfp/pfp_core/llm_mechanisms.py
+      - experiments/pfp/pfp_core/normalize.py
+      - experiments/pfp/pfp_core/outer_loop_v1rc.py
+      - experiments/pfp/pfp_core/release_surface_v1rc.py
+      - experiments/pfp/pfp_core/sequential_ablation_v1rc.py
+    invariant: "Read-only contract and normalization consumers."
+  - dependency: code/rust/runtime/symbol_host_runtime
+    provider_topic: pfp
+    paths:
+      - code/rust/runtime/symbol_host_runtime/operad.rs
+      - code/rust/runtime/symbol_host_runtime/operand.rs
+    invariant: >-
+      PromptColour, OperadTree, CongruenceIdeal, AnnihilatorDecoy, and
+      SkillOperandV1 (OBS-05 select_operands_for_injection_checked repaired in Wave 0).
+  - dependency: experiments/anomalon/operating_system
+    provider_topic: operating_system
+    invariant: "Single OEOS FFI seam for operad_ledger.py and host binary calls."
+  - dependency: education/anomalon/002_oeop
+    provider_topic: education_reference
+    invariant: "Read-only OEOP curriculum and WasOperads.lean reference."
+
+open_decisions:
+  - id: OP-DEC-01
+    topic: "Converge 4 live Rust operad crates with experiments/pfp/operads v0.0 reference oracle"
+    default_option: A
+    status: OPEN
+  - id: OP-DEC-02
+    topic: "Ratify D-wo_005-1 Rows 6-8 retaining code/rust/protocol/ as canonical over experiments/pfp/code/rust/"
+    default_option: c
+    status: OPEN_FORMAL_RULING_LOCKED_IN_WAVE0
+  - id: OP-DEC-03
+    topic: "Retire code/rust/protocol/pfp_operads/families/immune.rs (348 lines) onto ImmuneScreenPort / pfp_immune"
+    default_option: A
+    status: OPEN
+  - id: OP-DEC-04
+    topic: "Host remaining WF19, WF41, WF51 in code/rust/protocol/pfp_operads/families/ (48/48 parity)"
+    default_option: A
+    status: OPEN
+  - id: OP-DEC-05
+    topic: "Gate engine_operad_theory::foundation::OperadColour::new behind admit_colour / C_10"
+    default_option: B_then_A
+    status: OPEN
+  - id: OP-DEC-06
+    topic: "Replace f64 in code/rust/protocol/operads/skill_garden.rs with integer microseconds and BigRational"
+    default_option: A
+    status: OPEN
+  - id: D-wo_005-1
+    topic: "Rust crate ownership across World A / World B / World C (Rows 6-8)"
+    status: LOCKED_IN_WAVE0_SPINE_LOCK
+    wave0_ref: experiments/anomalon/wave0_spine_lock.json
+
+negative_controls_retained:
+  - id: WF52
+    path: experiments/pfp/workflows/wf52_finite_qm_benchmark/README.md
+    finding: "0/24 error-free answers across frozen live attempts + NATIVE_BINARY_CHANGED custody failure"
+  - id: WF53
+    path: experiments/pfp/workflows/wf53_industry_replacement_benchmark/README.md
+    finding: "Zero offline delivery delta (pfp_eis_pciv_regulated == direct_with_public_checks on t1-t4)"
+  - id: GUEST_SHOWCASE_V1RC
+    path: experiments/pfp/plans/GUEST_SHOWCASE_V1RC.md
+    finding: "Zero holdout delta (full loop == PFP alone); deploy_showcase_v1rc.yml and PfpKernel.lean absent"
+  - id: R2_R4_IN_PROMPT_VS_HOST
+    path: experiments/woland/design/02_EXACT_OPERADS_AND_REUSE.md
+    finding: "-0.001 in-prompt guidance delta vs +0.268 deterministic host enforcement delta"
+  - id: COPP_V2_COMPACT_14_30X
+    path: experiments/woland/design/P2_EXACT_OPERADS_AND_REUSE.md
+    finding: "14.30x token ratio (18162 -> 1270); pilot_008 empty output recorded passed=true; LEXICAL_COMPRESSION_NOT_VERIFICATION"
+  - id: OMEGA_SANDBOX_ISOLATION_UNAVAILABLE
+    path: code/rust/protocol/sandbox
+    finding: "Posix and Windows sandbox backends fail closed with IsolationUnavailable"
+  - id: HOST_SUPPLIED_RELATION_ROLES
+    path: experiments/anomalon/operads/DESIGN.md
+    finding: "Cross-disguise transport uses host-supplied relation_roles, not autonomous model-learned abstraction"

@@ -110,9 +110,34 @@ class SwarmBoutResultV1:
     authority_effect: str = "None"
 
 
+def _canonicalize_omega_v1(value: Any) -> Any:
+    """Enforce omega-canonical-v1 (W-02): forbid floats and implicit str coercions."""
+    if value is None or type(value) in (bool, int, str):
+        return value
+    if type(value) is float:
+        raise ValueError(f"CANONICAL_FLOAT_REFUSED: float {value!r} forbidden in omega-canonical-v1")
+    if isinstance(value, (list, tuple)):
+        return [_canonicalize_omega_v1(item) for item in value]
+    if isinstance(value, dict):
+        out: dict[str, Any] = {}
+        for k, v in value.items():
+            if type(k) is not str:
+                raise ValueError(f"CANONICAL_UNSUPPORTED_TYPE: non-str key {type(k).__name__}")
+            out[k] = _canonicalize_omega_v1(v)
+        return out
+    raise ValueError(f"CANONICAL_UNSUPPORTED_TYPE: {type(value).__name__} unsupported in omega-canonical-v1")
+
+
 def _digest(value: Any) -> str:
+    canonical = _canonicalize_omega_v1(value)
     return hashlib.sha256(
-        json.dumps(value, sort_keys=True, ensure_ascii=False, default=str).encode("utf-8")
+        json.dumps(
+            canonical,
+            sort_keys=True,
+            separators=(",", ":"),
+            ensure_ascii=False,
+            allow_nan=False,
+        ).encode("utf-8")
     ).hexdigest()
 
 

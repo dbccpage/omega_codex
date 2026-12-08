@@ -28,6 +28,7 @@ pub mod domains;
 pub mod duality;
 pub mod fence;
 pub mod immune;
+pub mod immune_port;
 pub mod labelled;
 pub mod layer4;
 pub mod layer5;
@@ -49,6 +50,7 @@ pub mod wf15;
 pub mod wf16;
 pub mod wf17;
 pub mod wf18;
+pub mod wf19;
 pub mod wf20;
 pub mod wf21;
 pub mod wf22;
@@ -70,6 +72,7 @@ pub mod wf37;
 pub mod wf38;
 pub mod wf39;
 pub mod wf40;
+pub mod wf41;
 pub mod wf42;
 pub mod wf43;
 pub mod wf44;
@@ -78,6 +81,7 @@ pub mod wf46;
 pub mod wf47;
 pub mod wf48;
 pub mod wf49;
+pub mod wf51;
 pub mod xor;
 
 use serde::{Deserialize, Serialize};
@@ -134,6 +138,7 @@ pub const FAMILIES: &[&Family] = &[
     &wf16::FAMILY,
     &wf17::FAMILY,
     &wf18::FAMILY,
+    &wf19::FAMILY,
     &wf20::FAMILY,
     &wf21::FAMILY,
     &wf22::FAMILY,
@@ -155,6 +160,7 @@ pub const FAMILIES: &[&Family] = &[
     &wf38::FAMILY,
     &wf39::FAMILY,
     &wf40::FAMILY,
+    &wf41::FAMILY,
     &wf42::FAMILY,
     &wf43::FAMILY,
     &wf44::FAMILY,
@@ -163,6 +169,7 @@ pub const FAMILIES: &[&Family] = &[
     &wf47::FAMILY,
     &wf48::FAMILY,
     &wf49::FAMILY,
+    &wf51::FAMILY,
 ];
 
 /// A question the host wants put to the model.
