@@ -165,6 +165,7 @@ roots = [
   "QuantGapHeight",
   "QuantGapHeightProof",
   "QuantGapWitness",
+  "OneRayQuadBridge",
   "DirectProductBenchmark",
   "ApproxTripleFloorBridge",
 ]

@@ -198,13 +198,12 @@ structure Q6WitnessTerms where
     (∀ x : Cube156, 0 < evalReal q6ResidualPoly (fun i => (x i).val)) →
     Q6AlgebraicHeightTerms q6ResidualPoly
 
-/-- `Q6-WITNESS`: constructs `GlobalGapWitness q6Eta` from `Q6WitnessTerms`,
-explicitly parameterized on the imported symmetry/single-ray and §3 algebraic elimination terms. -/
-theorem q6_global_gap_witness (T : Q6WitnessTerms) : GlobalGapWitness q6Eta := by
-  refine ⟨q6Eta_pos, fun B hU => ?_⟩
-  have hPos : ∀ x : Cube156, 0 < evalReal q6ResidualPoly (fun i => (x i).val) :=
-    q6ResidualPoly_pos_on_cube T.clock
-  have hH : Q6AlgebraicHeightTerms q6ResidualPoly := T.heightOf hPos
+/-- Given any algebraic height terms certificate `hH` for `q6ResidualPoly` and four unitaries `B`,
+extracts one retained probability index `k : Fin 126` whose deviation exceeds `2 * q6Eta`. -/
+theorem exists_gt_two_eta_of_heightTerms
+    (hH : Q6AlgebraicHeightTerms q6ResidualPoly)
+    {B : Fin 4 → CMatrix} (hU : ∀ a : Fin 4, (B a).conjTranspose * B a = 1) :
+    ∃ k : Fin 126, |origProb B (tupleAt k) - (1 : ℝ) / 6| > 2 * (q6Eta : ℝ) := by
   have hTenMu : (10 : ℝ) ^ (-(12756 * (q6N : ℤ))) ≤ 10 * hH.minVal :=
     ten_mu_ge_pow10 q6ResidualPoly hH
   have hB0_comm : B 0 * (B 0).conjTranspose = 1 :=
@@ -250,11 +249,22 @@ theorem q6_global_gap_witness (T : Q6WitnessTerms) : GlobalGapWitness q6Eta := b
       10 * ∑ k : Fin 126, (6 * origProb B (tupleAt k) - 1) ^ 2 := by
     rw [← hEval]
     linarith
-  obtain ⟨k, hk⟩ := exists_gt_two_eta_of_min_bound hU hSumMin
+  exact exists_gt_two_eta_of_min_bound hU hSumMin
+
+/-- Constructs `GlobalGapWitness q6Eta` from any `Q6AlgebraicHeightTerms q6ResidualPoly` bundle. -/
+theorem q6_global_gap_witness_of_heightTerms
+    (hH : Q6AlgebraicHeightTerms q6ResidualPoly) : GlobalGapWitness q6Eta := by
+  refine ⟨q6Eta_pos, fun B hU => ?_⟩
+  obtain ⟨k, hk⟩ := exists_gt_two_eta_of_heightTerms hH hU
   have hetaPos : (0 : ℝ) < (q6Eta : ℝ) := Rat.cast_pos.mpr q6Eta_pos
   refine ⟨(tupleAt k).1, (tupleAt k).2.1, tupleAt_lt k, (tupleAt k).2.2.1, (tupleAt k).2.2.2, ?_⟩
   change |origProb B (tupleAt k) - (1 : ℝ) / 6| > (q6Eta : ℝ)
   linarith
+
+/-- `Q6-WITNESS`: constructs `GlobalGapWitness q6Eta` from `Q6WitnessTerms`,
+explicitly parameterized on the imported symmetry/single-ray and §3 algebraic elimination terms. -/
+theorem q6_global_gap_witness (T : Q6WitnessTerms) : GlobalGapWitness q6Eta :=
+  q6_global_gap_witness_of_heightTerms (T.heightOf (q6ResidualPoly_pos_on_cube T.clock))
 
 /-- `Q6-WITNESS` with §3 algebraic height elimination unconditionally discharged
 by `QuantGapHeightProof.q6ResidualPoly_heightTerms`: constructs `GlobalGapWitness q6Eta`
