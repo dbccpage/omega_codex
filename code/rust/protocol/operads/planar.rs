@@ -158,15 +158,21 @@ fn index(value: &Value) -> Result<BigInt, Refusal> {
     Err(Refusal::new("BAD_INDEX", "index must be an exact integer"))
 }
 
+fn admitted_kernel_colour(name: &str) -> Result<OperadColour, String> {
+    let admitted = omega_operad_canon::OperadColour::try_admit(name)
+        .map_err(|_| format!("undeclared sort {name}"))?;
+    OperadColour::new(admitted.as_str())
+}
+
 fn core_operation(value: &OperadOperation, name: &str) -> Result<Operation, Refusal> {
     let failure = |message| Refusal::new("OEWAS_OPERAD_KERNEL_REFUSED", message);
     let inputs = value
         .source_colours
         .iter()
-        .map(|colour| OperadColour::new(colour.clone()))
+        .map(|colour| admitted_kernel_colour(colour))
         .collect::<Result<Vec<_>, _>>()
         .map_err(failure)?;
-    let output = OperadColour::new(value.target_colour.clone()).map_err(failure)?;
+    let output = admitted_kernel_colour(&value.target_colour).map_err(failure)?;
     // The mathematical calculation uses internal labels; source operation names
     // remain byte-preserved in the returned workflow record, including whitespace.
     Ok(Operation::new_generator(
@@ -384,5 +390,20 @@ mod l4_boundary_tests_d82282cd {
         assert!(zero_cap.is_err());
         assert_eq!(BoundaryErrord82282cd::EmptyAdmission.violated_invariant(), "admitted_items >= 1");
         assert_eq!(BoundaryErrord82282cd::CapacityZero.violated_invariant(), "capacity_bound >= 1");
+    }
+}
+
+#[cfg(test)]
+mod colour_admission {
+    use super::admitted_kernel_colour;
+
+    #[test]
+    fn undeclared_colour_is_refused() {
+        assert_eq!(
+            omega_operad_canon::OperadColour::try_admit("NotAColour"),
+            Err(omega_operad_canon::ColourAdmitError::UndeclaredSort)
+        );
+        assert!(admitted_kernel_colour("NotAColour").is_err());
+        assert!(admitted_kernel_colour("Proof").is_ok());
     }
 }

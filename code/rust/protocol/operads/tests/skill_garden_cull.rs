@@ -23,6 +23,10 @@ fn malformed_numeric_policy_is_a_typed_refusal() {
         ("new_skill_grace_days", json!(-1)),
         ("max_candidate_fraction", json!(true)),
         ("max_candidate_fraction", json!(1.1)),
+        ("max_candidate_fraction", json!(-0.1)),
+        ("max_candidate_fraction", json!("NaN")),
+        ("max_candidate_fraction", json!("Inf")),
+        ("max_candidate_fraction", json!("Infinity")),
     ] {
         let mut request = cases[0]["request"].clone();
         request["policy"][field] = value;
@@ -31,6 +35,127 @@ fn malformed_numeric_policy_is_a_typed_refusal() {
             "SKILL_CULL_INPUT_INVALID"
         );
     }
+}
+
+const DAY_US: i64 = 86_400_000_000;
+
+fn nominate(fraction: &str, roster: &[&str], unused: &[&str], span_us: i64) -> Value {
+    let last = 1_790_812_800_000_000_i64;
+    let mut last_used = serde_json::Map::new();
+    for name in roster {
+        if unused.contains(name) {
+            continue;
+        }
+        last_used.insert(
+            (*name).to_string(),
+            json!({"at_us": last, "date": "2026-10-01"}),
+        );
+    }
+    let fraction_value: Value = serde_json::from_str(fraction).expect("fraction literal");
+    json!({
+        "operation": "nominate",
+        "policy": {
+            "window_days": 30,
+            "sensor_epoch": "2026-06-23",
+            "minimum_ledger_days": 30,
+            "new_skill_grace_days": 45,
+            "max_candidate_fraction": fraction_value,
+            "exempt": {},
+            "approved_by": "a-human",
+            "approved_at": "2026-09-01"
+        },
+        "now_us": last,
+        "first_us": last - span_us,
+        "last_us": last,
+        "roster": roster,
+        "last_used": last_used,
+        "births": {},
+        "parity_green": true
+    })
+}
+
+fn refusal_text(result: &Value) -> String {
+    result["refusals"]
+        .as_array()
+        .expect("refusals")
+        .iter()
+        .filter_map(Value::as_str)
+        .collect::<Vec<_>>()
+        .join("\n")
+}
+
+#[test]
+fn candidate_ceiling_admits_exact_equality_and_refuses_the_next_share() {
+    let equal = execute(&nominate(
+        "0.25",
+        &["a", "b", "c", "dead"],
+        &["dead"],
+        90 * DAY_US,
+    ))
+    .expect("equal share");
+    assert!(
+        refusal_text(&equal).is_empty(),
+        "1/4 equals 0.25 and must not trip the ceiling: {}",
+        refusal_text(&equal)
+    );
+    assert_eq!(equal["candidates"].as_array().expect("candidates").len(), 1);
+
+    let over = execute(&nominate(
+        "0.25",
+        &["a", "b", "dead", "idle"],
+        &["dead", "idle"],
+        90 * DAY_US,
+    ))
+    .expect("over share");
+    assert!(
+        refusal_text(&over).contains("above the 25% ceiling"),
+        "2/4 exceeds 0.25: {}",
+        refusal_text(&over)
+    );
+    assert!(over["candidates"].as_array().expect("candidates").is_empty());
+
+    // 1/3 is strictly above the 16-digit truncation. Binary64 collapses the two.
+    let truncated = execute(&nominate(
+        "0.3333333333333333",
+        &["a", "b", "dead"],
+        &["dead"],
+        90 * DAY_US,
+    ))
+    .expect("truncated third");
+    assert!(
+        refusal_text(&truncated).contains("above the"),
+        "exact 1/3 must exceed 0.3333333333333333: {}",
+        refusal_text(&truncated)
+    );
+}
+
+#[test]
+fn ledger_span_gate_is_exact_to_the_microsecond() {
+    let exact = execute(&nominate(
+        "0.25",
+        &["a", "b", "c", "dead"],
+        &["dead"],
+        30 * DAY_US,
+    ))
+    .expect("exact window");
+    assert!(
+        !refusal_text(&exact).contains("ledger spans"),
+        "a span equal to the minimum must pass: {}",
+        refusal_text(&exact)
+    );
+
+    let short = execute(&nominate(
+        "0.25",
+        &["a", "b", "c", "dead"],
+        &["dead"],
+        30 * DAY_US - 1,
+    ))
+    .expect("short window");
+    assert!(
+        refusal_text(&short).contains("ledger spans"),
+        "one microsecond under the minimum must refuse: {}",
+        refusal_text(&short)
+    );
 }
 
 // Origin: code/rust/src/protocol/operads/tests/skill_garden_cull.rs
