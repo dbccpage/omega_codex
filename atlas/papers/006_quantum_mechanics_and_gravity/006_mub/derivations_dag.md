@@ -784,11 +784,13 @@ Seek a math-only proof of the order-three symmetry for every exact MUB triple
 
 **Holds On (Terms)** Common order-three unitary of eigenvalue multiplicities 2,2,2, fixes one basis raywise and cycles each other basis in two cycles of length three. · This would replace the imported coverage step. The Fourier bridge and Sun Theorem 8.2 then give positivity without a classification into strata. · Current certified ray regions are local and do not imply this symmetry.
 
-The proposed C2 row-quotient dichotomy fails even for the dephased order-six Fourier matrix. Rows 0 and 3 give three copies each of +1 and −1. This counterexample leaves the common-clock question for exact triples open.
+The proposed C2 row-quotient dichotomy fails even for the dephased order-six Fourier matrix (rows 0 and 3 give three copies each of +1 and -1). Additionally, pure C0/C1 projection-composition and quadratic/cubic matrix identities on X = 6vv^* - I_6 admit exact countermodels via orthogonal 5D subspaces D_0,D_1,D_2 in (6P - I_6)^perp, and full MASA + Bargmann 3-cycle data reduce faithfully to torus feasibility |z| = |A^* z| = |B^* z| = 1.
 
 Lean types the open order-three clock symmetry obligation and shows on declared Terms that it yields q6ResidualPoly > 0 under Sun Theorem 8.2 (stays OPEN). `HasOrderThreeClockSymmetry`, `OrderThreeTripleSymmetry`, `residualF_pos_of_order_three_symmetry`. [QuantGapTriples.lean](../../../../fm/lean/Math/MUB/QuantGapTriples.lean)
 
-**Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md) · [QuantGapTriples.lean](../../../../fm/lean/Math/MUB/QuantGapTriples.lean) · [mub_gap_identities.rs](code/src/mub_gap_identities.rs) · [slice_C_stall.md](quantitative-gap/slice_C_stall.md)
+Lean proves C0 orthogonality of traceless diagonal subspaces, row-norm 5 for any unbiased quadratic solution, and the exact cubic gap 120 - sum lambda_i^3 = sum (5 - lambda_i)(lambda_i + 1)^2 >= 0; abstract D_0,D_1,D_2 in X^perp countermodels block projection-only closure, leaving torus feasibility (|z|=|A^* z|=|B^* z|=1) open without classification. `IsUnbiasedQuadMatrix`, `mub_diag_orthogonality`, `diag_sq_eq_five_of_quad_matrix`, `cubic_trace_gap_identity`. [OneRayQuadBridge.lean](../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean)
+
+**Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md) · [QuantGapTriples.lean](../../../../fm/lean/Math/MUB/QuantGapTriples.lean) · [mub_gap_identities.rs](code/src/mub_gap_identities.rs) · [slice_C_stall.md](quantitative-gap/slice_C_stall.md) · [one_ray_quad_report.md](quantitative-gap/one_ray_quad_report.md) · [OneRayQuadBridge.lean](../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean)
 
 ## Q6-BOUND
 
@@ -820,7 +822,9 @@ Return a violating tuple in the original measurement ordering
 
 Given a retained deviation above twice q6Eta, sound enclosures of width at most q6Eta suffice for the finite selector to return a violating index. The global existence theorem takes both fields of ExactTripleClockTerms and uses positivity to construct the height witness. `selectWitnessIndex`, `selectWitnessIndex_some`, `selectWitnessIndex_sound`, `Q6WitnessTerms`, `q6_global_gap_witness`, `q6_global_gap_witness_of_clock`. [QuantGapWitness.lean](../../../../fm/lean/Math/MUB/QuantGapWitness.lean)
 
-**Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md) · [QuantGapWitness.lean](../../../../fm/lean/Math/MUB/QuantGapWitness.lean) · [QuantGapHeightProof.lean](../../../../fm/lean/Math/MUB/QuantGapHeightProof.lean)
+Lean proves the exact equivalence between IsUnbiasedQuadMatrix ![1,A,B] X and a common unbiased unit vector, and composes ¬∃X IsUnbiasedQuadMatrix directly through QuantGapHeightProof to GlobalGapWitness q6Eta independently of ExactTripleClockTerms. `IsUnbiasedQuadMatrix`, `isUnbiasedQuadMatrix_iff_common_ray`, `q6ResidualPoly_pos_of_no_quad_matrix`, `q6_global_gap_witness_of_no_quad_matrix`. [OneRayQuadBridge.lean](../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean)
+
+**Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md) · [QuantGapWitness.lean](../../../../fm/lean/Math/MUB/QuantGapWitness.lean) · [QuantGapHeightProof.lean](../../../../fm/lean/Math/MUB/QuantGapHeightProof.lean) · [one_ray_quad_report.md](quantitative-gap/one_ray_quad_report.md) · [OneRayQuadBridge.lean](../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean)
 
 ## Supporting Fourier results
 
