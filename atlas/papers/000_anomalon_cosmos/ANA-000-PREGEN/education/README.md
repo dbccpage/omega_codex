@@ -17,10 +17,10 @@ aliases:
 - 000_pre_genesis
 - 001_pregenesis
 related:
-- ../004_u1_genesis/primitives/README.md
-- ../002_sn/README.md
-- ../003_mssn/README.md
-- ../9_omega_engine_documentation/004_oepfp/README.md
+- ../../ANA-003-GEN/education/primitives/README.md
+- ../../ANA-001-SN/education/README.md
+- ../../ANA-002-MSSN/education/README.md
+- ../../../../../experiments/anomalon/000_oepfp/README.md
 last_verified: 2026-10-06
 ---
 
@@ -28,8 +28,8 @@ last_verified: 2026-10-06
 
 This folder was `education/000_eschaton/pregenesis`.
 
-Previous: [000_u0_eschaton](../000_u0_eschaton/README.md).
-Next: [002_sn](../002_sn/README.md).
+Previous: [levels/](../levels/README.md).
+Next: [ANA-001-SN](../../ANA-001-SN/education/README.md).
 
 **AuthorityEffect:** None.
 
@@ -52,15 +52,18 @@ the repository; see the pull request that made this change for the list.
 | Path | Role |
 | --- | --- |
 | [`sources/`](sources/README.md) | The primary record: design, two trial transcripts, the replay prompt pack and transcript, and the analysis. Every citation points here. |
+| [`audio_transcripts/`](audio_transcripts/README.md) | Verbatim audio-discussion transcripts (`19L57G1` and Greenfield sessions) retained in place. |
 | [`01_experiment_design.md`](01_experiment_design.md) | The question, the principle "constrain epistemology, not mathematics", the hidden comparison targets, the pre-registered branches. |
 | [`02_trial_record.md`](02_trial_record.md) | What was sent and what came back, prompt by prompt, with exact quotes. |
 | [`03_results_and_arguments.md`](03_results_and_arguments.md) | The seven statements drawn from the trials, each labelled by kind; proofs of forced separation and replay necessity. |
 | [`04_named_failure_modes.md`](04_named_failure_modes.md) | Names for the failures observed, each tied to its reply, and how PFP answers them. |
 | [`05_method_lessons.md`](05_method_lessons.md) | Working practice for running such trials. |
-| [`curriculum/`](curriculum/README.md) | Eight lessons with objectives, readings, exercises, answers, and 4-phase learning progression. |
-| [`video/script.yaml`](video/script.yaml) | Narration and visuals for the explainer video. |
-| [`grammar/`](grammar/README.md) | `pre_genesis.ebnf`: a notation for the inscriptions that occurred, with conformance cases. |
+| [`../levels/`](../levels/README.md) | Original-system encyclopedia integrating the teaching exercises, transcripts, and `pre_genesis.ebnf`. |
+| [`../docs/pre_genesis_sources_and_listed_history.md`](../docs/pre_genesis_sources_and_listed_history.md) | Composed reference covering `sources/` and the constructive listed-history summary note. |
+| [`../grammar/`](../grammar/README.md) | `pre_genesis.ebnf`: a notation for the inscriptions that occurred, with conformance cases. |
+| [`../rewriting/rewriting_strategies_pregen_wire.md`](../rewriting/rewriting_strategies_pregen_wire.md) | Pre-Genesis wire rewriting specification and strategies (`PG1`–`PG8`). |
 | [`code/`](code/) | `check_pre_genesis.py` and its tests. |
+| [`lean4/`](lean4/ListedHistorySummary.lean) | Choice-free listed-history reconstruction in Lean 4. |
 
 Naming convention shared with the sibling strands: a strand directory is
 `NNN_<snake_case_slug>`; its grammar is `grammar/<slug>.ebnf` beside
@@ -96,6 +99,6 @@ reading order. Links are relative POSIX paths.
 ## Verification
 
 ```bash
-py -3.12 education/001_pregenesis/code/check_pre_genesis.py
-py -3.12 -m pytest education/001_pregenesis/code/tests/test_pre_genesis_grammar.py
+py -3.12 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/code/check_pre_genesis.py
+py -3.12 -m pytest atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/code/tests/test_pre_genesis_grammar.py
 ```

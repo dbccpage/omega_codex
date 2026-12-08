@@ -49,4 +49,4 @@ The [one-retake proof](ConcernRetake.lean) imports `Participation`. After buildi
 
 Liv and Tom both kept take 7 for private review. Liv withdraws. If she keeps it again, both endorsements stand. If Tom also withdrew before Liv's new keep, his is still missing. A joint “no” fits both histories. Even two individual yes/no answers lose the ID that makes a later withdrawal valid.
 
-[DecisionMemory.lean](DecisionMemory.lean) proves that retaining the next filing ID and the current keep ID for each question suffices for every finite sequence of these filings. The [Woland study and U1 review](../../../experiments/0_u0_u1_genesis_results/u0_decision_memory/README.md) follow an actual schema check through withdrawal, revision and a disposable test action.
+[DecisionMemory.lean](DecisionMemory.lean) proves that retaining the next filing ID and the current keep ID for each question suffices for every finite sequence of these filings. The [Woland study and U1 review](../../../../atlas/papers/000_anomalon_cosmos/ANA-003-GEN/docs/u0_decision_memory/README.md) follow an actual schema check through withdrawal, revision and a disposable test action.

@@ -2,7 +2,7 @@
 
 Python standard library only, zero mocks/stubs, zero fallback digests. Mirrors
 the core structures in `GenesisAtlas.Ch01` and `GenesisAtlas.Ch02` and loads the
-committed `experiments/0_u0_u1_genesis_results/u0_decision_memory/` receipts directly from disk.
+committed `atlas/papers/000_anomalon_cosmos/ANA-003-GEN/docs/u0_decision_memory/` receipts directly from disk.
 """
 
 from __future__ import annotations
@@ -124,7 +124,7 @@ def check_u0_decision_memory_census(
     write_effects: frozenset[str] = frozenset({"APPLIED", "ACK_MISSING"}),
 ) -> dict[str, object]:
     """Recount the real committed U0 decision-memory histories (16 total, 13 Verified)."""
-    dm_dir = REPO_ROOT / "experiments" / "0_u0_u1_genesis_results" / "u0_decision_memory"
+    dm_dir = REPO_ROOT / "atlas" / "papers" / "000_anomalon_cosmos" / "ANA-003-GEN" / "docs" / "u0_decision_memory"
     rec_file = receipt_path or (dm_dir / "receipt.json")
     rev_file = review_path or (dm_dir / "reference_review.json")
 

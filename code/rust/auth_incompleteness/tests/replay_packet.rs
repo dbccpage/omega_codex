@@ -373,8 +373,8 @@ fn evaluation_follows_the_table() {
 
 #[test]
 fn map_path_redirects_only_licensed_prefixes() {
-    assert_eq!(rp::map_path("lean4/genx/lean-toolchain"), "experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/reconstructed/lean-toolchain");
-    assert_eq!(rp::map_path(&format!("{}x.json", rp::ORIGINAL_PREFIX)), "experiments/0_u0_u1_genesis_results/authorization_incompleteness/evidence/original/x.json");
+    assert_eq!(rp::map_path("lean4/genx/lean-toolchain"), "atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/authorization_incompleteness/evidence/reconstructed/lean-toolchain");
+    assert_eq!(rp::map_path(&format!("{}x.json", rp::ORIGINAL_PREFIX)), "atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/x.json");
     assert_eq!(rp::map_path("other/x.json"), "other/x.json");
 }
 

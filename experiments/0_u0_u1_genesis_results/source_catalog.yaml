@@ -108,7 +108,7 @@ reading_path:
     folders:
     - dag/derivations/03_finite_obstruction
     - atlas/archive/002_finite_obstruction_calculus
-    - experiments/0_u0_u1_genesis_results/u0_decision_memory
+    - atlas/papers/000_anomalon_cosmos/ANA-003-GEN/docs/u0_decision_memory
     - experiments/0_u0_u1_genesis_results/finite_record_controls
   - id: authorization
     title: From a checked result to a permitted action
@@ -119,15 +119,15 @@ reading_path:
     result: A shared report can hide opposite contract answers. A verified packet can stay open under its policy.
     open: An arbitrary proposal language still needs an encoding, validity-preserving reduction, and decision-class correspondence.
     read:
-    - experiments/0_u0_u1_genesis_results/authorization_incompleteness/README.md
-    - experiments/0_u0_u1_genesis_results/authorization_incompleteness/paper.md
+    - atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/authorization_incompleteness/README.md
+    - atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/authorization_incompleteness/paper.md
     - education/000_u0_eschaton/levels/12_may_i_write.md
     - dag/derivations/04_authorization/README.md
     - fm/lean/Authorization/AuthIncompleteness/Core.lean
     - fm/lean/U1/19L57G1/Replay.lean
     - atlas/archive/002_finite_obstruction_calculus/160_the_authority_firewall_a_machine_checked_separation_of_evidence_from_authority_in_finite_systems/README.md
     folders:
-    - experiments/0_u0_u1_genesis_results/authorization_incompleteness
+    - atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/authorization_incompleteness
     - code/rust/auth_incompleteness
     - dag/derivations/04_authorization
     - fm/lean/Authorization
@@ -395,7 +395,7 @@ reading_path:
       - atlas/archive/005_local_green_global_red_lggr/editable_chord_square.md
       - atlas/archive/005_local_green_global_red_lggr/hidden_chord_square.md
       - dag/derivations/03_finite_obstruction/der_338_hidden_chord_square.md
-      - experiments/0_u0_u1_genesis_results/authorization_incompleteness/README.md
+      - atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/authorization_incompleteness/README.md
       - fm/lean/U1/19L57G1/Replay.lean
       declarations: [DER-338, equal_finite_cost_iff, no_common_edit, observation_resolves_iff, terminal_policy_is_not_selected_by_verification]
     open_bridge:
@@ -518,7 +518,7 @@ reading_path:
     open_question: "Which report refinements are available under the terms of a new repair problem?"
     sources:
     - dag/derivations/03_finite_obstruction/der_338_hidden_chord_square.md
-    - experiments/0_u0_u1_genesis_results/authorization_incompleteness/README.md
+    - atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/authorization_incompleteness/README.md
   - id: what_survives_a_loop
     title: What survives a loop?
     path: experiments/0_u0_u1_genesis_results/reading_path/05_what_survives_a_loop.md
@@ -630,11 +630,11 @@ related_files:
   location: experiments/riemann_hypo/code/python/grh_projection/check_average.py
   summary: Compares a small finite character average with the expected residue-class selector coefficient by coefficient.
 - file_name: README.md
-  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/README.md
+  location: atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/authorization_incompleteness/README.md
   summary: Start with two halted runs and the question of whether the cell is blank. Maps report adequacy and decision
     policy across Genesis, WDP and Finite Obstruction Calculus. Gives proof pointers and the Rust replay command.
 - file_name: paper.md
-  location: experiments/0_u0_u1_genesis_results/authorization_incompleteness/paper.md
+  location: atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/authorization_incompleteness/paper.md
   summary: Maintained manuscript on report adequacy, evaluation, Primitive Difference interfaces, replay and terminal
     policies, and class-relative computability limits. Tracks the terms still owed for an arbitrary proposal language.
 - file_name: README.md

@@ -7,7 +7,7 @@ from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[2]
-EDITIONS = ROOT / "atlas/papers/004_cognitive_warfare_and_limits_of_knowing"
+EDITIONS = ROOT / "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS"
 RECORDED_ROOT = Path("atlas/archive/100_cognitive_warfare")
 
 
@@ -15,6 +15,7 @@ def main():
     spec = importlib.util.spec_from_file_location("reading_edition", EDITIONS / "verify_papers_009_010.py")
     archive = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(archive)
+    archive.REPO = ROOT
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("paper", choices=archive.PAPERS)
     parser.add_argument("--legacy-parent", type=Path)

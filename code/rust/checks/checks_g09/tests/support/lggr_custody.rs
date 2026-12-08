@@ -13,6 +13,7 @@ pub fn input_path(root: &Path, recorded: &str) -> PathBuf {
         .or_else(|| recorded.strip_prefix("atlas/archive/050_lggr_local_green_global_red/"))
     {
         return root.join("atlas/papers/005_local_green_global_red_lggr").join(file);
+        return root.join("atlas/papers/000_anomalon_cosmos/ANA-005-LGGR").join(file);
     }
     if let Some(file) = recorded.strip_prefix("code/rust/checks/") {
         return root.join("code/rust/checks").join(file);

@@ -154,6 +154,31 @@ fn archive_papers_fallback(root: &Path, key: &str, direct: PathBuf) -> PathBuf {
         if papers.exists() {
             return papers;
         }
+        if let Some(sub) = rest.strip_prefix("004_cognitive_warfare_and_limits_of_knowing/") {
+            let moved = root.join("atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS").join(sub);
+            if moved.exists() {
+                return moved;
+            }
+        }
+        if let Some(sub) = rest.strip_prefix("005_local_green_global_red_lggr/") {
+            let moved = root.join("atlas/papers/000_anomalon_cosmos/ANA-005-LGGR").join(sub);
+            if moved.exists() {
+                return moved;
+            }
+        }
+        return direct;
+    }
+    for (old_prefix, new_prefix) in [
+        ("atlas/papers/004_cognitive_warfare_and_limits_of_knowing/", "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/"),
+        ("atlas/papers/005_local_green_global_red_lggr/", "atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/"),
+        ("experiments/0_u0_u1_genesis_results/authorization_incompleteness/", "atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/authorization_incompleteness/"),
+    ] {
+        if let Some(rest) = key.strip_prefix(old_prefix) {
+            let moved = root.join(new_prefix).join(rest);
+            if moved.exists() {
+                return moved;
+            }
+        }
     }
     direct
 }
@@ -260,6 +285,7 @@ mod tests {
         let root = repo_root();
         let expected = root.join(
             "atlas/papers/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean",
+            "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean",
         );
         assert!(expected.is_file(), "expected moved Lean source at {}", expected.display());
 

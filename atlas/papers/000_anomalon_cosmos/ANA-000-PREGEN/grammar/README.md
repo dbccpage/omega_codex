@@ -4,7 +4,7 @@
 
 `pre_genesis.ebnf` is later host notation for the recorded inscriptions and lists of them.
 It was not a grammar tested by the original trials. It is written in the EBNF subset of
-[`check_grammars.py`](../../../atlas/papers/000_genesis/code/grammar/check_grammars.py):
+[`check_grammars.py`](../../ANA-003-GEN/code/grammar/check_grammars.py):
 `=`, `;`, `,`, `|`, `{ }`, `[ ]`, `( )`, `(* *)` comments and double-quoted
 terminals; lowercase rule names; exact full-length matching with no whitespace
 skipping; no nullable repetition.
@@ -13,10 +13,10 @@ skipping; no nullable repetition.
 
 The inscription alphabet is { `<`, `>`, `a`, `b` }. The list notation additionally
 uses `{`, `}` and `,`. The delimiters and payload glyphs occur in
-the trial transcripts in [`../sources/`](../sources/README.md); `<b>` never occurs in them, and `b` occurs only inside `<ab>`.
+the trial transcripts in [`../education/sources/`](../education/sources/README.md); `<b>` never occurs in them, and `b` occurs only inside `<ab>`.
 The Sigma36 glyphs, the directed cut `<a->b>` and the admission events belong
-to [`genesis.ebnf`](../../004_u1_genesis/primitives/grammar/genesis.ebnf) and
-[`sn.ebnf`](../../002_sn/grammar/sn.ebnf).
+to [`genesis.ebnf`](../../ANA-003-GEN/education/primitives/grammar/genesis.ebnf) and
+[`sn.ebnf`](../../ANA-001-SN/education/grammar/sn.ebnf).
 
 ## Four states kept apart
 
@@ -36,11 +36,11 @@ to [`genesis.ebnf`](../../004_u1_genesis/primitives/grammar/genesis.ebnf) and
 | `pre_genesis_regime` | `{}`, `{<>}`, `{<>,<a>}` | `""`, `<>`, `{<>,}`, `{`, `{ <> }`, `{supply(<>)}` |
 
 The cases live in `pre_genesis_conformance_cases.json` and are replayed by
-[`../code/check_pre_genesis.py`](../code/check_pre_genesis.py) and
-[`../code/tests/test_pre_genesis_grammar.py`](../code/tests/test_pre_genesis_grammar.py).
+[`../education/code/check_pre_genesis.py`](../education/code/check_pre_genesis.py) and
+[`../education/code/tests/test_pre_genesis_grammar.py`](../education/code/tests/test_pre_genesis_grammar.py).
 
 ```bash
-py -3.12 education/001_pregenesis/code/check_pre_genesis.py
+py -3.12 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/code/check_pre_genesis.py
 ```
 
 This grammar describes inscriptions. It does not assert that any model
