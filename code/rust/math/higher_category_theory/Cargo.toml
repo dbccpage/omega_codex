@@ -26,3 +26,79 @@ tempfile = "3"
 linear_algebra = { path = "../linear_algebra" }
 engine_number_theory = { path = "../number_theory" }
 
+[[test]]
+name = "adversarial_challenge_tests"
+path = "tests/adversarial_challenge_tests.rs"
+
+[[test]]
+name = "adversarial_stress_tests"
+path = "tests/adversarial_stress_tests.rs"
+
+[[test]]
+name = "bicategory_coherence_tests"
+path = "tests/bicategory_coherence_tests.rs"
+
+[[test]]
+name = "boundary_tests"
+path = "tests/boundary_tests.rs"
+
+[[test]]
+name = "dendroidal_set_mutation_kill_tests"
+path = "tests/dendroidal_set_mutation_kill_tests.rs"
+
+[[test]]
+name = "dendroidal_set_tests"
+path = "tests/dendroidal_set_tests.rs"
+
+[[test]]
+name = "dg_and_derived_tests"
+path = "tests/dg_and_derived_tests.rs"
+
+[[test]]
+name = "double_category_tests"
+path = "tests/double_category_tests.rs"
+
+[[test]]
+name = "enriched_category_tests"
+path = "tests/enriched_category_tests.rs"
+
+[[test]]
+name = "interchange_proptests"
+path = "tests/interchange_proptests.rs"
+
+[[test]]
+name = "mutation_kill_tests"
+path = "tests/mutation_kill_tests.rs"
+
+[[test]]
+name = "operadic_nerve_mutation_kill_tests"
+path = "tests/operadic_nerve_mutation_kill_tests.rs"
+
+[[test]]
+name = "operadic_nerve_tests"
+path = "tests/operadic_nerve_tests.rs"
+
+[[test]]
+name = "phase2_mutation_kill_tests"
+path = "tests/phase2_mutation_kill_tests.rs"
+
+[[test]]
+name = "phase3_hct_tests"
+path = "tests/phase3_hct_tests.rs"
+
+[[test]]
+name = "phase3_mutation_kill_tests"
+path = "tests/phase3_mutation_kill_tests.rs"
+
+[[test]]
+name = "soviet_allocation_tests"
+path = "tests/soviet_allocation_tests.rs"
+
+[[test]]
+name = "test_higher_cell_projector"
+path = "tests/test_higher_cell_projector.rs"
+
+[[test]]
+name = "triangulated_tests"
+path = "tests/triangulated_tests.rs"
+

@@ -30,6 +30,76 @@ sha2 = "0.10"
 [build-dependencies]
 governance = { path = "../../governance" }
 
+[dev-dependencies]
+engine_majorana = { path = "../../sciences/physics/quantum_physics/majorana" }
 
 [lib]
 path = "lib.rs"
+
+[[test]]
+name = "cell_grammar_tests"
+path = "tests/cell_grammar_tests.rs"
+
+[[test]]
+name = "cycle_basis"
+path = "tests/cycle_basis.rs"
+
+[[test]]
+name = "declared_incidence"
+path = "tests/declared_incidence.rs"
+
+[[test]]
+name = "f2_cohomology_tests"
+path = "tests/f2_cohomology_tests.rs"
+
+[[test]]
+name = "finite_poset_tests"
+path = "tests/finite_poset_tests.rs"
+
+[[test]]
+name = "finite_rational_homology"
+path = "tests/finite_rational_homology.rs"
+
+[[test]]
+name = "gf2_cross_crate_tests"
+path = "tests/gf2_cross_crate_tests.rs"
+
+[[test]]
+name = "golden_carrier_manifest_v2"
+path = "tests/golden_carrier_manifest_v2.rs"
+
+[[test]]
+name = "homology_grammar_unit"
+path = "tests/homology_grammar_unit.rs"
+
+[[test]]
+name = "homological_perturbation"
+path = "tests/homological_perturbation.rs"
+
+[[test]]
+name = "integral_chain_equivalence"
+path = "tests/integral_chain_equivalence.rs"
+
+[[test]]
+name = "minimum_sweep_contraction"
+path = "tests/minimum_sweep_contraction.rs"
+
+[[test]]
+name = "observed_incidence"
+path = "tests/observed_incidence.rs"
+
+[[test]]
+name = "permutohedral_contraction"
+path = "tests/permutohedral_contraction.rs"
+
+[[test]]
+name = "restriction_dga"
+path = "tests/restriction_dga.rs"
+
+[[test]]
+name = "tree_cochain_goldens"
+path = "tests/tree_cochain_goldens.rs"
+
+[[test]]
+name = "square_lattice_tests"
+path = "tests/square_lattice_tests.rs"
