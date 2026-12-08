@@ -1,19 +1,19 @@
 {
   "artifacts": [
     {
-      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "content_sha256": "11a1e8f7741e5c617b647e2618425eff577923f868fabd852bd0804f98c9a102",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c0ff1c001c8c03df9d12faa7f75ea336b626360571a8ea44cf405bcc117d2ea5",
+      "content_sha256": "7613baf2be04ba8b009eff99988367b430c82990035d1e907744f79dcfbae85f",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/owe_18_probe_acquisition_transcript_evaluator_converse.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "0547e37b62178cebb488fa610d8a0bd3d41c2a2bcfff04af7ae8ed6325786e80",
+      "content_sha256": "b4a5c0a58536ce968dd880ded340adbca75a0fb4e2d67e54b6eff61788cc3633",
       "kind": "local_disk",
       "path": "dag/derivations/witnessed_difference/der_14800_reasoning_gates_stage8.md",
       "role": "document_reference"

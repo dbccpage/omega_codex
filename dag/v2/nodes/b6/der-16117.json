@@ -25,7 +25,7 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "10223a47dd9d94afdb241eaabb004ebddaa3b0b16aa8a1b7f58564e061fb9bef",
+      "content_sha256": "68344f14933bb72f5d6806af712f5d8bd6d0a8dca66a51d0fbfd2f76c4be7b8f",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/binary_window_cost.rs",
       "role": "rust_implementation"

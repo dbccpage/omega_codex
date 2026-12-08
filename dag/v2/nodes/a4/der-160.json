@@ -61,13 +61,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c1586b270d246b620e293af2c5e12245e5635ae7504524848c007555d3a075b0",
+      "content_sha256": "68bbc845803c75003a80340c50da6348e90f0078d79126006b6f796a500abc15",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_160_record_relative_determination_operator.md",
       "role": "document_reference"

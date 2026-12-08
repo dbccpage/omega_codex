@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "0b5aef1c9c8fedeaba0bf7f364b51264adfd3d017c3999dfa222130904cc17ac",
+      "content_sha256": "db419f06755310386f37cebf97650f3645ba11148173d0c8293ac4e63bfa91da",
       "kind": "local_disk",
       "path": "dag/derivations/integration/source_reviews/2026-11-09-dag-node-text-corrections.md",
       "role": "document_reference"

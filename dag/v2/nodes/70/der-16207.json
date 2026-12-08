@@ -26,7 +26,7 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "075360276979622030d12645d1f4669c9a3bd1db140f7ef36ea0b322636adc00",
+      "content_sha256": "d098da8dec30e364db07501a972517c2cff15569bda2e0bf5088e76b02df0fc8",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/box_subdivision.rs",
       "role": "rust_implementation"

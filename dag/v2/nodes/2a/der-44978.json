@@ -42,7 +42,7 @@
       ]
     },
     {
-      "content_sha256": "45f41eca01789a1d34f96cfbecc8cb7bbf0bc7d7f382b981c1b48937e9bdf0ec",
+      "content_sha256": "b2e63e740d8ac7fced52d8041acade372946c22172574a8e615585b5410a857b",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44978_difference_patch_algebra.md",
       "role": "document_reference"

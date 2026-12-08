@@ -137,13 +137,13 @@
       "target": "test:test_lorentz_sprinkling_obstruction_mutations"
     },
     {
-      "content_sha256": "5e845181084d74060242971a4240274aa92c375c1edb5527aa010f062e23044e",
+      "content_sha256": "047ed61d81773e9b4e5d1942e29f9a97ee599e5b940bf8fa4d7af8716c1b6439",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/lorentz_sprinkling_obstruction.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "6f859b2fd6d359ff0979fa9c4afc258427c61e25e790f9bc5144e1db88e3cb43",
+      "content_sha256": "e5daed4ec1c70da173d799e299240b5245c36b8968c85a2c8cd1836053079e4b",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_15030_finite_boost_nogo.md",
       "role": "document_reference"

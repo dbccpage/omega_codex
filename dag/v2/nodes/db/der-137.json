@@ -75,19 +75,19 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "d54699f1c941b6b5d1f7d170acc63f9f29d44fe80aa0f4ccbeefea432035a465",
+      "content_sha256": "be8578e2789138aecbbbb982b6b4cc06e2f44c04a232b6e0effbf2e3c0312bc3",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/two_ness_floor.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b650883b2a15625c133901b9813a6e22404e6f784f6de0c10256aeb1f993a08f",
+      "content_sha256": "13cc231d5e80d42c119b25dfae0c06dbada639f902e2fdcdce3b37b02900bfc3",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_137_two_ness_floor_and_step_keep.md",
       "role": "document_reference"

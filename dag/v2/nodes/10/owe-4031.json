@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "63c4f560606208b7cfda2102a30c88dfe3de6eb577e2af3a6b33bec5752a2dbe",
+      "content_sha256": "174eed8901c94e145b594334823a47c24291830253b7116953132dfc03e41ed8",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_47_wdp_root_gauge_normalization_spanning_tree.md",
       "role": "document_reference"

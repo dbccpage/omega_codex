@@ -58,19 +58,19 @@
       "target": "test:spine_information"
     },
     {
-      "content_sha256": "cce56cc3c910bdf9c07a3ed64309b7650aee704acceb9dea89aa8012e1a55f70",
+      "content_sha256": "0bbd4ec511dafed287eb588a9e2242ede35c05fff9302b0a661e7add7667b400",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/triangle_blindness.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "aae7d704ec38e3975899607ac562616869adc99613b4d43e67b6d4adc572d3b0",
+      "content_sha256": "f0678e3f58d819de7fa3f6ea3987ec603792f7e30929551e4a0b927d6d071c69",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_98_triangle_blindness_and_cone_deciding_sets.md",
       "role": "document_reference"

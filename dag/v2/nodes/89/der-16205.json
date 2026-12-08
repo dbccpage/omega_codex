@@ -32,7 +32,7 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "06ed526e52ab58879dd4afba937b1b157e648aae02aacd97fabcfedd97760033",
+      "content_sha256": "f974b3b9d363cf0a755f6e20142c8c43d8a512aea97c898148b9bd6f3338a64f",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/fibre_radius.rs",
       "role": "rust_implementation"

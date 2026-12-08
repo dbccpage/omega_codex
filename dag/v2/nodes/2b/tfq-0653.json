@@ -47,13 +47,13 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5a8c596db91cfa52d57b9cf6cba1f258ee93cb1b5dda9da994f45ce1a184e329",
+      "content_sha256": "2af15e9c21ebc9a4329c067f9f5c5742e6a37d4eefc790490c983ebf0b7bc173",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0653_wdp_sc06_belief_game_quotient_budget_transport.md",
       "role": "document_reference"

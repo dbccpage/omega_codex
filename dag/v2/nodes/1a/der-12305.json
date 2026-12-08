@@ -47,13 +47,13 @@
       "target": "test:test_unit_calibration_mutations"
     },
     {
-      "content_sha256": "e7a16178cf42be8347d0802e40f9e586043292266e4ad6f924d5a83dcf572b9c",
+      "content_sha256": "57a1ccdbcbc0d03980ee242450957d42f2eb845a90b5daf83987b931772f5bbe",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/mixing_classification.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "66ac1572ebfe1bcc59dd52953bf0016a2bb399e4520496afbf1742e27d29813a",
+      "content_sha256": "8f6e4e427bf691b05f5cd5f8c9a96f0068c2e84d683443069a1f61fbbe890f21",
       "kind": "local_disk",
       "path": "dag/derivations/08_l1_to_l2/der_12305_unit_calibration.md",
       "role": "document_reference"

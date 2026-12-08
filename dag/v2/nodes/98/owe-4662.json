@@ -13,7 +13,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "content_sha256": "7cca26ebc212af1a5952a35bf038467e9698293b4b7cbd1145163b22285a4b28",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
       "role": "document_reference"
@@ -25,7 +25,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "77cf25b2767e7538a31c41403b1f1d300f8cb162350a97f3b28f9959f63a789b",
+      "content_sha256": "328a59bec1b5942067c0fa15c738235a883786ed12841f21ad6b6e81575e7d7c",
       "kind": "local_disk",
       "path": "dag/derivations/integration/original_regulate_mul/README.md",
       "role": "document_reference"

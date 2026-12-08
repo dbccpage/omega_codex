@@ -64,13 +64,13 @@
       "target": "test:test_external_witness_mutations"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a0208ec0a2d10984c3c86a0e5daccbc536076ffb975aad92f1ff7aa50531954c",
+      "content_sha256": "c8183e8909b33861c10cbfff0042e3a91c8e244eac8581ab38448f07755f65b8",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_external_witness.md",
       "role": "document_reference"

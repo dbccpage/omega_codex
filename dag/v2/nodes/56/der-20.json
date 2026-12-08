@@ -36,7 +36,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "0eb422c92d9c2d9b271a34edcc3d2808b05d0e08ac1072e83edc2d6679811744",
+      "content_sha256": "4ffd7f1c509d6e75c9b722f2bcfc4a6eb15d469710c153b7cf30ce9c0f813c39",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md",
       "role": "document_reference"
@@ -48,7 +48,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"

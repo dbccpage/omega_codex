@@ -57,25 +57,25 @@
       "target": "test:test_wdp_earlier_layers_suites"
     },
     {
-      "content_sha256": "a7e3982944859c2f903f752c05054cb7b3c633d19d2ffc849e5d47d16dc958ef",
+      "content_sha256": "e739cb0f41e0630bb61eccafc4bb57316ec2b891fac42042e3dc5b07752bfcb4",
       "kind": "local_disk",
       "path": "code/rust/presentation/observers/genesis.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "01fa3d217073807e6a45190b8da19859807d7908ae373ac8ef27fade02d3057b",
+      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "381c5603ef2bc9388e8cb6727186fe9d4f8f74dfa601dd701aa0566f73487379",
+      "content_sha256": "88bfb041a3034e8c9fa37fb1686a68062ff541cd2341a363171c7ecece5f0f74",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_44_wdp_original_genesis_observer_six_field_signature.md",
       "role": "document_reference"

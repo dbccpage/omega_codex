@@ -16,7 +16,7 @@
       ]
     },
     {
-      "content_sha256": "5cd8724eb9ab1c2cb4d751e1cf5164005f65478987d784847023806aa6a8baa6",
+      "content_sha256": "d384088833193a096f061e1a9def48fa86a3e423a519c6c2d60b629a558f659a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
       "role": "document_reference"

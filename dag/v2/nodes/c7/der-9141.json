@@ -23,19 +23,19 @@
       ]
     },
     {
-      "content_sha256": "d0b61e577811aedf604bee15bf006ec485d30e3b4ca1e8e0ad1e7d9d2e1c2578",
+      "content_sha256": "e4fe179cb0cc91201b3a15dee12c2a87dfbf912e43701d5417a769d30528877b",
       "kind": "local_disk",
       "path": "code/rust/tools/energy_slope_harness/main.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "369defc2d7b8954790cdbcc3f47c533a2bbcf2894f7958603dd5a7520b895eb7",
+      "content_sha256": "f6a4ba3cb01be64f5370036ce78a0b2f2bd2e6757f56ca12e63194993cf2f771",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9141_energy_slope_recovery.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "46f0dacb98d61e1e2585b70b4b3b579871ca540a3cbbf11bb5cce946c17c9ea1",
+      "content_sha256": "85e62669cf1a95cd6ff8fdf574c04719025a7ff3057ac1aad8a186145e50bbf6",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9141/evidence/linux_scaling_receipt.json",
       "role": "document_reference"
@@ -47,7 +47,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a5053e740de9b22194a5ca63c0a4f6452fc2a4ffd3ff4311471e3a08f3c767f0",
+      "content_sha256": "dc10b1b84507c871b528a86ea85221b7175490ba4df3c09400d7ac2e04970c76",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9141/evidence/finite_replay.json",
       "role": "document_reference"

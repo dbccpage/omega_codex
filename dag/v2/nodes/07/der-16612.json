@@ -31,7 +31,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "content_sha256": "6465b62af80e56f23a60b98c4b37574aa5e71024d9d55e5966374379e6df7667",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_thousand/results.tsv",
       "role": "document_reference"

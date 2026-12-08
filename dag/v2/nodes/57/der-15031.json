@@ -43,13 +43,13 @@
       "target": "test:test_lorentz_sprinkling_obstruction_mutations"
     },
     {
-      "content_sha256": "5e845181084d74060242971a4240274aa92c375c1edb5527aa010f062e23044e",
+      "content_sha256": "047ed61d81773e9b4e5d1942e29f9a97ee599e5b940bf8fa4d7af8716c1b6439",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/lorentz_sprinkling_obstruction.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "989673bb67323ad4da8dde2c5b0d6ae873e0118a03cf9ffe2c4ca065f4710558",
+      "content_sha256": "3d696adec3e5573c327507d1d386a0d46345d1739358b076dbd97a0427622ef0",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_15031_boost_escape_lattice.md",
       "role": "document_reference"

@@ -40,13 +40,13 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "3b12cf97211d08fcac7ae8eb235e0452eabfe6eea45b458009bd25a1983540f2",
+      "content_sha256": "d26dbd8fbfffeed5acefe638b2b9f3018abcd0e167bfa8fe15a0ad584e966e04",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0622_wdp_qs08_toric_syndrome_uncertainty_correspondence.md",
       "role": "document_reference"

@@ -34,13 +34,13 @@
       "target": "test:test_happy_mincut_mutations"
     },
     {
-      "content_sha256": "d3ed34715e450ae6ec3b23944704cf15f42fc3eab5b8ea6d2642c8bfe8973a1b",
+      "content_sha256": "c112949e93c3ad361bad60dbcf6aec492a71cfdcd1dd1c91b876d32f1fe3c4a7",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/happy_mincut.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "b6e25ad4669c8898b7f1533df4f848df3789a7ab633b713870c90deca219ea80",
+      "content_sha256": "1858cd5f5e2a3f85d92c910e7c89a810d0f2873edcf0375d9031c49c81586b93",
       "kind": "local_disk",
       "path": "dag/derivations/12_black_holes/der_12801_happy_mincut.md",
       "role": "document_reference"

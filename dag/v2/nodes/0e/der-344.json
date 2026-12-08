@@ -69,19 +69,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "8bfccb8fa1f4a54b37bf11e076f3c60c1ba43e1758dbde2eef59132a83b9c5ea",
+      "content_sha256": "2e914d674eeb6ff2bf45ce6afd6587abe5ba8e4f5da9d4f6e317a11019225e2b",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_path_sum.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "832a04aa9582c69565f7a2919990ef67e3f90356a3002623f31c38711a4c91aa",
+      "content_sha256": "f745f77669fcaaf738bcf1deea750ddaeafc38d2aef95b19ee2a77c18bdfd23c",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_344_path_sum_composition.md",
       "role": "document_reference"
@@ -93,7 +93,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "79ad4c30d0bc94d65d168f30163324bd5ea380a32ef92b9c39a79d99822b9a14",
+      "content_sha256": "7c47f01c86d8aa2bdc9bbf88d35542a055bbe5fbef5151949bc995c03ab18d6d",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_proposal_recovery/recovery.json",
       "role": "document_reference"

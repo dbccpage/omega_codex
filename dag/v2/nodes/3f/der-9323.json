@@ -31,7 +31,7 @@
       "target": "test:h3_discharge_twentysecond"
     },
     {
-      "content_sha256": "eb863f8b0b61dead17b5278198d9d967852fbfd4dd830a98f29e29e337aa5130",
+      "content_sha256": "dffcd0c03e78abf4f7ab444a34718ee44075661e2e9d00c2fa0b491eb97db982",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9323_twentysecond.md",
       "role": "document_reference"

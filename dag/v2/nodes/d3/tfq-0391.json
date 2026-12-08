@@ -64,13 +64,13 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f5e71debc6fd22c8e394fdc1d1e5c4f774b99b329bd3cb4e61c66df2d42dd0e8",
+      "content_sha256": "60d37df8d17dc92f112249253397bf46feaace11e5d4dbbe363458beb64cda91",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0391_sameness_refinement_ledgers.md",
       "role": "document_reference"

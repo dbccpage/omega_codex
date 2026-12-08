@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "9ae2e70ebc9c931e2edb5ea3292bfa8933661b50cd0905152e77af140efcf0e8",
+      "content_sha256": "cc87e7d84fa43dd57685e45773c1af7dbb7454d8870bf5fca8e60db9c7e8d48e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/ledgers/LGGR_LEDGER.md",
       "role": "document_reference"

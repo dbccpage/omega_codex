@@ -78,13 +78,13 @@
       "target": "test:spine_information"
     },
     {
-      "content_sha256": "d53dd734d69e25403d947351d06acde9363442d2ad2a42e5b340930e5e45fec5",
+      "content_sha256": "844be6509e1a53ff4b12c7fbe207c5f14e68c79dc0a78762e18e4f6eb486fb6b",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/side_record_minimum.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -96,7 +96,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "70cbd8a01ece0702d5c9cdf28c67524a683fd59e14af38cb273139d2961d5375",
+      "content_sha256": "b8da507732df7603d09d15b459fc3cd4e87a53b156504ec114af4d81556881f5",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_209_side_record_minimum_and_code_count_minimum.md",
       "role": "document_reference"

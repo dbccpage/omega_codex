@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "82e5724d99e522edbe063ea1bf3965c4ff537e326df12efb999a5cedf00bb9fe",
+      "content_sha256": "c9d19d8eaf0e7eb4f8ba262b171978ae8c6a8255e181393966a08495744a30ef",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md",
       "role": "document_reference"
@@ -13,13 +13,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "1771deb910ab6bb5dc7884a6c88d209f34d811f88c6f383841c2970626a100fc",
+      "content_sha256": "6756d532994eb0351585aace8821073a4380f800789158baa5775e91f24f4f29",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_100/results.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "content_sha256": "6465b62af80e56f23a60b98c4b37574aa5e71024d9d55e5966374379e6df7667",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_thousand/results.tsv",
       "role": "document_reference"

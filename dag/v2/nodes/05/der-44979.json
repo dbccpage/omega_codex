@@ -46,7 +46,7 @@
       ]
     },
     {
-      "content_sha256": "f7004a4fcdf6be12be1ee6bef2838dcd477369eced1f2316442f927b8fead7b7",
+      "content_sha256": "cabeaea05b6eadf437f66f645452ffac995658433664104432c2bfa0fed9c824",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44979_local_replacement_obstructions.md",
       "role": "document_reference"

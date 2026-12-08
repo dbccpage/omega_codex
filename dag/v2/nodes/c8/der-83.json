@@ -118,13 +118,13 @@
       "target": "test:spine_information"
     },
     {
-      "content_sha256": "ef9aec8777668dd13add434edf4552acc3da0c3b0738d47cdc78cf386161bc67",
+      "content_sha256": "085affa8503f4c6febeb1e759f6fc306a3a7f97d958b6b090ae862ab934aa7b2",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/counting_account.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "2531a7c78be0bef3bb52695fb4e8bf836db00b0e8da859f1087fc96b1f61516e",
+      "content_sha256": "968ec72dc6cb71eddfb1bf1cf40aa2f67617bfe390d40e5dec0424d3f5295f62",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/one_way_of_seeing/02_glossary.md",
       "role": "document_reference"
@@ -142,13 +142,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "7f27589fd040e12cc033abb447095de1f9efeeb4bcadc3e6e414d8b67a9324df",
+      "content_sha256": "13dc6dd675d75cafb8184efdc779bea04d1c5cd55a89009d3a4608df90515c96",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_83/evidence/04_module_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "df7aa67c33f943207a9b03765d21b70ec01da6c8d4b8a8ed5b0038ed5282e754",
+      "content_sha256": "3699e189c68c7d3320ed54bd8063cd2ece4303dfedbe3dba34efe229d3fccd67",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_83_ows_core_counting_cost_account_independence_bookkeeping.md",
       "role": "document_reference"

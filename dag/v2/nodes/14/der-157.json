@@ -87,13 +87,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d9140a5cb572fda1a93be40688f1983da4d0616351957053246be17148c32d2a",
+      "content_sha256": "fb36f41f4f2b7e158143f3c0a5f6193957943c6d4d26f3bcdeb0b617cc48b9c5",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_157_detector_admission_lemmas_a_b_c.md",
       "role": "document_reference"

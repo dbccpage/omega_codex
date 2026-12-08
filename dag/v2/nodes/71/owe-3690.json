@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "2d4d1ea6cea1dd799fc75c8ac1a9571915d5fd40dc9e45097797f2c45fa6d487",
+      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "68ede68d564dc198dfa1f90841047d28d9a529eca41f60742b34b4fbba4e363e",
+      "content_sha256": "6465b62af80e56f23a60b98c4b37574aa5e71024d9d55e5966374379e6df7667",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_thousand/results.tsv",
       "role": "document_reference"

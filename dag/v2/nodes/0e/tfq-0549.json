@@ -82,13 +82,13 @@
       "target": "bin:check_dossier_homology"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "8cd884e074cff340e7bf68231280f59a4beef2a6d01568d43490a850c7a58511",
+      "content_sha256": "f270da2049606a1d0ed650a0bc1e117c0c4ec668f1b16ba48983cda87fcd1234",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0549_wdp_degree_k_torsion_balance.md",
       "role": "document_reference"

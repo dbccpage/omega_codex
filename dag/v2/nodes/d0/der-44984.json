@@ -66,7 +66,7 @@
       ]
     },
     {
-      "content_sha256": "ecc9a60dbb7dd330be28aa7ace1e75416f6b84f7b8741ee9a2b1a0f640286801",
+      "content_sha256": "7afd673bfee5e6eb982ca9e983365e1aed0300f4402764b01eaf961a38d7262d",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44984_replacement_cost_and_reversal_barrier.md",
       "role": "document_reference"

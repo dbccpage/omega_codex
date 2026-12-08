@@ -114,13 +114,13 @@
       "target": "test:test_obstruction_readings_mutations"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6c9c53d7c2472580d239d1a90cee01167a2c9b7ee006d0ea871ce4a2919690fb",
+      "content_sha256": "077197281300886e02c9af95c3905b572fb4997f537bbc03aa2ec668995f3f14",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_95_obstruction_readings_refuse_perform_rename_cost.md",
       "role": "document_reference"

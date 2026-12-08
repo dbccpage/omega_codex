@@ -77,19 +77,19 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "13d710a216aac6a1dbb9af254d2438242e284a8df056a5bb67e74871c2f542b1",
+      "content_sha256": "8f381c4f4d46306eb637b67b3aa0e0c66b8c62ec85641d035dce2d6b66240ecb",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/rejection_reuse.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5bd8da8ff4e437612ecb5869d28a8dd5bf3542caa34c51587fe1f828d36194d3",
+      "content_sha256": "033844f1eb4954a5617b5dac104039ab9a515c3ebedf2e6792d7485d99c6f071",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0696_rejection_reuse_retraction_chain_and_pullback_soundness.md",
       "role": "document_reference"

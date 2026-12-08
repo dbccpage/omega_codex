@@ -44,13 +44,13 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "19011ae7f300c9c52de6728be64aa2ab86455d43392a44621497b17b0891bb0c",
+      "content_sha256": "249dfe64703a007bc4757d30b95c817c6417443bfa1392fae06912eb4f5007ef",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0695_quantum_imports_unforced_structural_assumptions_and_isometries.md",
       "role": "document_reference"

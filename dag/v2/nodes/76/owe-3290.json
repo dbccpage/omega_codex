@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "cca0f6377c0320ff2128e7d3869843b5c191ceafcbf246e3627871650655d344",
+      "content_sha256": "4f3f541f0b72106f89cbd8862d66dabd3e8afb52753559ee1dfc84e48f5e94e0",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-09/WAVE3_REPORT.md",
       "role": "document_reference"

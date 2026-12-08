@@ -47,7 +47,7 @@
       ]
     },
     {
-      "content_sha256": "ae93c4c63d94c6cbfbd3e1b48db3008dfe0078f1889a309de5e707a63c6f04be",
+      "content_sha256": "ca92931281f8a07da94f34d06d42549eca2e368a5f710364b55a07a77635f467",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44981_cost_model_independence.md",
       "role": "document_reference"

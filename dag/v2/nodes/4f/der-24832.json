@@ -16,7 +16,7 @@
       ]
     },
     {
-      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "content_sha256": "7cca26ebc212af1a5952a35bf038467e9698293b4b7cbd1145163b22285a4b28",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
       "role": "document_reference"
@@ -28,7 +28,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5d68b71e3f2d6072f3bac13de54e6b678a817005ddb8c380b5529c8c235474ff",
+      "content_sha256": "2c24e11dba580690dfd62bd46179a80c3b7754409523501b045bf31435d5113e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md",
       "role": "document_reference"

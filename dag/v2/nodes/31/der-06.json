@@ -47,7 +47,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "326ae34990962839e920666348369c88a15e9f7aadd9e22a555639379edf7145",
+      "content_sha256": "2b3bf3c13c4422f99817b360ba258ebd73ac6bbd66541a1b84423c5724ef69fb",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_06_wdp_ch01_minimal_separation_regime4.md",
       "role": "document_reference"

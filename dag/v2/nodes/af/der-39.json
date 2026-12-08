@@ -64,25 +64,25 @@
       "target": "test:presentation_observers"
     },
     {
-      "content_sha256": "7a7c1de16f9be812f49205fbb11ca2950ca08ff006a0c35a0b24871728e29ac9",
+      "content_sha256": "de6b65c1ce43700a209e27b0f44882460efed0924d82f17bc46eb3de442bdb2c",
       "kind": "local_disk",
       "path": "code/rust/presentation/observers/behavioral.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "01fa3d217073807e6a45190b8da19859807d7908ae373ac8ef27fade02d3057b",
+      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f22862f065395252bdc766423d1fe160df796f23ecddd2c653b2424d72bf868c",
+      "content_sha256": "ef7f9baa7c87676cd4a83af375b66bd2a62c0a3c3a1b3e9b56d35111322f4aa2",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_39_wdp_behavioral_quotient_finite_words.md",
       "role": "document_reference"

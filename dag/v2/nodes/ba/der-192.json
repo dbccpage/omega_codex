@@ -132,7 +132,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "82bab9bca64cbc41f8d7edb8b95b5af6e8f95a7ea4ea0c0cc4f0998bebd850fa",
+      "content_sha256": "045647ca4941eb878da5615271c90f333c1393eca5a41abd87e5cd5b2576cf9d",
       "kind": "local_disk",
       "path": "dag/derivations/integration/computation_2026-11-11/REPORT.md",
       "role": "document_reference"

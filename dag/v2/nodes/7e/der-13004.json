@@ -35,13 +35,13 @@
       "target": "test:test_report_closure"
     },
     {
-      "content_sha256": "d1e7eae26e16af76ac8e5dd1b98e81758f83256d3b70b9ca2f1102fa19b3f697",
+      "content_sha256": "b06b9520c97d44485a077556a8208c99118ea69fedac66277f26c2fe6f5c627b",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/report_closure.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "3ffb135edebd202578fa01649d6af4f9821a87c332b88db626ecdca27ac24caa",
+      "content_sha256": "50061ecf0c5c5d6e9f47e0d0cd2eee0e042ab0eaf01e86221c22680617756bde",
       "kind": "local_disk",
       "path": "dag/derivations/12_reasoning/der_13004_report_closure.md",
       "role": "document_reference"

@@ -90,13 +90,13 @@
       "target": "test:test_relative_holonomy_bridge_mutations"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "eb8f4113aac6b94efe88c8677724c62cf8b90155c53fd7929af5c23a2cea994e",
+      "content_sha256": "c1eec4b7c6b6486c288074eba8d0fda96d1e3d7d7b961bfc7e7ea7116c7a653c",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_relative_holonomy_bridge.md",
       "role": "document_reference"

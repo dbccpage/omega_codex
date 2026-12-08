@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "57d513cd16ddc3e6e50a226c71c5c88fbbb5f8db44dc70f7826e3e450a158999",
+      "content_sha256": "714d7795e09d33cc84f892cfce8a3db1ffdb3de394920c3fe457d7b9df0d5fe2",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/floor_and_joints/der_11300_shift_sum_phi_one.md",
       "role": "document_reference"

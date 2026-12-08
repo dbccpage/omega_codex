@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "9a315f95458921e9b0029cb1cb56ddc28426d702c65830863831090b604c7d33",
+      "content_sha256": "4be398db75300669dc3ae18785259d703d36f62b021d9c37d80b49ac8f3898cc",
       "kind": "local_disk",
       "path": "dag/derivations/12_black_holes/der_12800_report_fibre.md",
       "role": "document_reference"

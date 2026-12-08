@@ -26,13 +26,13 @@
       ]
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "64a02fdcc3a3dd1db12d22c7488fdf78858e3cd509a0d9f8850f3b12323e3df5",
+      "content_sha256": "eb2d5dd67e2f9c176d136e39bd8b0ba6681afb8004f939aff3c3f5e5706a4762",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0520_sn_postnikov_refusal.md",
       "role": "document_reference"

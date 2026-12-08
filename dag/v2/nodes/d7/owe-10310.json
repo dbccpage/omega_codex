@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "d7113334b89232ea01bb1705126eaf8b4bfe8629fdd6e4cf51368be79ae39560",
+      "content_sha256": "22c84082dc4ced42dc75d410a281772a1fe62ce088eb77357e8a0fc19b73fc94",
       "kind": "local_disk",
       "path": "dag/derivations/08_l1_to_l2/der_12308_operational_inner_splitting.md",
       "role": "document_reference"

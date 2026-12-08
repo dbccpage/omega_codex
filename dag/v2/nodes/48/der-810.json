@@ -22,7 +22,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "2170672d61fc518b53d63f89845d391a504a3b012b3b9a0941eeaff22ab2e966",
+      "content_sha256": "d585e60beb408aa85f2cd66d8cc232add98ce5182362d95290233b21be28611a",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/unnamed_structure/record/C4/REPORT.md",
       "role": "document_reference"

@@ -94,19 +94,19 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "01fa3d217073807e6a45190b8da19859807d7908ae373ac8ef27fade02d3057b",
+      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "63a5da1cbfeaed733b629fe028fcb4a2e74eec43847500089b992a352554508f",
+      "content_sha256": "a078b3f76608ced312786aeb8be14a107cea6d3b048d20317d7888d521f854d6",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_33_omega_admission_replay_wdp_bridge.md",
       "role": "document_reference"

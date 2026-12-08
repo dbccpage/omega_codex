@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "8051d3cf0662e163e8b5f965303f577206ad745ac3274cff3aa4d7c8b76b21d9",
+      "content_sha256": "df570a79ed3e5da06986f85d0513b1c901266b1d3090a1d57d29e460b559a502",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_41_wdp_faithful_representation_profile_injectivity.md",
       "role": "document_reference"

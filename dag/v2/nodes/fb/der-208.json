@@ -87,7 +87,7 @@
       "target": "test:test_lggr_transport_recovery"
     },
     {
-      "content_sha256": "da647e27b38df8937d1187e8e6b33783b057f6dd2c7fa92e68ac91ada52342fa",
+      "content_sha256": "d9a1f947d946e03d8493cad340bf60e95a2ddfa1deafedb9332a8e427b03afb4",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/prefix_endpoint.rs",
       "role": "rust_implementation"
@@ -99,7 +99,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -111,7 +111,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "620968a705ff0309aa40dcc98460ca04412368e9975a2f0c2e6168404c5335ae",
+      "content_sha256": "9372ead314475810168779ebe8d583ec37c8f0e9ff415b919d002d85b148741b",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_208_prefix_endpoint_admissibility.md",
       "role": "document_reference"
@@ -153,7 +153,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "62368d41bb4e56966ebd592fb91710413606cdc1f0f48fb880cd5f081e74e848",
+      "content_sha256": "dcaa81cdea27de68eaaba6edeba6888a126fb23e6c3fdbd479f4053423a815da",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/lggr_history_recovery/inputs.json",
       "role": "document_reference"
@@ -207,7 +207,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b08b62fb8181367e107abc737399f571a7745148dbeb0574db6d3dc88a9403f6",
+      "content_sha256": "7e68dd428a6dc98e3eff480b238a148deec2eb3782a042884fecbf1b34be1b43",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/lggr_transport_recovery/inputs.json",
       "role": "document_reference"

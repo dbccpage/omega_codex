@@ -31,7 +31,7 @@
       "target": "test:spine_floor"
     },
     {
-      "content_sha256": "989153b6d0b7ec722cc305f0906b480f4b0f3f0d73d3eba086960dced0d4f5fb",
+      "content_sha256": "8493f537d0daddcc1256118004454e189f84bece842fc102286c0a784fc38dd0",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/floor.rs",
       "role": "rust_implementation"
@@ -49,7 +49,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "28b1640a2f3cb63d132e5a281ff0056cb022892b84046aaedbf37766c32307b2",
+      "content_sha256": "be62a95fbb069f27d85c0b3f2f53726bf2fba74257c5927d5bac161f6b1bcc57",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_03_oq_01_rt_03_n16_carrier_bounds_and_symmetry_floor.md",
       "role": "document_reference"

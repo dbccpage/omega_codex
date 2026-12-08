@@ -96,7 +96,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -108,7 +108,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b419fa7a40d9afba18b9a8b102e46d203d7220f227f2950e1c0f1293c3f28f63",
+      "content_sha256": "850b72d0d895f03c545af785b68f42f8151c6c973fcefd24fa29d97f2f222a67",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_219_decoder_minimax_half_max_fibre_width.md",
       "role": "document_reference"
@@ -150,7 +150,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b5ffca926cd470ab40c6e7f767185703d55d1f1210cc957d1199e63538e4eae6",
+      "content_sha256": "1ed45486d9cb928fccfd76ece0fc5925ef6cab83f99ef5a05f21d5f3b0108514",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_minimax_recovery/inputs.json",
       "role": "document_reference"

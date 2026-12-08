@@ -45,19 +45,19 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "01fa3d217073807e6a45190b8da19859807d7908ae373ac8ef27fade02d3057b",
+      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e7d2148daa0453eb21543d0fe56ea227187bd1aa295e9945af0322b6bc5e93b6",
+      "content_sha256": "5adfcfdc22410e714653521d7dc1f58e8c196444d8981a226d00e8de8e263737",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_27_slice_xii_orbit_decomposed_cochain_weights_general.md",
       "role": "document_reference"

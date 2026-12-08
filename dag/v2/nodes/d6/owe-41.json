@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "content_sha256": "11a1e8f7741e5c617b647e2618425eff577923f868fabd852bd0804f98c9a102",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "dde20148d97ed49e50f22359fc6db8dd89d068ed4d8e6d1fcd75cbd44d2d8bb7",
+      "content_sha256": "bdab26b391bae55cc3bcf7272d04f6fb0c9fdafb9b859daa42ef3d8d3bbe32fd",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/owe_41_obstruction_readings_cost_bound_attainment_every_target.md",
       "role": "document_reference"

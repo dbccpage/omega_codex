@@ -48,13 +48,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "c1aac957a5b8f20a01b85a42df00b19f3e21f4413f293bf01044a1c56d8dac01",
+      "content_sha256": "bc05d0734b61124e7d1585bdfc077a4b5e31ee38df7067298b1180ef54548408",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9124/evidence/source_custody.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "2a4dff535b7e060d6c4d0ef7a1565f512e434d66a9a4247c4c43d98481679db5",
+      "content_sha256": "0b1643ce47f7c315393176954844ad3fde216ac64bdba63ca0af98d8f392732d",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9124/evidence/validation.json",
       "role": "document_reference"

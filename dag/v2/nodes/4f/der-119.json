@@ -68,19 +68,19 @@
       "target": "test:spine_information"
     },
     {
-      "content_sha256": "7a005bbe42cf1da4d58a395112e95ffd3c31e9154e7506677599e4fa12bba262",
+      "content_sha256": "7c138515a950f7fb9d35f0708e63e5125499cbb28ed79cda4cc93c529cb04dbf",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/representative_calibration.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "72c1fd55abe4ca206465027e4d2eab2b4b3f0d4af8f758f368fd8a7ee2180e56",
+      "content_sha256": "1f54287cb17eb38d4fb60f675cd168baaa38191c80d76521b6045f5dd188128b",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_119_representative_calibration_minimum_probes.md",
       "role": "document_reference"

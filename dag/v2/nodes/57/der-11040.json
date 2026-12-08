@@ -49,13 +49,13 @@
       "target": "test:test_disjoint_additive_gauge_mutations"
     },
     {
-      "content_sha256": "7ad670ffa47404d2a62e38645df1dd69e554213e050134338368648289380e0a",
+      "content_sha256": "803f1458f1036c6748a000eb4ba5464b89a652cb4cf250714663dcdf9b283038",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/disjoint_additive_gauge.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "2333c12384a8e67a2551696d659362f16123cce499a084382773e2679c64952c",
+      "content_sha256": "e48b48b61bc50bd115374b5f0cf2b15a59fee89c2457cac166d2f01489cc2b76",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_11040_disjoint_additive_gauge.md",
       "role": "document_reference"

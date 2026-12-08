@@ -42,13 +42,13 @@
       "target": "test:test_sign_matrix_mixing_mutations"
     },
     {
-      "content_sha256": "e7a16178cf42be8347d0802e40f9e586043292266e4ad6f924d5a83dcf572b9c",
+      "content_sha256": "57a1ccdbcbc0d03980ee242450957d42f2eb845a90b5daf83987b931772f5bbe",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/mixing_classification.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "f38372de7099cfdd8d35b96257767e56609e99d9b4f5fc2cf82673d79547a92c",
+      "content_sha256": "ced0c55e188872759d460e4641466ff021d9967d5a133dae30d07918e9c10ffb",
       "kind": "local_disk",
       "path": "dag/derivations/08_l1_to_l2/der_12303_sign_matrix_mixing.md",
       "role": "document_reference"

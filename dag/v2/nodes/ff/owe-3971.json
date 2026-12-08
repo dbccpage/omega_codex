@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "accd9dfe471c4c39d531c402668225fb25e0e0a192658471439f61b9c19f3ff9",
+      "content_sha256": "d1f4eaa1847da878bb8e8a4226b7ceda770214b70223920ef8aa344ec68d04ab",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_333/beginning_record/FIRST_50_STEPS.md",
       "role": "document_reference"

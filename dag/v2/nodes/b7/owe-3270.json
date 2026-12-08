@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "49ca243e0d5826d9ea8e3ec51b5e80573becd6a1470895e70923d76186fa503f",
+      "content_sha256": "6d64bc6140c9c4034ec3b9a6102bdbe12855affababa5535e4e683d4409f2f59",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/f2_real_host_audit/README.md",
       "role": "document_reference"

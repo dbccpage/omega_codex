@@ -38,13 +38,13 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "dc33b6ba731c448ed0b8cf496cc3e1074d750a0ce8faa3cc40c302e4f7bda081",
+      "content_sha256": "d908439f188d8ff80a4c09cec314b2de69ba5a4667553922052cd619e3c5ff69",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0595_wdp_ch18_quantum_reconstruction_classical_corner.md",
       "role": "document_reference"

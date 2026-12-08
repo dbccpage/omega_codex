@@ -15,7 +15,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "d78caf28e7355e5a9350f90e38ad30475111466e0e7312fb9d6a98fe890fe679",
+      "content_sha256": "5da907f6d32067c07d1e84ef4caf958debc6129a00f489eae95b223186b56379",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/OriginalRationalGates.json",
       "role": "document_reference"

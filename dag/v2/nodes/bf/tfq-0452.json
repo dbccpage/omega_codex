@@ -55,13 +55,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "647c3a9194feea1405ccd039f02f2a642259ef0be11d83de99ee24a5bdbcb14a",
+      "content_sha256": "0b4df9403537a73987a3535ffd883015576668f4be1edd911d40425bb701167e",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0452_identity_is_index_not_profile.md",
       "role": "document_reference"

@@ -40,19 +40,19 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "df504c5e3826748669de0af11c0013008947c65594cb4c3b3f1dd562023d0891",
+      "content_sha256": "5b1f7609915caead339b6924962d2e9e7c207158ab3dabca7add0f08cfae2418",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/lggr_cancellation.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "362f7b6eaf992ebe3373d599e8d5ed83441f1e18866115726d09b7313785006c",
+      "content_sha256": "6ced0f2b780185118bd5faa2fd91b72478fef4b20f41246309a35f504b118fb7",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9104_lggr_i_d4_cancellation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a54bf4d37df383b8325815816b3f889686798554e2fca078148c765b986cc8fc",
+      "content_sha256": "aa4dfcd06aae243e892e4dfa4750d2d28f43a808f7e87f7ba773b2e33bb64fe3",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9104/evidence/source_custody.json",
       "role": "document_reference"

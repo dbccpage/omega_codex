@@ -19,7 +19,7 @@
       ]
     },
     {
-      "content_sha256": "85ee03e9f4191cea52d780fbadfd2987598c19053612fa75eb9b0bf640431d3f",
+      "content_sha256": "f581b847bfbee0695cd82833369a566539c2b7602c0898a27d5ff769e4c320e1",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9305_third.md",
       "role": "document_reference"

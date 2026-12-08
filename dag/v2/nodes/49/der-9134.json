@@ -36,7 +36,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "d4b24e0ab04b4274ad081c0dc1df1c4e5f575067386784fcff60e97b9940aa4f",
+      "content_sha256": "735782a562886891770b7eb791aa26ed5bdaccdbf40d6503acea54176e72ae35",
       "kind": "local_disk",
       "path": "dag/derivations/integration/der_9134_actor_report_observation.md",
       "role": "document_reference"

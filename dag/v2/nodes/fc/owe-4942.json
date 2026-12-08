@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "64e778a498f62ba50de80c040a918b34802747fa933d9c6b0c80a1293f9bb6b7",
+      "content_sha256": "1cc89cf857b77710925e30e1707c5d46b1e098a7cf49efe1d58dc79f16fe7c00",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent4_source_readouts/results.tsv",
       "role": "document_reference"

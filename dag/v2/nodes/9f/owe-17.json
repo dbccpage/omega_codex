@@ -26,7 +26,7 @@
       "target": "bin:check_omega_codex_seam"
     },
     {
-      "content_sha256": "2531a7c78be0bef3bb52695fb4e8bf836db00b0e8da859f1087fc96b1f61516e",
+      "content_sha256": "968ec72dc6cb71eddfb1bf1cf40aa2f67617bfe390d40e5dec0424d3f5295f62",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/one_way_of_seeing/02_glossary.md",
       "role": "document_reference"

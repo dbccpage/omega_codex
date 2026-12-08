@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "e22b8c889fa6bbf41e3e33ba6e509f8f162d3c8db7a1096618f26fcba44be430",
+      "content_sha256": "d4a76b0b3050374a1d3707db1eb084d5755b92b1048fe16444efa5f60cf610f7",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0590_wdp_ch13_measurement_typed_extension_calibration.md",
       "role": "document_reference"

@@ -52,19 +52,19 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "301b0d29ff42c4ec38251d2eb2a2772410b12005856ac5b4139a5fe10bbade09",
+      "content_sha256": "168f1956243e42bcf7682d38161be1e08b95ea64fa3b0997fd485a3a9f03ade2",
       "kind": "local_disk",
       "path": "code/rust/presentation/observers/histories.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "9e610857b7b7c80eb77f04b5a78e1ce56787529a9949f28fbebe15b289906dfc",
+      "content_sha256": "e56af3ace4bda94df0ecc0c0dca5da0f83ab062d33262df9cc28372f7b21e2b0",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0657_wdp_sc10_generative_history_compression_path_composition.md",
       "role": "document_reference"

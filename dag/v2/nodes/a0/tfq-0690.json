@@ -54,13 +54,13 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ba76a0fc58a8b1c3cdc5563024b42a01873c97d683b52fb90b67ec34f14c7c29",
+      "content_sha256": "1a5a2d7971165126074ff685a8d4ed3b5f150df4101dde4d87c1f2fe0a02c962",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0690_empirical_model_marginal_compatibility_and_chsh_separation.md",
       "role": "document_reference"

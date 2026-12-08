@@ -32,7 +32,7 @@
       ]
     },
     {
-      "content_sha256": "43ff7c7128d063043f36d940e002286ca4dda7fe03885255dd50ea4e76b7df92",
+      "content_sha256": "b89092bf83e586018e337f3b55a90d88318350dcd564ceba7100cfb15dec63e6",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44992_boundary_projection_bridge.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5e680291b8e15c555fe991d022158ab40ed8930aa8e2b9ecf9f07c1fb99cf9a0",
+      "content_sha256": "aa6a0b282c6541d14885dceb3b764a1b9ca0169068504af63a605bdd429358cc",
       "kind": "local_disk",
       "path": "atlas/papers/007_computation_and_information/000_from_u0_to_computation/papers/from_u0_to_computation_paper.md",
       "role": "document_reference"

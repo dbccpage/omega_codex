@@ -76,7 +76,7 @@
       "target": "test:spine_supply"
     },
     {
-      "content_sha256": "21eff05124ff03f1e9f14a9ca5986ac00bfec859e675d52339f73e58271f1ac8",
+      "content_sha256": "4ebf06e5148ef7923fbb0b5e703322337a7694bfb5d89aea6db19c79d1911e70",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/supply.rs",
       "role": "rust_implementation"
@@ -88,7 +88,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a4009f4dea4a11cb2fcd1bb7b277d339d8c5a49ea637122427a01849e52f37aa",
+      "content_sha256": "bee99fc65f4c3f4d06fa18f44351a0ff3090c17034e8c9b6f7d8b38cc31e1382",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_400_located_cell_prices_boolean_comprehension.md",
       "role": "document_reference"

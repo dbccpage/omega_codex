@@ -63,13 +63,13 @@
       "target": "test:port_standalone_calculi"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "dd3648634b97bd4ec6d999387801fc3980a0bc2b781d119c88ffda332abcf6d9",
+      "content_sha256": "454fd30bf538e0b6630de643abc6843b2e5280be704c23400b24920fb5c9bf45",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0692_genesis_incidence_oriented_triangle_nilpotence_and_cycle_span.md",
       "role": "document_reference"

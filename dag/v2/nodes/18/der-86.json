@@ -93,25 +93,25 @@
       "target": "test:spine_floor"
     },
     {
-      "content_sha256": "989153b6d0b7ec722cc305f0906b480f4b0f3f0d73d3eba086960dced0d4f5fb",
+      "content_sha256": "8493f537d0daddcc1256118004454e189f84bece842fc102286c0a784fc38dd0",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/floor.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "82e5724d99e522edbe063ea1bf3965c4ff537e326df12efb999a5cedf00bb9fe",
+      "content_sha256": "c9d19d8eaf0e7eb4f8ba262b171978ae8c6a8255e181393966a08495744a30ef",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "847eef4759c37b08f688ee6a42d7878a39a3aa1d458c1f822dfa43bf79a23d4b",
+      "content_sha256": "d18ce7a201dd9b816efbdb3fd7e5e15115524c1368d1d770389510f48a386e82",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_86_occurrence_ladder_possible_occurred_witnessed_retained.md",
       "role": "document_reference"

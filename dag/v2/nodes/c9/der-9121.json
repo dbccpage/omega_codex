@@ -66,7 +66,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "df8bdfcf0596f3386877bff24c6d4676ac34a8ed16da32cd84857e2be9837bdf",
+      "content_sha256": "cfa4a2232ff834c4e081cd721cc730f4daa7361d81cc8d58eae0cbae65e872ce",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/lggr_carrier_kernel.rs",
       "role": "rust_implementation"
@@ -78,7 +78,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4ff745d527c73a1339a878c69b4c956ee2fd890839a8364b6fe668169afb930f",
+      "content_sha256": "450d74ce9f44a6d67ec6f13e635fc4492bd3c68c63998f1d671017a4d48939b4",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9121/evidence/source_custody.json",
       "role": "document_reference"

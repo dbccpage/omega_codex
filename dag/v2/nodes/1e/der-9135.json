@@ -58,7 +58,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "65ba9339006c8e9c984647003d394d715a26592c8ceca758940e63b9f130d1b9",
+      "content_sha256": "05a22b72530d89a13984957f6034c33dfb6afaf47737ae57ea693b0a7a8a20eb",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9135_common_action_bellman.md",
       "role": "document_reference"

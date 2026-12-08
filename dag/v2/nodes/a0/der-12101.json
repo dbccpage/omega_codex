@@ -34,13 +34,13 @@
       "target": "test:test_floor_dependency_ledger"
     },
     {
-      "content_sha256": "f39c6ca3520a00c1a68d5ce681a38c088f1bda071397f521b82805e5880bd00a",
+      "content_sha256": "9e25f39750687653811456d41109167592a761ce3c779d2fdd63c979a70ca9f0",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/floor_dependency_ledger.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "461b53552f0fd47250c83a29be6d00123ce4faa1cad0d1eaf9ab44d411885a25",
+      "content_sha256": "458bdc0076fc624691e32a0bfb03b8456f4f146d98ca4697ac35da62545d5345",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_12101_floor_dependency_ledger.md",
       "role": "document_reference"

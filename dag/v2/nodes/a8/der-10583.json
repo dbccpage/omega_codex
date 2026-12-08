@@ -47,13 +47,13 @@
       "target": "test:m32_replay_deception_correction"
     },
     {
-      "content_sha256": "819bcf7e4e772e650f7522f1f0da53bf82bc7f92e7b18a7fd78be077d5fde4d4",
+      "content_sha256": "e54a21f0e9a5b92644c973420d0b8764826a4d9e42d883f7adc1d88b6e553b4b",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10583_replay_deception_correction.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4f2eda58255a93fbddc5ba1f4a2238c5cb01dd5c1ef8ed05ff1dbf856ffc27e6",
+      "content_sha256": "43e1bd84fcf9cec08080b5a878c7cae85005f8ede6126f37ec33182c1e393d37",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/astra_DER-10583_audit.json",
       "role": "document_reference"

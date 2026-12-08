@@ -28,7 +28,7 @@
       "target": "test:proof_obligations"
     },
     {
-      "content_sha256": "a4a69edf6fdba056be845a131865e20d1917ce3839a8351813b64c750e88d273",
+      "content_sha256": "2bfe73bd57294b1d4420a755a678378a378fc2c121c7ba21e4421212d8ade03e",
       "kind": "local_disk",
       "path": "code/rust/cognitive_warfare/proof_obligations.rs",
       "role": "rust_implementation"

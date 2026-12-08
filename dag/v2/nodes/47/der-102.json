@@ -75,19 +75,19 @@
       "target": "test:spine_floor"
     },
     {
-      "content_sha256": "989153b6d0b7ec722cc305f0906b480f4b0f3f0d73d3eba086960dced0d4f5fb",
+      "content_sha256": "8493f537d0daddcc1256118004454e189f84bece842fc102286c0a784fc38dd0",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/floor.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "08770323331de7f74fb8316569ab0001f0c6c4fe940ce83bbc3540e98a6cbb62",
+      "content_sha256": "3a6a264cbd28c89b429e4aba67d5ed1f94162ad1b66f751ec045a7d7fb989a89",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_102_pointed_initiality.md",
       "role": "document_reference"

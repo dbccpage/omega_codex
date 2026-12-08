@@ -51,7 +51,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "a352dca08779352b7371f4a2a7a2463e4a49f960bc2f539cda6ee8bf039f7a54",
+      "content_sha256": "75fe19064105463d610c649621139ec167a0a7f00ed51d1b235a3238b34a942e",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/lggr_decomposition.rs",
       "role": "rust_implementation"
@@ -63,7 +63,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4fe8557c4b1a5afd7ca19f68489ff3e0d1556c38b46bce2f294903e1737a1442",
+      "content_sha256": "29c1759031e2b628caeeb7c82eb8e01e15ce41f8346ce9efaf770643d48d93bf",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9111/evidence/source_custody.json",
       "role": "document_reference"

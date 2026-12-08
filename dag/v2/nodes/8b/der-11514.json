@@ -122,13 +122,13 @@
       "target": "test:test_phase_kernels_m5_extensions"
     },
     {
-      "content_sha256": "8c7f5512fa50fce973caaee6bd1bf8ac455ca2fdd78918e21ae901ad7efa77cd",
+      "content_sha256": "c96ca2c67739acae04c1744b6d8dbeea3fbd3256c82c55e5fa13af91bbc18cb9",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/phase_kernels/classical_branch_residual.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "26616f08f3214f09a1cb4dc1af1607c10d8c7e3526b20744dff6e61c5fed5d08",
+      "content_sha256": "dc7fce4761abfad7de8fdd0ef32254cbec958b5d196c83b309abd0f77a5fbb45",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/phase_kernels/der_11510_schrodinger_extensions.md",
       "role": "document_reference"

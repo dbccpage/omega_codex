@@ -158,19 +158,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "01fa3d217073807e6a45190b8da19859807d7908ae373ac8ef27fade02d3057b",
+      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "378e01974084f1694a3dda50346266988b8d6e8763bb17046dcabad32ccd92d0",
+      "content_sha256": "569ea6ad4334ee0bddcc30798f920611c385f48fb4691520a9178d99eb3e433e",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_88_pair_excess_exact_change_minimum.md",
       "role": "document_reference"

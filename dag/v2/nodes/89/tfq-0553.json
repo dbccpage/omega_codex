@@ -62,13 +62,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d8eb67875aed09654d0dbbcbeae962d92966200a83b38622434691cb6595cd63",
+      "content_sha256": "a58222ea7c442b6c9d2b8933904d1e5170338ca72d7a6add621eae4601dcae39",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0553_wdp_observer_quotient_passivity.md",
       "role": "document_reference"

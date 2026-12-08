@@ -51,19 +51,19 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "9e491ea570e5944187af98c82282f61236777373ff2af50ce5adefa714b6711d",
+      "content_sha256": "f2f541465ec74da8883eb4682e5add50eb1adddf49c90afdaae73b31fcf37d64",
       "kind": "local_disk",
       "path": "code/rust/presentation/observers/faithful.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "33c137be89fa9a71cf9b52f694b2289dd2ddfa8c0dc7facb283a3aa48018bb25",
+      "content_sha256": "7bc2a0552aeb250d8fdc75646bc0458ea213574b6f593e4ec1742f9db22d8420",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0597_wdp_ch20_relative_completeness_observer_indexing.md",
       "role": "document_reference"

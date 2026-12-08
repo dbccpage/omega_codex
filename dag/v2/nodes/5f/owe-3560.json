@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "5d38a734a1c0e373a357dbf4d58969ea8d5df5ac7a4c2c13b2711859a1a6919e",
+      "content_sha256": "0dfd8ff05e7469a560c90eb38a02d21a89dbc3d82a4a57c2878c01e1c0d978c3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
       "role": "document_reference"

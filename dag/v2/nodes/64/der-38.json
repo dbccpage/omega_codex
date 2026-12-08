@@ -56,25 +56,25 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "da647e27b38df8937d1187e8e6b33783b057f6dd2c7fa92e68ac91ada52342fa",
+      "content_sha256": "d9a1f947d946e03d8493cad340bf60e95a2ddfa1deafedb9332a8e427b03afb4",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/prefix_endpoint.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "01fa3d217073807e6a45190b8da19859807d7908ae373ac8ef27fade02d3057b",
+      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "aea034634460ca1b2ece6f2b2429c80ec18b286bcca12f5b815ea1b1f22f92f0",
+      "content_sha256": "3020e72e94e34b2a419d9da9eeee1b0bded082f2af3697c82158d3047986ef42",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_38_wdp_cochain_transport_naturality.md",
       "role": "document_reference"
@@ -122,7 +122,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b08b62fb8181367e107abc737399f571a7745148dbeb0574db6d3dc88a9403f6",
+      "content_sha256": "7e68dd428a6dc98e3eff480b238a148deec2eb3782a042884fecbf1b34be1b43",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/lggr_transport_recovery/inputs.json",
       "role": "document_reference"

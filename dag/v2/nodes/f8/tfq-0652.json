@@ -62,19 +62,19 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "632b8a9c40043a901006f7047f4ffcd70d9d1355476519f23b82fef95911ce40",
+      "content_sha256": "346d020be322fd6bca0e133c4289cd83a3efccbf1051e32af324e05fb40dd51c",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/certified_progress.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "18586c9d473cdef78608c2f10f3a29fbf29c54ff26282b45932eafd1ee78c4fd",
+      "content_sha256": "6efa16001fb863cd5aa8291783822ddb5b2e621d4f3a5b6967370d6fa140530e",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0652_wdp_sc05_certified_progress_ranked_termination.md",
       "role": "document_reference"

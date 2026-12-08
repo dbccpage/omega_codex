@@ -53,13 +53,13 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a71ad1a288b434766122c7b3bbd1ad8d76c959d3e1f79f46b3523f7343e68c70",
+      "content_sha256": "03108cb170056e1c536a8166b3103a3cd1f2f57d15e845f8692d593c857bcb4a",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0585_wdp_meron_m4_native_adapters.md",
       "role": "document_reference"

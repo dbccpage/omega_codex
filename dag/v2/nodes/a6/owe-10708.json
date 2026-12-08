@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "6bc11df8a0d3a33b65c544a2ef7c92469968fe1f9f4e1e9d04f8f3b3a093e97f",
+      "content_sha256": "1993951452fd0a5fa08a566dd24ff021155ccc66c6d31f3137918385fface989",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/gravity/der_12703_ruler_transport.md",
       "role": "document_reference"

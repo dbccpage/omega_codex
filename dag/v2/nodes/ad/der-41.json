@@ -59,25 +59,25 @@
       "target": "test:test_wdp_earlier_layers_suites"
     },
     {
-      "content_sha256": "9e491ea570e5944187af98c82282f61236777373ff2af50ce5adefa714b6711d",
+      "content_sha256": "f2f541465ec74da8883eb4682e5add50eb1adddf49c90afdaae73b31fcf37d64",
       "kind": "local_disk",
       "path": "code/rust/presentation/observers/faithful.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "01fa3d217073807e6a45190b8da19859807d7908ae373ac8ef27fade02d3057b",
+      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "8051d3cf0662e163e8b5f965303f577206ad745ac3274cff3aa4d7c8b76b21d9",
+      "content_sha256": "df570a79ed3e5da06986f85d0513b1c901266b1d3090a1d57d29e460b559a502",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_41_wdp_faithful_representation_profile_injectivity.md",
       "role": "document_reference"

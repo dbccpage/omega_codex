@@ -250,13 +250,13 @@
       "target": "test:test_discrete_schrodinger_refinement_mutations"
     },
     {
-      "content_sha256": "74d6bcec9737bb80302db757985f07382406e54966ff0310650289205a794a91",
+      "content_sha256": "5794e30f1a0bcfd82ff75c5f8e9e2b7da95c22b8af3f29398edda94eb995e178",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/discrete_schrodinger_refinement.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "eff4d5cbb1c6ac7325b2cbd0d57f51427157deb9ce9d7eac352d34052935965f",
+      "content_sha256": "dbfe3b445376e3e355435a09903f4838484a977135c5dbe326734f3a4dc25cbe",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_15001_dense_action_scaling.md",
       "role": "document_reference"

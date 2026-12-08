@@ -35,7 +35,7 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "b2ce937e860c62915a1076177cd2209b4f94fbcec2ca95bd081693a237947a6a",
+      "content_sha256": "2adffbeeeeca9a8ab89f0b4f99e8405cfdcf44e6528c5c99b22f4ecf950cfe58",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/bloch_decay.rs",
       "role": "rust_implementation"

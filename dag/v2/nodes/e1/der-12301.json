@@ -75,13 +75,13 @@
       "target": "test:test_mixing_classification_mutations"
     },
     {
-      "content_sha256": "e7a16178cf42be8347d0802e40f9e586043292266e4ad6f924d5a83dcf572b9c",
+      "content_sha256": "57a1ccdbcbc0d03980ee242450957d42f2eb845a90b5daf83987b931772f5bbe",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/mixing_classification.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "3274eb1a36fc37a2af16e1b99a9bf06c1cb65d6965d1f652671c9d6d414c6832",
+      "content_sha256": "53a1608763b450cd919f21ab70ce95777f85ad414b0660444fa856cf68f89666",
       "kind": "local_disk",
       "path": "dag/derivations/08_l1_to_l2/der_12301_mixing_classification.md",
       "role": "document_reference"

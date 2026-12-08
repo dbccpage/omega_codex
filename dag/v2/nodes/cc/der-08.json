@@ -34,7 +34,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "9346b6822c3ddc85fc81b51f4a5478d700e5a0c210ea91653d4862f82a8218f7",
+      "content_sha256": "04e7ccbcc06b8bd18f33b0e042814f73db21f6c4c9dda0f2e283be4990b6f5d9",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_08_oq_05_rt_09_multi_round_closure.md",
       "role": "document_reference"

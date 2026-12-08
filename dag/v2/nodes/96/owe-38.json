@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "content_sha256": "11a1e8f7741e5c617b647e2618425eff577923f868fabd852bd0804f98c9a102",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "9f90245e32053dcad60e3e53702c254dc9e4f24a1b06f8ae82620e29b60b116d",
+      "content_sha256": "c616467ad76af1c55aba67f8c0f56b4eba2cdb60c1bf4875f6214237d912ba31",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/owe_38_split_number_clique_size_lower_bound.md",
       "role": "document_reference"

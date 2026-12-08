@@ -79,13 +79,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7a1d976743ebea8a580dcadfa2c047b7bf5398316b3d843122a49015e0c95c07",
+      "content_sha256": "1340346b17fbb18dbf6bd1b6cdf1b61859f0cf17075ba00d04e510cdf32ef29f",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0700_tolerance_adapter_pseudometric_laws_and_non_transitivity.md",
       "role": "document_reference"

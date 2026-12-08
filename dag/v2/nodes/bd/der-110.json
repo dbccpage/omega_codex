@@ -72,13 +72,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e7df0cbfe7d19f65f02c4af57883697b9e1dd589dd97d98f16891aa6df62db7a",
+      "content_sha256": "c2af52a64ceafb33aa007a42beba53d21ea717494b1934257a2deeeb45422fd9",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_110_observer_visibility_unbounded_all_green_gap.md",
       "role": "document_reference"

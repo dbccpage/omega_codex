@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "ff3486c0d159ce03c4353e1a98617c2add813243bbf10e9d6636064a84a9d79e",
+      "content_sha256": "717b16ddfb7e7b4eb343789237b038c6284a5e0268b6869f2fcf2784680b0a67",
       "kind": "local_disk",
       "path": "dag/derivations/architecture_review/2026-11-13/u0_to_clock_starting_point.md",
       "role": "document_reference"

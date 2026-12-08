@@ -63,13 +63,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "71ceb27638e48688dcf895e1c82e400d903e17321a530499cb69fc88c3a40626",
+      "content_sha256": "4e284a9e5df0a1828eabb0696111210cd84f668d54c4d1d85865a2b4a7bfd864",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0656_wdp_sc09_finite_constraint_representation_gluing.md",
       "role": "document_reference"

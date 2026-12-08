@@ -63,13 +63,13 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ae07a25e3a6d968e726ff6439d7f6ed7e491de2c88825384bb7f1dd86c30ca53",
+      "content_sha256": "a049b25616846e77e1e8ea9ba2fe1385e0cde2803b5e76fa19ca512febd14ada",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0625_wdp_qs11_trotter_characteristic_polynomial_capacity_bounds.md",
       "role": "document_reference"

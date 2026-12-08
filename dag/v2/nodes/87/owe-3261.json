@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "29988daa119bfd463d2f2b846428c645956cbf69bea678b6a514fb4e021d8188",
+      "content_sha256": "8c12629de3d854e1d5fe5214922a128099767296f4db13d8182f021cba8ea424",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_pointing_floor.md",
       "role": "document_reference"

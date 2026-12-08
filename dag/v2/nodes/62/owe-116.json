@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "7f561fb04a69eb97542900f5288fe71b92407da59d1093af93d671af76fa2020",
+      "content_sha256": "200afad073d426c5ce716d3eccb0ab3071ff292acef3eb2654d256f3d93ef7e0",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_discrete_fisher.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "115dd578a3a6ffc4f9ba0a59a8adb1846c69e6ba549382b828234198a15668c7",
+      "content_sha256": "a0765f4425165e65e0a7f829b750d1d07927432171a8ba49ad5b81a3908134c7",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/owe_116_discrete_fisher_open_items.md",
       "role": "document_reference"

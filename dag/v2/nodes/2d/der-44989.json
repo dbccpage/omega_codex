@@ -104,7 +104,7 @@
       ]
     },
     {
-      "content_sha256": "00038db7a2f8fef572eeabe382186e436eab5ce0b1e18ede9b7ba319aa5f4439",
+      "content_sha256": "bc773625e504d0728f950d451df9e88e84ae72ddcab0765b9d63cd8af996a0f8",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44989_explicit_expander_family.md",
       "role": "document_reference"

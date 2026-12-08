@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "57ea543b038141446683d78f4e1c0a9b5481ff3fec94896db9756d8ae46e103f",
+      "content_sha256": "38ecf70da20c8faac91e046c3a86269e74758583d19cde9743c6a9aac7cda627",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p07.md",
       "role": "document_reference"

@@ -39,13 +39,13 @@
       "target": "test:test_report_descent"
     },
     {
-      "content_sha256": "26b6365a00b3230e33d7d482b85dda4b93239502b6f06ab1a24fefd2cd756b07",
+      "content_sha256": "d048cae9d773aaa48baab233f3d08773b3b94c37b3b74235cf6c58754d88015f",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/report_descent.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "4d8245611dbbab7602c25cc60e653053c5b712be4cf65882a2437f5b005c4bbe",
+      "content_sha256": "8e82383bd2356bafca8ecbc7576a501d2eea0b953e41ee1a94ff0cd7b4f6040f",
       "kind": "local_disk",
       "path": "dag/derivations/12_reasoning/der_13002_report_descent.md",
       "role": "document_reference"

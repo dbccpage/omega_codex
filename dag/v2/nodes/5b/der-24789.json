@@ -30,7 +30,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "f682a691d018f74de41f5cf0c384da08077a239aa1ef840f6ce1ec079a4688f1",
+      "content_sha256": "242d17bc043b9e09ebd30aa01eb0d87d7b1625dcc62b842dbd2a4fdd7400e5dd",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md",
       "role": "document_reference"

@@ -111,25 +111,25 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "392a4ac13cc96c284692978890c4a67ba4cd2a3d998447fa8aa07f478a538c13",
+      "content_sha256": "96d39cd2372b6fe5c8cdf129d7fd43cba9e18d9a256ca08544858ad906dd6636",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/primitive_passage.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "82e5724d99e522edbe063ea1bf3965c4ff537e326df12efb999a5cedf00bb9fe",
+      "content_sha256": "c9d19d8eaf0e7eb4f8ba262b171978ae8c6a8255e181393966a08495744a30ef",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/occurrence_ladder.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "19c38cec215b206118f9a6aef62d96a0e9c2c49d51efeea9ea3e83ae5f21a1b9",
+      "content_sha256": "9f557ee1acfd3647b1855ab2963f6695ee8055ee738507e560ec00a3f383b746",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_250_primitive_passage_four_gate_obstruction_and_step.md",
       "role": "document_reference"

@@ -26,7 +26,7 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "d6db8eb63dc849857075589ec3b357f3a707af14c65e1ad3b6f69da3a0b6a56f",
+      "content_sha256": "7571ac4a239d59e1eb463123bd6ee43d89997560998120fda5ee43e70b7c79e0",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/forest_cut_potential.rs",
       "role": "rust_implementation"

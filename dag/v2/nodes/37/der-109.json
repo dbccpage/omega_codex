@@ -80,13 +80,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c593faf3f9775778c8d172a8d5475cc325472e1056f5de703b5ff65e759aab1b",
+      "content_sha256": "a63b1e14c20d1026ef218065e64b82d23408d88618244c74e73e7f3767b3157b",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_109_seat_redundancy_robustness_threshold.md",
       "role": "document_reference"

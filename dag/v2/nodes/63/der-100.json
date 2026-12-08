@@ -84,19 +84,19 @@
       "target": "test:spine_information"
     },
     {
-      "content_sha256": "d0c5e4b78f1ae7b899ae651ded7027f56152d9f8602dbaf2fc2694d3262ff043",
+      "content_sha256": "94937a3328301d50ab85b8b640195338da3844ddc22ca021fb97eb14c977d8b2",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/window_capacity.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e1da0f2a5423f913b074cc374355379bdd13ff917bb660c8f48a47fcaf1bdb89",
+      "content_sha256": "500bca359880b2503ef10df9f0820f60007a19da8adfc79ad8ad43a472b0e750",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_100_coloured_window_capacity_local_strategy_class.md",
       "role": "document_reference"

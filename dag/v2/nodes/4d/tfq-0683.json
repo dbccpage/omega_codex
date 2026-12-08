@@ -50,13 +50,13 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b584f08a0f602237c65d10d65b176cc804599480ff9dce36c0dc75390cd405f9",
+      "content_sha256": "774d6f5d4e55ffa4ff5d8db341e484c681a018a79d7ecf87406706236deb0d86",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/tfq_0683_discrete_su2_quaternion_holonomy_and_plaquette_curvature.md",
       "role": "document_reference"

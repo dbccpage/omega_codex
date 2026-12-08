@@ -81,13 +81,13 @@
       "target": "test:test_leibnizian_graph_mutations"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "adf382262d1a0c70c71b30f8f01a0d4d8b6621ecd82639feb25e460e3f9add48",
+      "content_sha256": "e1aafec72fc844dfd64b80dd040fdde4458a21b510b89c3aa11a08226a9ef863",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md",
       "role": "document_reference"

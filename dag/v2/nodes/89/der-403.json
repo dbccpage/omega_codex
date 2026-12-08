@@ -54,7 +54,7 @@
       "target": "test:spine_supply"
     },
     {
-      "content_sha256": "21eff05124ff03f1e9f14a9ca5986ac00bfec859e675d52339f73e58271f1ac8",
+      "content_sha256": "4ebf06e5148ef7923fbb0b5e703322337a7694bfb5d89aea6db19c79d1911e70",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/supply.rs",
       "role": "rust_implementation"
@@ -66,7 +66,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "e951ee4b72048650a15469255b53cb7432220663c71e2d575ddbbccc4290cad3",
+      "content_sha256": "2abb1fbb107c03517fe4a941a70122244b367985d013744b104a1c3c41844e56",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_403_horn_above_point_converse_every_carrier.md",
       "role": "document_reference"

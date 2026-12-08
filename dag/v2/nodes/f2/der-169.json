@@ -39,7 +39,7 @@
       "target": "test:test_check_natural_section_holonomy_census"
     },
     {
-      "content_sha256": "b80c37ef1b30460f5d47cc70bf7c0dadb4f5001486329929bb4929ccf6914e5a",
+      "content_sha256": "3dbb58257f4d09c35bccc03b752a6a1b36242cae23ed4546c6524de26c21cedd",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_REPORT.md",
       "role": "document_reference"

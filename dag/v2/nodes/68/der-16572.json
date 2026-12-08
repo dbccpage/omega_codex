@@ -10,7 +10,7 @@
       "module": "DitaTorus",
       "receipt_path": "dag/derivations/integration/dita_torus_replay/DitaTorus.relocated.json",
       "role": "primary_lean_proof",
-      "source_sha256": "ccfe4d0e55c3cdda37bf927c7b78c572269c1fb1b4b57f9b789909cbe9bc857b",
+      "source_sha256": "926e731cb0e74a5ce623a38d71b53d3dab83283f5abe5667c13bc03f11038931",
       "theorems": [
         "gauge_cover_gap",
         "six_seed_neighborhood_gap",

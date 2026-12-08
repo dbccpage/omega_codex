@@ -44,13 +44,13 @@
       "target": "test:test_quantum_stage6_mutations"
     },
     {
-      "content_sha256": "749c1ede311af7ebabf5b99c9679540b66b56275aa21d6f560fb371c8c9611f5",
+      "content_sha256": "16487fe237a5705c3b150fcb2cdf8f9aae7c9a8a6d7e2945598aaa7deaf63186",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/quantum_stage6.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "628158985ed90f017f74a08782fc41c90649c5c24483a3fed0683ee9e6a9ebc0",
+      "content_sha256": "4e563ca9e19c07cda2880f4fbe9d81cc70d47bd19b770831612a3804b02f01fb",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14600_quantum_stage6.md",
       "role": "document_reference"

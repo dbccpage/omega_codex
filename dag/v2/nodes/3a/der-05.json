@@ -137,7 +137,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "de0bdcc7466a2f4da84c20274a0784c7b27fc0964ba6c62816c1ef9390dcc97c",
+      "content_sha256": "195e051cb73c9d5cfa4452ffc79eb10cad419d3aeeeec5fdb746c909a5c2182f",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/zero_equivalence.md",
       "role": "document_reference"
@@ -149,7 +149,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "f1fc328a88e3c25bd0906be3f65debeef3968c2ccf6050c39caa2ae20da402d3",
+      "content_sha256": "69e019c56c77f9803b26c9bbc995515f133fdff859cca278ecc596fcc8dd2257",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_05_n28_n33_zero_equivalence_and_residual_quotient.md",
       "role": "document_reference"
@@ -161,7 +161,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "6e4e080ebbaa26a5db178dcf41683c1e4bee8b423929dc9c7941fa5479819695",
+      "content_sha256": "867a54911baea75ab3a224d80cfaecb2a02c258ff0c039860abfda9422e0f915",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_carrier_recovery/recovery.json",
       "role": "document_reference"

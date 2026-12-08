@@ -47,13 +47,13 @@
       "target": "test:test_harmonic_residual_l1_mutations"
     },
     {
-      "content_sha256": "77ad785c272921e3ecaaa7e42d14bb71eb43258ba19eb75ea49ccb0032819f1b",
+      "content_sha256": "510be7a0ff0a8cfbb5b85dc07ab5d080d63bfdf2c6cca93992d0167b3e410824",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/harmonic_residual_l1.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c5e2c6100e2f91084671b8695822ef05aa7ba551cb06677476e7ca8e102a8d0e",
+      "content_sha256": "3f6101ac22ab515d81a2f5b6a3878540a22c797575176302e7ed7ef362fb7055",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_11020_harmonic_residual_l1.md",
       "role": "document_reference"

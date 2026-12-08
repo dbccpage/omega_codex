@@ -54,7 +54,7 @@
       ]
     },
     {
-      "content_sha256": "c3888f90b536c7e21d13c3e5250de1b9e5ac1e0050055f64ee986de5f93b698b",
+      "content_sha256": "19c711d6457d3a106409ab9c6eb165a432aab3b83ed9090b3824381dc67425c6",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44983_fano_retraction_and_matchgates.md",
       "role": "document_reference"

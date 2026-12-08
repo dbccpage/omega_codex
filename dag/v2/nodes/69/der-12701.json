@@ -57,7 +57,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "6d8bd5684fb48c1c150e37a040b9da56d2b1abbe365ae8ecf6cadc4d5c246cd6",
+      "content_sha256": "734f86cb7db48918e4655ebf47fb76718b8faf0d38de175771401eedb1bf9d1e",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/gravity/der_12701_area_spectrum_ladder.md",
       "role": "document_reference"

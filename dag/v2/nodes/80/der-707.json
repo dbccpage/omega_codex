@@ -48,7 +48,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "c339542f7ec0cfb7d8b653cf96071d0df4b892ae97e66a27bc8aac446f038bba",
+      "content_sha256": "5b3b1e4a5f4d488680441f1f0b7b89f51676eef9bd583a0e323d8e385d5ca802",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_707_label_exchange.md",
       "role": "document_reference"

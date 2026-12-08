@@ -48,7 +48,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "941968b3bb6e5daf6dc87ae2cfbc45a709969297bded3928c53ef64ed9350043",
+      "content_sha256": "b119502f44612ab4f3cff159530f109de969c16e72cb61934842d9e6d0ce065b",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/sources/ed8d09d6e5/atpu_c5/tests/lean.rs",
       "role": "document_reference"

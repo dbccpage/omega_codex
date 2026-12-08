@@ -94,7 +94,7 @@
       "target": "test:test_lggr_cochain_recovery"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -130,7 +130,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "12eda10b871a235bae913068e52657cec6811a60778ac9c21aa6eb91aeed3ccb",
+      "content_sha256": "8ab1e9291e5f4242146037f20137f59257bce3bbb3abb578d3eed3354cff4b77",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/lggr_cochain_recovery/inputs.json",
       "role": "document_reference"

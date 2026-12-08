@@ -64,7 +64,7 @@
       ]
     },
     {
-      "content_sha256": "494907c3a3147e1bb713ec5bd7f0554096d32bbac0b7e78f8bdd62c5af8c4fe5",
+      "content_sha256": "099d5364c889876265a7fc599fc3b5100584dea2ec47185167b8d3bf978a10af",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44990_shortcuts_and_quantitative_erasure.md",
       "role": "document_reference"

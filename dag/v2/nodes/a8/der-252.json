@@ -90,13 +90,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "1d28fc8c80d06a2624b26421a7f139374f3f3179031c0f3b0197e259c6c64495",
+      "content_sha256": "6f461a011731666de2b7c96dd0bd37c5e1dc9a1da851d179b21b54815b0811ef",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_252_retention_and_functional_signature_census.md",
       "role": "document_reference"

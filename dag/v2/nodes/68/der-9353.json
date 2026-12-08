@@ -173,13 +173,13 @@
       "target": "test:h3_seed_third_fourth"
     },
     {
-      "content_sha256": "85ee03e9f4191cea52d780fbadfd2987598c19053612fa75eb9b0bf640431d3f",
+      "content_sha256": "f581b847bfbee0695cd82833369a566539c2b7602c0898a27d5ff769e4c320e1",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9305_third.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e11903a4489d35589a63bf09ee24d3e10e0f413b01320fa725b4dd4e6decf1a6",
+      "content_sha256": "eb79c844ba477931e4e6556fadd9a7bf2371afabbf0bf3f3c8af4d5e477f6ef8",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9306_fourth.md",
       "role": "document_reference"

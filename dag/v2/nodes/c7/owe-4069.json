@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "f784420b77b208e6b013162aeed2d8b212d6807cd84c1b28e9837ef8de7322de",
+      "content_sha256": "ae8c3f4fbc23e4a5b287778a673730665794f645de323bf89d01d764b43805a0",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0542_wdp_graph_cochain_host.md",
       "role": "document_reference"

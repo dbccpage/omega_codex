@@ -74,7 +74,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "f1bd676960935b4c658d620c988c0960070901508e0afa813a99f870ac330ad0",
+      "content_sha256": "214330fa34863c17d4adb7756c5bade8622a6deedf51c91f63f5850de9e046ab",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/der_9163_reconstruction_certificate.md",
       "role": "document_reference"

@@ -31,7 +31,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "1f58c07b4680cc6f863460d5c893714f6dcf4861eb26d0933f41b726b10361ff",
+      "content_sha256": "9ab9325f927c001a1b6aaa36d63e5e819204c1b99ca25e7aed93dc297a19c8b3",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/rational_lorentz_boost.md",
       "role": "document_reference"

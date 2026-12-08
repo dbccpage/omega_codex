@@ -71,19 +71,19 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "4badc0fb96f87f6d342af60b109cc2a847c93c82e49735c0956a693f3ddc2751",
+      "content_sha256": "a58e6a9103854a4b7742bef1c8640b6b5473b00def3cdd4683340d6f0cb8fd8f",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/lggr_local_quotient.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "e6e49ba0a6346cc419c76f249b0d9a26e8becd1e1b802139eb20093f488d52a6",
+      "content_sha256": "a153f836bc535adfc5202ae8c9ced87ca0a1da5262de8f108c9a3ce1f9f6ffbb",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9108_lggr_i_e4_local_quotient.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b723e4c6ceb7996ac6e810164abdabe83edfa51f2a7130aa1f9b044fdd10ba44",
+      "content_sha256": "0bc7cb4353431573c21d0a478526ca6cb68feeb2afe5cd2ccc7a0b5f4e2ef6c3",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9108/evidence/source_custody.json",
       "role": "document_reference"

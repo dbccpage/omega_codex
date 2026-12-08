@@ -37,7 +37,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "7f561fb04a69eb97542900f5288fe71b92407da59d1093af93d671af76fa2020",
+      "content_sha256": "200afad073d426c5ce716d3eccb0ab3071ff292acef3eb2654d256f3d93ef7e0",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_discrete_fisher.md",
       "role": "document_reference"

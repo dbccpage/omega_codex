@@ -51,19 +51,19 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "ef3892e88f802948391df9d030c07a047a86a393149caa0b6fe5e1f80b953c05",
+      "content_sha256": "c4fcdc218a6afd6c928b9c0a3ca0ede6efe31f1e61819d45d2675e5d0575b2a9",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/regime4_no_return.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "843418ab96c37a92a4a7acbad21f3588864b0379fcf1573256c221c64c8ec70a",
+      "content_sha256": "57ab560bcdb7aa48a002da5b3b705b4b7b246f2738d22477dd5a79bdc2fa9486",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_93_regime4_admission_acyclicity.md",
       "role": "document_reference"

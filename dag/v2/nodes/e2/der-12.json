@@ -43,7 +43,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "c5457874dbda003d1ce9f778d981922aa84275f57c53d28ad2de001acb6c7fe2",
+      "content_sha256": "7b45decaf5978087cd3e00a2e4cd41e414275acbcd699270e84e9d23d0cc330c",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_12_rt_06_oq_08_rt_12_closure_duality_and_horizon_morphism.md",
       "role": "document_reference"

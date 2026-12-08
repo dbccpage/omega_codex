@@ -41,19 +41,19 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "174ac97637f0782242e2af57c3066ea36bab8360e03d177ba1a264ac3fd6113b",
+      "content_sha256": "51a4013eb82d931dd5b5dfbb841d8f3f38363d64d9ef5e724f15a59f8ce0e837",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/finite_carrier_core.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "88cb996bb7112d0f03ce431e828d7db7d508461e7a5ca9acec199c05f3ab9e65",
+      "content_sha256": "a2b15ed29fc0f36a25dbcff2d60937230a75c3292a9b2c7fcda81ce3f4f5d59b",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0693_history_prefix_suffix_decomposition_and_weight_additivity.md",
       "role": "document_reference"

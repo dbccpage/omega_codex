@@ -108,7 +108,7 @@
       ]
     },
     {
-      "content_sha256": "da7909c7392af37d62e242787be5645167c4d72a248e4452afc93f833a736b3b",
+      "content_sha256": "c57b98e21997fe0819a7f20028f9a7100fa58b337bfd561295189f9e0309c54d",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44987_oracle_tape_bgs.md",
       "role": "document_reference"

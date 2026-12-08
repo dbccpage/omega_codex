@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "5271ecf3295dbf41a15ee8f8c5be9dc212ca8e333141f462e35bc099bd098beb",
+      "content_sha256": "b001275997b7be8d0e8d0a51b52b9d1b07f10dd2a41786c88cedc26ac5f7089e",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_morphism_classes.md",
       "role": "document_reference"

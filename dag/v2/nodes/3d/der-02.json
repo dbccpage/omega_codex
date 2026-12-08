@@ -75,7 +75,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "841fe22dd92c759a66ad1f9f36705d5d72024deaecc6b5ff81c38a0761caa588",
+      "content_sha256": "55f348c7140071615783eb457ddca3c72dd88a726e008f685e7273c378b45761",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_02_n04_n08_torsor_and_operations.md",
       "role": "document_reference"

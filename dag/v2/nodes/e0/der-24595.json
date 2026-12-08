@@ -30,7 +30,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "262c8df51e172dbca3edb6b9a67e037d8949f9a30551769788ddc898a41c8fe8",
+      "content_sha256": "e89ab8fe3945c571a3e74afcf3897aff7eac4e94c7c62d92962a8ef80062c9b9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/OriginalTopology.json",
       "role": "document_reference"
@@ -48,7 +48,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "d70f7cba5055ccc8bf46ace2f0d385dab94c7f6adcca3498c52fa4f2d63c6b93",
+      "content_sha256": "7cca26ebc212af1a5952a35bf038467e9698293b4b7cbd1145163b22285a4b28",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
       "role": "document_reference"

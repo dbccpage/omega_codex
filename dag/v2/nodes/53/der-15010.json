@@ -136,13 +136,13 @@
       "target": "test:test_cayley_menger_schlafli_mutations"
     },
     {
-      "content_sha256": "935f16830b096d3e3413236df277ec52d4e15cef4f1a21b886bd7e95aa2a4a01",
+      "content_sha256": "691af0179233731a5a1fc3022b4c16b2ca3b19583303263f0d09d8cd0401ab06",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/cayley_menger_schlafli.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "df70321360edb7d4acf46a64bffc8e5ce7f6cdbbaa4a19e605c667461186dee9",
+      "content_sha256": "6bf05b6928a70176fcc8f9613e42793fea8190d3758205aacac996609b3b9e6a",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_15010_quadext_cayley_menger.md",
       "role": "document_reference"

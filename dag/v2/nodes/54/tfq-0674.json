@@ -34,13 +34,13 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d929199b87c8ccf602aa916c42b766e6ca6d4c7e7c7117bc618f8bcfd6d28e03",
+      "content_sha256": "02c1bbdae6137c9cc7ad1798df52df1458a86f215961b6f2e1035f7195a488c9",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0674_wdp_sc27_finite_routing_stationary_fixed_points.md",
       "role": "document_reference"

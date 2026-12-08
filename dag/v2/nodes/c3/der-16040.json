@@ -33,7 +33,7 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "c23cad37b11cb241049213bef2f46fe8aa0841a91d4e4557d0c7de50752725c1",
+      "content_sha256": "9de154404272cb673895da4f43294363212c2d30147fa84fc058230106551bc7",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/trace_and_gluing.rs",
       "role": "rust_implementation"

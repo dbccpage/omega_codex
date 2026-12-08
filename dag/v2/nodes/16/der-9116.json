@@ -61,7 +61,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "6de14b3f4be8dd668c206ad27ea2a76f4e3e717481ed1105a392a13ffe5a3bbe",
+      "content_sha256": "576b4c17178c49e9c9955014a52a5bdfe1a35c28902d2409141a8338efb783c7",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/lggr_diagnostic_quotient.rs",
       "role": "rust_implementation"
@@ -73,7 +73,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b53cf8e0a535df523732f4151e8d1340a223b82c8971862f62ce89f716e79e99",
+      "content_sha256": "5e5eb7fbb20188a3d00e693da0e26b6c8892ae6f9f05bb8c03c1fe3aac9e5846",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9116/evidence/source_custody.json",
       "role": "document_reference"

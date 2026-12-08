@@ -40,7 +40,7 @@
       "target": "test:h3_discharge_base"
     },
     {
-      "content_sha256": "d84c89783eccd5c1199948500a0443c1f4a6d0ca1017578962f2f680d943b4e4",
+      "content_sha256": "e0e9b5adc97f8d93f5d977acc43fd9590a56d4e4a0478b8c377358c75668ae65",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9303_base.md",
       "role": "document_reference"

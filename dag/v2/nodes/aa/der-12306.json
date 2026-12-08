@@ -211,13 +211,13 @@
       "target": "test:test_gaussian_readout_mutations"
     },
     {
-      "content_sha256": "d867d68bd09a7268f4fe1a0ff24e71b3fcf8fe6ae949c564b48663a494fa720e",
+      "content_sha256": "f985ccd3796858619f1609d95754652882ef4d8fd001bc01a7fa6c2474446b0c",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/gaussian_readout.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "e2df2dbf776858bfda847f9e83b61f10c38f9e39bb787be6a9f65927d87737f3",
+      "content_sha256": "d9028dfe43e9a2a7c2a3dc52bd43ff58aebc9ed32669070a6ccb065ed4860d98",
       "kind": "local_disk",
       "path": "dag/derivations/08_l1_to_l2/der_12306_gaussian_readout.md",
       "role": "document_reference"

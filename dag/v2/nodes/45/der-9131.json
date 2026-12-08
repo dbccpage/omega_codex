@@ -51,13 +51,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "62d19410c2a2172a2f4667b04311b68e246f2afad5e48f2655b5373e4a1a2b47",
+      "content_sha256": "c2c545b86748a3dbeede1dc83e52df67516d49b7a599859507d25ac505abd41c",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/source_custody.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4c8667a9dbdf9e5fbeadea2fb48b1499688d1a1413dc395047ba5705eef3563e",
+      "content_sha256": "aa06c3374c9cf8148485537b36f92c1cce0747e29c8122f8d610b2fa92d801f6",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/proof_reuse.json",
       "role": "document_reference"
@@ -75,7 +75,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "9e62db66ed3690e6f7c6e24d823c1866f25aad61eff3ac3e0693a8dd5260ae2a",
+      "content_sha256": "3ae08c083dea3c24ace6dace2d77bdbc5e80a848e8ed189d60beef65fe159851",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/remote_correspondence.json",
       "role": "document_reference"

@@ -55,13 +55,13 @@
       "target": "test:port_standalone_calculi"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7690e727842c884c8aa68967d6e25a3a267ac6284b50d99ba9c84eb116288479",
+      "content_sha256": "a8be990a4dc4f3155aef9ce115e0f7f7481378f08a71a7a084002f45421bc7ca",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0688_composition_local_recoverability_and_witness_non_transitivity.md",
       "role": "document_reference"

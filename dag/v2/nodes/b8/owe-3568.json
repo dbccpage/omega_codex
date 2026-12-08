@@ -13,7 +13,7 @@
       "role": "secondary_lean_source"
     },
     {
-      "content_sha256": "90d53b795bc89dedd5ecb4616663b75b4459a6ceeaa50dfc94b22b0939c2d627",
+      "content_sha256": "b4b3f8b1a586ccde5d114c45a52055763a25987e5b243e2ab17c88d8da06e49d",
       "kind": "local_disk",
       "path": "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
       "role": "document_reference"

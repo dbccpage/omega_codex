@@ -44,7 +44,7 @@
       "target": "test:h3_discharge_seventh"
     },
     {
-      "content_sha256": "855d6a48b17eb515f63220c17c7fc7a785648abff3bce644e813b3446e3847c4",
+      "content_sha256": "48cf8341869d5882830cae2847ba421d3c6ad69a0170317227aabe75a466bfb6",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9309_seventh.md",
       "role": "document_reference"

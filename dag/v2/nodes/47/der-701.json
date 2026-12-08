@@ -51,13 +51,13 @@
       "target": "test:test_check_presentation_identity"
     },
     {
-      "content_sha256": "486bca2d7cfb8106a7d46b501ae17c28ff290ac2e831b01e1bb3324e9d2da5eb",
+      "content_sha256": "e12a552ea4a64207dbfb1e4c20181b50232975488cdd8fb3da4159ee29492cd7",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/identity.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "eb947e5bbbe74e9430d51729269109813d94aaf0b9d8fa6a0ef49e9f0f50fb4a",
+      "content_sha256": "34758e04facb4e5c4bb48b723a9aee67e4daa080766d3b3ce82457cec1660deb",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_701_univalence_for_finite_presentations.md",
       "role": "document_reference"

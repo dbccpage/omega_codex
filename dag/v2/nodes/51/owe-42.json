@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "b985e3e4ab9a12c79a7a0a15909dda77f3d2bd0a3664a397c6f7492b3fa6dd96",
+      "content_sha256": "11a1e8f7741e5c617b647e2618425eff577923f868fabd852bd0804f98c9a102",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-09/WAVE4_OWED.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e53d7c940822c614e73c46a53a4028703242de4947f9475beedb15c80b05d642",
+      "content_sha256": "50f9bdb262d70b1c1117554ca416e6138d8e9601d2cc095f1aeb682f0ba6b1b7",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/owe_42_two_relation_cost_additivity_with_given_names.md",
       "role": "document_reference"

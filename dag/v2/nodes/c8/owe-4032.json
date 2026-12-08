@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "a3741b17ecb2364cdb6f014769fb724d2e70c137cb5c868c33c4ef0791b10445",
+      "content_sha256": "132ffc7653e959b35d66a3069dc3922f1a2c19df40d4ad17dd68cf01dd2c32a9",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_70_wdp_admission_count_and_substrate_budget_accounting.md",
       "role": "document_reference"

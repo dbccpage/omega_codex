@@ -38,7 +38,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "f1838759e2cf5cb7501c46c451fcd53978ecf4b9a1069e74f162d9aec569ec2c",
+      "content_sha256": "c96b86d3f0a4c29fa1ae179ad6044ebf173bf26df05a74d6a61b92b4eb8ce869",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/astra_DER-10586_audit.json",
       "role": "document_reference"

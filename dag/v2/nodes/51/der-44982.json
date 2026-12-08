@@ -58,7 +58,7 @@
       ]
     },
     {
-      "content_sha256": "97c9c0e346345eaf498181e9f909944e8dcebc80328017a454f4fd385254fb91",
+      "content_sha256": "b1fbe5de8500983353167bafbb3a31d0dfa2993932bf84ab68519123006b89b0",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44982_parsimonious_patch_algebra.md",
       "role": "document_reference"

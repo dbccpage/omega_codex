@@ -33,13 +33,13 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e269f6ac38a198d5f66fcdb1d7b566d5fe2f7c75dd217a55b99682f7124f6b23",
+      "content_sha256": "29ac5a37be8833475bc6053c1f3a49f8b83f364035b5ec2c8054ef8459c873ca",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0620_wdp_qs06_higher_order_interference_born_rule_difference.md",
       "role": "document_reference"

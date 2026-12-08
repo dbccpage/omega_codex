@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "f21e5d7a965798b62dd8aaceb0d0c0f74446adbdad52a8a1a6a771414c0d7119",
+      "content_sha256": "f75f591a3c706acfab1fc75b693c79479883104cd96058c2833e285ecf5e0b8d",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_74_wdp_batch_12_higher_cohomology_and_curvature_synthesis.md",
       "role": "document_reference"

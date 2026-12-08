@@ -41,7 +41,7 @@
       "target": "test:test_engine_certificate_boundary"
     },
     {
-      "content_sha256": "a4def0979d0824a59a267d3a1da4f900402b2b38b25d67a0b28dce60a1e204a1",
+      "content_sha256": "de31705634cb49e9e935984a27dd67634d62818b394d7019c0fc7b589ae851d0",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/engine_obstruction_gate.rs",
       "role": "rust_implementation"

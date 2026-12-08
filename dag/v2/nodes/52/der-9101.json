@@ -61,19 +61,19 @@
       "target": "test:test_lggr_proposal_recovery"
     },
     {
-      "content_sha256": "7cbe0a9572d41eaec8ef6c6a9ca077afa0e0681d869cbc9dc898d39faf3796ca",
+      "content_sha256": "498b8af58426358866dba00e2f30b576e3fd081b97099e4b17a0f2493e61fecd",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/lggr_kernel_composition.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "b1661dc93cd0e10c9ed388447d508e13bc7deefde83a39620a1497fb5b2dcd53",
+      "content_sha256": "534be9ad1b1da897c0c5ed77fc363ede31f315df0952bf21133d224522127582",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9101_lggr_i_c1_kernel_composition.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "027e348a314fd7ba5a3611b0d43b0b37357f88324dceed21b794c6594ed3a9e6",
+      "content_sha256": "b8da7323aca6e948be52a35ffbf841b0f7fd9d6688812e2d9fef1390e67764fe",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9101/evidence/source_custody.json",
       "role": "document_reference"
@@ -85,7 +85,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "79ad4c30d0bc94d65d168f30163324bd5ea380a32ef92b9c39a79d99822b9a14",
+      "content_sha256": "7c47f01c86d8aa2bdc9bbf88d35542a055bbe5fbef5151949bc995c03ab18d6d",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_proposal_recovery/recovery.json",
       "role": "document_reference"

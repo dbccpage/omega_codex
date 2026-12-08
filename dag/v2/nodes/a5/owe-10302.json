@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "09a84c22d54ab8c89f3dc34fa6c3cc779212f7f02dff3203a4769b0c87f41ebe",
+      "content_sha256": "7e7d526dce98aca144a19f71fe0c1fa4144882ab2d54afa69b3eeee643df2ef5",
       "kind": "local_disk",
       "path": "dag/derivations/08_l1_to_l2/der_12302_weight_keeping_not_forced.md",
       "role": "document_reference"

@@ -40,7 +40,7 @@
       "target": "test:test_paired_partner_return"
     },
     {
-      "content_sha256": "fad8cf90b2d500d5ba441158ee3741fb6f00d2618dfa5c87af33e2583c4e19b6",
+      "content_sha256": "7dd5f7aa2a2917db79d3a348601b30f8995c4343d5c10ac47f2315cde65c0f5a",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/paired_partner_return/README.md",
       "role": "document_reference"

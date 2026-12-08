@@ -58,13 +58,13 @@
       "target": "test:test_code_universe_stage2_mutations"
     },
     {
-      "content_sha256": "3cfb639669e977f2cbdc652d3d07622c658e7ab82d3b00fc19e263b562b09372",
+      "content_sha256": "d3425168a4f7a25542db8693f01a3307c51c51264dd3675f07c4ce59ebc74b20",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/code_universe_stage2.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c91fb62613d210d88a3a9971c9f25982b1297f2fb9a134f5dbcc98f6cb3a5330",
+      "content_sha256": "4b6396ba2c8253ade0a4cb8b22ffe993ce419e1fa7935d569f9e493398a0f6f8",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14200_code_universe_stage2.md",
       "role": "document_reference"

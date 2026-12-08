@@ -36,13 +36,13 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c1e48dd4b2786b666b46fd139037dcd27a27e3881a8dafdb5722c2ad35d49cef",
+      "content_sha256": "0da14d173bf8d3e5870da878a752b79a8916149d5a3af660b4b654e5fd448125",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0699_semiring_transport_distributivity_and_telescoping_holonomy.md",
       "role": "document_reference"

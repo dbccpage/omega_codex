@@ -110,19 +110,19 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "3f2afbf94b16d10f7d46653c2d48a08a4ba76436126c8e899fe02ce6a1ad8f4b",
+      "content_sha256": "a88f2abb4a9e960db9bf948a82b60bcf6406bb09568b9a103a0c2f3e6850b4a9",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/sink_totalised.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "caf7714fe42053f880d67def776a8957d05607daa6994ecfefb59ae782ea87e4",
+      "content_sha256": "1f5c907def8d736b5707e0b0c370257fb5b0d21d62493f7aa51917ab8deb4a2c",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_251_sink_totalised_partial_dynamics.md",
       "role": "document_reference"

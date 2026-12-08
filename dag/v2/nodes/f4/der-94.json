@@ -62,7 +62,7 @@
       "target": "test:test_cf_negative_mass"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -74,7 +74,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "877ac3c1613b12377dcba8b52b334ce0698b74c2795a1de8095ddadf9096c937",
+      "content_sha256": "8658d4f65798802b81b4fafdf866e1bd573b500ffef3a15463b789143804c2f8",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/der_94_eschaton_shared_table.md",
       "role": "document_reference"

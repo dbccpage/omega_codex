@@ -75,7 +75,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "67fa0a531ed721dd39033e56d74f2f00181e0ec99dc6f0dca4cb580282d93bfb",
+      "content_sha256": "b87cae6f4b2f0bf2337d699c3ac89a0f94e7215b09eb870452d967870f9867ac",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9128/evidence/source_custody.json",
       "role": "document_reference"

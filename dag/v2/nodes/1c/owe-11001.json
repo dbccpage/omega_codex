@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "cb2cacce41da529736c38000dd3d8213dcb6d9f7714910558f72b899342c7cf1",
+      "content_sha256": "ad11d463b1fb6fe98e8f6af8d01983f03b2745a1cdceea296a2ae03ee9dc5ca8",
       "kind": "local_disk",
       "path": "dag/derivations/12_reasoning/der_13001_observation_identity.md",
       "role": "document_reference"

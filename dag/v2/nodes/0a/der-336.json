@@ -88,25 +88,25 @@
       "target": "test:spine_information"
     },
     {
-      "content_sha256": "0e569dca4d3b78e2ba9bf8ecf1f4e9b5a0af3f517f1f89c6d6228b1c72d513ba",
+      "content_sha256": "825285c057ccf26a922c4e1ecbec92e855e46864f82eb32ccd8cc7ae666c6830",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/discrete_fisher.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7f561fb04a69eb97542900f5288fe71b92407da59d1093af93d671af76fa2020",
+      "content_sha256": "200afad073d426c5ce716d3eccb0ab3071ff292acef3eb2654d256f3d93ef7e0",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_discrete_fisher.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ee52f604cbe2b8a82f04123af15ccd0aeae0b899bcf533110812c8cc13547752",
+      "content_sha256": "a8224535f18ed263c177621b17faa424b5afa6748ad2a3f528c3d8c6d4b67b93",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_336_discrete_fisher_exact_step_and_three_forms.md",
       "role": "document_reference"

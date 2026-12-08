@@ -56,19 +56,19 @@
       "target": "test:spine_information"
     },
     {
-      "content_sha256": "09e6a87d6413e8ed2b64713a865bf2cd1a473768b3ad215ae2d09ef229223c08",
+      "content_sha256": "9dfcb37b0387fb5691c6d042fbbdaf8edc35d77bb807660e4b99d078d179092d",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/adaptive_query_budget.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d963f725790f09add5a82dfc9cd2b7fc3f999226fb16db2c89356c048d26319f",
+      "content_sha256": "8132f23fa074b3284b56c2dc824220a14269cf35a6f3f28294bcf7ee14fc4c9d",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_152_adaptive_query_budget_depth_2_versus_fixed_3.md",
       "role": "document_reference"

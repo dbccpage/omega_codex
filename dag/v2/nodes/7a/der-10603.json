@@ -59,13 +59,13 @@
       "target": "test:witness_independence"
     },
     {
-      "content_sha256": "a2c621f6cfdfce3d0d20d4b3602772ebb5d400f0470542c03c851b6864bda012",
+      "content_sha256": "0173c75c6d56f58aaef363c8326ba98a2d8f4aee16ba590c840bbeadc8dad61f",
       "kind": "local_disk",
       "path": "code/rust/cognitive_warfare/witness_independence.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "b2d21d5b7dee36d9befd5ee71f50979ea8b9b35473d956004e575ac3ce8a2025",
+      "content_sha256": "a021fe288a854c6fc6fa2dc36e849038456d89fac7060f1b81cda992f48fc62e",
       "kind": "local_disk",
       "path": "dag/derivations/test_civ/der_10603_witness_independence.md",
       "role": "document_reference"

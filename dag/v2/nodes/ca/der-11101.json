@@ -70,13 +70,13 @@
       "target": "test:test_gaussian_born_and_ladder"
     },
     {
-      "content_sha256": "92f895d6d079310a475e2b5bed0fcbed152087a0cae05f0f3c22f72ce226978c",
+      "content_sha256": "2bbdc62771b72ac799f4991fdcaf4df55abdb5b6ffc60cd90577dd745661e737",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/tally_ladder_four_run.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "9ccd38b10b94f613869ff4c5fe96a7371afe3b32d234ba3f93ffc0499cb78bd0",
+      "content_sha256": "6bf82267caa40efbaa70eb0f7cdf3782458ab2b634637c26673cac49522c950b",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/tally_ladder/der_11101_four_run_gluing.md",
       "role": "document_reference"

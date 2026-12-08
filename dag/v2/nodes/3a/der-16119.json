@@ -27,7 +27,7 @@
       "target": "test:spine_succession"
     },
     {
-      "content_sha256": "f9e36ef32084365692bc7411aabc8058070037ad2f59c9873b2fd27d28a079b7",
+      "content_sha256": "f23254f598fce47d01ba9394db99c6d058a11c47045a9bf694b2aeddf4713341",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/succession/symmetric_repair_memory.rs",
       "role": "rust_implementation"

@@ -22,7 +22,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "e587d6c68a972ae59bb68f6fc7af50c32b3c5fd91baac44f5017bc9924f36346",
+      "content_sha256": "f6ad0d9b8fda42fb392b797d8a2e93aa513aa6cd47b957ae1b5d5566848c66a6",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_18.md",
       "role": "document_reference"

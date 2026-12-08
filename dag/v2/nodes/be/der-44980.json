@@ -36,7 +36,7 @@
       ]
     },
     {
-      "content_sha256": "bc0821942b3d5787e3c3f5aff4c3c2155469b2aa9272e838344f8b87ed022fb7",
+      "content_sha256": "11047f6189497a83903b9852d8d183e9becef1e867cdf2c6d601513f97340034",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44980_erasure_counting_and_barriers.md",
       "role": "document_reference"

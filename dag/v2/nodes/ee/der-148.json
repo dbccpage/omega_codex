@@ -148,13 +148,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "75a206336ae26e8319fa947d2e2dd25b5f533eed3786d6fab4a11363b21bf0fe",
+      "content_sha256": "5ea2bc33af643c4fbfdcc2e1e87e267dab98e1dff80d4c060a396fe8f1e501af",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_148_filled_mark_cost.md",
       "role": "document_reference"

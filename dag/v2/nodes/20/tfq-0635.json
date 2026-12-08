@@ -49,19 +49,19 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "a7e3982944859c2f903f752c05054cb7b3c633d19d2ffc849e5d47d16dc958ef",
+      "content_sha256": "e739cb0f41e0630bb61eccafc4bb57316ec2b891fac42042e3dc5b07752bfcb4",
       "kind": "local_disk",
       "path": "code/rust/presentation/observers/genesis.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "925e75a0f58ef8e70fffa728e8146ad63eabb209d834b12a6cb6c2c7e991f239",
+      "content_sha256": "3abb41661823fe76d39f9c56db82cf0484ce59b82220fdbf7b1b74e765e1102d",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0635_wdp_gb10_original_genesis_observer_faithful_history_update.md",
       "role": "document_reference"

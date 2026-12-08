@@ -53,7 +53,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "08b3a92d07e66f57d331c60a8b8a8b33b6893c0f0dd901a1f60b10440fa996bb",
+      "content_sha256": "7ea9e2cb3d567e573e04a451b889a4fa762c646c01b9e6291cf5771bb5b10f9a",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/lggr_signed_balance.rs",
       "role": "rust_implementation"
@@ -65,7 +65,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "30f53dfd958e2a2d8ecd6ef6f99f1fce4cb1a6a398066e676f758b365c55c40c",
+      "content_sha256": "ead61966f9be7d02c6d14665671ed53f06278994cdfd2325cb86079024cb1a57",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9112/evidence/source_custody.json",
       "role": "document_reference"

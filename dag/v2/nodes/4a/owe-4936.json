@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "98bfbce363b7394a5b7393c3274d4f580bf97bcbd663bbbcf07a232c1c06de55",
+      "content_sha256": "86ca4a6b23eb99bc0430dfd886a50de9dfc14e958050982018a48f76e749f661",
       "kind": "local_disk",
       "path": "dag/derivations/integration/source_reviews/tfqm-review-progress.md",
       "role": "document_reference"

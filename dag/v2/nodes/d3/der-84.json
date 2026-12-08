@@ -81,13 +81,13 @@
       "target": "test:spine_information"
     },
     {
-      "content_sha256": "a4151908c276fffbb90ef75f38f0c7817cce606476144bf3d91a904e44a31943",
+      "content_sha256": "fe8b6c12d2982723c31251e2e7980564bb85e471ad1621dff4c3dcb3ebaeb93a",
       "kind": "local_disk",
       "path": "code/rust/math/information_theory/information/recovery_two_moves.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "2531a7c78be0bef3bb52695fb4e8bf836db00b0e8da859f1087fc96b1f61516e",
+      "content_sha256": "968ec72dc6cb71eddfb1bf1cf40aa2f67617bfe390d40e5dec0424d3f5295f62",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/one_way_of_seeing/02_glossary.md",
       "role": "document_reference"
@@ -105,7 +105,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b398fb35ed5621f588f49699d3c5be11b18992e4e17f0e1ae01dae2128b85df0",
+      "content_sha256": "b38bdcc9b9e52613dbcf1dd9641706c98363498e776887e2c96217b261e507db",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_84_ows_recovery_capacity_bound_and_two_moves.md",
       "role": "document_reference"

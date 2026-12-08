@@ -41,13 +41,13 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "403ee77a63ce79b05e9ca9b6b22c66f0a66b66a2f809b3bd94d13abae30b3a32",
+      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "59db2bc97216c60d8bb8d9fdd02684a7f0872b8d0274d4844e79f40e27c2be78",
+      "content_sha256": "e943ea0c6fd17711b9e619da1a911488b24c6c23806b06f119b8a7e2f7b3cc03",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0667_wdp_sc20_empirical_repair_integer_primal_dual_duality.md",
       "role": "document_reference"

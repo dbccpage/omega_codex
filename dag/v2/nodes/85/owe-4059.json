@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "4f29828e9899095a3bfd93353484907b34974a96cdf9204cdac4ecb5dcde9e62",
+      "content_sha256": "f31f2a97141b88972f5c1da7589cb8eb77dedba69987b2cfd6d526997d087f36",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/return_pairing_bridge/README.md",
       "role": "document_reference"
