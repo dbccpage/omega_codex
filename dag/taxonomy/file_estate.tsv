@@ -27992,6 +27992,15 @@ experiments/0_u0_u1_genesis_results/u0_decision_memory/reference_review.json	exp
 experiments/0_u0_u1_genesis_results/u0_decision_memory/replay.py	experiments		no-direct-reference		
 experiments/0_u0_u1_genesis_results/verify.py	experiments		no-direct-reference		
 experiments/README.md	experiments		direct-reference	OWE-206	mechanized-proof,type-theory
+experiments/ana_000_to_continuum/README.md	experiments		no-direct-reference		
+experiments/ana_000_to_continuum/ana_000_to_continuum.md	experiments		no-direct-reference		
+experiments/ana_000_to_continuum/check_monograph.py	experiments		no-direct-reference		
+experiments/ana_000_to_continuum/circle_haar.lean	experiments		no-direct-reference		
+experiments/ana_000_to_continuum/meron_source_response.py	experiments		no-direct-reference		
+experiments/ana_000_to_continuum/meron_wilsonian_bridge.py	experiments		no-direct-reference		
+experiments/ana_000_to_continuum/paper.md	experiments		no-direct-reference		
+experiments/ana_000_to_continuum/paper_claim_ledger.md	experiments		no-direct-reference		
+experiments/ana_000_to_continuum/test_monograph.py	experiments		no-direct-reference		
 experiments/anomalon_cosmos/sn_arithmetic/README.md	experiments		no-direct-reference		
 experiments/anomalon_cosmos/sn_arithmetic/SnArithmetic.lean	experiments		no-direct-reference		
 experiments/anomalon_cosmos/sn_arithmetic/sn_arithmetic_receipt.json	experiments		no-direct-reference		
@@ -29771,17 +29780,6 @@ experiments/external_papers/openai_math_review/sources.json	experiments		no-dire
 experiments/external_papers/openai_math_review/upstream-LICENSE	experiments		no-direct-reference		
 experiments/external_papers/openai_math_review/upstream-README.md	experiments		no-direct-reference		
 experiments/external_papers/openai_math_review/upstream-overview.tex	experiments		no-direct-reference		
-experiments/finite_to_continuum/README.md	experiments		no-direct-reference		
-experiments/finite_to_continuum/check_monograph.py	experiments		no-direct-reference		
-experiments/finite_to_continuum/circle_haar.lean	experiments		no-direct-reference		
-experiments/finite_to_continuum/derivation_review_inventory.md	experiments		no-direct-reference		
-experiments/finite_to_continuum/meron_source_response.py	experiments		no-direct-reference		
-experiments/finite_to_continuum/meron_wilsonian_bridge.py	experiments		no-direct-reference		
-experiments/finite_to_continuum/paper.md	experiments		no-direct-reference		
-experiments/finite_to_continuum/paper_change_log.md	experiments		no-direct-reference		
-experiments/finite_to_continuum/paper_claim_ledger.md	experiments		no-direct-reference		
-experiments/finite_to_continuum/source_review.tsv	experiments		no-direct-reference		
-experiments/finite_to_continuum/test_monograph.py	experiments		no-direct-reference		
 experiments/frontier_salvage/README.md	experiments		no-direct-reference		
 experiments/frontier_salvage/qam_wigner_yanase_fail_conditions.yaml	experiments		no-direct-reference		
 experiments/frontier_salvage/two_cycle_l1_witness.md	experiments		no-direct-reference		
