@@ -1,6 +1,6 @@
 # A003 - Root every admitted Lean module in a pinned build
 
-- **Evidence status:** `LANDED_CONDITIONAL` (J011 four-list of 22;
+- **Evidence status:** `LANDED_CONDITIONAL` (J011 four-list of 27;
   deleted 205/24 estates not re-measured)
 - **Obligation kind:** `AUDIT`
 - **Path role:** `MANDATORY_TRUNK`

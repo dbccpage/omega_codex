@@ -171,7 +171,6 @@ NAMES = {
     "G020": "watched gauge may lie",
     "G021": "no recovery modulus",
     "G022": "detector adequacy",
-    "G023": "Hilbert envelope is extra",
     "G024": "replica axiom consequences",
     "G025": "RE1 before calibration",
     "G026": "RE2 countermodel",

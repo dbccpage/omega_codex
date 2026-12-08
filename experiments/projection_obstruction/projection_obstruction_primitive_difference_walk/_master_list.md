@@ -6,10 +6,8 @@ cochain, normed, differential, observer, and quantum enrichments.
 
 ## Frozen review boundary
 
-- anomalonpy base: `C447362748479A8113C9C12A3EFE9CC36CAFBFD1`.
-- Fable frontier reviewed separately through 19L57G1 PR20 candidate head
-  `CBCEE0918981467D48A3D28C0AA21ED1B0607A65`; candidate claims are not imported
-  as proved facts.
+- A001 records the replay commit `da93e27267d01ffdb52ab299d3b9bf41b2eba201` and the Fable pin `de080af8511f35bfe0ce3075270be62a7fb8ce5b`. This header does not add another commit as that replay.
+- `_source_inventory.md` records a separate blob hash. That blob is not the A001 commit.
 - Reviewed corpus: 212 witnessed-difference files, 29 projection-obstruction Lean
   mirror files, and the 83-file canonical PO-000 paper/ledger/evidence package.
   See [_source_inventory.md](_source_inventory.md).
@@ -64,13 +62,13 @@ Phase E is the endpoint theorem. Phases F-I are branches. A branch may enrich or
 specialize the endpoint, but it may not be cited as if primitive difference selected its
 carrier, coefficients, metric, topology, or physical interpretation.
 
-## Master checklist (198 obligations)
+## Master checklist (197 obligations)
 
 ### Phase A - Corpus, provenance, and proof-boundary repair
 
 - [x] [A001 - Freeze source revisions and corpus hashes](A001_freeze_source_revisions.md) - `REPLAYED`; `AUDIT`
 - [x] [A002 - Reconcile manifests with the files on disk](A002_reconcile_manifests.md) - `REPLAYED`; `AUDIT`
-- [ ] [A003 - Root every admitted Lean module in a pinned build](A003_root_lean_builds.md) - `OPEN`; `AUDIT`
+- [ ] [A003 - Root every admitted Lean module in a pinned build](A003_root_lean_builds.md) - `LANDED_CONDITIONAL`; `AUDIT`
 - [ ] [A005 - Declare canonical homes and deduplicate mirrors](A005_deduplicate_mirrors.md) - `OPEN`; `AUDIT`
 - [ ] [A004 - Bind theorem statements to axiom receipts](A004_bind_axiom_receipts.md) - `OPEN`; `AUDIT`
 - [ ] [A009 - Repair namespaces, imports, and source anchors](A009_repair_namespaces_anchors.md) - `OPEN`; `AUDIT`
@@ -131,9 +129,9 @@ carrier, coefficients, metric, topology, or physical interpretation.
 - [ ] [D009 - Separate quotient, section, and retraction](D009_section_retraction_debt.md) - `OPEN`; `DERIVATION`
 - [ ] [D011 - Prove existence or certify the Phi₁ optimum](D011_phi1_existence.md) - `OPEN`; `DERIVATION`
 - [ ] [D012 - Prove Phi₁ descent and exactness separation](D012_phi1_descent_separation.md) - `LANDED_CONDITIONAL`; `DERIVATION`
-- [ ] [D015 - Descend d1 to the full gauge quotient](D015_d1_on_gauge_quotient.md) - `OPEN`; `DERIVATION`
+- [ ] [D015 - Descend d1 to the full gauge quotient](D015_d1_on_gauge_quotient.md) - `OPEN`; `DERIVATION`; not in force while C011 is open
 - [ ] [D014 - Split the three projection-obstruction meanings](D014_split_projection_obstruction_claims.md) - `OPEN`; `DERIVATION`
-- [ ] [D016 - Identify H¹ with the kernel of descended d1](D016_h1_as_kernel_on_q1.md) - `OPEN`; `DERIVATION`
+- [ ] [D016 - Identify H¹ with the kernel of descended d1](D016_h1_as_kernel_on_q1.md) - `OPEN`; `DERIVATION`; not in force while C011 is open
 
 ### Phase E - The mandatory set-theoretic projection/descent spine
 
@@ -183,7 +181,6 @@ carrier, coefficients, metric, topology, or physical interpretation.
 ### Phase G - Optional observer-family and ℓ¹ optimization branch
 
 - [ ] [G030 - Prove an actual graph matching lower bound](G030_graph_matching_lower_bound.md) - `OPEN`; `DERIVATION`
-- [ ] [G023 - Fence the independent Hilbert-envelope imports](G023_hilbert_envelope_import_fence.md) - `OPEN`; `DERIVATION`
 - [ ] [G001 - Import a finite nonempty observer family](G001_observer_family.md) - `OPEN`; `DECLARED_IMPORT`
 - [ ] [G009 - Declare the replica diagnostic family](G009_replica_diagnostic_family.md) - `OPEN`; `DECLARED_IMPORT`
 - [ ] [G002 - Define watcher sets and joint kernels](G002_watcher_sets_joint_kernels.md) - `PAPER_ONLY`; `DERIVATION`
@@ -288,9 +285,9 @@ carrier, coefficients, metric, topology, or physical interpretation.
 - [ ] [J014 - Assemble every paper and support claim exactly once](J014_claim_assembly_a1_h7_s1_s15.md) - `OPEN`; `AUDIT`
 - [ ] [J002 - Remove reverse dependencies from foundational kernels](J002_reverse_dependency_cleanup.md) - `OPEN`; `AUDIT`
 - [ ] [J001 - Implement the set-theoretic spine as one rooted module](J001_implement_set_theoretic_spine.md) - `OPEN`; `DERIVATION`
-- [ ] [J008 - Rewrite the paper around the mandatory trunk and priced branches](J008_paper_branch_rewrite.md) - `OPEN`; `DOCUMENTATION`
+- [ ] [J008 - Rewrite the paper around the mandatory trunk and priced branches](J008_paper_branch_rewrite.md) - `SUPERSEDED`; `DOCUMENTATION`
 - [ ] [J009 - Separate standard mathematics from novel system claims](J009_literature_novelty_boundary.md) - `OPEN`; `DERIVATION`
-- [ ] [J011 - Publish the minimal theorem before optional branches](J011_minimal_publication.md) - `OPEN`; `DERIVATION`
+- [ ] [J011 - Publish the minimal theorem before optional branches](J011_minimal_publication.md) - `OPEN`; `DERIVATION`; support folder, not the estate paper
 - [ ] [J012 - Admit optional branches one at a time](J012_branch_admission_protocol.md) - `OPEN`; `DERIVATION`
 - [ ] [J013 - Enforce branch-independent builds](J013_branch_independence_matrix.md) - `OPEN`; `AUDIT`
 

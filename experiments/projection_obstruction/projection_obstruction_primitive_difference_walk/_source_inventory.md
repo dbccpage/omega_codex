@@ -1,6 +1,6 @@
 # Source inventory
 
-Freeze pin: `863ded333ec7b23d55cda4745472d2e8c60b5222` (git-show blob SHA-256). A hash proves byte identity, not mathematical validity.
+Inventory blob: `863ded333ec7b23d55cda4745472d2e8c60b5222` (git-show blob SHA-256). This blob is not the A001 replay commit `da93e27267d01ffdb52ab299d3b9bf41b2eba201`.
 
 This inventory freezes every file reviewed for this roadmap. A hash proves byte identity,
 not mathematical validity. The classification is a routing decision, not an authority
