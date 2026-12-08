@@ -664,22 +664,22 @@
     {
       "source": "cosmos-assembly",
       "target": "lean-swarm-contract",
-      "kind": "historical_provenance",
+      "kind": "formalization",
       "status": "existing",
       "citation_is_derivation": false,
-      "label": "source reference",
-      "evidence": "Cited by the bin. Not executed.",
-      "note": "source reference"
+      "label": "mathematical derivation",
+      "evidence": "Built under fm/lean package Eschaton (v4.33.0, Init-only): 24 public theorems (4 axiom-free, 4 [propext], 16 [propext, Quot.sound], 0 Classical.choice, 0 sorry).",
+      "note": "mathematical derivation"
     },
     {
       "source": "cosmos-assembly",
       "target": "lean-adoption-gate",
-      "kind": "historical_provenance",
+      "kind": "formalization",
       "status": "existing",
       "citation_is_derivation": false,
-      "label": "source reference",
-      "evidence": "Cited by the bin. Not executed.",
-      "note": "source reference"
+      "label": "mathematical derivation",
+      "evidence": "Built under fm/lean package Eschaton (v4.33.0, Init-only): 24 public theorems (11 axiom-free, 13 [propext, Quot.sound], 0 Classical.choice, 0 sorry).",
+      "note": "mathematical derivation"
     },
     {
       "source": "cosmos-assembly",
@@ -757,15 +757,15 @@
     },
     {
       "id": "ledger-versus-readme-scope",
-      "status": "open",
-      "why": "CLAIM_LEDGER.md says the spine stops at ANA-004. README.md includes ANA-005 and ANA-006.",
-      "source": "CLAIM_LEDGER.md:3 and README.md:5"
+      "status": "closed_with_extended_section",
+      "why": "CLAIM_LEDGER.md retains its narrow <>->ANA-004 §1 table and adds §4 (AC-05-01..AC-06-03) covering ANA-005, ANA-006, and SwarmClaimLedgerContract/SelfUpdateAdoptionGate.",
+      "source": "CLAIM_LEDGER.md §4 and README.md:5"
     },
     {
       "id": "spine-versus-dag-count",
-      "status": "open",
-      "why": "codex_spine assignments are 3401. derivation_dag nodes and taxonomy canonical_nodes are 4802.",
-      "source": "dag/codex_spine.json and dag/taxonomy/summary.json"
+      "status": "reconciled",
+      "why": "derivation_dag.json and taxonomy/summary.json hold 4802 nodes (11231 edges); codex_spine.json assigns 3401 nodes (0 orphans) leaving 1401 unsorted (1303 DERIVED, 98 OWED); codex_spine.md (4790 = 3401+1389) predates 12 added nodes.",
+      "source": "CLAIM_LEDGER.md §5, dag/derivation_dag.json, dag/codex_spine.json, dag/taxonomy/summary.json"
     },
     {
       "id": "ddc-beyond-f2",
@@ -787,9 +787,9 @@
     },
     {
       "id": "diag-form-boundary",
-      "status": "open",
-      "why": "ANA-004 README says reconstruction_certificate accepts diag(1, -1). The live guard comment says non-Toeplitz diag(1, -1) is rejected with NotIsometric. Neither sentence was executed.",
-      "source": "ANA-004-WDP/README.md:263-269 and code/rust/wdp/tests/reconstruction_certificate_guard.rs:4-9"
+      "status": "resolved",
+      "why": "reconstruction_certificate_guard (4 passed) confirms Witt [[0, 1], [1, 0]] (det=-1) passes while non-Toeplitz diag(1, -1) refuses (NotIsometric); ANA-004-WDP/README.md updated to match.",
+      "source": "ANA-004-WDP/README.md:262-280 and code/rust/wdp/tests/reconstruction_certificate_guard.rs:4-9"
     },
     {
       "id": "lggr-omega-epk-absent",

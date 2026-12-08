@@ -260,14 +260,14 @@ countermodel: Zero cochain defect `(Phi_1 = 0, Gamma_2 = 0)` paired with an exte
 obstructs: Promoting internal zero-defect checks or untrusted wire strings into operational authorization.
 
 #### Replay Collision Refusal & Indefinite Form Boundary (`WDP-COSMOS-03`)
-- **Statement:** `genesis_report_runtime::evaluate` detects `Decision::Collision` on `(hist_x, hist_y)` under collapsed `Report::Forgotten` even if superficial metadata (IDs, counts, wrapper hashes) is regenerated, while `reconstruction_certificate::check` accepts nondegenerate symmetric indefinite forms (`diag(1, -1)`) and refuses singular or asymmetric matrices.
+- **Statement:** `genesis_report_runtime::evaluate` detects `Decision::Collision` on `(hist_x, hist_y)` under collapsed `Report::Forgotten` even if superficial metadata (IDs, counts, wrapper hashes) is regenerated, while `reconstruction_certificate::check` accepts Toeplitz nondegenerate symmetric indefinite forms such as the Witt/hyperbolic plane `[[0, 1], [1, 0]]` (`det = -1`, congruent to `diag(1, -1)`) and rejects literal non-Toeplitz `diag(1, -1)` with `Rejection::NotIsometric` under companion shift `T e_0 = e_1` as well as singular or asymmetric matrices (`reconstruction_certificate_guard.rs`, `4 passed`).
 - **Holds On (Terms):** Pinned `source_sha256()`, `TraceRecord::canonical_bytes` length-delimited encoding (`authority_gap.rs`), `Request` schema (`genesis_report_runtime.rs`), and exact `BigRational` symmetric matrix `g` (`reconstruction_certificate.rs`).
 - **Extends / Discharges:** Instantiates `GEN-WDP-03`, `GEN-WDP-05`, `GEN-WDP-06`, and `DER-9163` (`reconstruction_certificate.rs`).
-- **Counterexamples / Excluded Scope:** Refreshed IDs/hashes do not repair `Report::Forgotten`; `reconstruction_certificate::check` explicitly preserves indefinite signature acceptance (positive-definiteness is not imposed there).
-- **Proof and Receipt Pointers:** [`code/rust/wdp/genesis_report_runtime.rs`](../../../../code/rust/wdp/genesis_report_runtime.rs), [`code/rust/wdp/authority_gap.rs`](../../../../code/rust/wdp/authority_gap.rs), [`code/rust/reconstruction_certificate.rs`](../../../../code/rust/reconstruction_certificate.rs).
+- **Counterexamples / Excluded Scope:** Refreshed IDs/hashes do not repair `Report::Forgotten`; `reconstruction_certificate::check` accepts Toeplitz indefinite forms (`[[0, 1], [1, 0]]`, `[[1, 2], [2, 1]]`, `[[1, 5/3], [5/3, 1]]`, 3D `[[1, 2, -2], [2, 1, 2], [-2, 2, 1]]`) without requiring positive-definiteness, while companion transport rejects non-Toeplitz `diag(1, -1)`.
+- **Proof and Receipt Pointers:** [`code/rust/wdp/genesis_report_runtime.rs`](../../../../code/rust/wdp/genesis_report_runtime.rs), [`code/rust/wdp/authority_gap.rs`](../../../../code/rust/wdp/authority_gap.rs), [`code/rust/reconstruction_certificate.rs`](../../../../code/rust/reconstruction_certificate.rs), [`code/rust/wdp/tests/reconstruction_certificate_guard.rs`](../../../../code/rust/wdp/tests/reconstruction_certificate_guard.rs).
 
-countermodel: `(hist_x, hist_y)` with refreshed IDs/hashes yields `Decision::Collision` under `Report::Forgotten`; `diag(1, -1)` passes `reconstruction_certificate::check` while singular `diag(1, 0)` is rejected.
-obstructs: Treating outer hash regeneration as semantic repair, or misstating `reconstruction_certificate::check` as requiring positive-definiteness.
+countermodel: `(hist_x, hist_y)` with refreshed IDs/hashes yields `Decision::Collision` under `Report::Forgotten`; `[[0, 1], [1, 0]]` passes `reconstruction_certificate::check`, whereas literal non-Toeplitz `diag(1, -1)` rejects with `NotIsometric` and singular `diag(1, 0)` rejects as singular.
+obstructs: Treating outer hash regeneration as semantic repair, asserting that literal non-Toeplitz `diag(1, -1)` passes companion-transport `check`, or misstating `reconstruction_certificate::check` as requiring positive-definiteness.
 
 ### Cosmos Disposition Summary at Termination (`ANA-004-WDP`)
 
@@ -276,7 +276,7 @@ obstructs: Treating outer hash regeneration as semantic repair, or misstating `r
 | `OWE-05` external semantic license (`<>`) | `OPEN` | WDP begins from declared carriers, cochains, and observation tables; does not derive them from raw `<>`. |
 | `DER-04` (`MirrorNonIdentification`) | `QUALIFIED` | Compares two supplied models; external participant observation stays a separate premise (`GENESIS.md`). |
 | `GEN-WDP-01..75` (`genesis_bridge_register.md`) | `PRESERVED` (at declared scope) | Each row retains its finite/conditional scope without automatic promotion to `O01..O05`. |
-| `reconstruction_certificate.rs` (`DER-9163`) | `PRESERVED` | Indefinite nondegenerate symmetric forms (`diag(1, -1)`) remain accepted; singular/asymmetric forms refuse. |
+| `reconstruction_certificate.rs` (`DER-9163`) | `PRESERVED` | Toeplitz indefinite nondegenerate symmetric forms (`[[0, 1], [1, 0]]`, `det = -1`) are accepted while non-Toeplitz `diag(1, -1)` refuses (`NotIsometric`) and singular/asymmetric forms refuse. |
 | `GEN-WDP-O01..O05` & `Layer8Fda` grant verifier | `OPEN` | Carrier floor (`O01`), full refinement (`O02`), dynamic coherence/higher fillers (`O03`), QM axioms (`O04`), and institutional grant verification (`O05`, `EXTERNAL_GRANT_VERIFIER_UNAVAILABLE`) remain `OPEN`. Cosmos reconstruction stops here at WDP. |
 
 > **Manifest Note:** Within the standalone `ANA-004-WDP` release envelope, both `ANA-004-WDP/README.md` and `ANA-004-WDP/witnessed_difference_programme_claim_ledger.md` were updated for Cosmos integration, leaving deposit manifests (`SHA256SUMS` / `MANIFEST.sha256`) for explicit release-packaging updates if republished.
