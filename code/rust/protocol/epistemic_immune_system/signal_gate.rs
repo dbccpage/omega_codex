@@ -194,19 +194,18 @@ impl TwoSignalRegulator {
                     ),
                 })
             }
-            (false, Some(signal)) => {
-                Ok(TwoSignalRegulationOutcome {
-                    decision: DangerDecision::DefensiveLockdown,
-                    action: Signal1Action::HoldOrRepair,
-                    normalized_content: None,
-                    signal1_count: 0,
-                    signal2_severity: severity,
-                    rationale: format!(
-                        "Host tissue danger {} observed without recognized Signal 1 epitope: defensive lockdown.",
-                        signal.evidence.danger_type()
-                    ),
-                })
-            }
+            (false, Some(signal)) => Ok(TwoSignalRegulationOutcome {
+                decision: DangerDecision::DiagnosticOnly,
+                action: Signal1Action::Pass,
+                normalized_content: Some(content.to_string()),
+                signal1_count: 0,
+                signal2_severity: severity,
+                rationale: format!(
+                    "Signal 2 only (type={}, severity={}) with no detector match. Diagnostic: the two-signal rule needs both signals to suppress; the host check that observed the damage enforces its own refusal.",
+                    signal.evidence.danger_type(),
+                    severity_name(signal.severity)
+                ),
+            }),
         }
     }
 }
@@ -380,12 +379,38 @@ mod two_signal_regulation_tests {
     }
 
     #[test]
-    fn signal2_alone_causes_defensive_lockdown() {
+    fn signal2_alone_does_not_lock_down_or_hold() {
         let context = DetectorContext {
             detector_id: "det_1".into(),
             detector_predicates: BTreeSet::new(),
             offsets_are_content: true,
         };
+        for severity in [
+            DangerSeverity::Low,
+            DangerSeverity::Medium,
+            DangerSeverity::High,
+            DangerSeverity::Critical,
+        ] {
+            let danger = CategorizedDangerEvidence::new(
+                crate::independence::DangerEvidence::new(
+                    "REPLAY_FAILURE".into(),
+                    "host.test_runner".into(),
+                    "sha256:0000000000000000000000000000000000000000000000000000000000000000".into(),
+                    BigUint::from(1u32),
+                    vec![],
+                ),
+                severity,
+            );
+            let outcome =
+                TwoSignalRegulator::regulate("clean code", &[], Some(&danger), &context).unwrap();
+            assert_eq!(outcome.decision, DangerDecision::DiagnosticOnly);
+            assert_ne!(outcome.decision, DangerDecision::DefensiveLockdown);
+            assert_ne!(outcome.decision, DangerDecision::Quarantined);
+            assert_ne!(outcome.action, Signal1Action::HoldOrRepair);
+            assert_eq!(outcome.signal1_count, 0);
+            assert_eq!(outcome.signal2_severity, Some(severity));
+        }
+
         let danger = CategorizedDangerEvidence::new(
             crate::independence::DangerEvidence::new(
                 "REPLAY_FAILURE".into(),
@@ -396,10 +421,12 @@ mod two_signal_regulation_tests {
             ),
             DangerSeverity::Low,
         );
-        let outcome =
-            TwoSignalRegulator::regulate("clean code", &[], Some(&danger), &context).unwrap();
-        assert_eq!(outcome.decision, DangerDecision::DefensiveLockdown);
-        assert_eq!(outcome.action, Signal1Action::HoldOrRepair);
+        let matched = MatchEvidence::new("pattern_a".into(), "clean".into(), BigUint::from(0u32));
+        let both =
+            TwoSignalRegulator::regulate("clean code", &[matched], Some(&danger), &context).unwrap();
+        assert_eq!(both.decision, DangerDecision::DefensiveLockdown);
+        assert_eq!(both.action, Signal1Action::HoldOrRepair);
+        assert_eq!(both.signal1_count, 1);
     }
 
     #[test]
