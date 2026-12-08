@@ -87,7 +87,8 @@
         "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscript/forced-rays/local-replacement/ForcedRay.lean",
         "fm/lean/Math/MUB/QuartetLanding.lean",
         "fm/lean/Math/MUB/ForcedRay.lean",
-        "fm/lean/Math/MUB/GlobalGapWitness.lean"
+        "fm/lean/Math/MUB/GlobalGapWitness.lean",
+        "fm/lean/Math/MUB/DeltaBandTransfer.lean"
       ],
       "source_interfaces": [
         {
@@ -97,6 +98,20 @@
             "globalGapWitness_of_quantitativeLanding"
           ],
           "role": "Lean types the ambient-unitary quantitative landing obligation and shows on declared Terms that it yields GlobalGapWitness δ (route remains OPEN)."
+        },
+        {
+          "path": "fm/lean/Math/MUB/DeltaBandTransfer.lean",
+          "names": [
+            "vecInner_flatProj_pair_sub_norm_le",
+            "vecInner_flatProj_ortho_norm_le",
+            "normSq_vecInner_flatProj_pair_diff",
+            "normSq_vecInner_unit_flatProj_diff",
+            "DeltaBandCoverCert",
+            "local_exclusion_of_deltaBandCoverCert",
+            "indexed_witness_of_deltaBandCoverCert",
+            "globalGapWitness_of_deltaBandLanding"
+          ],
+          "role": "Lean proves exact rational radial-phase perturbation stability (||<flatProj v, flatProj v'> - <v, v'>|| <= 6*delta, ||<u, flatProj v>|^2 - |<u, v>|^2| <= 12*delta, 8*delta for delta<=1/8) and lifts any exact-margin flat ray-cover/6-clique exclusion (13*delta<=gammaH, 6*delta<=gammaOrth, 13*delta<=gammaCross) directly into QuantitativeLandingTerms.local_exclusion and original-index witness recovery."
         }
       ]
     },
@@ -716,7 +731,8 @@
         "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/tests/fixtures/local-witness/reflected.txt",
         "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscript/forced-rays/local-replacement/paper.tex",
         "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/docs/what_remains.md",
-        "fm/lean/Math/MUB/ForcedRay.lean"
+        "fm/lean/Math/MUB/ForcedRay.lean",
+        "fm/lean/Math/MUB/DeltaBandTransfer.lean"
       ],
       "depends_on": [
         "FOURIER-INDEX-GAP",
@@ -740,6 +756,15 @@
             "crossGapOfCliques"
           ],
           "role": "Ordered clique labels give indices once each omitted edge has a physical gap."
+        },
+        {
+          "path": "fm/lean/Math/MUB/DeltaBandTransfer.lean",
+          "names": [
+            "normSq_margin_of_span_misses",
+            "cornerBoxMargin_ok",
+            "slice_collar_excludes_corner_box_delta"
+          ],
+          "role": "Lean converts integer Span.misses strips into exact rational overlap margins and proves a concrete kernel-reflected delta-band exclusion on the reflected tile corner box [0,1/64]^5 for all 0 <= delta <= 1/144."
         }
       ]
     },
@@ -1503,7 +1528,8 @@
       "evidence_paths": [
         "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/quantitative-gap/proof.md",
         "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/quantitative-gap/README.md",
-        "fm/lean/Math/MUB/QuantGapHeight.lean"
+        "fm/lean/Math/MUB/QuantGapHeight.lean",
+        "fm/lean/Math/MUB/QuantGapHeightProof.lean"
       ],
       "depends_on": [],
       "prompt_path": "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/quantitative-gap/prompts/03_effective_cube.md",
@@ -1519,6 +1545,14 @@
             "ten_mu_ge_pow10"
           ],
           "role": "Lean proves Cube156 compactness attainment, the positive-root lower bound, and the height arithmetic bounds, deriving 10*mu >= 10^(-12756*q6N) from Q6AlgebraicHeightTerms."
+        },
+        {
+          "path": "fm/lean/Math/MUB/QuantGapHeightProof.lean",
+          "names": [
+            "q6AlgebraicHeightTerms_of_pos",
+            "q6ResidualPoly_heightTerms"
+          ],
+          "role": "Lean unconditionally proves Q6AlgebraicHeightTerms F (G_t face-perturbation, interior Fermat critical equations, degree-dropping reduction, determinant height bound, d(10*mu) = 0) and instantiates it on q6ResidualPoly using only [propext, Classical.choice, Quot.sound]."
         }
       ]
     },
@@ -1612,7 +1646,8 @@
       "evidence_paths": [
         "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/quantitative-gap/proof.md",
         "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/quantitative-gap/README.md",
-        "fm/lean/Math/MUB/QuantGapWitness.lean"
+        "fm/lean/Math/MUB/QuantGapWitness.lean",
+        "fm/lean/Math/MUB/QuantGapHeightProof.lean"
       ],
       "depends_on": [
         "Q6-BOUND"
@@ -1626,9 +1661,10 @@
             "selectWitnessIndex_some",
             "selectWitnessIndex_sound",
             "Q6WitnessTerms",
-            "q6_global_gap_witness"
+            "q6_global_gap_witness",
+            "q6_global_gap_witness_of_clock"
           ],
-          "role": "Lean proves soundness and termination of the original-order 126-entry interval selector and assembles GlobalGapWitness q6Eta on Q6WitnessTerms."
+          "role": "Lean proves soundness and termination of the original-order 126-entry interval selector and assembles GlobalGapWitness q6Eta directly from ExactTripleClockTerms via q6_global_gap_witness_of_clock (with Q6AlgebraicHeightTerms discharged unconditionally by QuantGapHeightProof)."
         }
       ]
     }

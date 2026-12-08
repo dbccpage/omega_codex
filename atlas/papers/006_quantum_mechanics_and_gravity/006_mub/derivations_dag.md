@@ -40,7 +40,9 @@ Bound the landing error and local exclusion margins over every region reached at
 
 Lean types the ambient-unitary quantitative landing obligation and shows on declared Terms that it yields GlobalGapWitness δ (route remains OPEN). `QuantitativeLandingTerms`, `globalGapWitness_of_quantitativeLanding`. [GlobalGapWitness.lean](../../../../fm/lean/Math/MUB/GlobalGapWitness.lean)
 
-**Evidence** [what_remains.md](docs/what_remains.md) · [QuartetLanding.lean](manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean) · [ForcedRay.lean](manuscript/forced-rays/local-replacement/ForcedRay.lean) · [QuartetLanding.lean](../../../../fm/lean/Math/MUB/QuartetLanding.lean) · [ForcedRay.lean](../../../../fm/lean/Math/MUB/ForcedRay.lean) · [GlobalGapWitness.lean](../../../../fm/lean/Math/MUB/GlobalGapWitness.lean)
+Lean proves exact rational radial-phase perturbation stability (||<flatProj v, flatProj v'> - <v, v'>|| <= 6*delta, ||<u, flatProj v>|^2 - |<u, v>|^2| <= 12*delta, 8*delta for delta<=1/8) and lifts any exact-margin flat ray-cover/6-clique exclusion (13*delta<=gammaH, 6*delta<=gammaOrth, 13*delta<=gammaCross) directly into QuantitativeLandingTerms.local_exclusion and original-index witness recovery. `vecInner_flatProj_pair_sub_norm_le`, `vecInner_flatProj_ortho_norm_le`, `normSq_vecInner_flatProj_pair_diff`, `normSq_vecInner_unit_flatProj_diff`, `DeltaBandCoverCert`, `local_exclusion_of_deltaBandCoverCert`, `indexed_witness_of_deltaBandCoverCert`, `globalGapWitness_of_deltaBandLanding`. [DeltaBandTransfer.lean](../../../../fm/lean/Math/MUB/DeltaBandTransfer.lean)
+
+**Evidence** [what_remains.md](docs/what_remains.md) · [QuartetLanding.lean](manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean) · [ForcedRay.lean](manuscript/forced-rays/local-replacement/ForcedRay.lean) · [QuartetLanding.lean](../../../../fm/lean/Math/MUB/QuartetLanding.lean) · [ForcedRay.lean](../../../../fm/lean/Math/MUB/ForcedRay.lean) · [GlobalGapWitness.lean](../../../../fm/lean/Math/MUB/GlobalGapWitness.lean) · [DeltaBandTransfer.lean](../../../../fm/lean/Math/MUB/DeltaBandTransfer.lean)
 
 ## ROUTE-POLYNOMIAL-GAP
 
@@ -350,7 +352,9 @@ Physical corner exclusion and conditional reflected-slice exclusion. `slice_coll
 
 Ordered clique labels give indices once each omitted edge has a physical gap. `crossGapOfCliques`. [ForcedRay.lean](../../../../fm/lean/Math/MUB/ForcedRay.lean)
 
-**Evidence** [MUBN6Full.md](../../../../fm/lean/Math/MUB/MUBN6Full.md) · [fourier-witness.md](manuscript/forced-rays/local-replacement/fourier-witness.md) · [ReflectedSlices.lean](../../../../fm/lean/Math/MUB/ReflectedSlices.lean) · [ForcedRay.lean](manuscript/forced-rays/local-replacement/ForcedRay.lean) · [reflected.txt](code/tests/fixtures/local-witness/reflected.txt) · [paper.tex](manuscript/forced-rays/local-replacement/paper.tex) · [what_remains.md](docs/what_remains.md) · [ForcedRay.lean](../../../../fm/lean/Math/MUB/ForcedRay.lean)
+Lean converts integer Span.misses strips into exact rational overlap margins and proves a concrete kernel-reflected delta-band exclusion on the reflected tile corner box [0,1/64]^5 for all 0 <= delta <= 1/144. `normSq_margin_of_span_misses`, `cornerBoxMargin_ok`, `slice_collar_excludes_corner_box_delta`. [DeltaBandTransfer.lean](../../../../fm/lean/Math/MUB/DeltaBandTransfer.lean)
+
+**Evidence** [MUBN6Full.md](../../../../fm/lean/Math/MUB/MUBN6Full.md) · [fourier-witness.md](manuscript/forced-rays/local-replacement/fourier-witness.md) · [ReflectedSlices.lean](../../../../fm/lean/Math/MUB/ReflectedSlices.lean) · [ForcedRay.lean](manuscript/forced-rays/local-replacement/ForcedRay.lean) · [reflected.txt](code/tests/fixtures/local-witness/reflected.txt) · [paper.tex](manuscript/forced-rays/local-replacement/paper.tex) · [what_remains.md](docs/what_remains.md) · [ForcedRay.lean](../../../../fm/lean/Math/MUB/ForcedRay.lean) · [DeltaBandTransfer.lean](../../../../fm/lean/Math/MUB/DeltaBandTransfer.lean)
 
 ## RAY-SEEDS
 
@@ -768,7 +772,9 @@ Give a rational floor for a positive degree-eight integer polynomial on the cube
 
 Lean proves Cube156 compactness attainment, the positive-root lower bound, and the height arithmetic bounds, deriving 10*mu >= 10^(-12756*q6N) from Q6AlgebraicHeightTerms. `q6_exists_cube_min`, `poly_pos_root_ge_inv_l1Norm`, `q6_entry_height_lt`, `q6_det_height_le`, `Q6AlgebraicHeightTerms`, `ten_mu_ge_pow10`. [QuantGapHeight.lean](../../../../fm/lean/Math/MUB/QuantGapHeight.lean)
 
-**Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md) · [QuantGapHeight.lean](../../../../fm/lean/Math/MUB/QuantGapHeight.lean)
+Lean unconditionally proves Q6AlgebraicHeightTerms F (G_t face-perturbation, interior Fermat critical equations, degree-dropping reduction, determinant height bound, d(10*mu) = 0) and instantiates it on q6ResidualPoly using only [propext, Classical.choice, Quot.sound]. `q6AlgebraicHeightTerms_of_pos`, `q6ResidualPoly_heightTerms`. [QuantGapHeightProof.lean](../../../../fm/lean/Math/MUB/QuantGapHeightProof.lean)
+
+**Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md) · [QuantGapHeight.lean](../../../../fm/lean/Math/MUB/QuantGapHeight.lean) · [QuantGapHeightProof.lean](../../../../fm/lean/Math/MUB/QuantGapHeightProof.lean)
 
 ## Q6-SYMMETRY
 
@@ -812,9 +818,9 @@ Return a violating tuple in the original measurement ordering
 
 **Dependencies** All listed terms. [Q6-BOUND](#q6-bound)
 
-Lean proves soundness and termination of the original-order 126-entry interval selector and assembles GlobalGapWitness q6Eta on Q6WitnessTerms. `selectWitnessIndex`, `selectWitnessIndex_some`, `selectWitnessIndex_sound`, `Q6WitnessTerms`, `q6_global_gap_witness`. [QuantGapWitness.lean](../../../../fm/lean/Math/MUB/QuantGapWitness.lean)
+Lean proves soundness and termination of the original-order 126-entry interval selector and assembles GlobalGapWitness q6Eta directly from ExactTripleClockTerms via q6_global_gap_witness_of_clock (with Q6AlgebraicHeightTerms discharged unconditionally by QuantGapHeightProof). `selectWitnessIndex`, `selectWitnessIndex_some`, `selectWitnessIndex_sound`, `Q6WitnessTerms`, `q6_global_gap_witness`, `q6_global_gap_witness_of_clock`. [QuantGapWitness.lean](../../../../fm/lean/Math/MUB/QuantGapWitness.lean)
 
-**Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md) · [QuantGapWitness.lean](../../../../fm/lean/Math/MUB/QuantGapWitness.lean)
+**Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md) · [QuantGapWitness.lean](../../../../fm/lean/Math/MUB/QuantGapWitness.lean) · [QuantGapHeightProof.lean](../../../../fm/lean/Math/MUB/QuantGapHeightProof.lean)
 
 ## Supporting Fourier results
 

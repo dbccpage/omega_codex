@@ -280,7 +280,8 @@ private lemma evalReal_restrictFace (face : Fin 156 → Fin 3) (F : Poly156) (x 
   conv_rhs => rw [MvPolynomial.as_sum F, mv_eval₂_sum]
   refine Finset.sum_congr rfl fun m _ => ?_
   rw [MvPolynomial.eval₂_monomial, MvPolynomial.eval₂_monomial]
-  simp only [Int.castRingHom_apply, Int.cast_mul]
+  dsimp
+  rw [Int.cast_mul]
   have hprod : (restrictMonomial face m).prod (fun i e => x i ^ e) =
       ∏ i ∈ m.support.filter (fun j => face j = 2), x i ^ m i := by
     have hsub : (restrictMonomial face m).support ⊆ m.support.filter (fun j => face j = 2) := by
@@ -289,10 +290,10 @@ private lemma evalReal_restrictFace (face : Fin 156 → Fin 3) (F : Poly156) (x 
       split_ifs at hi with hf
       · exact Finset.mem_filter.mpr ⟨Finsupp.mem_support_iff.mpr hi, hf⟩
       · exact absurd rfl hi
-    rw [Finsupp.prod_of_support_subset _ hsub (fun i _ => x i ^ restrictMonomial face m i)
+    rw [Finsupp.prod_of_support_subset _ hsub (fun i e => x i ^ e)
       (fun i _ => by simp)]
     refine Finset.prod_congr rfl fun i hi => ?_
-    rw [restrictMonomial_apply, if_pos (Finset.mem_filter.mp hi).2]
+    rw [restrictMonomial_apply, ite_eq_left (Finset.mem_filter.mp hi).2]
   rw [hprod, mul_assoc, faceSign_real face m x hx]
   rfl
 
@@ -493,17 +494,42 @@ private lemma hasDerivAt_evalReal_update (P : Poly156) (x : Fin 156 → ℝ) (i 
 private def pertG (F : Poly156) (t : ℝ) (x : Fin 156 → ℝ) : ℝ :=
   10 * evalReal F x + t * ∑ i : Fin 156, x i ^ 10
 
-private lemma continuous_evalReal (F : Poly156) :
-    Continuous (fun x : Cube156 => evalReal F (fun i => (x i).val)) := by
-  have heq : (fun x : Cube156 => evalReal F (fun i => (x i).val)) =
-      fun x : Cube156 => ∑ m ∈ F.support, ((F.coeff m : ℤ) : ℝ) *
+private lemma continuous_evalReal (P : Poly156) :
+    Continuous (fun x : Cube156 => evalReal P (fun i => (x i).val)) := by
+  have hcoord : ∀ i : Fin 156, Continuous (fun x : Cube156 => (x i).val) :=
+    fun i => continuous_subtype_val.comp (continuous_apply i)
+  have hprod : ∀ m : Fin 156 →₀ ℕ,
+      Continuous (fun x : Cube156 => ∏ i : Fin 156, (x i).val ^ m i) := by
+    intro m
+    refine Finset.induction_on (Finset.univ : Finset (Fin 156)) ?_ ?_
+    · simpa using continuous_const
+    · intro i s hi ih
+      have hsub : (fun x : Cube156 => ∏ j ∈ insert i s, (x j).val ^ m j) =
+          (fun x : Cube156 => (x i).val ^ m i * ∏ j ∈ s, (x j).val ^ m j) := by
+        funext x; exact Finset.prod_insert hi
+      rw [hsub]
+      exact ((hcoord i).pow (m i)).mul ih
+  have hsum : ∀ s : Finset (Fin 156 →₀ ℕ),
+      Continuous (fun x : Cube156 =>
+        ∑ m ∈ s, ((P.coeff m : ℤ) : ℝ) * ∏ i : Fin 156, (x i).val ^ m i) := by
+    intro s
+    refine Finset.induction_on s ?_ ?_
+    · simpa using continuous_const
+    · intro m s hm ih
+      have hsub : (fun x : Cube156 =>
+            ∑ k ∈ insert m s, ((P.coeff k : ℤ) : ℝ) * ∏ i : Fin 156, (x i).val ^ k i) =
+          (fun x : Cube156 => ((P.coeff m : ℤ) : ℝ) * ∏ i : Fin 156, (x i).val ^ m i +
+            ∑ k ∈ s, ((P.coeff k : ℤ) : ℝ) * ∏ i : Fin 156, (x i).val ^ k i) := by
+        funext x; exact Finset.sum_insert hm
+      rw [hsub]
+      exact (continuous_const.mul (hprod m)).add ih
+  have heq : (fun x : Cube156 => evalReal P (fun i => (x i).val)) =
+      fun x : Cube156 => ∑ m ∈ P.support, ((P.coeff m : ℤ) : ℝ) *
         ∏ i : Fin 156, (x i).val ^ m i := by
     funext x
-    exact MvPolynomial.eval₂_eq' (Int.castRingHom ℝ) _ F
+    exact MvPolynomial.eval₂_eq' (Int.castRingHom ℝ) (fun i => (x i).val) P
   rw [heq]
-  refine continuous_sum _ _ fun m _ => ?_
-  refine continuous_const.mul (continuous_prod _ _ fun i _ => ?_)
-  exact (continuous_subtype_val.comp (continuous_apply i)).pow _
+  exact hsum P.support
 
 private lemma continuous_pertG (F : Poly156) (t : ℝ) :
     Continuous (fun x : Cube156 => pertG F t (fun i => (x i).val)) := by
@@ -1015,7 +1041,7 @@ private lemma reduceStep_degree_drop (face : Fin 156 → Fin 3) {F : Poly156}
           ext j
           by_cases hji : j = i
           · subst hji; simp [Nat.sub_add_cancel h9]
-          · simp [Finsupp.single_apply, hji]
+          · simp [hji]
         conv_rhs => rw [← hadd]
         rw [Finsupp.sum_add_index' (fun _ => rfl) (fun _ _ _ => rfl), Finsupp.sum_single_index rfl]
       have htot : ((m - Finsupp.single i 9) + r).sum (fun _ e => e) =
@@ -1181,7 +1207,7 @@ private lemma pertTPoly_mem_support_active (face : Fin 156 → Fin 3) (F : Poly1
         by_contra hne
         have hc0 : (MvPolynomial.C (Polynomial.C (((156 - (activeCoords face).card : ℕ) : ℤ))) :
             TPoly156).coeff m = 0 := by
-          rw [MvPolynomial.coeff_C, if_neg (Ne.symm hne)]
+          rw [MvPolynomial.coeff_C, ite_eq_right (Ne.symm hne)]
         exact (MvPolynomial.notMem_support_iff.mpr hc0) hConst
       rw [hm0]; rfl
 
@@ -1323,13 +1349,13 @@ private lemma toExp_apply (face : Fin 156 → Fin 3) (u : FaceIdx face) (j : Fin
   unfold toExp
   rw [finset_sum_finsupp_apply]
   by_cases hj : face j = 2
-  · rw [dite_cond_eq_true (eq_true hj), Finset.sum_eq_single ⟨j, hj⟩]
+  · rw [dite_eq_left_of_eq_true (eq_true hj), Finset.sum_eq_single ⟨j, hj⟩]
     · simp
     · intro b _ hb
       have hne : b.1 ≠ j := fun h => hb (Subtype.ext h)
       simp [hne]
     · intro hmem; exact absurd (Finset.mem_univ _) hmem
-  · rw [dite_cond_eq_false (eq_false hj)]
+  · rw [dite_eq_right_of_eq_false (eq_false hj)]
     refine Finset.sum_eq_zero fun b _ => ?_
     have hne : b.1 ≠ j := fun h => hj (h ▸ b.2)
     simp [hne]
@@ -1494,8 +1520,8 @@ private lemma prod_linear_coeff_card {ι : Type*} [DecidableEq ι] (s : Finset �
       rw [sub_mul]
       rw [Polynomial.coeff_sub]
       have h1 : (Polynomial.C a * Polynomial.X * P).coeff (s.card + 1) = a ^ s.card * a := by
-        rw [mul_right_comm (Polynomial.C a) Polynomial.X P, Polynomial.coeff_C_mul,
-          Polynomial.coeff_mul_X, ih, mul_comm]
+        rw [mul_right_comm (Polynomial.C a) Polynomial.X P, Polynomial.coeff_mul_X,
+          Polynomial.coeff_C_mul, ih, mul_comm]
       have h2 : (Polynomial.C (b i) * P).coeff (s.card + 1) = 0 := by
         rw [Polynomial.coeff_C_mul, Polynomial.coeff_eq_zero_of_natDegree_lt
           (lt_of_le_of_lt hdeg_prod (Nat.lt_succ_self _)), mul_zero]
@@ -1520,7 +1546,7 @@ private lemma det_diag_linear_coeff_card {n : Type*} [Fintype n] [DecidableEq n]
         Finset.prod_congr rfl fun i _ => hdiag i
       rw [hcongr]
       exact prod_linear_coeff_card Finset.univ a b
-    · rw [if_neg h1]
+    · rw [ite_eq_right h1]
       have hne : ∃ i₀ : n, σ i₀ ≠ i₀ := by
         by_contra hall
         push Not at hall
@@ -1550,8 +1576,9 @@ private lemma det_diag_linear_coeff_card {n : Type*} [Fintype n] [DecidableEq n]
       have hcoeff0 := Polynomial.coeff_eq_zero_of_natDegree_lt hdeg_le
       rcases Int.units_eq_one_or (Equiv.Perm.sign σ) with hs | hs
       · simp [hs, hcoeff0]
-      · simp only [hs, Units.val_neg, Units.val_one, Int.cast_neg, Int.cast_one, neg_one_mul,
-          Polynomial.coeff_neg, hcoeff0, neg_zero]
+      · have hneg : ((((-1 : ℤ) : TZPoly) * ∏ i : n, M (σ i) i)) = -(∏ i : n, M (σ i) i) := by
+          ring
+        rw [hs, Units.val_neg, Units.val_one, hneg, Polynomial.coeff_neg, hcoeff0, neg_zero]
   rw [Finset.sum_congr rfl fun σ _ => hperm σ]
   simp
 
@@ -1568,7 +1595,7 @@ private lemma divT_coeff_zero (p : TPoly) (k : ℕ) :
     · simp
     · intro m hm hmk
       have hle : k ≤ m := (Finset.mem_filter.mp hm).2
-      rw [Polynomial.coeff_monomial_apply, if_neg (by omega)]
+      rw [Polynomial.coeff_monomial_apply, ite_eq_right (by omega)]
     · intro hnot
       exact absurd (Finset.mem_filter.mpr ⟨hk, le_rfl⟩) hnot
   · have h0 : (∑ m ∈ p.support.filter (fun m => k ≤ m),
@@ -1577,7 +1604,7 @@ private lemma divT_coeff_zero (p : TPoly) (k : ℕ) :
       have hm_supp : m ∈ p.support := (Finset.mem_filter.mp hm).1
       have hle : k ≤ m := (Finset.mem_filter.mp hm).2
       have hne : m ≠ k := fun h => hk (h ▸ hm_supp)
-      rw [Polynomial.coeff_monomial_apply, if_neg (by omega)]
+      rw [Polynomial.coeff_monomial_apply, ite_eq_right (by omega)]
     rw [h0, Polynomial.notMem_support_iff.mp hk]
 
 private lemma t_pow_mul_evalT_divT (p : TPoly) (k : ℕ)
@@ -1593,8 +1620,8 @@ private lemma t_pow_mul_evalT_divT (p : TPoly) (k : ℕ)
   refine Finset.sum_congr rfl fun m hm => ?_
   have hle : k ≤ m := hk m hm
   rw [← Polynomial.C_mul_X_pow_eq_monomial]
-  rw [Polynomial.eval₂_mul, Polynomial.eval₂_C, Polynomial.eval₂_pow, Polynomial.eval₂_X]
-  simp only [Int.castRingHom_apply]
+  simp_rw [Polynomial.eval₂_mul, Polynomial.eval₂_C, Polynomial.eval₂_pow, Polynomial.eval₂_X]
+  dsimp
   calc
     t ^ k * ((p.coeff m : ℝ) * t ^ (m - k))
         = (p.coeff m : ℝ) * (t ^ k * t ^ (m - k)) := by ring
@@ -1614,8 +1641,9 @@ private lemma det_entry_l1_le {n : Type*} [Fintype n] [DecidableEq n]
               tzPolyL1 (∏ u : n, M (σ u) u) := by
             rcases Int.units_eq_one_or (Equiv.Perm.sign σ) with hs | hs
             · simp [hs]
-            · simp only [hs, Units.val_neg, Units.val_one, Int.cast_neg, Int.cast_one, neg_one_mul,
-                tzPolyL1_neg]
+            · have hneg : ((((-1 : ℤ) : TZPoly) * ∏ u : n, M (σ u) u)) = -(∏ u : n, M (σ u) u) := by
+                ring
+              rw [hs, Units.val_neg, Units.val_one, hneg, tzPolyL1_neg]
           rw [hsign]
           simpa [Finset.card_univ] using tzPolyL1_prod_le Finset.univ
             (fun u => M (σ u) u) fun u _ => hM (σ u) u
@@ -1671,7 +1699,7 @@ private lemma q6AlgebraicHeightTerms_gen (F : Poly156) (hDeg : F.totalDegree ≤
   have hD_coeff_q : D.coeff q = Polynomial.X ^ (K * q) := by
     have h1 : D.coeff q = (Polynomial.X ^ K) ^ q :=
       det_diag_linear_coeff_card M_poly (Polynomial.X ^ K) (fun u => A_mat u u)
-        (fun u => by simp [M_poly, charMat])
+        (fun u => by simp [M_poly, charMat, A_mat])
         (fun u v huv => by simp [M_poly, charMat, huv, Polynomial.natDegree_C])
     rw [h1, ← pow_mul]
   have hD_ne : D ≠ 0 := by
@@ -1706,7 +1734,7 @@ private lemma q6AlgebraicHeightTerms_gen (F : Poly156) (hDeg : F.totalDegree ≤
     intro u v
     by_cases huv : u = v
     · dsimp only [M_poly, charMat]
-      rw [if_pos huv]
+      rw [ite_eq_left huv]
       have hsub : Polynomial.C (Polynomial.X ^ K) * Polynomial.X - Polynomial.C (A_mat u v) =
           Polynomial.C (Polynomial.X ^ K) * Polynomial.X + (-Polynomial.C (A_mat u v)) := by
         ring
@@ -1721,7 +1749,7 @@ private lemma q6AlgebraicHeightTerms_gen (F : Poly156) (hDeg : F.totalDegree ≤
         exact le_trans (tzPolyL1_monomial_le 0 _) (hA_bound u v)
       exact Nat.add_le_add h1 h2
     · dsimp only [M_poly, charMat]
-      rw [if_neg huv, tzPolyL1_neg, ← Polynomial.monomial_zero_left]
+      rw [ite_eq_right huv, tzPolyL1_neg, ← Polynomial.monomial_zero_left]
       exact le_trans (tzPolyL1_monomial_le 0 _) (le_trans (hA_bound u v) (Nat.le_add_left _ 1))
   have hD_l1 : tzPolyL1 D ≤ Nat.factorial q * (1 + entryB) ^ q :=
     det_entry_l1_le M_poly hM_bound
@@ -1745,18 +1773,18 @@ private lemma q6AlgebraicHeightTerms_gen (F : Poly156) (hDeg : F.totalDegree ≤
     dsimp [charPoly]
     rw [poly_coeff_sum]
     by_cases hj : j ∈ D.support
-    · rw [if_pos hj, Finset.sum_eq_single j]
+    · rw [ite_eq_left hj, Finset.sum_eq_single j]
       · simp
-      · intro i _ hij; rw [Polynomial.coeff_monomial_apply, if_neg hij]
+      · intro i _ hij; rw [Polynomial.coeff_monomial_apply, ite_eq_right hij]
       · intro hnot; exact absurd hj hnot
-    · rw [if_neg hj]
+    · rw [ite_eq_right hj]
       refine Finset.sum_eq_zero fun i hi => ?_
       have hij : i ≠ j := fun h => hj (h ▸ hi)
-      rw [Polynomial.coeff_monomial_apply, if_neg hij]
+      rw [Polynomial.coeff_monomial_apply, ite_eq_right hij]
   have hcharPoly_ne : charPoly ≠ 0 := by
     intro h0
     have hc0 : charPoly.coeff j₀ = 0 := by rw [h0, Polynomial.coeff_zero]
-    rw [hcharPoly_coeff j₀, if_pos hj₀_supp, ← hj₀_eq] at hc0
+    rw [hcharPoly_coeff j₀, ite_eq_left hj₀_supp, ← hj₀_eq] at hc0
     have hj₀_ne : D.coeff j₀ ≠ 0 := Polynomial.mem_support_iff.mp hj₀_supp
     exact (Polynomial.coeff_natTrailingDegree_eq_zero.not.mpr hj₀_ne) hc0
   have hcharPoly_l1 : polyL1Norm charPoly ≤
@@ -1773,7 +1801,7 @@ private lemma q6AlgebraicHeightTerms_gen (F : Poly156) (hDeg : F.totalDegree ≤
       _ ≤ ∑ j ∈ D.support, (charPoly.coeff j).natAbs :=
             Finset.sum_le_sum_of_subset_of_nonneg hsupp fun _ _ _ => Nat.zero_le _
       _ = ∑ j ∈ D.support, ((D.coeff j).coeff k).natAbs := by
-            refine Finset.sum_congr rfl fun j hj => by rw [hcharPoly_coeff j, if_pos hj]
+            refine Finset.sum_congr rfl fun j hj => by rw [hcharPoly_coeff j, ite_eq_left hj]
       _ ≤ ∑ j ∈ D.support, polyL1Norm (D.coeff j) := by
             refine Finset.sum_le_sum fun j _ => ?_
             by_cases hk_in : k ∈ (D.coeff j).support
@@ -1860,9 +1888,9 @@ private lemma q6AlgebraicHeightTerms_gen (F : Poly156) (hDeg : F.totalDegree ≤
     by_cases hn_mem : ∃ v : FaceIdx face, toExp face v = n
     · rcases hn_mem with ⟨v, rfl⟩
       rw [Finset.sum_eq_single v]
-      · simp [A_mat, aMat, MvPolynomial.coeff_monomial]
+      · simp [A_mat, aMat, N_red, MvPolynomial.coeff_monomial]
       · intro w _ hwv
-        rw [MvPolynomial.coeff_monomial, if_neg (fun h => hwv (toExp_injective face h))]
+        rw [MvPolynomial.coeff_monomial, ite_eq_right (fun h => hwv (toExp_injective face h))]
       · intro hv_not; exact absurd (Finset.mem_univ v) hv_not
     · have hzero : (N_red u).coeff n = 0 := by
         by_contra hne
@@ -1870,7 +1898,7 @@ private lemma q6AlgebraicHeightTerms_gen (F : Poly156) (hDeg : F.totalDegree ≤
       rw [hzero]
       symm
       refine Finset.sum_eq_zero fun v _ => ?_
-      rw [MvPolynomial.coeff_monomial, if_neg (fun h => hn_mem ⟨v, h⟩)]
+      rw [MvPolynomial.coeff_monomial, ite_eq_right (fun h => hn_mem ⟨v, h⟩)]
   let evalMonom : (Fin 156 → ℝ) → (Fin 156 →₀ ℕ) → ℝ := fun x m =>
     ∏ i ∈ m.support, x i ^ m i
   let evalTZ (t z : ℝ) : TZPoly →+* ℝ := Polynomial.eval₂RingHom (evalT t) z
@@ -1930,20 +1958,20 @@ private lemma q6AlgebraicHeightTerms_gen (F : Poly156) (hDeg : F.totalDegree ≤
           (M_poly.map (evalTZ t_s lam_s)) u v =
             (if u = v then t_s ^ K * lam_s else 0) - evalT t_s (A_mat u v) := by
         intro v
-        dsimp [M_poly, charMat, evalTZ]
+        dsimp [M_poly, charMat, evalTZ, A_mat]
         by_cases huv : u = v
-        · rw [if_pos huv]
-          simp only [Polynomial.coe_eval₂RingHom, Polynomial.eval₂_sub, Polynomial.eval₂_mul,
-            Polynomial.eval₂_C, Polynomial.eval₂_X]
+        · simp_rw [ite_eq_left huv]
+          simp only [Polynomial.eval₂_sub, Polynomial.eval₂_mul, Polynomial.eval₂_C, Polynomial.eval₂_X]
           rw [map_pow (evalT t_s), evalT_X]
-        · rw [if_neg huv]
-          simp only [Polynomial.coe_eval₂RingHom, Polynomial.eval₂_neg, Polynomial.eval₂_C, zero_sub]
+        · simp_rw [ite_eq_right huv]
+          simp only [Polynomial.eval₂_neg, Polynomial.eval₂_C]
+          ring
       simp_rw [heval_entry, sub_mul, Finset.sum_sub_distrib, ite_mul, zero_mul]
       have hdiag : (∑ v : FaceIdx face, (if u = v then t_s ^ K * lam_s * vec v else 0)) =
           t_s ^ K * vec u * lam_s := by
         rw [Finset.sum_eq_single u]
         · simp [mul_assoc, mul_comm, mul_left_comm]
-        · intro v _ huv; rw [if_neg huv.symm]
+        · intro v _ huv; rw [ite_eq_right huv.symm]
         · intro hnot; exact absurd (Finset.mem_univ u) hnot
       rw [hdiag, ← hev_sum u, hev_step u, sub_self]
     have hvec_nz : vec (fun _ => 0) ∈ nonZeroDivisors ℝ := by
@@ -1988,7 +2016,6 @@ private lemma q6AlgebraicHeightTerms_gen (F : Poly156) (hDeg : F.totalDegree ≤
       conv_rhs => rw [D.as_sum_support_C_mul_X_pow]
       rw [poly_eval₂_sum]
       refine Finset.sum_congr rfl fun j hj => ?_
-      rw [← Polynomial.C_mul_X_pow_eq_monomial]
       simp only [Polynomial.eval₂_mul, Polynomial.eval₂_C, Polynomial.eval₂_pow, Polynomial.eval₂_X]
       rw [← mul_assoc, t_pow_mul_evalT_divT (D.coeff j) k (hk_le_all j hj) t_s]
     rw [hDet_zero s] at hmul
@@ -2022,8 +2049,10 @@ private lemma q6AlgebraicHeightTerms_gen (F : Poly156) (hDeg : F.totalDegree ≤
         Finset.sum_nonneg fun i _ => by
           rw [show (xSeq s i).val ^ 10 = ((xSeq s i).val ^ 5) ^ 2 by ring]
           exact sq_nonneg _
+      have hmul : 0 ≤ (1 / ((φ s : ℝ) + 1)) * ∑ i : Fin 156, (xSeq s i).val ^ 10 :=
+        mul_nonneg ht hs10
       dsimp [pertG]
-      nlinarith
+      linarith
     · intro s
       have hmin_s := hMinSeq s x₀
       have hx0_sum : ∑ i : Fin 156, (x₀ i).val ^ 10 ≤ (156 : ℝ) := by
@@ -2031,8 +2060,11 @@ private lemma q6AlgebraicHeightTerms_gen (F : Poly156) (hDeg : F.totalDegree ≤
           ∑ i : Fin 156, (x₀ i).val ^ 10
               ≤ ∑ _i : Fin 156, (1 : ℝ) := by
                 refine Finset.sum_le_sum fun i _ => ?_
-                have hsq : (x₀ i).val ^ 2 ≤ 1 :=
-                  sq_le_one_iff_abs_le_one.mpr (abs_le.mpr ⟨(x₀ i).property.1, (x₀ i).property.2⟩)
+                have hlo : -1 ≤ (x₀ i).val := (x₀ i).property.1
+                have hhi : (x₀ i).val ≤ 1 := (x₀ i).property.2
+                have hnonneg : 0 ≤ (1 - (x₀ i).val) * (1 + (x₀ i).val) :=
+                  mul_nonneg (sub_nonneg.mpr hhi) (by linarith)
+                have hsq : (x₀ i).val ^ 2 ≤ 1 := by linarith
                 have h10 : ((x₀ i).val ^ 2) ^ 5 ≤ 1 ^ 5 := pow_le_pow_left₀ (sq_nonneg _) hsq 5
                 linarith [show (x₀ i).val ^ 10 = ((x₀ i).val ^ 2) ^ 5 by ring]
           _ = 156 := by simp
@@ -2083,6 +2115,16 @@ theorem q6AlgebraicHeightTerms_of_pos (F : Poly156) (hDeg : F.totalDegree ≤ 8)
     hCharPolyBound := hBound
     hCharPolyRoot := hRoot
   }⟩
+
+/-- Unconditional §3 algebraic height witness for `q6ResidualPoly`, discharging
+`Q6WitnessTerms.heightOf` via `q6ResidualPoly_totalDegree_le` and
+`q6ResidualPoly_l1Norm_lt`. -/
+def q6ResidualPoly_heightTerms
+    (hPos : ∀ x : Cube156, 0 < evalReal q6ResidualPoly (fun i => (x i).val)) :
+    Q6AlgebraicHeightTerms q6ResidualPoly :=
+  Classical.choice
+    (q6AlgebraicHeightTerms_of_pos q6ResidualPoly
+      q6ResidualPoly_totalDegree_le q6ResidualPoly_l1Norm_lt hPos)
 
 end
 end MUB
