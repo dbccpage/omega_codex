@@ -255,7 +255,9 @@ def test_wild_task_turn_screens_against_pharmacy_and_records_reproduced_failure_
             immune_store=store,
         )
     verdict = exc.value.checked["immune_verdict"]
-    assert verdict["disposition"] == "HOLD_OR_REPAIR"
+    assert verdict["disposition"] == "DIAGNOSTIC_OR_NORMALIZE"
+    assert verdict["disposition"] != "HOLD_OR_REPAIR"
+    assert verdict["disposition"] != "DEFENSIVE_LOCKDOWN"
     saved = store.catalog.load_catalog()["antibodies"]
     assert len(saved) == 1
     entry = next(iter(saved.values()))

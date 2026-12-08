@@ -113,7 +113,7 @@ def test_screen_autoimmune_candidates_purged(require_host):
     [
         ([], Fraction(0, 1), "PASS", "no rule match"),
         (["m1"], Fraction(0, 1), "DIAGNOSTIC_OR_NORMALIZE", "diagnostic only"),
-        ([], Fraction(1, 1), "HOLD_OR_REPAIR", "exceeds threshold"),
+        ([], Fraction(1, 1), "DIAGNOSTIC_OR_NORMALIZE", "Signal 2 alone"),
         (["m1"], Fraction(1, 1), "HOLD_OR_REPAIR", "two-signal activation"),
     ],
 )
@@ -127,9 +127,10 @@ def test_decide_quadrant_matrix(
 
 
 def test_decide_exact_rational_fractions(require_host):
-    # Fraction 3/5 is greater than 1/2 threshold -> HOLD_OR_REPAIR
+    # Fraction 3/5 is greater than 1/2, and Signal 1 is absent, so the score is diagnostic.
     res_above = immune_host.decide([], Fraction(3, 5), Fraction(1, 2))
-    assert res_above["status"] == "HOLD_OR_REPAIR"
+    assert res_above["status"] == "DIAGNOSTIC_OR_NORMALIZE"
+    assert res_above["status"] != "HOLD_OR_REPAIR"
 
     # Fraction 2/5 is less than 1/2 threshold -> PASS
     res_below = immune_host.decide([], Fraction(2, 5), Fraction(1, 2))
@@ -520,7 +521,11 @@ def test_offline_fallback_mode(monkeypatch):
     assert py_decide([], None).disposition == PASS
     assert py_decide(signal1("absent", [rules[1]]), None).disposition == DIAGNOSTIC
     danger = host_danger("MALFORMED_PAYLOAD", "host.contract_check", "test")
-    assert py_decide([], danger).disposition == HOLD
+    alone = py_decide([], danger)
+    assert alone.disposition == DIAGNOSTIC
+    assert alone.disposition != HOLD
+    assert alone.disposition != "DEFENSIVE_LOCKDOWN"
+    assert alone.refusal_code == "TWO_SIGNAL_COLLAPSE"
 
     # 3. Taint fallback
     lin = Lineage()

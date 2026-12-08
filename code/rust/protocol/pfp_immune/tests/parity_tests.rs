@@ -245,10 +245,12 @@ fn test_decide_host_refusal() {
     assert_eq!(exit_code, 1, "host refusal must exit 1");
 
     let parsed: Value = serde_json::from_str(stdout.trim()).expect("valid JSON stdout");
-    assert_eq!(parsed["status"], "HOLD_OR_REPAIR");
+    assert_eq!(parsed["status"], "DIAGNOSTIC_OR_NORMALIZE");
+    assert_ne!(parsed["status"], "HOLD_OR_REPAIR");
+    assert_ne!(parsed["status"], "DEFENSIVE_LOCKDOWN");
     assert_eq!(
         parsed["disposition"],
-        "host danger score 3/4 exceeds threshold 1/2"
+        "Signal 2 alone is diagnostic; danger score 3/4 exceeds threshold 1/2 without an independent Signal 1 match"
     );
 }
 

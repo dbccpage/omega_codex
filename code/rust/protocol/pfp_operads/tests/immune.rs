@@ -192,6 +192,13 @@ fn hold(code: Option<&'static str>) -> Decision {
     }
 }
 
+fn diagnostic(code: Option<&'static str>) -> Decision {
+    Decision {
+        disposition: Disposition::Diagnostic,
+        code,
+    }
+}
+
 fn host() -> Danger {
     danger("MALFORMED_PAYLOAD", "host.contract_check")
 }
@@ -215,7 +222,12 @@ fn the_table_gives_each_disposition() {
             code: None
         }
     );
-    assert_eq!(admit(&[], Some(&host())), hold(None));
+    assert_eq!(
+        admit(&[], Some(&host())),
+        diagnostic(Some("TWO_SIGNAL_COLLAPSE"))
+    );
+    assert_ne!(admit(&[], Some(&host())).disposition.name(), "HOLD_OR_REPAIR");
+    assert_ne!(admit(&[], Some(&host())).disposition.name(), "DEFENSIVE_LOCKDOWN");
     assert_eq!(admit(&one, Some(&host())), hold(None));
 }
 
@@ -239,7 +251,7 @@ fn a_danger_from_an_observer_the_caller_does_not_admit_is_ignored() {
     );
     assert_eq!(
         decide(&one, Some(&model), &["model"]),
-        hold(Some("TWO_SIGNAL_COLLAPSE"))
+        diagnostic(Some("TWO_SIGNAL_COLLAPSE"))
     );
     assert_eq!(
         decide(&one, Some(&host()), &["other"]).code,
@@ -277,7 +289,7 @@ fn an_observer_is_compared_without_its_outer_space_and_case_and_nothing_more() {
     ] {
         assert_eq!(
             admit(observer),
-            hold(Some("TWO_SIGNAL_COLLAPSE")),
+            diagnostic(Some("TWO_SIGNAL_COLLAPSE")),
             "{observer:?}"
         );
     }
@@ -287,14 +299,14 @@ fn an_observer_is_compared_without_its_outer_space_and_case_and_nothing_more() {
 }
 
 #[test]
-fn a_signal_two_that_is_not_independent_still_holds_and_names_why() {
+fn a_signal_two_that_is_not_independent_does_not_hold_and_names_why() {
     let one = [found("E", "x", 0)];
     let admit =
         |observer: &str, kind: &str| decide(&one, Some(&danger(kind, observer)), &[observer]);
     for observer in FORBIDDEN_OBSERVERS {
         assert_eq!(
             admit(observer, "MALFORMED_PAYLOAD"),
-            hold(Some("TWO_SIGNAL_COLLAPSE")),
+            diagnostic(Some("TWO_SIGNAL_COLLAPSE")),
             "{observer}"
         );
         assert_eq!(
@@ -302,30 +314,33 @@ fn a_signal_two_that_is_not_independent_still_holds_and_names_why() {
                 &format!("  {}\t", observer.to_lowercase()),
                 "MALFORMED_PAYLOAD"
             ),
-            hold(Some("TWO_SIGNAL_COLLAPSE"))
+            diagnostic(Some("TWO_SIGNAL_COLLAPSE"))
         );
     }
     assert_eq!(
         admit(MATCHER, "MALFORMED_PAYLOAD"),
-        hold(Some("TWO_SIGNAL_COLLAPSE"))
+        diagnostic(Some("TWO_SIGNAL_COLLAPSE"))
     );
     assert_eq!(
         admit("Regex", "MALFORMED_PAYLOAD"),
-        hold(Some("TWO_SIGNAL_COLLAPSE"))
+        diagnostic(Some("TWO_SIGNAL_COLLAPSE"))
     );
     assert_eq!(
         admit("", "MALFORMED_PAYLOAD"),
-        hold(Some("UNWITNESSED_DANGER_SIGNAL"))
+        diagnostic(Some("UNWITNESSED_DANGER_SIGNAL"))
     );
     assert_eq!(
         admit(" \u{a0}\u{1c}", "MALFORMED_PAYLOAD"),
-        hold(Some("UNWITNESSED_DANGER_SIGNAL"))
+        diagnostic(Some("UNWITNESSED_DANGER_SIGNAL"))
     );
     assert_eq!(
         admit("host.x", "MADE_UP"),
-        hold(Some("UNREGISTERED_DANGER_KIND"))
+        diagnostic(Some("UNREGISTERED_DANGER_KIND"))
     );
-    assert_eq!(admit("host.x", ""), hold(Some("UNREGISTERED_DANGER_KIND")));
+    assert_eq!(
+        admit("host.x", ""),
+        diagnostic(Some("UNREGISTERED_DANGER_KIND"))
+    );
     for kind in DANGER_KINDS {
         assert_eq!(admit("host.x", kind), hold(None), "{kind}");
     }
@@ -335,7 +350,10 @@ fn a_signal_two_that_is_not_independent_still_holds_and_names_why() {
 fn with_no_match_there_is_nothing_for_the_signal_to_collapse_into() {
     for observer in ["regex", "model", ""] {
         let seen = danger("MADE_UP", observer);
-        assert_eq!(decide(&[], Some(&seen), &[observer]), hold(None));
+        let alone = decide(&[], Some(&seen), &[observer]);
+        assert_eq!(alone, diagnostic(Some("TWO_SIGNAL_COLLAPSE")));
+        assert_ne!(alone.disposition.name(), "HOLD_OR_REPAIR");
+        assert_ne!(alone.disposition.name(), "DEFENSIVE_LOCKDOWN");
     }
 }
 
@@ -346,7 +364,7 @@ fn a_danger_whose_evidence_is_the_digest_of_the_matches_is_the_same_signal() {
     copied.digest = signal1_digest(&one);
     assert_eq!(
         decide(&one, Some(&copied), &HOST_OBSERVERS),
-        hold(Some("TWO_SIGNAL_COLLAPSE"))
+        diagnostic(Some("TWO_SIGNAL_COLLAPSE"))
     );
     copied.digest = signal1_digest(&[found("E", "y", 0)]);
     assert_eq!(decide(&one, Some(&copied), &HOST_OBSERVERS), hold(None));
@@ -359,7 +377,7 @@ fn a_match_inside_the_evidence_is_the_same_token() {
         seen.spans = spans;
         decide(&[found("E", text, offset)], Some(&seen), &HOST_OBSERVERS)
     };
-    let collapse = hold(Some("TWO_SIGNAL_COLLAPSE"));
+    let collapse = diagnostic(Some("TWO_SIGNAL_COLLAPSE"));
     assert_eq!(overlapping(5, "abc", vec![(7, 9)]), collapse);
     assert_eq!(overlapping(5, "abc", vec![(2, 6)]), collapse);
     assert_eq!(overlapping(5, "abc", vec![(5, 6)]), collapse);

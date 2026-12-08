@@ -2,7 +2,7 @@
 use crate::Refusal;
 use num_bigint::BigInt;
 use num_rational::BigRational;
-use num_traits::{One, Zero};
+use num_traits::{One, ToPrimitive, Zero};
 use engine_types::python_unicode::{casefold, repr_string};
 use serde::{Deserialize, Serialize};
 use serde_json::{json, Map, Value};
@@ -46,6 +46,30 @@ pub fn exact(value: &Value, label: &str) -> Result<BigRational, Refusal> {
     }
     Ok(result)
 }
+/// Admit a parser `BigRational` as `Rational64` only when both sides fit in `i64`.
+/// A value that does not fit is an overflow refusal. This does not truncate.
+pub fn admit_rational64(value: &BigRational) -> Result<num_rational::Rational64, Refusal> {
+    let numer = value.numer().to_i64().ok_or_else(|| {
+        refusal(
+            "RATIONAL64_OVERFLOW",
+            "numerator does not fit in i64; refusing to drop exact digits",
+        )
+    })?;
+    let denom = value.denom().to_i64().ok_or_else(|| {
+        refusal(
+            "RATIONAL64_OVERFLOW",
+            "denominator does not fit in i64; refusing to drop exact digits",
+        )
+    })?;
+    if denom == 0 {
+        return Err(refusal(
+            "RATIONAL64_OVERFLOW",
+            "denominator is zero; refusing to drop exact digits",
+        ));
+    }
+    Ok(num_rational::Rational64::new(numer, denom))
+}
+
 pub fn canonical(value: &BigRational) -> String {
     if value.denom().is_one() {
         value.numer().to_string()
@@ -706,5 +730,27 @@ mod l4_boundary_tests_fe140cb4 {
             BoundaryErrorfe140cb4::CapacityZero.violated_invariant(),
             "capacity_bound >= 1"
         );
+    }
+}
+
+#[cfg(test)]
+mod rational64_overflow {
+    use super::admit_rational64;
+    use num_bigint::BigInt;
+    use num_rational::BigRational;
+    use num_traits::One;
+
+    #[test]
+    fn parser_rational_overflow_escalates_instead_of_dropping_digits() {
+        let fitted = BigRational::new(BigInt::from(3), BigInt::from(7));
+        let admitted = admit_rational64(&fitted).expect("3/7 fits in i64");
+        assert_eq!(*admitted.numer(), 3);
+        assert_eq!(*admitted.denom(), 7);
+
+        let wide = BigRational::new((BigInt::one() << 80) + 1, BigInt::one());
+        let refusal = admit_rational64(&wide).expect_err("an 80-bit numerator must escalate");
+        assert_eq!(refusal.code, "RATIONAL64_OVERFLOW");
+        assert!(refusal.message.contains("refusing to drop exact digits"));
+        assert_ne!(wide.numer(), &BigInt::from(i64::MAX));
     }
 }

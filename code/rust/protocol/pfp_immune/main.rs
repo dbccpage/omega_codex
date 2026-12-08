@@ -322,9 +322,9 @@ pub fn handle_decide(payload: &str) -> Result<Outcome, String> {
             "rule match without host danger: diagnostic only".to_string(),
         ),
         (false, true) => (
-            "HOLD_OR_REPAIR".to_string(),
+            "DIAGNOSTIC_OR_NORMALIZE".to_string(),
             format!(
-                "host danger score {}/{} exceeds threshold {}/{}",
+                "Signal 2 alone is diagnostic; danger score {}/{} exceeds threshold {}/{} without an independent Signal 1 match",
                 input.danger_score.num,
                 input.danger_score.den,
                 input.threshold.num,

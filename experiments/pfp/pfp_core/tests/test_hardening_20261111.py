@@ -1,8 +1,7 @@
-"""Regressions for the 2026-11-11 review of PR #62.
+"""Regressions for the two-signal gate.
 
-1. ``decide`` must be monotone in Signal 2: an allowlisted host failure holds
-   the candidate whether or not a Signal 1 rule also matched, including when
-   the match cannot be shown independent of the host evidence.
+1. ``HOLD_OR_REPAIR`` requires Signal 1 and a passing independence check.
+   Signal 2 alone stays diagnostic, including when a later match collapses.
 2. ``normalize_python`` salvages formatting drift without a model call and
    refuses any step it cannot show to be value-preserving.
 """
@@ -34,10 +33,12 @@ def test_overlapping_signal1_no_longer_releases_a_host_failure():
     danger = spanned_danger('host.public_smoke', 'REPLAY_FAILURE', (0, len(CODE)))
     alone = imm.decide([], danger)
     both = imm.decide(m, danger)
-    assert alone.disposition == imm.HOLD
-    assert both.disposition == imm.HOLD
+    assert alone.disposition == imm.DIAGNOSTIC
+    assert alone.disposition != imm.HOLD
+    assert both.disposition == imm.DIAGNOSTIC
+    assert both.disposition != imm.HOLD
     assert both.refusal_code == 'TWO_SIGNAL_COLLAPSE'
-    assert both.basis.startswith('host predicate refusal')
+    assert 'not independent' in both.basis
 
 
 def test_decide_is_monotone_in_signal2_over_every_combination():
@@ -50,9 +51,12 @@ def test_decide_is_monotone_in_signal2_over_every_combination():
     rank = {imm.PASS: 0, imm.DIAGNOSTIC: 1, imm.HOLD: 2}
     for matches, danger in itertools.product([[], m], dangers):
         d = imm.decide(matches, danger)
-        if danger is not None:
+        if not matches:
+            assert d.disposition != imm.HOLD, (matches, danger, d)
+            assert d.disposition != 'DEFENSIVE_LOCKDOWN'
+        if danger is not None and matches and d.refusal_code is None:
             assert d.disposition == imm.HOLD, (matches, danger, d)
-        assert rank[imm.decide(matches, danger).disposition] >= rank[imm.decide([], danger).disposition]
+        assert rank[d.disposition] >= rank[imm.decide([], danger).disposition]
 
 
 def test_non_host_danger_is_still_ignored():
