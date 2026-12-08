@@ -4,6 +4,12 @@ The [mathematical proof](proof.md) gives $\eta=10^{-6379\cdot9^{156}}$ and a wit
 
 **Omega rule.** Identify the obstruction, remove it with the available structure, and enlarge the structure only when a witness shows why that is necessary. Here one ray suffices to express the obstruction. Positivity alone gives no numerical bound without more information. For example, $x^2+(mx-1)^2$ is positive on $[-1,1]$, but its minimum there is $1/(1+m^2)$ for every positive integer $m$. The extra quantitative input in our construction is the explicit coefficient bound, which bounds the height of a polynomial with the minimum as a root.
 
+## What Lean proves
+
+For a degree-at-most-eight integer polynomial of coefficient absolute sum strictly below $10^9$, strict positivity on the 156-dimensional cube supplies the height bound. For the MUB residual, `q6_global_gap_witness_of_clock` derives this positivity from the two fields of `ExactTripleClockTerms` and returns original basis and column indices. On the published terms this gives $\eta=10^{-6379\cdot9^{156}}$. An independent proof can use the exact zero characterization: a zero would give a mutually unbiased triple and one further unbiased unit vector. Excluding a fourth basis directly is another sufficient route. [Zero characterization](../lean4/QuantGapReduction.lean) · [Height proof](../lean4/QuantGapHeightProof.lean) · [Witness](../lean4/QuantGapWitness.lean)
+
+The preserved [Sun draft](../lean4/SunTheorem82.lean) contains intermediate lemmas. Its introduction names `sun_thm82_proved`, but the source contains no declaration of that name. It also defines clock terms separately from [the active module](../lean4/QuantGapTriples.lean). It is outside the default build. The [local transfer theorem](../lean4/DeltaBandTransfer.lean) takes a region certificate and a global landing hypothesis for its global conclusion. Its concrete check covers one phase corner on the reflected tile for $0\leq\delta\leq1/144$.
+
 ## Proof obligations and prompts
 
 The active [program DAG](../derivations_dag.json) records these nodes, terms and proof dependencies. The existing local cover route has its own obligations.

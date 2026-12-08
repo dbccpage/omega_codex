@@ -159,10 +159,11 @@ roots = [
 name = "MUBGeneralGap"
 roots = [
   "GlobalGapWitness",
+  "DeltaBandTransfer",
   "QuantGapReduction",
-  "SunTheorem82",
   "QuantGapTriples",
   "QuantGapHeight",
+  "QuantGapHeightProof",
   "QuantGapWitness",
   "DirectProductBenchmark",
   "ApproxTripleFloorBridge",

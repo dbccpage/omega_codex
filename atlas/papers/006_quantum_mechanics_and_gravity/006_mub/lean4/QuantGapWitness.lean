@@ -3,6 +3,7 @@ import GlobalGapWitness
 import QuantGapReduction
 import QuantGapTriples
 import QuantGapHeight
+import QuantGapHeightProof
 
 /-!
 # MUB.QuantGapWitness (`Q6-BOUND`, `Q6-WITNESS`)
@@ -14,8 +15,10 @@ Formalizes Section 4 of `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/
    probabilities to satisfy `|p_k - 1/6| > 2 * q6Eta`.
 3. `selectWitnessIndex`, `selectWitnessIndex_some`, `selectWitnessIndex_sound`:
    fixed original-order `List.find?` selector on certified intervals of width `≤ q6Eta / 2`.
-4. `Q6WitnessTerms` and `q6_global_gap_witness : GlobalGapWitness q6Eta` (conditional on
-   `ExactTripleClockTerms` and the §3 multivariable elimination `Q6AlgebraicHeightTerms`).
+4. `Q6WitnessTerms`, `q6_global_gap_witness : GlobalGapWitness q6Eta`, and
+   `q6_global_gap_witness_of_clock` (discharging the §3 multivariable elimination
+   `Q6AlgebraicHeightTerms` unconditionally via `QuantGapHeightProof`, conditional only
+   on `ExactTripleClockTerms`).
 
 All proved lemmas use only standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).
 -/
@@ -252,6 +255,13 @@ theorem q6_global_gap_witness (T : Q6WitnessTerms) : GlobalGapWitness q6Eta := b
   refine ⟨(tupleAt k).1, (tupleAt k).2.1, tupleAt_lt k, (tupleAt k).2.2.1, (tupleAt k).2.2.2, ?_⟩
   change |origProb B (tupleAt k) - (1 : ℝ) / 6| > (q6Eta : ℝ)
   linarith
+
+/-- `Q6-WITNESS` with §3 algebraic height elimination unconditionally discharged
+by `QuantGapHeightProof.q6ResidualPoly_heightTerms`: constructs `GlobalGapWitness q6Eta`
+from `ExactTripleClockTerms` alone (`OrderThreeTripleSymmetry` + `SunTheorem82Terms`). -/
+theorem q6_global_gap_witness_of_clock (hClock : ExactTripleClockTerms) :
+    GlobalGapWitness q6Eta :=
+  q6_global_gap_witness ⟨hClock, q6ResidualPoly_heightTerms⟩
 
 end
 
