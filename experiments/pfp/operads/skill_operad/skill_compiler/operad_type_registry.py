@@ -51,7 +51,7 @@ class Finding:
 
 
 def repo_root(start: Path = Path(__file__).resolve()) -> Path:
-    return next(p for p in start.parents if (p / "operads").is_dir() and (p / "pyproject.toml").is_file())
+    return next(p for p in start.parents if (p / "operads" / "canon" / "operad_canon.json").is_file())
 
 
 def _resolve(module: str, path: str):

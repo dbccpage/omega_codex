@@ -11,26 +11,26 @@ from pathlib import Path
 import pytest
 
 from operations.domain.rop.result import Ok
-from workflows_agents_skills.application.commands.compile_catalog import (
+from operads.application.commands.compile_catalog import (
     operation_content_digest,
 )
-from workflows_agents_skills.application.dtos.success_dtos import (
+from operads.application.dtos.success_dtos import (
     WorkflowValidationResultDTO,
 )
-from workflows_agents_skills.application.typed_workflow_compiler import (
+from operads.application.typed_workflow_compiler import (
     compile_typed_workflow,
 )
-from workflows_agents_skills.application.adversary_candidate_plan import (
+from operads.application.adversary_candidate_plan import (
     PlanNodeV01,
     compile_candidate_plan,
 )
-from workflows_agents_skills.domain.entities.typed_workflow import (
+from operads.domain.entities.typed_workflow import (
     TypedWorkflowV1,
     WorkflowBindingV1,
     WorkflowInputV1,
     WorkflowNodeV1,
 )
-from workflows_agents_skills.infrastructure.typed_contract_compiler import (
+from operads.infrastructure.typed_contract_compiler import (
     compile_typed_contracts,
 )
 

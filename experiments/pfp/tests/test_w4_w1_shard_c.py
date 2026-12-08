@@ -41,22 +41,21 @@ from pfp.domain.immune.clonal_selection import (
 )
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
-_PFP005_CODE = (
-    _REPO_ROOT
-    / "atlas"
-    / "archive"
-    / "pfp"
-    / "005_pfp_practitioners_field_manual"
-    / "code"
-)
+
+
+def _paper_pfp() -> Path:
+    """The manuscript series now lives under atlas/papers, not experiments/pfp/atlas/archive."""
+    for parent in _REPO_ROOT.parents:
+        candidate = parent / "atlas" / "papers" / "008_proposal_fidelity_protocol" / "pfp"
+        if candidate.is_dir():
+            return candidate
+    raise RuntimeError("proposal fidelity paper tree was not found")
+
+
+_PAPER_PFP = _paper_pfp()
+_PFP005_CODE = _PAPER_PFP / "005_pfp_practitioners_field_manual" / "code"
 _PFP005_TESTS = _PFP005_CODE / "tests"
-_PFP006_DIR = (
-    _REPO_ROOT
-    / "atlas"
-    / "archive"
-    / "pfp"
-    / "006_pfp_epistemic_immune_system_and_cemetery_dag_mining"
-)
+_PFP006_DIR = _PAPER_PFP / "006_pfp_epistemic_immune_system_and_cemetery_dag_mining"
 _PFP006_TESTS = _PFP006_DIR / "code" / "tests"
 
 _PFP005_NAMES = (

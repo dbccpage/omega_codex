@@ -216,8 +216,12 @@ def test_the_oeeis_adapter_checks_independence_on_every_danger_verdict() -> None
 
 
 def test_the_oeeis_adapter_counts_each_sensor_once() -> None:
+    from operating_system.adapters.rust_host.ffi import locate_host_binary
     from operads.infrastructure.immune import OeeisImmuneAdapter
 
+    located = locate_host_binary()
+    if located.is_err:
+        pytest.skip(located.unwrap_err().message)
     adapter = OeeisImmuneAdapter(self_panel=["clean"])
     assert adapter.quorum_verdict([SensorReading("a", 1), SensorReading("b", 1)]).blocks is False
     assert adapter.quorum_verdict([SensorReading("a", 1)]).blocks is True

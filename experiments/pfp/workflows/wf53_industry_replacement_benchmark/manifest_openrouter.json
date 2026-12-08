@@ -194,7 +194,7 @@
    "ops/adversary/stage/__init__.py": "4b29e98bceba85182761efa0af45bb4fd2f621445329c1c6ba593ba21c5b4445",
    "ops/adversary/stage/domain/__init__.py": "e7ed412946209d33015fefba096411f7eb60c8a5afcf2c4fd9e3fba30dbd3b89",
    "ops/adversary/stage/domain/canonical.py": "154aa22e3d5cc7c38452acc3e0197a33cfcd9aa7c3dad7cda988962c484e712b",
-   "ops/adversary/stage/domain/ddc.py": "0cacd8cfe2d15b06780fa2818a95ef6f05721fb12d2160bb46b28b6a6632f0a3",
+   "ops/adversary/stage/domain/ddc.py": "0e470b8197cf0774ce2791e38396ad4b729f66b56ad4593a830865b843dc737c",
    "ops/adversary/stage/domain/packets.py": "6944f691fc0f751fb58c418c409d830181d4e5f2aa4a3de5aa25af1cf421f002",
    "ops/adversary/stage/domain/topology.py": "dd676122ad75ef37e4e05dc1fd3372621a438d513e01fb209b5393d53b63a4b0",
    "ops/adversary/stage/profiles/__init__.py": "df6dfdc105b6f18141add5164e2587572a6d9d8b39484fa2c695ebb3213456e5",

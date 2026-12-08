@@ -24,7 +24,7 @@ from operads.infrastructure.typed_contract_compiler import (
     compile_typed_contracts,
 )
 
-REPO = next(p for p in Path(__file__).resolve().parents if (p / "pyproject.toml").is_file())
+REPO = next(p for p in Path(__file__).resolve().parents if (p / "operads" / "canon" / "operad_canon.json").is_file())
 KINDS = ("rule", "helpful_pattern", "anti_pattern", "antibody")
 
 

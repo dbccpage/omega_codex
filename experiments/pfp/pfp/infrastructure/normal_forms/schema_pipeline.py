@@ -41,19 +41,27 @@ from pfp.infrastructure.normal_forms.contract_paths import NORMAL_FORMS_DIR
 
 def _repository_root() -> Path:
     for parent in Path(__file__).resolve().parents:
-        if (parent / "governance").is_dir() and (
-            parent / "education"
-        ).is_dir():
+        if (parent / "governance").is_dir() and (parent / "education").is_dir():
+            return parent
+        # This checkout keeps both anchors under experiments/pfp/ops.
+        if (parent / "ops" / "governance").is_dir() and (parent / "ops" / "education").is_dir():
             return parent
     raise SchemaContractError("repository schema anchors were not found")
 
 
+def _anchored(relative: str) -> str:
+    """Governance and education sit beside pfp, or under ops/ in this checkout."""
+    if (ROOT / "governance").is_dir():
+        return relative
+    return f"ops/{relative}"
+
+
 ROOT = _repository_root()
 SCHEMA_FILES = (
-    "governance/infrastructure/storage/governance_schema.sql",
+    _anchored("governance/infrastructure/storage/governance_schema.sql"),
     "pfp/infrastructure/yaml/normal_forms/normal_forms_schema.sql",
     "pfp/infrastructure/yaml/normal_forms/exhaustive_candidates.sql",
-    "education/documentation/014_normal_forms/demos/normal_forms_schema.sql",
+    _anchored("education/documentation/014_normal_forms/demos/normal_forms_schema.sql"),
     "pfp/infrastructure/yaml/normal_forms/_golden_nfs/normal_forms_schema.sql"
     if (
         ROOT
@@ -61,7 +69,7 @@ SCHEMA_FILES = (
     ).is_file()
     else "pfp/infrastructure/yaml/normal_forms/normal_forms_schema.sql",
 )
-LEDGER_FILE = "governance/infrastructure/storage/receipt_ledger_v1.py"
+LEDGER_FILE = _anchored("governance/infrastructure/storage/receipt_ledger_v1.py")
 
 
 def assert_exhaustive_candidates(expected: Sequence[str], observed: Sequence[str]) -> None:
@@ -216,13 +224,19 @@ def table_contract(conn: sqlite3.Connection, table: str) -> dict[str, Any]:
 
 
 def schema_sources() -> list[tuple[str, str]]:
-    discovered = sorted(
-        p.relative_to(ROOT).as_posix()
-        for directory in (
+    if (ROOT / "governance").is_dir():
+        anchor_dirs = (
             ROOT / "governance",
             ROOT / "education" / "documentation" / "014_normal_forms",
-            NORMAL_FORMS_DIR,
         )
+    else:
+        anchor_dirs = (
+            ROOT / "ops" / "governance",
+            ROOT / "ops" / "education" / "documentation" / "014_normal_forms",
+        )
+    discovered = sorted(
+        p.relative_to(ROOT).as_posix()
+        for directory in (*anchor_dirs, NORMAL_FORMS_DIR)
         for p in directory.rglob("*.sql")
     )
     assert_exhaustive_candidates(SCHEMA_FILES, discovered)

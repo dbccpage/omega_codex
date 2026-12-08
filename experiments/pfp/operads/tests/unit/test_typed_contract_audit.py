@@ -35,7 +35,7 @@ from operads.infrastructure.typed_contract_compiler import (
 ROOT = next(
     path
     for path in Path(__file__).resolve().parents
-    if (path / ".git").exists() and (path / "operads").is_dir()
+    if (path / "operads" / "canon" / "operad_canon.json").is_file()
 )
 CONTRACTS = Path("operads/catalog/contracts/v1")
 EFFECTS = frozenset({"read_subject", "emit_finding"})

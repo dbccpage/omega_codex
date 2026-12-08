@@ -40,9 +40,10 @@ from operads.infrastructure.parser.prompt_hierarchy_loader import (
 
 
 def _find_repo_root() -> Path:
+    """The pharmacy catalog anchor. This checkout has no root pyproject.toml."""
     current = Path(__file__).resolve().parent
     for parent in [current, *current.parents]:
-        if (parent / ".agents").is_dir() and (parent / "pyproject.toml").is_file():
+        if (parent / "eis" / "antibodies" / "pharmacy_catalog.json").is_file():
             return parent
     raise RuntimeError("Could not find repository root")
 

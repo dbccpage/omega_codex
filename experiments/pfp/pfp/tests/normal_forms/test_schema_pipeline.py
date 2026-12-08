@@ -271,9 +271,10 @@ def test_failed_storage_initialization_cannot_be_bypassed_on_retry(tmp_path):
     )
 
     path = tmp_path / "legacy.db"
-    ddl = (
-        ROOT / "governance/infrastructure/storage/governance_schema.sql"
-    ).read_text()
+    governance_sql = next(
+        item for item in SCHEMA_FILES if item.endswith("governance_schema.sql")
+    )
+    ddl = (ROOT / governance_sql).read_text()
     with sqlite3.connect(path) as conn:
         conn.executescript(
             ddl.replace("event_id TEXT PRIMARY KEY NOT NULL", "event_id TEXT PRIMARY KEY")
