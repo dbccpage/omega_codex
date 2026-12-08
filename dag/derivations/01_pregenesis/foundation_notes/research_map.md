@@ -402,4 +402,4 @@ characterization (`swap23_invariant_iff_orbit_constant`,
 
 ## Finite readings and continuum realization
 
-N23, N25 and N26 lead to the [finite-to-continuum monograph](../../../../experiments/finite_to_continuum/paper.md). Its [OWE-10 test](../../../../experiments/finite_to_continuum/paper.md#owe-10) traces each proposed realization rule to the parties' carrier and the integer-thread countermodel.
+N23, N25 and N26 lead to the [finite-to-continuum monograph](../../../../experiments/ana_000_to_continuum/paper.md). Its [OWE-10 test](../../../../experiments/ana_000_to_continuum/paper.md#owe-10) traces each proposed realization rule to the parties' carrier and the integer-thread countermodel.

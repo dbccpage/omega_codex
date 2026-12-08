@@ -3591,6 +3591,7 @@ experiments/0_u0_u1_genesis_results/finite_record_controls	experiments	7	0
 experiments/0_u0_u1_genesis_results/lean4	experiments	1	0		
 experiments/0_u0_u1_genesis_results/reading_path	experiments	8	0		
 experiments/0_u0_u1_genesis_results/u0_decision_memory	experiments	5	0		
+experiments/ana_000_to_continuum	experiments	9	0		
 experiments/anomalon_cosmos	experiments	4	0		
 experiments/anomalon_cosmos/sn_arithmetic	experiments	4	0		
 experiments/chalmers	experiments	203	2	DER-16570,DER-16571,DER-16573,DER-16574,DER-16575,DER-16576,DER-16577,DER-16578	algebraic-topology,codes,combinatorial-geometry,epistemology,formal-verification,general-relativity,group-theory,information-theory,numerical-analysis,order-theory,philosophy-of-mind,quantum-entanglement,quantum-gravity,relational-structures,sets-and-relations,special-relativity
@@ -3807,7 +3808,6 @@ experiments/external_papers/omega_library	experiments	24	0
 experiments/external_papers/omega_library/cards	experiments	22	0		
 experiments/external_papers/openai_math_review	experiments	17	0		
 experiments/external_papers/openai_math_review/papers	experiments	12	0		
-experiments/finite_to_continuum	experiments	11	0		
 experiments/frontier_salvage	experiments	4	0		
 experiments/hamilton_noether_sources	experiments	73	0		
 experiments/hamilton_noether_sources/ana_000_to_continuum	experiments	1	0		

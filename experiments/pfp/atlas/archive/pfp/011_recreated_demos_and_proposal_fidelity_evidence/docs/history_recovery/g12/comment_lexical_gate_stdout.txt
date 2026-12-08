@@ -1,1 +1,0 @@
-FAIL: lean4\Instances.lean: forbidden token 'sorry'

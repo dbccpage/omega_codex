@@ -65,4 +65,4 @@ Redo the arrow game on a ring with 6 ticks (not a power of 2) and with frequency
 - [Dyadic threads](../../../../fm/lean/Math/FiniteToContinuum/DyadicDualThreads.lean)
 - [Cochain symmetry](../../../../fm/lean/Math/FiniteToContinuum/CochainSymmetry.lean)
 - [Enclosure algebra](../../../../fm/lean/Math/FiniteToContinuum/EnclosureAlgebra.lean)
-- [Kept Haar statement (Mathlib)](../../../../experiments/finite_to_continuum/circle_haar.lean)
+- [Kept Haar statement (Mathlib)](../../../../../../../experiments/ana_000_to_continuum/circle_haar.lean)

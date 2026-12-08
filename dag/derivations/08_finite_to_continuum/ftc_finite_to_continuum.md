@@ -1,6 +1,6 @@
 # Finite to continuum: derivations of the eight carried slices
 
-Start with the **[Finite to Continuum monograph](../../../experiments/finite_to_continuum/paper.md)** for the connected derivation and the [claim ledger](../../../experiments/finite_to_continuum/paper_claim_ledger.md#graph-records) for the current status on stated terms. The November integration account below records the original eight slices. Its then-open G3 and G4 now have scoped discharges through DER-16216 (primitive dyadic roots) and DER-16203 (the axis square readout). OWE-10 and OWE-48 remain open. [Realization test](../../../experiments/finite_to_continuum/paper.md#owe-10)
+Start with the **[Finite to Continuum monograph](../../../experiments/ana_000_to_continuum/paper.md)** for the connected derivation and the [claim ledger](../../../experiments/ana_000_to_continuum/paper_claim_ledger.md#graph-records) for the current status on stated terms. The November integration account below records the original eight slices. Its then-open G3 and G4 now have scoped discharges through DER-16216 (primitive dyadic roots) and DER-16203 (the axis square readout). OWE-10 and OWE-48 remain open. [Realization test](../../../experiments/ana_000_to_continuum/paper.md#owe-10)
 
 Source folder: `atlas/archive/030_finite_to_continuum` (code/, lean4/). This note states, for each carried
 slice, what is derived, from what, and where the finite statement stops. Node ids are listed in

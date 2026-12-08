@@ -32,6 +32,10 @@ moscow_top_level_plans:
     location: experiments/anomalon/WOLAND_CRATE_BOUNDARY_REVIEW.md
     category: adversarial_review_record
     summary: "Disk-fact-checked OpenRouter :free adversarial review of Prompts A-D locking the thin woland.exe zero-math crate boundary, unified HttpPort/OPP-03 3-state ledger, 4-pillar SHA-256 crate DAG, and W-02 float/BoundaryRecord quarantine policy."
+  - name: GROK_WOLAND_SWARM_CONSOLIDATION_PROMPT.md
+    location: experiments/anomalon/GROK_WOLAND_SWARM_CONSOLIDATION_PROMPT.md
+    category: delegated_swarm_prompt
+    summary: "Source-grounded execution prompt for Grok to inventory 789 files and 7 concepts across architecture_review, swarm, qm_reasoner, and myasi into one experiments/woland_swarm folder using two 10-subagent teams (Lean 4 v4.33.0, Python 3.12, winning paper, and losing-ideas register)."
   - name: DESIGN_FILE_MAP.yaml
     location: experiments/anomalon/DESIGN_FILE_MAP.yaml
     category: machine_readable_map
@@ -213,14 +217,14 @@ related_upstream_design_docs:
     category: upstream_pfp_plan
     summary: "Integration architecture connecting Woland, PFP, Operads, EIS, PCIV, and code/rust/ boundaries under AuthorityEffect: None."
   - name: woland/00_INDEX.md
-    location: experiments/woland/00_INDEX.md
+    location: experiments/anomalon/woland/00_INDEX.md
     category: upstream_woland_index
     summary: "Master index of the 38-file Woland, Rust crates, PFP, EIS, and PCIV architectural review against anomalon main and experiments/pfp/."
   - name: woland/design/00_DESIGN_INDEX.md
-    location: experiments/woland/design/00_DESIGN_INDEX.md
+    location: experiments/anomalon/woland/design/00_DESIGN_INDEX.md
     category: upstream_woland_design
-    summary: "Stage 2C master design index and cross-document contract synthesis across P0-P5 in experiments/woland/design/."
+    summary: "Stage 2C master design index and cross-document contract synthesis across P0-P5 in experiments/anomalon/woland/design/."
   - name: woland/90_DECOMPOSITION_AND_RECOMPOSITION_BLUEPRINT.md
-    location: experiments/woland/90_DECOMPOSITION_AND_RECOMPOSITION_BLUEPRINT.md
+    location: experiments/anomalon/woland/90_DECOMPOSITION_AND_RECOMPOSITION_BLUEPRINT.md
     category: upstream_woland_blueprint
     summary: "Decomposition and recomposition blueprint identifying canonical Rust owners, immune/JSON consolidation cuts, and negative empirical controls."

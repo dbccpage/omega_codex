@@ -32,7 +32,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # OWE-10: Profile Preorder, Unconditional Closure, and Continuum Completeness Bridge (N23, N25, N26)
 
-The [finite-to-continuum monograph](../../../experiments/finite_to_continuum/paper.md#owe-10) traces retention, exchange and refinement to the parties' terms and states the common-state test for OWE-10. Its [ledger](../../../experiments/finite_to_continuum/paper_claim_ledger.md#p16) identifies the proofs, countermodels, and evidence. Its [change log](../../../experiments/finite_to_continuum/paper_change_log.md) records the revisions.
+The [finite-to-continuum monograph](../../../experiments/ana_000_to_continuum/paper.md#owe-10) traces retention, exchange and refinement to the parties' terms and states the common-state test for OWE-10. Its [ledger](../../../experiments/ana_000_to_continuum/paper_claim_ledger.md#p16) identifies the proofs, countermodels, and evidence. Its [edition summary](../../../experiments/ana_000_to_continuum/README.md#condensed-revision--inventory-summary) records the condensed revision history.
 
 The [OWE-08 dependency check](owe_10_finite_terms.md) tests the split lift and overlapping probes separately. It proves the set-level inverse-limit property for the specified dyadic tower in Lean's thread type and identifies the remaining carrier and continuum questions.
 
