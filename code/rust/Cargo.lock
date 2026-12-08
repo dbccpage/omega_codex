@@ -1339,6 +1339,7 @@ dependencies = [
  "engine_wire_primitives",
  "governance",
  "hex",
+ "lggr_derivations",
  "lggr_evaluation",
  "linear_algebra",
  "nalgebra",

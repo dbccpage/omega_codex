@@ -1,0 +1,37 @@
+{
+  "role": "openrouter_free_counterexample",
+  "provider": "openrouter",
+  "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "parameters": {
+    "max_tokens": 32768,
+    "temperature": 0,
+    "routing": "free"
+  },
+  "http_status": 200,
+  "response_id": "gen-1796725203-A36sEE5y0edeDba2ukaM",
+  "usage": {
+    "prompt_tokens": 781,
+    "completion_tokens": 897,
+    "total_tokens": 1678,
+    "cost": 0,
+    "is_byok": false,
+    "prompt_tokens_details": {
+      "cached_tokens": 0,
+      "cache_write_tokens": 0,
+      "audio_tokens": 0,
+      "video_tokens": 0
+    },
+    "cost_details": {
+      "upstream_inference_cost": 0,
+      "upstream_inference_prompt_cost": 0,
+      "upstream_inference_completions_cost": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 655,
+      "image_tokens": 0,
+      "audio_tokens": 0
+    }
+  },
+  "outcome": "**OWE-05 closure:** No line closes OWE-05. The obligation appears twice (`OWE-05=OPEN` at top and in the final `PRIMARY` summary) and never transitions to CLOSED.\n\n**Driver is a mathematical derivation:** No. The captured lines describe a protocol/execution trace (foundation checks, obstruction detection, layer8 FDA gate, grant verifier, coda/ddc/prime pipelines, LGGR composition, actor packets, swarm claims, institution signatures, finite QM contract, replay collisions, and a PRIMARY join list). There is no indication that the driver itself is a mathematical derivation.\n\n**diag(1,-1) executed:** No line mentions `diag(1,-1)` or an equivalent diagonal matrix execution. The closest structures are `edges_x=[0,0,0] anchor_x=0 edges_y=[0,0,0] anchor_y=1` and boolean answer vectors in the replay section, but none correspond to an explicit `diag(1,-1)` call.\n\n**Incomplete:** The lines do not discharge OWE-05 (it remains OPEN).",
+  "bound_to_assembly": true
+}

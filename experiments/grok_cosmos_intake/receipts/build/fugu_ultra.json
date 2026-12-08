@@ -1,0 +1,31 @@
+{
+  "role": "fugu_ultra_hard_residual",
+  "provider": "fugu",
+  "model": "fugu-ultra-v2.0",
+  "parameters": {
+    "max_output_tokens": 4096,
+    "store": false
+  },
+  "http_status": 0,
+  "response_id": "",
+  "outcome": "The read operation timed out",
+  "bound_to_assembly": true,
+  "prior_attempts": [
+    {
+      "max_output_tokens": 32768,
+      "http_status": 0,
+      "outcome": "The read operation timed out"
+    },
+    {
+      "max_output_tokens": 32768,
+      "http_status": 0,
+      "outcome": "The read operation timed out"
+    },
+    {
+      "max_output_tokens": 16384,
+      "http_status": 0,
+      "outcome": "The read operation timed out"
+    }
+  ],
+  "note": "Requests at 32768 and 16384 timed out on read. This call requested 4096."
+}

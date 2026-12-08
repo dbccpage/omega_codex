@@ -20,6 +20,7 @@ pub mod history;
 pub mod linear;
 pub mod minimax;
 pub mod practitioner;
+pub mod recovery;
 pub mod selectors;
 pub mod streaming;
 pub mod stopped_tree;
