@@ -650,6 +650,7 @@ roots = [
   "NoOutside",
   "PrimitivePassage",
   "PrimitiveVocabulary",
+  "ObservationIdentity",
   "WitnessedDifference.FirstThings",
   "WitnessedDifference.Beginning",
   "WitnessedDifference.OccurrenceChartGluing",
@@ -664,6 +665,9 @@ roots = [
   "WitnessedDifference.ContextParityCertificates",
   "WitnessedDifference.LocalCompatibility",
   "WitnessedDifference.GenerativeHistoryCompression",
+  "WitnessedDifference.EngineReasoningGates",
+  "WitnessedDifference.SwarmClaimLedgerContract",
+  "WitnessedDifference.SelfUpdateAdoptionGate",
   "Research.UnnamedStructure",
   "WdpReasoning.WitnessedReasoning",
   "WdpReasoning.ExecutableReasoning",
@@ -754,6 +758,7 @@ roots = [
   "Ignition",
   "LocalReuse",
   "RetentionAndRefusal",
+  "ReportDescent",
 ]
 
 [[lean_lib]]
@@ -764,7 +769,17 @@ roots = ["GenerativeHistoryCompression"]
 [[lean_lib]]
 name = "AnomalonCosmosStudies"
 srcDir = "Derivations/Studies"
-roots = ["AdmissionReplay"]
+roots = ["AdmissionReplay", "InternalMetatheory"]
+
+[[lean_lib]]
+name = "AnomalonCosmosReasoning"
+srcDir = "Derivations"
+roots = [
+  "Reasoning.ClaimTerms",
+  "Reasoning.ObservationIdentity",
+  "Reasoning.ReportDescent",
+  "Reasoning.WalkHolonomy",
+]
 
 [[lean_lib]]
 name = "AnomalonCosmosMathWD"
@@ -774,7 +789,11 @@ roots = [
   "WitnessedDifference.LocatedCellPrices",
   "WitnessedDifference.PointingExtraction",
   "WitnessedDifference.Descent",
+  "WitnessedDifference.UniversalImageDescent",
+  "WitnessedDifference.RecordDetermination",
   "WitnessedDifference.CechContextCohomology",
+  "Probability.WalkHolonomy",
+  "Reasoning.ReportClosure",
 ]
 
 [[lean_lib]]
