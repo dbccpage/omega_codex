@@ -1,0 +1,57 @@
+{
+ "authority_effect": "None",
+ "corpus_runs": 4,
+ "corpus_sha256": "aa37359e2b0a0a6829a2a9d7434dac59554f298ce8bc2b27fe222c71867bc12f",
+ "detector": {
+  "finding_regex": "\\bunverified against\\b",
+  "role": "koroviev"
+ },
+ "excerpt": "detector {'finding_regex': '''bunverified against''b', 'role': 'koroviev'} then {'kind': 'HOST_CHECK_FAILED'} in 2 runs",
+ "fires_in": 2,
+ "operad_id": "unverified-source-claim-fails-host-check",
+ "outcome": {
+  "kind": "HOST_CHECK_FAILED"
+ },
+ "pass_index": 0,
+ "proposed_by": "gpt-6.2-astra+host_replay",
+ "schema_version": "omega.woland.self-digestion-witness.v1",
+ "seats": [
+  "begemot",
+  "koroviev",
+  "master"
+ ],
+ "support_runs": [
+  "01a537d39bdf8e7380b350525e4826bb",
+  "03ae9b85f8c3d1342b873c63c174e992"
+ ],
+ "witnesses": [
+  {
+   "bundle": "01a537d39bdf8e7380b350525e4826bb-tfq2520_round1_counterexample",
+   "objective": "tfq_2520 (OPS-LEAN-GAP) & tfq_2513 pilot: verify finite Bell presheaf coboundary/gluing obligations and audit Caru (2,2,4) Cech obstruction counterexample from LIB-001079.",
+   "ref": "01a537d39bdf8e7380b350525e4826bb#1",
+   "role": "koroviev",
+   "trigger": {
+    "findings": [
+     "Paper witness subscript unverified against Table 1 support: (a1,b1)->(1,0) is absent from S_{a1,b1}; vanishing Z/Z2 Cech 1-cocycle does not certify global section existence on Caru (2,2,4)."
+    ],
+    "ref": "01a537d39bdf8e7380b350525e4826bb#1",
+    "role": "koroviev",
+    "summary": "Flagged Section 4 subscript defect and (2,2,4) Z/Z2 false-negative failure mode."
+   }
+  },
+  {
+   "bundle": "03ae9b85f8c3d1342b873c63c174e992-der10568_round1_counterexample",
+   "objective": "DER-10568 (M17) pilot: verify derivation_unit_catalogue.json rows, SHA-256, CW node bands, and transitive Lean 4.33.0 axiom purity without Classical.choice.",
+   "ref": "03ae9b85f8c3d1342b873c63c174e992#1",
+   "role": "koroviev",
+   "trigger": {
+    "findings": [
+     "Header claim unverified against host fixture: catalogue member sum is 27073 (36 below 27109), 259 source_group rows have members==1, and all 8526 graph_links==0."
+    ],
+    "ref": "03ae9b85f8c3d1342b873c63c174e992#1",
+    "role": "koroviev",
+    "summary": "Flagged 36-member snapshot gap, 259 single-member source_group rows, and zero graph_links."
+   }
+  }
+ ]
+}

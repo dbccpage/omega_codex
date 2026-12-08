@@ -1,0 +1,1828 @@
+{
+  "schema_version": "omega.tfq2520.retrieval-manifest.v1",
+  "created_at": "2026-11-19T21:27:50.146883+00:00",
+  "target_node": "tfq_2520",
+  "companion_nodes": [
+    "tfq_2513",
+    "tfq_2509",
+    "tfq_2510",
+    "tfq_2506",
+    "tfq_2507",
+    "tfq_2508",
+    "tfq_2504",
+    "tfq_2515"
+  ],
+  "store_ids": [
+    "vs_6afe8c5b70008191b26eb42c46186f49",
+    "vs_6aff20e304608191aae6483eab1d590b"
+  ],
+  "astra_response_id": "resp_0abd5238037525eb006aff698abd9487d29ab31f98ec8d795b",
+  "astra_model": "gpt-6.2-astra",
+  "usage": {
+    "input_tokens": 40881,
+    "output_tokens": 3103,
+    "total_tokens": 43984,
+    "raw": {
+      "input_tokens": 40881,
+      "input_tokens_details": {
+        "cached_tokens": 0,
+        "cache_write_tokens": 9542,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 9542
+        }
+      },
+      "output_tokens": 3103,
+      "output_tokens_details": {
+        "reasoning_tokens": 401
+      },
+      "total_tokens": 43984
+    }
+  },
+  "timing": {
+    "total_wall_ns": 88852708700,
+    "total_wall_seconds_exact": "888527087/10000000",
+    "astra_wall_ns": 75757820900
+  },
+  "distinct_file_count": 43,
+  "retrieved_files": [
+    {
+      "file_id": "file-RHFLrHkqwnBme9u3bw6CbQ",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "LIB-012524_thesis______________.md",
+      "corpus": "ana_library",
+      "section": "markdown",
+      "source_or_repo_path": "LIB-012524_thesis______________.md",
+      "sha256": "b32df0a3971a2369e63025009f1d6103e72f91e067063bdc561fce786b6e2d85",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.917516,
+      "retrieved_by_queries": [
+        "Q3_literature",
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-RoUFBiNEJGXvXMzkcgJfHC",
+      "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+      "filename": "tfqm__dag__derivations__README.md",
+      "corpus": "tfqm",
+      "section": "dag_derivations",
+      "source_or_repo_path": "dag/derivations/README.md",
+      "sha256": "4538f690f44c5341471eb7fdcb468e8f579ffc873a85f2d062543b5818bafb0b",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.819173,
+      "retrieved_by_queries": [
+        "Q2_tfqm",
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-FFUV7XgKxaFNxLFyQBJpUb",
+      "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+      "filename": "omega_codex__atlas__archive__020_finite_obstruction_calculus__090_lggr_quantum_observer_presheaf__claim_ledger.md",
+      "corpus": "omega_codex",
+      "section": "atlas_archive",
+      "source_or_repo_path": "atlas/archive/020_finite_obstruction_calculus/090_lggr_quantum_observer_presheaf/claim_ledger.md",
+      "sha256": "da99779add73314574622d0db46ea4dfbc9b66c4938caf29ab98590033592ab4",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.808081,
+      "retrieved_by_queries": [
+        "Q1_omega_codex"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-AAJPihQZRqEV2bbhxLT2sn",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "LIB-001030_1111________________.md",
+      "corpus": "ana_library",
+      "section": "markdown",
+      "source_or_repo_path": "LIB-001030_1111________________.md",
+      "sha256": "175dda74190f5236a052ba5820bf58da9630016a3477aea052026ec5deb6b545",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.80256,
+      "retrieved_by_queries": [
+        "Q3_literature"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ANCHOR",
+      "rationale": "Primary sheaf-theoretic / cohomological contextuality reference cited in tfq_2503..tfq_2513 or Astra synthesis."
+    },
+    {
+      "file_id": "file-Yac9JAj13EBdFA4k1uohe1",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "omega_codex__dag__derivations__36_foc035_observer_presheaf__tfq_2520_ops_lean_gap.md",
+      "corpus": "omega_codex",
+      "section": "dag_derivations",
+      "source_or_repo_path": "dag/derivations/36_foc035_observer_presheaf/tfq_2520_ops_lean_gap.md",
+      "sha256": "b9fca224c2fdeb193045501173a7b6ad0c5d85ab104d3369c4f93b57a554297b",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.794953,
+      "retrieved_by_queries": [
+        "Q1_omega_codex",
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": true,
+      "disposition": "PROMOTE_TO_SLICE",
+      "rationale": "Direct observer presheaf DAG obligation or existing Lean4/Rust basis module."
+    },
+    {
+      "file_id": "file-TxfQu4fvqzMhg3XY4ZN5px",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "LIB-015717_bart_jacobs_peter_selinge.md",
+      "corpus": "ana_library",
+      "section": "markdown",
+      "source_or_repo_path": "LIB-015717_bart_jacobs_peter_selinge.md",
+      "sha256": "2f8df99fb78e184d9775ed3cd550dbc30383769e5c185cb23f015e06e409565a",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.791936,
+      "retrieved_by_queries": [
+        "Q3_literature"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-AzrGvkGiXC3KAinQoRB5g5",
+      "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+      "filename": "omega_codex__atlas__archive__100_cognitive_warfare__020_contextual_prediction_and_self_certification__docs__precursor_monograph.md",
+      "corpus": "omega_codex",
+      "section": "atlas_archive",
+      "source_or_repo_path": "atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/docs/precursor_monograph.md",
+      "sha256": "ca49d82f9afc0dec2e9a8f3e0569295150218f269b61666e1e5d0296271faef1",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.761761,
+      "retrieved_by_queries": [
+        "Q1_omega_codex"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-EQuUBvRDaMa9bFfxNt2u4j",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "LIB-014469_rstaroyalsocietypublishin.md",
+      "corpus": "ana_library",
+      "section": "markdown",
+      "source_or_repo_path": "LIB-014469_rstaroyalsocietypublishin.md",
+      "sha256": "c25e7ee249e6138d6d0349c17e4960fcfb2e129eb3fdc1063b0eacbf603909e4",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.756363,
+      "retrieved_by_queries": [
+        "Q3_literature"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-5BsFixtnAKXSgPJkhsgtiP",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "LIB-001109_1903________________.md",
+      "corpus": "ana_library",
+      "section": "markdown",
+      "source_or_repo_path": "LIB-001109_1903________________.md",
+      "sha256": "5b22af65eef8e0daf6fdcc336c1483233014c270307df19f1a390d659a344032",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.754664,
+      "retrieved_by_queries": [
+        "Q3_literature"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-V47LH1C34ns7ZizLmtKP5g",
+      "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+      "filename": "omega_codex__atlas_archive__atlas__archive__020_finite_obstruction_c__iated__universal_epistemic_no_go_theorem_52cd06c5b1.md",
+      "corpus": "omega_codex",
+      "section": "atlas_archive",
+      "source_or_repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/01_substantiated/universal_epistemic_no_go_theorem.md",
+      "sha256": "9c27ff3436b86f53c36f7f083e4fd8d01d614b3d4b2d20b1500f8a436734ed36",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.751528,
+      "retrieved_by_queries": [
+        "Q1_omega_codex"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-KsXjiqQNq2tQKSmxgifyCL",
+      "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+      "filename": "tfqm__dag__derivations__master_derivation_ledger.md",
+      "corpus": "tfqm",
+      "section": "dag_derivations",
+      "source_or_repo_path": "dag/derivations/master_derivation_ledger.md",
+      "sha256": "591366ece27814e38c1fd02bf0b9c6abf659d5e2ebe87d858d7f21ba39f4d481",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.750533,
+      "retrieved_by_queries": [
+        "Q2_tfqm",
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-RuFRCgPM5xSJwqBmrAAsDw",
+      "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+      "filename": "omega_codex__atlas__atlas_claim_ledger.md",
+      "corpus": "omega_codex",
+      "section": "atlas",
+      "source_or_repo_path": "atlas/atlas_claim_ledger.md",
+      "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.750088,
+      "retrieved_by_queries": [
+        "Q1_omega_codex"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-MDReGrbdSFg7eHnTt9GMkf",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "LIB-014572_doi_104230_lipicsfscd2024.md",
+      "corpus": "ana_library",
+      "section": "markdown",
+      "source_or_repo_path": "LIB-014572_doi_104230_lipicsfscd2024.md",
+      "sha256": "e2a4ed41afd0fd782bae8ce38b3dba965d2023ee36fa517daa789ae8626be42d",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.74922,
+      "retrieved_by_queries": [
+        "Q3_literature"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-4XCkZQiuBLmGcETyAujvGn",
+      "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+      "filename": "tfqm__dag__derivations__35_foc035_observer_presheaf__tfq_2508_ops_nge_not_contextuality.md",
+      "corpus": "tfqm",
+      "section": "dag_derivations",
+      "source_or_repo_path": "dag/derivations/35_foc035_observer_presheaf/tfq_2508_ops_nge_not_contextuality.md",
+      "sha256": "19f384fd8a77b4800e9cf2cffed332a73b5d1440f829ced505c67da2f9131978",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.748971,
+      "retrieved_by_queries": [
+        "Q2_tfqm"
+      ],
+      "cited_by_astra": false,
+      "disposition": "PROMOTE_TO_SLICE",
+      "rationale": "Direct observer presheaf DAG obligation or existing Lean4/Rust basis module."
+    },
+    {
+      "file_id": "file-SFPAk6BNFnrxdnMsMVgSvc",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "LIB-001147_2212________________.md",
+      "corpus": "ana_library",
+      "section": "markdown",
+      "source_or_repo_path": "LIB-001147_2212________________.md",
+      "sha256": "d66fec481919daa4e56d87e1534b10b098d31659f9d5a11b98f8967dd157596f",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.744954,
+      "retrieved_by_queries": [
+        "Q3_literature"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-RTMAbM4HSEG9J7s2adTQqM",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "LIB-014460_contextuality_as_a_resour.md",
+      "corpus": "ana_library",
+      "section": "markdown",
+      "source_or_repo_path": "LIB-014460_contextuality_as_a_resour.md",
+      "sha256": "5c18afe7dc39db8607d15ed58a4188df3e0a985f2e6e9a43efe44abd0bc6b6af",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.737982,
+      "retrieved_by_queries": [
+        "Q3_literature"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-FezSubmTtNmsvEmHE92Y3U",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "LIB-000225_contextuality_at_the.md",
+      "corpus": "preexisting_literature",
+      "section": "markdown",
+      "source_or_repo_path": "LIB-000225_contextuality_at_the.md",
+      "sha256": "3ea2c3f25fd56987cd17044213d7b4f951a69f76e76db0cf1462039f7e5f2d2e",
+      "sha256_source": "local_ana_library_sha256",
+      "best_score": 0.736951,
+      "retrieved_by_queries": [
+        "Q3_literature"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-YBCECJc3nsy7ibTGkiYrnm",
+      "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+      "filename": "LIB-021262_arxivquant_ph0608035v2_7.md",
+      "corpus": "ana_library",
+      "section": "08_general_foundations",
+      "source_or_repo_path": "08_general_foundations/LIB-021262_arxivquant_ph0608035v2_7.md",
+      "sha256": "c8ee554195a9ab477dc8e4676d40db189e7f3e54d888ebb12b76edd72026e6d1",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.732818,
+      "retrieved_by_queries": [
+        "Q3_literature"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-2gs28b1Pzs31WKhzT1DHkS",
+      "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+      "filename": "tfqm__dag__derivations__implementation__theory_of_finite_qm.md",
+      "corpus": "tfqm",
+      "section": "dag_derivations",
+      "source_or_repo_path": "dag/derivations/implementation/theory_of_finite_qm.md",
+      "sha256": "6212d88e8b42f49df79e73a1fa9d533344d0c509503a22240b34d2dd6f187fec",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.722071,
+      "retrieved_by_queries": [
+        "Q2_tfqm",
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-U8MQr49fzpGUTajUcatp53",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "omega_codex__dag__derivations__36_foc035_observer_presheaf__tfq_2510_ops_zero_cocycle_blind.md",
+      "corpus": "omega_codex",
+      "section": "dag_derivations",
+      "source_or_repo_path": "dag/derivations/36_foc035_observer_presheaf/tfq_2510_ops_zero_cocycle_blind.md",
+      "sha256": "7ae703b3c78ff85b8ec2ee8f7b2e1b20381c2ae3eed6030e5866a1febd9f04f4",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.707508,
+      "retrieved_by_queries": [
+        "Q1_omega_codex"
+      ],
+      "cited_by_astra": false,
+      "disposition": "PROMOTE_TO_SLICE",
+      "rationale": "Direct observer presheaf DAG obligation or existing Lean4/Rust basis module."
+    },
+    {
+      "file_id": "file-B6smuH8rXzhsrq6LdefWex",
+      "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+      "filename": "tfqm__dag__derivations__implementation__evidence__pages__stages__OBSERVER_PRESHEAF.md",
+      "corpus": "tfqm",
+      "section": "dag_derivations",
+      "source_or_repo_path": "dag/derivations/implementation/evidence/pages/stages/OBSERVER_PRESHEAF.md",
+      "sha256": "fe2b6fe51fe2003f09a16a25aca25b305b790ec1a8a29a89797c707036cacb00",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.674816,
+      "retrieved_by_queries": [
+        "Q2_tfqm"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-N71bVfsRJedytZ4ozN92qB",
+      "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+      "filename": "tfqm__dag__derivations__overclaim__reviews__2026-10-22_foc035-observer-presheaf.md",
+      "corpus": "tfqm",
+      "section": "dag_derivations",
+      "source_or_repo_path": "dag/derivations/overclaim/reviews/2026-10-22_foc035-observer-presheaf.md",
+      "sha256": "ec2c98a4916ba3db90ab50c36b7bb83ece9eed2a7075c86d37fd978007b7c2e8",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.4539,
+      "retrieved_by_queries": [
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-NfNRJfmULz2VbyEASqRLk2",
+      "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+      "filename": "tfqm__dag__derivations__implementation__evidence__pages__nodes__OPS-PARITY-CYCLE-DESCENT-NCF.md",
+      "corpus": "tfqm",
+      "section": "dag_derivations",
+      "source_or_repo_path": "dag/derivations/implementation/evidence/pages/nodes/OPS-PARITY-CYCLE-DESCENT-NCF.md",
+      "sha256": "32cf3550b44399d009a50e11f0523ec69d3ddec4530dc1606e98017cdd921b88",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.4503,
+      "retrieved_by_queries": [
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-7aBmPViootgzWJKyXrWDeo",
+      "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+      "filename": "tfqm__dag__derivations__35_foc035_observer_presheaf__tfq_2513_ops_z2_witness_false_negatives.md",
+      "corpus": "tfqm",
+      "section": "dag_derivations",
+      "source_or_repo_path": "dag/derivations/35_foc035_observer_presheaf/tfq_2513_ops_z2_witness_false_negatives.md",
+      "sha256": "9a65df05ba455b85a83377cb49e4107dd09d4551271d7863639798f5676d5dc3",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.4461,
+      "retrieved_by_queries": [
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "PROMOTE_TO_SLICE",
+      "rationale": "Direct observer presheaf DAG obligation or existing Lean4/Rust basis module."
+    },
+    {
+      "file_id": "file-6suBiAAZ6NoQg62u6HLjJp",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "omega_codex__dag__derivations__36_foc035_observer_presheaf__tfq_2513_ops_z2_witness_false_negatives.md",
+      "corpus": "omega_codex",
+      "section": "dag_derivations",
+      "source_or_repo_path": "dag/derivations/36_foc035_observer_presheaf/tfq_2513_ops_z2_witness_false_negatives.md",
+      "sha256": "9a65df05ba455b85a83377cb49e4107dd09d4551271d7863639798f5676d5dc3",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.4444,
+      "retrieved_by_queries": [
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "PROMOTE_TO_SLICE",
+      "rationale": "Direct observer presheaf DAG obligation or existing Lean4/Rust basis module."
+    },
+    {
+      "file_id": "file-YMAHz1grMPh3yGw58Gy4Yr",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "omega_codex__dag_derivations__dag__derivations__integration__recovered__m_mechanics__DerivationDagQMClosure.lean_8498b74281.md",
+      "corpus": "omega_codex",
+      "section": "dag_derivations",
+      "source_or_repo_path": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+      "sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.2108,
+      "retrieved_by_queries": [
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-LAk8bWEQAKT7GMNu8epwnX",
+      "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+      "filename": "tfqm__dag__derivations__implementation__evidence__pages__nodes__PGW-WDP-BRIDGE-O02-OBSERVER-REPAIR.md",
+      "corpus": "tfqm",
+      "section": "dag_derivations",
+      "source_or_repo_path": "dag/derivations/implementation/evidence/pages/nodes/PGW-WDP-BRIDGE-O02-OBSERVER-REPAIR.md",
+      "sha256": "d59d9b9d7b460d4ccdabd638dc8267eaa9dcb4aafc2972e00129a37478f93494",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.192,
+      "retrieved_by_queries": [
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-PAA2iquuaQrdj3z5xsJXiP",
+      "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+      "filename": "omega_codex__atlas_archive__atlas__archive__100_cognitive_warfare__1__icial_coboundary_defect_claude-fable-5-1_cfc6555573.md",
+      "corpus": "omega_codex",
+      "section": "atlas_archive",
+      "source_or_repo_path": "atlas/archive/100_cognitive_warfare/180_research/source_repo_support/quantum_relational_rsi/outputs/20261017_004952_round_3_round_3_contextuality_simplicial_coboundary_defect_claude-fable-5-1.md",
+      "sha256": "6e46c678e134109f6815a169ecbfb5fab97c024ef36c60b32c43eaf37b21ef31",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.1594,
+      "retrieved_by_queries": [
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-5LXjSBktrPW3LSNMerdBp3",
+      "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+      "filename": "tfqm__atlas__archive__papers__core__fsp__the_problem_of_the_fermion_sign_change_log.md",
+      "corpus": "tfqm",
+      "section": "atlas_archive",
+      "source_or_repo_path": "atlas/archive/papers/core/fsp/the_problem_of_the_fermion_sign_change_log.md",
+      "sha256": "4017baf6c28fbff406ecf8df8f9081ca9434fccec14a6b056f9d6a5f2f08a599",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.1583,
+      "retrieved_by_queries": [
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-AThG2MpDGYjMcSKtqcJF5Z",
+      "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+      "filename": "omega_codex__lean4__WitnessedDifference__ClassicalZeroClassRetract.lean.md",
+      "corpus": "omega_codex",
+      "section": "lean4",
+      "source_or_repo_path": "lean4/WitnessedDifference/ClassicalZeroClassRetract.lean",
+      "sha256": "a283869ac03dabeec569128e93ebf1f43e06064552cecf017ebb898efab7afe4",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.1497,
+      "retrieved_by_queries": [
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-UTYoo4ovnZF8xz8sei2rRU",
+      "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+      "filename": "omega_codex__atlas__archive__040_lggr__papers__020_lggr_ii_organizational_gluing__lggr_ii_organizational_gluing.md",
+      "corpus": "omega_codex",
+      "section": "atlas_archive",
+      "source_or_repo_path": "atlas/archive/040_lggr/papers/020_lggr_ii_organizational_gluing/lggr_ii_organizational_gluing.md",
+      "sha256": "6456511a833d665dd6b33fa775400f3cb321301f51cd0bb693b0ba4b7de9f476",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.1483,
+      "retrieved_by_queries": [
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-TWtGnHp9z479uiCp1e3am7",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "LIB-015403_towards_a_cohomological_i.md",
+      "corpus": "ana_library",
+      "section": "markdown",
+      "source_or_repo_path": "LIB-015403_towards_a_cohomological_i.md",
+      "sha256": "72024764bba166a52db4695739caca3bb0c060dc3e1815585b409e4cadf8c083",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.1474,
+      "retrieved_by_queries": [
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-A1zmH7pRHZKMah4ZBp9CPd",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "LIB-001047_1402________________.md",
+      "corpus": "ana_library",
+      "section": "markdown",
+      "source_or_repo_path": "LIB-001047_1402________________.md",
+      "sha256": "a866ed882840d34250a3ebd76feddf38d631c6b5b9ec6b94ba83a7ec652ccbce",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.1466,
+      "retrieved_by_queries": [
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-2iifjJBtZp7Tn6JzhT9qGY",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "LIB-014588_s_b_montanhano_this_work.md",
+      "corpus": "ana_library",
+      "section": "markdown",
+      "source_or_repo_path": "LIB-014588_s_b_montanhano_this_work.md",
+      "sha256": "da203dcc595991530bacb158885dc9916233d5c4abe9f0508f7ab4c1722cf6f9",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.1464,
+      "retrieved_by_queries": [
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-NYc6ZxKBSDg9c3miChfK4B",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "LIB-001079_1701________________.md",
+      "corpus": "ana_library",
+      "section": "markdown",
+      "source_or_repo_path": "LIB-001079_1701________________.md",
+      "sha256": "3640824b158429e40c2a634e544b84063f9955f1015ac4b89efded99df0d3e79",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.1415,
+      "retrieved_by_queries": [
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": true,
+      "disposition": "PROMOTE_TO_SLICE_AND_AUDIT_SUBSCRIPT",
+      "rationale": "Caru (2,2,4) Cech cohomology false-positive counterexample; Section 4 subscript requires host support check."
+    },
+    {
+      "file_id": "file-JiJwgjvjbwLzwMQHK1zCi3",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "LIB-012549_www_cs_ox_ac________.md",
+      "corpus": "ana_library",
+      "section": "markdown",
+      "source_or_repo_path": "LIB-012549_www_cs_ox_ac________.md",
+      "sha256": "3a1ed3aabf48b488875906ef03ddd6cfa0234361cfe593ed735d5925987d05ac",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.14,
+      "retrieved_by_queries": [
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-WAZi4FhpUv7g3MvZ2bCopv",
+      "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+      "filename": "omega_codex__atlas_archive__atlas__archive__100_cognitive_warfare__0__ibility__docs__pre_integration_monograph_c3cad5011c.md",
+      "corpus": "omega_codex",
+      "section": "atlas_archive",
+      "source_or_repo_path": "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/docs/pre_integration_monograph.md",
+      "sha256": "f27d7a178b64484085f2ee4c46d8d1cb763c0accffc4f4858c4293cdc9048b29",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.1377,
+      "retrieved_by_queries": [
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-8CZsRo3axZfBE3DPB9ZRCa",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "LIB-015445_detecting_contextuality_s.md",
+      "corpus": "ana_library",
+      "section": "markdown",
+      "source_or_repo_path": "LIB-015445_detecting_contextuality_s.md",
+      "sha256": "f91079774061d563510ba17712f3b1551831af77b59712ba7ba1d34f2aa1a93e",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.1352,
+      "retrieved_by_queries": [
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-JcfnP7kErEwFudEi64m2ZQ",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "LIB-000620_detecting_contextual.md",
+      "corpus": "ana_library",
+      "section": "markdown",
+      "source_or_repo_path": "LIB-000620_detecting_contextual.md",
+      "sha256": "3eb5eb35e5f9bd38912a920083b1f15c1073882d523da65412c9548d83315c5d",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.1341,
+      "retrieved_by_queries": [
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-SxpJwdmcW1FNBpZdK8bhoq",
+      "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+      "filename": "omega_codex__lean4__WitnessedDifference__Z2Associator.lean.md",
+      "corpus": "omega_codex",
+      "section": "lean4",
+      "source_or_repo_path": "lean4/WitnessedDifference/Z2Associator.lean",
+      "sha256": "a4e26e9f387134ccd634067d93f7d6cba15925f29cdd835d9c3df363d2a7b108",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.1265,
+      "retrieved_by_queries": [
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-UqjTkud5aJc8mMc3uV1zjE",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "LIB-015123_r_duncan_and_c_heunen_eds.md",
+      "corpus": "ana_library",
+      "section": "markdown",
+      "source_or_repo_path": "LIB-015123_r_duncan_and_c_heunen_eds.md",
+      "sha256": "696ff345f6584761144b1a3267ee8f0ebc21ffdfac8cd24824d14278dd937d5b",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.1256,
+      "retrieved_by_queries": [
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-B7MCkKjkoF6Nu9DiEWuiRh",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "LIB-015162_saber_small_actions_big_e.md",
+      "corpus": "ana_library",
+      "section": "markdown",
+      "source_or_repo_path": "LIB-015162_saber_small_actions_big_e.md",
+      "sha256": "f89076bcb2552476f9eb664d8726847c0ab20f7e822af318cc51a1db39e45876",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.1214,
+      "retrieved_by_queries": [
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "CONTEXT_ONLY",
+      "rationale": "Retrieved neighbor in corpus search; not directly formalized in this bounded pilot slice."
+    },
+    {
+      "file_id": "file-J9CpPoXDbNdy4UKcMAymCc",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "LIB-001097_1807________________.md",
+      "corpus": "ana_library",
+      "section": "markdown",
+      "source_or_repo_path": "LIB-001097_1807________________.md",
+      "sha256": "cb939ca2baf271eb221c7a1330c84114f88a68ee1ddbd15a4a57b38b34507287",
+      "sha256_source": "vector_store_attribute_or_tsv",
+      "best_score": 0.1184,
+      "retrieved_by_queries": [
+        "ASTRA_FILE_SEARCH"
+      ],
+      "cited_by_astra": false,
+      "disposition": "PROMOTE_TO_SLICE_AND_AUDIT_SUBSCRIPT",
+      "rationale": "Caru (2,2,4) Cech cohomology false-positive counterexample; Section 4 subscript requires host support check."
+    }
+  ],
+  "search_passes": [
+    {
+      "label": "Q1_omega_codex",
+      "corpus": "omega_codex",
+      "query": "tfq_2520 OPS-LEAN-GAP delta0 no-signalling noncontextual fraction strong contextuality Z2 witness false negatives",
+      "wall_ns": 4664170700,
+      "hit_count": 10,
+      "hits": [
+        {
+          "rank": 1,
+          "file_id": "file-FFUV7XgKxaFNxLFyQBJpUb",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "omega_codex__atlas__archive__020_finite_obstruction_calculus__090_lggr_quantum_observer_presheaf__claim_ledger.md",
+          "corpus": "omega_codex",
+          "section": "atlas_archive",
+          "source_or_repo_path": "atlas/archive/020_finite_obstruction_calculus/090_lggr_quantum_observer_presheaf/claim_ledger.md",
+          "sha256": "da99779add73314574622d0db46ea4dfbc9b66c4938caf29ab98590033592ab4",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.8080805248326142,
+          "preview": "| computed | `noisy_pr_box_has_exact_noncontextual_fraction_two_lambda`; `tampered_receipts_are_rejected_by_replay` | on the tested points only; the closed form $2\\lambda$ for all $\\lambda\\le 1/2$ is not claimed | a tampered receipt that replays |\n| L035-B6 | Over the maximal cover, every matching family of the admissible assignment presheaf glues;"
+        },
+        {
+          "rank": 2,
+          "file_id": "file-FFUV7XgKxaFNxLFyQBJpUb",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "omega_codex__atlas__archive__020_finite_obstruction_calculus__090_lggr_quantum_observer_presheaf__claim_ledger.md",
+          "corpus": "omega_codex",
+          "section": "atlas_archive",
+          "source_or_repo_path": "atlas/archive/020_finite_obstruction_calculus/090_lggr_quantum_observer_presheaf/claim_ledger.md",
+          "sha256": "da99779add73314574622d0db46ea4dfbc9b66c4938caf29ab98590033592ab4",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.7977619471308497,
+          "preview": "| proved + computed + Lean-checked for pushforward of finitely supported \u2115-weighted measures (`push_id`, `push_comp`, `mass_push`, `weightAt_push`); not for rational weights or for the Rust types | note Lemma B2; `restriction_is_a_functor_and_the_pr_box_is_a_presheaf` | \u2014 | a chain $W\\subseteq V\\subseteq C$ with $\\rho^C_W\\ne\\rho^V_W\\rho^C_V$ |\n| L0"
+        },
+        {
+          "rank": 3,
+          "file_id": "file-Yac9JAj13EBdFA4k1uohe1",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "omega_codex__dag__derivations__36_foc035_observer_presheaf__tfq_2520_ops_lean_gap.md",
+          "corpus": "omega_codex",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/36_foc035_observer_presheaf/tfq_2520_ops_lean_gap.md",
+          "sha256": "b9fca224c2fdeb193045501173a7b6ad0c5d85ab104d3369c4f93b57a554297b",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.7949528985477077,
+          "preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/36_foc035_observer_presheaf/tfq_2520_ops_lean_gap.md` | **SHA-256:** `b9fca224c2fdeb193045501173a7b6ad0c5d85ab104d3369c4f93b57a554297b`\n\n# [TFQ-2520] What is not formalised in Lean\n\n**Stage:** `OBSERVER_PRESHEAF` | **Status:** `OPEN` | **Author"
+        },
+        {
+          "rank": 4,
+          "file_id": "file-AzrGvkGiXC3KAinQoRB5g5",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "omega_codex__atlas__archive__100_cognitive_warfare__020_contextual_prediction_and_self_certification__docs__precursor_monograph.md",
+          "corpus": "omega_codex",
+          "section": "atlas_archive",
+          "source_or_repo_path": "atlas/archive/100_cognitive_warfare/020_contextual_prediction_and_self_certification/docs/precursor_monograph.md",
+          "sha256": "ca49d82f9afc0dec2e9a8f3e0569295150218f269b61666e1e5d0296271faef1",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.7617612700070807,
+          "preview": "## 4. The four results\n\n### 4.1 Result I: exact dichotomy for context-free prediction\n\n**Theorem I (PROVED HERE; decided by the kernel with a replayable certificate).** Let $e$ be a no-signalling empirical model with rational entries on a finite cover. Exactly one of the following holds.\n\n1. A probability distribution $p$ on global assignments marg"
+        },
+        {
+          "rank": 5,
+          "file_id": "file-V47LH1C34ns7ZizLmtKP5g",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "omega_codex__atlas_archive__atlas__archive__020_finite_obstruction_c__iated__universal_epistemic_no_go_theorem_52cd06c5b1.md",
+          "corpus": "omega_codex",
+          "section": "atlas_archive",
+          "source_or_repo_path": "atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/docs/01_substantiated/universal_epistemic_no_go_theorem.md",
+          "sha256": "9c27ff3436b86f53c36f7f083e4fd8d01d614b3d4b2d20b1500f8a436734ed36",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.7515280760425954,
+          "preview": "**P4 (three roles).** A claim becomes admitted for authorization only through\na packet naming a proposer, an evaluator and an authorizer, whose authority\ndescends from an admitted root of trust external to the packet.\nDEFINITIONAL: `WDP-CH15-D01` and the authority packet of chapter 15. The\nseparation is a policy a jurisdiction adopts, which the cod"
+        },
+        {
+          "rank": 6,
+          "file_id": "file-RuFRCgPM5xSJwqBmrAAsDw",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "omega_codex__atlas__atlas_claim_ledger.md",
+          "corpus": "omega_codex",
+          "section": "atlas",
+          "source_or_repo_path": "atlas/atlas_claim_ledger.md",
+          "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.7500883292542789,
+          "preview": "Recovered claim (medium value): For an empirical model e on a finite scenario with maximal contexts, the noncontextual fraction NCF(e) = max 1^T b subject to M b <= e and b >= 0, where M is the incidence of deterministic global assignments into context cells. A receipt (b, beta) with b feasible, beta >= 0, M^T beta >= 1 and e.beta = 1^T b certifies"
+        },
+        {
+          "rank": 7,
+          "file_id": "file-FFUV7XgKxaFNxLFyQBJpUb",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "omega_codex__atlas__archive__020_finite_obstruction_calculus__090_lggr_quantum_observer_presheaf__claim_ledger.md",
+          "corpus": "omega_codex",
+          "section": "atlas_archive",
+          "source_or_repo_path": "atlas/archive/020_finite_obstruction_calculus/090_lggr_quantum_observer_presheaf/claim_ledger.md",
+          "sha256": "da99779add73314574622d0db46ea4dfbc9b66c4938caf29ab98590033592ab4",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.7347195675777943,
+          "preview": "| proved + computed | note Prop. B5; `cech_coboundary_squares_to_zero_and_signalling_is_detected`; `cech_quotient_defect_detects_a_cocycle_outside_the_coboundaries` (unit edge cochain on the Bell 4-cycle: $\\Phi_1=2$; coboundaries: $0$); `delta1_of_delta0_vanishes_on_a_nerve_with_a_triple_and_detects_a_non_cocycle` (cover $\\{\\{0,1\\},\\{0,2\\},\\{0,3\\}\\"
+        },
+        {
+          "rank": 8,
+          "file_id": "file-RuFRCgPM5xSJwqBmrAAsDw",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "omega_codex__atlas__atlas_claim_ledger.md",
+          "corpus": "omega_codex",
+          "section": "atlas",
+          "source_or_repo_path": "atlas/atlas_claim_ledger.md",
+          "sha256": "aa0ff39a5cf4f8acdc3af377058f253decac846b43630ca4686e58126d966683",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.7113928715193848,
+          "preview": "<a id=\"owe-3082\"></a>\n\n## OWE-3082 \u00b7 Given generators g_1..g_k in Q^E (deterministic global sections pushed to contexts) and a target e, the L1 \u2026\n\n**OWED** \u00b7 `OPEN_PROOF_OBLIGATION` \u00b7 Recovered claims awaiting registration\n\nRecovered claim (medium value): Given generators g_1..g_k in Q^E (deterministic global sections pushed to contexts) and a targ"
+        },
+        {
+          "rank": 9,
+          "file_id": "file-U8MQr49fzpGUTajUcatp53",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "omega_codex__dag__derivations__36_foc035_observer_presheaf__tfq_2510_ops_zero_cocycle_blind.md",
+          "corpus": "omega_codex",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/36_foc035_observer_presheaf/tfq_2510_ops_zero_cocycle_blind.md",
+          "sha256": "7ae703b3c78ff85b8ec2ee8f7b2e1b20381c2ae3eed6030e5866a1febd9f04f4",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.7075081180347431,
+          "preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/36_foc035_observer_presheaf/tfq_2510_ops_zero_cocycle_blind.md` | **SHA-256:** `7ae703b3c78ff85b8ec2ee8f7b2e1b20381c2ae3eed6030e5866a1febd9f04f4`\n\n# [TFQ-2510] The 0-cocycle test does not separate contextual models\n\n**Stage:** `OBSERVER_PRESHEA"
+        },
+        {
+          "rank": 10,
+          "file_id": "file-Yac9JAj13EBdFA4k1uohe1",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "omega_codex__dag__derivations__36_foc035_observer_presheaf__tfq_2520_ops_lean_gap.md",
+          "corpus": "omega_codex",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/36_foc035_observer_presheaf/tfq_2520_ops_lean_gap.md",
+          "sha256": "b9fca224c2fdeb193045501173a7b6ad0c5d85ab104d3369c4f93b57a554297b",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.7036631075989376,
+          "preview": "## Governing obligation\n\nMissing: Lean proofs of the unresolved global-section/NCF, strong-contextuality, Vorobev, no-signalling, rational-normalization and Rust-refinement items listed first in the statement. The separate four-variable parity obstruction and arithmetic product are already proved in ObserverPresheafLeanGap. The Lean file lean4/Lggr"
+        }
+      ]
+    },
+    {
+      "label": "Q2_tfqm",
+      "corpus": "tfqm",
+      "query": "OPS-LEAN-GAP OPS-CECH-COBOUNDARY OPS-Z2-WITNESS-FALSE-NEGATIVES maximal cover descent NoGlobalExtension",
+      "wall_ns": 1751963700,
+      "hit_count": 10,
+      "hits": [
+        {
+          "rank": 1,
+          "file_id": "file-RoUFBiNEJGXvXMzkcgJfHC",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "tfqm__dag__derivations__README.md",
+          "corpus": "tfqm",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/README.md",
+          "sha256": "4538f690f44c5341471eb7fdcb468e8f579ffc873a85f2d062543b5818bafb0b",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.8191731199229508,
+          "preview": "md) | Descent over the maximal cover never fails to glue | `PROVED_PROSE` | [TFQ-2504](./35_foc035_observer_presheaf/tfq_2504_ops_strong_contextuality_ncf_zero.md) | `OPS-MAXIMAL-COVER-DESCENT` |\n| [TFQ-2507](./35_foc035_observer_presheaf/tfq_2507_ops_arc_cover_nge_witness.md) | A noncontextual model that fails descent on an arc cover | `COMPUTATIO"
+        },
+        {
+          "rank": 2,
+          "file_id": "file-RoUFBiNEJGXvXMzkcgJfHC",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "tfqm__dag__derivations__README.md",
+          "corpus": "tfqm",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/README.md",
+          "sha256": "4538f690f44c5341471eb7fdcb468e8f579ffc873a85f2d062543b5818bafb0b",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.7863819121251275,
+          "preview": "md) | Parity cycles: holonomy and global sections (Lean) | `PROVED_LEAN` | [TFQ-1046](./21_implementation_core/tfq_1046_impl_lggr_finite_results_lean.md) | `OPS-PARITY-HOLONOMY-LEAN` |\n| [TFQ-2503](./35_foc035_observer_presheaf/tfq_2503_ops_ncf_lhv_equivalence.md) | Global section, convex hull and noncontextual fraction 1 | `PROVED_PROSE` | [TFQ-25"
+        },
+        {
+          "rank": 3,
+          "file_id": "file-KsXjiqQNq2tQKSmxgifyCL",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "tfqm__dag__derivations__master_derivation_ledger.md",
+          "corpus": "tfqm",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/master_derivation_ledger.md",
+          "sha256": "591366ece27814e38c1fd02bf0b9c6abf659d5e2ebe87d858d7f21ba39f4d481",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.7505330154567224,
+          "preview": "md) | Rust: `1` |\n| **`TFQ-2506`** | Descent over the maximal cover never fails to glue | `OBSERVER_PRESHEAF` | `PROVED_PROSE` | `TFQ-2504` | `OPS-MAXIMAL-COVER-DESCENT` (PROVED_PROSE) | - | [`TFQ-2506.md`](../../dag/derivations/35_foc035_observer_presheaf/tfq_2506_ops_maximal_cover_descent.md) | Declarative / Formal Spec |\n| **`TFQ-2507`** | A non"
+        },
+        {
+          "rank": 4,
+          "file_id": "file-4XCkZQiuBLmGcETyAujvGn",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "tfqm__dag__derivations__35_foc035_observer_presheaf__tfq_2508_ops_nge_not_contextuality.md",
+          "corpus": "tfqm",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/35_foc035_observer_presheaf/tfq_2508_ops_nge_not_contextuality.md",
+          "sha256": "19f384fd8a77b4800e9cf2cffed332a73b5d1440f829ced505c67da2f9131978",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.7489706492969012,
+          "preview": "> **Repository:** `theory_of_finite_quantum_mechanics` (`f80d98a507de34edfb3e77527ffd59ffc73ae73b`) | **Path:** `dag/derivations/35_foc035_observer_presheaf/tfq_2508_ops_nge_not_contextuality.md` | **SHA-256:** `19f384fd8a77b4800e9cf2cffed332a73b5d1440f829ced505c67da2f9131978`\n\n# [TFQ-2508] NoGlobalExtension alone is not evidence of contextuality\n\n"
+        },
+        {
+          "rank": 5,
+          "file_id": "file-KsXjiqQNq2tQKSmxgifyCL",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "tfqm__dag__derivations__master_derivation_ledger.md",
+          "corpus": "tfqm",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/master_derivation_ledger.md",
+          "sha256": "591366ece27814e38c1fd02bf0b9c6abf659d5e2ebe87d858d7f21ba39f4d481",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.7287431076512284,
+          "preview": "md`](../../dag/derivations/35_foc035_observer_presheaf/tfq_2502_ops_parity_holonomy_lean.md) | Lean: `2` |\n| **`TFQ-2503`** | Global section, convex hull and noncontextual fraction 1 | `OBSERVER_PRESHEAF` | `PROVED_PROSE` | `TFQ-2500` | `OPS-NCF-LHV-EQUIVALENCE` (PROVED_PROSE) | - | [`TFQ-2503.md`](../../dag/derivations/35_foc035_observer_presheaf/"
+        },
+        {
+          "rank": 6,
+          "file_id": "file-2gs28b1Pzs31WKhzT1DHkS",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "tfqm__dag__derivations__implementation__theory_of_finite_qm.md",
+          "corpus": "tfqm",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/implementation/theory_of_finite_qm.md",
+          "sha256": "6212d88e8b42f49df79e73a1fa9d533344d0c509503a22240b34d2dd6f187fec",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.7220713876859776,
+          "preview": "Existence witness. On the Bell scenario let e = (1/2)(delta_g1 + delta_g2) with g1 = (a, a', b, b') = (0,0,0,0) and g2 = (1,0,0,1). Then NCF(e) = 1 and G(e) has 2 elements. Over the arc cover {a, a', b}, {a', b, b'}, which omits the context {a, b'}, there are 4 matching families; 2 of them have exactly one gluing in S(M) and 2 have none. So a nonco"
+        },
+        {
+          "rank": 7,
+          "file_id": "file-2gs28b1Pzs31WKhzT1DHkS",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "tfqm__dag__derivations__implementation__theory_of_finite_qm.md",
+          "corpus": "tfqm",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/implementation/theory_of_finite_qm.md",
+          "sha256": "6212d88e8b42f49df79e73a1fa9d533344d0c509503a22240b34d2dd6f187fec",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.706086911174944,
+          "preview": "| `OPS-PUSHFORWARD-FUNCTOR-LEAN` (PROVED_LEAN) | - |\n| `TFQ-2502` | `OBSERVER_PRESHEAF` | `PROVED_LEAN` | `OPS-PARITY-HOLONOMY-LEAN` (PROVED_LEAN) | - |\n| `TFQ-2503` | `OBSERVER_PRESHEAF` | `PROVED_PROSE` | `OPS-NCF-LHV-EQUIVALENCE` (PROVED_PROSE) | - |\n| `TFQ-2504` | `OBSERVER_PRESHEAF` | `PROVED_PROSE` | `OPS-STRONG-CONTEXTUALITY-NCF-ZERO` (PROVE"
+        },
+        {
+          "rank": 8,
+          "file_id": "file-B6smuH8rXzhsrq6LdefWex",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "tfqm__dag__derivations__implementation__evidence__pages__stages__OBSERVER_PRESHEAF.md",
+          "corpus": "tfqm",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/implementation/evidence/pages/stages/OBSERVER_PRESHEAF.md",
+          "sha256": "fe2b6fe51fe2003f09a16a25aca25b305b790ec1a8a29a89797c707036cacb00",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.6748159069281668,
+          "preview": "Let S(U) be the set of assignments s on U whose restriction to every maximal context C inside U lies in the support of... | [foc035_observer_presheaf.py](../../../../../../dag/derivations/35_foc035_observer_presheaf/checks/foc035_observer_presheaf.py) | proved_prose_no_in_repo_document |\n| [OPS-ARC-COVER-NGE-WITNESS](../nodes/OPS-ARC-COVER-NGE-WITN"
+        },
+        {
+          "rank": 9,
+          "file_id": "file-2gs28b1Pzs31WKhzT1DHkS",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "tfqm__dag__derivations__implementation__theory_of_finite_qm.md",
+          "corpus": "tfqm",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/implementation/theory_of_finite_qm.md",
+          "sha256": "6212d88e8b42f49df79e73a1fa9d533344d0c509503a22240b34d2dd6f187fec",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.664017705947738,
+          "preview": "| `IMPORTED_ASSUMPTION` | `GTH-IMPORT-UNIVALENT-UNIVERSE` (IMPORTED_ASSUMPTION) | - |\n| `TFQ-2405` | `GENESIS_TO_HIGHER` | `IMPORTED_ASSUMPTION` | `GTH-IMPORT-INFTY-GROUPOID` (IMPORTED_ASSUMPTION) | - |\n| `TFQ-2406` | `GENESIS_TO_HIGHER` | `IMPORTED_ASSUMPTION` | `GTH-IMPORT-INFTY-1-CATEGORY` (IMPORTED_ASSUMPTION) | - |\n| `TFQ-2407` | `GENESIS_TO_H"
+        },
+        {
+          "rank": 10,
+          "file_id": "file-B6smuH8rXzhsrq6LdefWex",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "tfqm__dag__derivations__implementation__evidence__pages__stages__OBSERVER_PRESHEAF.md",
+          "corpus": "tfqm",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/implementation/evidence/pages/stages/OBSERVER_PRESHEAF.md",
+          "sha256": "fe2b6fe51fe2003f09a16a25aca25b305b790ec1a8a29a89797c707036cacb00",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.6547078175268433,
+          "preview": "Let N be the nerve of the maximal-context cover and take cochains valued in the presheaf U -\\> Q^E(U), with (delta0 alpha)... | [foc035_observer_presheaf.py](../../../../../../dag/derivations/35_foc035_observer_presheaf/checks/foc035_observer_presheaf.py) | proved_prose_no_in_repo_document |\n| [OPS-ZERO-COCYCLE-BLIND](../nodes/OPS-ZERO-COCYCLE-BLIN"
+        }
+      ]
+    },
+    {
+      "label": "Q3_literature",
+      "corpus": "literature",
+      "query": "Caru 1701.00656 strongly contextual cohomologically non-contextual (2,2,4) Bell scenario Table 1 Appendix A Abramsky Mansfield Barbosa",
+      "wall_ns": 6678753400,
+      "hit_count": 10,
+      "hits": [
+        {
+          "rank": 1,
+          "file_id": "file-RHFLrHkqwnBme9u3bw6CbQ",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "LIB-012524_thesis______________.md",
+          "corpus": "ana_library",
+          "section": "markdown",
+          "source_or_repo_path": "LIB-012524_thesis______________.md",
+          "sha256": "b32df0a3971a2369e63025009f1d6103e72f91e067063bdc561fce786b6e2d85",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.917516442155314,
+          "preview": "We extend the theory by general-\nising cohomology obstructions to higher cohomology groups. Such higher\nobstructions give rise to a re\ufb01nement of the notion of cohomological con-\ntextuality: di\ufb00erent \u2018levels\u2019 of contextuality are organised in a hierarchy\nof logical implications. Finally, we present an alternative description of\nthe \ufb01rst cohomology g"
+        },
+        {
+          "rank": 2,
+          "file_id": "file-AAJPihQZRqEV2bbhxLT2sn",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "LIB-001030_1111________________.md",
+          "corpus": "ana_library",
+          "section": "markdown",
+          "source_or_repo_path": "LIB-001030_1111________________.md",
+          "sha256": "175dda74190f5236a052ba5820bf58da9630016a3477aea052026ec5deb6b545",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.8025596840815359,
+          "preview": "Then a solution to the equations above would give a compatible family in F\ncontaining s, meaning that the cohomological obstruction vanishes. It has been machine-checked using\nmod-2 arithmetic that there is no solution to the system for any choice of starting section s.\n8\nLimitations and Further Directions\nThere are two immediate limitations to the"
+        },
+        {
+          "rank": 3,
+          "file_id": "file-TxfQu4fvqzMhg3XY4ZN5px",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "LIB-015717_bart_jacobs_peter_selinge.md",
+          "corpus": "ana_library",
+          "section": "markdown",
+          "source_or_repo_path": "LIB-015717_bart_jacobs_peter_selinge.md",
+          "sha256": "2f8df99fb78e184d9775ed3cd550dbc30383769e5c185cb23f015e06e409565a",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.7919358487953039,
+          "preview": "Then a solution to the equations above would give a compatible family in F\ncontaining s, meaning that the cohomological obstruction vanishes. It has been machine-checked using\nmod-2 arithmetic that there is no solution to the system for any choice of starting section s.\n8\nLimitations and Further Directions\nThere are two immediate limitations to the"
+        },
+        {
+          "rank": 4,
+          "file_id": "file-EQuUBvRDaMa9bFfxNt2u4j",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "LIB-014469_rstaroyalsocietypublishin.md",
+          "corpus": "ana_library",
+          "section": "markdown",
+          "source_or_repo_path": "LIB-014469_rstaroyalsocietypublishin.md",
+          "sha256": "c25e7ee249e6138d6d0349c17e4960fcfb2e129eb3fdc1063b0eacbf603909e4",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.7563629999375653,
+          "preview": "9. Budroni C, Morchio G. 2012 Bell Inequalities as Constraints on Unmeasurable Correlations.\nFound. Phys. 42 544.\n\n10. Abramsky S, Brandenburger A. 2011 The sheaf-theoretic structure of non-locality and\ncontextuality. New J. Phys. 13 113036.\n\n11. Fine A. 1982 Hidden Variables, Joint Probability, and the Bell Inequalities. Phys. Rev. Lett. 48\n291.\n\n"
+        },
+        {
+          "rank": 5,
+          "file_id": "file-5BsFixtnAKXSgPJkhsgtiP",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "LIB-001109_1903________________.md",
+          "corpus": "ana_library",
+          "section": "markdown",
+          "source_or_repo_path": "LIB-001109_1903________________.md",
+          "sha256": "5b22af65eef8e0daf6fdcc336c1483233014c270307df19f1a390d659a344032",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.7546637238512427,
+          "preview": "9. Budroni C, Morchio G. 2012 Bell Inequalities as Constraints on Unmeasurable Correlations.\nFound. Phys. 42 544.\n\n10. Abramsky S, Brandenburger A. 2011 The sheaf-theoretic structure of non-locality and\ncontextuality. New J. Phys. 13 113036.\n\n11. Fine A. 1982 Hidden Variables, Joint Probability, and the Bell Inequalities. Phys. Rev. Lett. 48\n291.\n\n"
+        },
+        {
+          "rank": 6,
+          "file_id": "file-MDReGrbdSFg7eHnTt9GMkf",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "LIB-014572_doi_104230_lipicsfscd2024.md",
+          "corpus": "ana_library",
+          "section": "markdown",
+          "source_or_repo_path": "LIB-014572_doi_104230_lipicsfscd2024.md",
+          "sha256": "e2a4ed41afd0fd782bae8ce38b3dba965d2023ee36fa517daa789ae8626be42d",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.7492195720323904,
+          "preview": "game for the scenario S, de\ufb01ned as\ns\u2217(\u03a6) :=\nX\n(f,g):S\u2192T,C\u2208N,A\u2282ET (C)\ns(f, g)\u03a6C,A \u00b7 (fC, g\u22121\nC (A))\n(2.74)\nwhere \u03a6C,A is the probability of Veri\ufb01er selecting the context C and accepting con-\ndition A, s(f, g) is the probability of the deterministic simulation (f, g) given by s,\nand fC \u2208MPn(S), gC : ES(fC) \u2192ET(C) are the maps de\ufb01ned by the determinis"
+        },
+        {
+          "rank": 7,
+          "file_id": "file-SFPAk6BNFnrxdnMsMVgSvc",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "LIB-001147_2212________________.md",
+          "corpus": "ana_library",
+          "section": "markdown",
+          "source_or_repo_path": "LIB-001147_2212________________.md",
+          "sha256": "d66fec481919daa4e56d87e1534b10b098d31659f9d5a11b98f8967dd157596f",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.7449538239543186,
+          "preview": "game for the scenario S, de\ufb01ned as\ns\u2217(\u03a6) :=\nX\n(f,g):S\u2192T,C\u2208N,A\u2282ET (C)\ns(f, g)\u03a6C,A \u00b7 (fC, g\u22121\nC (A))\n(2.74)\nwhere \u03a6C,A is the probability of Veri\ufb01er selecting the context C and accepting con-\ndition A, s(f, g) is the probability of the deterministic simulation (f, g) given by s,\nand fC \u2208MPn(S), gC : ES(fC) \u2192ET(C) are the maps de\ufb01ned by the determinis"
+        },
+        {
+          "rank": 8,
+          "file_id": "file-RTMAbM4HSEG9J7s2adTQqM",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "LIB-014460_contextuality_as_a_resour.md",
+          "corpus": "ana_library",
+          "section": "markdown",
+          "source_or_repo_path": "LIB-014460_contextuality_as_a_resour.md",
+          "sha256": "5c18afe7dc39db8607d15ed58a4188df3e0a985f2e6e9a43efe44abd0bc6b6af",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.7379816099309551,
+          "preview": "Rev. A 84 062107\n[24] Zhou D L, Zeng B, Xu Z and Sun C P 2003 Quantum computation based on d-level cluster state Phys. Rev. A 68 062303\n[25] Abramsky S and Brandenburger A 2011 The sheaf-theoretic structure of non-locality and contextuality New J. Phys. 13 113036\n[26] Abramsky S, Barbosa R S, Car\u00f9 G and Perdrix S 2017 A complete characterization of"
+        },
+        {
+          "rank": 9,
+          "file_id": "file-FezSubmTtNmsvEmHE92Y3U",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "LIB-000225_contextuality_at_the.md",
+          "corpus": "preexisting_literature",
+          "section": "markdown",
+          "source_or_repo_path": "LIB-000225_contextuality_at_the.md",
+          "sha256": "3ea2c3f25fd56987cd17044213d7b4f951a69f76e76db0cf1462039f7e5f2d2e",
+          "sha256_source": "local_ana_library_sha256",
+          "score": 0.7369508385980265,
+          "preview": "A\nminimal counter-example is provided at the propositional level by the following \u201ctriangle\u201d:\nT1 = {x1 \u2194\u00acx2}, T2 = {x2 \u2194\u00acx3}, T3 = {x3 \u2194\u00acx1}.\nThis example is well-known in the quantum contextuality literature as the Specker tri-\nangle [Liang et al., 2011]. Although not quantum realizable, it serves as a basic template\nfor more complex examples whic"
+        },
+        {
+          "rank": 10,
+          "file_id": "file-YBCECJc3nsy7ibTGkiYrnm",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "LIB-021262_arxivquant_ph0608035v2_7.md",
+          "corpus": "ana_library",
+          "section": "08_general_foundations",
+          "source_or_repo_path": "08_general_foundations/LIB-021262_arxivquant_ph0608035v2_7.md",
+          "sha256": "c8ee554195a9ab477dc8e4676d40db189e7f3e54d888ebb12b76edd72026e6d1",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.7328177036536422,
+          "preview": "teleporting a state of type A with\nthe creation of classical data as a bi-product, while the other morphisms\nrespectively are: (i) creation of a Bell-state \u03b7A; (ii) a demolition Bell-\nbase measurement DeMeasBell; (iii) copying of classical data using \u03b4;\n(iv) unitary correction using the X-adjoint to U. The above depicted\ngraphical proof can be conv"
+        }
+      ]
+    }
+  ],
+  "astra_file_search_calls": [
+    {
+      "call_index": 0,
+      "output_index": 0,
+      "id": "fs_0abd5238037525eb006aff698cb57c87d2bc0803b27d43d832",
+      "status": "completed",
+      "queries": [
+        "From Caru (2017, arXiv:1701.00656v1, LIB-001079_1701________________.md), what is the explicit (2,2,4) possibility table in Appendix A Table 1 and does Section 4's printed Z-path lie in its support?",
+        "tfq_2513 OPS-Z2-WITNESS-FALSE-NEGATIVES exact witness Lean Rust TFQ-2520 natural weights gap"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-2gs28b1Pzs31WKhzT1DHkS",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "tfqm__dag__derivations__implementation__theory_of_finite_qm.md",
+          "corpus": "tfqm",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/implementation/theory_of_finite_qm.md",
+          "sha256": "6212d88e8b42f49df79e73a1fa9d533344d0c509503a22240b34d2dd6f187fec",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.6366,
+          "preview": "| - |\n| `TFQ-2510` | `OBSERVER_PRESHEAF` | `PROVED_PROSE` | `OPS-ZERO-COCYCLE-BLIND` (PROVED_PROSE) | - |\n| `TFQ-2511` | `OBSERVER_PRESHEAF` | `COMPUTATIONAL_CONTROL` | `OPS-PARITY-CYCLE-DESCENT-NCF` (COMPUTATIONALLY_CHECKED) | - |\n| `TFQ-2512` | `OBSERVER_PRESHEAF` | `IMPORTED_ASSUMPTION` | `OPS-NO"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-2gs28b1Pzs31WKhzT1DHkS",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "tfqm__dag__derivations__implementation__theory_of_finite_qm.md",
+          "corpus": "tfqm",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/implementation/theory_of_finite_qm.md",
+          "sha256": "6212d88e8b42f49df79e73a1fa9d533344d0c509503a22240b34d2dd6f187fec",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.5227,
+          "preview": "| `OPS-PUSHFORWARD-FUNCTOR-LEAN` (PROVED_LEAN) | - |\n| `TFQ-2502` | `OBSERVER_PRESHEAF` | `PROVED_LEAN` | `OPS-PARITY-HOLONOMY-LEAN` (PROVED_LEAN) | - |\n| `TFQ-2503` | `OBSERVER_PRESHEAF` | `PROVED_PROSE` | `OPS-NCF-LHV-EQUIVALENCE` (PROVED_PROSE) | - |\n| `TFQ-2504` | `OBSERVER_PRESHEAF` | `PROVED_P"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-Yac9JAj13EBdFA4k1uohe1",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "omega_codex__dag__derivations__36_foc035_observer_presheaf__tfq_2520_ops_lean_gap.md",
+          "corpus": "omega_codex",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/36_foc035_observer_presheaf/tfq_2520_ops_lean_gap.md",
+          "sha256": "b9fca224c2fdeb193045501173a7b6ad0c5d85ab104d3369c4f93b57a554297b",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.5126,
+          "preview": "> **Repository:** `omega_codex` (`591be97e7832fdd69ca10eff9d95fe0559487361`) | **Path:** `dag/derivations/36_foc035_observer_presheaf/tfq_2520_ops_lean_gap.md` | **SHA-256:** `b9fca224c2fdeb193045501173a7b6ad0c5d85ab104d3369c4f93b57a554297b`\n\n# [TFQ-2520] What is not formalised in Lean\n\n**Stage:** `"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-KsXjiqQNq2tQKSmxgifyCL",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "tfqm__dag__derivations__master_derivation_ledger.md",
+          "corpus": "tfqm",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/master_derivation_ledger.md",
+          "sha256": "591366ece27814e38c1fd02bf0b9c6abf659d5e2ebe87d858d7f21ba39f4d481",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.4838,
+          "preview": "md`](../../dag/derivations/35_foc035_observer_presheaf/tfq_2509_ops_cech_coboundary.md) | Declarative / Formal Spec |\n| **`TFQ-2510`** | The 0-cocycle test does not separate contextual models | `OBSERVER_PRESHEAF` | `PROVED_PROSE` | `TFQ-2509` | `OPS-ZERO-COCYCLE-BLIND` (PROVED_PROSE) | - | [`TFQ-25"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-2gs28b1Pzs31WKhzT1DHkS",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "tfqm__dag__derivations__implementation__theory_of_finite_qm.md",
+          "corpus": "tfqm",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/implementation/theory_of_finite_qm.md",
+          "sha256": "6212d88e8b42f49df79e73a1fa9d533344d0c509503a22240b34d2dd6f187fec",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.477,
+          "preview": "For n = 3, 4, 5 and every one of the 2^n parity-target vectors t on the n-cycle of binary measurements (contexts {m_i, m_(i+1 mod n)}, each distribution uniform on the two pairs with x_i xor x_(i+1) = t_i), let h be the exclusive or of the t_i. Then |G| is 2 if h = 0 and 0 if h = 1; the arc cover {m"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-RoUFBiNEJGXvXMzkcgJfHC",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "tfqm__dag__derivations__README.md",
+          "corpus": "tfqm",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/README.md",
+          "sha256": "4538f690f44c5341471eb7fdcb468e8f579ffc873a85f2d062543b5818bafb0b",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.4706,
+          "preview": "md) | Descent over the maximal cover never fails to glue | `PROVED_PROSE` | [TFQ-2504](./35_foc035_observer_presheaf/tfq_2504_ops_strong_contextuality_ncf_zero.md) | `OPS-MAXIMAL-COVER-DESCENT` |\n| [TFQ-2507](./35_foc035_observer_presheaf/tfq_2507_ops_arc_cover_nge_witness.md) | A noncontextual mode"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-2gs28b1Pzs31WKhzT1DHkS",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "tfqm__dag__derivations__implementation__theory_of_finite_qm.md",
+          "corpus": "tfqm",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/implementation/theory_of_finite_qm.md",
+          "sha256": "6212d88e8b42f49df79e73a1fa9d533344d0c509503a22240b34d2dd6f187fec",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.4684,
+          "preview": "Obligation: The equivalence is cited, not derived here. The instance covers one no-signalling model and says nothing about the converse direction or about other models.\n\n### TFQ-2513 The Z2 holonomy witness can be silent where the LP is not\n\n- UUID: `db0acf7e-6b5e-5331-b435-235bf0d0e45e`\n- Parent: `"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-N71bVfsRJedytZ4ozN92qB",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "tfqm__dag__derivations__overclaim__reviews__2026-10-22_foc035-observer-presheaf.md",
+          "corpus": "tfqm",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/overclaim/reviews/2026-10-22_foc035-observer-presheaf.md",
+          "sha256": "ec2c98a4916ba3db90ab50c36b7bb83ece9eed2a7075c86d37fd978007b7c2e8",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.4539,
+          "preview": "No replay receipt: Lean not rebuilt. |\n| OPS-PARITY-HOLONOMY-LEAN | `section_exists_iff_holonomy_zero` (`:83`), `no_joint_measure_when_holonomy_one` (`:141`) | NARROWED, kept | Statement is the two Lean types. Arc-cover, NCF and nerve clauses are said to be outside. No replay receipt: Lean not rebui"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-KsXjiqQNq2tQKSmxgifyCL",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "tfqm__dag__derivations__master_derivation_ledger.md",
+          "corpus": "tfqm",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/master_derivation_ledger.md",
+          "sha256": "591366ece27814e38c1fd02bf0b9c6abf659d5e2ebe87d858d7f21ba39f4d481",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.4536,
+          "preview": "md`](../../dag/derivations/35_foc035_observer_presheaf/tfq_2512_ops_no_signalling_signed_section.md) | Declarative / Formal Spec |\n| **`TFQ-2513`** | The Z2 holonomy witness can be silent where the LP is not | `OBSERVER_PRESHEAF` | `IMPORTED_ASSUMPTION` | `TFQ-2511` | `OPS-Z2-WITNESS-FALSE-NEGATIVES"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-NfNRJfmULz2VbyEASqRLk2",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "tfqm__dag__derivations__implementation__evidence__pages__nodes__OPS-PARITY-CYCLE-DESCENT-NCF.md",
+          "corpus": "tfqm",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/implementation/evidence/pages/nodes/OPS-PARITY-CYCLE-DESCENT-NCF.md",
+          "sha256": "32cf3550b44399d009a50e11f0523ec69d3ddec4530dc1606e98017cdd921b88",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.4503,
+          "preview": "### Python: `dag/derivations/implementation/tests/test_foc035_observer_presheaf.py`\n\n- file: [dag/derivations/implementation/tests/test_foc035_observer_presheaf.py](../../../../../../dag/derivations/implementation/tests/test_foc035_observer_presheaf.py)\n- sha256 (`bytes`): `9f06a6398d26543378b1b0ebd"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-7aBmPViootgzWJKyXrWDeo",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "tfqm__dag__derivations__35_foc035_observer_presheaf__tfq_2513_ops_z2_witness_false_negatives.md",
+          "corpus": "tfqm",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/35_foc035_observer_presheaf/tfq_2513_ops_z2_witness_false_negatives.md",
+          "sha256": "9a65df05ba455b85a83377cb49e4107dd09d4551271d7863639798f5676d5dc3",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.4461,
+          "preview": "## Statement\n\nAssumed from Abramsky, Mansfield and Barbosa (EPTCS 95 (2012) 1-14, arXiv:1111.3620), as the note cites it: the Z2 holonomy witness of parity constraints can be silent where the linear-programming witness is not, that is, it has false negatives on other families of scenarios. The note "
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-6suBiAAZ6NoQg62u6HLjJp",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "omega_codex__dag__derivations__36_foc035_observer_presheaf__tfq_2513_ops_z2_witness_false_negatives.md",
+          "corpus": "omega_codex",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/36_foc035_observer_presheaf/tfq_2513_ops_z2_witness_false_negatives.md",
+          "sha256": "9a65df05ba455b85a83377cb49e4107dd09d4551271d7863639798f5676d5dc3",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.4444,
+          "preview": "## Statement\n\nAssumed from Abramsky, Mansfield and Barbosa (EPTCS 95 (2012) 1-14, arXiv:1111.3620), as the note cites it: the Z2 holonomy witness of parity constraints can be silent where the linear-programming witness is not, that is, it has false negatives on other families of scenarios. The note "
+        }
+      ]
+    },
+    {
+      "call_index": 1,
+      "output_index": 1,
+      "id": "fs_0abd5238037525eb006aff6993b29c87d284970fb7dd824fd7",
+      "status": "completed",
+      "queries": [
+        "\"LIB-001079_1701________________.md\" \"Table 1\" (3,3) (3,2) (2,3) a1 b1",
+        "\"LIB-001079_1701________________.md\" Z-path s0 false positive (0,0) a2 b2"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-YMAHz1grMPh3yGw58Gy4Yr",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "omega_codex__dag_derivations__dag__derivations__integration__recovered__m_mechanics__DerivationDagQMClosure.lean_8498b74281.md",
+          "corpus": "omega_codex",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/integration/recovered_sources/external_sources/anomalon/lean4/quantum_mechanics/DerivationDagQMClosure.lean",
+          "sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.2108,
+          "preview": "/-! ## Section 12: Tranche 8 \u2014 Tensor Cone Bracketing, Z[i] Non-Field & Rational Rotation Powers, Conductor-5 Embedding Sign Flip, and 6-Import Drop-One Census (64 Total Theorems) -/\n\n/-- `FQ-GAP-TENSOR-UNIQUENESS`:\n    1. Dimension separation between direct sum (`2 + 3 = 5`) and Kronecker tensor pr"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-LAk8bWEQAKT7GMNu8epwnX",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "tfqm__dag__derivations__implementation__evidence__pages__nodes__PGW-WDP-BRIDGE-O02-OBSERVER-REPAIR.md",
+          "corpus": "tfqm",
+          "section": "dag_derivations",
+          "source_or_repo_path": "dag/derivations/implementation/evidence/pages/nodes/PGW-WDP-BRIDGE-O02-OBSERVER-REPAIR.md",
+          "sha256": "d59d9b9d7b460d4ccdabd638dc8267eaa9dcb4aafc2972e00129a37478f93494",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.192,
+          "preview": "### Lean: `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12Rep.lean`\n\n- file: `atlas/finite_obstruction_calculus/witnessed_difference_programme/lean4/WitnessedDifference/WdpBatch12Rep.lean`\n- resolution: `external_unresolved` (a path outside this "
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-5LXjSBktrPW3LSNMerdBp3",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "tfqm__atlas__archive__papers__core__fsp__the_problem_of_the_fermion_sign_change_log.md",
+          "corpus": "tfqm",
+          "section": "atlas_archive",
+          "source_or_repo_path": "atlas/archive/papers/core/fsp/the_problem_of_the_fermion_sign_change_log.md",
+          "sha256": "4017baf6c28fbff406ecf8df8f9081ca9434fccec14a6b056f9d6a5f2f08a599",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.1583,
+          "preview": "- Formulated the three-regime partition and projection boundaries:\n    1. *Leaf-Decoupled Neutral Planons*: Bound dipoles $(f\\bar{f})$ inside a single leaf preserve leaf charge neutrality ($Q_{\\text{leaf}} = 0$) and admit exact leaf-preserving involution $\\Xi_{\\text{fol}}$, yielding $\\Phi_1 = 0.0, \\"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-AThG2MpDGYjMcSKtqcJF5Z",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "omega_codex__lean4__WitnessedDifference__ClassicalZeroClassRetract.lean.md",
+          "corpus": "omega_codex",
+          "section": "lean4",
+          "source_or_repo_path": "lean4/WitnessedDifference/ClassicalZeroClassRetract.lean",
+          "sha256": "a283869ac03dabeec569128e93ebf1f43e06064552cecf017ebb898efab7afe4",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.1497,
+          "preview": "hk\u27e9 with\n          | false => exact ih\n          | true =>\n              dsimp only [cond]\n              have hd1 : sys.d0Mod2 (fun i => truncVars k x i ^^ basisVar \u27e8k, hk\u27e9 i) =\n                  (fun j => sys.d0Mod2 (truncVars k x) j ^^ sys.d0Mod2 (basisVar \u27e8k, hk\u27e9) j) :=\n                funext (sy"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-TWtGnHp9z479uiCp1e3am7",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "LIB-015403_towards_a_cohomological_i.md",
+          "corpus": "ana_library",
+          "section": "markdown",
+          "source_or_repo_path": "LIB-015403_towards_a_cohomological_i.md",
+          "sha256": "72024764bba166a52db4695739caca3bb0c060dc3e1815585b409e4cadf8c083",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.1474,
+          "preview": "Let S be an empirical model. Given a section s0 of S, we have\nCLC(S, s0) \u21d2LC(S, s0). Moreover, CSC (S) \u21d2SC (S).\nNote that cohomology only provides a su\ufb03cient condition for contextuality,\nwhich is not necessary in general. False positives do exist, as we shall see in\ndetail in the following section. "
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-NYc6ZxKBSDg9c3miChfK4B",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "LIB-001079_1701________________.md",
+          "corpus": "ana_library",
+          "section": "markdown",
+          "source_or_repo_path": "LIB-001079_1701________________.md",
+          "sha256": "3640824b158429e40c2a634e544b84063f9955f1015ac4b89efded99df0d3e79",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.1415,
+          "preview": "Thus,\nit is possible to obtain closed paths like the one in blue on the right-hand side of Figure 3, which is\nexplicitly de\ufb01ned by\n{s,(a2,b1) 7\u2192(1,0),(a2,b2) 7\u2192(1,0),[(a1,b2) 7\u2192(1,0)]\u2212[(a1,b2) 7\u2192(1,1)]+[(a1,b2) 7\u2192(0,1)]},\nand represents a compatible family for F. The existence of such a closed path "
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-RHFLrHkqwnBme9u3bw6CbQ",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "LIB-012524_thesis______________.md",
+          "corpus": "ana_library",
+          "section": "markdown",
+          "source_or_repo_path": "LIB-012524_thesis______________.md",
+          "sha256": "b32df0a3971a2369e63025009f1d6103e72f91e067063bdc561fce786b6e2d85",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.1323,
+          "preview": "Consider the model S described\nin Table III.4. This model is de\ufb01ned on a (2, 2, 4) Bell-type scenario, which is extremely\nTable III.4. A possibilistic model on a (2, 2, 4) scenario. This model is\na counterexample to Conjecture III.1.\nA\nB\n00\n01\n10\n02\n20\n03\n30\n11\n12\n21\n13\n31\n22\n23\n32\n33\na1\nb1\n1\n0\n0\n0\n"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-SxpJwdmcW1FNBpZdK8bhoq",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "omega_codex__lean4__WitnessedDifference__Z2Associator.lean.md",
+          "corpus": "omega_codex",
+          "section": "lean4",
+          "source_or_repo_path": "lean4/WitnessedDifference/Z2Associator.lean",
+          "sha256": "a4e26e9f387134ccd634067d93f7d6cba15925f29cdd835d9c3df363d2a7b108",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.1265,
+          "preview": "/-! ### Structure: coboundaries, the invariant, and the two classes -/\n\ntheorem cob_coherent_vals (p q r s : Bool) : Coherent (cob (ofVals p q r s)) := by\n  unfold Coherent; revert p q r s; decide\n\n/-- Every coboundary is coherent (`d \u2218 d = 0` on Z/2 cochains), for every two-table. -/\ntheorem cob_co"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-NYc6ZxKBSDg9c3miChfK4B",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "LIB-001079_1701________________.md",
+          "corpus": "ana_library",
+          "section": "markdown",
+          "source_or_repo_path": "LIB-001079_1701________________.md",
+          "sha256": "3640824b158429e40c2a634e544b84063f9955f1015ac4b89efded99df0d3e79",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.1259,
+          "preview": "3. Every family {sC \u2208S (C)}C\u2208M which is compatible (i.e. such that sC |C\u2229C\u2032= sC\u2032 |C\u2229C\u2032 for all\nC,C\u2032 \u2208M ) induces a global section in S (X). Note that this global section is unique since S is a\nsubpresheaf of the sheaf E .\nThese conditions state that S is completely determined by its values S (C) at "
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-NYc6ZxKBSDg9c3miChfK4B",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "LIB-001079_1701________________.md",
+          "corpus": "ana_library",
+          "section": "markdown",
+          "source_or_repo_path": "LIB-001079_1701________________.md",
+          "sha256": "3640824b158429e40c2a634e544b84063f9955f1015ac4b89efded99df0d3e79",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.1219,
+          "preview": "Due to these limitations, the following conjecture was made:\nConjecture 4.1 (Conjecture 8.1 of [5]). Under suitable assumptions of symmetry and connectedness of\nthe cover, the cohomology obstruction is a complete invariant for strong contextuality.\nIn Figure 4, we introduce a counterexample to this "
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-J9CpPoXDbNdy4UKcMAymCc",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "LIB-001097_1807________________.md",
+          "corpus": "ana_library",
+          "section": "markdown",
+          "source_or_repo_path": "LIB-001097_1807________________.md",
+          "sha256": "cb939ca2baf271eb221c7a1330c84114f88a68ee1ddbd15a4a57b38b34507287",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.1184,
+          "preview": "<!-- Page 8 -->\nwhich is higlighted in blue in the bundle diagram of Figure 2.5\nThis means\n1\n0\n1\n0\n0\n1\na1\na2\nb1\nb2\n0\n1\na1\nb1\na2\nb2\na1\nFigure 2: A cohomology false positive for the Hardy model.\nthat the obstruction \u03b3(s) vanishes, and cohomology is unable to detect the\ncontextuality of the Hardy model"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-RHFLrHkqwnBme9u3bw6CbQ",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "LIB-012524_thesis______________.md",
+          "corpus": "ana_library",
+          "section": "markdown",
+          "source_or_repo_path": "LIB-012524_thesis______________.md",
+          "sha256": "b32df0a3971a2369e63025009f1d6103e72f91e067063bdc561fce786b6e2d85",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.1167,
+          "preview": "<!-- Page 24 -->\n12\nII. BACKGROUND: THE SHEAF THEORETIC STRUCTURE OF CONTEXTUALITY\nIt is often convenient to present an empirical model as a probability table, such as\nTable II.1. Each row of the table represents a context, while each column corresponds\nto a joint outcome. The entries of the table a"
+        }
+      ]
+    },
+    {
+      "call_index": 2,
+      "output_index": 2,
+      "id": "fs_0abd5238037525eb006aff6999d93887d2b82e3e17421a89b2",
+      "status": "completed",
+      "queries": [
+        "\"Table 1\" \"On the Cohomology of Contextuality\" \"00\" \"01\" \"10\" \"02\" \"20\" \"03\" \"30\" A strongly contextual model appendix A Car\u00f9"
+      ],
+      "result_count": 12,
+      "results": [
+        {
+          "result_index": 0,
+          "file_id": "file-PAA2iquuaQrdj3z5xsJXiP",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "omega_codex__atlas_archive__atlas__archive__100_cognitive_warfare__1__icial_coboundary_defect_claude-fable-5-1_cfc6555573.md",
+          "corpus": "omega_codex",
+          "section": "atlas_archive",
+          "source_or_repo_path": "atlas/archive/100_cognitive_warfare/180_research/source_repo_support/quantum_relational_rsi/outputs/20261017_004952_round_3_round_3_contextuality_simplicial_coboundary_defect_claude-fable-5-1.md",
+          "sha256": "6e46c678e134109f6815a169ecbfb5fab97c024ef36c60b32c43eaf37b21ef31",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.1594,
+          "preview": "Write $H^1_{\\mathrm{par}}=\\operatorname{coker}d$.\r\n\r\n`OVERLAP_GLUING_REFUSAL` is the terminal assigned when a promotion requires a glued global section and the relevant defect is nonzero.\r\n\r\n### 1.4 Theorem Q.3 (Contextuality as Coboundary Defect \u2014 corrected form)\r\n\r\n**Theorem Q.3.**\r\n(a) *Cabello 1"
+        },
+        {
+          "result_index": 1,
+          "file_id": "file-UTYoo4ovnZF8xz8sei2rRU",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "omega_codex__atlas__archive__040_lggr__papers__020_lggr_ii_organizational_gluing__lggr_ii_organizational_gluing.md",
+          "corpus": "omega_codex",
+          "section": "atlas_archive",
+          "source_or_repo_path": "atlas/archive/040_lggr/papers/020_lggr_ii_organizational_gluing/lggr_ii_organizational_gluing.md",
+          "sha256": "6456511a833d665dd6b33fa775400f3cb321301f51cd0bb693b0ba4b7de9f476",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.1483,
+          "preview": "## 2. Exact finite results\n\n### 2.1 Local green and global red\n\n**Proposition 1.** For Boolean \\(E_G\\) and \\(L\\),\n\n\\[\n\\Delta_E=-1 \\quad\\Longleftrightarrow\\quad E_G=0\\ \\text{and}\\ L=1.\n\\]\n\n**Proof.** There are four Boolean pairs. Direct evaluation gives defects\n\\(0,1,-1,0\\) for \\((E_G,L)=(0,0),(1,0),"
+        },
+        {
+          "result_index": 2,
+          "file_id": "file-A1zmH7pRHZKMah4ZBp9CPd",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "LIB-001047_1402________________.md",
+          "corpus": "ana_library",
+          "section": "markdown",
+          "source_or_repo_path": "LIB-001047_1402________________.md",
+          "sha256": "a866ed882840d34250a3ebd76feddf38d631c6b5b9ec6b94ba83a7ec652ccbce",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.1466,
+          "preview": "Combining this with corollary 4.6 gives the following.\nCorollary 5.2. For any Kochen-Specker model e, the Bell model e\u2032Bell is well-de\ufb01ned, and is strongly\nnon-local if and only if e is strongly contextual.\nIt was shown in [26] that symmetric Kochen-Specker models are contextual if and only if they\n"
+        },
+        {
+          "result_index": 3,
+          "file_id": "file-PAA2iquuaQrdj3z5xsJXiP",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "omega_codex__atlas_archive__atlas__archive__100_cognitive_warfare__1__icial_coboundary_defect_claude-fable-5-1_cfc6555573.md",
+          "corpus": "omega_codex",
+          "section": "atlas_archive",
+          "source_or_repo_path": "atlas/archive/100_cognitive_warfare/180_research/source_repo_support/quantum_relational_rsi/outputs/20261017_004952_round_3_round_3_contextuality_simplicial_coboundary_defect_claude-fable-5-1.md",
+          "sha256": "6e46c678e134109f6815a169ecbfb5fab97c024ef36c60b32c43eaf37b21ef31",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.1465,
+          "preview": "$\\Phi_{\\mathrm{glue}}(e)=0$ iff some family of support sections glues to a global $g\\in O^X$, i.e. iff $e$ is *not* strongly contextual.\r\n\r\n**Definition 1.2 (Contextual fraction, Abramsky\u2013Barbosa\u2013Mansfield).** $\\mathrm{NCF}(e)=\\max\\{\\lambda\\in[0,1]: e=\\lambda e^{\\mathrm{NC}}+(1-\\lambda)e'\\}$ with $e"
+        },
+        {
+          "result_index": 4,
+          "file_id": "file-2iifjJBtZp7Tn6JzhT9qGY",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "LIB-014588_s_b_montanhano_this_work.md",
+          "corpus": "ana_library",
+          "section": "markdown",
+          "source_or_repo_path": "LIB-014588_s_b_montanhano_this_work.md",
+          "sha256": "da203dcc595991530bacb158885dc9916233d5c4abe9f0508f7ab4c1722cf6f9",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.1464,
+          "preview": "11Categorically, we can construct a natural transformation between the functors DR and FS. With the forgetful map, one can\nshow that usually there isn\u2019t natural equivalence between them, and this allows the violations.\n\n<!-- Page 9 -->\nS. B. Montanhano\n9\na\nb\nc\nd\n1\n0\nFigure 1: Bundle diagram of the B"
+        },
+        {
+          "result_index": 5,
+          "file_id": "file-JiJwgjvjbwLzwMQHK1zCi3",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "LIB-012549_www_cs_ox_ac________.md",
+          "corpus": "ana_library",
+          "section": "markdown",
+          "source_or_repo_path": "LIB-012549_www_cs_ox_ac________.md",
+          "sha256": "3a1ed3aabf48b488875906ef03ddd6cfa0234361cfe593ed735d5925987d05ac",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.14,
+          "preview": "Proof. The \ufb01rst implication has been proved in Proposition 3.4.3. Now, sup-\npose \u03b3C is injective for every context C. This means that ker(\u03b3C) = 0 for\nall contexts C P M. In other words, every nonzero local section of F has a\nnonzero cohomological obstruction. This is equivalent to the cohomological\n"
+        },
+        {
+          "result_index": 6,
+          "file_id": "file-WAZi4FhpUv7g3MvZ2bCopv",
+          "store_id": "vs_6aff20e304608191aae6483eab1d590b",
+          "filename": "omega_codex__atlas_archive__atlas__archive__100_cognitive_warfare__0__ibility__docs__pre_integration_monograph_c3cad5011c.md",
+          "corpus": "omega_codex",
+          "section": "atlas_archive",
+          "source_or_repo_path": "atlas/archive/100_cognitive_warfare/010_relational_reasoning_and_rsi_impossibility/docs/pre_integration_monograph.md",
+          "sha256": "f27d7a178b64484085f2ee4c46d8d1cb763c0accffc4f4858c4293cdc9048b29",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.1377,
+          "preview": "$\\Phi_{\\mathrm{glue}} > 0$ is strong contextuality (no global section of the support); $\\Phi_w > 0$ with $\\Phi_{\\mathrm{glue}} = 0$ is probabilistic contextuality (Abramsky\u2013Brandenburger 2011, ref. 15; the contextual fraction of Abramsky\u2013Barbosa\u2013Mansfield 2017, ref. 16, is $\\mathrm{CF}(e) = \\Phi_w(e"
+        },
+        {
+          "result_index": 7,
+          "file_id": "file-8CZsRo3axZfBE3DPB9ZRCa",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "LIB-015445_detecting_contextuality_s.md",
+          "corpus": "ana_library",
+          "section": "markdown",
+          "source_or_repo_path": "LIB-015445_detecting_contextuality_s.md",
+          "sha256": "f91079774061d563510ba17712f3b1551831af77b59712ba7ba1d34f2aa1a93e",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.1352,
+          "preview": "Proof. The \ufb01rst implication has been proved in Proposition 3.4.3. Now, sup-\npose \u03b3C is injective for every context C. This means that ker(\u03b3C) = 0 for\nall contexts C P M. In other words, every nonzero local section of F has a\nnonzero cohomological obstruction. This is equivalent to the cohomological\n"
+        },
+        {
+          "result_index": 8,
+          "file_id": "file-JcfnP7kErEwFudEi64m2ZQ",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "LIB-000620_detecting_contextual.md",
+          "corpus": "ana_library",
+          "section": "markdown",
+          "source_or_repo_path": "LIB-000620_detecting_contextual.md",
+          "sha256": "3eb5eb35e5f9bd38912a920083b1f15c1073882d523da65412c9548d83315c5d",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.1341,
+          "preview": "Proof. The \ufb01rst implication has been proved in Proposition 3.4.3. Now, sup-\npose \u03b3C is injective for every context C. This means that ker(\u03b3C) = 0 for\nall contexts C P M. In other words, every nonzero local section of F has a\nnonzero cohomological obstruction. This is equivalent to the cohomological\n"
+        },
+        {
+          "result_index": 9,
+          "file_id": "file-UqjTkud5aJc8mMc3uV1zjE",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "LIB-015123_r_duncan_and_c_heunen_eds.md",
+          "corpus": "ana_library",
+          "section": "markdown",
+          "source_or_repo_path": "LIB-015123_r_duncan_and_c_heunen_eds.md",
+          "sha256": "696ff345f6584761144b1a3267ee8f0ebc21ffdfac8cd24824d14278dd937d5b",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.1256,
+          "preview": "<!-- Page 15 -->\nGiovanni Car`u\n35\nA\nB\n00\n01\n10\n02\n20\n03\n30\n11\n12\n21\n13\n31\n22\n23\n32\n33\na1\nb1\n1\n0\n0\n0\n0\n0\n0\n1\n0\n0\n0\n0\n1\n0\n0\n1\na1\nb2\n1\n0\n1\n0\n0\n0\n0\n1\n0\n1\n0\n0\n1\n0\n1\n1\na2\nb1\n1\n0\n1\n0\n0\n0\n0\n1\n0\n1\n0\n0\n1\n0\n1\n1\na2\nb2\n0\n1\n0\n0\n0\n0\n1\n0\n1\n0\n0\n0\n0\n1\n0\n0\nTable 1: The possibilistic empirical model pictured in Figure"
+        },
+        {
+          "result_index": 10,
+          "file_id": "file-NYc6ZxKBSDg9c3miChfK4B",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "LIB-001079_1701________________.md",
+          "corpus": "ana_library",
+          "section": "markdown",
+          "source_or_repo_path": "LIB-001079_1701________________.md",
+          "sha256": "3640824b158429e40c2a634e544b84063f9955f1015ac4b89efded99df0d3e79",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.1252,
+          "preview": "<!-- Page 15 -->\nGiovanni Car`u\n35\nA\nB\n00\n01\n10\n02\n20\n03\n30\n11\n12\n21\n13\n31\n22\n23\n32\n33\na1\nb1\n1\n0\n0\n0\n0\n0\n0\n1\n0\n0\n0\n0\n1\n0\n0\n1\na1\nb2\n1\n0\n1\n0\n0\n0\n0\n1\n0\n1\n0\n0\n1\n0\n1\n1\na2\nb1\n1\n0\n1\n0\n0\n0\n0\n1\n0\n1\n0\n0\n1\n0\n1\n1\na2\nb2\n0\n1\n0\n0\n0\n0\n1\n0\n1\n0\n0\n0\n0\n1\n0\n0\nTable 1: The possibilistic empirical model pictured in Figure"
+        },
+        {
+          "result_index": 11,
+          "file_id": "file-B7MCkKjkoF6Nu9DiEWuiRh",
+          "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+          "filename": "LIB-015162_saber_small_actions_big_e.md",
+          "corpus": "ana_library",
+          "section": "markdown",
+          "source_or_repo_path": "LIB-015162_saber_small_actions_big_e.md",
+          "sha256": "f89076bcb2552476f9eb664d8726847c0ab20f7e822af318cc51a1db39e45876",
+          "sha256_source": "vector_store_attribute_or_tsv",
+          "score": 0.1214,
+          "preview": "Mutating deviations dominate task failure across models and datasets, while non-\nmutating deviations have inconsistent or negligible effects. \u201dmed\u201d indicates medium reasoning ef-\nfort.\nA logistic regression shows that mutating deviations are the primary driver of failure, while non-\nmutating deviati"
+        }
+      ]
+    }
+  ],
+  "astra_citations": [
+    {
+      "file_id": "file-NYc6ZxKBSDg9c3miChfK4B",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "LIB-001079_1701________________.md",
+      "corpus": "ana_library",
+      "section": "markdown",
+      "source_or_repo_path": "LIB-001079_1701________________.md",
+      "sha256": "3640824b158429e40c2a634e544b84063f9955f1015ac4b89efded99df0d3e79",
+      "sha256_source": "vector_store_attribute_or_tsv"
+    },
+    {
+      "file_id": "file-NYc6ZxKBSDg9c3miChfK4B",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "LIB-001079_1701________________.md",
+      "corpus": "ana_library",
+      "section": "markdown",
+      "source_or_repo_path": "LIB-001079_1701________________.md",
+      "sha256": "3640824b158429e40c2a634e544b84063f9955f1015ac4b89efded99df0d3e79",
+      "sha256_source": "vector_store_attribute_or_tsv"
+    },
+    {
+      "file_id": "file-NYc6ZxKBSDg9c3miChfK4B",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "LIB-001079_1701________________.md",
+      "corpus": "ana_library",
+      "section": "markdown",
+      "source_or_repo_path": "LIB-001079_1701________________.md",
+      "sha256": "3640824b158429e40c2a634e544b84063f9955f1015ac4b89efded99df0d3e79",
+      "sha256_source": "vector_store_attribute_or_tsv"
+    },
+    {
+      "file_id": "file-NYc6ZxKBSDg9c3miChfK4B",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "LIB-001079_1701________________.md",
+      "corpus": "ana_library",
+      "section": "markdown",
+      "source_or_repo_path": "LIB-001079_1701________________.md",
+      "sha256": "3640824b158429e40c2a634e544b84063f9955f1015ac4b89efded99df0d3e79",
+      "sha256_source": "vector_store_attribute_or_tsv"
+    },
+    {
+      "file_id": "file-Yac9JAj13EBdFA4k1uohe1",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49",
+      "filename": "omega_codex__dag__derivations__36_foc035_observer_presheaf__tfq_2520_ops_lean_gap.md",
+      "corpus": "omega_codex",
+      "section": "dag_derivations",
+      "source_or_repo_path": "dag/derivations/36_foc035_observer_presheaf/tfq_2520_ops_lean_gap.md",
+      "sha256": "b9fca224c2fdeb193045501173a7b6ad0c5d85ab104d3369c4f93b57a554297b",
+      "sha256_source": "vector_store_attribute_or_tsv"
+    }
+  ],
+  "turn_file_markers": [
+    {
+      "token": "turn2file10",
+      "turn_index": 2,
+      "file_index": 10,
+      "resolved_via_call_index": {
+        "file_id": "file-NYc6ZxKBSDg9c3miChfK4B",
+        "filename": "LIB-001079_1701________________.md",
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49"
+      },
+      "resolved_via_output_index": {
+        "file_id": "file-NYc6ZxKBSDg9c3miChfK4B",
+        "filename": "LIB-001079_1701________________.md",
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49"
+      }
+    },
+    {
+      "token": "turn1file9",
+      "turn_index": 1,
+      "file_index": 9,
+      "resolved_via_call_index": {
+        "file_id": "file-NYc6ZxKBSDg9c3miChfK4B",
+        "filename": "LIB-001079_1701________________.md",
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49"
+      },
+      "resolved_via_output_index": {
+        "file_id": "file-NYc6ZxKBSDg9c3miChfK4B",
+        "filename": "LIB-001079_1701________________.md",
+        "store_id": "vs_6afe8c5b70008191b26eb42c46186f49"
+      }
+    },
+    {
+      "token": "turn0file7",
+      "turn_index": 0,
+      "file_index": 7,
+      "resolved_via_call_index": {
+        "file_id": "file-N71bVfsRJedytZ4ozN92qB",
+        "filename": "tfqm__dag__derivations__overclaim__reviews__2026-10-22_foc035-observer-presheaf.md",
+        "store_id": "vs_6aff20e304608191aae6483eab1d590b"
+      },
+      "resolved_via_output_index": {
+        "file_id": "file-N71bVfsRJedytZ4ozN92qB",
+        "filename": "tfqm__dag__derivations__overclaim__reviews__2026-10-22_foc035-observer-presheaf.md",
+        "store_id": "vs_6aff20e304608191aae6483eab1d590b"
+      }
+    },
+    {
+      "token": "turn0file10",
+      "turn_index": 0,
+      "file_index": 10,
+      "resolved_via_call_index": {
+        "file_id": "file-7aBmPViootgzWJKyXrWDeo",
+        "filename": "tfqm__dag__derivations__35_foc035_observer_presheaf__tfq_2513_ops_z2_witness_false_negatives.md",
+        "store_id": "vs_6aff20e304608191aae6483eab1d590b"
+      },
+      "resolved_via_output_index": {
+        "file_id": "file-7aBmPViootgzWJKyXrWDeo",
+        "filename": "tfqm__dag__derivations__35_foc035_observer_presheaf__tfq_2513_ops_z2_witness_false_negatives.md",
+        "store_id": "vs_6aff20e304608191aae6483eab1d590b"
+      }
+    }
+  ],
+  "authority_effect": "None"
+}

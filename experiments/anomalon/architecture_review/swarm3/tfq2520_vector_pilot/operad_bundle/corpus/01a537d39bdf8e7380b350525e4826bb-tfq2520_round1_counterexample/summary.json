@@ -1,0 +1,74 @@
+{
+  "authority_effect": "None",
+  "retained_context": {
+    "executor": "native_host_pilot",
+    "objective": "tfq_2520 (OPS-LEAN-GAP) & tfq_2513 pilot: verify finite Bell presheaf coboundary/gluing obligations and audit Caru (2,2,4) Cech obstruction counterexample from LIB-001079.",
+    "observations": [
+      {
+        "action_id": "r1-0",
+        "artifacts": {
+          "source_file_ids": [
+            "file-NYc6ZxKBSDg9c3miChfK4B",
+            "file-Yac9JAj13EBdFA4k1uohe1"
+          ]
+        },
+        "blocked": false,
+        "check": null,
+        "content": "Initial proposal testing literal Section 4 Z-path and naive Cech completeness.",
+        "findings": [
+          "Proposed direct encoding of LIB-001079 Section 4 Z-path on (a1,b1) and vanishing Z/Z2 Cech 1-obstruction check."
+        ],
+        "intelligence": null,
+        "metadata": {
+          "role_id": "begemot"
+        },
+        "summary": "Proposed candidate from retrieved literature LIB-001079 and tfq_2520.",
+        "worker": "begemot"
+      },
+      {
+        "action_id": "r1-1",
+        "artifacts": {
+          "audited_file_id": "file-NYc6ZxKBSDg9c3miChfK4B"
+        },
+        "blocked": false,
+        "check": null,
+        "content": "Support and quantifier critique on LIB-001079 Section 4 and naive Cech completeness.",
+        "findings": [
+          "Paper witness subscript unverified against Table 1 support: (a1,b1)->(1,0) is absent from S_{a1,b1}; vanishing Z/Z2 Cech 1-cocycle does not certify global section existence on Caru (2,2,4)."
+        ],
+        "intelligence": null,
+        "metadata": {
+          "role_id": "koroviev"
+        },
+        "summary": "Flagged Section 4 subscript defect and (2,2,4) Z/Z2 false-negative failure mode.",
+        "worker": "koroviev"
+      },
+      {
+        "action_id": "r1-2",
+        "artifacts": {
+          "rust_probe": "pilot_probe -- round1-naive"
+        },
+        "blocked": false,
+        "check": {
+          "exit_status": 1
+        },
+        "content": "COUNTEREXAMPLE_REPRODUCED: sec4_literal_check=Err(SupportViolation { ctx: A1B1, x: 1, y: 0, coeff: -1 }); all_22_fz_fz2_silent=true; global_support_len=0; no_signalling=true; dual_lp_dot=Ok((Rat { num: 0, den: 1 }, Rat { num: 1, den: 1 }))",
+        "findings": [
+          "COUNTEREXAMPLE_REPRODUCED: sec4_literal_check=Err(SupportViolation { ctx: A1B1, x: 1, y: 0, coeff: -1 }); all_22_fz_fz2_silent=true; global_support_len=0; no_signalling=true; dual_lp_dot=Ok((Rat { num: 0, den: 1 }, Rat { num: 1, den: 1 }))"
+        ],
+        "intelligence": null,
+        "metadata": {
+          "failure_code": "COUNTEREXAMPLE_REPRODUCED",
+          "native_gate_summary": {
+            "all_pass": false
+          },
+          "role_id": "host_acceptance"
+        },
+        "summary": "Host Rust probe exited non-zero, reproducing both the support violation and empty global support.",
+        "worker": "host_acceptance"
+      }
+    ],
+    "run_id": "01a537d39bdf8e7380b350525e4826bb"
+  },
+  "schema_version": "omega.woland.retained-context.pilot.v1"
+}

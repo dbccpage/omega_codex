@@ -1,0 +1,15 @@
+[project]
+name = "alpha-engine"
+version = "0.1.0"
+description = "Replayable harness: proposal, evaluation, authorization"
+requires-python = ">=3.11"
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+files = ["alpha_engine"]
+exclude = ["alpha_engine/tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["alpha_engine/tests", "code"]
+pythonpath = [".", "code"]

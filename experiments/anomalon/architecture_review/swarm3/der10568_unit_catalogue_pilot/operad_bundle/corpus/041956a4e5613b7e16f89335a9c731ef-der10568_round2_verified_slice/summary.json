@@ -1,0 +1,90 @@
+{
+  "authority_effect": "None",
+  "retained_context": {
+    "executor": "native_host_pilot",
+    "objective": "DER-10568 (M17) pilot: verify derivation_unit_catalogue.json rows, SHA-256, CW node bands, and transitive Lean 4.33.0 axiom purity without Classical.choice.",
+    "observations": [
+      {
+        "action_id": "p2-r2-0",
+        "artifacts": {
+          "lean_module": "experiments/der10568_unit_catalogue_pilot/lean4/UnitCataloguePilot.lean",
+          "rust_crate": "experiments/der10568_unit_catalogue_pilot/rust"
+        },
+        "blocked": false,
+        "check": null,
+        "content": "Formalized core Lean 4.33.0 slice and pure-std Rust SHA-256/JSON/DAG/axiom auditor.",
+        "findings": [
+          "Verified exact 6-signal bijection, 2x6 contingency table (8526 groups / 27073 unique members), 259 single-member source_groups, transitive AxiomMask join-semilattice, and 136 CW-M* node bands."
+        ],
+        "intelligence": null,
+        "metadata": {
+          "role_id": "master"
+        },
+        "summary": "Built scoped Lean 4.33.0 and Rust verifier bound to derivation_unit_catalogue.json.",
+        "worker": "master"
+      },
+      {
+        "action_id": "p2-r2-1",
+        "artifacts": {
+          "verified_groups": 8526,
+          "verified_members": 27073
+        },
+        "blocked": false,
+        "check": null,
+        "content": "Confirmed all header totals, row invariants, and CW node bands stay strictly within declared Terms.",
+        "findings": [
+          "All 8526 catalogue groups, 27073 unique member_ids, CW node bands, and Lean core axioms verified inside declared finite Terms."
+        ],
+        "intelligence": null,
+        "metadata": {
+          "role_id": "koroviev"
+        },
+        "summary": "Confirmed exact row-level verification and Claim Hygiene scope.",
+        "worker": "koroviev"
+      },
+      {
+        "action_id": "p2-r2-2",
+        "artifacts": {
+          "authority_effect": "None"
+        },
+        "blocked": false,
+        "check": null,
+        "content": "PASS_TO_MASTER gate emitted on scoped M17 pilot slice; AuthorityEffect: None.",
+        "findings": [
+          "Terminal gate verdict: PASS_TO_MASTER under declared finite Terms."
+        ],
+        "intelligence": null,
+        "metadata": {
+          "role_id": "woland"
+        },
+        "summary": "Issued bounded gate pass for host Lean 4 and Rust replay.",
+        "worker": "woland"
+      },
+      {
+        "action_id": "p2-r2-3",
+        "artifacts": {
+          "probe_stdout": "VERIFIED_CATALOGUE_SLICE: sha256=d383e851190f0904 groups=8526 members=27073 unique_ids=27073 single_sg=259 nonzero_links=0 cw_nodes=136"
+        },
+        "blocked": false,
+        "check": {
+          "exit_status": 0
+        },
+        "content": "VERIFIED_CATALOGUE_SLICE: sha256=d383e851190f0904 groups=8526 members=27073 unique_ids=27073 single_sg=259 nonzero_links=0 cw_nodes=136",
+        "findings": [
+          "lake env lean UnitCataloguePilot.lean exited 0 (20 theorems, propext only); cargo test --offline passed 8/8; catalogue_probe exited 0."
+        ],
+        "intelligence": null,
+        "metadata": {
+          "native_gate_summary": {
+            "all_pass": true
+          },
+          "role_id": "host_acceptance"
+        },
+        "summary": "All host Lean 4 and Rust checks exited 0.",
+        "worker": "host_acceptance"
+      }
+    ],
+    "run_id": "041956a4e5613b7e16f89335a9c731ef"
+  },
+  "schema_version": "omega.woland.retained-context.pilot.v1"
+}
