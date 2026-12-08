@@ -45,7 +45,9 @@ use std::collections::BTreeMap;
 use crate::datum::Datum;
 use crate::exact::{rationals, Rational};
 
-use super::immune::{self, Danger, Fate, Observation, Rule, HOST_OBSERVERS};
+use super::immune_port::{
+    Danger, FamilyImmunePort, Fate, LocalImmuneScreenPort, Observation, Rule, HOST_OBSERVERS,
+};
 use super::monic::{classify, expand, CLEAN, EPITOPES};
 use super::pattern::{is_space, Pattern};
 use super::reading::object;
@@ -66,36 +68,39 @@ pub const OBSERVER: &str = "host.contract_check";
 pub const DANGER: &str = "MALFORMED_PAYLOAD";
 
 /// The status of a rule that passed every test.
-const ADMITTED: &str = "ADMITTED";
+pub(super) const ADMITTED: &str = "ADMITTED";
 
 /// The status of a rule the thymus killed.
-const KILLED: &str = "KILLED_BY_THYMUS";
+pub(super) const KILLED: &str = "KILLED_BY_THYMUS";
 
-/// A reply text and the polynomial it should be.
-struct Case<'t> {
-    text: &'t str,
-    expected: Vec<Rational>,
+/// A reply text, its stated roots, and the polynomial it should be.
+pub(super) struct Case<'t> {
+    pub(super) text: &'t str,
+    pub(super) roots: Vec<Rational>,
+    pub(super) expected: Vec<Rational>,
 }
 
 /// A failure: a case and what the antibody registry keeps of it.
-struct Failure<'t> {
-    case: Case<'t>,
-    id: String,
-    keys: [String; 4],
+pub(super) struct Failure<'t> {
+    pub(super) case: Case<'t>,
+    pub(super) id: String,
+    pub(super) keys: [String; 4],
 }
 
-fn case(entry: &Datum) -> Result<Case<'_>, String> {
+pub(super) fn case(entry: &Datum) -> Result<Case<'_>, String> {
     let text = entry
         .get("text")
         .and_then(Datum::as_text)
         .ok_or("each entry needs its text")?;
-    let expected = entry
+    let roots = entry
         .get("roots")
         .and_then(rationals)
         .ok_or("roots must be a list of exact rationals")?;
+    let expected = expand(&roots);
     Ok(Case {
         text,
-        expected: expand(&expected),
+        roots,
+        expected,
     })
 }
 
@@ -108,7 +113,7 @@ fn key(provenance: Option<&Datum>, name: &str) -> Result<String, String> {
     }
 }
 
-fn failure(place: usize, entry: &Datum) -> Result<Failure<'_>, String> {
+pub(super) fn failure(place: usize, entry: &Datum) -> Result<Failure<'_>, String> {
     let id = match entry.get("id") {
         None => place.to_string(),
         Some(Datum::Text(text)) => text.clone(),
@@ -130,7 +135,7 @@ fn failure(place: usize, entry: &Datum) -> Result<Failure<'_>, String> {
     })
 }
 
-fn failures(task: &Datum) -> Result<Vec<Failure<'_>>, String> {
+pub(super) fn failures(task: &Datum) -> Result<Vec<Failure<'_>>, String> {
     task.get("failures")
         .and_then(Datum::as_list)
         .filter(|listed| !listed.is_empty())
@@ -141,7 +146,7 @@ fn failures(task: &Datum) -> Result<Vec<Failure<'_>>, String> {
         .collect()
 }
 
-fn seal(task: &Datum) -> Result<&str, String> {
+pub(super) fn seal(task: &Datum) -> Result<&str, String> {
     task.get("self_panel_sha256")
         .and_then(Datum::as_text)
         .ok_or_else(|| "self panel seal required".to_owned())
@@ -152,7 +157,7 @@ fn validate(task: &Datum, _sealed: &Datum) -> Result<(), String> {
     seal(task).map(|_| ())
 }
 
-fn panel(sealed: &Datum) -> Result<(&Datum, Vec<Case<'_>>), String> {
+pub(super) fn panel(sealed: &Datum) -> Result<(&Datum, Vec<Case<'_>>), String> {
     let listed = sealed
         .get("self_panel")
         .filter(|listed| listed.as_list().is_some_and(|entries| !entries.is_empty()))
@@ -175,7 +180,7 @@ fn rule_id(spec: &Datum) -> Option<String> {
     }
 }
 
-fn rule(spec: &Datum) -> Result<Rule, String> {
+pub(super) fn rule(spec: &Datum) -> Result<Rule, String> {
     let epitope = spec
         .get("target_epitope")
         .and_then(Datum::as_text)
@@ -194,7 +199,7 @@ fn rule(spec: &Datum) -> Result<Rule, String> {
     })
 }
 
-fn rules(reply: &Datum) -> Result<Vec<Rule>, String> {
+pub(super) fn rules(reply: &Datum) -> Result<Vec<Rule>, String> {
     let listed = reply
         .get("rules")
         .and_then(Datum::as_list)
@@ -211,7 +216,8 @@ fn rules(reply: &Datum) -> Result<Vec<Rule>, String> {
 }
 
 /// The status of one surviving rule over the failures it matches, in order.
-fn status(
+pub(super) fn status(
+    port: &dyn FamilyImmunePort,
     rule: &Rule,
     compiled: &Pattern,
     failures: &[Failure],
@@ -219,12 +225,12 @@ fn status(
 ) -> &'static str {
     let mut hits = 0;
     for (one, epitope) in failures.iter().zip(epitopes) {
-        let Some(found) = immune::signal1(one.case.text, rule, compiled) else {
+        let Some(found) = port.signal1_match(one.case.text, rule, compiled) else {
             continue;
         };
         hits += 1;
         let danger = (*epitope != CLEAN).then(|| Danger::observed(DANGER, OBSERVER, one.case.text));
-        let decision = immune::decide(&[found], danger.as_ref(), &HOST_OBSERVERS);
+        let decision = port.decide_candidate(&[found], danger.as_ref(), &HOST_OBSERVERS);
         let refused = if danger.is_none() {
             Some("DIAGNOSTIC_ONLY")
         } else if decision.code.is_some() {
@@ -246,7 +252,7 @@ fn status(
 }
 
 /// The custody of each epitope the failures show.
-fn antibodies(failures: &[Failure], epitopes: &[&str]) -> BTreeMap<String, Datum> {
+fn antibodies(port: &dyn FamilyImmunePort, failures: &[Failure], epitopes: &[&str]) -> BTreeMap<String, Datum> {
     let mut seen: BTreeMap<&str, Vec<Observation>> = BTreeMap::new();
     for (one, epitope) in failures.iter().zip(epitopes) {
         if *epitope != CLEAN {
@@ -260,7 +266,7 @@ fn antibodies(failures: &[Failure], epitopes: &[&str]) -> BTreeMap<String, Datum
         .map(|(epitope, observations)| {
             (
                 epitope.to_owned(),
-                Datum::from(immune::custody(&observations)),
+                Datum::from(port.custody_support(&observations)),
             )
         })
         .collect()
@@ -309,9 +315,10 @@ fn walk(run: &mut Run, checks: &mut Checks) -> Result<Verdict, Stop> {
         .iter()
         .all(|one| classify(one.text, &one.expected) == CLEAN);
     checks.record("self_panel_clean", all_clean, &Datum::from(clean.len()));
+    let port: &dyn FamilyImmunePort = &LocalImmuneScreenPort;
     let rules = rules(reply).map_err(Stop::Malformed)?;
     let texts: Vec<&str> = clean.iter().map(|one| one.text).collect();
-    let fates = immune::screen(&rules, &texts).map_err(Stop::Malformed)?;
+    let fates = port.screen_rules(&rules, &texts).map_err(Stop::Malformed)?;
     let epitopes: Vec<&str> = failures
         .iter()
         .map(|one| classify(one.case.text, &one.case.expected))
@@ -320,9 +327,10 @@ fn walk(run: &mut Run, checks: &mut Checks) -> Result<Verdict, Stop> {
         .iter()
         .zip(&fates)
         .map(|(one, fate)| match fate {
-            Fate::Admitted(compiled) => {
-                (one.id.clone(), status(one, compiled, &failures, &epitopes))
-            }
+            Fate::Admitted(compiled) => (
+                one.id.clone(),
+                status(port, one, compiled, &failures, &epitopes),
+            ),
             Fate::Killed => (one.id.clone(), KILLED),
         })
         .collect();
@@ -356,7 +364,7 @@ fn walk(run: &mut Run, checks: &mut Checks) -> Result<Verdict, Stop> {
         ),
         (
             "antibodies".to_owned(),
-            Datum::Map(antibodies(&failures, &epitopes)),
+            Datum::Map(antibodies(port, &failures, &epitopes)),
         ),
     ]);
     if run

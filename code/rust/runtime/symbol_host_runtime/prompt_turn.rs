@@ -16,13 +16,13 @@ pub const DEFAULT_REQUIRED_FIELDS: &[&str] = &[
     "SUMMARY",
 ];
 
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
 pub struct ObstructionHintV1 {
     pub obstruction_id: String,
     pub family: String,
     pub residual_colour: String,
-    pub magnitude: Option<f64>,
+    pub magnitude: Option<u64>,
     pub demand_id: Option<String>,
 }
 
@@ -43,7 +43,7 @@ pub struct ObjectiveTypedV1 {
     pub target_demand_ids: Vec<String>,
 }
 
-#[derive(Debug, Clone, PartialEq, Serialize, Deserialize)]
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
 pub struct PromptArtifactV1 {
     pub schema_version: String,

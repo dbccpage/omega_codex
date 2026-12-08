@@ -1,0 +1,225 @@
+schema_version: moscow.wave1_decomposition_manifest.v1
+topic: woland
+tier: tier1
+authority_effect: None
+genesis_effect: None
+terms:
+  holds_on: "Direct read-only disk inspection of omega_codex_1@0f84e12180, wave0_spine_lock.json, experiments/pfp/ops/adversary, experiments/pfp/code/rust/core_adversary, experiments/woland, code/rust/core/contracts/enforcement_governance_woland.rs, code/rust/checks/checks_g08, code/rust/checks/checks_g09, and code/rust/anomalon/crates_rs/{omega_woland,omega_woland_bench}."
+  supplies_terms: "Disjoint Wave 1 decomposition inventory, disposition tags, World B/C Rust ownership reconciliation targets, read-only cross-topic dependencies, open decisions, and retained negative controls for Topic 1 (woland) with zero premature source file moves."
+
+observed_commits:
+  omega_codex_1: "0f84e12180"
+  anomalon: "5b766e181b8d00f8dcfd88a8e36a2a45ca412497"
+  wave0_spine_lock: experiments/anomalon/wave0_spine_lock.json
+
+owned_pfp_paths:
+  - path: experiments/pfp/ops/adversary
+    kind: directory
+    file_count: 311
+    on_disk: true
+    disposition: DECOMPOSE_TO_ANOMALON_WOLAND
+    notes: "311 tracked non-__pycache__ source files (305 .py, 3 .yaml, 3 .json); Phase 2 research design prose previously cited 144."
+  - path: experiments/pfp/code/rust/core_adversary
+    kind: directory
+    file_count: 99
+    on_disk: true
+    disposition: ARCHIVAL_REFERENCE_SUPERSEDED_BY_D_WO_005_1
+    notes: "Frozen deposited Rust reference under D-wo_005-1 Wave 0 lock."
+  - path: experiments/pfp/docs/02_REVIEW_NOTES_WOLAND_AND_RUST_RUNTIME.md
+    kind: file
+    file_count: 1
+    on_disk: true
+    disposition: CONSOLIDATE_REVIEW_BASELINE
+  - path: experiments/pfp/docs/08_WOLAND_INTEGRATION_ARCHITECTURE.md
+    kind: file
+    file_count: 1
+    on_disk: true
+    disposition: CONSOLIDATE_INTEGRATION_SPEC
+  - path: experiments/pfp/docs/governance/rust_ownership_ruling_2026-11-16.md
+    kind: file
+    file_count: 1
+    on_disk: true
+    former_path: experiments/pfp/plans/rust_ownership_ruling_2026-11-16.md
+    disposition: CONSOLIDATE_OWNERSHIP_RULING
+    notes: "Cited in PHASE2_RESEARCH_DESIGN.md under historical path experiments/pfp/plans/rust_ownership_ruling_2026-11-16.md; resides on disk at experiments/pfp/docs/governance/rust_ownership_ruling_2026-11-16.md."
+
+owned_woland_paths:
+  - path: experiments/woland/00_INDEX.md
+    kind: file
+    file_count: 1
+    on_disk: true
+    disposition: CONSOLIDATE_INDEX
+  - path: experiments/woland/01_WOLAND_PYTHON_CORE_AND_SWARM.md
+    kind: file
+    file_count: 1
+    on_disk: true
+    disposition: CONSOLIDATE_SWARM_SPEC
+  - path: experiments/woland/02_WOLAND_RETINUE_GATES_AND_TEAMWORK.md
+    kind: file
+    file_count: 1
+    on_disk: true
+    disposition: CONSOLIDATE_RETINUE_TEAMWORK_SPEC
+  - path: experiments/woland/03_WOLAND_RESEARCH_PROVIDERS_AND_DIGESTION.md
+    kind: file
+    file_count: 1
+    on_disk: true
+    disposition: CONSOLIDATE_PROVIDERS_DIGESTION_SPEC
+  - path: experiments/woland/04_WOLAND_TESTS_AND_EVIDENCE_LEDGER.md
+    kind: file
+    file_count: 1
+    on_disk: true
+    disposition: CONSOLIDATE_TEST_EVIDENCE_SPEC
+  - path: experiments/woland/05_RUST_CRATES_WOLAND_AND_SYMBOL_GAME.md
+    kind: file
+    file_count: 1
+    on_disk: true
+    disposition: CONSOLIDATE_RUST_CRATES_SPEC
+  - path: experiments/woland/90_DECOMPOSITION_AND_RECOMPOSITION_BLUEPRINT.md
+    kind: file
+    file_count: 1
+    on_disk: true
+    disposition: CONSOLIDATE_BLUEPRINT
+  - path: experiments/woland/FILE_COVERAGE_LEDGER.md
+    kind: file
+    file_count: 1
+    on_disk: true
+    disposition: CONSOLIDATE_COVERAGE_LEDGER
+  - path: experiments/woland/design/00_DESIGN_INDEX.md
+    kind: file
+    file_count: 1
+    on_disk: true
+    disposition: CONSOLIDATE_DESIGN_INDEX
+  - path: experiments/woland/design/04_DDC_COHOMOLOGY_AND_WOLAND_TASKS.md
+    kind: file
+    file_count: 1
+    on_disk: true
+    disposition: CONSOLIDATE_COHOMOLOGY_TASKS_DESIGN
+  - path: experiments/woland/design/05_AUTOPOIETIC_SWARM_ARCHITECTURE_AND_PROMPTS.md
+    kind: file
+    file_count: 1
+    on_disk: true
+    disposition: CONSOLIDATE_SWARM_ARCHITECTURE_DESIGN
+  - path: experiments/woland/design/P0_SHARED_SPINE_LOCK.md
+    kind: file
+    file_count: 1
+    on_disk: true
+    disposition: CONSOLIDATE_SPINE_LOCK_DESIGN
+  - path: experiments/woland/design/P4_DDC_COHOMOLOGY_AND_WOLAND_TASKS.md
+    kind: file
+    file_count: 1
+    on_disk: true
+    disposition: CONSOLIDATE_P4_SPEC
+  - path: experiments/woland/design/P5_CROSS_PILLAR_SEAM_GLUING.md
+    kind: file
+    file_count: 1
+    on_disk: true
+    disposition: CONSOLIDATE_P5_SEAM_GLUING_SPEC
+  - path: experiments/woland/_archive
+    kind: directory
+    file_count: 15
+    byte_count: 372512
+    on_disk: true
+    disposition: QUARANTINE_ARCHIVE
+    notes: "Frozen March 2026 V0.0RC historical reference (2 top-level files + 13 _textbooks/ files); preserved read-only."
+
+world_b_rust_owners:
+  - path: code/rust/core/contracts/enforcement_governance_woland.rs
+    kind: file
+    file_count: 1
+    on_disk: true
+    disposition: WORLD_B_AUTHORITATIVE_CONTRACT
+    role: "DiagnosticFunctor and fail-closed Woland::enforce() -> Blackrod referral contract; zero Python-to-Rust runtime callers today (WOL-DEC-02)."
+  - path: code/rust/checks/checks_g08
+    kind: directory
+    file_count: 92
+    on_disk: true
+    disposition: WORLD_B_AUTHORITATIVE_CHECKS
+    role: "Live workspace check crate hosting 6 test_woland_*.rs integration tests."
+  - path: code/rust/checks/checks_g09
+    kind: directory
+    file_count: 255
+    on_disk: true
+    disposition: WORLD_B_AUTHORITATIVE_CHECKS
+    role: "Live workspace check crate hosting test_woland_seat_cover_proposal.rs."
+
+world_c_rust_references:
+  - path: code/rust/anomalon/crates_rs/omega_woland
+    kind: directory
+    file_count: 128
+    on_disk: true
+    status: "[UNCOMPILED_UNVERIFIED]"
+    disposition: WORLD_C_UNCOMPILED_REFERENCE
+    notes: "Copied read-only from anomalon@5b766e18; unwired from code/rust/Cargo.toml pending Wave 2."
+  - path: code/rust/anomalon/crates_rs/omega_woland_bench
+    kind: directory
+    file_count: 29
+    on_disk: true
+    status: "[UNCOMPILED_UNVERIFIED]"
+    disposition: WORLD_C_UNCOMPILED_REFERENCE
+    notes: "Copied read-only from anomalon@5b766e18; unwired from code/rust/Cargo.toml pending Wave 2."
+
+read_only_dependencies:
+  - path: experiments/anomalon/wave0_spine_lock.json
+    owner_topic: wave0_spine
+    role: "Locked D-wo_005-1, W-02, W-03 baseline and live_openrouter_transport.py:9 resolution."
+  - path: code/rust/runtime/symbol_host_runtime
+    owner_topic: pfp
+    role: "Authoritative Symbol Host binary (pfp_task_turn, symbol_host, canonical/jcs profiles)."
+  - path: experiments/pfp/pfp_core
+    owner_topic: pfp
+    role: "Shared protocol core consumed read-only by woland contracts and tests."
+  - path: experiments/pfp/pfp/infrastructure/yaml/gates
+    owner_topic: pfp
+    role: "World A 22+3+10 gate YAML specs referenced by WOL-DEC-01 / RQ-WOL-03."
+  - path: experiments/pfp/eis
+    owner_topic: eis
+    role: "ImmuneAntibodyPort / ImmuneScreenPort definitions consumed by WolandSpineV1."
+  - path: experiments/pfp/ops/operating_system
+    owner_topic: operating_system
+    role: "OEOS FFI seam (RustSymbolGameHost + Result[..., Refusal]) and provider_http_file relay."
+  - path: experiments/anomalon/cog_ops/DESIGN.md
+    owner_topic: cog_ops
+    role: "Tier 2 probe consumer constructing WolandBoutRequestV1 with allowlisted carrier_context."
+  - path: education/anomalon/005_oewoland
+    owner_topic: education
+    role: "Educational specification for Woland architecture."
+
+open_decisions:
+  - id: W-01
+    status: LOCKED_BASELINE_WAVE0_REFINEMENT_WAVE2
+    summary: "D-wo_005-1 live Rust ownership (code/rust/protocol + symbol_host_runtime authoritative vs experiments/pfp/code/rust/core_adversary and World C omega_woland)."
+  - id: W-02
+    status: LOCKED_WAVE0
+    summary: "Consolidate 4 JSON encodings onto omega-canonical-v1 + rfc8785-jcs; retire json.dumps(..., default=str) in adversary_swarm.py (OBS-02)."
+  - id: W-03
+    status: LOCKED_WAVE0
+    summary: "World B OBS-05/09/CHAL-09/#1778 repairs in symbol_host_runtime plus OBS-07/10/11 tracking."
+  - id: W-04
+    status: DEFERRED_TO_TOPIC_GATE
+    summary: "Lean verify #1778 MANDATORY_FORBIDDEN_CONSTRUCTS and LeanKernelCheckConfig defaults."
+  - id: W-05
+    status: DEFERRED_TO_TOPIC_GATE
+    summary: "Keep omega_sandbox IsolationUnavailable fail-closed on POSIX and Windows until full OS isolation is verified."
+  - id: WOL-DEC-01
+    status: PROPOSED
+    summary: "Isolate 36 gate YAMLs into omega_retinue_specs vs maintain PFP versioned snapshot release cadence without triggering omega_contracts/build.rs rebuilds."
+  - id: WOL-DEC-02
+    status: PROPOSED
+    summary: "Keep code/rust/core/contracts/enforcement_governance_woland.rs checked via Rust checks_g08/g09 only vs expose Python-to-Rust diagnostic runtime bridge."
+
+negative_controls_retained:
+  - id: R2-R4
+    source: "C:/Users/a343o/source/repos/anomalon/omega_engine_woland/documentation/absorbed_swarm_experiments.md"
+    finding: "In-prompt LGGR guidance measured -0.001 delta vs +0.268 for deterministic host enforcement."
+  - id: WF52
+    source: "experiments/pfp/workflows/wf52_finite_qm_benchmark/README.md"
+    finding: "0/24 error-free mathematical answers across frozen live attempts (88/100 peak) plus NATIVE_BINARY_CHANGED custody drift."
+  - id: WF53
+    source: "experiments/pfp/workflows/wf53_industry_replacement_benchmark/README.md"
+    finding: "Zero offline delivery delta (pfp_eis_pciv_regulated == direct_with_public_checks on t1-t4; decide() holds only on host danger)."
+
+research_questions:
+  - RQ-WOL-01
+  - RQ-WOL-02
+  - RQ-WOL-03
+  - RQ-WOL-04

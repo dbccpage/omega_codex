@@ -214,15 +214,15 @@ pub fn next_prompt(
         ObstructionHintV1 {
             obstruction_id: "obs_phi1".to_string(),
             family: "homology".to_string(),
-            residual_colour: "RED".to_string(),
-            magnitude: Some(state.current_phi1 as f64),
+            residual_colour: "Open".to_string(),
+            magnitude: Some(state.current_phi1),
             demand_id: None,
         },
         ObstructionHintV1 {
             obstruction_id: "obs_gamma2".to_string(),
             family: "holonomy".to_string(),
-            residual_colour: "BLUE".to_string(),
-            magnitude: Some(state.current_gamma2 as f64),
+            residual_colour: "Closed".to_string(),
+            magnitude: Some(state.current_gamma2),
             demand_id: None,
         },
     ];
@@ -237,6 +237,15 @@ pub fn next_prompt(
         })
         .collect();
 
+    let residual_colour =
+        if state.current_phi1 == 0 && state.current_gamma2 == 0 && state.open_defect_count == 0 {
+            "Exact"
+        } else if state.current_phi1 > 0 {
+            "Open"
+        } else {
+            "Closed"
+        };
+
     let mut artifact = compile_prompt_artifact(
         "",
         &policy.regime_id,
@@ -248,7 +257,7 @@ pub fn next_prompt(
         demands,
         policy.kill_conditions.clone(),
         policy.required_reply_fields.clone(),
-        "RED_BLUE",
+        residual_colour,
         true,
         None,
         None,
@@ -643,5 +652,55 @@ mod l4_boundary_tests_5de73437 {
             BoundaryError5de73437::CapacityZero.violated_invariant(),
             "capacity_bound >= 1"
         );
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn sample_policy() -> PromptPolicyV1 {
+        PromptPolicyV1 {
+            regime_id: "a".repeat(64),
+            regime_kind: "bounded_repair".to_string(),
+            admitted_constructors: vec!["ctor_a".to_string()],
+            kill_conditions: vec!["none".to_string()],
+            required_reply_fields: vec!["SUMMARY".to_string(), "RESIDUAL_COLOUR".to_string()],
+            max_tokens: 1024,
+        }
+    }
+
+    fn sample_state(phi1: u64, gamma2: u64, defects: u64) -> EngineTurnStateV1 {
+        EngineTurnStateV1 {
+            round_seq: 1,
+            specification_digest: "b".repeat(64),
+            current_phi1: phi1,
+            current_gamma2: gamma2,
+            open_defect_count: defects,
+            previous_code: None,
+            previous_diff: None,
+            open_obligations: vec!["ob_1".to_string()],
+            promoted_operands: vec![],
+            cemetery_count: 0,
+        }
+    }
+
+    #[test]
+    fn next_prompt_emits_supported_colours_and_exact_magnitudes() {
+        let policy = sample_policy();
+        let open_art = next_prompt(&sample_state(3, 2, 1), &policy).unwrap();
+        assert_eq!(open_art.residual_colour, "Open");
+        assert_eq!(open_art.open_obstructions[0].obstruction_id, "obs_gamma2");
+        assert_eq!(open_art.open_obstructions[0].residual_colour, "Closed");
+        assert_eq!(open_art.open_obstructions[0].magnitude, Some(2));
+        assert_eq!(open_art.open_obstructions[1].obstruction_id, "obs_phi1");
+        assert_eq!(open_art.open_obstructions[1].residual_colour, "Open");
+        assert_eq!(open_art.open_obstructions[1].magnitude, Some(3));
+
+        let closed_art = next_prompt(&sample_state(0, 4, 0), &policy).unwrap();
+        assert_eq!(closed_art.residual_colour, "Closed");
+
+        let exact_art = next_prompt(&sample_state(0, 0, 0), &policy).unwrap();
+        assert_eq!(exact_art.residual_colour, "Exact");
     }
 }

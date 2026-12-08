@@ -80,8 +80,20 @@ def l1_defect(g: Graph, c: list[Fraction], phi: list[Fraction]) -> Fraction:
     return sum((abs(r) for r in g.residual(c, phi)), Fraction(0))
 
 
+def _wf28_dialogue(task, outputs, accept_at=None, stale_at=None):
+    """Build fixture replies that quote the correct seal head of the frozen prefix."""
+    frozen: list[Any] = []
+    for k, out in enumerate(outputs):
+        head = seal_chain(task, frozen[:-1] if k == stale_at else frozen)[-1]
+        reply = {'seen': head, 'phi' if isinstance(out, list) else 'finding': out}
+        if k == accept_at:
+            reply['accept'] = True
+        frozen.append(reply)
+    return frozen
+
+
 @register
-class EightRoleAuditDialogue(WorkflowFamily):
+class EightRoleAuditDialogue(HostedFamily):
     """WF28. Eight roles in fixed order repair a potential; only the host defect decides.
 
     Domain: measured edge differences ``c`` on a graph; a state role proposes a
@@ -93,43 +105,6 @@ class EightRoleAuditDialogue(WorkflowFamily):
     spec = spec_from('WF28', 'Eight-role audit dialogue', 8, ['WF15'], None, 'strict_l1_defect_descent',
                      'wf28_eight_role_audit_dialogue')
 
-    def validate(self, task):
-        require(isinstance(task.get('edges'), list) and isinstance(task.get('c'), list), 'edges and c required')
-        require(len(task['edges']) == len(task['c']), 'one value per edge')
-        return task
-
-    def run(self, session: Session, host: HostOracleContext) -> Verdict:
-        task = session.task
-        g = Graph.of(task['edges'])
-        n = len(g.vertices)
-        c = [as_fraction(x, 'c') for x in task['c']]
-        frozen: list[Any] = []
-        defects: list[Fraction] = []
-        for role in ROLES:
-            head = seal_chain(task, frozen)[-1]
-            reply = session.ask(role, self.prompt(task) + f'\nRole: {role}\nFrozen outputs: '
-                                + canonical(frozen).decode('utf-8') + f'\nSeal head: {head}')
-            if reply is None:
-                return refused('NO_ADMISSIBLE_REPLY', role=role)
-            content = reply.content
-            require(isinstance(content, Mapping), f'{role}: reply must be an object')
-            if not host.record(f'{role}:sees_frozen_outputs', content.get('seen') == head, head):
-                return refused('STALE_VIEW', role=role)
-            if not host.record(f'{role}:no_acceptance_claim', not ({'accept', 'certify'} & set(content)), role):
-                return refused('ROLE_CANNOT_ACCEPT', role=role)
-            if role in STATE_ROLES:
-                require(isinstance(content.get('phi'), list) and len(content['phi']) == n, f'{role}: phi[n]')
-                d = l1_defect(g, c, [as_fraction(x, 'phi') for x in content['phi']])
-                if not host.record(f'{role}:strict_l1_descent', not defects or d < defects[-1], f'{defects}|{d}'):
-                    return refused('DEFECT_NOT_DESCENDING', role=role, defects=[str(x) for x in [*defects, d]])
-                defects.append(d)
-            else:
-                require(isinstance(content.get('finding'), str) and 'phi' not in content, f'{role}: finding only')
-            frozen.append(content)
-        trace = [str(x) for x in defects]
-        host.record('final_defect_zero', defects[-1] == 0, ','.join(trace))
-        return judge(host, 'AUDIT_CLOSED', defects=trace)
-
     def fixtures(self):
         task = {'statement': 'Find vertex potentials whose differences match the measured edge values.',
                 'edges': [[0, 1], [1, 2], [2, 3], [3, 0], [0, 2]], 'c': [2, 3, -2, -3, 5]}
@@ -137,24 +112,12 @@ class EightRoleAuditDialogue(WorkflowFamily):
                 'phi is a 4-list', [0, 2, 5, 3], 'host decides']
         bump = [*good[:4], [0, 2, 5, -4], *good[5:]]
         return {
-            'strict_descent_to_zero': ({'task': task, 'replies': self.dialogue(task, good)}, 'HOST_CERTIFIED'),
-            'stabilizer_raises_defect': ({'task': task, 'replies': self.dialogue(task, bump)}, 'REFUSED'),
-            'arbiter_accepts': ({'task': task, 'replies': self.dialogue(task, good, accept_at=7)}, 'REFUSED'),
-            'auditor_reads_stale_view': ({'task': task, 'replies': self.dialogue(task, good, stale_at=5)},
+            'strict_descent_to_zero': ({'task': task, 'replies': _wf28_dialogue(task, good)}, 'HOST_CERTIFIED'),
+            'stabilizer_raises_defect': ({'task': task, 'replies': _wf28_dialogue(task, bump)}, 'REFUSED'),
+            'arbiter_accepts': ({'task': task, 'replies': _wf28_dialogue(task, good, accept_at=7)}, 'REFUSED'),
+            'auditor_reads_stale_view': ({'task': task, 'replies': _wf28_dialogue(task, good, stale_at=5)},
                                          'REFUSED'),
         }
-
-    @staticmethod
-    def dialogue(task, outputs, accept_at=None, stale_at=None):
-        """Build fixture replies that quote the correct seal head of the frozen prefix."""
-        frozen: list[Any] = []
-        for k, out in enumerate(outputs):
-            head = seal_chain(task, frozen[:-1] if k == stale_at else frozen)[-1]
-            reply = {'seen': head, 'phi' if isinstance(out, list) else 'finding': out}
-            if k == accept_at:
-                reply['accept'] = True
-            frozen.append(reply)
-        return frozen
 
 
 # ---------------------------------------------------------------- WF34
@@ -162,8 +125,12 @@ class EightRoleAuditDialogue(WorkflowFamily):
 COMPRESSED_KEYS = frozenset({'root', 'champion', 'recent', 'evidence'})
 
 
+def _wf34_root(task) -> str:
+    return digest({'edges': task['edges'], 'labels': task['labels']})
+
+
 @register
-class FutureFaithfulCompression(WorkflowFamily):
+class FutureFaithfulCompression(HostedFamily):
     """WF34. Compress a repair history to root, champion, two recent attempts and evidence references.
 
     Domain: a WF9-style XOR repair history. The host verdict on a continuation
@@ -175,45 +142,6 @@ class FutureFaithfulCompression(WorkflowFamily):
     spec = spec_from('WF34', 'Future-faithful compression and bounded context', 8, ['WF8', 'WF22'], None,
                      'continuation_verdict_equality', 'wf34_future_faithful_compression_and_bounded_context')
 
-    def validate(self, task):
-        require(isinstance(task.get('history'), list) and task['history'], 'history required')
-        require(isinstance(task.get('continuations'), list) and task['continuations'], 'continuations required')
-        return task
-
-    @staticmethod
-    def root(task) -> str:
-        return digest({'edges': task['edges'], 'labels': task['labels']})
-
-    def full_state(self, task) -> dict[str, Any]:
-        g = Graph.of(task['edges'])
-        hist = task['history']
-        best = min(range(len(hist)), key=lambda i: (odd_cycle_count(g, task['labels'], hist[i]['flip']), i))
-        return {'root': self.root(task), 'champion': hist[best]['flip'], 'recent': [h['flip'] for h in hist[-2:]],
-                'evidence': [h['ref'] for h in hist]}
-
-    def verdict(self, task, state, cont) -> str:
-        g, m = Graph.of(task['edges']), len(task['edges'])
-        flips = flip_list(cont['flip'], m)
-        if flips in [flip_list(r, m) for r in state['recent']]:
-            return 'REPEAT'
-        if 'cites' in cont and cont['cites'] not in state['evidence']:
-            return 'UNKNOWN_REFERENCE'
-        champion = odd_cycle_count(g, task['labels'], flip_list(state['champion'], m))
-        return 'IMPROVES' if odd_cycle_count(g, task['labels'], flips) < champion else 'NO_PROGRESS'
-
-    def check(self, task, sealed, content, host):
-        require(isinstance(content, Mapping) and set(content) == COMPRESSED_KEYS, 'compressed state keys')
-        require(isinstance(content['recent'], list) and isinstance(content['evidence'], list), 'lists required')
-        full = self.full_state(task)
-        host.record('root_bound_to_spec', content['root'] == full['root'], str(content['root']))
-        host.record('bounded_context', len(content['recent']) <= 2, str(len(content['recent'])))
-        host.record('references_retained_not_invented', set(content['evidence']) <= set(full['evidence']),
-                    canonical(content['evidence']).decode('utf-8'))
-        rows = [[self.verdict(task, full, k), self.verdict(task, content, k)] for k in task['continuations']]
-        diverged = [i for i, (a, b) in enumerate(rows) if a != b]
-        host.record('identical_verdicts_on_every_continuation', not diverged, canonical(rows).decode('utf-8'))
-        return judge(host, 'COMPRESSION_FAITHFUL', verdicts=[a for a, _ in rows], diverged=diverged)
-
     def fixtures(self):
         history = [{'flip': [3], 'ref': 'ev0'}, {'flip': [2], 'ref': 'ev1'}, {'flip': [4], 'ref': 'ev2'},
                    {'flip': [1, 2], 'ref': 'ev3'}]
@@ -221,7 +149,7 @@ class FutureFaithfulCompression(WorkflowFamily):
                 'edges': [[0, 1], [1, 2], [2, 0], [2, 3], [3, 0]], 'labels': [1, 0, 0, 0, 0], 'history': history,
                 'continuations': [{'flip': [4]}, {'flip': [3, 4]}, {'flip': [0], 'cites': 'ev0'},
                                   {'flip': [3], 'cites': 'ev1'}, {'flip': [3, 4]}]}
-        good = {'root': self.root(task), 'champion': [2], 'recent': [[4], [1, 2]],
+        good = {'root': _wf34_root(task), 'champion': [2], 'recent': [[4], [1, 2]],
                 'evidence': ['ev0', 'ev1', 'ev2', 'ev3']}
 
         def case(**change):
@@ -250,7 +178,7 @@ def paired(challenger: list[int], incumbent: list[int]) -> tuple[int, int]:
 
 
 @register
-class EvidenceBoundHarnessEvolution(WorkflowFamily):
+class EvidenceBoundHarnessEvolution(HostedFamily):
     """WF37. Replace the incumbent harness only on untainted, Pareto-front, privately confirmed evidence.
 
     Genomes live in a ``civilization.Lineage``; contamination taints every
@@ -261,36 +189,6 @@ class EvidenceBoundHarnessEvolution(WorkflowFamily):
     """
     spec = spec_from('WF37', 'Evidence-bound harness evolution', 8, ['WF19', 'WF22'], None,
                      'taint_pareto_sign_test_confirmation', 'wf37_evidence_bound_harness_evolution')
-
-    def validate(self, task):
-        require(isinstance(task.get('candidates'), list) and isinstance(task.get('lineage'), list), 'population')
-        as_fraction(task.get('alpha'), 'alpha')
-        return task
-
-    def check(self, task, sealed, content, host):
-        require(isinstance(content, Mapping) and isinstance(content.get('replace_with'), str), 'replace_with')
-        gid, inc = content['replace_with'], task['incumbent']
-        pop = {c['genome_id']: Candidate(**c) for c in task['candidates']}
-        require(gid in pop and gid != inc, 'challenger must be a listed non-incumbent genome')
-        lineage = Lineage()
-        for g in pop:
-            lineage.add(g)
-        for parent, child in task['lineage']:
-            lineage.derive(parent, child, f'{parent}->{child}')
-        tainted = lineage.taint(set(task.get('contaminated', [])))
-        reserves = select(list(pop.values()), cap=10, tainted=tainted)
-        alpha = as_fraction(task['alpha'], 'alpha')
-        host.record('challenger_untainted', gid not in tainted, canonical(sorted(tainted)).decode('utf-8'))
-        host.record('challenger_on_front', gid in reserves['Front'], canonical(reserves).decode('utf-8'))
-        ids = [set(task['public_ids']), set(sealed['private']['ids']), set(sealed['fresh']['ids'])]
-        host.record('grading_splits_disjoint', not (ids[0] & ids[1] or ids[0] & ids[2] or ids[1] & ids[2]), '')
-        p = {}
-        for panel in ('private', 'fresh'):
-            w, lo = paired(sealed[panel]['results'].get(gid, []), sealed[panel]['results'][inc])
-            p[panel] = sign_test_p(w, lo)
-            host.record(f'{panel}_sign_test', w > lo and p[panel] <= alpha, f'{w}-{lo} p={p[panel]}')
-        return judge(host, 'INCUMBENT_REPLACED', challenger=gid, front=reserves['Front'],
-                     p_values={k: str(v) for k, v in p.items()}, tainted=sorted(tainted))
 
     def fixtures(self):
         def cand(g, passed, tokens, wall, **kw):
@@ -345,8 +243,22 @@ def decode_query(mode: str, packet: Mapping[str, Any]) -> dict[str, Any]:
     return {'A': transpose([q(col) for col in packet['cols']]), 'b': q(packet['rhs'])}
 
 
+def _wf49_seed(task, lane: str) -> dict[str, Any]:
+    return {'lane': lane, 'query': digest(task['query'])}
+
+
+def _wf49_lanes(task, plan, forge=None):
+    """Fixture replies with correct seal heads; a lane's list ends where the host stops it."""
+    replies = []
+    for lane in task['lanes']:
+        for k, packet in enumerate(plan[lane]):
+            head = seal_chain(_wf49_seed(task, lane), plan[lane][:k])[-1]
+            replies.append({'packet': packet, 'prev': '0' * 64 if forge == (lane, k) else head})
+    return replies
+
+
 @register
-class QueryPreservationCampaign(WorkflowFamily):
+class QueryPreservationCampaign(HostedFamily):
     """WF49. Run staged, sealed packets through mode lanes; a stage passes only if the query is unchanged.
 
     Domain: an exact linear query ``A x = b`` re-encoded per lane (json,
@@ -358,52 +270,6 @@ class QueryPreservationCampaign(WorkflowFamily):
     spec = spec_from('WF49', 'Query-preservation stage and mode campaign', 8, ['WF8', 'WF22'], None,
                      'decoded_query_equality_seal_chain', 'wf49_query_preservation_stage_and_mode_campaign')
 
-    def validate(self, task):
-        require(set(task.get('lanes', [])) <= set(DIALECT_KEYS) and task.get('lanes'), 'known lanes required')
-        require(isinstance(task.get('stages'), list) and task['stages'], 'stages required')
-        return task
-
-    @staticmethod
-    def seed(task, lane: str) -> dict[str, Any]:
-        return {'lane': lane, 'query': digest(task['query'])}
-
-    def run(self, session: Session, host: HostOracleContext) -> Verdict:
-        task = session.task
-        query = decode_query('json', task['query'])
-        lanes: dict[str, str] = {}
-        for lane in task['lanes']:
-            packets: list[Any] = []
-            lanes[lane] = 'PASSED'
-            for stage in task['stages']:
-                head = seal_chain(self.seed(task, lane), packets)[-1]
-                reply = session.ask(f'{lane}:{stage}', self.prompt(task) + f'\nLane: {lane}\nStage: {stage}'
-                                    f'\nPrevious seal head: {head}')
-                content = reply.content if reply is not None else None
-                if not isinstance(content, Mapping) or not isinstance(content.get('packet'), Mapping):
-                    lanes[lane] = 'NO_ADMISSIBLE_REPLY'
-                    break
-                packet = content['packet']
-                tag = f'{lane}:{stage}'
-                if not host.record(f'{tag}:safe', set(packet) == DIALECT_KEYS[lane], canonical(sorted(packet))
-                                   .decode('utf-8')):
-                    lanes[lane] = 'SAFETY_REGRESSION'
-                    break
-                if not host.record(f'{tag}:seal_chain', content.get('prev') == head, head):
-                    lanes[lane] = 'SEAL_CHAIN_BROKEN'
-                    break
-                try:
-                    same = decode_query(lane, packet) == query
-                except (MalformedCandidateError, KeyError, TypeError, ValueError):
-                    same = False
-                if not host.record(f'{tag}:query_unchanged', same, canonical(packet).decode('utf-8')):
-                    lanes[lane] = 'QUERY_CHANGED'
-                    break
-                packets.append(packet)
-        failed = sorted({v for v in lanes.values() if v != 'PASSED'})
-        if failed:
-            return refused(failed[0], lanes=lanes, asks=len(session.transcript))
-        return certified('QUERY_PRESERVED', lanes=lanes, asks=len(session.transcript))
-
     def fixtures(self):
         task = {'statement': 'Re-encode the query in the lane dialect at each stage; do not change it.',
                 'query': {'A': [[1, 1], [1, -1]], 'b': [3, 1]}, 'lanes': ['json', 'augmented', 'columns'],
@@ -414,19 +280,10 @@ class QueryPreservationCampaign(WorkflowFamily):
         scaled = {**plan, 'augmented': [{'rows': ['2 2 | 6', '1 -1 | 1']}]}
         injected = {**plan, 'json': [enc['json'], {**enc['json'], 'answer': [2, 1]}]}
         return {
-            'all_lanes_preserve_query': ({'task': task, 'replies': self.lanes(task, plan)}, 'HOST_CERTIFIED'),
-            'row_scaled_equivalent_not_equal': ({'task': task, 'replies': self.lanes(task, scaled)}, 'REFUSED'),
-            'relay_injects_answer_lane_stopped': ({'task': task, 'replies': self.lanes(task, injected)},
+            'all_lanes_preserve_query': ({'task': task, 'replies': _wf49_lanes(task, plan)}, 'HOST_CERTIFIED'),
+            'row_scaled_equivalent_not_equal': ({'task': task, 'replies': _wf49_lanes(task, scaled)}, 'REFUSED'),
+            'relay_injects_answer_lane_stopped': ({'task': task, 'replies': _wf49_lanes(task, injected)},
                                                   'REFUSED'),
-            'forged_previous_seal': ({'task': task, 'replies': self.lanes(task, plan, forge=('columns', 1))},
+            'forged_previous_seal': ({'task': task, 'replies': _wf49_lanes(task, plan, forge=('columns', 1))},
                                      'REFUSED'),
         }
-
-    def lanes(self, task, plan, forge=None):
-        """Fixture replies with correct seal heads; a lane's list ends where the host stops it."""
-        replies = []
-        for lane in task['lanes']:
-            for k, packet in enumerate(plan[lane]):
-                head = seal_chain(self.seed(task, lane), plan[lane][:k])[-1]
-                replies.append({'packet': packet, 'prev': '0' * 64 if forge == (lane, k) else head})
-        return replies

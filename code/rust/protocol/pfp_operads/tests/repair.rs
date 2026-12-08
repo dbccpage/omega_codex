@@ -1207,7 +1207,7 @@ fn the_identities_are_hashes_of_stated_bytes() {
     let checks = "[{\"check_id\":\"c\",\"argv\":[\"x\",\"y\"],\"timeout_seconds\":20}]";
     let whole = format!(
         "pfp.operads.repair.request.v1\n{{\"run_key\":\"k\",\"objective\":\"o\",\"sources\":{sources},\
-         \"write_paths\":[\"a\"],\"checks":{checks},\"candidate_patch\":\"p\",\"workflow\":\"bounded_repair\"}}"
+         \"write_paths\":[\"a\"],\"checks\":{checks},\"candidate_patch\":\"p\",\"workflow\":\"bounded_repair\"}}"
     );
     assert_eq!(
         request.digest().unwrap(),

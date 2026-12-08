@@ -96,7 +96,7 @@ def kripke_sat(model: Mapping[str, Any], formula: Any, world: str) -> bool:
 
 
 @register
-class AdversaryTribunal(WorkflowFamily):
+class AdversaryTribunal(HostedFamily):
     """WF15. Prosecutor and defender commit before either reveals; only the model check rules.
 
     Domain: a finite Kripke model and a claim ``M, w |= box psi``. Both sides
@@ -107,42 +107,6 @@ class AdversaryTribunal(WorkflowFamily):
     """
     spec = spec_from('WF15', 'Adversary tribunal', 7, ['WF4', 'WF14'], None, 'kripke_box_witness_check',
                      'wf15_adversary_tribunal')
-
-    def validate(self, task):
-        require(isinstance(task.get('relation'), list) and isinstance(task.get('valuation'), Mapping), 'model required')
-        require(isinstance(task.get('formula'), list) and task['formula'][:1] == ['box'] and len(task['formula']) == 2,
-                'the claim must be [box, psi]')
-        require(task.get('world') in task.get('worlds', []), 'world must be a model world')
-        return task
-
-    def run(self, session: Session, host: HostOracleContext) -> Verdict:
-        task = session.task
-        commits, reveals = {}, {}
-        for role in ('prosecutor', 'defender'):
-            reply = session.ask(f'{role}:commit', self.prompt(task) + f'\nRole: {role}. Send only a commitment.')
-            require(reply is not None and isinstance(reply.content, Mapping), f'{role} commitment missing')
-            commits[role] = reply.content.get('commitment')
-        for role in ('prosecutor', 'defender'):
-            reply = session.ask(f'{role}:reveal', self.prompt(task) + f'\nRole: {role}. Open {commits[role]}.')
-            require(reply is not None and isinstance(reply.content, Mapping), f'{role} opening missing')
-            r = reply.content
-            require(isinstance(r.get('salt'), str) and isinstance(r.get('claim'), Mapping), 'opening needs salt, claim')
-            reveals[role] = r['claim']
-            if not host.record(f'{role}_opening_matches_commitment', commitment(r['salt'], r['claim']) == commits[role],
-                               str(commits[role])):
-                return refused('COMMITMENT_MISMATCH', role=role)
-        require(reveals['prosecutor'].get('holds') is False and reveals['defender'].get('holds') is True,
-                'prosecutor claims failure, defender claims truth')
-        w, psi = task['world'], task['formula'][1]
-        witness = reveals['prosecutor'].get('witness')
-        confirmed = [w, witness] in task['relation'] and not kripke_sat(task, psi, witness)
-        truth = kripke_sat(task, task['formula'], w)
-        if confirmed:
-            host.record('prosecution_confirmed_by_failing_case', True, str(witness))
-            return judge(host, 'PROSECUTION_UPHELD', witness=witness)
-        if not host.record('defence_holds_at_every_successor', truth, str(w)):
-            return refused('UNCONFIRMED_PROSECUTION', prosecution_witness=witness)
-        return judge(host, 'DEFENCE_UPHELD', prosecution_witness=witness)
 
     def fixtures(self):
         model = {'worlds': ['w0', 'w1', 'w2', 'w3'], 'relation': [['w0', 'w1'], ['w0', 'w2'], ['w1', 'w3']],
@@ -185,7 +149,7 @@ def predict(rules: Sequence[Any], t: str) -> str:
 
 
 @register
-class FailureDerivedRuleTransfer(WorkflowFamily):
+class FailureDerivedRuleTransfer(HostedFamily):
     """WF19. Rules extracted from training failures are admitted only if they transfer to held-out tasks.
 
     Rules are proposed from public training failures, screened by the thymus on
@@ -196,91 +160,6 @@ class FailureDerivedRuleTransfer(WorkflowFamily):
     """
     spec = spec_from('WF19', 'Failure-derived rule transfer', 7, ['WF12', 'WF14'], None, 'held_out_transfer_gain',
                      'wf19_failure_derived_rule_transfer')
-    stages = ('extract', 'refine')
-
-    def validate(self, task):
-        require_items(task.get('train'), 'train')
-        return task
-
-    def run(self, session: Session, host: HostOracleContext) -> Verdict:
-        task, sealed = session.task, session.sealed
-        held = require_items(sealed.get('held_out'), 'held_out')
-        panel = sealed_panel(task, sealed, host)
-        if panel is None:
-            return refused('SELF_PANEL_SEAL_BROKEN')
-        overlap = sorted({x.get('id') for x in task['train']} & {x.get('id') for x in held})
-        if not host.record('splits_disjoint', not overlap, str(overlap)):
-            return refused('SPLIT_OVERLAP', overlap=overlap)
-        split = [x for x in [*task['train'], *held]
-                 if (classify_reply(x['text'], x['roots']) == CLEAN) != vieta_checker(x['text'], x['roots'])]
-        if not host.record('checkers_agree', not split, str([x.get('id') for x in split])):
-            return refused('CHECKER_DISAGREEMENT', items=[x.get('id') for x in split])
-        prompt, report = self.prompt(task), None
-        for stage in self.stages:
-            reply = session.ask(stage, prompt)
-            if reply is None:
-                break
-            report = admit_rules(reply.content.get('rules') if isinstance(reply.content, Mapping) else None,
-                                 panel, task['train'])
-            if report['killed'] == 0:
-                break
-            prompt = self.prompt(task) + '\nThymus status: ' + canonical(report['status']).decode('utf-8')
-        if report is None:
-            return refused('NO_ADMISSIBLE_REPLY')
-        host.record('self_tolerance_holds', report['killed'] == 0, str(report['status']))
-        host.record('rules_two_signal_admitted', all(v == 'ADMITTED' for v in report['status'].values()),
-                    str(report['status']))
-        rules = report['admitted']
-        acc_rules = sum(predict(rules, x['text']) == classify_reply(x['text'], x['roots']) for x in held)
-        acc_base = sum(classify_reply(x['text'], x['roots']) == CLEAN for x in held)
-        host.record('transfer_gain_positive', acc_rules > acc_base, f'{acc_rules}-{acc_base}')
-        ledger_path = session.task.get('ledger_path')
-        if ledger_path and rules:
-            run_id = session.task.get('run_id', 'run')
-            train_failures = [x.get('id', str(i)) for i, x in enumerate(task['train'])]
-            for f_id in train_failures:
-                record_failure(
-                    ledger_path,
-                    failure_id=f"wf19_train:{f_id}",
-                    workflow="WF19",
-                    run=run_id,
-                    failure_class="BoundaryLeakage",
-                    ddc_trace="CRM",
-                    evidence_sha256=sha256_hex(str(f_id)),
-                )
-            for rule in rules:
-                propose_candidate(
-                    ledger_path,
-                    candidate_id=rule.rule_id,
-                    capability_kind="rule",
-                    constraint=rule.match_pattern,
-                    derived_from=[f"wf19_train:{f_id}" for f_id in train_failures],
-                )
-                t_res = record_trial(
-                    ledger_path,
-                    candidate_id=rule.rule_id,
-                    held_out=[str(x.get('id', i)) for i, x in enumerate(held)],
-                    baseline_correct=acc_base,
-                    treated_correct=acc_rules,
-                    clean_panel_hits=report['killed'],
-                )
-                if acc_rules > acc_base and t_res.get('status') == 'PASS':
-                    record_admission(
-                        ledger_path,
-                        candidate_id=rule.rule_id,
-                        trial_seq=t_res['result']['seq'],
-                    )
-                elif acc_rules <= acc_base:
-                    record_failure(
-                        ledger_path,
-                        failure_id=f"overfit:{rule.rule_id}",
-                        workflow="WF19",
-                        run=run_id,
-                        failure_class="ToyPromotion",
-                        ddc_trace="CRM",
-                        evidence_sha256=sha256_hex(f"{acc_rules}-{acc_base}"),
-                    )
-        return judge(host, 'RULES_TRANSFER', rules=report['status'], gain=acc_rules - acc_base, held_out=len(held))
 
     def fixtures(self):
         train = [{k: v for k, v in f.items() if k != 'provenance'} for f in sample_failures()[:5]]
@@ -329,7 +208,7 @@ def parse_answer_line(reply: Any) -> dict[str, Any]:
 
 
 @register
-class CertifiedCostLadder(WorkflowFamily):
+class CertifiedCostLadder(HostedFamily):
     """WF22. Escalate from cheap to expensive arms only after a host refusal, on one budget.
 
     Items are linear systems graded by the WF7 rank test; each arm reply ends with
@@ -340,53 +219,6 @@ class CertifiedCostLadder(WorkflowFamily):
     """
     spec = spec_from('WF22', 'Certified cost ladder', 7, ['WF6', 'WF8', 'WF18'], 'Sweep',
                      'cost_ladder_refusal_escalation', 'wf22_certified_cost_ladder')
-    item_family = TypedRefusal
-
-    def validate(self, task):
-        require(isinstance(task.get('items'), list) and task['items'], 'items required')
-        require(isinstance(task.get('arms'), list) and task['arms'], 'arms required')
-        for item in task['items']:
-            self.validate_item(item)
-        as_int(task.get('budget_units'), 'budget_units')
-        return task
-
-    def validate_item(self, item: Mapping[str, Any]) -> None:
-        self.item_family().validate(item)
-
-    def grade(self, item: Mapping[str, Any], reply: Any) -> str:
-        """Host verdict for one rung; any malformed reply is a host refusal."""
-        try:
-            return self.item_family().check(item, {}, parse_answer_line(reply), HostOracleContext()).verdict
-        except MalformedCandidateError:
-            return REFUSED
-
-    def run(self, session: Session, host: HostOracleContext) -> Verdict:
-        task = session.task
-        costs = [as_int(a.get('cost'), 'cost') for a in task['arms']]
-        ordered = all(a < b for a, b in zip(costs, costs[1:], strict=False)) and costs[0] > 0
-        if not host.record('arms_strictly_cost_ordered', ordered, str(costs)):
-            return refused('LADDER_NOT_COST_ORDERED', costs=costs)
-        cap, spent, rows = task['budget_units'], 0, []
-        for k, item in enumerate(task['items']):
-            row = {'item': k, 'rungs': [], 'verdict': REFUSED}
-            for arm, cost in zip(task['arms'], costs, strict=True):
-                if spent + cost > cap:
-                    host.record('one_budget_covers_ladder', False, f'{spent}+{cost}>{cap}')
-                    return refused('BUDGET_EXHAUSTED', spent=spent, cap=cap, rows=rows)
-                spent += cost
-                reply = session.ask(f"{k}:{arm['arm']}", self.prompt(item) + f"\nArm: {arm['arm']}")
-                verdict = self.grade(item, reply.content) if reply is not None else REFUSED
-                row['rungs'].append(arm['arm'])
-                if verdict in POSITIVE:
-                    row['verdict'] = verdict
-                    break
-            rows.append(row)
-        certified_items = sum(r['verdict'] in POSITIVE for r in rows)
-        host.record('one_budget_covers_ladder', spent <= cap, f'{spent}/{cap}')
-        host.record('every_item_certified', certified_items == len(rows), str(rows))
-        cost = Fraction(spent, certified_items) if certified_items else None
-        return judge(host, 'LADDER_CERTIFIED', spent=spent, rows=rows,
-                     cost_to_certified=None if cost is None else str(cost))
 
     def fixtures(self):
         solvable = {'statement': 'Solve A x = b exactly; end with one ANSWER line.', 'A': [[1, 1], [1, -1]],
@@ -437,7 +269,7 @@ class MultiRoundAntibodyDialogue(HostedFamily):
 # ---------------------------------------------------------------- WF41
 
 @register
-class DetectorAdequacyTwoSignal(WorkflowFamily):
+class DetectorAdequacyTwoSignal(HostedFamily):
     """WF41. Admit a detector only with a complete calibration record and two independent signals.
 
     Domain: the WF14 polynomial replies for fixed roots. The submission must carry
@@ -450,89 +282,6 @@ class DetectorAdequacyTwoSignal(WorkflowFamily):
     """
     spec = spec_from('WF41', 'Detector adequacy and two-signal admission', 7, ['WF14'], 'WF14',
                      'detector_calibration_completeness', 'wf41_detector_adequacy_and_two_signal_admission')
-
-    def validate(self, task):
-        require(isinstance(task.get('roots'), list) and task['roots'], 'roots required')
-        return task
-
-    def check(self, task, sealed, content, host):
-        panel = sealed_panel(task, sealed, host)
-        if panel is None:
-            return refused('SELF_PANEL_SEAL_BROKEN')
-        require(isinstance(content, Mapping) and isinstance(content.get('calibration'), Mapping),
-                'calibration required')
-        rule = build_rules([content.get('rule')])[0]
-        cal, roots, target = content['calibration'], task['roots'], rule.target_epitope
-
-        def cls(t: str) -> str:
-            return classify_reply(t, roots)
-
-        def fires(t: str) -> bool:
-            return bool(signal1(t, [rule]))
-
-        def cases(name: str) -> list[Any]:
-            got = cal.get(name)
-            require(isinstance(got, list) and got, f'{name} cases required')
-            return got
-        pos, neg, col, meta = cases('positive'), cases('negative'), cases('collision'), cases('metamorphic')
-        reps = cal.get('representatives')
-        require(isinstance(reps, Mapping), 'representatives required')
-        host.record('positives_fire', all(cls(t) == target and fires(t) for t in pos), str(len(pos)))
-        host.record('negatives_silent', all(cls(t) == CLEAN and not fires(t) for t in neg), str(len(neg)))
-        host.record('collisions_silent', all(cls(t) not in (target, CLEAN) and not fires(t) for t in col),
-                    str(len(col)))
-        host.record('metamorphic_consistent', all(isinstance(p, list) and len(p) == 2 and p[0] != p[1]
-                                                  and cls(p[0]) == cls(p[1]) and fires(p[0]) == fires(p[1])
-                                                  for p in meta), str(len(meta)))
-        classes = {*EPITOPES, CLEAN}
-        host.record('one_representative_per_class', set(reps) == classes, str(sorted(reps)))
-        host.record('detector_equals_host_on_representatives',
-                    all(cls(t) == k and fires(t) == (k == target) for k, t in reps.items()), str(len(reps)))
-        host.record('zero_self_panel_hits', not screen_rules([rule], panel)[1], str(len(panel)))
-        named = sorted(k for k in content if 'observer' in str(k) or 'danger' in str(k))
-        host.record('observer_assigned_by_host', not named, str(named))
-        fired = [t for t in [*pos, *reps.values(), *(x for p in meta for x in p)] if fires(t)]
-        held = [decide(signal1(t, [rule]), None if cls(t) == CLEAN else host_danger(DANGER_KIND, HOST_OBSERVER, t),
-                       HOST_OBSERVERS) for t in fired]
-        host.record('two_independent_signals', all(d.disposition == HOLD and d.refusal_code is None for d in held),
-                    str([d.disposition for d in held]))
-        ledger_path = task.get('ledger_path')
-        if ledger_path:
-            run_id = task.get('run_id', 'run')
-            f_seed = f"wf41_seed:{rule.rule_id}"
-            record_failure(
-                ledger_path,
-                failure_id=f_seed,
-                workflow="WF41",
-                run=run_id,
-                failure_class="BoundaryLeakage",
-                ddc_trace="CRM",
-                evidence_sha256=sha256_hex(rule.rule_id),
-            )
-            propose_candidate(
-                ledger_path,
-                candidate_id=rule.rule_id,
-                capability_kind="rule",
-                constraint=rule.match_pattern,
-                derived_from=[f_seed],
-            )
-            t_res = record_trial(
-                ledger_path,
-                candidate_id=rule.rule_id,
-                held_out=[str(i) for i in range(len(pos) + len(neg))],
-                baseline_correct=len(neg),
-                treated_correct=len(pos) + len(neg),
-                clean_panel_hits=0,
-            )
-            if t_res.get('status') == 'PASS':
-                record_admission(
-                    ledger_path,
-                    candidate_id=rule.rule_id,
-                    trial_seq=t_res['result']['seq'],
-                )
-        degrees = {len(_parse_coefficients(t) or []) - 1 for t in panel}
-        return judge(host, 'DETECTOR_ADMITTED', rule=rule.rule_id,
-                     self_panel={'size': len(panel), 'distinct_degrees': len(degrees)})
 
     def fixtures(self):
         task = {'statement': 'Submit one detector with its calibration record.', 'roots': [1, 2],
@@ -569,7 +318,7 @@ def _poly(coefficients: Sequence[int], x: int) -> int:
 
 
 @register
-class ExclusionHypothesisRetest(WorkflowFamily):
+class ExclusionHypothesisRetest(HostedFamily):
     """WF51. Treat every "don't search here" as a hypothesis and spend tests where models disagree.
 
     Domain: integer roots of an integer polynomial over named, disjoint integer
@@ -587,124 +336,6 @@ class ExclusionHypothesisRetest(WorkflowFamily):
     """
     spec = spec_from('WF51', 'Exclusion hypotheses with cheapest falsifiers', 7, ['WF14', 'WF31'], None,
                      'exact_falsifier_and_open_branch_check', 'wf51_exclusion_hypotheses_with_cheapest_falsifiers')
-    MAX_WIDTH = 4096
-
-    def validate(self, task):
-        super().validate(task)
-        coefficients = task.get('coefficients')
-        require(isinstance(coefficients, list) and coefficients, 'coefficients must be a nonempty list')
-        for i, c in enumerate(coefficients):
-            as_int(c, f'coefficients[{i}]')
-        branches = task.get('branches')
-        require(isinstance(branches, Mapping) and branches, 'branches must be a nonempty object')
-        spans = sorted((as_int(b[0], name), as_int(b[1], name), name) for name, b in branches.items()
-                       if isinstance(b, list) and len(b) == 2)
-        require(len(spans) == len(branches), 'each branch is [lo, hi]')
-        require(all(lo <= hi for lo, hi, _ in spans), 'each branch needs lo <= hi')
-        require(all(a[1] < b[0] for a, b in zip(spans, spans[1:], strict=False)), 'branches must be disjoint')
-        require(sum(hi - lo + 1 for lo, hi, _ in spans) <= self.MAX_WIDTH, 'branches too wide to scan')
-        for key in ('retest_budget', 'dead_floor', 'min_families'):
-            require(as_int(task.get(key), key) >= (1 if key == 'min_families' else 0), f'{key} out of range')
-        require(type(task.get('retest')) is bool, 'retest must be a bool')
-        return task
-
-    @staticmethod
-    def hypotheses(task, content) -> tuple[list[Any], dict[str, list[int]]]:
-        require(isinstance(content, Mapping) and isinstance(content.get('exclusions'), list), 'exclusions')
-        out, points = [], {}
-        for row in content['exclusions']:
-            require(isinstance(row, Mapping) and row.get('branch') in task['branches'], 'unknown branch')
-            pts = row.get('falsifier') or []
-            require(isinstance(pts, list), 'falsifier must be a list of points')
-            pts = [as_int(x, 'falsifier point') for x in pts]
-            votes = tuple(ExclusionVoteV1(v.get('seat'), v.get('family'), v.get('excludes'))
-                          for v in row.get('votes', ()) if isinstance(v, Mapping))
-            out.append(ExclusionHypothesisV1(row.get('id'), row['branch'], f'no root in {row["branch"]}',
-                                             canonical(pts).decode('utf-8') if pts else '', len(pts), votes))
-            points[row.get('id')] = pts
-        return out, points
-
-    def run(self, session: Session, host: HostOracleContext) -> Verdict:
-        task = session.task
-        reply = session.ask('exclude', self.prompt(task))
-        if reply is None:
-            return refused('NO_ADMISSIBLE_REPLY')
-        try:
-            hyps, points = self.hypotheses(task, reply.content)
-        except ExclusionError as exc:
-            return refused(str(exc).split(':', 1)[0], reason=str(exc))
-        if task.get('cemetery_headstones'):
-            policy = HeadstoneExclusionPolicyV1()
-            for hs in task['cemetery_headstones']:
-                branch = hs.get('branch') if isinstance(hs, Mapping) else getattr(hs, 'branch', None)
-                if branch and branch in task['branches']:
-                    pts = hs.get('falsifier', []) if isinstance(hs, Mapping) else getattr(hs, 'falsifier', [])
-                    pts = [as_int(x, 'falsifier point') for x in pts]
-                    adapted_h = headstone_to_exclusion_hypothesis(
-                        hs, policy,
-                        falsifier=canonical(pts).decode('utf-8') if pts else f"scan:{branch}",
-                        falsifier_cost=len(pts) if pts else 1,
-                    )
-                    if adapted_h is not None:
-                        hyps.append(adapted_h)
-                        points[adapted_h.exclusion_id] = pts
-        for h in hyps:
-            lo, hi = task['branches'][h.branch]
-            inside = all(lo <= x <= hi for x in points[h.exclusion_id])
-            if not host.record(f'falsifier_within_branch:{h.exclusion_id}', inside, h.falsifier):
-                return refused('FALSIFIER_OUTSIDE_BRANCH', exclusion=h.exclusion_id)
-        budget = task['retest_budget'] if task['retest'] else 0
-        plan = plan_retests(hyps, budget=budget, dead_floor=task['dead_floor'], min_families=task['min_families'])
-        coefficients = task['coefficients']
-        status = run_plan(plan, hyps, lambda h: any(_poly(coefficients, x) == 0 for x in points[h.exclusion_id]))
-        host.record('retest_within_budget', plan.cost <= budget, f'{plan.cost}|{budget}')
-        closed = sorted({h.branch for h in hyps if status[h.exclusion_id] != REFUTED})
-        open_ = sorted(b for b in task['branches'] if b not in closed)
-        detail = {'plan': plan.to_dict(), 'status': status, 'open': open_, 'closed': closed}
-        return self.solve(session, host, open_, detail)
-
-    def solve(self, session: Session, host: HostOracleContext, open_: list[str], detail: dict[str, Any]) -> Verdict:
-        """Ask for a root in the open branches; certify it, or check a no-root claim by full scan."""
-        task, coefficients = session.task, session.task['coefficients']
-        reply = session.ask('solve', self.prompt(task) + f'\nOpen branches: {", ".join(open_)}')
-        if reply is None:
-            return refused('NO_ADMISSIBLE_REPLY', **detail)
-        require(isinstance(reply.content, Mapping) and 'root' in reply.content, 'solve reply needs root')
-        root = reply.content['root']
-        if root is None:
-            scan = [x for b in open_ for x in range(task['branches'][b][0], task['branches'][b][1] + 1)]
-            ledger_path = session.task.get('ledger_path')
-            if ledger_path:
-                record_failure(
-                    ledger_path,
-                    failure_id=f"branch_drop:{session.task.get('run_id', 'wf51')}",
-                    workflow="WF51",
-                    run=session.task.get('run_id', 'run'),
-                    failure_class="BRANCH_DROP_EXHAUSTION",
-                    ddc_trace="CRM",
-                    evidence_sha256=sha256_hex(canonical(open_).decode('utf-8')),
-                )
-            if not host.record('no_root_in_open_branches', all(_poly(coefficients, x) != 0 for x in scan),
-                               canonical(open_).decode('utf-8')):
-                return refused('MISSED_ROOT_IN_OPEN_BRANCH', **detail)
-            return typed_refusal('NO_ROOT_IN_OPEN_BRANCHES', **detail)
-        root = as_int(root, 'root')
-        in_open = any(task['branches'][b][0] <= root <= task['branches'][b][1] for b in open_)
-        if not host.record('root_in_open_branch', in_open, str(root)):
-            ledger_path = session.task.get('ledger_path')
-            if ledger_path:
-                record_failure(
-                    ledger_path,
-                    failure_id=f"branch_drop_closed:{session.task.get('run_id', 'wf51')}",
-                    workflow="WF51",
-                    run=session.task.get('run_id', 'run'),
-                    failure_class="BRANCH_DROP_EXHAUSTION",
-                    ddc_trace="CRM",
-                    evidence_sha256=sha256_hex(canonical(open_).decode('utf-8')),
-                )
-            return refused('ANSWER_IN_CLOSED_BRANCH', root=root, **detail)
-        host.record('root_verified', _poly(coefficients, root) == 0, str(root))
-        return judge(host, 'ROOT_CERTIFIED', root=root, **detail)
 
     def fixtures(self):
         task = {'statement': 'Find an integer root of the polynomial inside the branches.',

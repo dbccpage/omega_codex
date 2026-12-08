@@ -115,7 +115,7 @@ fn path_manifest_root_matches_the_python_lifecycle() {
         "c08399ec6f38cb22f3147daef01d560c0a1816c1ebdca54b9dd96b59f9a89cf4"
     );
     assert_eq!(
-        path_manifest_root(&strings(&["lib.rs"]), &strings(&[".canon"])),
+        path_manifest_root(&strings(&["src/lib.rs"]), &strings(&[".canon"])),
         "ec35df5969e2ece3986bc0e0a0504aeca6c57949b091fdac2cc26b29196e80db"
     );
 }

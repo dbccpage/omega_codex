@@ -38,6 +38,9 @@ pub const DEFAULT_FORBIDDEN_CONSTRUCTS: &[&str] = &[
     "syntax",
     "declare_syntax_cat",
     "run_cmd",
+    "run_elab",
+    "run_meta",
+    "run_tac",
     "initialize",
     "builtin_initialize",
     "command_elab",
@@ -45,6 +48,11 @@ pub const DEFAULT_FORBIDDEN_CONSTRUCTS: &[&str] = &[
     "builtin_command_elab",
     "builtin_term_elab",
 ];
+
+/// Verifier-side metaprogramming constructs that execute arbitrary code during elaboration.
+/// Enforced by `scan_lean_sources` regardless of caller-supplied `forbidden_constructs`.
+pub const MANDATORY_FORBIDDEN_CONSTRUCTS: &[&str] =
+    &["run_cmd", "run_elab", "run_meta", "run_tac"];
 
 #[derive(Debug, Clone, Serialize, Deserialize, PartialEq, Eq)]
 pub struct SourceFinding {
@@ -143,11 +151,16 @@ pub fn scan_lean_sources(
     forbidden: &[String],
     reserved: &[String],
 ) -> LeanScanReport {
-    let forbidden_list: Vec<&str> = if forbidden.is_empty() {
+    let mut forbidden_list: Vec<&str> = if forbidden.is_empty() {
         DEFAULT_FORBIDDEN_CONSTRUCTS.to_vec()
     } else {
         forbidden.iter().map(|s| s.as_str()).collect()
     };
+    for mandatory in MANDATORY_FORBIDDEN_CONSTRUCTS {
+        if !forbidden_list.contains(mandatory) {
+            forbidden_list.push(mandatory);
+        }
+    }
     let reserved_list: Vec<&str> = reserved.iter().map(|s| s.as_str()).collect();
 
     let mut findings = Vec::new();
@@ -1020,6 +1033,44 @@ theorem bad : 2 + 2 = 5 := by
         };
         let receipt = audit_lean_verification(&req);
         assert_eq!(receipt.status, "PASS");
+    }
+
+    #[test]
+    fn test_mandatory_run_constructs_enforced_with_defaults_and_custom_list() {
+        let req_default = LeanScanRequest {
+            sources: vec![SourceFileEntry {
+                file: "Candidate.lean".to_string(),
+                content: "run_elab pure ()\n#eval 1\nrun_meta pure ()\nrun_tac skip\n".to_string(),
+            }],
+            forbidden_constructs: vec![],
+            reserved_identifiers: vec![],
+        };
+        let default_report = scan_lean_sources(
+            &req_default.sources,
+            &req_default.forbidden_constructs,
+            &req_default.reserved_identifiers,
+        );
+        assert!(!default_report.clean);
+        let found: BTreeSet<&str> = default_report
+            .findings
+            .iter()
+            .map(|f| f.construct.as_str())
+            .collect();
+        assert_eq!(found, BTreeSet::from(["run_elab", "run_meta", "run_tac"]));
+
+        let custom_only_sorry = vec!["sorry".to_string()];
+        let custom_report = scan_lean_sources(
+            &req_default.sources,
+            &custom_only_sorry,
+            &req_default.reserved_identifiers,
+        );
+        assert!(!custom_report.clean);
+        let custom_found: BTreeSet<&str> = custom_report
+            .findings
+            .iter()
+            .map(|f| f.construct.as_str())
+            .collect();
+        assert_eq!(custom_found, BTreeSet::from(["run_elab", "run_meta", "run_tac"]));
     }
 }
 

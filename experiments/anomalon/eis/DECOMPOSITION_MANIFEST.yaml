@@ -1,0 +1,217 @@
+schema_version: moscow.wave1_decomposition_manifest.v1
+topic: eis
+tier: tier1
+authority_effect: None
+genesis_effect: None
+file_count_policy: "Non-cache files on disk (excluding __pycache__ directories and .pyc files)."
+
+terms:
+  holds_on: "Direct read-only disk inspection of omega_codex_1@0f84e12180 (experiments/pfp/, experiments/woland/, code/rust/, education/anomalon/), experiments/anomalon/eis/DESIGN.md, experiments/anomalon/PHASE2_RESEARCH_DESIGN.md, and experiments/anomalon/wave0_spine_lock.json."
+  supplies_terms: "Disjoint Wave 1 Topic 5 (eis) ownership across experiments/pfp/, World B/C Rust reconciliation references, read-only cross-pillar dependencies, open decisions EIS-DEC-01..06 and DX1, and retained WF53 negative control."
+
+owned_pfp_paths:
+  - path: experiments/pfp/eis
+    kind: directory
+    file_count: 282
+    disposition: retain_in_place_dual_origin_oracle
+    notes: "272 deposited proposal_fidelity_protocol_pfp files plus 10 ATL-P006-009 v0.0 slice files."
+  - path: experiments/pfp/pfp/domain/immune
+    kind: directory
+    file_count: 12
+    disposition: quarantine_legacy_turn_loop_and_consolidate
+    notes: "Legacy Signal-2-alone DEFENSIVE_LOCKDOWN and Hill 1024 surface slated for quarantine."
+  - path: experiments/pfp/pfp_core/immunity.py
+    kind: file
+    file_count: 1
+    disposition: retain_offline_fallback_and_coordinate_wave4_parity
+    notes: "Coordinated Wave-4 parity update target (CHAL-12) alongside pfp_immune."
+  - path: experiments/pfp/pfp_core/immune_host.py
+    kind: file
+    file_count: 1
+    disposition: retain_cli_host_bridge_pending_pfp_immune_build
+    notes: "Resolves built pfp_immune binary via PFP_IMMUNE_BIN or PATH."
+  - path: experiments/pfp/pfp_core/caller_feedback.py
+    kind: file
+    file_count: 1
+    disposition: retain_caller_feedback_bridge
+    notes: "4-motion caller feedback bridge (CallerLineageContextV1, BoundImmuneStoreV1)."
+  - path: experiments/pfp/pfp_core/exclusions.py
+    kind: file
+    file_count: 1
+    disposition: retain_exclusion_store_bridge
+  - path: experiments/pfp/pfp_core/wave4_parity_harness.py
+    kind: file
+    file_count: 1
+    disposition: coordinate_wave4_parity_update_chal12
+  - path: experiments/pfp/code/rust/core_epistemic_immune_system
+    kind: directory
+    file_count: 36
+    disposition: archival_snapshot_superseded_by_world_b
+    notes: "Frozen archival snapshot per Wave 0 D-wo_005-1 lock."
+  - path: experiments/pfp/docs/06_EXPANSION_PLAN_EIS.md
+    kind: file
+    file_count: 1
+    disposition: retain_expansion_spec_reference
+
+owned_woland_paths: []
+
+world_b_rust_owners:
+  - path: code/rust/protocol/epistemic_immune_system
+    kind: directory
+    file_count: 48
+    package: omega_epistemic_immune_system
+    role: sovereign_eis_crate
+  - path: code/rust/protocol/pfp_immune
+    kind: directory
+    file_count: 3
+    package: pfp_immune
+    role: sovereign_eis_cli_host
+  - path: code/rust/runtime/symbol_host_runtime/immune_fence.rs
+    kind: file
+    file_count: 1
+    package: engine_symbol_host_runtime
+    role: bounded_immune_fence_renderer
+
+world_c_rust_references:
+  - path: code/rust/anomalon/crates_rs/pfp_immune
+    kind: directory
+    file_count: 2
+    status: unwired_wave2_reconciliation_reference
+
+read_only_dependencies:
+  - path: experiments/woland/06_RUST_CRATES_MATH_OPERADS_IMMUNE_PCIV.md
+    kind: file
+    file_count: 1
+    owner: woland
+    role: rust_crate_inventory_reference
+  - path: experiments/woland/design/03_PCIV_AND_EIS_LIFECYCLE.md
+    kind: file
+    file_count: 1
+    owner: pciv
+    role: pciv_eis_lifecycle_reference
+  - path: experiments/woland/design/P3_PCIV_AND_EIS_LIFECYCLE.md
+    kind: file
+    file_count: 1
+    owner: pciv
+    role: pciv_eis_lifecycle_precision_reference
+  - path: experiments/woland/design/P5_CROSS_PILLAR_SEAM_GLUING.md
+    kind: file
+    file_count: 1
+    owner: woland
+    role: cross_pillar_seam_reference
+  - path: experiments/pfp/plans/03_eis_v0_migration_plan.md
+    kind: file
+    file_count: 1
+    owner: pfp
+    role: legacy_migration_plan_reference
+  - path: experiments/pfp/plans/04_eis_v0_to_v1rc_7day_plan.md
+    kind: file
+    file_count: 1
+    owner: pfp
+    role: legacy_7day_plan_reference
+  - path: experiments/pfp/tests/integration/test_eis_wave4_parity_harness.py
+    kind: file
+    file_count: 1
+    owner: pfp
+    role: wave4_parity_integration_consumer
+  - path: experiments/pfp/tests/integration/test_eis_caller_feedback_loop.py
+    kind: file
+    file_count: 1
+    owner: pfp
+    role: caller_feedback_integration_consumer
+  - path: experiments/pfp/workflows/wf53_industry_replacement_benchmark/README.md
+    kind: file
+    file_count: 1
+    owner: pfp
+    role: wf53_negative_control_reference
+  - path: code/rust/protocol/prompt_civilization/immune
+    kind: directory
+    file_count: 9
+    owner: pciv_world_b
+    role: duplicate_embedded_immune_target_for_eis_dec_02
+  - path: code/rust/protocol/prompt_civilization/pharmacy.rs
+    kind: file
+    file_count: 1
+    owner: pciv_world_b
+    role: innate_pharmacy_detectors_reference
+  - path: code/rust/protocol/pfp_operads/families/immune.rs
+    kind: file
+    file_count: 1
+    owner: operads_world_b
+    role: duplicate_immune_family_slated_for_ImmuneScreenPort_migration
+  - path: code/rust/lggr/evaluation/adequacy.rs
+    kind: file
+    file_count: 1
+    owner: lggr_world_b
+    role: external_adequacy_module_boundary_reference
+  - path: education/anomalon/003_oeeis
+    kind: directory
+    file_count: 72
+    owner: education
+    role: curriculum_and_oeeis_lean_provenance
+  - path: education/anomalon/000_oepfp/lean4/ThymusScreening.lean
+    kind: file
+    file_count: 1
+    owner: education
+    role: self_panel_soundness_lean_reference
+  - path: experiments/anomalon/operads/DESIGN.md
+    kind: file
+    file_count: 1
+    owner: operads
+    role: ImmuneScreenPort_inbound_port_spec
+  - path: experiments/anomalon/wave0_spine_lock.json
+    kind: file
+    file_count: 1
+    owner: wave0
+    role: shared_spine_lock_prerequisite
+
+exports:
+  - symbol: TwoSignalDangerGateV1
+    module: experiments/anomalon/eis/contracts.py
+    port: ImmuneScreenPort
+    consumers:
+      - operads
+      - pciv
+      - woland
+  - symbol: TregFdpCheckV1
+    module: experiments/anomalon/eis/contracts.py
+  - symbol: HillConsensusCheckV1
+    module: experiments/anomalon/eis/contracts.py
+
+open_decisions:
+  - id: EIS-DEC-01
+    summary: "Quarantine legacy pfp_turn_loop.rs and experiments/pfp/pfp/domain/immune/ Signal-2-alone DEFENSIVE_LOCKDOWN."
+    default_recommendation: "Option A: quarantine behind test-only golden replay (OBS-11)."
+    status: OPEN
+  - id: EIS-DEC-02
+    summary: "Consolidate the 4 immune engines onto omega_epistemic_immune_system and pfp_immune via ImmuneScreenPort."
+    default_recommendation: "Option A: route prompt_civilization/immune and pfp_operads/families/immune.rs onto sovereign EIS."
+    status: OPEN
+  - id: EIS-DEC-03
+    summary: "Keep AuthorityCeiling::TestOnly (test-only/ key prefix) vs production key custody DX1."
+    default_recommendation: "Option A: fail-closed TestOnly until DX1 human operator key policy is enrolled."
+    status: OPEN
+  - id: EIS-DEC-04
+    summary: "Add non-mutating TregSupervisor::propose_anergy and optional true_negatives distinguishing FDP from FPR."
+    default_recommendation: "Option A: non-mutating AnergyProposal with explicit FDP label."
+    status: OPEN
+  - id: EIS-DEC-05
+    summary: "Remove dead _exact: bool from clonal_selection.rs and update oeeis_residual_obligations.md."
+    default_recommendation: "Option A: unconditional BigRational parsing and doc sync."
+    status: OPEN
+  - id: EIS-DEC-06
+    summary: "Reconcile experiments/pfp/eis/ v0.0 (ATL-P006-009) with the deposited 272-file tree."
+    default_recommendation: "Option A: keep experiments/pfp/eis/code/pfp_eis/ as finite oracle and target live code/rust/."
+    status: OPEN
+  - id: DX1
+    summary: "Human operator production signing key custody policy beyond AuthorityCeiling::TestOnly."
+    default_recommendation: "Hold TestOnly fail-closed (EIS_AUTHZ_PRODUCTION_KEY) until external HSM/hardware custody spec."
+    status: OPEN
+
+negative_controls_retained:
+  - id: WF53
+    source: experiments/pfp/workflows/wf53_industry_replacement_benchmark/README.md
+    finding: "Zero offline delivery delta: pfp_eis_pciv_regulated equals direct_with_public_checks on t1-t4 (6/7 on t1/t2/t4, 5/6 on t3); decide() holds only on host danger."
+  - id: R2-R4
+    source: experiments/woland/design/05_AUTOPOIETIC_SWARM_ARCHITECTURE_AND_PROMPTS.md
+    finding: "In-prompt guidance delta -0.001 vs deterministic host enforcement +0.268."

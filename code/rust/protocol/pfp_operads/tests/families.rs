@@ -78,6 +78,8 @@ fn the_host_lists_its_families_in_workflow_order() {
              "host_check": "hml_separator_bisimulation_check"},
             {"workflow": "WF18", "name": "Dossier replay campaign",
              "host_check": "dossier_replay_reproduces_grades"},
+            {"workflow": "WF19", "name": "Failure-derived rule transfer",
+             "host_check": "held_out_transfer_gain"},
             {"workflow": "WF20", "name": "Derivation loop with lift grants",
              "host_check": "structural_lift_grant_loop"},
             {"workflow": "WF21", "name": "Structural prompt rewriting",
@@ -120,6 +122,8 @@ fn the_host_lists_its_families_in_workflow_order() {
              "host_check": "authority_guard_vector"},
             {"workflow": "WF40", "name": "Restart boundary after exhausted repair",
              "host_check": "cochain_trichotomy_boundary"},
+            {"workflow": "WF41", "name": "Detector adequacy and two-signal admission",
+             "host_check": "detector_calibration_completeness"},
             {"workflow": "WF42", "name": "Reasoning-trace validation",
              "host_check": "rational_lp_primal_dual_check"},
             {"workflow": "WF43", "name": "Gate-honesty and answer-free leak audit",
@@ -136,9 +140,11 @@ fn the_host_lists_its_families_in_workflow_order() {
              "host_check": "dual_checker_mutation_suite"},
             {"workflow": "WF49", "name": "Query-preservation stage and mode campaign",
              "host_check": "decoded_query_equality_seal_chain"},
+            {"workflow": "WF51", "name": "Exclusion hypotheses with cheapest falsifiers",
+             "host_check": "exact_falsifier_and_open_branch_check"},
         ]})
     );
-    assert_eq!(FAMILIES.len(), 42);
+    assert_eq!(FAMILIES.len(), 45);
 }
 
 #[test]
