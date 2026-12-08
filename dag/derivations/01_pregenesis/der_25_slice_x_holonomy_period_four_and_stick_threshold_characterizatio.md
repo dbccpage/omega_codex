@@ -44,6 +44,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-25: Exact Period-4 Two-Sheet Holonomy Characterization and Minimal n = 3 Reflection-Residual Carrier Threshold (N19-N20)
 
+- **Statement** Any base-intertwining lift `step : Bool x Bool -> Bool x Bool` has exact period 4 everywhere iff it has no 2-step fixed points iff its 2-step fiber holonomy flips the hidden sheet everywhere (`period_four_iff_sheet_flip_holonomy`), whereas period 2 occurs iff 2-step sheet holonomy is trivial (`period_two_iff_trivial_sheet_holonomy`). On `n`-slot binary stick reflection, `n = 1` has no mirror collapse (`n1_reflResidual_eq_hamming`), `n = 2` collapses all 1-stick pairs (`n2_single_sticks_mirror_collapse_but_zero_residual`), and `n = 3` (`Stick3`) is the exact minimal carrier exhibiting both mirror collapse and positive reflection residual (`n3_minimal_single_stick_reflection_witness`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host`, `M2_indexed_context_family`, and `M3_step_history_dynamics` (`OWE-01`, `OWE-04`), extending `DER-04` and `DER-21`. Minimality claim (`n = 3`): task = exhibit two distinct 1-stick pairs with `reflResidual = 0` and `reflResidual > 0` respectively; comparison class = `n`-slot `Stick_n` binary arrays modulo index reversal; cost measure = carrier slot count `n` (`n >= 3`).
+
+- **Discharges / Extends** Replaces arbitrary `n = 10` stick choices in `DER-22` with the exact minimal threshold `n = 3` and gives the complete iff classification of period-2 vs period-4 lifts on `Bool x Bool` (`fin4_sheet_equivariant_bijection`). Feeds `DER-22` and `OWE-08`.
+
+- **Counterexamples / Excluded Scope** For `n = 1` no distinct 1-stick mirror pair exists; for `n = 2`, `stickLeft` and `stickRight` have `reflResidual2 = 0` with no non-collapsing 1-stick pair remaining. Selecting period-4 sheet-flip over period-2 trivial lift remains open (`OWE-08`).
+
+- **Lean / Rust / Receipt Pointers** [ProfilePreorderAndGenerator Lean](../../../fm/lean/AnomalonCosmos/ProfilePreorderAndGenerator.lean) · [Lean receipt](evidence/lean_receipts/profile_preorder_and_generator_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+
+countermodel: On `Stick2` (`n = 2`), any pair of distinct 1-stick configurations is a mirror image with `reflResidual2 = 0`, leaving zero witness pairs with positive reflection residual (`n2_single_sticks_mirror_collapse_but_zero_residual`).
+
+obstructs: Binary carriers with fewer than `3` slots cannot simultaneously exhibit mirror collapse and positive reflection residual on 1-stick configurations.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

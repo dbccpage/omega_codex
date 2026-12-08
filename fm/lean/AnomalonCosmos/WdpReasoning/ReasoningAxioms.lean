@@ -7,7 +7,7 @@
                     no declaration, proof or comment of the original was edited.
                     Port notes (version drift): none.
    AuthorityEffect: None. -/
-import Imported.WdpReasoning.WitnessedReasoning
+import WdpReasoning.WitnessedReasoning
 
 #print axioms WitnessedReasoning.derivation_sound
 #print axioms WitnessedReasoning.derivable_is_model

@@ -27,6 +27,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # TFQ-0681: Caqd Single Step And Leading Linear Short Time Rate
 
+- **Statement** Single-step trajectory residuals obey `single_step_rate` with edge-rate equality (`sumEdgeRates_eq`), and the leading short-time error rate matches the summed local edge defect rates (`leading_linear_rate_matches_defect_sum`).
+
+- **Holds On (Terms)** Registered term is `S0_lean_core_host` (`OWE-01`), extending `TFQ-0680`. Holds on finite discrete single-step transitions over exact rational arithmetic in `ProjectionObstruction.CAQD.ShortTimeRate`.
+
+- **Discharges / Extends** Pins exact linear short-time scaling to local defect sums (`TFQ-0680`) and connects to simplicial Bianchi curvature structure in `TFQ-0682`.
+
+- **Counterexamples / Excluded Scope** Non-linear long-time remainder terms and steps missing local defect normalization fail linear rate matching; asymptotic continuum limits lie outside this finite node.
+
+- **Lean / Rust / Receipt Pointers** [CAQD ShortTimeRate Lean](../../../fm/lean/Math/ProjectionObstruction/CAQD/ShortTimeRate.lean) · [Lean receipt](evidence/lean_receipts/po_caqd_short_time_rate_verification.json) · [Rust PO CAQD](../../../code/rust/po/caqd.rs) · [Rust PO tests](../../../code/rust/tests/port/po/unit.rs)
+
+countermodel: A step sequence omitting nonzero edge-rate defects fails `leading_linear_rate_matches_defect_sum` even when average endpoint states agree.
+
+obstructs: Short-time linear error estimates cannot ignore local edge defect rates along the single-step decomposition.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

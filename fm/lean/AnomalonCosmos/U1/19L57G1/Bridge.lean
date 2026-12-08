@@ -7,9 +7,9 @@
                     Port notes (version drift): none.
    Renamed        : 2026-10-27, directory and namespace names only (lean4/RENAMES.json).
    AuthorityEffect: None. -/
-import Imported.GenesisDerivation.Derivation.Basic
-import Imported.GenesisDerivation.Derivation.Erasure
-import Imported.GenesisDerivation.Derivation.PrimDiff
+import DerivationBasic
+import Erasure
+import PrimDiff
 
 /-!
 # The bridge: provenance of the Primitive Difference ingredients

@@ -25,10 +25,23 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-20: Anchored Historical Seed Audit Record and Hash Manifest
 
+- **Statement** The 76 archived seed-audit files match their anchored Omega Codex record at `1864f8671706b0aa82db2dff8feeec29d440c2fc`, and the offline Rust verifier confirms exact file coverage, SHA-256 manifests, 25 recorded prompt/answer associations, and 9 conversation histories.
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` (`OWE-01`) and cryptographic SHA-256 custody relative to the pinned publication revision `1864f8671706b0aa82db2dff8feeec29d440c2fc`. There is no Lean proof module for `DER-20` (`lean_module: NONE`).
+
+- **Discharges / Extends** Grounds provenance custody of the seed audit archive (`der_20_seed_audit/seed_audit_2026-11-01/`) without altering individual historical judgments.
+
+- **Counterexamples / Excluded Scope** Hash custody relative to a historical publication commit does not validate mathematical soundness or mathematical completeness of the embedded informal dialogues, and modifying any manifest entry or chat file breaks the verified digest check.
+
+- **Lean / Rust / Receipt Pointers** [Frozen archive](der_20_seed_audit/seed_audit_2026-11-01/README.md) · [Publication inventory](der_20_seed_audit/migration_inventory.json) · [Migration record](der_20_seed_audit/migration.md) · [Rust verifier](../../../code/rust/checks/checks_g08/genesis_record.rs) · [Rust verifier tests](../../../code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs)
+
+countermodel: Any byte alteration in the 76 archived seed files or missing conversation log breaks the SHA-256 custody manifest check in `test_verify_genesis_record.rs`.
+
+obstructs: Publication hash custody alone cannot substitute for formal derivations or excuse omitted bytes in archival replay.
+
 ## §1. Mathematical Statement
 
-The [Atlas custody claim](../../../atlas/atlas_claim_ledger.md#der-20)
-corresponds to `DER-20` in the [DAG JSON](../../derivation_dag.json).
+The historical `atlas/atlas_claim_ledger.md#der-20` custody claim corresponds to `DER-20` in the [DAG JSON](../../derivation_dag.json).
 The 76 archived files match their first published Omega Codex record at
 `1864f8671706b0aa82db2dff8feeec29d440c2fc`. The Rust check verifies the exact
 file set and checksums, the 25 recorded prompt and answer associations, the

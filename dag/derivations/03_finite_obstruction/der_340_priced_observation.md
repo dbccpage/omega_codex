@@ -26,14 +26,28 @@ test_tiers:
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
-# DER-340 · Finite priced observation
+# DER-340: Finite priced observation
+
+- **Statement** Over finite state space `Fin n` and instrument shelf `Fin k` with free report and deterministic paid measurements, a fixed suite solves the question iff it hits the separating set of every equal-report, different-answer pair (`sufficient_iff_hits`, `fixedOpt_spec`). Report-first adaptive Bellman value `V` characterizes worst-case finite decision-tree cost (`V_bellman`, `optimalTree_spec`, `adaptiveOpt_spec`), satisfies `adaptiveOpt <= fixedOpt`, and both optima are finite iff no pair remains unseparated by the full shelf (`feasibility_iff`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` and `S2_symmetric_closure` (`OWE-01`, `OWE-03`), with decidable equality on reports, answers, and outcomes, natural price numerators (`same_rational_prices` under positive denominator rescaling), and deterministic state-independent reads. Task: exact question decoding inside each report fiber; comparison class: non-adaptive instrument subsets (`fixedOpt`) and deterministic adaptive read trees including repeated reads (`adaptiveOpt`); cost measure: total suite price vs worst-case path price (`V` / `fixedOpt` = `7` vs `4` on the 4-state witness, infinite on unresolved pairs).
+
+- **Discharges / Extends** Formalizes the finite priced-observation model (`99` checked Lean theorems) together with external OBL-04 correspondence (`376,306` exact comparisons) and mutation tests; feeds `DER-339`.
+
+- **Counterexamples / Excluded Scope** Whenever two states share the free report, differ in target answer, and agree on every instrument in `Fin k`, both `fixedOpt` and `adaptiveOpt` equal `inf` (`feasibility_iff`; submitted negative fixture). Approximate decoding, report monotonicity, and arbitrary LP/packing relaxations stay outside the claim.
+
+- **Lean / Rust / Receipt Pointers** [PricedObservation Lean](../../../fm/lean/Math/InformationTheory/PricedObservation.lean) · [Lean receipt](lean_receipts/priced_observation_verification.json) · [Digest test](../../../code/rust/checks/checks_g09/tests/priced_observation_digests.rs) · [Mutation tests](../../../code/rust/checks/checks_g09/tests/test_priced_observation_mutations.rs) · [Primitive check CLI](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs)
+
+countermodel: The submitted infeasible fixture exhibits two states `s1 != s2` with equal free reports, distinct target answers, and identical values across all shelf instruments, yielding no hitting suite (`feasibility_iff`) and infinite fixed/adaptive optimum (`V_eq_inf_iff`).
+
+obstructs: No finite fixed suite or adaptive read tree can decode a target question when an equal-report pair agrees across the entire available instrument shelf.
 
 ## §1. Mathematical Statement
 
-The [Atlas claim](../../../atlas/atlas_claim_ledger.md#der-340)
+The historical `atlas/atlas_claim_ledger.md#der-340` claim
 corresponds to `DER-340` in the [DAG JSON](../../derivation_dag.json).
 This derivation registers the exact finite part of GEN-WDP-47, §14.6 of the
-[archived WDP text](../../../atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/witnessed_difference_programme.md)
+historical WDP archive (`atlas/archive/020_finite_obstruction_calculus/070_witnessed_difference_programme/witnessed_difference_programme.md`)
 at Omega Codex revision `23625844698e11754968b147eaed837790862152`. The
 [original OBL-03 report](der_340/evidence/priced_observation.md) gives the
 source-to-theorem correspondence, including the historical scope decisions.
@@ -74,7 +88,7 @@ separates every such pair.
    four-state example, fixed cost 3 on the integer Fano example, and
    infeasibility on the submitted negative example.
 
-The [Lean source](../../../lean4/PricedObservation.lean) and its
+The [Lean source](../../../fm/lean/Math/InformationTheory/PricedObservation.lean) and its
 [source-bound receipt](lean_receipts/priced_observation_verification.json)
 cover 99 theorems. The receipt records 17 with no axioms, 29 using only
 `propext`, and 53 using `propext` and `Quot.sound`. DER-339 uses this
@@ -82,10 +96,10 @@ generic decision-tree model via its repair-correctness equivalence.
 
 ## §3. Computational Complexity / Mechanics
 
-- `checks_g02` [`check_primitive_difference`](../../../code/rust/checks/checks_g02/src/bin/check_primitive_difference.rs)
+- `checks_g02` [`check_primitive_difference`](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs)
   verifies the source binding and theorem axiom inventory for the module.
-- `checks_g09` [`priced_observation_digests` binary](../../../code/rust/checks/checks_g09/src/bin/priced_observation_digests.rs)
-  uses the [digest implementation](../../../code/rust/checks/checks_g09/src/priced_observation_digests.rs)
+- `checks_g09` `priced_observation_digests` binary (`code/rust/checks/checks_g09/src/bin/priced_observation_digests.rs` historical path)
+  uses the digest implementation (`code/rust/checks/checks_g09/src/priced_observation_digests.rs` historical path)
   to recompute the [statement digest table](der_340/evidence/priced_observation_statement_digests.json)
   from Lean. The [same-named test target](../../../code/rust/checks/checks_g09/tests/priced_observation_digests.rs)
   verifies the table covers the source declarations.
@@ -116,7 +130,7 @@ at commit `063b897e8bd41368c808b0ea7af3033c87079144`. The Git blob is
 `68208a43374f4b8aaf5dc14ce17734a5529f4580`. The SHA-256 is
 `16979282d63afafc3a6cb8297029c2415be8e6959a0a81ecbaaebfb5854b4778`.
 The run binds Codex commit `0f545f28ccdea87e610730303d3cd711d9c8a3c7`.
-The bound [Lean source](../../../lean4/PricedObservation.lean) and
+The bound [Lean source](../../../fm/lean/Math/InformationTheory/PricedObservation.lean) and
 [statement digest table](der_340/evidence/priced_observation_statement_digests.json)
 match their SHA-256 values in the archived record.
 

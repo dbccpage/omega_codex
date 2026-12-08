@@ -632,3 +632,152 @@ roots = [
 name = "MathDuplicateHomes"
 srcDir = "Math"
 roots = ["AlgebraicTopology.Cohomology.Singular.Coefficients", "Probability.EntangledGames.CoherentFilters", "Analysis.CircleDomains.Sobolev.ComplexCovectorWedge", "Probability.EntangledGames.CorrelatedSampling", "Analysis.CircleDomains.Selection.DustCover", "Probability.EntangledGames.Basic", "Analysis.CircleDomains.Topology.EuclideanPlaneCoordinates", "Probability.EntangledGames.FiniteProbability", "AlgebraicTopology.Cohomology.Singular.Functor", "Probability.EntangledGames.HilbertSchmidt", "Analysis.CircleDomains.Probability.IncreasingMeasureLimit", "Analysis.CircleDomains.Sobolev.IntegralLineAbsoluteContinuity", "AlgebraicTopology.Cohomology.Singular.LeftExactHomology", "Analysis.CircleDomains.LengthArea", "Analysis.CircleDomains.Sobolev.LineLIntegralAbsoluteContinuity", "AlgebraicGeometry.AbelianModuli.ReferenceFamily.LinearReflection", "Probability.EntangledGames.MeasurementTransport", "Probability.EntangledGames.Model", "Analysis.CircleDomains.Modulus.NormalizedArgumentBasic", "Probability.EntangledGames.Purification", "Probability.EntangledGames.RelativeEntropy", "Probability.EntangledGames.Resolvent", "Probability.EntangledGames.SamplingStrategy", "AlgebraicTopology.Cohomology.Singular.Basic", "Probability.EntangledGames.SpectralBins", "Probability.EntangledGames.SpectralEntropy"]
+
+# Core Anomalon Cosmos Init-only spine (v4.33.0, zero Mathlib)
+[[lean_lib]]
+name = "AnomalonCosmos"
+srcDir = "AnomalonCosmos"
+roots = [
+  "CosmosSpineChecks",
+  "Beginning",
+  "ZeroEquivalence",
+  "ObsDescent",
+  "Minimality",
+  "MinimalSeparation",
+  "PrimitiveDifference",
+  "Apartness",
+  "ApartnessSchemaPrices",
+  "NoOutside",
+  "PrimitivePassage",
+  "PrimitiveVocabulary",
+  "WitnessedDifference.FirstThings",
+  "WitnessedDifference.Beginning",
+  "WitnessedDifference.OccurrenceChartGluing",
+  "WitnessedDifference.OccurrenceCoverage",
+  "WitnessedDifference.ReceiptAdmission",
+  "WitnessedDifference.ReceiptPartnerIncidence",
+  "WitnessedDifference.NineReadings",
+  "WitnessedDifference.GenesisConstruction",
+  "WitnessedDifference.ApartnessSchemaPrices",
+  "WitnessedDifference.BoundaryReceipt",
+  "WitnessedDifference.PointedInitiality",
+  "WitnessedDifference.ContextParityCertificates",
+  "WitnessedDifference.LocalCompatibility",
+  "WitnessedDifference.GenerativeHistoryCompression",
+  "Research.UnnamedStructure",
+  "WdpReasoning.WitnessedReasoning",
+  "WdpReasoning.ExecutableReasoning",
+  "WdpReasoning.ReasoningAxioms",
+  "WdpReasoning.RefinementAxioms",
+]
+
+[[lean_lib]]
+name = "AnomalonCosmosU0"
+srcDir = "AnomalonCosmos/U0"
+roots = ["U0Beginning", "KeepEndorsement", "ThreePointMapInvalidation"]
+
+[[lean_lib]]
+name = "AnomalonCosmosU1"
+srcDir = "AnomalonCosmos/U1"
+roots = [
+  "PrimDiff",
+  "PrimitiveCore",
+  "DerivationBasic",
+  "DiffInterface",
+  "UnaryDescent",
+  "RelationFoundations",
+  "ComputationDescent",
+  "EncounterAlignment",
+  "EncounterCollision",
+  "PartialObservation",
+  "ReciprocalHandoff",
+  "ContextReadings",
+  "PassageReadings",
+  "ColumnInstallation",
+  "RosterPreparation",
+  "ContextProgram",
+  "FourStartingPoints",
+  "Eschaton",
+  "GenesisReadings",
+  "GenesisPassage",
+  "GenesisRealization",
+  "GenesisRoster",
+  "U1Genesis",
+  "LocalContactWarrant",
+  "ContactHandoff",
+  "FixedCueResponse",
+  "BypassContact",
+]
+
+[[lean_lib]]
+name = "AnomalonCosmos19L57G1"
+srcDir = "AnomalonCosmos/U1/19L57G1"
+roots = [
+  "Compression",
+  "Inertia",
+  "Erasure",
+  "Mention",
+  "Progress",
+  "Rounds",
+  "TraceAlgebra",
+  "Bridge",
+  "CountTransport",
+  "Counting",
+  "Generator",
+  "PresentationRelativity",
+  "Refusal",
+  "RefusalFrontier",
+  "Represented",
+  "TransitionAlphabet",
+  "TransitionTransport",
+]
+
+[[lean_lib]]
+name = "AnomalonCosmosLoose"
+srcDir = "AnomalonCosmos/loose_files"
+roots = [
+  "BoundaryReceipt",
+  "PointedInitiality",
+  "ContextParityCertificates",
+  "LocalCompatibility",
+  "TorsorAndOperations",
+  "MirrorNonIdentification",
+  "IncidenceIdentity",
+  "CorrectionOrigins",
+  "DifferenceVocabulary",
+  "EncounterPerformance",
+  "FixedReader",
+  "ReaderCorpusReuse",
+  "BinaryCoordinates",
+  "WarrantHistories",
+  "TwoSidedCorrection",
+  "Ignition",
+  "LocalReuse",
+  "RetentionAndRefusal",
+]
+
+[[lean_lib]]
+name = "AnomalonCosmosArchive"
+srcDir = "Archive"
+roots = ["GenerativeHistoryCompression"]
+
+[[lean_lib]]
+name = "AnomalonCosmosStudies"
+srcDir = "Derivations/Studies"
+roots = ["AdmissionReplay"]
+
+[[lean_lib]]
+name = "AnomalonCosmosMathWD"
+srcDir = "Math"
+roots = [
+  "WitnessedDifference.PointingFloor",
+  "WitnessedDifference.LocatedCellPrices",
+  "WitnessedDifference.PointingExtraction",
+  "WitnessedDifference.Descent",
+  "WitnessedDifference.CechContextCohomology",
+]
+
+[[lean_lib]]
+name = "AnomalonCosmosMathWDCore"
+srcDir = "Math/Imported/WitnessedDifference"
+roots = ["WitnessedDifference.Core"]

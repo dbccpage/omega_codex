@@ -66,6 +66,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-23: Conditional Supplied-Rule Generator Growth, Lower Bound, and Radius-d Profile Collision (N21-N22)
 
+- **Statement** (Classification: `DERIVED_CONDITIONALLY` on supplied `MItem`/`stepM`/`stepRefl` generator terms.) Under externally supplied transition rules `stepM` and `stepRefl`, any `stepM` trace reaching closure from `<[], []>` takes at least `2` steps (`stepM_lower_bound_two_steps`, attained by `min_witnessed_route_closes`), while `reflState n` grows linearly to `n + 1` vertices (`reflective_chain_growth`), exhibits deep-interior radius-`d` collisions for `1 + d <= i < j <= n - 1 - d` (`depth_d_obstruction`), and outruns any finite valued mark set (`finite_marks_outrun`, `depth_d_outrun`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host`, `M2_indexed_context_family`, `M3_step_history_dynamics`, `operational_witness_acquisition_invocation_terms`, and `multi_round_law_and_repair_persistence_terms` (`OWE-01`, `OWE-04`, `OWE-07`, `OWE-13`), extending `DER-06`, `DER-21`, and `DER-26`. Bounds: task = reach `MState` closure / separate all chain positions by radius-`d` local profiles; comparison class = finite `stepM` traces from `<[], []>` / fixed-radius `graphProfileD` or bounded valued marks; cost measure = transition count (`>= 2`) / local observation radius `d` (`2*d + 3 <= n`).
+
+- **Discharges / Extends** Bounds fixed-radius profile visibility on growing reflective chains (`N21–N22`) and pairs with `DER-26`'s endogenous tag-count adaptive horizon while keeping endogenous rule acquisition (`OWE-07`) and non-supplied `PState` emergence (`OWE-13`) open.
+
+- **Counterexamples / Excluded Scope** Fixed observation radius `d` collides on interior positions `d + 1 != d + 2` whenever `n >= 2*d + 3` (`depth2_obstruction_n5`, `depth_d_obstruction`), and any finite bound on distinct local marks is eventually exceeded (`finite_marks_outrun`). Supplied `stepM`/`stepRefl` do not constitute endogenous derivation of witnessing rules (`bridge_facts_not_law`).
+
+- **Lean / Rust / Receipt Pointers** [ProfilePreorderAndGenerator Lean](../../../fm/lean/AnomalonCosmos/ProfilePreorderAndGenerator.lean) · [Lean receipt](evidence/lean_receipts/profile_preorder_and_generator_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+
+countermodel: On `reflState 5` at depth `d = 2`, interior vertices `2` and `3` share identical radius-2 local profiles (`depth2_obstruction_n5`), and `bridge_facts_not_law` shows static structural facts do not generate transition laws.
+
+obstructs: Any fixed observation radius `d` and any finite valued-mark vocabulary cannot separate all vertices of `reflState n` once `n >= 2*d + 3`.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

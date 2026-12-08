@@ -55,6 +55,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-21: Profile-Equality vs. Mutual-Comparability Preorder and Quotient Retention Bridge (N19)
 
+- **Statement** On any carrier `alpha` and binary relation `E`, complete incoming+outgoing profile equality (`ProfileEquiv E`) is always an equivalence relation (`profileEquiv_equivalence`), and mutual comparability (`MutualComp E`) coincides with `ProfileEquiv E` when `E` is a preorder (`profileEquiv_iff_mutualComp_of_preorder`), while `D2` on `Bool` shows `ProfileEquiv` strictly generalizes `MutualComp` without reflexivity (`profileEquiv_strictly_generalizes_mutualComp_without_refl`). For any `RelationRefinement fine coarse`, `collapseMap` is surjective (`collapseMap_surjective`) and injective iff reverse refinement holds (`collapseMap_injective_iff_reverse_refinement`), retaining fine classes and fine nonzero defects inside coarse zero classes.
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host`, `M2_indexed_context_family`, and `M3_step_history_dynamics` (`OWE-01`, `OWE-04`), extending `DER-03` and `DER-09`. Equivalence of `MutualComp E` assumes `IsPreorder E`.
+
+- **Discharges / Extends** Bridges preorders, profile equivalence, and refinement collapse maps (`failed_identification_retains_two_classes`, `coarse_zero_coexists_with_fine_nonzero`). Feeds `DER-22`, `DER-23`, `DER-25`, `DER-26`.
+
+- **Counterexamples / Excluded Scope** Without reflexivity (`D2` on `Bool`), `MutualComp` fails equivalence while `ProfileEquiv` still succeeds (`profileEquiv_strictly_generalizes_mutualComp_without_refl`). On a strict coarsening (`boolLeq` / `RelationRefinement`), `collapseMap` loses injectivity and hides fine nonzero kernel defects inside coarse zero classes.
+
+- **Lean / Rust / Receipt Pointers** [ProfilePreorderAndGenerator Lean](../../../fm/lean/AnomalonCosmos/ProfilePreorderAndGenerator.lean) · [Lean receipt](evidence/lean_receipts/profile_preorder_and_generator_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+
+countermodel: Under `D2` on `Bool` (non-reflexive), `MutualComp` fails reflexivity; under strict relation coarsening (`coarse_zero_coexists_with_fine_nonzero`), two distinct fine classes map to the same coarse class under `collapseMap`.
+
+obstructs: Dropping reflexivity invalidates `MutualComp` equivalence, and coarsening `ProfileEquiv` blocks class recovery without reverse refinement.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

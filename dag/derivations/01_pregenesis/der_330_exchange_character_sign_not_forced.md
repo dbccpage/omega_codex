@@ -72,6 +72,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-330: Characters of the Two-Point Exchange: Exactly Trivial and Sign; the Sign Follows Only from Supplied Nontriviality, and Relative Labels Need a Basepoint
 
+- **Statement** Every multiplicatively normalized character of the 2-element exchange group is either trivial or the sign character (`character_eq_trivial_or_sign`, `exactly_two_characters`). The character axioms alone do not force nontriviality (`character_laws_do_not_force_nontrivial`); sign `-1` holds iff operational nontriviality / faithfulness is supplied (`operational_nontrivial_iff_faithful`). Without a basepoint choice, `falsePositive` and `falseNegative` are exchanged by global sign flip (`relative_label_unique_after_basepoint`, `global_neg_preserves_relative`), and on 3 elements every involution has a fixed point (`no_free_three_involution`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` (`OWE-01`), extending `DER-01`, `DER-02`, and `DER-174`. Holds on finite 2-point exchange actions (`Int` character values `1`, `-1`) with supplied operational nontriviality or basepoint when distinguishing signs.
+
+- **Discharges / Extends** Classifies `C2` exchange characters completely while isolating what character laws omit: nontriviality must be witnessed operationally, and sign labels require a basepoint (`DER-261`, `OWE-110`).
+
+- **Counterexamples / Excluded Scope** The trivial character `(1, 1)` satisfies all multiplicative character laws with no sign reversal (`character_laws_do_not_force_nontrivial`), and inverting global sign swaps `falsePositive` with `falseNegative` whenever no basepoint is declared (`sign_global_basepoint_flip`).
+
+- **Lean / Rust / Receipt Pointers** [ExchangeSignCharacter Lean](../../../fm/lean/Math/WitnessedDifference/ExchangeSignCharacter.lean) · [Lean receipt](evidence/lean_receipts/wdp_exchange_sign_character_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust mutation tests](../../../code/rust/checks/checks_g08/tests/test_exchange_sign_character_mutations.rs) · [Rust spine distinction tests](../../../code/rust/tests/spine/distinction.rs)
+
+countermodel: The trivial character sending both elements of `C2` to `+1` obeys all group-homomorphism laws while leaving the exchange indistinguishable from identity (`character_laws_do_not_force_nontrivial`), and a 3-point involution always fixes at least one vertex (`no_free_three_involution`).
+
+obstructs: Character laws alone cannot force a sign `-1` exchange character or fix relative labels without a supplied nontriviality term and basepoint choice.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Scope, source and layer

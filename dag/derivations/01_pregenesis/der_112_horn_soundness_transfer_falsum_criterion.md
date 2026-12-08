@@ -59,6 +59,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-112: Horn-Clause Soundness Transfer: Falsum Criterion and Identity-Atom Countermodel
 
+- **Statement** Characterizes when a finite Horn theory over binary difference clauses transfers from two-point irreflexive models (`transfers_iff_has_falsum`, `entails_irrefl_iff_has_falsum`): soundness transfers downward to one-point collapses iff the theory contains a `falsum` / `entails_irrefl` clause forcing the diagonal atom to fail. Above the one-point collapse threshold (`forces_singleton_transfers_above_point`), atomic-head clauses alone fail transfer (`atom_head_does_not_transfer`), while `forcesSingleton` characterizes singleton-forbidding rules under `DecidableEq` (`transfers_above_point_iff`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` (`OWE-01`), extending `DER-01`. Holds for finite Horn clause sets over binary difference atoms; decidable-equality converse uses `DecidableEq` explicitly (`forcesSingleton_holds_iff_of_decidableEq`).
+
+- **Discharges / Extends** Establishes the exact falsum criterion for Horn-clause transfer across point collapse and above-point transfer, feeding open non-Horn / constructive extension bounds in `OWE-45`.
+
+- **Counterexamples / Excluded Scope** Theories lacking a falsum head satisfy the one-point full model (`full_models_of_no_falsum`) and therefore fail to transfer irreflexivity (`atom_head_does_not_transfer`); `forces_singleton_countermodel` separates `forcesSingleton` from pure clauses and `entails_irrefl`. General open clauses remain under `OWE-45`.
+
+- **Lean / Rust / Receipt Pointers** [HornSoundnessTransfer Lean](../../../fm/lean/Math/Logic/HornSoundnessTransfer.lean) · [Lean receipt](evidence/lean_receipts/horn_soundness_transfer_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust mutation tests](../../../code/rust/checks/checks_g10/tests/test_horn_soundness_transfer_mutations.rs) · [Rust spine distinction tests](../../../code/rust/tests/spine/distinction.rs)
+
+countermodel: Any pure Horn theory without a falsum clause holds trivially in the one-point full relation (`full_models_of_no_falsum`), failing irreflexivity transfer (`atom_head_does_not_transfer`); `forces_singleton_countermodel` separates singleton exclusion from `entails_irrefl`.
+
+obstructs: Pure atomic-head Horn clauses without falsum or explicit singleton-exclusion constraints cannot rule out degenerate one-point models.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Scope, source and layer

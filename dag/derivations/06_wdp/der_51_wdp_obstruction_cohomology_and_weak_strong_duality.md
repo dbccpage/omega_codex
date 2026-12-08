@@ -74,6 +74,16 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-51: Witnessed-Difference Repair Quotient Q^1 = C^1 / im(d0), First Cohomology H^1 = ker(kappa), Exact Sequence 0 -> H^1 -> Q^1 -> im(d1) -> 0, Weak/Strong L1-Linfinity Duality, and Filled-Triangle Operator Norm
 
+- **Statement** Under `d1 o d0 = 0`, `d1` descends from `C^1` to `kappa : Q^1 = C^1 / im(d0) -> C^2`, yielding the exact sequence `0 -> H^1 -> Q^1 -> im(d1) -> 0` where `H^1 = ker(kappa)`. Weak `L^1`–`L^infinity` duality gives `<z, phi - d0 u> <= ||z||_infty ||phi - d0 u||_1` for every dual circulation `z` (`d0^T z = 0`), with matching primal-dual certificates attaining `Phi_1` (`dual_certificate_lower_bound`, `matching_certificate_is_optimal`) and closure-ratio bound `||d1||_{1->1} = 1` on the filled triangle (`tri_d1_opnorm_least`).
+- **Holds On (Terms)** `S0_lean_core_host`, `S5_additive_cost_target`, `M1_carrier_multiplicity`, finite discrete complexes satisfying `d1 o d0 = 0`, and exact rational/integer arithmetic in `WitnessedDifference.Obstruction`.
+- **Discharges / Extends** Fed by `DER-13`, `DER-30`, `DER-38`, `DER-48`, `DER-50`; feeds `DER-52`, `DER-53`, `DER-54`, `DER-55`, `DER-60`, `DER-82`, `DER-83`, `DER-85`, and [`cochain_discipline_and_failed_routes.md`](cochain_discipline_and_failed_routes.md).
+- **Counterexamples / Excluded Scope** Does not discharge `OWE-05`–`OWE-16` or extend to continuum field theories or curved complexes (`K = d1 * d0 != 0`) without additional terms.
+- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../fm/lean/Math/WitnessedDifference/Obstruction.lean) · [Rust chapter oracle](../../../code/rust/wdp/chapters/ch04_cochains_quotients.rs) · [Rust exact LP & complex](../../../code/rust/wdp/obstruction.rs) · [Lean receipt](evidence/lean_receipts/wdp_obstruction_verification.json) · [LGGR C15–C18 recovery](lggr_cochain_recovery/README.md) · [Cochain discipline & failed routes](cochain_discipline_and_failed_routes.md)
+
+countermodel: On the unfilled triangle (`dim C^2 = 0`), `c = (1, 1, 1)` has zero closure charge `Gamma_2 = 0` while `Phi_1 = 3`, and on the 4-vertex hole `(0,0,0,1,0)` with only face `(0,1,2)` filled, `Gamma_2 = 0` coexists with an obstructed `(0,2,3)` loop; meanwhile on the filled triangle `z = (1,1,1)` certifies `Phi_1 = 1` for `(1,1,1)` and `Phi_1 = 2` for `(1,1,0)` (distinct inputs).
+
+obstructs: Conflating `Gamma_2 = 0` (closure) with `Phi_1 = 0` (exactness in `im(d0)`), omitting `d1 * d0 = 0` on flat quotients, or identifying different input cochains (`(1,1,1)` vs `(1,1,0)`) without checking the certificate inequalities.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

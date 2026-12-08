@@ -36,6 +36,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-08: Quotient-Refinement Round Bound and Explicit-vs-Derived Accounting Gap (OQ-05 / RT-09)
 
+- **Statement** On a fixed finite carrier of size `n`, any `QuotRefRun` sequence whose transitions gain at least one equivalence class per round (`c + 1 <= c'`) satisfies `c0 + m <= n` and `m <= n - 1` when `1 <= c0` (`quotient_refinement_bound`, `quotient_refinement_from_one`), strictly below the explicit pair-demand bound `n * (n - 1) / 2` for `n >= 3` (`explicit_pair_round_bound`, `strict_gap_for_n_ge_3`). Introducing a fresh form on `n = 3` strictly refines all pairs (`rt09_fresh_form_strictly_refines_all_pairs`), whereas appending an instance of an existing form can re-collapse an unrequested pair (`rt09_unrequested_pair_recollapse_witness`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host`, `M2_indexed_context_family`, and `M3_step_history_dynamics` (`OWE-01`, `OWE-04`), extending `DER-06` and `DER-24`. Task: refine equivalence classes on a fixed `n`-element carrier; comparison class: `QuotRefRun` step sequences vs naive unordered-pair schedules; cost measure: round count `m` (`m <= n - 1` vs `n*(n-1)/2`).
+
+- **Discharges / Extends** Bounds strict quotient-refinement horizon (`OQ-05`) and documents the `RT-09` re-collapse hazard when updates reuse existing forms rather than fresh forms. Connected to full `Regime4` transitions by `DER-24` and feeds `DER-33`.
+
+- **Counterexamples / Excluded Scope** Reusing an existing form can cause an unrequested previously separated pair to re-collapse (`rt09_unrequested_pair_recollapse_witness`), violating monotone refinement unless steps introduce fresh forms or enforce global monotonicity.
+
+- **Lean / Rust / Receipt Pointers** [MinimalSeparation Lean](../../../fm/lean/AnomalonCosmos/MinimalSeparation.lean) · [Lean receipt](evidence/lean_receipts/minimal_separation_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+
+countermodel: On `n = 3`, appending an instance referencing an existing form re-collapses an unrequested separated pair (`rt09_unrequested_pair_recollapse_witness`), failing per-step monotone refinement `c + 1 <= c'`.
+
+obstructs: Unrestricted instance updates without fresh-form discipline cannot maintain the `m <= n - 1` quotient-refinement round bound.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

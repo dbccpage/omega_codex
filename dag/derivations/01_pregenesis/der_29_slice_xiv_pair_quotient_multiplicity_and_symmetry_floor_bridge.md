@@ -36,6 +36,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-29: Endogenous Pair-Quotient Multiplicity Bridge (Bool × Bool → Fin 3) and S2Bool × S2Bool Symmetry-Floor Intertwiners
 
+- **Statement** Constructs the 4-element pair carrier `Bool x Bool` with diagonal `S2Bool` action `diagSwap` and coordinate exchange `transposePair` (`diagSwap_involutive_and_free`, `transposePair_fixed_iff_diagonal`), and exhibits two surjective 3-class quotients `pairToFin3` and `pairToFin3Dual` onto `Fin 3` (`pairToFin3_surjective`, `pairToFin3_kernel_iff`) collapsing the diagonal or off-diagonal orbit to the fixed point `0` of `swap3` while intertwining `diagSwap` / `transposePair` with `swap3` and `offer12` (`pairToFin3_intertwines_swap3_and_offer12`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` and `S2_symmetric_closure` (`OWE-01`, `OWE-03`), extending `DER-02` and `DER-03`. Holds over `Bool x Bool` and quotient `Fin 3` with `S2Bool x S2Bool` actions.
+
+- **Discharges / Extends** Realizes `Fin 3` symmetry-floor intertwiners cleanly inside `Bool x Bool` quotients without ad hoc 3-element axioms, narrowing `OWE-06` to non-quotient single-copy extension beyond 2 elements.
+
+- **Counterexamples / Excluded Scope** Because `pairToFin3` quotients a product `Bool x Bool` (`|Bool x Bool| = 4 -> 3`), it does not discharge single-copy carrier growth beyond 2 without product formation (`OWE-06`), and collapses either the diagonal or off-diagonal orbit into `0`.
+
+- **Lean / Rust / Receipt Pointers** [TorsorAndOperations Lean](../../../fm/lean/AnomalonCosmos/loose_files/TorsorAndOperations.lean) · [Lean receipt](evidence/lean_receipts/torsor_and_operations_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+
+countermodel: Under `pairToFin3`, diagonal pairs `(false, false)` and `(true, true)` map to the single `swap3`-fixed point `0` (`pairToFin3_kernel_iff`), erasing diagonal multiplicity without a dual quotient or unquotiented `Bool x Bool` carrier.
+
+obstructs: Quotienting `Bool x Bool` to `Fin 3` recovers the `swap3` intertwiner only by identifying two states in the fixed orbit, leaving non-quotient 3-point extension open (`OWE-06`).
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

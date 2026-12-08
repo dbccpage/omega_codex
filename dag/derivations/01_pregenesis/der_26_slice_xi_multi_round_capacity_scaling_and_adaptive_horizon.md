@@ -39,6 +39,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-26: Exact Radius-d Separation Threshold, Endogenous Tag-Count Adaptive Horizon, and 2^k Memory Capacity Scaling (N22)
 
+- **Statement** Along `reflState n` (`{0, ..., n}`), the bidirectional radius-`d` profile `graphProfileD n i d` is injective on `{0, ..., n}` iff `n <= 2 * d + 2` (`graphProfileD_separates_all_iff`), colliding at `d + 1 != d + 2` for `n >= 2 * d + 3` (`graphProfileD_obstruction_of_ge`). Using endogenous tag length `adaptiveRadius s = s.tags.length / 2` preserves `n <= 2 * adaptiveRadius (reflState n) + 2` at every round (`adaptive_radius_retains_full_separation_all_rounds`). By constructive pigeonhole (`pigeonhole_inj_le`), any encoder separating all `2^k` length-`k` binary histories into a memory carrier of cardinality `mCard` requires `2^k <= mCard` (`multi_round_memory_capacity_lower_bound`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host`, `M2_indexed_context_family`, and `M3_step_history_dynamics` (`OWE-01`, `OWE-04`), extending `DER-03`, `DER-06`, and `DER-21`. Capacity bound: task = injectively separate all `2^k` binary histories of length `k`; comparison class = total deterministic finite encoders into a carrier of size `mCard`; cost measure = carrier state count `mCard >= 2^k` (or local horizon `d` satisfying `2*d + 2 >= n`).
+
+- **Discharges / Extends** Establishes the sharp `2*d + 2` separation threshold, constructs endogenous `adaptiveRadius` scaling along `reflState`, and shows the constructive `2^k` memory lower bound (`multi_round_memory_capacity_lower_bound`). Feeds `DER-23` and `OWE-13`.
+
+- **Counterexamples / Excluded Scope** Any carrier with `mCard < 2^k` suffers a mandatory history collision (`multi_round_memory_collision_of_lt_pow2`), and any fixed `d` fails separation once `n >= 2*d + 3`. Endogenous rule acquisition for growing `adaptiveRadius` without external `reflState` remains open (`OWE-13`).
+
+- **Lean / Rust / Receipt Pointers** [ProfilePreorderAndGenerator Lean](../../../fm/lean/AnomalonCosmos/ProfilePreorderAndGenerator.lean) · [Lean receipt](evidence/lean_receipts/profile_preorder_and_generator_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+
+countermodel: Any fixed radius `d` collapses interior vertices `d + 1` and `d + 2` when `n >= 2 * d + 3` (`graphProfileD_obstruction_of_ge`), and any memory carrier with `mCard < 2^k` merges two distinct length-`k` binary histories (`multi_round_memory_collision_of_lt_pow2`).
+
+obstructs: Bounded-radius inspection and sub-exponential state spaces (`mCard < 2^k`) cannot injectively distinguish arbitrarily long or `2^k`-branching multi-round histories.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

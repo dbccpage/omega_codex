@@ -36,6 +36,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-28: FullWDPWorld Multi-Step Trace Replay Commutation and Exact Singleton-View HWorld-to-Represented Guard Equivalence
 
+- **Statement** Establishes multi-step trace commutation between `FullWDPWorld` and pinned legacy `Represented.World` replay at `c_adm = c_ret = 0` (`oq08_full_guard_trace_commutes_at_zero_adm_ret_cost`), constructs the singleton-view embedding `embedHWorld : HWorld -> Bool -> World` (`singleton_view_bounded_eq`), checks unconditional commutation on `admitTok`, `require`, and `setBudget` (`embedHWorld_commutes_admit_require_budget`), and characterizes exact `addView` acceptance iff `v ∉ hw.views`, `increaseB (embedHWorld hw licensed) [v] = true`, and `licensed = true` (`embedHWorld_addView_accepted_iff`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host`, `S4_retention_state_bit`, and `S5_additive_cost_target` (`OWE-01`, `OWE-03`), extending `DER-09` and `DER-19`. Holds at zero `c_adm`/`c_ret` cost and on singleton-locus views `[v]`.
+
+- **Discharges / Extends** Extends `DER-19` from single-step to multi-step 5-gate commutation and narrows `OWE-12` cleanly to non-singleton multi-locus views and nonzero `c_adm`/`c_ret` cost accounting.
+
+- **Counterexamples / Excluded Scope** Dropping any of novelty (`v ∉ hw.views`), strict separation (`increaseB = true`), or license (`licensed = true`) causes `Represented.World` to refuse an `addView` step accepted by simplified `HWorld` (`embedHWorld_addView_accepted_iff`), while multi-locus views and nonzero costs remain outside the singleton bridge (`OWE-12`).
+
+- **Lean / Rust / Receipt Pointers** [InternalMetatheory Lean](../../../fm/lean/Derivations/Studies/InternalMetatheory.lean) · [Lean receipt](evidence/lean_receipts/internal_metatheory_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+
+countermodel: Supplying a duplicate view, an unlicensed world (`licensed = false`), or a view with `increaseB = false` makes `embedHWorld` refuse an `addView` event accepted by unguarded `HWorld` (`embedHWorld_addView_accepted_iff`).
+
+obstructs: Unguarded `HWorld` transitions cannot faithfully simulate `Represented.World` without all three `addView` guards even in the singleton-view zero-cost slice.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

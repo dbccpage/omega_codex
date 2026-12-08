@@ -37,7 +37,21 @@ test_tiers:
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
-# DER-705 · One-way reading against the nine readings
+# DER-705: One-way reading against the nine readings
+
+- **Statement** The directed one-way reading `O` (designated edge from `a` to `b` and not `b` to `a`) implies `W` and `D` (`imp_o_w`, `imp_o_d`) and excludes symmetry reading `Bs` across every setting (`o_excludes_bs`). Across all sixteen non-implication pairs (`nimp_o_*`, `nimp_*_o`), `O` separates in both directions from `A`, `Bs`, `Bc`, `Bl`, `C`, `E`, and `F`.
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` (`OWE-01`) together with the nine readings and finite fixture carriers of `DER-103` (`oLoop`, `d2Bare`, `d2Merged`, `s2Bare`, `s2Protected`, `unitBare`, `unitFull`, `boolEmpty`).
+
+- **Discharges / Extends** Discharges `OWE-3197`–`OWE-3199`, `OWE-3201`–`OWE-3216`, and `OWE-3261` cleanly alongside `DER-103`, connecting to rebuild equivalence in `DER-706`.
+
+- **Counterexamples / Excluded Scope** Sixteen bidirectional fixture countermodels separate `O` from `A`, `Bs`, `Bc`, `Bl`, `C`, `E`, and `F`; in particular `oLoop` satisfies `O` while failing `A` (`oLoop_o`, `oLoop_not_a`), and `s2Bare` satisfies `Bs` while failing `O`. Does not resolve the four OPEN `Bl` cells (`OWE-44`) or establish a tenth matrix column.
+
+- **Lean / Rust / Receipt Pointers** [OneWayReading Lean](../../../fm/lean/AnomalonCosmos/WitnessedDifference/OneWayReading.lean) · [Lean receipt](evidence/lean_receipts/wdp_one_way_reading_verification.json) · [Rust one-way reading](../../../code/rust/checks/checks_g02/one_way_reading.rs) · [Rust one-way reading tests](../../../code/rust/checks/checks_g02/tests/test_one_way_reading.rs)
+
+countermodel: The fixture `oLoop` satisfies `O` (no reverse edge from `b` to `a`) while failing irreflexivity `A` (`oLoop_o`, `oLoop_not_a`), and symmetric `s2Bare` satisfies `Bs` while failing `O` (`o_excludes_bs`).
+
+obstructs: One-way edge reading `O` cannot be collapsed into irreflexive reading `A` or symmetric reading `Bs`, nor infer global `Bl` cells (`OWE-44`).
 
 ## §1. Mathematical Statement
 

@@ -17,7 +17,21 @@ test_tiers:
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
-# DER-708 · Link census on incidence poles
+# DER-708: Link census on incidence poles
+
+- **Statement** Enumerates subsets of unordered pole pairs across `2*k` poles into triples `(total, faithful, two-point)`, obtaining `(2, 1, 1)` for `k = 1` (`census_k1`), `(64, 7, 2)` for `k = 2` (`census_k2`), and `32768` total presentations on `15` pairs for `k = 3` (`edges_k3`, `census_k3_total`; Rust exhaustively computes `(32768, 243, 64)`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` (`OWE-01`) over unordered pole-pair subsets on `0 .. 2*k` with explicit faithfulness (two poles of each incidence stay separated) and 2-class partition rules. Finite count only; no minimum or cost measure is fixed.
+
+- **Discharges / Extends** Discharges `OWE-3979` cleanly alongside `DER-707` end-exchange invariance.
+
+- **Counterexamples / Excluded Scope** Non-faithful pole-pair subsets place both poles of an incidence in the same equivalence class (e.g., 1 of 2 subsets at `k = 1`, 57 of 64 subsets at `k = 2`), and at `k = 3` only the `32768` total count is kernel-reduced in Lean while `(243, 64)` comes from the exact Rust union-find census (`test_link_census.rs`).
+
+- **Lean / Rust / Receipt Pointers** [LinkCensus Lean](../../../fm/lean/Math/Combinatorics/LinkCensus.lean) · [Lean receipt](evidence/lean_receipts/link_census_verification.json) · [Rust link census](../../../code/rust/checks/checks_g02/link_census.rs) · [Rust link census tests](../../../code/rust/checks/checks_g02/tests/test_link_census.rs)
+
+countermodel: Any presentation uniting the two poles of a single incidence violates faithfulness (`57` of `64` subsets at `k = 2`), failing to appear in the `(64, 7, 2)` faithful census.
+
+obstructs: Arbitrary pole-link graphs cannot satisfy two-point separation without restricting to the faithful sub-census (`7/64` at `k = 2`, `243/32768` at `k = 3`).
 
 ## §1. Mathematical Statement
 

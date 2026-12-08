@@ -55,6 +55,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-06: Pruned 4-Tuple Regime4, Mention Irrelevance, Permutation Invariance, and Kernel Bridge
 
+- **Statement** Separability in the 6-tuple WDP regime is independent of rule lists and mention tags, reducing cleanly to the 4-tuple `Regime4 = (items, forms, insts, eval)` (`separableWithRules_implies_separable4`, `separable4_not_collapsed4`). Collapsedness coincides with the joint `ZeroEquivalence.Kernel` across all instantiated forms (`ctxKernel4_zeroRel_iff`, `collapsed4_iff_all_ctxKernel4_zero`). Delta-extensions preserve prior separability and are invariant under item/form bijections (`separable4_perm_invariant`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` and `M2_indexed_context_family` (`OWE-01`, `OWE-04`), extending `DER-02` and `DER-05`. Holds on finite `Regime4` structures with declared `forms`, `insts`, and `eval`.
+
+- **Discharges / Extends** Establishes faithful reduction from 6-tuple regimes to `Regime4` and bridges directly to `DER-05` zero-equivalence kernels. Feeds `DER-07`, `DER-08`, `DER-17`, `DER-18`, `DER-23`, `DER-24`, `DER-26`.
+
+- **Counterexamples / Excluded Scope** When `insts` is empty (`no_insts_no_separation4`), `Regime4` stays completely collapsed (`collapsed4_of_no_insts`) regardless of how many fresh forms or inert rule mentions are supplied. Results on `Regime4` do not carry over automatically to unanchored `C^0` encodings (`test_question_preserving_encoding.rs`) or free unary weights (`DER-07`).
+
+- **Lean / Rust / Receipt Pointers** [MinimalSeparation Lean](../../../fm/lean/AnomalonCosmos/MinimalSeparation.lean) · [Lean receipt](evidence/lean_receipts/minimal_separation_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+
+countermodel: A `Regime4` configuration with inert forms and `insts = []` (`no_insts`) has zero `ctxKernel4` difference on every pair (`collapsed4_of_no_insts`).
+
+obstructs: Rule tags and uninstantiated forms alone cannot separate any pair of states in `Regime4`.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

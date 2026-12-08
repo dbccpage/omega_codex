@@ -1,28 +1,28 @@
 # ANA-001-SN Claim Ledger
 
 - **Level ID:** `ANA-001`
-- **Status:** `ARCHIVE RECEIPT RECORDED / LEAN4 INTEGRATED` ([`lean4/`](lean4/lakefile.lean) integrates the 5 `SnPresentation` modules from former `education/lean4/` and `SnArithmetic.lean`; archived suite modules remain in [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip))
+- **Status:** `ARCHIVE RECEIPT RECORDED / LEAN4 INTEGRATED` ([`lean4/`](lean4/lakefile.lean) integrates the 5 `SnPresentation` modules from former `education/lean4/` and `SnArithmetic.lean`; archived suite modules remain in [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip); cross-linked to [`../CLAIM_LEDGER.md`](../CLAIM_LEDGER.md))
 - **AuthorityEffect:** None.
 
 ---
 
 ## 1. Module & Claim Inventory (`Anomalon/ANA001/`)
 
-Counts below come from `verification/receipt.json` inside [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) (Lean `4.33.0`, `-DwarningAsError=true`, `416` explicit public theorems + `492` Lean-generated support constants = `908` audited; `0 sorryAx`, `0 Classical.choice`, `0` custom axioms):
+Counts below come from `verification/receipt.json` inside [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) (Lean `4.33.0`, `-DwarningAsError=true`, `416` explicit public theorems + `492` Lean-generated support constants = `908` audited; `0 sorryAx`, `0 Classical.choice`, `0` custom axioms; `verify.py` SHA-256 `6855f498382208e20fe2101d613ebd7ff2e879e740272d6eef090eef0b40a0c9`):
 
-| Claim Band | Owner Module | Key Theorems / Countermodels | Recorded Axiom Footprint | Notes / Scope Terms |
-| --- | --- | --- | --- | --- |
-| `ANA001-PRE` | `Prelude.lean` | `IsApart` | None | Constructive apartness relation interface. |
-| `ANA001-FR` | `FirstReports.lean` | `first_four_terms_force_second_distinct_report`, `cm_fa_drop_report_only_singleton` | None | Constrains supplied carrier under 4 terms; repaired 1-term singleton omission witness. |
-| `ANA001-FRM` | `Framework.lean` | `HasCapacity`, `LawfulLift`, `empty_expr_no_lawful_lift_to_unit`, `ch03_counting_forces_minimal_lift` | None / `propext` | Attained cost-1 lift on canonical `Fin (n+1) -> Fin (n+2)` under `cap(g) = g`; arbitrary-stage transport stays open. |
-| `ANA001-CNT` | `Counting.lean` | `Tally`, `repCount_tower`, `tower_mem_iff`, `not_mem_tower`, `{0, 1, 3}` counterexample, `g1_exact_threshold`, 2-glyph unary encoder | None / `propext` / `Quot.sound` | Consecutive preserved construction; `{0, 1, 3}` blocks unrestricted self-counting growth claim. |
-| `ANA001-INT` | `Integers.lean` | `BalInt`, `bInt_sufficient`, `neg_one_not_in_tally_image`, 2-glyph & 3-glyph encodings | None / `propext` / `Quot.sound` | Resolves `a + x = b`; `bInt_sufficient` takes explicit inverse data rather than deriving it from `I_inv`. |
-| `ANA001-GI` | `GaussianIntegers.lean` | `SnGauss` (`Z[i]`), `imaginary_unit_not_in_integer_image`, `2z != 1`, 2-glyph & 4-glyph encodings | None / `propext` / `Quot.sound` | Chosen root `i^2 + 1 = 0`, norm multiplicativity, integral domain; excludes `1/2`. |
-| `ANA001-GR` | `GaussianRationals.lean` | `SnGaussRat` (`Q(i)`), zero-divisor countermodel, `half_not_in_gaussian_integer_image`, `snGaussRat_no_sqrt_two`, `heron_step_residual`, 2-glyph & 5-glyph encodings | `propext` / `Quot.sound` | Resolves nonzero division; algebraic `heron_step_residual` separated from convergence (`x = 1/10` grows residual). |
-| `ANA001-TP` | `TowerPolicies.lean` | `CertifiedStage`, `witness_carrying_image_has_decoder`, `SubsetSchedule` bounds & lookahead tie controls | None / `propext` / `Quot.sound` | Retraction vs. total forgetting map separation; `SubsetSchedule` scoped explicitly. |
-| `ANA001-CB` | `CarrierBoundary.lean` | Small-carrier & Boolean swap-invariance controls | None | Fixes invariant-classifier naming; equivariant maps remain admissible where target carries matching swap. |
-| `ANA001-RB` | `ReportBoundary.lean` | 6 direct quotient/collision/augmentation factorization theorems | None / `Quot.sound` | Replaces legacy wrappers using equality kernel on realized reports. |
-| `ANA001-OPT` | `PacketContracts.lean`, `TowerProfiles.lean` | `LicensedLift` packet check, arbitrary arithmetic `TowerProfiles` (`zetaAt`) | None / `propext` | Isolated under `Anomalon.ANA001.Optional`; establishes no analytic zeta or RH claim. |
+| Claim Band | Unified Spine ID | Owner Module | Key Theorems / Countermodels | Recorded Axiom Footprint | Rust Entry Point / Parity | Notes / Scope Terms |
+| --- | --- | --- | --- | --- | --- | --- |
+| `ANA001-PRE` | `AC-00-06` | `Prelude.lean` | `IsApart` | None | `MISSING: Lean apartness interface only; finite check in ANA-001_Sn_Suite.zip` | Constructive apartness relation interface. |
+| `ANA001-FR` | `AC-01-01` | `FirstReports.lean` | `first_four_terms_force_second_distinct_report`, `cm_fa_drop_report_only_singleton` | None | `MISSING: Python finite_checks.first_admission in verify.py` | Constrains supplied carrier under 4 terms; repaired 1-term singleton omission witness. |
+| `ANA001-FRM` | `AC-01-02` | `Framework.lean` | `HasCapacity`, `LawfulLift`, `empty_expr_no_lawful_lift_to_unit`, `ch03_counting_forces_minimal_lift` | None / `propext` | `MISSING: Python finite controls in verify.py & test_chunk2_sn_endogenous.py` | Attained cost-1 lift on canonical `Fin (n+1) -> Fin (n+2)` under `cap(g) = g`; arbitrary-stage transport stays open (`Q-01`, `Q-02`). |
+| `ANA001-CNT` | `AC-01-03` | `Counting.lean` | `Tally`, `repCount_tower`, `tower_mem_iff`, `not_mem_tower`, `{0, 1, 3}` counterexample, `g1_exact_threshold`, 2-glyph unary encoder | None / `propext` / `Quot.sound` | `MISSING: Python finite_checks.repertoire_self_counting in verify.py` | Consecutive preserved construction; `{0, 1, 3}` blocks unrestricted self-counting growth claim. |
+| `ANA001-INT` | `AC-01-04` | `Integers.lean` | `BalInt`, `bInt_sufficient`, `neg_one_not_in_tally_image`, 2-glyph & 3-glyph encodings | None / `propext` / `Quot.sound` | `engine_kernel::exact` (`BigInt`/`BigRational` substrate) | Resolves `a + x = b`; `bInt_sufficient` takes explicit inverse data rather than deriving it from `I_inv` (`Q-05`). |
+| `ANA001-GI` | `AC-01-05` | `GaussianIntegers.lean` | `SnGauss` (`Z[i]`), `imaginary_unit_not_in_integer_image`, `2z != 1`, 2-glyph & 4-glyph encodings | None / `propext` / `Quot.sound` | `engine_wdp::genesis_realification_adapter` | Chosen root `i^2 + 1 = 0`, norm multiplicativity, integral domain; excludes `1/2`. |
+| `ANA001-GR` | `AC-01-06` | `GaussianRationals.lean` | `SnGaussRat` (`Q(i)`), zero-divisor countermodel, `half_not_in_gaussian_integer_image`, `snGaussRat_no_sqrt_two`, `heron_step_residual`, 2-glyph & 5-glyph encodings | `propext` / `Quot.sound` | `engine_kernel::square_root_enclosure` + Python `x = 1/10` check | Resolves nonzero division; algebraic `heron_step_residual` separated from convergence (`x = 1/10` grows residual; `Q-07`). |
+| `ANA001-TP` | `AC-01-07` | `TowerPolicies.lean` | `CertifiedStage`, `witness_carrying_image_has_decoder`, `SubsetSchedule` bounds & lookahead tie controls | None / `propext` / `Quot.sound` | `MISSING: Python checks in verify.py & test_capacity_pigeonhole_and_frugal_backlog` | Retraction vs. total forgetting map separation; `SubsetSchedule` (`2^S - S`) scoped strictly to its subset family. |
+| `ANA001-CB` | `AC-01-08` | `CarrierBoundary.lean` | `swap_is_S2_automorphism`, `swapInvariant_classifier_cannot_separate` | None | `MISSING: Finite control in ANA-001_Sn_Suite.zip` | Fixes invariant-classifier naming; equivariant maps remain admissible where target carries matching swap. |
+| `ANA001-RB` | `AC-01-09` | `ReportBoundary.lean` | `shadow_collision_blocks_total_decoder`, `shadow_quotient_descent_iff_fiber_invariance`, `shadow_coarsening_cannot_repair_collision`, `shadow_derived_augmentation_cannot_repair_collision` | None / `Quot.sound` | `engine_wdp::genesis_report_runtime::{evaluate, Decision::Collision}`; `engine_wdp::question_preserving_encoding::check` | Replaces legacy wrappers using equality kernel on realized reports (`Q-06`). |
+| `ANA001-OPT` | `AC-01-10` | `PacketContracts.lean`, `TowerProfiles.lean` | `LicensedLift` packet check, `delta_tower_zeta_family_no_authority` (`zetaAt`) | None / `propext` | `MISSING: Optional Lean contracts only` | Isolated under `Anomalon.ANA001.Optional`; establishes no analytic zeta or RH claim (`Postnikov` refutation in `GenesisAtlas.Ch03`). |
 
 ---
 

@@ -7,7 +7,7 @@
                     no declaration, proof or comment of the original was edited.
                     Port notes (version drift): none.
    AuthorityEffect: None. -/
-import Imported.WdpReasoning.ExecutableReasoning
+import WdpReasoning.ExecutableReasoning
 
 #print axioms WitnessedReasoning.Executable.references_sound
 #print axioms WitnessedReasoning.Executable.checkStep_sound

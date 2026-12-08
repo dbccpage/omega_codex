@@ -43,6 +43,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-09: Five-Mode Refusal Hierarchy and Tagged vs Untagged Reification
 
+- **Statement** Across the five refusal modes on duplicate events, silent suppression agrees with meta-marker logging on underlying data (`silent_eq_metaMarker`), non-reifying refusal preserves carrier state (`nonreify_data_preserved_on_dup`), while factual flagging alters fact state (`fact_state_changes_on_dup`) and untagged reification enlarges the carrier (`reifyUntagged_grows_carrier_on_dup`). Explicit tagging cleanly separates reified failure modes (`tag_separates_reified_modes`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host`, `S1_off_diagonal_pair_witness`, `S3_endomorphism_composition` (`OWE-01`, `OWE-03`), extending `DER-02` and `DER-05`. Holds on finite event histories equipped with explicit duplicate detection and a declared refusal-mode tag.
+
+- **Discharges / Extends** Separates silent/non-reified error handling from fact-bearing and carrier-growing refusal reification (`RetentionAndRefusal`). Feeds `DER-10`, `DER-12`, `DER-17`, `DER-21`, `DER-28`, `TFQ-0003`, `TFQ-0679`.
+
+- **Counterexamples / Excluded Scope** Without explicit refusal tags, `reifyUntagged` conflates genuine new carrier objects with duplicate-event refusals, and `silent` erasure removes trace evidence of repeated inputs (`silent_eq_metaMarker`).
+
+- **Lean / Rust / Receipt Pointers** [RetentionAndRefusal Lean](../../../fm/lean/AnomalonCosmos/loose_files/RetentionAndRefusal.lean) · [Lean receipt](../integration/evidence/lean_receipts/retention_and_refusal_verification.json) · [Rust sameness module](../../../code/rust/wdp/sameness_and_refinement.rs) · [Rust cochains/obstruction tests](../../../code/rust/tests/port/wdp/cochains_obstruction.rs)
+
+countermodel: Under `silent` mode or `reifyUntagged` without an explicit mode tag, duplicate presentation leaves either no carrier trace of the refusal or an untagged carrier element indistinguishable from a new object.
+
+obstructs: Refusal accounting cannot distinguish silent no-ops from legitimate state invariants or untagged reifications without a typed refusal-mode tag.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

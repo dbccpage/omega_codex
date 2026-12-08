@@ -21,11 +21,25 @@ test_tiers:
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
-# DER-342. Exact repair on the binary chord-square with locked edges
+# DER-342: Exact repair on the binary chord-square with locked edges
+
+- **Statement** On the binary chord-square with locked-edge mask and unit flip cost, an assignment admits vertex labeling iff both face parities vanish (`assembles_iff_vertex_labels`), minimum edit cost equals `0` at zero defect, `1` when an editable edge type matches nonzero defect, `2` when unavailable directly but realizable via the remaining two edge types, and infeasible otherwise (`minimumCost_spec`). Local independent face repair succeeds while global repair fails iff only the chord is editable and face parities differ (`local_false_green_iff`), and feasible global minimum repair can require flipping an initially flat face (`repair_requires_breaking_flat_face`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` and `S2_symmetric_closure` (`OWE-01`, `OWE-03`), extending `DER-133`. Task: repair edge labels to match a vertex labeling; comparison class: all permitted subsets of the five edges under the declared permission mask; cost measure: count of flipped edges (`0`, `1`, `2`, or infeasible across all `1,024` mask/label configurations).
+
+- **Discharges / Extends** Specializes `DER-133` to locked-edge binary repairs (`256` zero, `512` one, `120` two, `136` infeasible across `1,024` cases), pins the `16` local-green/global-red cases, and supplies exact repair costs to `DER-338`.
+
+- **Counterexamples / Excluded Scope** When only the chord is editable and face parities are `(1, 0)`, each face appears individually repairable (flip chord vs keep flat) while no global vertex-labeling repair exists (`local_false_green_iff`, `16` cases); in other feasible configurations, greedy local non-disruption fails (`repair_requires_breaking_flat_face`).
+
+- **Lean / Rust / Receipt Pointers** [EditableChordSquare Lean](../../../fm/lean/Math/WitnessedDifference/EditableChordSquare.lean) · [Lean receipt](evidence/lean_receipts/EditableChordSquare.verification.json) · [Chord-square Rust](../../../code/rust/checks/checks_g08/chord_square.rs) · [Editable chord-square Rust tests](../../../code/rust/checks/checks_g08/tests/test_editable_chord_square.rs) · [Primitive check CLI](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs)
+
+countermodel: With only the chord editable and face parities `(1, 0)`, face 0 is cleared by flipping the chord and face 1 is already flat, yet no shared subset edit yields a global vertex labeling (`local_false_green_iff`); separately, breaking an initially flat second face is forced by `repair_requires_breaking_flat_face`.
+
+obstructs: Face-by-face existential repair (`local_false_green_iff`) cannot certify global chord-square consistency, and greedy preservation of flat faces misses global minimum-cost edits.
 
 ## §1. Mathematical Statement
 
-The [Atlas account](../../../atlas/atlas_claim_ledger.md#der-342) states the result for DER-342 in the [DAG JSON](../../derivation_dag.json). The fixed topology and section theorem
+The historical `atlas/atlas_claim_ledger.md#der-342` account states the result for DER-342 in the [DAG JSON](../../derivation_dag.json). The fixed topology and section theorem
 are from DER-133 at Omega Codex revision `9297a5b31b0753e3445125f261b3ecadcf39946c`.
 That source traces the chord-square to 19L57G1 revision
 `217130a61a1c591d42f746f7508ffa27b6f7b03b`. This specialization supplies a binary
@@ -58,7 +72,7 @@ occurs exactly when only the chord is editable and the face parities differ.
    `repair_requires_breaking_flat_face` supplies a separate feasible case
    where both authorized single flips violate the initially flat second face.
 
-The [Lean module](../../../lean4/WitnessedDifference/EditableChordSquare.lean)
+The [Lean module](../../../fm/lean/Math/WitnessedDifference/EditableChordSquare.lean)
 has nine public theorems. The [verification receipt](evidence/lean_receipts/EditableChordSquare.verification.json)
 records their individual axiom dependencies and source and import hashes.
 `assembles_iff_vertex_labels`, `minimumCost_spec`, and `local_false_green_iff`
@@ -67,10 +81,10 @@ use `propext` and `Quot.sound`. The other six public theorems use `propext`.
 ## §3. Computational Complexity / Mechanics
 
 The Rust test target contains the direct search and uses the shared
-[chord-square module](../../../code/rust/checks/checks_g08/src/chord_square.rs)
+[chord-square module](../../../code/rust/checks/checks_g08/chord_square.rs)
 for the fixed graph and parity calculations.
 
-The [Rust test target](../../../code/rust/checks/checks_g08/tests/test_editable_chord_square.rs) implements the minimum-edit search and compares the [Lean census](../../../lean4/EditableChordSquareCensus.lean) with the direct baseline.
+The [Rust test target](../../../code/rust/checks/checks_g08/tests/test_editable_chord_square.rs) implements the minimum-edit search and compares the census (historical Lean census path: `lean4/EditableChordSquareCensus.lean`) with the direct baseline.
 
 ```text
 lake build +WitnessedDifference.EditableChordSquare

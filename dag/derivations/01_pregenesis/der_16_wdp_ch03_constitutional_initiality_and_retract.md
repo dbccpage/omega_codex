@@ -37,6 +37,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-16: Six-Guard Constitutional Self-Description, Behavioral Initiality, and Conservative Retract
 
+- **Statement** Operational support determines single-step and multi-step replay (`support_determines`, `support_determines_replay`); the 6-Boolean descriptor `kernelDesc` executes under `interpStep` to the exact sealed step function (`interp_describe`). Across all 64 descriptors in `allDescs` (`allDescs_length = 64`), `kernelDesc` is the unique descriptor passing all six behavioral probes (`d20_unique_compliant`), each guard admits an independent failure countermodel (`guard_independence_six_countermodels`), and the panel-extended `CWorld` retracts conservatively onto `World` (`extension_retract_to_U0`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` and `S1_off_diagonal_pair_witness` (`OWE-01`, `OWE-02`), extending `DER-02`. Holds over the 6-guard descriptor space `allDescs` and `World`/`CWorld` step semantics.
+
+- **Discharges / Extends** Isolates each of the six constitutional guards independently and ties `CWorld` back to `U0` conservatively. Feeds `DER-19` and `DER-68`.
+
+- **Counterexamples / Excluded Scope** Six single-bit-flipped descriptors each pass five probes and fail exclusively on their omitted guard (`guard_independence_six_countermodels`). Conservativity holds on base `World` events and does not turn an available operation into a performed `Receipt` (`OccurrenceLadder`, `ContextProgram` vs `BypassContact`).
+
+- **Lean / Rust / Receipt Pointers** [InternalMetatheory Lean](../../../fm/lean/Derivations/Studies/InternalMetatheory.lean) · [Lean receipt](evidence/lean_receipts/internal_metatheory_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+
+countermodel: Dropping any one of the six descriptor Booleans yields a candidate passing the remaining five probes while failing its isolated behavioral probe (`guard_independence_six_countermodels`).
+
+obstructs: Any strict subset of the six constitutional guards cannot isolate `kernelDesc` behaviorally across the 64-descriptor space.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

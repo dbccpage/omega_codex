@@ -115,6 +115,14 @@ path = "tests/test_finite_routing.rs"
 name = "test_question_preserving_encoding"
 path = "tests/test_question_preserving_encoding.rs"
 
+[[test]]
+name = "wdp_discriminating_e2e"
+path = "tests/wdp_discriminating_e2e.rs"
+
+[[test]]
+name = "reconstruction_certificate_guard"
+path = "tests/reconstruction_certificate_guard.rs"
+
 [[bin]]
 name = "coda_cli"
 path = "bin/coda_cli.rs"

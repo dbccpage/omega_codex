@@ -1,4 +1,8 @@
-# The Witnessed Difference Programme
+# The Witnessed Difference Programme (`ANA-004-WDP` — Terminal Cosmos Level)
+
+- **Level ID:** `ANA-004` (resolves the formerly tentative `ANA-004` slot; **the Anomalon Cosmos reconstruction stops here at WDP**)
+- **Canonical Reading Path:** [Cosmos Index](../README.md) · Previous: [`ANA-003-GEN`](../ANA-003-GEN/paper.md) · Unified Ledger: [`../CLAIM_LEDGER.md`](../CLAIM_LEDGER.md) · Estate Inventory: [`../ESTATE_INVENTORY.md`](../ESTATE_INVENTORY.md) · Reading Path Epilogue: [06 · What the model supplies](../../../../experiments/0_u0_u1_genesis_results/reading_path/06_what_the_model_supplies.md)
+- **Toolchain Fence:** `ANA-004-WDP/lean4/` pins `leanprover/lean4:v4.35.0` and Mathlib `56a005855e` (per [`lean4/lean-toolchain`](lean4/lean-toolchain) and [`lean4/lakefile.lean`](lean4/lakefile.lean)), separate from the `v4.33.0` `Init`-only Cosmos spine (`ANA-000`..`ANA-003`).
 
 Start with the [table of contents](CONTENTS.md) or [YAML map](contents.yaml).
 The contents cover the chapters, appendices, companion paper, claim ledgers,
@@ -151,7 +155,7 @@ of the full package. `manifests/coverage.json` is a partial historical
 report, not evidence of 95% current coverage. The withdrawn generated swarm
 receipt is retained only in the source archive.
 
-The [review report](docs/review_20261008.md) records the corrections, verification
+The review report (`docs/review_20261008.md`, not present in this checkout) records the corrections, verification
 scope and the earlier proposal now treated in Appendix X.
 
 ## Scope and next question
@@ -164,7 +168,7 @@ direct-checker baseline and demonstrates no cochain efficiency advantage.
 [Appendix X](witnessed_difference_programme.md#appendix-x--calibrated-reports-finite-recovery-and-observation-cost) supplies a finite reduction of calibrated interval reports,
 a sound recovery-or-abstention checker, and robust observation-cost bounds.
 Exact cost claims require full report realizability; outer error bounds alone
-supply conservative guarantees. A shared-noise example shows why this distinction
+supply conservative bounds. A shared-noise example shows why this distinction
 is necessary. Units and error radii must be transported together.
 
 [Reproduction instructions](code/calibrated_recovery/README.md) cover the exact
@@ -208,4 +212,71 @@ General source refinement, dynamics, physical reconstruction and institutional
 interpretation remain open in the reconciled planner. This is not a claim that
 every derivation in the research programme has been completed or published.
 
-The [proposal fidelity archive](../008_proposal_fidelity_protocol/README.md) points here for the report that preserves a difference; it does not replace this programme.
+The [proposal fidelity archive](../../008_proposal_fidelity_protocol/README.md) points here for the report that preserves a difference; it does not replace this programme.
+
+---
+
+## Anomalon Cosmos Handoff, Stepwise Transitions, and Unified `(x, y)` Example
+
+This terminal section integrates `ANA-004-WDP` (Edition 2.4.5) into the canonical [`ANA-000`..`ANA-004`](../README.md) reconstruction without modifying the mathematical status of the 154 canonical WDP rows in [`witnessed_difference_programme_claim_ledger.md`](witnessed_difference_programme_claim_ledger.md) or the 75-row [`genesis_bridge_register.md`](docs/04_roadmap_and_gaps/genesis_bridge_register.md). Every claim separates **(1) formal distinction**, **(2) structural obstruction**, **(3) operational specification**, and **(4) performed witnessing**.
+
+### Stepwise Transitions into WDP (`Terms` at First Need)
+
+| Transition | (1) Old Report | (2) Failed Demand | (3) Counterexample Exposing Failure | (4) Proposed Change (`Terms` at First Need) | (5) Argument That the Change Works |
+| --- | --- | --- | --- | --- | --- |
+| **W1. Report Fibers -> Linear Repair `Q^1` / `H^1`** | Unanchored `C^1` edge differences `d_0 f` (`[0, 0, 0]`) or raw defect vector `h`. | Recover `f(0)` (`Task::ValueAtZero`) from `C^1` differences alone, or erase a cycle discrepancy via `d_0 g`. | `(x, y)` = `([0, 0, 0], [1, 1, 1])` share `R(x) = R(y) = edges([0, 0, 0])` while `A(x) = 0 != 1 = A(y)` (`question_preserving_encoding`); 3-cycle `(1, 1, 1)` has `Phi_1 = 3 != 0` under `d_0 g`. | **First-need `Terms`:** Explicit `C^0` vertex anchor (`CochainReport.anchor = a`), finite 2-complex with `d_1 * d_0 = 0` (`FiniteComplex`), and dual witness (`DualWitness` with `d_0^T y = 0`, `||y||_infty <= 1`). | Anchoring `f(0)` separates `x` from `y` on `Task::ValueAtZero`; primal repair + dual circulation (`<c, y> = Phi_1`) certify exact `Q^1` / `H^1` obstruction without continuum assumptions. |
+| **W2. Local Overlap -> Presheaf Gluing (`DER-52`)** | Pairwise overlap compatibility on a 3-window cover (`contexts = {0, 1, 2, 3}`). | Glue local sections `LocalReportSection` into one global section without checking cyclic parity. | `three_window_frustrated_parity_obstruction` / `SheafGluingObstruction` (`presheaf.rs`): pairwise intersections agree while the 3-window cycle has zero global sections. | **First-need `Terms`:** Explicit `CoveringSieve` covering the entire carrier (`covered == carrier`), `solve_observer_descent`, and `d_1 * d_0 = 0` exactness check. | `solve_observer_descent` returns a unique `global_section` iff all overlaps agree; otherwise it emits a typed `SheafGluingObstruction` naming `(context_i, context_j, point, value_i, value_j)`. |
+| **W3. Zero Defect -> `Layer8Fda` Authority Firewall** | `Phi_1 = 0`, `Gamma_2 = 0`, or untrusted `ExternalAuthorityGrant` / `fda_license_granted = true` wire flag. | Mint operational authorization from zero cochain defect or unverified grant metadata. | `Layer8Fda::evaluate_with_grant` (`coda/layer8_fda.rs`): even when `Phi_1 = 0` and `Gamma_2 = 0`, any supplied `ExternalAuthorityGrant` triggers `EXTERNAL_GRANT_VERIFIER_UNAVAILABLE` (`FirewallDecision::RouteRefused`), and `None` routes to `FirewallDecision::RouteClosedResidual`. | **First-need `Terms`:** Strict separation of evaluation (`Layer1Foc..Layer7Or`) from external authorization (`Layer8Fda`), with an explicit external verifier (`OPEN`). | Enforces the Authority Conservation Law (`AuthorityEffect::None` on math/checkers): zero defect never promotes internally to `PermitAuthorized`. |
+| **W4. Candidate Metadata -> Source-Bound Replay & Form Boundary** | Regenerated IDs, counts, `request_sha256` wrappers, or indefinite symmetric forms. | Accept an altered `(x, y)` collision when superficial metadata is refreshed, or reject valid indefinite forms (`diag(1, -1)`). | Regenerating wrapper hashes on collapsed `Report::Forgotten` `(hist_x, hist_y)` still collides on `ProtectedQuestion::HasDatum`; `reconstruction_certificate::check` accepts `diag(1, -1)` while rejecting singular/asymmetric matrices. | **First-need `Terms`:** Length-delimited canonical byte binding (`TraceRecord::canonical_bytes` in `authority_gap.rs`), pinned `source_sha256()` in `genesis_report_runtime.rs`, and explicit nondegeneracy/symmetry check in `reconstruction_certificate.rs`. | `genesis_report_runtime::evaluate` re-runs the pinned model and returns `Decision::Collision` regardless of refreshed outer metadata, while `reconstruction_certificate.rs` preserves its exact indefinite-form boundary. |
+
+### Unified Running Discriminating Example `(x, y)` at WDP
+
+Carrying `(hist_x, hist_y)` from [`ANA-003-GEN`](../ANA-003-GEN/paper.md) into `code/rust/wdp/` (`engine_wdp`):
+1. **Linear Transport (`question_preserving_encoding.rs`, `engine_cochains.rs`):** Map `(has_datum ↦ constant term c)` onto `C^0` carriers `x = [0, 0, 0]` (`f_x(t) = 0`) and `y = [1, 1, 1]` (`f_y(t) = 1`). Unanchored `C^1` differences coincide: `R(x) = R(y) = edges([0, 0, 0])`, while `Task::ValueAtZero` requires `A(x) = 0 != 1 = A(y)`.
+2. **Anchor Repair & Presheaf Gluing (`presheaf.rs`, `DER-52`):** Supplying `CochainReport.anchor = f(0)` separates `x` (`0`) from `y` (`1`). Embedding the check across a 3-window cover isolates pairwise agreement from cyclic frustration via `solve_observer_descent` (`SheafGluingObstruction`).
+3. **Authorization Firewall (`coda/pipeline.rs`, `coda/layer8_fda.rs`):** Evaluating `evaluate_coda_pipeline_with_grant` separates `Phi_1 = 0, Gamma_2 = 0` (`RouteClosedResidual`) from unverified grants (`RouteRefused` with `EXTERNAL_GRANT_VERIFIER_UNAVAILABLE`), issuing `AuthorityToken = None`.
+4. **Source-Bound Replay (`authority_gap.rs`, `genesis_report_runtime.rs`):** Under collapsed `Report::Forgotten`, regenerating candidate IDs, counts, or outer request wrappers does not cure the fiber collision: `genesis_report_runtime::evaluate` returns `Decision::Collision` for `(hist_x, hist_y)`, whereas supplying a fact-preserving report column yields `Decision::Decoder`.
+
+### Five-Field Claim Cards (`WDP-COSMOS-01` .. `WDP-COSMOS-03`)
+
+#### `C^0` Anchor Separation & Unanchored `C^1` Collision (`WDP-COSMOS-01`)
+- **Statement:** On `question_preserving_encoding`, `x = [0, 0, 0]` and `y = [1, 1, 1]` share identical unanchored `C^1` edge differences `edges([0, 0, 0])` while `Task::ValueAtZero` splits `A(x) = 0 != 1 = A(y)`. Supplying the `C^0` vertex anchor `f(0)` (`CochainReport.anchor`) restores separation.
+- **Holds On (Terms):** Integer quadratics with coefficients in `[-2, 2]`, `Task { derivative, value_at_zero }`, `encode_cochain`, and direct semantic checker `check` (`question_preserving_encoding.rs`).
+- **Extends / Discharges:** Instantiates `GEN-WDP-74` and `QPE-1`..`QPE-4` on the running `(x, y)` pair; does not claim a cochain efficiency advantage over direct checking.
+- **Counterexamples / Excluded Scope:** Removing `anchor` leaves `[0, 0, 0]` and `[1, 1, 1]` indistinguishable on `edges`; bounds outside `[-2, 2]` refuse with `CandidateOutOfDomain` / `TaskOutOfDomain`.
+- **Proof and Receipt Pointers:** [`code/rust/wdp/question_preserving_encoding.rs`](../../../../code/rust/wdp/question_preserving_encoding.rs), [`code/rust/wdp/engine_cochains.rs`](../../../../code/rust/wdp/engine_cochains.rs); [`GEN-WDP-74`](docs/04_roadmap_and_gaps/genesis_bridge_register.md).
+
+countermodel: Unanchored edge vectors `encode_cochain(task, [0, 0, 0]).edges == encode_cochain(task, [1, 1, 1]).edges == [0, 0, 0]` collide despite opposite `value_at_zero` answers.
+obstructs: Deciding `Task::ValueAtZero` from `C^1` edge differences alone without a `C^0` vertex anchor.
+
+#### Presheaf Gluing (`DER-52`) & `Layer8Fda` Non-Promotion Firewall (`WDP-COSMOS-02`)
+- **Statement:** `solve_observer_descent` constructs a unique global section iff all pairwise overlaps agree on a verified `CoveringSieve`, returning `SheafGluingObstruction` otherwise (`presheaf.rs`). Separately, `Layer8Fda::evaluate_with_grant` refuses every supplied `ExternalAuthorityGrant` (`EXTERNAL_GRANT_VERIFIER_UNAVAILABLE`) and routes zero-defect ungranted instances to `FirewallDecision::RouteClosedResidual`.
+- **Holds On (Terms):** Finite `CoveringSieve` (`covered == carrier`), `LocalReportSection`, exact `BigRational` defects `(Phi_1, Gamma_2)`, and `Layer8Fda` (`coda/layer8_fda.rs`).
+- **Extends / Discharges:** Connects `DER-52` (`LocalCompatibility`) and `GEN-WDP-O05` to the Rust `engine_wdp` pipeline (`evaluate_coda_pipeline_with_grant`).
+- **Counterexamples / Excluded Scope:** Three windows with pairwise agreement and cyclic parity frustration yield `is_compatible = false` (`SheafGluingObstruction`); `Phi_1 = 0, Gamma_2 = 0` with `fda_license_granted = true` still returns `token_issued = false`.
+- **Proof and Receipt Pointers:** [`code/rust/wdp/presheaf.rs`](../../../../code/rust/wdp/presheaf.rs), [`code/rust/wdp/coda/layer8_fda.rs`](../../../../code/rust/wdp/coda/layer8_fda.rs), [`code/rust/wdp/coda/pipeline.rs`](../../../../code/rust/wdp/coda/pipeline.rs); [`LocalCompatibility.lean`](../../../../fm/lean/AnomalonCosmos/loose_files/LocalCompatibility.lean) (`three_window_frustrated_parity_obstruction`).
+
+countermodel: Zero cochain defect `(Phi_1 = 0, Gamma_2 = 0)` paired with an external grant payload returns `(RouteRefused, None)` with `EXTERNAL_GRANT_VERIFIER_UNAVAILABLE`, and without a grant returns `(RouteClosedResidual, None)`.
+obstructs: Promoting internal zero-defect checks or untrusted wire strings into operational authorization.
+
+#### Replay Collision Refusal & Indefinite Form Boundary (`WDP-COSMOS-03`)
+- **Statement:** `genesis_report_runtime::evaluate` detects `Decision::Collision` on `(hist_x, hist_y)` under collapsed `Report::Forgotten` even if superficial metadata (IDs, counts, wrapper hashes) is regenerated, while `reconstruction_certificate::check` accepts nondegenerate symmetric indefinite forms (`diag(1, -1)`) and refuses singular or asymmetric matrices.
+- **Holds On (Terms):** Pinned `source_sha256()`, `TraceRecord::canonical_bytes` length-delimited encoding (`authority_gap.rs`), `Request` schema (`genesis_report_runtime.rs`), and exact `BigRational` symmetric matrix `g` (`reconstruction_certificate.rs`).
+- **Extends / Discharges:** Instantiates `GEN-WDP-03`, `GEN-WDP-05`, `GEN-WDP-06`, and `DER-9163` (`reconstruction_certificate.rs`).
+- **Counterexamples / Excluded Scope:** Refreshed IDs/hashes do not repair `Report::Forgotten`; `reconstruction_certificate::check` explicitly preserves indefinite signature acceptance (positive-definiteness is not imposed there).
+- **Proof and Receipt Pointers:** [`code/rust/wdp/genesis_report_runtime.rs`](../../../../code/rust/wdp/genesis_report_runtime.rs), [`code/rust/wdp/authority_gap.rs`](../../../../code/rust/wdp/authority_gap.rs), [`code/rust/reconstruction_certificate.rs`](../../../../code/rust/reconstruction_certificate.rs).
+
+countermodel: `(hist_x, hist_y)` with refreshed IDs/hashes yields `Decision::Collision` under `Report::Forgotten`; `diag(1, -1)` passes `reconstruction_certificate::check` while singular `diag(1, 0)` is rejected.
+obstructs: Treating outer hash regeneration as semantic repair, or misstating `reconstruction_certificate::check` as requiring positive-definiteness.
+
+### Cosmos Disposition Summary at Termination (`ANA-004-WDP`)
+
+| Earlier Result / Obligation | Status at WDP | Boundary Note |
+| --- | --- | --- |
+| `OWE-05` external semantic license (`<>`) | `OPEN` | WDP begins from declared carriers, cochains, and observation tables; does not derive them from raw `<>`. |
+| `DER-04` (`MirrorNonIdentification`) | `QUALIFIED` | Compares two supplied models; external participant observation stays a separate premise (`GENESIS.md`). |
+| `GEN-WDP-01..75` (`genesis_bridge_register.md`) | `PRESERVED` (at declared scope) | Each row retains its finite/conditional scope without automatic promotion to `O01..O05`. |
+| `reconstruction_certificate.rs` (`DER-9163`) | `PRESERVED` | Indefinite nondegenerate symmetric forms (`diag(1, -1)`) remain accepted; singular/asymmetric forms refuse. |
+| `GEN-WDP-O01..O05` & `Layer8Fda` grant verifier | `OPEN` | Carrier floor (`O01`), full refinement (`O02`), dynamic coherence/higher fillers (`O03`), QM axioms (`O04`), and institutional grant verification (`O05`, `EXTERNAL_GRANT_VERIFIER_UNAVAILABLE`) remain `OPEN`. Cosmos reconstruction stops here at WDP. |
+
+> **Manifest Note:** Within the standalone `ANA-004-WDP` release envelope, both `ANA-004-WDP/README.md` and `ANA-004-WDP/witnessed_difference_programme_claim_ledger.md` were updated for Cosmos integration, leaving deposit manifests (`SHA256SUMS` / `MANIFEST.sha256`) for explicit release-packaging updates if republished.

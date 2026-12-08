@@ -41,6 +41,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-15: Off-Diagonal Fixed-Pair Criterion for Natural Sections and Twisted Holonomy Obstruction (RT-07 / RT-08)
 
+- **Statement** A natural section `sec : Unit -> alpha x alpha` of `AdmissiblePair obs` under endomorphism `sigma` exists iff `sigma` fixes both components of an admissible pair (`natural_section_exists_iff_fixed_pair`). On `Bool` with `obs = id` and `sigma = counterpart`, raw admissible selection exists while naturality fails (`selection_is_possible_naturality_is_not`), and on `Fin 3` a single fixed carrier point under `swap3` does not yield a natural off-diagonal section (`rt07_carrier_fixed_point_insufficient_fin3`). On a 3-locus `Bool` triangle, untwisted transports glue uniquely (`untwisted_triangle_glues_uniquely`) while twisted transports are pairwise solvable yet admit no global section (`twisted_triangle_pairwise_solvable_no_global`). Faithful network descent forces trivial loop holonomy (`faithful_network_descent_forces_trivial_loops`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` and `M1_carrier_multiplicity` (`OWE-01`, `OWE-04`), extending `DER-13`. Holds on finite carriers with declared `AdmissiblePair` and transport maps.
+
+- **Discharges / Extends** Resolves `RT-06`, `RT-07`, and `RT-08` by separating local pointwise admissibility / pairwise consistency from global naturality and loop-holonomy flatness. Feeds `IMG-01` and `DER-52`.
+
+- **Counterexamples / Excluded Scope** Local pair solvability on every edge (`twisted_triangle_pairwise_solvable_no_global`) and single-point carrier fixity (`rt07_carrier_fixed_point_insufficient_fin3`) both fail to deliver a global natural section without trivial loop holonomy.
+
+- **Lean / Rust / Receipt Pointers** [LocalGlobalObstruction Lean](../../../fm/lean/Math/Algebra/LocalGlobalObstruction.lean) · [Lean receipt](evidence/lean_receipts/local_global_obstruction_verification.json) · [Rust obstruction module](../../../code/rust/wdp/obstruction.rs) · [Rust WDP chapter tests](../../../code/rust/tests/port/wdp/chapters.rs)
+
+countermodel: A twisted `Bool` triangle admits compatible local pairs on every edge while possessing non-trivial loop holonomy around the 3-cycle, so no global choice across all three loci agrees with every transport (`twisted_triangle_pairwise_solvable_no_global`).
+
+obstructs: Local pairwise solvability and single-point fixed loci cannot establish a global natural section when cycle holonomy is nontrivial (`C^1` obstruction).
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

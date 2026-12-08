@@ -21,11 +21,25 @@ test_tiers:
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
-# DER-338. Equal repair cost and observation sufficiency on the hidden chord-square
+# DER-338: Equal repair cost and observation sufficiency on the hidden chord-square
+
+- **Statement** On the hidden chord-square, the two hidden chord completions (`h = 0, 1`) have the same finite minimum edit cost iff the visible side parities differ (`a ≠ b`) and both sides have an editable outer edge, with common minimum cost `1` (`equal_finite_cost_iff`). Successful edit sets for the two completions are always disjoint (`no_common_edit`), so when both completions are feasible, a deterministic minimum-edit decoder exists iff the supplied report separates them (`observation_resolves_iff`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` and `S2_symmetric_closure` (`OWE-01`, `OWE-03`), extending `DER-342`. Fixed topology, four visible outer labels, edit-permission mask, unit edge-flip cost, and both completions feasible for `observation_resolves_iff`.
+
+- **Discharges / Extends** Specializes `DER-342` to hidden-chord repair ambiguity and characterizes exact one-report minimum-edit decidability (`one_bit_observations`), feeding priced decision trees in `DER-339`.
+
+- **Counterexamples / Excluded Scope** Constant reports, the visible outer loop parity (`outer_parity_same`), and the common minimum repair cost `1` all assign identical outputs to both completions across all 144 equal-cost feasible pairs, leaving minimum-edit selection unresolved. Mixed-feasibility pairs (`104` single-feasible, `16` both-infeasible out of `512`) fall outside the both-feasible decoder criterion.
+
+- **Lean / Rust / Receipt Pointers** [HiddenChordSquare Lean](../../../fm/lean/Math/WitnessedDifference/HiddenChordSquare.lean) · [Lean receipt](evidence/lean_receipts/HiddenChordSquare.verification.json) · [Chord-square Rust](../../../code/rust/checks/checks_g08/chord_square.rs) · [Editable chord-square Rust tests](../../../code/rust/checks/checks_g08/tests/test_editable_chord_square.rs) · [Primitive check CLI](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs)
+
+countermodel: When visible side parities differ (`a != b`) and both sides have an editable outer edge, completions `h = 0` and `h = 1` have defects `(1, 0)` and `(0, 1)`, identical outer parity, and identical minimum edit cost `1`, yet disjoint valid edit sets (`no_common_edit`).
+
+obstructs: Outer-loop parity and optimal scalar repair cost (`1`) cannot determine a valid single-edge repair without a report distinguishing the hidden chord or full face parity.
 
 ## §1. Mathematical Statement
 
-The [Atlas account](../../../atlas/atlas_claim_ledger.md#der-338) states the result for DER-338 in the [DAG JSON](../../derivation_dag.json). The direct source is the DER-342 editable-edge module
+The historical `atlas/atlas_claim_ledger.md#der-338` account states the result for DER-338 in the [DAG JSON](../../derivation_dag.json). The direct source is the DER-342 editable-edge module
 and its source-bound receipt. DER-342 specializes DER-133 from Omega Codex
 revision `9297a5b31b0753e3445125f261b3ecadcf39946c`, with legacy provenance at
 19L57G1 revision `217130a61a1c591d42f746f7508ffa27b6f7b03b`.
@@ -63,7 +77,7 @@ This task fixes the graph, outer labels, permissions, and unit flip costs. It
 allows one report followed by one fixed edit. The observation claim applies to
 two feasible completions. Mixed-feasibility pairs are counted in the census.
 
-The [Lean module](../../../lean4/WitnessedDifference/HiddenChordSquare.lean)
+The [Lean module](../../../fm/lean/Math/WitnessedDifference/HiddenChordSquare.lean)
 and [receipt](evidence/lean_receipts/HiddenChordSquare.verification.json)
 contain seven public theorems. `observation_resolves_iff` uses `propext` and
 `Quot.sound`. `equal_finite_cost_iff`, `no_common_edit`, and `isMinimumEdit_spec`
@@ -73,10 +87,10 @@ are axiom-free.
 ## §3. Computational Complexity / Mechanics
 
 The Rust test target contains the direct search and uses the shared
-[chord-square module](../../../code/rust/checks/checks_g08/src/chord_square.rs)
+[chord-square module](../../../code/rust/checks/checks_g08/chord_square.rs)
 for the fixed graph and parity calculations.
 
-The [Rust test target](../../../code/rust/checks/checks_g08/tests/test_editable_chord_square.rs) runs the direct search and compares the [Lean census](../../../lean4/HiddenChordSquareCensus.lean) against it.
+The [Rust test target](../../../code/rust/checks/checks_g08/tests/test_editable_chord_square.rs) runs the direct search and checks the census (historical Lean census path: `lean4/HiddenChordSquareCensus.lean`) against it.
 
 For each of the 16 visible assignments and 32 masks, the Rust oracle evaluates
 both chord completions by enumerating eight normalized vertex labelings. It

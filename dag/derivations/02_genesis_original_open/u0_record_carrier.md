@@ -15,3 +15,9 @@ Task: obtain the two-bit record carrier, and a deterministic repair for every co
 - Repair. Task: one edit for every completion of one report on the three-team table. Comparison class: deterministic policies that may add tag values. Cost measure: additional tag values beyond the single report. Lower bound: one additional tag value.
 
 Finding those bounds on the supplied carriers does not derive the carriers.
+
+- **Boundary & Open Status Note:** Kept **OPEN** (`Status: **open**`, `Derived: no`). Connects to [DER-338](../03_finite_obstruction/der_338_hidden_chord_square.md) / [DER-342](../03_finite_obstruction/der_342_editable_chord_square.md) / [DER-86](../01_pregenesis/der_86_occurrence_ladder_possible_occurred_witnessed_retained.md) (`U0` mark vs `C`-cell recorder vs `ReceiptState`), and stays distinct from M1's conditional `OWE-05` bridge under [OWE-05 license](../owe_05_occurrence_license/README.md) (`dag/derivations/owe_05_occurrence_license/pregenesis_bridge.md`).
+
+countermodel: Neither the bare `U0` mark nor indexed readouts fix who is in scope once an unindexed occupant shares the same report (`max(0, w - C)` resets and `+1` tag lower bounds rely on pre-supplied `C`-cell and three-team carriers).
+
+obstructs: Lower bounds established on pre-supplied recorder and tagged-edit carriers cannot derive those carriers from `U0` alone (`u0_record_carrier` stays OPEN).

@@ -355,6 +355,8 @@ mod plan_7d_pfp50_catalog;
 mod plan_7d_pfp25_catalog;
 mod plan_7d_sg_catalog;
 mod plan_odm_pfp_interventions;
+#[path = "pregenesis_owe05_slice.rs"]
+pub mod pregenesis_owe05_slice;
 
 // --- exact carrier witness ---
 use std::collections::BTreeSet;

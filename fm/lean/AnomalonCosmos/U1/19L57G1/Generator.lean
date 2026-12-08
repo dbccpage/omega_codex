@@ -7,7 +7,7 @@
                     Port notes (version drift): none.
    Renamed        : 2026-10-27, directory and namespace names only (lean4/RENAMES.json).
    AuthorityEffect: None. -/
-import Imported.GenesisDerivation.Derivation.RefusalFrontier
+import RefusalFrontier
 
 /-!
 # F5: the composite generator — reflective growth + pair-separation closure

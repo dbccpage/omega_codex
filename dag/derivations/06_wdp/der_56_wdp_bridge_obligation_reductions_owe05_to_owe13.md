@@ -95,6 +95,16 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-56: Constructive Five-Obligation Ledger Algebra and Minimal-Premise Reductions for OWE-05 through OWE-10, OWE-12, and OWE-13
 
+- **Statement** Ports the five-obligation ledger (`Open`, `ControlOnly`, `Discharged`) and derives minimal-premise reductions and explicit obstruction boundaries for Layer-6 bridge obligations `OWE-05`–`OWE-10`, `OWE-12`, and `OWE-13`: bipartite `Bool` mark separation (`D2` / `S2Bool`) vs. `Unit` singleton collapse; `Fin 3` triangle coboundary sign `(1, 1, -1)` vs. unsigned `(1, 1, 1)`; `k >= 3` disjoint 3-slot probes plus anchor forcing `10` slots vs. overlapping 6-slot collisions; independent two-orbit cycle calibration vs. collinear underdetermination; and dyadic `N -> 2N` lift resolution vs. level-`N` truncation collapse.
+- **Holds On (Terms)** `S0_lean_core_host`, `S4_retention_state_bit`, `S5_additive_cost_target`, `M1_carrier_multiplicity`, `M3_step_history_dynamics`, and finite discrete types in `WitnessedDifference.BridgeObligationReductions`.
+- **Discharges / Extends** Fed by `DER-25`–`DER-30`; structures conditional reductions toward `OWE-05`–`OWE-10`, `OWE-12`, `OWE-13` and feeds `DER-58`, `DER-67`, and [`cochain_discipline_and_failed_routes.md`](cochain_discipline_and_failed_routes.md).
+- **Counterexamples / Excluded Scope** Does not unconditionally discharge `OWE-05`–`OWE-16` or supply physical/continuum extensions beyond the declared finite carrier models.
+- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../fm/lean/AnomalonCosmos/WitnessedDifference/BridgeObligationReductions.lean) · [Rust chapter oracle](../../../code/rust/wdp/chapters/ch21_open_obligations.rs) · [Lean receipt](evidence/lean_receipts/wdp_bridge_obligation_reductions_verification.json) · [Cochain discipline & failed routes](cochain_discipline_and_failed_routes.md)
+
+countermodel: (1) On `Unit`, every indexed binary relation family `R : I -> Unit -> Unit -> Bool` and observable difference channel fails irreflexive inhabitedness (`indexed_unit_relation_and_profile_irrefl_obstruction`); (2) on `(v0->v1, v1->v2, v0->v2)`, unsigned face weights `(1, 1, 1)` give `d1(d0 v) = 2*(v2 - v0) != 0` at `(0, 0, 1)`; (3) overlapping probes fit in `n < 10` slots (`n = 6`) by sharing slots; (4) collinear cycle incidences `(1, 2)` and `(2, 4)` leave `(w1 + 2t, w2 - t)` free; (5) level-`N` truncation `x % N` collides `a` and `a + N`.
+
+obstructs: Splitting a `1`-element `Unit` carrier by multi-channel differences, building a flat cochain quotient with unsigned `(1, 1, 1)` face weights on `(v0->v1, v1->v2, v0->v2)`, packing 3 independent 3-slot probes + anchor into `< 10` slots, fixing orbit weights from collinear cycles, or separating subgrid shifts `a` vs `a + N` through `x % N`.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

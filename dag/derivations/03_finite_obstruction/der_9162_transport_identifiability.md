@@ -18,11 +18,25 @@ test_tiers:
   mutation: "code/rust/checks/checks_g09/tests/test_transport_identifiability.rs"
 ---
 
-# Generator freedom and calibrated transport identifiability
+# DER-9162: Generator freedom and calibrated transport identifiability
+
+- **Statement** Under supplied rational carriers, proper orthogonal transport, composition, integer label binding, and calibrated references, integer powers satisfy recurrence uniqueness and addition laws, identifying the free generator and distinguishing the two calibrated branches by the second signed component (`calibrated_branches`, `both_components_determine_transport`), while passive reflection preserves readout (`passive_reflection_preserves_readout`) and first-component histories agree identically across branches (`no_first_history_decoder`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` (`OWE-01`) with supplied rational carriers, proper orthogonal generators, calibrated initial references, and integer label binding. Both `OWE-05` and `IMG-03` stay open.
+
+- **Discharges / Extends** Establishes exact branch identifiability from two-component calibrated history while cleanly keeping carrier selection, physical preparation, Born rule, and occurrence licensing (`OWE-05`, `IMG-03`) outside scope.
+
+- **Counterexamples / Excluded Scope** Any decoder reading only the first-component integer sequence returns identical outputs on both conjugate calibrated branches (`no_first_history_decoder`), and passive reflection preserves all readouts without selecting an absolute orientation (`passive_reflection_preserves_readout`).
+
+- **Lean / Rust / Receipt Pointers** [TransportIdentifiability Lean](../../../fm/lean/Math/WitnessedDifference/TransportIdentifiability.lean) · [Lean receipt](transport_identifiability/evidence/lean.json) · [Validation receipt](transport_identifiability/evidence/validation.json) · [Rust transport tests](../../../code/rust/checks/checks_g09/tests/test_transport_identifiability.rs) · [Full derivation](transport_identifiability/README.md)
+
+countermodel: The two conjugate calibrated orthogonal branches match at every integer step along the first component (`no_first_history_decoder`), while passive reflection reverses relative chirality and keeps every scalar readout identical (`passive_reflection_preserves_readout`).
+
+obstructs: First-component scalar histories alone cannot distinguish conjugate transport branches, and scalar invariance cannot fix an absolute orientation.
 
 ## §1. Mathematical Statement
 
-[Atlas DER-9162](../../../atlas/atlas_claim_ledger.md#der-9162) and the [DAG](../../derivation_dag.json) bind this audit entry to the [full derivation](transport_identifiability/README.md). Rational carriers, proper orthogonal transport, composition, integer label binding and calibrated references are supplied. OWE-05 and IMG-03 stay open. AuthorityEffect: None.
+Historical `atlas/atlas_claim_ledger.md#der-9162` and the [DAG](../../derivation_dag.json) bind this audit entry to the [full derivation](transport_identifiability/README.md). Rational carriers, proper orthogonal transport, composition, integer label binding and calibrated references are supplied. OWE-05 and IMG-03 stay open. AuthorityEffect: None.
 
 ## §2. Formal Proof Correspondence
 

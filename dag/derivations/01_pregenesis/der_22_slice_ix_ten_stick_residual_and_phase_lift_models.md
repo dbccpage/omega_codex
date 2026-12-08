@@ -39,6 +39,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-22: Conditional Ten-Stick Reflection Residual and Four-Step vs. Two-Step Phase Lift Models (N19-N20)
 
+- **Statement** (Classification: `DERIVED_CONDITIONALLY` on supplied 10-slot stick carrier and phase-lift terms.) Under the supplied 10-slot carrier `Stick10` with index reflection `reflectIndex10(i) = 9 - i`, `stickLeft` (`i = 0`) and `stickRight` (`i = 9`) have raw Hamming distance `2` and reflection residual `0` (`stickLeft_stickRight_raw_vs_reflResidual`), whereas `stickLeft` and `stickMid` (`i = 1`) have reflection residual `2` (`stickLeft_stickMid_reflResidual_pos`). On `Fin 4`, `step4` has period 4 (`step4_period_four`), intertwines parity readout `proj2` with `counterpart`, and flips the hidden sheet after two steps (`step4_two_projects_to_id_but_flips_sheet`), while `trivial_two_step_lift_also_intertwines` exhibits a 2-step lift on `Bool x Bool` also intertwining `counterpart`.
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host`, `M2_indexed_context_family`, `M3_step_history_dynamics`, and `ten_stick_carrier_and_period_four_necessity_terms` (`OWE-01`, `OWE-04`, `OWE-08`), extending `DER-04`, `DER-21`, and `DER-25`. Task: distinguish spatial configurations modulo reflection / lift `counterpart` over base parity; comparison class: `Stick10` indicator pairs and `Bool x Bool` intertwining lifts; cost measure: Hamming/reflection distance and step period (`2` vs `4`).
+
+- **Discharges / Extends** Conditional witness for `N19–N20`, cleanly paired with `DER-25` (`n = 3` minimal reflection threshold and period-4 holonomy dichotomy) while keeping `OWE-08` explicitly open for why sheet-flip holonomy or carrier size 10 is selected over minimal models.
+
+- **Counterexamples / Excluded Scope** `step4Triv` on `Bool x Bool` intertwines `counterpart` with period `2` (`trivial_two_step_lift_also_intertwines`), showing base intertwining alone does not force period-4 sheet flip; likewise carrier size `10` is supplied rather than forced over `n = 3` (`DER-25`).
+
+- **Lean / Rust / Receipt Pointers** [ProfilePreorderAndGenerator Lean](../../../fm/lean/AnomalonCosmos/ProfilePreorderAndGenerator.lean) · [Lean receipt](evidence/lean_receipts/profile_preorder_and_generator_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+
+countermodel: The trivial 2-step lift `step4Triv` on `Bool x Bool` satisfies `IntertwinesCounterpart` with period 2 and trivial sheet holonomy (`trivial_two_step_lift_also_intertwines`).
+
+obstructs: Base `counterpart` intertwining alone cannot force period-4 hidden-sheet flipping or uniquely select `Stick10` over smaller minimal reflection carriers (`OWE-08`).
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

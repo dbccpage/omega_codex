@@ -7,8 +7,8 @@
                     Port notes (version drift): none.
    Renamed        : 2026-10-27, directory and namespace names only (lean4/RENAMES.json).
    AuthorityEffect: None. -/
-import Imported.GenesisDerivation.Derivation.TransitionTransport
-import Imported.GenesisDerivation.Derivation.Counting
+import TransitionTransport
+import Counting
 
 /-!
 # The counting-law hypotheses, discharged for the transition system (R8)

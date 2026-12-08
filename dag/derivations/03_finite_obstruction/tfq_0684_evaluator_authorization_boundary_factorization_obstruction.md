@@ -34,6 +34,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # TFQ-0684: Evaluator Authorization Boundary Factorization Obstruction
 
+- **Statement** Establishes factorization obstructions between passive evaluator readouts and administrative authorization boundaries (`no_joint_close_auth_split`, `no_joint_close_eval_split`): `modelA` evaluates exactly while splitting authorization (`modelA_eval_exact`, `modelA_auth_splits`, `modelA_no_joint_close`), `modelB` splits evaluation (`modelB_eval_splits`, `modelB_no_joint_close`), and `modelC` achieves joint closure (`modelC_joint_close`) while establishing license-in-report fiber constancy (`license_in_report_is_fiber_constant`) and recovery of `modelA` via extra terms (`extra_recovers_A`).
+
+- **Holds On (Terms)** Registered term is `S0_lean_core_host` (`OWE-01`), extending `TFQ-0683`. Holds on finite exact state/report/authorization structures in `ProjectionObstruction.Factorization.EvalAuthFactor`.
+
+- **Discharges / Extends** Isolates why passive evaluator execution cannot substitute for administrative license/authorization checks (echoing `U0`/`U1` vs `Receipt` separation), feeding higher-cell tangent isolation in `TFQ-0685`.
+
+- **Counterexamples / Excluded Scope** Models `modelA` (evaluation-exact, authorization-split) and `modelB` (evaluation-split) each fail joint boundary closure (`modelA_no_joint_close`, `modelB_no_joint_close`) whenever license information is absent from the report fibers.
+
+- **Lean / Rust / Receipt Pointers** [EvalAuthFactor Lean](../../../fm/lean/Math/ProjectionObstruction/Factorization/EvalAuthFactor.lean) · [Lean receipt](evidence/lean_receipts/po_factorization_eval_auth_factor_verification.json) · [Rust PO covering edge](../../../code/rust/po/covering_edge.rs) · [Rust PO tests](../../../code/rust/tests/port/po/unit.rs)
+
+countermodel: In `modelA` (`modelA_eval_exact`, `modelA_auth_splits`) and `modelB` (`modelB_eval_splits`), states sharing the passive report lie on opposite sides of the authorization boundary, obstructing joint closure (`modelA_no_joint_close`, `modelB_no_joint_close`).
+
+obstructs: Passive evaluator readout reports cannot factor administrative authorization decisions without an explicit fiber-constant license term (`license_in_report_is_fiber_constant`).
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

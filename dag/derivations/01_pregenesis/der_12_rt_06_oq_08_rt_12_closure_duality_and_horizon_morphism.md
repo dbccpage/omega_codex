@@ -40,6 +40,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-12: Simplified-Model WDPWorld / HWorld Guarded Commutation at Zero Admission/Retention Cost (OQ-08)
 
+- **Statement** (Classification: `DERIVED_CONDITIONALLY` on simplified guard and zero-cost terms.) In the simplified horizon model (`WDPWorld` / `HWorld`) omitting full `Represented.World` guard checks, guarded refinement steps commute with projection when `c_adm = c_ret = 0` (`oq08_refinement_commutes_at_zero_adm_ret_cost`, `rt12_guarded_refinement_commutes_at_zero_adm_ret_cost`). When acceptance fee `c_adm` is strictly positive, the 5-gate model is strictly finer (`oq08_five_gate_strictly_finer_when_adm_priced`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host`, `S4_retention_state_bit`, `S5_additive_cost_target`, and `wdp_ch01_d03_full_represented_world_bridge_terms` (`OWE-01`, `OWE-03`, `OWE-12`), extending `DER-05` and `DER-09`. Zero acceptance/retention cost (`c_adm = c_ret = 0`) and singleton-locus scope hold explicitly; multi-locus alignment remains under `OWE-12`.
+
+- **Discharges / Extends** Discharges zero-cost commutation within `WDPWorld` / `HWorld`, shows transpose involution (`transpose_involutive`), and frames the four discrepancy regressions in `DER-19` plus singleton-view equivalence in `DER-28`.
+
+- **Counterexamples / Excluded Scope** Does NOT hold unconditionally for legacy `Represented.World` when any of the 4 discrepancy guards fire (`DER-19`), nor for strictly positive `c_adm` (`oq08_five_gate_strictly_finer_when_adm_priced`). Multi-locus non-singleton prose `WDP-CH01-D03` alignment remains OWED (`OWE-12`).
+
+- **Lean / Rust / Receipt Pointers** [RetentionAndRefusal Lean](../../../fm/lean/AnomalonCosmos/loose_files/RetentionAndRefusal.lean) · [Lean receipt](../integration/evidence/lean_receipts/retention_and_refusal_verification.json) · [Rust sameness module](../../../code/rust/wdp/sameness_and_refinement.rs) · [Rust cochains/obstruction tests](../../../code/rust/tests/port/wdp/cochains_obstruction.rs)
+
+countermodel: With `c_adm > 0` or under any of the four `Represented.World` discrepancy guards (`DER-19`), simplified `HWorld` admits transitions that the guarded 5-gate world rejects (`oq08_five_gate_strictly_finer_when_adm_priced`).
+
+obstructs: Simplified `HWorld` commutation at zero `c_adm`/`c_ret` cost cannot extend unconditionally to priced `c_adm` steps or unguarded multi-locus `Represented.World` transitions.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope
