@@ -8,6 +8,7 @@
 //! The receipt's `source` and `command` fields record the archived identity of
 //! the replay: the source path inside the archived Cognitive Warfare repository
 //! (now under `atlas/papers/004_cognitive_warfare_and_limits_of_knowing/`) and the archived replay
+//! (now under `atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/`) and the archived replay
 //! command. They are compared as recorded.
 
 use inquiry_boundary::archived_lean::{execute, repository_root, split_lines, Scratch, PROCESS_TIMEOUT};
@@ -28,6 +29,7 @@ const PAPER_PATH: &str =
 const PAPER_ON_DISK: &str =
     "040_bell_positive_extensions_and_projection_residuals/docs/source_inputs/glm_2026_10_23/BellNegMass.lean";
 const ARCHIVE: &str = "atlas/papers/004_cognitive_warfare_and_limits_of_knowing";
+const ARCHIVE: &str = "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS";
 const RECORDED_ARCHIVE: &str = "atlas/archive";
 const RECORDED_COMMAND: &str = "python dag/derivations/bell_neg_mass_next20/replay_next20.py";
 const RECEIPT: &str = "dag/derivations/cw_migration/source/bell_neg_mass_next20/receipt.json";

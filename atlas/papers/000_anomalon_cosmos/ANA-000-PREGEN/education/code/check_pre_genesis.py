@@ -2,8 +2,8 @@
 
 AuthorityEffect: None. GenesisEffect: None.
 
-Replays ``grammar/pre_genesis_conformance_cases.json`` against
-``grammar/pre_genesis.ebnf`` with the shared EBNF-subset recognizer from the
+Replays ``../../grammar/pre_genesis_conformance_cases.json`` against
+``../../grammar/pre_genesis.ebnf`` with the shared EBNF-subset recognizer from the
 retained Eschaton source package. Exit code 0 on PASS, 1 on any divergence. Dual
 invocation: run the file directly or import it and call ``main()``.
 """
@@ -26,9 +26,10 @@ def _find_repo_root(start: Path) -> Path:
 
 HERE = Path(__file__).resolve().parent
 STRAND = HERE.parent
+PREGEN_ROOT = STRAND.parent
 REPO = _find_repo_root(HERE)
-EBNF_PATH = STRAND / "grammar" / "pre_genesis.ebnf"
-CASES_PATH = STRAND / "grammar" / "pre_genesis_conformance_cases.json"
+EBNF_PATH = PREGEN_ROOT / "grammar" / "pre_genesis.ebnf"
+CASES_PATH = PREGEN_ROOT / "grammar" / "pre_genesis_conformance_cases.json"
 GRAMMAR_DIR = REPO / "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/code/grammar"
 if str(GRAMMAR_DIR) not in sys.path:
     sys.path.insert(0, str(GRAMMAR_DIR))

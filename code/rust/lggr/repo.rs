@@ -62,6 +62,7 @@ const PEA_PAPERS: &[(&str, &str)] = &[
 ];
 
 pub const LGGR_ARCHIVE: &str = "atlas/papers/005_local_green_global_red_lggr";
+pub const LGGR_ARCHIVE: &str = "atlas/papers/000_anomalon_cosmos/ANA-005-LGGR";
 pub const PEA_ARCHIVE: &str = "atlas/papers/002_finite_obstruction_calculus";
 
 const PAPER_COLLECTIONS: [(&str, &[(&str, &str)]); 2] = [

@@ -12,7 +12,7 @@ Use `--revision COMMIT` to select another committed DAG edition. The build uses 
 
 The [Genesis archive (ANA-003-GEN)](papers/000_anomalon_cosmos/ANA-003-GEN/README.md) holds the Genesis monograph with its Pre-Genesis and S(n) sources. The education strands are [Pre-Genesis](papers/000_anomalon_cosmos/ANA-000-PREGEN/education/README.md), [S(n)](papers/000_anomalon_cosmos/ANA-001-SN/education/README.md), and [MSS-N](papers/000_anomalon_cosmos/ANA-002-MSSN/education/README.md).
 
-The [cognitive warfare and limits of knowing archive](papers/004_cognitive_warfare_and_limits_of_knowing/README.md) holds the paper library and its source editions. The [Local Green, Global Red archive](papers/005_local_green_global_red_lggr/) contains volumes I through VIII.
+The [cognitive warfare and limits of knowing archive](../papers/000_anomalon_cosmos/ANA-006-COGOPS/README.md) holds the paper library and its source editions. The [Local Green, Global Red archive](../papers/000_anomalon_cosmos/ANA-005-LGGR/) contains volumes I through VIII.
 
 The [quantum mechanics and gravity archive](papers/006_quantum_mechanics_and_gravity/README.md) holds general relativity, the records on quantum waves computed exactly from classical action, the Majorana problem, and the meron, Hubbard and fermion sign-problem records. The [computation and information archive](papers/007_computation_and_information/README.md) holds the [From U0 to computation archive](papers/007_computation_and_information/000_from_u0_to_computation/README.md) and indexes the computation and information spine. The [proposal fidelity protocol archive](papers/008_proposal_fidelity_protocol/README.md) is the reading home for the deposited PFP research; the deposit stays in `experiments/pfp/`.
 

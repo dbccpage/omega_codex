@@ -6,11 +6,11 @@
 **Normative Status:** Active Architectural Specification and Formal Pre-Genesis Rewriting Engine Reference.  
 **Companion Documents:**
 - [`Pre-Genesis Grammar Specification`](../grammar/pre_genesis.ebnf)
-- [`000_pre_genesis Strand Reference`](../README.md)
-- [`Pre-Genesis Results and Arguments`](../03_results_and_arguments.md)
-- [`Genesis Rewriting Strategies`](../../004_u1_genesis/primitives/rewriting/rewriting_strategies_gen_wire.md)
-- [`S(n) Wire Rewriting Strategies`](../../002_sn/rewriting/rewriting_strategies_sn_wire.md)
-- [`MSS-N Wire Rewriting Strategies`](../../003_mssn/rewriting/rewriting_strategies_mssn_wire.md)
+- [`000_pre_genesis Strand Reference`](../education/README.md)
+- [`Pre-Genesis Results and Arguments`](../education/03_results_and_arguments.md)
+- [`Genesis Rewriting Strategies`](../../ANA-003-GEN/education/primitives/rewriting/rewriting_strategies_gen_wire.md)
+- [`S(n) Wire Rewriting Strategies`](../../ANA-001-SN/education/rewriting/rewriting_strategies_sn_wire.md)
+- [`MSS-N Wire Rewriting Strategies`](../../ANA-002-MSSN/education/rewriting/rewriting_strategies_mssn_wire.md)
 
 ---
 
@@ -402,4 +402,4 @@ In accordance with the workspace Claim Hygiene Rule, the claims supported by thi
    - Under the declared assumptions of `pre_genesis.ebnf` and the Pre-Genesis trial records, the eight strategies PG1–PG8 provide a checkable specification for handling inscriptions over $\Sigma_{\text{pre}}$ without smuggling arithmetic semantics or unhedged continuation rules.
 
 4. **The next test needed:**
-   - Run the grammar conformance validator `py -3.12 omega_engine_education/documentation/000_pre_genesis/code/check_pre_genesis.py` to confirm grammar consistency.
+   - Run the grammar conformance validator `py -3.12 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/code/check_pre_genesis.py` to confirm grammar consistency.

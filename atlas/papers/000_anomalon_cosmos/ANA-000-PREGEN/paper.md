@@ -4,7 +4,7 @@
 - **Status:** `MILESTONE 1 ACTIVE (OWE-05 <-> Beginning.lean BRIDGE POPULATED; DK / G3 / U1 PENDING)`
 - **Depends On:** None (`Terms` and host supplies declared explicitly)
 - **Holds On (Terms):** Explicit frame recognition (`markBytes = [0x3C, 0x3E]`), scope equality (`receiptScope = reportScope`), supplied carrier `X : Type`, total readout `report : X → Bool` with `UniqueFibers report`; difference kernel `(X, D, Z)` and `U0`/`U1` slices remain queued in `ANA000-DK`..`ANA000-U1`
-- **Education Strand:** [`education/`](education/README.md) *(relocated from `education/001_pregenesis/`, `22` files)*
+- **Education & Encyclopedia Strands:** [`levels/`](levels/README.md) *(original-system encyclopedia, `6` files)* · [`docs/pre_genesis_sources_and_listed_history.md`](docs/pre_genesis_sources_and_listed_history.md) *(composed primary sources and listed-history note)* · [`grammar/`](grammar/README.md) *(`pre_genesis.ebnf` and conformance cases, `3` files)* · [`rewriting/`](rewriting/rewriting_strategies_pregen_wire.md) *(wire rewriting strategies)* · [`education/`](education/README.md) *(retaining `sources/`, `audio_transcripts/`, `code/`, `lean4/`, and chapters `01..05`, `20` files)*
 - **AuthorityEffect:** None.
 
 ---

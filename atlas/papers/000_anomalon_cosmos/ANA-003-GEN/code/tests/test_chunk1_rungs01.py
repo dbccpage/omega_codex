@@ -82,7 +82,7 @@ class Chunk1Rungs01Tests(unittest.TestCase):
         self.assertEqual(sens["disagreeing_verified_pairs_count"], 30)
 
         # Synthetic mutation check on JSON copy: mutating wrong_reference from Verified drops to 12
-        dm_dir = ctrl.REPO_ROOT / "experiments" / "0_u0_u1_genesis_results" / "u0_decision_memory"
+        dm_dir = ctrl.REPO_ROOT / "atlas" / "papers" / "000_anomalon_cosmos" / "ANA-003-GEN" / "docs" / "u0_decision_memory"
         with tempfile.TemporaryDirectory() as tmpdir:
             mutated_rev = json.loads((dm_dir / "reference_review.json").read_text(encoding="utf-8"))
             mutated_rev["new_histories"]["wrong_reference"]["finding"] = "Rejected"

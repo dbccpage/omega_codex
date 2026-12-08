@@ -68,6 +68,7 @@ fn record_ok(v: &Value, role: &str, needs_failure: bool) -> bool {
 // is a source regression check, not whole-program file-access analysis.
 fn edition_source_ok(s: &str) -> bool {
     s.contains("\"atlas/papers/004_cognitive_warfare_and_limits_of_knowing\"")
+    s.contains("\"atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS\"")
         && s.contains("dag/derivations/cw_migration/source/atlas/archive")
         && !s.replace('\\', "/").contains("attempts/replay")
         && !s.contains("N-SIT-") && !s.contains("U-SIT-")

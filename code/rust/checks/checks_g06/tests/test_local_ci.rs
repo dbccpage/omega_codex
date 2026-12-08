@@ -715,6 +715,7 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
         "fm/lean/U0/**",
         "fm/lean/LGGR/LggrVIII.lean",
         "atlas/papers/004_cognitive_warfare_and_limits_of_knowing/010_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean",
+        "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean",
     ] {
         assert!(u0_paths.iter().any(|watched| watched == path), "unwatched U0 dependency: {path}");
     }
