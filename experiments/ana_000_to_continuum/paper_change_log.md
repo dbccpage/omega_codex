@@ -1,0 +1,20 @@
+# Change Log — Finite to Continuum (`ana_000_to_continuum`)
+
+**AuthorityEffect:** None.
+
+---
+
+## 2026-12-08 — Standard Paper Package Structure Alignment
+
+- Preserved the existing authored [`paper.md`](paper.md) (Parts I–VI monograph, *What can two marks on a page determine?*) and [`paper_claim_ledger.md`](paper_claim_ledger.md) (`P01`–`P38`, inline Lean 4.33.0 replays, DAG records, and 22 witness bindings) untouched.
+- Added standard package directories [`code/`](code/.gitkeep), [`code/tests/`](code/tests/.gitkeep), [`lean4/`](lean4/.gitkeep), and [`docs/`](docs/.gitkeep) with `.gitkeep` placeholders while leaving existing root scripts ([`check_monograph.py`](check_monograph.py), [`test_monograph.py`](test_monograph.py), [`meron_source_response.py`](meron_source_response.py), [`meron_wilsonian_bridge.py`](meron_wilsonian_bridge.py)) and [`circle_haar.lean`](circle_haar.lean) in place to avoid breaking existing relative paths.
+- Created this `paper_change_log.md` to record package provenance and future edits.
+
+## Prior Recorded History (from [`README.md`](README.md))
+
+- **2026-11-21 Edition & PR #503 (Rounds 1–3):**
+  - Consolidated `OWE-08`, `OWE-10`, `DER-177`, `Q-T1`/`Q-T3`, `PC-1`, `LE-2`, `LE-4`, `P01`–`P24`, and added `P25`–`P38` (`DER-16216`/`OWE-49`, `DER-16203`/`OWE-50`, `F5`–`F8`, `circle_haar.lean`, `DER-9700`).
+  - Scoped `P13` to uniformly continuous extension equivalence and `P27` to rings without zero divisors; bound all 22 claim witnesses and `G1`–`G4` extension edges.
+  - `OWE-10` (realized common state on the parties' carrier) and `OWE-48` (internal circle Haar reconstruction) remain `OPEN`.
+- **Source baseline & discovery scan:** Mathematical source revision `81a3eaa6abf2066f7a0497afb35b0c51f3c00207`; historical discovery checkout `03c9a30c1000621b2a5cae345fd5bdacc988d81e` (958 paths scanned; 154 reviewed, 804 incidental pending), condensed upon relocation into `experiments/ana_000_to_continuum/`.
+

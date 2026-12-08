@@ -7,13 +7,13 @@ This is a reading line over the signed-mixing, quarter-turn, and holonomy materi
 
 ## Start
 
-The shared U0 comparison is the pair of maps D: X → X → R and Z: R → Prop in [virtual work from primitive difference](../../../../../../experiments/hamilton_noether_sources/ana_001_to_dynamics/virtual_work_from_difference.md). N(x, y) := Z(D(x, y)) is the zero test. The picture sheet and the L1 source map start from a declared comparison, not from an unstructured mark.
+The shared U0 comparison is the pair of maps D: X → X → R and Z: R → Prop in [virtual work from primitive difference](../../../../../../experiments/ana_001_to_dynamics/virtual_work_from_difference.md). N(x, y) := Z(D(x, y)) is the zero test. The picture sheet and the L1 source map start from a declared comparison, not from an unstructured mark.
 
 [The L1 source map](l1_hilbert_source_map.md) gives the order it is willing to teach: comparison, then allowed reference changes, then an invariant remainder, then a report that loses direction, then the same operation exposing that loss, then repeated turning, then explicitly supplied dynamics. [The finite-QM crosswalk](u0_to_finite_qm_wdp.md#source-connections-crosswalk) states the same chain with the hypotheses left visible: declared comparisons, composable histories, signed differences, reports that may forget needed distinctions, an observer-relative pairing, a compatible quarter-turn, and only then conditional quantum states. Each arrow has a hypothesis. Those texts do not claim that the hypotheses follow from an unstructured mark.
 
 ## Steps
 
-1. Comparison, composition, and cancellation, as [math sheet v5](../../../../../../experiments/hamilton_noether_sources/ana_001_to_dynamics/math_sheet_v5.md) rows 1–2 state them. Supply an oriented affine plane and comparison by translation. Tip-to-tail joining is vector addition. A step followed by its reverse has zero net displacement. The sheet says WDP §§1.1–1.4 requires a declared comparison structure, and that geometric reverse steps do not prove every physical operation reversible. From a supplied additive report L, the sheet records g(a, b) = L(a)^T L(b), with radical ker L. That pairing is observer-relative. The crosswalk's §2 says the same: the observer and the coordinate pairing are inputs.
+1. Comparison, composition, and cancellation, as [math sheet v5](../../../../../../experiments/ana_001_to_dynamics/math_sheet_v5.md) rows 1–2 state them. Supply an oriented affine plane and comparison by translation. Tip-to-tail joining is vector addition. A step followed by its reverse has zero net displacement. The sheet says WDP §§1.1–1.4 requires a declared comparison structure, and that geometric reverse steps do not prove every physical operation reversible. From a supplied additive report L, the sheet records g(a, b) = L(a)^T L(b), with radical ker L. That pairing is observer-relative. The crosswalk's §2 says the same: the observer and the coordinate pairing are inputs.
 
 2. A report can forget what the next move needs. Sheet row 3 takes ψ± = (3, ±4) / 5. The square reports agree: (9/25, 16/25). The same orthogonal matrix U = ((3, 4), (−4, 3)) / 5 sends ψ+ to (1, 0) and ψ− to (−7, −24) / 25, whose first square reports are 1 and 49/625. Equal old reports give different new ones. The source map's integer witness is the same hinge: r(a, b) = (a^2, b^2) and M(a, b) = (a + b, a − b) give r(1, 1) = r(1, −1) = (1, 1), while r(M(1, 1)) = (4, 0) and r(M(1, −1)) = (0, 4). No function of the old report reproduces both later reports. The information loss belongs to the chosen report. A signed vector with an l1 norm still retains its signs. The integer matrix satisfies M^T M = 2I and is an addition and mixing construction. The source map says it is not itself a norm-preserving quantum time evolution. The square report is declared. This is not Born uniqueness.
 
@@ -43,7 +43,7 @@ It also does not derive a unique Hilbert geometry. Signed mixing, the quarter-tu
 
 ## Sources
 
-- [virtual_work_from_difference.md](../../../../../../experiments/hamilton_noether_sources/ana_001_to_dynamics/virtual_work_from_difference.md), U0 comparison
+- [virtual_work_from_difference.md](../../../../../../experiments/ana_001_to_dynamics/virtual_work_from_difference.md), U0 comparison
 - [l1_hilbert_source_map.md](l1_hilbert_source_map.md)
 - [u0_to_finite_qm_wdp.md](u0_to_finite_qm_wdp.md#source-connections-crosswalk), opening sequence and source connections crosswalk
-- [math_sheet_v5.md](../../../../../../experiments/hamilton_noether_sources/ana_001_to_dynamics/math_sheet_v5.md), rows 1–5
+- [math_sheet_v5.md](../../../../../../experiments/ana_001_to_dynamics/math_sheet_v5.md), rows 1–5

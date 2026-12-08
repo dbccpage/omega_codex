@@ -1,6 +1,0 @@
-# Local compiler intermediates; PDF and standalone sources are intentional artifacts.
-publication/*/*.aux
-publication/*/*.log
-publication/*/*.out
-publication/*/*.toc
-tools/__pycache__/
