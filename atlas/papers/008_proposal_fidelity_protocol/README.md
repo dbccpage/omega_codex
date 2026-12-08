@@ -2,7 +2,7 @@
 
 AuthorityEffect: None.
 
-This is archive band 008. It is the reading home for the Proposal Fidelity Protocol deposit. The deposit stays in [experiments/pfp](../../../experiments/pfp/IMPORT.md). This book does not move or rewrite it.
+This is archive band 008. It is the reading home for the Proposal Fidelity Protocol. The manuscript series is in [papers](papers/README.md). The import record stays in [experiments/pfp](../../../experiments/pfp/IMPORT.md). This book does not rewrite either copy.
 
 The year's question is how much of that deposit follows from U0 and U1, and which further terms each step needs. The origin of difference stays open under [OWE-05](../../../dag/derivations/owe_05_occurrence_license/edge_without_nodes/README.md). For each step below, separate what the mathematics forces, what a check shows, and what the parties choose.
 
