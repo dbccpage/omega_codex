@@ -44,6 +44,9 @@ pub fn exact(value: &Value, label: &str) -> Result<BigRational, Refusal> {
             &format!("{label} exceeds {MAX_EXACT_BITS} bits"),
         ));
     }
+    // The live admission keeps the parser BigRational. Rational64 is only a
+    // fit check: a value that would lose digits is refused here.
+    admit_rational64(&result)?;
     Ok(result)
 }
 /// Admit a parser `BigRational` as `Rational64` only when both sides fit in `i64`.
@@ -410,6 +413,7 @@ pub fn evaluate(payload: &Value) -> Result<Value, Refusal> {
             .unwrap_or(&json!(2)),
         "half_maximal_constant",
     )?;
+    admit_rational64(&constant)?;
     let parameters = HillParameters::new(coefficient, constant)?;
     let threshold = exact(
         payload.get("activation_threshold").unwrap_or(&json!("1/2")),
@@ -735,22 +739,27 @@ mod l4_boundary_tests_fe140cb4 {
 
 #[cfg(test)]
 mod rational64_overflow {
-    use super::admit_rational64;
+    use super::evaluate;
     use num_bigint::BigInt;
-    use num_rational::BigRational;
     use num_traits::One;
+    use serde_json::json;
 
     #[test]
-    fn parser_rational_overflow_escalates_instead_of_dropping_digits() {
-        let fitted = BigRational::new(BigInt::from(3), BigInt::from(7));
-        let admitted = admit_rational64(&fitted).expect("3/7 fits in i64");
-        assert_eq!(*admitted.numer(), 3);
-        assert_eq!(*admitted.denom(), 7);
+    fn evaluate_escalates_when_a_parsed_rational_does_not_fit_in_i64() {
+        let wide_int: BigInt = (BigInt::one() << 80) + 1;
+        let wide = wide_int.to_string();
+        let sensor = evaluate(&json!({"sensor_signals": [["s", wide]]})).unwrap_err();
+        assert_eq!(sensor.code, "RATIONAL64_OVERFLOW");
+        assert!(sensor.message.contains("refusing to drop exact digits"));
 
-        let wide = BigRational::new((BigInt::one() << 80) + 1, BigInt::one());
-        let refusal = admit_rational64(&wide).expect_err("an 80-bit numerator must escalate");
-        assert_eq!(refusal.code, "RATIONAL64_OVERFLOW");
-        assert!(refusal.message.contains("refusing to drop exact digits"));
-        assert_ne!(wide.numer(), &BigInt::from(i64::MAX));
+        let constant = evaluate(&json!({
+            "parameters": {"hill_coefficient": 2, "half_maximal_constant": wide},
+            "sensor_signals": [["s", "1"]]
+        }))
+        .unwrap_err();
+        assert_eq!(constant.code, "RATIONAL64_OVERFLOW");
+
+        let fitted = evaluate(&json!({"sensor_signals": [["s", "3/7"]]})).unwrap();
+        assert_eq!(fitted["aggregate_signal"], "3/7");
     }
 }
