@@ -654,12 +654,12 @@
     {
       "source": "cosmos-assembly",
       "target": "finite-qm-contract",
-      "kind": "historical_provenance",
+      "kind": "checking",
       "status": "existing",
       "citation_is_derivation": false,
-      "label": "source reference",
-      "evidence": "FiniteQmContractV1 smoke hash matched. MUB classification not minted.",
-      "note": "source reference"
+      "label": "implementation",
+      "evidence": "FiniteQmContractV1 smoke hash matched live. MUB classification not minted.",
+      "note": "implementation"
     },
     {
       "source": "cosmos-assembly",

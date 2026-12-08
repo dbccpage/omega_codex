@@ -10,11 +10,11 @@ The first assembly is a working route with residuals. The next construction is t
 
 1. Supply the `OWE-05` license on its stated terms, or leave it open. The assembly does not derive `(X, report, UniqueFibers)` from raw `<>`.
 2. Wire a verified external grant for `Layer8Fda` and `PrimeDescentCoordinator`, or leave `EXTERNAL_GRANT_VERIFIER_UNAVAILABLE` in force. Do not close `GEN-WDP-O01` through `GEN-WDP-O05` by a flag.
-3. Run the `diag(1, -1)` check that the README and `reconstruction_certificate_guard.rs` describe differently, and keep both sentences until that run. This assembly did not execute it.
+3. `diag(1, -1)` check executed in PR #1128 review (`cargo test --offline --manifest-path code/rust/Cargo.toml -p engine_wdp --test reconstruction_certificate_guard`, `4 passed; 0 failed`): confirms the congruent Witt/hyperbolic plane `[[0, 1], [1, 0]]` (`det = -1`) is accepted while literal non-Toeplitz `diag(1, -1)` is rejected with `Rejection::NotIsometric` under companion shift `T e_0 = e_1`. Update `ANA-004-WDP/README.md:263-269` wording in its own paper slice.
 4. Add ledger rows for `ANA-005` and `ANA-006` without rewriting the narrower `CLAIM_LEDGER.md` header by assembly.
 5. Reconcile 4802 DAG nodes with 3401 spine assignments. The difference was recorded, not recomputed.
 6. Extend the DDC agent contract past F2 only as a later construction. The assembly refused letter `C` in `allowed_operations`.
-7. Reconcile `LGGR_ARCHIVE` with `LGGR_COSMOS_ARCHIVE`, and the volume-count mismatch I–VII / six / viii / I–VIII. `composition_case` ran. That did not reconcile the paths.
+7. Reconcile `LGGR_ARCHIVE` with `LGGR_COSMOS_ARCHIVE` (all 8 `LGGR_PAPERS` folders now reside under `atlas/papers/000_anomalon_cosmos/ANA-005-LGGR` while `atlas/papers/005_local_green_global_red_lggr` is absent on disk, and `code/rust/lggr/repo.rs` also carries pre-existing `lean4/DerivationSources/Lggr` vs `fm/lean/ProofChecks/DerivationSources/Lggr` drift causing `repo::tests::map_round_trips` to fail), plus the volume-count mismatch I–VII / six / viii / I–VIII. `composition_case` ran; `repo.rs` path reconciliation remains queued.
 8. Join `experiments/anomalon` swarm claim handling to `ANA-006` only where a source already states the join. The README companion and the `swarm_kernel` check are not that derivation.
 9. Execute `SwarmClaimLedgerContract.lean` and `SelfUpdateAdoptionGate.lean` only as a registered Lake target. They were cited and not run. Do not invent a Lake package named `AnomalonCosmos`.
 10. Leave S(n) versus MSS-N, cognitive operations, a live swarm rewrite, finite QM axiom selection, MUB(6), Majorana, continuum physics, AGI, and ASI on this queue. The MUB runner does not gain the Gemini, OpenRouter, or Fugu mix.

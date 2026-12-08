@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import argparse
 import json
 import subprocess
 import sys
@@ -57,10 +58,21 @@ def git(*args: str) -> str:
 
 
 def main() -> int:
-    revision = git("rev-parse", "HEAD").strip()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--revision",
+        default=None,
+        help="Git revision to check against (defaults to STAR_MAP.json pinned revision).",
+    )
+    args = parser.parse_args()
+    star = json.loads((OUT / "STAR_MAP.json").read_text(encoding="utf-8"))
+    revision = args.revision or star["revision"]
+    resolved = git("rev-parse", "--verify", revision).strip()
+    if resolved != revision:
+        raise SystemExit(f"revision {revision} resolved to {resolved}")
     listed = [
         line.replace("\\", "/")
-        for line in git("ls-files", "--", *ROOTS).splitlines()
+        for line in git("ls-tree", "-r", "--name-only", revision, "--", *ROOTS).splitlines()
         if line.strip()
     ]
     raw_lines = (OUT / "CORPUS_REVIEW.jsonl").read_text(encoding="utf-8").splitlines()
@@ -80,7 +92,6 @@ def main() -> int:
             raise SystemExit(f"revision mismatch on {row['path']}")
         if not isinstance(row["key_findings"], str):
             raise SystemExit(f"key_findings not a string on {row['path']}")
-    star = json.loads((OUT / "STAR_MAP.json").read_text(encoding="utf-8"))
     if set(star["scales"]) != SCALES:
         raise SystemExit(f"scales {star['scales']}")
     if set(star["link_kinds"]) != KINDS:
