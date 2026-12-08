@@ -90,7 +90,15 @@ def __getattr__(name):
             module = importlib.import_module(submodule, __name__)
         except ImportError:
             continue
-        if name in vars(module) and (not hasattr(module, "__all__") or name in module.__all__):
+        exported = getattr(module, "__all__", None)
+        if exported is not None and name in exported:
+            try:
+                value = getattr(module, name)
+            except ImportError:
+                continue
+            globals()[name] = value
+            return value
+        if exported is None and name in vars(module):
             value = vars(module)[name]
             globals()[name] = value
             return value

@@ -39,7 +39,7 @@ from pfp_core.immunity import (
 from pfp_core.immunity import (
     screen_rules as py_screen_rules,
 )
-from pfp_core.operad_ledger import OperadLedgerAdapter
+from pfp_core.operad_ledger import OperadLedgerAdapter, record_failure
 from pfp_core.workflow_families.layer6 import ImmuneFailureClassification, sample_failures
 from pfp_core.workflow_families.layer7 import (
     DetectorAdequacyTwoSignal,
@@ -515,6 +515,48 @@ def test_wf41_with_ledger_records_candidate_trial_admission(require_host):
         assert len(admissions) == 1
         assert candidates[0]["id"] == "denominator_one"
         assert admissions[0]["candidate"] == "denominator_one"
+
+
+def test_wf41_admission_cites_the_host_seq_on_a_nonempty_ledger(require_host):
+    """A prior entry shifts Ledger::append. Admission must cite that seq, not enumerate."""
+    with tempfile.TemporaryDirectory(prefix="pfp-wf41-nonempty-") as tmp:
+        ledger_file = Path(tmp) / "ledger.jsonl"
+        seed = record_failure(
+            ledger_file,
+            failure_id="seed_before_wf41",
+            workflow="WF41",
+            run="seed",
+            failure_class="SCHEMA_SEMANTIC_LAUNDERING",
+            ddc_trace="CRM",
+            evidence_sha256="0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+        )
+        assert seed["status"] == "PASS"
+        assert seed["result"]["seq"] == 0
+
+        wf = DetectorAdequacyTwoSignal()
+        bundle, _expected = wf.fixtures()["calibrated_detector_admitted"]
+        bundle["task"]["ledger_path"] = str(ledger_file)
+        bundle["task"]["run_id"] = "test_run_wf41_nonempty"
+
+        from pfp_core.workflow_families.base import new_budget
+        budget = new_budget("WF41:nonempty", bundle["task"])
+        try:
+            verdict = wf.execute(bundle, budget=budget)
+        finally:
+            budget.close()
+        assert verdict.verdict == "HOST_CERTIFIED"
+
+        adapter = OperadLedgerAdapter(ledger_file)
+        assert adapter.verify()["status"] == "PASS"
+        lines = [json.loads(line) for line in ledger_file.read_text().splitlines() if line.strip()]
+        trials = [entry for entry in lines if entry["record"].get("kind") == "trial"]
+        admissions = [entry for entry in lines if entry["record"].get("kind") == "admission"]
+        assert len(trials) == 1
+        assert len(admissions) == 1
+        trial_index = next(i for i, entry in enumerate(lines) if entry["record"].get("kind") == "trial")
+        assert trials[0]["seq"] == trial_index
+        assert admissions[0]["record"]["trial"] == trials[0]["seq"]
+        assert trial_index > 2
 
 
 def test_wf51_with_ledger_records_branch_drop_failure(require_host):
