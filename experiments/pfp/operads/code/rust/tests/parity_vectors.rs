@@ -12,6 +12,10 @@ use pfp_operads::ratio::Ratio;
 use pfp_operads::receipt::{DeliberationReceipt, AUTHORITY_EFFECT_NONE};
 use pfp_operads::resolver::OpResolver;
 use pfp_operads::slices::{AgentSlice, SwarmWing};
+use pfp_operads::subcolours::{
+    check_exact_subcolour, check_facet_names, check_port_refines_base, check_tree_refines_coarse,
+    parse_subcolour, LifecycleFacets, FACET_NAMES, SETTLED_SUBCOLOURS,
+};
 use pfp_operads::treg::{
     CheckedFalsePositive, ResidualObservation, ResidualTracker, SuppressionEvent, TregSupervisor,
 };
@@ -630,4 +634,123 @@ fn parity_treg_transition_sequences_and_json_edge_cases_match_python() {
             .as_str(),
         expected_code
     );
+}
+
+#[test]
+fn parity_subcolours_op18_match_python_byte_for_byte() {
+    let root = load_parity_vectors();
+    let sec = root.get("subcolours_op18").unwrap();
+    assert_eq!(
+        sec.get("authority_effect").unwrap().as_str().unwrap(),
+        AUTHORITY_EFFECT_NONE
+    );
+    let settled: Vec<&str> = sec
+        .get("settled_subcolours")
+        .unwrap()
+        .as_array()
+        .unwrap()
+        .iter()
+        .map(|v| v.as_str().unwrap())
+        .collect();
+    assert_eq!(settled.as_slice(), &SETTLED_SUBCOLOURS);
+
+    let facets: Vec<&str> = sec
+        .get("facet_names")
+        .unwrap()
+        .as_array()
+        .unwrap()
+        .iter()
+        .map(|v| v.as_str().unwrap())
+        .collect();
+    assert_eq!(facets.as_slice(), &FACET_NAMES);
+
+    let cases = sec.get("cases").unwrap().as_array().unwrap();
+    assert_eq!(cases.len(), 17);
+    for case in cases {
+        let case_id = case.get("case_id").unwrap().as_str().unwrap();
+        let kind = case.get("kind").unwrap().as_str().unwrap();
+        let expected_outcome = case.get("expected_outcome").unwrap().as_str().unwrap();
+        let expected_refusal = case.get("expected_refusal").unwrap().as_str();
+
+        match kind {
+            "port_base" => {
+                let expected_base =
+                    Colour::parse(case.get("expected_base").unwrap().as_str().unwrap()).unwrap();
+                let res = check_port_refines_base(expected_base, case.get("actual").unwrap());
+                match expected_outcome {
+                    "OK" => {
+                        let pc = res.unwrap_or_else(|e| panic!("{case_id} failed: {e}"));
+                        assert_eq!(
+                            pc.erase().as_str(),
+                            case.get("erased_base").unwrap().as_str().unwrap(),
+                            "{case_id} erased_base mismatch"
+                        );
+                    }
+                    "REFUSED" => {
+                        let err = res.expect_err(&format!("{case_id} should refuse"));
+                        assert_eq!(err.code.as_str(), expected_refusal.unwrap(), "{case_id}");
+                    }
+                    other => panic!("unexpected outcome {other}"),
+                }
+            }
+            "strict_sub" => {
+                let res = parse_subcolour(case.get("actual").unwrap());
+                assert_eq!(expected_outcome, "REFUSED");
+                let err = res.expect_err(&format!("{case_id} should refuse"));
+                assert_eq!(err.code.as_str(), expected_refusal.unwrap(), "{case_id}");
+            }
+            "exact_sub" => {
+                let res = check_exact_subcolour(
+                    case.get("expected_sub").unwrap(),
+                    case.get("actual").unwrap(),
+                );
+                assert_eq!(expected_outcome, "REFUSED");
+                let err = res.expect_err(&format!("{case_id} should refuse"));
+                assert_eq!(err.code.as_str(), expected_refusal.unwrap(), "{case_id}");
+            }
+            "tree_refines" => {
+                let fine_leaves = case.get("fine_leaves").unwrap().as_array().unwrap();
+                let fine_root = case.get("fine_root").unwrap();
+                let coarse_inputs = parse_colour_array(case.get("coarse_inputs").unwrap());
+                let coarse_output =
+                    Colour::parse(case.get("coarse_output").unwrap().as_str().unwrap()).unwrap();
+                let res = check_tree_refines_coarse(
+                    fine_leaves,
+                    fine_root,
+                    &coarse_inputs,
+                    coarse_output,
+                );
+                match expected_outcome {
+                    "OK" => res.unwrap_or_else(|e| panic!("{case_id} failed: {e}")),
+                    "REFUSED" => {
+                        let err = res.expect_err(&format!("{case_id} should refuse"));
+                        assert_eq!(err.code.as_str(), expected_refusal.unwrap(), "{case_id}");
+                    }
+                    other => panic!("unexpected outcome {other}"),
+                }
+            }
+            "facet_names" => {
+                let arr = case.get("facets").unwrap().as_array().unwrap();
+                let res = check_facet_names(arr);
+                match expected_outcome {
+                    "OK" => res.unwrap_or_else(|e| panic!("{case_id} failed: {e}")),
+                    "REFUSED" => {
+                        let err = res.expect_err(&format!("{case_id} should refuse"));
+                        assert_eq!(err.code.as_str(), expected_refusal.unwrap(), "{case_id}");
+                    }
+                    other => panic!("unexpected outcome {other}"),
+                }
+            }
+            "lifecycle" => {
+                let lf = LifecycleFacets::parse(case.get("mapping").unwrap()).unwrap();
+                assert_eq!(expected_outcome, "OK");
+                assert_eq!(
+                    lf.is_executable(),
+                    case.get("expected_executable").unwrap().as_bool().unwrap(),
+                    "{case_id} executable mismatch"
+                );
+            }
+            other => panic!("unexpected kind {other}"),
+        }
+    }
 }

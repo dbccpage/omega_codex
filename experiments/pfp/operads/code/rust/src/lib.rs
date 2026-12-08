@@ -18,4 +18,5 @@ pub mod receipt;
 pub mod resolver;
 pub mod sha256;
 pub mod slices;
+pub mod subcolours;
 pub mod treg;
