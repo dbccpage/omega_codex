@@ -201,7 +201,10 @@ def run_arm(arm: str, task, solver, sample: str, *, skills=(), cap_microusd: int
                     ok, basis = danger is None and not matches, 'public checks + AGENTS guardrails'
                 else:
                     decision = immunity.decide(matches, danger)
-                    ok, basis = decision.disposition != immunity.HOLD, decision.basis
+                    # A failed public check repairs on every checked arm. HOLD is only
+                    # an independent pair; Signal 2 alone stays diagnostic.
+                    ok = danger is None and decision.disposition != immunity.HOLD
+                    basis = decision.basis
                 record.stages.append({'stage': f'regulate:{attempt}', 'ok': ok, 'basis': basis})
                 if ok:
                     record.delivered, record.disposition = code, 'DELIVERED'

@@ -114,7 +114,7 @@ def test_screen_autoimmune_candidates_purged(require_host):
         ([], Fraction(0, 1), "PASS", "no rule match"),
         (["m1"], Fraction(0, 1), "DIAGNOSTIC_OR_NORMALIZE", "diagnostic only"),
         ([], Fraction(1, 1), "DIAGNOSTIC_OR_NORMALIZE", "Signal 2 alone"),
-        (["m1"], Fraction(1, 1), "HOLD_OR_REPAIR", "two-signal activation"),
+        (["m1"], Fraction(1, 1), "DIAGNOSTIC_OR_NORMALIZE", "cannot prove signal independence"),
     ],
 )
 def test_decide_quadrant_matrix(
@@ -124,6 +124,50 @@ def test_decide_quadrant_matrix(
     res = immune_host.decide(signal1_matches, danger_score, threshold)
     assert res["status"] == expected_status
     assert expected_disposition_contains in res["disposition"]
+
+
+def _proof(observer: str, spans: list) -> dict:
+    return {
+        "matches": [
+            {"epitope_name": "no_float", "pattern_matched": "float(", "offset": 8}
+        ],
+        "danger": {
+            "danger_type": "REPLAY_FAILURE",
+            "observer_id": observer,
+            "evidence_digest": "sha256:" + "1" * 64,
+            "defect_count": 1,
+            "evidence_spans": spans,
+        },
+        "context": {
+            "detector_id": "regex",
+            "detector_predicates": [],
+            "offsets_are_content": True,
+        },
+    }
+
+
+def test_decide_independent_pair_holds(require_host):
+    proof = _proof("host.public_smoke", [])
+    res = immune_host.decide(
+        ["no_float"], Fraction(1, 1), Fraction(1, 2), **proof
+    )
+    assert res["status"] == "HOLD_OR_REPAIR"
+    assert "two-signal activation" in res["disposition"]
+
+
+def test_decide_collapsed_pair_does_not_hold(require_host):
+    payloads = [
+        _proof("regex", []),
+        _proof("host.public_smoke", [[8, 14]]),
+    ]
+    for proof in payloads:
+        res = immune_host.decide(
+            ["no_float"], Fraction(1, 1), Fraction(1, 2), **proof
+        )
+        assert res["status"] != "HOLD_OR_REPAIR"
+        assert res["status"] != "DEFENSIVE_LOCKDOWN"
+        assert res["status"] == "DIAGNOSTIC_OR_NORMALIZE"
+        assert "TWO_SIGNAL_COLLAPSE" in res["disposition"]
 
 
 def test_decide_exact_rational_fractions(require_host):

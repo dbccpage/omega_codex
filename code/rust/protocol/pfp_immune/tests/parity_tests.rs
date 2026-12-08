@@ -254,8 +254,43 @@ fn test_decide_host_refusal() {
     );
 }
 
+fn both_signals(extra: serde_json::Value) -> serde_json::Value {
+    let mut input = json!({
+        "signal1_matches": ["no_float"],
+        "danger_score": {"num": 1, "den": 1},
+        "threshold": {"num": 1, "den": 2}
+    });
+    input
+        .as_object_mut()
+        .expect("object")
+        .extend(extra.as_object().expect("object").clone());
+    input
+}
+
+fn proof(observer: &str, spans: serde_json::Value) -> serde_json::Value {
+    json!({
+        "matches": [{
+            "epitope_name": "no_float",
+            "pattern_matched": "float(",
+            "offset": 8
+        }],
+        "danger": {
+            "danger_type": "REPLAY_FAILURE",
+            "observer_id": observer,
+            "evidence_digest": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+            "defect_count": 1,
+            "evidence_spans": spans
+        },
+        "context": {
+            "detector_id": "regex",
+            "detector_predicates": [],
+            "offsets_are_content": true
+        }
+    })
+}
+
 #[test]
-fn test_decide_activation() {
+fn test_decide_activation_without_proof_does_not_hold() {
     let input = json!({
         "signal1_matches": ["match.float_call.1"],
         "danger_score": {"num": 1, "den": 1},
@@ -263,7 +298,24 @@ fn test_decide_activation() {
     });
 
     let (exit_code, stdout, _) = run_cli("decide", &input);
-    assert_eq!(exit_code, 1, "two-signal activation must exit 1");
+    assert_eq!(exit_code, 1, "an unproved pair must exit 1");
+
+    let parsed: Value = serde_json::from_str(stdout.trim()).expect("valid JSON stdout");
+    assert_ne!(parsed["status"], "HOLD_OR_REPAIR");
+    assert_ne!(parsed["status"], "DEFENSIVE_LOCKDOWN");
+    assert_eq!(parsed["status"], "DIAGNOSTIC_OR_NORMALIZE");
+    assert!(parsed["disposition"]
+        .as_str()
+        .unwrap()
+        .contains("cannot prove signal independence"));
+}
+
+#[test]
+fn test_decide_independent_pair_holds() {
+    let input = both_signals(proof("host.public_smoke", json!([])));
+
+    let (exit_code, stdout, _) = run_cli("decide", &input);
+    assert_eq!(exit_code, 1, "an independent pair must exit 1");
 
     let parsed: Value = serde_json::from_str(stdout.trim()).expect("valid JSON stdout");
     assert_eq!(parsed["status"], "HOLD_OR_REPAIR");
@@ -271,6 +323,28 @@ fn test_decide_activation() {
         parsed["disposition"],
         "two-signal activation: rule match and host danger score 1/1 exceeds threshold 1/2"
     );
+}
+
+#[test]
+fn test_decide_collapsed_pair_does_not_hold() {
+    // The danger observer is the matcher that produced Signal 1.
+    let collapsed_observer = both_signals(proof("regex", json!([])));
+    // A distinct observer whose evidence covers the same characters as the match.
+    let collapsed_span = both_signals(proof("host.public_smoke", json!([[8, 14]])));
+
+    for input in [collapsed_observer, collapsed_span] {
+        let (exit_code, stdout, _) = run_cli("decide", &input);
+        assert_eq!(exit_code, 1, "a collapsed pair must exit 1");
+        let parsed: Value = serde_json::from_str(stdout.trim()).expect("valid JSON stdout");
+        assert_ne!(parsed["status"], "HOLD_OR_REPAIR");
+        assert_ne!(parsed["status"], "DEFENSIVE_LOCKDOWN");
+        assert_eq!(parsed["status"], "DIAGNOSTIC_OR_NORMALIZE");
+        let disposition = parsed["disposition"].as_str().unwrap();
+        assert!(
+            disposition.contains("TWO_SIGNAL_COLLAPSE"),
+            "{disposition}"
+        );
+    }
 }
 
 #[test]

@@ -143,7 +143,34 @@ def decide(matches: list[Signal1Match], danger: Signal2Danger | None,
         danger_score = (defects, 1)
         threshold = (1, 2)
         rule_ids = [m.detector_id for m in matches]
-        res = immune_host.decide(rule_ids, danger_score, threshold)
+        proof_matches = None
+        proof_danger = None
+        proof_context = None
+        if matches and danger is not None:
+            proof_matches = [
+                {
+                    "epitope_name": item.epitope_name,
+                    "pattern_matched": item.pattern_matched,
+                    "offset": item.offset,
+                }
+                for item in matches
+            ]
+            proof_danger = {
+                "danger_type": danger.danger_type,
+                "observer_id": danger.observer_id,
+                "evidence_digest": danger.evidence_digest,
+                "defect_count": danger.defect_count,
+                "evidence_spans": [[span[0], span[1]] for span in danger.evidence_spans],
+            }
+            proof_context = {
+                "detector_id": MATCHER_ID,
+                "detector_predicates": [],
+                "offsets_are_content": True,
+            }
+        proof = {}
+        if proof_matches is not None:
+            proof = {"matches": proof_matches, "danger": proof_danger, "context": proof_context}
+        res = immune_host.decide(rule_ids, danger_score, threshold, **proof)
         status = res['status']
         disposition_text = res['disposition']
 
