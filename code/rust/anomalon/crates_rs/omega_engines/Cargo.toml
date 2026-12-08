@@ -2,11 +2,11 @@
 autoexamples = false
 autotests = false
 name = "omega_engines"
-version.workspace = true
+version = "0.1.0"
 edition = "2021"
 description = "Computation engines for omega_core: quantum systems, operator algebras, and prompt processing"
 authors = ["Anomalon Contributors"]
-license.workspace = true
+license = "PolyForm-Noncommercial-1.0.0"
 
 [features]
 default = []
@@ -19,13 +19,14 @@ strict_invariants = []
 # under a host/application edge later — not under engines math.
 
 [dependencies]
-omega_functional = { path = "../omega_functional" }
-constants = { path = "../constants" }
-linear_algebra = { path = "../omega_linear_algebra" }
-omega_types = { path = "../omega_types", features = ["linalg"] }
-omega_homology = { path = "../omega_homology" }
-omega_wdp = { path = "../omega_wdp" }
-omega_policy = { path = "../omega_policy" }
+omega_functional = { package = "engine_functional", path = "../../../functional" }
+constants = { path = "../../../core/constants" }
+linear_algebra = { path = "../../../math/linear_algebra" }
+omega_types = { package = "engine_types", path = "../../../core/types", features = ["linalg"] }
+omega_homology = { package = "engine_homology", path = "../../../math/homology" }
+omega_wdp = { package = "engine_wdp", path = "../../../wdp" }
+omega_policy = { package = "engine_policy", path = "../../../core/policy" }
+omega_quantum_physics = { package = "engine_quantum_physics", path = "../../../sciences/physics/quantum_physics" }
 sha2 = "0.10"
 
 

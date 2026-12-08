@@ -66,6 +66,7 @@ members = [
     "runtime/lifts",
     "runtime/pipelines",
     "runtime/runtime",
+    "anomalon/crates_rs/omega_engines",
     "runtime/state",
     "runtime/symbol_host_runtime",
     "auth_incompleteness",
