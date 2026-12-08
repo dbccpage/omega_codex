@@ -2217,29 +2217,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "omega_engines"
-version = "0.1.0"
-dependencies = [
- "constants",
- "engine_functional",
- "engine_homology",
- "engine_policy",
- "engine_quantum_physics",
- "engine_types",
- "engine_wdp",
- "linear_algebra",
- "nalgebra",
- "num-complex 0.4.6",
- "num-traits",
- "rayon",
- "serde",
- "serde_json",
- "sha2 0.10.9",
- "thiserror",
- "tracing",
-]
-
-[[package]]
 name = "omega_epistemic_immune_system"
 version = "0.1.0"
 dependencies = [

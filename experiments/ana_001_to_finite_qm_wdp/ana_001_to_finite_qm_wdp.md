@@ -45,7 +45,7 @@ Balance, the algebraic generator, Born, records, and Bell remain inputs or obstr
 
 - [virtual_work_from_difference.md](../ana_001_to_dynamics/virtual_work_from_difference.md), U0 comparison
 - [math_sheet_v5.md](../ana_001_to_dynamics/math_sheet_v5.md), the separate algebraic Hamiltonian route
-- [07_l1_hilbert_source_map.md](../ana_001_to_l1_hilbert/07_l1_hilbert_source_map.md), the preceding signed-mixing line
+- [l1_hilbert_source_map.md](../../atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/docs/sources/l1_hilbert_source_map.md), the preceding signed-mixing line
 
 ## Source connections crosswalk
 

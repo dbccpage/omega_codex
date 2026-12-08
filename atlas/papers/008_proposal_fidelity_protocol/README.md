@@ -8,12 +8,12 @@ The year's question is how much of that deposit follows from U0 and U1, and whic
 
 | Part | Question |
 | --- | --- |
-| [U0 and U1](book/00_u0_u1.md) | What difference can each participant witness, and what does the shared record lose? |
-| [PFP and computation](book/01_pfp_and_computation.md) | What was requested, proposed, performed, and checked? |
-| [Operads and DDC](book/02_operads_and_ddc.md) | Which operations compose, what must they preserve, and how does a repair change the result? |
-| [PCIV and EIS](book/03_pciv_and_eis.md) | Where did a prompt come from, what failure prompted a revision, and when should it be withdrawn? |
-| [Woland workflows](book/04_woland_workflows.md) | What can the swarm establish jointly, and who may authorize the action? |
-| [Omitted edge](book/05_omitted_edge.md) | The worked triangle: one summary, two requirements, XOR, no new operation. |
+| [U0 and U1](../../../experiments/anomalon/book/00_u0_u1.md) | What difference can each participant witness, and what does the shared record lose? |
+| [PFP and computation](../../../experiments/anomalon/book/01_pfp_and_computation.md) | What was requested, proposed, performed, and checked? |
+| [Operads and DDC](../../../experiments/anomalon/book/02_operads_and_ddc.md) | Which operations compose, what must they preserve, and how does a repair change the result? |
+| [PCIV and EIS](../../../experiments/anomalon/book/03_pciv_and_eis.md) | Where did a prompt come from, what failure prompted a revision, and when should it be withdrawn? |
+| [Woland workflows](../../../experiments/anomalon/book/04_woland_workflows.md) | What can the swarm establish jointly, and who may authorize the action? |
+| [Omitted edge](../../../experiments/anomalon/book/05_omitted_edge.md) | The worked triangle: one summary, two requirements, XOR, no new operation. |
 
 The [claim index](index/INDEX.md) is generated from the ledger in this checkout. Statuses in `dag/derivation_dag.json` govern. Nothing on this page is a DAG status.
 

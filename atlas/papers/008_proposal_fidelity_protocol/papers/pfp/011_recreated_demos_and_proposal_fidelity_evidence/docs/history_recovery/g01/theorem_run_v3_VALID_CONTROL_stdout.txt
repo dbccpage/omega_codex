@@ -1,2 +1,0 @@
-G01_CANDIDATE_AXIOMS=["propext","Quot.sound"]
-G01_CANDIDATE_ACCEPTED
