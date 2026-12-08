@@ -7,7 +7,7 @@
                     Port notes (version drift): none.
    Renamed        : 2026-10-27, directory and namespace names only (lean4/RENAMES.json).
    AuthorityEffect: None. -/
-import Imported.GenesisDerivation.Derivation.CountTransport
+import CountTransport
 
 /-!
 # Transition-congruence transport under a datum renaming (R7)

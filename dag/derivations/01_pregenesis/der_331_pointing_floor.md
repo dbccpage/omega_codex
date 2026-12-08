@@ -79,6 +79,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-331: The Pointing Floor: the Least Relation on a Supplied Pair, Two Independence Pairs, and Reading A from One Occurrence Token with Unshared Ends
 
+- **Statement** Given a supplied pair `(a, b)`, the least relation generated on those points satisfies irreflexivity iff `a ≠ b` (`edge_irrefl_iff`, `edge_least`), recovers one-way separation (`edge_oneway_iff`), and identifies with the pointing-floor rebuild (`rebuild_a_iff`, `rebuild_oneway_iff`). Padoa independence pairs (`k5_padoa`, `k2_padoa`) separate irreflexivity, symmetry, and orientation; unshared-end tokens (`quiver_token`, `own_ends_noloop`) read `A` directly, whereas symmetric half-quotients (`half_of_quiver`) obey `half_never_oneway` and lose edge direction (`direction_not_recovered`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` (`OWE-01`), extending `DER-102` and `DER-103`. Holds on finite pointed carriers with explicit pair data `(a, b)` or occurrence quiver tokens and declared gluing.
+
+- **Discharges / Extends** Establishes the minimal pointing-floor realization of `A` from a single occurrence token with unshared ends (`own_ends_a_o`), cleanly separates glued vs unglued ends (`irrefl_iff_glue_separates`), and feeds `DER-333`.
+
+- **Counterexamples / Excluded Scope** Passing from a directed quiver to its symmetric half-relation loses direction (`fwd_rev_quiver_differ`, `direction_not_recovered`) and permits reflexive states (`half_law_allows_reflexive`); gluing endpoints creates a self-loop (`quiver_irrefl_iff`) failing `A`.
+
+- **Lean / Rust / Receipt Pointers** [PointingFloor Lean](../../../fm/lean/Math/WitnessedDifference/PointingFloor.lean) · [Lean receipt](evidence/lean_receipts/wdp_pointing_floor_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust mutation tests](../../../code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs) · [Rust spine floor tests](../../../code/rust/tests/spine/floor.rs)
+
+countermodel: Forward and reverse quivers project to the same symmetric `half_of_quiver` relation (`fwd_rev_quiver_differ`, `direction_not_recovered`), and gluing the unshared ends of a token produces a reflexive loop (`quiver_irrefl_iff`, `oLoop_not_a`).
+
+obstructs: Symmetric half-relations cannot recover arrow orientation, and glued endpoints cannot satisfy irreflexive distinction `A`.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Scope, source and layer

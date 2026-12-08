@@ -27,6 +27,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # TFQ-0679: Caqd Certified Tolerance And Refinement Monotonicity
 
+- **Statement** Across finite discrete time grids, certified adaptive quantum dynamics (CAQD) step error accumulation stays below declared tolerance (`certified_tolerance_satisfaction`), obeys summed edge-rate bounds (`sumEdgeRates_le`), and decreases monotonically under admissible grid refinement (`refinement_monotonicity`).
+
+- **Holds On (Terms)** Registered term is `S0_lean_core_host` (`OWE-01`), extending `DER-09`. Holds on finite discrete time grids and exact integer/rational arithmetic over `ProjectionObstruction.CAQD.ErrorBound`.
+
+- **Discharges / Extends** Grounds CAQD certified error tolerances cleanly in Lean 4 and feeds trajectory residual decomposition in `TFQ-0680`.
+
+- **Counterexamples / Excluded Scope** Uncertified step budgets exceeding the summed edge-rate certificate violate tolerance satisfaction, and continuous-limit convergence outside finite discrete grids is excluded without explicit additional terms.
+
+- **Lean / Rust / Receipt Pointers** [CAQD ErrorBound Lean](../../../fm/lean/Math/ProjectionObstruction/CAQD/ErrorBound.lean) · [Lean receipt](evidence/lean_receipts/po_caqd_error_bound_verification.json) · [Rust PO CAQD](../../../code/rust/po/caqd.rs) · [Rust PO tests](../../../code/rust/tests/port/po/unit.rs)
+
+countermodel: Any discrete step trajectory whose summed local edge-rate estimates exceed the declared tolerance threshold fails `certified_tolerance_satisfaction`, and coarsening steps violate `refinement_monotonicity`.
+
+obstructs: Unbounded or coarsened adaptive step partitions cannot maintain certified error tolerances without enforcing `sumEdgeRates_le` refinement monotonicity.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

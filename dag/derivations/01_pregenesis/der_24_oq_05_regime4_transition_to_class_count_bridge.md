@@ -65,6 +65,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-24: General Regime4 Transition-to-Class-Count Growth Bridge and Fresh-Unary Refinement Bound (OQ-05 / RT-09)
 
+- **Statement** Bridges arbitrary strict `Regime4` refinement sequences constructively to class-count bounds (`regime4_strict_class_count_growth`, `regimeRefinementRun4_to_quotRefRun`), showing constructive Boolean equivalence (`collapsed4_iff_collapsed4Bool`), canonical representative counting (`classCount4_strict_mono_of_witness`), concrete fresh-unary transitions (`stepFreshUnary4_strict_transition`), and an `m <= r.data - 1` round bound (`regimeRefinementRun4_round_bound`) matching the `RT-09` comparison (`rt09_class_count_comparison`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host`, `M2_indexed_context_family`, and `M3_step_history_dynamics` (`OWE-01`, `OWE-04`), extending `DER-06` and discharging the former `OWE-11` bridge for `DER-08`. Task: strictly increase equivalence-class count to full separation on `r.data` states; comparison class: `RegimeRefinementRun4` sequences vs `n*(n-1)/2` pair steps; cost measure: step count `m <= r.data - 1`.
+
+- **Discharges / Extends** Discharges former `OWE-11` by linking concrete `Regime4` fresh-unary transitions (`freshUnaryDelta4`) to abstract `QuotRefRun` class counts (`DER-08`).
+
+- **Counterexamples / Excluded Scope** The `m <= r.data - 1` bound applies specifically to `RegimeRefinementRun4` transitions that strictly refine the equivalence classes at every step (`StrictRefinementOn4`); arbitrary non-fresh updates that re-collapse unrequested pairs (`DER-08` `RT-09`) do not satisfy strict refinement and fall outside the bound.
+
+- **Lean / Rust / Receipt Pointers** [MinimalSeparation Lean](../../../fm/lean/AnomalonCosmos/MinimalSeparation.lean) · [Lean receipt](evidence/lean_receipts/minimal_separation_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+
+countermodel: A transition adding an instance that re-collapses two separated states (`rt09_unrequested_pair_recollapse_witness` in `DER-08`) fails `StrictRefinementOn4` and breaks `regimeRefinementRun4_to_quotRefRun`.
+
+obstructs: The `Regime4` class-count growth bound cannot apply to step sequences unless each transition enforces `StrictRefinementOn4` (e.g., via `freshUnaryDelta4`).
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

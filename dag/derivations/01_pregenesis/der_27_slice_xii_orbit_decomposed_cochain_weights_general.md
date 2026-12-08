@@ -45,6 +45,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-27: Orbit-Decomposed Automorphism-Invariant L1 Cochain Weights on 3-Edge and General n-Edge Cochains (OQ-07 / RT-11)
 
+- **Statement** On 3-edge cochains with `validRepair` (`v1 + v2 + v3 = 1`), invariance of `weightedL1 w` under `swapEdge23` holds iff `w.2.1 = w.2.2`, decomposing cost across two orbit parameters (`swap23_invariant_cost_decomposition`), while joint invariance under `swapEdge12` and `swapEdge23` forces uniform weights `w.1 = w.2.1 = w.2.2` (`three_edge_symmetry_weight_hierarchy`). On general `n`-edge cochains, unit-cochain invariance under any edge map `sigma` preserving `{0, ..., n - 1}` forces constancy on `sigma`-orbits (`symmetry_forces_orbit_equal_weights_general`), and transitivity from `0` forces global L1 factoring `w0 * unweightedL1Gen v n` (`transitive_action_forces_uniform_weights_general`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` and `S5_additive_cost_target` (`OWE-01`, `OWE-03`), extending `DER-13` and `DER-14`. Holds for positive integer-weighted L1 cochain norms on finite `n`-edge complexes under declared permutation groups (`< S_n`).
+
+- **Discharges / Extends** Generalizes `DER-14` (`OQ-07`/`RT-11`) from 3-edge symmetry hierarchies to arbitrary `n`-edge orbit decompositions using Kronecker `unitCochain` probes, narrowing `OWE-09`.
+
+- **Counterexamples / Excluded Scope** Whenever an automorphism subgroup acts non-transitively on `{0, ..., n - 1}` (e.g. `{id, swap23}` on 3 edges), distinct orbits retain independent positive weights without forcing uniform L1 norms (`three_edge_symmetry_weight_hierarchy`). Overall positive scale `w0` remains an unforced degree of freedom.
+
+- **Lean / Rust / Receipt Pointers** [LocalGlobalObstruction Lean](../../../fm/lean/Math/Algebra/LocalGlobalObstruction.lean) · [Lean receipt](evidence/lean_receipts/local_global_obstruction_verification.json) · [Rust obstruction module](../../../code/rust/wdp/obstruction.rs) · [Rust WDP chapter tests](../../../code/rust/tests/port/wdp/chapters.rs)
+
+countermodel: A 1-generator involution swapping only two of three edges preserves a two-parameter weight family (`w.1 != w.2.1 = w.2.2`), failing uniform weight forcing (`three_edge_symmetry_weight_hierarchy`).
+
+obstructs: Automorphism invariance on edges cannot force globally uniform L1 weights unless the declared symmetry action is transitive on the edge set.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

@@ -37,6 +37,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-14: Edge-Transitive vs Non-Transitive Positive L1 Weight Forcing (OQ-07 / RT-11)
 
+- **Statement** Positive edge weights `w_i > 0` on the 3-cycle are forced equal (`w1 = w2 = w3`) under cyclic edge-transitive symmetry (`oq07_transitive_symmetry_forces_equal_weights`), whereas without symmetry (`oq07_weights_not_forced_without_symmetry`) or under a non-transitive involution swapping only edges 2 and 3 (`rt11_non_transitive_swap23_allows_unequal_weights`), unequal positive weights (`w1 = 1, w2 = w3 = 2`) stay invariant and bias least-cost repair toward edge 1.
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` and `S5_additive_cost_target` (`OWE-01`, `OWE-03`), extending `DER-13`. Task: determine unique positive edge-weight ratios up to overall scale; comparison class: invariance under declared edge permutations vs cyclic `Z3` symmetry; cost measure: positive weighted L1 edge-repair cost.
+
+- **Discharges / Extends** Resolves `OQ-07` conditionally on cyclic edge-transitive symmetry and exhibits the `RT-11` partial-involution countermodel. Feeds `OWE-09`, `DER-27`, `DER-49`.
+
+- **Counterexamples / Excluded Scope** Under the single-swap `swap23` involution (non-transitive on `{1, 2, 3}`), `(w1, w2, w3) = (1, 2, 2)` is invariant yet unequal, obstructing equal-weight forcing. Physical selection of overall L1 scale remains outside this node.
+
+- **Lean / Rust / Receipt Pointers** [LocalGlobalObstruction Lean](../../../fm/lean/Math/Algebra/LocalGlobalObstruction.lean) · [Lean receipt](evidence/lean_receipts/local_global_obstruction_verification.json) · [Rust obstruction module](../../../code/rust/wdp/obstruction.rs) · [Rust WDP chapter tests](../../../code/rust/tests/port/wdp/chapters.rs)
+
+countermodel: On the 3-cycle with weights `(1, 2, 2)` and symmetry restricted to `swap23`, invariance holds while `w1 ≠ w2` (`rt11_non_transitive_swap23_allows_unequal_weights`).
+
+obstructs: Non-transitive edge symmetry cannot force equal positive L1 weights across the cycle.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

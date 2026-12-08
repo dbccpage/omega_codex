@@ -1,107 +1,149 @@
 # ANA-001: S(n) — Reports, Counting, and Arithmetic Extensions
 
 - **Level ID:** `ANA-001`
-- **Status:** `DRAFT / SUITE DOCS & LEAN4 INTEGRATED` ([`lean4/`](lean4/lakefile.lean) houses the integrated 6-module `SnPresentation` Lake package built from former `education/lean4/` + `SnArithmetic.lean`; archived suite modules remain in [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) with `code/` unpacking still pending)
-- **Depends On:** [`ANA-000-PREGEN`](../ANA-000-PREGEN/paper.md) (interface boundary currently supplied externally rather than derived from emptiness)
-- **Holds On (Terms):** Lean `v4.33.0` dependent type theory (`Init`-only; `propext` and `Quot.sound` where noted), explicitly declared value/expression representations (`Tally`, `BalInt`, `SnGauss`, `SnGaussRat`), and explicitly declared task, capacity, and encoding policies
-- **Source Suite Artifacts:** [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) · [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md)
+- **Status:** `DRAFT / SUITE DOCS & LEAN4 INTEGRATED` ([`lean4/`](lean4/lakefile.lean) houses the integrated 6-module `SnPresentation` Lake package built from former `education/lean4/` + [`SnArithmetic.lean`](lean4/SnArithmetic.lean) under `leanprover/lean4:v4.35.0`, `Init`-only; archived suite modules remain in [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) with `code/` unpacking still pending)
+- **Depends On:** [`ANA-000-PREGEN`](../ANA-000-PREGEN/paper.md) (interface boundary currently supplied externally via explicit `Terms` rather than derived from emptiness; `OWE-05` external semantic license stays `OPEN`)
+- **Canonical Reading Path:** [Cosmos Index](../README.md) · Previous: [`ANA-000-PREGEN`](../ANA-000-PREGEN/paper.md) · Next: [`ANA-002-MSSN`](../ANA-002-MSSN/paper.md) · Ledger: [`paper_claim_ledger.md`](paper_claim_ledger.md)
+- **Holds On (Terms):** Lean `v4.33.0` / `v4.35.0` dependent type theory (`Init`-only for §§1–6; `propext` and `Quot.sound` where noted), explicitly declared value/expression representations (`Tally`, `BalInt`, `SnGauss`, `SnGaussRat`), and explicitly declared `(task, allowed reports, comparison class, cost measure)` policies (Section 7's classical analytic appendix separately uses Lean `4.35.0` + Mathlib `56a005855e`)
+- **Source Suite Artifacts:** [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) · [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md) · [`docs/signed_sum_audit.md`](docs/signed_sum_audit.md)
 - **Education Strand:** [`education/`](education/README.md) *(relocated from `education/002_sn/`, `166` files)*
 - **AuthorityEffect:** None.
 
 ---
 
-## 1. Suite Scope & Summary
+## 1. Suite Scope, `S(n)` vs. `MSS-N` Boundary, and Four-Layer Separation
 
-`ANA-000` remains Pre-Genesis. **`ANA-001` houses the `S(n)` development**, including the `MSS-N` capacity and minimum-extension framework packaged in [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) and documented in plain English in [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md).
-
-The packaged Lean suite spans **12 substantive modules and 2 aggregate imports** (`Anomalon.ANA001` for the core development and `Anomalon.ANA001.Optional` for optional packet/profile contracts):
-
-| Part | Packaged Modules (`Anomalon/ANA001/`) | What It Contains |
-| --- | --- | --- |
-| **Shared interface** | `Prelude.lean` | Shared constructive apartness interface `IsApart`. |
-| **First reports** | `FirstReports.lean` | The four reporting terms (`Report`, `Retain`, `Preserve & Distinguish`, `Renew`), `first_four_terms_force_second_distinct_report`, and repaired one-term omission controls (`cm_fa_drop_report_only_singleton`, `empty_expr_no_lawful_lift_to_unit`). |
-| **Counting** | `Counting.lean` | Tallies (`empty`, `extend`), addition and multiplication, retained repertoires, consecutive self-counting (`repCount_tower`, `tower_mem_iff`, `not_mem_tower`), `{0, 1, 3}` counterexample, natural-number agreement, and tally encoders. |
-| **MSS-N framework** | `Framework.lean` | Reporting tasks, collisions, stages (`glyphCount`, `Expr`, `rep`), `HasCapacity`, admissible `LawfulLift`s, finite pigeonhole lower bounds, and the attained cost-one minimum `ch03_counting_forces_minimal_lift`. |
-| **Integers** | `Integers.lean` | Balance pair completion `BalInt`, opposition, multiplication, tally embedding, initial-map property (`bInt_sufficient` with explicit inverse data), `I_inv` distinction, and 2-glyph / 3-glyph encodings. |
-| **Gaussian integers** | `GaussianIntegers.lean` | Pair ring `Z[i]` with chosen root `i^2 + 1 = 0`, conjugation, multiplicative norm, absence of `1/2`, and 2-glyph / 4-glyph encodings. |
-| **Gaussian rational fractions** | `GaussianRationals.lean` | Fraction field `Frac(Z[i]) = Q(i)`, zero-divisor domain counterexample, nonzero division, denominator rationalization, canonical reduced representations, absence of `sqrt(2)` (`snGaussRat_no_sqrt_two`), `heron_step_residual`, and 2-glyph / 5-glyph encodings. |
-| **Information & tower boundaries** | `ReportBoundary.lean`, `CarrierBoundary.lean`, `TowerPolicies.lean` | Six direct quotient/collision proofs, small-carrier swap-invariance controls, `CertifiedStage`, expression-retraction vs. forgetting separation, witness-carrying decoder clarification (`witness_carrying_image_has_decoder`), and explicitly scoped `SubsetSchedule` backlog controls. |
-| **Optional examples** | `PacketContracts.lean`, `TowerProfiles.lean` | Separated packet/counter contracts (`LicensedLift`, 6-field string checks) and arithmetic tower profile wrappers (`zetaAt` as an arbitrary integer map, zero analytic/RH claims), imported only via `Anomalon.ANA001.Optional`. |
-
----
-
-## 2. Core Principles & Separation of Commitments
-
-### What `S(n)` and `MSS-N` Mean Here
-
-`S(n)` names the problem of extending a symbol system across successive reporting demands under a declared policy, keeping three counts strictly separate:
+`ANA-000` remains Pre-Genesis. **`ANA-001` houses the `S(n)` development**: extending a symbol system across successive reporting demands while keeping three counts strictly separate:
 
 1. **Number of distinct values/distinctions** required by the task.
-2. **Number of distinct glyph types** in the permitted alphabet.
+2. **Number of glyph types** in the permitted alphabet.
 3. **Number of glyph occurrences** (word length) in an expression.
 
-Because variable-length prefix coding allows unbounded natural numbers, integers, Gaussian integers, and canonical Gaussian rationals to be encoded injectively using only **2 glyph types**, extending a mathematical value carrier does not by itself force a larger alphabet. A positive fresh-glyph minimum holds only relative to a declared grammar, reader, capacity law (`cap(g) = g`), and comparison class of competing encodings.
+**Strict Separation from `MSS-N` (`ANA-002-MSSN`):** Inside [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip), `Framework.lean` uses the phrase "MSS-N framework" locally for its single-step `HasCapacity`/`LawfulLift` stage bounds. Across the canonical Cosmos ladder, however, **`S(n)`** (`ANA-001-SN`) and **`MSS-N`** (`ANA-002-MSSN`) are strictly distinct tracks: `S(n)` studies stage-indexed capacity, finite counting, report collisions (`ReportBoundary`), and arithmetic carrier extensions (`Tally -> BalInt -> Z[i] -> Q(i)`), whereas `MSS-N` (`ANA-002-MSSN`) is the externally designed 101-row specification atlas (`TFQ-0528..0535`, Ascent Triad, EBNF grammars, `MssnObstructionDetector`, and finite-horizon `SameReportTree`), with `MSS-2 != S(2)`.
 
-### Three Visible Ledgers
-
-1. **Host metatheory:** Lean `4.33.0` (`Init`-only; standard `propext` and `Quot.sound` only; `0 sorryAx`, `0 Classical.choice`, `0` custom axioms).
-2. **Chosen representations:** `Tally`, `BalInt`, `SnGauss`, `SnGaussRat`, and declared encoders/decoders.
-3. **Demands & comparison classes:** four-term first-report conditions, `HasCapacity cap`, `LawfulLift`, and structure-preserving maps.
-
-### Key Substantive Boundaries Preserved
-
-- **First admission needs its own transition rule:** Under `FirstReports`, all four terms constrain a supplied carrier to hold at least two distinct reports; `cm_fa_drop_report_only_singleton` isolates omission of the first reporting term in a one-element carrier while satisfying the other three terms. Separately, `empty_expr_no_lawful_lift_to_unit` shows that a total forgetting map cannot send an inhabited new expression space back to an empty old one at any glyph cost.
-- **Consecutive construction vs. arbitrary repertoires:** `repCount_tower` and `not_mem_tower` depend on consecutive preserved admission; `{0, 1, 3}` already contains its own count (`3`), refuting any unrestricted self-counting growth claim.
-- **Attained minimum vs. bridge scope:** `ch03_counting_forces_minimal_lift` attains cost `1` on the canonical `Fin (n+1) -> Fin (n+2)` stage under `cap(g) = g`, while bridging an arbitrary obstructed stage to that canonical repair remains explicitly open.
-- **Algebraic sequence vs. analytic completion:** `N -> Z -> Z[i] -> Frac(Z[i]) = Q(i)` adds specific missing solutions (additive inverses, `i`, `1/2`), while `snGaussRat_no_sqrt_two` keeps `sqrt(2)` outside `Q(i)` and `heron_step_residual` establishes an exact algebraic identity (`(H(x))^2 - 2 = (x^2 - 2)^2 / (4 x^2)`) rather than convergence (witnessed by `x = 1/10 -> H(x) = 201/20`, where the residual grows from `199/100` to `39601/400`).
+Across `ANA-001` §§1–6, every construction separates four layers:
+1. **Formal distinction:** `IsApart`, `Tally`, `BalInt`, `SnGauss`, `SnGaussRat`, `HasCapacity`, and `LawfulLift`.
+2. **Structural obstruction:** `cm_fa_drop_report_only_singleton`, `empty_expr_no_lawful_lift_to_unit`, `{0, 1, 3}` self-counting counterexample, `ReportBoundary` collision theorems, `snGaussRat_no_sqrt_two`, and `heron_step_residual` at `x = 1/10`.
+3. **Operational specification:** explicit encoders/decoders across §7 of [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md) (delimited 2-glyph vs. fixed-width vs. separator-based policies) and `PacketContracts.LicensedLift`.
+4. **Performed witnessing:** `verify.py` finite Python checks (`7` groups in `verification/receipt.json` inside `ANA-001_Sn_Suite.zip`, including singleton omission and `x = 1/10`), plus the local `Init`-only `SnPresentation` Lake build in [`lean4/`](lean4/lakefile.lean).
 
 ---
 
-## 3. Cleanups & Substantive Corrections Recorded in Suite
+## 2. Stepwise Transitions (`Terms` Stated at First Need)
 
-1. **Removed clutter & broken stubs:** Excluded the duplicate legacy tower (`SnTower_legacy.lean`) and one-line unavailable import stub (`PrimitiveDifference(4).lean`), and replaced missing shadow-factorization dependencies with six direct self-contained proofs in `ReportBoundary.lean`.
-2. **Repaired first-report omission witness:** Replaced the empty-carrier witness (which failed both reporting terms) with `cm_fa_drop_report_only_singleton`, failing only the initial report term.
-3. **Replaced vacuous empty-stage premise:** Replaced the untenable starting-stage premise with `empty_expr_no_lawful_lift_to_unit`.
-4. **Corrected three overbroad theorem names:** Renamed to `neg_one_not_in_tally_image`, `imaginary_unit_not_in_integer_image`, and `half_not_in_gaussian_integer_image` so names reflect carrier absence rather than general glyph impossibility.
-5. **Clarified decoder & Heron explanations:** Marked input-carrying decoders explicitly (`witness_carrying_image_has_decoder`) vs. true quotient factorization (`ReportBoundary.lean`), and paired `heron_step_residual` with the `x = 1/10` residual-increase counterexample.
+Every transition below states **(1) old report, (2) failed demand, (3) counterexample exposing failure, (4) proposed change with extra `Terms` at first need, and (5) argument that the change works**.
 
----
-
-## 4. Verification Summary (Archive Receipt in `docs/ANA-001_Sn_Suite.zip`)
-
-The packaged `verification/receipt.json` inside [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) records a `PASS` run under Lean `4.33.0` (`-DwarningAsError=true`):
-
-| Check | Recorded Archive Result |
-| --- | --- |
-| Freshly compiled Lean modules | `14` passed (`12` substantive + `2` aggregates) |
-| Explicit public source theorems audited | `416` (`201` empty axioms, `39` `propext`, `42` `Quot.sound`, `134` both) |
-| Lean-generated non-private support constants audited | `492` (`908` audited total) |
-| Private source theorems compiled | `35` |
-| Custom module axioms / `sorryAx` / `Classical.choice` | `None found` |
-| Exact finite Python check groups (`verify.py`) | `7` passed (including singleton omission & Heron `x = 1/10` counterexample) |
-
-Note: [`lean4/`](lean4/lakefile.lean) now integrates the five `SnPresentation` modules formerly under `education/lean4/` (`SnSyntax.lean`, `SnCarrier.lean`, `SnTheorems.lean`, `SnOffImage.lean`, `MirrorWitnessTransport.lean`) together with [`SnArithmetic.lean`](lean4/SnArithmetic.lean) (relocated from `experiments/anomalon_cosmos/sn_arithmetic/`, which has been removed) and builds via `lake build` (`leanprover/lean4:v4.35.0`, `Init`-only, zero `sorryAx`, zero `Classical.choice`, zero custom axioms). [`code/`](code/.gitkeep) and [`code/test/`](code/test/.gitkeep) remain empty skeletons awaiting unpacked placement from [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip).
+| Transition | (1) Old Report | (2) Failed Demand | (3) Counterexample Exposing Failure | (4) Proposed Change (`Terms` at First Need) | (5) Argument That the Change Works |
+| --- | --- | --- | --- | --- | --- |
+| **T1. First Reports & Empty Stage** (`FirstReports`, `Framework`) | Single report on an empty repertoire (`zero` label) or empty starting expression type `Empty`. | Retain the initial report with its original meaning while simultaneously reporting a renewed count (`one`) on the retained repertoire, or lift `Empty` into an inhabited `Expr` via `LawfulLift`. | `cm_fa_drop_report_only_singleton` (1-element carrier satisfies `Retain`, `Preserve & Distinguish`, and `Renew` without an initial report); `empty_expr_no_lawful_lift_to_unit` (total forgetting map `Expr' -> Empty` fails at every glyph cost). | **First-need `Terms`:** All four `FirstReports` terms (`Report`, `Retain`, `Preserve & Distinguish`, `Renew`) on a supplied carrier; separate initial-admission contract replacing total `Expr' -> OldExpr` forgetting from `Empty`. | Under all four terms, `first_four_terms_force_second_distinct_report` forces a second distinct report in the supplied carrier; isolating `empty_expr_no_lawful_lift_to_unit` prevents smuggling initial admission through `LawfulLift`. |
+| **T2. Consecutive Counting Tower** (`Counting`) | Arbitrary finite repertoire `R : List Tally` and its count `repCount R`. | Guarantee that every repertoire's count `repCount R` lies outside `R`, forcing continual growth. | The repertoire `{0, 1, 3}` has `repCount {0, 1, 3} = 3`, which is already a member of `{0, 1, 3}`. | **First-need `Terms`:** Consecutive preserved construction (`tower n` containing `{0, ..., n - 1}`) and natural-number structure (`empty`, `extend`, separation, injectivity, generation). | `repCount_tower`, `tower_mem_iff`, and `not_mem_tower` show `n ∉ tower n` for the consecutive preserved tower while `{0, 1, 3}` remains an explicit boundary witness against unrestricted growth claims. |
+| **T3. Stage Capacity & `SubsetSchedule` Fence** (`Framework`, `TowerPolicies`) | Unconstrained numerical field `glyphCount : Nat` or uncapacitated `Expr` with arbitrary schedule counts. | Certify an exact minimum added-glyph cost when resolving `Fin (n + 2)` distinctions from `n + 1` glyphs, or bound arbitrary schedules by `2^S - S`. | `zeroGlyphStage` resolves `Bool` identity at `glyphCount := 0`; `oracle_sum_cheat_blocked_by_zeroCost_surj` shows `E -> E ⊕ (E × Y)` cheats without `zeroCost_surj`; arbitrary schedules fail `2^S - S` outside the subset-naming rule. | **First-need `Terms`:** `(task = Fin (n + 2) separation, allowed reports = injective codes into Fin (cap g), comparison class = LawfulLift with zeroCost_surj & cap(g) = g, cost = addedGlyphs)`; restrict `SubsetSchedule` explicitly to its declared subset-naming family. | `ch03_counting_forces_minimal_lift` attains cost `1` on `Fin (n + 1) -> Fin (n + 2)` under `cap(g) = g` via pigeonhole; `SubsetSchedule` bounds hold cleanly inside its declared subset-naming family (`TowerPolicies.lean`) without overclaiming general `S(n)` schedules. |
+| **T4. Arithmetic Carrier Ladder** (`Integers`, `GaussianIntegers`, `GaussianRationals`) | `Tally` (`N`), then `BalInt` (`Z`), then `SnGauss` (`Z[i]`), then `SnGaussRat` (`Q(i)`). | Solve `a + x = b` (`-1` missing from `N`), `x^2 + 1 = 0` (`i` missing from `Z`), `2z = 1` (`1/2` missing from `Z[i]`), or `x^2 = 2` / Heron contraction (`sqrt(2)` missing from `Q(i)`). | `neg_one_not_in_tally_image`, `imaginary_unit_not_in_integer_image`, `half_not_in_gaussian_integer_image`, `snGaussRat_no_sqrt_two`, and Heron `x = 1/10 -> H(x) = 201/20` (residual grows from `199/100` to `39601/400`). | **First-need `Terms`:** Quotient equivalence `(a, b) ~ (c, d) ↔ a + d = c + b` with explicit inverse data in `bInt_sufficient` (rather than `I_inv` alone); chosen root `i^2 + 1 = 0`; nonzero denominators (`SnGauss` integral domain); explicit norm/order/completion terms left outside `Q(i)`. | Each extension supplies the missing algebraic solution while 2-glyph prefix encodings (`Counting`, `Integers`, `GaussianIntegers`, `GaussianRationals`) show that carrier extension alone does not force larger glyph alphabets without a restricted syntax policy. |
+| **T5. Report Collisions vs. Witness-Carrying Decoders** (`ReportBoundary`, `TowerPolicies`) | 1-bit colliding report `q : X -> Bool` (`q(x) = q(y) = 0`) while `A(x) != A(y)`. | Recover `A` by post-processing `q` alone (`d ∘ q`), or mistake `SigmaRepImage` for report-only recovery. | Running pair `(x, y)` embedded in `ReportBoundary` (`q(x) = q(y) = 0`, `A(x) != A(y)`); `witness_carrying_image_has_decoder` decodes only because `SigmaRepImage` stores the original input witness. | **First-need `Terms`:** Equality kernel fiber constancy (`∀ x y, q x = q y -> A x = A y`) or an explicit separating coordinate `(q, c)` separating `{x, y}` (`ReportBoundary.lean`). | `ReportBoundary` gives constructive factorization through the equality kernel iff `A` is constant on every `q`-fiber; `witness_carrying_image_has_decoder` is fenced as a stronger input package rather than report-only recovery. |
 
 ---
 
-## 5. Next Follow-Up Priorities (7 Open Questions)
+## 3. Running Discriminating Example `(x, y)` at `S(n)`
 
-Top three priorities highlighted for the next round (all 7 listed in [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md) §11 and [`paper_claim_ledger.md`](paper_claim_ledger.md)):
+Transporting the Pre-Genesis pair `(x, y)` from [`ANA-000-PREGEN`](../ANA-000-PREGEN/paper.md) into `ANA-001-SN`:
 
-1. **Define initial admission:** Construct a transition capable of admitting the first expression from an empty expression space and connect it to later refinement rules (without assuming an unchanged total forgetting map).
-2. **Connect the counting obstruction to its actual repair:** Provide a transport theorem tying an arbitrary obstructed stage to the canonical repair stage, or reformulate the bridge cleanly for the canonical stage.
-3. **Formalize competing grammar and reader policies:** Define rival encoders and readers explicitly so positive fresh-glyph lower bounds hold as theorems rather than representation examples.
+- **Embedding into `ReportBoundary`:** Map `x` (licensed/live) and `y` (unlicensed/servo) to two inputs colliding under a 1-bit report `q(x) = q(y) = 0`, while the protected answer requires `A(x) != A(y)`.
+- **Shared Old Report `R`:** `q(x) = q(y) = 0` (also invariant under swapping `{x, y}` in `CarrierBoundary.lean`).
+- **Obstruction (`ReportBoundary.lean`):** Any post-processing `d ∘ q` returns `d(0)` on both `x` and `y`, failing `A(x) != A(y)`. Coarsening `q` cannot remove the collision, and storing `(q x, x)` (`SigmaRepImage.witness_carrying_image_has_decoder`) alters the input interface rather than decoding from `q` alone.
+- **Required Repair (`Terms`):** Either add a separating coordinate `c` with `c(x) != c(y)` (for `cap(g) = g` and one-glyph-per-answer `g1_exact_threshold`, distinguishing `n` answers requires `>= n` glyph types) or switch to a declared multi-occurrence word policy (`2`-glyph delimited encoding, costing extra word length instead of fresh glyph types).
 
 ---
 
-## 6. Claim-Hygiene Summary
+## 4. Explicit `(Task, Allowed Reports, Comparison Class, Cost Measure)` Bounds & Five-Field Claim Cards
 
-1. **What it supports:** Reorganization of the `ANA-001` `S(n)` suite into [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md) and [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip), relocation of the `S(n)` educational strand (`166` files) from `education/002_sn/` into [`education/`](education/README.md) alongside the folder scaffold here, recording five concrete mathematical/naming repairs and an archive verification receipt covering `14` Lean modules (`416` explicit public theorems, `0` custom/`sorryAx`/`Classical.choice`) and `7` finite Python check groups.
-2. **What it does not support:** Derivation of `ANA-000` Pre-Genesis carriers from nothing, a general positive-glyph lower bound across unrestricted encodings, convergence of Heron iteration, analytic zeta claims, or unpacked execution inside [`code/`](code/.gitkeep) (not yet extracted from the zip).
-3. **Narrowest defensible claim:** Under the declared host, carrier representations, and policy terms documented in [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md), the packaged `ANA-001` archive preserves the repaired `S(n)` / `MSS-N` models, counterexamples, and arithmetic extension ladder with its scope boundaries intact inside [`docs/`](docs/ANA-001_Sn.md), [`lean4/`](lean4/lakefile.lean) builds the integrated 6-module `Init`-only Lake package (`SnSyntax`, `SnCarrier`, `SnTheorems`, `SnOffImage`, `MirrorWitnessTransport`, `SnArithmetic`), and [`education/`](education/README.md) houses the relocated educational `S(n)` corpus.
-4. **Next test needed:** Extract/reconcile [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) into [`lean4/`](lean4/lakefile.lean), [`code/`](code/.gitkeep), and [`code/test/`](code/test/.gitkeep) (or link directly per project decision), run `verify.py --lean <lean>` locally, and tackle open Question 1 (initial admission transition).
+Every minimum or lower bound in `ANA-001` carries its full quadruple:
+
+| Bound / Result | Task | Allowed Reports | Comparison Class | Cost Measure |
+| --- | --- | --- | --- | --- |
+| `first_four_terms_force_second_distinct_report` | Report empty repertoire then retained-repertoire count | Supplied report carrier under the 4 `FirstReports` terms | Carriers satisfying `Report`, `Retain`, `Preserve & Distinguish`, `Renew` | Distinct report elements (`>= 2`) |
+| `ch03_counting_forces_minimal_lift` | Separate `Fin (n + 2)` from `Fin (n + 1)` | Injective codes under `HasCapacity cap` (`cap(g) = g`) | Admissible `LawfulLift`s with `zeroCost_surj` & `Resolves` | `addedGlyphs : Nat` (`= 1`, attained) |
+| `g1_exact_threshold` (`docs/ANA-001_Sn.md` §7 Policy 1) | Distinguish `n` distinct answers | Exactly one glyph per answer (`word length = 1`) | Total injections `Fin n -> Alphabet` | Alphabet size `|Alphabet| >= n` |
+| 2-glyph prefix encoders (`docs/ANA-001_Sn.md` §7 Policies 2, 5, 7, 9) | Injectively encode `Tally`, `BalInt`, `SnGauss`, `SnGaussRat` | Variable-length delimited words | Prefix-free encoders over `{0, 1}` | Alphabet size `2` (word length unbounded) |
+| `SubsetSchedule` (`TowerPolicies.lean`) | Track backlog on subset-naming family | Declared initial seed `S_0` and subset-naming transitions | `SubsetSchedule` family only (fails arbitrary schedules) | Backlog `2^S - S` |
+
+### Five-Field Claim Cards (`ANA001-FR-01`, `ANA001-FRM-01`, `ANA001-CNT-01`, `ANA001-ALG-01`, `ANA001-RB-01`)
+
+#### First-Report Separation & Empty-Stage Lift Obstruction (`ANA001-FR-01`)
+- **Statement:** Under all four `FirstReports` terms on a supplied carrier, the renewed count report differs from the retained initial report (`first_four_terms_force_second_distinct_report`); dropping only term 1 (`Report`) allows a 1-element carrier (`cm_fa_drop_report_only_singleton`), and no `LawfulLift` with total forgetting maps an inhabited new `Expr'` back to `Empty` (`empty_expr_no_lawful_lift_to_unit`).
+- **Holds On (Terms):** Supplied report/label carriers, two distinct labels, and `LawfulLift` total-forgetting signature in `FirstReports.lean` and `Framework.lean`.
+- **Extends / Discharges:** Replaces the uploaded empty-carrier control (which failed two terms) and vacuous empty-stage premise; hands off initial-admission specification to Open Question 1.
+- **Counterexamples / Excluded Scope:** Does not construct the initial carrier from nothing (`ANA-000` `OWE-05` stays `OPEN`) and does not claim the 4-term bundle is globally shortest across alternative formulations.
+- **Proof and Receipt Pointers:** `FirstReports.lean`, `Framework.lean` inside [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) (`0` axioms beyond `Init` / `propext`); [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md) §3; [`paper_claim_ledger.md`](paper_claim_ledger.md) (`ANA001-FR`, `ANA001-FRM`).
+
+countermodel: A 1-element carrier emitting no initial report satisfies `Retain`, `Preserve & Distinguish`, and `Renew` (`cm_fa_drop_report_only_singleton`); any inhabited `Expr'` blocks total forgetting `Expr' -> Empty` at every glyph cost (`empty_expr_no_lawful_lift_to_unit`).
+obstructs: Reading `FirstReports` as constructing a carrier from emptiness, or reusing `LawfulLift`'s total-forgetting map unchanged for initial admission.
+
+#### Attained Cost-One Stage Lift & `SubsetSchedule` Boundary (`ANA001-FRM-01`)
+- **Statement:** Under `cap(g) = g` and `zeroCost_surj`, `ch03_counting_forces_minimal_lift` attains exact added glyph cost `1` for lifting `Fin (n + 1)` to `Fin (n + 2)` while preserving prior expressions. Separately, `SubsetSchedule` bounds (`2^S - S`) apply only within the declared subset-naming family (`TowerPolicies.lean`).
+- **Holds On (Terms):** Task = resolve `Fin (n + 2)`; allowed reports = `HasCapacity (fun g => g)`; comparison class = admissible `LawfulLift`s with `zeroCost_surj`; cost = `addedGlyphs` (and `SubsetSchedule` assumptions for `2^S - S`).
+- **Extends / Discharges:** Separates `Framework.lean` stage capacity from `MSS-N` (`ANA-002-MSSN`) and keeps `ch03_bridge_tower_exact_obstruction`'s arbitrary-to-canonical transport explicitly open (Open Question 2).
+- **Counterexamples / Excluded Scope:** `oracle_sum_cheat_blocked_by_zeroCost_surj` blocks smuggled `E ⊕ (E × Y)` capacity; `zeroGlyphStage` resolves `Bool` at `glyphCount = 0` when `HasCapacity` is absent; `SubsetSchedule` fails for arbitrary schedules outside its subset-naming family.
+- **Proof and Receipt Pointers:** `Framework.lean`, `TowerPolicies.lean` inside [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip); [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md) §§5, 8.
+
+countermodel: Without `HasCapacity`, `glyphCount = 0` resolves `Bool` (`zeroGlyphStage`); without `zeroCost_surj`, `E ⊕ (E × Y)` resolves demands at cost `0`; outside the subset-naming family, schedules need not follow `2^S - S`.
+obstructs: Promoting `ch03_counting_forces_minimal_lift` to arbitrary uncapacitated stages or promoting `SubsetSchedule` (`S(n+1) <= 2^{S(n)}`) to a general law for all symbol systems.
+
+#### Consecutive Counting Tower vs. Arbitrary Repertoires (`ANA001-CNT-01`)
+- **Statement:** In the consecutive preserved `Tally` construction (`tower n`), `repCount (tower n) = n` and `n ∉ tower n` (`repCount_tower`, `not_mem_tower`). For arbitrary repertoires, self-membership of the count can already hold (`{0, 1, 3}` has `repCount = 3 ∈ {0, 1, 3}`).
+- **Holds On (Terms):** `Tally` inductive type (`empty`, `extend`), `Nodup` repertoire lists, and consecutive preserved admission (`Counting.lean`).
+- **Extends / Discharges:** Refutes unrestricted "self-counting always forces growth" claims; establishes `g1_exact_threshold` for 1-glyph-per-answer encodings alongside 2-glyph variable-length encoders.
+- **Counterexamples / Excluded Scope:** `{0, 1, 3}` refutes unrestricted non-membership; 2-glyph prefix coding refutes any assumption that growing value domains automatically force larger glyph alphabets.
+- **Proof and Receipt Pointers:** `Counting.lean` inside [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip); [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md) §§4, 7.
+
+countermodel: `{0, 1, 3}` has count `3` already inside `{0, 1, 3}`; variable-length unary prefix coding encodes all of `Tally` using only `2` glyph types.
+obstructs: Inferring unbounded alphabet growth or forced new distinctions from arbitrary repertoires or value extensions without fixing syntax and capacity policies.
+
+#### Arithmetic Extension Ladder & Heron Non-Contraction (`ANA001-ALG-01`)
+- **Statement:** The constructive ladder `Tally -> BalInt -> SnGauss -> SnGaussRat` adjoins additive inverses, `i` (`i^2 + 1 = 0`), and nonzero inverses (`1/2`), with `neg_one_not_in_tally_image`, `imaginary_unit_not_in_integer_image`, `half_not_in_gaussian_integer_image`, and `snGaussRat_no_sqrt_two` witnessing carrier absences, and `heron_step_residual` proving `(H(x))^2 - 2 = (x^2 - 2)^2 / (4 x^2)` for `x != 0`.
+- **Holds On (Terms):** Explicit quotient constructions (`Integers.lean`, `GaussianIntegers.lean`, `GaussianRationals.lean`, and [`lean4/SnArithmetic.lean`](lean4/SnArithmetic.lean)), explicit inverse data in `bInt_sufficient` (separate from `I_inv`), and nonzero `x ∈ Q(i)`.
+- **Extends / Discharges:** Replaces overbroad zero-new-glyph impossibility names with exact image-absence theorems; separates algebraic identity from analytic convergence.
+- **Counterexamples / Excluded Scope:** At `x = 1/10`, `H(1/10) = 201/20` and `|H(x)^2 - 2|` increases from `199/100` to `39601/400`; `Q(i)` contains no `sqrt(2)` and does not supply `R_Cauchy` or `C`; `TowerProfiles.zetaAt` is an arbitrary integer map with zero analytic/RH content.
+- **Proof and Receipt Pointers:** `Integers.lean`, `GaussianIntegers.lean`, `GaussianRationals.lean`, `TowerProfiles.lean` inside [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip); [`lean4/SnArithmetic.lean`](lean4/SnArithmetic.lean); [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md) §§6, 9.
+
+countermodel: `x = 1/10` yields `H(1/10) = 201/20`, increasing the residual from `199/100` to `39601/400`; 2-glyph prefix encodings represent `BalInt`, `SnGauss`, and `SnGaussRat` without adding glyph types.
+obstructs: Reading `heron_step_residual` as convergence, reading `I_inv` as already providing constructive inverse data, or conflating carrier extension with fresh glyph necessity.
+
+#### Report Factorization & Running Pair `(x, y)` Collision (`ANA001-RB-01`)
+- **Statement:** On `ReportBoundary.lean`, a decoder `d` with `A = d ∘ q` on the realized image exists iff `A` is constant on every `q`-fiber (`q(x) = q(y) -> A(x) = A(y)`). On the transported running pair `(x, y)` with `q(x) = q(y) = 0` and `A(x) != A(y)`, no post-processing of `q` recovers `A`.
+- **Holds On (Terms):** Realized `q`-fibers and equality kernel of `q` (`ReportBoundary.lean`); separated from `SigmaRepImage` (`witness_carrying_image_has_decoder`) and swap-invariant readers (`CarrierBoundary.lean`).
+- **Extends / Discharges:** Removes missing legacy shadow-factorization wrappers via six direct self-contained proofs; passes the `(x, y)` collision directly to `ANA-002-MSSN` and `ANA-003-GEN`.
+- **Counterexamples / Excluded Scope:** `SigmaRepImage` stores `x` inside the input and therefore does not solve report-only decoding; swap-invariance blocks swap-invariant classifiers (`CarrierBoundary.lean`) while leaving equivariant targets admissible.
+- **Proof and Receipt Pointers:** `ReportBoundary.lean`, `CarrierBoundary.lean`, `TowerPolicies.lean` inside [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip); [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md) §8.
+
+countermodel: Running pair `(x, y)` with `q(x) = q(y) = 0` and `A(x) != A(y)` fails every decoder `d ∘ q`; bundling `x` in `SigmaRepImage` bypasses the report-only interface rather than solving it.
+obstructs: Recovering dropped distinctions by post-processing `q` or treating `witness_carrying_image_has_decoder` as report-only recovery.
+
+---
+
+## 5. Disposition of Earlier & Suite Results
+
+| Result / Item | Status | Notes |
+| --- | --- | --- |
+| `OWE-05` external semantic license (`ANA-000`) | `OPEN` | `ANA-001` begins from supplied carriers/terms and does not derive them from `<>`. |
+| `DER-04` (`MirrorNonIdentification`) | `QUALIFIED` | Two supplied assignments compared; `CarrierBoundary.lean` keeps invariant vs. equivariant readers distinct. |
+| `TFQ-0520` (Postnikov `S(n)` identification) & `SnCarrier` formula | `REFUTED` | `snPi0 0 != snPi0 1` and `SnCarrier` mismatch against `1 + g + 3g^2` (tracked in [`ANA-003-GEN`](../ANA-003-GEN/paper.md) §3.3). |
+| `SubsetSchedule` (`2^S - S`) | `QUALIFIED` | Bounded strictly to the declared subset-naming family (`TowerPolicies.lean`); fails for arbitrary schedules. |
+| `heron_step_residual` | `QUALIFIED` | Algebraic identity only; `x = 1/10` witnesses non-contraction. |
+| `neg_one_not_in_tally_image`, `imaginary_unit_not_in_integer_image`, `half_not_in_gaussian_integer_image` | `QUALIFIED` | Renamed to reflect carrier absence rather than general glyph impossibility (2-glyph prefix codes exist). |
+| `cm_fa_drop_report_only_singleton` & `empty_expr_no_lawful_lift_to_unit` | `PRESERVED` | Repaired term-1 omission and empty-stage lift controls in `FirstReports.lean` / `Framework.lean`. |
+| `ANA-001` Open Questions `Q-01..Q-07` | `OPEN` | Initial admission from `Empty`, arbitrary-stage transport in `ch03_bridge_tower_exact_obstruction`, multi-stage assembly, rival grammar lower bounds, `bInt_sufficient` vs `I_inv`, realized-report representative selection, and analytic completion (`docs/ANA-001_Sn.md` §11). |
+
+---
+
+## 6. Verification Summary & Next Priorities
+
+Inside [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip), `verification/receipt.json` records a `PASS` run under Lean `4.33.0` (`-DwarningAsError=true`): `14` Lean modules (`12` substantive + `2` aggregates), `416` explicit public theorems (`201` empty axioms, `39` `propext`, `42` `Quot.sound`, `134` both; `0` custom/`sorryAx`/`Classical.choice`), `492` Lean-generated support constants (`908` audited total), and `7` passed finite Python check groups (`verify.py`). Separately, [`lean4/`](lean4/lakefile.lean) integrates the 6-module `SnPresentation` Lake package (`SnSyntax.lean`, `SnCarrier.lean`, `SnTheorems.lean`, `SnOffImage.lean`, `MirrorWitnessTransport.lean`, [`SnArithmetic.lean`](lean4/SnArithmetic.lean)) under `leanprover/lean4:v4.35.0` (`Init`-only, zero `sorryAx`, zero `Classical.choice`, zero custom axioms), while [`code/`](code/.gitkeep) and [`code/test/`](code/test/.gitkeep) await unpacked placement from [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip).
+
+---
 
 ## 7. A signed prime sum at modulus one
+
+*(Separate classical analytic appendix; does not alter the `0 Classical.choice` scope of §§1–6.)*
 
 **Statement** The centered prime sum at modulus one is uniformly bounded for every real cutoff $u\ge0$. With $G(v)=e^{-v^2/4}/\sqrt{4\pi}$ the result is
 
@@ -129,4 +171,13 @@ countermodel: Beyond any finite set of probed primes, replace $\log p$ by $2^{-p
 
 obstructs: Agreement on finitely many probes cannot identify the genuine weights throughout an unbounded range of cutoffs.
 
-**Lean / Rust / Receipt Pointers** Separate scope from the §§1–6 `S(n)` archive receipt above; the recorded Rust kernel comparison checks the five public critical-line endpoints against Mathlib (`propext`, `Classical.choice`, `Quot.sound`). The Gaussian formula and its window consequences are derived here in prose. [Checked theorem and terms](../../../../experiments/riemann_hypo/docs/grh-replay.md) · [Rust kernel receipt](../../../../experiments/riemann_hypo/docs/grh-rust-replay.json) · [Explicit formula, estimates and counterexamples](docs/signed_sum_audit.md)
+**Lean / Rust / Receipt Pointers** Separate scope from the §§1–6 `S(n)` archive receipt above; the recorded Rust kernel comparison checks the five public critical-line endpoints against Mathlib (`propext`, `Classical.choice`, `Quot.sound`). The Gaussian formula and its window consequences are derived here in prose. Checked theorem and terms: `experiments/riemann_hypo/docs/grh-replay.md` (not present in this checkout); Rust kernel receipt: `experiments/riemann_hypo/docs/grh-rust-replay.json` (not present in this checkout); [Explicit formula, estimates and counterexamples](docs/signed_sum_audit.md).
+
+---
+
+## 8. Claim-Hygiene Summary
+
+1. **What it supports:** The repaired `S(n)` reporting, counting, stage-capacity, `ReportBoundary`, and arithmetic ladder (`Tally -> BalInt -> SnGauss -> SnGaussRat`) packaged in [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) and [`lean4/`](lean4/lakefile.lean), cleanly separated from `MSS-N` (`ANA-002-MSSN`), with explicit `(task, allowed reports, comparison class, cost measure)` quadruples, bounded `SubsetSchedule`, Heron `x = 1/10` counterexample, the `(x, y)` collision witness, and the separate §7 signed-prime-sum appendix in [`docs/signed_sum_audit.md`](docs/signed_sum_audit.md).
+2. **What it does not support:** Derivation of `ANA-000` carriers from emptiness, general positive-glyph lower bounds across unrestricted encodings, `SubsetSchedule` bounds outside its subset-naming family, convergence of Heron iteration, constructive `0 Classical.choice` status for §7, or local unpacked execution inside [`code/`](code/.gitkeep).
+3. **Narrowest defensible claim:** Under the declared host, representation, and policy terms in [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md), the `ANA-001` suite establishes the `416` Lean `4.33.0` theorems (`0` custom/`sorryAx`/`Classical.choice`) in `docs/ANA-001_Sn_Suite.zip` plus the 6-module `Init`-only `SnPresentation` Lake build in [`lean4/`](lean4/lakefile.lean), while keeping `Q-01..Q-07` and `MSS-N` (`ANA-002-MSSN`) strictly separate.
+4. **Next test needed:** Unpack [`docs/ANA-001_Sn_Suite.zip`](docs/ANA-001_Sn_Suite.zip) into `code/`, run `verify.py --lean <lean>` locally, and address `Q-01` (initial admission without unchanged total forgetting) and `Q-02` (stage-to-canonical repair transport).

@@ -14,7 +14,21 @@ test_tiers:
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
-# DER-706 · The one-way rebuild is the pointing-floor rebuild
+# DER-706: The one-way rebuild is the pointing-floor rebuild
+
+- **Statement** Identifies reading `O` of `DER-705` with predicate `OneWay` of `DER-331` (`o_iff_oneway`), establishing that `O` holds of the least relation on a supplied pair `(a, b)` iff the endpoints differ (`rebuild_o_iff`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` (`OWE-01`), the least-relation pointing-floor rebuild of `DER-331`, and reading `O` of `DER-705`. Formal distinction only; no minimum or cost measure is fixed.
+
+- **Discharges / Extends** Discharges `OWE-3976` and ties `DER-705` directly into `DER-331` (`rebuild_oneway_iff`).
+
+- **Counterexamples / Excluded Scope** Whenever the supplied pair coincides on the diagonal (`a = b`), the least relation reduces to a reflexive loop `(a, a)` and fails `O` (`rebuild_o_iff`). Does not resolve `OWE-44` or fix a tenth column of `DER-103`.
+
+- **Lean / Rust / Receipt Pointers** [RebuildOneWay Lean](../../../fm/lean/ProofChecks/WitnessedDifference/RebuildOneWay.lean) · [Lean receipt](evidence/lean_receipts/wdp_rebuild_oneway_verification.json) · [Rust rebuild oneway](../../../code/rust/checks/checks_g02/rebuild_oneway.rs) · [Rust rebuild oneway tests](../../../code/rust/checks/checks_g02/tests/test_rebuild_oneway.rs)
+
+countermodel: On `Fin 2`, diagonal pairs `(0, 0)` and `(1, 1)` produce reflexive least edges where `O` fails (`least_edge_oneway_on_fin2`).
+
+obstructs: Pointing-floor rebuild fails the one-way reading `O` unless the two supplied endpoints are distinct (`a != b`).
 
 ## §1. Mathematical Statement
 

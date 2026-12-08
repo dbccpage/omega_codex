@@ -88,6 +88,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-86: Occurrence Ladder: Asserted, Irreflexive, Readout-Separated, Occurred, and Retained Witnessing
 
+- **Statement** Separates the five rungs of the occurrence ladder—asserted difference, irreflexive difference, readout separation, recorded occurrence (`ReceiptState`), and retained observable consequence (`LogState`)—showing that possible witnessing reduces to irreflexivity via identity readout (`irrefl_iff_possibly_witnessed`), occurrence is not decodable from `(W, Q)` (`occurrence_not_decodable_from_W_Q`), readout-only runs record nothing (`readout_only_run_records_nothing`), and event-time receipts (`witnessedAt`) separate in both directions from present-day observability (`observableNow_ne_witnessedAt`, `witnessedAt_ne_observableNow`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host`, `S1_off_diagonal_pair_witness`, `S4_retention_state_bit`, and `M3_step_history_dynamics` (`OWE-01`, `OWE-02`, `OWE-03`, `OWE-04`), extending `DER-01`, `DER-02`, and `DER-05`. Holds across `EvModel`, `LogState`, and `ReceiptState` together with `U1` program/contact separation (`ContextProgram.compiledView` vs `BypassContact.Answered`).
+
+- **Discharges / Extends** Formalizes why an available `U0`/`U1` readout or `compiledView`/`replayP` operation does not constitute a performed occurrence receipt (`Receipt` / `BypassContact.Answered`), and links present-day reread retention (`observable_retained_under_reread_iff`) to durable event-time receipts (`witnessedAt_persists`).
+
+- **Counterexamples / Excluded Scope** Readout-only executions and constant readouts leave the occurrence log empty (`readout_only_run_records_nothing`, `constant_readout_witnesses_nothing`); conversely, a logged event can lose present-day observability (`record_persists_observable_lost`). Likewise an available `U1` program evaluation (`ContextProgram.compiledView`/`replayP`) without a performed `BypassContact.Answered` / `Receipt` does not establish occurrence.
+
+- **Lean / Rust / Receipt Pointers** [OccurrenceLadder Lean](../../../fm/lean/AnomalonCosmos/OccurrenceLadder.lean) · [U1 ContextProgram Lean](../../../fm/lean/AnomalonCosmos/U1/ContextProgram.lean) · [U1 BypassContact Lean](../../../fm/lean/AnomalonCosmos/U1/BypassContact.lean) · [Lean receipt](lean_receipts/occurrence_ladder_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+
+countermodel: A readout-only `LogState` run records zero occurrence receipts (`readout_only_run_records_nothing`); `occurrence_not_decodable_from_W_Q` exhibits matching `(W, Q)` profiles with and without an occurred witness; and `ContextProgram.compiledView`/`replayP` availability does not produce a `BypassContact.Answered` `Receipt`.
+
+obstructs: Readout-separated states (`W`, `Q`), available `U0` comparisons, or compiled `U1` programs cannot establish occurred or witnessed status without a performed occurrence receipt (`ReceiptState` / `OWE-05`).
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

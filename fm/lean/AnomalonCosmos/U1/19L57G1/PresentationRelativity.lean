@@ -7,9 +7,9 @@
                     Port notes (version drift): none.
    Renamed        : 2026-10-27, directory and namespace names only (lean4/RENAMES.json).
    AuthorityEffect: None. -/
-import Imported.GenesisDerivation.Derivation.Compression
-import Imported.GenesisDerivation.Derivation.NoOutside
-import Imported.GenesisDerivation.Derivation.Generator
+import Compression
+import NoOutside
+import Generator
 
 /-!
 # Comparison-forced refinement and presentation-relative classification

@@ -51,6 +51,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-19: Minimal Chain Audit, OQ-08 Guard Discrepancy Regressions, and Adapted 5-Gate Commutation (OQ-01 to OQ-08, RT-01 to RT-12)
 
+- **Statement** Exhibits four explicit regressions where legacy `Represented.World` refuses an `addView` step accepted by simplified `HWorld` (`oq08_singleton_discrepancy_regression`, `oq08_duplicate_view_regression`, `oq08_disabled_license_regression`, `oq08_no_new_separation_regression`), and checks that the adapted 5-gate `FullWDPWorld` commutes with refinement at zero `c_adm`/`c_ret` cost (`oq08_full_guard_refinement_commutes_at_zero_adm_ret_cost`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` (`OWE-01`), extending `DER-16`, `DER-17`, and `DER-18` across campaigns `OQ-01..OQ-08` and `RT-01..RT-12`. Commutation holds under zero `c_adm`/`c_ret` cost with the five adapted world guards explicitly active.
+
+- **Discharges / Extends** Audits the minimal chain across campaigns 1–3, pins the four `HWorld`-vs-`Represented.World` guard mismatches, and feeds multi-step replay and singleton-view embedding in `DER-28`.
+
+- **Counterexamples / Excluded Scope** Separating an available step operation (`U0`/`U1` view addition or `compiledView`) from a guard-accepted `Represented.World` state change or performed `Receipt`: singleton, duplicate-view, disabled-license, and no-new-separation cases all break unguarded `HWorld` correspondence. Multi-locus non-singleton `OWE-12` remains open.
+
+- **Lean / Rust / Receipt Pointers** [InternalMetatheory Lean](../../../fm/lean/Derivations/Studies/InternalMetatheory.lean) · [Lean receipt](evidence/lean_receipts/internal_metatheory_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+
+countermodel: Any of the four explicit cases—singleton carrier, duplicate view, disabled license, or non-separating view—causes simplified `HWorld` to accept an `addView` event that guarded `Represented.World` rejects (`oq08_*_regression`).
+
+obstructs: Unguarded `HWorld` trace equivalence cannot substitute for guarded 5-gate `Represented.World` admissibility or performed occurrence witnessing (`OWE-05` / `U1`).
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

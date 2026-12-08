@@ -22,13 +22,27 @@ test_tiers:
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
-# DER-339. Least worst-case observation cost for a hidden-chord repair
+# DER-339: Least worst-case observation cost for a hidden-chord repair
+
+- **Statement** When both hidden chord completions are feasible, leaf repair correctness agrees with `PricedObservation` leaf decoding on the hidden state (`repairCorrect_iff_correct`), every valid adaptive policy pays at least the cheapest instrument price (`cheapest_adaptive_policy`, `adaptiveOpt_eq_cheapest`), and when both minimum edits cost `1` in that same unit, total worst-case observation plus repair cost equals cheapest read price plus `1` (`equal_unit_total_optimum`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` and `S2_symmetric_closure` (`OWE-01`, `OWE-03`), extending `DER-338` and `DER-340`. Task: select a valid minimum-cost repair edit for both feasible chord completions; comparison class: finite deterministic adaptive read trees on the three non-mutating instruments (allowing repeated reads); cost measure: worst-case summed state-independent read price (plus `1` unit edit cost when equal to `1`).
+
+- **Discharges / Extends** Composes `DER-338` disjoint repair feasibility with `DER-340` adaptive Bellman pricing (`adaptiveOpt_eq_cheapest`), exhaustively matched across 10,584 Rust instances.
+
+- **Counterexamples / Excluded Scope** Adding a cheaper constant-answer read leaves both completions unseparated and cannot achieve the optimum; `120` boundary pairs with at least one infeasible completion violate the both-feasible requirement and are rejected by adaptive repair search.
+
+- **Lean / Rust / Receipt Pointers** [PricedHiddenChordSquare Lean](../../../fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean) · [Lean receipt](evidence/lean_receipts/PricedHiddenChordSquare.verification.json) · [PricedObservation Lean](../../../fm/lean/Math/InformationTheory/PricedObservation.lean) · [Chord-square Rust](../../../code/rust/checks/checks_g08/chord_square.rs) · [Editable chord-square Rust tests](../../../code/rust/checks/checks_g08/tests/test_editable_chord_square.rs)
+
+countermodel: A zero-read leaf policy fails `repairCorrect_iff_correct` because the two completions share no valid edit (`no_common_edit`), and a cheaper uninformative constant-answer probe fails to shrink the ambiguity set while adding positive cost.
+
+obstructs: Zero-cost constant probes and leaf-only policies cannot resolve hidden-chord repair, bounding optimal worst-case observation cost below by the cheapest separating instrument price.
 
 ## §1. Mathematical Statement
 
-The [Atlas account](../../../atlas/atlas_claim_ledger.md#der-339) states the result for DER-339 in the [DAG JSON](../../derivation_dag.json). DER-338 supplies the hidden-chord repair task and
+The historical `atlas/atlas_claim_ledger.md#der-339` account states the result for DER-339 in the [DAG JSON](../../derivation_dag.json). DER-338 supplies the hidden-chord repair task and
 DER-342 supplies its exact edit costs. The decision-tree and path-cost model
-comes from [DER-340](der_340_priced_observation.md) and its [PricedObservation module](../../../lean4/PricedObservation.lean) at Omega
+comes from [DER-340](der_340_priced_observation.md) and its [PricedObservation module](../../../fm/lean/Math/InformationTheory/PricedObservation.lean) at Omega
 Codex revision `910154fbadfc1de9734452de53a3b0eb50881e88`. Its source SHA-256 is
 `5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d`.
 Both direct imports are bound by the new receipt. No legacy code is copied.
@@ -62,17 +76,17 @@ cheapest read price plus one.
 4. `equal_unit_total_optimum` adds one to the worst-case read cost when each
    completion has minimum edit cost one in the same unit.
 
-The [Lean module](../../../lean4/WitnessedDifference/PricedHiddenChordSquare.lean)
+The [Lean module](../../../fm/lean/Math/WitnessedDifference/PricedHiddenChordSquare.lean)
 and [receipt](evidence/lean_receipts/PricedHiddenChordSquare.verification.json)
 contain nine public theorems, each using `propext` and `Quot.sound`.
 
 ## §3. Computational Complexity / Mechanics
 
 The Rust test target contains the direct search and uses the shared
-[chord-square module](../../../code/rust/checks/checks_g08/src/chord_square.rs)
+[chord-square module](../../../code/rust/checks/checks_g08/chord_square.rs)
 for the fixed graph and parity calculations.
 
-The [Rust test target](../../../code/rust/checks/checks_g08/tests/test_editable_chord_square.rs) compares adaptive search against the formula and the [Lean census](../../../lean4/PricedHiddenChordSquareCensus.lean) on their stated domains.
+The [Rust test target](../../../code/rust/checks/checks_g08/tests/test_editable_chord_square.rs) compares adaptive search against the formula and the census (historical Lean census path: `lean4/PricedHiddenChordSquareCensus.lean`) on their stated domains.
 
 Rust gets the complete minimum-edit sets by direct vertex-label search, then
 searches the three read choices and both answer branches recursively. A leaf

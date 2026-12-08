@@ -70,6 +70,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-335: Morphism Classes and Initiality: Which of 32 Classes of Maps Leave a Two-Element Pointed Candidate with Exactly One Map into Every Object
 
+- **Statement** Across all 32 morphism/object classes (`P`, `E`, `NE`, `I`, `S` combinations), exact initiality of a two-element pointed candidate occurs precisely in the characterizing cells (`d2_initial_iff_P_E_cell` for edge-preserving maps `(P, E)` with `D2`, and `(P, NE)` for non-edge-preserving maps with `FULL2` / irreflexive `S2`: `FULL2_initial_P_NE`, `S2_initial_P_NE_irrefl`). Combining both `E` and `NE` excludes any initial object (`not_initial_P_E_NE`), while dropping edge preservation or point preservation breaks either existence or uniqueness (`no_surjection_onto_three`, `two_copies_not_unique`, `diagonal_candidate_not_pointed_into_D2`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` (`OWE-01`), extending `DER-102`. Task: exhibit a two-element candidate with a unique morphism into every target object; comparison class: the 32 combinations of structural constraints (`P`, `E`, `NE`, `I`, `S`) over finite/general carriers; no numerical cost measure beyond the 2-element cardinality (`two_element_pointed_map_unique`).
+
+- **Discharges / Extends** Completes `DER-102` by exhausting the 32 morphism classes, establishing both positive cell theorems (`D2_initial_P_E`, `S2_initial_P_NE_irrefl`) and explicit non-initiality obstructions (`s2_no_hom_iff_P_E_cell`, `not_initial_P_E_NE`).
+
+- **Counterexamples / Excluded Scope** Under combined `(P, E, NE)`, targets like `D2` vs `S2` exclude mutual maps (`S2_not_P_E_into_D2`, `D2_not_P_NE_into_S2`, `not_initial_P_E_NE`), while `two_copies_not_unique` and `no_surjection_onto_three` refute alternative candidates across the remaining classes.
+
+- **Lean / Rust / Receipt Pointers** [MorphismClasses Lean](../../../fm/lean/Math/WitnessedDifference/MorphismClasses.lean) · [Lean receipt](evidence/lean_receipts/wdp_morphism_classes_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust mutation tests](../../../code/rust/checks/checks_g08/tests/test_morphism_classes_mutations.rs) · [Rust spine floor tests](../../../code/rust/tests/spine/floor.rs)
+
+countermodel: Requiring simultaneous edge and non-edge preservation `(P, E, NE)` renders `D2` and `S2` incompatible (`not_initial_P_E_NE`); similarly, `diagonal_candidate_not_pointed_into_D2` and `two_irrefl_copies_not_unique` fail point-preservation or uniqueness.
+
+obstructs: Two-element initiality cannot survive arbitrary weakening or simultaneous tightening of `(P, E)`/`(P, NE)` map constraints across the 32 classes.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Scope, source and layer

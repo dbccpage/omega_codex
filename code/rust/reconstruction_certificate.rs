@@ -6,9 +6,20 @@
 //! Acceptance supports a nondegenerate symmetric form, including indefinite
 //! forms. It does not assert positivity or authorize physical continuation.
 
-use num_integer::Integer;
+use num_bigint::BigInt;
 use num_rational::BigRational;
 use num_traits::{One, Zero};
+
+fn coprime_abs(a: &BigInt, b: &BigInt) -> bool {
+    let mut x = a.magnitude().clone();
+    let mut y = b.magnitude().clone();
+    while !y.is_zero() {
+        let r = x % &y;
+        x = y;
+        y = r;
+    }
+    x.is_one()
+}
 
 pub type Scalar = BigRational;
 pub type Matrix = Vec<Vec<Scalar>>;
@@ -140,7 +151,7 @@ pub fn check(g: &Matrix, certificate: &Certificate) -> Result<CheckedModel, Reje
     if g.iter()
         .flatten()
         .chain(certificate.coefficients.iter())
-        .any(|x| x.denom() <= &num_bigint::BigInt::zero() || !x.numer().gcd(x.denom()).is_one())
+        .any(|x| x.denom() <= &BigInt::zero() || !coprime_abs(x.numer(), x.denom()))
     {
         return Err(Rejection::InvalidRational);
     }

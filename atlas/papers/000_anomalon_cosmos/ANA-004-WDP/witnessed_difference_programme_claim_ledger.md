@@ -1655,3 +1655,24 @@ The 17 new declarations are in `ExecutableReasoning.lean`; their audit is
 `RefinementAxioms.lean`. Dependencies are confined to `propext` and `Quot.sound`.
 These are a targeted root-library build on installed Lean 4.34.1, preserving
 the repository's 4.34.0 pin. The prior 15 declarations are audited separately.
+
+
+## Unified Anomalon Cosmos Spine Cross-Reference (`../CLAIM_LEDGER.md`)
+
+All 154 canonical `WDP-*` rows above, the `REPRODUCTION-TABLE`, `WDP-R12/R13`, the 1,010-occurrence historical crosswalk, and `WDP-RSN-01..12` remain unchanged. The table below cross-references WDP bands to the unified Anomalon Cosmos spine in [`../CLAIM_LEDGER.md`](../CLAIM_LEDGER.md) and [`docs/04_roadmap_and_gaps/genesis_bridge_register.md`](docs/04_roadmap_and_gaps/genesis_bridge_register.md):
+
+| Unified Spine ID | WDP / Bridge Anchor(s) | Live Rust / Lean Verification Anchor |
+| --- | --- | --- |
+| `AC-04-01` | `WDP-CH03-P01`, `WDP-CH03-O01`, `WDP-CH03-O02`, `WDP-CH06-O01` | `WitnessedDifference.{Symmetry, BehavioralQuotient, RetentionChoices}` · `engine_wdp::retention` |
+| `AC-04-02` | `WDP-CH04-P04`..`WDP-CH04-P08`, `WDP-CH04-N01`, `WDP-CH04-N02` | `WitnessedDifference.Obstruction` · `engine_wdp::{fenchel_duality, cochains}` |
+| `AC-04-03` | `WDP-CH07-P01`, `WDP-CH07-P02`, `WDP-CH12-P01`, `WDP-CH13-O01`, `WDP-CH13-O02` | `WitnessedDifference.Succession` · `engine_measurement` · `engine_wdp::{calibration_adapter, measurement_packet}` |
+| `AC-04-04` | `WDP-CH10-P02`, `WDP-CH10-P03`, `WDP-CH11-D01`, `WDP-CH11-O01` | `WitnessedDifference.{ObserverResolution, ObserverDescent}` · `engine_wdp::{observer, presheaf}` |
+| `AC-04-05` | `WDP-CH14-P01`, `WDP-CH16-P01`, `WDP-CH16-P02`, `GEN-WDP-74` | `WitnessedDifference.{Observer, Descent}` · `engine_wdp::{question_preserving_encoding, genesis_report_runtime}` |
+| `AC-04-06` | `WDP-CH18-P02`..`WDP-CH18-P08`, `WDP-CH19-P02`..`WDP-CH19-P14` | `WitnessedDifference.{ClassicalCorner, PacketAdapter, InstrumentAdapter}` · `engine_wdp::{stochastic_package, empirical_adapter, instrument_adapter}` |
+| `AC-04-07` | `WDP-RSN-01`..`WDP-RSN-12` | `fm/lean/AnomalonCosmos/WdpReasoning/{WitnessedReasoning, ExecutableReasoning}` · `engine_wdp::{witnessed_reasoning, witnessed_reasoning_replay}` |
+| `AC-04-08` | `DER-9163` (reconstruction certificate) | `code/rust/reconstruction_certificate.rs::check` · `engine_wdp --test reconstruction_certificate_guard` (accepts nondegenerate indefinite symmetric forms) |
+| `AC-04-09` | Comparison propagation & LGGR recovery | `code/rust/comparison_propagation.rs::psd_factor` · `code/rust/lggr_recovery.rs` → `lggr/recovery/batch01/` |
+| `AC-04-10` | `WDP-CH15-N01`, `GEN-WDP-51`, `GEN-WDP-O05` | `WitnessedDifference.FaithfulRepresentation` · `engine_wdp::coda::{pipeline, layer8_fda}` · `engine_wdp::authority_gap` |
+| `AC-04-11` | `GEN-WDP-74`, `WDP-CH16-P02` (running pair `(x, y)` E2E) | `engine_wdp::question_preserving_encoding::{verify_direct, verify_cochain}` · `engine_wdp::genesis_report_runtime::{evaluate, verify}` · `engine_wdp --test wdp_discriminating_e2e` |
+| `AC-04-12` | `GEN-WDP-46`, `GEN-WDP-47`, `GEN-WDP-70`, `GEN-WDP-75` | `WitnessedDifference.DistinctImageCompletion` · `engine_wdp::{distinct_image_completion, observation_cost, joint_support_recovery, calibrated_reports}` |
+| `AC-04-13` | `GEN-WDP-O01`..`GEN-WDP-O05` (`OPEN` programme obligations) | `GenesisAtlas.Ch08.all_frontier_items_remain_open` · [`docs/04_roadmap_and_gaps/genesis_bridge_register.md`](docs/04_roadmap_and_gaps/genesis_bridge_register.md) |

@@ -29,7 +29,21 @@ test_tiers:
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
-# DER-704 · Unordered pointings
+# DER-704: Unordered pointings
+
+- **Statement** Under unordered-pair pointing morphisms (`UHom`) that allow swapping designated endpoints, no object is initial in any class containing symmetric `s2` (`no_initial_unordered`). On targets whose designated edge has no reverse (`oneway`), every unordered morphism is ordered (`uhom_ordered_of_oneway`) and `d2` is initial (`d2_initial_unordered_oneway`). On `Bool`, `s2` admits identity and swap (`s2_id_ne_swap`), whereas no unordered endomorphism of `d2` is the swap (`d2_swap_not_uhom`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` (`OWE-01`) together with objects `d2` and `s2` of `DER-102`. Formal distinction only; no minimum or performed occurrence receipt is claimed.
+
+- **Discharges / Extends** Discharges `OWE-3010`, `OWE-3011`, and `OWE-3200`, clarifying how target asymmetry vs symmetry controls initiality for unordered pointings.
+
+- **Counterexamples / Excluded Scope** Whenever the class includes `s2`, both identity and `Bool.not` are valid unordered maps into `s2`, obstructing initiality (`no_initial_unordered`). Does not add a tenth column to `DER-103` or fix the price of producing `s2` ends (`OWE-202`).
+
+- **Lean / Rust / Receipt Pointers** [UnorderedPointing Lean](../../../fm/lean/Math/WitnessedDifference/UnorderedPointing.lean) · [Lean receipt](evidence/lean_receipts/wdp_unordered_pointing_verification.json) · [Rust unordered pointing](../../../code/rust/checks/checks_g02/unordered_pointing.rs) · [Rust unordered pointing tests](../../../code/rust/checks/checks_g02/tests/test_unordered_pointing.rs)
+
+countermodel: Into the symmetric object `s2`, both the identity map and the Bool swap are valid unordered morphisms (`s2_id_ne_swap`), breaking uniqueness out of any candidate initial object (`no_initial_unordered`).
+
+obstructs: Unordered-pointing initiality fails in any pointed category containing symmetric `s2` unless target edges are restricted to asymmetric (`oneway`) relations.
 
 ## §1. Mathematical Statement
 

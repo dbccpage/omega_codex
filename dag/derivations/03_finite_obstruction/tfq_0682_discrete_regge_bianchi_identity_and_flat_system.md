@@ -26,6 +26,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # TFQ-0682: Discrete Regge Bianchi Identity And Flat System
 
+- **Statement** On finite simplicial complexes, discrete Regge deficit angles satisfy the unconditional conservation identity (`regge_bianchi_identity_unconditional`) and characterize flat hinge configurations (`regge_bianchi_flat_system`).
+
+- **Holds On (Terms)** Registered term is `S0_lean_core_host` (`OWE-01`), extending `TFQ-0681`. Holds unconditionally on finite simplicial complexes with exact arithmetic in `ProjectionObstruction.Curvature.ReggeBianchi`.
+
+- **Discharges / Extends** Establishes exact discrete conservation without continuum approximations and feeds non-abelian `SU(2)` plaquette holonomy in `TFQ-0683`.
+
+- **Counterexamples / Excluded Scope** Individual flat hinges alone do not force global flatness if nonzero deficit cycles exist elsewhere on the complex; smooth continuum Einstein/Regge limits remain outside scope.
+
+- **Lean / Rust / Receipt Pointers** [ReggeBianchi Lean](../../../fm/lean/Math/ProjectionObstruction/Curvature/ReggeBianchi.lean) · [Lean receipt](evidence/lean_receipts/po_curvature_regge_bianchi_verification.json) · [Rust PO relational spacetime](../../../code/rust/po/relational_spacetime.rs) · [Rust PO tests](../../../code/rust/tests/port/po/unit.rs)
+
+countermodel: A configuration with zero deficit on a single selected hinge while adjacent hinges carry balancing nonzero deficits satisfies local hinge flatness without satisfying `regge_bianchi_flat_system`.
+
+obstructs: Local flatness at a proper subset of hinges cannot substitute for global system flatness under discrete Bianchi conservation.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

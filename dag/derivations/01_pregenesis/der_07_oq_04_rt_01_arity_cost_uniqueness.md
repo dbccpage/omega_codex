@@ -37,6 +37,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-07: Unary Separator Uniqueness at Cost 2 and Zero-Unary-Weight Three-Item Countermodel (OQ-04 / RT-01)
 
+- **Statement** For any arity weight `phi : Nat -> Nat` with `phi(1) >= 1` and `phi(1) < phi(k)` for all `k >= 2`, no response list of total cost `<= 1` separates `(0, 1)` on `R2L4` (`cost1_insufficient_general`), and among 2-item responses with `phiSum4 phi [a, b] <= 2 * phi(1)` (specifically bounded at minimal positive binary cost), the unary separator `U0_4` / `U0F_4` is unique up to regime isomorphism (`mu2_unique_general`, `mu2_unique_F_general`). When `phi(1) = 0` is permitted without fixing length 2 (`RT-01`), the 3-item response `[newForm 1, newForm 1, newInst 0 [0]]` separates `(0, 1)` at `phiSum4 = 0` using two forms instead of one (`rt01_zero_unary_weight_three_item_countermodel`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` and `S5_additive_cost_target` (`OWE-01`, `OWE-03`), extending `DER-06`. Task: separate pair `(0, 1)` on `R2L4`; comparison class: finite `Regime4` response lists under additive arity weights `phiSum4`; cost measure: summed arity weight (`phi(1) >= 1` strictness vs `phi(1) = 0`).
+
+- **Discharges / Extends** Resolves `OQ-04` conditionally on positive strict arity weights (`phi(1) >= 1` and `phi(1) < phi(k)`) and isolates the `RT-01` countermodel demonstrating why positivity of unary weight is load-bearing.
+
+- **Counterexamples / Excluded Scope** Under zero unary weight (`phi(1) = 0`), a 3-item response with two duplicate forms achieves cost 0, refuting uniqueness of the unary 2-item separator unless `phi(1) >= 1` or response length 2 is fixed as a term.
+
+- **Lean / Rust / Receipt Pointers** [MinimalSeparation Lean](../../../fm/lean/AnomalonCosmos/MinimalSeparation.lean) · [Lean receipt](evidence/lean_receipts/minimal_separation_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+
+countermodel: With `phi(1) = 0`, the 3-item sequence `[newForm 1, newForm 1, newInst 0 [0]]` separates `(0, 1)` on `R2L4` at total weight `phiSum4 = 0` (`rt01_zero_unary_weight_three_item_countermodel`), introducing two forms instead of one.
+
+obstructs: Arity-cost uniqueness (`OQ-04`) cannot be inferred from additive cost minimization unless strict positivity of unary weight (`phi(1) >= 1`) or fixed response length is imposed as an explicit term.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

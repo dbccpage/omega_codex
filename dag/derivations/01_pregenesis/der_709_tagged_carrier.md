@@ -19,7 +19,21 @@ test_tiers:
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
-# DER-709 · Two tagged carriers share a frame and a readout map
+# DER-709: Two tagged carriers share a frame and a readout map
+
+- **Statement** On carriers tagged by `k : Bool` as `(k, b)`, each tag carries one point per bit (`onePerBit_read`), satisfies `read k (sect k b) = b` (`section_law`), keeps the same shared frame numeral `7` (`scopes_agree`), distinguishes same-bit points across tags (`carriers_distinct`), and fixes the unique bit-preserving map `iso = sect true ∘ read false` (`unique_readout_map`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` (`OWE-01`) on the two-tag carrier `(Bool x Bool)` with explicit section/readout functions. Finite structural distinction; no minimum or cost measure is fixed.
+
+- **Discharges / Extends** Discharges `OWE-3980` cleanly with zero Lean axioms (`section_law` through `unique_readout_map`).
+
+- **Counterexamples / Excluded Scope** Points `(false, b)` and `(true, b)` agree on bit readout `read` and shared frame numeral `7` yet remain distinct carrier elements (`carriers_distinct`); readout-preserving equivalence determines the `iso` correspondence pointwise (`unique_readout_map`) without collapsing the two distinct tags into one element.
+
+- **Lean / Rust / Receipt Pointers** [TaggedCarrier Lean](../../../fm/lean/ProofChecks/TaggedCarrier.lean) · [Lean receipt](evidence/lean_receipts/tagged_carrier_verification.json) · [Rust tagged carrier](../../../code/rust/checks/checks_g02/tagged_carrier.rs) · [Rust tagged carrier tests](../../../code/rust/checks/checks_g02/tests/test_tagged_carrier.rs)
+
+countermodel: Tagged states `(false, b)` and `(true, b)` share both the readout bit `b` and frame numeral `7` while remaining distinct elements (`carriers_distinct`).
+
+obstructs: Bit-readout agreement and shared frame invariants alone cannot identify carriers carrying distinct tag bits.
 
 ## §1. Mathematical Statement
 

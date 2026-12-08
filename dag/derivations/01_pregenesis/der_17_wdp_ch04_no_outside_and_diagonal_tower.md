@@ -47,7 +47,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** countermodel: Two total extensions have identical behaviour on every represented description and differ at the uncoded input. A list of three duplicate token events also has the same replay as a singleton. obstructs: Agreement on a complete finite list of codes cannot select a unique semantics for the extra input. A longer legal history need not make progress, and a scheduled singleton menu does not generate its own policy.
 
-- **Lean / Rust / Receipt Pointers** [Interpreter bridge](../../../lean4/OmegaCodexEschaton/InterpreterLimits.lean) · [Compiler audit](../../../education/004_u1_genesis/primitives/omega_codex_eschaton/verification/interpreter_limits.json) · [Table lesson](../../../education/004_u1_genesis/primitives/omega_codex_eschaton/Interpreter_Limits.md). The archived Rust pointers in the opening Atlas packet did not supply a current replay for DER-17 or DER-100.
+- **Lean / Rust / Receipt Pointers** [InternalMetatheory Lean](../../../fm/lean/Derivations/Studies/InternalMetatheory.lean) · [Lean receipt](evidence/lean_receipts/internal_metatheory_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs) · Historical Eschaton references: `lean4/OmegaCodexEschaton/InterpreterLimits.lean`, `education/004_u1_genesis/primitives/omega_codex_eschaton/Interpreter_Limits.md`. The archived Rust pointers in the opening Atlas packet did not supply a current replay for DER-17 or DER-100.
 
 ## §1. Mathematical Statement
 

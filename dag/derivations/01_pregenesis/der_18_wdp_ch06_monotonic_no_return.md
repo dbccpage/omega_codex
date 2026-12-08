@@ -35,6 +35,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-18: Monotonic Cumulative Measure and Strict No-Return Law
 
+- **Statement** Any append-only transition that strictly increases the cumulative regime measure `mu(R) = |items| + |forms| + |insts|` (`regime4Measure_newDatum_lt`, `regime4Measure_newForm_lt`) is irreflexive and asymmetric (`strict_measure_irrefl`, `strict_measure_asymm`), preventing return to any prior regime state along non-empty positive-step chains (`strict_measure_no_return`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` and `M3_step_history_dynamics` (`OWE-01`, `OWE-04`), extending `DER-06`. Holds on append-only `Regime4` histories whose transitions strictly grow `mu(R)`.
+
+- **Discharges / Extends** Supplies a strict ordinal-valued no-return invariant over append-only `Regime4` runs, feeding `DER-19`, `IMG-09`, and `DER-35`.
+
+- **Counterexamples / Excluded Scope** Non-strict steps that keep `mu(R)` constant (such as idempotent duplicate replays or non-reifying silent suppression in `DER-09`) do not satisfy strict decrease/increase and can cycle or stay at the same `mu(R)`.
+
+- **Lean / Rust / Receipt Pointers** [InternalMetatheory Lean](../../../fm/lean/Derivations/Studies/InternalMetatheory.lean) · [Lean receipt](evidence/lean_receipts/internal_metatheory_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+
+countermodel: Repeating an idempotent no-op transition or silent refusal leaves `|items| + |forms| + |insts|` unchanged, violating strict measure growth.
+
+obstructs: No-return along `Regime4` traces fails if zero-increment transitions are permitted without a separate step counter or occurrence log.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

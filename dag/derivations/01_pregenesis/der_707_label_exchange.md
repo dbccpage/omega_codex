@@ -21,7 +21,21 @@ test_tiers:
 claim_hygiene: "STRICT_COMPLIANT"
 ---
 
-# DER-707 · Satisfiability is invariant under exchange of end labels
+# DER-707: Satisfiability is invariant under exchange of end labels
+
+- **Statement** Assigning an arbitrary `Bool` involution (`end exchange`) to each incidence pole leaves local non-collapse (`no_local_collapse_iff_renamed`) and global completion satisfiability (`completion_invariant`) invariant across renamed link systems (`push_involutive`, `identified_iff_push`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` (`OWE-01`) and the two-pole incidence model (`DER-9140`). Formal distinction only; no minimum or selected pole orientation is claimed.
+
+- **Discharges / Extends** Discharges `OWE-3978` cleanly and pairs with the incidence pole census in `DER-708`.
+
+- **Counterexamples / Excluded Scope** A three-link unsatisfiable obstruction remains unsatisfiable under all eight end-exchange masks, while the two-link subfamily remains satisfiable (`label_exchange_census`). End-label exchange symmetry alone cannot select a canonical orientation or satisfy a genuinely obstructed link triple.
+
+- **Lean / Rust / Receipt Pointers** [IncidenceLabelExchange Lean](../../../fm/lean/Math/Combinatorics/IncidenceLabelExchange.lean) · [Lean receipt](evidence/lean_receipts/incidence_label_exchange_verification.json) · [Rust label exchange](../../../code/rust/checks/checks_g02/label_exchange.rs) · [Rust label exchange tests](../../../code/rust/checks/checks_g02/tests/test_label_exchange.rs)
+
+countermodel: Across all eight `Bool` end-label exchange masks on three incidences (`three_incidences_keep_sat_under_every_end_exchange`), the obstructed 3-link configuration stays unsatisfiable (`completion_invariant`).
+
+obstructs: Relabeling pole endpoints via per-incidence involutions cannot remove a structural completion obstruction or pick an intrinsic pole orientation.
 
 ## §1. Mathematical Statement
 

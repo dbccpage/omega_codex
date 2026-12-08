@@ -29,6 +29,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # TFQ-0685: Higher Cell Tangent Isolation And Local Projector Support
 
+- **Statement** On finite cellular complexes, degree-`k` tangent spaces obey exact local support bounds (`sumTangent_iota_ge`, `sumTangent_iota_lt`), single-local projector isolation (`theorem42_P_sigma_one_local`, `theorem42_one_local_isolation`), full tangent isolation (`theorem42_tangent_isolation`), and tangent fixed-point invariance (`theorem42_tangent_fixed`).
+
+- **Holds On (Terms)** Registered term is `S0_lean_core_host` (`OWE-01`), extending `TFQ-0684`. Holds on finite cellular complexes with exact integer/rational cochain arithmetic in `ProjectionObstruction.HigherCell.Theorem42_Isolation`.
+
+- **Discharges / Extends** Completes degree-`k` higher-cell projector isolation constructively in Lean 4 (`Theorem42Isolation`) and Rust (`higher_cell.rs`).
+
+- **Counterexamples / Excluded Scope** Non-local operators mixing tangent components outside the declared local cell neighborhood violate `theorem42_one_local_isolation` and `theorem42_tangent_fixed`.
+
+- **Lean / Rust / Receipt Pointers** [Theorem42Isolation Lean](../../../fm/lean/Math/ProjectionObstruction/HigherCell/Theorem42Isolation.lean) · [Lean receipt](evidence/lean_receipts/po_higher_cell_theorem42_isolation_verification.json) · [Rust PO higher cell](../../../code/rust/po/higher_cell.rs) · [Rust PO tests](../../../code/rust/tests/port/po/unit.rs)
+
+countermodel: A projector whose support spreads outside the incident higher-cell star violates `theorem42_P_sigma_one_local` and fails to preserve tangent components (`theorem42_tangent_fixed`).
+
+obstructs: Global non-local linear maps cannot preserve degree-`k` cellular tangent isolation without respecting local incidence support.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

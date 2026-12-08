@@ -45,6 +45,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-90: Apartness Schema Prices: Cotransitivity is WLEM, Stability is DNE, Locatedness Implies WLEM
 
+- **Statement** Quantified over every observer `DiffObs X R` across types, cotransitivity of observer apartness is equivalent to Weak Excluded Middle `WLEM` (`cotrans_schema_iff_wlem`), stability of observer zero-equivalence is equivalent to Double Negation Elimination `DNE` (`stability_schema_iff_dne`), and locatedness of every observer apartness implies `WLEM` (`located_schema_implies_wlem`). Pointwise decidability suffices at individual observers (`located_of_decidable`, `obsApart_cotrans_of_decidable`), while an oriented one-edge relation on three points fails cotransitivity (`oriented_not_cotrans`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` (`OWE-01`), extending `DER-01` and `DER-05`. `WLEM` and `DNE` are characterized as exact logical prices of unrestricted observer schemas, NOT assumed hypotheses.
+
+- **Discharges / Extends** Pins exact constructive vs non-constructive schema boundaries for `DiffObs`, feeds `DER-103`, and keeps the converse `WLEM -> locatedness` explicitly open under `OWE-44`.
+
+- **Counterexamples / Excluded Scope** A directed 3-point one-edge relation (`oriented_not_cotrans`) fails cotransitivity outright; the converse implication from `WLEM` to schema-wide locatedness remains OPEN (`OWE-44`) because function comprehension beyond `WLEM` is not carried and no finite decidable countermodel can distinguish them (`located_of_decidable`).
+
+- **Lean / Rust / Receipt Pointers** [ApartnessSchemaPrices Lean](../../../fm/lean/AnomalonCosmos/ApartnessSchemaPrices.lean) · [Lean receipt](evidence/lean_receipts/wdp_apartness_schema_prices_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust mutation tests](../../../code/rust/checks/checks_g10/tests/test_apartness_schema_prices_mutations.rs) · [Rust spine distinction tests](../../../code/rust/tests/spine/distinction.rs)
+
+countermodel: On a 3-point carrier, an oriented single-edge relation (`0 -> 1`, no edge from `0 -> 2` or `2 -> 1`) fails cotransitivity (`oriented_not_cotrans`), and non-decidable observer relations require `WLEM` (`cotrans_schema_iff_wlem`) or `DNE` (`stability_schema_iff_dne`) at the schema level.
+
+obstructs: Schema-wide apartness cotransitivity or stability cannot be derived constructively inside `S0_lean_core_host` without paying `WLEM` or `DNE` (or restricting to decidable observers).
+
 ## §1. Mathematical Statement
 
 ### 1.1 Scope, source and layer

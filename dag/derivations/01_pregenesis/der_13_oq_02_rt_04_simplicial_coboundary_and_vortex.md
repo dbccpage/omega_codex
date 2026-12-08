@@ -57,6 +57,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-13: F2 vs Z Triangle/Tetrahedron Coboundary d^2 = 0, Orientation Intertwiner, and Vortex Defect (OQ-02 / RT-04)
 
+- **Statement** On the 3-cycle and tetrahedron, `d^2 = 0` holds mod 2 unsigned (`oq02_unsigned_f2_complex_holds`) and over `Z` with cyclic alternating orientation (`oq02_signed_cyc_int_complex_holds`, `boundary_cancellation_tet_signed`), whereas unsigned `Z` (`oq02_unsigned_int_complex_fails`) and flipped orientation (`oq02_signed_flip_int_complex_fails`) fail `d^2 = 0`. A non-exact 1-cochain vortex (`oq02_vortex_not_in_im_d0`) has positive L1 defect (`oq02_vortex_l1_defect_pos`), and cyclic-to-simplicial translation intertwines coboundaries (`rt04_cyclic_to_simplicial_intertwines`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host`, `S5_additive_cost_target`, `M2_indexed_context_family` (`OWE-01`, `OWE-03`, `OWE-04`), extending `DER-02` and `DER-05`. Holds on finite 2- and 3-simplicial complexes with declared `F2` or `Z` coefficients and cyclic orientations.
+
+- **Discharges / Extends** Resolves `OQ-02` and `RT-04`, supplies the exact `C^0 -> C^1` coboundary failure witness (`oq02_vortex_not_in_im_d0`) showing why `C^0` scalar gauges cannot absorb circulating 1-cochain defects, and feeds `DER-14`, `DER-15`, `DER-27`, `DER-30`. (See also unanchored `C^0` state `[0,0,0]`/`[1,1,1]` collision under `Task::ValueAtZero` in `test_question_preserving_encoding.rs`.)
+
+- **Counterexamples / Excluded Scope** Unsigned integer boundaries fail `d^2 = 0` (`2 != 0`); flipped edge signs fail alternating cancellation; and a `C^0`-only scalar model fails both on unanchored constant shift (`[0,0,0]` vs `[1,1,1]`) and on any `C^1` vortex (`oq02_vortex_not_in_im_d0`), forcing a lift to `C^1`+ cochains.
+
+- **Lean / Rust / Receipt Pointers** [LocalGlobalObstruction Lean](../../../fm/lean/Math/Algebra/LocalGlobalObstruction.lean) · [Lean receipt](evidence/lean_receipts/local_global_obstruction_verification.json) · [Rust obstruction module](../../../code/rust/wdp/obstruction.rs) · [Rust question-preserving encoding tests](../../../code/rust/wdp/tests/test_question_preserving_encoding.rs) · [Rust WDP chapter tests](../../../code/rust/tests/port/wdp/chapters.rs)
+
+countermodel: The vortex 1-cochain `(1, 1, 1)` on the oriented 3-cycle has nonzero circulation `3` and lies outside `im(d^0)` (`oq02_vortex_not_in_im_d0`); independently, unanchored `C^0` states `[0, 0, 0]` and `[1, 1, 1]` collide on edge differences `d^0` while diverging under `Task::ValueAtZero` (`test_question_preserving_encoding.rs`).
+
+obstructs: A `C^0`-only gauge model without anchored readout or `C^1`+ cochains cannot separate shift-colliding states or resolve non-exact circulating edge defects.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

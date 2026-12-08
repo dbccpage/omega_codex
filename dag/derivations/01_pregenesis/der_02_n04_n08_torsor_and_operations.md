@@ -68,6 +68,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-02: Two-Position Relation Census, C2 Torsor Displacement, and Closure/Merger Algebra
 
+- **Statement** Among the 16 binary relations on `Bool`, 4 are irreflexive (`empty`, `D2`, `D2rev`, `S2Bool`). `D2` has trivial automorphism group while `S2Bool` has automorphism group `C2 = {id, flip}` acting freely and transitively as a `C2`-torsor. Idempotent closure (`merger_erases`) collapses off-diagonal difference. Irreflexivity and symmetry alone do not force cotransitivity on a 3-point carrier (`cotrans_not_forced_by_irrefl_symm`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host`, `S1_off_diagonal_pair_witness`, `S2_symmetric_closure`, and `S3_endomorphism_composition`, supplied by `OWE-01`, `OWE-02`, `OWE-03` together with `DER-01`. Carriers for the 16-relation census are `Bool`, and the cotransitivity counterexample uses a declared 3-point carrier.
+
+- **Discharges / Extends** Establishes the 4-way irreflexive split (`D2_automorphism_trivial`, `S2_automorphism_iff`), free and transitive `C2` displacement (`c2Act_free`, `c2Act_transitive`, `c2Displacement_spec`), and incompatibility of diagonal merger with an off-diagonal witness. Extends `DER-01` to operational swap/closure algebra and feeds `DER-03`, `DER-06`, `DER-09`, `DER-13`, `DER-16`, `DER-29`, `DER-86`.
+
+- **Counterexamples / Excluded Scope** `D2` breaks swap symmetry and therefore fails `S2Bool` automorphisms; `merger_erases` collapses any pair merged into the diagonal; and on a 3-point carrier with two indistinguishable pairs `0 ~ 1` and `1 ~ 2` (equivalently `0 ≠ 2` without edge `(0,1)` or `(1,2)`), irreflexivity and symmetry hold without cotransitivity (`cotrans_not_forced_by_irrefl_symm`). Notice `D2_initial_pointed` in `TorsorAndOperations` requires `R x x = false` and existence only, differing from general pointed initiality in `DER-102`.
+
+- **Lean / Rust / Receipt Pointers** [TorsorAndOperations Lean](../../../fm/lean/AnomalonCosmos/loose_files/TorsorAndOperations.lean) · [Lean receipt](evidence/lean_receipts/torsor_and_operations_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+
+countermodel: On a 3-point carrier, an irreflexive symmetric relation linking `(0, 2)` without `(0, 1)` or `(1, 2)` satisfies irreflexivity and symmetry while failing cotransitivity (`cotrans_not_forced_by_irrefl_symm`), matching the non-transitive tolerance `0 ~ 1`, `1 ~ 2`, `0 ≁ 2`.
+
+obstructs: Irreflexivity and symmetry of an apartness/tolerance relation on three or more points cannot yield cotransitivity or quotient transitivity without an explicit cotransitivity/transitivity term.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

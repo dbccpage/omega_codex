@@ -27,6 +27,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # TFQ-0680: Caqd Trajectory Residual Edge Sum Decomposition
 
+- **Statement** Trajectory residuals in CAQD are bounded above by summed local edge defects (`trajectory_residual_le_edge_sum`), certificate margins remain non-negative (`margin_nonnegative`), and certified margins stay honest (`certificate_honesty`).
+
+- **Holds On (Terms)** Registered term is `S0_lean_core_host` (`OWE-01`), extending `TFQ-0679`. Holds on finite discrete trajectories with exact rational/integer arithmetic in `ProjectionObstruction.CAQD.LocalDecomposition`.
+
+- **Discharges / Extends** Decomposes global trajectory error into local edge contributions cleanly and feeds short-time linear rate analysis in `TFQ-0681`.
+
+- **Counterexamples / Excluded Scope** Underestimating any local edge term or allowing negative slack margins breaks `certificate_honesty` and `margin_nonnegative`; continuous dynamics remain excluded.
+
+- **Lean / Rust / Receipt Pointers** [CAQD LocalDecomposition Lean](../../../fm/lean/Math/ProjectionObstruction/CAQD/LocalDecomposition.lean) · [Lean receipt](evidence/lean_receipts/po_caqd_local_decomposition_verification.json) · [Rust PO CAQD](../../../code/rust/po/caqd.rs) · [Rust PO tests](../../../code/rust/tests/port/po/unit.rs)
+
+countermodel: Dropping a positive local edge residual from the sum produces an optimistic upper bound that violates `trajectory_residual_le_edge_sum` (`certificate_honesty`).
+
+obstructs: Local edge-sum certificates cannot remain sound if uncertified defect edges are omitted from the residual bound.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

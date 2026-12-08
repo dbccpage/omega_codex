@@ -40,6 +40,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-10: Exact 16/1024 Two-Step Retaining Laws, 4/1024 Drift-Free Law, and Multi-Step Idle Drift (OQ-03 / RT-02)
 
+- **Statement** Over the finite enumeration of 1,024 bit-mask packets (`16 updates x 4 readouts x 16 comparison relations`), exactly 16 retain the binary distinction across two steps (`oq03_retaining_count_eq_16`), coinciding with the four-condition characterization (`oq03_char_four_count_eq_16`, `oq03_retains_iff_four_conditions`), and exactly 4 are idle drift-free and slot-symmetric (`oq03_drift_free_symmetric_count_eq_4`). Retaining packet `(9, 2, 9)` flips on two idle steps (`rt02_idle_drift_flips_on_two_steps`), whereas the 4 drift-free packets preserve `m` across arbitrary idle steps (`rt02_drift_free_all_idle_steps`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host`, `S1_off_diagonal_pair_witness`, `M2_indexed_context_family` (`OWE-01`, `OWE-03`, `OWE-04`), extending `DER-09`. Task: retain a 1-bit distinction over 2+ idle/update steps; comparison class: the 1,024 bit-mask memory packets `(update, readout, relation)` in `RetentionAndRefusal`; cost measure: surviving packet count (`16/1024` two-step retaining, `4/1024` drift-free).
+
+- **Discharges / Extends** Resolves `OQ-03` within the 1,024 bit-mask packet class and isolates the `RT-02` two-step idle-drift countermodel showing why two-step retention fails to imply multi-step stability.
+
+- **Counterexamples / Excluded Scope** Qualified per `GENESIS.md`: the 1,024 packets are bit-mask triples, NOT all `4^8 = 65,536` general Boolean maps `Bool^3 -> Bool^2`; no bijection or completeness claim over all 65,536 maps is made here. Also `packet (9, 2, 9)` satisfies two-step retention yet fails two consecutive idle steps (`rt02_idle_drift_flips_on_two_steps`).
+
+- **Lean / Rust / Receipt Pointers** [RetentionAndRefusal Lean](../../../fm/lean/AnomalonCosmos/loose_files/RetentionAndRefusal.lean) · [Lean receipt](../integration/evidence/lean_receipts/retention_and_refusal_verification.json) · [Rust sameness module](../../../code/rust/wdp/sameness_and_refinement.rs) · [Rust cochains/obstruction tests](../../../code/rust/tests/port/wdp/cochains_obstruction.rs)
+
+countermodel: Memory packet `(9, 2, 9)` retains distinction over a single transition yet reverses `m` after two idle steps (`rt02_idle_drift_flips_on_two_steps`), and general `Bool^3 -> Bool^2` maps (65,536 total) lie outside the enumerated 1,024-packet bit-mask class.
+
+obstructs: Passing a two-step retention check does not yield multi-step idle invariance, and the `16/1024` count cannot be read as an exhaustive census of all arbitrary `Bool^3 -> Bool^2` transition maps.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

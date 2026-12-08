@@ -55,7 +55,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 - **Holds On (Terms)** `S0_lean_core_host`, `S4_retention_state_bit`, `S5_additive_cost_target`, and `M1_carrier_multiplicity`.
 - **Discharges / Extends** DER-11, DER-15, DER-43, and DER-51 feed this derivation. DER-73 uses it, and DER-117 extends it.
 - **Counterexamples / Excluded Scope** countermodel: In the three-window Boolean fixture, every pair admits an assignment and the triple admits none. obstructs: Pairwise satisfiability alone cannot supply a global assignment.
-- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../lean4/WitnessedDifference/LocalCompatibility.lean) · [Rust fixture](../../../code/rust/src/spine/information/local_observation.rs) · [Lean receipt](evidence/lean_receipts/wdp_local_compatibility_verification.json)
+- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../fm/lean/AnomalonCosmos/loose_files/LocalCompatibility.lean) · [Rust fixture](../../../code/rust/math/information_theory/information/local_observation.rs) · [WDP presheaf solver](../../../code/rust/wdp/presheaf.rs) · [Lean receipt](evidence/lean_receipts/wdp_local_compatibility_verification.json) · [Cochain discipline & failed routes](cochain_discipline_and_failed_routes.md)
 
 ## §1. Mathematical Statement
 
@@ -73,7 +73,7 @@ In fm/lean/LocalCompatibility.lean, constructs the Classical.choice-free Lean-co
 Separately record the restriction lemma, the Boolean triangle theorem and the Rust pair checks. The restriction lemma takes sections obtained from one global assignment. The triangle theorem takes the three explicit Boolean predicates.
 
 ### 1.5 Claim Hygiene Scope
-The overlap concerns the single three-window Boolean example shared with [L035-B11](../../../atlas/archive/020_finite_obstruction_calculus/090_lggr_quantum_observer_presheaf/claim_ledger.md#foc-035-claim-ledger). DER-52 covers this example. The all-length section criterion, arc-cover conclusions and noncontextual fraction in the archived row lie outside this result.
+The overlap concerns the single three-window Boolean example shared with [L035-B11](../../../atlas/papers/002_finite_obstruction_calculus/090_lggr_quantum_observer_presheaf/claim_ledger.md#foc-035-claim-ledger). DER-52 covers this example. The all-length section criterion, arc-cover conclusions and noncontextual fraction in the archived row lie outside this result.
 
 ---
 
@@ -109,7 +109,7 @@ All declarations in `WitnessedDifference.LocalCompatibility` are compiled under 
 ## §3. Computational Complexity / Mechanics
 
 ### 3.1 Implementation
-The [local observation mirror](../../../code/rust/src/spine/information/local_observation.rs) evaluates the three Boolean predicates.
+The [local observation mirror](../../../code/rust/math/information_theory/information/local_observation.rs) evaluates the three Boolean predicates.
 
 ### 3.2 Algorithmic Complexity
 The triangle fixture enumerates all eight assignments to three Boolean vertices. It checks each individual window, each pair and the full triple.
@@ -128,7 +128,7 @@ A Boolean assignment satisfying the two equalities and the closing inequality wo
 Removing any one window gives a satisfiable pair in the Rust fixture. Requiring all three leaves no satisfying assignment.
 
 ### 4.3 Test Suite Integration
-[The spine information target](../../../code/rust/tests/spine/information.rs) runs `three_window_frustration`. [The earlier-layers suite](../../../code/rust/src/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs) also checks the three-window case in `test_constructive_decoder_bounds_circulation_and_frustrated_cycle`.
+[The spine information target](../../../code/rust/tests/spine/information.rs) runs `three_window_frustration`. [The earlier-layers suite](../../../code/rust/checks/checks_g02/tests/test_wdp_earlier_layers_suites.rs) also checks the three-window case in `test_constructive_decoder_bounds_circulation_and_frustrated_cycle`.
 
 ### 4.4 DAG Dependency Linkages
 - **Upstream Parents**: `OWE-01`, `OWE-03`, `OWE-04`, `DER-11`, `DER-15`, `DER-43`, `DER-51`

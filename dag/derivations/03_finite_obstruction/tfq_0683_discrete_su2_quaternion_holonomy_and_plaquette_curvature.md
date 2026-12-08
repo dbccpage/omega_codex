@@ -43,6 +43,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # TFQ-0683: Discrete Su2 Quaternion Holonomy And Plaquette Curvature
 
+- **Statement** Formalizes unit quaternion `SU(2)` algebra (`qi_is_unit`, `qj_is_unit`, `qk_is_unit`), non-abelian commutator defect (`qi_mul_qj`, `qj_mul_qi`, `non_abelian_witness`, `non_abelian_curvature_defect`), gauge-conjugation invariance of scalar trace/curvature (`gauge_conjugation_re`, `curvature_gauge_invariance`), and additivity of total curvature (`total_curvature_additive`).
+
+- **Holds On (Terms)** Registered term is `S0_lean_core_host` (`OWE-01`), extending `TFQ-0682`. Holds over finite exact quaternion/rational arithmetic in `ProjectionObstruction.Curvature.SU2Curvature`.
+
+- **Discharges / Extends** Grounds non-abelian plaquette curvature defects rigorously in exact arithmetic without floats, feeding authorization/factorization boundary separation in `TFQ-0684`.
+
+- **Counterexamples / Excluded Scope** Abelian commutator assumptions fail outright on basis quaternions (`qi * qj != qj * qi`, `commutator_is_neg_one`), and gauge-invariant trace traces cannot recover non-abelian generator ordering without explicit holonomy tracking.
+
+- **Lean / Rust / Receipt Pointers** [SU2Curvature Lean](../../../fm/lean/Math/ProjectionObstruction/Curvature/SU2Curvature.lean) · [Lean receipt](evidence/lean_receipts/po_curvature_su2_curvature_verification.json) · [Rust PO relational spacetime](../../../code/rust/po/relational_spacetime.rs) · [Rust PO tests](../../../code/rust/tests/port/po/unit.rs)
+
+countermodel: Orthogonal unit quaternions `qi` and `qj` have `qi * qj = -qj * qi` (`non_abelian_witness`) and nontrivial plaquette commutator `-1` (`commutator_is_neg_one`, `non_abelian_curvature_defect`).
+
+obstructs: Abelian additive holonomy approximations fail to capture discrete `SU(2)` plaquette curvature whenever non-commuting link quaternions compose around a loop.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Context & Scope

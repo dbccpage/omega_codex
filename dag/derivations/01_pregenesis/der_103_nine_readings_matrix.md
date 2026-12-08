@@ -184,6 +184,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-103: Nine Readings of One Primitive Difference: Implication Matrix with Four OPEN Located Cells
 
+- **Statement** Maps all pairwise implications and non-implications among the nine readings (`W`, `A`, `Bs`, `Bc`, `Bl`, `C`, `D`, `E`, `F`) of a primitive difference (`D_iff_ne`, `imp_a_w`, `bl_iff_a_of_decidable`, etc.), showing that bare and symmetric 3-point triangle relations satisfy irreflexivity/symmetry while failing cotransitivity (`tri_not_cotrans`, `triSym_not_cotrans`). The four legacy located-cell pairs (`A -> Bl`, `Bs -> Bl`, `Bc -> Bl`, `F -> Bl`) have decidable-only witnesses (`no_dec_cm_*_bl`) and stay OPEN at general schema level (`OWE-44`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` (`OWE-01`), extending `DER-01`, `TFQ-0537`, and `DER-90`. Finite negative separation witnesses use explicit carriers (`Unit`, `Bool`, `Fin 3`, `d2Bare`, `s2Bare`, `tri`, `triSym`, `boolEmpty`), while decidable instances satisfy `bl_iff_a_of_decidable`.
+
+- **Discharges / Extends** Classifies the resolved cells of the 9-reading matrix constructively and preserves the four OPEN located cells cleanly into `OWE-44` and `DER-331`.
+
+- **Counterexamples / Excluded Scope** Both `tri` and `triSym` on 3 points are irreflexive (and `triSym` is symmetric) yet violate cotransitivity (`tri_not_cotrans`, `triSym_not_cotrans`); no decidable countermodel separates `(A, Bs, Bc, F)` from `Bl` (`no_dec_cm_*_bl`), leaving those four general implication cells OPEN (`OWE-44`).
+
+- **Lean / Rust / Receipt Pointers** [NineReadings Lean](../../../fm/lean/AnomalonCosmos/WitnessedDifference/NineReadings.lean) · [Lean receipt](evidence/lean_receipts/wdp_nine_readings_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust spine distinction tests](../../../code/rust/tests/spine/distinction.rs)
+
+countermodel: On `Fin 3`, both directed `tri` and symmetric `triSym` satisfy irreflexivity (and symmetry for `triSym`) while failing cotransitivity (`tri_not_cotrans`, `triSym_not_cotrans`); separately, `merger_erases` on two points collapses difference under reflexive/diagonal merger.
+
+obstructs: Three-point irreflexive or symmetric difference readings (`A`, `Bs`) do not force cotransitive apartness (`Bc`), and schema-level implications into `Bl` remain open (`OWE-44`).
+
 ## §1. Mathematical Statement
 
 ### 1.1 Scope, source and layer

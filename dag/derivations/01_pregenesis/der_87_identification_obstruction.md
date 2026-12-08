@@ -50,6 +50,20 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 # DER-87: Identification Obstruction: Merged Ends, Surviving Loops, and Removal-Only Repair
 
+- **Statement** Merging two distinct endpoints of a witnessed edge creates a self-loop (`image_loop_iff`, `identification_obstructed_iff`), which survives any label replacement (`loop_survives_replacement`) or further additions (`loop_survives_additions`) and can only be eliminated by edge removal (`only_removal_restores`). Legal (loop-free) images coincide with non-identification of endpoints (`identification_legal_iff`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` (`OWE-01`), extending `DER-02` and `TFQ-0537`. Holds on finite relation-graph states with point-merge maps and replacement/addition/removal edits. This is a formal-distinction claim only.
+
+- **Discharges / Extends** Isolates why endpoint identification irreversibly obstructs irreflexivity under additive or relabeling edits (`fixtureA`, `fixtureB`), feeding `DER-95` and `DER-147`.
+
+- **Counterexamples / Excluded Scope** Whenever merged ends coincide on a vertex (`merge_self_left`), replacing labels or adding extra edges leaves the self-loop intact (`loop_survives_replacement`, `loop_survives_additions`). No operational repair schedule or performed witness is supplied here.
+
+- **Lean / Rust / Receipt Pointers** [IdentificationObstruction Lean](../../../fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean) · [Lean receipt](evidence/lean_receipts/wdp_identification_obstruction_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust mutation tests](../../../code/rust/checks/checks_g10/tests/test_identification_obstruction_mutations.rs) · [Rust spine floor tests](../../../code/rust/tests/spine/floor.rs)
+
+countermodel: Merging the source and target vertices of a live edge yields a reflexive loop `(v, v)` that persists across all vertex relabelings and edge additions (`loop_survives_replacement`, `loop_survives_additions`).
+
+obstructs: Vertex-identification quotient maps cannot remain legal (irreflexive) unless every identified pair has no connecting edge or explicit edge removal deletes the created loop.
+
 ## §1. Mathematical Statement
 
 ### 1.1 Scope, source and layer

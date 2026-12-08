@@ -17,15 +17,29 @@ test_tiers:
   mutation: "code/rust/tests/port/reconstruction_certificate.rs"
 ---
 
-# Finite reconstruction certificate soundness
+# DER-9163: Finite reconstruction certificate soundness
+
+- **Statement** Accepted finite reconstruction certificates yield a symmetric nondegenerate rational bilinear form and a linear isometric spanning orbit reproducing every supplied receipt (`certificate_sound`), with shift invariance within the observed window (`accepted_shift_invariant`). The independent symmetry guard rejects nonsymmetric tables that passed naive arithmetic checks (`nonsymmetric_rejected`, `nonsymmetric_negative_control`), while positive `A` and indefinite `I3` are accepted examples (`positive_example_accepted`, `indefinite_example_accepted`).
+
+- **Holds On (Terms)** Registered terms are `S0_lean_core_host` (`OWE-01`) with supplied rational carriers, explicit finite basis/transport/inverse/receipt checks, and exact `BigRational` validation in Rust. `OWE-05` and `IMG-03` stay open; no completeness, uniqueness, rank stabilization, or physical continuation is claimed.
+
+- **Discharges / Extends** Pins finite certificate soundness across both positive-definite and indefinite signatures while verifying symmetry, singularity, and malformed-input rejection in Lean (`ReconstructionCertificate`) and Rust (`reconstruction_certificate.rs`).
+
+- **Counterexamples / Excluded Scope** Nonsymmetric table `[[1, 1, -1], [-1, 1, 1], [-1, -1, 1]]` satisfies naive arithmetic checks yet fails the independent symmetry guard (`nonsymmetric_negative_control`); nonlinear continuation of `A` produces `+2` where linear prediction gives `-2`. Singular metrics, mismatched receipts, and invalid transport are refused.
+
+- **Lean / Rust / Receipt Pointers** [ReconstructionCertificate Lean](../../../fm/lean/Math/WitnessedDifference/ReconstructionCertificate.lean) · [Lean receipt](reconstruction_certificate/evidence/lean.json) · [Validation receipt](reconstruction_certificate/evidence/validation.json) · [Rust certificate oracle](../../../code/rust/reconstruction_certificate.rs) · [Rust certificate tests](../../../code/rust/tests/port/reconstruction_certificate.rs) · [Full derivation](reconstruction_certificate/README.md)
+
+countermodel: The nonsymmetric table `[[1, 1, -1], [-1, 1, 1], [-1, -1, 1]]` passes arithmetic checks without symmetry while being refused by `nonsymmetric_rejected`; outside the observed finite window, a nonlinear continuation of `A` diverges (`+2` vs linear `-2`).
+
+obstructs: Finite arithmetic checks lacking an independent symmetry guard admit nonsymmetric witnesses, and finite-window isometric certificates cannot rule out nonlinear divergences beyond observed steps.
 
 ## §1. Mathematical Statement
 
-[Atlas DER-9163](../../../atlas/atlas_claim_ledger.md#der-9163) → [DAG](../../derivation_dag.json) → [full derivation](reconstruction_certificate/README.md). Accepted finite certificates yield a symmetric nondegenerate rational bilinear form and a linear isometric spanning orbit reproducing every supplied receipt. Shift invariance follows within the observed window. Rational carriers and the interpretation of comparisons remain supplied. OWE-05 and IMG-03 stay open. AuthorityEffect: None.
+Historical `atlas/atlas_claim_ledger.md#der-9163` → [DAG](../../derivation_dag.json) → [full derivation](reconstruction_certificate/README.md). Accepted finite certificates yield a symmetric nondegenerate rational bilinear form and a linear isometric spanning orbit reproducing every supplied receipt. Shift invariance follows within the observed window. Rational carriers and the interpretation of comparisons remain supplied. OWE-05 and IMG-03 stay open. AuthorityEffect: None.
 
 ## §2. Formal Proof Correspondence
 
-The [Lean source](../../../lean4/WitnessedDifference/ReconstructionCertificate.lean) derives its realization from finite symmetry, inverse, transport, basis and receipt checks. Its general nonsymmetric rejection theorem covers every candidate witness. Positive A and indefinite I3 are accepted explicit examples. The [source-bound receipt](reconstruction_certificate/evidence/lean.json) records every named theorem and actual axiom dependencies. No completeness, rank-stabilization, uniqueness, positivity or physical continuation result is asserted here.
+The [Lean source](../../../fm/lean/Math/WitnessedDifference/ReconstructionCertificate.lean) derives its realization from finite symmetry, inverse, transport, basis and receipt checks. Its general nonsymmetric rejection theorem covers every candidate witness. Positive A and indefinite I3 are accepted explicit examples. The [source-bound receipt](reconstruction_certificate/evidence/lean.json) records every named theorem and actual axiom dependencies. No completeness, rank-stabilization, uniqueness, positivity or physical continuation result is asserted here.
 
 ## §3. Computational Complexity / Mechanics
 
