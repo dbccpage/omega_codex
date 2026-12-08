@@ -111,7 +111,7 @@
             "indexed_witness_of_deltaBandCoverCert",
             "globalGapWitness_of_deltaBandLanding"
           ],
-          "role": "Lean proves exact rational radial-phase perturbation stability (||<flatProj v, flatProj v'> - <v, v'>|| <= 6*delta, ||<u, flatProj v>|^2 - |<u, v>|^2| <= 12*delta, 8*delta for delta<=1/8) and lifts any exact-margin flat ray-cover/6-clique exclusion (13*delta<=gammaH, 6*delta<=gammaOrth, 13*delta<=gammaCross) directly into QuantitativeLandingTerms.local_exclusion and original-index witness recovery."
+          "role": "For nearly flat unit vectors the squared-overlap perturbation against a unit vector is at most 12δ, and at most 8δ for δ ≤ 1/8. Given a region certificate with margins γH ≥ 13δ, γOrth ≥ 6δ and γCross ≥ 13δ for 0 < δ < 1/6, a pair in that region yields a witness in the original ordering. Global use also requires a landing proof for every quadruple in the closed band."
         }
       ]
     },
@@ -1521,7 +1521,7 @@
       "claim_ids": [],
       "title": "Give a rational floor for a positive degree-eight integer polynomial on the cube",
       "holds_on": [
-        "Cube dimension 156 and coefficient sum at most 10^9.",
+        "An integer polynomial in 156 real coordinates, total degree at most 8, coefficient absolute sum strictly below 10^9, and strict positivity throughout the closed cube [-1,1]^156.",
         "Use minima of the degree-ten perturbation on a fixed relatively open face and bound an integer determinant.",
         "No genericity, no isolation of critical points and no exact input-chart extension assumed."
       ],
@@ -1552,7 +1552,7 @@
             "q6AlgebraicHeightTerms_of_pos",
             "q6ResidualPoly_heightTerms"
           ],
-          "role": "Lean unconditionally proves Q6AlgebraicHeightTerms F (G_t face-perturbation, interior Fermat critical equations, degree-dropping reduction, determinant height bound, d(10*mu) = 0) and instantiates it on q6ResidualPoly using only [propext, Classical.choice, Quot.sound]."
+          "role": "From those terms, Lean constructs the height witness. The integer determinant gives a nonzero polynomial vanishing at ten times the minimum. Specialization to q6ResidualPoly still takes strict positivity on the cube."
         }
       ]
     },
@@ -1618,9 +1618,10 @@
           "path": "fm/lean/Math/MUB/QuantGapWitness.lean",
           "names": [
             "q6_slack_ineq",
-            "exists_gt_two_eta_of_min_bound"
+            "exists_gt_two_eta_of_min_bound",
+            "q6_global_gap_witness_of_clock"
           ],
-          "role": "Lean proves 181440 * q6Eta^2 < 10^(-12756*q6N) and existence of a > 2*q6Eta entry among the 126 retained probabilities."
+          "role": "For four physical bases, the assembled proof applies the real residual identity and height bound, obtains a retained entry with deviation above twice q6Eta, and returns original indices with deviation above q6Eta."
         },
         {
           "path": "fm/lean/Math/MUB/ConditionalGap.lean",
@@ -1631,7 +1632,7 @@
           "role": "Lean proves the final implication for 126 rational readings with zero Gram defect and a supplied residual lower bound."
         }
       ],
-      "boundary": "A kernel proof for physical bases still requires a real-valued reading and a proof of its residual bound."
+      "boundary": "For actual complex bases the remaining Lean input on this route is ExactTripleClockTerms. Its two fields supply exact-triple clock symmetry and Sun’s single-ray obstruction. The residual identity, height bound and original-order index argument are proved."
     },
     {
       "id": "Q6-WITNESS",
@@ -1664,7 +1665,7 @@
             "q6_global_gap_witness",
             "q6_global_gap_witness_of_clock"
           ],
-          "role": "Lean proves soundness and termination of the original-order 126-entry interval selector and assembles GlobalGapWitness q6Eta directly from ExactTripleClockTerms via q6_global_gap_witness_of_clock (with Q6AlgebraicHeightTerms discharged unconditionally by QuantGapHeightProof)."
+          "role": "Given a retained deviation above twice q6Eta, sound enclosures of width at most q6Eta suffice for the finite selector to return a violating index. The global existence theorem takes both fields of ExactTripleClockTerms and uses positivity to construct the height witness."
         }
       ]
     }

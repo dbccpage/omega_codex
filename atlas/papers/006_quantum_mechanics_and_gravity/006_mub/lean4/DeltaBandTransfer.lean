@@ -6,13 +6,13 @@ import ForcedRay
 # MUB.DeltaBandTransfer (`NEXT-W-1`, `ROUTE-QUANTITATIVE-LANDING`)
 
 Exact rational perturbation stability and `δ`-band local-exclusion bridge for MUB(6),
-synthesizing and proving the sharp radial-phase bounds needed to lift exact-flat
+proving radial-phase bounds that lift exact-flat
 ray-cover / bipartite 6-clique exclusion certificates into
-`GlobalGapWitness.QuantitativeLandingTerms.local_exclusion`:
+`QuantitativeLandingTerms.local_exclusion`:
 
 1. **Exact flat projection** `flatProj` and dephased projection `dephasedFlatProj` for any
    `δ`-nearly-flat vector `v : Fin 6 → ℂ` (`0 ≤ δ < 1/6`, `|‖v r‖² - 1/6| ≤ δ`).
-2. **Sharp `L²` radial deviation bounds (zero square roots)**:
+2. **Squared radial deviation bounds**:
    - `flatProj_l2_sq_le`: `∑ r, ‖v r - flatProj v r‖² ≤ (6 δ)²` for all `0 ≤ δ < 1/6`.
    - `flatProj_l2_sq_le_sharp`: `∑ r, ‖v r - flatProj v r‖² ≤ (4 δ)²` for `0 ≤ δ ≤ 1/8`.
 3. **Exact weighted-sum pairwise inner-product perturbation (zero `δ²` term!)**:

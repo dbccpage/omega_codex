@@ -2093,7 +2093,7 @@ private lemma q6AlgebraicHeightTerms_gen (F : Poly156) (hDeg : F.totalDegree ≤
   exact ⟨minVal, face, charPoly, hMinPos, ⟨hx₀, x₀, rfl⟩, card_faceIdx_le_q6N face,
     hcharPoly_ne, hcharPoly_l1, by rw [← hQ0_aeval, hlim_zero]⟩
 
-/-- **Proved in Lean (`Q6-HEIGHT`)**: unconditionally constructs `Q6AlgebraicHeightTerms F`
+/-- **Proved in Lean (`Q6-HEIGHT`)**: constructs `Q6AlgebraicHeightTerms F`
 for any `F : Poly156` with `F.totalDegree ≤ 8`, `l1Norm F < 10^9`, and strict positivity
 on `Cube156`. Discharges the §3 multivariable perturbation, interior Fermat critical
 equations, degree-dropping reduction, determinant height bound, and `d(10μ) = 0`. -/
@@ -2116,7 +2116,8 @@ theorem q6AlgebraicHeightTerms_of_pos (F : Poly156) (hDeg : F.totalDegree ≤ 8)
     hCharPolyRoot := hRoot
   }⟩
 
-/-- Unconditional §3 algebraic height witness for `q6ResidualPoly`, discharging
+/-- Given strict positivity on the cube, construct the §3 height witness for
+`q6ResidualPoly`, discharging
 `Q6WitnessTerms.heightOf` via `q6ResidualPoly_totalDegree_le` and
 `q6ResidualPoly_l1Norm_lt`. -/
 def q6ResidualPoly_heightTerms

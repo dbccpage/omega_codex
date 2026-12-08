@@ -40,7 +40,7 @@ Bound the landing error and local exclusion margins over every region reached at
 
 Lean types the ambient-unitary quantitative landing obligation and shows on declared Terms that it yields GlobalGapWitness δ (route remains OPEN). `QuantitativeLandingTerms`, `globalGapWitness_of_quantitativeLanding`. [GlobalGapWitness.lean](../../../../fm/lean/Math/MUB/GlobalGapWitness.lean)
 
-Lean proves exact rational radial-phase perturbation stability (||<flatProj v, flatProj v'> - <v, v'>|| <= 6*delta, ||<u, flatProj v>|^2 - |<u, v>|^2| <= 12*delta, 8*delta for delta<=1/8) and lifts any exact-margin flat ray-cover/6-clique exclusion (13*delta<=gammaH, 6*delta<=gammaOrth, 13*delta<=gammaCross) directly into QuantitativeLandingTerms.local_exclusion and original-index witness recovery. `vecInner_flatProj_pair_sub_norm_le`, `vecInner_flatProj_ortho_norm_le`, `normSq_vecInner_flatProj_pair_diff`, `normSq_vecInner_unit_flatProj_diff`, `DeltaBandCoverCert`, `local_exclusion_of_deltaBandCoverCert`, `indexed_witness_of_deltaBandCoverCert`, `globalGapWitness_of_deltaBandLanding`. [DeltaBandTransfer.lean](../../../../fm/lean/Math/MUB/DeltaBandTransfer.lean)
+For nearly flat unit vectors the squared-overlap perturbation against a unit vector is at most 12δ, and at most 8δ for δ ≤ 1/8. Given a region certificate with margins γH ≥ 13δ, γOrth ≥ 6δ and γCross ≥ 13δ for 0 < δ < 1/6, a pair in that region yields a witness in the original ordering. Global use also requires a landing proof for every quadruple in the closed band. `vecInner_flatProj_pair_sub_norm_le`, `vecInner_flatProj_ortho_norm_le`, `normSq_vecInner_flatProj_pair_diff`, `normSq_vecInner_unit_flatProj_diff`, `DeltaBandCoverCert`, `local_exclusion_of_deltaBandCoverCert`, `indexed_witness_of_deltaBandCoverCert`, `globalGapWitness_of_deltaBandLanding`. [DeltaBandTransfer.lean](../../../../fm/lean/Math/MUB/DeltaBandTransfer.lean)
 
 **Evidence** [what_remains.md](docs/what_remains.md) · [QuartetLanding.lean](manuscript/forced-rays/local-replacement/region-pairs/QuartetLanding.lean) · [ForcedRay.lean](manuscript/forced-rays/local-replacement/ForcedRay.lean) · [QuartetLanding.lean](../../../../fm/lean/Math/MUB/QuartetLanding.lean) · [ForcedRay.lean](../../../../fm/lean/Math/MUB/ForcedRay.lean) · [GlobalGapWitness.lean](../../../../fm/lean/Math/MUB/GlobalGapWitness.lean) · [DeltaBandTransfer.lean](../../../../fm/lean/Math/MUB/DeltaBandTransfer.lean)
 
@@ -768,11 +768,11 @@ Give a rational floor for a positive degree-eight integer polynomial on the cube
 
 **Status** `PROVED`.
 
-**Holds On (Terms)** Cube dimension 156 and coefficient sum at most 10^9. · Use minima of the degree-ten perturbation on a fixed relatively open face and bound an integer determinant. · No genericity, no isolation of critical points and no exact input-chart extension assumed.
+**Holds On (Terms)** An integer polynomial in 156 real coordinates, total degree at most 8, coefficient absolute sum strictly below 10^9, and strict positivity throughout the closed cube [-1,1]^156. · Use minima of the degree-ten perturbation on a fixed relatively open face and bound an integer determinant. · No genericity, no isolation of critical points and no exact input-chart extension assumed.
 
 Lean proves Cube156 compactness attainment, the positive-root lower bound, and the height arithmetic bounds, deriving 10*mu >= 10^(-12756*q6N) from Q6AlgebraicHeightTerms. `q6_exists_cube_min`, `poly_pos_root_ge_inv_l1Norm`, `q6_entry_height_lt`, `q6_det_height_le`, `Q6AlgebraicHeightTerms`, `ten_mu_ge_pow10`. [QuantGapHeight.lean](../../../../fm/lean/Math/MUB/QuantGapHeight.lean)
 
-Lean unconditionally proves Q6AlgebraicHeightTerms F (G_t face-perturbation, interior Fermat critical equations, degree-dropping reduction, determinant height bound, d(10*mu) = 0) and instantiates it on q6ResidualPoly using only [propext, Classical.choice, Quot.sound]. `q6AlgebraicHeightTerms_of_pos`, `q6ResidualPoly_heightTerms`. [QuantGapHeightProof.lean](../../../../fm/lean/Math/MUB/QuantGapHeightProof.lean)
+From those terms, Lean constructs the height witness. The integer determinant gives a nonzero polynomial vanishing at ten times the minimum. Specialization to q6ResidualPoly still takes strict positivity on the cube. `q6AlgebraicHeightTerms_of_pos`, `q6ResidualPoly_heightTerms`. [QuantGapHeightProof.lean](../../../../fm/lean/Math/MUB/QuantGapHeightProof.lean)
 
 **Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md) · [QuantGapHeight.lean](../../../../fm/lean/Math/MUB/QuantGapHeight.lean) · [QuantGapHeightProof.lean](../../../../fm/lean/Math/MUB/QuantGapHeightProof.lean)
 
@@ -800,9 +800,9 @@ Prove a strict uniform rational deviation bound using exact triples and a positi
 
 **Dependencies** All listed terms. [Q6-REDUCE](#q6-reduce), [Q6-TRIPLES](#q6-triples), [Q6-HEIGHT](#q6-height)
 
-A kernel proof for physical bases still requires a real-valued reading and a proof of its residual bound.
+For actual complex bases the remaining Lean input on this route is ExactTripleClockTerms. Its two fields supply exact-triple clock symmetry and Sun’s single-ray obstruction. The residual identity, height bound and original-order index argument are proved.
 
-Lean proves 181440 * q6Eta^2 < 10^(-12756*q6N) and existence of a > 2*q6Eta entry among the 126 retained probabilities. `q6_slack_ineq`, `exists_gt_two_eta_of_min_bound`. [QuantGapWitness.lean](../../../../fm/lean/Math/MUB/QuantGapWitness.lean)
+For four physical bases, the assembled proof applies the real residual identity and height bound, obtains a retained entry with deviation above twice q6Eta, and returns original indices with deviation above q6Eta. `q6_slack_ineq`, `exists_gt_two_eta_of_min_bound`, `q6_global_gap_witness_of_clock`. [QuantGapWitness.lean](../../../../fm/lean/Math/MUB/QuantGapWitness.lean)
 
 Lean proves the final implication for 126 rational readings with zero Gram defect and a supplied residual lower bound. `exists_dev_gt_two_eta`, `conditional_gap`. [ConditionalGap.lean](../../../../fm/lean/Math/MUB/ConditionalGap.lean)
 
@@ -818,7 +818,7 @@ Return a violating tuple in the original measurement ordering
 
 **Dependencies** All listed terms. [Q6-BOUND](#q6-bound)
 
-Lean proves soundness and termination of the original-order 126-entry interval selector and assembles GlobalGapWitness q6Eta directly from ExactTripleClockTerms via q6_global_gap_witness_of_clock (with Q6AlgebraicHeightTerms discharged unconditionally by QuantGapHeightProof). `selectWitnessIndex`, `selectWitnessIndex_some`, `selectWitnessIndex_sound`, `Q6WitnessTerms`, `q6_global_gap_witness`, `q6_global_gap_witness_of_clock`. [QuantGapWitness.lean](../../../../fm/lean/Math/MUB/QuantGapWitness.lean)
+Given a retained deviation above twice q6Eta, sound enclosures of width at most q6Eta suffice for the finite selector to return a violating index. The global existence theorem takes both fields of ExactTripleClockTerms and uses positivity to construct the height witness. `selectWitnessIndex`, `selectWitnessIndex_some`, `selectWitnessIndex_sound`, `Q6WitnessTerms`, `q6_global_gap_witness`, `q6_global_gap_witness_of_clock`. [QuantGapWitness.lean](../../../../fm/lean/Math/MUB/QuantGapWitness.lean)
 
 **Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md) · [QuantGapWitness.lean](../../../../fm/lean/Math/MUB/QuantGapWitness.lean) · [QuantGapHeightProof.lean](../../../../fm/lean/Math/MUB/QuantGapHeightProof.lean)
 
