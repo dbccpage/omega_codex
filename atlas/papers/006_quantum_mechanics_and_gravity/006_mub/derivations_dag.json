@@ -1596,7 +1596,7 @@
             "diag_sq_eq_five_of_quad_matrix",
             "cubic_trace_gap_identity"
           ],
-          "role": "Lean proves C0 orthogonality of traceless diagonal subspaces, row-norm 5 for any unbiased quadratic solution, and the exact cubic gap 120 - sum lambda_i^3 = sum (5 - lambda_i)(lambda_i + 1)^2 >= 0; abstract D_0,D_1,D_2 in X^perp countermodels block projection-only closure, leaving torus feasibility (|z|=|A^* z|=|B^* z|=1) open without classification."
+          "role": "Lean establishes C0 orthogonality of traceless diagonal subspaces, row-norm 5 for any unbiased quadratic solution, and the exact cubic gap 120 - sum lambda_i^3 = sum (5 - lambda_i)(lambda_i + 1)^2 >= 0; abstract D_0,D_1,D_2 in X^perp countermodels block projection-only closure, leaving torus feasibility (|z|=|A^* z|=|B^* z|=1) open without classification."
         }
       ],
       "boundary": "The proposed C2 row-quotient dichotomy fails even for the dephased order-six Fourier matrix (rows 0 and 3 give three copies each of +1 and -1). Additionally, pure C0/C1 projection-composition and quadratic/cubic matrix identities on X = 6vv^* - I_6 admit exact countermodels via orthogonal 5D subspaces D_0,D_1,D_2 in (6P - I_6)^perp, and full MASA + Bargmann 3-cycle data reduce faithfully to torus feasibility |z| = |A^* z| = |B^* z| = 1."
@@ -1675,11 +1675,13 @@
             "selectWitnessIndex",
             "selectWitnessIndex_some",
             "selectWitnessIndex_sound",
+            "exists_gt_two_eta_of_heightTerms",
+            "q6_global_gap_witness_of_heightTerms",
             "Q6WitnessTerms",
             "q6_global_gap_witness",
             "q6_global_gap_witness_of_clock"
           ],
-          "role": "Given a retained deviation above twice q6Eta, sound enclosures of width at most q6Eta suffice for the finite selector to return a violating index. The global existence theorem takes both fields of ExactTripleClockTerms and uses positivity to construct the height witness."
+          "role": "Given a retained deviation above twice q6Eta, sound enclosures of width at most q6Eta/2 suffice for the finite selector to return a violating index. Shared heightTerms helpers feed both ExactTripleClockTerms and quadratic-matrix bridges without duplicating witness assembly."
         },
         {
           "path": "fm/lean/Math/MUB/OneRayQuadBridge.lean",
@@ -1687,9 +1689,11 @@
             "IsUnbiasedQuadMatrix",
             "isUnbiasedQuadMatrix_iff_common_ray",
             "q6ResidualPoly_pos_of_no_quad_matrix",
-            "q6_global_gap_witness_of_no_quad_matrix"
+            "exists_gt_two_eta_of_no_quad_matrix",
+            "q6_global_gap_witness_of_no_quad_matrix",
+            "q6_select_witness_of_no_quad_matrix"
           ],
-          "role": "Lean proves the exact equivalence between IsUnbiasedQuadMatrix ![1,A,B] X and a common unbiased unit vector, and composes ¬∃X IsUnbiasedQuadMatrix directly through QuantGapHeightProof to GlobalGapWitness q6Eta independently of ExactTripleClockTerms."
+          "role": "Lean establishes the exact equivalence between IsUnbiasedQuadMatrix ![1,A,B] X and a common unbiased unit vector, and composes ¬∃X IsUnbiasedQuadMatrix directly through QuantGapHeightProof and finite selectWitnessIndex to GlobalGapWitness q6Eta without an ExactTripleClockTerms hypothesis."
         }
       ]
     }

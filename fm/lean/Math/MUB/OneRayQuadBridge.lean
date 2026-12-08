@@ -3,17 +3,20 @@ import QuantGapHeightProof
 import QuantGapWitness
 
 /-!
-# MUB.OneRayQuadBridge
+# MUB.OneRayQuadBridge (`Q6-SYMMETRY`, `Q6-WITNESS`)
 
-Scratch verification module proving:
+Establishes:
 1. The exact one-ray matrix equivalence (`isUnbiasedQuadMatrix_iff_common_ray`):
    a Hermitian `6 × 6` matrix `X` with `tr X = 0`, `X^2 = 4X + 5I`, and zero diagonal in three
    orthonormal bases `![1, A, B]` exists iff there is a unit vector `v ∈ ℂ⁶` unbiased to `![1, A, B]`.
    (Elementary proof via `P = (X + 1)/6`, `v_i = √6 P_{i,0}`, `tr((P - vv^*)ᴴ (P - vv^*)) = 0`.)
-2. `q6ResidualPoly_pos_of_no_quad_matrix` and `q6_global_gap_witness_of_no_quad_matrix`:
-   short composition from `¬ ∃ X, IsUnbiasedQuadMatrix ![1, A, B] X` to `GlobalGapWitness q6Eta`
-   without importing `ExactTripleClockTerms` or `QuantGapTriples`.
-3. Supporting proved `C⁰` / `C¹` structural lemmas (`mub_diag_orthogonality`,
+2. `q6ResidualPoly_pos_of_no_quad_matrix`, `exists_gt_two_eta_of_no_quad_matrix`,
+   `q6_global_gap_witness_of_no_quad_matrix`, and `q6_select_witness_of_no_quad_matrix`:
+   composition from `¬ ∃ X, IsUnbiasedQuadMatrix ![1, A, B] X` to `GlobalGapWitness q6Eta`
+   and finite original-order interval selection (`selectWitnessIndex`) without taking
+   `ExactTripleClockTerms` as a hypothesis (`QuantGapWitness` transitively imports `QuantGapTriples`
+   for `q6Eta`, `selectWitnessIndex`, and `exists_gt_two_eta_of_heightTerms`).
+3. Supporting `C⁰` / `C¹` structural lemmas (`mub_diag_orthogonality`,
    `diag_sq_eq_five_of_quad_matrix`, `cubic_trace_gap_identity`).
 
 All theorems use only standard Lean axioms (`propext`, `Classical.choice`, `Quot.sound`).
@@ -43,6 +46,22 @@ private lemma c_mul_star_eq_normSq (z : ℂ) : z * star z = (Complex.normSq z : 
 private lemma c_star_mul_eq_normSq (z : ℂ) : star z * z = (Complex.normSq z : ℂ) := by
   rw [mul_comm]
   exact c_mul_star_eq_normSq z
+
+private lemma sum_mul_star_eq_one {v : Coord → ℂ} (hv1 : ∑ i : Coord, Complex.normSq (v i) = 1) :
+    ∑ i : Coord, v i * star (v i) = 1 := by
+  have hC : ∑ i : Coord, (Complex.normSq (v i) : ℂ) = 1 := by exact_mod_cast hv1
+  calc
+    ∑ i : Coord, v i * star (v i)
+        = ∑ i : Coord, (Complex.normSq (v i) : ℂ) :=
+          Finset.sum_congr rfl fun i _ => c_mul_star_eq_normSq (v i)
+    _ = 1 := hC
+
+private lemma star_entry_eq_transpose {P : CMatrix} (hP : P.conjTranspose = P) (i j : Coord) :
+    star (P i j) = P j i := by
+  have hij := congrArg (fun M : CMatrix => M i j) hP
+  rw [Matrix.conjTranspose_apply] at hij
+  have := congrArg star hij
+  simpa using this.symm
 
 private lemma rankOneMat_conjTranspose (v : Coord → ℂ) :
     (rankOneMat v).conjTranspose = rankOneMat v := by
@@ -82,13 +101,7 @@ private lemma common_ray_to_quad_matrix {A B : CMatrix}
     ∃ X : CMatrix, IsUnbiasedQuadMatrix ![1, A, B] X := by
   let P := rankOneMat v
   let X : CMatrix := (6 : ℂ) • P - 1
-  have hv_sum1 : ∑ i : Coord, v i * star (v i) = 1 := by
-    have hC : ∑ i : Coord, (Complex.normSq (v i) : ℂ) = 1 := by exact_mod_cast hv1
-    calc
-      ∑ i : Coord, v i * star (v i)
-          = ∑ i : Coord, (Complex.normSq (v i) : ℂ) :=
-            Finset.sum_congr rfl fun i _ => c_mul_star_eq_normSq (v i)
-      _ = 1 := hC
+  have hv_sum1 : ∑ i : Coord, v i * star (v i) = 1 := sum_mul_star_eq_one hv1
   have hP_sq : P * P = P := by
     ext i j
     simp only [P, Matrix.mul_apply, rankOneMat]
@@ -233,12 +246,7 @@ private lemma quad_matrix_to_common_ray {A B : CMatrix}
         ∑ i : Coord, star (P i 0) * P i 0
             = ∑ i : Coord, P 0 i * P i 0 := by
               refine Finset.sum_congr rfl fun i _ => ?_
-              have hij := congrArg (fun M : CMatrix => M i 0) hP_herm
-              rw [Matrix.conjTranspose_apply] at hij
-              have hij' : star (P i 0) = P 0 i := by
-                have := congrArg star hij
-                simpa using this.symm
-              rw [hij']
+              rw [star_entry_eq_transpose hP_herm i 0]
         _ = P 0 0 := h
         _ = (6 : ℂ)⁻¹ := hP_0 0
     have hC : ∑ i : Coord, (Complex.normSq (v i) : ℂ) = 1 := by
@@ -262,12 +270,6 @@ private lemma quad_matrix_to_common_ray {A B : CMatrix}
     have h3 : (P * P * P) 0 0 = (6 : ℂ)⁻¹ := by
       rw [hP_sq, hP_sq]
       exact hP_0 0
-    have hstar : ∀ i : Coord, star (P i 0) = P 0 i := by
-      intro i
-      have hij := congrArg (fun M : CMatrix => M i 0) hP_herm
-      rw [Matrix.conjTranspose_apply] at hij
-      have := congrArg star hij
-      simpa using this.symm
     calc
       ∑ i : Coord, ∑ j : Coord, P i j * (v j * star (v i))
           = (6 : ℂ) * ∑ i : Coord, ∑ j : Coord, P 0 i * (P i j * P j 0) := by
@@ -277,7 +279,7 @@ private lemma quad_matrix_to_common_ray {A B : CMatrix}
             refine Finset.sum_congr rfl fun j _ => ?_
             have hstep : P i j * (v j * star (v i)) = ((c : ℂ) * (c : ℂ)) * (P 0 i * (P i j * P j 0)) := by
               simp only [v, star_mul, Complex.star_def, Complex.conj_ofReal]
-              have hs := hstar i
+              have hs := star_entry_eq_transpose hP_herm i 0
               rw [Complex.star_def] at hs
               rw [hs]
               ring
@@ -307,12 +309,7 @@ private lemma quad_matrix_to_common_ray {A B : CMatrix}
       rw [hQt, hQ_herm]
       have hQQ : (Q * Q).trace = 0 := by
         have hvv_tr : (rankOneMat v * rankOneMat v).trace = 1 := by
-          have hv_tr1 : ∑ k : Coord, v k * star (v k) = 1 := by
-            have hC1 : ∑ k : Coord, (Complex.normSq (v k) : ℂ) = 1 := by exact_mod_cast hv_col
-            calc
-              ∑ k : Coord, v k * star (v k) = ∑ k : Coord, (Complex.normSq (v k) : ℂ) :=
-                Finset.sum_congr rfl fun k _ => c_mul_star_eq_normSq _
-              _ = 1 := hC1
+          have hv_tr1 : ∑ k : Coord, v k * star (v k) = 1 := sum_mul_star_eq_one hv_col
           calc
             (rankOneMat v * rankOneMat v).trace
                 = ∑ i : Coord, ∑ k : Coord, (v i * star (v k)) * (v k * star (v i)) := by
@@ -399,63 +396,39 @@ theorem q6ResidualPoly_pos_of_no_quad_matrix
       hMUB.1 2
     exact hNoX _ _ hMUB ((isUnbiasedQuadMatrix_iff_common_ray hA hB).mpr ⟨_, hv1, hvI, hvA, hvB⟩)
 
-/-- Short Lean composition from `NoUnbiasedQuadMatrix` (independently of `ExactTripleClockTerms`)
+/-- Extract a retained probability deviating by more than `2 * q6Eta` from `NoUnbiasedQuadMatrix`,
+independently of `ExactTripleClockTerms` hypotheses. -/
+theorem exists_gt_two_eta_of_no_quad_matrix
+    (hNoX : ∀ A B : CMatrix, MatrixMUBFamily ![1, A, B] → ¬ ∃ X : CMatrix, IsUnbiasedQuadMatrix ![1, A, B] X)
+    {B : Fin 4 → CMatrix} (hU : ∀ a : Fin 4, (B a).conjTranspose * B a = 1) :
+    ∃ k : Fin 126, |origProb B (tupleAt k) - (1 : ℝ) / 6| > 2 * (q6Eta : ℝ) :=
+  exists_gt_two_eta_of_heightTerms
+    (q6ResidualPoly_heightTerms (q6ResidualPoly_pos_of_no_quad_matrix hNoX)) hU
+
+/-- Short Lean composition from `NoUnbiasedQuadMatrix` (without `ExactTripleClockTerms` hypotheses)
 to `GlobalGapWitness q6Eta`, preserving original basis and column indices. -/
 theorem q6_global_gap_witness_of_no_quad_matrix
     (hNoX : ∀ A B : CMatrix, MatrixMUBFamily ![1, A, B] → ¬ ∃ X : CMatrix, IsUnbiasedQuadMatrix ![1, A, B] X) :
-    GlobalGapWitness q6Eta := by
-  have hPos : ∀ x : Cube156, 0 < evalReal q6ResidualPoly (fun i => (x i).val) :=
-    q6ResidualPoly_pos_of_no_quad_matrix hNoX
-  let hH : Q6AlgebraicHeightTerms q6ResidualPoly := q6ResidualPoly_heightTerms hPos
-  have hMinBound : (10 : ℝ) ^ (-(12756 * (q6N : ℤ))) ≤ 10 * hH.minVal :=
-    ten_mu_ge_pow10 q6ResidualPoly hH
-  refine ⟨q6Eta_pos, fun B hU => ?_⟩
-  have hB0_comm : B 0 * (B 0).conjTranspose = 1 := mul_eq_one_comm.mp (hU 0)
-  have hU0_left : ((B 0).conjTranspose).conjTranspose * (B 0).conjTranspose = 1 := by
-    rw [Matrix.conjTranspose_conjTranspose]
-    exact hB0_comm
-  let A : CMatrix := (B 0).conjTranspose * B 1
-  let B₂ : CMatrix := (B 0).conjTranspose * B 2
-  let v : Coord → ℂ := fun i => ((B 0).conjTranspose * B 3) i 0
-  have hA : A.conjTranspose * A = 1 := by
-    dsimp [A]
-    rw [Matrix.conjTranspose_mul, Matrix.mul_assoc,
-      ← Matrix.mul_assoc ((B 0).conjTranspose).conjTranspose (B 0).conjTranspose (B 1),
-      hU0_left, Matrix.one_mul, hU 1]
-  have hB₂ : B₂.conjTranspose * B₂ = 1 := by
-    dsimp [B₂]
-    rw [Matrix.conjTranspose_mul, Matrix.mul_assoc,
-      ← Matrix.mul_assoc ((B 0).conjTranspose).conjTranspose (B 0).conjTranspose (B 2),
-      hU0_left, Matrix.one_mul, hU 2]
-  have hB₃ : ((B 0).conjTranspose * B 3).conjTranspose * ((B 0).conjTranspose * B 3) = 1 := by
-    rw [Matrix.conjTranspose_mul, Matrix.mul_assoc,
-      ← Matrix.mul_assoc ((B 0).conjTranspose).conjTranspose (B 0).conjTranspose (B 3),
-      hU0_left, Matrix.one_mul, hU 3]
-  have hv_norm : ∑ i : Coord, Complex.normSq (v i) = 1 := by
-    have h00 : ∑ i : Coord, star (v i) * v i = 1 := by
-      have h := congrArg (fun M : CMatrix => M 0 0) hB₃
-      rw [Matrix.mul_apply] at h
-      simpa only [Matrix.conjTranspose_apply, v, Matrix.one_apply_eq] using h
-    apply Complex.ofReal_injective
-    push_cast
-    calc
-      ∑ i : Coord, (Complex.normSq (v i) : ℂ)
-          = ∑ i : Coord, star (v i) * v i :=
-            Finset.sum_congr rfl fun i _ => (c_star_mul_eq_normSq (v i)).symm
-      _ = 1 := h00
-  let x : Cube156 := fun k => ⟨encodeTriple A B₂ v k, encodeTriple_mem_cube hA hB₂ hv_norm k⟩
-  have hx_min : hH.minVal ≤ evalReal q6ResidualPoly (encodeTriple A B₂ v) := hH.hMinIsInf.1 x
-  have hEval := evalReal_q6ResidualPoly_eq_input B hU
-  dsimp only at hEval
-  have hSumMin : (10 : ℝ) ^ (-(12756 * (q6N : ℤ))) ≤
-      10 * ∑ k : Fin 126, (6 * origProb B (tupleAt k) - 1) ^ 2 := by
-    rw [← hEval]
-    linarith
-  obtain ⟨k, hk⟩ := exists_gt_two_eta_of_min_bound hU hSumMin
-  have hetaPos : (0 : ℝ) < (q6Eta : ℝ) := Rat.cast_pos.mpr q6Eta_pos
-  refine ⟨(tupleAt k).1, (tupleAt k).2.1, tupleAt_lt k, (tupleAt k).2.2.1, (tupleAt k).2.2.2, ?_⟩
-  change |origProb B (tupleAt k) - (1 : ℝ) / 6| > (q6Eta : ℝ)
-  linarith
+    GlobalGapWitness q6Eta :=
+  q6_global_gap_witness_of_heightTerms
+    (q6ResidualPoly_heightTerms (q6ResidualPoly_pos_of_no_quad_matrix hNoX))
+
+/-- End-to-end original-order finite selector composition (`selectWitnessIndex`,
+`selectWitnessIndex_some`, `selectWitnessIndex_sound`) from `NoUnbiasedQuadMatrix`. -/
+theorem q6_select_witness_of_no_quad_matrix
+    (hNoX : ∀ A B : CMatrix, MatrixMUBFamily ![1, A, B] → ¬ ∃ X : CMatrix, IsUnbiasedQuadMatrix ![1, A, B] X)
+    {B : Fin 4 → CMatrix} (hU : ∀ a : Fin 4, (B a).conjTranspose * B a = 1)
+    (iv : Fin 126 → RatInterval)
+    (hmem : ∀ k : Fin 126, (iv k).mem (origProb B (tupleAt k)))
+    (hwidth : ∀ k : Fin 126, (iv k).hi - (iv k).lo ≤ q6Eta / 2) :
+    ∃ k : Fin 126,
+      selectWitnessIndex iv q6Eta = some k ∧
+        (tupleAt k).1 < (tupleAt k).2.1 ∧
+        |origProb B (tupleAt k) - (1 : ℝ) / 6| > (q6Eta : ℝ) := by
+  have hex := exists_gt_two_eta_of_no_quad_matrix hNoX hU
+  obtain ⟨k, hfind⟩ := selectWitnessIndex_some hex iv hmem hwidth
+  have hsound := selectWitnessIndex_sound iv hfind (hmem k)
+  exact ⟨k, hfind, hsound.1, hsound.2⟩
 
 -- ============================================================================
 -- Verified C⁰ and C¹ Structural Lemmas
