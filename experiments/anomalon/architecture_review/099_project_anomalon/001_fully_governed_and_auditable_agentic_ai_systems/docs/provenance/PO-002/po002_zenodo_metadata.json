@@ -1,0 +1,35 @@
+{
+  "title": "PO-002: Projection Residuals and Compositional Assurance for AI Governance",
+  "description": "Unified research monograph combining foundational finite-graph dashboard blindness theorems with multi-agent compositional assurance. Part I establishes vector edge receipts and incident tally bounds under factorizing dashboard retractions. Part II establishes evaluated path kernels, gluing defect trichotomy, carrier collision quotient obstructions, finite-sample concentration bounds, AgentDojo paired trace benchmarks, and complete Lean 4 formalization.",
+  "creators": [
+    {
+      "name": "Carroll, Jeremy H.",
+      "affiliation": "CODA Research Consortium"
+    },
+    {
+      "name": "CODA Research Consortium",
+      "affiliation": "CODA Project"
+    }
+  ],
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "keywords": [
+    "AI Governance",
+    "Projection Obstruction",
+    "Compositional Assurance",
+    "Multi-Agent Systems",
+    "Evaluated Path Kernels",
+    "Dashboard Blindness",
+    "Uncertainty Quantification",
+    "Lean 4",
+    "AgentDojo"
+  ],
+  "related_identifiers": [
+    {
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

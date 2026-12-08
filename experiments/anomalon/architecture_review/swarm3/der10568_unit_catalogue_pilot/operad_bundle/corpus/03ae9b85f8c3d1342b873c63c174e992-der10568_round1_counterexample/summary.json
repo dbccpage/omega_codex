@@ -1,0 +1,75 @@
+{
+  "authority_effect": "None",
+  "retained_context": {
+    "executor": "native_host_pilot",
+    "objective": "DER-10568 (M17) pilot: verify derivation_unit_catalogue.json rows, SHA-256, CW node bands, and transitive Lean 4.33.0 axiom purity without Classical.choice.",
+    "observations": [
+      {
+        "action_id": "p2-r1-0",
+        "artifacts": {
+          "source_file_ids": [
+            "file-Cj4uJzue5PokMqHWMWXNYf",
+            "file-RuFRCgPM5xSJwqBmrAAsDw",
+            "file-B3wNimjBXcmFAao6t4ADjZ"
+          ]
+        },
+        "blocked": false,
+        "check": null,
+        "content": "Proposed M17 claims from catalogue header prose and DER-10538 ledger totals.",
+        "findings": [
+          "Proposed assuming catalogue sum(members) == 27109 (DER-10538), members == 1 iff unit_kind == standalone, and nonzero graph_links."
+        ],
+        "intelligence": null,
+        "metadata": {
+          "role_id": "begemot"
+        },
+        "summary": "Proposed header-prose assumptions for DER-10568.",
+        "worker": "begemot"
+      },
+      {
+        "action_id": "p2-r1-1",
+        "artifacts": {
+          "audited_fixture": "dag/derivations/cw_migration/source/derivation_unit_catalogue.json"
+        },
+        "blocked": false,
+        "check": null,
+        "content": "Row-level audit critique against copied derivation_unit_catalogue.json fixture.",
+        "findings": [
+          "Header claim unverified against host fixture: catalogue member sum is 27073 (36 below 27109), 259 source_group rows have members==1, and all 8526 graph_links==0."
+        ],
+        "intelligence": null,
+        "metadata": {
+          "role_id": "koroviev"
+        },
+        "summary": "Flagged 36-member snapshot gap, 259 single-member source_group rows, and zero graph_links.",
+        "worker": "koroviev"
+      },
+      {
+        "action_id": "p2-r1-2",
+        "artifacts": {
+          "rust_probe": "catalogue_probe -- round1-naive"
+        },
+        "blocked": false,
+        "check": {
+          "exit_status": 1
+        },
+        "content": "COUNTEREXAMPLE_REPRODUCED: sha256=d383e851190f groups=8526 members=27073 defects=NAIVE_LEDGER_ROW_COUNT_MATCH=(sum(members) == 27073, gap == 36); NAIVE_MEMBERS_ONE_IFF_STANDALONE=(259 source_group rows have members == 1 (144 same_id + 115 clause_id)); NAIVE_GRAPH_LINKS_POPULATED=(0 / 8526 rows have graph_links > 0)",
+        "findings": [
+          "COUNTEREXAMPLE_REPRODUCED: sha256=d383e851190f groups=8526 members=27073 defects=NAIVE_LEDGER_ROW_COUNT_MATCH=(sum(members) == 27073, gap == 36); NAIVE_MEMBERS_ONE_IFF_STANDALONE=(259 source_group rows have members == 1 (144 same_id + 115 clause_id)); NAIVE_GRAPH_LINKS_POPULATED=(0 / 8526 rows have graph_links > 0)"
+        ],
+        "intelligence": null,
+        "metadata": {
+          "failure_code": "COUNTEREXAMPLE_REPRODUCED",
+          "native_gate_summary": {
+            "all_pass": false
+          },
+          "role_id": "host_acceptance"
+        },
+        "summary": "Host Rust probe exited non-zero, reproducing all three naive header-assumption counterexamples.",
+        "worker": "host_acceptance"
+      }
+    ],
+    "run_id": "03ae9b85f8c3d1342b873c63c174e992"
+  },
+  "schema_version": "omega.woland.retained-context.pilot.v1"
+}

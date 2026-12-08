@@ -1,0 +1,132 @@
+{
+  "all_retrieved_file_ids": [
+    "file-RHFLrHkqwnBme9u3bw6CbQ",
+    "file-RoUFBiNEJGXvXMzkcgJfHC",
+    "file-FFUV7XgKxaFNxLFyQBJpUb",
+    "file-AAJPihQZRqEV2bbhxLT2sn",
+    "file-Yac9JAj13EBdFA4k1uohe1",
+    "file-TxfQu4fvqzMhg3XY4ZN5px",
+    "file-AzrGvkGiXC3KAinQoRB5g5",
+    "file-EQuUBvRDaMa9bFfxNt2u4j",
+    "file-5BsFixtnAKXSgPJkhsgtiP",
+    "file-V47LH1C34ns7ZizLmtKP5g",
+    "file-KsXjiqQNq2tQKSmxgifyCL",
+    "file-RuFRCgPM5xSJwqBmrAAsDw",
+    "file-MDReGrbdSFg7eHnTt9GMkf",
+    "file-4XCkZQiuBLmGcETyAujvGn",
+    "file-SFPAk6BNFnrxdnMsMVgSvc",
+    "file-RTMAbM4HSEG9J7s2adTQqM",
+    "file-FezSubmTtNmsvEmHE92Y3U",
+    "file-YBCECJc3nsy7ibTGkiYrnm",
+    "file-2gs28b1Pzs31WKhzT1DHkS",
+    "file-U8MQr49fzpGUTajUcatp53",
+    "file-B6smuH8rXzhsrq6LdefWex",
+    "file-N71bVfsRJedytZ4ozN92qB",
+    "file-NfNRJfmULz2VbyEASqRLk2",
+    "file-7aBmPViootgzWJKyXrWDeo",
+    "file-6suBiAAZ6NoQg62u6HLjJp",
+    "file-YMAHz1grMPh3yGw58Gy4Yr",
+    "file-LAk8bWEQAKT7GMNu8epwnX",
+    "file-PAA2iquuaQrdj3z5xsJXiP",
+    "file-5LXjSBktrPW3LSNMerdBp3",
+    "file-AThG2MpDGYjMcSKtqcJF5Z",
+    "file-UTYoo4ovnZF8xz8sei2rRU",
+    "file-TWtGnHp9z479uiCp1e3am7",
+    "file-A1zmH7pRHZKMah4ZBp9CPd",
+    "file-2iifjJBtZp7Tn6JzhT9qGY",
+    "file-NYc6ZxKBSDg9c3miChfK4B",
+    "file-JiJwgjvjbwLzwMQHK1zCi3",
+    "file-WAZi4FhpUv7g3MvZ2bCopv",
+    "file-8CZsRo3axZfBE3DPB9ZRCa",
+    "file-JcfnP7kErEwFudEi64m2ZQ",
+    "file-SxpJwdmcW1FNBpZdK8bhoq",
+    "file-UqjTkud5aJc8mMc3uV1zjE",
+    "file-B7MCkKjkoF6Nu9DiEWuiRh",
+    "file-J9CpPoXDbNdy4UKcMAymCc"
+  ],
+  "astra_response_id": "resp_0abd5238037525eb006aff698abd9487d29ab31f98ec8d795b",
+  "authority_effect": "None",
+  "bundle_digest": "352ba042a41d10c24a10d024fb61188d0e1c7444c304ae569678beb5ff887df2",
+  "companion_nodes": [
+    "tfq_2513",
+    "tfq_2509",
+    "tfq_2510",
+    "tfq_2506",
+    "tfq_2507",
+    "tfq_2508",
+    "tfq_2504",
+    "tfq_2515"
+  ],
+  "operad_id": "cech-vanishing-not-global-section",
+  "promoted_sources": [
+    {
+      "corpus": "ana_library",
+      "disposition": "CONTEXT_ANCHOR",
+      "file_id": "file-AAJPihQZRqEV2bbhxLT2sn",
+      "filename": "LIB-001030_1111________________.md",
+      "sha256": "175dda74190f5236a052ba5820bf58da9630016a3477aea052026ec5deb6b545",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49"
+    },
+    {
+      "corpus": "omega_codex",
+      "disposition": "PROMOTE_TO_SLICE",
+      "file_id": "file-Yac9JAj13EBdFA4k1uohe1",
+      "filename": "omega_codex__dag__derivations__36_foc035_observer_presheaf__tfq_2520_ops_lean_gap.md",
+      "sha256": "b9fca224c2fdeb193045501173a7b6ad0c5d85ab104d3369c4f93b57a554297b",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49"
+    },
+    {
+      "corpus": "tfqm",
+      "disposition": "PROMOTE_TO_SLICE",
+      "file_id": "file-4XCkZQiuBLmGcETyAujvGn",
+      "filename": "tfqm__dag__derivations__35_foc035_observer_presheaf__tfq_2508_ops_nge_not_contextuality.md",
+      "sha256": "19f384fd8a77b4800e9cf2cffed332a73b5d1440f829ced505c67da2f9131978",
+      "store_id": "vs_6aff20e304608191aae6483eab1d590b"
+    },
+    {
+      "corpus": "omega_codex",
+      "disposition": "PROMOTE_TO_SLICE",
+      "file_id": "file-U8MQr49fzpGUTajUcatp53",
+      "filename": "omega_codex__dag__derivations__36_foc035_observer_presheaf__tfq_2510_ops_zero_cocycle_blind.md",
+      "sha256": "7ae703b3c78ff85b8ec2ee8f7b2e1b20381c2ae3eed6030e5866a1febd9f04f4",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49"
+    },
+    {
+      "corpus": "tfqm",
+      "disposition": "PROMOTE_TO_SLICE",
+      "file_id": "file-7aBmPViootgzWJKyXrWDeo",
+      "filename": "tfqm__dag__derivations__35_foc035_observer_presheaf__tfq_2513_ops_z2_witness_false_negatives.md",
+      "sha256": "9a65df05ba455b85a83377cb49e4107dd09d4551271d7863639798f5676d5dc3",
+      "store_id": "vs_6aff20e304608191aae6483eab1d590b"
+    },
+    {
+      "corpus": "omega_codex",
+      "disposition": "PROMOTE_TO_SLICE",
+      "file_id": "file-6suBiAAZ6NoQg62u6HLjJp",
+      "filename": "omega_codex__dag__derivations__36_foc035_observer_presheaf__tfq_2513_ops_z2_witness_false_negatives.md",
+      "sha256": "9a65df05ba455b85a83377cb49e4107dd09d4551271d7863639798f5676d5dc3",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49"
+    },
+    {
+      "corpus": "ana_library",
+      "disposition": "PROMOTE_TO_SLICE_AND_AUDIT_SUBSCRIPT",
+      "file_id": "file-NYc6ZxKBSDg9c3miChfK4B",
+      "filename": "LIB-001079_1701________________.md",
+      "sha256": "3640824b158429e40c2a634e544b84063f9955f1015ac4b89efded99df0d3e79",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49"
+    },
+    {
+      "corpus": "ana_library",
+      "disposition": "PROMOTE_TO_SLICE_AND_AUDIT_SUBSCRIPT",
+      "file_id": "file-J9CpPoXDbNdy4UKcMAymCc",
+      "filename": "LIB-001097_1807________________.md",
+      "sha256": "cb939ca2baf271eb221c7a1330c84114f88a68ee1ddbd15a4a57b38b34507287",
+      "store_id": "vs_6afe8c5b70008191b26eb42c46186f49"
+    }
+  ],
+  "retrieval_manifest_sha256": "b3a0d2605b5c9fae5ed1e9c88524025c3e27a35c8e48f8742d3a7cff4f382212",
+  "schema_version": "omega.tfq2520.retrieval-provenance.v1",
+  "skill_id": "woland-cech-vanishing-not-global-section",
+  "target_node": "tfq_2520",
+  "trial_wall_seconds": "91.7847785"
+}

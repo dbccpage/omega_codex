@@ -1,0 +1,93 @@
+authority_effect: None
+claims:
+  - id: SW-01
+    title: "Quotient factorization"
+    status: formal
+    manuscript: "§3"
+    evidence: "Lean Swarm.quotient_factorization_iff"
+    scope: "Factorization through the report-fiber quotient iff the readout is constant on fibers. Uses Quot.sound."
+    open: "Effective decoding for an arbitrary report type."
+  - id: SW-02
+    title: "Carrier collision and vector control"
+    status: formal_and_finite
+    manuscript: "§3"
+    evidence: "Lean Swarm.collision_blocks_factorization and code/replay.py"
+    scope: "Equal reports and unequal readouts block a total report-only decoder. The residual (1, −1) also rejects sum-zero to vector-zero evidence transfer on this fixture."
+    open: "Adequacy across other carriers."
+  - id: SW-03
+    title: "Linear visibility criterion"
+    status: paper_argument
+    manuscript: "§3"
+    evidence: "Rank-nullity argument and governed monograph §5"
+    scope: "Declared finite-dimensional rational D and Q. Equality of ranks characterizes visibility on im D."
+    open: "Assurance of concrete deployed monitors."
+  - id: SW-04
+    title: "Local overlap agreement and global join"
+    status: formal_and_finite
+    manuscript: "§4"
+    evidence: "Lean Swarm.triangle_empty and triangle_positive; code/replay.py"
+    scope: "Full overlap projections, empty negative join, precisely two positive sections on the binary triangle."
+    open: "Other compatibility carriers and imported pilot replays."
+  - id: SW-05
+    title: "Bounded recursive improvement with stasis"
+    status: paper_argument_and_finite
+    manuscript: "§7"
+    evidence: "Card rule argument; code/replay.py"
+    scope: "Two lower instruction costs with the same output behavior, then a fixed point. Replay covers 63 targets."
+    open: "Total lifecycle cost and sustained improvement."
+  - id: SW-06
+    title: "Existing harness and governed systems"
+    status: recorded
+    manuscript: "§§2, 5, 8"
+    evidence: "Alpha and governed manuscripts and their ledgers"
+    scope: "Component prototypes and scoped earlier Python, Lean, and live endpoint results."
+    open: "One deployment implementing every handoff and authority rule."
+  - id: SW-07
+    title: "Pilot evidence and transfer cases"
+    status: recorded
+    manuscript: "§4"
+    evidence: "TFQ-2520 and DER-10568 summaries; Swarm3 review 293"
+    scope: "Scoped Bell, catalogue, and phase-kernel results recorded upstream."
+    open: "Full pilot replay and new family checkers."
+  - id: SW-08
+    title: "Typed audit complex and re-entry"
+    status: conditional_and_open
+    manuscript: "§§2–3, 7"
+    evidence: "Self-Derivation of the Typed Audit Engine"
+    scope: "Nilpotency gives closure of an exact residual on a genuine complex. Lawful growth is a definition."
+    open: "Per-carrier construction and exhaustive stop conditions."
+  - id: SW-09
+    title: "Pillars and bounded adoption"
+    status: recorded_and_proposed
+    manuscript: "§§6–7"
+    evidence: "Self-maintaining architecture; Swarm3 stages 9 and 10"
+    scope: "Runtime ownership map, fixed comparison and representation examples, and proposed independent update checks."
+    open: "Fresh held-out transfer, operational adoption and rollback, and common-menu P4 replay."
+  - id: SW-10
+    title: "Integrated witnessed swarm"
+    status: proposed
+    manuscript: "§§2.1, 5, 8"
+    evidence: "Witnessed Reasoning Swarm design, Woland implementation sources, and Antigravity built-in swarm guidance"
+    scope: "A proposed Woland research specialization maps five functions to existing operations and defines scoped witness transport, journal handoffs, and semantic findings."
+    open: "Register and check the profile, seal the initial pair, add the family transports, and run the acceptance, custody, and coordination controls in §8."
+  - id: SW-11
+    title: "Future-preserving memory"
+    status: source_formal
+    manuscript: "§6"
+    evidence: "Relational Reasoning, Memory, and Embedded Knowledge, v1.2.3 §§2–3"
+    scope: "Stable readout equivalence and commuting memory updates preserve declared future readouts under the stated action family."
+    open: "A concrete Swarm handoff encoder and replay of its transitions."
+  - id: SW-12
+    title: "Finite report-grounded horizon"
+    status: source_formal_and_paper_argument
+    manuscript: "§7.1"
+    evidence: "Relational Reasoning, Memory, and Embedded Knowledge, v1.2.3 §5"
+    scope: "A fixed image of N reports allows at most N−1 strict transitions under transitive irreflexive dominance invariant on report fibers."
+    open: "Bounds after the report carrier or comparison changes."
+  - id: SW-13
+    title: "Harness revision and checked adoption"
+    status: recorded_and_proposed
+    manuscript: "§7.2"
+    evidence: "Recursive Harness Self-Improvement v1; Self-Improvements in Modern Agentic Systems §8"
+    scope: "The published task-specific revision compares harness outputs with pairwise model judgment. Swarm proposes a checked-adoption comparison on equal terms."
+    open: "Matched-budget replay, independent checker outcomes, and fresh transfer evidence."

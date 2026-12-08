@@ -1,0 +1,89 @@
+{
+  "authority_effect": "None",
+  "retained_context": {
+    "executor": "native_host_pilot",
+    "objective": "tfq_2520 (OPS-LEAN-GAP) & tfq_2513 pilot: verify finite Bell presheaf coboundary/gluing obligations and audit Caru (2,2,4) Cech obstruction counterexample from LIB-001079.",
+    "observations": [
+      {
+        "action_id": "r2-0",
+        "artifacts": {
+          "lean_module": "experiments/tfq2520_vector_pilot/lean4/ObserverPresheafPilot.lean",
+          "rust_crate": "experiments/tfq2520_vector_pilot/rust"
+        },
+        "blocked": false,
+        "check": null,
+        "content": "Constructed core Lean 4.33.0 slice and exact-rational Rust crate with repaired (a1,b2) Z-path.",
+        "findings": [
+          "Encoded delta0_eq_zero_iff_noSignalling, strongContextuality_iff_no_positive_subdist, maximal_family_unique_global_extension, arc_cover_nge_witness_counts, caru10 denominator-10 model, and all 22 F_Z/F_Z2 witnesses."
+        ],
+        "intelligence": null,
+        "metadata": {
+          "role_id": "master"
+        },
+        "summary": "Formalized repaired finite Bell presheaf slice and Caru (2,2,4) witness checks.",
+        "worker": "master"
+      },
+      {
+        "action_id": "r2-1",
+        "artifacts": {
+          "verified_cells": 22
+        },
+        "blocked": false,
+        "check": null,
+        "content": "Verified repaired witnesses remain inside Table 1 support and claim stays finite-scoped.",
+        "findings": [
+          "All 22 local sections verified inside Table 1 support; claim scoped to finite Bell presheaf slice without over-claiming global section sufficiency."
+        ],
+        "intelligence": null,
+        "metadata": {
+          "role_id": "koroviev"
+        },
+        "summary": "Confirmed support repair and strict scope discipline.",
+        "worker": "koroviev"
+      },
+      {
+        "action_id": "r2-2",
+        "artifacts": {
+          "authority_effect": "None"
+        },
+        "blocked": false,
+        "check": null,
+        "content": "PASS_TO_MASTER gate emitted on repaired finite slice; AuthorityEffect: None.",
+        "findings": [
+          "Terminal gate verdict: PASS_TO_MASTER under declared finite Terms."
+        ],
+        "intelligence": null,
+        "metadata": {
+          "role_id": "woland"
+        },
+        "summary": "Issued bounded gate pass for host Lean 4 and Rust replay.",
+        "worker": "woland"
+      },
+      {
+        "action_id": "r2-3",
+        "artifacts": {
+          "probe_stdout": "VERIFIED_SLICE: cells=22 globals=0 no_signalling=true dual_obj=0/1 min_col=1/1"
+        },
+        "blocked": false,
+        "check": {
+          "exit_status": 0
+        },
+        "content": "VERIFIED_SLICE: cells=22 globals=0 no_signalling=true dual_obj=0/1 min_col=1/1",
+        "findings": [
+          "lake env lean ObserverPresheafPilot.lean exited 0 (zero sorry, propext/Quot.sound only); cargo test --offline passed 8/8; pilot_probe exited 0."
+        ],
+        "intelligence": null,
+        "metadata": {
+          "native_gate_summary": {
+            "all_pass": true
+          },
+          "role_id": "host_acceptance"
+        },
+        "summary": "All host Lean 4 and Rust checks exited 0.",
+        "worker": "host_acceptance"
+      }
+    ],
+    "run_id": "02796c19926008251e31920a85d7a662"
+  },
+  "schema_version": "omega.woland.retained-context.pilot.v1"
+}
