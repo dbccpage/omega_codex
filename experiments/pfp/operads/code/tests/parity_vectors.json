@@ -434,6 +434,216 @@
     "initial_weight": "3/4",
     "steps": 3
   },
+  "subcolours_op18": {
+    "authority_effect": "None",
+    "cases": [
+      {
+        "actual": "Audit.verdict",
+        "case_id": "op18-refine-ok",
+        "erased_base": "Audit",
+        "expected_base": "Audit",
+        "expected_outcome": "OK",
+        "expected_refusal": null,
+        "kind": "port_base"
+      },
+      {
+        "actual": "Code.purged",
+        "case_id": "op18-refine-ok-code",
+        "erased_base": "Code",
+        "expected_base": "Code",
+        "expected_outcome": "OK",
+        "expected_refusal": null,
+        "kind": "port_base"
+      },
+      {
+        "actual": "Audit",
+        "case_id": "op18-port-base-only-ok",
+        "erased_base": "Audit",
+        "expected_base": "Audit",
+        "expected_outcome": "OK",
+        "expected_refusal": null,
+        "kind": "port_base"
+      },
+      {
+        "actual": "Audit.hype_hits",
+        "case_id": "op18-swap-falsifier",
+        "expected_outcome": "REFUSED",
+        "expected_refusal": "COLOUR_MISMATCH",
+        "expected_sub": "Audit.verdict",
+        "kind": "exact_sub"
+      },
+      {
+        "actual": "Audit.verdict",
+        "case_id": "op18-wrong-base",
+        "erased_base": null,
+        "expected_base": "Ledger",
+        "expected_outcome": "REFUSED",
+        "expected_refusal": "COLOUR_MISMATCH",
+        "kind": "port_base"
+      },
+      {
+        "actual": "Audit.unknown",
+        "case_id": "op18-unlisted-sub",
+        "erased_base": null,
+        "expected_base": "Audit",
+        "expected_outcome": "REFUSED",
+        "expected_refusal": "OI2_PORT",
+        "kind": "port_base"
+      },
+      {
+        "actual": "Audit",
+        "case_id": "op18-strict-base-only",
+        "expected_outcome": "REFUSED",
+        "expected_refusal": "OI2_PORT",
+        "kind": "strict_sub"
+      },
+      {
+        "actual": "Audit.verdict.extra",
+        "case_id": "op18-malformed",
+        "erased_base": null,
+        "expected_base": "Audit",
+        "expected_outcome": "REFUSED",
+        "expected_refusal": "OI2_PORT",
+        "kind": "port_base"
+      },
+      {
+        "actual": 42,
+        "case_id": "op18-non-string",
+        "erased_base": null,
+        "expected_base": "Audit",
+        "expected_outcome": "REFUSED",
+        "expected_refusal": "OI2_PORT",
+        "kind": "port_base"
+      },
+      {
+        "case_id": "op18-coarse-to-fine-ok",
+        "coarse_inputs": [
+          "Audit",
+          "Code"
+        ],
+        "coarse_output": "Ledger",
+        "expected_outcome": "OK",
+        "expected_refusal": null,
+        "fine_leaves": [
+          "Audit.verdict",
+          "Code.purged"
+        ],
+        "fine_root": "Ledger.source_hashes",
+        "kind": "tree_refines"
+      },
+      {
+        "case_id": "op18-coarse-to-fine-leaf-swap",
+        "coarse_inputs": [
+          "Audit",
+          "Code"
+        ],
+        "coarse_output": "Ledger",
+        "expected_outcome": "REFUSED",
+        "expected_refusal": "OI5_REFINES",
+        "fine_leaves": [
+          "Code.purged",
+          "Audit.verdict"
+        ],
+        "fine_root": "Ledger.source_hashes",
+        "kind": "tree_refines"
+      },
+      {
+        "case_id": "op18-facets-complete",
+        "expected_outcome": "OK",
+        "expected_refusal": null,
+        "facets": [
+          "Declaration",
+          "SchemaBinding",
+          "ExecutorBinding",
+          "Validation",
+          "Terms"
+        ],
+        "kind": "facet_names"
+      },
+      {
+        "case_id": "op18-facets-missing",
+        "expected_outcome": "REFUSED",
+        "expected_refusal": "FACET_MISSING",
+        "facets": [
+          "Declaration",
+          "Terms"
+        ],
+        "kind": "facet_names"
+      },
+      {
+        "case_id": "op18-facets-duplicate",
+        "expected_outcome": "REFUSED",
+        "expected_refusal": "FACET_DUPLICATE",
+        "facets": [
+          "Declaration",
+          "Declaration",
+          "Terms",
+          "Validation",
+          "SchemaBinding",
+          "ExecutorBinding"
+        ],
+        "kind": "facet_names"
+      },
+      {
+        "case_id": "op18-facets-unknown",
+        "expected_outcome": "REFUSED",
+        "expected_refusal": "FACET_UNKNOWN",
+        "facets": [
+          "Declaration",
+          "SchemaBinding",
+          "ExecutorBinding",
+          "Validation",
+          "LegacyAdmission"
+        ],
+        "kind": "facet_names"
+      },
+      {
+        "case_id": "op18-lifecycle-executable",
+        "expected_executable": true,
+        "expected_outcome": "OK",
+        "expected_refusal": null,
+        "kind": "lifecycle",
+        "mapping": {
+          "Declaration": "Declared",
+          "ExecutorBinding": "Bound",
+          "SchemaBinding": "Bound",
+          "Terms": "Held",
+          "Validation": "Validated"
+        }
+      },
+      {
+        "case_id": "op18-lifecycle-unheld",
+        "expected_executable": false,
+        "expected_outcome": "OK",
+        "expected_refusal": null,
+        "kind": "lifecycle",
+        "mapping": {
+          "Declaration": "Declared",
+          "ExecutorBinding": "Bound",
+          "SchemaBinding": "Bound",
+          "Terms": "Unheld",
+          "Validation": "Validated"
+        }
+      }
+    ],
+    "facet_names": [
+      "Declaration",
+      "SchemaBinding",
+      "ExecutorBinding",
+      "Validation",
+      "Terms"
+    ],
+    "settled_subcolours": [
+      "Audit.hype_hits",
+      "Audit.layout_findings",
+      "Audit.lint_diff",
+      "Audit.sfh_findings",
+      "Audit.shadow_violations",
+      "Audit.verdict",
+      "Code.purged",
+      "Ledger.source_hashes"
+    ]
+  },
   "treg_cases": {
     "n2_all_fp": {
       "authority_level": "BLOCKING_GATE",
