@@ -1,0 +1,19 @@
+[package]
+autotests = false
+name = "omega_terminalizers"
+version.workspace = true
+edition = "2021"
+description = "Terminalizer engines and classification terminalizers for the Omega Engine"
+authors = ["Anomalon Contributors"]
+license.workspace = true
+
+[dependencies]
+omega_types = { path = "../omega_types" }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+thiserror = "1.0"
+
+[[test]]
+name = "descent_integration"
+path = "../tests/omega_terminalizers/descent_integration.rs"
+

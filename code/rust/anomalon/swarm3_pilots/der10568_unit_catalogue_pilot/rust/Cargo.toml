@@ -1,0 +1,11 @@
+[package]
+name = "der10568_unit_catalogue_pilot"
+version = "0.1.0"
+edition = "2021"
+description = "Standalone zero-float pure-std verifier, SHA-256/JSON parser, CW DAG band auditor, and Lean axiom census gate for the DER-10568 (M17) pilot."
+
+[workspace]
+
+[lib]
+name = "der10568_unit_catalogue_pilot"
+path = "src/lib.rs"
