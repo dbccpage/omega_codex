@@ -46,6 +46,21 @@ Counts below come from `verification/receipt.json` inside [`docs/ANA-001_Sn_Suit
 5. **`Q-05` Constructive inverse extraction:** Align `bInt_sufficient` assumptions with `I_inv` or extract inverse operations constructively.
 6. **`Q-06` Realized-report quotient decoding:** Supply explicit representative/output assumptions on actual realized reports without bundling input witnesses.
 7. **`Q-07` Separated analytic completion (future level):** Formalize seed, norm/order, and convergence bounds separately from the `Q(i)` algebraic identity.
+8. **`SnArithmetic.lean` header / suite-generation alignment:** [`lean4/SnArithmetic.lean`](lean4/SnArithmetic.lean) lines 5–7 still state `"S(n) level assignment deferred"`, predating [`paper.md`](paper.md) and [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md).
+
+## 3a. Review-Note Bindings (`docs/sn_definition_and_review_notes.md`)
+
+Cross-references cataloged in [`docs/sn_definition_and_review_notes.md`](docs/sn_definition_and_review_notes.md) (source review of commit `370f215ab3a57705c43fc4b6fc60e21d65e5dc09`):
+
+| Topic / Control | Lean / DAG / Prose Owner | Scope / Parity Note |
+| --- | --- | --- |
+| Fixed-width binary word length vs. 2-glyph alphabet | `SnArithmetic.lean` (`g3_binary_width_lower_bound`, line 1204) | Lower bound on bit positions `L` (`2^L < n`); matching encoder gives attained optimum. |
+| 1-glyph length-coded words vs. `HasCapacity id` | [`Anomalon.lean`](../../../../experiments/0_u0_u1_genesis_results/0_jeremys_insanity/cosmos/Anomalon.lean) (`listRep_injective`, `one_glyph_words_exceed_identity_capacity`) | Shows 1-glyph words (`a, aa, aaa`) encode `Fin m` injectively while violating `HasCapacity id`. |
+| Zero glyph cost with new report information | [`Anomalon.lean`](../../../../experiments/0_u0_u1_genesis_results/0_jeremys_insanity/cosmos/Anomalon.lean) (`zeroCost_can_gain_report_information`, line 419) | Separates glyph stock `g = 2` from observation/procedure information (`q(x) = false` -> `q'(x) = x`). |
+| Graph-coloring minimum width & `EvolutionStep` | [`Anomalon.lean`](../../../../experiments/0_u0_u1_genesis_results/0_jeremys_insanity/cosmos/Anomalon.lean) (`faithful_iff_proper`, `single_edge_minimum_two`, `c5_minimum_three`, `EvolutionStep`) | Demand graph edges force chromatic bounds (`2` on edge, `3` on `C5`); `eliminate` / `minimalLift` / `stuck` mirror `{0, k>0, inf}`. |
+| Two boxed governing laws | [`tfq_0510_sn_two_boxed_laws.md`](../../../../dag/derivations/05_mssn_sn/tfq_0510_sn_two_boxed_laws.md) | Design requirements on continuation requests and response grammars; no general enforcing Lean checker yet. |
+| Physics E20 observer completion (`V = Q^3`) | [`tfq_0526_sn_e20_observer_completion.md`](../../../../dag/derivations/05_mssn_sn/tfq_0526_sn_e20_observer_completion.md) | Written mathematical example (`ker(V/B -> W/q(B)) ~= K/(K cap B)`); no Lean or Rust verification in that strand yet. |
+| Agentic protected-answer transport | [`tfq_0519_sn_protected_answer_transport.md`](../../../../dag/derivations/05_mssn_sn/tfq_0519_sn_protected_answer_transport.md) | Separates record recovery, protected-answer compatibility, new-demand resolution, and transition preservation. |
 
 ## 4. Analytic appendix at modulus one
 
