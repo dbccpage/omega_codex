@@ -35,6 +35,7 @@ from .registry import load
 
 TESTS = 'pfp_core/workflow_families/tests/test_families.py'
 HOST_CRATE = 'code/rust/pfp_operads'
+MONOREPO_HOST_CRATE = '../../code/rust/protocol/pfp_operads'
 AUDIT = REPO_ROOT / 'dag' / 'reviews' / 'workflows_audit.json'
 INDEX = REPO_ROOT / 'workflows' / 'README.md'
 WORKFLOW_DAG = REPO_ROOT / 'workflows' / 'dag' / 'workflow_dag.json'
@@ -86,6 +87,15 @@ def host_files(cls) -> tuple[str, str] | None:
         return None
     stem = f'wf{cls.spec.number:02d}.rs'
     source, tests = f'{HOST_CRATE}/src/families/{stem}', f'{HOST_CRATE}/tests/{stem}'
+    if (REPO_ROOT / source).is_file() and (REPO_ROOT / tests).is_file():
+        return source, tests
+    if (REPO_ROOT / HOST_CRATE).is_dir():
+        live_source = f'{MONOREPO_HOST_CRATE}/families/{stem}'
+        live_tests = f'{MONOREPO_HOST_CRATE}/tests/{stem}'
+        if not (REPO_ROOT / live_tests).is_file():
+            live_tests = f'{MONOREPO_HOST_CRATE}/tests/layers678.rs'
+        if (REPO_ROOT / live_source).is_file() and (REPO_ROOT / live_tests).is_file():
+            return live_source, live_tests
     for path in (source, tests):
         if not (REPO_ROOT / path).is_file():
             raise ValueError(f'{cls.spec.wf_id}: the host file {path} is missing')

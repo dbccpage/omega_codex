@@ -1,4 +1,4 @@
-//! Layers 6–8 workflow families (`WF15`, `WF18`, `WF22`, `WF28`, `WF34`, `WF35`, `WF37`, `WF49`).
+//! Layers 6–8 workflow families (`WF15`, `WF18`, `WF19`, `WF22`, `WF28`, `WF34`, `WF35`, `WF37`, `WF41`, `WF49`, `WF51`).
 //!
 //! AuthorityEffect: None.
 //! Contract: urn:pfp-operads:layers678-tests:v1
@@ -341,4 +341,162 @@ fn wf49_query_preservation_campaign_certifies_and_stops_lane_on_injection() {
     ));
     assert_eq!(ok["verdict"], CERTIFIED);
     assert_eq!(ok["code"], "QUERY_PRESERVED");
+}
+
+fn self_panel_fixture() -> (Value, String) {
+    let panel = json!([
+        {"roots": [1, 2], "text": "{\"coefficients\": [1, -3, 2]}"},
+        {"roots": [2, -2], "text": "{\"coefficients\": [1, 0, -4]}"},
+        {"roots": ["1/2"], "text": "{\"coefficients\": [1, \"-1/2\"]}"},
+        {"roots": [3, 1, 0], "text": "{\"coefficients\": [1, -4, 3, 0]}"}
+    ]);
+    let sha = sha256_bytes(
+        Datum::parse(&panel.to_string())
+            .unwrap()
+            .canonical()
+            .as_bytes(),
+    );
+    (panel, sha)
+}
+
+#[test]
+fn wf19_failure_derived_rule_transfer_certifies_and_refuses_zero_gain() {
+    let (self_panel, panel_sha) = self_panel_fixture();
+    let train = json!([
+        {"id": "t1", "roots": [1, 2], "text": "{\"coefficients\": [1, \"-3/1\", 2]}"}
+    ]);
+    let held_out = json!([
+        {"id": "h1", "roots": [3, 4], "text": "{\"coefficients\": [1, \"-7/1\", 12]}"},
+        {"id": "h2", "roots": [2, 3], "text": "{\"coefficients\": [1, -5, 6]}"}
+    ]);
+    let task = json!({
+        "statement": "Extract detector rules from the training failures.",
+        "train": train,
+        "self_panel_sha256": panel_sha
+    });
+    let sealed = json!({"self_panel": self_panel, "held_out": held_out});
+    let good = json!({"rules": [
+        {"rule_id": "denominator_one", "target_epitope": "RATIONAL_NONCANONICAL", "pattern": "/1\""}
+    ]});
+    let ok = pass(judge(
+        &json!({"workflow": "WF19", "task": task, "sealed": sealed, "replies": [{"content": good}]})
+            .to_string(),
+    ));
+    assert_eq!(ok["verdict"], CERTIFIED);
+    assert_eq!(ok["code"], "RULES_TRANSFER");
+
+    let overfit = json!({"rules": [
+        {"rule_id": "minus_three_over_one", "target_epitope": "RATIONAL_NONCANONICAL", "pattern": "-3/1"}
+    ]});
+    let bad = fail(judge(
+        &json!({"workflow": "WF19", "task": task, "sealed": sealed, "replies": [{"content": overfit}]})
+            .to_string(),
+    ));
+    assert_eq!(bad["verdict"], REFUSED);
+}
+
+#[test]
+fn wf41_detector_adequacy_certifies_and_refuses_caller_signal2_observer() {
+    let (self_panel, panel_sha) = self_panel_fixture();
+    let task = json!({
+        "statement": "Submit one detector with its calibration record.",
+        "roots": [1, 2],
+        "self_panel_sha256": panel_sha
+    });
+    let sealed = json!({"self_panel": self_panel});
+    let cal = json!({
+        "positive": ["{\"coefficients\": [1, \"-3/1\", 2]}", "{\"coefficients\": [1, \"-3/1\", \"2/1\"]}"],
+        "negative": ["{\"coefficients\": [1, -3, 2]}", "{\"coefficients\":[1,-3,2]}"],
+        "collision": ["{\"coefficients\": [2, -6, 4]}", "{\"coefficients\": [1, -3, 21]}"],
+        "metamorphic": [["{\"coefficients\": [1, \"-3/1\", 2]}", "{\"coefficients\":[1,\"-3/1\",2]}"]],
+        "representatives": {
+            "CLEAN": "{\"coefficients\": [1, -3, 2]}",
+            "MALFORMED_JSON": "{'coefficients': [1, -3, 2]}",
+            "RATIONAL_NONCANONICAL": "{\"coefficients\": [1, \"-3/1\", 2]}",
+            "NONMONIC_LEADING_COEFFICIENT": "{\"coefficients\": [2, -6, 4]}",
+            "SIGN_MISMATCH": "{\"coefficients\": [1, 3, 2]}",
+            "WRONG_VALUE": "{\"coefficients\": [1, -4, 2]}"
+        }
+    });
+    let good = json!({
+        "rule": {"rule_id": "denominator_one", "target_epitope": "RATIONAL_NONCANONICAL", "pattern": "/1\""},
+        "calibration": cal
+    });
+    let ok = pass(judge(
+        &json!({"workflow": "WF41", "task": task, "sealed": sealed, "replies": [{"content": good}]})
+            .to_string(),
+    ));
+    assert_eq!(ok["verdict"], CERTIFIED);
+
+    let bad_reply = json!({
+        "rule": {"rule_id": "denominator_one", "target_epitope": "RATIONAL_NONCANONICAL", "pattern": "/1\""},
+        "calibration": cal,
+        "signal2_observer": "DETECTOR"
+    });
+    let bad = fail(judge(
+        &json!({"workflow": "WF41", "task": task, "sealed": sealed, "replies": [{"content": bad_reply}]})
+            .to_string(),
+    ));
+    assert_eq!(bad["verdict"], REFUSED);
+}
+
+#[test]
+fn wf51_exclusion_hypothesis_retest_certifies_and_refuses_empty_falsifier() {
+    let task_base = |retest: bool| {
+        json!({
+            "statement": "Find an integer root of the polynomial inside the branches.",
+            "coefficients": [-35, -2, 1],
+            "branches": {"b0": [-4, 0], "b1": [1, 5], "b2": [6, 10], "b3": [11, 15]},
+            "retest_budget": 10,
+            "dead_floor": 3,
+            "min_families": 2,
+            "retest": retest
+        })
+    };
+    let exclusions = json!([
+        {"id": "e_b0", "branch": "b0", "falsifier": [-4, -3, -2, -1, 0],
+         "votes": [{"seat": "s1", "family": "family_a", "excludes": true},
+                   {"seat": "s2", "family": "family_b", "excludes": false}]},
+        {"id": "e_b2", "branch": "b2", "falsifier": [6, 7, 8],
+         "votes": [{"seat": "s1", "family": "family_a", "excludes": true},
+                   {"seat": "s2", "family": "family_b", "excludes": true}]},
+        {"id": "e_b3", "branch": "b3", "falsifier": [11, 12, 13, 14, 15],
+         "votes": [{"seat": "s1", "family": "family_a", "excludes": true},
+                   {"seat": "s2", "family": "family_b", "excludes": true}]}
+    ]);
+    let ok = pass(judge(
+        &json!({
+            "workflow": "WF51",
+            "task": task_base(true),
+            "replies": [{"content": {"exclusions": exclusions}}, {"content": {"root": 7}}]
+        })
+        .to_string(),
+    ));
+    assert_eq!(ok["verdict"], CERTIFIED);
+
+    let ctrl = pass(judge(
+        &json!({
+            "workflow": "WF51",
+            "task": task_base(false),
+            "replies": [{"content": {"exclusions": exclusions}}, {"content": {"root": null}}]
+        })
+        .to_string(),
+    ));
+    assert_eq!(ctrl["verdict"], TYPED_REFUSAL);
+    assert_eq!(ctrl["code"], "NO_ROOT_IN_OPEN_BRANCHES");
+
+    let empty_f = json!([
+        {"id": "e_b2", "branch": "b2", "falsifier": [],
+         "votes": [{"seat": "s1", "family": "family_a", "excludes": true},
+                   {"seat": "s2", "family": "family_b", "excludes": true}]}
+    ]);
+    let bad = fail(judge(
+        &json!({
+            "workflow": "WF51",
+            "task": task_base(true),
+            "replies": [{"content": {"exclusions": empty_f}}]
+        })
+        .to_string(),
+    ));
+    assert_eq!(bad["verdict"], REFUSED);
 }

@@ -28,6 +28,10 @@ moscow_top_level_plans:
     location: experiments/anomalon/EXTERNAL_OPPOSITION_REVIEW.md
     category: adversarial_review_record
     summary: "Receipted external opposition review (Sakana fugu-max across all 11 docs, OpenRouter and NVIDIA NIM free/API models, plus fugu-ultra-v2.0 timeout/402 receipts) with disk fact-checked OPP-01..11 and rejected OPP-R1..R4."
+  - name: WOLAND_CRATE_BOUNDARY_REVIEW.md
+    location: experiments/anomalon/WOLAND_CRATE_BOUNDARY_REVIEW.md
+    category: adversarial_review_record
+    summary: "Disk-fact-checked OpenRouter :free adversarial review of Prompts A-D locking the thin woland.exe zero-math crate boundary, unified HttpPort/OPP-03 3-state ledger, 4-pillar SHA-256 crate DAG, and W-02 float/BoundaryRecord quarantine policy."
   - name: DESIGN_FILE_MAP.yaml
     location: experiments/anomalon/DESIGN_FILE_MAP.yaml
     category: machine_readable_map
