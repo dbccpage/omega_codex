@@ -1,0 +1,75 @@
+[workspace]
+resolver = "2"
+members = [
+    "constants",
+    "omega_category_theory",
+    "omega_certifiers",
+    "omega_combinatorics",
+    "omega_contracts",
+    "omega_economics",
+    "omega_engines",
+    "omega_epistemic_immune_system",
+    "omega_local_green_global_red_lggr",
+    "omega_finite_probability",
+    "omega_functional",
+    "omega_fusion_categories",
+    "omega_general_relativity",
+    "omega_higher_category_theory",
+    "omega_holonomy",
+    "omega_homology",
+    "omega_homotopy_type_theory",
+    "omega_id_run",
+    "omega_intelligence",
+    "omega_kernel",
+    "omega_language_census",
+    "omega_task_harness",
+    "omega_lie_theory",
+    "omega_lifts",
+    "omega_linear_algebra",
+    "omega_majorana",
+    "omega_measurement",
+    "omega_mub",
+    "omega_number_theory",
+    "omega_operad_theory",
+    "omega_pipelines",
+    "omega_policy",
+    "omega_quantum_physics",
+    "omega_replay",
+    "omega_mcp_client",
+    "omega_context_verify",
+    "omega_search",
+    "omega_sheaf_theory",
+    "omega_solvers",
+    "omega_state",
+    "omega_terminalizers",
+    "omega_types",
+    "omega_prompt_civilization",
+    "omega_woland",
+    "omega_woland_bench",
+    "omega_operad_canon",
+    "omega_operads",
+    "pfp_immune",
+    "pfp_operads",
+    "omega_symbol_game",
+    "omega_symbol_game_runtime",
+    "omega_wdp",
+    "omega_wdp_action_host",
+    "omega_sandbox",
+    "omega_prompt_workbench",
+    "alpha_engine",
+    "tests",
+]
+
+[workspace.package]
+version = "0.1.0"
+license = "PolyForm-Noncommercial-1.0.0"
+
+[profile.dev]
+debug = 1
+
+[profile.test]
+debug = 1
+
+[profile.release]
+overflow-checks = true
+

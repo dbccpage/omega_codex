@@ -1,0 +1,11 @@
+[package]
+name = "tfq2520_observer_presheaf_pilot"
+version = "0.1.0"
+edition = "2021"
+description = "Standalone zero-float exact rational verifier and negative-control suite for the tfq_2520 / tfq_2513 / LIB-001079 pilot."
+
+[workspace]
+
+[lib]
+name = "tfq2520_observer_presheaf_pilot"
+path = "src/lib.rs"

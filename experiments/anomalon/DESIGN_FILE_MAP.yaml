@@ -1,0 +1,132 @@
+schema_version: moscow.design_file_map.v1
+authority_effect: None
+terms:
+  holds_on: "Filesystem state at omega_codex_1@0f84e12180 and sibling anomalon@5b766e181b8d00f8dcfd88a8e36a2a45ca412497"
+  supplies_terms: "Directory and summary inventory of Moscow Phase 1/2 design documents, Rust copy inventory, and related upstream design references"
+observed_commits:
+  omega_codex_1: "0f84e12180"
+  anomalon: "5b766e181b8d00f8dcfd88a8e36a2a45ca412497"
+
+moscow_top_level_plans:
+  - name: README.md
+    location: experiments/anomalon/README.md
+    category: top_level_index
+    summary: "Navigation index for the Moscow/Anomalon design package, linking top-level maps, component designs, opposition review, YAML map, and Rust copy inventory."
+  - name: MOSCOW_SYSTEM_MAP.md
+    location: experiments/anomalon/MOSCOW_SYSTEM_MAP.md
+    category: top_level_architecture
+    summary: "End-to-end 4-layer Moscow architecture wrapping PFP, Woland, Operads, PCIV, EIS, CogOps, and OEOS, with static LLM wire trace, FFI seam catalog, budget-ledger states, and component authority-vs-effect table."
+  - name: WOLAND_RETINUE_V01_OUTLINE.md
+    location: experiments/anomalon/WOLAND_RETINUE_V01_OUTLINE.md
+    category: top_level_outline
+    summary: "v0.1 outline for the 22-seat Woland Retinue swarm and target woland.exe supervisor across 4 pillars, separating World B live gates from [UNCOMPILED_UNVERIFIED] World C crates and Greenfield RuntimeRequestV2 contracts."
+  - name: PHASE2_RESEARCH_DESIGN.md
+    location: experiments/anomalon/PHASE2_RESEARCH_DESIGN.md
+    category: phase2_execution_plan
+    summary: "Phase 2 decomposition plan with a 3-blocker Wave 0 wave0_spine_lock.json gate, disjoint experiments/pfp file ownership matrix, Tier 1 vs Tier 2 priority split, and executable falsifiers."
+  - name: EXTERNAL_OPPOSITION_REVIEW.md
+    location: experiments/anomalon/EXTERNAL_OPPOSITION_REVIEW.md
+    category: adversarial_review_record
+    summary: "Receipted external opposition review (Sakana fugu-max across all 11 docs, OpenRouter and NVIDIA NIM free/API models, plus fugu-ultra-v2.0 timeout/402 receipts) with disk fact-checked OPP-01..11 and rejected OPP-R1..R4."
+  - name: DESIGN_FILE_MAP.yaml
+    location: experiments/anomalon/DESIGN_FILE_MAP.yaml
+    category: machine_readable_map
+    summary: "Machine-readable YAML catalog of all Moscow design files, component specs, copied Rust inventory files, and related upstream design references by name, location, and summary."
+  - name: wave0_spine_lock.json
+    location: experiments/anomalon/wave0_spine_lock.json
+    category: wave0_gate_artifact
+    summary: "Machine-checkable Wave 0 spine lock pinning D-wo_005-1, W-02, W-03 (including live_openrouter_transport.py:9 resolution across omega_codex_1 and read-only anomalon), deferred Wave 1/2 decisions, and the 6 scoped World B Cargo baseline crates."
+  - name: tests/test_wave0_spine_and_transport.py
+    location: experiments/anomalon/tests/test_wave0_spine_and_transport.py
+    category: wave0_regression_test
+    summary: "Zero-mock pytest regression suite verifying wave0_spine_lock.json schema, DESIGN_FILE_MAP.yaml paths, 1,274-row inventory.tsv parity, static AST target of live_openrouter_transport.py:9, and LiveOpenRouterSymbolGameTransport fail-closed guards."
+
+moscow_component_designs:
+  - name: woland/DESIGN.md
+    location: experiments/anomalon/woland/DESIGN.md
+    category: component_design
+    summary: "Woland supervisor design covering 22-role Retinue seats, SwarmSpecializationV1 narrowing, PRE_DISPATCH_REFUSED vs POST_DISPATCH_UNKNOWN ledger split, Teamwork v1-v4, WOL-DEC-01/02, and WolandBoutRequestV1 v0.1 contract."
+  - name: pfp/DESIGN.md
+    location: experiments/anomalon/pfp/DESIGN.md
+    category: component_design
+    summary: "PFP (Symbol Game & wire protocol) design covering 5-step P*-round pipeline, live_openrouter_transport.py:9 Wave 0 import blocker, allowlist StimulusProjectionV1 target over HIDDEN_KEYS, and canonical-JSON consolidation."
+  - name: operads/DESIGN.md
+    location: experiments/anomalon/operads/DESIGN.md
+    category: component_design
+    summary: "Coloured prompt and skill operads design reconciling World A/B/C crates, C_10 kernel, BigRational exactness fixes, OP-DEC-01..06, and the inbound ImmuneScreenPort v0.1 Rust trait."
+  - name: pciv/DESIGN.md
+    location: experiments/anomalon/pciv/DESIGN.md
+    category: component_design
+    summary: "Prompt Civilization (PCIV) design covering genome lineage, ExactPageRankSolverV1/ProtectedSpanV1/60-30-10 reserves in World B, PCIV-DEC-01..05, and Tier 2 empirical quarantine for workbench and AST curvature."
+  - name: eis/DESIGN.md
+    location: experiments/anomalon/eis/DESIGN.md
+    category: component_design
+    summary: "Epistemic Immune System (EIS) design covering ThymusGate, TwoSignalDangerGate, AllostericConsensusGate, DEFENSIVE_LOCKDOWN divergence across 4 implementations, EIS-DEC-01..06, and ImmuneScreenPort adapter alignment."
+  - name: cog_ops/DESIGN.md
+    location: experiments/anomalon/cog_ops/DESIGN.md
+    category: component_design
+    summary: "Cognitive Operations (cog_ops) design covering 4 static probes, 16 CCRIC bureau fixtures, 3 fail-closed omega_wdp adapters, WolandBoutRequestV1 CLI handoff, and Tier 2 scope pending empirical gain."
+  - name: operating_system/DESIGN.md
+    location: experiments/anomalon/operating_system/DESIGN.md
+    category: component_design
+    summary: "OEOS runtime design covering RustSymbolGameHost/SymgamHost/RustSandboxHost FFI surfaces, 12 MiB tempfile vs daemon latency trade-off, provider_http_file secret isolation, _ic/ custody routing, omega_sandbox IsolationUnavailable, and RuntimeRequestV2/RuntimeOutcomeV2 sketch."
+
+rust_copy_inventory:
+  - name: RUST_COPY_INVENTORY.md
+    location: code/rust/anomalon/RUST_COPY_INVENTORY.md
+    category: rust_migration_inventory
+    summary: "Inventory of the 1,274 Rust workspace files (1,161 .rs, 47,368,897 B) copied read-only from anomalon@5b766e18 into code/rust/anomalon/ across absent crates, missing files, diverged snapshots, and tests without wiring Cargo.toml."
+  - name: inventory.tsv
+    location: code/rust/anomalon/inventory.tsv
+    category: rust_migration_manifest
+    summary: "Tab-separated SHA-256 and byte-size ledger mapping all 1,274 copied Rust files from anomalon@5b766e18 to code/rust/anomalon/."
+
+related_upstream_design_docs:
+  - name: pfp/docs/README.md
+    location: experiments/pfp/docs/README.md
+    category: upstream_pfp_index
+    summary: "Reading order and index for the consolidated PFP, Operads, EIS, PCIV, and Woland architecture docs in experiments/pfp/docs/."
+  - name: 01_REVIEW_NOTES_PFP_AND_WORKFLOWS.md
+    location: experiments/pfp/docs/01_REVIEW_NOTES_PFP_AND_WORKFLOWS.md
+    category: upstream_pfp_review
+    summary: "Disk audit of all 18 top-level directories, 57 workflows, 17 plan files, and 35 pfp_data fixtures in experiments/pfp/."
+  - name: 02_REVIEW_NOTES_WOLAND_AND_RUST_RUNTIME.md
+    location: experiments/pfp/docs/02_REVIEW_NOTES_WOLAND_AND_RUST_RUNTIME.md
+    category: upstream_pfp_review
+    summary: "Disk audit of experiments/woland/ (38 files), code/rust/protocol/ (9 crates), code/rust/runtime/ (5 crates), and dual-origin Rust splits."
+  - name: 03_PFP_CANONICAL_ARCHITECTURE_AND_PLAN.md
+    location: experiments/pfp/docs/03_PFP_CANONICAL_ARCHITECTURE_AND_PLAN.md
+    category: upstream_pfp_plan
+    summary: "Canonical PFP architecture and three-world reconciliation across code/rust/, deposited experiments/pfp/, and external anomalon references."
+  - name: 04_CRITIQUE_AND_DISSENT_RECORD.md
+    location: experiments/pfp/docs/04_CRITIQUE_AND_DISSENT_RECORD.md
+    category: upstream_pfp_dissent
+    summary: "Adversarial critique and dissent record capturing reproducible counter-evidence, negative empirical controls, and PFP plan/data dispositions."
+  - name: 05_EXPANSION_PLAN_OPERADS.md
+    location: experiments/pfp/docs/05_EXPANSION_PLAN_OPERADS.md
+    category: upstream_pfp_plan
+    summary: "Operads expansion plan mapping the 4 Rust/Python/Lean surfaces, v0.0 C_10 kernel, deposited tree, and cross-domain reuse decisions."
+  - name: 06_EXPANSION_PLAN_EIS.md
+    location: experiments/pfp/docs/06_EXPANSION_PLAN_EIS.md
+    category: upstream_pfp_plan
+    summary: "EIS expansion plan documenting the 4 parallel immune implementations, BigRational/Hill consensus gates, and caller convergence targets."
+  - name: 07_EXPANSION_PLAN_PCIV.md
+    location: experiments/pfp/docs/07_EXPANSION_PLAN_PCIV.md
+    category: upstream_pfp_plan
+    summary: "PCIV expansion plan covering stub-vs-deposited split, code/rust/protocol/prompt_civilization/ contracts, and float/curvature open decisions."
+  - name: 08_WOLAND_INTEGRATION_ARCHITECTURE.md
+    location: experiments/pfp/docs/08_WOLAND_INTEGRATION_ARCHITECTURE.md
+    category: upstream_pfp_plan
+    summary: "Integration architecture connecting Woland, PFP, Operads, EIS, PCIV, and code/rust/ boundaries under AuthorityEffect: None."
+  - name: woland/00_INDEX.md
+    location: experiments/woland/00_INDEX.md
+    category: upstream_woland_index
+    summary: "Master index of the 38-file Woland, Rust crates, PFP, EIS, and PCIV architectural review against anomalon main and experiments/pfp/."
+  - name: woland/design/00_DESIGN_INDEX.md
+    location: experiments/woland/design/00_DESIGN_INDEX.md
+    category: upstream_woland_design
+    summary: "Stage 2C master design index and cross-document contract synthesis across P0-P5 in experiments/woland/design/."
+  - name: woland/90_DECOMPOSITION_AND_RECOMPOSITION_BLUEPRINT.md
+    location: experiments/woland/90_DECOMPOSITION_AND_RECOMPOSITION_BLUEPRINT.md
+    category: upstream_woland_blueprint
+    summary: "Decomposition and recomposition blueprint identifying canonical Rust owners, immune/JSON consolidation cuts, and negative empirical controls."
