@@ -89,17 +89,16 @@ def host_files(cls) -> tuple[str, str] | None:
     source, tests = f'{HOST_CRATE}/src/families/{stem}', f'{HOST_CRATE}/tests/{stem}'
     if (REPO_ROOT / source).is_file() and (REPO_ROOT / tests).is_file():
         return source, tests
-    if (REPO_ROOT / HOST_CRATE).is_dir():
-        live_source = f'{MONOREPO_HOST_CRATE}/families/{stem}'
-        live_tests = f'{MONOREPO_HOST_CRATE}/tests/{stem}'
-        if not (REPO_ROOT / live_tests).is_file():
-            live_tests = f'{MONOREPO_HOST_CRATE}/tests/layers678.rs'
-        if (REPO_ROOT / live_source).is_file() and (REPO_ROOT / live_tests).is_file():
-            return live_source, live_tests
-    for path in (source, tests):
+    live_source = f'{MONOREPO_HOST_CRATE}/families/{stem}'
+    live_tests = f'{MONOREPO_HOST_CRATE}/tests/{stem}'
+    if not (REPO_ROOT / live_tests).is_file():
+        live_tests = f'{MONOREPO_HOST_CRATE}/tests/layers678.rs'
+    if (REPO_ROOT / live_source).is_file() and (REPO_ROOT / live_tests).is_file():
+        return live_source, live_tests
+    for path in (live_source, live_tests):
         if not (REPO_ROOT / path).is_file():
             raise ValueError(f'{cls.spec.wf_id}: the host file {path} is missing')
-    return source, tests
+    return live_source, live_tests
 
 
 HOSTED_NOTE = ('The Rust host runs it: `pfp_operad family` reads the task, writes the prompt, refuses a prompt '

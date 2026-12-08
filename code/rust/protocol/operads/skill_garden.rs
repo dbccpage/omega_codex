@@ -1,12 +1,103 @@
 //! Nomination-only skill archival policy. This kernel performs no filesystem effects.
+//!
+//! Uses exact integer microseconds (`i128`) and `BigRational` cross-multiplication
+//! (zero floating-point arithmetic, `OP-DEC-06` / `OBS-10`).
 use crate::Refusal;
+use num_bigint::BigInt;
+use num_rational::BigRational;
+use num_traits::{One, Zero};
 use serde::{Deserialize, Serialize};
 use serde_json::{json, Value};
 use std::collections::{BTreeMap, BTreeSet};
+use std::str::FromStr;
 
 const DAY_US: i128 = 86_400_000_000;
 fn invalid(message: impl Into<String>) -> Refusal {
     Refusal::new("SKILL_CULL_INPUT_INVALID", message)
+}
+
+fn parse_exact_fraction_value(raw: &Value) -> Result<BigRational, Refusal> {
+    let err = || invalid("max_candidate_fraction must be a finite number from 0 to 1");
+    match raw {
+        Value::Number(num) => parse_decimal_rational(&num.to_string()).ok_or_else(err),
+        Value::String(s) => {
+            let trimmed = s.trim();
+            if let Some((n, d)) = trimmed.split_once('/') {
+                let numer = BigInt::from_str(n.trim()).map_err(|_| err())?;
+                let denom = BigInt::from_str(d.trim()).map_err(|_| err())?;
+                if denom.is_zero() {
+                    return Err(err());
+                }
+                Ok(BigRational::new(numer, denom))
+            } else {
+                parse_decimal_rational(trimmed).ok_or_else(err)
+            }
+        }
+        Value::Object(map) => {
+            if map.len() != 2 || !map.contains_key("numerator") || !map.contains_key("denominator")
+            {
+                return Err(err());
+            }
+            let numer_str = map["numerator"].as_str().ok_or_else(err)?;
+            let denom_str = map["denominator"].as_str().ok_or_else(err)?;
+            let numer = BigInt::from_str(numer_str.trim()).map_err(|_| err())?;
+            let denom = BigInt::from_str(denom_str.trim()).map_err(|_| err())?;
+            if denom.is_zero() {
+                return Err(err());
+            }
+            Ok(BigRational::new(numer, denom))
+        }
+        _ => Err(err()),
+    }
+}
+
+fn parse_decimal_rational(text: &str) -> Option<BigRational> {
+    let trimmed = text.trim();
+    if trimmed.is_empty() {
+        return None;
+    }
+    let (neg, rest) = if let Some(r) = trimmed.strip_prefix('-') {
+        (true, r)
+    } else if let Some(r) = trimmed.strip_prefix('+') {
+        (false, r)
+    } else {
+        (false, trimmed)
+    };
+    let (mantissa, exp) = match rest.split_once(['e', 'E']) {
+        Some((m, e)) => (m, e.parse::<i32>().ok()?),
+        None => (rest, 0),
+    };
+    let (int_part, frac_part) = match mantissa.split_once('.') {
+        Some((i, f)) => (i, f),
+        None => (mantissa, ""),
+    };
+    if (int_part.is_empty() && frac_part.is_empty())
+        || !int_part.bytes().all(|b| b.is_ascii_digit())
+        || !frac_part.bytes().all(|b| b.is_ascii_digit())
+    {
+        return None;
+    }
+    let digits = format!("{int_part}{frac_part}");
+    let mut numer = BigInt::from_str(&digits).ok()?;
+    if neg {
+        numer = -numer;
+    }
+    let frac_len = i32::try_from(frac_part.len()).ok()?;
+    let shift = exp.checked_sub(frac_len)?;
+    if shift >= 0 {
+        let pow = BigInt::from(10u8).pow(u32::try_from(shift).ok()?);
+        Some(BigRational::from_integer(numer * pow))
+    } else {
+        let pow = BigInt::from(10u8).pow(u32::try_from(-shift).ok()?);
+        Some(BigRational::new(numer, pow))
+    }
+}
+
+fn format_tenths_days(span_us: i128) -> String {
+    let tenths_total = (span_us * 10 + DAY_US / 2) / DAY_US;
+    let whole = tenths_total / 10;
+    let tenths = tenths_total % 10;
+    format!("{whole}.{tenths}")
 }
 
 #[derive(Debug, Deserialize, Serialize)]
@@ -15,7 +106,7 @@ struct Policy {
     sensor_epoch: String,
     minimum_ledger_days: u64,
     new_skill_grace_days: u64,
-    max_candidate_fraction: f64,
+    max_candidate_fraction: Value,
     #[serde(default)]
     exempt: Value,
     #[serde(default)]
@@ -57,10 +148,9 @@ impl Policy {
         Ok(exempt)
     }
 
-    fn validate(&self) -> Result<BTreeMap<String, String>, Refusal> {
-        if !self.max_candidate_fraction.is_finite()
-            || !(0.0..=1.0).contains(&self.max_candidate_fraction)
-        {
+    fn validate(&self) -> Result<(BTreeMap<String, String>, BigRational), Refusal> {
+        let max_frac = parse_exact_fraction_value(&self.max_candidate_fraction)?;
+        if max_frac < BigRational::zero() || max_frac > BigRational::one() {
             return Err(invalid(
                 "max_candidate_fraction must be a finite number from 0 to 1",
             ));
@@ -69,7 +159,8 @@ impl Policy {
         if !valid_date(&self.sensor_epoch) {
             return Err(invalid("sensor_epoch must be a calendar date YYYY-MM-DD"));
         }
-        self.parse_exempt()
+        let exempt = self.parse_exempt()?;
+        Ok((exempt, max_frac))
     }
     fn normalized(&self, exempt: &BTreeMap<String, String>) -> Value {
         json!({"window_days":self.window_days,"sensor_epoch":self.sensor_epoch,
@@ -128,7 +219,7 @@ pub fn execute(payload: &Value) -> Result<Value, Refusal> {
         Some("validate_policy") => {
             let policy: Policy = serde_json::from_value(payload["policy"].clone())
                 .map_err(|e| invalid(e.to_string()))?;
-            let exempt = policy.validate()?;
+            let (exempt, _) = policy.validate()?;
             Ok(policy.normalized(&exempt))
         }
         Some("nominate") => {
@@ -139,7 +230,7 @@ pub fn execute(payload: &Value) -> Result<Value, Refusal> {
 }
 fn nominate(request: Request) -> Result<Value, Refusal> {
     let policy = request.policy;
-    let exemptions = policy.validate()?;
+    let (exemptions, max_fraction) = policy.validate()?;
     if request
         .last_used
         .values()
@@ -156,7 +247,8 @@ fn nominate(request: Request) -> Result<Value, Refusal> {
         (Some(_), Some(_)) => return Err(invalid("ledger end precedes its start")),
         _ => 0,
     };
-    let span_days = span_us as f64 / DAY_US as f64;
+    let minimum_span_us = i128::from(policy.minimum_ledger_days) * DAY_US;
+    let span_days_str = format_tenths_days(span_us);
     let cutoff = i128::from(request.now_us) - i128::from(policy.window_days) * DAY_US;
     let mut refusals = Vec::new();
     if policy
@@ -168,8 +260,8 @@ fn nominate(request: Request) -> Result<Value, Refusal> {
     {
         refusals.push("the policy records no human approval. AuthorityEffect: None -- an archive decision needs a standing human policy, and until approved_by is filled in there is nothing to act under.".to_owned());
     }
-    if span_days < policy.minimum_ledger_days as f64 {
-        refusals.push(format!("the ledger spans {span_days:.1} days; a {}-day window over that measures the sensor, not the garden. Keep harvesting until it reaches {} days.",policy.window_days,policy.minimum_ledger_days));
+    if span_us < minimum_span_us {
+        refusals.push(format!("the ledger spans {span_days_str} days; a {}-day window over that measures the sensor, not the garden. Keep harvesting until it reaches {} days.",policy.window_days,policy.minimum_ledger_days));
     }
     if request.last_used.is_empty() {
         refusals.push(format!("zero invocations recorded across {} packages. That is a sensor failure, not a garden of dead skills.",roster.len()));
@@ -199,9 +291,15 @@ fn nominate(request: Request) -> Result<Value, Refusal> {
         candidates.push(json!({"skill_id":name,"last_used":seen.map(|row| &row.date),"created":born.map(|row| &row.date)}));
     }
     if !roster.is_empty() {
-        let fraction = candidates.len() as f64 / roster.len() as f64;
-        if fraction > policy.max_candidate_fraction {
-            refusals.push(format!("{} of {} packages ({:.0}%) would be nominated, above the {:.0}% ceiling. Archiving that share of the garden in one action is a decision for a human, not the output of a script.", candidates.len(),roster.len(),fraction*100.0,policy.max_candidate_fraction*100.0));
+        let cand_count = BigInt::from(candidates.len());
+        let roster_count = BigInt::from(roster.len());
+        // Exact cross-multiplication: candidates / roster > max_fraction
+        if &cand_count * max_fraction.denom() > max_fraction.numer() * &roster_count {
+            let pct = BigRational::new(cand_count * BigInt::from(100), roster_count)
+                .round()
+                .to_integer();
+            let max_pct = (max_fraction * BigInt::from(100)).round().to_integer();
+            refusals.push(format!("{} of {} packages ({pct}%) would be nominated, above the {max_pct}% ceiling. Archiving that share of the garden in one action is a decision for a human, not the output of a script.", candidates.len(),roster.len()));
         }
     }
     if request.parity_green == Some(false) {
@@ -210,9 +308,11 @@ fn nominate(request: Request) -> Result<Value, Refusal> {
     if !refusals.is_empty() {
         candidates.clear();
     }
+    let span_days_json: Value =
+        serde_json::from_str(&span_days_str).map_err(|e| invalid(e.to_string()))?;
     Ok(
         json!({"refusals":refusals,"candidates":candidates,"exempt":exempt,"in_grace":in_grace,
-        "used_recently":used_recently,"roster_size":roster.len(),"span_days":span_days}),
+        "used_recently":used_recently,"roster_size":roster.len(),"span_days":span_days_json}),
     )
 }
 
@@ -307,7 +407,7 @@ impl BoundaryRecord2b075627 {
     }
 }
 
-// Computational-Profile: Numerical (floating-point convergence and error tolerance bound monitored)
+// Computational-Profile: ExactIntegerRational (zero floating-point arithmetic)
 
 #[cfg(test)]
 mod l4_boundary_tests_2b075627 {

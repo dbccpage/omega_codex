@@ -15,7 +15,7 @@ python -m pytest pfp_core/workflow_families/tests/test_families.py -q -k "WF18-"
 
 **The check:** `dossier_replay_reproduces_grades`. Only this check can certify; a model reply is evidence for it, never a verdict. The Rust host runs it: `pfp_operad family` reads the task, writes the prompt, refuses a prompt that carries a sealed value and returns the verdict. Python asks the model and carries the reply back.
 
-**Check (Rust):** [`code/rust/pfp_operads/src/families/wf18.rs`](../../code/rust/pfp_operads/src/families/wf18.rs) · **Registry entry and fixtures:** [`pfp_core/workflow_families/layer6.py`](../../pfp_core/workflow_families/layer6.py) (`DossierReplayCampaign`) · [tests](../../pfp_core/workflow_families/tests/test_families.py)
+**Check (Rust):** [`../../code/rust/protocol/pfp_operads/families/wf18.rs`](../../../../code/rust/protocol/pfp_operads/families/wf18.rs) · **Registry entry and fixtures:** [`pfp_core/workflow_families/layer6.py`](../../pfp_core/workflow_families/layer6.py) (`DossierReplayCampaign`) · [tests](../../pfp_core/workflow_families/tests/test_families.py)
 <!-- end generated -->
 
 **Kind:** harness gate. **Builds on:** [WF6](../wf06_dialect_sweep/README.md), [WF12](../wf12_mechanism_control_arms/README.md).

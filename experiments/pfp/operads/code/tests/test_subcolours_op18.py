@@ -157,6 +157,25 @@ class TestLifecycleFacets(unittest.TestCase):
         )
         self.assertFalse(unheld.is_executable)
 
+        retired = LifecycleFacets(
+            declaration=DeclarationFacet.DECLARED,
+            schema_binding=SchemaBindingFacet.BOUND,
+            executor_binding=ExecutorBindingFacet.BOUND,
+            validation=ValidationFacet.VALIDATED,
+            terms=TermsFacet.RETIRED,
+        )
+        self.assertFalse(retired.is_executable)
+
+    def test_terms_facet_parse_accepts_closed_values_and_refuses_legacy_or_non_str(self) -> None:
+        self.assertEqual(TermsFacet.parse("Unheld"), Ok(TermsFacet.UNHELD))
+        self.assertEqual(TermsFacet.parse("Held"), Ok(TermsFacet.HELD))
+        self.assertEqual(TermsFacet.parse("Retired"), Ok(TermsFacet.RETIRED))
+        for bad in ("Admitted", "held", 1, True):
+            res = TermsFacet.parse(bad)
+            self.assertIsInstance(res, Refusal, msg=f"Expected refusal for {bad!r}")
+            self.assertEqual(res.code, RefusalCode.FACET_INVALID)
+            self.assertEqual(res.authority_effect, AUTHORITY_EFFECT_NONE)
+
 
 class TestParityVectorsOp18(unittest.TestCase):
     def test_parity_vectors_subcolours_op18(self) -> None:

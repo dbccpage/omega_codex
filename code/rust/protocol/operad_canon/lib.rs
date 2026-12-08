@@ -165,3 +165,50 @@ impl OperadColour {
 pub const OPERAD_COLOURS: [&str; 10] = [
     "Audit", "Code", "Contract", "Diagram", "Ledger", "Paper", "Post", "Proof", "Receipt", "State",
 ];
+
+/// Lifecycle facet 5 of 5 under `Terms` terminology (`Unheld`, `Held`, `Retired`).
+///
+/// Replaces legacy `Admission` facet names while preserving [`TermsFacet::from_legacy_name`]
+/// for backward-compatible reading of `Unadmitted` / `Admitted`.
+#[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
+pub enum TermsFacet {
+    Unheld,
+    Held,
+    Retired,
+}
+
+impl TermsFacet {
+    pub const ALL: [TermsFacet; 3] = [
+        TermsFacet::Unheld,
+        TermsFacet::Held,
+        TermsFacet::Retired,
+    ];
+    pub const NAMES: &'static [&'static str] = &["Unheld", "Held", "Retired"];
+
+    pub const fn as_str(self) -> &'static str {
+        match self {
+            TermsFacet::Unheld => "Unheld",
+            TermsFacet::Held => "Held",
+            TermsFacet::Retired => "Retired",
+        }
+    }
+
+    pub fn from_name(name: &str) -> Option<TermsFacet> {
+        match name {
+            "Unheld" => Some(TermsFacet::Unheld),
+            "Held" => Some(TermsFacet::Held),
+            "Retired" => Some(TermsFacet::Retired),
+            _ => None,
+        }
+    }
+
+    /// Reads canonical `TermsFacet` names as well as legacy `Unadmitted` / `Admitted` aliases.
+    pub fn from_legacy_name(name: &str) -> Option<TermsFacet> {
+        match name {
+            "Unheld" | "Unadmitted" => Some(TermsFacet::Unheld),
+            "Held" | "Admitted" => Some(TermsFacet::Held),
+            "Retired" => Some(TermsFacet::Retired),
+            _ => None,
+        }
+    }
+}

@@ -1,0 +1,113 @@
+schema_version: moscow.operads.manifest.v1
+authority_effect: None
+genesis_effect: None
+terms:
+  holds_on:
+    - closed_c10
+    - settled_subcolours_8
+    - zero_float_exact_rationals
+    - non_authority_deliberation
+    - non_destructive_preservation
+  supplies_terms:
+    - canonical_moscow_operads_docs
+    - cross_repo_reconciliation_ledger
+    - offline_verification_commands
+  receipt_policy: "Prose carries zero enforcement authority; verification requires executed machine receipts."
+
+documents:
+  - path: experiments/anomalon/moscow/operads/README.md
+    role: canonical_index
+    summary: "Master index of Moscow Operads consolidation across Python, Rust, Lean 4, DAG, and Paper 008."
+  - path: experiments/anomalon/moscow/operads/00_source_map_and_reconciliation.md
+    role: source_map
+    summary: "Cross-repo inventory mapping existing operad docs, crates, Lean modules, and frozen boundaries."
+  - path: experiments/anomalon/moscow/operads/01_architecture_and_three_stratum_spec.md
+    role: architecture_spec
+    summary: "Three-stratum algebraic and wire specification (C_10 + OP-18 + TermsFacet, 5-tier + kernel + quotient, PromptColour + pfp_operads)."
+  - path: experiments/anomalon/moscow/operads/02_woland_swarm_operads_wiring.md
+    role: woland_wiring_spec
+    summary: "Woland swarm operads wiring: 5-seat blind protocol, 7-stage perimeter, TypedWolandOperad, BudgetLedger, TwoSignalDangerGate, and SYMBOL_GAME_PROTOCOL_V2."
+  - path: experiments/anomalon/moscow/operads/03_cross_repo_parity_and_decisions.md
+    role: parity_and_decisions
+    summary: "Status register for OP-01..OP-24, OP-DEC-01..06, OBS-03..06, OBS-10, W-02/W-03, and 6 mandatory negative controls."
+  - path: experiments/anomalon/moscow/operads/MANIFEST.yaml
+    role: manifest
+    summary: "Machine-readable manifest for canonical Moscow operads documentation."
+  - path: experiments/anomalon/moscow/operads/tests/test_moscow_operads_docs.py
+    role: verification_tests
+    summary: "Zero-mock pytest checking manifest paths, local links, claim hygiene, and zero legacy terminology."
+
+canonical_paper_paths:
+  - path: atlas/papers/008_proposal_fidelity_protocol/README.md
+    role: band_008_index
+  - path: atlas/papers/008_proposal_fidelity_protocol/change_log.md
+    role: band_008_changelog
+  - path: atlas/papers/008_proposal_fidelity_protocol/operads/README.md
+    role: canonical_operads_paper_index
+  - path: atlas/papers/008_proposal_fidelity_protocol/operads/paper.md
+    role: canonical_operads_paper
+  - path: atlas/papers/008_proposal_fidelity_protocol/operads/paper_claim_ledger.md
+    role: canonical_operads_claim_ledger
+  - path: atlas/papers/008_proposal_fidelity_protocol/operads/paper_change_log.md
+    role: canonical_operads_changelog
+  - path: atlas/papers/008_proposal_fidelity_protocol/operads/docs/reproduction.md
+    role: canonical_operads_reproduction
+  - path: atlas/papers/008_proposal_fidelity_protocol/operads/docs/source_provenance.json
+    role: canonical_operads_provenance
+  - path: atlas/papers/008_proposal_fidelity_protocol/operads/tests/test_operads_paper.py
+    role: canonical_operads_paper_tests
+
+upstream_sources:
+  - path: experiments/anomalon/operads/DESIGN.md
+    disposition: preserved_with_pointer
+  - path: experiments/anomalon/002_oeop/README.md
+    disposition: preserved_with_pointer
+  - path: experiments/anomalon/002_oeop/00_current_source_map.md
+    disposition: preserved_with_pointer
+  - path: experiments/anomalon/book/02_operads_and_ddc.md
+    disposition: preserved_reference
+  - path: experiments/pfp/operads/README.md
+    disposition: preserved_with_pointer
+  - path: experiments/pfp/operads/paper.md
+    disposition: preserved_with_pointer
+  - path: experiments/pfp/operads/paper_claim_ledger.md
+    disposition: preserved_reference
+  - path: experiments/pfp/docs/05_EXPANSION_PLAN_OPERADS.md
+    disposition: preserved_reference
+  - path: experiments/anomalon/woland/design/02_EXACT_OPERADS_AND_REUSE.md
+    disposition: preserved_reference
+  - path: experiments/anomalon/woland/design/P2_EXACT_OPERADS_AND_REUSE.md
+    disposition: preserved_reference
+  - path: experiments/anomalon/woland/design/P5_CROSS_PILLAR_SEAM_GLUING.md
+    disposition: preserved_reference
+  - path: experiments/woland_swarm/README.md
+    disposition: preserved_reference
+  - path: experiments/woland_swarm/DECISION_CLOSURE_REGISTER.md
+    disposition: preserved_reference
+  - path: atlas/papers/008_proposal_fidelity_protocol/pfp/018_pfp_operadic_composition_and_bounded_ddc_repair/README.md
+    disposition: preserved_with_pointer
+
+external_targets:
+  - path: experiments/anomalon/moscow/operads/dag/derivation_dag.json
+    milestone: M2
+    role: canonical_derivation_dag
+  - path: fm/lean/OmegaEngine/Moscow/Operads.lean
+    milestone: M3
+    role: canonical_lean_formalization
+  - path: code/rust/omega_engine/moscow/operads/Cargo.toml
+    milestone: M4
+    role: canonical_rust_crate
+  - path: experiments/pfp/pfp_core/workflow_families/tests/test_families.py
+    milestone: M5
+    role: python_48_family_alignment
+  - path: experiments/anomalon/operads/DECOMPOSITION_MANIFEST.yaml
+    milestone: M1b
+    role: manifest_count_sync_post_m4_m5
+
+verification_commands:
+  docs_and_paper:
+    - "py -3.12 -m pytest -q experiments/anomalon/moscow/operads/tests atlas/papers/008_proposal_fidelity_protocol/operads/tests --basetemp=.pytest_tmp_m1a"
+    - "py -3.12 -m unittest discover -s atlas/papers/008_proposal_fidelity_protocol/pfp/tools -p test_publication_checks.py -v"
+  reference_oracle:
+    - "py -3.12 -m unittest discover -s experiments/pfp/operads/code/tests -v"
+    - "cargo test --offline --manifest-path experiments/pfp/operads/code/rust/Cargo.toml"

@@ -25,6 +25,8 @@ last_verified: 2026-10-10
 
 # 008_oeop: Engine Operads (OEOP): Multicategories and Operads
 
+> **Canonical Consolidation Pointer:** The single canonical documentation hub for Moscow and Woland swarm operads is [`../moscow/operads/README.md`](../moscow/operads/README.md) (see also [`../../../atlas/papers/008_proposal_fidelity_protocol/operads/paper.md`](../../../atlas/papers/008_proposal_fidelity_protocol/operads/paper.md)). This educational strand (`atlas/`, `levels/`, `curriculum/`, `lean4/WasOperads.lean`) remains preserved in place.
+
 **AuthorityEffect:** None. Multi-agent workflows, operadic composition, and skill compilation documentation; no authorization is conferred.
 
 Current source on 2026-11-16: [00_current_source_map.md](00_current_source_map.md). The live package is `omega_engine_operads/`, including `skill_operad/`. There is no top-level `operads/` directory. Sections below that name OEWAS or a 2026-10 revision are kept as historical notes. `maturity: production` in the frontmatter is older than this map.

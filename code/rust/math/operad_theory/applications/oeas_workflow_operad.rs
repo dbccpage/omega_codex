@@ -2,10 +2,14 @@
 //!
 //! AuthorityEffect: None.
 
-use std::collections::HashSet;
+use std::collections::{BTreeSet, HashSet};
 use serde::{Deserialize, Serialize};
 use crate::foundation::{OperadColour, Operation, OperationId, OperadSignature, PlanarColoredOperad, PlanarTree};
-use crate::realization::OperadAlgebra;
+use crate::kernel::capability::{authorize_term, AgentLicense, LicensedTerm};
+use crate::kernel::model::AuthorityEffect;
+use crate::kernel::result::Refusal;
+use crate::kernel::terms::OperationTerm;
+use crate::realization::{planar_tree_to_operation_term, OperadAlgebra};
 
 pub const OEAS_ADMITTED_PORT_COLOURS: &[&str] = &[
     "State",
@@ -48,6 +52,37 @@ impl AgentCapabilitySlice {
     pub fn permits_skill(&self, skill_id: &str) -> bool {
         self.licensed_skills.contains(skill_id)
     }
+
+    /// Converts this capability slice into a frozen kernel [`AgentLicense`] (`AuthorityEffect: None`).
+    pub fn to_agent_license(&self) -> Result<AgentLicense, String> {
+        let allowed_op_keys: Vec<String> = self
+            .licensed_skills
+            .iter()
+            .map(|skill| format!("{skill}@1.0.0"))
+            .collect::<BTreeSet<_>>()
+            .into_iter()
+            .collect();
+        let allowed_colours: Vec<String> = self
+            .allowed_input_ports
+            .iter()
+            .chain(self.allowed_output_ports.iter())
+            .map(|c| c.as_str().to_owned())
+            .collect::<BTreeSet<_>>()
+            .into_iter()
+            .collect();
+        AgentLicense::new(
+            &self.agent_id,
+            allowed_op_keys,
+            allowed_colours,
+            vec!["oeas_workflow".to_owned()],
+            Vec::new(),
+            Vec::new(),
+            AuthorityEffect::None,
+            "active",
+            "sha256:0000000000000000000000000000000000000000000000000000000000000000",
+        )
+        .map_err(|e| e.to_string())
+    }
 }
 
 /// Applied workflow operad typing all skill generators and planar workflow trees.
@@ -60,7 +95,7 @@ impl OEASWorkflowOperad {
     pub fn new() -> Result<Self, String> {
         let mut operad = PlanarColoredOperad::new("OEAS_WorkflowOperad", true);
         for &c_name in OEAS_ADMITTED_PORT_COLOURS {
-            let c = OperadColour::new(c_name)?;
+            let c = OperadColour::try_admit(c_name).map_err(|e| e.to_string())?;
             operad.add_colour(c);
         }
         operad.ensure_identities();
@@ -84,8 +119,11 @@ impl OEASWorkflowOperad {
             return Err(format!("Cannot register skill '{}': unadmitted output port colour '{}'", s_id, output_port));
         }
 
-        let in_cols: Result<Vec<OperadColour>, String> = input_ports.iter().map(|&s| OperadColour::new(s)).collect();
-        let out_col = OperadColour::new(output_port)?;
+        let in_cols: Result<Vec<OperadColour>, String> = input_ports
+            .iter()
+            .map(|&s| OperadColour::try_admit(s).map_err(|e| e.to_string()))
+            .collect();
+        let out_col = OperadColour::try_admit(output_port).map_err(|e| e.to_string())?;
         let sig = OperadSignature::new(in_cols?, out_col);
 
         let op = Operation::new_generator(OperationId::new(&s_id)?, sig, description);
@@ -130,13 +168,72 @@ impl OEASWorkflowOperad {
         self.operad.partial_compose(root_op, child_op, slot_index)
     }
 
+    /// Authorizes an inert [`OperationTerm`] against an [`AgentCapabilitySlice`] via
+    /// [`crate::kernel::capability::authorize_term`].
+    pub fn authorize_slice_term(
+        &self,
+        slice: &AgentCapabilitySlice,
+        term: &OperationTerm,
+    ) -> Result<LicensedTerm, Refusal> {
+        let license = slice.to_agent_license().map_err(|msg| Refusal {
+            code: "INVALID_CAPABILITY_SLICE".into(),
+            message: msg,
+            locus: slice.agent_id.clone(),
+            details: Vec::new(),
+        })?;
+        authorize_term(&license, term)
+    }
+
+    /// Authorizes a [`PlanarTree`] against an [`AgentCapabilitySlice`] via
+    /// [`crate::kernel::capability::authorize_term`].
+    pub fn authorize_workflow_tree(
+        &self,
+        slice: &AgentCapabilitySlice,
+        tree: &PlanarTree,
+    ) -> Result<LicensedTerm, Refusal> {
+        let term = planar_tree_to_operation_term(tree).map_err(|msg| Refusal {
+            code: "INVALID_OPERATION_TERM".into(),
+            message: msg,
+            locus: tree.root.op_id.as_str().to_owned(),
+            details: Vec::new(),
+        })?;
+        self.authorize_slice_term(slice, &term)
+    }
+
     pub fn create_agent_interpreter(
         &self,
         agent_id: impl Into<String>,
-        _capability_slice: Option<AgentCapabilitySlice>,
+        capability_slice: Option<AgentCapabilitySlice>,
     ) -> OperadAlgebra {
         let a_id = agent_id.into();
-        OperadAlgebra::new(self.operad.clone(), format!("AgentInterpreter_{}", a_id), a_id)
+        let Some(slice) = capability_slice else {
+            return OperadAlgebra::new(self.operad.clone(), format!("AgentInterpreter_{}", a_id), a_id);
+        };
+        let mut confined = PlanarColoredOperad::new(self.operad.name.clone(), true);
+        for colour in self.operad.colours() {
+            if slice.allowed_input_ports.contains(colour)
+                || slice.allowed_output_ports.contains(colour)
+            {
+                confined.add_colour(colour.clone());
+            }
+        }
+        confined.ensure_identities();
+        for op in self.operad.operations().values() {
+            if op.is_identity() {
+                continue;
+            }
+            if slice.permits_skill(op.op_id.as_str())
+                && op.inputs().iter().all(|c| slice.allowed_input_ports.contains(c))
+                && slice.allowed_output_ports.contains(op.output())
+            {
+                let _ = confined.add_operation(op.clone());
+            }
+        }
+        let algebra = OperadAlgebra::new(confined, format!("AgentInterpreter_{}", a_id), a_id);
+        match slice.to_agent_license() {
+            Ok(license) => algebra.with_capability_license(license),
+            Err(err) => algebra.with_capability_license_error(err),
+        }
     }
 }
 
@@ -255,5 +352,99 @@ mod l4_boundary_tests_cf59dfd5 {
         assert!(zero_cap.is_err());
         assert_eq!(BoundaryErrorcf59dfd5::EmptyAdmission.violated_invariant(), "admitted_items >= 1");
         assert_eq!(BoundaryErrorcf59dfd5::CapacityZero.violated_invariant(), "capacity_bound >= 1");
+    }
+}
+
+#[cfg(test)]
+mod capability_slice_authorization_tests {
+    use super::*;
+    use std::collections::HashSet;
+
+    #[test]
+    fn capability_slice_wires_through_kernel_authorize_term() {
+        let mut wf = OEASWorkflowOperad::new().unwrap();
+        wf.register_skill("lint", &["Code"], "AuditFinding", "lint")
+            .unwrap();
+        wf.register_skill("forbidden", &["Code"], "AuditFinding", "forbidden")
+            .unwrap();
+
+        let tree_ok = wf.create_corolla("lint").unwrap();
+        let tree_forbidden = wf.create_corolla("forbidden").unwrap();
+
+        let slice = AgentCapabilitySlice::new(
+            "agent_techne",
+            HashSet::from(["lint".to_owned()]),
+            HashSet::from([OperadColour::try_admit("Code").unwrap()]),
+            HashSet::from([OperadColour::try_admit("AuditFinding").unwrap()]),
+        );
+
+        let interpreter = wf.create_agent_interpreter("agent_techne", Some(slice.clone()));
+        assert!(interpreter.capability_license().is_some());
+
+        let ok_outcome = interpreter.evaluate_tree(&tree_ok, &[serde_json::json!("x")], None);
+        assert!(ok_outcome.is_completed);
+
+        let denied = interpreter.evaluate_tree(&tree_forbidden, &[serde_json::json!("x")], None);
+        assert!(!denied.is_completed);
+        assert!(denied
+            .error_message
+            .unwrap()
+            .contains("OPERATION_CAPABILITY_ESCAPE"));
+
+        let term_ok = planar_tree_to_operation_term(&tree_ok).unwrap();
+        assert!(wf.authorize_slice_term(&slice, &term_ok).is_ok());
+    }
+
+    #[test]
+    fn overlapping_input_output_colours_deduplicate_into_valid_license() {
+        let mut wf = OEASWorkflowOperad::new().unwrap();
+        wf.register_skill("format", &["Code"], "Code", "format")
+            .unwrap();
+        let tree = wf.create_corolla("format").unwrap();
+
+        let slice = AgentCapabilitySlice::new(
+            "agent_endomorphism",
+            HashSet::from(["format".to_owned()]),
+            HashSet::from([OperadColour::try_admit("Code").unwrap()]),
+            HashSet::from([OperadColour::try_admit("Code").unwrap()]),
+        );
+        let license = slice.to_agent_license().expect("overlapping colours must deduplicate");
+        assert_eq!(license.allowed_colour_ids, vec!["Code".to_owned()]);
+
+        let interpreter = wf.create_agent_interpreter("agent_endomorphism", Some(slice));
+        assert!(interpreter.capability_license().is_some());
+        assert!(interpreter.capability_license_error().is_none());
+        let outcome = interpreter.evaluate_tree(&tree, &[serde_json::json!("src")], None);
+        assert!(outcome.is_completed);
+    }
+
+    #[test]
+    fn failed_license_construction_fails_closed_on_authorize_and_evaluate() {
+        let mut wf = OEASWorkflowOperad::new().unwrap();
+        wf.register_skill("lint", &["Code"], "AuditFinding", "lint")
+            .unwrap();
+        let tree = wf.create_corolla("lint").unwrap();
+
+        let invalid_slice = AgentCapabilitySlice::new(
+            "",
+            HashSet::from(["lint".to_owned()]),
+            HashSet::from([OperadColour::try_admit("Code").unwrap()]),
+            HashSet::from([OperadColour::try_admit("AuditFinding").unwrap()]),
+        );
+        assert!(invalid_slice.to_agent_license().is_err());
+
+        let interpreter = wf.create_agent_interpreter("agent_bad", Some(invalid_slice));
+        assert!(interpreter.capability_license().is_none());
+        assert!(interpreter.capability_license_error().is_some());
+
+        let auth_err = interpreter.authorize_tree(&tree).unwrap_err();
+        assert!(auth_err.contains("CAPABILITY_LICENSE_INVALID"));
+
+        let outcome = interpreter.evaluate_tree(&tree, &[serde_json::json!("x")], None);
+        assert!(!outcome.is_completed);
+        assert!(outcome
+            .error_message
+            .unwrap()
+            .contains("CAPABILITY_LICENSE_INVALID"));
     }
 }

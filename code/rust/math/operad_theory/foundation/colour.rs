@@ -4,6 +4,8 @@
 
 use std::fmt;
 use serde::{Deserialize, Serialize};
+use super::colour_catalog::{admit_colour, ColourCatalogRefusal};
+use super::span_operand::ADMITTED_FINITE_COLOURS;
 
 /// Exact-type multi-sorted colour representing a wire or port boundary.
 #[derive(Debug, Clone, PartialEq, Eq, Hash, PartialOrd, Ord, Serialize, Deserialize)]
@@ -13,6 +15,10 @@ pub struct OperadColour {
 
 impl OperadColour {
     /// Creates a validated, non-empty OperadColour.
+    ///
+    /// Prefer [`OperadColour::try_admit`] (catalog-admitted) or [`OperadColour::try_admit_c10`]
+    /// (closed `C_10` only) at protocol boundaries. `new` is preserved for generic algebraic
+    /// constructions over arbitrary finite sort labels.
     pub fn new(name: impl Into<String>) -> Result<Self, String> {
         let n = name.into();
         let trimmed = n.trim();
@@ -22,6 +28,42 @@ impl OperadColour {
         Ok(Self {
             name: trimmed.to_string(),
         })
+    }
+
+    /// Admits a colour listed in `catalog/operad_colours.v1.json` (the 5 declared families
+    /// including `oeas_port`, plus the 15 `declared_extensions`), refusing any other name with
+    /// [`ColourCatalogRefusal::UndeclaredColour`] (`UNDECLARED_COLOUR`).
+    pub fn try_admit(name: impl AsRef<str>) -> Result<Self, ColourCatalogRefusal> {
+        let trimmed = name.as_ref().trim();
+        admit_colour(trimmed)?;
+        Ok(Self {
+            name: trimmed.to_string(),
+        })
+    }
+
+    /// Strict closed `C_10` gating (`ADMITTED_FINITE_COLOURS` only), distinct from
+    /// catalog-wide [`OperadColour::try_admit`].
+    pub fn try_admit_c10(name: impl AsRef<str>) -> Result<Self, ColourCatalogRefusal> {
+        let trimmed = name.as_ref().trim();
+        if ADMITTED_FINITE_COLOURS.contains(&trimmed) {
+            Ok(Self {
+                name: trimmed.to_string(),
+            })
+        } else {
+            Err(ColourCatalogRefusal::UndeclaredColour {
+                name: trimmed.to_string(),
+            })
+        }
+    }
+
+    /// Returns `true` iff this colour belongs to the strict closed `C_10` universe.
+    pub fn is_c10(&self) -> bool {
+        ADMITTED_FINITE_COLOURS.contains(&self.name.as_str())
+    }
+
+    /// Returns `true` iff this colour is admitted by `catalog/operad_colours.v1.json`.
+    pub fn is_catalog_admitted(&self) -> bool {
+        admit_colour(&self.name).is_ok()
     }
 
     pub fn as_str(&self) -> &str {
@@ -147,5 +189,20 @@ mod signature_slot_tests {
             })
         ));
         assert!(OperadColour::new("  ").is_err());
+    }
+
+    #[test]
+    fn try_admit_enforces_catalog_and_distinguishes_c10() {
+        assert!(OperadColour::try_admit("Code").is_ok());
+        assert!(OperadColour::try_admit("AuditFinding").is_ok());
+        assert!(OperadColour::try_admit("TorusBox5D").is_ok());
+        let err = OperadColour::try_admit("w03_foreign_colour").unwrap_err();
+        assert!(err.to_string().starts_with("UNDECLARED_COLOUR:"));
+
+        assert!(OperadColour::try_admit_c10("Code").is_ok());
+        assert!(OperadColour::try_admit_c10("AuditFinding").is_err());
+        assert!(OperadColour::try_admit_c10("TorusBox5D").is_err());
+        assert!(OperadColour::try_admit("AuditFinding").unwrap().is_catalog_admitted());
+        assert!(!OperadColour::try_admit("AuditFinding").unwrap().is_c10());
     }
 }

@@ -13,6 +13,7 @@ pub mod skill_listing;
 pub mod workflow;
 pub mod workflow_quotient;
 
+pub use omega_operad_canon::TermsFacet;
 pub use workflow_quotient::{
     CandidateWorkflowSpec, OperationalQuotientReport, OperationalWorkflowQuotient,
     QuotientClassRepresentative, TreeCompositionWitness, WorkflowStageSpec,

@@ -232,3 +232,29 @@ related_upstream_design_docs:
     location: experiments/anomalon/woland/90_DECOMPOSITION_AND_RECOMPOSITION_BLUEPRINT.md
     category: upstream_woland_blueprint
     summary: "Decomposition and recomposition blueprint identifying canonical Rust owners, immune/JSON consolidation cuts, and negative empirical controls."
+
+moscow_canonical_operads_docs:
+  - name: moscow/operads/README.md
+    location: experiments/anomalon/moscow/operads/README.md
+    category: canonical_operads_index
+    summary: "Single canonical documentation index for Moscow and Woland swarm operads (linking Paper 008, source map, 3-stratum spec, Woland wiring, and parity register)."
+  - name: moscow/operads/00_source_map_and_reconciliation.md
+    location: experiments/anomalon/moscow/operads/00_source_map_and_reconciliation.md
+    category: canonical_operads_source_map
+    summary: "Cross-repo inventory mapping existing operad docs, crates, Lean modules, and frozen boundaries across Worlds A, B, and C."
+  - name: moscow/operads/01_architecture_and_three_stratum_spec.md
+    location: experiments/anomalon/moscow/operads/01_architecture_and_three_stratum_spec.md
+    category: canonical_operads_architecture
+    summary: "Three-stratum algebraic and wire specification (C_10 + OP-18 + TermsFacet, 5-tier + kernel + quotient, PromptColour + pfp_operads)."
+  - name: moscow/operads/02_woland_swarm_operads_wiring.md
+    location: experiments/anomalon/moscow/operads/02_woland_swarm_operads_wiring.md
+    category: canonical_operads_woland_wiring
+    summary: "End-to-end Woland swarm operads wiring across 5-seat protocol, 7-stage perimeter, TypedWolandOperad, BudgetLedger, TwoSignalDangerGate, and SYMBOL_GAME_PROTOCOL_V2."
+  - name: moscow/operads/03_cross_repo_parity_and_decisions.md
+    location: experiments/anomalon/moscow/operads/03_cross_repo_parity_and_decisions.md
+    category: canonical_operads_parity
+    summary: "Status matrix for OP-01..OP-24, OP-DEC-01..06, OBS-03..06, OBS-10, W-02/W-03, and all 6 mandatory negative controls."
+  - name: moscow/operads/MANIFEST.yaml
+    location: experiments/anomalon/moscow/operads/MANIFEST.yaml
+    category: canonical_operads_manifest
+    summary: "Machine-readable manifest for canonical Moscow operads documentation and verification targets."

@@ -1,5 +1,7 @@
 # PFP Operads Experiment (`v0.0`)
 
+> **Canonical Consolidation Pointer:** The single canonical documentation hub for consolidated Moscow and Woland swarm operads is [`../../anomalon/moscow/operads/README.md`](../../anomalon/moscow/operads/README.md), and the canonical Archive Band 008 operads paper is [`../../../atlas/papers/008_proposal_fidelity_protocol/operads/paper.md`](../../../atlas/papers/008_proposal_fidelity_protocol/operads/paper.md). This `v0.0` + `OP-18` experiment remains preserved intact as the isolated reference oracle (`OP-DEC-01`).
+
 **AuthorityEffect:** None.  
 **GenesisEffect:** None.  
 **DAG Status:** Nothing landed in `dag/derivation_dag.json` yet (standalone experiment under `experiments/pfp/operads/`, per [`experiments/README.md`](../../README.md)).  

@@ -227,7 +227,7 @@ class ImmuneFailureClassification(HostedFamily):
 
 # ---------------------------------------------------------------- dossier replay
 
-# SHA-256 of ``code/rust/pfp_operads/src/families/duality.rs`` with LF line endings: the grader
+# SHA-256 of ``code/rust/protocol/pfp_operads/families/duality.rs`` with LF line endings: the grader
 # the Rust host runs. Editing that file changes it, and ``test_the_duality_pin_is_the_rust_source``
 # fails until this line says so.
 GRADER_PIN = '1826acc6396ecf8afe6ece7bedd0e65db8d52abb95911b8970f409c70ba83a52'

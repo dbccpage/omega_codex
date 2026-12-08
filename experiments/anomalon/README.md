@@ -1,5 +1,7 @@
 # Moscow ("Anomalon") Phase 1 Architecture Index
 
+> **Canonical Operads Consolidation:** The single canonical documentation folder for Moscow and Woland swarm operads is [`moscow/operads/README.md`](moscow/operads/README.md), paired with the canonical operads paper [`../../atlas/papers/008_proposal_fidelity_protocol/operads/paper.md`](../../atlas/papers/008_proposal_fidelity_protocol/operads/paper.md). Existing Phase 1 files remain preserved in place.
+
 **AuthorityEffect:** None.  
 **GenesisEffect:** None.  
 **Observed Commits:** `omega_codex_1@0f84e12180`, `anomalon@5b766e181b8d00f8dcfd88a8e36a2a45ca412497` (`#1790`), `code/rust/anomalon/inventory.tsv` SHA-256 baseline.  

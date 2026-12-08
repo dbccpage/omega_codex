@@ -12,6 +12,7 @@ Grades are int or fractions.Fraction. Float values are refused.
 from __future__ import annotations
 
 from dataclasses import dataclass, fields
+from enum import Enum
 import hashlib
 import json
 from fractions import Fraction
@@ -25,12 +26,127 @@ MIN_TREG_SAMPLES = 10
 MAX_FALSE_DISCOVERY = Fraction(1, 10)
 TREG_POLICY_ID = "omega.eis.false-discovery-proportion.v1"
 INHERITANCE_RELATIONSHIPS = frozenset({"DirectMutation", "Repair", "Retry"})
-BIRTH_CUSTODY = frozenset({"Wild", "Candidate", "Reviewed", "Admitted", "Suspended", "Revoked"})
+BIRTH_CUSTODY = frozenset(
+    {"Wild", "Candidate", "Reviewed", "Held", "Admitted", "Suspended", "Revoked"}
+)
+
+C_10_COLOURS: tuple[str, ...] = (
+    "Audit",
+    "Code",
+    "Contract",
+    "Diagram",
+    "Ledger",
+    "Paper",
+    "Post",
+    "Proof",
+    "Receipt",
+    "State",
+)
+_C_10_SET = frozenset(C_10_COLOURS)
+
+SETTLED_SUBCOLOURS: tuple[str, ...] = (
+    "Audit.hype_hits",
+    "Audit.layout_findings",
+    "Audit.lint_diff",
+    "Audit.sfh_findings",
+    "Audit.shadow_violations",
+    "Audit.verdict",
+    "Code.purged",
+    "Ledger.source_hashes",
+)
+_SETTLED_SUBCOLOUR_SET = frozenset(SETTLED_SUBCOLOURS)
+
+FACET_NAMES: tuple[str, ...] = (
+    "Declaration",
+    "SchemaBinding",
+    "ExecutorBinding",
+    "Validation",
+    "Terms",
+)
+
+
+class TermsFacet(str, Enum):
+    """Fifth orthogonal lifecycle axis (Terms rather than legacy terminology)."""
+
+    UNHELD = "Unheld"
+    HELD = "Held"
+    RETIRED = "Retired"
+
+
+class BirthCustody(str, Enum):
+    """Terms-aligned prompt genome custody states (Held replaces legacy Admitted)."""
+
+    WILD = "Wild"
+    CANDIDATE = "Candidate"
+    REVIEWED = "Reviewed"
+    HELD = "Held"
+    SUSPENDED = "Suspended"
+    REVOKED = "Revoked"
+
+
+def normalize_birth_custody(value: object) -> str:
+    """Validate birth custody and normalize legacy compatibility token to 'Held'."""
+    if type(value) is BirthCustody:
+        return value.value
+    if type(value) is not str or value not in BIRTH_CUSTODY:
+        raise ValueError("BIRTH_CUSTODY_UNKNOWN")
+    if value == "Admitted":
+        return BirthCustody.HELD.value
+    return value
+
+
+def parse_terms_facet(raw: object) -> TermsFacet:
+    """Parse an exact TermsFacet value without silent coercion."""
+    if type(raw) is TermsFacet:
+        return raw
+    if type(raw) is not str:
+        raise TypeError("FACET_INVALID: TermsFacet must be str")
+    for member in TermsFacet:
+        if member.value == raw:
+            return member
+    raise ValueError(f"FACET_INVALID: invalid TermsFacet {raw!r}")
+
+
+def parse_c10_port(raw: object) -> tuple[str, str | None]:
+    """Validate a C_10 base colour or settled OP-18 Base.sub subcolour."""
+    if type(raw) is not str:
+        raise TypeError("OI2_PORT: port colour must be str")
+    if "." not in raw:
+        if raw not in _C_10_SET:
+            raise ValueError(f"OI2_PORT: {raw!r} is outside closed C_10")
+        return (raw, None)
+    if raw not in _SETTLED_SUBCOLOUR_SET:
+        raise ValueError(f"OI2_PORT: {raw!r} is outside settled OP-18 subcolours")
+    base = raw.split(".", 1)[0]
+    return (base, raw)
+
+
+def erase_port(raw: object) -> str:
+    """Erase a C_10 port or settled OP-18 subcolour onto its base C_10 colour."""
+    base, _sub = parse_c10_port(raw)
+    return base
+
+
+def check_exact_subcolour(expected: object, actual: object) -> tuple[str, str]:
+    """Strict OP-18 subcolour port match (swap falsifier raises COLOUR_MISMATCH)."""
+    exp_base, exp_sub = parse_c10_port(expected)
+    act_base, act_sub = parse_c10_port(actual)
+    if exp_sub is None or act_sub is None:
+        raise ValueError("OI2_PORT: strict Base.sub subcolour required")
+    if act_sub != exp_sub:
+        raise ValueError(
+            f"COLOUR_MISMATCH: expected {exp_sub!r}, got {act_sub!r} "
+            f"(erased bases: {exp_base!r} vs {act_base!r})"
+        )
+    return (act_base, act_sub)
 DEFAULT_BOUNDARIES = frozenset(
     {"system_framing", "type_signatures", "claim_hygiene", "authority_effect", "core"}
 )
 FORBIDDEN_OBSERVERS = frozenset(
     {"MODEL", "LLM", "AGENT", "DETECTOR", "MATCHER", "derived_from_signal1"}
+)
+_FORBIDDEN_OBSERVERS_NORMALIZED = frozenset(
+    name.strip().lower() for name in FORBIDDEN_OBSERVERS
 )
 GENOME_FIELD_NAMES = (
     "prompt_id",
@@ -173,6 +289,32 @@ class OperationalWorkflowQuotient:
             reduced.append(stage)
         return tuple(reduced)
 
+    @classmethod
+    def validate_and_reduce_c10_stages(
+        cls,
+        stages: Sequence[WorkflowStageSpec],
+    ) -> Receipt:
+        """Validate closed C_10 / OP-18 port colours, collapse adjacent idempotents, and emit Receipt."""
+        if not stages:
+            raise ValueError("EMPTY_WORKFLOW_STAGES")
+        for stage in stages:
+            if type(stage) is not WorkflowStageSpec:
+                raise TypeError("stages must be WorkflowStageSpec values")
+            parse_c10_port(stage.input_colour)
+            parse_c10_port(stage.output_colour)
+        reduced = cls.validate_and_reduce_stages(stages)
+        return Receipt(
+            code="OPERATIONAL_WORKFLOW_QUOTIENT_C10",
+            accepted=True,
+            holds_on="closed C_10 and OP-18 settled subcolour ports",
+            supplies_terms=("exact port colour matching", "adjacent idempotent collapse", "Receipt"),
+            payload=(
+                ("reduced_op_ids", tuple(stage.op_id for stage in reduced)),
+                ("erased_inputs", tuple(erase_port(stage.input_colour) for stage in reduced)),
+                ("erased_outputs", tuple(erase_port(stage.output_colour) for stage in reduced)),
+            ),
+        )
+
 
 def _stage(op_id: str, idempotent: bool) -> WorkflowStageSpec:
     return WorkflowStageSpec(
@@ -276,7 +418,11 @@ class TwoSignalDangerGate:
         signal_two = _require_bool(signal2, "signal2")
         if observer_id is not None and type(observer_id) is not str:
             raise TypeError("observer_id must be str or None")
-        if signal_two is True and observer_id in FORBIDDEN_OBSERVERS:
+        if (
+            signal_two is True
+            and observer_id is not None
+            and observer_id.strip().lower() in _FORBIDDEN_OBSERVERS_NORMALIZED
+        ):
             return self._collapse("signal 2 observer is not an independent host observer")
         if signal_two is True and signal_one is False:
             return self._collapse("signal 2 alone")
@@ -449,6 +595,23 @@ class PromptGenomeV1:
             raise ValueError("GENERATION_OUT_OF_RANGE")
         if self.birth_custody not in BIRTH_CUSTODY:
             raise ValueError("BIRTH_CUSTODY_UNKNOWN")
+        if type(self.parents) is not tuple:
+            raise ValueError("BAD_PARENT")
+        parent_generations: list[int] = []
+        for parent in self.parents:
+            if type(parent) is not tuple or len(parent) != 4:
+                raise ValueError("BAD_PARENT")
+            if any(type(parent[index]) is not str or not parent[index] for index in range(3)):
+                raise ValueError("BAD_PARENT")
+            parent_gen = _require_int(parent[3], "parent_generation")
+            if parent_gen < 0:
+                raise ValueError("GENERATION_OUT_OF_RANGE")
+            parent_generations.append(parent_gen)
+        if parent_generations:
+            if self.generation <= max(parent_generations) or self.generation != 1 + max(parent_generations):
+                raise ValueError("DERIVED_FIELD_MISMATCH")
+        elif self.generation != 0:
+            raise ValueError("DERIVED_FIELD_MISMATCH")
         expected = _genome_digest(
             self.source_packet_refs,
             self.domain_model,
@@ -458,6 +621,11 @@ class PromptGenomeV1:
         )
         if self.prompt_id != expected:
             raise ValueError("GENOME_IDENTITY_MISMATCH")
+
+
+def _reject_string_like_sequence(value: object, label: str) -> None:
+    if isinstance(value, (str, bytes, bytearray, memoryview)):
+        raise TypeError(f"{label} must be a non-string sequence")
 
 
 def create_prompt_genome(
@@ -472,6 +640,14 @@ def create_prompt_genome(
 ) -> PromptGenomeV1:
     """Build an eight-field genome. Generation follows the parent generations."""
     generation = _require_int(declared_generation, "declared_generation")
+    if generation < 0:
+        raise ValueError("GENERATION_OUT_OF_RANGE")
+    _reject_string_like_sequence(source_packet_refs, "source_packet_refs")
+    _reject_string_like_sequence(domain_model, "domain_model")
+    _reject_string_like_sequence(parents, "parents")
+    _reject_string_like_sequence(protected_spans, "protected_spans")
+    _reject_string_like_sequence(allowed_boundary_names, "allowed_boundary_names")
+    normalized_custody = normalize_birth_custody(birth_custody)
     refs = tuple(source_packet_refs)
     model = tuple(domain_model)
     parent_rows = tuple(parents)
@@ -488,7 +664,12 @@ def create_prompt_genome(
             raise ValueError("BAD_PARENT")
         if any(type(parent[index]) is not str or not parent[index] for index in range(3)):
             raise ValueError("BAD_PARENT")
-        parent_generations.append(_require_int(parent[3], "parent_generation"))
+        parent_gen = _require_int(parent[3], "parent_generation")
+        if parent_gen < 0:
+            raise ValueError("GENERATION_OUT_OF_RANGE")
+        parent_generations.append(parent_gen)
+    if parent_generations and generation <= max(parent_generations):
+        raise ValueError("DERIVED_FIELD_MISMATCH")
     expected_generation = (1 + max(parent_generations)) if parent_generations else 0
     if generation != expected_generation:
         raise ValueError("DERIVED_FIELD_MISMATCH")
@@ -498,14 +679,14 @@ def create_prompt_genome(
             raise TypeError("protected_spans must be ProtectedSpanV1")
         if span.name not in allowed:
             raise ValueError("PROTECTED_BOUNDARY_UNRESOLVED")
-    prompt_id = _genome_digest(refs, model, parent_rows, birth_custody, spans)
+    prompt_id = _genome_digest(refs, model, parent_rows, normalized_custody, spans)
     return PromptGenomeV1(
         prompt_id=prompt_id,
         source_packet_refs=refs,
         domain_model=model,
         parents=parent_rows,
         generation=generation,
-        birth_custody=birth_custody,
+        birth_custody=normalized_custody,
         protected_spans=spans,
         authority_effect=None,
     )
@@ -722,6 +903,10 @@ def run_declared_controls() -> tuple[Receipt, ...]:
 
 __all__ = [
     "AUTHORITY_EFFECT",
+    "BIRTH_CUSTODY",
+    "BirthCustody",
+    "C_10_COLOURS",
+    "FACET_NAMES",
     "FdpRefusal",
     "GateReceipt",
     "GENOME_FIELD_NAMES",
@@ -734,6 +919,8 @@ __all__ = [
     "ProtectedSpanV1",
     "Receipt",
     "RetrievedPrecedent",
+    "SETTLED_SUBCOLOURS",
+    "TermsFacet",
     "TregSupervisor",
     "TwoSignalDangerGate",
     "WorkflowStageSpec",
@@ -741,10 +928,15 @@ __all__ = [
     "attenuation",
     "authorized_by",
     "causal_witness_digest",
+    "check_exact_subcolour",
     "create_prompt_genome",
+    "erase_port",
     "hill_response",
     "idempotent_collapse_and_order_split",
     "inheritance_edge",
+    "normalize_birth_custody",
+    "parse_c10_port",
+    "parse_terms_facet",
     "require_causal",
     "require_hill_coefficient",
     "retrieved_precedent",

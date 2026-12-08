@@ -51,6 +51,9 @@ def _load_contracts_module():
     return module
 
 
+CACHE_DIR_NAMES = {"__pycache__", ".pytest_cache", "target", ".lake"}
+
+
 def _disk_file_counts(rel_path: str) -> tuple[int, int]:
     target = REPO_ROOT / rel_path
     assert target.exists(), f"missing path: {rel_path}"
@@ -60,7 +63,7 @@ def _disk_file_counts(rel_path: str) -> tuple[int, int]:
     non_cache = [
         p
         for p in all_files
-        if not (set(p.parts) & {"__pycache__", ".pytest_cache"})
+        if not (set(p.parts) & CACHE_DIR_NAMES)
     ]
     return (len(non_cache), len(all_files))
 
@@ -89,18 +92,25 @@ def test_decomposition_manifest_schema_paths_and_counts() -> None:
     assert len(owned_pfp) == len(expected_pfp_paths)
 
     for entry in owned_pfp:
-        non_cache, raw = _disk_file_counts(entry["path"])
-        assert entry["file_count"] == non_cache, entry["path"]
-        assert entry["disposition"]
-        if "raw_disk_file_count" in entry:
-            assert entry["raw_disk_file_count"] == raw
-        if "rs_count" in entry:
-            rs_files = [
-                p
-                for p in (REPO_ROOT / entry["path"]).rglob("*.rs")
-                if p.is_file()
-            ]
-            assert entry["rs_count"] == len(rs_files), entry["path"]
+        if entry.get("present_on_disk", True):
+            non_cache, raw = _disk_file_counts(entry["path"])
+            assert entry["file_count"] == non_cache, entry["path"]
+            assert entry["disposition"]
+            if "raw_disk_file_count" in entry:
+                assert entry["raw_disk_file_count"] == raw
+            if "rs_count" in entry:
+                rs_files = [
+                    p
+                    for p in (REPO_ROOT / entry["path"]).rglob("*.rs")
+                    if p.is_file() and not (set(p.parts) & CACHE_DIR_NAMES)
+                ]
+                assert entry["rs_count"] == len(rs_files), entry["path"]
+        else:
+            assert not (REPO_ROOT / entry["path"]).exists(), entry["path"]
+            assert entry["disposition"]
+            assert entry["file_count"] == 0, entry["path"]
+            if "rs_count" in entry:
+                assert entry["rs_count"] == 0, entry["path"]
 
     operads_entry = next(
         e for e in owned_pfp if e["path"] == "experiments/pfp/operads"
@@ -121,7 +131,7 @@ def test_decomposition_manifest_schema_paths_and_counts() -> None:
                 rs_files = [
                     p
                     for p in (REPO_ROOT / entry["path"]).rglob("*.rs")
-                    if p.is_file()
+                    if p.is_file() and not (set(p.parts) & CACHE_DIR_NAMES)
                 ]
                 assert entry["rs_count"] == len(rs_files), entry["path"]
 

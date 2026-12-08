@@ -9,8 +9,6 @@ importing ``eis`` internals (``RQ-OP-02``, ``OPP-11``) and exact integer /
 ``RQ-OP-03``).
 """
 
-from __future__ import annotations
-
 from dataclasses import dataclass
 from enum import Enum
 from fractions import Fraction
@@ -140,6 +138,52 @@ class ThresholdGateReceiptV1:
     max_candidate_fraction: Fraction
     reasons: tuple[str, ...]
     authority_effect: str = "None"
+
+    def __post_init__(self) -> None:
+        if self.authority_effect != "None":
+            raise ValueError("authority_effect must remain 'None'")
+        if (
+            type(self.passed) is not bool
+            or type(self.span_passed) is not bool
+            or type(self.fraction_passed) is not bool
+        ):
+            raise ValueError("passed, span_passed, and fraction_passed must be bool")
+        span = _require_exact_int(self.span_us, "span_us")
+        min_span = _require_exact_int(self.minimum_span_us, "minimum_span_us")
+        candidates = _require_exact_int(self.candidates_count, "candidates_count")
+        roster = _require_exact_int(self.roster_size, "roster_size")
+        if span < 0 or min_span < 0 or candidates < 0 or roster < 0:
+            raise ValueError("span and count fields must be >= 0")
+        if candidates > roster:
+            raise ValueError("candidates_count cannot exceed roster_size")
+        if type(self.candidate_fraction) is not Fraction or type(self.max_candidate_fraction) is not Fraction:
+            raise ValueError("fraction fields must be exact fractions.Fraction")
+        if self.max_candidate_fraction < Fraction(0, 1) or self.max_candidate_fraction > Fraction(1, 1):
+            raise ValueError("max_candidate_fraction must lie in [0, 1]")
+        expected_fraction = Fraction(0, 1) if roster == 0 else Fraction(candidates, roster)
+        if self.candidate_fraction != expected_fraction:
+            raise ValueError("candidate_fraction does not match candidates_count / roster_size")
+        expected_span_passed = span >= min_span
+        if self.span_passed is not expected_span_passed:
+            raise ValueError("span_passed does not match span_us >= minimum_span_us")
+        expected_fraction_passed = (
+            True
+            if roster == 0
+            else (
+                candidates * self.max_candidate_fraction.denominator
+                <= self.max_candidate_fraction.numerator * roster
+            )
+        )
+        if self.fraction_passed is not expected_fraction_passed:
+            raise ValueError("fraction_passed does not match candidate_fraction <= max_candidate_fraction")
+        if self.passed is not (self.span_passed and self.fraction_passed):
+            raise ValueError("passed must equal span_passed and fraction_passed")
+        if type(self.reasons) is not tuple or any(type(r) is not str or not r.strip() for r in self.reasons):
+            raise ValueError("reasons must be a tuple of non-empty strings")
+        if self.passed and self.reasons != ():
+            raise ValueError("passing receipt must have empty reasons")
+        if not self.passed and not self.reasons:
+            raise ValueError("failing receipt must carry at least one reason")
 
 
 @dataclass(frozen=True)

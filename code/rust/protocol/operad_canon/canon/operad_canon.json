@@ -75,12 +75,24 @@
       "values": ["Unchecked", "Validated", "Failed"]
     },
     {
-      "id": "lifecycle_admission",
+      "id": "lifecycle_terms",
       "family": "capabilities_and_lifecycle",
-      "description": "Lifecycle facet 5 of 5, the admission state.",
+      "description": "Lifecycle facet 5 of 5, whether the operation holds on declared terms.",
       "status": "SETTLED",
       "closed": true,
-      "values": ["Unadmitted", "Admitted", "Retired"]
+      "values": ["Unheld", "Held", "Retired"],
+      "note": "Canonical replacement for legacy lifecycle_admission.",
+      "legacy_map": {"Unadmitted": "Unheld", "Admitted": "Held", "lifecycle_admission": "lifecycle_terms"}
+    },
+    {
+      "id": "lifecycle_admission",
+      "family": "capabilities_and_lifecycle",
+      "description": "Lifecycle facet 5 of 5, backward-compatible legacy alias for lifecycle_terms.",
+      "status": "SETTLED",
+      "closed": true,
+      "values": ["Unadmitted", "Admitted", "Retired"],
+      "note": "Backward-compatible alias retained alongside lifecycle_terms.",
+      "legacy_map": {"Unadmitted": "Unheld", "Admitted": "Held", "lifecycle_admission": "lifecycle_terms"}
     },
     {
       "id": "lifecycle_stage_legacy",
@@ -120,11 +132,12 @@
     {
       "id": "operand_colour",
       "family": "colours_and_wires",
-      "description": "Source and target colours that registered operands declare; they should be operad colours.",
-      "status": "PROPOSED",
+      "description": "Source and target colours that registered operands declare; settled on closed C_10.",
+      "status": "SETTLED",
       "closed": true,
       "values": ["Audit", "Code", "Contract", "Diagram", "Ledger", "Paper", "Post", "Proof", "Receipt", "State"],
-      "decision": "Four of the seven operands use Open and Closed as colours. These are not colours: they describe the obstruction before and after the operand (an open obstruction, then a closed one). Proposed: replace them with the operad colours of the actual input and output, and keep before and after in obstruction_signature."
+      "note": "Settled on closed C_10; obstruction before/after state lives in obstruction_signature.",
+      "legacy_map": {"Open": "(moved to obstruction_signature)", "Closed": "(moved to obstruction_signature)"}
     },
     {
       "id": "prompt_colour",
@@ -361,10 +374,10 @@
       "id": "obstruction_class",
       "family": "operands",
       "description": "The diagnostic class an operand addresses (GTLA invariant 6, diagnostic class axis).",
-      "status": "PROPOSED",
+      "status": "SETTLED",
       "closed": true,
       "values": ["ExactRepair", "ClosedResidual", "OpenObstruction"],
-      "decision": "The schema and GTLA invariant 6 fix the diagnostic axis at three values, but three operands use EvidenceLeakage, SchemaCoercion and SmuggledAxiom. These are failure classes, not diagnostic classes. Using them here mixes the failure axis into the diagnostic axis, which GTLA invariant 4 forbids. Proposed: give each of those operands a diagnostic class, and record its failure class in a separate failure_class field."
+      "note": "Diagnostic class axis separated from failure_class per GTLA invariants 4 and 6."
     },
     {
       "id": "operand_carrier_kind",
@@ -378,11 +391,12 @@
       "id": "operand_ddc_motif",
       "family": "operands",
       "description": "DDC letter sequence an operand applies; every letter must be a ddc_letter.",
-      "status": "PROPOSED",
+      "status": "SETTLED",
       "closed": false,
-      "values": ["CE", "CM", "CP", "CR", "EM", "ID"],
-      "decision": "op_lean4_constructive_kernel_axiom_audit declares motif CP, but P is not a DDC letter. An axiom audit that refuses a smuggled axiom reads as C then M. Proposed: CM, which the operand's owner should confirm.",
-      "letters_of": "ddc_letter"
+      "values": ["CE", "CM", "CR", "EM", "ID"],
+      "note": "Settled (OBS-04): CP replaced with CM so every letter belongs to ddc_letter.",
+      "letters_of": "ddc_letter",
+      "legacy_map": {"CP": "CM"}
     },
     {
       "id": "constraint_type",
