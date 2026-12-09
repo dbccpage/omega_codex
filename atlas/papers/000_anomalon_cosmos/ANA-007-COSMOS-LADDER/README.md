@@ -32,7 +32,7 @@ lean -DwarningAsError=true code/CosmosLadderCore.lean
 Recorded verification (this branch):
 
 - **Python witness**: exit 0; 31 receipts (`R0=2, R1=3, R2=3, R3=5, R4=3, R5=6, R6=4, R7=5`); exactly one physical event (the purchased fight); `authority: "None"` on every receipt; AST audit clean (no float literals, no true division; imports limited to `json`, `sys`, `dataclasses`, `fractions`, `itertools`, `re`).
-- **Lean core**: `lean -DwarningAsError=true code/CosmosLadderCore.lean` exits 0 with no output besides the `#print axioms` record: 6 theorems depend on no axioms; the rest depend only on the standard `propext` / `Quot.sound`; `0 sorry`, `0 Classical.choice`, `0` custom axioms.
+- **Lean core**: `lean -DwarningAsError=true code/CosmosLadderCore.lean` exits 0 with no output besides the `#print axioms` record: 7 theorems depend on no axioms; the rest depend only on the standard `propext` / `Quot.sound`; `0 sorry`, `0 Classical.choice`, `0` custom axioms.
 - **Receipts artifact**: committed as generated; deterministic re-runs reproduce it.
 
 ## The one-paragraph answer

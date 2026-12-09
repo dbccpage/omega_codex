@@ -6,6 +6,7 @@
 //! No `f64`.
 
 use engine_number_theory::{ri, Rational};
+use num_traits::Pow;
 
 use crate::repair_limit::repair_capacity_t;
 
@@ -33,28 +34,8 @@ pub struct H2Account {
     pub p_cool: u32,
 }
 
-#[derive(Clone, Copy, Debug, PartialEq, Eq)]
-pub struct FalsifierRow {
-    pub node_id: &'static str,
-    pub holds_on: &'static str,
-}
-
 fn ru(n: u32) -> Rational {
     ri(i64::from(n))
-}
-
-fn rat_pow(base: &Rational, exp: u32) -> Rational {
-    let mut result = ri(1);
-    let mut factor = base.clone();
-    let mut e = exp;
-    while e > 0 {
-        if e % 2 == 1 {
-            result *= &factor;
-        }
-        factor *= factor.clone();
-        e /= 2;
-    }
-    result
 }
 
 pub fn residual_gap(s: &H1Schedule) -> Rational {
@@ -71,10 +52,9 @@ pub fn cleared_exp_and_exposure(s: &H1Schedule) -> Option<(Rational, Rational)> 
     if s.delta0 == 0 || s.gamma_den == 0 || s.tau_den == 0 || residual_gap(s) <= ri(0) {
         return None;
     }
-    let gap = residual_gap(s);
-    let exp_piece = rat_pow(&gap, s.length);
+    let exp_piece = residual_gap(s).pow(s.length);
     let exposure = (ru(s.gamma_num) / ru(s.gamma_den)) * (ru(s.tau_num) / ru(s.tau_den));
-    let scaled = exposure * rat_pow(&ru(s.delta0), s.length);
+    let scaled = exposure * ru(s.delta0).pow(s.length);
     Some((exp_piece, scaled))
 }
 
@@ -129,26 +109,57 @@ pub fn closed_gap() -> H1Schedule {
     }
 }
 
-pub fn repair_slots(a: &H2Account) -> u32 {
-    u32::try_from(repair_capacity_t(
-        usize::try_from(a.d).unwrap_or(usize::MAX),
-    ))
-    .unwrap_or(u32::MAX)
+pub fn zero_gamma() -> H1Schedule {
+    H1Schedule {
+        gamma_den: 0,
+        ..quarter()
+    }
 }
 
-pub fn decoder_margin(a: &H2Account) -> i128 {
-    let slots = i128::from(repair_slots(a));
-    let syndrome = i128::from(a.n) * i128::from(a.d);
-    let burst = i128::from(a.lambda_burst) * i128::from(a.depth);
-    i128::from(a.b_dec) * slots - syndrome * burst
+pub fn zero_tau() -> H1Schedule {
+    H1Schedule {
+        tau_den: 0,
+        ..quarter()
+    }
 }
 
-pub fn cooling_margin(a: &H2Account) -> i128 {
-    i128::from(a.p_cool) - i128::from(a.n) * i128::from(a.depth)
+pub fn zero_snr() -> H1Schedule {
+    H1Schedule {
+        snr_den: 0,
+        ..quarter()
+    }
 }
 
-pub fn h2_sufficient_stop(a: &H2Account) -> bool {
-    decoder_margin(a) < 0 || cooling_margin(a) < 0
+pub fn length_zero() -> H1Schedule {
+    H1Schedule {
+        length: 0,
+        ..quarter()
+    }
+}
+
+/// `None` when `d` does not fit in `usize` or the capacity does not fit in `u32`.
+/// A failed conversion is not a slot count.
+pub fn repair_slots(a: &H2Account) -> Option<u32> {
+    let d = usize::try_from(a.d).ok()?;
+    u32::try_from(repair_capacity_t(d)).ok()
+}
+
+/// `B_dec * slots - (N * d) * (λ * depth)` in `Rational`.
+/// `None` when `repair_slots` does not convert. The product is not wrapped.
+pub fn decoder_margin(a: &H2Account) -> Option<Rational> {
+    let slots = ru(repair_slots(a)?);
+    let syndrome = ru(a.n) * ru(a.d);
+    let burst = ru(a.lambda_burst) * ru(a.depth);
+    Some(ru(a.b_dec) * slots - syndrome * burst)
+}
+
+pub fn cooling_margin(a: &H2Account) -> Rational {
+    ru(a.p_cool) - ru(a.n) * ru(a.depth)
+}
+
+/// `None` when the decoder product is undefined because the slot count did not convert.
+pub fn h2_sufficient_stop(a: &H2Account) -> Option<bool> {
+    Some(decoder_margin(a)? < ri(0) || cooling_margin(a) < ri(0))
 }
 
 pub fn d2_burst() -> H2Account {
@@ -225,132 +236,105 @@ pub fn even_weight(a: bool, b: bool) -> bool {
     (bit(a) + bit(b)).is_multiple_of(2)
 }
 
-/// Node ids copied from the two DAG files this schedule is allowed to name.
-/// The bool columns are not stored here; callers compute them.
-pub fn falsifier_queue() -> Vec<FalsifierRow> {
-    vec![
-        FalsifierRow {
-            node_id: "QC-H1-01",
-            holds_on: "equal-spectrum ring terms already on MAJ-04; this schedule does not restate them",
-        },
-        FalsifierRow {
-            node_id: "QC-H1-03",
-            holds_on: "M-R6 device, two-loop readout, and carrier terms are still open",
-        },
-        FalsifierRow {
-            node_id: "QC-H1-GATE",
-            holds_on: "sixteenth exposure misses the exponential piece; quarter exposure meets it",
-        },
-        FalsifierRow {
-            node_id: "MAJ-12",
-            holds_on: "closed residual gap is a different predicate from exposure domination",
-        },
-        FalsifierRow {
-            node_id: "MAJ-13",
-            holds_on: "declared SNR line 1 is not the exposure comparison",
-        },
-        FalsifierRow {
-            node_id: "MAJ-14",
-            holds_on: "positive control remains an empirical two-loop length record, not this predicate",
-        },
-        FalsifierRow {
-            node_id: "QC-H2-02",
-            holds_on: "distance-2 burst margin differs from the idle burst margin",
-        },
-        FalsifierRow {
-            node_id: "QC-H2-03",
-            holds_on: "cooling margin and decoder margin disagree on cool_short",
-        },
-        FalsifierRow {
-            node_id: "QC-H2-GATE",
-            holds_on: "idle d=31 account does not trip the sufficient stop; heavy d=7 account does",
-        },
-        FalsifierRow {
-            node_id: "QC-H3A-01",
-            holds_on: "relativization, natural proofs, and algebrization are not decided here",
-        },
-        FalsifierRow {
-            node_id: "QC-H3A-GATE",
-            holds_on: "one bit flip rejects this stale weight-1 odd certificate; a double flip can preserve even weight",
-        },
-        FalsifierRow {
-            node_id: "QC-H3B-02",
-            holds_on: "no polynomial factoring witness is computed in this module",
-        },
-        FalsifierRow {
-            node_id: "QC-SYNTH-01",
-            holds_on: "H1 stop, H2 stop, and the parity plant are separate comparisons",
-        },
-    ]
-}
-
 #[cfg(test)]
 mod tests {
     use super::*;
 
     #[test]
-    fn quarter_cleared_comparison_differs_from_sixteenth() {
-        let (q_exp, q_scaled) = cleared_exp_and_exposure(&quarter()).unwrap();
-        let (s_exp, s_scaled) = cleared_exp_and_exposure(&sixteenth()).unwrap();
+    fn quarter_meets_exposure_and_sixteenth_misses_it() {
+        let (q_exp, q_scaled) = cleared_exp_and_exposure(&quarter())
+            .expect("quarter has a positive residual and positive denominators");
+        let (s_exp, s_scaled) = cleared_exp_and_exposure(&sixteenth())
+            .expect("sixteenth has a positive residual and positive denominators");
         assert!(q_exp <= q_scaled);
         assert!(s_exp > s_scaled);
-        assert_ne!(
-            exp_dominated_by_exposure(&quarter()),
-            exp_dominated_by_exposure(&sixteenth())
-        );
-        assert_ne!(
-            h1_sufficient_stop(&sixteenth()),
-            h1_sufficient_stop(&quarter())
-        );
+        assert!(exp_dominated_by_exposure(&quarter()));
+        assert!(!exp_dominated_by_exposure(&sixteenth()));
+        assert!(h1_sufficient_stop(&quarter()));
+        assert!(!h1_sufficient_stop(&sixteenth()));
     }
 
     #[test]
     fn closed_gap_and_low_snr_are_not_the_exposure_comparison() {
         assert!(cleared_exp_and_exposure(&closed_gap()).is_none());
-        assert_ne!(
-            no_positive_residual(&closed_gap()),
-            exp_dominated_by_exposure(&closed_gap())
+        assert!(no_positive_residual(&closed_gap()));
+        assert!(!exp_dominated_by_exposure(&closed_gap()));
+        assert!(!snr_not_above_declared_line(&closed_gap()));
+        assert!(h1_sufficient_stop(&closed_gap()));
+        assert!(
+            cleared_exp_and_exposure(&low_snr())
+                .expect("low SNR keeps a positive residual and positive exposure denominators")
+                .0
+                > ri(0)
         );
-        assert_ne!(
-            snr_not_above_declared_line(&low_snr()),
-            exp_dominated_by_exposure(&low_snr())
-        );
+        assert!(snr_not_above_declared_line(&low_snr()));
+        assert!(!no_positive_residual(&low_snr()));
+        assert!(!exp_dominated_by_exposure(&low_snr()));
+        assert!(h1_sufficient_stop(&low_snr()));
     }
 
     #[test]
-    fn h2_margins_disagree_across_the_declared_accounts() {
-        assert_ne!(decoder_margin(&d2_burst()), decoder_margin(&d2_idle()));
-        assert_ne!(
-            h2_sufficient_stop(&d31_idle()),
-            h2_sufficient_stop(&d7_heavy())
-        );
-        assert_ne!(
-            cooling_margin(&cool_short()) < 0,
-            decoder_margin(&cool_short()) < 0
-        );
-        assert_ne!(repair_slots(&d2_burst()), repair_slots(&d31_idle()));
+    fn zero_denominators_and_length_zero_are_not_domination() {
+        assert!(cleared_exp_and_exposure(&zero_gamma()).is_none());
+        assert!(!exp_dominated_by_exposure(&zero_gamma()));
+        assert!(cleared_exp_and_exposure(&zero_tau()).is_none());
+        assert!(!exp_dominated_by_exposure(&zero_tau()));
+        assert!(snr_not_above_declared_line(&zero_snr()));
+        let (z_exp, z_scaled) = cleared_exp_and_exposure(&length_zero())
+            .expect("length 0 keeps a positive residual and positive denominators");
+        assert!(z_exp > z_scaled);
+        assert!(!exp_dominated_by_exposure(&length_zero()));
     }
 
     #[test]
-    fn stale_parity_certificate_dies_on_one_flip_and_even_weight_can_survive_two() {
-        assert_ne!(
-            certificate_holds(1, true, true, false, false),
-            certificate_holds(1, true, false, false, false)
+    fn h2_accounts_pin_slots_margins_and_stops() {
+        assert_eq!(
+            repair_slots(&d2_burst()).expect("distance 2 converts to a slot count"),
+            0
         );
-        assert_ne!(even_weight(false, false), even_weight(true, false));
-        assert_eq!(even_weight(false, false), even_weight(true, true));
+        assert_eq!(
+            repair_slots(&d2_idle()).expect("distance 2 converts to a slot count"),
+            0
+        );
+        assert_eq!(
+            repair_slots(&d31_idle()).expect("distance 31 converts to a slot count"),
+            15
+        );
+        assert_eq!(
+            repair_slots(&d7_heavy()).expect("distance 7 converts to a slot count"),
+            3
+        );
+        assert_eq!(
+            decoder_margin(&d2_burst()).expect("distance 2 converts to a decoder margin"),
+            ri(-8)
+        );
+        assert_eq!(
+            decoder_margin(&d2_idle()).expect("distance 2 converts to a decoder margin"),
+            ri(0)
+        );
+        assert_eq!(h2_sufficient_stop(&d2_idle()), Some(false));
+        assert_eq!(
+            decoder_margin(&d7_heavy()).expect("distance 7 converts to a decoder margin"),
+            ri(-445)
+        );
+        assert_eq!(h2_sufficient_stop(&d31_idle()), Some(false));
+        assert_eq!(h2_sufficient_stop(&d7_heavy()), Some(true));
+        assert_eq!(cooling_margin(&cool_short()), ri(-19));
+        assert_eq!(
+            decoder_margin(&cool_short()).expect("distance 31 converts to a decoder margin"),
+            ri(1500)
+        );
+        assert_eq!(h2_sufficient_stop(&cool_short()), Some(true));
     }
 
     #[test]
-    fn queue_uses_only_named_nodes_and_the_stops_are_not_one_bit() {
-        let ids: Vec<&str> = falsifier_queue().iter().map(|row| row.node_id).collect();
-        assert!(ids.contains(&"QC-H1-GATE"));
-        assert!(ids.contains(&"QC-H2-GATE"));
-        assert!(ids.contains(&"QC-H3A-GATE"));
-        assert!(ids.contains(&"MAJ-14"));
-        assert_ne!(
-            h1_sufficient_stop(&sixteenth()),
-            h2_sufficient_stop(&d7_heavy())
-        );
+    fn stale_parity_certificate_dies_on_one_flip_and_even_weight_has_boolean_sides() {
+        assert!(certificate_holds(1, true, true, false, false));
+        assert!(!certificate_holds(1, true, false, false, false));
+        assert!(!certificate_holds(1, false, true, false, false));
+        assert!(!certificate_holds(1, false, true, true, false));
+        assert!(even_weight(false, false));
+        assert!(even_weight(true, true));
+        assert!(!even_weight(true, false));
     }
 }

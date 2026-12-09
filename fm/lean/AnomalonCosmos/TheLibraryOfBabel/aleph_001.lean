@@ -1,356 +1,402 @@
 import PrimitiveDifference
 import WdpReasoning.WitnessedReasoning
+import TheAleph.aleph
+import TheLibraryOfBabel.DistinctionKernel
+import TheLibraryOfBabel.RsabreakTower
+import TheLibraryOfBabel.CosmosAssemblyGate
+import PricedObservation
 
 /-!
-# The Aleph: a mistake-driven learner grown from the bare mark `<>`
+# The Library of Babel (`aleph_001`): Unified Anomalon Cosmos Hub
 
 AuthorityEffect: None. GenesisEffect: None.
 
-Lean core only (no Mathlib). Two imported modules supply reused results:
+Non-normative overview: this module docstring is a navigation index only. The
+elaborated Lean declarations below and in `AnomalonCosmos.TheAleph`, together
+with the exhaustive machine-generated closing `#print axioms` ledger, form
+the normative record.
 
-* `PrimitiveDifference` (`fm/lean/AnomalonCosmos/PrimitiveDifference.lean`):
-  `Irrefl`, `irrefl_witness_ne`, `S2`, `counterpart`, `difference`, `Push`,
-  `identified_witness_violates_irrefl`.
-* `WdpReasoning.WitnessedReasoning`
-  (`fm/lean/AnomalonCosmos/WdpReasoning/WitnessedReasoning.lean`):
-  `report_collision`, `processing_preserves_collision`,
-  `inert_seed_derives_nothing`, `constant_question_needs_no_injective_report`.
+Lean core only (no Mathlib, no `Classical.choice`, zero `sorry`). Imports:
 
-This file is registered as `"TheLibraryOfBabel.aleph_001"` in `fm/lean/lakefile.toml`
-under `AnomalonCosmos` and compiled under pinned `Init` in the disjoint
-namespace `AnomalonCosmos.TheLibraryOfBabel` (`Aleph001` and `SN`). It coexists
-without declaration collisions alongside `fm/lean/AnomalonCosmos/TheAleph/aleph.lean`
-(`AnomalonCosmos.TheAleph`, which carries `RunReceipt`, `GrowingPoolAleph`, and
-`climbFromEmptyPool`). Material adapted from `atlas/papers/000_anomalon_cosmos`
-(`ANA-000-PREGEN` and `ANA-001-SN`) alongside restated `ANA-002-MSSN` shapes sits
-in `§0A PreGenesis` and `§3A SN`:
+* `PrimitiveDifference` (`fm/lean/AnomalonCosmos/PrimitiveDifference.lean`)
+* `WdpReasoning.WitnessedReasoning` (`fm/lean/AnomalonCosmos/WdpReasoning/WitnessedReasoning.lean`)
+* `TheAleph.aleph` (`fm/lean/AnomalonCosmos/TheAleph/aleph.lean`, namespace
+  `AnomalonCosmos.TheAleph`): canonical home of `Bare`, `Rule`, `Collision`,
+  the §3 host-backed ladder (`Tally`, `Signed`, `Ratio`, `Vec`), `Aleph`,
+  `Terms`, `live`, `Agent`, `drill`, need-class bounds, refusal-first
+  `poolLearn` (`ofPool_never_refuses`, `learn_eq_refusal_free_poolLearn`,
+  `poolLive_ledger_le_pool`, `ofPool_ledger_le_pool`), unified `RunReceipt`,
+  informant/Liar channels, substrate-invariant `Mind` & `BeliefWorld`, exact
+  belief potential games, crowd vs. person (`crowdAleph`), exterior
+  Schwarzschild & 1+1D vacuum encounter with `N`-step radial quadrature
+  (`rendezvous_quadrature_refinement_ladder`, `colocated_ships_collide_without_history`,
+  `worldline_feature_resolves_ships`), and §18 second-order empty-pool climb
+  (`GrowingPoolAleph`, `receipt_climb_from_empty_pool`).
 
-* `§0A PreGenesis`: namespace `PreGenesis` (adapted from `ANA-000-PREGEN`:
-  `Receipt`, `markBytes` = `<>`, `receive`,
-  `Ends`, `TwoPointCarrier`, `UnorderedOccurrence`, `inscription_underdetermines_floor`,
-  `UniqueFibers`, `Licensed`, `flip_preserves_license`, `acceptsIndexed`, `PtdRel`,
-  `d2`, `s2`, `oneOcc`, `twoOcc`, `beginningBill`, `inducedPtdRel`,
-  `licensed_models_beginning_and_iso_oneOcc`, `bytes_underdetermine_occurrence`,
-  `dropping_unique_fibers_collapses_relation`, `pregenesis_running_pair`),
-  `DiffKernel`, and choice-free `ListedHistory` (`recon`, `FiberConstantOn`,
-  `listed_history_report_criterion`, `listed_factor_exists`).
-* `§3A SN` (`AnomalonCosmos.TheLibraryOfBabel.SN`): the 12-section `ANA-001-SN`
-  development (`ModPrelude`..`ModTowerProfiles`) — `ModPrelude` (`IsApart`),
-  `ModFirstReports`/`ModFramework` (`FirstAdmission`:
-  `first_four_terms_force_second_distinct_report`, `ReportTask`, `Obstruction`,
-  `Stage`, `LawfulLift`, `EvolutionStep`, `fin_pigeonhole`), `ModCounting`
-  (`SnNat`: `Tally`, order, repertoire counting, finite obstructions),
-  `ModIntegers` (`SnInt`: `BalInt := Quotient balSetoid`, ring laws, integer
-  embedding), `ModGaussianIntegers` (`SnComplex`: `SnGauss`, no zero divisors,
-  `CommRingStruct`), `ModGaussianRationals` (`SnGaussRat`:
-  `SnGaussRat := Frac(SnGauss)`, field operations, constructive
-  `snGaussRat_no_sqrt_two`, exact `heron_step_residual`), `ModTowerPolicies`
-  (`SnTowerData`: `GLM v2`, `G39`, Layer-3 controls,
-  `capacity_lower_bound_of_resolves`, `no_zeroCost_lift_unit_to_bool`),
-  `ModCarrierBoundary` (`CarrierBoundary`: `oriented_rigid`,
-  `swap_is_S2_automorphism`), `ModReportBoundary` (`ReportBoundary`:
-  `shadow_collision_blocks_total_decoder`, quotient descent),
-  `ModPacketContracts`/`ModTowerProfiles` (`SnPacketGame`: `LicensedLift`,
-  `PacketizationContract`, `TowerProfile`, `zetaAt`, `finite_zeta_shadow_forgets_continuum_source`,
-  `rh_source_name_forgets_delta_two_status`), plus bridges (`toAlephTally`,
-  `obstruction_iff_collision`), exact Heron non-contraction witnesses
-  (`heron_non_contraction_half`, `heron_non_contraction_one_tenth_nat`), and the
-  open-frontier register `ana001OpenFrontier` (`Q-01`..`Q-07`).
+Deduplication and PR #1147 integration:
 
-Atlas restatement notes: doc comments in the body cross-reference
-`ANA-001-SN/lean4/SnTheorems.lean` (§0, §8), `SnSyntax.lean` (§3),
-`SnCarrier.lean` (§5, §6), and the restated `ANA-002-MSSN` four-gate `obstP` /
-`candidateLiftCondition` shapes (§5, §11). Importing those external atlas source
-trees directly remains out of scope because `fm/lean/lakefile.toml` does not
-list atlas directories as library roots.
-
-## Terms of this file
-
-A result here has force only on the terms written into its statement. The
-recurring rows are:
-
-* `T : Terms H A` supplies a need `T.need : H → A` and a lesson former
-  `T.lesson` with the separation row `T.separates`. The need is the question
-  being answered; it is not produced inside the file.
-* `W : List H` is a finite listing of the occasions. The listing is a term,
-  not a container discovered by the learner. The acting learner of §7 reads
-  `T.need` of any listed occasion it consults, so there the listing is a
-  labelled listing. The remembering agent of §9 does not: its reply is read
-  from its own memory of met and corrected occasions (`reply`,
-  `reply_from_memory`), and the step reads the need only at the present
-  occasion, as the correction after the reply (`meet_reads_need_only_here`).
-  For §9 the listing serves only to count obstructions and unmet occasions.
-* `Terms.ofPool` adds a supplied finite feature pool with a `cover` row (every
-  need-distinct pair is separated by some pool feature). Its lesson reads no
-  need (`ofPool_lesson_reads_no_need`). Without the `cover` row the gap stays
-  as a retained residual obstruction (`pool_gap_retained`). §11 runs a pool
-  learner with no `cover` row and no lesson former at all (`poolLearn`): an
-  unseparated witnessed pair gets the typed refusal `PoolVerdict.refused`, is
-  retained once as a residual, and the run continues.
-* An encounter stream (`List (H × H)` or `List H`) is supplied. Level 01 of
-  ANA-000-PREGEN records that the bare regime has no endogenous demand
-  generator; this file keeps that: with no encounter, nothing moves
-  (`live_nil`, `bare_derives_nothing`).
-
-## The two rules
-
-Every transition of the learner is one of
-1. `Rule.removeObstruction`: a witnessed collision stops being a collision;
-2. `Rule.addStructure`: a feature (or a retained ledger entry) is added.
-
-`steps T σ e : List Rule` lists the rules one learning step enacts, and each
-label is tied to its effect: `steps_nil_noop`, `steps_add_iff`,
-`steps_remove_iff`.
-
-The file shows in this model that rule 1 is never enacted alone: re-reading
-the old report cannot remove a collision (`removal_needs_structure`), while
-one separating added feature removes it and adds no new collision
-(`addStructure_separating_removes`, `addStructure_no_new_collision`).
-
-## What this file supports
-
-* Pre-Genesis frame and license (`§0A`): `PreGenesis.receive`, byte
-  underdetermination (`inscription_underdetermines_floor`), `UniqueFibers`,
-  pointed isomorphism `licensed_models_beginning_and_iso_oneOcc`, and
-  choice-free `ListedHistory` reconstruction (`listed_factor_exists`).
-* The witnessed irreflexive difference `report a = report b ∧ need a ≠ need b`
-  is irreflexive, symmetric, has distinct ends, blocks every decoder, and is
-  exactly a loop created by pushing need-apartness through the report
-  (`push_irrefl_iff_no_collision`). On a finite listing a decoder exists iff
-  no collision exists (`decoder_iff_no_collision`).
-* A ladder of added structures from `<>` (`§3`): apartness, distinctness,
-  distinguishability, identity, zero, next, previous (with typed refusal),
-  cardinality, ordinality, add, multiply, signed difference (removing the
-  subtraction obstruction), ratio (removing the division obstruction),
-  modulus as retained residual, operate (fold), vector, scalar, tensor
-  (with the rank-one obstruction and its removal by sums), alongside the full
-  12-section S(n) tower in `§3A SN` (`Tally`, `BalInt`, `SnGauss`,
-  `SnGaussRat`, `SnTowerData` `GLM v2`/`G39`, `CarrierBoundary`,
-  `ReportBoundary`, `SnPacketGame`/`TowerProfile`/`zetaAt`).
-* A learner `Aleph` whose only update is: on a collision, add a separating
-  feature and retain the witness; otherwise do nothing. In this model:
-  - confirmations change nothing (`learn_confirmation`);
-  - each mistake is resolved and stays resolved; no update creates a new
-    collision (`learn_resolves`, `live_no_new_mistake`, `live_resolves`);
-  - the whole feature list is regenerated from the retained mistakes alone
-    (`live_selfProduced`, `repair_after_damage`);
-  - on a finite listing, ledger length plus active obstruction count never
-    increases (`live_potential`), so the number of retained mistakes is at
-    most the initial obstruction count (`mistake_budget`);
-  - the acting learner answers from its own memory; a wrong answer yields a
-    witnessed collision built from its own memory item
-    (`wrong_answer_is_mistake`), and the number of wrong answers in any
-    practice run is at most the initial obstruction count
-    (`wrongs_le_obstructions`);
-  - from one state, acting on a wrong answer leaves strictly fewer
-    obstructions than acting on a right one (`mistake_teaches_more`);
-  - the learner adds structure only under positive active pressure, and the
-    addition resolves the witnessed pair (`lift_only_under_pressure`, compare
-    MSS-N `candidateLiftCondition`).
-* S(n) crosswalk: each mistake is a lift one stage up; the retraction returns
-  the previous learner (`retract_learn_mistake`), is refused at `<>`
-  (`retract_bare`, compare typed `NON_DESCENT`), and the old report is read
-  back from the new one (`old_report_readback`, the Old-Image Law).
-* MSS-N crosswalk: a retained, protected, non-separated pair (the four-gate
-  shape of `obstP`) never occurs along a run from `<>`
-  (`live_no_retained_obstruction`).
-* A pool-based lesson former whose lesson reads no need: its features are
-  drawn from the pool (`ofPool_features_from_pool`), and on the four-occasion
-  world a pool whose first separator does not follow the need costs one more
-  mistake than the oracle lesson (`receipt_pool`).
-* The remembering agent (§9). Its reply is a remembered correction or a typed
-  refusal (`reply_from_memory`); a wrong reply is a witnessed collision with a
-  remembered occasion and the step is then one learning step on that pair
-  (`meet_cases`). Along any practice run on listed occasions the ledger grows
-  by exactly the wrong replies, and wrong replies plus remaining obstructions
-  are at most the starting obstructions (`drill_sound`); refusals plus unmet
-  occasions never increase (`drill_refusals_le`), so refusals are at most the
-  listing length from `<>`. A wrong reply leaves strictly fewer obstructions
-  than a right one, and a refusal adds no feature (`wrong_reply_teaches_more`).
-* `aleph_autopoietic`: for the run of the remembering agent from `<>`, the
-  conjunction of self-production, repair from the ledger, no retained
-  obstruction, ledger = wrong replies, the mistake budget, the refusal bound
-  and memory soundness. "Autopoietic" names this conjunction and nothing more.
-* Need-class bound (§10): with the oracle lesson, a non-empty ledger satisfies
-  `ledger.length + 1 ≤ C.length` for any list `C` covering the needs of the
-  listing (`byNeed_ledger_le_classes`, `drill_byNeed_ledger_le_classes`).
-* Pool learner without `cover` (§11): it never creates a collision, resolves
-  every encountered pair the pool separates, retains every other encountered
-  collision (`poolLive_encountered`); each residual stays an active obstruction
-  in the four-gate shape (`poolSound_residual_active`); resolved mistakes plus
-  residuals are at most the collisions at `<>` (`poolLive_budget`); with the
-  `cover` row it coincides with the learner of `Terms.ofPool`
-  (`poolLive_eq_live_ofPool`).
-* Native pool-length ledger bounds (§11A): constructive `firstSepIdx` index
-  uniqueness yields `(live (Terms.ofPool need pool cover) bare es).ledger.length ≤ pool.length`
-  (`ofPool_ledger_le_pool`), `(poolLive need pool PoolAleph.start es).self.ledger.length ≤ pool.length`
-  (`poolLive_resolved_le_pool`), and `drill_ofPool_ledger_le_pool`, using zero
+* **Deduplicated onto `TheAleph.aleph`:** All duplicate definitions and theorems
+  previously copied inside `aleph_001.lean` (`Bare`..`RelativisticEncounter`)
+  are removed here and resolved directly from `import TheAleph.aleph`, while
+  gaining GLM-reviewed consolidations, `N`-step quadrature `[3567, 3605]`,
+  refusal-first primacy, and §18 empty-pool growth.
+* **§0A `CosmosLadder` (`ANA-007-COSMOS-LADDER` / PR #1147 + `oneOcc` housing):** opens on
+  a two-constructor `Mark` and constructive `dif_irrefl` before purchasing
+  host `Nat`, keeping `OWE-05` open (`carrier_underspecified`, bridged into
+  `TheAleph.Collision` via `cosmos_carrier_underspecified_is_collision` and into
+  `Beginning.oneOcc` via `cosmosLadder_mark_is_oneOcc_hom`), then records the
+  `G3` non-transitivity countermodel, `collision4into3` / `pigeon10into3`, clone
+  lineage disagreement, Rule-224 `veto_deadlock`, `escalation_closed` +
+  `control1_peace`..`control4_peace`, and zero-axiom `weakest_injured` /
+  `strong_uninjured`.
+* **`TheLibraryOfBabel.DistinctionKernel` (GLM Part II + repaired `CosmosV2`):**
+  canonical single `ne_of_status` engine with 6 named coats, unified
+  `no_decoder` with 7 named instantiations, strictly-dropping `Budget` schema,
+  72-cell primitive selection adopting `PredA`, classical-boundary locatedness
+  pricing (`located_p_decides`, `em_of_uniform_located_realization`), the Merge
+  Theorem (`one_warrant_three_witnesses`), and Stage 1 receipt
+  (`receipt_two_marks_repaired`).
+* **§0B `PreGenesis` (`ANA-000-PREGEN`):** boundary frame `<>` (`markBytes`),
+  `UniqueFibers`, `Licensed`, pointed initiality (`oneOcc`, `d2`, `s2`), and
+  choice-free `ListedHistory` reconstruction.
+* **§3A `SN` (`ANA-001-SN`) + §3B `AlephBridges`:** full 12-section `Init`-only
+  S(n) tower (`Tally → BalInt → SnGauss → SnGaussRat`, `GLM v2`/`G39`, boundary
+  modules, Heron non-contraction witnesses, `Q-01`..`Q-07` frontier register),
+  bridged directly to `AnomalonCosmos.TheAleph.Tally` and `Collision`.
+* **`TheLibraryOfBabel.RsabreakTower` & `§3C RsabreakSnBridge` (`experiments/rsabreak`):**
+  containerless factoring algebraic kernels (`RSB-07`..`RSB-10`: `279-01`
+  Lemma 3.2 / Eq. (28) / Lemma 5.1 / `ZeroSumFree`, `142-01` ring-lifting &
+  Prop. 2.3 orientation parity, `378-01` Remark 4.4 & mod-4 lift), finite
+  descent / `K5` / torus checks (`RSB-01`, `RSB-02` `376`/`648`, `RSB-05`,
+  `RSB-06`), choice-free finite-stage `ISP` tower core (`SlotVec`,
+  `DiscreteIspTower`, `isp_splitting_telescope`, `isp_fibers_averaging_bound`),
+  and `*`-ring isomorphism `RsabreakTower.GI ≃ SN.SnComplex.SnGauss`.
+* **`TheLibraryOfBabel.CosmosAssemblyGate` & `CosmosAssemblyGateBridge`:**
+  four-layer separation + `OWE-05` one-way operational gate, Star Map
+  6-scale / 10-kind / 4-assembly-label graph discipline (`citation_is_derivation = false`),
+  DDC 8-letter alphabet vs live `F2` 5-letter capability gate, `Layer8Fda` &
+  `PrimeDescentCoordinator` authority conservation (`RouteClosedResidual` /
+  `EXTERNAL_GRANT_VERIFIER_UNAVAILABLE`), `VOCAB-FOUR` non-identity witness,
+  demand-record separation, twin-crate nominal boundary, and `cosmos_assembly`
+  live summary.
+* **`PricedObservation` (`fm/lean/Math/InformationTheory/PricedObservation.lean`) & `§3D PricedObservationBridge` (`DER-340` / `GEN-WDP-47`):**
+  canonical finite priced observation (`fixedOpt`, Bellman `V`/`adaptiveOpt`,
+  hitting-set equivalence `sufficient_iff_hits`, `adaptiveOpt_le_fixedOpt`,
+  `fourState` separation `4 < 7`, `fano` fixed optimum `3`, and `submittedInfeasible`
+  `BadPair` blocking fixed suites, adaptive strategies, and total decoders via
+  `TheAleph.collision_blocks_decoder`).
+* **§11A `PoolLedgerBounds`:** extends `TheAleph.poolLive_ledger_le_pool` to
+  memory-agent `drill` (`drill_ofPool_ledger_le_pool`) using zero
   `Classical.choice`.
-* Receipts for §9–§11 on the four-occasion world (§12): concrete witnesses
-  `receipt_memory_byNeed`, `receipt_memory_pool`, `receipt_memory_classes`,
-  `receipt_pool_verdicts`, and `receipt_pool_residual`.
-* Liar detection and self-reference (§13): conflicting claims on the same
-  occasion break `MemSound` for every `Terms` without reading the need
-  (`memoryConflict_breaks_memSound`), while an injective systematic relabeling
-  preserves all internal collisions (`consistent_relabel_same_collisions`).
-  Single-occasion self-negation is uninhabited on `Bool`
-  (`no_bool_self_negation`), whereas a stage-indexed Liar runs without
-  contradiction as either a retained `PoolVerdict.refused` residual or a
-  stage-separated `.resolved` step (`stratified_liar_refused`,
-  `stratified_liar_resolved`).
-* Mind without brain, flow, placebo, and nocebo (§14): `Mind` carries only
-  `(Aleph H, memory, belief)` with no physical carrier, and transporting
-  features along `e : H₁ → H₂` preserves reports and collisions
-  (`mind_substrate_invariance`). `classifyFlow` partitions verdict streams into
-  `boredom`, `flow`, and `overwhelm`. On belief-coupled needs (`BeliefWorld`),
-  changing belief alone (with zero added or erased features) strictly lowers
-  active obstructions (`placebo_strictly_reduces_obstructions`) or strictly
-  raises them (`nocebo_strictly_increases_obstructions`), while leaving
-  belief-independent needs unchanged (`no_placebo_without_belief_coupling`).
-* Belief games and Nash equilibrium (§15): in an exact potential game over
-  belief profiles (`IsExactPotentialGame`), strict unilateral best responses
-  lower the potential (`best_response_lowers_potential`) and potential
-  minimizers are pure Nash equilibria (`potential_min_is_nash`). A two-actor
-  belief coordination game is an exact potential game
-  (`beliefCoord_is_exact_potential`) carrying both an optimal `(trust, trust)`
-  Nash equilibrium (`allTrust_is_nash`) and a suboptimal `(doubt, doubt)`
-  social-nocebo Nash trap (`social_nocebo_nash_trap`).
-* Single person versus crowd (§16): pooling member features and ledgers
-  (`crowdAleph`) makes joint crowd collisions coincide with a single `Aleph`
-  (`crowd_joint_collision_iff`), preserving `SelfProduced` and ledger repair
-  after member loss (`crowd_selfProduced`, `crowd_survives_member_damage`).
-  Conversely, a group diverges from a single person in three mechanized ways:
-  emergent distributed decoding (`crowd_decodes_while_every_member_obstructed`),
-  blindness of any vote over individual answers where pooled reports decode
-  (`answer_vote_blind_where_report_pooling_decodes`), and deadlock under
-  conflicting needs or unilateral belief traps (`divergent_needs_no_shared_action`,
-  `social_nocebo_nash_trap`).
-* Relativistic spaceship rendezvous, relative velocity, and vacuum speed bound
-  (§17, on explicit clock and vacuum `Terms`): distances and the two rules alone
-  do not force clock inequality (`distance_alone_does_not_force_dilation`). On
-  the cleared-denominator exterior Schwarzschild term `dtau² r = dt² (r − rs)`
-  (`rs < r₁ < r₀`, `r ≤ rs` refused by `horizon_or_inside_refused`), deeper
-  stay strictly slows elapsed ticks (`gravitational_dilation_strict`). Supplying
-  step velocity with invariant vacuum ceiling `c` gives antisymmetric relative
-  velocity (`relVelNum_antisymm`), refuses superluminal proper-time witnesses
-  (`vacuum_superluminal_no_proper_time`, contrasting `galilean_breaks_c_bound`),
-  and preserves `|v_rel| ≤ c` under Einstein composition via
-  `einstein_rel_vel_sq_identity` (`rel_velocity_not_gt_c`). In the two-ship
-  black-hole `'G'` rendezvous (`state_1 → state_2`, `ship_1` at `d₁` from `'G'`
-  traveling `d₁` at `v/c = 3/5 ≤ 1` to co-locate with `ship_0`), exact integer
-  bounds give `t_ship_0 = 34945` versus `t_ship_1 ∈ [1164, 5756]`
-  (`6 * t_ship_1 < t_ship_0`, `spaceship_rendezvous_dilation`); at co-location
-  their equal position+velocity snapshot and unequal clocks form an `Aleph`
-  `Collision` resolved in one Rule-2/Rule-1 step by adding worldline history
-  (`colocated_ships_collide_without_history`, `worldline_feature_resolves_ships`).
-* Cochain gluing and `H¹ ≠ 0` (§18 `CochainGluing`): on the oriented 3-cycle,
-  `d1_comp_d0_zero`, `d1_zero_iff_exact`, `nonExactCocycle_h1_nonzero`, the
-  Boolean local/global witness `twistCycle_locally_green_globally_red`
-  (`LocallyGreen ∧ ¬ GloballyGreen`), and the fail-closed `GluingReceipt`
-  with `certifyGluing_authority_none`.
-* `AlephZero` containerless micro-kernel (§19 `AlephZero`): two-party
-  `PartySheet` and `BilateralTerms` with involutive `flip` symmetry (zero
-  ambient container or external observer), decidable `checkCosmosDerivation`
-  over the 6 strata (`mark`, `license`, `separate`, `lift`, `glue`,
-  `authorityRefusal`) verified on `unifiedCosmosTrace` via `decide`
-  (`unifiedCosmosTrace_checked`, `cosmos_authority_none`), `pregenesis_pair_is_collision`,
-  and the 7-way witness conjunction `unified_cosmos_six_stratum_bundle`.
-* Flagship axiom report (§20): `#print axioms` census for selected theorems
-  across §0–§19, supplemented by full-module `Lean.collectAxioms` inspection.
+* **§18 `CochainGluing` & §19 `AlephZero`:** oriented 3-cycle cochain gluing
+  (`twistCycle_locally_green_globally_red`, `GluingReceipt`), containerless
+  `BilateralTerms`, `checkCosmosDerivation`, and unified bundles
+  (`unified_cosmos_six_stratum_bundle`, `unified_cosmos_full_bundle`).
+
+## Terms and scope
+
+A result here holds only on the declared `Terms` written into its statement:
+host Lean finite types and evaluation (`Empty`, `Bool`, `Fin`, `List`, `Option`,
+`UInt8`, `Nat`, `Int`, `DecidableEq`, `decide`), total supplied `need : H → A`,
+finite listings `W : List H`, encounter streams, `BelieWorld`/`Belief`
+tables, and §17's factored relativistic parameters. Restated `ANA-002-MSSN`
+shapes in `TheAleph` remain shape matches rather than direct atlas imports.
 
 ## What this file does not support
 
-* `unified_cosmos_six_stratum_bundle` packages independent per-stratum
-  witnesses (including distinct `Type 1` `PreGenesis.preGenesisHistoryX/Y` and
-  `Type 0` `indexedX/Y` pairs, quantified `need`/`pool`/`es`/`S`, and fixed
-  `twistCycle`); it does not transport one single pair across all six strata.
-  Full-module axiom checking is performed with `Lean.collectAxioms` over the
-  compiled `.olean`, whereas `§20` lists selected flagship theorems.
-
-* No claim about large language models, real agents, human psychology,
-  neuroscience, clinical placebo/nocebo trials, empirical sociology, or
-  deriving general/special relativity from `<>` without supplied metric/clock
-  `Terms`. Every construction (`Mind`, `FlowZone`, `BeliefWorld`,
-  `IsNashEquilibrium`, `crowdAleph`, `schwarzschildVelFits`, `checkVacuumStep`,
-  `CochainGluing`, `AlephZero`) is a bounded finite mathematical model on declared `Terms`.
-* "Learns more from mistakes" is a design property of the update rule plus
-  the strict-decrease theorems above; it is not derived from the two rules.
-* `Terms.byNeed` is an oracle lesson: its feature reads the need at every
-  occasion, so its one-mistake receipt is an upper reference, not evidence of
-  generalization. `Terms.ofPool` is the need-free lesson former.
-* The `ANA-002-MSSN` declarations remain restated shapes rather than Lake
-  imports (reason in the header above); `ANA-000-PREGEN` (§0A) and `ANA-001-SN`
-  (§3A) are directly compiled in this file without altering their external
-  open-bridge boundaries (`OWE-05` raw-bytes license and `Q-01`..`Q-07`).
-* The remembering agent still receives the correction `T.need x` from its
-  terms, and its lesson former `T.lesson` may read the need (as `byNeed`
-  does). Only the reply is need-free. Both the need-class bound (§10) and the
-  pool-length bounds (`ofPool_ledger_le_pool`, `poolLive_resolved_le_pool`,
-  `drill_ofPool_ledger_le_pool` in §11A) are established constructively without
-  `Classical.choice`; sample complexity on unseen draws outside a finite stream
-  and adaptive pool growth remain open.
-* `aleph_autopoietic` does not show that the agent produces its own need,
-  listing, stream, pool or lesson former; all of these are terms.
-* The ladder in §3 uses Lean's host `Nat` and `Int` after the `Tally` crosswalk
-  (`Tally.toNat_ofNat`, `Tally.ofNat_toNat`), while §3A constructs `SN.SnNat.Tally`,
-  `SN.SnInt.BalInt`, `SN.SnComplex.SnGauss`, and `SN.SnGaussRat.SnGaussRat`
-  from `empty`/`extend` without using `Nat` inside the `Tally` core.
-* No sample-complexity or generalization bound beyond `byNeed_ledger_nodup`
-  (the oracle lesson never repeats a left-end need class) and §11A's
-  `firstSepIdx` pool-length ledger bound.
+* No claim about large language models, human psychology, neuroscience, clinical
+  trials, empirical sociology, or deriving spacetime metrics from `<>` without
+  supplied `Terms`.
+* No closed internal bridge resolving open frontier items `OWE-05` or `Q-01`..`Q-07`.
 
 ## Narrowest defensible claim
 
-Given declared `Terms`, this single `Init`-only Lean 4 module verifies the
-conditional chain from raw frame receipt `<>` (`PreGenesis`), finite counting
-and S(n) tower arithmetic (`SN`), collision elimination and pool-bounded
-mistake learning (`Aleph`, `§11A`), local-vs-global 3-cycle cochain gluing
-(`CochainGluing`), and a decidable two-party receipt checker (`AlephZero`),
-with zero `sorry`, zero Mathlib, and zero `Classical.choice`.
+Given declared `Terms`, this integrated `Init`-only Lean 4 module verifies the
+conditional path from the pre-arithmetic two-constructor floor (`CosmosLadder`)
+and raw frame `<>` (`PreGenesis`), through the `ANA-001-SN` arithmetic tower
+(`SN`), to the audited `TheAleph` mistake-driven learner, memory drill pool
+bounds (`§11A`), 3-cycle cochain gluing (`CochainGluing`), and containerless
+bilateral checker (`AlephZero`), with zero `sorry` and zero `Classical.choice`.
 
 ## Next test
 
-Let the learner grow its own feature pool from its ledger (a second-order use
-of the two rules) and discharge `ANA-001-SN` open frontier obligations `Q-01`..`Q-07`
-(including external `OWE-05` license acquisition where applicable).
+Deduplicate the remaining unregistered files across `fm/lean/AnomalonCosmos`
+and the unpinned subset of `fm/lean/Archive` listed in
+`fm/lean/AnomalonCosmos/TheTowerOfBabel/fm_lean_cosmos_inventory.yaml`, and
+register direct atlas `ANA-001-SN`/`ANA-002-MSSN` library roots in
+`fm/lean/lakefile.toml` when authorized.
 -/
 
 namespace AnomalonCosmos.TheLibraryOfBabel.Aleph001
 
-/-! ## 0. The bare mark `<>` -/
+/-! ## 0. Re-exported foundation from `AnomalonCosmos.TheAleph`
 
-/-- The S(0) carrier: the bare mark `<>`, read as a carrier, has no elements.
-The token `<>` is one presentation; it is not an element (compare
-`SnTheorems.ground_presentation_vs_carrier` and `SnTheorems.ground_carrier_empty`
-in `atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/SnTheorems.lean`). -/
-abbrev Bare : Type := Empty
+Core declarations (`Bare`, `Rule`, `Collision`, `Terms`, `Aleph`, `live`, `Agent`,
+`drill`, `poolLearn`, `poolLive`, `poolLive_ledger_le_pool`, `Mind`, `BeliefWorld`,
+`IsNashEquilibrium`, `crowdAleph`, `RelativisticEncounter`, `GrowingPoolAleph`)
+live canonically in `fm/lean/AnomalonCosmos/TheAleph/aleph.lean` (`import TheAleph.aleph`). -/
 
-/-- Nothing is required on `<>`: every property of its elements holds vacuously. -/
-theorem bare_nothing_required (P : Bare → Prop) : ∀ h, P h :=
-  fun h => nomatch h
+/-! ## 0A. Pre-arithmetic Cosmos ladder floor (`ANA-007-COSMOS-LADDER` / PR #1147)
 
-/-- No difference is witnessed on `<>`. -/
-theorem bare_no_witness (r : Bare → Bare → Prop) : ¬ ∃ a b, r a b :=
-  fun ⟨a, _, _⟩ => nomatch a
+Opens on the two-constructor `Mark` and constructive `dif_irrefl` before any
+host arithmetic purchase (`Nat`), leaving `OWE-05` open (`carrier_underspecified`),
+then purchases host `Nat` at the clock/measurement rung, recording `G3`,
+`collision4into3`, clone lineage disagreement, `veto_deadlock`,
+`escalation_closed` + controls `1..4`, and zero-axiom `weakest_injured` /
+`strong_uninjured`. -/
 
-/-- Every relation on `<>` is irreflexive, vacuously. -/
-theorem bare_every_relation_irrefl (r : Bare → Bare → Prop) :
-    OmegaCodex.PrimitiveDifference.Irrefl r :=
-  fun x => nomatch x
+namespace CosmosLadder
 
-/-- No rule fires from nothing: the empty theory derives no atom
-(reuse of `WitnessedReasoning.inert_seed_derives_nothing`). -/
-theorem bare_derives_nothing {Atom : Type} (a : Atom) :
-    ¬ WitnessedReasoning.Derivable (WitnessedReasoning.EmptyTheory Atom) a :=
-  WitnessedReasoning.inert_seed_derives_nothing a
+/-! ## Floor — two constructors, difference read off them
 
-/-- A constant question needs no report structure at all
-(reuse of `WitnessedReasoning.constant_question_needs_no_injective_report`). -/
-theorem bare_constant_question_decodes {H R A : Type} (report : H → R) (answer : A) :
-    ∃ decode : R → A, ∀ h, decode (report h) = answer :=
-  WitnessedReasoning.constant_question_needs_no_injective_report report answer
+Nothing numeric precedes `dif_irrefl`. No host arithmetic, no clock.
+-/
 
-/-! ## 0A. Pre-Genesis (`ANA-000-PREGEN`): mark frame, scoped license, pointed initiality, and listed reconstruction
+inductive Mark where
+  | lo
+  | hi
+
+/-- Difference read off the two constructors. -/
+def dif (a b : Mark) : Bool :=
+  match a, b with
+  | .lo, .lo => false
+  | .hi, .hi => false
+  | .lo, .hi => true
+  | .hi, .lo => true
+
+/-- No mark differs from itself. -/
+theorem dif_irrefl (a : Mark) : dif a a = false := by
+  cases a <;> rfl
+
+/-! ## Raw stream — two readings, license unproved
+
+The channel yields two atom constructors. A reading attaches a mark.
+OWE-05 stays open: the stream does not license a carrier.
+-/
+
+inductive Atom where
+  | lt
+  | gt
+
+def RawStream : Type := List Atom
+
+def pairStream : RawStream := [Atom.lt, Atom.gt]
+
+/-- A reading interprets a raw stream by attaching a carrier mark.
+The observation is the stream itself, before interpretation. -/
+structure Reading where
+  stream : RawStream
+  carrier : Mark
+
+def observe : Reading → RawStream := fun r => r.stream
+
+/-- T-02: the same raw stream admits two readings with opposite carriers.
+The carrier is a supply-side choice. OWE-05 stays open: this theorem
+does not prove a license from the bytes to a reading. -/
+theorem carrier_underspecified :
+    ∃ r₁ r₂ : Reading,
+      observe r₁ = observe r₂ ∧ dif r₁.carrier r₂.carrier = true :=
+  ⟨⟨pairStream, Mark.lo⟩, ⟨pairStream, Mark.hi⟩, rfl, rfl⟩
+
+/-! ## Clock/measurement purchase
+
+Host arithmetic is purchased here. Numeric nearness, disagreement, and
+the endpoint countermodel are stated only after this purchase.
+-/
+
+/-- Agreement on measured items: equal up to one unit. -/
+def near (x y : Nat) : Bool := (x - y).ble 1 && (y - x).ble 1
+
+/-- Disagreement over the purchased measurement: the complement of `near`. -/
+def D (x y : Nat) : Bool := !near x y
+
+/-- Disagreement stays irreflexive after the clock/measurement purchase. -/
+theorem D_irrefl (x : Nat) : D x x = false := by
+  have h : x - x = 0 := by omega
+  have e : D x x = !((x - x).ble 1 && (x - x).ble 1) := rfl
+  rw [e, h]
+  rfl
+
+/-- G3 obstacle: neighboring agreement does not force agreement of the endpoints. Disagreement refuses to chain. -/
+theorem g3_not_transitive :
+    D 10 11 = false ∧ D 11 12 = false ∧ D 10 12 = true := by
+  unfold D near
+  decide
+
+/-! ## Counting — four carriers into three symbols, then a team of ten -/
+
+/-- Minimal core: four carriers into three symbols force a repeat. -/
+theorem collision4into3 (f : Nat → Nat) (h3 : ∀ n, f n < 3) :
+    ∃ i j : Nat, i < 4 ∧ j < 4 ∧ i ≠ j ∧ f i = f j := by
+  by_cases h01 : f 0 = f 1
+  · exact ⟨0, 1, by omega, by omega, by omega, h01⟩
+  by_cases h02 : f 0 = f 2
+  · exact ⟨0, 2, by omega, by omega, by omega, h02⟩
+  by_cases h03 : f 0 = f 3
+  · exact ⟨0, 3, by omega, by omega, by omega, h03⟩
+  by_cases h12 : f 1 = f 2
+  · exact ⟨1, 2, by omega, by omega, by omega, h12⟩
+  by_cases h13 : f 1 = f 3
+  · exact ⟨1, 3, by omega, by omega, by omega, h13⟩
+  by_cases h23 : f 2 = f 3
+  · exact ⟨2, 3, by omega, by omega, by omega, h23⟩
+  exfalso
+  have h0 := h3 0
+  have h1 := h3 1
+  have h2 := h3 2
+  have h3v := h3 3
+  omega
+
+/-- Ten observers is a purchased instance of `collision4into3`. -/
+theorem pigeon10into3 (f : Nat → Nat) (h3 : ∀ n, f n < 3) :
+    ∃ i j : Nat, i < 10 ∧ j < 10 ∧ i ≠ j ∧ f i = f j := by
+  obtain ⟨i, j, hi, hj, hne, heq⟩ := collision4into3 f h3
+  exact ⟨i, j, by omega, by omega, hne, heq⟩
+
+/-! ## Shared ancestry -/
+
+/-- Two kernels disagree on item `x` when their reports differ. -/
+def disagree (k₁ k₂ : Nat → Bool) (x : Nat) : Bool := !(k₁ x == k₂ x)
+
+/-- Shared ancestry (pointwise-equal kernels) gives zero internal
+disagreement on every item. -/
+theorem same_ancestry_zero_disagreement
+    (k₁ k₂ : Nat → Bool) (same : ∀ n, k₁ n = k₂ n) (x : Nat) :
+    disagree k₁ k₂ x = false := by
+  simp [disagree, same x]
+
+/-- Zero internal disagreement while every clone is wrong on every item.
+The ground-truth map `truth` is a witness device, not a party purchase. -/
+theorem zero_disagreement_with_all_wrong
+    (k truth : Nat → Bool) (wrong : ∀ n, k n = !truth n) (x : Nat) :
+    disagree k k x = false ∧ k x ≠ truth x := by
+  constructor
+  · simp [disagree]
+  · intro h
+    rw [wrong x] at h
+    cases hb : truth x with
+    | false => rw [hb] at h; simp at h
+    | true => rw [hb] at h; simp at h
+
+/-! ## Zero-veto rule and the escalation condition -/
+
+/-- Faction utilities on the two collective proposals. Each faction
+strictly prefers its own. -/
+def uF1 : Nat → Nat := fun p => if p = 1 then 1 else 0
+def uF2 : Nat → Nat := fun p => if p = 1 then 0 else 1
+
+/-- Rule 224, the zero-veto rule: a proposal passes only when both
+factions rate it acceptable. Any other voting rule is a different purchase. -/
+def passes (p : Nat) : Bool := uF1 p == 1 && uF2 p == 1
+
+/-- Deadlock under the zero-veto rule only. Orthogonal utilities veto both
+proposals when passage requires zero vetoes. This is not a deadlock under
+every voting rule. -/
+theorem veto_deadlock : passes 1 = false ∧ passes 2 = false := by
+  constructor <;> rfl
+
+/-- Closed-regime flags: abstain, cheap exit, probe, audit. -/
+structure Regime where
+  abstainAllowed : Bool
+  exitCheap : Bool
+  probeOpen : Bool
+  auditWindow : Bool
+
+/-- Escalation condition, not a physical transition.
+The Bool is exactly the conjunction of the four negated flags:
+abstain withheld, exit not cheap, probe closed, and audit closed.
+All four closed makes it true. Opening any one flag makes it false.
+The physical event, if any, lives in the operational layer. -/
+def escalation (r : Regime) : Bool :=
+  !r.abstainAllowed && !r.exitCheap && !r.probeOpen && !r.auditWindow
+
+/-- All four flags closed: the escalation condition holds. -/
+theorem escalation_closed :
+    escalation ⟨false, false, false, false⟩ = true := rfl
+
+/-- Opening abstain makes the escalation condition false. -/
+theorem control1_peace (r : Regime) (h : r.abstainAllowed = true) :
+    escalation r = false := by
+  simp [escalation, h]
+
+/-- Opening cheap exit makes the escalation condition false. -/
+theorem control2_peace (r : Regime) (h : r.exitCheap = true) :
+    escalation r = false := by
+  simp [escalation, h]
+
+/-- Opening the probe makes the escalation condition false. -/
+theorem control3_peace (r : Regime) (h : r.probeOpen = true) :
+    escalation r = false := by
+  simp [escalation, h]
+
+/-- Opening the audit window makes the escalation condition false. -/
+theorem control4_peace (r : Regime) (h : r.auditWindow = true) :
+    escalation r = false := by
+  simp [escalation, h]
+
+/-! ## Injury — an inequality on the existing witnesses -/
+
+/-- Injury is the inequality `budget j < cost`. -/
+def injured (budget : Nat → Nat) (cost : Nat) (j : Nat) : Prop :=
+  budget j < cost
+
+/-- Conflict cost witness. Not retuned. -/
+def conflictCost : Nat := 7
+
+/-- Body budgets: index 7 carries 6, every other index carries 8. -/
+def bodyBudget : Nat → Nat := fun i => if i = 7 then 6 else 8
+
+/-- The weakest declared budget sits strictly under the conflict cost. -/
+theorem weakest_injured : injured bodyBudget conflictCost 7 :=
+  Nat.lt_succ_self 6
+
+/-- A strong declared budget is not under the conflict cost. -/
+theorem strong_uninjured : ¬ injured bodyBudget conflictCost 1 :=
+  fun h => Nat.not_lt.mpr (Nat.le_succ 7) h
+
+
+/-- Pointed witnessed relation housing for `CosmosLadder.Mark`. -/
+def markPtdRel : WitnessedDifference.PointedInitiality.PtdRel where
+  X := Mark
+  r := fun a b => a = .lo ∧ b = .hi
+  a := .lo
+  b := .hi
+  w := ⟨rfl, rfl⟩
+
+/-- `markPtdRel` satisfies `WitnessedDifference.Beginning.beginningBill` without `Classical.choice`. -/
+theorem markPtdRel_bill : WitnessedDifference.Beginning.beginningBill markPtdRel := by
+  intro x hx
+  cases x
+  · exact Mark.noConfusion hx.2
+  · exact Mark.noConfusion hx.1
+
+/-- Bridge between PR #1147 and GLM §0.4: `CosmosLadder.Mark` receives the unique
+injective morphism from `WitnessedDifference.Beginning.oneOcc`, showing the
+two-constructor housing embeds after the unglued one-occurrence floor rather than
+preceding it. -/
+theorem cosmosLadder_mark_is_oneOcc_hom :
+    ∃ h : WitnessedDifference.PointedInitiality.Hom
+        WitnessedDifference.Beginning.oneOcc markPtdRel,
+      (∀ h' : WitnessedDifference.PointedInitiality.Hom
+          WitnessedDifference.Beginning.oneOcc markPtdRel, h' = h) ∧
+      (∀ x y : WitnessedDifference.Beginning.oneOcc.X, h.f x = h.f y → x = y) := by
+  obtain ⟨h, hunique⟩ := WitnessedDifference.Beginning.oneOcc_initial markPtdRel
+  refine ⟨h, hunique, ?_⟩
+  exact WitnessedDifference.Beginning.beginning_embeds markPtdRel markPtdRel_bill h
+
+end CosmosLadder
+
+/-- Bridge from the pre-arithmetic `CosmosLadder` carrier ambiguity to `TheAleph.Collision`:
+two `Reading`s with identical observed raw stream `[atomLT, atomGT]` and opposite `Mark`
+carriers form an irreflexive witnessed collision. -/
+theorem cosmos_carrier_underspecified_is_collision :
+    ∃ r₁ r₂ : CosmosLadder.Reading,
+      AnomalonCosmos.TheAleph.Collision CosmosLadder.observe CosmosLadder.Reading.carrier r₁ r₂ :=
+  ⟨⟨CosmosLadder.pairStream, CosmosLadder.Mark.lo⟩,
+   ⟨CosmosLadder.pairStream, CosmosLadder.Mark.hi⟩,
+   rfl, fun h => CosmosLadder.Mark.noConfusion h⟩
+
+/-! ## 0B. Pre-Genesis (`ANA-000-PREGEN`): mark frame, scoped license, pointed initiality, and listed reconstruction
 
 No `Classical.choice`, no Mathlib, zero custom axioms:
 - Boundary frame `<>` (`[0x3C, 0x3E]`), byte underdetermination, and `UniqueFibers` license.
@@ -1178,391 +1224,6 @@ theorem listed_receipt_check_examples :
 end ListedHistory
 
 end PreGenesis
-
-/-! ## 1. The two rules -/
-
-/-- The only two kinds of transition allowed in this file. -/
-inductive Rule where
-  | removeObstruction
-  | addStructure
-  deriving DecidableEq, Repr
-
-theorem two_rules_distinct : Rule.removeObstruction ≠ Rule.addStructure := by
-  decide
-
-/-! ## 2. The witnessed irreflexive difference -/
-
-section Collision
-
-variable {H R A : Type}
-
-/-- Two occasions with the same report and different needed answers. -/
-def Collision (report : H → R) (need : H → A) (a b : H) : Prop :=
-  report a = report b ∧ need a ≠ need b
-
-theorem collision_irrefl (report : H → R) (need : H → A) :
-    OmegaCodex.PrimitiveDifference.Irrefl (Collision report need) :=
-  fun _ h => h.2 rfl
-
-theorem collision_symm {report : H → R} {need : H → A} {a b : H}
-    (h : Collision report need a b) : Collision report need b a :=
-  ⟨h.1.symm, fun e => h.2 e.symm⟩
-
-/-- The two ends of a witnessed collision are distinct
-(reuse of `PrimitiveDifference.irrefl_witness_ne`). -/
-theorem collision_ends_distinct {report : H → R} {need : H → A} {a b : H}
-    (h : Collision report need a b) : a ≠ b :=
-  OmegaCodex.PrimitiveDifference.irrefl_witness_ne (collision_irrefl report need) h
-
-/-- A witnessed collision blocks every decoder from report to need
-(reuse of `WitnessedReasoning.report_collision`). -/
-theorem collision_blocks_decoder {report : H → R} {need : H → A} {a b : H}
-    (h : Collision report need a b) :
-    ¬ ∃ decode : R → A, ∀ x, decode (report x) = need x :=
-  WitnessedReasoning.report_collision report need h.1 h.2
-
-/-- Rule 1 alone is powerless: any re-reading `g` of the old report keeps the
-collision (reuse of `WitnessedReasoning.processing_preserves_collision`). -/
-theorem removal_needs_structure {R' : Type} (g : R → R')
-    {report : H → R} {need : H → A} {a b : H}
-    (h : Collision report need a b) : Collision (fun x => g (report x)) need a b :=
-  ⟨WitnessedReasoning.processing_preserves_collision report g h.1, h.2⟩
-
-/-- Need-apartness: the irreflexive difference supplied by the question. -/
-def NeedApart (need : H → A) (x y : H) : Prop := need x ≠ need y
-
-theorem needApart_irrefl (need : H → A) :
-    OmegaCodex.PrimitiveDifference.Irrefl (NeedApart need) :=
-  fun _ h => h rfl
-
-/-- The obstruction is a loop: pushing need-apartness through a report stays
-irreflexive exactly when the report has no collision. This joins
-`PrimitiveDifference.Push` with the decoder criterion. -/
-theorem push_irrefl_iff_no_collision (report : H → R) (need : H → A) :
-    OmegaCodex.PrimitiveDifference.Irrefl
-        (OmegaCodex.PrimitiveDifference.Push (NeedApart need) report) ↔
-      ∀ a b, ¬ Collision report need a b := by
-  constructor
-  · intro hi a b hc
-    exact OmegaCodex.PrimitiveDifference.identified_witness_violates_irrefl
-      (r := NeedApart need) hc.2 report hc.1 hi
-  · intro hno r ⟨a, b, hab, ha, hb⟩
-    exact hno a b ⟨ha.trans hb.symm, hab⟩
-
-end Collision
-
-/-! ### Finite decoder criterion -/
-
-section Decoder
-
-variable {H R A : Type} [DecidableEq R]
-
-/-- Read back an answer by consulting the first listed occasion with the same report. -/
-def decodeOn (W : List H) (report : H → R) (need : H → A) (fallback : A) (r : R) : A :=
-  match W.find? (fun y => decide (report y = r)) with
-  | some y => need y
-  | none => fallback
-
-theorem decoder_of_no_collision [DecidableEq A] (W : List H) (hW : ∀ h, h ∈ W)
-    (report : H → R) (need : H → A) (fallback : A)
-    (hno : ∀ a b, ¬ Collision report need a b) :
-    ∀ x, decodeOn W report need fallback (report x) = need x := by
-  intro x
-  unfold decodeOn
-  cases hf : W.find? (fun y => decide (report y = report x)) with
-  | none =>
-    rw [List.find?_eq_none] at hf
-    exact absurd (decide_eq_true rfl) (hf x (hW x))
-  | some h =>
-    have hr : report h = report x :=
-      of_decide_eq_true (List.find?_some (p := fun y => decide (report y = report x)) hf)
-    exact Decidable.byContradiction (fun hne => hno h x ⟨hr, hne⟩)
-
-/-- On a finite listing, a decoder exists iff no witnessed collision exists. -/
-theorem decoder_iff_no_collision [DecidableEq A] (W : List H) (hW : ∀ h, h ∈ W)
-    (report : H → R) (need : H → A) (fallback : A) :
-    (∃ decode : R → A, ∀ x, decode (report x) = need x) ↔
-      ∀ a b, ¬ Collision report need a b := by
-  constructor
-  · intro hd a b hc
-    exact collision_blocks_decoder hc hd
-  · intro hno
-    exact ⟨decodeOn W report need fallback,
-      decoder_of_no_collision W hW report need fallback hno⟩
-
-end Decoder
-
-/-! ## 3. The ladder of added structure
-
-Each rung is one use of `Rule.addStructure`. Where a rung meets an obstruction
-(an equation with no solution, a refused predecessor, a matrix that is not a
-single tensor), the next rung removes it by adding structure, never by
-erasing the demand. -/
-
-section Ladder
-
-open OmegaCodex.PrimitiveDifference in
-/-- Apartness: the first added structure is one irreflexive witnessed difference
-with two ends (`S2` on a two-position presentation). -/
-theorem rung_apartness : Irrefl S2 ∧ S2 false true :=
-  ⟨S2_irrefl, by decide⟩
-
-open OmegaCodex.PrimitiveDifference in
-/-- Distinctness: the witness forces distinct ends. -/
-theorem rung_distinctness : false ≠ true :=
-  irrefl_witness_ne S2_irrefl (show S2 false true by decide)
-
-open OmegaCodex.PrimitiveDifference in
-/-- Distinguishability: a classifier reads the apartness exactly. -/
-theorem rung_distinguishability (x y : Bool) : difference x y = true ↔ S2 x y :=
-  difference_correct x y
-
-open OmegaCodex.PrimitiveDifference in
-/-- Identity: the counterpart has no fixed participant, and composing it with
-itself returns each participant, so identity is recovered from the difference. -/
-theorem rung_identity :
-    (∀ x, counterpart x ≠ x) ∧ (∀ x, counterpart (counterpart x) = x) :=
-  ⟨counterpart_ne, counterpart_involution⟩
-
-/-- Zero and next: tallies of marks. -/
-inductive Tally where
-  | zero : Tally
-  | next : Tally → Tally
-  deriving DecidableEq, Repr
-
-namespace Tally
-
-def toNat : Tally → Nat
-  | zero => 0
-  | next t => t.toNat + 1
-
-def ofNat : Nat → Tally
-  | 0 => zero
-  | n + 1 => next (ofNat n)
-
-theorem toNat_ofNat : ∀ n, (ofNat n).toNat = n
-  | 0 => rfl
-  | n + 1 => congrArg (· + 1) (toNat_ofNat n)
-
-theorem ofNat_toNat : ∀ t, ofNat t.toNat = t
-  | zero => rfl
-  | next t => congrArg next (ofNat_toNat t)
-
-theorem next_ne_zero (t : Tally) : next t ≠ zero := by
-  intro h; cases h
-
-theorem next_inj {s t : Tally} (h : next s = next t) : s = t := by
-  cases h; rfl
-
-/-- Previous, with a typed refusal at zero (compare `NON_DESCENT` in
-`ANA-001-SN/lean4/SnSyntax.lean`). -/
-def prev : Tally → Option Tally
-  | zero => none
-  | next t => some t
-
-theorem prev_next (t : Tally) : prev (next t) = some t := rfl
-
-theorem prev_zero_refused : prev zero = none := rfl
-
-/-- The previous-of-zero obstruction: no tally has zero as its next. -/
-theorem no_predecessor_of_zero : ¬ ∃ t, next t = zero :=
-  fun ⟨t, h⟩ => next_ne_zero t h
-
-/-- Cardinality: count a list by tallies. -/
-def card {α : Type} : List α → Tally
-  | [] => zero
-  | _ :: l => next (card l)
-
-theorem toNat_card {α : Type} : ∀ l : List α, (card l).toNat = l.length
-  | [] => rfl
-  | _ :: l => congrArg (· + 1) (toNat_card l)
-
-/-- The first apartness has two ends. -/
-theorem card_two_ends : card [false, true] = next (next zero) := rfl
-
-/-- Ordinality: `before` is a strict order, itself an irreflexive difference. -/
-def before (a b : Tally) : Prop := a.toNat < b.toNat
-
-theorem before_irrefl : OmegaCodex.PrimitiveDifference.Irrefl before :=
-  fun x h => Nat.lt_irrefl x.toNat h
-
-theorem before_next (t : Tally) : before t (next t) := Nat.lt_succ_self t.toNat
-
-theorem before_ne {a b : Tally} (h : before a b) : a ≠ b :=
-  OmegaCodex.PrimitiveDifference.irrefl_witness_ne before_irrefl h
-
-/-- Add: repeat `next`. -/
-def add : Tally → Tally → Tally
-  | a, zero => a
-  | a, next b => next (add a b)
-
-/-- Multiply: repeat `add`. -/
-def mul : Tally → Tally → Tally
-  | _, zero => zero
-  | a, next b => add (mul a b) a
-
-theorem toNat_add (a : Tally) : ∀ b, (add a b).toNat = a.toNat + b.toNat
-  | zero => rfl
-  | next b => by
-    show (add a b).toNat + 1 = a.toNat + (b.toNat + 1)
-    rw [toNat_add a b]
-    omega
-
-theorem toNat_mul (a : Tally) : ∀ b, (mul a b).toNat = a.toNat * b.toNat
-  | zero => rfl
-  | next b => by
-    show (add (mul a b) a).toNat = a.toNat * (b.toNat + 1)
-    rw [toNat_add, toNat_mul a b, Nat.mul_add, Nat.mul_one]
-
-/-- The subtraction obstruction: no tally plus one is zero. -/
-theorem subtraction_obstruction : ¬ ∃ x : Tally, add x (next zero) = zero :=
-  fun ⟨x, h⟩ => next_ne_zero (add x zero) h
-
-end Tally
-
-/-- Subtract: a signed difference is a retained pair of tallies, read as
-`pos - neg`. The pair is itself a witnessed difference of two counts. -/
-structure Signed where
-  pos : Tally
-  neg : Tally
-  deriving DecidableEq, Repr
-
-namespace Signed
-
-def same (d e : Signed) : Prop := d.pos.toNat + e.neg.toNat = e.pos.toNat + d.neg.toNat
-
-def add (d e : Signed) : Signed := ⟨Tally.add d.pos e.pos, Tally.add d.neg e.neg⟩
-
-def ofTally (t : Tally) : Signed := ⟨t, .zero⟩
-
-def toInt (d : Signed) : Int := (d.pos.toNat : Int) - (d.neg.toNat : Int)
-
-theorem same_iff_toInt (d e : Signed) : same d e ↔ d.toInt = e.toInt := by
-  unfold same toInt
-  constructor <;> intro h <;> omega
-
-/-- The subtraction obstruction is removed: `⟨0, 1⟩ + 1` is the same as `0`. -/
-theorem subtraction_obstruction_removed :
-    same (add ⟨.zero, .next .zero⟩ (ofTally (.next .zero))) (ofTally .zero) := by
-  unfold same
-  decide
-
-end Signed
-
-/-- Divide: a ratio is a numerator with a positive denominator. -/
-structure Ratio where
-  num : Int
-  den : Nat
-  den_pos : 0 < den
-
-namespace Ratio
-
-def same (p q : Ratio) : Prop := p.num * (q.den : Int) = q.num * (p.den : Int)
-
-def ofInt (z : Int) : Ratio := ⟨z, 1, Nat.one_pos⟩
-
-def scaleInt (z : Int) (p : Ratio) : Ratio := ⟨z * p.num, p.den, p.den_pos⟩
-
-/-- The division obstruction: no integer doubles to one. -/
-theorem division_obstruction : ¬ ∃ x : Int, 2 * x = 1 := by
-  intro ⟨x, h⟩
-  omega
-
-/-- The division obstruction is removed: twice one half is the same as one. -/
-theorem division_obstruction_removed :
-    same (scaleInt 2 ⟨1, 2, by decide⟩) (ofInt 1) := by
-  unfold same
-  decide
-
-end Ratio
-
-/-- Modulus: a refused exact division keeps its residual (compare residual
-retention in the MSS-N obstruction material). -/
-theorem residual_retained (n d : Nat) : d * (n / d) + n % d = n :=
-  Nat.div_add_mod n d
-
-theorem residual_bounded (n d : Nat) (hd : 0 < d) : n % d < d :=
-  Nat.mod_lt n hd
-
-theorem exact_iff_no_residual (n d : Nat) : d ∣ n ↔ n % d = 0 :=
-  ⟨Nat.mod_eq_zero_of_dvd, Nat.dvd_of_mod_eq_zero⟩
-
-theorem seven_by_two_keeps_residual : 7 % 2 = 1 ∧ ¬ (2 ∣ 7) :=
-  ⟨rfl, fun h => absurd ((exact_iff_no_residual 7 2).mp h) (by decide)⟩
-
-/-- Operate: fold any operation over a list. -/
-def operate {α : Type} (op : α → α → α) (unit : α) : List α → α
-  | [] => unit
-  | x :: xs => op x (operate op unit xs)
-
-theorem operate_append {α : Type} (op : α → α → α) (unit : α)
-    (assoc : ∀ x y z, op (op x y) z = op x (op y z))
-    (left_unit : ∀ x, op unit x = x) :
-    ∀ l₁ l₂ : List α, operate op unit (l₁ ++ l₂) =
-      op (operate op unit l₁) (operate op unit l₂)
-  | [], l₂ => (left_unit _).symm
-  | x :: xs, l₂ => by
-    show op x (operate op unit (xs ++ l₂)) = op (op x (operate op unit xs)) (operate op unit l₂)
-    rw [operate_append op unit assoc left_unit xs l₂, assoc]
-
-/-- Vector, scalar, tensor over integer coordinates. -/
-abbrev Vec (n : Nat) : Type := Fin n → Int
-
-namespace Vec
-
-def add {n : Nat} (u v : Vec n) : Vec n := fun i => u i + v i
-
-def scale {n : Nat} (c : Int) (v : Vec n) : Vec n := fun i => c * v i
-
-def tensor {m n : Nat} (u : Vec m) (v : Vec n) : Fin m → Fin n → Int :=
-  fun i j => u i * v j
-
-theorem scale_mul {n : Nat} (a b : Int) (v : Vec n) :
-    scale (a * b) v = scale a (scale b v) :=
-  funext fun i => Int.mul_assoc a b (v i)
-
-theorem scale_add {n : Nat} (c : Int) (u v : Vec n) :
-    scale c (add u v) = add (scale c u) (scale c v) :=
-  funext fun i => Int.mul_add c (u i) (v i)
-
-theorem tensor_add_left {m n : Nat} (u u' : Vec m) (v : Vec n) :
-    tensor (add u u') v = fun i j => tensor u v i j + tensor u' v i j :=
-  funext fun i => funext fun j => Int.add_mul (u i) (u' i) (v j)
-
-theorem tensor_scale_left {m n : Nat} (c : Int) (u : Vec m) (v : Vec n) :
-    tensor (scale c u) v = fun i j => c * tensor u v i j :=
-  funext fun i => funext fun j => Int.mul_assoc c (u i) (v j)
-
-/-- The 2 × 2 identity pattern. -/
-def idMat : Fin 2 → Fin 2 → Int := fun i j => if i.val = j.val then 1 else 0
-
-/-- The tensor obstruction: the identity pattern is not one tensor product. -/
-theorem tensor_obstruction : ¬ ∃ u v : Vec 2, tensor u v = idMat := by
-  intro ⟨u, v, h⟩
-  have h00 : u 0 * v 0 = 1 := congrFun (congrFun h 0) 0
-  have h01 : u 0 * v 1 = 0 := congrFun (congrFun h 0) 1
-  have h11 : u 1 * v 1 = 1 := congrFun (congrFun h 1) 1
-  rcases Int.mul_eq_zero.mp h01 with hu | hv
-  · rw [hu, Int.zero_mul] at h00
-    exact absurd h00 (by decide)
-  · rw [hv, Int.mul_zero] at h11
-    exact absurd h11 (by decide)
-
-def e0 : Vec 2 := fun i => if i.val = 0 then 1 else 0
-def e1 : Vec 2 := fun i => if i.val = 1 then 1 else 0
-
-/-- The tensor obstruction is removed by adding structure: a sum of tensors. -/
-theorem tensor_obstruction_removed (i j : Fin 2) :
-    idMat i j = tensor e0 e0 i j + tensor e1 e1 i j := by
-  match i, j with
-  | ⟨0, _⟩, ⟨0, _⟩ => rfl
-  | ⟨0, _⟩, ⟨1, _⟩ => rfl
-  | ⟨1, _⟩, ⟨0, _⟩ => rfl
-  | ⟨1, _⟩, ⟨1, _⟩ => rfl
-
-end Vec
-
-end Ladder
 
 /-! ## 3A. The S(n) arithmetic and capacity tower (`ANA-001-SN`)
 
@@ -8350,6 +8011,9 @@ namespace Aleph001
 
 section AlephBridges
 
+open AnomalonCosmos.TheAleph
+open AnomalonCosmos.TheAleph.Aleph
+
 /-- Bijection from `SN.SnNat.Tally` to `AnomalonCosmos.TheLibraryOfBabel.Aleph001.Tally`. -/
 def toAlephTally : SN.SnNat.Tally → Tally
   | .empty => .zero
@@ -8536,2737 +8200,189 @@ theorem ana001_open_frontier_none_claimed_settled :
 
 end AlephBridges
 
-/-! ## 4. Reports as lists of added features -/
-
-section Features
-
-variable {H A : Type}
-
-/-- The report produced by a list of features. -/
-def readout : List (H → Bool) → H → List Bool
-  | [], _ => []
-  | f :: fs, h => f h :: readout fs h
-
-theorem readout_cons (f : H → Bool) (fs : List (H → Bool)) (h : H) :
-    readout (f :: fs) h = f h :: readout fs h := rfl
-
-/-- Adding a feature never creates a collision. -/
-theorem refine_no_new_collision {f : H → Bool} {fs : List (H → Bool)}
-    {need : H → A} {x y : H}
-    (h : Collision (readout (f :: fs)) need x y) : Collision (readout fs) need x y := by
-  obtain ⟨hr, hn⟩ := h
-  rw [readout_cons, readout_cons] at hr
-  exact ⟨(List.cons.inj hr).2, hn⟩
-
-/-- A separating feature removes the collision it separates. -/
-theorem separating_feature_removes {f : H → Bool} {fs : List (H → Bool)}
-    {need : H → A} {a b : H} (hf : f a ≠ f b) :
-    ¬ Collision (readout (f :: fs)) need a b := by
-  intro ⟨hr, _⟩
-  rw [readout_cons, readout_cons] at hr
-  exact hf (List.cons.inj hr).1
-
-/-- Features that all agree on a pair give equal reports on it. -/
-theorem readout_eq_of_agree {a b : H} :
-    ∀ {fs : List (H → Bool)}, (∀ f ∈ fs, f a = f b) → readout fs a = readout fs b
-  | [], _ => rfl
-  | f :: fs, h => by
-    rw [readout_cons, readout_cons, h f (List.Mem.head fs),
-      readout_eq_of_agree (fun g hg => h g (List.mem_cons_of_mem f hg))]
-
-/-- Equal reports agree on every listed feature. -/
-theorem readout_mem_eq {f : H → Bool} :
-    ∀ {fs : List (H → Bool)} {x y : H}, f ∈ fs → readout fs x = readout fs y → f x = f y
-  | [], _, _, hm, _ => nomatch hm
-  | g :: gs, x, y, hm, hr => by
-    rw [readout_cons, readout_cons] at hr
-    cases hm with
-    | head => exact (List.cons.inj hr).1
-    | tail _ h' => exact readout_mem_eq h' (List.cons.inj hr).2
-
-end Features
-
-/-! ## 5. Terms and the learner -/
-
-/-- The terms the learner works on: a need and a lesson former whose lesson
-for a witnessed pair separates that pair. -/
-structure Terms (H A : Type) where
-  need : H → A
-  lesson : H → H → H → Bool
-  separates : ∀ a b, need a ≠ need b → lesson a b a ≠ lesson a b b
-
-/-- An oracle lesson: "has the same need as the left end". Its feature reads
-the need at every occasion it is applied to, so a learner using it carries the
-answer inside its report. It serves as an upper reference only. -/
-def Terms.byNeed {H A : Type} [DecidableEq A] (need : H → A) : Terms H A where
-  need := need
-  lesson := fun a _ h => decide (need h = need a)
-  separates := fun _ _ hne h =>
-    hne (of_decide_eq_true (h.symm.trans (decide_eq_true rfl))).symm
-
-/-- A memorizing lesson: "is the left end" (uses the identity rung). -/
-def Terms.byIdentity {H A : Type} [DecidableEq H] (need : H → A) : Terms H A where
-  need := need
-  lesson := fun a _ h => decide (h = a)
-  separates := fun _ _ hne h =>
-    hne (congrArg need (of_decide_eq_true (h.symm.trans (decide_eq_true rfl))).symm)
-
-/-- The first feature in a supplied pool that separates `a` from `b`. -/
-def firstSeparator {H : Type} (pool : List (H → Bool)) (a b : H) : Option (H → Bool) :=
-  pool.find? (fun f => f a != f b)
-
-theorem firstSeparator_ne {H : Type} {pool : List (H → Bool)} {a b : H} {f : H → Bool}
-    (h : firstSeparator pool a b = some f) : f a ≠ f b := by
-  unfold firstSeparator at h
-  have hb : (f a != f b) = true := List.find?_some (p := fun g : H → Bool => g a != g b) h
-  intro he
-  rw [he] at hb
-  simp at hb
-
-theorem firstSeparator_exists {H : Type} {pool : List (H → Bool)} {a b : H}
-    (h : ∃ f ∈ pool, f a ≠ f b) : ∃ f, firstSeparator pool a b = some f := by
-  cases hf : firstSeparator pool a b with
-  | none =>
-    obtain ⟨f, hm, hne⟩ := h
-    unfold firstSeparator at hf
-    rw [List.find?_eq_none] at hf
-    exact absurd (bne_iff_ne.mpr hne) (hf f hm)
-  | some g => exact ⟨g, rfl⟩
-
-/-- The lesson read off a pool: the first separating pool feature. -/
-def poolLesson {H : Type} (pool : List (H → Bool)) (a b : H) : H → Bool :=
-  match firstSeparator pool a b with
-  | some f => f
-  | none => fun _ => false
-
-theorem poolLesson_sep {H : Type} {pool : List (H → Bool)} {a b : H}
-    (h : ∃ f ∈ pool, f a ≠ f b) :
-    poolLesson pool a b ∈ pool ∧ poolLesson pool a b a ≠ poolLesson pool a b b := by
-  obtain ⟨f, hf⟩ := firstSeparator_exists h
-  unfold poolLesson
-  rw [hf]
-  exact ⟨List.mem_of_find?_eq_some hf, firstSeparator_ne hf⟩
-
-/-- A need-free lesson former: the lesson is the first pool feature that
-separates the witnessed pair. The `cover` row is a term: every need-distinct
-pair is separated by some pool feature. -/
-def Terms.ofPool {H A : Type} (need : H → A) (pool : List (H → Bool))
-    (cover : ∀ a b, need a ≠ need b → ∃ f ∈ pool, f a ≠ f b) : Terms H A where
-  need := need
-  lesson := poolLesson pool
-  separates := fun a b hne => (poolLesson_sep (cover a b hne)).2
-
-/-- The pool lesson does not depend on the need: two different needs over the
-same pool give the same lesson former. -/
-theorem ofPool_lesson_reads_no_need {H A B : Type} (pool : List (H → Bool))
-    (need₁ : H → A) (need₂ : H → B)
-    (c₁ : ∀ a b, need₁ a ≠ need₁ b → ∃ f ∈ pool, f a ≠ f b)
-    (c₂ : ∀ a b, need₂ a ≠ need₂ b → ∃ f ∈ pool, f a ≠ f b) :
-    (Terms.ofPool need₁ pool c₁).lesson = (Terms.ofPool need₂ pool c₂).lesson :=
-  rfl
-
-/-- The learner: added features, and the retained ledger of witnessed mistakes
-(most recent first). -/
-structure Aleph (H : Type) where
-  features : List (H → Bool)
-  ledger : List (H × H)
-
-namespace Aleph
-
-variable {H A : Type}
-
-/-- The learner at `<>`: no feature, no retained mistake. -/
-def bare : Aleph H := ⟨[], []⟩
-
-def report (σ : Aleph H) (h : H) : List Bool := readout σ.features h
-
-/-- Rule 2 on features. -/
-def addStructure (f : H → Bool) (σ : Aleph H) : Aleph H :=
-  { σ with features := f :: σ.features }
-
-/-- Rule 2 on history: retain a witness. -/
-def retain (e : H × H) (σ : Aleph H) : Aleph H :=
-  { σ with ledger := e :: σ.ledger }
-
-theorem bare_report (h : H) : (bare : Aleph H).report h = [] := rfl
-
-theorem retain_report (e : H × H) (σ : Aleph H) : (retain e σ).report = σ.report := rfl
-
-end Aleph
-
-open Aleph
-
-section Learner
-
-variable {H A : Type} [DecidableEq A]
-
-/-- A mistake of the learner: a witnessed collision of its report with the need. -/
-def Mistake (T : Terms H A) (σ : Aleph H) (a b : H) : Prop :=
-  Collision σ.report T.need a b
-
-instance instDecidableMistake (T : Terms H A) (σ : Aleph H) (a b : H) :
-    Decidable (Mistake T σ a b) :=
-  inferInstanceAs (Decidable (σ.report a = σ.report b ∧ T.need a ≠ T.need b))
-
-omit [DecidableEq A] in
-/-- On `<>` no mistake can occur: there is nothing to need. -/
-theorem bare_world_no_mistake (T : Terms Bare A) (σ : Aleph Bare) (a b : Bare) :
-    ¬ Mistake T σ a b :=
-  nomatch a
-
-omit [DecidableEq A] in
-theorem addStructure_no_new_collision (T : Terms H A) (f : H → Bool) (σ : Aleph H)
-    {x y : H} (h : Mistake T (addStructure f σ) x y) : Mistake T σ x y :=
-  refine_no_new_collision h
-
-omit [DecidableEq A] in
-/-- Rule 1 enacted by rule 2: a separating added feature removes the collision. -/
-theorem addStructure_separating_removes (T : Terms H A) (f : H → Bool) (σ : Aleph H)
-    {a b : H} (hf : f a ≠ f b) : ¬ Mistake T (addStructure f σ) a b :=
-  separating_feature_removes hf
-
-/-- The learning step. A confirmation leaves the learner unchanged; a mistake
-adds the separating lesson and retains the witness. -/
-def learn (T : Terms H A) (σ : Aleph H) (e : H × H) : Aleph H :=
-  if Mistake T σ e.1 e.2 then retain e (addStructure (T.lesson e.1 e.2) σ) else σ
-
-/-- Run the learner over a supplied encounter stream. -/
-def live (T : Terms H A) : Aleph H → List (H × H) → Aleph H
-  | σ, [] => σ
-  | σ, e :: es => live T (learn T σ e) es
-
-theorem live_nil (T : Terms H A) (σ : Aleph H) : live T σ [] = σ := rfl
-
-theorem learn_confirmation (T : Terms H A) (σ : Aleph H) (e : H × H)
-    (h : ¬ Mistake T σ e.1 e.2) : learn T σ e = σ := by
-  unfold learn
-  rw [if_neg h]
-
-theorem learn_mistake (T : Terms H A) (σ : Aleph H) (e : H × H)
-    (h : Mistake T σ e.1 e.2) :
-    learn T σ e = retain e (addStructure (T.lesson e.1 e.2) σ) := by
-  unfold learn
-  rw [if_pos h]
-
-/-- Every step is either nothing, or rule 2 (add the lesson, retain the
-witness) followed by rule 1 (the witnessed collision is gone). -/
-theorem learn_two_rules (T : Terms H A) (σ : Aleph H) (e : H × H) :
-    learn T σ e = σ ∨
-      (Mistake T σ e.1 e.2 ∧
-        learn T σ e = retain e (addStructure (T.lesson e.1 e.2) σ) ∧
-        ¬ Mistake T (learn T σ e) e.1 e.2) := by
-  by_cases hm : Mistake T σ e.1 e.2
-  · refine Or.inr ⟨hm, learn_mistake T σ e hm, ?_⟩
-    rw [learn_mistake T σ e hm]
-    exact addStructure_separating_removes T _ σ (T.separates e.1 e.2 hm.2)
-  · exact Or.inl (learn_confirmation T σ e hm)
-
-/-- The rules one learning step enacts, in order: add the lesson, retain the
-witness (both rule 2), and the witnessed collision is gone (rule 1). A
-confirmation enacts none. -/
-def steps (T : Terms H A) (σ : Aleph H) (e : H × H) : List Rule :=
-  if Mistake T σ e.1 e.2 then [.addStructure, .addStructure, .removeObstruction] else []
-
-/-- After a step, the encountered pair is not a mistake. -/
-theorem learn_resolves (T : Terms H A) (σ : Aleph H) (e : H × H) :
-    ¬ Mistake T (learn T σ e) e.1 e.2 := by
-  rcases learn_two_rules T σ e with h | ⟨_, _, h⟩
-  · by_cases hm : Mistake T σ e.1 e.2
-    · rw [learn_mistake T σ e hm]
-      exact addStructure_separating_removes T _ σ (T.separates e.1 e.2 hm.2)
-    · rw [h]; exact hm
-  · exact h
-
-/-- No label, no change. -/
-theorem steps_nil_noop (T : Terms H A) (σ : Aleph H) (e : H × H)
-    (h : steps T σ e = []) : learn T σ e = σ := by
-  by_cases hm : Mistake T σ e.1 e.2
-  · unfold steps at h
-    rw [if_pos hm] at h
-    cases h
-  · exact learn_confirmation T σ e hm
-
-/-- The `addStructure` label is present exactly when one feature and one
-ledger entry are added. -/
-theorem steps_add_iff (T : Terms H A) (σ : Aleph H) (e : H × H) :
-    Rule.addStructure ∈ steps T σ e ↔
-      ((learn T σ e).features.length = σ.features.length + 1 ∧
-        (learn T σ e).ledger.length = σ.ledger.length + 1) := by
-  unfold steps
-  by_cases hm : Mistake T σ e.1 e.2
-  · rw [if_pos hm, learn_mistake T σ e hm]
-    exact ⟨fun _ => ⟨rfl, rfl⟩, fun _ => by decide⟩
-  · rw [if_neg hm, learn_confirmation T σ e hm]
-    exact ⟨(fun h => nomatch h), fun h => absurd h.1 (by omega)⟩
-
-/-- The `removeObstruction` label is present exactly when the encountered pair
-was a collision before the step and is not one after it. -/
-theorem steps_remove_iff (T : Terms H A) (σ : Aleph H) (e : H × H) :
-    Rule.removeObstruction ∈ steps T σ e ↔
-      (Mistake T σ e.1 e.2 ∧ ¬ Mistake T (learn T σ e) e.1 e.2) := by
-  unfold steps
-  by_cases hm : Mistake T σ e.1 e.2
-  · rw [if_pos hm]
-    exact ⟨fun _ => ⟨hm, learn_resolves T σ e⟩, fun _ => by decide⟩
-  · rw [if_neg hm]
-    exact ⟨(fun h => nomatch h), fun h => absurd h.1 hm⟩
-
-/-- A step never creates a mistake. -/
-theorem learn_no_new_mistake (T : Terms H A) (σ : Aleph H) (e : H × H) {x y : H}
-    (h : Mistake T (learn T σ e) x y) : Mistake T σ x y := by
-  by_cases hm : Mistake T σ e.1 e.2
-  · rw [learn_mistake T σ e hm] at h
-    exact addStructure_no_new_collision T _ σ h
-  · rw [learn_confirmation T σ e hm] at h
-    exact h
-
-theorem live_no_new_mistake (T : Terms H A) (es : List (H × H)) :
-    ∀ (σ : Aleph H) {x y : H}, Mistake T (live T σ es) x y → Mistake T σ x y := by
-  induction es with
-  | nil => intro σ _ _ h; exact h
-  | cons e es ih =>
-    intro σ _ _ h
-    exact learn_no_new_mistake T σ e (ih (learn T σ e) h)
-
-/-- Every encountered pair is resolved at the end, and stays resolved. -/
-theorem live_resolves (T : Terms H A) (es : List (H × H)) :
-    ∀ (σ : Aleph H) (e : H × H), e ∈ es → ¬ Mistake T (live T σ es) e.1 e.2 := by
-  induction es with
-  | nil => intro _ _ he; nomatch he
-  | cons d es ih =>
-    intro σ e he
-    cases he with
-    | head => exact fun h => learn_resolves T σ d (live_no_new_mistake T es _ h)
-    | tail _ h' => exact ih (learn T σ d) e h'
-
-/-! ### Self-production and repair -/
-
-/-- The features are exactly the lessons of the retained mistakes. -/
-def SelfProduced (T : Terms H A) (σ : Aleph H) : Prop :=
-  σ.features = σ.ledger.map (fun e => T.lesson e.1 e.2)
-
-omit [DecidableEq A] in
-theorem bare_selfProduced (T : Terms H A) : SelfProduced T (bare : Aleph H) := rfl
-
-theorem learn_selfProduced (T : Terms H A) {σ : Aleph H} (h : SelfProduced T σ)
-    (e : H × H) : SelfProduced T (learn T σ e) := by
-  by_cases hm : Mistake T σ e.1 e.2
-  · rw [learn_mistake T σ e hm]
-    show T.lesson e.1 e.2 :: σ.features = (e :: σ.ledger).map (fun e => T.lesson e.1 e.2)
-    rw [List.map_cons, h]
-  · rw [learn_confirmation T σ e hm]
-    exact h
-
-theorem live_selfProduced (T : Terms H A) (es : List (H × H)) :
-    ∀ {σ : Aleph H}, SelfProduced T σ → SelfProduced T (live T σ es) := by
-  induction es with
-  | nil => intro _ h; exact h
-  | cons e es ih => intro σ h; exact ih (learn_selfProduced T h e)
-
-/-- Rebuild a learner from a ledger alone. -/
-def rebuild (T : Terms H A) (ledger : List (H × H)) : Aleph H :=
-  ⟨ledger.map (fun e => T.lesson e.1 e.2), ledger⟩
-
-omit [DecidableEq A] in
-theorem rebuild_of_selfProduced (T : Terms H A) {σ : Aleph H} (h : SelfProduced T σ) :
-    rebuild T σ.ledger = σ := by
-  obtain ⟨fs, led⟩ := σ
-  change fs = led.map _ at h
-  subst h
-  rfl
-
-/-- Self-maintenance: whatever damage leaves the ledger intact, rebuilding from
-the retained mistakes returns the learner. -/
-theorem repair_after_damage (T : Terms H A) (es : List (H × H))
-    (damaged : Aleph H) (same : damaged.ledger = (live T bare es).ledger) :
-    rebuild T damaged.ledger = live T bare es := by
-  rw [same]
-  exact rebuild_of_selfProduced T (live_selfProduced T es (bare_selfProduced T))
-
-/-- Every retained entry is a witnessed irreflexive need difference, and is
-resolved in the current learner. -/
-def LedgerSound (T : Terms H A) (σ : Aleph H) : Prop :=
-  ∀ e ∈ σ.ledger, T.need e.1 ≠ T.need e.2 ∧ ¬ Mistake T σ e.1 e.2
-
-theorem learn_ledgerSound (T : Terms H A) {σ : Aleph H} (h : LedgerSound T σ)
-    (e : H × H) : LedgerSound T (learn T σ e) := by
-  by_cases hm : Mistake T σ e.1 e.2
-  · intro d hd
-    have hd' : d ∈ e :: σ.ledger := by
-      rw [learn_mistake T σ e hm] at hd; exact hd
-    cases hd' with
-    | head => exact ⟨hm.2, learn_resolves T σ e⟩
-    | tail _ hold =>
-      exact ⟨(h d hold).1, fun hl => (h d hold).2 (learn_no_new_mistake T σ e hl)⟩
-  · rw [learn_confirmation T σ e hm]
-    exact h
-
-theorem live_ledgerSound (T : Terms H A) (es : List (H × H)) :
-    ∀ {σ : Aleph H}, LedgerSound T σ → LedgerSound T (live T σ es) := by
-  induction es with
-  | nil => intro _ h; exact h
-  | cons e es ih => intro σ h; exact ih (learn_ledgerSound T h e)
-
-omit [DecidableEq A] in
-theorem bare_ledgerSound (T : Terms H A) : LedgerSound T (bare : Aleph H) :=
-  fun _ he => nomatch he
-
-/-! ### S(n) crosswalk: lift, retraction, Old-Image Law -/
-
-/-- Retraction one stage down: drop the latest lesson and its witness. At `<>`
-it is refused (compare `SnCarrier.retractionDownMap` and its typed
-`nonDescent` in `ANA-001-SN/lean4/SnCarrier.lean`). -/
-def retract (σ : Aleph H) : Option (Aleph H) :=
-  match σ.features, σ.ledger with
-  | _ :: fs, _ :: led => some ⟨fs, led⟩
-  | _, _ => none
-
-omit [DecidableEq A] in
-theorem retract_bare : retract (bare : Aleph H) = none := rfl
-
-/-- A mistake lifts the learner one stage; the retraction returns it. -/
-theorem retract_learn_mistake (T : Terms H A) (σ : Aleph H) (e : H × H)
-    (h : Mistake T σ e.1 e.2) : retract (learn T σ e) = some σ := by
-  rw [learn_mistake T σ e h]
-  rfl
-
-/-- Old-Image Law: after a lift, the old report is read back from the new one. -/
-theorem old_report_readback (T : Terms H A) (σ : Aleph H) (e : H × H)
-    (h : Mistake T σ e.1 e.2) (x : H) :
-    ((learn T σ e).report x).tail = σ.report x := by
-  rw [learn_mistake T σ e h]
-  rfl
-
-/-! ### MSS-N crosswalk: the four-gate obstruction shape -/
-
-/-- The four-gate shape of `MssnObstruction.obstP` restated for the learner:
-retained (in the ledger), protected (the needs differ), declared (the feature
-list is the declared observation), and zero (the observation does not separate
-the pair). -/
-def RetainedObstruction (T : Terms H A) (σ : Aleph H) (a b : H) : Prop :=
-  (a, b) ∈ σ.ledger ∧ T.need a ≠ T.need b ∧ σ.report a = σ.report b
-
-omit [DecidableEq A] in
-theorem retainedObstruction_iff (T : Terms H A) (σ : Aleph H) (a b : H) :
-    RetainedObstruction T σ a b ↔ ((a, b) ∈ σ.ledger ∧ Mistake T σ a b) :=
-  ⟨fun ⟨r, p, z⟩ => ⟨r, z, p⟩, fun ⟨r, z, p⟩ => ⟨r, p, z⟩⟩
-
-omit [DecidableEq A] in
-theorem ledgerSound_no_retained_obstruction (T : Terms H A) {σ : Aleph H}
-    (h : LedgerSound T σ) (a b : H) : ¬ RetainedObstruction T σ a b :=
-  fun ⟨r, p, z⟩ => (h (a, b) r).2 ⟨z, p⟩
-
-/-- Along any run from `<>`, no retained pair is an active obstruction. -/
-theorem live_no_retained_obstruction (T : Terms H A) (es : List (H × H)) (a b : H) :
-    ¬ RetainedObstruction T (live T bare es) a b :=
-  ledgerSound_no_retained_obstruction T (live_ledgerSound T es (bare_ledgerSound T)) a b
-
-/-! ### The need-free pool lesson -/
-
-omit [DecidableEq A] in
-/-- Residual retention: if no pool feature separates a need-distinct pair,
-any learner built from that pool keeps the pair as an obstruction. Adding
-structure from the pool cannot remove it. -/
-theorem pool_gap_retained (T : Terms H A) (pool : List (H → Bool)) (σ : Aleph H)
-    (hσ : ∀ f ∈ σ.features, f ∈ pool) {a b : H}
-    (gap : ∀ f ∈ pool, f a = f b) (hne : T.need a ≠ T.need b) : Mistake T σ a b :=
-  ⟨readout_eq_of_agree (fun f hf => gap f (hσ f hf)), hne⟩
-
-/-- A pool learner run from `<>` only ever holds pool features. -/
-theorem ofPool_features_from_pool (need : H → A) (pool : List (H → Bool))
-    (cover : ∀ a b, need a ≠ need b → ∃ f ∈ pool, f a ≠ f b) (es : List (H × H)) :
-    ∀ f ∈ (live (Terms.ofPool need pool cover) bare es).features, f ∈ pool := by
-  intro f hf
-  have hs := live_selfProduced (Terms.ofPool need pool cover) es (bare_selfProduced _)
-  have hl := live_ledgerSound (Terms.ofPool need pool cover) es (bare_ledgerSound _)
-  unfold SelfProduced at hs
-  rw [hs] at hf
-  obtain ⟨e, he, rfl⟩ := List.mem_map.mp hf
-  exact (poolLesson_sep (cover e.1 e.2 (hl e he).1)).1
-
-/-- Cardinality of the learner's history advances only on mistakes. -/
-theorem card_ledger_learn (T : Terms H A) (σ : Aleph H) (e : H × H) :
-    Tally.card (learn T σ e).ledger =
-      if Mistake T σ e.1 e.2 then Tally.next (Tally.card σ.ledger) else Tally.card σ.ledger := by
-  by_cases hm : Mistake T σ e.1 e.2
-  · rw [if_pos hm, learn_mistake T σ e hm]; rfl
-  · rw [if_neg hm, learn_confirmation T σ e hm]
-
-/-! ### The oracle lesson does not repeat a need class -/
-
-theorem byNeed_no_repeat_class (need : H → A) {σ : Aleph H}
-    (hσ : SelfProduced (Terms.byNeed need) σ) {x y : H}
-    (hm : Mistake (Terms.byNeed need) σ x y) :
-    ∀ e ∈ σ.ledger, need x ≠ need e.1 := by
-  intro e he hx
-  have hf : (fun h => decide (need h = need e.1)) ∈ σ.features := by
-    rw [hσ]
-    exact List.mem_map.mpr ⟨e, he, rfl⟩
-  have hxy := readout_mem_eq hf hm.1
-  have hy : need y = need e.1 :=
-    of_decide_eq_true (hxy.symm.trans (decide_eq_true hx))
-  exact hm.2 (hx.trans hy.symm)
-
-theorem byNeed_ledger_nodup (need : H → A) (es : List (H × H)) :
-    ((live (Terms.byNeed need) bare es).ledger.map (fun e => need e.1)).Nodup := by
-  suffices key : ∀ (σ : Aleph H), SelfProduced (Terms.byNeed need) σ →
-      (σ.ledger.map (fun e => need e.1)).Nodup →
-      ((live (Terms.byNeed need) σ es).ledger.map (fun e => need e.1)).Nodup from
-    key bare (bare_selfProduced _) List.nodup_nil
-  induction es with
-  | nil => intro _ _ h; exact h
-  | cons d es ih =>
-    intro σ hσ hn
-    apply ih (learn (Terms.byNeed need) σ d) (learn_selfProduced _ hσ d)
-    by_cases hm : Mistake (Terms.byNeed need) σ d.1 d.2
-    · rw [learn_mistake _ σ d hm]
-      show ((d :: σ.ledger).map (fun e => need e.1)).Nodup
-      rw [List.map_cons, List.nodup_cons]
-      refine ⟨?_, hn⟩
-      intro hmem
-      obtain ⟨e, he, heq⟩ := List.mem_map.mp hmem
-      exact byNeed_no_repeat_class need hσ hm e he heq.symm
-    · rw [learn_confirmation _ σ d hm]
-      exact hn
-
-end Learner
-
-/-! ## 6. A finite listing: obstruction count and the mistake budget -/
-
-section Finite
-
-variable {H A : Type}
-
-def pairsWith (V W : List H) : List (H × H) :=
-  V.foldr (fun a acc => W.map (fun b => (a, b)) ++ acc) []
-
-theorem pairsWith_cons (v : H) (vs W : List H) :
-    pairsWith (v :: vs) W = W.map (fun b => (v, b)) ++ pairsWith vs W := rfl
-
-theorem mem_pairsWith {V W : List H} {a b : H} (ha : a ∈ V) (hb : b ∈ W) :
-    (a, b) ∈ pairsWith V W := by
-  induction V with
-  | nil => nomatch ha
-  | cons v vs ih =>
-    rw [pairsWith_cons]
-    cases ha with
-    | head => exact List.mem_append.mpr (Or.inl (List.mem_map.mpr ⟨b, hb, rfl⟩))
-    | tail _ h => exact List.mem_append.mpr (Or.inr (ih h))
-
-theorem filter_length_le {α : Type} (p q : α → Bool) :
-    ∀ l : List α, (∀ x ∈ l, q x = true → p x = true) →
-      (l.filter q).length ≤ (l.filter p).length
-  | [], _ => Nat.le_refl 0
-  | x :: xs, h => by
-    have ih := filter_length_le p q xs (fun y hy => h y (List.mem_cons_of_mem x hy))
-    have hx : q x = true → p x = true := h x (List.Mem.head xs)
-    cases hq : q x with
-    | false =>
-      cases hp : p x with
-      | false => simp only [List.filter_cons, hq, hp]; exact ih
-      | true => simp only [List.filter_cons, hq, hp]; simp; omega
-    | true =>
-      have hpx : p x = true := hx hq
-      simp only [List.filter_cons, hq, hpx]; simp; omega
-
-theorem filter_length_lt {α : Type} (p q : α → Bool) :
-    ∀ l : List α, (∀ x ∈ l, q x = true → p x = true) →
-      (∃ x ∈ l, p x = true ∧ q x = false) →
-      (l.filter q).length < (l.filter p).length
-  | [], _, ⟨_, hx, _⟩ => nomatch hx
-  | x :: xs, h, ⟨y, hy, hpy, hqy⟩ => by
-    have hle := filter_length_le p q xs (fun z hz => h z (List.mem_cons_of_mem x hz))
-    have hx : q x = true → p x = true := h x (List.Mem.head xs)
-    cases hy with
-    | head =>
-      simp only [List.filter_cons, hpy, hqy]; simp; omega
-    | tail _ hy' =>
-      have hlt := filter_length_lt p q xs (fun z hz => h z (List.mem_cons_of_mem x hz))
-        ⟨y, hy', hpy, hqy⟩
-      cases hq : q x with
-      | false =>
-        cases hp : p x with
-        | false => simp only [List.filter_cons, hq, hp]; exact hlt
-        | true => simp only [List.filter_cons, hq, hp]; simp; omega
-      | true =>
-        have hpx : p x = true := hx hq
-        simp only [List.filter_cons, hq, hpx]; simp; omega
-
-theorem length_pos_of_mem_filter {α : Type} (p : α → Bool) {l : List α} {x : α}
-    (hx : x ∈ l) (hp : p x = true) : 0 < (l.filter p).length :=
-  List.length_pos_of_mem (List.mem_filter.mpr ⟨hx, hp⟩)
-
-variable [DecidableEq A]
-
-/-- Active obstruction count on a finite listing (compare the active count
-`activeObstructions` versus the cumulative ledger `cumulativeHistory` in
-`ANA-001-SN/lean4/SnCarrier.lean`). -/
-def obstructions (T : Terms H A) (W : List H) (σ : Aleph H) : Nat :=
-  ((pairsWith W W).filter (fun e => decide (Mistake T σ e.1 e.2))).length
-
-theorem obstructions_learn_le (T : Terms H A) (W : List H) (σ : Aleph H) (e : H × H) :
-    obstructions T W (learn T σ e) ≤ obstructions T W σ :=
-  filter_length_le _ _ _ (fun _ _ hq =>
-    decide_eq_true (learn_no_new_mistake T σ e (of_decide_eq_true hq)))
-
-theorem obstructions_learn_lt (T : Terms H A) (W : List H) (σ : Aleph H) (e : H × H)
-    (hW : e.1 ∈ W ∧ e.2 ∈ W) (hm : Mistake T σ e.1 e.2) :
-    obstructions T W (learn T σ e) < obstructions T W σ :=
-  filter_length_lt _ _ _
-    (fun _ _ hq => decide_eq_true (learn_no_new_mistake T σ e (of_decide_eq_true hq)))
-    ⟨e, mem_pairsWith hW.1 hW.2, decide_eq_true hm, decide_eq_false (learn_resolves T σ e)⟩
-
-/-- Ledger length plus active obstructions does not increase in one step. -/
-theorem learn_potential (T : Terms H A) (W : List H) (σ : Aleph H) (e : H × H)
-    (hW : e.1 ∈ W ∧ e.2 ∈ W) :
-    (learn T σ e).ledger.length + obstructions T W (learn T σ e) ≤
-      σ.ledger.length + obstructions T W σ := by
-  by_cases hm : Mistake T σ e.1 e.2
-  · have hlt := obstructions_learn_lt T W σ e hW hm
-    have hl : (learn T σ e).ledger.length = σ.ledger.length + 1 := by
-      rw [learn_mistake T σ e hm]; rfl
-    omega
-  · rw [learn_confirmation T σ e hm]
-    exact Nat.le_refl _
-
-theorem live_potential (T : Terms H A) (W : List H) (es : List (H × H))
-    (hes : ∀ e ∈ es, e.1 ∈ W ∧ e.2 ∈ W) :
-    ∀ σ : Aleph H, (live T σ es).ledger.length + obstructions T W (live T σ es) ≤
-      σ.ledger.length + obstructions T W σ := by
-  induction es with
-  | nil => intro σ; exact Nat.le_refl _
-  | cons e es ih =>
-    intro σ
-    have h1 := learn_potential T W σ e (hes e (List.Mem.head es))
-    have h2 := ih (fun d hd => hes d (List.mem_cons_of_mem e hd)) (learn T σ e)
-    exact Nat.le_trans h2 h1
-
-/-- The mistake budget: the learner retains at most as many mistakes as there
-were obstructions at `<>`. -/
-theorem mistake_budget (T : Terms H A) (W : List H) (es : List (H × H))
-    (hes : ∀ e ∈ es, e.1 ∈ W ∧ e.2 ∈ W) :
-    (live T bare es).ledger.length ≤ obstructions T W bare := by
-  have h := live_potential T W es hes bare
-  have h0 : (bare : Aleph H).ledger.length = 0 := rfl
-  omega
-
-/-- The learner adds structure only under positive active pressure, and the
-addition resolves the witnessed pair (compare
-`MssnObstruction.candidateLiftCondition`, which asks for positive pressure and
-a resolving edit). -/
-theorem lift_only_under_pressure (T : Terms H A) (W : List H) (σ : Aleph H) (e : H × H)
-    (hW : e.1 ∈ W ∧ e.2 ∈ W) (hl : learn T σ e ≠ σ) :
-    0 < obstructions T W σ ∧ ¬ Mistake T (learn T σ e) e.1 e.2 := by
-  have hm : Mistake T σ e.1 e.2 :=
-    Decidable.byContradiction (fun hn => hl (learn_confirmation T σ e hn))
-  refine ⟨?_, learn_resolves T σ e⟩
-  unfold obstructions
-  exact length_pos_of_mem_filter (fun d => decide (Mistake T σ d.1 d.2))
-    (mem_pairsWith hW.1 hW.2) (decide_eq_true hm)
-
-/-- A complete curriculum leaves a learner whose report decodes the need. -/
-theorem complete_curriculum_decodes (T : Terms H A) (W : List H) (hW : ∀ h, h ∈ W)
-    (fallback : A) (es : List (H × H)) (hes : ∀ a b, (a, b) ∈ es) (σ : Aleph H) :
-    ∃ decode : List Bool → A, ∀ x, decode ((live T σ es).report x) = T.need x :=
-  (decoder_iff_no_collision W hW _ T.need fallback).mpr
-    (fun a b => live_resolves T es σ (a, b) (hes a b))
-
-/-! ## 7. The acting learner: answers, wrong answers, and practice -/
-
-/-- The learner consults its memory: the first listed occasion with the same report. -/
-def consult (W : List H) (σ : Aleph H) (x : H) : Option H :=
-  W.find? (fun y => decide (σ.report y = σ.report x))
-
-/-- Its answer, read off the consulted occasion. `none` is a typed refusal. -/
-def answer (T : Terms H A) (W : List H) (σ : Aleph H) (x : H) : Option A :=
-  (consult W σ x).map T.need
-
-/-- Act on an occasion: when corrected, learn from the pair (consulted, actual). -/
-def act (T : Terms H A) (W : List H) (σ : Aleph H) (x : H) : Aleph H :=
-  match consult W σ x with
-  | some h => learn T σ (h, x)
-  | none => σ
-
-theorem consult_some (W : List H) (σ : Aleph H) {x : H} (hx : x ∈ W) :
-    ∃ h, consult W σ x = some h := by
-  unfold consult
-  cases hf : W.find? (fun y => decide (σ.report y = σ.report x)) with
-  | none =>
-    rw [List.find?_eq_none] at hf
-    exact absurd (decide_eq_true rfl) (hf x hx)
-  | some h => exact ⟨h, rfl⟩
-
-theorem consult_spec {W : List H} {σ : Aleph H} {x h : H} (hc : consult W σ x = some h) :
-    σ.report h = σ.report x ∧ h ∈ W :=
-  ⟨of_decide_eq_true (List.find?_some (p := fun y => decide (σ.report y = σ.report x)) hc),
-    List.mem_of_find?_eq_some hc⟩
-
-omit [DecidableEq A] in
-/-- A wrong answer is a witnessed collision between the learner's own memory
-item and the occasion it answered. -/
-theorem wrong_answer_is_mistake (T : Terms H A) (W : List H) (σ : Aleph H) {x : H}
-    (hx : x ∈ W) (hwrong : answer T W σ x ≠ some (T.need x)) :
-    ∃ h, consult W σ x = some h ∧ Mistake T σ h x := by
-  obtain ⟨h, hc⟩ := consult_some W σ hx
-  refine ⟨h, hc, (consult_spec hc).1, ?_⟩
-  intro hn
-  apply hwrong
-  unfold answer
-  rw [hc]
-  exact congrArg some hn
-
-theorem right_answer_act_noop (T : Terms H A) (W : List H) (σ : Aleph H) {x : H}
-    (hright : answer T W σ x = some (T.need x)) : act T W σ x = σ := by
-  unfold act
-  unfold answer at hright
-  cases hc : consult W σ x with
-  | none => rfl
-  | some h =>
-    rw [hc] at hright
-    have hn : T.need h = T.need x := Option.some.inj hright
-    exact learn_confirmation T σ (h, x) (fun hm => hm.2 hn)
-
-theorem act_improves_on_wrong (T : Terms H A) (W : List H) (σ : Aleph H) {x : H}
-    (hx : x ∈ W) (hwrong : answer T W σ x ≠ some (T.need x)) :
-    obstructions T W (act T W σ x) < obstructions T W σ := by
-  obtain ⟨h, hc, hm⟩ := wrong_answer_is_mistake T W σ hx hwrong
-  unfold act
-  rw [hc]
-  exact obstructions_learn_lt T W σ (h, x) ⟨(consult_spec hc).2, hx⟩ hm
-
-/-- From one state, acting on a wrong answer leaves strictly fewer obstructions
-than acting on a right answer. -/
-theorem mistake_teaches_more (T : Terms H A) (W : List H) (σ : Aleph H) {x x' : H}
-    (hx : x ∈ W) (hwrong : answer T W σ x ≠ some (T.need x))
-    (hright : answer T W σ x' = some (T.need x')) :
-    obstructions T W (act T W σ x) < obstructions T W (act T W σ x') := by
-  rw [right_answer_act_noop T W σ hright]
-  exact act_improves_on_wrong T W σ hx hwrong
-
-/-- With no active obstruction, every listed answer is right. -/
-theorem all_right_of_no_obstruction (T : Terms H A) (W : List H) (σ : Aleph H)
-    (h0 : obstructions T W σ = 0) {x : H} (hx : x ∈ W) :
-    answer T W σ x = some (T.need x) := by
-  refine Decidable.byContradiction (fun hwrong => ?_)
-  obtain ⟨h, hc, hm⟩ := wrong_answer_is_mistake T W σ hx hwrong
-  have hpos := length_pos_of_mem_filter (fun e => decide (Mistake T σ e.1 e.2))
-    (mem_pairsWith (consult_spec hc).2 hx) (decide_eq_true hm)
-  unfold obstructions at h0
-  omega
-
-theorem act_selfProduced (T : Terms H A) (W : List H) {σ : Aleph H}
-    (h : SelfProduced T σ) (x : H) : SelfProduced T (act T W σ x) := by
-  unfold act
-  cases consult W σ x with
-  | none => exact h
-  | some y => exact learn_selfProduced T h (y, x)
-
-/-- Practice over a supplied stream of occasions. -/
-def practice (T : Terms H A) (W : List H) : Aleph H → List H → Aleph H
-  | σ, [] => σ
-  | σ, x :: xs => practice T W (act T W σ x) xs
-
-/-- Count the wrong answers given during practice. -/
-def practiceWrongs (T : Terms H A) (W : List H) : Aleph H → List H → Nat
-  | _, [] => 0
-  | σ, x :: xs =>
-    (if answer T W σ x = some (T.need x) then 0 else 1) +
-      practiceWrongs T W (act T W σ x) xs
-
-/-- Mistake-bounded practice: the learner gives at most as many wrong answers
-as there were obstructions when practice began. -/
-theorem wrongs_le_obstructions (T : Terms H A) (W : List H) (xs : List H)
-    (hxs : ∀ x ∈ xs, x ∈ W) :
-    ∀ σ : Aleph H, practiceWrongs T W σ xs ≤ obstructions T W σ := by
-  induction xs with
-  | nil => intro σ; exact Nat.zero_le _
-  | cons x xs ih =>
-    intro σ
-    have hx : x ∈ W := hxs x (List.Mem.head xs)
-    have ih' := ih (fun y hy => hxs y (List.mem_cons_of_mem x hy)) (act T W σ x)
-    show (if answer T W σ x = some (T.need x) then 0 else 1) +
-      practiceWrongs T W (act T W σ x) xs ≤ obstructions T W σ
-    by_cases hr : answer T W σ x = some (T.need x)
-    · rw [if_pos hr]
-      have he := right_answer_act_noop T W σ hr
-      rw [he] at ih' ⊢
-      omega
-    · rw [if_neg hr]
-      have hlt := act_improves_on_wrong T W σ hx hr
-      omega
-
-end Finite
-
-/-! ## 8. Receipts on a four-occasion world
-
-Occasions `Fin 4`, need = parity. The receipts record what was checked by
-kernel evaluation (`decide`). The oracle lesson spends one mistake, the
-need-free pool lesson two, and the memorizing lesson three. Both end with zero active obstructions while
-the ledger stays non-empty (the active count and the cumulative ledger are
-independent, as in `SnTheorems.dual_ledger_independence_at_stage_4`). -/
-
-section Receipts
-
-/-- The record of what was checked against the terms. -/
-structure Receipt where
-  occasions : Nat
-  wrongAnswers : Nat
-  mistakesRetained : Nat
-  obstructionsBefore : Nat
-  obstructionsAfter : Nat
-  deriving DecidableEq, Repr
-
-def world4 : List (Fin 4) := [0, 1, 2, 3]
-
-theorem world4_complete : ∀ h : Fin 4, h ∈ world4 := by decide
-
-def parity (h : Fin 4) : Nat := h.val % 2
-
-def practiceReceipt (T : Terms (Fin 4) Nat) (xs : List (Fin 4)) : Receipt :=
-  ⟨xs.length, practiceWrongs T world4 bare xs,
-    (practice T world4 bare xs).ledger.length,
-    obstructions T world4 bare, obstructions T world4 (practice T world4 bare xs)⟩
-
-def twoPasses : List (Fin 4) := world4 ++ world4
-
-theorem receipt_byNeed :
-    practiceReceipt (Terms.byNeed parity) twoPasses = ⟨8, 1, 1, 8, 0⟩ := by
-  decide
-
-theorem receipt_byIdentity :
-    practiceReceipt (Terms.byIdentity parity) twoPasses = ⟨8, 3, 3, 8, 0⟩ := by
-  decide
-
-/-- A two-feature pool: "is zero" and "is odd". Its first separator for the
-pair `(0, 1)` is "is zero", which does not follow parity. -/
-def isZero (h : Fin 4) : Bool := decide (h.val = 0)
-
-def isOdd (h : Fin 4) : Bool := decide (h.val % 2 = 1)
-
-def pool4 : List (Fin 4 → Bool) := [isZero, isOdd]
-
-theorem pool4_covers : ∀ a b : Fin 4, parity a ≠ parity b → ∃ f ∈ pool4, f a ≠ f b := by
-  decide
-
-theorem receipt_pool :
-    practiceReceipt (Terms.ofPool parity pool4 pool4_covers) twoPasses = ⟨8, 2, 2, 8, 0⟩ := by
-  decide
-
-theorem receipt_all_right_after_practice :
-    ∀ x ∈ world4,
-      answer (Terms.byNeed parity) world4 (practice (Terms.byNeed parity) world4 bare twoPasses) x =
-        some (parity x) := by
-  decide
-
-end Receipts
-
-/-! ## 9. The remembering agent: replies from its own memory only
-
-The acting learner of §7 reads `T.need` of any listed occasion it consults.
-The agent below replies only from its own memory: the occasions it has met,
-each with the correction it received. Its reply takes no need and no listing
-as input (`reply`). After the reply, the correction of the present occasion
-(`T.need x`) is read; no other occasion's need is read
-(`meet_reads_need_only_here`). An empty recall is a typed refusal, counted
-apart from wrong replies. -/
-
-section Memory
-
-variable {H A : Type}
-
-/-- The acting learner with its own memory of met and corrected occasions. -/
-structure Agent (H A : Type) where
-  self : Aleph H
-  memory : List (H × A)
-
-/-- The agent at `<>`: no feature, no retained mistake, no memory. -/
-def Agent.start : Agent H A := ⟨bare, []⟩
-
-/-- Recall the most recently remembered occasion whose current report matches. -/
-def recall (σ : Aleph H) (mem : List (H × A)) (x : H) : Option (H × A) :=
-  mem.find? (fun m => decide (σ.report m.1 = σ.report x))
-
-/-- The reply is a remembered correction; `none` is a typed refusal. Its inputs
-are the agent and the occasion only. -/
-def reply (s : Agent H A) (x : H) : Option A :=
-  (recall s.self s.memory x).map Prod.snd
-
-/-- One refusal is counted when the recall is empty. -/
-def refusedAt (s : Agent H A) (x : H) : Nat :=
-  match reply s x with
-  | some _ => 0
-  | none => 1
-
-theorem recall_spec {σ : Aleph H} {mem : List (H × A)} {x : H} {m : H × A}
-    (h : recall σ mem x = some m) : m ∈ mem ∧ σ.report m.1 = σ.report x :=
-  ⟨List.mem_of_find?_eq_some h,
-    of_decide_eq_true
-      (List.find?_some (p := fun m : H × A => decide (σ.report m.1 = σ.report x)) h)⟩
-
-theorem recall_none {σ : Aleph H} {mem : List (H × A)} {x : H}
-    (h : recall σ mem x = none) : ∀ m ∈ mem, σ.report m.1 ≠ σ.report x := by
-  intro m hm he
-  unfold recall at h
-  rw [List.find?_eq_none] at h
-  exact h m hm (decide_eq_true he)
-
-/-- Every reply is a remembered correction of an occasion with the same report. -/
-theorem reply_from_memory {s : Agent H A} {x : H} {a : A} (h : reply s x = some a) :
-    ∃ m ∈ s.memory, m.2 = a ∧ s.self.report m.1 = s.self.report x := by
-  unfold reply at h
-  cases hr : recall s.self s.memory x with
-  | none => rw [hr] at h; cases h
-  | some m =>
-    rw [hr] at h
-    obtain ⟨hm, hrep⟩ := recall_spec hr
-    exact ⟨m, hm, Option.some.inj h, hrep⟩
-
-/-- A remembered occasion is never refused. -/
-theorem reply_ne_none_of_mem {s : Agent H A} {x : H} {a : A} (h : (x, a) ∈ s.memory) :
-    reply s x ≠ none := by
-  intro hn
-  unfold reply at hn
-  cases hr : recall s.self s.memory x with
-  | none => exact recall_none hr (x, a) h rfl
-  | some m => rw [hr] at hn; cases hn
-
-/-- Every memory item lies on the listing and carries the correction it received. -/
-def MemSound (T : Terms H A) (W : List H) (mem : List (H × A)) : Prop :=
-  ∀ m ∈ mem, m.1 ∈ W ∧ m.2 = T.need m.1
-
-theorem memSound_start (T : Terms H A) (W : List H) :
-    MemSound T W (Agent.start : Agent H A).memory :=
-  fun _ h => nomatch h
-
-variable [DecidableEq A]
-
-/-- Meet an occasion, reply, then receive its correction `T.need x`.
-* refusal: remember the occasion (rule 2 on memory);
-* right reply: nothing changes;
-* wrong reply from memory item `m`: add the lesson for `(m.1, x)`, retain that
-  witness, and remember the occasion (rule 2); the witnessed collision is then
-  gone (rule 1). -/
-def meet (T : Terms H A) (s : Agent H A) (x : H) : Agent H A :=
-  match recall s.self s.memory x with
-  | none => ⟨s.self, (x, T.need x) :: s.memory⟩
-  | some m =>
-    if m.2 = T.need x then s
-    else ⟨retain (m.1, x) (addStructure (T.lesson m.1 x) s.self), (x, T.need x) :: s.memory⟩
-
-/-- `meet` reads the terms only through the lesson former and the need of the
-present occasion: two terms that agree there give the same step, whatever
-their needs at every other occasion. -/
-theorem meet_reads_need_only_here (T T' : Terms H A) (s : Agent H A) (x : H)
-    (hl : T.lesson = T'.lesson) (hx : T.need x = T'.need x) :
-    meet T s x = meet T' s x := by
-  unfold meet
-  rw [hl, hx]
-
-/-- One wrong reply is counted when the remembered correction differs from
-the correction received. -/
-def wrongAt (T : Terms H A) (s : Agent H A) (x : H) : Nat :=
-  match reply s x with
-  | some a => if a = T.need x then 0 else 1
-  | none => 0
-
-theorem meet_refusal (T : Terms H A) (s : Agent H A) {x : H} (h : reply s x = none) :
-    meet T s x = ⟨s.self, (x, T.need x) :: s.memory⟩ := by
-  unfold reply at h
-  unfold meet
-  cases hr : recall s.self s.memory x with
-  | none => rfl
-  | some m => rw [hr] at h; cases h
-
-/-- The three cases of a step on a sound memory. A wrong reply is a witnessed
-collision between a remembered occasion and the present one, and the step is
-then exactly one learning step on that pair. -/
-theorem meet_cases (T : Terms H A) (W : List H) (s : Agent H A) (x : H)
-    (hs : MemSound T W s.memory) :
-    (reply s x = none ∧ meet T s x = ⟨s.self, (x, T.need x) :: s.memory⟩) ∨
-    (reply s x = some (T.need x) ∧ meet T s x = s) ∨
-    (∃ m : H × A, reply s x = some m.2 ∧ m.2 ≠ T.need x ∧ m.1 ∈ W ∧
-      Mistake T s.self m.1 x ∧
-      meet T s x = ⟨learn T s.self (m.1, x), (x, T.need x) :: s.memory⟩) := by
-  unfold reply meet
-  cases hr : recall s.self s.memory x with
-  | none => exact Or.inl ⟨rfl, rfl⟩
-  | some m =>
-    obtain ⟨hm, hrep⟩ := recall_spec hr
-    by_cases he : m.2 = T.need x
-    · refine Or.inr (Or.inl ⟨congrArg some he, ?_⟩)
-      show (if m.2 = T.need x then s else _) = s
-      rw [if_pos he]
-    · have hmis : Mistake T s.self m.1 x := ⟨hrep, fun hn => he ((hs m hm).2.trans hn)⟩
-      refine Or.inr (Or.inr ⟨m, rfl, he, (hs m hm).1, hmis, ?_⟩)
-      show (if m.2 = T.need x then s else _) = _
-      rw [if_neg he, learn_mistake T s.self (m.1, x) hmis]
-
-theorem meet_right (T : Terms H A) (W : List H) (s : Agent H A) {x : H}
-    (hs : MemSound T W s.memory) (h : reply s x = some (T.need x)) : meet T s x = s := by
-  rcases meet_cases T W s x hs with ⟨hr, _⟩ | ⟨_, he⟩ | ⟨m, hr, hne, _⟩
-  · rw [hr] at h; cases h
-  · exact he
-  · rw [hr] at h; exact absurd (Option.some.inj h) hne
-
-/-- One step: memory stays sound, the ledger grows by exactly the wrong-reply
-count, and each wrong reply costs at least one active obstruction. -/
-theorem meet_step (T : Terms H A) (W : List H) (s : Agent H A) {x : H}
-    (hs : MemSound T W s.memory) (hx : x ∈ W) :
-    MemSound T W (meet T s x).memory ∧
-    (meet T s x).self.ledger.length = s.self.ledger.length + wrongAt T s x ∧
-    wrongAt T s x + obstructions T W (meet T s x).self ≤ obstructions T W s.self := by
-  have hcons : MemSound T W ((x, T.need x) :: s.memory) := by
-    intro m hm
-    cases hm with
-    | head => exact ⟨hx, rfl⟩
-    | tail _ h => exact hs m h
-  rcases meet_cases T W s x hs with ⟨hr, he⟩ | ⟨hr, he⟩ | ⟨m, hr, hne, hmW, hmis, he⟩
-  · have hw : wrongAt T s x = 0 := by simp [wrongAt, hr]
-    rw [he, hw]
-    exact ⟨hcons, rfl, (Nat.le_of_eq (Nat.zero_add _))⟩
-  · have hw : wrongAt T s x = 0 := by simp [wrongAt, hr]
-    rw [he, hw]
-    exact ⟨hs, rfl, (Nat.le_of_eq (Nat.zero_add _))⟩
-  · have hw : wrongAt T s x = 1 := by simp [wrongAt, hr, hne]
-    rw [he, hw]
-    refine ⟨hcons, ?_, ?_⟩
-    · show (learn T s.self (m.1, x)).ledger.length = _
-      rw [learn_mistake T s.self (m.1, x) hmis]
-      rfl
-    · have hlt := obstructions_learn_lt T W s.self (m.1, x) ⟨hmW, hx⟩ hmis
-      show 1 + obstructions T W (learn T s.self (m.1, x)) ≤ _
-      omega
-
-/-- From one state, a wrong reply leaves strictly fewer active obstructions
-than a right reply, and a refusal leaves the features and ledger unchanged. -/
-theorem wrong_reply_teaches_more (T : Terms H A) (W : List H) (s : Agent H A) {x x' y : H}
-    (hs : MemSound T W s.memory) (hx : x ∈ W) (hwrong : wrongAt T s x = 1)
-    (hright : reply s x' = some (T.need x')) (hrefuse : reply s y = none) :
-    obstructions T W (meet T s x).self < obstructions T W (meet T s x').self ∧
-      (meet T s y).self = s.self := by
-  refine ⟨?_, by rw [meet_refusal T s hrefuse]⟩
-  rw [meet_right T W s hs hright]
-  have h := (meet_step T W s hs hx).2.2
-  omega
-
-/-- Practice from the agent's own memory over a supplied stream of occasions. -/
-def drill (T : Terms H A) : Agent H A → List H → Agent H A
-  | s, [] => s
-  | s, x :: xs => drill T (meet T s x) xs
-
-def drillWrongs (T : Terms H A) : Agent H A → List H → Nat
-  | _, [] => 0
-  | s, x :: xs => wrongAt T s x + drillWrongs T (meet T s x) xs
-
-def drillRefusals (T : Terms H A) : Agent H A → List H → Nat
-  | _, [] => 0
-  | s, x :: xs => refusedAt s x + drillRefusals T (meet T s x) xs
-
-/-- Mistake-bounded practice from memory: the ledger grows by exactly the
-number of wrong replies, and wrong replies plus remaining obstructions never
-exceed the obstructions present when practice began. -/
-theorem drill_sound (T : Terms H A) (W : List H) (xs : List H) (hxs : ∀ x ∈ xs, x ∈ W) :
-    ∀ s : Agent H A, MemSound T W s.memory →
-      MemSound T W (drill T s xs).memory ∧
-      (drill T s xs).self.ledger.length = s.self.ledger.length + drillWrongs T s xs ∧
-      drillWrongs T s xs + obstructions T W (drill T s xs).self ≤ obstructions T W s.self := by
-  induction xs with
-  | nil => intro s hs; exact ⟨hs, rfl, (Nat.le_of_eq (Nat.zero_add _))⟩
-  | cons x xs ih =>
-    intro s hs
-    have hx : x ∈ W := hxs x (List.Mem.head xs)
-    obtain ⟨h1, h2, h3⟩ := meet_step T W s hs hx
-    obtain ⟨k1, k2, k3⟩ := ih (fun y hy => hxs y (List.mem_cons_of_mem x hy)) (meet T s x) h1
-    refine ⟨k1, ?_, ?_⟩
-    · show (drill T (meet T s x) xs).self.ledger.length =
-        s.self.ledger.length + (wrongAt T s x + drillWrongs T (meet T s x) xs)
-      omega
-    · show wrongAt T s x + drillWrongs T (meet T s x) xs +
-        obstructions T W (drill T (meet T s x) xs).self ≤ _
-      omega
-
-/-- Any property of the features and ledger kept by every learning step on
-listed pairs is kept along practice from memory. -/
-theorem drill_preserves (T : Terms H A) (W : List H) (P : Aleph H → Prop)
-    (hP : ∀ σ e, e.1 ∈ W → e.2 ∈ W → P σ → P (learn T σ e))
-    (xs : List H) (hxs : ∀ x ∈ xs, x ∈ W) :
-    ∀ s : Agent H A, MemSound T W s.memory → P s.self → P (drill T s xs).self := by
-  induction xs with
-  | nil => intro s _ h; exact h
-  | cons x xs ih =>
-    intro s hs h
-    have hx : x ∈ W := hxs x (List.Mem.head xs)
-    apply ih (fun y hy => hxs y (List.mem_cons_of_mem x hy)) (meet T s x) (meet_step T W s hs hx).1
-    rcases meet_cases T W s x hs with ⟨_, he⟩ | ⟨_, he⟩ | ⟨m, _, _, hmW, _, he⟩
-    · rw [he]; exact h
-    · rw [he]; exact h
-    · rw [he]; exact hP s.self (m.1, x) hmW hx h
-
-/-! ### Refusals are bounded by the unremembered occasions -/
-
-variable [DecidableEq H]
-
-/-- Listed occasions not yet remembered. -/
-def unmet (W : List H) (mem : List (H × A)) : Nat :=
-  (W.filter (fun h => !(mem.any (fun m => decide (m.1 = h))))).length
-
-omit [DecidableEq A] in
-theorem unmet_nil (W : List H) : unmet W ([] : List (H × A)) = W.length := by
-  simp [unmet]
-
-omit [DecidableEq A] in
-theorem unmet_cons_le (W : List H) (mem : List (H × A)) (y : H × A) :
-    unmet W (y :: mem) ≤ unmet W mem :=
-  filter_length_le _ _ W (fun h _ hq => by
-    simp only [List.any_cons, Bool.not_or, Bool.and_eq_true] at hq
-    exact hq.2)
-
-theorem meet_refusal_step (T : Terms H A) (W : List H) (s : Agent H A) {x : H} (hx : x ∈ W) :
-    refusedAt s x + unmet W (meet T s x).memory ≤ unmet W s.memory := by
-  unfold refusedAt reply meet
-  cases hr : recall s.self s.memory x with
-  | none =>
-    show 1 + unmet W ((x, T.need x) :: s.memory) ≤ unmet W s.memory
-    have hnot : s.memory.any (fun m => decide (m.1 = x)) = false := by
-      rw [List.any_eq_false]
-      intro m hm hmx
-      have hmx' : m.1 = x := of_decide_eq_true hmx
-      exact recall_none hr m hm (by rw [hmx'])
-    have hlt : unmet W ((x, T.need x) :: s.memory) < unmet W s.memory := by
-      unfold unmet
-      refine filter_length_lt _ _ W ?_ ⟨x, hx, ?_, ?_⟩
-      · intro h _ hq
-        simp only [List.any_cons, Bool.not_or, Bool.and_eq_true] at hq
-        exact hq.2
-      · simp only [hnot, Bool.not_false]
-      · simp
-    omega
-  | some m =>
-    show 0 + unmet W (if m.2 = T.need x then s else _).memory ≤ unmet W s.memory
-    by_cases he : m.2 = T.need x
-    · rw [if_pos he]; omega
-    · rw [if_neg he]
-      have := unmet_cons_le W s.memory (x, T.need x)
-      show 0 + unmet W ((x, T.need x) :: s.memory) ≤ _
-      omega
-
-theorem drill_refusals_le (T : Terms H A) (W : List H) (xs : List H) (hxs : ∀ x ∈ xs, x ∈ W) :
-    ∀ s : Agent H A, drillRefusals T s xs + unmet W (drill T s xs).memory ≤ unmet W s.memory := by
-  induction xs with
-  | nil => intro s; exact (Nat.le_of_eq (Nat.zero_add _))
-  | cons x xs ih =>
-    intro s
-    have h1 := meet_refusal_step T W s (hxs x (List.Mem.head xs))
-    have h2 := ih (fun y hy => hxs y (List.mem_cons_of_mem x hy)) (meet T s x)
-    show refusedAt s x + drillRefusals T (meet T s x) xs + unmet W (drill T (meet T s x) xs).memory ≤ _
-    omega
-
-/-! ### The autopoietic bundle -/
-
-/-- **Autopoietic run from `<>`**, in the bounded sense of this file. For the
-remembering agent started at `<>` and practised on any supplied stream of
-listed occasions:
-
-* self-production: its features are exactly the lessons of its own retained
-  mistakes (`SelfProduced`);
-* self-maintenance: any damage that leaves the ledger intact is repaired by
-  rebuilding from that ledger;
-* no retained pair is an active obstruction (the MSS-N four-gate shape);
-* self-improvement from mistakes: the ledger length equals the number of wrong
-  replies, and wrong replies plus remaining obstructions are at most the
-  obstructions at `<>`, so each wrong reply removes at least one obstruction;
-* refusals are at most the number of listed occasions, and memory stays sound.
-
-What this supports: the update rule of `meet` has these closure properties on
-supplied finite data. What it does not support: that the agent produces its
-own need, listing, encounter stream or lesson former (all are terms here); any
-claim about real agents or language models; or a definition of autopoiesis
-beyond the conjunction stated. -/
-theorem aleph_autopoietic (T : Terms H A) (W : List H) (xs : List H)
-    (hxs : ∀ x ∈ xs, x ∈ W) :
-    SelfProduced T (drill T Agent.start xs).self ∧
-    (∀ damaged : Aleph H, damaged.ledger = (drill T Agent.start xs).self.ledger →
-        rebuild T damaged.ledger = (drill T Agent.start xs).self) ∧
-    (∀ a b, ¬ RetainedObstruction T (drill T Agent.start xs).self a b) ∧
-    (drill T Agent.start xs).self.ledger.length = drillWrongs T Agent.start xs ∧
-    drillWrongs T Agent.start xs + obstructions T W (drill T Agent.start xs).self ≤
-      obstructions T W bare ∧
-    drillRefusals T Agent.start xs ≤ W.length ∧
-    MemSound T W (drill T Agent.start xs).memory := by
-  have hs0 := memSound_start (A := A) T W
-  obtain ⟨hmem, hled, hob⟩ := drill_sound T W xs hxs Agent.start hs0
-  have hsp : SelfProduced T (drill T Agent.start xs).self :=
-    drill_preserves T W (SelfProduced T) (fun _ e _ _ h => learn_selfProduced T h e)
-      xs hxs Agent.start hs0 (bare_selfProduced T)
-  have hls : LedgerSound T (drill T Agent.start xs).self :=
-    drill_preserves T W (LedgerSound T) (fun _ e _ _ h => learn_ledgerSound T h e)
-      xs hxs Agent.start hs0 (bare_ledgerSound T)
-  have href := drill_refusals_le T W xs hxs Agent.start
-  have hu : unmet W (Agent.start : Agent H A).memory = W.length := unmet_nil W
-  have h0 : (Agent.start : Agent H A).self.ledger.length = 0 := rfl
-  refine ⟨hsp, fun d hd => ?_, ledgerSound_no_retained_obstruction T hls, by omega, hob,
-    by omega, hmem⟩
-  rw [hd]
-  exact rebuild_of_selfProduced T hsp
-
-end Memory
-
-/-! ## 10. The ledger of the oracle lesson is bounded by the need classes -/
-
-/-- A duplicate-free list inside another is no longer than it (decidable
-equality; stated here so that the bounds below use no `Classical.choice`). -/
-theorem nodup_length_le_of_subset {α : Type} [DecidableEq α] :
-    ∀ {l₁ l₂ : List α}, l₁.Nodup → l₁ ⊆ l₂ → l₁.length ≤ l₂.length
-  | [], _, _, _ => Nat.zero_le _
-  | a :: l, l₂, hn, hs => by
-    obtain ⟨ha, hl⟩ := List.nodup_cons.mp hn
-    have hsub : l ⊆ l₂.filter (fun b => b != a) := fun b hb =>
-      List.mem_filter.mpr ⟨hs (List.mem_cons_of_mem a hb),
-        bne_iff_ne.mpr (fun h => ha (h ▸ hb))⟩
-    have ih := nodup_length_le_of_subset hl hsub
-    have hall : l₂.filter (fun _ => true) = l₂ := List.filter_eq_self.mpr (fun _ _ => rfl)
-    have hlt := filter_length_lt (fun _ => true) (fun b => b != a) l₂ (fun _ _ _ => rfl)
-      ⟨a, hs (List.Mem.head l), rfl, bne_self_eq_false a⟩
-    rw [hall] at hlt
-    show l.length + 1 ≤ l₂.length
-    omega
-
-section NeedClasses
-
-variable {H A : Type} [DecidableEq A]
-
-/-- Invariant of `Terms.byNeed`: self-produced, distinct left-end need classes
-in the ledger, listed left ends, and (once the ledger is non-empty) a listed
-occasion whose class is outside the ledger. -/
-def ClassInv (need : H → A) (W : List H) (σ : Aleph H) : Prop :=
-  SelfProduced (Terms.byNeed need) σ ∧
-  (σ.ledger.map (fun e => need e.1)).Nodup ∧
-  (∀ e ∈ σ.ledger, e.1 ∈ W) ∧
-  (σ.ledger = [] ∨ ∃ y ∈ W, ∀ e ∈ σ.ledger, need y ≠ need e.1)
-
-theorem classInv_bare (need : H → A) (W : List H) : ClassInv need W (bare : Aleph H) :=
-  ⟨bare_selfProduced _, List.nodup_nil, (fun _ h => nomatch h), Or.inl rfl⟩
-
-theorem classInv_learn (need : H → A) (W : List H) {σ : Aleph H} (h : ClassInv need W σ)
-    (e : H × H) (h1 : e.1 ∈ W) (h2 : e.2 ∈ W) :
-    ClassInv need W (learn (Terms.byNeed need) σ e) := by
-  obtain ⟨hs, hn, hw, hy⟩ := h
-  by_cases hm : Mistake (Terms.byNeed need) σ e.1 e.2
-  · have hs' := learn_selfProduced (Terms.byNeed need) hs e
-    rw [learn_mistake (Terms.byNeed need) σ e hm] at hs' ⊢
-    refine ⟨hs', ?_, ?_, ?_⟩
-    · show ((e :: σ.ledger).map (fun e => need e.1)).Nodup
-      rw [List.map_cons, List.nodup_cons]
-      refine ⟨fun hmem => ?_, hn⟩
-      obtain ⟨d, hd, heq⟩ := List.mem_map.mp hmem
-      exact byNeed_no_repeat_class need hs hm d hd heq.symm
-    · intro d hd
-      have hd' : d ∈ e :: σ.ledger := hd
-      cases hd' with
-      | head => exact h1
-      | tail _ h' => exact hw d h'
-    · refine Or.inr ⟨e.2, h2, ?_⟩
-      intro d hd
-      have hd' : d ∈ e :: σ.ledger := hd
-      cases hd' with
-      | head => exact fun heq => hm.2 heq.symm
-      | tail _ h' => exact byNeed_no_repeat_class need hs (collision_symm hm) d h'
-  · rw [learn_confirmation (Terms.byNeed need) σ e hm]
-    exact ⟨hs, hn, hw, hy⟩
-
-/-- Under the invariant, a non-empty ledger is shorter than any list `C`
-covering the need classes of the listing: `ledger.length + 1 ≤ C.length`. -/
-theorem classInv_ledger_bound (need : H → A) (W : List H) {σ : Aleph H}
-    (h : ClassInv need W σ) (C : List A) (hC : ∀ x ∈ W, need x ∈ C) :
-    σ.ledger = [] ∨ σ.ledger.length + 1 ≤ C.length := by
-  obtain ⟨_, hn, hw, hy⟩ := h
-  rcases hy with h0 | ⟨y, hyW, hy⟩
-  · exact Or.inl h0
-  · right
-    have hnd : (need y :: σ.ledger.map (fun e => need e.1)).Nodup := by
-      rw [List.nodup_cons]
-      refine ⟨fun hmem => ?_, hn⟩
-      obtain ⟨d, hd, heq⟩ := List.mem_map.mp hmem
-      exact hy d hd heq.symm
-    have hsub : (need y :: σ.ledger.map (fun e => need e.1)) ⊆ C := by
-      intro a ha
-      cases ha with
-      | head => exact hC y hyW
-      | tail _ h' =>
-        obtain ⟨d, hd, rfl⟩ := List.mem_map.mp h'
-        exact hC d.1 (hw d hd)
-    have hle := nodup_length_le_of_subset hnd hsub
-    simpa using hle
-
-theorem live_classInv (need : H → A) (W : List H) (es : List (H × H))
-    (hes : ∀ e ∈ es, e.1 ∈ W ∧ e.2 ∈ W) :
-    ∀ σ : Aleph H, ClassInv need W σ → ClassInv need W (live (Terms.byNeed need) σ es) := by
-  induction es with
-  | nil => intro _ h; exact h
-  | cons e es ih =>
-    intro σ h
-    have he := hes e (List.Mem.head es)
-    exact ih (fun d hd => hes d (List.mem_cons_of_mem e hd)) _
-      (classInv_learn need W h e he.1 he.2)
-
-/-- Pair learner with the oracle lesson: the retained mistakes are fewer than
-the need classes of the listing. -/
-theorem byNeed_ledger_le_classes (need : H → A) (W : List H) (es : List (H × H))
-    (hes : ∀ e ∈ es, e.1 ∈ W ∧ e.2 ∈ W) (C : List A) (hC : ∀ x ∈ W, need x ∈ C) :
-    (live (Terms.byNeed need) bare es).ledger = [] ∨
-      (live (Terms.byNeed need) bare es).ledger.length + 1 ≤ C.length :=
-  classInv_ledger_bound need W (live_classInv need W es hes bare (classInv_bare need W)) C hC
-
-/-- Remembering agent with the oracle lesson: the same class bound. -/
-theorem drill_byNeed_ledger_le_classes (need : H → A) (W : List H) (xs : List H)
-    (hxs : ∀ x ∈ xs, x ∈ W) (C : List A) (hC : ∀ x ∈ W, need x ∈ C) :
-    (drill (Terms.byNeed need) Agent.start xs).self.ledger = [] ∨
-      (drill (Terms.byNeed need) Agent.start xs).self.ledger.length + 1 ≤ C.length :=
-  classInv_ledger_bound need W
-    (drill_preserves (Terms.byNeed need) W (ClassInv need W)
-      (fun _ e h1 h2 h => classInv_learn need W h e h1 h2) xs hxs Agent.start
-      (memSound_start _ W) (classInv_bare need W)) C hC
-
-end NeedClasses
-
-/-! ## 11. A pool learner without the `cover` row
-
-The learner takes a need and a supplied pool and no separation term. On a
-witnessed collision it adds the first separating pool feature if there is one;
-otherwise it emits the typed refusal `PoolVerdict.refused`, retains the pair
-as a residual obstruction, and continues with the next encounter. -/
-
-section PoolResidual
-
-variable {H A : Type} [DecidableEq A]
-
-instance instDecidableCollision {R : Type} [DecidableEq R] (report : H → R) (need : H → A)
-    (a b : H) : Decidable (Collision report need a b) :=
-  inferInstanceAs (Decidable (report a = report b ∧ need a ≠ need b))
-
-/-- The verdict of one pool step. `refused` is the typed refusal: a witnessed
-need-distinct pair that no pool feature separates. -/
-inductive PoolVerdict where
-  | confirmed
-  | resolved
-  | refused
-  deriving DecidableEq, Repr
-
-/-- Features, ledger, and the retained residual obstructions. -/
-structure PoolAleph (H : Type) where
-  self : Aleph H
-  residual : List (H × H)
-
-def PoolAleph.start : PoolAleph H := ⟨bare, []⟩
-
-theorem firstSeparator_none {pool : List (H → Bool)} {a b : H}
-    (h : firstSeparator pool a b = none) : ∀ f ∈ pool, f a = f b := by
-  intro f hf
-  unfold firstSeparator at h
-  rw [List.find?_eq_none] at h
-  have hb := h f hf
-  exact Decidable.byContradiction (fun hne => hb (bne_iff_ne.mpr hne))
-
-def poolVerdict (need : H → A) (pool : List (H → Bool)) (σ : PoolAleph H) (e : H × H) :
-    PoolVerdict :=
-  if Collision σ.self.report need e.1 e.2 then
-    match firstSeparator pool e.1 e.2 with
-    | some _ => .resolved
-    | none => .refused
-  else .confirmed
-
-/-- Active collisions of the pool learner on a finite listing. -/
-def gaps (need : H → A) (W : List H) (σ : PoolAleph H) : Nat :=
-  ((pairsWith W W).filter (fun e => decide (Collision σ.self.report need e.1 e.2))).length
-
-variable [DecidableEq H]
-
-/-- Retain a residual pair once. -/
-def addResidual (σ : PoolAleph H) (e : H × H) : PoolAleph H :=
-  if e ∈ σ.residual then σ else ⟨σ.self, e :: σ.residual⟩
-
-def poolLearn (need : H → A) (pool : List (H → Bool)) (σ : PoolAleph H) (e : H × H) :
-    PoolAleph H :=
-  if Collision σ.self.report need e.1 e.2 then
-    match firstSeparator pool e.1 e.2 with
-    | some f => ⟨retain e (addStructure f σ.self), σ.residual⟩
-    | none => addResidual σ e
-  else σ
-
-def poolLive (need : H → A) (pool : List (H → Bool)) : PoolAleph H → List (H × H) → PoolAleph H
-  | σ, [] => σ
-  | σ, e :: es => poolLive need pool (poolLearn need pool σ e) es
-
-def poolVerdicts (need : H → A) (pool : List (H → Bool)) :
-    PoolAleph H → List (H × H) → List PoolVerdict
-  | _, [] => []
-  | σ, e :: es => poolVerdict need pool σ e :: poolVerdicts need pool (poolLearn need pool σ e) es
-
-theorem addResidual_self (σ : PoolAleph H) (e : H × H) : (addResidual σ e).self = σ.self := by
-  unfold addResidual
-  split <;> rfl
-
-theorem addResidual_residual (σ : PoolAleph H) (e : H × H) {r : H × H} :
-    r ∈ (addResidual σ e).residual ↔ r = e ∨ r ∈ σ.residual := by
-  unfold addResidual
-  split
-  next h => exact ⟨Or.inr, fun hr => hr.elim (fun he => by rw [he]; exact h) id⟩
-  next => exact List.mem_cons
-
-theorem addResidual_nodup (σ : PoolAleph H) (e : H × H) (h : σ.residual.Nodup) :
-    (addResidual σ e).residual.Nodup := by
-  unfold addResidual
-  split
-  next => exact h
-  next hn => exact List.nodup_cons.mpr ⟨hn, h⟩
-
-/-- The three cases of a pool step, each tied to its verdict. -/
-theorem poolLearn_cases (need : H → A) (pool : List (H → Bool)) (σ : PoolAleph H) (e : H × H) :
-    (¬ Collision σ.self.report need e.1 e.2 ∧ poolVerdict need pool σ e = .confirmed ∧
-        poolLearn need pool σ e = σ) ∨
-    (Collision σ.self.report need e.1 e.2 ∧ poolVerdict need pool σ e = .resolved ∧
-        ∃ f ∈ pool, f e.1 ≠ f e.2 ∧
-          poolLearn need pool σ e = ⟨retain e (addStructure f σ.self), σ.residual⟩) ∨
-    (Collision σ.self.report need e.1 e.2 ∧ poolVerdict need pool σ e = .refused ∧
-        (∀ f ∈ pool, f e.1 = f e.2) ∧ poolLearn need pool σ e = addResidual σ e) := by
-  unfold poolVerdict poolLearn
-  by_cases hc : Collision σ.self.report need e.1 e.2
-  · simp only [if_pos hc]
-    cases hf : firstSeparator pool e.1 e.2 with
-    | some f =>
-      exact Or.inr (Or.inl ⟨hc, rfl, f, List.mem_of_find?_eq_some hf, firstSeparator_ne hf, rfl⟩)
-    | none => exact Or.inr (Or.inr ⟨hc, rfl, firstSeparator_none hf, rfl⟩)
-  · refine Or.inl ⟨hc, ?_, ?_⟩ <;> simp only [if_neg hc]
-
-/-- The typed refusal is emitted exactly on a witnessed collision that no pool
-feature separates. -/
-theorem poolVerdict_refused_iff (need : H → A) (pool : List (H → Bool)) (σ : PoolAleph H)
-    (e : H × H) :
-    poolVerdict need pool σ e = .refused ↔
-      Collision σ.self.report need e.1 e.2 ∧ ∀ f ∈ pool, f e.1 = f e.2 := by
-  rcases poolLearn_cases need pool σ e with ⟨hc, hv, _⟩ | ⟨hc, hv, f, hf, hne, _⟩ | ⟨hc, hv, gap, _⟩
-  · rw [hv]; exact ⟨(fun h => nomatch h), fun h => absurd h.1 hc⟩
-  · rw [hv]; exact ⟨(fun h => nomatch h), fun h => absurd (h.2 f hf) hne⟩
-  · rw [hv]; exact ⟨fun _ => ⟨hc, gap⟩, fun _ => rfl⟩
-
-theorem poolLearn_no_new_collision (need : H → A) (pool : List (H → Bool)) (σ : PoolAleph H)
-    (e : H × H) {x y : H} (h : Collision (poolLearn need pool σ e).self.report need x y) :
-    Collision σ.self.report need x y := by
-  rcases poolLearn_cases need pool σ e with ⟨_, _, he⟩ | ⟨_, _, f, _, _, he⟩ | ⟨_, _, _, he⟩
-  · rw [he] at h; exact h
-  · rw [he] at h; exact refine_no_new_collision (f := f) (fs := σ.self.features) h
-  · rw [he, addResidual_self] at h; exact h
-
-theorem poolLearn_resolves (need : H → A) (pool : List (H → Bool)) (σ : PoolAleph H)
-    (e : H × H) (hsep : ∃ f ∈ pool, f e.1 ≠ f e.2) :
-    ¬ Collision (poolLearn need pool σ e).self.report need e.1 e.2 := by
-  rcases poolLearn_cases need pool σ e with ⟨hc, _, he⟩ | ⟨_, _, f, _, hf, he⟩ | ⟨_, _, gap, _⟩
-  · rw [he]; exact hc
-  · rw [he]; exact separating_feature_removes (fs := σ.self.features) hf
-  · obtain ⟨f, hf, hne⟩ := hsep
-    exact absurd (gap f hf) hne
-
-/-- After a step the encountered pair is resolved or retained as a residual. -/
-theorem poolLearn_encountered (need : H → A) (pool : List (H → Bool)) (σ : PoolAleph H)
-    (e : H × H) :
-    ¬ Collision (poolLearn need pool σ e).self.report need e.1 e.2 ∨
-      e ∈ (poolLearn need pool σ e).residual := by
-  rcases poolLearn_cases need pool σ e with ⟨hc, _, he⟩ | ⟨_, _, f, _, hf, he⟩ | ⟨_, _, _, he⟩
-  · rw [he]; exact Or.inl hc
-  · rw [he]; exact Or.inl (separating_feature_removes (fs := σ.self.features) hf)
-  · rw [he]; exact Or.inr ((addResidual_residual σ e).mpr (Or.inl rfl))
-
-theorem poolLearn_residual_mono (need : H → A) (pool : List (H → Bool)) (σ : PoolAleph H)
-    (e : H × H) {r : H × H} (hr : r ∈ σ.residual) : r ∈ (poolLearn need pool σ e).residual := by
-  rcases poolLearn_cases need pool σ e with ⟨_, _, he⟩ | ⟨_, _, _, _, _, he⟩ | ⟨_, _, _, he⟩
-  · rw [he]; exact hr
-  · rw [he]; exact hr
-  · rw [he]; exact (addResidual_residual σ e).mpr (Or.inr hr)
-
-theorem poolLive_no_new_collision (need : H → A) (pool : List (H → Bool)) (es : List (H × H)) :
-    ∀ (σ : PoolAleph H) {x y : H}, Collision (poolLive need pool σ es).self.report need x y →
-      Collision σ.self.report need x y := by
-  induction es with
-  | nil => intro σ _ _ h; exact h
-  | cons e es ih =>
-    intro σ _ _ h
-    exact poolLearn_no_new_collision need pool σ e (ih (poolLearn need pool σ e) h)
-
-theorem poolLive_residual_mono (need : H → A) (pool : List (H → Bool)) (es : List (H × H)) :
-    ∀ (σ : PoolAleph H) {r : H × H}, r ∈ σ.residual → r ∈ (poolLive need pool σ es).residual := by
-  induction es with
-  | nil => intro σ _ h; exact h
-  | cons e es ih =>
-    intro σ _ h
-    exact ih (poolLearn need pool σ e) (poolLearn_residual_mono need pool σ e h)
-
-/-- The run keeps going after a refusal: at the end, every encountered pair is
-either resolved or retained as a residual, and every encountered pair that
-the pool can separate is resolved. -/
-theorem poolLive_encountered (need : H → A) (pool : List (H → Bool)) (es : List (H × H)) :
-    ∀ (σ : PoolAleph H) (e : H × H), e ∈ es →
-      (¬ Collision (poolLive need pool σ es).self.report need e.1 e.2 ∨
-        e ∈ (poolLive need pool σ es).residual) ∧
-      ((∃ f ∈ pool, f e.1 ≠ f e.2) →
-        ¬ Collision (poolLive need pool σ es).self.report need e.1 e.2) := by
-  induction es with
-  | nil => intro _ _ he; nomatch he
-  | cons d es ih =>
-    intro σ e he
-    cases he with
-    | head =>
-      refine ⟨?_, fun hsep hc => poolLearn_resolves need pool σ d hsep
-        (poolLive_no_new_collision need pool es _ hc)⟩
-      rcases poolLearn_encountered need pool σ d with h | h
-      · exact Or.inl (fun hc => h (poolLive_no_new_collision need pool es _ hc))
-      · exact Or.inr (poolLive_residual_mono need pool es _ h)
-    | tail _ h' => exact ih (poolLearn need pool σ d) e h'
-
-/-- Pool soundness: pool features only, no repeated residual, and every
-residual is a listed, need-distinct pair that no pool feature separates. -/
-def PoolSound (need : H → A) (pool : List (H → Bool)) (W : List H) (σ : PoolAleph H) : Prop :=
-  (∀ f ∈ σ.self.features, f ∈ pool) ∧ σ.residual.Nodup ∧
-  ∀ r ∈ σ.residual, r.1 ∈ W ∧ r.2 ∈ W ∧ need r.1 ≠ need r.2 ∧ ∀ f ∈ pool, f r.1 = f r.2
-
-omit [DecidableEq A] [DecidableEq H] in
-theorem poolSound_start (need : H → A) (pool : List (H → Bool)) (W : List H) :
-    PoolSound need pool W PoolAleph.start :=
-  ⟨(fun _ h => nomatch h), List.nodup_nil, (fun _ h => nomatch h)⟩
-
-theorem poolLearn_sound (need : H → A) (pool : List (H → Bool)) (W : List H) {σ : PoolAleph H}
-    (h : PoolSound need pool W σ) (e : H × H) (he1 : e.1 ∈ W) (he2 : e.2 ∈ W) :
-    PoolSound need pool W (poolLearn need pool σ e) := by
-  obtain ⟨hf, hn, hr⟩ := h
-  rcases poolLearn_cases need pool σ e with ⟨_, _, he⟩ | ⟨_, _, f, hfp, _, he⟩ | ⟨hc, _, gap, he⟩
-  · rw [he]; exact ⟨hf, hn, hr⟩
-  · rw [he]
-    refine ⟨?_, hn, hr⟩
-    intro g hg
-    have hg' : g ∈ f :: σ.self.features := hg
-    cases hg' with
-    | head => exact hfp
-    | tail _ h' => exact hf g h'
-  · rw [he]
-    refine ⟨?_, addResidual_nodup σ e hn, ?_⟩
-    · rw [addResidual_self]; exact hf
-    · intro r hmem
-      rcases (addResidual_residual σ e).mp hmem with rfl | h'
-      · exact ⟨he1, he2, hc.2, gap⟩
-      · exact hr r h'
-
-theorem poolLive_sound (need : H → A) (pool : List (H → Bool)) (W : List H) (es : List (H × H))
-    (hes : ∀ e ∈ es, e.1 ∈ W ∧ e.2 ∈ W) :
-    ∀ σ : PoolAleph H, PoolSound need pool W σ → PoolSound need pool W (poolLive need pool σ es) := by
-  induction es with
-  | nil => intro _ h; exact h
-  | cons e es ih =>
-    intro σ h
-    have he := hes e (List.Mem.head es)
-    exact ih (fun d hd => hes d (List.mem_cons_of_mem e hd)) _
-      (poolLearn_sound need pool W h e he.1 he.2)
-
-omit [DecidableEq A] [DecidableEq H] in
-/-- Every retained residual is still an active obstruction: retained, protected
-(needs differ), declared (the feature list), and not separated. This inhabits
-the four-gate shape of `MssnObstruction.obstP`. -/
-theorem poolSound_residual_active (need : H → A) (pool : List (H → Bool)) (W : List H)
-    {σ : PoolAleph H} (h : PoolSound need pool W σ) :
-    ∀ r ∈ σ.residual, Collision σ.self.report need r.1 r.2 := by
-  intro r hr
-  obtain ⟨hf, _, hres⟩ := h
-  obtain ⟨_, _, hne, gap⟩ := hres r hr
-  exact ⟨readout_eq_of_agree (fun f hfm => gap f (hf f hfm)), hne⟩
-
-theorem poolSound_residual_le (need : H → A) (pool : List (H → Bool)) (W : List H)
-    {σ : PoolAleph H} (h : PoolSound need pool W σ) : σ.residual.length ≤ gaps need W σ := by
-  have hact := poolSound_residual_active need pool W h
-  obtain ⟨_, hn, hres⟩ := h
-  unfold gaps
-  apply nodup_length_le_of_subset hn
-  intro r hr
-  obtain ⟨h1, h2, _, _⟩ := hres r hr
-  exact List.mem_filter.mpr ⟨mem_pairsWith h1 h2, decide_eq_true (hact r hr)⟩
-
-theorem poolLearn_potential (need : H → A) (pool : List (H → Bool)) (W : List H)
-    (σ : PoolAleph H) (e : H × H) (hW : e.1 ∈ W ∧ e.2 ∈ W) :
-    (poolLearn need pool σ e).self.ledger.length + gaps need W (poolLearn need pool σ e) ≤
-      σ.self.ledger.length + gaps need W σ := by
-  rcases poolLearn_cases need pool σ e with ⟨_, _, he⟩ | ⟨hc, _, f, hfp, hf, he⟩ | ⟨_, _, _, he⟩
-  · rw [he] <;> exact Nat.le_refl _
-  · have hlt : gaps need W (poolLearn need pool σ e) < gaps need W σ := by
-      unfold gaps
-      exact filter_length_lt _ _ _
-        (fun _ _ hq => decide_eq_true
-          (poolLearn_no_new_collision need pool σ e (of_decide_eq_true hq)))
-        ⟨e, mem_pairsWith hW.1 hW.2, decide_eq_true hc,
-          decide_eq_false (poolLearn_resolves need pool σ e ⟨f, hfp, hf⟩)⟩
-    rw [he] at hlt ⊢
-    show σ.self.ledger.length + 1 + _ ≤ _
-    omega
-  · have hg : gaps need W (addResidual σ e) = gaps need W σ := by
-      unfold gaps
-      rw [addResidual_self]
-    rw [he, hg, addResidual_self] <;> exact Nat.le_refl _
-
-theorem poolLive_potential (need : H → A) (pool : List (H → Bool)) (W : List H)
-    (es : List (H × H)) (hes : ∀ e ∈ es, e.1 ∈ W ∧ e.2 ∈ W) :
-    ∀ σ : PoolAleph H, (poolLive need pool σ es).self.ledger.length +
-        gaps need W (poolLive need pool σ es) ≤ σ.self.ledger.length + gaps need W σ := by
-  induction es with
-  | nil => intro σ; exact Nat.le_refl _
-  | cons e es ih =>
-    intro σ
-    have h1 := poolLearn_potential need pool W σ e (hes e (List.Mem.head es))
-    have h2 := ih (fun d hd => hes d (List.mem_cons_of_mem e hd)) (poolLearn need pool σ e)
-    exact Nat.le_trans h2 h1
-
-/-- Budget without `cover`: resolved mistakes plus retained residuals are at
-most the collisions present at `<>`. -/
-theorem poolLive_budget (need : H → A) (pool : List (H → Bool)) (W : List H)
-    (es : List (H × H)) (hes : ∀ e ∈ es, e.1 ∈ W ∧ e.2 ∈ W) :
-    (poolLive need pool PoolAleph.start es).self.ledger.length +
-      (poolLive need pool PoolAleph.start es).residual.length ≤
-        gaps need W PoolAleph.start := by
-  have hp := poolLive_potential need pool W es hes PoolAleph.start
-  have hr := poolSound_residual_le need pool W
-    (poolLive_sound need pool W es hes _ (poolSound_start need pool W))
-  have h0 : (PoolAleph.start : PoolAleph H).self.ledger.length = 0 := rfl
-  omega
-
-/-- With the `cover` row, the pool learner is the learner of `Terms.ofPool`
-and its residual never changes. -/
-theorem poolLive_eq_live_ofPool (need : H → A) (pool : List (H → Bool))
-    (cover : ∀ a b, need a ≠ need b → ∃ f ∈ pool, f a ≠ f b) (es : List (H × H)) :
-    ∀ (σ : Aleph H) (r : List (H × H)),
-      poolLive need pool ⟨σ, r⟩ es = ⟨live (Terms.ofPool need pool cover) σ es, r⟩ := by
-  induction es with
-  | nil => intro _ _; rfl
-  | cons e es ih =>
-    intro σ r
-    have step : poolLearn need pool ⟨σ, r⟩ e = ⟨learn (Terms.ofPool need pool cover) σ e, r⟩ := by
-      by_cases hc : Collision σ.report need e.1 e.2
-      · obtain ⟨f, hf⟩ := firstSeparator_exists (cover e.1 e.2 hc.2)
-        rw [learn_mistake (Terms.ofPool need pool cover) σ e hc]
-        unfold poolLearn
-        rw [if_pos hc]
-        show _ = (⟨retain e (addStructure (poolLesson pool e.1 e.2) σ), r⟩ : PoolAleph H)
-        unfold poolLesson
-        rw [hf]
-      · rw [learn_confirmation (Terms.ofPool need pool cover) σ e hc]
-        unfold poolLearn
-        rw [if_neg hc]
-    show poolLive need pool (poolLearn need pool ⟨σ, r⟩ e) es = _
-    rw [step]
-    exact ih _ r
-
-end PoolResidual
-
-/-! ## 11A. Native pool-length bounds for `Terms.ofPool`, `poolLive`, and `drill`
-
-Constructive (`Init`-only, zero `Classical.choice`) bound showing that every resolved
-mistake consumes a distinct index in `pool`, so `ledger.length ≤ pool.length`. -/
+/-! ## 3C. RSA-Break & Finite-Stage ISP Tower Bridge (`RsabreakSnBridge`)
+
+Bridges `TheLibraryOfBabel.RsabreakTower` (`GI = Z[i]`, `279-01` Lemma 3.2,
+Eq. (28), Lemma 5.1, `ZeroSumFree` obstruction, `142-01` ring-lifting & parity,
+`378-01` mod-4 lift, `RSB-01`..`RSB-06` finite checks, and finite-stage
+`DiscreteIspTower`) directly into `SN.SnComplex.SnGauss`. -/
+
+section RsabreakSnBridge
+
+private theorem balInt_eq_of_toInt_rsb {x y : SN.SnInt.BalInt}
+    (h : SN.SnInt.balIntToInt x = SN.SnInt.balIntToInt y) : x = y := by
+  rw [← SN.SnInt.intToBalInt_balIntToInt x, ← SN.SnInt.intToBalInt_balIntToInt y, h]
+
+/-- Canonical ring map from `RsabreakTower.GI` (`Z[i]`) to `SN.SnComplex.SnGauss`. -/
+def giToSnGauss (z : RsabreakTower.GI) : SN.SnComplex.SnGauss :=
+  ⟨SN.SnInt.intToBalInt z.re, SN.SnInt.intToBalInt z.im⟩
+
+/-- Canonical inverse map from `SN.SnComplex.SnGauss` back to `RsabreakTower.GI`. -/
+def snGaussToGI (z : SN.SnComplex.SnGauss) : RsabreakTower.GI :=
+  ⟨SN.SnInt.balIntToInt z.re, SN.SnInt.balIntToInt z.im⟩
+
+theorem snGaussToGI_giToSnGauss (z : RsabreakTower.GI) :
+    snGaussToGI (giToSnGauss z) = z := by
+  cases z
+  simp [snGaussToGI, giToSnGauss, SN.SnInt.balIntToInt_intToBalInt]
+
+theorem giToSnGauss_snGaussToGI (z : SN.SnComplex.SnGauss) :
+    giToSnGauss (snGaussToGI z) = z := by
+  cases z
+  simp [giToSnGauss, snGaussToGI, SN.SnInt.intToBalInt_balIntToInt]
+
+theorem giToSnGauss_zero : giToSnGauss RsabreakTower.GI.zero = SN.SnComplex.gZero := by
+  apply SN.SnComplex.snGauss_ext <;> apply balInt_eq_of_toInt_rsb <;> rfl
+
+theorem giToSnGauss_one : giToSnGauss RsabreakTower.GI.one = SN.SnComplex.gOne := by
+  apply SN.SnComplex.snGauss_ext <;> apply balInt_eq_of_toInt_rsb <;> rfl
+
+theorem giToSnGauss_add (a b : RsabreakTower.GI) :
+    giToSnGauss (RsabreakTower.GI.add a b) =
+      SN.SnComplex.gAdd (giToSnGauss a) (giToSnGauss b) := by
+  apply SN.SnComplex.snGauss_ext <;> apply balInt_eq_of_toInt_rsb <;>
+    simp [giToSnGauss, RsabreakTower.GI.add, SN.SnComplex.gAdd,
+      SN.SnInt.balIntToInt_add, SN.SnInt.balIntToInt_intToBalInt]
+
+theorem giToSnGauss_mul (a b : RsabreakTower.GI) :
+    giToSnGauss (RsabreakTower.GI.mul a b) =
+      SN.SnComplex.gMul (giToSnGauss a) (giToSnGauss b) := by
+  apply SN.SnComplex.snGauss_ext <;> apply balInt_eq_of_toInt_rsb <;>
+    simp [giToSnGauss, RsabreakTower.GI.mul, SN.SnComplex.gMul, SN.SnComplex.bSub,
+      SN.SnInt.balIntToInt_add, SN.SnInt.balIntToInt_neg,
+      SN.SnInt.balIntToInt_mul, SN.SnInt.balIntToInt_intToBalInt, Int.sub_eq_add_neg]
+
+theorem giToSnGauss_conj (a : RsabreakTower.GI) :
+    giToSnGauss (RsabreakTower.GI.conj a) = SN.SnComplex.gConj (giToSnGauss a) := by
+  apply SN.SnComplex.snGauss_ext <;> apply balInt_eq_of_toInt_rsb <;>
+    simp [giToSnGauss, RsabreakTower.GI.conj, SN.SnComplex.gConj,
+      SN.SnInt.balIntToInt_neg, SN.SnInt.balIntToInt_intToBalInt]
+
+/-- OpenAI `279-01` Lemma 3.2 exact overlap transported into `SN.SnComplex.SnGauss`. -/
+theorem openai_279_lemma32_in_snGauss (M q r : Nat) (hM : 0 < M) (hr : r < M) :
+    giToSnGauss (RsabreakTower.chiOverlapNum M (q * M + r)) =
+      giToSnGauss (RsabreakTower.gNum M q r) :=
+  congrArg giToSnGauss (RsabreakTower.openai_279_lemma32_exact M q r hM hr)
+
+/-- Contrasts positive `ZeroSumFree` arithmetic (`Nat` cannot cancel nonzero summands)
+against signed cancellation inside `SN.SnComplex.SnGauss`. -/
+theorem rsb_zero_sum_free_vs_snGauss_cancel :
+    (∀ a b : Nat, a + b = 0 → a = 0 ∧ b = 0) ∧
+      SN.SnComplex.gAdd SN.SnComplex.gOne (SN.SnComplex.gNeg SN.SnComplex.gOne) =
+        SN.SnComplex.gZero :=
+  ⟨RsabreakTower.nat_zero_sum_free_no_cancel, SN.SnComplex.gAdd_neg_right SN.SnComplex.gOne⟩
+
+end RsabreakSnBridge
+
+
+/-! ## 3D. Finite Priced Observation Bridge (`PricedObservation` / `DER-340` / `GEN-WDP-47`)
+
+Connects canonical `OmegaCodex.PricedObservation` (`fm/lean/Math/InformationTheory/PricedObservation.lean`)
+to `AnomalonCosmos.TheAleph.Collision`, bridging `Unresolved`, `Sufficient`, `BadPair`,
+Bellman `adaptiveOpt ≤ fixedOpt`, and the `fourState` (`4 < 7`), `fano` (`3`), and
+`submittedInfeasible` (`∞`) witnesses without duplicating the upstream Lean source. -/
+
+section PricedObservationBridge
+
+theorem unresolved_iff_aleph_collision
+    {n k : Nat} {P A M : Type} [DecidableEq P] [DecidableEq A] [DecidableEq M]
+    (inst : OmegaCodex.PricedObservation.Instance n k P A M) (x y : Fin n) :
+    OmegaCodex.PricedObservation.Unresolved inst x y ↔
+      AnomalonCosmos.TheAleph.Collision inst.report inst.question x y :=
+  Iff.rfl
+
+theorem sufficient_suite_resolves_all_collisions
+    {n k : Nat} {P A M : Type} [DecidableEq P] [DecidableEq A] [DecidableEq M]
+    (inst : OmegaCodex.PricedObservation.Instance n k P A M)
+    (S : OmegaCodex.PricedObservation.Suite k) :
+    OmegaCodex.PricedObservation.Sufficient inst S ↔
+      ∀ x y : Fin n, AnomalonCosmos.TheAleph.Collision inst.report inst.question x y →
+        ∃ i ∈ S, i ∈ OmegaCodex.PricedObservation.separators inst x y :=
+  OmegaCodex.PricedObservation.sufficient_iff_hits inst S
+
+theorem badPair_blocks_suite_strategy_and_decoder
+    {n k : Nat} {P A M : Type} [DecidableEq P] [DecidableEq A] [DecidableEq M]
+    {inst : OmegaCodex.PricedObservation.Instance n k P A M} {x y : Fin n}
+    (hbp : OmegaCodex.PricedObservation.BadPair inst x y) :
+    (¬ ∃ S : OmegaCodex.PricedObservation.Suite k, OmegaCodex.PricedObservation.Sufficient inst S) ∧
+      (¬ ∃ σ : P → OmegaCodex.PricedObservation.Tree k M,
+        OmegaCodex.PricedObservation.ReportFirstCorrect inst σ) ∧
+      (¬ ∃ d : P → A, ∀ z : Fin n, d (inst.report z) = inst.question z) :=
+  ⟨(OmegaCodex.PricedObservation.fixed_infeasible_iff inst).mpr ⟨x, y, hbp⟩,
+   fun ⟨σ, hσ⟩ => (OmegaCodex.PricedObservation.strategy_exists_iff inst).mp ⟨σ, hσ⟩ ⟨x, y, hbp⟩,
+   AnomalonCosmos.TheAleph.collision_blocks_decoder hbp.1⟩
+
+theorem priced_observation_adaptive_vs_fixed_witness :
+    (∀ {n k : Nat} {P A M : Type} [DecidableEq P] [DecidableEq A] [DecidableEq M]
+        (inst : OmegaCodex.PricedObservation.Instance n k P A M),
+        OmegaCodex.PricedObservation.adaptiveOpt inst ≤
+          OmegaCodex.PricedObservation.fixedOpt inst) ∧
+      (OmegaCodex.PricedObservation.adaptiveOpt OmegaCodex.PricedObservation.Witness.fourState = .fin 4 ∧
+        OmegaCodex.PricedObservation.fixedOpt OmegaCodex.PricedObservation.Witness.fourState = .fin 7 ∧
+        (4 : Nat) < 7) ∧
+      OmegaCodex.PricedObservation.fixedOpt OmegaCodex.PricedObservation.Witness.fano = .fin 3 ∧
+      (OmegaCodex.PricedObservation.fixedOpt OmegaCodex.PricedObservation.Witness.submittedInfeasible = .inf ∧
+        OmegaCodex.PricedObservation.adaptiveOpt OmegaCodex.PricedObservation.Witness.submittedInfeasible = .inf) :=
+  ⟨fun inst => OmegaCodex.PricedObservation.adaptiveOpt_le_fixedOpt inst,
+   ⟨OmegaCodex.PricedObservation.Witness.fourState_adaptive,
+    OmegaCodex.PricedObservation.Witness.fourState_fixed, by decide⟩,
+   OmegaCodex.PricedObservation.Witness.fano_fixed,
+   OmegaCodex.PricedObservation.Witness.submitted_infeasible⟩
+
+end PricedObservationBridge
+
+
+/-! ## 11A. Pool-length bounds extended to `Terms.ofPool` memory drills (`TheAleph` integration)
+
+`AnomalonCosmos.TheAleph` establishes `poolLive_ledger_le_pool` and
+`ofPool_ledger_le_pool` constructively without `Classical.choice`. This section
+re-exports `poolLive_resolved_le_pool` under its legacy name and extends
+`PoolIdxInv` through `drill_preserves` to bound memory-agent drills. -/
 
 section PoolLedgerBounds
 
-/-- Index of the first feature in `pool` separating `a` from `b`. -/
-def firstSepIdx {H : Type} : List (H → Bool) → H → H → Option Nat
-  | [], _, _ => none
-  | f :: fs, a, b => if f a != f b then some 0 else (firstSepIdx fs a b).map Nat.succ
+open AnomalonCosmos.TheAleph
+open AnomalonCosmos.TheAleph.Aleph
 
-theorem firstSeparator_eq_some_idx {H : Type} {pool : List (H → Bool)} {a b : H} {f : H → Bool}
-    (h : firstSeparator pool a b = some f) :
-    ∃ k : Nat, firstSepIdx pool a b = some k ∧ k < pool.length ∧
-      ∀ c d : H, f c = f d → firstSepIdx pool c d ≠ some k := by
-  induction pool with
-  | nil =>
-    unfold firstSeparator at h
-    cases h
-  | cons g gs ih =>
-    cases hgab : (g a != g b) with
-    | true =>
-      have hg : g = f := by
-        unfold firstSeparator at h
-        change (match (g a != g b) with | true => some g | false => gs.find? (fun p => p a != p b)) = some f at h
-        rw [hgab] at h
-        exact Option.some.inj h
-      subst hg
-      refine ⟨0, ?_, Nat.succ_pos _, ?_⟩
-      · unfold firstSepIdx
-        rw [hgab]
-        rfl
-      · intro c d hcd heq
-        have hgcd : (g c != g d) = false := bne_eq_false_iff_eq.mpr hcd
-        unfold firstSepIdx at heq
-        rw [hgcd] at heq
-        cases hsub : firstSepIdx gs c d with
-        | none => rw [hsub] at heq; cases heq
-        | some j => rw [hsub] at heq; cases heq
-    | false =>
-      have hsub : firstSeparator gs a b = some f := by
-        unfold firstSeparator at h ⊢
-        change (match (g a != g b) with | true => some g | false => gs.find? (fun p => p a != p b)) = some f at h
-        rw [hgab] at h
-        exact h
-      obtain ⟨k, hk, hlt, hne⟩ := ih hsub
-      refine ⟨k + 1, ?_, Nat.succ_lt_succ hlt, ?_⟩
-      · unfold firstSepIdx
-        rw [hgab, hk]
-        rfl
-      · intro c d hcd heq
-        unfold firstSepIdx at heq
-        cases hgcd : (g c != g d) with
-        | true =>
-          rw [hgcd] at heq
-          cases heq
-        | false =>
-          rw [hgcd] at heq
-          cases hrec : firstSepIdx gs c d with
-          | none => rw [hrec] at heq; cases heq
-          | some k' =>
-            rw [hrec] at heq
-            have hk' : k' + 1 = k + 1 := Option.some.inj heq
-            have hkEq : k' = k := Nat.succ.inj hk'
-            subst hkEq
-            exact hne c d hcd hrec
-
-/-- Invariant tracking the distinct `pool` indices consumed by retained ledger pairs. -/
-def PoolIdxInv {H : Type} (pool : List (H → Bool)) (σ : Aleph H) : Prop :=
-  ∃ idxs : List Nat,
-    idxs.length = σ.ledger.length ∧
-    idxs.Nodup ∧
-    (∀ k ∈ idxs, k < pool.length) ∧
-    (∀ k ∈ idxs, ∀ c d : H, σ.report c = σ.report d → firstSepIdx pool c d ≠ some k)
-
-theorem poolIdxInv_bare {H : Type} (pool : List (H → Bool)) :
-    PoolIdxInv pool (bare : Aleph H) :=
-  ⟨[], rfl, List.nodup_nil, (fun _ h => nomatch h), (fun _ h => nomatch h)⟩
-
-theorem poolIdxInv_step {H : Type} (pool : List (H → Bool)) {σ : Aleph H}
-    (hInv : PoolIdxInv pool σ) (e : H × H) (hRep : σ.report e.1 = σ.report e.2)
-    {f : H → Bool} (hf : firstSeparator pool e.1 e.2 = some f) :
-    PoolIdxInv pool (retain e (addStructure f σ)) := by
-  obtain ⟨idxs, hlen, hnd, hlt, hno⟩ := hInv
-  obtain ⟨k, hk, hkLt, hne⟩ := firstSeparator_eq_some_idx hf
-  have hkNotMem : k ∉ idxs := fun hmem => hno k hmem e.1 e.2 hRep hk
-  refine ⟨k :: idxs, ?_, List.nodup_cons.mpr ⟨hkNotMem, hnd⟩, ?_, ?_⟩
-  · show idxs.length + 1 = σ.ledger.length + 1
-    rw [hlen]
-  · intro m hm
-    cases hm with
-    | head => exact hkLt
-    | tail _ h' => exact hlt m h'
-  · intro m hm c d hcd
-    have hcd' : f c = f d ∧ σ.report c = σ.report d := by
-      change readout (f :: σ.features) c = readout (f :: σ.features) d at hcd
-      rw [readout_cons, readout_cons] at hcd
-      have hinj := List.cons.inj hcd
-      exact ⟨hinj.1, hinj.2⟩
-    cases hm with
-    | head => exact hne c d hcd'.1
-    | tail _ h' => exact hno m h' c d hcd'.2
-
-theorem poolIdxInv_learn_ofPool {H A : Type} [DecidableEq A]
-    (need : H → A) (pool : List (H → Bool))
-    (cover : ∀ a b, need a ≠ need b → ∃ f ∈ pool, f a ≠ f b)
-    (σ : Aleph H) (e : H × H) (hInv : PoolIdxInv pool σ) :
-    PoolIdxInv pool (learn (Terms.ofPool need pool cover) σ e) := by
-  by_cases hm : Mistake (Terms.ofPool need pool cover) σ e.1 e.2
-  · rw [learn_mistake (Terms.ofPool need pool cover) σ e hm]
-    obtain ⟨f, hf⟩ := firstSeparator_exists (cover e.1 e.2 hm.2)
-    have hlesson : (Terms.ofPool need pool cover).lesson e.1 e.2 = f := by
-      show poolLesson pool e.1 e.2 = f
-      unfold poolLesson
-      rw [hf]
-    rw [hlesson]
-    exact poolIdxInv_step pool hInv e hm.1 hf
-  · rw [learn_confirmation (Terms.ofPool need pool cover) σ e hm]
-    exact hInv
-
-theorem poolIdxInv_live_ofPool {H A : Type} [DecidableEq A]
-    (need : H → A) (pool : List (H → Bool))
-    (cover : ∀ a b, need a ≠ need b → ∃ f ∈ pool, f a ≠ f b)
-    (es : List (H × H)) :
-    ∀ σ : Aleph H, PoolIdxInv pool σ →
-      PoolIdxInv pool (live (Terms.ofPool need pool cover) σ es) := by
-  induction es with
-  | nil => intro _ h; exact h
-  | cons e es ih =>
-    intro σ h
-    exact ih _ (poolIdxInv_learn_ofPool need pool cover σ e h)
-
-theorem poolIdxInv_poolLearn {H A : Type} [DecidableEq H] [DecidableEq A]
-    (need : H → A) (pool : List (H → Bool)) (σ : PoolAleph H) (e : H × H)
-    (hInv : PoolIdxInv pool σ.self) :
-    PoolIdxInv pool (poolLearn need pool σ e).self := by
-  unfold poolLearn
-  by_cases hc : Collision σ.self.report need e.1 e.2
-  · simp only [if_pos hc]
-    cases hf : firstSeparator pool e.1 e.2 with
-    | some f => exact poolIdxInv_step pool hInv e hc.1 hf
-    | none => rw [addResidual_self]; exact hInv
-  · simp only [if_neg hc]
-    exact hInv
-
-theorem poolIdxInv_poolLive {H A : Type} [DecidableEq H] [DecidableEq A]
-    (need : H → A) (pool : List (H → Bool)) (es : List (H × H)) :
-    ∀ σ : PoolAleph H, PoolIdxInv pool σ.self →
-      PoolIdxInv pool (poolLive need pool σ es).self := by
-  induction es with
-  | nil => intro _ h; exact h
-  | cons e es ih =>
-    intro σ h
-    exact ih _ (poolIdxInv_poolLearn need pool σ e h)
-
-theorem poolIdxInv_ledger_le_pool {H : Type} {pool : List (H → Bool)} {σ : Aleph H}
-    (hInv : PoolIdxInv pool σ) : σ.ledger.length ≤ pool.length := by
-  obtain ⟨idxs, hlen, hnd, hlt, _⟩ := hInv
-  have hsub : idxs ⊆ List.range pool.length := fun k hk => List.mem_range.mpr (hlt k hk)
-  have hle := nodup_length_le_of_subset hnd hsub
-  rw [List.length_range, hlen] at hle
-  exact hle
-
-/-- With a supplied `cover` term, the `Terms.ofPool` learner retains at most
-`pool.length` witnessed mistakes on any encounter stream. -/
-theorem ofPool_ledger_le_pool {H A : Type} [DecidableEq A]
-    (need : H → A) (pool : List (H → Bool))
-    (cover : ∀ a b, need a ≠ need b → ∃ f ∈ pool, f a ≠ f b)
-    (es : List (H × H)) :
-    (live (Terms.ofPool need pool cover) bare es).ledger.length ≤ pool.length :=
-  poolIdxInv_ledger_le_pool
-    (poolIdxInv_live_ofPool need pool cover es bare (poolIdxInv_bare pool))
-
-/-- Even without `cover`, the cover-free `poolLive` learner resolves at most
-`pool.length` witnessed mistakes into its ledger on any stream. -/
+/-- Alias of `TheAleph.poolLive_ledger_le_pool` preserving the `Aleph001` API name. -/
 theorem poolLive_resolved_le_pool {H A : Type} [DecidableEq H] [DecidableEq A]
     (need : H → A) (pool : List (H → Bool)) (es : List (H × H)) :
     (poolLive need pool PoolAleph.start es).self.ledger.length ≤ pool.length :=
-  poolIdxInv_ledger_le_pool
-    (poolIdxInv_poolLive need pool es PoolAleph.start (poolIdxInv_bare pool))
+  poolLive_ledger_le_pool need pool es
+
+/-- Transport `TheAleph.PoolIdxInv` across one refusal-free `Terms.ofPool` step. -/
+theorem learn_ofPool_idxInv {H A : Type} [DecidableEq H] [DecidableEq A]
+    (need : H → A) (pool : List (H → Bool))
+    (cover : ∀ a b, need a ≠ need b → ∃ f ∈ pool, f a ≠ f b)
+    (σ : Aleph H) (e : H × H) (hInv : PoolIdxInv pool ⟨σ, []⟩) :
+    PoolIdxInv pool ⟨learn (Terms.ofPool need pool cover) σ e, []⟩ := by
+  have heq :
+      poolLive need pool ⟨σ, []⟩ [e] = ⟨live (Terms.ofPool need pool cover) σ [e], []⟩ :=
+    poolLive_eq_live_ofPool need pool cover [e] σ []
+  have hp : PoolIdxInv pool (poolLive need pool ⟨σ, []⟩ [e]) :=
+    poolLearn_idxInv need pool hInv e
+  rw [heq] at hp
+  exact hp
 
 /-- Memory-agent drill under `Terms.ofPool`: retained ledger is bounded by `pool.length`. -/
 theorem drill_ofPool_ledger_le_pool {H A : Type} [DecidableEq H] [DecidableEq A]
     (need : H → A) (pool : List (H → Bool))
     (cover : ∀ a b, need a ≠ need b → ∃ f ∈ pool, f a ≠ f b)
     (W : List H) (xs : List H) (hxs : ∀ x ∈ xs, x ∈ W) :
-    (drill (Terms.ofPool need pool cover) Agent.start xs).self.ledger.length ≤ pool.length :=
-  poolIdxInv_ledger_le_pool
-    (drill_preserves (Terms.ofPool need pool cover) W (PoolIdxInv pool)
-      (fun σ e _ _ h => poolIdxInv_learn_ofPool need pool cover σ e h)
-      xs hxs Agent.start (memSound_start _ W) (poolIdxInv_bare pool))
+    (drill (Terms.ofPool need pool cover) Agent.start xs).self.ledger.length ≤ pool.length := by
+  have hInv : PoolIdxInv pool ⟨(drill (Terms.ofPool need pool cover) Agent.start xs).self, []⟩ :=
+    drill_preserves (Terms.ofPool need pool cover) W
+      (fun σ => PoolIdxInv pool ⟨σ, []⟩)
+      (fun σ e _ _ h => learn_ofPool_idxInv need pool cover σ e h)
+      xs hxs Agent.start (memSound_start _ W) (poolIdxInv_start pool)
+  obtain ⟨idxs, hlen, hnd, hlt, _⟩ := hInv
+  have hsub : idxs ⊆ List.range pool.length := fun k hk => List.mem_range.mpr (hlt k hk)
+  have hbound := nodup_length_le_of_subset hnd hsub
+  rw [List.length_range] at hbound
+  exact Nat.le_trans (Nat.le_of_eq hlen.symm) hbound
 
 end PoolLedgerBounds
 
-/-! ## 12. Receipts for §9 to §11 on the four-occasion world -/
-
-section Receipts2
-
-structure MemoryReceipt where
-  occasions : Nat
-  wrongReplies : Nat
-  refusals : Nat
-  mistakesRetained : Nat
-  obstructionsBefore : Nat
-  obstructionsAfter : Nat
-  deriving DecidableEq, Repr
-
-def memoryReceipt (T : Terms (Fin 4) Nat) (xs : List (Fin 4)) : MemoryReceipt :=
-  ⟨xs.length, drillWrongs T Agent.start xs, drillRefusals T Agent.start xs,
-    (drill T Agent.start xs).self.ledger.length,
-    obstructions T world4 bare, obstructions T world4 (drill T Agent.start xs).self⟩
-
-theorem receipt_memory_byNeed :
-    memoryReceipt (Terms.byNeed parity) twoPasses = ⟨8, 1, 1, 1, 8, 0⟩ := by
-  decide
-
-theorem receipt_memory_byIdentity :
-    memoryReceipt (Terms.byIdentity parity) twoPasses = ⟨8, 3, 1, 3, 8, 0⟩ := by
-  decide
-
-theorem receipt_memory_pool :
-    memoryReceipt (Terms.ofPool parity pool4 pool4_covers) twoPasses = ⟨8, 2, 1, 2, 8, 0⟩ := by
-  decide
-
-/-- After practice from memory, every listed occasion gets the right reply. -/
-theorem receipt_memory_all_right :
-    ∀ x ∈ world4,
-      reply (drill (Terms.byNeed parity) Agent.start twoPasses) x = some (parity x) := by
-  decide
-
-/-- The class bound applied: two parity classes, so at most one retained mistake. -/
-theorem receipt_memory_classes :
-    (drill (Terms.byNeed parity) Agent.start twoPasses).self.ledger = [] ∨
-      (drill (Terms.byNeed parity) Agent.start twoPasses).self.ledger.length + 1 ≤
-        [0, 1].length :=
-  drill_byNeed_ledger_le_classes parity world4 twoPasses (by decide) [0, 1] (by decide)
-
-/-- A one-feature pool with no parity separator for `(1, 2)`. -/
-def pool1 : List (Fin 4 → Bool) := [isZero]
-
-def poolStream : List (Fin 4 × Fin 4) := [(1, 2), (0, 1), (1, 2), (0, 2), (2, 3)]
-
-/-- The run continues past each typed refusal: refused, resolved, refused,
-confirmed, refused. -/
-theorem receipt_pool_verdicts :
-    poolVerdicts parity pool1 PoolAleph.start poolStream =
-      [.refused, .resolved, .refused, .confirmed, .refused] := by
-  decide
-
-/-- Over all listed pairs: one resolved mistake, four retained residuals,
-eight collisions at `<>`, four left active (exactly the residuals). -/
-theorem receipt_pool_residual :
-    ((poolLive parity pool1 PoolAleph.start (pairsWith world4 world4)).self.ledger.length,
-      (poolLive parity pool1 PoolAleph.start (pairsWith world4 world4)).residual.length,
-      gaps parity world4 PoolAleph.start,
-      gaps parity world4 (poolLive parity pool1 PoolAleph.start (pairsWith world4 world4))) =
-      (1, 4, 8, 4) := by
-  decide
-
-end Receipts2
-
-/-! ## 13. Liar detection, memory conflicts, and self-referential Liar
-
-On declared `Terms`, an informant can fail in two distinct ways:
-1. Self-contradiction on one occasion (`hasMemoryConflict`): detectable from
-   memory alone because no total `T.need` takes two values at one input.
-2. Self-consistent injective relabeling (`consistent_relabel_same_collisions`):
-   preserves every internal collision, so detecting it requires an independent
-   witness channel in `Terms`.
-
-For "the liar says he is a liar": single-occasion boolean self-negation has no
-fixed point (`no_bool_self_negation`), while a two-stage stratified Liar
-(`false` = stage 0, `true` = stage 1) runs cleanly as either a retained
-`PoolVerdict.refused` residual or a stage-separated `.resolved` step. -/
-
-section Liar
-
-/-- Check whether `(x, a)` contradicts an already-recorded value for `x`. -/
-def hasMemoryConflict {H A : Type} [DecidableEq H] [DecidableEq A] :
-    List (H × A) → H → A → Bool
-  | [], _, _ => false
-  | m :: ms, x, a => (decide (m.1 = x) && decide (m.2 ≠ a)) || hasMemoryConflict ms x a
-
-theorem hasMemoryConflict_spec {H A : Type} [DecidableEq H] [DecidableEq A] :
-    ∀ {mem : List (H × A)} {x : H} {a : A},
-      hasMemoryConflict mem x a = true → ∃ m ∈ mem, m.1 = x ∧ m.2 ≠ a
-  | [], _, _, h => by cases h
-  | m :: ms, x, a, h => by
-    unfold hasMemoryConflict at h
-    cases hhead : decide (m.1 = x) && decide (m.2 ≠ a)
-    · rw [hhead, Bool.false_or] at h
-      obtain ⟨m', hm', heq⟩ := hasMemoryConflict_spec h
-      exact ⟨m', List.mem_cons_of_mem m hm', heq⟩
-    · obtain ⟨h1, h2⟩ := Bool.and_eq_true_iff.mp hhead
-      exact ⟨m, List.Mem.head ms, of_decide_eq_true h1, of_decide_eq_true h2⟩
-
-/-- A self-contradicting informant breaks `MemSound` for every `T : Terms H A`,
-without reading `T.need`. -/
-theorem memoryConflict_breaks_memSound {H A : Type} [DecidableEq H] [DecidableEq A]
-    (T : Terms H A) (W : List H) (mem : List (H × A)) (x : H) (a : A)
-    (hc : hasMemoryConflict mem x a = true) :
-    ¬ MemSound T W ((x, a) :: mem) := by
-  intro hsound
-  obtain ⟨m, hmem, hmx, hne⟩ := hasMemoryConflict_spec hc
-  have hhead : a = T.need x := (hsound (x, a) (List.Mem.head mem)).2
-  have htail : m.2 = T.need m.1 := (hsound m (List.mem_cons_of_mem (x, a) hmem)).2
-  rw [hmx, ← hhead] at htail
-  exact hne htail
-
-/-- An injective systematic relabeling of `need` produces the exact same
-internal collisions; catching it requires a second witness channel. -/
-theorem consistent_relabel_same_collisions {H R A B : Type} (report : H → R) (need : H → A)
-    (π : A → B) (hinj : ∀ u v, π u = π v → u = v) (a b : H) :
-    Collision report (fun h => π (need h)) a b ↔ Collision report need a b :=
-  ⟨fun ⟨hr, hn⟩ => ⟨hr, fun he => hn (congrArg π he)⟩,
-   fun ⟨hr, hn⟩ => ⟨hr, fun he => hn (hinj _ _ he)⟩⟩
-
-/-- Static boolean self-negation has no fixed point. -/
-theorem no_bool_self_negation : ¬ ∃ b : Bool, b = !b := by
-  rintro ⟨b, h⟩
-  cases b <;> cases h
-
-/-- No total feature on any occasion can equal its own negation at `x`. -/
-theorem no_self_negating_occasion {H : Type} (x : H) (f : H → Bool) :
-    f x ≠ !(f x) :=
-  fun h => no_bool_self_negation ⟨f x, h⟩
-
-/-- Two-stage stratified Liar (`false` = stage 0, `true` = stage 1). -/
-def liarStageNeed : Bool → Bool := Bool.not
-
-/-- With an empty feature pool, the stratified Liar emits `PoolVerdict.refused`
-and retains the pair as a residual without contradiction. -/
-theorem stratified_liar_refused :
-    poolVerdict liarStageNeed [] PoolAleph.start (false, true) = .refused ∧
-      (poolLearn liarStageNeed [] PoolAleph.start (false, true)).residual = [(false, true)] := by
-  decide
-
-/-- With a stage separator `[id]`, the stratified Liar resolves cleanly to `0` gaps. -/
-theorem stratified_liar_resolved :
-    poolVerdict liarStageNeed [id] PoolAleph.start (false, true) = .resolved ∧
-      gaps liarStageNeed [false, true]
-        (poolLearn liarStageNeed [id] PoolAleph.start (false, true)) = 0 := by
-  decide
-
-end Liar
-
-/-! ## 14. Mind without brain, flow, placebo, and nocebo via belief alone
-
-`Mind` holds `(Aleph H, memory, belief)` with no neural or spatial container.
-Transporting features along `e : H₁ → H₂` preserves reports and collisions
-(`mind_substrate_invariance`). On a belief-coupled world (`BeliefWorld`),
-changing belief alone — with zero added or removed features — can strictly
-reduce active obstructions (placebo) or strictly create them (nocebo). -/
-
-section BeliefAndMind
-
-/-- Relational mind state: features/ledger, memory, and belief stance. No
-substrate or container type appears. -/
-structure Mind (H A B : Type) where
-  self : Aleph H
-  memory : List (H × A)
-  belief : B
-
-/-- Pull a feature list back along a carrier map `e : H₁ → H₂`. -/
-def transportFeatures {H₁ H₂ : Type} (e : H₁ → H₂) (fs : List (H₂ → Bool)) :
-    List (H₁ → Bool) :=
-  fs.map (fun f x => f (e x))
-
-theorem readout_transport {H₁ H₂ : Type} (e : H₁ → H₂) :
-    ∀ (fs : List (H₂ → Bool)) (x : H₁),
-      readout (transportFeatures e fs) x = readout fs (e x)
-  | [], _ => rfl
-  | f :: fs, x => by
-    unfold transportFeatures
-    rw [List.map_cons, readout_cons, readout_cons]
-    exact congrArg (List.cons (f (e x))) (readout_transport e fs x)
-
-/-- Substrate invariance: replacing carrier `H₂` by `H₁` via `e` preserves
-every report and every collision identically. -/
-theorem mind_substrate_invariance {H₁ H₂ A : Type} (e : H₁ → H₂)
-    (fs : List (H₂ → Bool)) (need₂ : H₂ → A) (a b : H₁) :
-    Collision (readout (transportFeatures e fs)) (fun x => need₂ (e x)) a b ↔
-      Collision (readout fs) need₂ (e a) (e b) := by
-  unfold Collision
-  rw [readout_transport, readout_transport]
-
-/-! ### Flow regimes over verdict streams -/
-
-/-- Three disjoint challenge-capacity regimes of a `PoolVerdict` stream. -/
-inductive FlowZone where
-  | boredom
-  | flow
-  | overwhelm
-  deriving DecidableEq, Repr
-
-def countVerdict (target : PoolVerdict) : List PoolVerdict → Nat
-  | [] => 0
-  | v :: vs => (if v = target then 1 else 0) + countVerdict target vs
-
-/-- `boredom`: neither resolution nor refusal; `flow`: at least one resolution
-with refusals not exceeding resolutions; `overwhelm`: refusals exceed resolutions. -/
-def classifyFlow (vs : List PoolVerdict) : FlowZone :=
-  let res := countVerdict .resolved vs
-  let ref := countVerdict .refused vs
-  if res = 0 ∧ ref = 0 then .boredom
-  else if ref ≤ res then .flow
-  else .overwhelm
-
-theorem receipt_flow_boredom :
-    classifyFlow (poolVerdicts parity pool4 ⟨⟨[isOdd], []⟩, []⟩ [(0, 2), (1, 3)]) =
-      .boredom := by
-  decide
-
-theorem receipt_flow_active :
-    classifyFlow (poolVerdicts parity pool4 PoolAleph.start [(0, 1), (1, 2), (2, 3)]) =
-      .flow := by
-  decide
-
-theorem receipt_flow_overwhelm :
-    classifyFlow (poolVerdicts parity pool1 PoolAleph.start poolStream) =
-      .overwhelm := by
-  decide
-
-/-! ### Belief-coupled worlds: placebo and nocebo -/
-
-/-- Change belief alone; features, ledger, and memory are untouched. -/
-def shiftBelief {H A B : Type} (b' : B) (m : Mind H A B) : Mind H A B :=
-  { m with belief := b' }
-
-theorem shiftBelief_keeps_structure {H A B : Type} (b' : B) (m : Mind H A B) :
-    (shiftBelief b' m).self = m.self ∧ (shiftBelief b' m).memory = m.memory :=
-  ⟨rfl, rfl⟩
-
-/-- A world whose active need depends on the actor's belief `b : B`. -/
-structure BeliefWorld (H A B : Type) where
-  need : B → H → A
-  lesson : B → H → H → H → Bool
-  separates : ∀ b x y, need b x ≠ need b y → lesson b x y x ≠ lesson b x y y
-
-def BeliefWorld.termsAt {H A B : Type} (bw : BeliefWorld H A B) (b : B) : Terms H A :=
-  ⟨bw.need b, bw.lesson b, bw.separates b⟩
-
-def mindObstructions {H A B : Type} [DecidableEq A]
-    (bw : BeliefWorld H A B) (W : List H) (m : Mind H A B) : Nat :=
-  obstructions (bw.termsAt m.belief) W m.self
-
-theorem obstructions_congr_need {H A : Type} [DecidableEq A]
-    (T₁ T₂ : Terms H A) (W : List H) (σ : Aleph H) (h : T₁.need = T₂.need) :
-    obstructions T₁ W σ = obstructions T₂ W σ := by
-  have hpred : (fun e : H × H => decide (Mistake T₁ σ e.1 e.2)) =
-      (fun e : H × H => decide (Mistake T₂ σ e.1 e.2)) := by
-    funext e
-    by_cases hm : Mistake T₁ σ e.1 e.2
-    · have hm2 : Mistake T₂ σ e.1 e.2 := ⟨hm.1, h ▸ hm.2⟩
-      rw [decide_eq_true hm, decide_eq_true hm2]
-    · have hm2 : ¬ Mistake T₂ σ e.1 e.2 := fun h2 => hm ⟨h2.1, h ▸ h2.2⟩
-      rw [decide_eq_false hm, decide_eq_false hm2]
-  unfold obstructions
-  rw [hpred]
-
-/-- Without belief-need coupling (`bw.need b' = bw.need m.belief`), a pure
-belief shift cannot alter obstructions. -/
-theorem no_placebo_without_belief_coupling {H A B : Type} [DecidableEq A]
-    (bw : BeliefWorld H A B) (W : List H) (m : Mind H A B) (b' : B)
-    (huncoupled : bw.need b' = bw.need m.belief) :
-    mindObstructions bw W (shiftBelief b' m) = mindObstructions bw W m :=
-  obstructions_congr_need (bw.termsAt b') (bw.termsAt m.belief) W m.self huncoupled
-
-inductive Belief2 where
-  | doubt
-  | trust
-  deriving DecidableEq, Repr
-
-/-- Non-constant belief-coupled need on `Fin 4`: under `doubt` the actor faces
-parity (`0, 2` vs `1, 3`); under `trust` the demand aligns with distinguishing
-`0` from `{1, 2, 3}` (non-constant in both stances). -/
-def alignedBeliefNeed4 : Belief2 → Fin 4 → Nat
-  | .doubt, h => parity h
-  | .trust, h => if h.val = 0 then 1 else 0
-
-def alignedBeliefWorld4 : BeliefWorld (Fin 4) Nat Belief2 where
-  need := alignedBeliefNeed4
-  lesson := fun b => (Terms.byNeed (alignedBeliefNeed4 b)).lesson
-  separates := fun b => (Terms.byNeed (alignedBeliefNeed4 b)).separates
-
-def isZeroMind (b : Belief2) : Mind (Fin 4) Nat Belief2 :=
-  ⟨⟨[isZero], []⟩, [], b⟩
-
-/-- Placebo in this finite model: shifting belief from `doubt` to `trust` adds
-zero features yet strictly drops active obstructions (from `4` to `0`) on a
-non-constant need. -/
-theorem placebo_strictly_reduces_obstructions :
-    (shiftBelief .trust (isZeroMind .doubt)).self = (isZeroMind .doubt).self ∧
-      mindObstructions alignedBeliefWorld4 world4 (shiftBelief .trust (isZeroMind .doubt)) = 0 ∧
-      mindObstructions alignedBeliefWorld4 world4 (isZeroMind .doubt) = 4 ∧
-      mindObstructions alignedBeliefWorld4 world4 (shiftBelief .trust (isZeroMind .doubt)) <
-        mindObstructions alignedBeliefWorld4 world4 (isZeroMind .doubt) :=
-  ⟨rfl, by decide⟩
-
-/-- Nocebo in this finite model: shifting belief from `trust` to `doubt` erases
-zero features yet strictly creates active obstructions (from `0` to `4`). -/
-theorem nocebo_strictly_increases_obstructions :
-    (shiftBelief .doubt (isZeroMind .trust)).self = (isZeroMind .trust).self ∧
-      mindObstructions alignedBeliefWorld4 world4 (isZeroMind .trust) = 0 ∧
-      mindObstructions alignedBeliefWorld4 world4 (shiftBelief .doubt (isZeroMind .trust)) = 4 ∧
-      mindObstructions alignedBeliefWorld4 world4 (isZeroMind .trust) <
-        mindObstructions alignedBeliefWorld4 world4 (shiftBelief .doubt (isZeroMind .trust)) :=
-  ⟨rfl, by decide⟩
-
-end BeliefAndMind
-
-/-! ## 15. Belief-driven multi-actor games, Nash equilibrium, and social nocebo
-
-A collection of `n` actors holds a belief profile `p : Fin n → B`, and each
-actor's obstruction cost `cost i p : Nat` depends on beliefs alone. When the
-coupled costs carry an exact potential `Φ`, strict unilateral improvements
-strictly lower `Φ`, and potential minimizers are pure Nash equilibria. -/
-
-section BeliefGames
-
-abbrev Profile (n : Nat) (B : Type) : Type := Fin n → B
-
-def updateProfile {n : Nat} [DecidableEq (Fin n)] {B : Type}
-    (p : Profile n B) (i : Fin n) (b : B) : Profile n B :=
-  fun j => if j = i then b else p j
-
-/-- Pure Nash equilibrium (cost minimization): no single actor can strictly
-lower its own obstruction cost by changing belief unilaterally. -/
-def IsNashEquilibrium {n : Nat} {B : Type}
-    (cost : Fin n → Profile n B → Nat) (p : Profile n B) : Prop :=
-  ∀ (i : Fin n) (b : B), cost i p ≤ cost i (updateProfile p i b)
-
-/-- Exact potential game in `Nat` form (`cost' + Φ = cost + Φ'`, avoiding
-truncating subtraction). -/
-def IsExactPotentialGame {n : Nat} {B : Type}
-    (cost : Fin n → Profile n B → Nat) (Φ : Profile n B → Nat) : Prop :=
-  ∀ (i : Fin n) (p : Profile n B) (b : B),
-    cost i (updateProfile p i b) + Φ p = cost i p + Φ (updateProfile p i b)
-
-/-- Every strict unilateral improvement strictly lowers the exact potential. -/
-theorem best_response_lowers_potential {n : Nat} {B : Type}
-    {cost : Fin n → Profile n B → Nat} {Φ : Profile n B → Nat}
-    (hpot : IsExactPotentialGame cost Φ) {i : Fin n} {p : Profile n B} {b : B}
-    (himp : cost i (updateProfile p i b) < cost i p) :
-    Φ (updateProfile p i b) < Φ p := by
-  have heq := hpot i p b
-  omega
-
-/-- Every local unilateral minimizer of `Φ` (including any global minimizer) is
-a pure Nash equilibrium. -/
-theorem potential_min_is_nash {n : Nat} {B : Type}
-    {cost : Fin n → Profile n B → Nat} {Φ : Profile n B → Nat}
-    (hpot : IsExactPotentialGame cost Φ) {p : Profile n B}
-    (hmin : ∀ (i : Fin n) (b : B), Φ p ≤ Φ (updateProfile p i b)) :
-    IsNashEquilibrium cost p := by
-  intro i b
-  have heq := hpot i p b
-  have hle := hmin i b
-  omega
-
-/-! ### Two-actor belief coordination game and social nocebo trap -/
-
-def otherActor (i : Fin 2) : Fin 2 :=
-  if i.val = 0 then 1 else 0
-
-/-- Two-actor belief-only obstruction cost: mutual `trust` has `0` cost; lone
-`trust` against `doubt` suffers mismatch cost `6`; `doubt` pays defensive
-baseline `4` regardless of partner. -/
-def beliefCoordCost (i : Fin 2) (p : Profile 2 Belief2) : Nat :=
-  match p i, p (otherActor i) with
-  | .trust, .trust => 0
-  | .trust, .doubt => 6
-  | .doubt, .trust => 4
-  | .doubt, .doubt => 4
-
-def beliefCoordPotential (p : Profile 2 Belief2) : Nat :=
-  match p 0, p 1 with
-  | .trust, .trust => 0
-  | .trust, .doubt => 4
-  | .doubt, .trust => 4
-  | .doubt, .doubt => 2
-
-theorem beliefCoord_is_exact_potential :
-    IsExactPotentialGame beliefCoordCost beliefCoordPotential := by
-  intro i p b
-  match i with
-  | ⟨0, _⟩ =>
-    cases hp0 : p 0 <;> cases hp1 : p 1 <;> cases b <;>
-      simp [beliefCoordCost, beliefCoordPotential, updateProfile, otherActor, hp0, hp1]
-  | ⟨1, _⟩ =>
-    cases hp0 : p 0 <;> cases hp1 : p 1 <;> cases b <;>
-      simp [beliefCoordCost, beliefCoordPotential, updateProfile, otherActor, hp0, hp1]
-
-def allTrust : Profile 2 Belief2 := fun _ => .trust
-def allDoubt : Profile 2 Belief2 := fun _ => .doubt
-
-theorem allTrust_is_nash : IsNashEquilibrium beliefCoordCost allTrust := by
-  intro i b
-  match i with
-  | ⟨0, _⟩ => cases b <;> simp [beliefCoordCost, updateProfile, otherActor, allTrust]
-  | ⟨1, _⟩ => cases b <;> simp [beliefCoordCost, updateProfile, otherActor, allTrust]
-
-theorem allDoubt_is_nash : IsNashEquilibrium beliefCoordCost allDoubt := by
-  intro i b
-  match i with
-  | ⟨0, _⟩ => cases b <;> simp [beliefCoordCost, updateProfile, otherActor, allDoubt]
-  | ⟨1, _⟩ => cases b <;> simp [beliefCoordCost, updateProfile, otherActor, allDoubt]
-
-/-- Social nocebo Nash trap: `allDoubt` and `allTrust` are both pure Nash
-equilibria, yet every actor pays strictly higher obstruction cost at `allDoubt`
-(`4 > 0`). Unilateral 1-actor updates stay trapped at `allDoubt`, whereas a
-coordinated/single-agent update moves directly to `allTrust`. -/
-theorem social_nocebo_nash_trap :
-    IsNashEquilibrium beliefCoordCost allDoubt ∧
-      IsNashEquilibrium beliefCoordCost allTrust ∧
-      (∀ i : Fin 2, beliefCoordCost i allTrust < beliefCoordCost i allDoubt) := by
-  refine ⟨allDoubt_is_nash, allTrust_is_nash, ?_⟩
-  intro i
-  match i with
-  | ⟨0, _⟩ => simp [beliefCoordCost, allTrust, allDoubt]
-  | ⟨1, _⟩ => simp [beliefCoordCost, allTrust, allDoubt]
-
-end BeliefGames
-
-/-! ## 16. Single person versus group: when crowds act as organisms and where they diverge
-
-1. **Organismal closure (`crowdAleph`):** Under a shared `need` and pooled
-   reports/ledgers, joint crowd collisions coincide with a single `Aleph`,
-   preserving `SelfProduced` and ledger repair after member feature loss.
-2. **Three separations between a crowd and a single person:**
-   - Distributed decoding (`crowd_decodes_while_every_member_obstructed`): each
-     member alone has `4` active obstructions on XOR, while their pooled report
-     has `0`.
-   - Blindness of voting on conclusions (`answer_vote_blind_where_report_pooling_decodes`):
-     on `xorWorld`, both members reply `some false` everywhere, so no vote over
-     individual answers can decode `xorNeed`, whereas the pooled `crowdAleph`
-     decodes every point.
-   - Non-organismal conflict (`divergent_needs_no_shared_action` plus
-     `social_nocebo_nash_trap`). -/
-
-section CrowdVsPerson
-
-theorem readout_eq_iff_forall {H : Type} (fs : List (H → Bool)) (a b : H) :
-    readout fs a = readout fs b ↔ ∀ f ∈ fs, f a = f b :=
-  ⟨fun hr _ hf => readout_mem_eq hf hr, readout_eq_of_agree⟩
-
-def flattenFeatures {H : Type} : List (Aleph H) → List (H → Bool)
-  | [] => []
-  | m :: ms => m.features ++ flattenFeatures ms
-
-def flattenLedger {H : Type} : List (Aleph H) → List (H × H)
-  | [] => []
-  | m :: ms => m.ledger ++ flattenLedger ms
-
-/-- Pool a list of members into a single collective `Aleph`. -/
-def crowdAleph {H : Type} (c : List (Aleph H)) : Aleph H :=
-  ⟨flattenFeatures c, flattenLedger c⟩
-
-theorem mem_flattenFeatures {H : Type} {f : H → Bool} :
-    ∀ {c : List (Aleph H)}, f ∈ flattenFeatures c ↔ ∃ m ∈ c, f ∈ m.features
-  | [] => by simp [flattenFeatures]
-  | m :: ms => by
-    unfold flattenFeatures
-    rw [List.mem_append, mem_flattenFeatures]
-    constructor
-    · rintro (h | ⟨m', hm', hf⟩)
-      · exact ⟨m, List.Mem.head ms, h⟩
-      · exact ⟨m', List.mem_cons_of_mem m hm', hf⟩
-    · rintro ⟨m', hm', hf⟩
-      cases hm' with
-      | head => exact Or.inl hf
-      | tail _ h' => exact Or.inr ⟨m', h', hf⟩
-
-/-- The pooled `crowdAleph` equates `a` and `b` iff every member equates them. -/
-theorem crowd_joint_report_eq_iff {H : Type} (c : List (Aleph H)) (a b : H) :
-    (crowdAleph c).report a = (crowdAleph c).report b ↔
-      ∀ m ∈ c, m.report a = m.report b := by
-  unfold Aleph.report crowdAleph
-  dsimp
-  rw [readout_eq_iff_forall]
-  constructor
-  · intro h m hm
-    rw [readout_eq_iff_forall]
-    intro f hf
-    exact h f (mem_flattenFeatures.mpr ⟨m, hm, hf⟩)
-  · intro h f hf
-    obtain ⟨m, hm, hfm⟩ := mem_flattenFeatures.mp hf
-    exact (readout_eq_iff_forall m.features a b).mp (h m hm) f hfm
-
-/-- Joint crowd collisions under a shared `need` coincide with single-`Aleph`
-collisions of `crowdAleph c`. -/
-theorem crowd_joint_collision_iff {H A : Type} (c : List (Aleph H)) (need : H → A) (a b : H) :
-    Collision (crowdAleph c).report need a b ↔
-      (∀ m ∈ c, m.report a = m.report b) ∧ need a ≠ need b := by
-  unfold Collision
-  rw [crowd_joint_report_eq_iff]
-
-/-- If every member is self-produced from its retained mistakes, so is the
-pooled `crowdAleph`. -/
-theorem crowd_selfProduced {H A : Type} (T : Terms H A) :
-    ∀ {c : List (Aleph H)}, (∀ m ∈ c, SelfProduced T m) → SelfProduced T (crowdAleph c)
-  | [], _ => rfl
-  | m :: ms, h => by
-    unfold SelfProduced crowdAleph flattenFeatures flattenLedger
-    have hm : m.features = m.ledger.map (fun e => T.lesson e.1 e.2) :=
-      h m (List.Mem.head ms)
-    have hms : flattenFeatures ms = (flattenLedger ms).map (fun e => T.lesson e.1 e.2) :=
-      crowd_selfProduced T (fun m' hm' => h m' (List.mem_cons_of_mem m hm'))
-    rw [List.map_append, hm, hms]
-
-/-- Organismal self-repair of a crowd: even if individual member features are
-damaged or lost, rebuilding from the pooled ledger restores `crowdAleph c`. -/
-theorem crowd_survives_member_damage {H A : Type} (T : Terms H A) (c : List (Aleph H))
-    (hc : ∀ m ∈ c, SelfProduced T m) (damagedLedger : List (H × H))
-    (hsame : damagedLedger = (crowdAleph c).ledger) :
-    rebuild T damagedLedger = crowdAleph c := by
-  rw [hsame]
-  exact rebuild_of_selfProduced T (crowd_selfProduced T hc)
-
-/-! ### Three mechanized separations between a group and a single person -/
-
-def xorWorld : List (Bool × Bool) :=
-  [(false, false), (true, true), (false, true), (true, false)]
-
-def xorNeed (p : Bool × Bool) : Bool :=
-  xor p.1 p.2
-
-def actorFst : Aleph (Bool × Bool) := ⟨[Prod.fst], []⟩
-def actorSnd : Aleph (Bool × Bool) := ⟨[Prod.snd], []⟩
-
-/-- 1. Emergent distributed decoding: each member alone has `4` active
-obstructions on `xorWorld`, while their pooled `crowdAleph` has `0`. -/
-theorem crowd_decodes_while_every_member_obstructed :
-    obstructions (Terms.byNeed xorNeed) xorWorld actorFst = 4 ∧
-      obstructions (Terms.byNeed xorNeed) xorWorld actorSnd = 4 ∧
-      obstructions (Terms.byNeed xorNeed) xorWorld (crowdAleph [actorFst, actorSnd]) = 0 := by
-  decide
-
-/-- On `xorWorld`, both partial observers individually answer `some false` on
-every listed occasion. -/
-theorem members_both_answer_constant_false :
-    (∀ x ∈ xorWorld, answer (Terms.byNeed xorNeed) xorWorld actorFst x = some false) ∧
-      (∀ x ∈ xorWorld, answer (Terms.byNeed xorNeed) xorWorld actorSnd x = some false) := by
-  decide
-
-/-- 2. Voting on individual conclusions fails where pooling sensory reports
-succeeds: no aggregation function `vote` over the two members' individual
-answers can decode `xorNeed` on `xorWorld`, whereas `crowdAleph` answers every
-point accurately. -/
-theorem answer_vote_blind_where_report_pooling_decodes :
-    (¬ ∃ vote : Option Bool → Option Bool → Option Bool,
-        ∀ x ∈ xorWorld,
-          vote (answer (Terms.byNeed xorNeed) xorWorld actorFst x)
-            (answer (Terms.byNeed xorNeed) xorWorld actorSnd x) = some (xorNeed x)) ∧
-      (∀ x ∈ xorWorld,
-        answer (Terms.byNeed xorNeed) xorWorld (crowdAleph [actorFst, actorSnd]) x =
-          some (xorNeed x)) := by
-  refine ⟨?_, by decide⟩
-  rintro ⟨vote, hvote⟩
-  obtain ⟨hfst, hsnd⟩ := members_both_answer_constant_false
-  have h00 := hvote (false, false) (by decide)
-  have h01 := hvote (false, true) (by decide)
-  rw [hfst (false, false) (by decide), hsnd (false, false) (by decide)] at h00
-  rw [hfst (false, true) (by decide), hsnd (false, true) (by decide)] at h01
-  rw [h00] at h01
-  cases h01
-
-/-- 3. Divergent needs: when two members disagree on what occasion `x` needs,
-no single shared action satisfies both without error. -/
-theorem divergent_needs_no_shared_action {H A : Type} [DecidableEq A]
-    (need₁ need₂ : H → A) (x : H) (hdiv : need₁ x ≠ need₂ x) (a : A) :
-    a ≠ need₁ x ∨ a ≠ need₂ x := by
-  by_cases h1 : a = need₁ x
-  · exact Or.inr (fun h2 => hdiv (h1.symm.trans h2))
-  · exact Or.inl h1
-
-end CrowdVsPerson
-
-/-! ## 17. Relativistic spaceship encounter, relative velocity, and vacuum bound `v !> c`
-
-Can `aleph.lean` account for gravitational + kinematic time dilation between
-`ship_0` (at distance `d₀` from `ship_1`) and `ship_1` (at distance `d₁` from
-black hole `'G'`) when `ship_1` travels `d₁` (with `d₀ = d₁`) at subluminal
-relative speed `v ≤ c` to co-locate with `ship_0` in `state_2`?
-
-1. **Not from `<>` + distances alone (`distance_alone_does_not_force_dilation`):**
-   Without a clock-rate term, a Galilean clock assigns equal readings at
-   reunion (`t_ship_0 = t_ship_1`). Relativity is not derived from bare marks.
-2. **On supplied exterior Schwarzschild + Lorentzian vacuum `Terms`:**
-   - Cleared-denominator Schwarzschild term `dtau² r = dt² (r − rs)` refuses
-     `r ≤ rs` (`horizon_or_inside_refused`) and forces `dtau₁ < dtau₀` whenever
-     `rs < r₁ < r₀` (`gravitational_dilation_strict`).
-   - Vacuum speed ceiling `c`: under `c² dtau² + dx² = c² dt²`, any superluminal
-     step `(c · dt)² < dx²` has no proper-time witness
-     (`vacuum_superluminal_no_proper_time`). Relative velocity is antisymmetric
-     (`relVelNum_antisymm`), and Einstein composition satisfies
-     `(c² − u₀ u₁)² − c²(u₁ − u₀)² = (c² − u₀²)(c² − u₁²) ≥ 0`, keeping
-     `|v_rel| ≤ c` (`rel_velocity_not_gt_c`), unlike Galilean subtraction
-     (`galilean_breaks_c_bound`).
-   - **Co-location as an `Aleph` `Collision`:** In `state_2`, `ship_0` and
-     `ship_1` share current position and rest velocity `(10086, 0)` while their
-     clocks satisfy `t_ship_0 = 34945` vs. `t_ship_1 ∈ [1164, 5756]`
-     (`6 * t_ship_1 < t_ship_0`). That snapshot collision blocks any
-     history-free decoder and is removed in one `learn` step by adding a
-     worldline-history feature (`worldline_feature_resolves_ships`). -/
-
-section RelativisticEncounter
-
-/-- Worldline record of a ship at an encounter state: radial distance from `'G'`,
-current radial velocity numerator/denominator, cumulative distance traveled in
-its history, whether its history visited deep potential near `'G'`, and
-accumulated proper clock ticks. -/
-structure ShipRecord where
-  radiusFromG : Nat
-  velNum : Int
-  velDen : Nat
-  traveledDist : Nat
-  visitedDeepPotential : Bool
-  properTicks : Nat
-  deriving DecidableEq, Repr
-
-/-- Non-forcing witness: under a Galilean clock (`dtau = dt` regardless of
-radius or travel), two ships meeting at the same coordinate time record equal
-clocks even though one stayed deep near `'G'` and traveled out. -/
-def galileanElapsed (dt _radius : Nat) : Nat := dt
-
-theorem distance_alone_does_not_force_dilation (dt r0 r1 : Nat) :
-    galileanElapsed dt r0 = galileanElapsed dt r1 :=
-  rfl
-
-/-! ### Exterior Schwarzschild clock term (cleared denominators, zero floats) -/
-
-/-- Cleared-denominator exterior Schwarzschild rate (compare
-`Reasoning.EncounterClocks.elapsedFits`): outside horizon `rs < r` and subluminal
-`p < q` (`|v|/c = p/q`), `dtau² · r · q² = dt² · (r − rs) · (q² − p²)`. -/
-def schwarzschildVelFits (rs r p q dt dtau : Nat) : Bool :=
-  (0 < rs) && (rs < r) && (p < q) &&
-    (dtau * dtau * r * (q * q) == dt * dt * (r - rs) * (q * q - p * p))
-
-/-- At or inside the Schwarzschild horizon (`r ≤ rs`), the exterior clock term
-refuses every candidate tick count. -/
-theorem horizon_or_inside_refused (rs r p q dt dtau : Nat) (hin : r ≤ rs) :
-    schwarzschildVelFits rs r p q dt dtau = false := by
-  unfold schwarzschildVelFits
-  have hnot : ¬ (rs < r) := by omega
-  simp [hnot]
-
-/-- General gravitational time dilation on the supplied static Schwarzschild
-term (`p = 0, q = 1`): for any radii `rs < r₁ < r₀` above horizon `0 < rs` and
-any `0 < dt`, `dtau₁² r₁ = dt² (r₁ − rs)` and `dtau₀² r₀ = dt² (r₀ − rs)` force
-`dtau₁ < dtau₀`. -/
-theorem gravitational_dilation_strict {rs r1 r0 dt dtau1 dtau0 : Nat}
-    (hrs : 0 < rs) (hr1 : rs < r1) (hr10 : r1 < r0) (hdt : 0 < dt)
-    (h1 : dtau1 * dtau1 * r1 = dt * dt * (r1 - rs))
-    (h0 : dtau0 * dtau0 * r0 = dt * dt * (r0 - rs)) :
-    dtau1 < dtau0 := by
-  have hr0 : rs < r0 := Nat.lt_trans hr1 hr10
-  have e1 : (r1 - rs) * r0 + rs * r0 = r1 * r0 := by
-    rw [← Nat.add_mul, Nat.sub_add_cancel (Nat.le_of_lt hr1)]
-  have e0 : (r0 - rs) * r1 + rs * r1 = r1 * r0 := by
-    rw [← Nat.add_mul, Nat.sub_add_cancel (Nat.le_of_lt hr0), Nat.mul_comm]
-  have hmul : rs * r1 < rs * r0 := Nat.mul_lt_mul_of_pos_left hr10 hrs
-  have hrad : (r1 - rs) * r0 < (r0 - rs) * r1 := by omega
-  have hdt2 : 0 < dt * dt := Nat.mul_pos hdt hdt
-  have hscaled : (dt * dt) * ((r1 - rs) * r0) < (dt * dt) * ((r0 - rs) * r1) :=
-    Nat.mul_lt_mul_of_pos_left hrad hdt2
-  have lhs_eq : (dtau1 * dtau1) * (r1 * r0) = (dt * dt) * ((r1 - rs) * r0) := by
-    rw [← Nat.mul_assoc, h1, Nat.mul_assoc]
-  have rhs_eq : (dtau0 * dtau0) * (r1 * r0) = (dt * dt) * ((r0 - rs) * r1) := by
-    rw [Nat.mul_comm r1 r0, ← Nat.mul_assoc, h0, Nat.mul_assoc]
-  rw [← lhs_eq, ← rhs_eq] at hscaled
-  refine Decidable.byContradiction (fun hnot => ?_)
-  have hle : dtau0 ≤ dtau1 := by omega
-  have hsq : dtau0 * dtau0 ≤ dtau1 * dtau1 := Nat.mul_le_mul hle hle
-  have hprod : (dtau0 * dtau0) * (r1 * r0) ≤ (dtau1 * dtau1) * (r1 * r0) :=
-    Nat.mul_le_mul_right (r1 * r0) hsq
-  omega
-
-/-! ### Vacuum speed ceiling `v !> c` and relative velocity between ships -/
-
-inductive VacuumVerdict where
-  | subluminal
-  | luminal
-  | refusedSuperluminal
-  deriving DecidableEq, Repr
-
-/-- Classify a state-to-state transition `(dx, dt)` against vacuum ceiling `c`. -/
-def checkVacuumStep (c : Nat) (dx dt : Int) : VacuumVerdict :=
-  let cdt := (c : Int) * dt
-  if dx * dx < cdt * cdt then .subluminal
-  else if dx * dx = cdt * cdt then .luminal
-  else .refusedSuperluminal
-
-theorem sq_nonneg_int (z : Int) : 0 ≤ z * z := by
-  by_cases hz : 0 ≤ z
-  · exact Int.mul_nonneg hz hz
-  · have hneg : 0 ≤ -z := by omega
-    have heq : (-z) * (-z) = z * z := by
-      rw [Int.neg_mul, Int.mul_neg, Int.neg_neg]
-    rw [← heq]
-    exact Int.mul_nonneg hneg hneg
-
-/-- Superluminal transitions (`(c · dt)² < dx²`) have no integer proper-time
-witness under `c² dtau² + dx² = c² dt²`. -/
-theorem vacuum_superluminal_no_proper_time (c : Nat) (dx dt : Int)
-    (hsup : ((c : Int) * dt) * ((c : Int) * dt) < dx * dx) :
-    checkVacuumStep c dx dt = .refusedSuperluminal ∧
-      ¬ ∃ dtau : Int, ((c : Int) * dtau) * ((c : Int) * dtau) + dx * dx =
-        ((c : Int) * dt) * ((c : Int) * dt) := by
-  refine ⟨?_, ?_⟩
-  · unfold checkVacuumStep
-    dsimp
-    have h1 : ¬ (dx * dx < ((c : Int) * dt) * ((c : Int) * dt)) := by omega
-    have h2 : ¬ (dx * dx = ((c : Int) * dt) * ((c : Int) * dt)) := by omega
-    rw [if_neg h1, if_neg h2]
-  · rintro ⟨dtau, h⟩
-    have hnn := sq_nonneg_int ((c : Int) * dtau)
-    omega
-
-/-- Galilean relative-velocity subtraction breaks the vacuum speed bound `c`:
-two subluminal velocities `-3` and `3` (with `c = 5`) have `|3 - (-3)| = 6 > 5`. -/
-theorem galilean_breaks_c_bound :
-    (-3 : Int) * (-3) ≤ 5 * 5 ∧ (3 : Int) * 3 ≤ 5 * 5 ∧ 5 < (3 : Int) - (-3) := by
-  decide
-
-/-- Numerator and denominator of 1+1D Einstein relative velocity
-`v_rel = c² (u₁ − u₀) / (c² − u₀ u₁)` between `ship_0` (`u₀`) and `ship_1` (`u₁`). -/
-def relVelNum (c u0 u1 : Int) : Int := (c * c) * (u1 - u0)
-def relVelDen (c u0 u1 : Int) : Int := c * c - u0 * u1
-
-/-- Relative velocity is antisymmetric between `ship_0` and `ship_1` (swapping
-ships negates the relative velocity and preserves the denominator) and vanishes
-on a ship relative to itself. -/
-theorem relVelNum_antisymm (c u0 u1 : Int) :
-    relVelNum c u0 u1 = - relVelNum c u1 u0 ∧
-      relVelDen c u0 u1 = relVelDen c u1 u0 ∧
-      relVelNum c u0 u0 = 0 := by
-  unfold relVelNum relVelDen
-  refine ⟨?_, ?_, ?_⟩
-  · rw [← Int.mul_neg, Int.neg_sub]
-  · rw [Int.mul_comm u0 u1]
-  · rw [Int.sub_self, Int.mul_zero]
-
-theorem int_sub_sq (a b : Int) :
-    (a - b) * (a - b) = a * a - a * b - b * a + b * b := by
-  rw [Int.sub_mul, Int.mul_sub, Int.mul_sub]
-  omega
-
-theorem mul_self_mul_comm (u0 u1 : Int) :
-    (u0 * u1) * (u0 * u1) = (u0 * u0) * (u1 * u1) := by
-  rw [Int.mul_assoc u0 u1 (u0 * u1), ← Int.mul_assoc u1 u0 u1,
-    Int.mul_comm u1 u0, Int.mul_assoc u0 u1 u1, ← Int.mul_assoc u0 u0 (u1 * u1)]
-
-/-- Exact polynomial identity behind the relativistic vacuum speed bound:
-`(c² − u₀ u₁)² − c² (u₁ − u₀)² = (c² − u₀²)(c² − u₁²)`. -/
-theorem einstein_rel_vel_sq_identity (c u0 u1 : Int) :
-    relVelDen c u0 u1 * relVelDen c u0 u1 - (c * c) * ((u1 - u0) * (u1 - u0)) =
-      (c * c - u0 * u0) * (c * c - u1 * u1) := by
-  unfold relVelDen
-  let C := c * c
-  change (C - u0 * u1) * (C - u0 * u1) - C * ((u1 - u0) * (u1 - u0)) =
-    (C - u0 * u0) * (C - u1 * u1)
-  have h1 : (C - u0 * u1) * (C - u0 * u1) =
-      C * C - C * (u0 * u1) - C * (u0 * u1) + (u0 * u0) * (u1 * u1) := by
-    rw [int_sub_sq C (u0 * u1), Int.mul_comm (u0 * u1) C, mul_self_mul_comm u0 u1]
-  have h2 : C * ((u1 - u0) * (u1 - u0)) =
-      C * (u1 * u1) - C * (u0 * u1) - C * (u0 * u1) + C * (u0 * u0) := by
-    rw [int_sub_sq u1 u0, Int.mul_comm u1 u0, Int.mul_add, Int.mul_sub, Int.mul_sub]
-  have h3 : (C - u0 * u0) * (C - u1 * u1) =
-      C * C - C * (u1 * u1) - C * (u0 * u0) + (u0 * u0) * (u1 * u1) := by
-    rw [Int.sub_mul, Int.mul_sub, Int.mul_sub, Int.mul_comm (u0 * u0) C]
-    omega
-  rw [h1, h2, h3]
-  omega
-
-/-- Vacuum ceiling `v_rel !> c`: whenever `|u₀| ≤ c` and `|u₁| ≤ c`, their
-Einstein relative velocity satisfies `|v_rel| ≤ c` (cleared denominators:
-`¬ (c² · relVelDen² < relVelNum²)`). -/
-theorem rel_velocity_not_gt_c {c u0 u1 : Int}
-    (hu0 : u0 * u0 ≤ c * c) (hu1 : u1 * u1 ≤ c * c) :
-    ¬ ((c * c) * (relVelDen c u0 u1 * relVelDen c u0 u1) <
-        relVelNum c u0 u1 * relVelNum c u0 u1) := by
-  have hnn0 : 0 ≤ c * c - u0 * u0 := by omega
-  have hnn1 : 0 ≤ c * c - u1 * u1 := by omega
-  have hprod : 0 ≤ (c * c - u0 * u0) * (c * c - u1 * u1) := Int.mul_nonneg hnn0 hnn1
-  rw [← einstein_rel_vel_sq_identity c u0 u1] at hprod
-  have hnum : relVelNum c u0 u1 * relVelNum c u0 u1 =
-      (c * c) * ((c * c) * ((u1 - u0) * (u1 - u0))) := by
-    unfold relVelNum
-    have hcomm := mul_self_mul_comm (c * c) (u1 - u0)
-    rw [hcomm, Int.mul_assoc (c * c) (c * c)]
-  have hC : 0 ≤ c * c := sq_nonneg_int c
-  have hgap : 0 ≤ (c * c) * (relVelDen c u0 u1 * relVelDen c u0 u1 -
-      (c * c) * ((u1 - u0) * (u1 - u0))) := Int.mul_nonneg hC hprod
-  rw [Int.mul_sub, ← hnum] at hgap
-  omega
-
-/-! ### Concrete `state_1 → state_2` black-hole `'G'` spaceship rendezvous -/
-
-/-- Exact integer parameters:
-* Black hole `'G'` Schwarzschild scale: `rs = 5040`.
-* `state_1`: `ship_1` is at distance `d₁ = 5043` from `'G'` (`(5043 - 5040)/5043 = (1/41)²`),
-  and `ship_0` is at distance `d₀ = 5043` farther out (`r₀ = 10086`,
-  `(10086 - 5040)/10086 = (29/41)²`).
-* Dwell window `dt_hold = 41000` (`v = 0`): `ship_0` ticks `29000`, `ship_1` ticks `1000`.
-* Transit `state_1 → state_2`: `ship_1` travels distance `dx = d₁ = 5043` in
-  `dt_move = 8405` at subluminal relative speed `v/c = 3/5` (`3 < 5`, `v !> c`),
-  arriving co-located with `ship_0` at `r₀ = 10086`.
-* Over any monotone radial climb from `5043` to `10086`, `ship_1`'s transit ticks
-  lie in the exact integer interval `[164, 4756]` (inner vs. outer Schwarzschild
-  factor times `4/5`), so total `t_ship_1 ∈ [1164, 5756]` while
-  `t_ship_0 = 29000 + 5945 = 34945` (`6 * t_ship_1 < t_ship_0`). -/
-theorem spaceship_rendezvous_dilation :
-    -- Hold phase (`state_1`)
-    schwarzschildVelFits 5040 10086 0 1 41000 29000 = true ∧
-    schwarzschildVelFits 5040 5043 0 1 41000 1000 = true ∧
-    -- Transit phase (`state_1 → state_2`, travel `dx = 5043`, speed `3/5 ≤ 1`)
-    checkVacuumStep 1 5043 8405 = .subluminal ∧
-    5043 + 5043 = 10086 ∧
-    schwarzschildVelFits 5040 10086 0 1 8405 5945 = true ∧
-    schwarzschildVelFits 5040 5043 3 5 8405 164 = true ∧
-    schwarzschildVelFits 5040 10086 3 5 8405 4756 = true ∧
-    -- At `state_2` reunion: `t_ship_0 = 34945 >> t_ship_1` across the entire `[1164, 5756]` enclosure
-    6 * (1000 + 4756) < 29000 + 5945 ∧
-    29 * (1000 + 164) < 29000 + 5945 := by
-  decide
-
-/-- `state_1` records after the hold window (`d₁ = 5043`, `d₀ = 5043`,
-`r₀ = d₁ + d₀ = 10086`), before `ship_1` departs. -/
-def ship0State1 : ShipRecord := ⟨10086, 0, 1, 0, false, 29000⟩
-def ship1State1 : ShipRecord := ⟨5043, 0, 1, 0, true, 1000⟩
-
-/-- `state_1 → state_2` transition: `ship_0` holds station at `r₀ = 10086`
-(`+5945` ticks), while `ship_1` adds outward travel `d₁ = 5043` at relative
-speed `v/c = 3/5` (`3 ≤ 5`, `v !> c`), co-locating at `10086` and braking to
-relative rest (`+4756` upper-bound ticks, total `5756`). -/
-def ship0State2 : ShipRecord :=
-  { ship0State1 with properTicks := ship0State1.properTicks + 5945 }
-
-def ship1State2 : ShipRecord :=
-  { ship1State1 with
-    radiusFromG := ship1State1.radiusFromG + 5043
-    traveledDist := ship1State1.traveledDist + 5043
-    properTicks := ship1State1.properTicks + 4756 }
-
-/-- Concrete relative-velocity witness for `state_1 → state_2` transit (scaled
-so `c = 5`, `u₀ = 0`, `u₁ = 3`, and also under a subluminal frame boost to
-`u₀ = -3`, `u₁ = 3`): relative velocity is antisymmetric between `ship_0` and
-`ship_1` and never exceeds `c` (`¬ (c² · relVelDen² < relVelNum²)`). -/
-theorem rendezvous_relative_velocity_within_c :
-    ship1State2.radiusFromG = ship0State2.radiusFromG ∧
-    ship1State2.traveledDist = 5043 ∧
-    relVelNum 5 0 3 = - relVelNum 5 3 0 ∧
-    ¬ ((5 * 5 : Int) * (relVelDen 5 0 3 * relVelDen 5 0 3) <
-        relVelNum 5 0 3 * relVelNum 5 0 3) ∧
-    ¬ ((5 * 5 : Int) * (relVelDen 5 (-3) 3 * relVelDen 5 (-3) 3) <
-        relVelNum 5 (-3) 3 * relVelNum 5 (-3) 3) := by
-  decide
-
-/-- Memoryless snapshot features at `state_2` (current co-located position and
-current relative-rest velocity only, ignoring worldline travel history). -/
-def snapshotFeatures : List (ShipRecord → Bool) :=
-  [fun s => decide (s.radiusFromG = 10086), fun s => decide (s.velNum = 0)]
-
-def snapshotAleph : Aleph ShipRecord := ⟨snapshotFeatures, []⟩
-
-/-- At `state_2` co-location, `ship_0` and `ship_1` have identical memoryless
-snapshot reports (`[true, true]`) yet distinct clock readings (`34945 ≠ 5756`,
-with `6 * 5756 < 34945`): a witnessed `Collision` that blocks every history-free
-decoder and forces a typed `.refused` verdict if the feature pool lacks
-worldline history. -/
-theorem colocated_ships_collide_without_history :
-    Collision snapshotAleph.report ShipRecord.properTicks ship0State2 ship1State2 ∧
-    (¬ ∃ decode : List Bool → Nat,
-        ∀ s : ShipRecord, decode (snapshotAleph.report s) = s.properTicks) ∧
-    poolVerdict ShipRecord.properTicks snapshotFeatures ⟨snapshotAleph, []⟩
-      (ship0State2, ship1State2) = .refused := by
-  have hc : Collision snapshotAleph.report ShipRecord.properTicks ship0State2 ship1State2 := by
-    decide
-  exact ⟨hc, collision_blocks_decoder hc, by decide⟩
-
-/-- Worldline-history features (whether the ship visited deep potential near
-`'G'` or added `d₁ = 5043` of travel to its history). Adding worldline history
-via Rule 2 (`Rule.addStructure`) removes the co-located clock collision via
-Rule 1 (`Rule.removeObstruction`), dropping active gaps on `[ship0State2, ship1State2]`
-from `2` to `0`. -/
-def worldlinePool : List (ShipRecord → Bool) :=
-  [ShipRecord.visitedDeepPotential, fun s => decide (s.traveledDist = 5043)]
-
-theorem worldline_feature_resolves_ships :
-    poolVerdict ShipRecord.properTicks worldlinePool ⟨snapshotAleph, []⟩
-      (ship0State2, ship1State2) = .resolved ∧
-    gaps ShipRecord.properTicks [ship0State2, ship1State2] ⟨snapshotAleph, []⟩ = 2 ∧
-    gaps ShipRecord.properTicks [ship0State2, ship1State2]
-      (poolLearn ShipRecord.properTicks worldlinePool ⟨snapshotAleph, []⟩
-        (ship0State2, ship1State2)) = 0 ∧
-    ¬ Collision
-        (poolLearn ShipRecord.properTicks worldlinePool ⟨snapshotAleph, []⟩
-          (ship0State2, ship1State2)).self.report
-        ShipRecord.properTicks ship0State2 ship1State2 ∧
-    steps (Terms.byNeed ShipRecord.properTicks) snapshotAleph (ship0State2, ship1State2) =
-      [.addStructure, .addStructure, .removeObstruction] := by
-  decide
-
-end RelativisticEncounter
 
 /-! ## 18. Cochain gluing, `H¹ ≠ 0`, and local-green / global-red witness (`CochainGluing`)
 
@@ -11402,6 +8518,9 @@ Minimal self-contained Cosmos kernel operating directly on two-party sheets
   `CochainGluing`) into `unified_cosmos_six_stratum_bundle`. -/
 
 namespace AlephZero
+
+open AnomalonCosmos.TheAleph
+open AnomalonCosmos.TheAleph.Aleph
 
 structure PartySheet (H : Type) where
   leftReadout : H → List Bool
@@ -11583,147 +8702,1105 @@ theorem unified_cosmos_six_stratum_bundle
 
 end AlephZero
 
-/-! ## 20. Axiom report -/
+section CosmosAssemblyGateBridge
 
-#print axioms push_irrefl_iff_no_collision
-#print axioms decoder_iff_no_collision
-#print axioms learn_two_rules
-#print axioms live_resolves
-#print axioms repair_after_damage
-#print axioms byNeed_ledger_nodup
-#print axioms mistake_budget
-#print axioms wrongs_le_obstructions
-#print axioms mistake_teaches_more
-#print axioms Vec.tensor_obstruction
-#print axioms receipt_byNeed
-#print axioms receipt_pool
-#print axioms steps_add_iff
-#print axioms steps_remove_iff
-#print axioms retract_learn_mistake
-#print axioms old_report_readback
-#print axioms live_no_retained_obstruction
-#print axioms pool_gap_retained
-#print axioms ofPool_features_from_pool
-#print axioms ofPool_lesson_reads_no_need
-#print axioms lift_only_under_pressure
-#print axioms recall_spec
-#print axioms reply_from_memory
-#print axioms reply_ne_none_of_mem
-#print axioms meet_reads_need_only_here
-#print axioms meet_refusal
-#print axioms meet_cases
-#print axioms meet_right
-#print axioms meet_step
-#print axioms wrong_reply_teaches_more
-#print axioms drill_sound
-#print axioms drill_preserves
-#print axioms unmet_nil
-#print axioms meet_refusal_step
-#print axioms drill_refusals_le
-#print axioms aleph_autopoietic
-#print axioms classInv_learn
-#print axioms classInv_ledger_bound
-#print axioms byNeed_ledger_le_classes
-#print axioms drill_byNeed_ledger_le_classes
-#print axioms poolLearn_cases
-#print axioms poolVerdict_refused_iff
-#print axioms poolLearn_no_new_collision
-#print axioms poolLearn_resolves
-#print axioms poolLive_encountered
-#print axioms poolLearn_sound
-#print axioms poolSound_residual_active
-#print axioms poolSound_residual_le
-#print axioms poolLive_potential
-#print axioms poolLive_budget
-#print axioms poolLive_eq_live_ofPool
-#print axioms receipt_memory_byNeed
-#print axioms receipt_memory_byIdentity
-#print axioms receipt_memory_pool
-#print axioms receipt_memory_all_right
-#print axioms receipt_memory_classes
-#print axioms receipt_pool_verdicts
-#print axioms receipt_pool_residual
-#print axioms memoryConflict_breaks_memSound
-#print axioms consistent_relabel_same_collisions
-#print axioms no_bool_self_negation
-#print axioms stratified_liar_refused
-#print axioms stratified_liar_resolved
-#print axioms mind_substrate_invariance
-#print axioms receipt_flow_boredom
-#print axioms receipt_flow_active
-#print axioms receipt_flow_overwhelm
-#print axioms no_placebo_without_belief_coupling
-#print axioms placebo_strictly_reduces_obstructions
-#print axioms nocebo_strictly_increases_obstructions
-#print axioms best_response_lowers_potential
-#print axioms potential_min_is_nash
-#print axioms beliefCoord_is_exact_potential
-#print axioms social_nocebo_nash_trap
-#print axioms crowd_joint_collision_iff
-#print axioms crowd_selfProduced
-#print axioms crowd_survives_member_damage
-#print axioms crowd_decodes_while_every_member_obstructed
-#print axioms answer_vote_blind_where_report_pooling_decodes
-#print axioms divergent_needs_no_shared_action
-#print axioms distance_alone_does_not_force_dilation
-#print axioms horizon_or_inside_refused
-#print axioms gravitational_dilation_strict
-#print axioms vacuum_superluminal_no_proper_time
-#print axioms galilean_breaks_c_bound
-#print axioms relVelNum_antisymm
-#print axioms einstein_rel_vel_sq_identity
-#print axioms rel_velocity_not_gt_c
-#print axioms spaceship_rendezvous_dilation
-#print axioms rendezvous_relative_velocity_within_c
-#print axioms colocated_ships_collide_without_history
-#print axioms worldline_feature_resolves_ships
-#print axioms PreGenesis.receive_exact
-#print axioms PreGenesis.inscription_underdetermines_floor
-#print axioms PreGenesis.licensed_has_unique_occurrence
-#print axioms PreGenesis.oneOcc_iso_d2
-#print axioms PreGenesis.licensed_models_beginning_and_iso_oneOcc
-#print axioms PreGenesis.acceptsIndexed_models_beginning
-#print axioms PreGenesis.bytes_underdetermine_occurrence
-#print axioms PreGenesis.dropping_unique_fibers_collapses_relation
-#print axioms PreGenesis.pregenesis_running_pair
-#print axioms PreGenesis.unit_diffKernel_empty
-#print axioms PreGenesis.licensed_nonempty_diffKernel
-#print axioms PreGenesis.listed_history_report_criterion
-#print axioms PreGenesis.listed_factor_exists
-#print axioms SN.FirstAdmission.first_four_terms_force_second_distinct_report
-#print axioms SN.FirstAdmission.fin_pigeonhole
-#print axioms SN.SnNat.ch03_bridge_tower_exact_obstruction
-#print axioms SN.SnInt.balInt_universal_property
-#print axioms SN.SnComplex.snGauss_universal_property
-#print axioms SN.SnGaussRat.snGaussRat_universal_property
-#print axioms SN.SnGaussRat.snGaussRat_no_sqrt_two
-#print axioms SN.SnGaussRat.heron_step_residual
-#print axioms SN.SnTowerData.capacity_lower_bound_of_resolves
-#print axioms SN.SnTowerData.no_zeroCost_lift_unit_to_bool
-#print axioms SN.CarrierBoundary.oriented_rigid
-#print axioms SN.ReportBoundary.shadow_quotient_descent_iff_fiber_invariance
-#print axioms SN.SnPacketGame.packetization_contract_no_authority
-#print axioms SN.SnPacketGame.finite_zeta_shadow_forgets_continuum_source
-#print axioms SN.SnPacketGame.rh_source_name_forgets_delta_two_status
-#print axioms ana001_open_frontier_none_claimed_settled
-#print axioms heron_non_contraction_half
-#print axioms heron_non_contraction_one_tenth_nat
-#print axioms ofPool_ledger_le_pool
-#print axioms poolLive_resolved_le_pool
-#print axioms drill_ofPool_ledger_le_pool
-#print axioms CochainGluing.d1_comp_d0_zero
-#print axioms CochainGluing.d1_zero_iff_exact
-#print axioms CochainGluing.nonExactCocycle_h1_nonzero
-#print axioms CochainGluing.twistCycle_locally_green_globally_red
-#print axioms CochainGluing.certifyGluing_authority_none
-#print axioms CochainGluing.certifyGluing_globallyGreen_iff_exact
-#print axioms AlephZero.PartySheet.flip_involutive
-#print axioms AlephZero.bilateral_flip_preserves_collision
-#print axioms AlephZero.checkCosmosDerivation_sound
-#print axioms AlephZero.cosmos_authority_none
-#print axioms AlephZero.pregenesis_indexed_is_collision
-#print axioms AlephZero.pregenesis_pair_is_collision
-#print axioms AlephZero.unifiedCosmosTrace_checked
-#print axioms AlephZero.unified_cosmos_six_stratum_bundle
+/-- Layer 8 firewall checks in `CosmosAssemblyGate` preserve `AuthorityEffect.none`,
+matching the `AlephZero.Stratum.authority = .none` invariant verified along
+`AlephZero.unifiedCosmosTrace`. -/
+theorem assembly_layer8_agrees_with_alephZero_authority_none (hasGrant : Bool) :
+    (CosmosAssemblyGate.evaluateLayer8 true true hasGrant).authority = .none ∧
+      (CosmosAssemblyGate.evaluateLayer8 true true hasGrant).tokenMinted = false ∧
+      AlephZero.checkCosmosDerivation AlephZero.unifiedCosmosTrace = true ∧
+      (∀ st ∈ AlephZero.unifiedCosmosTrace, st.authority = .none) :=
+  ⟨(CosmosAssemblyGate.layer8_never_permits_without_verifier true true hasGrant).2,
+   CosmosAssemblyGate.layer8_never_mints_token true true hasGrant,
+   AlephZero.unifiedCosmosTrace_checked,
+   AlephZero.cosmos_authority_none AlephZero.unifiedCosmosTrace AlephZero.unifiedCosmosTrace_checked⟩
+
+/-- Operational `F2` DDC checks accept active `E, I, M, T`, refuse `C`, keep
+`AuthorityEffect.none`, leave `OWE-05` open, and match the `TheAleph.Collision`
+witness on raw `markFrameBytes`. -/
+theorem assembly_ddc_f2_and_owe05_barrier_summary :
+    (CosmosAssemblyGate.operationalGate true).owe05 = .openObligation ∧
+      AnomalonCosmos.TheAleph.Collision
+        CosmosAssemblyGate.MarkCarrierOffer.frame
+        CosmosAssemblyGate.MarkCarrierOffer.uniqueFibers
+        CosmosAssemblyGate.markOfferUnique
+        CosmosAssemblyGate.markOfferCollapsed ∧
+      (CosmosAssemblyGate.evaluateDdcPacket ⟨.F2, [.E, .I, .M, .T], false⟩).route = .acceptedF2 ∧
+      (CosmosAssemblyGate.evaluateDdcPacket ⟨.F2, [.E, .C, .T], false⟩).route =
+        .refusedInactiveLetter :=
+  ⟨CosmosAssemblyGate.operationalGate_never_closes_owe05 true,
+   CosmosAssemblyGate.raw_bytes_mark_underdetermines_unique_fibers,
+   CosmosAssemblyGate.ddc_assembly_f2_packet_accepted,
+   CosmosAssemblyGate.ddc_assembly_c_packet_refused⟩
+
+end CosmosAssemblyGateBridge
+
+namespace AlephZero
+
+open AnomalonCosmos.TheAleph
+open AnomalonCosmos.TheAleph.Aleph
+
+/-- Extended unified bundle uniting the original six strata (`unified_cosmos_six_stratum_bundle`),
+PR #1147 `CosmosLadder` + `oneOcc` initiality bridge, `TheAleph` §18 second-order empty-pool climb,
+§17 `N`-step radial quadrature & rendezvous dilation, refusal-first specialization, unified run
+receipts, `DistinctionKernel` (GLM Part II + Merge Theorem + repaired Stage 1 receipt),
+`RsabreakTower` + `RsabreakSnBridge`, `CosmosAssemblyGate`, and `PricedObservation` + `PricedObservationBridge`. -/
+theorem unified_cosmos_full_bundle
+    {H A : Type} [DecidableEq H] [DecidableEq A]
+    (need : H → A) (pool : List (H → Bool))
+    (cover : ∀ a b, need a ≠ need b → ∃ f ∈ pool, f a ≠ f b)
+    (es : List (H × H)) (S : SN.FirstAdmission.FirstAdmissionSystem)
+    (hRep : SN.FirstAdmission.T_report S) (hRet : SN.FirstAdmission.T_retain S)
+    (hDist : SN.FirstAdmission.T_distinct S) (hRen : SN.FirstAdmission.T_renew S) :
+    (checkCosmosDerivation unifiedCosmosTrace = true ∧
+      (∀ st ∈ unifiedCosmosTrace, st.authority = .none) ∧
+      (PreGenesis.receive PreGenesis.preGenesisHistoryX.frame = some .mark ∧
+        PreGenesis.preGenesisHistoryX.frame = PreGenesis.preGenesisHistoryY.frame ∧
+        PreGenesis.preGenesisHistoryX.X ≠ PreGenesis.preGenesisHistoryY.X ∧
+        Collision
+          (fun o : IndexedOffer => o.frame)
+          (fun o : IndexedOffer => PreGenesis.acceptsIndexed o.frame o.receiptScope (some (o.reportScope, o.bits)))
+          indexedX
+          indexedY) ∧
+      (∃ r0 r1 : S.R, r1 ≠ r0 ∧ S.val1 r0 = S.cZero ∧ S.val1 r1 = S.cOne) ∧
+      (¬ ∃ z : SN.SnGaussRat.SnGaussRat,
+        SN.SnGaussRat.qMul z z = SN.SnGaussRat.qTwo) ∧
+      ((live (Terms.ofPool need pool cover) bare es).ledger.length ≤ pool.length ∧
+        (poolLive need pool PoolAleph.start es).self.ledger.length ≤ pool.length) ∧
+      (CochainGluing.LocallyGreen CochainGluing.twistCycle ∧
+        ¬ CochainGluing.GloballyGreen CochainGluing.twistCycle ∧
+        (CochainGluing.certifyGluing CochainGluing.twistedOneCochain).authority = .none)) ∧
+    ((∀ a : CosmosLadder.Mark, CosmosLadder.dif a a = false) ∧
+      (∃ r₁ r₂ : CosmosLadder.Reading,
+        Collision CosmosLadder.observe CosmosLadder.Reading.carrier r₁ r₂) ∧
+      CosmosLadder.escalation ⟨false, false, false, false⟩ = true ∧
+      CosmosLadder.injured CosmosLadder.bodyBudget CosmosLadder.conflictCost 7 ∧
+      ¬ CosmosLadder.injured CosmosLadder.bodyBudget CosmosLadder.conflictCost 1) ∧
+    ((let step := fun k =>
+        let g := climbFromEmptyPool parity (pairsWith world4 world4) k
+        (g.pool.length, g.learner.self.features.length,
+          g.learner.residual.length, gaps parity world4 g.learner)
+      [step 0, step 1, step 2, step 3, step 4] =
+        [(0, 0, 0, 8), (1, 1, 0, 4), (2, 2, 0, 2), (3, 3, 0, 0), (3, 3, 0, 0)]) ∧
+      (∀ (σ : PoolAleph H) (e : H × H), poolVerdict need pool σ e ≠ .refused)) ∧
+    (rendezvousExactBracket 123 205000 = (3567, 3605) ∧
+      7 * (1000 + 3605) < 29000 + 5945 ∧
+      (practiceReceipt (Terms.byNeed parity) twoPasses).toRunReceipt =
+        ⟨.listingConsult, 8, 1, 0, 1, 8, 0⟩ ∧
+      (memoryReceipt (Terms.byNeed parity) twoPasses).toRunReceipt =
+        ⟨.memoryOnly, 8, 1, 1, 1, 8, 0⟩) ∧
+    (WitnessedDifference.Beginning.Forced WitnessedDifference.Beginning.beginningBill
+        (fun P => P.a ≠ P.b) ∧
+      (∃ h : WitnessedDifference.PointedInitiality.Hom
+          WitnessedDifference.Beginning.oneOcc CosmosLadder.markPtdRel,
+        (∀ h' : WitnessedDifference.PointedInitiality.Hom
+            WitnessedDifference.Beginning.oneOcc CosmosLadder.markPtdRel, h' = h) ∧
+        (∀ x y : WitnessedDifference.Beginning.oneOcc.X, h.f x = h.f y → x = y)) ∧
+      (∃ S' : DistinctionKernel.Setting, DistinctionKernel.PredA S' ∧ ¬ DistinctionKernel.PredBs S') ∧
+      (∃ S' : DistinctionKernel.Setting, DistinctionKernel.PredA S' ∧ ¬ DistinctionKernel.PredBc S') ∧
+      ((∀ S' : DistinctionKernel.Setting, DistinctionKernel.PredA S' → DistinctionKernel.LocatedDec S') →
+        ∀ p : Prop, p ∨ ¬ p) ∧
+      ((let hereU0 : U0.KeepEndorsement.History :=
+          [⟨1, 1, ⟨.tom, 7, .privateReview⟩, .keep⟩, ⟨0, 1, ⟨.liv, 7, .privateReview⟩, .keep⟩]
+        DistinctionKernel.Warrant [.left, .right]
+          (fun p c => OmegaCodex.U1.LocalContactWarrant.ownContact p c)
+          OmegaCodex.U1.LocalContactWarrant.bothClosed OmegaCodex.U1.LocalContactWarrant.live ∧
+        DistinctionKernel.Warrant [()] (fun _ h => DistinctionKernel.retainRecord h)
+          (fun h => U0.KeepEndorsement.joint 7 .privateReview
+            (([] : List DistinctionKernel.EndorsementEvent).foldl
+              DistinctionKernel.advanceRecord h) = true) hereU0 ∧
+        DistinctionKernel.Warrant [()]
+          (fun _ m => (m.verified, m.executor, m.pinnedTip))
+          (fun m => DistinctionKernel.mandateValid 7 20 m = true) ⟨1, 7, 20, true⟩) ∧
+       (NoOutside.certNegC ⟨Represented.genesis, [[[0, 1]], [[0, 1]]]⟩ 0 1 = true ∧
+        Represented.sepB [0] 0 1 = true)) ∧
+      ((DistinctionKernel.runCosmos id DistinctionKernel.evTwoMarks).wrongs = 1 ∧
+        (DistinctionKernel.runCosmos id DistinctionKernel.evTwoMarks).state.features.length = 1 ∧
+        obstructions (Terms.byNeed id) [false, true]
+          (DistinctionKernel.runCosmos id DistinctionKernel.evTwoMarks).state = 0 ∧
+        obstructions (Terms.byNeed id) [false, true] bare = 2)) ∧
+    ((∀ a b : RsabreakTower.GI,
+        Aleph001.giToSnGauss (RsabreakTower.GI.mul a b) =
+          SN.SnComplex.gMul (Aleph001.giToSnGauss a) (Aleph001.giToSnGauss b)) ∧
+      (∀ M q r : Nat, 0 < M → r < M →
+        Aleph001.giToSnGauss (RsabreakTower.chiOverlapNum M (q * M + r)) =
+          Aleph001.giToSnGauss (RsabreakTower.gNum M q r)) ∧
+      ((∀ g b : Int, b = 3 * g →
+          RsabreakTower.goodOut g b = 2 * (g + b) ∧ RsabreakTower.badOut g b = 0) ∧
+        ((RsabreakTower.bipartiteCountK5 = 376 ∧ 1024 - RsabreakTower.bipartiteCountK5 = 648) ∧
+         (35 : Nat) ≠ 39 ∧
+         Collision RsabreakTower.bitLen RsabreakTower.smallerFactor 35 39 ∧
+         Collision RsabreakTower.torusSyndrome RsabreakTower.torusLoops 0 5 ∧
+         ¬ ∃ decode : (Bool × Bool × Bool × Bool) → Bool × Bool,
+            ∀ e, decode (RsabreakTower.torusSyndrome e) = RsabreakTower.torusLoops e)) ∧
+      ((∀ y : Int, RsabreakTower.p2_378 y % 4 = if y % 2 = 0 then 1 else 0) ∧
+        (∀ y1 y2 : Int,
+          RsabreakTower.trunc2_378 y1 y2 % 4 =
+            (RsabreakTower.p2_378 y1 * RsabreakTower.p2_378 y2) % 4)) ∧
+      (∀ (T : RsabreakTower.DiscreteIspTower) (b k : Nat) (u : T.K (b + k)),
+        RsabreakTower.sumSigns k (fun s => T.normSq b (T.Vs b k s u)) ≤
+          2 ^ k * T.normSq (b + k) u)) ∧
+    ((CosmosAssemblyGate.operationalGate true).owe05 = .openObligation ∧
+      CosmosAssemblyGate.cosmosAssemblyStarLinks.all CosmosAssemblyGate.wellFormedLink = true ∧
+      (∀ p : CosmosAssemblyGate.DdcPacket,
+        (CosmosAssemblyGate.evaluateDdcPacket p).authority = .none) ∧
+      (CosmosAssemblyGate.evaluateDdcPacket ⟨.F2, [.E, .I, .M, .T], false⟩).route = .acceptedF2 ∧
+      (CosmosAssemblyGate.evaluateDdcPacket ⟨.F2, [.E, .C, .T], false⟩).route =
+        .refusedInactiveLetter ∧
+      (∀ b1 b2 b3 : Bool, (CosmosAssemblyGate.evaluateLayer8 b1 b2 b3).tokenMinted = false) ∧
+      ((CosmosAssemblyGate.evaluateLayer8 true true true).decision = .routeRefused ∧
+        (CosmosAssemblyGate.evaluateLayer8 true true true).refusal =
+          .externalGrantVerifierUnavailable) ∧
+      (let D : Bool → Bool → Unit := fun _ _ => ()
+       let Z : Unit → Prop := fun _ => True
+       CosmosAssemblyGate.Sameness D Z false true ∧ (false : Bool) ≠ true ∧
+         CosmosAssemblyGate.Nothingness D Z (fun _ => True)) ∧
+      (CosmosAssemblyGate.cosmosAssemblyLiveSummary.collisionDetected = true ∧
+        CosmosAssemblyGate.cosmosAssemblyLiveSummary.threeWindowIncompatible = true ∧
+        CosmosAssemblyGate.cosmosAssemblyLiveSummary.lggrDefect = -1 ∧
+        CosmosAssemblyGate.cosmosAssemblyLiveSummary.f2Accepted = true ∧
+        CosmosAssemblyGate.cosmosAssemblyLiveSummary.cRefused = true ∧
+        CosmosAssemblyGate.cosmosAssemblyLiveSummary.layer8NoGrant = .routeClosedResidual ∧
+        CosmosAssemblyGate.cosmosAssemblyLiveSummary.layer8Grant = .routeRefused ∧
+        CosmosAssemblyGate.cosmosAssemblyLiveSummary.owe05 = .openObligation ∧
+        CosmosAssemblyGate.cosmosAssemblyLiveSummary.openWdpObligations = 5)) ∧
+    (((∀ {n k : Nat} {P A M : Type} [DecidableEq P] [DecidableEq A] [DecidableEq M]
+          (inst : OmegaCodex.PricedObservation.Instance n k P A M),
+          OmegaCodex.PricedObservation.adaptiveOpt inst ≤
+            OmegaCodex.PricedObservation.fixedOpt inst) ∧
+        (OmegaCodex.PricedObservation.adaptiveOpt OmegaCodex.PricedObservation.Witness.fourState = .fin 4 ∧
+          OmegaCodex.PricedObservation.fixedOpt OmegaCodex.PricedObservation.Witness.fourState = .fin 7 ∧
+          (4 : Nat) < 7) ∧
+        OmegaCodex.PricedObservation.fixedOpt OmegaCodex.PricedObservation.Witness.fano = .fin 3 ∧
+        (OmegaCodex.PricedObservation.fixedOpt OmegaCodex.PricedObservation.Witness.submittedInfeasible = .inf ∧
+          OmegaCodex.PricedObservation.adaptiveOpt OmegaCodex.PricedObservation.Witness.submittedInfeasible = .inf)) ∧
+      ((¬ ∃ S : OmegaCodex.PricedObservation.Suite 3,
+          OmegaCodex.PricedObservation.Sufficient OmegaCodex.PricedObservation.Witness.submittedInfeasible S) ∧
+        (¬ ∃ σ : Nat → OmegaCodex.PricedObservation.Tree 3 Nat,
+          OmegaCodex.PricedObservation.ReportFirstCorrect OmegaCodex.PricedObservation.Witness.submittedInfeasible σ) ∧
+        (¬ ∃ d : Nat → Nat, ∀ z : Fin 8,
+          d (OmegaCodex.PricedObservation.Witness.submittedInfeasible.report z) =
+            OmegaCodex.PricedObservation.Witness.submittedInfeasible.question z))) := by
+  refine ⟨unified_cosmos_six_stratum_bundle need pool cover es S hRep hRet hDist hRen, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩
+  · exact ⟨CosmosLadder.dif_irrefl, cosmos_carrier_underspecified_is_collision,
+      CosmosLadder.escalation_closed, CosmosLadder.weakest_injured, CosmosLadder.strong_uninjured⟩
+  · exact ⟨receipt_climb_from_empty_pool, ofPool_never_refuses need pool cover⟩
+  · exact ⟨rendezvous_123_exact_enclosure, spaceship_rendezvous_dilation.2.2.2.2.2.2.2.1,
+      receipt_unified_modes.1, receipt_unified_modes.2⟩
+  · refine ⟨WitnessedDifference.Beginning.ne_forced, CosmosLadder.cosmosLadder_mark_is_oneOcc_hom,
+      DistinctionKernel.A_does_not_imply_Bs, DistinctionKernel.A_does_not_imply_Bc,
+      DistinctionKernel.em_of_uniform_located_realization, ?_,
+      DistinctionKernel.receipt_two_marks_repaired⟩
+    have hm := DistinctionKernel.one_warrant_three_witnesses (fun c => c.1 && c.2) 7
+      .privateReview []
+      [⟨1, 1, ⟨.tom, 7, .privateReview⟩, .keep⟩, ⟨0, 1, ⟨.liv, 7, .privateReview⟩, .keep⟩]
+      (by decide) 7 20 ⟨1, 7, 20, true⟩ (by decide)
+    exact ⟨⟨hm.1.1, hm.2.1.1, hm.2.2.1⟩, hm.2.2.2.2⟩
+  · exact ⟨Aleph001.giToSnGauss_mul, Aleph001.openai_279_lemma32_in_snGauss,
+      ⟨RsabreakTower.openai_279_exact_quarter_amplification,
+       ⟨RsabreakTower.rsb02_five_vertex_bipartite_census, by decide,
+        RsabreakTower.rsb05_bitlen_collision.2.2.2.2,
+        RsabreakTower.rsb06_syndrome_collision.2.2,
+        RsabreakTower.rsb06_syndrome_blocks_loop_decoder⟩⟩,
+      ⟨RsabreakTower.openai_378_lemma51_p2_mod4, RsabreakTower.openai_378_lemma52_trunc2_mod4⟩,
+      RsabreakTower.DiscreteIspTower.sum_normSq_Vs_le⟩
+  · exact ⟨CosmosAssemblyGate.operationalGate_never_closes_owe05 true,
+      CosmosAssemblyGate.cosmosAssemblyStarLinks_wellFormed,
+      CosmosAssemblyGate.ddc_authority_always_none,
+      CosmosAssemblyGate.ddc_assembly_f2_packet_accepted,
+      CosmosAssemblyGate.ddc_assembly_c_packet_refused,
+      CosmosAssemblyGate.layer8_never_mints_token,
+      CosmosAssemblyGate.layer8_supplied_grant_refused_unavailable true true,
+      CosmosAssemblyGate.sameness_does_not_entail_eq,
+      CosmosAssemblyGate.cosmosAssemblyLiveSummary_sound⟩
+  · exact ⟨Aleph001.priced_observation_adaptive_vs_fixed_witness,
+      Aleph001.badPair_blocks_suite_strategy_and_decoder OmegaCodex.PricedObservation.Witness.submitted_badPair⟩
+
+end AlephZero
 
 end AnomalonCosmos.TheLibraryOfBabel.Aleph001
+/-! ## 20. Axiom report (exhaustive, machine-generated: one entry per non-private declaration) -/
+
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.Mark
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.dif
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.dif_irrefl
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.Atom
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.RawStream
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.pairStream
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.Reading
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.observe
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.carrier_underspecified
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.near
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.D
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.D_irrefl
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.g3_not_transitive
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.collision4into3
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.pigeon10into3
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.disagree
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.same_ancestry_zero_disagreement
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.zero_disagreement_with_all_wrong
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.uF1
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.uF2
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.passes
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.veto_deadlock
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.Regime
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.escalation
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.escalation_closed
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.control1_peace
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.control2_peace
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.control3_peace
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.control4_peace
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.injured
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.conflictCost
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.bodyBudget
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.weakest_injured
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.strong_uninjured
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.markPtdRel
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.markPtdRel_bill
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CosmosLadder.cosmosLadder_mark_is_oneOcc_hom
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.cosmos_carrier_underspecified_is_collision
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.Receipt
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.markBytes
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.malformedBytes
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.receive
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.receive_exact
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.refused_frame_none
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.malformed_bytes_refused
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.inscription
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.Ends
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.U0
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.PairLabel
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.SamePair
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.UnorderedOccurrence
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.Ends.ofLabel
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.boolModel
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.TwoPointCarrier
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.floor_has_two_ends
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.decidable_two_ends_supply_floor
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.carrier_pair_has_unique_occurrence
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.inscription_underdetermines_floor
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.Denotes
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.interpreted_pair_seed_has_unique_occurrence
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.literal_does_not_denote_on_bool
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.UniqueFibers
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.Licensed
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.licensed_iff_received_scope_and_unique_fibers
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.licensed_has_unique_occurrence
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.flip_preserves_license
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.acceptsIndexed
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.check_indexed_iff_licensed
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.PtdRel
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.Hom
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.hom_ext
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.idH
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.comp
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.Initial
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.D2
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.S2
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.d2
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.s2
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.loop
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.Irrefl
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.d2_initial
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.initial_unique
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.initial_unique_endo
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.d2_unique_endo
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.d2_map_injective
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.s2_no_hom_to_d2
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.d2_map_not_injective_into_loop
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.qRel
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.quiver_token
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.quiver_irrefl_iff
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.endS
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.endT
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.own_ends_noloop
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.glue
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.IsEnd
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.Supported
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.oneOcc
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.oneOcc_initial
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.oneOcc_iso_d2
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.twoOcc
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.twoOccA
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.twoOccB
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.twoOcc_not_initial
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.Forced
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.beginningBill
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.oneOcc_bill
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.ne_forced
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.beginning_embeds
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.step_oneway
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.step_carries_beginning
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.inducedRel
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.inducedRel_irrefl
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.inducedPtdRel
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.uniqueFibers_twoPointCarrier
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.licensed_induced_initial
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.licensed_induced_iso_oneOcc_and_d2
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.licensed_models_beginning_and_iso_oneOcc
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.acceptsIndexed_models_beginning
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.indexed_unit_relation_and_profile_irrefl_obstruction
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.bytes_underdetermine_occurrence
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.dropping_unique_fibers_collapses_relation
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.PreGenesisOffer
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.preGenesisHistoryX
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.preGenesisHistoryY
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.pregenesis_running_pair
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.DiffKernel
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.kernelOfReport
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.unit_diffKernel_empty
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.licensed_nonempty_diffKernel
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.FiberConstantOn
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.recon
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.ReportImage
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.find?_cons_true
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.find?_cons_false
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.find?_of_mem
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.find?_eq_none_iff'
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.option_get_of_eq_some
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.recon_of_fiberConstant
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.fiberConstant_of_recon
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.listed_history_report_criterion
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.recon_eq_none_iff
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.recon_eq_none_of_off_image
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.off_image_of_recon_eq_none
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.recon_unique
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.listed_factor_exists
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.PreGenesis.listed_receipt_check_examples
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.IsApart
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.no_report_in_empty_expr
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.FirstAdmissionSystem
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.T_report
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.T_retain
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.T_distinct
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.T_renew
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.first_four_terms_force_second_distinct_report
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.HaltsAtMostOne
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.cmDropReportEmpty
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.cm_fa_drop_report_empty
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.cmDropRetainExternal
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.cm_fa_drop_retain_external
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.cmDropDistinctRebind
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.cm_fa_drop_distinct_rebind
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.cmDropRenewOneShot
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.cm_fa_drop_renew_one_shot
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.cmDropReportOnlySingleton
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.cm_fa_drop_report_only_singleton
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.ReportTask
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.Obstruction
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.Eliminable
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.not_eliminable_of_obstruction
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.Stage
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.LawfulLift
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.Resolves
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.ExtensionClass
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.EvolutionStep
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.WitnessTower
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.HasCapacity
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.fin_pigeonhole
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.ch03_alone_no_demand
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.empty_expr_no_lawful_lift_to_unit
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.ch03_counting_obstruction_at_stage
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.ch03MinimalCountingStep
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.FirstAdmission.ch03_counting_forces_minimal_lift
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.Tally
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tZero
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tOne
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tTwo
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tThree
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tally_sep
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tally_inj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tally_ind
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tallyRec
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tallyRec_empty
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tallyRec_extend
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tally_initial
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tally_ne_isApart
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tAdd
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tAdd_empty_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tAdd_extend_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tAdd_empty_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tAdd_extend_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tAdd_assoc
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tAdd_comm
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tAdd_cancel_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tAdd_cancel_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tAdd_eq_empty_iff
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tMul
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tMul_empty_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tMul_extend_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tMul_empty_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tMul_extend_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tMul_comm
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tMul_one_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tMul_one_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tMul_distrib_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tMul_distrib_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tMul_assoc
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tMul_eq_empty_iff
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.TallyLt
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tallyLt_irrefl
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tallyLt_not_lt_empty
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tallyLt_trans
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tallyLt_extend_self
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tallyLt_of_add_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tallyLt_of_lt_extend
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tallyLt_extend_iff
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.RepList
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.MemList
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.Distinct
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.Repertoire
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.Mem
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.repNil
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.repAdmit
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.repListCount
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.repCount
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.repCount_swap
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.repListRemove
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.memList_remove_iff
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.distinct_remove
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.repListCount_remove
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.repListCount_ext
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.repCount_ext
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.rep013
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.cm_repertoire_013_contains_own_count
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.towerAux
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tower
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tower_mem_iff
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.repCount_tower
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.not_mem_tower
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.zero_distinct_from_occurrence_of_zero
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.admit_answers_preceding
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.renewed_demand
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.PointedEndo
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.D_sep
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.D_inj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.D_gen
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.bNat_sufficient
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.cmCycle
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.cm_drop_sep_cycle
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.cmFixedPoint
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.cm_drop_inj_fixedpoint
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.cmExtraCopy
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.cm_drop_gen_extra_copy
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.partialStepFin3
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.cm_missing_extension
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.repTwoTokens
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.reboundMeaning
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.cm_rebinding_meaning
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.collapsedRep
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.cm_erasing_distinctions
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.cm_frozen_snapshot
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.cm_idempotent_addition
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.pigeonhole_fin
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.pigeonhole_lt
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.natToTally
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.natToTally_inj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.ch03_bridge_tower_exact_obstruction
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.sep_and_inj_force_no_fin
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.g1_exact_threshold
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.UnaryGlyph
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.encodeUnary
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.encodeUnary_inj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.encodeUnary_prefix_free
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.bitsToFin
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.bitsToFin_inj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.g3_binary_width_lower_bound
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tallyToNat
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tallyToNat_natToTally
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.natToTally_tallyToNat
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tallyToNat_add
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tallyToNat_mul
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnNat.tally_iso_nat
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.tally_no_neg_one
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.tally_balance_obstructed
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.BalPair
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balEquiv
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balEquiv_refl
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balEquiv_symm
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balEquiv_trans
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.boolBalRel
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.cm_noncancellative_trans_fails
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balEquiv_shift
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balSetoid
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.BalInt
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bMk
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bMk_sound
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balRecord_distinct_same_balance
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bZero
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bOne
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bTwo
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bNegOne
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balAdd_respects
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bAdd
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balNeg_respects
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bNeg
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bAdd_mk
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bNeg_mk
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bAdd_zero_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bAdd_zero_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bAdd_assoc
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bAdd_comm
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bAdd_neg_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bAdd_neg_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bNeg_bNeg
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bNeg_bAdd
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bAdd_cancel_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bAdd_cancel_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balMulPair
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balMulPair_comm
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balMul_respects_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balMul_respects
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bMul
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bMul_mk
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bMul_comm
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bMul_zero_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bMul_zero_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bMul_one_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bMul_one_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bMul_distrib_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bMul_distrib_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bMul_assoc
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bMul_neg_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bMul_neg_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.embedTally
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.embedTally_zero
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.embedTally_one
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.embedTally_add
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.embedTally_mul
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.embedTally_inj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balInt_is_difference
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balInt_solves_all_balances
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.GroupStruct
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.group_cancel_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.group_cancel_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.group_neg_unique
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.group_neg_add_rev
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.group_neg_zero
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.tally_hom_comm
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.tally_hom_comm_neg
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.tally_hom_neg_comm_neg
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balInt_universal_property
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.SignedInt
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.normalizePair
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.normalizePair_add_cancel
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.normalizePair_respects
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balIntToSigned
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.signedToBalInt
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balIntToSigned_signedToBalInt
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.signedToBalInt_normalizePair
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.signedToBalInt_balIntToSigned
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balInt_ne_isApart
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bMul_self_eq_embedTally
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balInt_mul_eq_zero_iff
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bMul_self_eq_zero_iff
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balInt_sq_add_sq_eq_zero_iff
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balInt_no_sqrt_neg_one
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.TallyExtension
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.I_assoc
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.I_inv
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.I_hom
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.I_inj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.I_gen
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.group_generated_by_tally_is_comm
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bInt_sufficient
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.tallyParity
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.tallyParity_add
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.cmIntZ2
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.cm_int_drop_inj_z2
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.fin3Add
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.fin3Neg
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.tallyMod3
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.tallyMod3_add
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.cmIntZ3
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.cm_int_drop_inj_z3
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.cmIntTally
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.cm_int_drop_inv_tally
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.cmIntExtraGen
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.cm_int_drop_gen_extra
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.cmIntShifted
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.cm_int_drop_hom_shifted
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bAddTweaked
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bAddTweaked_nonneg_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.bAddTweaked_zero_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.cmIntNonAssoc
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.cm_int_drop_assoc_loop
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.SignedUnaryGlyph
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.encodePosUnary
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.encodePosUnary_inj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.encodePosUnary_prefix_free
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.encodeSignedUnaryAux
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.encodeSignedUnary
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.encodeSignedUnaryAux_inj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.encodeSignedUnaryAux_prefix_free
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.encodeSignedUnary_inj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.neg_one_not_in_tally_image
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.encodePairUnaryAux
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.encodePairUnary
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.encodePairUnaryAux_prefix_free
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.encodePairUnary_inj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.symmetricRange
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.symmetricRange_inj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balIntToInt
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.intToBalInt
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balIntToInt_intToBalInt
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.intToBalInt_balIntToInt
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balIntToInt_add
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balIntToInt_neg
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balIntToInt_mul
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balIntToInt_embed
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnInt.balInt_iso_int
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.SnGauss
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.snGauss_ext
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.snGauss_ne_isApart
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gZero
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gOne
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gI
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gAdd
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gNeg
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.bSub
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gMul
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gConj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gNorm
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gAdd_assoc
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gAdd_comm
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gAdd_zero_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gAdd_zero_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gAdd_neg_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gAdd_neg_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gMul_comm
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gMul_zero_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gMul_zero_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gMul_one_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gMul_one_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gMul_distrib_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gMul_distrib_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gMul_assoc
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.embedInt
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.embedInt_inj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.embedInt_zero
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.embedInt_one
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.embedInt_add
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.embedInt_mul
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.embedInt_neg
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gI_sq_add_one
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gI_sq_eq_neg_one
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gConj_involutive
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gConj_add
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gConj_mul
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gMul_conj_eq_norm
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gNorm_mul
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.gNorm_eq_zero_iff
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.snGauss_no_zero_divisors
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.snGauss_no_half
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.CommRingStruct
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.snGauss_universal_property
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.IntRingExtension
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.C_hom
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.C_inj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.C_quad
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.C_gen
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.bGauss_sufficient
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.fin5Ring
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.balIntMod5
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.cmGaussZ5
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.cm_gauss_drop_inj_z5
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.dualRing
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.cmGaussDual
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.cm_gauss_drop_quad_dual
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.snGaussRing
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.prodGaussRing
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.cmGaussProd
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.cm_gauss_drop_gen_prod
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.swapZeroOne
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.swapZeroOne_involutive
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.cmGaussSwappedHom
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.cm_gauss_drop_hom_swapped
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.SignedGaussGlyph
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.toGaussGlyph
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.map_toGaussGlyph_prefix_free
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.encodeSignedGauss
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.encodeSignedGauss_inj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.imaginary_unit_not_in_integer_image
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.encodePairGauss
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnComplex.encodePairGauss_inj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.gOne_ne_gZero
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.gTwo_ne_gZero
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.gMul_cancel_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.gMul_ne_zero
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.gConj_eq_zero_iff
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.GaussFracRaw
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qEquiv
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qEquiv_refl
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qEquiv_symm
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qEquiv_trans
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.fin6Equiv
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.cm_zero_divisor_localization_trans_fails
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qSetoid
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.SnGaussRat
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qMk
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qMk_sound
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qRecord_distinct_same_ratio
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qEqBool
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qEqBool_iff
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.snGaussRat_ne_isApart
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.embedGauss
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qZero
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qOne
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qI
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qTwo
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qHalf
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qAdd
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qNeg
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qSub
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qMul
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qInv
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qDiv
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qConj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qNorm
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qAdd_comm
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qAdd_zero_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qAdd_zero_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qAdd_assoc
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qAdd_neg_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qAdd_neg_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qMul_comm
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qMul_assoc
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qMul_one_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qMul_one_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qMul_zero_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qMul_zero_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qMul_distrib_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qMul_distrib_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qOne_ne_qZero
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qMul_inv_right
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qMul_inv_left
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.snGaussRat_no_zero_divisors
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.embedGauss_inj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.embedGauss_zero
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.embedGauss_one
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.embedGauss_add
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.embedGauss_neg
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.embedGauss_mul
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qI_sq_add_one
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.snGaussRat_resolves_half
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.snGaussRat_solves_all_nonzero_div
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qRat_real_den_rep
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qConj_involutive
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qConj_add
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qConj_mul
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qMul_conj_eq_norm
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qNorm_mul
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.qNorm_eq_zero_iff
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.snGaussRatRing
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.snGaussRat_universal_property
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.GaussLocExtension
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.Q_hom
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.Q_inj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.Q_inv
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.Q_gen
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.bGaussRat_sufficient
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.cmQRatGauss
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.cm_qrat_drop_inv_gauss
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.unitRing
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.cmQRatUnit
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.cm_qrat_drop_inj_zero_ring
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.prodGaussRatRing
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.cmQRatProd
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.cm_qrat_drop_gen_prod
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.swapGaussOneNegOne
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.swapGaussOneNegOne_involutive
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.swapGaussOneNegOne_ne_zero
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.cmQRatSwappedHom
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.cm_qrat_drop_hom_swapped
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.gNorm_toInt_pos
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.gaussRatCanonTuple
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.gaussRatCanonTuple_respects
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.gaussRatToCanon
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.canonToGaussRat
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.canonToGaussRat_gaussRatToCanon
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.gaussRatToCanon_inj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.SignedGaussRatGlyph
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.toGaussRatGlyph
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.map_toGaussRatGlyph_prefix_free
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.encodeSignedGaussRat
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.encodeSignedGaussRat_inj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.half_not_in_gaussian_integer_image
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.encodePairGaussRat
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.encodePairGaussRat_inj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.nat_no_sqrt_two
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.snGaussRat_no_sqrt_two
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.heronStep
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnGaussRat.heron_step_residual
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.lawfulLift_sectionLaw
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.lawfulLift_embed_inj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.lawfulLift_retract_off_image_none
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.lawfulLift_preservesPrior
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.capacity_lower_bound_of_resolves
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.no_zeroCost_lift_unit_to_bool
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.oracle_sum_cheat_blocked_by_zeroCost_surj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.rule1_elimination_nonvacuous
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.repCompat_blocks_obstruction_resolution
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.eliminate_not_minimalLift
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.minimalLift_rules_out_zero_cost
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.minimalLift_cost_unique
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.uncertified_unit_to_fin4_lawfulLift
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.CertifiedStage
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.certifiedStage_hasCapacity
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.certified_unit_to_fin4_rejected_under_id_cap
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.certified_fin4_resolves_at_cap4
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.retract_forget_divergence_witness
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.ForgetEmbedCompat
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.forget_embed_and_zeroCost_forces_repCompat
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.forget_embed_and_zeroCost_blocks_obstruction_resolution
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.image_restricted_forget_embed_allows_rule1_split
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.resolves_not_implies_eliminable_empty
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.SigmaRepImage
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.witness_carrying_image_has_decoder
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.len_replicate
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.zero_fresh_glyph_unary_word_control
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.off_image_withdrawal_underdetermined
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.pow2
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.pow2_ge_succ
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.pow2_pos
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.pow2_mono
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.pow2_ge_double
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.tower_strict
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.pow2_gap'
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.pow2_gap
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.UofS
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.GlmMove
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.glmCost
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.eliminate_floor
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.eliminate_loses_patterns
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.eliminate_shrinks_backlog
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.U_step_up
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.lift_grows_debt
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.cost0_cannot_win
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.SubsetSchedule
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.subset_cap_counterexample_three_way
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.frugal
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.U
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.U_ground_one
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.S_one_forced
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.S_two_forced
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.S_three_range
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.S_ge_one
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.S_ge_id
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.U_min_frugal
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.U_grows
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.frugal_delta
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.greedyS
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.greedy
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.greedy_delta
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.maxLen
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.maxLen_ge
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.extendFinList
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.glm_diagonal
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.unbounded_list_violates_hasCapacity_id
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.glyphTally
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.sumAddedGlyphs
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.glyphTally_eq_init_plus_sum
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.greedyTieRepA
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.greedyTieRepB
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.lookahead_beats_greedy_tie
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.fin3_maximal_injective_stabilizes
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.cantor_no_surjection
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.cantor_demand_driver_step
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.cosmos_g39_tuples_disagree
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.mssn_reading_symmetry_off_line_zeros
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnTowerData.mssn_reading_nonunique_factorization_2_3
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.CarrierBoundary.irrefl_witness_ne
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.CarrierBoundary.no_witness_on_subsingleton
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.CarrierBoundary.D2
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.CarrierBoundary.oriented_rigid
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.CarrierBoundary.S2
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.CarrierBoundary.swap_is_S2_automorphism
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.CarrierBoundary.swapInvariant_classifier_cannot_separate
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.ReportBoundary.FiberConstant
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.ReportBoundary.reportSetoid
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.ReportBoundary.ReportQuotient
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.ReportBoundary.reportClass
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.ReportBoundary.shadow_collision_blocks_total_decoder
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.ReportBoundary.shadow_factorization_implies_fiber_invariance
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.ReportBoundary.shadow_quotient_descent_iff_fiber_invariance
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.ReportBoundary.shadow_coarsening_cannot_repair_collision
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.ReportBoundary.shadow_augmentation_must_separate_collision
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.ReportBoundary.shadow_derived_augmentation_cannot_repair_collision
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.AuthorityEffect
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.SLevel
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.SLevel.declaredMass
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.LicensedLift
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.licensed_lift_forces_next_level
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.licensed_lift_consumes_budget
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.licensed_lift_not_silent_on_declared_structure
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.RawSeed
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.TypedPacket
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.Fidelity
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.PacketizationContract
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.packetization_contract_preserves_fidelity
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.packetization_contract_no_authority
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.PromptWorld
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.packetShape
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.semanticTruth
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.packet_shape_forgets_semantic_truth
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.TowerProfile
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.TowerProfile.coord
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.deltaTwoTower
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.deltaTower
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.positiveDeltaTower
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.delta_tower_first_coordinate
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.positive_delta_tower_first_coordinate
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.positive_delta_tower_has_positive_step
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.positive_delta_tower_family_injective_first_coordinate
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.distinct_positive_delta_towers_have_distinct_first_coordinates
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.positive_delta_tower_index_one_is_delta_two
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.positive_delta_tower_packet_game_index_iff_first_coordinate_two
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.delta_tower_first_coordinate_injective
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.distinct_delta_towers_have_distinct_first_coordinates
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.delta_tower_is_delta_two_iff_first_coordinate_two
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.tower_step_law
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.positive_delta_tower_step_law
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.delta_two_tower_step
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.positive_delta_step_strict
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.positive_delta_no_terminal_coordinate
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.same_base_first_coordinate_equal_forces_delta_equal
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.TowerZetaFamily
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.evidenceOnlyZetaFamily
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.evidence_only_zeta_family_no_authority
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.deltaTowerZetaFamily
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.delta_tower_zeta_family_no_authority
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.every_delta_has_evidence_only_zeta_family
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.every_positive_delta_tower_has_evidence_only_zeta_family
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.delta_tower_zeta_family_carrier_first_coordinate
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.distinct_delta_zeta_family_carriers_have_distinct_first_coordinates
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.delta_tower_zeta_family_delta_two_iff_first_coordinate_two
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.PositiveTowerFamilyBridge
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.PositiveTowerFamilyBridge.tower
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.PositiveTowerFamilyBridge.zetaFamily
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.positive_tower_family_bridge_first_coordinate
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.positive_tower_family_bridge_zeta_no_authority
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.positive_tower_family_bridge_distinct_indices_have_distinct_first_coordinates
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.positive_tower_family_bridge_same_first_coordinate_forces_same_index
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.positive_tower_family_bridge_delta_two_iff_index_one
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.positive_tower_family_bridge_same_index_has_same_first_coordinate
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.positive_tower_family_bridge_index_collision_blocks_target_decode
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.PositiveTowerFiniteZetaBridge
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.PositiveTowerFiniteZetaBridge.tower
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.PositiveTowerFiniteZetaBridge.zetaFamily
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.PositiveTowerFiniteZetaBridge.packet
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.positive_tower_finite_zeta_bridge_first_coordinate
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.positive_tower_finite_zeta_bridge_zeta_no_authority
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.positive_tower_finite_zeta_bridge_packet_eq
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.positive_tower_finite_zeta_bridge_decode_implies_packet_invariant
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.positive_tower_finite_zeta_bridge_collision_blocks_target_decode
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.TowerFamilyBridge
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.TowerFamilyBridge.tower
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.TowerFamilyBridge.zetaFamily
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.tower_family_bridge_first_coordinate
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.tower_family_bridge_zeta_no_authority
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.tower_family_bridge_distinct_deltas_have_distinct_first_coordinates
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.tower_family_bridge_same_first_coordinate_forces_same_delta
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.tower_family_bridge_delta_two_iff_first_coordinate_two
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.tower_family_bridge_same_delta_has_same_first_coordinate
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.tower_family_bridge_delta_shadow_collision_blocks_target_decode
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.tower_family_bridge_augmented_decode_implies_pair_invariant
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.tower_family_bridge_augmented_collision_blocks_target_decode
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.ContinuumSourceClaim
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.ContinuumSourceAdmissible
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.rhSourceClaimWithoutBridge
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.rh_source_claim_alone_not_admissible
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.continuum_source_admissible_requires_bridge_packet
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.continuum_source_admissible_requires_certified_terminal
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.ContinuumZetaWorld
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.finiteZetaShadow
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.namesRhContinuumSource
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.finite_zeta_shadow_forgets_continuum_source
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.TowerDeltaWorld
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.finiteTowerZetaShape
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.isDeltaTwoOutcome
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.finite_zeta_shadow_forgets_delta_two_status
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.RhNamedTowerWorld
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.namesRhSourceForTower
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.rhNamedTowerIsDeltaTwo
+#print axioms AnomalonCosmos.TheLibraryOfBabel.SN.SnPacketGame.rh_source_name_forgets_delta_two_status
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.toAlephTally
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.ofAlephTally
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.ofAlephTally_toAlephTally
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.toAlephTally_ofAlephTally
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.obstruction_iff_collision
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.intRat
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.intRat_ne_zero
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.heron_non_contraction_half
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.heron_non_contraction_one_tenth_nat
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.OpenFrontierId
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.OpenFrontierEntry
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.ana001OpenFrontier
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.ana001_open_frontier_none_claimed_settled
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.giToSnGauss
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.snGaussToGI
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.snGaussToGI_giToSnGauss
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.giToSnGauss_snGaussToGI
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.giToSnGauss_zero
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.giToSnGauss_one
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.giToSnGauss_add
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.giToSnGauss_mul
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.giToSnGauss_conj
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.openai_279_lemma32_in_snGauss
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.rsb_zero_sum_free_vs_snGauss_cancel
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.unresolved_iff_aleph_collision
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.sufficient_suite_resolves_all_collisions
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.badPair_blocks_suite_strategy_and_decoder
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.priced_observation_adaptive_vs_fixed_witness
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.poolLive_resolved_le_pool
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.learn_ofPool_idxInv
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.drill_ofPool_ledger_le_pool
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CochainGluing.src
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CochainGluing.tgt
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CochainGluing.C0
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CochainGluing.C1
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CochainGluing.d0
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CochainGluing.d1
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CochainGluing.IsExact
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CochainGluing.d1_comp_d0_zero
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CochainGluing.d1_zero_iff_exact
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CochainGluing.twistedOneCochain
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CochainGluing.nonExactCocycle_h1_nonzero
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CochainGluing.edgeMatches
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CochainGluing.LocallyGreen
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CochainGluing.GloballyGreen
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CochainGluing.twistCycle
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CochainGluing.twistCycle_locally_green_globally_red
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CochainGluing.AuthorityEffect
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CochainGluing.GluingReceipt
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CochainGluing.certifyGluing
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CochainGluing.certifyGluing_authority_none
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CochainGluing.certifyGluing_globallyGreen_iff_exact
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.CochainGluing.twistedOneCochain_receipt_check
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.PartySheet
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.PartySheet.flip
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.PartySheet.flip_involutive
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.BilateralTerms
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.BilateralTerms.flip
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.bilateral_flip_preserves_collision
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.Stratum
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.CosmosStep
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.checkStep
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.checkCosmosDerivation
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.checkCosmosDerivation_sound
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.cosmos_authority_none
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.unit_ne_bool
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.IndexedOffer
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.indexedX
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.indexedY
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.pregenesis_indexed_is_collision
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.pregenesis_pair_is_collision
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.exactCycleCochain
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.unifiedCosmosTrace
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.unifiedCosmosTrace_checked
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.unified_cosmos_six_stratum_bundle
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.assembly_layer8_agrees_with_alephZero_authority_none
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.assembly_ddc_f2_and_owe05_barrier_summary
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.unified_cosmos_full_bundle
