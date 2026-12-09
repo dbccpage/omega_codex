@@ -772,60 +772,54 @@ fn float_repr(number: &serde_json::Number) -> Result<String, String> {
     if !text.contains(['.', 'e', 'E']) {
         return Ok(text);
     }
-    let value = text
-        .parse::<f64>()
-        .map_err(|_| "magnitude must be finite")?;
-    if !value.is_finite() {
+    format_exact_decimal(&text)
+}
+
+/// Format a finite JSON decimal exactly. The point moves by the exponent; no binary rounding.
+fn format_exact_decimal(token: &str) -> Result<String, String> {
+    if !is_valid_finite_json_number_token(token) {
         return Err("magnitude must be finite".into());
     }
-    let mut buffer = ryu::Buffer::new();
-    let shortest = buffer.format_finite(value);
-    let (mantissa, exponent) = shortest.split_once('e').unwrap_or((shortest, "0"));
-    let exponent: i32 = exponent.parse().map_err(|_| "invalid float exponent")?;
-    let negative = mantissa.starts_with('-');
-    let digits: String = mantissa
-        .trim_start_matches('-')
-        .chars()
-        .filter(|&c| c != '.')
-        .collect();
-    let decimal = mantissa
-        .trim_start_matches('-')
-        .find('.')
-        .unwrap_or(mantissa.trim_start_matches('-').len()) as i32
-        + exponent;
-    let first = digits.bytes().position(|c| c != b'0').unwrap_or(0);
-    let significant = &digits[first..];
-    let scientific_exponent = decimal - first as i32 - 1;
-    let sign = if negative { "-" } else { "" };
-    if value != 0.0 && !(-4..16).contains(&scientific_exponent) {
-        let significant = significant.trim_end_matches('0');
-        let mantissa = if significant.len() == 1 {
-            significant.to_owned()
-        } else {
-            format!("{}.{}", &significant[..1], &significant[1..])
-        };
-        return Ok(format!(
-            "{sign}{mantissa}e{}{exponent:02}",
-            if scientific_exponent < 0 { '-' } else { '+' },
-            exponent = scientific_exponent.abs()
-        ));
-    }
-    let unsigned = if decimal <= 0 {
-        format!("0.{}{}", "0".repeat((-decimal) as usize), digits)
-    } else if decimal as usize >= digits.len() {
-        format!(
-            "{}{}.0",
-            digits,
-            "0".repeat(decimal as usize - digits.len())
-        )
-    } else {
-        format!(
-            "{}.{}",
-            &digits[..decimal as usize],
-            &digits[decimal as usize..]
-        )
+    let negative = token.as_bytes().first() == Some(&b'-');
+    let body = if negative { &token[1..] } else { token };
+    let (coefficient, exponent_text) = match body.find(['e', 'E']) {
+        Some(index) => (&body[..index], &body[index + 1..]),
+        None => (body, "0"),
     };
-    Ok(format!("{sign}{unsigned}"))
+    let exponent: i32 = exponent_text
+        .parse()
+        .map_err(|_| "magnitude must be finite".to_string())?;
+    let (whole, fraction) = match coefficient.split_once('.') {
+        Some((whole, fraction)) => (whole, fraction),
+        None => (coefficient, ""),
+    };
+    let mut digits = String::with_capacity(whole.len() + fraction.len());
+    digits.push_str(whole);
+    digits.push_str(fraction);
+    let mut point = whole.len() as i64 + i64::from(exponent);
+    let first = digits.find(|character: char| character != '0');
+    let Some(first) = first else {
+        return Ok("0.0".into());
+    };
+    point -= first as i64;
+    let significant = digits[first..].trim_end_matches('0');
+    let sign = if negative { "-" } else { "" };
+    if point <= 0 {
+        Ok(format!(
+            "{sign}0.{}{significant}",
+            "0".repeat((-point) as usize)
+        ))
+    } else if point as usize >= significant.len() {
+        let zeros = point as usize - significant.len();
+        Ok(format!("{sign}{significant}{}.0", "0".repeat(zeros)))
+    } else {
+        let index = point as usize;
+        Ok(format!(
+            "{sign}{}.{}",
+            &significant[..index],
+            &significant[index..]
+        ))
+    }
 }
 
 /// Render the Python structured prompt body (UTF-8/LF). Raw compile bytes are
@@ -1148,6 +1142,26 @@ mod tests {
         assert_eq!(
             normalize_hint_magnitude(&non_num).unwrap_err(),
             "magnitude must be a number or null"
+        );
+    }
+
+    #[test]
+    fn float_repr_keeps_exact_decimal_digits() {
+        let eighth: Value = serde_json::from_str("0.125").unwrap();
+        assert_eq!(float_repr(eighth.as_number().unwrap()).unwrap(), "0.125");
+        let longer: Value = serde_json::from_str("0.30000000000000001").unwrap();
+        assert_eq!(
+            float_repr(longer.as_number().unwrap()).unwrap(),
+            "0.30000000000000001"
+        );
+        let huge: Value = serde_json::from_str("1e1000").unwrap();
+        let rendered = float_repr(huge.as_number().unwrap()).unwrap();
+        assert!(rendered.starts_with('1') && rendered.ends_with(".0"));
+        assert_eq!(rendered.chars().filter(|character| *character == '0').count(), 1001);
+        let too_big: Value = serde_json::from_str("1e1001").unwrap();
+        assert_eq!(
+            float_repr(too_big.as_number().unwrap()).unwrap_err(),
+            "magnitude must be finite"
         );
     }
 }

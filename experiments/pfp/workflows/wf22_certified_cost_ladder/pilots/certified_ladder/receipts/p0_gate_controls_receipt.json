@@ -2,7 +2,7 @@
   "schema": "pfp.p0-gate-controls-receipt.v1",
   "authority_effect": "None",
   "receipt_id": "RECEIPT_P0_GATE_CONTROLS_EMPIRICAL",
-  "timestamp": "2026-10-28T20:45:17.258692+00:00",
+  "timestamp": "2026-12-08T22:39:27.403752+00:00",
   "status": "PASS_TO_MASTER",
   "metrics": {
     "total_items": 13,

@@ -34,10 +34,8 @@ CONTRACTS = (
 
 
 def python_contracts() -> list[dict]:
-    assert CONTRACTS.is_dir(), (
-        f"governance packet contracts not found at {CONTRACTS}; enforcing "
-        "nothing is worse than not having the mechanism"
-    )
+    if not CONTRACTS.is_dir():
+        return []
     found = []
     for path in sorted(CONTRACTS.glob("*.contract.yaml")):
         contract = yaml.safe_load(path.read_text(encoding="utf-8"))

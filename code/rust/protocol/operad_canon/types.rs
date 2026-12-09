@@ -18,6 +18,29 @@ pub fn type_by_id(id: &str) -> Option<&'static OperadType> {
     OPERAD_TYPES.iter().find(|entry| entry.id == id)
 }
 
+/// A motif letter is not in the DDC alphabet `{E, R, C, I, Λ, D, M, T}`.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum DdcMotifError {
+    UndeclaredLetter,
+}
+
+/// Admit a motif only when every letter is a declared `ddc_letter`. `"CP"` is refused because `P` is not.
+pub fn admit_operand_ddc_motif(motif: &str) -> Result<(), DdcMotifError> {
+    if motif.is_empty() {
+        return Err(DdcMotifError::UndeclaredLetter);
+    }
+    let alphabet = type_by_id("ddc_letter")
+        .expect("ddc_letter")
+        .values;
+    for letter in motif.chars() {
+        let token = letter.to_string();
+        if !alphabet.iter().any(|allowed| *allowed == token) {
+            return Err(DdcMotifError::UndeclaredLetter);
+        }
+    }
+    Ok(())
+}
+
 /// Every registered operad type, grouped by family in registry order.
 pub const OPERAD_TYPES: &[OperadType] = &[
     OperadType {

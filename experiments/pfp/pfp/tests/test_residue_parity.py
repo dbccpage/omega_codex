@@ -31,9 +31,12 @@ from pfp.domain.calculus_receipt import RowOutcome
 from pfp.domain.row_rederivation import rederive_statement
 
 VECTORS_PATH = (
-    Path(__file__).resolve().parents[2]
-    / "governance"
+    Path(__file__).resolve().parents[4]
+    / "code"
+    / "rust"
+    / "core"
     / "contracts"
+    / "corpus"
     / "pinned"
     / "modular_residue_vectors.json"
 )
@@ -48,7 +51,7 @@ def _label(case: dict) -> str:
 
 
 def test_the_vectors_file_is_the_one_this_estate_pins() -> None:
-    assert _BODY["schema"] == "core.modular_residue_vectors.v1"
+    assert _BODY["schema"] == "omega.modular_residue_vectors.v1"
     assert _BODY["authority_effect"] == "None"
 
 

@@ -12,7 +12,7 @@ from budget_gate import (
 
 
 def write_skill(root: Path, name: str, lines: int) -> None:
-    skill_dir = root / ".agents" / "skills" / name
+    skill_dir = root / "operads" / "skills" / name
     skill_dir.mkdir(parents=True)
     skill_dir.joinpath("SKILL.md").write_text("\n".join(["line"] * lines), encoding="utf-8")
 

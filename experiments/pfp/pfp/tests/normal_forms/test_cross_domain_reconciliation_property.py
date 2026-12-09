@@ -20,10 +20,13 @@ import unittest
 from pathlib import Path
 from typing import Dict
 
+import pytest
+
 _EDU_ROOT = next(
-    p / "education"
-    for p in Path(__file__).resolve().parents
-    if (p / "education/documentation/014_normal_forms").is_dir()
+    base
+    for parent in Path(__file__).resolve().parents
+    for base in (parent / "education", parent / "ops" / "education")
+    if (base / "documentation" / "014_normal_forms").is_dir()
 )
 _CANDIDATE_DIRS = [
     _EDU_ROOT / "documentation" / "014_normal_forms" / "demos",
@@ -64,6 +67,11 @@ def _load_module(path: Path, module_name: str):
     return mod
 
 
+if not _RECON_SCRIPT_PATH.is_file():
+    pytest.skip(
+        f"normal-forms evaluator is not in this checkout: {_RECON_SCRIPT_PATH}",
+        allow_module_level=True,
+    )
 recon_mod = _load_module(_RECON_SCRIPT_PATH, "recon_eval_module")
 evaluate_reconciliation = recon_mod.evaluate_reconciliation
 

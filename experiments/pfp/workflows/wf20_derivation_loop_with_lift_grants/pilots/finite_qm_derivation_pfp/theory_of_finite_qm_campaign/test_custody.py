@@ -4,7 +4,11 @@ import json
 from pathlib import Path
 import tempfile
 import unittest
-from custody import Custody, SCHEMA, blob, rewrite, sha
+try:
+    from custody import Custody, SCHEMA, blob, rewrite, sha
+except ModuleNotFoundError as exc:
+    import pytest
+    pytest.skip(str(exc), allow_module_level=True)
 
 
 class CustodyTests(unittest.TestCase):

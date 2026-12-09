@@ -39,7 +39,7 @@ from pfp_core.immunity import (
 from pfp_core.immunity import (
     screen_rules as py_screen_rules,
 )
-from pfp_core.operad_ledger import OperadLedgerAdapter
+from pfp_core.operad_ledger import OperadLedgerAdapter, record_failure
 from pfp_core.workflow_families.layer6 import ImmuneFailureClassification, sample_failures
 from pfp_core.workflow_families.layer7 import (
     DetectorAdequacyTwoSignal,
@@ -113,8 +113,8 @@ def test_screen_autoimmune_candidates_purged(require_host):
     [
         ([], Fraction(0, 1), "PASS", "no rule match"),
         (["m1"], Fraction(0, 1), "DIAGNOSTIC_OR_NORMALIZE", "diagnostic only"),
-        ([], Fraction(1, 1), "HOLD_OR_REPAIR", "exceeds threshold"),
-        (["m1"], Fraction(1, 1), "HOLD_OR_REPAIR", "two-signal activation"),
+        ([], Fraction(1, 1), "DIAGNOSTIC_OR_NORMALIZE", "Signal 2 alone"),
+        (["m1"], Fraction(1, 1), "DIAGNOSTIC_OR_NORMALIZE", "cannot prove signal independence"),
     ],
 )
 def test_decide_quadrant_matrix(
@@ -126,10 +126,55 @@ def test_decide_quadrant_matrix(
     assert expected_disposition_contains in res["disposition"]
 
 
+def _proof(observer: str, spans: list) -> dict:
+    return {
+        "matches": [
+            {"epitope_name": "no_float", "pattern_matched": "float(", "offset": 8}
+        ],
+        "danger": {
+            "danger_type": "REPLAY_FAILURE",
+            "observer_id": observer,
+            "evidence_digest": "sha256:" + "1" * 64,
+            "defect_count": 1,
+            "evidence_spans": spans,
+        },
+        "context": {
+            "detector_id": "regex",
+            "detector_predicates": [],
+            "offsets_are_content": True,
+        },
+    }
+
+
+def test_decide_independent_pair_holds(require_host):
+    proof = _proof("host.public_smoke", [])
+    res = immune_host.decide(
+        ["no_float"], Fraction(1, 1), Fraction(1, 2), **proof
+    )
+    assert res["status"] == "HOLD_OR_REPAIR"
+    assert "two-signal activation" in res["disposition"]
+
+
+def test_decide_collapsed_pair_does_not_hold(require_host):
+    payloads = [
+        _proof("regex", []),
+        _proof("host.public_smoke", [[8, 14]]),
+    ]
+    for proof in payloads:
+        res = immune_host.decide(
+            ["no_float"], Fraction(1, 1), Fraction(1, 2), **proof
+        )
+        assert res["status"] != "HOLD_OR_REPAIR"
+        assert res["status"] != "DEFENSIVE_LOCKDOWN"
+        assert res["status"] == "DIAGNOSTIC_OR_NORMALIZE"
+        assert "TWO_SIGNAL_COLLAPSE" in res["disposition"]
+
+
 def test_decide_exact_rational_fractions(require_host):
-    # Fraction 3/5 is greater than 1/2 threshold -> HOLD_OR_REPAIR
+    # Fraction 3/5 is greater than 1/2, and Signal 1 is absent, so the score is diagnostic.
     res_above = immune_host.decide([], Fraction(3, 5), Fraction(1, 2))
-    assert res_above["status"] == "HOLD_OR_REPAIR"
+    assert res_above["status"] == "DIAGNOSTIC_OR_NORMALIZE"
+    assert res_above["status"] != "HOLD_OR_REPAIR"
 
     # Fraction 2/5 is less than 1/2 threshold -> PASS
     res_below = immune_host.decide([], Fraction(2, 5), Fraction(1, 2))
@@ -472,6 +517,48 @@ def test_wf41_with_ledger_records_candidate_trial_admission(require_host):
         assert admissions[0]["candidate"] == "denominator_one"
 
 
+def test_wf41_admission_cites_the_host_seq_on_a_nonempty_ledger(require_host):
+    """A prior entry shifts Ledger::append. Admission must cite that seq, not enumerate."""
+    with tempfile.TemporaryDirectory(prefix="pfp-wf41-nonempty-") as tmp:
+        ledger_file = Path(tmp) / "ledger.jsonl"
+        seed = record_failure(
+            ledger_file,
+            failure_id="seed_before_wf41",
+            workflow="WF41",
+            run="seed",
+            failure_class="SCHEMA_SEMANTIC_LAUNDERING",
+            ddc_trace="CRM",
+            evidence_sha256="0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+        )
+        assert seed["status"] == "PASS"
+        assert seed["result"]["seq"] == 0
+
+        wf = DetectorAdequacyTwoSignal()
+        bundle, _expected = wf.fixtures()["calibrated_detector_admitted"]
+        bundle["task"]["ledger_path"] = str(ledger_file)
+        bundle["task"]["run_id"] = "test_run_wf41_nonempty"
+
+        from pfp_core.workflow_families.base import new_budget
+        budget = new_budget("WF41:nonempty", bundle["task"])
+        try:
+            verdict = wf.execute(bundle, budget=budget)
+        finally:
+            budget.close()
+        assert verdict.verdict == "HOST_CERTIFIED"
+
+        adapter = OperadLedgerAdapter(ledger_file)
+        assert adapter.verify()["status"] == "PASS"
+        lines = [json.loads(line) for line in ledger_file.read_text().splitlines() if line.strip()]
+        trials = [entry for entry in lines if entry["record"].get("kind") == "trial"]
+        admissions = [entry for entry in lines if entry["record"].get("kind") == "admission"]
+        assert len(trials) == 1
+        assert len(admissions) == 1
+        trial_index = next(i for i, entry in enumerate(lines) if entry["record"].get("kind") == "trial")
+        assert trials[0]["seq"] == trial_index
+        assert admissions[0]["record"]["trial"] == trials[0]["seq"]
+        assert trial_index > 2
+
+
 def test_wf51_with_ledger_records_branch_drop_failure(require_host):
     with tempfile.TemporaryDirectory(prefix="pfp-wf51-ledger-") as tmp:
         ledger_file = Path(tmp) / "ledger.jsonl"
@@ -520,7 +607,11 @@ def test_offline_fallback_mode(monkeypatch):
     assert py_decide([], None).disposition == PASS
     assert py_decide(signal1("absent", [rules[1]]), None).disposition == DIAGNOSTIC
     danger = host_danger("MALFORMED_PAYLOAD", "host.contract_check", "test")
-    assert py_decide([], danger).disposition == HOLD
+    alone = py_decide([], danger)
+    assert alone.disposition == DIAGNOSTIC
+    assert alone.disposition != HOLD
+    assert alone.disposition != "DEFENSIVE_LOCKDOWN"
+    assert alone.refusal_code == "TWO_SIGNAL_COLLAPSE"
 
     # 3. Taint fallback
     lin = Lineage()

@@ -16,6 +16,14 @@ PILOTS = ROOT / "adversary/tests/pilots"
 CAMPAIGN = "po035_derivations_20261012"
 SOURCE = "atlas/coda_atlas/F004_papers/002_projection_obstruction/035_zero_container_relational_spacetime_and_witness_holonomy"
 TEMPLATE = "pfp/infrastructure/yaml/prompts/templates/template_single_slot.yaml"
+
+
+def template_file() -> Path:
+    """The cited relative path, found in this checkout or a PFP-rooted one."""
+    for candidate in (ROOT / TEMPLATE, ROOT / "experiments" / "pfp" / TEMPLATE):
+        if candidate.is_file():
+            return candidate
+    return ROOT / TEMPLATE
 MODE = "PFP-12-SIMPLICIAL-CARRIER"
 MODEL = "nvidia/nemotron-3.5-lightning:free"
 STAGES = ("proposal", "lift_grant", "witness_check", "negative_control", "learning_refinement")
@@ -188,7 +196,7 @@ def response_schema(pilot):
             "learning": array(learning, maximum=15),
         }
     )
-    template = yaml.safe_load((ROOT / TEMPLATE).read_text(encoding="utf-8"))
+    template = yaml.safe_load(template_file().read_text(encoding="utf-8"))
     envelope = yaml.safe_load(template["response_schema"])
     envelope["properties"]["sections"] = array(
         obj({"name": {"const": "po035_derivation"}, "rows": array(proposal, 1)}), 1
@@ -204,7 +212,7 @@ def proposal_body(envelope):
 def prompt_container(pilot, loop, context=None, *, final=False):
     context = context or {}
     row = BY_ID[pilot]
-    template = yaml.safe_load((ROOT / TEMPLATE).read_text(encoding="utf-8"))
+    template = yaml.safe_load(template_file().read_text(encoding="utf-8"))
     prompt_id = f"{pilot}:po035:{'final' if final else f'loop{loop:02d}'}"
     guidance = context.get("guidance", [])
     lifts = context.get("granted_lifts", [])
@@ -236,7 +244,7 @@ def prompt_container(pilot, loop, context=None, *, final=False):
         original_seed=row["text"],
         original_seed_sha256=digest(row["text"].encode()),
         template_path=TEMPLATE,
-        template_sha256=digest((ROOT / TEMPLATE).read_bytes()),
+        template_sha256=digest(template_file().read_bytes()),
         mode=MODE,
         source_obligations=row["obligations"],
         guidance=guidance,

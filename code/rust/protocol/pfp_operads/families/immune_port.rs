@@ -390,12 +390,13 @@ pub fn decide(matches: &[Match], danger: Option<&Danger>, observers: &[&str]) ->
             decided(Disposition::Pass, Some("UNWITNESSED_DANGER_SIGNAL"))
         };
     }
-    let code = if matched {
-        collapse(matches, danger)
-    } else {
-        None
-    };
-    decided(Disposition::Hold, code)
+    if !matched {
+        return decided(Disposition::Diagnostic, Some("TWO_SIGNAL_COLLAPSE"));
+    }
+    match collapse(matches, danger) {
+        Some(code) => decided(Disposition::Diagnostic, Some(code)),
+        None => decided(Disposition::Hold, None),
+    }
 }
 
 /// One occurrence of a failure and the four keys that correlate it with others: the model, the

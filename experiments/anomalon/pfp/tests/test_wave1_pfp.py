@@ -49,10 +49,7 @@ EXPECTED_OWNED_PFP_PATHS: tuple[str, ...] = (
     "experiments/pfp/workflows",
     "experiments/pfp/experiments",
     "experiments/pfp/lean4",
-    "experiments/pfp/governance",
     "experiments/pfp/dag",
-    "experiments/pfp/atlas",
-    "experiments/pfp/plans",
     "experiments/pfp/tests",
     "experiments/pfp/pfp_data",
     "experiments/pfp/docs/01_REVIEW_NOTES_PFP_AND_WORKFLOWS.md",
@@ -157,10 +154,10 @@ def test_decomposition_manifest_schema_exact_paths_and_disk_counts() -> None:
             ) == (5, 2, 2, 7)
 
     expected_woland = [
-        "experiments/woland/07_PFP_CODEX_STRATEGIES_WORKFLOWS_EIS_PCIV.md",
-        "experiments/woland/08_ANOMALON_PFP_AND_CROSS_REPO_EVOLUTION.md",
-        "experiments/woland/design/01_MODERN_SYMBOL_GAME_PFP.md",
-        "experiments/woland/design/P1_MODERN_SYMBOL_GAME_PFP.md",
+        "experiments/anomalon/woland/07_PFP_CODEX_STRATEGIES_WORKFLOWS_EIS_PCIV.md",
+        "experiments/anomalon/woland/08_ANOMALON_PFP_AND_CROSS_REPO_EVOLUTION.md",
+        "experiments/anomalon/woland/design/01_MODERN_SYMBOL_GAME_PFP.md",
+        "experiments/anomalon/woland/design/P1_MODERN_SYMBOL_GAME_PFP.md",
     ]
     assert [e["path"] for e in manifest["owned_woland_paths"]] == expected_woland
     for entry in manifest["owned_woland_paths"]:
@@ -177,10 +174,10 @@ def test_decomposition_manifest_schema_exact_paths_and_disk_counts() -> None:
         assert _count_regular_files(entry["path"]) == entry["file_count"]
 
     expected_world_c = [
-        "code/rust/anomalon/crates_rs/omega_symbol_game_runtime",
-        "code/rust/anomalon/crates_rs/omega_symbol_game",
-        "code/rust/anomalon/crates_rs/omega_context_verify",
-        "code/rust/anomalon/crates_rs/omega_replay",
+        "code/rust/anomalon/omega_engine/crates_rs/omega_symbol_game_runtime",
+        "code/rust/anomalon/omega_engine/crates_rs/omega_symbol_game",
+        "code/rust/anomalon/omega_engine/crates_rs/omega_context_verify",
+        "code/rust/anomalon/omega_engine/crates_rs/omega_replay",
     ]
     assert [e["path"] for e in manifest["world_c_rust_references"]] == expected_world_c
     for entry in manifest["world_c_rust_references"]:
@@ -425,7 +422,7 @@ def test_rq_pfp_01_to_03_and_negative_controls_retained() -> None:
 
     # RQ-PFP-03 + Mandatory Negative Controls
     committee_txt = (
-        REPO_ROOT / "experiments/pfp/docs/research/2026_11_05_committee_report.md"
+        REPO_ROOT / "experiments/pfp/docs/2026_11_05_committee_report.md"
     ).read_text(encoding="utf-8")
     assert "Defects to fix first" in committee_txt
     assert "WF3" in committee_txt and "WF4/WF5" in committee_txt
@@ -457,7 +454,7 @@ def test_rq_pfp_01_to_03_and_negative_controls_retained() -> None:
     assert not (REPO_ROOT / ".github/workflows/deploy_showcase_v1rc.yml").exists()
     assert not (REPO_ROOT / "experiments/pfp/lean4/PfpKernel.lean").exists()
 
-    modern_pfp_txt = (REPO_ROOT / "experiments/woland/design/01_MODERN_SYMBOL_GAME_PFP.md").read_text(
+    modern_pfp_txt = (REPO_ROOT / "experiments/anomalon/woland/design/01_MODERN_SYMBOL_GAME_PFP.md").read_text(
         encoding="utf-8"
     )
     assert "14.30x" in modern_pfp_txt

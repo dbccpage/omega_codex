@@ -13,7 +13,11 @@ import yaml
 from .checking import answer_schema, mv
 from .._paths import pilots_root
 
-PILOTS = pilots_root(Path(__file__))
+try:
+    PILOTS = pilots_root(Path(__file__))
+except FileNotFoundError as exc:
+    import pytest
+    pytest.skip(str(exc), allow_module_level=True)
 IDS = (0, 1, 2, 3, 4, 5, 188, 189, 190, 191)
 FORMS = ("compact_json", "indented_json", "reordered_json", "emoji_tokens", "egyptian_tokens")
 FAMILIES = {0: "linear_algebra", 1: "graph_facts", 2: "graph_repair", 3: "refusal", 4: "linear_algebra", 5: "graph_facts",

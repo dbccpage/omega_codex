@@ -92,7 +92,11 @@ def test_two_signal_table_and_collapse():
     assert imm.decide(m, None).disposition == imm.DIAGNOSTIC
     danger = imm.host_danger('REPLAY_FAILURE', 'host.public_smoke', 'trace')
     assert imm.decide(m, danger).disposition == imm.HOLD
-    assert imm.decide([], danger).basis.startswith('host predicate refusal')
+    alone = imm.decide([], danger)
+    assert alone.disposition == imm.DIAGNOSTIC
+    assert alone.disposition != imm.HOLD
+    assert alone.disposition != 'DEFENSIVE_LOCKDOWN'
+    assert alone.refusal_code == 'TWO_SIGNAL_COLLAPSE'
     forged = imm.host_danger('REPLAY_FAILURE', 'MODEL', 'model says bad')
     d = imm.decide(m, forged)
     assert (d.disposition, d.refusal_code) == (imm.DIAGNOSTIC, 'TWO_SIGNAL_COLLAPSE')

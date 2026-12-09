@@ -8,7 +8,13 @@ import sys
 import pytest
 
 
-ROOT = next(p for p in Path(__file__).resolve().parents if (p / "pyproject.toml").is_file())
+ROOT = next(
+    p
+    for p in Path(__file__).resolve().parents
+    if (p / "operads" / "canon" / "operad_canon.json").is_file()
+)
+if not (ROOT / "pfp/tests/demo_004").is_dir():
+    pytest.skip("pfp/tests/demo_004 is not in this checkout", allow_module_level=True)
 OWNER = "pfp.tests.demo_004.e_formal_math"
 TASKS = ("c041_lean4_finite_lemma_proofs", "c042_sat_with_drat_certificates")
 GUARD = """

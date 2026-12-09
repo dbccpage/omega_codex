@@ -285,7 +285,11 @@ def test_forged_or_model_danger_signals_do_not_hold():
         d = immunity.decide([], forged)
         assert d.disposition == immunity.PASS and d.refusal_code == 'UNWITNESSED_DANGER_SIGNAL'
     real = immunity.host_danger('REPLAY_FAILURE', 'host.public_smoke', 'trace')
-    assert immunity.decide([], real).disposition == immunity.HOLD
+    real_decision = immunity.decide([], real)
+    assert real_decision.disposition == immunity.DIAGNOSTIC
+    assert real_decision.disposition != immunity.HOLD
+    assert real_decision.disposition != 'DEFENSIVE_LOCKDOWN'
+    assert real_decision.refusal_code == 'TWO_SIGNAL_COLLAPSE'
 
 
 def _sealed(task_id, text):

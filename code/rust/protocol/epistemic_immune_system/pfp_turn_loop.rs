@@ -4,9 +4,10 @@
 //! (`omega_engine_pfp.domain.bounded_contexts.governance.immune`): the MHC
 //! window, the integer Hill quorum, kinetic proofreading, the legacy
 //! two-signal danger gate and the bounded complement cascade. It is not the
-//! OEEIS gate in [`crate::danger_gate`]: a HIGH or CRITICAL Signal 2 alone
-//! still locks down here, and Signal 2 independence is not checked. The
-//! Python behaviour was frozen in
+//! OEEIS gate in [`crate::danger_gate`]. The live path keeps Signal 2 alone
+//! diagnostic: it does not emit `DEFENSIVE_LOCKDOWN`. The frozen Python
+//! behaviour, including that lockdown and the Hill ceiling `1024`, stays
+//! behind the test-only golden replay. The Python behaviour was frozen in
 //! `tests/omega_epistemic_immune_system/fixtures/pfp_immune_turn_loop_golden.json`
 //! before the Python bodies were removed.
 //!
@@ -22,8 +23,22 @@ use serde_json::{json, Map, Value};
 
 /// Code of every input refusal of this module.
 pub const INVALID_INPUT: &str = "IMMUNE_INVALID_INPUT";
-/// Largest Hill coefficient accepted; Python had no bound.
+/// Live Hill domain, the same closed interval as [`crate::allostery::HillParameters`].
+pub const LIVE_HILL_COEFFICIENT_MAX: u64 = 16;
+/// Quarantined ceiling for the frozen golden replay. [`evaluate`] does not read it.
+#[cfg(test)]
 pub const MAX_HILL_COEFFICIENT: u64 = 1024;
+
+#[derive(Clone, Copy)]
+struct LoopPolicy {
+    max_hill: u64,
+    lock_signal2_alone: bool,
+}
+
+const LIVE_POLICY: LoopPolicy = LoopPolicy {
+    max_hill: LIVE_HILL_COEFFICIENT_MAX,
+    lock_signal2_alone: false,
+};
 
 type Answer = Result<Value, String>;
 
@@ -110,7 +125,7 @@ fn decision(
 }
 
 /// The legacy four-way danger gate over a Signal 1 count and an optional Signal 2.
-fn danger_gate(signal1_count: usize, s2: Option<&Signal2>) -> Value {
+fn danger_gate(signal1_count: usize, s2: Option<&Signal2>, policy: LoopPolicy) -> Value {
     let has1 = signal1_count > 0;
     let active2 = s2.filter(|s| s.defect_count > 0);
     match (has1, active2) {
@@ -136,7 +151,10 @@ fn danger_gate(signal1_count: usize, s2: Option<&Signal2>) -> Value {
             ),
         ),
         (false, Some(s)) => {
-            let critical = severe(&s.severity);
+            // Signal 1 is absent, so independence cannot hold. The live policy
+            // therefore stays diagnostic. Only the quarantined golden replay
+            // still locks down on a severe Signal 2.
+            let critical = policy.lock_signal2_alone && severe(&s.severity);
             decision(
                 if critical { "DEFENSIVE_LOCKDOWN" } else { "DIAGNOSTIC_ONLY" },
                 critical,
@@ -186,15 +204,16 @@ struct Hill {
     active_floor: BigRational,
 }
 
-fn hill(obj: &Map<String, Value>) -> Result<Hill, String> {
+fn hill(obj: &Map<String, Value>, policy: LoopPolicy) -> Result<Hill, String> {
     let n = positive(
         obj,
         "hill_coefficient",
         "hill_coefficient n must be integer >= 1",
     )?;
-    if n as u64 > MAX_HILL_COEFFICIENT {
+    if !(1..=policy.max_hill).contains(&(n as u64)) {
         return Err(format!(
-            "hill_coefficient n must be <= {MAX_HILL_COEFFICIENT}"
+            "hill_coefficient n must be in 1..={}",
+            policy.max_hill
         ));
     }
     let kd = positive(obj, "kd", "kd must be integer >= 1")?;
@@ -325,7 +344,7 @@ fn delay(obj: &Map<String, Value>) -> Result<(i64, i64), String> {
     Ok((observed, required))
 }
 
-fn turn(obj: &Map<String, Value>) -> Answer {
+fn turn(obj: &Map<String, Value>, policy: LoopPolicy) -> Answer {
     let phi1 = int(obj, "current_phi1")?;
     let diff = text(obj, "proposed_diff")?;
     let epitopes = get(obj, "signal1_epitopes")?
@@ -341,7 +360,7 @@ fn turn(obj: &Map<String, Value>) -> Answer {
     let s2 = signal2(get(obj, "signal2")?)?;
     let votes = int(obj, "detector_votes")?;
     let (size, stride) = window(object(get(obj, "mhc")?, "mhc")?)?;
-    let quorum = hill(object(get(obj, "allostery")?, "allostery")?)?;
+    let quorum = hill(object(get(obj, "allostery")?, "allostery")?, policy)?;
     let (observed, required) = delay(object(get(obj, "proofreading")?, "proofreading")?)?;
     let effectors = cascade(object(get(obj, "complement")?, "complement")?)?;
 
@@ -363,7 +382,7 @@ fn turn(obj: &Map<String, Value>) -> Answer {
     } else {
         epitopes.len()
     };
-    let danger = danger_gate(effective, s2.as_ref());
+    let danger = danger_gate(effective, s2.as_ref(), policy);
     let quarantined = danger["decision"] == "QUARANTINED";
     let (recruited, exhausted) = if quarantined {
         let receipt = complement(&effectors, epitopes.len() as i64)?;
@@ -390,7 +409,7 @@ fn turn(obj: &Map<String, Value>) -> Answer {
     }))
 }
 
-fn decide(request: &Value) -> Answer {
+fn decide(request: &Value, policy: LoopPolicy) -> Answer {
     let obj = object(request, "request")?;
     match text(obj, "operation")? {
         "danger_gate" => {
@@ -399,10 +418,10 @@ fn decide(request: &Value) -> Answer {
                 return Err("signal1_count must be non-negative".to_owned());
             }
             let s2 = signal2(get(obj, "signal2")?)?;
-            Ok(danger_gate(count as usize, s2.as_ref()))
+            Ok(danger_gate(count as usize, s2.as_ref(), policy))
         }
         "allostery" => {
-            let (state, response) = allostery(&hill(obj)?, int(obj, "theta")?)?;
+            let (state, response) = allostery(&hill(obj, policy)?, int(obj, "theta")?)?;
             Ok(json!({"state": state, "response": canonical(&response)}))
         }
         "complement" => complement(&cascade(obj)?, int(obj, "initial_triggers")?),
@@ -418,17 +437,35 @@ fn decide(request: &Value) -> Answer {
             let (observed, required) = delay(obj)?;
             Ok(json!({"confirmed": observed >= required}))
         }
-        "turn" => turn(obj),
+        "turn" => turn(obj, policy),
         other => Err(format!("unknown operation {other}")),
     }
 }
 
-/// Decide one request; an input the rule cannot read is a typed refusal.
-pub fn evaluate(request: &Value) -> Value {
-    match decide(request) {
+fn answer(request: &Value, policy: LoopPolicy) -> Value {
+    match decide(request, policy) {
         Ok(value) => value,
         Err(message) => json!({"refusal": {"code": INVALID_INPUT, "message": message}}),
     }
+}
+
+/// Decide one request on the live path. Hill coefficients outside `1..=16`
+/// are refused, and Signal 2 alone stays diagnostic.
+pub fn evaluate(request: &Value) -> Value {
+    answer(request, LIVE_POLICY)
+}
+
+/// Frozen Python replay. Hill `1024` and a severe Signal 2 lockdown are
+/// reachable only from this test-only entry.
+#[cfg(test)]
+fn evaluate_golden(request: &Value) -> Value {
+    answer(
+        request,
+        LoopPolicy {
+            max_hill: MAX_HILL_COEFFICIENT,
+            lock_signal2_alone: true,
+        },
+    )
 }
 
 #[cfg(test)]
@@ -446,7 +483,7 @@ mod tests {
         assert!(cases.len() > 400);
         for case in cases {
             assert_eq!(
-                evaluate(&case["request"]),
+                evaluate_golden(&case["request"]),
                 case["expected"],
                 "{}",
                 case["request"]
@@ -457,7 +494,7 @@ mod tests {
     #[test]
     fn signal1_alone_never_quarantines() {
         for count in 0..4 {
-            let v = danger_gate(count, None);
+            let v = danger_gate(count, None, LIVE_POLICY);
             assert_ne!(v["decision"], "QUARANTINED");
             assert_eq!(v["is_refusal"], false);
         }
@@ -478,5 +515,63 @@ mod tests {
                 "{request}"
             );
         }
+    }
+
+    fn allostery_request(coefficient: u64) -> Value {
+        json!({
+            "operation": "allostery",
+            "hill_coefficient": coefficient,
+            "kd": 2,
+            "quiescent_ceiling": "1/4",
+            "active_floor": "3/4",
+            "theta": 1
+        })
+    }
+
+    #[test]
+    fn live_path_refuses_hill_above_16_and_golden_replay_still_admits_1024() {
+        for coefficient in [17_u64, MAX_HILL_COEFFICIENT, 5000] {
+            let refusal = evaluate(&allostery_request(coefficient));
+            assert_eq!(refusal["refusal"]["code"], INVALID_INPUT);
+            assert!(
+                refusal["refusal"]["message"]
+                    .as_str()
+                    .unwrap()
+                    .contains("1..=16"),
+                "{refusal}"
+            );
+        }
+        assert!(evaluate(&allostery_request(16)).get("refusal").is_none());
+        assert!(evaluate(&allostery_request(1)).get("refusal").is_none());
+        let replay = evaluate_golden(&allostery_request(MAX_HILL_COEFFICIENT));
+        assert!(replay.get("refusal").is_none(), "{replay}");
+        assert_eq!(replay["state"], "QUIESCENT");
+    }
+
+    #[test]
+    fn signal2_alone_does_not_lock_down_on_the_live_path() {
+        for severity in ["LOW", "MEDIUM", "HIGH", "CRITICAL"] {
+            let live = evaluate(&json!({
+                "operation": "danger_gate",
+                "signal1_count": 0,
+                "signal2": {"danger_type": "STATE_MUTATION", "severity": severity, "defect_count": 1}
+            }));
+            assert_eq!(live["decision"], "DIAGNOSTIC_ONLY", "{severity}");
+            assert_ne!(live["decision"], "DEFENSIVE_LOCKDOWN");
+            assert_ne!(live["disposition"], "HOLD_OR_REPAIR");
+            assert_eq!(live["is_refusal"], false);
+        }
+        let corroborated = evaluate(&json!({
+            "operation": "danger_gate",
+            "signal1_count": 1,
+            "signal2": {"danger_type": "STATE_MUTATION", "severity": "LOW", "defect_count": 1}
+        }));
+        assert_eq!(corroborated["decision"], "DEFENSIVE_LOCKDOWN");
+        let replay = evaluate_golden(&json!({
+            "operation": "danger_gate",
+            "signal1_count": 0,
+            "signal2": {"danger_type": "STATE_MUTATION", "severity": "CRITICAL", "defect_count": 1}
+        }));
+        assert_eq!(replay["decision"], "DEFENSIVE_LOCKDOWN");
     }
 }

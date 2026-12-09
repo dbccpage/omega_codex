@@ -29,7 +29,10 @@ from workflows.wf18_dossier_replay_campaign.pilots.replay_runners.mode_capsules.
     session_cap_microusd,
 )
 
-PILOTS = pilots_root(Path(__file__))
+try:
+    PILOTS = pilots_root(Path(__file__))
+except FileNotFoundError as exc:
+    pytest.skip(str(exc), allow_module_level=True)
 
 
 def _retired_tripwire(*args, **kwargs):

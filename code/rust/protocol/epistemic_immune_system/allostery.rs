@@ -2,7 +2,7 @@
 use crate::Refusal;
 use num_bigint::BigInt;
 use num_rational::BigRational;
-use num_traits::{One, Zero};
+use num_traits::{One, ToPrimitive, Zero};
 use engine_types::python_unicode::{casefold, repr_string};
 use serde::{Deserialize, Serialize};
 use serde_json::{json, Map, Value};
@@ -44,8 +44,35 @@ pub fn exact(value: &Value, label: &str) -> Result<BigRational, Refusal> {
             &format!("{label} exceeds {MAX_EXACT_BITS} bits"),
         ));
     }
+    // The live admission keeps the parser BigRational. Rational64 is only a
+    // fit check: a value that would lose digits is refused here.
+    admit_rational64(&result)?;
     Ok(result)
 }
+/// Admit a parser `BigRational` as `Rational64` only when both sides fit in `i64`.
+/// A value that does not fit is an overflow refusal. This does not truncate.
+pub fn admit_rational64(value: &BigRational) -> Result<num_rational::Rational64, Refusal> {
+    let numer = value.numer().to_i64().ok_or_else(|| {
+        refusal(
+            "RATIONAL64_OVERFLOW",
+            "numerator does not fit in i64; refusing to drop exact digits",
+        )
+    })?;
+    let denom = value.denom().to_i64().ok_or_else(|| {
+        refusal(
+            "RATIONAL64_OVERFLOW",
+            "denominator does not fit in i64; refusing to drop exact digits",
+        )
+    })?;
+    if denom == 0 {
+        return Err(refusal(
+            "RATIONAL64_OVERFLOW",
+            "denominator is zero; refusing to drop exact digits",
+        ));
+    }
+    Ok(num_rational::Rational64::new(numer, denom))
+}
+
 pub fn canonical(value: &BigRational) -> String {
     if value.denom().is_one() {
         value.numer().to_string()
@@ -386,6 +413,7 @@ pub fn evaluate(payload: &Value) -> Result<Value, Refusal> {
             .unwrap_or(&json!(2)),
         "half_maximal_constant",
     )?;
+    admit_rational64(&constant)?;
     let parameters = HillParameters::new(coefficient, constant)?;
     let threshold = exact(
         payload.get("activation_threshold").unwrap_or(&json!("1/2")),
@@ -706,5 +734,32 @@ mod l4_boundary_tests_fe140cb4 {
             BoundaryErrorfe140cb4::CapacityZero.violated_invariant(),
             "capacity_bound >= 1"
         );
+    }
+}
+
+#[cfg(test)]
+mod rational64_overflow {
+    use super::evaluate;
+    use num_bigint::BigInt;
+    use num_traits::One;
+    use serde_json::json;
+
+    #[test]
+    fn evaluate_escalates_when_a_parsed_rational_does_not_fit_in_i64() {
+        let wide_int: BigInt = (BigInt::one() << 80) + 1;
+        let wide = wide_int.to_string();
+        let sensor = evaluate(&json!({"sensor_signals": [["s", wide]]})).unwrap_err();
+        assert_eq!(sensor.code, "RATIONAL64_OVERFLOW");
+        assert!(sensor.message.contains("refusing to drop exact digits"));
+
+        let constant = evaluate(&json!({
+            "parameters": {"hill_coefficient": 2, "half_maximal_constant": wide},
+            "sensor_signals": [["s", "1"]]
+        }))
+        .unwrap_err();
+        assert_eq!(constant.code, "RATIONAL64_OVERFLOW");
+
+        let fitted = evaluate(&json!({"sensor_signals": [["s", "3/7"]]})).unwrap();
+        assert_eq!(fitted["aggregate_signal"], "3/7");
     }
 }

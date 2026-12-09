@@ -10,11 +10,7 @@ from pathlib import Path
 
 import pytest
 
-from pfp_core.wave4_parity_harness import (
-    compare_against_repo,
-    compare_wave4_vectors,
-    run_local_wave4_probe,
-)
+from pfp_core.immunity import DIAGNOSTIC, HOLD, decide, host_danger
 
 
 def _core_symbol_game_available() -> bool:
@@ -23,11 +19,24 @@ def _core_symbol_game_available() -> bool:
     That crate is not in this repository, so CI cannot build it; these tests run
     wherever CORE_SYMBOL_GAME_HOST or a local build provides the binary.
     """
-    from operating_system.adapters.rust_host.ffi import locate_host_binary
+    try:
+        from operating_system.adapters.rust_host.ffi import locate_host_binary
 
-    import pfp_core  # noqa: F401  (puts ops/ on sys.path)
+        import pfp_core  # noqa: F401  (puts ops/ on sys.path)
+    except (FileNotFoundError, ImportError):
+        return False
 
     return locate_host_binary(binary_name="core_symbol_game").is_ok
+
+
+def _harness():
+    from pfp_core.wave4_parity_harness import (
+        compare_against_repo,
+        compare_wave4_vectors,
+        run_local_wave4_probe,
+    )
+
+    return compare_against_repo, compare_wave4_vectors, run_local_wave4_probe
 
 
 requires_core_symbol_game = pytest.mark.skipif(
@@ -66,8 +75,17 @@ def _stage_target_repo_without_harness(source_root: Path, dest_root: Path) -> No
     (dest_root / "ops" / "governance").mkdir(parents=True, exist_ok=True)
 
 
+def test_wave4_signal2_alone_does_not_hold_or_lock_down() -> None:
+    alone = decide([], host_danger("REPLAY_FAILURE", "host.public_smoke", "trace"))
+    assert alone.disposition == DIAGNOSTIC
+    assert alone.disposition != HOLD
+    assert alone.disposition != "DEFENSIVE_LOCKDOWN"
+    assert alone.refusal_code == "TWO_SIGNAL_COLLAPSE"
+
+
 @requires_core_symbol_game
 def test_wave4_local_probe_emits_expected_four_scenario_metrics(tmp_path: Path) -> None:
+    _compare_against_repo, _compare_wave4_vectors, run_local_wave4_probe = _harness()
     report = run_local_wave4_probe(work_dir=tmp_path)
     assert report["authority_effect"] == "None"
 
@@ -102,6 +120,7 @@ def test_wave4_local_probe_emits_expected_four_scenario_metrics(tmp_path: Path) 
 def test_wave4_vector_comparison_detects_match_mismatch_and_unready_target(
     tmp_path: Path,
 ) -> None:
+    compare_against_repo, compare_wave4_vectors, run_local_wave4_probe = _harness()
     baseline = run_local_wave4_probe(work_dir=tmp_path / "base")
     matched = compare_wave4_vectors(baseline, baseline)
     assert matched["parity_status"] == "MATCH"
@@ -134,6 +153,7 @@ def test_wave4_compare_against_repo_runs_when_target_lacks_harness_file(
     _stage_target_repo_without_harness(repo_root, target_repo)
     assert not (target_repo / "pfp_core" / "wave4_parity_harness.py").exists()
 
+    compare_against_repo, _compare_wave4_vectors, _run_local_wave4_probe = _harness()
     compared = compare_against_repo(target_repo)
     assert compared["parity_status"] == "MATCH"
     assert compared["mismatches"] == []

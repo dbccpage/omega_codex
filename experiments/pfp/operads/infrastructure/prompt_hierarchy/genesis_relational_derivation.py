@@ -228,18 +228,45 @@ def _extract_lean_theorem_rhs_tuple(source: str, theorem_name: str) -> tuple[Any
     return tuple(ast.literal_eval(match.group(1).strip()))
 
 
+def _existing_source(start: Path, relatives: tuple[str, ...]) -> tuple[Path, str]:
+    """Walk parents for a witness that moved out of the old experiments/pfp layout."""
+    for parent in (start, *start.parents):
+        for relative in relatives:
+            candidate = parent / relative
+            if candidate.is_file():
+                return candidate, relative
+        git = parent / ".git"
+        if git.exists():
+            break
+    raise FileNotFoundError(relatives[0])
+
+
 def load_coupled_native_rust_and_lean4_witnesses(
     repo_root: Path | None = None,
 ) -> CoupledNativeWitnessBindingReceipt:
     """Bind Stage 1-7 Code and Proof witnesses directly to core_symbol_game Rust and Lean 4."""
     root = repo_root or Path(__file__).resolve().parents[3]
-    rust_rel = "engine/crates_rs/core_symbol_game/src/coupled_relational_operad.rs"
-    rust_test_rel = "engine/crates_rs/tests/core_symbol_game/coupled_relational_operad.rs"
-    lean_rel = "lean4/quantum_mechanics/CoupledRelationalProjectors.lean"
-
-    rust_path = root / rust_rel
-    rust_test_path = root / rust_test_rel
-    lean_path = root / lean_rel
+    rust_path, rust_rel = _existing_source(
+        root,
+        (
+            "ops/engine/crates_rs/core_symbol_game/src/coupled_relational_operad.rs",
+            "engine/crates_rs/core_symbol_game/src/coupled_relational_operad.rs",
+        ),
+    )
+    rust_test_path, rust_test_rel = _existing_source(
+        root,
+        (
+            "ops/engine/crates_rs/tests/core_symbol_game/coupled_relational_operad.rs",
+            "engine/crates_rs/tests/core_symbol_game/coupled_relational_operad.rs",
+        ),
+    )
+    lean_path, lean_rel = _existing_source(
+        root,
+        (
+            "lean4/quantum_mechanics/CoupledRelationalProjectors.lean",
+            "atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/lean4/CoupledRelationalProjectors.lean",
+        ),
+    )
 
     rust_src = rust_path.read_text(encoding="utf-8")
     rust_test_src = rust_test_path.read_text(encoding="utf-8")

@@ -169,13 +169,31 @@ def decide(
     signal1_matches: Sequence[str],
     danger_score: Fraction | tuple[int, int] | Mapping[str, int],
     threshold: Fraction | tuple[int, int] | Mapping[str, int],
+    *,
+    matches: Sequence[Mapping[str, Any]] | None = None,
+    danger: Mapping[str, Any] | None = None,
+    context: Mapping[str, Any] | None = None,
 ) -> dict[str, Any]:
-    """Execute two-signal disposition check using exact rationals."""
-    payload = {
+    """Execute two-signal disposition check using exact rationals.
+
+    ``matches``, ``danger``, and ``context`` are the independence proof.
+    Without them the host refuses ``HOLD_OR_REPAIR``.
+    """
+    payload: dict[str, Any] = {
         "signal1_matches": [str(m) for m in signal1_matches],
         "danger_score": _as_rational(danger_score),
         "threshold": _as_rational(threshold),
     }
+    if matches is not None:
+        payload["matches"] = [dict(item) for item in matches]
+    if danger is not None:
+        payload["danger"] = dict(danger)
+    if context is not None:
+        payload["context"] = {
+            "detector_id": str(context["detector_id"]),
+            "detector_predicates": [str(item) for item in context.get("detector_predicates", ())],
+            "offsets_are_content": context["offsets_are_content"] is True,
+        }
     _code, res = call("decide", payload)
     return res
 

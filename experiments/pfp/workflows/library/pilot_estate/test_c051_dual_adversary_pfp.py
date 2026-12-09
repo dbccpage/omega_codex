@@ -32,7 +32,12 @@ from omega_engine_pfp.infrastructure.adapters.pfp_campaign import micro
 from omega_engine_pfp.tests.matrix_fixture import make_solver_gateway
 from omega_engine_adversary.domain.providers.types import CandidateRequest, ChatMessage, DecodingParamsV1
 
-C051_DIR = Path(__file__).resolve().parent / "c051_exact_lp_solver_with_duals"
+C051_DIR = (
+    Path(__file__).resolve().parents[2]
+    / "wf11_dual_certificate_synthesis"
+    / "pilots"
+    / "c051_exact_lp_solver_with_duals"
+)
 CASES_DIR = C051_DIR / "judge_packet" / "cases"
 MUTATIONS_DIR = C051_DIR / "judge_packet" / "hostile_mutations"
 

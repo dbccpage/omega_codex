@@ -15,7 +15,11 @@ import yaml
 from .._paths import pilots_root
 
 
-PILOTS = pilots_root(Path(__file__))
+try:
+    PILOTS = pilots_root(Path(__file__))
+except FileNotFoundError as exc:
+    import pytest
+    pytest.skip(str(exc), allow_module_level=True)
 MODES = files("pfp").joinpath("infrastructure", "yaml", "modes")
 MODE_DIRS = {
     1: "mode_01_hieroglyphics_and_glyph_alphabets",

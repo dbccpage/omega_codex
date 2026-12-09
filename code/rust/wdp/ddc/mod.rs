@@ -15,6 +15,7 @@ pub mod mub_cochain;
 pub mod op_verification;
 pub mod parser;
 pub mod sprint_trajectory_gate;
+pub mod tape_rules;
 pub mod transition_effects;
 
 pub use parser::{DdcParsedStep, DdcParserRefusal, DdcTapeParser, DdcTapeReceipt};

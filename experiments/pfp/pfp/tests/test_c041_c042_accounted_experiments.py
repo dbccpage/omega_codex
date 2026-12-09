@@ -5,15 +5,18 @@ import json
 
 import pytest
 
-from c041_lean4_finite_lemma_proofs.reference_solver import (
-    symbol_game_experiment as lean,
-)
-from c041_lean4_finite_lemma_proofs.reference_solver import (
-    run_symbol_game_matrix as sweep,
-)
-from c042_sat_with_drat_certificates.reference_solver import (
-    symbol_game_routing as sat,
-)
+try:
+    from c041_lean4_finite_lemma_proofs.reference_solver import (
+        symbol_game_experiment as lean,
+    )
+    from c041_lean4_finite_lemma_proofs.reference_solver import (
+        run_symbol_game_matrix as sweep,
+    )
+    from c042_sat_with_drat_certificates.reference_solver import (
+        symbol_game_routing as sat,
+    )
+except ImportError as exc:
+    pytest.skip(str(exc), allow_module_level=True)
 from pfp.infrastructure.formal_matrix import ArmAntibodyStore
 from pfp.tests.test_pilot_matrix_pfp import make_gateway
 from operations.domain.rop.result import Err

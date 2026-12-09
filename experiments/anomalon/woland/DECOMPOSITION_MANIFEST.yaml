@@ -19,12 +19,6 @@ owned_pfp_paths:
     on_disk: true
     disposition: DECOMPOSE_TO_ANOMALON_WOLAND
     notes: "311 tracked non-__pycache__ source files (305 .py, 3 .yaml, 3 .json); Phase 2 research design prose previously cited 144."
-  - path: experiments/pfp/code/rust/core_adversary
-    kind: directory
-    file_count: 99
-    on_disk: true
-    disposition: ARCHIVAL_REFERENCE_SUPERSEDED_BY_D_WO_005_1
-    notes: "Frozen deposited Rust reference under D-wo_005-1 Wave 0 lock."
   - path: experiments/pfp/docs/02_REVIEW_NOTES_WOLAND_AND_RUST_RUNTIME.md
     kind: file
     file_count: 1
@@ -35,92 +29,85 @@ owned_pfp_paths:
     file_count: 1
     on_disk: true
     disposition: CONSOLIDATE_INTEGRATION_SPEC
-  - path: experiments/pfp/docs/governance/rust_ownership_ruling_2026-11-16.md
+  - path: experiments/pfp/docs/rust_ownership_ruling_2026-11-16.md
     kind: file
     file_count: 1
     on_disk: true
-    former_path: experiments/pfp/plans/rust_ownership_ruling_2026-11-16.md
+    former_path: experiments/pfp/docs/governance/rust_ownership_ruling_2026-11-16.md
     disposition: CONSOLIDATE_OWNERSHIP_RULING
-    notes: "Cited in PHASE2_RESEARCH_DESIGN.md under historical path experiments/pfp/plans/rust_ownership_ruling_2026-11-16.md; resides on disk at experiments/pfp/docs/governance/rust_ownership_ruling_2026-11-16.md."
+    notes: "Earlier notes cited experiments/pfp/plans/rust_ownership_ruling_2026-11-16.md and experiments/pfp/docs/governance/rust_ownership_ruling_2026-11-16.md. The file on this checkout is experiments/pfp/docs/rust_ownership_ruling_2026-11-16.md."
 
 owned_woland_paths:
-  - path: experiments/woland/00_INDEX.md
+  - path: experiments/anomalon/woland/00_INDEX.md
     kind: file
     file_count: 1
     on_disk: true
     disposition: CONSOLIDATE_INDEX
-  - path: experiments/woland/01_WOLAND_PYTHON_CORE_AND_SWARM.md
+  - path: experiments/anomalon/woland/01_WOLAND_PYTHON_CORE_AND_SWARM.md
     kind: file
     file_count: 1
     on_disk: true
     disposition: CONSOLIDATE_SWARM_SPEC
-  - path: experiments/woland/02_WOLAND_RETINUE_GATES_AND_TEAMWORK.md
+  - path: experiments/anomalon/woland/02_WOLAND_RETINUE_GATES_AND_TEAMWORK.md
     kind: file
     file_count: 1
     on_disk: true
     disposition: CONSOLIDATE_RETINUE_TEAMWORK_SPEC
-  - path: experiments/woland/03_WOLAND_RESEARCH_PROVIDERS_AND_DIGESTION.md
+  - path: experiments/anomalon/woland/03_WOLAND_RESEARCH_PROVIDERS_AND_DIGESTION.md
     kind: file
     file_count: 1
     on_disk: true
     disposition: CONSOLIDATE_PROVIDERS_DIGESTION_SPEC
-  - path: experiments/woland/04_WOLAND_TESTS_AND_EVIDENCE_LEDGER.md
+  - path: experiments/anomalon/woland/04_WOLAND_TESTS_AND_EVIDENCE_LEDGER.md
     kind: file
     file_count: 1
     on_disk: true
     disposition: CONSOLIDATE_TEST_EVIDENCE_SPEC
-  - path: experiments/woland/05_RUST_CRATES_WOLAND_AND_SYMBOL_GAME.md
+  - path: experiments/anomalon/woland/05_RUST_CRATES_WOLAND_AND_SYMBOL_GAME.md
     kind: file
     file_count: 1
     on_disk: true
     disposition: CONSOLIDATE_RUST_CRATES_SPEC
-  - path: experiments/woland/90_DECOMPOSITION_AND_RECOMPOSITION_BLUEPRINT.md
+  - path: experiments/anomalon/woland/90_DECOMPOSITION_AND_RECOMPOSITION_BLUEPRINT.md
     kind: file
     file_count: 1
     on_disk: true
     disposition: CONSOLIDATE_BLUEPRINT
-  - path: experiments/woland/FILE_COVERAGE_LEDGER.md
+  - path: experiments/anomalon/woland/FILE_COVERAGE_LEDGER.md
     kind: file
     file_count: 1
     on_disk: true
     disposition: CONSOLIDATE_COVERAGE_LEDGER
-  - path: experiments/woland/design/00_DESIGN_INDEX.md
+  - path: experiments/anomalon/woland/design/00_DESIGN_INDEX.md
     kind: file
     file_count: 1
     on_disk: true
     disposition: CONSOLIDATE_DESIGN_INDEX
-  - path: experiments/woland/design/04_DDC_COHOMOLOGY_AND_WOLAND_TASKS.md
+  - path: experiments/anomalon/woland/design/04_DDC_COHOMOLOGY_AND_WOLAND_TASKS.md
     kind: file
     file_count: 1
     on_disk: true
     disposition: CONSOLIDATE_COHOMOLOGY_TASKS_DESIGN
-  - path: experiments/woland/design/05_AUTOPOIETIC_SWARM_ARCHITECTURE_AND_PROMPTS.md
+  - path: experiments/anomalon/woland/design/05_AUTOPOIETIC_SWARM_ARCHITECTURE_AND_PROMPTS.md
     kind: file
     file_count: 1
     on_disk: true
     disposition: CONSOLIDATE_SWARM_ARCHITECTURE_DESIGN
-  - path: experiments/woland/design/P0_SHARED_SPINE_LOCK.md
+  - path: experiments/anomalon/woland/design/P0_SHARED_SPINE_LOCK.md
     kind: file
     file_count: 1
     on_disk: true
     disposition: CONSOLIDATE_SPINE_LOCK_DESIGN
-  - path: experiments/woland/design/P4_DDC_COHOMOLOGY_AND_WOLAND_TASKS.md
+  - path: experiments/anomalon/woland/design/P4_DDC_COHOMOLOGY_AND_WOLAND_TASKS.md
     kind: file
     file_count: 1
     on_disk: true
     disposition: CONSOLIDATE_P4_SPEC
-  - path: experiments/woland/design/P5_CROSS_PILLAR_SEAM_GLUING.md
+  - path: experiments/anomalon/woland/design/P5_CROSS_PILLAR_SEAM_GLUING.md
     kind: file
     file_count: 1
     on_disk: true
     disposition: CONSOLIDATE_P5_SEAM_GLUING_SPEC
-  - path: experiments/woland/_archive
-    kind: directory
-    file_count: 15
-    byte_count: 372512
-    on_disk: true
-    disposition: QUARANTINE_ARCHIVE
-    notes: "Frozen March 2026 V0.0RC historical reference (2 top-level files + 13 _textbooks/ files); preserved read-only."
 
 world_b_rust_owners:
   - path: code/rust/core/contracts/enforcement_governance_woland.rs
@@ -143,14 +130,14 @@ world_b_rust_owners:
     role: "Live workspace check crate hosting test_woland_seat_cover_proposal.rs."
 
 world_c_rust_references:
-  - path: code/rust/anomalon/crates_rs/omega_woland
+  - path: code/rust/anomalon/omega_engine/crates_rs/omega_woland
     kind: directory
     file_count: 128
     on_disk: true
     status: "[UNCOMPILED_UNVERIFIED]"
     disposition: WORLD_C_UNCOMPILED_REFERENCE
     notes: "Copied read-only from anomalon@5b766e18; unwired from code/rust/Cargo.toml pending Wave 2."
-  - path: code/rust/anomalon/crates_rs/omega_woland_bench
+  - path: code/rust/anomalon/omega_engine/crates_rs/omega_woland_bench
     kind: directory
     file_count: 29
     on_disk: true
@@ -180,7 +167,7 @@ read_only_dependencies:
   - path: experiments/anomalon/cog_ops/DESIGN.md
     owner_topic: cog_ops
     role: "Tier 2 probe consumer constructing WolandBoutRequestV1 with allowlisted carrier_context."
-  - path: education/anomalon/005_oewoland
+  - path: experiments/anomalon/005_oewoland
     owner_topic: education
     role: "Educational specification for Woland architecture."
 

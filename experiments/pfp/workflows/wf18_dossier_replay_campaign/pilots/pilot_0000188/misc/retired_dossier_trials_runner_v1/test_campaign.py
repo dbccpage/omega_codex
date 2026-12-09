@@ -8,6 +8,14 @@ import pytest
 from sympy import Matrix
 import yaml
 
+import importlib.util
+
+if importlib.util.find_spec("omega_engine_education") is None:
+    pytest.skip(
+        "omega_engine_education is not in this checkout",
+        allow_module_level=True,
+    )
+
 from .cases import IDS, PILOTS, canonical, carrier, sha, surface
 from .checking import check_answer, evaluate
 from .prepare import CAMPAIGN, ROOT
