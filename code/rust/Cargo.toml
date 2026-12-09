@@ -89,6 +89,9 @@ default-members = [
     "divergence",
     "code_manipulation",
 ]
+exclude = [
+    "anomalon",
+]
 resolver = "2"
 
 [workspace.dependencies]
