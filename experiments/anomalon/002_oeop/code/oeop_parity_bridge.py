@@ -26,7 +26,7 @@ from typing import Any, Final
 
 _REPO_ROOT: Final[Path] = Path(__file__).resolve().parents[4]
 _PFP_OPERADS_CODE_DIR: Final[Path] = _REPO_ROOT / "experiments" / "pfp" / "operads" / "code"
-_CONTRACTS_PATH: Final[Path] = _REPO_ROOT / "experiments" / "anomalon" / "operads" / "contracts.py"
+_CONTRACTS_PATH: Final[Path] = _REPO_ROOT / "experiments" / "anomalon" / "moscow" / "operads" / "contracts.py"
 
 if str(_PFP_OPERADS_CODE_DIR) not in sys.path:
     sys.path.insert(0, str(_PFP_OPERADS_CODE_DIR))
