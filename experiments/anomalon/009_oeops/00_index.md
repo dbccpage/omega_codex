@@ -50,9 +50,9 @@ The Omega Engine estate is partitioned into 17 bounded context modules:
 ## 3. Curriculum Tracks & Concept Lessons
 
 - [`curriculum/README.md`](curriculum/README.md): Master curriculum overview and laboratory syllabus.
-- [`curriculum/concepts/lesson_01_core_engine_subsystems_and_topology.md`](curriculum/concepts/lesson_01_core_engine_subsystems_and_topology.md): Engine topology and domain boundaries.
-- [`curriculum/concepts/lesson_03_railway_oriented_result_handling.md`](curriculum/concepts/lesson_03_railway_oriented_result_handling.md): Two-track ROP pipeline and typed refusals.
-- [`curriculum/concepts/lesson_04_discrete_state_invariants_and_auditability.md`](curriculum/concepts/lesson_04_discrete_state_invariants_and_auditability.md): Idempotence, receipt generation, and cryptographic hashing.
+- [`_design_docs/lesson_01_core_engine_subsystems_and_topology.md`](_design_docs/lesson_01_core_engine_subsystems_and_topology.md): Engine topology and domain boundaries.
+- [`_design_docs/lesson_03_railway_oriented_result_handling.md`](_design_docs/lesson_03_railway_oriented_result_handling.md): Two-track ROP pipeline and typed refusals.
+- [`_design_docs/lesson_04_discrete_state_invariants_and_auditability.md`](_design_docs/lesson_04_discrete_state_invariants_and_auditability.md): Idempotence, receipt generation, and cryptographic hashing.
 
 ---
 
