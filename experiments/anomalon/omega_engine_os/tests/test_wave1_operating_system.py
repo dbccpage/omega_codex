@@ -20,7 +20,7 @@ import pytest
 import yaml
 
 REPO_ROOT = pathlib.Path(__file__).resolve().parents[4]
-OS_DIR = REPO_ROOT / "experiments" / "anomalon" / "operating_system"
+OS_DIR = REPO_ROOT / "experiments" / "anomalon" / "omega_engine_os"
 MANIFEST_PATH = OS_DIR / "DECOMPOSITION_MANIFEST.yaml"
 CONTRACTS_PATH = OS_DIR / "contracts.py"
 

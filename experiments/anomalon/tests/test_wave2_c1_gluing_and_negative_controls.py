@@ -130,7 +130,7 @@ def test_cross_pillar_c1_contract_gluing() -> None:
     wol = _load_module("w2_woland_contracts", ANOMALON_DIR / "moscow" / "woland_v0001" / "contracts.py")
     op = _load_module("w2_operads_contracts", ANOMALON_DIR / "moscow" / "operads" / "contracts.py")
     eis = _load_module("w2_eis_contracts", ANOMALON_DIR / "moscow" / "eis" / "contracts.py")
-    os_mod = _load_module("w2_os_contracts", ANOMALON_DIR / "operating_system" / "contracts.py")
+    os_mod = _load_module("w2_os_contracts", ANOMALON_DIR / "omega_engine_os" / "contracts.py")
 
     # cog_ops -> woland bout payload gluing
     env = cog.CogOpsProbeEnvelopeV1(
