@@ -1,110 +1,170 @@
 """Characteristic-zero replay for the named d=4 control and the d=5 ray.
 
-F_jk = i^{jk}. The third matrix is diag(1, i, -1, -i) F_4.
-Column products use the col_prod shape. hadamard_ok, transition_ok, and
-ray_ok are not the equations evaluated here.
-
-B_a(n, b) = zeta_5^{a n^2 + b n}, T_5 = diag(zeta_5^n).
-A normalized square is the unnormalized square divided by 25.
+Evaluates three finite symbolic checks:
+- d4_named_control: flatness, Gram orthogonality, one-column shift identity
+  diag(1, i, -1, -i) F_4 = F_4[:, (k + 1) mod 4], and nonzero constant
+  transition residuals (certifying 1 in the ideal via cofactor_of_unit,
+  without forming ray or saturation equations).
+- d4_tensor_calibration: flatness, Gram, transition, col_products, and nonzero
+  saturation product (D = 65536) for kron(H2, H2), kron(Y2, Y2).
+- d5_ray: verifies T_5 = diag(zeta_5^n) cycles each B_a(n, b) = zeta_5^{a n^2 + b n},
+  sweeps the 25 columns of the five Weyl-Heisenberg bases B_0..B_4 (not
+  arbitrary rays in C^5) for flatness and unbiasedness against B_0, B_1, and
+  checks the Gauss-sum witness |G(2, 0)|^2 = 5 (normalized 1/5 = G^2 / 25).
 """
 
 from __future__ import annotations
+
+from collections.abc import Iterable
+from typing import Any
 
 import sympy as sp
 
 _X = sp.symbols("x")
 _PHI5 = sp.cyclotomic_poly(5, _X)
+_PHI5_POLY = sp.Poly(_PHI5, _X)
+_INFINITE_OR_NAN = (sp.zoo, sp.oo, -sp.oo, sp.nan)
 
 
-def reduce5(expr):
-    return sp.expand(sp.Poly(sp.expand(expr), _X).rem(sp.Poly(_PHI5, _X)).as_expr())
+def reduce5(expr: sp.Expr) -> sp.Expr:
+    """Reduce a polynomial in x modulo the 5th cyclotomic polynomial."""
+    return sp.expand(sp.Poly(sp.expand(expr), _X).rem(_PHI5_POLY).as_expr())
 
 
-def conj5(expr):
+def conj5(expr: sp.Expr) -> sp.Expr:
+    """Complex conjugation on Q(zeta_5) via zeta_5 -> zeta_5^4."""
     return reduce5(sp.expand(expr).subs(_X, _X**4))
 
 
-def zpow(k: int):
+def zpow(k: int) -> sp.Expr:
+    """Return zeta_5^(k mod 5) reduced modulo Phi_5."""
     return reduce5(_X ** (int(k) % 5))
 
 
-def entry_moduli_sq(A):
-    return [sp.expand(A[i, j] * sp.conjugate(A[i, j])) for i in range(A.rows) for j in range(A.cols)]
+def _require_square_shape(A: sp.Matrix, d: int, name: str) -> None:
+    if A.rows != d or A.cols != d:
+        raise ValueError(f"{name} must have shape ({d}, {d}), got {A.shape}")
 
 
-def gram_residual(A, d):
+def entry_moduli_sq(A: sp.Matrix) -> list[sp.Expr]:
+    """Return expanded squared moduli |A[i, j]|^2 in row-major order."""
+    return [
+        sp.expand(A[i, j] * sp.conjugate(A[i, j]))
+        for i in range(A.rows)
+        for j in range(A.cols)
+    ]
+
+
+def gram_residual(A: sp.Matrix, d: int) -> list[sp.Expr]:
+    """Return flattened entries of A^* A - d I for a (d, d) matrix A."""
+    _require_square_shape(A, d, "A")
     G = sp.expand(sp.conjugate(A).T * A)
     return [sp.expand(G[i, j] - (d if i == j else 0)) for i in range(d) for j in range(d)]
 
 
-def col_ip(A, c, B, e):
+def col_ip(A: sp.Matrix, c: int, B: sp.Matrix, e: int) -> sp.Expr:
+    """Return the Hermitian inner product <A[:, c], B[:, e]>."""
+    if A.rows != B.rows:
+        raise ValueError(f"row mismatch: A has {A.rows} rows, B has {B.rows}")
+    if not (0 <= c < A.cols):
+        raise ValueError(f"column index c={c} out of range for A.cols={A.cols}")
+    if not (0 <= e < B.cols):
+        raise ValueError(f"column index e={e} out of range for B.cols={B.cols}")
     return sp.expand(sum(sp.conjugate(A[r, c]) * B[r, e] for r in range(A.rows)))
 
 
-def ip_sq_residual(A, B, d):
-    n = A.rows
-    out = []
-    for c in range(n):
-        for e in range(n):
-            s = col_ip(A, c, B, e)
-            out.append(sp.expand(s * sp.conjugate(s) - d))
-    return out
+def col_ips(A: sp.Matrix, B: sp.Matrix, d: int) -> list[sp.Expr]:
+    """Return all d^2 pairwise column inner products <A[:, c], B[:, e]>."""
+    _require_square_shape(A, d, "A")
+    _require_square_shape(B, d, "B")
+    return [col_ip(A, c, B, e) for c in range(d) for e in range(d)]
 
 
-def col_products(A, z, w):
+def ip_sq_residual(A: sp.Matrix, B: sp.Matrix, d: int) -> list[sp.Expr]:
+    """Return |<A[:, c], B[:, e]>|^2 - d over all (d, d) column pairs."""
+    return [sp.expand(s * sp.conjugate(s) - d) for s in col_ips(A, B, d)]
+
+
+def col_products(A: sp.Matrix, z: list[sp.Expr], w: list[sp.Expr]) -> list[sp.Expr]:
+    """Return bilinear column pairings (A^* z)_c * (w^T A)_c."""
     n = A.rows
-    out = []
-    for c in range(n):
+    if len(z) != n or len(w) != n:
+        raise ValueError(f"expected vectors of length {n}, got ({len(z)}, {len(w)})")
+    out: list[sp.Expr] = []
+    for c in range(A.cols):
         left = sum(sp.conjugate(A[r, c]) * z[r] for r in range(n))
         right = sum(w[r] * A[r, c] for r in range(n))
         out.append(sp.expand(left * right))
     return out
 
 
-def cofactor_of_unit(residual):
-    """Nonzero constant residuals only. The cofactor times the first one must expand to 1."""
+def _is_nonzero_finite_constant(expr: sp.Expr) -> bool:
+    return (
+        not expr.free_symbols
+        and expr != 0
+        and not expr.has(*_INFINITE_OR_NAN)
+    )
+
+
+def cofactor_of_unit(residual: Iterable[sp.Expr]) -> dict[str, Any]:
+    """Certify 1 is generated by a nonzero finite constant entry in residual."""
     expanded_residuals = [sp.expand(v) for v in residual]
-    if not expanded_residuals or any(v == 0 or v.free_symbols for v in expanded_residuals):
-        raise RuntimeError("transition residual was zero or not a constant")
-    g = expanded_residuals[0]
-    cofactor = sp.Integer(1) / g
-    expanded = sp.expand(cofactor * g)
+    nonzero_constants = [
+        (idx, v)
+        for idx, v in enumerate(expanded_residuals)
+        if _is_nonzero_finite_constant(v)
+    ]
+    if not nonzero_constants:
+        raise RuntimeError("transition residual has no nonzero constant generator")
+    idx, g = nonzero_constants[0]
+    cofactor = sp.simplify(sp.Integer(1) / g)
+    expanded = sp.expand(sp.simplify(cofactor * g))
     if expanded != 1:
         raise RuntimeError("cofactor replay did not expand to 1")
     return {
+        "generator_index": idx,
         "generator_value": g,
         "cofactor": cofactor,
         "expanded": expanded,
-        "n_nonzero_residuals": len(expanded_residuals),
-        "degree": sp.degree(g),
+        "n_nonzero_residuals": len(nonzero_constants),
+        "degree": 0,
     }
 
 
-def fourier4():
+def fourier4() -> sp.Matrix:
+    """Return the 4x4 DFT matrix F_4 with F_{jk} = i^{jk}."""
     zeta = sp.I
     return sp.Matrix(4, 4, lambda j, k: zeta ** (j * k))
 
 
-def d4_named_control():
-    """Kill check (I, F_4, diag(1, i, -1, -i) F_4) with F_4 the DFT."""
-    F = fourier4()
-    diag = sp.diag(1, sp.I, -1, -sp.I)
-    M = diag * F
-    shifted = sp.Matrix(4, 4, lambda j, k: F[j, (k + 1) % 4])
+def d4_named_control(
+    F: sp.Matrix | None = None,
+    diag: sp.Matrix | None = None,
+    shift: int = 1,
+) -> dict[str, Any]:
+    """Check the named control (I, F_4, diag(1, i, -1, -i) F_4)."""
+    base = fourier4() if F is None else F
+    clock = sp.diag(1, sp.I, -1, -sp.I) if diag is None else diag
+    M = clock * base
+    shifted = sp.Matrix(base.rows, base.cols, lambda j, k: base[j, (k + shift) % base.cols])
     if M.shape != shifted.shape or any(
-        sp.expand(M[i, j] - shifted[i, j]) != 0 for i in range(M.rows) for j in range(M.cols)
+        sp.expand(M[i, j] - shifted[i, j]) != 0
+        for i in range(M.rows)
+        for j in range(M.cols)
     ):
-        raise RuntimeError("diag(1, i, -1, -i) F_4 is not the one-column shift of F_4")
-    flat_F = entry_moduli_sq(F)
+        raise RuntimeError("diag(1, i, -1, -i) F_4 is not the shifted F_4")
+    flat_F = entry_moduli_sq(base)
     flat_M = entry_moduli_sq(M)
-    gram_F = gram_residual(F, 4)
+    gram_F = gram_residual(base, 4)
     gram_M = gram_residual(M, 4)
-    transition = ip_sq_residual(F, M, 4)
+    transition = ip_sq_residual(base, M, 4)
     if any(v != 1 for v in flat_F + flat_M):
         raise RuntimeError("flatness failed; unit ideal would be from the wrong block")
     if any(v != 0 for v in gram_F + gram_M):
         raise RuntimeError("gram failed; unit ideal would be from the wrong block")
     cert = cofactor_of_unit(transition)
+    if cert["n_nonzero_residuals"] != len(transition):
+        raise RuntimeError("unexpected zero transition residual in d=4 control")
     return {
         "transition_residuals": transition,
         "cofactor_certificate": cert,
@@ -112,82 +172,91 @@ def d4_named_control():
     }
 
 
-def d4_tensor_calibration():
+def d4_tensor_calibration(
+    H: sp.Matrix | None = None,
+    Y: sp.Matrix | None = None,
+    z: list[sp.Expr] | None = None,
+    expected_product: sp.Expr | None = sp.Integer(65536),
+) -> dict[str, Any]:
     """Calibration pair kron(H2, H2), kron(Y2, Y2). Not the named control."""
-    H2 = sp.Matrix([[1, 1], [1, -1]])
-    Y2 = sp.Matrix([[1, 1], [sp.I, -sp.I]])
-    H = sp.kronecker_product(H2, H2)
-    Y = sp.kronecker_product(Y2, Y2)
-    z = [sp.Integer(1), sp.I, sp.Integer(1), -sp.I]
-    w = [sp.expand(1 / t) for t in z]
-    if any(sp.expand(w[i] - sp.conjugate(z[i])) != 0 for i in range(4)):
+    if H is None or Y is None:
+        H2 = sp.Matrix([[1, 1], [1, -1]])
+        Y2 = sp.Matrix([[1, 1], [sp.I, -sp.I]])
+        H = sp.kronecker_product(H2, H2) if H is None else H
+        Y = sp.kronecker_product(Y2, Y2) if Y is None else Y
+    z_vec = [sp.Integer(1), sp.I, sp.Integer(1), -sp.I] if z is None else z
+    w_vec = [sp.expand(1 / t) for t in z_vec]
+    if len(z_vec) != 4 or any(sp.expand(w_vec[i] - sp.conjugate(z_vec[i])) != 0 for i in range(4)):
         raise RuntimeError("entrywise inverse is not the coordinate conjugate")
     flat = entry_moduli_sq(H) + entry_moduli_sq(Y)
     grams = gram_residual(H, 4) + gram_residual(Y, 4)
-    ips = [col_ip(H, c, Y, e) for c in range(4) for e in range(4)]
+    ips = col_ips(H, Y, 4)
     transition = [sp.expand(s * sp.conjugate(s) - 4) for s in ips]
-    prod_H = col_products(H, z, w)
-    prod_Y = col_products(Y, z, w)
-    D = sp.Integer(1)
-    for t in z:
-        D *= t
-    for s in ips:
-        D *= s
-    D = sp.expand(D)
+    prod_H = col_products(H, z_vec, w_vec)
+    prod_Y = col_products(Y, z_vec, w_vec)
+    saturation_product = sp.Integer(1)
+    for factor in z_vec + ips:
+        saturation_product *= factor
+    saturation_product = sp.expand(saturation_product)
     ok = (
         all(v == 1 for v in flat)
         and all(v == 0 for v in grams)
         and all(v == 0 for v in transition)
         and all(v == 4 for v in prod_H)
         and all(v == 4 for v in prod_Y)
-        and D != 0
+        and saturation_product != 0
     )
     if not ok:
         raise RuntimeError("tensor calibration did not recompute to a proper zero")
+    if expected_product is not None and saturation_product != expected_product:
+        raise RuntimeError(
+            f"saturation product {saturation_product} != expected {expected_product}"
+        )
     return {
         "role": "calibration_not_the_named_control",
-        "z": z,
-        "w": w,
-        "D": D,
+        "z": z_vec,
+        "w": w_vec,
+        "D": saturation_product,
         "verdict": "PROPER",
     }
 
 
-def column5(a: int, b: int):
+def column5(a: int, b: int) -> list[sp.Expr]:
+    """Return column b of Weyl-Heisenberg basis B_a in d=5."""
     return [zpow(a * n * n + b * n) for n in range(5)]
 
 
-def norm_sq_ip(u, v):
+def norm_sq_ip(u: list[sp.Expr], v: list[sp.Expr]) -> sp.Expr:
+    """Return |<u, v>|^2 in Q(zeta_5) for length-5 vectors."""
     ip = reduce5(sum(conj5(u[n]) * v[n] for n in range(5)))
     return reduce5(ip * conj5(ip))
 
 
-def d5_ray():
-    """Every column of every B_a, as a ray for (I, B_0, B_1)."""
+def _check_t5_clock_cycle(clock_shift: int) -> None:
     for a in range(5):
         for b in range(5):
             col = column5(a, b)
-            got = [reduce5(zpow(n) * col[n]) for n in range(5)]
+            got = [reduce5(zpow(clock_shift * n) * col[n]) for n in range(5)]
             expect = column5(a, (b + 1) % 5)
             if any(sp.expand(got[n] - expect[n]) != 0 for n in range(5)):
                 raise RuntimeError("T_5 failed to cycle columns")
-    survivors = []
-    for src in range(5):
-        for b in range(5):
-            ray = column5(src, b)
-            flat = all(sp.expand(reduce5(ray[n] * conj5(ray[n])) - 1) == 0 for n in range(5))
-            unbiased = True
-            for basis in (0, 1):
-                for c in range(5):
-                    nsq = norm_sq_ip(column5(basis, c), ray)
-                    if sp.expand(nsq - 5) != 0:
-                        unbiased = False
-            if flat and unbiased:
-                survivors.append({"source_basis": src, "column": b})
-    got = {(s["source_basis"], s["column"]) for s in survivors}
-    want = {(a, b) for a in (2, 3, 4) for b in range(5)}
-    if got != want:
-        raise RuntimeError("survivor set is not the five columns of B_2, B_3, and B_4")
+
+
+def _is_flat_mod5(ray: list[sp.Expr]) -> bool:
+    return len(ray) == 5 and all(
+        sp.expand(reduce5(ray[n] * conj5(ray[n])) - 1) == 0 for n in range(5)
+    )
+
+
+def _is_unbiased_against_b0_b1(ray: list[sp.Expr]) -> bool:
+    return all(
+        sp.expand(norm_sq_ip(column5(basis, c), ray) - 5) == 0
+        for basis in (0, 1)
+        for c in range(5)
+    )
+
+
+def _check_gauss_2_0() -> tuple[sp.Expr, sp.Expr]:
     b0 = column5(0, 0)
     if any(sp.expand(b0[n] - 1) != 0 for n in range(5)):
         raise RuntimeError("B_0 column 0 is not identically 1")
@@ -195,6 +264,33 @@ def d5_ray():
     normalized = sp.expand(g20 / 25)
     if normalized != sp.Rational(1, 5):
         raise RuntimeError("normalized G(2, 0) square is not 1/5")
+    return g20, normalized
+
+
+def d5_ray(
+    clock_shift: int = 1,
+    candidate_bases: Iterable[int] = range(5),
+    extra_candidates: list[tuple[int, int, list[sp.Expr]]] | None = None,
+) -> dict[str, Any]:
+    """Sweep candidate columns of B_a as rays for (I, B_0, B_1) in d=5."""
+    _check_t5_clock_cycle(clock_shift)
+    candidates = [
+        (src, b, column5(src, b))
+        for src in candidate_bases
+        for b in range(5)
+    ]
+    if extra_candidates:
+        candidates.extend(extra_candidates)
+    survivors = [
+        {"source_basis": src, "column": b}
+        for src, b, ray in candidates
+        if _is_flat_mod5(ray) and _is_unbiased_against_b0_b1(ray)
+    ]
+    got = {(s["source_basis"], s["column"]) for s in survivors}
+    want = {(a, b) for a in (2, 3, 4) for b in range(5)}
+    if got != want:
+        raise RuntimeError("survivor set is not the five columns of B_2, B_3, and B_4")
+    g20, normalized = _check_gauss_2_0()
     return {
         "survivors": survivors,
         "gauss_2_0_norm_sq": g20,
@@ -202,7 +298,8 @@ def d5_ray():
     }
 
 
-def main():
+def main() -> None:
+    """Run all three replays and print structured summary lines."""
     named = d4_named_control()
     tensor = d4_tensor_calibration()
     ray = d5_ray()
