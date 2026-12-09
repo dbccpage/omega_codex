@@ -330,10 +330,16 @@ def _fraction_ceil(val: Fraction) -> int:
     return (val.numerator + val.denominator - 1) // val.denominator
 
 
+def _require_strict_int_bit(val: object) -> int:
+    if isinstance(val, bool) or not isinstance(val, int):
+        raise TypeError(f"GF(2) entry must be a strict int, got {type(val).__name__}")
+    return val & 1
+
+
 def _gf2_dot(a: Sequence[int], b: Sequence[int]) -> int:
     acc = 0
     for x, y in zip(a, b):
-        acc ^= (int(x) & 1) & (int(y) & 1)
+        acc ^= _require_strict_int_bit(x) & _require_strict_int_bit(y)
     return acc & 1
 
 
@@ -382,7 +388,7 @@ def extract_odd_parity_cycles(
     d1: Optional[GF2Matrix] = None,
 ) -> list[tuple[int, ...]]:
     """Collect GF(2) dual-kernel cycles c in ker(d0^T) with <c, residual> = 1 (mod 2)."""
-    bits = [int(x) & 1 for x in residual]
+    bits = [_require_strict_int_bit(x) for x in residual]
     if len(bits) != d0.rows:
         raise ValueError(f"residual length ({len(bits)}) must equal d0 rows ({d0.rows})")
 
@@ -392,7 +398,7 @@ def extract_odd_parity_cycles(
     cycles: list[tuple[int, ...]] = []
 
     def _maybe_add(vec: Sequence[int]) -> None:
-        t = tuple(int(x) & 1 for x in vec)
+        t = tuple(_require_strict_int_bit(x) for x in vec)
         if len(t) != d0.rows or sum(t) == 0:
             return
         if _gf2_dot(t, bits) != 1:
@@ -575,7 +581,7 @@ def verify_phi1_lp_dual_witness(
     primal_omega: Sequence[Fraction],
 ) -> tuple[bool, Fraction, tuple[Fraction, ...]]:
     """Independently verify exact rational primal-dual witness for the GF(2) odd-cut LP."""
-    bits = [int(x) & 1 for x in residual]
+    bits = [_require_strict_int_bit(x) for x in residual]
     num_edges = d0.rows
     if len(bits) != num_edges or len(primal_omega) != num_edges or len(cut_cycles) != len(dual_y):
         return False, Fraction(0), ()
@@ -635,7 +641,7 @@ def certify_coset_weight_lp_dual(
     for col in d0.transpose().data:
         if any(bit != 0 for bit in d1.mat_vec_mul(col)):
             raise ValueError("Complex is not nilpotent (d1 * d0 != 0)")
-    bits = [int(x) & 1 for x in residual]
+    bits = [_require_strict_int_bit(x) for x in residual]
     if len(bits) != d0.rows:
         raise ValueError(f"residual length ({len(bits)}) must equal d0 rows ({d0.rows})")
 

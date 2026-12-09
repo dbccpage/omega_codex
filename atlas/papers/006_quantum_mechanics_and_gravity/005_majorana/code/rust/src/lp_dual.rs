@@ -21,7 +21,7 @@ use num_traits::{Signed, ToPrimitive, Zero};
 
 use crate::complexes::ChainComplexGf2;
 use crate::gf2_terminalizer::GF2Matrix;
-use crate::harmonic::{l1_harmonic_projection, DEFAULT_BUDGET};
+use crate::harmonic::l1_harmonic_projection;
 
 /// Exact rational LP lower bound and dual witness receipt for $\Phi_1([r])$.
 #[derive(Debug, Clone, PartialEq, Eq)]
@@ -41,12 +41,15 @@ pub struct Phi1LpDualReceipt {
     pub authority_effect: String,
 }
 
-fn rational_ceil(val: &Rational) -> usize {
+fn rational_ceil(val: &Rational) -> Result<usize, String> {
     if !val.is_positive() {
-        return 0;
+        return Ok(0);
     }
     let ceil_r = val.ceil();
-    ceil_r.numer().to_usize().unwrap_or(usize::MAX)
+    ceil_r
+        .numer()
+        .to_usize()
+        .ok_or_else(|| "LP lower bound ceiling overflows usize".to_string())
 }
 
 fn gf2_dot(a: &[u8], b: &[u8]) -> u8 {
@@ -259,26 +262,23 @@ fn run_simplex(
         let Some(enter_col) = entering else {
             return Ok(());
         };
-        let mut leaving: Option<usize> = None;
-        let mut best_ratio: Option<Rational> = None;
+        let mut best: Option<(usize, Rational)> = None;
         for (i, row) in tableau.iter().enumerate() {
             if !row[enter_col].is_positive() {
                 continue;
             }
             let ratio = &row[rhs] / &row[enter_col];
-            let replace = match (&best_ratio, leaving) {
-                (None, _) => true,
-                (Some(cur_best), Some(cur_leave)) => {
-                    ratio < *cur_best || (ratio == *cur_best && basis[i] < basis[cur_leave])
+            let replace = match &best {
+                None => true,
+                Some((cur_leave, cur_best)) => {
+                    ratio < *cur_best || (ratio == *cur_best && basis[i] < basis[*cur_leave])
                 }
-                _ => unreachable!(),
             };
             if replace {
-                leaving = Some(i);
-                best_ratio = Some(ratio);
+                best = Some((i, ratio));
             }
         }
-        let leave_row = leaving.ok_or_else(|| "Linear program is unbounded".to_string())?;
+        let (leave_row, _) = best.ok_or_else(|| "Linear program is unbounded".to_string())?;
         simplex_pivot(tableau, cost, basis, leave_row, enter_col);
     }
 }
@@ -336,7 +336,9 @@ fn solve_standard_min_lp(
     }
 
     for row in &mut tableau {
-        let b_val = row.pop().unwrap_or_else(Rational::zero);
+        let b_val = row
+            .pop()
+            .ok_or_else(|| "Simplex tableau row unexpectedly empty".to_string())?;
         row.truncate(n);
         row.push(b_val);
     }
@@ -437,9 +439,11 @@ pub fn certify_coset_weight_lp_dual(
             complex.num_edges
         ));
     }
+    if budget == 0 {
+        return Err("Coset search budget must be >= 1".into());
+    }
     let bits: Vec<u8> = residual.iter().map(|&b| b & 1).collect();
-    let effective_budget = budget.max(1).min(DEFAULT_BUDGET.max(budget));
-    let proj = l1_harmonic_projection(&complex.d0, &bits, effective_budget)?;
+    let proj = l1_harmonic_projection(&complex.d0, &bits, budget)?;
     let cycles = extract_odd_parity_cycles(&complex.d0, &bits, Some(&complex.d1))?;
     let num_edges = complex.num_edges;
 
@@ -493,9 +497,11 @@ pub fn certify_coset_weight_lp_dual(
         (dual_obj, dual_y, primal_omega, z_vec, verified, duality_gap)
     };
 
-    let lp_ceiling = rational_ceil(&lp_val);
+    let lp_ceiling = rational_ceil(&lp_val)?;
     let lp_certifies_exact = lp_ceiling == proj.weight;
-    let exact_gap = ri(proj.weight as i64) - &lp_val;
+    let weight_i64 = i64::try_from(proj.weight)
+        .map_err(|_| "Coset upper bound overflows i64".to_string())?;
+    let exact_gap = ri(weight_i64) - &lp_val;
 
     Ok(Phi1LpDualReceipt {
         lp_lower_bound: lp_val,
@@ -517,6 +523,7 @@ pub fn certify_coset_weight_lp_dual(
 #[cfg(test)]
 mod tests {
     use super::*;
+    use crate::harmonic::DEFAULT_BUDGET;
     use crate::tetron::{build_tetron_array, logical_class_representative, Axis, Topology};
 
     #[test]
@@ -582,5 +589,6 @@ mod tests {
             &rcpt.primal_omega,
         );
         assert!(!ok);
+        assert!(certify_coset_weight_lp_dual(&complex, &col, 0).is_err());
     }
 }

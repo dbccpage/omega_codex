@@ -71,7 +71,9 @@ class Cyclotomic16:
     def __rsub__(self, other: int | Fraction) -> Cyclotomic16:
         if isinstance(other, bool):
             raise TypeError("Exact cyclotomic arithmetic refuses booleans.")
-        return Cyclotomic16([other]).__sub__(self)
+        if isinstance(other, (int, Fraction)):
+            return Cyclotomic16([other]).__sub__(self)
+        return NotImplemented
 
     def __neg__(self) -> Cyclotomic16:
         return Cyclotomic16([-c for c in self.coeffs])
@@ -406,6 +408,8 @@ def pfaffian_z2_invariant(mu: float, t: float = 1.0, delta: float = 1.0, L: int 
     In the topological phase |mu| < 2t, M = -1.
     In the trivial phase |mu| > 2t, M = +1.
     """
+    if isinstance(L, bool) or not isinstance(L, int):
+        raise TypeError(f"Finite Kitaev ring length L must be an int, got {type(L).__name__}")
     if L < 2:
         raise ValueError(f"Finite Kitaev ring requires L >= 2, got {L}")
 
@@ -430,6 +434,8 @@ def pfaffian_z2_invariant(mu: float, t: float = 1.0, delta: float = 1.0, L: int 
     pf_a = compute_skew_pfaffian(_assemble_matrix(antiperiodic=True))
     pf_p = compute_skew_pfaffian(_assemble_matrix(antiperiodic=False))
     prod = pf_a * pf_p
+    if abs(prod) <= 1e-12:
+        return 0
     return 1 if prod > 0 else -1
 
 
@@ -440,7 +446,16 @@ def exact_rational_pfaffian(matrix: Sequence[Sequence[Union[Fraction, int]]]) ->
         return Fraction(1)
     if n % 2 != 0:
         return Fraction(0)
-    M = [[Fraction(x) for x in row] for row in matrix]
+    M: List[List[Fraction]] = []
+    for row in matrix:
+        exact_row: List[Fraction] = []
+        for x in row:
+            if isinstance(x, bool) or not isinstance(x, (int, Fraction)):
+                raise TypeError(
+                    f"Exact rational Pfaffian requires int or Fraction entries, got {type(x).__name__}"
+                )
+            exact_row.append(Fraction(x))
+        M.append(exact_row)
     for i in range(n):
         if len(M[i]) != n:
             raise ValueError("Matrix must be square")
@@ -484,10 +499,12 @@ def kitaev_ring_bdg_matrix_q(
     twist: int,
 ) -> List[List[Fraction]]:
     """Exact rational skew-symmetric BdG matrix A_s matching engine_majorana::bdg_matrix."""
+    if isinstance(sites, bool) or not isinstance(sites, int):
+        raise TypeError(f"Finite Kitaev ring sites must be an int, got {type(sites).__name__}")
     if sites < 2:
         raise ValueError(f"Finite Kitaev ring requires sites >= 2, got {sites}")
-    if twist not in (1, -1):
-        raise ValueError(f"Boundary twist must be +1 or -1, got {twist}")
+    if isinstance(twist, bool) or not isinstance(twist, int) or twist not in (1, -1):
+        raise ValueError(f"Boundary twist must be +1 or -1, got {twist!r}")
     for val in (t, delta, mu):
         if isinstance(val, (float, bool)):
             raise TypeError("Exact Kitaev ring parameters must be int or Fraction")

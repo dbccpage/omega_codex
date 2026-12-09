@@ -159,6 +159,8 @@ def test_ising_fusion_and_exact_cyclotomic16_braid_relations():
         _ = 1.0 / ZETA  # type: ignore[operator]
     with pytest.raises(TypeError):
         _ = True / ZETA  # type: ignore[operator]
+    with pytest.raises(TypeError):
+        _ = "1" - ZETA  # type: ignore[operator]
 
     # Negative controls: mutating F or R breaks Yang-Baxter and hexagon equations
     R, F, B1, _ = IsingFusionAlgebra._braid_matrices_q16()
@@ -232,6 +234,22 @@ def test_pfaffian_z2_topological_invariant():
             assert pfaffian_z2_invariant(
                 mu=float(mu_q), t=float(t_q), delta=float(d_q), L=sites
             ) == kitaev_ring_parity_product(sites, t_q, d_q, mu_q)
+
+    # Gap-closing critical point |mu| == 2|t| yields zero Pfaffian product (0, not -1)
+    assert pfaffian_z2_invariant(mu=-2.0, t=1.0, delta=1.0, L=3) == 0
+    assert kitaev_ring_parity_product(3, 1, 1, -2) is None
+
+    # Strict bool/float refusal guards on exact Pfaffian and Kitaev BdG builders
+    from majorana_mzm_ising import exact_rational_pfaffian, kitaev_ring_bdg_matrix_q
+
+    with pytest.raises(TypeError):
+        exact_rational_pfaffian([[0, True], [-1, 0]])  # type: ignore[list-item]
+    with pytest.raises(TypeError):
+        exact_rational_pfaffian([[0.0, 1.0], [-1.0, 0.0]])  # type: ignore[list-item]
+    with pytest.raises(TypeError):
+        kitaev_ring_bdg_matrix_q(True, 1, 1, 0, 1)  # type: ignore[arg-type]
+    with pytest.raises(ValueError):
+        kitaev_ring_bdg_matrix_q(3, 1, 1, 0, True)  # type: ignore[arg-type]
 
 
 def test_lp_dual_exactness_and_fractional_gap_controls():

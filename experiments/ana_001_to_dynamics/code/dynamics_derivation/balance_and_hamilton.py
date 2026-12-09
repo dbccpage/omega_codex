@@ -268,23 +268,28 @@ def check_free_particle_noether(
     def translate(state: Tuple[Fraction, Fraction], a: Fraction) -> Tuple[Fraction, Fraction]:
         return (state[0] + a, state[1])
 
-    start = (q0, p0)
-    phi_then_t = translate(phi(start, dt), shift_a)
-    t_then_phi = phi(translate(start, shift_a), dt)
+    q0_f = _require_exact_rational(q0, "q0")
+    p0_f = _require_exact_rational(p0, "p0")
+    shift_f = _require_exact_rational(shift_a, "shift_a")
+    dt_f = _require_exact_rational(dt, "dt")
+    start = (q0_f, p0_f)
+    phi_then_t = translate(phi(start, dt_f), shift_f)
+    t_then_phi = phi(translate(start, shift_f), dt_f)
     if phi_then_t != t_then_phi:
         raise ValueError("translation failed to commute with free-particle flow")
-    if phi_then_t != (Fraction(83, 20), Fraction(13, 20)):
-        raise ValueError(f"unexpected endpoint for default sheet parameters: {phi_then_t}")
+    expected_endpoint = (q0_f + shift_f + dt_f * p0_f, p0_f)
+    if phi_then_t != expected_endpoint:
+        raise ValueError(f"unexpected endpoint: got {phi_then_t}, expected {expected_endpoint}")
     # Conserved Noether charge along stationary flow is p:
     h_start = Fraction(1, 2) * start[1] ** 2
-    h_end = Fraction(1, 2) * phi(start, dt)[1] ** 2
-    if h_start != h_end or phi(start, dt)[1] != p0:
+    h_end = Fraction(1, 2) * phi(start, dt_f)[1] ** 2
+    if h_start != h_end or phi(start, dt_f)[1] != p0_f:
         raise ValueError("momentum or Hamiltonian not conserved along free-particle flow")
     return {
         "start": start,
         "phi_then_translate": phi_then_t,
         "translate_then_phi": t_then_phi,
-        "conserved_momentum": p0,
+        "conserved_momentum": p0_f,
         "hamiltonian": h_start,
     }
 

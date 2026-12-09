@@ -287,10 +287,10 @@ def stage_s3_phase_blind_weights() -> StageReceipt:
 
 def stage_s4_double_slit_records() -> StageReceipt:
     """S4: Double-slit tensor composition, partial trace, overlap, V^2+D^2, rational dilation, quantum eraser."""
-    # Exact Q(i) partial trace check:
-    # Psi = a |L>|d_L> + b |R>|d_R> with a = 3/5, b = 4i/5, |d_L> = (1, 0), |d_R> = (3/5, 4/5):
+    # Exact Q(i) partial trace check with non-vanishing interference cross-term:
+    # Psi = a |L>|d_L> + b |R>|d_R> with a = 3/5, b = 4/5, |d_L> = (1, 0), |d_R> = (3/5, 4/5):
     a = GaussianRational.of(Fraction(3, 5), 0)
-    b = GaussianRational.of(0, Fraction(4, 5))
+    b = GaussianRational.of(Fraction(4, 5), 0)
     d_l = (GaussianRational.of(1), GaussianRational.of(0))
     d_r = (GaussianRational.of(Fraction(3, 5)), GaussianRational.of(Fraction(4, 5)))
     g_lr = inner_product_qi(d_l, d_r)  # <d_L | d_R> = 3/5
@@ -304,8 +304,9 @@ def stage_s4_double_slit_records() -> StageReceipt:
     # Screen point |+> = (1, 1)/sqrt(2), unnormalized amplitude a |d_L> + b |d_R>, P = ||a d_L + b d_R||^2:
     combined_det = tuple(a * d_l[k] + b * d_r[k] for k in range(2))
     p_direct = sum((x.norm_sq() for x in combined_det), Fraction(0))
-    p_formula = a.norm_sq() + b.norm_sq() + 2 * (a.conj() * b * g_lr).re
-    if p_direct != p_formula or rho_00 + rho_11 != 1:
+    interference_term = 2 * (a.conj() * b * g_lr).re
+    p_formula = a.norm_sq() + b.norm_sq() + interference_term
+    if interference_term != Fraction(72, 125) or p_direct != p_formula or rho_00 + rho_11 != 1:
         raise ValueError("exact Q(i) double-slit overlap formula mismatch")
     if rho_01 != rho_10.conj():
         raise ValueError("reduced density matrix not Hermitian")
@@ -361,12 +362,28 @@ def stage_s4_double_slit_records() -> StageReceipt:
     if prod != ident4:
         raise ValueError("rational dilation matrix is not unitary")
 
-    # Apply 3 steps to rho = [[1/2, 1/2], [1/2, 1/2]] using exact Kraus K0 = diag(1, 3/5), K1 = diag(0, 4/5):
+    # Apply 3 Stinespring dilation steps directly via Tr_E(U (rho_S (x) |0><0|) U^dag):
     coherences = []
-    coh = Fraction(1, 2)
+    half = GaussianRational.of(Fraction(1, 2))
+    zero_qi = GaussianRational.of(0)
+    rho_s = ((half, half), (half, half))
     for _ in range(3):
-        coh = coh * Fraction(3, 5)
-        coherences.append(coh)
+        rho_se = tuple(
+            tuple(
+                rho_s[r // 2][c // 2] if (r % 2 == 0 and c % 2 == 0) else zero_qi
+                for c in range(4)
+            )
+            for r in range(4)
+        )
+        evolved = mat_mul_qi(mat_mul_qi(u_dil, rho_se), u_dag)
+        rho_s = tuple(
+            tuple(
+                evolved[2 * i][2 * j] + evolved[2 * i + 1][2 * j + 1]
+                for j in range(2)
+            )
+            for i in range(2)
+        )
+        coherences.append(rho_s[0][1].re)
     if coherences != [Fraction(3, 10), Fraction(9, 50), Fraction(27, 250)]:
         raise ValueError("3-step dephasing coherence sequence mismatch")
 

@@ -512,7 +512,8 @@ def _shortest_odd_cycle_for_edge(
             node, p = curr, par
             while node != u or p != 0:
                 prev_info = parent[node][p]
-                assert prev_info is not None
+                if prev_info is None:
+                    raise RuntimeError("BFS parent chain missing while reconstructing parity cycle")
                 prev_node, prev_p, e_id = prev_info
                 cycle[e_id] ^= 1
                 node, p = prev_node, prev_p
@@ -546,7 +547,12 @@ def extract_odd_parity_cycles(
     cycles: List[Tuple[int, ...]] = []
 
     def _maybe_add(vec: Sequence[int]) -> None:
-        t = tuple(int(x) & 1 for x in vec)
+        bits_list: list[int] = []
+        for x in vec:
+            if isinstance(x, bool) or not isinstance(x, (int, np.integer)):
+                raise TypeError(f"GF(2) cycle entries must be integers, got {type(x).__name__}")
+            bits_list.append(int(x) & 1)
+        t = tuple(bits_list)
         if len(t) != d0.rows or sum(t) == 0:
             return
         if _gf2_dot(t, bits) != 1:

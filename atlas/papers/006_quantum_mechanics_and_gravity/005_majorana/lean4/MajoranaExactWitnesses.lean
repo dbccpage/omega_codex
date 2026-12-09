@@ -6,10 +6,10 @@
   1. Cleared-denominator Z[zeta_16] Ising fusion/braid/hexagon identities
      (d_sigma^2 = 2, F^2 = I, Yang-Baxter B1 B2 B1 = B2 B1 B2, and all
      four hexagon equations, resolving erratum MAJ-ISING-BRAID-CHECK / TFQ-1171).
-  2. Universal finite weak-duality theorem for odd-parity-cut packing over Nat
+  2. General finite weak-duality theorem for odd-parity-cut packing over Nat
      with cleared positive denominators (D_w * sum y_i <= D_y * sum w_e),
      closing MAJ-OPEN-LP-DUAL-CERTIFIED-CEILING / TFQ-1181.
-  3. Universal linear measurement kernel blindness vs augmented probe separation
+  3. General linear measurement kernel blindness vs augmented probe separation
      over Int, supporting MAJ-OPEN-EVIDENCE-ADEQUACY / TFQ-1182.
 
   Zero Mathlib. Zero `sorry`. Zero `native_decide`.
@@ -153,7 +153,7 @@ theorem z16_ising_hexagon_all (d e : Bool) :
   cases d <;> cases e <;> decide
 
 -- ============================================================================
--- 2. Universal Odd-Parity-Cut LP Weak Duality (TFQ-1181)
+-- 2. General Odd-Parity-Cut LP Weak Duality (TFQ-1181)
 -- ============================================================================
 
 private def sumList : List Nat → Nat
@@ -223,7 +223,7 @@ def edgeDualSum (c : Nat → Nat → Bool) (y : Nat → Nat) (cuts : List Nat) (
   sumList (cuts.map (fun i => if c i e then y i else 0))
 
 /--
-  Universal rational LP weak duality for odd-parity-cut packing with cleared
+  General rational LP weak duality for odd-parity-cut packing with cleared
   denominators Dw (primal w_e / Dw) and Dy (dual y_i / Dy):
   If every cut i has Dw <= sum_{e in cut i} w_e and every edge e has
   sum_{i containing e} y_i <= Dy, then Dw * sum_i y_i <= Dy * sum_e w_e,

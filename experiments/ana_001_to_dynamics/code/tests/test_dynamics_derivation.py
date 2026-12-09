@@ -183,3 +183,16 @@ def test_gaussian_rational_strict_constructor_and_type_boundaries() -> None:
         _ = g / fake  # type: ignore[operator]
     with pytest.raises(TypeError):
         _ = g + 1  # type: ignore[operator]
+
+
+def test_free_particle_noether_accepts_non_default_rationals() -> None:
+    res = check_free_particle_noether(
+        q0=Fraction(1, 3),
+        p0=Fraction(2, 5),
+        shift_a=Fraction(7, 4),
+        dt=Fraction(3),
+    )
+    expected_q = Fraction(1, 3) + Fraction(7, 4) + Fraction(3) * Fraction(2, 5)
+    assert res["phi_then_translate"] == (expected_q, Fraction(2, 5))
+    assert res["translate_then_phi"] == (expected_q, Fraction(2, 5))
+    assert res["conserved_momentum"] == Fraction(2, 5)

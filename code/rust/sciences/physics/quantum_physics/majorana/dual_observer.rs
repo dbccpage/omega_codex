@@ -173,6 +173,9 @@ pub fn audit_measurement_map_q(
     rho_topo: &[Rational],
     rho_abs: &[Rational],
 ) -> Result<KernelAdequacyReceipt, String> {
+    if measurement_rows.is_empty() {
+        return Err("measurement_rows must be non-empty".into());
+    }
     if rho_topo.len() != rho_abs.len() {
         return Err("rho_topo and rho_abs dimension mismatch".into());
     }
@@ -190,6 +193,9 @@ pub fn audit_measurement_map_q(
         .zip(rho_abs.iter())
         .map(|(a, b)| a - b)
         .collect();
+    if delta.iter().all(|v| v.is_zero()) {
+        return Err("rho_topo and rho_abs are identical; adequacy separation is undefined".into());
+    }
     let mut residual = Vec::with_capacity(measurement_rows.len());
     let mut sep_l1 = Rational::zero();
     for row in measurement_rows {
@@ -249,10 +255,10 @@ pub fn audit_kitaev_ring_twist(
             .map_err(|e| e.to_string())?;
     let twist_separates =
         matches!((trivial_parity_product, topological_parity_product), (Some(a), Some(b)) if a != b);
-    let status = if twist_separates {
-        "SEPARATED".to_string()
-    } else {
-        "DETECTOR_INADEQUATE".to_string()
+    let status = match (trivial_parity_product, topological_parity_product) {
+        (None, _) | (_, None) => "UNDETERMINED_ZERO_MODE".to_string(),
+        (Some(a), Some(b)) if a != b => "SEPARATED".to_string(),
+        _ => "DETECTOR_INADEQUATE".to_string(),
     };
     Ok(KitaevTwistAdequacyReceipt {
         sites,
@@ -472,6 +478,23 @@ mod tests {
         assert_eq!(twist.topological_parity_product, Some(-1));
         assert!(twist.twist_separates);
         assert_eq!(twist.status, "SEPARATED");
+
+        // Negative controls: empty measurement map, identical states, and gap-closing zero mode
+        assert!(audit_measurement_map_q(&[], &rho_topo, &rho_abs).is_err());
+        assert!(audit_measurement_map_q(&augmented_map, &rho_topo, &rho_topo).is_err());
+        let gap_close = audit_kitaev_ring_twist(
+            3,
+            &ri(0),
+            &ri(0),
+            &ri(-1),
+            &rq(1, 2),
+            &rq(1, 2),
+            &ri(-1),
+        )
+        .unwrap();
+        assert_eq!(gap_close.topological_parity_product, None);
+        assert!(!gap_close.twist_separates);
+        assert_eq!(gap_close.status, "UNDETERMINED_ZERO_MODE");
     }
 }
 
