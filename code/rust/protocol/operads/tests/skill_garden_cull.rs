@@ -158,6 +158,60 @@ fn ledger_span_gate_is_exact_to_the_microsecond() {
     );
 }
 
+#[test]
+fn candidate_ceiling_handles_high_precision_and_scientific_unit_ratios_without_overflow() {
+    let roster_35: Vec<String> = (0..35).map(|i| format!("skill_{i}")).collect();
+    let roster_refs: Vec<&str> = roster_35.iter().map(String::as_str).collect();
+    let wide = "0.33333333333333333333333333333333333333";
+
+    // Zero candidates against a 38-digit fraction must never overflow into a false refusal.
+    let zero_candidates = execute(&nominate(wide, &roster_refs, &[], 90 * DAY_US))
+        .expect("zero candidates against 38-digit ceiling");
+    assert!(
+        refusal_text(&zero_candidates).is_empty(),
+        "0/35 must not exceed {wide}: {}",
+        refusal_text(&zero_candidates)
+    );
+
+    // 1/3 strictly exceeds the 38-digit truncation and reports 33%, never u128::MAX%.
+    let over_wide = execute(&nominate(wide, &["a", "b", "dead"], &["dead"], 90 * DAY_US))
+        .expect("1/3 against 38-digit ceiling");
+    let over_text = refusal_text(&over_wide);
+    assert!(
+        over_text.contains("above the 33% ceiling"),
+        "expected exact 33% ceiling message, got: {over_text}"
+    );
+
+    // Scientific notation and trailing zeros beyond 38 digits represent exact unit fractions.
+    let sci = execute(&nominate(
+        "2.5e-1",
+        &["a", "b", "c", "dead"],
+        &["dead"],
+        90 * DAY_US,
+    ))
+    .expect("scientific notation 2.5e-1");
+    assert!(
+        refusal_text(&sci).is_empty(),
+        "1/4 equals 2.5e-1: {}",
+        refusal_text(&sci)
+    );
+    assert_eq!(sci["candidates"].as_array().expect("candidates").len(), 1);
+
+    let trailing_zeros = "0.5000000000000000000000000000000000000000";
+    let half = execute(&nominate(
+        trailing_zeros,
+        &["a", "dead"],
+        &["dead"],
+        90 * DAY_US,
+    ))
+    .expect("trailing zeros beyond 38 digits");
+    assert!(
+        refusal_text(&half).is_empty(),
+        "1/2 equals 0.5 with trailing zeros: {}",
+        refusal_text(&half)
+    );
+}
+
 // Origin: code/rust/src/protocol/operads/tests/skill_garden_cull.rs
 // Claim: urn:omega:crates_rs:tests:skill-garden-cull:l4-production-boundary:v1
 // AuthorityEffect: None
