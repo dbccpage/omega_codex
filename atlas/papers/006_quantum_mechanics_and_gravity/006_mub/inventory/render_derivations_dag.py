@@ -96,6 +96,25 @@ def verify(dag, *, source_files, read):
                 for sub in val.get("subroutes", []):
                     if sub not in nodes:
                         raise ValueError(f"unknown zero-import subroute {sub}")
+    if "superseded_edition" in dag:
+        old = dag["superseded_edition"]
+        if old["path"] != dag["supersedes"]:
+            raise ValueError("superseded edition path differs from supersedes")
+        earlier = {node["id"]: node for node in old["nodes"]}
+        if len(earlier) != len(old["nodes"]) or earlier.keys() - nodes.keys():
+            raise ValueError("superseded edition node missing from the current DAG")
+        expected = []
+        for node in old["nodes"]:
+            name = node["id"]
+            change = {"id": name}
+            for field in ("status", "depends_on"):
+                if node[field] != nodes[name][field]:
+                    change[f"earlier_{field}"] = node[field]
+                    change[f"current_{field}"] = nodes[name][field]
+            if len(change) > 1:
+                expected.append(change)
+        if old["changes"] != expected:
+            raise ValueError("superseded edition change list differs from the recomputed status and dependency changes")
 
 
 def evidence_link(path):
@@ -154,6 +173,26 @@ def render(dag):
             + zr.get("firewall_rule", ""), "",
             " · ".join(route_items), "",
         ])
+    if "superseded_edition" in dag:
+        old = dag["superseded_edition"]
+        lines.extend([
+            "## Superseded edition", "",
+            f"[{Path(old['path']).name}]({Path(old['path']).name}) (schema {old['schema_version']}, "
+            f"baseline `{old['baseline_git_head'][:10]}`) asked: {old['target_question']}", "",
+            old["disposition"], "",
+            "| Node | Earlier status | Current status | Earlier dependencies | Current dependencies |",
+            "| --- | --- | --- | --- | --- |",
+        ])
+        for change in old["changes"]:
+            name = change["id"]
+            cells = [
+                f"`{change['earlier_status']}`" if "earlier_status" in change else "same",
+                f"`{change['current_status']}`" if "current_status" in change else "same",
+                ", ".join(change["earlier_depends_on"]) or "none" if "earlier_depends_on" in change else "same",
+                ", ".join(change["current_depends_on"]) or "none" if "current_depends_on" in change else "same",
+            ]
+            lines.append(f"| [{name}](#{name.lower()}) | " + " | ".join(cells) + " |")
+        lines.append("")
     lines.extend([
         "## Supporting Fourier results", "",
         " → ".join(f"[{name}](#{name.lower()})" for name in dag["fourier_witness_route"]), "",

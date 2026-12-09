@@ -1196,6 +1196,27 @@ Target [GOAL-N6-EQ-3](#goal-n6-eq-3) via [GOAL-EXH](#goal-exh). Zero IMPORTED, I
 
 `quantitative_global_gap`: [GOAL-GLOBAL-GAP-LOCAL](#goal-global-gap-local) ([Q6-WITNESS-LOCAL](#q6-witness-local), [ROUTE-QUANTITATIVE-LANDING](#route-quantitative-landing), [ROUTE-POLYNOMIAL-GAP](#route-polynomial-gap)) · `local_fourier_landing`: [GOAL-LOCAL-FOURIER](#goal-local-fourier) · `cwt_topology_and_cover`: [GOAL-CT-CHAIN](#goal-ct-chain) · `mmvw_conjecture2_and_szollosi`: [GOAL-MMVW-CHAIN](#goal-mmvw-chain) · `direct_h6_zero_float_cover`: [GOAL-OAI-DIRECT-CHAIN](#goal-oai-direct-chain) · `jaswal_backup`: [GOAL-J-CHAIN](#goal-j-chain)
 
+## Superseded edition
+
+[mub_derivations_dag.json](mub_derivations_dag.json) (schema 1.0.0, baseline `436db19bbf`) asked: Establish N(6) = 3 (equivalently N(6) < 4 given certified N(6) >= 3) and extract atlas/papers/006_quantum_mechanics_and_gravity/006_mub as a standalone Apache-2.0 / CC BY 4.0 dual-language (Rust + Python + Lean 4) repository.
+
+Every node of the earlier edition keeps its ID in nodes, and the current entries govern. Status and dependency changes are listed below. The earlier titles, terms and evidence paths are kept verbatim in nodes here. Those evidence paths use retired prefixes (fm/lean/MUB/ and code/rust/math/mub/<file>.rs). They are history, not checked evidence.
+
+| Node | Earlier status | Current status | Earlier dependencies | Current dependencies |
+| --- | --- | --- | --- | --- |
+| [DAG-04](#dag-04) | same | same | DAG-01 | none |
+| [DAG-07](#dag-07) | `CERTIFIED` | `IMPORTED_AND_LOCAL` | none | DAG-01 |
+| [CT-01](#ct-01) | `CERTIFIED` | `INDEX_REPLAYED` | DAG-05 | none |
+| [NEXT-CT-2](#next-ct-2) | same | same | NEXT-CT-1 | NEXT-CT-1, DAG-08 |
+| [J-01](#j-01) | `CERTIFIED` | `INDEX_REPLAYED` | DAG-06 | none |
+| [OPT-J-1](#opt-j-1) | same | same | J-01 | J-01, J-CLOCK-ANALYTIC, DAG-06 |
+| [W-01](#w-01) | same | same | DAG-05 | none |
+| [NEXT-W-1](#next-w-1) | same | same | W-01 | FOURIER-INDEX-GAP, FOURIER-TRANSPORT |
+| [RAY-TILES](#ray-tiles) | same | same | none | RAY-PROJECTION-D |
+| [NEXT-RAY-COVER](#next-ray-cover) | same | same | RAY-SEEDS, RAY-FOURIER, RAY-TILES | none |
+| [GOAL-EXH](#goal-exh) | same | same | NEXT-CT-3, NEXT-W-1, OPT-J-1, NEXT-RAY-COVER | GOAL-GLOBAL-GAP-LOCAL, GOAL-LOCAL-FOURIER, GOAL-CT-CHAIN, GOAL-MMVW-CHAIN, GOAL-OAI-DIRECT-CHAIN, GOAL-J-CHAIN |
+| [D10-01](#d10-01) | `CERTIFIED` | `SCOPED` | none | DAG-03 |
+
 ## Supporting Fourier results
 
 [FOURIER-TRIPLE-CLASS](#fourier-triple-class) → [FOURIER-TRANSPORT](#fourier-transport) → [FOURIER-RAY-COVER](#fourier-ray-cover) → [FOURIER-INDEX-GAP](#fourier-index-gap) → [GOAL-FOURIER-N6](#goal-fourier-n6)
