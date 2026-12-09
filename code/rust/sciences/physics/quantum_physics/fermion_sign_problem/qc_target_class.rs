@@ -7,7 +7,7 @@
 use num_bigint::BigInt;
 use num_rational::BigRational;
 
-use crate::bqnf::{route_packet, SignPacketMetrics};
+use crate::bqnf::{route_packet, SignPacketMetrics, TerminalRoute};
 use crate::gin::audit_kitaev_chain_majorana;
 
 fn packet(disjoint: bool, defect: i64) -> SignPacketMetrics {
@@ -18,18 +18,6 @@ fn packet(disjoint: bool, defect: i64) -> SignPacketMetrics {
         BigRational::from(BigInt::from(0)),
         true,
     )
-}
-
-pub fn defect_changes_non_disjoint_route() -> bool {
-    route_packet(&packet(false, 0)) != route_packet(&packet(false, 1))
-}
-
-pub fn disjoint_route_ignores_this_defect() -> bool {
-    route_packet(&packet(true, 0)) == route_packet(&packet(true, 1))
-}
-
-pub fn open_route_differs_from_disjoint_route() -> bool {
-    route_packet(&packet(false, 1)) != route_packet(&packet(true, 1))
 }
 
 /// Recomputes the bond-list isolation flag from the receipt sets.
@@ -49,43 +37,48 @@ mod tests {
 
     #[test]
     fn closure_defect_is_not_sufficient_for_every_packet() {
-        assert_ne!(
-            route_packet(&packet(false, 0)),
-            route_packet(&packet(false, 1))
+        assert_eq!(route_packet(&packet(false, 0)), TerminalRoute::ExactRepair);
+        assert_eq!(
+            route_packet(&packet(false, 1)),
+            TerminalRoute::OpenSignObstruction
         );
         assert_eq!(
             route_packet(&packet(true, 0)),
-            route_packet(&packet(true, 1))
+            TerminalRoute::SplitBrainRefusal
+        );
+        assert_eq!(
+            route_packet(&packet(true, 1)),
+            TerminalRoute::SplitBrainRefusal
         );
         assert_ne!(
-            route_packet(&packet(false, 1)),
-            route_packet(&packet(true, 1))
+            route_packet(&packet(true, 0)),
+            TerminalRoute::OpenSignObstruction
         );
-        assert!(defect_changes_non_disjoint_route());
-        assert!(disjoint_route_ignores_this_defect());
-        assert!(open_route_differs_from_disjoint_route());
     }
 
     #[test]
     fn kitaev_bond_list_isolation_is_recomputed_from_the_receipt() {
-        assert!(audit_kitaev_chain_majorana(1).is_err());
-        let receipt = audit_kitaev_chain_majorana(2).unwrap();
+        assert_eq!(
+            bond_list_flag_matches_sets(0).expect_err("L = 0 is below the audit site floor"),
+            audit_kitaev_chain_majorana(0).expect_err("L = 0 is below the audit site floor")
+        );
+        assert_eq!(
+            bond_list_flag_matches_sets(1).expect_err("L = 1 is below the audit site floor"),
+            audit_kitaev_chain_majorana(1).expect_err("L = 1 is below the audit site floor")
+        );
+        assert_eq!(
+            bond_list_flag_matches_sets(2).expect("L = 2 is inside the audit site floor"),
+            true
+        );
+        let receipt = audit_kitaev_chain_majorana(2).expect("L = 2 is inside the audit site floor");
         let isolated = receipt
             .unpaired_zero_modes
             .iter()
             .all(|edge| !receipt.bulk_bonded_modes.contains(edge));
         assert_eq!(receipt.is_boundary_isolated, isolated);
         assert_eq!(
-            bond_list_flag_matches_sets(2),
-            Ok(receipt.is_boundary_isolated == isolated)
-        );
-        assert_eq!(
             receipt.total_modes_audited,
             receipt.chain_length_l.saturating_mul(2)
-        );
-        assert_ne!(
-            isolated,
-            route_packet(&packet(false, 0)) == route_packet(&packet(false, 1))
         );
     }
 }
