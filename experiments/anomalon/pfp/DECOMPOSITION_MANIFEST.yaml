@@ -11,7 +11,7 @@ terms:
     experiments/anomalon/pfp/DESIGN.md,
     code/rust/runtime/symbol_host_runtime/,
     code/rust/protocol/pfp_operads/, and
-    code/rust/anomalon/crates_rs/
+    code/rust/anomalon/omega_engine/crates_rs/
   supplies_terms: >-
     Disjoint Wave 1 file-level ownership manifest for Topic 2 (pfp),
     verified disk file counts, World B/C Rust cross-references,
@@ -60,23 +60,10 @@ owned_pfp_paths:
     kind: directory
     file_count: 20
     disposition: retain_v4_35_0_symbol_game_kernel_roots_for_rq_pfp_02_parity_checks
-  - path: experiments/pfp/governance
-    kind: directory
-    file_count: 371
-    raw_disk_file_count: 372
-    disposition: retain_governance_checkers_and_audit_absent_scoring_links
   - path: experiments/pfp/dag
     kind: directory
     file_count: 3715
     disposition: retain_pfp_local_dag_and_reviews_distinct_from_repo_root_dag
-  - path: experiments/pfp/atlas
-    kind: directory
-    file_count: 4803
-    disposition: retain_pfp_atlas_archive_and_claim_ledgers_read_only
-  - path: experiments/pfp/plans
-    kind: directory
-    file_count: 8
-    disposition: retain_00_to_07_migration_plans_untouched_note_9_review_reports_reside_under_experiments_pfp_docs
   - path: experiments/pfp/tests
     kind: directory
     file_count: 57
@@ -145,19 +132,19 @@ owned_pfp_paths:
     disposition: decompose_sequential_ablation_exact_rational_statistics
 
 owned_woland_paths:
-  - path: experiments/woland/07_PFP_CODEX_STRATEGIES_WORKFLOWS_EIS_PCIV.md
+  - path: experiments/anomalon/woland/07_PFP_CODEX_STRATEGIES_WORKFLOWS_EIS_PCIV.md
     kind: file
     file_count: 1
     disposition: extract_pfp_workflow_and_strategy_crosswalk
-  - path: experiments/woland/08_ANOMALON_PFP_AND_CROSS_REPO_EVOLUTION.md
+  - path: experiments/anomalon/woland/08_ANOMALON_PFP_AND_CROSS_REPO_EVOLUTION.md
     kind: file
     file_count: 1
     disposition: extract_cross_repo_pfp_evolution_and_projection_shelf_specs
-  - path: experiments/woland/design/01_MODERN_SYMBOL_GAME_PFP.md
+  - path: experiments/anomalon/woland/design/01_MODERN_SYMBOL_GAME_PFP.md
     kind: file
     file_count: 1
     disposition: extract_symbol_game_protocol_v2_and_copp_v2_negative_control
-  - path: experiments/woland/design/P1_MODERN_SYMBOL_GAME_PFP.md
+  - path: experiments/anomalon/woland/design/P1_MODERN_SYMBOL_GAME_PFP.md
     kind: file
     file_count: 1
     disposition: extract_pillar1_modern_symbol_game_seam_contract
@@ -176,39 +163,40 @@ world_b_rust_owners:
   - path: code/rust/protocol/pfp_operads
     crate_name: pfp_operads
     kind: directory
-    file_count: 170
+    file_count: 174
     notes: >-
-      Hosts 42 wf* family modules; co-referenced with Topic 3 (operads) for
-      remaining wf19/wf41/wf51 Rust coverage and duplicate immune.rs retirement
+      Hosts 45 wf* family modules in families/ (wf06.rs through wf49.rs and
+      wf51.rs, including wf19.rs, wf41.rs, and wf51.rs). wf50.rs is absent.
+      Duplicate immune.rs remains. Co-referenced with Topic 3 (operads).
 
 world_c_rust_references:
-  - path: code/rust/anomalon/crates_rs/omega_symbol_game_runtime
+  - path: code/rust/anomalon/omega_engine/crates_rs/omega_symbol_game_runtime
     kind: directory
     file_count: 80
     tag: "[UNCOMPILED_UNVERIFIED]"
     status: ON_DISK_SNAPSHOT
     notes: Includes src/symbol_game_host.rs and #1778 lean_verify.rs reference
-  - path: code/rust/anomalon/crates_rs/omega_symbol_game
+  - path: code/rust/anomalon/omega_engine/crates_rs/omega_symbol_game
     kind: directory
     file_count: 131
     tag: "[UNCOMPILED_UNVERIFIED]"
     status: ON_DISK_SNAPSHOT
     notes: Binary dispatch and turn-host snapshot unwired from code/rust/Cargo.toml
-  - path: code/rust/anomalon/crates_rs/omega_context_verify
+  - path: code/rust/anomalon/omega_engine/crates_rs/omega_context_verify
     kind: directory
     file_count: 4
     tag: "[UNCOMPILED_UNVERIFIED]"
     status: ON_DISK_SNAPSHOT
     notes: Context verification crate snapshot unwired from code/rust/Cargo.toml
-  - path: code/rust/anomalon/crates_rs/omega_replay
+  - path: code/rust/anomalon/omega_engine/crates_rs/omega_replay
     kind: directory
-    file_count: 0
+    file_count: 20
     tag: "[UNCOMPILED_UNVERIFIED]"
-    status: ABSENT_ON_DISK
+    status: ON_DISK_SNAPSHOT
     notes: >-
-      Crate directory absent under code/rust/anomalon/crates_rs/;
-      matched test directory code/rust/anomalon/crates_rs/tests/omega_replay
-      exists on disk (4 files) corresponding to World B code/rust/core/replay
+      The crate is on disk at this path (20 files) and stays unwired from
+      code/rust/Cargo.toml. The older code/rust/anomalon/crates_rs/tests/omega_replay
+      path is absent.
 
 read_only_dependencies:
   - path: experiments/pfp/pfp/ffi.py
@@ -235,22 +223,19 @@ read_only_dependencies:
   - path: experiments/pfp/pfp_core/civilization.py
     owner_topic: pciv
     role: Prompt lineage and evolutionary helpers
-  - path: experiments/pfp/code/rust
-    owner_topic: archival_reference
-    role: Frozen historical 41-member Cargo snapshot (superseded by World B per D-wo_005-1)
   - path: experiments/pfp/docs/GUEST_SHOWCASE_V1RC.md
     owner_topic: pfp_docs_reference
     role: Guest showcase spec on disk under docs/ (historical plans/ link moved)
-  - path: experiments/pfp/docs/research/2026_11_05_committee_report.md
+  - path: experiments/pfp/docs/2026_11_05_committee_report.md
     owner_topic: pfp_docs_reference
     role: Committee report documenting the 7 WF1..WF5 defects
-  - path: experiments/pfp/docs/governance/rust_ownership_ruling_2026-11-16.md
+  - path: experiments/pfp/docs/rust_ownership_ruling_2026-11-16.md
     owner_topic: pfp_docs_reference
     role: Unruled D-wo_005-1 ruling packet
-  - path: education/anomalon/000_oepfp
+  - path: experiments/anomalon/000_oepfp
     owner_topic: education
     role: Educational reference for PFP protocol core and ThymusScreening.lean
-  - path: education/anomalon/001_oelggr
+  - path: experiments/anomalon/001_oelggr
     owner_topic: education
     role: Educational reference for LGGR workflow semantics
 
@@ -336,7 +321,7 @@ negative_controls_retained:
       Zero holdout delta in 6-arm sealed curriculum replay (full loop equals PFP alone);
       .github/workflows/deploy_showcase_v1rc.yml and experiments/pfp/lean4/PfpKernel.lean are absent on disk
   - id: "14.30x"
-    location: experiments/woland/design/01_MODERN_SYMBOL_GAME_PFP.md
+    location: experiments/anomalon/woland/design/01_MODERN_SYMBOL_GAME_PFP.md
     secondary_location: experiments/pfp/docs/04_CRITIQUE_AND_DISSENT_RECORD.md
     finding: >-
       COPP-v2-COMPACT (14.30x lexical compression ratio, 18,162 -> 1,270 tokens in pilot_008)

@@ -45,15 +45,6 @@ def _disk_file_count(rel_path: str) -> int:
     )
 
 
-def _disk_byte_count(rel_path: str) -> int:
-    target = REPO_ROOT / rel_path
-    return sum(
-        item.stat().st_size
-        for item in target.rglob("*")
-        if item.is_file() and "__pycache__" not in item.parts and item.suffix != ".pyc"
-    )
-
-
 def test_decomposition_manifest_schema_and_exact_disk_counts() -> None:
     manifest = yaml.safe_load(MANIFEST_PATH.read_text(encoding="utf-8"))
     assert manifest["schema_version"] == "moscow.wave1_decomposition_manifest.v1"
@@ -65,40 +56,29 @@ def test_decomposition_manifest_schema_and_exact_disk_counts() -> None:
 
     expected_pfp_paths = [
         "experiments/pfp/ops/adversary",
-        "experiments/pfp/code/rust/core_adversary",
         "experiments/pfp/docs/02_REVIEW_NOTES_WOLAND_AND_RUST_RUNTIME.md",
         "experiments/pfp/docs/08_WOLAND_INTEGRATION_ARCHITECTURE.md",
-        "experiments/pfp/docs/governance/rust_ownership_ruling_2026-11-16.md",
+        "experiments/pfp/docs/rust_ownership_ruling_2026-11-16.md",
     ]
     assert [entry["path"] for entry in manifest["owned_pfp_paths"]] == expected_pfp_paths
 
     expected_woland_paths = [
-        "experiments/woland/00_INDEX.md",
-        "experiments/woland/01_WOLAND_PYTHON_CORE_AND_SWARM.md",
-        "experiments/woland/02_WOLAND_RETINUE_GATES_AND_TEAMWORK.md",
-        "experiments/woland/03_WOLAND_RESEARCH_PROVIDERS_AND_DIGESTION.md",
-        "experiments/woland/04_WOLAND_TESTS_AND_EVIDENCE_LEDGER.md",
-        "experiments/woland/05_RUST_CRATES_WOLAND_AND_SYMBOL_GAME.md",
-        "experiments/woland/90_DECOMPOSITION_AND_RECOMPOSITION_BLUEPRINT.md",
-        "experiments/woland/FILE_COVERAGE_LEDGER.md",
-        "experiments/woland/design/00_DESIGN_INDEX.md",
-        "experiments/woland/design/04_DDC_COHOMOLOGY_AND_WOLAND_TASKS.md",
-        "experiments/woland/design/05_AUTOPOIETIC_SWARM_ARCHITECTURE_AND_PROMPTS.md",
-        "experiments/woland/design/P0_SHARED_SPINE_LOCK.md",
-        "experiments/woland/design/P4_DDC_COHOMOLOGY_AND_WOLAND_TASKS.md",
-        "experiments/woland/design/P5_CROSS_PILLAR_SEAM_GLUING.md",
-        "experiments/woland/_archive",
+        "experiments/anomalon/woland/00_INDEX.md",
+        "experiments/anomalon/woland/01_WOLAND_PYTHON_CORE_AND_SWARM.md",
+        "experiments/anomalon/woland/02_WOLAND_RETINUE_GATES_AND_TEAMWORK.md",
+        "experiments/anomalon/woland/03_WOLAND_RESEARCH_PROVIDERS_AND_DIGESTION.md",
+        "experiments/anomalon/woland/04_WOLAND_TESTS_AND_EVIDENCE_LEDGER.md",
+        "experiments/anomalon/woland/05_RUST_CRATES_WOLAND_AND_SYMBOL_GAME.md",
+        "experiments/anomalon/woland/90_DECOMPOSITION_AND_RECOMPOSITION_BLUEPRINT.md",
+        "experiments/anomalon/woland/FILE_COVERAGE_LEDGER.md",
+        "experiments/anomalon/woland/design/00_DESIGN_INDEX.md",
+        "experiments/anomalon/woland/design/04_DDC_COHOMOLOGY_AND_WOLAND_TASKS.md",
+        "experiments/anomalon/woland/design/05_AUTOPOIETIC_SWARM_ARCHITECTURE_AND_PROMPTS.md",
+        "experiments/anomalon/woland/design/P0_SHARED_SPINE_LOCK.md",
+        "experiments/anomalon/woland/design/P4_DDC_COHOMOLOGY_AND_WOLAND_TASKS.md",
+        "experiments/anomalon/woland/design/P5_CROSS_PILLAR_SEAM_GLUING.md",
     ]
     assert [entry["path"] for entry in manifest["owned_woland_paths"]] == expected_woland_paths
-
-    archive_entries = [
-        entry
-        for entry in manifest["owned_woland_paths"]
-        if entry["path"] == "experiments/woland/_archive"
-    ]
-    assert len(archive_entries) == 1
-    assert archive_entries[0]["disposition"] == "QUARANTINE_ARCHIVE"
-    assert archive_entries[0]["byte_count"] == _disk_byte_count("experiments/woland/_archive")
 
     for section in (
         "owned_pfp_paths",
