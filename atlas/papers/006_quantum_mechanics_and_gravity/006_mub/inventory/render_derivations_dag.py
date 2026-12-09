@@ -59,6 +59,43 @@ def verify(dag, *, source_files, read):
     for name in [*route["local_inputs"], route["blocking_obligation"], *route["conclusion"]]:
         if name not in nodes:
             raise ValueError(f"unknown local route step {name}")
+    in_deg = {name: 0 for name in nodes}
+    for node in dag["nodes"]:
+        for dep in node["depends_on"]:
+            in_deg[dep] += 1
+    isolated = [name for name, node in nodes.items() if not node["depends_on"] and in_deg[name] == 0]
+    if isolated:
+        raise ValueError(f"isolated DAG nodes without edges: {', '.join(isolated)}")
+    imported_statuses = {"IMPORTED", "IMPORTED_AND_LOCAL", "PROVED_WITH_IMPORTED_RESULTS", "CONDITIONAL"}
+    for zero_import_root in ("GOAL-N6-EQ-3", "GOAL-EXH", "GOAL-GLOBAL-GAP-LOCAL"):
+        if zero_import_root in nodes:
+            seen = set()
+            stack = [zero_import_root]
+            while stack:
+                cur = stack.pop()
+                if cur in seen:
+                    continue
+                seen.add(cur)
+                if nodes[cur]["status"] in imported_statuses:
+                    raise ValueError(
+                        f"zero-import cone for {zero_import_root} reaches imported node {cur} ({nodes[cur]['status']})"
+                    )
+                stack.extend(nodes[cur]["depends_on"])
+    if "zero_import_routes_to_n6_eq_3" in dag:
+        zr = dag["zero_import_routes_to_n6_eq_3"]
+        for key in (zr.get("target"), zr.get("convergence_gate")):
+            if key not in nodes:
+                raise ValueError(f"unknown zero-import target {key}")
+        for val in zr.get("routes", {}).values():
+            if isinstance(val, str):
+                if val not in nodes:
+                    raise ValueError(f"unknown zero-import route node {val}")
+            elif isinstance(val, dict):
+                if val.get("node") not in nodes:
+                    raise ValueError(f"unknown zero-import route node {val.get('node')}")
+                for sub in val.get("subroutes", []):
+                    if sub not in nodes:
+                        raise ValueError(f"unknown zero-import subroute {sub}")
 
 
 def evidence_link(path):
@@ -73,7 +110,7 @@ def render(dag):
     lines = [
         f"# {dag['target_question']}", "",
         f"The [global witness](#{dag['target_node'].lower()}) is the sole active target. "
-        "[The indexed witness](#q6-witness) proves an explicit gap on imported symmetry and single-ray terms. "
+        "[The indexed witness](#q6-witness) establishes an explicit gap on imported symmetry and single-ray terms. "
         "The quantitative landing and direct polynomial routes remain open for an independent proof. "
         "[What remains](docs/what_remains.md) · [Dependency record](derivations_dag.json)", "",
         "Rebuild this edition with `python3 -B atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/render_derivations_dag.py`. "
@@ -101,6 +138,22 @@ def render(dag):
         evidence.extend(f"[External receipt {i}]({url})" for i, url in enumerate(node.get("external_receipts", []), 1))
         if evidence:
             lines.extend(["**Evidence** " + " · ".join(evidence), ""])
+    if "zero_import_routes_to_n6_eq_3" in dag:
+        zr = dag["zero_import_routes_to_n6_eq_3"]
+        route_items = []
+        for label, val in zr.get("routes", {}).items():
+            if isinstance(val, str):
+                route_items.append(f"`{label}`: [{val}](#{val.lower()})")
+            elif isinstance(val, dict):
+                rnode = val["node"]
+                subs = ", ".join(f"[{s}](#{s.lower()})" for s in val.get("subroutes", []))
+                route_items.append(f"`{label}`: [{rnode}](#{rnode.lower()}) ({subs})")
+        lines.extend([
+            "## Six zero-import routes to N(6) = 3", "",
+            f"Target [{zr['target']}](#{zr['target'].lower()}) via [{zr['convergence_gate']}](#{zr['convergence_gate'].lower()}). "
+            + zr.get("firewall_rule", ""), "",
+            " · ".join(route_items), "",
+        ])
     lines.extend([
         "## Supporting Fourier results", "",
         " → ".join(f"[{name}](#{name.lower()})" for name in dag["fourier_witness_route"]), "",
