@@ -62,8 +62,8 @@ moscow_component_designs:
     location: experiments/anomalon/moscow/pfp_symbol_game/pfp/DESIGN.md
     category: component_design
     summary: "PFP (Symbol Game & wire protocol) design covering 5-step P*-round pipeline, live_openrouter_transport.py:9 Wave 0 import blocker, allowlist StimulusProjectionV1 target over HIDDEN_KEYS, and canonical-JSON consolidation."
-  - name: operads/DESIGN.md
-    location: experiments/anomalon/operads/DESIGN.md
+  - name: moscow/operads/DESIGN.md
+    location: experiments/anomalon/moscow/operads/DESIGN.md
     category: component_design
     summary: "Coloured prompt and skill operads design reconciling World A/B/C crates, C_10 kernel, BigRational exactness fixes, OP-DEC-01..06, and the inbound ImmuneScreenPort v0.1 Rust trait."
   - name: pciv/DESIGN.md
@@ -108,16 +108,16 @@ wave1_decomposition_artifacts:
     location: experiments/anomalon/moscow/pfp_symbol_game/pfp/tests/test_wave1_pfp.py
     category: wave1_tests
     summary: "Zero-mock Wave 1 pytest suite verifying pfp manifest counts, StimulusProjectionV1, W-02 float rejection, and retained negative controls."
-  - name: operads/DECOMPOSITION_MANIFEST.yaml
-    location: experiments/anomalon/operads/DECOMPOSITION_MANIFEST.yaml
+  - name: moscow/operads/DECOMPOSITION_MANIFEST.yaml
+    location: experiments/anomalon/moscow/operads/DECOMPOSITION_MANIFEST.yaml
     category: wave1_decomposition_manifest
     summary: "Disjoint Wave 1 decomposition inventory and disposition tags for Topic 3 (operads)."
-  - name: operads/contracts.py
-    location: experiments/anomalon/operads/contracts.py
+  - name: moscow/operads/contracts.py
+    location: experiments/anomalon/moscow/operads/contracts.py
     category: wave1_contracts
     summary: "Executable Operads v0.1 contracts: ImmuneScreenPort Protocol decoupled from EIS internals plus exact Fraction BigRationalThresholdGateV1."
-  - name: operads/tests/test_wave1_operads.py
-    location: experiments/anomalon/operads/tests/test_wave1_operads.py
+  - name: moscow/operads/tests/test_wave1_operads.py
+    location: experiments/anomalon/moscow/operads/tests/test_wave1_operads.py
     category: wave1_tests
     summary: "Zero-mock Wave 1 pytest suite verifying operads manifest counts, AST EIS-isolation, ImmuneScreenPort, and OP-DEC-06 exact arithmetic."
   - name: pciv/DECOMPOSITION_MANIFEST.yaml

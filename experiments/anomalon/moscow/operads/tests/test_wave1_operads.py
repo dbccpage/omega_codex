@@ -17,8 +17,8 @@ from fractions import Fraction
 import pytest
 import yaml
 
-REPO_ROOT = pathlib.Path(__file__).resolve().parents[4]
-OPERADS_DIR = REPO_ROOT / "experiments" / "anomalon" / "operads"
+OPERADS_DIR = pathlib.Path(__file__).resolve().parents[1]
+REPO_ROOT = pathlib.Path(__file__).resolve().parents[5]
 MANIFEST_PATH = OPERADS_DIR / "DECOMPOSITION_MANIFEST.yaml"
 CONTRACTS_PATH = OPERADS_DIR / "contracts.py"
 
