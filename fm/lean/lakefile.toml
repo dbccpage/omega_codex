@@ -99,6 +99,11 @@ name = "GleasonSpheres"
 srcDir = "Math/QuantumInfo"
 roots = ["GleasonComplexSphere", "GleasonRealSphere"]
 
+# Codex slice C (OBL-03 / DER-340): GEN-WDP-47 finite priced observation; core only, no Mathlib.
+[[lean_lib]]
+name = "PricedObservation"
+srcDir = "Math/InformationTheory"
+
 [[lean_lib]]
 name = "GleasonContinuum"
 srcDir = "Sciences/Physics/Quantum"
@@ -674,6 +679,9 @@ roots = [
   "WdpReasoning.ReasoningAxioms",
   "WdpReasoning.RefinementAxioms",
   "TheAleph.aleph",
+  "TheLibraryOfBabel.DistinctionKernel",
+  "TheLibraryOfBabel.RsabreakTower",
+  "TheLibraryOfBabel.CosmosAssemblyGate",
   "TheLibraryOfBabel.aleph_001",
 ]
 
