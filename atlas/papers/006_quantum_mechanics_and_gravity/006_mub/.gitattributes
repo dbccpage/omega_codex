@@ -27,3 +27,6 @@ code/src/openai_bridge.rs whitespace=-blank-at-eof
 # Preserve the bytes bound by the model request and answer digests.
 quantitative-gap/prompts/** -text -whitespace
 quantitative-gap/model_records/** -text -whitespace
+
+# Keep stored reference PDFs binary in diffs and checkouts.
+docs/literature/**/*.pdf -text -diff

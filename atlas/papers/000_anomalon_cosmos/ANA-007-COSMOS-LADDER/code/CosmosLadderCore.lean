@@ -211,12 +211,12 @@ def conflictCost : Nat := 7
 def bodyBudget : Nat → Nat := fun i => if i = 7 then 6 else 8
 
 /-- The weakest declared budget sits strictly under the conflict cost. -/
-theorem weakest_injured : injured bodyBudget conflictCost 7 := by
-  simp [injured, bodyBudget, conflictCost]
+theorem weakest_injured : injured bodyBudget conflictCost 7 :=
+  Nat.lt_succ_self 6
 
 /-- A strong declared budget is not under the conflict cost. -/
-theorem strong_uninjured : ¬ injured bodyBudget conflictCost 1 := by
-  simp [injured, bodyBudget, conflictCost]
+theorem strong_uninjured : ¬ injured bodyBudget conflictCost 1 :=
+  fun h => Nat.not_lt.mpr (Nat.le_succ 7) h
 
 end Cosmos
 
