@@ -13,7 +13,7 @@
 | 2 | atoms | — (attempt) | read the stream as a Bool carrier | refused: two readings fit | the carrier is not in the bytes |
 | 3 | atoms | `T-02` CARRIER-READING | a purchased reading convention over `<>` | a Bool carrier with a recorded provenance: *purchased, not derived* | `OWE-05` (semantic license from raw bytes to a licensed occurrence) stays **OPEN** |
 | 4 | carrier | — | `observe` both readings | identical observations, opposite carriers | no byte-level test can recover the choice |
-| 5 | both readings | — | Lean `carrier_underspecified` | the underspecification is proved, not argued | space, time, sets, truth-values, people, calendars, bodies: none exist |
+| 5 | both readings | — | Lean `carrier_underspecified` | the underspecification is shown in Lean, not argued | space, time, sets, truth-values, people, calendars, bodies: none exist |
 
 ## Claim Cards
 

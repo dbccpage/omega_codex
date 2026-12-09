@@ -1,7 +1,7 @@
 # ANA-007 — Refuted Shortcuts and Open Frontier
 
 - **Level ID:** `ANA-007`
-- **Status:** `RECORDED` — every refuted route below carries a countermodel that is either proved in Lean or executed in the witness script; every open item states what a future rung would need to buy.
+- **Status:** `RECORDED` — every refuted route below carries a countermodel that is either checked in Lean or executed in the witness script; every open item states what a future rung would need to buy.
 - **AuthorityEffect:** None.
 
 ---
