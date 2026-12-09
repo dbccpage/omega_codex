@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c3bf8e4289dffb427fea0b4c12156730eea8701db7d782d2ad807085dcd310e3",
+      "content_sha256": "12da36d98230b7d95e074df4b4a61e60f0b738ae6d265a5318af379d502bf505",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_two_first20/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-33695. Among constant service budgets on the seven declared horizons the bounded commitment has peak generation three and least clearing budget one. Recovered claim (medium value): Post-freeze 'bounded' commitment (generation rises then stops) has peak 3 but least clearing budget 1 at every tested run length: peak!=threshold in general. Legacy source: research/standing_commitment/standing.py:holds_bounded; test_standing.py:test_the_bounded_commitment_refutes_that_regularity. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sc-bounded-countermodel; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "445a44ec0e6cbcb412d8f5c917d19afd0594c924766f929bf2f3eb4efb24b98c",

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/WdpBatch8.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/WdpBatch8.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WdpBatch8",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch8_verification.json",
@@ -34,7 +34,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -42,12 +42,12 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
       "content_sha256": "493b6b411c1216479da1e264c1678d7ca070560011b6ffc53bfe116298aaae5a",
@@ -56,21 +56,20 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "640f0f6ff6273d8358a7f2541ef98136eae99ce44ac1432be9110dbcc86c4203",
+      "content_sha256": "f34674bdc8268535158e07f8a6e2b62ba70e50092a54511883aa52ed3485e86a",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0381_cost_two_first_separation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a873603f0b0c3ee749ac94020c59476f3d2e6e0aca6e429a65c55d938a50e16d",
       "kind": "local_disk",
-      "path": "code/rust/wdp/genesis_and_sn.rs",
+      "path": "code/rust/src/wdp/genesis_and_sn.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -107,7 +106,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "First separation of distinct presentations from the collapsed base exhibits an exact cost-two floor and combinatorial degeneracies. First separation requires cost 2, with exactly 6 $\\mu_1$ ties and 2 $\\mu_2$ unary minima.",
   "statement_sha256": "1f481c451a650b954d27982369fcf92760f3e6821f4c8b737d9fd676ecf99a48",

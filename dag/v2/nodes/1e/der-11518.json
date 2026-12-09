@@ -78,7 +78,7 @@
       "target": "test:test_cyclotomic_sqrt_conductor"
     },
     {
-      "bound_sha256": "9b6971e49307380742269fc77d90d7a8763992acf87bebc99488963055ab0350",
+      "bound_sha256": "b8eb8efd76ff8484180b2448c0044b22b28ed17f8fdd15583544bb87799cb8a1",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_cyclotomic_sqrt_conductor_mutations.rs",
       "kind": "rust_check",
@@ -92,7 +92,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "d98bb444a5829195c8fdeb36162203b03927b60f62cff21b9e673d004dc99b0d",
+      "content_sha256": "5ae5604d6907eb51e2c8eca2c9487b87abbddf9b396a32783d654b63b2fa0d89",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/phase_kernels/cyclotomic_sqrt_conductor/README.md",
       "role": "document_reference"
@@ -120,7 +120,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/PhaseKernels/CyclotomicQuadraticSqrt.lean (core Lean 4.33.0 only, restricted to propext and Quot.sound, zero Classical.choice; imports PhaseKernels.PrimeGaussSignLaw, DER-11516, and PhaseKernels.RootOrderAllModuli, DER-11510): establishes exactOrder_subroot, fourth- and eighth-root radicals (fourth_root_sq_eq_neg_one, eighth_root_sqrt_two, eighth_root_sqrt_neg_two), computable quadConductor, and constructive cyclotomic square-root existence whenever quadConductor d divides n (cyclotomic_sqrt_of_conductor_dvd, cyclotomic_sqrt_exists_of_conductor_dvd, cyclotomic_sqrt_scaled); includes d in {-3, 5, 2, -2, -1} fixtures, necessity countermodel sqrt3_not_in_q_omega and sqrt3_not_in_q_omega_rat in Q(zeta_6) = Q(omega), and first_missing_quadratic_prime_120_eq_7, paired with the 14 x 120 = 1680 sqrt_of_integer census in checks_g07, discharging OWE-3850.",
   "statement_sha256": "28f87da8c7160026cd1202fb34753c2438cd59dd09fe63555b86993fbea13745",
@@ -132,7 +132,7 @@
       "label": "Number theory",
       "review_slug": "cyclotomic-square-root-construction-from-conductor-divisibility",
       "role": "primary",
-      "statement_sha256": "b1ad54bfeec61ed1d21e2ca1cfbeb9f91c06043ba460eb39796c40bff189cb0f",
+      "statement_sha256": "28f87da8c7160026cd1202fb34753c2438cd59dd09fe63555b86993fbea13745",
       "system": "MSC2020"
     },
     {
@@ -141,13 +141,13 @@
       "label": "Associative rings and algebras",
       "review_slug": "cyclotomic-square-root-construction-from-conductor-divisibility",
       "role": "secondary",
-      "statement_sha256": "b1ad54bfeec61ed1d21e2ca1cfbeb9f91c06043ba460eb39796c40bff189cb0f",
+      "statement_sha256": "28f87da8c7160026cd1202fb34753c2438cd59dd09fe63555b86993fbea13745",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The radical construction uses exact-order subroots and the given conductor divisor. The necessity control and bounded census have their own explicit ranges.",
-    "reviewed_statement_sha256": "b1ad54bfeec61ed1d21e2ca1cfbeb9f91c06043ba460eb39796c40bff189cb0f",
+    "reviewed_statement_sha256": "28f87da8c7160026cd1202fb34753c2438cd59dd09fe63555b86993fbea13745",
     "slug": "cyclotomic-square-root-construction-from-conductor-divisibility",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

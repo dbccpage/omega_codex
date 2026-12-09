@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/LawfulDiagonal.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/LawfulDiagonal.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LawfulDiagonal",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_lawful_diagonal_verification.json",
@@ -36,7 +36,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "e38ae66534852326302e18664f2b9db4b9179a450c065dad69540d6bb7a8288c",
+      "bound_sha256": "d222ed5af54a0432d3002f234a7c5c4ad6bb6b7995199d207b212a4983753250",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/tests/test_lawful_diagonal_mutations.rs",
       "kind": "rust_check",
@@ -44,7 +44,7 @@
       "target": "test:test_lawful_diagonal_mutations"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -74,7 +74,7 @@
     "N12",
     "N24"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/LawfulDiagonal.lean (core-only reconstruction of 19L57G1@217130a61a1c591d42f746f7508ffa27b6f7b03b:research/two_theorems/lean/ResearchTwoTheorems/Diagonal.lean; layer structural obstruction): the diagonal event of tower_persists agrees in supp with step at (genesis, note 0), a statement about step only (diagEvent_supp_agrees_with_step); for every code list there is a world function, opDiag, differing in supp from every coded evaluator (opDiag_escapes, tower_persists_operational), unlike the notes-only witness of tower_persists; opDiag is not Lawful for any code list (opDiag_not_lawful); a support-lawful function escapes a catalogue iff no code in it agrees with step in supp (lawful_escape_iff), and one lawful code closes escape (lawful_no_escape). Negative fixtures: lawful_escape_needs_unlawful_catalogue, unlawful_code_can_be_escaped, opDiag_escapes_step_catalogue. Admissions without a catalog key, named in the module: chosen readout supp in Lawful, chosen carrier indexWorld, supplied evaluators, chosen datum 0. Differences from the source: opDiag_not_lawful holds for every code list; the duplicate self-interpreter results are cited, not carried. OPEN/OWED: the open denotational bridge; IMG-10 only in text.",
   "statement_sha256": "3db1faf2ab50e02dd475a6977f7cbd7d65e6e8c727f8f58a0a05ea5f6c0c93d1",
@@ -86,7 +86,7 @@
       "label": "General logic",
       "review_slug": "operational-diagonal-and-support-lawfulness",
       "role": "primary",
-      "statement_sha256": "a0cff511ae86efd7abe69601b66f111f4840b93491f3c123ad3d90a3c409744c",
+      "statement_sha256": "3db1faf2ab50e02dd475a6977f7cbd7d65e6e8c727f8f58a0a05ea5f6c0c93d1",
       "system": "MSC2020"
     },
     {
@@ -95,7 +95,7 @@
       "label": "Formal languages and automata",
       "review_slug": "operational-diagonal-and-support-lawfulness",
       "role": "secondary",
-      "statement_sha256": "a0cff511ae86efd7abe69601b66f111f4840b93491f3c123ad3d90a3c409744c",
+      "statement_sha256": "3db1faf2ab50e02dd475a6977f7cbd7d65e6e8c727f8f58a0a05ea5f6c0c93d1",
       "system": "MSC2020"
     },
     {
@@ -104,13 +104,13 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "operational-diagonal-and-support-lawfulness",
       "role": "secondary",
-      "statement_sha256": "a0cff511ae86efd7abe69601b66f111f4840b93491f3c123ad3d90a3c409744c",
+      "statement_sha256": "3db1faf2ab50e02dd475a6977f7cbd7d65e6e8c727f8f58a0a05ea5f6c0c93d1",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "A diagonal escapes the finite list at the level of observable support. The source also checks its lawfulness condition and what lawful escape requires.",
-    "reviewed_statement_sha256": "a0cff511ae86efd7abe69601b66f111f4840b93491f3c123ad3d90a3c409744c",
+    "reviewed_statement_sha256": "3db1faf2ab50e02dd475a6977f7cbd7d65e6e8c727f8f58a0a05ea5f6c0c93d1",
     "slug": "operational-diagonal-and-support-lawfulness",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

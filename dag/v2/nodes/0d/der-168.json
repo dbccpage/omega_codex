@@ -35,12 +35,12 @@
       "target": "test:test_check_orbit_periodicity_census"
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "60167f9946deb9b7f569b0fc95cd2b714d57ae4bdc7d168aba087323a4d7d18a",
@@ -55,7 +55,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "fcf2041fadfed8f0b4b5e71a8a64708d39cfecda0c59f80734bbf69f9857442a",
+      "content_sha256": "0bf5bbbe257c5c6140f77a6d541232cf617af964286ea9260e0aa11ec40a0825",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_168_orbit_periodicity_census.md",
       "role": "document_reference"
@@ -86,7 +86,7 @@
     "N25",
     "N26"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "FINITE_COMPUTATION. Enumerated (A) the 64 deterministic programs on a recorded 3-datum, 3-operation setting from each of 3 starts, 192 runs at fuel 12 (a datum with no enabled operation halts the run), and (B) every total function on n points for n = 1..5 from every start (1, 8, 81, 1024, 15625 runs). Cost measure of the enumeration: runs examined, 16931 in all (not a bound on work). Preperiod and period computed by a visited map and by a scan over (i, k) with zero disagreements. In A the largest preperiod is 2, the largest period 3, the largest preperiod + period 3 and every sum is at most 3; the tape-repeat check compares at least one tape index on 104 of the 192 runs, with 0 failures, and is empty on the 88 runs that halt early. In B the largest preperiod + period is n for each n = 1..5 (attained by the n-cycle and by the chain; largest preperiod 4 and largest period 5 at n = 5). Bound refuted: task, find a repetition in the orbit of x under g; comparison class, every g on [0,n) and every x < n, all admissible index pairs (i, k); cost measure, i + k; the claim i + k <= n - 1 fails for the n-cycle from 0, n = 1..5, where every admissible pair with i, k <= 2n (orbit repeat checked on a window of 3n steps) has i + k >= n and the least is (0, n). Negative cases: halving the period on named runs is refused by the tape check, and that n - 1 claim. These counts instantiate orbit_eventually_periodic, cycle_period_sum_ge (on that window), cycle_period_sum_eq and cycle_fixture_four of node DER-126. A pass does not show anything for larger carriers, other operation tables or other fuels. Source: research/coherent_process_limits/limits.py, CLAIMS.md and evidence/limits.json, research/represented_execution/control.py and evidence/process.json at 19L57G1@217130a.",
   "statement_sha256": "fd83e948c102045bb0d82d5d8e6cf8a3eb567744b404be14f7106196117859d4",

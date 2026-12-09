@@ -17,13 +17,13 @@
       ]
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c38dde1148ad4d9444e36fa78b7eed0170019a550e02bbca53e393302d33d709",
+      "content_sha256": "d22483a715f696ccf3aeee4910a782eaaa9ed2a6461424a215c52260839e1dff",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_08_categories_hott_operads_chunk_g3_top_a_2.md",
       "role": "document_reference"
@@ -54,7 +54,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The two-element commutative idempotent monoid with identity dagger has a noninvertible element. C₃ has identities and inverses and is associative. For arrows chosen from a root, isotropy coordinates and reconstruction are mutual inverses.",
   "statement_sha256": "6c244c8a5c0a213b488a318de60da7e4a52728950913cad8a6aa7ebf11683d95",

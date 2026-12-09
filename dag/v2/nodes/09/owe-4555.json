@@ -3,11 +3,11 @@
     {
       "content_sha256": "9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Grammars and rewriting systems",
       "review_slug": "hint-rewrite-boundary-invariance",
       "role": "primary",
-      "statement_sha256": "843cf7ffa1540915bb93961ea1700fa3757fcdec55287c365b133641c14840a4",
+      "statement_sha256": "777c92107faee2e62305f4bcd964b1ea7a1ea8f2c20ac9a96831e3dd3fe9994f",
       "system": "MSC2020"
     },
     {
@@ -53,14 +53,14 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "hint-rewrite-boundary-invariance",
       "role": "secondary",
-      "statement_sha256": "843cf7ffa1540915bb93961ea1700fa3757fcdec55287c365b133641c14840a4",
+      "statement_sha256": "777c92107faee2e62305f4bcd964b1ea7a1ea8f2c20ac9a96831e3dd3fe9994f",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "matching_source": "DER-24555",
     "rationale": "Inherited subject classification from discharged source DER-24555.",
-    "reviewed_statement_sha256": "843cf7ffa1540915bb93961ea1700fa3757fcdec55287c365b133641c14840a4",
+    "reviewed_statement_sha256": "777c92107faee2e62305f4bcd964b1ea7a1ea8f2c20ac9a96831e3dd3fe9994f",
     "slug": "hint-rewrite-boundary-invariance",
     "status": "CURRENT",
     "topic_review": "identical-claim-text"

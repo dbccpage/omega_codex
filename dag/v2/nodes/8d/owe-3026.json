@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "b59a82fb9dd98539339a41ec2707446c6a47ce9f91745d27c4b5cca9380872ff",
+      "content_sha256": "c601c3d3106f87fe1d797ae3cab04be2629330e827869a63740081c76b2bcf6f",
       "kind": "local_disk",
-      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/TransitionTransport.lean",
+      "path": "fm/lean/AnomalonCosmos/U1/19L57G1/TransitionTransport.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "07e6d88bbe76601ebe1932dc0a51240a9f09e2a75a0c871c9a110aa55076d023",
+      "content_sha256": "a99f08d22c546bc72daf10b4883fa1e235df8622142e471f19ce6e99314f7d23",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16312. Recovered claim (high value): transStep_rename_fwd and transStep_image_total: a datum renaming carries every TransStep (impose pair into reqs, then valid response) onto a TransStep of the renamed regime, and every renamed step is such an image (Omega carries only the response half respondStep4 on Regime4). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/TransitionTransport.lean (sha256 b59a82fb9dd9), lines 828, 866. A check exists (lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/TransitionTransport.lean:transStep_rename_fwd, transStep_image_total) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "adbb014db76105a66f2c772d1a6edd5a95a705bafad682db36f04c85d40c84f6",

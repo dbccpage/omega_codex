@@ -37,7 +37,7 @@
       "target": "test:test_conditional_coordinate_lift"
     },
     {
-      "content_sha256": "64ea0756514ffb3ab9370a8502974d317ace1e1c09a6770fdbcbcd995810637c",
+      "content_sha256": "7409d8c40300b5b5f385deff1b1e84b979fc750c93cdefe6a71815e51273e34c",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/conditional_coordinate_lift/README.md",
       "role": "document_reference"
@@ -84,7 +84,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For a supplied scalar field, nonzero total, roots of the normalized weights, and unit-mass pairs, finite coordinate squared masses recover the normalized profile. The conjugate coordinate pairing is preserved by supplied permutations. For a supplied shared-root weighted cycle family with positive total, the same potential attains the charge magnitudes and the single-coordinate representation over the rationals agrees sector by sector with the refinement when the required roots and unit pairs are supplied. On encoded signed return charges, a closed-return shift acts by the coordinate quarter turn. Exact Rust checks and a pinned finite source comparison record the field, phase, and update inputs. IMG-03 remains open.",
   "statement_sha256": "b11c1f3ed680380c52dd474812e4c71ba490b6fd5a73a4388c236a8af783265e",

@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "2e914d674eeb6ff2bf45ce6afd6587abe5ba8e4f5da9d4f6e317a11019225e2b",
+      "content_sha256": "c783f242da791e2b1216fe61967313ede319800a6263920eb2b79b08b3ef0829",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_path_sum.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f745f77669fcaaf738bcf1deea750ddaeafc38d2aef95b19ee2a77c18bdfd23c",
+      "content_sha256": "362b6ba8c958383b2938f57a0631b3039b755713b18d6c53452043db787eb635",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_344_path_sum_composition.md",
       "role": "document_reference"

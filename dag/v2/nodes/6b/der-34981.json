@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For rational c and θ with cθ = 1/4, the margins at θ, 3θ/2 and 2θ are 1/4, 1/8 and 0. An actual value of 1 satisfies the endpoint bound.",
   "statement_sha256": "47af0c5893385f91e02d9332ea2237eb4a115a8e057a49b1feebcbbedb50dba7",

@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/TorsorAndOperations.lean",
+      "file": "fm/lean/AnomalonCosmos/loose_files/TorsorAndOperations.lean",
       "kind": "lean_decl",
       "module": "TorsorAndOperations",
       "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json",
@@ -23,12 +23,12 @@
       ]
     },
     {
-      "bound_sha256": "f14c4e2e3f7a5ae52a13b5002a8fb6e99e62f0326b3f36c08bfee5420f2a3cc2",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a84cf8949725f948029a1d4e0d21d470ffe7b3738064b6e3d93d5b0db3273a79",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/floor.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_floor"
+      "target": "file:floor"
     },
     {
       "content_sha256": "8493f537d0daddcc1256118004454e189f84bece842fc102286c0a784fc38dd0",
@@ -103,7 +103,7 @@
     "OQ-01",
     "RT-03"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "No subsingleton image admits an irreflexive witness; indexed pair admission requires distinct indices i != j; any list-expansion step [t] ++ next with [t].length = 1 requires next != [] to reach length >= 2 (OQ-01 / RT-03); under swap-equivariance on Bool, any non-empty irreflexive relation equals S2Bool, no single off-diagonal pair is swap-fixed, and on Fin 3 deterministic equivariant choice collapses to the fixed point 0 whereas invariant multi-element offers retain the 2-orbit {1, 2} (N16).",
   "statement_sha256": "51d2d578b55e68223f69e09d793bd5b11667209eec5c5363185062a9db062dbc",

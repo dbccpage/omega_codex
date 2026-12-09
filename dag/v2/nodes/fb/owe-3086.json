@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ec9ea609ea94a97ea2d1316b6418cd189f74e95dfe10d0c0e110e51f613a4861",
+      "content_sha256": "8eb1f1d913edfd31c4e1ea9ac2539d679584fc04900e50ebab9682ef60887d00",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Rust result registered at DER-16367. Native Lean discharge remains open. Recovered claim (medium value): (Lemma A2) If one of the components K (cover), Adm (admissible polytope), norm or Term (terminal rule) is left undeclared, no evaluation's receipt is invariant across all admissible completions. PR-box witnesses: Bell cover defect 2 vs acyclic sub-cover {ab,ab'} defect 0; noncontextual polytope 2 vs no-signalling polytope 0; l1 gives 2 vs 2*l1 gives 4; two terminal rules give OpenObstruction vs ExactRepair. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/underdetermination-a2; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "81a7ba82d0dce8c0127938be23cf86f244056baffd03f7fc240d023f022b6650",

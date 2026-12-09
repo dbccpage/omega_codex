@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "file": "fm/lean/WitnessedDifference/WolandFinalCandidate.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/WolandFinalCandidate.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WolandFinalCandidate",
       "receipt_path": "dag/derivations/06_wdp/woland_final_candidate/evidence/lean_receipts/woland_final_candidate_verification.json",
@@ -37,7 +37,7 @@
       "role": "rust_verification_receipt"
     },
     {
-      "content_sha256": "559de04582c93a0ea37861fccc61a36c3f4162ad50b191d6b7ea0417bdfcca98",
+      "content_sha256": "5789b11bd704ac6928093e03a9d5f4951c66cb997866a270774480aeeac5cfd4",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/woland_final_candidate/README.md",
       "role": "document_reference"
@@ -69,7 +69,7 @@
   "research_map_refs": [
     "N14"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Fix a completed, correctly bound host recheck that exited zero on one checked manifest. Two endings expose the same recheck report. One retains that manifest and the other has a different final manifest. No deterministic decoder of the recheck report is exact on both endings. Any report-only decoder that avoids a false pass must withhold CHECK_PASSED on both. A host-custodied observation of manifest equality makes the verdict exact: matching manifests give CHECK_PASSED and differing manifests give OPEN_RESIDUAL with CHECK_NOT_ON_FINAL_CANDIDATE. With the observation withheld, the model leaves both endings open with the comparison unobserved. All four Lean theorems have empty axiom dependencies. The Rust fixture passes all four combinations.",
   "statement_sha256": "bdc4118fce6182ad3e9b7eec2d0b849f9672dfa7d4f50c303f78b659c4c2ea98",

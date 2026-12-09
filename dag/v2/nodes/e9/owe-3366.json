@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16449. Recovered claim (medium value): Chain homotopy f ~ g iff f - g = d h is reflexive, symmetric and transitive on closed degree-0 morphisms (isHomotopic_refl, isHomotopic_symm, isHomotopic_trans) Read in fm/lean/Math/CategoryTheory/DGCategory.lean (sha256 2db5ed1fcd3e), lines 164-207. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "4f88c6ee23e91cb5caad24bfb169b1cce963b9c94c583fc28649d61fe1792181",
@@ -44,7 +44,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "chain-homotopy-equivalence",
       "role": "primary",
-      "statement_sha256": "e80a82b80b87a383ad708a077c74721d6dea830ac315e69b9b5c2f99891c1b3b",
+      "statement_sha256": "4f88c6ee23e91cb5caad24bfb169b1cce963b9c94c583fc28649d61fe1792181",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Category theory; homological algebra",
       "review_slug": "chain-homotopy-equivalence",
       "role": "secondary",
-      "statement_sha256": "e80a82b80b87a383ad708a077c74721d6dea830ac315e69b9b5c2f99891c1b3b",
+      "statement_sha256": "4f88c6ee23e91cb5caad24bfb169b1cce963b9c94c583fc28649d61fe1792181",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "95f12e64ac43943a34d9afa034385c60d653807ba1c62aa5647a4293b601fa31"
     },
     "rationale": "The original obligation and its recorded result both concern chain homotopy equivalence.",
-    "reviewed_statement_sha256": "e80a82b80b87a383ad708a077c74721d6dea830ac315e69b9b5c2f99891c1b3b",
+    "reviewed_statement_sha256": "4f88c6ee23e91cb5caad24bfb169b1cce963b9c94c583fc28649d61fe1792181",
     "slug": "chain-homotopy-equivalence",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

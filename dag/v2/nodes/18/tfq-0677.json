@@ -36,7 +36,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -50,13 +50,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a5b3725ee5c4d1673bf7dbefe992e36638a0cac9d349310264773c614aa8f43b",
+      "content_sha256": "a93cea707157fe388b76fd4f0ce36b0e370fd59416a414f4834c31f248a5a3a1",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0677_wdp_sc30_context_reflection_coarsening_completion.md",
       "role": "document_reference"
@@ -94,7 +94,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp sc30 context reflection coarsening completion formalizes exact relations verified by Lean theorems identity_left, identity_right over declared finite carriers.",
   "statement_sha256": "92ff08c749df2d2c5882bb4502e871451ca114fa2a1bbd7f4eb8677a18fa02ab",
@@ -114,7 +114,7 @@
     "comparison": {
       "basis": "shared-lean-declarations",
       "dag_id": "DER-40",
-      "statement_sha256": "74a53b32e2b93d3a19adcd158805fd1f5e5adb60b9712cec69cda148964c3ad0"
+      "statement_sha256": "20f1cce9f7d7b05e03e30f281a9616945e894e93a2f81937ff2add9a9fa9052d"
     },
     "rationale": "The named statements give the left and right identity laws for context-system morphisms.",
     "reviewed_statement_sha256": "92ff08c749df2d2c5882bb4502e871451ca114fa2a1bbd7f4eb8677a18fa02ab",

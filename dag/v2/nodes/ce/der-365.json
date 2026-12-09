@@ -18,11 +18,10 @@
       ]
     },
     {
-      "bound_sha256": "a4e45a1c923a5f680aa26ad17d19ba9187c6ab3b0ef9dd8c1b8fa18dc81d0361",
+      "bound_sha256": "3968559e67de2d570544d2914441e3b79c64efbb197b3863896b6c10a02ce97d",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lggr_five_trace.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_five_trace.json",
       "role": "rust_check",
       "target": "test:test_lggr_five_trace"
     },
@@ -35,13 +34,13 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "c3d2d2901dd70df577714d424fb9e6a2a0421a758de4c8f4bb853d8504bd6e92",
+      "content_sha256": "caebefb8d3558eb0caa63349ac0c221e010687ded81668f8fde4f85a2fb67d9a",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_365_lggr_i_source_leaf.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7c3adf5551b381fb562582355a81db03c04ac37645432df7c2c7931db5861a8e",
+      "content_sha256": "46a9cce905f3ceef3b3b795165f030c63b5bc4ff06633b5c260738155d5f570c",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_364/evidence/source_custody.json",
       "role": "document_reference"
@@ -71,7 +70,7 @@
     "N28",
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The byte-preserved standalone LGGR I source leaf at source revision 5a132051a6ca5f44eed0d3e72c964d524b04208f contains seven declarations under PaperAE004: the local-green/global-red Boolean witness, the three-valued Boolean defect range, and five proofs for the supplied five-trace fixture (local sum 3, global sum 1, defect sum -2, global-minus-local identity, negative-defect count 2). Each declaration re-elaborates under Lean 4.33.0 with an empty axiom set. This node owns the existing source leaf and its seven declarations; DER-364 owns the checked adapters to Omega counters, canonical rational rates and independent exact Rust comparison. The shared leaf is retained whole, with its original namespace, comments and proof terms. Scope is this supplied finite data and the stated Boolean range, not population rates or other Volume I claims. Admission: S0_lean_core_host plus the supplied Bool and Int presentation. The custody manifest binds the copied bytes to the source Git revision and preserves the published B2 aliases. No LGGR deletion is certified.",
   "statement_sha256": "d57e98260390ffa2e4abd9a03c4fb43898d1848997864bff585b87957a713a68",

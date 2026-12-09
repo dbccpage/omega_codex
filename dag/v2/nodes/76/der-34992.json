@@ -67,7 +67,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Subtracting an exact cut from a report translates every fitting potential by the cut potential. Translation is bijective, so attained minimum costs on the two reports agree and the strict-decrease test fails.",
   "statement_sha256": "4c8652992c6039e6dd4e0174c67f68227e1be16816e22274b4cae2fed57e99f0",

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3DischargeEighth.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3DischargeEighth.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3DischargeEighth",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_eighth.json",
@@ -44,7 +44,7 @@
       "target": "test:h3_discharge_eighth"
     },
     {
-      "content_sha256": "3e97f39c8669e299c3e987cc832a99d064881467795692a4f56fc4f0b05c80e1",
+      "content_sha256": "4c054e1c779699221d0ca57d256d64b89a114f60159e4cd3b65f72f2e2821216",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9310_eighth.md",
       "role": "document_reference"
@@ -72,7 +72,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the eighth pin carrier, adding a term, adding either relation, removing, and identifying each change the size by one on the concrete states named in the module, and one rename preserves the size. costA8 on this carrier is the r-part cost plus the s-atom count, and one s-addition from the given state to both relations keeps the r-part. Task: compare the size before and after one concrete step, and compare that cost on this one state. Comparison class: those five steps on the given state and the one-term state, plus this one carrier. Cost: the absolute change in size, which is 1 on each of those steps, and the r-part cost plus the s-atom count on this state. The two-name statement for every well-formed state stays OWE-42.",
   "statement_sha256": "0c21d1245f29c6dbdd4c29694319627e92702d3a224eb0672d2a6167e04c2078",

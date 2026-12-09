@@ -76,7 +76,7 @@
       ]
     },
     {
-      "bound_sha256": "95214ff681bd6ee2d0c2e591006aa48db6a1cc27b8a2bdbae8c54219e4e1294d",
+      "bound_sha256": "9db624bc126c0ba33d41d880b6bfe43216ba917cca6a672544e3af6ecf9e0bcf",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_prime_gauss_sign_law.rs",
       "kind": "rust_check",
@@ -84,7 +84,7 @@
       "target": "test:test_prime_gauss_sign_law"
     },
     {
-      "bound_sha256": "6e22d9cdfb501ac04051a1f78a3fa09834e81500a9d9e1b6b3e36d58e85a5989",
+      "bound_sha256": "7db09c96c387260361f824e6311410894e88d749467646d34d3c86d26e6063c8",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_prime_gauss_sign_law_mutations.rs",
       "kind": "rust_check",
@@ -104,7 +104,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "7b68ada6b398ebff2be2576b3570df864ed2ebd20bce2733483e19ac4cf3da1b",
+      "content_sha256": "546485db9f91b0792bf722e646d22646cf1ced9f18806baa9e4f33b780f15690",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/phase_kernels/prime_gauss_sign_law/README.md",
       "role": "document_reference"
@@ -133,7 +133,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/PhaseKernels/PrimeGaussSignLaw.lean (core Lean 4.33.0 only, axioms within propext and Quot.sound; imports PhaseKernels.FiniteFieldGaussNorm, DER-11515; reconstructs Mathlib gaussSum_sq and GRH GaussRoot.exists_gauss at 40e56bab on DER-11501 ring terms without Mathlib, Field, or CharZero). Over any commutative domain (Scalars R, NoZeroDivisors S) with a root z of exact odd-prime order p (ExactOrder S p z, euclid, not p | 2), derives Fermat little theorem (fermat_little), Wilson theorem (wilson_units), -1 is a square mod p for p = 1 mod 4 (neg_one_is_square_of_mod4_eq_one) and a non-square for p = 3 mod 4 (neg_one_not_square_of_mod4_eq_three), and the multiplicative-shift dichotomy G(a) = g_p for quadratic residues (gaussSumScaled_of_isSquare) and G(a) = -g_p for non-residues via choice-free 2-to-1 fiber counting (perm_of_countEq, gaussSumScaled_of_not_isSquare). Setting a = -1 and combining with DER-11501 gauss_norm gives g_p^- = g_p for p = 1 mod 4, g_p^- = -g_p for p = 3 mod 4, and the sign law g_p^2 = (-1)^((p-1)/2) * p (prime_gauss_sum_sq, prime_gauss_sum_sq_mod4_eq_one, prime_gauss_sum_sq_mod4_eq_three). Under the explicit term 2*p != 0 in R, g_p^- = g_p iff p = 1 mod 4 (prime_gauss_sum_real_iff), with characteristic-2 GF(4) countermodel (char2_gf4_real_iff_countermodel) showing g_3^- = g_3 despite 3 = 3 mod 4 when 2 = 0. Also establishes the ring-endomorphism Galois shift law (prime_gauss_sum_hom_isSquare, prime_gauss_sum_hom_not_isSquare) and inhabited fixtures in Eisenstein Z[omega] (p = 3) and Z/11 (p = 5). Together with DER-11515, discharges OWE-3123 natively. Exact Rust checks verify p <= 61, all nonzero residues for p <= 31, and controls (GF(4), n = 2, 6, and n = 9 at a = 3). Five real-Lean statement mutations fail to compile.",
   "statement_sha256": "503f7afbd1669f8d9e293f1842cb821ec8655fdebc8716e45bafac50a6cfa21a",
@@ -145,7 +145,7 @@
       "label": "Number theory",
       "review_slug": "odd-prime-quadratic-gauss-sign-and-reality-laws",
       "role": "primary",
-      "statement_sha256": "8989a1c5bf842a7741556865fcab0f00606c84ca0546208b54bc08a543336784",
+      "statement_sha256": "503f7afbd1669f8d9e293f1842cb821ec8655fdebc8716e45bafac50a6cfa21a",
       "system": "MSC2020"
     },
     {
@@ -154,7 +154,7 @@
       "label": "Abstract harmonic analysis",
       "review_slug": "odd-prime-quadratic-gauss-sign-and-reality-laws",
       "role": "secondary",
-      "statement_sha256": "8989a1c5bf842a7741556865fcab0f00606c84ca0546208b54bc08a543336784",
+      "statement_sha256": "503f7afbd1669f8d9e293f1842cb821ec8655fdebc8716e45bafac50a6cfa21a",
       "system": "MSC2020"
     },
     {
@@ -163,13 +163,13 @@
       "label": "Associative rings and algebras",
       "review_slug": "odd-prime-quadratic-gauss-sign-and-reality-laws",
       "role": "secondary",
-      "statement_sha256": "8989a1c5bf842a7741556865fcab0f00606c84ca0546208b54bc08a543336784",
+      "statement_sha256": "503f7afbd1669f8d9e293f1842cb821ec8655fdebc8716e45bafac50a6cfa21a",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The exact-order prime root carries the Gauss square identity and multiplicative-shift law. The reality criterion takes the stated nonvanishing term.",
-    "reviewed_statement_sha256": "8989a1c5bf842a7741556865fcab0f00606c84ca0546208b54bc08a543336784",
+    "reviewed_statement_sha256": "503f7afbd1669f8d9e293f1842cb821ec8655fdebc8716e45bafac50a6cfa21a",
     "slug": "odd-prime-quadratic-gauss-sign-and-reality-laws",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "01b4578a8d17029fc68032d17d122e6041d852172a3d614d1c1991d81ccd8e84",
+      "content_sha256": "6671c0858449df1ee8f61c47c8575f786f5076d3a48438a906be00d57925a96a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-10501. Recovered claim (medium value): Hypotheses forall k, budget(k+1) < budget k (and the pairs analogue) are contradictory, so lemma2b/lemma2c and unbounded_budgeted_lifting_impossible conclude bounds from false premises. Legacy source: papers/000_relational_reasoning_and_rsi_impossibility/lean4/ReviewCountermodels.lean:no_total_budget_satisfies_drop, no_total_refinement_satisfies_drop. Listed in the legacy claim map legacy_2026-11-10/CW-01.map.json as CW-01/total-descent-hypotheses-inconsistent; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "5ba46bab0e81dbbe0b2ce0ecb346b431f39e75072eafa74f5c4e483567c237d5",

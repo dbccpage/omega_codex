@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/TwoNessFloor.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/TwoNessFloor.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.TwoNessFloor",
       "receipt_path": "dag/derivations/08_succession/evidence/lean_receipts/wdp_two_ness_floor_verification.json",
@@ -59,7 +59,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "f68ff0af883874cdb812f564142c9a3bcb3010fa38fcb25e018622898407a305",
+      "bound_sha256": "24f668d5212998896ad6482aee711dce9fc1605f6df016dbe70b7fcac96836b3",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_two_ness_floor_mutations.rs",
       "kind": "rust_check",
@@ -67,12 +67,12 @@
       "target": "test:test_two_ness_floor_mutations"
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "be8578e2789138aecbbbb982b6b4cc06e2f44c04a232b6e0effbf2e3c0312bc3",
@@ -81,13 +81,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "13cc231d5e80d42c119b25dfae0c06dbada639f902e2fdcdce3b37b02900bfc3",
+      "content_sha256": "ea4ffbdbda6f86d71a5db74fa7df7a402f8e7903cfff659b71c7447c0413e910",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_137_two_ness_floor_and_step_keep.md",
       "role": "document_reference"
@@ -128,7 +128,7 @@
     "N29",
     "N30"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/TwoNessFloor.lean (core-only reconstruction of 19L57G1@217130a:research/second_profile/lean/SecondProfile/Stage.lean, Keep.lean, Classes.lean; layer structural obstruction): a regime holding two (RungIso.HoldsTwo) has at least two data, one form and one instance, with no well-formedness hypothesis (holdsTwo_parts); each accepted event raises data + |forms| + |insts| and |forms| + |insts| by at most one (step_parts_le, step_formInst_le), hence a history by at most its length (replay_parts_le, replay_formInst_le); every accepted history from genesisRegime reaching a regime that holds two has at least four events (twoness_needs_four) and the four-event history twoNessFromEmpty4 attains it (twoness_floor_attained); from any base the formInst count plus the history length is at least two (twoness_floor_from_base), so at least two events from baseR2L and baseR2F (twoness_needs_two_from_R2L, twoness_needs_two_from_R2F), attained by a two-event history (twoness_from_R2L_attained, twoness_from_R2F_attained); supply, datum, form and impose events keep two-ness on every regime (holdsTwo_step_keep, via holdsTwo_extend); an instance or a uniform rule can lose it on a well-formed two-datum regime (twoness_lost_by_inst, twoness_lost_by_rule, twoness_lost_by_rule_single_form); representative lists (pairwise-separable covers) are carried by an isomorphism with the same length (reps_iso), two entries give two-ness (holdsTwo_of_reps), no instance gives a one-entry cover and no two-ness (reps_of_no_insts, no_twoness_without_insts). Under wf the Boolean reading implies HoldsTwo (holdsTwoBool_to_holdsTwo), so every accepted history reaching holdsTwoBool = true has at least four events (bool_floor). Negative fixtures: the converse fails and wf is needed (readings_differ_wf, readings_differ_not_wf, readings_differ_not_wf_regime); the rule loss needs a single form (rule_loss_needs_single_form); one entry does not give two-ness (reps_length_one_no_twoness); the two-event history of the other bases is rejected from genesisRegime (base_history_rejected_from_genesis). Minima: task reach a regime for which HoldsTwo holds; comparison class all accepted replay histories from the stated base; cost measure the number of events; values four from genesisRegime and two from baseR2L and baseR2F. Relation to WdpBatch11.rung9_twoness_observational_classes_and_stage_bounds: that theorem checks two listed histories under the Boolean unary reading by decision; here the reading is the Prop HoldsTwo over well-formed contexts and the bound covers every accepted history. Admissions without a catalog key, named in the module: chosen carrier RungRegime with Nat-indexed data, DecidableEq through insertNew, chosen readout derivableRung, supplied Iso in reps_iso, potential functions parts and formInst. Differences from the source: kernel and Iso come from RungIso and WdpBatch9; the step bound is stated for two measures; holdsTwo_iso is cited from RungIso, not restated. OPEN/OWED: counting observational classes as a number, the converse of holdsTwoBool_to_holdsTwo, floors for other bases or histories with rejected events.",
   "statement_sha256": "04ecbc44b8921e15e29affc12446d98b335489046d888c8570634fce293849c4",
@@ -140,7 +140,7 @@
       "label": "Combinatorial optimization",
       "review_slug": "minimum-events-to-reach-two-ness",
       "role": "primary",
-      "statement_sha256": "f1fbec6c1c8fc35cbc1833ef433ccba90206faa3ebabad43158fea06fced0b79",
+      "statement_sha256": "04ecbc44b8921e15e29affc12446d98b335489046d888c8570634fce293849c4",
       "system": "MSC2020"
     },
     {
@@ -149,7 +149,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "minimum-events-to-reach-two-ness",
       "role": "secondary",
-      "statement_sha256": "f1fbec6c1c8fc35cbc1833ef433ccba90206faa3ebabad43158fea06fced0b79",
+      "statement_sha256": "04ecbc44b8921e15e29affc12446d98b335489046d888c8570634fce293849c4",
       "system": "MSC2020"
     },
     {
@@ -158,13 +158,13 @@
       "label": "Formal languages and automata",
       "review_slug": "minimum-events-to-reach-two-ness",
       "role": "secondary",
-      "statement_sha256": "f1fbec6c1c8fc35cbc1833ef433ccba90206faa3ebabad43158fea06fced0b79",
+      "statement_sha256": "04ecbc44b8921e15e29affc12446d98b335489046d888c8570634fce293849c4",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Accepted histories require four events from genesis and two from either supplied two-datum base. The proof bounds the required parts and exhibits each attaining route.",
-    "reviewed_statement_sha256": "f1fbec6c1c8fc35cbc1833ef433ccba90206faa3ebabad43158fea06fced0b79",
+    "reviewed_statement_sha256": "04ecbc44b8921e15e29affc12446d98b335489046d888c8570634fce293849c4",
     "slug": "minimum-events-to-reach-two-ness",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -114,7 +114,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "63693cc1067414a1a42625aa2def8140d9ac61af5610a6ad2751c94a3eb76fa9",
+      "bound_sha256": "e3767fa439c380c16ce71c73e452b98eaadc64f533cb12c30e8de752a2d6beeb",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs",
       "kind": "rust_check",
@@ -128,7 +128,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "dc7fce4761abfad7de8fdd0ef32254cbec958b5d196c83b309abd0f77a5fbb45",
+      "content_sha256": "cf718ae01696112510cb455616ef11f0d7b3e6e559278a744ca2d2e8f62736e0",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/phase_kernels/der_11510_schrodinger_extensions.md",
       "role": "document_reference"
@@ -161,7 +161,7 @@
     "N20",
     "N23"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/PhaseKernels/ClassicalBranchResidual.lean, discharges OWE-3012 through OWE-3018 over differential Q(i)-algebras QiDiffAlg R n and inhabited formal power series SeriesQi: establishes the exact coupled Madelung identity without dropped terms, exact single-branch Schrodinger satisfaction under H = 0 and C = 0 iff Delta a = 0, exact Q-modified HJ balance H + Q = 0, plane-wave zero Bohmian curvature, and the formal Gaussian-at-rest series gaussSeries sigma satisfying H = 0 and C = 0 while leaving origin residual ratio -hbar^2 / (4 m sigma^2) != 0 (series_gaussian_rest_origin_ratio). Continuum PDE convergence remains outside scope.",
   "statement_sha256": "501932a95a190a8e3698ce8a2e7a9e49156ae945d2b9b0a29393fe3d2a26102d",
@@ -173,7 +173,7 @@
       "label": "Partial differential equations",
       "review_slug": "formal-madelung-residual-and-gaussian-at-rest-counterexample",
       "role": "primary",
-      "statement_sha256": "816e2add1bc6e8c997b0a4a115aa7163e6217d7b5173758adc91970c8f0b8a01",
+      "statement_sha256": "501932a95a190a8e3698ce8a2e7a9e49156ae945d2b9b0a29393fe3d2a26102d",
       "system": "MSC2020"
     },
     {
@@ -182,7 +182,7 @@
       "label": "Schroedinger equation",
       "review_slug": "formal-madelung-residual-and-gaussian-at-rest-counterexample",
       "role": "secondary",
-      "statement_sha256": "816e2add1bc6e8c997b0a4a115aa7163e6217d7b5173758adc91970c8f0b8a01",
+      "statement_sha256": "501932a95a190a8e3698ce8a2e7a9e49156ae945d2b9b0a29393fe3d2a26102d",
       "system": "PhySH"
     },
     {
@@ -191,13 +191,13 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "formal-madelung-residual-and-gaussian-at-rest-counterexample",
       "role": "secondary",
-      "statement_sha256": "816e2add1bc6e8c997b0a4a115aa7163e6217d7b5173758adc91970c8f0b8a01",
+      "statement_sha256": "501932a95a190a8e3698ce8a2e7a9e49156ae945d2b9b0a29393fe3d2a26102d",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The differential algebra gives the coupled residual identity. Under the declared classical terms the amplitude Laplacian controls the residual, and the formal Gaussian has nonzero origin ratio.",
-    "reviewed_statement_sha256": "816e2add1bc6e8c997b0a4a115aa7163e6217d7b5173758adc91970c8f0b8a01",
+    "reviewed_statement_sha256": "501932a95a190a8e3698ce8a2e7a9e49156ae945d2b9b0a29393fe3d2a26102d",
     "slug": "formal-madelung-residual-and-gaussian-at-rest-counterexample",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3AccountNineteenth.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3AccountNineteenth.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3AccountNineteenth",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_account_nineteenth.json",
@@ -20,7 +20,7 @@
       ]
     },
     {
-      "content_sha256": "59c98768c96dfde1d50fce6d6560232d1e45a3477294a8c8e87c3b960a418098",
+      "content_sha256": "ff0d65f38194a2167bb3e4421e704699dff006e23274a3c25f1edd1c6b044c10",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9320_nineteenth.md",
       "role": "document_reference"

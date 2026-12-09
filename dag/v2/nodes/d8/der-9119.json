@@ -5,7 +5,7 @@
         "propext",
         "Quot.sound"
       ],
-      "file": "fm/lean/WitnessedDifference/LggrIDefectKindNormalForm.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/LggrIDefectKindNormalForm.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrIDefectKindNormalForm",
       "receipt_path": "dag/derivations/09_information/der_9119/evidence/lean.json",
@@ -44,19 +44,18 @@
       ]
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
-      "bound_sha256": "86b0682b9d369c682bd92e9337af26566e7e14e21c77fcb6b89f0fbbd001421e",
+      "bound_sha256": "cf01449498400ef27838ab10dda87399edf94aa223be67841509f37e4d56cd80",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lggr_defect_kind.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_defect_kind.json",
       "role": "rust_check",
       "target": "test:test_lggr_defect_kind"
     },
@@ -75,13 +74,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "e1ba077e5b34df45ecf98253b77c8296f7a56c8fa1b3b6a547354526b310ee59",
+      "content_sha256": "fd4978452fce982a2fda8771f09f317e2607d47ffd09600b1e5fe009cfa43fb7",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9119_lggr_i_e15_defect_kind.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "1434388dfb159db4ed888a7df7ea5aa320edbb51ca44bced45571925c8ae88cf",
+      "content_sha256": "1ce22f66b34eb234748004a9e301ffa713dfd9f89144d4a65aa5e0eec80279d6",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9119/evidence/source_custody.json",
       "role": "document_reference"
@@ -116,7 +115,7 @@
     "N28",
     "N29"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "E15 defect-kind normal form: equality of the complete five-field defect packet is equivalent to equality of the source NGD/PGD/ZDR kind. Kind plus either absolute verdict characterizes the diagnostic quotient and determines the other verdict; both kind/verdict pairs factor through that quotient. All seven source leaf statements, the kind and pair definitions and the published root are retained. Four leaf proof terms and the root are reused unchanged after LF normalization; three finite equivalences have constructive replacements, with original terms and prerequisites preserved and replayed separately. Explicit mutually inverse enum maps connect source kinds to current Omega negative/positive/zero kinds; full-packet and verdict bridges invoke existing Omega classification and reconstruction theorems. Actual source/Omega quotient functions, computation, correspondence, uniqueness and transported factor existence complete the import. Twenty-nine active declarations are checked: eighteen axiom-free, three using propext and eight using Quot.sound. Rust checks all eight traces, 64 ordered pairs, three exact normal forms, both verdict reconstruction directions and all 4096 signed-i8/four-Boolean packet inputs. Only three packets are admitted. This is a finite supplied-verdict classification, not evaluator adequacy, physical reconstruction or complete publication migration. Published papers remain unchanged and LGGR deletion remains disabled.",
   "statement_sha256": "fc7c1d09276741aee4b55fe9b412dbed9849c8f302cc73cb8772f51d27d12623",

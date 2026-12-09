@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -48,7 +48,7 @@
       "label": "General relativity",
       "review_slug": "simplicial-regge-variation",
       "role": "primary",
-      "statement_sha256": "ee95f3f91d0397fb69182ec5f94b615584a27ebfb7beb74e819045eec193c34b",
+      "statement_sha256": "53ab388f66b6a92cedbbdc1ed0c0665dd4a6d10b69efd8bfa8c2fc74a93bbdc4",
       "system": "PhySH"
     },
     {
@@ -57,7 +57,7 @@
       "label": "Convex and discrete geometry",
       "review_slug": "simplicial-regge-variation",
       "role": "secondary",
-      "statement_sha256": "ee95f3f91d0397fb69182ec5f94b615584a27ebfb7beb74e819045eec193c34b",
+      "statement_sha256": "53ab388f66b6a92cedbbdc1ed0c0665dd4a6d10b69efd8bfa8c2fc74a93bbdc4",
       "system": "MSC2020"
     },
     {
@@ -66,13 +66,13 @@
       "label": "Differential geometry",
       "review_slug": "simplicial-regge-variation",
       "role": "secondary",
-      "statement_sha256": "ee95f3f91d0397fb69182ec5f94b615584a27ebfb7beb74e819045eec193c34b",
+      "statement_sha256": "53ab388f66b6a92cedbbdc1ed0c0665dd4a6d10b69efd8bfa8c2fc74a93bbdc4",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "This is a planned variational theory on length-dependent simplicial data.",
-    "reviewed_statement_sha256": "ee95f3f91d0397fb69182ec5f94b615584a27ebfb7beb74e819045eec193c34b",
+    "reviewed_statement_sha256": "53ab388f66b6a92cedbbdc1ed0c0665dd4a6d10b69efd8bfa8c2fc74a93bbdc4",
     "slug": "simplicial-regge-variation",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "2232520bae8a2e72a84ed0208919758914120faf8ab4b5bf4db6f89f8825e8af",
+      "content_sha256": "a2ff8d1a1e1e52a375d385ce6d6fcda59584acc7dd72b24b738ef558a7685e18",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p02.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7cca26ebc212af1a5952a35bf038467e9698293b4b7cbd1145163b22285a4b28",
+      "content_sha256": "fa975d5f44a1c32ea7894bad3852003696636b08f6092b4acf0c554c4d29ae28",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
       "role": "document_reference"
@@ -15,7 +15,7 @@
     {
       "content_sha256": "463dfa2c40bfea14bac4ff8fcd92046181a52ea943df555ac74470faff0d6c23",
       "kind": "local_disk",
-      "path": "code/rust/sciences/physics/quantum_physics/mub/examples/grade_one_remaining.rs",
+      "path": "code/rust/math/mub/examples/grade_one_remaining.rs",
       "role": "document_reference"
     }
   ],
@@ -44,7 +44,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "DER-24711. For raw masses A=(2,3), B=(1,0), the product has B-marginal (5,0). All sixteen allowed point masses still fail to purify (1,1). Recovered claim (low value): Product of integer mass vectors on Fin n has the original vectors as marginals; the mixed bit (1,1) has no point-mass product on Fin 4 with that marginal (16 cases). Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p02.md (sha256 2232520bae8a), finite_shadow_exact.rs row (tests 816-863). Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "075d19385181daa3dc681a647be881472d56ea016e829749a743fa7ba7337159",

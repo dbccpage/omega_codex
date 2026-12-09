@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): Claim: P_S(c) = c - d0 f* (f* an L1-optimal potential) satisfies P_S(P_S(c)) = P_S(c). Legacy source: education/004_oepfp/curriculum/700_math/concepts/lesson_700_07_2_idempotent_discrete_l1_projection.md. Listed in the legacy claim map legacy_2026-11-10/PFP-02.map.json as PFP-02/l1-projection-idempotence; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ea90bf37772f1239d517728fc866d89c27a695374f6bdf74ae73c664d632c4a8",

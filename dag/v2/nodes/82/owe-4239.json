@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "648ba0917328c73cb8597ec3e05d7f370db11c4b7b10087a6b16f5dcec98ec8e",
+      "content_sha256": "767dee72def33c7d44e537e590de4bb75adf7fbf686c845592ac26ed716d6292",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/reporting_rules.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "content_sha256": "324a3dfb58c647733f05db331457a8c91e565143157f26a87c0d3e04d600d00a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
       "role": "document_reference"

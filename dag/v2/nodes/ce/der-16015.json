@@ -15,9 +15,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a9100ef53189f3d9a68cfceab33c584d09de4dde73e8484b783f9f9f975fa3c4",
+      "content_sha256": "bdcf64756e3041020be9a58f3e1895f0429a2330a1b63ab73960946fa6751110",
       "kind": "local_disk",
-      "path": "atlas/papers/005_local_green_global_red_lggr/README.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/README.md",
       "role": "document_reference"
     }
   ],
@@ -42,7 +42,7 @@
     "LGGR",
     "LGGR-C15"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For D_0 the triangle coboundary and h = (1, 1, 1), z = (1, 1, -1) and x = (0, 1, 2) certify min_x ||h - D_0 x||_1 = 1.",
   "statement_sha256": "9fb1fdb9a90b33d7372d5c0b378cba973e6f8044bf7d87e2a43416cc66743a1a",

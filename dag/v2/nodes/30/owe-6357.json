@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7cca26ebc212af1a5952a35bf038467e9698293b4b7cbd1145163b22285a4b28",
+      "content_sha256": "fa975d5f44a1c32ea7894bad3852003696636b08f6092b4acf0c554c4d29ae28",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
       "role": "document_reference"
@@ -43,7 +43,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "DER-26357. For each binary merge the source charges the product of dimensions on I∪J. With at most two occurrences per index the surviving indices form I△J, so their dimension product is the output size. A full binary order for n inputs has n−1 merges and the accumulator sums their charges. Recovered claim (low value): Pairwise contraction of tensors with index sets I,J costs prod_{e in I∪J} dim(e) and yields I△J; total cost = sum over n-1 steps; size = prod of result dims. Legacy source: workflows/tasks/certified_challenges/c030_tensor_network_contraction_order/reference_solver/tensor_network.py. Listed in the legacy claim map legacy_2026-11-10/PFP-47.map.json as PFP-47/tn-step-cost; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "5c8e744f20cee9baedf22bb16a23865fed07acfdca3b8b0f73df4b660a784541",

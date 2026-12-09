@@ -24,7 +24,7 @@
       "target": "test:test_grade_one_pairs"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"
@@ -49,7 +49,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Among exponents 1 through 6 only 2 satisfies 3^p+4^p=5^p. Multiplication by the two-dimensional clock and shift shows that every integer matrix commuting with both is scalar.",
   "statement_sha256": "1149b61e50c5bbf05638df41032d45959e0b5e81fd8af473665a65922219de3c",

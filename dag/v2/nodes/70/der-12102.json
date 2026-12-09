@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/FloorDependencyLedger.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/FloorDependencyLedger.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.FloorDependencyLedger",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_floor_dependency_ledger_verification.replay-2026-11-24.json",
@@ -27,7 +27,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "4a403398505e310e0b1e1d4c78bb210ca1283a6cc0c408a50b737a96bcdc6422",
+      "bound_sha256": "815be50ced3064aae683ad3e8b3b71ee79516e7692d9ed2c3d22099a9cdc530d",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_floor_dependency_ledger.rs",
       "kind": "rust_check",
@@ -41,7 +41,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "458bdc0076fc624691e32a0bfb03b8456f4f146d98ca4697ac35da62545d5345",
+      "content_sha256": "68875abfba95c533f55b4476ed9e4840c2cd2019b7f4b311658b8999bb4910c1",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_12101_floor_dependency_ledger.md",
       "role": "document_reference"
@@ -67,7 +67,7 @@
     "N05",
     "N06"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/FloorDependencyLedger.lean, shows on Fin 3 that a symmetric irreflexive full-support partner relation exists while no endomap is a fixed-point-free involution (three_point_no_free_involution) and no partner selector commutes with all permutations of Fin 3 (no_automorphism_invariant_selector_fin3); also separates proof inhabitants in PLift P (proof_carrier_atMostOne) and propositional extensionality collapse on equivalent propositions (propext_collapses_equivalent) from Prop two-ness.",
   "statement_sha256": "7c451f97a741f86d95f998a7e6cbe894aaf1afa43a4da02f61cf5450dde4429d",
@@ -79,7 +79,7 @@
       "label": "Type theory",
       "review_slug": "three-point-partner-without-free-involution-and-proof-lift-collapse",
       "role": "primary",
-      "statement_sha256": "40f91b99b1aac9876b88103f86851bbcbb033244e8cd5b65b6b36040aa106480",
+      "statement_sha256": "7c451f97a741f86d95f998a7e6cbe894aaf1afa43a4da02f61cf5450dde4429d",
       "system": "MSC2020"
     },
     {
@@ -88,7 +88,7 @@
       "label": "Group theory and generalizations",
       "review_slug": "three-point-partner-without-free-involution-and-proof-lift-collapse",
       "role": "secondary",
-      "statement_sha256": "40f91b99b1aac9876b88103f86851bbcbb033244e8cd5b65b6b36040aa106480",
+      "statement_sha256": "7c451f97a741f86d95f998a7e6cbe894aaf1afa43a4da02f61cf5450dde4429d",
       "system": "MSC2020"
     },
     {
@@ -97,13 +97,13 @@
       "label": "Proof theory and constructive mathematics",
       "review_slug": "three-point-partner-without-free-involution-and-proof-lift-collapse",
       "role": "secondary",
-      "statement_sha256": "40f91b99b1aac9876b88103f86851bbcbb033244e8cd5b65b6b36040aa106480",
+      "statement_sha256": "7c451f97a741f86d95f998a7e6cbe894aaf1afa43a4da02f61cf5450dde4429d",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The symmetric relation on three points has full support. Free involutions and equivariant partner selectors fail separately. The proof lift is subsingleton.",
-    "reviewed_statement_sha256": "40f91b99b1aac9876b88103f86851bbcbb033244e8cd5b65b6b36040aa106480",
+    "reviewed_statement_sha256": "7c451f97a741f86d95f998a7e6cbe894aaf1afa43a4da02f61cf5450dde4429d",
     "slug": "three-point-partner-without-free-involution-and-proof-lift-collapse",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

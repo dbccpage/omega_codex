@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "8c12629de3d854e1d5fe5214922a128099767296f4db13d8182f021cba8ea424",
+      "content_sha256": "d1a1033752bd85cd75c2b55db01a7d028c10264a5241a064348ce0fe2025fd99",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_pointing_floor.md",
       "role": "document_reference"
@@ -56,7 +56,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-705",
       "edge_note_sha256": "2985f89d8b94f16634501ac418f323f71bbc519eed4957b0b5af61e7fb85bc2c",
-      "statement_sha256": "9ce80341a5a446fb1428d38a969ce86719bed9b0cabe8d1d36da033069af9a60"
+      "statement_sha256": "01e7d4df86446519f29ca5814bdaeaadb07c262a19a0f95dbc7096ad8745dd78"
     },
     "rationale": "The linked results add separate implications and countermodels for the one-way predicate. They do not extend the indexed Lean matrix in DER-103.",
     "reviewed_statement_sha256": "56d6daabecd21897c114f70b06b1dd3a0af6f9486680d7225058107b525547eb",

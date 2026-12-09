@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/SelfReferenceBridges.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/SelfReferenceBridges.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.SelfReferenceBridges",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_self_reference_bridges_verification.json",
@@ -33,7 +33,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -41,21 +41,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a1807a03405df8969a4644f3ee9d7b05ff242b13cddc155b9523d81aa8f339a9",
+      "content_sha256": "af79100e6fc03aae7e36170e550ae688fad0cb777cd80c8f54a95bfbd33305f5",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0647_wdp_gb22_self_reference_bridges_linked_report_availability.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "505dbac2abdd91b0373c8adc7021bdd3295142618eb0df9859e63d928c249fed",
       "kind": "local_disk",
-      "path": "code/rust/wdp_genesis_bridges/self_reference.rs",
+      "path": "code/rust/src/wdp_genesis_bridges/self_reference.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -92,7 +91,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp gb22 self reference bridges linked report availability formalizes exact relations verified by Lean theorems linked_report_available, deterministic_link_fiber_constancy over declared finite carriers.",
   "statement_sha256": "eb4bf8178839275081f94463ec397831ed167a713736f4099ccb9724a1c18126",

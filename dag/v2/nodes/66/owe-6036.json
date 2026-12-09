@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): With 4x4 Int rotations rotYZ, rotXZ (orthogonal), the scalar deficit sum 1+1-1-1=0 but loop product rotYZ*rotXZ*rotYZ^T*rotXZ^T != I: scalar_sum_does_not_certify_closure. Legacy source: papers/pfp/008_pfp_mssn_tower_challenges_and_retraction_benchmarks/lean4/Level21DiscreteRegge.lean:scalar_sum_does_not_certify_closure (cited at INJECTIONS.md Round P2). Listed in the legacy claim map legacy_2026-11-10/PFP-34.map.json as PFP-34/level21-scalar-sum-not-closure; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ddb381a6dd5cd780916dda723130c1390ec0b45a80ca6ae1a88d6e7134f36301",

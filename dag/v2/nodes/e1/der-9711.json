@@ -27,22 +27,21 @@
       ]
     },
     {
-      "bound_sha256": "664c82dfcafc8a9b098d27d131477d8ae1c0bacc5ab057179e766110183a0f0a",
+      "bound_sha256": "669925b612fc9e21de38134f723b0c6ab6a7b871a51ec21e49902f301880933d",
       "crate": "checks_g05",
       "file": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_batch01_lean.json",
       "role": "rust_check",
       "target": "test:test_lggr_batch01_lean"
     },
     {
-      "content_sha256": "9a1e33f455d6e3b8f2d9b3acbf1f3d7fa18a67cfed3ef4dbe4edfc5e9f7236eb",
+      "content_sha256": "97c5baf51f85cc89141ba1a2ca7a355ae3a002a98ac338fe8056814f0a5f2f64",
       "kind": "local_disk",
       "path": "dag/derivations/integration/lggr_recovery_batch_01/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c1760eb8f1bb4312b78eb8103d46c874574c9a2ae219edb2ba8af6afd44d5b1d",
+      "content_sha256": "bedf3116495f845568facbba3cc8c03746efbe7b945787bc31199f341aa2b491",
       "kind": "local_disk",
       "path": "dag/derivations/integration/lggr_recovery_batch_01/cochains/review.md",
       "role": "document_reference"
@@ -52,7 +51,7 @@
   "claim_role": "verification",
   "code": "LGGR-BATCH01-COCHAINS",
   "defines_terms": [],
-  "gate_status": "APPROVED",
+  "gate_status": "LEGACY_UNATTESTED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -70,7 +69,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/LggrRecovery/Batch01/Cochains.lean (LGGR ledger rows at their stated types; no imports). d1 after d0 vanishes and exactness holds on the stated complex (d1_d0_and_exactness); the triangle dual (1, 1, -1) gives repair distance one, attained at (0, 1, 2) (triangle_repair_distance_one); open chains are exact (open_chain_exactness) and chord circulation h1 + h2 - h3 obstructs closure (cycle_closure_obstruction); a left-inverse retraction pulls repairs back (retraction_pulls_back_repairs) and a collision blocks a left inverse (collision_blocks_left_inverse); the integer two-point fibre minimax with a + b = 2m and midpoint attainment (observer_fiber_two_point_minimax); the scaled packing mass identity (contextual_fraction_packing_mass_identity); absolute-value helpers absInt_nonneg, absInt_eq_zero, absInt_of_nonneg, absInt_of_nonpos. LGGR-PVIII-C-11 and LGGR-PVIII-C-12 stay open; the real-valued fibre theorem and the real supremum are not stated.",
   "statement_sha256": "acff13e7dc410b7809f1604650459604397d3a5520a7f7fd73537a07f59509bb",
@@ -82,7 +81,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "finite-cochain-repair-retraction-and-two-point-minimax-recovery",
       "role": "primary",
-      "statement_sha256": "6eef144a3f36f2b7cbafaf6f3016e9694844996f1bd38d7250ea0c93c2421874",
+      "statement_sha256": "acff13e7dc410b7809f1604650459604397d3a5520a7f7fd73537a07f59509bb",
       "system": "MSC2020"
     },
     {
@@ -91,7 +90,7 @@
       "label": "Combinatorial optimization",
       "review_slug": "finite-cochain-repair-retraction-and-two-point-minimax-recovery",
       "role": "secondary",
-      "statement_sha256": "6eef144a3f36f2b7cbafaf6f3016e9694844996f1bd38d7250ea0c93c2421874",
+      "statement_sha256": "acff13e7dc410b7809f1604650459604397d3a5520a7f7fd73537a07f59509bb",
       "system": "MSC2020"
     },
     {
@@ -100,13 +99,13 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "finite-cochain-repair-retraction-and-two-point-minimax-recovery",
       "role": "secondary",
-      "statement_sha256": "6eef144a3f36f2b7cbafaf6f3016e9694844996f1bd38d7250ea0c93c2421874",
+      "statement_sha256": "acff13e7dc410b7809f1604650459604397d3a5520a7f7fd73537a07f59509bb",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The bundle keeps the stated cochain, retraction and integer minimax types. The midpoint comparison uses supplied integer midpoint data.",
-    "reviewed_statement_sha256": "6eef144a3f36f2b7cbafaf6f3016e9694844996f1bd38d7250ea0c93c2421874",
+    "reviewed_statement_sha256": "acff13e7dc410b7809f1604650459604397d3a5520a7f7fd73537a07f59509bb",
     "slug": "finite-cochain-repair-retraction-and-two-point-minimax-recovery",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

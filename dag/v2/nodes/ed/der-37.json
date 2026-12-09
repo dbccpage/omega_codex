@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/Source25PairTransport.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/Source25PairTransport.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.Source25PairTransport",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_source25_pair_transport_verification.json",
@@ -55,13 +55,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
+      "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -109,7 +109,7 @@
     "N27",
     "N29"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/Source25PairTransport.lean, establishes finite-list summation laws (sum_congr, sum_zero, sum_add, sum_mul_right, sum_swap), pointwise and operator identity between matrix incidence pushforward P M P^T and endpoint fiber summation across arbitrary vertex maps q including non-injective identifications and empty fibers (incidence_entry, matrix_push_is_source_fiber_sum, matrix_operator_equals_fiber_operator), and exact preservation and reflection of all five declared edit steps (identify, remove, fill, addTerm, addAssertion), partial-run refusals, intermediate state sequences, and separate term/assertion addition prices (all_declared_steps_preserved_and_reflected, every_partial_run_and_paid_trace_preserved).",
   "statement_sha256": "d3963505d6da2aa6c6039ef14d40a47eca156b221a2c32a47dcb73f4dc7e2358",
@@ -121,7 +121,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "pair-incidence-pushforward-and-paid-trace",
       "role": "primary",
-      "statement_sha256": "a8813884505b8da218abc1fb7eb58b0eaecdf0b6c77cfee5c60a6fb414e70188",
+      "statement_sha256": "d3963505d6da2aa6c6039ef14d40a47eca156b221a2c32a47dcb73f4dc7e2358",
       "system": "MSC2020"
     },
     {
@@ -130,7 +130,7 @@
       "label": "Formal languages and automata",
       "review_slug": "pair-incidence-pushforward-and-paid-trace",
       "role": "secondary",
-      "statement_sha256": "a8813884505b8da218abc1fb7eb58b0eaecdf0b6c77cfee5c60a6fb414e70188",
+      "statement_sha256": "d3963505d6da2aa6c6039ef14d40a47eca156b221a2c32a47dcb73f4dc7e2358",
       "system": "MSC2020"
     },
     {
@@ -139,13 +139,13 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "pair-incidence-pushforward-and-paid-trace",
       "role": "secondary",
-      "statement_sha256": "a8813884505b8da218abc1fb7eb58b0eaecdf0b6c77cfee5c60a6fb414e70188",
+      "statement_sha256": "d3963505d6da2aa6c6039ef14d40a47eca156b221a2c32a47dcb73f4dc7e2358",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The matrix incidence pushforward equals endpoint-fiber summation. The registration also preserves and reflects the declared partial execution, intermediate states and the two addition prices.",
-    "reviewed_statement_sha256": "a8813884505b8da218abc1fb7eb58b0eaecdf0b6c77cfee5c60a6fb414e70188",
+    "reviewed_statement_sha256": "d3963505d6da2aa6c6039ef14d40a47eca156b221a2c32a47dcb73f4dc7e2358",
     "slug": "pair-incidence-pushforward-and-paid-trace",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

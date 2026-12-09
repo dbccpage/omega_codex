@@ -9,7 +9,7 @@
     {
       "content_sha256": "6a4fe214f1bede343814e1ec9bf7409017fc6950e8fc2c9e02755c09f0ed566e",
       "kind": "local_disk",
-      "path": "atlas/papers/005_local_green_global_red_lggr/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/README.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/README.md",
       "role": "document_reference"
     }
   ],
@@ -32,7 +32,7 @@
     "LGGR",
     "LGGR-PVIII"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Preserved byte-locked archive package for Paper VIII (080_lggr_viii_online_streaming_discovery_and_runtime_gluing), containing 20 files and 35 source claims retained as unverified historical source records.",
   "statement_sha256": "183fbcb8b657573dcd589df0593a70c3f0b4e7dff4fe885f34a1f107b4f5695c",

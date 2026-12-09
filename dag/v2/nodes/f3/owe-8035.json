@@ -1,15 +1,15 @@
 {
   "artifacts": [
     {
-      "content_sha256": "a021fe288a854c6fc6fa2dc36e849038456d89fac7060f1b81cda992f48fc62e",
+      "content_sha256": "263bcebd39bdc398852b292a7fcf24651d65daefa7d15b8b7c44cb6e461ade52",
       "kind": "local_disk",
       "path": "dag/derivations/test_civ/der_10603_witness_independence.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On a civ of size n in CognitiveWarfare.TestCiv.WitnessIndependence, every observer that reach finds at some budget is found at budget n: every reachable origin has a path within n steps of this evaluator. DER-10603 states each count at the budget it uses (2 or 3); no Lean theorem checks this bound. The Rust crate test code/rust/src/cognitive_warfare/tests/witness_independence.rs checks it on all civs of 4 actors only, which leaves larger civs open.",
   "statement_sha256": "b3be2405040b55ba55d6ce89a5d2e07b181d4c493a1883ba1f6083feb35cab35",

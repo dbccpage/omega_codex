@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Set theory",
       "review_slug": "context-extension-fiber-collision-obstructs-descent",
       "role": "primary",
-      "statement_sha256": "adfdc72b1c0e1a9863766096df958b57eb621ee09964ee3288b3b1200986d8f6",
+      "statement_sha256": "ca64fb55d141616167bd53147f0f548315e478e7cee3e694d8cc38b49f2b150f",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "context-extension-fiber-collision-obstructs-descent",
       "role": "secondary",
-      "statement_sha256": "adfdc72b1c0e1a9863766096df958b57eb621ee09964ee3288b3b1200986d8f6",
+      "statement_sha256": "ca64fb55d141616167bd53147f0f548315e478e7cee3e694d8cc38b49f2b150f",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "27d10ace98db5f84d5589f4d9dc2860decd7b89713c3e48e0d7c08a077f9a2d3"
     },
     "rationale": "Two supplied zero-related inputs with different global readouts obstruct any factor through the residual quotient of that context.",
-    "reviewed_statement_sha256": "adfdc72b1c0e1a9863766096df958b57eb621ee09964ee3288b3b1200986d8f6",
+    "reviewed_statement_sha256": "ca64fb55d141616167bd53147f0f548315e478e7cee3e694d8cc38b49f2b150f",
     "slug": "context-extension-fiber-collision-obstructs-descent",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

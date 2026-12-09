@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/MirrorNonIdentification.lean",
+      "file": "fm/lean/AnomalonCosmos/loose_files/MirrorNonIdentification.lean",
       "kind": "lean_decl",
       "module": "MirrorNonIdentification",
       "receipt_path": "dag/derivations/01_pregenesis/lean_receipts/mirror_non_identification_verification.json",
@@ -35,13 +35,13 @@
     {
       "content_sha256": "29a1f8f48f6c6cc25d2d09b2dc871d5f6b85164533057d68fb85d94e281624b3",
       "kind": "local_disk",
-      "path": "fm/lean/OmegaCodexEschaton/ReportCollision.lean",
+      "path": "fm/lean/AnomalonCosmos/U0/ReportCollision.lean",
       "role": "secondary_lean_source"
     },
     {
       "content_sha256": "49876e4125fde1d49bed84e694e9a5e9a46d26f85ea4a19143b1b3a133b9cd57",
       "kind": "local_disk",
-      "path": "fm/lean/OmegaCodexEschaton/ReportCollisionCompat.lean",
+      "path": "fm/lean/AnomalonCosmos/U0/ReportCollisionCompat.lean",
       "role": "secondary_lean_source"
     },
     {
@@ -53,12 +53,12 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a125cf2d79262ac7218d4b0ea7d0a16dbf55cbd51b2aca6df4bc3360903b58d7",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/distinction.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_distinction"
+      "target": "file:distinction"
     },
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
@@ -87,19 +87,19 @@
     {
       "content_sha256": "694267179e2d8ba52cce940fd471a887afb734adf60551a036fb945150d46a06",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Report_Collision.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Report_Collision.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "37e034759baf9e330c54ad8c81b418e1fd8b4e950b1c72d122e14c4829f963d8",
+      "content_sha256": "08705ac2235727282a1c6f286b61d2c3b27fa295183c3fb7e466363d5f271087",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/report_collision.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/report_collision.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "956477be4b69cc34850066e6b7357af0e0ed23d994ebbedf2f3187be738e468c",
+      "content_sha256": "f5f34924d429c3ad0e0bc526d9f80d4f5b9137d46bda1a65c807055605bf1086",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/report_collision_compat.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/report_collision_compat.json",
       "role": "document_reference"
     },
     {
@@ -111,10 +111,10 @@
   ],
   "bucket": "DERIVED",
   "claim_alignment": {
-    "status": "MATCHED",
-    "reviewed": "2026-12-04",
     "note": "mirror_non_identification excludes a correct decoder of the shared table for the two assignments. extra_observation_completion gives the criterion for an added value. The constant Unit projection also refutes descent of presentation difference.",
-    "reviewed_statement_sha256": "7f864508688625286c78816396954c44cc3ba3a177f76319c141b2645b24d19d"
+    "reviewed": "2026-12-04",
+    "reviewed_statement_sha256": "7f864508688625286c78816396954c44cc3ba3a177f76319c141b2645b24d19d",
+    "status": "MATCHED"
   },
   "claim_role": "impossibility",
   "code": "N11-MIRROR-NON-IDENTIFICATION",
@@ -145,7 +145,7 @@
     "N12",
     "N33"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The one-referent and two-referent assignments to the same two Bool presentations have the same accessible relation table and different referent-identity answers. No deterministic decoder of that table answers both correctly. Given decidable equality on the extra observation type, the enhanced report permits a correct decoder exactly when the added observation distinguishes those two assignments.",
   "statement_sha256": "7f864508688625286c78816396954c44cc3ba3a177f76319c141b2645b24d19d",
@@ -171,7 +171,7 @@
     }
   ],
   "taxonomy_review": {
-    "rationale": "The supplied swap action and equivariant observations identify no preferred slot. An indexed identity query adds access beyond the invariant observations.",
+    "rationale": "A swap-invariant table has two assignments with opposite referent-identity answers. An extra observation separates the assignments exactly when its two values differ.",
     "reviewed_statement_sha256": "7f864508688625286c78816396954c44cc3ba3a177f76319c141b2645b24d19d",
     "slug": "mirror-non-identification",
     "status": "CURRENT",

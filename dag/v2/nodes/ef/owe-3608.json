@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16833. Recovered claim (medium value): For any function one may define an interpretation sending the uncoded top (none) to it while preserving all coded meanings, so existence of such an assignment cannot ground the boundary. Legacy source: lean4/Derivation/InterpreterBoundary.lean:arbitrary_uncoded_assignment. Listed in the legacy claim map legacy_2026-11-09/L57-paper-misc.map.json as L57-paper-misc/interpreter-arbitrary-uncoded-assignment; main carries only a special case or weaker form (DER-143 / fm/lean/Studies/InterpreterVerdict.lean:vsep_uncoded). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "d1b32952565a2ea51afa3ba4b72abc41d32147d0d89924719b83687ccd4de1db",
@@ -44,7 +44,7 @@
       "label": "Set theory",
       "review_slug": "arbitrary-uncoded-interpreter-extension",
       "role": "primary",
-      "statement_sha256": "86ca297c41e911203b88e97630cb8efd53165bf9ea71b5777eca787e95350a77",
+      "statement_sha256": "d1b32952565a2ea51afa3ba4b72abc41d32147d0d89924719b83687ccd4de1db",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Formal languages and automata",
       "review_slug": "arbitrary-uncoded-interpreter-extension",
       "role": "secondary",
-      "statement_sha256": "86ca297c41e911203b88e97630cb8efd53165bf9ea71b5777eca787e95350a77",
+      "statement_sha256": "d1b32952565a2ea51afa3ba4b72abc41d32147d0d89924719b83687ccd4de1db",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "f0a3ea116cd36458701f99b28a256349343c501dbaa6c37a04536d438930c944"
     },
     "rationale": "The uncoded option can be assigned any world transition while all coded values stay fixed.",
-    "reviewed_statement_sha256": "86ca297c41e911203b88e97630cb8efd53165bf9ea71b5777eca787e95350a77",
+    "reviewed_statement_sha256": "d1b32952565a2ea51afa3ba4b72abc41d32147d0d89924719b83687ccd4de1db",
     "slug": "arbitrary-uncoded-interpreter-extension",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -39,20 +39,18 @@
       ]
     },
     {
-      "bound_sha256": "8da5775c4a8f9552dd1ceb207dcaf17220d4c1eb83358e61b637b05d9108d629",
+      "bound_sha256": "b444f1e47b2f6bd6863ddbe46cc0dd1bfa6d8b5b6181bb389be6444788a9bd3b",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_f2_interval_domain.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_interval_domain.json",
       "role": "rust_check",
       "target": "test:test_f2_interval_domain"
     },
     {
-      "bound_sha256": "db0b0bb88ae58d09b1655c6ec95d3f821ea1fa1f0160fa9160cba36876cd3649",
+      "bound_sha256": "1e6058e25ea00f1a350b3d827e0b52ad45acbe8dd9795635a86ed9d5c0b733d2",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_f2_registration.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_f2_registration.json",
       "role": "rust_check",
       "target": "test:test_f2_registration"
     },
@@ -67,7 +65,7 @@
   "claim_role": "characterization",
   "code": "LGGR-F2-INTERVAL-DOMAIN",
   "defines_terms": [],
-  "gate_status": "APPROVED",
+  "gate_status": "LEGACY_UNATTESTED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -87,7 +85,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Over a supplied decidably linearly ordered field, curves on the subtype [0,1] have a punctured domain derivative. At 0 < a < 1 this derivative is equivalent to the two-sided derivative of every agreeing total extension. For domain-differentiable C and D, S=C*(1-D) has derivative c*(1-D(a))-C(a)*d at interior a; a relative local maximum implies c*(1-D(a))=C(a)*d. The 24 named theorems include explicit extension and relative-maximum transport, rational peak, stationary minimum, cusp and endpoint controls. At zero, x and absolute value agree on the interval but disagree in two-sided differentiability. This registers the reviewed scoped proof without changing it. A constructed real carrier and native derivative/topology compatibility remain open; complete_f2_import and LGGR deletion eligibility remain false.",
   "statement_sha256": "904e014fc7f28c3429843a7adcb1a745c533ae11a3dd8674ca070b17b563c656",

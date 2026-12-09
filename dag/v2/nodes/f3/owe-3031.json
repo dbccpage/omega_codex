@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "07e6d88bbe76601ebe1932dc0a51240a9f09e2a75a0c871c9a110aa55076d023",
+      "content_sha256": "a99f08d22c546bc72daf10b4883fa1e235df8622142e471f19ce6e99314f7d23",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16317. Recovered claim (high value): Graft of explicit trees satisfies left and right unit laws with the identity tree (graft_left_unit, graft_right_unit). Read in fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean (sha256 1ce2525f6400), graft_left_unit, graft_right_unit. A check exists (woland/ExplicitGraftLaws.lean:graft_left_unit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "aabdf17f920ac11f62479f9d362c06229e98fabab4bfaafb0f996b9725fa40d3",
@@ -44,13 +44,13 @@
       "label": "Operads (general)",
       "review_slug": "identity-tree-grafting",
       "role": "primary",
-      "statement_sha256": "456ecb684cc3eeb9ef2323577baa76cc0e14f91fa48b6bf37f021a659f9e0ab7",
+      "statement_sha256": "aabdf17f920ac11f62479f9d362c06229e98fabab4bfaafb0f996b9725fa40d3",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The declared identity tree acts as a unit on both sides of grafting.",
-    "reviewed_statement_sha256": "456ecb684cc3eeb9ef2323577baa76cc0e14f91fa48b6bf37f021a659f9e0ab7",
+    "reviewed_statement_sha256": "aabdf17f920ac11f62479f9d362c06229e98fabab4bfaafb0f996b9725fa40d3",
     "slug": "identity-tree-grafting",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

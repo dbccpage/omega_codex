@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/GradeOne/Remaining/ArchiveFacts.lean",
+      "file": "fm/lean/Derivations/Reasoning/GradeOne/Remaining/ArchiveFacts.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.Remaining.ArchiveFacts",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_final/ArchiveFacts.json",
@@ -16,7 +16,7 @@
       ]
     },
     {
-      "content_sha256": "7cca26ebc212af1a5952a35bf038467e9698293b4b7cbd1145163b22285a4b28",
+      "content_sha256": "fa975d5f44a1c32ea7894bad3852003696636b08f6092b4acf0c554c4d29ae28",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
       "role": "document_reference"
@@ -34,7 +34,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4e65171f71b4f770026e3c543663fb562e8db74195c7f840057b2e46c47281f3",
+      "content_sha256": "4bc4f5ad6db2ed446dee3a9cdf3840e0a97305e83ea98e709ca176634f7bce1d",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/units/PFP-37.map.json",
       "role": "document_reference"
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "All 108 adapters have a v1 counterpart. After removal of the research header 107 bodies agree byte for byte. T023 differs only by its spec import.",
   "statement_sha256": "f7ad2e8264516611a2a1071d9d4a837d256d2bb07d3b9203e980f6c2bac29827",

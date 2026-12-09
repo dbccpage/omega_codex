@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Computation/SortingNetworkObstructions.lean",
+      "file": "fm/lean/Math/Computation/SortingNetworkObstructions.lean",
       "kind": "lean_decl",
       "module": "Computation.SortingNetworkObstructions",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/computation_sorting_network_obstructions_verification.json",
@@ -79,13 +79,13 @@
       "target": "test:test_sorting_network_obstructions_mutations"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6e5908373af87fa545b980bfce80ae3213b6cfb7a92347fd185c1ebd3dacbb02",
+      "content_sha256": "55b4c323ad99fb9cb5f788f21b87b8cef601ae9fe4b5f984e902b1ebd5181c45",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
       "role": "document_reference"
@@ -109,7 +109,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/SortingNetworkObstructions.lean (core-only reconstruction of PFP@8050c66:workflows/tasks/certified_challenges/c057_sorting_network_synthesis: the proof code FORBIDDEN_ADJACENT_COMPARATOR of judge_packet/exact_checker.py admissible_infeasibility_codes and independent_checker.py admissible_codes, the mirror map of reference_solver/sorting_network.py synthesize_sorting_network Strategy 1b and CHALLENGE.md section 6, KNOWN_OPTIMAL[4] and the n = 4 cases c057_case_01 and c057_case_25, and the zero-one principle cited in CHALLENGE.md section 2 and participant_packet/TASK.md section 1; layer structural obstruction plus a stated minimum, no physical reading): comparator networks are lists of pairs of Nat channels applied left to right to inputs Nat -> Bool (and, or) or Nat -> Nat (min, max). For every n, every oriented network (each comparator p < q) that sorts every Bool input on channels below n contains every adjacent comparator (i, i+1) with i + 1 < n (adjacent_necessary): the input true exactly on channel i and on every channel from i + 2 on is fixed by every other oriented comparator (adjInput_fixed); no channel bound on the network is needed. The reverse-complement map (p, q) -> (n-1-q, n-1-p) sends every network with all channels below n that sorts n channels to one that sorts n channels (mirror_sorts), keeps length, restores orientation and is an involution (mirror_length, mirror_oriented, mirror_mirror). A Bool checker over 2^m explicit inputs is sound for networks in range m when n <= m (checkOn_sound) and complete (checkOn_complete). Minimum: [(0,2),(1,3),(0,1),(2,3),(1,2)] sorts four channels (opt4_sorts), and by decide on the checker over all 1296 length-four lists of the six oriented comparators on four channels (none_of_length_four) no oriented network in range 4 with at most four comparators sorts four channels (no_sorter_le_four, min_size_four); TASK sort every Bool input on channels 0..3, COMPARISON CLASS oriented comparator lists with both endpoints below 4, COST MEASURE list length. Zero-one principle: every network commutes with every monotone map Nat -> Bool (run_mono, through the generic run_map), so a network sorts every Bool input on n channels iff it sorts every Nat input on n channels (zero_one_principle), with no hypothesis. Fixtures: the legacy examples sn_ex_01 and sn_ex_05 sort (ex01_sorts, ex05_sorts); opt4 without its last comparator or with its last two swapped does not (opt4_drop_last_fails, opt4_swap_fails); the mirror of opt4 sorts (mirror_opt4_sorts); a five-comparator network without (0,1) does not sort, by the obstruction (no_sorter_without_01). Countermodels: [(1,0),(0,2),(0,1)] sorts three channels without (1,2) (adjacent_needs_oriented); [(0,1)] sorts two channels without (1,2) (adjacent_needs_bound); the oriented [(0,1),(2,3),(1,3),(0,2),(1,2)] sorts three channels with a scratch channel and its mirror does not (mirror_needs_inRange); the checker needs the range and n <= m hypotheses (checkOn_needs_inRange, checkOn_needs_le). Differences from the source: the adjacent fact (a one-line comment in the source) is a theorem for every n with an input extended by true above n; the source's networks are in range by definition (CHALLENGE.md sections 3 and 4), while this carrier allows scratch channels, so the channel bound becomes an explicit hypothesis of the mirror closure and is needed, and orientation is not; the n = 4 minimum, which the source reaches through a trusted literature table entry, the case labels and the information-theoretic bound ceil(log2 4!) = 5 (not carried), is decided over the stated class by a plain per-input checker in place of the bit-parallel one; the zero-one principle, cited in the source, is stated both ways for Nat inputs only. Not carried: the information-theoretic bound, the size table for n >= 5, prefixes and forbidden sets, Batcher networks, the solver, random integer tests. Admissions: Lean core host, chosen carrier (Nat channels, Nat x Nat comparators, inputs Nat -> Bool and Nat -> Nat, lists applied left to right), comparator orientation where it is a hypothesis, sortedness tested on Bool inputs for the obstruction and the minimum, DecidableEq on Nat and Nat x Nat. OPEN/OWED: minima for n >= 5, depth bounds, linear orders other than Nat.",
   "statement_sha256": "b060f84c465a8b2ffce61cfa98ac5c2a30e856f003d4daa959aa848dbb6e8f58",

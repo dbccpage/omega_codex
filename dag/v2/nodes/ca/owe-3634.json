@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -26,7 +26,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-11021. Recovered claim (medium value): Exhaustive census over all partitions of carriers of size 2..4 checks: nonconstant common invariant exists iff kernel join not total; six architectures on 8 three-node graphs compared. Legacy source: papers/007_mathematics_without_a_human_container/code/obs_factor.py; code/architectures.py; receipts/obs_factor_output.json, architectures_output.json. Listed in the legacy claim map legacy_2026-11-10/CW-03.map.json as CW-03/observer-census-scripts; main carries only a special case or weaker form (fm/lean/Math/WitnessedDifference/KernelJoin.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "3f218e264d61d0d7c900fa7e6bd37ec4411d47c41ab98f2427a5f09355ca89cf",
@@ -38,7 +38,7 @@
       "label": "Enumerative combinatorics",
       "review_slug": "small-graph-observer-census-and-common-invariant-criterion",
       "role": "primary",
-      "statement_sha256": "39b05c840bde3a3bdea71acf3b4e2f2b5ca86fdb0b40744f5a1bb40e02f64d81",
+      "statement_sha256": "3f218e264d61d0d7c900fa7e6bd37ec4411d47c41ab98f2427a5f09355ca89cf",
       "system": "MSC2020"
     },
     {
@@ -47,7 +47,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "small-graph-observer-census-and-common-invariant-criterion",
       "role": "secondary",
-      "statement_sha256": "39b05c840bde3a3bdea71acf3b4e2f2b5ca86fdb0b40744f5a1bb40e02f64d81",
+      "statement_sha256": "3f218e264d61d0d7c900fa7e6bd37ec4411d47c41ab98f2427a5f09355ca89cf",
       "system": "MSC2020"
     },
     {
@@ -56,7 +56,7 @@
       "label": "Communication, information",
       "review_slug": "small-graph-observer-census-and-common-invariant-criterion",
       "role": "secondary",
-      "statement_sha256": "39b05c840bde3a3bdea71acf3b4e2f2b5ca86fdb0b40744f5a1bb40e02f64d81",
+      "statement_sha256": "3f218e264d61d0d7c900fa7e6bd37ec4411d47c41ab98f2427a5f09355ca89cf",
       "system": "MSC2020"
     }
   ],
@@ -65,10 +65,10 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-11021",
       "edge_note_sha256": "821ecdc4871b37580b0a7b603a93b946640be43c08d782a43d3df76f36fe320c",
-      "statement_sha256": "6b1b2a647e6982068b406e1faf997597e47afc17416033067183342a55532dbc"
+      "statement_sha256": "e6a345385ac3c21e43d52f3aadbf136662b77680f9b2d69365e41da54dcef5e9"
     },
     "rationale": "The recorded census covers partitions on two through four points and six architectures on eight three-node graphs.",
-    "reviewed_statement_sha256": "39b05c840bde3a3bdea71acf3b4e2f2b5ca86fdb0b40744f5a1bb40e02f64d81",
+    "reviewed_statement_sha256": "3f218e264d61d0d7c900fa7e6bd37ec4411d47c41ab98f2427a5f09355ca89cf",
     "slug": "small-graph-observer-census-and-common-invariant-criterion",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

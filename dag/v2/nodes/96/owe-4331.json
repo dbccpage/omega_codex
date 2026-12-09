@@ -3,11 +3,11 @@
     {
       "content_sha256": "0966790644beb6fde1f7fa0f2eee6986c4a7b10492bf4b5e3a1c510fda8ca7c9",
       "kind": "local_disk",
-      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/IsoBridge.lean",
+      "path": "fm/lean/AnomalonCosmos/U1/19L57G1/Derivation/IsoBridge.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "21e16482826d3c5eaff11c043e56d8faff38fb1b1df52f0b1b64e9cc2b319927",
+      "content_sha256": "e17f49bdd685a121c27e7f6b5bdaca156f8931c06ae1017492e2ca028324c895",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
       "role": "document_reference"

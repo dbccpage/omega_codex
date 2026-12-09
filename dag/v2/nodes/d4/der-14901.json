@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/ReachCheckerAsReach.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/ReachCheckerAsReach.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ReachCheckerAsReach",
       "receipt_path": "dag/derivations/witnessed_difference/evidence/wdp_reach_checker_as_reach_verification.json",
@@ -171,7 +171,7 @@
       ]
     },
     {
-      "bound_sha256": "083d4d6470ce8fa5b96ad06167140ea96029bf1411940fe90cfe60070d7aa846",
+      "bound_sha256": "f1f77ed900836c2649c18a54e85f88be95b05c3e4ecb73c831efc17aef8965cb",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_self_improvement_stage10.rs",
       "kind": "rust_check",
@@ -179,11 +179,10 @@
       "target": "test:test_self_improvement_stage10"
     },
     {
-      "bound_sha256": "e20836f12b1c1709b47f52e1aabdd12a37666172bb0591847d210191e60d1a7d",
+      "bound_sha256": "24df2666f2eb9702f6ab0d4d7b5490eb0f5c9bbb06940356759f5035eabd5a9c",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_self_improvement_stage10_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_self_improvement_stage10_mutations.json",
       "role": "rust_check",
       "target": "test:test_self_improvement_stage10_mutations"
     },
@@ -194,7 +193,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "d84b092f09d37e7c82e9b225fc3773c0d964338a79cf31a16ed04f1b1738a270",
+      "content_sha256": "2ed3a7d5e1c1a0e610e1f20b247b628288825b207d5b476cd0f9f4941aa71096",
       "kind": "local_disk",
       "path": "dag/derivations/witnessed_difference/der_14900_self_improvement_stage10.md",
       "role": "document_reference"
@@ -226,7 +225,7 @@
     "N18",
     "N32"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/ReachCheckerAsReach.lean (operational specification on R7 motivating IMG-10; imports Computation.Rewriting and Computation.ReachCertificate; dependencies within propext and Quot.sound): constructs a fixed 57-mark alphabet (15 passive, 19 right-active, 23 left-active) and 278-rule single-active-mark deterministic 2-mark LHS rewrite system checkerRules with prefix-free unary tape encoding encodeCheckerWord and distinct irreducible terminal words [acceptMark] and [refuseMark], establishing step_preserves_active_le_one, step_deterministic_of_active_le_one, reach_unique_nf, checker_accept_of_check_true, checker_refuse_of_check_false, reach_accept_implies_check_true, reach_accept_implies_reach, reachChecker_iff_check, and exists_reachChecker_iff_reach, plus kernel-decided detRun fixtures (swapRules [1, 2, 2] -> [2, 2, 1], isolated wrong rule index, wrong offset, wrong target, truncated mid-move, truncated rule index, and appendEmptyLhsRules clamping) and exhaustive Rust parity across 178,850 1-rule and 2,916 2-rule tuples in code/rust/src/spine/own_language_stage10.rs.",
   "statement_sha256": "8b5daedbf518f344cfff394ba6d3a5a32cfb71f1ab909e1c0194c7e64f7b9686",
@@ -238,7 +237,7 @@
       "label": "Grammars and rewriting systems",
       "review_slug": "fixed-deterministic-rewrite-system-for-reach-certificate-checking",
       "role": "primary",
-      "statement_sha256": "e586325369c34839d9943e8fd9a6178995e91d223ad3e1a6bb9a2ade0da41b38",
+      "statement_sha256": "8b5daedbf518f344cfff394ba6d3a5a32cfb71f1ab909e1c0194c7e64f7b9686",
       "system": "MSC2020"
     },
     {
@@ -247,7 +246,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "fixed-deterministic-rewrite-system-for-reach-certificate-checking",
       "role": "secondary",
-      "statement_sha256": "e586325369c34839d9943e8fd9a6178995e91d223ad3e1a6bb9a2ade0da41b38",
+      "statement_sha256": "8b5daedbf518f344cfff394ba6d3a5a32cfb71f1ab909e1c0194c7e64f7b9686",
       "system": "MSC2020"
     },
     {
@@ -256,13 +255,13 @@
       "label": "Theory of computing",
       "review_slug": "fixed-deterministic-rewrite-system-for-reach-certificate-checking",
       "role": "secondary",
-      "statement_sha256": "e586325369c34839d9943e8fd9a6178995e91d223ad3e1a6bb9a2ade0da41b38",
+      "statement_sha256": "8b5daedbf518f344cfff394ba6d3a5a32cfb71f1ab909e1c0194c7e64f7b9686",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The declared alphabet and rule set implement acceptance and refusal on encoded inputs. Acceptance agrees with the native certificate check under its active-mark terms.",
-    "reviewed_statement_sha256": "e586325369c34839d9943e8fd9a6178995e91d223ad3e1a6bb9a2ade0da41b38",
+    "reviewed_statement_sha256": "8b5daedbf518f344cfff394ba6d3a5a32cfb71f1ab909e1c0194c7e64f7b9686",
     "slug": "fixed-deterministic-rewrite-system-for-reach-certificate-checking",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

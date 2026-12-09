@@ -27,7 +27,7 @@
       ]
     },
     {
-      "bound_sha256": "c8d92b0a92081a657454f905a6057f3e232f8dff444edfdd6813e5f8f9214298",
+      "bound_sha256": "a1796e85f237a68acfa6fbf83cd273121382d49c1907e40711b96f37b19d8208",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_place_cost_p5.rs",
       "kind": "rust_check",
@@ -35,11 +35,10 @@
       "target": "test:test_place_cost_p5"
     },
     {
-      "bound_sha256": "bfcdc8e836012d0f8c236058e638504ddd715d42cf3d0186ba447a5020a34715",
+      "bound_sha256": "0c78837ac15fad87d52c9f0bfbd108edd5a9d42533f231850578e296ad748111",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_place_cost_p5_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_place_cost_p5_mutations.json",
       "role": "rust_check",
       "target": "test:test_place_cost_p5_mutations"
     },
@@ -56,13 +55,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "adee39ba0ce0303ef192197627b7484db10330fc7a157e0e4bc193acfae2f4cd",
+      "content_sha256": "243f29b4951644c8c3ca3bd2e3b843d0ee1ac7bf192ea11a925b6a5d07eb65ee",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/phase_kernels/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4056bc2ee2c5ba70c0518db6a5a39559dea2bd301f1410e076593eea10ac0860",
+      "content_sha256": "df7dc16d7e4ef5ddb2e8ef4e3801e6cf41f91a88e55309dd827c2b93e8fcfaf2",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/schrodinger_from_terms.md",
       "role": "document_reference"
@@ -93,7 +92,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/PhaseKernels/PlaceCostP5.lean (moved from the review of PR #293; standalone, core only, axioms within propext and Quot.sound). At p = 5 the kernel W(x, y) = x sigma(y), with sigma exchanging 1 and 2, keeps mass: every pair of rows hits each difference residue once (rows_flat). Its mixed differences (2, 4, 2, 1, 1) are not constant (mixed_W, second_c), while every member a (y - x)^2 + b (y - x) + f(y) - f(x) + g(x) of the fixed-coordinate family has constant mixed difference -2a (rep_mixed), so W is outside the family already on six points (Wz_eq_W, not_rep). The site-permuted quadratic (sigma(y) - sigma(x))^2 keeps mass (conjugated_rows_flat), squares to G(2) times a phase kernel as an exact count identity (conjugated_square_count_identity, with G(2) not zero: gauss_two_counts_not_flat), and is also outside the family (conjugated_mixed_differences, conjugatedQuadraticZ_eq, conjugated_not_rep); it does not refute equivalence classes that allow an arbitrary simultaneous site relabelling. Rust: p = 3 has no permutation kernel outside the family and p = 5 has 100 of 120; no sigma kernel self-composes; at p = 3, of all 3^9 place-dependent tables 486 keep mass, 324 of those self-compose and 18 are translation invariant; the complete p = 5 census modulo diagonal conjugacy and global phase has 144 dephased tables, 90,000 profiles and 480 accepted, matching a finite classification. Controls: onsite phases change the spectrum, the finite field F_11 breaks the histogram converse, and at p = 7 W = x y + 2 y^2 self-composes once while its factor K' squares to 7 J, so self-composition is not closed under repeated squaring. The p = 5 census is Rust only; the classification beyond p = 5 and the class that contains all iterates stay owed as OWE-9502. Five statement mutations fail to compile.",
   "statement_sha256": "f11f68e6a0d40bd3537ad6efa7c8d3eb9e54910a55977ecdfb5e106b2800c318",
@@ -105,7 +104,7 @@
       "label": "Number theory",
       "review_slug": "five-site-permuted-kernel-escapes-fixed-coordinate-quadratic-family",
       "role": "primary",
-      "statement_sha256": "f27027803ebc636c0679803a3ff2fc80fcac2542d71f38d0dfe2dbaf7de8b996",
+      "statement_sha256": "f11f68e6a0d40bd3537ad6efa7c8d3eb9e54910a55977ecdfb5e106b2800c318",
       "system": "MSC2020"
     },
     {
@@ -114,7 +113,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "five-site-permuted-kernel-escapes-fixed-coordinate-quadratic-family",
       "role": "secondary",
-      "statement_sha256": "f27027803ebc636c0679803a3ff2fc80fcac2542d71f38d0dfe2dbaf7de8b996",
+      "statement_sha256": "f11f68e6a0d40bd3537ad6efa7c8d3eb9e54910a55977ecdfb5e106b2800c318",
       "system": "MSC2020"
     },
     {
@@ -123,13 +122,13 @@
       "label": "Group theory and generalizations",
       "review_slug": "five-site-permuted-kernel-escapes-fixed-coordinate-quadratic-family",
       "role": "secondary",
-      "statement_sha256": "f27027803ebc636c0679803a3ff2fc80fcac2542d71f38d0dfe2dbaf7de8b996",
+      "statement_sha256": "f11f68e6a0d40bd3537ad6efa7c8d3eb9e54910a55977ecdfb5e106b2800c318",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The chosen permutation makes each row difference uniformly cover the residues. Its nonconstant mixed differences separate it from the stated coordinate family.",
-    "reviewed_statement_sha256": "f27027803ebc636c0679803a3ff2fc80fcac2542d71f38d0dfe2dbaf7de8b996",
+    "reviewed_statement_sha256": "f11f68e6a0d40bd3537ad6efa7c8d3eb9e54910a55977ecdfb5e106b2800c318",
     "slug": "five-site-permuted-kernel-escapes-fixed-coordinate-quadratic-family",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -3,11 +3,11 @@
     {
       "content_sha256": "cfa5690056db7af1d5a08d3312088eb297bb8a2ee2a9c43deb9f3fc717891d40",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "diagnostic-terminal-excludes-scoped-authority",
       "role": "primary",
-      "statement_sha256": "71a972f9c5004277c3c0885e233c13f8d3bf8b4a598b17264613993aa863b3c2",
+      "statement_sha256": "244ded2b2a28f08ecbf5ae12e82c3ae5dc0cac6e0fffed5fc6056847edfd1989",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Type theory",
       "review_slug": "diagnostic-terminal-excludes-scoped-authority",
       "role": "secondary",
-      "statement_sha256": "71a972f9c5004277c3c0885e233c13f8d3bf8b4a598b17264613993aa863b3c2",
+      "statement_sha256": "244ded2b2a28f08ecbf5ae12e82c3ae5dc0cac6e0fffed5fc6056847edfd1989",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "f898af8a5fb1d77ecbfa81efa7af6ff0e6efeb4c2c167190b6ec43aabd13ea19"
     },
     "rationale": "The defined scoped-authority predicate is false on every diagnostic residual terminal.",
-    "reviewed_statement_sha256": "71a972f9c5004277c3c0885e233c13f8d3bf8b4a598b17264613993aa863b3c2",
+    "reviewed_statement_sha256": "244ded2b2a28f08ecbf5ae12e82c3ae5dc0cac6e0fffed5fc6056847edfd1989",
     "slug": "diagnostic-terminal-excludes-scoped-authority",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

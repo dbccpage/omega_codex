@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Deterministic G1 class receipt quoting exact Lean declarations, task and toolchain hashes; local_strategy.py replays colour-ball strategies with chain bound 15. Legacy source: code/derivation/g1_class_receipt.py; code/derivation/local_strategy.py; code/run_local_strategy.py. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/g1-receipt-check; main carries only a special case or weaker form (DER-100 / fm/lean/LocalStrategyCapacity.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "3553ed260be1831197b1349cf21824256d9c5aadfd4423205f540cb36b73d07f",
@@ -37,7 +37,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "g1-class-receipt-source-bindings-and-bounded-strategy-replay",
       "role": "primary",
-      "statement_sha256": "29222671c4bdf83e672b7e09caa7fe1592f007bd47992c5f13ecfefe435c0e79",
+      "statement_sha256": "3553ed260be1831197b1349cf21824256d9c5aadfd4423205f540cb36b73d07f",
       "system": "MSC2020"
     },
     {
@@ -46,7 +46,7 @@
       "label": "Mechanization of proofs and logical operations",
       "review_slug": "g1-class-receipt-source-bindings-and-bounded-strategy-replay",
       "role": "secondary",
-      "statement_sha256": "29222671c4bdf83e672b7e09caa7fe1592f007bd47992c5f13ecfefe435c0e79",
+      "statement_sha256": "3553ed260be1831197b1349cf21824256d9c5aadfd4423205f540cb36b73d07f",
       "system": "MSC2020"
     },
     {
@@ -55,13 +55,13 @@
       "label": "Theory of computing",
       "review_slug": "g1-class-receipt-source-bindings-and-bounded-strategy-replay",
       "role": "secondary",
-      "statement_sha256": "29222671c4bdf83e672b7e09caa7fe1592f007bd47992c5f13ecfefe435c0e79",
+      "statement_sha256": "3553ed260be1831197b1349cf21824256d9c5aadfd4423205f540cb36b73d07f",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The receipt binds the named declarations, inputs and toolchain. The strategy replay uses the stated chain bound fifteen.",
-    "reviewed_statement_sha256": "29222671c4bdf83e672b7e09caa7fe1592f007bd47992c5f13ecfefe435c0e79",
+    "reviewed_statement_sha256": "3553ed260be1831197b1349cf21824256d9c5aadfd4423205f540cb36b73d07f",
     "slug": "g1-class-receipt-source-bindings-and-bounded-strategy-replay",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

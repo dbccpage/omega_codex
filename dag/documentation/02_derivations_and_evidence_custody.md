@@ -7,10 +7,10 @@
 
 ## 1. Layout of `dag/derivations/`
 
-[`dag/derivations/`](../../dag/README.md) holds the canonical prose dossiers, evidence manifests, and verification receipts grouped by stage, research programme, and obligation:
+[`dag/derivations/`](../../dag/derivations/README.md) holds `11,416` tracked files across `44` top-level folders (including canonical prose dossiers, evidence manifests, and verification receipts) grouped by stage, research programme, and obligation:
 
 - **Numbered derivation stages (`01_`–`36_`):**
-  - `01_pregenesis`, `02_genesis`, `03_finite_obstruction`, `04_authorization`, `05_mssn_sn`, `06_wdp`, `07_l1_emergence`
+  - `01_pregenesis`, `02_genesis`, `02_genesis_original_open`, `03_finite_obstruction`, `04_authorization`, `05_mssn_sn`, `06_wdp`, `07_l1_emergence`
   - `08_finite_to_continuum`, `08_l1_to_l2`, `08_spine`, `08_succession`
   - `09_finite_hilbert`, `09_information`, `10_finite_qm_core`, `10_snf_retirement`
   - `11_finite_qm_dynamics`, `11_registered_modules`, `12_black_holes`, `12_reasoning`
@@ -19,12 +19,12 @@
 - **Programme & integration directories:** `integration/` (grade 1–3 packets, F2 replays, recovered sources, shared verification receipts), `lggr/`, `tfqm/`, `cw_migration/`, `test_civ/`, `witnessed_difference/`, `architecture_review/`, `archive_review/`, `independent/`, and `evidence/`.
 - **Obligation-specific directories:** `owe_05_occurrence_license/`, `owe_10_carriers_and_completion/`, `owe_350_r7_presentation_paths/`, `owe_10601_scalar_walk_terms/`, `owe_10702_spin_ladder_and_area/`.
 - **Top-level ledgers and relocation maps:**
-  - [`CLAIM_LEDGER.md`](../../dag/derivations/CLAIM_LEDGER.md): Unified ledger of derivation claims.
-  - [`FILE_RECEIPTS.tsv`](../../dag/derivations/FILE_RECEIPTS.tsv): Tracked paths and LF-normalized SHA-256 digests (`derivation_files.tsv` in `atlas/` additionally records raw Git blob OIDs, modes, and aliases).
-  - [`lean_receipt_relocations.json`](../../dag/derivations/lean_receipt_relocations.json): Maps pre-migration Lean and receipt paths to their current locations.
-  - [`qm_problem_and_proof_atlas.md`](../../dag/derivations/qm_problem_and_proof_atlas.md): Quantum mechanics problem/proof directory.
+  - [`CLAIM_LEDGER.md`](../derivations/CLAIM_LEDGER.md): Unified ledger of derivation claims.
+  - [`FILE_RECEIPTS.tsv`](../derivations/FILE_RECEIPTS.tsv): Tracked paths and LF-normalized SHA-256 digests (`derivation_files.tsv` in `atlas/documentation/` additionally records raw Git blob OIDs, modes, and aliases).
+  - [`lean_receipt_relocations.json`](../derivations/lean_receipt_relocations.json): Maps pre-migration Lean and receipt paths to their current locations (`6,593` total mappings including updated relocations).
+  - [`qm_problem_and_proof_atlas.md`](../derivations/qm_problem_and_proof_atlas.md): Quantum mechanics problem/proof directory.
 
-Canonical derivation prose owns the human exposition; the DAG (`derivation_dag.json` + `dag/v2/`) owns claim IDs, statement versions, terms, and typed edges.
+Canonical derivation prose owns the human exposition; the DAG (`derivation_dag.json` + `dag/v2/`) owns claim IDs, statement versions, terms, and typed edges. For database storage and fast retrieval, [`operations/dag/derivations_pg_prep.py`](../../operations/dag/derivations_pg_prep.py) assigns every file under `dag/derivations/` a deterministic UUIDv5 `object_id`, a unique `DRV-...` canonical code, a `category_code`, a closed `artifact_type_code`, and a `naming_status_code`, and COPY-loads them into the `codex_derivations` schema in PostgreSQL (`2,083` `canonical_claim_md`, `3,366` `canonical_snake_case`, `383` `canonical_special`, `5,584` `legacy_nonconforming` tracked for DB normalization without breaking disk filenames).
 
 ---
 
@@ -64,9 +64,9 @@ python apps/codex_search/atlas/omega_memory.py check-card DER-52 dag/derivations
 
 ### 3.1 Lean 4.33.0 Core (`S0_lean_core_host`)
 
-- **Locations:** [`lean4/`](../../lean4/) (`667` core/derivation Lean files relocated from `dag/derivations/`, including scoped `DerivationSources/` projects) and [`fm/lean/`](../../fm/lean/).
+- **Locations:** `lean4/` (historical path prefix retained in older receipts for core/derivation Lean files) and [`fm/lean/`](../../fm/lean/) (active Lean 4 workspace).
 - **Axiom & dependency discipline:** `S0_lean_core_host` modules are verified under Lean `4.33.0` (`lean-toolchain`), zero `sorry`, zero `Classical.choice`, zero Mathlib, and allowed kernel axioms restricted to `propext` and `Quot.sound`.
-- The v2 inventory records 968 modules and 23,625 theorem checks. The 968 source/receipt comparisons yield 851 direct matches, 104 exact matches through documented relocations, and 13 source digest mismatches. Both SHA-256 values and the affected DAG IDs are available for each mismatch. [Lean inventory](../../dag/v2/indexes/lean_inventory.json) · [Receipt comparisons](../../dag/taxonomy/lean_source_bindings.tsv)
+- The v2 inventory records `969` modules and `23,661` theorem checks (`516` direct path/digest matches, `101` relocated path/digest matches, `343` path mismatches, `9` digest mismatches in the regenerated catalogue summary). [Lean inventory](../../dag/v2/indexes/lean_inventory.json) · [Receipt comparisons](../../dag/taxonomy/lean_source_bindings.tsv)
 - **Relocation integrity:** Modules moved during the PascalCase path migration (PR #557) retain historical digest resolution via [`dag/derivations/lean_receipt_relocations.json`](../../dag/derivations/lean_receipt_relocations.json) (the historical migration binding audit table is preserved in Git history).
 
 ### 3.2 Rust Implementations, Checks, and `gated_execution_receipt/2`

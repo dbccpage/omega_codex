@@ -34,7 +34,7 @@
       "target": "test:test_four_return_repair"
     },
     {
-      "content_sha256": "9f475e533e4cb5b9c6ffe836666bf82f7d6c51e503bd39710c11c7dffd53a5d1",
+      "content_sha256": "06a5a1ee1b8fadb766085c6496c7557f3fd5e5f3136db2ef9bd375f8ee10af85",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/four_return_repair/README.md",
       "role": "document_reference"
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On a supplied ordered four-position return over common finite integer sectors, the opposite-position differences transform by a quarter turn. They vanish exactly on rows fixed by the half turn. Four times the sum of the four original capacities equals the sum of total and alternating capacities plus twice the sum of the two difference capacities. This identity applies to the attained paired-cycle minima of DER-9144. Polarization of those minima on like and crossed differences computes four times the conjugate dot product of the Gaussian-integer charge vectors. Reversing the order preserves the difference capacity and conjugates its pairing. The return order and comparison of sectors across its positions are supplied; their derivation and the general Hilbert lift remain open.",
   "statement_sha256": "fb0f85b8e03395ae2f828be98dc53d95d5db4ff8cfbc95b8a7e3adcee3e8e531",

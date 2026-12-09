@@ -22,12 +22,12 @@
       ]
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "eb3dcec5cd4f4536d0c971fb1f5ff8e92d60d7be87b2b6d0219594ea72f67307",
@@ -36,19 +36,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "b80b0b9ea48e89b60678128c2a9ae00d4088294e0d5555bf5793282c50e59921",
+      "content_sha256": "43a6f8e65bc614f8aa98d9d8bf42db27e8e9bb30c5961df8ad6feb44bff2cbe4",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/readout.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "06160a063229cf16e6a364888f584d2a1f3678c21d14a8f580369a2772d7c364",
+      "content_sha256": "9155857cc7d3d82f588c68f3ef1b3acdcb937fab0b9f1f8f0669ca41c27c0785",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16225_orbit_edit_clock.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d1b1cc0cd3c5094a930bf42a1d39d4d289e07fe06fc7ff257cca2149c9437879",
+      "content_sha256": "c71b55e6f379f28800f08e822fafff20639487e7afbbf4e5d2189a5528ea898c",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/atlas_summaries/der_16225_orbit_edit_clock.md",
       "role": "document_reference"
@@ -77,7 +77,7 @@
     "OQ-07",
     "RT-11"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Starting with an empty occurrence inventory, the minimum number of single-coordinate edits is the sum of the target counts. This independent clock prices the two separating cycles at two and three and fixes each positive orbit weight at one in these units. The Rust census checks the thirteen profiles of length 0, 1, or 2 with entries in {0, 1, 2}, where the increment path from the zero list has one edit per added occurrence, ends at the profile, and has length equal to the sum, a same-length search with entries in {0, 1, 2, 3} through depth equal to the sum first meets the profile at that depth, every one-step edit changes the sum by +1 or by -1, one add from [0,0] followed by the matching remove returns in 2 steps and is longer than the zero-length stay, and a = 3 - 2 = 1 with b = 2 - a = 1, together with a path of length 2 from [0,0] to [1,1] and a path of length 3 from [0,0] to [2,1], while a length of 3 is not a row, an entry of 3 is not a target row, an entry of 4 is not a search state, an entry of 2 is a count rather than a second price, and the census does not claim every profile or every integer price outside this arithmetic.",
   "statement_sha256": "19cdcf50ecbdbcc2b4d4e39be6dc15e11c6c791b77093650597052bb58375703",

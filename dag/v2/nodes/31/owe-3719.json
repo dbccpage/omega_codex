@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6465b62af80e56f23a60b98c4b37574aa5e71024d9d55e5966374379e6df7667",
+      "content_sha256": "5eb9301c9b772fbf98a93a7907a1cf09b13e59506105a675b0e0292ecb41ea87",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_thousand/results.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16616. Recovered claim (medium value): DerivTree Axioms hyp f s indexes derivations by hypothesis support list s: axiom leaf support [], hypothesis h support [h], MP/conj-intro concatenate, conj-elim preserves support. Legacy source: research/x302_operational_reasoning/lean/OperationalReasoning.lean:hyp_leaf_support_singleton. Listed in the legacy claim map legacy_2026-11-09/L57-research-25.map.json as L57-research-25/support-tracked-derivations; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "8b002df409b0842f92657ea09280707de7399ba475a014245fb81c449d102348",

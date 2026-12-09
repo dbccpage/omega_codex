@@ -5,7 +5,7 @@
         "propext",
         "Quot.sound"
       ],
-      "file": "fm/lean/WitnessedDifference/LggrINgdExposure.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/LggrINgdExposure.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrINgdExposure",
       "receipt_path": "dag/derivations/09_information/der_9115/evidence/lean.json",
@@ -24,19 +24,18 @@
       ]
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
-      "bound_sha256": "b1dd41460b90b16899993b2b9210a5bfed4d2e098db7f51c6dd2806b32e3fdb3",
+      "bound_sha256": "b840f60830d623fea09f35be3404f1b1ba9bec8dffe348c75c1ee8d872996944",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lggr_ngd_exposure.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_ngd_exposure.json",
       "role": "rust_check",
       "target": "test:test_lggr_ngd_exposure"
     },
@@ -55,13 +54,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "5f3e086289b846d9d377ca88e44bbeb0266353402b3c5674bf5e1bdffb719c3e",
+      "content_sha256": "dcd09e91b359bb753baf46baa328bc9bf2d9d954f7f8f58641ab692900da60bd",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9115_lggr_i_e11_ngd_exposure.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "05491676165867291ecce99c6e8489598361ce2117ebce46391f2cd096a089b2",
+      "content_sha256": "adc0ab1f25954ce5ae80bf62bc0dbefb37bb839a217a8356d322a3916e96b3f6",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9115/evidence/source_custody.json",
       "role": "document_reference"
@@ -94,7 +93,7 @@
     "N28",
     "N29"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Complete E11 local exposure decomposition and NGD bound for arbitrary finite occurrence lists. The source definitions, four matching leaf proof terms and full root delegation are retained unchanged after LF normalization. The one original count induction and entire leaf remain preserved and replayed historically; its unchanged active statement has an explicit constructive induction. The bound is also transported from the current Omega theorem through exact E1/E2 adapters, and exact LGG predicate/count maps are retained. Nine active declarations are checked: three axiom-free and six using only propext and Quot.sound. Rust directly counts local, locally-and-globally-green and NGD occurrences, checks the additive split and overflow, and retains an undefined conditional NGD rate when local-pass count is zero. Positive denominators use exact rational values, cross-checked with E1. Actual Lean source/Omega execution reuses the paired E6/E2 occurrence tables on all 37449 ordered lists through length five, including empty inputs, repeated occurrences and positive/zero exposure implications. Arithmetic admission alone does not identify actual traces. No empirical evaluator adequacy, nonbinary input or complete publication-migration claim.",
   "statement_sha256": "1294f93895b0681b444affcbab3a8a96b9166aef28bb2ada1266d9d33cf244bf",

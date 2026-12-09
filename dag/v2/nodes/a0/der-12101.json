@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/FloorDependencyLedger.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/FloorDependencyLedger.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.FloorDependencyLedger",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_floor_dependency_ledger_verification.replay-2026-11-24.json",
@@ -26,7 +26,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "4a403398505e310e0b1e1d4c78bb210ca1283a6cc0c408a50b737a96bcdc6422",
+      "bound_sha256": "815be50ced3064aae683ad3e8b3b71ee79516e7692d9ed2c3d22099a9cdc530d",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_floor_dependency_ledger.rs",
       "kind": "rust_check",
@@ -40,13 +40,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "458bdc0076fc624691e32a0bfb03b8456f4f146d98ca4697ac35da62545d5345",
+      "content_sha256": "68875abfba95c533f55b4476ed9e4840c2cd2019b7f4b311658b8999bb4910c1",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_12101_floor_dependency_ledger.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "2afd070adfd7a8c51f25409bd785d78f66f503cd5e401fe6e6951d868d7373b0",
+      "content_sha256": "e5ce9840568b9b80814a3992b5e83d3960621ac457a17d5c45c99710cd00bf97",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/floor_dependency_ledger/elaborated_expr_census.json",
       "role": "document_reference"
@@ -73,7 +73,7 @@
     "N03",
     "N05"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/FloorDependencyLedger.lean and dag/derivations/06_wdp/floor_dependency_ledger/elaborated_expr_census.json, extends the type-former closure of DER-401 to the ten-rule ClosedFormer grammar (atom, unit, empty, prod, arrow, subtype, quot, sigma, pi, proofLift: closedFormer_atMostOne, closedFormer_no_twoness, code_in_closedFormer) and inventories the elaborated Lean 4.33 Environment dependencies (Prop Sort 0, Eq, forall/arrow, Quot, inductive families, and imported modules) across DER-401 and DER-800 through DER-804 within propext and Quot.sound. Cross-signature comparison OWE-201 stays open.",
   "statement_sha256": "d60c0623441d842ab56b3d595bb120e37bc832ea15f0fceac7349b351c6986b5",
@@ -85,7 +85,7 @@
       "label": "Type theory",
       "review_slug": "ten-rule-former-closure-and-elaborated-dependency-census",
       "role": "primary",
-      "statement_sha256": "5ce43f95e621958f51440c9792058885a69218450679a0c1e06e5c976410d6d0",
+      "statement_sha256": "d60c0623441d842ab56b3d595bb120e37bc832ea15f0fceac7349b351c6986b5",
       "system": "MSC2020"
     },
     {
@@ -94,13 +94,13 @@
       "label": "Mechanization of proofs and logical operations",
       "review_slug": "ten-rule-former-closure-and-elaborated-dependency-census",
       "role": "secondary",
-      "statement_sha256": "5ce43f95e621958f51440c9792058885a69218450679a0c1e06e5c976410d6d0",
+      "statement_sha256": "d60c0623441d842ab56b3d595bb120e37bc832ea15f0fceac7349b351c6986b5",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The declared carrier grammar preserves at-most-one. The dependency inventory checks the recorded expressions and environment on the named Lean revision.",
-    "reviewed_statement_sha256": "5ce43f95e621958f51440c9792058885a69218450679a0c1e06e5c976410d6d0",
+    "reviewed_statement_sha256": "d60c0623441d842ab56b3d595bb120e37bc832ea15f0fceac7349b351c6986b5",
     "slug": "ten-rule-former-closure-and-elaborated-dependency-census",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

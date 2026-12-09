@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CayleyMengerSchlafli.lean",
+      "file": "fm/lean/Math/Geometry/CayleyMengerSchlafli.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.CayleyMengerSchlafli",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_cayley_menger_schlafli_verification.json",
@@ -119,7 +119,7 @@
       ]
     },
     {
-      "bound_sha256": "06a82040094fe4e1b1c0e6f2b9ad46fdaa03b57167d0320e73c2b88a563480a2",
+      "bound_sha256": "45b51a672e0f0a45848153153efe89df7d3cfca2362217bb50f1a8be51834922",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_cayley_menger_schlafli.rs",
       "kind": "rust_check",
@@ -127,11 +127,10 @@
       "target": "test:test_cayley_menger_schlafli"
     },
     {
-      "bound_sha256": "79707a3c931f266ebc4c1e830d825df37e38dec9e6bc0568f1161df3390fe120",
+      "bound_sha256": "646b973d35054cd0f8e78784a00b9ea3cc2f397de6c0f7f03b7e03fb582d9a72",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_cayley_menger_schlafli_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cayley_menger_schlafli_mutations.json",
       "role": "rust_check",
       "target": "test:test_cayley_menger_schlafli_mutations"
     },
@@ -142,7 +141,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "6bf05b6928a70176fcc8f9613e42793fea8190d3758205aacac996609b3b9e6a",
+      "content_sha256": "3cc9572826710c47227a672e75e23735a8bdd6447b59ded0c4430cf186993db2",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_15010_quadext_cayley_menger.md",
       "role": "document_reference"
@@ -174,7 +173,7 @@
     "N28",
     "N30"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/CayleyMengerSchlafli.lean (Wave 1 Test 1b, claim_version v1; imports WitnessedDifference.FiniteHermitianization; dependencies within propext and Quot.sound): constructs rational irrationality descents for sqrt 2, sqrt 3, and sqrt 6 over Q (not_rat_sq_eq_two, not_rat_sq_eq_three, not_rat_sq_eq_six); equips single-radicand quadratic rings QuadExt D with multiplicative norm qnorm (a, b) = a^2 - D b^2 and norm-checked partial inversion quadInv refusing split zero divisors at D = 1 (QuadExt.qnorm_mul, QuadExt.quadInv_error_iff, QuadExt.quadInv_mul_cancel, QuadExt.quadInv_split_zero_divisor_refused); certifies that no single QuadExt D contains both sqrt 2 and sqrt 3 (QuadExt.no_single_quadExt_contains_sqrt2_and_sqrt3), witnessed on both the corner tetrahedron (0, e_1, e_2, e_3) and the unit regular tetrahedron (cornerTet_gram_cm_and_mixed_radicals, regularUnitTet_gram_cm_and_mixed_radicals); and derives the general-dimension constructive determinant multiplicativity and Cayley-Menger / Gram identity det(cmMat T) = (-1)^(d+1) 2^d det(gramMat T) specialized to d = 2, 3, 4 and Heron 16 A^2 (det_mul, det_cmMat_eq, cayley_menger_d2, cayley_menger_d3, cayley_menger_d4, heron_16_area_sq, regularUnit4Simplex_gram_cm). Exact BigRational Rust replay cross-checks Gauss vs Leibniz determinants, QuadExt refusals across D in -20..=20, and Sylvester/singularity refusals.",
   "statement_sha256": "8c1265f7f0e4abe0dceef1b0978e9a075ebc48a08f324106260f85c46672e260",
@@ -186,7 +185,7 @@
       "label": "Convex and discrete geometry",
       "review_slug": "cayley-menger-gram-determinants-and-mixed-radical-obstruction",
       "role": "primary",
-      "statement_sha256": "11cbf6c280d2873c315d674063920d9199db6460b44d7d9f35fdb92891a1d5a8",
+      "statement_sha256": "8c1265f7f0e4abe0dceef1b0978e9a075ebc48a08f324106260f85c46672e260",
       "system": "MSC2020"
     },
     {
@@ -195,7 +194,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "cayley-menger-gram-determinants-and-mixed-radical-obstruction",
       "role": "secondary",
-      "statement_sha256": "11cbf6c280d2873c315d674063920d9199db6460b44d7d9f35fdb92891a1d5a8",
+      "statement_sha256": "8c1265f7f0e4abe0dceef1b0978e9a075ebc48a08f324106260f85c46672e260",
       "system": "MSC2020"
     },
     {
@@ -204,13 +203,13 @@
       "label": "Number theory",
       "review_slug": "cayley-menger-gram-determinants-and-mixed-radical-obstruction",
       "role": "secondary",
-      "statement_sha256": "11cbf6c280d2873c315d674063920d9199db6460b44d7d9f35fdb92891a1d5a8",
+      "statement_sha256": "8c1265f7f0e4abe0dceef1b0978e9a075ebc48a08f324106260f85c46672e260",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The determinant normalization is dimension-generic. The quadratic-ring partial inverse and the two tetrahedra expose the distinct square-root requirements.",
-    "reviewed_statement_sha256": "11cbf6c280d2873c315d674063920d9199db6460b44d7d9f35fdb92891a1d5a8",
+    "reviewed_statement_sha256": "8c1265f7f0e4abe0dceef1b0978e9a075ebc48a08f324106260f85c46672e260",
     "slug": "cayley-menger-gram-determinants-and-mixed-radical-obstruction",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

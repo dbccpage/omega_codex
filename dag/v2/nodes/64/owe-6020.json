@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Bell state: identical maximally mixed marginals give edge defect 0 while ||rho - rho_A x rho_B||_1 = 3/2, refuting coboundary defect = bipartite product defect. Legacy source: papers/non_pfp/002_l1_obstruction_framework/code/tests/test_004_l1_obstruction_framework.py:test_bell_state_marginal_compatibility_vs_correlation. Listed in the legacy claim map legacy_2026-11-10/PFP-13.map.json as PFP-13/l1of-bell-product-defect; main carries only a special case or weaker form (DER-259 LocalTomographyTensor.lean:table_defect). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c7c29fff35ce2988050e2887dd2690ddd56aa7ae324585965de9704ec2043103",

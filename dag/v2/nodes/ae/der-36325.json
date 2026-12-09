@@ -31,7 +31,7 @@
     {
       "content_sha256": "f2e8e3f4479092b508d798f1743bb904f87c069a89722aeb2964bf37688d9be2",
       "kind": "local_disk",
-      "path": "fm/lean/Reasoning/AgentFour/FiniteReaders.lean",
+      "path": "fm/lean/Derivations/Reasoning/AgentFour/FiniteReaders.lean",
       "role": "document_reference"
     },
     {
@@ -67,7 +67,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On pinned Lean 4.33.0, the standard BEq proof for n==n uses Classical.choice. A proof of the same statement using decidable reflexivity has an empty dependency set.",
   "statement_sha256": "7afa1118074ee35e85a685383a839801e4c42957cff69dff7d382fffd690ab73",

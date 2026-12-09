@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Computation/BinaryTMClock.lean",
+      "file": "fm/lean/Math/Computation/BinaryTMClock.lean",
       "kind": "lean_decl",
       "module": "Computation.BinaryTMClock",
       "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/BinaryTMClock.json",
@@ -21,12 +21,12 @@
       ]
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "82bf5c60f91f645d9c4e05c70c09511c4194534255e67ecd5129dfd8645f85c9",
@@ -35,19 +35,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
+      "content_sha256": "8649a52a936a213aa828ed929301ab81122f9caad0d89010bc3a6dce484bd727",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "df13edda0e661c67e00005c755ba8df2fe1dbfa55db55943a2a6c6bc70e6f487",
+      "content_sha256": "0a256c03f6eaf240c1080cf918aa074255b17de12143d487e5552739126456ff",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16212_binary_tm_clock.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4ab84acb7105ed6b86598a5ccec6209b1aa0e2225d3f9c44eca486cbcc0cc926",
+      "content_sha256": "2fcd54fa6845dbeed04324aaca9669a088dd0eb9629a5e18ab2505eabdb89f90",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/atlas_summaries/der_16212_binary_tm_clock.md",
       "role": "document_reference"
@@ -75,7 +75,7 @@
     "N01",
     "N24"
   ],
-  "revision": 5,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "A successful evaluation on the blank/zero/one tape returns a halted configuration within budget, and the binary readout length grows by at most the actual transition count. The separate composition result is DER-16223. The Rust census, on one state, checks every program on the three cells none, some false, and some true, each cell either halting or writing false or writing true or moving left or right (125 programs), on each input word of length 0 through 2 (7 words) and each budget t from 0 through 3 (3500 rows): the initial output equals the word, and on each of the 1058 rows where the clock returns a configuration and a count k, k is at most t, that configuration has no step, and the output length is at most the input length plus k, while 2442 rows time out; that census does not claim every machine and does not close DER-16223.",
   "statement_sha256": "3ca32df6d1e05093ca232d65c9d1a9c2a3c7329ea022b92c5e83c32a82547c0e",

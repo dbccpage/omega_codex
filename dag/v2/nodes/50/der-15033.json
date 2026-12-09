@@ -8,7 +8,7 @@
       "file": "fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LorentzSprinklingObstruction",
-      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.compat-4.33.json",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
       "role": "primary_lean_proof",
       "source_sha256": "fc00b1b91546d06125643c02bfdd8284d3e28bea2b8745e004e0a47a9bf1df24",
       "theorems": [
@@ -57,7 +57,7 @@
       ]
     },
     {
-      "bound_sha256": "b83a7cb76d237d227b97a860c1a10991c33513f39fa7d3eaa484eb680216a8e9",
+      "bound_sha256": "39643bd81cf5fc52db1086cfef7709cee149443484a7b2df6fcfcde8d72b9384",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs",
       "kind": "rust_check",
@@ -65,11 +65,10 @@
       "target": "test:test_lorentz_sprinkling_obstruction"
     },
     {
-      "bound_sha256": "c639e030f1d7285bb5ce7af03f6398670c268553996f8b72df2937d3652d5722",
+      "bound_sha256": "7e82bb71c983cf2b9cb258881e0e4d79ac029466cbf142dceaf8b2a5dec942c4",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_lorentz_sprinkling_obstruction_mutations.json",
       "role": "rust_check",
       "target": "test:test_lorentz_sprinkling_obstruction_mutations"
     },
@@ -80,7 +79,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "80bf2b21e9c5dd6d03c965dd2044331003f9e2d2e9619a2de4ebfd6f00d00de0",
+      "content_sha256": "529e3ca66a403e4ae944bb19c3939981e3b6b31da274c9ddee87d818f2c25b6b",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_15033_random_2d_order.md",
       "role": "document_reference"
@@ -112,7 +111,7 @@
     "N25",
     "RT-07"
   ],
-  "revision": 5,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean (Wave 1 Test 2, claim_version v1; imports WitnessedDifference.CausalOrder and WitnessedDifference.MyrheimMeyer; equal-weight permutation pairs (sigma, tau) in S_N x S_N weighted (N!)^(-2); dependencies within propext and Quot.sound): certifies four exact finite results on random 2D orders: (1) strictly increasing null rescaling u |-> k u, v |-> v / k (and positive-Doppler Lorentz boosts) preserve rank pairs (sigma, tau) identically (boost_preserves_rank_pairs, nullRescale_preserves_rank_pairs); (2) simultaneous point relabelling (sigma, tau) |-> (sigma o pi, tau o pi) is a bijection on S_N x S_N preserving comparability count C_N and its exact distribution (relabel_bijection_preserves_relCount_and_dist); (3) for every distinct unordered pair {i, j} (N >= 2), comparability holds on exact half of S_N x S_N, yielding E[C_N] = N(N - 1)/4 and E[R_N] = 1/2 with zero grid bias (perm_pair_comparability_half, random2d_expected_relCount_and_frac); and (4) exact variance Var(C_N) = N(N - 1)(2 N + 5)/72 and Var(R_N) = (2 N + 5)/(18 N(N - 1)), matching the M -> infty limit of DER-15032 (random2d_exact_variance). Explicitly separated from the continuous causal-diamond Poisson/uniform sprinkling reading, which requires a continuous zero-tie product measure and is recorded as a stated physical reading on its declared terms rather than a theorem of S0_lean_core_host. Independently confirmed by exhaustive Rust S_N x S_N enumeration for N = 2, 3, 4, 5 (4, 36, 576, 14,400 pairs).",
   "statement_sha256": "376aeb60695553eadc7a028184bece4276e4f0d23807d38c9fa62d7d4c3270ed",
@@ -124,7 +123,7 @@
       "label": "Probability theory and stochastic processes",
       "review_slug": "random-two-dimensional-order",
       "role": "primary",
-      "statement_sha256": "9d90bce8e6d3d296235418847bc880ea941b1dc56f2b3fe0abb9e55ab1a07c43",
+      "statement_sha256": "376aeb60695553eadc7a028184bece4276e4f0d23807d38c9fa62d7d4c3270ed",
       "system": "MSC2020"
     },
     {
@@ -133,7 +132,7 @@
       "label": "Order, lattices, ordered algebraic structures",
       "review_slug": "random-two-dimensional-order",
       "role": "secondary",
-      "statement_sha256": "9d90bce8e6d3d296235418847bc880ea941b1dc56f2b3fe0abb9e55ab1a07c43",
+      "statement_sha256": "376aeb60695553eadc7a028184bece4276e4f0d23807d38c9fa62d7d4c3270ed",
       "system": "MSC2020"
     },
     {
@@ -142,13 +141,13 @@
       "label": "Special relativity",
       "review_slug": "random-two-dimensional-order",
       "role": "secondary",
-      "statement_sha256": "9d90bce8e6d3d296235418847bc880ea941b1dc56f2b3fe0abb9e55ab1a07c43",
+      "statement_sha256": "376aeb60695553eadc7a028184bece4276e4f0d23807d38c9fa62d7d4c3270ed",
       "system": "PhySH"
     }
   ],
   "taxonomy_review": {
     "rationale": "The probability statement is on independent uniform permutations and uses exact rank-pair statistics. A continuous sprinkling needs additional measure and zero-tie terms.",
-    "reviewed_statement_sha256": "9d90bce8e6d3d296235418847bc880ea941b1dc56f2b3fe0abb9e55ab1a07c43",
+    "reviewed_statement_sha256": "376aeb60695553eadc7a028184bece4276e4f0d23807d38c9fa62d7d4c3270ed",
     "slug": "random-two-dimensional-order",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

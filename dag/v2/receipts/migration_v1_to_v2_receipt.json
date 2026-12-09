@@ -1,28 +1,28 @@
 {
   "counts": {
     "edge_kinds": {
-      "derives": 1444,
+      "derives": 1441,
       "extends_to": 1971,
-      "motivates_bridge": 2829,
-      "supplies_terms": 4972
+      "motivates_bridge": 2837,
+      "supplies_terms": 4982
     },
-    "edges": 11216,
-    "lean_modules": 967,
-    "lean_theorems": 23520,
-    "legacy_unattested_edges": 11216,
+    "edges": 11231,
+    "lean_modules": 969,
+    "lean_theorems": 23661,
+    "legacy_unattested_edges": 11231,
     "max_shard_path_chars": 58,
     "node_gate_status": {
-      "APPROVED": 1010,
-      "LEGACY_UNATTESTED": 2364,
-      "OWED": 1422
+      "APPROVED": 998,
+      "LEGACY_UNATTESTED": 2377,
+      "OWED": 1427
     },
-    "nodes": 4796,
-    "terms_catalog": 116
+    "nodes": 4802,
+    "terms_catalog": 120
   },
-  "manifest_sha256": "31241d59503c9f1750a11335ff168f0e5ca722409bc353d391776f81ee74fa66",
+  "manifest_sha256": "df60fcbbcbba5e0888458227fc3b3d81cb94df10de2f7f0425cdd28e87f38083",
   "schema_version": "omega_codex.dag_v2_migration_receipt/1",
   "source_v1_path": "dag/derivation_dag.json",
-  "source_v1_sha256": "30a9157dbf30105146cbeda8294a6908206e2ba2194159ef8980bcd52dafae28",
+  "source_v1_sha256": "3fe383c3840f3b1fb41c2d9eeea78f7d5dffd3969f93ba6d423c92db8eb0c157",
   "status": "PASS",
   "target_v2_root": "dag/v2"
 }

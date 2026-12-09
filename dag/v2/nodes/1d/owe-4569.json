@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Operads (general)",
       "review_slug": "typed-tree-quotient-identities",
       "role": "primary",
-      "statement_sha256": "1c25ac2869db98ec120bc33f8ee0b9ba4e58f5b140a5d5b24f5051d95ff2b005",
+      "statement_sha256": "2f09fa16c0349cc913b42b6c9c086a98c1afe1bc6ec17b025549332ccc37d6ef",
       "system": "MSC2020"
     },
     {
@@ -53,14 +53,14 @@
       "label": "Category theory; homological algebra",
       "review_slug": "typed-tree-quotient-identities",
       "role": "secondary",
-      "statement_sha256": "1c25ac2869db98ec120bc33f8ee0b9ba4e58f5b140a5d5b24f5051d95ff2b005",
+      "statement_sha256": "2f09fa16c0349cc913b42b6c9c086a98c1afe1bc6ec17b025549332ccc37d6ef",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "matching_source": "DER-24569",
     "rationale": "Inherited subject classification from discharged source DER-24569.",
-    "reviewed_statement_sha256": "1c25ac2869db98ec120bc33f8ee0b9ba4e58f5b140a5d5b24f5051d95ff2b005",
+    "reviewed_statement_sha256": "2f09fa16c0349cc913b42b6c9c086a98c1afe1bc6ec17b025549332ccc37d6ef",
     "slug": "typed-tree-quotient-identities",
     "status": "CURRENT",
     "topic_review": "identical-claim-text"

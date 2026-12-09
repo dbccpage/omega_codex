@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/ProbabilisticGluing.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/ProbabilisticGluing.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.ProbabilisticGluing",
       "receipt_path": "dag/derivations/cw_migration/evidence/probabilistic_gluing_verification.json",
@@ -20,23 +20,23 @@
       ]
     },
     {
-      "bound_sha256": "b28bc0fa377b21c96df502b73b703d602544a3a828aff7c03f6b4a841bdd734c",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "8ac3d0a40e3a88945da73c32d6c1541aeda7863349f384c7813efc16cb6e23eb",
+      "crate": "workspace",
       "file": "code/rust/tests/cw_probabilistic_gluing.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:cw_probabilistic_gluing"
+      "target": "file:cw_probabilistic_gluing"
     },
     {
-      "content_sha256": "d7f39ff40899f2b5b894dba270214d3fbfc6f069b339f2e42e8b4d007bed9a0a",
+      "content_sha256": "811cd5d4eadb8c99d4ba5e9a4077de7885f807ca2411505effaf779e6c7e5441",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10549_probabilistic_gluing.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For each of the 8 edge-sign masks, a global 3-bit assignment exists exactly when the three signs have even parity, and the all-unequal mask 7 has neither. Every pair of edges and every singleton projection is realized by some assignment. Exactly 4 of the 8 masks are even, and the mask list has length 8. These are finite identities in CognitiveWarfare.ProbabilisticGluing. The three-window obstruction stays at DER-52.",
   "statement_sha256": "a4245c60e312b4a6f7241e8bc67f1a921163149dd20eb1df84ca8e0cf654f350",

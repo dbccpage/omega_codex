@@ -18,15 +18,15 @@
       ]
     },
     {
-      "content_sha256": "128ff3f3a6c2ea2d441241e04b6582ac69109082e7eb7ae66957f2bbddd2cedb",
+      "content_sha256": "807737096111e3b0d852abf625bcb5db8e1c8d612020e51362e3863e9acb8deb",
       "kind": "local_disk",
-      "path": "atlas/papers/004_cognitive_warfare_and_limits_of_knowing/when_benchmark_warrant_transfers/cand-05_adequacy_rsi_multiturn_ci_and_preregistration.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/242_when_benchmark_warrant_transfers/cand-05_adequacy_rsi_multiturn_ci_and_preregistration.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "f94b36377db4874c84d3d01ac159cfce1f3315780d128dd54c8f2262459efa65",
       "kind": "local_disk",
-      "path": "atlas/papers/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/paper_claim_ledger.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_darkening/paper_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -34,7 +34,7 @@
   "claim_role": "characterization",
   "code": "CW-BENCHMARK-WARRANT",
   "defines_terms": [],
-  "gate_status": "NEEDS_RE_REVIEW",
+  "gate_status": "APPROVED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -50,7 +50,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For all reports r : α → Option α, benchmark warrant implies external warrant iff every external target-distinct pair is in benchmark scope with different benchmark answers. The proof requires decidable equality on the carrier and both target types, and decidable benchmark membership. There is no finite-carrier term. Reports warranting a pair-subsuming anchor inherit external warrant; a successor refining an anchor-warranted predecessor on the anchor does too. The declarations assume their preservation premises.",
   "statement_sha256": "4d8d0e6d4e13e9a81d022e29b1231fecb5c190ba50071d6aa71879f9e84efc06",

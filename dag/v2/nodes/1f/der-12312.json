@@ -46,7 +46,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "2cd6ca79d6cd6f51ecbbb373f21c737cea046abfb82b18846d887bce1d8848a5",
+      "bound_sha256": "f38b51eafa8ff84ae854602e2843b70e2dfd822e36b8dfc41d95a577a17e2cd7",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_gaussian_born_and_ladder.rs",
       "kind": "rust_check",
@@ -60,7 +60,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "2648d516c20eebaa5bc40de5bea3aae93b0d16c3be4ec668b7eb68219d6406d7",
+      "content_sha256": "6bd6c2b58c55804e721ea171b4e84e683bb3d2d4e15dfe78c6cbfd0bea7f728d",
       "kind": "local_disk",
       "path": "dag/derivations/08_l1_to_l2/der_12310_gaussian_quadratic_selector.md",
       "role": "document_reference"
@@ -85,7 +85,7 @@
     "N20",
     "N21"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/GaussianQuadraticSelector.lean, decomposes every nonzero pair in Z[i] x Z[i] uniquely into H_2^depth(seed) with seed outside Im(H_2) (orbitDecomp_spec, general_h2_uniqueness), constructs anchored nonnegative H_2 weight-keepers realizing every rational multiplier c >= 0 (every_nonneg_multiplier_realized), characterizes separability by R(a, b) = R(a, 0) + R(0, b) (separable_iff_axis_sum), and gives both a positive quadratic non-separable witness 3 x^2 + 2 x y + y^2 at c = 2 (positive_quadratic_nonseparable_witness) and a swap-and-sign-symmetric non-separable witness at c = 2 (symmetric_nonseparable_witness).",
   "statement_sha256": "3fefa57bcbe6f810b87f3c37a1b4da15a168abc864fd314ac460e3d1f8605d18",
@@ -97,7 +97,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "hadamard-seed-orbits-and-nonseparable-weight-keepers",
       "role": "primary",
-      "statement_sha256": "bdb5a31adefca7f93a942ec95933aeb03b49e2848d8354024190c0ce820d1c48",
+      "statement_sha256": "3fefa57bcbe6f810b87f3c37a1b4da15a168abc864fd314ac460e3d1f8605d18",
       "system": "MSC2020"
     },
     {
@@ -106,13 +106,13 @@
       "label": "Order, lattices, ordered algebraic structures",
       "review_slug": "hadamard-seed-orbits-and-nonseparable-weight-keepers",
       "role": "secondary",
-      "statement_sha256": "bdb5a31adefca7f93a942ec95933aeb03b49e2848d8354024190c0ce820d1c48",
+      "statement_sha256": "3fefa57bcbe6f810b87f3c37a1b4da15a168abc864fd314ac460e3d1f8605d18",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Every nonzero pair has the stated unique orbit depth and seed. Nonseparable constructions realize every nonnegative rational multiplier.",
-    "reviewed_statement_sha256": "bdb5a31adefca7f93a942ec95933aeb03b49e2848d8354024190c0ce820d1c48",
+    "reviewed_statement_sha256": "3fefa57bcbe6f810b87f3c37a1b4da15a168abc864fd314ac460e3d1f8605d18",
     "slug": "hadamard-seed-orbits-and-nonseparable-weight-keepers",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/AccountabilityInstances.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/AccountabilityInstances.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.AccountabilityInstances",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_accountability_instances_verification.json",
@@ -50,16 +50,15 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "26800c89974bfb031dd6fd53ef83766b1efd43512d29c19101bd392d69ff32bb",
+      "bound_sha256": "058a33b6cefb82ce17705befb8c71037b7f5de4dd4c6280df6d54c65021710f4",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_accountability_instances_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_accountability_instances_mutations.json",
       "role": "rust_check",
       "target": "test:test_accountability_instances_mutations"
     },
     {
-      "bound_sha256": "ea9393ec3f8d070688a5a837efd76ffb6baffcd5e41d244e373da8106345940e",
+      "bound_sha256": "12af585b8380dab8646841f25defd5008ec718b934f773259bfceec624c7247a",
       "crate": "checks_g05",
       "file": "code/rust/checks/checks_g05/tests/test_accountability_fixtures.rs",
       "kind": "rust_check",
@@ -67,12 +66,12 @@
       "target": "test:test_accountability_fixtures"
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
       "content_sha256": "28563efa669b4232fbe2711029a3d55a25581e8e4caebe577fb4477d51161e15",
@@ -81,19 +80,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5b86fe12b4b5e5ed1e898f681c2ea7cea481c18d1fcbc870ac172d8fca824f2e",
+      "content_sha256": "6127c5d33d1666ce26563fac88ab560bceeae75955d790bd98b0d900416113a0",
       "kind": "local_disk",
       "path": "dag/derivations/integration/der_349_accountability_instances.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5f0923dd2851be5ecbd749da72ac7c74d1cdc5cdfeaaa5ec84d101207a3816b2",
+      "content_sha256": "c9fc590098c758107b70c6d01205b0eea7df7f9407ef162838b8c80ebb203575",
       "kind": "local_disk",
       "path": "dag/derivations/integration/accountability_fixtures.json",
       "role": "document_reference"
@@ -170,7 +169,7 @@
     "N28",
     "N29"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/AccountabilityInstances.lean (new statements from an audit of 2026-11-14 over this repository and the LGGR, CW, PFP, Anomalon, finite quantum mechanics and Genesis repositories at the commits named in the module docstring; nothing copied from a legacy file; imports WitnessedDifference.ProposalAdmissionBridge (TFQ-0626: FiberConstant, FactorsOnImage, equal_report_opposite_decision_no_decoder) and WitnessedDifference.EvaluatorGluingDefect (DER-162: dl); formal distinctions over declared abstract or finite models; none is an operational specification or a performed witnessing, and none is a statement about the code of any engine, about any institution, or about whether a real plant, agent or record lies inside the model). Off the spine, in the band Authority and receipts. The node adds no new criterion: every statement is an instance of the fibre criterion the DAG already holds (a query factors through a report exactly when it is constant on report classes), written for four situations that the source repositories name separately. Supplied and not derived: presentations P, a family of local evaluators E : I -> P -> Bool over an arbitrary index type, a global verdict Eg : P -> Bool, a report Q : P -> D, a correct action f : P -> Act, ledgers N -> Resolution, a dependency relation and a certification predicate. (1) Local green and global red is three situations, separated by the class of the all-green report (report E p is everything the local evaluators say about p). Any two all-green presentations have the same report (all_green_same_report). Wrong rule, nothing lost: if Eg is constant on report classes, one red all-green presentation makes every all-green presentation red (lggr_all_green_red); fixture: two units each pass and the rule forbids both at once, with Eg constant on report classes (kind_a_fixture). Information lost: one red and one green all-green presentation refute every decoder of Eg from the reports (lggr_mixed_green_no_decoder); fixture: a coordinate no local evaluator reads (kind_b_fixture). No presentation at all for the report: not restated; DER-15 and empty_fiber_condition_vacuous of DER-117 hold it. For two evaluators a witness has evaluator defect -1 in the sense of DER-162 (lggr_two_evaluators_defect). (2) The justified no-change. A response is an action or a request for more observation (Resp). Correct Q f rho says: every answered action is the correct one at each presentation with that report, and a request is made only where two presentations with that report need different actions. No action is singled out; 'no change' is one value of f. One action serves a whole report class exactly when f is constant on report classes (responder_iff_fiberConstant). A correct responder requests on every class where f is not constant (correct_asks_on_mixed) and answers f on every class where it is (correct_answers_on_constant), so two correct responders agree on every occupied report (correct_unique). A responder that answers a fixed action on a report shared with a presentation needing another is not correct (silent_answer_refuted); a responder that requests on a class with one correct action is not correct (reflexive_ask_refuted). A policy reading only the report that is vetoed at one presentation of a class is not safe everywhere (unsafe_of_fibre_veto). Fixture on (lamp, hidden) with the lamp read and hidden not: with the lamp off the correct action is constant (spt_fixture_lamp_off_constant), so answering 'keep' there is refuted (spt_fixture_keep_on_off_refuted) and requesting there is refuted (spt_fixture_ask_on_off_refuted); with the lamp on a correct responder must request (spt_fixture_lamp_on_must_ask); the responder that requests with the lamp on and answers 'change' with it off is correct (spt_fixture_correct_responder_exists). (3) Context change. Constancy on report classes survives admitting fewer presentations (fiberConstant_restrict) and a finer report (fiberConstant_refine); it fails on a Boolean fixture under more presentations (enlarge_breaks) and under a coarser report (coarsen_breaks). (4) Obligations. Resolution has five states: outstanding, discharged, waived, superseded, refused. Only discharged establishes (establishes); every state but outstanding is closed (closed); establishing implies closed (establishes_closed); waived, superseded and refused are exactly the states that are closed and establish nothing (closed_not_establishes). Under a supplied certification rule CertRule (a certified node has its own obligation discharged and every dependency certified), an obligation that is not discharged anywhere along a dependency path blocks certification at the start of the path (no_promotion), in particular a waiver (waiver_blocks_certification). If two ledgers have one summary and differ in whether an obligation is established, no decoder of the summary recovers that (handoff_no_decoder). Rust: code/rust/src/spine/information/accountability.rs mirrors the verdict of one report class, the correct response, Resolution, establishes, closed and the largest set satisfying CertRule, and calls fibre_policy of DER-117 for the common-action test; code/rust/src/checks/checks_g05/tests/test_accountability_fixtures.rs recomputes the expected outcome of each of the fifteen simulated control-room fixtures of dag/derivations/integration/accountability_fixtures.json and requires planted wrong entries to be refused. The fixture rules for an empty report class, stale evidence, authority labels and handoff are rules of the Rust check and have no Lean statement. Admissions: S0_lean_core_host. CertRule and Correct are hypotheses: the theorems state what they imply, not that any system meets them. Not claimed: that any deployed system satisfies Correct or CertRule; any statement about authority, roles or identity (TFQ-0684 and DER-189 hold the split-class statement for authorization); anything about time, stale readings, dependent sensors with rates, or whether the admitted presentations contain the actual situation. Those are OWE-121.",
   "statement_sha256": "2d23542e5c1081187a552c506f5312e0e6816b5b342de31dbf515923a77eef95",
@@ -182,7 +181,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "fibre-criteria-for-verdicts-actions-and-certification",
       "role": "primary",
-      "statement_sha256": "703c7f0816147104c9245fc6406f8b691f9166e13e0cd339c456bb587359e912",
+      "statement_sha256": "2d23542e5c1081187a552c506f5312e0e6816b5b342de31dbf515923a77eef95",
       "system": "MSC2020"
     },
     {
@@ -191,7 +190,7 @@
       "label": "Model theory",
       "review_slug": "fibre-criteria-for-verdicts-actions-and-certification",
       "role": "secondary",
-      "statement_sha256": "703c7f0816147104c9245fc6406f8b691f9166e13e0cd339c456bb587359e912",
+      "statement_sha256": "2d23542e5c1081187a552c506f5312e0e6816b5b342de31dbf515923a77eef95",
       "system": "MSC2020"
     },
     {
@@ -200,13 +199,13 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "fibre-criteria-for-verdicts-actions-and-certification",
       "role": "secondary",
-      "statement_sha256": "703c7f0816147104c9245fc6406f8b691f9166e13e0cd339c456bb587359e912",
+      "statement_sha256": "2d23542e5c1081187a552c506f5312e0e6816b5b342de31dbf515923a77eef95",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The recorded forms use the same fibre criterion for supplied evaluators, correct-response terms and ledger states. The certification implication uses the declared dependency rule.",
-    "reviewed_statement_sha256": "703c7f0816147104c9245fc6406f8b691f9166e13e0cd339c456bb587359e912",
+    "reviewed_statement_sha256": "2d23542e5c1081187a552c506f5312e0e6816b5b342de31dbf515923a77eef95",
     "slug": "fibre-criteria-for-verdicts-actions-and-certification",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

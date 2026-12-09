@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "c6c25bd3e54e1928b8f0bdd3b1e04d64924ed06df7f4be0dfa897a89cebec237",
+      "content_sha256": "04934c559146bf8f62dcd8a792c04b015ff14822764c3227baaecb4e44a75e3e",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
       "role": "document_reference"
@@ -26,7 +26,7 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "OWED (split from discharged polynomial Schlafli obligation OWE-10701): Requires selecting the oriented nondegenerate geometric square-root branch, enforcing 4D Lorentzian simplex signature across active cells, and reconciling boundary variation terms beyond box cells.",
   "statement_sha256": "a0751f7f41e71d9ac387e3660c1a95e6915c4d1e7399f7954ef1a31ff2523c7c",

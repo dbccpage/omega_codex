@@ -72,7 +72,20 @@ uv run --offline --python 3.12 --with pgserver --with "psycopg[binary]" python a
 
 ---
 
-## 2. Taxonomy, DAG v2 Tools, E2E Suite & Sovereign Rust Gates
+### DAG Cleaning, Layout Validation & `codex_derivations` PostgreSQL ETL (`operations/dag/`)
+
+```sh
+# Clean moved paths in dag/derivation_dag.json without altering node statements
+python3 -m operations.dag.clean_derivation_dag
+python3 -m operations.dag.clean_derivation_dag --apply
+
+# Validate or refresh the tracked folder/file layout under dag/derivations/
+python3 -m operations.dag.derivation_layout check
+python3 -m operations.dag.derivation_layout refresh
+
+# Apply codex_derivations DDL, COPY-load dag/derivations/ + DAG, and verify ZERO NULLs & EXPLAIN plans
+python3 -m operations.dag.derivations_pg_prep --apply-schema --load-postgres --verify-postgres
+```
 
 ### Taxonomy Generation & Validation (`operations/dag/taxonomy/`)
 
@@ -83,15 +96,14 @@ python3 -m operations.dag.taxonomy.catalogue check --v2-root dag/v2
 python3 -m unittest discover -s operations/dag/taxonomy -p "test_*.py"
 ```
 
-### DAG v2 Migration, Custody Tools & 4-Tier E2E Suite (`operations/dag/`)
+### Sharded Store Migration, Custody Tools & E2E Suite (`operations/dag/`)
 
 ```sh
 python3 -m operations.dag.v2_tools.migrate_v1_to_v2 --v1-path dag/derivation_dag.json --taxonomy-dir dag/taxonomy --out-dir dag/v2
 python3 -m operations.dag.v2_tools.repair_evidence_paths
 python3 -m operations.dag.v2_tools.rebuild_f2_replay_sources --check
-pytest operations/dag/v2_tools/test_repair_evidence_paths.py
+pytest --basetemp=C:\Users\a343o\AppData\Local\Temp\pytest_dag_v2 -v operations/dag/test_derivation_layout.py operations/dag/test_clean_derivation_dag.py operations/dag/test_derivations_pg_prep.py
 python3 -m unittest discover -s operations/dag/v2_tools -p "test_migrate*.py"
-pytest -c operations/dag/e2e_dag_v2/pyproject.toml
 ```
 
 ### Sovereign Rust Gates (`code/rust/`)
@@ -131,12 +143,12 @@ python3 -m apps.codex_search.atlas.build_reader_site --revision HEAD --out dist/
 
 ## 4. Implementation Status & Remaining Obligations
 
-This table records what is live on `HEAD` (`9e370b253c45c44d32215640ce85e678d7726d35`) separately from work that remains open:
+This table summarizes the live repository and local PostgreSQL 19 state separately from open or unavailable host items:
 
 | Area | Implemented & Verified Now | Open / Deferred Work |
 |---|---|---|
-| **Sharded DAG v2 & Rust Gate** | `4,802` nodes, `11,231` edges, symmetric endpoint links, 9-check `dag_v2_gate` (`migrated-baseline` & `strict` + `ProposalV2` verification). | All `11,231` edges remain `LEGACY_UNATTESTED` (`terms_docs: 0`); strict mode requires per-edge `EdgeTermsDoc` approval and modern Rust receipt coverage across legacy nodes. |
-| **PostgreSQL Dual-Schema Sync** | Single-transaction `PostgresGitDagSync` into `codex_studio` (18 6NF temporal relvars) + `omega_memory` (16 sealed tables, `dag_receipt_blobs`, RRF subject-filtered search), idempotent seal reuse, localhost fence. | Paper ingestion (`omega_library`) and vector embedding backfill remain paused and decoupled; scale/6NF storage benchmarks beyond local validation remain optional. |
-| **Terms & Proof Obligations** | `120` `terms_catalog` entries, route-aware `TERMS_SUPPLIED` gate, `terms_ledger.md`, `next_owed.md`. | `1,352` open proof obligations (`1,069` ready, `283` blocked); `94` catalog terms remain `OPEN` awaiting retirement receipts; explicit per-route premise grouping (`premise_group_ids`) and hypothesis discharge remain incremental work. |
-| **Taxonomy & Subject Browse** | `4,802` classified claims (`4,433` statement-reviewed), 7 pluggable subject systems, `vocabulary_extensions/*.json`, PostgreSQL subject filtering. | Maintain reviews on statement edits and unresolved source-ID mappings as new batches land. |
-| **Atlas 25 Files & Static Reader** | All `25` top-level `atlas/` files preserved; `build_reader_site.py` builds thin heat map, 6 node tabs, byte-pinned reading guides, and 3-page pilot (`DER-52`, `DER-49`, `OWE-3665`); `T7-COR` unit staleness controls implemented. | `DER-49` claim-to-proof correspondence remains `UNRESOLVED` (`MISMATCH` between general matrix prose and finite Lean arithmetic checks); `T7-CMP` human-reader comprehension study remains **`NOT_RUN`**; `pilot_current_manifest.json` node/source hashes require re-pinning to the latest post-`ecd7eda0` commit when refreshing the pilot baseline. |
+| **Cleaned v1 & Sharded Store (`dag/v2/`)** | `4,802` nodes (`2,096` `DERIVED`, `2,696` `OWED`, `10` `IMAGINED`), `11,231` edges, `snapshot_seq: 50`, `APPROVED: 998`, `2,660` relocated artifact/inventory paths updated in `dag/derivation_dag.json`. | `66` historical/external artifact paths (`agda/*.agda`, retired `Archive/` paths, etc.) remain unresolved on disk; all `11,231` edges remain `LEGACY_UNATTESTED` (`terms_docs: 0`); `checks_g03` library compilation needs API alignment (`engine_wdp::obstruction`) in a separate Rust slice, while prebuilt `terms_ledger.exe` and `next_owed.exe` pass. |
+| **Category-Theoretic PostgreSQL (`codex_derivations`)** | Deployed on PostgreSQL 19.0 (`vector 0.8.7`, `btree_gist 1.9`): `11,416` objects (`11,296` text + `120` binary), `63,123` sections, `4,802` claims, `11,231` `dag_morphism`, `10,854` `derivation_claim_morphism`, `1,308` relocations, `0` NULL columns, `COPY` ingest verified with `EXPLAIN (ANALYZE, BUFFERS)`. | Embedding vectors (`derivation_embedding` `vector(384)`) are ready via content-addressed HNSW and remain empty until an explicit embedding worker run; `5,584` legacy filenames retain canonical codes and slugs in DB rather than breaking disk references. |
+| **Terms & Proof Obligations** | `120` `terms_catalog` entries, `terms_ledger.md`, `next_owed.md`, `derivation_layout check` passing across `44` top-level folders (`1,921` total folders, `11,416` files). | `1,352` open proof obligations and open catalog terms awaiting retirement receipts remain incremental work. |
+| **Taxonomy & Subject Browse** | `4,802` classified claims (`4,433` statement-reviewed), `7` pluggable subject systems, `catalogue check` and `catalogue check --v2-root dag/v2` both pass (`DER-36` resolved). | Maintain reviews when claim prose edits land. |
+| **`atlas/documentation/` & Vercel Reader** | All `25` files verified under `atlas/documentation/`; `build_reader_site.py --revision HEAD --site-root` succeeds (`index.html`, `edition.json`, `./atlas/`, `./pilot/`); `middleware.js` + `pinned_source_location.mjs` route `/dag/`, `/lean4/`, `/fm/`, `/code/`, and `/lean-toolchain`; `pilot_current_manifest.json` and `reading_guides/` refreshed. | `T7-CMP` human-reader comprehension study remains `NOT_RUN`; Playwright Chromium binary and `apps/codex_reader/web/node_modules` are absent on this offline host. |

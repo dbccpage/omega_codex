@@ -16,13 +16,13 @@
       ]
     },
     {
-      "content_sha256": "d6adafe447fa539553703350d80e9cf054e253f8bce9445dab4f201efc0b7456",
+      "content_sha256": "9e71449f8fb77f72e86b462860e8651a2da5eba7868f9bae4626b47971f2133a",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d585e60beb408aa85f2cd66d8cc232add98ce5182362d95290233b21be28611a",
+      "content_sha256": "779d6ea0afd2155da2ce1cdddc1de24132bf855762d2066766eeb5e6aff35a57",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/unnamed_structure/record/C4/REPORT.md",
       "role": "document_reference"

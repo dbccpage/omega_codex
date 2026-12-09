@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/ObserverAdapterCompleteness.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/ObserverAdapterCompleteness.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ObserverAdapterCompleteness",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_observer_adapter_completeness_verification.json",
@@ -50,7 +50,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -64,21 +64,20 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "723bf2761d507f4a8f64344247d922d4b77e216a4d21ffce486b9822a409921c",
+      "content_sha256": "2dae5f5b91994dfe0dd73fbfca5521e2d1d983ef9424bf4025cf5fb9404009ad",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0638_wdp_gb13_observer_adapter_completeness_unique_factorization.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "3e013a105c7e8fba4321f4db0b413bb30536b31e7af8fcd845b40cc4428f24f1",
       "kind": "local_disk",
-      "path": "code/rust/wdp_genesis_bridges/adapter_completeness.rs",
+      "path": "code/rust/src/wdp_genesis_bridges/adapter_completeness.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -115,7 +114,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp gb13 observer adapter completeness unique factorization formalizes exact relations verified by Lean theorems unique_factorization_iff, tuple_map_onto over declared finite carriers.",
   "statement_sha256": "0c38b3c7920007e35822c5dbaa11d17c67a13aa6dec678d51a72aa29a7dc346b",

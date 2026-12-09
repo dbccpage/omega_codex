@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "57942847ad2a16704808f7830b5840b4716681225c41a02c6a8219ed5cdaf9c8",
+      "content_sha256": "68f68e3c76eb464461fec825a0cd52af34e32bea980294645754b50bf1a90bb9",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/codex_spine.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4b6396ba2c8253ade0a4cb8b22ffe993ce419e1fa7935d569f9e493398a0f6f8",
+      "content_sha256": "2661531921b5d0a7a6cd47038bb038e9f86fae0fe36e7369e32f7950bb304820",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14200_code_universe_stage2.md",
       "role": "document_reference"

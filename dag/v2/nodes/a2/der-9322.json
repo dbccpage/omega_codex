@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3DischargeTwentyfirst.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3DischargeTwentyfirst.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3DischargeTwentyfirst",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_twentyfirst.json",
@@ -41,13 +41,13 @@
       "target": "test:h3_discharge_twentyfirst"
     },
     {
-      "content_sha256": "4aaa144cfe1868baaba5cd9211a69bd16bdedadc72935154e9addd1eb4675709",
+      "content_sha256": "a71e8472cd977b1c9fc42a31db76325dc5a8ef157170ce345525182a8b682758",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9322_twentyfirst.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"
@@ -75,7 +75,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the twenty-first pin carrier, the image of an identification is not reached from the given state on this carrier, and the shipped exploration at bound 2 reports two reached states with that image absent. A separate carrier with a loop mark also keeps its image outside its own closure. The discharge reach is not that separate carrier. Task: keep the image out of each closure. Comparison class: the discharge state and the separate two-field state. Cost: whether a step enters the image. Historical helper declarations are not restated one by one.",
   "statement_sha256": "0417e630dc8710e557d059f126b5b1a60c42d1b2fd653f04d286c283a3bc0dcf",

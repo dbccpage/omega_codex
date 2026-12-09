@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ec9ea609ea94a97ea2d1316b6418cd189f74e95dfe10d0c0e110e51f613a4861",
+      "content_sha256": "8eb1f1d913edfd31c4e1ea9ac2539d679584fc04900e50ebab9682ef60887d00",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Rust result registered at DER-16366. Native Lean discharge remains open. Recovered claim (medium value): For n = 3, 4, 5 and each of the 2^n parity targets t on the n-cycle of binary measurements (each context uniform on its parity-t_i pairs), let h = xor of the t_i. Then |G| = 2 if h = 0 and 0 if h = 1. The arc cover has exactly 2 matching families, both gluing if h = 0 and neither gluing if h = 1. NCF = 1 if h = 0 and 0 if h = 1. That makes 56 cases. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/parity-cycle-ncf; main carries only a special case or weaker form (DER-155). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "3c5cb52262101386b859269c340eb33ac85074fbe3a4ad4ed72a6b79f43bec03",

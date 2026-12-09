@@ -256,7 +256,7 @@
       ]
     },
     {
-      "bound_sha256": "2139a97bbf1079be80b8fb073ff2654406a7ecdc3e8c3f8c5f004762770dbba2",
+      "bound_sha256": "b8884bdd9134878e546e1bd7a6e5fbb05a858fe0c81cdf8fbaff7953ca7513f7",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_discrete_schrodinger_refinement.rs",
       "kind": "rust_check",
@@ -264,11 +264,10 @@
       "target": "test:test_discrete_schrodinger_refinement"
     },
     {
-      "bound_sha256": "e30e1310568cd294ce12af18cb62adb784b1cc8aa1b21d805583db46aa89cc2b",
+      "bound_sha256": "614013986a41724766a9020e3d35f6ac30ad60f82ca28e5d9fa7bcbe3b85ff02",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_discrete_schrodinger_refinement_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_discrete_schrodinger_refinement_mutations.json",
       "role": "rust_check",
       "target": "test:test_discrete_schrodinger_refinement_mutations"
     },
@@ -279,7 +278,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "a0adc87d99d4ce775beb774f8bd88952d2ba70f3fdc6540303d70f6e3bdf4fdb",
+      "content_sha256": "dcf414ba994e5e8e778f4bfd4eac8507e673f279d864e288f6b54c3f5da9368b",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_15000_cayley_refinement.md",
       "role": "document_reference"
@@ -313,7 +312,7 @@
     "OQ-05",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/DiscreteSchrodingerRefinement.lean (Wave 1 Test 1a, claim_version v1; imports WitnessedDifference.ConstructiveRationalHost and WitnessedDifference.ConstructiveOrderedField; dependencies within propext and Quot.sound): constructs the periodic discrete Schrodinger Cayley resolvent (I + i tau H_N / 2)^(-1) explicitly via Gauss-Jordan elimination over Q x Q (never supplied as an unconstructed host assumption); certifies resolvent contraction (der15000_resolvent_contraction), exact mean-squared-norm keeping E_N(U psi) = E_N(psi) (der15000_cayley_norm_preserving), fixed-chord midpoint stationarity (der15000_fixed_chord_midpoint_variation, der15000_fixed_chord_midpoint_stationarity), and one-step Taylor remainder <= tau^6 E_N(H_N^3 psi)/16 (der15000_one_step_taylor_remainder); establishes dyadic time-doubling bound E_N(U_{N,M}^M psi - U_{N,2M}^{2M} psi) <= T^6 B_3 / (256 M^4) under M-independent regularity budget B_3 (der15000_time_doubling_bound), even-site restriction bound E_N(R f) <= 2 E_{2N}(f) (der15000_restriction_norm_bound), exact algebraic stencil identity H_N R - R H_{2N} = -((L/N)^2 / 8) R H_{2N}^2 (der15000_spatial_stencil_identity), dyadic spatial-doubling bound E_N(U_{N,M}^M R f - R U_{2N,M}^M f) <= T^2 L^4 B_2 / (32 N^4) under N-independent budget B_2 (der15000_spatial_doubling_bound), and 1-mode rational substep and Taylor enclosures (der15000_one_mode_cayley_substep, der15000_one_mode_taylor_enclosure). OWE-120 remains explicitly open (finite dyadic consistency only, not continuum real-line wavepacket identification). Exact BigRational Rust replay verifies resolvent inversion, norm keeping, time/space doubling, and restriction-factor mutation.",
   "statement_sha256": "e1e293c4e3ee0ed8bcc4e96b04a10026906eb2f04e71e214aee6772973718d23",
@@ -325,7 +324,7 @@
       "label": "Schroedinger equation",
       "review_slug": "discrete-schrodinger-refinement",
       "role": "primary",
-      "statement_sha256": "c3d1eb38e6cca81f7424d72a06176a93c273b3910b5e0adbc54436a3ca09f701",
+      "statement_sha256": "e1e293c4e3ee0ed8bcc4e96b04a10026906eb2f04e71e214aee6772973718d23",
       "system": "PhySH"
     },
     {
@@ -334,7 +333,7 @@
       "label": "Numerical analysis",
       "review_slug": "discrete-schrodinger-refinement",
       "role": "secondary",
-      "statement_sha256": "c3d1eb38e6cca81f7424d72a06176a93c273b3910b5e0adbc54436a3ca09f701",
+      "statement_sha256": "e1e293c4e3ee0ed8bcc4e96b04a10026906eb2f04e71e214aee6772973718d23",
       "system": "MSC2020"
     },
     {
@@ -343,13 +342,13 @@
       "label": "Quantum theory",
       "review_slug": "discrete-schrodinger-refinement",
       "role": "secondary",
-      "statement_sha256": "c3d1eb38e6cca81f7424d72a06176a93c273b3910b5e0adbc54436a3ca09f701",
+      "statement_sha256": "e1e293c4e3ee0ed8bcc4e96b04a10026906eb2f04e71e214aee6772973718d23",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Exact Cayley time and space refinement bounds for a supplied periodic model scope the result. The subject label carries no claim about convergence to continuum wavepackets.",
-    "reviewed_statement_sha256": "c3d1eb38e6cca81f7424d72a06176a93c273b3910b5e0adbc54436a3ca09f701",
+    "reviewed_statement_sha256": "e1e293c4e3ee0ed8bcc4e96b04a10026906eb2f04e71e214aee6772973718d23",
     "slug": "discrete-schrodinger-refinement",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

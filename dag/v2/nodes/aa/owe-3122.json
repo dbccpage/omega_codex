@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): (a) For rational Bloch vectors and rational rotations R (R^T R = I), noisy steps r -> (1-p) R r give sqDist(run r, run s) = prod (1-p_i)^2 * sqDist(r, s), at most ((1-p)^2)^t sqDist(r,s) when every p_i in [p,1]; (b) (v.sigma)^2 = (v.v) I for rational v as 2x2 Gaussian-rational matrices; (c) scalar decay (1-p)^t <= 1/(1+pt) for 0 <= p <= 1, and t >= (1/delta - 1)/p gives (1-p)^t <= delta. Listed in the legacy claim map tfqm_pfprust_2026-11-11/genesis_computation-1.map.json as genesis_computation-1/qcv-rational-bloch-decay; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "5343c50d344ea2bda2859ec35e1634ecbea74b7383ffc9ee87529ab70bea77eb",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-44976. Equal unsigned squares can give different signed mix sums. The stated readout uniqueness proposition fails. Squaring the readout descends through modulus-blind equivalence exactly when the product of the two integer coefficients is zero. Historical intake: Recovered claim (low value): Two signed Int presentations with same unsigned squares give different mixSum; ClaimedReadOutUniqueness is false; square readout descends iff a*b = 0. Legacy source: lean4/Derivation/WeightProfile.lean:signed_square_presentations_split,claimedReadOutUniqueness_false,descent_iff_subsingleton_support,unsigned_decoration_determined. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/signed-square-readout; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "49b061809c3fadf5553606d5a261e560933284b20672bb179829d7cdba52b98b",

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Math/SnfRetirement/ExternalBqnf.lean",
+      "file": "fm/lean/nf/SnfRetirement/ExternalBqnf.lean",
       "kind": "lean_decl",
       "module": "SnfRetirement.ExternalBqnf",
       "receipt_path": "dag/derivations/10_snf_retirement/evidence/lean_receipts/external_bqnf_verification.json",
@@ -16,7 +16,7 @@
       ]
     },
     {
-      "bound_sha256": "b9db4ae8b38cada8504c86039ae416062883d36133daad2739d38b8ee725ba61",
+      "bound_sha256": "17407232f74911f29b5fdf58bcd33e29dee2708a50f9d8475cdd4df661e52f19",
       "crate": "checks_g03",
       "file": "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs",
       "kind": "rust_check",
@@ -30,13 +30,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "f1e35064a9063a4cf3232f4d833bb57753ab74eda2dee2c9931c185276ae4e2c",
+      "content_sha256": "81f616e04029e605e94c034ec2bb41a340e84054d0f57fc9138de57bd59238c8",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f13bdb6a42f8d3bcf94dfbc8886522147c3fa325eb721a070ac571f412093b80",
+      "content_sha256": "98483b39c9a39bbc8d5d8939071df1dbf7108924529b471500da8a0e1a2c1f90",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
       "role": "document_reference"
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "With the defect flag off, the return route is Preserve for every circulation and every extension flag: route_transition false circ hasExtension = Preserve. This is zero_defect_preserves in fm/lean/Math/SnfRetirement/ExternalBqnf.lean, stated for all arguments (the source states only the closed instance route_transition false 0 false). The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. The balanced defect is DER-10011 and the obstruction routes are DER-10012.",
   "statement_sha256": "91660b290190cb3d2e8924e67870a4872a3235c9e1adb35d934b2700aefb08bd",
@@ -73,7 +73,7 @@
       "label": "Formal languages and automata",
       "review_slug": "zero-defect-flag-selects-preserve-route",
       "role": "primary",
-      "statement_sha256": "ea3c3339f2e5eb98adf94c04ee4b5b2913b0fccce4c0b3500e3eeba413a4ca8f",
+      "statement_sha256": "91660b290190cb3d2e8924e67870a4872a3235c9e1adb35d934b2700aefb08bd",
       "system": "MSC2020"
     },
     {
@@ -82,13 +82,13 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "zero-defect-flag-selects-preserve-route",
       "role": "secondary",
-      "statement_sha256": "ea3c3339f2e5eb98adf94c04ee4b5b2913b0fccce4c0b3500e3eeba413a4ca8f",
+      "statement_sha256": "91660b290190cb3d2e8924e67870a4872a3235c9e1adb35d934b2700aefb08bd",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The encoded transition selects Preserve whenever the defect flag is off, independently of circulation and extension flags.",
-    "reviewed_statement_sha256": "ea3c3339f2e5eb98adf94c04ee4b5b2913b0fccce4c0b3500e3eeba413a4ca8f",
+    "reviewed_statement_sha256": "91660b290190cb3d2e8924e67870a4872a3235c9e1adb35d934b2700aefb08bd",
     "slug": "zero-defect-flag-selects-preserve-route",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

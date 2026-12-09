@@ -16,21 +16,15 @@
       ]
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ac6584549fd5c018f7c78f4511c43994e18bfe37febe3d7510e1efa6d026c079",
-      "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ShadowBoundary.lean",
-      "role": "document_reference"
-    },
-    {
       "content_sha256": "17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213",
       "kind": "local_disk",
-      "path": "fm/lean/Tfqm/Imported/LegacyTopLevel/ShadowBoundary.lean",
+      "path": "fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/ShadowBoundary.lean",
       "role": "document_reference"
     }
   ],

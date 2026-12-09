@@ -17,7 +17,7 @@
       ]
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -42,7 +42,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Pinching the trace-zero two-by-two example leaves a² ≤ a² + b², with equality exactly when b = 0.",
   "statement_sha256": "153c44b381664b937561f8f2fb12cc2c280dd62c466dc7ce4fd1ef5a4d5a6858",

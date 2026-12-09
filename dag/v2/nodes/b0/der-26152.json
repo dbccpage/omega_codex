@@ -16,7 +16,7 @@
       ]
     },
     {
-      "content_sha256": "7cca26ebc212af1a5952a35bf038467e9698293b4b7cbd1145163b22285a4b28",
+      "content_sha256": "fa975d5f44a1c32ea7894bad3852003696636b08f6092b4acf0c554c4d29ae28",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
       "role": "document_reference"
@@ -34,7 +34,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "30b2879f2a6efb23f6d5ca23980e3c8d7d6be3955de28a0df8cb4371e7f2f465",
+      "content_sha256": "2b9fcbd041868a2c7b133a3979e9dc1d3abbb8fd3c123766e221fc6952609c9e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/units/PFP-35.map.json",
       "role": "document_reference"
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The rim consists of edges with one incident face and their endpoints. In the split square the four outer edges each occur once and the diagonal occurs twice, so a rim declaration containing the diagonal fails.",
   "statement_sha256": "67dfbb1ab1fcbeea944ea8e8fffd915740b7c0cbd2543f0205a7bed40cd9fa86",

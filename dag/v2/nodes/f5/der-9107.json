@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/LggrILocalDashboard.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/LggrILocalDashboard.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrILocalDashboard",
       "receipt_path": "dag/derivations/09_information/der_9107/evidence/lean.json",
@@ -25,15 +25,15 @@
       ]
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
-      "bound_sha256": "64368b4215226f818dd0880dcbad1f0bc48c63c09c34632548e56d61dec930a9",
+      "bound_sha256": "1b0199becfe6f136b0ef5794b342c0fa215095782b4feeb24fa287a57c369f3d",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lggr_local_dashboard.rs",
       "kind": "rust_check",
@@ -55,13 +55,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "0fbc78e2b85ad3ba5e03a4f96face75ab67f84bfd74eb2e2ccde4cd63845da1c",
+      "content_sha256": "1aaae3d5cd2f7fe41448559fc234ed26350b4afb006e0fdf16b93f436116bdd0",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9107_lggr_i_e3_local_dashboard.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "0163f5e5e8e1286412b7a4a81942241354ea7e02ef3efce385f9b418393cdbf6",
+      "content_sha256": "76caa44263de981503eeabd24b5a5120d66721ea6e4cb0987e2049d40be60a5e",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9107/evidence/source_custody.json",
       "role": "document_reference"
@@ -92,7 +92,7 @@
     "N28",
     "N29"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The exact published singleton samples (true,true,true) and (true,true,false) have equal local-pass counts and equal lengths, but different global-pass counts, NGD counts and signed defect sums. The two fixture definitions, three source proof declarations and complete five-conjunct E3 root declaration are retained unchanged under the already matched source definitions. Existing E1/E2 adapters transport the full result to Omega counters. The current remote Omega example has a common passing prefix and originally states three conjuncts; its exact relation to the source pair is established, and its existing global-count separation proof is reused. Three further theorems rule out a function of local-pass count alone reproducing each output on every sample. Ten of the eleven theorems have empty axiom sets and the remaining correspondence theorem uses only propext. Rust reuses the independently computed E2 counts and pointwise sums, adds a separate NGD count, and retains all five witness conditions. Actual source/Omega Lean and Rust agree on all 5329 ordered pairs of lists of length zero through two; seven corrupted comparison tables and eight false Lean variants are rejected. Partial collisions, unequal lengths, empty samples, ordering and occurrence multiplicity are checked. This is a formal counterexample on supplied Boolean verdicts, not empirical evaluator adequacy, a weighted kernel claim or complete publication migration.",
   "statement_sha256": "7ebf96fee5fd6c353d109982ca0df55c4fb5bc65de162fb6c1c0b5b0ef777a5b",

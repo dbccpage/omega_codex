@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Two-label parity model: relabelled = a xor t xor b toggles t iff a != b (slot_toggles_parity); walk holonomy parity = original xor consumed parities (cycle_parity_sum). Legacy source: research/convention_price/lean/ConventionPrice/ParityLaws.lean:cycle_parity_sum. Listed in the legacy claim map legacy_2026-11-09/L57-research-03.map.json as L57-research-03/slot-parity-laws; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "d4eb8a74b6b20fcc16f9fa95336c60d8747513a78555e7df932673d51eaec7fc",

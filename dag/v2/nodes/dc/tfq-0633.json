@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/MarkedGaugeTransport.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/MarkedGaugeTransport.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.MarkedGaugeTransport",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_marked_gauge_transport_verification.json",
@@ -42,7 +42,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -50,21 +50,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7a4bea2d61ef5c059d634fa591b372bb37f8338438f3e4a611a106d672d61ca2",
+      "content_sha256": "f0ad9fb4d6d304f06801ad49143da4dc8190ab2f3bb70c4bd03cd9fa24e94f9a",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0633_wdp_gb08_marked_gauge_transport_cyclic_diagnostic.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4aeca89d6d69338e9c6f52f305e47fbecafb9598410bf9fb31883e5558fa5245",
       "kind": "local_disk",
-      "path": "code/rust/wdp_genesis_bridges/gauge_and_transport.rs",
+      "path": "code/rust/src/wdp_genesis_bridges/gauge_and_transport.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -101,7 +100,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp gb08 marked gauge transport cyclic diagnostic formalizes exact relations verified by Lean theorems cyclic_diagnostic, diagnostic_after_normal over declared finite carriers.",
   "statement_sha256": "ee643413d44781b1085a670fe5159542f031dbc63263c1d3119cff738d9cdf64",

@@ -16,15 +16,15 @@
       ]
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "fb1a9de7271ee6d134d2a0e42d6b39bf606ff33e045ff8fd0f189f84799fd0cb",
+      "content_sha256": "bee38ae1e27aee1363b8a93a6f3a1d5a220ee43ced715aafb462ae870c796c58",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/TokenFrontier.lean",
+      "path": "fm/lean/AnomalonCosmos/TokenFrontier.lean",
       "role": "document_reference"
     }
   ],

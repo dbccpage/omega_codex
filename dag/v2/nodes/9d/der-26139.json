@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/GradeOne/Remaining/ArchiveFacts.lean",
+      "file": "fm/lean/Derivations/Reasoning/GradeOne/Remaining/ArchiveFacts.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.Remaining.ArchiveFacts",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_final/ArchiveFacts.json",
@@ -16,7 +16,7 @@
       ]
     },
     {
-      "content_sha256": "7cca26ebc212af1a5952a35bf038467e9698293b4b7cbd1145163b22285a4b28",
+      "content_sha256": "fa975d5f44a1c32ea7894bad3852003696636b08f6092b4acf0c554c4d29ae28",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
       "role": "document_reference"
@@ -34,7 +34,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "0c4c10656062988bc0b00361149eef909215b58b98176ffc6b3ad621f27bffbf",
+      "content_sha256": "07e9046e3f7ee7b490ac4cf4e3234186c4b3b80932b151e52598a3d1fd0a839f",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/units/PFP-33.map.json",
       "role": "document_reference"
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "All 108 evidence records agree on declared and computed answer type (98 M, 9 D, 1 A). Their ceilings count 52,43,13 in harness, computed and sealed-citation order. Every verdict is EXPECTED with zero mismatches.",
   "statement_sha256": "c1886c68a42ba1f20460f1ad34058f931aff011e735abab21a5dcfbf739148fd",

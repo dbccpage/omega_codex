@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "214e39ea3b9dfc3c7523ba40043e1f4dffd55d798ff493ff065dd9f8d2c2b1d2",
+      "content_sha256": "52bf482d8bf3b224d11305d396d2308bd18be03231e13dc4262ee9ab49fbc7df",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/TriggerNotLicense.lean",
+      "path": "fm/lean/AnomalonCosmos/TriggerNotLicense.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"

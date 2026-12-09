@@ -29,13 +29,13 @@
       "target": "test:grade_two_fixtures"
     },
     {
-      "content_sha256": "d384088833193a096f061e1a9def48fa86a3e423a519c6c2d60b629a558f659a",
+      "content_sha256": "6ee754792360df14f424f504fbcd4f0065cd174a5c193cf3ce911b6bccc4baab",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ad72fa69cdde17e4a33a35231e3f9184397f4c0cff30e7dceaf5211c2deca5e3",
+      "content_sha256": "52a705eea9ca2f09e3c6acdf7aaf46fd22a4cd78d1cf1db692a0b1fcfe65ee63",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_13.md",
       "role": "document_reference"
@@ -72,7 +72,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Every nonnegative rational isometric stochastic square matrix has permutation support; a two-state step embeds precisely at positive determinant, including identity.",
   "statement_sha256": "a6e46419bcb9f85828f06e47be8bf6c6dc0ded5d7aa1efe2f351f4eb2d2f5e43",

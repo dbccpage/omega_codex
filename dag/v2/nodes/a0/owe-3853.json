@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Theorem 11.6 (No Free Decrease): a lawful DDC step that lowers Phi1 or Gamma2 has letter D (descent) or Lambda (lift). Theorem 11.7: from Gamma2 > 0 and a non-terminal control, a tape with no D and no Lambda keeps Gamma2 > 0 and never terminalizes. Listed in the legacy claim map tfqm_pfprust_2026-11-11/pfp_contracts-0.map.json as pfp_contracts-0/ddc-no-free-decrease; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "313262a63c14e41680eec6fecfe588dde39ddd37a4ad95cf60e22caf2e79b929",

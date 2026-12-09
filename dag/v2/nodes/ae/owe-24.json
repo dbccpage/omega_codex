@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
+      "content_sha256": "8649a52a936a213aa828ed929301ab81122f9caad0d89010bc3a6dce484bd727",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
@@ -36,7 +36,7 @@
     "N30",
     "RT-04"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "OWED: For the class allEngines of 144 engine declarations (108 seed-literal), a definition of a behavioural simulation of one engine by another, required to be defined through the runs of the two engine declarations and not through inclusion of declared capabilities, and a decision whether some member is initial under it, meaning every member admits a simulation from it, uniquely or in the stated sense. Task: compare engines; comparison class: allEngines; the measure is the existence of an initial member under the chosen morphism, not a cost. Carried in DER-74: no declaration is included in its opposite-measure partner (engine_not_subset_opposite_measure, with the census c1_engine_class_144_and_no_initial), which the module reads as no initial member under inclusion in a class that holds both measures; the engine declaration has no run semantics in that module. The run semantics is part of what is owed, and its dependence on the responder of the legacy tree is to be stated with it. Source: 19L57G1@217130a research/second_engine/STATUS.md (G-5, and the morphism policy). Admission: a chosen simulation relation and a supplied run semantics for engines, which are not derived; until then no statement about initial members under simulation may be cited. Discharge: a core-only Lean definition of the simulation order on EngineDecl with run semantics, and a decided theorem that the class has or lacks an initial member under it. Reconstruction: DER-16201 checks the following result. At both plain genesis readings the E1/HALT declaration is initial in the run-prefix preorder on all 144 declarations for each supplied stake and responder host.",
   "statement_sha256": "04287c30668aa52c65a3b5e121fbae1430f34abcf2aa2ad11109e6cb0b48b175",

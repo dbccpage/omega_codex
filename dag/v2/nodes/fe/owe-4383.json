@@ -3,11 +3,11 @@
     {
       "content_sha256": "4fededd39a87ef2d5a38db30305fcdb7f86e56c45269cbbeec0ed2f68eb3db88",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/SLevel.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/SLevel.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Set theory",
       "review_slug": "packet-shape-forgets-semantic-truth-bit",
       "role": "primary",
-      "statement_sha256": "269382d1a7aac5c97c24780f95d270f2c1dc6b2d026570f4888865840afecb49",
+      "statement_sha256": "959edaecc36bccd2db1d5fd26b7658f73e2d3df61a45805fbc0b27b519d467d4",
       "system": "MSC2020"
     },
     {
@@ -53,14 +53,14 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "packet-shape-forgets-semantic-truth-bit",
       "role": "secondary",
-      "statement_sha256": "269382d1a7aac5c97c24780f95d270f2c1dc6b2d026570f4888865840afecb49",
+      "statement_sha256": "959edaecc36bccd2db1d5fd26b7658f73e2d3df61a45805fbc0b27b519d467d4",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "matching_source": "DER-24383",
     "rationale": "Inherited subject classification from discharged source DER-24383.",
-    "reviewed_statement_sha256": "269382d1a7aac5c97c24780f95d270f2c1dc6b2d026570f4888865840afecb49",
+    "reviewed_statement_sha256": "959edaecc36bccd2db1d5fd26b7658f73e2d3df61a45805fbc0b27b519d467d4",
     "slug": "packet-shape-forgets-semantic-truth-bit",
     "status": "CURRENT",
     "topic_review": "identical-claim-text"

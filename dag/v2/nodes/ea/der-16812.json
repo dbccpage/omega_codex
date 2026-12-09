@@ -18,7 +18,7 @@
       ]
     },
     {
-      "bound_sha256": "05bc32d89d8034719c0686e6a75e42b986ff3fb04f67c57058cf02d27353b0b3",
+      "bound_sha256": "7de10f6afb37fa0795040e468104d6b382ea8408981ef1803ec2c967d1c228b2",
       "crate": "checks_g05",
       "file": "code/rust/checks/checks_g05/tests/test_l1_cochain_classifier.rs",
       "kind": "rust_check",
@@ -26,13 +26,13 @@
       "target": "test:test_l1_cochain_classifier"
     },
     {
-      "content_sha256": "01b4578a8d17029fc68032d17d122e6041d852172a3d614d1c1991d81ccd8e84",
+      "content_sha256": "6671c0858449df1ee8f61c47c8575f786f5076d3a48438a906be00d57925a96a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"
@@ -62,7 +62,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the directed triangle with weights (1,2,2) and claims (1,1,1), the least weighted residual costs 3 over integer vertex potentials. Every minimizer moves only edge a→b. The cut (1,1,−2) costs 6 as an edit, has circulation zero and has minimum residual zero on its own terms.",
   "statement_sha256": "f3dec8e0d5c61922bc58e73519baa3ad19c7df192f7cc23c7f98c4d39ae0aa8c",

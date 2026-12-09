@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Math/SnfRetirement/BqnfSlice.lean",
+      "file": "fm/lean/nf/SnfRetirement/BqnfSlice.lean",
       "kind": "lean_decl",
       "module": "SnfRetirement.BqnfSlice",
       "receipt_path": "dag/derivations/10_snf_retirement/evidence/lean_receipts/bqnf_slice_verification.json",
@@ -16,7 +16,7 @@
       ]
     },
     {
-      "bound_sha256": "b9db4ae8b38cada8504c86039ae416062883d36133daad2739d38b8ee725ba61",
+      "bound_sha256": "17407232f74911f29b5fdf58bcd33e29dee2708a50f9d8475cdd4df661e52f19",
       "crate": "checks_g03",
       "file": "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs",
       "kind": "rust_check",
@@ -30,13 +30,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "f1e35064a9063a4cf3232f4d833bb57753ab74eda2dee2c9931c185276ae4e2c",
+      "content_sha256": "81f616e04029e605e94c034ec2bb41a340e84054d0f57fc9138de57bd59238c8",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f13bdb6a42f8d3bcf94dfbc8886522147c3fa325eb721a070ac571f412093b80",
+      "content_sha256": "98483b39c9a39bbc8d5d8939071df1dbf7108924529b471500da8a0e1a2c1f90",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
       "role": "document_reference"
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On an oriented arrow, the repair residual of a coboundary against its own potential is zero. The residual of a cochain against a potential is the cochain value minus (the potential at the target minus the potential at the source), and that residual is zero when the cochain is the coboundary of the same potential. This is residual_zero_of_exact in lean4/SnfRetirement/BqnfSlice.lean. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341. exact_repair_vanishes in the external source is this same residual cancellation and is not given a second node. Repair composition, repair identity, and d1 preservation are DER-10007.",
   "statement_sha256": "3e2ee8f20d04c6f746ec1a75d0f934724ba7eee2e8cff2bf157bb7e03112c029",

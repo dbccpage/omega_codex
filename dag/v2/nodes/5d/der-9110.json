@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/LggrIZeroGate.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/LggrIZeroGate.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrIZeroGate",
       "receipt_path": "dag/derivations/09_information/der_9110/evidence/lean.json",
@@ -28,19 +28,18 @@
       ]
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
-      "bound_sha256": "8ec4076d56a0837fceef14059c37c0c338756ad0e003d418779fac66318c4a72",
+      "bound_sha256": "d1aefddc1ff20b72b9943b51b267fb54cd67d1aa35f49ccc9173f0cc812ca72b",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lggr_zero_gate.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_zero_gate.json",
       "role": "rust_check",
       "target": "test:test_lggr_zero_gate"
     },
@@ -59,13 +58,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "64a1e700c2f5ee68550c2b511d4825b3f026adcfb15d9e72ddf8971832287ae9",
+      "content_sha256": "ae1c3fa9bfb5b3818f5a323723ae9281de281b176842a744606eb0040e109d37",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9110_lggr_i_e6_zero_gate.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "26ba5c75ff197f12ceb4d6538a3a410bf9b310a7681a5ecfe866892f660c2fd1",
+      "content_sha256": "cb7406bd205e76f7044bf225706214076d39a5cf270d11a7c2cd6d218db089dd",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9110/evidence/source_custody.json",
       "role": "document_reference"
@@ -101,7 +100,7 @@
     "N28",
     "N29"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For every finite list of supplied Boolean evaluation triples, the exact source EGD count is zero iff every member is ZDR, including empty lists and repeated occurrences. Source definitions, four matching leaf proofs and the complete root statement/delegation are retained unchanged after LF normalization. The original source induction elaborates with Classical.choice; its original archived bytes and proof text remain preserved, while the active proof of the unchanged statement explicitly reuses current Omega egd_zero_iff_all_zdr through count and quantified-membership adapters. Thirteen Lean declarations are checked: seven axiom-free and six using only propext and Quot.sound. An executable all check is related to the quantified source condition. The cancelling source list has signed sum zero, positive EGD count and fails all-ZDR. Rust independently computes nonzero occurrence counts from exact signed defects and the quantified Boolean condition; actual Lean source/Omega calculations agree on all 37449 ordered lists of lengths zero through five. Eleven corrupted tables and twelve false Lean variants are rejected. The finite numerical census is distinct from the arbitrary-list theorem. No empirical evaluator adequacy, nonbinary input, weighted-kernel or complete publication-migration claim is made.",
   "statement_sha256": "9f916bfc55bd646359776f3c12c2b0da3c0f6bd021c676bd878aec1065b3dcf3",

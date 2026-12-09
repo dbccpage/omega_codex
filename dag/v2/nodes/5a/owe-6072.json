@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-36072. Recovered claim (low value): Triangle claims (1,1,1), weights (1,2,3): weighted minimum is 3, attained at f=(0,-2,-1) with r=(3,0,0); replacing claims by (-2,1,1) gives zero but changes the problem. Legacy source: papers/pfp/publication/author_review_2026_10_23/005/paper.md:Sec 2; 005/code/tests/test_offline_worksheet.py:test_lower_bound_is_attained_and_replacement_is_consistent. Listed in the legacy claim map legacy_2026-11-10/PFP-23.map.json as PFP-23/worked-triangle-weighted; main carries only a special case or weaker form (DER-114). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "273964dc357a91d1f96c6b9d3bb4a9262ae3c5ee03f40c054c84becf3f1219be",

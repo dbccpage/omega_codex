@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "9ebf3d145d3928eeb998bae58c31720fd5ed033fa76227b2a9b09c83f8e64482",
+      "content_sha256": "6a4c7b31b44b44675852e0eae28851fbecd59fc258e758b1c914554651c12101",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-33670. With the 25-point integer grid and five coefficients, the dual and directional equality covers 9375 evaluations and all 3125 generated eight-point histories conserve the exact charge. Enumeration gives 400 anisotropic rotation failures on 625 pairs and 1528 moving charges on 2197 arbitrary triples from the stride-two grid. Recovered claim (medium value): Grid 25 points, c in -2..2: 9375 dual evals exact; anisotropic weight fails invariance on 400/625; all 3125 generated 8-point histories keep charge; 1528/2197 arbitrary 3-point histories move it. Legacy source: research/conservation_ladder/ladder.py. Listed in the legacy claim map legacy_2026-11-09/L57-research-03.map.json as L57-research-03/ladder-finite-census; main carries only a special case or weaker form (DER-107 / DiscreteNoetherLadder.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "09724ffd3de8aa94d93396c832c6d8c1cc16020e7332f5aba9b2f9a03e2c025d",

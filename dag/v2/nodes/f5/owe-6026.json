@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-36026. Recovered claim (low value): Counterexample 4.2: one edge, B=(-1,1), full coverage, weight 1: w_t=(t)=B(0,t) has Phi=Gamma=0, so 0->w_t is admitted for all t though |w_t|=|t|; a quotient residual cannot bound raw coordinates. Legacy source: papers/non_pfp/008_observer_robust_control_of_obstruction_diagnostics/observer_control.md:Counterexample 4.2; code/tests/test_coordinate_scope.py:test_exact_one_edge_counterexample_to_raw_coordinate_bound. Listed in the legacy claim map legacy_2026-11-10/PFP-14.map.json as PFP-14/quotient-seminorm-no-raw-bound; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "db2aa5a15d363b6bacf83c3bf2c04850ab84b24eb1e615640a4fc877539dc829",

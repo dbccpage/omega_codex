@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/EdgeWithoutNodes.lean",
+      "file": "fm/lean/AnomalonCosmos/loose_files/EdgeWithoutNodes.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.EdgeWithoutNodes",
       "receipt_path": "dag/derivations/owe_05_occurrence_license/edge_without_nodes/lean.json",
@@ -22,7 +22,7 @@
       ]
     },
     {
-      "content_sha256": "cac9c512ca7ba03f30d2e7b9809f2cd069d121a1fc3d77d581c4d7e0c9d2637d",
+      "content_sha256": "f7f84b60d2f8396db808a8e2974e248b5ac1208bae953988844c63d6d89590a6",
       "kind": "local_disk",
       "path": "dag/derivations/owe_05_occurrence_license/edge_without_nodes/README.md",
       "role": "document_reference"

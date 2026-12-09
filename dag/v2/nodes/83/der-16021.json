@@ -15,9 +15,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a9100ef53189f3d9a68cfceab33c584d09de4dde73e8484b783f9f9f975fa3c4",
+      "content_sha256": "bdcf64756e3041020be9a58f3e1895f0429a2330a1b63ab73960946fa6751110",
       "kind": "local_disk",
-      "path": "atlas/papers/005_local_green_global_red_lggr/README.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/README.md",
       "role": "document_reference"
     }
   ],
@@ -44,7 +44,7 @@
     "LGGR",
     "LGGR-C21"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On a fiber with integer target values a <= b, every integer prediction z has 2 max(|a - z|, |b - z|) >= b - a, with equality at m when a + b = 2m for an integer m.",
   "statement_sha256": "af23a74d4bfb54817e07f09027113bbb2d5bfcb5106d641a53348692bbf12d27",

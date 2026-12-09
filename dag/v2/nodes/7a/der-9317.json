@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3DischargeFifteenth.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3DischargeFifteenth.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3DischargeFifteenth",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_fifteenth.json",
@@ -37,13 +37,13 @@
       "target": "test:h3_discharge_fifteenth"
     },
     {
-      "content_sha256": "da615ef10497455c3ff3630f85575653434373527269a0cb6882977a5b2546f8",
+      "content_sha256": "21940fe45d95b38c98af8b1b8eb735240947d78d2bb0d677863020e22c5869a8",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9317_fifteenth.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"
@@ -71,7 +71,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the fifteenth pin carrier, two acts reach the admitted one-term result and one act does not, and the admitted minimum is 2. Task: reach the admitted one-term tag from the empty unadmitted tag. Comparison class: the four changes, each of which lands unadmitted, and the separate record act. Cost: the number of acts, which is 1 for the unadmitted one-term tag and 2 for the admitted one-term tag. This admission bit is not the sixteenth aggregate.",
   "statement_sha256": "f9bd658cfca697824de88a9278c7def5532e355054bde6a2f2007fb86143b11d",

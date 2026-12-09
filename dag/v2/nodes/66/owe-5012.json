@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "eb4246f8693b9b4aa2a8559431e6641137437b4284dc3bde7a0cd41b988fa6ca",
+      "content_sha256": "5f6641d9bc204bd19945ae2d8adfef3ad8def9a0c28394e29d7ca0c3ef6d98c2",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "01b4578a8d17029fc68032d17d122e6041d852172a3d614d1c1991d81ccd8e84",
+      "content_sha256": "6671c0858449df1ee8f61c47c8575f786f5076d3a48438a906be00d57925a96a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/README.md",
       "role": "document_reference"

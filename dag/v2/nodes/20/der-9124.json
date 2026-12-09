@@ -5,7 +5,7 @@
         "propext",
         "Quot.sound"
       ],
-      "file": "fm/lean/ConstructiveRationalHost.lean",
+      "file": "fm/lean/Math/Algebra/ConstructiveRationalHost.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ConstructiveRationalHost",
       "receipt_path": "dag/derivations/09_information/der_9124/evidence/lean.json",
@@ -26,7 +26,7 @@
       ]
     },
     {
-      "bound_sha256": "8b3f6ba37beefb29973eba1496aa4c836a5185f18dc4c204dbcb0469a8cdae18",
+      "bound_sha256": "4922860664c633b037516974449fcb09fb0f7aef774e3c7f4fe11543eab3c42e",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_constructive_rational_host.rs",
       "kind": "rust_check",
@@ -42,7 +42,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "3b871215d031354b072529923df9725d0c2f7c130e23a2d5714fcec5c2ec4353",
+      "content_sha256": "2b040a40df88a2c36210380c14ce3ebdb3dfde522757250b71789804fc165837",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9124_constructive_rational_host.md",
       "role": "document_reference"
@@ -99,7 +99,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The existing constructive rational quotient Q of positive-denominator integer pairs carries Lean core Field, lawful linear order, ordered addition and OrderedRing instances, with an explicit decidable non-strict order. Eleven new theorems and six named instances reuse the unchanged arithmetic, inverse, quotient and order proofs from FiniteHermitianization. All 17 declarations use only propext and Quot.sound, with no Classical.choice or sorryAx. Rust and executable Lean agree on 805 ordered rows: 21 raw rational inputs, 42 scaled representatives, 441 pairs, 343 triples, 105 natural powers and 147 integer powers. Nineteen corrupted tables are rejected; seventeen altered proofs or instance operations fail Lean elaboration with a compiling original. Exact arithmetic checks include zero inverse, negative powers, noncanonical representatives, casts and signed scalar action. This constructs an inhabited rational ordered-field host for the later F2 analysis, not the real numbers, real completeness, a derivative or an extremum theorem. Standard field totalization sets the inverse of zero to zero; no nonzero cancellation is asserted there. Published LGGR sources remain intact and complete F2 import and deletion eligibility remain false.",
   "statement_sha256": "304a43e77aa494d6005cd03d12d4039d5c8d26e88b0c542a446b93a8158e5fdc",

@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16455. Recovered claim (medium value): In a strict 2-category, whiskering exchange (f ◁ β) ≫ (α ▷ g') = (α ▷ g) ≫ (f' ◁ β) follows from the interchange law (Strict2Category.whisker_exchange). Read in fm/lean/Math/CategoryTheory/TwoCategory.lean (sha256 670e4493baa6), theorem Strict2Category.whisker_exchange. A check exists (higher_category_theory/TwoCategory.lean:Strict2Category.whisker_exchange) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "4c39880df61c2691129a89831e17dd4353d902af217fd0d2ba36e50e9b4d4da7",
@@ -44,7 +44,7 @@
       "label": "Higher categories and homotopical algebra",
       "review_slug": "strict-whiskering-interchange",
       "role": "primary",
-      "statement_sha256": "4582703a010ab61c216d65f96b7951e26d9fd853cbb857ce4bce6ea3b809fd08",
+      "statement_sha256": "4c39880df61c2691129a89831e17dd4353d902af217fd0d2ba36e50e9b4d4da7",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Category theory; homological algebra",
       "review_slug": "strict-whiskering-interchange",
       "role": "secondary",
-      "statement_sha256": "4582703a010ab61c216d65f96b7951e26d9fd853cbb857ce4bce6ea3b809fd08",
+      "statement_sha256": "4c39880df61c2691129a89831e17dd4353d902af217fd0d2ba36e50e9b4d4da7",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "a86e4326fb15979f779cd5838db84a3aecd58853844225f5890f26f83e9988e7"
     },
     "rationale": "The original obligation and its recorded result both concern strict whiskering interchange.",
-    "reviewed_statement_sha256": "4582703a010ab61c216d65f96b7951e26d9fd853cbb857ce4bce6ea3b809fd08",
+    "reviewed_statement_sha256": "4c39880df61c2691129a89831e17dd4353d902af217fd0d2ba36e50e9b4d4da7",
     "slug": "strict-whiskering-interchange",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

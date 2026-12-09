@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/AgentFour/GenesisResults.lean",
+      "file": "fm/lean/Derivations/Reasoning/AgentFour/GenesisResults.lean",
       "kind": "lean_decl",
       "module": "Reasoning.AgentFour.GenesisResults",
       "receipt_path": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.replay-2026-11-24.json",
@@ -23,15 +23,15 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "f19521f7f721abe395a13de2d0d2e0de0c1ea5684b742e209e60a7d0ee476712",
+      "content_sha256": "eba2a168af8d8a26e1408bfd4b6f3b6f20480500e27f475c33507680fc34a92e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent4_grade_two_genesis/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "bf8129032ba563c82f951b085ec9af606335a7573b9527c3c08df0651ead7284",
+      "content_sha256": "5cea9a3da01eb6b1e69cee9e881f5d62d1b03a65892487a5501934c19999fcd3",
       "kind": "local_disk",
-      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/NoOutside.lean",
+      "path": "fm/lean/AnomalonCosmos/NoOutside.lean",
       "role": "document_reference"
     }
   ],

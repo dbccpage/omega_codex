@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/GradeTwo/SourceResults.lean",
+      "file": "fm/lean/Derivations/Reasoning/GradeTwo/SourceResults.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeTwo.SourceResults",
       "receipt_path": "dag/derivations/integration/grade_two_agent_5/SourceResults.replay-2026-11-24.json",
@@ -19,13 +19,13 @@
       ]
     },
     {
-      "content_sha256": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218",
+      "content_sha256": "510164bdd80d8ba36102e683d00df9fa4dae84def51bba0fa0b9a915bba5bc2d",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_two_agent_5/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "0dfd8ff05e7469a560c90eb38a02d21a89dbc3d82a4a57c2878c01e1c0d978c3",
+      "content_sha256": "b9211f651b4e1fc851da11be96e8f3bec0b88fecb1f1610dedc6eba7ea779b8f",
       "kind": "local_disk",
       "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
       "role": "document_reference"

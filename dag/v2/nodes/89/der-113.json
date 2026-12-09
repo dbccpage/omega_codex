@@ -40,7 +40,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "9973895dc57256462351bd91a8958c133381f5a3a5aed3f359ada78dd7979c28",
+      "bound_sha256": "a08eb1c1356f35d1616740421f04a36bef022e5e0ce747931ab8dee76a79fe06",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/tests/test_finite_commutator_trace_mutations.rs",
       "kind": "rust_check",
@@ -48,7 +48,7 @@
       "target": "test:test_finite_commutator_trace_mutations"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -56,7 +56,7 @@
     {
       "content_sha256": "4435d05f04e935359ffa3d1941075e5a6a5ccd3ac3c267e75ecca3c5f780d01e",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md",
       "role": "document_reference"
     }
   ],
@@ -87,7 +87,7 @@
     "N29",
     "N31"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/FiniteCommutatorTrace.lean (core-only reconstruction of 19L57G1@217130a:research/p208c_commutator_tomography/lean/CommutatorTomography.lean; structural obstruction over the class of n x n Int matrices, a trace identity only, not a statement about quantum mechanics): for every n and all Int matrices, Tr(AB) = Tr(BA) (trace_mul_comm), Tr(AB - BA) = 0 (trace_commutator) and Tr(c I_n) = n * c (trace_scalar), from list-sum lemmas over List.finRange (lsum_congr, lsum_add, lsum_sub, lsum_const, lsum_swap); hence for n >= 1 and c != 0 there are no Q, P with QP - PQ = c I_n (no_ccr). Generalizes the 2 x 2 atlas instance heisenberg_trace_obstruction in atlas/finite_obstruction_calculus/pregenesis_to_minimal_symbol_systems/lean4/MssnFiniteAlgebra.lean. Negative fixtures: at n = 0 the equation holds with c = 1 (ccr_dim_zero) and at c = 0 every matrix commutes with itself (ccr_c_zero, commuting_pair_two); the commutator is nonzero in general (commutator_nonzero_two); decided 2 x 2 checks that mul and trace are the usual product and trace (product_two with a non-symmetric second factor, trace_product_two, trace_swap_two, scalarId_two pinning the off-diagonal entries of c I_n). Differences from the source: scalarId defines c I_n directly; the obstruction is entrywise, so no decidable equality on matrices. Admissions: Int entries only (no field), sums over List.finRange through the module's own lsum. OPEN/OWED: infinite-dimensional carriers; the source file's microcausality and MUB content are other slices.",
   "statement_sha256": "d3f9606241305a44362f76c3e8686c4cc6f5527dffe017bac60c2113bdf2e966",
@@ -99,7 +99,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "integer-matrix-commutator-trace-obstruction",
       "role": "primary",
-      "statement_sha256": "ce9a068ca1aaa6a3a7dd9297e55c557c7e94d3712207465848cc012ba116b7b9",
+      "statement_sha256": "d3f9606241305a44362f76c3e8686c4cc6f5527dffe017bac60c2113bdf2e966",
       "system": "MSC2020"
     },
     {
@@ -108,13 +108,13 @@
       "label": "Associative rings and algebras",
       "review_slug": "integer-matrix-commutator-trace-obstruction",
       "role": "secondary",
-      "statement_sha256": "ce9a068ca1aaa6a3a7dd9297e55c557c7e94d3712207465848cc012ba116b7b9",
+      "statement_sha256": "d3f9606241305a44362f76c3e8686c4cc6f5527dffe017bac60c2113bdf2e966",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Finite integer matrix commutators have trace zero in every dimension. Positive dimension and a nonzero scalar then obstruct a scalar-identity commutator.",
-    "reviewed_statement_sha256": "ce9a068ca1aaa6a3a7dd9297e55c557c7e94d3712207465848cc012ba116b7b9",
+    "reviewed_statement_sha256": "d3f9606241305a44362f76c3e8686c4cc6f5527dffe017bac60c2113bdf2e966",
     "slug": "integer-matrix-commutator-trace-obstruction",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

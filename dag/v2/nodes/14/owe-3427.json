@@ -3,7 +3,7 @@
     {
       "content_sha256": "e14cd93b886eccc2c4307503b7e47787c8105ec58c0eadb281b8c6b5fe94cdfe",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/HeterogeneousIncidence.lean",
+      "path": "fm/lean/Archive/HeterogeneousIncidence.lean",
       "role": "document_reference"
     }
   ],

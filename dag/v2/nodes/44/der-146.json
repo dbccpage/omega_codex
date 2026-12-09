@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/IdentificationUndo.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/IdentificationUndo.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.IdentificationUndo",
       "receipt_path": "dag/derivations/08_succession/evidence/lean_receipts/wdp_identification_undo_verification.json",
@@ -56,7 +56,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "e1e751ad34bcac75a3eb7f4bb162703ec4316450fae17d3621e1505492dbc523",
+      "bound_sha256": "53d5f38ae4f38680637202972ea7c779a8c61d33b5d8b45c48b42b908dcbac22",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_identification_undo_mutations.rs",
       "kind": "rust_check",
@@ -64,13 +64,13 @@
       "target": "test:test_identification_undo_mutations"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7d1bee69a27a57ff5aca72232d879a609514a10418d9be13f1cfdc3c5e422104",
+      "content_sha256": "985f56a5a0e9124a312203825ba8ef240e1255e7c96dea98092f317e3dd2f44e",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_146_identification_undo_bare_criterion.md",
       "role": "document_reference"
@@ -114,7 +114,7 @@
     "N27",
     "N28"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/IdentificationUndo.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4/Tenth/{Step,State}.lean, paper/tenth D8, lean4/Twelfth/Step.lean; layer formal distinction, on the PairExcessCost carrier of atom lists): states that for terms u and v of a state, identifying them is undone by one later change, up to renaming of the terms and order of the assertions, exactly when u or v occurs in no assertion of either relation (undone_identify_iff_bare, with undone_of_bare, bare_of_undone, exact_undo_gives_bare for exact restoration), that under the chosen reading C-L1 an addition leaves nothing, a removal of an asserted atom of a well-formed state is cleared by re-adding it, and an identification is clearable exactly when a term is bare and uncleared otherwise (addition_nothing_left, removal_clearable, identify_clearable_iff, identify_uncleared_iff), with the empty two-term state restored exactly by adding a term and the two-term state with the single assertion 0 r 1 not undone, exactly or up to renaming (twoEmpty_identify_restored, twoBetween_not_undone). Negative fixtures: a removal from a state with an atom between absent terms is not cleared, and non-bare identification is not undone (removal_needs_wf, twoBetween_not_undone), and the criterion fails for u equal to v (identify_same_needs_distinct); two general exclusivity pairs are stated, nothing left against clearable and clearable against uncleared (outcomes_exclusive_nl_cl, outcomes_exclusive_cl_un); nothing left against uncleared is stated only after an addition and after a removal from a well-formed state (addition_nothing_left, removal_only_clearable), and the general argument for that pair is unformalised. Admissions without a catalog key, named in the module: reading C-L1 (cleared means one later change), renaming by a bijection of the terms with supplied inverse. Differences from the source: lists instead of multiplicity functions, the classification as a relation, the criterion without well-formedness, the reverse direction by a count of distinct terms instead of the bare-count invariant. Discharges the tenth seed obligation O1. OPEN/OWED: totality of the classification (needs excluded middle), legacy item O2, restoration by two or more changes; IMG-09 only in text.",
   "statement_sha256": "d5a52db6efe7bbd550a8b9084cd0b1326087aaf988ad3975ee8eeacce1960702",
@@ -126,7 +126,7 @@
       "label": "Formal languages and automata",
       "review_slug": "one-change-undo-of-identification",
       "role": "primary",
-      "statement_sha256": "e4f0cab9ca33064f14685ff5883778a5619c844b2f26ba61f3360947a867e6c1",
+      "statement_sha256": "d5a52db6efe7bbd550a8b9084cd0b1326087aaf988ad3975ee8eeacce1960702",
       "system": "MSC2020"
     },
     {
@@ -135,7 +135,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "one-change-undo-of-identification",
       "role": "secondary",
-      "statement_sha256": "e4f0cab9ca33064f14685ff5883778a5619c844b2f26ba61f3360947a867e6c1",
+      "statement_sha256": "d5a52db6efe7bbd550a8b9084cd0b1326087aaf988ad3975ee8eeacce1960702",
       "system": "MSC2020"
     },
     {
@@ -144,13 +144,13 @@
       "label": "Combinatorial optimization",
       "review_slug": "one-change-undo-of-identification",
       "role": "secondary",
-      "statement_sha256": "e4f0cab9ca33064f14685ff5883778a5619c844b2f26ba61f3360947a867e6c1",
+      "statement_sha256": "d5a52db6efe7bbd550a8b9084cd0b1326087aaf988ad3975ee8eeacce1960702",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "A subsequent single change can undo identification up to renaming exactly when one merged term occurs in no assertion in either relation.",
-    "reviewed_statement_sha256": "e4f0cab9ca33064f14685ff5883778a5619c844b2f26ba61f3360947a867e6c1",
+    "reviewed_statement_sha256": "d5a52db6efe7bbd550a8b9084cd0b1326087aaf988ad3975ee8eeacce1960702",
     "slug": "one-change-undo-of-identification",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

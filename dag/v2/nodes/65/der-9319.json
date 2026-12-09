@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3DischargeEighteenth.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3DischargeEighteenth.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3DischargeEighteenth",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_eighteenth.json",
@@ -26,13 +26,13 @@
       "target": "test:h3_discharge_eighteenth"
     },
     {
-      "content_sha256": "dd28b3b15d61121cc898612e967ca3bb11535b8aa006cba1064a1581635be705",
+      "content_sha256": "0bd3eb293d9ab0d9fad0536570778736f130c2b18d07f7357a43b698b8c987be",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9319_eighteenth.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the eighteenth pin carrier, an injective letter supply exceeds every bound, the orbit size times the stabilizer size on two letters equals the factorial of that count, and the named removal round equals the anchored cost. Task: compare the orbit-stabilizer product with the factorial, and the named round with the anchored cost. Comparison class: injections from a finite letter supply, and the anchored walk that removes one pair. Cost: the anchored cost of that named round. The Rust check calls the shipped letter_supply at arguments 3, 1, and 25.",
   "statement_sha256": "7ecd564e5d5b7289ef5263d918b96b0b0418a9ff91ebf89f50110ed72c78602b",

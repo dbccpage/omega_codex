@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "6439ff8b312ff905429fd00a7629ce1a4a457676419c599cbfbe457705cee54d",
+      "content_sha256": "caad36bc0bc9c38bdff21031dda0caf716f9c028da8260966b186c84a5eeb501",
       "kind": "local_disk",
       "path": "dag/derivations/integration/source_relevance_audit_2026_11_09/CLAUDE_REVIEW_HANDOFF.md",
       "role": "document_reference"

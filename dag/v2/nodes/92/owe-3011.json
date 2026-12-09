@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "696bf7a3c52640a487516007519535bb2e9d3502a1a74894fa0bc9dc883dab5d",
+      "content_sha256": "c2ec0c7af57953ab3c7f31d31391b465fbfe8030a1145f9dc9b5bed9dd09a81a",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md",
       "role": "document_reference"
@@ -56,7 +56,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-704",
       "edge_note_sha256": "54530eb6a1f425f8ee159f4f7215756270fe3f83945f638d7c5bee91d003aad1",
-      "statement_sha256": "a128dcc586a5c5337cfb29a935168376bfe0e08d7cd423ffea2c6d759aee7f40"
+      "statement_sha256": "8c43c4e65d1a91dbc97f9cd34350b2b056582033712f0d2e09c83835922677b4"
     },
     "rationale": "Within the one-way comparison class, any unordered arrow keeps the orientation, so the specified pair has the initial-map property.",
     "reviewed_statement_sha256": "d2294f2e6fd58b5230519b720a94772db2817bc3d4388b17649e1e8960e11ed4",

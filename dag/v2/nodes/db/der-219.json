@@ -60,7 +60,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "c69b76e01a7d8e217550cd96539bdcd76f6303ae2f240e1961d5800af27623f5",
+      "bound_sha256": "c46a0885e92d4af5d7ebca7b66346509ef02ed9d1578fdc1fa5b72b6fcb44c28",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_decoder_minimax_mutations.rs",
       "kind": "rust_check",
@@ -68,15 +68,15 @@
       "target": "test:test_decoder_minimax_mutations"
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
-      "bound_sha256": "51ee1561bd0b16eeec9080babbe9cbaa0af7e056623f740782e0f2171f6b6489",
+      "bound_sha256": "de54f6ec66c93baaffa9ea9c6de01d21973b314c262aefa32f08d4db75c837c2",
       "crate": "checks_g05",
       "file": "code/rust/checks/checks_g05/tests/test_lggr_minimax_recovery.rs",
       "kind": "rust_check",
@@ -96,37 +96,37 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6e5908373af87fa545b980bfce80ae3213b6cfb7a92347fd185c1ebd3dacbb02",
+      "content_sha256": "55b4c323ad99fb9cb5f788f21b87b8cef601ae9fe4b5f984e902b1ebd5181c45",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "850b72d0d895f03c545af785b68f42f8151c6c973fcefd24fa29d97f2f222a67",
+      "content_sha256": "57c10ce1261bbc1e3bc847a2bfd3d7d99c001ab5b0c2d69d91834f5cf3e76dd7",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_219_decoder_minimax_half_max_fibre_width.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "3399dc42aaff3ec51b42f203cf1c989dc34a10caec46a4aa3c2f5fdc56b1c30b",
+      "content_sha256": "aceb3d5dc2e4936ef6d82f20e4677b6707780f7351d019c70ad1d6226620fed7",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_minimax_recovery/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c258213eb9cade94635fd41850028b43ad91c7d32dfa095569c7ad3b3c1eb17a",
+      "content_sha256": "25f931d2486b011b03c3b371bf35e354db09d54ccbd92dfc0e888fe31e061f62",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_minimax_recovery/recovery.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b7c14ba68bbdfe9da113e8bf0935424708b3a51b649d44e541968026457645f7",
+      "content_sha256": "4d9f667abd98fc128916b4ccae2a69b2713d85e26222fb697391c174df18a7a2",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_minimax_recovery/source_custody.json",
       "role": "document_reference"
@@ -134,13 +134,13 @@
     {
       "content_sha256": "a297b1be51a0d9ba1359d78f5c9170f79bf6bf69d4e118d13d439fc67da8e9ae",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/N09Information/LggrMinimaxRecovery/MinimaxRecovery.lean",
+      "path": "fm/lean/Derivations/Studies/N09Information/LggrMinimaxRecovery/MinimaxRecovery.lean",
       "role": "document_reference"
     },
     {
       "content_sha256": "8b884bfae588a4225c5f69f4d8ea0303adfe4289a183829a0ad78c9bfec81be0",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/N09Information/LggrMinimaxRecovery/SourceBridge.lean",
+      "path": "fm/lean/Derivations/Studies/N09Information/LggrMinimaxRecovery/SourceBridge.lean",
       "role": "document_reference"
     },
     {
@@ -150,7 +150,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "1ed45486d9cb928fccfd76ece0fc5925ef6cab83f99ef5a05f21d5f3b0108514",
+      "content_sha256": "6e84beb9f576799230a95ba1789807308136c8dcb43f856bff599e3de2ddd8bc",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_minimax_recovery/inputs.json",
       "role": "document_reference"
@@ -188,7 +188,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/DecoderMinimax.lean (core-only reconstruction of CW@15df75f:papers/001_contextual_prediction_and_self_certification/lean4/EmbeddedQuantitative.lean (midpoint_error, fiber_pair_lower_bound, midpoint_decoder_attains, attained_fiber_minimax, where the radius, the fibre bounds and an attaining pair are supplied) and of code/finite_limits.py (fiber_certificate, verify_fibers) with code/tests/test_finite_limits.py (test_scalar_minimax_and_explicit_decoder) of the same paper; layer structural obstruction with its attainment, no reading beyond the mathematics): for a finite history set hs (a list of states), a report p with DecidableEq on the report type and an Int target f, the fibre bounds lo, hi of each report are computed as the least and greatest listed target with that report, they bound every listed target of the fibre and are attained at listed states of it (lo_le_hi_bounds, bounds_attained), and the maximal fibre width maxWidth (largest hi - lo over the fibres met by hs) is the largest same-report gap |f x - f y| of listed states, attained by a listed pair when hs is non-empty (pair_le_maxWidth, maxWidth_witness). Lower bound: for every Int scale k and every evaluator ev : X -> Int that is report-only on hs (equal reports of listed states give equal values), k * maxWidth <= 2 * worst k, where worst k is the largest |k f x - ev x| over the listed states (scaled_floor, from the scaled pair floor scaled_pair_floor, derived by applying ComponentReports.fiber_diameter_le to absMetric at k f x, k f y; at k = 2 it gives the pair_floor of the imported module, pair_floor_of_scaled); the content is at k > 0, where a value z stands for z / k, and for k <= 0 the bound holds trivially; every decoder D composed with p is in the class (decoder_floor), and so is every report-only evaluator of the imported module (reportOnlyOn_of_reportOnly). Attainment: the midpoint decoder lo + hi, read at scale 2, has worst doubled error exactly maxWidth (mid_error_le, midpoint_worst). Together (decoder_minimax): the least worst error over all such decoders is half the maximal fibre width, attained by the midpoint; threshold form: on a non-empty history set a scale-2 decoder with doubled error at most b on every listed state exists iff maxWidth <= b (minimax_threshold_iff). Task: predict f x on the listed states from p x; comparison class: every report-only evaluator on hs at every Int scale k (so, at k > 0, every rational-valued decoder at a common denominator); cost measure: the worst absolute error over the listed states, in units 1/k. Decided fixtures: the legacy case labels same, same with values 112, 143 has maximal width 31, midpoint value 255 and midpoint worst doubled error 31 (radius 31/2, midpoint 255/2 at scale 2; legacy_same_fixture); labels old, new give width 0 (legacy_distinct_fixture); the constant decoder 224 has worst 62 (off_midpoint_worse). Negative fixtures: an evaluator reading the state has worst 0 below width 31 and is not report-only (reportOnly_needed); the midpoint of the listed states has doubled error 62 at an unlisted state of the same fibre (history_set_needed); on the empty history set the bound -1 is met while the width is 0, so the threshold form needs a non-empty set (threshold_needs_nonempty), the empty set having width 0 (maxWidth_nil). Differences from the source: Int targets and Int decoder values at scale k in place of Real; the radius, bounds and attaining pair are computed from the finite history set, not supplied; the empty history set gives width 0 (maxWidth_nil) where the Python certificate refuses; the list extrema lowOf, highOf carry in substance the foldObs lemmas of the imported module (foldObs_contains, foldObs_lo_attained, foldObs_hi_attained) and are kept separate because addObs needs a seed pair; the certificate checker and its refusals are not carried. Admissions: Lean core host, chosen carriers (Int targets and values, finite List history set), DecidableEq on the report type, report-only evaluator read as agreement on equal reports of listed states, Int scaling of rational data (rational data only, no real-valued claim). OPEN/OWED: randomized decoders, average-error cost, infinite history sets, real-valued targets. Rational LGGR extension in fm/lean/Studies/N09Information/LggrMinimaxRecovery/MinimaxRecovery.lean: finite_common_scale constructs a positive common denominator for every finite list in FiniteHermitianization.Q without choice of representatives. minimax_of_scale transports this node's computed extrema, attained gap and midpoint through that scale; rational_minimax yields an attained least nonnegative uniform absolute-error bound over every rational report decoder, equal to half the maximal same-report gap, with zero width on an empty list. The fiber extrema and a maximal-gap pair are attained on nonempty listed fibers. Integer decoders are included through Q.ofInt. integer_optimum_is_ceiling gives the optimal integer prediction floor((a+b)/2), with worst error ceil((b-a)/2), for all integer a <= b; odd_sum_integer_gap makes the odd-sum strict gap explicit. SourceBridge reuses all four conjuncts of LggrVII.observer_fiber_two_point_minimax and recovers both streaming-spread conjuncts through DER-153. The scoped proof uses DER-9124 and DER-9125 in addition to existing DER-219 dependencies; axioms are propext and Quot.sound. The rational Rust adapter reuses the unchanged canonical integer kernels after exact common scaling and checked intermediate arithmetic; refusals outside its i64 safe domain are explicit. This recovers the mathematical C21/C22/C37 obligations and the minimax half of LGGR-O02; C14's other half is separately recorded under DER-115. This is not a real-valued minimax, a proof of arbitrary machine inputs without refusals, a Python/CLI migration or publication-retirement authorization.",
   "statement_sha256": "46a1be74c85e00db53276221d308ea3d7e8ee2dfda3ec89ca1607a0323dd583d",
@@ -200,7 +200,7 @@
       "label": "Mathematical programming",
       "review_slug": "finite-report-decoder-minimax-by-half-the-maximal-fibre-width",
       "role": "primary",
-      "statement_sha256": "9967f03d4cf3fd430757a13c4b8bf22bda3486e12d4e9481760b13aed495ee0e",
+      "statement_sha256": "46a1be74c85e00db53276221d308ea3d7e8ee2dfda3ec89ca1607a0323dd583d",
       "system": "MSC2020"
     },
     {
@@ -209,7 +209,7 @@
       "label": "Communication, information",
       "review_slug": "finite-report-decoder-minimax-by-half-the-maximal-fibre-width",
       "role": "secondary",
-      "statement_sha256": "9967f03d4cf3fd430757a13c4b8bf22bda3486e12d4e9481760b13aed495ee0e",
+      "statement_sha256": "46a1be74c85e00db53276221d308ea3d7e8ee2dfda3ec89ca1607a0323dd583d",
       "system": "MSC2020"
     },
     {
@@ -218,13 +218,13 @@
       "label": "Inequalities in real analysis",
       "review_slug": "finite-report-decoder-minimax-by-half-the-maximal-fibre-width",
       "role": "secondary",
-      "statement_sha256": "9967f03d4cf3fd430757a13c4b8bf22bda3486e12d4e9481760b13aed495ee0e",
+      "statement_sha256": "46a1be74c85e00db53276221d308ea3d7e8ee2dfda3ec89ca1607a0323dd583d",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The comparison uses uniform absolute error over listed histories. A rational midpoint reaches half the width, while integer outputs use a ceiling.",
-    "reviewed_statement_sha256": "9967f03d4cf3fd430757a13c4b8bf22bda3486e12d4e9481760b13aed495ee0e",
+    "reviewed_statement_sha256": "46a1be74c85e00db53276221d308ea3d7e8ee2dfda3ec89ca1607a0323dd583d",
     "slug": "finite-report-decoder-minimax-by-half-the-maximal-fibre-width",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -29,7 +29,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -37,21 +37,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4af1b9206b7291aa2a2b55b89acc25243feb169669c72fd633e1410ae77e2cd4",
+      "content_sha256": "f2a1471db4c9f6231c7d55a93964a6fa9d66a51ee1d7180377cefa81f58c4158",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/tfq_0602_gs000_coordinate_wise_additivity_and_local_l1_gauge.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "8bab8cee185ae82638bd08c2e6b102375f9d02aa43a5d0d9a5611d8b988c90e0",
       "kind": "local_disk",
-      "path": "code/rust/sciences/physics/quantum_physics/foundations/gauge_selection/gs000_coord_additivity.rs",
+      "path": "code/rust/src/gauge_selection/gs000_coord_additivity.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -89,7 +88,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Axioms H1 through H5 uniquely force the local gauge norm to be the l1 norm; quadratic or p != 1 norms fail additivity or homogeneity.",
   "statement_sha256": "b50e2b46993a9d71288c9f75656ac7d07f32dab108679440612e179359ea26fe",

@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "7943d902007ae760af1851d258b7ebc944d6e3db43f4c6836928ab3d9474c164",
+      "content_sha256": "745d58c54cbc01a6de1a7c7a3a3bb3feaed92071167855f2e53bb1fffde6e7b9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c3f170f0984a7d785865504e7d4bf69ded70b70363fbaae510c832898c5a904a",
+      "content_sha256": "0ad043c4c17aa7c5f957fa259d9e2d600933762ca0fed825b8d57e91e9ff5cd0",
       "kind": "local_disk",
       "path": "dag/derivations/integration/dita_torus_replay/README.md",
       "role": "document_reference"
@@ -33,7 +33,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16572. Recovered claim (medium value): Full gauge-fixed torus covers for six seed triples (1,035,821 certified, 858,895 pruned; delta=1/1000 variant) show no vector unbiased to all three bases - asserted only from stored JSON artifacts Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md (sha256 7943d902007a), row mub6_dita_seed_cover.rs. The reader could not decide whether a node carries it (tests read counts from tests/mub/artifacts, not recomputed). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "aadd75c7761a1fbb64f2f8f64ef33a1ec1fb6bbcfa97cc661d8067596a392729",

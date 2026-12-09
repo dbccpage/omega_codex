@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "zero-power-energy-identifies-root-fixed-potentials",
       "role": "primary",
-      "statement_sha256": "0f45a1fdef4cc98374402fb91a6a4f217c986e8bf41c2bdc45706f297a5a42a0",
+      "statement_sha256": "5615ebe5fe8b9b0eeaf02e6098462d0f79c93bfe91013307b9c86442d2924db9",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Inequalities in real analysis",
       "review_slug": "zero-power-energy-identifies-root-fixed-potentials",
       "role": "secondary",
-      "statement_sha256": "0f45a1fdef4cc98374402fb91a6a4f217c986e8bf41c2bdc45706f297a5a42a0",
+      "statement_sha256": "5615ebe5fe8b9b0eeaf02e6098462d0f79c93bfe91013307b9c86442d2924db9",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "a0ad50f6ee27530ae30de9e9401b218feaecfc56be3bbe166b1bfdab5b53d96c"
     },
     "rationale": "The cited part is the Lp power criterion. The registered theorem assumes that the natural exponent is positive.",
-    "reviewed_statement_sha256": "0f45a1fdef4cc98374402fb91a6a4f217c986e8bf41c2bdc45706f297a5a42a0",
+    "reviewed_statement_sha256": "5615ebe5fe8b9b0eeaf02e6098462d0f79c93bfe91013307b9c86442d2924db9",
     "slug": "zero-power-energy-identifies-root-fixed-potentials",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

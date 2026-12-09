@@ -61,7 +61,7 @@
       ]
     },
     {
-      "bound_sha256": "b3abd74ae1f046c2c365bab9185c9183ff07aa572c46437be90c5523707009cc",
+      "bound_sha256": "a203f232cb61b57a772dfc65910688317ec6fccbbcf21f0a1315bbcc491aa0c3",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs",
       "kind": "rust_check",
@@ -69,11 +69,10 @@
       "target": "test:test_cohomology_stage5"
     },
     {
-      "bound_sha256": "d0b44d3508751bf87bd52f5a2aebb97d1378ed6eae23875352b02ef68737d4d2",
+      "bound_sha256": "d88ed83f9a148d3f762deceea707e2e45a6c2e841c3cde0f96a8b1b0e2d01813",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cohomology_stage5_mutations.json",
       "role": "rust_check",
       "target": "test:test_cohomology_stage5_mutations"
     },
@@ -84,7 +83,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c7d7d55c36f06c09e8acc87b9439f234883df8db80a3fe343feeee8118be1c40",
+      "content_sha256": "617fa8b4f7eb33069416f620447e0ca444b404d3919f246a38d397770a58bfce",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14500_cohomology_stage5.md",
       "role": "document_reference"
@@ -121,7 +120,7 @@
     "RT-07",
     "RT-08"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/CechContextCohomology.lean (formal distinction and structural obstruction over finite Bool xor tables; imports WitnessedDifference.ContextParityCertificates and WitnessedDifference.LocalCompatibility; dependencies within propext and Quot.sound): formulates Z2CochainSystem (numVars, numCtxs, xor-linear d0Mod2), hypergraph builder mkIncidenceSystem, Z2Cohomologous, and elementary abelian 2-group H1Z2 S, establishing glues_iff_class_zero ((exists x, S.d0Mod2 x = target) <-> classZ2 S target = zeroClassZ2 S) and dual parity functional soundness (parityFunctional_vanishes_of_basis, parityFunctional_vanishes_on_coboundary). Certifies inhabited local sections and nonzero H1Z2 classes vs glueable zero-class controls on Mermin-Peres (9 vars, 6 contexts: merminPeres_local_sections_inhabited, merminPeres_class_nonzero, merminPeres_no_global_section vs merminPeres_evenControl_glues_and_class_zero), GHZ (6 vars, 4 contexts via sgn_mul3_iff_xor: ghz_local_sections_inhabited, ghz_class_nonzero, ghz_no_global_section vs ghz_flippedControl_glues_and_class_zero), and the 3-window Specker parity cover (3 vars, 3 contexts: speckerParity_local_and_pairwise_inhabited, speckerParity_class_nonzero, speckerTarget_eq_speckerAllOdd_class identifying DER-52 and DER-116 targets in H1Z2 speckerSys, and specker_cohom_and_marginal_bridge to specker_no_global_table), plus allEven_odd_class_nonzero showing every AllEven odd-context family over Bool induces a nonzero H1Z2 class. Integer-only F_2 RREF solver in code/rust/src/spine/information/cohomology_stage5.rs computes exact rank(d0), dim ker d0, dim H^1 = num_ctxs - rank(d0), global witnesses, and dual parity certificates y (d0^T y = 0, <y, target> = 1) on Mermin-Peres (rank 5, dim H^1 = 1), GHZ (rank 3, dim H^1 = 1), 3-window Specker (rank 2, dim H^1 = 1), 4-cycle even control (rank 3, dim H^1 = 1), and 3-path odd-degree control (rank 3, dim H^1 = 0).",
   "statement_sha256": "ce6a3fe2f986fb87f32eac4ba180b2572f27d58c20a656f0b07b3eb0dad82633",
@@ -133,7 +132,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "finite-xor-incidence-cohomology-and-gluing-obstructions",
       "role": "primary",
-      "statement_sha256": "4bec227f9a0ad522efeff5f078044c314cae0b326701d18c6ba511069ba8566a",
+      "statement_sha256": "ce6a3fe2f986fb87f32eac4ba180b2572f27d58c20a656f0b07b3eb0dad82633",
       "system": "MSC2020"
     },
     {
@@ -142,7 +141,7 @@
       "label": "Contextuality in quantum theory",
       "review_slug": "finite-xor-incidence-cohomology-and-gluing-obstructions",
       "role": "secondary",
-      "statement_sha256": "4bec227f9a0ad522efeff5f078044c314cae0b326701d18c6ba511069ba8566a",
+      "statement_sha256": "ce6a3fe2f986fb87f32eac4ba180b2572f27d58c20a656f0b07b3eb0dad82633",
       "system": "MSC2020"
     },
     {
@@ -151,13 +150,13 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "finite-xor-incidence-cohomology-and-gluing-obstructions",
       "role": "secondary",
-      "statement_sha256": "4bec227f9a0ad522efeff5f078044c314cae0b326701d18c6ba511069ba8566a",
+      "statement_sha256": "ce6a3fe2f986fb87f32eac4ba180b2572f27d58c20a656f0b07b3eb0dad82633",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The declared image quotient detects consistency of the Boolean constraints. Dual parity certificates give the named contextuality and zero-class controls.",
-    "reviewed_statement_sha256": "4bec227f9a0ad522efeff5f078044c314cae0b326701d18c6ba511069ba8566a",
+    "reviewed_statement_sha256": "ce6a3fe2f986fb87f32eac4ba180b2572f27d58c20a656f0b07b3eb0dad82633",
     "slug": "finite-xor-incidence-cohomology-and-gluing-obstructions",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

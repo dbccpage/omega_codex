@@ -9,13 +9,13 @@
       "target": "test:ready_followup"
     },
     {
-      "content_sha256": "ec9ea609ea94a97ea2d1316b6418cd189f74e95dfe10d0c0e110e51f613a4861",
+      "content_sha256": "8eb1f1d913edfd31c4e1ea9ac2539d679584fc04900e50ebab9682ef60887d00",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "263ca9ce17591219bfc385b6c365bd0387cc8b51fc631e4cbe1915757d37aa7e",
+      "content_sha256": "2a6e2d1a1b21541c16236cddd396ea0e63997dedf4cce89f0f6261721bc02a81",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
       "role": "document_reference"
@@ -23,7 +23,7 @@
     {
       "content_sha256": "9351fd9973733f16a21e73442c881344dc399904ec8538704bdafcb410f1fac8",
       "kind": "local_disk",
-      "path": "atlas/papers/001_witnessed_difference_programme/docs/01_substantiated/guarded_schedule_topology.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/01_substantiated/guarded_schedule_topology.md",
       "role": "document_reference"
     }
   ],
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The written all-n derivation and finite Rust control have different scopes. For n ≥ 2, cover the schedule complex and the allowed task-permutohedron faces by the subcomplexes indexed by admissible partial orders. Their intersections exist precisely for acyclic unions and the source contracts each such intersection. The finite nerve theorem therefore identifies their homotopy types. At capacity n − 1 only the one-block ordered partition is forbidden. The allowed faces form the boundary of an (n − 1)-dimensional convex polytope, hence K(n,n − 1) ≃ S^(n − 2). The Rust control checks all block-size compositions for n = 2 through 12. The all-n proof uses the cited cover lemmas.",
   "statement_sha256": "f7ed69ae15d054b179ac239ac26553d6b151977bfa35a2f35cbdf57cc4115b16",

@@ -29,7 +29,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -37,21 +37,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "aadf24030020090433dcf5509ea061faf15597f3b8b4df8f4dba9850ca432da9",
+      "content_sha256": "f162d8e74c4980e5bc7559a18373fcd8266a6b8c13b1baef7810c5fa9f7ad431",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/tfq_0607_po034_higher_cell_cochain_projection_and_retraction.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "52ade5ee9adcc98db6aba7aa3e06f871b6001b7a0d552da53cc7ecfff07e3921",
       "kind": "local_disk",
-      "path": "code/rust/po/higher_cell.rs",
+      "path": "code/rust/src/po/higher_cell.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -88,7 +87,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The oblique tangent projector P_sigma preserves all single-site marginals exactly, is idempotent P_sigma(P_sigma(Z)) = P_sigma(Z), and annihilates 1-local variations Q_sigma(iota_v u) = 0.",
   "statement_sha256": "be1757b130c4a3af2bba6ba746992b0d0b5e4ff637da27abe6a841c02b48ae74",

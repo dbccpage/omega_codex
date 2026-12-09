@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): With gauge factor g(a,b,c,d) = (a b)/(c d) over a field: g is nonzero for nonzero arguments, g(c,d,a,b) g(a,b,c,d) x = x, g is multiplicative, and the two-term/three-term pentagon is preserved by vertex gauge: g(u2,u3,u4,u10) g(u1,u10,u5,u6) = g(u1,u2,u7,u9) g(u9,u3,u8,u6) g(u7,u8,u4,u5) for nonzero u4..u10; the product of the two unit-channel F entries is gauge invariant. Listed in the legacy claim map tfqm_pfprust_2026-11-11/linalg_homology-1.map.json as linalg_homology-1/pentagon-gauge-transport; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "7fe8bf739c5787d35bb3a0f96f0d8243a8340bc8acfd762077e1c3cf41b6af97",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "2e47c0b75e65a57e1cea0bc041508bbf643b971d9a2f7d234c6a1180ab138a33",
+      "content_sha256": "2722a1fb6fd961ffe7f5e7f59a248e2f124ccee9fc5d874ed008fa743f87c401",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/paired_cycle_repair/README.md",
       "role": "document_reference"

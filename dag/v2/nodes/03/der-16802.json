@@ -24,13 +24,13 @@
       "target": "test:test_grade_one_pairs"
     },
     {
-      "content_sha256": "01b4578a8d17029fc68032d17d122e6041d852172a3d614d1c1991d81ccd8e84",
+      "content_sha256": "6671c0858449df1ee8f61c47c8575f786f5076d3a48438a906be00d57925a96a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"
@@ -55,7 +55,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Gluing the first poles of two two-pole sites gives three classes. Each site keeps its poles distinct, and no two classes cover the quotient.",
   "statement_sha256": "82d3970dc6a5258cc5a11759700e359f708ac62a429a393cf2ca58c1148f02e3",

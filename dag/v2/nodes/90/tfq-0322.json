@@ -29,7 +29,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -43,21 +43,20 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "131d42f8a16ca4003df754d8cd8aec67bb6b1416d6fb30a5c716ce6e39078bec",
+      "content_sha256": "eacd5fd2be6cd96c38e050dc47199c379bfadce4d80a883128e6b7114a1d201d",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/tfq_0322_carrier_comparison_residual_and_observer_gauge_extra_data.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "8bab8cee185ae82638bd08c2e6b102375f9d02aa43a5d0d9a5611d8b988c90e0",
       "kind": "local_disk",
-      "path": "code/rust/sciences/physics/quantum_physics/foundations/gauge_selection/gs000_coord_additivity.rs",
+      "path": "code/rust/src/gauge_selection/gs000_coord_additivity.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -94,7 +93,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "A comparison residual cochain R is independent of the choice of gauge potential until an explicit observer gauge is chosen.",
   "statement_sha256": "d2b701d72e830a3d513653f8164b787bb9ae00dc38c07b9edfe3e63bb0309e17",

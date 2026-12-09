@@ -43,7 +43,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -57,13 +57,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "046109a77930f50728e2f8e7d046c2776fb6770497f8a9810c973438f623d542",
+      "content_sha256": "e7730fbd2d47843844f462338d3f65482c3bd1a7d743c773f3e9658b9ba4ebe8",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0655_wdp_sc08_faithful_representation_sound_transport.md",
       "role": "document_reference"
@@ -101,7 +101,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp sc08 faithful representation sound transport formalizes exact relations verified by Lean theorems transported_sound, solution_iff_certificate over declared finite carriers.",
   "statement_sha256": "1e55c2af161710392fe54f4cd8479caf19282557d175bf149aab78b18b24d673",
@@ -130,7 +130,7 @@
     "comparison": {
       "basis": "shared-lean-declarations",
       "dag_id": "DER-41",
-      "statement_sha256": "eb13ceb915523cb50f66bc3353e9b6c91a51243ab7e658381588854fd55ca9cd"
+      "statement_sha256": "f4eae1ccf7692d03ebae4108424539fdfe66d5e729ef4b100b6a0245c2733ef4"
     },
     "rationale": "These laws preserve soundness under transport and recover equivalence between solution existence and certificate acceptance using forward coverage.",
     "reviewed_statement_sha256": "1e55c2af161710392fe54f4cd8479caf19282557d175bf149aab78b18b24d673",

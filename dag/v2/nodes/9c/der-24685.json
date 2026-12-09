@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/SmallMatrixFixtures.lean",
+      "file": "fm/lean/Math/LinearAlgebra/SmallMatrixFixtures.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.SmallMatrixFixtures",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/SmallMatrixFixtures.replay-2026-11-24.json",
@@ -16,21 +16,21 @@
       ]
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "17817c9844c04fecc0a2dcb4cc606f9487fe746cfaa4efc5351ba9f68946050d",
+      "content_sha256": "86901c73f8d01e0793323cb463c94ab86215ffb2c6dafcc697c4596813b0db2a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g4.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "9dc184c1f9adeee5f34a4a21123da826635e61e002f0a325d15e7ba4140dba78",
+      "content_sha256": "3f9708941d5555740da7960813cac8c2ca9c4b0607f3319409d41f45684e91ff",
       "kind": "local_disk",
-      "path": "code/rust/wdp_engine/stochastic_package.rs",
+      "path": "code/rust/wdp/stochastic_package.rs",
       "role": "document_reference"
     }
   ],
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Signed 2x2 T=[[2,1],[-1,0]] has integer inverse [[0,-1],[1,2]], preserves basis mass but is not stochastic (legacy stochastic_package.rs).",
   "statement_sha256": "8307278ffe27c85b318d799c3f5fa0c077daab66b2adfd2d7e60ba8eb3f0850d",

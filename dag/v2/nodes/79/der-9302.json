@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3SeedTwentyfourthFifth.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3SeedTwentyfourthFifth.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3SeedTwentyfourthFifth",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_twentyfourth_fifth.json",
@@ -112,7 +112,7 @@
       "target": "test:h3_seed_twentyfourth_fifth"
     },
     {
-      "content_sha256": "7d4de05484b227bb63d7efd33cd9879dc6c1e8e89c8db0badb775a7630f555f7",
+      "content_sha256": "ade898302ed79bc64089bd9b7fe059bb592c98b6aa306e4c2d47af8efcfe61cd",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9302_twentyfourth_fifth.md",
       "role": "document_reference"
@@ -141,7 +141,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the twenty-fourth and twenty-fifth pin carriers, reading C-I3 keeps a merged term unfilled and keeps a bystander mark, and a family of triple sums decides a zero-loop antisymmetric excess exactly when its rank equals C(n-1, 2). Task: decide whether such an excess is an exact gradient. Comparison class: families of ordered triples of distinct terms below n. Cost: the rank of the around-sums on the quotient by gradients. Map, Record, Rename, and Swap stay on OWE-5021 and OWE-5022. Equality with Phi_1 is OWE-37, discharged by DER-11300 for antisymmetric tables, the class here (shiftSum_antisymmetric).",
   "statement_sha256": "1ef09f4b07c47a87138ed9739b5d25ac1d60287049f668fcd0d67a6e85595f3f",

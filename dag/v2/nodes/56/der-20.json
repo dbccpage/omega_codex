@@ -9,11 +9,10 @@
       "target": "bin:verify_genesis_record"
     },
     {
-      "bound_sha256": "3fe54152a85cc552d1faf3ddff2f504888009974d178520fcdfa02d9b7859894",
+      "bound_sha256": "4d1384d3f5fd95ed82e4c8bdcbb0e55a3ebeb4320dccecd7cc54becd3fa0ab97",
       "crate": "checks_g08",
       "file": "code/rust/checks/checks_g08/tests/test_verify_genesis_record.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_verify_genesis_record.json",
       "role": "rust_check",
       "target": "test:test_verify_genesis_record"
     },
@@ -24,7 +23,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "9d8ab07f9f39d4a29ac68a23ee06efcb58623f48c82382cad9f08a1b95085f85",
+      "content_sha256": "3914fdd307f8b58bbc3947ca79f84048f230ce0e0877e075c0a0d1cc25a65209",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_20_seed_audit/migration.md",
       "role": "document_reference"
@@ -36,7 +35,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4ffd7f1c509d6e75c9b722f2bcfc4a6eb15d469710c153b7cf30ce9c0f813c39",
+      "content_sha256": "a9801e301efb5975c64f3354de1843dc6aac6719a6707cfb7eb35961d980fcac",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_20_evidence_seed_audit_baseline.md",
       "role": "document_reference"
@@ -48,7 +47,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -111,7 +110,7 @@
     "N12",
     "N24"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The 76-file Genesis seed audit in dag/derivations/01_pregenesis/der_20_seed_audit matches the first published Omega Codex record at 1864f8671706b0aa82db2dff8feeec29d440c2fc. The Rust verifier checks the publication inventory, exact archive file set and hashes, and both archived SHA-256 manifests. It also checks 25 recorded prompt and answer associations, nine separate conversation histories, and audit and source-chat coverage. This is a historical custody claim with Rust evidence.",
   "statement_sha256": "9b433041d2fdf351fce08235b84f5b4ba8c601ac83b2e07237b5fd65c9ae20aa",

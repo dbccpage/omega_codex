@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a5ec149381d2da2362b03855b7f67bf702f1de42d6d0c0407fda35549561fda4",
+      "content_sha256": "1e0d3cd939d162a895a691801a0fac9e4ba60195cf98b754c3972f56b1d4ad59",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/README.md",
       "role": "document_reference"
@@ -2431,7 +2431,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Every human-readable file under dag/derivations was read in full on 2026-11-16 at main 59a70538 (data files, receipts and logs were hashed and checked mechanically), and every legacy claim-map entry that main does not match by name was checked against main. Each claim found there that no node states is registered as one OWED node in the ranges 3001 to 4999 and 6000 onward of the OWE ids (5000 to 5999 belong to another import), off the main line. 2,186 of them have a motivates_bridge from the node the claim belongs next to, and 134 have a motivates_bridge to an imagined node they bear on. The other 80 have no such arrow yet. An intake node records where the claim was read, the file hash, and what is known about it. It is an obligation to state the claim in Lean or Rust and register it, or to record why the graph does not need it; registering it here establishes nothing. Claims from H3V7N5QF are logged in dag/derivations/FILE_RECEIPTS.tsv only, because that repository is being imported separately. The per-file receipts are in dag/derivations/FILE_RECEIPTS.tsv.",
   "statement_sha256": "a5298a5fcbb8e01b7a0f55ab140ce4943a40e47524974826543144830f613453",

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Computation/StackRoutines.lean",
+      "file": "fm/lean/Math/Computation/StackRoutines.lean",
       "kind": "lean_decl",
       "module": "Computation.StackRoutines",
       "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/StackRoutines.json",
@@ -26,7 +26,7 @@
       ]
     },
     {
-      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
+      "content_sha256": "8649a52a936a213aa828ed929301ab81122f9caad0d89010bc3a6dce484bd727",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
@@ -53,7 +53,7 @@
     "N01",
     "N24"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "State relabelling and a finite graph of subroutine entries preserve stack traces. A transfer between routines costs one jump. Stack clearing and push and pop instructions have exact traces.",
   "statement_sha256": "3aa245d4eafedb7d64fc7e29b86d116f99a3a8fa8e8fdc814c16e09fc0bdc69b",

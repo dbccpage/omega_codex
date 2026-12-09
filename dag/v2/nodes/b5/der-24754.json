@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/SmallMatrixFixtures.lean",
+      "file": "fm/lean/Math/LinearAlgebra/SmallMatrixFixtures.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.SmallMatrixFixtures",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/SmallMatrixFixtures.replay-2026-11-24.json",
@@ -16,13 +16,13 @@
       ]
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a5ddf0f51df7eeb7b9729f399596645cef723d15a3ee56fbc0c5f45435180c09",
+      "content_sha256": "0e3ba604fb690564e67ef79ef4fedb816cc9627463744d557e0b290d92101c62",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_09.md",
       "role": "document_reference"
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Boolean 2x2 swap matrix has no Boolean square root.",
   "statement_sha256": "914eb3c4afa4d84dd8ba388ce71905fb59d12d329c9c7f1f89c25f8c8f4146ca",

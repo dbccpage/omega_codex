@@ -15,13 +15,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "516668047c634b815a131f7d8a98b6ad69a64bc1c8380be0da499d04c2de8f62",
+      "content_sha256": "4720a48796b7c094652ba2f95a698a9a44df98252eaa1cb3ce6047676c9e006e",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/gravity/der_12702_six_j_fixtures.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ae05e8f75429666549f15bc73c2cf915d433e2abc64d6106779560fa80db2a77",
+      "content_sha256": "9ced27b432b31a2f9aac0dfdb2d24dc78810f41e4eb597cbccd502451dcd939a",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/gravity/README.md",
       "role": "document_reference"
@@ -50,7 +50,7 @@
     "N28",
     "N30"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "FINITE_COMPUTATION, Rust only, no Lean. In code/rust/src/checks/checks_g02/src/six_j.rs (new), SU(2) 6j symbols are computed exactly, with spins doubled, by the Racah formula (su2_racah_terms, OWE-10703: the formula is supplied, not derived here from the recoupling of ladder representations): each symbol is kept as a rational Racah sum S times the square root of a rational D, the product of four squared triangle coefficients, so its square and sign are exact; no floats. code/rust/src/checks/checks_g02/tests/test_area_spectrum_six_j.rs checks: the closed form {a b c; 0 c b} = (-1)^(a+b+c)/sqrt((2b+1)(2c+1)) for all admissible a, b, c up to spin 3; the values {1 1 1; 1 1 1} = 1/6 and {1/2 1/2 1; 1/2 1/2 0} = 1/2; all 24 tetrahedral symmetries, exactly, on every admissible symbol with spins up to 3; orthogonality, sum over x of (2x+1)(2p+1){a b x; c d p}{a b x; c d q} = delta_pq, exactly, for all a, b, c, d up to spin 2 (for p different from q the rational factor multiplying the common root is shown to be zero); and that inadmissible triads are refused. Kept as fixtures for TFQM's loop-quantum-gravity targets. Not claimed: a spin-foam amplitude, the Ponzano-Regge asymptotics (which relate 6j symbols to the Regge action of a tetrahedron and need a real host), or any theory of gravity.",
   "statement_sha256": "c4d7994f245c661970e4f99ce0070f9c93a032a3f34e663585ca13d44946d5a4",

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WalkHolonomy.lean",
+      "file": "fm/lean/Math/Probability/WalkHolonomy.lean",
       "kind": "lean_decl",
       "module": "Reasoning.WalkHolonomy",
       "receipt_path": "dag/derivations/12_reasoning/evidence/lean_receipts/reasoning_walk_holonomy_verification.json",
@@ -31,7 +31,7 @@
       ]
     },
     {
-      "bound_sha256": "55a26c8d668f3671f352eb98e74cc92cbb68674e59363d462c4d9bdfdad1c926",
+      "bound_sha256": "1711a78d7cb95274fab74cd7aaf6c6b20b4fb912e0a87a9fd021290a8e2e01ab",
       "crate": "checks_g03",
       "file": "code/rust/checks/checks_g03/tests/test_report_descent.rs",
       "kind": "rust_check",
@@ -45,7 +45,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "8e82383bd2356bafca8ecbc7576a501d2eea0b953e41ee1a94ff0cd7b4f6040f",
+      "content_sha256": "69ff284dd68e58d1b0b7e1b26b8522f34c485ce0299cdd973bf48bd06ac21c84",
       "kind": "local_disk",
       "path": "dag/derivations/12_reasoning/der_13002_report_descent.md",
       "role": "document_reference"
@@ -77,7 +77,7 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WalkHolonomy.lean (new core-only derivation, Milestone 10.3; axioms within propext and Quot.sound; no imports). A finite graph has n places and m links, each with an integer tally in one common unit; formal walks follow links forward (adding) or backward (subtracting; a formal reverse subtracts a record and is not a return journey). The tally is additive and a reverse negates it (tally_append, tally_reverse). An exact tally w = d phi makes every walk tally phi v - phi u (exact_tally), so every closed walk tallies zero (exact_closed_zero); zero closed tallies is the same as equal tallies for walks with common ends (closed_zero_iff_path_indep); with a root reaching every place zero closed tallies give a potential (closed_zero_exact, exact_iff_closed_zero). Additive transport z + W(walk) composes along walks, a reverse undoes it, and exactness makes it walk independent (transport_append, transport_reverse, exact_transport_indep). A walk of length L over links with |w| <= M tallies at most L M (tally_length_bound), the bound behind N(2LM+1) memory in DER-13002. Fixtures by decide: P1 -> P2 -> P3 with tallies 1, 1 and a direct aggregated passage P1 -> P3 with tally 40 tally 2 and 40, scream witness 38, not exact (reunion_tallies, reunion_scream, reunion_not_exact); the chain alone is exact though its potential differs at P1 and P3, reported alike, so exactness on occurrences does not forbid the scream (chain_exact_not_descending); two participants each exact on one link (40 and 1) compare to 39, so one common tally is needed (separate_exact_unequal). The Rust kernel code/rust/src/spine/information/report_descent.rs finds a potential or a closed walk with nonzero tally (exactness), in checked i128 arithmetic so that no tally near the i64 bounds can wrap into a false certificate, and refuses links outside the declared places; its test reproduces the source census (three-link weights in -2..2: 19 of 125 exact; parallel pair: 5 of 25) and checks every witness walk. It is the integer additive case of the holonomy criterion of DER-361. Calling the tally years, the sign of a twin comparison, and any gravitational rate law are terms owed as OWE-11003.",
   "statement_sha256": "149a2c05637d46ca8cd6fb22ddb834e262effe475b113e091cbd04c480d7791d",
@@ -89,7 +89,7 @@
       "label": "Graph theory",
       "review_slug": "graph-walk-tally-exactness",
       "role": "primary",
-      "statement_sha256": "3f0f58a7056f0bc53861ee0c673bf3f0807c776bff82e941d55713cc6b6267a6",
+      "statement_sha256": "149a2c05637d46ca8cd6fb22ddb834e262effe475b113e091cbd04c480d7791d",
       "system": "MSC2020"
     },
     {
@@ -98,13 +98,13 @@
       "label": "Algebraic topology",
       "review_slug": "graph-walk-tally-exactness",
       "role": "secondary",
-      "statement_sha256": "3f0f58a7056f0bc53861ee0c673bf3f0807c776bff82e941d55713cc6b6267a6",
+      "statement_sha256": "149a2c05637d46ca8cd6fb22ddb834e262effe475b113e091cbd04c480d7791d",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The finite graph carries one common signed tally. Vanishing on closed walks is equivalent to a potential on the connected rooted part.",
-    "reviewed_statement_sha256": "3f0f58a7056f0bc53861ee0c673bf3f0807c776bff82e941d55713cc6b6267a6",
+    "reviewed_statement_sha256": "149a2c05637d46ca8cd6fb22ddb834e262effe475b113e091cbd04c480d7791d",
     "slug": "graph-walk-tally-exactness",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

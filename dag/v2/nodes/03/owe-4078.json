@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "114d39d1bae8c81de0b0f00e9552e1df14fe9c9ba8628a980aa5b1344d49d267",
+      "content_sha256": "d12ac249c00ec88fc2b47153f551dc9f5bb469be1af8dce26e963a96b199fbca",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_363_fixed_basis_fit_fixture.md",
       "role": "document_reference"

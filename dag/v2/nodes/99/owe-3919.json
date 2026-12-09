@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Appendix W connected response matrix G_M on the L = 4 CAR ring (Fock dimension 16, theta = 1/10, step 1/(10M)), dimension 8M. Its Sylvester inertia is (4M, 1, 4M - 1) for M = 1, 2, 3, 4, computed by exact congruence diagonalisation. The staggered vector is an eigenvector. For M = 1 an integer eigenbasis (denominator 2825760, eigenvalues 1483524, 1345600, 1411200, 1411200, -4, 0, 0, 0) is asserted. Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-0.map.json as wdp_functional-0/car-response-inertia-m1-4; main carries only a special case or weaker form (CARResponseWitness.lean:actual_inertia_counts). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e930f804c30e06ef404c5ad602ae3b717caa9f71a950cb1b58cb32702cdb175d",

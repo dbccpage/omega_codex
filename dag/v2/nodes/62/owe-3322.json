@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "befd30cb8ff4a865e5009d26753a8506b6f2fe41dd60b1c5fd3e8cc346326804",
+      "content_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/Archive/SharedKernel/PrimitiveDifference.lean",
+      "path": "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16403. Recovered claim (medium value): Context-fingerprint PD on kappa x alpha: local readout factors, joint (local,global) readout does not when phi x = phi y but psi x != psi y (localGreenGlobalRed_context_obstruction_of_witness) Read in lean4/DerivationSources/Integration/RecoveredSources/Archive/SharedKernel/PrimitiveDifference.lean (sha256 befd30cb8ff4), lines 475-531. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "738a8d1edd19ba356cef3e205073901f969b337ea1b32c923221671b050103ff",

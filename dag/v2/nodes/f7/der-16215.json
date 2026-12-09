@@ -19,12 +19,12 @@
       ]
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "7bb91154609f561233cb0006a3c57cd5a7251b26972d7aea37baacd766d3f639",
@@ -33,19 +33,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "b80b0b9ea48e89b60678128c2a9ae00d4088294e0d5555bf5793282c50e59921",
+      "content_sha256": "43a6f8e65bc614f8aa98d9d8bf42db27e8e9bb30c5961df8ad6feb44bff2cbe4",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/readout.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d2141db29a8a7b97c61d28b3460f4cd5c0b5a9443ceef8cc2dc600a323aaf48d",
+      "content_sha256": "3b82ebcba0c13f239a6ac2cd7474b15a7d91420938daf6604de40211bfd3bcf1",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16215_orbit_calibration.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "0f79560d6f3e771d9c7091696c7c9aeb95c7eff3d709c44794c3d44b6854cc8f",
+      "content_sha256": "5cc8a3927e892d8e06bc08219b6b462b1d95bfd7962bd936ea9e3bc479f7812c",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/atlas_summaries/der_16215_orbit_calibration.md",
       "role": "document_reference"
@@ -75,7 +75,7 @@
     "OQ-07",
     "RT-11"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "An integer incidence panel identifies all positive integer weights exactly when it has no nonzero invisible direction. If a common price per occurrence supplies the target, every separating panel recovers that common weight. Independent prices remain supplied data. The Rust census checks each of the 107 matrices with cycle count and orbit count from 0 through 2 and entries in {-1, 0, 1}, and each direction with coordinates in {-1, 0, 1}: 61 matrices separate on that box, all 217 invisible box directions build strictly positive profiles that share an applyM image and differ by that direction, those profiles agree on each of the 61, and each of the 1395 box residuals against a unit in {-1, 0, 1} on those 61 matrices recovers the unit whenever it fits that constant unit's applyM column (183 do); the row (1, -1) hides the nonzero direction (1, 1); the census does not decide Separates for every integer direction and does not claim every integer panel, every integer direction, or every price.",
   "statement_sha256": "e14df3d0ffc55c7296864776a4ec62b9e38245e06aa4ec90a9bac44e025ed1ef",

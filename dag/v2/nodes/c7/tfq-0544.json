@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/WdpBatch4.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/WdpBatch4.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WdpBatch4",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch4_verification.json",
@@ -56,7 +56,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -72,7 +72,7 @@
       "target": "bin:check_l1_cochain_classifier"
     },
     {
-      "bound_sha256": "05bc32d89d8034719c0686e6a75e42b986ff3fb04f67c57058cf02d27353b0b3",
+      "bound_sha256": "7de10f6afb37fa0795040e468104d6b382ea8408981ef1803ec2c967d1c228b2",
       "crate": "checks_g05",
       "file": "code/rust/checks/checks_g05/tests/test_l1_cochain_classifier.rs",
       "kind": "rust_check",
@@ -80,21 +80,20 @@
       "target": "test:test_l1_cochain_classifier"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "abd51f9e8a9d06df0c8c314a6080062ed2374f6e9b9137b75a60dabcaa569379",
+      "content_sha256": "af873a5d94d04d62b08bf63ff41698b7530640fbb05e325ed37c2bbe30ecffc5",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0544_wdp_phi_well_defined_l1_duality.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "1869587e72dab834b868c7889eaba6fd0810657908dff8c7786d52ac32853907",
       "kind": "local_disk",
-      "path": "code/rust/wdp/obstruction.rs",
+      "path": "code/rust/src/wdp/obstruction.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -135,7 +134,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The quotient repair seminorm Phi1 is well-defined on equivalence classes and certified through exact linear programming duality. The quotient L1 seminorm is well-defined on equivalence classes and equals the optimal circulation dual value.",
   "statement_sha256": "0aa05425ce30062c94cea8b6567b2162086aca15fa39bb8bef082c90e021a425",

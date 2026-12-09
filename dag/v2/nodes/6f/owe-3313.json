@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "content_sha256": "b2561ae0f7d7167342d4c2b57960b493c5ac76e34596afc50badc828ab3afa51",
       "kind": "local_disk",
       "path": "dag/derivations/integration/shortlist_44/README.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Algebraic topology",
       "review_slug": "chord-square-binary-coboundary-criterion",
       "role": "primary",
-      "statement_sha256": "7790ee45928f6cc4db73f1c0ab77f4da15de300a31fb0ee24ac54047c1290255",
+      "statement_sha256": "59ad8802b6a96e255c1acf4982c91a771cc391f17ccd3f8469e910061af88375",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Graph theory",
       "review_slug": "chord-square-binary-coboundary-criterion",
       "role": "secondary",
-      "statement_sha256": "7790ee45928f6cc4db73f1c0ab77f4da15de300a31fb0ee24ac54047c1290255",
+      "statement_sha256": "59ad8802b6a96e255c1acf4982c91a771cc391f17ccd3f8469e910061af88375",
       "system": "MSC2020"
     },
     {
@@ -62,7 +62,7 @@
       "label": "General logic",
       "review_slug": "chord-square-binary-coboundary-criterion",
       "role": "secondary",
-      "statement_sha256": "7790ee45928f6cc4db73f1c0ab77f4da15de300a31fb0ee24ac54047c1290255",
+      "statement_sha256": "59ad8802b6a96e255c1acf4982c91a771cc391f17ccd3f8469e910061af88375",
       "system": "MSC2020"
     }
   ],
@@ -74,7 +74,7 @@
       "statement_sha256": "9c000c5ce27440e62055f6d2436dbbb8adc891a68e4b854ae1ca0a1f289853dc"
     },
     "rationale": "The original obligation and its recorded result both concern chord square binary coboundary criterion.",
-    "reviewed_statement_sha256": "7790ee45928f6cc4db73f1c0ab77f4da15de300a31fb0ee24ac54047c1290255",
+    "reviewed_statement_sha256": "59ad8802b6a96e255c1acf4982c91a771cc391f17ccd3f8469e910061af88375",
     "slug": "chord-square-binary-coboundary-criterion",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

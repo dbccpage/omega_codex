@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Number theory",
       "review_slug": "mixed-witness-gives-nonzero-log-prime-form",
       "role": "primary",
-      "statement_sha256": "4296645ac9933245327d54a8f3b8e3251972f9b3b257889084759686c5147a40",
+      "statement_sha256": "96999400dc559e48f4b524fc2e75144a296f6c90eaa61d4f27823c5525dd63fe",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Communication, information",
       "review_slug": "mixed-witness-gives-nonzero-log-prime-form",
       "role": "secondary",
-      "statement_sha256": "4296645ac9933245327d54a8f3b8e3251972f9b3b257889084759686c5147a40",
+      "statement_sha256": "96999400dc559e48f4b524fc2e75144a296f6c90eaa61d4f27823c5525dd63fe",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "004a76fe10ea4551338b6dbb9f6c0f1136d3872e38b59a4a55b49dc7d23f9962"
     },
     "rationale": "The recovered request is the nonvanishing consequence of a supplied mixed-system witness. The stronger source conclusion has separate bridge terms.",
-    "reviewed_statement_sha256": "4296645ac9933245327d54a8f3b8e3251972f9b3b257889084759686c5147a40",
+    "reviewed_statement_sha256": "96999400dc559e48f4b524fc2e75144a296f6c90eaa61d4f27823c5525dd63fe",
     "slug": "mixed-witness-gives-nonzero-log-prime-form",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

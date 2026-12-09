@@ -3,11 +3,11 @@
     {
       "content_sha256": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
       "kind": "local_disk",
-      "path": "fm/lean/Math/Computability/NormalFormsCore.lean",
+      "path": "fm/lean/nf/NormalFormsCore.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Statistics",
       "review_slug": "quantile-deletion-repair-under-count-and-error-terms",
       "role": "primary",
-      "statement_sha256": "e0f4c4c6ec2ee6635341866ec170012d503b51a68157baf594959f0c7bd6f091",
+      "statement_sha256": "f2be5d493a60c31e0820207b1a9600c137983086afa407aff3f02f847c571114",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "quantile-deletion-repair-under-count-and-error-terms",
       "role": "secondary",
-      "statement_sha256": "e0f4c4c6ec2ee6635341866ec170012d503b51a68157baf594959f0c7bd6f091",
+      "statement_sha256": "f2be5d493a60c31e0820207b1a9600c137983086afa407aff3f02f847c571114",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "c3bee817ddb86b8d22e8e4fd06f7eba757e471379f8b3bf223e7cf6a5a09942a"
     },
     "rationale": "The router sends deletion to repair for a present nonempty sketch whose error meets the tolerance. The other named cases recompute.",
-    "reviewed_statement_sha256": "e0f4c4c6ec2ee6635341866ec170012d503b51a68157baf594959f0c7bd6f091",
+    "reviewed_statement_sha256": "f2be5d493a60c31e0820207b1a9600c137983086afa407aff3f02f847c571114",
     "slug": "quantile-deletion-repair-under-count-and-error-terms",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

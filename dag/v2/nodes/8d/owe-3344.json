@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "7e236c1733356c34f65aafd79a47bf78f4a2a4c9eb1b13fb67266063764f8d79",
+      "content_sha256": "22fcce9a754950721bc56674fef83ff3910b73d73f8919c6bd576f6e28500d60",
       "kind": "local_disk",
-      "path": "fm/lean/CoupledRelationalProjectors.lean",
+      "path": "fm/lean/Math/Tfqm/CoupledRelationalProjectors.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16438. Recovered claim (medium value): Stage 7: D3^3 binomial projectors ranks (1,6,12,8); on W0^(x)3 the S3 factor-permutation sectors have ranks (4,4,0) so Lambda^3(W0)=0; Levi-Civita line has rank 1, lies in Pi^(1,2), R^3-parity +1, T01^3-parity -1 Read in fm/lean/CoupledRelationalProjectors.lean (sha256 7e236c173335), lines 360-520. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "b09e4c93863dea5c08ce4b6e2b55e20fa09023175d3d3c0d1879c12071743458",
@@ -44,7 +44,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "twenty-seven-point-tensor-sector-ranks",
       "role": "primary",
-      "statement_sha256": "9ad764960fd86c7a5657ae76db5715d77c321c81653484d888b3d01d722c52e1",
+      "statement_sha256": "b09e4c93863dea5c08ce4b6e2b55e20fa09023175d3d3c0d1879c12071743458",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Group theory and generalizations",
       "review_slug": "twenty-seven-point-tensor-sector-ranks",
       "role": "secondary",
-      "statement_sha256": "9ad764960fd86c7a5657ae76db5715d77c321c81653484d888b3d01d722c52e1",
+      "statement_sha256": "b09e4c93863dea5c08ce4b6e2b55e20fa09023175d3d3c0d1879c12071743458",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "f6a830e441dfcc10bc635cd9bf5f718441b264c553cb3f396c7df81fdaf4ae90"
     },
     "rationale": "The original obligation and its recorded result both concern twenty seven point tensor sector ranks.",
-    "reviewed_statement_sha256": "9ad764960fd86c7a5657ae76db5715d77c321c81653484d888b3d01d722c52e1",
+    "reviewed_statement_sha256": "b09e4c93863dea5c08ce4b6e2b55e20fa09023175d3d3c0d1879c12071743458",
     "slug": "twenty-seven-point-tensor-sector-ranks",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

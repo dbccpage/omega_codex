@@ -30,7 +30,7 @@
       "target": "test:test_paired_cycle_repair"
     },
     {
-      "content_sha256": "2e47c0b75e65a57e1cea0bc041508bbf643b971d9a2f7d234c6a1180ab138a33",
+      "content_sha256": "2722a1fb6fd961ffe7f5e7f59a248e2f124ccee9fc5d874ed008fa743f87c401",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/paired_cycle_repair/README.md",
       "role": "document_reference"
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Build a directed cycle from the ordered edge pairs of two supplied weighted cycles, using product claims and the product of their lightest prices. Its signed circulation and exact minimum repair cost are the respective products. For a supplied matching, the shared-root minimum over all integer potentials is the sum of the matched products of minima. Self-matching gives the DER-9203 quadratic capacity. The self-matched minima of two stages' sum and difference differ by four times the real dot product of the scaled signed circulations. The two matchings in the fixture yield minima 4 and 0. The product operation and matching are inputs, and the complex lift stays open.",
   "statement_sha256": "dbf6c039e3755fc14961f71f3c226e658fdbbc2a74ed8fa0480088d6dd9ce4fb",

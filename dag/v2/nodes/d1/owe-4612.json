@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Algebraic topology",
       "review_slug": "second-gauge-fixed-potential-bound",
       "role": "primary",
-      "statement_sha256": "57815154347fcd5dd4110671676dd37452eafea67bf8fb5f9e8944206b032586",
+      "statement_sha256": "2ca83c297aabbb59ad19b5f4d6594032b1ad171b4cc518c31de13a9624d0ae37",
       "system": "MSC2020"
     },
     {
@@ -53,14 +53,14 @@
       "label": "Graph theory",
       "review_slug": "second-gauge-fixed-potential-bound",
       "role": "secondary",
-      "statement_sha256": "57815154347fcd5dd4110671676dd37452eafea67bf8fb5f9e8944206b032586",
+      "statement_sha256": "2ca83c297aabbb59ad19b5f4d6594032b1ad171b4cc518c31de13a9624d0ae37",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "matching_source": "DER-24612",
     "rationale": "Inherited subject classification from discharged source DER-24612.",
-    "reviewed_statement_sha256": "57815154347fcd5dd4110671676dd37452eafea67bf8fb5f9e8944206b032586",
+    "reviewed_statement_sha256": "2ca83c297aabbb59ad19b5f4d6594032b1ad171b4cc518c31de13a9624d0ae37",
     "slug": "second-gauge-fixed-potential-bound",
     "status": "CURRENT",
     "topic_review": "identical-claim-text"

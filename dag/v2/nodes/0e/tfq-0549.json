@@ -50,7 +50,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -82,21 +82,20 @@
       "target": "bin:check_dossier_homology"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f270da2049606a1d0ed650a0bc1e117c0c4ec668f1b16ba48983cda87fcd1234",
+      "content_sha256": "b2a08a38776b7b659f11bb3dc951f25bb581cfe5a46aa9f84b760e9359ec502a",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0549_wdp_degree_k_torsion_balance.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a5d7e8f5455024dfcd85951dfd79c1429259234b69c6c3a89b9fbacd9191cce2",
       "kind": "local_disk",
-      "path": "code/rust/wdp/cochains.rs",
+      "path": "code/rust/src/wdp/cochains.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -141,7 +140,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Higher-degree difference operators enforce combinatorial conservation laws and expose non-orientable topological torsion obstructions. Degree-2 nilpotence holds algebraically and $\\mathbb{R}P^2$ exhibits a strict half-integer vs integer repair gap. Correction note (2026-11-10, resolved in fm/lean/Math/WitnessedDifference/WdpBatch2.lean): the docstring of rp2_delta1_double_right_inverse used to read the decided table identity delta^1 * R = 2 * I_10 as H^2(RP^2; Int) = 0 with a right inverse over Int. That reading was false, and the docstring now says what the identity gives: the right inverse (1/2) R over the rationals only, and over Int that twice every integer 2-cochain is a coboundary; H^2(RP^2; Int) = Z/2. On the 10 x 15 table of delta^1 the module states that every column has an even sum (rp2_column_sum_even), that the defined total rp2TotalBoundary h differs from 1 for every integer 1-cochain h (rp2_no_integral_repair_for_single_triangle), and, in rp2_single_triangle_not_integer_coboundary, that the sum over the ten triangles of (delta^1 h)(t) computed from the table equals rp2TotalBoundary h and that no integer 1-cochain h has delta^1 h equal to the single-triangle indicator e_0 on the ten triangles. By column 0 of the decided identity, 2 e_0 is delta^1 of an integer 1-cochain, while e_0 is not. This is the mode Z certificate of the legacy certified challenge c019_h2_obstruction_extension (PFP@8050c66, CHALLENGE.md section 3; case base_z_rp2_obstructed_01): a modulus m >= 2 and an integer chain Z whose boundary is 0 mod m and whose pairing with the target is nonzero mod m; here m = 2 and Z is the sum of the ten triangles. That H^2(RP^2; Int) is exactly Z/2 (that the class of e_0 generates the cokernel of delta^1) is the standard value and is not derived in the module. The statements of the 26 earlier theorems are unchanged; the module has one new theorem (27 in total) and a regenerated receipt.",
   "statement_sha256": "9f486f9d1f2b20951bcc617886dbd253d5b541472e5755a1a22facf214894655",
@@ -153,7 +152,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "real-projective-plane-integer-torsion-and-rational-repair",
       "role": "primary",
-      "statement_sha256": "71f3ac48a463577194eca79a2f30a072c4329a67fe7372d203d0e55f9d608f3c",
+      "statement_sha256": "9f486f9d1f2b20951bcc617886dbd253d5b541472e5755a1a22facf214894655",
       "system": "MSC2020"
     },
     {
@@ -162,7 +161,7 @@
       "label": "Algebraic topology",
       "review_slug": "real-projective-plane-integer-torsion-and-rational-repair",
       "role": "secondary",
-      "statement_sha256": "71f3ac48a463577194eca79a2f30a072c4329a67fe7372d203d0e55f9d608f3c",
+      "statement_sha256": "9f486f9d1f2b20951bcc617886dbd253d5b541472e5755a1a22facf214894655",
       "system": "MSC2020"
     },
     {
@@ -171,13 +170,13 @@
       "label": "Elementary number theory",
       "review_slug": "real-projective-plane-integer-torsion-and-rational-repair",
       "role": "secondary",
-      "statement_sha256": "71f3ac48a463577194eca79a2f30a072c4329a67fe7372d203d0e55f9d608f3c",
+      "statement_sha256": "9f486f9d1f2b20951bcc617886dbd253d5b541472e5755a1a22facf214894655",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The finite projective-plane table satisfies the twice-identity equation. It gives a rational half-integral repair and an integral even-sum obstruction.",
-    "reviewed_statement_sha256": "71f3ac48a463577194eca79a2f30a072c4329a67fe7372d203d0e55f9d608f3c",
+    "reviewed_statement_sha256": "9f486f9d1f2b20951bcc617886dbd253d5b541472e5755a1a22facf214894655",
     "slug": "real-projective-plane-integer-torsion-and-rational-repair",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

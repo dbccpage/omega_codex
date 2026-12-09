@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/GradeTwo/FiniteEvidence.lean",
+      "file": "fm/lean/Derivations/Reasoning/GradeTwo/FiniteEvidence.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeTwo.FiniteEvidence",
       "receipt_path": "dag/derivations/integration/grade_two_agent_5/FiniteEvidence.replay-2026-11-24.json",
@@ -24,19 +24,19 @@
       "target": "test:grade_two_agent_5"
     },
     {
-      "content_sha256": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218",
+      "content_sha256": "510164bdd80d8ba36102e683d00df9fa4dae84def51bba0fa0b9a915bba5bc2d",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_two_agent_5/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "0dfd8ff05e7469a560c90eb38a02d21a89dbc3d82a4a57c2878c01e1c0d978c3",
+      "content_sha256": "b9211f651b4e1fc851da11be96e8f3bec0b88fecb1f1610dedc6eba7ea779b8f",
       "kind": "local_disk",
       "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "99efd95a50f917f3b76d00becfe9dd6baa1b13e0257390ea86071a1056213cc2",
+      "content_sha256": "0d72bc04f101fee2127584de668c95bb2edcba746a193e91303c212ab4909722",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_two_agent_5/finite_inputs.json",
       "role": "document_reference"
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For reading R on 19 sealed genesis states, each state has minimum RequireSame response size one among its separated-pair probes. For each of μ1 and μ2 the histogram of first cost coordinates is 43 ones and 8 twos.",
   "statement_sha256": "a3ea5a1316b455ef2eeeaec98b07d3fb2e2527a1b9b02541380b9daf0b204e51",

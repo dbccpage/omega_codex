@@ -29,7 +29,7 @@
       "target": "test:test_cycle_repair_overlap"
     },
     {
-      "content_sha256": "640dfa9638ed24d3760c9b6bbb369833f70bfe97cda57f4672e6303e6375eaa6",
+      "content_sha256": "ba9dfdee0e7cd759f57d4f854355139939c199cb775454590399414b0a893915",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/cycle_repair_overlap/README.md",
       "role": "document_reference"
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For supplied finite cycle charts with one common root, strict lightest edge prices determine the local minimizing vertex values relative to that root. A common integer potential attains every separate minimum exactly when the values agree on all identified vertices. The Boolean overlap test decides agreement and table lookup constructs a joint attainer. The construction on agreement also works when prices tie. With strict prices, disagreement forces the joint weighted absolute residual cost above the sum of the separate minima by at least one. Chart and price selection remain supplied (OWE-09); phase and the inner-product bridge remain open.",
   "statement_sha256": "e6913258c12495019cc3c0c5a6c983bb056abd4d5dddb1f46df5f29db4a55784",

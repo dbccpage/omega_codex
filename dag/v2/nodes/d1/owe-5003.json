@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "eb4246f8693b9b4aa2a8559431e6641137437b4284dc3bde7a0cd41b988fa6ca",
+      "content_sha256": "5f6641d9bc204bd19945ae2d8adfef3ad8def9a0c28394e29d7ca0c3ef6d98c2",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/open_seed_remainder.md",
       "role": "document_reference"

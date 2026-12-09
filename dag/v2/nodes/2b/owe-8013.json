@@ -1,15 +1,15 @@
 {
   "artifacts": [
     {
-      "content_sha256": "ead8cd2eb43c4a7e667849cbaf2159599e0651d7ac37951c52d494c4a016c8ab",
+      "content_sha256": "c5bc0a6a3d0a734b5b08fb247b35bb93181137092ace46a2d1a7048be70fdf4c",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10521_papers004to008.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Axiom dumps, verification JSON, native pins, and the full coarse-rule search are host observations. An empty search row is not a checked absence. The checked collisions are DER-10522. The fibre criterion stays at DER-117. The Fin 3 kernel join stays at DER-158. The observation-factor enumeration is not a theorem of CognitiveWarfare.Papers004to008.",
   "statement_sha256": "c9a366ac99c53aa6f9e0250ccbe1acd9f66df22d2c6670ec7f49739bac437065",

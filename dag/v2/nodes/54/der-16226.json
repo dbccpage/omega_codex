@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Computation/KleeneDeciders.lean",
+      "file": "fm/lean/Math/Computation/KleeneDeciders.lean",
       "kind": "lean_decl",
       "module": "Computation.KleeneDeciders",
       "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/KleeneDeciders.json",
@@ -29,12 +29,12 @@
       ]
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "d5dee65df508faa8b469418816ba22bf0136af4b4e2d1d4d78e9361fa28271cb",
@@ -43,19 +43,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
+      "content_sha256": "8649a52a936a213aa828ed929301ab81122f9caad0d89010bc3a6dce484bd727",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "0a842937feb4a624b6b566629d6b9f8d1d613d2bfb7d284c7fa22a9f8749ed76",
+      "content_sha256": "13d7fc6186475fafd976fd9bb117c5cdce148a0b537772571499a2755fbe93cc",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16226_kleene_deciders.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "1b63238321e57ce163b7e47f76b0540ac6bc0fb3e9148907ccae21cd5565b420",
+      "content_sha256": "1da62f97ed80f8b8eb4e67dd542b3323fa6537f00a89950e69f41962b4b9c1d0",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/atlas_summaries/der_16226_kleene_deciders.md",
       "role": "document_reference"
@@ -83,7 +83,7 @@
     "N21",
     "N16"
   ],
-  "revision": 5,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "A finite evaluation derivation defines the ordinary partial-recursive instruction semantics. The true inputs of every total Boolean decider form the halting domain of a program, negation and computable precomposition preserve the class, and no member decides self-halting. The Rust census checks that for a and b from 0 through 8 the shell max*max <= pair < (max+1)*(max+1) holds and the 81 pair values are pairwise distinct, that the 56 codes formed by the 4 atoms, by pair and comp and prec of two atoms, and by search of one atom have pairwise distinct encode values, that a code of depth 2 is not a row, that for x from 0 through 8 zero returns 0 and succ returns x+1 with no other value at most 8 returned, that left returns a and right returns b on pair a b, that pair of zero and succ returns pair 0 (x+1) and comp of succ after succ returns x+2, that flip at 0 returns 1 and at 1 returns 0 and not the other value, that comp of flip after zero returns 1 on x from 0 through 8, that comp of flip after comp of succ after zero returns 0 on x from 0 through 4, that right of pair 0 n returns n for n from 0 through 8, and that search of right at pair 0 0 returns 0 while input 1 has no output k <= 8, which is one diverging row inside the bound and does not decide self-halting.",
   "statement_sha256": "fbd18de20dc93d43148ca25e3b72d9d1deb9cb206a194ec7da66d9f6266380f3",

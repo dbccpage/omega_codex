@@ -42,7 +42,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "8204e7216bd7fcfbaafa92d6099b5609e5594d7b508a839560b16d04695e3a3d",
+      "content_sha256": "77ba76340aa39035ee2cc4f9e6320c542ab5e2268a4aacf9fe05b70aec9e7b34",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_709_tagged_carrier.md",
       "role": "document_reference"
@@ -74,7 +74,7 @@
     "N28",
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/ProofChecks/TaggedCarrier.lean (section 1 of dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-wave1-sol-adversary.answer.md; a finite distinction, not an operational specification). A carrier tagged by k : Bool is the pair (k, b). section_law says read k (sect k b) = b. onePerBit_read says each tag has one point for each bit. scopes_agree says the frame numeral is 7 on both tags. carriers_distinct says the two points with the same bit differ. iso is sect true composed with read false. iso_is_sb_ra records that composition. iso_preserves says the map keeps the bit. unique_readout_map says every other map that keeps the bit agrees with iso on every point. Admissions: S0_lean_core_host. Not claimed: any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3980.",
   "statement_sha256": "c5a88fdeb927fc48a21276bb4ebbce3097a77d7d2743846fc22f081084c9b51f",
@@ -86,7 +86,7 @@
       "label": "Set theory",
       "review_slug": "distinct-tagged-carriers-and-unique-readout-map",
       "role": "primary",
-      "statement_sha256": "03b68eda2864f823add6acf9fa2af9c119d4298b4305f90020959dfd3c1c3227",
+      "statement_sha256": "c5a88fdeb927fc48a21276bb4ebbce3097a77d7d2743846fc22f081084c9b51f",
       "system": "MSC2020"
     },
     {
@@ -95,13 +95,13 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "distinct-tagged-carriers-and-unique-readout-map",
       "role": "secondary",
-      "statement_sha256": "03b68eda2864f823add6acf9fa2af9c119d4298b4305f90020959dfd3c1c3227",
+      "statement_sha256": "c5a88fdeb927fc48a21276bb4ebbce3097a77d7d2743846fc22f081084c9b51f",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Two different tagged carriers share a frame and each contains one point per bit. A section followed after the first readout gives the unique readout-preserving map.",
-    "reviewed_statement_sha256": "03b68eda2864f823add6acf9fa2af9c119d4298b4305f90020959dfd3c1c3227",
+    "reviewed_statement_sha256": "c5a88fdeb927fc48a21276bb4ebbce3097a77d7d2743846fc22f081084c9b51f",
     "slug": "distinct-tagged-carriers-and-unique-readout-map",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

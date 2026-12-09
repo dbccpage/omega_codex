@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/Source/DeficiencyRecoveryNotes.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/Source/DeficiencyRecoveryNotes.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.DeficiencyRecoveryNotes",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/deficiency_recovery_notes_verification.json",
@@ -54,7 +54,7 @@
       ]
     },
     {
-      "bound_sha256": "8558b5fa45157058bb0ce13077eb4aef16d5533905c96db32e90741e0d7b6e08",
+      "bound_sha256": "b9e79ae36c3ffa9cf09bba321534e777213ed365f8f0569518b1b0a7ec0d9b9d",
       "crate": "inquiry-boundary",
       "file": "code/rust/cognitive_warfare/tests/m21_deficiency_recovery_notes.rs",
       "kind": "rust_check",
@@ -110,7 +110,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "84dd8bf954502302fbc8774c6500c78c2e4ccd635ea4d12b8df68b8078c572b9",
+      "content_sha256": "6f2d10413e6d62ce84ff7362d4454d98b4da2ad315b1abcd9e82a3d8cab9023e",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10572_deficiency_recovery_notes.md",
       "role": "document_reference"
@@ -122,15 +122,15 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "content_sha256": "a40f2b3d066b843f62ba0f42eeb1da367557dce9daf78717a080f7032ea1c056",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -152,7 +152,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "code/rust/src/cognitive_warfare/tests/m21_deficiency_recovery_notes.rs reads all 35 copied M21 README files under dag/derivations/cw_migration/source/ and checks byte lengths, SHA-256 digests, nonempty headings, exact link multisets (34 references to BoundedLoss.lean ported at DER-10576, 1 reference to WeightedProfileDefect.lean absent from the port directory and owed at OWE-8032, 36 Rust source link occurrences across 8 files because prior_weighted_deficiency links both deficiency_lp.rs and deficiency_lp/decision.rs, and 35 test links across 11 files), port file presence/absence, and byte-corruption, truncation, and link-tampering controls. CognitiveWarfare.Source.DeficiencyRecoveryNotes checks the manifest partition, note-reading separation, balanced mass, sharp bounded-loss transfer, primal and dual slacks, scaled weak duality and zero-gap optimality, supplied-kernel composition, and weighted indicator positivity across 39 theorems. The 99 historical test cases recorded on 2026-11-17 exercised the modules without reading the notes. BoundedLoss stays at DER-10576 and WeightedProfileDefect stays at OWE-8032.",
   "statement_sha256": "15f04fc31335a902792ba063c25ee5d74adf68302e40c174606ecf629b76c2fa",

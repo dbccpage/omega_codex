@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): Boolean block projections, N=2,3, of 8 elementary CA: a coarse rule exists iff P(F(x)) is constant on coarse fibers; e.g. 146->128,254 at N=3; collision certificates for 30,110,90 under block-OR. Legacy source: papers/006_uncertainty_abstraction_and_observer_limits/coarse_grain_check.py. Listed in the legacy claim map legacy_2026-11-10/CW-03.map.json as CW-03/coarse-grain-ca-census; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "3a18daffe8797e806ff6356b8ba618ab0c882061bda9244f84a39e9418787f71",

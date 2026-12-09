@@ -56,12 +56,12 @@
       "target": "test:test_wdp_earlier_layers_suites"
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "27dfa1f0c4c8d81c3afcbab2aa79eec9d112d53b88a1c2bf86722da7983e1143",
@@ -70,13 +70,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
+      "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -116,7 +116,7 @@
     "N16",
     "OQ-03"
   ],
-  "revision": 5,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/RetentionChoices.lean, establishes Cartesian independence of retention packet fields (every_packet_reassembles, independently_combined_projections), all-word forward compatibility as the greatest forward-compatible relation (word_compatible_is_forward_compatible, greatest_forward_relation, word_compatible_reflexive, word_compatible_symmetric, comparison_transitive_implies_word_compatible_transitive), the exact transitivity criterion for equivalence quotient formation (word_compatible_equivalence_iff_transitive), necessary and sufficient constant-on-classes condition for raw readout descent (raw_readout_descends_iff), fixed-point-free output symmetry refutation of invariant readouts (fixed_point_free_output_symmetry_refutes_readout), forward approximation stabilization (word_compatible_below_every_approximation, approximation_respects_reports, stabilized_approximation_iff_word_compatible), and the 3-report nontransitive tolerance countermodel under identity updates (run_identity, identity_updates_word_compatible_iff, declared_tolerance_reflexive_symmetric, static_tolerance_nontransitive_countermodel).",
   "statement_sha256": "149a60c16a0e51dbf6b60585396f8ed9871fb78ebc6166f28b4855e6fd343506",
@@ -128,7 +128,7 @@
       "label": "Formal languages and automata",
       "review_slug": "word-compatible-retention-and-readout-descent",
       "role": "primary",
-      "statement_sha256": "a8cd8afbb3449cb9c006b74caa5e8d93fbe054e92cc486997b6936a062469f3d",
+      "statement_sha256": "149a60c16a0e51dbf6b60585396f8ed9871fb78ebc6166f28b4855e6fd343506",
       "system": "MSC2020"
     },
     {
@@ -137,7 +137,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "word-compatible-retention-and-readout-descent",
       "role": "secondary",
-      "statement_sha256": "a8cd8afbb3449cb9c006b74caa5e8d93fbe054e92cc486997b6936a062469f3d",
+      "statement_sha256": "149a60c16a0e51dbf6b60585396f8ed9871fb78ebc6166f28b4855e6fd343506",
       "system": "MSC2020"
     },
     {
@@ -146,13 +146,13 @@
       "label": "Order, lattices, ordered algebraic structures",
       "review_slug": "word-compatible-retention-and-readout-descent",
       "role": "secondary",
-      "statement_sha256": "a8cd8afbb3449cb9c006b74caa5e8d93fbe054e92cc486997b6936a062469f3d",
+      "statement_sha256": "149a60c16a0e51dbf6b60585396f8ed9871fb78ebc6166f28b4855e6fd343506",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The greatest forward-compatible relation is given by all-word comparison. Its transitivity controls equivalence quotient formation and constancy controls readout descent. A supplied nontransitive tolerance witnesses a failure.",
-    "reviewed_statement_sha256": "a8cd8afbb3449cb9c006b74caa5e8d93fbe054e92cc486997b6936a062469f3d",
+    "reviewed_statement_sha256": "149a60c16a0e51dbf6b60585396f8ed9871fb78ebc6166f28b4855e6fd343506",
     "slug": "word-compatible-retention-and-readout-descent",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -48,7 +48,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "9a2d336b2a7ffb71753aa6ab726a00da794f58cb6261bcea0c006a3442a97d4b",
+      "bound_sha256": "3426ea17302214746161172b6039dd89c154c0fb313ad3bc939a9b3365e5c035",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_involution_cancellation_mutations.rs",
       "kind": "rust_check",
@@ -56,12 +56,12 @@
       "target": "test:test_involution_cancellation_mutations"
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "fbbe4c93666854f2d7f71b8cbc26a675035a0a278d5588e15567bc599f966f56",
@@ -70,13 +70,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "3b01b7f71294dc9fdd1255fa3b0e9be23a928ffef0b2936899d2692d5dc5dd62",
+      "content_sha256": "0914898f4d78c7cbd85ee9d58e38c11a3a0705b5fe40489285c4e1eb1e639ee8",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_156_involution_cancellation_survivors.md",
       "role": "document_reference"
@@ -108,7 +108,7 @@
     "N28",
     "OQ-02"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/InvolutionCancellation.lean (core-only reconstruction of PFP@8050c66:papers/pfp/002_pfp_signed_presentations_and_search_frontier/paper.md Sec 5, papers/pfp/001_pfp_discrete_cochain_retraction_and_toy_involutions/lean4/InvolutionLaws.lean pair_cancellation and code/certificate_gate.py verify_sign_free, and the 011 demo_2 meron_witness.py verify_meron_witness and aggregate_recreations.py debate fixture; layer formal distinction, no physical or search reading): with a Bool sign read as +1/-1 and Int weights, a sign-reversing map has no fixed point (sign_reversing_not_fixed); for an arbitrary duplicate-free list closed under an involution that reverses sign and preserves weight, the signed sum is zero, by double counting (signed_sum_zero); for a list P ++ S with those laws on P and every survivor contributing >= 0, the total equals the survivor sum and is >= 0 (signed_sum_survivors); a decided Boolean gate that checks duplicate-freeness and the four laws implies a zero sum with no further hypothesis (pairing_gate_sound), while the laws-only check accepts a list with a duplicate and sum 1 (gate_needs_nodup_check). Fixtures: p = +1, n = -1, s = +2 with the swap of p and n is accepted with survivor s and total 2 (pns_verified, pns_survivors), the identity pairing is refused (pns_identity_refused); the +2,-1,-1 contributions total 0 while none of the 27 self-maps of three elements is involutive, sign-reversing and weight-preserving (two_minus_one_minus_one_sum, two_minus_one_minus_one_no_pairing), and no subset with the four laws on it and nonnegative contributions off it exists for any self-map (two_minus_one_minus_one_no_partial_certificate). Negative fixtures, each stating all other hypotheses: not closed (needs_closed), not weight-preserving (needs_weight), not sign-reversing (needs_sign_reversal), duplicate in the list (needs_nodup), not involutive (needs_involutive), negative survivor (survivors_need_nonneg). Differences from the source: fixed-point-freeness is derived from sign reversal, not a hypothesis; the whole sum replaces the single pair; weights are Int, not Nat; survivor disjointness is not needed for the sum identity; the gate is a decided Boolean check that also decides duplicate-freeness; the legacy negative_coverage check is not a separate Boolean (it corresponds to the survivor hypothesis). No minimum is claimed. Admissions: Lean core host, arbitrary duplicate-free list carrier with DecidableEq, sign set by construction, pairing map supplied, Int scaling of rational data. OPEN/OWED: finding the involution, rational weights beyond Int scaling, any search or physical reading.",
   "statement_sha256": "14f43d2f0920fbb97e2dfc3b1f74be883654b136dac5971c017121b829acbf6b",
@@ -120,7 +120,7 @@
       "label": "Enumerative combinatorics",
       "review_slug": "signed-sum-cancellation-under-a-weight-preserving-involution",
       "role": "primary",
-      "statement_sha256": "29f1b2dd4e16a4305550b894194a480d1adb5b4feaad1534b3e011d0f69a18a0",
+      "statement_sha256": "14f43d2f0920fbb97e2dfc3b1f74be883654b136dac5971c017121b829acbf6b",
       "system": "MSC2020"
     },
     {
@@ -129,7 +129,7 @@
       "label": "Group theory and generalizations",
       "review_slug": "signed-sum-cancellation-under-a-weight-preserving-involution",
       "role": "secondary",
-      "statement_sha256": "29f1b2dd4e16a4305550b894194a480d1adb5b4feaad1534b3e011d0f69a18a0",
+      "statement_sha256": "14f43d2f0920fbb97e2dfc3b1f74be883654b136dac5971c017121b829acbf6b",
       "system": "MSC2020"
     },
     {
@@ -138,13 +138,13 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "signed-sum-cancellation-under-a-weight-preserving-involution",
       "role": "secondary",
-      "statement_sha256": "29f1b2dd4e16a4305550b894194a480d1adb5b4feaad1534b3e011d0f69a18a0",
+      "statement_sha256": "14f43d2f0920fbb97e2dfc3b1f74be883654b136dac5971c017121b829acbf6b",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "A sign-reversing involution pairs the declared finite list. The survivor decomposition and its finite gates retain their stated hypotheses.",
-    "reviewed_statement_sha256": "29f1b2dd4e16a4305550b894194a480d1adb5b4feaad1534b3e011d0f69a18a0",
+    "reviewed_statement_sha256": "14f43d2f0920fbb97e2dfc3b1f74be883654b136dac5971c017121b829acbf6b",
     "slug": "signed-sum-cancellation-under-a-weight-preserving-involution",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

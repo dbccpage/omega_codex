@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/ReceiptAdmission.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/ReceiptAdmission.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ReceiptAdmission",
       "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_admission_verification.replay-2026-11-24.json",
@@ -33,7 +33,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "02616f8484e5e1a3158c90ab7deefb49c54ef5232f0e93a14fc600bf8db888df",
+      "content_sha256": "e981ef69280ec94343adde42ab1c16cd3e953669474a01a958ddc075f1cf2f4e",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/owe_05/der_9149_receipt_admission.md",
       "role": "document_reference"
@@ -66,7 +66,7 @@
     "N00",
     "N03"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For a supplied frame, carrier, and Boolean report, exact receipt and matching supplied scopes with exactly one occupant in each report fiber yield a unique unordered occurrence. Complementing the report preserves licensing. Rust compares 744 indexed cases with Lean and a direct fiber count, including exactly four licenses. Framing, arrival, the report and its trusted binding to the presentation are inputs. OWE-05 remains open.",
   "statement_sha256": "178e7ef2debcafebf690caa40567a3e3e5859b03089a058516eddeef8eeb5543",

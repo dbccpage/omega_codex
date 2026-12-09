@@ -49,7 +49,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -63,25 +63,30 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "49745556e903f153713a62b55c6fcbcdc773f74956c8f3fad01aca0f07c38703",
+      "content_sha256": "e1a2bab914ca6b1cbc30a604a14ac037d4b86fe9747d6e017ae57b1082206e61",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0571_wdp_out_1_sharp_observer_completion.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "15aba8624a7c5fd037f577ff074e5c093df00806f3ed33e3efd46cdd1f009a37",
       "kind": "local_disk",
-      "path": "code/rust/wdp/observer_completion.rs",
+      "path": "code/rust/src/wdp/observer_completion.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
   "bucket": "DERIVED",
+  "claim_alignment": {
+    "note": "The current statement records the supplied dimension hypotheses, three lower bounds, the gap identity, and the intersection formula conditional on attainment. The historical sum-space formula stays in the discrepancy record.",
+    "reviewed": "2026-12-04",
+    "reviewed_statement_sha256": "bce52738a08fa751f6151e730b31d937e67416962a2cdadaf77efbf80c15be8d",
+    "status": "MATCHED"
+  },
   "claim_role": "bound",
   "code": "PGW-WDP-OUT-1-SHARP-OBSERVER-COMPLETION",
   "defines_terms": [],
@@ -119,7 +124,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/WdpBatch2.lean, observer completion is stated over a supplied package of natural-number dimensions (CompletionDimensionPackage: dimK, dimKB, dimRK, dimRKB, dimKL, dimRKL and row count m, with inclusion hypotheses and the rank bounds dimRK - dimRKL <= m and dimK - dimKL <= m); no subspace is constructed. Under those hypotheses: raw soundness dimRKL = 0 gives dimRK <= m (raw_completion_lower_bound); quotient soundness dimKL <= dimKB gives dimK - dimKB <= m (quotient_completion_lower_bound); dimKL + dimRKB <= dimKB gives the joint lower bound dimK - dimKB + dimRKB <= m (sharp_joint_completion_lower_bound); and sharp_joint_gap_identity computes the gap between the separate and joint bounds. For an observer O_0 on R cap B_1, sharp_observer_completion_formula_gen_wdp_70 takes dimRB1K <= dimRB1, the rank bound dimRB1 - dimRB1K <= m and the attainment hypothesis m = dimRB1 - dimRB1K, and returns m = dim(R cap B_1) - dim((R cap B_1) cap ker O_0); it assumes attainment and does not establish that an optimal completion exists. The earlier formula dim(R + B_1) - dim((R cap B_1) cap ker O_0) is unsupported (discrepancy_record).",
   "statement_sha256": "6ab16d6045dbeb694afa931d317633f90ec23fe0ee0f62768da548ddbdd0f009",
@@ -131,7 +136,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "conditional-observer-row-count",
       "role": "primary",
-      "statement_sha256": "bce52738a08fa751f6151e730b31d937e67416962a2cdadaf77efbf80c15be8d",
+      "statement_sha256": "6ab16d6045dbeb694afa931d317633f90ec23fe0ee0f62768da548ddbdd0f009",
       "system": "MSC2020"
     },
     {
@@ -140,7 +145,7 @@
       "label": "Combinatorial optimization",
       "review_slug": "conditional-observer-row-count",
       "role": "secondary",
-      "statement_sha256": "bce52738a08fa751f6151e730b31d937e67416962a2cdadaf77efbf80c15be8d",
+      "statement_sha256": "6ab16d6045dbeb694afa931d317633f90ec23fe0ee0f62768da548ddbdd0f009",
       "system": "MSC2020"
     }
   ],
@@ -151,16 +156,10 @@
       "statement_sha256": "5a3fe47c92ee4e6d5e437cf422c3b8a5188439d0fad014e9f2461ad292831020"
     },
     "rationale": "The named results manipulate supplied dimensions and rank inequalities for raw, quotient and joint completion. The sharp formula assumes an attaining row count and supplies no construction attaining it.",
-    "reviewed_statement_sha256": "bce52738a08fa751f6151e730b31d937e67416962a2cdadaf77efbf80c15be8d",
+    "reviewed_statement_sha256": "6ab16d6045dbeb694afa931d317633f90ec23fe0ee0f62768da548ddbdd0f009",
     "slug": "conditional-observer-row-count",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"
   },
-  "title": "Wdp Out 1 Sharp Observer Completion",
-  "claim_alignment": {
-    "status": "MATCHED",
-    "reviewed": "2026-12-04",
-    "note": "The current statement records the supplied dimension hypotheses, three lower bounds, the gap identity, and the intersection formula conditional on attainment. The historical sum-space formula stays in the discrepancy record.",
-    "reviewed_statement_sha256": "bce52738a08fa751f6151e730b31d937e67416962a2cdadaf77efbf80c15be8d"
-  }
+  "title": "Wdp Out 1 Sharp Observer Completion"
 }

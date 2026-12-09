@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-36042. Recovered claim (low value): Original R2 carrier is the open chain 0-1,1-2,2-3; the later ring fixture adds 0-3, a different task (for fermions the closing bond carries a boundary sign), so it cannot discharge R2. Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/original_recovery_v1/README.md. Listed in the legacy claim map legacy_2026-11-10/PFP-19.map.json as PFP-19/r2-open-chain-vs-ring; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "6544f5124646bd5a407bc8673a9507b522cb144d4c7699c141750c8f7ab90021",

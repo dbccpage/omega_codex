@@ -15,9 +15,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a9100ef53189f3d9a68cfceab33c584d09de4dde73e8484b783f9f9f975fa3c4",
+      "content_sha256": "bdcf64756e3041020be9a58f3e1895f0429a2330a1b63ab73960946fa6751110",
       "kind": "local_disk",
-      "path": "atlas/papers/005_local_green_global_red_lggr/README.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/README.md",
       "role": "document_reference"
     }
   ],
@@ -43,7 +43,7 @@
     "LGGR",
     "LGGR-L"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4 declarations across LggrVII, LggrVIII, WorldLGGRWitness, and PrimitiveDifference compile without sorry in lean4/LGGR under propext and Quot.sound alone, with finite execution kernels verified by 94 tests in code/rust/lggr.",
   "statement_sha256": "0e0b3f56bc4632563742b7a24f9c7dc43a9f8b299df8a64c4cd6acfe6d80679b",

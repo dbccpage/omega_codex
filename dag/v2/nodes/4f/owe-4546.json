@@ -1,7 +1,6 @@
 {
   "artifacts": [
     {
-      "content_sha256": "655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e",
       "kind": "local_disk",
       "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean",
       "role": "document_reference"

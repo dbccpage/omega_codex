@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/WdpBatch11.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/WdpBatch11.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WdpBatch11",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch11_verification.json",
@@ -51,13 +51,13 @@
       "target": "test:test_wdp_layer6_suites"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
+      "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -105,7 +105,7 @@
     "N30",
     "OQ-02"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.WdpBatch11 (12 theorems, zero sorry, zero Classical.choice) covering rungs 6-10 over the WdpBatch10 rung regime: the change indicator of a valid step equals the element-count difference and the admitting count is at most the every count (stepRung_change_eq_elems_diff, admittingCount_le_everyCount, rung6_succession_element_count_and_countermodels); duration under the CHANGING reading with gap countermodels (rung7_duration_under_changing_and_gap_countermodels); size_iso derives equal rungElems from the hypothesis sameComponentCounts (equal data and equal form, instance, rule and requirement list lengths), which it assumes and does not construct from a regime isomorphism, and no_return_class_and_recurrence_is_stutter excludes return to a component-count class (rung8_element_count_across_iso_and_clean_stutter); observational collapse is an equivalence with explicit two-ness stage bounds (collapsedRung_equivalence, rung9_twoness_observational_classes_and_stage_bounds); a form is exhausted iff it distinguishes no admitted pair and a uniform rule exhausts its form (exhausted_iff_not_distinguishes, uniform_rule_exhausts_form, rung10_exhaustion_and_responder_move_witness).",
   "statement_sha256": "cd755f6f6907e89a133d983a0944553009de1f4f12f61ceaa17f3e513b9e0d1a",

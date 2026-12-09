@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3SeedNinthTenth.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3SeedNinthTenth.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3SeedNinthTenth",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_ninth_tenth.json",
@@ -102,7 +102,7 @@
       ]
     },
     {
-      "bound_sha256": "f068e918b64c1e64dc6ec48534d156bdb0c2f598bf54166d5f2d11c53383f054",
+      "bound_sha256": "f463f500b52035a5dbecc520a17fc184a532f4f0602229ec0d13d130532b4de2",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/tests/h3_seed_ninth_tenth_close.rs",
       "kind": "rust_check",
@@ -110,13 +110,13 @@
       "target": "test:h3_seed_ninth_tenth_close"
     },
     {
-      "content_sha256": "ee60b71fba9b31ae87fafed0b59fc494a6b1358019ed33b17fcbfaef0a84fbd0",
+      "content_sha256": "0a92c17022274eee62d233d02f68ed4471cb161b08228f88284cab184ddce7e6",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9311_ninth.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f3d96e53b3a27624620bd30be459f58fb921ed74cdfd25af00072a11be0606ff",
+      "content_sha256": "4ae3ef802d351302dc834bb5d8711b2d2026a0e08b02a7160c1a5f2c6f070f29",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9312_tenth.md",
       "role": "document_reference"
@@ -146,7 +146,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Ninth task: count two-relation renaming orbits at every total, including 7 and 8, with no n <= 3, total <= 6, or r <= 8 cap. Ninth comparison class: lex-least representatives of eight multiplicities under the swap of the two terms, and one-term states, which have a trivial renaming group. Ninth cost measure: this count is not a minimum. It is (C(t + 7, 7) + (C(t / 2 + 3, 3) when t is even, else 0)) / 2. Integer division is not linear: (C(15, 7) + C(7, 3)) / 2 = 3235 and C(15, 7) / 2 = 3217. The count at total 7 is 1716 and at total 8 is 3235. The twenty-fourth L1 4-tuple reversal is a different count (18 at total 2); this count at total 2 is 20. Tenth task: reach the one-term state tagged clearable from empty tagged nothing-left. Tenth comparison class: sequences of PairExcessCost.Step whose outgoing tag is Leftover.holds of that step (reading C-L2). The incoming tag is not an input. Lean module WitnessedDifference.H3SeedNinthTenth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the ninth seed (DER-9311; row partial), the tenth seed (DER-9312; row partial). It does not change any seed row.",
   "statement_sha256": "e62c9cca3bb2332be5d822a65ea71b0da5ea8a103a617e83a8bc8ccf38e0d408",

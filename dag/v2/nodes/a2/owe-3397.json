@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Operads (general)",
       "review_slug": "typed-graft-boundary",
       "role": "primary",
-      "statement_sha256": "5483c9715ad004f4f32544b66becc4d2a4ff7cb69677ca80ed8e68999da7f4b5",
+      "statement_sha256": "df774840a4b5277d390988478cef95addc7a903df5ce0665c52e3e7691cc0f79",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "typed-graft-boundary",
       "role": "secondary",
-      "statement_sha256": "5483c9715ad004f4f32544b66becc4d2a4ff7cb69677ca80ed8e68999da7f4b5",
+      "statement_sha256": "df774840a4b5277d390988478cef95addc7a903df5ce0665c52e3e7691cc0f79",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "5a8a82e28926dfa707457546917439cd50397fae85f1dc56400ec5428849a7f1"
     },
     "rationale": "The condition is preservation of the declared colored-tree typing predicate and external boundary under grafting.",
-    "reviewed_statement_sha256": "5483c9715ad004f4f32544b66becc4d2a4ff7cb69677ca80ed8e68999da7f4b5",
+    "reviewed_statement_sha256": "df774840a4b5277d390988478cef95addc7a903df5ce0665c52e3e7691cc0f79",
     "slug": "typed-graft-boundary",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

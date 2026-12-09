@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CountingCost.lean",
+      "file": "fm/lean/AnomalonCosmos/loose_files/CountingCost.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.CountingCost",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_counting_cost_verification.json",
@@ -43,13 +43,13 @@
       "target": "bin:check_one_way_of_seeing"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
+      "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -92,7 +92,7 @@
     "OQ-07",
     "RT-11"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 formalization in WitnessedDifference.CountingCost (Slice S1, 12 theorems, zero placeholders, zero Classical.choice): bare counting with disjoint additivity forces an l1 cost on a declared window with declared weights (iabs_nonneg, iabs_of_nonneg, iabs_neg, cost_nonneg, counting_cost_forced, counting_cost_forced_weighted).",
   "statement_sha256": "bfbbb9d40dfc1b261fc0f280e6d8fcc361893243e7ab06bc8a7aa6ac66136f9f",

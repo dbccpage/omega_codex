@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/GradeTwo/TypedQuery.lean",
+      "file": "fm/lean/Derivations/GradeTwo/TypedQuery.lean",
       "kind": "lean_decl",
       "module": "GradeTwo.TypedQuery",
       "receipt_path": "dag/derivations/integration/grade2_agent2/typed_query/receipt.json",
@@ -19,19 +19,19 @@
       ]
     },
     {
-      "content_sha256": "ed73578585bbc13ac6156a22c3858500a6d7d454a19092f90839903063e74820",
+      "content_sha256": "bd0bc501e7debe18d1d1e252d77f876287f3ec7c6414d8d0cefa3e5055e6a181",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade2_agent2/typed_query/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "56d0384736739f9234e1370647ed0e153e90708ac865444b74475554507e8c41",
+      "content_sha256": "ddc2077dc2e5943668738a23087209be22f0a21475bbf0775086822d22305ce0",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade2_agent2/typed_query/spec.py",
       "role": "document_reference"
     },
     {
-      "content_sha256": "acfcb5eb1e5dd26df094ee545001bf0af8b7cdd5bc5d54506324afed80d2533f",
+      "content_sha256": "b7edb2c8c79f2003f484e567d20db4217f4a7645c7cf1babda72fc1269192c77",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade2_agent2/typed_query/replay.py",
       "role": "document_reference"

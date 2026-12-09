@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -24,7 +24,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): WF43: a bare refusal passed 10/10 on two challenges before identifiers were neutralised; a gate is honest only if no answer-free reply passes. Legacy source: workflows/wf43_gate_honesty_and_answer_free_leak_audit/README.md. Listed in the legacy claim map legacy_2026-11-10/PFP-56.map.json as PFP-56/gate-honesty-bare-refusal; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e3dfba19d60eaedb9234f3f6d1389afe191261ff522385e9ee75cafc3fa0e025",

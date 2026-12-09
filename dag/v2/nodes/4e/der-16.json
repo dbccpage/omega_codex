@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Studies/InternalMetatheory.lean",
+      "file": "fm/lean/Derivations/Studies/InternalMetatheory.lean",
       "kind": "lean_decl",
       "module": "InternalMetatheory",
       "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json",
@@ -96,7 +96,7 @@
     "N04",
     "N12"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Operational support supp determines single-step and multi-step replay; the 6-boolean descriptor kernelDesc executes under the family interpreter interpStep to the exact sealed step function (interp_describe); across all 64 descriptors in allDescs, kernelDesc is the unique descriptor passing all six behavioral probes (dedupAdmit, guardRequire, guardAccept, gateBudget, gateLicense, certRefusal), each guard has an independent countermodel failing only its dedicated probe, and the panel-extended kernel CWorld retracts conservatively to World on base events. The uniqueness (d20_unique_compliant) is relative to the 64-descriptor six-probe class allDescs and is not an initiality theorem; the legacy 19L57G1@217130a ControllerCategory census over 1024 event grammars refutes initiality of the full controller, and that larger class is not modelled here.",
   "statement_sha256": "3d6a07588de803cab44ae04eb11fffd37ea8176ee1460ae014ea8c65d7feff77",

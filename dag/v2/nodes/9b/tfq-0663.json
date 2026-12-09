@@ -26,7 +26,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -40,21 +40,20 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4546dc99721325cbc2b9928318842285f3090234600f39660f139e97e21bba94",
+      "content_sha256": "ccf32bf143987ac00a55aec6149ba66096e6e003858ee79aa69c608bf853754c",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0663_wdp_sc16_dyadic_compact_open_circle_tendsto.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c69d71ce633ad2c0b035de0a64997e9882abd0af9f38a546a922e90d29944738",
       "kind": "local_disk",
-      "path": "code/rust/wdp_standalone_calculi/calculi.rs",
+      "path": "code/rust/src/wdp_standalone_calculi/calculi.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -94,7 +93,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp sc16 dyadic compact open circle tendsto formalizes exact relations verified by Lean theorems mem_dyadicCircle_iff, dyadicPoint_tendsto over declared finite carriers.",
   "statement_sha256": "4e848cb98049f65263016444417a3f7bb710c7c77777cb50718951b74ca15dbc",

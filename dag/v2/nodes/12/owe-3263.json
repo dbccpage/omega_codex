@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "af10148993a4fd589a7ffbf2c9585318b4ccd59c1b42cddd798e5902481eead0",
+      "content_sha256": "67526fe860292b9c14191101bbb85976b0871e88e500543b515bba7beb8eceb7",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/one_way_of_seeing/05_dag_changes.md",
       "role": "document_reference"

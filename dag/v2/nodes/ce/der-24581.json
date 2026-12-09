@@ -16,7 +16,7 @@
       ]
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
@@ -24,7 +24,7 @@
     {
       "content_sha256": "0ad2309434388e1fee18379109104de3487dd5f28706048b8f8715b97ea9c1a5",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N004RoleNonImpersonationAndAuthorityPreservation/Lean4/QuotientBoundary.lean",
+      "path": "fm/lean/Archive/QuotientBoundary.lean",
       "role": "document_reference"
     }
   ],

@@ -79,7 +79,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "63693cc1067414a1a42625aa2def8140d9ac61af5610a6ad2751c94a3eb76fa9",
+      "bound_sha256": "e3767fa439c380c16ce71c73e452b98eaadc64f533cb12c30e8de752a2d6beeb",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs",
       "kind": "rust_check",
@@ -93,7 +93,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "dc7fce4761abfad7de8fdd0ef32254cbec958b5d196c83b309abd0f77a5fbb45",
+      "content_sha256": "cf718ae01696112510cb455616ef11f0d7b3e6e559278a744ca2d2e8f62736e0",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/phase_kernels/der_11510_schrodinger_extensions.md",
       "role": "document_reference"
@@ -121,7 +121,7 @@
     "N20",
     "N23"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In lean4/PhaseKernels/QiMatrixCayley.lean, discharges OWE-9504 in Lean 4.33 core: constructs n x n matrices over Q(i) with conjugate transpose meeting the StarAlg terms of DER-11507, establishes trivial kernel of I + i s H for every self-adjoint H and rational half-step s via v* v + i s v* H v = 0, builds a constructive Gauss-Jordan two-sided inverse over Q(i), and checks unitary Cayley evolution U = (I - i s H)(I + i s H)^(-1) against first-order Euler norm growth.",
   "statement_sha256": "fc246faabc38259be78340ef9dd9e713c27b5e1f8b2555ba8877dd31f6700750",

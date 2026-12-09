@@ -30,7 +30,7 @@
     {
       "content_sha256": "f2e8e3f4479092b508d798f1743bb904f87c069a89722aeb2964bf37688d9be2",
       "kind": "local_disk",
-      "path": "fm/lean/Reasoning/AgentFour/FiniteReaders.lean",
+      "path": "fm/lean/Derivations/Reasoning/AgentFour/FiniteReaders.lean",
       "role": "document_reference"
     },
     {
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "At t=1 and exactly matched unit speed the decay exponent is zero. Using exp(0)=1 the capped envelope is 1/4, distinct from zero and one.",
   "statement_sha256": "2b41bd254a58e2c473af29cf621ab70e13ce83c186411f55db5f6e0dd82f695b",

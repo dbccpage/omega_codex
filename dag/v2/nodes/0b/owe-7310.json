@@ -9,13 +9,13 @@
       "target": "test:test_snf_retirement_m5"
     },
     {
-      "content_sha256": "a0f8fad7588bef86714236b084280e6fd9b47e7ee24ae329213478f06bcd4832",
+      "content_sha256": "b91024f4faf9367ab31de51cd317949e722f3b626dda3d71e6dc774f4364cfa2",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f13bdb6a42f8d3bcf94dfbc8886522147c3fa325eb721a070ac571f412093b80",
+      "content_sha256": "98483b39c9a39bbc8d5d8939071df1dbf7108924529b471500da8a0e1a2c1f90",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
       "role": "document_reference"
@@ -38,7 +38,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The contract nf.coda.tsnf declares this proof obligation, whitespace collapsed: id tsnf.euler_poincare_invariance, status open_proof_obligation, ref coda_all_universe/1_the_tower/2_mathematics/lean4/integral_homology_torsion.lean, note Formal proof pending integration into repo NormalFormsCore target. The declaration does not discharge the obligation. No Lean module in this repo states it.",
   "statement_sha256": "273635b3bf0306d1b13a61639eafb5e68dd551ab6b767fdb2374dea08040a488",

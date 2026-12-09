@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "9ebf3d145d3928eeb998bae58c31720fd5ed033fa76227b2a9b09c83f8e64482",
+      "content_sha256": "6a4c7b31b44b44675852e0eae28851fbecd59fc258e758b1c914554651c12101",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Open after the Stage A recount. Missing is an extraction trace binding the actual mutant relations and an equal-weight incoming pair to the tested cycle and green verdict. DER-214 owns the structural in-star identity. Recovered claim (medium value): D1_E0b_citation_graph: two edges into one step carry the same defect, which cancels around a cycle, giving false green on M3, H1, H6 (900/3,000; CP95 ub 0.314). Legacy source: pfp/documentation/detector_adequacy/results/stage_a_2026-10-15/README.md:Results. Listed in the legacy claim map legacy_2026-11-10/PFP-27.map.json as PFP-27/da-citation-graph-cancellation; main carries only a special case or weaker form (DER-214 DetectorCarrierCollapse.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "be616f485b64d4143ff4d37c91e65db56b76bf1c725f46b29eca553f0b75a889",

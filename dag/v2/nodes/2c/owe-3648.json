@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16831. Recovered claim (medium value): Integer SO(4) quarter-turns rotYZ, rotXZ: their commutator product is not the identity, yet the scalar exponent sum 1+1-1-1 is 0 (scalar_sum_does_not_certify_closure). Legacy source: papers/pfp/008_pfp_mssn_tower_challenges_and_retraction_benchmarks/lean4/Level21DiscreteRegge.lean:MSSN.Level21.scalar_sum_does_not_certify_closure. Listed in the legacy claim map legacy_2026-11-10/PFP-17.map.json as PFP-17/level21-so4-commutator; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c30088bae53c2b8a99b1e8179816d001d65a2a316aafb041b6c753423bf67bfc",

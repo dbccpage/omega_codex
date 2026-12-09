@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "41853bac55ced43f5f0bf170de3674d15736ff48949e9748de805f140301f2bf",
+      "content_sha256": "b0de04029806eb591b69d9b406d607fc75911a7372fc883557ab572808b56ddf",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/tfq_0610_po000_tdvp_duhamel_lieb_robinson_bound.md",
       "role": "document_reference"

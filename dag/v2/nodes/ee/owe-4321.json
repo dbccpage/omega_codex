@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "66cb3367a331c062fc1b456a05abcb84a58975058764d7a7afbc7e937779b98a",
+      "content_sha256": "ea172cc4f973b7eebd5fcb386e8390f515fc0b79da9bd7b3c98b08bad686e5f0",
       "kind": "local_disk",
-      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/Counting.lean",
+      "path": "fm/lean/AnomalonCosmos/U1/19L57G1/Counting.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "21e16482826d3c5eaff11c043e56d8faff38fb1b1df52f0b1b64e9cc2b319927",
+      "content_sha256": "e17f49bdd685a121c27e7f6b5bdaca156f8931c06ae1017492e2ca028324c895",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
       "role": "document_reference"

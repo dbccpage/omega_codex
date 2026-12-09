@@ -58,7 +58,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "264ec1163d53ece21c99efee42576862a9bc48498915cfbe432fd8843260bfad",
+      "bound_sha256": "432b2700feb890cf2254b8289c48f27e5f49cb815f56e19247710c101f3f9ea1",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_fiber_minimax_acceptor_mutations.rs",
       "kind": "rust_check",
@@ -66,15 +66,15 @@
       "target": "test:test_fiber_minimax_acceptor_mutations"
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
-      "bound_sha256": "6674c6709885edb32fb6c34048b5306da714322fb046bae3335a7bf1969a2516",
+      "bound_sha256": "87f45fef2b765aa6692dfa100d4ad58dfa330d461153a55bdf35f130f0048b62",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs",
       "kind": "rust_check",
@@ -82,7 +82,7 @@
       "target": "test:test_lggr_carrier_recovery"
     },
     {
-      "bound_sha256": "47388838076aae96087b0a3a0d146b9a83c57e2c33b0e106f0fd5647adefd8cb",
+      "bound_sha256": "32373cf935c3986a58226fb40fd6208ad7c121ad2c476c505e126701c25cac14",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_lggr_collision_recovery.rs",
       "kind": "rust_check",
@@ -96,25 +96,25 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "3874ab34685b9f299187ca00a8669fc26b5387fda0364cb1f182c904eeafe90b",
+      "content_sha256": "56ccefa31769e115a36c772139b3f75793cdbbe811af68d7e33660935ad5915d",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_153_fiber_minimax_greatest_sound_acceptor_k_pair_floor.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "9c43b2a9bce10cab633c2dd76eb4af68f650f4503e930e7273778a41aad0a18c",
+      "content_sha256": "07c153a424cafd0219f61e9485b637038e0b97167023285dbc6672192eaba090",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_carrier_recovery/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "867a54911baea75ab3a224d80cfaecb2a02c258ff0c039860abfda9422e0f915",
+      "content_sha256": "3551d19d864163c5e6288567dfcc45b826281f3a491afea86bff712861428eb7",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_carrier_recovery/recovery.json",
       "role": "document_reference"
@@ -122,7 +122,7 @@
     {
       "content_sha256": "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/N09Information/LggrCarrierRecovery/CarrierRecovery.lean",
+      "path": "fm/lean/Derivations/Studies/N09Information/LggrCarrierRecovery/CarrierRecovery.lean",
       "role": "document_reference"
     },
     {
@@ -132,19 +132,19 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "e0b5a866e560d06229950f8847d80f6f39c3ad99d484b9d39f9ca7434f6a4eb7",
+      "content_sha256": "0c4f2dca7cebfc478b6802c04bf37cc07c746204c18982dc6071c1a30229a05f",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_collision_recovery/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f1879008be357d263d80f778a58f7063ca4d5124d6f23bf8e6a28e956ba6d1ea",
+      "content_sha256": "97781af32b4fe76e1753d7dc592baeaf8d5cf9079d10f19ad6a9a6ca5171d384",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_collision_recovery/recovery.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "98efa2efc476759c17b2085b9e57efdb8b93368bdc487e4abd1fa4377f1b83f9",
+      "content_sha256": "ef583c5521678396d4931be9a744faac1aa5fb921e0a9ba16ff05cb1d1e8900a",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_collision_recovery/source_custody.json",
       "role": "document_reference"
@@ -152,7 +152,7 @@
     {
       "content_sha256": "8fa87b8fc58ccad2ead47839bda2867ba41bbdb648181f5c7926c976f95c3d98",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/N09Information/LggrCollisionRecovery/CollisionRecovery.lean",
+      "path": "fm/lean/Derivations/Studies/N09Information/LggrCollisionRecovery/CollisionRecovery.lean",
       "role": "document_reference"
     },
     {
@@ -374,7 +374,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/FiberMinimaxAcceptor.lean (core-only reconstruction of CW@15df75f:papers/001_contextual_prediction_and_self_certification/lean4/{MindContracts,EmbeddedQuantitative}.lean, CW@15df75f:papers/003_bell_positive_extensions_and_projection_residuals/lean4/Bell/Observer.lean, CW@15df75f:papers/000_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean (consulted for fiber_soundness_is_maximal) and LGGR@0b026fa:lean4/{LggrVII,LggrVIII}.lean; layer structural obstruction with one formal distinction; no reading beyond the mathematics): whole-fiber acceptance (accept y iff every x with p x = y is correct) is sound and contains every sound report-only acceptance set (wholeFiber_sound, sound_iff_le_wholeFiber), with a decided fixture where a pointwise correct state is rejected by every sound report-only acceptor (pointwise_correct_strictly_larger); a report-only evaluator is wrong at one point of every colliding pair, also for E' o f o p (verdict_ceiling, verdict_ceiling_postprocessed); for any list of colliding pairs the number of listed pairs hit is the full list length with no disjointness hypothesis (hitCount_eq_length), the count of distinct erroneous states is at least k for pairwise disjoint pairs (distinct_error_states), and a decided countermodel with two pairs sharing a state shows that count fails without disjointness (shared_state_countermodel); on a doubled Int scale, with supplied fibre bounds and given an attaining pair (no minimum over all decoders is computed), the midpoint decoder lo + hi has doubled error at most hi - lo and every report-only evaluator has doubled error at least hi - lo at one of the two states, derived by applying ComponentReports.fiber_diameter_le to absMetric (pair_floor, attained_fiber_minimax); a supplied factoring map lets every coarse decoder profile be realised on the finer report (refinement_decoder_transfer, refinement_strictly_helps), and an iteration of a report-reading update obeys the same ceiling and floor (recursion_verdict_ceiling, recursion_pair_floor); online, adding an observation widens the bounds and does not decrease the spread, and a trace collision persists in every extension (addObs_spread_mono, trace_collision_mono). Task, comparison class and cost measure of each bound are stated in the module docstring. Differences from the sources: Int and scale 2 in place of Real; the unused disjointness hypothesis of the legacy two-pair theorem is dropped from the hit count; k pairs in place of two; deterministic recursion only. Admissions: Lean core host, DecidableEq on the verdict type, a Decidable (Collision p q) instance in collision_of_not_fiber_constant, report-only evaluator as agreement on equal reports, correctness predicate supplied, fibre bounds supplied, attaining pair supplied, factoring map supplied, Int scaling of rational data, finite lists. OPEN/OWED: randomized decoders and recursion, the infimum over all decoders on a finite history set, the Python 31/2 fixture.",
   "statement_sha256": "1abcd59b927525c92888ee8833141bb52871324d37d7874b569f452d82f5c333",
@@ -386,7 +386,7 @@
       "label": "Set theory",
       "review_slug": "greatest-sound-report-acceptor-and-collision-error-floors",
       "role": "primary",
-      "statement_sha256": "ebefed1d52b4eb712465069e178702edf0ffe35dadac617dff88180c2959180a",
+      "statement_sha256": "1abcd59b927525c92888ee8833141bb52871324d37d7874b569f452d82f5c333",
       "system": "MSC2020"
     },
     {
@@ -395,7 +395,7 @@
       "label": "Inequalities in real analysis",
       "review_slug": "greatest-sound-report-acceptor-and-collision-error-floors",
       "role": "secondary",
-      "statement_sha256": "ebefed1d52b4eb712465069e178702edf0ffe35dadac617dff88180c2959180a",
+      "statement_sha256": "1abcd59b927525c92888ee8833141bb52871324d37d7874b569f452d82f5c333",
       "system": "MSC2020"
     },
     {
@@ -404,13 +404,13 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "greatest-sound-report-acceptor-and-collision-error-floors",
       "role": "secondary",
-      "statement_sha256": "ebefed1d52b4eb712465069e178702edf0ffe35dadac617dff88180c2959180a",
+      "statement_sha256": "1abcd59b927525c92888ee8833141bb52871324d37d7874b569f452d82f5c333",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Whole-fibre correctness gives the greatest sound acceptance set. Opposite answers give an error on each colliding pair, and distinct-state counts require disjoint pairs. The midpoint bound uses supplied attaining endpoints.",
-    "reviewed_statement_sha256": "ebefed1d52b4eb712465069e178702edf0ffe35dadac617dff88180c2959180a",
+    "reviewed_statement_sha256": "1abcd59b927525c92888ee8833141bb52871324d37d7874b569f452d82f5c333",
     "slug": "greatest-sound-report-acceptor-and-collision-error-floors",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

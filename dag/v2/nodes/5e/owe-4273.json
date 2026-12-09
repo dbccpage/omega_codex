@@ -3,11 +3,11 @@
     {
       "content_sha256": "8cc5d145752d3acc7a190f32433eed6a0262c58889df206c877ce8f63edeb8b5",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/N20261106TowerZeta/Er007TowerZeta.lean",
+      "path": "fm/lean/Archive/Er007TowerZeta.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"

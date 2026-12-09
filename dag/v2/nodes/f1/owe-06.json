@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -13,7 +13,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "content_sha256": "ce9a5f11c064e380bac0a4904a80f80025ccd21904acd7ccda2d3a520e802028",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
       "role": "document_reference"
@@ -68,7 +68,7 @@
       "label": "Communication, information",
       "review_slug": "pair-formation-and-orientation-terms-for-three-readings",
       "role": "primary",
-      "statement_sha256": "e54787477dcc52ccbe3b3fe84f885415fef8f24e49403ebeb7f5864516e7fa0e",
+      "statement_sha256": "ae935dcc6a555c73729ec3821d62760f6a94a58d2c1d2c0d32fcd3ed3937b410",
       "system": "MSC2020"
     },
     {
@@ -77,13 +77,13 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "pair-formation-and-orientation-terms-for-three-readings",
       "role": "secondary",
-      "statement_sha256": "e54787477dcc52ccbe3b3fe84f885415fef8f24e49403ebeb7f5864516e7fa0e",
+      "statement_sha256": "ae935dcc6a555c73729ec3821d62760f6a94a58d2c1d2c0d32fcd3ed3937b410",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The field-width bound is recorded. The carried quotient uses pair formation and a nonzero alternating sign requires orientation.",
-    "reviewed_statement_sha256": "e54787477dcc52ccbe3b3fe84f885415fef8f24e49403ebeb7f5864516e7fa0e",
+    "reviewed_statement_sha256": "ae935dcc6a555c73729ec3821d62760f6a94a58d2c1d2c0d32fcd3ed3937b410",
     "slug": "pair-formation-and-orientation-terms-for-three-readings",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

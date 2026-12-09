@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "fe2ba5545610530f63e8ee73362a4f667525ee6e0b32bd5612781ccd1b6da137",
+      "content_sha256": "2c807b840cf495a806df122fe33fee698cc370885bdaffba85dd9f6909b018b6",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_700_presentation_isomorphism_record_laws.md",
       "role": "document_reference"
@@ -13,7 +13,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "922ca1c58b2291091069f44dae1150c4b639ad2880978757271b8f0840bc5858",
+      "content_sha256": "6d26d6c93d0aa1de6685fb9a124f2ac4447cba8a2cf0d32efbd05a1504d9659c",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14300_witnessed_identity_stage3.md",
       "role": "document_reference"
@@ -72,7 +72,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-700",
       "edge_note_sha256": "f9e2443504570d63c1cf02dae60fd354ec07808d88304e8da4604a8ea8c5d111",
-      "statement_sha256": "c642609ded93879e7b9f79cceed57368d5e6ae2c8be6f4e83b848533f1171576"
+      "statement_sha256": "cbb4fec75a9ff3a6e780cc15e2cb2f61e6e1c8341443232d6d3a2b1d3d8df745"
     },
     "rationale": "The two forward maps determine equality of presentation records. The separate witnessed two-path layer lifts that extensionality result.",
     "reviewed_statement_sha256": "3a8cc2da2f4a2b227435faf9e49f08ce66a976fb5bed9211b15ad85d9597dbd8",

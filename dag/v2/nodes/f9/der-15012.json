@@ -77,7 +77,7 @@
       ]
     },
     {
-      "bound_sha256": "06a82040094fe4e1b1c0e6f2b9ad46fdaa03b57167d0320e73c2b88a563480a2",
+      "bound_sha256": "45b51a672e0f0a45848153153efe89df7d3cfca2362217bb50f1a8be51834922",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_cayley_menger_schlafli.rs",
       "kind": "rust_check",
@@ -85,11 +85,10 @@
       "target": "test:test_cayley_menger_schlafli"
     },
     {
-      "bound_sha256": "79707a3c931f266ebc4c1e830d825df37e38dec9e6bc0568f1161df3390fe120",
+      "bound_sha256": "646b973d35054cd0f8e78784a00b9ea3cc2f397de6c0f7f03b7e03fb582d9a72",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_cayley_menger_schlafli_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cayley_menger_schlafli_mutations.json",
       "role": "rust_check",
       "target": "test:test_cayley_menger_schlafli_mutations"
     },
@@ -100,7 +99,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "bcbba885baa612fdd4ed6256c686d0b9f5fec849920a97b192faee1bdd9fcb0c",
+      "content_sha256": "f646c03fb2cc46e112f1cc0ce4b81ee1d01f28fbcbdb83e4005cb644b41d81f0",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_15012_curvature_refinement_lantern.md",
       "role": "document_reference"
@@ -132,7 +131,7 @@
     "N28",
     "N30"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/CurvatureRefinement.lean (Wave 1 Test 1b, claim_version v1, full-turn units; imports WitnessedDifference.FiniteHermitianization and WitnessedDifference.CayleyMengerSchlafli; dependencies within propext and Quot.sound): separates three 2-surface refinement readouts constructively over Q. Readout 1 certifies per-face lifted complex triangle angle sum 1/2 full turn without a shared radical extension and exact 0-error closed-surface Gauss-Bonnet sum_v delta_v = V - L + F = chi (2 full turns on the tetrahedron, separating chi = 2 from 2 chi = 4: lifted_triangle_complex_identity, closed_surface_gauss_bonnet_full_turn, tetrahedron_gauss_bonnet_two_full_turns). Readout 2 contrasts a flat equilateral torus with single-face 3-triangle cap (unconditional global deficit 0 and apex blowup (delta_P / A*(P))^2 = 4 N^4 / 3: torus_cap_apex_curvature_blowup, torus_cap_blowup_unbounded, plus conditional torus_cap_distance_distortion_le taking both 4/N rerouting bounds as inputs) against the frozen symmetric rational stereographic hemisphere coordinate/zone/covering helper lemmas for N >= 12 (stereoNorth_on_sphere, north_grid_min_z, supporting_normal_eq_zone_upper, convex_face_sin_sq_ge, eq_zone_lower_voronoi_dominance) and the conditional reflection-split inequality (symmetric_hemisphere_deficit_split, hemisphere_two_sided_discrepancy) taking D_pos = D_neg, D_pos + D_neg + D_eq = 2, and 1/(4N) <= D_eq/2 <= 6/N as inputs, plus arithmetic C/N^2 < 1/(4N) refutation (hemisphere_refutes_quadratic_rate); Lean does not yet assemble the all-N cap path-rerouting bounds or Delaunay mesh deficit readouts D_pos, D_neg, D_eq and zone-measure identification, which remain explicitly recorded open geometric assembly steps checked only on finite Rust fixtures (N in {3, 4, 6} BFS torus cap and N = 12 365-site 680-face Delaunay hemisphere net). Readout 3 certifies the rational alternating-ring Schwarz lantern per-triangle Area_xy >= 1/(16 N^3), max link <= 2/N -> 0, and area-sum consequence A_lateral >= N/4, A_lateral - 2 pi >= N/8 for N >= 64 despite vanishing regular-lantern interior deficits (schwarzLantern_max_link_sq_le, schwarzLantern_xy_area_interior_ge, schwarzLantern_xy_area_corner_ge, schwarzLantern_area_ge_quarter_N, schwarzLantern_excess_over_two_pi, regular_schwarzLantern_interior_deficit_zero). Zero-float Rust outward-dyadic interval replay hardens audit_closed_surface_gauss_bonnet against duplicate faces, non-2 link incidence, non-cycle vertex links, and unused vertices, confirms all three finite fixtures, and checks semantic mutations.",
   "statement_sha256": "32813007b5e434f75e09e22ceb6e5bf984e5c08462973a88003fe3caade3659e",
@@ -144,7 +143,7 @@
       "label": "Convex and discrete geometry",
       "review_slug": "curvature-refinement-controls",
       "role": "primary",
-      "statement_sha256": "5393955b9362f434f13c0cab94c5cc9caa71eda5a306e423763c91c6dde8977e",
+      "statement_sha256": "32813007b5e434f75e09e22ceb6e5bf984e5c08462973a88003fe3caade3659e",
       "system": "MSC2020"
     },
     {
@@ -153,7 +152,7 @@
       "label": "Differential geometry",
       "review_slug": "curvature-refinement-controls",
       "role": "secondary",
-      "statement_sha256": "5393955b9362f434f13c0cab94c5cc9caa71eda5a306e423763c91c6dde8977e",
+      "statement_sha256": "32813007b5e434f75e09e22ceb6e5bf984e5c08462973a88003fe3caade3659e",
       "system": "MSC2020"
     },
     {
@@ -162,13 +161,13 @@
       "label": "Numerical analysis",
       "review_slug": "curvature-refinement-controls",
       "role": "secondary",
-      "statement_sha256": "5393955b9362f434f13c0cab94c5cc9caa71eda5a306e423763c91c6dde8977e",
+      "statement_sha256": "32813007b5e434f75e09e22ceb6e5bf984e5c08462973a88003fe3caade3659e",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The controls distinguish finite angular deficit, scale behavior, and extrinsic area. The Schwarz lantern demonstrates a failure of area convergence on the specified refinement.",
-    "reviewed_statement_sha256": "5393955b9362f434f13c0cab94c5cc9caa71eda5a306e423763c91c6dde8977e",
+    "reviewed_statement_sha256": "32813007b5e434f75e09e22ceb6e5bf984e5c08462973a88003fe3caade3659e",
     "slug": "curvature-refinement-controls",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

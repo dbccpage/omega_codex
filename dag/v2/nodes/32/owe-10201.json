@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "7c05244ab5dfc2ad4a92fbdff7ca7e43dc43575af3991e739dc534aede96a8f4",
+      "content_sha256": "4bae99257a7940bde8728d13930ec987e9d5bddf4df229c7af196635e3d25b1a",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/maps_test/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "508b2ce0adb71608fe39f83ee1669ccf32dc1ac90d888815139ba7c3586cd7f0",
+      "content_sha256": "ba837f4a5ddfc12c73d28eeefa31f2ca1c2831e6a9bb7c376479e7d0c3b9217d",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/maps_test/evidence/zmod_run_002.json",
       "role": "document_reference"
@@ -62,7 +62,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-12202",
       "edge_note_sha256": "5adb57e2fb3d02260669e913254326697702ab7e2835d2b30403e3ee3b77b646",
-      "statement_sha256": "e897cc74123ac01855f01dd1ac0908ba56f9b8dbafb7d08d840f3097ffd4b13b"
+      "statement_sha256": "4f66741d883e566c3ac83a56dcd5d1e673ee346b126936b170a05fdcba06c29a"
     },
     "rationale": "The documented general criterion uses m dividing N and either d dividing m or m equal to N.",
     "reviewed_statement_sha256": "6dafba843eaf7f605a8fc35470a5aff142eaaf1c8782ae6c7e6df66d0e436f8f",

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/BoxSubdivision.lean",
+      "file": "fm/lean/Sciences/Physics/Relativity/BoxSubdivision.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.BoxSubdivision",
       "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/BoxSubdivision.json",
@@ -18,12 +18,12 @@
       ]
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "d098da8dec30e364db07501a972517c2cff15569bda2e0bf5088e76b02df0fc8",
@@ -32,19 +32,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "a4e543ed8a93a4dfd59d6274dca1d5866824462349ca38f27989cca239844fb1",
+      "content_sha256": "e62188de76255e3fd34e248e13b86ed2b687d29291dd89a6cb1e7009e972ab50",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/geometry.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c67c44c928be0849d5bc4bbebd55055b41e49bc212e753b689d4989272eba7a9",
+      "content_sha256": "c3848d32f289166a81917cbb486aafc92f27185abe346e1649b582addb53544f",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16207_box_subdivision.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "712d1e4c788dbb7cece9dcd8e101678712a426dc527b8a31a14a2c6a51b1895b",
+      "content_sha256": "f8752eeaa5a0eda56c037e321c1edb75ad74e69a3ecf91041ee7379cbe9f19ec",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/atlas_summaries/der_16207_box_subdivision.md",
       "role": "document_reference"
@@ -71,7 +71,7 @@
     "N28",
     "N30"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Each level-(n+1) cell has a unique parent and octant, and the summed geometric volume of the eight children equals the parent volume. The Rust census checks every parent cell at levels 0 through 3 and every octant (4680 pairs) and every cell at levels 1 through 4 (4680 cells): each pair satisfies locate(child(parent, octant)) = (parent, octant) and each cell equals child(locate(cell)), and for exponents 0 through 12 it checks 8 * 8^n = 8^(n+1); that census does not claim every level.",
   "statement_sha256": "25233ec0462f2140e0540ede6efce81890fbe63e5800023a1ce90139f24321dd",

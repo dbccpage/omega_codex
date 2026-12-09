@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/GradeOne/Remaining/ArchiveFacts.lean",
+      "file": "fm/lean/Derivations/Reasoning/GradeOne/Remaining/ArchiveFacts.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.Remaining.ArchiveFacts",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_final/ArchiveFacts.json",
@@ -16,7 +16,7 @@
       ]
     },
     {
-      "content_sha256": "7cca26ebc212af1a5952a35bf038467e9698293b4b7cbd1145163b22285a4b28",
+      "content_sha256": "fa975d5f44a1c32ea7894bad3852003696636b08f6092b4acf0c554c4d29ae28",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
       "role": "document_reference"
@@ -34,7 +34,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4ff416cf6d9ed82b067e2db08abe630719b826bef24920bb24b44d49f1199ece",
+      "content_sha256": "7c5f161aab0aab9c89f085e60e68b593f46eb3593a2a268d084c4d2de17cd903",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/units/PFP-40.map.json",
       "role": "document_reference"
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The taxonomy assigns false to homology preservation for ATTACH_2CELL and REMOVE_1CELL and true for CONTRACT_EDGE, GAUGE_TRANSFORM and REWRITE_EXPRESSION. These are the author's declared flags.",
   "statement_sha256": "58f33b688acef0ad4ba96dce500c17d57c381625c1db96b48a0e5c1e45283aff",

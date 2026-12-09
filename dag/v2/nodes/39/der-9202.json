@@ -30,7 +30,7 @@
       "target": "test:test_sector_capacity"
     },
     {
-      "content_sha256": "4b98eac925bf4888ac4580d547c772e1220d884f9905ae775a41c850862c01d5",
+      "content_sha256": "54c6a89130e97bc2cf9728bea8548197c49031f538ff790c1cfe3b0fefdd6661",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/sector_capacity/README.md",
       "role": "document_reference"
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For any integer-valued capacity C on a finite list of integer staging coordinates, the parallelogram law and invariance under a sign flip in any one coordinate are equivalent to C(u) being the sum of C(e_i) times u_i squared. Its polarized difference is four times the corresponding weighted dot product. On two supplied unit-price two-edge cycles sharing one root, the jointly attained minimum is 1, 1, 2, 2 at the two axis stagings, their sum, and their difference. The squared minima give 8 versus 4 in the parallelogram law. Sector choices, capacity laws and calibrations are inputs to the recovery, and this repair cost cannot supply the law by squaring.",
   "statement_sha256": "990824ef41fd241a00abe33b107308811bfe8d48cc7d4c1f7465010e88831df5",

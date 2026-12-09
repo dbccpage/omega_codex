@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/WdpBatch5.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/WdpBatch5.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WdpBatch5",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch5_verification.json",
@@ -42,7 +42,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -50,21 +50,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "cd718f9ad55aba81788ed2a1f83b60d191459eed449154b832f1e3cee025c8ac",
+      "content_sha256": "f58d8380dbe000ac35df2ea121a3d8209707f907fee3942eb67367c3c6c6df44",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0543_wdp_incidence_orientation_transport.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "bac82e01e5697c0e23f168e1e3287e4540780be3e452609461998112b19a4e70",
       "kind": "local_disk",
-      "path": "code/rust/wdp/discrete_gauge_and_topology.rs",
+      "path": "code/rust/src/wdp/discrete_gauge_and_topology.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -104,7 +103,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete gauge transport reorients edges via sign transformations while preserving coboundary nilpotence and L1 quotient costs. Edge-sign gauge transformations intertwine with coboundaries and preserve quotient L1 residuals identically.",
   "statement_sha256": "20167d6b54c6654f8d5c1cf72857cfe01926e577b43f4ee6145cebcb7c28af0e",

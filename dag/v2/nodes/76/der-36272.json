@@ -73,7 +73,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The record-sensitive twist has tape [0,1,0,0] from 0 and makes distinct successor choices at its two visits to datum 0.",
   "statement_sha256": "275541bd9a22bdee89a0e54fb33e8912f27e27863b0769b25b41e54fcb7dcf14",

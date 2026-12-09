@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "ab78c4fecb3b34a107b9d091f688d7f5391347245e8e2bee756479fec54b18ae",
+      "content_sha256": "26d2835b2cb9b43e625afb68cf75d0b34d0e9f535fc7563e6a28a6a7f4c267b6",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/ledgers/CW_LEDGER.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "07e6d88bbe76601ebe1932dc0a51240a9f09e2a75a0c871c9a110aa55076d023",
+      "content_sha256": "a99f08d22c546bc72daf10b4883fa1e235df8622142e471f19ce6e99314f7d23",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Original-host proof registered at DER-16310. Native Lean discharge remains open. Recovered claim (high value): CF <= (160/17) N_min for n >= 64 Read in dag/derivations/integration/legacy_2026-11-10/ledgers/CW_LEDGER.md (sha256 d84614331e4a), REFERENCE. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "6c2e1b386ac6e7cd2a1948c87f8f173b5cea0172ed127cc5daded938c6f45f0d",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): If every source step commutes with the map and the encoding into target words, (source s a).map f = run target (f s) (encode a), then for every word w, (run source s w).map f = run target (f s) (w.flatMap encode), undefined steps included; an extension mode keeps every defined step, never drops or changes one, and may add availability. Listed in the legacy claim map tfqm_pfprust_2026-11-11/linalg_homology-1.map.json as linalg_homology-1/macro-word-simulation; main carries only a special case or weaker form (DER-208). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "cc22e29d29dcbc36291d66e7e0f1d57685b3693318b7f10a4015ead55958b66d",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): cutCensus n a b = #{A subset of range n : a in A, b notin A} equals 2^(n-2) whenever a,b<n and a!=b (C3); C2 is the a=0,b=1 case; C1 pins n=5..8. Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g02/CutTheorems.lean:C3, C2, C1; CutDefinitions.lean:cutCensus. Listed in the legacy claim map legacy_2026-11-10/PFP-18.map.json as PFP-18/g02-cut-census-closed-form; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "166169aa93164f9e5b8709b70ef799caab9aee45404ee3b3d462bbf936facdfe",

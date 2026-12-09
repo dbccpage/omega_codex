@@ -3,11 +3,11 @@
     {
       "content_sha256": "502c29a079f2392e45a227407cf294c8e2eef41641ff174c77c8807c3181e35b",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Operads (general)",
       "review_slug": "proper-hereditary-occurrence-ideal",
       "role": "primary",
-      "statement_sha256": "2821f453832889f361ff5ea625c4ac1917db3c31bedc9618a85392af56a0d86d",
+      "statement_sha256": "97be1ea3877542518627352f414787ca145abcc0fd927494dfe55982d7448f26",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "General algebraic systems",
       "review_slug": "proper-hereditary-occurrence-ideal",
       "role": "secondary",
-      "statement_sha256": "2821f453832889f361ff5ea625c4ac1917db3c31bedc9618a85392af56a0d86d",
+      "statement_sha256": "97be1ea3877542518627352f414787ca145abcc0fd927494dfe55982d7448f26",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "6d4c0a0d1100e8a67d5c7eeff6c18b36a61cfeb614f69d98fd476311df5be438"
     },
     "rationale": "The original obligation and its recorded result both concern proper hereditary occurrence ideal.",
-    "reviewed_statement_sha256": "2821f453832889f361ff5ea625c4ac1917db3c31bedc9618a85392af56a0d86d",
+    "reviewed_statement_sha256": "97be1ea3877542518627352f414787ca145abcc0fd927494dfe55982d7448f26",
     "slug": "proper-hereditary-occurrence-ideal",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

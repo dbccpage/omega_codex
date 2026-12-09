@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Frobenius-Perron dimensions as the largest real root of the fusion-matrix characteristic polynomial, and D^2 as the Perron eigenvalue of sum_a N_a N_{a*}. Fibonacci: char poly x^2 - x - 1, D^2 = (5+sqrt5)/2. Ising: x^3 - 2x, D^2 = 4. Rep(S3): D^2 = 6. SU(2)_4: D^2 = 12. SU(2)_5: d_1 = 2cos(pi/7) is a cubic root (isolated root only). Listed in the legacy claim map tfqm_pfprust_2026-11-11/gauge_field-0.map.json as gauge_field-0/fp-and-global-dimensions; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a977376b50d9f2e6cc32a5527980f2808d0021eaa34d04b5f499491f36a64ab8",

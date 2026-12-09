@@ -21,23 +21,23 @@
       ]
     },
     {
-      "bound_sha256": "794efa11b3dbb9574e24f4065ef3935b2331efe75465a5b3bec47f621851a846",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "34468741c042f6b5c7dc1f8b7e5464ca72cfec51e8d90bb1ce6e1576afc7428b",
+      "crate": "workspace",
       "file": "code/rust/tests/cw_paper003.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:cw_paper003"
+      "target": "file:cw_paper003"
     },
     {
-      "content_sha256": "4e5e21ae939251b35a3c9ee3865b04834ce043cf842b81a61ab74c803f44a8fe",
+      "content_sha256": "ba8584530a78f1f0ba3636f03b33f350317242d02ea9f378cc729b62fa8500ab",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10517_paper003_bell.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On six Bool signs, the xor of the four triple products is false, because each sign occurs twice. If the first three products are false, the fourth product is false. The pattern of three false products and one true product therefore matches at most 3 of the 4 products. The all-plus assignment matches exactly 3. This is a Bool count in CognitiveWarfare.Paper003Bell. It does not state an operator eigenvalue. The Mermin table optima stay at DER-164.",
   "statement_sha256": "98a8963102fdc1142227f9074360ce041061a4a01b973d8601104878039030ac",

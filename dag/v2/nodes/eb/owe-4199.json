@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "28eed7cd59a6ee0e6c709ca297a942fff0162815fdd48a33d57cc03c584fb5fe",
+      "content_sha256": "e6cd2855e5f1e4b6a4f992aaa0f67c6d0ce42943597b8967dfc27700fdb74b36",
       "kind": "local_disk",
       "path": "dag/derivations/integration/benchmarks/2026-11-14_hyp_b1_quotient/WAVE6.md",
       "role": "document_reference"

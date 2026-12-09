@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3DischargeSixteenth.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3DischargeSixteenth.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3DischargeSixteenth",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_sixteenth.json",
@@ -37,7 +37,7 @@
       "target": "test:h3_discharge_sixteenth"
     },
     {
-      "content_sha256": "f2ea68c4e0b9292a10c7557b55e150755e615654fff7bd6a432fba177644df72",
+      "content_sha256": "22cb3180fde5651c2dd8f8f77be4c83848dea2da3293abc07081f6d6c1aa6db7",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9318_sixteenth.md",
       "role": "document_reference"
@@ -65,7 +65,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the sixteenth pin carrier, the one-term fragment has four states and sixteen pairs, and the shipped carrying census at bound 3 is the Rust check of this node. Task: count carrying results inside a finite bound. Comparison class: the one-term fragment and the shipped census at bounds (1, 2, 2) and (3, 5, 2). Cost: the potential of one state, which is at most 2 on that fragment. The finite search returned by that shipped census is this node's Rust check. The carrying criterion for every well-formed state stays OWE-26.",
   "statement_sha256": "6e22e8f3c03ab809f5ca2fad3c202dffcd9cf26cc074b7970657ef1a2e57b52c",

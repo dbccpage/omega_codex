@@ -19,7 +19,7 @@
       ]
     },
     {
-      "bound_sha256": "07f921793fe8846156b09d0303c72063e8d8f9d3edafa728771a52d8eb930aeb",
+      "bound_sha256": "30ed984eb6b17c1a51aa8b85387c1337438346f72071e2967d2bee413bf67714",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_f2_minimum_polynomial.rs",
       "kind": "rust_check",
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For a supplied decidably linearly ordered field, a differentiable function has derivative zero at a local minimum. On the closed unit interval this holds for the subtype derivative at a strict interior minimum; the rational identity at zero has derivative one and is a relative minimum. Every finite coefficient list has the stated recursive Horner derivative. The four Lean statements use propext and Quot.sound. The independent Rust power sum and Lean Horner oracle agree on 2169 ordered exact rational observations, with thirteen corrupted tables rejected. Two altered theorem statements fail to compile. This recovers the unique content of PR #167 without a second scalar calculus. The real host and native-derivative bridge remain open.",
   "statement_sha256": "3153546d49400fe39dbdbd5bcc7ddfa6e43f4525f20828b9284e325cbc21ba19",

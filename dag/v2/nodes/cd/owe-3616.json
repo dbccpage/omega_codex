@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "746eeac93344ab1119b93833b74d3969dc7aa3fc72b0a67515955568caa43d5f",
+      "content_sha256": "1bf0d244d989553f1361e5440805e520c0b14afa6bd2b9bd5a25ad9f77c23cab",
       "kind": "local_disk",
       "path": "dag/derivations/integration/encounter_and_replay/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16412. Recovered claim (medium value): In the 1024-controller KindDesc category, every ordered pair has a simulation (constant to halted state) and two distinct ones, so no controller is initial, in full or live subcategory. Legacy source: paper/primitive_controller_universality.md; lean4/Derivation/ControllerCategory.lean:every_pair_connected/no_initial_ctrl/sims_never_unique/no_initial_live_ctrl. Listed in the legacy claim map legacy_2026-11-09/L57-paper-misc.map.json as L57-paper-misc/controller-initiality-refuted; main carries only a special case or weaker form (DER-16). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ddf887f940769d2d9a280982ae746bc9b7ad6234b93abf03175f48cb80d94ae9",

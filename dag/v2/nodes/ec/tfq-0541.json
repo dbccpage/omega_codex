@@ -5,12 +5,12 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/BehavioralQuotient.lean",
+      "file": "fm/lean/Archive/BehavioralQuotient.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.BehavioralQuotient",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_behavioral_quotient_verification.json",
       "role": "primary_lean_proof",
-      "source_sha256": "b8608fca2299b2f6c1922b71d900ed8768fdf95bc814362540ad1f1915f50fb1",
+      "source_sha256": "a7502f388dd68413470b77cf61617a7caeecbb0a5998589cf240e10323436ba5",
       "theorems": [
         "behavioral_eq_observation",
         "behavioral_eq_action",
@@ -40,7 +40,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -48,20 +48,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "bound_sha256": "8647f16b88bbbcfcb04c588cb9d00cfe61bb51785bb34b4e47359a4d9408f95f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "83bc744579959783b4c9df6cdc81b1ea8262269c64a0cc81ec8ad5f2c61db215",
+      "crate": "workspace",
       "file": "code/rust/tests/presentation/observers.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:presentation_observers"
+      "target": "file:observers"
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "de6b65c1ce43700a209e27b0f44882460efed0924d82f17bc46eb3de442bdb2c",
@@ -76,21 +76,20 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "bda5c83d9c48da80e21b097ed9a98b7f109fdaa22a9326fa0b1eb67650932df8",
+      "content_sha256": "eeb8f0445a34e945b63d853952b3a5857f8074eaa305bfc40d8c37ea7aed36ff",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0541_wdp_retention_packet.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4779c5880dd46a888e08cfd332e69dd27592cc8cb49bfb94194d921c1815a487",
       "kind": "local_disk",
-      "path": "code/rust/wdp/chapters/ch03_symmetry_retention.rs",
+      "path": "code/rust/src/wdp/chapters/ch03_symmetry_retention.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -127,7 +126,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "This retention packet traces the greatest-relation clause of WDP-CH03-O01. With supplied total labelled updates and an exact readout, agreement after every finite word is the greatest readout-respecting update-invariant relation, by WitnessedDifference.BehavioralQuotient.greatest_invariant_relation. DER-39 records the associated minimal quotient and comparison theorems.",
   "statement_sha256": "a1f0138a20d0a80858aeacbc28364e6e2b36ee480ed984cb42f5f5b70bbc821f",

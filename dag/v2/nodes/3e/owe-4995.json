@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Doc says slackness 'requires non-zero edge flow only when |r_e|=0'. Correct L1 slackness: r_e!=0 forces y_e=w_e sign(r_e); |y_e|<w_e forces r_e=0. Text reverses the implication. Legacy source: operads/skills/techne-documentation-manager/references/rule_details/math/rl_terminal_routing_and_curved_witness_invariants_01.md:Zero-Residual Flow Freedom. Listed in the legacy claim map legacy_2026-11-10/PFP-09.map.json as PFP-09/complementary-slackness-misstated; main carries only a special case or weaker form (DER-216 ForcedSignSlackness.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "d0d61b88b02d1530aceea4a61f48b1602db92ea011354379c66e072b6b35ffd3",

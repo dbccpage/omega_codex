@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): With all one-hop relations (D3) local views miss exactly H1 (300/3,000: copied system drifted from posed item); read-only D4 misses H1,H2,H5,M4 (1,200/3,000). Otherwise local verdicts glue. Legacy source: pfp/documentation/detector_adequacy/results/local_b1_2026-10-15/README.md; local_summary.json. Listed in the legacy claim map legacy_2026-11-10/PFP-27.map.json as PFP-27/da-locality-boundary; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "33645a7e19daa15b2cbabef027e339367ccac0ba798e3baf72a9d22de823e58c",

@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "f9cc8da1bf683a91dbf7c7b3db23f0bc08cd49b3d170c06a701ed4381d769400",
+      "content_sha256": "fcd7625d8988c05d2a4442cc5b1529d924d6d6079e66000ca08319895a62e6f7",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/AntimorphicInvolution.lean",
+      "path": "fm/lean/AnomalonCosmos/AntimorphicInvolution.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "21e16482826d3c5eaff11c043e56d8faff38fb1b1df52f0b1b64e9cc2b319927",
+      "content_sha256": "e17f49bdd685a121c27e7f6b5bdaca156f8931c06ae1017492e2ca028324c895",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
       "role": "document_reference"

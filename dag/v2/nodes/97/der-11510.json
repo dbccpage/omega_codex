@@ -65,7 +65,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "63693cc1067414a1a42625aa2def8140d9ac61af5610a6ad2751c94a3eb76fa9",
+      "bound_sha256": "e3767fa439c380c16ce71c73e452b98eaadc64f533cb12c30e8de752a2d6beeb",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs",
       "kind": "rust_check",
@@ -79,7 +79,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "dc7fce4761abfad7de8fdd0ef32254cbec958b5d196c83b309abd0f77a5fbb45",
+      "content_sha256": "cf718ae01696112510cb455616ef11f0d7b3e6e559278a744ca2d2e8f62736e0",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/phase_kernels/der_11510_schrodinger_extensions.md",
       "role": "document_reference"
@@ -108,7 +108,7 @@
     "N20",
     "N23"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/PhaseKernels/RootOrderAllModuli.lean, discharges OWE-9501 across all moduli M >= 1: at N = 2 over any domain with 1 + 1 != 0, [0, c1] keeps mass iff 4 | M and c1 in {M/4, 3M/4} with zero K^2 diagonal (n2_mass_keeping_iff_order_four, n2_self_compose_diag_zero); at odd prime p, Newton forward differences in characteristic p (reciprocal_shift_rigidity), prime-to-p elimination (prime_to_p_eliminated), coset single-spike quotienting (coset_quotient_single_spike), and odd-prime cyclic telescoping (odd_prime_cyclic_product_pins_subgroup) force p | M and restrict z^(c(x)) to the exact-order-p subgroup; at N = 4, [0, 0, 0, q] keeps mass at every even modulus M = 2 q including odd q where 4 does not divide M (n4_even_modulus_rival).",
   "statement_sha256": "404f1d8284f88ada2eb5849c1096f071dc72d6cf0f89966a296749c61a2d48b1",
@@ -120,7 +120,7 @@
       "label": "Number theory",
       "review_slug": "phase-root-order-classification-at-two-and-odd-prime-sites",
       "role": "primary",
-      "statement_sha256": "5f76aa30dcd996a4c67851981f5e05b183386b6baae23298b2c6b7671c1f55b2",
+      "statement_sha256": "404f1d8284f88ada2eb5849c1096f071dc72d6cf0f89966a296749c61a2d48b1",
       "system": "MSC2020"
     },
     {
@@ -129,7 +129,7 @@
       "label": "Abstract harmonic analysis",
       "review_slug": "phase-root-order-classification-at-two-and-odd-prime-sites",
       "role": "secondary",
-      "statement_sha256": "5f76aa30dcd996a4c67851981f5e05b183386b6baae23298b2c6b7671c1f55b2",
+      "statement_sha256": "404f1d8284f88ada2eb5849c1096f071dc72d6cf0f89966a296749c61a2d48b1",
       "system": "MSC2020"
     },
     {
@@ -138,13 +138,13 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "phase-root-order-classification-at-two-and-odd-prime-sites",
       "role": "secondary",
-      "statement_sha256": "5f76aa30dcd996a4c67851981f5e05b183386b6baae23298b2c6b7671c1f55b2",
+      "statement_sha256": "404f1d8284f88ada2eb5849c1096f071dc72d6cf0f89966a296749c61a2d48b1",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The two-site condition forces the order-four subgroup. At odd prime sites the root modulus must admit the order-p subgroup and the phases lie there. The four-site rival is separate.",
-    "reviewed_statement_sha256": "5f76aa30dcd996a4c67851981f5e05b183386b6baae23298b2c6b7671c1f55b2",
+    "reviewed_statement_sha256": "404f1d8284f88ada2eb5849c1096f071dc72d6cf0f89966a296749c61a2d48b1",
     "slug": "phase-root-order-classification-at-two-and-odd-prime-sites",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

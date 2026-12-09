@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "d696714f4c538b022cbc3be5ddb4c581f8e12702064a8795dae6754de0dbd348",
+      "content_sha256": "1f2dc8a82eef9c7953865391a55783f007f5f15491858c21e2036aaf4450a6ad",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_03.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"

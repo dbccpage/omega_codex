@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/LggrRecovery/Batch01/Reports.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/Batch01/Reports.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrRecovery.Batch01.Reports",
       "receipt_path": "dag/derivations/integration/lggr_recovery_batch_01/reports/evidence/execution/lean_receipt.json",
@@ -45,22 +45,21 @@
       ]
     },
     {
-      "bound_sha256": "664c82dfcafc8a9b098d27d131477d8ae1c0bacc5ab057179e766110183a0f0a",
+      "bound_sha256": "669925b612fc9e21de38134f723b0c6ab6a7b871a51ec21e49902f301880933d",
       "crate": "checks_g05",
       "file": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_batch01_lean.json",
       "role": "rust_check",
       "target": "test:test_lggr_batch01_lean"
     },
     {
-      "content_sha256": "9a1e33f455d6e3b8f2d9b3acbf1f3d7fa18a67cfed3ef4dbe4edfc5e9f7236eb",
+      "content_sha256": "97c5baf51f85cc89141ba1a2ca7a355ae3a002a98ac338fe8056814f0a5f2f64",
       "kind": "local_disk",
       "path": "dag/derivations/integration/lggr_recovery_batch_01/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7d2ea7cccb8bf3bad3b9431345cb3e434919f134fd7664ee1ebd2e6857a542e1",
+      "content_sha256": "9ead836d52ee936341a71f9bed05779acfa6b837031ca5f0366d0901a1034c69",
       "kind": "local_disk",
       "path": "dag/derivations/integration/lggr_recovery_batch_01/reports/review.md",
       "role": "document_reference"
@@ -70,7 +69,7 @@
   "claim_role": "verification",
   "code": "LGGR-BATCH01-REPORTS",
   "defines_terms": [],
-  "gate_status": "APPROVED",
+  "gate_status": "LEGACY_UNATTESTED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -90,7 +89,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/LggrRecovery/Batch01/Reports.lean (imports FiberMinimaxAcceptor (DER-153)). (1) Collisions refute decoders and survive postprocessing, report-only evaluation misses one case, collisions are monotone, and the streaming verdict has a ceiling (collision_refutes_decoder, postprocessing_preserves_collision, report_only_misses_one, collision_monotonicity, postprocessing_preserves_trace_collision, streaming_verdict_ceiling, postprocessor_preserves_equal_observations). (2) Boolean defects: the product and local defects lie in a trichotomy, the local defect is -1 exactly at the stated case, three defects can leave the trichotomy, a zero defect is not both pass, and a product equal to the global verdict forces zero (product_defect_trichotomy, local_defect_trichotomy, local_defect_neg_one_iff, one_one_zero_witness, three_defects_can_leave_the_trichotomy, zero_defect_not_both_pass, product_equal_global_forces_zero). (3) A copied validator fails a peer, disagreement blocks a factor, and carrier-local disagreement forces a nonzero global defect when the local verdict is constant on the carrier (copied_validator_failing_peer, disagreement_blocks_factor, carrier_local_disagreement_forces_ngd). (4) Samples: the phone sample has totals (1, 3, -2), and a zero aggregate is not pointwise zero (sample_global_minus_local, zero_aggregate_not_pointwise, phone_totals). (5) Descent: a query factors through a report exactly when it is constant on fibres given a section of the image, distinct weights change a nonzero score, preserved triples preserve the defect, constant rejection is not adequate and zero-preserving acceptors accept the zero fibre (factors_constant_on_fibres, weight_changes_nonzero_score, preserved_triple_preserves_defect, constant_rejection_is_not_adequate, zero_preserving_accepts_zero_fibre); sum helpers sumInt_map_sub, sumInt_append, sumInt_map_mul, flatMap_mul_sum, boundary_product_sum. LGGR-PII-M3, LGGR-PII-M4 and LGGR-PVIII-C-11 stay open.",
   "statement_sha256": "e4e930c70ce24729f950d34f03a28c3874d24bf643fc30941eada013a642ca25",
@@ -102,7 +101,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "report-collision-controls-boolean-defects-and-conditional-descent",
       "role": "primary",
-      "statement_sha256": "f807084b39d55a67aaf754f69fa1462d105d404668e30cd7f5e535ad53583fbd",
+      "statement_sha256": "e4e930c70ce24729f950d34f03a28c3874d24bf643fc30941eada013a642ca25",
       "system": "MSC2020"
     },
     {
@@ -111,7 +110,7 @@
       "label": "Communication, information",
       "review_slug": "report-collision-controls-boolean-defects-and-conditional-descent",
       "role": "secondary",
-      "statement_sha256": "f807084b39d55a67aaf754f69fa1462d105d404668e30cd7f5e535ad53583fbd",
+      "statement_sha256": "e4e930c70ce24729f950d34f03a28c3874d24bf643fc30941eada013a642ca25",
       "system": "MSC2020"
     },
     {
@@ -120,13 +119,13 @@
       "label": "Enumerative combinatorics",
       "review_slug": "report-collision-controls-boolean-defects-and-conditional-descent",
       "role": "secondary",
-      "statement_sha256": "f807084b39d55a67aaf754f69fa1462d105d404668e30cd7f5e535ad53583fbd",
+      "statement_sha256": "e4e930c70ce24729f950d34f03a28c3874d24bf643fc30941eada013a642ca25",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Postprocessing preserves report collisions. The bundle also records pointwise defect cases, finite counts and the factor criterion using a section of the attained image.",
-    "reviewed_statement_sha256": "f807084b39d55a67aaf754f69fa1462d105d404668e30cd7f5e535ad53583fbd",
+    "reviewed_statement_sha256": "e4e930c70ce24729f950d34f03a28c3874d24bf643fc30941eada013a642ca25",
     "slug": "report-collision-controls-boolean-defects-and-conditional-descent",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

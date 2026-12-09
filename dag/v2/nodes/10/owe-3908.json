@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): On K^3=Q(i)^3: (a) nine-ray tomography: values on e_j, e_j+e_k, e_j+i e_k determine a unique Hermitian trace-one rho, so signed (resp. nonnegative) frame-function rigidity is equivalent to vanishing of every (resp. every bounded) weight-zero frame function vanishing on those nine rays; (b) since 3 is inert in Z[i], v_3(|z|^2) is even, |det[u,v,w]|^2=N(u)N(v)N(w) on frames, so 0 or 2 frame vectors have odd v_3(N); the 3-adic sign of the first 3-leading coordinate defines s3 in {-1,0,1}, a weight-zero frame function vanishing on the nine rays, with s3(1,1,1)=1; hence exoticQi3=(1+s3)/3 is a nonnegative non-quadratic frame function on Q(i)^3 (and, restricted to real vectors, on Q^3). Same for p=7,11 (s7, s11 linearly independent). s3 is eliminated by archimedean continuity at e1, by projector linearity, or by a pure pole and nonnegativity. (c) the exotic Q^3 function of Theorem A has no signed extension to Q(i)^3 (277 vectors, 210 frames, integer certificate summing to 0=32). Listed in the legacy claim map tfqm_pfprust_2026-11-11/tfqm_other-0.map.json as tfqm_other-0/qi3-padic-residual-s3; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "845ae1a92ccf23d4143a5244c708f563015cbe055195ee3bb4c2925e1b525f05",

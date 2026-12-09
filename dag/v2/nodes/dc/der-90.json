@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/ApartnessSchemaPrices.lean",
+      "file": "fm/lean/AnomalonCosmos/ApartnessSchemaPrices.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ApartnessSchemaPrices",
       "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_apartness_schema_prices_verification.json",
@@ -30,7 +30,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "a487088c05028f182a4b4fa4a3b38ae3acbd8018401cc1a3874e44a9b42dd6de",
+      "bound_sha256": "2bdd2237ca3597e48f9f8f50038af30a547b6c9351ee837a06b06f2408460e7a",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/tests/test_apartness_schema_prices_mutations.rs",
       "kind": "rust_check",
@@ -38,12 +38,12 @@
       "target": "test:test_apartness_schema_prices_mutations"
     },
     {
-      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a125cf2d79262ac7218d4b0ea7d0a16dbf55cbd51b2aca6df4bc3360903b58d7",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/distinction.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_distinction"
+      "target": "file:distinction"
     },
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
@@ -52,7 +52,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -92,7 +92,7 @@
     "N03",
     "N04"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/ApartnessSchemaPrices.lean: states the logical price of observer-apartness schemas quantified over every observer DiffObs X R over every Type. Cotransitivity of every observer apartness is equivalent to WLEM (forall P, not P or not not P) (cotrans_schema_iff_wlem); stability of every observer zero relation is equivalent to DNE (stability_schema_iff_dne); locatedness of every observer apartness implies WLEM (located_schema_implies_wlem). WLEM and DNE are the price of the schema, never hypotheses. Pointwise decidability discharges the laws at a single observer (located_of_decidable, obsApart_cotrans_of_decidable); the concrete Bool fixture boolObs is cotransitive and located by decide, and an oriented one-edge relation on three points is not cotransitive (oriented_not_cotrans), so the cost lies in the unrestricted schema. OPEN: the converse of located_schema_implies_wlem (WLEM to the locatedness schema) is not carried; it would need a function-comprehension principle beyond WLEM, and no finite countermodel can settle it because every decidable relation is located. The four legacy Bl cells (A, Bs, Bc, F into Bl) therefore stay OPEN and must not be read as refuted or as independence results.",
   "statement_sha256": "63019bacd4527f074e114f2bd83be795d537f4cfec4bf666ee98199f626c986c",
@@ -104,7 +104,7 @@
       "label": "General logic",
       "review_slug": "logical-strength-of-unrestricted-apartness-schemas",
       "role": "primary",
-      "statement_sha256": "b9a3bc270fb97cc8d8e7796f030d80fc20e2c36064707835f56b24dc78cdccc0",
+      "statement_sha256": "63019bacd4527f074e114f2bd83be795d537f4cfec4bf666ee98199f626c986c",
       "system": "MSC2020"
     },
     {
@@ -113,7 +113,7 @@
       "label": "Proof theory and constructive mathematics",
       "review_slug": "logical-strength-of-unrestricted-apartness-schemas",
       "role": "secondary",
-      "statement_sha256": "b9a3bc270fb97cc8d8e7796f030d80fc20e2c36064707835f56b24dc78cdccc0",
+      "statement_sha256": "63019bacd4527f074e114f2bd83be795d537f4cfec4bf666ee98199f626c986c",
       "system": "MSC2020"
     },
     {
@@ -122,13 +122,13 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "logical-strength-of-unrestricted-apartness-schemas",
       "role": "secondary",
-      "statement_sha256": "b9a3bc270fb97cc8d8e7796f030d80fc20e2c36064707835f56b24dc78cdccc0",
+      "statement_sha256": "63019bacd4527f074e114f2bd83be795d537f4cfec4bf666ee98199f626c986c",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Quantifying over all observer types turns the named apartness and stability schemas into weak excluded middle and double-negation elimination. Pointwise decidability has its own scope.",
-    "reviewed_statement_sha256": "b9a3bc270fb97cc8d8e7796f030d80fc20e2c36064707835f56b24dc78cdccc0",
+    "reviewed_statement_sha256": "63019bacd4527f074e114f2bd83be795d537f4cfec4bf666ee98199f626c986c",
     "slug": "logical-strength-of-unrestricted-apartness-schemas",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

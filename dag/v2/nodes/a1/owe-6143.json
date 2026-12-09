@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -24,7 +24,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Found: Level 9/10 docs cited 4 Lean theorems that exist nowhere; packet 17 used CRC32 where SHA-256 was specified; packet 19 gave P(2)=2 for radius 2; packet 21 declared 5/288, recomputed -5. Legacy source: pfp/infrastructure/tower_evidence/reach/INJECTIONS.md:Round P2 anti-evidence table. Listed in the legacy claim map legacy_2026-11-10/PFP-34.map.json as PFP-34/anti-evidence-doc-and-packet-errors; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "b4ca6f6018adf5ae9f20f80ed47c5eee486adb616d2f4990437928a131c8c72b",

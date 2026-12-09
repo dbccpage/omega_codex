@@ -1,15 +1,15 @@
 {
   "artifacts": [
     {
-      "content_sha256": "eab72f9ff46af6fdda9113cdd8b42346db44d25730861c3d19061a140b77a1c3",
+      "content_sha256": "cbdae1695e7e41b66dbd96088350f8ec70abf2452e0badebe887ee136ea5769c",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10525_papers009to014.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Paper 012 repair notes, biological adaptation notes, control-search notes, and institutional presentation notes are social or empirical prose rather than finite Bool or Int identities. The pedagogy note in paper 010 is the same kind of prose. They stay owed because those readings are not finite-carrier statements in CognitiveWarfare.Papers009to014. The finite inquiry fixtures are DER-10527. The fixed-bit side bound stays at DER-209. The obligation sketch beside paper 012 is recorded at DER-10521.",
   "statement_sha256": "8768102ce9f599d0572539227d64b77c1a2295c7df07a23016dbb3e2b6f317fd",

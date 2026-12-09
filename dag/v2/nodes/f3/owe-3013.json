@@ -56,7 +56,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-11514",
       "edge_note_sha256": "25a64cda4029351c0e9a4c6de9935617406b1f969528cf0a5203f80eb3474041",
-      "statement_sha256": "816e2add1bc6e8c997b0a4a115aa7163e6217d7b5173758adc91970c8f0b8a01"
+      "statement_sha256": "501932a95a190a8e3698ce8a2e7a9e49156ae945d2b9b0a29393fe3d2a26102d"
     },
     "rationale": "The checked algebra retains the amplitude Laplacian together with the Hamilton-Jacobi and continuity terms.",
     "reviewed_statement_sha256": "4aa0195f4c8100f3e57115f66bd30a8e9a130f714555f285be8808a03c6dff71",

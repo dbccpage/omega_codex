@@ -57,21 +57,20 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "22ac28c33f6a82499e23650f9a0ab971bfb7294154020c9ad0d54f50db3b8dfb",
+      "bound_sha256": "171e9c11a7015608c8297be25ba0a5016abe1f96c89237ecbb7e795100b28cae",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_twoness_supply_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_twoness_supply_mutations.json",
       "role": "rust_check",
       "target": "test:test_twoness_supply_mutations"
     },
     {
-      "bound_sha256": "7cfe1b08df25c35f2808cb2893b92bf56ef362c671ab0cc2b1ad404edf5a6dc7",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "e618a7978e2be24f18e7fb859e095055a4ebcd72543dc1ac37d39eb88b49c1a0",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/supply.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_supply"
+      "target": "file:supply"
     },
     {
       "content_sha256": "4ebf06e5148ef7923fbb0b5e703322337a7694bfb5d89aea6db19c79d1911e70",
@@ -80,13 +79,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "57942847ad2a16704808f7830b5840b4716681225c41a02c6a8219ed5cdaf9c8",
+      "content_sha256": "68f68e3c76eb464461fec825a0cd52af34e32bea980294645754b50bf1a90bb9",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/codex_spine.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e5dd6504ed27baeccb978546e19134e007f6b54abfbf1f9c58b5df930be7b480",
+      "content_sha256": "c0bd803f08f540560a024f1022e443e0b7ae079ac61ca6a19994d9cb40cde12b",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_401_twoness_supply_embedded_bool_three_classes.md",
       "role": "document_reference"
@@ -130,7 +129,7 @@
     "N03",
     "N05"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/TwonessSupply.lean (formal distinction only; every statement that something is not obtained is relative to a stated comparison class): for a pair a, b of one carrier, a != b is one proposition with: a predicate holds of a and not of b; an irreflexive relation relates a to b; a map into some type separates them; an injective map from Bool sends false to a and true to b (ne_iff_pred_separates, ne_iff_irrefl_related, ne_iff_readout, ne_iff_bool_embeds); a carrier has an irreflexive relation with a related pair exactly when Bool embeds in it (floor_supply_iff_bool_embeds). Class 1, maps: inequality is reflected by every map and a carrier with at most one point maps onto carriers with at most one point only (ne_reflected, atMostOne_image, atMostOne_of_onto, two_of_onto). Class 2, properties kept along the morphisms of DER-102: every pointed witnessed relation has exactly one morphism to the one-point reflexive object, onto (loop_terminal, one_point_quotient), so no such property holding of some object implies that the designated points differ (two_not_from_forward_property). Class 3, type formers: over a sort with at most one point, carriers coded by Unit, Empty, product and function space have at most one point (interp_atMostOne, no_floor_on_code), likewise subtypes, quotients, dependent pairs and dependent functions; the closure stops at sum, Prop and two-constructor inductives (sum_two, prop_two, bool_two, option_two). Reading A holds on Prop pointed at False, True with no inductive two-point type (propSetting_a): a supply swap. Unshared ends over a label sort are irreflexive exactly when the labels differ (label_ends_irrefl_iff). A Boolean map separating every distinct pair of every carrier gives WLEM and follows from BoolComp (boolSeparation_wlem, boolSeparation_of_boolComp). NO-GO in the three classes; two-ness is not derived from less; no statement about constructions outside the classes.",
   "statement_sha256": "3b1233c0824124318944b8823dc84a939373b92a273f418e132faec2fc9b8265",
@@ -142,7 +141,7 @@
       "label": "Type theory",
       "review_slug": "two-point-floor-equivalent-to-a-boolean-embedding",
       "role": "primary",
-      "statement_sha256": "124d025879b3d5c28780f06ef40e6bb30925c7f63900dbe09783e85033d15c6f",
+      "statement_sha256": "3b1233c0824124318944b8823dc84a939373b92a273f418e132faec2fc9b8265",
       "system": "MSC2020"
     },
     {
@@ -151,7 +150,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "two-point-floor-equivalent-to-a-boolean-embedding",
       "role": "secondary",
-      "statement_sha256": "124d025879b3d5c28780f06ef40e6bb30925c7f63900dbe09783e85033d15c6f",
+      "statement_sha256": "3b1233c0824124318944b8823dc84a939373b92a273f418e132faec2fc9b8265",
       "system": "MSC2020"
     },
     {
@@ -160,13 +159,13 @@
       "label": "Proof theory and constructive mathematics",
       "review_slug": "two-point-floor-equivalent-to-a-boolean-embedding",
       "role": "secondary",
-      "statement_sha256": "124d025879b3d5c28780f06ef40e6bb30925c7f63900dbe09783e85033d15c6f",
+      "statement_sha256": "3b1233c0824124318944b8823dc84a939373b92a273f418e132faec2fc9b8265",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The supplied irreflexive witness is equivalent to a host Boolean embedding. The map, invariance and former comparisons have separately declared classes.",
-    "reviewed_statement_sha256": "124d025879b3d5c28780f06ef40e6bb30925c7f63900dbe09783e85033d15c6f",
+    "reviewed_statement_sha256": "3b1233c0824124318944b8823dc84a939373b92a273f418e132faec2fc9b8265",
     "slug": "two-point-floor-equivalent-to-a-boolean-embedding",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

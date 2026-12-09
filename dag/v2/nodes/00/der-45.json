@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/PrimitiveTermsFloor.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/PrimitiveTermsFloor.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.PrimitiveTermsFloor",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_primitive_terms_floor_verification.json",
@@ -46,12 +46,12 @@
       "target": "test:test_wdp_earlier_layers_suites"
     },
     {
-      "bound_sha256": "f14c4e2e3f7a5ae52a13b5002a8fb6e99e62f0326b3f36c08bfee5420f2a3cc2",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a84cf8949725f948029a1d4e0d21d470ffe7b3738064b6e3d93d5b0db3273a79",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/floor.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_floor"
+      "target": "file:floor"
     },
     {
       "content_sha256": "8493f537d0daddcc1256118004454e189f84bece842fc102286c0a784fc38dd0",
@@ -60,13 +60,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
+      "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -109,7 +109,7 @@
     "N05",
     "N12"
   ],
-  "revision": 5,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/PrimitiveTermsFloor.lean, establishes the primitive terms floor showing that an empty supply admits no witness token, every inhabited distinction or pair witness requires explicit supplied terms, and no internal re-indexing or projection creates an inhabited off-diagonal distinction from an empty or un-supplied carrier.",
   "statement_sha256": "c22b99c5ba044645df501f1abb6dba7b6c3c90a561a3a96b1affdbb510eb472b",
@@ -121,7 +121,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "supplied-witnesses-and-nonempty-distinction",
       "role": "primary",
-      "statement_sha256": "8f6f6d1483d5bfcb566ab5996d8f45ecabd8a9372ac8dbb9a65d52880d8ab375",
+      "statement_sha256": "c22b99c5ba044645df501f1abb6dba7b6c3c90a561a3a96b1affdbb510eb472b",
       "system": "MSC2020"
     },
     {
@@ -130,13 +130,13 @@
       "label": "Type theory",
       "review_slug": "supplied-witnesses-and-nonempty-distinction",
       "role": "secondary",
-      "statement_sha256": "8f6f6d1483d5bfcb566ab5996d8f45ecabd8a9372ac8dbb9a65d52880d8ab375",
+      "statement_sha256": "c22b99c5ba044645df501f1abb6dba7b6c3c90a561a3a96b1affdbb510eb472b",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "An exhibited irreflexive relation needs distinct endpoints. Empty or subsingleton carriers obstruct witness supply, and identifying the endpoints obstructs preservation of irreflexivity.",
-    "reviewed_statement_sha256": "8f6f6d1483d5bfcb566ab5996d8f45ecabd8a9372ac8dbb9a65d52880d8ab375",
+    "reviewed_statement_sha256": "c22b99c5ba044645df501f1abb6dba7b6c3c90a561a3a96b1affdbb510eb472b",
     "slug": "supplied-witnesses-and-nonempty-distinction",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

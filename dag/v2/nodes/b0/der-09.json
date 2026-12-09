@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/RetentionAndRefusal.lean",
+      "file": "fm/lean/AnomalonCosmos/loose_files/RetentionAndRefusal.lean",
       "kind": "lean_decl",
       "module": "RetentionAndRefusal",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/retention_and_refusal_verification.json",
@@ -103,7 +103,7 @@
     "N12",
     "N24"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On duplicate inputs, silent refusal and external meta-markers leave data state unchanged; fact-bit recording mutates state without growing the item carrier; untagged and tagged reification grow the carrier by 1 while the tag bit separates their outputs.",
   "statement_sha256": "3049bf4a54745b1d1a719587123fdf342ae8dce3c3933a7f8d640c94dfffdd03",

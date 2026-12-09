@@ -157,7 +157,7 @@
     "N12",
     "N17"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Because S2Bool has exactly two elements and C2 has one non-identity involution, any post-seal growth beyond cardinality 2 requires choosing at least one unfreezing mechanism: carrier multiplicity |alpha| >= 3 (M1), an indexed family of regimes/contexts (M2), or an external step/history index (M3).",
   "statement_sha256": "720792d75824ec75430d85c0782cd287d316df2a01cb3817618d899f673dd697",

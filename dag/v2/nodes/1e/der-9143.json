@@ -4,12 +4,12 @@
       "allowed_axioms": [
         "Quot.sound"
       ],
-      "file": "fm/lean/WitnessedDifference/FirstThings.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/FirstThings.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.FirstThings",
       "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/relocation/first_things_verification.replay-2026-11-24.json",
       "role": "primary_lean_proof",
-      "source_sha256": "2c9743d6c3998452c15b118f5b9b0e3ff2127535ff116b0214ba745b4f95ed17",
+      "source_sha256": "e30c89c6103519573ce541eddc96fb2a1d4a156abcef359f70d0fe4be9b407c3",
       "theorems": [
         "floor_has_two_ends",
         "decidable_two_ends_supply_floor",
@@ -29,19 +29,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "7282c2a26b00e43818ae7c3ce927a790cea67c291f7cb7564ca3da27ec262724",
+      "content_sha256": "f3ab6f8831f19e1417d171dd9ca6c39d3dd047970dbef782a77fd3039a283fd3",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/owe_05/der_9143_first_things.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "367a1a13c79cce8e8dc825bb053cef2eb81f47a0e39d3bbaa2d0a009c04af161",
+      "content_sha256": "9fd940b12a831dfd84d2e18ab5efc2aa3ec47a46ff2aa35660205417fbf40b6b",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/owe_05/review.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4a2bae9d9da079a19c029e49f85432e8cbc9551745a68fbb4a2814020678d9bf",
+      "content_sha256": "0eb85327de927b9865374fcbfda55c320900e610bbc06b86bd768715d643c94b",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/owe_05/evidence/floor_census.json",
       "role": "document_reference"
@@ -51,7 +51,7 @@
   "claim_role": "characterization",
   "code": "INSCRIPTION-AND-SUPPLIED-FLOOR",
   "defines_terms": [],
-  "gate_status": "NEEDS_RE_REVIEW",
+  "gate_status": "APPROVED",
   "holds_on": [
     "S0_lean_core_host",
     "U0_free_single_orbit"
@@ -78,7 +78,7 @@
     "N00",
     "N03"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "A free partner covering one orbit gives a carrier covered by two distinct ends. That propositional pair suffices for a unique unordered occurrence, and with decidable equality it gives existence of a free partner structure. A symmetric irreflexive relation with a covering edge is exactly inequality. The raw inscription alone does not decide which supplied carriers admit the floor. Given either a propositional two-point carrier or a supplied U0, the literal inscription denotes the corresponding unique exchange class under the stated rule. Rust checks 289 maps and 66,067 relations on carriers of sizes zero through four, as well as four spelling refusals. The license to supply the floor remains owed.",
   "statement_sha256": "91451a281555b05dd6b7bbe51c462d1fec24f387f735541322859d5cc7789112",

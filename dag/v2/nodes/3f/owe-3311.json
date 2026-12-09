@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "content_sha256": "b2561ae0f7d7167342d4c2b57960b493c5ac76e34596afc50badc828ab3afa51",
       "kind": "local_disk",
       "path": "dag/derivations/integration/shortlist_44/README.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Algebraic topology",
       "review_slug": "chord-square-circuit-face-defect",
       "role": "primary",
-      "statement_sha256": "e8d55830019fe06cceeed953aa3075c4692f8fea1c907cc41233ae982e7c1783",
+      "statement_sha256": "a370752d0a1e0b941c054093acacf6f87c3de5cbdd6d7a64a96518d594520e23",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "General logic",
       "review_slug": "chord-square-circuit-face-defect",
       "role": "secondary",
-      "statement_sha256": "e8d55830019fe06cceeed953aa3075c4692f8fea1c907cc41233ae982e7c1783",
+      "statement_sha256": "a370752d0a1e0b941c054093acacf6f87c3de5cbdd6d7a64a96518d594520e23",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "4157890cdd0e187024c26abbe46fd0d7f1f9c84ac68204afeaf0bf65fa852cc2"
     },
     "rationale": "The original obligation and its recorded result both concern chord square circuit face defect.",
-    "reviewed_statement_sha256": "e8d55830019fe06cceeed953aa3075c4692f8fea1c907cc41233ae982e7c1783",
+    "reviewed_statement_sha256": "a370752d0a1e0b941c054093acacf6f87c3de5cbdd6d7a64a96518d594520e23",
     "slug": "chord-square-circuit-face-defect",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

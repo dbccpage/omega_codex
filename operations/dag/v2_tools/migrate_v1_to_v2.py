@@ -808,13 +808,23 @@ def migrate_v1_to_v2(
 
     total_theorems = sum(int(entry.get("theorems_checked", 0)) for entry in lean_inventory)
 
+    next_seq = 1
+    existing_manifest_path = out_dir / "manifest.json"
+    if existing_manifest_path.is_file():
+        try:
+            prev_seq = int(json.loads(existing_manifest_path.read_text(encoding="utf-8")).get("snapshot_seq", 0))
+            if prev_seq >= 1:
+                next_seq = prev_seq + 1
+        except (OSError, ValueError, TypeError, json.JSONDecodeError):
+            pass
+
     # Write manifest.json
     manifest = {
         "schema_version": SCHEMA_VERSION,
         "title": v1["title"],
         "description": v1["description"],
         "migrated_from_v1_sha256": v1_sha256,
-        "snapshot_seq": 1,
+        "snapshot_seq": next_seq,
         "sharding_spec": {
             "algorithm": "sha256_prefix",
             "prefix_hex_chars": 2,

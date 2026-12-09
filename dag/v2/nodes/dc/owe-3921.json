@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Section 5.4.1 Lindblad extension: ||L^dagger A_S|| <= |S| Lambda*, and the counting constants for (L^dagger)^2 are 2 Lambda*^2 and 6 Lambda*^2, with ||F''|| <= 12 Lambda*^2, so D >= nu t - 6 Lambda*^2 t^2. Without jumps Lambda* = 2g, and 6(2g)^2 = 24 g^2 recovers the Hamiltonian constant. On damped_pair, Lambda* = 3/2 exactly and the lower bound holds at four times. Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-1.map.json as wdp_functional-1/po000-lindblad-counting-constants; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "3bd05190ef1e489a052422e8bfdffaad465e7eb91bb8ddf30c5120a682256b6a",

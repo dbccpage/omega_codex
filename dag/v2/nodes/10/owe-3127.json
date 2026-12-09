@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "51b9056783d778775d36af762f52ca7d5c39765b8ea2d012a016b47666c5c3e1",
+      "content_sha256": "9613ef05f70d8010d30ec194363add956915d88f1d4b826f48fd4ad7cbbc3421",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/phase_kernels/finite_field_gauss_norm/README.md",
       "role": "document_reference"
@@ -33,7 +33,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-11515 (exact zero-float Rust GF(q) irreducible-polynomial checks for q in {3,5,7,9,11,13,25,27,49} in code/rust/src/spine/information/phase_kernels/finite_field_gauss_norm.rs and core-Lean 4.33.0 module PhaseKernels.FiniteFieldGaussNorm). Covers legacy recovered claim mub_numbertheory-2/odd-prime-power-weil-sum-check (tfqm_pfprust_2026-11-11/mub_numbertheory-2.map.json): GF(q) built from explicit irreducible polynomials with psi(t) = zeta_p^{Tr(t)} in Z[zeta_p]/Phi_p, checking unitarity and nontriviality of psi, orthogonality within each family with norm q, |<v_{a,b}, v_{a',b'}>|^2 = q for a != a', |<e_y, v_{a,b}>|^2 = 1, and q + 1 families (with R-basis spanning after inverting q, e.g., in Q(zeta_p)).",
   "statement_sha256": "df58c00665d35898a0c422ed011c7552ef931d4605d5cb8091582908967f2457",
@@ -72,7 +72,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-11515",
       "edge_note_sha256": "ebb4e1801a14f28a751c541e06d3856e07957227443769776334d9978acb251d",
-      "statement_sha256": "267ac51ade78c800647993e9c7b468882ac7fa2546e9b454e34693f239506fd4"
+      "statement_sha256": "b0d4336c173cfd18a8fef7b3d35b3becdf70065869a81a781d457f75b2645c45"
     },
     "rationale": "The native statement works on the declared finite-field terms. The exact Rust census uses the nine named field orders and pinned irreducible-polynomial data.",
     "reviewed_statement_sha256": "df58c00665d35898a0c422ed011c7552ef931d4605d5cb8091582908967f2457",

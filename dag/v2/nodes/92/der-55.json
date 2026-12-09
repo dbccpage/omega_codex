@@ -60,13 +60,13 @@
       "target": "test:test_wdp_layer6_suites"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
+      "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -128,7 +128,7 @@
     "N31",
     "OQ-02"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/HigherSimplicialCohomology.lean, extends the constructive simplicial cochain calculus to degree-2 and degree-3 cochains on the hollow tetrahedron boundary dDelta^3 ~= S^2, octahedron, and 4-simplex pentachoron Delta^4: checks tetrahedron, octahedron, and pentachoron Euler characteristics and chain boundary nilpotence d2 o d3 = 0 (tetrahedron_euler_characteristic, tet_chain2_ext, tet_chain1_zero_ext, tet_d2_comp_d3_nilpotent, tet_d2_boundary_cancellation, octahedron_euler_characteristic, oct_d2_boundary_cancellation, pentachoron_euler_characteristic), establishes H^2(dDelta^3; Z) ~= Z exactness iff bianchiCharge F = 0 via rooted primitive primHollowTet2, non-exact unit monopole witness, and weak/strong primal-dual L1 minimum defect min_{omega in C^1} ||F - d1 omega||_1 = |bianchiCharge F| (hollow_tet_exact_2cochain_iff_bianchi_zero, hollow_tet_monopole_nonexact_witness, hollow_tet_l1_weak_duality, hollow_tet_l1_strong_duality), derives d3 o d2 = 0 and 3-cocycle exactness ker d3 = im d2 on the 4-simplex pentachoron Delta^4 via cone primitive primPentachoron3 (pent_cochain3_ext, pentachoron_d3_comp_d2_zero, pentachoron_3cocycle_exact_iff), and verifies discrete Cayley transform norm and column-orthogonality identities (cayley_isometry_w0, cayley_isometry_w1, cayley_isometry_w2, cayley_isometry_w_neg1, cayley_isometry_w_neg2, cayley_orthogonality_general).",
   "statement_sha256": "e8c73c21ac40cd261aaf9e4ae06be195076e8400d13b5af9e48bda9ce54fca45",
@@ -140,7 +140,7 @@
       "label": "Algebraic topology",
       "review_slug": "higher-simplicial-cohomology",
       "role": "primary",
-      "statement_sha256": "c935f1777765840e898d85c2eb709b1d4869f115182e8e606086215342880fc8",
+      "statement_sha256": "e8c73c21ac40cd261aaf9e4ae06be195076e8400d13b5af9e48bda9ce54fca45",
       "system": "MSC2020"
     },
     {
@@ -149,7 +149,7 @@
       "label": "Mathematical programming",
       "review_slug": "higher-simplicial-cohomology",
       "role": "secondary",
-      "statement_sha256": "c935f1777765840e898d85c2eb709b1d4869f115182e8e606086215342880fc8",
+      "statement_sha256": "e8c73c21ac40cd261aaf9e4ae06be195076e8400d13b5af9e48bda9ce54fca45",
       "system": "MSC2020"
     },
     {
@@ -158,13 +158,13 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "higher-simplicial-cohomology",
       "role": "secondary",
-      "statement_sha256": "c935f1777765840e898d85c2eb709b1d4869f115182e8e606086215342880fc8",
+      "statement_sha256": "e8c73c21ac40cd261aaf9e4ae06be195076e8400d13b5af9e48bda9ce54fca45",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The hollow tetrahedron provides a degree-two obstruction. Rooted exactness on the filled simplex and orthogonality for a discrete Cayley transform are separate results.",
-    "reviewed_statement_sha256": "c935f1777765840e898d85c2eb709b1d4869f115182e8e606086215342880fc8",
+    "reviewed_statement_sha256": "e8c73c21ac40cd261aaf9e4ae06be195076e8400d13b5af9e48bda9ce54fca45",
     "slug": "higher-simplicial-cohomology",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

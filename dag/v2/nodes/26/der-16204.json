@@ -18,12 +18,12 @@
       ]
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "7571ac4a239d59e1eb463123bd6ee43d89997560998120fda5ee43e70b7c79e0",
@@ -32,19 +32,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "e22c82246931db5c88f55122d2fcd03e6c3a9036d8602374c375816c0a58679f",
+      "content_sha256": "f2dd029562e35e1b4dcc56222b25370c2e78b7c94b485beea196b62c06bb3d9d",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/repair.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "83b5684f2ecda1178f926108a91593924435890323fecfc319ebc073c337f42e",
+      "content_sha256": "224384ad0b1c97b9b1f03ddbe1620362429682ecfe0919399acfbc41ca4d5636",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16204_forest_cut_potential.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "2149724b539fdd7a279dfdbbb6ac0f1f6810967ee007e58a50ed36f3e387d37a",
+      "content_sha256": "d563f130e6a03918b6d0abe32a37b6efab555f4f76ba16c75fd52dd33c802c7c",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/atlas_summaries/der_16204_forest_cut_potential.md",
       "role": "document_reference"
@@ -70,7 +70,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 5,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "If each edge occurrence can be cut off from its other endpoint while preserving the sides of all remaining edges, every weighting is a potential difference over the integers and the rationals. The cited no-return-walk handoff also establishes both specializations directly. The Rust census checks edge lists of length 0 through 2 on vertices 0 through 2, with integer weights from -2 through 2 and reduced rational weights whose numerator is from -2 through 2 and whose denominator is 1 or 2: every such list that meets the cut condition has a potential, built by the same recurrence as the Lean proof, whose edge differences recover those weights; that census does not decide the claim for every forest or every weighting.",
   "statement_sha256": "9f44ae777561db476937898e7a8dff990409eb37118afa20f2299980973975cd",

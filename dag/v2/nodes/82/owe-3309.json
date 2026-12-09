@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "b5511fceeb179ba1c3161a7c20babff031d42fb459592baed57f9ed9dfc2afa6",
+      "content_sha256": "e74a91516fa25355e8655cf1844ca36e838726a3a101132dccf5ea9084a08ff8",
       "kind": "local_disk",
       "path": "dag/derivations/integration/omega_products_2026-11-13/s3/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Combinatorial optimization",
       "review_slug": "accepted-c5-repair-evidence-and-minimum-edit-cost",
       "role": "primary",
-      "statement_sha256": "7addf043d77556852ade64fa157e48c6e283053b9467db18698728957524f283",
+      "statement_sha256": "99bbc735b37b3e72ba1a6e84a4214855981f6ba6185f78f8812f2bb95f492838",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "accepted-c5-repair-evidence-and-minimum-edit-cost",
       "role": "secondary",
-      "statement_sha256": "7addf043d77556852ade64fa157e48c6e283053b9467db18698728957524f283",
+      "statement_sha256": "99bbc735b37b3e72ba1a6e84a4214855981f6ba6185f78f8812f2bb95f492838",
       "system": "MSC2020"
     },
     {
@@ -62,7 +62,7 @@
       "label": "Graph theory",
       "review_slug": "accepted-c5-repair-evidence-and-minimum-edit-cost",
       "role": "secondary",
-      "statement_sha256": "7addf043d77556852ade64fa157e48c6e283053b9467db18698728957524f283",
+      "statement_sha256": "99bbc735b37b3e72ba1a6e84a4214855981f6ba6185f78f8812f2bb95f492838",
       "system": "MSC2020"
     }
   ],
@@ -74,7 +74,7 @@
       "statement_sha256": "413b78bb059a02795e62f6d834c2f3df34319dd18955ea7c40e2ccd1fc696655"
     },
     "rationale": "Preparation preserves the board, offers and budget. Acceptance binds the edit to the context, offer and ledger and gives minimum cardinality in the feasible C5 class.",
-    "reviewed_statement_sha256": "7addf043d77556852ade64fa157e48c6e283053b9467db18698728957524f283",
+    "reviewed_statement_sha256": "99bbc735b37b3e72ba1a6e84a4214855981f6ba6185f78f8812f2bb95f492838",
     "slug": "accepted-c5-repair-evidence-and-minimum-edit-cost",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

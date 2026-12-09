@@ -40,23 +40,23 @@
       ]
     },
     {
-      "bound_sha256": "a65041a4d779e3f0f9ebbf268b5418cb3ea190b5cd23690fdc1cbd5117c47dce",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "fa88f26ccfca4f57189f9f0e801b6dd35ebab855a7d3fbd484c9bd7d2fdfbb7f",
+      "crate": "workspace",
       "file": "code/rust/tests/cw_deficiency_lp.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:cw_deficiency_lp"
+      "target": "file:cw_deficiency_lp"
     },
     {
-      "content_sha256": "242b678f66a2809ab46dda5442f1a756475dc702df6e7522f82311ed40e48e4e",
+      "content_sha256": "dabe82de3a11c839bc48b64d8b30997a3140d387134496bca98c4d1cb57896b6",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10545_deficiency_lp.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -78,7 +78,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For a denominator d and a left mass at most d, d is at most twice the larger output mass, with agreement when the two masses agree and a strict gap when they differ. The pairs with d from 1 through 32 number (32*33)/2 + 32 = 560. The identity rows on masses (4,0) and (0,4) and the noisy rows (3,1) and (1,3) reproduce those images. On output masses at most 4 the signed pair identities close, and for every source mass below 9 the larger absolute deviation is at least four times the output gap. Three nonnegative integers are at most three times their maximum. Every split of 3 into three parts at most 3 has maximum residual 2, and 2*3 = 3*2. For a at most D and b at least 0, D is at most the larger of 4*D - 3*a - b and a + 3*b, and both sides equal D when a = D and b = 0. The erasure rows include 5*1 + (-1)*5 + 1*10 = 5*2 and (-2)*5 + 5 + 5 + 0 = 0. The dual columns include (-2)*(-1) + (-2)*(-1) = 4. The certificate ratio is 5*4 = 10*2, and the fifth-row move (-2)*4 + 5 + 5 + 0 equals 2, which differs from 0. These are finite identities in CognitiveWarfare.DeficiencyLp. Bell checks stay at DER-200.",
   "statement_sha256": "819c3e4b4d9d09e9892208fb6c03cb1c5197fec0501f8c00e1e63de7cb6abe1a",

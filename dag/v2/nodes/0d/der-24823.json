@@ -17,7 +17,7 @@
       ]
     },
     {
-      "content_sha256": "7cca26ebc212af1a5952a35bf038467e9698293b4b7cbd1145163b22285a4b28",
+      "content_sha256": "fa975d5f44a1c32ea7894bad3852003696636b08f6092b4acf0c554c4d29ae28",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
       "role": "document_reference"
@@ -25,11 +25,11 @@
     {
       "content_sha256": "463dfa2c40bfea14bac4ff8fcd92046181a52ea943df555ac74470faff0d6c23",
       "kind": "local_disk",
-      "path": "code/rust/sciences/physics/quantum_physics/mub/examples/grade_one_remaining.rs",
+      "path": "code/rust/math/mub/examples/grade_one_remaining.rs",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7943d902007ae760af1851d258b7ebc944d6e3db43f4c6836928ab3d9474c164",
+      "content_sha256": "745d58c54cbc01a6de1a7c7a3a3bb3feaed92071167855f2e53bb1fffde6e7b9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md",
       "role": "document_reference"
@@ -37,7 +37,7 @@
     {
       "content_sha256": "5b9646214604913fc328ae7a66a4a96f8cabd8307897ff332f75a33c50e2eec2",
       "kind": "local_disk",
-      "path": "code/rust/sciences/physics/quantum_physics/mub/native/d6_exact_tangent_obstruction.rs",
+      "path": "code/rust/math/mub/src/d6_exact_tangent_obstruction.rs",
       "role": "document_reference"
     }
   ],
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The canonical triple gives an 18×12 exact Jacobian. The nonzero phase vector iv is in its kernel since the squared-modulus derivative is proportional to a(−b)+ba. Rank–nullity gives rank ≤11 and cokernel dimension ≥7.",
   "statement_sha256": "49ccd2c3f9200144e7c454520d400f11a09b4dac71e980f87bdecb5f6f41ad8d",

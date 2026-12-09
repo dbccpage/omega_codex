@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "21e16482826d3c5eaff11c043e56d8faff38fb1b1df52f0b1b64e9cc2b319927",
+      "content_sha256": "e17f49bdd685a121c27e7f6b5bdaca156f8931c06ae1017492e2ca028324c895",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "small-rational-laplace-determinants",
       "role": "primary",
-      "statement_sha256": "ab8b9560c9486d365cfc71b1c67740e86978ccb8856d38abdea4a991716829b9",
+      "statement_sha256": "2e2cc58ee59d51321f1fc1e09ca3463ab45277f5fcdaf92d398994b4aa3c754d",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Ordered fields",
       "review_slug": "small-rational-laplace-determinants",
       "role": "secondary",
-      "statement_sha256": "ab8b9560c9486d365cfc71b1c67740e86978ccb8856d38abdea4a991716829b9",
+      "statement_sha256": "2e2cc58ee59d51321f1fc1e09ca3463ab45277f5fcdaf92d398994b4aa3c754d",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "e048989b35a73780c432a2f018ad908413b40bf9a600216e1ad7b78c791bee00"
     },
     "rationale": "The original obligation and its recorded result both concern small rational laplace determinants.",
-    "reviewed_statement_sha256": "ab8b9560c9486d365cfc71b1c67740e86978ccb8856d38abdea4a991716829b9",
+    "reviewed_statement_sha256": "2e2cc58ee59d51321f1fc1e09ca3463ab45277f5fcdaf92d398994b4aa3c754d",
     "slug": "small-rational-laplace-determinants",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

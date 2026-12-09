@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): If w(concat r l) = wR r · wL l, the sum of w over all listed concatenations equals Σ_b (Σ wR)(Σ wL) (integer path-kernel product of sums). Legacy source: papers/010_lggr_i_evaluated_path_kernels/lean4/03c_g1_set_isomorphism.lean:raw_kernel_composition_under_G1_G2_G3; 03b_product_of_sums.lean:kernel_composition_under_G1_G2_G3. Listed in the legacy claim map legacy_2026-11-10/LGGR-01.map.json as LGGR-01/epk-kernel-composition; main carries only a special case or weaker form (DER-162). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "7a10231708ab08cf0e615e241b9bb52c17e0e5684e2927fcc9e61c25be189abd",

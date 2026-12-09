@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "0e97ef2151008f46748b3936910899201d4cb9b9f20d93a9dea402e34c4c495b",
+      "bound_sha256": "ee559d866199fc2d6696a3b58fc06f302e80761f72b9ba24e298d8b186de4b4a",
       "crate": "tfqm_engine_integration_tests",
       "file": "code/rust/tests/ready_intake.rs",
       "kind": "rust_check",
@@ -15,13 +15,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "07e6d88bbe76601ebe1932dc0a51240a9f09e2a75a0c871c9a110aa55076d023",
+      "content_sha256": "a99f08d22c546bc72daf10b4883fa1e235df8622142e471f19ce6e99314f7d23",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "fdfa5079eb15f9bca0817414012c7b46524f5959af5e86d94a9921a399811ce3",
+      "content_sha256": "6a32d6579a7f97d5912a751be47268a8a847fe12644fe3482383b4895edf2dcd",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
       "role": "document_reference"
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The Peres 33 rays have 72 orthogonal pairs and 16 triads. Their joint Boolean constraint system is unsatisfiable.",
   "statement_sha256": "12435a64c45522d7726746e88e99354ddd10bcaa8f1c9e3a6f9f564e881c79a9",

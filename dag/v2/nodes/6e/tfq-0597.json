@@ -43,7 +43,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -57,21 +57,20 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7bc2a0552aeb250d8fdc75646bc0458ea213574b6f593e4ec1742f9db22d8420",
+      "content_sha256": "2e060865bccb81b7796990969a60eb101146843fcbc1a964dba16620e550c83e",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0597_wdp_ch20_relative_completeness_observer_indexing.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d2f7a00a8ffee3e93f89accef498a58c2f4f0eff4a0231562efd137472f42862",
       "kind": "local_disk",
-      "path": "code/rust/wdp/chapters/ch20_relative_completeness.rs",
+      "path": "code/rust/src/wdp/chapters/ch20_relative_completeness.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -109,7 +108,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Every history admitting a certificate transports soundly across faithful representations under observer indexing.",
   "statement_sha256": "cf6a8d59760539c983aec3589502754a814c0e06a56ac50f11260db8578b08ca",
@@ -138,7 +137,7 @@
     "comparison": {
       "basis": "shared-lean-declarations",
       "dag_id": "DER-41",
-      "statement_sha256": "eb13ceb915523cb50f66bc3353e9b6c91a51243ab7e658381588854fd55ca9cd"
+      "statement_sha256": "f4eae1ccf7692d03ebae4108424539fdfe66d5e729ef4b100b6a0245c2733ef4"
     },
     "rationale": "A finite history of transports preserves witness-system soundness given initial soundness and the declared transport fields. This scope is the every_history_sound statement.",
     "reviewed_statement_sha256": "cf6a8d59760539c983aec3589502754a814c0e06a56ac50f11260db8578b08ca",

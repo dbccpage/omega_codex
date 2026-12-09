@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "efa440ccd2520eef33d41fd0d19e7ab04c9ed7a9d2d221c7ccc4f4d4c5cde9cf",
+      "bound_sha256": "6999917f97a25c4994acfa6c7b6b917060e22745ab1f0bd3b22adfe1d8fa94e3",
       "crate": "checks_g08",
       "file": "code/rust/checks/checks_g08/tests/test_ready_followup_evidence.rs",
       "kind": "rust_check",
@@ -9,13 +9,13 @@
       "target": "test:test_ready_followup_evidence"
     },
     {
-      "content_sha256": "ec9ea609ea94a97ea2d1316b6418cd189f74e95dfe10d0c0e110e51f613a4861",
+      "content_sha256": "8eb1f1d913edfd31c4e1ea9ac2539d679584fc04900e50ebab9682ef60887d00",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "263ca9ce17591219bfc385b6c365bd0387cc8b51fc631e4cbe1915757d37aa7e",
+      "content_sha256": "2a6e2d1a1b21541c16236cddd396ea0e63997dedf4cce89f0f6261721bc02a81",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
       "role": "document_reference"
@@ -27,7 +27,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "0a96bf35e88a5b3de20bdf3b7cb090164d9eddfa335dd114a8b3c1a1f68a49b6",
+      "content_sha256": "8861a525c2756b77c828517f26360e3877bb35bffb7daa5924b2bf0a81a2675d",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/replay_census.py",
       "role": "document_reference"
@@ -52,7 +52,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Repeat the partition comparison with up to three data, one form, arity three and four instances. Both partitions have 57,266 classes on 338,650 regimes with zero falsifiers. In the separate seed-42 sweep of 10,000 higher-arity cases allowing two forms, both have 4,218 classes and zero falsifiers. Exhaustiveness applies to the one-form census. The two-form extension is sampled.",
   "statement_sha256": "f7a3a218b3599b97d8dd65963250a44e1248c6ffae112b8cc881615273338ce3",

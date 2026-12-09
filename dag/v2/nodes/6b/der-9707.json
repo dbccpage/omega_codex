@@ -81,7 +81,7 @@
       ]
     },
     {
-      "bound_sha256": "160a1f87a349d70d6554a18cbb967911da791d75c21755666d90bbf5d68a6bdc",
+      "bound_sha256": "8704cab9de5c2f56ff4344e3e64f3bbc3bd9180220aff759ff46f7a8f27ea487",
       "crate": "checks_g04",
       "file": "code/rust/checks/checks_g04/tests/test_bench_incremental_repair.rs",
       "kind": "rust_check",
@@ -89,7 +89,7 @@
       "target": "test:test_bench_incremental_repair"
     },
     {
-      "bound_sha256": "e3e167c2340d5cc6e24e902f2b32e9caac8e9824857b426edf9a9dad77491536",
+      "bound_sha256": "01ddb8aa3128de2cd6d294e3025fba6da50f58e6025822d6cb2d14c0b4c1899d",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_wave1_wave2_mutations.rs",
       "kind": "rust_check",
@@ -97,7 +97,7 @@
       "target": "test:test_wave1_wave2_mutations"
     },
     {
-      "content_sha256": "388f468182dd749ffbad0b673638a5a26888d9845539a1eb98783abdbac2a6b9",
+      "content_sha256": "f3995625add4697b2f97f2624a20c019409f9525c8a1dbc46d140bc1f47b17b7",
       "kind": "local_disk",
       "path": "dag/derivations/11_registered_modules/incremental_f2_repair/README.md",
       "role": "document_reference"
@@ -125,7 +125,7 @@
     "N28",
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/IncrementalF2Repair.lean (formal basis of HYP-B2 and Finding B-5; imports F2WitnessTrichotomy (DER-254)). (1) Linear maintenance laws over F2: the syndrome, gauge exactness, pairings and extractor are additive under a cochain update (syndrome_vadd, gaugeExact_vadd, pairing_vadd, extractor_vadd), a repair is flat exactly when the updated syndrome vanishes (flat_after_repair_iff), a nonzero pairing yields a separator (separator_of_nonzero_pairing), exactness is equivalent to all dual pairings vanishing (exact_iff_pairings_zero), and the dual basis is invariant under each step and over a run (dualBasis_step_invariant, runSteps_maintains). (2) Toggling one entry of the edge-incidence matrix can break a static cocycle (toggleEntry_breaks_cocycle, tri_toggle_breaks_static_cocycle), while the rank-one row update L = U * D0 keeps products and cocycles in step (applyT_rowUpdate, cocycle_survives_rowUpdate_of_zero, cocycle_vadd_repair_rowUpdate, matMulRow_rowUpdate, rowAdd_preserves_mul, zero_mulRow_is_cocycle). (3) Coupled column and row additions preserve the chain law, transport cocycles and flatness, and an uncoupled edit on the diamond board breaks the chain law while the coupled one keeps it (colAdd_self_cancel, vecAddBit_self_cancel, rowAdd_self_cancel, coupled_colAdd_rowAdd_mul, coupled_preserves_chainLaw, coupled_chainLaw_iff, coupled_cocycle_transport, coupled_flat_transport, diamond_chainLaw, uncoupled_diamond_breaks_chainLaw, coupled_diamond_preserves_chainLaw). (4) Shears, gauge shifts, checked cochain deltas and coupled edit traces preserve validity, and two diamond shears do not commute (vaddVec_zeroVec_left, matVec_zeroVec, matVec_zeroMat, matVec_vaddVec, matVec_matMul, isZeroVec_eq_true_iff, coupled_mul_shear, coupled_matVec_shear, shear_preserves_valid, gaugeShift_preserves_valid, checkedCochainDelta_preserves_valid, stepCoupledEdit_preserves_valid, runCoupledTrace_preserves_valid, diamondInitState_valid, diamond_shears_noncommuting). (5) Kernel witnesses on the triangle and diamond boards (tri_static_cocycle_ok, diamond_cocycle1_ok, diamond_cocycle2_ok, diamond_toggle_vadd_repaired). The module has 19 further private lemmas that the receipt does not census.",
   "statement_sha256": "7bbaf40ed9566c00891bcd484c0ae49a0631b60745ccc26ca837e0e7e20ae568",
@@ -137,7 +137,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "binary-syndrome-updates-and-dual-basis-maintenance",
       "role": "primary",
-      "statement_sha256": "58d88711b7b6f5759037fcf64be9143a5d146e5ae4e7852c9d354c2c607881b7",
+      "statement_sha256": "7bbaf40ed9566c00891bcd484c0ae49a0631b60745ccc26ca837e0e7e20ae568",
       "system": "MSC2020"
     },
     {
@@ -146,13 +146,13 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "binary-syndrome-updates-and-dual-basis-maintenance",
       "role": "secondary",
-      "statement_sha256": "58d88711b7b6f5759037fcf64be9143a5d146e5ae4e7852c9d354c2c607881b7",
+      "statement_sha256": "7bbaf40ed9566c00891bcd484c0ae49a0631b60745ccc26ca837e0e7e20ae568",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Syndrome and pairings update linearly in the given cochain model. A static incidence toggle can fail while the matched row update preserves the stated conditions.",
-    "reviewed_statement_sha256": "58d88711b7b6f5759037fcf64be9143a5d146e5ae4e7852c9d354c2c607881b7",
+    "reviewed_statement_sha256": "7bbaf40ed9566c00891bcd484c0ae49a0631b60745ccc26ca837e0e7e20ae568",
     "slug": "binary-syndrome-updates-and-dual-basis-maintenance",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

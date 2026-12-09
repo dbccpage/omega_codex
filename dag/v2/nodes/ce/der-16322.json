@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/RecoveredPassages.lean",
+      "file": "fm/lean/Derivations/Reasoning/RecoveredPassages.lean",
       "kind": "lean_decl",
       "module": "Reasoning.RecoveredPassages",
       "receipt_path": "dag/derivations/integration/ready_intake_50/evidence/source_layout/RecoveredPassages.json",
@@ -17,13 +17,13 @@
       ]
     },
     {
-      "content_sha256": "07e6d88bbe76601ebe1932dc0a51240a9f09e2a75a0c871c9a110aa55076d023",
+      "content_sha256": "a99f08d22c546bc72daf10b4883fa1e235df8622142e471f19ce6e99314f7d23",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "fdfa5079eb15f9bca0817414012c7b46524f5959af5e86d94a9921a399811ce3",
+      "content_sha256": "6a32d6579a7f97d5912a751be47268a8a847fe12644fe3482383b4895edf2dcd",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
       "role": "document_reference"
@@ -48,7 +48,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "A term projects to bottom exactly when rejected. Two surviving terms have the same image exactly when they are equal.",
   "statement_sha256": "ab03dd4452d5f812180347f137f53c3e590fd58ce3adea3287ca1ea8e80a0ef7",

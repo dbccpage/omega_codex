@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Computation/OracleTapeBGS.lean",
+      "file": "fm/lean/Math/Computation/OracleTapeBGS.lean",
       "kind": "lean_decl",
       "module": "Computation.OracleTapeBGS",
       "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_oracle_tape_bgs_verification.json",
@@ -108,7 +108,7 @@
       ]
     },
     {
-      "content_sha256": "c57b98e21997fe0819a7f20028f9a7100fa58b337bfd561295189f9e0309c54d",
+      "content_sha256": "cf7857c6eb86bed4238f68b8efe0ef789866545b5071cc8c9a0ee854f89905c9",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44987_oracle_tape_bgs.md",
       "role": "document_reference"
@@ -124,7 +124,7 @@
   "claim_role": "countermodel",
   "code": "COMP-ORACLE-TAPE-BGS",
   "defines_terms": [],
-  "gate_status": "NEEDS_RE_REVIEW",
+  "gate_status": "APPROVED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -143,7 +143,7 @@
     "N01",
     "N21"
   ],
-  "revision": 8,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/OracleTapeBGS.lean (core-only Lean 4.33.0, 37 public theorems, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): extends StandardTapeClasses (DER-16233) with an explicit write/clear/query oracle tape conserving StandardP/StandardNP identically at the empty oracle, constructs a 20-state quadratic-time verifier placing oracleSearchLang O in OracleNP O, constructs the computable stage-diagonalizing separating oracle bgsOracle with not OraclePEqualsNP bgsOracle (bgs_separating_oracle), and constructs the fuel-stabilized length-padded bounded-halting collapsing oracle bgsCollapseOracle via UnaryWitnessBudget (DER-16220) establishing OraclePEqualsNP bgsCollapseOracle (bgs_collapsing_oracle) and bgs_full_relativization : (exists B, not OraclePEqualsNP B) /\\ (exists A, OraclePEqualsNP A). Scope: two-sided relativization barrier; unrelativized OWE-51 remains OPEN.",
   "statement_sha256": "a9533c6910c7ef264eb42099005e3f197cfb45db4ed3fa89137f6929e05680db",

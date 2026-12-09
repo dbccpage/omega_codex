@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-36180. Recovered claim (low value): If y(dst) <= y(src)+mu1 on every edge of path p:u->w then y w <= y u + pathCost p; y w > y u + budget refuses every admissible path within budget; tight path is minimal. Legacy source: research/endogenous_continuum/lean/DualCertificate.lean:dual_path_bound,dual_refusal_soundness,optimal_path_zero_gap. Listed in the legacy claim map legacy_2026-11-09/L57-research-05.map.json as L57-research-05/dual-potential-path-bound; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ac6cc55821051a951bf02e91aa7e63b0aab058b635b39d2ffe53a11e35f40656",

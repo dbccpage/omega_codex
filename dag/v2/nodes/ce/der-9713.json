@@ -16,22 +16,21 @@
       ]
     },
     {
-      "bound_sha256": "664c82dfcafc8a9b098d27d131477d8ae1c0bacc5ab057179e766110183a0f0a",
+      "bound_sha256": "669925b612fc9e21de38134f723b0c6ab6a7b871a51ec21e49902f301880933d",
       "crate": "checks_g05",
       "file": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_batch01_lean.json",
       "role": "rust_check",
       "target": "test:test_lggr_batch01_lean"
     },
     {
-      "content_sha256": "9a1e33f455d6e3b8f2d9b3acbf1f3d7fa18a67cfed3ef4dbe4edfc5e9f7236eb",
+      "content_sha256": "97c5baf51f85cc89141ba1a2ca7a355ae3a002a98ac338fe8056814f0a5f2f64",
       "kind": "local_disk",
       "path": "dag/derivations/integration/lggr_recovery_batch_01/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "8769fd2a180cfdbf660c69ddd3653db5b6ac0e8888e38086e5a589c56972b0a8",
+      "content_sha256": "41fd0a2105683f5798827514b52f0c6c913379cf063ce744d6579873e9ffba3a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/lggr_recovery_batch_01/contextual/review.md",
       "role": "document_reference"
@@ -41,7 +40,7 @@
   "claim_role": "verification",
   "code": "LGGR-BATCH01-CONTEXTUAL",
   "defines_terms": [],
-  "gate_status": "APPROVED",
+  "gate_status": "LEGACY_UNATTESTED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -58,7 +57,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/ProofChecks/WitnessedDifference/LggrRecovery/Batch01/Contextual.lean (imports CfNegativeMassFixtures (DER-164)). One theorem, pvii_c14, names LGGR-PVII-C-14 by citing the certificates already computed in DER-164: CF(p*) = 19/64, 2 N_min(p*) = 25/128, CF(p*) exceeds twice N_min(p*), and both conjuncts of the ranking reversal against Q_{5/8}. It adds no new certificate; the legacy real-valued inequality and the 7 N_min remark are not stated.",
   "statement_sha256": "05121f7ca246250e661da232ac8f27dc585bff89ef9a723a999110406a6475ee",
@@ -70,7 +69,7 @@
       "label": "Contextuality in quantum theory",
       "review_slug": "source-named-contextual-fraction-and-negative-mass-certificate",
       "role": "primary",
-      "statement_sha256": "bcbac27df7e3a9a36a9ff40ac26c2fea15d3f9aaa4c3410b2b266c6b87c383e0",
+      "statement_sha256": "05121f7ca246250e661da232ac8f27dc585bff89ef9a723a999110406a6475ee",
       "system": "MSC2020"
     },
     {
@@ -79,13 +78,13 @@
       "label": "Mathematical programming",
       "review_slug": "source-named-contextual-fraction-and-negative-mass-certificate",
       "role": "secondary",
-      "statement_sha256": "bcbac27df7e3a9a36a9ff40ac26c2fea15d3f9aaa4c3410b2b266c6b87c383e0",
+      "statement_sha256": "05121f7ca246250e661da232ac8f27dc585bff89ef9a723a999110406a6475ee",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The fixed source row reuses exact DER-164 certificates for contextual fraction, twice minimum negative mass and the rank reversal against the named comparison.",
-    "reviewed_statement_sha256": "bcbac27df7e3a9a36a9ff40ac26c2fea15d3f9aaa4c3410b2b266c6b87c383e0",
+    "reviewed_statement_sha256": "05121f7ca246250e661da232ac8f27dc585bff89ef9a723a999110406a6475ee",
     "slug": "source-named-contextual-fraction-and-negative-mass-certificate",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

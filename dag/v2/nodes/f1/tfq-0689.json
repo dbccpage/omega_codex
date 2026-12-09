@@ -5,12 +5,12 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Core.lean",
+      "file": "fm/lean/Math/RepresentationTheory/SpinAngle/Core.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.Core",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_core_verification.json",
       "role": "primary_lean_proof",
-      "source_sha256": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11",
+      "source_sha256": "66cfb6a7346445b790e589689aee2cbd5056bb76c4819cd129243e11bce9f40e",
       "theorems": [
         "swapCore_swapCore",
         "exists_ne",
@@ -35,7 +35,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -43,12 +43,12 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "51a4013eb82d931dd5b5dfbb841d8f3f38363d64d9ef5e724f15a59f8ce0e837",
@@ -59,7 +59,7 @@
       "symbol": "sum_div_field_holds_only_on_small_carriers"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -71,9 +71,8 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "6fc3f665db9552b3aaefcb1ea039a4bfe029b906961d0ecbed08e2c3cc586f39",
       "kind": "local_disk",
-      "path": "code/rust/wdp/core_types.rs",
+      "path": "code/rust/src/wdp/core_types.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -110,7 +109,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Core finite-carrier involutions, distinctness witnesses, and integer summation primitives for Witnessed Difference modules. Constructively formalized in Lean 4.33.0 module WitnessedDifference.Core across 6 checked declaration(s). Review 2026-11-13 (PR #77, item 77-B), qualification: the local Fintype class of WitnessedDifference.Core carries sum_div (integer division distributes over the sum of the carrier's elements) as a field, and sumUniv_div only projects that field. No carrier with two or more elements satisfies it: on two elements with both values 1 and divisor 2, 1/2 + 1/2 = 0 while (1+1)/2 = 1. Empty and singleton carriers do satisfy it, and no Fintype instance is declared anywhere in lean4/. So sumUniv_div, and any claim that uses it, is established only for carriers of at most one element; it is not evidence that the law holds on a multi-element carrier. The Lean is consistent; the historical class and source are kept unchanged; repairing the class is a separate slice. Executable counterexample: the unit test sum_div_field_holds_only_on_small_carriers in code/rust/src/spine/succession/finite_carrier_core.rs (holds at sizes 0 and 1, fails at 2 and 3).",
   "statement_sha256": "395e473f3043770d06111081aede20083e8d143731f95e96921b13560b6f9a4a",

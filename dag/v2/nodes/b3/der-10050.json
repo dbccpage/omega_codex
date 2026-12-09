@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "8c820df4868376f9fe3790e261710fa382f54e0e74e14933735efcd50c8c11a7",
+      "bound_sha256": "80c281f6b2c04f8b6911569ddf9af3fb0cc0a9e79e204d1ff8ff7b92eb9f5ed2",
       "crate": "checks_g03",
       "file": "code/rust/checks/checks_g03/tests/test_snf_retirement_m10.rs",
       "kind": "rust_check",
@@ -15,13 +15,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "bc9fa21275eb223c4e42345ab00b0b5b87747f44ffcb7cbdd7677b7873e43e41",
+      "content_sha256": "ae5ffb3801caf86038d76dba2389f38deb79c9abc1df417971a9564ca9df82c0",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/m10_rust_python_checkers.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f13bdb6a42f8d3bcf94dfbc8886522147c3fa325eb721a070ac571f412093b80",
+      "content_sha256": "98483b39c9a39bbc8d5d8939071df1dbf7108924529b471500da8a0e1a2c1f90",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
       "role": "document_reference"
@@ -47,7 +47,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On each shared fixture the finite checker in code/rust/src/checks/checks_g03/src/bqnf_exactness.rs returns either a potential that an independent arrow check accepts, or a closed sequence of oriented arrow indices whose independent signed sum equals the reported nonzero circulation. A nonzero circulation is not accepted as exact. The fixtures are a zero defect, a nonzero exact defect, an unfilled cycle with weights 1, 1, 1, a filled triangle with weights 1, 0, 0, and a disconnected exact graph. The disconnected fixture keeps an independent additive constant on the second component. Targeted rows also cover two parallel arrows, two antiparallel arrows, a one-arrow loop, and a witness whose arrow index or endpoint is outside the graph. Overflow is a refusal, not a wrapped value. The checker does not read faces. It cites nonzero_circulation_rules_out_potential in SnfRetirement.BqnfSlice, recorded as DER-10002, which this node derives from. The source file code/rust/src/lib.rs at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 eb040fbeb40ebbb1f8caaf7ae1965dadaacc1cd9f3a80acf1d612d3594fe0f16. The source file code/rust/tests/bqnf_checker.rs at that commit has sha256 852b8352ee5ce76680213da64d90d85a2fe3d878f2fbf4ac594dc548bad0fdf6. There is no Lean module for this node. Finite checks do not replace the Lean statements on DER-10000 through DER-10012.",
   "statement_sha256": "f868018555aac688a851f8cbcc923288817f423bbd82344d0a80f90e7ca90430",

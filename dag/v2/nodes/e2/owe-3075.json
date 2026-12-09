@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "28a3753f6dc61a1561e9f0b6ae46d1a19ef4079df56e986c82cedd546ccf811d",
+      "content_sha256": "dcb359fae83a791d10bdc40125c09a80e93dbded0a3dc4fd8d15d628584acc68",
       "kind": "local_disk",
       "path": "dag/derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ec9ea609ea94a97ea2d1316b6418cd189f74e95dfe10d0c0e110e51f613a4861",
+      "content_sha256": "8eb1f1d913edfd31c4e1ea9ac2539d679584fc04900e50ebab9682ef60887d00",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Rust result registered at DER-16357. Native Lean discharge remains open. Recovered claim (high value): q-Racah level-2 ising_f differs from catalog Ising F in 6 entries; gauge invariant d_sigma F^{sss}_s[0,0] is -1 vs +1; both satisfy pentagon but are not gauge-equivalent. Read in dag/derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md (sha256 28a3753f6dc6), Wrong values. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "5ce84937534ef19bab7ba26c5f72513c749d0b7b5015a2fa0aed109d1856004d",

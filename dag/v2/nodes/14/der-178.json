@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/FiniteToContinuum/CochainSymmetry.lean",
+      "file": "fm/lean/Math/FiniteToContinuum/CochainSymmetry.lean",
       "kind": "lean_decl",
       "module": "FiniteToContinuum.CochainSymmetry",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/ftc_cochain_symmetry_verification.json",
@@ -30,22 +30,21 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "8becea44f9e5b48fc71a0cf591fe4a12aa04b26b0704d6352941059a2f9c87d1",
+      "bound_sha256": "4ee2f184218d45478d9891432363a427e247487b1d5014792c42f5cfd1a6d044",
       "crate": "checks_g08",
       "file": "code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_ftc_lean_mutations.json",
       "role": "rust_check",
       "target": "test:test_ftc_lean_mutations"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "dc9a7d1855a2548256b5fa3ed2da162f181d460a39b874d6142d5366d5ece56b",
+      "content_sha256": "3779428d03d05ead0c193f586a9a276f29e67102da24b647c0f8c37373e41691",
       "kind": "local_disk",
       "path": "dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md",
       "role": "document_reference"
@@ -70,7 +69,7 @@
     "N23",
     "N26"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In lean4/FiniteToContinuum/CochainSymmetry.lean (core-only port of atlas/finite_to_continuum/lean4/finite_presentation.lean, whose rational cochain presentation uses Mathlib Q-linear equivalences; linearity and invertibility are used by none of the three legacy statements and are dropped). A Presentation has three cochain levels, a chosen element z0 of the bottom level, a chosen zero z2 of the top level, and maps d0, d1 with d1 (d0 x) = z2 for every x; a Symmetry is a triple of maps commuting with d0 and d1. A symmetry fixes z2, from the commutation laws alone (symmetry_fixes_zero2), maps cocycles to cocycles and coboundaries to coboundaries (symmetry_preserves_cocycles, symmetry_preserves_coboundaries), and every coboundary is a cocycle (coboundary_is_cocycle). For any map D on a type with a point z and a map P fixing z and commuting with D, P maps the kernel of D into itself (difference_symmetry_preserves_kernel, as in the legacy file). Fixtures on the triangle with Int cochains: the reflection fixing one vertex is a symmetry and, by symmetry_preserves_cocycles, keeps the cocycle (1, 2, 3) a cocycle (reflection_preserves_a_cocycle); a map that does not commute with d1 sends it to a non-cocycle (noncommuting_map_breaks_cocycle). Admissions: S0_lean_core_host. As in the source, these are model statements about a supplied presentation; OPEN, not carried: which presentations and symmetries a witnessed difference supplies.",
   "statement_sha256": "48b85e8661629209ea8c17e97dc092456ac93f08d5dd4fe476bba6a3beaf09e4",

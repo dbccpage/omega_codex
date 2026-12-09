@@ -40,7 +40,7 @@
       ]
     },
     {
-      "bound_sha256": "64e7ba181878a57f3ea5794b1853bc5a62727c222eb39beed74fce310f3ce552",
+      "bound_sha256": "d062eb39770df376f6d58d4afb3543a0e29c456ab393b34cda3ead51eebb2183",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_witnessed_identity_stage3.rs",
       "kind": "rust_check",
@@ -48,11 +48,10 @@
       "target": "test:test_witnessed_identity_stage3"
     },
     {
-      "bound_sha256": "3b3d3e5f66b0ce5cdb95f0502750593ab8b8d89448122cec49522d80e421aadd",
+      "bound_sha256": "e17adb6c622c68149356fbac468a787cca8b722d5a28beae5bb20a6c0363437b",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_witnessed_identity_stage3_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_witnessed_identity_stage3_mutations.json",
       "role": "rust_check",
       "target": "test:test_witnessed_identity_stage3_mutations"
     },
@@ -63,7 +62,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "922ca1c58b2291091069f44dae1150c4b639ad2880978757271b8f0840bc5858",
+      "content_sha256": "6d26d6c93d0aa1de6685fb9a124f2ac4447cba8a2cf0d32efbd05a1504d9659c",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14300_witnessed_identity_stage3.md",
       "role": "document_reference"
@@ -97,7 +96,7 @@
     "N18",
     "N28"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/ReadoutPathDescent.lean (formal distinction with bridge to DER-13002; imports WitnessedIdentityGroupoid and Reasoning.ReportDescent; dependencies within propext and Quot.sound): defines heterogeneous transport of carrier readouts (transportCarrierReadout, pullbackCarrierReadout), difference-symbol readouts (transportResReadout), and NonZeroPair readouts (transportPairReadout) along WPath A B across arbitrary carrier types A.X and B.X, establishing identity, composition, inverse, evaluation, and WPath2-invariance laws (transportCarrier_id, transportCarrier_comp, transportCarrier_inv_left, transportCarrier_inv_right, transportCarrier_apply_fwd, pullbackCarrier_eq_transport_inv, transportCarrier_wpath2, transportRes_id, transportRes_comp, transportRes_inv_left, transportRes_wpath2, transportPair_id, transportPair_comp, transportPair_inv_left, transportPair_inv_right, transportPair_apply_mapPair, transportPair_wpath2) together with an explicit Bool-to-Fin-2 carrier-crossing witness (heterogeneous_bool_fin2_crossing), retiring heterogeneous_crossing_carrier_terms on OWE-29 as DISCHARGED_BY DER-14301. Establishes that F : Pres -> Val factors uniquely through PresClass iff invariant along all WPath A B (factorsThroughPresClass_iff_pathInvariant), and for finite P : DiffObs (Fin n) R, integer readout a : Fin n -> Int, and orbit report q : Fin n -> K ([DecidableEq K]) satisfying q x = q y <-> exists G : PresIso P P, G.car.fwd x = y, equates self-path invariance with FibreConstant and OmegaCodex.Reasoning.ReportDescent.Descends q a (selfPathInvariant_iff_transport_fixed, selfPathInvariant_iff_fibreConstant, selfPathInvariant_iff_reportDescends, citing descends_iff_fibre_constant, plus fin2XorOrbitReport_isOrbitReport, fin2ConstReadout_invariant_and_descends, and fin2AsymReadout_not_invariant_and_not_descends).",
   "statement_sha256": "c92652835d2d9303df6dee8ae37ae76753e6afeaf84699cee898e54fcea510f9",
@@ -109,7 +108,7 @@
       "label": "Higher categories and homotopical algebra",
       "review_slug": "heterogeneous-readout-transport-and-descent-along-witnessed-paths",
       "role": "primary",
-      "statement_sha256": "6816f11b301c70c905c3a1c4d149e0ec7e73c1e160319f90723d057b5f7dd312",
+      "statement_sha256": "c92652835d2d9303df6dee8ae37ae76753e6afeaf84699cee898e54fcea510f9",
       "system": "MSC2020"
     },
     {
@@ -118,7 +117,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "heterogeneous-readout-transport-and-descent-along-witnessed-paths",
       "role": "secondary",
-      "statement_sha256": "6816f11b301c70c905c3a1c4d149e0ec7e73c1e160319f90723d057b5f7dd312",
+      "statement_sha256": "c92652835d2d9303df6dee8ae37ae76753e6afeaf84699cee898e54fcea510f9",
       "system": "MSC2020"
     },
     {
@@ -127,13 +126,13 @@
       "label": "Type theory",
       "review_slug": "heterogeneous-readout-transport-and-descent-along-witnessed-paths",
       "role": "secondary",
-      "statement_sha256": "6816f11b301c70c905c3a1c4d149e0ec7e73c1e160319f90723d057b5f7dd312",
+      "statement_sha256": "c92652835d2d9303df6dee8ae37ae76753e6afeaf84699cee898e54fcea510f9",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The carrier and difference maps transport readings with the named functorial laws. Invariance along all witnessed paths gives unique presentation-quotient descent.",
-    "reviewed_statement_sha256": "6816f11b301c70c905c3a1c4d149e0ec7e73c1e160319f90723d057b5f7dd312",
+    "reviewed_statement_sha256": "c92652835d2d9303df6dee8ae37ae76753e6afeaf84699cee898e54fcea510f9",
     "slug": "heterogeneous-readout-transport-and-descent-along-witnessed-paths",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

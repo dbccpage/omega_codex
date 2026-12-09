@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/GuardedReadouts.lean",
+      "file": "fm/lean/Derivations/Reasoning/GuardedReadouts.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GuardedReadouts",
       "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/GuardedReadouts.json",
@@ -20,7 +20,7 @@
       ]
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -45,7 +45,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Under the two rules ab → c and bc → a, abc reaches both cc and aa. Both words are distinct normal forms, so the peak has no join.",
   "statement_sha256": "a9370bf285a1712bb87ba03afe72b7eb6429feec6d35e6a30ead14632169f573",

@@ -58,7 +58,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "1b98ca6190e355c87d8941e7faec1c1a096f951de0522c0f9c1e21d56db87cc5",
+      "bound_sha256": "c99291593962ec8747ce8fb5795a50af4b0856c49bd5d6c251ebd57b24e477a3",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/tests/test_observer_redundancy_mutations.rs",
       "kind": "rust_check",
@@ -66,12 +66,12 @@
       "target": "test:test_observer_redundancy_mutations"
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
       "content_sha256": "3e588c2024a795bd981ed2c05abd159239d0836071ac71bd05a34a1881f9c58d",
@@ -80,13 +80,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a63b1e14c20d1026ef218065e64b82d23408d88618244c74e73e7f3767b3157b",
+      "content_sha256": "35e27155b935484938f88c54dee341f36e55c4deb823173a7bf611adedbf1c6d",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_109_seat_redundancy_robustness_threshold.md",
       "role": "document_reference"
@@ -115,7 +115,7 @@
     "N14",
     "N15"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/ObserverRedundancy.lean (core-only reconstruction that follows 19L57G1@217130a:research/institution_forces/lean/ResearchInstitutionForces/{Joint,Robust,Staleness}.lean closely, statements, structure and derivations, and is not an independent rebuild; formal distinction): on the carrier List Nat with seats as positions of a list of presentations Nat -> Nat, the redundancy of a pair (number of seats separating it) is additive over append, symmetric and at most the number of seats (redundancy_append, redundancy_symm, redundancy_le_length); knowledge holds iff every q-separated pair of the carrier has positive redundancy (knows_iff_redundancy, with knows_iff_factors tying the local determination reading to factoring through the joint answer list); under the replacement grammar Repl (at most k seats replaced by any presentation) and the deletion grammar Del (at most k seats deleted), with the count k as the only cost, every reachable family still knows q iff every q-separated pair has at least k+1 separating seats (robust_iff, deletion_robust_iff); the kept seats K of K ++ R know q iff each separated pair has more separating seats in K ++ R than in R (removal_iff); given knowledge on D, knowledge on D ++ [x] holds iff q is constant on the class of x (extension_iff). Negative fixtures: [parity, half] knows the identity on [0..3] with threshold 0 and its duplicate with threshold 1 (robust_parity_half, deletion_parity_half, parity_replaced_breaks), removal count not necessary (removal_count_not_necessary), extension breaks (extension_breaks), and the bijections swap02 (keeps) and swap12 (breaks) on the parity seat, so bijective relabelling is not decided by counts (relabel_can_be_harmless, relabel_can_break, relabel_not_decided_by_counts). Threshold task: keep Knows D q; comparison class: Repl k or Del k families; cost: number of seats changed or deleted. Differences from the source: Knows is defined by determination (not FactorsOn of the legacy joint presentation); the Boolean robustB, target admission, seat corruption and ballot results are not carried; local SigEq and Knows overlap with the sibling module FamilyKnowledge and are not imported from it. OPEN/OWED: no cost model other than the seat count, no correlated-failure model.",
   "statement_sha256": "b354ae88bd94f1102533484706e1ab14fe29a201baa7e373b50edc4683203352",
@@ -127,7 +127,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "separating-readout-redundancy-under-replacement",
       "role": "primary",
-      "statement_sha256": "bc4be158c85241a1cef4e2004cf3bf167bf0965fc9e6a7cafef0bff6de657198",
+      "statement_sha256": "b354ae88bd94f1102533484706e1ab14fe29a201baa7e373b50edc4683203352",
       "system": "MSC2020"
     },
     {
@@ -136,7 +136,7 @@
       "label": "Enumerative combinatorics",
       "review_slug": "separating-readout-redundancy-under-replacement",
       "role": "secondary",
-      "statement_sha256": "bc4be158c85241a1cef4e2004cf3bf167bf0965fc9e6a7cafef0bff6de657198",
+      "statement_sha256": "b354ae88bd94f1102533484706e1ab14fe29a201baa7e373b50edc4683203352",
       "system": "MSC2020"
     },
     {
@@ -145,13 +145,13 @@
       "label": "Set theory",
       "review_slug": "separating-readout-redundancy-under-replacement",
       "role": "secondary",
-      "statement_sha256": "bc4be158c85241a1cef4e2004cf3bf167bf0965fc9e6a7cafef0bff6de657198",
+      "statement_sha256": "b354ae88bd94f1102533484706e1ab14fe29a201baa7e373b50edc4683203352",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The count of listed readouts distinguishing each pair gives the determination criterion and exact replacement and loss thresholds on the supplied lists.",
-    "reviewed_statement_sha256": "bc4be158c85241a1cef4e2004cf3bf167bf0965fc9e6a7cafef0bff6de657198",
+    "reviewed_statement_sha256": "b354ae88bd94f1102533484706e1ab14fe29a201baa7e373b50edc4683203352",
     "slug": "separating-readout-redundancy-under-replacement",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/AgentFour/Remainder.lean",
+      "file": "fm/lean/Derivations/Reasoning/AgentFour/Remainder.lean",
       "kind": "lean_decl",
       "module": "Reasoning.AgentFour.Remainder",
       "receipt_path": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json",
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For every natural n, the direct proof of (n == n) = true has empty axiom dependencies. The generic reflexivity proof of the identical proposition reports propext, Classical.choice and Quot.sound on Lean 4.33.0.",
   "statement_sha256": "bb7027290371c638cd1bd4d72b6e6e858fb63a85bea7de2ac965b94dc9d9f4ac",

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/RecoveredStructures.lean",
+      "file": "fm/lean/Derivations/Reasoning/RecoveredStructures.lean",
       "kind": "lean_decl",
       "module": "Reasoning.RecoveredStructures",
       "receipt_path": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.replay-2026-11-24.json",
@@ -16,7 +16,7 @@
       ]
     },
     {
-      "content_sha256": "21e16482826d3c5eaff11c043e56d8faff38fb1b1df52f0b1b64e9cc2b319927",
+      "content_sha256": "e17f49bdd685a121c27e7f6b5bdaca156f8931c06ae1017492e2ca028324c895",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
       "role": "document_reference"
@@ -28,9 +28,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "ed8dc6b74af7f70a57899e1e9cfb6de7462ba6bcfba3f35fb3fdabeaeb568342",
+      "content_sha256": "4c51c76d69b6414195e26dd8616c40898c544c9cf7181d0a34837c9fd1a3dddc",
       "kind": "local_disk",
-      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/ResidualClosure.lean",
+      "path": "fm/lean/AnomalonCosmos/U1/19L57G1/ResidualClosure.lean",
       "role": "document_reference"
     }
   ],

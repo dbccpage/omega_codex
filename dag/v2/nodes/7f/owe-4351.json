@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "21e16482826d3c5eaff11c043e56d8faff38fb1b1df52f0b1b64e9cc2b319927",
+      "content_sha256": "e17f49bdd685a121c27e7f6b5bdaca156f8931c06ae1017492e2ca028324c895",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Ordered fields",
       "review_slug": "rational-positive-cone-and-order",
       "role": "primary",
-      "statement_sha256": "5315e25ec36fad8c9c17a1149ea9a58b614b433007ac0c4e56bfbc7d152fc515",
+      "statement_sha256": "d2fec9b024af7ee736dfc2baeb73a9e5cec3ff6215054558cc0026b14fe5edd9",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Order, lattices, ordered algebraic structures",
       "review_slug": "rational-positive-cone-and-order",
       "role": "secondary",
-      "statement_sha256": "5315e25ec36fad8c9c17a1149ea9a58b614b433007ac0c4e56bfbc7d152fc515",
+      "statement_sha256": "d2fec9b024af7ee736dfc2baeb73a9e5cec3ff6215054558cc0026b14fe5edd9",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "325b25120f109a177e98748faab27c2f2c0468add1228134a1bd6dad71f915bc"
     },
     "rationale": "The original obligation and its recorded result both concern rational positive cone and order.",
-    "reviewed_statement_sha256": "5315e25ec36fad8c9c17a1149ea9a58b614b433007ac0c4e56bfbc7d152fc515",
+    "reviewed_statement_sha256": "d2fec9b024af7ee736dfc2baeb73a9e5cec3ff6215054558cc0026b14fe5edd9",
     "slug": "rational-positive-cone-and-order",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

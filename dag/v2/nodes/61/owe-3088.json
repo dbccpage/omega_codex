@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ec9ea609ea94a97ea2d1316b6418cd189f74e95dfe10d0c0e110e51f613a4861",
+      "content_sha256": "8eb1f1d913edfd31c4e1ea9ac2539d679584fc04900e50ebab9682ef60887d00",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16369. Recovered claim (medium value): Let a finite family of contexts over rays have degree coefficients deg(r) (the number of contexts containing ray r), let d = gcd of the degrees, and let N be the number of contexts. If d does not divide N, there is no {0,1} (or Nat) valuation assigning exactly one ray per context. The proof counts sum_C sum_{r in C} v(r) = sum_r deg(r) v(r) = N, while the middle sum is divisible by d. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/gcd-context-obstruction; main carries only a special case or weaker form (DER-116). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "0b10ffa9930e967d108eb237ee335a5521d1e5e881ca25c439de4c38251cc71d",

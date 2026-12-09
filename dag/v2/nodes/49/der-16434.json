@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/ProjectorSectors.lean",
+      "file": "fm/lean/Derivations/Reasoning/ProjectorSectors.lean",
       "kind": "lean_decl",
       "module": "Reasoning.ProjectorSectors",
       "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/ProjectorSectors.json",
@@ -16,7 +16,7 @@
       ]
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -41,7 +41,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the two-point carrier the two scaled swap projectors have zero idempotence, orthogonality and completeness defects. The minus projector has rank one.",
   "statement_sha256": "96cb39c3fc4d51653d764ce59df8cae925b376dda7c25746869126cd88267b2e",

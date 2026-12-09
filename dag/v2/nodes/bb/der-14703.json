@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/DyadicThreadTopologyPrices.lean",
+      "file": "fm/lean/AnomalonCosmos/loose_files/DyadicThreadTopologyPrices.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.DyadicThreadTopologyPrices",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_dyadic_thread_topology_prices_verification.json",
@@ -42,7 +42,7 @@
       ]
     },
     {
-      "bound_sha256": "49105d8ca04998c32a81e83085c77d267c16ac329d45344c7895aec81f87a88b",
+      "bound_sha256": "e316f69784e5d77c2dfb6fb54201ed704f11d5d17a8259b647b0ae378f772bc3",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_relativity_stage7.rs",
       "kind": "rust_check",
@@ -50,11 +50,10 @@
       "target": "test:test_relativity_stage7"
     },
     {
-      "bound_sha256": "1bbea5d6662163a5c845cc370f17b9d6f9e4f03139f30f21a6d2c7638945ed67",
+      "bound_sha256": "cd140bbf315ceb22b8427f0334b5f4a6e7d2c77aa9e1b6e5590311b2b84499fa",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_relativity_stage7_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_relativity_stage7_mutations.json",
       "role": "rust_check",
       "target": "test:test_relativity_stage7_mutations"
     },
@@ -65,7 +64,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "58774539fa7ee29c9e0806b86f56deb2f163bc9db6e1d4b0d9653913303cff15",
+      "content_sha256": "c16084cf736f3b164022adafbcd8db0edbdf0906fc3a6b147b4fc975934587d4",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14700_relativity_stage7.md",
       "role": "document_reference"
@@ -97,7 +96,7 @@
     "N26",
     "OQ-05"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/DyadicThreadTopologyPrices.lean (formal abelian-group and modular-character separations on the dyadic dual tower; imports FiniteToContinuum.DyadicDualThreads; dependencies within propext and Quot.sound): equips compatible character threads Thread with levelwise abelian group laws (Thread.ext, addThread_assoc, addThread_comm, zeroThread_add, add_zeroThread, add_negThread, negThread_add), establishes intThread : Int -> Thread as an injective group homomorphism (intThread_zero, intThread_add, intThread_neg, intThread_injective) whose image subgroup IsIntegerThread excludes thirdThread while matching every finite prefix 0..N (not_isIntegerThread_thirdThread, thirdThread_prefix_indistinguishable), and compares TwoAdicContinuous vs DiscreteContinuous modular additive characters ModChar M, showing every dyadic character ModChar (2^k) is TwoAdicContinuous (dyadicModChar_twoAdicContinuous), every TwoAdicContinuous character in ModChar 3 vanishes (twoAdicContinuous_mod3_trivial), and mod3Generator : ModChar 3 is a nontrivial discrete character failing TwoAdicContinuous (mod3Generator_one, not_twoAdicContinuous_mod3Generator, owe47_two_terms_prices_summary), retiring both dyadic_integer_thread_selection_terms and integer_thread_discrete_topology_terms on OWE-47 as NEEDED DER-14703. Integer-only Rust replay checks dyadic prefixes up to n = 16 (2^16 = 65,536) and enumerates Hom_2adic(Z, Z/M) vs Hom_discrete(Z, Z/M) across M = 1..=16 (48 2-adic vs 136 discrete, 88 discrete-only).",
   "statement_sha256": "e952969ab48843e8dcbfb4be5c7728fa1d7c46633c420615d1fb21afa4a83f49",
@@ -109,7 +108,7 @@
       "label": "Duality theorems",
       "review_slug": "proper-integer-thread-subgroup-and-discrete-versus-dyadic-characters",
       "role": "primary",
-      "statement_sha256": "f8b675dbfb2b4e7be4efad87c68c451c5676dd9c45178893529b2b6b286cbdc7",
+      "statement_sha256": "e952969ab48843e8dcbfb4be5c7728fa1d7c46633c420615d1fb21afa4a83f49",
       "system": "MSC2020"
     },
     {
@@ -118,7 +117,7 @@
       "label": "General topology",
       "review_slug": "proper-integer-thread-subgroup-and-discrete-versus-dyadic-characters",
       "role": "secondary",
-      "statement_sha256": "f8b675dbfb2b4e7be4efad87c68c451c5676dd9c45178893529b2b6b286cbdc7",
+      "statement_sha256": "e952969ab48843e8dcbfb4be5c7728fa1d7c46633c420615d1fb21afa4a83f49",
       "system": "MSC2020"
     },
     {
@@ -127,13 +126,13 @@
       "label": "Group theory and generalizations",
       "review_slug": "proper-integer-thread-subgroup-and-discrete-versus-dyadic-characters",
       "role": "secondary",
-      "statement_sha256": "f8b675dbfb2b4e7be4efad87c68c451c5676dd9c45178893529b2b6b286cbdc7",
+      "statement_sha256": "e952969ab48843e8dcbfb4be5c7728fa1d7c46633c420615d1fb21afa4a83f49",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The inverse-of-three thread differs from every integer thread and agrees with some integer on every finite prefix. The modulo-three character separates the continuity conditions.",
-    "reviewed_statement_sha256": "f8b675dbfb2b4e7be4efad87c68c451c5676dd9c45178893529b2b6b286cbdc7",
+    "reviewed_statement_sha256": "e952969ab48843e8dcbfb4be5c7728fa1d7c46633c420615d1fb21afa4a83f49",
     "slug": "proper-integer-thread-subgroup-and-discrete-versus-dyadic-characters",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "ae05e8f75429666549f15bc73c2cf915d433e2abc64d6106779560fa80db2a77",
+      "content_sha256": "9ced27b432b31a2f9aac0dfdb2d24dc78810f41e4eb597cbccd502451dcd939a",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/gravity/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a4e543ed8a93a4dfd59d6274dca1d5866824462349ca38f27989cca239844fb1",
+      "content_sha256": "e62188de76255e3fd34e248e13b86ed2b687d29291dd89a6cb1e7009e972ab50",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/geometry.md",
       "role": "document_reference"

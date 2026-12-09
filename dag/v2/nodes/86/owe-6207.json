@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Jump-free LinearOp programs: pc, halt and tape length are independent of register inputs (linear_run_control), so none emits length 1 on [0] and 2 on [1] (branching_obstruction). Legacy source: research/g010_primitive_removal/lean/Obstruction.lean:linear_step_control,linear_run_control,linear_inputs_tape_len_eq,branching_obstruction. Listed in the legacy claim map legacy_2026-11-09/L57-research-07.map.json as L57-research-07/g010-branching-obstruction; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "fdb429339ce691a06cc7ba4f4231269fb289a80949d1cc971645d130d10a17a4",

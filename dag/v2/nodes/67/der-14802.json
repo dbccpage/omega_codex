@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/UnaryCheckConverse.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/UnaryCheckConverse.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.UnaryCheckConverse",
       "receipt_path": "dag/derivations/witnessed_difference/evidence/wdp_unary_check_converse_verification.json",
@@ -38,7 +38,7 @@
       ]
     },
     {
-      "bound_sha256": "da0158ef5775a15bf350aa8b4983a4a728a5a8be79b7e76ae940154c8fddad59",
+      "bound_sha256": "85fdaad11a706d894cde5a86663c29c9f23193754522381ae87d3a7c91b9d9ef",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_reasoning_gates_stage8.rs",
       "kind": "rust_check",
@@ -46,11 +46,10 @@
       "target": "test:test_reasoning_gates_stage8"
     },
     {
-      "bound_sha256": "b043f46a008079ea69b95f24b626868c382a51f517f590cfdfcfcd903bcf5228",
+      "bound_sha256": "66791bac181d3d34114c1ec2650cd6f8c7f4eeb0778d133b5aaf0115584319dd",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_reasoning_gates_stage8_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_reasoning_gates_stage8_mutations.json",
       "role": "rust_check",
       "target": "test:test_reasoning_gates_stage8_mutations"
     },
@@ -61,7 +60,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "b4a5c0a58536ce968dd880ded340adbca75a0fb4e2d67e54b6eff61788cc3633",
+      "content_sha256": "68f2bc3b7510f3859afe2bb20763b38899088665467d6cf5896811db802db5ac",
       "kind": "local_disk",
       "path": "dag/derivations/witnessed_difference/der_14800_reasoning_gates_stage8.md",
       "role": "document_reference"
@@ -93,7 +92,7 @@
     "N30",
     "N32"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/UnaryCheckConverse.lean (formal distinction on WdpBatch9.RungRegime and RungIso; imports WitnessedDifference.RungIso; dependencies within propext and Quot.sound): establishes wfCtx_allUnary_slots_eq_singleton_none showing every well-formed context of an AllUnaryForms RungRegime has singleton hole slots [none], yielding separable_implies_unarySeparatedBool_of_allUnary, unarySeparatedBool_iff_separable, unarySeparatedBool_false_iff_collapsed, not_unarySeparatedBool_iff_collapsed, honoursLabelBool_iff_honour, orderedHasDemandBool_iff_hasDemand, hasDemandBool_iff_hasDemand_of_symmetric, and firstDemandIndexOpt_eq_some_iff_isFirstDemandIndex along arity-one event histories (discharging OWE-22 unary_check_converse_terms on R7 as DISCHARGED_BY DER-14802), alongside arity_two_breaks_converse, ill_formed_breaks_soundness, asymmetric_stake_separates_unordered_hasDemandBool, unary_vs_binary_regime_censuses, and binary_form_data3_census_512, replayed across 272 data = 3 unary regimes (2,448 pairs, 0 discrepancies) and 512 binary tables (1,488 unordered / 2,976 ordered discrepancies) in code/rust/src/spine/information/reasoning_gates_stage8.rs.",
   "statement_sha256": "b8fe25273efd4037ff4c2750fbade47d42884ee96e534aeae9a6bb88e2da675b",
@@ -105,7 +104,7 @@
       "label": "Grammars and rewriting systems",
       "review_slug": "well-formed-unary-context-separation-iff-the-executable-check",
       "role": "primary",
-      "statement_sha256": "3f86c1882eca85be078da666b899f155e931f2842b084648a65a3c874dcb0dc3",
+      "statement_sha256": "b8fe25273efd4037ff4c2750fbade47d42884ee96e534aeae9a6bb88e2da675b",
       "system": "MSC2020"
     },
     {
@@ -114,7 +113,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "well-formed-unary-context-separation-iff-the-executable-check",
       "role": "secondary",
-      "statement_sha256": "3f86c1882eca85be078da666b899f155e931f2842b084648a65a3c874dcb0dc3",
+      "statement_sha256": "b8fe25273efd4037ff4c2750fbade47d42884ee96e534aeae9a6bb88e2da675b",
       "system": "MSC2020"
     },
     {
@@ -123,13 +122,13 @@
       "label": "General logic",
       "review_slug": "well-formed-unary-context-separation-iff-the-executable-check",
       "role": "secondary",
-      "statement_sha256": "3f86c1882eca85be078da666b899f155e931f2842b084648a65a3c874dcb0dc3",
+      "statement_sha256": "b8fe25273efd4037ff4c2750fbade47d42884ee96e534aeae9a6bb88e2da675b",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "A well-formed unary context has one hole, giving the stated criterion. Binary, ill-formed and asymmetric cases have their own controls.",
-    "reviewed_statement_sha256": "3f86c1882eca85be078da666b899f155e931f2842b084648a65a3c874dcb0dc3",
+    "reviewed_statement_sha256": "b8fe25273efd4037ff4c2750fbade47d42884ee96e534aeae9a6bb88e2da675b",
     "slug": "well-formed-unary-context-separation-iff-the-executable-check",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

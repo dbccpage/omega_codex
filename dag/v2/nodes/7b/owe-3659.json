@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): Claim: sigma(C)=(-1)^(N+-N-) cancels with partner sigma(tau C)=+1 under tau:(N+,N-)->(N-,N+). False: N--N+ has the same parity, so sigma(tau C)=sigma(C). Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/paper.md:Higher-dimensional meron cluster demonstrations item 4. Listed in the legacy claim map legacy_2026-11-10/PFP-22.map.json as PFP-22/half-instanton-sign-cancellation; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "139e27a143eb0179dcfd928e8e7fbcac1d67589d61b0c2f6377fc02d293e50a7",

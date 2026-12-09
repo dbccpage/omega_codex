@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Computation/FanoRetractionAndMatchgates.lean",
+      "file": "fm/lean/Math/Computation/FanoRetractionAndMatchgates.lean",
       "kind": "lean_decl",
       "module": "Computation.FanoRetractionAndMatchgates",
       "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_fano_retraction_and_matchgates_verification.json",
@@ -54,7 +54,7 @@
       ]
     },
     {
-      "content_sha256": "19c711d6457d3a106409ab9c6eb165a432aab3b83ed9090b3824381dc67425c6",
+      "content_sha256": "d73b4d864b9eaa7d4105d8f8c796acf91d9d62daf79f1e83bd7317578cc0b2f2",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44983_fano_retraction_and_matchgates.md",
       "role": "document_reference"
@@ -70,7 +70,7 @@
   "claim_role": "bound",
   "code": "COMP-FANO-RETRACTION-AND-MATCHGATES",
   "defines_terms": [],
-  "gate_status": "NEEDS_RE_REVIEW",
+  "gate_status": "APPROVED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -90,7 +90,7 @@
     "N01",
     "N21"
   ],
-  "revision": 8,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/FanoRetractionAndMatchgates.lean (core-only Lean 4.33.0, 34 public theorems, 13 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): formalizes the dual-interface punctured-Fano cover (3^m rotated count), conditional fixed-target PEqualsNP equivalence, section vs failed DeltaCongruent sign descent, Walsh-Hadamard NAE table [6, 0, -2, 0], Pfaffian repair X = F + 50P, unit-wire double-crossing cancellation X_u o X_u = I (4 -> 1), two-term decomposition of a k-crossing single-wire fan into k nested non-crossing chords (1 + i, 2k + 1 - i) and 2 boundary pins at 0 and k + 1 whose local phasedWire pairs have fourPortResidual = 0 while the ordinary fan sum has fourPortResidual = 2 at k = 1 (planarFanChords_length, planarFanChords_planar_noncrossing, phasedWire_parallel_pfaffian_zero, planar_fan_ordinary_and_fermionic, unit_crossing_algebra), both weight-5 (1,562,500; +-390,625) and unit-weight (2,500; +-625) disjoint-crossing normalizations (disjoint_two_crossings_normalizations), and the exponential binary-affine-cover lower bound 3^m <= sectors.length * 2^m on the linearly decidable chain. Scope: general planar FKT contraction remains external; OWE-51 stays OPEN.",
   "statement_sha256": "efe631916a7f126d93c322d93c1177d0760a576f52a5260b37893558e3cb1fb0",

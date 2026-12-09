@@ -1,15 +1,15 @@
 {
   "artifacts": [
     {
-      "content_sha256": "4be398db75300669dc3ae18785259d703d36f62b021d9c37d80b49ac8f3898cc",
+      "content_sha256": "d3d8f7465706bc2af43cbeec3f1707d96dd49a0c35e35717f4c68d63b185d96d",
       "kind": "local_disk",
       "path": "dag/derivations/12_black_holes/der_12800_report_fibre.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "N31"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-12802. DER-12800 carries read-back existence across a reversible step for every carrier, but the count of states over each report value only on its four-state fixture (fibres_after_tangle); Rust checks the count for every bijection of 0..n with n at most 5. A Lean statement for every finite carrier (a complete duplicate-free list of states, a reversible step, a report with decidable equality on its values: the fibre of r after the step at b has as many states as the fibre of r at b) needs a permutation argument on lists that the core-only module does not carry.",
   "statement_sha256": "89bc30cd7d7c5de451f474af9a4e90b365dbeb54a8d6bc44ee5dc2e83d13d00c",
@@ -71,7 +71,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-12802",
       "edge_note_sha256": "9986f85a87de096966c1c4e07c70df03c105473dac421ef1e9f5fc7dce856145",
-      "statement_sha256": "ca006b4c2836b1339157b7178ad2f8356b361652bf5613d84da568e174a2bf3f"
+      "statement_sha256": "93f064d5ae78ff29255a73e2fa841f3133057eaa060db2ad76dacfe8d7913160"
     },
     "rationale": "The finite result uses a complete duplicate-free state list and decidable report equality. A supplied inverse transports the permutation and fibre counts.",
     "reviewed_statement_sha256": "89bc30cd7d7c5de451f474af9a4e90b365dbeb54a8d6bc44ee5dc2e83d13d00c",

@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Operads (general)",
       "review_slug": "repeated-colours-and-nullary-grafts",
       "role": "primary",
-      "statement_sha256": "a83e943e0874aa70ac6535db1e0dab8fcf4ea35314a3a670006be91b1c2c7ac3",
+      "statement_sha256": "55cf73da08f241da144fb4ab98cb2d97ddbf351a1bb4eebf5e17f1c2ae50fb08",
       "system": "MSC2020"
     },
     {
@@ -53,14 +53,14 @@
       "label": "Trees",
       "review_slug": "repeated-colours-and-nullary-grafts",
       "role": "secondary",
-      "statement_sha256": "a83e943e0874aa70ac6535db1e0dab8fcf4ea35314a3a670006be91b1c2c7ac3",
+      "statement_sha256": "55cf73da08f241da144fb4ab98cb2d97ddbf351a1bb4eebf5e17f1c2ae50fb08",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "matching_source": "DER-24558",
     "rationale": "Inherited subject classification from discharged source DER-24558.",
-    "reviewed_statement_sha256": "a83e943e0874aa70ac6535db1e0dab8fcf4ea35314a3a670006be91b1c2c7ac3",
+    "reviewed_statement_sha256": "55cf73da08f241da144fb4ab98cb2d97ddbf351a1bb4eebf5e17f1c2ae50fb08",
     "slug": "repeated-colours-and-nullary-grafts",
     "status": "CURRENT",
     "topic_review": "identical-claim-text"

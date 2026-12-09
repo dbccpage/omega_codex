@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "38ecf70da20c8faac91e046c3a86269e74758583d19cde9743c6a9aac7cda627",
+      "content_sha256": "23612d0770e5464ab31459e33d7aec4767687379a4fd1b1dbe4246f8d8f03b27",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p07.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7cca26ebc212af1a5952a35bf038467e9698293b4b7cbd1145163b22285a4b28",
+      "content_sha256": "fa975d5f44a1c32ea7894bad3852003696636b08f6092b4acf0c554c4d29ae28",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
       "role": "document_reference"
@@ -15,7 +15,7 @@
     {
       "content_sha256": "463dfa2c40bfea14bac4ff8fcd92046181a52ea943df555ac74470faff0d6c23",
       "kind": "local_disk",
-      "path": "code/rust/sciences/physics/quantum_physics/mub/examples/grade_one_remaining.rs",
+      "path": "code/rust/math/mub/examples/grade_one_remaining.rs",
       "role": "document_reference"
     }
   ],
@@ -44,7 +44,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "DER-24712. Three singleton tests distinguish three states. Primal and dual half-weights both cost 3/2, but each separating integral family costs at least 2 and two tests attain it. Recovered claim (low value): Covering-LP primal/dual pair check (primal cover, dual packing, equal values) certifying the fixed priced-observation optimum; beyond PricedObservation.lean, which did not attempt the LP bound. Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p07.md (sha256 57ea543b0381), observation_cost.rs verify_lp_pair (551-594). Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "16657908c2f404e1e66ae9e574feb2fa54acf02e5f5bb0988a1e545e893f93b0",

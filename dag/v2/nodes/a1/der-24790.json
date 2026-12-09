@@ -16,21 +16,21 @@
       ]
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "242d17bc043b9e09ebd30aa01eb0d87d7b1625dcc62b842dbd2a4fdd7400e5dd",
+      "content_sha256": "c161043d4015b53ba6c52c92f7c482296e0e8664c82b05e777d4948699b5416d",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "442f40108827a622911f6c5fc6f1b9a11c2cd3ee37337a41330f70584a3855bf",
+      "content_sha256": "57b336f748854de3ac9813c1e9f1431cd21cdcee80e6f542e3071b43df9c720e",
       "kind": "local_disk",
-      "path": "code/rust/wdp_engine/tests/derivation_controls/wdp_appw_gaussian_limits.rs",
+      "path": "code/rust/wdp/tests/derivation_controls/wdp_appw_gaussian_limits.rs",
       "role": "document_reference"
     }
   ],
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Cumulants kappa2=1/4, kappa4=-1/32.",
   "statement_sha256": "9bcfa4d1914b209eb9ede5462f99669b5b07377fe39597d1f7fc8bf93c1df1c2",

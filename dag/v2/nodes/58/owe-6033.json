@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Rows: claims (1,1,1), pen (1,2,2) -> min 3 via projected (-2,1,1); (1,1,0),(1,1,1) -> 2; (1,-1,0),(1,1,1) -> 0; (1,1,1),(1,2,3) -> 3 (zero-potential cost 6 vs 5). Legacy source: papers/pfp/004_pfp_native_verification_and_evidence_custody/code/tests/test_weighted_cycle_supplement.py; papers/pfp/005_pfp_practitioners_field_manual/paper_claim_ledger.md:G005-02,G005-03. Listed in the legacy claim map legacy_2026-11-10/PFP-17.map.json as PFP-17/weighted-cycle-table-rows; main carries only a special case or weaker form (DER-114). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "fc6eafd820ad5ad5b94572b03e0571250b308770deadeef92bcfff197b726a52",

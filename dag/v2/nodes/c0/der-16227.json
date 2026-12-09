@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Computation/KleeneArithmetic.lean",
+      "file": "fm/lean/Math/Computation/KleeneArithmetic.lean",
       "kind": "lean_decl",
       "module": "Computation.KleeneArithmetic",
       "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/KleeneArithmetic.json",
@@ -36,12 +36,12 @@
       ]
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "82ffa823e0b9e76234383f80100c6178dff9b0eeae38c7eaeeda0893ed74b2a9",
@@ -50,19 +50,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
+      "content_sha256": "8649a52a936a213aa828ed929301ab81122f9caad0d89010bc3a6dce484bd727",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d98a2037fbf367ae362dc25054a1522768ba587fdab58d0b6edf6d854c793b9f",
+      "content_sha256": "eb22d555120262086fdb6aa8274a25d3f411a25b9fadd9dabf28303ed291e85f",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16227_kleene_arithmetic.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "1d8f75da125ea5e671ced81ce080b43bb5bc4b9164cf185c7f1d2816bfe67f34",
+      "content_sha256": "63e1e2c0cbc757a42a9230529119d0eacd2ac29653d1a04f792cd9fb12319b99",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/atlas_summaries/der_16227_kleene_arithmetic.md",
       "role": "document_reference"
@@ -90,7 +90,7 @@
     "N16",
     "N21"
   ],
-  "revision": 5,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Composition, primitive recursion, pairing and projections realize total numeric programs, including addition, multiplication, zero branching, parity, and halving. The Rust census checks that for a and b from 0 through 8, unpair of pair a b equals (a, b) and pair of next a b equals pair a b plus 1, that for n from 0 through 80, pair of unpair n equals n and the left and right of that unpair recombine to n, that for a and k from 0 through 12 the addition recursion equals a+k, that for a and k from 0 through 8 the multiplication recursion equals a*k, that for a and b from 0 through 4 and test in {0, 1, 2} the branch recursion equals a when test is 0 and b otherwise, that for n from 0 through 32 iterating halfStep from 0 for n steps unpairs to (n/2, n%2), and that a constant built by k successors of zero equals k for k from 0 through 8 on one input, while an argument above these bounds is not a row and the census does not build the Kleene codes or claim Recursive at every input.",
   "statement_sha256": "2008c9dedd9bb9b0dca093be1e2053e43bf3fdb85e03147a794995cded54f975",

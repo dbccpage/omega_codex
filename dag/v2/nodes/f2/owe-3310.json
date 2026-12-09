@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "00c1f073253d105260cdf843623f62d40fcde6830cbf38c6bc4cb42440a830db",
+      "content_sha256": "b0ecdd33cca9ce9b2e26c748f19e95a9ef0381764c13622f671cb994faad880f",
       "kind": "local_disk",
       "path": "dag/derivations/integration/omega_products_2026-11-13/s4/README.md",
       "role": "document_reference"
@@ -37,7 +37,7 @@
       "label": "Networks and circuits as models of computation; circuit complexity",
       "review_slug": "c5-gauge-circuit-and-tsv-netlist-correspondence",
       "role": "primary",
-      "statement_sha256": "3431f1a0354d22c4b00628e514dc1c74c4b3e88017c094265e416f5ef4341466",
+      "statement_sha256": "6c184065ea0726ba16075a14c3b5f490b8570728e80141ff6cb9fea0176c63b1",
       "system": "MSC2020"
     },
     {
@@ -46,7 +46,7 @@
       "label": "Mechanization of proofs and logical operations",
       "review_slug": "c5-gauge-circuit-and-tsv-netlist-correspondence",
       "role": "secondary",
-      "statement_sha256": "3431f1a0354d22c4b00628e514dc1c74c4b3e88017c094265e416f5ef4341466",
+      "statement_sha256": "6c184065ea0726ba16075a14c3b5f490b8570728e80141ff6cb9fea0176c63b1",
       "system": "MSC2020"
     },
     {
@@ -55,13 +55,13 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "c5-gauge-circuit-and-tsv-netlist-correspondence",
       "role": "secondary",
-      "statement_sha256": "3431f1a0354d22c4b00628e514dc1c74c4b3e88017c094265e416f5ef4341466",
+      "statement_sha256": "6c184065ea0726ba16075a14c3b5f490b8570728e80141ff6cb9fea0176c63b1",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The source reports seven circuit theorems and one generated finite netlist equality. The scope is the C5 circuit and the declared serialization.",
-    "reviewed_statement_sha256": "3431f1a0354d22c4b00628e514dc1c74c4b3e88017c094265e416f5ef4341466",
+    "reviewed_statement_sha256": "6c184065ea0726ba16075a14c3b5f490b8570728e80141ff6cb9fea0176c63b1",
     "slug": "c5-gauge-circuit-and-tsv-netlist-correspondence",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

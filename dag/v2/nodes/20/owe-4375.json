@@ -3,11 +3,11 @@
     {
       "content_sha256": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
       "kind": "local_disk",
-      "path": "fm/lean/Math/Computability/NormalFormsCore.lean",
+      "path": "fm/lean/nf/NormalFormsCore.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Elementary number theory",
       "review_slug": "zero-objective-gap-and-positive-gap-routing",
       "role": "primary",
-      "statement_sha256": "309c58cdffa678d1f3d4aeb066da893b82711bce7b5ef02366c0419b782e0520",
+      "statement_sha256": "a52990c47567adcfc20a4c3aad631a72fde67861332cf8f41d1cee6c828ba896",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "zero-objective-gap-and-positive-gap-routing",
       "role": "secondary",
-      "statement_sha256": "309c58cdffa678d1f3d4aeb066da893b82711bce7b5ef02366c0419b782e0520",
+      "statement_sha256": "a52990c47567adcfc20a4c3aad631a72fde67861332cf8f41d1cee6c828ba896",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "f63387a321bd355229179a5fe19f624a065cc52497fcf8987663b9a49ea1aa7a"
     },
     "rationale": "The two integer objectives agree when their supplied difference is zero. A supplied positive gap makes the routing function return Escalate.",
-    "reviewed_statement_sha256": "309c58cdffa678d1f3d4aeb066da893b82711bce7b5ef02366c0419b782e0520",
+    "reviewed_statement_sha256": "a52990c47567adcfc20a4c3aad631a72fde67861332cf8f41d1cee6c828ba896",
     "slug": "zero-objective-gap-and-positive-gap-routing",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

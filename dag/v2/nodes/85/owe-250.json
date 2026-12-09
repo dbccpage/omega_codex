@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "57942847ad2a16704808f7830b5840b4716681225c41a02c6a8219ed5cdaf9c8",
+      "content_sha256": "68f68e3c76eb464461fec825a0cd52af34e32bea980294645754b50bf1a90bb9",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/codex_spine.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4b6396ba2c8253ade0a4cb8b22ffe993ce419e1fa7935d569f9e493398a0f6f8",
+      "content_sha256": "2661531921b5d0a7a6cd47038bb038e9f86fae0fe36e7369e32f7950bb304820",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14200_code_universe_stage2.md",
       "role": "document_reference"
@@ -62,7 +62,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-14201",
       "edge_note_sha256": "87f2d85b99715f993533bc3031c3c2812dafa20a74559ed93c17c6ced58d633c",
-      "statement_sha256": "64a287056b5a212e51cea965d24737ba7a2257d7e172a7a4c25912bad8d75789"
+      "statement_sha256": "1e19d205d9a04d4afc87251dbd73f3f11a55ee4a220035a08c71c298df860f80"
     },
     "rationale": "The native construction supplies zero, successor, dependent recursion and the stated counting laws inside the code carrier.",
     "reviewed_statement_sha256": "788a2cdb9c1b77a855be3dffa333fcf60371f8b6bb110ca58393918738c0e72c",

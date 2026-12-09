@@ -107,7 +107,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "0b9cbaa38aa6a36f0828a485901cd9f8f059b7ddbf2bfeadf6f8808c65136b66",
+      "bound_sha256": "0040f25ef3400a4c70623c87f622842c03dc32767a91fe05cff5de91d8841b3f",
       "crate": "checks_g08",
       "file": "code/rust/checks/checks_g08/tests/test_additive_reach_containment_mutations.rs",
       "kind": "rust_check",
@@ -115,12 +115,12 @@
       "target": "test:test_additive_reach_containment_mutations"
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "0e807d4e6898a2e4cc07d6da387f2985233ceff33e09a258fae17a99917e5b40",
@@ -129,13 +129,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "2a7be30be462506bf80bfd2d5a7a08efbfd6ef171c2b9aa83dba3a364bd84711",
+      "content_sha256": "4cf31308e0ee37c2649deeb0efa4f6ecd95e138d933c6c548c200776b429937e",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_149_additive_reach_containment.md",
       "role": "document_reference"
@@ -169,7 +169,7 @@
     "N12",
     "N18"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/AdditiveReachContainment.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4/Third/Cost.lean, Fourth/Cost.lean, Fourth/Contain.lean, Fourth/Compare.lean; layer formal distinction): on states with a bound N (term predicate, assertion predicate or multiplicity function, two names), an additions-only step raises size (terms plus assertions, or terms plus multiplicity mass) by exactly one (step_size, step4_size), so every sequence from s to t has the same length (reach_length_unique, reach4_length_unique), reaching both ways forces zero steps and equality (reach_antisymm, reach4_antisymm), and a nonempty sequence never returns, through the imported strict-measure law strict_measure_no_return (reach_no_return, reach4_no_return). Third seed: a legal state with bounded support and closed assertions is reachable from s iff it contains s, terms, assertions and names fixed (reach_iff_contains, reach_of_contains), and the length is exactly the size difference, attained and unique (exact_length, reach_iff_contains_size). Counted seed: reachability is counted containment with M p <= M' p pointwise (reach4_iff_contains, reach4_of_contains), multiplicities never fall (reach4_mult_le), and the length is the size difference (exact_length4, reach4_iff_contains_size). Comparison: on simple states (M <= 1) counted containment is containment of the supports (contains4_iff_contains), size is kept (size_supp), and counted reachability of simple legal closed states equals third-seed reachability of the supports in the same number of steps (reach4_iff_reach). Negative fixtures: a loop assertion is contained, closed, not legal and unreachable (loop_unreachable, loop_unreachable4); a dangling assertion is contained, legal, not closed and unreachable (dangling_unreachable, dangling_unreachable4); a doubled multiplicity takes two counted steps while the supports take one third-seed step (not_simple_length_differs); the legacy size that counts multiplicity only between present terms rises by two in one step on a state with off-term mass (restricted_size_jump); a non-simple source with equal support (source_simple_needed); a term above the bound (big_term_unreachable). Instances: third_example, counted_example. Minima: task = reach t from s; comparison class = additions-only step sequences; cost measure = number of steps (exact_length, exact_length4). Admissions without a catalog key, named in the module: chosen carrier of Bool and Nat valued functions with an explicit bound N, size measure as bounded sums, DecidableEq on Nat. Differences from the source: Finset carrier replaced by bounded functions; the legacy WF name clause is dropped (unused); the source WF hypothesis of reach4_iff is dropped because the size here sums over the whole bounded grid, and restricted_size_jump shows why the legacy needs it. This module does not discharge OWE-04 (M1 carrier multiplicity); the counted seed is a worked example only. OPEN/OWED: the legacy clause up to writing iff some embedding (Rename.lean) is not carried, no renaming notion is built. Statements are degenerate at N = 0 and N = 1.",
   "statement_sha256": "2f8a8a03b96dcc44802ac1d1f92e11c36c494913296a9ea2cc2a7a61cfeddffd",
@@ -181,7 +181,7 @@
       "label": "Order, lattices, ordered algebraic structures",
       "review_slug": "additions-only-reachability-by-containment",
       "role": "primary",
-      "statement_sha256": "30c6ab37f8530e162d1737c3363f3bec7ad97c218980f464bd6f4a96c7193091",
+      "statement_sha256": "2f8a8a03b96dcc44802ac1d1f92e11c36c494913296a9ea2cc2a7a61cfeddffd",
       "system": "MSC2020"
     },
     {
@@ -190,7 +190,7 @@
       "label": "Formal languages and automata",
       "review_slug": "additions-only-reachability-by-containment",
       "role": "secondary",
-      "statement_sha256": "30c6ab37f8530e162d1737c3363f3bec7ad97c218980f464bd6f4a96c7193091",
+      "statement_sha256": "2f8a8a03b96dcc44802ac1d1f92e11c36c494913296a9ea2cc2a7a61cfeddffd",
       "system": "MSC2020"
     },
     {
@@ -199,13 +199,13 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "additions-only-reachability-by-containment",
       "role": "secondary",
-      "statement_sha256": "30c6ab37f8530e162d1737c3363f3bec7ad97c218980f464bd6f4a96c7193091",
+      "statement_sha256": "2f8a8a03b96dcc44802ac1d1f92e11c36c494913296a9ea2cc2a7a61cfeddffd",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Each insertion raises size by one. This forces unique route length, antisymmetry and the declared containment criterion on the bounded states.",
-    "reviewed_statement_sha256": "30c6ab37f8530e162d1737c3363f3bec7ad97c218980f464bd6f4a96c7193091",
+    "reviewed_statement_sha256": "2f8a8a03b96dcc44802ac1d1f92e11c36c494913296a9ea2cc2a7a61cfeddffd",
     "slug": "additions-only-reachability-by-containment",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

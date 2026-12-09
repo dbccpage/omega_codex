@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "cd460c0b23c1751803412acc45d3cde8a4edfd244bd291791af71b54d4fc47be",
+      "content_sha256": "914f64984c3ff0415b8f6d60937654e0c088d169a55b83a56be61278128a9665",
       "kind": "local_disk",
       "path": "dag/derivations/integration/omega_products_2026-11-13/S4_PROPOSAL.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "content_sha256": "324a3dfb58c647733f05db331457a8c91e565143157f26a87c0d3e04d600d00a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
       "role": "document_reference"

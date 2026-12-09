@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "696bf7a3c52640a487516007519535bb2e9d3502a1a74894fa0bc9dc883dab5d",
+      "content_sha256": "c2ec0c7af57953ab3c7f31d31391b465fbfe8030a1145f9dc9b5bed9dd09a81a",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md",
       "role": "document_reference"
@@ -56,7 +56,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-704",
       "edge_note_sha256": "828dcdfff5baf0ca663ae4d32eeb1e8e42dac742eaf01697deb81794b0b942d6",
-      "statement_sha256": "a128dcc586a5c5337cfb29a935168376bfe0e08d7cd423ffea2c6d759aee7f40"
+      "statement_sha256": "8c43c4e65d1a91dbc97f9cd34350b2b056582033712f0d2e09c83835922677b4"
     },
     "rationale": "A preserving map cannot send the designated edge to its reverse in a target that refutes that reverse.",
     "reviewed_statement_sha256": "6029009d3c98429fcb3cf137e984e9b64980d128df7b503efa3980473ca82343",

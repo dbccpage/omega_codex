@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "file": "fm/lean/BoundaryReceipt.lean",
+      "file": "fm/lean/AnomalonCosmos/loose_files/BoundaryReceipt.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.BoundaryReceipt",
       "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/boundary_receipt_verification.json",
@@ -23,7 +23,7 @@
       "target": "test:test_boundary_receipt"
     },
     {
-      "content_sha256": "fe389974709666a22dcad63ec1c7e47571a0a6854a3457a73b21d17e90112740",
+      "content_sha256": "75fbef00af3db26ecedff95c3a217eaeb688ac7e087b4d7b85aac6394ffbff53",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/owe_05/der_9148_boundary_receipt.md",
       "role": "document_reference"
@@ -55,7 +55,7 @@
     "N00",
     "N03"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For a supplied framed byte list, receipt emits the existing literal supply event exactly at bytes 3C 3E and emits no event for other frames. Prefixing that event to any presented replay preserves its result, including refusal. Rust compares the 65,793 short frames and five longer controls with Lean and checks unchanged replay outcomes for the 365 bounded and 13 named DER-33 cases. Framing and arrival are supplied. OWE-05 remains open.",
   "statement_sha256": "e59690be7084cb712ba3a3c724b555c479b9ce64881845218fb6a10e024b8793",

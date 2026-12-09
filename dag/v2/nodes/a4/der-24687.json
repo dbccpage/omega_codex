@@ -24,21 +24,21 @@
       "target": "bin:check_grade_one_finite_fixtures"
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "22ccd948d23dbe59afa05259b8e71863326764ff6a8f69408618ff0151bb5461",
+      "content_sha256": "c7a6404a809a8c5a5191c522b23b3ed84a48854da77ad954c92d2ecfdd647b0a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g7.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "625481deb6ad31dc367e19926e4f59d42ed29862b44b228d23c0b6dd4729772d",
+      "content_sha256": "2178ea52a72514adc54bc5dbaa59c021ed98dd6dde1890fd3ab904a298ef6cf0",
       "kind": "local_disk",
-      "path": "code/rust/wdp_engine/tests/derivation_controls/wdp_o10_signed_measure_positivity.rs",
+      "path": "code/rust/wdp/tests/derivation_controls/wdp_o10_signed_measure_positivity.rs",
       "role": "document_reference"
     }
   ],
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "L=4 M=1 checkerboard: cluster-flip signs (+,-,-,+) give a signed measure; both clusters merons so reduced weight 0.",
   "statement_sha256": "56a41c4d7ccbe148d42bea99450a2235992ca00bc44b83721d68cc1ff925a9b2",

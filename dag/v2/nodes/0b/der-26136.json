@@ -9,19 +9,19 @@
       "target": "test:grade_two_agent_5"
     },
     {
-      "content_sha256": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218",
+      "content_sha256": "510164bdd80d8ba36102e683d00df9fa4dae84def51bba0fa0b9a915bba5bc2d",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_two_agent_5/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "99efd95a50f917f3b76d00becfe9dd6baa1b13e0257390ea86071a1056213cc2",
+      "content_sha256": "0d72bc04f101fee2127584de668c95bb2edcba746a193e91303c212ab4909722",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_two_agent_5/finite_inputs.json",
       "role": "document_reference"
@@ -44,7 +44,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "All eight recovered wire fixtures replay, including the refused output-to-output and missing-return cases. The accepted six-port handshake uses four distinct endpoints, leaving ports 4 and 7 unwired. The source enforces at most one use, not total use of every port.",
   "statement_sha256": "e6c01570667752477e818d0108a3ec1fa1ac0ea12a902a77f22af6dd34bbe7e4",

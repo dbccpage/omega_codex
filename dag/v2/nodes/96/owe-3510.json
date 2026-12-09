@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "0f7f4b4f866bfc70c2cc00866ce020fda63ffc0e6a849e9a3321320b923d893c",
+      "content_sha256": "986d980f55c876d6eef371121b5fb5245d67879bc2800993f90c10aba3f6e82f",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_01_anom_tests_a.md",
       "role": "document_reference"
@@ -38,7 +38,7 @@
       "label": "Quantum measurement theory, state operations, state preparations",
       "review_slug": "instrument-repeatability-switching-fixtures",
       "role": "primary",
-      "statement_sha256": "43efd7d95f3f227d8dd289b03d9808016fa5d3a71cfa24beb94a68ab4f8ddef2",
+      "statement_sha256": "96ff0464376c7df60a05832ad03cf7c329b612047f3f43fbe5521859867c6b21",
       "system": "MSC2020"
     },
     {
@@ -47,13 +47,13 @@
       "label": "Quantum channels, fidelity",
       "review_slug": "instrument-repeatability-switching-fixtures",
       "role": "secondary",
-      "statement_sha256": "43efd7d95f3f227d8dd289b03d9808016fa5d3a71cfa24beb94a68ab4f8ddef2",
+      "statement_sha256": "96ff0464376c7df60a05832ad03cf7c329b612047f3f43fbe5521859867c6b21",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The historical examples compare instruments with the same effects, including a switch of probability one third, and show a repeatable instrument with a nonprojective effect.",
-    "reviewed_statement_sha256": "43efd7d95f3f227d8dd289b03d9808016fa5d3a71cfa24beb94a68ab4f8ddef2",
+    "reviewed_statement_sha256": "96ff0464376c7df60a05832ad03cf7c329b612047f3f43fbe5521859867c6b21",
     "slug": "instrument-repeatability-switching-fixtures",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

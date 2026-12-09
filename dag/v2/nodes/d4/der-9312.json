@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3DischargeTenth.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3DischargeTenth.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3DischargeTenth",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_tenth.json",
@@ -35,7 +35,7 @@
       "target": "test:h3_discharge_tenth"
     },
     {
-      "content_sha256": "f3d96e53b3a27624620bd30be459f58fb921ed74cdfd25af00072a11be0606ff",
+      "content_sha256": "4ae3ef802d351302dc834bb5d8711b2d2026a0e08b02a7160c1a5f2c6f070f29",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9312_tenth.md",
       "role": "document_reference"
@@ -63,7 +63,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the tenth pin carrier, the clearable tagged result is reached in three changes and not in fewer, and that cost is 3 against a size of 1. One bare step is a step, and a cross step is not that bare step. Task: reach the clearable tagged result from the start. Comparison class: tagged walks and the one-step bare criterion. Cost: the number of changes, which is 3 for the clearable result. Reading C-L2 is the statement that a leftover tag is part of the result.",
   "statement_sha256": "8d66dab5aaa7e9d6e42fb035e62e88c36b8d0f99239b698b7e750b484e9100e3",

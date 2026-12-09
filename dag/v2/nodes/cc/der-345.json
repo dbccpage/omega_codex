@@ -29,15 +29,15 @@
       ]
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
-      "content_sha256": "d753924747df4cf9d0f3a89d12fe6b686f4f296587f78f3d6ada8c1b20359bfc",
+      "content_sha256": "8d82c84d1ddf35aa7ae0c3aba81f83edff73a0048aa2edae3d62a14ca9e6ffdd",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_path_sum_extensions.md",
       "role": "document_reference"
@@ -69,7 +69,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Seven Lean results for DER-344. Permutations preserve the sum with multiplicities. A mapped list with its transported kernel preserves amplitude. A gauge change with the supplied interior inverse transports the amplitude by endpoint factors in order. Middle configurations with zero incoming weights can be removed. For every odd period there is a unique stationary midpoint residue. With a full-turn phase and the full residue list, the quadratic two-step amplitude factors into the phase at that midpoint and an endpoint-independent sum. At period four over the Gaussian integers, the amplitudes at (0,0) and (0,1) are zero and 4i, and no endpoint-independent scalar times the direct kernel matches both.",
   "statement_sha256": "1af940bccfa21dbab96d3539b3fcdb88c3f29a4c11e0bed33beeaad6a53fc605",

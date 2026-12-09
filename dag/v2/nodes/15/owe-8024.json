@@ -1,15 +1,15 @@
 {
   "artifacts": [
     {
-      "content_sha256": "bac110849f5e6aed8249046d52c8d1abc69944a31174121dcc4cbda4a4f4eb48",
+      "content_sha256": "1a98ca96e655033c3b9cf565333ee5bf51ca82a97e4bde2ab66082196f4fc5c6",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10539_code_arena.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Seat names, transcript prose, rumor text, and the council JSON schema stories in the code arena are not finite Bool or Int identities in CognitiveWarfare.CodeArena. They stay owed. The routing numerals are DER-10541. The fixed-bit side bound stays at DER-209.",
   "statement_sha256": "edfad7fa9582b2fac5efbcbc4b89f8d04da4cc8969b8379722d547c3c07c2264",

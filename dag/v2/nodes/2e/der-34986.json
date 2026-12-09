@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The binary transposition restores the ordered pair on its second application. Repeating the recorded suffix operation sends op to op_p10_p10, violating the identity law on identifiers.",
   "statement_sha256": "b6f5286aaa7c4fcdcdca06359239a66f105c279a47ffd5536488aedc1a1b4caa",

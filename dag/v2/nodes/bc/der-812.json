@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Research/UnnamedStructure/C5/ReflectionBridges.lean",
+      "file": "fm/lean/AnomalonCosmos/Research/ReflectionBridges.lean",
       "kind": "lean_decl",
       "module": "Research.UnnamedStructure.C5.ReflectionBridges",
       "receipt_path": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C5_ReflectionBridges.replay-2026-11-24.json",
@@ -19,13 +19,13 @@
       ]
     },
     {
-      "content_sha256": "d6adafe447fa539553703350d80e9cf054e253f8bce9445dab4f201efc0b7456",
+      "content_sha256": "9e71449f8fb77f72e86b462860e8651a2da5eba7868f9bae4626b47971f2133a",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b513df0284719fbfac05a86e528d6866e776e6e145cf3721d3e89500cbd14bca",
+      "content_sha256": "27087ef11657986b106e8a6a6099bb01b9dc910ed04fd80373b99b35ca665b5f",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/unnamed_structure/record/C5/REPORT.md",
       "role": "document_reference"

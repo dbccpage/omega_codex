@@ -9,19 +9,19 @@
       "target": "bin:check_one_way_of_seeing"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4e563ca9e19c07cda2880f4fbe9d81cc70d47bd19b770831612a3804b02f01fb",
+      "content_sha256": "3a79345a3bb8eb0c7703e4fe854ab2b7a59b83bde5b19f1dd1cd4c2fbc514e1f",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14600_quantum_stage6.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "content_sha256": "ce9a5f11c064e380bac0a4904a80f80025ccd21904acd7ccda2d3a520e802028",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
       "role": "document_reference"
@@ -59,7 +59,7 @@
     "N20",
     "RT-11"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The 18-field comparison on integer pairs fails the proposed conservation equation at two basis vectors. Conservation costs an additional term. Historical obligation: OWED: Priced as NEEDED by DER-14600 on base TwoMoves.Comparison. Bare counting cost exhibits a +4 two-sector quadratic capacity defect (DER-77: counting_defect_two_sector), allows a four-probe table reaching score 4 that violates quadratic capacity 8 > 4 (DER-79: ceiling_table_violates_capacity), and DER-14600 (WitnessedDifference.InnerSeparabilityCountermodel) instantiates l1PairComparison : TwoMoves.Comparison on Int x Int satisfying all 18 base Comparison fields while refuting CapacityConservation at u = (1, 0), w = (0, 1) with 8 != 4 (not_l1Pair_capacityConservation; 240/625 pairs on [-2, 2]^2), retiring capacity_conservation_terms as NEEDED DER-14600. Supplying witness capacity conservation under two-sector re-presentation (CapacityConservation and UpperCapacity in WitnessedDifference.TwoMoves) prices the quadratic conservation law.",
   "statement_sha256": "8f4aa5daac76fa44c457fcceba3109196165095f84dcf6bd8774225ff5098997",

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/FiniteCorrespondenceGate.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/FiniteCorrespondenceGate.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.FiniteCorrespondenceGate",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_finite_correspondence_gate_verification.json",
@@ -61,7 +61,7 @@
       ]
     },
     {
-      "bound_sha256": "e0fc62c1d120210ffdbd2ae009b2c14cc1e247f91ff0d2df32104518c1b71182",
+      "bound_sha256": "38e0f07f296e63d1e4228c6e5abd99c71644a4a391b8dc2fde23c91401e3f342",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_finite_correspondence_gate.rs",
       "kind": "rust_check",
@@ -69,11 +69,10 @@
       "target": "test:test_finite_correspondence_gate"
     },
     {
-      "bound_sha256": "99f79db1d3d84f64147253aecd62a45d89eea827b5ca367aab5057c0dfa3d208",
+      "bound_sha256": "2c5fc1e537687ce1e8fb42bdb638dd5d11b392393f7a7917911cf56ce0739fc0",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_finite_correspondence_gate_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_finite_correspondence_gate_mutations.json",
       "role": "rust_check",
       "target": "test:test_finite_correspondence_gate_mutations"
     },
@@ -84,7 +83,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "d682b3683a6f0ed219135e6b9c782efbf5197091804c442525368c73c2cb4e84",
+      "content_sha256": "aa51b8d563fe35015488012442370a51b4a33828d25e90d4dead9ec9f2c648d1",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_15009_finite_correspondence_gate.md",
       "role": "document_reference"
@@ -122,7 +121,7 @@
     "N30",
     "N31"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/FiniteCorrespondenceGate.lean (Wave 1 Gate 0, claim_version v1; imports Reasoning.ReportDescent, WitnessedDifference.LocalGlobalObstructionSchema, WitnessedDifference.NonabelianCurvatureShadow, WitnessedDifference.FiniteHermitianization, and BlackHoles.HappyMincut; dependencies within propext and Quot.sound): defines TranslationMap, PreservesDistinction, FactorsThrough, TranslationCollision, and SystemTranslation; establishes constructive finite descent equivalence (finite_translation_factors_iff_no_collision, translationCompleteSystem_global_iff_no_collision) and positive coarse binary obstruction transport across reasoning, Z/2 contextuality, and abelian square gauge while exposing domain-tag collisions (shared_schema_positive_and_boundary, binary_status_translation_collides_on_domain_tag); exhibits exact finite collisions refuting abelian Int/Z/2/H1Class shadow descent on curved Fin 5 and SO(4, Z) foldTurn4 commutator plaquettes and the two-generator bouquet (z5_swap_abelian_shadow_collision_refutes_descent, z5_affine_abelian_shadow_collision_refutes_descent, fold4_abelian_shadow_collision_refutes_descent, no_systemTranslation_nonabelian_to_abelian_shadow, bouquet_commutator_shadow_collision); ports the Regge-vs-HaPPY area and subdivision results from TFQM@8938928218 into Lean 4.33.0 core (happy_mincut_value_distribution_380, no_uniform_hinge_to_bond_unit_dictionary, sq_area_subdivision_defect_formula, no_fixed_background_regge_function_matches_all_subregion_cuts); and exhibits W_6 hex-star and K_5 pentatope metric/curvature/holonomy collisions under pure combinatorial graph-cut translation reggeToCutTranslation plus the reverse HaPPY fixed-background collision (regge_to_cut_hex_star_collision_refutes_descent, regge_to_cut_pentatope_collisions_refute_descent, happy_fixed_background_collision_refutes_descent, gate0_correspondence_verdict_summary). Exact integer/CheckedRat Rust replay in code/rust/src/spine/information/finite_correspondence_gate.rs audits all 14,400 S_5 x S_5 pairs (13,560 curved invisible to abelian shadows), 144 foldTurn4 pairs (96 curved invisible), 121 bouquet cochains, W_6/K_5 mincut profiles, and all 380 HaPPY boundary intervals.",
   "statement_sha256": "536bcdbe2cc40199174bdf9150034345325405523804e06e6589a16382d27f0b",
@@ -134,7 +133,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "finite-translation-fibre-criterion-and-nonabelian-and-regge-cut-collisions",
       "role": "primary",
-      "statement_sha256": "73e9aa5e4378e16987d0eda9141580f428df822691b84377cbd6f42c8eca2814",
+      "statement_sha256": "536bcdbe2cc40199174bdf9150034345325405523804e06e6589a16382d27f0b",
       "system": "MSC2020"
     },
     {
@@ -143,7 +142,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "finite-translation-fibre-criterion-and-nonabelian-and-regge-cut-collisions",
       "role": "secondary",
-      "statement_sha256": "73e9aa5e4378e16987d0eda9141580f428df822691b84377cbd6f42c8eca2814",
+      "statement_sha256": "536bcdbe2cc40199174bdf9150034345325405523804e06e6589a16382d27f0b",
       "system": "MSC2020"
     },
     {
@@ -152,7 +151,7 @@
       "label": "Differential geometry",
       "review_slug": "finite-translation-fibre-criterion-and-nonabelian-and-regge-cut-collisions",
       "role": "secondary",
-      "statement_sha256": "73e9aa5e4378e16987d0eda9141580f428df822691b84377cbd6f42c8eca2814",
+      "statement_sha256": "536bcdbe2cc40199174bdf9150034345325405523804e06e6589a16382d27f0b",
       "system": "MSC2020"
     },
     {
@@ -161,13 +160,13 @@
       "label": "Correspondence, duality, holography (AdS/CFT, gauge/gravity, etc.)",
       "review_slug": "finite-translation-fibre-criterion-and-nonabelian-and-regge-cut-collisions",
       "role": "secondary",
-      "statement_sha256": "73e9aa5e4378e16987d0eda9141580f428df822691b84377cbd6f42c8eca2814",
+      "statement_sha256": "536bcdbe2cc40199174bdf9150034345325405523804e06e6589a16382d27f0b",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The no-collision equivalence supports finite descent. Nonabelian commutators and Regge-to-cut examples identify exactly which target readings collide.",
-    "reviewed_statement_sha256": "73e9aa5e4378e16987d0eda9141580f428df822691b84377cbd6f42c8eca2814",
+    "reviewed_statement_sha256": "536bcdbe2cc40199174bdf9150034345325405523804e06e6589a16382d27f0b",
     "slug": "finite-translation-fibre-criterion-and-nonabelian-and-regge-cut-collisions",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

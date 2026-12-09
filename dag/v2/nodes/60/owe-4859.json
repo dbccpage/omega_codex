@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "0ee8db8b263544db35ab8f3e95b488a49612acd628db8d408445cac8fc65689e",
+      "content_sha256": "145af66b9e8b9891a5cbbc518a7f57e279b2a51a10908ccf282432d22f849b3d",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_13_everything_else.md",
       "role": "document_reference"

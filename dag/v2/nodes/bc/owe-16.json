@@ -9,7 +9,7 @@
       "target": "bin:check_one_way_of_seeing"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -36,7 +36,7 @@
     "N29",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "OWED: Because 2 * a^2 != b^2 over nonzero integers (DER-62: int_two_mul_sq_ne_sq), normalized two-sector comparison requires quadratic-surd scalars in Z[sqrt(2)], where Galois conjugation produces a distinct normalized nonnegative readout (DER-80: qs2_both_readouts_normalise, qs2_readouts_diverge, qs2_order_reversal) and integer homogeneity (DER-82: polar_int_homogeneous) does not automatically select an embedding. Admitting a fixed real-embedded sqrt(2) scalar action prices the passage from integer polarization to IMG-03.",
   "statement_sha256": "22daceb3e8f5f9d9529124c15bedfbb261b78f71a4bfdb23f980579eb94d185e",

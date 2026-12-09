@@ -37,7 +37,7 @@
       "label": "Numerical analysis",
       "review_slug": "finite-left-sum-replay",
       "role": "primary",
-      "statement_sha256": "5e0ac28f0173d81a82f97df4f1564eea483c22c5cca8b02350b1422d092d181b",
+      "statement_sha256": "6812732a35051104fddaec978853659582c440bcba18cdd529ef4a9a2f1627f1",
       "system": "MSC2020"
     },
     {
@@ -46,13 +46,13 @@
       "label": "Real functions",
       "review_slug": "finite-left-sum-replay",
       "role": "secondary",
-      "statement_sha256": "5e0ac28f0173d81a82f97df4f1564eea483c22c5cca8b02350b1422d092d181b",
+      "statement_sha256": "6812732a35051104fddaec978853659582c440bcba18cdd529ef4a9a2f1627f1",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The source tests the quadratic sum identity at N equal to one, two and three and separately compares a supplied list of dyadic left sums.",
-    "reviewed_statement_sha256": "5e0ac28f0173d81a82f97df4f1564eea483c22c5cca8b02350b1422d092d181b",
+    "reviewed_statement_sha256": "6812732a35051104fddaec978853659582c440bcba18cdd529ef4a9a2f1627f1",
     "slug": "finite-left-sum-replay",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/RecoveredStructures.lean",
+      "file": "fm/lean/Derivations/Reasoning/RecoveredStructures.lean",
       "kind": "lean_decl",
       "module": "Reasoning.RecoveredStructures",
       "receipt_path": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.replay-2026-11-24.json",
@@ -18,7 +18,7 @@
       ]
     },
     {
-      "content_sha256": "21e16482826d3c5eaff11c043e56d8faff38fb1b1df52f0b1b64e9cc2b319927",
+      "content_sha256": "e17f49bdd685a121c27e7f6b5bdaca156f8931c06ae1017492e2ca028324c895",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
       "role": "document_reference"
@@ -30,9 +30,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "befd30cb8ff4a865e5009d26753a8506b6f2fe41dd60b1c5fd3e8cc346326804",
+      "content_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/Archive/SharedKernel/PrimitiveDifference.lean",
+      "path": "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
       "role": "document_reference"
     }
   ],

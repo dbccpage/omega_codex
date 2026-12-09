@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "51b11abf1052a1c14efc079f0090b37b35068aa1780172b3ef046b7d27e19689",
+      "content_sha256": "9b2106be84731d57bb1f6a995611e5c5f6646aa625f1239052234cdced361db0",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/owe_36_leftover_classification_totality.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "content_sha256": "324a3dfb58c647733f05db331457a8c91e565143157f26a87c0d3e04d600d00a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
       "role": "document_reference"

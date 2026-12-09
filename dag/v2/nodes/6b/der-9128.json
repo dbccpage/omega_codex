@@ -47,7 +47,7 @@
       ]
     },
     {
-      "bound_sha256": "c8533ed5c61c04fd8aeef165fa443a48b2c8d3668068fa11b1d08b4b95dfc21e",
+      "bound_sha256": "24bf7cf70f148dea2cdd55ef9bd337b7fe20a1a9a698adc93df80b002431f141",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_product_of_experts.rs",
       "kind": "rust_check",
@@ -69,19 +69,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "588346150b71757269685212b48f0068c43a56356aa000cff505ea0c2ecb0c06",
+      "content_sha256": "7a92c416873ae646b24f2a4d81593268d148735e89e7dd6b0ac5c71af57f0ba4",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9128_lggr_i_f4_product_of_experts.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b87cae6f4b2f0bf2337d699c3ac89a0f94e7215b09eb870452d967870f9867ac",
+      "content_sha256": "f8d4f957ffda43a5b4a2c9e40f7155eae32e6360c4b36c1a2ab4071238194440",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9128/evidence/source_custody.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a8d35407c4a25ee789155b997f9cae939517194d34209d642e68a0f55d60437b",
+      "content_sha256": "eb051e401167b0a7babed0716d920d36558a70bdf8210b40dec7947752fc69d1",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9128/evidence/validation.json",
       "role": "document_reference"
@@ -119,7 +119,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For arbitrary finite lists of nonnegative scores over a supplied decidably ordered field, a positive sum of expert products is equivalent to at least one candidate having every expert score positive. Empty joint support has zero denominator and is refused. Under a positive denominator, normalized masses are nonnegative, bounded by one and sum to one; any zero expert factor vetoes its candidate. For a supplied positive Gibbs weight with weight(0)=1 and weight(a+b)=weight(a)*weight(b), candidate-independent positive expert constants factor out and cancel, leaving the weight of the summed energy over its finite normalizer. A nonconstant dyadic natural-energy instance and exact source rational fixtures are checked. Thirty-two Lean declarations reuse the existing constructive ordered-field and rational host. The Rust source port retains log-domain scaling, full validation after zero factors, the original two distributions and the 1100-expert underflow fixture. Actual Lean and independent integer-product Rust agree on 21297 matrices. The literal real exponential and its law are not constructed; no floating-point all-input accuracy or empirical reliability claim is made. Full F4 import and LGGR deletion eligibility remain false.",
   "statement_sha256": "ce2e35110d16b434a162387ddb5b2121c0c94d412d70f6e848b02aafe0b128eb",

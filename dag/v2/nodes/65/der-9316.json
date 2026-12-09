@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3DischargeFourteenth.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3DischargeFourteenth.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3DischargeFourteenth",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_fourteenth.json",
@@ -29,13 +29,13 @@
       "target": "test:h3_discharge_fourteenth"
     },
     {
-      "content_sha256": "364ad7b0103789e0480db3d16f63dc5080682eb867fe7d394e7c731487d8c6d6",
+      "content_sha256": "5fa482a1b44bb749583985d8b701f7a5cacac0ffd55590739c27a7565e35c5c6",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9316_fourteenth.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"
@@ -63,7 +63,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the fourteenth pin carrier, a route of three changes reaches the leftover and no shorter route does, and the leftover size is 1. Task: reach the one-term leftover from the origin. Comparison class: sequences of the fourteenth acts, and the shipped tagged census at bound 2 and 5 rounds. Cost: the number of changes, which is 3, against the leftover size 1.",
   "statement_sha256": "4bc46b8d9e4f89c88a6b79f0c2497689a0049d00e59af80c172ca576252d5fbd",

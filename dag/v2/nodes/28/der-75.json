@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/WdpBatch13.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/WdpBatch13.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WdpBatch13",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch13_verification.json",
@@ -52,13 +52,13 @@
       "target": "test:test_wdp_layer6_suites"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
+      "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -104,7 +104,7 @@
     "N33",
     "OQ-08"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.WdpBatch13 (13 theorems, zero sorry, zero Classical.choice): completes the Batch 9-13 synthesis chain across distinction floor, retention choice, tree gauge normalization, simplicial cohomology, and Gaussian-integer quantum readout invariants.",
   "statement_sha256": "ab6381ac56be03388b7af6d8070a4e705240461b3a1347011d56a0ac588f6ce6",

@@ -35,7 +35,7 @@
       ]
     },
     {
-      "bound_sha256": "7fa043f857ac5b905a5b213a7f4055d0d9226ff52cf0ec5c98d1b5cd5ce55cc3",
+      "bound_sha256": "2adae390660a841c8148470c1ccf593940fef63edb07597c86b6a02e53a09675",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_single_crossing_registered.rs",
       "kind": "rust_check",
@@ -65,7 +65,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "5fc097cb168845b41dee0448b5ea1a812d8ae7aac0634ae5e6807a65d79ab0d8",
+      "content_sha256": "88b1514b4f5f26ad2724d83cd3662cfad115a8636fb70ff6e29307327b45aea1",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9127_lggr_i_f3_single_crossing.md",
       "role": "document_reference"
@@ -89,13 +89,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "8be9ceaa1c923bcae4d11f1e4477bdbbe75887ede6b4a11b12b978465c744bfa",
+      "content_sha256": "70a89fbc1ef1425b9e240ebdccb57176054eb8d6b00612b2c3ec8594fdd49da1",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/f3_main_integration/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "0c399042169cf3b2accdceeddf9a15e6a4d51aab0cc4d22a008f97d4cec978c7",
+      "content_sha256": "02f3de83217588f077f7d50ca2e60dd6b37b0a8929133109d1408b09ce6564fb",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/f3_activation_numerics.md",
       "role": "document_reference"
@@ -119,7 +119,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "d74b2d75d9fee1d8009d7b207b4772208781d70ca3255fc3ffcbf1b2253b14ea",
+      "content_sha256": "e15f36aa9ade181f86a46567c12ea8ad1dd146ffadf1f9e4b71e47caa071df24",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/external_hosts.md",
       "role": "document_reference"
@@ -149,7 +149,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For a supplied decidably ordered field and lo<=star<=hi, derivatives on the open interval, strict positive/negative signs on the two sides, and an explicit interior mean-value witness for every closed subinterval imply strict increase to star, strict decrease after star and a unique global maximizer. An interior crossing on [0,1] is stationary. Existing derivative uniqueness, activation-score differentiation and Fermat proofs are reused. The rational quadratic constructs every required witness; a checked endpoint spike preserves all interior derivatives but defeats the maximum and mean-value property. Three archived integer sign proofs are reused unchanged. This conditional theorem does not construct a real host or derive mean-value existence for the paper curves, and does not establish an all-input numerical equivalence theorem. A source-bound Rust port now covers the original float64 curve and grid optimizer with explicit platform and API limits. Full F3 import and LGGR deletion eligibility remain false. The real-analysis host for the default curves and the regular real-curve theorem are now supplied by OWE-204. The core schema retains the explicit mean-value premise on other fields and other curves.",
   "statement_sha256": "f5efc0b01b28c228e3fddaa23479935a68e9935dd39175a8dfedcd56f5e6bf7b",

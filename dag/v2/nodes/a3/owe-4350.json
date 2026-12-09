@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "21e16482826d3c5eaff11c043e56d8faff38fb1b1df52f0b1b64e9cc2b319927",
+      "content_sha256": "e17f49bdd685a121c27e7f6b5bdaca156f8931c06ae1017492e2ca028324c895",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Ordered fields",
       "review_slug": "rational-inverse-zero-and-nonzero",
       "role": "primary",
-      "statement_sha256": "e4c925d00ecf0896486d933d18308536aa26183ac1b9e73a8b4f57e596c14390",
+      "statement_sha256": "5d40419d54caa87c2d94821ea47538926e59ce3473eb656dd42ba72ee49245e4",
       "system": "MSC2020"
     }
   ],
@@ -56,7 +56,7 @@
       "statement_sha256": "98fcd2a5a941b601cfbda12e75e897285d614ac6e2d92b3f61f82990c4f10bf5"
     },
     "rationale": "The original obligation and its recorded result both concern rational inverse zero and nonzero.",
-    "reviewed_statement_sha256": "e4c925d00ecf0896486d933d18308536aa26183ac1b9e73a8b4f57e596c14390",
+    "reviewed_statement_sha256": "5d40419d54caa87c2d94821ea47538926e59ce3473eb656dd42ba72ee49245e4",
     "slug": "rational-inverse-zero-and-nonzero",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

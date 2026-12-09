@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Studies/AdmissionReplay.lean",
+      "file": "fm/lean/Derivations/Studies/AdmissionReplay.lean",
       "kind": "lean_decl",
       "module": "AdmissionReplay",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/admission_replay_verification.json",
@@ -74,7 +74,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -82,21 +82,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "25425a56e14d867fb9fac3a74649ac4f47e991f7a5f2216619dcd7e13db32b6f",
+      "content_sha256": "2be1f517e15044c5b6490296cb5d24b632d31e0fc879334ebf47214196a8d44a",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0557_wdp_synthesis_trunk_tiers.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "94c845cda24b62d2af0c4a74a62085eeb6ec665680741ad35851679c2afbd3ae",
       "kind": "local_disk",
-      "path": "code/rust/wdp/chapters/ch22_synthesis_calculus.rs",
+      "path": "code/rust/src/wdp/chapters/ch22_synthesis_calculus.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -133,7 +132,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The tripartite architecture achieves synthesis closure under rooted accepted history replay across all 22 chapters.",
   "statement_sha256": "a7f6d946ad61a86c936eb90644346d7f63f887a5c6c4d0e051e2a893d0560bdb",

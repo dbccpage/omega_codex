@@ -13,7 +13,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "922ca1c58b2291091069f44dae1150c4b639ad2880978757271b8f0840bc5858",
+      "content_sha256": "6d26d6c93d0aa1de6685fb9a124f2ac4447cba8a2cf0d32efbd05a1504d9659c",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14300_witnessed_identity_stage3.md",
       "role": "document_reference"

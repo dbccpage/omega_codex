@@ -26,7 +26,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -34,7 +34,7 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -46,9 +46,8 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "86f0385808ad59e0185e1ad78e44280cc9fce58027b5d748a24c0bbbb3760d89",
       "kind": "local_disk",
-      "path": "code/rust/po/caqd.rs",
+      "path": "code/rust/src/po/caqd.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -86,7 +85,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Short-time linear rate alignment between single-step trajectory residuals and summed local edge defect rates. Constructively formalized in Lean 4.33.0 module ProjectionObstruction.CAQD.ShortTimeRate across 3 checked declaration(s).",
   "statement_sha256": "5e1e37c9407a0afbc1143ba1f5142129e25f9051247416576e002e8448220f92",

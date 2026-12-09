@@ -3,11 +3,11 @@
     {
       "content_sha256": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
       "kind": "local_disk",
-      "path": "fm/lean/Math/Computability/NormalFormsCore.lean",
+      "path": "fm/lean/nf/NormalFormsCore.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Set theory",
       "review_slug": "maximum-and-runner-up-summary-determines-deletion-maximum",
       "role": "primary",
-      "statement_sha256": "8386cb52eef772b57a0299cfefe0610fe9bf7cfba6d77cc31bd5a983d446dd71",
+      "statement_sha256": "74105a6afcffc520a96108aac1bb6a4751105a05125f433aa9d31d7381152c86",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Order, lattices, ordered algebraic structures",
       "review_slug": "maximum-and-runner-up-summary-determines-deletion-maximum",
       "role": "secondary",
-      "statement_sha256": "8386cb52eef772b57a0299cfefe0610fe9bf7cfba6d77cc31bd5a983d446dd71",
+      "statement_sha256": "74105a6afcffc520a96108aac1bb6a4751105a05125f433aa9d31d7381152c86",
       "system": "MSC2020"
     },
     {
@@ -62,7 +62,7 @@
       "label": "Statistics",
       "review_slug": "maximum-and-runner-up-summary-determines-deletion-maximum",
       "role": "secondary",
-      "statement_sha256": "8386cb52eef772b57a0299cfefe0610fe9bf7cfba6d77cc31bd5a983d446dd71",
+      "statement_sha256": "74105a6afcffc520a96108aac1bb6a4751105a05125f433aa9d31d7381152c86",
       "system": "MSC2020"
     }
   ],
@@ -74,7 +74,7 @@
       "statement_sha256": "61437ec9e9e2713721a0ca5058d14c498074b6818f8e826768ebbfab402793c2"
     },
     "rationale": "Equality of the two-coordinate summaries fixes the maximum after erasing a maximum as the second coordinate.",
-    "reviewed_statement_sha256": "8386cb52eef772b57a0299cfefe0610fe9bf7cfba6d77cc31bd5a983d446dd71",
+    "reviewed_statement_sha256": "74105a6afcffc520a96108aac1bb6a4751105a05125f433aa9d31d7381152c86",
     "slug": "maximum-and-runner-up-summary-determines-deletion-maximum",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

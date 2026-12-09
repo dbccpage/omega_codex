@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "7d1bee69a27a57ff5aca72232d879a609514a10418d9be13f1cfdc3c5e422104",
+      "content_sha256": "985f56a5a0e9124a312203825ba8ef240e1255e7c96dea98092f317e3dd2f44e",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_146_identification_undo_bare_criterion.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "content_sha256": "324a3dfb58c647733f05db331457a8c91e565143157f26a87c0d3e04d600d00a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
       "role": "document_reference"

@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "7e236c1733356c34f65aafd79a47bf78f4a2a4c9eb1b13fb67266063764f8d79",
+      "content_sha256": "22fcce9a754950721bc56674fef83ff3910b73d73f8919c6bd576f6e28500d60",
       "kind": "local_disk",
-      "path": "fm/lean/CoupledRelationalProjectors.lean",
+      "path": "fm/lean/Math/Tfqm/CoupledRelationalProjectors.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16439. Recovered claim (medium value): Stage 7: inside W000 the R^(x)3-invariant subspace has rank 2, splits (1,1) under T01^(x)3, ((K^(x)3)^2 + 27 I)Pi000 = 0; Levi-Civita vector has L1 mass 6 and is killed by Pi000 (stage7_w000_r3_split_pin_eq, stage7_pigeonhole_pin_eq) Read in fm/lean/CoupledRelationalProjectors.lean (sha256 7e236c173335), lines 470-535. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "81511aaf6b45a3377758f9b3a1488f611f2615d7ffc590d4e21885efaafe1e9f",
@@ -44,7 +44,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "third-tensor-permutation-and-commutator-tests",
       "role": "primary",
-      "statement_sha256": "595953918d2fa9433fe4f80d65a71a4ee7387804e8275b0200e1daafdb3089c0",
+      "statement_sha256": "81511aaf6b45a3377758f9b3a1488f611f2615d7ffc590d4e21885efaafe1e9f",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Group theory and generalizations",
       "review_slug": "third-tensor-permutation-and-commutator-tests",
       "role": "secondary",
-      "statement_sha256": "595953918d2fa9433fe4f80d65a71a4ee7387804e8275b0200e1daafdb3089c0",
+      "statement_sha256": "81511aaf6b45a3377758f9b3a1488f611f2615d7ffc590d4e21885efaafe1e9f",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "fc219556b0d50ae72cb10fcfaa694bae3d89f9c91aeda8e899a7fd0d8474d534"
     },
     "rationale": "The original obligation and its recorded result both concern third tensor permutation and commutator tests.",
-    "reviewed_statement_sha256": "595953918d2fa9433fe4f80d65a71a4ee7387804e8275b0200e1daafdb3089c0",
+    "reviewed_statement_sha256": "81511aaf6b45a3377758f9b3a1488f611f2615d7ffc590d4e21885efaafe1e9f",
     "slug": "third-tensor-permutation-and-commutator-tests",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

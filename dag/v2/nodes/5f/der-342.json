@@ -38,7 +38,7 @@
       ]
     },
     {
-      "bound_sha256": "4588a35afbd1ab013a5537a261221f3c3d426e9834a6200f2d5fe59f09c02055",
+      "bound_sha256": "9960a98d47bbf43ef030290195f9c573a64824b339a128d6333193947422326d",
       "crate": "checks_g08",
       "file": "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs",
       "kind": "rust_check",
@@ -46,7 +46,7 @@
       "target": "test:test_editable_chord_square"
     },
     {
-      "content_sha256": "5390f70dc1968ed1f0c689016bf398141ab719f0c91422b1e3f11e1e7b109bc4",
+      "content_sha256": "5f1b872fe755b678ca9006dd4280f83c79e42f3665aeff88a0fc331c74516f0c",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/der_342_editable_chord_square.md",
       "role": "document_reference"
@@ -100,7 +100,7 @@
     "N28",
     "N30"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Specializes DER-133 to binary edge labels and a supplied editable-edge mask. The task is to reach an assignment with a natural section, the comparison class is all subsets of editable edges, and cost is the number of edges flipped. Both face defects vanish exactly when a section exists. A nonzero defect costs one if its type is available, two if its type is unavailable but the other two types are available, and is infeasible otherwise. Every finite minimum is attained. Both faces admit separate repairs without a common repair exactly when only the chord is editable and the defects differ. A two-flip example requires breaking an initially flat face on the first flip. The live Lean and Rust classifiers agree with exhaustive vertex-label search and locked-edge propagation on all 1024 assignment-mask pairs. The counts are 256, 512, 120, and 136 at costs zero, one, two, and infeasible respectively. Sixteen infeasible pairs pass both separate face checks.",
   "statement_sha256": "d1924f72fa8ab1dc38e7f254099a69ac255a26b6c35cab1091fe15c544fe1ee3",

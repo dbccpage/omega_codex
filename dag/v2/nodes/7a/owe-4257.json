@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Networks and circuits as models of computation; circuit complexity",
       "review_slug": "outer-chord-square-bit-is-xor-of-face-defects",
       "role": "primary",
-      "statement_sha256": "7ed35b8e626c6882127390cb58fd0e936672de1b038e561ebc2ae19ebd8d42d9",
+      "statement_sha256": "3298ecbe957533146b87301a129fa8c071e9b1db6272c78687d4853012fd1a72",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "outer-chord-square-bit-is-xor-of-face-defects",
       "role": "secondary",
-      "statement_sha256": "7ed35b8e626c6882127390cb58fd0e936672de1b038e561ebc2ae19ebd8d42d9",
+      "statement_sha256": "3298ecbe957533146b87301a129fa8c071e9b1db6272c78687d4853012fd1a72",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "16b8896217ea3aa6c55ae62b92fd802768b7f00cab9c7fe707b2f009f9813c78"
     },
     "rationale": "The outer output combines the two face bits by XOR for every input assignment.",
-    "reviewed_statement_sha256": "7ed35b8e626c6882127390cb58fd0e936672de1b038e561ebc2ae19ebd8d42d9",
+    "reviewed_statement_sha256": "3298ecbe957533146b87301a129fa8c071e9b1db6272c78687d4853012fd1a72",
     "slug": "outer-chord-square-bit-is-xor-of-face-defects",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

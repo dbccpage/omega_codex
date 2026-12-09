@@ -82,22 +82,21 @@
       "target": "test:test_booked_phase"
     },
     {
-      "bound_sha256": "5bc667068126e4466b6d1f4b4354da2cdf089217d5c94cdd9720f6b4118a0b04",
+      "bound_sha256": "63d1ca7f137fa510c418c95bec74d9b70f3df065527efb472fc76975ba9fedd7",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_booked_phase_mutations.json",
       "role": "rust_check",
       "target": "test:test_booked_phase_mutations"
     },
     {
-      "content_sha256": "e0f1849a685b0f460f5e8dadeb9e24c0c1ee37ded1b226a4c73a98ffa7d1cea3",
+      "content_sha256": "843637666fc1cd078a0bd3f755a29fa08b11b21d41841be5df21457631544e9e",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/booked_phase_registered/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ea41fa70c284094efe0488ee451664206b6b36ed23962d19272de3a1ab07f43a",
+      "content_sha256": "cb1f0ed2c9e49c07c964d003ff796effeca85737277efb99c6de347febb788e5",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/booked_phase/llm.txt",
       "role": "document_reference"
@@ -127,7 +126,7 @@
   "research_map_refs": [
     "N23"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/BookedPhase/AQEval.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/AQEval.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Kernel (DER-9800).) An elimination evaluator eval for affine-quadratic Z4 phase sums over affine support rows equals the exact amplitude aqAmp (eval_correct), runs within (n + 1) * (size + n + 1) elimination steps (steps_le), and with the conversion from presentations gives an evaluator exact on every AQ presentation, so the booked kernel holds unconditionally for it (booked_exact). Exact quadratic Gauss-sum evaluation over F2 is classical. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
   "statement_sha256": "83a036ac837e1e76103dd7cfd1e235536a4da64d54c09969b37f3eb18d072cad",
@@ -139,7 +138,7 @@
       "label": "Quantum gates",
       "review_slug": "exact-affine-quadratic-phase-sum-elimination-and-step-bound",
       "role": "primary",
-      "statement_sha256": "42430aa2d55e47585a57a48b9676761a2d03f684e09a7a6c7939dc1ee7104886",
+      "statement_sha256": "83a036ac837e1e76103dd7cfd1e235536a4da64d54c09969b37f3eb18d072cad",
       "system": "MSC2020"
     },
     {
@@ -148,7 +147,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "exact-affine-quadratic-phase-sum-elimination-and-step-bound",
       "role": "secondary",
-      "statement_sha256": "42430aa2d55e47585a57a48b9676761a2d03f684e09a7a6c7939dc1ee7104886",
+      "statement_sha256": "83a036ac837e1e76103dd7cfd1e235536a4da64d54c09969b37f3eb18d072cad",
       "system": "MSC2020"
     },
     {
@@ -157,13 +156,13 @@
       "label": "Analysis of algorithms and problem complexity",
       "review_slug": "exact-affine-quadratic-phase-sum-elimination-and-step-bound",
       "role": "secondary",
-      "statement_sha256": "42430aa2d55e47585a57a48b9676761a2d03f684e09a7a6c7939dc1ee7104886",
+      "statement_sha256": "83a036ac837e1e76103dd7cfd1e235536a4da64d54c09969b37f3eb18d072cad",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The evaluator returns the stated Gaussian-integer amplitude and obeys the supplied elimination-step count.",
-    "reviewed_statement_sha256": "42430aa2d55e47585a57a48b9676761a2d03f684e09a7a6c7939dc1ee7104886",
+    "reviewed_statement_sha256": "83a036ac837e1e76103dd7cfd1e235536a4da64d54c09969b37f3eb18d072cad",
     "slug": "exact-affine-quadratic-phase-sum-elimination-and-step-bound",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

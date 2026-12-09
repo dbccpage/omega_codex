@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "subadditivity-of-three-cycle-quotient-seminorm",
       "role": "primary",
-      "statement_sha256": "8d727bc7f29e4e4b9e69c62c5a6dac46a9ac42dc2aa9e898f9b6dc4f75f5658e",
+      "statement_sha256": "425563c8748a3c2c34ba3a8d72cdc676d84d0be53a0a96cea40262612dfbc169",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Functional analysis",
       "review_slug": "subadditivity-of-three-cycle-quotient-seminorm",
       "role": "secondary",
-      "statement_sha256": "8d727bc7f29e4e4b9e69c62c5a6dac46a9ac42dc2aa9e898f9b6dc4f75f5658e",
+      "statement_sha256": "425563c8748a3c2c34ba3a8d72cdc676d84d0be53a0a96cea40262612dfbc169",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "a917b5e1c1cbbbc2b0fd4f2ebdcefaf96ae380f1b40416fa28340b479cff46c4"
     },
     "rationale": "The obligation concerns subadditivity of the L1 quotient seminorm. The registration also computes its minimum cost and supplies an attaining potential.",
-    "reviewed_statement_sha256": "8d727bc7f29e4e4b9e69c62c5a6dac46a9ac42dc2aa9e898f9b6dc4f75f5658e",
+    "reviewed_statement_sha256": "425563c8748a3c2c34ba3a8d72cdc676d84d0be53a0a96cea40262612dfbc169",
     "slug": "subadditivity-of-three-cycle-quotient-seminorm",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

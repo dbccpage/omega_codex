@@ -64,7 +64,7 @@
     "N17",
     "N18"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For any supplied forest, loop-fixed assignments at its selected roots exist exactly when there is a loop-fixed assignment at every object. Given component representatives, routes, and a component map constant along declared arrows, prescribed loop-fixed values at the representatives extend uniquely to a natural section, and every such section forces those loop fixes. An unrestricted local-to-global principle for all HFamily instances implies weak excluded middle: on two objects, an identity crossing carries a proof of p and a flipped crossing carries a proof of not p. Each local pair is loop-fixed, and comparing first Boolean coordinates of a natural section recovers not p or not not p.",
   "statement_sha256": "fea9cb78f5c780978caa7d1b2353902c67037f232683c12bf911f842b1bd6514",

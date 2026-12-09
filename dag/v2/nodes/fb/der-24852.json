@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/GradeTwo/SourceResults.lean",
+      "file": "fm/lean/Derivations/Reasoning/GradeTwo/SourceResults.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeTwo.SourceResults",
       "receipt_path": "dag/derivations/integration/grade_two_agent_5/SourceResults.replay-2026-11-24.json",
@@ -16,13 +16,13 @@
       ]
     },
     {
-      "content_sha256": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218",
+      "content_sha256": "510164bdd80d8ba36102e683d00df9fa4dae84def51bba0fa0b9a915bba5bc2d",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_two_agent_5/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ce71aa4bd41590067da56f700e4f6ac2fe2037862264a41b2ce343ce67a1116b",
+      "content_sha256": "4a89c4f743593c6c5029fdc59cb7cfa569ff036d267575e61a03bf6d53cb95ad",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md",
       "role": "document_reference"
@@ -38,7 +38,7 @@
   "claim_role": "countermodel",
   "code": "INTAKE-RESULT-4852",
   "defines_terms": [],
-  "gate_status": "NEEDS_RE_REVIEW",
+  "gate_status": "APPROVED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -51,7 +51,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "After trial division, the implementation accepts a perfect square cofactor regardless of size. At limit 10 the remaining factor 37² exceeds 1000; the output is (1,37). The nonsquare 11²·13 is refused. The owner tests n = f·s² and squarefreeness over the signed range −3000 through 3000, with the explicit zero convention.",
   "statement_sha256": "bf79d96954bac319b687011499333e751038a582ae9f0c8d10954ba26648c500",

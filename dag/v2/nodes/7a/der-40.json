@@ -58,13 +58,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
+      "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -114,7 +114,7 @@
     "N16",
     "N19"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/ContextReflection.lean, systems with an equivalence relation and a context action form a category with extensional arrows (hom_ext, identity_left, identity_right, composition_associative); the closure reflection is congruent and the unit preserves the closure (reflection_congruent, closure_preserved); for arbitrary carriers the reflection is initial among arrows from S into congruent systems (reflection_initial) and is functorial and natural (reflection_identity, reflection_composition, unit_natural); a profile-reflecting arrow into a congruent system forces S to be congruent already, so a noncongruent system has no reflecting completion (reflecting_unit_requires_congruence, no_reflecting_completion), with an explicit 3-state countermodel (countermodel_noncongruent, countermodel_has_no_reflecting_initial_object).",
   "statement_sha256": "20f1cce9f7d7b05e03e30f281a9616945e894e93a2f81937ff2add9a9fa9052d",
@@ -126,7 +126,7 @@
       "label": "Category theory; homological algebra",
       "review_slug": "congruence-closure-reflection",
       "role": "primary",
-      "statement_sha256": "74a53b32e2b93d3a19adcd158805fd1f5e5adb60b9712cec69cda148964c3ad0",
+      "statement_sha256": "20f1cce9f7d7b05e03e30f281a9616945e894e93a2f81937ff2add9a9fa9052d",
       "system": "MSC2020"
     },
     {
@@ -135,13 +135,13 @@
       "label": "General algebraic systems",
       "review_slug": "congruence-closure-reflection",
       "role": "secondary",
-      "statement_sha256": "74a53b32e2b93d3a19adcd158805fd1f5e5adb60b9712cec69cda148964c3ad0",
+      "statement_sha256": "20f1cce9f7d7b05e03e30f281a9616945e894e93a2f81937ff2add9a9fa9052d",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "A closure operation reflects context systems into congruent systems with the asserted initiality and naturality. A three-state example obstructs asking this unit to reflect the original report relation.",
-    "reviewed_statement_sha256": "74a53b32e2b93d3a19adcd158805fd1f5e5adb60b9712cec69cda148964c3ad0",
+    "reviewed_statement_sha256": "20f1cce9f7d7b05e03e30f281a9616945e894e93a2f81937ff2add9a9fa9052d",
     "slug": "congruence-closure-reflection",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

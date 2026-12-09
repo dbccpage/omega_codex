@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "07e6d88bbe76601ebe1932dc0a51240a9f09e2a75a0c871c9a110aa55076d023",
+      "content_sha256": "a99f08d22c546bc72daf10b4883fa1e235df8622142e471f19ce6e99314f7d23",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16321. Recovered claim (high value): Graft is equivariant: acting on the outer or inner tree commutes with graft up to the induced block permutation (graft_outer_action, graft_inner_action). Read in fm/lean/Math/CategoryTheory/ExplicitInputAction.lean (sha256 195a6938d621), graft_outer_action, graft_inner_action. A check exists (woland/ExplicitInputAction.lean:graft_outer_action) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a6bbc3bd2bda6aa4236e00fc38d7329c520ee4a1f4575891c74eeb2f02e97c86",
@@ -44,7 +44,7 @@
       "label": "Operads (general)",
       "review_slug": "permutation-transport-for-grafts",
       "role": "primary",
-      "statement_sha256": "a590e95a7a8f894194524882f98201a014d4aad2b355279bb910588b8dddcf3b",
+      "statement_sha256": "a6bbc3bd2bda6aa4236e00fc38d7329c520ee4a1f4575891c74eeb2f02e97c86",
       "system": "MSC2020"
     },
     {
@@ -53,13 +53,13 @@
       "label": "Group theory and generalizations",
       "review_slug": "permutation-transport-for-grafts",
       "role": "secondary",
-      "statement_sha256": "a590e95a7a8f894194524882f98201a014d4aad2b355279bb910588b8dddcf3b",
+      "statement_sha256": "a6bbc3bd2bda6aa4236e00fc38d7329c520ee4a1f4575891c74eeb2f02e97c86",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The declared outer and inner permutations transport grafts by the induced block permutation.",
-    "reviewed_statement_sha256": "a590e95a7a8f894194524882f98201a014d4aad2b355279bb910588b8dddcf3b",
+    "reviewed_statement_sha256": "a6bbc3bd2bda6aa4236e00fc38d7329c520ee4a1f4575891c74eeb2f02e97c86",
     "slug": "permutation-transport-for-grafts",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

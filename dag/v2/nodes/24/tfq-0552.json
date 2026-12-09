@@ -25,7 +25,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -33,12 +33,12 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
       "content_sha256": "493b6b411c1216479da1e264c1678d7ca070560011b6ffc53bfe116298aaae5a",
@@ -47,21 +47,20 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "8d4114c6bdea37125fb23dba4c6c59c9e74ff74cb5295329c02093f4957fc7a2",
+      "content_sha256": "efe9c2c6ab7e8069bd6a7888f73b412ad4b76792dc1189f4b692b3a77be9b468",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0552_wdp_finite_valuations.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a4003bb474067c18370e4afe5bf6aed4e0a62aa06be6225cbb77764fcc3c3c89",
       "kind": "local_disk",
-      "path": "code/rust/wdp/chapters/ch08_multiplicity_weight.rs",
+      "path": "code/rust/src/wdp/chapters/ch08_multiplicity_weight.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -99,7 +98,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The Lean module uses Int quotients. Under the supplied Core.Fintype class it establishes nonnegativity of each quotient. Its sum-to-one declaration additionally requires a nonzero total and projects the class field sum_div, which has no instance on carriers with two or more elements. At counts 1 and 1 the integer quotients sum to 0. The Rust bridge returns reduced rational pairs and checks numerator conservation at a common denominator. DER-9142 establishes exact rational list normalization separately.",
   "statement_sha256": "a53d2e21ef1b7bf9c5000da38965281faff1052fe8b36963707c760504928df6",

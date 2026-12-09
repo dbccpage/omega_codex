@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): The fixture labelled S^2 x S^2 (declared Betti 1,0,2,0,1) has matrices with ranks (3,1,0,0), so Betti are (1,0,1,2,1) and chi=1, not 4; the declared topology is refuted. Legacy source: workflows/wf18_dossier_replay_campaign/pilots/pilot_0000191/misc/source/claim.md:1. Listed in the legacy claim map legacy_2026-11-10/PFP-54.map.json as PFP-54/declared-topology-mismatch; main carries only a special case or weaker form (code/rust/src/checks/checks_g06/src/dossier_homology.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "5af9768a8290c14a8f6b16f1680f459e7b98a0a054e3e8e8ad0488ee0479aa20",

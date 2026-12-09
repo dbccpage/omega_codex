@@ -74,7 +74,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Edge potential inequalities sum along every path. A potential gap above a budget refuses all paths within it, and a tight admissible path attains the minimum.",
   "statement_sha256": "cc06e8e4895249a2eaddc6bf3dbacf843ba82d614b83be84eb15571643f08d08",

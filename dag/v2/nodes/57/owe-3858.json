@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Over Q: dep_p(rho) = (1-p) rho + p I/d. dep_q o dep_p = dep_{p+q-pq}; dep_{1/5}(|0><0|) = diag(9/10, 1/10) on a qubit; the entanglement fidelity of dep_{1/5} on C^3 is 37/45 = (1-p) + p/d^2; Pythagorean amplitude damping gamma = 9/25 maps |1><1| to diag(9/25, 16/25); GAD(2/3, 3/7) fixes diag(3/7, 4/7); the trace distance of |0><0|,|1><1| contracts 1 -> 1/2 under dep_{1/2}. Listed in the legacy claim map tfqm_pfprust_2026-11-11/pfp_quantum-1.map.json as pfp_quantum-1/depolarizing-gad-exact-values; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "3706d51a9c1107980d1ccb89c136a8d6197db32281f68c7cd166c18a650ee3f6",

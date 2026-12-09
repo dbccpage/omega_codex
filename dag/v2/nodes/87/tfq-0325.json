@@ -30,7 +30,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -38,21 +38,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "69313a64051912a673d6acfbf14ff5ed2b613773147fb16eadaf9225ffb7bd6a",
+      "content_sha256": "cb065778b15fcdee9b6e6e64cc9d714fed9e321072eae8d98a4ab96f7f3d7fad",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/tfq_0325_primitive_difference_walk_distinct_from_paper_0.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c937e2f8c9839b5a71c46477bc82b8771b8479b5113de5ec242e25ac4a537c8b",
       "kind": "local_disk",
-      "path": "code/rust/po/receipts.rs",
+      "path": "code/rust/src/po/receipts.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -89,7 +88,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The Primitive Difference walk tracks minimal carrier state transitions, whereas Paper PO-000 establishes the factorized state projection obstruction calculus.",
   "statement_sha256": "94b2ffcca54482f9f24725e93d9d6b16451c2d2eeec8dc91822f80a349bce8d8",

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/OriginalGenesisObserver.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/OriginalGenesisObserver.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.OriginalGenesisObserver",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_original_genesis_observer_verification.json",
@@ -41,7 +41,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -55,21 +55,20 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "3abb41661823fe76d39f9c56db82cf0484ce59b82220fdbf7b1b74e765e1102d",
+      "content_sha256": "9e13d2d8f366d5a96f9a70c8ca9246a9d0a9b246bdc641c042d5a8b967b9b16b",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0635_wdp_gb10_original_genesis_observer_faithful_history_update.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "63fbe6dd10f94ee45fe76678ffc6155eb334a3470c1f4d8d561febab4e5d3d88",
       "kind": "local_disk",
-      "path": "code/rust/wdp_genesis_bridges/original_observer.rs",
+      "path": "code/rust/src/wdp_genesis_bridges/original_observer.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -106,7 +105,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp gb10 original genesis observer faithful history update formalizes exact relations verified by Lean theorems history_update_empty, history_update_append over declared finite carriers.",
   "statement_sha256": "1be43f3c6dd5a72aef2b262fdaa21771f6207ddbac6fc22b32b4435cc8778f6b",
@@ -135,7 +134,7 @@
     "comparison": {
       "basis": "shared-lean-declarations",
       "dag_id": "DER-44",
-      "statement_sha256": "bb480e5cbd7d50928b18fecfadb6bf4c6de87eb94427792cde1e1886ede86466"
+      "statement_sha256": "949ed1afc1a0d4acedce37de40881ebf2bb31361f03539553ef05e7a9653fcd6"
     },
     "rationale": "The empty history acts as the identity and concatenation applies the two history updates in execution order.",
     "reviewed_statement_sha256": "1be43f3c6dd5a72aef2b262fdaa21771f6207ddbac6fc22b32b4435cc8778f6b",

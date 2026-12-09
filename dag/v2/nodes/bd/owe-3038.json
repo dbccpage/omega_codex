@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "07e6d88bbe76601ebe1932dc0a51240a9f09e2a75a0c871c9a110aa55076d023",
+      "content_sha256": "a99f08d22c546bc72daf10b4883fa1e235df8622142e471f19ce6e99314f7d23",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16324. Recovered claim (high value): Actions respect the Rees relation and descend to a functorial action on the quotient (quotientAction_identity, quotientAction_comp, quotientAction_inverse). Read in fm/lean/Math/CategoryTheory/SymmetricGateQuotient.lean (sha256 8710d95814ef), action_respects_rees, quotientAction_*. A check exists (woland/SymmetricGateQuotient.lean:quotientAction_comp) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "200fd1682ae6d6a346bcd223a52d7dcac2120a2abef528453ff4642adcd67b05",
@@ -44,7 +44,7 @@
       "label": "Operads (general)",
       "review_slug": "permutation-action-on-rees-quotient",
       "role": "primary",
-      "statement_sha256": "861278f3c5ff3c62138f5e56559cd4c7c3f0876b22b24567163a32104f587119",
+      "statement_sha256": "200fd1682ae6d6a346bcd223a52d7dcac2120a2abef528453ff4642adcd67b05",
       "system": "MSC2020"
     },
     {
@@ -53,13 +53,13 @@
       "label": "Group theory and generalizations",
       "review_slug": "permutation-action-on-rees-quotient",
       "role": "secondary",
-      "statement_sha256": "861278f3c5ff3c62138f5e56559cd4c7c3f0876b22b24567163a32104f587119",
+      "statement_sha256": "200fd1682ae6d6a346bcd223a52d7dcac2120a2abef528453ff4642adcd67b05",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The permutation action respects the Rees relation and satisfies identity, composition and inversion on the quotient.",
-    "reviewed_statement_sha256": "861278f3c5ff3c62138f5e56559cd4c7c3f0876b22b24567163a32104f587119",
+    "reviewed_statement_sha256": "200fd1682ae6d6a346bcd223a52d7dcac2120a2abef528453ff4642adcd67b05",
     "slug": "permutation-action-on-rees-quotient",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

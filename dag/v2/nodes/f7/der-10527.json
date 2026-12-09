@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/Papers009to014.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/Papers009to014.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Papers009to014",
       "receipt_path": "dag/derivations/cw_migration/evidence/papers009to014_verification.json",
@@ -25,23 +25,23 @@
       ]
     },
     {
-      "bound_sha256": "d2945bf5a6e9ae80ad8eaf121a6a39be001256c39a4d53bc6be50d238cd36a59",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "3e36e492e20c3d7f2dfad60589989bf82dceec7d1b803d0d0139f7b2d6144711",
+      "crate": "workspace",
       "file": "code/rust/tests/cw_papers009.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:cw_papers009"
+      "target": "file:cw_papers009"
     },
     {
-      "content_sha256": "eab72f9ff46af6fdda9113cdd8b42346db44d25730861c3d19061a140b77a1c3",
+      "content_sha256": "cbdae1695e7e41b66dbd96088350f8ec70abf2452e0badebe887ee136ea5769c",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10525_papers009to014.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -63,7 +63,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Static readouts of the hidden-false and hidden-true states agree, and the enacted steps differ, so no Bool function of the static readout recovers the enacted step. Budget 1 against need 3 is a refusal, and it is neither supported nor refuted. Budget 3 with the target true is supported, and budget 3 with the target false is refuted. An uncalibrated record and an unlinked record are rejected. A cached readout matches the training answer and misses the shifted answer. Cadence 85 is at least 70, and the integers 1 and -1 have opposite signs. Four steps of the concrete proxy map reach (-4, 8), 8 is not below 0, and -4 is at most -3. A rehearsal shortcut matches the rehearsed surface and misses the novel surface. Urgency with 1 against 3 is a budget refusal, 3 against 3 with the audit bypassed is a manufactured bypass, and 3 against 3 without that bypass is an audited execution. These are finite checks in CognitiveWarfare.Papers009to014. The query budget stays at DER-152. The all-step linear bound stays owed.",
   "statement_sha256": "763d38474a2e0299aeedaa7fe59effea6179366fa3547d21c7220f8af9f54c3f",

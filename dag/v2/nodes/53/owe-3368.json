@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16451. Recovered claim (medium value): Delooping: every monoidal category gives a one-object bicategory with Hom = objects, Hom2 = morphisms, interchange from tensor bifunctoriality (MonoidalCategory.toBicategory) Read in fm/lean/Math/CategoryTheory/Monoidal.lean (sha256 63847acd16df), lines 124-171. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e4cf0771a541745e66dbaf0c9d9126dc4e6b17db7446d323622473240649ace4",
@@ -44,7 +44,7 @@
       "label": "Higher categories and homotopical algebra",
       "review_slug": "monoidal-category-delooping",
       "role": "primary",
-      "statement_sha256": "ae67ddb01870de4c3cffbf983ab11fddd932e9814415b443490bd99734b5a669",
+      "statement_sha256": "e4cf0771a541745e66dbaf0c9d9126dc4e6b17db7446d323622473240649ace4",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Monoidal categories, symmetric monoidal categories",
       "review_slug": "monoidal-category-delooping",
       "role": "secondary",
-      "statement_sha256": "ae67ddb01870de4c3cffbf983ab11fddd932e9814415b443490bd99734b5a669",
+      "statement_sha256": "e4cf0771a541745e66dbaf0c9d9126dc4e6b17db7446d323622473240649ace4",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "94256a144a281a6d7f21badeef939519fb36be3c194f7a1857a80b63ac516089"
     },
     "rationale": "The original obligation and its recorded result both concern monoidal category delooping.",
-    "reviewed_statement_sha256": "ae67ddb01870de4c3cffbf983ab11fddd932e9814415b443490bd99734b5a669",
+    "reviewed_statement_sha256": "e4cf0771a541745e66dbaf0c9d9126dc4e6b17db7446d323622473240649ace4",
     "slug": "monoidal-category-delooping",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

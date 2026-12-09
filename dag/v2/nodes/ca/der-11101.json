@@ -62,7 +62,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "2cd6ca79d6cd6f51ecbbb373f21c737cea046abfb82b18846d887bce1d8848a5",
+      "bound_sha256": "f38b51eafa8ff84ae854602e2843b70e2dfd822e36b8dfc41d95a577a17e2cd7",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_gaussian_born_and_ladder.rs",
       "kind": "rust_check",
@@ -76,7 +76,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "6bf82267caa40efbaa70eb0f7cdf3782458ab2b634637c26673cac49522c950b",
+      "content_sha256": "8dbbcdb7910549c3b9d1763ad9f53cf7f00a0e6a3b1192d7af6efcee9be2ce91",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/tally_ladder/der_11101_four_run_gluing.md",
       "role": "document_reference"
@@ -101,7 +101,7 @@
     "N15",
     "N20"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/TallyLadderFourRun.lean, extends DER-11100 from N <= 3 (2, 1, 4/5) to N = 4, establishing exact rational cap c_4 = 2/3 and isolating the interior gluing joint (b + c)(d1 + d3); shows no rational ladder cap c = p/q satisfies c^2 = 1/2 (2 q^2 != p^2 for nonzero integers, answering the finite-ladder 1/sqrt(2) question in the negative over Q without Z[sqrt(2)] terms); and checks L1-keeping geometric attenuation under the two-channel retention step.",
   "statement_sha256": "f50b8c2d01d4d0911233ba3039ea48ef99dabd1fbfec5488b4641b78a9e11a86",
@@ -113,7 +113,7 @@
       "label": "Contextuality in quantum theory",
       "review_slug": "four-run-bell-tally-cap-two-thirds-with-attaining-joint",
       "role": "primary",
-      "statement_sha256": "3d1b91c413be195d1f645e96d120cdb9ddeeb7a54d39548e1a0f617e3908f145",
+      "statement_sha256": "f50b8c2d01d4d0911233ba3039ea48ef99dabd1fbfec5488b4641b78a9e11a86",
       "system": "MSC2020"
     },
     {
@@ -122,7 +122,7 @@
       "label": "Probability theory and stochastic processes",
       "review_slug": "four-run-bell-tally-cap-two-thirds-with-attaining-joint",
       "role": "secondary",
-      "statement_sha256": "3d1b91c413be195d1f645e96d120cdb9ddeeb7a54d39548e1a0f617e3908f145",
+      "statement_sha256": "f50b8c2d01d4d0911233ba3039ea48ef99dabd1fbfec5488b4641b78a9e11a86",
       "system": "MSC2020"
     },
     {
@@ -131,13 +131,13 @@
       "label": "Inequalities in real analysis",
       "review_slug": "four-run-bell-tally-cap-two-thirds-with-attaining-joint",
       "role": "secondary",
-      "statement_sha256": "3d1b91c413be195d1f645e96d120cdb9ddeeb7a54d39548e1a0f617e3908f145",
+      "statement_sha256": "f50b8c2d01d4d0911233ba3039ea48ef99dabd1fbfec5488b4641b78a9e11a86",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The fourth-run certificate bounds visibility by two thirds and the explicit nonnegative joint attains it. The rational nonattainment and retention estimates have separate terms.",
-    "reviewed_statement_sha256": "3d1b91c413be195d1f645e96d120cdb9ddeeb7a54d39548e1a0f617e3908f145",
+    "reviewed_statement_sha256": "f50b8c2d01d4d0911233ba3039ea48ef99dabd1fbfec5488b4641b78a9e11a86",
     "slug": "four-run-bell-tally-cap-two-thirds-with-attaining-joint",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

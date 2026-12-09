@@ -72,7 +72,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The original branching obstruction survives any postprocessor preserving observation lengths, under the program, recording and input hypotheses of the upstream theorem.",
   "statement_sha256": "721615931988639adfff314f61d0c29a9a6073d99ed2155ebd6b8600841ce9bb",

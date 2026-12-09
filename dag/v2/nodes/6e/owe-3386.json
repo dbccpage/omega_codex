@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16467. Recovered claim (medium value): Pauli X is self-adjoint, X^2=I, and X = (+1)P+ + (-1)P- with P± = (I±X)/2 a complete PVM; [[0,-1],[1,0]] has no real split. Read in fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SquareOne.lean (sha256 9dc4e6d5eb82), pos_square_one, pos_spectral, pos_complete. A check exists (level_engine/SquareOne.lean:pos_spectral) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "60ecc8d08ea5c386304bfd48919b4737f6dfd12cd90fffb26f85e8a1af23b378",
@@ -44,7 +44,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "pauli-spectral-split-and-rotation-control",
       "role": "primary",
-      "statement_sha256": "efa7156e75b2b1c33a046e1a043e29a19680e1a74d3924f4934f9698463d7650",
+      "statement_sha256": "60ecc8d08ea5c386304bfd48919b4737f6dfd12cd90fffb26f85e8a1af23b378",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Quantum measurement theory, state operations, state preparations",
       "review_slug": "pauli-spectral-split-and-rotation-control",
       "role": "secondary",
-      "statement_sha256": "efa7156e75b2b1c33a046e1a043e29a19680e1a74d3924f4934f9698463d7650",
+      "statement_sha256": "60ecc8d08ea5c386304bfd48919b4737f6dfd12cd90fffb26f85e8a1af23b378",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "c6f9a7671fc2227c86d480773f9b08d3c46d4840f3d46ff46804faabadb2604a"
     },
     "rationale": "The original obligation and its recorded result both concern pauli spectral split and rotation control.",
-    "reviewed_statement_sha256": "efa7156e75b2b1c33a046e1a043e29a19680e1a74d3924f4934f9698463d7650",
+    "reviewed_statement_sha256": "60ecc8d08ea5c386304bfd48919b4737f6dfd12cd90fffb26f85e8a1af23b378",
     "slug": "pauli-spectral-split-and-rotation-control",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

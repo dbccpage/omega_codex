@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d384088833193a096f061e1a9def48fa86a3e423a519c6c2d60b629a558f659a",
+      "content_sha256": "6ee754792360df14f424f504fbcd4f0065cd174a5c193cf3ce911b6bccc4baab",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-26349. Recovered claim (low value): Triplet projector on pairs of 3 qubits: each term alone has dim-2 kernel, but terms (01),(12) already give K=0: integer left inverse (6L)(2S)=12*I_8 with |6L|<=5. Triangle: 9L also integral. Legacy source: workflows/tasks/certified_challenges/c026_frustration_free_projector_hamiltonians/judge_packet/cases/poison_02_pairwise_satisfiable_frustrated.json; participant_packet/examples/example_03_triplet_triangle_frustrated.json. Listed in the legacy claim map legacy_2026-11-10/PFP-46.map.json as PFP-46/c026-triplet-frustration-at-pair-level; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "059986555c2e0a97876c15767527b66a5f2812357ad53af8811da28ce9fdabde",

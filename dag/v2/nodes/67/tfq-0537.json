@@ -30,7 +30,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -38,20 +38,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "bound_sha256": "f14c4e2e3f7a5ae52a13b5002a8fb6e99e62f0326b3f36c08bfee5420f2a3cc2",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a84cf8949725f948029a1d4e0d21d470ffe7b3738064b6e3d93d5b0db3273a79",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/floor.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_floor"
+      "target": "file:floor"
     },
     {
       "bound_sha256": "e76a5cd2145855dbcdbd72026a64fd5cf68966e75b7d4f33c93ceea775143e09",
-      "crate": "omega_codex_kernels",
+      "crate": "workspace",
       "file": "code/rust/tests/port/wdp.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:port_wdp"
+      "target": "file:wdp"
     },
     {
       "content_sha256": "8493f537d0daddcc1256118004454e189f84bece842fc102286c0a784fc38dd0",
@@ -60,21 +60,20 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "cd15ab5ccd231d50e6d8c5b7b0a8dd92cf08d2cba028d21e9d8191e8f8ec15a6",
+      "content_sha256": "3aed688280e26fe895f4cb080c4597f7792491606a8b8c0c215c41b4e426742e",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a9c155824b3c4e30c46c2534450f350fb067b6b21672af9ce5a55b867f5570d3",
       "kind": "local_disk",
-      "path": "code/rust/wdp/chapters/ch01_admitted_cut.rs",
+      "path": "code/rust/src/wdp/chapters/ch01_admitted_cut.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -116,7 +115,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "There exists a relation on Fin 1 with a related pair whose endpoints are equal, and there exists a relation on Fin 2 with distinct marked points that are unrelated. On any type, related endpoints of an irreflexive binary relation are distinct.",
   "statement_sha256": "48a476d70678b2c5d6cf95bd8d93467a64aa07aff9d30748f168a58306cf2638",

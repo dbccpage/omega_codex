@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/Paper001Contextual.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/Paper001Contextual.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Paper001Contextual",
       "receipt_path": "dag/derivations/cw_migration/evidence/paper001_contextual_verification.json",
@@ -27,23 +27,23 @@
       ]
     },
     {
-      "bound_sha256": "02170f3d7b4d5085553b10460a6e120b3c9837776676b743fb102128d5f9a17f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "4f13038ce767016a970e5813f743c3ec055ad4ab9df9d642bc2de709a6671420",
+      "crate": "workspace",
       "file": "code/rust/tests/cw_paper001.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:cw_paper001"
+      "target": "file:cw_paper001"
     },
     {
-      "content_sha256": "ec1d3e314c41eadb1658f7e774d611ea3fc562fcfc6d673e6202802579d9dbfb",
+      "content_sha256": "60248f11de7d10dbcdd8c8a80d29e09213f6e00a2fedb400af0d9ecad9208f27",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10509_paper001_contextual.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -68,7 +68,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For a supplied digest, every prefix of a verified Nat ledger verifies, so an internal check accepts a truncation. Completeness against pin 20 accepts the ledger [(5, 6), (7, 20)] and refuses its first entry. Payload (8, 20) fails the internal check. A verdict fixed by a relabeling agrees on a carrier and its image; the first-token test on [0] disagrees with the swap of tokens 0 and 1. A constant digest 0 accepts both the empty ledger and [(7, 0)]. The statement is about supplied Nat lists in CognitiveWarfare.Paper001Contextual.",
   "statement_sha256": "e954b073d24b9b48bfb7a56fe1da87fd0db0647e58e6ebb51379aed745ea21f9",

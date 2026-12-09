@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The spec describes k through 10. Among the 64 pinned hidden case files the explicit kth-letter-from-end minimization fixtures use k=2 and k=3.",
   "statement_sha256": "273a6c080e5a1603069290f4bb7dc832358a261d44dc4e8837b518a181284a3e",

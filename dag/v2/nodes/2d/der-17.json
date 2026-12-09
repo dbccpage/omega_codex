@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Studies/InternalMetatheory.lean",
+      "file": "fm/lean/Derivations/Studies/InternalMetatheory.lean",
       "kind": "lean_decl",
       "module": "InternalMetatheory",
       "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json",
@@ -27,7 +27,7 @@
     {
       "content_sha256": "c97f371acd2242aff863aca5659ca4cd703902809c853f6c78f278c131ee2b6d",
       "kind": "local_disk",
-      "path": "fm/lean/OmegaCodexEschaton/InterpreterLimits.lean",
+      "path": "fm/lean/AnomalonCosmos/U0/InterpreterLimits.lean",
       "role": "secondary_lean_source"
     },
     {
@@ -59,13 +59,13 @@
     {
       "content_sha256": "03f73814322038cafe9719b81ce8a0d5eb808d2704959aac86b11220c0fceea1",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Interpreter_Limits.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Interpreter_Limits.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "47188bc077b569cf4d0802227064a889ae3f2246ac406dbd224dec729808e3d4",
+      "content_sha256": "bc784adab01579749c69455bf3f2b74f9114c0bc0aef798dff50601cf677eb9f",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/interpreter_limits.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/interpreter_limits.json",
       "role": "document_reference"
     },
     {
@@ -109,7 +109,7 @@
     "N12",
     "N24"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Worlds agreeing on operational support replay to identical support and identical violation/quiescence verdicts, whereas panel re-entry grows the represented view store by the re-entered panel size (effectual_outside_dichotomy); panel signature agreement is an equivalence relation; no internal evaluator eval : Code -> Code -> Bool represents its own diagonal negation diagNeg, and for any finite code list cs : List C and evaluator ev : C -> World -> Event -> World, diagEvent cs ev differs from every c in cs at (genesis, note 0), while Option ConstitutionDesc provides a typed refusal extension evalOpt. The diagonal world diagEvent cs ev w e changes only the notes field of w, which lies outside supp; tower_persists therefore exhibits a support-invisible difference (in notes length) from every listed code, not a semantic incompleteness of the operational support.",
   "statement_sha256": "044937d6628657f4684841f35768d27963dec9b487e779270eab23b5c6d17992",

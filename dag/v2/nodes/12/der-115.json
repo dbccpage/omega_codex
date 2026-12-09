@@ -49,7 +49,7 @@
       "target": "test:test_po_dual_witness_general_certificate_mutations"
     },
     {
-      "bound_sha256": "e481a9d45779573f9f24a9c759a1595071acb4e03c0c8656ac9644473d5b6b57",
+      "bound_sha256": "eb7a8d4689389d36809015f50b8ba951ecb1d52c00260f6724e965a52d7a3bfe",
       "crate": "checks_g05",
       "file": "code/rust/checks/checks_g05/tests/test_lggr_rational_duality.rs",
       "kind": "rust_check",
@@ -63,25 +63,25 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6ce03526b59cc9e69721e09dee14a073b9430757a9b95e23846916424d3ab2ea",
+      "content_sha256": "c4ec4792fdfe5fa1572108f625322bd1c163349fd1cf4fbce1db68a7b3c160f4",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_rational_duality/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6445586f23e2862dc7c1045a27d1d7aaebdd2352390c6d8cdb4310335e7abca4",
+      "content_sha256": "748174cf481fa458f8ee54f9b570fa00f7e34b3af06465b59aad0020e4fa908b",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_rational_duality/recovery.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b5ded18d0fa35813b9cf9de3911cca5717256d1789438e95ec3f44bd51bdcff0",
+      "content_sha256": "30515dd23fe51710a49d90cb30ff3f9602baba512a14eadb6602207b22e01c02",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_rational_duality/source_custody.json",
       "role": "document_reference"
@@ -99,7 +99,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "059741ccef1591af9e73206939dff8f40854f16bb5f22e71cc0cf12b5cd0e2fa",
+      "content_sha256": "ac03a02b003e174ea7d0fe364de33d756776eaeb419046516841615609336287",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_rational_duality/inputs.json",
       "role": "document_reference"
@@ -145,7 +145,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In lean4/ProjectionObstruction/DualWitness/GeneralCertificate.lean (core-only reconstruction of PFP@8050c66:papers/non_pfp/001_l1_native_cohomology/lean4/l1c_general_certificate.lean general_finite_certificate_optimality and dot_le_weighted_l1_norm, and l1c_t02_quotient_norm.lean zero_weight_refusal_counterexample; structural obstruction on the carrier Fin m -> Int, a certificate-shaped inequality, not a solver and not an existence claim for witnesses): for every DiscreteLinearSystem m k with residual K - M gamma, box feasibility |Y_i| <= w_i gives <Y,r> <= weightedL1 w r (dotProduct_le_weightedL1), <Y,K - M gamma> = <Y,K> - <Y,M gamma> (dotProduct_residual), and box feasibility with the cocycle condition <Y,M gamma> = 0 gives dualObjective Y <= primalObjective gamma for all gamma (weak_duality_of_box_cocycle); DualWitnessCertificateCore.ofBoxCocycle builds the certificate with no weak_duality argument and ofBoxCocycle_optimal carries optimality of gammaStar through certificate_optimality; the ZeroGap triangle certificate is rebuilt through it without triangle_weak_duality (triangleBoxCertificate; same residual pointwise, triangleBoxCertificate_agrees; same optimality statement, triangleBoxCertificate_optimal); box feasibility at a zero-weight index forces Y_i = 0 (box_zero_weight_forces_zero). Negative fixtures: weights (0,1,1) make a nonzero residual on the zero-weight edge invisible to the weighted L1 value (zeroWeight_residual_invisible), Y = (1,1,1) is not box feasible there (box_fails_at_zero_weight), the dot bound fails there (bound_fails_without_box), weak duality fails with the cocycle condition holding and the box failing (weak_duality_fails_without_box), and a box-feasible non-cocycle witness violates the bound (cocycle_fixture_not_cocycle, weak_duality_fails_without_cocycle). Differences from the source: lists and residual = omega + D p are restated on Fin m -> Int with residual K - M gamma; applyM stays arbitrary and only annihilation by Y is assumed. In Omega before this module weak_duality_bound is h -> h and the field is supplied; this module discharges it. Admissions: Int carrier at common denominator scale, applyM arbitrary. OPEN/OWED: the family of countermodels showing the cocycle condition cannot be dropped, existence of witnesses, strong duality. Rational C14 extension in fm/lean/Math/Optimization/RationalDuality.lean: for arbitrary finite D, h, weights and z over the constructed FiniteHermitianization.Q, coordinate box feasibility and D^T z = 0 imply z.h <= sum_e w_e |h_e-(D x)_e| for every rational x; equality for a supplied xstar gives global optimality over that rational potential class, and z.h > 0 rules out exact repair (the latter needs annihilation only). The proof derives matrix annihilation by finite-sum interchange, uses existing absolute-value product/order laws, and specializes the generic ordered-field result to Q. Zero weights and empty dimensions are allowed mathematically; the typed source-compatible Rust checker retains strictly positive weights and nonempty rectangular matrices. This is a carrier extension of DER-115, not an application of its unchanged Int/Nat theorem or a proof that all rational data share an unproved scale. Direct proof dependencies: DER-344, DER-9125, DER-9124. The new theorem axioms are at most propext and Quot.sound. No solver, certificate existence, strong duality, real host, LGGR-O02 minimax completion, Python/CLI interface migration or publication-retirement claim is made.",
   "statement_sha256": "6eacc2f117a66007595286e9ec3b608f8654497640f385f187ed46dc44c9c5df",
@@ -157,7 +157,7 @@
       "label": "Mathematical programming",
       "review_slug": "box-feasible-cocycle-gives-weak-duality",
       "role": "primary",
-      "statement_sha256": "b4eed8751b9f0d3e8858cd2109669de612a4e5faa5dc22b81014c68fd5cf69af",
+      "statement_sha256": "6eacc2f117a66007595286e9ec3b608f8654497640f385f187ed46dc44c9c5df",
       "system": "MSC2020"
     },
     {
@@ -166,7 +166,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "box-feasible-cocycle-gives-weak-duality",
       "role": "secondary",
-      "statement_sha256": "b4eed8751b9f0d3e8858cd2109669de612a4e5faa5dc22b81014c68fd5cf69af",
+      "statement_sha256": "6eacc2f117a66007595286e9ec3b608f8654497640f385f187ed46dc44c9c5df",
       "system": "MSC2020"
     },
     {
@@ -175,13 +175,13 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "box-feasible-cocycle-gives-weak-duality",
       "role": "secondary",
-      "statement_sha256": "b4eed8751b9f0d3e8858cd2109669de612a4e5faa5dc22b81014c68fd5cf69af",
+      "statement_sha256": "6eacc2f117a66007595286e9ec3b608f8654497640f385f187ed46dc44c9c5df",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The supplied box and cocycle conditions give the weak-duality field required by the finite certificate. A matching primal witness supplies optimality when it exists.",
-    "reviewed_statement_sha256": "b4eed8751b9f0d3e8858cd2109669de612a4e5faa5dc22b81014c68fd5cf69af",
+    "reviewed_statement_sha256": "6eacc2f117a66007595286e9ec3b608f8654497640f385f187ed46dc44c9c5df",
     "slug": "box-feasible-cocycle-gives-weak-duality",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

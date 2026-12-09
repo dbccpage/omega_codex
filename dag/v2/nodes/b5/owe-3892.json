@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -26,7 +26,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): h_N = sum over i < N of (1/(i+1)) e_i in c00(Q) is l2-Cauchy with explicit modulus k -> k+1, from the telescoping bound sum over n <= i < m of 1/(i+1)^2 <= 1/n - 1/m. It is not l1-Cauchy (l1dist(h_2n, h_n) >= 1/2) and has no finitely supported limit (sqdist(h_N, f) >= 1/(M+1)^2). The coordinate-sum functional is unbounded on it. Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_rust_dag-0.map.json as qm_rust_dag-0/harmonic-l2-not-l1-witness; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "27e74dc9799652f4843266269978f43ca63c4d2f24b73e1ee75b4cb16a07619c",

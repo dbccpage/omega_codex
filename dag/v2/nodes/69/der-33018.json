@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/GradeTwo/SourceChecks.lean",
+      "file": "fm/lean/Derivations/Reasoning/GradeTwo/SourceChecks.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeTwo.SourceChecks",
       "receipt_path": "dag/derivations/integration/grade2_agent3/SourceChecks.replay-2026-11-24.json",
@@ -24,19 +24,19 @@
       "target": "test:test_grade2_agent3"
     },
     {
-      "content_sha256": "a16430f15dbab6b918ba0067f9a998950b27e580dc0c1855517b3a43928fa114",
+      "content_sha256": "653bbbd80e2dab6d7f8948a99ccdd345aab389e311af16b04a5bd5721babba8c",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade2_agent3/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "447c967e9fd391fddda160f71d68f381489777cbfaf8d283116975e94e0966df",
+      "content_sha256": "2443c3767be8753d88290c9575947a403fade84f76d8de3754df9d5687c62a3e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/units/PFP-46.map.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f5d7b50bd37b12abdc7a525dc0e9f796ead85d0dbe8fdfc716601c9ef2a6c893",
+      "content_sha256": "08d159bffe4792ac9c91906c870dd1c8f565ee669dc868f4c4f05c2e96e1ba43",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade2_agent3/challenge_replay.json",
       "role": "document_reference"
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The 20-merged-ray limit applies to non-parity refutations. All 32 reference answers pass the exact checker. Six dimension-three Peres refutations (three base-labelled, three controls) return IndependentVerificationUnavailable at 33 or 60 merged rays. In dimension three an odd number of triple contexts has odd incidence count and cannot give all even degrees. A 32-ray colouring and a 59-ray parity refutation both pass the independent checker. The required perfect gate fails on the actual reference replay. A blanket rejection over 20 rays is false.",
   "statement_sha256": "7a8f6cc438838e4766f29a83a3a17834ad47d6c7001ecc6481286f663c3fff25",

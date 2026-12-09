@@ -17,7 +17,7 @@
       ]
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -42,7 +42,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Compatible contractions transporting all units force the gauge to be constant on units. Homogeneity yields proportionality for vectors represented by a scaled unit. In the natural-number two-axis model N(x,y)=x+2y and j(x,y)=x+y are both homogeneous. Identity transports the only unit (1,0), yet j(0,1)=1 while j(1,0)N(0,1)=2. Invariance on a single edge orbit gives uniform weights.",
   "statement_sha256": "8589e10de6cef0e0797047ffd64ae2cbe29ea51ff39573caa7fd3463faa6b769",

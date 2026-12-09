@@ -39,16 +39,15 @@
       "target": "test:test_cheap_phases"
     },
     {
-      "bound_sha256": "caef7eae20d1d01bed3699e445b43754e0dc3af0b96ffa0a5340cdaa2d0b54a3",
+      "bound_sha256": "f78c9f7fc611b49b2d0d71a2b2a1c98a9a81dc7e12f2ff5d95f01faf426cd59a",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_cheap_phases_mutations.json",
       "role": "rust_check",
       "target": "test:test_cheap_phases_mutations"
     },
     {
-      "content_sha256": "9160087a8cf9417740412c2fb074174a580952698ca614d8daa9a121468ec5e4",
+      "content_sha256": "13c8ff8db50068fc02aa3930e6d52d8ab0a8c5b548cfafa432f85611479b60a2",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/cheap_phases/README.md",
       "role": "document_reference"
@@ -77,7 +76,7 @@
   "research_map_refs": [
     "N23"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/CheapPhases/CliffordFromBookedPhases.lean (attack plan \"which booked phases keep a presentation cheap to simulate\"; core only, axioms within propext and Quot.sound). Over the Gaussian integers at scale 2, the half swap V of DER-262 and the quarter turn P = diag(1, i) satisfy P V P = zeta8 H with no square root of 2 (pvp_eq_zeta8_hadamard). The classes they generate from I up to the units number exactly 24 (clifford_card), closed under both generators with a recorded word for each, unitary, and pairwise not proportional over Q(i); 96 = 24 x 4 without the quotient. The 24 permute the six pointing rays (1,0), (0,1), (1,+-1), (1,+-i) faithfully, and the orbit of (1,0) is all six. Replacing P by the half turn Z, or V by the swap, leaves 8 classes. This is the textbook single-qubit Clifford group, recovered from two booked half steps; no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.",
   "statement_sha256": "83d76498a88565bf2e7c4a62a91716174f3c1c36f93bf4cfa6f490504208f125",
@@ -89,7 +88,7 @@
       "label": "Clifford algebras, spinors",
       "review_slug": "gaussian-half-swap-and-quarter-turn-generate-twenty-four-classes",
       "role": "primary",
-      "statement_sha256": "4f91edd5426c8fb1e71cb1112a287168d8ee3f46228092c44393afdcdc85c2a8",
+      "statement_sha256": "83d76498a88565bf2e7c4a62a91716174f3c1c36f93bf4cfa6f490504208f125",
       "system": "MSC2020"
     },
     {
@@ -98,7 +97,7 @@
       "label": "Group theory and generalizations",
       "review_slug": "gaussian-half-swap-and-quarter-turn-generate-twenty-four-classes",
       "role": "secondary",
-      "statement_sha256": "4f91edd5426c8fb1e71cb1112a287168d8ee3f46228092c44393afdcdc85c2a8",
+      "statement_sha256": "83d76498a88565bf2e7c4a62a91716174f3c1c36f93bf4cfa6f490504208f125",
       "system": "MSC2020"
     },
     {
@@ -107,13 +106,13 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "gaussian-half-swap-and-quarter-turn-generate-twenty-four-classes",
       "role": "secondary",
-      "statement_sha256": "4f91edd5426c8fb1e71cb1112a287168d8ee3f46228092c44393afdcdc85c2a8",
+      "statement_sha256": "83d76498a88565bf2e7c4a62a91716174f3c1c36f93bf4cfa6f490504208f125",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The stated matrix identity realizes the scaled Hadamard. The finite class list is closed under the generators and has twenty-four representatives.",
-    "reviewed_statement_sha256": "4f91edd5426c8fb1e71cb1112a287168d8ee3f46228092c44393afdcdc85c2a8",
+    "reviewed_statement_sha256": "83d76498a88565bf2e7c4a62a91716174f3c1c36f93bf4cfa6f490504208f125",
     "slug": "gaussian-half-swap-and-quarter-turn-generate-twenty-four-classes",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/FiniteCheckers.lean",
+      "file": "fm/lean/Derivations/Reasoning/FiniteCheckers.lean",
       "kind": "lean_decl",
       "module": "Reasoning.FiniteCheckers",
       "receipt_path": "dag/derivations/integration/shortlist_44/evidence/source_layout/FiniteCheckers.json",
@@ -16,7 +16,7 @@
       ]
     },
     {
-      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "content_sha256": "b2561ae0f7d7167342d4c2b57960b493c5ac76e34596afc50badc828ab3afa51",
       "kind": "local_disk",
       "path": "dag/derivations/integration/shortlist_44/README.md",
       "role": "document_reference"

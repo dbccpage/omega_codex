@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "f1bf435ad33575aebddee8e2a8c870e9017b55fac753bf743d613bf67cbc2795",
+      "content_sha256": "7d3fe63154cf15e6ca46425d2cd07ae00c0893525dd173cfffea9d3e9801b5ab",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_12_functional_gr_lggr_majorana.md",
       "role": "document_reference"

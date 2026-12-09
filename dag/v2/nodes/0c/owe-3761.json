@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): The 24 unit quaternions of 2T (Hurwitz units) form a group whose image under R has 12 elements, each rotation with exactly two lifts +-q; 2T has a unique element of order 2 (namely -1), while A4 has three involutions, so 2T -> A4 has no section; order census of 2T is {1:1, 2:1, 3:8, 4:6, 6:8} and Q8 ({1:1, 2:1, 4:6}) is a subgroup. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-0.map.json as fermion_lie-0/binary-tetrahedral-nonsplit; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "d78f0f3960f3891c25e2e47396a375379704d3fa4364b13ca2847c41fac2cf6a",

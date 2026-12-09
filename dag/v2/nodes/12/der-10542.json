@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/PerceptionDivergence.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/PerceptionDivergence.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.PerceptionDivergence",
       "receipt_path": "dag/derivations/cw_migration/evidence/perception_divergence_verification.json",
@@ -20,23 +20,23 @@
       ]
     },
     {
-      "bound_sha256": "302950dafb987a28ec23651a9de37f2bb2db53604474d7c89f651852f45d28bf",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "e0b8062d3b0ee79c862a493194d56265dc35dd3e74af968f605dd2cc236a5791",
+      "crate": "workspace",
       "file": "code/rust/tests/cw_divergence.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:cw_divergence"
+      "target": "file:cw_divergence"
     },
     {
-      "content_sha256": "867f9b052d75568fd355deb683af67ff4ee1527d17878ce1780a1eb7886ea346",
+      "content_sha256": "8ccf0ba460f99338d10bbc7e961518ffdae16b23d508e8a1085bbf5f3ab9d4c9",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10542_perception_divergence.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The flight record starts at threshold 1. After levels 1, then 1 and 2, then 1, 2, and 3, the threshold is 2, 3, and 4. Each step is at least the previous threshold. A history does not lower the threshold. The top residual on signals 3, 3, 0 is 0, 0, 0, then 3 at those four records. The identity channel on levels 0 through 3 is order-preserving and does not raise a level. These are finite identities in CognitiveWarfare.PerceptionDivergence. The fibre criterion stays at DER-117.",
   "statement_sha256": "84d8714aa41af35d36ba755cb8a522aa03bd38165509ad3bdefc076bc21d1496",

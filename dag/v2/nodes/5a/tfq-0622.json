@@ -32,7 +32,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -40,21 +40,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d26dbd8fbfffeed5acefe638b2b9f3018abcd0e167bfa8fe15a0ad584e966e04",
+      "content_sha256": "64730e9d682c95dfb6c3f2715a9ec5b24967ebc9bbcddfa41adae7cda3739978",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0622_wdp_qs08_toric_syndrome_uncertainty_correspondence.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5df85f126a1a140fb105c8a71cb5e66ade9edf2b5675a7a2b70f7cabd1f6f725",
       "kind": "local_disk",
-      "path": "code/rust/sciences/physics/quantum_physics/supplements/toric_syndrome.rs",
+      "path": "code/rust/src/wdp_quantum_supplements/toric_syndrome.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -95,7 +94,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp qs08 toric syndrome uncertainty correspondence formalizes exact relations verified by Lean theorems commutation_quotient_dimension, quotient_at_L3 over declared finite carriers.",
   "statement_sha256": "e05415707295d9cef6f4b3dcfee4990d7fb27de4569dc79d2062376ea99aef5c",

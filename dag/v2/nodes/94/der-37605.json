@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/AgentFour/Remainder.lean",
+      "file": "fm/lean/Derivations/Reasoning/AgentFour/Remainder.lean",
       "kind": "lean_decl",
       "module": "Reasoning.AgentFour.Remainder",
       "receipt_path": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json",
@@ -62,7 +62,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Canonical severity join commutes for the seven registered terminals. Loss entries are sorted by the entire triple before chaining. The stable counterexample sort omits collapsed_image. Two actual rejected branches give images [0,1] and [1,0] on reversal, refuting commutativity of the ordered witnesses.",
   "statement_sha256": "0fb57c5e1d76a5e44b1b85bbe7af93418eb05c6762241b003ed8116182698d9f",

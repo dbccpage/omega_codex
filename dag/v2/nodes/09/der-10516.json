@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/Paper002Institutions.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/Paper002Institutions.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Paper002Institutions",
       "receipt_path": "dag/derivations/cw_migration/evidence/paper002_institutions_verification.json",
@@ -24,23 +24,23 @@
       ]
     },
     {
-      "bound_sha256": "6a3e3b56f862081c392da6b6b09fac3e9c1fbbf7fc53164cd8acb8814c68b310",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a4386a5cee02e103ba558b815739527bdd55a8f4c1eeeb98e7fdc8cff58065c8",
+      "crate": "workspace",
       "file": "code/rust/tests/cw_paper002.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:cw_paper002"
+      "target": "file:cw_paper002"
     },
     {
-      "content_sha256": "609e4d834bb100d72106af42ef9e6509c25f07bc86d0076a2bf0757712bea947",
+      "content_sha256": "b352574c8b4d2f9795d0ef2ccfda78ec7d813fe7df6924c7a0fe6f904cfcbab6",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10513_paper002_institutions.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -62,7 +62,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "A Nat mandate gate accepts action 7, executor 1, time 10, identifier 1, expiry 20, and a true verification flag. It refuses a missing mandate, a false flag, action 8, executor 2, and time 20. Acceptance of action 7 does not accept action 8. On the path 0 to 1 to 2, fuel 4 reaches 2. Deleting the edge from 0 leaves the edge from 1 to 2 and drops that reach. The path 0 to 3 to 2 reaches 2 again. The archive token 2 is still the successor of 1 after the cut. This is a token gate and a finite path, not an authorization and not an institutional collapse.",
   "statement_sha256": "643a1e19006260af215eaefc0c92772b2e7d11644e493ed63c51099452267690",

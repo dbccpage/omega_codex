@@ -30,7 +30,7 @@
     {
       "content_sha256": "6647e85e7a57d76df2e6cc5a7bbb39feb3c179ec442a65d280e2c88cb5e74e54",
       "kind": "local_disk",
-      "path": "fm/lean/Reasoning/AgentFour/ReportCalculus.lean",
+      "path": "fm/lean/Derivations/Reasoning/AgentFour/ReportCalculus.lean",
       "role": "document_reference"
     },
     {
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "With claims (1,1,1) and weights (1,2,3), every rational fit costs at least 3. The potential (0,−2,−1) attains it and fits the different claims (−2,1,1) exactly.",
   "statement_sha256": "11894e3ae5e6e78be26bb7f63c92e949ccba2ff0830a7987e9aef5795db9e328",

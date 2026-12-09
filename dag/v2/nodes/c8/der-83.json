@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/OmegaCodex/Core.lean",
+      "file": "fm/lean/AnomalonCosmos/U1/19L57G1/Core.lean",
       "kind": "lean_decl",
       "module": "OmegaCodex.Core",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/omega_codex_core_verification.json",
@@ -110,12 +110,12 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
       "content_sha256": "085affa8503f4c6febeb1e759f6fc306a3a7f97d958b6b090ae862ab934aa7b2",
@@ -124,19 +124,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "968ec72dc6cb71eddfb1bf1cf40aa2f67617bfe390d40e5dec0424d3f5295f62",
+      "content_sha256": "78f4e20754a8136e79ad8ff5dd4e5e653ce118e1ef445d0c6ea043ca62214c7f",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/one_way_of_seeing/02_glossary.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "9b19d18f455ebb4e36ac2f017846f9131fd42eff4994529b45f49a17ca95d2d7",
+      "content_sha256": "cea6f6bdf07c56ab5875ea61c22f9d652c7fbdcfb85dc94f2368e5c2b97a5b50",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/one_way_of_seeing/seam_slices.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "2202b124b2b989867332c45dcf14f33521ec447a93953fe129771e0d5c3e983b",
+      "content_sha256": "6cf6a57b28f51698ae0565f4cf730219a721065c652d325b71769a8a8150f83a",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/one_way_of_seeing/03_master_chain.md",
       "role": "document_reference"
@@ -148,7 +148,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "3699e189c68c7d3320ed54bd8063cd2ece4303dfedbe3dba34efe229d3fccd67",
+      "content_sha256": "691ea5d49eab5b4fd69ecb518e355191579a59d6ebf66534d046447feeeb945b",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_83_ows_core_counting_cost_account_independence_bookkeeping.md",
       "role": "document_reference"
@@ -191,7 +191,7 @@
     "OQ-07",
     "RT-11"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In lean/OmegaCodex/Core.lean: on a declared repeat-free sector list, a cost that is disjoint-support additive, nonnegatively homogeneous, and sign-symmetric equals the counting cost with weights read off single cuts (counting_cost_forced, cost_head, decompose), and weights are equal along any cost-preserving relabeling (weight_equal_along_relabeling); a probe within the declared weights never reads more than the counting cost on a sector list (sector_bound, pairingOn_le_costOn) and on two sectors (pairing_le_countCost); the two-sector counting account with stagings (1, 0), (0, 1) and probes (1, 1), (1, -1) has correlators (1, 1, 1, -1), readout sum 4, basis defect +4, nonnegative normalized tables with both marginals 1/2 (pr_correlators, pr_account_reaches_four, basis_defect_four, prob4_nonneg, prob4_normalized, prob4_marginal_left, prob4_marginal_right), and its comparison changes the total cost pair-dependently (comparison_changes_total); (1, 0) is independent of (1, -1) for every rational multiple while the reverse fails at a = -1, b = 1, (1, 0) is read at full cost by the family (1, s) and (1, -1) by one probe only (e1_independent_of_fminus, fminus_not_independent_of_e1, e1_certificate_family, fminus_certificate_unique); nonnegative pairs are self-dual and split with zero pairing (nonneg_pairs_self_dual, nonneg_pair_splits); an additive, sign-respecting, cost-preserving map of the two-sector counting account sends the two unit stagings to one of the eight signed permutation pairs (signed_permutation_of_counting_invariant, counting_symmetries_are_signed_permutations); the counting cost doubles under the double map and the counting capacity scales by 4 (countCost_double, countCapacity_doubling); the third-order sum of iabs vanishes on nonnegative values (iabs_third_order_sum_zero). Declared: the sector list, the three cost laws, the probe bound, the readout prescription prob4.",
   "statement_sha256": "4084daf7958c45f0240becb522152fd194540dd351c571435e6fb1d76f287e6a",

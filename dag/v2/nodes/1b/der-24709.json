@@ -16,13 +16,13 @@
       ]
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ad72fa69cdde17e4a33a35231e3f9184397f4c0cff30e7dceaf5211c2deca5e3",
+      "content_sha256": "52a705eea9ca2f09e3c6acdf7aaf46fd22a4cd78d1cf1db692a0b1fcfe65ee63",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_13.md",
       "role": "document_reference"
@@ -38,7 +38,7 @@
   "claim_role": "characterization",
   "code": "INTAKE-RESULT-4709",
   "defines_terms": [],
-  "gate_status": "NEEDS_RE_REVIEW",
+  "gate_status": "APPROVED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For integer numerators of a rational Hermitian 2×2 matrix, clearing the common positive denominator reduces the half trace norm to √D/2 for D ≥ t² and |t|/2 otherwise. The Lean calculation sums the signed surd coefficients of the eigenvalue numerators.",
   "statement_sha256": "68a825b38d80047c98ad3ad0b388da8d2aa73f6e2db93e29d65e5d79c857ff2d",

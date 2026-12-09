@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "4ef1a009123149780603c75557652e82a9e3af751e34ef73b99e8d2c91d03e8e",
+      "content_sha256": "d0d096c30a7d60f9a69df60784faa6aab6193cb81ec4f6da93c6b2159bb2542b",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_07_symbol_game_woland.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7a0d3ea9499ef3b6704e75334a3e2666a39686bd3daf513cc4e043ea59a13e9a",
+      "content_sha256": "4c536ee89aad3fb0f050688f3e907284889511dde736543eee55e7d426bbdfb8",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_two_agent_6/README.md",
       "role": "document_reference"

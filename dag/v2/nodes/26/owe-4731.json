@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "13c1a9d1fc150c18ffc63e417e53fd062eb30ffaf14534d0112395d1f389bd41",
+      "content_sha256": "b53446be99123c6f5788538fbaa5e34226e68d70cd953630c686079a7c1d08e0",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_08_categories_hott_operads_chunk_g4_top_finite_2.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7a0d3ea9499ef3b6704e75334a3e2666a39686bd3daf513cc4e043ea59a13e9a",
+      "content_sha256": "4c536ee89aad3fb0f050688f3e907284889511dde736543eee55e7d426bbdfb8",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_two_agent_6/README.md",
       "role": "document_reference"

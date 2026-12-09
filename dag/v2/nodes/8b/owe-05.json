@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -55,7 +55,7 @@
       "label": "Philosophy of Language",
       "review_slug": "received-mark-denotation",
       "role": "primary",
-      "statement_sha256": "aebfafdbdd3661ec510e6c30ea307ab838e58ae57fc682809903937885eaa8ac",
+      "statement_sha256": "a981488f10789bfcd9f4a0865c45cd62748715ce78f8ff567d28c040e4350500",
       "system": "PhilPapers"
     },
     {
@@ -64,7 +64,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "received-mark-denotation",
       "role": "secondary",
-      "statement_sha256": "aebfafdbdd3661ec510e6c30ea307ab838e58ae57fc682809903937885eaa8ac",
+      "statement_sha256": "a981488f10789bfcd9f4a0865c45cd62748715ce78f8ff567d28c040e4350500",
       "system": "MSC2020"
     },
     {
@@ -73,13 +73,13 @@
       "label": "Graph theory",
       "review_slug": "received-mark-denotation",
       "role": "secondary",
-      "statement_sha256": "aebfafdbdd3661ec510e6c30ea307ab838e58ae57fc682809903937885eaa8ac",
+      "statement_sha256": "a981488f10789bfcd9f4a0865c45cd62748715ce78f8ff567d28c040e4350500",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The open gap concerns licensing what a received mark denotes between the parties. Fixed-carrier relation and incidence controls are mathematically distinct from the occurrence-binding and coverage terms.",
-    "reviewed_statement_sha256": "aebfafdbdd3661ec510e6c30ea307ab838e58ae57fc682809903937885eaa8ac",
+    "reviewed_statement_sha256": "a981488f10789bfcd9f4a0865c45cd62748715ce78f8ff567d28c040e4350500",
     "slug": "received-mark-denotation",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

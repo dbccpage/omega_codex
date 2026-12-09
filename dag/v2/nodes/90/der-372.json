@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/WolandFirstBindingMismatch.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/WolandFirstBindingMismatch.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WolandFirstBindingMismatch",
       "receipt_path": "dag/derivations/06_wdp/woland_first_binding_mismatch/evidence/lean_receipts/woland_first_binding_mismatch_verification.json",
@@ -42,7 +42,7 @@
       "role": "rust_verification_receipt"
     },
     {
-      "content_sha256": "32e54c09a288a14102e978e0e4eee307e3a9433fd0a2cd8c567388ca68f25888",
+      "content_sha256": "531aadfbb7ff964d12047dff2525d04003d42a64d3f8ba558ea78fcef5c13d11",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/woland_first_binding_mismatch/README.md",
       "role": "document_reference"
@@ -72,7 +72,7 @@
   "research_map_refs": [
     "N14"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Woland reports the first mismatched binding field. Current acceptance uses CHECKER_ID, COMMAND, SOURCE in that order, comparing an absent source as the empty string. Receipt binding uses CHECKER_ID, COMMAND, INITIAL_TASK, SOURCE in that order, and checks source only when the action binds a nonempty source. Each returned field differs and every earlier applicable field agrees. No mismatch is returned exactly when all applicable comparisons agree.",
   "statement_sha256": "958a513d34134c007f5280c1e409634f73f5b4597c143b835197150af59c3109",

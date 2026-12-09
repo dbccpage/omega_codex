@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16450. Recovered claim (medium value): Mapping cone block differential ((dY, f),(0, -dX)) squares to the zero block given dY dY'=0, dX dX'=0 and f dY' = dX f' (mapping_cone_differential_sq; canonicalMappingConeData) Read in fm/lean/Math/CategoryTheory/DerivedCategory.lean (sha256 4a411cc41b32), lines 94-146. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "1f829a4971a327cdb2c26785f6d97d3307af8786c25e6d5f51808c36626d769d",
@@ -44,7 +44,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "mapping-cone-differential-square-zero",
       "role": "primary",
-      "statement_sha256": "46512ef3e02d07485b0f9ded55725cb545e6d2df8cc8c8e25b58c59b0277c29d",
+      "statement_sha256": "1f829a4971a327cdb2c26785f6d97d3307af8786c25e6d5f51808c36626d769d",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "mapping-cone-differential-square-zero",
       "role": "secondary",
-      "statement_sha256": "46512ef3e02d07485b0f9ded55725cb545e6d2df8cc8c8e25b58c59b0277c29d",
+      "statement_sha256": "1f829a4971a327cdb2c26785f6d97d3307af8786c25e6d5f51808c36626d769d",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "b8e3560dbac75c6f036c06863a457c8b681ca730646ade4173f9a7e23da858e1"
     },
     "rationale": "The original obligation and its recorded result both concern mapping cone differential square zero.",
-    "reviewed_statement_sha256": "46512ef3e02d07485b0f9ded55725cb545e6d2df8cc8c8e25b58c59b0277c29d",
+    "reviewed_statement_sha256": "1f829a4971a327cdb2c26785f6d97d3307af8786c25e6d5f51808c36626d769d",
     "slug": "mapping-cone-differential-square-zero",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

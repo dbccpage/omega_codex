@@ -48,7 +48,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "63693cc1067414a1a42625aa2def8140d9ac61af5610a6ad2751c94a3eb76fa9",
+      "bound_sha256": "e3767fa439c380c16ce71c73e452b98eaadc64f533cb12c30e8de752a2d6beeb",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs",
       "kind": "rust_check",
@@ -62,7 +62,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "dc7fce4761abfad7de8fdd0ef32254cbec958b5d196c83b309abd0f77a5fbb45",
+      "content_sha256": "cf718ae01696112510cb455616ef11f0d7b3e6e559278a744ca2d2e8f62736e0",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/phase_kernels/der_11510_schrodinger_extensions.md",
       "role": "document_reference"
@@ -89,7 +89,7 @@
     "N20",
     "N23"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/PhaseKernels/DestinationCost.lean, discharges OWE-9503 at every odd prime p: for K(y, x) = z^(alpha(x)(x - y)^2) with z of exact order p, character projection over d < p and finite pigeonhole establish that distinct rows pair to zero iff alpha(x) == alpha(0) mod p for all x < p and p does not divide alpha(0) (dest_mass_keeping_iff, dest_uniform_coefficient, dest_nonzero_coefficient).",
   "statement_sha256": "4ff0923054401695b760a442b899370f0b36a3e9f104d616e409982c278a99db",
@@ -101,7 +101,7 @@
       "label": "Number theory",
       "review_slug": "destination-indexed-coefficient-orthogonality-iff-nonzero-constant",
       "role": "primary",
-      "statement_sha256": "b3068478b4d89c414659816d07408c9805ab146a813c1d4c3b6639771524c59d",
+      "statement_sha256": "4ff0923054401695b760a442b899370f0b36a3e9f104d616e409982c278a99db",
       "system": "MSC2020"
     },
     {
@@ -110,7 +110,7 @@
       "label": "Abstract harmonic analysis",
       "review_slug": "destination-indexed-coefficient-orthogonality-iff-nonzero-constant",
       "role": "secondary",
-      "statement_sha256": "b3068478b4d89c414659816d07408c9805ab146a813c1d4c3b6639771524c59d",
+      "statement_sha256": "4ff0923054401695b760a442b899370f0b36a3e9f104d616e409982c278a99db",
       "system": "MSC2020"
     },
     {
@@ -119,13 +119,13 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "destination-indexed-coefficient-orthogonality-iff-nonzero-constant",
       "role": "secondary",
-      "statement_sha256": "b3068478b4d89c414659816d07408c9805ab146a813c1d4c3b6639771524c59d",
+      "statement_sha256": "4ff0923054401695b760a442b899370f0b36a3e9f104d616e409982c278a99db",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Character projection and the finite pigeonhole argument force the destination coefficients to be constant modulo the odd prime and nonzero.",
-    "reviewed_statement_sha256": "b3068478b4d89c414659816d07408c9805ab146a813c1d4c3b6639771524c59d",
+    "reviewed_statement_sha256": "4ff0923054401695b760a442b899370f0b36a3e9f104d616e409982c278a99db",
     "slug": "destination-indexed-coefficient-orthogonality-iff-nonzero-constant",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

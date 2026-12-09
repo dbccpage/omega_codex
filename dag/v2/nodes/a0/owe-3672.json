@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "9ebf3d145d3928eeb998bae58c31720fd5ed033fa76227b2a9b09c83f8e64482",
+      "content_sha256": "6a4c7b31b44b44675852e0eae28851fbecd59fc258e758b1c914554651c12101",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-33672. The pinned second-stream export contains 58 same demands among 219 priced-out availability rows. For answering the same demand on L/parity/mu1 node 7 and pair (0,2), the valid two-item fresh-datum response costs more than the one-item retained minimum. The comparison uses the options at this node and demand, with cost the item count. This finite witness refutes the exclusion of same demands from the fresh-datum mechanism. Recovered claim (medium value): 58 of 219 priced-out availability rows answer a same demand, refuting the mechanism that an addition landing on both members cannot serve a same demand (R1-9 MISS). Legacy source: research/second_stream/CLAIM_LEDGER.md:ST-16,ST-17; receipts/stream.json:prediction_detail.R1-9. Listed in the legacy claim map legacy_2026-11-09/L57-research-21.map.json as L57-research-21/stream-same-mechanism-refuted; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "9a868f173ff5df566f52c988a48fee6c8cbfccd7eead3a8ab39bfdad31fafcfc",

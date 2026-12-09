@@ -5,12 +5,12 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/GenerativeHistoryCompression.lean",
+      "file": "fm/lean/Archive/GenerativeHistoryCompression.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.GenerativeHistoryCompression",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_generative_history_compression_verification.json",
       "role": "primary_lean_proof",
-      "source_sha256": "9804d239b85207f6273a7b3a4a80d9f4c673afc9ca720b9899ec8c3439f3e6d4",
+      "source_sha256": "abab9706505ac69a71fb69d6b5155d9ae6a4df0e686935a329aa1e9b086e0d21",
       "theorems": [
         "Path.nil_comp",
         "Path.comp_nil",
@@ -44,7 +44,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -58,13 +58,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e56af3ace4bda94df0ecc0c0dca5da0f83ab062d33262df9cc28372f7b21e2b0",
+      "content_sha256": "07949815fd573ff1c343b9cc35af63e84befd6a217024441cecc327838f7b0a7",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0657_wdp_sc10_generative_history_compression_path_composition.md",
       "role": "document_reference"
@@ -102,7 +102,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp sc10 generative history compression path composition formalizes exact relations verified by Lean theorems nil_comp, comp_assoc over declared finite carriers.",
   "statement_sha256": "1f81126563413148b43df5206d9102d6100de1e848ad44d13ae59097bd2f1d30",
@@ -131,7 +131,7 @@
     "comparison": {
       "basis": "shared-lean-declarations",
       "dag_id": "DER-31",
-      "statement_sha256": "2978fab69e7ffbf40f78d795e67c3bd365f77762e0b866770ea8f8cbb28b97b8"
+      "statement_sha256": "3a31db8972153fc24ee15735070a37a0442f74f3d9c8cca5a65aff407bcc2d80"
     },
     "rationale": "An empty path is a left identity for composition and successive compositions are associative.",
     "reviewed_statement_sha256": "1f81126563413148b43df5206d9102d6100de1e848ad44d13ae59097bd2f1d30",

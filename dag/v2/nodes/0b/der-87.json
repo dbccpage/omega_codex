@@ -35,7 +35,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "e0406fa804d6edee3db9df97148bf7f08310d1fa9c7184b7d853441111dadfb0",
+      "bound_sha256": "46c50506ab7bb389597feecfbf8881bf57b9702144d453b26431e362dfb67f05",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/tests/test_identification_obstruction_mutations.rs",
       "kind": "rust_check",
@@ -43,12 +43,12 @@
       "target": "test:test_identification_obstruction_mutations"
     },
     {
-      "bound_sha256": "f14c4e2e3f7a5ae52a13b5002a8fb6e99e62f0326b3f36c08bfee5420f2a3cc2",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a84cf8949725f948029a1d4e0d21d470ffe7b3738064b6e3d93d5b0db3273a79",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/floor.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_floor"
+      "target": "file:floor"
     },
     {
       "content_sha256": "8493f537d0daddcc1256118004454e189f84bece842fc102286c0a784fc38dd0",
@@ -57,7 +57,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -87,7 +87,7 @@
     "N04",
     "N08"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/IdentificationObstruction.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4/H3V7N5QF/Basic.lean; formal distinction only): the image of a relation under a replacement q has a loop iff q merges the two ends of an asserted pair (image_loop_iff, legal_image_iff); for a legal (irreflexive) relation, merging v into u creates a loop iff R u v or R v u, and stays legal iff neither holds (identification_obstructed_iff, identification_legal_iff, with DecidableEq T admitted for merge); a loop survives every replacement and every addition (loop_survives_replacement, loop_survives_additions); from a loop witness a legal target misses an assertion of the source, while from not-Legal alone only the double negation of that is carried (only_removal_restores, only_removal_restores_not_not). Negative fixtures on Fin 3 Bool tables are decided (fixtureA, fixtureB).",
   "statement_sha256": "d67057c0f37463dac254cc52241a2dbfb397c2dc518e92ea9b55e14e59432b9d",
@@ -99,7 +99,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "endpoint-identification-and-loop-obstruction",
       "role": "primary",
-      "statement_sha256": "3c9551c039895f3531a7fa404b95e11f98a6b5e74544b8160640e73cc8d3e994",
+      "statement_sha256": "d67057c0f37463dac254cc52241a2dbfb397c2dc518e92ea9b55e14e59432b9d",
       "system": "MSC2020"
     },
     {
@@ -108,7 +108,7 @@
       "label": "Graph theory",
       "review_slug": "endpoint-identification-and-loop-obstruction",
       "role": "secondary",
-      "statement_sha256": "3c9551c039895f3531a7fa404b95e11f98a6b5e74544b8160640e73cc8d3e994",
+      "statement_sha256": "d67057c0f37463dac254cc52241a2dbfb397c2dc518e92ea9b55e14e59432b9d",
       "system": "MSC2020"
     },
     {
@@ -117,13 +117,13 @@
       "label": "Set theory",
       "review_slug": "endpoint-identification-and-loop-obstruction",
       "role": "secondary",
-      "statement_sha256": "3c9551c039895f3531a7fa404b95e11f98a6b5e74544b8160640e73cc8d3e994",
+      "statement_sha256": "d67057c0f37463dac254cc52241a2dbfb397c2dc518e92ea9b55e14e59432b9d",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Identifying the two ends of a relation pair creates a loop in the image. The allowed replacements and additions preserve existing loops.",
-    "reviewed_statement_sha256": "3c9551c039895f3531a7fa404b95e11f98a6b5e74544b8160640e73cc8d3e994",
+    "reviewed_statement_sha256": "d67057c0f37463dac254cc52241a2dbfb397c2dc518e92ea9b55e14e59432b9d",
     "slug": "endpoint-identification-and-loop-obstruction",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

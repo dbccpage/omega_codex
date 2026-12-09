@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): In the power family P_p(i)=|c_i|^p / sum_j |c_j|^p, the shared ray of psi=(1,1,0) has weight 1/2 in the standard basis and 1/(1+(3/5)^p+(4/5)^p) in the (3,4,5)-rotated basis fixing e1. Context independence holds iff (3/5)^p+(4/5)^p=1, i.e. iff p=2 (real p > 0, by strict monotonicity). Integer form: 3^p+4^p=5^p iff p=2. Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_rust_dag-0.map.json as qm_rust_dag-0/power-rule-p2-selection; main carries only a special case or weaker form (DER-85). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "726f39c352429a3903e1bdefb7dd96207b2d1288809ab4f2117d1350e71f5162",

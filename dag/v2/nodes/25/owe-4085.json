@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "64a1e700c2f5ee68550c2b511d4825b3f026adcfb15d9e72ddf8971832287ae9",
+      "content_sha256": "ae1c3fa9bfb5b3818f5a323723ae9281de281b176842a744606eb0040e109d37",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9110_lggr_i_e6_zero_gate.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "content_sha256": "324a3dfb58c647733f05db331457a8c91e565143157f26a87c0d3e04d600d00a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
       "role": "document_reference"

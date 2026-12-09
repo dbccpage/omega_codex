@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "7cca26ebc212af1a5952a35bf038467e9698293b4b7cbd1145163b22285a4b28",
+      "content_sha256": "fa975d5f44a1c32ea7894bad3852003696636b08f6092b4acf0c554c4d29ae28",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
       "role": "document_reference"
@@ -50,7 +50,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "dot-product-distributivity-on-equal-length-list-vectors",
       "role": "primary",
-      "statement_sha256": "6f419535d32b68a6408210ec2e4014ea3b59b130df1f948d88f4b21058db1000",
+      "statement_sha256": "484bb12ecd679b91cb859a25332b5747b84449f967f215070c3ce82ccfa83b52",
       "system": "MSC2020"
     }
   ],
@@ -61,7 +61,7 @@
       "statement_sha256": "f6afa37301ead44af3ae6a30a2234a70fbc383f7656c1ec0e875cf758151a64b"
     },
     "rationale": "The length-mismatched witness defeats unrestricted distributivity for truncating operations. The equal-length source theorem has a narrower domain.",
-    "reviewed_statement_sha256": "6f419535d32b68a6408210ec2e4014ea3b59b130df1f948d88f4b21058db1000",
+    "reviewed_statement_sha256": "484bb12ecd679b91cb859a25332b5747b84449f967f215070c3ce82ccfa83b52",
     "slug": "dot-product-distributivity-on-equal-length-list-vectors",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

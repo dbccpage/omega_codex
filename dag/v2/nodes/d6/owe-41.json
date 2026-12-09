@@ -7,13 +7,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "bdab26b391bae55cc3bcf7272d04f6fb0c9fdafb9b859daa42ef3d8d3bbe32fd",
+      "content_sha256": "416033935e87577c88d77d74771edacc59ae2e810de347bd2bd8155f6c0d34c9",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/owe_41_obstruction_readings_cost_bound_attainment_every_target.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "content_sha256": "ce9a5f11c064e380bac0a4904a80f80025ccd21904acd7ccda2d3a520e802028",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
       "role": "document_reference"

@@ -5,7 +5,7 @@
         "propext",
         "Quot.sound"
       ],
-      "file": "fm/lean/WitnessedDifference/LggrIMetricDefinitions.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/LggrIMetricDefinitions.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrIMetricDefinitions",
       "receipt_path": "dag/derivations/09_information/der_9105/evidence/lean.json",
@@ -42,15 +42,15 @@
       ]
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
-      "bound_sha256": "42a42e06ed1d048d2d84b6eab9bd8f8756bdb9d58421f37fc7c5d0267c529f91",
+      "bound_sha256": "d1dbde90e62b895422787fe17f03dba3486c6e698eb6e16be82a625572e06b35",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lggr_metric_definitions.rs",
       "kind": "rust_check",
@@ -72,13 +72,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "da04adaeeb912a410f2c5a270d9208f23e13e6cb222c33b6b0297b71e8aec254",
+      "content_sha256": "ea60904d2474882b461a45bd34675812ff4aa33e9c14820d03fc5b324b684377",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9105_lggr_i_e1_metric_definitions.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7f4ad7b5ab4faf0962d4c54c07813b0bf3b8a10f2e2879531a1fddb44615034f",
+      "content_sha256": "1544e64c40dd0834aa0285b7613223f2d7ef3af4f642f7226f92166384f511eb",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9105/evidence/source_custody.json",
       "role": "document_reference"
@@ -124,7 +124,7 @@
     "N28",
     "N29"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For a supplied nonempty finite list of Boolean evaluator triples, LPR, GPR, mean defect, unconditional NGD, PGD, ZDR and EGD are their named integer counts divided by sample size. Conditional NGD is absent when local-pass count is zero and otherwise divides NGD count by local-pass count. The exact source class-partition statement is transported from DER-162 using unchanged source predicates and counters; the existing EGD decomposition and global-minus-local identity identify the corresponding normalized metrics. RKE is the absolute discrepancy of supplied direct and composed kernel masses; nRKE divides it by direct mass plus epsilon, with an explicit absent result at a zero denominator. The exact decimal default epsilon is 1/1000000000000. A checked paper interface additionally requires matching supplied mode tags and nonnegative masses and epsilon. The deprecated source MetricReport.rke alias is only the absolute pass-rate gap: two unit-weight NGD traces have rate gap one and kernel RKE two. All 27 Lean theorems use the existing constructive rational quotient from TFQ-0617 and have dependencies within propext and Quot.sound. Independent exact Rust output is checked by actual Lean on 4681 samples, 245 signed scalar cases and 2205 mode/domain decisions; seven corrupted comparison challenges and nine false Lean variants are rejected. These are finite definitions and checks on supplied data, not exponential-weight realization, binary64 emulation, validation of mode-label authenticity, empirical adequacy or complete publication migration.",
   "statement_sha256": "be4debbe1d882e4ae2e8709e5840687805f1a6e7cf4844930bda98b55c06eda3",

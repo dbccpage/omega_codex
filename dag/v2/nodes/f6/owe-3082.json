@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ec9ea609ea94a97ea2d1316b6418cd189f74e95dfe10d0c0e110e51f613a4861",
+      "content_sha256": "8eb1f1d913edfd31c4e1ea9ac2539d679584fc04900e50ebab9682ef60887d00",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Rust result registered at DER-16363. Native Lean discharge remains open. Recovered claim (medium value): Given generators g_1..g_k in Q^E (deterministic global sections pushed to contexts) and a target e, the L1 defect d = min over c in the simplex of ||e - G c||_1 is certified by a primal c with residual r = e - Gc and a dual pair (y,z) with ||y||_inf <= 1, y.g_i + z <= 0 for all i, and y.e + z = ||r||_1. The certificate is valid: for every c in the simplex, y.e + z <= y.(e - Gc) <= ||e - Gc||_1. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/l1-hull-dual-receipt; main carries only a special case or weaker form (DER-201). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c39921643054d21b193923ea79ebeedf091380784a06371aa2a92b828f266e4f",

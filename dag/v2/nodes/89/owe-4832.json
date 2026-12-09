@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "2c24e11dba580690dfd62bd46179a80c3b7754409523501b045bf31435d5113e",
+      "content_sha256": "e63402d76a078bbf8f7efc242a1e882e5f02429fef3c3c4cabf50468a966d302",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7cca26ebc212af1a5952a35bf038467e9698293b4b7cbd1145163b22285a4b28",
+      "content_sha256": "fa975d5f44a1c32ea7894bad3852003696636b08f6092b4acf0c554c4d29ae28",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
       "role": "document_reference"
@@ -15,7 +15,7 @@
     {
       "content_sha256": "463dfa2c40bfea14bac4ff8fcd92046181a52ea943df555ac74470faff0d6c23",
       "kind": "local_disk",
-      "path": "code/rust/sciences/physics/quantum_physics/mub/examples/grade_one_remaining.rs",
+      "path": "code/rust/math/mub/examples/grade_one_remaining.rs",
       "role": "document_reference"
     }
   ],
@@ -39,7 +39,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "DER-24832. The table check is equivalent to joint monotonicity and the adjunction biconditional for every pair in Fin n. Adjacent monotonicity implies all-pairs monotonicity by transitivity. Identity maps pass for chain sizes 1–8 and the zero upper map fails for 2–8. Recovered claim (low value): Galois connection check on chains of size <= 8: both maps monotone and f(x) <= y iff x <= g(y) Read in dag/derivations/integration/rust_source_review_2026-11-12/slice_08_categories_hott_operads.md (sha256 5d68b71e3f2d), row A:adjunction/galois_connection.rs. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "233e6bb22b36dee6ae375a8801511d6e49d9f898f13217fdbd89302ba002c665",

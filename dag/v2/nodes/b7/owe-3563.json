@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "2ba17766dd9942665a927fa1ce7be6bcf6d4827b0b00748cc25814938f3e8f6b",
+      "content_sha256": "62e83bee730721f395a5ddf64150a90d6c1e8b23d0535084ccd9147b910bba42",
       "kind": "local_disk",
       "path": "dag/derivations/integration/source_reviews/2026-11-10-wdpbatch9-12-observable-corrections.md",
       "role": "document_reference"

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/Papers009to014.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/Papers009to014.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Papers009to014",
       "receipt_path": "dag/derivations/cw_migration/evidence/papers009to014_verification.json",
@@ -29,23 +29,23 @@
       ]
     },
     {
-      "bound_sha256": "d2945bf5a6e9ae80ad8eaf121a6a39be001256c39a4d53bc6be50d238cd36a59",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "3e36e492e20c3d7f2dfad60589989bf82dceec7d1b803d0d0139f7b2d6144711",
+      "crate": "workspace",
       "file": "code/rust/tests/cw_papers009.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:cw_papers009"
+      "target": "file:cw_papers009"
     },
     {
-      "content_sha256": "eab72f9ff46af6fdda9113cdd8b42346db44d25730861c3d19061a140b77a1c3",
+      "content_sha256": "cbdae1695e7e41b66dbd96088350f8ec70abf2452e0badebe887ee136ea5769c",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10525_papers009to014.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -69,7 +69,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "One extra copy of a report matches the next copy exactly when the underlying reports match. Duplicated copies of a split fibre still have no list decoder. Three copies of the flipped bit agree with each other and differ from the original bit. On four states, the parity stage agrees at 0 and 2 while the global bit differs, and the joint of the parity stage with the high bit recovers the global bit. Four meets a cutoff of three and misses a cutoff of five. Dropping a challenge hides 2, and keeping it shows 2. Voices 0 through 4 are listed and 5 is not. A logged block is recoverable and exposes payload 3. A dropped block is not recoverable. Missing write access, an unblocked writer, and an outsider are not suppression. Changing payload or the content bit leaves the class of the logged block fixed. These are finite checks in CognitiveWarfare.Papers009to014. The fixed-bit side bound stays at DER-209. Accountability instances stay at DER-349 and OWE-121.",
   "statement_sha256": "88ab9a31bd243dbe28152610c64ccc6b9d1620d7ad4eb8920684113a769d420a",

@@ -28,7 +28,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -36,21 +36,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "12b6d0d5b3340e7ef2a9ffe72f9cc6a18ba683315438f60b913a4ad6022edaa6",
+      "content_sha256": "02d6d09f1580fbf8cca5e841ca573b53b7cbd8c7e62cfb919f9d1c4ff7a8b70d",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/tfq_0320_raw_distinction_without_treating_two_marks.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ae6047d776c432ed6ef6817f6384dd3be83b1c0f698f7aaa9f50935fd0770e7d",
       "kind": "local_disk",
-      "path": "code/rust/po/core_types.rs",
+      "path": "code/rust/src/po/core_types.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -87,7 +86,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "A distinction step on a discrete carrier partition establishes apartness without requiring an external metric space.",
   "statement_sha256": "13fd222bdac58fb57cabb164d6f743c63b3ed37ac3263d26a08b5a17a2a5b81a",
@@ -104,12 +103,7 @@
     }
   ],
   "taxonomy_review": {
-    "comparison": {
-      "basis": "shared-lean-declarations",
-      "dag_id": "TFQ-0003",
-      "statement_sha256": "d6e68da8c53f98c6d3998864c8538a715fb5e848d48b501b495bc766aebc3f21"
-    },
-    "rationale": "The described operation distinguishes classes of a discrete carrier. The shared ZeroGap module checks dual certificates for linear repair, so the claim about the partition requires its own source correspondence.",
+    "rationale": "The described operation distinguishes classes of a discrete carrier. The cited ZeroGap module checks dual certificates for linear repair, so the claim about the partition requires its own source correspondence.",
     "reviewed_statement_sha256": "13fd222bdac58fb57cabb164d6f743c63b3ed37ac3263d26a08b5a17a2a5b81a",
     "slug": "apartness-on-a-carrier-partition",
     "status": "CURRENT",

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/Source/ObserverEditionFixtures.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/Source/ObserverEditionFixtures.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.ObserverEditionFixtures",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/observer_edition_fixtures_verification.json",
@@ -40,19 +40,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "6ec311078d6716f35c6fa9d46c7fe7556901304652d21c67bff5913e1aa381e4",
+      "content_sha256": "3ed8a8d509ac6e31bd13313e251b2aca654746b07f6cbb8669d198b3ea296670",
       "kind": "local_disk",
       "path": "code/rust/cognitive_warfare/bin/replay_bell_neg_mass_next20.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "d25262d3551fef0510e3ca2d1b130f73a420b714937a796a3098cbed868a3ca2",
+      "content_sha256": "2e533397c5e24617c3c743f83b7d91413b889e4d34be62197995da3441e4c42c",
       "kind": "local_disk",
       "path": "code/rust/cognitive_warfare/bin/replay_observer_context.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "10fe4e1f055168d97f258a4b9c5bd31cd4f86177cc85ce4c86c40534e23db606",
+      "content_sha256": "737974d0e6244eb646adb9f7b0f51e1b2d1ed36166ba2a2da12110c676cee641",
       "kind": "local_disk",
       "path": "code/rust/cognitive_warfare/bin/replay_papers_009_011.rs",
       "role": "rust_implementation"
@@ -130,7 +130,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "7c26428d32031f9ab2a6352744a95129cf0cc6b53d284890a00b165120519256",
+      "content_sha256": "90e9d89cedd4cccddbd5bc9ef27fbe178b9f68c11667afa7c966af97b4534ebb",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10569_observer_edition_fixtures.md",
       "role": "document_reference"
@@ -154,15 +154,15 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "content_sha256": "a40f2b3d066b843f62ba0f42eeb1da367557dce9daf78717a080f7032ea1c056",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -184,7 +184,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 8,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "CognitiveWarfare.Source.ObserverEditionFixtures checks the Bell receipt partition (18 choice-free rows and 2 choice-bearing rows), live/omitted mismatch additivity and a counterexample to live-only coverage, the four-finalist total of 53, the 11-case comparison tallies, a mixed total-100 reserve fibre, and the separation of restoration custody from rerun evidence. code/rust/src/cognitive_warfare/tests/observer_edition_fixtures.rs pins all 17 listed M18 files by byte length and SHA-256 and checks selected fields, case and ticket relations, recounted verdict/action metrics, the request-to-receipt digest, and the PR51 custody fields. The test does not execute the archived replays or inspect the 208 referenced Git objects. The Python-to-Rust replay ports for Bell next-20 and papers 009-011 remain at OWE-8033. The fibre criterion remains at DER-117.",
   "statement_sha256": "afe9f746fc4315f0e92312e07cbef42c4f45d8b7abcad22481be29b455c19e85",

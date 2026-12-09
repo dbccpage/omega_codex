@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): On exhaustive small grids: Shannon entropy is strictly Schur-concave (more than 100 strictly ordered pairs); entropy strictly increases along T-transform chains; Renyi H_0 >= H_1 >= ... >= H_4 >= H_inf with equality exactly on uniform-on-support; D(p||q) >= 2 TV^2 (Pinsker); D and I do not increase under stochastic maps (data processing); H(A,B) = H(A) + H(B|A) exactly; H(B|A) = 0 iff B is a function of A; total correlation = 0 iff the table factorises. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/entropy-laws-census; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "d7d835f935fa6b0611551414346bd5aaf31113641e11539a214c8fb43fe4fa70",

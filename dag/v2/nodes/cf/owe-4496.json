@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
@@ -44,14 +44,14 @@
       "label": "Higher categories and homotopical algebra",
       "review_slug": "identity-modification",
       "role": "primary",
-      "statement_sha256": "934b77c4e072e0092c05d47a1691643cf491ffc2559e37452db0057da638026d",
+      "statement_sha256": "ecd9ce17973a9d5bb4a5e88e520de1a4e5e7dded085d65604a7e92266d7c6c80",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "matching_source": "DER-24496",
     "rationale": "Inherited subject classification from discharged source DER-24496.",
-    "reviewed_statement_sha256": "934b77c4e072e0092c05d47a1691643cf491ffc2559e37452db0057da638026d",
+    "reviewed_statement_sha256": "ecd9ce17973a9d5bb4a5e88e520de1a4e5e7dded085d65604a7e92266d7c6c80",
     "slug": "identity-modification",
     "status": "CURRENT",
     "topic_review": "identical-claim-text"

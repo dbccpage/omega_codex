@@ -5,7 +5,7 @@
         "propext",
         "Quot.sound"
       ],
-      "file": "fm/lean/WitnessedDifference/LggrIBoolKeyMinimality.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/LggrIBoolKeyMinimality.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrIBoolKeyMinimality",
       "receipt_path": "dag/derivations/09_information/der_9120/evidence/lean.json",
@@ -34,19 +34,18 @@
       ]
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
-      "bound_sha256": "5c1e3fffb8ef8b62ef383cbf7fcfb062821b5ec662c4b6ed56f6ac83e9561ad2",
+      "bound_sha256": "299601e82a36b9f8eac4fb047eaa0ead8947f2bcc0cf10473a7557dd0dddae31",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lggr_bool_key.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_bool_key.json",
       "role": "rust_check",
       "target": "test:test_lggr_bool_key"
     },
@@ -65,19 +64,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "884afb7f2bd168948488d990fa57205c35d8af72a0127ff6959be41e41051cd4",
+      "content_sha256": "34803bb13ccdc46b28ce391cf112a20a9e76119f020ccd66f3377239e8dff64a",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9120_lggr_i_e16_bool_key.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d1228cd576349c89459e695d6ebd3026f07ec874b91cea4d6184c7fd17a9cdb2",
+      "content_sha256": "e6860e7954bcd46c8252de791d3f5125fcbd01a097b8a2a1cd700e5c77b589c5",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9120/evidence/source_custody.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e31ff6a437b97ef927eeb4fcf1b7eccfd031db70386139b3b4927b295da7583e",
+      "content_sha256": "1b7f0f471ee8e445fd403f6fef3955cc10c5cad36bb380c6b21e7e9aff87a498",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9120/evidence/claim_correction.json",
       "role": "document_reference"
@@ -109,7 +108,7 @@
     "N28",
     "N29"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "E16: no Boolean key exactly represents diagnostic equivalence on the eight supplied-verdict traces. All three source leaf statements and the published root are retained; one leaf proof term and the root are reused unchanged after LF normalization, and two leaf proofs are constructively adapted with originals replayed separately. Existing Omega no-Bool, no-Fin-3 and exact-Fin-4 results transfer across the source/target equivalence. Actual diagnostic quotient functions have checked inverse laws with Fin 4, unique on representatives and compatible with the Omega quotient. The published ledger says three-class diagnostic quotient; only the claim that three distinct classes suffice to rule out Bool is valid. The actual quotient has four classes, with fibers 3,3,1,1; this discrepancy is recorded without changing the publication. Nineteen active theorems: eight axiom-free, six using propext and five using propext plus Quot.sound. Rust enumerates all 72,353 two-, three- and four-valued trace keys. Actual Lean checks all 256 Boolean trace keys and 353 quotient readouts, with 33 corrupted tables rejected. The cost is the number of key values for exact diagnostic equality; no physical bit, evaluator adequacy or complete publication migration claim. LGGR deletion remains disabled.",
   "statement_sha256": "91fc5604ef9907024a1272a9477b0286bc84365d070024f2b76ae2bb2777786c",

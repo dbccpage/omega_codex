@@ -25,7 +25,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "e5c5fe9c5d0d82cf446b3cdb2d88bedd78c5b175f2afd22bb94202cda65ff522",
+      "content_sha256": "0abe1caf007619333275eea9746f3ec63b858bac5f2db5378dca12f1908dc8c3",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9142_rational_multiplicity_normalization.md",
       "role": "document_reference"
@@ -56,7 +56,7 @@
     "N28",
     "N29"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For a supplied finite list in the constructed rational field Q, summation commutes with division by a common denominator. Dividing each entry by the nonzero sum of the list gives total one. The two-unit fixture gives two halves; the integer-quotient counterexample gives total zero. Rust checks exact reduced fractions on finite nonnegative count lists and refuses zero or overflowing totals and invalid indices. The Lean result establishes the rational sum identity under its stated premise.",
   "statement_sha256": "8ae008795e03daac307db74905306eab80e9f3d61c763e62d36c82a669d79f73",

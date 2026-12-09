@@ -1,9 +1,9 @@
 {
   "artifacts": [
     {
-      "content_sha256": "418a016cd84bab6e2a6632f29e5408db1cf1d8bfd354d9faf14993d979aa4b17",
+      "content_sha256": "a9d710925e34e747bb77f2d404c48f24639e3e7dbfa98c7a4117dcf13f5d605e",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/NativeModelBridge.lean",
+      "path": "fm/lean/Derivations/GradeTwo/NativeModelBridge.lean",
       "role": "document_reference"
     }
   ],

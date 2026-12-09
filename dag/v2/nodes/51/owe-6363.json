@@ -1,25 +1,25 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7a0d3ea9499ef3b6704e75334a3e2666a39686bd3daf513cc4e043ea59a13e9a",
+      "content_sha256": "4c536ee89aad3fb0f050688f3e907284889511dde736543eee55e7d426bbdfb8",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_two_agent_6/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b9cab1aab567b242e43a37fe8bc6f665cbf561d1fc76fc435450a3de31477225",
+      "content_sha256": "76a5785c87ec2b88cad4a5ef704c5e21020e53cc80acc3d5a8bb88f09aa363bf",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_two_native_follow_up/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "aabf7ad0cf84bda0c7e138579da79b62a730ae7fc81ca57c0333cca4eda9ec36",
+      "content_sha256": "33dacdcb94e3cc2b1184812b538895f462a81e1ecfc1b6092c64e0611e210a51",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_two_nine_row_follow_up/README.md",
       "role": "document_reference"
@@ -42,7 +42,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Pre-fix: for n=9,10 both checkers skipped the completeness comparison without ground truth, so the constant empty enumeration passed. Legacy source: workflows/tasks/certified_challenges/c031_anomaly_free_u1_charges/tests/test_enumeration_completeness.py. Listed in the legacy claim map legacy_2026-11-10/PFP-47.map.json as PFP-47/u1-completeness-audit; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "0689da996e705da4b8b442575a8fcf2cab69491b2ae82a4a8167e812db780b63",

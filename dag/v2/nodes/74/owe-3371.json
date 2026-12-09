@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16454. Recovered claim (medium value): A pseudonatural transformation with comparison = true exists and is not strict (nonidentity_transformation_comparisons_are_not_strict) Read in fm/lean/Math/CategoryTheory/Regression.lean (sha256 eb10852868d3), lines 63-74. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c383929d37f85ec99c1864933af8a91d4467deadb3e182dc7faa7d46921b195d",
@@ -44,7 +44,7 @@
       "label": "Higher categories and homotopical algebra",
       "review_slug": "pseudonatural-comparison-nonstrictness",
       "role": "primary",
-      "statement_sha256": "eeb6b630e483776335b618aaed25435fde89f07ee2892cb33d300178fd5b3ef3",
+      "statement_sha256": "c383929d37f85ec99c1864933af8a91d4467deadb3e182dc7faa7d46921b195d",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Category theory; homological algebra",
       "review_slug": "pseudonatural-comparison-nonstrictness",
       "role": "secondary",
-      "statement_sha256": "eeb6b630e483776335b618aaed25435fde89f07ee2892cb33d300178fd5b3ef3",
+      "statement_sha256": "c383929d37f85ec99c1864933af8a91d4467deadb3e182dc7faa7d46921b195d",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "8ec0294533c2debfadcdadcc471e82c40c605a3eaee4e90612008387a74b5358"
     },
     "rationale": "The original obligation and its recorded result both concern pseudonatural comparison nonstrictness.",
-    "reviewed_statement_sha256": "eeb6b630e483776335b618aaed25435fde89f07ee2892cb33d300178fd5b3ef3",
+    "reviewed_statement_sha256": "c383929d37f85ec99c1864933af8a91d4467deadb3e182dc7faa7d46921b195d",
     "slug": "pseudonatural-comparison-nonstrictness",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

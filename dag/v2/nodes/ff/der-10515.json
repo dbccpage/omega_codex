@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/Paper002Institutions.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/Paper002Institutions.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Paper002Institutions",
       "receipt_path": "dag/derivations/cw_migration/evidence/paper002_institutions_verification.json",
@@ -24,23 +24,23 @@
       ]
     },
     {
-      "bound_sha256": "6a3e3b56f862081c392da6b6b09fac3e9c1fbbf7fc53164cd8acb8814c68b310",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a4386a5cee02e103ba558b815739527bdd55a8f4c1eeeb98e7fdc8cff58065c8",
+      "crate": "workspace",
       "file": "code/rust/tests/cw_paper002.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:cw_paper002"
+      "target": "file:cw_paper002"
     },
     {
-      "content_sha256": "609e4d834bb100d72106af42ef9e6509c25f07bc86d0076a2bf0757712bea947",
+      "content_sha256": "b352574c8b4d2f9795d0ef2ccfda78ec7d813fe7df6924c7a0fe6f904cfcbab6",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10513_paper002_institutions.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -62,7 +62,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Every Bool triple fails the three constraints of equality on the first pair, equality on the second pair, and inequality on the closing pair. The witnesses are (false, false, false), (false, false, true), and (false, true, true). An equality cycle a = b, b = c, and c different from a is empty. Membership in every supplied Nat list implies membership in the head list. Token 0 sits in both [[0, 1], [0, 2]] and token 1 does not. The lists [[0], [1]] share neither token. The shared token does not identify reason codes 1 and 2. The relations [(0, 0), (1, 1)] and [(0, 1), (1, 0)] hit both 0 and 1 on each axis. These are finite Bool and Nat checks, not a claim about institutional authority.",
   "statement_sha256": "ad8db8f70b2a691a7b9ca1956444cba8860dba4a7dbb01cbba0a54e138dc8168",

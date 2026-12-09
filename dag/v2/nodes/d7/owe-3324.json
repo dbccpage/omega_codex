@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "f59ab72fb94725357472140fab51058e94b06b335f7c201fc501df9d8b8a59a1",
+      "content_sha256": "763612a54b156f21fe059c1c45b44bbe21daed8cce5126d4c2fc43b17c0b8b19",
       "kind": "local_disk",
-      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/Initiality.lean",
+      "path": "fm/lean/AnomalonCosmos/U1/19L57G1/Initiality.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16426. Recovered claim (medium value): Six load-bearing separations (dedup, require, accept, budget, license, refusal certificate): each guard switched off alone fails its probe while kernelDesc passes. Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Initiality.lean (sha256 f59ab72fb947), lines 99-121. A check exists (lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Initiality.lean:dedup_load_bearing (and five siblings)) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a6f346f70701055bf4709e1c8127330ebd93d124906c72952c19c00d9bd9b10e",
