@@ -682,6 +682,7 @@ roots = [
   "TheLibraryOfBabel.DistinctionKernel",
   "TheLibraryOfBabel.RsabreakTower",
   "TheLibraryOfBabel.CosmosAssemblyGate",
+  "TheLibraryOfBabel.GenesisDiscoveries",
   "TheLibraryOfBabel.aleph_001",
 ]
 

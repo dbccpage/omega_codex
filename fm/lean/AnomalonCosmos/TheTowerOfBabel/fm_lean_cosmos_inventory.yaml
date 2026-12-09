@@ -4,7 +4,7 @@ meta:
   schema: anomalon_cosmos.tower_of_babel.fm_lean_inventory.v1
   authority_effect: None
   genesis_effect: None
-  git_revision: bfcbdaf8a7ebc0191a509ce93a4b52d999100c59
+  git_revision: e613c0e02e0333a8b9f694039c1ea9d3142d8fed
   pr1147_folded_revision: 4d97fc37b6445d2535254319599ac32308de00fc
   generated_date: '2026-12-09'
   policy:
@@ -46,7 +46,15 @@ meta:
       .html: 1
       .py: 1
       .yaml: 1
-untracked_new_modules: []
+untracked_new_modules:
+- path: AnomalonCosmos/TheLibraryOfBabel/GenesisDiscoveries.lean
+  size_bytes: 60905
+  lines: 1249
+  sha256: 9ad128d70320cbaf28f04c7c3d4b81430156f42197baecb9fff18fdef426d837
+  decl_count: 160
+  lake_modules:
+  - TheLibraryOfBabel.GenesisDiscoveries
+  status: registered_pending_commit
 glm_part2_distillation:
   target_module: fm/lean/AnomalonCosmos/TheLibraryOfBabel/DistinctionKernel.lean
   integrated_hub: fm/lean/AnomalonCosmos/TheLibraryOfBabel/aleph_001.lean
@@ -134,6 +142,33 @@ priced_observation_integration:
   - dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md
   - dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation_statement_digests.json
   - dag/derivations/03_finite_obstruction/der_340/evidence/anomalon/observation_cost_pilot.obl04_record.json
+genesis_experimental_discoveries_integration:
+  target_module: fm/lean/AnomalonCosmos/TheLibraryOfBabel/GenesisDiscoveries.lean
+  integrated_hub: fm/lean/AnomalonCosmos/TheLibraryOfBabel/aleph_001.lean (section GenesisDiscoveriesBridge + unified_cosmos_full_bundle)
+  planning_doc: fm/lean/AnomalonCosmos/TheTowerOfBabel/COSMOS_CONSTRUCTION_PLAN.md (section 5C)
+  preserved_sources:
+  - experiments/0_u0_u1_genesis_results/01_08_genesis_results_condensed.md
+  - experiments/0_u0_u1_genesis_results/reading_path/
+  source_status: Preserved intact in place because Lean v4.33.0 compiled cleanly without falling back to moving/condensing
+  integrated_components:
+  - 'Stage 01 & Ch. 00: 16-relation Bool census, singleton impossibility, scope coverage false-fiber collision, owe05_woland_run
+    nine-bit uplift refusal, 2x-scaled WIR lower bound + dual witness'
+  - 'Stage 02 (DER-08, DER-16419, TFQ-0385, RT-09): R2L fresh-target exhaustion, ruleAll erasure collision, RT-09 constant-class
+    re-collapse'
+  - 'Stage 03 & Ch. 01 (DER-07, TFQ-0514, RT-01): 1-glyph Fin 3 -> Fin 2 collision vs Fin 3, complete-word 0 fresh glyph separation,
+    word-boundary erasure collision, RT-01 zero-weight cost 0'
+  - 'Stage 04 (DER-11, TFQ-0519): keep-ID stance summary collision blocking withdrawal decoders and off-image NON_DESCENT
+    extension split'
+  - 'Stage 05 & Ch. 02 (BypassContact, PartnerOrbitCoverage): BypassTermsAll quiet soundness, live vs servo collision, 5-term
+    independence LookLive controls, idle/ambiguous flag controls, partnerStep orbit isolation'
+  - 'Stage 06 (DER-11, DER-370, decision_memory): 16-history census (13 verified, 4 write, 36 pairs) and execution/ack gate
+    controls'
+  - 'Stage 07 (07_mub-leaf b2312): 16-leaf table (23 CLASSIFIED), maskFiberConstant iff keeps b3, (0000, 0010) and (0010,
+    0011) collisions, cellContained control'
+  - 'Stage 08 (DER-9304): concrete swap01 involution and size gap with open obligations kept open'
+  - 'Ch. 03-06 (check_slices.py Tests 2-6): 3-axis gluing separation, C^0 anchor split, 3-team 1-bit tag, 64-case sign-loop
+    holonomy, priced negative-triangle repairs, quadratic Hamiltonian velocity split, unit tetrahedron dihedral 1/3 + Chebyshev
+    multiples, WDP external supply stop boundary'
 pr1147_review_and_fold:
   source_branch: origin/fix/cosmos-ladder-floor
   source_commit: 4d97fc37b6445d2535254319599ac32308de00fc
@@ -155,9 +190,9 @@ pr1147_review_and_fold:
 single_cosmos_dag:
   acyclic: true
   cycles: 0
-  total_fm_lakefile_modules: 640
-  non_math_registered_modules_count: 124
-  directed_internal_edges_count: 188
+  total_fm_lakefile_modules: 641
+  non_math_registered_modules_count: 125
+  directed_internal_edges_count: 192
   external_imports_in_anomalon_cosmos:
   - Init
   canonical_integrated_cosmos_spine:
@@ -237,6 +272,16 @@ single_cosmos_dag:
     - Init
     role: DER-340 / GEN-WDP-47 finite priced observation (fixedOpt, Bellman V / adaptiveOpt, sufficient_iff_hits, adaptiveOpt_le_fixedOpt,
       fourState 4 < 7, fano 3, submittedInfeasible inf) imported directly from canonical fm/lean/Math/InformationTheory/PricedObservation.lean
+  - stratum: S5F_GenesisDiscoveries
+    module: TheLibraryOfBabel.GenesisDiscoveries
+    namespace: AnomalonCosmos.TheLibraryOfBabel.GenesisDiscoveries
+    imports:
+    - TheAleph.aleph
+    - TheLibraryOfBabel.DistinctionKernel
+    - TheLibraryOfBabel.CosmosAssemblyGate
+    role: Experimental Genesis discoveries across Stages 01-08 and Reading Path Ch. 00-06 (Bool relation census, owe05 nine-bit
+      gate, R2L/TFQ-0385/RT-09, glyph growth, TFQ-0519 keep-ID/NON_DESCENT, BypassContact/PartnerOrbitCoverage, Woland 16-history
+      census, b2312 16-leaf b3 projection, DER-9304 concrete carrier, Ch. 03-06 finite controls)
   - stratum: S6_Bridges_And_DrillBounds
     module: TheLibraryOfBabel.aleph_001
     namespace: Aleph001
@@ -1225,6 +1270,7 @@ single_cosmos_dag:
     imported_by:
     - AnomalonCosmos/TheLibraryOfBabel/CosmosAssemblyGate.lean
     - AnomalonCosmos/TheLibraryOfBabel/DistinctionKernel.lean
+    - AnomalonCosmos/TheLibraryOfBabel/GenesisDiscoveries.lean
     - AnomalonCosmos/TheLibraryOfBabel/RsabreakTower.lean
     - AnomalonCosmos/TheLibraryOfBabel/aleph_001.lean
   - module: TheLibraryOfBabel.CosmosAssemblyGate
@@ -1237,6 +1283,7 @@ single_cosmos_dag:
     - AnomalonCosmos/TheLibraryOfBabel/DistinctionKernel.lean
     imports_external: []
     imported_by:
+    - AnomalonCosmos/TheLibraryOfBabel/GenesisDiscoveries.lean
     - AnomalonCosmos/TheLibraryOfBabel/aleph_001.lean
   - module: TheLibraryOfBabel.DistinctionKernel
     path: AnomalonCosmos/TheLibraryOfBabel/DistinctionKernel.lean
@@ -1254,7 +1301,20 @@ single_cosmos_dag:
     imports_external: []
     imported_by:
     - AnomalonCosmos/TheLibraryOfBabel/CosmosAssemblyGate.lean
+    - AnomalonCosmos/TheLibraryOfBabel/GenesisDiscoveries.lean
     - AnomalonCosmos/TheLibraryOfBabel/RsabreakTower.lean
+    - AnomalonCosmos/TheLibraryOfBabel/aleph_001.lean
+  - module: TheLibraryOfBabel.GenesisDiscoveries
+    path: AnomalonCosmos/TheLibraryOfBabel/GenesisDiscoveries.lean
+    libraries:
+    - AnomalonCosmos
+    in_root_lakefile: false
+    imports_internal:
+    - AnomalonCosmos/TheAleph/aleph.lean
+    - AnomalonCosmos/TheLibraryOfBabel/CosmosAssemblyGate.lean
+    - AnomalonCosmos/TheLibraryOfBabel/DistinctionKernel.lean
+    imports_external: []
+    imported_by:
     - AnomalonCosmos/TheLibraryOfBabel/aleph_001.lean
   - module: TheLibraryOfBabel.RsabreakTower
     path: AnomalonCosmos/TheLibraryOfBabel/RsabreakTower.lean
@@ -1277,6 +1337,7 @@ single_cosmos_dag:
     - AnomalonCosmos/TheAleph/aleph.lean
     - AnomalonCosmos/TheLibraryOfBabel/CosmosAssemblyGate.lean
     - AnomalonCosmos/TheLibraryOfBabel/DistinctionKernel.lean
+    - AnomalonCosmos/TheLibraryOfBabel/GenesisDiscoveries.lean
     - AnomalonCosmos/TheLibraryOfBabel/RsabreakTower.lean
     - AnomalonCosmos/WdpReasoning/WitnessedReasoning.lean
     - Math/InformationTheory/PricedObservation.lean
@@ -1625,7 +1686,7 @@ deduplication_plan:
     method: 'Imported TheAleph.aleph directly; removed duplicated §0-§17 learner/relativity copy; re-exported via PoolLedgerBounds
       and AlephBridges; folded PR #1147 CosmosLadder.'
     lines_before: 11729
-    lines_after: 9807
+    lines_after: 9987
     the_aleph_lines_reused: 5052
     files_moved: 0
     files_deleted: 0
@@ -4682,9 +4743,9 @@ non_math_file_catalog:
   is_forwarding_stub: false
 - path: AnomalonCosmos/TheLibraryOfBabel/aleph_001.lean
   top_dir: AnomalonCosmos
-  size_bytes: 468269
-  lines: 9807
-  sha256: 2a658e53716bc064fea96e416a3e3dc33e9fb57d5ae0c19404feab8924e2e5e2
+  size_bytes: 479458
+  lines: 9987
+  sha256: 4b82b791c78bfb872815ab104f24fac9d51c6b36edb1b7ed86d5c3f8c9680b09
   lake_modules:
   - TheLibraryOfBabel.aleph_001
   in_root_lakefile: false
@@ -4749,9 +4810,9 @@ non_math_file_catalog:
   is_forwarding_stub: false
 - path: AnomalonCosmos/TheTowerOfBabel/COSMOS_CONSTRUCTION_PLAN.md
   top_dir: AnomalonCosmos
-  size_bytes: 20492
+  size_bytes: 24564
   lines: null
-  sha256: e2a48dc3a1f33b87633f88c93cd5ef606a1d0ee19b80a2e2e89e69e5501f16a3
+  sha256: 9f4c83ab44662f3326bc058d8b1e2673754725e29206de5e39d32520052e60a1
   lake_modules: []
   in_root_lakefile: false
   pinned_ledgers: []
@@ -35021,9 +35082,9 @@ non_math_file_catalog:
   is_forwarding_stub: false
 - path: lakefile.toml
   top_dir: <root>
-  size_bytes: 21165
+  size_bytes: 21207
   lines: null
-  sha256: 0866489a0db9d4e42061b4916b51fc3f8eeb2c7c4a06eac76bf7b7c0b55ebcb4
+  sha256: c4315e5cc6f955da6f990e99aa724a98e92c2135b01dafddf95ae10e7deff7c6
   lake_modules: []
   in_root_lakefile: false
   pinned_ledgers: []
