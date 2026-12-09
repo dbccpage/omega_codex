@@ -12,6 +12,11 @@ after committing, then request a source-pinned packet. The
 Paper intake and vector backfill are separate and remain paused. Hosted
 store inventories below retain their historical context.
 
+For read-only, token-budgeted passages from the local paper library
+(`omega_library`, pgvector), use the CLI or MCP server described in
+[pg_library/LIBRARY_READER.md](pg_library/LIBRARY_READER.md). It reads the
+stored vectors only; it never embeds documents or writes to the database.
+
 ---
 
 ## 1. Quick Reference: The 4-Tier Retrieval Ladder
