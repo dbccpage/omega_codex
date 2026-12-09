@@ -9,6 +9,7 @@ pub mod fock;
 pub mod foliated_fracton_lineon;
 pub mod gin;
 pub mod hubbard;
+pub mod qc_target_class;
 pub mod normal_forms;
 pub mod witness;
 

@@ -41,7 +41,8 @@ pub mod multiqubit_braid;
 pub mod noise_mc;
 pub mod pauli_noise;
 pub mod packet_wall;
-pub mod repair_capacity;
+pub mod qc_limits_schedule;
+pub use repair_limit as repair_capacity;
 pub mod repair_limit;
 pub mod sparse_kitaev;
 pub mod tetron;
@@ -94,14 +95,12 @@ pub use packet_wall::{
     DiagnosticPacket, PacketMetrics, PacketRefusal, PacketWallReceipt, PacketWallTerminal,
     RepairAction, ToyRepairPacket, AUTHORITY_FENCE as PACKET_WALL_AUTHORITY_FENCE,
 };
-pub use repair_capacity::{
-    assert_repair_capacity_invariant, min_weight_nontrivial, repair_capacity_from_distance,
-};
 pub use repair_limit::{
-    apply_d0, apply_d1, audit_repair_capacity, coset_decode_demo, face_syndrome, gf2_add,
-    hamming_weight, homology_distance, in_image_d0, is_closed, lggr_demo_on, lggr_demo_torus,
-    repair_capacity_bound, repair_capacity_t, solve_d0, syndrome_is_zero, CosetDecodeDemo,
-    HomologyDistanceReport, LggrDemoReport, RepairCapacityReceipt,
+    apply_d0, apply_d1, assert_repair_capacity_invariant, audit_repair_capacity, coset_decode_demo,
+    face_syndrome, gf2_add, hamming_weight, homology_distance, in_image_d0, is_closed,
+    lggr_demo_on, lggr_demo_torus, min_weight_nontrivial, repair_capacity_bound,
+    repair_capacity_from_distance, repair_capacity_t, solve_d0, syndrome_is_zero,
+    CosetDecodeDemo, HomologyDistanceReport, LggrDemoReport, RepairCapacityReceipt,
     AUTHORITY_FENCE as REPAIR_LIMIT_AUTHORITY_FENCE,
 };
 

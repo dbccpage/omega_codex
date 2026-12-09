@@ -1,7 +1,7 @@
 import { pinnedSourceLocation } from "./apps/codex_search/atlas/pinned_source_location.mjs";
 
 export const config = {
-  matcher: ["/dag/:path*", "/lean4/:path*", "/lean-toolchain"],
+  matcher: ["/dag/:path*", "/lean4/:path*", "/fm/:path*", "/code/:path*", "/lean-toolchain"],
 };
 
 const GITHUB_BLOB_PREFIX = "/dbccpage/omega_codex/blob/";

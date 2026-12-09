@@ -815,3 +815,15 @@ roots = ["WitnessedDifference.Core"]
 name = "OmegaEngineMoscowOperads"
 srcDir = "."
 roots = ["OmegaEngine.Moscow.Operads"]
+[[lean_lib]]
+name = "MajoranaQuantum"
+srcDir = "Sciences/Physics/Quantum"
+roots = [
+  "Majorana.Core",
+  "Majorana.GinAndKitaev",
+  "Majorana.ReadoutControls",
+  "Majorana.ReadoutObstructions",
+  "Majorana.TorusDistance",
+  "Majorana.ExactWitnesses",
+  "Majorana.QcLimitsSchedules",
+]

@@ -28,6 +28,48 @@ const MAX_EXHAUSTIVE_EDGES: usize = 16;
 pub const AUTHORITY_FENCE: &str =
     "AuthorityEffect None; finite homology distance bounds unique correction capacity; LGGR on declared torus only; not a no-go for quantum computing.";
 
+/// Diagnostic repair capacity \(t = \lfloor(d-1)/2\rfloor\) for positive distance \(d\).
+///
+/// Refuses \(d = 0\) (undeclared distance is not a certificate).
+pub fn repair_capacity_from_distance(d: u32) -> Result<u32, String> {
+    if d == 0 {
+        return Err(
+            "repair_capacity: homology/code distance d must be positive (undeclared d refuses)"
+                .into(),
+        );
+    }
+    Ok(d.saturating_sub(1) / 2)
+}
+
+/// Invariant gate: \(t = \lfloor(d-1)/2\rfloor\) and \(t < d/2\) (equivalently \(2t < d\)).
+pub fn assert_repair_capacity_invariant(d: u32) -> Result<u32, String> {
+    let t = repair_capacity_from_distance(d)?;
+    let expected = (d - 1) / 2;
+    if t != expected {
+        return Err(format!(
+            "repair_capacity: t={} != floor((d-1)/2)={} for d={}",
+            t, expected, d
+        ));
+    }
+    if 2 * t >= d {
+        return Err(format!(
+            "repair_capacity: invariant broken: t={} is not < d/2 for d={}",
+            t, d
+        ));
+    }
+    Ok(t)
+}
+
+/// Optional CODE_DEMO: min Hamming weight among a declared list of nontrivial
+/// closed residuals (proxy for distance lower bound — **not** a threshold proof).
+pub fn min_weight_nontrivial(cycles: &[Vec<u8>]) -> Option<u32> {
+    cycles
+        .iter()
+        .filter(|c| c.iter().any(|&b| b % 2 == 1))
+        .map(|c| c.iter().map(|&b| (b % 2) as u32).sum::<u32>())
+        .min()
+}
+
 // ---------------------------------------------------------------------------
 // Hamming weight
 // ---------------------------------------------------------------------------
@@ -704,6 +746,38 @@ mod tests {
         assert!(apply_d1(&tri.d1, &[1])
             .unwrap_err()
             .contains("vector len 1 != d1.cols"));
+    }
+
+    #[test]
+    fn t_is_floor_half_minus_one_and_twice_t_below_d() {
+        for d in 1u32..=20 {
+            let t = assert_repair_capacity_invariant(d).unwrap();
+            assert_eq!(t, (d - 1) / 2);
+            assert!(2 * t < d, "t={t} must satisfy 2t < d={d}");
+        }
+    }
+
+    #[test]
+    fn d_zero_refuses() {
+        let err = repair_capacity_from_distance(0).unwrap_err();
+        assert!(err.contains("positive"), "{err}");
+        let err = assert_repair_capacity_invariant(0).unwrap_err();
+        assert!(err.contains("positive"), "{err}");
+    }
+
+    #[test]
+    fn min_weight_ignores_evens_empty_and_the_first_odd_vector() {
+        assert_eq!(min_weight_nontrivial(&[]), None);
+        assert_eq!(min_weight_nontrivial(&[vec![0, 2, 4], vec![0, 0, 0]]), None);
+        assert_eq!(
+            min_weight_nontrivial(&[vec![1, 1, 1], vec![0, 2, 4], vec![3]]),
+            Some(1),
+            "odd weight of [3] is 1 and is smaller than the leading weight-3 vector"
+        );
+        assert_eq!(
+            min_weight_nontrivial(&[vec![1, 1, 1, 1], vec![5, 0, 7]]),
+            Some(2)
+        );
     }
 }
 

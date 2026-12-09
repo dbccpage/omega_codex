@@ -99,12 +99,24 @@ def build_reader_site(repo: Path, revision: str, out: Path, *, site_root: bool =
         raise FileExistsError(f"Edition already exists: {target}")
     target.parent.mkdir(parents=True, exist_ok=True)
 
-    atlas_entries = _git(repo, "ls-tree", "-z", f"{commit}:atlas").decode().split("\0")
-    atlas_files = []
-    for entry in atlas_entries:
+    atlas_files: list[str] = []
+    atlas_source_subpath = Path("atlas")
+    try:
+        doc_entries = _git(repo, "ls-tree", "-z", f"{commit}:atlas/documentation").decode().split("\0")
+    except subprocess.CalledProcessError:
+        doc_entries = []
+    for entry in doc_entries:
         mode, _, name = entry.partition("\t")
         if mode.startswith("100"):
-            atlas_files.append(f"atlas/{name}")
+            atlas_files.append(f"atlas/documentation/{name}")
+    if atlas_files:
+        atlas_source_subpath = Path("atlas") / "documentation"
+    else:
+        atlas_entries = _git(repo, "ls-tree", "-z", f"{commit}:atlas").decode().split("\0")
+        for entry in atlas_entries:
+            mode, _, name = entry.partition("\t")
+            if mode.startswith("100"):
+                atlas_files.append(f"atlas/{name}")
     pilot_manifest = next(
         (candidate for candidate in PILOT_MANIFEST_CANDIDATES if _git(repo, "ls-tree", commit, "--", candidate)),
         None,
@@ -152,7 +164,7 @@ def build_reader_site(repo: Path, revision: str, out: Path, *, site_root: bool =
         model["reading_guides"] = _load_reading_guides(repo, commit, model["nodes"])
         model["source_base_href"] = f"https://github.com/dbccpage/omega_codex/blob/{commit}/"
         model["pilot_pages"] = [pilot_reader_links(commit, claim) for claim in pilot.pages]
-        shutil.move(snapshot / "atlas", publish / "atlas")
+        shutil.move(snapshot / atlas_source_subpath, publish / "atlas")
         (publish / "edition.json").write_text(
             json.dumps({"commit": commit, "source_base": model["source_base_href"]}, indent=2) + "\n",
             encoding="utf-8",

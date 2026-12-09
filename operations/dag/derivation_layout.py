@@ -23,6 +23,7 @@ FILE_STEM = re.compile(SNAKE)
 CLAIM_FILE = re.compile(rf"(?:der|owe|img|tfq)_[0-9]+_{SNAKE}")
 RESERVED = re.compile(r"(?:con|prn|aux|nul|com[1-9]|lpt[1-9])(?:\..*)?", re.IGNORECASE)
 SPECIAL_FILES = frozenset({"README.md", "CLAIM_LEDGER.md", ".gitattributes", ".gitkeep"})
+LEGACY_COMPANION_STAGES = frozenset({"02_genesis_original_open"})
 PYTHON_PACKAGE_FILES = frozenset({"__init__.py", "__main__.py"})
 TYPES = {
     ".csv": "table", ".ebnf": "grammar", ".json": "record", ".jsonl": "record", ".lean": "source",
@@ -100,7 +101,7 @@ def _problems(paths: set[str], baseline: set[str], registry: dict[str, Any]) -> 
             continue
         stage = STAGE.fullmatch(folder)
         if role == "stage":
-            if not stage or by_number[stage["number"]] > 1:
+            if not stage or (by_number[stage["number"]] > 1 and folder not in LEGACY_COMPANION_STAGES):
                 errors.append(f"{folder}: new stages require an unused two-digit number and a topic")
         elif role == "obligation":
             if not OBLIGATION.fullmatch(folder):

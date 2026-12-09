@@ -13,7 +13,7 @@ from urllib.parse import quote
 
 _COMMIT = re.compile(r"[0-9a-f]{40}")
 _EXACT = frozenset({"lean-toolchain"})
-_PREFIXES = ("dag/", "lean4/")
+_PREFIXES = ("dag/", "lean4/", "fm/", "code/")
 
 
 def pinned_github_blob_url(commit: str, repo_path: str) -> str | None:

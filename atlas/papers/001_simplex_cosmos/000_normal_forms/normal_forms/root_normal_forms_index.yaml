@@ -1,0 +1,2198 @@
+schema_version: omega.codex.root_normal_forms_index.v1
+authority_effect: None
+certified_implies_authorized: false
+source_dir: normal_forms
+generated_from: normal_forms/index.yaml
+summary:
+  total_unique_contracts: 121
+  index_active: 32
+  index_draft: 89
+  index_deprecated: 1
+  true_normal_forms_count: 11
+  contract_status_counts:
+    active: 31
+    deprecated: 1
+    draft: 89
+  family_counts:
+    authority: 1
+    bridge: 1
+    change: 7
+    coda: 2
+    compilation: 1
+    derivation: 12
+    epistemic: 15
+    evidence: 8
+    experimental: 9
+    motion: 3
+    physics: 27
+    query: 1
+    recursion: 1
+    relativistic: 2
+    representation: 5
+    runtime: 3
+    security: 1
+    shape: 17
+    topology: 2
+    transport: 3
+  supporting_file_count: 32
+contracts:
+- id: nf.ai.ascnf
+  name: Agent-State Cohomology Normal Form
+  short_name: ASCNF
+  domain: ai
+  family: experimental
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: true
+  yaml_path: normal_forms/nf.ai.ascnf.yaml
+  md_path: normal_forms/nf.ai.ascnf.md
+  svg_path: normal_forms/nf.ai.ascnf.svg
+  proof_obligation_count: 1
+  sha256: b6fe00287af80ca80ab706ff4c0d12df9d501a8f0646041e148d85435ecc6778
+- id: nf.bridge.wir_relvar
+  name: WIR to Relvar Bridge Contract
+  short_name: WIR-Relvar Bridge
+  domain: bridge
+  family: bridge
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.bridge.wir_relvar.yaml
+  md_path: normal_forms/nf.bridge.wir_relvar.md
+  svg_path: normal_forms/nf.bridge.wir_relvar.svg
+  proof_obligation_count: 1
+  sha256: ec7d913216a6378b0ba3aa5d1e65c1928287a8df33617194df451862bd7bd6f3
+- id: nf.change.bqnf
+  name: Boundary-Quotient Normal Form
+  short_name: BQNF
+  domain: change
+  family: change
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.change.bqnf.yaml
+  md_path: normal_forms/nf.change.bqnf.md
+  svg_path: normal_forms/nf.change.bqnf.svg
+  proof_obligation_count: 2
+  sha256: f47e759812bcca29e7cc2aada782f8d0e76bf8774726fc744f5301cf176a8451
+- id: nf.change.bqnf_fermion_sign
+  name: Boundary-Quotient Normal Form Instance for the Fermion Sign Problem
+  short_name: BQNF-FSIGN
+  domain: change
+  family: change
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: proposed
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.change.bqnf_fermion_sign.yaml
+  md_path: normal_forms/nf.change.bqnf_fermion_sign.md
+  svg_path: normal_forms/nf.change.bqnf_fermion_sign.svg
+  proof_obligation_count: 0
+  sha256: c4ac3be33d64516faeb6d013e7f6445eb1e5c9b821df91ce4c26ba562d5b5b58
+- id: nf.change.bqnf_fsp
+  name: Boundary-quotient repair (FSP)
+  short_name: BQNF
+  domain: change
+  family: change
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.change.bqnf_fsp.yaml
+  md_path: normal_forms/nf.change.bqnf_fsp.md
+  svg_path: normal_forms/nf.change.bqnf_fsp.svg
+  proof_obligation_count: 2
+  sha256: ff5e7cf0402530fa84872b5dbff7307ba54178808026c5a0245bcdaa3c3190f5
+- id: nf.change.rational_quotient
+  name: Rational cochain quotient section
+  short_name: RATIONAL_QUOTIENT
+  domain: change
+  family: change
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: proposed
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.change.rational_quotient.yaml
+  md_path: normal_forms/nf.change.rational_quotient.md
+  svg_path: normal_forms/nf.change.rational_quotient.svg
+  proof_obligation_count: 0
+  sha256: d6d86273e2156bd4db38e1f3b6a7e0e8125bf7df71c17096106228f5fe668191
+- id: nf.change.sign_switching
+  name: Binary graph sign switching section
+  short_name: SIGN_SWITCHING
+  domain: change
+  family: change
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: proposed
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.change.sign_switching.yaml
+  md_path: normal_forms/nf.change.sign_switching.md
+  svg_path: normal_forms/nf.change.sign_switching.svg
+  proof_obligation_count: 0
+  sha256: 669306a959b8c0351e24998f515093fb53a715be7b011ee461e6c76961de969a
+- id: nf.classical.0nf
+  name: Raw / Unnormalized Form
+  short_name: 0NF
+  domain: classical
+  family: shape
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.classical.0nf.yaml
+  md_path: normal_forms/nf.classical.0nf.md
+  svg_path: normal_forms/nf.classical.0nf.svg
+  proof_obligation_count: 0
+  sha256: 102a6c8f157d59a0e93bf7e585954c29f401778a9fba313d2d0c164bb7f2ba0e
+- id: nf.classical.1nf
+  name: Atomic Domain First Normal Form
+  short_name: 1NF
+  domain: classical
+  family: shape
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: established
+  verification_status: absent
+  qualifies_as_true_normal_form: true
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.classical.1nf.yaml
+  md_path: normal_forms/nf.classical.1nf.md
+  svg_path: normal_forms/nf.classical.1nf.svg
+  proof_obligation_count: 1
+  sha256: 69eb5a893fac9cc95b4a775e4977df6a3cba3e7083052187102ac040c2a1a170
+- id: nf.classical.2nf
+  name: Full Functional Dependency Second Normal Form
+  short_name: 2NF
+  domain: classical
+  family: shape
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: established
+  verification_status: absent
+  qualifies_as_true_normal_form: true
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.classical.2nf.yaml
+  md_path: normal_forms/nf.classical.2nf.md
+  svg_path: normal_forms/nf.classical.2nf.svg
+  proof_obligation_count: 1
+  sha256: 14645ca2ef5a5fc70befd0736c15ffffa5ecf25c467545bde2097665dc8a8c93
+- id: nf.classical.3nf
+  name: Third Normal Form
+  short_name: 3NF
+  domain: classical
+  family: shape
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: established
+  verification_status: executable
+  qualifies_as_true_normal_form: true
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.classical.3nf.yaml
+  md_path: normal_forms/nf.classical.3nf.md
+  svg_path: normal_forms/nf.classical.3nf.svg
+  proof_obligation_count: 1
+  sha256: ac77c49bb812ab75af1a64b3a1bba7ef9af41055ac2ccd2c0212a188040be866
+- id: nf.classical.4nf
+  name: Multivalued Dependency Fourth Normal Form
+  short_name: 4NF
+  domain: classical
+  family: shape
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: established
+  verification_status: absent
+  qualifies_as_true_normal_form: true
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.classical.4nf.yaml
+  md_path: normal_forms/nf.classical.4nf.md
+  svg_path: normal_forms/nf.classical.4nf.svg
+  proof_obligation_count: 1
+  sha256: 6a8c48bbc0fc838860a6c4e0f5414a29650f6adbcb0e57dd4f3221bf60ce5496
+- id: nf.classical.5nf
+  name: Project-Join Normal Form / Fifth Normal Form
+  short_name: 5NF
+  domain: classical
+  family: shape
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: established
+  verification_status: absent
+  qualifies_as_true_normal_form: true
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.classical.5nf.yaml
+  md_path: normal_forms/nf.classical.5nf.md
+  svg_path: normal_forms/nf.classical.5nf.svg
+  proof_obligation_count: 1
+  sha256: 4228db4a7081412018f5d1048afa6e5973d31643d0a8ba732d4c842a10c3764f
+- id: nf.classical.6nf
+  name: Sixth Normal Form
+  short_name: 6NF
+  domain: classical
+  family: shape
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: established
+  verification_status: executable
+  qualifies_as_true_normal_form: true
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.classical.6nf.yaml
+  md_path: normal_forms/nf.classical.6nf.md
+  svg_path: normal_forms/nf.classical.6nf.svg
+  proof_obligation_count: 1
+  sha256: b2b99b3891e0cd9363fddc4a7e7e23c9403f3f88478a1e6cf5cd856160ee62d8
+- id: nf.classical.bcnf
+  name: Boyce-Codd Normal Form
+  short_name: BCNF
+  domain: classical
+  family: shape
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: established
+  verification_status: absent
+  qualifies_as_true_normal_form: true
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.classical.bcnf.yaml
+  md_path: normal_forms/nf.classical.bcnf.md
+  svg_path: normal_forms/nf.classical.bcnf.svg
+  proof_obligation_count: 1
+  sha256: 21af08d54b5ffbfe8cc133d3b5c77cc449a1a5fbb0bdf11297b9f258459d9912
+- id: nf.classical.dknf
+  name: Domain-Key Normal Form
+  short_name: DKNF
+  domain: classical
+  family: shape
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: established
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.classical.dknf.yaml
+  md_path: normal_forms/nf.classical.dknf.md
+  svg_path: normal_forms/nf.classical.dknf.svg
+  proof_obligation_count: 1
+  sha256: d64ff4d2511da923a7803046d0b178d0884ad8eb249c8c24988536ad2d53b55e
+- id: nf.classical.eknf
+  name: Elementary Key Normal Form
+  short_name: EKNF
+  domain: classical
+  family: shape
+  index_buckets:
+  - active
+  contract_status: draft
+  theory_status: established
+  verification_status: absent
+  qualifies_as_true_normal_form: true
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.classical.eknf.yaml
+  md_path: normal_forms/nf.classical.eknf.md
+  svg_path: normal_forms/nf.classical.eknf.svg
+  proof_obligation_count: 1
+  sha256: 36500f1d58decebb533532a94ed87abafdc756830b7e128b1cb3fac4e6dad808
+- id: nf.classical.etnf
+  name: Essential Tuple Normal Form
+  short_name: ETNF
+  domain: classical
+  family: shape
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: established
+  verification_status: absent
+  qualifies_as_true_normal_form: true
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.classical.etnf.yaml
+  md_path: normal_forms/nf.classical.etnf.md
+  svg_path: normal_forms/nf.classical.etnf.svg
+  proof_obligation_count: 1
+  sha256: 4f781fac968f2da49961ac589470adddf68b3b5bbc64aa78b789fbb58ea06609
+- id: nf.classical.nf2
+  name: Non-First Normal Form Nested Relation Form
+  short_name: NF2
+  domain: classical
+  family: shape
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.classical.nf2.yaml
+  md_path: normal_forms/nf.classical.nf2.md
+  svg_path: normal_forms/nf.classical.nf2.svg
+  proof_obligation_count: 1
+  sha256: 841ed95a49d2038f0f1c2d0420e4545b6a9a2a57c37acbbd91fa2862a124ba4b
+- id: nf.classical.rfnf
+  name: Redundancy-Free Normal Form / Key-Component Normal Form
+  short_name: RFNF
+  domain: classical
+  family: shape
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: established
+  verification_status: absent
+  qualifies_as_true_normal_form: true
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.classical.rfnf.yaml
+  md_path: normal_forms/nf.classical.rfnf.md
+  svg_path: normal_forms/nf.classical.rfnf.svg
+  proof_obligation_count: 0
+  sha256: b3e7f32fb04777255ef627bfdd9145695d60e17bd22e2be3bd9b183401c73fcb
+- id: nf.classical.sknf
+  name: Superkey Normal Form / Fifth Normal Form Restricted
+  short_name: SKNF
+  domain: classical
+  family: shape
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: established
+  verification_status: absent
+  qualifies_as_true_normal_form: true
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.classical.sknf.yaml
+  md_path: normal_forms/nf.classical.sknf.md
+  svg_path: normal_forms/nf.classical.sknf.svg
+  proof_obligation_count: 0
+  sha256: 95ee4abe526c840f52f2b0885af3f126c6c447285b46bc32e9c4aa7bd3fecf46
+- id: nf.cochain.dhnf
+  name: Discrete Hodge Normal Form
+  short_name: DHNF
+  domain: cochain
+  family: shape
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: true
+  yaml_path: normal_forms/nf.cochain.dhnf.yaml
+  md_path: normal_forms/nf.cochain.dhnf.md
+  svg_path: normal_forms/nf.cochain.dhnf.svg
+  proof_obligation_count: 0
+  sha256: f7f8b00de93a2b48423fdfa82729ce39df9b3097dec7bd9993d8ade1cc039e93
+- id: nf.coda.eqnf
+  name: Epistemic Quotient Normal Form
+  short_name: EQNF
+  domain: coda
+  family: epistemic
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.coda.eqnf.yaml
+  md_path: normal_forms/nf.coda.eqnf.md
+  svg_path: normal_forms/nf.coda.eqnf.svg
+  proof_obligation_count: 1
+  sha256: 11c595f44694d4fad182638f632132e261247d6e8c30adf1bc723f7de964175e
+- id: nf.coda.gbqnf
+  name: Generalized Boundary-Quotient Normal Form
+  short_name: GBQNF
+  domain: coda
+  family: change
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.coda.gbqnf.yaml
+  md_path: normal_forms/nf.coda.gbqnf.md
+  svg_path: normal_forms/nf.coda.gbqnf.svg
+  proof_obligation_count: 2
+  sha256: 5e7ce89c5733dff420b8e5e0cd228c3343a063f92e00877de07277ca8ee9d725
+- id: nf.coda.mur_transport
+  name: CODA-MUR Representation Transport Contract
+  short_name: coda_mur
+  domain: coda
+  family: coda
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.coda.mur_transport.yaml
+  md_path: normal_forms/nf.coda.mur_transport.md
+  svg_path: normal_forms/nf.coda.mur_transport.svg
+  proof_obligation_count: 0
+  sha256: e1b7b5480cb0a328445fb75cdbf02d6eaff603f027b9e8d269778264d351e805
+- id: nf.coda.tsnf
+  name: Topological Simplex Normal Form
+  short_name: TSNF
+  domain: coda
+  family: topology
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: true
+  yaml_path: normal_forms/nf.coda.tsnf.yaml
+  md_path: normal_forms/nf.coda.tsnf.md
+  svg_path: normal_forms/nf.coda.tsnf.svg
+  proof_obligation_count: 2
+  sha256: 258198b224be21d9f13a4b5b1639161553441f11119ab474aeab0b795beccfa6
+- id: nf.cohomology.acnf
+  name: Autopoietic Cohomology Normal Form
+  short_name: ACNF
+  domain: cohomology
+  family: experimental
+  index_buckets:
+  - draft
+  - deprecated
+  contract_status: deprecated
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: true
+  yaml_path: normal_forms/nf.cohomology.acnf.yaml
+  md_path: normal_forms/nf.cohomology.acnf.md
+  svg_path: normal_forms/nf.cohomology.acnf.svg
+  proof_obligation_count: 0
+  sha256: b747a835e0c9a00253e2a393850e1d58806d270f7a62de8d996f73090e929859
+- id: nf.compilation.cpnf
+  name: Compilation Normal Form
+  short_name: CpNF
+  domain: compilation
+  family: compilation
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: null
+  verification_status: null
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.compilation.cpnf.yaml
+  md_path: normal_forms/nf.compilation.cpnf.md
+  svg_path: normal_forms/nf.compilation.cpnf.svg
+  proof_obligation_count: 0
+  sha256: 855766a79bebdae9539121276b051cddb70caf720101c440bf001afb97af38ff
+- id: nf.ddc.context_boundary
+  name: Context Boundary Normal Form
+  short_name: CBNF
+  domain: ddc
+  family: topology
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: established
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.ddc.context_boundary.yaml
+  md_path: normal_forms/nf.ddc.context_boundary.md
+  svg_path: normal_forms/nf.ddc.context_boundary.svg
+  proof_obligation_count: 0
+  sha256: 333356e2531ee43530a28fab9aaa92db346df5813ff5aa765437c7c45f50707d
+- id: nf.ddc.dual_witness
+  name: Dual Witness Normal Form
+  short_name: DWNF
+  domain: ddc
+  family: evidence
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: established
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.ddc.dual_witness.yaml
+  md_path: normal_forms/nf.ddc.dual_witness.md
+  svg_path: normal_forms/nf.ddc.dual_witness.svg
+  proof_obligation_count: 0
+  sha256: d2c9f0bea03c9ed0fe125e2d1fe83d073ba5f2e9190e9572084c3b1ef8a4eb44
+- id: nf.ddc.hodge_canonical
+  name: Hodge Canonical Normal Form
+  short_name: HCNF
+  domain: ddc
+  family: shape
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: established
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.ddc.hodge_canonical.yaml
+  md_path: normal_forms/nf.ddc.hodge_canonical.md
+  svg_path: normal_forms/nf.ddc.hodge_canonical.svg
+  proof_obligation_count: 0
+  sha256: 1184c51b61f7ae46a34917b6f30a873a836b4e5f5012f23ffcf6db0d21ad1e42
+- id: nf.ddc.lift_ledger
+  name: Lift Ledger Normal Form
+  short_name: LNLF
+  domain: ddc
+  family: transport
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: established
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.ddc.lift_ledger.yaml
+  md_path: normal_forms/nf.ddc.lift_ledger.md
+  svg_path: normal_forms/nf.ddc.lift_ledger.svg
+  proof_obligation_count: 0
+  sha256: 127b32a1baf762a4dd919d4c4c3a7476a3b4eee3e1079b7430b13e47f40f6aa1
+- id: nf.ddc.loss_ledger
+  name: Loss Ledger Normal Form
+  short_name: LLNF
+  domain: ddc
+  family: transport
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: established
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.ddc.loss_ledger.yaml
+  md_path: normal_forms/nf.ddc.loss_ledger.md
+  svg_path: normal_forms/nf.ddc.loss_ledger.svg
+  proof_obligation_count: 0
+  sha256: 6cb4649cf83e27617f9e8323d3395253c3667d8e5e549be13d5bce1e2781514f
+- id: nf.ddc.refusal_receipt
+  name: Refusal Receipt Normal Form
+  short_name: RRNF
+  domain: ddc
+  family: evidence
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: established
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.ddc.refusal_receipt.yaml
+  md_path: normal_forms/nf.ddc.refusal_receipt.md
+  svg_path: normal_forms/nf.ddc.refusal_receipt.svg
+  proof_obligation_count: 0
+  sha256: 57acf869dc7268067a59ca001572cfa4d5a3e25f5a19b24853786de733a0ae37
+- id: nf.ddc.terminal_partition
+  name: Terminal Partition Normal Form
+  short_name: TPNF
+  domain: ddc
+  family: authority
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: established
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.ddc.terminal_partition.yaml
+  md_path: normal_forms/nf.ddc.terminal_partition.md
+  svg_path: normal_forms/nf.ddc.terminal_partition.svg
+  proof_obligation_count: 0
+  sha256: 305aa79f8a22c6640891b07d33d37b3834e6fd7ec8f39842ff18be4bd4c2b487
+- id: nf.ddc.trace_merkle
+  name: Trace Merkle Normal Form
+  short_name: TMNF
+  domain: ddc
+  family: runtime
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: established
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.ddc.trace_merkle.yaml
+  md_path: normal_forms/nf.ddc.trace_merkle.md
+  svg_path: normal_forms/nf.ddc.trace_merkle.svg
+  proof_obligation_count: 0
+  sha256: 73d7be301c7c62cc69c78f5ffa13c3f183496656dd4a136de2ad0a03ba024e34
+- id: nf.derivation.aonf
+  name: Active Obstruction Normal Form
+  short_name: AONF
+  domain: derivation
+  family: derivation
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.derivation.aonf.yaml
+  md_path: normal_forms/nf.derivation.aonf.md
+  svg_path: normal_forms/nf.derivation.aonf.svg
+  proof_obligation_count: 5
+  sha256: 8377bd3c904f665b018531d029c166e7b222a1a37c68dd0c840638d6a2cb96be
+- id: nf.derivation.apnf
+  name: Constructive Apartness Normal Form
+  short_name: APNF
+  domain: derivation
+  family: derivation
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.derivation.apnf.yaml
+  md_path: normal_forms/nf.derivation.apnf.md
+  svg_path: normal_forms/nf.derivation.apnf.svg
+  proof_obligation_count: 2
+  sha256: fb00664ee3db10faeaf93e0220deab6c3a7e83d7b591b85f7478ddb88e65cbc2
+- id: nf.derivation.ignf
+  name: Isomorphism Gauge Normal Form
+  short_name: IGNF
+  domain: derivation
+  family: derivation
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.derivation.ignf.yaml
+  md_path: normal_forms/nf.derivation.ignf.md
+  svg_path: normal_forms/nf.derivation.ignf.svg
+  proof_obligation_count: 0
+  sha256: 5e44a88b14711ac4785f12c4e110ae7f88057221cc46f5385c5ebc9b35b90d9e
+- id: nf.derivation.irnf
+  name: Integer Ray Normal Form
+  short_name: IRNF
+  domain: derivation
+  family: derivation
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.derivation.irnf.yaml
+  md_path: normal_forms/nf.derivation.irnf.md
+  svg_path: normal_forms/nf.derivation.irnf.svg
+  proof_obligation_count: 0
+  sha256: dbd3671e7b50a6a421306bbfc8aa2c81cb83dacf04e1a2e98fe2daa8e5ddfd95
+- id: nf.derivation.lsnf
+  name: Lawful Skeletal Filtration Normal Form
+  short_name: LSNF
+  domain: derivation
+  family: derivation
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.derivation.lsnf.yaml
+  md_path: normal_forms/nf.derivation.lsnf.md
+  svg_path: normal_forms/nf.derivation.lsnf.svg
+  proof_obligation_count: 0
+  sha256: 9f2bd5e6bb8ee91247626b1c7bb638fded7a184c6291b4b0b3e505843bb553b6
+- id: nf.derivation.obnf
+  name: Obstruction Relativization Normal Form
+  short_name: OBNF
+  domain: derivation
+  family: derivation
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.derivation.obnf.yaml
+  md_path: normal_forms/nf.derivation.obnf.md
+  svg_path: normal_forms/nf.derivation.obnf.svg
+  proof_obligation_count: 2
+  sha256: 1b45675af3eeecf88ba638754507bdcf178c2352e7f97ef540160b3ce5c3108e
+- id: nf.derivation.pdnf
+  name: Primitive Difference Normal Form
+  short_name: PDNF
+  domain: derivation
+  family: derivation
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.derivation.pdnf.yaml
+  md_path: normal_forms/nf.derivation.pdnf.md
+  svg_path: normal_forms/nf.derivation.pdnf.svg
+  proof_obligation_count: 6
+  sha256: 8970da903b8504d18b06c7b6dc87dcd0833efb68530ab1ae834c5f2c168abb9e
+- id: nf.derivation.rpnf
+  name: Replay Provenance Normal Form
+  short_name: RPNF
+  domain: derivation
+  family: derivation
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.derivation.rpnf.yaml
+  md_path: normal_forms/nf.derivation.rpnf.md
+  svg_path: normal_forms/nf.derivation.rpnf.svg
+  proof_obligation_count: 3
+  sha256: 9963dca8a01c7a92c5a22035a1412fc20f650461a7dad4d1c2101e7732e1c99b
+- id: nf.derivation.scnf
+  name: Separation Cost Normal Form
+  short_name: SCNF
+  domain: derivation
+  family: derivation
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.derivation.scnf.yaml
+  md_path: normal_forms/nf.derivation.scnf.md
+  svg_path: normal_forms/nf.derivation.scnf.svg
+  proof_obligation_count: 4
+  sha256: d2a36fa81795e637df65a215407b1ce6f0bbd6b93ba3419dae830e24ab542480
+- id: nf.derivation.sernf
+  name: Split Extension-Retraction Normal Form
+  short_name: SERNF
+  domain: derivation
+  family: derivation
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.derivation.sernf.yaml
+  md_path: normal_forms/nf.derivation.sernf.md
+  svg_path: normal_forms/nf.derivation.sernf.svg
+  proof_obligation_count: 1
+  sha256: ee0b2cd28efd382d27ef107e3e7b2da00bedb15cced7687adff2f075699aa4c0
+- id: nf.epistemic.authority
+  name: Authority Normal Form
+  short_name: ANF
+  domain: epistemic
+  family: epistemic
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.epistemic.authority.yaml
+  md_path: normal_forms/nf.epistemic.authority.md
+  svg_path: normal_forms/nf.epistemic.authority.svg
+  proof_obligation_count: 0
+  sha256: 4ea072bef51960a2ebe5c7eb67e3f17a5b2cc41ab05e6c2b1a4540a54d5c20a9
+- id: nf.epistemic.cnf
+  name: Context Normal Form
+  short_name: CNF
+  domain: epistemic
+  family: epistemic
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.epistemic.cnf.yaml
+  md_path: normal_forms/nf.epistemic.cnf.md
+  svg_path: normal_forms/nf.epistemic.cnf.svg
+  proof_obligation_count: 0
+  sha256: 87a95f64587c2802695130e60310c411a4d55faa264263addba74ed389a7f250
+- id: nf.epistemic.efnf
+  name: Endogenous Fidelity Normal Form
+  short_name: EFNF
+  domain: epistemic
+  family: epistemic
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.epistemic.efnf.yaml
+  md_path: normal_forms/nf.epistemic.efnf.md
+  svg_path: normal_forms/nf.epistemic.efnf.svg
+  proof_obligation_count: 0
+  sha256: e8a9f8cb61efbcb0b7694c6da6bcb869ab2aa788843c9864f28623847462ee52
+- id: nf.epistemic.enf
+  name: Epistemic Normal Form
+  short_name: ENF
+  domain: epistemic
+  family: epistemic
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.epistemic.enf.yaml
+  md_path: normal_forms/nf.epistemic.enf.md
+  svg_path: normal_forms/nf.epistemic.enf.svg
+  proof_obligation_count: 0
+  sha256: 3e185e23c6ca23d9ac10a2ceb4231bb5e89c45727b36ec34f4d23484e22b48e0
+- id: nf.epistemic.freshness
+  name: Freshness Normal Form
+  short_name: FNF
+  domain: epistemic
+  family: epistemic
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.epistemic.freshness.yaml
+  md_path: normal_forms/nf.epistemic.freshness.md
+  svg_path: normal_forms/nf.epistemic.freshness.svg
+  proof_obligation_count: 0
+  sha256: bb6e4d6b29f3850cef40ebaff7827c63255cef3dfa3cad821814747c02e5e0fa
+- id: nf.epistemic.location
+  name: Location Normal Form
+  short_name: LNF
+  domain: epistemic
+  family: epistemic
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.epistemic.location.yaml
+  md_path: normal_forms/nf.epistemic.location.md
+  svg_path: normal_forms/nf.epistemic.location.svg
+  proof_obligation_count: 0
+  sha256: 7eb8b149ced418096f07c63da110f4310df1142f714f7bb80ec661b4a8afefd8
+- id: nf.epistemic.nar_nf
+  name: Non-Authoritative Realization Normal Form
+  short_name: NAR-NF
+  domain: epistemic
+  family: epistemic
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.epistemic.nar_nf.yaml
+  md_path: normal_forms/nf.epistemic.nar_nf.md
+  svg_path: normal_forms/nf.epistemic.nar_nf.svg
+  proof_obligation_count: 1
+  sha256: 791b83b265df928cea444c1b9d5583065e1cd63a30855ae0be8cee8d50bc2d80
+- id: nf.epistemic.observer
+  name: Observer Normal Form
+  short_name: ObsNF
+  domain: epistemic
+  family: epistemic
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.epistemic.observer.yaml
+  md_path: normal_forms/nf.epistemic.observer.md
+  svg_path: normal_forms/nf.epistemic.observer.svg
+  proof_obligation_count: 0
+  sha256: 9c01f6b3c9a7a93908f3110f22048c88f529ecc07126df4ab5f8bc8bde2c6800
+- id: nf.epistemic.odnf
+  name: Observer Distinguishability Normal Form
+  short_name: ODNF
+  domain: epistemic
+  family: epistemic
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.epistemic.odnf.yaml
+  md_path: normal_forms/nf.epistemic.odnf.md
+  svg_path: normal_forms/nf.epistemic.odnf.svg
+  proof_obligation_count: 0
+  sha256: a5a763f3d072f9e5d78c54ef208d3d729da45ced548f3a09548f8628caeef8c1
+- id: nf.epistemic.onf
+  name: Orchestration Normal Form
+  short_name: ONF
+  domain: epistemic
+  family: epistemic
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.epistemic.onf.yaml
+  md_path: normal_forms/nf.epistemic.onf.md
+  svg_path: normal_forms/nf.epistemic.onf.svg
+  proof_obligation_count: 0
+  sha256: 7f6328b155096dc211b71e26056903f524e63f77981bd84e4894fcc3b68be366
+- id: nf.epistemic.pvnf
+  name: Provenance Normal Form
+  short_name: PvNF
+  domain: epistemic
+  family: epistemic
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.epistemic.pvnf.yaml
+  md_path: normal_forms/nf.epistemic.pvnf.md
+  svg_path: normal_forms/nf.epistemic.pvnf.svg
+  proof_obligation_count: 0
+  sha256: abd5d9fe5e0dd82c71449f5bd71c2671ea9639ded9f99f509faffce3fb758432
+- id: nf.epistemic.replica
+  name: Replica Normal Form
+  short_name: RNF
+  domain: epistemic
+  family: epistemic
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.epistemic.replica.yaml
+  md_path: normal_forms/nf.epistemic.replica.md
+  svg_path: normal_forms/nf.epistemic.replica.svg
+  proof_obligation_count: 0
+  sha256: b52d3cad7e068b58b76535d1a77086e7c02b6e7ee2db7d11c44c09b125125653
+- id: nf.epistemic.snnf
+  name: Stripe Normal Form
+  short_name: SnNF
+  domain: epistemic
+  family: epistemic
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.epistemic.snnf.yaml
+  md_path: normal_forms/nf.epistemic.snnf.md
+  svg_path: normal_forms/nf.epistemic.snnf.svg
+  proof_obligation_count: 0
+  sha256: 31534431105d2b526bf925a3836fa7759d7dd6e28d0d761e0ee6db4d9ec6d8fa
+- id: nf.epistemic.state
+  name: State Normal Form
+  short_name: StNF
+  domain: epistemic
+  family: epistemic
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.epistemic.state.yaml
+  md_path: normal_forms/nf.epistemic.state.md
+  svg_path: normal_forms/nf.epistemic.state.svg
+  proof_obligation_count: 0
+  sha256: 61f7252e2c9d4e66b2eeedabc47b68911c7287c33473be4ecb7bb6b46f1bc87f
+- id: nf.evidence.cdc
+  name: CDC Evidence Form
+  short_name: CDCEF
+  domain: evidence
+  family: evidence
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.evidence.cdc.yaml
+  md_path: normal_forms/nf.evidence.cdc.md
+  svg_path: normal_forms/nf.evidence.cdc.svg
+  proof_obligation_count: 0
+  sha256: 908a93af16ff63b8027c52b6e169fc6b358939371f758768ed6c915a5c6b2bb7
+- id: nf.evidence.certificate
+  name: Certificate Form
+  short_name: CertF
+  domain: evidence
+  family: evidence
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.evidence.certificate.yaml
+  md_path: normal_forms/nf.evidence.certificate.md
+  svg_path: normal_forms/nf.evidence.certificate.svg
+  proof_obligation_count: 0
+  sha256: 55e6405a213b82f538585a60e1b36e092129d0e5b8abf0b1c691e477784c67a0
+- id: nf.evidence.ddanf
+  name: Deterministic Data-Flow Architecture Normal Form
+  short_name: DDANF
+  domain: evidence
+  family: evidence
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: true
+  yaml_path: normal_forms/nf.evidence.ddanf.yaml
+  md_path: normal_forms/nf.evidence.ddanf.md
+  svg_path: normal_forms/nf.evidence.ddanf.svg
+  proof_obligation_count: 0
+  sha256: ec7dd2e1213c77920eda0efb94c4bc8eb76ef24204fa423c0e0297bdfa47a3f2
+- id: nf.evidence.loss_ledger
+  name: Loss Ledger Form
+  short_name: LLF
+  domain: evidence
+  family: evidence
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.evidence.loss_ledger.yaml
+  md_path: normal_forms/nf.evidence.loss_ledger.md
+  svg_path: normal_forms/nf.evidence.loss_ledger.svg
+  proof_obligation_count: 0
+  sha256: a3796c11cf4fa725c9aa17e9dbd29e819245581c28f3d3a133898af343c31153
+- id: nf.evidence.provenance
+  name: Provenance Form
+  short_name: ProvF
+  domain: evidence
+  family: evidence
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.evidence.provenance.yaml
+  md_path: normal_forms/nf.evidence.provenance.md
+  svg_path: normal_forms/nf.evidence.provenance.svg
+  proof_obligation_count: 0
+  sha256: 706b4101b36b0eda11e6a7b9f186549297c05d8a88b4a8dc2154bd8d7ab7b9a2
+- id: nf.experimental.7nf
+  name: Observer-Separable Fact Normal Form
+  short_name: 7NF
+  domain: experimental
+  family: experimental
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: experimental
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.experimental.7nf.yaml
+  md_path: normal_forms/nf.experimental.7nf.md
+  svg_path: normal_forms/nf.experimental.7nf.svg
+  proof_obligation_count: 1
+  sha256: ad5e043c67e4e008ca71bb4a2e61fb82073421477d59d754bddd3e9f862b9902
+- id: nf.experimental.bell_contextuality
+  name: Bell Contextuality Observer Contract
+  short_name: BellCNF
+  domain: experimental
+  family: experimental
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: experimental
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.experimental.bell_contextuality.yaml
+  md_path: normal_forms/nf.experimental.bell_contextuality.md
+  svg_path: normal_forms/nf.experimental.bell_contextuality.svg
+  proof_obligation_count: 0
+  sha256: 8b6b92cc6eee4e46b5bc8f063fccc3b695207127b7365a3a4ead7f9317372223
+- id: nf.experimental.gauge
+  name: Gauge Experimental Extension
+  short_name: XGauge
+  domain: experimental
+  family: experimental
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: experimental
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.experimental.gauge.yaml
+  md_path: normal_forms/nf.experimental.gauge.md
+  svg_path: normal_forms/nf.experimental.gauge.svg
+  proof_obligation_count: 0
+  sha256: 384b2d30f0581e0a19396cdd643b23b0fa555d74aedc023b11bd4543f727b381
+- id: nf.experimental.gauge_fsp
+  name: Experimental gauge predicates (FSP)
+  short_name: GAUGE
+  domain: experimental
+  family: experimental
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: experimental
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.experimental.gauge_fsp.yaml
+  md_path: normal_forms/nf.experimental.gauge_fsp.md
+  svg_path: normal_forms/nf.experimental.gauge_fsp.svg
+  proof_obligation_count: 1
+  sha256: d28370b87f9d2e17b83d92894df75b0baa33aa2169881a7b4af1364bc7966b4d
+- id: nf.experimental.qm_classical
+  name: Quantum-Classical Experiment Normal Form
+  short_name: QCNF
+  domain: experimental
+  family: experimental
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: experimental
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.experimental.qm_classical.yaml
+  md_path: normal_forms/nf.experimental.qm_classical.md
+  svg_path: normal_forms/nf.experimental.qm_classical.svg
+  proof_obligation_count: 0
+  sha256: 80926d4424b55fe03e002c367d4b9f270164ecc41471865134bc32f77feacea1
+- id: nf.experimental.quantum_observer_ontology
+  name: Quantum Observer-Ontology Contract
+  short_name: QONF
+  domain: experimental
+  family: experimental
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: experimental
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.experimental.quantum_observer_ontology.yaml
+  md_path: normal_forms/nf.experimental.quantum_observer_ontology.md
+  svg_path: normal_forms/nf.experimental.quantum_observer_ontology.svg
+  proof_obligation_count: 0
+  sha256: 79186336fcb01161e4598c5503978846dc77b6b90aaa8b1fa458957e4e018e45
+- id: nf.fsp.bssnf
+  name: Binary Sign-Switching Normal Form
+  short_name: BSS-NF
+  domain: fsp
+  family: representation
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: true
+  yaml_path: normal_forms/nf.fsp.bssnf.yaml
+  md_path: normal_forms/nf.fsp.bssnf.md
+  svg_path: normal_forms/nf.fsp.bssnf.svg
+  proof_obligation_count: 1
+  sha256: c58d8d4c63f5cd584f14e8250cf9c8b8df896b1b9e3b7a0fcd35dc03249a4ebb
+- id: nf.fsp.micnf
+  name: Meron Involutive Cancellation Normal Form
+  short_name: MIC-NF
+  domain: fsp
+  family: representation
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: true
+  yaml_path: normal_forms/nf.fsp.micnf.yaml
+  md_path: normal_forms/nf.fsp.micnf.md
+  svg_path: normal_forms/nf.fsp.micnf.svg
+  proof_obligation_count: 1
+  sha256: 802d583eefe3c46327b60fee38241299223233bdc3c8a0c678ba53677df29cdf
+- id: nf.logic.qanf
+  name: Quantifier Alternation Normal Form
+  short_name: QANF
+  domain: logic
+  family: experimental
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: true
+  yaml_path: normal_forms/nf.logic.qanf.yaml
+  md_path: normal_forms/nf.logic.qanf.md
+  svg_path: normal_forms/nf.logic.qanf.svg
+  proof_obligation_count: 0
+  sha256: 06b0b63ec73f10c17c05434c35066ee1ec422e75c53d34f6cd28e6a411cce9b0
+- id: nf.motion.flow_control
+  name: Flow Control Normal Form
+  short_name: FCNF
+  domain: motion
+  family: motion
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.motion.flow_control.yaml
+  md_path: normal_forms/nf.motion.flow_control.md
+  svg_path: normal_forms/nf.motion.flow_control.svg
+  proof_obligation_count: 0
+  sha256: abbf4fcbe2aabe5acc0cedf03430444b37e6fbcf441a1f7500145c6d9c213737
+- id: nf.motion.horizon_emission
+  name: Horizon Emission Normal Form
+  short_name: HENF
+  domain: motion
+  family: motion
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.motion.horizon_emission.yaml
+  md_path: normal_forms/nf.motion.horizon_emission.md
+  svg_path: normal_forms/nf.motion.horizon_emission.svg
+  proof_obligation_count: 1
+  sha256: ce5f39952ff46c218f44634df745a769fe79d2df0678f3290e1d7ed3c1a44b0a
+- id: nf.motion.locality_lrb
+  name: Lieb-Robinson Locality Normal Form
+  short_name: LRBNF
+  domain: motion
+  family: motion
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.motion.locality_lrb.yaml
+  md_path: normal_forms/nf.motion.locality_lrb.md
+  svg_path: normal_forms/nf.motion.locality_lrb.svg
+  proof_obligation_count: 1
+  sha256: 1215fdb0347f013c01ccd7069e69f255ac989a4d3b8b2016203d0ad889e6c7ea
+- id: nf.mssn.bqnf
+  name: MSS-N Boundary-Quotient Normal Form
+  short_name: MSSN-BQNF
+  domain: mssn
+  family: change
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.mssn.bqnf.yaml
+  md_path: normal_forms/nf.mssn.bqnf.md
+  svg_path: normal_forms/nf.mssn.bqnf.svg
+  proof_obligation_count: 3
+  sha256: a3554aac51ac5dbe621b63f754561a6dfe519b671e153309d72156f4e7748f1e
+- id: nf.mssn.mssnf
+  name: Minimal Symbol System Normal Form
+  short_name: MSSNF
+  domain: mssn
+  family: shape
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.mssn.mssnf.yaml
+  md_path: normal_forms/nf.mssn.mssnf.md
+  svg_path: normal_forms/nf.mssn.mssnf.svg
+  proof_obligation_count: 4
+  sha256: f1bd5c69a9cf1cc38d0fea48f4483d4ef2808a3519786e31d324f6125df78ba2
+- id: nf.ontology.ainf
+  name: Adjoint-Invariant Normal Form
+  short_name: AINF
+  domain: ontology
+  family: derivation
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: true
+  yaml_path: normal_forms/nf.ontology.ainf.yaml
+  md_path: normal_forms/nf.ontology.ainf.md
+  svg_path: normal_forms/nf.ontology.ainf.svg
+  proof_obligation_count: 0
+  sha256: 509eb0784d69838c273b98cba8dcd4baefa25c66136e97a80a1ac2b9cc8da6fa
+- id: nf.operational.schema-totality
+  name: Declared SQL Key Projection and Candidate Totality Profile
+  short_name: SQL-TOTAL
+  domain: operational
+  family: evidence
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: null
+  verification_status: null
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.operational.schema-totality.yaml
+  md_path: normal_forms/nf.operational.schema-totality.md
+  svg_path: normal_forms/nf.operational.schema-totality.svg
+  proof_obligation_count: 1
+  sha256: 8caf072425236915d783fb22979b09c0bbe300041cbc6d6b76d634085f019819
+- id: nf.pfp.pfnf
+  name: Proposal Fidelity Normal Form
+  short_name: PFNF
+  domain: pfp
+  family: coda
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.pfp.pfnf.yaml
+  md_path: normal_forms/nf.pfp.pfnf.md
+  svg_path: normal_forms/nf.pfp.pfnf.svg
+  proof_obligation_count: 1
+  sha256: ccae38f7aaae7585002e9590763abc159dae67e694096f74252c148eb647b9cc
+- id: nf.physics.bianchi_regge
+  name: Regge-Bianchi Normal Form (arXiv:1904.01966 Recovery)
+  short_name: RBNF
+  domain: physics
+  family: physics
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: admitted
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.bianchi_regge.yaml
+  md_path: normal_forms/nf.physics.bianchi_regge.md
+  svg_path: normal_forms/nf.physics.bianchi_regge.svg
+  proof_obligation_count: 0
+  sha256: 798e9e89602b2fe775b66513da0dfab47cb57d587dc036c85296580992eb1a25
+- id: nf.physics.bqnf_fsign
+  name: Fermion Sign Problem Boundary-Quotient Normal Form
+  short_name: BQNF-FSIGN
+  domain: physics
+  family: representation
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: experimental
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: true
+  yaml_path: normal_forms/nf.physics.bqnf_fsign.yaml
+  md_path: normal_forms/nf.physics.bqnf_fsign.md
+  svg_path: normal_forms/nf.physics.bqnf_fsign.svg
+  proof_obligation_count: 0
+  sha256: d41ecc96978fb4c92fa9a3e831bd6819e7bb748ba6256839f16723701f9eb126
+- id: nf.physics.bqnf_regge
+  name: Boundary-Quotient Normal Form for Regge Geometrodynamics
+  short_name: BQNF-REGGE
+  domain: physics
+  family: physics
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: admitted
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.bqnf_regge.yaml
+  md_path: normal_forms/nf.physics.bqnf_regge.md
+  svg_path: normal_forms/nf.physics.bqnf_regge.svg
+  proof_obligation_count: 0
+  sha256: 00d85868cdb8d8a4582091b4ad6dbdd9fb171cae5a7665734f6acca47e4f2ad0
+- id: nf.physics.cdt_fermion_sign
+  name: 4D CDT Fermionic Grassmann Path Integrals & BQNF Sign Normal Form
+  short_name: CDT-FSIGN-NF
+  domain: physics
+  family: physics
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: admitted
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.cdt_fermion_sign.yaml
+  md_path: normal_forms/nf.physics.cdt_fermion_sign.md
+  svg_path: normal_forms/nf.physics.cdt_fermion_sign.svg
+  proof_obligation_count: 0
+  sha256: ab3de2c4fcd05027e07a7f8046c5530541eb3dccfbc70e1ce06ae4a9525467ed
+- id: nf.physics.cdt_fermion_sign_fsp
+  name: Finite determinant signs and cancellation (FSP)
+  short_name: CDT-FSIGN-NF
+  domain: physics
+  family: physics
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: proposed
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.cdt_fermion_sign_fsp.yaml
+  md_path: normal_forms/nf.physics.cdt_fermion_sign_fsp.md
+  svg_path: normal_forms/nf.physics.cdt_fermion_sign_fsp.svg
+  proof_obligation_count: 0
+  sha256: 144142430569d6c8fd84556f4afd9169581024366c07c2190bb8302aa3735e64
+- id: nf.physics.cdt_kd_doubling
+  name: 4D CDT Kähler-Dirac Fermion Doubling Resolution & Topological Spin Normal Form
+  short_name: CDT-KD-DOUBLING-NF
+  domain: physics
+  family: physics
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: admitted
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.cdt_kd_doubling.yaml
+  md_path: normal_forms/nf.physics.cdt_kd_doubling.md
+  svg_path: normal_forms/nf.physics.cdt_kd_doubling.svg
+  proof_obligation_count: 0
+  sha256: babce6ef9af8a2445c291e5a63dc6f76552af02e865facfbc60840694043305c
+- id: nf.physics.cdt_kd_doubling_fsp
+  name: Kähler–Dirac projection and doubling (FSP)
+  short_name: CDT-KD-DOUBLING-NF
+  domain: physics
+  family: physics
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: proposed
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.cdt_kd_doubling_fsp.yaml
+  md_path: normal_forms/nf.physics.cdt_kd_doubling_fsp.md
+  svg_path: normal_forms/nf.physics.cdt_kd_doubling_fsp.svg
+  proof_obligation_count: 0
+  sha256: b1712782be741776448a105e41f5dc12a1a863435968d276e092964e80dd920c
+- id: nf.physics.cdt_matter_coupling
+  name: CDT Dynamical Matter Field & Lattice Gauge Coupling Normal Form
+  short_name: CDT-MATTER-NF
+  domain: physics
+  family: physics
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: admitted
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.cdt_matter_coupling.yaml
+  md_path: normal_forms/nf.physics.cdt_matter_coupling.md
+  svg_path: normal_forms/nf.physics.cdt_matter_coupling.svg
+  proof_obligation_count: 0
+  sha256: bb74a17ea9c24a9f4b1c9efd5061b018820f94e0a61b319afeb8edaa2dc6ddd5
+- id: nf.physics.cdt_overlap_fermions
+  name: 4D CDT Ginsparg-Wilson & Overlap Dirac Operator Normal Form
+  short_name: CDT-OVERLAP-NF
+  domain: physics
+  family: physics
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: admitted
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.cdt_overlap_fermions.yaml
+  md_path: normal_forms/nf.physics.cdt_overlap_fermions.md
+  svg_path: normal_forms/nf.physics.cdt_overlap_fermions.svg
+  proof_obligation_count: 0
+  sha256: f9e1efde0bf199bb650bb008e43d11424dfcbe49238c0b91263dac0e92cdb0b6
+- id: nf.physics.cdt_overlap_fermions_fsp
+  name: Overlap fermions and chiral residuals (FSP)
+  short_name: CDT-OVERLAP-NF
+  domain: physics
+  family: physics
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: proposed
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.cdt_overlap_fermions_fsp.yaml
+  md_path: normal_forms/nf.physics.cdt_overlap_fermions_fsp.md
+  svg_path: normal_forms/nf.physics.cdt_overlap_fermions_fsp.svg
+  proof_obligation_count: 0
+  sha256: f77830e02a275c4669a0fdbe38926fa111378b081387979e6fd0ec868c5fdc70
+- id: nf.physics.cdt_spectral_dimension
+  name: CDT Spectral Dimension & Dynamical Dimensional Reduction Normal Form
+  short_name: CDT-SPEC-NF
+  domain: physics
+  family: physics
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: admitted
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.cdt_spectral_dimension.yaml
+  md_path: normal_forms/nf.physics.cdt_spectral_dimension.md
+  svg_path: normal_forms/nf.physics.cdt_spectral_dimension.svg
+  proof_obligation_count: 0
+  sha256: a0249197e30609693837d4b0f7fabc65fdcafd1b31661d9115dc4fcb186d2cb8
+- id: nf.physics.cdt_susy_witten
+  name: 4D CDT Supersymmetric Topological Witten Index, Nicolai Map & Super-WDW Normal Form
+  short_name: CDT-SUSY-WITTEN-NF
+  domain: physics
+  family: physics
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: admitted
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.cdt_susy_witten.yaml
+  md_path: normal_forms/nf.physics.cdt_susy_witten.md
+  svg_path: normal_forms/nf.physics.cdt_susy_witten.svg
+  proof_obligation_count: 0
+  sha256: 8cc568671bd4cb3816d9eaf1126feb74871693ff3550d638d290f84b2bc109a4
+- id: nf.physics.cdt_susy_witten_fsp
+  name: Witten index and the Nicolai map (FSP)
+  short_name: CDT-SUSY-WITTEN-NF
+  domain: physics
+  family: physics
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: proposed
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.cdt_susy_witten_fsp.yaml
+  md_path: normal_forms/nf.physics.cdt_susy_witten_fsp.md
+  svg_path: normal_forms/nf.physics.cdt_susy_witten_fsp.svg
+  proof_obligation_count: 0
+  sha256: b1e9f9b29217e05d21dc08a50b4e1bef764cf11695b0f97fc1638332a03e4005
+- id: nf.physics.cdt_topological_charge
+  name: 4D CDT Topological Charge Fluctuations & Instanton Susceptibility Normal Form
+  short_name: CDT-TOPO-CHARGE-NF
+  domain: physics
+  family: physics
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: admitted
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.cdt_topological_charge.yaml
+  md_path: normal_forms/nf.physics.cdt_topological_charge.md
+  svg_path: normal_forms/nf.physics.cdt_topological_charge.svg
+  proof_obligation_count: 0
+  sha256: 873dcddc162610b9b1ccd5fe08a96ac55b90dbfe202b62b41bf1d739e5db9c91
+- id: nf.physics.cdt_topological_charge_fsp
+  name: Topological charge and constraint residuals (FSP)
+  short_name: CDT-TOPO-CHARGE-NF
+  domain: physics
+  family: physics
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: proposed
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.cdt_topological_charge_fsp.yaml
+  md_path: normal_forms/nf.physics.cdt_topological_charge_fsp.md
+  svg_path: normal_forms/nf.physics.cdt_topological_charge_fsp.svg
+  proof_obligation_count: 0
+  sha256: eff13a4f41b2d6a8cc05e547107a13f73702235cfd2661fb7698052d04ae837a
+- id: nf.physics.cdt_wick_mc
+  name: Wick-Rotated Lorentzian CDT Monte Carlo Statistical Weight Sampler Contract
+  short_name: CDT-WMC-NF
+  domain: physics
+  family: physics
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: experimental
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.cdt_wick_mc.yaml
+  md_path: normal_forms/nf.physics.cdt_wick_mc.md
+  svg_path: normal_forms/nf.physics.cdt_wick_mc.svg
+  proof_obligation_count: 0
+  sha256: 140450e8a824bbd7efe99ddc8174f14143bba0c122744a81c2d003786877f862
+- id: nf.physics.cdt_zolotarev_overlap
+  name: 4D CDT Rational Zolotarev & Deflated Overlap Dirac Operator Contract
+  short_name: CDT-ZOLOTAREV-NF
+  domain: physics
+  family: physics
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.cdt_zolotarev_overlap.yaml
+  md_path: normal_forms/nf.physics.cdt_zolotarev_overlap.md
+  svg_path: normal_forms/nf.physics.cdt_zolotarev_overlap.svg
+  proof_obligation_count: 0
+  sha256: 84927bda1000fc71c8ee8ca5217ceb76d0de60cab573588560b81a137cc8f9e3
+- id: nf.physics.cdt_zolotarev_overlap_fsp
+  name: Zolotarev overlap diagnostics (FSP)
+  short_name: CDT-ZOLOTAREV-NF
+  domain: physics
+  family: physics
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: proposed
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.cdt_zolotarev_overlap_fsp.yaml
+  md_path: normal_forms/nf.physics.cdt_zolotarev_overlap_fsp.md
+  svg_path: normal_forms/nf.physics.cdt_zolotarev_overlap_fsp.svg
+  proof_obligation_count: 0
+  sha256: b4346e8750dda6c7f7ecb1905e13f0cb70672c16c23fee30dd6e4363dfc676af
+- id: nf.physics.dfnf
+  name: Dressing Field Normal Form
+  short_name: DFNF
+  domain: physics
+  family: physics
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: experimental
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.dfnf.yaml
+  md_path: normal_forms/nf.physics.dfnf.md
+  svg_path: normal_forms/nf.physics.dfnf.svg
+  proof_obligation_count: 0
+  sha256: 1bbe05708b28816d4ac514e5209e6a37a05eb083bb09b13a76c6a410c1edff21
+- id: nf.physics.l1_constraint_closure
+  name: L1 Constraint Closure and Duality Normal Form
+  short_name: L1CCNF
+  domain: physics
+  family: physics
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: experimental
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.l1_constraint_closure.yaml
+  md_path: normal_forms/nf.physics.l1_constraint_closure.md
+  svg_path: normal_forms/nf.physics.l1_constraint_closure.svg
+  proof_obligation_count: 0
+  sha256: 4a6d39e8531ee92d6cbd101570e038470712863e6852e6eca36b38f0aef77569
+- id: nf.physics.lorentzian_cdt
+  name: 4D Lorentzian Regge Causal Triangulation Normal Form
+  short_name: LCNF
+  domain: physics
+  family: physics
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.lorentzian_cdt.yaml
+  md_path: normal_forms/nf.physics.lorentzian_cdt.md
+  svg_path: normal_forms/nf.physics.lorentzian_cdt.svg
+  proof_obligation_count: 0
+  sha256: 9ed67dc9881291d7b1a0903ab31ce5e04eee774f4b5b35a210ed88f135a623da
+- id: nf.physics.pachner_lp_scaling
+  name: 4D Pachner Moves and Joint LP Scaling Normal Form
+  short_name: L1PSNF
+  domain: physics
+  family: physics
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: experimental
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.pachner_lp_scaling.yaml
+  md_path: normal_forms/nf.physics.pachner_lp_scaling.md
+  svg_path: normal_forms/nf.physics.pachner_lp_scaling.svg
+  proof_obligation_count: 0
+  sha256: 3dd2b716bb1164041e0b173da23d6b434edf945eed04bd4f97849fb8d7effdb9
+- id: nf.physics.pwnf
+  name: Page-Wootters Relational Clock Normal Form
+  short_name: PWNF
+  domain: physics
+  family: physics
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.pwnf.yaml
+  md_path: normal_forms/nf.physics.pwnf.md
+  svg_path: normal_forms/nf.physics.pwnf.svg
+  proof_obligation_count: 0
+  sha256: e121905e87b73c25de73087ef081a88e4d2fe260390cf579feca709c1e261098
+- id: nf.physics.rcnf
+  name: Regge Calculus Normal Form
+  short_name: RCNF
+  domain: physics
+  family: physics
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.rcnf.yaml
+  md_path: normal_forms/nf.physics.rcnf.md
+  svg_path: normal_forms/nf.physics.rcnf.svg
+  proof_obligation_count: 0
+  sha256: 4549d016c9ba0d630cbbed9a6bc66d441ed32726e25b63e48386e66d930e55b2
+- id: nf.physics.rpcnf
+  name: Relational Point Coincidence Normal Form
+  short_name: RPCNF
+  domain: physics
+  family: physics
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: experimental
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.rpcnf.yaml
+  md_path: normal_forms/nf.physics.rpcnf.md
+  svg_path: normal_forms/nf.physics.rpcnf.svg
+  proof_obligation_count: 0
+  sha256: 00bfec495e26d33395dc70acbd05362a8a4c0fb8da79702a4c3d9719d53a82d9
+- id: nf.physics.schlafli_nf
+  name: Schläfli Differential Identity Normal Form
+  short_name: SIDNF
+  domain: physics
+  family: physics
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.schlafli_nf.yaml
+  md_path: normal_forms/nf.physics.schlafli_nf.md
+  svg_path: normal_forms/nf.physics.schlafli_nf.svg
+  proof_obligation_count: 0
+  sha256: ebcdb1390f7e5f74177ceca34a676d5f65d89c5bfeaa3b83ced18f463f64d2a5
+- id: nf.physics.wdwnf
+  name: Wheeler-DeWitt Constraint and Kernel Normal Form
+  short_name: WDWNF
+  domain: physics
+  family: physics
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.wdwnf.yaml
+  md_path: normal_forms/nf.physics.wdwnf.md
+  svg_path: normal_forms/nf.physics.wdwnf.svg
+  proof_obligation_count: 0
+  sha256: 101eed35a8b942b459fceb7fb4b211a0b913617a2e7e2b248e2890e2b4c22c89
+- id: nf.physics.wdwnf_fsp
+  name: Wheeler–DeWitt kernel diagnostics (FSP)
+  short_name: WDWNF
+  domain: physics
+  family: physics
+  index_buckets:
+  - active
+  contract_status: active
+  theory_status: proposed
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.physics.wdwnf_fsp.yaml
+  md_path: normal_forms/nf.physics.wdwnf_fsp.md
+  svg_path: normal_forms/nf.physics.wdwnf_fsp.svg
+  proof_obligation_count: 0
+  sha256: b586544fb6671819d9ffd94a48ea357d47d72b9bda4fe8c5bff91dc4ae9c28fd
+- id: nf.query.spja
+  name: Selection Projection Join Aggregate Form
+  short_name: SPJA
+  domain: query
+  family: query
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.query.spja.yaml
+  md_path: normal_forms/nf.query.spja.md
+  svg_path: normal_forms/nf.query.spja.svg
+  proof_obligation_count: 0
+  sha256: 893f60da68b33141b113c0e1d6085c7b23ca9a64a03f4d085b49d255c1dea7e6
+- id: nf.recursion.asrf
+  name: Autopoietic Self-Reference Refusal Form
+  short_name: ASRF
+  domain: recursion
+  family: recursion
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: true
+  yaml_path: normal_forms/nf.recursion.asrf.yaml
+  md_path: normal_forms/nf.recursion.asrf.md
+  svg_path: normal_forms/nf.recursion.asrf.svg
+  proof_obligation_count: 0
+  sha256: f4dd69d93b1471ba756b491497d45d18a0a8bd0e0e859f6c518596e096a14c25
+- id: nf.relativistic.lightcone
+  name: Light-Cone Causality Normal Form
+  short_name: LCNF
+  domain: relativistic
+  family: relativistic
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.relativistic.lightcone.yaml
+  md_path: normal_forms/nf.relativistic.lightcone.md
+  svg_path: normal_forms/nf.relativistic.lightcone.svg
+  proof_obligation_count: 0
+  sha256: 06778c9fa5c8fcf31debac6603a137c8a2261a7a8ddab0d41ca26e6c34c5df9e
+- id: nf.relativistic.time_sync
+  name: Clock-Synchronization Normal Form
+  short_name: CSNF
+  domain: relativistic
+  family: relativistic
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.relativistic.time_sync.yaml
+  md_path: normal_forms/nf.relativistic.time_sync.md
+  svg_path: normal_forms/nf.relativistic.time_sync.svg
+  proof_obligation_count: 0
+  sha256: 8ce2bede24eb1fc03b92e2731e01014fb6c55c95be6b7a4849a8cc84cc6404b4
+- id: nf.representation.dbcnf
+  name: De Bruijn Cyclic Normal Form
+  short_name: DBCNF
+  domain: representation
+  family: representation
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: true
+  yaml_path: normal_forms/nf.representation.dbcnf.yaml
+  md_path: normal_forms/nf.representation.dbcnf.md
+  svg_path: normal_forms/nf.representation.dbcnf.svg
+  proof_obligation_count: 0
+  sha256: bc63ea9c69e85d90ab768fe97880a7a0b42f2c7b10bdedf659947e0a5c506432
+- id: nf.representation.gnf
+  name: Gauge Normal Form
+  short_name: GNF
+  domain: representation
+  family: transport
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.representation.gnf.yaml
+  md_path: normal_forms/nf.representation.gnf.md
+  svg_path: normal_forms/nf.representation.gnf.svg
+  proof_obligation_count: 0
+  sha256: 787a7a3229aae80a8a3634139c9c44f3677235df4e2c882449e760072db89c48
+- id: nf.representation.tbnf
+  name: Token-Bounded Normal Form
+  short_name: TBNF
+  domain: representation
+  family: representation
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: true
+  yaml_path: normal_forms/nf.representation.tbnf.yaml
+  md_path: normal_forms/nf.representation.tbnf.md
+  svg_path: normal_forms/nf.representation.tbnf.svg
+  proof_obligation_count: 0
+  sha256: 4fad130e0af55b78284013b99b1c2239d457e8f57aa91be78ce1bf6dc943e7f3
+- id: nf.runtime.mtnf
+  name: Mazurkiewicz Trace Normal Form
+  short_name: MTNF
+  domain: runtime
+  family: runtime
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: absent
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.runtime.mtnf.yaml
+  md_path: normal_forms/nf.runtime.mtnf.md
+  svg_path: normal_forms/nf.runtime.mtnf.svg
+  proof_obligation_count: 0
+  sha256: 5d4be201cfd87878f8be51952f599b6e47e3c7201082ae337bc41bd65cb6133e
+- id: nf.runtime.zfnf
+  name: Zero-Float Rational Normal Form
+  short_name: ZFNF
+  domain: runtime
+  family: runtime
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: true
+  yaml_path: normal_forms/nf.runtime.zfnf.yaml
+  md_path: normal_forms/nf.runtime.zfnf.md
+  svg_path: normal_forms/nf.runtime.zfnf.svg
+  proof_obligation_count: 1
+  sha256: d229d013162f752699f446bbdcefe72a94d4e4d5192d97219043d7b96c2c7ed0
+- id: nf.security.efnf
+  name: Epistemic-Fibration Normal Form
+  short_name: EFNF
+  domain: security
+  family: security
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: proposed
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: true
+  yaml_path: normal_forms/nf.security.efnf.yaml
+  md_path: normal_forms/nf.security.efnf.md
+  svg_path: normal_forms/nf.security.efnf.svg
+  proof_obligation_count: 2
+  sha256: bd2e381985867ecd46706b2b275c4566943f9673374e1a309cf8584917dd3bf0
+- id: nf.wdp.wdnf
+  name: Witnessed Difference Normal Form
+  short_name: WDNF
+  domain: wdp
+  family: derivation
+  index_buckets:
+  - draft
+  contract_status: draft
+  theory_status: established
+  verification_status: executable
+  qualifies_as_true_normal_form: false
+  qualifies_as_extended_form: null
+  yaml_path: normal_forms/nf.wdp.wdnf.yaml
+  md_path: normal_forms/nf.wdp.wdnf.md
+  svg_path: normal_forms/nf.wdp.wdnf.svg
+  proof_obligation_count: 1
+  sha256: 728b5f4bc3e4a512f963898352c075b6d0dabe6ca134785fec4ff736d6c9d029
+duplicate_contracts:
+- id: nf.physics.bqnf_fsign
+  path: normal_forms/bqnf/bqnf_fsign_contract.yaml
+  canonical_copy: normal_forms/nf.physics.bqnf_fsign.yaml
+  sha256: d41ecc96978fb4c92fa9a3e831bd6819e7bb748ba6256839f16723701f9eb126
+supporting_files:
+- path: normal_forms/_golden_nfs/naming_rule.yaml
+  bytes: 1063
+  sha256: 979bfd288bd5015f543119363d83892ec97d4862735ef01594987160d290f688
+- path: normal_forms/_golden_nfs/nf_domain_index.yaml
+  bytes: 2024
+  sha256: 02bd922b40449f90323855ab896165b142d8559ef51a1b4553c19e46559cabd2
+- path: normal_forms/_golden_nfs/normal_form_contract_schema.yaml
+  bytes: 6697
+  sha256: 6d45ad7e0faf0d77c05bfc2d96be26216c943cb94bad2fb7bba830393bced812
+- path: normal_forms/_golden_nfs/normal_form_definitions.yaml
+  bytes: 24802
+  sha256: bf3ce9c513024901c8a635a88bc1d698f41169c845ee121c25dfcbf27ad04c7b
+- path: normal_forms/_golden_nfs/normal_forms_schema.sql
+  bytes: 19741
+  sha256: b1b8bcb13a91fd8a3bf62935048b1137c74114506647950ace5d71397595cc73
+- path: normal_forms/_golden_nfs/standard.yaml
+  bytes: 15218
+  sha256: 21332f4439a05dde3d4e41a0e7df12dc949f849a57bfc5d1a99492c87397c54e
+- path: normal_forms/bqnf/bqnf.svg
+  bytes: 23967
+  sha256: 90756686ceea95f583f57d7f0f296524855df74d7b6dc4a74c03b7391c6f3eef
+- path: normal_forms/bqnf/bqnf_boundary_quotient.svg
+  bytes: 24782
+  sha256: c0ef36770081bf661680d29c5b3bae1a902e1cde45d37f60f8c3b2cd3ef69d81
+- path: normal_forms/bqnf/bqnf_generative_lead.svg
+  bytes: 30161
+  sha256: 2a0c611935d78cf0644ce0dfc0e63204dacea35158ebcb3ca1174db3b6756eb6
+- path: normal_forms/bqnf/bqnf_prompt_engine.jpg
+  bytes: 851017
+  sha256: c6ac0d3fea20318ca4965d412c6c8130f24f40b2e0c97b5dcf458307b2f78743
+- path: normal_forms/bqnf/prompt_immune_antibody.jpg
+  bytes: 1000459
+  sha256: b3eced192c95363d78d960bf86f413316f62779190a11d173515a23d7cfb9c9a
+- path: normal_forms/contract_catalog.md
+  bytes: 8147
+  sha256: ac3686ba1c2a9385ce00ffa83b5335d8ee803f9d280030f479b57b5854a36593
+- path: normal_forms/data/cdc_events.json
+  bytes: 4174
+  sha256: f90b0c37e767d9254bed80cbb97b9988c12a3fbd4d04cf403a92fa9f9d49082d
+- path: normal_forms/data/cross_domain_reconciliation.json
+  bytes: 5102
+  sha256: 60b33e6df75271b5383d55cd42234bde84e53852466700f8a71aaec4b5b7f03c
+- path: normal_forms/data/observers.json
+  bytes: 1371
+  sha256: 04182168690f1051d8fe15c0da1e430d622538c0252f4709dcd9160d302bd6b0
+- path: normal_forms/data/orders_before.json
+  bytes: 202
+  sha256: 3ab80d5798aafd1ed6a8769bcaf0de3c9fc2d2137fec21d574c7a3aa0042f0a5
+- path: normal_forms/data/transport_certificates.json
+  bytes: 1294
+  sha256: 1b449bd6bb73c08fd6579b93c8861ad14a1834b8c70a3addb9ba0a248bc3c615
+- path: normal_forms/exhaustive_candidates.sql
+  bytes: 2567
+  sha256: f7504db08e3195cdc805be1339f670cab2531553dd1d1def2cdba3ea6f2afb95
+- path: normal_forms/index.svg
+  bytes: 12018
+  sha256: 30558d9a6b40d3f821939e66ddfcf2434bf051d5007e5f4ccd064a752ce39068
+- path: normal_forms/index.yaml
+  bytes: 3319
+  sha256: 53353194e2a830ae3e3e11d3f25999e595708e58afbb3861defb1ff38ee97513
+- path: normal_forms/llm_turn_v1.schema.json
+  bytes: 2518
+  sha256: b213a709681ef7fd1e7c88a31f79b427c108196a012d01fc221d47a58765ba0d
+- path: normal_forms/loss_ledgers.md
+  bytes: 1406
+  sha256: 1c804133266fe13a1dec216e2a41b2244abbd26e8c4338222c63ccf64de80a13
+- path: normal_forms/nf_domain_index.yaml
+  bytes: 2259
+  sha256: ca995fecafc3bda5439b0b1e9bf0f8d18ebf602fb4187de9bf596356ee4ba3b0
+- path: normal_forms/normal-forms-000.svg
+  bytes: 16002
+  sha256: 1635c97bb8d3bce5c64493f7b3bca38a4f8c7b47097c0deadb3e2495b78b6a72
+- path: normal_forms/normal-forms-2.svg
+  bytes: 23735
+  sha256: 2cf388763548d9677eb079879cdc880bc6564466dc4ee1b793df3bb2dfdbf80e
+- path: normal_forms/normal-forms-3.svg
+  bytes: 14728
+  sha256: 6b9cdee14b712abd034c475afa39cd8304f87079a345f93c8543db35b243ab7d
+- path: normal_forms/normal_forms_schema.sql
+  bytes: 12627
+  sha256: 252fd70c9b4b32ad32d0aaf1269fcf5452106efcd5421811abd4b571b6fe6161
+- path: normal_forms/observer.svg
+  bytes: 11059
+  sha256: 4a822597a73586536dbd64c7a4029b6b443a35068775cd3a8461d48d0d4a7b25
+- path: normal_forms/packaged_demo_catalog.yaml
+  bytes: 2926
+  sha256: deb4fb6460e88d661759778c0c9b5faff23db6eca3ddd9e368219b7df3c09e1e
+- path: normal_forms/README.md
+  bytes: 2502
+  sha256: cb96d6f365ddc36108025789c1de5e6f2a101c490ad74634e320aab102d39356
+- path: normal_forms/simplex-normal-forms.svg
+  bytes: 43988
+  sha256: 8645c0c0116982a1d36337fc80d0d8c044108832630e46fb49b0178480a7def8
+- path: normal_forms/standard.svg
+  bytes: 6699
+  sha256: 340b0e316f4a2f57769d3cfb9620d711e7960e52c5afd8825baea805e06eeee5

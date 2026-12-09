@@ -1,0 +1,79 @@
+digraph AnomalonUnifiedCosmos {
+  rankdir=TB;
+  compound=true;
+  bgcolor="#0b0f19";
+  node [shape=box, style="rounded,filled", fontname="Segoe UI,Arial", fontsize=10, fontcolor="#f8fafc", color="#334155", fillcolor="#111827"];
+  edge [color="#64748b", penwidth=1.2];
+
+  subgraph cluster_R0 {
+    label="R0: No-Thing-Ness <> & Pre-Genesis"; color="#38bdf8"; fontcolor="#38bdf8";
+    "R0_atlas" [label="atlas R0\n3 active / 4 tot (195 thms)", fillcolor="#0f172a"];
+    "R0_aleph" [label="aleph §§ 0,0A\n(63 thms)", fillcolor="#1c1917", color="#38bdf8"];
+    "R0_fm"    [label="U0 (5f/36t) + U1 (9f/356t)", fillcolor="#052e16"];
+    "R0_atlas" -> "R0_aleph" [style=dashed, color="#38bdf8"];
+    "R0_fm"    -> "R0_aleph" [style=dashed, color="#10b981"];
+  }
+  subgraph cluster_R1 {
+    label="R1: S(n) Arithmetic & Capacity"; color="#818cf8"; fontcolor="#818cf8";
+    "R1_atlas" [label="atlas R1\n6 active / 7 tot (420 thms)", fillcolor="#0f172a"];
+    "R1_aleph" [label="aleph §§ 1,2,3,3A\n(499 thms)", fillcolor="#1c1917", color="#818cf8"];
+    "R1_fm"    [label="U0 (13f/93t) + U1 (4f/12t)", fillcolor="#052e16"];
+    "R1_atlas" -> "R1_aleph" [style=dashed, color="#38bdf8"];
+    "R1_fm"    -> "R1_aleph" [style=dashed, color="#10b981"];
+  }
+  subgraph cluster_R2 {
+    label="R2: MSS-N & Obstruction Pressure"; color="#f59e0b"; fontcolor="#f59e0b";
+    "R2_atlas" [label="atlas R2\n24 active / 25 tot (132 thms)", fillcolor="#0f172a"];
+    "R2_aleph" [label="aleph §§ 4,5,6,7,8,9,10,11,11A,12\n(136 thms)", fillcolor="#1c1917", color="#f59e0b"];
+    "R2_fm"    [label="U0 (5f/38t) + U1 (0f/0t)", fillcolor="#052e16"];
+    "R2_atlas" -> "R2_aleph" [style=dashed, color="#38bdf8"];
+    "R2_fm"    -> "R2_aleph" [style=dashed, color="#10b981"];
+  }
+  subgraph cluster_R3 {
+    label="R3: Genesis Realization & Warrants"; color="#10b981"; fontcolor="#10b981";
+    "R3_atlas" [label="atlas R3\n30 active / 31 tot (301 thms)", fillcolor="#0f172a"];
+    "R3_aleph" [label="aleph_001: GAP (not absorbed)", fillcolor="#1c1917", color="#10b981"];
+    "R3_fm"    [label="U0 (6f/47t) + U1 (243f/4435t)", fillcolor="#052e16"];
+    "R3_atlas" -> "R3_aleph" [style=dashed, color="#38bdf8"];
+    "R3_fm"    -> "R3_aleph" [style=dashed, color="#10b981"];
+  }
+  subgraph cluster_R4 {
+    label="R4: Witnessed Difference (WDP / CODA)"; color="#06b6d4"; fontcolor="#06b6d4";
+    "R4_atlas" [label="atlas R4\n145 active / 263 tot (2254 thms)", fillcolor="#0f172a"];
+    "R4_aleph" [label="aleph_001: GAP (not absorbed)", fillcolor="#1c1917", color="#06b6d4"];
+    "R4_fm"    [label="U0 (0f/0t) + U1 (0f/0t)", fillcolor="#052e16"];
+    "R4_atlas" -> "R4_aleph" [style=dashed, color="#38bdf8"];
+    "R4_fm"    -> "R4_aleph" [style=dashed, color="#10b981"];
+  }
+  subgraph cluster_R5 {
+    label="R5: Local-to-Global Gluing (LGGR I-VI)"; color="#a855f7"; fontcolor="#a855f7";
+    "R5_atlas" [label="atlas R5\n50 active / 58 tot (617 thms)", fillcolor="#0f172a"];
+    "R5_aleph" [label="aleph §§ 18\n(7 thms)", fillcolor="#1c1917", color="#a855f7"];
+    "R5_fm"    [label="U0 (2f/12t) + U1 (0f/0t)", fillcolor="#052e16"];
+    "R5_atlas" -> "R5_aleph" [style=dashed, color="#38bdf8"];
+    "R5_fm"    -> "R5_aleph" [style=dashed, color="#10b981"];
+  }
+  subgraph cluster_R6 {
+    label="R6: Cognitive Ops & Bell (COGOPS)"; color="#f97316"; fontcolor="#f97316";
+    "R6_atlas" [label="atlas R6\n105 active / 128 tot (1306 thms)", fillcolor="#0f172a"];
+    "R6_aleph" [label="aleph §§ 13,14,15,16,17\n(48 thms)", fillcolor="#1c1917", color="#f97316"];
+    "R6_fm"    [label="U0 (0f/0t) + U1 (0f/0t)", fillcolor="#052e16"];
+    "R6_atlas" -> "R6_aleph" [style=dashed, color="#38bdf8"];
+    "R6_fm"    -> "R6_aleph" [style=dashed, color="#10b981"];
+  }
+  subgraph cluster_R7 {
+    label="R7: Cosmos Ladder & AlephZero Kernel"; color="#ec4899"; fontcolor="#ec4899";
+    "R7_atlas" [label="atlas R7\n1 active / 1 tot (14 thms)", fillcolor="#0f172a"];
+    "R7_aleph" [label="aleph §§ 19,20\n(10 thms)", fillcolor="#1c1917", color="#ec4899"];
+    "R7_fm"    [label="U0 (0f/0t) + U1 (2f/26t)", fillcolor="#052e16"];
+    "R7_atlas" -> "R7_aleph" [style=dashed, color="#38bdf8"];
+    "R7_fm"    -> "R7_aleph" [style=dashed, color="#10b981"];
+  }
+  "R0_aleph" -> "R1_aleph" [color="#f59e0b", penwidth=2.0];
+  "R1_aleph" -> "R2_aleph" [color="#f59e0b", penwidth=2.0];
+  "R2_aleph" -> "R3_aleph" [color="#f59e0b", penwidth=2.0];
+  "R3_aleph" -> "R4_aleph" [color="#f59e0b", penwidth=2.0];
+  "R4_aleph" -> "R5_aleph" [color="#f59e0b", penwidth=2.0];
+  "R5_aleph" -> "R6_aleph" [color="#f59e0b", penwidth=2.0];
+  "R6_aleph" -> "R7_aleph" [color="#f59e0b", penwidth=2.0];
+}
