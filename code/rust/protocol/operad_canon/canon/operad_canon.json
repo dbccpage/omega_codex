@@ -380,7 +380,7 @@
       "description": "DDC letter sequence an operand applies; every letter must be a ddc_letter.",
       "status": "PROPOSED",
       "closed": false,
-      "values": ["CE", "CM", "CP", "CR", "EM", "ID"],
+      "values": ["CE", "CM", "CR", "EM", "ID"],
       "decision": "op_lean4_constructive_kernel_axiom_audit declares motif CP, but P is not a DDC letter. An axiom audit that refuses a smuggled axiom reads as C then M. Proposed: CM, which the operand's owner should confirm.",
       "letters_of": "ddc_letter"
     },

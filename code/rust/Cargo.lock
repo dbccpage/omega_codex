@@ -2343,6 +2343,7 @@ dependencies = [
  "num-bigint",
  "num-rational",
  "num-traits",
+ "omega_operad_canon",
  "serde",
  "serde_json",
  "sha2 0.10.9",

@@ -5,8 +5,163 @@ use serde_json::{json, Value};
 use std::collections::{BTreeMap, BTreeSet};
 
 const DAY_US: i128 = 86_400_000_000;
+const FRACTION_INVALID: &str = "max_candidate_fraction must be a finite number from 0 to 1";
 fn invalid(message: impl Into<String>) -> Refusal {
     Refusal::new("SKILL_CULL_INPUT_INVALID", message)
+}
+
+/// Exact ceiling `num/den` in lowest terms, plus the JSON literal that produced it.
+#[derive(Debug, Clone, PartialEq, Eq)]
+struct CandidateCeiling {
+    num: u128,
+    den: u128,
+    literal: String,
+}
+
+impl CandidateCeiling {
+    fn as_json(&self) -> Value {
+        serde_json::from_str(&self.literal).unwrap_or(Value::Null)
+    }
+}
+
+impl<'de> Deserialize<'de> for CandidateCeiling {
+    fn deserialize<D: serde::Deserializer<'de>>(deserializer: D) -> Result<Self, D::Error> {
+        let value = Value::deserialize(deserializer)?;
+        parse_ceiling(&value).map_err(serde::de::Error::custom)
+    }
+}
+
+impl Serialize for CandidateCeiling {
+    fn serialize<S: serde::Serializer>(&self, serializer: S) -> Result<S::Ok, S::Error> {
+        self.as_json().serialize(serializer)
+    }
+}
+
+fn parse_ceiling(value: &Value) -> Result<CandidateCeiling, String> {
+    let Value::Number(number) = value else {
+        return Err(FRACTION_INVALID.into());
+    };
+    let literal = number.to_string();
+    let (num, den) = parse_unit_ratio(&literal)?;
+    Ok(CandidateCeiling { num, den, literal })
+}
+
+/// Decimal or integer text, rejected when it is negative, non-finite, or above 1.
+fn parse_unit_ratio(text: &str) -> Result<(u128, u128), String> {
+    let reject = || FRACTION_INVALID.to_string();
+    let lower = text.to_ascii_lowercase();
+    if text.is_empty()
+        || text.starts_with(['-', '+'])
+        || text.contains(['e', 'E'])
+        || lower.contains("nan")
+        || lower.contains("inf")
+    {
+        return Err(reject());
+    }
+    let (whole, frac) = match text.split_once('.') {
+        Some((whole, frac)) => {
+            if whole.is_empty() || frac.is_empty() || frac.contains('.') {
+                return Err(reject());
+            }
+            (whole, frac)
+        }
+        None => (text, ""),
+    };
+    if !whole.bytes().all(|byte| byte.is_ascii_digit())
+        || !frac.bytes().all(|byte| byte.is_ascii_digit())
+        || frac.len() > 38
+    {
+        return Err(reject());
+    }
+    let scale = 10u128.pow(frac.len() as u32);
+    let whole_val: u128 = whole.parse().map_err(|_| reject())?;
+    let frac_val: u128 = if frac.is_empty() {
+        0
+    } else {
+        frac.parse().map_err(|_| reject())?
+    };
+    let num = whole_val
+        .checked_mul(scale)
+        .and_then(|value| value.checked_add(frac_val))
+        .ok_or_else(reject)?;
+    if num > scale {
+        return Err(reject());
+    }
+    Ok(reduce_ratio(num, scale))
+}
+
+fn reduce_ratio(num: u128, den: u128) -> (u128, u128) {
+    let mut divisor = den;
+    let mut remainder = num;
+    while remainder != 0 {
+        let next = divisor % remainder;
+        divisor = remainder;
+        remainder = next;
+    }
+    if divisor == 0 {
+        return (0, 1);
+    }
+    (num / divisor, den / divisor)
+}
+
+fn rounded_percent(num: u128, den: u128) -> u128 {
+    let Some(scaled) = num.checked_mul(100) else {
+        return u128::MAX;
+    };
+    let quotient = scaled / den;
+    let remainder = scaled % den;
+    if remainder.saturating_mul(2) >= den {
+        quotient.saturating_add(1)
+    } else {
+        quotient
+    }
+}
+
+/// `candidates/roster > num/den`, with an overflowing product treated as exceeding.
+fn ceiling_exceeded(candidates: u128, den: u128, num: u128, roster: u128) -> bool {
+    match (candidates.checked_mul(den), num.checked_mul(roster)) {
+        (Some(left), Some(right)) => left > right,
+        _ => true,
+    }
+}
+
+fn span_days_literal(span_us: i128) -> String {
+    let negative = span_us < 0;
+    let span_us = span_us.abs();
+    let whole = span_us / DAY_US;
+    let mut remainder = span_us % DAY_US;
+    let sign = if negative { "-" } else { "" };
+    if remainder == 0 {
+        return format!("{sign}{whole}.0");
+    }
+    let mut fraction = String::new();
+    for _ in 0..12 {
+        remainder *= 10;
+        let digit = (remainder / DAY_US) as u8;
+        fraction.push(char::from(b'0' + digit));
+        remainder %= DAY_US;
+        if remainder == 0 {
+            break;
+        }
+    }
+    format!("{sign}{whole}.{fraction}")
+}
+
+fn span_days_one_decimal(span_us: i128) -> String {
+    let negative = span_us < 0;
+    let magnitude = span_us.abs();
+    let scaled = magnitude * 10;
+    let mut tenths = scaled / DAY_US;
+    let remainder = scaled % DAY_US;
+    if remainder * 2 >= DAY_US {
+        tenths += 1;
+    }
+    let sign = if negative { "-" } else { "" };
+    format!("{sign}{}.{}", tenths / 10, tenths % 10)
+}
+
+fn span_days_value(span_us: i128) -> Value {
+    serde_json::from_str(&span_days_literal(span_us)).unwrap_or(Value::Null)
 }
 
 #[derive(Debug, Deserialize, Serialize)]
@@ -15,7 +170,7 @@ struct Policy {
     sensor_epoch: String,
     minimum_ledger_days: u64,
     new_skill_grace_days: u64,
-    max_candidate_fraction: f64,
+    max_candidate_fraction: CandidateCeiling,
     #[serde(default)]
     exempt: Value,
     #[serde(default)]
@@ -58,13 +213,6 @@ impl Policy {
     }
 
     fn validate(&self) -> Result<BTreeMap<String, String>, Refusal> {
-        if !self.max_candidate_fraction.is_finite()
-            || !(0.0..=1.0).contains(&self.max_candidate_fraction)
-        {
-            return Err(invalid(
-                "max_candidate_fraction must be a finite number from 0 to 1",
-            ));
-        }
         // The adapter parses this date into the public DTO; refuse absent/non-date input here too.
         if !valid_date(&self.sensor_epoch) {
             return Err(invalid("sensor_epoch must be a calendar date YYYY-MM-DD"));
@@ -74,7 +222,7 @@ impl Policy {
     fn normalized(&self, exempt: &BTreeMap<String, String>) -> Value {
         json!({"window_days":self.window_days,"sensor_epoch":self.sensor_epoch,
             "minimum_ledger_days":self.minimum_ledger_days,"new_skill_grace_days":self.new_skill_grace_days,
-            "max_candidate_fraction":self.max_candidate_fraction,"exempt":exempt,
+            "max_candidate_fraction":self.max_candidate_fraction.as_json(),"exempt":exempt,
             "approved_by":self.approved_by.as_deref().unwrap_or("").trim(),
             "approved_at":self.approved_at.as_deref().unwrap_or("").trim()})
     }
@@ -156,7 +304,7 @@ fn nominate(request: Request) -> Result<Value, Refusal> {
         (Some(_), Some(_)) => return Err(invalid("ledger end precedes its start")),
         _ => 0,
     };
-    let span_days = span_us as f64 / DAY_US as f64;
+    let span_days = span_days_value(span_us);
     let cutoff = i128::from(request.now_us) - i128::from(policy.window_days) * DAY_US;
     let mut refusals = Vec::new();
     if policy
@@ -168,8 +316,8 @@ fn nominate(request: Request) -> Result<Value, Refusal> {
     {
         refusals.push("the policy records no human approval. AuthorityEffect: None -- an archive decision needs a standing human policy, and until approved_by is filled in there is nothing to act under.".to_owned());
     }
-    if span_days < policy.minimum_ledger_days as f64 {
-        refusals.push(format!("the ledger spans {span_days:.1} days; a {}-day window over that measures the sensor, not the garden. Keep harvesting until it reaches {} days.",policy.window_days,policy.minimum_ledger_days));
+    if span_us < i128::from(policy.minimum_ledger_days) * DAY_US {
+        refusals.push(format!("the ledger spans {} days; a {}-day window over that measures the sensor, not the garden. Keep harvesting until it reaches {} days.",span_days_one_decimal(span_us),policy.window_days,policy.minimum_ledger_days));
     }
     if request.last_used.is_empty() {
         refusals.push(format!("zero invocations recorded across {} packages. That is a sensor failure, not a garden of dead skills.",roster.len()));
@@ -199,9 +347,14 @@ fn nominate(request: Request) -> Result<Value, Refusal> {
         candidates.push(json!({"skill_id":name,"last_used":seen.map(|row| &row.date),"created":born.map(|row| &row.date)}));
     }
     if !roster.is_empty() {
-        let fraction = candidates.len() as f64 / roster.len() as f64;
-        if fraction > policy.max_candidate_fraction {
-            refusals.push(format!("{} of {} packages ({:.0}%) would be nominated, above the {:.0}% ceiling. Archiving that share of the garden in one action is a decision for a human, not the output of a script.", candidates.len(),roster.len(),fraction*100.0,policy.max_candidate_fraction*100.0));
+        let ceiling = &policy.max_candidate_fraction;
+        if ceiling_exceeded(
+            candidates.len() as u128,
+            ceiling.den,
+            ceiling.num,
+            roster.len() as u128,
+        ) {
+            refusals.push(format!("{} of {} packages ({}%) would be nominated, above the {}% ceiling. Archiving that share of the garden in one action is a decision for a human, not the output of a script.", candidates.len(),roster.len(),rounded_percent(candidates.len() as u128, roster.len() as u128),rounded_percent(ceiling.num, ceiling.den)));
         }
     }
     if request.parity_green == Some(false) {

@@ -15,7 +15,7 @@ use serde::{Deserialize, Serialize};
 
 pub use engine_types::ddc_op::DdcOp;
 pub use subcolour::{schema_of, SUBCOLOUR_SCHEMAS};
-pub use types::{type_by_id, OPERAD_TYPES, PYTHON_ENUMS};
+pub use types::{admit_operand_ddc_motif, type_by_id, DdcMotifError, OPERAD_TYPES, PYTHON_ENUMS};
 
 /// The registry family a type belongs to; one YAML file per family.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
@@ -84,6 +84,12 @@ pub struct OperadType {
     pub legacy_map: &'static [(&'static str, &'static str)],
 }
 
+/// Refusal from [`OperadColour::try_admit`] when `name` is outside the closed ten.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum ColourAdmitError {
+    UndeclaredSort,
+}
+
 /// The ten sorts of the coloured operad. Every operation consumes colours and produces one.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, PartialOrd, Ord, Hash, Serialize, Deserialize)]
 pub enum OperadColour {
@@ -126,6 +132,11 @@ impl OperadColour {
             .iter()
             .position(|n| *n == name)
             .map(|i| Self::ALL[i])
+    }
+
+    /// OP-DEC-05: admit a colour only when it is one of the closed ten.
+    pub fn try_admit(name: &str) -> Result<Self, ColourAdmitError> {
+        Self::from_name(name).ok_or(ColourAdmitError::UndeclaredSort)
     }
 
     /// What a value of this colour is, in one line.
