@@ -131,4 +131,12 @@ Every other proof stays a kernel call. A cohomology class, a path induction, or 
 - Emission of Rust or machine code from an `.atp` proof block that has no FiniteExact term and no kernel proof.
 - The harness paths `omega_simplex_autop/examples` and `omega_engine/crates_rs/auto_p` as the location of the corpus or the compiler.
 
-ClaimKernel is the system to build when a Lean-like source must become machine code. AutoP-Core is the claim envelope around it. The omni-grammar in this folder is source material for definitions a person may later write in Lean, not the IR itself.
+ClaimKernel is the conservative sketch from the paper folder alone: outside FiniteExact, it still calls a Lean kernel. That call is the wrong end state once `code/rust/autop` and `code/rust/atpu` are in view.
+
+## 5. Successor: AutoP-Q
+
+Read on 2026-12-09, after this review's first commit. The design is `autop_q.md` in this folder.
+
+`code/rust/autop` is three crates. `auto_p` is a diagram compiler: PTIR bytecode (`ATPB`), an emitter that prints Rust source calling `FiniteCategory`, and a codegen path that prints QIR text for braid intrinsics. Its Lean bridge and engine siblings are stubs. `autop_s1` is a finite hidden-chord language whose verifier enumerates 16 vertex labelings and does not call the planner. `autop_s2` is `omega.finite.v1`: pure records, relations, and one action that may observe by lowering to S1. `code/rust/atpu` is the exact algebra machine. `omega_atpu` proposes a rank, a Betti number, or a persistence pair, and a host checker admits it by matrix comparison. `atpu_c5` is a 128-byte USB protocol for a Pico 2 image that this tree has not flashed.
+
+AutoP-Q is the language an agent writes. A question admits a carrier, a budget, and a demanded verification class, then lowers to one of those checkers. The receipt is the proof. Lean, Rust, and Python stop being the agent's source and object code. Rust remains the metal of the checkers. An open proof is a stop, not a kernel call. PTIR opcodes, emitted Rust, and emitted QIR are not the instruction set. The Pico frame is a protocol until a board is measured. The `.atp` corpus stays on disk. The pytest result in section 1 is unchanged: exit 2, collection blocked, `autop-check` not reached.
