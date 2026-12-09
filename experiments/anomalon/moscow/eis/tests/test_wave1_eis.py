@@ -16,16 +16,17 @@ from typing import Any
 import pytest
 import yaml
 
-REPO_ROOT = pathlib.Path(__file__).resolve().parents[4]
+REPO_ROOT = pathlib.Path(__file__).resolve().parents[5]
 ANOMALON_DIR = REPO_ROOT / "experiments" / "anomalon"
-EIS_DIR = ANOMALON_DIR / "eis"
+MOSCOW_DIR = ANOMALON_DIR / "moscow"
+EIS_DIR = MOSCOW_DIR / "eis"
 MANIFEST_PATH = EIS_DIR / "DECOMPOSITION_MANIFEST.yaml"
 CONTRACTS_PATH = EIS_DIR / "contracts.py"
-OPERADS_CONTRACTS_PATH = ANOMALON_DIR / "operads" / "contracts.py"
-OPERADS_DESIGN_PATH = ANOMALON_DIR / "operads" / "DESIGN.md"
+OPERADS_CONTRACTS_PATH = MOSCOW_DIR / "operads" / "contracts.py"
+OPERADS_DESIGN_PATH = MOSCOW_DIR / "operads" / "DESIGN.md"
 
-if str(ANOMALON_DIR) not in sys.path:
-    sys.path.insert(0, str(ANOMALON_DIR))
+if str(MOSCOW_DIR) not in sys.path:
+    sys.path.insert(0, str(MOSCOW_DIR))
 
 from eis.contracts import (  # noqa: E402
     FORBIDDEN_DANGER_OBSERVERS,

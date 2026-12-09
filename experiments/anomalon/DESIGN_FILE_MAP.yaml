@@ -70,8 +70,8 @@ moscow_component_designs:
     location: experiments/anomalon/pciv/DESIGN.md
     category: component_design
     summary: "Prompt Civilization (PCIV) design covering genome lineage, ExactPageRankSolverV1/ProtectedSpanV1/60-30-10 reserves in World B, PCIV-DEC-01..05, and Tier 2 empirical quarantine for workbench and AST curvature."
-  - name: eis/DESIGN.md
-    location: experiments/anomalon/eis/DESIGN.md
+  - name: moscow/eis/DESIGN.md
+    location: experiments/anomalon/moscow/eis/DESIGN.md
     category: component_design
     summary: "Epistemic Immune System (EIS) design covering ThymusGate, TwoSignalDangerGate, AllostericConsensusGate, DEFENSIVE_LOCKDOWN divergence across 4 implementations, EIS-DEC-01..06, and ImmuneScreenPort adapter alignment."
   - name: moscow/cogops/DESIGN.md
@@ -132,16 +132,16 @@ wave1_decomposition_artifacts:
     location: experiments/anomalon/pciv/tests/test_wave1_pciv.py
     category: wave1_tests
     summary: "Zero-mock Wave 1 pytest suite verifying pciv manifest counts, reserve invariants, RetrievedPrecedent invariance, and Tier 2 gating."
-  - name: eis/DECOMPOSITION_MANIFEST.yaml
-    location: experiments/anomalon/eis/DECOMPOSITION_MANIFEST.yaml
+  - name: moscow/eis/DECOMPOSITION_MANIFEST.yaml
+    location: experiments/anomalon/moscow/eis/DECOMPOSITION_MANIFEST.yaml
     category: wave1_decomposition_manifest
     summary: "Disjoint Wave 1 decomposition inventory and disposition tags for Topic 5 (eis)."
-  - name: eis/contracts.py
-    location: experiments/anomalon/eis/contracts.py
+  - name: moscow/eis/contracts.py
+    location: experiments/anomalon/moscow/eis/contracts.py
     category: wave1_contracts
     summary: "Executable EIS v0.1 contracts: TwoSignalDangerGateV1 failing closed on TWO_SIGNAL_COLLAPSE, TregFdpCheckV1, and HillConsensusCheckV1."
-  - name: eis/tests/test_wave1_eis.py
-    location: experiments/anomalon/eis/tests/test_wave1_eis.py
+  - name: moscow/eis/tests/test_wave1_eis.py
+    location: experiments/anomalon/moscow/eis/tests/test_wave1_eis.py
     category: wave1_tests
     summary: "Zero-mock Wave 1 pytest suite verifying eis manifest counts, 4-state TwoSignalDangerGateV1 truth table, ImmuneScreenPort compatibility, and FDP bounds."
   - name: moscow/cogops/DECOMPOSITION_MANIFEST.yaml
