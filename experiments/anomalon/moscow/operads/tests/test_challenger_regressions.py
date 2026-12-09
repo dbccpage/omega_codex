@@ -16,7 +16,7 @@ from fractions import Fraction
 
 REPO_ROOT = pathlib.Path(__file__).resolve().parents[5]
 PFP_OPERADS_CODE = REPO_ROOT / "experiments" / "pfp" / "operads" / "code"
-OEOP_CODE = REPO_ROOT / "experiments" / "anomalon" / "002_oeop" / "code"
+OEOP_CODE = REPO_ROOT / "experiments" / "anomalon" / "moscow" / "operads" / "002_oeop" / "code"
 WOLAND_CODE = REPO_ROOT / "experiments" / "woland_swarm" / "code"
 CONTRACTS_PATH = REPO_ROOT / "experiments" / "anomalon" / "operads" / "contracts.py"
 DAG_PATH = REPO_ROOT / "experiments" / "anomalon" / "moscow" / "operads" / "dag" / "derivation_dag.json"

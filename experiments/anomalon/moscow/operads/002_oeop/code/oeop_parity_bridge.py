@@ -24,7 +24,7 @@ from pathlib import Path
 import sys
 from typing import Any, Final
 
-_REPO_ROOT: Final[Path] = Path(__file__).resolve().parents[4]
+_REPO_ROOT: Final[Path] = Path(__file__).resolve().parents[6]
 _PFP_OPERADS_CODE_DIR: Final[Path] = _REPO_ROOT / "experiments" / "pfp" / "operads" / "code"
 _CONTRACTS_PATH: Final[Path] = _REPO_ROOT / "experiments" / "anomalon" / "moscow" / "operads" / "contracts.py"
 
