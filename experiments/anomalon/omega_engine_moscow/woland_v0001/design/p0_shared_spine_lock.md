@@ -12,7 +12,7 @@
   - `C:\Users\a343o\source\repos\anomalon` @ `1ccfd859ccfd9f074571f4a463ada4dd6c7b280e` (branch `fix/reconcile-local-wip-security-ea049b0a`, inspected read-only)
   - [`../90_DECOMPOSITION_AND_RECOMPOSITION_BLUEPRINT.md`](../90_DECOMPOSITION_AND_RECOMPOSITION_BLUEPRINT.md)
   - [`./00_DESIGN_INDEX.md`](./00_DESIGN_INDEX.md) and [`./05_AUTOPOIETIC_SWARM_ARCHITECTURE_AND_PROMPTS.md`](./05_AUTOPOIETIC_SWARM_ARCHITECTURE_AND_PROMPTS.md) (Section 4.1)
-  - `anomalon/omega_engine_pfp/infrastructure/yaml/pfp_data_types.yaml`
+  - `anomalon/omega_engine/pfp/infrastructure/yaml/pfp_data_types.yaml`
   - `anomalon/omega_engine/crates_rs/omega_symbol_game/src/{invoke.rs,daemon.rs,mcp.rs,woland_support.rs}`
   - `anomalon/omega_engine/crates_rs/omega_contracts/{Cargo.toml,build.rs,src/council_canon.rs}`
 - **`supplies_terms`:** Frozen $C^0$ cross-pillar contract lock consumed verbatim by `PROMPT_1_MODERN_SYMBOL_GAME_PFP` through `PROMPT_4_DDC_COHOMOLOGY_AND_WOLAND_TASKS` and checked at the `PROMPT_5_CROSS_PILLAR_SEAM_GLUING` seam review.

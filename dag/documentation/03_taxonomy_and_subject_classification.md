@@ -1,13 +1,13 @@
 # 03 — Subject Taxonomy, Multi-Domain Extensions & Estate Crosswalks
 
 - **AuthorityEffect:** None.
-- **Primary sources:** [`dag/taxonomy/README.md`](../../dag/taxonomy/README.md), [`anomalon/omega_engine_operations/operations/dag/taxonomy/catalogue.py`](../../anomalon/omega_engine_operations/operations/dag/taxonomy/catalogue.py), [`dag/taxonomy/subject_systems.json`](../../dag/taxonomy/subject_systems.json), [`dag/taxonomy/vocabulary.json`](../../dag/taxonomy/vocabulary.json), [`dag/taxonomy/summary.json`](../../dag/taxonomy/summary.json), [`dag/v2/schemas/taxonomy_extension.schema.json`](../../dag/v2/schemas/taxonomy_extension.schema.json).
+- **Primary sources:** [`dag/taxonomy/README.md`](../../dag/taxonomy/README.md), [`anomalon/omega_engine/operations/operations/dag/taxonomy/catalogue.py`](../../anomalon/omega_engine/operations/operations/dag/taxonomy/catalogue.py), [`dag/taxonomy/subject_systems.json`](../../dag/taxonomy/subject_systems.json), [`dag/taxonomy/vocabulary.json`](../../dag/taxonomy/vocabulary.json), [`dag/taxonomy/summary.json`](../../dag/taxonomy/summary.json), [`dag/v2/schemas/taxonomy_extension.schema.json`](../../dag/v2/schemas/taxonomy_extension.schema.json).
 
 ---
 
 ## 1. Purpose: Subject Classification Without Folder Silos
 
-[`dag/taxonomy/`](../../dag/taxonomy/README.md) stores the controlled-vocabulary topic registries, statement review ledgers, and generated TSV crosswalks across `dag/derivation_dag.json` and the physical repository—without requiring physical folders to mirror every subject hierarchy (a single claim can span mathematics, physics, and computer science, and one Lean/Rust file can support multiple DAG nodes). Its executable Python generator, comparison script, and unit tests live in [`anomalon/omega_engine_operations/operations/dag/taxonomy/`](../../anomalon/omega_engine_operations/operations/dag/README.md).
+[`dag/taxonomy/`](../../dag/taxonomy/README.md) stores the controlled-vocabulary topic registries, statement review ledgers, and generated TSV crosswalks across `dag/derivation_dag.json` and the physical repository—without requiring physical folders to mirror every subject hierarchy (a single claim can span mathematics, physics, and computer science, and one Lean/Rust file can support multiple DAG nodes). Its executable Python generator, comparison script, and unit tests live in [`anomalon/omega_engine/operations/operations/dag/taxonomy/`](../../anomalon/omega_engine/operations/operations/dag/README.md).
 
 The catalogue records the LF-normalized SHA-256 of its derivation graph as `dag_sha256_lf` in the generated summary. A change to a reviewed statement makes `catalogue.py generate` and `check` fail on the affected claim until its statement review is renewed. [Current catalogue summary](../../dag/taxonomy/summary.json)
 
@@ -87,14 +87,14 @@ Each node carries one **primary** subject and zero or more **secondary** subject
 Run the crosswalk from the repository root with Git, Python 3.11 or later, and PyYAML. Python 3.12 is commonly used here. The selected commit supplies the crosswalk data, including in a sparse checkout. A TFQM record also cites a historical Git revision for its original ledger. The trace checks that ledger when the object is locally available.
 
 ```sh
-python anomalon/omega_engine_operations/operations/dag/taxonomy/source_crosswalk.py --revision HEAD --summary
-python anomalon/omega_engine_operations/operations/dag/taxonomy/source_crosswalk.py --revision HEAD --atlas-claim TFQ-0324
-python anomalon/omega_engine_operations/operations/dag/taxonomy/source_crosswalk.py --revision HEAD --tfqm-record TFQ-1014
-python anomalon/omega_engine_operations/operations/dag/taxonomy/source_crosswalk.py --revision HEAD --dag-id TFQ-0323 --dag-id TFQ-0324
-python anomalon/omega_engine_operations/operations/dag/taxonomy/source_crosswalk.py --revision HEAD --source code/rust/math/mub/cube_fibers.rs
-python anomalon/omega_engine_operations/operations/dag/taxonomy/source_crosswalk.py --revision HEAD --pair MUB-11
-python anomalon/omega_engine_operations/operations/dag/taxonomy/source_crosswalk.py --revision HEAD --pair TFQ-0324 --postgres
-python anomalon/omega_engine_operations/operations/dag/taxonomy/source_crosswalk.py --revision HEAD --summary --postgres
+python anomalon/omega_engine/operations/operations/dag/taxonomy/source_crosswalk.py --revision HEAD --summary
+python anomalon/omega_engine/operations/operations/dag/taxonomy/source_crosswalk.py --revision HEAD --atlas-claim TFQ-0324
+python anomalon/omega_engine/operations/operations/dag/taxonomy/source_crosswalk.py --revision HEAD --tfqm-record TFQ-1014
+python anomalon/omega_engine/operations/operations/dag/taxonomy/source_crosswalk.py --revision HEAD --dag-id TFQ-0323 --dag-id TFQ-0324
+python anomalon/omega_engine/operations/operations/dag/taxonomy/source_crosswalk.py --revision HEAD --source code/rust/math/mub/cube_fibers.rs
+python anomalon/omega_engine/operations/operations/dag/taxonomy/source_crosswalk.py --revision HEAD --pair MUB-11
+python anomalon/omega_engine/operations/operations/dag/taxonomy/source_crosswalk.py --revision HEAD --pair TFQ-0324 --postgres
+python anomalon/omega_engine/operations/operations/dag/taxonomy/source_crosswalk.py --revision HEAD --summary --postgres
 ```
 
 `--tfqm-record` selects an imported derivation record. It reports both anchored ledger rows, their recorded and physical line numbers, the cited derivation document, and the source graph's linked nodes. The TFQM record and the master Atlas claim named `TFQ-0324` have separate registrations. `--postgres` reports `no_native_nodes` for this imported selection. [TFQM landing](../../dag/derivations/integration/tfqm/atlas_landing/README.md)
@@ -111,7 +111,7 @@ For imported TFQM records, `source_homes` lists the Lean sources whose ownership
 | What does the DAG claim, and on which terms? | Each node returns its statement, statement digest, `holds_on`, reviewed subjects and typed artifacts. The `document_reference` rows locate its derivation and other cited documents. |
 | Where do the source bytes live? | Each typed locator carries the recorded spelling, resolved physical location and available digest evidence. A Rust check may pin its execution receipt. The summary counts primary Lean proofs and Rust implementations by their explicit roles on each node. |
 | Which governance record covers those bytes? | `current` and `relocated` require matching active contract and score payloads. The report lists candidate envelopes for ambiguous, invalid or stale bindings. A missing binding gives the next governance review a concrete source. |
-| Do the programs agree on the stated terms? | A reviewed pair names declarations, source digests, evidence, terms and a counterexample or control. Inspect its scope and run the cited checks before extending its result. [Pair records](../../anomalon/omega_engine_operations/operations/dag/taxonomy/reviewed_language_pairs.json) |
+| Do the programs agree on the stated terms? | A reviewed pair names declarations, source digests, evidence, terms and a counterexample or control. Inspect its scope and run the cited checks before extending its result. [Pair records](../../anomalon/omega_engine/operations/operations/dag/taxonomy/reviewed_language_pairs.json) |
 | Is the native data published? | `--postgres` compares the commit with its sealed local PostgreSQL edition, including native statements, subject assignments, review and artifact locators. A missing edition, difference or selection with no native nodes returns a nonzero status. [Database guide](../../apps/codex_search/atlas/README.md) |
 
 At `989e849756e9dfb976a74e56076a57766b768463`, 422 of 4,802 native nodes recorded both a primary Lean proof and a Rust implementation. Of these, 397 had a matching DAG source digest and a binding to governance for at least one file on each side. A further 562 had a primary Lean proof and a Rust check with no registered Rust implementation.

@@ -103,7 +103,7 @@ Key safeguards in [`postgres_git_dag_sync.py`](../../apps/codex_search/atlas/inf
 
 ## 5. `codex_derivations` — Zero-NULL Category-Theoretic Derivation Store (`pgvector` + `GIN`)
 
-Defined in [`codex_derivations_schema.sql`](../../apps/codex_search/atlas/codex_derivations_schema.sql) and populated from all `11,416` files under `dag/derivations/` plus `dag/derivation_dag.json` (`4,802` claims, `11,231` edges) and `dag/derivations/lean_receipt_relocations.json` by [`anomalon/omega_engine_operations/operations/dag/derivations_pg_prep.py`](../../anomalon/omega_engine_operations/operations/dag/derivations_pg_prep.py):
+Defined in [`codex_derivations_schema.sql`](../../apps/codex_search/atlas/codex_derivations_schema.sql) and populated from all `11,416` files under `dag/derivations/` plus `dag/derivation_dag.json` (`4,802` claims, `11,231` edges) and `dag/derivations/lean_receipt_relocations.json` by [`anomalon/omega_engine/operations/operations/dag/derivations_pg_prep.py`](../../anomalon/omega_engine/operations/operations/dag/derivations_pg_prep.py):
 
 ### 5.1 Category-Theoretic Structure & Strict Zero-NULL Totality
 

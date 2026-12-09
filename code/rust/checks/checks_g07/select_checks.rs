@@ -17,7 +17,7 @@
 //!         chains, and paths relative to the file or its crate. A named directory watches
 //!         everything under it;
 //!       - Lean imports of every watched Lean file;
-//!       - entries declared in `anomalon/omega_engine_operations/operations/cicd/local_ci/declared_deps.json`, for dependencies no
+//!       - entries declared in `anomalon/omega_engine/operations/operations/cicd/local_ci/declared_deps.json`, for dependencies no
 //!         static reading can recover.
 //!   * DAG edge: a node whose lean_file / receipt_json / rust_module is in reach selects the
 //!     node's checks.
@@ -628,7 +628,7 @@ impl Repo {
     }
 
     pub fn declared_deps(&self) -> BTreeMap<String, Vec<String>> {
-        let text = self.read("anomalon/omega_engine_operations/operations/cicd/local_ci/declared_deps.json");
+        let text = self.read("anomalon/omega_engine/operations/operations/cicd/local_ci/declared_deps.json");
         let data: serde_json::Value = serde_json::from_str(&text).unwrap_or(serde_json::Value::Null);
         data.as_object()
             .into_iter()
@@ -1163,7 +1163,7 @@ mod tests {
         assert!(deps.contains("code/rust/checks/checks_g07/Cargo.toml"));
         let deps = repo.rs_dependencies("code/rust/checks/checks_g07/select_checks.rs");
         assert!(deps.contains("code/rust/checks/checks_g07/gated_execution.rs"), "{deps:?}");
-        assert!(deps.contains("anomalon/omega_engine_operations/operations/cicd/local_ci/declared_deps.json"), "{deps:?}");
+        assert!(deps.contains("anomalon/omega_engine/operations/operations/cicd/local_ci/declared_deps.json"), "{deps:?}");
         assert!(deps.contains("code/rust/checks/common/Cargo.toml"), "{deps:?}");
     }
 

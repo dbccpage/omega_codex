@@ -12,7 +12,7 @@ use std::{
 
 const LEAN: &str = "lean4/AutoP";
 const RECEIPT: &str = concat!(
-    "anomalon/omega_engine_operations/operations/cicd/receipts/u0_decision_memory/",
+    "anomalon/omega_engine/operations/operations/cicd/receipts/u0_decision_memory/",
     "s3_lean_receipt.json",
 );
 const MODULES: &[&str] = &["Values", "Relations", "Core", "Boundary", "Semantics"];
@@ -297,7 +297,7 @@ pub fn run(root: &Path, dir: &Path) -> Value {
         "lake-manifest.json",
         "code/rust/Cargo.toml",
         "code/rust/Cargo.lock",
-        "anomalon/omega_engine_operations/operations/cicd/gates.toml",
+        "anomalon/omega_engine/operations/operations/cicd/gates.toml",
         "code/rust/autop/autop_s2/Cargo.toml",
         "code/rust/autop/autop_s1/Cargo.toml",
         "code/rust/autop/autop_s2/contract.json",

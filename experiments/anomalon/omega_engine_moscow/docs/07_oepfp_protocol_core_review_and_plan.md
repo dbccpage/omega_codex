@@ -1,4 +1,4 @@
-# Review & Migration Plan: `004_oepfp` and `anomalon/omega_engine_pfp` Protocol Core
+# Review & Migration Plan: `004_oepfp` and `anomalon/omega_engine/pfp` Protocol Core
 
 **AuthorityEffect:** None.  
 **GenesisEffect:** None.  

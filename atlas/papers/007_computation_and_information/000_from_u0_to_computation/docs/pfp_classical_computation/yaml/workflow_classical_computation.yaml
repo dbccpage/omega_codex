@@ -1,5 +1,5 @@
 # WF_ZJHC_CLASSICAL_COMPUTATION — PFP Workflow Specification
-# Adapted from anomalon/omega_engine_pfp/infrastructure/yaml/prompts/finite_qm/workflow.yaml
+# Adapted from anomalon/omega_engine/pfp/infrastructure/yaml/prompts/finite_qm/workflow.yaml
 # and proposal_fidelity_protocol_pfp/workflows (WF2, WF3, WF9, WF15, WF54, WF55, WF56).
 schema_id: omega.pfp.classical-computation.workflow.v1
 workflow_id: WF_ZJHC_CLASSICAL_COMPUTATION

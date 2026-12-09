@@ -28,12 +28,12 @@ Name new subfolders in lower snake case too. Use `evidence/` in a new claim bund
 For an intentional folder addition or retirement, update the folder rows in the layout register and review its role. Stage a verified move before refreshing the count. A rename is a layout change even when both the file count and content stay the same.
 
 ```sh
-python -B -m anomalon.omega_engine_operations.operations.dag.derivation_layout refresh
-python -B -m anomalon.omega_engine_operations.operations.dag.derivation_layout check
-python -B -m anomalon.omega_engine_operations.operations.dag.derivation_layout check --revision HEAD
+python -B -m anomalon.omega_engine.operations.operations.dag.derivation_layout refresh
+python -B -m anomalon.omega_engine.operations.operations.dag.derivation_layout check
+python -B -m anomalon.omega_engine.operations.operations.dag.derivation_layout check --revision HEAD
 ```
 
-The required local gate runs this check for changes to the derivation tree, register or checker. A prospective change updates the register in the same PR. The manifest checks names and counts. Claim statements and evidence receipts retain their own validators and hashes. [Local gates](../anomalon/omega_engine_operations/operations/cicd/gates.toml)
+The required local gate runs this check for changes to the derivation tree, register or checker. A prospective change updates the register in the same PR. The manifest checks names and counts. Claim statements and evidence receipts retain their own validators and hashes. [Local gates](../anomalon/omega_engine/operations/operations/cicd/gates.toml)
 
 ## Search identity
 

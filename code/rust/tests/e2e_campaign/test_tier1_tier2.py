@@ -6,7 +6,7 @@ Derived strictly from:
   - code/rust/stub_specs.json
   - code/rust/missing_candidates.json
   - code/rust/cluster_verdicts.json
-  - anomalon/omega_engine_operations/operations/cicd/gates.toml
+  - anomalon/omega_engine/operations/operations/cicd/gates.toml
   - TEST_INFRA.md
 
 Run via `runner.py` or directly:
