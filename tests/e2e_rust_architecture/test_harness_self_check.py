@@ -486,8 +486,8 @@ class TestHarnessSelfCheck(unittest.TestCase):
             fixtures.inject_f12_stale_consumer_path(repo_root, consumer="zed")
             fixtures.inject_f07_stale_mub_ownership(repo_root)
             cons_bad = {c.consumer: c for c in harness.verify_consumer_paths(repo_root)}
-            self.assertFalse(cons_bad["operations/cicd/gates.toml"].valid)
-            self.assertFalse(cons_bad["operations/dag/taxonomy/reviewed_language_pairs.json"].valid)
+            self.assertFalse(cons_bad["anomalon/omega_engine_operations/operations/cicd/gates.toml"].valid)
+            self.assertFalse(cons_bad["anomalon/omega_engine_operations/operations/dag/taxonomy/reviewed_language_pairs.json"].valid)
             self.assertFalse(cons_bad["zed_witnessed_pairs"].valid)
             self.assertFalse(cons_bad["code/rust/core/contracts/mub_domain_ownership.rs"].valid)
 
@@ -1247,7 +1247,7 @@ class TestHarnessSelfCheck(unittest.TestCase):
                 '# fake comment: math/mub/math and math/mub/n6_cover\nCOVER = "code/rust/math/mub"\n',
                 encoding="utf-8",
             )
-            pairs_json = repo_root / "operations/dag/taxonomy/reviewed_language_pairs.json"
+            pairs_json = repo_root / "anomalon/omega_engine_operations/operations/dag/taxonomy/reviewed_language_pairs.json"
             pairs_doc = json.loads(pairs_json.read_text(encoding="utf-8"))
             pairs_doc[0]["evidence"] = ["code/rust/core/kernel/Cargo.toml"]
             pairs_json.write_text(json.dumps(pairs_doc, indent=2), encoding="utf-8")
@@ -1257,7 +1257,7 @@ class TestHarnessSelfCheck(unittest.TestCase):
             self.assertFalse(cons["apps/codex_reader/chat_api/infrastructure/rust_gate_adapter.py"].valid)
             self.assertFalse(cons["apps/codex_search/atlas/infrastructure/git_dag_projection.py"].valid)
             self.assertFalse(cons["atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/check_dual_home_parity.py"].valid)
-            self.assertFalse(cons["operations/dag/taxonomy/reviewed_language_pairs.json"].valid)
+            self.assertFalse(cons["anomalon/omega_engine_operations/operations/dag/taxonomy/reviewed_language_pairs.json"].valid)
 
         # 2. Expanded inject_f09_private_primitive, inject_f07_n6_cover_float_token("as f64"), and arch-gate strict
         with tempfile.TemporaryDirectory(prefix="omega_self20_gate_") as tmp:
@@ -1517,13 +1517,13 @@ class TestHarnessSelfCheck(unittest.TestCase):
             self.assertFalse(c_ad_bad["apps/codex_reader/chat_api/infrastructure/rust_gate_adapter.py"].valid)
 
             # reviewed_language_pairs.json: null evidence and mismatched rust.path dir rejected
-            pairs_json = repo_root / "operations/dag/taxonomy/reviewed_language_pairs.json"
+            pairs_json = repo_root / "anomalon/omega_engine_operations/operations/dag/taxonomy/reviewed_language_pairs.json"
             orig_pairs = json.loads(pairs_json.read_text(encoding="utf-8"))
             bad_null = json.loads(json.dumps(orig_pairs))
             bad_null[0]["evidence"] = None
             pairs_json.write_text(json.dumps(bad_null, indent=2), encoding="utf-8")
             c_p1 = {c.consumer: c for c in harness.verify_consumer_paths(repo_root)}
-            self.assertFalse(c_p1["operations/dag/taxonomy/reviewed_language_pairs.json"].valid)
+            self.assertFalse(c_p1["anomalon/omega_engine_operations/operations/dag/taxonomy/reviewed_language_pairs.json"].valid)
 
             bad_dir = json.loads(json.dumps(orig_pairs))
             kernel_rs = repo_root / "code/rust/core/kernel/lib.rs"
@@ -1532,7 +1532,7 @@ class TestHarnessSelfCheck(unittest.TestCase):
             bad_dir[0]["rust"]["symbols"] = [{"name": "omega_mub_math::crate_ready", "line": 1}]
             pairs_json.write_text(json.dumps(bad_dir, indent=2), encoding="utf-8")
             c_p2 = {c.consumer: c for c in harness.verify_consumer_paths(repo_root)}
-            self.assertFalse(c_p2["operations/dag/taxonomy/reviewed_language_pairs.json"].valid)
+            self.assertFalse(c_p2["anomalon/omega_engine_operations/operations/dag/taxonomy/reviewed_language_pairs.json"].valid)
 
             # zed_witnessed_pairs: deleted engine_solvers and core/kernel hijack rejected
             zed_mf = (
@@ -1863,7 +1863,7 @@ class TestHarnessSelfCheck(unittest.TestCase):
             )
             self.assertFalse(harness._check_rust_gate_adapter_consumer(repo_root).valid)
 
-            pairs_json = repo_root / "operations/dag/taxonomy/reviewed_language_pairs.json"
+            pairs_json = repo_root / "anomalon/omega_engine_operations/operations/dag/taxonomy/reviewed_language_pairs.json"
             orig_pairs = json.loads(pairs_json.read_text(encoding="utf-8"))
             for mut in ({"rust": None}, {"rust": {**orig_pairs[0]["rust"], "symbols": []}}):
                 pairs_json.write_text(json.dumps([dict(orig_pairs[0], **mut)]), encoding="utf-8")
@@ -2109,7 +2109,7 @@ class TestHarnessSelfCheck(unittest.TestCase):
                 adapter_py.write_text(bad_ad, encoding="utf-8")
                 self.assertFalse(harness._check_rust_gate_adapter_consumer(repo_root).valid, msg=bad_ad)
 
-            gates_toml = repo_root / "operations/cicd/gates.toml"
+            gates_toml = repo_root / "anomalon/omega_engine_operations/operations/cicd/gates.toml"
             gates_toml.write_text(
                 '[[gate]]\nid = "eq_stale"\ndisposition = "REQUIRED"\n'
                 'run = ["cargo", "test", "--offline", "--manifest-path=code/rust/src/ravera_dfm/Cargo.toml"]\n'
@@ -2391,7 +2391,7 @@ class TestHarnessSelfCheck(unittest.TestCase):
                 adapter_py.write_text(bad_ad, encoding="utf-8")
                 self.assertFalse(harness._check_rust_gate_adapter_consumer(repo_root).valid, msg=bad_ad)
 
-            gates_toml = repo_root / "operations/cicd/gates.toml"
+            gates_toml = repo_root / "anomalon/omega_engine_operations/operations/cicd/gates.toml"
             for bad_gates_toml in (
                 (
                     '[[gate]]\nid = "str_run_only"\ndisposition = "REQUIRED"\n'
@@ -2788,7 +2788,7 @@ class TestHarnessSelfCheck(unittest.TestCase):
             )
             self.assertFalse(harness._check_rust_gate_adapter_consumer(repo_root).valid)
 
-            gates_toml = repo_root / "operations/cicd/gates.toml"
+            gates_toml = repo_root / "anomalon/omega_engine_operations/operations/cicd/gates.toml"
             for bad_g in (
                 (
                     '[[gate]]\nid = "bash_lc"\ndisposition = "REQUIRED"\n'
@@ -3162,7 +3162,7 @@ class TestHarnessSelfCheck(unittest.TestCase):
         # 2. Group B: gates.toml env flags + */src/**, method ordering, self._setup, @classmethod, inheritance
         with tempfile.TemporaryDirectory(prefix="omega_self27_cons_") as tmp:
             repo_root = fixtures.build_clean_target_repo(Path(tmp), generate_lockfile=False)
-            gates_toml = repo_root / "operations/cicd/gates.toml"
+            gates_toml = repo_root / "anomalon/omega_engine_operations/operations/cicd/gates.toml"
             for bad_g in (
                 (
                     '[[gate]]\nid = "env_u"\ndisposition = "REQUIRED"\n'

@@ -1,0 +1,87 @@
+{
+  "schema": "omega.finite-hermitian-spectrum.migration.v1",
+  "authority_effect": "None",
+  "source_commit_before_changes": "3ce16b9ca7cd89f9bc16e08113fae0a8615aae0f",
+  "source": "omega_engine/crates_rs/omega_functional/src/quantum_gaps.rs",
+  "file_contract": "omega_engine_governance/contracts/contracts_omega_engine_crates/functional/finite_hermitian_spectrum.contract.yaml",
+  "mathematical_declarations": [
+    {
+      "source": "omega_engine_governance/contracts/contracts_omega_engine_crates/mathematics/quantum_mechanics/quantum_gap_functional.contract.yaml",
+      "projection": "omega_engine/crates_rs/omega_contracts/src/contract_canonical_definitions/math/quantum_gap_functional.contract.yaml",
+      "sha256": "b32bf26b57038db4f1b16fe4ce3fad069d05205363485209f310b232b5600d5d",
+      "disposition": "RETAIN_EXISTING_REVIEWED_SHAPE_ONLY_IDENTITY",
+      "nonclaim": "The mathematical declaration does not grant exact spectral, physical or operational-completeness evidence."
+    },
+    {
+      "source": "omega_engine_governance/contracts/contracts_omega_engine_crates/mathematics/quantum_mechanics/quantum_gaps.contract.yaml",
+      "projection": "omega_engine/crates_rs/omega_contracts/src/contract_canonical_definitions/math/quantum_gaps.contract.yaml",
+      "sha256": "a43d378ee70343b5d3fa5aa81d12bbc97e1d88681b02ec4557d5af9098c96191",
+      "disposition": "RETAIN_EXISTING_REVIEWED_SHAPE_ONLY_IDENTITY",
+      "nonclaim": "The mathematical declaration does not grant exact spectral, physical or operational-completeness evidence."
+    }
+  ],
+  "fixture": {
+    "path": "omega_engine/crates_rs/omega_functional/tests/fixtures/finite_hermitian_spectrum.json",
+    "sha256": "e4942bf229af9e66eef86efdd99f8e8440e8b64913c03ba9f560d70b50ccdfb1",
+    "cases": 6,
+    "independent_method": "Exact integer diagonal levels or exact Hermitian 2x2 characteristic polynomial checked with Python Fraction; no eigensolver or native output used by the oracle.",
+    "native_test": "quantum_gaps::tests::independent_integer_fixtures_match_every_level_and_spacing"
+  },
+  "legacy": {
+    "path": "omega_engine/crates/functional/quantum_gaps.py",
+    "sha256": "da9038e058b597217cb9b7171cfe850d42ff7a61954454d197c817db7a92bf24",
+    "disposition": "RETAIN_UNCHANGED_PENDING_OWNED_CAPABILITY_MIGRATION",
+    "queries": [
+      {
+        "literal": "functional.quantum_gaps",
+        "hits": []
+      },
+      {
+        "literal": "from .quantum_gaps import",
+        "hits": [
+          "omega_engine/crates/functional/__init__.py"
+        ]
+      },
+      {
+        "literal": "commutator_gap",
+        "hits": [
+          "omega_engine/crates/functional/__init__.py",
+          "omega_engine/crates/functional/quantum_gaps.py"
+        ]
+      },
+      {
+        "literal": "TransportAmplitude",
+        "hits": [
+          "omega_engine/crates/functional/quantum_gaps.py"
+        ]
+      }
+    ],
+    "findings": [
+      "commutator_gap compares probability representations of differently ordered operators; it is not Hamiltonian spectral spacing",
+      "commutator_gap_density has matrix shape/finite admission but no density positivity, normalization or operator unitarity admission",
+      "legacy TransportAmplitude uses a numerical positive-cosine average, absolute eigenvalue sum and a shift divided by pi; it is not the full governed path/cochain transport seam",
+      "no executable shim or spectral-gap alias replaces these different capabilities"
+    ],
+    "nonclaim": "Literal source matches are not a complete dynamic import, entrypoint or transitive migration inventory."
+  },
+  "numerical_policy": {
+    "max_dimension_ceiling": 256,
+    "max_iterations_ceiling": 100000,
+    "tolerance_interval": [
+      "f64::EPSILON",
+      "1e-6"
+    ],
+    "exact_input_Hermitian_equality": true,
+    "normalization": "Maximum absolute real or imaginary component, or one for zero matrix; nonzero scaling underflow refused.",
+    "eigenpair_validation": "Componentwise residual bounded by validation_tolerance times max(1, normalized matrix infinity norm); pairwise conjugate inner products checked against identity.",
+    "precision_claim": "Finite floating-representation diagnostics only; no exact root, global rounding bound, physical interpretation or canonical degenerate basis."
+  },
+  "open_obligations": [
+    "distinguishability and path/cochain transport declarations still require real native implementations",
+    "functional-layer-boundary mathematical corpora differ in lifecycle, doctrine, operational vocabulary and missing dependency closure; its projection stays explicitly unreconciled",
+    "complete remaining 254 projection reconciliations and governed source bindings",
+    "independent arbitrary floating matrix spectral certification is not implemented",
+    "legacy operation-order diagnostics and provider/native workload migration remain required",
+    "measurement promotion, actor/council enforcement and full M1-M5 acceptance remain open"
+  ]
+}

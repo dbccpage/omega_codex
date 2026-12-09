@@ -1,0 +1,189 @@
+name: pr-fast
+on:
+  pull_request:
+  workflow_dispatch:
+concurrency:
+  group: pr-fast-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  route:
+    # P0 routing: choose lanes from changed files, with no toolchain installs.
+    name: Route (changed files)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      engine: ${{ steps.plan.outputs.engine }}
+      web: ${{ steps.plan.outputs.web }}
+      dev_tests: ${{ steps.plan.outputs.dev_tests }}
+      integration: ${{ steps.plan.outputs.integration }}
+      providers: ${{ steps.plan.outputs.providers }}
+      wdp: ${{ steps.plan.outputs.wdp }}
+      host: ${{ steps.plan.outputs.build_host }}
+      example: ${{ steps.plan.outputs.build_example }}
+      notebooks: ${{ steps.plan.outputs.notebooks }}
+      paper_tools: ${{ steps.plan.outputs.paper_tools }}
+      alpha_source: ${{ steps.plan.outputs.alpha_source }}
+    env:
+      BASE_REF: ${{ github.event.pull_request.base.sha || 'origin/main' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Select lanes
+        id: plan
+        run: python -m omega_engine_operations.use_cases.cicd.pr_fast_gate --base "$BASE_REF" --plan --plan-output "$RUNNER_TEMP/ci-plan.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: development-selection
+          path: ${{ runner.temp }}/ci-plan.json
+          retention-days: 7
+  fast-gate:
+    name: Fast gate (changed files)
+    needs: route
+    if: needs.route.outputs.engine == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      CARGO_PROFILE_DEV_DEBUG: "0"
+      CARGO_BUILD_JOBS: "2"
+      BASE_REF: ${{ github.event.pull_request.base.sha || 'origin/main' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: .github/requirements/*.txt
+      - name: Set shared native target directory
+        shell: bash
+        run: echo "CARGO_TARGET_DIR=$RUNNER_TEMP/anomalon-native-target" >> "$GITHUB_ENV"
+      - name: Cache Rust integrity tools
+        uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
+        with:
+          workspaces: omega_engine/crates_rs
+          cache-targets: false
+          cache-directories: ${{ runner.temp }}/anomalon-native-target
+          shared-key: development
+      - name: Install integrity tools
+        run: python -m pip install -r .github/requirements/ci-minimal.txt
+      - name: Install pilot evidence toolchain
+        # Match the retained Linux evidence; never rebind it silently in CI.
+        run: |
+          rustup toolchain install 1.97.0 --profile minimal
+          echo "RUSTUP_TOOLCHAIN=1.97.0" >> "$GITHUB_ENV"
+      - name: Fetch locked pilot dependency closure
+        # The evidence checker stays offline; a clean runner must first have
+        # the pilot's dependencies, not only omega_contracts' build closure.
+        run: cargo fetch --locked --manifest-path omega_engine/crates_rs/Cargo.toml
+      - name: Install selected test dependencies
+        if: needs.route.outputs.dev_tests == 'true'
+        run: python -m pip install -r .github/requirements/ci-tests.txt
+      - name: Install notebook dependencies
+        if: needs.route.outputs.dev_tests == 'true' && needs.route.outputs.notebooks == 'true'
+        run: python -m pip install -r .github/requirements/ci-notebooks.txt
+      - name: Install selected paper tools
+        if: needs.route.outputs.dev_tests == 'true' && needs.route.outputs.paper_tools == 'true'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends pandoc texlive-xetex texlive-latex-extra texlive-fonts-recommended fonts-lmodern
+          python -m pip install 'PyMuPDF>=1.24.4'
+      - name: Provision pinned alpha source
+        if: needs.route.outputs.dev_tests == 'true' && needs.route.outputs.alpha_source == 'true'
+        run: |
+          git init "$RUNNER_TEMP/alpha-engine-source"
+          git -C "$RUNNER_TEMP/alpha-engine-source" remote add origin https://github.com/dbccpage/19L57G1.git
+          git -C "$RUNNER_TEMP/alpha-engine-source" fetch --depth 1 origin 45bb09864f9b52ed5ecf66e977ca81f0ed623de7
+          git -C "$RUNNER_TEMP/alpha-engine-source" checkout --detach FETCH_HEAD
+          echo "ALPHA_ENGINE_SOURCE_CLONE=$RUNNER_TEMP/alpha-engine-source" >> "$GITHUB_ENV"
+      - name: Fast gate
+        run: python -m omega_engine_operations.use_cases.cicd.pr_fast_gate --base "$BASE_REF" --lane dev --no-web
+  web:
+    # P1 product: anomalon_web and everything web_dependencies.json names.
+    name: Web product checks
+    needs: route
+    if: needs.route.outputs.web == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      BASE_REF: ${{ github.event.pull_request.base.sha || 'origin/main' }}
+      NEXT_TELEMETRY_DISABLED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: omega_engine_applications/anomalon_web/.nvmrc
+          cache: npm
+          cache-dependency-path: omega_engine_applications/anomalon_web/package-lock.json
+      - name: Install web dependencies
+        working-directory: omega_engine_applications/anomalon_web
+        run: npm ci
+      - name: Web checks
+        run: python -m omega_engine_operations.use_cases.cicd.pr_fast_gate --base "$BASE_REF" --web-only
+  integration:
+    needs: [route, fast-gate]
+    if: needs.route.outputs.integration == 'true'
+    uses: ./.github/workflows/provider-contracts.yml
+    with:
+      base_ref: ${{ github.event.pull_request.base.sha || 'origin/main' }}
+      provider_suite: ${{ needs.route.outputs.providers == 'true' }}
+      build_host: ${{ needs.route.outputs.host == 'true' }}
+      build_example: ${{ needs.route.outputs.example == 'true' }}
+      notebooks: ${{ needs.route.outputs.notebooks == 'true' }}
+      paper_tools: ${{ needs.route.outputs.paper_tools == 'true' }}
+      alpha_source: ${{ needs.route.outputs.alpha_source == 'true' }}
+      run_selected: true
+  wdp:
+    # WDP contracts do not depend on the engine lane's result; wait only on routing.
+    needs: route
+    if: needs.route.outputs.wdp == 'true'
+    uses: ./.github/workflows/wdp-paper-contract.yml
+  development:
+    name: Development CI
+    if: always()
+    needs: [route, fast-gate, web, integration, wdp]
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Require all selected lanes
+        env:
+          RESULTS: ${{ toJSON(needs) }}
+        run: |
+          python - <<'PY'
+          import json, os
+          results = json.loads(os.environ["RESULTS"])
+          if results["route"]["result"] != "success":
+              raise SystemExit("Routing failed; no lane selection to trust")
+          expected = results["route"].get("outputs", {})
+          lanes = {"fast-gate": "engine", "web": "web", "integration": "integration", "wdp": "wdp"}
+          # Fail closed on a missing or malformed selection: an empty output
+          # would otherwise skip every lane and leave this job green.
+          bad = [lane for lane in lanes.values() if expected.get(lane) not in ("true", "false")]
+          if bad:
+              raise SystemExit("Routing outputs missing or invalid: " + ", ".join(bad))
+          if "true" not in (expected["engine"], expected["web"]):
+              raise SystemExit("Routing selected neither the engine nor the web lane")
+          failed = [name for name, job in results.items() if job["result"] not in ("success", "skipped")]
+          failed += [job for job, lane in lanes.items() if expected[lane] == "true" and results[job]["result"] != "success"]
+          if failed:
+              raise SystemExit("Selected CI lanes failed: " + ", ".join(failed))
+          print("Selected development checks passed; release verification is separate.")
+          PY

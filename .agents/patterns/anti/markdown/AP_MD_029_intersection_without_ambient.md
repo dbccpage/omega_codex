@@ -28,7 +28,7 @@ A markdown sentence writes an intersection of two objects that the same text has
 
 Historical review text. This digest did not reopen either manuscript and did not rerun the recorded checks.
 
-`_ic/darpa/research/reviews/representation_abundance_publication_review_20261008/review.md`, reviewed 2026-10-08 at `c33fb25be7f7bb340eb7345d90134dc116bac244`:
+`intelligence_community/darpa/research/reviews/representation_abundance_publication_review_20261008/review.md`, reviewed 2026-10-08 at `c33fb25be7f7bb340eb7345d90134dc116bac244`:
 
 > The displayed consequence
 > $$\operatorname{im}d_0\cap H^1(G,\mathbb Q)=\{0\}$$
@@ -38,7 +38,7 @@ Historical review text. This digest did not reopen either manuscript and did not
 
 That review's typed replacement is: every exact cochain represents the zero class, $[d_0f]=0$ in $H^1(G,\mathbb Q)$. It also allows an intersection with a harmonic representative subspace after a declared inner product. That alternative is not the displayed formula.
 
-`_ic/darpa/research/reviews/paper027_publication_review_20261008/review.md`, same date and commit:
+`intelligence_community/darpa/research/reviews/paper027_publication_review_20261008/review.md`, same date and commit:
 
 > §3.1, line 183: write the disjointness of the injection images inside $T$:
 > $$\operatorname{im}(\operatorname{inl})\cap\operatorname{im}(\operatorname{inr})=\varnothing.$$

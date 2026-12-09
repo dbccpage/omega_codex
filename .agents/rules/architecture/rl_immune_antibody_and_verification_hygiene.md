@@ -4,7 +4,7 @@ paths:
   - "omega_engine_woland/**"
   - "omega_engine_prompt_civilization/**"
   - "omega_engine_operads/**"
-  - "_ic/**"
+  - "intelligence_community/**"
   - "**/*antibod*"
 ---
 

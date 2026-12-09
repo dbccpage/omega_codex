@@ -1,0 +1,32 @@
+# Bounded nightly health checks. Full verification is an explicit release action.
+name: symbol-game-pr
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+concurrency:
+  group: symbol-game-nightly-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  health:
+    name: Nightly census and CI tooling
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: .github/requirements/ci-minimal.txt
+      - run: python -m pip install -r .github/requirements/ci-minimal.txt
+      - name: Census CLI import and argument parsing
+        run: python -c "from omega_engine_operations.use_cases.verification.symbol_game_attack_surface import main; raise SystemExit(main())" --help
+      # The unavailable historical Git-object replay remains in release verification.
+      - name: Census fixtures and CI routing regressions
+        run: python -m pytest -q -o addopts='' --import-mode=importlib -k 'not test_shipped_manifest_rebuilds_byte_for_byte_from_its_pinned_commit' omega_engine_operations/tests/unit/test_symbol_game_attack_surface.py omega_engine_operations/tests/cicd/test_pr_fast_gate.py

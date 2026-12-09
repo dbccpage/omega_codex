@@ -299,36 +299,82 @@ def test_verify_zip_fails_closed(tmp_path: Path):
     assert missing["matched_python_modules"] == []
 
 
+def _sha256_text(text: str) -> str:
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
+
+
 def test_verify_zip_cross_checks_checksum_manifest_and_descriptions(tmp_path: Path):
     """When SHA256SUMS or docs/descriptions.md exists, missing members fail closed."""
     paper_dir = tmp_path / "paper"
     paper_dir.mkdir()
     docs_dir = paper_dir / "docs"
     docs_dir.mkdir()
-    (docs_dir / "descriptions.md").write_text("Zenodo descriptions\n", encoding="utf-8")
+    code_bytes = "x = 1\n"
+    desc_bytes = "Zenodo descriptions\n"
+    (docs_dir / "descriptions.md").write_text(desc_bytes, encoding="utf-8")
     (paper_dir / "SHA256SUMS").write_text(
-        "abc12345  docs/descriptions.md\n"
-        "def67890  code/quantum_lattice.py\n",
+        f"{_sha256_text(desc_bytes)}  docs/descriptions.md\n"
+        f"{_sha256_text(code_bytes)}  code/quantum_lattice.py\n",
         encoding="utf-8",
     )
     zip_path = paper_dir / "paper.zip"
-    # Create zip missing docs/descriptions.md
     with zipfile.ZipFile(zip_path, "w") as archive:
-        archive.writestr("code/quantum_lattice.py", "x = 1\n")
+        archive.writestr("code/quantum_lattice.py", code_bytes)
 
     manifest = _bound_manifest(["code/quantum_lattice.py"], [])
     receipt = verify_zip_against_manifest(zip_path, manifest)
     assert receipt["status"] == "FAIL"
     assert "docs/descriptions.md" in receipt["missing_paths"]
 
-    # Now create complete zip
     with zipfile.ZipFile(zip_path, "w") as archive:
-        archive.writestr("code/quantum_lattice.py", "x = 1\n")
-        archive.writestr("docs/descriptions.md", "Zenodo descriptions\n")
+        archive.writestr("code/quantum_lattice.py", code_bytes)
+        archive.writestr("docs/descriptions.md", desc_bytes)
 
     receipt_pass = verify_zip_against_manifest(zip_path, manifest)
     assert receipt_pass["status"] == "PASS"
     assert "docs/descriptions.md" not in receipt_pass["missing_paths"]
+    assert receipt_pass["digest_mismatches"] == []
+
+
+def test_verify_zip_rejects_tampered_and_undeclared_members(tmp_path: Path):
+    """A trusted checksum manifest rejects changed bytes and extra members."""
+    paper_dir = tmp_path / "paper"
+    paper_dir.mkdir()
+    code_bytes = "x = 1\n"
+    (paper_dir / "SHA256SUMS").write_text(
+        f"{_sha256_text(code_bytes)}  code/quantum_lattice.py\n",
+        encoding="utf-8",
+    )
+    zip_path = paper_dir / "paper.zip"
+    manifest = _bound_manifest(["code/quantum_lattice.py"], [])
+
+    with zipfile.ZipFile(zip_path, "w") as archive:
+        archive.writestr("code/quantum_lattice.py", "x = 2\n")
+    tampered = verify_zip_against_manifest(zip_path, manifest)
+    assert tampered["status"] == "FAIL"
+    assert tampered["digest_mismatches"] == ["code/quantum_lattice.py"]
+
+    with zipfile.ZipFile(zip_path, "w") as archive:
+        archive.writestr("code/quantum_lattice.py", code_bytes)
+        archive.writestr("extra.py", "payload\n")
+    extra = verify_zip_against_manifest(zip_path, manifest)
+    assert extra["status"] == "FAIL"
+    assert extra["undeclared_members"] == ["extra.py"]
+
+    (paper_dir / "SHA256SUMS").write_text(
+        "not-a-digest  code/quantum_lattice.py\n",
+        encoding="utf-8",
+    )
+    malformed = verify_zip_against_manifest(zip_path, manifest)
+    assert malformed["status"] == "FAIL"
+    assert "malformed" in malformed["error"]
+
+    (paper_dir / "SHA256SUMS").write_text("\n", encoding="utf-8")
+    with zipfile.ZipFile(zip_path, "w") as archive:
+        archive.writestr("code/quantum_lattice.py", "x = 2\n")
+    emptied = verify_zip_against_manifest(zip_path, manifest)
+    assert emptied["status"] == "FAIL"
+    assert "does not cover" in emptied["error"]
 
 
 def test_pdf_symbol_is_not_an_exact_match(tmp_path: Path):

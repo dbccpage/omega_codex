@@ -75,7 +75,7 @@ fn e4_exact_proof_reuse_and_custody() {
     let root = repo_root();
     let m: serde_json::Value = serde_json::from_slice(
         &std::fs::read(
-            root.join("operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_local_quotient_source_custody.json"),
+            root.join("anomalon/omega_engine_operations/operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_local_quotient_source_custody.json"),
         )
         .unwrap(),
     )

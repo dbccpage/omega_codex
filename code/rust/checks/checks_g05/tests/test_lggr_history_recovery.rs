@@ -29,7 +29,7 @@ const LEAN_DIR: &str = "lean4/DerivationSources/N08Succession/LggrHistoryRecover
 const INPUTS_SHA: &str = "871e6ab10d574dc40fff7d74ee67c0835d277bd4cd57ac06d93f87cf9aacec57";
 fn verify_inputs() {
     let root = repo_root();
-    let raw = fs::read_to_string(root.join("operations/cicd/receipts/derivation_source_layout/lggr_history_recovery_inputs.json"))
+    let raw = fs::read_to_string(root.join("anomalon/omega_engine_operations/operations/cicd/receipts/derivation_source_layout/lggr_history_recovery_inputs.json"))
         .unwrap()
         .replace("\r\n", "\n");
     assert_eq!(sha256_hex(raw.as_bytes()), INPUTS_SHA, "manifest binding");

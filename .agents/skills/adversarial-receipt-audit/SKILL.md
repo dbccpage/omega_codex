@@ -43,11 +43,11 @@ AuthorityEffect: None.
   tests to the actual invocation and source module; duplicate snapshots and generated
   families share review and are not independent corroboration.
 
-Source examples: [Pilot 22 contract](../../../_ic/nara/historical/oewas007/research/briefs/pfp_expansion/pilot22_typed_engine/revision2/candidate/README.md)
-and [Hodge probe correction](../../../_ic/nara/historical/oewas007/research/briefs/pfp_migration/hodge_companion_research/critics/stage7/review_activity.json).
+Source examples: [Pilot 22 contract](../../../intelligence_community/nara/historical/oewas007/research/briefs/pfp_expansion/pilot22_typed_engine/revision2/candidate/README.md)
+and [Hodge probe correction](../../../intelligence_community/nara/historical/oewas007/research/briefs/pfp_migration/hodge_companion_research/critics/stage7/review_activity.json).
 These are historical examples, not fresh execution results.
 
-The [Deep Researcher probe corrections](../../../_ic/nara/historical/oewas007/research/briefs/deep_researcher_v0_1/early_failed_probe.md)
+The [Deep Researcher probe corrections](../../../intelligence_community/nara/historical/oewas007/research/briefs/deep_researcher_v0_1/early_failed_probe.md)
 retain the invalid negative fixture and a deep-input check that depended on
 interpreter recursion. Explicit input depth/node limits belong to the declared
 parser contract; incidental interpreter limits do not define it. This guidance

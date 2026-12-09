@@ -16,7 +16,7 @@ Parent: [Multi-Source Intelligence Metabolism](../../../../../rules/architecture
 
 > **Comprehensive Ingestion & 7-Way Structural Lifting:**
 >
-> 1. **Four Canonical Source Queues:** The intelligence digestion pipeline admits four primary source queues under `_ic/`:
+> 1. **Four Canonical Source Queues:** The intelligence digestion pipeline admits four primary source queues under `intelligence_community/`:
 >    - `darpa/woland/runs/`: Dialectical bout executions and StructureBench quad bundles (`run_bundle`).
 >    - `darpa/research/runs/`: Research loop controller runs (`WF_RESEARCH_PFP`) (`research_run`).
 >    - `nga/omc_dags/`: Operadic morphism calculus reports (`omc_dag_report`).
@@ -30,4 +30,4 @@ Parent: [Multi-Source Intelligence Metabolism](../../../../../rules/architecture
 >    - Multicategory morphism mappings -> `.agents/skill_operads/` (`composition_matrix.json`).
 >    - Ambient invariant policies -> `.agents/rules/<domain>/` (with four-host parity).
 >    - Swarm role specifications -> `.agents/agents/`.
-> 4. **Terminal Archival Boundary:** A source file or directory reaches the terminal gate if and only if the Obstruction Exhaustion Predicate ($\|\text{Obstruction}\| = 0$) evaluates to true. Once certified by `omega_intelligence`, it is relocated to `_ic/nara/_archive/<source_class>/<run_id>--<source_id[:16]>` and indexed in `archive_manifest.json`.
+> 4. **Terminal Archival Boundary:** A source file or directory reaches the terminal gate if and only if the Obstruction Exhaustion Predicate ($\|\text{Obstruction}\| = 0$) evaluates to true. Once certified by `omega_intelligence`, it is relocated to `intelligence_community/nara/_archive/<source_class>/<run_id>--<source_id[:16]>` and indexed in `archive_manifest.json`.

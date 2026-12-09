@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="4.371" timestamp="2026-09-05T02:11:23.605070-04:00" hostname="OOUTWIRE"><testcase classname="omega_engine_operations.tests.unit.test_omega_contract_projections" name="test_generation_validates_every_input_before_creating_any_output[source]" time="0.049"><failure message="AssertionError: assert 0 == 2&#10; +  where 0 = &lt;function main at 0x00000285BE60BB60&gt;(['generate', '--root', 'C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\...aign-evidence\\generation-mutations-36b362-001\\source-digest\\pytest-tmp\\popen-gw0\\test_generation_validates_ever0'])&#10; +    where &lt;function main at 0x00000285BE60BB60&gt; = gate.main">corpus = (WindowsPath('C:/Users/a343o/.codex/visualizations/2026/09/01/01a05ec1-d080-7fc1-80cc-4ebdac839985/omega-campaign-evid...a256': '465aa8809a38da14db36a8e8ae2f3ab0d630fa72416ffe4ea26d5916541aa234', 'disposition': 'RECONCILIATION_REQUIRED'}]})
+bad_input = 'source'
+capsys = &lt;_pytest.capture.CaptureFixture object at 0x00000285FCFAAF90&gt;
+
+    @pytest.mark.parametrize("bad_input", ["source", "pending", "unexpected", "directory-target", "missing-parent"])
+    def test_generation_validates_every_input_before_creating_any_output(corpus, bad_input, capsys):
+        root, manifest = corpus
+        (root / TARGET).unlink()
+        if bad_input == "source":
+            write(root, SOURCE, RAW + b"# changed source\n")
+        elif bad_input == "pending":
+            (root / PENDING).unlink()
+            other = gate.PROJECTIONS + "reference2.yaml"
+            write(root, other, b"another pending input\n")
+            manifest["unreconciled"].append({"projection": other, "sha256": digest(b"another pending input\n"), "disposition": "RECONCILIATION_REQUIRED"})
+            save(root, manifest)
+        elif bad_input == "unexpected":
+            write(root, gate.PROJECTIONS + "rogue.yaml", b"unaccounted: true\n")
+        elif bad_input == "directory-target":
+            (root / TARGET).mkdir()
+        else:
+            (root / TARGET).parent.rmdir()
+&gt;       assert gate.main(["generate", "--root", str(root)]) == 2
+E       AssertionError: assert 0 == 2
+E        +  where 0 = &lt;function main at 0x00000285BE60BB60&gt;(['generate', '--root', 'C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\...aign-evidence\\generation-mutations-36b362-001\\source-digest\\pytest-tmp\\popen-gw0\\test_generation_validates_ever0'])
+E        +    where &lt;function main at 0x00000285BE60BB60&gt; = gate.main
+
+omega_engine_operations\tests\unit\test_omega_contract_projections.py:294: AssertionError</failure></testcase></testsuite></testsuites>

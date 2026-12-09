@@ -1,0 +1,9 @@
+--- a/omega_engine_operating_system/adapters/rust_host/ffi.py
++++ b/omega_engine_operating_system/adapters/rust_host/ffi.py
+@@ -92,0 +93,3 @@
++# Mirrors the existing native local-CI action ceiling; the policy screen retains its own bound.
++LOCAL_CI_RUNTIME_MAX_REQUEST_BYTES: Final[int] = 8 * 1024 * 1024 + 4096
++
+@@ -312,0 +316,2 @@
++    if action == "local_ci_gate_evaluate":
++        return LOCAL_CI_RUNTIME_MAX_REQUEST_BYTES

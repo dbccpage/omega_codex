@@ -1,0 +1,28 @@
+{
+  "pinned": [
+    "NON_IDENTIFIER_MODULE::omega_engine/crates/symbol_game/_docs/_the_symbol_game_history/oe_uros_mssn_full_example(1).py",
+    "SHADOW_CRATE_PAIR::omega_engine/crates/representation|omega_engine/crates/representation_theory",
+    "SHADOW_MODULE_BODY::omega_engine/crates/abstract_algebra_theory/lawvere_impossibility.py|omega_engine/crates/linear_algebra_theory/lawvere_impossibility.py",
+    "SHADOW_MODULE_BODY::omega_engine/crates/abstract_algebra_theory/lie_algebras.py|omega_engine/crates/linear_algebra_theory/lie_algebras.py",
+    "SHADOW_MODULE_BODY::omega_engine/crates/abstract_algebra_theory/smith_normal_form.py|omega_engine/crates/linear_algebra_theory/smith_normal_form.py",
+    "SHADOW_MODULE_BODY::omega_engine/crates/boundary/base/bnd_base.py|omega_engine/crates/boundary/boundary.py",
+    "SHADOW_MODULE_BODY::omega_engine/crates/carrier/base/car_base.py|omega_engine/crates/carrier/carrier.py",
+    "SHADOW_MODULE_BODY::omega_engine/crates/category_theory/functor.py|omega_engine/crates/category_theory/functor_runtime.py",
+    "SHADOW_MODULE_BODY::omega_engine/crates/discrete_deformation_algebra/base/dda_base.py|omega_engine/crates/discrete_deformation_algebra/dda.py",
+    "SHADOW_MODULE_BODY::omega_engine/crates/diagnostic/base/diag_base.py|omega_engine/crates/diagnostic/diagnostic.py",
+    "SHADOW_MODULE_BODY::omega_engine/crates/evaluated_path_kernels_local_green_global_red/base/epk_base.py|omega_engine/crates/evaluated_path_kernels_local_green_global_red/epk.py",
+    "SHADOW_MODULE_BODY::omega_engine/crates/lift/base/lift_base.py|omega_engine/crates/lift/lift.py",
+    "SHADOW_MODULE_BODY::omega_engine/crates/measurement/base/meas_base.py|omega_engine/crates/measurement/measurement.py",
+    "SHADOW_MODULE_BODY::omega_engine/crates/observable/base/obsv_base.py|omega_engine/crates/observable/observable.py",
+    "SHADOW_MODULE_BODY::omega_engine/crates/observer/base/obsr_base.py|omega_engine/crates/observer/observer.py",
+    "SHADOW_MODULE_BODY::omega_engine/crates/packet/base/pkt_base.py|omega_engine/crates/packet/packet.py",
+    "SHADOW_MODULE_BODY::omega_engine/crates/prompt_civilization/infrastructure/json_wire.py|omega_engine/crates/prompt_civilization/json_wire.py",
+    "SHADOW_MODULE_BODY::omega_engine/crates/replay/base/rply_base.py|omega_engine/crates/replay/replay.py",
+    "SHADOW_MODULE_BODY::omega_engine/crates/residuals/base/res_base.py|omega_engine/crates/residuals/residuals.py",
+    "SHADOW_MODULE_BODY::omega_engine/crates/solver/solv_omega_engine_solver_of_solvers/obstruction_evaluator.py|omega_engine/crates/solver/solv_omega_engine_solver_of_solvers/solv_obstruction_evaluator.py",
+    "SHADOW_MODULE_BODY::omega_engine/crates/symbol_game/_docs/_the_symbol_game_history/oe_uros_mssn_full_example(1).py|omega_engine/crates/symbol_game/_docs/_the_symbol_game_history/oe_uros_mssn_full_example.py",
+    "SHADOW_MODULE_BODY::omega_engine/crates/type/base/typ_base.py|omega_engine/crates/type/type.py",
+    "SHADOW_MODULE_BODY::omega_engine/crates/witness/base/wit_base.py|omega_engine/crates/witness/witness.py"
+  ],
+  "schema_version": "omega.operations.module_shadow_scan.report.v1"
+}

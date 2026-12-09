@@ -55,7 +55,14 @@ owns cross-file agreement and delegates every term question to it.
 
 `COHERENT`, `REGISTRY_SIGNATURE_DRIFT`, `CAPABILITY_ESCAPE`, `PROSE_JSON_DRIFT`.
 
+## Canonical Operad & Terms Parity Notes
+
+- Closed `C_10` base colours plus 8 `OP-18` settled subcolours (`Audit.hype_hits`, `Audit.lint_diff`, `Audit.sfh_findings`, `Audit.shadow_violations`, `Audit.layout_findings`, `Audit.verdict`, `Code.purged`, `Ledger.source_hashes`).
+- Lifecycle facet 5 of 5 is `TermsFacet` (`Unheld`, `Held`, `Retired`), replacing legacy `AdmissionFacet` (`Unadmitted` / `Admitted`) while preserving backward-compatible alias mapping.
+- `DdcOp` trace alphabet is fixed at 8 canonical letters (`E, R, C, I, Λ, D, M, T`); legacy `"CP"` motif is replaced by `"CM"`.
+- Woland bounds: `<= 3` injected operands (`<= 1200` tokens), 5-seat blind handoff (`Construct`/`Discriminate` isolated before `Check`/`Critique`/`Integrate`), 7 perimeter stages, exact rational/integer math (zero floats), `AuthorityEffect: None`.
+
 ## Nonclaims
 
-Coherence is not correctness. Four files can agree perfectly on a colouring that
-is wrong for the skill.
+Coherence is not correctness. Four files can agree on all declared rows for a colouring that
+is wrong for the skill. Holds only on declared `Terms` (`holds_on` / `supplies_terms` / `Receipt`).

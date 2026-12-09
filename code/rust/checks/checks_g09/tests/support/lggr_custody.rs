@@ -4,7 +4,7 @@ use serde_json::Value;
 use std::path::{Path, PathBuf};
 
 const RUST_PINS: &str = include_str!(
-    "../../../../../../../operations/cicd/receipts/derivation_source_layout/lggr_rust_inputs.tsv"
+    "../../../../../../anomalon/omega_engine_operations/operations/cicd/receipts/derivation_source_layout/lggr_rust_inputs.tsv"
 );
 
 pub fn input_path(root: &Path, recorded: &str) -> PathBuf {
@@ -36,7 +36,7 @@ pub fn check_text(root: &Path, entry: &Value) {
         std::fs::read_to_string(input_path(root, path)).unwrap_or_else(|e| panic!("{path}: {e}"));
     let mut text = source.replace("\r\n", "\n");
     if path.starts_with("code/rust/spine/information") && path.ends_with(".rs") {
-        let layout = include_str!("../../../../../../dag/derivation_layout.tsv");
+        let layout = include_str!("../../../../../dag/derivation_layout.tsv");
         for line in layout.lines().skip(1) {
             let fields: Vec<_> = line.split('\t').collect();
             if fields[3] == "lean-source" && text.contains(fields[1]) {

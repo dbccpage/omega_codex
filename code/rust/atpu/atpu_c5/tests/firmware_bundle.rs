@@ -18,7 +18,7 @@ const INPUTS: [&str; 8] = [
 const HISTORICAL_BUNDLE: &str =
     "dag/derivations/integration/omega_products_2026-11-13/s4/firmware";
 const VERIFICATION_BUNDLE: &str =
-    "operations/cicd/receipts/u0_decision_memory/firmware";
+    "anomalon/omega_engine_operations/operations/cicd/receipts/u0_decision_memory/firmware";
 fn root() -> PathBuf {
     PathBuf::from(env!("CARGO_MANIFEST_DIR"))
         .ancestors()

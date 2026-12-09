@@ -18,9 +18,6 @@ bounded_contexts:
   - canonical_root: omega_engine_woland
     single_root_enforced: true
     description: Dialectical prosecution engine and Socratic verification swarm
-  - canonical_root: omega_engine_research_papers
-    single_root_enforced: true
-    description: CODA and mathematical paper companion modules
   - canonical_root: omega_engine_education
     single_root_enforced: false
     description: Education estate. Uses the core/realizations/applications/verification documentation layout.

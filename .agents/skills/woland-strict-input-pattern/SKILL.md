@@ -4,7 +4,7 @@ description: "Repair structured ingress with explicit typed refusals while prese
 metadata:
   omega-arity: "1"
   omega-contract: "omega_engine_operads/catalog/contracts/v1/lessons/woland-strict-input-pattern.json"
-  omega-contracts-digest: "sha256:e459b0eaf5ad27db4dda4ece648312c9e20d6e2a38ed98be19f818fc39cf5817"
+  omega-contracts-digest: "sha256:14a594f4cd26b999efdef814e2b217f110d373612f5efb40a3d3bd8bf1534ecd"
   omega-generated: "oewas.typed-capability.v1"
   omega-kind: "helpful_pattern"
   omega-residual: "unknown"
@@ -56,7 +56,7 @@ Any malformed structure (such as unexpected scalars, malformed step dictionaries
 
 Ordered signature: `(code: Code) -> code: Code`.
 
-Contracts: `sha256:e459b0eaf5ad27db4dda4ece648312c9e20d6e2a38ed98be19f818fc39cf5817`.
+Contracts: `sha256:14a594f4cd26b999efdef814e2b217f110d373612f5efb40a3d3bd8bf1534ecd`.
 
 Source admission: `Unadmitted`. AuthorityEffect: None.
 This on-demand instruction package does not install an ambient rule, execute a detector or activate an antibody.

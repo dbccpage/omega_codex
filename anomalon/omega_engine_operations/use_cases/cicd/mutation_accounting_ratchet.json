@@ -1,0 +1,8 @@
+{
+  "schema": "omega.mutation_accounting_ratchet.v1",
+  "authority_effect": "None",
+  "pins": {
+    "tautology": 306,
+    "accounting": 3059
+  }
+}

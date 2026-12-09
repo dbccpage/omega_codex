@@ -1098,9 +1098,50 @@ def _binding_zip_path(binding: str) -> str:
     return binding.split(":", 1)[0].replace("\\", "/").lstrip("./")
 
 
-def _zip_contains(namelist: List[str], required: str) -> bool:
-    suffix = "/" + required
-    return any(name.replace("\\", "/") in (required, ) or name.replace("\\", "/").endswith(suffix) for name in namelist)
+def _normalize_archive_path(raw: str) -> Optional[str]:
+    """Repository-relative archive path, or None when the path can escape."""
+
+    text = raw.replace("\\", "/").strip()
+    if text.startswith("./"):
+        text = text[2:]
+    if not text or text.startswith("/") or re.match(r"^[A-Za-z]:", text):
+        return None
+    parts: List[str] = []
+    for part in text.split("/"):
+        if part in ("", "."):
+            continue
+        if part == "..":
+            return None
+        parts.append(part)
+    if not parts:
+        return None
+    return "/".join(parts)
+
+
+def _parse_checksum_manifest(text: str) -> Tuple[Dict[str, str], List[str]]:
+    """Return digest-by-path and fail-closed parse errors. Digests are retained."""
+
+    entries: Dict[str, str] = {}
+    errors: List[str] = []
+    for line_no, line in enumerate(text.splitlines(), start=1):
+        stripped = line.strip()
+        if not stripped or stripped.startswith("#"):
+            continue
+        parts = stripped.split(None, 1)
+        path = None
+        digest = ""
+        if len(parts) == 2:
+            digest, raw_path = parts
+            path = _normalize_archive_path(raw_path.strip().lstrip("*").strip())
+        digest_ok = len(digest) == 64 and all(c in "0123456789abcdefABCDEF" for c in digest)
+        if path is None or not digest_ok:
+            errors.append(f"malformed checksum line {line_no}")
+            continue
+        if path in entries:
+            errors.append(f"duplicate checksum path {path}")
+            continue
+        entries[path] = digest.lower()
+    return entries, errors
 
 
 def verify_zip_against_manifest(
@@ -1108,11 +1149,15 @@ def verify_zip_against_manifest(
     manifest: PaperCompositionManifest,
     receipt_path: Optional[Path] = None,
     checksum_manifest_path: Optional[Path] = None,
+    expected_zip_sha256: Optional[str] = None,
 ) -> Dict[str, Any]:
-    """PASS only when every manifest code or lean binding and checksum manifest entry is in the zip.
+    """PASS only when bound paths and checksum entries match the zip member bytes.
 
-    Records the SHA-256 of the zip bytes. A manifest with no bindings fails.
-    An unrelated Python file does not satisfy a missing bound path.
+    A checksum manifest entry is satisfied only when exactly one member has that
+    normalized path and the SHA-256 of its uncompressed bytes equals the declared
+    digest. When a checksum manifest is present, members outside the allowed set
+    fail the receipt. ``zip_sha256`` records the submitted archive and is not
+    itself a verification; pass ``expected_zip_sha256`` to require one.
     """
     if not zip_path.is_file():
         raise FileNotFoundError(f"Release zip not found: {zip_path}")
@@ -1120,11 +1165,10 @@ def verify_zip_against_manifest(
     required: List[str] = []
     for entry in list(manifest.formulas.values()) + list(manifest.claims.values()):
         for binding in list(entry.code_bindings) + list(entry.lean_bindings):
-            path = _binding_zip_path(binding)
+            path = _normalize_archive_path(_binding_zip_path(binding))
             if path and path not in required:
                 required.append(path)
 
-    # Cross-check against SHA256SUMS or MANIFEST.sha256 if available
     manifest_source = checksum_manifest_path
     if manifest_source is None:
         cand1 = zip_path.parent / "SHA256SUMS"
@@ -1134,49 +1178,100 @@ def verify_zip_against_manifest(
         elif cand2.is_file():
             manifest_source = cand2
 
-    manifest_files: List[str] = []
-    if manifest_source and manifest_source.is_file():
-        for line in manifest_source.read_text(encoding="utf-8").splitlines():
-            line = line.strip()
-            if not line or line.startswith("#"):
-                continue
-            parts = line.split(None, 1)
-            if len(parts) == 2:
-                rel = parts[1].strip().lstrip("*")
-                manifest_files.append(rel)
-                if rel not in required:
-                    required.append(rel)
+    checksums: Dict[str, str] = {}
+    parse_errors: List[str] = []
+    checksum_manifest_present = bool(manifest_source and manifest_source.is_file())
+    if checksum_manifest_present and manifest_source is not None:
+        checksums, parse_errors = _parse_checksum_manifest(
+            manifest_source.read_text(encoding="utf-8")
+        )
+        for rel in checksums:
+            if rel not in required:
+                required.append(rel)
 
-    # Check that docs/descriptions.md is bundled if present on disk
     desc_path = zip_path.parent / "docs" / "descriptions.md"
     if desc_path.is_file() and "docs/descriptions.md" not in required:
         required.append("docs/descriptions.md")
 
+    observed_zip_sha256 = hashlib.sha256(zip_path.read_bytes()).hexdigest()
+    groups: Dict[str, List[str]] = {}
+    illegal_members: List[str] = []
+    digest_mismatches: List[str] = []
     with zipfile.ZipFile(zip_path, "r") as zf:
         namelist = zf.namelist()
+        for name in namelist:
+            if name.endswith("/"):
+                continue
+            normalized = _normalize_archive_path(name)
+            if normalized is None:
+                illegal_members.append(name)
+                continue
+            groups.setdefault(normalized, []).append(name)
+        for rel, expected in checksums.items():
+            members = groups.get(rel, [])
+            if len(members) != 1:
+                continue
+            actual = hashlib.sha256(zf.read(members[0])).hexdigest()
+            if actual != expected:
+                digest_mismatches.append(rel)
 
-    present = [path for path in required if _zip_contains(namelist, path)]
+    ambiguous = sorted(path for path, members in groups.items() if len(members) > 1)
+    present = [
+        path for path in required if path in groups and path not in ambiguous
+    ]
     missing = [path for path in required if path not in present]
+    allowed = set(required)
+    undeclared = (
+        sorted(path for path in groups if path not in allowed)
+        if checksum_manifest_present
+        else []
+    )
     receipt: Dict[str, Any] = {
         "paper_id": manifest.paper_id,
         "manuscript_version": manifest.manuscript_version,
         "zip_path": str(zip_path),
-        "zip_sha256": hashlib.sha256(zip_path.read_bytes()).hexdigest(),
+        "zip_sha256": observed_zip_sha256,
         "verified_utc": datetime.now(timezone.utc).isoformat(),
         "total_zip_files": len(namelist),
         "required_paths": required,
         "matched_python_modules": [path for path in present if path.endswith(".py")],
         "matched_lean_modules": [path for path in present if path.endswith(".lean")],
         "missing_paths": missing,
+        "digest_mismatches": digest_mismatches,
+        "undeclared_members": undeclared,
         "status": "FAIL",
     }
-    if manifest_files:
+    if checksum_manifest_present and manifest_source is not None:
         receipt["checksum_manifest_file"] = str(manifest_source)
-        receipt["manifest_files_count"] = len(manifest_files)
-    if not required:
-        receipt["error"] = "Manifest has no code or lean bindings to verify."
-    elif missing:
-        receipt["error"] = "Release zip is missing bound or manifest paths: " + ", ".join(missing)
+        receipt["manifest_files_count"] = len(checksums)
+    problems: List[str] = []
+    if not required and not checksums:
+        problems.append("Manifest has no code or lean bindings to verify.")
+    if parse_errors:
+        problems.append("Checksum manifest is malformed: " + "; ".join(parse_errors))
+    if missing:
+        problems.append("Release zip is missing bound or manifest paths: " + ", ".join(missing))
+    if ambiguous:
+        problems.append("Release zip has ambiguous members: " + ", ".join(ambiguous))
+    if illegal_members:
+        problems.append("Release zip has illegal member names: " + ", ".join(illegal_members))
+    if digest_mismatches:
+        problems.append(
+            "Release zip member digests do not match the checksum manifest: "
+            + ", ".join(digest_mismatches)
+        )
+    if undeclared:
+        problems.append("Release zip has undeclared members: " + ", ".join(undeclared))
+    if checksum_manifest_present:
+        uncovered = [path for path in required if path not in checksums]
+        if uncovered:
+            problems.append(
+                "Checksum manifest does not cover required paths: " + ", ".join(uncovered)
+            )
+    if expected_zip_sha256 is not None and observed_zip_sha256 != expected_zip_sha256.lower():
+        problems.append("Release zip digest does not match the trusted archive digest.")
+    if problems:
+        receipt["error"] = " ".join(problems)
     else:
         receipt["status"] = "PASS"
 

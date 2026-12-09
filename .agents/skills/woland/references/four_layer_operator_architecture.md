@@ -190,7 +190,7 @@ The swarm generates typed residuals. OEWAS routes the residual to specialized ca
 | Measured Residual Sort | Primary Operator | Routed OEWAS Skill Package | Primary Function |
 |:---|:---|:---|:---|
 | `syntax_hygiene_residual` | `E_hygiene` | deterministic pre-filter | Schema, UTF-8, AST, duplicate check |
-| `presentation_gauge_residual` | `E_divergent_proposer` | `ow-bureau-gauge-breaks` | 9-dot gauge break & surprise injection |
+| `presentation_gauge_residual` | `E_divergent_proposer` | `auto-obstruction-hunter` | 9-dot gauge break & surprise injection |
 | `isolation_residual` | `E_structural_critic` | `techne-code-contracts-adversary` | Assumption inversion & boundary attack |
 | `executable_runtime_residual` | `E_yankee_solver` | `techne-code-python-principal-developer` / `techne-code-rust-principal-developer` | Working code & executable test synthesis |
 | `exactness_witness_residual` | `E_formal` | `governance-exact-solvers` / `governance-lean4-estate` | Exact rational arithmetic & Lean 4 replay |

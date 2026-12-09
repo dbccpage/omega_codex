@@ -54,7 +54,7 @@ const LEAN_DIR: &str = "lean4/DerivationSources/N09Information/LggrRationalDuali
 const INPUTS_SHA: &str = "a8983ffe1f3a2c119132a89105f7e17b406efd962af8f762ae25848e79ab697b";
 fn verify_inputs() {
     let root = repo_root();
-    let raw = fs::read_to_string(root.join("operations/cicd/receipts/derivation_source_layout/lggr_rational_duality_inputs.json"))
+    let raw = fs::read_to_string(root.join("anomalon/omega_engine_operations/operations/cicd/receipts/derivation_source_layout/lggr_rational_duality_inputs.json"))
         .unwrap()
         .replace("\r\n", "\n");
     assert_eq!(

@@ -1,0 +1,458 @@
+# ==============================================================================
+# Canonical 52-Point Severe Zenodo Republication Checklist & Evidence Catalog
+#
+# AuthorityEffect: None.
+#
+# Canonical specification for the 52 verification obligations across 9 evidence
+# channels (A through I) governing mathematical research paper packages.
+# ==============================================================================
+
+schema_version: "omega.paper-republication-checklist.v1"
+catalog_origin: "canonical A-I obligations from omega-paper-review-swarm"
+authority_effect: "None"
+
+configuration:
+  max_file_bytes: 67108864 # 64 MiB
+  max_payload_bytes: 268435456 # 256 MiB
+  max_path_length: 250
+  cache_directories:
+    - ".git"
+    - ".lake"
+    - ".venv"
+    - "venv"
+    - "__pycache__"
+    - ".pytest_cache"
+    - ".mypy_cache"
+    - ".ruff_cache"
+    - ".ipynb_checkpoints"
+    - "htmlcov"
+    - "target"
+  required_files:
+    - "README.md"
+    - "LICENSE"
+    - "MANIFEST.sha256"
+    - "SHA256SUMS"
+    - "zenodo_metadata.json"
+  required_change_log_suffix: "_change_log.md"
+  required_claim_ledger_suffix: "_claim_ledger.md"
+
+channels:
+  A:
+    name: "Release identity and inventory"
+    description: "Deposit envelope purity, regular files, paths, two-way manifest parity, and deterministic ZIP packaging"
+  B:
+    name: "Mathematical manuscript"
+    description: "Mathematical definitions, domains, proof step adequacy, adversarial cases, and claim hygiene"
+  C:
+    name: "Rendered PDF"
+    description: "PDF parsing, extracted text normalization, title/version/date identity, and visual inspection"
+  D:
+    name: "Claim ledger and cross-file claim bijection"
+    description: "Nonempty unique claim IDs, claim ledger bidirectional mapping, and explicit pytest bindings"
+  E:
+    name: "Executable code and tests"
+    description: "Code and test packaging layout, subprocess test execution, coverage, adversarial tamper attacks, and linting"
+  F:
+    name: "Notebooks"
+    description: "Jupyter notebook cell JSON schema, stored execution counts, fresh headless replay, and user path purity"
+  G:
+    name: "Lean formalization"
+    description: "Lake configuration, toolchain pinning, proof builds without sorry, and imported axiom reports"
+  H:
+    name: "Reproducibility and release verification"
+    description: "Local verification instructions, current evidence binding, release byte immutability, and clean archive extraction"
+  I:
+    name: "Publication metadata and authorization"
+    description: "Zenodo metadata fields, license artifacts, version/concept DOI relations, and author publication sign-off"
+
+checks:
+  # ----------------------------------------------------------------------------
+  # Channel A: Release identity and inventory
+  # ----------------------------------------------------------------------------
+  - id: "A01"
+    channel: "A"
+    method: "static"
+    requirement: "Regular files and safe relative paths"
+    description: "Snapshot contains only regular files with canonical relative names; cache directories pruned before descent."
+    detail: "Snapshot contains only regular files with canonical relative names; cache directories were pruned before descent."
+
+  - id: "A02"
+    channel: "A"
+    method: "static"
+    requirement: "Paths fit the declared Windows depth limit"
+    description: "All audited absolute paths must fit within 250 characters to prevent Win32 MAX_PATH failures."
+    detail: "All audited absolute paths must fit 250 characters."
+
+  - id: "A03"
+    channel: "A"
+    method: "static"
+    requirement: "Canonical manuscript and release companions exist"
+    description: "Monograph markdown, README, LICENSE, checksum manifests, metadata, exactly 1 claim ledger, and change log exist."
+    detail: "Required canonical companion files, claim ledger, and change log must exist."
+
+  - id: "A04"
+    channel: "A"
+    method: "static"
+    requirement: "Two-way manifest file sets agree"
+    description: "MANIFEST.sha256 matches non-archive package payload, and SHA256SUMS matches payload plus MANIFEST.sha256."
+    detail: "Compared both complete file sets with the actual snapshot."
+
+  - id: "A05"
+    channel: "A"
+    method: "static"
+    requirement: "Every manifest digest matches current bytes"
+    description: "Every file declared in MANIFEST.sha256 and SHA256SUMS matches its calculated SHA-256 digest."
+    detail: "Every declared file digest matches current on-disk bytes."
+
+  - id: "A06"
+    channel: "A"
+    method: "static"
+    requirement: "Checksum manifests exclude themselves and outer archives"
+    description: "No self-reference in MANIFEST.sha256 or SHA256SUMS and no outer release ZIP in manifest payloads."
+    detail: "No self-reference or release ZIP is checksum payload."
+
+  - id: "A07"
+    channel: "A"
+    method: "static"
+    requirement: "ZIP members are unique regular files matching the payload"
+    description: "Root release ZIP contains unique Unix regular files exactly matching the package payload without extra files."
+    detail: "Compared unique regular ZIP member names, sizes and every byte with current payload."
+
+  - id: "A08"
+    channel: "A"
+    method: "static"
+    requirement: "Declared release version and date agree across available metadata"
+    description: "Declared semver version and publication date match across monograph, metadata, pyproject, and README."
+    detail: "Compared normalized version and date across available publication metadata."
+
+  # ----------------------------------------------------------------------------
+  # Channel B: Mathematical manuscript
+  # ----------------------------------------------------------------------------
+  - id: "B01"
+    channel: "B"
+    method: "review"
+    requirement: "Definitions, domains and hypotheses are mathematically adequate"
+    description: "Independent human or domain expert review of mathematical rigor and carrier definitions."
+    detail: "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+
+  - id: "B02"
+    channel: "B"
+    method: "review"
+    requirement: "Proof steps establish the stated conclusions"
+    description: "Review of theorem and lemma proofs ensuring steps establish the claimed bounds without gaps."
+    detail: "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+
+  - id: "B03"
+    channel: "B"
+    method: "review"
+    requirement: "Degenerate and adversarial mathematical cases were examined"
+    description: "Evaluation of boundary cases, trivial kernels, empty subgraphs, and adversarial configurations."
+    detail: "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+
+  - id: "B04"
+    channel: "B"
+    method: "review"
+    requirement: "Evidence ceilings match all substantive claims"
+    description: "Adherence to claim hygiene; claims must not exceed empirical or mechanized evidence boundaries."
+    detail: "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+
+  - id: "B05"
+    channel: "B"
+    method: "review"
+    requirement: "Citations resolve to the claimed external works and support their use"
+    description: "Bibliographic citations are followable and correctly support the cited propositions."
+    detail: "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+
+  - id: "B06"
+    channel: "B"
+    method: "review"
+    requirement: "Limitations and open obligations remain explicit"
+    description: "Manuscript explicitly documents model limitations, finite vs continuum scope, and open obligations."
+    detail: "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+
+  # ----------------------------------------------------------------------------
+  # Channel C: Rendered PDF
+  # ----------------------------------------------------------------------------
+  - id: "C01"
+    channel: "C"
+    method: "static"
+    requirement: "Deposited PDF parses and contains pages"
+    description: "Deposited PDF parses cleanly, contains >0 pages, valid metadata, and no unexpanded alert or authority dialect."
+    detail: "Deposited PDF parses cleanly and contains verified pages."
+
+  - id: "C02"
+    channel: "C"
+    method: "static"
+    requirement: "PDF text includes the declared title, version and date"
+    description: "Normalized title, version, and date are found in extracted PDF text; avoids conflicting version strings."
+    detail: "Compared normalized title/version/date with extracted PDF text; layout remains a review obligation."
+
+  - id: "C03"
+    channel: "C"
+    method: "static"
+    requirement: "TeX source exists and avoids a generated maketitle block"
+    description: "Matching TeX monograph source exists without unstyled \\maketitle or missing glyphs; Markdown files obey MD004 (dash unordered list style, no asterisks) and MD034 (no bare URLs) without linter suppressions."
+    detail: "TeX source exists, avoids a generated maketitle block, and Markdown MD004/MD034 checks pass."
+
+  - id: "C04"
+    channel: "C"
+    method: "execution"
+    requirement: "Current source regenerates the deposited publication content"
+    description: "Executing XeLaTeX on the TeX source produces text identical to the deposited PDF."
+    detail: "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+
+  - id: "C05"
+    channel: "C"
+    method: "review"
+    requirement: "Every PDF page was visually inspected"
+    description: "Visual inspection of all PDF pages to ensure formatting, margins, figure placements, and typography."
+    detail: "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+
+  # ----------------------------------------------------------------------------
+  # Channel D: Claim ledger and cross-file claim bijection
+  # ----------------------------------------------------------------------------
+  - id: "D01"
+    channel: "D"
+    method: "static"
+    requirement: "Claim ledger has nonempty unique identifiers"
+    description: "Claim ledger has unique identifiers matching ^[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)+ and no loose dual box bounds."
+    detail: "Claim ledger identifiers are non-empty, unique, and avoid loose uniform dual box bounds."
+
+  - id: "D02"
+    channel: "D"
+    method: "review"
+    requirement: "Material claims and evidence map in both directions"
+    description: "Bidirectional mapping audit ensuring every material claim has evidence and all evidence supports a claim."
+    detail: "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+
+  - id: "D03"
+    channel: "D"
+    method: "static"
+    requirement: "Explicit pytest references resolve to local functions"
+    description: "Every test_*.py::test_* reference in the claim ledger resolves to a discoverable function or class method."
+    detail: "Every pytest reference in the claim ledger resolves to a local discoverable test function."
+
+  - id: "D04"
+    channel: "D"
+    method: "review"
+    requirement: "Formal statements match prose and ledger scope"
+    description: "Formal statement review ensuring mechanized and code statements match prose explanations and ledger scope."
+    detail: "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+
+  - id: "D05"
+    channel: "D"
+    method: "execution"
+    requirement: "Advertised numerical metrics match actual collection and results"
+    description: "Re-execution of data collection and benchmarking to reproduce advertised metrics exactly."
+    detail: "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+
+  # ----------------------------------------------------------------------------
+  # Channel E: Executable code and tests
+  # ----------------------------------------------------------------------------
+  - id: "E01"
+    channel: "E"
+    method: "static"
+    requirement: "Python tests use the package code/tests location"
+    description: "Python test files are housed within code/tests or code/test_*.py with zero test files at the root tests/."
+    detail: "Named test files under code/tests or code/test_*.py; no execution inferred."
+
+  - id: "E02"
+    channel: "E"
+    method: "execution"
+    requirement: "Named tests pass within bounded subprocess runs"
+    description: "Subprocess pytest execution of package tests completes with return code 0."
+    detail: "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+
+  - id: "E03"
+    channel: "E"
+    method: "execution"
+    requirement: "Runtime line and branch coverage meet the declared threshold"
+    description: "Line and branch test coverage measurement against package domain logic."
+    detail: "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+
+  - id: "E04"
+    channel: "E"
+    method: "execution"
+    requirement: "Exact arithmetic and malformed inputs pass adversarial checks"
+    description: "Adversarial testing with malformed inputs, edge cases, and arithmetic boundary conditions."
+    detail: "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+
+  - id: "E05"
+    channel: "E"
+    method: "execution"
+    requirement: "Certificate and verifier tamper attacks fail for intended reasons"
+    description: "Tamper attack injection into certificates and solver witnesses to verify fail-closed behavior."
+    detail: "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+
+  - id: "E06"
+    channel: "E"
+    method: "execution"
+    requirement: "Declared lint and type gates pass"
+    description: "Execution of static linters (Ruff) and type checkers without warnings or errors."
+    detail: "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+
+  - id: "E07"
+    channel: "E"
+    method: "static"
+    requirement: "Pytest sources do not directly import notebook execution clients"
+    description: "Test sources do not import nbclient, papermill, nbconvert or testbook directly."
+    detail: "Test sources do not import notebook execution frameworks directly."
+
+  - id: "E08"
+    channel: "E"
+    method: "execution"
+    requirement: "Documented installation and imports work in isolation"
+    description: "Package installation and module imports verified in a clean, isolated virtual environment."
+    detail: "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+
+  # ----------------------------------------------------------------------------
+  # Channel F: Notebooks
+  # ----------------------------------------------------------------------------
+  - id: "F01"
+    channel: "F"
+    method: "static"
+    requirement: "Notebook JSON has supported cell structure"
+    description: "Companion Jupyter notebooks parse as valid JSON with format >= 4 and well-formed cell lists."
+    detail: "Notebook parses as valid JSON with supported cell structure."
+
+  - id: "F02"
+    channel: "F"
+    method: "static"
+    requirement: "Stored code cells have execution counts and no error outputs"
+    description: "Stored code cells have positive integer execution counts and no error or traceback outputs."
+    detail: "Stored code cells have execution counts and no error outputs."
+
+  - id: "F03"
+    channel: "F"
+    method: "execution"
+    requirement: "Fresh replay matches deposited notebook outputs"
+    description: "Headless notebook re-execution via nbclient reproduces deposited cell outputs."
+    detail: "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+
+  - id: "F04"
+    channel: "F"
+    method: "static"
+    requirement: "Notebook code has no machine-specific absolute user paths"
+    description: "Notebook code contains no machine-specific paths (/home/, /Users/, C:\\Users\\, /tmp/, /var/)."
+    detail: "Notebook code contains no machine-specific absolute user paths."
+
+  - id: "F05"
+    channel: "F"
+    method: "execution"
+    requirement: "Notebooks execute independently with the declared interpreter"
+    description: "Companion notebooks execute to completion without external network access or unstated dependencies."
+    detail: "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+
+  # ----------------------------------------------------------------------------
+  # Channel G: Formal Lean 4 Mechanization
+  # ----------------------------------------------------------------------------
+  - id: "G01"
+    channel: "G"
+    method: "static"
+    requirement: "Claimed Lean project has one local top-level Lake configuration"
+    description: "Exactly one lakefile.lean or lakefile.toml exists at the top level of lean4/."
+    detail: "Lean project has exactly one local top-level Lake configuration."
+
+  - id: "G02"
+    channel: "G"
+    method: "static"
+    requirement: "Lean toolchain is pinned to a version or commit"
+    description: "lean-toolchain file exists under lean4/ and declares a pinned version or commit."
+    detail: "Lean toolchain is pinned to a version or commit."
+
+  - id: "G03"
+    channel: "G"
+    method: "static"
+    requirement: "Lean source scan finds no unresolved proof escape hatches"
+    description: "Lean sources contain zero sorry, admit, or cheat keywords in proof blocks."
+    detail: "Lean source scan finds no unresolved proof escape hatches."
+
+  - id: "G04"
+    channel: "G"
+    method: "execution"
+    requirement: "The pinned Lean project actually builds"
+    description: "lake build ObserverVisibility or target library completes with return code 0."
+    detail: "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+
+  - id: "G05"
+    channel: "G"
+    method: "static"
+    requirement: "A nonempty axiom report excludes platform target triples"
+    description: "A nonempty axiom report exists, avoids platform target triples, and references declared axioms."
+    detail: "A nonempty axiom report excludes platform target triples."
+
+  - id: "G06"
+    channel: "G"
+    method: "review"
+    requirement: "Actual theorem census and imported axioms match supported claims"
+    description: "Census audit verifying theorem declarations, imports, and foundational axioms match prose claims."
+    detail: "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+
+  # ----------------------------------------------------------------------------
+  # Channel H: Reproducibility and release verification
+  # ----------------------------------------------------------------------------
+  - id: "H01"
+    channel: "H"
+    method: "static"
+    requirement: "README supplies local verification instructions"
+    description: "README provides reproducible local verification commands (e.g. python verify_deposit.py)."
+    detail: "README supplies local verification instructions."
+
+  - id: "H02"
+    channel: "H"
+    method: "review"
+    requirement: "Command evidence is current and bound to exact reviewed inputs"
+    description: "Audit ensuring command receipts and provenance evidence bind to exact current package hashes."
+    detail: "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+
+  - id: "H03"
+    channel: "H"
+    method: "execution"
+    requirement: "Clean archive extraction reproduces the claimed workflow"
+    description: "Extracting the release ZIP in a clean temporary directory reproduces all checks."
+    detail: "Requires independent execution evidence; file presence or a claimed PASS is insufficient."
+
+  - id: "H04"
+    channel: "H"
+    method: "static"
+    requirement: "Release bytes remain unchanged throughout this audit"
+    description: "Recomputed complete snapshot after audit matches initial snapshot digest bit-for-bit."
+    detail: "Recomputed complete snapshot after inspection; compared path/size/digest identity."
+
+  - id: "H05"
+    channel: "H"
+    method: "static"
+    requirement: "Payload excludes empty placeholders and internal review dossiers"
+    description: "Payload excludes internal review dossiers, .omc_dags, or empty placeholder files."
+    detail: "Payload excludes empty placeholders and internal review dossiers."
+
+  # ----------------------------------------------------------------------------
+  # Channel I: Publication metadata and authorization
+  # ----------------------------------------------------------------------------
+  - id: "I01"
+    channel: "I"
+    method: "static"
+    requirement: "Publication metadata has the required identity fields"
+    description: "zenodo_metadata.json contains title, version, publication_date, creators, description, and license."
+    detail: "Publication metadata has the required identity fields."
+
+  - id: "I02"
+    channel: "I"
+    method: "static"
+    requirement: "License artifacts exist for the declared distribution"
+    description: "LICENSE file exists and content matches declared license."
+    detail: "License artifacts exist for the declared distribution."
+
+  - id: "I03"
+    channel: "I"
+    method: "review"
+    requirement: "Actual DOI and version/concept relationships are established"
+    description: "Verification of actual Zenodo deposition DOI and concept relationship."
+    detail: "Requires independent review evidence; file presence or a claimed PASS is insufficient."
+
+  - id: "I04"
+    channel: "I"
+    method: "authorization"
+    requirement: "Explicit author publication authorization is present"
+    description: "Human author explicit authorization signal required prior to public release promotion."
+    detail: "Requires independent authorization evidence; file presence or a claimed PASS is insufficient."

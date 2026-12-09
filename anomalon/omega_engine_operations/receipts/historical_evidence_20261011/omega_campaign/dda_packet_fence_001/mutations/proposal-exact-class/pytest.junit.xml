@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="3.771" timestamp="2026-09-05T10:17:58.352926-04:00" hostname="OOUTWIRE"><testcase classname="omega_engine_governance.tests.unit.test_dda_packet_type_fence" name="test_spoofed_class_is_not_an_exact_packet_type[proposal]" time="0.002"><failure message="Failed: DID NOT RAISE DDAPacketTypeError">position = 0
+
+    @pytest.mark.parametrize("position", range(3), ids=ROLES)
+    def test_spoofed_class_is_not_an_exact_packet_type(position):
+        values = list(packets())
+        expected_type = type(values[position])
+    
+        class Spoof:
+            @property
+            def __class__(self):
+                return expected_type
+    
+        values[position] = Spoof()
+&gt;       with pytest.raises(DDAPacketTypeError) as caught:
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE DDAPacketTypeError
+
+omega_engine_governance\tests\unit\test_dda_packet_type_fence.py:74: Failed</failure></testcase></testsuite></testsuites>

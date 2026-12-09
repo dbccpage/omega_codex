@@ -27,7 +27,7 @@ An Old Man report's verdict is `GO_WITH_OBLIGATIONS`, and the same report's unre
 
 ## Witness
 
-Historical receipt and report. This digest did not rerun gates, Old Man, pytest, ruff, notebooks, or Lean. Source folder `_ic/inr/omega_paper_reviews/symbol_game_003_010_20260928_232350/`.
+Historical receipt and report. This digest did not rerun gates, Old Man, pytest, ruff, notebooks, or Lean. Source folder `intelligence_community/inr/omega_paper_reviews/symbol_game_003_010_20260928_232350/`.
 
 `004_the_symbol_game_three_layer_sovereignty_and_discrete_l1_projection/old_man_red_team/omc_report_004_the_symbol_game_three_layer_sovereignty_and_discrete_l1_projection.md`, audit date 2026-09-28, target SHA-256 `d831fe1f3cc361e05c6238a3c1ebd47356756ad217697051d43ab9048d1ea54e`:
 

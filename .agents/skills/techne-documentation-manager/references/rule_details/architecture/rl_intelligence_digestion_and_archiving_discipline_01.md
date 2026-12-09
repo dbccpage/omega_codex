@@ -14,13 +14,13 @@ Parent: [Intelligence Digestion & Archiving Discipline](../../../../../rules/arc
 
 ## 1. The Intelligence Ingestion & Digestion Lifecycle
 
-All artifacts residing under `_ic/` represent ingested telemetry, error traces, test coverage matrices, benchmark outputs, or swarm deliberation receipts. They are epistemic intermediate representations, **not permanent shelf documents**.
+All artifacts residing under `intelligence_community/` represent ingested telemetry, error traces, test coverage matrices, benchmark outputs, or swarm deliberation receipts. They are epistemic intermediate representations, **not permanent shelf documents**.
 
 ```
 [Raw Telemetry / Execution Runs]
                │
                ▼
-   [_ic/ Active Queue]
+   [intelligence_community/ Active Queue]
                │
                ▼  (Obstruction Mining & Structural Extraction)
 ┌─────────────────────────────────────────────────────────────┐
@@ -34,7 +34,7 @@ All artifacts residing under `_ic/` represent ingested telemetry, error traces, 
                │
                ▼  (Digestion Condition Satisfied: ||Obstruction|| = 0)
     [Terminal State Gate]
-         ├── Historical Provenance Needed  ──> Archive (_ic/nara/_archive/ or sealed zip)
+         ├── Historical Provenance Needed  ──> Archive (intelligence_community/nara/_archive/ or sealed zip)
          └── Ephemeral / Reproducible      ──> Deletion (git rm)
 ```
 
@@ -52,13 +52,13 @@ An intelligence file is **Terminally Digested** if and only if:
 
 > **Active Queue Terminal Removal & Branch Pruning Directive:**
 >
-> Once an intelligence file is Terminally Digested, **it is no longer relevant as an active document** and must not remain in the active `_ic/` root tree:
+> Once an intelligence file is Terminally Digested, **it is no longer relevant as an active document** and must not remain in the active `intelligence_community/` root tree:
 > - **Archive Boundary:** If the artifact carries non-reproducible historical evidence, cryptographic custody hashes, or formal publication receipts, it must be relocated to sealed CAS storage or an explicit immutable archive.
 > - **Deletion Boundary & Branch Pruning:** Once digestion has extracted all actionable failure modes, antibodies, or rules, fully processed files must be removed immediately using `git rm`, and any now-empty parent directory branches must be pruned. No completed source file may linger in active queues to be repeatedly re-digested across sessions.
-> - **Post-Harvest Archive Pruning:** Once defect patterns are harvested into `omega_engine_epistemic_immune_system/antibodies/` and operational anti-patterns are closed, intermediate manifests (`corpora_archive_manifest.json`, `teamwork_archive_index.json`, `anti_patterns_registry.json`) and raw run snapshots in `_ic/nara/_archive/` must be pruned cleanly to prevent ghost references and dangling diffs.
+> - **Post-Harvest Archive Pruning:** Once defect patterns are harvested into `omega_engine_epistemic_immune_system/antibodies/` and operational anti-patterns are closed, intermediate manifests (`corpora_archive_manifest.json`, `teamwork_archive_index.json`, `anti_patterns_registry.json`) and raw run snapshots in `intelligence_community/nara/_archive/` must be pruned cleanly to prevent ghost references and dangling diffs.
 
 ### Invariant 3: Producing and Consuming Code Ownership
-Every directory and file in `_ic/` must possess an identified Producing Application Service (e.g., `woland_bout_use_case.py`, `symbol_game_emitter.py`, `repo_wide_coda_lggr_auditor.py`) and an identified Consuming Application Service (e.g., `IntelligenceMiner`, `pharmacy_catalog.json`, `DailyDigestGenerator`). Any intelligence file lacking both a live producer and a live consumer is an unowned orphan and must be audited for immediate digestion or deletion.
+Every directory and file in `intelligence_community/` must possess an identified Producing Application Service (e.g., `woland_bout_use_case.py`, `symbol_game_emitter.py`, `repo_wide_coda_lggr_auditor.py`) and an identified Consuming Application Service (e.g., `IntelligenceMiner`, `pharmacy_catalog.json`, `DailyDigestGenerator`). Any intelligence file lacking both a live producer and a live consumer is an unowned orphan and must be audited for immediate digestion or deletion.
 
 ### Invariant 4: Read-Only Mining Integrity
 Mining processes (such as `IntelligenceMiner`) must operate strictly read-only on active sources; in-place mutations of active intelligence files are forbidden. Modification occurs exclusively via atomic creation of downstream antibodies, skills, or archive transitions.
@@ -75,9 +75,9 @@ Mining processes (such as `IntelligenceMiner`) must operate strictly read-only o
 
 > **Permanent Records Custody & Hash-Chain Invariant:**
 >
-> 1. **Protected Permanent Records Custody:** `_ic/nara/permanent_records/` is protected cold-storage custody alongside `_ic/nara/historical/` and `_ic/odni/migrations/`. Digestion, pruning, and cleanup routines must never modify or delete these byte-bound records.
+> 1. **Protected Permanent Records Custody:** `intelligence_community/nara/permanent_records/` is protected cold-storage custody alongside `intelligence_community/nara/historical/` and `intelligence_community/odni/migrations/`. Digestion, pruning, and cleanup routines must never modify or delete these byte-bound records.
 > 2. **Multi-Run Linear Hash-Chain Preservation:** When integrating successive runs into a linear hash-chained stream (such as `prompt_genealogy.jsonl`), alternate sequence branches must not be naively appended to the main stream, as doing so breaks SHA-256 parent-child continuity (`seq == next_sequence` and `parent == head_sha256`). The authoritative continuous sequence must be recorded at the root of `permanent_records/`, while run-specific branches are preserved verbatim in dedicated provenance subtrees (`permanent_records/<run_class>/<agency>/<subsystem>/`).
 > 3. **Bout Journal Interleaving & Terminal Totality:** Multi-act bout journals (`bout_journal.jsonl`) integrated into permanent records must preserve all terminal records and contain zero unreadable entries or unfinished bouts across all constituent runs.
 
 
-Historical custody exception: `_ic/nara/permanent_records/`, `_ic/nara/historical/`, `_ic/odni/migrations/`, and checkout-local `_ic/odni/migration/` are protected migration custody. Digestion, pruning, and cleanup must never modify or delete these byte-bound records. Active queues exclude these directories.
+Historical custody exception: `intelligence_community/nara/permanent_records/`, `intelligence_community/nara/historical/`, `intelligence_community/odni/migrations/`, and checkout-local `intelligence_community/odni/migration/` are protected migration custody. Digestion, pruning, and cleanup must never modify or delete these byte-bound records. Active queues exclude these directories.

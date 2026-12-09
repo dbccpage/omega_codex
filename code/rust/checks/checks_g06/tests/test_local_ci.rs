@@ -1,6 +1,6 @@
 //! Regression tests for the local CI entry point (isolation, honest verdicts)
 //! and for the neighbour files it works with, read as data:
-//!   operations/cicd/local_ci/run.ps1   operations/cicd/local_ci/Dockerfile   operations/cicd/gates.toml
+//!   anomalon/omega_engine_operations/operations/cicd/local_ci/run.ps1   anomalon/omega_engine_operations/operations/cicd/local_ci/Dockerfile   anomalon/omega_engine_operations/operations/cicd/gates.toml
 //!
 //! They use small temporary git repositories and scripted runners; they do not
 //! start containers and do not start the selector. The selection tests of the
@@ -132,7 +132,7 @@ fn lean_items_run_with_strict_artifact_env() {
 
 #[test]
 fn run_ps1_verdicts() {
-    let text = neighbour("operations/cicd/local_ci/run.ps1");
+    let text = neighbour("anomalon/omega_engine_operations/operations/cicd/local_ci/run.ps1");
     for needle in ["\"INCOMPLETE\"", "-not $plan.complete", "\"SKIPPED\"", "missing"] {
         assert!(text.contains(needle), "{needle}");
     }
@@ -250,7 +250,7 @@ fn second_concurrent_holder_is_refused() {
 
 #[test]
 fn run_ps1_isolates_runs_and_mounts_common_git_dir() {
-    let text = neighbour("operations/cicd/local_ci/run.ps1");
+    let text = neighbour("anomalon/omega_engine_operations/operations/cicd/local_ci/run.ps1");
     assert!(text.contains("--git-common-dir"));
     assert!(text.contains("'None'")); // exclusive host lock
     assert!(text.contains("omega-ci-out/$runId"));
@@ -258,7 +258,7 @@ fn run_ps1_isolates_runs_and_mounts_common_git_dir() {
 
 #[test]
 fn container_layout_matches_run_ps1_and_dockerfile() {
-    let ps1 = neighbour("operations/cicd/local_ci/run.ps1");
+    let ps1 = neighbour("anomalon/omega_engine_operations/operations/cicd/local_ci/run.ps1");
     let p = Paths::default();
     assert_eq!(p.src, Path::new("/src"));
     assert_eq!(p.work, Path::new("/work/repo"));
@@ -267,7 +267,7 @@ fn container_layout_matches_run_ps1_and_dockerfile() {
     for mount in ["dst=/src,readonly", "dst=/opt/omega-ci,readonly", "dst=/work\"", "dst=/out\""] {
         assert!(ps1.contains(mount), "{mount}");
     }
-    assert!(neighbour("operations/cicd/local_ci/Dockerfile").contains("safe.directory /work/repo"));
+    assert!(neighbour("anomalon/omega_engine_operations/operations/cicd/local_ci/Dockerfile").contains("safe.directory /work/repo"));
     assert_eq!(entry::DEFAULT_CARGO_TARGET_DIR, "/work/cargo-target");
     // the arguments run.ps1 passes are the ones the entry point reads
     for flag in ["\"plan\", \"--sha\"", "\"--base\"", "\"--all\"", "\"--waive\"", "\"run\", \"--toolchains\"", "\"--timeout\"", "\"--allow-skip\""] {
@@ -281,7 +281,7 @@ fn the_program_table_is_the_rust_selector_beside_the_entry_point() {
     let selector = &entry::PROGRAM_INVOCATIONS[0];
     assert_eq!(selector.role, "selector");
     assert_eq!(selector.argv, ["/opt/omega-ci/bin/select_checks"]);
-    assert!(neighbour("operations/cicd/local_ci/Dockerfile").contains("ENTRYPOINT [\"/opt/omega-ci/bin/ci_entry\"]"));
+    assert!(neighbour("anomalon/omega_engine_operations/operations/cicd/local_ci/Dockerfile").contains("ENTRYPOINT [\"/opt/omega-ci/bin/ci_entry\"]"));
     let req = entry::SelectorRequest {
         files: strs(&["a.py", ODD_NAME]),
         run_all: false,
@@ -565,7 +565,7 @@ fn a_held_lock_is_exit_code_3_and_nothing_is_planned() {
 
 #[test]
 fn lean_tarball_digest_is_pinned() {
-    let text = neighbour("operations/cicd/local_ci/Dockerfile");
+    let text = neighbour("anomalon/omega_engine_operations/operations/cicd/local_ci/Dockerfile");
     let rest = text.split_once("ARG LEAN_SHA256=\"").expect("ARG LEAN_SHA256 present").1;
     let digest = rest.split_once('"').expect("closing quote").0;
     assert_eq!(digest.len(), 64);
@@ -574,7 +574,7 @@ fn lean_tarball_digest_is_pinned() {
 
 #[test]
 fn the_images_install_no_python() {
-    let text = neighbour("operations/cicd/local_ci/Dockerfile");
+    let text = neighbour("anomalon/omega_engine_operations/operations/cicd/local_ci/Dockerfile");
     for word in ["pip install", "python3", ".py"] {
         assert!(!text.contains(word), "{word}");
     }
@@ -582,10 +582,10 @@ fn the_images_install_no_python() {
 
 #[test]
 fn run_ps1_pins_container_to_a_cpu_set() {
-    assert!(neighbour("operations/cicd/local_ci/run.ps1").contains("--cpuset-cpus"));
+    assert!(neighbour("anomalon/omega_engine_operations/operations/cicd/local_ci/run.ps1").contains("--cpuset-cpus"));
 }
 
-// ---------------------------------------------------------------- gate catalog (operations/cicd/gates.toml)
+// ---------------------------------------------------------------- gate catalog (anomalon/omega_engine_operations/operations/cicd/gates.toml)
 
 #[derive(Clone, Debug, PartialEq)]
 enum Toml {
@@ -600,12 +600,12 @@ fn toml_string(text: &str) -> String {
     inner.to_string()
 }
 
-/// Reads the subset of TOML that operations/cicd/gates.toml uses: comments, blank lines,
+/// Reads the subset of TOML that anomalon/omega_engine_operations/operations/cicd/gates.toml uses: comments, blank lines,
 /// `[[gate]]` headers and one-line `key = "string" | integer | ["a", "b"]`.
 /// Anything else is a panic, so an unread construct cannot pass silently.
 fn load_gates() -> Vec<Vec<(String, Toml)>> {
     let mut gates: Vec<Vec<(String, Toml)>> = Vec::new();
-    for raw in neighbour("operations/cicd/gates.toml").lines() {
+    for raw in neighbour("anomalon/omega_engine_operations/operations/cicd/gates.toml").lines() {
         let line = raw.trim();
         if line.is_empty() || line.starts_with('#') {
             continue;
@@ -673,8 +673,8 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
         "lake -d fm/lean lean fm/lean/U1/PartnerWalkObservation.lean");
     assert_eq!(list_of(partner_walk, "paths"), ["fm/lean/**"]);
     let layout = by_id("derivation_layout");
-    assert_eq!(list_of(layout, "run").join(" "), "python -B -m operations.dag.derivation_layout check");
-    for path in ["dag/derivations/**", "dag/derivations_layout.json", "operations/dag/derivation_layout.py"] {
+    assert_eq!(list_of(layout, "run").join(" "), "python -B -m anomalon.omega_engine_operations.operations.dag.derivation_layout check");
+    for path in ["dag/derivations/**", "dag/derivations_layout.json", "anomalon/omega_engine_operations/operations/dag/derivation_layout.py"] {
         assert!(list_of(layout, "paths").contains(&path.to_string()), "unwatched derivation layout input: {path}");
     }
     let adapter = by_id("zed_adapter_tests");
@@ -702,7 +702,7 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
     let fisher_paths = list_of(fisher, "paths");
     for path in [
         "code/rust/checks/checks_g07/**", "code/rust/checks/checks_g09/**", "code/rust/checks/common/**",
-        "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml",
+        "code/rust/Cargo.toml", "code/rust/Cargo.lock", "anomalon/omega_engine_operations/operations/cicd/gates.toml",
         "fm/lean/Math/WitnessedDifference/DiscreteFisher.lean",
     ] {
         assert!(fisher_paths.iter().any(|watched| watched == path), "unwatched Fisher input: {path}");
@@ -745,13 +745,13 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
     let s2 = by_id("autop_s2");
     assert_eq!(list_of(s2, "run").join(" "),
         "cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2");
-    for path in ["code/rust/autop/autop_s2/**", "code/rust/autop/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml"] {
+    for path in ["code/rust/autop/autop_s2/**", "code/rust/autop/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "anomalon/omega_engine_operations/operations/cicd/gates.toml"] {
         assert!(list_of(s2, "paths").contains(&path.to_string()), "unwatched S2 dependency: {path}");
     }
     let s3 = by_id("autop_s3");
     assert_eq!(list_of(s3, "run").join(" "),
         "cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2 --test s3_conformance -- --include-ignored --test-threads=1");
-    for path in ["code/rust/autop/autop_s2/**", "code/rust/autop/autop_s1/**", "operations/cicd/gates.toml", "lakefile.toml", "lean-toolchain", "lean4/WitnessedDifference/**", "dag/derivations/integration/omega_products_2026-11-13/s3/**", "operations/cicd/receipts/u0_decision_memory/s3_lean_receipt.json"] {
+    for path in ["code/rust/autop/autop_s2/**", "code/rust/autop/autop_s1/**", "anomalon/omega_engine_operations/operations/cicd/gates.toml", "lakefile.toml", "lean-toolchain", "lean4/WitnessedDifference/**", "dag/derivations/integration/omega_products_2026-11-13/s3/**", "anomalon/omega_engine_operations/operations/cicd/receipts/u0_decision_memory/s3_lean_receipt.json"] {
         assert!(list_of(s3, "paths").contains(&path.to_string()), "unwatched S3 dependency: {path}");
     }
     let s4 = by_id("atpu_s4");
@@ -761,14 +761,14 @@ fn required_gates_cover_workspace_builds_and_fisher_tests() {
     for gate in [s4, firmware] {
         let paths = list_of(gate, "paths");
         for path in ["code/rust/atpu/atpu_c5_protocol/**", "code/rust/atpu/atpu_c5_firmware/**",
-                     "code/rust/Cargo.toml", "code/rust/Cargo.lock", "operations/cicd/gates.toml"] {
+                     "code/rust/Cargo.toml", "code/rust/Cargo.lock", "anomalon/omega_engine_operations/operations/cicd/gates.toml"] {
             assert!(paths.iter().any(|watched| watched == path), "unwatched S4 build input: {path}");
         }
     }
     let s4_paths = list_of(s4, "paths");
     for path in ["code/rust/atpu/atpu_c5/**", "code/rust/autop/autop_s1/**", "code/rust/autop/autop_s2/**",
-                 "operations/cicd/receipts/u0_decision_memory/s4_circuit_lean_receipt.json",
-                 "operations/cicd/receipts/u0_decision_memory/firmware/**"] {
+                 "anomalon/omega_engine_operations/operations/cicd/receipts/u0_decision_memory/s4_circuit_lean_receipt.json",
+                 "anomalon/omega_engine_operations/operations/cicd/receipts/u0_decision_memory/firmware/**"] {
         assert!(s4_paths.iter().any(|watched| watched == path), "unwatched S4 input: {path}");
     }
 }

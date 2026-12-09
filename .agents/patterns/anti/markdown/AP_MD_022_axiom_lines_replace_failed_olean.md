@@ -27,7 +27,7 @@ A formal Lean stage fails because `lake build` exits 1 while creating an `.olean
 
 ## Witness
 
-Historical receipt, not a fresh Lean build. This digest did not rerun gates. Source folder `_ic/inr/omega_paper_reviews/pfp_mssn_batch_20260930_140849/`.
+Historical receipt, not a fresh Lean build. This digest did not rerun gates. Source folder `intelligence_community/inr/omega_paper_reviews/pfp_mssn_batch_20260930_140849/`.
 
 `009/run_all_receipt.json` (`SWARM_REV_20260930_141404`) has `overall_status` `NEEDS_REVISION` and verdict `NOT READY FOR ZENODO REPUBLICATION`. Stages 0, 1, 3, 4, 5, and 6 are `PASS`. Stage 2 is `FAIL`. `rounds_executed` is 1. `obstruction_report.status` is `TERMINAL_OBSTRUCTION`.
 

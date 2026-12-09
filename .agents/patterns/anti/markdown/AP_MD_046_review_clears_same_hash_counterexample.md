@@ -27,7 +27,7 @@ A pre-freeze note says a custody review found no material counterexample. A sche
 
 ## Witness
 
-Historical files under `_ic/darpa/research/briefs/pfp_migration/`. This digest did not run `reproduce_permission_gap.py`. Only the first 60 lines of the schema file were read.
+Historical files under `intelligence_community/darpa/research/briefs/pfp_migration/`. This digest did not run `reproduce_permission_gap.py`. Only the first 60 lines of the schema file were read.
 
 > Runner SHA256: 9d9343cd3cbc725a54479ab8b637a367dbda79e516d6a824818e41c369cfdd8c.
 

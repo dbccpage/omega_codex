@@ -664,7 +664,7 @@ def run_tier4(
             )
         )
 
-    # 4. operations/cicd/gates.toml Rust CI gates
+    # 4. anomalon/omega_engine_operations/operations/cicd/gates.toml Rust CI gates
     gates_data = t12.load_toml_strict(repo_root / "operations" / "cicd" / "gates.toml")
     lean_bin_ok = has_lean_toolchain(repo_root, require_dot_lake=False)
     lean_cache_ok = has_lean_toolchain(repo_root, require_dot_lake=True)

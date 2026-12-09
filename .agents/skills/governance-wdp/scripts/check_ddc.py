@@ -11,6 +11,7 @@ AuthorityEffect: None.
 
 from __future__ import annotations
 
+import os
 import re
 import sys
 from pathlib import Path
@@ -22,6 +23,23 @@ def find_repo_root() -> Path:
         if (parent / ".agents").is_dir() and (parent / "omega_engine").is_dir():
             return parent
     raise RuntimeError(f"Could not locate repo root from {current}")
+
+
+def research_file(*parts: str) -> Path:
+    """Resolve a paper source in the sibling Omega Codex checkout."""
+
+    candidates: list[Path] = []
+    override = os.environ.get("OMEGA_CODEX_ROOT")
+    if override:
+        candidates.append(Path(override) / "atlas" / "research")
+    candidates.append(find_repo_root().parent / "omega_codex" / "atlas" / "research")
+    looked = [root.joinpath(*parts) for root in candidates]
+    found = next((path for path in looked if path.is_file()), None)
+    if found is None:
+        raise FileNotFoundError(
+            "CODEX_RESEARCH_PACKAGE_ABSENT: " + ", ".join(str(path) for path in looked)
+        )
+    return found
 
 
 def test_alphabet_matches_paper(repo_root: Path) -> None:
@@ -37,20 +55,15 @@ def test_alphabet_matches_paper(repo_root: Path) -> None:
     if not dda_path.is_file():
         raise FileNotFoundError(f"Missing required file: {dda_path}")
 
-    candidate_paths = [
-        repo_root
-        / "omega_engine_research_papers"
-        / "infrastructure"
-        / "workbench"
-        / "reference_sources"
-        / "discrete_deformation_calculus_package"
-        / "code"
-        / "ddc"
-        / "automaton.py",
-    ]
-    aut_path = next((p for p in candidate_paths if p.is_file()), None)
-    if aut_path is None:
-        raise FileNotFoundError(f"Missing required file from candidates: {candidate_paths}")
+    aut_path = research_file(
+        "infrastructure",
+        "workbench",
+        "reference_sources",
+        "discrete_deformation_calculus_package",
+        "code",
+        "ddc",
+        "automaton.py",
+    )
 
     dda_text = dda_path.read_text(encoding="utf-8")
     match_arms = re.findall(r"(?:DdcOp|DdaOp)::(\w+)\s*=>\s*\"([^\"]+)\"", dda_text)
@@ -77,20 +90,15 @@ def test_alphabet_matches_paper(repo_root: Path) -> None:
 
 
 def test_paper_codes_exist_in_op_verification(repo_root: Path) -> None:
-    candidate_paths = [
-        repo_root
-        / "omega_engine_research_papers"
-        / "infrastructure"
-        / "workbench"
-        / "reference_sources"
-        / "discrete_deformation_calculus_package"
-        / "code"
-        / "ddc"
-        / "automaton.py",
-    ]
-    aut_path = next((p for p in candidate_paths if p.is_file()), None)
-    if aut_path is None:
-        raise FileNotFoundError(f"Missing required file from candidates: {candidate_paths}")
+    aut_path = research_file(
+        "infrastructure",
+        "workbench",
+        "reference_sources",
+        "discrete_deformation_calculus_package",
+        "code",
+        "ddc",
+        "automaton.py",
+    )
 
     op_verif_path = (
         repo_root

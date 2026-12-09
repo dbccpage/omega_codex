@@ -1,0 +1,22 @@
+[package]
+name = "omega_engine_tests"
+version.workspace = true
+license.workspace = true
+edition = "2021"
+publish = false
+workspace = ".."
+
+[dependencies]
+omega_wdp = { path = "../omega_wdp" }
+omega_homology = { path = "../omega_homology" }
+omega_operad_theory = { path = "../omega_operad_theory" }
+
+num-bigint = { version = "0.4", features = ["serde"] }
+
+[[test]]
+name = "e2e_tests"
+path = "e2e/e2e_tests.rs"
+
+[[test]]
+name = "integration_tests"
+path = "integration/integration_tests.rs"

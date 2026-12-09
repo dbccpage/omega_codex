@@ -1,0 +1,441 @@
+{
+  "authority_effect": "None",
+  "excluded_native_input": {
+    "bytes": 51909594,
+    "sha256": "d0e69b0b67234348f0da200fc218dfaa81c6c51a955e0d97c3318aa0f44e65bc"
+  },
+  "files": [
+    {
+      "bytes": 0,
+      "path": "checkpoint/binding-audit.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 322,
+      "path": "checkpoint/binding-audit.stdout.log",
+      "sha256": "8f3fef264190cab51c95b1f9b4edeed815f1fe8c2a706a8fbf70387a5d2a1d2d"
+    },
+    {
+      "bytes": 854098,
+      "path": "checkpoint/binding-audit/inventory.json",
+      "sha256": "11c3a64b4d954a3ed9213e7c053dd934b63f22b509efcbc5efcd4ec83016ad79"
+    },
+    {
+      "bytes": 0,
+      "path": "checkpoint/binding-audit/native.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 661280,
+      "path": "checkpoint/binding-audit/native.stdout.log",
+      "sha256": "58d582dd3ce323e6b54a0df4736f0bf24a5aa56d5828a9e473fa10baac834d08"
+    },
+    {
+      "bytes": 10652,
+      "path": "checkpoint/binding-audit/receipt.json",
+      "sha256": "61240c83b483a7d5d0d4ae5db6b524034ab4e1a6d7fc7c6dbaf621fcce8833e1"
+    },
+    {
+      "bytes": 26762,
+      "path": "checkpoint/binding-auditor-build.stderr.log",
+      "sha256": "60f69713eb71b4d3487e867f95951c7d9aaf3dd214de8d71e9819bd00ee1592c"
+    },
+    {
+      "bytes": 0,
+      "path": "checkpoint/binding-auditor-build.stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "checkpoint/cargo-version.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 36,
+      "path": "checkpoint/cargo-version.stdout.log",
+      "sha256": "fb3f25aefd6d5441842d285f5a9b125b3f0f0b0bf2013d9a32677f9e99c6c854"
+    },
+    {
+      "bytes": 27159,
+      "path": "checkpoint/corpus.stderr.log",
+      "sha256": "413c11a1f822866e2bdb0d18bec19c801665ae4fa2dc943d517a0dc74903376e"
+    },
+    {
+      "bytes": 160,
+      "path": "checkpoint/corpus.stdout.log",
+      "sha256": "0ac2b9f3a0d11b3c26474c9a948c38c291f62ba7a368498607e8ae59c8034262"
+    },
+    {
+      "bytes": 26971,
+      "path": "checkpoint/firewall.stderr.log",
+      "sha256": "0a4e07067e60f5fde5db5ee65a19338893b6790f107cf84fbc515e0ed9abd1ac"
+    },
+    {
+      "bytes": 382,
+      "path": "checkpoint/firewall.stdout.log",
+      "sha256": "1fe5c33141f5ffbd415a9b2fa986be9b69728437380acbca361419c5f726d309"
+    },
+    {
+      "bytes": 27856,
+      "path": "checkpoint/functional-trichotomy.stderr.log",
+      "sha256": "faee18b2b300932ecf28c4290b4f2dd3d29f1382f8cd64b8aad3faef2aaa1b53"
+    },
+    {
+      "bytes": 585,
+      "path": "checkpoint/functional-trichotomy.stdout.log",
+      "sha256": "3b8682ab458fc683cc8401bb98ee642398bee4bd7990c289ee27caab7d82f765"
+    },
+    {
+      "bytes": 27193,
+      "path": "checkpoint/images.stderr.log",
+      "sha256": "06acc7ebb14b33ed052a582a23ceeb00169696721249a7adeb8070943f3b70b6"
+    },
+    {
+      "bytes": 377,
+      "path": "checkpoint/images.stdout.log",
+      "sha256": "67e8f5df422971d4a1e679a20c0136035db388d3b98998a6ea7b439055fd975a"
+    },
+    {
+      "bytes": 27032,
+      "path": "checkpoint/math-population.stderr.log",
+      "sha256": "6fa97fe40fb4dfeb49d93518092e6132ae11551d0d11d494d8338356a52a1bd6"
+    },
+    {
+      "bytes": 4530,
+      "path": "checkpoint/math-population.stdout.log",
+      "sha256": "2b3a2d2a9d4d0eb16904a05c11b06bc03912da3d0cb840cadb7e407e4fb9c105"
+    },
+    {
+      "bytes": 272,
+      "path": "checkpoint/omega_contract_core-clippy.stderr.log",
+      "sha256": "90a974a68efe08261853e175de89cd78fc43c51d0dc7157adde5ddf9f026af56"
+    },
+    {
+      "bytes": 0,
+      "path": "checkpoint/omega_contract_core-clippy.stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 27178,
+      "path": "checkpoint/omega_contracts-clippy.stderr.log",
+      "sha256": "7451a07a30ad3004554210e2be96a196f777419a9382d35ab02de415eba0e27e"
+    },
+    {
+      "bytes": 0,
+      "path": "checkpoint/omega_contracts-clippy.stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 108,
+      "path": "checkpoint/projection-completeness.stderr.log",
+      "sha256": "e8d786e07143f8f9423fa07e31f4e0ad485109da4458ba4c929b294754afce05"
+    },
+    {
+      "bytes": 0,
+      "path": "checkpoint/projection-completeness.stdout.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 0,
+      "path": "checkpoint/projection-review.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 175,
+      "path": "checkpoint/projection-review.stdout.log",
+      "sha256": "5bbb3939ee691bd9d57e85cbfb96f7109f74dc72b0f4e493d9c1868093f6354d"
+    },
+    {
+      "bytes": 265,
+      "path": "checkpoint/projections.stderr.log",
+      "sha256": "b6e988c5d752179ff80e58e4e8ae203aa2847e6e93893c1d2f9e22b5e7eeedc4"
+    },
+    {
+      "bytes": 973,
+      "path": "checkpoint/projections.stdout.log",
+      "sha256": "0ed0161120ec43b106029989347fb9526c92790d08d2b8765e16b9c02f341799"
+    },
+    {
+      "bytes": 18453,
+      "path": "checkpoint/receipt.json",
+      "sha256": "579792c01793122500aca69402533908cefca5d99b7adf22227eacd8b4c3d554"
+    },
+    {
+      "bytes": 0,
+      "path": "checkpoint/rustc-version.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 194,
+      "path": "checkpoint/rustc-version.stdout.log",
+      "sha256": "1fb10dcd2dd67ff767f95bad0b2d205e34c03d0a346f60593f2cbc35abf4bf52"
+    },
+    {
+      "bytes": 7916,
+      "path": "checkpoint_driver.py",
+      "sha256": "7904eb49aabd44a208cc670fc0dff2ceb4b5a8e20ae70e840f0ebaeab1ca32fa"
+    },
+    {
+      "bytes": 10104,
+      "path": "mutation_driver.py",
+      "sha256": "2cdd435bdd7dc3a8031fdd2048375f44e37d311a98b194264d85701c72c6fe4d"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations/firewall-law/cargo-version.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 36,
+      "path": "mutations/firewall-law/cargo-version.stdout.log",
+      "sha256": "fb3f25aefd6d5441842d285f5a9b125b3f0f0b0bf2013d9a32677f9e99c6c854"
+    },
+    {
+      "bytes": 4482,
+      "path": "mutations/firewall-law/receipt.json",
+      "sha256": "0c5674915ba325e72d1c0cf4a204a2a2151e1a13fd108ab419915b54e87ccb40"
+    },
+    {
+      "bytes": 28312,
+      "path": "mutations/firewall-law/rust-witness.stderr.log",
+      "sha256": "1a8387f3cc67d59128595285ca5e45592b8b67e23c059edfadfc5230b0d1f0bd"
+    },
+    {
+      "bytes": 643,
+      "path": "mutations/firewall-law/rust-witness.stdout.log",
+      "sha256": "74bad0827b2e404184c4c3f20a96df60dcea1f7bffc571769d792d79dd9bdfb0"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations/firewall-law/rustc-version.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 194,
+      "path": "mutations/firewall-law/rustc-version.stdout.log",
+      "sha256": "1fb10dcd2dd67ff767f95bad0b2d205e34c03d0a346f60593f2cbc35abf4bf52"
+    },
+    {
+      "bytes": 2284,
+      "path": "mutations/journal.json",
+      "sha256": "89b83d130f5172e0b902b30188763c3cb6b124647b17a18d3e629855b748cc97"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations/lifecycle/cargo-version.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 36,
+      "path": "mutations/lifecycle/cargo-version.stdout.log",
+      "sha256": "fb3f25aefd6d5441842d285f5a9b125b3f0f0b0bf2013d9a32677f9e99c6c854"
+    },
+    {
+      "bytes": 4537,
+      "path": "mutations/lifecycle/receipt.json",
+      "sha256": "45a3a9c4300ba4b69d62d4ee3bb723d3b162bcebf6984b66110e77870bdee18a"
+    },
+    {
+      "bytes": 28098,
+      "path": "mutations/lifecycle/rust-witness.stderr.log",
+      "sha256": "da87e8ce2109ddf07e4c7463425e5cefe4e64b5590343e20e6cfb93275931e5a"
+    },
+    {
+      "bytes": 624,
+      "path": "mutations/lifecycle/rust-witness.stdout.log",
+      "sha256": "d3bf8445ad597ef04da57a8609ca47d58383382875c62ef41186989b98a9baad"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations/lifecycle/rustc-version.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 194,
+      "path": "mutations/lifecycle/rustc-version.stdout.log",
+      "sha256": "1fb10dcd2dd67ff767f95bad0b2d205e34c03d0a346f60593f2cbc35abf4bf52"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations/restored/cargo-version.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 36,
+      "path": "mutations/restored/cargo-version.stdout.log",
+      "sha256": "fb3f25aefd6d5441842d285f5a9b125b3f0f0b0bf2013d9a32677f9e99c6c854"
+    },
+    {
+      "bytes": 27295,
+      "path": "mutations/restored/malformed_or_unknown_math_input_cannot_be_silently_dropped.stderr.log",
+      "sha256": "7f85c15106ee50838326d82d2b22523e3f8cc119ba3b7a8bbba6ef201c57231b"
+    },
+    {
+      "bytes": 183,
+      "path": "mutations/restored/malformed_or_unknown_math_input_cannot_be_silently_dropped.stdout.log",
+      "sha256": "cd1291f71c97ba4a29d8022212d20e2701e4de52afab2ddf41d0e138ea7c0b3b"
+    },
+    {
+      "bytes": 27504,
+      "path": "mutations/restored/nested_lifecycle_and_comments_cannot_promote_a_wip_contract.stderr.log",
+      "sha256": "99d92d803319a95a8564e852754380c44803e2bd6251c4953c08e95e77e512dc"
+    },
+    {
+      "bytes": 184,
+      "path": "mutations/restored/nested_lifecycle_and_comments_cannot_promote_a_wip_contract.stdout.log",
+      "sha256": "4d5fb1c4f5313eb690297c41c511aace95506127938c27bdb84fa455c7cff0ae"
+    },
+    {
+      "bytes": 13338,
+      "path": "mutations/restored/pytest.junit.xml",
+      "sha256": "9b24cc417c0d6a42fd6432fe705faf9f573d6268bed59cddc92dc02c23ce1ae5"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations/restored/python-witness.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 148,
+      "path": "mutations/restored/python-witness.stdout.log",
+      "sha256": "b59e9efc074100b21d30db3fea989d0ce924cf5eb664a705a1a0da86f8b99961"
+    },
+    {
+      "bytes": 8982,
+      "path": "mutations/restored/receipt.json",
+      "sha256": "dbc13d9a8b34721b3f7413247fdeb9138c6b75eaaf6978173ae3e0018695d2af"
+    },
+    {
+      "bytes": 27520,
+      "path": "mutations/restored/rust-witness.stderr.log",
+      "sha256": "c4b33881334671cfd76a2c4255d47b5bd2dc9bff5ecf20a753ced6d7612e50c3"
+    },
+    {
+      "bytes": 382,
+      "path": "mutations/restored/rust-witness.stdout.log",
+      "sha256": "c615695769348eb522ee522abd584541799438d6d0688dd9eafa667e468cae30"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations/restored/rustc-version.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 194,
+      "path": "mutations/restored/rustc-version.stdout.log",
+      "sha256": "1fb10dcd2dd67ff767f95bad0b2d205e34c03d0a346f60593f2cbc35abf4bf52"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations/review-debate/cargo-version.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 36,
+      "path": "mutations/review-debate/cargo-version.stdout.log",
+      "sha256": "fb3f25aefd6d5441842d285f5a9b125b3f0f0b0bf2013d9a32677f9e99c6c854"
+    },
+    {
+      "bytes": 3074,
+      "path": "mutations/review-debate/pytest.junit.xml",
+      "sha256": "29960f6d53878dc8ac2539ba745a921c5ccb239e200dc1cb71fdff9df2f50219"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations/review-debate/python-witness.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 3239,
+      "path": "mutations/review-debate/python-witness.stdout.log",
+      "sha256": "caf5a2641287d8a6728d6874ecc6187e575bd9d71135985a525e347cc2b938d5"
+    },
+    {
+      "bytes": 4938,
+      "path": "mutations/review-debate/receipt.json",
+      "sha256": "63ab46f291e1495eb63474d53d2a434d343cb4ae94ab283343dadae47f983ee1"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations/review-debate/rustc-version.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 194,
+      "path": "mutations/review-debate/rustc-version.stdout.log",
+      "sha256": "1fb10dcd2dd67ff767f95bad0b2d205e34c03d0a346f60593f2cbc35abf4bf52"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations/schema-drop/cargo-version.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 36,
+      "path": "mutations/schema-drop/cargo-version.stdout.log",
+      "sha256": "fb3f25aefd6d5441842d285f5a9b125b3f0f0b0bf2013d9a32677f9e99c6c854"
+    },
+    {
+      "bytes": 4567,
+      "path": "mutations/schema-drop/receipt.json",
+      "sha256": "0e4c275d04ff040707dcbb5e34ec2fcf357db9c2f769c9cabe5c1d70be6de54b"
+    },
+    {
+      "bytes": 27581,
+      "path": "mutations/schema-drop/rust-witness.stderr.log",
+      "sha256": "32b998adf277a97edfb35a2e07f28db025ffe44930e97039cc45952d929774ce"
+    },
+    {
+      "bytes": 597,
+      "path": "mutations/schema-drop/rust-witness.stdout.log",
+      "sha256": "dacdc1220ba2ec3cde4a63f9b0d8874efcfe8acc2e5d652404b3085eed1e74b8"
+    },
+    {
+      "bytes": 0,
+      "path": "mutations/schema-drop/rustc-version.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 194,
+      "path": "mutations/schema-drop/rustc-version.stdout.log",
+      "sha256": "1fb10dcd2dd67ff767f95bad0b2d205e34c03d0a346f60593f2cbc35abf4bf52"
+    },
+    {
+      "bytes": 6361,
+      "path": "publish_receipts.py",
+      "sha256": "52167ee7eb9f5c65559c0d43da0e2d50e1d3b5c65d605b865ac800cf5c0fa36d"
+    },
+    {
+      "bytes": 0,
+      "path": "python/pytest-batch.stderr.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "bytes": 230,
+      "path": "python/pytest-batch.stdout.log",
+      "sha256": "7762d3e8686e47f2f72f9b624adb818aeffdb608156c0ae984050c3a2b6236d0"
+    },
+    {
+      "bytes": 22391,
+      "path": "python/pytest.junit.xml",
+      "sha256": "ed885d19ba969f9f866bb90531986278296851192b0e2231e83c6f80d5eb27b1"
+    },
+    {
+      "bytes": 141,
+      "path": "python/pytest.session.json",
+      "sha256": "9a65a6e9f253644594f68c08bdd1625e77e4a544628e976a6473d56d8e5fcc54"
+    },
+    {
+      "bytes": 8281,
+      "path": "python/receipt.json",
+      "sha256": "97a8f231aab419069f649adfec86d8794d9e54df8a290f2cd9ce620b641e350d"
+    },
+    {
+      "bytes": 2627,
+      "path": "report.md",
+      "sha256": "eb7307c61ed29df57977039743c0c54464abec2e26ff2c9219ef18ebf1cb6b58"
+    }
+  ],
+  "schema": "omega.math-declaration.custody.v1",
+  "tested_source": "25c507f2815fabdc8d90c395e3f4308056802e19"
+}

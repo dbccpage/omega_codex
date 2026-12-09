@@ -1,14 +1,17 @@
 # Workflow: Sprint Retrospective
 
-**Version:** 2.0
-**Roles:** `sprint-manager`, SADC Council Architects (`Logos`, `Aletheia`, `Dianoia`, `Ergon`, `Glossa`, `Kybernesis`, `Panepistimion`), `blackrod`
+**Stage:** 5 of 6 (`techne-sprint-retrospective`)
+**Roles:** `techne-sprint-retrospective`, `techne-sprint-manager`, `blackrod`
+**Canonical Root:** `omega_engine_ppo/plans/sprints/{NNN}/`
 
----
+## Protocol
 
-## Retrospective Protocol
-
-1. **SADC Architect Presentations:** Each present SADC council architect provides a 1-minute delivery and architectural assessment.
-2. **Review Delivered Evidence:** Cross-check evidence paths under `omega_engine/research/product_planning_office/plans/sprints/{NNN}/evidence/` against completed stories.
-3. **Capture Lessons Learned:** Document operational friction, process defects, and skill improvements.
-4. **Emit `retrospective.md` & `completion.md`:** Finalize sprint closing documentation.
-5. **Handoff:** Invoke `/techne-sprint-vp-briefing` to brief the VP of Engineering for Logos Techne Council reporting.
+1. **Pre-Retrospective Gate:** Run `sprint_gate_verifier --stage devops`. Block if `completion.md` or `devops_review.md` is missing or failed.
+2. **Metrics & Test Quality Audit:** Record planned vs delivered points, `techne-code-soviet-inspector` VETO/anti-slop/mutation counts, and concrete lessons.
+3. **Cleanup Stopping Rule:** If 0 code/content defects remain, record termination and do NOT create `{NNN}-0`. Only create `{NNN}-0` for specific unresolved defect rows.
+4. **Learning & Parity Check:** Run scoped `auto-learn` / `check_host_parity.py` if skills or rules changed; record commit hash or `none` under `## Meta-Learning`.
+5. **Emit `retrospective.md` & Commit Explicitly:** Stage named sprint paths only (never `git add -A`) and run:
+   ```bash
+   python -m omega_engine_operations.use_cases.cicd.sprint_gate_verifier --sprint-dir omega_engine_ppo/plans/sprints/{NNN} --stage retrospective
+   ```
+6. **Handoff:** Proceed to `/techne-sprint-vp-briefing {NNN}`.

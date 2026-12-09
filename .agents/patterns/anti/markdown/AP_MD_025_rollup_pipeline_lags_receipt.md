@@ -27,7 +27,7 @@ A series report and `swarm_review_summary.json` state a pipeline status the co-l
 
 ## Witness
 
-Historical receipts. This digest did not rerun gates, pytest, or Lean. Source folder `_ic/inr/omega_paper_reviews/symbol_game_swarm_2026-09-28/`.
+Historical receipts. This digest did not rerun gates, pytest, or Lean. Source folder `intelligence_community/inr/omega_paper_reviews/symbol_game_swarm_2026-09-28/`.
 
 `swarm_review_summary.json` for `002_the_symbol_game_signed_presentations_and_search_frontier` sets `run_all.exit_code` to 1 and `overall_status` to `NEEDS_REVISION`. Stage 1 is `FAIL`. Its error is:
 

@@ -1,0 +1,8 @@
+# Preserved WDP sources and their contract gate retain owner review.
+/omega_engine_applications/wdp_products/reference/ @dbccpage
+/omega_engine_research_papers/infrastructure/workbench/reference_sources/ @dbccpage
+/.github/workflows/wdp-paper-contract.yml @dbccpage
+/.github/CODEOWNERS @dbccpage
+# The float contract: only Jeremy adds or raises sealed float use; legacy debt only shrinks.
+/omega_engine_operations/use_cases/cicd/f64_contract.json @dbccpage
+/omega_engine_operations/use_cases/cicd/f64_contract_gate.py @dbccpage

@@ -20,7 +20,13 @@ The 24 `meta-*` packages operate as functional morphisms in the repository's col
 
 $$\mathcal{O}(C_1, \ldots, C_k) \longrightarrow C_\text{target}$$
 
-The 24 packages declare signatures and expose CLI entrypoints. Entrypoint presence is not execution coverage: no evaluator is admitted by default. An unimplemented operation returns `NOT_EXECUTABLE`; a successful bounded evaluator must be named in the actual execution record. Declared scope, finite execution and OEEIS admission remain separate.
+The 24 packages declare signatures and expose CLI entrypoints. Entrypoint presence is not execution coverage: no evaluator holds `Terms` by default. An unimplemented operation returns `NOT_EXECUTABLE`; a successful bounded evaluator must be named in the actual `Receipt` (`holds_on`, `supplies_terms`, `AuthorityEffect: None`). Declared scope, finite execution, and OEEIS `TermsFacet` (`Unheld`, `Held`, `Retired`; legacy `Unadmitted`/`Admitted` alias preserved for compatibility) remain separate.
+
+## Closed Vocabulary, Subcolours, & Woland Bounds
+
+- Closed `C_10` colours plus 8 `OP-18` settled subcolours (`Audit.hype_hits`, `Audit.lint_diff`, `Audit.sfh_findings`, `Audit.shadow_violations`, `Audit.layout_findings`, `Audit.verdict`, `Code.purged`, `Ledger.source_hashes`).
+- `DdcOp` has 8 canonical letters (`E, R, C, I, Λ, D, M, T`); `"CP"` is rejected in favor of `"CM"`.
+- Woland bounds enforce 5-seat blind handoff, 7 stages, `<= 3` injected operands / `<= 1200` tokens, zero floats, and `AuthorityEffect: None`.
 
 ## Placement Law
 
@@ -41,7 +47,7 @@ An operation without residual evidence may not be cited as evidence and may not 
 | `meta-code-audit--code--contractive` | Code, Audit | Code | Applies code audit remediations contractively |
 | `meta-contract-audit--contract--contractive` | Contract, Audit | Contract | Refines Nomos contracts to resolve audit findings |
 | `meta-contract-code--audit--contractive` | Contract, Code | Audit | Verifies code implementations against contract boundaries |
-| `meta-dda-dag-emitter` | Receipt | Diagram | Parses DDA trace receipts and emits Mermaid DAG diagrams |
+| `meta-ddc-dag-emitter` | Receipt | Diagram | Parses DDC trace receipts and emits Mermaid DAG diagrams |
 | `meta-glossa-proof-to-proof-verifier` | Proof | Proof | Audits Lean 4 proofs for dialect/lexicon compliance |
 | `meta-goo-ledger-to-ledger-verifier` | Ledger, Paper | Ledger | Reconciles claim ledgers against paper text (1:1 bijection) |
 | `meta-goo-paper-to-paper-verifier` | Paper | Paper | Verifies research paper deposit envelopes and canonical structures |
@@ -61,7 +67,7 @@ An operation without residual evidence may not be cited as evidence and may not 
 
 ## Disambiguation of Signature Collisions
 
-Three signature pairs share identical input/output colours but differ fundamentally in domain operational semantics:
+Three signature pairs share identical input/output colours but differ structurally in domain operational semantics:
 
 1. **`{State} -> State`**:
    - `meta-atlas-state-to-state-verifier`: Specifically inspects and verifies directory layouts, lakefiles, and notebooks under `omega_engine_atlas/`.

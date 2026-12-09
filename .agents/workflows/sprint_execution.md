@@ -1,15 +1,20 @@
 # Workflow: Sprint Execution
 
-**Version:** 2.0
-**Roles:** `sprint-manager`, `rust-principal-developer`, `rust-tester`, `rust-code-reviewer`, `python-manager`, `pydantic-models`, `postgresql`, `math-prover`, `math-adversary`, `documentation-manager`
+**Stage:** 3 of 6 (`techne-sprint-execution`)
+**Roles:** `techne-sprint-manager`, `techne-software-qa-manager`, `techne-software-dev-manager`, domain specialists, `blackrod`
+**Canonical Root:** `omega_engine_ppo/plans/sprints/{NNN}/`
 
----
+## Protocol
 
-## Execution Protocol
-
-1. **Ticket Assignment:** Dispatch stories to relevant specialist skills based on component domain (Rust, Python, Math, DB, Docs).
-2. **Evidence Collection (MANDATORY):**
-   - For every completed ticket, generate an evidence file under `omega_engine/research/product_planning_office/plans/sprints/{NNN}/evidence/` (test report log, build output, or diff summary).
-   - Rule: **No path = No credit.**
-3. **Continuous Code Review:** Specialist code review (`rust-code-reviewer`, `math-adversary`, `techne-code-soviet-inspector`) applied before merging to sprint branch.
-4. **Handoff:** Upon story completion, proceed to `/techne-sprint-devops-review`.
+1. **Pre-Execution Gate:** Verify branch `sprint-{NNN}` and `review.md` `Status: APPROVED` via `sprint_gate_verifier --stage review --check-git`.
+2. **Per-Story Fast Quality Loop:**
+   - Implement scoped changes with explicit negative/failure paths (TDD via `techne-code-soviet-builder`).
+   - Run targeted tests (`pytest --basetemp=scratch/pytest_tmp` / `cargo test --locked -j 1` / `npm test`).
+   - Run `techne-software-qa-manager` and `sprint_gate_verifier --diff-base origin/main` (0 anti-slop errors).
+   - Record at least one mutation witness (`techne-mutation-evidence-custody`) on critical predicates.
+   - Save concrete verification output under `evidence/STORY-{NNN}-XXX.*` (**No path = No credit**).
+3. **Emit `completion.md` & Verify:** Record every story disposition and run:
+   ```bash
+   python -m omega_engine_operations.use_cases.cicd.sprint_gate_verifier --sprint-dir omega_engine_ppo/plans/sprints/{NNN} --stage execution --check-git --receipt-out omega_engine_ppo/plans/sprints/{NNN}/evidence/execution_gate_receipt.json
+   ```
+4. **Handoff:** Proceed to `/techne-sprint-devops-review {NNN}`.

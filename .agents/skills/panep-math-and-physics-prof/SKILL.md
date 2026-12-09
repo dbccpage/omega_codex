@@ -5,7 +5,7 @@ description: "Review mathematical rigor and derivations in math and physics clai
 operad_source_colours: ["Proof", "Code"]
 operad_target_colour: "Proof"
 operad_arity: 2
-operad_residual: "ExactRationalCertificate"
+operad_residual: unknown
 families: [coda-gtla-papers]
 ---
 

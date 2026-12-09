@@ -1,0 +1,22 @@
+# Paper deposit packages pin the toolchain that their review receipts tested, and
+# each package's release manifests hash its pyproject.toml and Cargo.lock. A
+# dependency bump there breaks the deposit's own verification, so Dependabot
+# leaves these folders alone (ignore applies to version and security updates).
+# Update a pin in a paper package only together with a new review and rebuild.
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directories:
+      - "/omega_engine_education/documentation/030_the_symbol_game_proposal_fidelity_protocol_pfp/papers/omega_engine_pfp/0*"
+      - "/omega_engine_projects/fsp/meron_sign_problem"
+    schedule:
+      interval: "monthly"
+    ignore:
+      - dependency-name: "*"
+  - package-ecosystem: "cargo"
+    directories:
+      - "/omega_engine_education/documentation/030_the_symbol_game_proposal_fidelity_protocol_pfp/papers/omega_engine_pfp/0*/code/rust"
+    schedule:
+      interval: "monthly"
+    ignore:
+      - dependency-name: "*"

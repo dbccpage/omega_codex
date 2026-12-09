@@ -1,0 +1,176 @@
+{
+  "authority_effect": "None",
+  "before_commit": "1c14a480965c68607fe533672bb3ad77da9e9894",
+  "before_tree": "73610348b8dd4b49dd7624cb807704ac4d29c074",
+  "commands": [
+    {
+      "argv": [
+        "git",
+        "grep",
+        "-l",
+        "-z",
+        "-F",
+        "assert_packet_type_separation",
+        "1c14a480965c68607fe533672bb3ad77da9e9894",
+        "--",
+        "*.py"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-integration-next-20260905",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T14:28:04.077736+00:00",
+      "name": "baseline-reference-0",
+      "started_utc": "2026-09-05T14:28:03.832017+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "31a90c14ff3fcb21dd341aa003fbf1917ff2db80b204cbec89960d0bd554f20e"
+    },
+    {
+      "argv": [
+        "git",
+        "grep",
+        "-l",
+        "-z",
+        "-F",
+        "PfpFrontendEngine",
+        "1c14a480965c68607fe533672bb3ad77da9e9894",
+        "--",
+        "*.py"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-integration-next-20260905",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T14:28:04.580547+00:00",
+      "name": "baseline-reference-1",
+      "started_utc": "2026-09-05T14:28:04.435598+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "1e890aee7335abe8400a8c717464d9b8897d89c2c6a545f5258a53dae87f1ff6"
+    },
+    {
+      "argv": [
+        "git",
+        "grep",
+        "-l",
+        "-z",
+        "-F",
+        "FidelityPacket",
+        "1c14a480965c68607fe533672bb3ad77da9e9894",
+        "--",
+        "*.py"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-integration-next-20260905",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T14:28:05.007256+00:00",
+      "name": "baseline-reference-2",
+      "started_utc": "2026-09-05T14:28:04.808134+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "589ae78612b400c44e1e06cfba666ce3d488e3cec05a651674b16f82ef42a1ac"
+    }
+  ],
+  "finished_utc": "2026-09-05T14:28:05.639512+00:00",
+  "host": "Windows-11-10.0.26200-SP0",
+  "packet_schema_reconciliation": "OPEN",
+  "queries": [
+    {
+      "hits": [
+        {
+          "blob_oid": "8e638b8f32f6f1734448c5188ffe89d9d9869898",
+          "path": "omega_engine/_tests_unit/test_dda_prime.py",
+          "sha256": "bf57e881157d4cee58943a21ffd26869b13ee511cd7c2dfda43857c57091c955"
+        },
+        {
+          "blob_oid": "4421e91c9d5cf55f7592b16a0c28ac5fa65910e4",
+          "path": "omega_engine/crates/discrete_deformation_algebra/__init__.py",
+          "sha256": "38627f70d11aba03dfc4bd9baa5e692468d49a918b0589cfe94770617e41751d"
+        },
+        {
+          "blob_oid": "935383bd738b8baaf67bc593c38bf64e20700aeb",
+          "path": "omega_engine_governance/contracts/__init__.py",
+          "sha256": "8304f95cbb95703f1384d93c9824c2426c0f57bbda0fa1fcb27d489ef90cafaa"
+        },
+        {
+          "blob_oid": "4016ec59323dabcb794e51a67f0cd1f8aa0e4860",
+          "path": "omega_engine_governance/contracts/dda_packets.py",
+          "sha256": "25e3a5295113e96255d00bfdf57a6cdd3ec27c4b10864d143f4dc6727b280e6e"
+        },
+        {
+          "blob_oid": "983d571d7a43a90511d7387e5de6b6bcbc683c99",
+          "path": "omega_engine_governance/tests/integration/test_contract_import_boundary_integration.py",
+          "sha256": "6aef204748e410ddf5a8a9803f3dc90f800296c81fe01f6aa24315c7884d7acb"
+        }
+      ],
+      "literal": "assert_packet_type_separation",
+      "scope": "TRACKED_PYTHON_LITERAL_MATCHES_NOT_CALL_GRAPH",
+      "source_commit": "1c14a480965c68607fe533672bb3ad77da9e9894"
+    },
+    {
+      "hits": [
+        {
+          "blob_oid": "8e638b8f32f6f1734448c5188ffe89d9d9869898",
+          "path": "omega_engine/_tests_unit/test_dda_prime.py",
+          "sha256": "bf57e881157d4cee58943a21ffd26869b13ee511cd7c2dfda43857c57091c955"
+        },
+        {
+          "blob_oid": "4421e91c9d5cf55f7592b16a0c28ac5fa65910e4",
+          "path": "omega_engine/crates/discrete_deformation_algebra/__init__.py",
+          "sha256": "38627f70d11aba03dfc4bd9baa5e692468d49a918b0589cfe94770617e41751d"
+        },
+        {
+          "blob_oid": "b7dd54539771f87fae9ab1b273a7c84a400c696e",
+          "path": "omega_engine/crates/discrete_deformation_algebra/pfp.py",
+          "sha256": "bcc4f6f1bead8f1d7c88e2adecc7d726f2b676d38587f6ece28d1c90ca3bdf52"
+        }
+      ],
+      "literal": "PfpFrontendEngine",
+      "scope": "TRACKED_PYTHON_LITERAL_MATCHES_NOT_CALL_GRAPH",
+      "source_commit": "1c14a480965c68607fe533672bb3ad77da9e9894"
+    },
+    {
+      "hits": [
+        {
+          "blob_oid": "8e638b8f32f6f1734448c5188ffe89d9d9869898",
+          "path": "omega_engine/_tests_unit/test_dda_prime.py",
+          "sha256": "bf57e881157d4cee58943a21ffd26869b13ee511cd7c2dfda43857c57091c955"
+        },
+        {
+          "blob_oid": "4421e91c9d5cf55f7592b16a0c28ac5fa65910e4",
+          "path": "omega_engine/crates/discrete_deformation_algebra/__init__.py",
+          "sha256": "38627f70d11aba03dfc4bd9baa5e692468d49a918b0589cfe94770617e41751d"
+        },
+        {
+          "blob_oid": "b7dd54539771f87fae9ab1b273a7c84a400c696e",
+          "path": "omega_engine/crates/discrete_deformation_algebra/pfp.py",
+          "sha256": "bcc4f6f1bead8f1d7c88e2adecc7d726f2b676d38587f6ece28d1c90ca3bdf52"
+        },
+        {
+          "blob_oid": "935383bd738b8baaf67bc593c38bf64e20700aeb",
+          "path": "omega_engine_governance/contracts/__init__.py",
+          "sha256": "8304f95cbb95703f1384d93c9824c2426c0f57bbda0fa1fcb27d489ef90cafaa"
+        },
+        {
+          "blob_oid": "4016ec59323dabcb794e51a67f0cd1f8aa0e4860",
+          "path": "omega_engine_governance/contracts/dda_packets.py",
+          "sha256": "25e3a5295113e96255d00bfdf57a6cdd3ec27c4b10864d143f4dc6727b280e6e"
+        },
+        {
+          "blob_oid": "983d571d7a43a90511d7387e5de6b6bcbc683c99",
+          "path": "omega_engine_governance/tests/integration/test_contract_import_boundary_integration.py",
+          "sha256": "6aef204748e410ddf5a8a9803f3dc90f800296c81fe01f6aa24315c7884d7acb"
+        }
+      ],
+      "literal": "FidelityPacket",
+      "scope": "TRACKED_PYTHON_LITERAL_MATCHES_NOT_CALL_GRAPH",
+      "source_commit": "1c14a480965c68607fe533672bb3ad77da9e9894"
+    }
+  ],
+  "runner_sha256": "aebc5f1cecae451814817aff824d8a44458ebdf566b729b690395a2680d2c650",
+  "schema": "omega.dda-type-admission-surface.v1",
+  "source_commit": "a679378d22dde5f07ad05f20263fb4b756ebcf93",
+  "source_tree": "f6aa8bcac42d15ea5d9f2e3f6301dbdeb1a1ff06",
+  "started_utc": "2026-09-05T14:28:03.831993+00:00",
+  "status": "FAILED",
+  "tracked_dirty": false
+}

@@ -1,0 +1,38 @@
+{
+  "authority_effect": "None",
+  "commands": [
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\anomalonpy\\.codex_test_envs\\anomalonpy-pr248\\Scripts\\python.exe",
+        "-B",
+        "-c",
+        "import runpy,sys;sys.argv=['C:\\\\Users\\\\a343o\\\\.codex\\\\visualizations\\\\2026\\\\09\\\\01\\\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\\\omega-campaign-evidence\\\\dda-fence-mutation-a67937.py', 'run', 'frontend-proposal-wiring'];runpy.run_path(sys.argv[0],run_name='__main__')"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904",
+      "exit_code": 1,
+      "failure": null,
+      "finished_utc": "2026-09-05T14:23:04.695792+00:00",
+      "name": "byte-precondition",
+      "started_utc": "2026-09-05T14:23:03.341814+00:00",
+      "stderr_sha256": "56d7b3f8908f235bba13ed70ce4063172bda8193271e54062bba4d7103218b00",
+      "stdin_sha256": null,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "completed_test_bodies": 0,
+  "expected_applied_sha256": "919fc8ceac7f43eef026ab48b3b9367c1c3f24aecd682289f2bf5c989783457f",
+  "expected_trailing_newlines": 3,
+  "finished_utc": "2026-09-05T14:23:04.695963+00:00",
+  "host": "Windows-11-10.0.26200-SP0",
+  "mutation_kills": 0,
+  "observed_applied_sha256": "cad69d00e41985586c74e36c772684376ff67831e30328dfe7e93e779ba71d80",
+  "observed_trailing_newlines": 2,
+  "only_trailing_newlines_differ": true,
+  "runner_sha256": "72f6605f8b13c306bdf9e0adbdd803f31a508eecd81bb1932a886682d86350f7",
+  "schema": "omega.dda-patch-setup-rejection.v1",
+  "source_commit": "a679378d22dde5f07ad05f20263fb4b756ebcf93",
+  "source_tree": "f6aa8bcac42d15ea5d9f2e3f6301dbdeb1a1ff06",
+  "started_utc": "2026-09-05T14:23:03.341782+00:00",
+  "status": "SETUP_BYTE_MISMATCH_REFUSED_NO_TEST_CREDIT",
+  "target": "omega_engine/crates/discrete_deformation_algebra/pfp.py"
+}

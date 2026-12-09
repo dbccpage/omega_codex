@@ -1,0 +1,18 @@
+{
+  "kind": "residual",
+  "residual": {
+    "cause": "time",
+    "scope_refused": [],
+    "scope_not_refused": [
+      "fixed_suite"
+    ],
+    "price": {
+      "unit": "microusd",
+      "value": "1250"
+    },
+    "replay_ref": null,
+    "would_change": [
+      "a larger state cap"
+    ]
+  }
+}

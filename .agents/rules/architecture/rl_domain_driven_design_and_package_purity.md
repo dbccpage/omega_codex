@@ -1,7 +1,6 @@
 ---
 paths:
   - "omega_engine*/**/*.py"
-  - "omega_simplex*/**/*.py"
 ---
 
 # Rule: Domain-Driven Design & Package Standards

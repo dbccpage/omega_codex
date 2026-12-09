@@ -1,0 +1,200 @@
+{
+  "artifacts": {
+    "pytest.junit.xml": {
+      "bytes": 18372,
+      "sha256": "754ab8b07e8200a8ec7eb7c423c67596dd1386916b5e3750b1e0cf786c650be0"
+    },
+    "pytest.session.json": {
+      "bytes": 141,
+      "sha256": "53f1f08e1da7902bcdcbb6acf14e3711a77cdbb19c5737a3b4555fe9a10bcfe6"
+    }
+  },
+  "authority_effect": "None",
+  "commands": [
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\anomalonpy\\.codex_test_envs\\anomalonpy-pr248\\Scripts\\python.exe",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "-p",
+        "omega_engine_operations.use_cases.verification.windows_python_campaign_batch",
+        "-n",
+        "8",
+        "--import-mode=importlib",
+        "-o",
+        "xfail_strict=true",
+        "--basetemp",
+        "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-evidence\\autop-002\\pytest-stage6",
+        "--junitxml",
+        "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-evidence\\autop-002\\stage6-python\\pytest.junit.xml",
+        "--omega-campaign-session-json",
+        "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-evidence\\autop-002\\stage6-python\\pytest.session.json",
+        "omega_engine_operations/tests/packaging/test_sync_cross_host_skills.py",
+        "omega_engine_operations/tests/packaging/test_agent_skill_manifest_audit.py",
+        ".agents/operad/skill_compiler/tests/test_skill_compiler.py"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T03:12:26.636136+00:00",
+      "name": "pytest-batch",
+      "started_utc": "2026-09-05T03:12:16.887212+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "1bd461a6ba4c6b748e55255d00488a68825316ce7d53e2b5940e50f0352cff25"
+    }
+  ],
+  "dependencies": {
+    "PyYAML": "6.0.3",
+    "pydantic": "2.13.5",
+    "pytest": "9.1.1",
+    "xdist": "3.8.0"
+  },
+  "failure_reasons": [],
+  "finished_utc": "2026-09-05T03:12:26.878304+00:00",
+  "host": {
+    "machine": "AMD64",
+    "node": "OOUTWIRE",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "release": "11",
+    "system": "Windows"
+  },
+  "lockfile_scope": "all tracked files with recognized lockfile basenames",
+  "lockfiles": {
+    "_ooutwire/product_backlog/simplex_cosmos/smplx_002_simplex_virtualization/Cargo.lock": {
+      "blob_bytes": 14011,
+      "blob_oid": "528ac190347baeb911c256d007c1ac958a907205",
+      "blob_sha256": "679bf292f5822997bd35a8437e2170a9b2d258884ca4057ef252b068f6cf0761",
+      "path": "_ooutwire/product_backlog/simplex_cosmos/smplx_002_simplex_virtualization/Cargo.lock",
+      "worktree_bytes": 14011,
+      "worktree_sha256": "679bf292f5822997bd35a8437e2170a9b2d258884ca4057ef252b068f6cf0761"
+    },
+    "omega_engine/crates_rs/Cargo.lock": {
+      "blob_bytes": 41696,
+      "blob_oid": "fe3d4fc2f9a8e30801ffe35e602f63e2f45906e0",
+      "blob_sha256": "9811f295ed828984e0745a005dbab0a75d8cbc3c0da485f22eeded4275dd763f",
+      "path": "omega_engine/crates_rs/Cargo.lock",
+      "worktree_bytes": 41696,
+      "worktree_sha256": "9811f295ed828984e0745a005dbab0a75d8cbc3c0da485f22eeded4275dd763f"
+    },
+    "package-lock.json": {
+      "blob_bytes": 216849,
+      "blob_oid": "69f143523461c0a892ca8df2bdc50682ba3560b0",
+      "blob_sha256": "3616ad4ec0347a39e431cd4a9d5cceec83f4c6fcae06d43f7a4a104be9fb7835",
+      "path": "package-lock.json",
+      "worktree_bytes": 216849,
+      "worktree_sha256": "3616ad4ec0347a39e431cd4a9d5cceec83f4c6fcae06d43f7a4a104be9fb7835"
+    }
+  },
+  "nonclaims": [
+    "native or Rust verification",
+    "broad Python-suite coverage",
+    "live provider behavior",
+    "Linux portability",
+    "campaign completion"
+  ],
+  "process_environment": {
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "pytest": {
+    "basetemp": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-evidence\\autop-002\\pytest-stage6",
+    "count_semantics": {
+      "collected": "pytest controller session.testscollected",
+      "errors": "conservative: setup, call, and teardown errors are not credited as executed",
+      "executed": "JUnit records with a completed passing, failing, or xfailed test body",
+      "junit_testcase_records": "raw JUnit testcase element count"
+    },
+    "counts": {
+      "collected": 109,
+      "errors": 0,
+      "executed": 109,
+      "failed": 0,
+      "junit_testcase_records": 109,
+      "passed": 109,
+      "skipped": 0,
+      "xfailed": 0
+    },
+    "exit_code": 0,
+    "import_mode": "importlib",
+    "junit_counts": {
+      "completed_body_records": 109,
+      "errors": 0,
+      "failed": 0,
+      "passed": 109,
+      "skipped": 0,
+      "testcase_records": 109,
+      "xfailed": 0
+    },
+    "junit_xml": "pytest.junit.xml",
+    "session_json": "pytest.session.json",
+    "session_stats": {
+      "exitstatus": 0,
+      "testscollected": 109
+    },
+    "workers": 8,
+    "xfail_strict": true
+  },
+  "python": {
+    "executable": "C:\\Users\\a343o\\source\\repos\\anomalonpy\\.codex_test_envs\\anomalonpy-pr248\\Scripts\\python.exe",
+    "implementation": "CPython",
+    "version": "3.14.2 (main, Jan 27 2026, 23:46:05) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "runner": {
+    "blob_bytes": 21382,
+    "blob_oid": "19118f0b9b48a256a5c3b885f9b02cbd50a3710c",
+    "blob_sha256": "4d220219331022799402c0d5fa99a3778a7297f0846e58a3cb7bc4d9f5e1414c",
+    "path": "omega_engine_operations/use_cases/verification/windows_python_campaign_batch.py",
+    "worktree_bytes": 21382,
+    "worktree_sha256": "4d220219331022799402c0d5fa99a3778a7297f0846e58a3cb7bc4d9f5e1414c"
+  },
+  "schema": "omega.windows-python-campaign.batch.v1",
+  "scope": {
+    "maximum_test_files": 3,
+    "selected_count": 3,
+    "selected_test_files": [
+      {
+        "blob_bytes": 22652,
+        "blob_oid": "eb492b1188dfa0b69df7dfbed0a57b0762e72f73",
+        "blob_sha256": "d9228227659d3946ed96311bafdbbcfa1d135a0a891cdaa8482e57b2c3b71c9c",
+        "path": "omega_engine_operations/tests/packaging/test_sync_cross_host_skills.py",
+        "worktree_bytes": 22652,
+        "worktree_sha256": "d9228227659d3946ed96311bafdbbcfa1d135a0a891cdaa8482e57b2c3b71c9c"
+      },
+      {
+        "blob_bytes": 3852,
+        "blob_oid": "1a840365c005ef1a921d05f0be1cbe90edb72a47",
+        "blob_sha256": "a81a4e85a911b6165a419fcbb0624e8c5f78e297eb6c1955848f0fea11b65148",
+        "path": "omega_engine_operations/tests/packaging/test_agent_skill_manifest_audit.py",
+        "worktree_bytes": 3852,
+        "worktree_sha256": "a81a4e85a911b6165a419fcbb0624e8c5f78e297eb6c1955848f0fea11b65148"
+      },
+      {
+        "blob_bytes": 43424,
+        "blob_oid": "b03204dadbeee4b0d553e50f5e6692c9277701a2",
+        "blob_sha256": "57420858acfa22aaca4b037fb8f5c4f53a2ab83882bf6a6d5e42547821533a7d",
+        "path": ".agents/operad/skill_compiler/tests/test_skill_compiler.py",
+        "worktree_bytes": 43424,
+        "worktree_sha256": "57420858acfa22aaca4b037fb8f5c4f53a2ab83882bf6a6d5e42547821533a7d"
+      }
+    ]
+  },
+  "source_after": {
+    "commit": "58e57f8eae38688c3b222c40851806dce380202f",
+    "status_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "tree": "e7edffb579580c936b0caf57a833994f9449a0e6"
+  },
+  "source_clean_before": true,
+  "source_commit": "58e57f8eae38688c3b222c40851806dce380202f",
+  "source_tree": "e7edffb579580c936b0caf57a833994f9449a0e6",
+  "source_unchanged_after": true,
+  "started_utc": "2026-09-05T03:12:16.827504+00:00",
+  "status": "PASS",
+  "tracked_dirty": false,
+  "untracked_paths": []
+}

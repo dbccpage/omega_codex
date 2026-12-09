@@ -1,6 +1,6 @@
 ---
 paths:
-  - "_ic/**"
+  - "intelligence_community/**"
 ---
 
 # Rule: Intelligence Digestion & Archiving Discipline

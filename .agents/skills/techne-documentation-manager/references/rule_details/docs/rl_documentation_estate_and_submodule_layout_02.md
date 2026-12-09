@@ -20,7 +20,7 @@ Parent: [Documentation Estate & Submodule Layout](../../../../../rules/docs/rl_d
 >    - Use compound extensions (`{basename}.{ext}.md`) to preserve original source language identification.
 >    - Subdirectory hierarchies (`bin/`, submodules) must be strictly preserved to prevent collision overwrites.
 > 6. **Automated Documentation & Session Summary Hygiene:**
->    - Autonomous agents and telemetry scripts generating session summaries (`_ic/nro/documentation/sessions/`, `.agents/documentation/sessions/`), catalogs, or reports must NEVER commit `file:///` URLs or host-specific user directory paths (`C:/Users/...` or `/home/...`).
+>    - Autonomous agents and telemetry scripts generating session summaries (`intelligence_community/nro/documentation/sessions/`, `.agents/documentation/sessions/`), catalogs, or reports must NEVER commit `file:///` URLs or host-specific user directory paths (`C:/Users/...` or `/home/...`).
 >    - The repository root must be recorded as `.` or a relative root identifier, and all touched artifact links must strictly use repository-relative POSIX paths.
 >    - Session logs must ignore prior session summaries and bound displayed touched lists to at most 100 entries (`HP_MD_055`) to prevent runaway markdown file bloat.
 > 7. **Linter and Script Constant Cleanliness:**

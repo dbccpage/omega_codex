@@ -131,7 +131,7 @@ MUB_N6_FORBIDDEN_TOKENS: tuple[str, ...] = (
 )
 
 PINNED_PRESERVATION_SPECS: dict[str, dict[str, Any]] = {
-    "operations/cicd/receipts": {
+    "anomalon/omega_engine_operations/operations/cicd/receipts": {
         "file_count": 55,
         "total_bytes": 1202127,
         "manifest_sha256": "d9de0c38e1de7c036e0132a564b342a917aa4d352cbbe71edbbf6da1d1fc582c",
@@ -6239,7 +6239,7 @@ def _normalize_gate_repo_path(raw: str) -> tuple[str, bool]:
 
 
 def _check_gates_toml_consumer(repo_root: Path) -> ConsumerCheckResult:
-    rel = "operations/cicd/gates.toml"
+    rel = "anomalon/omega_engine_operations/operations/cicd/gates.toml"
     path = repo_root / rel
     if not path.is_file():
         return ConsumerCheckResult(rel, False, (f"Missing {rel}",), {})
@@ -6294,7 +6294,7 @@ def _check_gates_toml_consumer(repo_root: Path) -> ConsumerCheckResult:
 
 
 def _check_reviewed_language_pairs_consumer(repo_root: Path) -> ConsumerCheckResult:
-    rel = "operations/dag/taxonomy/reviewed_language_pairs.json"
+    rel = "anomalon/omega_engine_operations/operations/dag/taxonomy/reviewed_language_pairs.json"
     path = repo_root / rel
     if not path.is_file():
         return ConsumerCheckResult(rel, False, (f"Missing {rel}",), {})

@@ -110,9 +110,9 @@ All MUB-specific Rust code resides exclusively under lowercase **`code/rust/math
 
 ## 5. Receipt & DAG Pin Policy
 
-Several paths under `code/rust/` are referenced by executable CI gates (`operations/cicd/gates.toml`), historical verification receipts (`dag/derivations/integration/verification/rust_kernels_verification.json`, `dag/derivations/integration/dita_torus_replay/replay.omega-mub.json`), and DAG records (`dag/derivation_dag.json`, `dag/tripartite_correspondence_audit.json`, `dag/v2/nodes/**`).
+Several paths under `code/rust/` are referenced by executable CI gates (`anomalon/omega_engine_operations/operations/cicd/gates.toml`), historical verification receipts (`dag/derivations/integration/verification/rust_kernels_verification.json`, `dag/derivations/integration/dita_torus_replay/replay.omega-mub.json`), and DAG records (`dag/derivation_dag.json`, `dag/tripartite_correspondence_audit.json`, `dag/v2/nodes/**`).
 
-Historical receipts and manifests retain their pinned paths and hashes unchanged. When M2–M5 relocate live workspace crates (such as `omega_mub`, `zed`, `lggr`, `atpu`, `autop`, `inquiry-boundary`, or `tfqm_ravera_dfm`), the same migration milestone must coordinate `operations/cicd/gates.toml` and live verification bindings, leaving historical frozen receipts intact.
+Historical receipts and manifests retain their pinned paths and hashes unchanged. When M2–M5 relocate live workspace crates (such as `omega_mub`, `zed`, `lggr`, `atpu`, `autop`, `inquiry-boundary`, or `tfqm_ravera_dfm`), the same migration milestone must coordinate `anomalon/omega_engine_operations/operations/cicd/gates.toml` and live verification bindings, leaving historical frozen receipts intact.
 
 ---
 

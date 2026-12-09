@@ -196,5 +196,5 @@ Name raw capture, evaluation and output budgets separately. The historical trust
 offline runner's evaluation cap did not cap its raw retention stream; avoid claiming
 a total resource bound from the evaluation limit alone.
 
-[Reviewed finite transport contract](../../../_ic/nara/historical/oewas007/research/briefs/pfp_expansion/pilot22_typed_engine/revision2/candidate/README.md).
+[Reviewed finite transport contract](../../../intelligence_community/nara/historical/oewas007/research/briefs/pfp_expansion/pilot22_typed_engine/revision2/candidate/README.md).
 These controls support the declared finite query, not arbitrary prose equivalence.

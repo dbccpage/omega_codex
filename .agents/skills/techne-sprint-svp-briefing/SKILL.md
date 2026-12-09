@@ -8,67 +8,30 @@ operad_arity: 1
 operad_residual: "unknown"
 ---
 
-# Sprint Svp Briefing
+# `techne-sprint-svp-briefing`
 
-## status: canonical-candidate
-
-## Prime Directive
-
-```text
-Intake VP and Blackrod escalations.
-Audit risks exceeding 0.7 severity.
-Record critical blockers in the SVP Council Escalation Ledger.
-Prepare executive briefing for the Logos Techne Council (L3_logos_techne).
-Enact human responsibility and organizational truth without LLM self-certification.
-
-```
-
----
+**AuthorityEffect:** `None`.
+**Canonical Root:** `omega_engine_ppo/plans/sprints/{NNN}/`
+**Council Surface:** `L3_logos_techne`
 
 ## Escalation Flow
 
 ```text
- ┌───────────────────────┐       ┌──────────────────────┐
- │ /techne-sprint-vp-briefing   │  ──▶  │ /techne-sprint-svp-briefing │  ──▶  Logos Techne Council
- │ (techne-vp & Blackrod)│ >0.7  │ (techne-svp Docket)  │       (L3_logos_techne)
- └───────────────────────┘ Risk  └──────────────────────┘
-
+/techne-sprint-vp-briefing (Risk Score > 0.7)
+  -> /techne-sprint-svp-briefing
+  -> L3_logos_techne + Blackrod
 ```
 
----
+## Protocol
 
-## Protocol Execution Steps
-
-1. **Intake & Structural Pre-Gate (HARD BLOCK):**
-   - Assert that `1_sprint_impl_documents/` exists and is fully populated (`completion.md`, `devops_review.md`, `retrospective.md`, `vp_briefing.md`).
-   - Hard-reject any sprint that bypassed implementation document verification.
-   - Inspect `omega_engine/omega_engine_ppo/plans/sprints/{SPRINT_ID}/vp_escalation_to_svp.yaml` (if present).
-   - Inspect `omega_engine/omega_engine_ppo/plans/sprints/{SPRINT_ID}/blackrod_action_report.md`.
-   - Read `vp_engineering_report.md` / `sprint_{NNN}_vp_briefing.md`.
-
-2. **Severity Audit ($[0, 1]$ scale):**
-   - Confirm all escalated items meet or exceed $0.7$ risk severity.
-   - Flag any attempts to hide, cover up, or smooth over technical debt or broken quality gates.
-
-3. **Ledger Update:**
-   - Append escalated items to `omega_engine/omega_engine_ppo/svp_council_escalation_ledger.yaml`.
-
-4. **Council Briefing Generation:**
-   - Create `omega_engine/omega_engine_ppo/plans/sprints/{SPRINT_ID}/svp_logos_techne_council_briefing.md`.
-   - Formulate concrete executive motions for procurators of **Logos Techne Council** (`L3_logos_techne`).
-
----
-
-## Output Artifacts
-
-```text
-omega_engine/omega_engine_ppo/plans/sprints/{SPRINT_ID}/svp_logos_techne_council_briefing.md
-omega_engine/omega_engine_ppo/svp_council_escalation_ledger.yaml
-
-```
-
-AuthorityEffect: None.
-
-## Mandatory De-Linting & Encoding Cleanliness (`RULE_MARKDOWN_DELINTING_001`)
-
-Every file created or modified during the execution of this skill MUST be de-linted prior to turn completion. Run `/techne-docs-lint-hunter-killer` or `npx markdownlint-cli --fix` to verify **0 linter errors and 0 linter warnings**, and ensure no CP437/Windows-1252 Mojibake character artifacts remain (`RULE_UTF8_MOJIBAKE_CLEANLINESS_001`).
+1. **Intake Pre-Gate:** Verify `completion.md`, `devops_review.md`, `retrospective.md`, and `vp_briefing.md` via `sprint_gate_verifier --stage vp-briefing` (or inspect the `SVP_ESCALATION_REQUIRED` failure).
+2. **Severity Verification:** Confirm `Risk Score > 0.7` in `vp_briefing.md` or active firewall/forgery breach (`1_issues/blackrod_action_report.md`). Expose any attempt to conceal broken tests, missing receipts, or unverified deploys.
+3. **Emit Escalation Artifacts:**
+   - Write `omega_engine_ppo/plans/sprints/{NNN}/1_issues/vp_escalation_to_svp.yaml`
+   - Write `omega_engine_ppo/plans/sprints/{NNN}/1_issues/svp_briefing.md` with blunt executive motions for `L3_logos_techne`
+   - Append the escalation entry to `omega_engine_ppo/svp_council_escalation_ledger.yaml`
+4. **Verify Closure Gate:**
+   ```bash
+   python -m omega_engine_operations.use_cases.cicd.sprint_gate_verifier \
+     --sprint-dir omega_engine_ppo/plans/sprints/{NNN} --stage archive
+   ```

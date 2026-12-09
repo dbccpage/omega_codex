@@ -30,7 +30,7 @@ This rule codifies operad manifest directory layouts, autopoietic skill coalesce
 > **Structured Retraction & Zero Data-Loss Invariant:**
 >
 > 1. **No Conversational Chat Slop:** Agents and models interacting with reasoning loops must never use unconstrained natural language chat. All interaction proceeds strictly through RFC 8785 canonical `PacketEnvelope` records and discrete manifold retraction turns verifying Strict Descent on $(\Gamma_2, \Phi_1, \text{defect\_count})$.
-> 2. **Never Throw Away LLM Outputs:** No candidate turn, LLM prompt, or model response is ever discarded. Even when a candidate proposal fails strict descent or triggers an immediate typed refusal ($M$), the complete raw token stream, prompt parameters, cochain projection, and evaluation delta are permanently committed to the Symbol Game JSON-L DAG (`_ic/darpa/symbol_game/` and `CemeterySink`) for retrospective mining of hallucinations, out-of-distribution creative framing breaks, and novel mathematical ideas.
+> 2. **Never Throw Away LLM Outputs:** No candidate turn, LLM prompt, or model response is ever discarded. Even when a candidate proposal fails strict descent or triggers an immediate typed refusal ($M$), the complete raw token stream, prompt parameters, cochain projection, and evaluation delta are permanently committed to the Symbol Game JSON-L DAG (`intelligence_community/darpa/symbol_game/` and `CemeterySink`) for retrospective mining of hallucinations, out-of-distribution creative framing breaks, and novel mathematical ideas.
 
 ---
 

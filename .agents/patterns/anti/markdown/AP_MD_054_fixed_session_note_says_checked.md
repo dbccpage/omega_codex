@@ -28,7 +28,7 @@ A session record says clean architecture was maintained, host parity was synchro
 
 ## Witness
 
-Historical file `_ic/nro/documentation/sessions/session_20261005_194131Z_session_summary.md`, timestamp `2026-10-05 19:41:31 UTC`. This digest did not run auto-docs.
+Historical file `intelligence_community/nro/documentation/sessions/session_20261005_194131Z_session_summary.md`, timestamp `2026-10-05 19:41:31 UTC`. This digest did not run auto-docs.
 
 > - **Files Modified in Session**: `0`
 

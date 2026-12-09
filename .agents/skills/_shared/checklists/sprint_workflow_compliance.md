@@ -1,215 +1,60 @@
+---
+kind: checklist
+authority_effect: None
+status: live
+owner: techne-council
+---
 # Sprint Workflow Compliance Checklist
 
-**Source:** Sprint 061 Retrospective, Sprint 061-0 Cleanup (STORY-061-0-001)
-**Version:** 1.0
-**Date:** 2026-01-30
+Canonical sprint directory: `omega_engine_ppo/plans/sprints/{NNN}/`.
+Full gate law: [sprint_gates.md](../sprint_gates.md#hard-gates).
 
-## Overview
+## Lifecycle Order
 
-This checklist ensures every sprint (primary and cleanup) follows the complete workflow.
+```text
+/techne-sprint-planning {NNN}
+  -> /techne-sprint-planning-review {NNN}
+  -> /techne-sprint-execution {NNN}
+  -> /techne-sprint-devops-review {NNN}
+  -> /techne-sprint-retrospective {NNN}
+  -> /techne-sprint-vp-briefing {NNN}
+```
 
-**The workflow MUST be:**
+## Phase Gates (Verified via `sprint_gate_verifier`)
 
-``` ext
-/sprint-planning → /sprint-review → /sprint-execution → /sprint-retrospective
+### 1. Planning (`/techne-sprint-planning`)
 
-``` ext
+- [ ] Pre-gate: confirmed sprint not already committed on `main`
+- [ ] Created `0_planning_documents/discovery.md`, `1_issues/`, `evidence/`, `kickoff.md`, `quality_gates.md`, `sprint_{NNN}_plan.md`
+- [ ] Capacity `<= 20` pts target (`<= 30` pts hard max); Sprint Type selected
+- [ ] Every code story names a test file, test tier, negative control, and mutation target
+- [ ] Passed `python -m omega_engine_operations.use_cases.cicd.sprint_gate_verifier --sprint-dir omega_engine_ppo/plans/sprints/{NNN} --stage planning`
 
-**No exceptions.** Cleanup sprints (N-0 pattern) require the same rigor as primary sprints.
+### 2. Planning Review (`/techne-sprint-planning-review`)
 
----
+- [ ] Product Owner scope & priority approved
+- [ ] `techne-code-soviet-inspector` passed story test designs (0 weak/missing negative controls)
+- [ ] Blackrod approved `quality_gates.md` (including Vercel/Render/Supabase/CircleCI dispositions)
+- [ ] Emitted `review.md` with `Status: APPROVED` and passed `--stage review`
 
-## Phase 1: Planning (`/sprint-planning`)
+### 3. Execution (`/techne-sprint-execution`)
 
-### Required Artifacts
+- [ ] Active git branch matches `sprint-{NNN}` (never `main` or `master`)
+- [ ] Every story passed `techne-software-qa-manager` + `sprint_gate_verifier --diff-base origin/main`
+- [ ] Mutation witness recorded for critical predicates; zero silent skips or mock-only tests
+- [ ] Every `DONE_WITH_RECEIPT` story points to a non-empty file under `evidence/`
+- [ ] Emitted `completion.md` and passed `--stage execution --check-git`
 
-| Artifact | Path | Status |
-|----------|------|--------|
-| Sprint folder | `omega_engine/research/product_planning_office/plans/omega_engine/research/product_planning_office/plans/sprints/{N}/` | Required |
-| Planning documents dir | `omega_engine/research/product_planning_office/plans/sprints/{N}/0_planning_documents/` | Required |
-| Issues dir | `omega_engine/research/product_planning_office/plans/sprints/{N}/1_issues/` | Required |
-| Sprint plan | `omega_engine/research/product_planning_office/plans/sprints/{N}/sprint_{N}_plan.md` | Required |
-| Kickoff document | `omega_engine/research/product_planning_office/plans/sprints/{N}/kickoff.md` | Required |
-| Quality gates | `omega_engine/research/product_planning_office/plans/sprints/{N}/quality_gates.md` | Required |
-| Backlog | `omega_engine/research/product_planning_office/plans/sprints/{N}/backlog.md` | Optional (ooutwire input) |
+### 4. DevOps Review (`/techne-sprint-devops-review`)
 
-### Pre-Flight Checks
+- [ ] `pr_fast_gate --base origin/main` passed across all selected lanes
+- [ ] `local_ci` receipt verified (when core/release crates touched)
+- [ ] All 4 platform rows (Vercel, Render, Supabase, CircleCI) dispositioned (`PASS` + receipt or `N/A -- <reason>`)
+- [ ] Emitted `devops_review.md` (`SPRINT_DEVOPS_REVIEW: PASS`) and passed `--stage devops`
 
-- [ ] PostgreSQL available on port 5432
-- [ ] Alembic available (`py -3.12 -m alembic --version`)
-- [ ] Git branch matches sprint number
-- [ ] Working directory clean (recommended)
+### 5. Retrospective & VP Briefing (`/techne-sprint-retrospective`, `/techne-sprint-vp-briefing`)
 
-### Completion Criteria
-
-- [ ] All required artifacts created
-- [ ] Stories use user story format
-- [ ] Acceptance criteria defined per story
-- [ ] Point estimates assigned
-- [ ] Quality gates are measurable
-
----
-
-## Phase 2: Review (`/sprint-review`)
-
-### Required Artifacts
-
-| Artifact | Path | Status |
-|----------|------|--------|
-| Review document | `omega_engine/research/product_planning_office/plans/sprints/{N}/review.md` | Required |
-
-### Review Checklist
-
-- [ ] Product Owner reviewed and approved
-- [ ] Blackrod quality review passed
-- [ ] Scrum Master capacity check passed
-- [ ] Review status is APPROVED
-
-### Gate
-
-**BLOCKING:** Sprint execution CANNOT begin without `review.md` containing APPROVED status.
-
----
-
-## Phase 3: Execution (`/sprint-execution`)
-
-### Pre-Execution Gate
-
-```bash
-
-# This check is MANDATORY before any story work begins
-test -f omega_engine/research/product_planning_office/plans/sprints/{N}/review.md && grep -q "APPROVED" omega_engine/research/product_planning_office/plans/sprints/{N}/review.md
-
-``` ext
-
-### Execution Checklist
-
-- [ ] Pre-execution gate passed
-- [ ] Database migrations checked (`alembic current`, `alembic heads`)
-- [ ] Stories executed in dependency order
-- [ ] Quality gates validated per story
-- [ ] All acceptance criteria verified
-
-### Completion Criteria
-
-- [ ] All stories in DONE state
-- [ ] All quality gates passed
-- [ ] Tests passing
-
----
-
-## Evidence Path Requirements
-
-Every DONE story must include:
-
-- [ ] Story ID
-- [ ] Changed files
-- [ ] Tests run
-- [ ] Test result: PASS / FAIL / NOT PROVIDED / STALE
-- [ ] Reviewer/auditor
-- [ ] Known limitations
-- [ ] Blackrod credit decision
-
-A story cannot be marked DONE if evidence is NOT PROVIDED or STALE.
-
-## Fake DONE Handling
-
-If a story is marked DONE without evidence:
-
-1. Strip DONE credit
-2. Move story to QUARANTINED or REVIEW_REQUIRED
-3. Record missing evidence
-4. Require VP Engineering audit before re-credit
-5. Escalate repeated violations to Blackrod
-
----
-
-## Phase 4: Retrospective (`/sprint-retrospective`)
-
-### Required Artifacts
-
-| Artifact | Path | Status |
-|----------|------|--------|
-| Retrospective | `omega_engine/research/product_planning_office/plans/sprints/{N}/retrospective.md` | Required |
-| Completion doc | `omega_engine/research/product_planning_office/plans/sprints/{N}/completion.md` | Required |
-
-### Retrospective Checklist
-
-- [ ] Sprint metrics documented
-- [ ] "What went well" captured
-- [ ] "What could improve" captured
-- [ ] Action items assigned owners
-- [ ] Cleanup sprint created if action items exist
-
-### Mandatory Steps
-
-1. **Create cleanup sprint if action items exist** (Step 6.5)
-   - Create `omega_engine/research/product_planning_office/plans/sprints/{N}-0/` directory
-   - Write sprint plan with stories for each action item
-   - Direct user to run full workflow on cleanup sprint
-
-2. **Capture technical debt** (Step 6.6)
-   - Document in retrospective
-   - Include in next sprint plan
-
-3. **Run meta-learning** (Step 9.5)
-   - Execute `/auto-improve-autoskill` or `/autoskill` ext
-
----
-
-## Cleanup Sprints (N-0 Pattern)
-
-**CRITICAL:** Cleanup sprints are NOT shortcuts. They require the FULL workflow.
-
-### Why?
-
-Cleanup sprints address:
-
-- Retrospective action items
-- Technical debt
-- Process improvements
-
-These deserve the same rigor as primary sprints.
-
-### Workflow
-
-``` ext
-/sprint-planning {N}-0 → /sprint-review {N}-0 → /sprint-execution {N}-0 → /sprint-retrospective {N}-0
-
-``` ext
-
-### Violation Handling
-
-Skipping any phase triggers Blackrod escalation.
-
----
-
-## Skill Integration
-
-The following skills enforce this workflow automatically:
-
-| Skill | Enforcement |
-|-------|-------------|
-| `sprint-review` | Auto-triggers `/sprint-execution` after APPROVED; `/sprint-retrospective` remains a separate phase |
-| `sprint-retrospective` | Directs to full workflow for cleanup sprints |
-| `sprint-planning` | Documents cleanup sprint workflow requirements |
-| `sprint-execution` | Blocks without review.md APPROVED status |
-
----
-
-## Audit Trail
-
-Sprint compliance can be verified via:
-
-```bash
-
-# Check all required artifacts exist
-for phase in "sprint_*_plan.md" "kickoff.md" "quality_gates.md" "review.md" "retrospective.md"; do
-  test -f "omega_engine/research/product_planning_office/plans/sprints/{N}/$phase" && echo "PASS: $phase" || echo "FAIL: $phase"
-done
-
-``` ext
-
----
-
-**Source:** Sprint 061 learning - "WE NEED TO REVIEW THESE SPRINTS THE SAME WAY EVERY TIME"
+- [ ] Applied cleanup stopping rule (spawn `N-0` only if actionable defects remain)
+- [ ] Emitted `retrospective.md` with Soviet Inspector metrics and Meta-Learning hash
+- [ ] Emitted `vp_briefing.md` with `Risk Score` (`> 0.7` escalated to `1_issues/vp_escalation_to_svp.yaml` + `1_issues/svp_briefing.md`)
+- [ ] Passed `--stage archive` before closing or archiving
