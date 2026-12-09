@@ -36,7 +36,7 @@ const LEAN_DIR: &str = "lean4/DerivationSources/N06Wdp/LggrCochainRecovery";
 const INPUTS_SHA: &str = "2ac983ac8da38b8682ba6b05fbd8dc4ccf531350d0b30f5cdc84176af0a101f8";
 fn verify_inputs() {
     let root = repo_root();
-    let raw = fs::read_to_string(root.join("operations/cicd/receipts/derivation_source_layout/lggr_cochain_recovery_inputs.json"))
+    let raw = fs::read_to_string(root.join("anomalon/omega_engine_operations/operations/cicd/receipts/derivation_source_layout/lggr_cochain_recovery_inputs.json"))
         .unwrap()
         .replace("\r\n", "\n");
     assert_eq!(

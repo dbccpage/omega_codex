@@ -26,7 +26,7 @@ A printed Lean listing replaces identifiers with prose words that contain spaces
 
 ## Witness
 
-Historical. This is the 2026-10-08 publication review, not a fresh compilation and not a reopened manuscript. Commit `c33fb25be7f7bb340eb7345d90134dc116bac244`. Source: `_ic/inr/omega_paper_reviews/2026-10-08_paper027_publication_review/review.md`.
+Historical. This is the 2026-10-08 publication review, not a fresh compilation and not a reopened manuscript. Commit `c33fb25be7f7bb340eb7345d90134dc116bac244`. Source: `intelligence_community/inr/omega_paper_reviews/2026-10-08_paper027_publication_review/review.md`.
 
 > The “verbatim listing” contains:
 > namespace Residual Closure Layer

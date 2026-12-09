@@ -1,0 +1,196 @@
+# Gates for local-gate (dbccpage/local-gate): `local-gate run` in this checkout.
+# Per PR, REQUIRED checks include the Rust and Lean builds and the path-scoped
+# Fisher compilation, AutoP S1/S2/S3, and S4 circuit/firmware gates below.
+# Other deeper checks (Lean mutation suites, receipt replays, Rust check suites) are opt-in until the math settles;
+# `suggest_checks` lists which of them a change reaches, without running them.
+
+[[gate]]
+id = "rust_build"
+disposition = "REQUIRED"
+run = ["cargo", "build", "--offline", "--manifest-path", "code/rust/Cargo.toml", "--workspace"]
+paths = ["code/rust/**"]
+timeout = 1200
+why = "The Rust kernels and every check crate (code/rust/checks/*) must compile. --workspace includes the check crates alongside the default packages."
+
+[[gate]]
+id = "zed_adapter_tests"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/solvers/zed/Cargo.toml", "-p", "omega_zed_solver"]
+paths = ["code/rust/solvers/zed/**", "code/rust/solvers/solver_sat_dpll.rs", "code/rust/solvers/lib.rs", "code/rust/solvers/Cargo.toml", "atlas/papers/007_computation_and_information/000_from_u0_to_computation/sat_solver/zed_witnessed_pairs/Cargo.toml"]
+timeout = 1200
+why = "Compare the standalone Zed adapter with enumeration and DPLL and exercise its refusal of wider contexts."
+
+[[gate]]
+id = "zed_witnessed_pairs_replay"
+disposition = "REQUIRED"
+run = ["cargo", "run", "--offline", "--locked", "--manifest-path", "atlas/papers/007_computation_and_information/000_from_u0_to_computation/sat_solver/zed_witnessed_pairs/Cargo.toml"]
+paths = ["atlas/papers/007_computation_and_information/000_from_u0_to_computation/sat_solver/zed_witnessed_pairs/**", "code/rust/solvers/zed/**", "code/rust/solvers/solver_sat_dpll.rs", "code/rust/solvers/lib.rs", "code/rust/solvers/Cargo.toml"]
+timeout = 1200
+why = "Replay the Zed predicates and check the feasibility verdicts and returned assignments on all 1,024 labelled five-vertex graphs."
+
+[[gate]]
+id = "rust_fisher_check_tests_build"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--manifest-path", "code/rust/Cargo.toml", "-p", "checks_g07", "-p", "checks_g09", "--test", "test_check_discrete_fisher", "--test", "test_discrete_fisher_mutations", "--no-run"]
+paths = ["code/rust/checks/checks_g07/**", "code/rust/checks/checks_g09/**", "code/rust/checks/common/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "anomalon/omega_engine_operations/operations/cicd/gates.toml", "fm/lean/Math/WitnessedDifference/DiscreteFisher.lean"]
+timeout = 1200
+why = "rust_build compiles libraries and binaries, not integration tests. This compiles (does not run) the two DER-336 test targets, so the six density-coefficient mutants (M10 to M15) and the cross-multiplied tests cannot stop compiling unnoticed (PR 76 review, 76-B)."
+
+[[gate]]
+id = "lean_build"
+disposition = "REQUIRED"
+run = ["lake", "build"]
+paths = ["lean4/**", "fm/lean/Handoffs/**", "fm/lean/LGGR/**", "fm/lean/U1/Archive/N19L57G1/**", "fm/lean/Archive/Reasoning/**", "fm/lean/Compatibility/**", "fm/lean/Math/MUB/SzollosiLaurentPairing.lean", "fm/lean/Math/ProjectionObstruction.lean", "fm/lean/Math/DitaTorus.lean", "fm/lean/Math/BornObserver/**", "fm/lean/Math/CompositionalAssurance/**", "fm/lean/Math/Computation/**", "fm/lean/Math/DitaTorus/**", "fm/lean/Math/FiniteToContinuum/**", "fm/lean/Math/NumberTheory/**", "fm/lean/Math/PhaseKernels/**", "fm/lean/Math/ProjectionObstruction/**", "lakefile.toml", "lean-toolchain", "lake-manifest.json"]
+timeout = 3600
+why = "Every default Lean target builds with the pinned toolchain (lean-toolchain); incremental via .lake."
+
+[[gate]]
+id = "u0_lean_build"
+disposition = "REQUIRED"
+run = ["lake", "build", "U0Studies"]
+paths = ["fm/lean/U0/**", "fm/lean/LGGR/LggrVIII.lean", "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean", "lakefile.toml", "lean-toolchain", "lake-manifest.json"]
+timeout = 120
+why = "Compile the U0 studies and their executable controls, including the decision-memory proof."
+
+[[gate]]
+id = "cosmos_lean_build"
+disposition = "REQUIRED"
+run = ["lake", "-d", "fm/lean", "build", "CosmosCheckpoint", "SpineReplays"]
+paths = ["fm/lean/**"]
+timeout = 1200
+why = "Build the reciprocal checkpoint and six bridge replays on the pinned package toolchain."
+
+[[gate]]
+id = "partner_walk_observation"
+disposition = "REQUIRED"
+run = ["lake", "-d", "fm/lean", "lean", "fm/lean/U1/PartnerWalkObservation.lean"]
+paths = ["fm/lean/**"]
+timeout = 1200
+why = "Build the partner-walk proof's imports and check its disconnected-pair theorem on the pinned toolchain."
+
+[[gate]]
+id = "derivation_layout"
+disposition = "REQUIRED"
+run = ["python", "-B", "-m", "anomalon.omega_engine_operations.operations.dag.derivation_layout", "check"]
+paths = ["dag/derivations/**", "dag/derivations_layout.json", "anomalon/omega_engine_operations/operations/dag/derivation_layout.py"]
+timeout = 120
+why = "Check the declared derivation folder roles, naming rules, and exact tracked path inventory."
+
+[[gate]]
+id = "math_placements"
+disposition = "REQUIRED"
+run = ["python", "fm/audit_math_placements.py"]
+paths = ["fm/lean/Math/**", "fm/audit_math_placements.py"]
+timeout = 120
+why = "Check the math root inventory, pinned comparator pairings, reviewed placements and duplicate source files."
+
+[[gate]]
+id = "lean_licenses"
+disposition = "REQUIRED"
+run = ["python", "fm/audit_lean_licenses.py"]
+paths = ["fm/lean/**", "fm/audit_lean_licenses.py"]
+timeout = 120
+why = "Check source attribution lines and the exact copies of recorded third-party terms."
+
+[[gate]]
+id = "cosmos_source_audit"
+disposition = "REQUIRED"
+run = ["python", "fm/audit_lean_sources.py"]
+paths = ["fm/lean/**", "fm/audit_lean_sources.py", "dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/**"]
+timeout = 120
+why = "Verify source and evidence hashes, review pointers, imports and reachability."
+
+[[gate]]
+id = "autop_s1"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--manifest-path", "code/rust/Cargo.toml", "-p", "omega_autop_s1", "--", "--include-ignored"]
+paths = ["code/rust/autop/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "fm/lean/ProofChecks/AutoP/AutoPHiddenChordCensus.lean", "lean4/WitnessedDifference/**", "fm/lean/Math/InformationTheory/PricedObservation.lean", "lean-toolchain", "lakefile.toml", "lake-manifest.json", "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv", "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_schematic.svg", "dag/derivations/integration/omega_products_2026-11-13/design_check.json"]
+timeout = 1200
+why = "Execute S1's independent finite checker, CLI controls, committed circuit calculation, and explicit Lean comparison. The Lean test builds its own scoped census target before executing it, so this gate does not depend on gate order or an existing .lake cache."
+
+[[gate]]
+id = "autop_s2"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--manifest-path", "code/rust/Cargo.toml", "-p", "omega_autop_s2"]
+paths = ["code/rust/autop/autop_s2/**", "code/rust/autop/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "anomalon/omega_engine_operations/operations/cicd/gates.toml"]
+timeout = 1200
+why = "Execute the finite language, independent set oracle, 50,176 C5 lowering/verification cases, strict input/effect/evidence boundaries, CLI, and resource stops. The selected Lean core comparison is run separately by autop_s3."
+
+[[gate]]
+id = "autop_s3"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--manifest-path", "code/rust/Cargo.toml", "-p", "omega_autop_s2", "--test", "s3_conformance", "--", "--include-ignored", "--test-threads=1"]
+paths = ["code/rust/autop/autop_s2/**", "code/rust/autop/autop_s1/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "anomalon/omega_engine_operations/operations/cicd/gates.toml", "lakefile.toml", "lake-manifest.json", "lean-toolchain", "lean4/AutoP/AutoPFinite/**", "fm/lean/AutoP/AutoPFiniteCensus.lean", "fm/lean/AutoP/AutoPFiniteCore.lean", "lean4/WitnessedDifference/**", "fm/lean/Math/InformationTheory/PricedObservation.lean", "dag/derivations/integration/omega_products_2026-11-13/s3/**", "dag/derivations/integration/omega_products_2026-11-13/s4/**", "anomalon/omega_engine_operations/operations/cicd/receipts/u0_decision_memory/s3_lean_receipt.json"]
+timeout = 1200
+why = "Build the selected Lean core, execute it against parsed/normalized Rust programs, audit current theorem statements/axioms and source-bound receipt, and reject semantic definition mutants. Explicitly enables the Lean test; does not depend on another gate's cache or order."
+
+[[gate]]
+id = "atpu_s4"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/Cargo.toml", "-p", "omega_atpu_c5", "--", "--include-ignored", "--test-threads=1"]
+paths = ["code/rust/atpu/atpu_c5/**", "code/rust/atpu/atpu_c5_protocol/**", "code/rust/atpu/atpu_c5_firmware/**", "code/rust/autop/autop_s1/**", "code/rust/autop/autop_s2/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "anomalon/omega_engine_operations/operations/cicd/gates.toml", "lakefile.toml", "lake-manifest.json", "lean-toolchain", "lean4/Atpu/**", "lean4/WitnessedDifference/**", "dag/derivations/integration/omega_products_2026-11-13/atpu_c5_netlist.tsv", "dag/derivations/integration/omega_products_2026-11-13/s4/**", "anomalon/omega_engine_operations/operations/cicd/receipts/u0_decision_memory/s4_circuit_lean_receipt.json", "anomalon/omega_engine_operations/operations/cicd/receipts/u0_decision_memory/firmware/**"]
+timeout = 1200
+why = "Run the bounded protocol, synthetic GPIO host/evidence tests, distributed firmware source/image consistency, actual Lean circuit census, generated netlist proof, axiom/source audit and semantic wiring mutants. No device is opened or physically tested."
+
+[[gate]]
+id = "atpu_s4_firmware"
+disposition = "REQUIRED"
+run = ["cargo", "build", "--offline", "--locked", "--manifest-path", "code/rust/Cargo.toml", "-p", "omega_atpu_c5_firmware", "--features", "device", "--target", "thumbv8m.main-none-eabihf", "--release"]
+paths = ["code/rust/atpu/atpu_c5_protocol/**", "code/rust/atpu/atpu_c5_firmware/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "anomalon/omega_engine_operations/operations/cicd/gates.toml"]
+timeout = 1200
+why = "Cross-link the real Pico 2 firmware; the explicit Arm target is installed during S4 setup. Host workspace success cannot replace this check. Does not flash hardware."
+
+[[gate]]
+id = "suggest_checks"
+disposition = "ADVISORY"
+run = ["cargo", "run", "--offline", "--quiet", "--manifest-path", "code/rust/Cargo.toml", "-p", "checks_g07", "--bin", "select_checks"]
+timeout = 120
+why = "Lists the deeper checks this change reaches and any changed file no check watches. Runs nothing."
+
+[[gate]]
+id = "lggr_lean"
+disposition = "REQUIRED"
+run = ["lake", "-d", "fm/lean/LGGR", "build"]
+paths = ["fm/lean/LGGR/**", "anomalon/omega_engine_operations/operations/cicd/gates.toml"]
+timeout = 1200
+why = "Build the imported LGGR Lean package (its own Lake package, pinned v4.33.0, Lean core only). CheckAxioms prints the axioms of 161 theorems; there are no sorry and no custom axioms."
+
+[[gate]]
+id = "lggr_rust"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/Cargo.toml", "-p", "lggr_derivations"]
+paths = ["code/rust/lggr/**", "code/rust/tests/lggr/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "dag/derivations/lggr/**", "atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/**", "atlas/archive/120_lggr_retired_code/**", "fm/lean/LGGR/**", "anomalon/omega_engine_operations/operations/cicd/gates.toml"]
+timeout = 1200
+why = "Execute the imported LGGR checks as a member of the shared Rust workspace: 93 exact Rust tests, DAG/ledger agreement, 941-file archive byte preservation and Volume I review receipts, plus the path-map test. The Lean package lakefile is fm/lean/LGGR/lakefile.lean."
+
+[[gate]]
+id = "cw_witness_independence"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/Cargo.toml", "-p", "inquiry-boundary", "--test", "witness_independence"]
+paths = ["code/rust/src/cognitive_warfare/src/witness_independence.rs", "code/rust/src/cognitive_warfare/tests/witness_independence.rs", "code/rust/src/cognitive_warfare/src/lib.rs", "code/rust/src/cognitive_warfare/Cargo.toml", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "fm/lean/CognitiveWarfare/TestCiv/WitnessIndependence.lean", "dag/derivations/test_civ/**"]
+timeout = 600
+why = "DER-10603's Rust checks (test civ witness independence)."
+
+[[gate]]
+id = "cw_identity_across_presentations"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/Cargo.toml", "-p", "inquiry-boundary", "--test", "identity_across_presentations"]
+paths = ["code/rust/src/cognitive_warfare/src/identity_across_presentations.rs", "code/rust/src/cognitive_warfare/tests/identity_across_presentations.rs", "code/rust/src/cognitive_warfare/src/lib.rs", "code/rust/src/cognitive_warfare/Cargo.toml", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "fm/lean/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean", "dag/derivations/test_civ/**"]
+timeout = 600
+why = "DER-10604's Rust checks (test civ identity across presentations)."
+
+[[gate]]
+id = "tfqm_ravera_dfm"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/src/ravera_dfm/Cargo.toml"]
+paths = ["code/rust/src/ravera_dfm/**", "code/rust/tests/tfqm/ravera_dfm/**", "dag/derivations/evidence/ravera_dfm/dossier.json"]
+timeout = 600
+why = "Replay the imported exact dossier against its byte-pinned fixture with JSON insertion order isolated to this workspace."
+
+[[gate]]
+id = "cw_migration_sources"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/Cargo.toml", "-p", "inquiry-boundary", "--test", "unit_catalogue", "--test", "observer_edition_fixtures", "--test", "m19_report_memory_notes", "--test", "m20_query_intervention_notes", "--test", "m21_deficiency_recovery_notes", "--test", "m22_gluing_cycle_repair_notes", "--test", "m23_programme_protocols", "--test", "m30_replay_observer_context", "--test", "m31_replay_institution", "--test", "m32_replay_deception_correction", "--test", "m33_replay_situated_practice", "--test", "m34_replay_finite_cover", "--test", "m35_archive_owed_census"]
+paths = ["code/rust/src/cognitive_warfare/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "dag/derivations/cw_migration/**", "lean4/CognitiveWarfare/Source/**", "anomalon/omega_engine_operations/operations/cicd/gates.toml"]
+timeout = 900
+why = "DER-10568..10574 and DER-10581..10586 Rust checks under code/rust/src/cognitive_warfare."

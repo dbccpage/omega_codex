@@ -1,0 +1,290 @@
+# Explicit verification of the existing full Symbol Game battery and contract suites.
+# This verifies the selected source commit; it does not deploy or claim Lean replay.
+name: release-verification
+on:
+  workflow_dispatch:
+    inputs:
+      source_sha:
+        description: Full 40-character commit SHA to verify
+        required: true
+        type: string
+concurrency:
+  group: release-verification-${{ inputs.source_sha }}
+  cancel-in-progress: false
+permissions:
+  contents: read
+
+jobs:
+  source:
+    name: Pin release source
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      sha: ${{ steps.source.outputs.sha }}
+    steps:
+      - name: Validate explicit commit
+        env:
+          SOURCE_SHA: ${{ inputs.source_sha }}
+        run: '[[ "$SOURCE_SHA" =~ ^[0-9a-f]{40}$ ]]'
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.source_sha }}
+          persist-credentials: false
+      - name: Bind checked commit
+        id: source
+        env:
+          SOURCE_SHA: ${{ inputs.source_sha }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$SOURCE_SHA"
+          echo "sha=$SOURCE_SHA" >> "$GITHUB_OUTPUT"
+  code-change:
+    needs: source
+    name: Code-change suites (Windows)
+    runs-on: windows-latest
+    timeout-minutes: 90
+    env:
+      CARGO_PROFILE_DEV_DEBUG: "0"
+      CARGO_PROFILE_TEST_DEBUG: "0"
+      CARGO_BUILD_JOBS: "1"
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+
+    steps:
+      - name: Allow long Windows checkout paths
+        run: git config --global core.longpaths true
+
+      - name: Check out
+        uses: actions/checkout@v4
+        with:
+          # The line-ending check diffs against the PR base, so the base commit
+          # has to be in the object store. Depth 1 fetches only the merge
+          # commit and the check would silently pass on a missing object.
+          fetch-depth: 0
+          ref: ${{ needs.source.outputs.sha }}
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: .github/requirements/*.txt
+
+      - name: Set shared native target directory
+        shell: bash
+        run: echo "CARGO_TARGET_DIR=$RUNNER_TEMP/anomalon-release-target" >> "$GITHUB_ENV"
+      - uses: Swatinem/rust-cache@d1527c8f67ef9af357290475d4af4b0fab8f12e0 # v2
+        with:
+          workspaces: omega_engine/crates_rs
+          cache-targets: false
+          cache-directories: ${{ runner.temp }}/anomalon-release-target
+          shared-key: release
+
+      - name: Install dependencies
+        # No packaging metadata by design; imports resolve through sys.path
+        # injection. These are the undeclared runtime deps CLAUDE.md records.
+        #
+        # `networkx` is one CLAUDE.md does not list and this gate originally
+        # omitted, which is why it had never once been green: six of the suites
+        # below reach `omega_engine_woland.stage.domain.cochain.dependency_complex`,
+        # which imports it at module scope, so they died at collection with
+        # `ModuleNotFoundError` before a single test ran. It is invisible on a
+        # developer machine that happens to have it installed.
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -r .github/requirements/ci-tests.txt pytest-xdist
+
+      - name: Build native Symbol Game host
+        working-directory: omega_engine/crates_rs
+        run: cargo build --locked -j 1 -p omega_symbol_game
+
+      - name: Bind the native host built for this source
+        run: python -c "import os, pathlib; p = pathlib.Path(os.environ['CARGO_TARGET_DIR'], 'debug', 'omega_symbol_game.exe'); pathlib.Path(os.environ['GITHUB_ENV']).open('a').write('OMEGA_SYMBOL_GAME_HOST=' + str(p) + '\n')"
+
+      - name: Generated contract census is current
+        # The generator has never been committed at this path, so this step
+        # failed every run before any suite below it executed. Skip it until
+        # the generator exists; it runs again as soon as the file is added.
+        if: hashFiles('omega_engine/crates_rs/generate_symbol_game_contracts.py') != ''
+        run: python omega_engine/crates_rs/generate_symbol_game_contracts.py --check
+
+      - name: Pinned attack-surface census is current
+        run: python -c "from omega_engine_operations.use_cases.verification.symbol_game_attack_surface import main; raise SystemExit(main())" --check omega_engine_operations/receipts/historical_evidence_20261011/symbol_game_attack_surface_20260903.jsonl
+
+      - name: Attack-surface census tests
+        run: python -m pytest -q -n 8 --import-mode=importlib --basetemp "${{ runner.temp }}/symgam-census" omega_engine_operations/tests/unit/test_symbol_game_attack_surface.py
+
+      - name: Windows campaign baseline integrity (not campaign completion)
+        run: python -m omega_engine_operations.use_cases.verification.omega_campaign_census check --root . --baseline a85c7e13ea7411b7d6ecc1af2181e4301df6cd1e --output omega_engine_operations/evidence/omega_campaign/baseline_20260904.jsonl
+
+      - name: Windows campaign inventory and preflight regressions
+        run: python -m pytest -q -n 8 --import-mode=importlib --basetemp "${{ runner.temp }}/omega-campaign-tools" omega_engine_operations/tests/unit/test_omega_campaign_census.py omega_engine_operations/tests/unit/test_windows_campaign_preflight.py omega_engine_operations/tests/unit/test_windows_contract_dispatch_probe.py
+
+      - name: Contract reconciliation inventory integrity (open decisions preserved)
+        run: python -m omega_engine_operations.use_cases.verification.omega_contract_reconciliation check --root . --baseline a85c7e13ea7411b7d6ecc1af2181e4301df6cd1e --output omega_engine_operations/evidence/omega_campaign/contract_reconciliation_20260904.json
+
+      - name: Contract reconciliation regressions
+        run: python -m pytest -q -n 8 --import-mode=importlib --basetemp "${{ runner.temp }}/omega-contract-reconciliation" omega_engine_operations/tests/unit/test_omega_contract_reconciliation.py omega_engine_operations/tests/unit/test_windows_python_campaign_batch.py omega_engine_operations/tests/unit/test_windows_python_campaign_receipts.py
+
+      - name: Evidence freshness sweep
+        run: python -m omega_engine_operations.use_cases.verification.evidence_freshness
+
+      - name: Canonical contract foundation import boundary
+        run: python -m omega_engine_governance.contracts.import_boundary --repo-root .
+
+      - name: Canonical foundation ownership and retirement regressions
+        run: python -m pytest -q -n 8 --import-mode=importlib --basetemp "${{ runner.temp }}/omega-contract-foundations" omega_engine_governance/tests/unit/test_canonical_contract_foundations.py omega_engine_governance/tests/unit/test_retired_contract_foundation_imports.py omega_engine_governance/tests/unit/test_contract_import_boundary.py
+
+      - name: Corpus discovery and refusal regressions (not operational completeness)
+        run: python -m pytest -q -n 8 --import-mode=importlib --basetemp "${{ runner.temp }}/omega-corpus-dispatch" omega_engine_governance/tests/unit/test_contract_corpus_dispatch.py omega_engine/_tests_unit/test_omega_contracts_mirror.py omega_engine/_tests_unit/test_omega_contracts_converted.py
+
+      - name: Stopping-point battery
+        run: python -m omega_engine_operations.use_cases.verification.stopping_point
+
+      - name: Fail-closed cadence and evidence tests
+        run: python -m pytest -q -n 8 --import-mode=importlib --basetemp "${{ runner.temp }}/symgam-defense" omega_engine_operations/tests/unit/test_fail_closed_audit.py omega_engine_operations/tests/unit/test_stopping_point_register.py omega_engine_operations/tests/unit/test_evidence_freshness.py
+
+      - name: HTTP ingress boundary tests
+        run: python -m pytest -q -n 8 --import-mode=importlib --basetemp "${{ runner.temp }}/symgam-http" omega_engine_governance/tests/test_ingress_limits.py omega_engine_operations/tests/unit/test_http_ingress.py omega_engine_woland/tests/test_ingress_ordering.py
+
+      - name: Local request containment tests
+        run: python -m pytest -q -n 8 --import-mode=importlib --basetemp "${{ runner.temp }}/symgam-local-http" omega_engine_operations/tests/unit/test_http_local_containment.py omega_engine_operads/tests/contract/test_http_request_boundary.py
+
+      - name: Native Windows provider invariants and codecs
+        run: cargo test --manifest-path omega_engine/crates_rs/Cargo.toml --locked -p omega_woland --test provider_anthropic_fixture --test provider_budget_policy --test provider_local_http --test provider_message_parity --test provider_python_parity --test provider_settlement_contract
+
+      - name: Complete Windows provider and consumer contracts
+        run: >-
+          python -m pytest -q -n 8 --import-mode=importlib --basetemp "${{ runner.temp }}/symgam-oears"
+          omega_engine_woland/tests/providers
+          omega_engine_woland/tests/research/test_http_ingress_limits.py
+          omega_engine_woland/tests/research/test_provider_ingress.py
+          omega_engine_woland/tests/research/test_provider_json_ingress.py
+          omega_engine_woland/tests/research/test_oears_host_s2_providers.py
+          omega_engine_woland/tests/research/test_stage_route_binding.py
+          omega_engine_woland/tests/research/test_module_identity.py
+          omega_engine_woland/tests/test_graph_boundaries.py
+
+      - name: Woland research retirement and fixture regressions
+        run: python -m pytest -q -n 8 --import-mode=importlib --basetemp "${{ runner.temp }}/woland-consolidation" omega_engine_operations/tests/unit/test_woland_consolidation.py omega_engine_woland/tests/research/test_program_and_merge_apply.py omega_engine_woland/tests/research/test_oears_host_s3_api.py
+
+      - name: Durable provider reply tests
+        run: python -m pytest -q -n 8 --import-mode=importlib --basetemp "${{ runner.temp }}/symgam-provider" omega_engine_pfp/tests/test_provider_dispatch_durability.py
+
+      - name: Strict static source binding checks (scoped, not operational completeness)
+        working-directory: omega_engine/crates_rs
+        run: cargo test --locked -j 1 -p omega_contracts --test source_bindings
+
+      # EC-16b: refuses MISSING, STALE, FAILED and (with --require-complete) OWED pilot evidence.
+      # Red until the pilot's Lean and correspondence are bound and the manifest is bound on this toolchain.
+      - name: Evidence gate (observation-cost pilot)
+        working-directory: omega_engine/crates_rs
+        run: cargo run --release --locked --quiet -p omega_contracts --bin evidence_gate -- check --root "${{ github.workspace }}" --spec omega_engine/crates_rs/omega_contracts/evidence/observation_cost_pilot.evidence_spec.json --manifest omega_engine/crates_rs/omega_contracts/evidence/observation_cost_pilot.evidence_manifest.json --require-complete
+
+      - name: Rust Symbol Game runtime suite
+        working-directory: omega_engine/crates_rs
+        run: cargo test --locked -j 1 -p omega_symbol_game_runtime
+
+      - name: Rust Symbol Game host suite
+        working-directory: omega_engine/crates_rs
+        run: cargo test --locked -j 1 -p omega_symbol_game
+
+      - name: Symbol Game suites (sequential source-bound batches)
+        shell: pwsh
+        run: |
+          $campaignSource = git rev-parse HEAD
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $campaignFiles = @((python -c "import json, subprocess; paths = set(subprocess.check_output(['git', 'ls-tree', '-r', '--name-only', '-z', 'HEAD']).decode('utf-8').rstrip('\0').split('\0')); selected = sorted(p for p in paths if p.startswith('omega_engine_pfp/tests/') and p.endswith('.py') and (p.rsplit('/', 1)[-1].startswith('test_') or p.endswith('_test.py'))); assert selected, 'EMPTY_SYMBOL_GAME_TEST_SCOPE'; packets = ['omega_engine/_tests_unit/test_code_change_proposal_packets.py', 'omega_engine/_tests_unit/test_llm_turn_packets.py']; assert all(p in paths for p in packets), 'MISSING_PACKET_SUITE'; print(json.dumps(selected + packets))") | ConvertFrom-Json)
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          for ($campaignIndex = 0; $campaignIndex -lt $campaignFiles.Count; $campaignIndex += 3) {
+            if ((git rev-parse HEAD) -ne $campaignSource) { throw "TEST_SOURCE_CHANGED" }
+            $campaignLast = [Math]::Min($campaignIndex + 2, $campaignFiles.Count - 1)
+            $campaignBatch = @($campaignFiles[$campaignIndex..$campaignLast])
+            python -m omega_engine_operations.use_cases.verification.windows_python_campaign_batch --root . --report-dir "${{ runner.temp }}/symgam-evidence-$campaignIndex" --basetemp "${{ runner.temp }}/symgam-tests-$campaignIndex" @campaignBatch
+            if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          }
+
+  providers:
+    needs: source
+    uses: ./.github/workflows/provider-contracts.yml
+    with:
+      source_sha: ${{ needs.source.outputs.sha }}
+  wdp:
+    needs: source
+    uses: ./.github/workflows/wdp-paper-contract.yml
+    with:
+      source_sha: ${{ needs.source.outputs.sha }}
+  trace:
+    needs: source
+    uses: ./.github/workflows/oeop-trace-crash.yml
+    with:
+      source_sha: ${{ needs.source.outputs.sha }}
+  documentation:
+    needs: source
+    uses: ./.github/workflows/symbol-game-docs.yml
+    with:
+      source_sha: ${{ needs.source.outputs.sha }}
+  web:
+    # P3 release lane: web product checks forced, RED_ON_BASE blocking, and the
+    # Playwright E2E suite against a production build of this exact commit.
+    needs: source
+    name: Web release candidate (P3)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+      PLAYWRIGHT_MODULE_DIR: ${{ runner.temp }}/playwright/node_modules
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          ref: ${{ needs.source.outputs.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: omega_engine_applications/anomalon_web/.nvmrc
+          cache: npm
+          cache-dependency-path: omega_engine_applications/anomalon_web/package-lock.json
+      - name: Install web dependencies
+        working-directory: omega_engine_applications/anomalon_web
+        run: npm ci
+      - name: Install pinned Playwright and Chromium outside the site
+        run: |
+          npm install --prefix "$RUNNER_TEMP/playwright" --no-save --no-package-lock playwright@1.63.0
+          "$RUNNER_TEMP/playwright/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Web release checks
+        run: python -m omega_engine_operations.use_cases.cicd.pr_fast_gate --base HEAD --web-only --release-candidate
+  result:
+    name: Release verification result
+    if: always()
+    needs: [source, code-change, providers, wdp, trace, documentation, web]
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Record exact scope and require all release lanes
+        env:
+          RESULTS: ${{ toJSON(needs) }}
+          SOURCE_SHA: ${{ needs.source.outputs.sha }}
+          RECIPE_SHA: ${{ github.workflow_sha }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          python - <<'PY'
+          import json, os, pathlib
+          results = json.loads(os.environ["RESULTS"])
+          passed = all(j["result"] == "success" for j in results.values())
+          receipt = {"source_sha": os.environ["SOURCE_SHA"], "workflow_sha": os.environ["RECIPE_SHA"],
+                     "run_id": os.environ["RUN_ID"], "passed": passed, "lanes": results,
+                     "scope": "Symbol Game Windows battery, provider matrix, WDP, trace and documentation contracts, web release candidate with E2E; no deployment or Lean replay"}
+          pathlib.Path("release-verification.json").write_text(json.dumps(receipt, indent=2) + "\n")
+          raise SystemExit(0 if passed else 1)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: release-verification-${{ inputs.source_sha }}
+          path: release-verification.json
+          retention-days: 30

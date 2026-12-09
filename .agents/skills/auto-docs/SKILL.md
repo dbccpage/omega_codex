@@ -33,7 +33,7 @@ When invoked, `auto-docs` executes a 4-step pipeline:
 [Step 1] Session Activity Audit
          │ Inspects git status for modified/uncommitted code and tests
          │ Discovers touched paths and filters out frozen surfaces (.lake, target, venv)
-         │ Excludes prior session logs and documentation trees (_intelligence, _ic, sessions)
+         │ Excludes prior session logs and documentation trees (_intelligence, intelligence_community, sessions)
          ▼
 [Step 2] Session Documentation Synthesis
          │ Synthesizes structured markdown log to _intelligence/documentation/sessions/

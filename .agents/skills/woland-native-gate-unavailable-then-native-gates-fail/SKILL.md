@@ -4,7 +4,7 @@ description: "Native gate unavailable (blocked) predicts native gates still not 
 metadata:
   omega-arity: "1"
   omega-contract: "omega_engine_operads/catalog/contracts/v1/lessons/woland-native-gate-unavailable-then-native-gates-fail.json"
-  omega-contracts-digest: "sha256:e459b0eaf5ad27db4dda4ece648312c9e20d6e2a38ed98be19f818fc39cf5817"
+  omega-contracts-digest: "sha256:14a594f4cd26b999efdef814e2b217f110d373612f5efb40a3d3bd8bf1534ecd"
   omega-generated: "oewas.typed-capability.v1"
   omega-kind: "anti_pattern"
   omega-residual: "unknown"
@@ -24,7 +24,7 @@ Seats: woland, hella, bezdomny. Admitted by host replay of recorded runs; guidan
 
 ## Digested lesson
 
-Source: `_ic/darpa/woland/self_digestion/witnesses/woland-native-gate-unavailable-then-native-gates-fail.json` @ `corpus-sha256:76258a14132224dfe2e1b3d5bf0f641dc333def62f75d93bb4dc792f98467c89` (sha256:4ffedb17253c3e029f231e3e81cd10e8d69bd7410e40b8fbf3c991efc87444af).
+Source: `intelligence_community/darpa/woland/self_digestion/witnesses/woland-native-gate-unavailable-then-native-gates-fail.json` @ `corpus-sha256:76258a14132224dfe2e1b3d5bf0f641dc333def62f75d93bb4dc792f98467c89` (sha256:4ffedb17253c3e029f231e3e81cd10e8d69bd7410e40b8fbf3c991efc87444af).
 
 Source excerpt (evidence to inspect):
 
@@ -56,7 +56,7 @@ detector {'blocked': true, 'failure_code': 'NATIVE_GATE_UNAVAILABLE', 'role': 'h
 
 Ordered signature: `(candidate: Code) -> result: Audit`.
 
-Contracts: `sha256:e459b0eaf5ad27db4dda4ece648312c9e20d6e2a38ed98be19f818fc39cf5817`.
+Contracts: `sha256:14a594f4cd26b999efdef814e2b217f110d373612f5efb40a3d3bd8bf1534ecd`.
 
 Source admission: `Unadmitted`. AuthorityEffect: None.
 This on-demand instruction package does not install an ambient rule, execute a detector or activate an antibody.

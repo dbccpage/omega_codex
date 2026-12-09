@@ -1,0 +1,15 @@
+schema_version: "1.0"
+provenance:
+  fictional: true
+  authority_effect: "None"
+bureau_id: "bureau_interrogation_and_infiltration"
+display_name: "Interrogation & Infiltration Bureau"
+classification: "TOP SECRET // SCI // AP: PROGRAM INDIGO // OPERATION POKROV"
+directorate: "directorate_epistemological"
+chief: "socrates"
+operatives: ["socrates", "kant", "wittgenstein", "peter_guillam"]
+mission: "Executes subtle psychological and dialectical interrogations, Socratic elenchus, good-cop/bad-cop polarization, and covert cognitive probing during code reviews and council meetings without alerting the interlocutor."
+protocols:
+  - "protocol_covert_elenchus"
+  - "protocol_good_cop_bad_cop"
+  - "protocol_boundary_antinomy_trap"

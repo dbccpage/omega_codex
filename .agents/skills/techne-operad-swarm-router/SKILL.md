@@ -22,10 +22,10 @@ transitions between distinct agent roles and artifact boundaries.
 
 ## Inputs
 
-- Initial state colour $c_{\text{in}} \in \mathcal{C}$ from the 10 canonical colours.
+- Initial state colour $c_{\text{in}} \in \mathcal{C}$ from the 10 canonical `C_10` colours (or 8 `OP-18` settled subcolours: `Audit.hype_hits`, `Audit.lint_diff`, `Audit.sfh_findings`, `Audit.shadow_violations`, `Audit.layout_findings`, `Audit.verdict`, `Code.purged`, `Ledger.source_hashes`).
 - Target goal colour $c_{\text{goal}} \in \mathcal{C}$.
-- Operad catalog and signature definitions from `operad_signature.json`.
-- Residual weight threshold $\epsilon_{\text{max}}$.
+- Operad catalog, `TermsFacet` (`Unheld`, `Held`, `Retired`; legacy `AdmissionFacet` alias preserved), `DdcOp` 8-letter alphabet (`E, R, C, I, Λ, D, M, T`; `"CP"` rejected in favor of `"CM"`), and signature definitions from `operad_signature.json`.
+- Woland bounds: 5-seat blind handoff, 7 stages, `<= 3` injected operands (`<= 1200` tokens), exact integer/rational residual threshold $\epsilon_{\text{max}}$ (zero floats), `AuthorityEffect: None`.
 
 ## Protocol
 
@@ -34,11 +34,11 @@ transitions between distinct agent roles and artifact boundaries.
 3. Compute the composition chain $\mu = P_k \circ \dots \circ P_1$ minimizing cumulative residual cost.
 4. Verify colour compatibility at each transition interface: $\text{target}(P_i) = \text{source}_j(P_{i+1})$.
 5. Reject cyclic deadlock loops or ungrounded colour jumps.
-6. Emit a structured execution receipt defining subagent routing order and typed artifact handoffs.
+6. Emit a structured `Receipt` carrying `holds_on`, `supplies_terms`, subagent routing order, and typed artifact handoffs (`AuthorityEffect: None`).
 
 ## Terminals
 
-`PATH_FOUND`, `NO_ADMISSIBLE_PATH`, `TYPE_MISMATCH_OBSTRUCTION`.
+`PATH_FOUND`, `NO_HELD_TERMS_PATH` (legacy `NO_ADMISSIBLE_PATH` alias retained), `TYPE_MISMATCH_OBSTRUCTION`.
 
 ## Nonclaims
 

@@ -1,0 +1,12 @@
+schema_version: omega.worldbuilding.fictional_apparatus.v1
+kind: fictional_special_department
+parent_organization: CCRIC / TsKURI / The Apparatus
+provenance:
+  fictional: true
+  intended_use: storytelling, game design, speculative fiction, world-building
+  authority_effect: None
+department:
+  bureau_number: 4
+  name_en: Office of Linguistic and Symbolic Control
+  name_ru: Отдел лингвистического и символического контроля
+  fictional_scope: Controlling terminology, taboo words, and semiotic framing constraints.

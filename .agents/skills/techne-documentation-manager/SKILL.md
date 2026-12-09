@@ -61,7 +61,6 @@ operad_residual: "unknown"
 - `thanatos-nemesis` — Blackrod Nemesis Workflow activation for signature forgery containment.
 - `techne-vp` — Vice President of Engineering for delivery audit notifications.
 - `rip-papers` / `paper-*` — Paper hygiene stages.
-- `lib-master-librarian` — O(1) literature filter-select-read indexer.
 
 ## Reference dispatch
 

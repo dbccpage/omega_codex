@@ -1,0 +1,6 @@
+matplotlib
+nbformat
+nbclient
+nbconvert
+ipykernel
+ipywidgets

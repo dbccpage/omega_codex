@@ -4,7 +4,7 @@ description: "Check admitted information before queries."
 metadata:
   omega-arity: "1"
   omega-contract: "omega_engine_operads/catalog/contracts/v1/lessons/woland-free-information-pattern.json"
-  omega-contracts-digest: "sha256:e459b0eaf5ad27db4dda4ece648312c9e20d6e2a38ed98be19f818fc39cf5817"
+  omega-contracts-digest: "sha256:14a594f4cd26b999efdef814e2b217f110d373612f5efb40a3d3bd8bf1534ecd"
   omega-generated: "oewas.typed-capability.v1"
   omega-kind: "helpful_pattern"
   omega-residual: "unknown"
@@ -22,7 +22,7 @@ Before adding a query or worker, inspect the initial admitted information and th
 
 ## Digested lesson
 
-Source: `_ic/nara/historical/oewas007/research/wdp_calibrated_recovery/reviews/r1_math.json` @ `32454fda2b42454792f6d49ec22e7304a4e30ba6` (sha256:2cad7a7b186a23dfd3f3ba255e947b735c1b76ba1ec3b57a2c021baf10914b35).
+Source: `intelligence_community/nara/historical/oewas007/research/wdp_calibrated_recovery/reviews/r1_math.json` @ `32454fda2b42454792f6d49ec22e7304a4e30ba6` (sha256:2cad7a7b186a23dfd3f3ba255e947b735c1b76ba1ec3b57a2c021baf10914b35).
 
 Source excerpt (evidence to inspect):
 
@@ -54,7 +54,7 @@ the free observation already answers the question
 
 Ordered signature: `(candidate: Code) -> result: Code`.
 
-Contracts: `sha256:e459b0eaf5ad27db4dda4ece648312c9e20d6e2a38ed98be19f818fc39cf5817`.
+Contracts: `sha256:14a594f4cd26b999efdef814e2b217f110d373612f5efb40a3d3bd8bf1534ecd`.
 
 Source admission: `Unadmitted`. AuthorityEffect: None.
 This on-demand instruction package does not install an ambient rule, execute a detector or activate an antibody.

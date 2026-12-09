@@ -1,0 +1,20 @@
+{
+  "schema": "omega.skill_compiler.episode.input.v1",
+  "source": "PR256 AutoP pass 002 at 58e57f8eae38688c3b222c40851806dce380202f",
+  "confidence": "HIGH",
+  "session_id": "autop-002",
+  "extra": {
+    "AuthorityEffect": "None",
+    "source_commit": "58e57f8eae38688c3b222c40851806dce380202f",
+    "applied": true,
+    "implementation_commit": "0893132095c4506fc7f1162d214728c7fe36a5ba"
+  },
+  "signal_type": "pr_review_feedback",
+  "signal": "The previous Rust binding gate called an absent InvariantDefectProfile package/symbol its known-good positive. It also searched comments and unrelated nested scopes. The canonical consumer repair uses the real CertificateBoundary declaration, checks the declared module chain, and preserves the absent bindings as findings.",
+  "proposed_invariant": "For techne-qa-pr-reviewer, independently establish that a positive fixture exists in the exact source scope. A lexical or AST binding check earns structural credit only; missing native implementations remain explicit defects rather than exceptions added to make the gate pass.",
+  "locus": ".agents/skills/techne-qa-pr-reviewer/SKILL.md",
+  "evidence": [
+    "omega_engine/crates_rs/omega_contracts/tests/v1_rust_binding_conformance.rs",
+    "omega_engine_operations/evidence/omega_campaign/canonical_consumer_gates_001/report.md"
+  ]
+}

@@ -4,7 +4,7 @@ description: "A seat blocked by PROVIDER_HTTP_400 is followed by native gates th
 metadata:
   omega-arity: "1"
   omega-contract: "omega_engine_operads/catalog/contracts/v1/lessons/woland-provider-http-400-then-native-gates-fail.json"
-  omega-contracts-digest: "sha256:e459b0eaf5ad27db4dda4ece648312c9e20d6e2a38ed98be19f818fc39cf5817"
+  omega-contracts-digest: "sha256:14a594f4cd26b999efdef814e2b217f110d373612f5efb40a3d3bd8bf1534ecd"
   omega-generated: "oewas.typed-capability.v1"
   omega-kind: "anti_pattern"
   omega-residual: "unknown"
@@ -24,7 +24,7 @@ Seats: azazello, bezdomny, woland. Admitted by host replay of recorded runs; gui
 
 ## Digested lesson
 
-Source: `_ic/darpa/woland/self_digestion/witnesses/woland-provider-http-400-then-native-gates-fail.json` @ `corpus-sha256:76258a14132224dfe2e1b3d5bf0f641dc333def62f75d93bb4dc792f98467c89` (sha256:37a29c2b4222514198178ade4d4f7be8a6e14490a0534729d02b01b89f43c113).
+Source: `intelligence_community/darpa/woland/self_digestion/witnesses/woland-provider-http-400-then-native-gates-fail.json` @ `corpus-sha256:76258a14132224dfe2e1b3d5bf0f641dc333def62f75d93bb4dc792f98467c89` (sha256:37a29c2b4222514198178ade4d4f7be8a6e14490a0534729d02b01b89f43c113).
 
 Source excerpt (evidence to inspect):
 
@@ -56,7 +56,7 @@ detector {'blocked': true, 'failure_code': 'PROVIDER_HTTP_400'} then {'kind': 'N
 
 Ordered signature: `(candidate: Code) -> result: Audit`.
 
-Contracts: `sha256:e459b0eaf5ad27db4dda4ece648312c9e20d6e2a38ed98be19f818fc39cf5817`.
+Contracts: `sha256:14a594f4cd26b999efdef814e2b217f110d373612f5efb40a3d3bd8bf1534ecd`.
 
 Source admission: `Unadmitted`. AuthorityEffect: None.
 This on-demand instruction package does not install an ambient rule, execute a detector or activate an antibody.

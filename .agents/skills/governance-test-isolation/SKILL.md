@@ -50,6 +50,6 @@ Use module-qualified node IDs when accounting for combined suites. For old JUnit
 output with missing class names or overlapping test names, inspect its exact
 command and validate the contextual partition; never guess source attribution.
 
-[Hodge's retained fixture and retry](../../../_ic/nara/historical/oewas007/research/briefs/pfp_migration/hodge_companion_candidate/README.md)
-and [Pilot 22 accounting correction](../../../_ic/nara/historical/oewas007/research/briefs/pfp_expansion/pilot22_typed_engine/bind_extraction.py)
+[Hodge's retained fixture and retry](../../../intelligence_community/nara/historical/oewas007/research/briefs/pfp_migration/hodge_companion_candidate/README.md)
+and [Pilot 22 accounting correction](../../../intelligence_community/nara/historical/oewas007/research/briefs/pfp_expansion/pilot22_typed_engine/bind_extraction.py)
 supply the motivating cases. Reading them does not rerun their tests.

@@ -1,0 +1,376 @@
+{
+  "authority_effect": "None",
+  "binding_audit": {
+    "finding_counts": {
+      "DUPLICATE_CONTRACT_IDENTITY": 6,
+      "INVALID_DOCUMENT": 1,
+      "INVALID_OBLIGATION": 1,
+      "INVALID_OWNER": 129,
+      "INVALID_PATH": 5,
+      "UNBOUND_DOCUMENT": 99,
+      "UNBOUND_SOURCE": 1405,
+      "UNSUPPORTED_SCHEMA": 45
+    },
+    "receipt_sha256": "59d5cc733e92c1c11f5a8ab20d7bf427f30b8af548fb5bc9b379cd42d31cb99a",
+    "status": "STATIC_INCOMPLETE"
+  },
+  "binding_auditor": {
+    "path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build\\debug\\omega_contract_binding_audit.exe",
+    "sha256": "63f2c156edd4dc6e3ad82bf681e4273a1820d6d31fd2fbc2b5593ee5af4144bf"
+  },
+  "build_environment": {
+    "CARGO_PROFILE_DEV_DEBUG": "0",
+    "CARGO_PROFILE_TEST_DEBUG": "0",
+    "CARGO_TARGET_DIR": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build",
+    "RUSTUP_TOOLCHAIN": "stable-x86_64-pc-windows-msvc"
+  },
+  "clippy": "PASS",
+  "commands": [
+    {
+      "argv": [
+        "rustc",
+        "-vV"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T04:22:49.661019+00:00",
+      "name": "rustc-version",
+      "started_utc": "2026-09-05T04:22:49.590073+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "1fb10dcd2dd67ff767f95bad0b2d205e34c03d0a346f60593f2cbc35abf4bf52"
+    },
+    {
+      "argv": [
+        "cargo",
+        "--version"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T04:22:49.728378+00:00",
+      "name": "cargo-version",
+      "started_utc": "2026-09-05T04:22:49.661077+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "fb3f25aefd6d5441842d285f5a9b125b3f0f0b0bf2013d9a32677f9e99c6c854"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\anomalonpy\\.codex_test_envs\\anomalonpy-pr248\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "omega_engine_operations.use_cases.verification.omega_contract_projections",
+        "review-check"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T04:22:57.086852+00:00",
+      "name": "projection-review",
+      "started_utc": "2026-09-05T04:22:49.728444+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "9985e3d55a5ebc1ae60f27033e94df5508ead5696768d84bb77b7dfb3a73f1be"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\anomalonpy\\.codex_test_envs\\anomalonpy-pr248\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "omega_engine_operations.use_cases.verification.omega_contract_projections",
+        "check",
+        "--require-complete"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904",
+      "exit_code": 2,
+      "failure": null,
+      "finished_utc": "2026-09-05T04:22:59.690737+00:00",
+      "name": "projection-completeness",
+      "started_utc": "2026-09-05T04:22:57.086896+00:00",
+      "stderr_sha256": "e8d786e07143f8f9423fa07e31f4e0ad485109da4458ba4c929b294754afce05",
+      "stdin_sha256": null,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_contract_core",
+        "--lib"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T04:23:06.556564+00:00",
+      "name": "core",
+      "started_utc": "2026-09-05T04:22:59.690904+00:00",
+      "stderr_sha256": "c5b07f4d7bb27349ee11f98f928e53b206abd949e7d1378accac51c64725fb6e",
+      "stdin_sha256": null,
+      "stdout_sha256": "032a3380410fcc0c6201a717cfa2a8a04575bf266dd803e072635a5a56c56609"
+    },
+    {
+      "argv": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_contract_core",
+        "--test",
+        "contract_projections"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T04:23:15.557791+00:00",
+      "name": "projections",
+      "started_utc": "2026-09-05T04:23:06.560105+00:00",
+      "stderr_sha256": "1eff5dc6fb18a3e46d654429fdeb2a5d583bf6261cece2e921d7e8755897e34a",
+      "stdin_sha256": null,
+      "stdout_sha256": "34cfc2e10a91cdff17fb451d6c72fa933666d4005c10037e64452882b6af14ee"
+    },
+    {
+      "argv": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_contracts",
+        "--test",
+        "v1_corpus_gate"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T04:23:32.483993+00:00",
+      "name": "corpus",
+      "started_utc": "2026-09-05T04:23:15.560704+00:00",
+      "stderr_sha256": "e01cd4f3ff52dd5e59d1859ac11f9ff89f66ff7e7e13d871153a238d048fe394",
+      "stdin_sha256": null,
+      "stdout_sha256": "a3c1cdf8b42d2d46cfcdc5ef45f4e40566fee9eea4a2b09bc7aa3292691b29f5"
+    },
+    {
+      "argv": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_contracts",
+        "--test",
+        "v1_image_descriptor_conformance"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T04:23:34.746974+00:00",
+      "name": "images",
+      "started_utc": "2026-09-05T04:23:32.486278+00:00",
+      "stderr_sha256": "b965f0a4142a4a4af13809078ac750abc256d43ef86cf792775348c91b2c052f",
+      "stdin_sha256": null,
+      "stdout_sha256": "7314b35341c915ba580db07927d3079329f03a1686cd6c85c26c27758f3b6e5e"
+    },
+    {
+      "argv": [
+        "cargo",
+        "clippy",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_contract_core",
+        "--all-targets",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T04:23:38.319461+00:00",
+      "name": "omega_contract_core-clippy",
+      "started_utc": "2026-09-05T04:23:34.749207+00:00",
+      "stderr_sha256": "accdbd705c5e640ae9d3351f4719af05b3f12a6d86f3f7ad25d938d9043503e2",
+      "stdin_sha256": null,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "cargo",
+        "clippy",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_contracts",
+        "--all-targets",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T04:23:59.419205+00:00",
+      "name": "omega_contracts-clippy",
+      "started_utc": "2026-09-05T04:23:38.319509+00:00",
+      "stderr_sha256": "4ae5e4608a59bcca7bcb0742663e289a47264a4d1a66f7068229bb7b896ed7b7",
+      "stdin_sha256": null,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "cargo",
+        "build",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_contracts",
+        "--bin",
+        "omega_contract_binding_audit"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T04:23:59.725163+00:00",
+      "name": "binding-auditor-build",
+      "started_utc": "2026-09-05T04:23:59.419268+00:00",
+      "stderr_sha256": "931f892b1c385a0b41544422fea2e6d2d8f5465aa61016cf1d49f3c370fcbd94",
+      "stdin_sha256": null,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\anomalonpy\\.codex_test_envs\\anomalonpy-pr248\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "omega_engine_operations.use_cases.verification.omega_rust_binding_audit",
+        "--root",
+        "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904",
+        "--commit",
+        "c89c985b2b32490f8d09ff1e6ba387b8c9f63f92",
+        "--native",
+        "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build\\debug\\omega_contract_binding_audit.exe",
+        "--native-sha256",
+        "63f2c156edd4dc6e3ad82bf681e4273a1820d6d31fd2fbc2b5593ee5af4144bf",
+        "--output",
+        "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-evidence\\projection-registry-001\\binding-audit"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904",
+      "exit_code": 1,
+      "failure": null,
+      "finished_utc": "2026-09-05T04:24:08.656872+00:00",
+      "name": "binding-audit",
+      "started_utc": "2026-09-05T04:23:59.726677+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "787c803f46c97fe489169845b69cb37a90b6f7524e1bebda2ce4364dc7032954"
+    }
+  ],
+  "finished_utc": "2026-09-05T04:24:08.771740+00:00",
+  "host": "Windows-11-10.0.26200-SP0",
+  "lockfiles": {
+    "omega_engine/crates_rs/Cargo.lock": "55a7405dfc5efda554e19b198f85e68fc025778c776b524d6538ce8a1a02f676"
+  },
+  "nonclaims": [
+    "operational contract acceptance",
+    "complete corpus reconciliation",
+    "M1-M5 completion",
+    "all Rust files reviewed",
+    "native workload acceptance",
+    "Linux",
+    "live providers"
+  ],
+  "populations": [
+    {
+      "binary": {
+        "path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build\\debug\\deps\\omega_contract_core-b551b712a5158851.exe",
+        "sha256": "d427124bd7d108e35c6ed9b7257d8b0db714f20bd38cfa33cfad5a5dcd2f8646"
+      },
+      "collected": 82,
+      "executed": 82,
+      "failed": 0,
+      "failing_tests": [],
+      "filtered_out": 0,
+      "ignored": 0,
+      "name": "core",
+      "package": "omega_contract_core",
+      "passed": 82
+    },
+    {
+      "binary": {
+        "path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build\\debug\\deps\\contract_projections-d0f84b0e32142016.exe",
+        "sha256": "bc4e4acd0dd8a216e61525ef6163d9fc750ba61d8fbc2081c22860f5d05dca69"
+      },
+      "collected": 11,
+      "executed": 11,
+      "failed": 0,
+      "failing_tests": [],
+      "filtered_out": 0,
+      "ignored": 0,
+      "name": "projections",
+      "package": "omega_contract_core",
+      "passed": 11
+    },
+    {
+      "binary": {
+        "path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build\\debug\\deps\\v1_corpus_gate-6df9a3c107199013.exe",
+        "sha256": "84ec88f30325fbfccbb7188bffe1fbb7e4031d4689bfad4e0e58fdb6a0a2801d"
+      },
+      "collected": 1,
+      "executed": 1,
+      "failed": 0,
+      "failing_tests": [],
+      "filtered_out": 0,
+      "ignored": 0,
+      "name": "corpus",
+      "package": "omega_contracts",
+      "passed": 1
+    },
+    {
+      "binary": {
+        "path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build\\debug\\deps\\v1_image_descriptor_conformance-fd44fbe67f3fede1.exe",
+        "sha256": "57cae57b641bf5bf477eee91c9047dd03527d500abe4287c16d82705104467dc"
+      },
+      "collected": 4,
+      "executed": 4,
+      "failed": 0,
+      "failing_tests": [],
+      "filtered_out": 0,
+      "ignored": 0,
+      "name": "images",
+      "package": "omega_contracts",
+      "passed": 4
+    }
+  ],
+  "python": "3.14.2 (main, Jan 27 2026, 23:46:05) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\a343o\\source\\repos\\anomalonpy\\.codex_test_envs\\anomalonpy-pr248\\Scripts\\python.exe",
+  "reconciliation": "INCOMPLETE",
+  "runner_sha256": "1ad1898702c8e0edaa732ff066bde0e1b192dbf2642e66dde790e89fd820834f",
+  "schema_version": "omega.projection-registry.checkpoint.v1",
+  "source_commit": "c89c985b2b32490f8d09ff1e6ba387b8c9f63f92",
+  "source_tree": "c6b33dd180b3329dd8c9c73482658274e1871765",
+  "source_unchanged_after": true,
+  "started_utc": "2026-09-05T04:22:49.589916+00:00",
+  "status": "CHECKPOINT_EXECUTED_WITH_OPEN_GATES",
+  "tracked_dirty": false,
+  "untracked_paths": []
+}

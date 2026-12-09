@@ -1,0 +1,11 @@
+-r ci-minimal.txt
+pytest-asyncio
+numpy
+sympy
+scipy
+networkx
+fastapi
+httpx
+coverage
+jsonschema>=4.26.0
+blake3

@@ -1,6 +1,6 @@
 ---
 paths:
-  - "omega_engine_research_papers/**"
+  - omega_engine_operads/skills/techne-documentation-manager/references/rule_details/docs/rl_atlas_consolidation_01.md
 ---
 
 # Rule: Atlas Consolidation & EADC Addressing

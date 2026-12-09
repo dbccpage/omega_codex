@@ -23,7 +23,7 @@ A cost review says a same-free-report control reproduced infinite fixed and adap
 - The review detail says the control reproduced costs 0 and infinity.
 - The cited probe records `same_vector_different_free_report` costs `["0", "0"]` and `same_vector_same_free_report` costs `[null, null]`.
 - The probe asserts `costs(equal_free) == [None, None]` and reads `finite_certificate` values.
-- Seen in the historical folder `_ic/darpa/research/wdp_joint_report_costs`, round `wdp_joint_report_costs_20261009`.
+- Seen in the historical folder `intelligence_community/darpa/research/wdp_joint_report_costs`, round `wdp_joint_report_costs_20261009`.
 
 ## Hazard & Failure Mode
 

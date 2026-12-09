@@ -26,7 +26,7 @@ A narrative or receipt sets `certificate_verified` true and `status` `MEASURED` 
 
 ## Witness
 
-Historical file `_ic/odni/narratives/uns_foc_006_degree_wise_dsl_verification.md`, run `foc_006_degree_wise_dsl_verification`, 2026-10-03. The prompt asked to verify a degree-wise DSL cochain contract. Act V records `terminal_verdict` `COMPOSTED`, `checker_verdict` `NOT_MEASURED`, and `independent_compilation_or_proof` `NOT_RUN`, while `carrier_measurement.certificate_verified` is true. The sibling narrative `uns_ddc_operad_demo_test.md` uses the same renderer and keeps `certificate_verified` false beside the same `NOT_MEASURED` checker. No checker was rerun.
+Historical file `intelligence_community/odni/narratives/uns_foc_006_degree_wise_dsl_verification.md`, run `foc_006_degree_wise_dsl_verification`, 2026-10-03. The prompt asked to verify a degree-wise DSL cochain contract. Act V records `terminal_verdict` `COMPOSTED`, `checker_verdict` `NOT_MEASURED`, and `independent_compilation_or_proof` `NOT_RUN`, while `carrier_measurement.certificate_verified` is true. The sibling narrative `uns_ddc_operad_demo_test.md` uses the same renderer and keeps `certificate_verified` false beside the same `NOT_MEASURED` checker. No checker was rerun.
 
 ## Hazard & Failure Mode
 

@@ -29,7 +29,7 @@ A markdown derivative of a product keeps one summand and drops the rest. The omi
 
 Historical review text. This digest did not decode the base64 proposal, did not open `paper_candidate.md`, did not rerun the matrix checks, and did not recompile Lean.
 
-`_ic/darpa/research/briefs/projection_obstruction_jets/stage3_updated.json`, finding `TFIM_SECOND`, run `PO_20261006_SHORT_TIME_JETS`, status `REPAIRED`:
+`intelligence_community/darpa/research/briefs/projection_obstruction_jets/stage3_updated.json`, finding `TFIM_SECOND`, run `PO_20261006_SHORT_TIME_JETS`, status `REPAIRED`:
 
 > GLM retained -2 rho'_a tensor rho'_b and omitted cancelling terms.
 

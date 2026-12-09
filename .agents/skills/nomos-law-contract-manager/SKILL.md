@@ -48,7 +48,7 @@ When called manually or by `/rip-lawyers`:
 
 1. **CODA Loss Ledger Audit:** Audit multi-jurisdictional ledgers for representation loss, nominee singularities, and unpriced leverage.
 2. **Stem Gate Host Wiring:** Enforce opt-in host wiring for `omega_morphism_stem_gate.py` strict mode and dual-side CI when flagged.
-3. **PPO Governance & Forgery Escalation Cascade:** Enforce exclusive plan/saga modification & completion rights (`OOUTWIRE`, `BLACKROD`, `omega-engine-product-manager`), lower `snake_case` naming law (`RULE_NAMING_CONVENTION_001`), 2-official retrospective audit pass, and `/thanatos-nemesis` forgery escalation.
+3. **PPO Governance & Forgery Escalation Cascade:** Enforce exclusive plan/saga modification & completion rights (`OOUTWIRE`, `BLACKROD`, `oikonomia-product-manager`), lower `snake_case` naming law (`RULE_NAMING_CONVENTION_001`), 2-official retrospective audit pass, and `/thanatos-nemesis` forgery escalation.
 
 ## Related Skills
 

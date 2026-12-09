@@ -148,7 +148,7 @@ class OperadSignature(OperadBaseModel):
 class Composition(OperadBaseModel):
     """Partial multi-ary composition entry: outer o_slot inner -> composite_id."""
     outer: StrictStr = Field(description="Outer operation skill_id")
-    slot: StrictInt = Field(ge=1, description="1-indexed slot in outer operation where inner is plugged")
+    slot: StrictInt = Field(ge=0, description="0-indexed slot in outer operation where inner is plugged")
     inner: StrictStr = Field(description="Inner operation skill_id")
     composite_id: StrictStr = Field(description="Identifier for the resulting composite morphism")
     type_valid: StrictBool = Field(description="Whether output colour of inner matches slot colour of outer")

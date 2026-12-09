@@ -99,7 +99,7 @@ Detailed predicates and procedures were moved without dropping clauses; this ind
 
 - [Atlas Consolidation & EADC Addressing](../../../rules/docs/rl_atlas_consolidation.md)
 - [Documentation Estate & Submodule Layout](../../../rules/docs/rl_documentation_estate_and_submodule_layout.md)
-- [Education Documentation Naming](../../../rules/docs/rl_education_documentation_naming.md)
+- [Education Documentation Naming (archived)](rule_details/docs/rl_education_documentation_naming_01.md)
 - [Pilot Estate Decoupling & Semiotic Carrier Quad-Axis Separation](../../../rules/docs/rl_pilot_estate_decoupling.md)
 
 ## education

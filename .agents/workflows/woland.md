@@ -106,8 +106,8 @@ directory. Preserve historical evidence; temporary state is fine.
 ### Paper & Deposit Review Learning Discipline
 
 When reviewing a paper, monograph, or deposit package (e.g. Zenodo republication reviews):
-1. Every review finding must be mapped to an existing owner (rule in `omega_engine_research_papers/domain/rules/`, invariant in `.agents/rules/papers/`, or skill check).
-2. For each defect class that can be evaluated deterministically, add an executable gate rule to `omega_engine_research_papers/domain/rules/` with a harmful fixture and a benign control test.
+1. Every review finding must be mapped to an existing owner (rule in `omega_codex/atlas/research/domain/rules/`, invariant in `.agents/rules/papers/`, or skill check).
+2. For each defect class that can be evaluated deterministically, add an executable gate rule to `omega_codex/atlas/research/domain/rules/` with a harmful fixture and a benign control test.
 3. Historical byte-pinned files must never be silently edited to pass a new gate; use a `superseded_notice.md` to record withdrawn claims while preserving historical custody digests.
 4. Gate verifiers must fail closed: never swallow missing tools or schemas with a silent `pass`.
 
@@ -144,7 +144,7 @@ Measurement follows rendering and cannot change the PFP input digest or acceptan
 
 UNS `uns.md`, UTS `uts.jsonl` and the single DDA action tape `ddc.jsonl` project the
 same captured history. Checkpoints live beside state in `<state-stem>.reports/`;
-terminal bundles finalize through `_ic/woland/` with these files, `summary.json`
+terminal bundles finalize through `intelligence_community/woland/` with these files, `summary.json`
 and `receipt.json`. New bundles have no separate `dda*` file. Full contributions
 are expandable, with actual worker identity, pending/failed actions, checks,
 learning and measured or unobserved cost. No role or geometry verdict is invented.
@@ -176,7 +176,7 @@ Read-only replay does not create a run. See the
 
 ## Research Paper Remediation & Release Verification
 
-When Woland tasks touch formal research paper packages (`coda_atlas/F004_papers/` or `omega_engine_research_papers/`), the following strict verification sequence must be honored before certifying completion:
+When Woland tasks touch formal research paper packages (`coda_atlas/F004_papers/` or `omega_codex/atlas/research/`), the following strict verification sequence must be honored before certifying completion:
 1. **Manuscript & Code Parity**: Rebuild reader formats (`build_paper.py`) and ensure canonical Markdown SHA256 matches the embedded TeX digest comment.
 2. **Lean 4 Census Totality**: Build standalone Lean packages (`lake build`) and verify `#print axioms` via `Census.lean`.
 3. **Mypy Zero-Error Gate**: Verify `py -3.12 -m mypy code --python-version 3.12` returns exit code 0 across all paper sources.

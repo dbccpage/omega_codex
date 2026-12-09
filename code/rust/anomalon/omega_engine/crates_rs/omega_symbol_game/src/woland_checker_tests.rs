@@ -9,7 +9,7 @@ fn fixture_payload(root: &Path, task_key: &str) -> Value {
     json!({
         "task_key": task_key, "objective": "Check an exact finite C011 certificate",
         "repo_root": root, "resources_root": resources,
-        "woland_output_dir": root.join("_ic/woland"),
+        "woland_output_dir": root.join("intelligence_community/woland"),
         "ledger_path": root.join("calls.jsonl"), "bout_id": "fixture1",
         "config_path": resources.join("omega_engine_woland/config/seat_routing_v1.yaml"),
         "live": false,
@@ -290,7 +290,7 @@ fn weighted_nonzero_certificate_is_checked_without_claiming_repair_or_authority(
     ] {
         let output = tempfile::tempdir().unwrap();
         payload["repo_root"] = json!(output.path());
-        payload["woland_output_dir"] = json!(output.path().join("_ic/woland"));
+        payload["woland_output_dir"] = json!(output.path().join("intelligence_community/woland"));
         assert_rejected(&complete(&payload, &content, false));
     }
 }

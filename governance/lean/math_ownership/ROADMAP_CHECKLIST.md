@@ -105,7 +105,7 @@ lake env lean --run fm/lean/MUB/Tests/CubeFibersOracle.lean > "$work/cube.tsv"
 cmp "$work/cube.tsv" code/rust/math/mub/cube_fibers_lean.tsv
 OMEGA_REQUIRE_LEAN_ARTIFACTS=1 cargo test --offline --locked --manifest-path code/rust/Cargo.toml --test port_po
 cargo test --offline --locked --manifest-path code/rust/Cargo.toml -p checks_g02 --test test_lean_receipts
-python3 -B -m operations.dag.v2_tools.rebuild_f2_replay_sources --check
+python3 -B -m anomalon.omega_engine_operations.operations.dag.v2_tools.rebuild_f2_replay_sources --check
 ```
 
 For translation, use the public CLI from the checkout and the workspace’s configured target directory. Compare generated source and values at the candidate revision. The compiler tests separately reproduce receipts at their own Git revisions. [Generation and replay](../../../code/rust/checks/checks_g02/lean_math/README.md)
@@ -140,7 +140,7 @@ cargo test --offline --locked --manifest-path "$manifest" -p engine_quantum_phys
 
 ## Close the combined revision
 
-- [ ] Record the candidate SHA and each slice’s source revision, owner, dependency closure, changed paths, commands, tool versions and result. Reuse a passing check when its sources, dependencies, compiler and flags match. Collect the required CI results selected from the actual diff, including the changed paths and reverse consumers. Record failed, skipped and deferred checks explicitly. [Local gate guide](../../../operations/cicd/local_ci/README.md)
+- [ ] Record the candidate SHA and each slice’s source revision, owner, dependency closure, changed paths, commands, tool versions and result. Reuse a passing check when its sources, dependencies, compiler and flags match. Collect the required CI results selected from the actual diff, including the changed paths and reverse consumers. Record failed, skipped and deferred checks explicitly. [Local gate guide](../../../anomalon/omega_engine_operations/operations/cicd/local_ci/README.md)
 - [ ] Reconcile the counts on that one candidate. Publish Lean moves and reuse decisions completed, mixed declarations extracted, retained sources, active compiler exceptions, cataloged sources and declarations, generated symbols, fixture domains, unresolved elaborations and Rust findings by status. A change in file count alone cannot close an extraction or translation. Keep unfinished rows traceable to their sources.
 - [ ] Check live DAG locators, replacement routes and receipt digests against Git. Preserve historical receipts at their original revisions. After a DAG-changing commit, run `python3 apps/codex_search/atlas/omega_memory.py sync-dag --revision "$rev"` and verify that PostgreSQL serves that edition for the affected claims. Start any new derivation from its local atlas packet and record terms and open obligations. [Atlas commands](../../../apps/codex_search/atlas/README.md)
 

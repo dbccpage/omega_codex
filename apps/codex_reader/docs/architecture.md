@@ -29,9 +29,9 @@ Both subsystems inside `apps/codex_reader/` enforce strict inward dependencies:
 | **B: Tabular Exports (8)** | `derivation_files.tsv`, `reconstruction_steps.tsv`, `reconstruction_open.tsv`, `reconstruction_floor.tsv`, `reconstruction_distinction.tsv`, `reconstruction_succession.tsv`, `reconstruction_information.tsv`, `reconstruction_tfqm.tsv` | Ingested into `codex_reader.*` tables (`files`, `reading_steps`, `open_obligations`, `rung_micro_steps`, `tfqm_records`); `verify-parity` checks computed DAG/spine projections against TSVs | Keep intact until parity verified; optional CLI export replaces Chromium-click script |
 | **C: Canonical Monograph, Crosswalk & Custody (7)** | `atlas_claim_map.yaml`, `atlas.md`, `atlas_claim_ledger.md`, `atlas_change_log.md`, `PROVENANCE.json`, `tfqm_migration.md`, `README.md` | Indexed into `claim_map_links`, `atlas_passages`, `atlas_sections`, `changelog_entries`, `provenance_entries`, and `/tfqm` + `/about` views | **Keep on disk** — `checks_g03` (40+ refs) and `verify.py` read these paths directly |
 
-## 3. Recommended `operations/cicd/gates.toml` Registration
+## 3. Recommended `anomalon/omega_engine_operations/operations/cicd/gates.toml` Registration
 
-When landing `apps/codex_reader/` onto `main`, register these path-scoped gates in `operations/cicd/gates.toml`:
+When landing `apps/codex_reader/` onto `main`, register these path-scoped gates in `anomalon/omega_engine_operations/operations/cicd/gates.toml`:
 
 ```toml
 [[gate]]

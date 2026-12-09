@@ -113,14 +113,14 @@ fn mapped(relative: &str) -> Result<String, Refusal> {
         _ => "",
     };
     if namespace.is_empty() {
-        return Ok(format!("_ic/nara/legacy/{}", parts[1..].join("/")));
+        return Ok(format!("intelligence_community/nara/legacy/{}", parts[1..].join("/")));
     }
     let suffix = if parts.len() > 2 {
         format!("/{}", parts[2..].join("/"))
     } else {
         String::new()
     };
-    Ok(format!("_ic/{namespace}{suffix}"))
+    Ok(format!("intelligence_community/{namespace}{suffix}"))
 }
 fn validate_inventory(value: &InventoryIdentity) -> Result<(), Refusal> {
     let mut sources = BTreeSet::new();
@@ -159,13 +159,13 @@ fn validate_inventory(value: &InventoryIdentity) -> Result<(), Refusal> {
     for (path, digest, size) in &value.destination_baseline {
         let parts = safe_parts(path)?;
         if parts.len() < 3
-            || parts[0] != "_ic"
+            || parts[0] != "intelligence_community"
             || ![
                 "odni", "cia", "nsa", "dia", "nro", "nga", "fbi", "cdc", "inr", "darpa", "nara",
             ]
             .contains(&parts[1])
             || *size > i64::MAX as u64
-            || path.starts_with("_ic/odni/migration/")
+            || path.starts_with("intelligence_community/odni/migration/")
             || !lower_hex(digest, 64)
             || !baseline.insert(path_casefold(path)?)
         {
@@ -257,7 +257,7 @@ fn reparse(_: &fs::Metadata) -> bool {
 }
 
 fn activated(root: &Path) -> Result<bool, Refusal> {
-    let activation_path = checked_path(root, "_ic/odni/migration/activation.json")?;
+    let activation_path = checked_path(root, "intelligence_community/odni/migration/activation.json")?;
     let raw = match fs::read(activation_path) {
         Ok(raw) => raw,
         Err(error) if error.kind() == std::io::ErrorKind::NotFound => return Ok(false),
@@ -274,7 +274,7 @@ fn activated(root: &Path) -> Result<bool, Refusal> {
     {
         return Err(refused("activation identity invalid"));
     }
-    let inventory_path = checked_path(root, "_ic/odni/migration/inventory.json")?;
+    let inventory_path = checked_path(root, "intelligence_community/odni/migration/inventory.json")?;
     let inventory =
         fs::read(inventory_path).map_err(|_| refused("activation inventory unavailable"))?;
     if hex::encode(Sha256::digest(&inventory)) != record.inventory_sha256 {
@@ -316,8 +316,8 @@ pub(crate) fn validate_output(root: &Path, requested: &Path) -> Result<PathBuf, 
     // Present metadata remains a mandatory historical-custody validation.
     // Active writers always use the canonical namespace, including fresh clones.
     activated(root)?;
-    let relative = "_ic/woland";
-    let perm_relative = "_ic/nara/permanent_records";
+    let relative = "intelligence_community/woland";
+    let perm_relative = "intelligence_community/nara/permanent_records";
     let expected = checked_path(root, relative)?;
     let perm_expected = checked_path(root, perm_relative);
     if requested != expected && perm_expected.as_ref().map_or(true, |p| requested != p) {

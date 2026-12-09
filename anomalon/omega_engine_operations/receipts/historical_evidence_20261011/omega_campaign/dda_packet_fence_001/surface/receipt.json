@@ -1,0 +1,249 @@
+{
+  "authority_effect": "None",
+  "before_commit": "1c14a480965c68607fe533672bb3ad77da9e9894",
+  "before_tree": "73610348b8dd4b49dd7624cb807704ac4d29c074",
+  "commands": [
+    {
+      "argv": [
+        "git",
+        "grep",
+        "-l",
+        "-z",
+        "-F",
+        "assert_packet_type_separation",
+        "1c14a480965c68607fe533672bb3ad77da9e9894",
+        "--",
+        "*.py"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-integration-next-20260905",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T14:29:14.810290+00:00",
+      "name": "baseline-reference-0",
+      "started_utc": "2026-09-05T14:29:14.680480+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "31a90c14ff3fcb21dd341aa003fbf1917ff2db80b204cbec89960d0bd554f20e"
+    },
+    {
+      "argv": [
+        "git",
+        "grep",
+        "-l",
+        "-z",
+        "-F",
+        "PfpFrontendEngine",
+        "1c14a480965c68607fe533672bb3ad77da9e9894",
+        "--",
+        "*.py"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-integration-next-20260905",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T14:29:15.748514+00:00",
+      "name": "baseline-reference-1",
+      "started_utc": "2026-09-05T14:29:15.596390+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "1e890aee7335abe8400a8c717464d9b8897d89c2c6a545f5258a53dae87f1ff6"
+    },
+    {
+      "argv": [
+        "git",
+        "grep",
+        "-l",
+        "-z",
+        "-F",
+        "FidelityPacket",
+        "1c14a480965c68607fe533672bb3ad77da9e9894",
+        "--",
+        "*.py"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-integration-next-20260905",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T14:29:16.082959+00:00",
+      "name": "baseline-reference-2",
+      "started_utc": "2026-09-05T14:29:15.955116+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "589ae78612b400c44e1e06cfba666ce3d488e3cec05a651674b16f82ef42a1ac"
+    }
+  ],
+  "declaration": {
+    "contract_id": "urn:omega:contracts:dda_packets:v1.0.0",
+    "disposition": "RETAIN_IDENTITY_PENDING_VERSIONED_PYTHON_PACKET_SCHEMA_RECONCILIATION",
+    "findings": [
+      {
+        "code": "MISSING_FIELD",
+        "detail": "Missing required field: crate",
+        "severity": "error"
+      },
+      {
+        "code": "MISSING_FIELD",
+        "detail": "Missing required field: file",
+        "severity": "error"
+      }
+    ],
+    "path": "omega_engine_governance/contracts/contracts_omega_engine_crates/mathematics/discrete_deformation_algebra/dda_packets.contract.yaml",
+    "schema": "omega.file_contract.v1",
+    "sha256": "2da4404a74b1906134c31347d5d1985c483cc22736aebc6cd9d24f0ca0945fa2"
+  },
+  "finished_utc": "2026-09-05T14:29:16.830271+00:00",
+  "frontend": {
+    "consumer": "untrusted FidelityPacket returned to caller; no accepted evaluation or workload completion derived",
+    "enforcement": "require_proposal_envelope before first field or raw-input access",
+    "path": "omega_engine/crates/discrete_deformation_algebra/pfp.py",
+    "producer": "PfpFrontendEngine.verify_proposal",
+    "remaining_findings": [
+      "nonempty payload reference and digest are shape heuristics, not digest verification",
+      "substring checks do not establish semantic soundness",
+      "mutable packet fields and arbitrary authority strings are descriptive data, not trusted capabilities",
+      "nested fidelity/proposal and obstruction presentation bindings need independent enforcement",
+      "legacy implementation remains until owned migration and real native workload checkpoint"
+    ]
+  },
+  "host": "Windows-11-10.0.26200-SP0",
+  "packet_schema_reconciliation": "OPEN",
+  "queries": [
+    {
+      "hits": [
+        {
+          "blob_oid": "8e638b8f32f6f1734448c5188ffe89d9d9869898",
+          "path": "omega_engine/_tests_unit/test_dda_prime.py",
+          "sha256": "bf57e881157d4cee58943a21ffd26869b13ee511cd7c2dfda43857c57091c955"
+        },
+        {
+          "blob_oid": "4421e91c9d5cf55f7592b16a0c28ac5fa65910e4",
+          "path": "omega_engine/crates/discrete_deformation_algebra/__init__.py",
+          "sha256": "38627f70d11aba03dfc4bd9baa5e692468d49a918b0589cfe94770617e41751d"
+        },
+        {
+          "blob_oid": "935383bd738b8baaf67bc593c38bf64e20700aeb",
+          "path": "omega_engine_governance/contracts/__init__.py",
+          "sha256": "8304f95cbb95703f1384d93c9824c2426c0f57bbda0fa1fcb27d489ef90cafaa"
+        },
+        {
+          "blob_oid": "4016ec59323dabcb794e51a67f0cd1f8aa0e4860",
+          "path": "omega_engine_governance/contracts/dda_packets.py",
+          "sha256": "25e3a5295113e96255d00bfdf57a6cdd3ec27c4b10864d143f4dc6727b280e6e"
+        },
+        {
+          "blob_oid": "983d571d7a43a90511d7387e5de6b6bcbc683c99",
+          "path": "omega_engine_governance/tests/integration/test_contract_import_boundary_integration.py",
+          "sha256": "6aef204748e410ddf5a8a9803f3dc90f800296c81fe01f6aa24315c7884d7acb"
+        }
+      ],
+      "literal": "assert_packet_type_separation",
+      "scope": "TRACKED_PYTHON_LITERAL_MATCHES_NOT_CALL_GRAPH",
+      "source_commit": "1c14a480965c68607fe533672bb3ad77da9e9894"
+    },
+    {
+      "hits": [
+        {
+          "blob_oid": "8e638b8f32f6f1734448c5188ffe89d9d9869898",
+          "path": "omega_engine/_tests_unit/test_dda_prime.py",
+          "sha256": "bf57e881157d4cee58943a21ffd26869b13ee511cd7c2dfda43857c57091c955"
+        },
+        {
+          "blob_oid": "4421e91c9d5cf55f7592b16a0c28ac5fa65910e4",
+          "path": "omega_engine/crates/discrete_deformation_algebra/__init__.py",
+          "sha256": "38627f70d11aba03dfc4bd9baa5e692468d49a918b0589cfe94770617e41751d"
+        },
+        {
+          "blob_oid": "b7dd54539771f87fae9ab1b273a7c84a400c696e",
+          "path": "omega_engine/crates/discrete_deformation_algebra/pfp.py",
+          "sha256": "bcc4f6f1bead8f1d7c88e2adecc7d726f2b676d38587f6ece28d1c90ca3bdf52"
+        }
+      ],
+      "literal": "PfpFrontendEngine",
+      "scope": "TRACKED_PYTHON_LITERAL_MATCHES_NOT_CALL_GRAPH",
+      "source_commit": "1c14a480965c68607fe533672bb3ad77da9e9894"
+    },
+    {
+      "hits": [
+        {
+          "blob_oid": "8e638b8f32f6f1734448c5188ffe89d9d9869898",
+          "path": "omega_engine/_tests_unit/test_dda_prime.py",
+          "sha256": "bf57e881157d4cee58943a21ffd26869b13ee511cd7c2dfda43857c57091c955"
+        },
+        {
+          "blob_oid": "4421e91c9d5cf55f7592b16a0c28ac5fa65910e4",
+          "path": "omega_engine/crates/discrete_deformation_algebra/__init__.py",
+          "sha256": "38627f70d11aba03dfc4bd9baa5e692468d49a918b0589cfe94770617e41751d"
+        },
+        {
+          "blob_oid": "b7dd54539771f87fae9ab1b273a7c84a400c696e",
+          "path": "omega_engine/crates/discrete_deformation_algebra/pfp.py",
+          "sha256": "bcc4f6f1bead8f1d7c88e2adecc7d726f2b676d38587f6ece28d1c90ca3bdf52"
+        },
+        {
+          "blob_oid": "935383bd738b8baaf67bc593c38bf64e20700aeb",
+          "path": "omega_engine_governance/contracts/__init__.py",
+          "sha256": "8304f95cbb95703f1384d93c9824c2426c0f57bbda0fa1fcb27d489ef90cafaa"
+        },
+        {
+          "blob_oid": "4016ec59323dabcb794e51a67f0cd1f8aa0e4860",
+          "path": "omega_engine_governance/contracts/dda_packets.py",
+          "sha256": "25e3a5295113e96255d00bfdf57a6cdd3ec27c4b10864d143f4dc6727b280e6e"
+        },
+        {
+          "blob_oid": "983d571d7a43a90511d7387e5de6b6bcbc683c99",
+          "path": "omega_engine_governance/tests/integration/test_contract_import_boundary_integration.py",
+          "sha256": "6aef204748e410ddf5a8a9803f3dc90f800296c81fe01f6aa24315c7884d7acb"
+        }
+      ],
+      "literal": "FidelityPacket",
+      "scope": "TRACKED_PYTHON_LITERAL_MATCHES_NOT_CALL_GRAPH",
+      "source_commit": "1c14a480965c68607fe533672bb3ad77da9e9894"
+    }
+  ],
+  "runner_sha256": "8c5a7b12daba518ea41f10520b03abbfa4dfcbe23f98ae9b1fe1fa186aaee6b0",
+  "schema": "omega.dda-type-admission-surface.v1",
+  "scope_nonclaims": [
+    "not complete transitive or dynamic import inventory",
+    "not schema reconciliation",
+    "not native execution",
+    "not actor licensing",
+    "not authority verification",
+    "not full M1-M5 acceptance"
+  ],
+  "source_commit": "a679378d22dde5f07ad05f20263fb4b756ebcf93",
+  "source_tree": "f6aa8bcac42d15ea5d9f2e3f6301dbdeb1a1ff06",
+  "source_unchanged_after": true,
+  "started_utc": "2026-09-05T14:29:14.680457+00:00",
+  "status": "SCOPED_TYPE_FENCE_WITH_OPEN_PACKET_OBLIGATIONS",
+  "tracked_dirty": false,
+  "unchanged_packet_nodes": [
+    {
+      "ast_sha256": "7bd056b6975822f6cc14a13b75b5eb60c3578076954184f4f1ab042ed68b37af",
+      "node": "ProposalEnvelope",
+      "unchanged": true
+    },
+    {
+      "ast_sha256": "4f1fc862b8d0eccd34159bca97506a1b8f2197e3abd42466c93ecc9adc8270df",
+      "node": "CochainComplexData",
+      "unchanged": true
+    },
+    {
+      "ast_sha256": "1c7c8f4dede454b24d3375e6e59e728c7509210c65a96e191ca0f3139b960a72",
+      "node": "FidelityPacket",
+      "unchanged": true
+    },
+    {
+      "ast_sha256": "f8e9765dc560df1bfadef093af8b60ce8adcb295b492f08558f31c8f0bed508a",
+      "node": "ObstructionDescentPacket",
+      "unchanged": true
+    },
+    {
+      "ast_sha256": "6eef284aa7bb1618245e3a60ee540e3cd509353df7ade4dac4d69d5c6fde0a7b",
+      "node": "DDATapeValidationError",
+      "unchanged": true
+    },
+    {
+      "ast_sha256": "8ed013c1c5052875fcaa9d37fb4169c16a539f7d5e0a35a03508b505b9e43e19",
+      "node": "DDATapeDFA",
+      "unchanged": true
+    }
+  ]
+}

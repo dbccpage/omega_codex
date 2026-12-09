@@ -5,7 +5,7 @@ category: architecture
 subsystem: omega_engine_governance
 authority_effect: None
 paths:
-  - "_ic/**"
+  - "intelligence_community/**"
 ---
 
 # Rule: Intelligence Community Agency Boundaries

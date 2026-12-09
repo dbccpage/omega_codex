@@ -4,7 +4,7 @@ description: "Use for OEOS kernel and systems work. User-space stability, zero-c
 operad_source_colours: ["Code", "State"]
 operad_target_colour: "Receipt"
 operad_arity: 2
-operad_residual: "exact"
+operad_residual: unknown
 families: [oeos, architecture, kernel, systems, storage, clean-architecture]
 ---
 

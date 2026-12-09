@@ -1,6 +1,5 @@
 ---
 paths:
-  - "omega_engine_education/**"
   - "omega_engine_pfp/**"
 ---
 

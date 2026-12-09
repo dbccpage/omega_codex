@@ -18,7 +18,7 @@ user scope decide applicable checks, budgets and transitions. In particular:
   distributed atomic transaction.
 - Zero paid spend uses the IDE session. A zero financial ceiling does not promise
   an available free OpenRouter endpoint or bypass provider dispatch refusal.
-- Persist current shared runs under `_ic/woland/runs/` using the existing
+- Persist current shared runs under `intelligence_community/woland/runs/` using the existing
   writer. Digestion and archival are distinct actions; neither is an automatic
   completion requirement or permission to delete sources.
 - Use `/woland-digests` for source-bound lessons and proposals. Antibodies remain
@@ -84,7 +84,7 @@ Every research initiative or complex coding task must instantiate this standardi
 - **Adversarial Kill-Tests / Falsifiers:**
   - [Kill test 1: boundary input or corrupted state that must fail closed with typed refusal]
   - [Kill test 2: local green condition that must be checked for masked global red via joint-kernel]
-- **Receipt Sink:** [Path to write the immutable final execution receipt: e.g. _ic/nsa/receipts/<run_id>.json]
+- **Receipt Sink:** [Path to write the immutable final execution receipt: e.g. intelligence_community/nsa/receipts/<run_id>.json]
 - **Budget Ceiling:** [Max rounds and max_cost_microusd: 0 for free-tier confinement]
 - **Authority Effect:** None
 ```
@@ -187,14 +187,14 @@ When a long-horizon session approaches context limits (>150k tokens), reaches a 
 ## 7. Run Output Custody & Post-Run Digestion
 
 Every Woland run must persist its immutable five-file bundle:
-- **Location:** `_ic/woland/runs/<run_id>/` (every `/woland` and `/woland-digests` run writes output directly to `_ic/woland/` and nowhere else)
+- **Location:** `intelligence_community/woland/runs/<run_id>/` (every `/woland` and `/woland-digests` run writes output directly to `intelligence_community/woland/` and nowhere else)
 - **Bundle Contents:**
   1. `novella.md`: Complete human-readable narrative and bout transcript.
   2. `dda_actions.jsonl`: Cryptographically hash-chained sequence of discrete actions tagged with DDC alphabet (`E R C I Λ D M T`).
   3. `ddc.jsonl`: Byte-identical native copy of `dda_actions.jsonl`, bound separately in the receipt.
   4. `summary.json`: High-level metrics, round counts, and terminal disposition.
   5. `receipt.json`: Terminal cryptographic receipt binding the SHA-256 digests of the other four files.
-- **Mandatory Digestion:** A run does not complete until intermediate outputs are digested via `python -m omega_engine_woland.use_cases.intelligence_digestion.digestion_service`. Discovered defect witnesses are extracted into candidate antibodies (telemetry in `_ic/nara/_archive/telemetry/antibodies/`), recorded in `omega_engine_epistemic_immune_system/antibodies/pharmacy_catalog.json`, and sealed with typed transfer receipts.
+- **Mandatory Digestion:** A run does not complete until intermediate outputs are digested via `python -m omega_engine_woland.use_cases.intelligence_digestion.digestion_service`. Discovered defect witnesses are extracted into candidate antibodies (telemetry in `intelligence_community/nara/_archive/telemetry/antibodies/`), recorded in `omega_engine_epistemic_immune_system/antibodies/pharmacy_catalog.json`, and sealed with typed transfer receipts.
 
 ---
 

@@ -239,7 +239,7 @@ fn real_lean_circuit_census_and_source_bound_theorems() {
         "lake-manifest.json",
         "code/rust/Cargo.toml",
         "code/rust/Cargo.lock",
-        "operations/cicd/gates.toml",
+        "anomalon/omega_engine_operations/operations/cicd/gates.toml",
         "code/rust/atpu/atpu_c5/Cargo.toml",
         "code/rust/atpu/atpu_c5_protocol/Cargo.toml",
         "code/rust/atpu/atpu_c5_firmware/Cargo.toml",
@@ -261,7 +261,7 @@ fn real_lean_circuit_census_and_source_bound_theorems() {
         "netlist_matches":{"statement":netlist_statement,"axioms":[],"generated_source_lf_sha256":digest(proof.as_bytes())},
         "source_hashes_lf_sha256":hashes,"census_rows":512,"mutations":mutants,"physical_measurements":0});
     let path = root.join(concat!(
-        "operations/cicd/receipts/u0_decision_memory/",
+        "anomalon/omega_engine_operations/operations/cicd/receipts/u0_decision_memory/",
         "s4_circuit_lean_receipt.json",
     ));
     fs::write(

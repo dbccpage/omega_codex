@@ -1,0 +1,47 @@
+{
+  "commands": [
+    {
+      "command": [
+        "cargo",
+        "test",
+        "--manifest-path",
+        "omega_engine/crates_rs/omega_wdp/action_host/Cargo.toml",
+        "--offline",
+        "--locked"
+      ],
+      "exit_code": 0,
+      "output": "rust-tests.txt"
+    },
+    {
+      "command": [
+        ".venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "omega_engine_applications/tests/test_p4_adapter.py",
+        "omega_engine_applications/tests/test_wave2_runtime_bindings.py",
+        "omega_engine_cognitive_operations/tests/test_action_observation_native.py",
+        "-q",
+        "-o",
+        "addopts=",
+        "-p",
+        "no:cacheprovider"
+      ],
+      "exit_code": 0,
+      "output": "caller-and-legacy-tests.txt"
+    }
+  ],
+  "sha256": {
+    "omega_engine/crates_rs/omega_wdp/src/action_observation.rs": "ff25c3917109021e44e8a2997b525f161a45c940328ee09279a8053d4b4e9a33",
+    "omega_engine/crates_rs/omega_wdp/action_host/src/main.rs": "34623d873a9682516f0679673d817a8dd974155e5b18fc38c1a1d0e74d5e70aa",
+    "omega_engine/crates_rs/omega_wdp/action_host/Cargo.toml": "f9f705b11aadeacaa9af3a6ded3b58db4b3da9bb31ac95c4ae4e34858c1df57b",
+    "omega_engine/crates_rs/omega_wdp/action_host/Cargo.lock": "95f31b58e58ee80eb8453e00799930a48d3d7bae8f40e361ea82c9c996ad2a0f",
+    "omega_engine_applications/wdp_products/p4_observation_budget/action_native.py": "10c63a4e6bb16e1f5c2f290322684d6834a875afbc5f82fc62118ecebe89e75f",
+    "omega_engine_applications/wdp_products/p4_observation_budget/adapter.py": "1bc8d464429dfe2f248ad111630e6cad053a9012e1b5bc4b37b4cd78a7221a83",
+    "omega_engine_cognitive_operations/infrastructure/wdp_observation_budget_adapter.py": "22b67801df26f58ed840d18e551285ffa68ef622a116d571ddb584ca16f5c5b8",
+    "omega_engine_cognitive_operations/use_cases/observation_budget_planner.py": "b9f153adce3d7b051cbf49e610ab037eb3e78deafa92f677c35b6245b54fc87c",
+    "omega_engine_cognitive_operations/tests/test_action_observation_native.py": "43301fdb431713a95131a328d0736c52f34ca34caad872e837e595888e4657a4"
+  },
+  "scope": "focused native owner and real caller; not full-engine CI",
+  "broader_limit": "22/23 broader P4/wave1/wave2 tests passed; bounded routing damage test could not execute because evaluate_wdp_functionals is not built"
+}

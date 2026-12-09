@@ -1440,7 +1440,7 @@ fn resolve_bout_journal_path(request: &Request, output: &Path) -> PathBuf {
     request.journal_path.clone().unwrap_or_else(|| {
         let perm = request
             .repo_root
-            .join("_ic/nara/permanent_records/bout_journal.jsonl");
+            .join("intelligence_community/nara/permanent_records/bout_journal.jsonl");
         if perm.exists() {
             perm
         } else {

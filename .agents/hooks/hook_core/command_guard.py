@@ -268,8 +268,124 @@ def _inspect_pytest(args: List[str]) -> Tuple[bool, str]:
     return True, ""
 
 
+_MAX_INDIRECTION = 4
+_SHELL_WRAPPERS = {"env", "bash", "sh", "dash", "zsh", "ksh", "cmd", "powershell", "pwsh", "busybox"}
+_INLINE_INTERPRETERS = {"python", "python3", "py", "node", "ruby", "perl"}
+_ENV_ASSIGNMENT = re.compile(r"^[A-Za-z_][A-Za-z0-9_]*=")
+_REDIRECTION = re.compile(r"^(?:[0-9]*>>?|[0-9]*<<?|<>|&>|&>>)")
+_SUBSTITUTION = re.compile(r"\$\(|`")
+
+
+def _indirection_refusal(detail: str) -> Tuple[bool, str]:
+    return False, f"[SHELL_INDIRECTION] {detail}"
+
+
+def _shell_script(argv: List[str]) -> str | None | bool:
+    """Return the inner script, False when the wrapper is ambiguous, or None."""
+    index = 1
+    while index < len(argv):
+        token = argv[index]
+        if token in ("-c", "--command") and index + 1 < len(argv):
+            return argv[index + 1]
+        if token.startswith("-") and not token.startswith("--") and token.endswith("c") and index + 1 < len(argv):
+            return argv[index + 1]
+        if token.startswith("-"):
+            index += 1
+            continue
+        return False
+    return False
+
+
+def _env_command(argv: List[str]) -> List[str] | bool:
+    index = 1
+    while index < len(argv):
+        token = argv[index]
+        if token in ("-i", "--ignore-environment", "-0", "--null"):
+            index += 1
+            continue
+        if token in ("-u", "--unset"):
+            if index + 1 >= len(argv):
+                return False
+            index += 2
+            continue
+        if token.startswith("--unset=") or (token.startswith("-u") and len(token) > 2):
+            index += 1
+            continue
+        if token == "--":
+            return argv[index + 1 :] if index + 1 < len(argv) else False
+        if token.startswith("-"):
+            return False
+        if _ENV_ASSIGNMENT.match(token):
+            index += 1
+            continue
+        return argv[index:]
+    return False
+
+
+def _joined_tail(argv: List[str], flag: str) -> str | bool:
+    index = 1
+    while index < len(argv):
+        token = argv[index]
+        lowered = token.lower()
+        if lowered in ("-encodedcommand", "-enc", "-e"):
+            return False
+        if lowered == flag:
+            rest = argv[index + 1 :]
+            if rest[:1] == ["--"]:
+                rest = rest[1:]
+            return " ".join(rest) if rest else False
+        if token.startswith("-") or token.startswith("/"):
+            index += 1
+            continue
+        return False
+    return False
+
+
+def _reduce_wrapper(argv: List[str]) -> str | List[str] | bool | None:
+    executable = _normalize_exe(argv[0])
+    if executable == "busybox":
+        if len(argv) < 2 or _normalize_exe(argv[1]) not in {"sh", "ash"}:
+            return False
+        return _reduce_wrapper(argv[1:])
+    if executable == "env":
+        return _env_command(argv)
+    if executable in {"bash", "sh", "dash", "zsh", "ksh"}:
+        return _shell_script(argv)
+    if executable == "cmd":
+        index = 1
+        while index < len(argv):
+            flag = argv[index].lower()
+            if flag == "/c" and index + 1 < len(argv):
+                return " ".join(argv[index + 1 :])
+            if flag == "/k":
+                return False
+            if flag.startswith("/"):
+                index += 1
+                continue
+            return False
+        return False
+    if executable in {"powershell", "pwsh"}:
+        return _joined_tail(argv, "-command") or _joined_tail(argv, "-c")
+    if executable not in _SHELL_WRAPPERS:
+        return None
+    return False
+
+
+def _inline_interpreter(argv: List[str]) -> bool:
+    if _normalize_exe(argv[0]) not in _INLINE_INTERPRETERS:
+        return False
+    return any(token in ("-c", "--command") or (token == "-e" and _normalize_exe(argv[0]) != "py") for token in argv[1:])
+
+
 def evaluate_command(command: str) -> Tuple[bool, str]:
     """Check command against repository safety fences."""
+    return _evaluate_command(command, 0)
+
+
+def _evaluate_command(command: str, depth: int) -> Tuple[bool, str]:
+    """Check one command, re-entering on a wrapper whose inner command is exact."""
+    if depth > _MAX_INDIRECTION:
+        return _indirection_refusal("Command indirection exceeds the analysis bound.")
     cmd_text = command.strip()
     if not cmd_text:
         return True, ""
@@ -291,6 +407,11 @@ def evaluate_command(command: str) -> Tuple[bool, str]:
     if not tokens:
         return True, ""
 
+    if _SUBSTITUTION.search(cmd_text) or any(_REDIRECTION.match(token) for token in tokens):
+        return _indirection_refusal(
+            "Command substitution, backticks, and redirections are refused."
+        )
+
     sub_commands = _split_into_commands(tokens)
 
     for sub_cmd in sub_commands:
@@ -301,6 +422,24 @@ def evaluate_command(command: str) -> Tuple[bool, str]:
 
         # Ignore inert viewing / echo commands
         if exe in _INERT_EXECUTABLES:
+            continue
+
+        reduced = _reduce_wrapper(sub_cmd)
+        if reduced is False:
+            return _indirection_refusal(
+                "Shell wrapper is ambiguous and is refused."
+            )
+        if isinstance(reduced, str):
+            allowed, reason = _evaluate_command(reduced, depth + 1)
+            if not allowed:
+                return False, reason
+            continue
+        if isinstance(reduced, list):
+            if not reduced:
+                return _indirection_refusal("Shell wrapper is ambiguous and is refused.")
+            allowed, reason = _evaluate_command(shlex.join(reduced), depth + 1)
+            if not allowed:
+                return False, reason
             continue
 
         # 1. Git command evaluation
@@ -350,5 +489,10 @@ def evaluate_command(command: str) -> Tuple[bool, str]:
                     if not allowed:
                         return False, f"[{RULE_PYTEST}] {reason}"
                     break
+            else:
+                if _inline_interpreter(sub_cmd):
+                    return _indirection_refusal(
+                        "Inline interpreter commands are refused."
+                    )
 
     return True, ""

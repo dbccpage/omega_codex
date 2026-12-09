@@ -201,13 +201,13 @@ For internal hygiene papers and support documents that need operator/carrier con
 
 **Typed absence only:** unused concepts require a non-empty typed value such as `N/A`, `OPEN`, or `OracleNeeded`. Empty cells and invented bare `PROVEN` claims are forbidden.
 
-Missing slots are `MISSING_CARRIER` / `MISSING_PRIMITIVE_DIFFERENCE` / `OBSERVER_UNTYPED` / `MISSING_PRIMITIVE_SLOT` candidates — not automatic GlobalGreen. Run `/governance-wdp` (mandatory under `/lib-master-librarian` paper audit) when inventory is present but prose still smuggles hosts or cosmic observers. Lean and encyclopedia companion gates are owned by `/lib-master-librarian`.
+Missing slots are `MISSING_CARRIER` / `MISSING_PRIMITIVE_DIFFERENCE` / `OBSERVER_UNTYPED` / `MISSING_PRIMITIVE_SLOT` candidates — not automatic GlobalGreen. Run `/governance-wdp` when inventory is present but prose still smuggles hosts or cosmic observers. Lean and literature/encyclopedia companion gates are owned by `/governance-lean4-estate` and `/governance-literature-catalog`.
 
 This inventory is the support-level handle for treating the Omega stack as a **replayable algorithmic carrier** (flip declared slots, re-solve, read residuals) rather than narrative doctrine. It does **not** mint authority or select physical QM. Never include an `AuthorityEffect` row or string on public paper surfaces.
 
 **Publish-facing link policy (deterministic `coda-check-paper`):** publish Markdown must not contain local/repo links (`file:`, `sandbox:`, relative paths, Windows/Unix absolutes, raw `.agents/` / `.claude/` / `.codex/` / `.grok/` / `omega_engine/` paths). Allowed: `https:`, DOI/Zenodo, same-document `#anchors`. Claim ledgers, proof spines, receipts, and ZIP manifests may retain canonical internal paths.
 
-**Publish-facing dialect policy:** public Markdown, notebooks, PDF/TEX/TXT exports, and Zenodo/MO copy must not contain house receipt strings (`AuthorityEffect`, `Authority Effect`, `authority_effect`, GlobalGreen-style labels, role receipts) except inside clearly labeled machine-schema appendices. Keep the main paper in ordinary mathematical prose.
+**Publish-facing dialect policy:** public Markdown, notebooks, PDF/TEX/TXT exports, and Zenodo/MO copy must not contain house receipt strings (`AuthorityEffect`, `Authority Effect`, `authority_effect`, GlobalGreen-style labels, role receipts) except inside explicitly labeled machine-schema appendices. Keep the main paper in ordinary mathematical prose.
 
 ## 5c. Research-system layout (`research_layout`)
 
@@ -215,7 +215,7 @@ Canonical law for every paper under `omega_engine/research/published/` (not only
 
 ```text
 Gate: python -m omega_pipelines coda-check-paper --paper <path> [--repo-root .]
-Narrative home: /lib-master-librarian research-system layout invariants
+Narrative home: /governance-research-paper-edit-publish research-system layout invariants
 Claim-ID diagnostic (optional companion): python omega_engine_py/tools/claim_id_bijection.py --paper <path>
 
 ``` ext

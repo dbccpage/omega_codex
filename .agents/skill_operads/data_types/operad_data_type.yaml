@@ -170,8 +170,8 @@ $defs:
         description: Outer operation skill_id.
       slot:
         type: integer
-        minimum: 1
-        description: 1-indexed slot in outer operation.
+        minimum: 0
+        description: 0-indexed slot in outer operation.
       inner:
         type: string
         description: Inner operation skill_id.

@@ -26,7 +26,7 @@ A chosen reading says that filling a triple which is already filled changes noth
 
 ## Witness
 
-Historical excerpt, not a fresh run. `_ic/darpa/research/briefs/sources/twentyfifth_state_lines_1_230.txt`. The module docstring, reading C-F1, says filling a triple already filled changes nothing and is not a change. `perform` raises `ValueError` with that same sentence when the triple is already in `fs.filled`. `balances` is named in `__all__` and is not defined in this excerpt. The companion paper excerpt ends inside the rank sentence. Nothing was rerun.
+Historical excerpt, not a fresh run. `intelligence_community/darpa/research/briefs/sources/twentyfifth_state_lines_1_230.txt`. The module docstring, reading C-F1, says filling a triple already filled changes nothing and is not a change. `perform` raises `ValueError` with that same sentence when the triple is already in `fs.filled`. `balances` is named in `__all__` and is not defined in this excerpt. The companion paper excerpt ends inside the rank sentence. Nothing was rerun.
 
 ## Hazard & Failure Mode
 
