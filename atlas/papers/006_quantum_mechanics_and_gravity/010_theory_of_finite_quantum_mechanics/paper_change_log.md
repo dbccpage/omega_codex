@@ -4,6 +4,19 @@
 
 ---
 
+## Version 1.2.0 — 2026-12-09
+
+Package-local witnesses for field classification, slit complementarity, the eraser, and the generator crosswalk. Claims [TFQM-68] through [TFQM-80] are added. [TFQM-01] through [TFQM-67] are unchanged.
+
+- New modules: `code/python/exact_carriers.py`, `code/python/everettian_deutsch_wallace_control.py`, `code/python/double_slit_complementarity_control.py`, `code/python/wdp_generator_crosswalk_control.py`, `code/tests/test_everett_double_slit_wdp.py`, and `lean4/finite_qm_core/FiniteQM/EverettAndSlit.lean`.
+- `code/rust/finite_qm/src/lib.rs` gains `dw_galois_counterexample`, `double_slit_visibility_duality`, and `quantum_eraser_flat_sum`. `code/rust/finite_qm/tests/witnesses.rs` records the matching tests. A package-local run reported 20 passed tests in that file.
+- `lean4/finite_qm_core/axiom_report.txt` lists 36 audited declarations (24 with no extra axioms, 12 with dependencies). New declarations use only `propext` and `Quot.sound`, or none.
+- Source notes: `docs/sources/u0_to_everettian_qm.md`, `docs/sources/u0_to_finite_qm_wdp.md`, and `docs/sources/u0_to_double_slit.md`.
+- OWE-3885, OWE-3008, OWE-3067, OWE-3135, OWE-3513, and OWE-4851 stay open. QM_091 is a scope fence. QM_094 / DS-QM094 is a finite overlap statement. DER-24425 and DER-24440 are cited and not re-implemented.
+- AuthorityEffect: None. The world predicate stays outside the arguments of Pred.
+
+---
+
 ## Version 1.0.0-draft — 2026-12-03
 
 ### 1. Consolidated Monograph & Ledger Creation in Archive Band 006

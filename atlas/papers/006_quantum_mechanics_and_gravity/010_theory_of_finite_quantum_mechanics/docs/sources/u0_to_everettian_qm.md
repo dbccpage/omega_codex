@@ -37,3 +37,46 @@ Every transition below states its supplied `Terms` (`holds_on`), refuses conflat
 | `ana_001_to_double_slit` | `DS-01`–`DS-07` | Phase-blindness, overlap-weighted interference, $V^2+D^2=1$ (unequal priors & mixed noise), rational unitary dilation, non-establishments | [`experiments/ana_001_to_double_slit/paper.md`](../../../../../../experiments/ana_001_to_double_slit/paper.md) |
 | `ana_001_to_everettian_qm` | `EVE-00`–`EVE-07` | Python-only `S0`–`S5` derivation from `'<>'` to Everettian relative states, branch-counting irrationality, and $\mathcal{W}\notin\operatorname{args}(\operatorname{Pred})$ | [`experiments/ana_001_to_everettian_qm/paper.md`](../../../../../../experiments/ana_001_to_everettian_qm/paper.md) |
 | `ana_001_to_finite_qm_wdp` | `FQW-01`–`FQW-07` | Algebraic generator $\delta = -i[H_0,\cdot]$, mixing non-descent, $(3/5)^p+(4/5)^p=1$, records, Bell $2 < 14/5 < 2\sqrt{2}$, Paper 080 resolutions | [`experiments/ana_001_to_finite_qm_wdp/paper.md`](../../../../../../experiments/ana_001_to_finite_qm_wdp/paper.md) |
+
+---
+
+## 3. Package witnesses (edition 1.2.0)
+
+**AuthorityEffect:** None. $\mathcal{W} \notin \operatorname{args}(\operatorname{Pred})$.
+
+The stage list above remains the origin reading. Executable checks for this edition are the package controls, not an import from `experiments/`.
+
+| Item | Tag | Package pointer |
+|---|---|---|
+| S0–S5 chain | Terms, holds_on, Receipt | `derivation_chain` in [`code/python/everettian_deutsch_wallace_control.py`](../../code/python/everettian_deutsch_wallace_control.py) |
+| Carriers | Witnessed [Python] | [`code/python/exact_carriers.py`](../../code/python/exact_carriers.py) (`QSqrt2`, `QSqrt5`) |
+| Deutsch–Wallace conjugate | Derived [Lean 4], Witnessed [Python], Witnessed [Rust] | `dw_countermodel_norm_sum` in [`lean4/finite_qm_core/FiniteQM/EverettAndSlit.lean`](../../lean4/finite_qm_core/FiniteQM/EverettAndSlit.lean); `deutsch_wallace_counterexample`; `dw_galois_counterexample` in [`code/rust/finite_qm/src/lib.rs`](../../code/rust/finite_qm/src/lib.rs) |
+| Golden polynomial | Witnessed [Python] | `golden_polynomial` |
+| Coherent reversal | Derived [Lean 4], Witnessed [Python] | `coherent_reversal_restores_offdiag`; `coherent_reversal_witness` |
+| Slit and eraser | see the slit note | [`u0_to_double_slit.md`](u0_to_double_slit.md) |
+
+**EVE-00 through EVE-07, restated against the package.** EVE-00 is the inert mark and the comparison pair. EVE-01 and EVE-02 are phase-blind weights and the row-sparsity obstruction. EVE-03 is overlap, the identity $V^2 + D^2 = 1$, dilation, and the eraser. EVE-04 is the relative state with a finite observer register. EVE-05 is the golden weight $(5 \pm \sqrt{5})/10$, a root of $5x^2 - 5x + 1 = 0$ with no rational root. EVE-06 keeps the world predicate outside the arguments of Pred: worlds are not needed and not excluded. EVE-07 is the refusal to read DS-05, DS-06, or DS-07 as positive ontologies. Social thread counters are not part of this chain.
+
+**Field classification (Derived [prose] for the route, Witnessed for the conjugate).** Let $a = (-3 - 8\sqrt{2})/17$. Then $a^2 = (137 + 48\sqrt{2})/289$ with $17^2 = 289$. The conjugation $\sigma(x + y\sqrt{2}) = x - y\sqrt{2}$ is a ring homomorphism fixing each rational, and
+
+$$
+\sigma(a^2) = \frac{137}{289} - \frac{48}{289}\sqrt{2}.
+$$
+
+Both $a^2$ and $\sigma(a^2)$ lie in $[0, 1]$ because $137^2 = 18769 > 2 \cdot 48^2$ and $152^2 = 23104 > 2 \cdot 48^2$ with $152 = 289 - 137$. The value is therefore not forced to the Born weight by the unit-interval demand alone.
+
+**Sakana routes (Supplied literature; Derived [prose]).** Conditional Lemma 0 supplies observer-selection kernels $p(o \mid \Psi, \mathrm{data})$.
+
+- **Route B2.** Classification over a conjugation-closed subfield of $\mathbb{C}$, without a continuity hypothesis. A Witt extension plus rational fine-graining forces the Born weights on $\mathbb{Q}$ and on $\mathbb{Q}(i)$. An order squeeze forces them on a real-closed field. On $\mathbb{Q}(\sqrt{2})$ the conjugate above is a non-Born value that remains inside $[0, 1]$. Branching indifference, measurement neutrality, and the choice of embedding carry the load. Continuity is not the load-bearing hypothesis in this route. Banks (arXiv:2001.07662) is Supplied for the separate remark that $\mathbb{Q}(i)$ is not $\mathbb{C}$.
+- **Route A.** CSL scaling (Bassi and coauthors, 2013), the Diósi–Penrose length cited from Donadi and coauthors (2021), the mass scale cited from Fein and coauthors (2019), Oppenheim's postquantum classical gravity (2023), Frauchiger–Renner set beside Bong and coauthors on Local Friendliness (2020), and non-equilibrium Bohmian trajectories. All Supplied. None is a theorem of this package.
+- **Route B1.** Exact branches versus emergent branches: Dowker and Kent (1996), Cotler, Penington, and Ranard (2019) on quantum mereology, and Schwindt (2012). Supplied.
+- **Routes B3 and C.** Decision bounds of St. Petersburg type, personal-identity hypotheses, Steane (2003) set beside Deutsch's $10^{500}$ count, and the QM_091 scope fence. Supplied. The slit and eraser witnesses do not decide those arguments.
+
+**QM_094.** Downgraded to a finite overlap statement. DER-24425 and DER-24440 are cited and not re-implemented. Finite relative states show an isometric refinement of overlap. They do not establish an ontological many-worlds verdict.
+
+**QM_091 retag.** Scope fence. The decision argument does not establish the probability rule by assuming the conclusion.
+
+**Open.** OWE-3885 stays open beside the conjugate witness (conductor data and the off-diagonal value $\sqrt{2} - 1$ are not discharged here). OWE-3008, OWE-3067, OWE-3135, OWE-3513, and OWE-4851 stay open.
+
+**Receipt.** `receipt=everettian_deutsch_wallace`, `AuthorityEffect=None`.
+

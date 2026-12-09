@@ -138,15 +138,15 @@ def test_tfqm_claim_bijection() -> None:
     ledger_rows = re.findall(r"^\| `(TFQM-\d{2})`", part1_text, re.MULTILINE)
     claim_map_ids = re.findall(r'^\s*-\s*id:\s*"(TFQM-\d{2})"\s*$', claim_map_text, re.MULTILINE)
 
-    expected = {f"TFQM-{i:02d}" for i in range(1, 68)}
+    expected = {f"TFQM-{i:02d}" for i in range(1, 81)}
     assert paper_ids == expected
-    assert len(ledger_rows) == 67
+    assert len(ledger_rows) == 80
     assert set(ledger_rows) == expected
-    assert len(claim_map_ids) == 67
+    assert len(claim_map_ids) == 80
     assert set(claim_map_ids) == expected
 
     targets = re.findall(r'^\s*target:\s*"([^"]+)"\s*$', claim_map_text, re.MULTILINE)
-    assert len(targets) == 67
+    assert len(targets) == 80
     broken_targets = [
         target for target in targets if not _resolve_repo_or_package_path(target.split(":", 1)[0])
     ]
@@ -160,7 +160,7 @@ def test_claim_code_map_symbols_exist() -> None:
     )
 
     entries = _parse_claim_code_map(claim_map_text)
-    assert len(entries) == 67
+    assert len(entries) == 80
 
     ledger_rows: dict[str, tuple[str, str]] = {}
     for line in ledger_part1.splitlines():
@@ -170,7 +170,7 @@ def test_claim_code_map_symbols_exist() -> None:
             assert len(parts) >= 5, f"Malformed ledger row for {row_match.group(1)}: {line}"
             ledger_rows[row_match.group(1)] = (parts[3].strip(), line)
 
-    assert len(ledger_rows) == 67
+    assert len(ledger_rows) == 80
 
     by_id = {claim_id: (kind, target) for claim_id, kind, target in entries}
     assert by_id["TFQM-08"] == (
@@ -389,19 +389,19 @@ def test_license_and_edition_parity() -> None:
 
     assert "Attribution 4.0 International" in license_text
     assert "PolyForm Noncommercial License 1.0.0" in code_license_text
-    assert pyproject["project"]["version"] == "1.1.0"
+    assert pyproject["project"]["version"] == "1.2.0"
     assert pyproject["project"]["license"]["text"] == "PolyForm-Noncommercial-1.0.0"
 
-    assert zenodo_meta["version"] == "1.1.0"
+    assert zenodo_meta["version"] == "1.2.0"
     assert zenodo_meta["license"] == "cc-by-4.0"
     rights_ids = {entry["id"] for entry in zenodo_meta["rights"]}
     assert rights_ids == {"cc-by-4.0", "polyform-noncommercial-1.0.0"}
 
-    assert "1.1.0" in descriptions
+    assert "1.2.0" in descriptions
     assert "Creative Commons Attribution 4.0" in descriptions
     assert "PolyForm-Noncommercial-1.0.0" in descriptions
 
-    assert "1.1.0" in readme
+    assert "1.2.0" in readme
     assert "Creative Commons Attribution 4.0" in readme
     assert "PolyForm-Noncommercial-1.0.0" in readme
 

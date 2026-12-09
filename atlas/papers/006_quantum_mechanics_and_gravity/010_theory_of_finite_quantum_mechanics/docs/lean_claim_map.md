@@ -19,6 +19,22 @@ Bidirectional mapping between monograph claim ledger IDs (`[TFQM-NN]`) and Lean 
 | `TFQM-20` | `FQ-MERMIN` | `no_noncontextual_assignment` | Mechanized Theorem | None (case split + `rfl`) |
 | `TFQM-22`, `TFQM-28` | `FQ-ENT`, `FQ-PATH`, `FQ-CPTP` | `product_factors_and_bell_does_not`, `path_sum_step_eq_kernel`, `population_shadow_columns` | Mechanized Theorem | None (`decide` / `rfl`) |
 
+### Everett and slit witnesses (`FiniteQM/EverettAndSlit.lean`, edition 1.2.0)
+
+Local kernel only. Monorepo names such as DER-24425 and DER-24440 are citations. They are not re-implemented in this file. Phase-fiber and Lamperti names that appear in repository imports stay outside this table.
+
+| Claim ID | Declaration in `EverettAndSlit.lean` | Status | Axiom dependency (`#print axioms`, 2026-12-09) |
+| :--- | :--- | :--- | :--- |
+| `TFQM-68` | `zsqrt2_conj_add` | Mechanized Theorem | `propext` |
+| `TFQM-68` | `zsqrt2_conj_mul` | Mechanized Theorem | `propext` |
+| `TFQM-68` | `zsqrt2_conj_fixes_rational` | Mechanized Theorem | `propext` |
+| `TFQM-68` | `dw_countermodel_norm_sum` | Mechanized Theorem | None |
+| `TFQM-70` | `slit_visibility_duality_polynomial` | Mechanized Theorem | `propext` |
+| `TFQM-70` | `slit_pythagorean_9_1_10` | Mechanized Theorem | None |
+| `TFQM-71` | `slit_noisy_attenuation_gap` | Mechanized Theorem | None |
+| `TFQM-73` | `eraser_marginals_sum_flat` | Mechanized Theorem | `propext`, `Quot.sound` |
+| `TFQM-74` | `coherent_reversal_restores_offdiag` | Mechanized Theorem | None |
+
 ## Connected Repository Lean 4 Modules (`fm/lean/` and Frontier Modules)
 
 | Claim ID | Lean 4 Module & Representative Declarations | Scope / Status | Axiom Dependency (per module headers / receipts) |

@@ -1,3 +1,5 @@
+Status: CONSOLIDATED INTO 010_theory_of_finite_quantum_mechanics
+
 # Change Log — U0 to Everettian Quantum Mechanics (`ana_001_to_everettian_qm`)
 
 **AuthorityEffect:** None.

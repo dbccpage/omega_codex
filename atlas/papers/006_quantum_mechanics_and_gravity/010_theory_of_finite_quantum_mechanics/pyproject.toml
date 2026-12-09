@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "theory-of-finite-quantum-mechanics"
-version = "1.1.0"
+version = "1.2.0"
 description = "Theory of Finite Quantum Mechanics - Consolidated Monograph and Verification Package"
 authors = [{ name = "Jeremy H. Carroll" }]
 license = { text = "PolyForm-Noncommercial-1.0.0" }

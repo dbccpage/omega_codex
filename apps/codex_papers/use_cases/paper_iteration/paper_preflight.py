@@ -896,7 +896,14 @@ def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(
         description="Deterministic paper release pre-flight gate. "
                     "AuthorityEffect: None.")
-    ap.add_argument("paths", nargs="+", type=pathlib.Path)
+    ap.add_argument("paths", nargs="*", type=pathlib.Path)
+    ap.add_argument(
+        "--paper",
+        action="append",
+        type=pathlib.Path,
+        default=None,
+        help="paper path; may be repeated. Same role as a positional path.",
+    )
     ap.add_argument("--json", action="store_true", help="emit JSON only")
     ap.add_argument("--fix", action="store_true",
                     help="apply mechanically safe repairs in place "
@@ -909,9 +916,14 @@ def main(argv: list[str] | None = None) -> int:
                     help="treat this paper as release-staged: escalate the "
                          "missing-mechanism-inventory warning to a blocker")
     args = ap.parse_args(argv)
+    papers = list(args.paths)
+    if args.paper:
+        papers.extend(args.paper)
+    if not papers:
+        ap.error("at least one paper path is required")
 
     findings: list[Finding] = []
-    for p in args.paths:
+    for p in papers:
         if not p.is_file():
             print(f"error: not a file: {p}", file=sys.stderr)
             return 2

@@ -465,3 +465,76 @@ pub fn authority_from_structure(cert: &StructureCert) -> AuthorityVerdict {
         reviewed_claim: cert.claim_id.clone(),
     }
 }
+
+/// Integer coordinate of `a + b√2`.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub struct ZSqrt2 {
+    pub re: i64,
+    pub sq: i64,
+}
+
+impl ZSqrt2 {
+    pub fn mul(self, other: Self) -> Result<Self, WitnessError> {
+        let re_re = self.re.checked_mul(other.re).ok_or(WitnessError::Overflow)?;
+        let sq_sq = self.sq.checked_mul(other.sq).ok_or(WitnessError::Overflow)?;
+        let cross = sq_sq.checked_mul(2).ok_or(WitnessError::Overflow)?;
+        let re_sq = self.re.checked_mul(other.sq).ok_or(WitnessError::Overflow)?;
+        let sq_re = self.sq.checked_mul(other.re).ok_or(WitnessError::Overflow)?;
+        Ok(Self {
+            re: re_re.checked_add(cross).ok_or(WitnessError::Overflow)?,
+            sq: re_sq.checked_add(sq_re).ok_or(WitnessError::Overflow)?,
+        })
+    }
+
+    pub fn conj(self) -> Result<Self, WitnessError> {
+        Ok(Self {
+            re: self.re,
+            sq: self.sq.checked_neg().ok_or(WitnessError::Overflow)?,
+        })
+    }
+}
+
+/// Cleared square of `(-3, -8)`, its Galois image, and the denominator `17²`.
+pub fn dw_galois_counterexample() -> Result<(ZSqrt2, ZSqrt2, i64), WitnessError> {
+    let element = ZSqrt2 { re: -3, sq: -8 };
+    let square = element.mul(element)?;
+    let conjugate = square.conj()?;
+    let denominator = 17_i64.checked_mul(17).ok_or(WitnessError::Overflow)?;
+    Ok((square, conjugate, denominator))
+}
+
+/// Integer visibility, distinguishability, and mass: `4*w1*w2*g` and `W² -` that term.
+pub fn double_slit_visibility_duality(
+    w1: i64,
+    w2: i64,
+    weight: i64,
+    coherence: i64,
+) -> Result<(i64, i64, i64), WitnessError> {
+    let visibility = 4_i64
+        .checked_mul(w1)
+        .ok_or(WitnessError::Overflow)?
+        .checked_mul(w2)
+        .ok_or(WitnessError::Overflow)?
+        .checked_mul(coherence)
+        .ok_or(WitnessError::Overflow)?;
+    let mass = weight.checked_mul(weight).ok_or(WitnessError::Overflow)?;
+    let distinguishability = mass.checked_sub(visibility).ok_or(WitnessError::Overflow)?;
+    Ok((visibility, distinguishability, mass))
+}
+
+/// Eraser pair `(a+pb)²`, `(a-pb)²`, and the flat sum `2(a²+p²b²)`.
+pub fn quantum_eraser_flat_sum(amplitude: i64, partner: i64, phase: i64) -> Result<(i64, i64, i64), WitnessError> {
+    let signed = phase.checked_mul(partner).ok_or(WitnessError::Overflow)?;
+    let plus_base = amplitude.checked_add(signed).ok_or(WitnessError::Overflow)?;
+    let minus_base = amplitude.checked_sub(signed).ok_or(WitnessError::Overflow)?;
+    let plus = plus_base.checked_mul(plus_base).ok_or(WitnessError::Overflow)?;
+    let minus = minus_base.checked_mul(minus_base).ok_or(WitnessError::Overflow)?;
+    let amplitude_sq = amplitude.checked_mul(amplitude).ok_or(WitnessError::Overflow)?;
+    let phase_sq = phase.checked_mul(phase).ok_or(WitnessError::Overflow)?;
+    let partner_sq = partner.checked_mul(partner).ok_or(WitnessError::Overflow)?;
+    let inner = amplitude_sq
+        .checked_add(phase_sq.checked_mul(partner_sq).ok_or(WitnessError::Overflow)?)
+        .ok_or(WitnessError::Overflow)?;
+    let flat = inner.checked_mul(2).ok_or(WitnessError::Overflow)?;
+    Ok((plus, minus, flat))
+}
