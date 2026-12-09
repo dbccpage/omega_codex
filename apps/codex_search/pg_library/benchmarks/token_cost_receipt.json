@@ -1,0 +1,506 @@
+{
+  "schema": "omega_library_token_cost_receipt/v1",
+  "git_head": "605af36fd573c098d08a9d7b82b7c9cc83968f7d",
+  "model": "BAAI/bge-small-en-v1.5",
+  "token_estimate_method": "max_words_x1.35_and_utf8_bytes_div4",
+  "tiktoken_encoding": "o200k_base",
+  "authority_effect": "None",
+  "database_writes": 0,
+  "repo_code": {
+    "corpus": {
+      "dirs": [
+        "code/rust/wdp/ddc",
+        "code/rust/protocol/operads",
+        "code/rust/protocol/operad_canon",
+        "code/rust/protocol/pfp_operads"
+      ],
+      "files": 199,
+      "bytes": 2574899,
+      "windows": 867,
+      "chunk_words": 320,
+      "overlap_words": 24,
+      "tokens_est": 643775,
+      "tokens_o200k": 690290,
+      "sha256_of_concatenated_text": "fad2091ed24db530737c4d7015f12b6cac4ac30d9fdc9fbaa98f00640ede921f",
+      "embed_seconds": 230.42
+    },
+    "k": 4,
+    "questions": [
+      {
+        "query": "Which eight lawful transition letters make up the discrete deformation alphabet?",
+        "target": "code/rust/wdp/ddc/ddc_alphabet.rs",
+        "marker": "pub enum DdcOp {",
+        "first_hit_rank": 1,
+        "target_file_first_rank": 1,
+        "hit_at_k": true,
+        "packet_passages": 4,
+        "packet_truncated": false,
+        "packet_tokens_est": 3566,
+        "target_file_tokens_est": 4944,
+        "corpus_tokens_est": 643775,
+        "packet_tokens_o200k": 4420,
+        "target_file_tokens_o200k": 4937,
+        "corpus_tokens_o200k": 690290,
+        "packet_over_file_est": 0.7213,
+        "packet_over_corpus_est": 0.005539
+      },
+      {
+        "query": "What closed list of reasons may a typed refusal step carry?",
+        "target": "code/rust/wdp/ddc/ddc_alphabet.rs",
+        "marker": "pub enum RefusalReason {",
+        "first_hit_rank": 5,
+        "target_file_first_rank": 4,
+        "hit_at_k": false,
+        "packet_passages": 4,
+        "packet_truncated": false,
+        "packet_tokens_est": 3603,
+        "target_file_tokens_est": 4944,
+        "corpus_tokens_est": 643775,
+        "packet_tokens_o200k": 4445,
+        "target_file_tokens_o200k": 4937,
+        "corpus_tokens_o200k": 690290,
+        "packet_over_file_est": 0.7288,
+        "packet_over_corpus_est": 0.005597
+      },
+      {
+        "query": "How is a transition letter chosen by comparing state metrics before and after a step?",
+        "target": "code/rust/wdp/ddc/ddc_trace.rs",
+        "marker": "pub fn assign_letter(",
+        "first_hit_rank": 3,
+        "target_file_first_rank": 3,
+        "hit_at_k": true,
+        "packet_passages": 4,
+        "packet_truncated": false,
+        "packet_tokens_est": 3632,
+        "target_file_tokens_est": 2280,
+        "corpus_tokens_est": 643775,
+        "packet_tokens_o200k": 4589,
+        "target_file_tokens_o200k": 2293,
+        "corpus_tokens_o200k": 690290,
+        "packet_over_file_est": 1.593,
+        "packet_over_corpus_est": 0.005642
+      },
+      {
+        "query": "How are repeated letter sequences counted as motifs in recorded move words?",
+        "target": "code/rust/wdp/ddc/motif.rs",
+        "marker": "pub fn mine_ddc_ngrams(",
+        "first_hit_rank": 50,
+        "target_file_first_rank": 50,
+        "hit_at_k": false,
+        "packet_passages": 4,
+        "packet_truncated": false,
+        "packet_tokens_est": 3643,
+        "target_file_tokens_est": 433,
+        "corpus_tokens_est": 643775,
+        "packet_tokens_o200k": 4682,
+        "target_file_tokens_o200k": 458,
+        "corpus_tokens_o200k": 690290,
+        "packet_over_file_est": 8.4134,
+        "packet_over_corpus_est": 0.005659
+      },
+      {
+        "query": "How does the move graph record loops of moves that make no progress?",
+        "target": "code/rust/wdp/ddc/move_network.rs",
+        "marker": "pub struct FutileCycle {",
+        "first_hit_rank": 22,
+        "target_file_first_rank": 12,
+        "hit_at_k": false,
+        "packet_passages": 4,
+        "packet_truncated": false,
+        "packet_tokens_est": 3177,
+        "target_file_tokens_est": 1855,
+        "corpus_tokens_est": 643775,
+        "packet_tokens_o200k": 4177,
+        "target_file_tokens_o200k": 1753,
+        "corpus_tokens_o200k": 690290,
+        "packet_over_file_est": 1.7127,
+        "packet_over_corpus_est": 0.004935
+      },
+      {
+        "query": "How is a recorded trace split into obstruction episodes?",
+        "target": "code/rust/wdp/ddc/episode.rs",
+        "marker": "pub struct EpisodeSegmenter {",
+        "first_hit_rank": 1,
+        "target_file_first_rank": 1,
+        "hit_at_k": true,
+        "packet_passages": 4,
+        "packet_truncated": false,
+        "packet_tokens_est": 2939,
+        "target_file_tokens_est": 1118,
+        "corpus_tokens_est": 643775,
+        "packet_tokens_o200k": 3674,
+        "target_file_tokens_o200k": 1044,
+        "corpus_tokens_o200k": 690290,
+        "packet_over_file_est": 2.6288,
+        "packet_over_corpus_est": 0.004565
+      },
+      {
+        "query": "How is the boundary map of a simplex built over binary coefficients at a given degree?",
+        "target": "code/rust/wdp/ddc/degree_tower.rs",
+        "marker": "pub fn simplex_boundary_segment(",
+        "first_hit_rank": 215,
+        "target_file_first_rank": 11,
+        "hit_at_k": false,
+        "packet_passages": 4,
+        "packet_truncated": false,
+        "packet_tokens_est": 2042,
+        "target_file_tokens_est": 3961,
+        "corpus_tokens_est": 643775,
+        "packet_tokens_o200k": 3021,
+        "target_file_tokens_o200k": 3565,
+        "corpus_tokens_o200k": 690290,
+        "packet_over_file_est": 0.5155,
+        "packet_over_corpus_est": 0.003172
+      },
+      {
+        "query": "Where are the agent work packet and the proposal bytes checked to produce a gate receipt?",
+        "target": "code/rust/wdp/ddc/agent_contract.rs",
+        "marker": "pub fn verify_bytes(",
+        "first_hit_rank": 1,
+        "target_file_first_rank": 1,
+        "hit_at_k": true,
+        "packet_passages": 4,
+        "packet_truncated": false,
+        "packet_tokens_est": 4056,
+        "target_file_tokens_est": 10003,
+        "corpus_tokens_est": 643775,
+        "packet_tokens_o200k": 4502,
+        "target_file_tokens_o200k": 9445,
+        "corpus_tokens_o200k": 690290,
+        "packet_over_file_est": 0.4055,
+        "packet_over_corpus_est": 0.0063
+      },
+      {
+        "query": "What witness shows that composing operations in a planar operad is associative?",
+        "target": "code/rust/protocol/operads/planar.rs",
+        "marker": "pub fn associativity_witness(",
+        "first_hit_rank": 49,
+        "target_file_first_rank": 44,
+        "hit_at_k": false,
+        "packet_passages": 4,
+        "packet_truncated": false,
+        "packet_tokens_est": 3866,
+        "target_file_tokens_est": 3380,
+        "corpus_tokens_est": 643775,
+        "packet_tokens_o200k": 4345,
+        "target_file_tokens_o200k": 3198,
+        "corpus_tokens_o200k": 690290,
+        "packet_over_file_est": 1.1438,
+        "packet_over_corpus_est": 0.006005
+      },
+      {
+        "query": "What thresholds decide when an immune danger signal blocks a substitution?",
+        "target": "code/rust/protocol/operads/policy.rs",
+        "marker": "pub struct DangerSignalPolicy {",
+        "first_hit_rank": 39,
+        "target_file_first_rank": 5,
+        "hit_at_k": false,
+        "packet_passages": 4,
+        "packet_truncated": false,
+        "packet_tokens_est": 3985,
+        "target_file_tokens_est": 2177,
+        "corpus_tokens_est": 643775,
+        "packet_tokens_o200k": 4464,
+        "target_file_tokens_o200k": 2139,
+        "corpus_tokens_o200k": 690290,
+        "packet_over_file_est": 1.8305,
+        "packet_over_corpus_est": 0.00619
+      },
+      {
+        "query": "What witness records that a workflow tree composes into a quotient class?",
+        "target": "code/rust/protocol/operads/workflow_quotient.rs",
+        "marker": "pub struct TreeCompositionWitness {",
+        "first_hit_rank": 28,
+        "target_file_first_rank": 4,
+        "hit_at_k": false,
+        "packet_passages": 4,
+        "packet_truncated": false,
+        "packet_tokens_est": 4039,
+        "target_file_tokens_est": 3477,
+        "corpus_tokens_est": 643775,
+        "packet_tokens_o200k": 4895,
+        "target_file_tokens_o200k": 3162,
+        "corpus_tokens_o200k": 690290,
+        "packet_over_file_est": 1.1616,
+        "packet_over_corpus_est": 0.006274
+      },
+      {
+        "query": "How are problems found in a listing of skills that exceeds a size budget?",
+        "target": "code/rust/protocol/operads/skill_listing.rs",
+        "marker": "pub fn listing_problems(",
+        "first_hit_rank": 1,
+        "target_file_first_rank": 1,
+        "hit_at_k": true,
+        "packet_passages": 4,
+        "packet_truncated": false,
+        "packet_tokens_est": 2997,
+        "target_file_tokens_est": 1138,
+        "corpus_tokens_est": 643775,
+        "packet_tokens_o200k": 3891,
+        "target_file_tokens_o200k": 1098,
+        "corpus_tokens_o200k": 690290,
+        "packet_over_file_est": 2.6336,
+        "packet_over_corpus_est": 0.004655
+      },
+      {
+        "query": "Which colours can an operad type carry in the canonical operad catalogue?",
+        "target": "code/rust/protocol/operad_canon/lib.rs",
+        "marker": "pub enum OperadColour {",
+        "first_hit_rank": 12,
+        "target_file_first_rank": 5,
+        "hit_at_k": false,
+        "packet_passages": 4,
+        "packet_truncated": false,
+        "packet_tokens_est": 3189,
+        "target_file_tokens_est": 1398,
+        "corpus_tokens_est": 643775,
+        "packet_tokens_o200k": 3459,
+        "target_file_tokens_o200k": 1327,
+        "corpus_tokens_o200k": 690290,
+        "packet_over_file_est": 2.2811,
+        "packet_over_corpus_est": 0.004954
+      },
+      {
+        "query": "How is the remaining attempt fuel tracked when a prompt is retried with its residual?",
+        "target": "code/rust/protocol/pfp_operads/families/attempts.rs",
+        "marker": "pub struct Fuel {",
+        "first_hit_rank": 5,
+        "target_file_first_rank": 5,
+        "hit_at_k": false,
+        "packet_passages": 4,
+        "packet_truncated": false,
+        "packet_tokens_est": 3568,
+        "target_file_tokens_est": 801,
+        "corpus_tokens_est": 643775,
+        "packet_tokens_o200k": 4210,
+        "target_file_tokens_o200k": 790,
+        "corpus_tokens_o200k": 690290,
+        "packet_over_file_est": 4.4544,
+        "packet_over_corpus_est": 0.005542
+      }
+    ],
+    "aggregate": {
+      "questions": 14,
+      "hit_at_k": 5,
+      "found_anywhere_in_ranking": 14,
+      "packet_tokens_est": {
+        "min": 2042,
+        "median": 3585.5,
+        "max": 4056,
+        "mean": 3450.1429
+      },
+      "target_file_tokens_est": {
+        "min": 433,
+        "median": 2228.5,
+        "max": 10003,
+        "mean": 2993.5
+      },
+      "packet_over_file_est_all": {
+        "min": 0.4055,
+        "median": 1.6528,
+        "max": 8.4134,
+        "mean": 2.1589
+      },
+      "packet_over_file_est_hits_only": {
+        "min": 0.4055,
+        "median": 1.593,
+        "max": 2.6336,
+        "mean": 1.5964
+      },
+      "questions_where_packet_exceeds_file": 10,
+      "packet_over_corpus_est": {
+        "min": 0.0032,
+        "median": 0.0056,
+        "max": 0.0063,
+        "mean": 0.0054
+      }
+    }
+  },
+  "library": {
+    "token_budget": 3000,
+    "questions": [
+      {
+        "query": "Page and Wootters relational time from a clock subsystem",
+        "seconds": 1.769,
+        "passages": 5,
+        "distinct_works": 5,
+        "lane_counts": {
+          "semantic": 40,
+          "lexical": 4
+        },
+        "packet_tokens_est": 2999,
+        "cited_works_full_tokens_est": 133047,
+        "full_text_sources": {
+          "library_file": 5
+        },
+        "packet_over_full_est": 0.022541,
+        "cited": [
+          "LIB-021718 21718:4 A Myhill-Nerode Characterization and Active Learning for One-Clock Timed Automat",
+          "LIB-000477 477:12 Relational Quantum Dynamics (RQD): An Informational Ontology",
+          "LIB-014710 14710:12 Relational Quantum Dynamics (RQD): An Informational Ontology",
+          "LIB-021209 21209:7 Active Learning of Deterministic Timed",
+          "LIB-021066 21066:0 arXiv:2207.01005v3 [quant-ph] 9 Nov 2022"
+        ],
+        "packet_tokens_o200k": 3036,
+        "cited_works_full_tokens_o200k": 167809
+      },
+      {
+        "query": "associativity and unit laws for operad substitution",
+        "seconds": 0.688,
+        "passages": 6,
+        "distinct_works": 5,
+        "lane_counts": {
+          "semantic": 40,
+          "lexical": 3
+        },
+        "packet_tokens_est": 3000,
+        "cited_works_full_tokens_est": 415377,
+        "full_text_sources": {
+          "library_file": 5
+        },
+        "packet_over_full_est": 0.007222,
+        "cited": [
+          "LIB-000044 44:77 Multitensor lifting and strictly unital higher category theory",
+          "LIB-015358 15358:144 1a ESCOLA DE INFORMÁTICA TEÓRICA E MÉTODOS FORMAIS",
+          "LIB-019057 19057:81 arXiv:1209.2776v2 [math.CT] 17 Sep 2013",
+          "LIB-000593 593:144 1a ESCOLA DE INFORMÁTICA TEÓRICA E MÉTODOS FORMAIS",
+          "LIB-001287 1287:144 Etmf2016.Imd.Ufrn.Br Anais Etmf",
+          "LIB-000044 44:81 Multitensor lifting and strictly unital higher category theory"
+        ],
+        "packet_tokens_o200k": 4178,
+        "cited_works_full_tokens_o200k": 481786
+      },
+      {
+        "query": "sheaf cohomology as the obstruction to gluing local sections",
+        "seconds": 1.205,
+        "passages": 5,
+        "distinct_works": 3,
+        "lane_counts": {
+          "semantic": 40,
+          "lexical": 40
+        },
+        "packet_tokens_est": 3000,
+        "cited_works_full_tokens_est": 114850,
+        "full_text_sources": {
+          "library_file": 3
+        },
+        "packet_over_full_est": 0.026121,
+        "cited": [
+          "LIB-014731 14731:9 Applied Sheaf Theory For Multi-agent Artificial Intelligence",
+          "LIB-001180 1180:9 2504.17700V1",
+          "LIB-014731 14731:32 Applied Sheaf Theory For Multi-agent Artificial Intelligence",
+          "LIB-015800 15800:41 INTERSECTIONS",
+          "LIB-001180 1180:31 2504.17700V1"
+        ],
+        "packet_tokens_o200k": 3366,
+        "cited_works_full_tokens_o200k": 131670
+      },
+      {
+        "query": "mutually unbiased bases in dimension six",
+        "seconds": 0.653,
+        "passages": 5,
+        "distinct_works": 5,
+        "lane_counts": {
+          "semantic": 40,
+          "lexical": 40
+        },
+        "packet_tokens_est": 2997,
+        "cited_works_full_tokens_est": 293542,
+        "full_text_sources": {
+          "library_file": 5
+        },
+        "packet_over_full_est": 0.01021,
+        "cited": [
+          "LIB-017537 17537:174 Triplets of mutually unbiased bases in dimension six",
+          "LIB-017637 17637:0 Using topology to reveal all mutually unbiased bases in dimension six",
+          "LIB-022356 22356:174 Triplets of mutually unbiased bases in dimension six",
+          "LIB-016572 16572:0 The Maximum Number of Mutually Unbiased Bases in Dimension Six",
+          "LIB-022369 22369:0 The Maximum Number of Mutually Unbiased Bases in Dimension Six"
+        ],
+        "packet_tokens_o200k": 3521,
+        "cited_works_full_tokens_o200k": 372309
+      },
+      {
+        "query": "cochains and the coboundary operator in discrete exterior calculus",
+        "seconds": 0.628,
+        "passages": 5,
+        "distinct_works": 4,
+        "lane_counts": {
+          "semantic": 40,
+          "lexical": 35
+        },
+        "packet_tokens_est": 2999,
+        "cited_works_full_tokens_est": 124193,
+        "full_text_sources": {
+          "library_file": 4
+        },
+        "packet_over_full_est": 0.024148,
+        "cited": [
+          "LIB-014076 14076:54 Rust Implementation of Finite Element Exterior Calculus on",
+          "LIB-014371 14371:69 DISCRETE EXTERIOR CALCULUS MATHIEU DESBRUN, ANIL N. HIRANI, MELVIN LEOK, AND JER",
+          "LIB-015271 15271:9 University of Groningen Explicit simplicial discretization of distributed-parame",
+          "LIB-018964 18964:68 arXiv:math/0508341v2 [math.DG] 18 Aug 2005",
+          "LIB-018964 18964:69 arXiv:math/0508341v2 [math.DG] 18 Aug 2005"
+        ],
+        "packet_tokens_o200k": 3285,
+        "cited_works_full_tokens_o200k": 152503
+      },
+      {
+        "query": "formalizing category theory in a proof assistant",
+        "seconds": 0.549,
+        "passages": 5,
+        "distinct_works": 4,
+        "lane_counts": {
+          "semantic": 40,
+          "lexical": 40
+        },
+        "packet_tokens_est": 3000,
+        "cited_works_full_tokens_est": 61632,
+        "full_text_sources": {
+          "library_file": 4
+        },
+        "packet_over_full_est": 0.048676,
+        "cited": [
+          "LIB-018518 18518:0 Category Theory in Isabelle/HOL as a Basis for",
+          "LIB-000275 275:2 COMPUTATIONAL CATEGORY-THEORETIC REWRITING",
+          "LIB-018518 18518:1 Category Theory in Isabelle/HOL as a Basis for",
+          "LIB-000546 546:5 LeanCat: A Benchmark Suite for Formal Category Theory in Lean (Part I: 1-Categor",
+          "LIB-018076 18076:1 UNIVALENT CATEGORIES AND THE REZK COMPLETION"
+        ],
+        "packet_tokens_o200k": 2798,
+        "cited_works_full_tokens_o200k": 68176
+      }
+    ],
+    "aggregate": {
+      "packet_tokens_est": {
+        "min": 2997,
+        "median": 2999.5,
+        "max": 3000,
+        "mean": 2999.1667
+      },
+      "cited_works_full_tokens_est": {
+        "min": 61632,
+        "median": 128620.0,
+        "max": 415377,
+        "mean": 190440.1667
+      },
+      "packet_over_full_est": {
+        "min": 0.0072,
+        "median": 0.0233,
+        "max": 0.0487,
+        "mean": 0.0232
+      },
+      "seconds": {
+        "min": 0.549,
+        "median": 0.6705,
+        "max": 1.769,
+        "mean": 0.9153
+      }
+    }
+  },
+  "library_storage": {
+    "embedding": 1110794240,
+    "text_body": 1377992704,
+    "span": 192593920
+  }
+}
