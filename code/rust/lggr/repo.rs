@@ -61,8 +61,9 @@ const PEA_PAPERS: &[(&str, &str)] = &[
     ("030_authority_firewall_and_verification_limits", "190_authority_firewall_and_verification_limits"),
 ];
 
-pub const LGGR_ARCHIVE: &str = "atlas/papers/005_local_green_global_red_lggr";
 pub const LGGR_ARCHIVE: &str = "atlas/papers/000_anomalon_cosmos/ANA-005-LGGR";
+/// Cosmos reading path alias (reconciled with `LGGR_ARCHIVE`).
+pub const LGGR_COSMOS_ARCHIVE: &str = LGGR_ARCHIVE;
 pub const PEA_ARCHIVE: &str = "atlas/papers/002_finite_obstruction_calculus";
 
 const PAPER_COLLECTIONS: [(&str, &[(&str, &str)]); 2] = [
@@ -113,10 +114,10 @@ fn unmap_paper(p: &str) -> Option<String> {
 pub fn map(p: &str) -> String {
     if p.ends_with(".lean") {
         if let Some(tail) = p.strip_prefix("dag/derivations/11_archive_papers/volume_i/") {
-            return format!("lean4/DerivationSources/Lggr/N11ArchivePapers/VolumeI/{tail}");
+            return format!("fm/lean/ProofChecks/DerivationSources/Lggr/N11ArchivePapers/VolumeI/{tail}");
         }
         if let Some(source) = p.strip_prefix("dag/derivations/") {
-            return format!("lean4/DerivationSources/Lggr/{source}");
+            return format!("fm/lean/ProofChecks/DerivationSources/Lggr/{source}");
         }
     }
     if let Some(path) = map_paper(p) {
@@ -127,10 +128,10 @@ pub fn map(p: &str) -> String {
 
 /// Omega Codex path -> original LGGR path (longest Omega prefix first).
 pub fn unmap(p: &str) -> String {
-    if let Some(tail) = p.strip_prefix("lean4/DerivationSources/Lggr/N11ArchivePapers/VolumeI/") {
+    if let Some(tail) = p.strip_prefix("fm/lean/ProofChecks/DerivationSources/Lggr/N11ArchivePapers/VolumeI/") {
         return format!("dag/derivations/11_archive_papers/volume_i/{tail}");
     }
-    if let Some(source) = p.strip_prefix("lean4/DerivationSources/Lggr/") {
+    if let Some(source) = p.strip_prefix("fm/lean/ProofChecks/DerivationSources/Lggr/") {
         return format!("dag/derivations/{source}");
     }
     if let Some(path) = unmap_paper(p) {
@@ -187,7 +188,7 @@ mod tests {
         assert!(!papers.join("source").exists(), "retired source/ wrapper must stay removed");
         assert!(
             !omega_root().join("atlas/archive/050_lggr_local_green_global_red").exists(),
-            "050_lggr_local_green_global_red must stay combined into 005_local_green_global_red_lggr"
+            "050_lggr_local_green_global_red must stay combined into ANA-005-LGGR"
         );
         assert!(
             !omega_root().join("atlas/lggr").exists(),

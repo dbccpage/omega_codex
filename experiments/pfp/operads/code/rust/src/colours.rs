@@ -251,6 +251,12 @@ pub enum RefusalCode {
     DetectorUnavailable,
     InventoryDrift,
     ReceiptTampered,
+    Oi2Port,
+    Oi5Refines,
+    FacetDuplicate,
+    FacetMissing,
+    FacetUnknown,
+    FacetInvalid,
 }
 
 impl RefusalCode {
@@ -278,6 +284,12 @@ impl RefusalCode {
             Self::DetectorUnavailable => "DETECTOR_UNAVAILABLE",
             Self::InventoryDrift => "INVENTORY_DRIFT",
             Self::ReceiptTampered => "RECEIPT_TAMPERED",
+            Self::Oi2Port => "OI2_PORT",
+            Self::Oi5Refines => "OI5_REFINES",
+            Self::FacetDuplicate => "FACET_DUPLICATE",
+            Self::FacetMissing => "FACET_MISSING",
+            Self::FacetUnknown => "FACET_UNKNOWN",
+            Self::FacetInvalid => "FACET_INVALID",
         }
     }
 
@@ -305,6 +317,12 @@ impl RefusalCode {
             "DETECTOR_UNAVAILABLE" => Ok(Self::DetectorUnavailable),
             "INVENTORY_DRIFT" => Ok(Self::InventoryDrift),
             "RECEIPT_TAMPERED" => Ok(Self::ReceiptTampered),
+            "OI2_PORT" => Ok(Self::Oi2Port),
+            "OI5_REFINES" => Ok(Self::Oi5Refines),
+            "FACET_DUPLICATE" => Ok(Self::FacetDuplicate),
+            "FACET_MISSING" => Ok(Self::FacetMissing),
+            "FACET_UNKNOWN" => Ok(Self::FacetUnknown),
+            "FACET_INVALID" => Ok(Self::FacetInvalid),
             other => Err(OpError::new(
                 RefusalCode::InventoryDrift,
                 format!("unknown refusal code '{other}'"),

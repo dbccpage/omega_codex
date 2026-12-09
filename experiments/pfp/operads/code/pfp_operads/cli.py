@@ -16,6 +16,7 @@ from typing import Any, Sequence, TypeVar
 from .colours import (
     AUTHORITY_EFFECT_NONE,
     CANONICAL_COLOURS,
+    SETTLED_SUBCOLOURS,
     Colour,
     Ok,
     Polarity,
@@ -46,6 +47,16 @@ from .polarized import AntiOpGuard, GraftSite, PolarizedOperad, SomaticWeight
 from .receipts import DeliberationReceipt, sha256_canonical
 from .resolver import OpResolver
 from .slices import AgentSlice, SwarmWing
+from .subcolours import (
+    FACET_NAMES,
+    LifecycleFacets,
+    check_exact_subcolour,
+    check_facet_names,
+    check_port_refines_base,
+    check_tree_refines_coarse,
+    parse_port,
+    parse_subcolour,
+)
 from .treg_residual import CheckedFalsePositive, ResidualTracker, TregSupervisor
 
 _T = TypeVar("_T")
@@ -452,6 +463,98 @@ def generate_parity_vectors() -> dict[str, Any]:
     ):
         raise RuntimeError("Cost overflow parity boundary check did not refuse with INVALID_RATIONAL")
 
+    sub_cases: list[dict[str, Any]] = [
+        {"case_id": "op18-refine-ok", "kind": "port_base", "expected_base": "Audit", "actual": "Audit.verdict"},
+        {"case_id": "op18-refine-ok-code", "kind": "port_base", "expected_base": "Code", "actual": "Code.purged"},
+        {"case_id": "op18-port-base-only-ok", "kind": "port_base", "expected_base": "Audit", "actual": "Audit"},
+        {"case_id": "op18-swap-falsifier", "kind": "exact_sub", "expected_sub": "Audit.verdict", "actual": "Audit.hype_hits"},
+        {"case_id": "op18-wrong-base", "kind": "port_base", "expected_base": "Ledger", "actual": "Audit.verdict"},
+        {"case_id": "op18-unlisted-sub", "kind": "port_base", "expected_base": "Audit", "actual": "Audit.unknown"},
+        {"case_id": "op18-strict-base-only", "kind": "strict_sub", "actual": "Audit"},
+        {"case_id": "op18-malformed", "kind": "port_base", "expected_base": "Audit", "actual": "Audit.verdict.extra"},
+        {"case_id": "op18-non-string", "kind": "port_base", "expected_base": "Audit", "actual": 42},
+        {
+            "case_id": "op18-coarse-to-fine-ok",
+            "kind": "tree_refines",
+            "fine_leaves": ["Audit.verdict", "Code.purged"],
+            "fine_root": "Ledger.source_hashes",
+            "coarse_inputs": ["Audit", "Code"],
+            "coarse_output": "Ledger",
+        },
+        {
+            "case_id": "op18-coarse-to-fine-leaf-swap",
+            "kind": "tree_refines",
+            "fine_leaves": ["Code.purged", "Audit.verdict"],
+            "fine_root": "Ledger.source_hashes",
+            "coarse_inputs": ["Audit", "Code"],
+            "coarse_output": "Ledger",
+        },
+        {"case_id": "op18-facets-complete", "kind": "facet_names", "facets": list(FACET_NAMES)},
+        {"case_id": "op18-facets-missing", "kind": "facet_names", "facets": ["Declaration", "Terms"]},
+        {
+            "case_id": "op18-facets-duplicate",
+            "kind": "facet_names",
+            "facets": ["Declaration", "Declaration", "Terms", "Validation", "SchemaBinding", "ExecutorBinding"],
+        },
+        {
+            "case_id": "op18-facets-unknown",
+            "kind": "facet_names",
+            "facets": ["Declaration", "SchemaBinding", "ExecutorBinding", "Validation", "LegacyAdmission"],
+        },
+        {
+            "case_id": "op18-lifecycle-executable",
+            "kind": "lifecycle",
+            "mapping": {
+                "Declaration": "Declared",
+                "SchemaBinding": "Bound",
+                "ExecutorBinding": "Bound",
+                "Validation": "Validated",
+                "Terms": "Held",
+            },
+        },
+        {
+            "case_id": "op18-lifecycle-unheld",
+            "kind": "lifecycle",
+            "mapping": {
+                "Declaration": "Declared",
+                "SchemaBinding": "Bound",
+                "ExecutorBinding": "Bound",
+                "Validation": "Validated",
+                "Terms": "Unheld",
+            },
+        },
+    ]
+    for entry in sub_cases:
+        kind = entry["kind"]
+        if kind == "port_base":
+            r = check_port_refines_base(entry["expected_base"], entry["actual"])
+            entry["expected_outcome"] = "OK" if isinstance(r, Ok) else "REFUSED"
+            entry["expected_refusal"] = None if isinstance(r, Ok) else r.code.value
+            entry["erased_base"] = r.value.erase().value if isinstance(r, Ok) else None
+        elif kind == "strict_sub":
+            r = parse_subcolour(entry["actual"])
+            entry["expected_outcome"] = "OK" if isinstance(r, Ok) else "REFUSED"
+            entry["expected_refusal"] = None if isinstance(r, Ok) else r.code.value
+        elif kind == "exact_sub":
+            r = check_exact_subcolour(entry["expected_sub"], entry["actual"])
+            entry["expected_outcome"] = "OK" if isinstance(r, Ok) else "REFUSED"
+            entry["expected_refusal"] = None if isinstance(r, Ok) else r.code.value
+        elif kind == "tree_refines":
+            r = check_tree_refines_coarse(
+                entry["fine_leaves"], entry["fine_root"], entry["coarse_inputs"], entry["coarse_output"]
+            )
+            entry["expected_outcome"] = "OK" if isinstance(r, Ok) else "REFUSED"
+            entry["expected_refusal"] = None if isinstance(r, Ok) else r.code.value
+        elif kind == "facet_names":
+            r = check_facet_names(entry["facets"])
+            entry["expected_outcome"] = "OK" if isinstance(r, Ok) else "REFUSED"
+            entry["expected_refusal"] = None if isinstance(r, Ok) else r.code.value
+        elif kind == "lifecycle":
+            r = LifecycleFacets.parse(entry["mapping"])
+            entry["expected_outcome"] = "OK" if isinstance(r, Ok) else "REFUSED"
+            entry["expected_refusal"] = None if isinstance(r, Ok) else r.code.value
+            entry["expected_executable"] = r.value.is_executable if isinstance(r, Ok) else False
+
     return {
         "anti_ops": [
             {
@@ -601,6 +704,12 @@ def generate_parity_vectors() -> dict[str, Any]:
             "expected_weight": format_fraction(sw_after.weight),
             "initial_weight": "3/4",
             "steps": 3,
+        },
+        "subcolours_op18": {
+            "authority_effect": AUTHORITY_EFFECT_NONE,
+            "cases": sub_cases,
+            "facet_names": list(FACET_NAMES),
+            "settled_subcolours": list(SETTLED_SUBCOLOURS),
         },
         "treg_cases": {
             "n2_all_fp": treg_n2_all_fp,

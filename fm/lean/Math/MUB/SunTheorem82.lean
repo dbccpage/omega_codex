@@ -1,21 +1,25 @@
 import Model
+import QuantGapTriples
 import Mathlib.Analysis.SpecialFunctions.Trigonometric.Inverse
 import Mathlib.LinearAlgebra.UnitaryGroup
 import Mathlib.Tactic.FinCases
 import Mathlib.Tactic.LinearCombination
 
 /-!
-# MUB.SunTheorem82 (`Q6-TRIPLES`)
+# MUB.SunTheorem82
 
-Complete Lean 4 mechanization of Hao-Yu Sun (arXiv:2610.12180v1), Sections 6–8:
-- Section 0: Shared clock (`clockDiagT`, `HasOrderThreeClockSymmetry`,
-  `OrderThreeTripleSymmetry`) and Sun `K_ξ` / `SunTheorem82Terms` definitions.
-- Section 1: Exact `3`-point Fourier identities, equilateral zero-sum rigidity,
-  Theorem 6.1, Lemma 7.1 (`exists_raw_seed_of_flat`, `seed_unbiased_iff`, `seed_nonzero`),
-  and Corollary 7.4 first-column obstruction.
-- Section 2: Theorem 7.3 (`three_amplitude_profiles_absurd`).
-- Section 3: Lemma 8.1 (`aligned_product_no_unbiased_vector`).
-- Section 4: Theorem 8.2 (`sun_thm82_proved : SunTheorem82Terms`).
+Algebraic part of Hao-Yu Sun (arXiv:2610.12180v1) §§6–7 used by the clock bridge.
+`clockDiagT`, `sunK`, and `SunTheorem82Terms` come from `QuantGapTriples`.
+
+Proof scripts are in this file. Axioms were not printed: `lake build SunTheorem82` exited 1.
+- raw-seed coordinates and the nonvanishing half of Lemma 7.1 (`seed_nonzero`);
+- the three-profile scalar obstruction (`three_amplitude_profiles_absurd`);
+- no extra flat ray for one constructed completion
+  (`no_extra_ray_of_constructed_seedVec`).
+
+Not in this file: Lemma 8.1, the clock-orbit identification, and
+`SunTheorem82Terms`. `q6_global_gap_witness` still takes both
+`OrderThreeTripleSymmetry` and `SunTheorem82Terms`.
 -/
 
 namespace MUB
@@ -24,67 +28,6 @@ open scoped BigOperators ComplexConjugate
 open MUBN6Full
 
 noncomputable section
-
--- ============================================================================
--- Section 0: Shared Clock & Sun K_xi Definitions (`Q6-TRIPLES`)
--- ============================================================================
-
-/-- Order-3 clock unitary `diag_j (ω^j I_2)` on `(j, a) ∈ Fin 3 × Fin 2`. -/
-def clockDiagT : CMatrix :=
-  Matrix.diagonal (fun k : Coord => omega ^ (k.val / 2))
-
-/-- A triple `B : Fin 3 → CMatrix` admits a common order-3 unitary `T` with
-eigenvalue multiplicities `(2, 2, 2)` fixing one basis raywise and permuting
-the original rays of each other basis in two 3-cycles. -/
-def HasOrderThreeClockSymmetry (B : Fin 3 → CMatrix) : Prop :=
-  ∃ (T : CMatrix) (π : Equiv.Perm (Fin 3))
-    (σ₀ : Fin 3 × Fin 2 ≃ Coord)
-    (σ₁ σ₂ : Fin 2 × Fin 3 ≃ Coord),
-    T.conjTranspose * T = 1 ∧ T ^ 3 = 1 ∧
-    (∀ j : Fin 3, ∀ a : Fin 2,
-      T.mulVec (fun r => B (π 0) r (σ₀ (j, a))) =
-        (omega ^ j.val) • (fun r => B (π 0) r (σ₀ (j, a)))) ∧
-    (∀ b : Fin 2, ∀ ℓ : Fin 3, ∃ θ : ℂ, Complex.normSq θ = 1 ∧
-      T.mulVec (fun r => B (π 1) r (σ₁ (b, ℓ))) =
-        θ • (fun r => B (π 1) r (σ₁ (b, ℓ + 1)))) ∧
-    (∀ b : Fin 2, ∀ ℓ : Fin 3, ∃ θ : ℂ, Complex.normSq θ = 1 ∧
-      T.mulVec (fun r => B (π 2) r (σ₂ (b, ℓ))) =
-        θ • (fun r => B (π 2) r (σ₂ (b, ℓ + 1))))
-
-/-- Open math-only frontier (`Q6-SYMMETRY`): every exact MUB(6) triple admits
-`HasOrderThreeClockSymmetry`. -/
-def OrderThreeTripleSymmetry : Prop :=
-  ∀ B : Fin 3 → CMatrix, MatrixMUBFamily B → HasOrderThreeClockSymmetry B
-
-/-- Sun (arXiv:2610.12180v1) eq. (6.1) basis `K_ξ`, indexed by row `(j, a) : Fin 3 × Fin 2`
-and column `(b, ℓ) : Fin 2 × Fin 3`. -/
-def sunK (ξ : Fin 3 → ℂ) : CMatrix :=
-  fun r c =>
-    let ja := (finProdFinEquiv (m := 3) (n := 2)).symm r
-    let bℓ := (finProdFinEquiv (m := 2) (n := 3)).symm c
-    ((Real.sqrt 6 : ℝ) : ℂ)⁻¹ *
-      omega ^ (ja.1.val * bℓ.2.val) *
-      ((-1 : ℂ) ^ (ja.2.val * bℓ.1.val)) *
-      (star (ξ ja.1)) ^ bℓ.1.val
-
-/-- Sun (arXiv:2610.12180v1) Theorem 8.2 single-vector obstruction on `(I, K_ξ, V)`
-with the original rays of `V` permuted by `clockDiagT` in two 3-cycles. -/
-def SunTheorem82Terms : Prop :=
-  ∀ (ξ : Fin 3 → ℂ) (V : CMatrix) (σV : Fin 2 × Fin 3 ≃ Coord),
-    (∀ j : Fin 3, Complex.normSq (ξ j) = 1) →
-    MatrixMUBFamily ![1, sunK ξ, V] →
-    (∀ b : Fin 2, ∀ ℓ : Fin 3, ∃ θ : ℂ, Complex.normSq θ = 1 ∧
-      clockDiagT.mulVec (fun r => V r (σV (b, ℓ))) =
-        θ • (fun r => V r (σV (b, ℓ + 1)))) →
-    ¬ ∃ v : Coord → ℂ,
-      (∑ r : Coord, Complex.normSq (v r) = 1) ∧
-      (∀ r : Coord, Complex.normSq (v r) = (1 : ℝ) / 6) ∧
-      (∀ c : Coord, Complex.normSq (∑ r : Coord, star (sunK ξ r c) * v r) = (1 : ℝ) / 6) ∧
-      (∀ c : Coord, Complex.normSq (∑ r : Coord, star (V r c) * v r) = (1 : ℝ) / 6)
-
--- ============================================================================
--- Section 1: Three-Point Fourier Identities, Theorem 6.1, Lemma 7.1 & Cor 7.4
--- ============================================================================
 
 private def e32 : Fin 3 × Fin 2 ≃ Coord := finProdFinEquiv
 private def e23 : Fin 2 × Fin 3 ≃ Coord := finProdFinEquiv
@@ -714,7 +657,7 @@ private lemma skewJ_seedVec_clock_mulVec (ξ p : Fin 3 → ℂ) (α : Fin 3 → 
   simp_rw [hrow, ← Finset.mul_sum]
 
 -- ============================================================================
--- Section 2: Theorem 7.3 (Three Amplitude Profiles) and Corollary 7.4
+-- Section 2: Theorem 7.3 and the one-completion extra-ray statement
 -- ============================================================================
 
 private lemma heron_factor_nonneg {a₀ a₁ a₂ : ℝ} (ha₀ : 0 ≤ a₀) (ha₁ : 0 ≤ a₁) (ha₂ : 0 ≤ a₂)
