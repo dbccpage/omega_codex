@@ -93,7 +93,7 @@ def test_mandatory_six_negative_and_null_controls_retained() -> None:
     assert "direct_with_public_checks" in wf53
 
     # 3. GUEST_SHOWCASE_V1RC zero holdout delta & absent showcase deploy workflow / PfpKernel.lean
-    showcase = (PFP_ROOT / "docs" / "GUEST_SHOWCASE_V1RC.md").read_text(encoding="utf-8")
+    showcase = (ANOMALON_DIR / "omega_engine_moscow" / "docs" / "guest_showcase_v1rc.md").read_text(encoding="utf-8")
     assert "zero holdout delta" in showcase
     assert not (REPO_ROOT / ".github" / "workflows" / "deploy_showcase_v1rc.yml").exists()
     assert not (PFP_ROOT / "lean4" / "PfpKernel.lean").exists()
@@ -103,7 +103,7 @@ def test_mandatory_six_negative_and_null_controls_retained() -> None:
     assert "-0.001` in-prompt" in p2 and "+0.268`" in p2
 
     # 5. 14.30x / non-semantic empty output refused under W-02 + StimulusProjectionV1
-    pfp_contracts = _load_module("w2_pfp_contracts", ANOMALON_DIR / "pfp" / "contracts.py")
+    pfp_contracts = _load_module("w2_pfp_contracts", ANOMALON_DIR / "omega_engine_moscow" / "pfp_symbol_game" / "pfp" / "contracts.py")
     proj = pfp_contracts.StimulusProjectionV1(
         task_id="pilot_008",
         attempt_id="a1",
@@ -126,22 +126,22 @@ def test_mandatory_six_negative_and_null_controls_retained() -> None:
 
 
 def test_cross_pillar_c1_contract_gluing() -> None:
-    cog = _load_module("w2_cog_ops_contracts", ANOMALON_DIR / "cog_ops" / "contracts.py")
-    wol = _load_module("w2_woland_contracts", ANOMALON_DIR / "woland" / "contracts.py")
-    op = _load_module("w2_operads_contracts", ANOMALON_DIR / "operads" / "contracts.py")
-    eis = _load_module("w2_eis_contracts", ANOMALON_DIR / "eis" / "contracts.py")
-    os_mod = _load_module("w2_os_contracts", ANOMALON_DIR / "operating_system" / "contracts.py")
+    cog = _load_module("w2_cog_ops_contracts", ANOMALON_DIR / "omega_engine_moscow" / "cogops" / "contracts.py")
+    wol = _load_module("w2_woland_contracts", ANOMALON_DIR / "omega_engine_moscow" / "woland_v0001" / "contracts.py")
+    op = _load_module("w2_operads_contracts", ANOMALON_DIR / "omega_engine_moscow" / "operads" / "contracts.py")
+    eis = _load_module("w2_eis_contracts", ANOMALON_DIR / "omega_engine_moscow" / "eis" / "contracts.py")
+    os_mod = _load_module("w2_os_contracts", ANOMALON_DIR / "omega_engine_os" / "contracts.py")
 
     # cog_ops -> woland bout payload gluing
     env = cog.CogOpsProbeEnvelopeV1(
-        subject_path="experiments/anomalon/woland/DESIGN.md",
+        subject_path="experiments/anomalon/omega_engine_moscow/woland_v0001/design.md",
         subject_kind="design_doc",
         bout_id="bout-w2-01",
         findings=[
             cog.CogOpsFindingV1(
                 probe_id="probe_1",
                 code="DIAGNOSTIC_NOTE",
-                path="experiments/anomalon/woland/DESIGN.md",
+                path="experiments/anomalon/omega_engine_moscow/woland_v0001/design.md",
                 line=1,
             )
         ],
