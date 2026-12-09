@@ -4,6 +4,7 @@ import TheAleph.aleph
 import TheLibraryOfBabel.DistinctionKernel
 import TheLibraryOfBabel.RsabreakTower
 import TheLibraryOfBabel.CosmosAssemblyGate
+import TheLibraryOfBabel.GenesisDiscoveries
 import PricedObservation
 
 /-!
@@ -85,6 +86,15 @@ Deduplication and PR #1147 integration:
   `fourState` separation `4 < 7`, `fano` fixed optimum `3`, and `submittedInfeasible`
   `BadPair` blocking fixed suites, adaptive strategies, and total decoders via
   `TheAleph.collision_blocks_decoder`).
+* **`TheLibraryOfBabel.GenesisDiscoveries` & `GenesisDiscoveriesBridge` (Stages `01`–`08` & Reading Path Ch. `00`–`06`):**
+  exhaustively audited 16-relation Boolean census, scope coverage collision,
+  `owe05_woland_run` nine-bit uplift refusal and WIR scaled dual witness,
+  `R2L` fresh-target exhaustion / `TFQ-0385` `ruleAll` erasure / `RT-09` re-collapse,
+  glyph-growth comparison classes and `RT-01`, `TFQ-0519` keep-ID collision and
+  `NON_DESCENT`, `BypassContact` 5-term independence and `PartnerOrbitCoverage`,
+  Woland 16-history census and execution gates, seed `2312` 16-leaf `b3` criterion
+  and enclosure control, `DER-9304` concrete carrier, and Reading Path Ch. `03`–`06`
+  gluing, anchor, 3-team, sign-holonomy, and WDP stop-boundary controls.
 * **§11A `PoolLedgerBounds`:** extends `TheAleph.poolLive_ledger_le_pool` to
   memory-agent `drill` (`drill_ofPool_ledger_le_pool`) using zero
   `Classical.choice`.
@@ -8737,6 +8747,129 @@ theorem assembly_ddc_f2_and_owe05_barrier_summary :
 
 end CosmosAssemblyGateBridge
 
+section GenesisDiscoveriesBridge
+
+/-- Five canonical experimental collisions from `GenesisDiscoveries` block every
+total report-to-answer decoder directly via `TheAleph.collision_blocks_decoder`. -/
+theorem genesis_discoveries_collisions_block_decoders :
+    (AnomalonCosmos.TheAleph.Collision
+        GenesisDiscoveries.indexedObservation GenesisDiscoveries.falseFiberCount
+        GenesisDiscoveries.recordA GenesisDiscoveries.recordB ∧
+      ¬ ∃ dec : (Bool × Bool) → Nat,
+        ∀ r, dec (GenesisDiscoveries.indexedObservation r) = GenesisDiscoveries.falseFiberCount r) ∧
+    (AnomalonCosmos.TheAleph.Collision
+        GenesisDiscoveries.toStanceSummary
+        (fun c => (GenesisDiscoveries.withdrawLivId 0 c).bothStand)
+        GenesisDiscoveries.cardLiv0Tom1 GenesisDiscoveries.cardTom0Liv1 ∧
+      ¬ ∃ dec : GenesisDiscoveries.StanceSummary → Bool,
+        ∀ c, dec (GenesisDiscoveries.toStanceSummary c) =
+          (GenesisDiscoveries.withdrawLivId 0 c).bothStand) ∧
+    (AnomalonCosmos.TheAleph.Collision
+        GenesisDiscoveries.wolandVerdict GenesisDiscoveries.writesAppliedRecord
+        .current .wrongReference ∧
+      ¬ ∃ dec : GenesisDiscoveries.ReplayVerdict → Bool,
+        ∀ h, dec (GenesisDiscoveries.wolandVerdict h) =
+          GenesisDiscoveries.writesAppliedRecord h) ∧
+    (AnomalonCosmos.TheAleph.Collision
+        GenesisDiscoveries.b2312Verdict GenesisDiscoveries.b2312ClassifiedCount
+        (false, false, true, false) (false, false, true, true) ∧
+      ¬ ∃ dec : Bool → Nat,
+        ∀ a, dec (GenesisDiscoveries.b2312Verdict a) =
+          GenesisDiscoveries.b2312ClassifiedCount a) ∧
+    (AnomalonCosmos.TheAleph.Collision
+        GenesisDiscoveries.unanchoredDiff GenesisDiscoveries.valueAtZero
+        (0, 0, 0) (1, 1, 1) ∧
+      ¬ ∃ dec : GenesisDiscoveries.C0Tri → Int,
+        ∀ c, dec (GenesisDiscoveries.unanchoredDiff c) =
+          GenesisDiscoveries.valueAtZero c) := by
+  exact
+    ⟨⟨GenesisDiscoveries.indexed_report_collides_on_false_fiber_count.1,
+      AnomalonCosmos.TheAleph.collision_blocks_decoder
+        GenesisDiscoveries.indexed_report_collides_on_false_fiber_count.1⟩,
+     ⟨GenesisDiscoveries.stance_bits_lose_citation_collision.1,
+      AnomalonCosmos.TheAleph.collision_blocks_decoder
+        GenesisDiscoveries.stance_bits_lose_citation_collision.1⟩,
+     ⟨GenesisDiscoveries.woland_verified_collides_with_write.1,
+      AnomalonCosmos.TheAleph.collision_blocks_decoder
+        GenesisDiscoveries.woland_verified_collides_with_write.1⟩,
+     ⟨GenesisDiscoveries.b2312_multiplicity_collision_0010_0011.1,
+      AnomalonCosmos.TheAleph.collision_blocks_decoder
+        GenesisDiscoveries.b2312_multiplicity_collision_0010_0011.1⟩,
+     ⟨GenesisDiscoveries.unanchored_c1_collides_on_value_at_zero.1,
+      AnomalonCosmos.TheAleph.collision_blocks_decoder
+        GenesisDiscoveries.unanchored_c1_collides_on_value_at_zero.1⟩⟩
+
+/-- Open experimental obligations (`OWE-05`, `DER-9304`, and `WDP` Ch. 06 external
+supplies) remain open alongside `CosmosAssemblyGate` and `AlephZero.cosmos_authority_none`. -/
+theorem genesis_discoveries_open_obligations_preserve_authority_none :
+    GenesisDiscoveries.evalNineBitUplift GenesisDiscoveries.owe05CandidateUplift =
+        .refusedUnlicensedLift ∧
+      (CosmosAssemblyGate.operationalGate true).owe05 = .openObligation ∧
+      (∀ o : GenesisDiscoveries.Der9304Obligation,
+        GenesisDiscoveries.der9304ObligationStatus o = .openObligation) ∧
+      (∀ o : GenesisDiscoveries.WdpExternalSupplyObligation,
+        GenesisDiscoveries.wdpExternalSupplyStatus o = .openObligation) ∧
+      AlephZero.checkCosmosDerivation AlephZero.unifiedCosmosTrace = true ∧
+      (∀ st ∈ AlephZero.unifiedCosmosTrace, st.authority = .none) :=
+  ⟨GenesisDiscoveries.owe05_nine_bit_gate_refuses_lift.2.2.1,
+   CosmosAssemblyGate.operationalGate_never_closes_owe05 true,
+   GenesisDiscoveries.der9304_open_obligations_stay_open,
+   GenesisDiscoveries.wdp_stop_boundary_stays_open,
+   AlephZero.unifiedCosmosTrace_checked,
+   AlephZero.cosmos_authority_none AlephZero.unifiedCosmosTrace AlephZero.unifiedCosmosTrace_checked⟩
+
+/-- Unified bridge summary for `TheLibraryOfBabel.GenesisDiscoveries`. -/
+theorem genesis_discoveries_bridge_summary :
+    (GenesisDiscoveries.allBoolRels16.length = 16 ∧
+      GenesisDiscoveries.allBoolRels16.filter
+        (fun r => r.isIrrefl && r.offDiagInhabited) =
+          [GenesisDiscoveries.relD2Rev, GenesisDiscoveries.relD2, GenesisDiscoveries.relS2Bool]) ∧
+    (GenesisDiscoveries.owe05CandidateUplift.passCount = 4 ∧
+      GenesisDiscoveries.owe05CandidateUplift.failCount = 5 ∧
+      GenesisDiscoveries.evalNineBitUplift GenesisDiscoveries.owe05CandidateUplift =
+        .refusedUnlicensedLift) ∧
+    (GenesisDiscoveries.freshCollapsedPairs GenesisDiscoveries.r2lInitial = [] ∧
+      GenesisDiscoveries.r2lInitial.collapsed 0 1 = true) ∧
+    (GenesisDiscoveries.rt01Cost [1, 1, 1] = 0 ∧ [1, 1, 1].length = 3) ∧
+    (∀ mask : GenesisDiscoveries.Bit4,
+      GenesisDiscoveries.maskFiberConstant mask = mask.2.2.1) ∧
+    (GenesisDiscoveries.allWolandHistories.length = 16 ∧
+      (GenesisDiscoveries.allWolandHistories.filter
+        (fun h => GenesisDiscoveries.wolandVerdict h == .verified)).length = 13 ∧
+      (GenesisDiscoveries.allWolandHistories.filter
+        GenesisDiscoveries.writesAppliedRecord).length = 4) ∧
+    ((GenesisDiscoveries.gluingDistinctFilling .square,
+      GenesisDiscoveries.gluingTwoColorable .square,
+      GenesisDiscoveries.gluingFreePartner .square) = (true, true, false)) ∧
+    (GenesisDiscoveries.centeredVel4 GenesisDiscoveries.freeH2 1 0 = (0, 0) ∧
+      GenesisDiscoveries.centeredVel4 GenesisDiscoveries.springH2 1 0 = (0, -4)) ∧
+    (¬ ∃ dec : (Bool × Bool) → Nat,
+      ∀ r, dec (GenesisDiscoveries.indexedObservation r) =
+        GenesisDiscoveries.falseFiberCount r) ∧
+    (¬ ∃ dec : GenesisDiscoveries.StanceSummary → Bool,
+      ∀ c, dec (GenesisDiscoveries.toStanceSummary c) =
+        (GenesisDiscoveries.withdrawLivId 0 c).bothStand) ∧
+    (¬ ∃ dec : GenesisDiscoveries.ReplayVerdict → Bool,
+      ∀ h, dec (GenesisDiscoveries.wolandVerdict h) =
+        GenesisDiscoveries.writesAppliedRecord h) ∧
+    (¬ ∃ dec : Bool → Nat,
+      ∀ a, dec (GenesisDiscoveries.b2312Verdict a) =
+        GenesisDiscoveries.b2312ClassifiedCount a) ∧
+    (¬ ∃ dec : GenesisDiscoveries.C0Tri → Int,
+      ∀ c, dec (GenesisDiscoveries.unanchoredDiff c) =
+        GenesisDiscoveries.valueAtZero c) ∧
+    (∀ o : GenesisDiscoveries.Der9304Obligation,
+      GenesisDiscoveries.der9304ObligationStatus o = .openObligation) ∧
+    (∀ o : GenesisDiscoveries.WdpExternalSupplyObligation,
+      GenesisDiscoveries.wdpExternalSupplyStatus o = .openObligation) := by
+  have hm := GenesisDiscoveries.genesis_discoveries_master_summary
+  have hc := genesis_discoveries_collisions_block_decoders
+  exact ⟨hm.1, hm.2.1, hm.2.2.1, hm.2.2.2.1, hm.2.2.2.2.1, hm.2.2.2.2.2.1,
+    hm.2.2.2.2.2.2.1, hm.2.2.2.2.2.2.2.1, hc.1.2, hc.2.1.2, hc.2.2.1.2,
+    hc.2.2.2.1.2, hc.2.2.2.2.2, hm.2.2.2.2.2.2.2.2.1, hm.2.2.2.2.2.2.2.2.2⟩
+
+end GenesisDiscoveriesBridge
+
 namespace AlephZero
 
 open AnomalonCosmos.TheAleph
@@ -8746,7 +8879,9 @@ open AnomalonCosmos.TheAleph.Aleph
 PR #1147 `CosmosLadder` + `oneOcc` initiality bridge, `TheAleph` §18 second-order empty-pool climb,
 §17 `N`-step radial quadrature & rendezvous dilation, refusal-first specialization, unified run
 receipts, `DistinctionKernel` (GLM Part II + Merge Theorem + repaired Stage 1 receipt),
-`RsabreakTower` + `RsabreakSnBridge`, `CosmosAssemblyGate`, and `PricedObservation` + `PricedObservationBridge`. -/
+`RsabreakTower` + `RsabreakSnBridge`, `CosmosAssemblyGate`, `PricedObservation` +
+`PricedObservationBridge`, and `GenesisDiscoveries` + `GenesisDiscoveriesBridge` (Stages `01`–`08`
+and Reading Path Ch. `00`–`06`). -/
 theorem unified_cosmos_full_bundle
     {H A : Type} [DecidableEq H] [DecidableEq A]
     (need : H → A) (pool : List (H → Bool))
@@ -8882,8 +9017,50 @@ theorem unified_cosmos_full_bundle
           OmegaCodex.PricedObservation.ReportFirstCorrect OmegaCodex.PricedObservation.Witness.submittedInfeasible σ) ∧
         (¬ ∃ d : Nat → Nat, ∀ z : Fin 8,
           d (OmegaCodex.PricedObservation.Witness.submittedInfeasible.report z) =
-            OmegaCodex.PricedObservation.Witness.submittedInfeasible.question z))) := by
-  refine ⟨unified_cosmos_six_stratum_bundle need pool cover es S hRep hRet hDist hRen, ?_, ?_, ?_, ?_, ?_, ?_, ?_⟩
+            OmegaCodex.PricedObservation.Witness.submittedInfeasible.question z))) ∧
+    ((GenesisDiscoveries.allBoolRels16.length = 16 ∧
+        GenesisDiscoveries.allBoolRels16.filter
+          (fun r => r.isIrrefl && r.offDiagInhabited) =
+            [GenesisDiscoveries.relD2Rev, GenesisDiscoveries.relD2, GenesisDiscoveries.relS2Bool]) ∧
+      (GenesisDiscoveries.owe05CandidateUplift.passCount = 4 ∧
+        GenesisDiscoveries.owe05CandidateUplift.failCount = 5 ∧
+        GenesisDiscoveries.evalNineBitUplift GenesisDiscoveries.owe05CandidateUplift =
+          .refusedUnlicensedLift) ∧
+      (GenesisDiscoveries.freshCollapsedPairs GenesisDiscoveries.r2lInitial = [] ∧
+        GenesisDiscoveries.r2lInitial.collapsed 0 1 = true) ∧
+      (GenesisDiscoveries.rt01Cost [1, 1, 1] = 0 ∧ [1, 1, 1].length = 3) ∧
+      (∀ mask : GenesisDiscoveries.Bit4,
+        GenesisDiscoveries.maskFiberConstant mask = mask.2.2.1) ∧
+      (GenesisDiscoveries.allWolandHistories.length = 16 ∧
+        (GenesisDiscoveries.allWolandHistories.filter
+          (fun h => GenesisDiscoveries.wolandVerdict h == .verified)).length = 13 ∧
+        (GenesisDiscoveries.allWolandHistories.filter
+          GenesisDiscoveries.writesAppliedRecord).length = 4) ∧
+      ((GenesisDiscoveries.gluingDistinctFilling .square,
+        GenesisDiscoveries.gluingTwoColorable .square,
+        GenesisDiscoveries.gluingFreePartner .square) = (true, true, false)) ∧
+      (GenesisDiscoveries.centeredVel4 GenesisDiscoveries.freeH2 1 0 = (0, 0) ∧
+        GenesisDiscoveries.centeredVel4 GenesisDiscoveries.springH2 1 0 = (0, -4)) ∧
+      (¬ ∃ dec : (Bool × Bool) → Nat,
+        ∀ r, dec (GenesisDiscoveries.indexedObservation r) =
+          GenesisDiscoveries.falseFiberCount r) ∧
+      (¬ ∃ dec : GenesisDiscoveries.StanceSummary → Bool,
+        ∀ c, dec (GenesisDiscoveries.toStanceSummary c) =
+          (GenesisDiscoveries.withdrawLivId 0 c).bothStand) ∧
+      (¬ ∃ dec : GenesisDiscoveries.ReplayVerdict → Bool,
+        ∀ h, dec (GenesisDiscoveries.wolandVerdict h) =
+          GenesisDiscoveries.writesAppliedRecord h) ∧
+      (¬ ∃ dec : Bool → Nat,
+        ∀ a, dec (GenesisDiscoveries.b2312Verdict a) =
+          GenesisDiscoveries.b2312ClassifiedCount a) ∧
+      (¬ ∃ dec : GenesisDiscoveries.C0Tri → Int,
+        ∀ c, dec (GenesisDiscoveries.unanchoredDiff c) =
+          GenesisDiscoveries.valueAtZero c) ∧
+      (∀ o : GenesisDiscoveries.Der9304Obligation,
+        GenesisDiscoveries.der9304ObligationStatus o = .openObligation) ∧
+      (∀ o : GenesisDiscoveries.WdpExternalSupplyObligation,
+        GenesisDiscoveries.wdpExternalSupplyStatus o = .openObligation)) := by
+  refine ⟨unified_cosmos_six_stratum_bundle need pool cover es S hRep hRet hDist hRen, ?_, ?_, ?_, ?_, ?_, ?_, ?_, Aleph001.genesis_discoveries_bridge_summary⟩
   · exact ⟨CosmosLadder.dif_irrefl, cosmos_carrier_underspecified_is_collision,
       CosmosLadder.escalation_closed, CosmosLadder.weakest_injured, CosmosLadder.strong_uninjured⟩
   · exact ⟨receipt_climb_from_empty_pool, ofPool_never_refuses need pool cover⟩
@@ -9803,4 +9980,7 @@ end AnomalonCosmos.TheLibraryOfBabel.Aleph001
 #print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.unified_cosmos_six_stratum_bundle
 #print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.assembly_layer8_agrees_with_alephZero_authority_none
 #print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.assembly_ddc_f2_and_owe05_barrier_summary
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.genesis_discoveries_collisions_block_decoders
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.genesis_discoveries_open_obligations_preserve_authority_none
+#print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.genesis_discoveries_bridge_summary
 #print axioms AnomalonCosmos.TheLibraryOfBabel.Aleph001.AlephZero.unified_cosmos_full_bundle

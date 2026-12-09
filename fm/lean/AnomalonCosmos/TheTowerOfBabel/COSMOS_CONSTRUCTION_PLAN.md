@@ -1,7 +1,7 @@
 # Anomalon Cosmos Construction Plan, Star Map & Retired Intake Provenance
 
 **AuthorityEffect:** None. **GenesisEffect:** None.  
-**Lean Hub:** [CosmosAssemblyGate.lean](../TheLibraryOfBabel/CosmosAssemblyGate.lean) · [aleph_001.lean](../TheLibraryOfBabel/aleph_001.lean) · [DistinctionKernel.lean](../TheLibraryOfBabel/DistinctionKernel.lean) · [RsabreakTower.lean](../TheLibraryOfBabel/RsabreakTower.lean)  
+**Lean Hub:** [CosmosAssemblyGate.lean](../TheLibraryOfBabel/CosmosAssemblyGate.lean) · [GenesisDiscoveries.lean](../TheLibraryOfBabel/GenesisDiscoveries.lean) · [aleph_001.lean](../TheLibraryOfBabel/aleph_001.lean) · [DistinctionKernel.lean](../TheLibraryOfBabel/DistinctionKernel.lean) · [RsabreakTower.lean](../TheLibraryOfBabel/RsabreakTower.lean)  
 **Tower Inventory:** [fm_lean_cosmos_inventory.yaml](fm_lean_cosmos_inventory.yaml)  
 **Rust Assembly Driver:** [COSMOS_ASSEMBLY.md](../../../../atlas/papers/000_anomalon_cosmos/COSMOS_ASSEMBLY.md) · [cosmos_assembly.rs](../../../../code/rust/wdp/bin/cosmos_assembly.rs)
 
@@ -12,6 +12,7 @@ This document consolidates the architecture, Star Map ontology, terminology cros
 ## §1. Integrated Star Map Ontology & Core Assembly Route
 
 ### Scales, Link Kinds & Four-Label Discipline
+
 The Star Map (`41` nodes, `42` links at the `8719c7fdef` snapshot) classifies cosmos artifacts without conflating citation with derivation (`citation_is_derivation: false` on every link):
 
 - **Six Scales (`CosmosAssemblyGate.StarScale`):** `galactic` (cosmos paper tree, derivation DAG, `fm/lean/AnomalonCosmos` spine, `engine_wdp` crate, `experiments/anomalon` companion swarm, intake workers), `constellation` (`ANA-000-PREGEN`..`ANA-006-COGOPS`, 7 codex rungs, taxonomy summary), `system` (running pair `(x, y)`, `DdcOp` alphabet, `F2` agent contract, `Layer8Fda`, MUB runner, twin primitive crates, `cosmos_assembly` joins), `stellar` (`OWE-05`, `TFQ-0520`, `MSS-2 = S(2)` refutation, `DER-52`, `GEN-WDP-O01..O05`, ledger scope), `molecular` (`UniqueFibers` supplied terms, `d1 ∘ d0 = 0`, active `E/R/I/M/T`), and `quark` (mark bytes `[0x3C, 0x3E]`, non-`F2` refusal, baseline pin discrepancy `0f84e121`, count split `4,802` DAG nodes vs. `3,401` spine assignments).
@@ -19,6 +20,7 @@ The Star Map (`41` nodes, `42` links at the `8719c7fdef` snapshot) classifies co
 - **Four Assembly Link Labels (`CosmosAssemblyGate.AssemblyLinkLabel`):** `mathematical derivation`, `implementation`, `source reference`, and `open bridge` (enforced via `CosmosAssemblyGate.wellFormedLink` and `cosmosAssemblyStarLinks_wellFormed`). Calling multiple owners from one Rust binary is an `implementation` join, never a mathematical derivation between their domains.
 
 ### Four-Layer Separation & `OWE-05` One-Way Barrier
+
 All Cosmos modules keep four layers pairwise distinct (`CosmosAssemblyGate.cosmosLayer_pairwise_distinct`):
 
 1. **Formal distinction** (`ANA-000`..`ANA-003`, `TheLibraryOfBabel`)
@@ -27,6 +29,7 @@ All Cosmos modules keep four layers pairwise distinct (`CosmosAssemblyGate.cosmo
 4. **Performed witnessing** (source-bound replay with explicit `Terms`; guarded by `operationalGate_never_closes_owe05` so operational success never discharges `OWE-05`)
 
 ### End-to-End Assembly Route (`engine_wdp --bin cosmos_assembly` ↔ Lean Hub)
+
 The shortest live route carries the shared-report / split-answer running pair `(x, y)` from `[0x3C, 0x3E]` through `S(n)` (kept strictly distinct from `MSS-N`), anchored `C^0 -> C^1` cochains, 3-window sheaf gluing, `Layer8Fda`, and deterministic `cosmos_assembly` execution (`stdout` SHA-256 `E4F7DA489A3B2F50CB04703A05B209EB7568EDAD41BB6A2B9A63747C217CBFAC`), paired with Core Lean `v4.33.0` (`Init`-only) verification in [aleph_001.lean](../TheLibraryOfBabel/aleph_001.lean) and [CosmosAssemblyGate.lean](../TheLibraryOfBabel/CosmosAssemblyGate.lean):
 
 - `Foundation`: `edges_x = [0, 0, 0]` (`anchor_x = 0`, `Ok(true)`), `edges_y = [0, 0, 0]` (`anchor_y = 1`, `Ok(false)`).
@@ -72,17 +75,20 @@ The shortest live route carries the shared-report / split-answer running pair `(
 ## §4. Unified Construction & Deduplication Queue
 
 ### Completed Foundations (Ready for Downstream Consumers)
+
 - `diag(1, -1)` vs. Witt guard (`reconstruction_certificate_guard`), `CLAIM_LEDGER.md` §§4–5 extension + `4,802`/`3,401`/`4,790` reconciliation, `code/rust/lggr/repo.rs` fix, and `SwarmClaimLedgerContract` / `SelfUpdateAdoptionGate` Lean builds.
 - `TheLibraryOfBabel` Core Lean `v4.33.0` Spine: [DistinctionKernel.lean](../TheLibraryOfBabel/DistinctionKernel.lean), [RsabreakTower.lean](../TheLibraryOfBabel/RsabreakTower.lean), [CosmosAssemblyGate.lean](../TheLibraryOfBabel/CosmosAssemblyGate.lean), and deduplicated hub [aleph_001.lean](../TheLibraryOfBabel/aleph_001.lean) (Deduplication **Wave 1** completed over `TheAleph.aleph`).
 - First working deterministic assembly driver `engine_wdp --bin cosmos_assembly` (`AuthorityEffect: None`, stopping cleanly at `Decision::Collision`, `Layer8Fda`, and `OWE-05=OPEN`).
 
 ### Active Stop Conditions (Never Bypass)
+
 - Stop on `OWE-05` (`external license` for `(X, report, UniqueFibers)` from raw `<>` remains `OPEN`).
 - Stop on `Layer8Fda` / `PrimeDescentCoordinator` with `AuthorityEffect = None`, `token = None`, and `EXTERNAL_GRANT_VERIFIER_UNAVAILABLE` until a verified external grant verifier exists; never close `GEN-WDP-O01..O05` via flags.
 - Preserve `Terms`, `holds_on`, `supplies_terms`, and the unrenamed `"before admission and demand"` reference; never conflate `S(n)` with `MSS-N`.
 - Preserve `fm/lean/SourceTaxonomy.tsv`, `fm/lean/Math/MUB/source_map.tsv`, `dag/lean4_fm_placement.tsv`, `dag/derivation_layout.tsv`, and `fm/lean/_licenses/source_notices.tsv` custody rows during any cleanup wave.
 
 ### Active Next Construction & Cleanup Queue
+
 1. **Lean Cosmos Deduplication Wave 2 (Unpinned/Unregistered `AnomalonCosmos`):** Replace or retire unregistered clones listed in [fm_lean_cosmos_inventory.yaml](fm_lean_cosmos_inventory.yaml) (`Beginning` vs. `WitnessedDifference/Beginning`, `RungRegimes`/`WdpBatch9`, `RungSuccession`/`WdpBatch11`, `WdpBatch10`/`ComplexDimensionAndRungSymmetry`, `U1` vs. `U1/19L57G1` duplicates, `38` forwarding stubs) after verifying root/fm Lake targets and Rust callers.
 2. **Lean Archive Deduplication Wave 3 (Unpinned `Archive` -> Ledger-Coordinated Cleanup):** Remove unpinned `Archive/` duplicates first, then coordinate ledger updates before retiring any `SourceTaxonomy.tsv`/`source_map.tsv`-bound `preserve_historical` rows (`235+` overlapping pairs).
 3. **`ANA-005` Volume Prose & `selectors.rs` Repair Track:** Resolve the volume-count prose split (`I–VII` / `six` / `I–VIII`) and legacy `omega_epk` reference inside `ANA-005-LGGR`.
@@ -120,12 +126,24 @@ Per user request, `experiments/grok_cosmos_intake/` (`21` files in this worktree
 - **Useful mathematical core retained without copying:** The Core Lean `v4.33.0` (`Init`-only) module [PricedObservation.lean](../../Math/InformationTheory/PricedObservation.lean) (`1,610` lines, `SHA-256 5be31df843a1369d9d6b57c0c8615df596b68393743c4700d835c0d406d54d1d`, `DER-340` / `GEN-WDP-47`) was registered directly in [fm/lean/lakefile.toml](../../lakefile.toml#L102-L105) (`[[lean_lib]] name = "PricedObservation"`, `srcDir = "Math/InformationTheory"`) and bridged into [aleph_001.lean](../TheLibraryOfBabel/aleph_001.lean) (`section PricedObservationBridge` and `AlephZero.unified_cosmos_full_bundle`) via `unresolved_iff_aleph_collision`, `sufficient_suite_resolves_all_collisions`, `badPair_blocks_suite_strategy_and_decoder`, and `priced_observation_adaptive_vs_fixed_witness` (`fourState` `4 < 7`, `fano` `3`, `submittedInfeasible` `∞`).
 - **Redundant vendored folder deleted (`8` files in active worktree):** `code/rust/anomalon/omega_engine/evidence/` held a byte-identical clone (`priced_observation_lean/PricedObservation.lean`), path-superseded copies of `observation_cost_pilot.obl04_record.json` and `statement_digests.codex.json`, and standalone wrapper files (`Obl04Eval.lean`, `lakefile.toml`, `lake-manifest.json`, `lean-toolchain`, `priced_observation.lean_pin.json`) with zero live callers. Per user instruction, all `8` files were deleted after integration, while canonical [fm/lean/Math/InformationTheory/PricedObservation.lean](../../Math/InformationTheory/PricedObservation.lean) and [DER-340 evidence](../../../../dag/derivations/03_finite_obstruction/der_340/evidence/priced_observation.md) remain intact.
 
+### §5C. Experimental Genesis Discoveries Integration (Stages `01`–`08` & Reading Path Ch. `00`–`06`)
+
+- **Core Lean `v4.33.0` (`Init`-only) module added and registered:** [GenesisDiscoveries.lean](../TheLibraryOfBabel/GenesisDiscoveries.lean) (`TheLibraryOfBabel.GenesisDiscoveries` in [fm/lean/lakefile.toml](../../lakefile.toml#L682-L686)) mechanizes the new experimental discoveries from [01_08_genesis_results_condensed.md](../../../../experiments/0_u0_u1_genesis_results/01_08_genesis_results_condensed.md) and [reading_path/check_slices.py](../../../../experiments/0_u0_u1_genesis_results/reading_path/check_slices.py) without duplicating `PreGenesis`, `CosmosLadder`, `SN`, `DistinctionKernel`, or `CosmosAssemblyGate`:
+  - **Stage `01` & Ch. `00`:** exhaustive `16`-relation `Bool × Bool → Bool` census selecting the three irreflexive inhabited relations, singleton impossibility, scope-coverage `false`-fiber collision (`1 ≠ 2`), `owe05_woland_run` nine-bit uplift refusal (`4` pass, `5` fail, `[C, I, R, I, M]`), and exact `2×`-scaled WIR constant-decoder lower bound (`Phi1 = 1/1`) plus dual witness `y = (1, -1)`.
+  - **Stage `02` (`DER-08`, `DER-16419`, `TFQ-0385`, `RT-09`):** `R2L` fresh-target exhaustion vs. unseparated `(0, 1)`, `TFQ-0385` `ruleAll` erasure collision, and `RT-09` 3-element re-collapse (`classCount` constant `2 -> 2`).
+  - **Stage `03` & Ch. `01` (`DER-07`, `TFQ-0514`, `RT-01`):** single-glyph `Fin 3 → Fin 2` collision vs. `Fin 3` (`2` fresh glyph types), complete-word `0` fresh glyph separation vs. boundary-erasure collision, and `RT-01` zero-weight cost-`0` separation.
+  - **Stage `04` (`DER-11`, `TFQ-0519`):** keep-ID stance summary collision (`cardLiv0Tom1` vs. `cardTom0Liv1`) blocking withdrawal decoders and off-image `NON_DESCENT` extension underdetermination.
+  - **Stage `05` & Ch. `02` (`BypassContact` & `PartnerOrbitCoverage`):** five-term `BypassTermsAll` soundness (`bypass_quiet_sound`), `liveHist` vs. `servoHist` collision, single-term removal `LooksLive` controls (`unaccountedPathHist`, `replayHist`, `tappedHist`, `earlierStrokeHist`, `cueStrokeHist`), `idleHist`, `livePlusBypassMotorHist`, and `partnerStep` orbit containment.
+  - **Stages `06`–`08` (`decision_memory`, `07_mub-leaf` `b2312`, `DER-9304`):** `16`-history census (`13` `verified`, `4` write, `36` write-opposite pairs), execution gate & `missing_ack` controls; exact `b2312` `16`-leaf table (`23` `CLASSIFIED`, `maskFiberConstant mask = mask.2.2.1`, `(0000, 0010)` collision, `(0010, 0011)` multiplicity collision `4 ≠ 1`, `cellContained` control); and `DER-9304` concrete swap involution while keeping open obligations explicit.
+  - **Ch. `03`–`06` (`check_slices.py` Tests 2–6):** 3-axis gluing table (`edge`, `triangle`, `square`, `selfLink`), `C^0` anchor split (`[0, 0, 0]` vs. `[1, 1, 1]`), 3-team pairwise overlap resolved by `1` tag bit, `64`-case sign-frame loop holonomy, priced negative-triangle repairs (`(1, 2, 3) ↦ edge 1`, `(3, 2, 1) ↦ edge 3`), quadratic Hamiltonian velocity split `(0, 0)` vs. `(0, -4)` (`4×`), regular tetrahedron dihedral cosine `1/3` + Chebyshev multiples, and `WdpExternalSupplyObligation` stop boundary.
+- **Preserved experiment sources:** Because Lean `v4.33.0` compiled cleanly, [01_08_genesis_results_condensed.md](../../../../experiments/0_u0_u1_genesis_results/01_08_genesis_results_condensed.md) and `experiments/0_u0_u1_genesis_results/reading_path/` remain intact in place with zero files moved or deleted.
+- **Bridged into hub:** Imported in [aleph_001.lean](../TheLibraryOfBabel/aleph_001.lean) via `section GenesisDiscoveriesBridge` and folded into `AlephZero.unified_cosmos_full_bundle`.
+
 ---
 
 ## §6. Claim Hygiene Summary
 
-1. **What it supports:** Preserves the Star Map ontology, four-layer separation, `OWE-05` one-way operational barrier, DDC `F2` capability gate, Layer 8 / Prime authority conservation, `VOCAB-FOUR` non-identity countermodel, twin-crate boundary, kept contradictions, ordered construction/dedup queues, pre-deletion `8719c7fd` intake provenance, and canonical `PricedObservation` (`DER-340` / `GEN-WDP-47`) integration inside versioned Lean (`CosmosAssemblyGate.lean` + `PricedObservation` + `aleph_001.lean`) and planning docs (`COSMOS_CONSTRUCTION_PLAN.md`, `COSMOS_ASSEMBLY.md`, `fm_lean_cosmos_inventory.yaml`).
-2. **What it does not support:** Does not discharge `OWE-05`, authorize external grants (`Layer8Fda`, `GEN-WDP-O01..O05`), extend `agent_contract.rs` to `{C, Lambda, D}` or non-`F2` rings, execute the remaining `18,099` unread corpus rows, or delete the separate main-repo copies of `experiments/grok_cosmos_intake` and `code/rust/anomalon/omega_engine/evidence` outside this worktree.
-3. **Narrowest defensible claim:** Provides an `AuthorityEffect: None` Lean gate and `PricedObservation` bridge alongside a consolidated planning/provenance index covering the retired `experiments/grok_cosmos_intake/` snapshot and redundant `code/rust/anomalon/omega_engine/evidence/` vendored copy.
-4. **Next test needed:** Run `verify_step5.py` across all four `TheLibraryOfBabel` modules with `-DwarningAsError=true`, verify zero broken relative Markdown links in `COSMOS_CONSTRUCTION_PLAN.md` and `COSMOS_ASSEMBLY.md`, and re-validate `fm_lean_cosmos_inventory.yaml` with `yaml.CSafeLoader`.
-
+1. **What it supports:** Preserves the Star Map ontology, four-layer separation, `OWE-05` one-way operational barrier, DDC `F2` capability gate, Layer 8 / Prime authority conservation, `VOCAB-FOUR` non-identity countermodel, twin-crate boundary, kept contradictions, ordered construction/dedup queues, pre-deletion `8719c7fd` intake provenance, canonical `PricedObservation` (`DER-340` / `GEN-WDP-47`) integration, and experimental Genesis Stages `01`–`08` / Reading Path Ch. `00`–`06` finite controls inside versioned Lean (`CosmosAssemblyGate.lean` + `GenesisDiscoveries.lean` + `PricedObservation` + `aleph_001.lean`) and planning docs (`COSMOS_CONSTRUCTION_PLAN.md`, `COSMOS_ASSEMBLY.md`, `fm_lean_cosmos_inventory.yaml`).
+2. **What it does not support:** Does not discharge `OWE-05`, authorize external grants (`Layer8Fda`, `GEN-WDP-O01..O05`), close open `DER-9304` or `ANA-005+` obligations, extend `agent_contract.rs` to `{C, Lambda, D}` or non-`F2` rings, execute the remaining `18,099` unread corpus rows, or delete the separate main-repo copies of `experiments/grok_cosmos_intake` and `code/rust/anomalon/omega_engine/evidence` outside this worktree.
+3. **Narrowest defensible claim:** Provides an `AuthorityEffect: None` Lean gate, `PricedObservation` bridge, and `GenesisDiscoveries` module alongside a consolidated planning/provenance index covering the retired `experiments/grok_cosmos_intake/` snapshot, redundant `code/rust/anomalon/omega_engine/evidence/` vendored copy, and preserved `experiments/0_u0_u1_genesis_results/` documentation.
+4. **Next test needed:** Run `verify_step5.py --allow-dirty` across all five `TheLibraryOfBabel` modules with `-DwarningAsError=true`, run `check_slices.py -v`, verify zero broken relative Markdown links in `COSMOS_CONSTRUCTION_PLAN.md` and `COSMOS_ASSEMBLY.md`, and re-validate `fm_lean_cosmos_inventory.yaml` with `yaml.CSafeLoader`.
