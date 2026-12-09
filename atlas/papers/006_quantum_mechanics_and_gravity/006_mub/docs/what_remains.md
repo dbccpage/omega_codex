@@ -66,3 +66,21 @@ $$
 $$
 
 These are polynomial constraints with rational coefficients. A checkable certificate that this system has no real solution establishes $D(B)>\delta$ everywhere, including the threshold boundary. Testing $1/40{,}000$ first gives a concrete question. A certified feasible tuple rules out that value and can guide the choice of a smaller rational. A numerical search that finds no tuple leaves feasibility open.
+
+## Inventory on the derivation graph
+
+The checked graph is the exhaustive list of remaining \(\mathbb C^6\) obligations. Open nodes are exactly the unsolved mathematical obligations below. A status that still takes an imported term stays on that term.
+
+**Open.** `ROUTE-QUANTITATIVE-LANDING` (quantitative landing among the six transitions). `ROUTE-POLYNOMIAL-GAP` (direct polynomial infeasibility; the concrete test is \(\delta=1/40{,}000\)). `NEXT-CT-2` (replay the CWT seed records and Fourier-shell leaves). `NEXT-CT-3` (CWT 4-phase reconstruction, non-Tao quotient connectedness, and chart coverage). `NEXT-W-1` (indexed physical gap on the reflected tile, then on the Fourier family). `NEXT-RAY-COVER` (land one of the six transitions in a locally excluded region). `H6-03` (opposite-sign and mixed circle-pair obstructions in \(\mathbb H^6\)). `GOAL-LOCAL-FOURIER` (exclude a quartet by locally supplied Fourier landing and the indexed witness). `GOAL-CT-CHAIN` (covered chart reconstruction with exclusion on every chart the CWT route uses). `Q6-SYMMETRY` (a math-only proof of the order-three symmetry for every exact MUB triple).
+
+**Open gate.** `GOAL-EXH` (an end-to-end exhaustive nonextension or direct quartet-exclusion route with local coverage).
+
+**Target.** `GOAL-N6-EQ-3` (derive \(N(6)=3\) without an imported classification or upper-bound theorem).
+
+**Deferred backups.** `OPT-J-1` (Jaswal seed-cover certificates and the order-3 clock characterization). `GOAL-J-CHAIN` (a complete Jaswal classification reduction with exclusion on every surviving class).
+
+**Partial replays.** `NEXT-CT-1` (215 independent pattern inequalities remain open on seed 2312). `REFAC-02` (operational runners and independent Python calculations still await native replays). `H6-MATRIX-REPLAY` (the equal-sign matrix corpus is not fully replayed).
+
+**Imported, and proved only on imported terms.** `FOURIER-TRIPLE-CLASS` and `Q6-TRIPLES` are imported. `GOAL-GLOBAL-GAP`, `Q6-BOUND`, and `Q6-WITNESS` are proved on `ExactTripleClockTerms`: order-three clock symmetry together with Sun’s single-ray theorem. Those three nodes are witnesses on those terms. They are not an unconditional solution of the general picture.
+
+The trailing-year literature record is [literature_year_2025-12-08_to_2026-12-08.md](literature_year_2025-12-08_to_2026-12-08.md). The local library search is [omega_library_mub6_2026_12_08.md](omega_library_mub6_2026_12_08.md). Both are citation nodes on the graph. The `fugu-ultra-v2.0` reply on `Q6-SYMMETRY` is research input: it names one unresolved monomialization lemma and leaves that node open. [Citation](fugu_q6_symmetry_2026_12_09.md)
