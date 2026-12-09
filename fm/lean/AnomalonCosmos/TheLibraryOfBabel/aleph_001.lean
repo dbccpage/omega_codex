@@ -16,12 +16,17 @@ Lean core only (no Mathlib). Two imported modules supply reused results:
   `report_collision`, `processing_preserves_collision`,
   `inert_seed_derives_nothing`, `constant_question_needs_no_injective_report`.
 
-Material from `atlas/papers/000_anomalon_cosmos` (`ANA-000-PREGEN` and `ANA-001-SN`)
-is now integrated directly into this file alongside the restated `ANA-002-MSSN`
-shapes (`§0A PreGenesis` and `§3A SN`), keeping the entire development single-file
-under pinned `Init` without editing `fm/lean/lakefile.toml`:
+This file is registered as `"TheLibraryOfBabel.aleph_001"` in `fm/lean/lakefile.toml`
+under `AnomalonCosmos` and compiled under pinned `Init` in the disjoint
+namespace `AnomalonCosmos.TheLibraryOfBabel` (`Aleph001` and `SN`). It coexists
+without declaration collisions alongside `fm/lean/AnomalonCosmos/TheAleph/aleph.lean`
+(`AnomalonCosmos.TheAleph`, which carries `RunReceipt`, `GrowingPoolAleph`, and
+`climbFromEmptyPool`). Material adapted from `atlas/papers/000_anomalon_cosmos`
+(`ANA-000-PREGEN` and `ANA-001-SN`) alongside restated `ANA-002-MSSN` shapes sits
+in `§0A PreGenesis` and `§3A SN`:
 
-* `§0A PreGenesis`: `PreGenesisOwe05Bridge` (`Receipt`, `markBytes` = `<>`, `receive`,
+* `§0A PreGenesis`: namespace `PreGenesis` (adapted from `ANA-000-PREGEN`:
+  `Receipt`, `markBytes` = `<>`, `receive`,
   `Ends`, `TwoPointCarrier`, `UnorderedOccurrence`, `inscription_underdetermines_floor`,
   `UniqueFibers`, `Licensed`, `flip_preserves_license`, `acceptsIndexed`, `PtdRel`,
   `d2`, `s2`, `oneOcc`, `twoOcc`, `beginningBill`, `inducedPtdRel`,
@@ -29,28 +34,35 @@ under pinned `Init` without editing `fm/lean/lakefile.toml`:
   `dropping_unique_fibers_collapses_relation`, `pregenesis_running_pair`),
   `DiffKernel`, and choice-free `ListedHistory` (`recon`, `FiberConstantOn`,
   `listed_history_report_criterion`, `listed_factor_exists`).
-* `§3A SN` (`AnomalonCosmos.SN`): the full 12-module `ANA-001-SN` development —
-  `IsApart`, `FirstAdmission` (`first_four_terms_force_second_distinct_report`,
-  `ReportTask`, `Obstruction`, `Stage`, `LawfulLift`, `EvolutionStep`,
-  `fin_pigeonhole`), `SnNat` (`Tally`, order, repertoire counting, finite obstructions),
-  `SnInt` (`BalInt := Quotient balSetoid`, ring laws, integer embedding),
-  `SnComplex` (`SnGauss`, no zero divisors, `CommRingStruct` universal property),
-  `SnGaussRat` (`SnGaussRat := Frac(SnGauss)`, field operations, constructive
-  `snGaussRat_no_sqrt_two`, exact `heron_step_residual`), `SnTowerData`
-  (`capacity_lower_bound_of_resolves`, `no_zeroCost_lift_unit_to_bool`),
-  `CarrierBoundary` (`oriented_rigid`, `swap_is_S2_automorphism`),
-  `ReportBoundary` (`shadow_collision_blocks_total_decoder`, quotient descent),
-  `SnPacketGame` (`LicensedLift`, `PacketizationContract`, `TowerProfile`),
-  plus bridges (`toAlephTally`, `obstruction_iff_collision`), exact Heron
-  non-contraction witnesses (`heron_non_contraction_half`,
-  `heron_non_contraction_one_tenth_nat`), and the explicit open-frontier register
-  `ana001OpenFrontier` (`Q-01`..`Q-07`).
+* `§3A SN` (`AnomalonCosmos.TheLibraryOfBabel.SN`): the 12-section `ANA-001-SN`
+  development (`ModPrelude`..`ModTowerProfiles`) — `ModPrelude` (`IsApart`),
+  `ModFirstReports`/`ModFramework` (`FirstAdmission`:
+  `first_four_terms_force_second_distinct_report`, `ReportTask`, `Obstruction`,
+  `Stage`, `LawfulLift`, `EvolutionStep`, `fin_pigeonhole`), `ModCounting`
+  (`SnNat`: `Tally`, order, repertoire counting, finite obstructions),
+  `ModIntegers` (`SnInt`: `BalInt := Quotient balSetoid`, ring laws, integer
+  embedding), `ModGaussianIntegers` (`SnComplex`: `SnGauss`, no zero divisors,
+  `CommRingStruct`), `ModGaussianRationals` (`SnGaussRat`:
+  `SnGaussRat := Frac(SnGauss)`, field operations, constructive
+  `snGaussRat_no_sqrt_two`, exact `heron_step_residual`), `ModTowerPolicies`
+  (`SnTowerData`: `GLM v2`, `G39`, Layer-3 controls,
+  `capacity_lower_bound_of_resolves`, `no_zeroCost_lift_unit_to_bool`),
+  `ModCarrierBoundary` (`CarrierBoundary`: `oriented_rigid`,
+  `swap_is_S2_automorphism`), `ModReportBoundary` (`ReportBoundary`:
+  `shadow_collision_blocks_total_decoder`, quotient descent),
+  `ModPacketContracts`/`ModTowerProfiles` (`SnPacketGame`: `LicensedLift`,
+  `PacketizationContract`, `TowerProfile`, `zetaAt`, `finite_zeta_shadow_forgets_continuum_source`,
+  `rh_source_name_forgets_delta_two_status`), plus bridges (`toAlephTally`,
+  `obstruction_iff_collision`), exact Heron non-contraction witnesses
+  (`heron_non_contraction_half`, `heron_non_contraction_one_tenth_nat`), and the
+  open-frontier register `ana001OpenFrontier` (`Q-01`..`Q-07`).
 
-Older atlas restatement notes (checked at commit `605af36f`): the legacy
-crosswalk names in §0, §8, and §9 still reference `ANA-001-SN/lean4/SnCarrier.lean`,
-`SnTheorems.lean`, and `ANA-002-MSSN/education/lean4/MssnObstructionDetector.lean`.
-Importing those copies directly remains out of scope for this single-file slice
-because `fm/lean/lakefile.toml` does not list them as library roots.
+Atlas restatement notes: doc comments in the body cross-reference
+`ANA-001-SN/lean4/SnTheorems.lean` (§0, §8), `SnSyntax.lean` (§3),
+`SnCarrier.lean` (§5, §6), and the restated `ANA-002-MSSN` four-gate `obstP` /
+`candidateLiftCondition` shapes (§5, §11). Importing those external atlas source
+trees directly remains out of scope because `fm/lean/lakefile.toml` does not
+list atlas directories as library roots.
 
 ## Terms of this file
 
@@ -97,17 +109,24 @@ one separating added feature removes it and adds no new collision
 
 ## What this file supports
 
+* Pre-Genesis frame and license (`§0A`): `PreGenesis.receive`, byte
+  underdetermination (`inscription_underdetermines_floor`), `UniqueFibers`,
+  pointed isomorphism `licensed_models_beginning_and_iso_oneOcc`, and
+  choice-free `ListedHistory` reconstruction (`listed_factor_exists`).
 * The witnessed irreflexive difference `report a = report b ∧ need a ≠ need b`
   is irreflexive, symmetric, has distinct ends, blocks every decoder, and is
   exactly a loop created by pushing need-apartness through the report
   (`push_irrefl_iff_no_collision`). On a finite listing a decoder exists iff
   no collision exists (`decoder_iff_no_collision`).
-* A ladder of added structures from `<>`: apartness, distinctness,
+* A ladder of added structures from `<>` (`§3`): apartness, distinctness,
   distinguishability, identity, zero, next, previous (with typed refusal),
   cardinality, ordinality, add, multiply, signed difference (removing the
   subtraction obstruction), ratio (removing the division obstruction),
   modulus as retained residual, operate (fold), vector, scalar, tensor
-  (with the rank-one obstruction and its removal by sums).
+  (with the rank-one obstruction and its removal by sums), alongside the full
+  12-section S(n) tower in `§3A SN` (`Tally`, `BalInt`, `SnGauss`,
+  `SnGaussRat`, `SnTowerData` `GLM v2`/`G39`, `CarrierBoundary`,
+  `ReportBoundary`, `SnPacketGame`/`TowerProfile`/`zetaAt`).
 * A learner `Aleph` whose only update is: on a collision, add a separating
   feature and retain the witness; otherwise do nothing. In this model:
   - confirmations change nothing (`learn_confirmation`);
@@ -162,6 +181,14 @@ one separating added feature removes it and adds no new collision
   residuals are at most the collisions at `<>` (`poolLive_budget`); with the
   `cover` row it coincides with the learner of `Terms.ofPool`
   (`poolLive_eq_live_ofPool`).
+* Native pool-length ledger bounds (§11A): constructive `firstSepIdx` index
+  uniqueness yields `(live (Terms.ofPool need pool cover) bare es).ledger.length ≤ pool.length`
+  (`ofPool_ledger_le_pool`), `(poolLive need pool PoolAleph.start es).self.ledger.length ≤ pool.length`
+  (`poolLive_resolved_le_pool`), and `drill_ofPool_ledger_le_pool`, using zero
+  `Classical.choice`.
+* Receipts for §9–§11 on the four-occasion world (§12): concrete witnesses
+  `receipt_memory_byNeed`, `receipt_memory_pool`, `receipt_memory_classes`,
+  `receipt_pool_verdicts`, and `receipt_pool_residual`.
 * Liar detection and self-reference (§13): conflicting claims on the same
   occasion break `MemSound` for every `Terms` without reading the need
   (`memoryConflict_breaks_memSound`), while an injective systematic relabeling
@@ -216,12 +243,6 @@ one separating added feature removes it and adds no new collision
   their equal position+velocity snapshot and unequal clocks form an `Aleph`
   `Collision` resolved in one Rule-2/Rule-1 step by adding worldline history
   (`colocated_ships_collide_without_history`, `worldline_feature_resolves_ships`).
-
-* Native pool-length ledger bounds (§11A): constructive `firstSepIdx` index
-  uniqueness yields `(live (Terms.ofPool need pool cover) bare es).ledger.length ≤ pool.length`
-  (`ofPool_ledger_le_pool`), `(poolLive need pool PoolAleph.start es).self.ledger.length ≤ pool.length`
-  (`poolLive_resolved_le_pool`), and `drill_ofPool_ledger_le_pool`, using zero
-  `Classical.choice`.
 * Cochain gluing and `H¹ ≠ 0` (§18 `CochainGluing`): on the oriented 3-cycle,
   `d1_comp_d0_zero`, `d1_zero_iff_exact`, `nonExactCocycle_h1_nonzero`, the
   Boolean local/global witness `twistCycle_locally_green_globally_red`
@@ -231,11 +252,20 @@ one separating added feature removes it and adds no new collision
   `PartySheet` and `BilateralTerms` with involutive `flip` symmetry (zero
   ambient container or external observer), decidable `checkCosmosDerivation`
   over the 6 strata (`mark`, `license`, `separate`, `lift`, `glue`,
-  `authorityRefusal`), `pregenesis_pair_is_collision`, and the `decide`-verified
-  `unified_cosmos_six_stratum_bundle` linking a single discriminating pair across
-  all six strata.
+  `authorityRefusal`) verified on `unifiedCosmosTrace` via `decide`
+  (`unifiedCosmosTrace_checked`, `cosmos_authority_none`), `pregenesis_pair_is_collision`,
+  and the 7-way witness conjunction `unified_cosmos_six_stratum_bundle`.
+* Flagship axiom report (§20): `#print axioms` census for selected theorems
+  across §0–§19, supplemented by full-module `Lean.collectAxioms` inspection.
 
 ## What this file does not support
+
+* `unified_cosmos_six_stratum_bundle` packages independent per-stratum
+  witnesses (including distinct `Type 1` `PreGenesis.preGenesisHistoryX/Y` and
+  `Type 0` `indexedX/Y` pairs, quantified `need`/`pool`/`es`/`S`, and fixed
+  `twistCycle`); it does not transport one single pair across all six strata.
+  Full-module axiom checking is performed with `Lean.collectAxioms` over the
+  compiled `.olean`, whereas `§20` lists selected flagship theorems.
 
 * No claim about large language models, real agents, human psychology,
   neuroscience, clinical placebo/nocebo trials, empirical sociology, or
@@ -281,13 +311,11 @@ with zero `sorry`, zero Mathlib, and zero `Classical.choice`.
 ## Next test
 
 Let the learner grow its own feature pool from its ledger (a second-order use
-of the two rules), discharge `ANA-001-SN` open frontier obligations `Q-01`..`Q-07`
-(including formalizing external `OWE-05` license acquisition where applicable),
-and register `ANA-000-PREGEN`, `ANA-001-SN`, and `AnomalonCosmos` as explicit
-libraries in `fm/lean/lakefile.toml` when ready to modularize across files.
+of the two rules) and discharge `ANA-001-SN` open frontier obligations `Q-01`..`Q-07`
+(including external `OWE-05` license acquisition where applicable).
 -/
 
-namespace AnomalonCosmos.TheAleph
+namespace AnomalonCosmos.TheLibraryOfBabel.Aleph001
 
 /-! ## 0. The bare mark `<>` -/
 
@@ -1544,7 +1572,7 @@ carrier and report boundaries, packet/profile contracts, `snGaussRat_no_sqrt_two
 `heron_step_residual`, non-contraction witnesses, and the `Q-01`..`Q-07` frontier register.
 Zero `sorry`, zero `Classical.choice`, zero Mathlib, zero custom axioms. -/
 
-end TheAleph
+end Aleph001
 
 namespace SN
 
@@ -8316,18 +8344,18 @@ end ModTowerProfiles
 
 end SN
 
-namespace TheAleph
+namespace Aleph001
 
-/-! ### Bridges to `AnomalonCosmos.TheAleph`, Heron non-contraction witnesses, and Open Frontier `Q-01`..`Q-07` -/
+/-! ### Bridges to `AnomalonCosmos.TheLibraryOfBabel.Aleph001`, Heron non-contraction witnesses, and Open Frontier `Q-01`..`Q-07` -/
 
 section AlephBridges
 
-/-- Bijection from `SN.SnNat.Tally` to `AnomalonCosmos.TheAleph.Tally`. -/
+/-- Bijection from `SN.SnNat.Tally` to `AnomalonCosmos.TheLibraryOfBabel.Aleph001.Tally`. -/
 def toAlephTally : SN.SnNat.Tally → Tally
   | .empty => .zero
   | .extend n => .next (toAlephTally n)
 
-/-- Bijection from `AnomalonCosmos.TheAleph.Tally` to `SN.SnNat.Tally`. -/
+/-- Bijection from `AnomalonCosmos.TheLibraryOfBabel.Aleph001.Tally` to `SN.SnNat.Tally`. -/
 def ofAlephTally : Tally → SN.SnNat.Tally
   | .zero => .empty
   | .next n => .extend (ofAlephTally n)
@@ -11368,8 +11396,10 @@ Minimal self-contained Cosmos kernel operating directly on two-party sheets
 - Decidable checker `checkCosmosDerivation` across the six strata (`mark`,
   `license`, `separate`, `lift`, `glue`, `authorityRefusal`) with soundness
   and `AuthorityEffect.none` enforcement.
-- Transports the single running Pre-Genesis pair `(preGenesisHistoryX, preGenesisHistoryY)`
-  across all six strata (`unified_cosmos_six_stratum_bundle`). -/
+- Packages seven per-stratum witnesses (`unifiedCosmosTrace_checked`,
+  `cosmos_authority_none`, the `Type 1` and `Type 0` Pre-Genesis pairs,
+  `SN.FirstAdmission`, `SN.SnGaussRat`, quantified `PoolLedgerBounds`, and
+  `CochainGluing`) into `unified_cosmos_six_stratum_bundle`. -/
 
 namespace AlephZero
 
@@ -11469,7 +11499,7 @@ def indexedX : IndexedOffer := ⟨PreGenesis.markBytes, 0, 0, [false, true]⟩
 def indexedY : IndexedOffer := ⟨PreGenesis.markBytes, 0, 0, [false]⟩
 
 /-- The indexed finite Pre-Genesis pair `(indexedX, indexedY)` is a `Collision`
-in `TheAleph.Collision` (`Type 0`): identical frame bytes `<>`, unequal `acceptsIndexed`. -/
+in `Aleph001.Collision` (`Type 0`): identical frame bytes `<>`, unequal `acceptsIndexed`. -/
 theorem pregenesis_indexed_is_collision :
     Collision
       (fun o : IndexedOffer => o.frame)
@@ -11512,8 +11542,9 @@ theorem unifiedCosmosTrace_checked :
     checkCosmosDerivation unifiedCosmosTrace = true := by
   decide
 
-/-- Unified 6-stratum witness tying together `PreGenesis`, `SN`, `PoolLedgerBounds`,
-`CochainGluing`, and the containerless `AlephZero` receipt checker on the running pair. -/
+/-- Seven-part witness conjunction bundling per-stratum checks from `AlephZero`,
+`PreGenesis`, `SN.FirstAdmission`, `SN.SnGaussRat`, quantified `PoolLedgerBounds`,
+and `CochainGluing`. -/
 theorem unified_cosmos_six_stratum_bundle
     {H A : Type} [DecidableEq H] [DecidableEq A]
     (need : H → A) (pool : List (H → Bool))
@@ -11672,6 +11703,9 @@ end AlephZero
 #print axioms SN.CarrierBoundary.oriented_rigid
 #print axioms SN.ReportBoundary.shadow_quotient_descent_iff_fiber_invariance
 #print axioms SN.SnPacketGame.packetization_contract_no_authority
+#print axioms SN.SnPacketGame.finite_zeta_shadow_forgets_continuum_source
+#print axioms SN.SnPacketGame.rh_source_name_forgets_delta_two_status
+#print axioms ana001_open_frontier_none_claimed_settled
 #print axioms heron_non_contraction_half
 #print axioms heron_non_contraction_one_tenth_nat
 #print axioms ofPool_ledger_le_pool
@@ -11682,6 +11716,7 @@ end AlephZero
 #print axioms CochainGluing.nonExactCocycle_h1_nonzero
 #print axioms CochainGluing.twistCycle_locally_green_globally_red
 #print axioms CochainGluing.certifyGluing_authority_none
+#print axioms CochainGluing.certifyGluing_globallyGreen_iff_exact
 #print axioms AlephZero.PartySheet.flip_involutive
 #print axioms AlephZero.bilateral_flip_preserves_collision
 #print axioms AlephZero.checkCosmosDerivation_sound
@@ -11691,4 +11726,4 @@ end AlephZero
 #print axioms AlephZero.unifiedCosmosTrace_checked
 #print axioms AlephZero.unified_cosmos_six_stratum_bundle
 
-end AnomalonCosmos.TheAleph
+end AnomalonCosmos.TheLibraryOfBabel.Aleph001

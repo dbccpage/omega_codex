@@ -674,6 +674,7 @@ roots = [
   "WdpReasoning.ReasoningAxioms",
   "WdpReasoning.RefinementAxioms",
   "TheAleph.aleph",
+  "TheLibraryOfBabel.aleph_001",
 ]
 
 [[lean_lib]]
