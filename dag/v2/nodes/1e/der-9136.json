@@ -26,7 +26,7 @@
       "target": "test:test_rational_weight_blocks"
     },
     {
-      "content_sha256": "521566029af240afb0c3460cd4e3db1c12b6a0776c598313147579a75f993ccd",
+      "content_sha256": "e13b8c14810da5cd2dceba10142788c3696d02c8c9c7c36b34ef4af60430106b",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/rational_weight_blocks/README.md",
       "role": "document_reference"
@@ -56,7 +56,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For a finite ordered list of natural weights with positive sum N, put m*N copies of the exact rational 1/N in the block of weight m. Its squared mass is m/N, the flattened list has N*N coordinates and its total squared mass is one. The constructive rational host is DER-9124. This is an arithmetic realization of supplied weights on a refined carrier, with sector-weight selection (OWE-09), coherent phase and the IMG-03 scalar and pairing requirements still open.",
   "statement_sha256": "e51130ea964be3c71ea94c3b98ebe9db3b92f0dd28cbbe438353c27c54859ed4",

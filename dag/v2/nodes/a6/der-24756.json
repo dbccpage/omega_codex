@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/SmallMatrixFixtures.lean",
+      "file": "fm/lean/Math/LinearAlgebra/SmallMatrixFixtures.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.SmallMatrixFixtures",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/SmallMatrixFixtures.replay-2026-11-24.json",
@@ -16,13 +16,13 @@
       ]
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e02ba751c678e69a1b302b0e3b15a00307fb884fda93c57d99a5161d3ca9b683",
+      "content_sha256": "b1efaaafa4e40c6e4599ceb9c485fb586870300945029ab1f35a80381c8ba21c",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_10.md",
       "role": "document_reference"
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Commutant dimension: diag(0,1,2) has commutant dim 3, diag(0,0,1) has dim 5.",
   "statement_sha256": "ad566612175a850e75771c8c295f90446f556c66ac5d8f6d2b755db354e0ee99",

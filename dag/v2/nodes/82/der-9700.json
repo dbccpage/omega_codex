@@ -68,7 +68,7 @@
       ]
     },
     {
-      "bound_sha256": "15f7d92ec70456bc90b294f0438a68721e0da0315d7839fec412d19d5ee4c743",
+      "bound_sha256": "be7e5aba0dff61a2691af55b8369d34fb429165d212fd7c3e3459f5d2b4b556f",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_hilbert_lift_completion.rs",
       "kind": "rust_check",
@@ -76,16 +76,15 @@
       "target": "test:test_hilbert_lift_completion"
     },
     {
-      "bound_sha256": "bf7d85996f03f84ec94a985b604cba77d0fdaa1ed050d68ecc8fa94cdc9b032b",
+      "bound_sha256": "7c032186b64a36dc11a8740af7c706d8e4067f387272b15aad7b1f946989549a",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_hilbert_lift_completion_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_hilbert_lift_completion_mutations.json",
       "role": "rust_check",
       "target": "test:test_hilbert_lift_completion_mutations"
     },
     {
-      "content_sha256": "5b34b9484a9966b76d687fcd478aba5477ed5ce7509745590448050fd22417a2",
+      "content_sha256": "495bc1b77e4a882c1b2ff23540c403f5ddd6fa0a9811571bdb47504e23685638",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/hilbert_lift_completion/README.md",
       "role": "document_reference"
@@ -117,7 +116,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/HilbertLiftCompletion.lean (core-only port of the exact finite half of the Hilbert-lift construction of TFQM QM-020 and TFQ-1021; every statement is about finitely many integer or constructive-rational coordinates). (1) Zero padding from stage n to stage m with n at most m preserves the integer l2 form (embed_isometry, pad_isometry, finInner_eq_seqInner), is injective (embed_injective), is the identity at n = m (embed_refl) and composes (embed_comp, pad_pad), so the finite stages form a directed system whose maps into finitely supported sequences commute with padding (ofFin_embed, ext_ge). (2) The Lagrange identity holds for finite integer sums (lagrange_row, lagrange_identity) and gives finite Cauchy-Schwarz (cauchy_schwarz, finInner_cauchy_schwarz). (3) Bessel-type truncation: the squared mass of a truncation is at most the full mass and the tail mass is exactly the difference (bessel_split, bessel_truncation, truncation_tail). (4) The norm chain sup squared at most l2 squared at most l1 squared for finite integer vectors (sup_sq_le_l2_sq, l2_sq_le_l1_sq, norm_chain, with absI_nonneg, absI_mul_self, supTo_nonneg). (5) Over the constructive rationals the harmonic truncations h_n = (1, 1/2, ..., 1/n, 0, ...) satisfy the squared l2 distance bound plus 1/m at most 1/n for 1 <= n <= m (recip_step, harmonic_tail_bound, harmonic_sqdist_tail, harmonic_sqdist_le_sub, qsqdist_harm), so they are l2-Cauchy with modulus k to k + 1 (harmonic_l2_cauchy), while the l1 distance from h_n to h_2n is at least 1/2 (harmonic_block_ge, harmonic_l1_gap, ql1dist_harm), so they are not l1-Cauchy (harmonic_not_l1_cauchy, harmonic_separates_uniformities). The remaining theorems are finite-sum and rational bookkeeping (isum_congr, isum_split, isum_eq_zero, isum_extend, isum_nonneg, qsum_congr, qsum_eq_zero, qsum_split, recip_mul, half_eq, frac_le_iff, frac_add, frac_zero, recip_nonneg, recip_antitone, q_sub_self, q_sub_zero, q_add_le_add_left, harm_diff_lo, harm_diff_mid). Not stated: the continuum completion, a scalar field of real or complex numbers, or the identification of the l2 uniformity; IMG-03 remains open. A Rust check replays the identities on exact integers and rationals, and twelve statement mutations fail to compile.",
   "statement_sha256": "f03ec7b869dfa5ed165cfe67064926790e719d9ea1f1e58e16c5449d1c0c5fbe",
@@ -129,7 +128,7 @@
       "label": "Functional analysis",
       "review_slug": "finite-hilbert-embeddings-and-harmonic-norm-separation",
       "role": "primary",
-      "statement_sha256": "14764a03773e31a88e3a45e850b60b4778571ba22a62786ac256a77711b8d4ee",
+      "statement_sha256": "f03ec7b869dfa5ed165cfe67064926790e719d9ea1f1e58e16c5449d1c0c5fbe",
       "system": "MSC2020"
     },
     {
@@ -138,7 +137,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "finite-hilbert-embeddings-and-harmonic-norm-separation",
       "role": "secondary",
-      "statement_sha256": "14764a03773e31a88e3a45e850b60b4778571ba22a62786ac256a77711b8d4ee",
+      "statement_sha256": "f03ec7b869dfa5ed165cfe67064926790e719d9ea1f1e58e16c5449d1c0c5fbe",
       "system": "MSC2020"
     },
     {
@@ -147,13 +146,13 @@
       "label": "Inequalities in real analysis",
       "review_slug": "finite-hilbert-embeddings-and-harmonic-norm-separation",
       "role": "secondary",
-      "statement_sha256": "14764a03773e31a88e3a45e850b60b4778571ba22a62786ac256a77711b8d4ee",
+      "statement_sha256": "f03ec7b869dfa5ed165cfe67064926790e719d9ea1f1e58e16c5449d1c0c5fbe",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Zero padding preserves finite inner products and composes. The rational harmonic truncations are Cauchy in the l2 comparison and fail the l1 Cauchy test.",
-    "reviewed_statement_sha256": "14764a03773e31a88e3a45e850b60b4778571ba22a62786ac256a77711b8d4ee",
+    "reviewed_statement_sha256": "f03ec7b869dfa5ed165cfe67064926790e719d9ea1f1e58e16c5449d1c0c5fbe",
     "slug": "finite-hilbert-embeddings-and-harmonic-norm-separation",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

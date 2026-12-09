@@ -59,7 +59,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-403",
       "edge_note_sha256": "b5d6951012b47bea8881210f022e70f57653a686cdd4e05448af416186df693a",
-      "statement_sha256": "675c048c6f5bba3e8f9116dfff91e92e23f4aa0e40e6dac3789160c7cde15aa5"
+      "statement_sha256": "e3e26738afd343c0b923838aa07c538ee60b9dd66653a418db4deb6deaa87d10"
     },
     "rationale": "Any clause set with the stated transfer property forces a loop to identify all points in each model. This obligation is the converse direction of the equivalence.",
     "reviewed_statement_sha256": "3f844cdb17929d75b77efa5c6d3dc7a81ed5cc0fb64fe7e1d05f9506d4fbfe22",

@@ -3,11 +3,11 @@
     {
       "content_sha256": "502c29a079f2392e45a227407cf294c8e2eef41641ff174c77c8807c3181e35b",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Grammars and rewriting systems",
       "review_slug": "non-rejected-identity-projection",
       "role": "primary",
-      "statement_sha256": "cd842769e949a753021829bb3faa8632aa5c9b0192f9c3037683dc1a8248f43e",
+      "statement_sha256": "8f1b6e6448100c31795769a7c9a2ac8bcf18d499f7f598f997c5848bc559d905",
       "system": "MSC2020"
     },
     {
@@ -53,14 +53,14 @@
       "label": "Category theory; homological algebra",
       "review_slug": "non-rejected-identity-projection",
       "role": "secondary",
-      "statement_sha256": "cd842769e949a753021829bb3faa8632aa5c9b0192f9c3037683dc1a8248f43e",
+      "statement_sha256": "8f1b6e6448100c31795769a7c9a2ac8bcf18d499f7f598f997c5848bc559d905",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "matching_source": "DER-24559",
     "rationale": "Inherited subject classification from discharged source DER-24559.",
-    "reviewed_statement_sha256": "cd842769e949a753021829bb3faa8632aa5c9b0192f9c3037683dc1a8248f43e",
+    "reviewed_statement_sha256": "8f1b6e6448100c31795769a7c9a2ac8bcf18d499f7f598f997c5848bc559d905",
     "slug": "non-rejected-identity-projection",
     "status": "CURRENT",
     "topic_review": "identical-claim-text"

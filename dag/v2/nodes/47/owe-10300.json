@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "1a0dfae2fc711e698919d24dacd3c55ff60e208d9227262a4d9028dd8d7844d6",
+      "content_sha256": "e4d337ddb8893d94cfa174de8dc00ac477ef23292484506e87a7caeb2a92b68d",
       "kind": "local_disk",
       "path": "dag/derivations/08_l1_to_l2/der_12300_power_chart_selector.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7e7d526dce98aca144a19f71fe0c1fa4144882ab2d54afa69b3eeee643df2ef5",
+      "content_sha256": "5cddee61228f2df121bf9bcd9a3f379f56d9cd6de38f724be7c51561b367b871",
       "kind": "local_disk",
       "path": "dag/derivations/08_l1_to_l2/der_12302_weight_keeping_not_forced.md",
       "role": "document_reference"

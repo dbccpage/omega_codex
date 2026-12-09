@@ -44,7 +44,7 @@
       ]
     },
     {
-      "bound_sha256": "ccc2570c2ced04d6f68a2783d9ddeb52590045e882be989ca5242cad544c90ec",
+      "bound_sha256": "f652ec206eeaff46721f2ba7c743faef74aa2e4a8a6ad4307a35b906607bf653",
       "crate": "workspace",
       "file": "code/rust/reconstruction_certificate.rs",
       "kind": "rust_check",
@@ -52,7 +52,7 @@
       "target": "file:reconstruction_certificate"
     },
     {
-      "bound_sha256": "58cd9c424fb5eca373505a5652aba28ed2c4cd9fef8f4cc10e5cf1ca7e476e69",
+      "bound_sha256": "0e2e421b0f3a2d491b576deb76b04f4cd90c131ea98066c6ddfbafc6c785a971",
       "crate": "workspace",
       "file": "code/rust/tests/port/reconstruction_certificate.rs",
       "kind": "rust_check",
@@ -61,11 +61,11 @@
     },
     {
       "bound_sha256": "0dd76c026df59e3afc25f6550bb82247b7491b895a29fdbcbdc0a62418ef663a",
-      "crate": "omega_codex_kernels",
+      "crate": "workspace",
       "file": "code/rust/tests/reconstruction_certificate.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:reconstruction_certificate"
+      "target": "file:reconstruction_certificate"
     },
     {
       "content_sha256": "d81a09cf6aefe710e09b6108c2ce4c633983b8218fc9e4be1366545601dcac0b",
@@ -102,7 +102,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "An accepted finite rational certificate supplies a symmetric nondegenerate bilinear form and a linear isometric spanning orbit reproducing every supplied receipt. Shift invariance follows inside the supplied window. Symmetry is independently checked; the nonsymmetric counterexample is rejected for every witness. Positive and indefinite examples are accepted. Certificate discovery, rank-stabilization completeness, uniqueness, positivity and physical continuation are not established. Rational carriers and comparison semantics remain supplied; OWE-05 and IMG-03 remain open.",
   "statement_sha256": "288b6de35249dad19d4b0f8a165ab4c976668f23ac4a7cb26fd922f5a205ee63",

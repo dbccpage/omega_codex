@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/PointedInitiality.lean",
+      "file": "fm/lean/AnomalonCosmos/loose_files/PointedInitiality.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.PointedInitiality",
       "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_pointed_initiality_verification.json",
@@ -41,13 +41,13 @@
     {
       "content_sha256": "79638fafba3e35fad20b13532615e1373d3ffe84cfc50efcf8b19e777467125f",
       "kind": "local_disk",
-      "path": "fm/lean/OmegaCodexEschaton/PointedOccurrence.lean",
+      "path": "fm/lean/AnomalonCosmos/U0/PointedOccurrence.lean",
       "role": "secondary_lean_source"
     },
     {
       "content_sha256": "46d447a95ae1acc44bcd12985b6f57c7011b8b0922af02a8cf82a019976791e4",
       "kind": "local_disk",
-      "path": "fm/lean/OmegaCodexEschaton/PointedOccurrenceCompat.lean",
+      "path": "fm/lean/AnomalonCosmos/U0/PointedOccurrenceCompat.lean",
       "role": "secondary_lean_source"
     },
     {
@@ -59,7 +59,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "a72134353a45810bf706a834e7b2ef2380650dbb6815e340272f736e9b05fbc9",
+      "bound_sha256": "c51f2746b8f5e6c9c5f27d6fc91193c7f288015d5df49708abb2eb3f8b0275b2",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/tests/test_pointed_initiality_mutations.rs",
       "kind": "rust_check",
@@ -67,12 +67,12 @@
       "target": "test:test_pointed_initiality_mutations"
     },
     {
-      "bound_sha256": "f14c4e2e3f7a5ae52a13b5002a8fb6e99e62f0326b3f36c08bfee5420f2a3cc2",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a84cf8949725f948029a1d4e0d21d470ffe7b3738064b6e3d93d5b0db3273a79",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/floor.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_floor"
+      "target": "file:floor"
     },
     {
       "content_sha256": "8493f537d0daddcc1256118004454e189f84bece842fc102286c0a784fc38dd0",
@@ -81,13 +81,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "3a6a264cbd28c89b429e4aba67d5ed1f94162ad1b66f751ec045a7d7fb989a89",
+      "content_sha256": "9d3a8b88b52a4fae431f2ab00941d563c7c960c01c4ad24c04a4136336eb2969",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_102_pointed_initiality.md",
       "role": "document_reference"
@@ -95,19 +95,19 @@
     {
       "content_sha256": "91ec1b9a3b85d1ec4a933e3b1c2cd62b70a69dba03961011cd7086b09f66f911",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Pointed_Occurrence.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Pointed_Occurrence.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "8215bb462bee6a4c1612d9f673d316208c674fd5ca768e145fd987e347da802d",
+      "content_sha256": "74f7bfa6431cca53e734a8402102272d93df07ba5effd78b28074ee00ea46ff9",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/pointed_occurrence.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/pointed_occurrence.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4dd18e9e179829cfd3e5ca1a7b39a15de0ae0b57a2c7f67487c0f234bc588d2c",
+      "content_sha256": "ec9bbcca6ec66af837e73519445bff97bda2095136724453963bf6ae70a77858",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/pointed_occurrence_compat.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/pointed_occurrence_compat.json",
       "role": "document_reference"
     }
   ],
@@ -140,7 +140,7 @@
     "N03",
     "N05"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/PointedInitiality.lean (core-only reconstruction of 19L57G1@217130a:lean4/Derivation/PrimitiveCats.lean and textbook/audit/probes/D/cats_probe.lean; formal distinction, not an obstruction, operational specification or performed witnessing): objects are pointed witnessed relations (carrier, relation, two designated points, one asserted edge between them; named admitted signature) and morphisms preserve both points and the relation. The oriented two-point object d2 has exactly one morphism into every object, existence and uniqueness, with no irreflexivity assumed (d2_initial, d2_unique_endo); with irreflexivity the unique map is injective (d2_map_injective) and without it the one-point reflexive target collapses it (d2_map_not_injective_into_loop). The symmetric two-point object has no morphism to d2 and is not weakly initial (s2_no_hom_to_d2, s2_not_initial); wideObj (n+1) on Fin (n+3) has two distinct morphisms to d2 and is not initial (wideHomA_ne_wideHomB, larger_not_initial, wideObj_succ_two_distinct); the only endomorphism of d2 or of s2 is the identity, and the Bool swap preserves S2 but is not a morphism (pointed_rigid, swap_preserves_s2, swap_not_hom_s2). New relative to the source: the carrier of any initial object is in bijection with Bool by explicit inverse maps taken from the unique morphisms to and from d2, matching the designated points, with no choice (initial_carrier_bool, initial_unique_endo, initial_a_ne_b, initial_edge_iff, initial_toBool_unique). Correction to the legacy paper sentence that every structure from ptd_on_every_larger_carrier admits two distinct morphisms out: wideObj 0 on the two-point carrier Fin 2 is initial, so the sentence fails at n = 0, and wideObj n is initial exactly when n = 0 (wideObj_zero_initial, wideObj_zero_morphisms_equal, wideObj_initial_iff, wideObj_irrefl, ptd_on_every_larger_carrier). Differs from D2_initial_pointed in fm/lean/TorsorAndOperations.lean, which is existence only, on Bool relation tables, and needs R x x = false. Task for the cardinality statement: map uniquely into every object; comparison class: all pointed witnessed relations on Type; no cost measure. Left out: faithful-presentation category of bigObj3, irreflexive and symmetric full subcategories, d2Swap_initial.",
   "statement_sha256": "a3747914b845930d35cfebc2c658f5a2e89e97c01fc32f16040779cc6b07382c",
@@ -152,7 +152,7 @@
       "label": "Category theory; homological algebra",
       "review_slug": "initial-oriented-pair-in-pointed-relations",
       "role": "primary",
-      "statement_sha256": "3b5a9e4da3b4271aa7c74226b67dbbf354c462262aeac7451422ab1712e1ff68",
+      "statement_sha256": "a3747914b845930d35cfebc2c658f5a2e89e97c01fc32f16040779cc6b07382c",
       "system": "MSC2020"
     },
     {
@@ -161,13 +161,13 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "initial-oriented-pair-in-pointed-relations",
       "role": "secondary",
-      "statement_sha256": "3b5a9e4da3b4271aa7c74226b67dbbf354c462262aeac7451422ab1712e1ff68",
+      "statement_sha256": "a3747914b845930d35cfebc2c658f5a2e89e97c01fc32f16040779cc6b07382c",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The two-point object has one relation-preserving map into every object with the supplied two points and an asserted edge. The result uses that pointed signature.",
-    "reviewed_statement_sha256": "3b5a9e4da3b4271aa7c74226b67dbbf354c462262aeac7451422ab1712e1ff68",
+    "reviewed_statement_sha256": "a3747914b845930d35cfebc2c658f5a2e89e97c01fc32f16040779cc6b07382c",
     "slug": "initial-oriented-pair-in-pointed-relations",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

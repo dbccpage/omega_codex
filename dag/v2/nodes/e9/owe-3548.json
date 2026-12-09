@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "301bef40673c4b4f035ffa70f5ef9708ae87d49f4c037327bc69099e987bf63f",
+      "content_sha256": "d04fdb658194bd3f76c4b806d353a03f95aa8f6ebb1b35d822075d91ec81ad06",
       "kind": "local_disk",
       "path": "dag/derivations/integration/source_reviews/2026-11-06-sn-mss-recovery-target.md",
       "role": "document_reference"

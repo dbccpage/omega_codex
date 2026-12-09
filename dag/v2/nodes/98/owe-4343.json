@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "21e16482826d3c5eaff11c043e56d8faff38fb1b1df52f0b1b64e9cc2b319927",
+      "content_sha256": "e17f49bdd685a121c27e7f6b5bdaca156f8931c06ae1017492e2ca028324c895",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Grammars and rewriting systems",
       "review_slug": "reduction-from-normal-form-is-trivial",
       "role": "primary",
-      "statement_sha256": "a22ac414909cabe7e9fc8ac630191dc3c43426e9409bb5ae692c2a29ad099184",
+      "statement_sha256": "2efe0ad42fcdb063114cd8f96c67e40aa9d7b7d1a6ac0a18b1fc2932fa9c261a",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Formal languages and automata",
       "review_slug": "reduction-from-normal-form-is-trivial",
       "role": "secondary",
-      "statement_sha256": "a22ac414909cabe7e9fc8ac630191dc3c43426e9409bb5ae692c2a29ad099184",
+      "statement_sha256": "2efe0ad42fcdb063114cd8f96c67e40aa9d7b7d1a6ac0a18b1fc2932fa9c261a",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "f5b86809ff1af3470958a726a1f5ba5d98ecdb5015db2afa97512c8f633e1a8c"
     },
     "rationale": "The original obligation and its recorded result both concern reduction from normal form is trivial.",
-    "reviewed_statement_sha256": "a22ac414909cabe7e9fc8ac630191dc3c43426e9409bb5ae692c2a29ad099184",
+    "reviewed_statement_sha256": "2efe0ad42fcdb063114cd8f96c67e40aa9d7b7d1a6ac0a18b1fc2932fa9c261a",
     "slug": "reduction-from-normal-form-is-trivial",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

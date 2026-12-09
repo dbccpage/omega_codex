@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "840737d4f93c43331af57688fee3c22f01308d41aa67355a025041efee013c9d",
+      "content_sha256": "a3400b7bf0234948df46bfab622b7beebe1351e0ff49023e08f09660fefe3e0d",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_exchange_sign_character.md",
       "role": "document_reference"

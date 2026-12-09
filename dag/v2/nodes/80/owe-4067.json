@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "b02e802f04b82c920e6159f2ad72e5d55d3b0e711fb0f6445f97f8840f51068e",
+      "content_sha256": "550ce1278a2c5774fcdbb51a128be2745b0e65b5880408c9c53361ec11b11378",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0538_wdp_quotient_defect_root_p.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "content_sha256": "324a3dfb58c647733f05db331457a8c91e565143157f26a87c0d3e04d600d00a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
       "role": "document_reference"

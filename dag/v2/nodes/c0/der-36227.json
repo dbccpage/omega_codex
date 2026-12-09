@@ -30,7 +30,7 @@
     {
       "content_sha256": "f2e8e3f4479092b508d798f1743bb904f87c069a89722aeb2964bf37688d9be2",
       "kind": "local_disk",
-      "path": "fm/lean/Reasoning/AgentFour/FiniteReaders.lean",
+      "path": "fm/lean/Derivations/Reasoning/AgentFour/FiniteReaders.lean",
       "role": "document_reference"
     },
     {
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "With one binary form, no rule and sole admitted tuple (0,0), the contexts (_,_) and (_,0) distinguish twice. The parity reader has two blocks at the first context and one after both.",
   "statement_sha256": "7c4120408e0cc3e35bb9f5e430597ec0964bcc2102c75a3cefadaf2e67fab6f5",

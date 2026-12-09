@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/AtlasSpineLinks.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/AtlasSpineLinks.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.AtlasSpineLinks",
       "receipt_path": "dag/derivations/cw_migration/evidence/atlas_spine_verification.json",
@@ -27,23 +27,23 @@
       ]
     },
     {
-      "bound_sha256": "334d6952fac0e34db1f0739d40ef79ca5422481793a03d5f8b2485a7e6f87dc0",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "27dcfbc9259c4863032467c732d47f5d7cb0db350c978ec4283e7050371aecdf",
+      "crate": "workspace",
       "file": "code/rust/tests/cw_atlas_spine.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:cw_atlas_spine"
+      "target": "file:cw_atlas_spine"
     },
     {
-      "content_sha256": "059f348443b6811bd5714c81fb7f9ee2b0f506aacb060e96dbd561b6d21e75b3",
+      "content_sha256": "21b2a80f1943f99c9511c4955bda573a5fa10238a4a732b3dacf685e84d5dcbe",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10535_atlas_spine.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -68,7 +68,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On Bool reports, a postprocessor of equal reports stays equal, and no Bool map sends one report to both true and false. The constant report true on both states differs from the identity answer. Discrepancy 3 is above tolerance 2 and is not above tolerance 4. Authorization is the conjunction of the evaluation flag and the mandate: true with false is refused, and true with true is accepted. The three sets {0,1}, {1,2}, and {0,2} meet in pairs and have empty total intersection at 0, 1, and 2. An occupied fibre whose report is true and whose correctness flag is false is refused, and an unoccupied report false is accepted. These are finite identities in CognitiveWarfare.AtlasSpineLinks. The fibre criterion stays at DER-117. Report-only acceptance stays at DER-153.",
   "statement_sha256": "c932f479c5b2fc55e040a18a14b8503aec989e492bbd272bd8c3d1984c05399f",

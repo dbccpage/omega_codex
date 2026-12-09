@@ -18,23 +18,23 @@
       ]
     },
     {
-      "bound_sha256": "56f434898e8b1b23c49ab118a147df9bd32202dafc6120eee547a688a5b7b3b0",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a700450b950495b1a0f664599d812f78ca47e6b5cc98867d7233af98972a56f0",
+      "crate": "workspace",
       "file": "code/rust/tests/cw_synthetic_trials.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:cw_synthetic_trials"
+      "target": "file:cw_synthetic_trials"
     },
     {
-      "content_sha256": "3d486daf8e66fe052fbd9200d2ebdc5fcac1c309ef50f717949c405f099c8595",
+      "content_sha256": "2402e5dc8a411d9a8df999764c1e3004b0dc565cf463e305a4e3e5ad78456f20",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10563_synthetic_trials.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -56,7 +56,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For each length from 0 through 8 and each bit word of that length, the programs 1, 1, 0 and 1, 0 and 0 remove the first 1 of the input and spend the program length. The inputs checked number 1 + 2 + 4 + ... + 2^8 = 511. On the adopted trace, program 1, 1, 0 on input 1, 1, 0 returns 1, 0 at cost 3, program 1, 0 on 1, 0 returns 0 at cost 2, and program 0 on 0 returns 0 at cost 1. A program without 0 returns its input and spends its length: 1, 1 on 1, 0, 1 returns 1, 0, 1 at cost 2, and the empty program on the empty input costs 0. Program 0, 1 on 1, 1 returns 1 at cost 1. These are finite identities in CognitiveWarfare.SyntheticTrials. The relational no-go stays at DER-154.",
   "statement_sha256": "bb5d9f96066c9efad40d53a357c7a6bf5499edd45f33523dfa79593728b36532",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "27145be8c48a4042ec46c9ee5d02782c19ad2046369d97ad3c3956982910e38d",
+      "bound_sha256": "d2182c0db8468d1b64a61ac2be8863f66ffc8b64bf1771af755c18bb39c9edbb",
       "crate": "checks_g02",
       "file": "code/rust/checks/checks_g02/bin/check_grade_two_receiver.rs",
       "kind": "rust_check",
@@ -9,13 +9,13 @@
       "target": "bin:check_grade_two_receiver"
     },
     {
-      "content_sha256": "d384088833193a096f061e1a9def48fa86a3e423a519c6c2d60b629a558f659a",
+      "content_sha256": "6ee754792360df14f424f504fbcd4f0065cd174a5c193cf3ce911b6bccc4baab",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "0dfd8ff05e7469a560c90eb38a02d21a89dbc3d82a4a57c2878c01e1c0d978c3",
+      "content_sha256": "b9211f651b4e1fc851da11be96e8f3bec0b88fecb1f1610dedc6eba7ea779b8f",
       "kind": "local_disk",
       "path": "dag/derivations/integration/source_reviews/2026-11-10-19L57G1-reconciliation.md",
       "role": "document_reference"
@@ -27,7 +27,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "ddc55ca39b2bdc5d802f14d3b75f3cc6bf3651f5f844ffc5e6e31b70cd74ef8b",
+      "content_sha256": "ee7554e6fe05890e58ae2809645b346902682adb4187d77f0d11fc7d0fd8da04",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade2_agent4/receiver_sources.tsv",
       "role": "document_reference"
@@ -52,7 +52,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The supplied quotient has unique fresh representatives. The divisor recurrence identifies Möbius μ and the coprime residue count identifies Euler φ on positive integers, preserving the historical classical nonclaim.",
   "statement_sha256": "50152f5d3be4d73662382f5d7880832db98b234177accd0c819be8161b5a1853",

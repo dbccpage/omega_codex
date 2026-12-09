@@ -3,11 +3,11 @@
     {
       "content_sha256": "cfa5690056db7af1d5a08d3312088eb297bb8a2ee2a9c43deb9f3fc717891d40",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Type theory",
       "review_slug": "typed-diagnostic-and-authority-outcomes-are-disjoint",
       "role": "primary",
-      "statement_sha256": "a1797b3967edefe006b4a5b67f913e088c40b113871ec8e387b5f6529e4eaff0",
+      "statement_sha256": "a87dfa4e588c42804e3aa610476654f69de80f638670061678d917f973b36dda",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "typed-diagnostic-and-authority-outcomes-are-disjoint",
       "role": "secondary",
-      "statement_sha256": "a1797b3967edefe006b4a5b67f913e088c40b113871ec8e387b5f6529e4eaff0",
+      "statement_sha256": "a87dfa4e588c42804e3aa610476654f69de80f638670061678d917f973b36dda",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "b6d308eeef4b6745e8f57c2046f19eebb097b5584a3a455386a7e68eca5af7ea"
     },
     "rationale": "The two bridge constructors give different outcomes for any supplied diagnostic text and guarded authority evidence.",
-    "reviewed_statement_sha256": "a1797b3967edefe006b4a5b67f913e088c40b113871ec8e387b5f6529e4eaff0",
+    "reviewed_statement_sha256": "a87dfa4e588c42804e3aa610476654f69de80f638670061678d917f973b36dda",
     "slug": "typed-diagnostic-and-authority-outcomes-are-disjoint",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

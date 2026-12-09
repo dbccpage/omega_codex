@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "b164133df00cf331130fe078556134c096979e567c90ead7e9364cc568bcd6aa",
+      "content_sha256": "ef2570898eaff1d2b4bdf68d5d82f81ba249e1559627c16e713fc124d0a9d78e",
       "kind": "local_disk",
-      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/IsoCanon.lean",
+      "path": "fm/lean/AnomalonCosmos/U1/19L57G1/IsoCanon.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16427. Recovered claim (medium value): iso_of_relabel_eq: two regimes with ordered reqs whose relabellings coincide as regimes are Iso (canonical-key soundness kernel). Read in lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/IsoCanon.lean (sha256 b164133df00c), line 225. A check exists (lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/IsoCanon.lean:iso_of_relabel_eq) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "5488454a9b5bcc425df7f0d7f13476551b3c6c8f12bd9958720ea08002845dd1",

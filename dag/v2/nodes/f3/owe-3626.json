@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): finite_limits.optimal_queries computes an optimal adaptive query tree under tolerance and verify_query_tree replays it. Legacy source: papers/001_contextual_prediction_and_self_certification/code/finite_limits.py:optimal_queries, verify_query_tree. Listed in the legacy claim map legacy_2026-11-10/CW-02.map.json as CW-02/query-tree-optimizer; main carries only a special case or weaker form (DER-152). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "52edb325ccc8a110445c5453f9be50ba1b15b88b2454f4bc28686cadbc2afc6e",

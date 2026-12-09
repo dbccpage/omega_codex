@@ -13,7 +13,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "c59348a01d917d94c6f8418bbd12acf089217c96802f51041bdbeefb415cc0f7",
+      "content_sha256": "1dae81fe077692d63881aa5121d6d53ae4587fbfe32ba3cd1e2ef3b44475af32",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14400_higher_categories_stage4.md",
       "role": "document_reference"

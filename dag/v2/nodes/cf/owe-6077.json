@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Under the runners' pass rule an answer needing no mathematics passes 10,10,0,3,2,1 of 10 in C045-C050; second checkers accept {} or bare refusals; 36/60 case ids leak the verdict. Legacy source: papers/pfp/tools/replay_formal_math_baselines.py; papers/pfp/010_pfp_holonomy_checks_and_model_pilots/paper_claim_ledger.md:PFP10-37..41. Listed in the legacy claim map legacy_2026-11-10/PFP-26.map.json as PFP-26/formal-math-trivial-baselines; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a65325ac16b011878f2653b4e05cfed1a3a9e5f9ffadb8bd81b9a48cabb870d5",

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/LggrIEvaluatorResidual.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/LggrIEvaluatorResidual.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrIEvaluatorResidual",
       "receipt_path": "dag/derivations/09_information/der_9102/evidence/lean.json",
@@ -34,19 +34,18 @@
       ]
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
-      "bound_sha256": "6f6a765318c84674938d8a91ddd6ee41cb46eb34d2cda369db02b70ffae6029b",
+      "bound_sha256": "58d1891e5b2951226a530d280dd2bfdd69b58fdd074dff2e3909c6738feabb56",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lggr_evaluator_residual.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_evaluator_residual.json",
       "role": "rust_check",
       "target": "test:test_lggr_evaluator_residual"
     },
@@ -65,13 +64,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c98d615b4ee66ca6c26da72c3483df05570d3a716221c08270131e5637a8a0b6",
+      "content_sha256": "bbb2e773adcdc38a80878b057a732ec0cb9eca4288262cc508ef3d09d376ab99",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9102_lggr_i_d2_evaluator_residual.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5cdeed59bae0ff8d9ed6e0738e638b55b42781462847058e80fb22445ee5818a",
+      "content_sha256": "54402f80f55c99bb15366b56fa748e7fa7dd7842ed247e91668344b854c8d349",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9102/evidence/source_custody.json",
       "role": "document_reference"
@@ -122,7 +121,7 @@
     "N28",
     "N29"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Given the G1 boundary-slice equivalence, independent complete duplicate-free corpora and G2 multiplicative weights, the evaluated global path sum equals the boundary sum of local kernel products plus the signed weighted evaluator residual. G3 is not assumed. A carrier-general theorem uses an explicitly supplied additive inverse; an integer theorem identifies each residual with (global Boolean indicator minus the conjunction of local indicators) times the product weight. Published grouped-list definitions and four proof terms are retained unchanged under a nested namespace; C1 reindexing and existing Omega finite-sum lemmas provide the independent-corpus bridge. A concrete typed example applies both new theorems with local total 63, global total 53 and residual -10, and explicitly refutes G3. A weighted cancellation witness retains nonzero pointwise defects despite zero total residual. Rust validates G1/G2 before independently computing global sum, product of local sums and residual; all 16384 integer/rational local/global evaluator cases agree exactly with executable Lean. This is finite conditional bookkeeping over supplied data, not a prediction of global verdicts from local reports, a real-exponential realization, an empirical corpus adequacy result or complete publication migration.",
   "statement_sha256": "8a7410c9af0d5694bed4838fec6989aecad6a76f102b61a8f2215229aabe81f4",

@@ -9,7 +9,7 @@
       "target": "bin:profile_preorder_and_generator_models"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -21,7 +21,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "53c45dd3f24d8eedd2b8ecf0f2f5d19abb39b0cf4cc6c784d4a3074fbcd2f2d4",
+      "content_sha256": "3759f513a649d40d939ef1eb2cfe6e22ed9ece2df2bc3a5f1d7be9a0c2323c68",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/visible_trace_and_component_gluing.md",
       "role": "document_reference"
@@ -59,7 +59,7 @@
     "N19",
     "N20"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Open after DER-16040. The sheet and trivial lifts have identical visible traces for every initial state and horizon, so no trace predicate classifies hidden two-step irreflexivity. Three overlapping three-slot probes and a separate anchor fit in six slots. Independent Boolean writes to the nine probe positions and anchor are equivalent to slot injectivity and require at least ten slots. Endogenous terms forcing the hidden distinction and independent allocation remain open.",
   "statement_sha256": "31e1958ee3c50d1a87298053f5e62bfcb6ecaa41e71f7c31a6ac4dce5adbf970",

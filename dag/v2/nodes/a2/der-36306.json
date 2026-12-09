@@ -72,7 +72,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Under the original growth_generates hypotheses, an empty demand list before growth becomes nonempty after growing by the indicated datum.",
   "statement_sha256": "293a9a5d7c5bf612aee0dc415cf7d165e3c3d261cf9f02131c73c91ea7f5c95a",

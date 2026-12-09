@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "fa216fcdf432eca3b8c8aa4447e9f68176322a317682ae8ff33171f75e9fa786",
+      "content_sha256": "a91561d2e8716d5ab2f1769cfaffe6b1a9a17f3c87d1f9e25d853bc8422541bf",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_502_integer_source_coding_bound.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6465b62af80e56f23a60b98c4b37574aa5e71024d9d55e5966374379e6df7667",
+      "content_sha256": "5eb9301c9b772fbf98a93a7907a1cf09b13e59506105a675b0e0292ecb41ea87",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_thousand/results.tsv",
       "role": "document_reference"

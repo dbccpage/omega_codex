@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/PrimitiveContextFloor.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/PrimitiveContextFloor.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.PrimitiveContextFloor",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_primitive_context_floor_verification.json",
@@ -49,12 +49,12 @@
       "target": "test:test_wdp_earlier_layers_suites"
     },
     {
-      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a125cf2d79262ac7218d4b0ea7d0a16dbf55cbd51b2aca6df4bc3360903b58d7",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/distinction.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_distinction"
+      "target": "file:distinction"
     },
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
@@ -63,13 +63,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
+      "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -106,7 +106,7 @@
     "N14",
     "N16"
   ],
-  "revision": 5,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/PrimitiveContextFloor.lean, establishes the primitive context floor showing that without an admitted context family a static readout cannot separate states within an observation fiber, whereas admitting a separating context step refines the observation kernel and preserves guarded non-collapse.",
   "statement_sha256": "01f52733946e1de00ef7dbb4b4bec0b2099fb22622d79c015101aa444ea14a70",
@@ -118,7 +118,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "context-separation-of-observation-fibers",
       "role": "primary",
-      "statement_sha256": "f7f7dad831353e0e844e69fa5c956b989acf290c975a41b211fc600a9628710a",
+      "statement_sha256": "01f52733946e1de00ef7dbb4b4bec0b2099fb22622d79c015101aa444ea14a70",
       "system": "MSC2020"
     },
     {
@@ -127,13 +127,13 @@
       "label": "Set theory",
       "review_slug": "context-separation-of-observation-fibers",
       "role": "secondary",
-      "statement_sha256": "f7f7dad831353e0e844e69fa5c956b989acf290c975a41b211fc600a9628710a",
+      "statement_sha256": "01f52733946e1de00ef7dbb4b4bec0b2099fb22622d79c015101aa444ea14a70",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Static readout identifies states in one fiber. A supplied context can separate them and the joint contextual readout refines the original kernel.",
-    "reviewed_statement_sha256": "f7f7dad831353e0e844e69fa5c956b989acf290c975a41b211fc600a9628710a",
+    "reviewed_statement_sha256": "01f52733946e1de00ef7dbb4b4bec0b2099fb22622d79c015101aa444ea14a70",
     "slug": "context-separation-of-observation-fibers",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

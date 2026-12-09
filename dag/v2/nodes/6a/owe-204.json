@@ -1,19 +1,19 @@
 {
   "artifacts": [
     {
-      "content_sha256": "5fc097cb168845b41dee0448b5ea1a812d8ae7aac0634ae5e6807a65d79ab0d8",
+      "content_sha256": "88b1514b4f5f26ad2724d83cd3662cfad115a8636fb70ff6e29307327b45aea1",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9127_lggr_i_f3_single_crossing.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "bd320371d5ffaf533624dc439cce560de6c410dfa93443d09f2cd98b47b83954",
+      "content_sha256": "c6715fcd7c496ea75f8853e88f39c284f167923e9bac4b320287ea602e051042",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/algebra.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d74b2d75d9fee1d8009d7b207b4772208781d70ca3255fc3ffcbf1b2253b14ea",
+      "content_sha256": "e15f36aa9ade181f86a46567c12ea8ad1dd146ffadf1f9e4b71e47caa071df24",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/external_hosts.md",
       "role": "document_reference"
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Supply a source-compatible real-analysis host and derive MeanValueOn for the intended activation curves from continuity on closed subintervals and differentiability inside them, with a checked match to DER-9125 derivatives and the paper interval. DER-9132 establishes the reversal only when that witness property is supplied; it constructs witnesses for one rational quadratic, not arbitrary curves. The endpoint spike demonstrates that interior differentiability and a sign pattern do not alone control endpoints. The original float64 curve and grid optimizer now have a Rust port and source-bound comparisons; their finite results do not discharge the analytic premise. No primitive derivation of the sign condition, empirical curve identification or complete F3 migration is asserted. Reconstruction: The derivation records the mathematical argument, its domain, and the remaining formal requirements. Reconstruction: On the Mathlib real host, continuity on the interval and differentiability in its interior construct MeanValueOn. The default capability and clipped defect satisfy these hypotheses on [0,1], and the two checked derivatives give the activation slope of DER-9125. Unrestricted clipping can violate the hypotheses.",
   "statement_sha256": "e6dd5347151a01a5a79e784ad4a9023f7c5cbdc54fcb6e64d5b7c75e8257671d",

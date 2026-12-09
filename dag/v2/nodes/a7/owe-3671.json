@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "9ebf3d145d3928eeb998bae58c31720fd5ed033fa76227b2a9b09c83f8e64482",
+      "content_sha256": "6a4c7b31b44b44675852e0eae28851fbecd59fc258e758b1c914554651c12101",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-33671. The two flux coordinates and three free edge coordinates give the finite chord-square census. The potential image is the flat class and each flux pair has N^3 assignments. Task is repair to a potential coboundary, comparison class is gauge-equivalent residuals of the fixed five-edge square over the same modulus, and cost counts nonzero edges. Class counts at prices 0, 1 and 2 are (1,3,0), (1,6,2), (1,9,6). DER-133 owns the structural repair bounds and DER-170 replays the full finite search. Recovered claim (medium value): Z_N, N in {2,3,4}: brute-force potential existence agrees with two-face criterion on all N^5 assignments; N^2 gauge classes each of size N^3; support price trichotomy matches. Legacy source: research/natural_sections/two_complex.py, quotient_mass.py, receipts/two_complex.json, receipts/quotient_mass.json. Listed in the legacy claim map legacy_2026-11-09/L57-research-13.map.json as L57-research-13/faces-repair-census; main carries only a special case or weaker form (DER-133 / check_chord_square_repair_census.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e9e5f489c0bb40712f62a8f8296d4ec1936174d31ba4ba0fa3b865702562e7fc",

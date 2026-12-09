@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/StakeMenuTransport.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/StakeMenuTransport.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.StakeMenuTransport",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/stake_menu_transport_verification.json",
@@ -26,12 +26,12 @@
       ]
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "19b5e69fe221753a790abd297633fdbb1ecd8078f27195782390f9b50109175a",
@@ -40,19 +40,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "e266b8dd096f163962e27d50eecc905c4e034303e63c8bfee0ea245f76f40ed4",
+      "content_sha256": "0716cae9a96e7834a4269bad65da7c549286ee36ba00f8ed3a45580761d84a3f",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/stake_menu_and_demand.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "9ca328675b40a06b6e231ddc557d424f5090f7d10ef27dc76243e5cc33e09dc1",
+      "content_sha256": "a62cc2abd1e1be78f40258765f13d22d045bd4433f751063bee86dac9f2270f9",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_16039_stake_menu_transport.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "57055c5e684b2c3354f44eab1afd500a5f0275a9006ccfd5c1cb7800b074f49c",
+      "content_sha256": "d9b7aa63454a8978ef8a548ff1cac2a052f8139494e5f8fa90f77a0206bac963",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/atlas_summaries/der_16039_stake_menu_transport.md",
       "role": "document_reference"
@@ -84,7 +84,7 @@
     "N30",
     "N32"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The pinned E2, E5, E6, E7 and E9 verdict functions induce apart and same readings. Cardinalities of finite well-formed marked-context profiles, orbit membership and class count are preserved by regime isomorphisms, giving reading_carried for every rule on every in-range pair. Adding the verdict function to the observable list distinguishes E3/E4 and E2/E7. For declaring an engine among the 144 members of allEngines, the least refined capability count is seven, attained by minEngineE1. A stake constant on increasing pairs transports HasDemand in both directions under every regime isomorphism. Apart on increasing pairs and Free otherwise is a concrete nonuniform stake satisfying that transport. The Rust census decides label agreement for all nine rules and three labels on both orbit bits of the empty observation, separates the observable lists of E3/E4 and E2/E7 by the verdict at that cell, reads a refined count on each of the 144 engine declarations with floor seven at minEngineE1, and reads the directional stake on the pairs (0, 1) and (1, 0); that census does not show profile cardinality or demand transport for every regime isomorphism.",
   "statement_sha256": "9da720cfe9b08f16f24d80752bdea7b92e5fef84d4bb17fc8101a61d5d48fce1",

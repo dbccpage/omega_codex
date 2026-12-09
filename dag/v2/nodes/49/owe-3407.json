@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Operads (general)",
       "review_slug": "disjoint-planar-context-interchange",
       "role": "primary",
-      "statement_sha256": "32b74135b664b603e70229646ce099a8268f23f1ed17f6ff6bb22d1044999a34",
+      "statement_sha256": "434eed32bec44895da2574883689574ff6afaf4a5f920027f5c5c97f743bf3e7",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Trees",
       "review_slug": "disjoint-planar-context-interchange",
       "role": "secondary",
-      "statement_sha256": "32b74135b664b603e70229646ce099a8268f23f1ed17f6ff6bb22d1044999a34",
+      "statement_sha256": "434eed32bec44895da2574883689574ff6afaf4a5f920027f5c5c97f743bf3e7",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "b4cfa1f49d74e0e4f14ecb70c9746e4e00fd3ee721ebeee4660d3fe7a9686931"
     },
     "rationale": "The original obligation and its recorded result both concern disjoint planar context interchange.",
-    "reviewed_statement_sha256": "32b74135b664b603e70229646ce099a8268f23f1ed17f6ff6bb22d1044999a34",
+    "reviewed_statement_sha256": "434eed32bec44895da2574883689574ff6afaf4a5f920027f5c5c97f743bf3e7",
     "slug": "disjoint-planar-context-interchange",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

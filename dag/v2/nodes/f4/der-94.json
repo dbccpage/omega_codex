@@ -38,7 +38,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "11650ea7e6c14a8d3c8b76c80d346880be561732f17f2f4f51feab68e9b91145",
+      "bound_sha256": "40c6e7a137b727fd7b7434efa869dd8a3756f83eafdaeda30aeb535c581a7e47",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/tests/test_cabello_parity_mutations.rs",
       "kind": "rust_check",
@@ -62,7 +62,7 @@
       "target": "test:test_cf_negative_mass"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -70,11 +70,11 @@
     {
       "content_sha256": "4435d05f04e935359ffa3d1941075e5a6a5ccd3ac3c267e75ecca3c5f780d01e",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Finite_Quantum_Fixtures.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "8658d4f65798802b81b4fafdf866e1bd573b500ffef3a15463b789143804c2f8",
+      "content_sha256": "c10d9262e946df52643afe3a4b31f5cd2bbbc7922d80c56568343de9705864c9",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/der_94_eschaton_shared_table.md",
       "role": "document_reference"
@@ -127,7 +127,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/CabelloParity.lean (core-only reconstruction of 19L57G1@217130a:research/p208b_contextuality_nonlocality/lean/ContextualityNonlocality.lean; structural obstruction over the class of Nat valuations, finite combinatorics only, not a Born-rule or Gleason result): on one supplied table of 18 rays in {-1,0,1}^4 and 9 contexts, every context is four distinct pairwise orthogonal rays under the integer dot product and every ray lies in exactly two contexts (contexts_distinct, all_contexts_orthogonal, all_rays_degree_two, decided); a double-counting identity for any context table (double_count) with degree two gives total context sum = 2 * ray sum (total_eq_twice_ray_sum), so no v : Fin 18 -> Nat gives every context the sum 1 (cabello_valuation_obstruction). The parity step reads the same table the orthogonality and degree checks read, which the source did not. Negative fixtures, decided: deleting context 8 leaves ray 6 at degree 1 (dropped_context_breaks_degree) and admits an explicit valuation with all eight remaining context sums 1 (dropped_context_valuation). Ray indices are reconciled with atlas WDP quantum.py:H020 by the coordinate map (x,y,z,w) -> (w,y,x,z) up to sign (h020_reconciliation, h020Index_injective).",
   "statement_sha256": "0019abe46332d3969a36c3d31fc4119be7b43dc87eb9e6b7062b75fbf49c38ea",
@@ -139,7 +139,7 @@
       "label": "Contextuality in quantum theory",
       "review_slug": "cabello-eighteen-ray-parity-obstruction",
       "role": "primary",
-      "statement_sha256": "86c1f477d1250939cd2f43a16c658481bbf7b7dd708d1804bbf25e7962230bfb",
+      "statement_sha256": "0019abe46332d3969a36c3d31fc4119be7b43dc87eb9e6b7062b75fbf49c38ea",
       "system": "MSC2020"
     },
     {
@@ -148,7 +148,7 @@
       "label": "Enumerative combinatorics",
       "review_slug": "cabello-eighteen-ray-parity-obstruction",
       "role": "secondary",
-      "statement_sha256": "86c1f477d1250939cd2f43a16c658481bbf7b7dd708d1804bbf25e7962230bfb",
+      "statement_sha256": "0019abe46332d3969a36c3d31fc4119be7b43dc87eb9e6b7062b75fbf49c38ea",
       "system": "MSC2020"
     },
     {
@@ -157,13 +157,13 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "cabello-eighteen-ray-parity-obstruction",
       "role": "secondary",
-      "statement_sha256": "86c1f477d1250939cd2f43a16c658481bbf7b7dd708d1804bbf25e7962230bfb",
+      "statement_sha256": "0019abe46332d3969a36c3d31fc4119be7b43dc87eb9e6b7062b75fbf49c38ea",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Nine contexts would require an odd total under a one-per-context valuation. Each ray occurs twice, forcing an even sum in the declared natural-valued model.",
-    "reviewed_statement_sha256": "86c1f477d1250939cd2f43a16c658481bbf7b7dd708d1804bbf25e7962230bfb",
+    "reviewed_statement_sha256": "0019abe46332d3969a36c3d31fc4119be7b43dc87eb9e6b7062b75fbf49c38ea",
     "slug": "cabello-eighteen-ray-parity-obstruction",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

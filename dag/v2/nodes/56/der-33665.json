@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
+      "file": "fm/lean/Derivations/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeTwo.Agent2ProbeOwners",
       "receipt_path": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.archive-004.json",
@@ -21,7 +21,7 @@
       ]
     },
     {
-      "content_sha256": "9ebf3d145d3928eeb998bae58c31720fd5ed033fa76227b2a9b09c83f8e64482",
+      "content_sha256": "6a4c7b31b44b44675852e0eae28851fbecd59fc258e758b1c914554651c12101",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md",
       "role": "document_reference"
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The archived successor is structurally aligned and lacks report-grounded dominance. On the numeric model with bound 2, fixed signature 9 and no refusal, scores 0 and 1 meet the threshold while 100 and 101 fail it. Adding 100 preserves order. A shift-invariant test cannot coincide with the model threshold on every score in this family.",
   "statement_sha256": "9e6c43500ad61b29d2e1933342e2a117076b254c3de4e0f2a898894561667051",

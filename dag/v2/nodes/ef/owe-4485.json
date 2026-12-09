@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "grading-degree-arithmetic",
       "role": "primary",
-      "statement_sha256": "e392856e8e7801a527cd037a3ce06ca8d35b7c746a3a064d57432b10a94e59b7",
+      "statement_sha256": "7ad236918ad2701c74d7c07595baba51e69d29359215402219605f0393e75715",
       "system": "MSC2020"
     },
     {
@@ -53,14 +53,14 @@
       "label": "Number theory",
       "review_slug": "grading-degree-arithmetic",
       "role": "secondary",
-      "statement_sha256": "e392856e8e7801a527cd037a3ce06ca8d35b7c746a3a064d57432b10a94e59b7",
+      "statement_sha256": "7ad236918ad2701c74d7c07595baba51e69d29359215402219605f0393e75715",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "matching_source": "DER-24485",
     "rationale": "Inherited subject classification from discharged source DER-24485.",
-    "reviewed_statement_sha256": "e392856e8e7801a527cd037a3ce06ca8d35b7c746a3a064d57432b10a94e59b7",
+    "reviewed_statement_sha256": "7ad236918ad2701c74d7c07595baba51e69d29359215402219605f0393e75715",
     "slug": "grading-degree-arithmetic",
     "status": "CURRENT",
     "topic_review": "identical-claim-text"

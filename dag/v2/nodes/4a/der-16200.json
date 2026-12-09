@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Computation/LocalTableau.lean",
+      "file": "fm/lean/Math/Computation/LocalTableau.lean",
       "kind": "lean_decl",
       "module": "Computation.LocalTableau",
       "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/LocalTableau.json",
@@ -25,12 +25,12 @@
       ]
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "53d465c58c5a1caff14f280ad97ff44643399121a25b456f1141c19d08b7fcf1",
@@ -39,19 +39,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
+      "content_sha256": "8649a52a936a213aa828ed929301ab81122f9caad0d89010bc3a6dce484bd727",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "dfd5fe82bd889b2cdcc8745a8ff03bf4a2b1d4ef3f1eb8fa56c48294fe9b6a16",
+      "content_sha256": "b2def5e5e1eb681c6af2c8d51ce1779b58bea3bef26fac1ac50be43c94deeb49",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16200_local_tableau.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "1ee1967d73c2c39614a7c19ffcb83f34ca4384824712d28340a05f5ec16c51b7",
+      "content_sha256": "228713f7797a01477af59d400b40a19464caf7adc10586e73f34f824d1b420c6",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/atlas_summaries/der_16200_local_tableau.md",
       "role": "document_reference"
@@ -80,7 +80,7 @@
   "research_map_refs": [
     "N01"
   ],
-  "revision": 5,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For any bounded-tap Boolean tape, the compiled CNF has a model iff a branch sequence accepts after the declared clock. Its clause count is at most w+t*w*2^(k+1)+1 with gate clauses of width at most k+2. The Rust census reads gate clause counts and widths on input lists of length 0, 1, and 2, and on one machine of width 2, tap length at most 1, and clock at most 2, where a compiled model exists exactly when some branch sequence accepts and the clause count obeys that bound; that census does not decide the claim for every machine.",
   "statement_sha256": "7042d15ea2f7601281204e32581cc1a60f5156a4984304422e007621d96a74f0",

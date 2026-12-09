@@ -28,13 +28,13 @@
       "target": "bin:check_grade_one_finite_fixtures"
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ce71aa4bd41590067da56f700e4f6ac2fe2037862264a41b2ce343ce67a1116b",
+      "content_sha256": "4a89c4f743593c6c5029fdc59cb7cfa569ff036d267575e61a03bf6d53cb95ad",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md",
       "role": "document_reference"
@@ -65,7 +65,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The recovery law forces the lift to be injective. For labelled sets of sizes a and b the number of pairs is falling(b,a)·(a+1)^(b−a), using truncated natural subtraction and falling(b,a)=0 when a>b.",
   "statement_sha256": "33442b0fe3b59c6aad3816a8c567bbc41e551e3efddc4644cdf83496f8e7c532",

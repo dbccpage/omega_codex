@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16461. Recovered claim (medium value): Filtered filled triangle over F2: column reduction pairs (1,3),(2,4),(5,6) with gap 2; pages r=1,2 keep all 7 cells, page r=3 keeps only vertex 0; differentials square to zero. Read in fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/FilteredPages.lean (sha256 b70a77008c38), pos_square_zero, pos_pages_recomputed. A check exists (level_engine/FilteredPages.lean:pos_pages_recomputed) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "9201205c231adf99e4a4c28b843df804bac802a0098d29ede56d43b2d1198f5b",
@@ -44,7 +44,7 @@
       "label": "Algebraic topology",
       "review_slug": "filled-triangle-persistence-pairing",
       "role": "primary",
-      "statement_sha256": "e30095c434d636d6b0c698cd9de1c9b8fa946a43ad89018b06fdd70f48de5d6f",
+      "statement_sha256": "9201205c231adf99e4a4c28b843df804bac802a0098d29ede56d43b2d1198f5b",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "filled-triangle-persistence-pairing",
       "role": "secondary",
-      "statement_sha256": "e30095c434d636d6b0c698cd9de1c9b8fa946a43ad89018b06fdd70f48de5d6f",
+      "statement_sha256": "9201205c231adf99e4a4c28b843df804bac802a0098d29ede56d43b2d1198f5b",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "015f624860167520e229eee0e22c1fe258afb13510ea295ee206d264a4cf339c"
     },
     "rationale": "The original obligation and its recorded result both concern filled triangle persistence pairing.",
-    "reviewed_statement_sha256": "e30095c434d636d6b0c698cd9de1c9b8fa946a43ad89018b06fdd70f48de5d6f",
+    "reviewed_statement_sha256": "9201205c231adf99e4a4c28b843df804bac802a0098d29ede56d43b2d1198f5b",
     "slug": "filled-triangle-persistence-pairing",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

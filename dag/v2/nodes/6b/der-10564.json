@@ -17,23 +17,23 @@
       ]
     },
     {
-      "bound_sha256": "56f434898e8b1b23c49ab118a147df9bd32202dafc6120eee547a688a5b7b3b0",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a700450b950495b1a0f664599d812f78ca47e6b5cc98867d7233af98972a56f0",
+      "crate": "workspace",
       "file": "code/rust/tests/cw_synthetic_trials.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:cw_synthetic_trials"
+      "target": "file:cw_synthetic_trials"
     },
     {
-      "content_sha256": "3d486daf8e66fe052fbd9200d2ebdc5fcac1c309ef50f717949c405f099c8595",
+      "content_sha256": "2402e5dc8a411d9a8df999764c1e3004b0dc565cf463e305a4e3e5ad78456f20",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10563_synthetic_trials.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -55,7 +55,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For 0 through 3 states, each two-valued report labelling, and each table of allowed actions with two actions per state, every report fibre has a common allowed action exactly when some policy that reads only the report picks an allowed action in every state. The cases number 1 + 2 * 4 + 4 * 16 + 8 * 64 = 585. On two states with one report, the allowed table 9 has neither and the table 5 has both. With the reports split by labelling 2, the table 9 has both. These are finite identities in CognitiveWarfare.SyntheticTrials. The fibre criterion stays at DER-117.",
   "statement_sha256": "9856ad7a02b31ca70bee15a05e75971e07e48532d55b942a128e7a8c48a22424",

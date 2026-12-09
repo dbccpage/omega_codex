@@ -16,9 +16,9 @@ PostgreSQL is the default store for [`omega_memory.py`](../../apps/codex_search/
 
 ---
 
-## 2. Dual-Schema Layout Inside Local PostgreSQL (`omega_codex`)
+## 2. Tri-Schema Layout Inside Local PostgreSQL 19 (`omega_codex`)
 
-One PostgreSQL database hosts two complementary schemas populated together in a single transaction by `PostgresGitDagSync`:
+PostgreSQL 19.0 (`127.0.0.1:5432/omega_codex`, with `vector 0.8.7` and `btree_gist 1.9`) hosts three complementary schemas:
 
 ### 2.1 `codex_studio` — 6NF / DKNF-Style Temporal Core (Zero `NULL`, Zero `ARRAY`, Zero Triggers)
 
@@ -36,7 +36,7 @@ Defined by Alembic migrations `0001_codex_studio_6nf_core` and `0002_corpus_and_
 - **Entity & revision anchors:** `snapshot_rev(rev_seq, rev_sha256, parent_rev_seq, recorded_at)`, `dag_node(dag_id, created_at)`, `term(term_id, statement, source_rev_seq, created_at)`.
 - **18 SCD Type 2 temporal relvars** (`valid_during TSTZRANGE` half-open `[t0, infinity)` with `btree_gist` `EXCLUDE USING gist` non-overlapping constraints and generated `is_current` column; `17` populated on every `CorpusSnapshot` ingest, with `node_embedding` populated separately):
   - Core (`0001`): `node_presence`, `node_stage`, `node_statement` (with `GIN` `statement_tsv`), `node_bucket`, `node_readiness`, `node_embedding` (`vector(384)` HNSW), `dag_edge`, `node_term_link` (`holds_on` / `supplies_terms`), `node_obligation`, `proof_anchor`, `artifact`.
-  - Corpus & Atlas (`0002`): `term_definer`, `node_title`, `node_code`, `node_source_layer`, `node_status_detail`, `node_source_bucket`, `atlas_document` (ingesting top-level `atlas/*` descriptors).
+  - Corpus & Atlas (`0002`): `term_definer`, `node_title`, `node_code`, `node_source_layer`, `node_status_detail`, `node_source_bucket`, `atlas_document` (ingesting the `25` `atlas/documentation/` descriptors with legacy `atlas/*` fallback).
 - **Range-partitioned immutable receipt ledger:** `receipt` partitioned monthly by `verified_at` (`receipt_2026_10`–`receipt_2027_01`, `receipt_default`).
 - **Operational functions & views:** `artifact_receipt_freshness_at(TIMESTAMPTZ)`, `v_artifact_receipt_freshness`, `kwik_kwio_as_of(TIMESTAMPTZ)` (demotes `green` to `yellow` when any bound artifact is stale/missing), `v_kwik_node_knowledge`, `v_kwio_node_obligations`, `v_kwio_llm_gap_queue`, `v_long_rectangle_live`, `v_corpus_parity_summary`.
 
@@ -98,3 +98,29 @@ Key safeguards in [`postgres_git_dag_sync.py`](../../apps/codex_search/atlas/inf
 - **Read side (`PostgresDagQueries` & `PostgresResearchMemoryStore`):** Every query (`get_result`, `get_dependencies`, `get_edge`, `verify_locators`, `search`, `work_queue`, `build_packet`, `embedding_delta`) pins to a `published` snapshot (`is_published = TRUE`). When `card_json` is populated on `claim_versions`, `_dag_cards_on_conn()` asserts exact field parity between `card_json` and indexed relational columns before returning the card; older snapshots without `card_json` hydrate legacy cards via `_hydrate_legacy_dag_cards()`.
 - **RRF ranking alias:** PostgreSQL search ranks via Reciprocal Rank Fusion (`hybrid_search_claims_filtered`). Returned hits expose `ranking_method: "RRF"` and populate `bm25_score` solely as a compatibility alias marked `bm25_score_is_compatibility_alias: True`.
 - **No `omega_library` / worker side effects:** `sync-dag` never modifies `omega_library` tables (managed separately by [`apps/codex_search/pg_library/`](../../apps/codex_search/pg_library/cli.py)), never invokes OpenAI or FastEmbed, and reports `paper_ingestion_started: False` and `embeddings_generated: 0` in its output receipt.
+
+---
+
+## 5. `codex_derivations` — Zero-NULL Category-Theoretic Derivation Store (`pgvector` + `GIN`)
+
+Defined in [`codex_derivations_schema.sql`](../../apps/codex_search/atlas/codex_derivations_schema.sql) and populated from all `11,416` files under `dag/derivations/` plus `dag/derivation_dag.json` (`4,802` claims, `11,231` edges) and `dag/derivations/lean_receipt_relocations.json` by [`operations/dag/derivations_pg_prep.py`](../../operations/dag/derivations_pg_prep.py):
+
+### 5.1 Category-Theoretic Structure & Strict Zero-NULL Totality
+
+Every column across all 15 tables in `codex_derivations` is constrained `NOT NULL` (`0` nullable columns verified via `information_schema.columns`) with zero triggers:
+
+1. **Finite Discrete Domain Catalogs (6 tables):** `category_catalog` (`45` categories from `dag/derivations_layout.json` + `root`), `artifact_type_catalog` (`18` closed file/artifact types partitioned by `media_class IN ('text','binary')`), `naming_status_catalog` (`canonical_claim_md`, `canonical_special`, `canonical_snake_case`, `legacy_nonconforming`), `section_kind_catalog` (`7` section kinds), `morphism_kind_catalog` (`10` typed morphism kinds separating deductive edges from provenance/relocation bindings), and `embedding_model_catalog` (`fastembed-bge-small-en-v1.5`, `384` dims).
+2. **Objects `Ob(C)` & Text/Binary Coproduct:**
+   - `derivation_object` (`fillfactor = 90`): narrow hot metadata row per file keyed by deterministic UUIDv5 `object_id` and unique `DRV-...` `canonical_code`, keeping `normalized_slug`, `file_extension`, `category_code`, `artifact_type_code`, `naming_status_code`, `content_sha256`, `byte_size`, and `ingested_revision`.
+   - `derivation_text_body` (monomorphism into `derivation_object` for the `11,296` UTF-8 text objects; zero NULL `body_text`; stored `GENERATED ALWAYS` `fts_doc TSVECTOR` + `metadata_jsonb JSONB`).
+   - `derivation_binary_meta` (disjoint monomorphism for the `120` binary objects—PDF, PNG, GZ, SAT binary—avoiding nullable text columns).
+   - `derivation_section`: `63,123` parsed Markdown headings, 5-field claim blocks, `countermodel:`/`obstructs:` lines, and concise JSON receipt summaries with `text_sha256` and generated `fts_doc`.
+   - `derivation_embedding`: content-addressed `public.vector(384)` store keyed by `(text_sha256, model_code)` with `HNSW (vector_cosine_ops)` (`m = 16, ef_construction = 64`), decoupling vectors from file moves.
+   - `dag_claim_object`: all `4,802` canonical claims with generated `fts_doc`.
+3. **Morphisms `Hom(A, B)`:** `dag_morphism` (`11,231` claim-to-claim morphisms), `derivation_claim_morphism` (`10,854` file-to-claim functorial bindings across `owns_claim`, `receipt_for_claim`, `cites_claim`, and `ledger_mentions_claim`), and `object_relocation_morphism` (`1,308` historical path transport links into `dag/derivations/`).
+
+### 5.2 Fast Writes (`COPY` Staging) & Indexed Reads (`GIN`, Covering B-Tree, `HNSW`)
+
+- **Write path:** `derivations_pg_prep.py` streams rows via PostgreSQL `COPY ... FROM STDIN` into `ON COMMIT DROP` temporary staging tables and reconciles inside one transaction via set-based `INSERT ... ON CONFLICT DO UPDATE` and orphan cleanup (`11,416` objects, `63,123` sections, `4,802` claims, and `22,085` morphisms loaded cleanly).
+- **Index coverage:** Every foreign key is indexed, `derivation_object` has covering `INCLUDE` B-tree indexes, `derivation_text_body`/`derivation_section`/`dag_claim_object` carry `GIN (fts_doc)` and `GIN (metadata_jsonb jsonb_path_ops)`, and `derivation_embedding` carries `HNSW (embedding vector_cosine_ops)`.
+- **Hybrid SQL functions:** `codex_derivations.search_text_derivations(...)` (GIN FTS + category/type filter) and `codex_derivations.search_hybrid_sections(...)` (60-rank RRF combining GIN FTS and HNSW cosine similarity).

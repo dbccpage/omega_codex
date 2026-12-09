@@ -35,7 +35,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -43,12 +43,12 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
       "content_sha256": "493b6b411c1216479da1e264c1678d7ca070560011b6ffc53bfe116298aaae5a",
@@ -57,21 +57,20 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d6fb90d998479eef3c253fd8cf5ccf69d85a6aed7d5e27ae7611ab605d0a5f6f",
+      "content_sha256": "a33ac8cdcbc7a0026f41acc52b7a19d6621f42e4c66615f64f60854f0beeecd6",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0646_wdp_gb21_local_observation_completion_blind_collision.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "1a3c126df543508a6bbb030f211805abc5cdb4191e6bf4ab1e79d3be1e030cc3",
       "kind": "local_disk",
-      "path": "code/rust/wdp_genesis_bridges/local_observation.rs",
+      "path": "code/rust/src/wdp_genesis_bridges/local_observation.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -108,7 +107,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp gb21 local observation completion blind collision formalizes exact relations verified by Lean theorems decoder_iff, blind_observer_collision over declared finite carriers.",
   "statement_sha256": "ac9d3751bb66b1611e57615520c35d6b358c39f08675461d4a30b679ea2f7025",

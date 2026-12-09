@@ -17,7 +17,7 @@
       ]
     },
     {
-      "content_sha256": "7cca26ebc212af1a5952a35bf038467e9698293b4b7cbd1145163b22285a4b28",
+      "content_sha256": "fa975d5f44a1c32ea7894bad3852003696636b08f6092b4acf0c554c4d29ae28",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
       "role": "document_reference"
@@ -35,7 +35,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b5c56aebbbb3cf6e05751e0611510964538750f38a9efbf4b000d683fb6ec719",
+      "content_sha256": "3f9660c13db7c7753bbd327b11af7d7567dafaab9a617a4b9ed4add550f0ae9b",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/units/PFP-31.map.json",
       "role": "document_reference"
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "A profitable unilateral change contradicts the requirement that every deviation have nonpositive gain. At (a,x) the first player can change to b for payoff 5 instead of 3.",
   "statement_sha256": "a1b778fdb7d9c5c43d4d1bccaedc1a1cc59482a3351c00d0a4292a67430b81ed",

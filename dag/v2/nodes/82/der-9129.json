@@ -5,7 +5,7 @@
         "propext",
         "Quot.sound"
       ],
-      "file": "fm/lean/WitnessedDifference/ExpertAggregation.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/ExpertAggregation.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ExpertAggregation",
       "receipt_path": "dag/derivations/09_information/der_9129/evidence/lean.json",
@@ -39,7 +39,7 @@
       ]
     },
     {
-      "bound_sha256": "b959c3791577703de4154f47e292d21d57163941f95d5af08d9297a1e4633226",
+      "bound_sha256": "d4648d5e312f3fdd086bffa16e8935dfcbbcdba506169c5c0ed2f8d6202bf4bb",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_expert_aggregation.rs",
       "kind": "rust_check",
@@ -61,19 +61,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "bb15f9272ff637668d901556cc9ea014f1462759bbe5c0451906406939cf6302",
+      "content_sha256": "688a8bf444a0c84fe5ced26db134d8eda34ebc985bb4bc24321d1ed0c2dbacde",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9129_lggr_i_f5_expert_aggregation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "cca96b5eae810cd505b91ad51b9ad9885c2e6301e6d8e0281f92a7c428eb3925",
+      "content_sha256": "43c43ac3943be2f2e45a98c05005005ae6cdcf71f51daf7308fdcfd9141a2b99",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9129/evidence/source_custody.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6ef930da6afd50ac7651e5dd631324d585a77db37deaa3047ccd619f9b351a86",
+      "content_sha256": "776bf9c2be847cee537b4568d473fd193a6837e683f28b30168a4a5b8868b92f",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9129/evidence/validation.json",
       "role": "document_reference"
@@ -107,7 +107,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The published F5 statement remains engineering positioning. For the actual binary decision helpers, arbitrary finite reports with nonnegative weights and positive total over a supplied decidably ordered field have score in [0,1]; all-hard-accept implies weighted-vote accept for threshold at most one. Consequently hard conjunction has no more false accepts and no fewer false rejects than the vote on any finite labeled sample with those premises. Positive common weight scaling preserves exact score. The same asymmetric source reports with opposite truth labels give strict opposite total-error preferences, excluding uniform accuracy dominance. Twenty-four Lean declarations reuse finite sum/scaling lemmas and Lean core countP monotonicity. Rust preserves exact verdict types, validation order, empty/zero-total distinctions and inclusive threshold; its bounded census agrees with actual Lean on 7770 cases. This is neither an empirical superiority claim nor a comparison theorem for normalized PoE distribution ranking. No LGGR deletion is authorized.",
   "statement_sha256": "d3d0e374268cb8e02be7e57cbdcc96dcd3cd6d360914ad473fb887583ffaf3dd",

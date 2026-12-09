@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Math/SnfRetirement/BqnfSlice.lean",
+      "file": "fm/lean/nf/SnfRetirement/BqnfSlice.lean",
       "kind": "lean_decl",
       "module": "SnfRetirement.BqnfSlice",
       "receipt_path": "dag/derivations/10_snf_retirement/evidence/lean_receipts/bqnf_slice_verification.json",
@@ -16,7 +16,7 @@
       ]
     },
     {
-      "bound_sha256": "b9db4ae8b38cada8504c86039ae416062883d36133daad2739d38b8ee725ba61",
+      "bound_sha256": "17407232f74911f29b5fdf58bcd33e29dee2708a50f9d8475cdd4df661e52f19",
       "crate": "checks_g03",
       "file": "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs",
       "kind": "rust_check",
@@ -30,13 +30,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "f1e35064a9063a4cf3232f4d833bb57753ab74eda2dee2c9931c185276ae4e2c",
+      "content_sha256": "81f616e04029e605e94c034ec2bb41a340e84054d0f57fc9138de57bd59238c8",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f13bdb6a42f8d3bcf94dfbc8886522147c3fa325eb721a070ac571f412093b80",
+      "content_sha256": "98483b39c9a39bbc8d5d8939071df1dbf7108924529b471500da8a0e1a2c1f90",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
       "role": "document_reference"
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The conjunction of d1_d0_of_declared_face (d1 composed with d0 is zero on a declared face) with the closed fact that the one-row lists (North, 0) and (North, 1) have different group sums. The theorem does not relate the two conjuncts: d1 does not take rows as input, so it records only that face nilpotence carries no information about a grouped sum. This is d1_d0_does_not_determine_group_sum in fm/lean/Math/SnfRetirement/BqnfSlice.lean, a faithful port of the source statement. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341.",
   "statement_sha256": "0b164669cf0d6efa0dbcee53b014165db703c3cf97a95be988c7f87023fd32a3",
@@ -71,7 +71,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "face-boundary-identity-and-unequal-group-sums",
       "role": "primary",
-      "statement_sha256": "d6c74011fd9e6da42b307f7689723f6a4f6b22240f7ac7b4368604c53cbe0af6",
+      "statement_sha256": "0b164669cf0d6efa0dbcee53b014165db703c3cf97a95be988c7f87023fd32a3",
       "system": "MSC2020"
     },
     {
@@ -80,13 +80,13 @@
       "label": "Database theory",
       "review_slug": "face-boundary-identity-and-unequal-group-sums",
       "role": "secondary",
-      "statement_sha256": "d6c74011fd9e6da42b307f7689723f6a4f6b22240f7ac7b4368604c53cbe0af6",
+      "statement_sha256": "0b164669cf0d6efa0dbcee53b014165db703c3cf97a95be988c7f87023fd32a3",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The checked conjunction contains one face identity and two different one-row sums. There is no row-to-cochain map in this declaration.",
-    "reviewed_statement_sha256": "d6c74011fd9e6da42b307f7689723f6a4f6b22240f7ac7b4368604c53cbe0af6",
+    "reviewed_statement_sha256": "0b164669cf0d6efa0dbcee53b014165db703c3cf97a95be988c7f87023fd32a3",
     "slug": "face-boundary-identity-and-unequal-group-sums",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

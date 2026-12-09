@@ -17,15 +17,15 @@
       ]
     },
     {
-      "bound_sha256": "3fef2539b41047c85196ddb83846c77fe897686a575445ac2bebe7fa58408edb",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "9b7aa30613fe6363298af4c27a41d50d9e395fe931f1181161711edef043e802",
+      "crate": "workspace",
       "file": "code/rust/tests/rational_lorentz_boost.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:rational_lorentz_boost"
+      "target": "file:rational_lorentz_boost"
     },
     {
-      "content_sha256": "0ac4e5de6f55fbe3a18d649f2fdbe6e0956d16b1ca8bc4bcc67a524aff1bc8af",
+      "content_sha256": "3744291a8b3f59e04d930394651cef0d33ad47511c335154252760da714fd107",
       "kind": "local_disk",
       "path": "dag/derivations/11_registered_modules/rational_lorentz_boost/README.md",
       "role": "document_reference"
@@ -72,7 +72,7 @@
       "label": "Special relativity",
       "review_slug": "normalized-rational-boost-preserves-the-supplied-interval",
       "role": "primary",
-      "statement_sha256": "a76d2fe1beafd5ffddf1b73b47c475067f50f93c6021c44680366520fbf13359",
+      "statement_sha256": "91ad8a7c1ef2095c97b8a3343ed41462dbb588a1f1d882a6a8fb2697e5bc81a6",
       "system": "PhySH"
     },
     {
@@ -81,13 +81,13 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "normalized-rational-boost-preserves-the-supplied-interval",
       "role": "secondary",
-      "statement_sha256": "a76d2fe1beafd5ffddf1b73b47c475067f50f93c6021c44680366520fbf13359",
+      "statement_sha256": "91ad8a7c1ef2095c97b8a3343ed41462dbb588a1f1d882a6a8fb2697e5bc81a6",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The quadratic interval is invariant under the stated map with coefficient normalization a squared minus b squared equal to one.",
-    "reviewed_statement_sha256": "a76d2fe1beafd5ffddf1b73b47c475067f50f93c6021c44680366520fbf13359",
+    "reviewed_statement_sha256": "91ad8a7c1ef2095c97b8a3343ed41462dbb588a1f1d882a6a8fb2697e5bc81a6",
     "slug": "normalized-rational-boost-preserves-the-supplied-interval",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -5,7 +5,7 @@
         "propext",
         "Quot.sound"
       ],
-      "file": "fm/lean/WitnessedDifference/LggrIDiagnosticQuotient.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/LggrIDiagnosticQuotient.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrIDiagnosticQuotient",
       "receipt_path": "dag/derivations/09_information/der_9116/evidence/lean.json",
@@ -36,19 +36,18 @@
       ]
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
-      "bound_sha256": "e1478052cc764d3e25ead5d665392fc9bf92165dc6ed5bf5bf67d03d4f8a2437",
+      "bound_sha256": "65420e3d29b1da108b0c3c6f1a5d5d3a6b3e013d77f283bd74d3a546b41599ea",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lggr_diagnostic_quotient.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_diagnostic_quotient.json",
       "role": "rust_check",
       "target": "test:test_lggr_diagnostic_quotient"
     },
@@ -67,13 +66,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "e3d675f70e3f2682304474045766def582a596067b8abaaa540ec6e38b40e605",
+      "content_sha256": "1a33809368f675f64378df58548dca4b2e1585bf710669fbac76bed2ceb0d0bb",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9116_lggr_i_e12_diagnostic_quotient.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5e5eb7fbb20188a3d00e693da0e26b6c8892ae6f9f05bb8c03c1fe3aac9e5846",
+      "content_sha256": "9ebacf0e9056a503d8d37e56c755bd112b09a0bbb6f836b7c802ece43d63d140",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9116/evidence/source_custody.json",
       "role": "document_reference"
@@ -111,7 +110,7 @@
     "N28",
     "N29"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Complete E12 diagnostic quotient sufficiency for the full five-field packet: signed delta, NGD, PGD, ZDR and EGD. All source definitions, the original existential proof and root delegation are retained unchanged after LF normalization. Four finite source proof terms are replaced constructively without changing their statements; the complete original leaf and its quotient prerequisites remain preserved and replayed historically. The active generic criterion reuses current Omega unary_descends_iff on the exact E4 source setoid. Explicit source/Omega packet and relation maps, inverse quotient maps, factor computations and uniqueness connect the full claim to current Omega delta_determined_by_diag_class and unaryFactor machinery. Twenty-one active declarations are checked: seven axiom-free and fourteen using only propext and Quot.sound. Independent Rust uses all five packet fields and the existing finite factor constructor, with deliberately reversed target enumeration. Actual Lean replay checks eight packets, all 64 ordered pairs and 256 Boolean readouts; exactly 16 descend through the diagnostic quotient. The four diagnostic classes can carry a three-valued packet; packet equality need not recover the dashboard. Factorability alone does not establish truth on the traces. No empirical evaluator adequacy, arbitrary evaluator input or complete publication-migration claim.",
   "statement_sha256": "d6b5ca5391eb12d4414afdcaf5186c8988d945e5dbbfe027ecfd47bbaecb42b5",

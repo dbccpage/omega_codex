@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "7bc2a0552aeb250d8fdc75646bc0458ea213574b6f593e4ec1742f9db22d8420",
+      "content_sha256": "2e060865bccb81b7796990969a60eb101146843fcbc1a964dba16620e550c83e",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0597_wdp_ch20_relative_completeness_observer_indexing.md",
       "role": "document_reference"

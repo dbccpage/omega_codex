@@ -3,7 +3,7 @@
     {
       "content_sha256": "024abf5c436413b98bce75dd0cc59cd5f9ca8a0c37497030645afdf856a93da7",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/PrimitiveDifferenceLggr.lean",
+      "path": "fm/lean/Archive/PrimitiveDifferenceLggr.lean",
       "role": "document_reference"
     }
   ],

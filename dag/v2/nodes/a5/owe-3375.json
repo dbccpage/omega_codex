@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16457. Recovered claim (medium value): For S3-valued links on the tetrahedron boundary, the ordered product of the four face holonomies (with tails) is the identity (non-abelian 2-holonomy closure); own_neg fails. Read in fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ClosedFaces.lean (sha256 d699e4834828), pos_closed, pos_faces_match. A check exists (level_engine/ClosedFaces.lean:pos_closed) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "732c8799c8770a8a2d6805e8431374c51f6f5933cd7a18b742aa700a10e2d4db",
@@ -44,7 +44,7 @@
       "label": "Algebraic topology",
       "review_slug": "ordered-tetrahedral-face-holonomy",
       "role": "primary",
-      "statement_sha256": "1a066a77739e4d38cf1a64de30e4a81c63afccfc8917ee07fc8f01f3b52a2758",
+      "statement_sha256": "732c8799c8770a8a2d6805e8431374c51f6f5933cd7a18b742aa700a10e2d4db",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Group theory and generalizations",
       "review_slug": "ordered-tetrahedral-face-holonomy",
       "role": "secondary",
-      "statement_sha256": "1a066a77739e4d38cf1a64de30e4a81c63afccfc8917ee07fc8f01f3b52a2758",
+      "statement_sha256": "732c8799c8770a8a2d6805e8431374c51f6f5933cd7a18b742aa700a10e2d4db",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "5810243d01dfaefe513f65c09a4b0587dd57fceea2821da23b5210a757462549"
     },
     "rationale": "The original obligation and its recorded result both concern ordered tetrahedral face holonomy.",
-    "reviewed_statement_sha256": "1a066a77739e4d38cf1a64de30e4a81c63afccfc8917ee07fc8f01f3b52a2758",
+    "reviewed_statement_sha256": "732c8799c8770a8a2d6805e8431374c51f6f5933cd7a18b742aa700a10e2d4db",
     "slug": "ordered-tetrahedral-face-holonomy",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

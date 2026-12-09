@@ -3,11 +3,11 @@
     {
       "content_sha256": "bae0816fb203dc228c031a9f89ebf63e44adcfbaa84e9e4421c0872381462c8b",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/FlatLossAndCurvature.lean",
+      "path": "fm/lean/Archive/FlatLossAndCurvature.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218",
+      "content_sha256": "510164bdd80d8ba36102e683d00df9fa4dae84def51bba0fa0b9a915bba5bc2d",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_two_agent_5/README.md",
       "role": "document_reference"

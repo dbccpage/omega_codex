@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/LggrIPacketInsufficiency.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/LggrIPacketInsufficiency.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrIPacketInsufficiency",
       "receipt_path": "dag/derivations/09_information/der_9117/evidence/lean.json",
@@ -31,19 +31,18 @@
       ]
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
-      "bound_sha256": "d3c8c85fa88c02d10f22a3f3e7912d402f44f46449e2d99061d7398fe93de822",
+      "bound_sha256": "9993f008ab6f112739ed570cc77d660ade44c10a489ab950f8fd34cf1ff29df5",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lggr_packet_insufficiency.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_packet_insufficiency.json",
       "role": "rust_check",
       "target": "test:test_lggr_packet_insufficiency"
     },
@@ -62,13 +61,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "cb18d1b26773e2ab13be87fd1aed133d373c75b489a77ad2f6a6c7ffc3e7465b",
+      "content_sha256": "3816840e8e0d5df91f38b05d53a8ebae4212d0333620f6e483822732e5da8cf7",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9117_lggr_i_e13_packet_insufficiency.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "785c3831119fca6c7f9d9b5fe40b21d3a46a43fb0b00c9e0a5a93fde6ebfb20c",
+      "content_sha256": "bdf8c75909b9e224c353ec046efefdf313c896b671bdfd844e3c030ca358d2f2",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9117/evidence/source_custody.json",
       "role": "document_reference"
@@ -103,7 +102,7 @@
     "N28",
     "N29"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "E13 full defect-packet non-sufficiency: the exact source triples 111 and 000 have equal signed delta, NGD, PGD, ZDR and EGD fields, while both local and global verdicts differ. All five source leaf statements and the published root are retained; four leaf proof terms and the root are reused verbatim after LF normalization. One finite proof is adapted constructively; the complete original leaf and its E12 quotient prerequisites are preserved and replayed historically. Full-packet/delta/kind bridges reuse current Omega delta_not_determine_local, delta_not_determine_global and kind_eq_iff_delta_eq; named-witness transport keeps both inequalities. Source and Omega no-factor theorems exclude any packet-to-Bool readout recovering either verdict on all eight traces. Sixteen active declarations are checked: fifteen axiom-free and one using only propext. Rust checks all 64 ordered pairs, the six diagnostic collisions, all eight Boolean readouts on the three legal packet values, and rejects malformed packets. The source theorem named local_pass_count is an individual Boolean-verdict claim, not a general list-count or empirical sufficiency theorem. Published papers remain unchanged; no LGGR deletion or complete publication migration is certified.",
   "statement_sha256": "ee96c76965b591ff139f3b0c2ef992f4bdbe6eb3d4a4e963329c1d5859c2845d",

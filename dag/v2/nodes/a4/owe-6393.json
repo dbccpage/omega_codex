@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -26,7 +26,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-12601. In one spatial dimension in Lean (interval_dilate, dilate_cone_iff, dilate_keeps_interval_iff, interval_not_function_of_cone, dilation_fixture); the two-dimensional fixture below and the Euclidean/Manhattan split are Rust checks there. Recovered claim (low value): Positive spacetime dilation (t,x)->(L t, L x) preserves the cone order but scales the interval by L^2; fixture c=1,t=1,x=(1,1),L=2: l1 radius 2, euclidean radius^2 2, interval -1 -> -4. Causal order alone fixes neither scale nor isotropy. Legacy source: workflows/wf20_derivation_loop_with_lift_grants/pilots/relational_spacetime/finite_checks.py:causal. Listed in the legacy claim map legacy_2026-11-10/PFP-55.map.json as PFP-55/po035-dilation-cone-order; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "42a9db7c210ab78f47db2ca3e0d7a5f551ee950ccebcf95ed131226d993d51cc",
@@ -56,7 +56,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-12601",
       "edge_note_sha256": "7e07102781d890a51f53d046afb2e1313090275c3f04d98e4e38263c89b5f84d",
-      "statement_sha256": "21e27a8b3d3df8dd255715734fafb3e81d0680ce84913b5c0aa0d5cab128e4b3"
+      "statement_sha256": "8d7a877bbb65a7ceb80067e08426b0d13443512c5c892b72f8dc4523b0197a0f"
     },
     "rationale": "Lean proves the stated scaling and cone identities in one spatial dimension. The two-dimensional and alternative-cone examples have exact Rust checks.",
     "reviewed_statement_sha256": "42a9db7c210ab78f47db2ca3e0d7a5f551ee950ccebcf95ed131226d993d51cc",

@@ -19,12 +19,12 @@
       ]
     },
     {
-      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a125cf2d79262ac7218d4b0ea7d0a16dbf55cbd51b2aca6df4bc3360903b58d7",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/distinction.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_distinction"
+      "target": "file:distinction"
     },
     {
       "content_sha256": "912c99e2bbec1bde421819117e50034a62a8df5d002057c4ab18c5b79e089de1",

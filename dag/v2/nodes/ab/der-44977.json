@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Computation/WitnessedDifferenceErasure.lean",
+      "file": "fm/lean/Math/Computation/WitnessedDifferenceErasure.lean",
       "kind": "lean_decl",
       "module": "Computation.WitnessedDifferenceErasure",
       "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_witnessed_difference_erasure_verification.json",
@@ -58,7 +58,7 @@
       ]
     },
     {
-      "content_sha256": "e3481cce0dfddd135757f8f5552a57a98220048643fed6bf4d0839a059b2bea3",
+      "content_sha256": "66854c4fcc7993d5c736c6f18e660453acda2daed2e7041aa02ed57453d87b5e",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44977_witnessed_difference_erasure.md",
       "role": "document_reference"
@@ -72,7 +72,7 @@
     {
       "content_sha256": "fd76a91ecf36dc2c5a5953760893ee12111ce74b2b5f61b4fe289a878c1aabb0",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md",
       "role": "document_reference"
     }
   ],
@@ -80,7 +80,7 @@
   "claim_role": "construction",
   "code": "COMP-WITNESSED-DIFFERENCE-ERASURE",
   "defines_terms": [],
-  "gate_status": "NEEDS_RE_REVIEW",
+  "gate_status": "APPROVED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -107,7 +107,7 @@
     "N01",
     "N21"
   ],
-  "revision": 8,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/WitnessedDifferenceErasure.lean (core-only Lean 4.33.0, 27 public theorems, 10 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): over two fixed readout poles (Bool), erasing one witness bit from a 3-occurrence marked difference report yields Monotone NAE-3-SAT (forget_marks, mixedBit_iff, mixedBit_eq_nae). Retaining that witness bit reduces compatibility to negative-edge balance in SignedGraphBalance (DER-155) and 2-colourability in TagColouring (DER-192) (marked_iff_gauge, marked_sat_iff_two_colourable, marked_sat_implies_even_closed). Seven Fano reports have no two-pole readout (seven_impossible, fanoComplete_unsat), while six punctured Fano reports force boundary agreement a = b = c with exact interior multiplicity 5 on 000 and 111 and 0 elsewhere (six_forces_agreement, six_realizes_agreement, boundary_iff, extension_count), yielding exact arbitrary-context satisfiability and x5 counting compression on boundary-agreeing ambient assignments (rho a = rho b = rho c, equivalently on a quotiented single boundary coordinate; empty-context countModels 7 fanoPatch = 10 = 5 x 2 vs countModels 3 [] = 8) (replace_in_context, replace_fano_in_reports, countModels_fano_compression). A 7-report strictly linear punctured-Fano negation gadget (negGadget_forces_opposite, negGadget_uniform_and_linear) compiles signed NAE-3-SAT (DER-16210) and clocked LocalTableau.Machine acceptance (DER-16200) to pure monotone 3-occurrence AllMixed reports of exact length 22 * nClauses (signedToMonotone_length, signed_nae_iff_monotone_mixed, local_machine_iff_monotone_mixed), retaining repeated-port triples such as (flag, bot, bot) from SATGraphGadgets.cnf_to_nae. Scope: does not settle OWE-51 and establishes no super-polynomial lower bound.",
   "statement_sha256": "cfa48961dc72c55de282a667898606c0bd2ae06aaac406aabd24cf5f53a2fdcd",

@@ -5,10 +5,10 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/mub/DitaTorus.lean",
+      "file": "fm/lean/Math/MUB/DitaTorus.lean",
       "kind": "lean_decl",
       "module": "DitaTorus",
-      "receipt_path": "dag/derivations/integration/dita_torus_replay/DitaTorus.relocated.json",
+      "receipt_path": "dag/derivations/integration/dita_torus_replay/DitaTorus.json",
       "role": "primary_lean_proof",
       "source_sha256": "926e731cb0e74a5ce623a38d71b53d3dab83283f5abe5667c13bc03f11038931",
       "theorems": [
@@ -21,7 +21,7 @@
       ]
     },
     {
-      "bound_sha256": "6d5485864ec600e00b33ae01c9c8adf3c34089896466dd7e2e46eeebf207a4e3",
+      "bound_sha256": "483bc0d37466cd29fc6f651ad162cb03b217a529c3d9c8372c5cefaf6e05ebba",
       "crate": "omega_mub",
       "file": "code/rust/tests/mub/test_dita_torus_replay.rs",
       "kind": "rust_check",
@@ -31,23 +31,23 @@
     {
       "content_sha256": "87c4412f558aed886640672e7514b4b5f336dfd09211ada915a633694f8ee99d",
       "kind": "local_disk",
-      "path": "code/rust/sciences/physics/quantum_physics/mub/dita_torus_replay.rs",
+      "path": "code/rust/math/mub/src/dita_torus_replay.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c3f170f0984a7d785865504e7d4bf69ded70b70363fbaae510c832898c5a904a",
+      "content_sha256": "0ad043c4c17aa7c5f957fa259d9e2d600933762ca0fed825b8d57e91e9ff5cd0",
       "kind": "local_disk",
       "path": "dag/derivations/integration/dita_torus_replay/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "918ea16a914e14fabb2dd7e06cc2f95015e291a6acf059b8b277900980bb58b5",
+      "content_sha256": "850b6f7c09866b8ddc66c3731ec9d06e4ca35ab0f65b2c46cc2012c8ac1cab11",
       "kind": "local_disk",
       "path": "dag/derivations/integration/dita_torus_replay/replay.rust-workspace.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "acfe3cf89e2d155eb2593123c2e4310fb0b3a8bc24f2d091cf83e63d67f3446a",
+      "content_sha256": "a771ddf112a8890ea09a696b3506169276e01d1f1499bb64001475943827a999",
       "kind": "local_disk",
       "path": "dag/derivations/integration/dita_torus_replay/replay.omega-mub.json",
       "role": "document_reference"
@@ -72,7 +72,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In ℂ⁶ no unit vector is unbiased to all three bases I, F₆(dx,dy) and Y₂ ⊗ Qₐ at (0,8), (8,0), (16,16) for a=1 or (0,16), (8,8), (16,0) for a=2. The exclusion holds when each real and imaginary entry of the two latter matrices varies independently by at most 1/1000. For every vector unbiased to the first basis, at least one of the twelve squared overlaps differs from 1/6 by strictly more than 1/40000. The Lean proof verifies 121577 terminal boxes of a single widened cover and transports each column witness to the original seed. Per seed the exact integer replay certifies 1035821 leaves and prunes 858895 off the gauge-fixed torus at the center, and certifies 1138055 and prunes 954386 in the neighborhood. Each of the twelve covers includes all 64 chunks and has zero unresolved leaves.",
   "statement_sha256": "0d4e6dfbb9b5250d0cafa6c488c77d5b3e611353c67e4cdc5284adb4c69a6d90",

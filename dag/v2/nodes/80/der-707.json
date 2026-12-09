@@ -48,7 +48,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "5b3b1e4a5f4d488680441f1f0b7b89f51676eef9bd583a0e323d8e385d5ca802",
+      "content_sha256": "5aa4ba325dda39fa344e09e93747cc4fc8402b4553174120a5fbec55e8dca554",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_707_label_exchange.md",
       "role": "document_reference"
@@ -81,7 +81,7 @@
     "N28",
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/Combinatorics/IncidenceLabelExchange.lean (section 6 of dag/derivations/01_pregenesis/owe_05/evidence/codex_extension.md; formal distinctions only, none an operational specification or a performed witnessing). An end exchange assigns to each incidence an involution of the two end labels. The generated identification keeps each local pair apart exactly when the renamed links do (no_local_collapse_iff_renamed). A completion exists for the links exactly when one exists for the renamed links (completion_invariant). Admissions: S0_lean_core_host, and the two-pole model of DER-9140. Not claimed: a selected end, an intrinsic orientation, or any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3978.",
   "statement_sha256": "f839fc7a610ab0221144887531143563fb76df86b4276ed6c16e5db104d7f1b4",
@@ -93,7 +93,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "incidence-end-relabeling-preserves-completion",
       "role": "primary",
-      "statement_sha256": "23a6aff8d89594e13961f4b63aa215adfe7cadb688674ca808aadd166b634119",
+      "statement_sha256": "f839fc7a610ab0221144887531143563fb76df86b4276ed6c16e5db104d7f1b4",
       "system": "MSC2020"
     },
     {
@@ -102,7 +102,7 @@
       "label": "Group theory and generalizations",
       "review_slug": "incidence-end-relabeling-preserves-completion",
       "role": "secondary",
-      "statement_sha256": "23a6aff8d89594e13961f4b63aa215adfe7cadb688674ca808aadd166b634119",
+      "statement_sha256": "f839fc7a610ab0221144887531143563fb76df86b4276ed6c16e5db104d7f1b4",
       "system": "MSC2020"
     },
     {
@@ -111,13 +111,13 @@
       "label": "Set theory",
       "review_slug": "incidence-end-relabeling-preserves-completion",
       "role": "secondary",
-      "statement_sha256": "23a6aff8d89594e13961f4b63aa215adfe7cadb688674ca808aadd166b634119",
+      "statement_sha256": "f839fc7a610ab0221144887531143563fb76df86b4276ed6c16e5db104d7f1b4",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Independent exchanges of local labels transport generated identifications, preserve local apartness and give an equivalent completion problem.",
-    "reviewed_statement_sha256": "23a6aff8d89594e13961f4b63aa215adfe7cadb688674ca808aadd166b634119",
+    "reviewed_statement_sha256": "f839fc7a610ab0221144887531143563fb76df86b4276ed6c16e5db104d7f1b4",
     "slug": "incidence-end-relabeling-preserves-completion",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

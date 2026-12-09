@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3DischargeTwentyfourth.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3DischargeTwentyfourth.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3DischargeTwentyfourth",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_twentyfourth.json",
@@ -28,7 +28,7 @@
       "target": "test:h3_discharge_twentyfourth"
     },
     {
-      "content_sha256": "d6bbbc895d6c02b2e71b822118e46d67bc6c89bd25df4a8b1f7aa8ca5649820c",
+      "content_sha256": "be54276cd033212745b2c6c1f1e930c52d81bcc0b4c57c9fda42acab192deaa9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9325_twentyfourth.md",
       "role": "document_reference"
@@ -56,7 +56,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the twenty-fourth pin carrier, one swap moves a single mark, a record of two filled marks is the pair of counts, a rename keeps the filled count, and swapping term names 0 and 1 twice returns the marks and keeps the balance bit at the image. The term-name swap is a renaming example, not the pin's relation exchange. Task: compare a mark list with its swap and its rename. Comparison class: Boolean mark lists and the filled-count record. Cost: the filled count, which the rename preserves. Reading C-I3 stays on DER-9302. The filled-mark cost and told-iff stay on DER-148. Historical helper declarations are not restated one by one.",
   "statement_sha256": "9a640c3cb4ad427342577f471d5c332c80e2cf95446e47d5bf86d21b4e710603",

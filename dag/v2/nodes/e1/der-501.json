@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Computation/SourceCoding.lean",
+      "file": "fm/lean/Math/Computation/SourceCoding.lean",
       "kind": "lean_decl",
       "module": "Computation.SourceCoding",
       "receipt_path": "dag/derivations/09_information/evidence/lean_receipts/computation_source_coding_verification.json",
@@ -63,12 +63,12 @@
       "target": "test:test_check_source_coding"
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
       "content_sha256": "7156db211197dec69a7aec810fa9758abaca5c6ae62f83d0da908e0b57717bbd",
@@ -77,13 +77,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "57942847ad2a16704808f7830b5840b4716681225c41a02c6a8219ed5cdaf9c8",
+      "content_sha256": "68f68e3c76eb464461fec825a0cd52af34e32bea980294645754b50bf1a90bb9",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/codex_spine.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "79da99dd76b18cb683e2feb5ec8e0122d2edc9c0bb208c75c2ae69b3aeb11046",
+      "content_sha256": "3886ecdfaf58a42bb12772f891d294f590c72c66130b4fcc1a08a60354bb17fc",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_501_kraft_inequality.md",
       "role": "document_reference"
@@ -111,7 +111,7 @@
   "research_map_refs": [
     "N09"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/SourceCoding.lean (core-only new derivation of Kraft 1949; no legacy Lean or Rust is reconstructed, anomalon@cdbd787a9f011d6e3391db12a04d3c9e5436e8a5 omega_finite_probability and TFQM@e45ed2e133920aa3790af8c5e072ee9829898490 finite_probability carry no Kraft sum; layer structural obstruction and operational specification, no physical reading): a code is a list of Bool words, PrefixFree when no codeword is a prefix of a codeword at another position (the singleton [[]] is prefix-free, and by prefixFree_nil_mem it is the only prefix-free code containing the empty word); kraftL L ls is the sum of 2^(L - l) and kraftSum L C that of the codeword lengths. Kraft: a prefix-free code with lengths at most L has kraftSum L C <= 2^L (kraft), by splitting on the first bit (branch, mem_branch, prefixFree_branch, prefixFree_nil_mem, kraftSum_split) and induction on L. Converse: labelled lengths at most L with Kraft sum at most 2^L are, up to the order of the list, the lengths of the prefix-free code kraftCode L, which sorts by length (isort, ins_perm, isort_perm, ins_sorted, isort_sorted) and hands out consecutive blocks as big-endian words built from toBits of Computation.BinaryCoding (canon, canon_spec, kraft_converse; block nesting start_of_prefix from ofBits_append, bval_append, bval_lt, bval_word, word_length); both directions on length vectors in kraft_iff; the Kraft sum is order-independent (lsum_perm, kraftL_perm, kraftL_cons). Lossless: over a prefix-free code without the empty word a concatenation of codewords determines the sequence (prefixFree_eq, prefix_decode_unique); the hypothesis that no codeword is empty is needed for arbitrary-length streams, since over [[]] one and two empty codewords both concatenate to the empty string, and for [[]] only a single-shot reading with an externally known symbol count remains (not a Lean statement). Decided fixture: the code 0, 10, 11 is prefix-free with Kraft sum exactly 2^2 (fixture_code_prefix_free). Comparison class is prefix-free codes over two marks; McMillan's extension to uniquely decodable codes is not derived.",
   "statement_sha256": "e003419c1d8eae66b14e1bdb643e05e529bdf78ff3cef0f84f75bd97a5f02d8a",

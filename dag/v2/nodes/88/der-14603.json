@@ -29,7 +29,7 @@
       ]
     },
     {
-      "bound_sha256": "05d05a166c41e809484b50b2b52c284e494dd0fff770570fa7612e01f96be8a3",
+      "bound_sha256": "12bc0bf3f3c78b3b0d5cce9937b2f6fe24808f311e634a0c26e821a89317c9f4",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_quantum_stage6.rs",
       "kind": "rust_check",
@@ -37,11 +37,10 @@
       "target": "test:test_quantum_stage6"
     },
     {
-      "bound_sha256": "e9b4cf2854d97ca22655f166197f12c2e9d51fdfd8e9496eb27d913c02b875e8",
+      "bound_sha256": "2a7818474cd7a6055113474568288ab5512f758277ae23dafd5051be29bf76d1",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_quantum_stage6_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_quantum_stage6_mutations.json",
       "role": "rust_check",
       "target": "test:test_quantum_stage6_mutations"
     },
@@ -52,7 +51,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "4e563ca9e19c07cda2880f4fbe9d81cc70d47bd19b770831612a3804b02f01fb",
+      "content_sha256": "3a79345a3bb8eb0c7703e4fe854ab2b7a59b83bde5b19f1dd1cd4c2fbc514e1f",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14600_quantum_stage6.md",
       "role": "document_reference"
@@ -83,7 +82,7 @@
     "N28",
     "RT-04"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/ClassicalZeroClassRetract.lean (formal distinction and algebraic cochain decomposition over Bool xor systems; imports WitnessedDifference.CechContextCohomology and WitnessedDifference.LocalGlobalObstructionSchema; dependencies within propext and Quot.sound): defines ClassicalRetraction sys supplying an xor-linear coboundary projector retractTarget R t := sys.d0Mod2 (R.sectionOf t) and residual contextualDefect R t := retractTarget R t ^^ t, establishing retractTarget_xor, retractTarget_zero, retractTarget_idem, retractTarget_glues, classZ2_retractTarget_zero, retractTarget_eq_self_iff_class_zero (retractTarget R t = t <-> classZ2 sys t = zeroClassZ2 sys), classZ2_contextualDefect_eq, contextualDefect_nonzero_iff_contextual, and retractTarget_eq_self_iff_globalExists; and instantiates mpRetraction, ghzRetraction, and speckerRetraction (mpRetraction_defect_and_control, ghzRetraction_defect_and_control, speckerRetraction_single_context_defect). Integer-only F_2 RREF right-inverse replay verifies idempotence, xor-linearity, and retract(t) = t <-> class = 0 across all 64 Mermin-Peres targets (32 classical fixed vs 32 contextual at defect weight 1), 16 GHZ targets (8 classical vs 8 contextual at weight 1), 8 Specker targets (4 classical vs 4 contextual at weight 1), 16 4-cycle targets (8 + 8), and 8 3-path targets (8 + 0).",
   "statement_sha256": "4f46c92c60e7c177e10cb06cd33a1533376f430881412fb7677c110967ee3323",
@@ -95,7 +94,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "supplied-zero-class-retraction-and-contextual-residual",
       "role": "primary",
-      "statement_sha256": "c7be0408ffa8a15fad3c51de2cf7a51a57a2c569fbad4384167afeb700615794",
+      "statement_sha256": "4f46c92c60e7c177e10cb06cd33a1533376f430881412fb7677c110967ee3323",
       "system": "MSC2020"
     },
     {
@@ -104,7 +103,7 @@
       "label": "Contextuality in quantum theory",
       "review_slug": "supplied-zero-class-retraction-and-contextual-residual",
       "role": "secondary",
-      "statement_sha256": "c7be0408ffa8a15fad3c51de2cf7a51a57a2c569fbad4384167afeb700615794",
+      "statement_sha256": "4f46c92c60e7c177e10cb06cd33a1533376f430881412fb7677c110967ee3323",
       "system": "MSC2020"
     },
     {
@@ -113,13 +112,13 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "supplied-zero-class-retraction-and-contextual-residual",
       "role": "secondary",
-      "statement_sha256": "c7be0408ffa8a15fad3c51de2cf7a51a57a2c569fbad4384167afeb700615794",
+      "statement_sha256": "4f46c92c60e7c177e10cb06cd33a1533376f430881412fb7677c110967ee3323",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The xor-linear section defines an idempotent retraction onto gluable targets. Its residual retains the class and vanishes exactly on the zero class.",
-    "reviewed_statement_sha256": "c7be0408ffa8a15fad3c51de2cf7a51a57a2c569fbad4384167afeb700615794",
+    "reviewed_statement_sha256": "4f46c92c60e7c177e10cb06cd33a1533376f430881412fb7677c110967ee3323",
     "slug": "supplied-zero-class-retraction-and-contextual-residual",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

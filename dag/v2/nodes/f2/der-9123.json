@@ -5,7 +5,7 @@
         "propext",
         "Quot.sound"
       ],
-      "file": "fm/lean/ConstructiveOrderedField.lean",
+      "file": "fm/lean/Math/Algebra/ConstructiveOrderedField.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ConstructiveOrderedField",
       "receipt_path": "dag/derivations/09_information/der_9123/evidence/lean.json",
@@ -37,11 +37,10 @@
       ]
     },
     {
-      "bound_sha256": "c46c9ef04c731103f265fc885ca8b20910929c2024ae65604533d36a7587a462",
+      "bound_sha256": "7b6d6cea6254daa08b362a143fb4c14a4fe159c9e2875d86a936fbebc69c89bb",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_constructive_ordered_field.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_constructive_ordered_field.json",
       "role": "rust_check",
       "target": "test:test_constructive_ordered_field"
     },
@@ -54,19 +53,19 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "35ead906b0bd856fe6dcc2f64076d941d14fc5f459e819ec868d20ceb28df34d",
+      "content_sha256": "904393ddcd707968930648c3329dcd37197a8cf973652a98069a0b0dcc4c5c24",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9123_constructive_ordered_field.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "57a230c62a02957207679808d2c9c3c43956fc9c72e1cb25bd45e0127c5d5552",
+      "content_sha256": "a99cc32b9477599c6ab5e83f2ea6c9828845a125a8ed72dc8dbee6c79e74ded2",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9123/evidence/source_custody.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "8655ffe451ea867c6f5a27d8d33a9ad6150e936f258af0a539a23aec976ddf2d",
+      "content_sha256": "2f53f625e3cae252deb4e176cabf715a8890f5bac5c479c2b570624d8ac67f72",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9123/evidence/validation.json",
       "role": "document_reference"
@@ -96,7 +95,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Under a supplied Lean core linearly ordered field with explicit decidable comparison, 22 theorems establish constructive order conversions, signs of products and inverses, multiplication monotonicity, subtraction identities and exact product-difference quotient decompositions. Six named instances derive equality and strict-order decisions plus associative and commutative operations from those same assumptions. All 28 declarations exclude Classical.choice and sorryAx; actual logical axioms are at most propext and Quot.sound. Independent exact Rust checks cover 49 pairs, 343 triples, 2401 quadruples and 16807 quotient cases over seven rational inputs, including zero and negative boundary controls. Twenty-two altered theorem statements are checked for Lean rejection with a compiling original. This is generic host support motivated by LGGR Volume I F2, not yet a derivative, an interior-optimum theorem, an inhabited rational field adapter, or a construction of the real numbers. The field and its order laws are quantified supplied data, not derived from the initial mark. Quotient identities include zero denominators under the field inverse-zero convention and do not cancel division by zero. F2 remains incomplete; no LGGR deletion is enabled.",
   "statement_sha256": "8866fcff94b20b57058f1de1630448747e5ee4a60eb067034de034736021ea1a",

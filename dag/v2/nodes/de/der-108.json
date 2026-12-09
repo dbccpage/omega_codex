@@ -35,7 +35,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "fa72607d1534c3848c97c7b5e712e74d3dfa3985d2ec0d4b5b2e197195c50e58",
+      "bound_sha256": "64176aafce34152156739a86464ff7609e2ca002e69f129e689684e7fa24fe61",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/tests/test_diagonal_flip_mutations.rs",
       "kind": "rust_check",
@@ -43,7 +43,7 @@
       "target": "test:test_diagonal_flip_mutations"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -74,7 +74,7 @@
     "N12",
     "N24"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/DiagonalFlip.lean (core-only reconstruction of 19L57G1@217130a:research/diagonal_identity/lean/DiagonalIdentity/Combinator.lean and Covering.lean; structural obstruction): states that for diagFlip flip F i := flip (F i i) over any index and value types, a flip with no fixed point makes the diagonal differ from every row (diagFlip_ne_row), hence no family F : I -> I -> V is onto the functions I -> V (no_onto_family). Instances: Bool with not (not_fixed_point_free, bool_family_not_onto, and self_hosting_shape, the shape of GaussianIntQuantumReadout.self_hosting_diagonal_obstruction; diagonal_non_exhaustion_instance restates the exact proposition of OmegaCodex.InternalMetatheory.diagonal_non_exhaustion for Code : Type u and derives it from the generic lemma, which is universe-polymorphic; the two existing theorems are not rewritten to import this module) and Fin c for c >= 2 with the explicit flipFin (flipFin_ne, fin_family_not_onto, and the legacy witness form seq_uncountable). Negative fixtures: the one-point value type and Fin 1 admit onto constant families (unit_family_onto, fin_one_family_onto) and the identity flip on Bool leaves a row equal to its diagonal (identity_flip_row_eq_diagonal). Differences from the source: the rfl identities diagBool_is_diagFlip and diagSeq_is_diagFlip are definitional notes, not carried; the Thread c analogue needs the sealed Limits file and is not carried; the Omega Bool instances are not rewritten to import this module. OPEN/OWED: a single common lemma covering obstruction_under_irrefl and seq_uncountable, and a share-bridge instantiating diagFlip at PrimDiff binders.",
   "statement_sha256": "44db791f71d6ac5a49233c887fe681748a08f2d610475b047e61f81e456976ec",
@@ -86,7 +86,7 @@
       "label": "General logic",
       "review_slug": "fixed-point-free-diagonal-excludes-surjectivity",
       "role": "primary",
-      "statement_sha256": "5edbc67300c23fee093792ae2263c8e13df9b8670bf57a656c6a1caa1b2a7489",
+      "statement_sha256": "44db791f71d6ac5a49233c887fe681748a08f2d610475b047e61f81e456976ec",
       "system": "MSC2020"
     },
     {
@@ -95,7 +95,7 @@
       "label": "Set theory",
       "review_slug": "fixed-point-free-diagonal-excludes-surjectivity",
       "role": "secondary",
-      "statement_sha256": "5edbc67300c23fee093792ae2263c8e13df9b8670bf57a656c6a1caa1b2a7489",
+      "statement_sha256": "44db791f71d6ac5a49233c887fe681748a08f2d610475b047e61f81e456976ec",
       "system": "MSC2020"
     },
     {
@@ -104,13 +104,13 @@
       "label": "Computability and recursion theory",
       "review_slug": "fixed-point-free-diagonal-excludes-surjectivity",
       "role": "secondary",
-      "statement_sha256": "5edbc67300c23fee093792ae2263c8e13df9b8670bf57a656c6a1caa1b2a7489",
+      "statement_sha256": "44db791f71d6ac5a49233c887fe681748a08f2d610475b047e61f81e456976ec",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "A fixed-point-free value map changes every row at its diagonal entry, so the indexed family cannot cover every function of that shape.",
-    "reviewed_statement_sha256": "5edbc67300c23fee093792ae2263c8e13df9b8670bf57a656c6a1caa1b2a7489",
+    "reviewed_statement_sha256": "44db791f71d6ac5a49233c887fe681748a08f2d610475b047e61f81e456976ec",
     "slug": "fixed-point-free-diagonal-excludes-surjectivity",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

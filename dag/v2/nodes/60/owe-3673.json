@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): Over rung three's rectangle (577/3928/14293 sequences): CHANGING never splits; EVERY splits 33/118/276 regimes, ADMITTING 15/100/259; 402 iso classes, 86 multi-base, base-relative counts differ. Legacy source: research/second_succession/succession.py; receipts/succession.json. Listed in the legacy claim map legacy_2026-11-09/L57-research-21.map.json as L57-research-21/succ-rectangle-census; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "32ac0658962ab6fc564636852f9b4b3cdee287c624b16c5d4c6643693a6e22be",

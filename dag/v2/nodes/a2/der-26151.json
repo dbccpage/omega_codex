@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/GradeTwo/SourceResults.lean",
+      "file": "fm/lean/Derivations/Reasoning/GradeTwo/SourceResults.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeTwo.SourceResults",
       "receipt_path": "dag/derivations/integration/grade_two_agent_5/SourceResults.replay-2026-11-24.json",
@@ -16,13 +16,13 @@
       ]
     },
     {
-      "content_sha256": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218",
+      "content_sha256": "510164bdd80d8ba36102e683d00df9fa4dae84def51bba0fa0b9a915bba5bc2d",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_two_agent_5/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -47,7 +47,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the supplied rational-polynomial fixtures the source computes a Sturm sequence, filters zero signs at endpoints, verifies squarefreeness and endpoint values, and checks a variation drop of one. The positive, negative and mutation verdicts replay.",
   "statement_sha256": "c3006a9dffe988ccb047e18a628a4f27c2b71c8c6c52cc106e913a8c0946df89",

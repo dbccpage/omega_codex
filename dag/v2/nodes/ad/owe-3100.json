@@ -1,19 +1,19 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "content_sha256": "1b199f291b6a1e61871aa005d1413248e78a217175172fdbe5653c81ed32bc83",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_100/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6756d532994eb0351585aace8821073a4380f800789158baa5775e91f24f4f29",
+      "content_sha256": "1fcb02cbc36ca312fcf8b1a0dd41bddd0c438493ccac8ccb90650c1086355d42",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_100/results.json",
       "role": "document_reference"
@@ -37,7 +37,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): The Ising fusion table on {1, sigma, psi} is commutative, associative and unital; three single-entry mutants are each rejected with the named defect (unit, commutativity, associativity at (sigma, sigma, psi)); the charge counts of sigma^(2n) are [2^(n-1), 0, 2^(n-1)] and of sigma^(2n-1) are [0, 2^(n-1), 0], equal to the Fock parity sector sizes for n = 1..5. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-0.map.json as fermion_lie-0/ising-fusion-table-and-parity-count; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "22edbddd442f7c00b8df8fca55f85629d9641dc32d459fc8535f23c7d588ebd7",

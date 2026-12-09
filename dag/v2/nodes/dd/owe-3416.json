@@ -3,11 +3,11 @@
     {
       "content_sha256": "9dcc2a4e73620c8946b309e3a862f33f13a7f1f32c640afe0fa7bca19db4cc93",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Set theory",
       "review_slug": "local-colour-agreement-with-distinct-global-verdicts",
       "role": "primary",
-      "statement_sha256": "89f71ed14825b0c141dec5b04519930c040fff26595885c48bca259bf6848009",
+      "statement_sha256": "f139b6c34a7c2d01ef60ae16911b035367e99c2cdbd0d7098e20144987707ab1",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "local-colour-agreement-with-distinct-global-verdicts",
       "role": "secondary",
-      "statement_sha256": "89f71ed14825b0c141dec5b04519930c040fff26595885c48bca259bf6848009",
+      "statement_sha256": "f139b6c34a7c2d01ef60ae16911b035367e99c2cdbd0d7098e20144987707ab1",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "f6e1ac57a3ed43cb990df349c0a69f4d4fb1d14226974d7a03603d7557e95ab6"
     },
     "rationale": "The finite Boolean check yields in-range related indices that agree in local colour and differ in verdict.",
-    "reviewed_statement_sha256": "89f71ed14825b0c141dec5b04519930c040fff26595885c48bca259bf6848009",
+    "reviewed_statement_sha256": "f139b6c34a7c2d01ef60ae16911b035367e99c2cdbd0d7098e20144987707ab1",
     "slug": "local-colour-agreement-with-distinct-global-verdicts",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

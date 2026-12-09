@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/Source/ReplayFiniteCover.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/Source/ReplayFiniteCover.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.ReplayFiniteCover",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/replay_finite_cover_verification.json",
@@ -50,7 +50,7 @@
       "target": "test:m34_replay_finite_cover"
     },
     {
-      "content_sha256": "1855e33898d720767ad5ab9c452200b182cfd65bae9c6235be38ed5c7b8aaeec",
+      "content_sha256": "c893f0524e0487316563aac2e407c17dbe2c377a799adec9ee2c73555635ae09",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10585_replay_finite_cover.md",
       "role": "document_reference"
@@ -68,15 +68,15 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "content_sha256": "a40f2b3d066b843f62ba0f42eeb1da367557dce9daf78717a080f7032ea1c056",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -98,7 +98,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For the observer-context run of 2026-11-15, CognitiveWarfare.Source.ReplayFiniteCover specifies the 15 N-MAT and 15 U-MAT attempt directories (25 policy and 5 Bell attempts, 90 files total) and checks salience gating, overlap restriction and product laws, finite-mixture 16-atom duality, non-joint PR and Hardy-type finite tables, white-noise correlators, visibility-scaled CHSH bounds, and input separation from DER-10525 across 27 theorems. code/rust/src/cognitive_warfare/tests/m34_replay_finite_cover.rs checks directory and leaf partitions, exact raw byte lengths and SHA-256 digests, manuscript markers, JSON roles and mechanisms, selected positive/negative semantic contrasts, and structural byte controls. The edition binary replay_observer_context.rs is checked for path separation only and not executed on these fixtures; papers 009-014 warrant numerals remain at DER-10525.",
   "statement_sha256": "7d13b6633b9ff636df8bad5bbc8663f56c42413786de43469dc4bf570da15993",

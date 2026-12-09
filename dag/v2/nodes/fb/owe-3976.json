@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "696bf7a3c52640a487516007519535bb2e9d3502a1a74894fa0bc9dc883dab5d",
+      "content_sha256": "c2ec0c7af57953ab3c7f31d31391b465fbfe8030a1145f9dc9b5bed9dd09a81a",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md",
       "role": "document_reference"
@@ -56,7 +56,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-706",
       "edge_note_sha256": "4b2d821c27d3ee0dcce2c25f96edd663012354a2f2a3c7fc7e1a1b7815eb0180",
-      "statement_sha256": "db9e81d7d72245605504e80645ae67020e952c7f97137ae5a26d7c1aea7cdbcd"
+      "statement_sha256": "8c78c033ddacae23ce3e8d054daf47ab48993c26fb8fab0a83456c0722d37651"
     },
     "rationale": "The claim concerns the least relation containing the supplied pair, where the one-way predicate is equivalent to endpoint inequality.",
     "reviewed_statement_sha256": "f8c32a4eecf609e8c1f0c86e5426f3b102152488bdcce696f89aadce6e1cf379",

@@ -7,13 +7,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "ae2948fc4789bfac0f75725c6abca17b57a7b3156be5a6be2fabe1a700af4a30",
+      "content_sha256": "41dbcbfeff88c744b6fb9a712d64076ccb23d6fc405e66aa7202488cd3112e51",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/owe_35_record_state_to_aggregate_totals_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4b6396ba2c8253ade0a4cb8b22ffe993ce419e1fa7935d569f9e493398a0f6f8",
+      "content_sha256": "2661531921b5d0a7a6cd47038bb038e9f86fae0fe36e7369e32f7950bb304820",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14200_code_universe_stage2.md",
       "role": "document_reference"
@@ -71,7 +71,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-14202",
       "edge_note_sha256": "b994eec0141dfe96ea81f819045d9a2e756e46b7c222dc9083df0948e1f971b6",
-      "statement_sha256": "b56b761d93306c60d83a374bfe2e20184bc1fe927f66cc0962e0f320c0a8a646"
+      "statement_sha256": "5ac18782ee7c3be76db974195095f5d555e141ed11d8873b32a1078a4b7a10cb"
     },
     "rationale": "The all-state map gives forward step and reach transport and preserves the named potential and mass. The separate gaps exhibit failed reflection.",
     "reviewed_statement_sha256": "231cd5e16302b61a98c371e2b67a7573de68d88ae149dce8295189755b098376",

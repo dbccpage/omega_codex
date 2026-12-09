@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "01b4578a8d17029fc68032d17d122e6041d852172a3d614d1c1991d81ccd8e84",
+      "content_sha256": "6671c0858449df1ee8f61c47c8575f786f5076d3a48438a906be00d57925a96a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16806. Recovered claim (medium value): With O empty, <a>,<ab>,<aa> are equivalent; g='contains b' and f='length>1' both separate <a>/<ab> but disagree on <aa>: the resolving extension is not unique. Legacy source: education/004_oepfp/docs/03_context_extension_calculus_and_foundations.md:3.1a. Listed in the legacy claim map legacy_2026-11-10/PFP-04.map.json as PFP-04/cec-separation-nonunique; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c22259437dd5059921297ecd0803376e0b222a599729c564e4cdf7836d45e807",

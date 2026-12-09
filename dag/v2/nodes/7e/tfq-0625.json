@@ -55,7 +55,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -63,21 +63,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a049b25616846e77e1e8ea9ba2fe1385e0cde2803b5e76fa19ca512febd14ada",
+      "content_sha256": "0a84c0ffd235ecc635be4e67ae5ed6ef713576b3cee55b9d3ca58420a9d94edf",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0625_wdp_qs11_trotter_characteristic_polynomial_capacity_bounds.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7b7ce17c3438faa70924c0f2100335d9a5d4decee45304a3166f83a154e6e0d7",
       "kind": "local_disk",
-      "path": "code/rust/sciences/physics/quantum_physics/supplements/trotter_poly.rs",
+      "path": "code/rust/src/wdp_quantum_supplements/trotter_poly.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -117,7 +116,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp qs11 trotter characteristic polynomial capacity bounds formalizes exact relations verified by Lean theorems m1_dim_eq_8m, m1_zero_mode_law over declared finite carriers.",
   "statement_sha256": "98339a6bd586c49d1b6819403f4f788f9c300d73bdd90b473d75e6405a2bc050",
@@ -137,7 +136,7 @@
     "comparison": {
       "basis": "shared-lean-declarations",
       "dag_id": "DER-49",
-      "statement_sha256": "b61e8e4f58f285fea1e988417382c9ea74ee065af8c5c79804c470168c41077f"
+      "statement_sha256": "9a0a4721edefcd287408fca66b9da63fd7cf5f22d0c351722d866624386e3bfe"
     },
     "rationale": "The two named Lean declarations assert 8 = 8 times 1 and 3 = 4 times 1 minus 1 for recorded M = 1 constants. The source supplies the constants independently of a matrix construction.",
     "reviewed_statement_sha256": "98339a6bd586c49d1b6819403f4f788f9c300d73bdd90b473d75e6405a2bc050",

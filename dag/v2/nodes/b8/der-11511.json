@@ -36,7 +36,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "63693cc1067414a1a42625aa2def8140d9ac61af5610a6ad2751c94a3eb76fa9",
+      "bound_sha256": "e3767fa439c380c16ce71c73e452b98eaadc64f533cb12c30e8de752a2d6beeb",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_phase_kernels_m5_extensions.rs",
       "kind": "rust_check",
@@ -50,7 +50,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "dc7fce4761abfad7de8fdd0ef32254cbec958b5d196c83b309abd0f77a5fbb45",
+      "content_sha256": "cf718ae01696112510cb455616ef11f0d7b3e6e559278a744ca2d2e8f62736e0",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/phase_kernels/der_11510_schrodinger_extensions.md",
       "role": "document_reference"
@@ -77,7 +77,7 @@
     "N20",
     "N23"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/PhaseKernels/PlaceQuadraticCalculus.lean, classifies mass-keeping for general degree-two place-indexed exponents e(y, x) = alpha(y) x^2 + beta(y) x y + gamma(y) y^2 + delta(y) x + eps(y) y + zeta(y) - v(x) over Z/p at every odd prime p: distinct rows pair to zero iff alpha(y) == alpha(0) mod p and y -> beta(y) y + delta(y) mod p is a bijection of Z/p, admitting non-uniform cross-couplings such as beta = [0, 1, 1] at p = 3. Self-composition iterates and the Lean p = 5 census remain open in OWE-9502.",
   "statement_sha256": "9ae19c37442085730e59f5aeb6b3dabab9d6819844c064e83d1ed5e56d01ea87",
@@ -89,7 +89,7 @@
       "label": "Number theory",
       "review_slug": "degree-two-place-indexed-phase-kernel-orthogonality",
       "role": "primary",
-      "statement_sha256": "2332ff4b5fe67d7e5297371b5c520510151791563845d43abdc133764362f82b",
+      "statement_sha256": "9ae19c37442085730e59f5aeb6b3dabab9d6819844c064e83d1ed5e56d01ea87",
       "system": "MSC2020"
     },
     {
@@ -98,13 +98,13 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "degree-two-place-indexed-phase-kernel-orthogonality",
       "role": "secondary",
-      "statement_sha256": "2332ff4b5fe67d7e5297371b5c520510151791563845d43abdc133764362f82b",
+      "statement_sha256": "9ae19c37442085730e59f5aeb6b3dabab9d6819844c064e83d1ed5e56d01ea87",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Common quadratic coefficient and bijective effective cross-term drift characterize orthogonal rows. The source also gives composition formulas on the stated family.",
-    "reviewed_statement_sha256": "2332ff4b5fe67d7e5297371b5c520510151791563845d43abdc133764362f82b",
+    "reviewed_statement_sha256": "9ae19c37442085730e59f5aeb6b3dabab9d6819844c064e83d1ed5e56d01ea87",
     "slug": "degree-two-place-indexed-phase-kernel-orthogonality",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

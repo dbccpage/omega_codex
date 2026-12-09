@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Computation/AuthorizationBoundary.lean",
+      "file": "fm/lean/Math/Computation/AuthorizationBoundary.lean",
       "kind": "lean_decl",
       "module": "Computation.AuthorizationBoundary",
       "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_authorization_boundary_verification.json",
@@ -75,22 +75,21 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "005a54f4ae35859051b672afa9b64a5728592aac2c610660fb5bc6fb1221eeb1",
+      "bound_sha256": "811b6d3b3aaa549ad832072ce1340337a57d4e408d1c87e0c8d3368fecc507e9",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/tests/test_authorization_boundary_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_authorization_boundary_mutations.json",
       "role": "rust_check",
       "target": "test:test_authorization_boundary_mutations"
     },
     {
-      "content_sha256": "90528cef334fb6860fc6f17b3917fed9b44a49d71fbb5769b88efb9e4faa7542",
+      "content_sha256": "3b9bce61cd7712a7e97903983d3b3aea26424ea5282246d4029384637e6ca6e7",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_189_authorization_boundary.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "045647ca4941eb878da5615271c90f333c1393eca5a41abd87e5cd5b2576cf9d",
+      "content_sha256": "e977b12a27b02675f897af7bf6ea1fabfa7e043ab7f9d7443d08bcaf9746fcbc",
       "kind": "local_disk",
       "path": "dag/derivations/integration/computation_2026-11-11/REPORT.md",
       "role": "document_reference"
@@ -170,7 +169,7 @@
     "N29",
     "N11"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/AuthorizationBoundary.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:fm/lean/Authorization/AuthIncompleteness/Core.lean, Terminal.lean, Externality.lean, PDModels.lean, PDBridge.lean, and atlas 090_computation_complexity_pvnp/computation_proofs.md sections 3.0, 3.2, 3.3 items 1 and 2, 3.4 item 2; layer structural obstruction with finite fixtures, no physical, organizational or LLM reading): a decision reading only a report is totally correct only if validity is constant on report fibers (total_authorization_requires_adequacy), so one fiber with two validity values blocks every report-only decision (split_fiber_blocks_total_authorization), while the identity report decides every validity (identity_report_decides, by definition); the one-bit packet with the receipt into Unit is blocked (self_receipt_blocks_authorization) and the complete receipt decides (complete_receipt_decides_toy_contract, by definition, since the receipt is the validity bit). For a terminalizer into authorized, rejected, unresolved, the acceptance bit (true exactly at authorized, acceptance_bit_true_iff) decides validity iff the terminalizer is acceptance-sound and acceptance-complete (acceptance_bit_decides_iff); a rejection-sound closed terminalizer is acceptance-complete (closed_two_sided_terminalization_is_acceptance_complete); hence under the supplied premise NoTotalDecider allowed valid and allowed (acceptanceBit t), t is not both sound and complete (no_total_decider_blocks_sound_complete_authorization) and not acceptance-sound, rejection-sound and closed (no_total_decider_blocks_closed_two_sided_terminalization); each of the five hypotheses is needed, by countermodels on Bool with the class of all deciders, the empty class, or the class holding only the bit of a constant terminalizer (closed_two_sided_needs_no_decider, _allowed_bit, _acceptance_sound, _rejection_sound, _closed), and likewise each of the four hypotheses of the sound-and-complete theorem (sound_complete_needs_no_decider, _allowed_bit, _acceptance_sound, _acceptance_complete) and each of the two of the acceptance-completeness theorem, by reject-all and leave-all-unresolved (acceptance_complete_needs_rejection_sound, _closed); on Bool with validity the bit, true to authorized and false to rejected has all four properties (finite_closed_terminalizer_remains_possible). By definition, report-only authorization of a presentation does not depend on its site labels, because CanAuthorize does not read the site fields (can_authorize_site_independent, Iff.rfl); hence, again by definition as far as the sites go, all four corners hold: same site and complete report authorizes, distinct sites and collapsed report does not, distinct sites and complete report authorizes, same site and collapsed report does not (physical_separation_neither_needed_nor_sufficient_for_toy_authorization, site_relation_irrelevant_all_corners); the only content is the report adequacy of the complete report and the split fiber of the collapsed one. Over the Bool primitive the identity and rejecting extensions differ in validity and terminal value at the same point (primitive_interface_has_distinct_authorization_extensions, extensions_differ; fixture evaluation: the extensions read only the carrier type of the primitive, not mark or zero, so this is not a fact about difference structure). Over the zero-equivalence kernel of DER-05 a decision reading only the residual class exists iff validity is constant on ZeroRel classes (pd_quotient_decision_exists_iff; its if direction holds by definition via Quotient.lift), and the collapse kernel on Bool blocks it (collapse_pd_blocks_report_only_authorization). Differences from the source: Decides and NoTotalDecider restated locally (the transport theorems of GlobalLift.lean are C06); PDBridge carried over OmegaCodex.ZeroEquivalence.Kernel instead of its TFQM import Core (lean4/Core.lean, present at the pin and core-only; ProjectionFiber.J011 is defined in PDBridge.lean itself), whose PrimitiveDifference has the same five fields, so the carried statements and the legacy ones are definitionally interchangeable; the converse of the acceptance-bit theorem, the identity-report theorem, site independence with the two missing corners, the eleven necessity countermodels, extensions_differ and the quotient iff are new; fixture evaluations are kept and marked. Admissions: Lean core host, Bool verdicts, the decision class and the no-decider premise as supplied inputs (no Rice or halting theorem), the declared fixtures, ZeroEquivalence.Kernel. No minimum is claimed.",
   "statement_sha256": "62e3211e11a075b7cb12c417bffd5fe8557475555672b6565b3ca5c7f2d0c118",
@@ -182,7 +181,7 @@
       "label": "Set theory",
       "review_slug": "split-validity-fibres-block-total-report-authorization",
       "role": "primary",
-      "statement_sha256": "54c90f63695329b48aee19847810084e607f9fe7eaa7574875c5d341e614fc85",
+      "statement_sha256": "62e3211e11a075b7cb12c417bffd5fe8557475555672b6565b3ca5c7f2d0c118",
       "system": "MSC2020"
     },
     {
@@ -191,7 +190,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "split-validity-fibres-block-total-report-authorization",
       "role": "secondary",
-      "statement_sha256": "54c90f63695329b48aee19847810084e607f9fe7eaa7574875c5d341e614fc85",
+      "statement_sha256": "62e3211e11a075b7cb12c417bffd5fe8557475555672b6565b3ca5c7f2d0c118",
       "system": "MSC2020"
     },
     {
@@ -200,13 +199,13 @@
       "label": "Computability and recursion theory",
       "review_slug": "split-validity-fibres-block-total-report-authorization",
       "role": "secondary",
-      "statement_sha256": "54c90f63695329b48aee19847810084e607f9fe7eaa7574875c5d341e614fc85",
+      "statement_sha256": "62e3211e11a075b7cb12c417bffd5fe8557475555672b6565b3ca5c7f2d0c118",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "A report-only total decision requires validity constant on its fibres. The self-receipt and complete-receipt fixtures give opposite adequacy cases on the stated contract.",
-    "reviewed_statement_sha256": "54c90f63695329b48aee19847810084e607f9fe7eaa7574875c5d341e614fc85",
+    "reviewed_statement_sha256": "62e3211e11a075b7cb12c417bffd5fe8557475555672b6565b3ca5c7f2d0c118",
     "slug": "split-validity-fibres-block-total-report-authorization",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -102,7 +102,7 @@
       ]
     },
     {
-      "content_sha256": "8c4845e7c74bfbd2da230f74e295b7341bd5b9ac0f73356e7beca3e5779ba690",
+      "content_sha256": "16cdc2f6bbed8a930923de50544df01399cb0ba739bb9450372c9fe331389332",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/f2_real_host_decision/README.md",
       "role": "document_reference"
@@ -141,7 +141,7 @@
       "label": "Proof theory and constructive mathematics",
       "review_slug": "constructive-omniscience-reductions-from-complete-host-terms",
       "role": "primary",
-      "statement_sha256": "75a75a74e875d6d811c3c85b0c5204bf2e2d84d541c66043f6ddabcd587385b7",
+      "statement_sha256": "bd4f704a553d898a0611c7f46459219fe0d867ea60971545e17b137a8e81f176",
       "system": "MSC2020"
     },
     {
@@ -150,7 +150,7 @@
       "label": "Real functions",
       "review_slug": "constructive-omniscience-reductions-from-complete-host-terms",
       "role": "secondary",
-      "statement_sha256": "75a75a74e875d6d811c3c85b0c5204bf2e2d84d541c66043f6ddabcd587385b7",
+      "statement_sha256": "bd4f704a553d898a0611c7f46459219fe0d867ea60971545e17b137a8e81f176",
       "system": "MSC2020"
     },
     {
@@ -159,7 +159,7 @@
       "label": "Complete metric spaces",
       "review_slug": "constructive-omniscience-reductions-from-complete-host-terms",
       "role": "secondary",
-      "statement_sha256": "75a75a74e875d6d811c3c85b0c5204bf2e2d84d541c66043f6ddabcd587385b7",
+      "statement_sha256": "bd4f704a553d898a0611c7f46459219fe0d867ea60971545e17b137a8e81f176",
       "system": "MSC2020"
     },
     {
@@ -168,13 +168,13 @@
       "label": "Ordered fields",
       "review_slug": "constructive-omniscience-reductions-from-complete-host-terms",
       "role": "secondary",
-      "statement_sha256": "75a75a74e875d6d811c3c85b0c5204bf2e2d84d541c66043f6ddabcd587385b7",
+      "statement_sha256": "bd4f704a553d898a0611c7f46459219fe0d867ea60971545e17b137a8e81f176",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The specified complete Archimedean interfaces entail LPO or LLPO under their own order and inverse terms. The apartness-division calculus gives local product and stationarity laws on a different interface.",
-    "reviewed_statement_sha256": "75a75a74e875d6d811c3c85b0c5204bf2e2d84d541c66043f6ddabcd587385b7",
+    "reviewed_statement_sha256": "bd4f704a553d898a0611c7f46459219fe0d867ea60971545e17b137a8e81f176",
     "slug": "constructive-omniscience-reductions-from-complete-host-terms",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

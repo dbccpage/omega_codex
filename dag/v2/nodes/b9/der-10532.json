@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/ResearchDossiers.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/ResearchDossiers.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.ResearchDossiers",
       "receipt_path": "dag/derivations/cw_migration/evidence/research_dossiers_verification.json",
@@ -25,23 +25,23 @@
       ]
     },
     {
-      "bound_sha256": "e4353e7490f11a01d6a7061516df6472cf8fb96ac3e204d0c4c7296c7893c9e2",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "4ff4f104b7d8b918f9d9b5a54e076c7232602733f2945cd62240bd2b3eb66700",
+      "crate": "workspace",
       "file": "code/rust/tests/cw_research_dossiers.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:cw_research_dossiers"
+      "target": "file:cw_research_dossiers"
     },
     {
-      "content_sha256": "fa1b00953fa2e5818d6d4dbc110b54bed5f0a987936dfe8e1623f673f20a0258",
+      "content_sha256": "99d77d6cc7ee68201c00a123834cd52cc2377dd04738128a274da2583a43597f",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10531_research_dossiers.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -63,7 +63,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Seven diagnostic codes, from a wrong snapshot through checker failure, are the numbers 0 through 6. Changed bytes are not checker failure. A contradictory record is not an unsupported record. A packet can match its own bytes while its claim bit stays false, and two packets can differ in bytes while sharing that false bit. An inconsistent board state is not the supported state. An execution-failure state is not the refuted state. Marking an obligation waived leaves a missing record unsupported. A precaution bit can be true while a misconduct bit stays false. A triple of a true self-report, completion 0, and error count 1 keeps 0 distinct from 1. These are finite checks in CognitiveWarfare.ResearchDossiers. The fixed-bit side bound stays at DER-209. Accountability instances stay at DER-349 and OWE-121.",
   "statement_sha256": "7fa488fb2679c1f24f24b3c375f156156309e4531dc7b9d69cb4cbc312f42a73",

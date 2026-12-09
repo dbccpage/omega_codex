@@ -8,7 +8,7 @@
       "file": "fm/lean/Math/CognitiveWarfare/Source/CheckedArchive.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.CheckedArchive",
-      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/checked_archive_verification.compat-4.33.json",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/checked_archive_verification.json",
       "role": "primary_lean_proof",
       "source_sha256": "82a7286b7949a50f9a14444b0c1f4711da269593dc128a0cf62ac79bc16e7c43",
       "theorems": [
@@ -34,15 +34,15 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "content_sha256": "a40f2b3d066b843f62ba0f42eeb1da367557dce9daf78717a080f7032ea1c056",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -64,7 +64,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 7,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In CognitiveWarfare.Source.CheckedArchive, 2 theorems check the following. The checked append returns next exactly when next is the old rows followed by the fresh rows and is compatible. The checked recall returns a value exactly when the value is the candidate and the rows support recalling it at the label. The only axiom used is propext. The Rust port code/rust/src/cognitive_warfare/src/checked_archive.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/checked_archive.rs (4 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
   "statement_sha256": "8b281448815ffc4bd57b7b77d5ed2a23f5b8fabafa053a6372b69d96ea5fa11e",

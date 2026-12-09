@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Functional analysis",
       "review_slug": "three-vector-l1-zero-criterion",
       "role": "primary",
-      "statement_sha256": "a14e4857a6788e344db5e198d94185a7b6c9e4a2787bec2f4ddbd532c59c6491",
+      "statement_sha256": "486ca7c67524c88ad16da77c502dae47283becff0f781bf9c6546f09672a6c1c",
       "system": "MSC2020"
     },
     {
@@ -53,14 +53,14 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "three-vector-l1-zero-criterion",
       "role": "secondary",
-      "statement_sha256": "a14e4857a6788e344db5e198d94185a7b6c9e4a2787bec2f4ddbd532c59c6491",
+      "statement_sha256": "486ca7c67524c88ad16da77c502dae47283becff0f781bf9c6546f09672a6c1c",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "matching_source": "DER-24614",
     "rationale": "Inherited subject classification from discharged source DER-24614.",
-    "reviewed_statement_sha256": "a14e4857a6788e344db5e198d94185a7b6c9e4a2787bec2f4ddbd532c59c6491",
+    "reviewed_statement_sha256": "486ca7c67524c88ad16da77c502dae47283becff0f781bf9c6546f09672a6c1c",
     "slug": "three-vector-l1-zero-criterion",
     "status": "CURRENT",
     "topic_review": "identical-claim-text"

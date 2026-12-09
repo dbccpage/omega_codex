@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): Unformalized: any initial pointed witnessed relation has carrier in bijection with Bool (follows from initials_iso with d2Obj); the module only refutes initiality for the bigObj family. Legacy source: textbook/audit/modules/PrimitiveCats.md:§11.1. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-00.map.json as L57-textbook-00/initial-carrier-is-two-point; main carries only a special case or weaker form (DER-102). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "82abe8a8222b1d2b2fd769f220c81a03cc965721e3b1a00d84d7cafe2718fdc2",

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/ProjectorSectors.lean",
+      "file": "fm/lean/Derivations/Reasoning/ProjectorSectors.lean",
       "kind": "lean_decl",
       "module": "Reasoning.ProjectorSectors",
       "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/ProjectorSectors.json",
@@ -18,7 +18,7 @@
       ]
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the 27-point carrier the ranks are 1, 6, 12, 8. Within the third tensor power of W₀ the permutation sectors have ranks 4, 4, 0. The Levi-Civita line has the stated location and parities.",
   "statement_sha256": "f6a830e441dfcc10bc635cd9bf5f718441b264c553cb3f396c7df81fdaf4ae90",

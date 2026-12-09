@@ -19,7 +19,7 @@
     {
       "content_sha256": "9c4f626b1d68ea65f526146fd33ae33ddbdcdd80c60c85d87375e6fa08428246",
       "kind": "local_disk",
-      "path": "fm/lean/OmegaCodexEschaton/SupplyAndDemand.lean",
+      "path": "fm/lean/AnomalonCosmos/U0/SupplyAndDemand.lean",
       "role": "secondary_lean_source"
     },
     {
@@ -31,13 +31,13 @@
       "target": "test:test_grade_one_pairs"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "8044a9b155c99410a7cda169f38874b8d0f28e127bb644320a3629f26261e299",
+      "content_sha256": "c6e34c410f79cd6076e1dc8fe9a6fc85fa32854b9a7de2f44cbf0ddd7dffe382",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/der_16822_supply_and_demand.md",
       "role": "document_reference"
@@ -45,13 +45,13 @@
     {
       "content_sha256": "c112074773cffbc989830b6b40874119ee70b035b45f2975f5fc54b43686b404",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Supply_and_Demand.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Supply_and_Demand.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "175ef985609688d8d26a792f8ce1f4bc10f74eda067563b0e423de602a4dbb76",
+      "content_sha256": "b2b4911b0ffa5e1db37858c7f8091adadfa56ac00b9e6f2c164d0e6616fb564a",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/supply_and_demand.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/supply_and_demand.json",
       "role": "document_reference"
     }
   ],
@@ -74,7 +74,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Every bare supply returns the same regime. In the empty genesis regime neither an instance nor an applicable rule supplies a derivation.",
   "statement_sha256": "0a6e51bc45e915dc053c899fef526849c391bedff776aa428e5a6ec92c0d41e1",

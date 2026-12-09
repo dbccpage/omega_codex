@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "07e6d88bbe76601ebe1932dc0a51240a9f09e2a75a0c871c9a110aa55076d023",
+      "content_sha256": "a99f08d22c546bc72daf10b4883fa1e235df8622142e471f19ce6e99314f7d23",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16320. Recovered claim (high value): Nested splice associativity: splicing into a spliced slot equals splicing the composite (splice_nested), with nested coordinate maps natural and surjective. Read in fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean (sha256 1ce2525f6400), splice_nested, nested_coordinate. A check exists (woland/ExplicitGraftLaws.lean:splice_nested) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "9dd60f7bf0eca51469c19f395d45d37d4f2eb803ea72ee4f0a896909e18d3a46",
@@ -44,7 +44,7 @@
       "label": "Operads (general)",
       "review_slug": "nested-coordinate-splices",
       "role": "primary",
-      "statement_sha256": "4926b3ae37a442101cc94d7f6e57205de03d4e38a91f29422239a3f243208eea",
+      "statement_sha256": "9dd60f7bf0eca51469c19f395d45d37d4f2eb803ea72ee4f0a896909e18d3a46",
       "system": "MSC2020"
     },
     {
@@ -53,13 +53,13 @@
       "label": "Grammars and rewriting systems",
       "review_slug": "nested-coordinate-splices",
       "role": "secondary",
-      "statement_sha256": "4926b3ae37a442101cc94d7f6e57205de03d4e38a91f29422239a3f243208eea",
+      "statement_sha256": "9dd60f7bf0eca51469c19f395d45d37d4f2eb803ea72ee4f0a896909e18d3a46",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The source identifies the nested splice coordinates and the corresponding surjective cover.",
-    "reviewed_statement_sha256": "4926b3ae37a442101cc94d7f6e57205de03d4e38a91f29422239a3f243208eea",
+    "reviewed_statement_sha256": "9dd60f7bf0eca51469c19f395d45d37d4f2eb803ea72ee4f0a896909e18d3a46",
     "slug": "nested-coordinate-splices",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

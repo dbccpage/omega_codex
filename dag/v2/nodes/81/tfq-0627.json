@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/FoundationalBridges.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/FoundationalBridges.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.FoundationalBridges",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_foundational_bridges_verification.json",
@@ -41,7 +41,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -49,12 +49,12 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a125cf2d79262ac7218d4b0ea7d0a16dbf55cbd51b2aca6df4bc3360903b58d7",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/distinction.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_distinction"
+      "target": "file:distinction"
     },
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
@@ -63,21 +63,20 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "38ce191b83f00db171dd6f47b6cd47c562712d87798ba82719d3758117cdc927",
+      "content_sha256": "53a82315e3420f73ecab4d2d497808ca2ae8898de822393fee90d304480dc83f",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0627_wdp_gb02_foundational_bridges_inscription_apartness.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5a5400976e2ac6c95f90ee6a58d2308c6529e6fb7b88bd716e6e147352b16088",
       "kind": "local_disk",
-      "path": "code/rust/wdp_genesis_bridges/foundational_bridges.rs",
+      "path": "code/rust/src/wdp_genesis_bridges/foundational_bridges.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -115,7 +114,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp gb02 foundational bridges inscription apartness formalizes exact relations verified by Lean theorems inscription_distinct_marks_apart, binary_triangle_coboundary_zero over declared finite carriers.",
   "statement_sha256": "405517e32eb1447a64bee352b764653ee7a4296368b839f57bd0fb194298d14c",

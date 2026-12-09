@@ -78,7 +78,7 @@
       "target": "bin:check_spanning_forest_phi1"
     },
     {
-      "bound_sha256": "bc63187b44885cbd751682c62e57593144b85f46328261c7bf5be2dfebbd7f9b",
+      "bound_sha256": "387e2858029a9fc564038948c03df2fe71d5a2b3bcd0dd14a01716147ef73b8a",
       "crate": "checks_g05",
       "file": "code/rust/checks/checks_g05/tests/test_lggr_cochain_recovery.rs",
       "kind": "rust_check",
@@ -86,13 +86,13 @@
       "target": "test:test_lggr_cochain_recovery"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
+      "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -104,31 +104,31 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "dabbcf2278ace19a3e40f13d8ec324b84593a5eac7fe30d74c8c655f63f8a0a2",
+      "content_sha256": "603004124393e5f5d6924c54e6c026bd3bde77b3e5b3688f0d20aaa1bbd08a45",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/lggr_cochain_recovery/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "31940d7e3733b2a62a966efbd5e4d686e9688c1d68b20e0d3b9aeedfaec04644",
+      "content_sha256": "7b2e710df389d02f5caf33ab709e6643e84fa90040a0c7c8c2678a67a30e35c8",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/lggr_cochain_recovery/recovery.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a6799e665b2963dd218d0ad526227e736423a3a21ab5d686b87a339475d95d45",
+      "content_sha256": "3dcc2e6b9a2b62d4868252800d63c12360bc37c18d1613c043fcb3a062d1295b",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/lggr_cochain_recovery/source_claims.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f2ec960af0b872302c0aa9b40ec72c7a59682d2e42175532c8b9299fe5ff6c6c",
+      "content_sha256": "baf2f4b4ea2053c0f2a35a14c299c365058ad20f699ffc2051671bcaac224c85",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/lggr_cochain_recovery/source_custody.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "8ab1e9291e5f4242146037f20137f59257bce3bbb3abb578d3eed3354cff4b77",
+      "content_sha256": "91558337961ede111969971bdf14ee21f01f5f9111879c7b6bca004b861a5536",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/lggr_cochain_recovery/inputs.json",
       "role": "document_reference"
@@ -136,7 +136,7 @@
     {
       "content_sha256": "18b9652804f24e66b5ef02d48b7a5bb8ed0cf6ff31021c41cddf4657ed378994",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/N06Wdp/LggrCochainRecovery/CochainRecovery.lean",
+      "path": "fm/lean/Derivations/Studies/N06Wdp/LggrCochainRecovery/CochainRecovery.lean",
       "role": "document_reference"
     },
     {
@@ -164,7 +164,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "1d436c80fd6f68e376a3dab26678da8e1e54936ab14c5369d6a72b5565def719",
+      "content_sha256": "c8a00a11e9b13c91e0d90d40c8c044f89bdaf3953acb80486934978d3d0eaf47",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/lggr_cochain_recovery/execution/summary.json",
       "role": "document_reference"
@@ -270,7 +270,7 @@
     "N30",
     "OQ-02"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/Obstruction.lean, constructs the Classical.choice-free Lean-core port of the WDP cohomological obstruction calculus: defines the repair equivalence relation Repair d0 and the repair quotient Q1 d0 = Quot (Repair d0), that is C^1 / im(d0) (mk_repair), shows that the closure map d1 descends to kappa : Q1 -> C2 under d1 o d0 = 0 (kappa_well_defined, kappa_mk), defines the first cohomology H1 as the subtype of Q1 on which kappa vanishes, and establishes via Quot.ind the exactness of 0 -> H1 -> Q1 -> im(d1) -> 0: the inclusion of H1 into Q1 is injective, its image is ker(kappa), a class has zero closure charge exactly when every representative is closed, and kappa maps onto im(d1) (kappa_exact_sequence), establishes cleared-denominator closure-ratio bounds, weak L1-Linfinity duality <z, phi - d0 u> <= ||z||_infty ||phi - d0 u||_1, and strong duality optimality of matching dual certificates (closure_ratio_le_opnorm, closure_ratio_nonneg, closure_charge_le_opnorm_mul_phi, closure_ratio_bound_of_infimum, closure_ratio_signature, sumOver_nil, sumOver_cons, sumOver_add, sumOver_le, mul_le_weight_mul_qabs, dual_certificate_lower_bound, matching_certificate_is_optimal), verifies the filled-triangle exactness, optimal dual witness z = (1, 1, -1) for triDefect = (1, 1, 0), minimum gauge residual Phi_1 = 2, operator norm ||d1||_{1->1} = 1, and induced passive observer norm (tri_d1_d0, tri_dual_annihilates, tri_dual_bounded, tri_dual_pairing, tri_residual_lower_bound, tri_residual_at_witness, tri_closure_charge, tri_dual_linf, tri_closure_ratio, tri_d1_row, tri_d1_row_bounded, tri_d1_opbound, tri_d1_opnorm_least, filled_triangle_signature, observer_passivity_of_infimum, induced_observer_norm_largest_passive, observer_exact_class_stays_exact). Exact LGGR C15/C16 recovery at ddaf6a6c0fda30783b1f1fec1a8f4bc32819254c is recorded in dag/derivations/06_wdp/lggr_cochain_recovery/recovery.json. Source-typed Lean bridges recover all triangle optimality and filled-triangle/budget conjuncts using the existing certificate inequality and d1 d0 = 0. LGGR h = (1,1,1) has optimum 1, distinct from the canonical triDefect = (1,1,0) optimum 2. The four-vertex closed/nonexact source witness is also recovered using nilpotence on its unfilled loop. Actual Lean axiom audits, exact source Rust comparison and original JSON fixtures are linked; no new solver, DAG node or retirement claim is introduced.",
   "statement_sha256": "73dadff1f93567fca66a71abce6eaa2230b4c2fa795b3f9a422e04f002ec9a12",
@@ -282,7 +282,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "coboundary-descent-and-first-cohomology-exact-sequence",
       "role": "primary",
-      "statement_sha256": "24ed5ec98eb21f1bfc2ea3aa3861beb257f1022bfeb8f3b823eda3be277f2a3a",
+      "statement_sha256": "73dadff1f93567fca66a71abce6eaa2230b4c2fa795b3f9a422e04f002ec9a12",
       "system": "MSC2020"
     },
     {
@@ -291,7 +291,7 @@
       "label": "Algebraic topology",
       "review_slug": "coboundary-descent-and-first-cohomology-exact-sequence",
       "role": "secondary",
-      "statement_sha256": "24ed5ec98eb21f1bfc2ea3aa3861beb257f1022bfeb8f3b823eda3be277f2a3a",
+      "statement_sha256": "73dadff1f93567fca66a71abce6eaa2230b4c2fa795b3f9a422e04f002ec9a12",
       "system": "MSC2020"
     },
     {
@@ -300,13 +300,13 @@
       "label": "Set theory",
       "review_slug": "coboundary-descent-and-first-cohomology-exact-sequence",
       "role": "secondary",
-      "statement_sha256": "24ed5ec98eb21f1bfc2ea3aa3861beb257f1022bfeb8f3b823eda3be277f2a3a",
+      "statement_sha256": "73dadff1f93567fca66a71abce6eaa2230b4c2fa795b3f9a422e04f002ec9a12",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The next coboundary descends to the repair quotient under zero adjacent composite. The cohomology subtype is exactly the kernel of the descended map.",
-    "reviewed_statement_sha256": "24ed5ec98eb21f1bfc2ea3aa3861beb257f1022bfeb8f3b823eda3be277f2a3a",
+    "reviewed_statement_sha256": "73dadff1f93567fca66a71abce6eaa2230b4c2fa795b3f9a422e04f002ec9a12",
     "slug": "coboundary-descent-and-first-cohomology-exact-sequence",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

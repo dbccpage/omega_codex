@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Let A_x (x in a finite strict poset P) lie in a monoid with A_x A_y = A_y A_x for spacelike x, y. (a) The ordered product along a listing is unchanged by an adjacent spacelike swap, hence by any chain of them. (b) Any two linear extensions of P are joined by a chain of adjacent spacelike swaps through linear extensions (move the first element of one to the front of the other; induct on |P|), so the product is the same for every linear extension. On the diamond C2 the two extensions differ by one swap; with X, Z at the spacelike points the two products differ by sign -1, so the hypothesis is needed; N has 5 linear extensions. Listed in the legacy claim map tfqm_pfprust_2026-11-11/gauge_field-2.map.json as gauge_field-2/linear-extension-swap-connectivity; main carries only a special case or weaker form (DER-42). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "8aff6b634bfe5faebdbb148a7cc4f33a8787ed3e00eae3e7bcec812e6b4b8c33",

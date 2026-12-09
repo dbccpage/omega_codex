@@ -3,11 +3,11 @@
     {
       "content_sha256": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
       "kind": "local_disk",
-      "path": "fm/lean/Math/Computability/NormalFormsCore.lean",
+      "path": "fm/lean/nf/NormalFormsCore.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Database theory",
       "review_slug": "tableau-refinement-preserves-distinguished-row",
       "role": "primary",
-      "statement_sha256": "3711e8a7b6c186afff67fcea057673d37541564feec70e8a1863aaeaece2c899",
+      "statement_sha256": "86dcc917eb637aad8dba7c7ae01329b1cc9ab0eb1837117ee750ec1a986a5f9b",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Order, lattices, ordered algebraic structures",
       "review_slug": "tableau-refinement-preserves-distinguished-row",
       "role": "secondary",
-      "statement_sha256": "3711e8a7b6c186afff67fcea057673d37541564feec70e8a1863aaeaece2c899",
+      "statement_sha256": "86dcc917eb637aad8dba7c7ae01329b1cc9ab0eb1837117ee750ec1a986a5f9b",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "99c63cc7b75cede770df21bfc5302910be888ed7adf8ee457b6eef85d7379a1d"
     },
     "rationale": "A row whose entries are equivalent to the distinguished symbols stays distinguished under the supplied equivalence inclusion. The statement concerns preservation of such a row.",
-    "reviewed_statement_sha256": "3711e8a7b6c186afff67fcea057673d37541564feec70e8a1863aaeaece2c899",
+    "reviewed_statement_sha256": "86dcc917eb637aad8dba7c7ae01329b1cc9ab0eb1837117ee750ec1a986a5f9b",
     "slug": "tableau-refinement-preserves-distinguished-row",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

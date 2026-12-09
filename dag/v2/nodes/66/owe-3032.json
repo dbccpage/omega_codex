@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "07e6d88bbe76601ebe1932dc0a51240a9f09e2a75a0c871c9a110aa55076d023",
+      "content_sha256": "a99f08d22c546bc72daf10b4883fa1e235df8622142e471f19ce6e99314f7d23",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16318. Recovered claim (high value): Nested graft associativity at slot i+j: (f ∘_i g) ∘_{i+j} h = f ∘_i (g ∘_j h) for explicit trees (graft_nested). Read in fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean (sha256 1ce2525f6400), graft_nested. A check exists (woland/ExplicitGraftLaws.lean:graft_nested) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ea0a8f0a0061940ca422e92d6f00c60318b851ecb6512aed02a2d167256e4664",
@@ -44,13 +44,13 @@
       "label": "Operads (general)",
       "review_slug": "nested-graft-associativity",
       "role": "primary",
-      "statement_sha256": "f76a755e3147beabc49afb4c62bdd8cf92a02a6377cf69bc59961ef37b6645ac",
+      "statement_sha256": "ea0a8f0a0061940ca422e92d6f00c60318b851ecb6512aed02a2d167256e4664",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Grafting inside a grafted operation agrees with the nested graft at the combined coordinate.",
-    "reviewed_statement_sha256": "f76a755e3147beabc49afb4c62bdd8cf92a02a6377cf69bc59961ef37b6645ac",
+    "reviewed_statement_sha256": "ea0a8f0a0061940ca422e92d6f00c60318b851ecb6512aed02a2d167256e4664",
     "slug": "nested-graft-associativity",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

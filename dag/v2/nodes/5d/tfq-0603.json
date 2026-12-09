@@ -29,7 +29,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -37,21 +37,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "fc0b9b3ee973ac8665503c870286658facf6ed7f83d7127bdf2275c305086841",
+      "content_sha256": "73811bb59bea552f2b3bfc9ca9d4e72eb5e9a17be2aed95db0f0a79a5ab99094",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/tfq_0603_gs001_m_compatible_gauge_classification.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d6237367ee11bfef93c1aa472912f1f2fadb2fd17e3cd50399340a23a0de843a",
       "kind": "local_disk",
-      "path": "code/rust/sciences/physics/quantum_physics/foundations/gauge_selection/gs001_m_compatible.rs",
+      "path": "code/rust/src/gauge_selection/gs001_m_compatible.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -88,7 +87,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Under maximal bounded-linear symmetry across transitive automorphism orbits, the M-compatible gauge norm collapses to uniform weighted l1.",
   "statement_sha256": "00d12980ac38e85c6a15bd5e332328c6a646e58acc9d66c1001991da55337c48",

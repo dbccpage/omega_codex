@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Research/UnnamedStructure/C1/Yardstick.lean",
+      "file": "fm/lean/AnomalonCosmos/Research/Yardstick.lean",
       "kind": "lean_decl",
       "module": "Research.UnnamedStructure.C1.Yardstick",
       "receipt_path": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C1_Yardstick.replay-2026-11-24.json",
@@ -30,13 +30,13 @@
       ]
     },
     {
-      "content_sha256": "d6adafe447fa539553703350d80e9cf054e253f8bce9445dab4f201efc0b7456",
+      "content_sha256": "9e71449f8fb77f72e86b462860e8651a2da5eba7868f9bae4626b47971f2133a",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4d2e524e4fb4d2f2a41bef8816e02649b15dea6ab499e3ef7c9304651d91c43f",
+      "content_sha256": "159ba18eca178689722c8ebedee94dec9a828aa8264e1bc79ccb883a5e25c34f",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/unnamed_structure/record/C1/REPORT.md",
       "role": "document_reference"

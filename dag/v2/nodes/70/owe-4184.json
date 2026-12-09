@@ -3,11 +3,11 @@
     {
       "content_sha256": "a297b1be51a0d9ba1359d78f5c9170f79bf6bf69d4e118d13d439fc67da8e9ae",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/N09Information/LggrMinimaxRecovery/MinimaxRecovery.lean",
+      "path": "fm/lean/Derivations/Studies/N09Information/LggrMinimaxRecovery/MinimaxRecovery.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "content_sha256": "324a3dfb58c647733f05db331457a8c91e565143157f26a87c0d3e04d600d00a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
       "role": "document_reference"
@@ -44,13 +44,13 @@
       "label": "Inequalities in real analysis",
       "review_slug": "rational-midpoint-radius-and-two-reading-gap",
       "role": "primary",
-      "statement_sha256": "c90c39063b35dab71f345956573a713167c4a061c4e43c637f49954ae2cc476a",
+      "statement_sha256": "75bd4230a42fbaefad56d70c3675ad0effef28a13937448036585fbd834d5940",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The rational interval bounds distance to its midpoint by half its width. Two errors bounded by e give gap at most two e.",
-    "reviewed_statement_sha256": "c90c39063b35dab71f345956573a713167c4a061c4e43c637f49954ae2cc476a",
+    "reviewed_statement_sha256": "75bd4230a42fbaefad56d70c3675ad0effef28a13937448036585fbd834d5940",
     "slug": "rational-midpoint-radius-and-two-reading-gap",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

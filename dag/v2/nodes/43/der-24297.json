@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/GradeTwo/AgentTwo.lean",
+      "file": "fm/lean/Derivations/GradeTwo/AgentTwo.lean",
       "kind": "lean_decl",
       "module": "GradeTwo.AgentTwo",
       "receipt_path": "dag/derivations/integration/grade2_agent2/AgentTwo.replay-2026-11-24.json",
@@ -21,7 +21,7 @@
       ]
     },
     {
-      "content_sha256": "4bcce7f1422d9717f1b777d1cbe846f3d0750057854b9bafc1f6b2f73fea80b2",
+      "content_sha256": "f15668d7ee16da4b09b59ef4f9ba13641738020301b57ee53a4fb9d1bd210670",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade2_agent2/README.md",
       "role": "document_reference"
@@ -29,7 +29,7 @@
     {
       "content_sha256": "02dcf984672fba1eeb46f19e1af897cd84c5a7a5cb1d19449bb8751bad71b5d1",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/Archive/Core/CoreL02539EpkLiftGate.lean",
+      "path": "fm/lean/Archive/CoreL02539EpkLiftGate.lean",
       "role": "document_reference"
     }
   ],

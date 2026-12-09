@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/RecoveredStructures.lean",
+      "file": "fm/lean/Derivations/Reasoning/RecoveredStructures.lean",
       "kind": "lean_decl",
       "module": "Reasoning.RecoveredStructures",
       "receipt_path": "dag/derivations/integration/parallel_50_4305_4354/RecoveredStructures.replay-2026-11-24.json",
@@ -19,17 +19,17 @@
     {
       "content_sha256": "f2248177f266910e2d2cd474381cc69486e1d4e840aca2980f400d9cfa02ee57",
       "kind": "local_disk",
-      "path": "fm/lean/OmegaCodexEschaton/ResponsePrices.lean",
+      "path": "fm/lean/AnomalonCosmos/U0/ResponsePrices.lean",
       "role": "secondary_lean_source"
     },
     {
+      "content_sha256": "5c47d30f3c47b96fb4bb30d9535013bbcd76e9ef82a4abbefc2c9c80a45aba0d",
       "kind": "local_disk",
-      "role": "secondary_lean_source",
-      "path": "fm/lean/OmegaCodexEschaton/ReadingFClasses.lean",
-      "content_sha256": "5c47d30f3c47b96fb4bb30d9535013bbcd76e9ef82a4abbefc2c9c80a45aba0d"
+      "path": "fm/lean/AnomalonCosmos/U0/ReadingFClasses.lean",
+      "role": "secondary_lean_source"
     },
     {
-      "content_sha256": "21e16482826d3c5eaff11c043e56d8faff38fb1b1df52f0b1b64e9cc2b319927",
+      "content_sha256": "e17f49bdd685a121c27e7f6b5bdaca156f8931c06ae1017492e2ca028324c895",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
       "role": "document_reference"
@@ -41,13 +41,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "bcd7c7f9bbc6a0786fcdc504a6d8efce2dc1bafe0eaac44767dd2ef16a80c019",
+      "content_sha256": "ce682dc25fcdace62a9fef8a71019bf65b5a94e260c53748ea615e447ff3bed6",
       "kind": "local_disk",
-      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/Basic.lean",
+      "path": "fm/lean/AnomalonCosmos/U1/19L57G1/Basic.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e27dd7eebc67efd1269af69b6112ef31f2a5d7f03b0287d1f32a63bf48433be7",
+      "content_sha256": "3e4c63c14e54801adf45c5db1b8b8c364871b5a1d01d40f2284c93cf294fad09",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_4305_4354/der_16534_response_prices.md",
       "role": "document_reference"
@@ -55,26 +55,26 @@
     {
       "content_sha256": "ada9fe6cec7410c0cce2f6894e0bef5de5ddda9685aefd483326a05476dbf121",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Response_Prices.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Response_Prices.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "53743ce3603225443f5dc0a7aeb70241e9160029f67b5ee25e230759436a6cf4",
+      "content_sha256": "3f87e04e049f3c741a896f7cbf2c9d1cb18dec38900fff48c04ddf6499de6b6c",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/response_prices.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/response_prices.json",
       "role": "document_reference"
     },
     {
+      "content_sha256": "bdc89881e546d3367ee2ee21df0277d1bfc1945567cc5161f2a49cb6d7c0157c",
       "kind": "local_disk",
-      "role": "document_reference",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Reading_F_Classes.md",
-      "content_sha256": "bdc89881e546d3367ee2ee21df0277d1bfc1945567cc5161f2a49cb6d7c0157c"
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Reading_F_Classes.md",
+      "role": "document_reference"
     },
     {
+      "content_sha256": "f08b203c33c69f2e9e62dda17391304046396897520a1aa076c06221d9889832",
       "kind": "local_disk",
-      "role": "document_reference",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/reading_f_classes.json",
-      "content_sha256": "f56a689b814c73eb7e19a22c09d523a3b2006180fc3d5a1ddf73704679b5ad2c"
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/reading_f_classes.json",
+      "role": "document_reference"
     }
   ],
   "bucket": "DERIVED",
@@ -96,7 +96,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Both concrete Challenge 3 regimes, R2L and R2F, satisfy the four clauses of Regime.wf.",
   "statement_sha256": "ed95324bf2b8e934dd9d782815ab52bf336c78cf231ca46e2d2ca038b936c433",

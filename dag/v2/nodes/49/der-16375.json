@@ -15,13 +15,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "ec9ea609ea94a97ea2d1316b6418cd189f74e95dfe10d0c0e110e51f613a4861",
+      "content_sha256": "8eb1f1d913edfd31c4e1ea9ac2539d679584fc04900e50ebab9682ef60887d00",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "263ca9ce17591219bfc385b6c365bd0387cc8b51fc631e4cbe1915757d37aa7e",
+      "content_sha256": "2a6e2d1a1b21541c16236cddd396ea0e63997dedf4cce89f0f6261721bc02a81",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
       "role": "document_reference"
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Write y−(ax+b)=a(t−x)+da(t−x)+da·x+db+e. The absolute bound is (|a|+α)r+α|x|+β+η when |t−x|≤r, |da|≤α, |db|≤β and |e|≤η. Induction applies this enclosure to a chain with arbitrarily correlated stage errors. A nominal update varies by Δa·x+Δb+Δa(t−x). One of t=x±r aligns the signs, giving the exact supremum |Δa·x+Δb|+|Δa|r.",
   "statement_sha256": "216a0786b0e674c5756d4940ebf8d29c2ed486c6d9039b6da9ba34b598bba281",

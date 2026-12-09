@@ -21,7 +21,7 @@
       ]
     },
     {
-      "bound_sha256": "7d0b47d9f2fb3f3cf02be3623c76daedd26b03bda0aa5d08fee60df2f9c49acf",
+      "bound_sha256": "a5af9e1b77eea5f7bb5dc74a5a51b6e8fb5c5beb80888b6654ffc86f4eca83e7",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_gauss_norm.rs",
       "kind": "rust_check",
@@ -29,11 +29,10 @@
       "target": "test:test_gauss_norm"
     },
     {
-      "bound_sha256": "0a33f8e91f2a6e1f7b0ae561778c61405515eb1788c186c52e0f905b20f2ae9d",
+      "bound_sha256": "d8d5f45c10ded6b552850bf3581c3f15c51c4b94faa1892befb48b2cccc80562",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_gauss_norm_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_gauss_norm_mutations.json",
       "role": "rust_check",
       "target": "test:test_gauss_norm_mutations"
     },
@@ -50,13 +49,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "adee39ba0ce0303ef192197627b7484db10330fc7a157e0e4bc193acfae2f4cd",
+      "content_sha256": "243f29b4951644c8c3ca3bd2e3b843d0ee1ac7bf192ea11a925b6a5d07eb65ee",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/phase_kernels/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4056bc2ee2c5ba70c0518db6a5a39559dea2bd301f1410e076593eea10ac0860",
+      "content_sha256": "df7dc16d7e4ef5ddb2e8ef4e3801e6cf41f91a88e55309dd827c2b93e8fcfaf2",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/schrodinger_from_terms.md",
       "role": "document_reference"
@@ -87,7 +86,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/PhaseKernels/GaussNorm.lean (new; core only, axioms within propext and Quot.sound; imports PhaseKernels.QuadraticMassKeeping, DER-11500). On the terms of DER-11500, for c(d) = alpha d^2 + beta d + gamma with p not dividing alpha, G, the sum over x < p of z^(c(x)), and its partner G-, the sum over x < p of z^(-c(x)), satisfy G G- = p ones (gauss_norm). Route: expand the product into a double sum of z^(c(x) - c(y)), shift the inner sum by y (shift_invariant), exchange the sums (sum_comm), and apply row_orth to every nonzero shift and row_diag to shift 0 (sum_first). Read with conj z = z^(-1), so that G- = conj G, this is |G(alpha, beta)|^2 = p, the prime-field part of OWE-3123; that reading is a term. Fixture: the terms are met together by Z/7, z = 2, p = 3, where G G- = 3 by decide. Rust: G G- = p in Z[z] for every odd prime p up to 31, every alpha not 0 mod p and every beta, with Phi_p computed by exact division. Controls for each term: alpha = 0 gives p^2 or 0, p = 2 gives 0 (G = 1 + z = 0), and the composite modulus 9 with alpha = 3 gives G = 3 + 6 z^3 and the product 27. Checked in Rust only, for p up to 31 and not in Lean: the sign law g_p^2 = (-1)^((p-1)/2) p. The prime-power fields of OWE-3123 and the sign law for every p stay owed there. Known result (Gauss); no novelty is claimed. Four statement mutations fail to compile.",
   "statement_sha256": "d568fcf6036d0550f04b90e90d6cf148357afd5adeb22d1d0598bcff5e9568f6",
@@ -99,7 +98,7 @@
       "label": "Number theory",
       "review_slug": "quadratic-gauss-sum-times-opposite-phase-sum-equals-prime",
       "role": "primary",
-      "statement_sha256": "fbd7e5f878526e8417131c08094e3b516f941ad6d536592cc3e3d25048517c57",
+      "statement_sha256": "d568fcf6036d0550f04b90e90d6cf148357afd5adeb22d1d0598bcff5e9568f6",
       "system": "MSC2020"
     },
     {
@@ -108,7 +107,7 @@
       "label": "Abstract harmonic analysis",
       "review_slug": "quadratic-gauss-sum-times-opposite-phase-sum-equals-prime",
       "role": "secondary",
-      "statement_sha256": "fbd7e5f878526e8417131c08094e3b516f941ad6d536592cc3e3d25048517c57",
+      "statement_sha256": "d568fcf6036d0550f04b90e90d6cf148357afd5adeb22d1d0598bcff5e9568f6",
       "system": "MSC2020"
     },
     {
@@ -117,13 +116,13 @@
       "label": "Associative rings and algebras",
       "review_slug": "quadratic-gauss-sum-times-opposite-phase-sum-equals-prime",
       "role": "secondary",
-      "statement_sha256": "fbd7e5f878526e8417131c08094e3b516f941ad6d536592cc3e3d25048517c57",
+      "statement_sha256": "d568fcf6036d0550f04b90e90d6cf148357afd5adeb22d1d0598bcff5e9568f6",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Expanding and shifting the finite double sum kills the nonzero differences by the root identity, leaving the stated prime multiple.",
-    "reviewed_statement_sha256": "fbd7e5f878526e8417131c08094e3b516f941ad6d536592cc3e3d25048517c57",
+    "reviewed_statement_sha256": "d568fcf6036d0550f04b90e90d6cf148357afd5adeb22d1d0598bcff5e9568f6",
     "slug": "quadratic-gauss-sum-times-opposite-phase-sum-equals-prime",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

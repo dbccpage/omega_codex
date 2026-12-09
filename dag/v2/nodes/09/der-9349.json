@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3SeedSeventhEighth.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3SeedSeventhEighth.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3SeedSeventhEighth",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_seventh_eighth.json",
@@ -46,7 +46,7 @@
       ]
     },
     {
-      "bound_sha256": "bcbbb84ea1658395627f30d9dee22ec56aacae2fa90013d17f31ab1f01658d84",
+      "bound_sha256": "1f107fa533a9a5ece6f80feea766556f13bc09cbd2e5a69719938066aa35bc75",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/tests/h3_seed_seventh_eighth.rs",
       "kind": "rust_check",
@@ -54,13 +54,13 @@
       "target": "test:h3_seed_seventh_eighth"
     },
     {
-      "content_sha256": "48cf8341869d5882830cae2847ba421d3c6ad69a0170317227aabe75a466bfb6",
+      "content_sha256": "dece11bfdd9d3622d0afeaa96a7a4fd07a04dbb9d3c4b6ff677d3706737c5d37",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9309_seventh.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "3e97f39c8669e299c3e987cc832a99d064881467795692a4f56fc4f0b05c80e1",
+      "content_sha256": "4c054e1c779699221d0ca57d256d64b89a114f60159e4cd3b65f72f2e2821216",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9310_eighth.md",
       "role": "document_reference"
@@ -89,7 +89,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Seventh sources: lean4/Seventh/State.lean, lean4/Seventh/Step.lean, lean4/Seventh/Cost.lean, lean4/Seventh/Reach.lean, lean4/Seventh/Compare.lean, lean4/Seventh/Rename.lean. Eighth sources: lean4/Eighth/State.lean, lean4/Eighth/Step.lean, lean4/Eighth/Cost.lean, lean4/Eighth/Reach.lean, lean4/Eighth/Compare.lean, lean4/Eighth/Rename.lean. The eighth cost, which reads the name bit and the r-atom counts, is not this seventh. Seventh task: reach n terms and m assertions from the empty state. Seventh comparison class: add a term, add an assertion, remove an assertion, identify two terms. Seventh cost measure: the number of changes. On an empty state, or a state that already has a term, the minimum is n + m. Eighth task: factor the named cost through the r-part, and block a zero name from reaching a positive name. Lean module WitnessedDifference.H3SeedSeventhEighth at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the seventh seed (DER-9309; row partial), the eighth seed (DER-9310; row partial). It does not change any seed row.",
   "statement_sha256": "e081d04a87918c4df1d968542b9043fba077541bf6c5f0e3110b512fa85aa625",

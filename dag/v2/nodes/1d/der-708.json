@@ -44,7 +44,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "5f93ed67f4c24ae6b117655e54c897bad8d9ed251785f86f7e93f4b482d2d2c6",
+      "content_sha256": "223bb0dac68be1d49ba852ebf28081527ac1f264005f71cefd92ca65e015c88b",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_708_link_census.md",
       "role": "document_reference"
@@ -76,7 +76,7 @@
     "N28",
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/Combinatorics/LinkCensus.lean (section 9 of dag/derivations/01_pregenesis/owe_05/evidence/der_9150/route-foundation-fable.answer.md; formal distinctions for the one-incidence and two-incidence triples and for the three-incidence presentation count, and a performed Rust execution of the same loop for the class counts; none an operational specification). Poles are 0 .. 2*k. A presentation is any subset of the unordered pairs. It is faithful when the two poles of each incidence stay in different classes, and two-point when it is faithful and has exactly two classes. census_k1 is (2, 1, 1) and census_k2 is (64, 7, 2). Three incidences have 15 unordered pairs (edges_k3), so the presentation count is 32768 (census_k3_total). censusFrom_total says the first component of a fuel-bounded walk equals the starting total plus the fuel. The Rust function link_census returns (32768, 243, 64) on three incidences. Admissions: S0_lean_core_host. Not claimed: any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3979.",
   "statement_sha256": "e715ed23d72885c60ccd512f9593a7913de9aae6e5237935b87e290f2e6e3747",
@@ -88,7 +88,7 @@
       "label": "Enumerative combinatorics",
       "review_slug": "incidence-link-presentation-and-completion-census",
       "role": "primary",
-      "statement_sha256": "39781d2f10f8fc80d1ed287641846d0ef036992df183e6acbc8c6340fe7d9f48",
+      "statement_sha256": "e715ed23d72885c60ccd512f9593a7913de9aae6e5237935b87e290f2e6e3747",
       "system": "MSC2020"
     },
     {
@@ -97,7 +97,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "incidence-link-presentation-and-completion-census",
       "role": "secondary",
-      "statement_sha256": "39781d2f10f8fc80d1ed287641846d0ef036992df183e6acbc8c6340fe7d9f48",
+      "statement_sha256": "e715ed23d72885c60ccd512f9593a7913de9aae6e5237935b87e290f2e6e3747",
       "system": "MSC2020"
     },
     {
@@ -106,13 +106,13 @@
       "label": "Graph theory",
       "review_slug": "incidence-link-presentation-and-completion-census",
       "role": "secondary",
-      "statement_sha256": "39781d2f10f8fc80d1ed287641846d0ef036992df183e6acbc8c6340fe7d9f48",
+      "statement_sha256": "e715ed23d72885c60ccd512f9593a7913de9aae6e5237935b87e290f2e6e3747",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The comparison enumerates presentations on the declared poles and counts faithful and two-point cases. The three-incidence class counts are from the registered Rust loop.",
-    "reviewed_statement_sha256": "39781d2f10f8fc80d1ed287641846d0ef036992df183e6acbc8c6340fe7d9f48",
+    "reviewed_statement_sha256": "e715ed23d72885c60ccd512f9593a7913de9aae6e5237935b87e290f2e6e3747",
     "slug": "incidence-link-presentation-and-completion-census",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

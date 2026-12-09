@@ -3,11 +3,11 @@
     {
       "content_sha256": "502c29a079f2392e45a227407cf294c8e2eef41641ff174c77c8807c3181e35b",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Operads (general)",
       "review_slug": "output-failure-ideal-nonclosure",
       "role": "primary",
-      "statement_sha256": "8a7b54fcf2ee7dbc6d04012eefb47608f3477031b49689b01f01bb89f0ef0849",
+      "statement_sha256": "74df4526438a09b3bb71abd8d28036eb7a3c8803350a8708869b2b63da5453bd",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Grammars and rewriting systems",
       "review_slug": "output-failure-ideal-nonclosure",
       "role": "secondary",
-      "statement_sha256": "8a7b54fcf2ee7dbc6d04012eefb47608f3477031b49689b01f01bb89f0ef0849",
+      "statement_sha256": "74df4526438a09b3bb71abd8d28036eb7a3c8803350a8708869b2b63da5453bd",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "8baf283d83366f2664ae0fce9d1a2dd626f9caa33bd29bb686a94a39e97a0d94"
     },
     "rationale": "The original obligation and its recorded result both concern output failure ideal nonclosure.",
-    "reviewed_statement_sha256": "8a7b54fcf2ee7dbc6d04012eefb47608f3477031b49689b01f01bb89f0ef0849",
+    "reviewed_statement_sha256": "74df4526438a09b3bb71abd8d28036eb7a3c8803350a8708869b2b63da5453bd",
     "slug": "output-failure-ideal-nonclosure",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

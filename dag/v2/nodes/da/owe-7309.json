@@ -9,13 +9,13 @@
       "target": "test:test_snf_retirement_m5"
     },
     {
-      "content_sha256": "a0f8fad7588bef86714236b084280e6fd9b47e7ee24ae329213478f06bcd4832",
+      "content_sha256": "b91024f4faf9367ab31de51cd317949e722f3b626dda3d71e6dc774f4364cfa2",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f13bdb6a42f8d3bcf94dfbc8886522147c3fa325eb721a070ac571f412093b80",
+      "content_sha256": "98483b39c9a39bbc8d5d8939071df1dbf7108924529b471500da8a0e1a2c1f90",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
       "role": "document_reference"
@@ -39,7 +39,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The contract nf.coda.tsnf declares this proof obligation, whitespace collapsed: id tsnf.boundary_nilpotence_identity, status machine_checked, ref coda_all_universe/1_the_tower/2_mathematics/lean4/k_simplex_homology.lean, statement Boundary of boundary vanishes identically on any oriented k-simplex. The declaration does not discharge the obligation. DER-91 states the list-cell form of boundary-of-boundary cancellation in fm/lean/GeneralBoundaryCancellation.lean; the contract statement stays open here until it is matched to that theorem.",
   "statement_sha256": "a72a2b71d7bd111e3bff9f0b950e75963f53eebfd4b9edd7ad845251267f2423",
@@ -51,7 +51,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "boundary-squared-zero-for-oriented-simplices",
       "role": "primary",
-      "statement_sha256": "ce61ab0b4e322fcf8deb3f0b17b98231e926acd4052715dc38cc9c4ff1f0c245",
+      "statement_sha256": "a72a2b71d7bd111e3bff9f0b950e75963f53eebfd4b9edd7ad845251267f2423",
       "system": "MSC2020"
     },
     {
@@ -60,13 +60,13 @@
       "label": "Algebraic topology",
       "review_slug": "boundary-squared-zero-for-oriented-simplices",
       "role": "secondary",
-      "statement_sha256": "ce61ab0b4e322fcf8deb3f0b17b98231e926acd4052715dc38cc9c4ff1f0c245",
+      "statement_sha256": "a72a2b71d7bd111e3bff9f0b950e75963f53eebfd4b9edd7ad845251267f2423",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The target is boundary of boundary for any oriented simplex. A nearby list-cell theorem is cited for a future formal comparison.",
-    "reviewed_statement_sha256": "ce61ab0b4e322fcf8deb3f0b17b98231e926acd4052715dc38cc9c4ff1f0c245",
+    "reviewed_statement_sha256": "a72a2b71d7bd111e3bff9f0b950e75963f53eebfd4b9edd7ad845251267f2423",
     "slug": "boundary-squared-zero-for-oriented-simplices",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

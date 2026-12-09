@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CayleyMengerSchlafli.lean",
+      "file": "fm/lean/Math/Geometry/CayleyMengerSchlafli.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.CayleyMengerSchlafli",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_cayley_menger_schlafli_verification.json",
@@ -51,7 +51,7 @@
       ]
     },
     {
-      "bound_sha256": "06a82040094fe4e1b1c0e6f2b9ad46fdaa03b57167d0320e73c2b88a563480a2",
+      "bound_sha256": "45b51a672e0f0a45848153153efe89df7d3cfca2362217bb50f1a8be51834922",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_cayley_menger_schlafli.rs",
       "kind": "rust_check",
@@ -59,11 +59,10 @@
       "target": "test:test_cayley_menger_schlafli"
     },
     {
-      "bound_sha256": "79707a3c931f266ebc4c1e830d825df37e38dec9e6bc0568f1161df3390fe120",
+      "bound_sha256": "646b973d35054cd0f8e78784a00b9ea3cc2f397de6c0f7f03b7e03fb582d9a72",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_cayley_menger_schlafli_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cayley_menger_schlafli_mutations.json",
       "role": "rust_check",
       "target": "test:test_cayley_menger_schlafli_mutations"
     },
@@ -74,7 +73,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "5a25b9ede04932e4202f31ca95e515f316c430ac95e0824de5d61eb99a442ae3",
+      "content_sha256": "53cc0eb12d9b0690d42fa2ed96c0ba57d3783edf222878950ca7efdf8189c9fc",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_15011_rational_schlafli_stiffness.md",
       "role": "document_reference"
@@ -107,7 +106,7 @@
     "N28",
     "N30"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/CayleyMengerSchlafli.lean (Wave 1 Test 1b, claim_version v1, radian units; imports WitnessedDifference.FiniteHermitianization; dependencies within propext and Quot.sound): constructs the zero-sum barycentric-gradient Gram matrix B = (b_{ij}) and its rational tangent jet dB from G^(-1) (baryGram_symm, baryGram_row_sum_zero, dGinv_product_rule); derives the radical-free rational Schlafli cancellation identity sum_{0 <= i < j <= d} T_{ij} = 0 identically in pure Q for all invertible d-simplices and explicit 6-hinge d = 3 and 10-hinge d = 4 specializations (schlafli_upper_sum_zero, schlafli_rational_d3, schlafli_rational_d4); certifies the 2x2 Jacobi complementary minor identity ((d - 2)!)^2 H_{ij}^2 = det(G) P_{ij} with unimodular base-vertex reindexing and algebraic reduction under the abstract Q-valued cancellation interface SchlafliAngleBridge to sum hingeContent_{ij} dTheta_{ij} = 0 (jacobi_complementary_minor_2x2, hinge_content_sq_d3_12, hinge_content_sq_d4_12, schlafli_geometric_sum_zero); and computes the exact fixed-boundary origin-stellar squared-link Regge Hessian K = (1/4) 1 1^T (with non-vacuous QuadExt 3 radical cancellation in stellar_radical_cancellation and stellar_radical_cancellation_qrad3), showing all 3 interior-vertex translation modes span ker K and quotient rank is 1 (stellarHessian_all_quarter, stellar_kernel_iff_sum_zero, stellar_translation_modes_span_kernel, stellar_quotient_rank_one). OWE-10701 part (a) stays explicitly open: SchlafliAngleBridge lives over Q without enforcing rtP_{ij}^2 = P_{ij}, positive root branches, or ((d-2)!)^2 volFactor^2 = det(G) (admitting non-geometric scales on s = 3/2 regular tetrahedra while excluding stellar B_{ii} = 1/2 roots), so both multi-radical geometric host/normalization realization with a nontrivial inhabitant and analytic differentiable arccos remain owed. Exact BigRational Rust replay verifies asymmetric d = 3 and d = 4 Schlafli cancellation, Jacobi identities, stellar Hessian rank/kernel, normal-sign mutation, and verify_schlafli_bridge_geometric_laws rejection of the s = 3/2 fake-normalization fixture.",
   "statement_sha256": "d082e29c5b1b145d3bacf247cc212e50f24ef6e93dfb9f87fed3bcecaa5c1fcf",
@@ -119,7 +118,7 @@
       "label": "Differential geometry",
       "review_slug": "rational-schlafli-cancellation-and-fixed-boundary-stellar-hessian",
       "role": "primary",
-      "statement_sha256": "e712ed7107822e36627b9bc008eb3b18657ef0d56e1d7e6653f33dd1069a456b",
+      "statement_sha256": "d082e29c5b1b145d3bacf247cc212e50f24ef6e93dfb9f87fed3bcecaa5c1fcf",
       "system": "MSC2020"
     },
     {
@@ -128,7 +127,7 @@
       "label": "Convex and discrete geometry",
       "review_slug": "rational-schlafli-cancellation-and-fixed-boundary-stellar-hessian",
       "role": "secondary",
-      "statement_sha256": "e712ed7107822e36627b9bc008eb3b18657ef0d56e1d7e6653f33dd1069a456b",
+      "statement_sha256": "d082e29c5b1b145d3bacf247cc212e50f24ef6e93dfb9f87fed3bcecaa5c1fcf",
       "system": "MSC2020"
     },
     {
@@ -137,7 +136,7 @@
       "label": "Calculus of variations and optimal control; optimization",
       "review_slug": "rational-schlafli-cancellation-and-fixed-boundary-stellar-hessian",
       "role": "secondary",
-      "statement_sha256": "e712ed7107822e36627b9bc008eb3b18657ef0d56e1d7e6653f33dd1069a456b",
+      "statement_sha256": "d082e29c5b1b145d3bacf247cc212e50f24ef6e93dfb9f87fed3bcecaa5c1fcf",
       "system": "MSC2020"
     },
     {
@@ -146,13 +145,13 @@
       "label": "Ordered fields",
       "review_slug": "rational-schlafli-cancellation-and-fixed-boundary-stellar-hessian",
       "role": "secondary",
-      "statement_sha256": "e712ed7107822e36627b9bc008eb3b18657ef0d56e1d7e6653f33dd1069a456b",
+      "statement_sha256": "d082e29c5b1b145d3bacf247cc212e50f24ef6e93dfb9f87fed3bcecaa5c1fcf",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The rational tangent identity and Jacobi minor comparison use the declared Gram data. Geometric conversion needs the angle-bridge terms. The specified Hessian has quotient rank one.",
-    "reviewed_statement_sha256": "e712ed7107822e36627b9bc008eb3b18657ef0d56e1d7e6653f33dd1069a456b",
+    "reviewed_statement_sha256": "d082e29c5b1b145d3bacf247cc212e50f24ef6e93dfb9f87fed3bcecaa5c1fcf",
     "slug": "rational-schlafli-cancellation-and-fixed-boundary-stellar-hessian",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

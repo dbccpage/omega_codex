@@ -16,13 +16,13 @@
       ]
     },
     {
-      "content_sha256": "ec9ea609ea94a97ea2d1316b6418cd189f74e95dfe10d0c0e110e51f613a4861",
+      "content_sha256": "8eb1f1d913edfd31c4e1ea9ac2539d679584fc04900e50ebab9682ef60887d00",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "263ca9ce17591219bfc385b6c365bd0387cc8b51fc631e4cbe1915757d37aa7e",
+      "content_sha256": "2a6e2d1a1b21541c16236cddd396ea0e63997dedf4cce89f0f6261721bc02a81",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
       "role": "document_reference"
@@ -47,7 +47,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On two states let both the transition and the relabeling swap the states. Every conserved charge takes the same value on them, including the constant-zero charge. The verdict that the first token is true distinguishes [true] from its relabeling [false]. This refutes invariance for arbitrary verdicts that can inspect internal token records.",
   "statement_sha256": "bfea7d4eb9b3ba8ec5b6c0d30d63fb170eae644c39bdb2a0568b038ae2ad5b29",

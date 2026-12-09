@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "01d09d0f71d71182b1a9e93dc5d86978a5b26db9674f482369d7b28a49e455c0",
+      "content_sha256": "cb0734b04d974408af53560e276a56769b70037fcf0e84357734103bf5b06862",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/lggr_forest_handoff/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e22c82246931db5c88f55122d2fcd03e6c3a9036d8602374c375816c0a58679f",
+      "content_sha256": "f2dd029562e35e1b4dcc56222b25370c2e78b7c94b485beea196b62c06bb3d9d",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/repair.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (high value): Graph-only forest exactness: for an edge list that is Acyclic (removing any edge occurrence leaves no return walk between its endpoints; no peeling order assumed), every integer and every rational edge weighting is exact (acyclic_integer_exact, acyclic_rational_exact); loops, parallel edges and... Read in dag/derivations/06_wdp/lggr_forest_handoff/README.md (sha256 01d09d0f71d7), Unfinished forest extension. A check exists (lean4/Handoffs/LggrForest/ForestAcyclicity.lean:acyclic_rational_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed. Reconstruction: DER-16204 checks the following result. If each edge occurrence can be cut off from its other endpoint while preserving the sides of all remaining edges, every weighting is a potential difference over the integers and the rationals. The cited no-return-walk handoff also establishes both specializations directly.",
   "statement_sha256": "8bb8ae1faf27a7263fb6faea5aa77d79e43974f29f5ab089f2d6d7539f642dee",

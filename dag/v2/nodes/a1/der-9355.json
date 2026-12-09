@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3SeedTwentythird.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3SeedTwentythird.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3SeedTwentythird",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_twentythird.json",
@@ -37,7 +37,7 @@
       ]
     },
     {
-      "bound_sha256": "a8d8f3a6d7470c152737e135bfb35bf4d0643a5e98c618dff04acd6b44ed46a6",
+      "bound_sha256": "c952b68ee6ce7e7ab3257ec988d0a5738eba916549829853a9e4153a7adf2da8",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/tests/h3_seed_twentythird.rs",
       "kind": "rust_check",
@@ -45,7 +45,7 @@
       "target": "test:h3_seed_twentythird"
     },
     {
-      "content_sha256": "483a386dd552b65de3353d952cb77104c6d8ba1b7c24b49d5fd3ebfd43c52c20",
+      "content_sha256": "f4aafb35c324a9ef5e80bb641a74e74e4d4513692d6766ee609cf2a5752b7311",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9324_twentythird.md",
       "role": "document_reference"
@@ -73,7 +73,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Task: compare the ordered-window shift sum on the forward triangle with the cycle holonomy, and record the map-back costs of the two-term images. Comparison class: the triangle claims (1, -1, 0), the images arb-twice, bra, raised, and once, and the gauge g(0) = 0, g(1) = 1 on the raised pair. Cost measure: n + the least ordered shift sum. Equality with Phi_1 is not stated. Lean module WitnessedDifference.H3SeedTwentythird at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentythird seed (DER-9324; row partial). It does not change any seed row.",
   "statement_sha256": "2a4191f4557054b887d86d5a56e3c521a975825a9ea8a42ed9045d7014d8df3b",

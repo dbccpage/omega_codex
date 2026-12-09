@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/ExactMeasurementTables.lean",
+      "file": "fm/lean/Derivations/Reasoning/ExactMeasurementTables.lean",
       "kind": "lean_decl",
       "module": "Reasoning.ExactMeasurementTables",
       "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/ExactMeasurementTables.json",
@@ -19,7 +19,7 @@
       ]
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The computational projectors form a complete measurement on (3/5, 4i/5). The exact outcome weights are 9/25 and 16/25.",
   "statement_sha256": "b2baf74d266c6223d54a2d3c284acaa4129ff74161d6f4b098948a1e78ee5254",

@@ -24,31 +24,31 @@
       "target": "bin:check_finite_product_fixtures"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "080e0bf0784f7d8ba7719adb804ddc4ad9ebd575924a29638ad45848a7668836",
+      "content_sha256": "3ef80b60a445ec7b0e69ca40d01773fdedb7dbc17125f91fda3d6020130b7541",
       "kind": "local_disk",
       "path": "dag/derivations/integration/omega_products_2026-11-13/s4/review/REVIEW.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b69e9e6ebefd0e39d1536b708c5a9358b7e1ea1762b8e1cc5604be6e4ca39856",
+      "content_sha256": "42c42beb190a48cfde6149353464c7d2415b4d5b52b744e45f8a2f652e6d3cd3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/finite_product_fixtures.sha256",
       "role": "document_reference"
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b119502f44612ab4f3cff159530f109de969c16e72cb61934842d9e6d0ce065b",
+      "content_sha256": "f4cb7a83b62d56f6dc3a92154fb0f36d49ae7879e24890b626bd987856f14b4f",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/sources/ed8d09d6e5/atpu_c5/tests/lean.rs",
       "role": "document_reference"
@@ -73,7 +73,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Replaying all 512 pairs reproduces the saved seven authored statements and the generated netlist equality. Five authored theorems use no axioms, flat_iff_assembles uses propext, and flat_iff_some_labels uses propext and Quot.sound. The generated equality uses no axioms.",
   "statement_sha256": "a220865bbb1237842601ceee4ad835db3159f2ce7d14e5463d035544e6642e49",

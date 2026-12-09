@@ -50,7 +50,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "4891dc4c12d0fa983d3a5fbfdc9885361a77ab325ad0f22dc462bef3a91796d6",
+      "bound_sha256": "82466b2ba1e9a8b4d398ca178f68ba3b423bef51742533a5ce655419c838548f",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_z2_associator_mutations.rs",
       "kind": "rust_check",
@@ -58,13 +58,13 @@
       "target": "test:test_z2_associator_mutations"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6e5908373af87fa545b980bfce80ae3213b6cfb7a92347fd185c1ebd3dacbb02",
+      "content_sha256": "55b4c323ad99fb9cb5f788f21b87b8cef601ae9fe4b5f984e902b1ebd5181c45",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
       "role": "document_reference"
@@ -144,7 +144,7 @@
   "research_map_refs": [
     "N27"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/Z2Associator.lean (core-only reconstruction of PFP@8050c66:pfp/infrastructure/tower_evidence/level_engine/v1/payload/associator_tables/lean/AssociatorTables.lean pos_coherent, pos_class_exact and the fixtures own_neg, near_class, mut, with the research adapter tower_research/level_engine/payload/associator_tables/spec.py and RESTATEMENT.md; layer structural obstruction): for the skeletal table with objects Z/2 and self-maps Z/2 under trivial action, Z/2 carried as Bool with xor, the three-table a(x,y,z) = xyz satisfies the five-term coherence a(w+x,y,z) + a(w,x,y+z) = a(x,y,z) + a(w,x+y,z) + a(w,x,y) at all 16 quadruples (xyz_coherent) and differs from the coboundary b(y,z) + b(x+y,z) + b(x,y+z) + b(x,y) of each of the 16 two-tables (xyz_not_coboundary_exhaustive, by decide), hence of every two-table b (xyz_not_coboundary, via t2_eta; headline xyz_coherent_nontrivial). Structure carried beyond the source: every coboundary is coherent (cob_coherent); coherence and the readout inv a = a(1,1,1) + a(1,0,1) are additive (coherent_add, inv_add); inv vanishes on every coboundary (cob_inv), so any table with inv a = 1 is no coboundary without search (not_coboundary_of_inv); a coherent table with inv a = 0 is a coboundary, decided over all 256 three-tables (coherent_inv_zero_coboundary); hence every coherent table is a coboundary or differs from xyz by one (coherent_class_dichotomy), and xyz + cob b stays coherent and non-trivial for every b (xyz_shift_not_coboundary). Negative fixtures: the legacy own_neg (one only at (1,1,0)) and mut tables are not coherent (own_neg_not_coherent, mut_not_coherent); own_neg has inv 0 and is no coboundary, and neither it nor own_neg + xyz is a coboundary, so coherence is needed in the converse and the dichotomy (own_neg_not_coboundary, own_neg_dichotomy_fails); the zero table has inv 0 and is a coboundary (zero_is_coboundary); coherent_add_needs_hyps (zero table coherent, ownNeg + 0 and 0 + ownNeg incoherent) and xor_five_needs_hyps (one instance for each of the two hypotheses) show the remaining hypotheses are needed. Differences from the source: Bool carrier instead of Nat row lists with find? lookup; only n = m = 2 is carried, not general cyclic n, m; the class is a Prop over all functions b rather than a recomputed mark; the relational clauses table_total, one_value, value_typed, well_formed and the near misses near_gap, near_two, near_stray are not carried (a function carrier is total and single-valued); the ExactRat import is dropped. Admissions: Lean core host, chosen carrier, trivial action, supplied tables, DecidableEq Bool, exhaustive decide over 16 two-tables and 256 three-tables. No minimum is claimed. OPEN/OWED: general cyclic groups Z/n with values Z/m, non-trivial actions, a link to a monoidal-category or group-cohomology library.",
   "statement_sha256": "2eabf6ba957a346537b7524c4262e4a0d258353f4cc2fc584a2d10fdbf1f35c3",
@@ -156,7 +156,7 @@
       "label": "Monoidal categories, symmetric monoidal categories",
       "review_slug": "nontrivial-coherent-z2-associator-modulo-two-table-coboundaries",
       "role": "primary",
-      "statement_sha256": "7e61944fe005636deba991da8d7eb726bbe2aec0080e0f93945e3009f0393edb",
+      "statement_sha256": "2eabf6ba957a346537b7524c4262e4a0d258353f4cc2fc584a2d10fdbf1f35c3",
       "system": "MSC2020"
     },
     {
@@ -165,7 +165,7 @@
       "label": "Group theory and generalizations",
       "review_slug": "nontrivial-coherent-z2-associator-modulo-two-table-coboundaries",
       "role": "secondary",
-      "statement_sha256": "7e61944fe005636deba991da8d7eb726bbe2aec0080e0f93945e3009f0393edb",
+      "statement_sha256": "2eabf6ba957a346537b7524c4262e4a0d258353f4cc2fc584a2d10fdbf1f35c3",
       "system": "MSC2020"
     },
     {
@@ -174,13 +174,13 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "nontrivial-coherent-z2-associator-modulo-two-table-coboundaries",
       "role": "secondary",
-      "statement_sha256": "7e61944fe005636deba991da8d7eb726bbe2aec0080e0f93945e3009f0393edb",
+      "statement_sha256": "2eabf6ba957a346537b7524c4262e4a0d258353f4cc2fc584a2d10fdbf1f35c3",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The table xyz meets the five-term equation and has nonzero invariant modulo the supplied coboundaries. The finite comparison classifies the coherent tables.",
-    "reviewed_statement_sha256": "7e61944fe005636deba991da8d7eb726bbe2aec0080e0f93945e3009f0393edb",
+    "reviewed_statement_sha256": "2eabf6ba957a346537b7524c4262e4a0d258353f4cc2fc584a2d10fdbf1f35c3",
     "slug": "nontrivial-coherent-z2-associator-modulo-two-table-coboundaries",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

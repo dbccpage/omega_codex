@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): The loop family h_k = (add, remove)^k returns every state to itself (replay_loops), has price k (price_loops) and length 2k, and k -> h_k is injective. Endpoints do not recover price (endpoint_does_not_recover_price). Any report into Fin labels fails to be an exact price (no_finite_exact_price), and its error is unbounded (finite_price_error_unbounded). NHC3: on a groupoid, a nonnegative additive cost is identically zero (reversible_nonnegative_cost_zero). Listed in the legacy claim map tfqm_pfprust_2026-11-11/mub_numbertheory-1.map.json as mub_numbertheory-1/nhc1-price-loops; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "86c505242341ec547ac272013b3cf28e19d8005e6bdfa2d49bcc54a73af90127",

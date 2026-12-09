@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/GradeOne/ConstructiveBounds.lean",
+      "file": "fm/lean/Derivations/Reasoning/GradeOne/ConstructiveBounds.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.ConstructiveBounds",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/ConstructiveBounds.replay-2026-11-24.json",
@@ -16,15 +16,15 @@
       ]
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6fe043d3096d4b03b5bcb575feb37dd7cd4d4898f7799d7205bdef1fb7aafcb7",
+      "content_sha256": "1d1e3a9f25e0a8cbde159d70d7f74bcc71bd6d91573131308bc24d48142e598e",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/Level17HodgeDecomposition.lean",
+      "path": "fm/lean/AnomalonCosmos/Level17HodgeDecomposition.lean",
       "role": "document_reference"
     }
   ],

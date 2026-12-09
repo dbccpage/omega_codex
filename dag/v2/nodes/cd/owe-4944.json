@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "28a3753f6dc61a1561e9f0b6ae46d1a19ef4079df56e986c82cedd546ccf811d",
+      "content_sha256": "dcb359fae83a791d10bdc40125c09a80e93dbded0a3dc4fd8d15d628584acc68",
       "kind": "local_disk",
       "path": "dag/derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md",
       "role": "document_reference"
@@ -56,7 +56,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-11508",
       "edge_note_sha256": "f9e2443504570d63c1cf02dae60fd354ec07808d88304e8da4604a8ea8c5d111",
-      "statement_sha256": "e8e60080812ed9f830bfde3054472b0c903adac4b22c434d7fa421e9886f3abc"
+      "statement_sha256": "47d2bf3f4c157539591ae33f155109a5dc5a90889b3580ed458e9c4a4dd60116"
     },
     "rationale": "The archived signed fixture exhibits the stated negative contribution. The related general result compares signed and absolute finite transfer traces.",
     "reviewed_statement_sha256": "b96ef4ff3127164f80eb4defd9a04813f794254e963d7b2eaf8c9ff3b93a4a3e",

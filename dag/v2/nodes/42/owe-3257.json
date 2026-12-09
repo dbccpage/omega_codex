@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "01d09d0f71d71182b1a9e93dc5d86978a5b26db9674f482369d7b28a49e455c0",
+      "content_sha256": "cb0734b04d974408af53560e276a56769b70037fcf0e84357734103bf5b06862",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/lggr_forest_handoff/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "content_sha256": "b2561ae0f7d7167342d4c2b57960b493c5ac76e34596afc50badc828ab3afa51",
       "kind": "local_disk",
       "path": "dag/derivations/integration/shortlist_44/README.md",
       "role": "document_reference"

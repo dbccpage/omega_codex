@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "b5511fceeb179ba1c3161a7c20babff031d42fb459592baed57f9ed9dfc2afa6",
+      "content_sha256": "e74a91516fa25355e8655cf1844ca36e838726a3a101132dccf5ea9084a08ff8",
       "kind": "local_disk",
       "path": "dag/derivations/integration/omega_products_2026-11-13/s3/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "content_sha256": "b2561ae0f7d7167342d4c2b57960b493c5ac76e34596afc50badc828ab3afa51",
       "kind": "local_disk",
       "path": "dag/derivations/integration/shortlist_44/README.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Type theory",
       "review_slug": "typed-execution-produces-value-witnesses",
       "role": "primary",
-      "statement_sha256": "a8200ed5b38706f64b2323408ef28fb1aa4c2997a3545cab321d71ddda91543e",
+      "statement_sha256": "72bd2a1564422b0efc7e6864d6f2ac2d0a154d46997e89e6e847ecff801d2ec3",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Mechanization of proofs and logical operations",
       "review_slug": "typed-execution-produces-value-witnesses",
       "role": "secondary",
-      "statement_sha256": "a8200ed5b38706f64b2323408ef28fb1aa4c2997a3545cab321d71ddda91543e",
+      "statement_sha256": "72bd2a1564422b0efc7e6864d6f2ac2d0a154d46997e89e6e847ecff801d2ec3",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "0a09c60f33b4c1a9716de4197188d44a51453c60cfd55ec52b532103dde43bed"
     },
     "rationale": "The original obligation and its recorded result both concern typed execution produces value witnesses.",
-    "reviewed_statement_sha256": "a8200ed5b38706f64b2323408ef28fb1aa4c2997a3545cab321d71ddda91543e",
+    "reviewed_statement_sha256": "72bd2a1564422b0efc7e6864d6f2ac2d0a154d46997e89e6e847ecff801d2ec3",
     "slug": "typed-execution-produces-value-witnesses",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/NoSignallingCore.lean",
+      "file": "fm/lean/Sciences/Physics/Quantum/NoSignallingCore.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.NoSignallingCore",
       "receipt_path": "dag/derivations/09_information/no_signalling_core/evidence/lean.json",
@@ -37,7 +37,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "198e4fc2c2131486d8dba9bc6f58e8454e46d0fffa9817c686f8befed6d097e5",
+      "bound_sha256": "43208efcfb90845481b40e7c0a6d69acabe0cda33af049150723a6066855ea0c",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_relativity_m6_m7.rs",
       "kind": "rust_check",
@@ -51,7 +51,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "3929f426afa043eb5c64f39ae680939acd2f4702efb3431fc6a627ee04e3e3b1",
+      "content_sha256": "3d17d81bed23b02cf57e20877cffa5bff0355576e0440fdd2ca1ff2248bb560b",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_12610_special_relativity_slices.md",
       "role": "document_reference"
@@ -77,7 +77,7 @@
     "N22",
     "N25"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/NoSignallingCore.lean, formalizes unnormalized integer bipartite correlation boxes with uniform setting total D > 0, checks that local product strategies satisfy Alice and Bob marginal no-signalling and obey CHSH <= 2 D across all 16 deterministic tables, checks that the Popescu-Rohrlich box satisfies no-signalling while attaining CHSH = 4 D, and exhibits an explicit signalling box violating Alice marginal independence.",
   "statement_sha256": "8cb91d419dcc3e8ba1a22f122f10633091c14cf24bc50d61e0dc0f263dbd6c7c",
@@ -89,7 +89,7 @@
       "label": "Contextuality in quantum theory",
       "review_slug": "local-chsh-bound-and-nonsignalling-pr-box-control",
       "role": "primary",
-      "statement_sha256": "897f3bede6d69580e5a0b3d659e3298c4e89d52688d0d07ec875a5d78db12785",
+      "statement_sha256": "8cb91d419dcc3e8ba1a22f122f10633091c14cf24bc50d61e0dc0f263dbd6c7c",
       "system": "MSC2020"
     },
     {
@@ -98,7 +98,7 @@
       "label": "Quantum theory",
       "review_slug": "local-chsh-bound-and-nonsignalling-pr-box-control",
       "role": "secondary",
-      "statement_sha256": "897f3bede6d69580e5a0b3d659e3298c4e89d52688d0d07ec875a5d78db12785",
+      "statement_sha256": "8cb91d419dcc3e8ba1a22f122f10633091c14cf24bc50d61e0dc0f263dbd6c7c",
       "system": "MSC2020"
     },
     {
@@ -107,13 +107,13 @@
       "label": "Probability theory and stochastic processes",
       "review_slug": "local-chsh-bound-and-nonsignalling-pr-box-control",
       "role": "secondary",
-      "statement_sha256": "897f3bede6d69580e5a0b3d659e3298c4e89d52688d0d07ec875a5d78db12785",
+      "statement_sha256": "8cb91d419dcc3e8ba1a22f122f10633091c14cf24bc50d61e0dc0f263dbd6c7c",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The deterministic product tables have independent marginals and CHSH at most twice the common total. The supplied PR table has four times that total and the signalling example fails a marginal.",
-    "reviewed_statement_sha256": "897f3bede6d69580e5a0b3d659e3298c4e89d52688d0d07ec875a5d78db12785",
+    "reviewed_statement_sha256": "8cb91d419dcc3e8ba1a22f122f10633091c14cf24bc50d61e0dc0f263dbd6c7c",
     "slug": "local-chsh-bound-and-nonsignalling-pr-box-control",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

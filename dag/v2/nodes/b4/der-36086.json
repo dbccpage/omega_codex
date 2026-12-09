@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "With a=(1+i)/2 and U=a[[1,1],[1,−1]], U†U=I and UZU sends |0⟩ to i|1⟩ with norm squared one. Conjugation by U preserves I/2.",
   "statement_sha256": "425b8d04c423d84226d394f19ca5ef4749c2e27f6eb9d9353460093268d9126a",

@@ -1,19 +1,19 @@
 {
   "artifacts": [
     {
-      "content_sha256": "85f8fcc9965a87a96671bcc0a24744bd790c55b9c0a93284ec22948d03de8485",
+      "content_sha256": "aaf220ca7f57720d33d264b176293b0ca0e7976aeff3449167ef9f6bf8f6cc83",
       "kind": "local_disk",
       "path": "dag/derivations/integration/omega_products_2026-11-13/s2/REPORT.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"

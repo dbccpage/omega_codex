@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "cc87e7d84fa43dd57685e45773c1af7dbb7454d8870bf5fca8e60db9c7e8d48e",
+      "content_sha256": "f8608bd02f3222513d33002482d16bb2212df6272383d2d47b2474b53cb8fca8",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/ledgers/LGGR_LEDGER.md",
       "role": "document_reference"
@@ -37,7 +37,7 @@
       "label": "Mathematical programming",
       "review_slug": "overlap-primal-dual-residual-on-declared-completion",
       "role": "primary",
-      "statement_sha256": "311a35fd701dd1fb3c48f37ec91e61f7aa32fcc7422e5a8de40b69b1cceeea8f",
+      "statement_sha256": "5546e5f2870d62a32e8f2f35d31ac49be3768b651bb359095ddbeb1d95dbb67e",
       "system": "MSC2020"
     },
     {
@@ -46,7 +46,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "overlap-primal-dual-residual-on-declared-completion",
       "role": "secondary",
-      "statement_sha256": "311a35fd701dd1fb3c48f37ec91e61f7aa32fcc7422e5a8de40b69b1cceeea8f",
+      "statement_sha256": "5546e5f2870d62a32e8f2f35d31ac49be3768b651bb359095ddbeb1d95dbb67e",
       "system": "MSC2020"
     },
     {
@@ -55,13 +55,13 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "overlap-primal-dual-residual-on-declared-completion",
       "role": "secondary",
-      "statement_sha256": "311a35fd701dd1fb3c48f37ec91e61f7aa32fcc7422e5a8de40b69b1cceeea8f",
+      "statement_sha256": "5546e5f2870d62a32e8f2f35d31ac49be3768b651bb359095ddbeb1d95dbb67e",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The ledger points to overlapPrimal, Mu and alphasSum in the original host. The current completion-relative registration identifies this residual theorem as a separate target.",
-    "reviewed_statement_sha256": "311a35fd701dd1fb3c48f37ec91e61f7aa32fcc7422e5a8de40b69b1cceeea8f",
+    "reviewed_statement_sha256": "5546e5f2870d62a32e8f2f35d31ac49be3768b651bb359095ddbeb1d95dbb67e",
     "slug": "overlap-primal-dual-residual-on-declared-completion",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

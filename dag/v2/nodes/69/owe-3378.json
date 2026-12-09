@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16460. Recovered claim (medium value): For the entangled table [[1/2,1/2],[1/2,-1/2]], joint weights are exact (Z: 1/4 each; X: 1/2,0,0,1/2) and Alice's marginal [1/2,1/2] is the same for Bob's Z and X choices. Read in fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/FarBlind.lean (sha256 92ecff49713d), pos_far_choice_blind, pos_table_exact. A check exists (level_engine/FarBlind.lean:pos_far_choice_blind) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a325c73538ed49da79ad8aab97cb219413b89e8e76486599b69a2ee6ea5dc634",
@@ -44,7 +44,7 @@
       "label": "Quantum entanglement",
       "review_slug": "two-setting-entangled-marginals",
       "role": "primary",
-      "statement_sha256": "396af8271027f7caf7c4e0d914b6cc24a2bd28e1f7c563d35cf4764a448d4a42",
+      "statement_sha256": "a325c73538ed49da79ad8aab97cb219413b89e8e76486599b69a2ee6ea5dc634",
       "system": "PhySH"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Quantum measurement theory, state operations, state preparations",
       "review_slug": "two-setting-entangled-marginals",
       "role": "secondary",
-      "statement_sha256": "396af8271027f7caf7c4e0d914b6cc24a2bd28e1f7c563d35cf4764a448d4a42",
+      "statement_sha256": "a325c73538ed49da79ad8aab97cb219413b89e8e76486599b69a2ee6ea5dc634",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "f1eed324bf09f88c3173aa19ebebf48fbce23cb4244c825b518bd99a19837c7f"
     },
     "rationale": "The original obligation and its recorded result both concern two setting entangled marginals.",
-    "reviewed_statement_sha256": "396af8271027f7caf7c4e0d914b6cc24a2bd28e1f7c563d35cf4764a448d4a42",
+    "reviewed_statement_sha256": "a325c73538ed49da79ad8aab97cb219413b89e8e76486599b69a2ee6ea5dc634",
     "slug": "two-setting-entangled-marginals",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

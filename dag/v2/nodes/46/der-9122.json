@@ -5,7 +5,7 @@
         "propext",
         "Quot.sound"
       ],
-      "file": "fm/lean/WitnessedDifference/LggrIGlobalFailure.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/LggrIGlobalFailure.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrIGlobalFailure",
       "receipt_path": "dag/derivations/09_information/der_9122/evidence/lean.json",
@@ -29,19 +29,18 @@
       ]
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
-      "bound_sha256": "51dedad4b4d20ce6eef663bc4a4c8913acaadcb955fa6f636f7e4eab833b8d3b",
+      "bound_sha256": "4cf445c306748222d1fb6e2237af1fd9aba414438a0144b30da4500c2f7fa230",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lggr_global_failure.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_global_failure.json",
       "role": "rust_check",
       "target": "test:test_lggr_global_failure"
     },
@@ -60,19 +59,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "376cda2a646f4922410734b7b754b830dbeb4f45263e71e161b5be5d58a9bc74",
+      "content_sha256": "d1bc75b35e7e6d500faa18a5a72317d975eba874947bccb5900dd7c38fd9cc62",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9122_lggr_i_e18_global_failure.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "8d461e2a412b7fcf6a72d6e592c213c770ebd07ce35bee0e8b75c09b8c8b2936",
+      "content_sha256": "96a7b190d1918a411cfb64926bdf3ba1334dbd8805020449a57524b73ccaf0ed",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9122/evidence/source_custody.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "1ee3113558271948ebaead2f70a4a2b637f1f751d02f5085a35dcafeab4d93f6",
+      "content_sha256": "c471edd7ca029b19f239cb3cbf996782a56727c37b13abf217eb0406fdb0733d",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9122/evidence/legacy_checker_reference.json",
       "role": "document_reference"
@@ -110,7 +109,7 @@
     "N32",
     "N33"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "E18: every list of supplied Boolean verdict triples has global-failure count equal to NGD count plus LRGR count. The three supporting source proof texts and published root are retained unchanged; the exact predicates and counters are identified with current Omega, and failures_eq_ngd_add_lrgr is reused through the existing E1/E2 count adapters. Pointwise classes are disjoint and cover exactly global failures. The strict inequality NGD < failures is equivalent to an LRGR occurrence; the legacy helper deliberately requires both NGD and LRGR occurrences. Fourteen active declarations: eight axiom-free and six using propext plus Quot.sound. Rust and actual Lean check all 37,449 Boolean lists of lengths 0..5 using the retained E6/E2 occurrence tables. Rust separately preserves the exact historical four-trace fixture and empty-input/both-witness refusals, checks duplicate occurrences and rejects inconsistent or overflowing supplied counts. The count theorem includes empty lists; the legacy report API does not. No evaluator adequacy, external truth classifier, physical result or complete publication migration is inferred. LGGR deletion remains disabled.",
   "statement_sha256": "6bdea64569cc2171bffaf82ef338143ac99419654f97511a8d1c0ca0d927bcc0",

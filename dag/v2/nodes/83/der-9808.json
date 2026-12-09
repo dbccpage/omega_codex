@@ -43,22 +43,21 @@
       "target": "test:test_booked_phase"
     },
     {
-      "bound_sha256": "5bc667068126e4466b6d1f4b4354da2cdf089217d5c94cdd9720f6b4118a0b04",
+      "bound_sha256": "63d1ca7f137fa510c418c95bec74d9b70f3df065527efb472fc76975ba9fedd7",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_booked_phase_mutations.json",
       "role": "rust_check",
       "target": "test:test_booked_phase_mutations"
     },
     {
-      "content_sha256": "e0f1849a685b0f460f5e8dadeb9e24c0c1ee37ded1b226a4c73a98ffa7d1cea3",
+      "content_sha256": "843637666fc1cd078a0bd3f755a29fa08b11b21d41841be5df21457631544e9e",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/booked_phase_registered/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ea41fa70c284094efe0488ee451664206b6b36ed23962d19272de3a1ab07f43a",
+      "content_sha256": "cb1f0ed2c9e49c07c964d003ff796effeca85737277efb99c6de347febb788e5",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/booked_phase/llm.txt",
       "role": "document_reference"
@@ -88,7 +87,7 @@
   "research_map_refs": [
     "N23"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/BookedPhase/LowerBound.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/LowerBound.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.Round6 (DER-9807).) If a Z4 phase agrees with a booked cubic presentation, its third finite difference along directions fixed by the booking is divisible by 4 (lower_bound), and agreement with one AQ phase on the eight coset points suffices (local_aq_bound). These are slice-rank style criteria and are known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
   "statement_sha256": "7043ca1b15184a78c08a94472606a58ccaa8f37a1cc87da5419feb4bca9274b6",
@@ -100,7 +99,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "third-difference-obstruction-on-fibres-of-conditioned-forms",
       "role": "primary",
-      "statement_sha256": "47fa52ab989cd01dd23509b2235969516562f39fe91257ee8d70f14a00854f36",
+      "statement_sha256": "7043ca1b15184a78c08a94472606a58ccaa8f37a1cc87da5419feb4bca9274b6",
       "system": "MSC2020"
     },
     {
@@ -109,7 +108,7 @@
       "label": "Quantum gates",
       "review_slug": "third-difference-obstruction-on-fibres-of-conditioned-forms",
       "role": "secondary",
-      "statement_sha256": "47fa52ab989cd01dd23509b2235969516562f39fe91257ee8d70f14a00854f36",
+      "statement_sha256": "7043ca1b15184a78c08a94472606a58ccaa8f37a1cc87da5419feb4bca9274b6",
       "system": "MSC2020"
     },
     {
@@ -118,13 +117,13 @@
       "label": "Elementary number theory",
       "review_slug": "third-difference-obstruction-on-fibres-of-conditioned-forms",
       "role": "secondary",
-      "statement_sha256": "47fa52ab989cd01dd23509b2235969516562f39fe91257ee8d70f14a00854f36",
+      "statement_sha256": "7043ca1b15184a78c08a94472606a58ccaa8f37a1cc87da5419feb4bca9274b6",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Directions fixed by the forms give a third difference divisible by four when the presentations agree. A local affine-quadratic agreement supplies the stated coset control.",
-    "reviewed_statement_sha256": "47fa52ab989cd01dd23509b2235969516562f39fe91257ee8d70f14a00854f36",
+    "reviewed_statement_sha256": "7043ca1b15184a78c08a94472606a58ccaa8f37a1cc87da5419feb4bca9274b6",
     "slug": "third-difference-obstruction-on-fibres-of-conditioned-forms",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

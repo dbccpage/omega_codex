@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Substantive witnesses inside the drop-one bundle: (spectral) the 2x2 Jordan block [[0,1],[0,0]] is nilpotent and non-diagonalisable; (noncommuting) the diagonal Z and 2Z commute; (U1) the sign group has no element whose square is -1; (QM-210 proxy) an indefinite trace-one quasi-state with rho01 = 3/8 has value -1/8 on (1,-1); (QM-211 proxy) diag(1,0,0,0) has no unitary square root. The proxy matrix in the closure note has False on its 5 diagonal entries and True on its 20 off-diagonal entries. Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_rust_dag-0.map.json as qm_rust_dag-0/drop-one-substantive-witnesses; main carries only a special case or weaker form (DER-262 (drop-one family)). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a300d542daf8546142e2b5d1239307bf43f362219fb9b6d0bbf45eb051d9bba6",

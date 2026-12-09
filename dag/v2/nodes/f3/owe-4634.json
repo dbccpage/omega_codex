@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Set theory",
       "review_slug": "contextual-local-quotient-loses-global-gate",
       "role": "primary",
-      "statement_sha256": "dc7be5ea87f9e1da0603e7ba460278f95e673b9b68bc95bd2c901c8f4fa0534a",
+      "statement_sha256": "e906675080db0f318d880ac28ec714ee8e033dbdc2ddf744bd4999f16c752531",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "contextual-local-quotient-loses-global-gate",
       "role": "secondary",
-      "statement_sha256": "dc7be5ea87f9e1da0603e7ba460278f95e673b9b68bc95bd2c901c8f4fa0534a",
+      "statement_sha256": "e906675080db0f318d880ac28ec714ee8e033dbdc2ddf744bd4999f16c752531",
       "system": "MSC2020"
     },
     {
@@ -62,7 +62,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "contextual-local-quotient-loses-global-gate",
       "role": "secondary",
-      "statement_sha256": "dc7be5ea87f9e1da0603e7ba460278f95e673b9b68bc95bd2c901c8f4fa0534a",
+      "statement_sha256": "e906675080db0f318d880ac28ec714ee8e033dbdc2ddf744bd4999f16c752531",
       "system": "MSC2020"
     }
   ],
@@ -74,7 +74,7 @@
       "statement_sha256": "eda61c1cfdb651447d3a880f30763c7544f12bcb28ccbed15417177a31299faa"
     },
     "rationale": "Distinct global verdicts in the same contextual local fiber obstruct a decoder for the declared gate.",
-    "reviewed_statement_sha256": "dc7be5ea87f9e1da0603e7ba460278f95e673b9b68bc95bd2c901c8f4fa0534a",
+    "reviewed_statement_sha256": "e906675080db0f318d880ac28ec714ee8e033dbdc2ddf744bd4999f16c752531",
     "slug": "contextual-local-quotient-loses-global-gate",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

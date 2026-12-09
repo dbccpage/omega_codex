@@ -18,12 +18,12 @@
       ]
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
       "content_sha256": "30f0fa6cd55e8861612b7f3920b76242b3d546d5b2e6042d231f3a3c33b02981",
@@ -32,7 +32,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "content_sha256": "ce9a5f11c064e380bac0a4904a80f80025ccd21904acd7ccda2d3a520e802028",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
       "role": "document_reference"
@@ -58,7 +58,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Across all jointly determining later reports a summary is adequate exactly when merging distinct records forces equality for every cross-fibre pair of queries. The optimal count is one per mixed fibre plus one per distinct pure query value. For a fixed report the minimum feasible palette is exactly its conflict-graph chromatic number. The Rust oracle enumerates all equality partitions on up to four states.",
   "statement_sha256": "ff7e8a57c4d8c33943ada11af4c1f02b800dd6e8c2beaf5a2cc969112940f19e",

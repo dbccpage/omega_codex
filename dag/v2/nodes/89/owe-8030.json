@@ -1,15 +1,15 @@
 {
   "artifacts": [
     {
-      "content_sha256": "6ed714520f71779c3e6b4270b3b78d02c0356ade53382ac5aa09e08025cfec44",
+      "content_sha256": "66a95d7a1675d4bfad0a2fddd5aa1c450ce248a76cb3d24c1842df5a13f0d7d5",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10559_report_fibers.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Archive lengths 3 through 5, the five-tick scan of size 32768, the three-state word search of size 5832, the 512-mask shared graph, rank traces beyond the six-state fixture, overflow at the largest machine word, fibres other than the one shifted fixture, and named error enumerations are not finite Bool or Int identities in CognitiveWarfare.ReportFibers. They stay owed. Archive numerals are DER-10559. Fibre numerals are DER-10560. Stop, memory, and word numerals are DER-10561. Ranking numerals are DER-10562. The unshifted width-31 midpoint stays at DER-219. Report-only acceptance stays at DER-153.",
   "statement_sha256": "6095aad8e7bba87b1b952b5f6d9cf820273bbc4d7da0d086a6b70f25b9725d94",

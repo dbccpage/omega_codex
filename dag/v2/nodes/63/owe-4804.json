@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "eeff58f2f0990c3b921260528be003e4e5396142fe1b46d7f9eb84d819218c37",
+      "content_sha256": "e39d73049c26a0b89b5a871548ff296eb417218f41eadf14c70365028791e17e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Quantum channels, fidelity",
       "review_slug": "choi-negative-witness-for-transposition",
       "role": "primary",
-      "statement_sha256": "e75a545b16a508f14d4cfdc2e24c232a86dac39596e3d097a39d12c077dd72cf",
+      "statement_sha256": "2bad8172d7dc5473a77aea1df40932f7ef151cffa98580a1117d0ce3fac43627",
       "system": "MSC2020"
     },
     {
@@ -53,14 +53,14 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "choi-negative-witness-for-transposition",
       "role": "secondary",
-      "statement_sha256": "e75a545b16a508f14d4cfdc2e24c232a86dac39596e3d097a39d12c077dd72cf",
+      "statement_sha256": "2bad8172d7dc5473a77aea1df40932f7ef151cffa98580a1117d0ce3fac43627",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "matching_source": "DER-24804",
     "rationale": "Inherited subject classification from discharged source DER-24804.",
-    "reviewed_statement_sha256": "e75a545b16a508f14d4cfdc2e24c232a86dac39596e3d097a39d12c077dd72cf",
+    "reviewed_statement_sha256": "2bad8172d7dc5473a77aea1df40932f7ef151cffa98580a1117d0ce3fac43627",
     "slug": "choi-negative-witness-for-transposition",
     "status": "CURRENT",
     "topic_review": "identical-claim-text"

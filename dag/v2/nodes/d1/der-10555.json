@@ -23,23 +23,23 @@
       ]
     },
     {
-      "bound_sha256": "1d5ba08d4d580b67b0b2d0e10bdbf46d6997e6709b28a17412edaa43ff33ffde",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "175ce335c89c23cb5adbaeeebc0859eeb0eb18690728b264375f75d123b22325",
+      "crate": "workspace",
       "file": "code/rust/tests/cw_cochain_boundary.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:cw_cochain_boundary"
+      "target": "file:cw_cochain_boundary"
     },
     {
-      "content_sha256": "1ee838346e347878468f10892a49383adc72fed8f818fe1e6bc23502f68cab7f",
+      "content_sha256": "3f6b464294dd3a82a39c754f330193825b30afb3d8dbb4c6e6df44a9746eb7ea",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10553_cochain_boundary.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Of the 4096 masks on three blocks of 4 bits, 3375 have every block nonzero, and 15 * 15 * 15 = 3375. On the three binary contexts whose rows are (0, 0) and (1, 1), closed by (0, 1) and (1, 0), the least overlap defect is 1 and no choice has defect 0. The pairs (0, 0) with (0, 0), (0, 0) with (0, 1), and (1, 0) with (0, 0) agree on the shared coordinate. Every singleton measurement-outcome on that cover is locally admitted, and none of the 8 full assignments is admitted. The four-context overlap count is 2. The consistent values are 1 at 300, 0 at 42, and 9 at 7, with those three keys distinct. The first child row that matches parent values 30 and 10 is index 1, the other row has 11 rather than 10, and the join assigns 7 measurements. One binary chain on measurements 0, 1, 2, and 3 has overlap defect 0, and 2^12 = 4096. These are finite identities in CognitiveWarfare.CochainBoundary. The contextual-fraction checks stay at DER-201.",
   "statement_sha256": "ef9ae30564ae728f872fea7c626b53620c2319dd653b8af8699b33229ef0070e",

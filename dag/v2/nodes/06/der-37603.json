@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/AgentFour/Remainder.lean",
+      "file": "fm/lean/Derivations/Reasoning/AgentFour/Remainder.lean",
       "kind": "lean_decl",
       "module": "Reasoning.AgentFour.Remainder",
       "receipt_path": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json",
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "At packet start the reserved prefix op< consumes all three characters and dispatches to the application branch for every suffix. The archived parser checks that prefix before its single-angle branch.",
   "statement_sha256": "3295b58896c3ec81bbe21afd3d4d6eb1b47f8abd2cfddbdcc3ca01dbca71584a",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): An encoding injective on the target image preserves and reflects shadow fiber invariance and quotient descent of the target; a collision of encoded distinct targets forces non-injectivity. Legacy source: lean4/ShadowBoundary.lean:target_image_injective_shadow_invariant_iff,target_image_injective_quotient_descent_iff,encoded_invariant_on_target_collision_forces_noninjective. Listed in the legacy claim map legacy_2026-11-10/PFP-43.map.json as PFP-43/target-encoding-transfer; main carries only a special case or weaker form (DER-127). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "2d6bca5004d7bbe5f5ed7797ca4d3b891069dee05590abe8494b27834a1299a6",

@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "fa3c224cde5e887974c8e33f49915e84a8697a6516678763791494abbef0842f",
+      "content_sha256": "e86854d18202330e82b246a35c53bdcc0f486be1840d18748567cafed6ae9c48",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_4/results.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-17043. Recovered claim (low value): Under the same equivariance, act g s = s implies act g (iter f n s) = iter f n s for all n. Legacy source: research/symmetry_floor/lean/SymmetryFloor.lean:floor_iterated. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sf-floor-iterated; main carries only a special case or weaker form (DER-03). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "65bdc1d0b556f0617f8f898d2ffc77211b10d3f092f00b5bd8faab2b7a2aa42d",

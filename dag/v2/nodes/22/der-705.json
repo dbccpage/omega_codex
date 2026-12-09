@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/OneWayReading.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/OneWayReading.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.OneWayReading",
       "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_one_way_reading_verification.json",
@@ -63,13 +63,13 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "a9a1c2ac58cf5413a6a499d3389ad6ca15c36d3d5e329532c9e2cd3b359d12fc",
+      "content_sha256": "4070e35c679b0846efc86d07bb4482d89caea23e80a8981a282fe1f36280094b",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_705_one_way_reading.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "696bf7a3c52640a487516007519535bb2e9d3502a1a74894fa0bc9dc883dab5d",
+      "content_sha256": "c2ec0c7af57953ab3c7f31d31391b465fbfe8030a1145f9dc9b5bed9dd09a81a",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md",
       "role": "document_reference"
@@ -117,7 +117,7 @@
     "N03",
     "N04"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/OneWayReading.lean (section B of lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean, the check file of the referee answer dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md of 2026-11-11, taken over with the same arguments; formal distinctions only, none an operational specification or a performed witnessing). O says the designated edge runs from a to b and not back. O implies W and D (imp_o_w, imp_o_d). O excludes Bs on every setting (o_excludes_bs). Sixteen countermodels separate O from A, Bs, Bc, Bl, C, E and F in both directions (nimp_o_a, nimp_o_bs, nimp_o_bc, nimp_o_bl, nimp_o_c, nimp_o_e, nimp_o_f, nimp_w_o, nimp_a_o, nimp_bs_o, nimp_bc_o, nimp_bl_o, nimp_c_o, nimp_d_o, nimp_e_o, nimp_f_o). Fixture lemmas record the carriers (oLoop_o, oLoop_not_a, d2_no_back, d2Bare_o, d2Merged_o, s2_back). Admissions: S0_lean_core_host, and the nine readings of DER-103. Not claimed: a tenth column of the matrix kind / cell_sound of DER-103; a decision of the four OPEN cells into Bl (OWE-44); the near-duplicate rebuild characterization OWE-3976; any minimum (no comparison class and no cost measure is fixed). This node discharges OWE-3197, OWE-3198, OWE-3199, OWE-3201 through OWE-3216, and OWE-3261.",
   "statement_sha256": "01e7d4df86446519f29ca5814bdaeaadb07c262a19a0f95dbc7096ad8745dd78",
@@ -129,7 +129,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "one-way-edge-versus-nine-difference-readings",
       "role": "primary",
-      "statement_sha256": "9ce80341a5a446fb1428d38a969ce86719bed9b0cabe8d1d36da033069af9a60",
+      "statement_sha256": "01e7d4df86446519f29ca5814bdaeaadb07c262a19a0f95dbc7096ad8745dd78",
       "system": "MSC2020"
     },
     {
@@ -138,13 +138,13 @@
       "label": "General logic",
       "review_slug": "one-way-edge-versus-nine-difference-readings",
       "role": "secondary",
-      "statement_sha256": "9ce80341a5a446fb1428d38a969ce86719bed9b0cabe8d1d36da033069af9a60",
+      "statement_sha256": "01e7d4df86446519f29ca5814bdaeaadb07c262a19a0f95dbc7096ad8745dd78",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The one-way reading implies an assertion and endpoint inequality, excludes symmetry and has the stated sixteen non-implication witnesses. The results compare predicates on the supplied settings.",
-    "reviewed_statement_sha256": "9ce80341a5a446fb1428d38a969ce86719bed9b0cabe8d1d36da033069af9a60",
+    "reviewed_statement_sha256": "01e7d4df86446519f29ca5814bdaeaadb07c262a19a0f95dbc7096ad8745dd78",
     "slug": "one-way-edge-versus-nine-difference-readings",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -1,39 +1,35 @@
 {
   "artifacts": [
     {
-      "content_sha256": "27fc611252a56f6c782a4324a5c0e66a34af18851ff95fc29b2a486b6e10d291",
+      "content_sha256": "545fd15fbea236355076abf8241f1d035b7c2a88eab595798d005490857c8c05",
       "kind": "local_disk",
       "path": "dag/derivations/08_finite_to_continuum/cubical_agda_track.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "922ca1c58b2291091069f44dae1150c4b639ad2880978757271b8f0840bc5858",
+      "content_sha256": "6d26d6c93d0aa1de6685fb9a124f2ac4447cba8a2cf0d32efbd05a1504d9659c",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14300_witnessed_identity_stage3.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "38f73a31dfb6104e5daed067713fbe9da1ee70aa8d98b591a86a47219648c06c",
       "kind": "local_disk",
-      "path": "fm/agda/README.md",
+      "path": "agda/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "72ab1977f5518e4a6281a97c07aee438247ae96adf27ddd0d0e68889d13cc87d",
       "kind": "local_disk",
-      "path": "fm/agda/ObserverIdentity.agda",
+      "path": "agda/ObserverIdentity.agda",
       "role": "document_reference"
     },
     {
-      "content_sha256": "72ab1977f5518e4a6281a97c07aee438247ae96adf27ddd0d0e68889d13cc87d",
       "kind": "local_disk",
-      "path": "fm/agda/ObserverIdentity.agda",
+      "path": "agda/ObserverIdentity.agda",
       "role": "agda_formalization"
     },
     {
-      "content_sha256": "ac923535023583feabbf68df89a007b5da7786994bb3f748af675534776c601f",
       "kind": "local_disk",
-      "path": "fm/agda/XorPresentation.agda",
+      "path": "agda/XorPresentation.agda",
       "role": "agda_formalization"
     }
   ],

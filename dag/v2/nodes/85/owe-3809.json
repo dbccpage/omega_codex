@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): For the [[5,1,3]] code (generators XZZXI and cyclic shifts, logicals XXXXX, ZZZZZ), Pauli operators modulo phase as F2 symplectic vectors: the Choi state's six generators (g tensor I, Xbar tensor X, Zbar tensor Z) commute and generate 64 elements with weight distribution 1, 45, 18 in weights 0, 4, 6; hence every 3|3 cut has trivial supported subgroup (entropy 3 bits by S(A) = |A| - log2 |G_A|) and the 48 nontrivial logical operators have minimum weight 3. Prose: the weight-3 bound follows from the weight-4 bound of the Choi group without enumerating the normalizer. Listed in the legacy claim map tfqm_pfprust_2026-11-11/gauge_field-2.map.json as gauge_field-2/five-qubit-perfect-tensor; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a0308a5bb7416590fdb24e373fa816c17832f07bf16caa6ea142bb7fa229866a",

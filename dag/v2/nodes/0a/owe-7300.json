@@ -9,13 +9,13 @@
       "target": "test:test_snf_retirement_m5"
     },
     {
-      "content_sha256": "a0f8fad7588bef86714236b084280e6fd9b47e7ee24ae329213478f06bcd4832",
+      "content_sha256": "b91024f4faf9367ab31de51cd317949e722f3b626dda3d71e6dc774f4364cfa2",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f13bdb6a42f8d3bcf94dfbc8886522147c3fa325eb721a070ac571f412093b80",
+      "content_sha256": "98483b39c9a39bbc8d5d8939071df1dbf7108924529b471500da8a0e1a2c1f90",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
       "role": "document_reference"
@@ -39,7 +39,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The contract nf.coda.gbqnf declares this proof obligation, whitespace collapsed: id gbqnf.stokes_nilpotence_identity, status upstream_theorem, ref 19L57G1, section lean4/Derivation/BoundaryCancellation.lean. The declaration does not discharge the obligation. DER-91 states the list-cell form of boundary-of-boundary cancellation in fm/lean/GeneralBoundaryCancellation.lean; the contract statement stays open here until it is matched to that theorem.",
   "statement_sha256": "ae8529129fd5c92da3366ad8296f3ec60ffac7e974d33668eda83529a7346a25",
@@ -51,7 +51,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "nilpotence-of-the-signed-boundary-in-gbqnf",
       "role": "primary",
-      "statement_sha256": "f432d9e1bab1060032ac0e9e4d722d1320a028d42b00f120ba756caefe85fe79",
+      "statement_sha256": "ae8529129fd5c92da3366ad8296f3ec60ffac7e974d33668eda83529a7346a25",
       "system": "MSC2020"
     },
     {
@@ -60,13 +60,13 @@
       "label": "Algebraic topology",
       "review_slug": "nilpotence-of-the-signed-boundary-in-gbqnf",
       "role": "secondary",
-      "statement_sha256": "f432d9e1bab1060032ac0e9e4d722d1320a028d42b00f120ba756caefe85fe79",
+      "statement_sha256": "ae8529129fd5c92da3366ad8296f3ec60ffac7e974d33668eda83529a7346a25",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The contract requests the boundary-composition identity. The DAG points to a list-cell theorem whose correspondence is still an open step.",
-    "reviewed_statement_sha256": "f432d9e1bab1060032ac0e9e4d722d1320a028d42b00f120ba756caefe85fe79",
+    "reviewed_statement_sha256": "ae8529129fd5c92da3366ad8296f3ec60ffac7e974d33668eda83529a7346a25",
     "slug": "nilpotence-of-the-signed-boundary-in-gbqnf",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

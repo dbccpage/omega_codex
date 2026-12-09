@@ -68,13 +68,13 @@
       "target": "test:test_wdp_layer6_suites"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
+      "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -118,7 +118,7 @@
     "N28",
     "N33"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.GuardedScheduleTopology (29 theorems, zero sorry, zero Classical.choice): formalizes the exact 5-gate admission-and-view guard topology, the 2-state one-bit retention automaton across refinement and projection schedules, and exact positive-cost commutation boundaries relating to OWE-12.",
   "statement_sha256": "c39b8080e7b18931c2b023b64d3b7214798a7fb485a439b2820b30777aa2980f",

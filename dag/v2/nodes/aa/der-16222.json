@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Computation/TMProjection.lean",
+      "file": "fm/lean/Math/Computation/TMProjection.lean",
       "kind": "lean_decl",
       "module": "Computation.TMProjection",
       "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/TMProjection.json",
@@ -20,12 +20,12 @@
       ]
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "754570f0e9574d36ad02bf00bc4913bbfe31c45bd46d992247a84e6cb4aa4f34",
@@ -34,19 +34,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
+      "content_sha256": "8649a52a936a213aa828ed929301ab81122f9caad0d89010bc3a6dce484bd727",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a234ae2cbdc914a1788b189c1425be860b2f9cd9f55ce3f6917f4878697805e2",
+      "content_sha256": "6d1c23abb5ba3834ac1ff2280dd3bec562cf9172c2280fe25061b93ed24a7423",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16222_tm_projection.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e1e4f2911dcdc6e54cfe84041c414c9781fabdbe51d52c25fb03778aa8cc7d16",
+      "content_sha256": "1ebc8971b0c3008c03d7caca8616f907f19f936a7aea749e790958037f400962",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/atlas_summaries/der_16222_tm_projection.md",
       "role": "document_reference"
@@ -74,7 +74,7 @@
     "N01",
     "N24"
   ],
-  "revision": 5,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "An eight-state deterministic TM0 projects the first component of the binary pair. Its run is total on arbitrary input words with a bound of three times the input length plus one. The readout skips blank cells. The Rust census checks fst_all on every word of length 0 through 6 (127 words): the clock of budget 3|w|+1 returns, the cost is at most that budget, the machine is halted, and the output equals the first component of dec; checks that budget 0 returns none on each of those words, because state 0 moves; checks fst_pair on every pair of words of length 0 through 3 (225 pairs): the output equals the first word and dec of tpair equals that pair; and checks one tape whose cells are some true, blank, and some false, whose output is true then false, while a word of length 7 is not a row, a component of length 4 is not a row, and every longer word, eraseRun, scanRun, and DER-16223 stay in Lean.",
   "statement_sha256": "defef741bb794741565415d42a21407da17bc679c7a1171ee2a2fb9e53de2e99",

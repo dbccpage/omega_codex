@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/Source/ReplayInstitution.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/Source/ReplayInstitution.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.ReplayInstitution",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/replay_institution_verification.json",
@@ -43,7 +43,7 @@
       "target": "test:m31_replay_institution"
     },
     {
-      "content_sha256": "b73028b00085221abbd2f7ec3e4b5241d6127a6b868e7ee39896f3ea60888ce3",
+      "content_sha256": "db408b609b17781716c48a9738d5b25793f936c8f25c7bd18bd8754a4c72dfbd",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10582_replay_institution.md",
       "role": "document_reference"
@@ -61,15 +61,15 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "content_sha256": "a40f2b3d066b843f62ba0f42eeb1da367557dce9daf78717a080f7032ea1c056",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -91,7 +91,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For the observer-context run of 2026-11-15, the binding covers N-INS-01 through N-INS-15 and U-INS-01 through U-INS-15 under dag/derivations/cw_migration/source/runs/observer_context_2026-11-15/attempts/replay/: 30 directories, each with manuscript.md, positive.json and negative.json. CognitiveWarfare.Source.ReplayInstitution specifies the exact manifest and the finite warrant, dilution, composition, correction-path and event-time results across 20 theorems. code/rust/src/cognitive_warfare/tests/m31_replay_institution.rs checks directory and leaf sets, destination byte lengths and SHA-256 pins, manuscript markers, JSON roles and mechanisms, selected finite rules, and independent negative controls. The test is separate from replay_observer_context.rs, which reads edition fixtures. This is not a semantic replay of every record pair. Paper 009 to 014 warrant numerals remain at DER-10525.",
   "statement_sha256": "4a487303b3324d1b2aab9fd2ea30582e8c9f7281676ef63068f8f0c6511c4980",

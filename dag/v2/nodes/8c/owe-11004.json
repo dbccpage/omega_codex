@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "50061ecf0c5c5d6e9f47e0d0cd2eee0e042ab0eaf01e86221c22680617756bde",
+      "content_sha256": "5ff22dbf9f35cb0478c423962334eacace2cb360892d8cad21108e42652ca921",
       "kind": "local_disk",
       "path": "dag/derivations/12_reasoning/der_13004_report_closure.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "746eeac93344ab1119b93833b74d3969dc7aa3fc72b0a67515955568caa43d5f",
+      "content_sha256": "1bf0d244d989553f1361e5440805e520c0b14afa6bd2b9bd5a25ad9f77c23cab",
       "kind": "local_disk",
       "path": "dag/derivations/integration/encounter_and_replay/README.md",
       "role": "document_reference"

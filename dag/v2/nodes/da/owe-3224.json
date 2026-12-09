@@ -1,19 +1,19 @@
 {
   "artifacts": [
     {
-      "content_sha256": "367a1a13c79cce8e8dc825bb053cef2eb81f47a0e39d3bbaa2d0a009c04af161",
+      "content_sha256": "9fd940b12a831dfd84d2e18ab5efc2aa3ec47a46ff2aa35660205417fbf40b6b",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/owe_05/review.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "content_sha256": "1b199f291b6a1e61871aa005d1413248e78a217175172fdbe5653c81ed32bc83",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_100/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6756d532994eb0351585aace8821073a4380f800789158baa5775e91f24f4f29",
+      "content_sha256": "1fcb02cbc36ca312fcf8b1a0dd41bddd0c438493ccac8ccb90650c1086355d42",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_100/results.json",
       "role": "document_reference"

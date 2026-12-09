@@ -7,13 +7,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "50f9bdb262d70b1c1117554ca416e6138d8e9601d2cc095f1aeb682f0ba6b1b7",
+      "content_sha256": "9958f200ab4d2425a16e6e12166b998d9df0e972f441543a0bce3e120b91a57f",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/owe_42_two_relation_cost_additivity_with_given_names.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "content_sha256": "ce9a5f11c064e380bac0a4904a80f80025ccd21904acd7ccda2d3a520e802028",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
       "role": "document_reference"

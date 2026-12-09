@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "21e16482826d3c5eaff11c043e56d8faff38fb1b1df52f0b1b64e9cc2b319927",
+      "content_sha256": "e17f49bdd685a121c27e7f6b5bdaca156f8931c06ae1017492e2ca028324c895",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_4305_4354/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Ordered fields",
       "review_slug": "rational-fraction-quotient-operations",
       "role": "primary",
-      "statement_sha256": "ebe3830731ade2ecb3924a2ef72c61e11dfed4f08b1e4b89de17bf1a01761b37",
+      "statement_sha256": "22a2d5d656d994157c470c63e4147e8228d6d05d02381f664a2ce33d222a420f",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "General algebraic systems",
       "review_slug": "rational-fraction-quotient-operations",
       "role": "secondary",
-      "statement_sha256": "ebe3830731ade2ecb3924a2ef72c61e11dfed4f08b1e4b89de17bf1a01761b37",
+      "statement_sha256": "22a2d5d656d994157c470c63e4147e8228d6d05d02381f664a2ce33d222a420f",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "d29dc904e067d0c798e7e85c656671d5e08b53a4adb985404d29b43b9a476ac0"
     },
     "rationale": "The original obligation and its recorded result both concern rational fraction quotient operations.",
-    "reviewed_statement_sha256": "ebe3830731ade2ecb3924a2ef72c61e11dfed4f08b1e4b89de17bf1a01761b37",
+    "reviewed_statement_sha256": "22a2d5d656d994157c470c63e4147e8228d6d05d02381f664a2ce33d222a420f",
     "slug": "rational-fraction-quotient-operations",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

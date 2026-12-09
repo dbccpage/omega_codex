@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "746eeac93344ab1119b93833b74d3969dc7aa3fc72b0a67515955568caa43d5f",
+      "content_sha256": "1bf0d244d989553f1361e5440805e520c0b14afa6bd2b9bd5a25ad9f77c23cab",
       "kind": "local_disk",
       "path": "dag/derivations/integration/encounter_and_replay/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16418. Recovered claim (medium value): For WF w with violB w (i,j), some repair lies in repairFamily w (i,j), or w is obstructed and augmentation [i] is licensed and satisfies (i,j); budget and license are each needed. Legacy source: lean4/Derivation/Represented.lean:represented_progress,progress_needs_budget,progress_needs_license,repairFamily_sound,repairFamily_complete. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/represented-progress; main carries only a special case or weaker form (fm/lean/WitnessedDifference/PrimitivePassage.lean:repairFamily,two_rule,repair_exhausted). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "02d03a78679e22763887e0f7c6e1ae6b6aa0da7b9ac4d2a37afbb537a024bc47",
@@ -44,7 +44,7 @@
       "label": "Formal languages and automata",
       "review_slug": "represented-progress-under-live-premise",
       "role": "primary",
-      "statement_sha256": "5bd9300960b38a78daa8901da487226ee427b4b879dfa55eec2b0d1a0d70674f",
+      "statement_sha256": "02d03a78679e22763887e0f7c6e1ae6b6aa0da7b9ac4d2a37afbb537a024bc47",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Grammars and rewriting systems",
       "review_slug": "represented-progress-under-live-premise",
       "role": "secondary",
-      "statement_sha256": "5bd9300960b38a78daa8901da487226ee427b4b879dfa55eec2b0d1a0d70674f",
+      "statement_sha256": "02d03a78679e22763887e0f7c6e1ae6b6aa0da7b9ac4d2a37afbb537a024bc47",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "49fcb31708f696d59192a76d0779c54433eafc26a7ff0aa75ecd3957d5958f84"
     },
     "rationale": "The original obligation and its recorded result both concern represented progress under live premise.",
-    "reviewed_statement_sha256": "5bd9300960b38a78daa8901da487226ee427b4b879dfa55eec2b0d1a0d70674f",
+    "reviewed_statement_sha256": "02d03a78679e22763887e0f7c6e1ae6b6aa0da7b9ac4d2a37afbb537a024bc47",
     "slug": "represented-progress-under-live-premise",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

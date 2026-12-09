@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "696bf7a3c52640a487516007519535bb2e9d3502a1a74894fa0bc9dc883dab5d",
+      "content_sha256": "c2ec0c7af57953ab3c7f31d31391b465fbfe8030a1145f9dc9b5bed9dd09a81a",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md",
       "role": "document_reference"
@@ -56,7 +56,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-705",
       "edge_note_sha256": "78d884a93a9ff1f3e6e246a5506772273a2a4f3d167ee000ec3738d17c02d013",
-      "statement_sha256": "9ce80341a5a446fb1428d38a969ce86719bed9b0cabe8d1d36da033069af9a60"
+      "statement_sha256": "01e7d4df86446519f29ca5814bdaeaadb07c262a19a0f95dbc7096ad8745dd78"
     },
     "rationale": "For every setting, symmetry would supply the reverse edge refuted by the one-way reading.",
     "reviewed_statement_sha256": "cb139e40b5539a2acee1f05ace4428ba0ae5bbe5925ebbb978ba6d042feb1ce4",

@@ -9,13 +9,13 @@
       "target": "test:test_snf_retirement_m3"
     },
     {
-      "content_sha256": "361d1b4828866c6bdd9c3d96fba652dc20071969a75c71787ac55e3a615be6fd",
+      "content_sha256": "ec1ddb35b699d2075a2bb9a75f769173dd92b5bbdb139e072fec3c1251bd3d73",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f13bdb6a42f8d3bcf94dfbc8886522147c3fa325eb721a070ac571f412093b80",
+      "content_sha256": "98483b39c9a39bbc8d5d8939071df1dbf7108924529b471500da8a0e1a2c1f90",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
       "role": "document_reference"
@@ -45,7 +45,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The contract nf.derivation.obnf declares this proof obligation, whitespace collapsed: id obnf.collision_becomes_obstruction_under_irreflexivity, status upstream_theorem, ref 19L57G1, section paper/primitive_difference.md S3. The declaration does not discharge the obligation. An identifying map sends the asserted pair to a diagonal pair, contradicting irreflexivity of the pushed relation. Discharged by DER-143.",
   "statement_sha256": "a7eeefce2440560535412899ff924b4fdfa40c00d3f3dd0fbec1acd58d089621",
@@ -75,7 +75,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-143",
       "edge_note_sha256": "d87c87bbac01ec9fe342ac762dfb26654a738025f6e9dd5da0ec3c36e948e2f2",
-      "statement_sha256": "75be5a6c22739d0f7f3fda3da00939a9ff6bebc29554d3a8fa60f0ccf64203e6"
+      "statement_sha256": "e4ee2c25064a85b477824acfb5190238d0755059c204c83e1fd47cf49ba2794d"
     },
     "rationale": "An identifying map pushes an asserted pair onto a diagonal and contradicts irreflexivity of a relation that preserves the asserted edge.",
     "reviewed_statement_sha256": "a7eeefce2440560535412899ff924b4fdfa40c00d3f3dd0fbec1acd58d089621",

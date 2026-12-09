@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/ZeroObstructionWithoutFidelity.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/ZeroObstructionWithoutFidelity.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ZeroObstructionWithoutFidelity",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_zero_obstruction_without_fidelity_verification.json",
@@ -50,7 +50,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "9609577ec14db21f8f0b06f2038899c86087680eae1f215a7cb5460424a300d3",
+      "bound_sha256": "73c6e20805e2b27df70c18807f30d5d94cdf2dd10daad6e431e85b6059234958",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_zero_obstruction_without_fidelity_mutations.rs",
       "kind": "rust_check",
@@ -58,13 +58,13 @@
       "target": "test:test_zero_obstruction_without_fidelity_mutations"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6e5908373af87fa545b980bfce80ae3213b6cfb7a92347fd185c1ebd3dacbb02",
+      "content_sha256": "55b4c323ad99fb9cb5f788f21b87b8cef601ae9fe4b5f984e902b1ebd5181c45",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
       "role": "document_reference"
@@ -117,7 +117,7 @@
     "N26",
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/ZeroObstructionWithoutFidelity.lean (core-only reconstruction of the negative control native_zero_does_not_establish_shared_edge_fidelity of PFP@8050c66900899771766f33e8f5fdd200b7dd9120:papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/aggregate_recreated_run/execution_machinery_affected_v4/aggregate_recreations.py geometry, with the relational CUT of papers/pfp/004_pfp_native_verification_and_evidence_custody/code/l1_symbol_game_governor.py L1SymbolGameGovernor.step_cut and the recorded rows of affected_v4/observations.jsonl; layer formal distinction with an operational specification of one repair step; the legacy is a K4 instance checked in Python, this module is a single-triangle model and does not reproduce the K4 L1SymbolGameGovernor): on the directed triangle 0 -> 1 -> 2 -> 0 with integer claims c : Nat -> Nat -> Int, phi1 c = |BalancePreservingEdits.cycle c (0,1,2)| is the minimum unit-weight l1 residual sum_e |c e - (f u - f v)| over every integer potential f and is attained (phi1_is_min, lower bound from Obstruction.dual_certificate_lower_bound with duals (1,1,1) and (-1,-1,-1), hol_le_residual, neg_hol_le_residual, attained by an explicit potential, residual_tight; this is the triangle instance, restated on a claim table, of the unit-weight k-cycle minimum CycleL1Minimum.cycle_unit_minimum, whose qabs_nonneg and qabs_eq_zero are imported); phi1 is invariant under adding a coboundary (phi1_gauge_invariant, from cycle_add and gradient_balanced) and vanishes exactly on coboundaries of the declared edges (phi1_zero_iff_exact). A proposal Nat -> Nat -> Option Int is refused by the step cut when a declared edge is missing, with the state and phi1 unchanged (incomplete_refused), and otherwise admitted exactly when phi1 does not increase; the verdict reads only completeness and the two phi1 values (admission_blind); admission_blind, incomplete_refused and zero_cut_admitted hold by the definition of cut, which mirrors the completeness check and the phi_after > phi_before refusal of step_cut, and are not theorems about L1SymbolGameGovernor. Fidelity is agreement with the ground claims on the declared shared edges 0 -> 1, 1 -> 2. For every ground state the all-zero complete proposal is admitted with phi1 = 0 (zero_cut_admitted) and is faithful exactly when the ground vanishes on both shared edges (zero_cut_faithful_iff), and the proposal that keeps the shared edges and sets 2 -> 0 to minus their sum is admitted, reaches phi1 = 0 and is faithful (faithful_zero_repair_exists). Decided fixture with ground claims (1, 2, 3) (phi1 = 6, ground_phi1): claims (1, 2, -3) admitted, phi1 0, faithful (faithful_fixture); all-zero claims admitted, phi1 0, not faithful (zeroed_fixture); the faithful proposal with 0 -> 1 omitted refused, phi1 stays 6 (incomplete_fixture); hence no function of the phi1 value after an admitted step decides fidelity (fidelity_not_function_of_phi1). Countermodels: admission_needs_same_completeness, admission_needs_same_phi1 (each hypothesis of admission_blind is needed), refusal_needs_incomplete, keeps_phi1_needs_fidelity; the zero-fill policy that reads an omitted edge as 0 admits the incomplete fixture and breaks fidelity (zero_fill_loses_fidelity); if all three edges were shared, a faithful claim set keeps the ground phi1, so the fixture has no faithful zero repair (all_shared_keeps_phi1, all_shared_no_zero_repair). Minimum: TASK repair the triangle claims by a vertex potential; COMPARISON CLASS every integer potential Nat -> Int; COST MEASURE the unit-weight l1 residual over the three declared edges. Integer data only; rational claims only after clearing denominators; no real-valued version. Differences from the source: the legacy instance is K4 (cycle rank 3, edge weights 1, 2, 3, 1, 2, 1 (inferred from the third entry of each recorded edge triple, since the K4 script is absent at the pin; unit weights would give 6, not the recorded 8), shared edges ab, bc, da, Phi1 from 8 to 0); here a triangle (cycle rank 1) with unit weights, Phi1 from 6 to 0, two shared edges; the ground values (1, 2, 3) equal the legacy claims on the face a -> b -> c -> a and the repair value -3 equals the legacy repair claim on c -> a; Phi1 by spanning-forest enumeration is replaced by the closed form |holonomy| with a dual lower bound; the governor's ASSERT, VERIFY, RETRACT, history, section projection, idempotence and carrier checks are not carried; admission blindness, the faithful repair and the refusal are stated for every ground state. Admissions: Lean core host, S5_additive_cost_target (unit-weight l1 residual as repair cost), chosen carrier (Nat vertices, the directed triangle, Int claim tables, Option Int proposals), unit l1 weights, supplied ground claims, declared shared-edge set, DecidableEq on Nat and Int. OPEN/OWED: the K4 fixture with its weights and the value 8, cycle rank above 1, a weighted fidelity fixture, a fidelity-checking admission rule.",
   "statement_sha256": "a18959cbdf164034969708a04913f0bb807b3ee6b848e060cb68d5d3b6298737",
@@ -129,7 +129,7 @@
       "label": "Combinatorial optimization",
       "review_slug": "zero-triangle-repair-residual-without-shared-edge-fidelity",
       "role": "primary",
-      "statement_sha256": "04049f01722f09fa89878a61105ab9baf97b3d284d6f091a964eb3ee72e41a6e",
+      "statement_sha256": "a18959cbdf164034969708a04913f0bb807b3ee6b848e060cb68d5d3b6298737",
       "system": "MSC2020"
     },
     {
@@ -138,7 +138,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "zero-triangle-repair-residual-without-shared-edge-fidelity",
       "role": "secondary",
-      "statement_sha256": "04049f01722f09fa89878a61105ab9baf97b3d284d6f091a964eb3ee72e41a6e",
+      "statement_sha256": "a18959cbdf164034969708a04913f0bb807b3ee6b848e060cb68d5d3b6298737",
       "system": "MSC2020"
     },
     {
@@ -147,13 +147,13 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "zero-triangle-repair-residual-without-shared-edge-fidelity",
       "role": "secondary",
-      "statement_sha256": "04049f01722f09fa89878a61105ab9baf97b3d284d6f091a964eb3ee72e41a6e",
+      "statement_sha256": "a18959cbdf164034969708a04913f0bb807b3ee6b848e060cb68d5d3b6298737",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The minimum is the absolute circulation. The repaired fixture reaches zero while changing a shared edge, separating the two acceptance conditions.",
-    "reviewed_statement_sha256": "04049f01722f09fa89878a61105ab9baf97b3d284d6f091a964eb3ee72e41a6e",
+    "reviewed_statement_sha256": "a18959cbdf164034969708a04913f0bb807b3ee6b848e060cb68d5d3b6298737",
     "slug": "zero-triangle-repair-residual-without-shared-edge-fidelity",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -29,7 +29,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -37,13 +37,13 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "22568d55890ffa3cac40b390351fa574414101b60667fd3a9f8f925a2f121c59",
+      "content_sha256": "fca70b69f9e0cddf5ff282a626fdf10d980d2f277dc4db2292f4cdf14fc21de2",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0678_wdp_sc31_observer_descent_sheaf_separated_gluing.md",
       "role": "document_reference"
@@ -81,7 +81,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp sc31 observer descent sheaf separated gluing formalizes exact relations verified by Lean theorems sheaf_iff_existence_and_separated, glued_report_unique over declared finite carriers.",
   "statement_sha256": "719877726a40b79bfc3827f041b9d29db51513267714080055788d723c0ef707",
@@ -110,7 +110,7 @@
     "comparison": {
       "basis": "shared-lean-declarations",
       "dag_id": "DER-43",
-      "statement_sha256": "b42d6c9a9d699944147a06df618f2f52e11e07a35eecd4c0f2717a04ec275796"
+      "statement_sha256": "9680fbe675e8f6f6271de093214506f3a9d463af63ad194ec57920b801b01617"
     },
     "rationale": "The named laws split the cover condition into existence and separation and compare any two pointwise glues on a supplied cover.",
     "reviewed_statement_sha256": "719877726a40b79bfc3827f041b9d29db51513267714080055788d723c0ef707",

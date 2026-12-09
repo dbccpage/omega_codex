@@ -3,11 +3,11 @@
     {
       "content_sha256": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
       "kind": "local_disk",
-      "path": "fm/lean/Math/Computability/NormalFormsCore.lean",
+      "path": "fm/lean/nf/NormalFormsCore.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Elementary number theory",
       "review_slug": "equal-weight-opposite-sign-pair-cancels",
       "role": "primary",
-      "statement_sha256": "46f76c3cdf9aa2512b6db1fd3e8ab7211d9fedb8aaa59c5f1fe3d954e2550e7c",
+      "statement_sha256": "ed128be619b34d4fe43f0bf6e3b6961e2c06a42b177cb857e93822b8850ae324",
       "system": "MSC2020"
     }
   ],
@@ -56,7 +56,7 @@
       "statement_sha256": "2e09c1454b8f97cb358a2c9355816669320d9476ddc0a5067af7962e33f80e98"
     },
     "rationale": "The common weight multiplies one and minus one, so the specified two contributions cancel.",
-    "reviewed_statement_sha256": "46f76c3cdf9aa2512b6db1fd3e8ab7211d9fedb8aaa59c5f1fe3d954e2550e7c",
+    "reviewed_statement_sha256": "ed128be619b34d4fe43f0bf6e3b6961e2c06a42b177cb857e93822b8850ae324",
     "slug": "equal-weight-opposite-sign-pair-cancels",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

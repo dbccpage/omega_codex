@@ -7,9 +7,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a9100ef53189f3d9a68cfceab33c584d09de4dde73e8484b783f9f9f975fa3c4",
+      "content_sha256": "bdcf64756e3041020be9a58f3e1895f0429a2330a1b63ab73960946fa6751110",
       "kind": "local_disk",
-      "path": "atlas/papers/005_local_green_global_red_lggr/README.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/README.md",
       "role": "document_reference"
     }
   ],
@@ -32,7 +32,7 @@
     "LGGR",
     "LGGR-E04"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "v2 system passes: source-bound memory 40/90 (44.4%) vs plain 36/90 (40.0%); paired sign test p = 0.29.",
   "statement_sha256": "e55b416244a9ea52d0493ba73031af7f18fd64b7c8c731806e406ed9fd28fec1",

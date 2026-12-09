@@ -5,12 +5,12 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AdditiveTensorCompletion.lean",
+      "file": "fm/lean/Archive/AdditiveTensorCompletion.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.AdditiveTensorCompletion",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_additive_tensor_completion_verification.json",
       "role": "primary_lean_proof",
-      "source_sha256": "3784304edea08ef6a59d4bfb5f126ef213f72bf520e75b5b6a994543c5124e9f",
+      "source_sha256": "f5f5504ce303dfb3e38986ff006c7dfd34b7e77b91a0821efc965d05f3e49957",
       "theorems": [
         "CommMonoid.interchange",
         "evalList_append",
@@ -93,12 +93,12 @@
       "target": "test:test_wdp_layer6_suites"
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "5cb65737ddc768d49aa3b73fcc3d283eebd2a337c5135cca68ba63da6cc8d24a",
@@ -107,13 +107,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
+      "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -156,7 +156,7 @@
     "N29",
     "OQ-07"
   ],
-  "revision": 5,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.AdditiveTensorCompletion (54 theorems, zero sorry, zero Classical.choice): constructs the formal difference quotient completion K(M) of a cancellative commutative monoid M via Setoid and Quot.lift, establishes the unique initial group-completion factorization property, and formalizes independent-subsystem additive tensor cost combination.",
   "statement_sha256": "eebce641af6c0a68b41338a8dfc07f220450eee6f58b08626e6201d19b54e769",

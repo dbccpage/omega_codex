@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "ac6584549fd5c018f7c78f4511c43994e18bfe37febe3d7510e1efa6d026c079",
+      "content_sha256": "17be95e6f2363d9884700ac3bca75c2daa922da445053b6982396efb7f2af213",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ShadowBoundary.lean",
+      "path": "fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/ShadowBoundary.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "01b4578a8d17029fc68032d17d122e6041d852172a3d614d1c1991d81ccd8e84",
+      "content_sha256": "6671c0858449df1ee8f61c47c8575f786f5076d3a48438a906be00d57925a96a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/README.md",
       "role": "document_reference"

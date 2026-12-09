@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "386ef87012f43edc2a809efce66c5abacf569c0a468658604445d5a0a6a7c6bd",
+      "content_sha256": "62b96b57dc23265442abd22c3f7afdc2511fa0e76d77ce0343ecf8f3724595e8",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/rational_boost_group/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "58774539fa7ee29c9e0806b86f56deb2f163bc9db6e1d4b0d9653913303cff15",
+      "content_sha256": "c16084cf736f3b164022adafbcd8db0edbdf0906fc3a6b147b4fc975934587d4",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14700_relativity_stage7.md",
       "role": "document_reference"

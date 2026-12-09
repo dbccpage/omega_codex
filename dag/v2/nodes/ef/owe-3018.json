@@ -56,7 +56,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-11514",
       "edge_note_sha256": "4abef7b9228a79986c1b84e43c69f5b4beda0fef35fa2b6ba7dbdfcdd0335dc6",
-      "statement_sha256": "816e2add1bc6e8c997b0a4a115aa7163e6217d7b5173758adc91970c8f0b8a01"
+      "statement_sha256": "501932a95a190a8e3698ce8a2e7a9e49156ae945d2b9b0a29393fe3d2a26102d"
     },
     "rationale": "The origin quotient has the stated nonzero value under the formal series and scale terms.",
     "reviewed_statement_sha256": "d750d74ed141e18f1fc6d78964d51c3d471fc9785e30787983d151c3ecd88448",

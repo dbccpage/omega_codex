@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "696bf7a3c52640a487516007519535bb2e9d3502a1a74894fa0bc9dc883dab5d",
+      "content_sha256": "c2ec0c7af57953ab3c7f31d31391b465fbfe8030a1145f9dc9b5bed9dd09a81a",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md",
       "role": "document_reference"
@@ -56,7 +56,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-705",
       "edge_note_sha256": "46f1350eb5fd76db42f25c4a545e7493516e04b4e2f92cb078c663fdf36de30b",
-      "statement_sha256": "9ce80341a5a446fb1428d38a969ce86719bed9b0cabe8d1d36da033069af9a60"
+      "statement_sha256": "01e7d4df86446519f29ca5814bdaeaadb07c262a19a0f95dbc7096ad8745dd78"
     },
     "rationale": "The symmetric two-point relation is located by its decidability and still has the reverse edge.",
     "reviewed_statement_sha256": "ac35ca582cb6caf8524ac0f51d525b8663501f207d7c383c7ddfc7eb56b9558d",

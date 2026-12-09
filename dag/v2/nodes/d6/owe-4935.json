@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "dc75aae7ec4bcf02af35aa979c3f2dc977586576e96b54ed932d7fb9364238cb",
+      "content_sha256": "cfa0e73484f3db4785d5f19d90257bb860062d00bfa7cb9ad4cedc72115c720b",
       "kind": "local_disk",
       "path": "dag/derivations/integration/source_reviews/tfqm-proof-review-repair-lift.md",
       "role": "document_reference"

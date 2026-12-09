@@ -37,7 +37,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "nonisomorphic-finite-observer-fiber",
       "role": "primary",
-      "statement_sha256": "f97e90b1d57aea7e5ab0e8f7c9067bd9e4bcdec4e4be5801027b5f5536913287",
+      "statement_sha256": "2a764baebf96a18705dd6361a9fe97e6aa581abc68459516b62c319724050e54",
       "system": "MSC2020"
     },
     {
@@ -46,7 +46,7 @@
       "label": "Communication, information",
       "review_slug": "nonisomorphic-finite-observer-fiber",
       "role": "secondary",
-      "statement_sha256": "f97e90b1d57aea7e5ab0e8f7c9067bd9e4bcdec4e4be5801027b5f5536913287",
+      "statement_sha256": "2a764baebf96a18705dd6361a9fe97e6aa581abc68459516b62c319724050e54",
       "system": "MSC2020"
     },
     {
@@ -55,13 +55,13 @@
       "label": "Computability and recursion theory",
       "review_slug": "nonisomorphic-finite-observer-fiber",
       "role": "secondary",
-      "statement_sha256": "f97e90b1d57aea7e5ab0e8f7c9067bd9e4bcdec4e4be5801027b5f5536913287",
+      "statement_sha256": "2a764baebf96a18705dd6361a9fe97e6aa581abc68459516b62c319724050e54",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The finite diagonal construction supplies a nonisomorphic pair with equal readings for the declared observer budget.",
-    "reviewed_statement_sha256": "f97e90b1d57aea7e5ab0e8f7c9067bd9e4bcdec4e4be5801027b5f5536913287",
+    "reviewed_statement_sha256": "2a764baebf96a18705dd6361a9fe97e6aa581abc68459516b62c319724050e54",
     "slug": "nonisomorphic-finite-observer-fiber",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

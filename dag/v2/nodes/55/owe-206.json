@@ -1,25 +1,25 @@
 {
   "artifacts": [
     {
-      "content_sha256": "57942847ad2a16704808f7830b5840b4716681225c41a02c6a8219ed5cdaf9c8",
+      "content_sha256": "68f68e3c76eb464461fec825a0cd52af34e32bea980294645754b50bf1a90bb9",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/codex_spine.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4b6396ba2c8253ade0a4cb8b22ffe993ce419e1fa7935d569f9e493398a0f6f8",
+      "content_sha256": "2661531921b5d0a7a6cd47038bb038e9f86fae0fe36e7369e32f7950bb304820",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14200_code_universe_stage2.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "8ea20714e3c1accd218c7f4e356c4a64cdd7b16a40b110644048cbd2c4969d45",
+      "content_sha256": "6cee69e77b58b8c688fdee52706362b116555ec67f043a0c4f7bbc883239547a",
       "kind": "local_disk",
       "path": "experiments/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "content_sha256": "ce9a5f11c064e380bac0a4904a80f80025ccd21904acd7ccda2d3a520e802028",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
       "role": "document_reference"
@@ -45,7 +45,7 @@
     "N03",
     "N05"
   ],
-  "revision": 10,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16100 on the stated terms. For each data-valued inductive family in any well-formed extension, its case eliminator defines a constructor tag. At a fixed index two distinct values are equivalent to two inhabited distinct tags or two distinct values in one tag fibre. The external proof schema and the constructive uniform theorem cover empty, indexed and dependent constructor arguments. Historical obligation: OWED: DER-14101 checks OneClosed closure, the four choice-free entry readings, the DNE price of the image-subtype reading, and the three dropped side conditions. DER-14200 internalizes that closure inside the reflected universe U F. Still open: an external metatheoretic or parametricity statement quantifying over arbitrary user-declared multi-constructor inductive types added to an open Lean 4 environment. Two-ness stays borrowed from the host (OWE-01, OWE-02, OWE-203) on rung 1 of the spine.",
   "statement_sha256": "ce0cfa374a321d24f928ebf4132c01216e4504add73b89f631badb7cb1a6b279",

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/ReportFibers.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/ReportFibers.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.ReportFibers",
       "receipt_path": "dag/derivations/cw_migration/evidence/report_fibers_verification.json",
@@ -19,23 +19,23 @@
       ]
     },
     {
-      "bound_sha256": "3ddc24b6a7362f90a3934cc077d8944fa27d98afb619c7b256e9c68192a32720",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "89e548aac3a55be9de12d69b840b202c26fea664708a593a55bd243463276d66",
+      "crate": "workspace",
       "file": "code/rust/tests/cw_report_fibers.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:cw_report_fibers"
+      "target": "file:cw_report_fibers"
     },
     {
-      "content_sha256": "6ed714520f71779c3e6b4270b3b78d02c0356ade53382ac5aa09e08025cfec44",
+      "content_sha256": "66a95d7a1675d4bfad0a2fddd5aa1c450ce248a76cb3d24c1842df5a13f0d7d5",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10559_report_fibers.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Equal labels with equal values keep the ordered concatenation of length 5 on labels 0, 1, and 2. Conflicting values 1 and 2 on label 0 are rejected in either side and across the join. Recall of label 0 at value 1 succeeds, and recall of 0 at 2, of 1 at 1, of a missing label, and of the empty archive fails. Across lengths 0, 1, and 2 and each code below 4 to that length, the conflict scan agrees with pairwise compatibility and recall agrees with the specification. The band size is 1 + 4 + 16 = 21. These are finite identities in CognitiveWarfare.ReportFibers. Report-only acceptance stays at DER-153.",
   "statement_sha256": "46508688aab2b5a1d9d27fc98a5027cf2d4566a5166fa16385293a538105d42e",

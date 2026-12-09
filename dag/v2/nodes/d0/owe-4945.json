@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "397ab6a5d85b26c5024b0ab4ed718bb855b8d18e060b83b90fa0455024aaf029",
+      "content_sha256": "44bd1269e7ae920e22ca9a6352023ad35aba604e1b2beadadf866dde3660c9c6",
       "kind": "local_disk",
       "path": "dag/derivations/integration/tfqm_pfprust_2026-11-11/WAVE_T1_REPORT.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "1cc89cf857b77710925e30e1707c5d46b1e098a7cf49efe1d58dc79f16fe7c00",
+      "content_sha256": "69d080be6534a006d7498dcd58e6ed3eeda779432ac1595f6ff08e865951a9a6",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent4_source_readouts/results.tsv",
       "role": "document_reference"

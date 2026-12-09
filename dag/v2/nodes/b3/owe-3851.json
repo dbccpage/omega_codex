@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Every integer 0 <= n < 150 is a sum of four integer squares, with explicit witnesses from a bounded descending search. For positive rationals a/b, a/b = sum_j (s_j/b)^2, where sum s_j^2 = a*b is a four-square witness of ab. Listed in the legacy claim map tfqm_pfprust_2026-11-11/mub_numbertheory-0.map.json as mub_numbertheory-0/four-squares-witnesses; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "96a2ceab0b162749f00f4592a08c0c9bc124059f41e7abb777d6fe4d928e9dce",

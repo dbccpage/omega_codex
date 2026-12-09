@@ -3,11 +3,11 @@
     {
       "content_sha256": "ecc27a1882ac4a7ae444548446ed6249471fe8c6e791aacf0483b46cc342d4ac",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean",
+      "path": "fm/lean/Archive/LggrIEvaluatedPathKernels.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16424. Recovered claim (medium value): I7a: if Eg is invariant on joint carrier classes, the diagnostic pair (localProduct, Eg) factors through the packet quotient. Read in lean4/DerivationSources/N09Information/Der9104/Evidence/Source/LggrIEvaluatedPathKernels.lean (sha256 dfd2fe96d17f), Section I. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "5488cc521fa6cde62bb85b1e6e2a36ff2c27b8ac5e83c33fba656b25d748af08",

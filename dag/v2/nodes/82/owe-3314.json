@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "content_sha256": "b2561ae0f7d7167342d4c2b57960b493c5ac76e34596afc50badc828ab3afa51",
       "kind": "local_disk",
       "path": "dag/derivations/integration/shortlist_44/README.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Enumerative combinatorics",
       "review_slug": "observer-depth-output-capacity",
       "role": "primary",
-      "statement_sha256": "1b791b01dacca35c33e420cb2f661c6c0b719274358de49fea8109bcd8b87726",
+      "statement_sha256": "effb1796a1c72450fd341081c041a0d15c364279d6f1754651de30dec3db85e5",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "observer-depth-output-capacity",
       "role": "secondary",
-      "statement_sha256": "1b791b01dacca35c33e420cb2f661c6c0b719274358de49fea8109bcd8b87726",
+      "statement_sha256": "effb1796a1c72450fd341081c041a0d15c364279d6f1754651de30dec3db85e5",
       "system": "MSC2020"
     },
     {
@@ -62,7 +62,7 @@
       "label": "Formal languages and automata",
       "review_slug": "observer-depth-output-capacity",
       "role": "secondary",
-      "statement_sha256": "1b791b01dacca35c33e420cb2f661c6c0b719274358de49fea8109bcd8b87726",
+      "statement_sha256": "effb1796a1c72450fd341081c041a0d15c364279d6f1754651de30dec3db85e5",
       "system": "MSC2020"
     }
   ],
@@ -74,7 +74,7 @@
       "statement_sha256": "12fe842ef8fafcf0df1a572c8c9be9d73cfe71230aa47f2ec11e5da5e6e199f9"
     },
     "rationale": "The original obligation and its recorded result both concern observer depth output capacity.",
-    "reviewed_statement_sha256": "1b791b01dacca35c33e420cb2f661c6c0b719274358de49fea8109bcd8b87726",
+    "reviewed_statement_sha256": "effb1796a1c72450fd341081c041a0d15c364279d6f1754651de30dec3db85e5",
     "slug": "observer-depth-output-capacity",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

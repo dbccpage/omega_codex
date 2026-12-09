@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): dim E^{r+1}_{p,q} = dim E^r_{p,q} - rank d_r out - rank d_r in; d_r has bidegree (-r, r-1); E6 = Einf for p<=5; sum_{p+q=n} dim Einf = dim H_n(Tot); Euler char constant. Legacy source: workflows/tasks/certified_challenges/c020_spectral_sequence_double_complex/CHALLENGE.md:§3; judge_packet/checkers/exact_checker.py; judge_packet/checkers/independent_checker.py. Listed in the legacy claim map legacy_2026-11-10/PFP-45.map.json as PFP-45/ss-page-recursion-abutment; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "6edf00696e9044711c011514279038ad27d6de98424a6a65700d3d6fe778bbdc",

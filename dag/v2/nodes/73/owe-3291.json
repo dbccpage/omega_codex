@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "afd6005283edf1809e54961641f7f540de62f8cb58e02773329f1d4da0ddc136",
+      "content_sha256": "13caacc1842d3c2104ffcb171dc6955092522db8907fa11d48b49e823816bf9e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/WAVEA_REPORT.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "01b4578a8d17029fc68032d17d122e6041d852172a3d614d1c1991d81ccd8e84",
+      "content_sha256": "6671c0858449df1ee8f61c47c8575f786f5076d3a48438a906be00d57925a96a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/README.md",
       "role": "document_reference"

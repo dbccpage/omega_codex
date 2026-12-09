@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -19,7 +19,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "content_sha256": "ce9a5f11c064e380bac0a4904a80f80025ccd21904acd7ccda2d3a520e802028",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
       "role": "document_reference"
@@ -117,7 +117,7 @@
       "label": "Formal languages and automata",
       "review_slug": "internal-witness-acquisition",
       "role": "primary",
-      "statement_sha256": "ff43d43c302d87ae3edc4c79347cfa6c01277a4b304e3b9c35b94f6471702410",
+      "statement_sha256": "0a10809fde6ce75e257e2397230c9900beb16a4d72165365701934fd49b4c891",
       "system": "MSC2020"
     },
     {
@@ -126,13 +126,13 @@
       "label": "Group theory and generalizations",
       "review_slug": "internal-witness-acquisition",
       "role": "secondary",
-      "statement_sha256": "ff43d43c302d87ae3edc4c79347cfa6c01277a4b304e3b9c35b94f6471702410",
+      "statement_sha256": "0a10809fde6ce75e257e2397230c9900beb16a4d72165365701934fd49b4c891",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Symmetric unary behavior and passive schedules constrain endogenous invocation. A witness-acquisition term still needs to be supplied.",
-    "reviewed_statement_sha256": "ff43d43c302d87ae3edc4c79347cfa6c01277a4b304e3b9c35b94f6471702410",
+    "reviewed_statement_sha256": "0a10809fde6ce75e257e2397230c9900beb16a4d72165365701934fd49b4c891",
     "slug": "internal-witness-acquisition",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

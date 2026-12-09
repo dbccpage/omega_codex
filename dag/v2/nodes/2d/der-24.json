@@ -5,12 +5,12 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Studies/MinimalSeparation.lean",
+      "file": "fm/lean/AnomalonCosmos/MinimalSeparation.lean",
       "kind": "lean_decl",
       "module": "MinimalSeparation",
       "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json",
       "role": "primary_lean_proof",
-      "source_sha256": "909c6e2e1d9102d92d5352ba05990a9d17e888166ab4709b32b34d900504530f",
+      "source_sha256": "cfe4a95271afd7810f68223ea6d6881f873aeeb3106e6999a46dd5ca6bfa76fe",
       "theorems": [
         "mem_foldr_append_iff",
         "mem_allSlotOptions4_iff",
@@ -63,7 +63,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"

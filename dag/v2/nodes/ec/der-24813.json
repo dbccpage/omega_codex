@@ -16,21 +16,21 @@
       ]
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f521ee9eff1441cec67bcd538a177efc212d3ced7de515f4bdd12f4a3dbaedc5",
+      "content_sha256": "d2144408ccbca7de1fc521b9feede39ee50498bf86e8375c3a78e06b5f09796b",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_05_anom_wdp.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "2ac7384f58b61d51eb67c00c2612101491efe3bd5cc426800947d806de081309",
+      "content_sha256": "a16c0d5ef661da783bfe72bc40f4ca7d2ede4fa657217f82b84b5938a44c2e9b",
       "kind": "local_disk",
-      "path": "code/rust/wdp_engine/amplitude_bridge.rs",
+      "path": "code/rust/wdp/amplitude_bridge.rs",
       "role": "document_reference"
     }
   ],
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Interfering quadratic readout N(z1+z2) for amplitude pairs (Rust) versus non-interfering sum |z_i|^2 (Python) - Rust is fuller statement.",
   "statement_sha256": "253519867dbda9478b45054a3bbe4904e42897b1e301fea6a378347887d77a27",

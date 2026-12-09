@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/GradeTwo/SourceChecks.lean",
+      "file": "fm/lean/Derivations/Reasoning/GradeTwo/SourceChecks.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeTwo.SourceChecks",
       "receipt_path": "dag/derivations/integration/grade2_agent3/SourceChecks.replay-2026-11-24.json",
@@ -17,7 +17,7 @@
       ]
     },
     {
-      "bound_sha256": "45f7daf0b1e4826ad00233f3577ecd2bc1b796ac28f8f6193bc6dab701e862d6",
+      "bound_sha256": "0950d7a8ecb9bd7eb98cff15bb243373edf0c323388c7599d31e8a24e3115b6f",
       "crate": "omega_mub",
       "file": "code/rust/tests/mub/test_target_3_normalized_triples.rs",
       "kind": "rust_check",
@@ -25,13 +25,13 @@
       "target": "test:mub_normalized_triples"
     },
     {
-      "content_sha256": "a16430f15dbab6b918ba0067f9a998950b27e580dc0c1855517b3a43928fa114",
+      "content_sha256": "653bbbd80e2dab6d7f8948a99ccdd345aab389e311af16b04a5bd5721babba8c",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade2_agent3/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7943d902007ae760af1851d258b7ebc944d6e3db43f4c6836928ab3d9474c164",
+      "content_sha256": "745d58c54cbc01a6de1a7c7a3a3bb3feaed92071167855f2e53bb1fffde6e7b9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_06_mub.md",
       "role": "document_reference"
@@ -56,7 +56,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Enumerate the 225 rectangles using increasing row and column pairs. At exponents (0,8,16) modulo 24 Tao has counts (45,93,87). For the labelled two-circulant fixture the counts at (0,6,12,18) are (30,60,75,60). Thus 75 belongs to −1. Reversing the orientation would exchange conjugate bins. These are results for two explicit matrices.",
   "statement_sha256": "3a2642afb6920e75bb67addfd2fc192f764a9353b07478c3ea899ea2af542c5e",

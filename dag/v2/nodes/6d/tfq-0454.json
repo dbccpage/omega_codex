@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/WdpBatch7.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/WdpBatch7.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WdpBatch7",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch7_verification.json",
@@ -33,7 +33,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -41,21 +41,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "29b430e177d0c18e23e7ae3346104524fd9b3cae769ac21e8f1ea4170d7d4895",
+      "content_sha256": "07701bd996db95730e79c711201871bd737a092f1a85534c318f1af2ea90d590",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0454_sealed_terminal_statement.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a873603f0b0c3ee749ac94020c59476f3d2e6e0aca6e429a65c55d938a50e16d",
       "kind": "local_disk",
-      "path": "code/rust/wdp/genesis_and_sn.rs",
+      "path": "code/rust/src/wdp/genesis_and_sn.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -92,7 +91,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Sealed terminal conditions bundle clauses governing inertia, non-spontaneous demand, and refusal boundaries. The terminal state satisfies the unified bundle of clauses (a) through (f).",
   "statement_sha256": "575af34658522c276264f690166f6b8c8bd9830d0566b31b2335a0043fcb6d1c",

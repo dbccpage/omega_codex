@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16453. Recovered claim (medium value): Identity-on-cells pseudofunctor with compositor/unitor = true exists and is not strict (nonidentity_functor_comparisons_are_not_strict) Read in fm/lean/Math/CategoryTheory/Regression.lean (sha256 eb10852868d3), lines 43-61. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "8e49569e1a628e7dcf0ef2a096627ea229314a78ab74b57979919a30c8894b4c",
@@ -44,7 +44,7 @@
       "label": "Higher categories and homotopical algebra",
       "review_slug": "identity-on-cells-pseudofunctor-nonstrictness",
       "role": "primary",
-      "statement_sha256": "6c2577ec97439e54b33636c3918bb225aafd7842205d6b8696c34a314f341457",
+      "statement_sha256": "8e49569e1a628e7dcf0ef2a096627ea229314a78ab74b57979919a30c8894b4c",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Category theory; homological algebra",
       "review_slug": "identity-on-cells-pseudofunctor-nonstrictness",
       "role": "secondary",
-      "statement_sha256": "6c2577ec97439e54b33636c3918bb225aafd7842205d6b8696c34a314f341457",
+      "statement_sha256": "8e49569e1a628e7dcf0ef2a096627ea229314a78ab74b57979919a30c8894b4c",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "1534b08073006ea537b1ff117cc05144062bbb039ff522d8e4bf030b1748cf45"
     },
     "rationale": "The original obligation and its recorded result both concern identity on cells pseudofunctor nonstrictness.",
-    "reviewed_statement_sha256": "6c2577ec97439e54b33636c3918bb225aafd7842205d6b8696c34a314f341457",
+    "reviewed_statement_sha256": "8e49569e1a628e7dcf0ef2a096627ea229314a78ab74b57979919a30c8894b4c",
     "slug": "identity-on-cells-pseudofunctor-nonstrictness",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

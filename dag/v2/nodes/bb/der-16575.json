@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/ChalmersCoreBridge.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/ChalmersCoreBridge.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ChalmersCoreBridge",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_chalmers_core_bridge_verification.json",
@@ -31,7 +31,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "86a58a9255ad426927e77d8e3dc11134869906b8190e783a6ca9d0b20aded5a9",
+      "bound_sha256": "6eb7af92338f90865f73c52931327130c93f3b0308c05028a03c62680de16bdb",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs",
       "kind": "rust_check",
@@ -39,13 +39,12 @@
       "target": "test:test_chalmers_paths3_to_5_mainline"
     },
     {
-      "content_sha256": "c6c25bd3e54e1928b8f0bdd3b1e04d64924ed06df7f4be0dfa897a89cebec237",
+      "content_sha256": "04934c559146bf8f62dcd8a792c04b015ff14822764c3227baaecb4e44a75e3e",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f259a9a09dead035e0208c050f226dd2788961c4fe6d1d0c8de1f93e467ee460",
       "kind": "local_disk",
       "path": "experiments/chalmers/docs/five_omega_codex_unification_paths.md",
       "role": "document_reference"
@@ -74,7 +73,7 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Mainlines S3 group laws, mRefl (9x12 = 108 transitions), PiShadowTerms regauging commutation, bare-shadow zero-leak separation, PubliclyGrounded null-lift invariance, and Gate 0 EnactedCarrierPi x Bool dark-copy collision witness on S0_lean_core_host.",
   "statement_sha256": "8f95e4f1e524c39ffdddeb0be897d4e5f5a392f43533bd4d47c49b58772158bc",

@@ -28,17 +28,17 @@
     {
       "content_sha256": "bea209b83407d2f5dddd100e5435fb7cb569acbf3d9724c769da422fe58cb7ed",
       "kind": "local_disk",
-      "path": "fm/lean/Reasoning/GradeOne/OriginalTopology.lean",
+      "path": "fm/lean/Derivations/Reasoning/GradeOne/OriginalTopology.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e89ab8fe3945c571a3e74afcf3897aff7eac4e94c7c62d92962a8ef80062c9b9",
+      "content_sha256": "de4f1b9b70900b3f39c8c2628584461c8b452ea66c472c3c69d0946c34e13fcd",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/OriginalTopology.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
@@ -46,11 +46,11 @@
     {
       "content_sha256": "1075f465d704a209fbf04916feee6370bd4b65fa0b4ae0698a097bf59a83c6a6",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/Publication/AuthorReview20261023/N004/Lean4/Topology50.lean",
+      "path": "fm/lean/Archive/Topology50.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7cca26ebc212af1a5952a35bf038467e9698293b4b7cbd1145163b22285a4b28",
+      "content_sha256": "fa975d5f44a1c32ea7894bad3852003696636b08f6092b4acf0c554c4d29ae28",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
       "role": "document_reference"
@@ -75,7 +75,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The original connected-clopen theorem replays under its stated topology and original classical host. Every cover of a discrete singleton contains the point on one side. Classifying every clopen predicate there as empty or full decides any proposition. The original theorem uses classical logic.",
   "statement_sha256": "2a5613dbbfc960345dce74898d6cb462c42cbae08218a9cc13022b44cdbf2f5f",

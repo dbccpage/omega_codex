@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/GradeTwo/SourceResults.lean",
+      "file": "fm/lean/Derivations/Reasoning/GradeTwo/SourceResults.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeTwo.SourceResults",
       "receipt_path": "dag/derivations/integration/grade_two_agent_5/SourceResults.replay-2026-11-24.json",
@@ -16,7 +16,7 @@
       ]
     },
     {
-      "content_sha256": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218",
+      "content_sha256": "510164bdd80d8ba36102e683d00df9fa4dae84def51bba0fa0b9a915bba5bc2d",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_two_agent_5/README.md",
       "role": "document_reference"
@@ -24,7 +24,7 @@
     {
       "content_sha256": "f64ff0ca87c216ee8c1f3d43470c827fae69688b1feeba37ced8fff3cd9ec945",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/DendroidalSet.lean",
+      "path": "fm/lean/Archive/DendroidalSet.lean",
       "role": "document_reference"
     }
   ],

@@ -27,7 +27,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -35,21 +35,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "fa5df76fc46849666f3206a9bf15e1d67663686d01dedd6a5181172e1347e7b4",
+      "content_sha256": "71882406d9dbb474674815b1363ea40fc8123fb281c2ae8efd56a021c1ba764a",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/tfq_0604_gs002_so_k_invariant_gauge_rigidity.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "729706350f34eb9b56ccd57ba1f0d9b789e5308ba5d6904d3e39f0c877abf8c4",
       "kind": "local_disk",
-      "path": "code/rust/sciences/physics/quantum_physics/foundations/gauge_selection/gs002_so_k.rs",
+      "path": "code/rust/src/gauge_selection/gs002_so_k.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -86,7 +85,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Local SO(k) invariance forces local l2 Euclidean norms on stalks, while cycle-wise additivity selects outer l1 aggregation.",
   "statement_sha256": "6d66f0546ee184b908844b2e63ad501ccfe6b10b794d32badd3046fd23edeaa5",

@@ -26,19 +26,19 @@
       "target": "bin:check_omega_codex_seam"
     },
     {
-      "content_sha256": "968ec72dc6cb71eddfb1bf1cf40aa2f67617bfe390d40e5dec0424d3f5295f62",
+      "content_sha256": "78f4e20754a8136e79ad8ff5dd4e5e653ce118e1ef445d0c6ea043ca62214c7f",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/one_way_of_seeing/02_glossary.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "9b19d18f455ebb4e36ac2f017846f9131fd42eff4994529b45f49a17ca95d2d7",
+      "content_sha256": "cea6f6bdf07c56ab5875ea61c22f9d652c7fbdcfb85dc94f2368e5c2b97a5b50",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/one_way_of_seeing/seam_slices.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "content_sha256": "ce9a5f11c064e380bac0a4904a80f80025ccd21904acd7ccda2d3a520e802028",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
       "role": "document_reference"
@@ -67,7 +67,7 @@
     "N23",
     "N31"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16116 on the stated terms. Every pair-valued readout on Z[sqrt(2)] satisfying the parallelogram identity and monotonicity along positive scalar rays satisfies Sqrt2Homogeneous. Both integer Pell comparisons and the Archimedean argument use the actual ordered pair carrier. Squaring the first coordinate satisfies the law alone and refutes the conclusion at one. Historical obligation: OWED: Sqrt2Homogeneous g := forall x, g (sqrt2 * x) = 2 * g x on pair scalars (lean/OmegaCodex/Bridge.lean) enters as an admission for an abstract readout or capacity that satisfies the law. Price: one identity for one scalar; it is needed only where the normalized comparison (division by sqrt 2) is used; it is refuted by any readout failing it. Where it is derived: the quadratic readout (DER-85: quadratic_readout_sqrt2_homogeneous); where it is witnessed: the conjugate readout on the 25-pair grid (DER-85: conjugate_sqrt2_homogeneous_on_grid). The ordering argument that would force it for every law-satisfying readout is not written natively.",
   "statement_sha256": "a7edb48c7ab4bf08ed4b8e0073aa7fda012f02363e1f28ba5b8fe6196483e2a4",

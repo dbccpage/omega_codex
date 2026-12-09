@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "6b01823712673fd1ba06e06a75cfd514ab0ea54e9a0c3c9888a69f591ff6f821",
+      "content_sha256": "cc0849747b36215d2b56a38a8b389dd3a2c6494f6ea90013b863fefef755dad0",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_08_categories_hott_operads_chunk_g5_top_z_1.md",
       "role": "document_reference"

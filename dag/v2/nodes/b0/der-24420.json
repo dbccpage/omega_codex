@@ -16,21 +16,15 @@
       ]
     },
     {
-      "content_sha256": "7cca26ebc212af1a5952a35bf038467e9698293b4b7cbd1145163b22285a4b28",
+      "content_sha256": "fa975d5f44a1c32ea7894bad3852003696636b08f6092b4acf0c554c4d29ae28",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
-      "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
-      "role": "document_reference"
-    },
-    {
       "content_sha256": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
       "kind": "local_disk",
-      "path": "fm/lean/DerivationDagQMClosure.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
       "role": "document_reference"
     }
   ],

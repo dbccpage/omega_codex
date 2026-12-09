@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "a5ec3d88a74e039ab95dc85a5a971f9a8578e4c3d7b4a8166e218f9976baf81d",
+      "content_sha256": "79757d9e60e65a587e6a0d5fddf7aeaefcd343e4a9a337af52cfec4c1bf9d3dc",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/PLAN.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f13bdb6a42f8d3bcf94dfbc8886522147c3fa325eb721a070ac571f412093b80",
+      "content_sha256": "98483b39c9a39bbc8d5d8939071df1dbf7108924529b471500da8a0e1a2c1f90",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
       "role": "document_reference"

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3DischargeBase.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3DischargeBase.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3DischargeBase",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_base.json",
@@ -40,7 +40,7 @@
       "target": "test:h3_discharge_base"
     },
     {
-      "content_sha256": "e0e9b5adc97f8d93f5d977acc43fd9590a56d4e4a0478b8c377358c75668ae65",
+      "content_sha256": "632fec7e67aaa083fa2667a375bb835ba225a300a3992cecfb63c551b055010c",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9303_base.md",
       "role": "document_reference"
@@ -68,7 +68,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the base pin carrier, the answer table at round 0 lists the two given states and the answer table at round 1 lists the looped state, and the explored cost of that loop equals the round count. Legal forbids a loop on Bool. given_distinct follows from Legal and one asserted pair. Image, merge, and identification_obstructed_iff are stated on Bool. costA of givenA is 3 and costB of givenB is 4. On the append-only Reach, fewest_changes_lower_A bounds costA by n plus 3 and fewest_changes_lower_B bounds costB by n plus 4. Task: bound the cost of an append-only walk from the two anchors. Comparison class: states reached by appending a fresh atom. Cost: size plus two for each destroyed given. Historical remove and identify steps are not restated one by one.",
   "statement_sha256": "20e6efe695a69d26a9fc751cd53634513968f51c70afaa1d369fbdd926c79d81",

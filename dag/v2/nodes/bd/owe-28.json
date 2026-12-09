@@ -13,13 +13,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "c7d7d55c36f06c09e8acc87b9439f234883df8db80a3fe343feeee8118be1c40",
+      "content_sha256": "617fa8b4f7eb33069416f620447e0ca444b404d3919f246a38d397770a58bfce",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14500_cohomology_stage5.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "53c45dd3f24d8eedd2b8ecf0f2f5d19abb39b0cf4cc6c784d4a3074fbcd2f2d4",
+      "content_sha256": "3759f513a649d40d939ef1eb2cfe6e22ed9ece2df2bc3a5f1d7be9a0c2323c68",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/visible_trace_and_component_gluing.md",
       "role": "document_reference"

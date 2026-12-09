@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/ClockComparison.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/ClockComparison.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ClockComparison",
       "receipt_path": "dag/derivations/06_wdp/clock_comparison/evidence/lean_receipts/clock_comparison.json",
@@ -44,11 +44,11 @@
     },
     {
       "bound_sha256": "e76a5cd2145855dbcdbd72026a64fd5cf68966e75b7d4f33c93ceea775143e09",
-      "crate": "omega_codex_kernels",
+      "crate": "workspace",
       "file": "code/rust/tests/port/wdp.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:port_wdp"
+      "target": "file:wdp"
     },
     {
       "content_sha256": "f2343d525f4d1599c07c7e5fe0003544a1ba4c680dccbec28dff2ef08e79ec28",
@@ -71,7 +71,7 @@
     {
       "content_sha256": "91f0e78a3df8bb20b5638299add88120baf9adf8ddb09043d132c9eb804b2ddd",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Clock_and_Cone.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Clock_and_Cone.md",
       "role": "document_reference"
     }
   ],
@@ -118,7 +118,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Given local clock observers with registered succession, retained rational readouts on a common scale, and declared event matches on a finite connected bidirected graph with antisymmetric comparison offsets, a global additive correction fits all offsets exactly when every closed walk has sum zero. The potential is unique up to a common additive constant, and independent clock-origin changes preserve closed sums and exactness. A three-clock example has pairwise satisfiable offsets 1/2, 1/3 and 1/4 with nonzero cycle sum 13/12. This is a synchronization result for supplied comparisons. Elapsed time on a physical history requires a separate clock law.",
   "statement_sha256": "418ba1577387dcb99913efd43fb8ffe9674e399416d891e9ae9c126a0d42d0dd",

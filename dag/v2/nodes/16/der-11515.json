@@ -94,7 +94,7 @@
       ]
     },
     {
-      "bound_sha256": "7914b05432063a342f1cca8422d07903c9e9d18d11db9fa47f9b942f029a8906",
+      "bound_sha256": "48f926df431f03e45e9dd4c30788e86db615516a82e96dafe8bee3c8ecea1c57",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_finite_field_gauss_norm.rs",
       "kind": "rust_check",
@@ -102,7 +102,7 @@
       "target": "test:test_finite_field_gauss_norm"
     },
     {
-      "bound_sha256": "d81b07a1cf9f6b28a3f2cef07717a67b3f9b30aa33a5c7c9529d3575ab2c7853",
+      "bound_sha256": "7382aaec093ad33d9aba03fc822947b469e76c34a864526e6f4ed0582c15c5b4",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_finite_field_gauss_norm_mutations.rs",
       "kind": "rust_check",
@@ -116,7 +116,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "51b9056783d778775d36af762f52ca7d5c39765b8ea2d012a016b47666c5c3e1",
+      "content_sha256": "9613ef05f70d8010d30ec194363add956915d88f1d4b826f48fd4ad7cbbc3421",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/phase_kernels/finite_field_gauss_norm/README.md",
       "role": "document_reference"
@@ -147,7 +147,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/PhaseKernels/FiniteFieldGaussNorm.lean (core Lean 4.33.0 only, axioms within propext and Quot.sound; imports PhaseKernels.GaussNorm, DER-11501; reconstructed from GRH GaussSumModulusOfLattice.gauss_abs at 40e56bab). Over any finite abelian group FinAbGroup n and commutative involutive domain (StarScalars R, NoZeroDivisors), any quadratic phase F with F(y+w) = F(y) F(w) B(y,w), unit modulus, additive B in the first slot, and F = 1 on rad(B) satisfies normSq (sum F) = n * |rad(B)| (gauss_abs_radical), reducing to n when rad(B) = {0} (gauss_abs_nondeg). Over any odd finite field FinField q (1 + 1 != 0) with nontrivial star-compatible additive character psi (StarAddChar F S), every nontrivial linear sum vanishes (linear_char_sum_eq_zero), every quadratic Gauss sum with a != 0 satisfies normSq (sum_x psi(a x^2 + b x)) = q (quad_gauss_norm_sq), and the q+1 vector families {e_y} and {v_{a,b}: x -> psi(a x^2 + b x)}_b are orthogonal within each family with norms 1 or q (std_inner, chirp_inner_same_basis), satisfy |<u,v>|^2 * q = |u|^2 * |v|^2 across distinct families (mub_std_chirp, mub_chirp_chirp), and satisfy the scaled reconstruction identity sum_b <v, v_{a,b}> v_{a,b}(x) = q * v(x) (chirp_scaled_expansion). Each chirp family is R-linearly independent under q * 1_R != 0 (chirp_linear_indep) and forms an R-basis of R^q with unique coordinates under the explicit scalar-invertibility term S.mul invQ (natMul q) = S.one (chirp_basis_expansion, chirp_basis_unique; std_basis_expansion, std_basis_unique). Records the corrected version of OWE-3003 under the invertibility term and the counterexample to the original general spanning assertion, discharges OWE-3127 in exact zero-float Rust for q in {3,5,7,9,11,13,25,27,49}, and together with DER-11516 (PhaseKernels.PrimeGaussSignLaw) discharges OWE-3123. Inhabited fixtures and countermodels: GF(9) into Z[omega] (gf9_gauss_norm_example, gf9_mub_example), GF(9)/Z[omega] non-spanning counterexample under omega -> 1 mod 3 giving rank-1 reduced chirp matrices (gf9_chirp_entry_mod3, gf9_chirp_not_eisenstein_basis), degenerate-radical countermodel on Z/9 with F(x) = omega^(x^2 mod 3) and B(y,w) = omega^(2 y w mod 3) giving radical size 3 and |G|^2 = 27 != 9 (z9_degenerate_radical_norm_27), plus Rust controls for a = 0, GF(4), GF(8), Z/9, Z/15, extreme i64 coefficients, and reducible polynomials. Six real-Lean statement mutations fail to compile.",
   "statement_sha256": "b0d4336c173cfd18a8fef7b3d35b3becdf70065869a81a781d457f75b2645c45",
@@ -159,7 +159,7 @@
       "label": "Number theory",
       "review_slug": "finite-quadratic-gauss-norm-and-chirp-bases-under-invertibility",
       "role": "primary",
-      "statement_sha256": "267ac51ade78c800647993e9c7b468882ac7fa2546e9b454e34693f239506fd4",
+      "statement_sha256": "b0d4336c173cfd18a8fef7b3d35b3becdf70065869a81a781d457f75b2645c45",
       "system": "MSC2020"
     },
     {
@@ -168,7 +168,7 @@
       "label": "Abstract harmonic analysis",
       "review_slug": "finite-quadratic-gauss-norm-and-chirp-bases-under-invertibility",
       "role": "secondary",
-      "statement_sha256": "267ac51ade78c800647993e9c7b468882ac7fa2546e9b454e34693f239506fd4",
+      "statement_sha256": "b0d4336c173cfd18a8fef7b3d35b3becdf70065869a81a781d457f75b2645c45",
       "system": "MSC2020"
     },
     {
@@ -177,13 +177,13 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "finite-quadratic-gauss-norm-and-chirp-bases-under-invertibility",
       "role": "secondary",
-      "statement_sha256": "267ac51ade78c800647993e9c7b468882ac7fa2546e9b454e34693f239506fd4",
+      "statement_sha256": "b0d4336c173cfd18a8fef7b3d35b3becdf70065869a81a781d457f75b2645c45",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The quadratic phase norm law carries the group and radical terms. The chirp orthogonality and basis expansion have separate hypotheses, including invertibility for reconstruction.",
-    "reviewed_statement_sha256": "267ac51ade78c800647993e9c7b468882ac7fa2546e9b454e34693f239506fd4",
+    "reviewed_statement_sha256": "b0d4336c173cfd18a8fef7b3d35b3becdf70065869a81a781d457f75b2645c45",
     "slug": "finite-quadratic-gauss-norm-and-chirp-bases-under-invertibility",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

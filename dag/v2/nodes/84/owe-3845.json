@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): If the cycle holonomy is 1, no finitely supported Nat-weighted measure on assignments Nat -> Bool with positive total mass has, for every i < n, zero weight on edge-value pairs whose xor differs from b_i. Listed in the legacy claim map tfqm_pfprust_2026-11-11/linalg_homology-1.map.json as linalg_homology-1/tfq2502-no-joint-measure; main carries only a special case or weaker form (DER-155). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "92397ab0fbe0af7f7030d36cd32231f9a270506e05aa35362ab281234ce90006",

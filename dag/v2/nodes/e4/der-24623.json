@@ -16,15 +16,15 @@
       ]
     },
     {
-      "content_sha256": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218",
+      "content_sha256": "510164bdd80d8ba36102e683d00df9fa4dae84def51bba0fa0b9a915bba5bc2d",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_two_agent_5/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "15b846108b96d3345dad5d90ed046c468121e36839a29a57f944080101c04b46",
+      "content_sha256": "32431dcdba7dcf883f2cb851d49ccbd7f11d7d6dc3ba411f38d9b4e4ad1fd419",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CurvatureCochain.lean",
+      "path": "fm/lean/Math/ProjectionObstruction/Curvature/CurvatureCochain.lean",
       "role": "document_reference"
     }
   ],

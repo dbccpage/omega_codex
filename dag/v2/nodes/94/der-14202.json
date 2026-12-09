@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/SuccessionTranslationTotals.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/SuccessionTranslationTotals.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.SuccessionTranslationTotals",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_succession_translation_totals_verification.json",
@@ -43,7 +43,7 @@
       ]
     },
     {
-      "bound_sha256": "d2a7c17a6adebf817b8fc1ac873271ab1e3850b0c9c8bfffac7541de196803d7",
+      "bound_sha256": "759d60d5255559cdd1b4c71307239bcf303340581e6a3109f81f68f43ea1abfc",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_code_universe_stage2.rs",
       "kind": "rust_check",
@@ -51,7 +51,7 @@
       "target": "test:test_code_universe_stage2"
     },
     {
-      "bound_sha256": "0f5f5c79fc777c34c97d6d705732dc1ebcc8b96b16fc0e3e16dea18266db7f0f",
+      "bound_sha256": "c837ec7d9db154464086978f21dc267cd6aab90fac7d192c032149470a414314",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_code_universe_stage2_mutations.rs",
       "kind": "rust_check",
@@ -65,7 +65,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "4b6396ba2c8253ade0a4cb8b22ffe993ce419e1fa7935d569f9e493398a0f6f8",
+      "content_sha256": "2661531921b5d0a7a6cd47038bb038e9f86fae0fe36e7369e32f7950bb304820",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14200_code_universe_stage2.md",
       "role": "document_reference"
@@ -104,7 +104,7 @@
     "N27",
     "N28"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/SuccessionTranslationTotals.lean (structural obstruction and operational specification homomorphism; imports SimulationCycleCollapse, FeedbackRecordCost, and AdmissionCount; dependencies within propext and Quot.sound): Part A (OWE-34) establishes endpoint state readout agreement for fixed encoding enc across all source histories (sim_endpoints_agree), constructs a 5-state MonotoneHost branchHost where two commuting translations sharing enc diverge on tr, step count, intermediate core values, and off-image core values (owe34_fixed_enc_branchHost_nonunique, alongside owe34_regHost_fixed_enc_stutter and owe34_unfixed_enc_occHost_diverges, showing selection data is needed in the unrestricted class and retiring translation_event_list_selection_terms as NEEDED DER-14202), and establishes that run-injectivity on the encoded image is one sufficient condition for unique tr determination (sim_tr_unique_of_runInjective, occStep_sim_tr_unique). Part B (OWE-35) defines totals : RSt -> Totals across all RSt states with zero well-formedness precondition, establishing totals_empty16, totals_potential, totals_mass, totals_swap, step16_to_totals_step across all five Step16 constructors including identify, reach16_to_totals_run, owe35_totals_homomorphism, and rst_lower_and_mass_via_totals (discharging OWE-35 as DISCHARGED_BY DER-14202), while totals_step_oneTerm_identify_gap and totals_step_pair_fibre_gap show that aggregate Step does not lift back to Step16 on reachable well-formed states.",
   "statement_sha256": "5ac18782ee7c3be76db974195095f5d555e141ed11d8873b32a1078a4b7a10cb",
@@ -116,7 +116,7 @@
       "label": "Formal languages and automata",
       "review_slug": "commuting-simulation-event-list-ambiguity-and-all-state-totals-transport",
       "role": "primary",
-      "statement_sha256": "b56b761d93306c60d83a374bfe2e20184bc1fe927f66cc0962e0f320c0a8a646",
+      "statement_sha256": "5ac18782ee7c3be76db974195095f5d555e141ed11d8873b32a1078a4b7a10cb",
       "system": "MSC2020"
     },
     {
@@ -125,7 +125,7 @@
       "label": "Grammars and rewriting systems",
       "review_slug": "commuting-simulation-event-list-ambiguity-and-all-state-totals-transport",
       "role": "secondary",
-      "statement_sha256": "b56b761d93306c60d83a374bfe2e20184bc1fe927f66cc0962e0f320c0a8a646",
+      "statement_sha256": "5ac18782ee7c3be76db974195095f5d555e141ed11d8873b32a1078a4b7a10cb",
       "system": "MSC2020"
     },
     {
@@ -134,13 +134,13 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "commuting-simulation-event-list-ambiguity-and-all-state-totals-transport",
       "role": "secondary",
-      "statement_sha256": "b56b761d93306c60d83a374bfe2e20184bc1fe927f66cc0962e0f320c0a8a646",
+      "statement_sha256": "5ac18782ee7c3be76db974195095f5d555e141ed11d8873b32a1078a4b7a10cb",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Endpoint agreement can coexist with distinct translations. Run injectivity suffices for uniqueness, and the aggregate totals carry the declared steps with separate converse obstructions.",
-    "reviewed_statement_sha256": "b56b761d93306c60d83a374bfe2e20184bc1fe927f66cc0962e0f320c0a8a646",
+    "reviewed_statement_sha256": "5ac18782ee7c3be76db974195095f5d555e141ed11d8873b32a1078a4b7a10cb",
     "slug": "commuting-simulation-event-list-ambiguity-and-all-state-totals-transport",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

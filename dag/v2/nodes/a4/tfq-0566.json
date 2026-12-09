@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/WdpBatch6.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/WdpBatch6.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WdpBatch6",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch6_verification.json",
@@ -45,7 +45,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -53,21 +53,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c78aedc932bdc0c899273799481cbab1633c922479f2965f43894e200a52ae3a",
+      "content_sha256": "de00d0852357230f6c92c871b33a0457b7ce223ccb82db4b7eb024b9b8c77a6d",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0566_wdp_bridge_o01_carrier_cut_genesis.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a873603f0b0c3ee749ac94020c59476f3d2e6e0aca6e429a65c55d938a50e16d",
       "kind": "local_disk",
-      "path": "code/rust/wdp/genesis_and_sn.rs",
+      "path": "code/rust/src/wdp/genesis_and_sn.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -110,7 +109,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For a carrier V with observers obs : I -> V -> B, an irreflexive SeedCut whose related pairs are all separated by some observer exists iff some observer separates two points (carrier_cut_challenge_floor_iff), so an inert observer family admits no such cut (inert_seed_cannot_generate_irreflexive_cut); round 1 of the unary seed tells 0 from 1 and 1 from 2 while 0 and 2 keep one profile (seed_round1_cut_and_residual_collapse). The other theorems recorded with this node are separate WdpBatch6 results (thickened affine cells, meron and toric syndrome adapters, the guarded 3-cube, punctured 2-face holonomy, one asymmetric step cost, receipt verification). Not established here: any energetic or informational cost of a cut, or a cost floor of 2 for irreflexive cuts.",
   "statement_sha256": "13058f276a79961061c81c35701b5bde501fe34ad21ca83c34f13b779c6cfb76",

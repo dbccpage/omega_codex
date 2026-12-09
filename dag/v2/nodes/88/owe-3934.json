@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -24,7 +24,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Specs promise more than ships: C011 48/24/16 hidden, 24 examples vs 32/8/6, 12; TEST_READY lists 64 tests incl. two absent files (57 run). C013-C017 also short. C016 has no CP2 vs S2vS4 case. Legacy source: c011_cycle_rank_ladder_coboundary_repair/TEST_READY.md:1-2; c012_cellular_sheaf_h0_h1/TEST_READY.md:1; c01*/CHALLENGE.md:6; c016_cohomology_ring_cup_products/judge_packet/cases/*. Listed in the legacy claim map legacy_2026-11-10/PFP-44.map.json as PFP-44/packet-counts-and-test-ready-overclaims; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "b360e2dc57d6198ecb61bf49f6fda84d8910d0bc3c0bc8cbee7cb855fb55da0a",

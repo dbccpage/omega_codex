@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Level-2 probe: 288 probes, 728 nodes, 608 edges; only E4 demands at plain roots; every demand answered at two items; 64 LIVE, 16 TWO-KINDED; minima classes 3,6[5],2,4,2,2; no member refused. Legacy source: research/second_engine/engine_probe.py; run_engine.py; receipts/engine.json. Listed in the legacy claim map legacy_2026-11-09/L57-research-19.map.json as L57-research-19/eng-probe; main carries only a special case or weaker form (DER-74 / DER-135). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "989c6c2419101aa399060aa3af6ad39268dfec27163c1ef466fc98619c88337d",

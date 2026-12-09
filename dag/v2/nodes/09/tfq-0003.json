@@ -1,10 +1,15 @@
 {
   "artifacts": [
     {
-      "kind": "lean_decl",
-      "role": "primary_lean_proof",
+      "allowed_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
       "file": "fm/lean/Math/ProjectionObstruction/DualWitness/ZeroGap/TwoComplexes.lean",
+      "kind": "lean_decl",
       "module": "ProjectionObstruction.DualWitness.ZeroGap.TwoComplexes",
+      "receipt_path": "dag/v2/receipts/genesis_evidence_review/two_complexes_lean.json",
+      "role": "primary_lean_proof",
       "source_sha256": "fab5ba8bcf2f450486ea9412108f9ff6c6fa9d0960d9358ead3d266f0cce8ff3",
       "theorems": [
         "phi1_lower",
@@ -13,31 +18,13 @@
         "phi1Cycle_lower",
         "phi1Cycle_attained",
         "cycle_signature"
-      ],
-      "allowed_axioms": [
-        "propext",
-        "Quot.sound"
-      ],
-      "receipt_path": "dag/v2/receipts/genesis_evidence_review/two_complexes_lean.json"
+      ]
     },
     {
-      "allowed_axioms": [
-        "Quot.sound",
-        "propext"
-      ],
-      "file": "fm/lean/Math/ProjectionObstruction/DualWitness/ZeroGap.lean",
-      "kind": "lean_decl",
-      "module": "ProjectionObstruction.DualWitness.ZeroGap",
-      "receipt_path": "dag/derivations/03_finite_obstruction/evidence/lean_receipts/po_dual_witness_zero_gap_verification.json",
-      "role": "related_unit_triangle_proof",
-      "source_sha256": "442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c",
-      "theorems": [
-        "zero_gap_identity",
-        "certificate_optimality",
-        "triangle_witness_is_cocycle",
-        "triangle_weak_duality",
-        "triangle_certificate_optimal"
-      ]
+      "content_sha256": "442f850a07570d66d8725465c37b299f525f80bf8033813b909320d662c9302c",
+      "kind": "local_disk",
+      "path": "fm/lean/Math/ProjectionObstruction/DualWitness/ZeroGap.lean",
+      "role": "secondary_lean_source"
     },
     {
       "bound_sha256": "ea87af8db114cd8a82e7b38d8833c0089ce4a635b266cc095ef2bc4b9f7b7c80",
@@ -48,7 +35,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -56,54 +43,42 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4fba4d885ef2a41fc91307982348957e7c02e04f3123723eda1583037d8dd8a0",
+      "kind": "local_disk",
+      "path": "code/rust/po/finite_signature.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "77a0bee5e5325feb75256f45f9af6e9887dd990bde6cb328d9348b00502f478b",
+      "kind": "local_disk",
+      "path": "code/rust/po/dual_certifier.rs",
+      "role": "rust_implementation"
+    },
+    {
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "eab747b97fb3f60d3d77af7a89895633948a598da3e89e3109466c043c08cb81",
+      "content_sha256": "047175f8d6ca381571aff1c4cd757cb9be2fa858c2c690d240c644d38f82c070",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/tfq_0003_finite_obstruction_calculus_on_a_declared_carrier.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ae6047d776c432ed6ef6817f6384dd3be83b1c0f698f7aaa9f50935fd0770e7d",
+      "content_sha256": "4fba4d885ef2a41fc91307982348957e7c02e04f3123723eda1583037d8dd8a0",
       "kind": "local_disk",
-      "path": "code/rust/po/core_types.rs",
-      "role": "tfq_primary_rust_module"
-    },
-    {
-      "kind": "local_disk",
-      "role": "archived_replay",
-      "path": "dag/derivations/integration/tfqm/two_complexes_replay.json",
-      "content_sha256": "4a61679c763ce77baea91745a17c67e70b8b41bec70d7b25c0e23f5694b88d47"
-    },
-    {
-      "kind": "local_disk",
-      "role": "rust_implementation",
       "path": "code/rust/po/finite_signature.rs",
-      "content_sha256": "4fba4d885ef2a41fc91307982348957e7c02e04f3123723eda1583037d8dd8a0"
-    },
-    {
-      "kind": "local_disk",
-      "role": "rust_certificate_verifier",
-      "path": "code/rust/po/dual_certifier.rs",
-      "content_sha256": "77a0bee5e5325feb75256f45f9af6e9887dd990bde6cb328d9348b00502f478b"
-    },
-    {
-      "kind": "local_disk",
-      "role": "rust_fixture",
-      "path": "code/rust/tests/port/po/finite_signature.rs",
-      "content_sha256": "398597041bd3e778a7c220eab9a3f087c7b482b9d63621aa1e1953daf8164ee2"
+      "role": "tfq_primary_rust_module"
     }
   ],
   "bucket": "DERIVED",
   "claim_alignment": {
-    "status": "MATCHED",
-    "reviewed": "2026-12-04",
     "note": "TwoComplexes supplies both lower bounds and attainments under the written edge and gauge conventions. The Rust fixture checks exact zero-gap certificates on the same data. ZeroGap uses a separate cyclic triangle.",
-    "reviewed_statement_sha256": "73ba49cf1eeb323c13cfb57781a186537083727c92aeab913800dd4affe3c083"
+    "reviewed": "2026-12-04",
+    "reviewed_statement_sha256": "73ba49cf1eeb323c13cfb57781a186537083727c92aeab913800dd4affe3c083",
+    "status": "MATCHED"
   },
   "claim_role": "verification",
   "code": "PGW-FO-CARRIER-SIGNATURE",
@@ -128,7 +103,7 @@
     "parents": [
       "DER-09"
     ],
-    "primary_rust_module": "code/rust/src/po/core_types.rs",
+    "primary_rust_module": "code/rust/po/finite_signature.rs",
     "stage": "03_finite_obstruction",
     "uuid": "da17a26b-624d-5a88-9183-1ef5a3ddf622"
   },
@@ -144,7 +119,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For unit edge weights and integer vertex gauges, the least residual mass is 2 on the filled triangle with edges (01,12,02) and cochain (1,1,0), and 1 on the unfilled cycle with edges (01,12,23,30) and cochain (1,0,0,0). Both minima are attained. The exact rational Rust fixture checks a zero-gap certificate for each complex.",
   "statement_sha256": "73ba49cf1eeb323c13cfb57781a186537083727c92aeab913800dd4affe3c083",
@@ -170,7 +145,7 @@
     }
   ],
   "taxonomy_review": {
-    "rationale": "The claimed triangle and square values are objectives for weighted quotient L1 repair. ZeroGap supplies a certificate on a different triangle with defect (1,0,0) and optimum 1. Read the concrete evidence for each instance before using the registered module as support for the two named values.",
+    "rationale": "The triangle and four-cycle are explicit unit-weight quotient L1 repair cases. Their Lean lower bounds match the supplied repairs, and exact Rust certificates check primal-dual equality on both cases.",
     "reviewed_statement_sha256": "73ba49cf1eeb323c13cfb57781a186537083727c92aeab913800dd4affe3c083",
     "slug": "finite-cycle-l1-dual-certificates",
     "status": "CURRENT",

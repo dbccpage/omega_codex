@@ -24,7 +24,7 @@
       ]
     },
     {
-      "bound_sha256": "4588a35afbd1ab013a5537a261221f3c3d426e9834a6200f2d5fe59f09c02055",
+      "bound_sha256": "9960a98d47bbf43ef030290195f9c573a64824b339a128d6333193947422326d",
       "crate": "checks_g08",
       "file": "code/rust/checks/checks_g08/tests/test_editable_chord_square.rs",
       "kind": "rust_check",
@@ -32,7 +32,7 @@
       "target": "test:test_editable_chord_square"
     },
     {
-      "content_sha256": "a8b2c363a896a8c4d0ca726dfe11f214ea5cd2ffa1ee3e1ea8ae2b530cc3ddd4",
+      "content_sha256": "cfe2f5c4e4a9b4f7b41bc684bec2aa1e63e0bcf22dbf5552c5955c96e8f8382b",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/der_338_hidden_chord_square.md",
       "role": "document_reference"
@@ -62,7 +62,7 @@
     "N28",
     "N30"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Fix four visible outer labels and an editable-edge mask on the binary chord-square of DER-342. The two chord completions have the same finite minimum exactly when their visible side parities differ and each face has an editable outer edge, in which case both minima are one. Cost counts flips among subsets of the permitted edges. No fixed edit repairs both completions. If both completions are feasible, a deterministic minimum-edit policy using a supplied report with decidable equality exists exactly when the report distinguishes the completions. The chord and either full face parity each supply one sufficient bit, while the outer parity is constant across the pair. The report is supplied before the edit, with no feedback or acquisition cost specified. Direct Rust vertex-label search verifies all 512 visible-label and mask pairs and both completions of each pair. The live Lean comparison agrees on every complete minimum-edit set. Both completions are feasible on 392 pairs, exactly one on 104 and neither on 16. There are 144 equal finite minima, all of cost one.",
   "statement_sha256": "b34a6255b2a096639e0b5f447ec8e19bf0c13fd4548b191f1109de157893a81c",

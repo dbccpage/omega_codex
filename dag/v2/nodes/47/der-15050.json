@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/EngineObstructionGate.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/EngineObstructionGate.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.EngineObstructionGate",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_engine_obstruction_gate_verification.json",
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "bound_sha256": "96984439f892170cdd90108ff56e631a26876e433aeeece386ec40b6eef7be77",
+      "bound_sha256": "03104fffbfef42d3cb39992220e7895b937044b88ed84f9af6de55bcc54827d1",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_engine_obstruction_gate.rs",
       "kind": "rust_check",
@@ -58,11 +58,10 @@
       "target": "test:test_engine_obstruction_gate"
     },
     {
-      "bound_sha256": "884276335e5347213d3e42447d00eb316b5f53e4d0f49e63a10d1113f7249266",
+      "bound_sha256": "0ac94634665a89b2b51ba22d16880e9d12913ef088fde2a95b14e3bd3675f3fa",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_engine_obstruction_gate_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_engine_obstruction_gate_mutations.json",
       "role": "rust_check",
       "target": "test:test_engine_obstruction_gate_mutations"
     },
@@ -73,13 +72,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "dd9ac637737a23579f3dda52b9ab792f349fad572092404fb0425d013abb2a69",
+      "content_sha256": "1267a849df3e53acefbbc46703603f59e8802306e634a3c4727df01ace5f2966",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_15050_engine_obstruction_gate.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "01f5cff09867ab2b407eae8c32777c7e2b25f2065001d366d96e99e0158f41c0",
+      "content_sha256": "6fd646a54836477cb2cf12fd473d8b8f365e4f4206a7966d74f1b4221d95f458",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/hypothesis_h_review/README.md",
       "role": "document_reference"
@@ -113,7 +112,7 @@
     "N18",
     "N28"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/EngineObstructionGate.lean (Wave 2 Test 4, claim_version v1; imports Reasoning.ReportClosure, Reasoning.ReportDescent, and WitnessedDifference.LocalGlobalObstructionSchema; dependencies within propext and Quot.sound): formalizes the finite obstruction gate bridging omega_codex DER-14502 / DER-13002..13004 to the live Woland + Hella gate implemented in anomalon PR #1715 (commit bf2add110785df7065f454e35776774e0c5346c9; held-out frozen 60-case benchmark Total=60, TP=21, TN=39, FP=0, FN=0; 544 Rust + 72 pytest passed across 23 files) while keeping OWE-11000 explicitly open pending merge and deployment onto anomalon main. Defines image-scoped deduplicated Factor q a returning none on unseen reports and valid over Empty at n = 0 (factor_empty_over_empty_carrier, factor_unseen_none), lex-first MinResidue q a with mutual exclusion and pair uniqueness (factor_minResidue_exclusive, minResidue_unique_pair), and total constructive Stage B decision decideTable with exact fibre-constancy equivalences (nonempty_factor_iff_fibre_constant, nonempty_minResidue_iff_not_fibre_constant); establishes 3-way Stage A / Stage B separation ensuring Stage A refusals never emit or fabricate Stage B witnesses (stageA_refusal_never_emits_stageB, stageB_total_when_stageA_ok); constructs explicit adapters to ReportClosure.Recoverable, ReportDescent.Descends, and LocalGlobalObstructionSchema.reasoningClosureInstance verified on r12 vs a3 (factor_iff_recoverable_and_descends, adapter_to_localGlobalObstructionSchema, adapter_r12_decideTable); and establishes F_2 parity dual-mask soundness, exclusivity, C_3 and 6x9 Mermin-Peres witnesses, and declared conjunction soundness (dotF2_transpose, parity_dual_mask_sound, parity_solution_dual_mask_exclusive, cycle3_parity_dual_mask_witness, mermin_peres_parity_separation, conjunction_witness_obstruction_exclusive, conjunction_requires_both_positive). Replayed in exact checked Rust verifying pinned git blob 17dab78b:dag/derivation_dag.json SHA-256 and anomalon#1715 provenance with 6/6 killed Lean mutations M01..M06. Review addendum: the local provenance function compares pinned metadata only; it does not read foreign artifacts or re-execute their tests. Stage A in this Lean/Rust adapter is a supplied refusal option. Runtime activation and protected-output binding are separate application obligations. DER-15051 repairs independent certificate resource bounds.",
   "statement_sha256": "a5e5f0cbc93ed1e747158343056f38e098f37f364322b83faf63e33cc00fa6dd",
@@ -125,7 +124,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "image-scoped-factor-or-least-residue-gate-and-fixed-host-replay",
       "role": "primary",
-      "statement_sha256": "e70d1122ff5667e3a2f272a08087fcd84bfcfbe54ec1156748e4cf82bb89d70d",
+      "statement_sha256": "a5e5f0cbc93ed1e747158343056f38e098f37f364322b83faf63e33cc00fa6dd",
       "system": "MSC2020"
     },
     {
@@ -134,7 +133,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "image-scoped-factor-or-least-residue-gate-and-fixed-host-replay",
       "role": "secondary",
-      "statement_sha256": "e70d1122ff5667e3a2f272a08087fcd84bfcfbe54ec1156748e4cf82bb89d70d",
+      "statement_sha256": "a5e5f0cbc93ed1e747158343056f38e098f37f364322b83faf63e33cc00fa6dd",
       "system": "MSC2020"
     },
     {
@@ -143,13 +142,13 @@
       "label": "Communication, information",
       "review_slug": "image-scoped-factor-or-least-residue-gate-and-fixed-host-replay",
       "role": "secondary",
-      "statement_sha256": "e70d1122ff5667e3a2f272a08087fcd84bfcfbe54ec1156748e4cf82bb89d70d",
+      "statement_sha256": "a5e5f0cbc93ed1e747158343056f38e098f37f364322b83faf63e33cc00fa6dd",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The finite image factor and lexicographic conflict witness have exact terms. The linked host result concerns the named held-out benchmark and recorded revision.",
-    "reviewed_statement_sha256": "e70d1122ff5667e3a2f272a08087fcd84bfcfbe54ec1156748e4cf82bb89d70d",
+    "reviewed_statement_sha256": "a5e5f0cbc93ed1e747158343056f38e098f37f364322b83faf63e33cc00fa6dd",
     "slug": "image-scoped-factor-or-least-residue-gate-and-fixed-host-replay",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

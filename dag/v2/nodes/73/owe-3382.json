@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16464. Recovered claim (medium value): On |0>, measuring Z then X gives weights [[1/2,1/2],[0,0]] while X then Z gives all 1/4: sequential measurement order matters; zero-weight conditionals are absent. Read in fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/OrderedSplits.lean (sha256 ad733a29633b), pos_sequential_exact, pos_reverse_exact. A check exists (level_engine/OrderedSplits.lean:pos_reverse_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "37db86f59c860ad65a8fc4f17f200b80606c530402776047197ce367b0f2ef65",
@@ -44,7 +44,7 @@
       "label": "Quantum measurement theory, state operations, state preparations",
       "review_slug": "pauli-measurement-order-joint-tables",
       "role": "primary",
-      "statement_sha256": "74c3c65beaa7f314beff3facef7d1826b647e8a0b5f75e8b9467453be76d35e0",
+      "statement_sha256": "37db86f59c860ad65a8fc4f17f200b80606c530402776047197ce367b0f2ef65",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "pauli-measurement-order-joint-tables",
       "role": "secondary",
-      "statement_sha256": "74c3c65beaa7f314beff3facef7d1826b647e8a0b5f75e8b9467453be76d35e0",
+      "statement_sha256": "37db86f59c860ad65a8fc4f17f200b80606c530402776047197ce367b0f2ef65",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "6258dbe8e7ff4943f1bab1a3bde1a76da0b5769ba5b4f6a2b0c38615572945bd"
     },
     "rationale": "The original obligation and its recorded result both concern pauli measurement order joint tables.",
-    "reviewed_statement_sha256": "74c3c65beaa7f314beff3facef7d1826b647e8a0b5f75e8b9467453be76d35e0",
+    "reviewed_statement_sha256": "37db86f59c860ad65a8fc4f17f200b80606c530402776047197ce367b0f2ef65",
     "slug": "pauli-measurement-order-joint-tables",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

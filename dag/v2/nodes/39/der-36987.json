@@ -15,7 +15,7 @@
       ]
     },
     {
-      "content_sha256": "aabf7ad0cf84bda0c7e138579da79b62a730ae7fc81ca57c0333cca4eda9ec36",
+      "content_sha256": "33dacdcb94e3cc2b1184812b538895f462a81e1ecfc1b6092c64e0611e210a51",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_two_nine_row_follow_up/README.md",
       "role": "document_reference"

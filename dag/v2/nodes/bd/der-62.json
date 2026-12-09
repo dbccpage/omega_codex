@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/GaussianIntQuantumReadout.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/GaussianIntQuantumReadout.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.GaussianIntQuantumReadout",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_gaussian_int_quantum_readout_verification.json",
@@ -63,13 +63,13 @@
       "target": "test:test_wdp_layer6_suites"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
+      "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -162,7 +162,7 @@
     "N30",
     "OQ-07"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 formalization of WitnessedDifference.GaussianIntQuantumReadout (24 theorems, zero sorry, zero Classical.choice): provides finite constructive model discharges across IMG-02 through IMG-10 over Z[i], establishing the two-point Parseval norm identity |z0+z1|^2 + |z0-z1|^2 = 2(|z0|^2+|z1|^2), Born projector norm completeness, 2-adic non-existence of unscaled integer Hadamard (2*a^2 != b^2 for b>0), Weyl-Heisenberg anticommutation XZ = -ZX, 3-basis qubit MUB uniform overlap, Bell state non-zero Schmidt determinant vs product-state vanishing, discrete Noether charge conservation, Landauer 2-to-1 erasure non-invertibility, and self-hosting diagonal negation obstruction.",
   "statement_sha256": "b29bbc2ffa432cb99f24ce37958fdffc10f340bc4db92f25348174ef5d8e897f",

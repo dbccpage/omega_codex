@@ -73,21 +73,20 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "d2f2387600b7b24c80fbeeeafbf0aa65cbf0c8e858e244c5657c144942516188",
+      "bound_sha256": "715ef79f66a0c06e0168dda50eb39602b177a7f477fab44af134934a1687ddc4",
       "crate": "checks_g08",
       "file": "code/rust/checks/checks_g08/tests/test_adjoint_probing_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_adjoint_probing_mutations.json",
       "role": "rust_check",
       "target": "test:test_adjoint_probing_mutations"
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
       "content_sha256": "0c1116a33327f99554989ebaa74ae671583b647c0ba1bd03af8e61b96c73150e",
@@ -96,19 +95,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6e5908373af87fa545b980bfce80ae3213b6cfb7a92347fd185c1ebd3dacbb02",
+      "content_sha256": "55b4c323ad99fb9cb5f788f21b87b8cef601ae9fe4b5f984e902b1ebd5181c45",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/WAVEC_REPORT.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "8ecfdf6c27b5bb66c69118b5ffd5431c5a03b338072ba20abb7925ffba58e849",
+      "content_sha256": "edd96c3491507daad8c82b47e99b1db2c4cb931e784773a331c7e3a814cc278d",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_213_exact_adjoint_probing_gram_kernel_sign_cube.md",
       "role": "document_reference"
@@ -136,7 +135,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/AdjointProbing.lean (core-only reconstruction of LGGR@0b026fa:papers/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean, namespace LGGRVI, whose headline theorems are stated over Rat and whose axiom report records Classical.choice for them; layer formal distinction with an operational specification of a probing construction, no performed witnessing, no physical reading): for every r x c integer matrix Q and x in Int^c, the Gram response Q^T(Qx) vanishes exactly when the observation Qx vanishes (gram_kernel_iff, and for nonzero responses gram_detectable_iff, via the adjoint identity <y, Qx> = <Q^T y, x> (adjoint_pairing), <x, Q^T Q x> = |Qx|^2 (dot_applyGram_self) and the vanishing of a sum of integer squares (vsum_sq_eq_zero)); the response is the action of the symmetric Gram matrix (gram_apply, gram_symm). With the squared observation norm N(x) = |Qx|^2 as the energy oracle (twice the legacy energy), N(x + t d) - N(x - t d) = 4 t <d, Q^T Q x> for every step t (centered_cleared), and for t nonzero the centred probe (N(x + t d) - N(x - t d)) / (4 t) equals <d, Q^T Q x> exactly (centered_directional_identity). Over the full sign cube {1, -1}^c, sum_s s_j s_i = 2^c [j = i] (signSum_prod) and sum_s <s, v> s_i = 2^c v_i (sign_average_coordinate), so for t nonzero the cube average of the centred probe times s_i is (Q^T Q x)_i exactly (sign_cube_recovers). Construction: signCube lists the 2^c sign vectors with entries 1 or -1 (signCube_length, signCube_entries); probeQueries is a list of 2^(c+1) entries x + t s and x - t s (probeQueries_length), but at most 2^c distinct points: x + t s = x - t(-s) (shiftPlus_eq_shiftMinus_neg) and the cube is closed under the sign flip (signCube_neg_mem), so every entry is one of the 2^c minus-points (probeQueries_mem_minus, minusQueries_length; fixture_queries_repeat lists 1, -1, -1, 1 on Fin 1); recover, computed from an arbitrary supplied oracle, depends on it only through its values on the listed points (recover_reads_only_queries), already on the 2^c minus-points (recover_reads_only_minus_queries), and returns (Q^T Q x)_i on the oracle |Qx|^2 (recover_exact). Neither count is a minimum: two queries along the coordinate vector e_i already return (Q^T Q x)_i (basis_probe_recovers), so 2c queries recover every coordinate; no lower bound is stated. Fixtures: on Q = [[1, 2], [0, 1]], x = (1, -1), Q^T Q x = (-1, -3) and the probe along (1, 1) is -4, decided directly (fixture_gram_value, fixture_probe_value), and the cube recovery of coordinate 1 is -3 from the general theorem (fixture_recovers). Negative fixtures: at step 0 the centred probe, the coordinate probe and the cube recovery are 0 where the target is 1 (zero_step_probe_fails); the all-zero oracle recovers 0 where |Qx|^2 recovers -3 (zero_oracle_recovers_zero); read mod 2, the column (1, 1) at x = 1 has Q^T Q x = 0 and Qx nonzero, so the kernel statement uses the order on Int (mod_two_gram_kernel_fails); averaging over the two diagonal signs only returns 2 where the coordinate is 1, so the full cube is needed (diagonal_subsample_fails). Differences from the source: integer data with denominators cleared instead of core Rat (core Rat lemmas pull Classical.choice; a version over the choice-free rational field FiniteHermitianization.Q on main is feasible and not carried), covering rational data only (a rational step p/q needs x, d scaled by q and the oracle by q^2, a remark), no real-valued version; the oracle returns |Qx|^2 and the division by 2t becomes an exact integer division by 4t; the GramSystem structure, whose kernel identity is a field, and its two theorems restating that field are not carried, nor postprocessing_invariance and zero_preserving_accepts_hidden (congrArg and a rewrite) gram_detectable_iff is carried as a corollary; applyGram is defined as Q^T after Q instead of the Gram-matrix action, bridged by gram_apply; the query list, recover, the read-only-queries statements, the repetition of listed queries and the two-query coordinate probe are added (the source states no query count). Cited, not imported: DaggerObserverPairing observerPairing_self_zero_iff_kernel, the same self-null-iff-kernel statement for an observer into two integer coordinates, and InstrumentAdapter gram, |Kv|^2 = <v, K*K v> for a 2 x 2 Gaussian-rational matrix. Admissions: Lean core host; chosen carriers (vectors Fin n to Int, matrices Fin r to Fin c to Int, signs as the integers 1 and -1); integer data standing for rational data after clearing denominators; Int division read only on exact quotients; the energy query oracle as supplied data; the full sign cube, not a subsample; DecidableEq on Fin n. No minimum is claimed. OPEN/OWED: a Rat version over FiniteHermitianization.Q; the rescaling from rational to integer data as a theorem; any lower bound on energy queries (task, comparison class and cost measure not fixed); random or partial sign subsamples.",
   "statement_sha256": "c0fe2b2a4c4d5b61f8d09785b7ff3ad223bc7d36280b1aa9214478378f42cfcc",
@@ -148,7 +147,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "integer-gram-kernel-and-exact-adjoint-probe-reconstruction",
       "role": "primary",
-      "statement_sha256": "f2d3750feb89ab58343175b39947a6d81ced5f3dffda54b5550faac130ec1748",
+      "statement_sha256": "c0fe2b2a4c4d5b61f8d09785b7ff3ad223bc7d36280b1aa9214478378f42cfcc",
       "system": "MSC2020"
     },
     {
@@ -157,13 +156,13 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "integer-gram-kernel-and-exact-adjoint-probe-reconstruction",
       "role": "secondary",
-      "statement_sha256": "f2d3750feb89ab58343175b39947a6d81ced5f3dffda54b5550faac130ec1748",
+      "statement_sha256": "c0fe2b2a4c4d5b61f8d09785b7ff3ad223bc7d36280b1aa9214478378f42cfcc",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The adjoint and sum-of-squares identities equate the Gram and observation kernels. Finite centered and basis probes recover the stated response quantities.",
-    "reviewed_statement_sha256": "f2d3750feb89ab58343175b39947a6d81ced5f3dffda54b5550faac130ec1748",
+    "reviewed_statement_sha256": "c0fe2b2a4c4d5b61f8d09785b7ff3ad223bc7d36280b1aa9214478378f42cfcc",
     "slug": "integer-gram-kernel-and-exact-adjoint-probe-reconstruction",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

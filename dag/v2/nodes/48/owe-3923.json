@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): PO-000 Cor 5.1.A on a supplied finite family: if every member satisfies g <= g*, eta >= eta*, nu >= nu*, a >= a*, then on 0 < t <= nu*/(48 g*^2) every member has defect at least the stated floors. With (g*, eta*, nu*, a*) = (2, 1/2, 3, 1) for N4/N6, the window is 1/64, the edge-local polynomial value is 3/128, and the edge and site floors are 3/256. Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-1.map.json as wdp_functional-1/po000-family-window; main carries only a special case or weaker form (TFQ-0609:short_time_two_site_defect_lower_bound). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "d69bbb9d6630de2a58b525bb6f8698e34b2a445b7813dadeea7d926e738b8542",

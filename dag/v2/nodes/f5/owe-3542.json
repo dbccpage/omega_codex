@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "6abff226d3a09901bb196ac9edd55913ab5027c9714d806fd5a01599882ee22a",
+      "content_sha256": "383031a835f3c79916162a5419127fba91a93f33cc71a96819453d1e9ce33f99",
       "kind": "local_disk",
       "path": "dag/derivations/integration/source_reviews/2026-11-06-original-mss-tower-findings.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6465b62af80e56f23a60b98c4b37574aa5e71024d9d55e5966374379e6df7667",
+      "content_sha256": "5eb9301c9b772fbf98a93a7907a1cf09b13e59506105a675b0e0292ecb41ea87",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_thousand/results.tsv",
       "role": "document_reference"

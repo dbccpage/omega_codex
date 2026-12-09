@@ -5,7 +5,7 @@
         "propext",
         "Quot.sound"
       ],
-      "file": "fm/lean/WitnessedDifference/LggrICarrierKernel.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/LggrICarrierKernel.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrICarrierKernel",
       "receipt_path": "dag/derivations/09_information/der_9121/evidence/lean.json",
@@ -41,19 +41,18 @@
       ]
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
-      "bound_sha256": "18d05f4d1f626533beaade7eb9da63f3415b2d5dc9c8d304a430d1a33cbfbf88",
+      "bound_sha256": "9a25c8d4ae5c932e9a0aa52ea32757ca77028d5342a1c9aca7ea17f2781d1562",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lggr_carrier_kernel.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_carrier_kernel.json",
       "role": "rust_check",
       "target": "test:test_lggr_carrier_kernel"
     },
@@ -72,19 +71,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "fc2c7c9ae15dbc35074e93a6442149180039655863ab4a9b32c0cf2e8c81bf7d",
+      "content_sha256": "b6a00d1edea4829164af9eb2549c71c39dbac7f56794fffa1299fe1e3e3fc902",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9121_lggr_i_e17_carrier_kernel.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "450d74ce9f44a6d67ec6f13e635fc4492bd3c68c63998f1d671017a4d48939b4",
+      "content_sha256": "2606ebeabb4742bcef44036593d91c2f24878a7286177004a6419aa620c225fe",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9121/evidence/source_custody.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "0d42d71e5106a33044308f31380895530f48f5b7a53fa582ffba735aa30b2a73",
+      "content_sha256": "b40c885c8da8b2b62825bd4bac3865465e2b1f934a8489371dc4489adf7fcda7",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9121/evidence/legacy_checker_reference.json",
       "role": "document_reference"
@@ -119,7 +118,7 @@
     "N32",
     "N33"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "E17: equality of two supplied carrier values is exactly the carrier-kernel zero relation and exactly equality of their quotient classes. The source carrierKernelPD, induced evaluator, two source proof texts and both published root/compatibility declarations are preserved unchanged. Existing Omega classOf_eq_iff_zeroRel, unary factor/uniqueness and quotient-subsingleton results support actual mutually inverse source/Omega quotient maps, faithful realized carrier keys and induced Boolean readout factors. Empty carriers have no quotient elements; a constant carrier has a subsingleton quotient, without assuming its codomain is realized or the projection is surjective. Twenty-six active declarations: thirteen axiom-free, eight with Quot.sound only and five with propext plus Quot.sound. Rust and actual Lean compare all 499 projections for domain/codomain sizes 0..4, 6,694 ordered pairs and 6,559 Boolean evaluators. Rust additionally checks three eight-point boundary maps and 768 evaluators. The exact legacy Python fixture is retained in Rust; noncolliding pairs, malformed maps, invalid classes and non-Boolean tables are refused. The alias E17_carrier_cannot_separate_witness denotes only the collision relation; verdict impossibility belongs to I1. No semantic witness classifier, evaluator adequacy or complete publication migration is inferred. Published papers remain unchanged and LGGR deletion remains disabled.",
   "statement_sha256": "02d8426c2af6461160fbbf76cac21e8c26faa34e637f4f939a9a53bab676f53c",

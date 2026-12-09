@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): The tetron R x C cochain complexes over F2 satisfy d1 d0 = 0 and dim H1 = 0 (disk), 1 (cylinder), 2 (torus), with dim H1 = (2 or 1) - chi. Cell counts: 2x3 disk (12,17,6), cylinder (9,15,6), torus (6,12,6). The 8x8 torus has (64,128,64), rank d0 = rank d1 = 63, H1 = 2. The row and column logical generators are closed, with weights 3 and 4 on the 3x4 torus. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-1.map.json as fermion_lie-1/tetron-cochain-betti; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c37129b1a3ab33cc1ebfb4228896765fa7e528b726e36c4c797e65703f80789a",

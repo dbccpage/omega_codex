@@ -56,7 +56,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -64,21 +64,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ae8c3f4fbc23e4a5b287778a673730665794f645de323bf89d01d764b43805a0",
+      "content_sha256": "09052dfe8ccb9f4b57838ded95cbbe2e105515d1d3f3dc434c3c8a4f346ac1f9",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0542_wdp_graph_cochain_host.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7492f168d7b156ae412a0d05ef659ec71b99dd470896c03bb5062811c577136e",
       "kind": "local_disk",
-      "path": "code/rust/wdp/chapters/ch04_cochains_quotients.rs",
+      "path": "code/rust/src/wdp/chapters/ch04_cochains_quotients.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -117,7 +116,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The 1-cochain quotient defect kappa is well-defined and independent of intermediate potential choices.",
   "statement_sha256": "86018d27604c00595605165d5f6d879e1076d2c5cc1ddf6817346fbae9f4cdfc",

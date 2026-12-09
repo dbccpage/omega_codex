@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Networks and circuits as models of computation; circuit complexity",
       "review_slug": "chord-square-face-bits-ignore-vertex-labeling",
       "role": "primary",
-      "statement_sha256": "3770869dc4ddd43eb08ec66b5e7b1157d50fa6bf0512710ef8e4ebce1fcbb647",
+      "statement_sha256": "1d5d4ccac992faaebf8bc4b51c19efdf187496c7b9da197b78c070f8025d785d",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "chord-square-face-bits-ignore-vertex-labeling",
       "role": "secondary",
-      "statement_sha256": "3770869dc4ddd43eb08ec66b5e7b1157d50fa6bf0512710ef8e4ebce1fcbb647",
+      "statement_sha256": "1d5d4ccac992faaebf8bc4b51c19efdf187496c7b9da197b78c070f8025d785d",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "dbf1a41f4c6d433a4f497eceda8ed7a1074b8161766946d04ec5af7a849eb844"
     },
     "rationale": "Changing the labels with the edge assignment fixed preserves each of the two face outputs.",
-    "reviewed_statement_sha256": "3770869dc4ddd43eb08ec66b5e7b1157d50fa6bf0512710ef8e4ebce1fcbb647",
+    "reviewed_statement_sha256": "1d5d4ccac992faaebf8bc4b51c19efdf187496c7b9da197b78c070f8025d785d",
     "slug": "chord-square-face-bits-ignore-vertex-labeling",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

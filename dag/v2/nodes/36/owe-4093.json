@@ -37,7 +37,7 @@
       "label": "Numerical analysis",
       "review_slug": "finite-horner-and-secant-replay",
       "role": "primary",
-      "statement_sha256": "ceb1338b63dc20a7b6df27e72de33248b0a958ae1db51b01a445155fa7702769",
+      "statement_sha256": "8ba90ac358e095fbabfd93a66f33373402b2d753ebddb086ea49bc5190fa33a5",
       "system": "MSC2020"
     },
     {
@@ -46,7 +46,7 @@
       "label": "Real functions",
       "review_slug": "finite-horner-and-secant-replay",
       "role": "secondary",
-      "statement_sha256": "ceb1338b63dc20a7b6df27e72de33248b0a958ae1db51b01a445155fa7702769",
+      "statement_sha256": "8ba90ac358e095fbabfd93a66f33373402b2d753ebddb086ea49bc5190fa33a5",
       "system": "MSC2020"
     },
     {
@@ -55,13 +55,13 @@
       "label": "Inequalities in real analysis",
       "review_slug": "finite-horner-and-secant-replay",
       "role": "secondary",
-      "statement_sha256": "ceb1338b63dc20a7b6df27e72de33248b0a958ae1db51b01a445155fa7702769",
+      "statement_sha256": "8ba90ac358e095fbabfd93a66f33373402b2d753ebddb086ea49bc5190fa33a5",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The 643 rational rows check the Horner remainder, score identity, dyadic bounds and orientation reversal at the tested inputs.",
-    "reviewed_statement_sha256": "ceb1338b63dc20a7b6df27e72de33248b0a958ae1db51b01a445155fa7702769",
+    "reviewed_statement_sha256": "8ba90ac358e095fbabfd93a66f33373402b2d753ebddb086ea49bc5190fa33a5",
     "slug": "finite-horner-and-secant-replay",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

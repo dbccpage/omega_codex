@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "e266b8dd096f163962e27d50eecc905c4e034303e63c8bfee0ea245f76f40ed4",
+      "content_sha256": "0716cae9a96e7834a4269bad65da7c549286ee36ba00f8ed3a45580761d84a3f",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/stake_menu_and_demand.md",
       "role": "document_reference"

@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "5781360b73ab73b0e9efc6aeb5df0942f0ac1894980af627a914870c1608371d",
+      "content_sha256": "03ba3ca7f3358558d53c1c677784f4b4b701309ed181b44977ba37d89c6b2135",
       "kind": "local_disk",
       "path": "code/rust/auth_incompleteness/replay_packet.rs",
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "0c4d181819c75f2861f086835e019a50c8eefd4f9069755d9fff82dcb64e186f",
+      "content_sha256": "848a87c7fc957ec3e2a6c991fbebd76eae7b0f7423fb0f1208eaf0ef13b9db95",
       "kind": "local_disk",
       "path": "code/rust/auth_incompleteness/tests/replay_packet.rs",
       "role": "rust_implementation"
@@ -19,7 +19,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "288b4284598282b2936984dab126d9e835408822e0ccfdc8083527cc2c9962d0",
+      "content_sha256": "bdb6e6517f73f21cb0203a55b9ecc0f751ad16b9e5ee6bf74b145cac276510f9",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/owe_4264_auth_incompleteness_replay_audit.md",
       "role": "document_reference"
@@ -43,7 +43,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): AIT-G3: concrete SHA-256 replay packet with 23 unit cases and 21 rejected mutations Read in dag/derivations/integration/recovered_sources/2026-11-06-authorization-incompleteness/authorization_incompleteness_theory_claim_ledger.md (sha256 2f6a9075292e), Ledger row AIT-G3. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "6336153bbf58468c3332d1a9c4ed5f9a42248b6e4ab25ac86aa688743775fe69",

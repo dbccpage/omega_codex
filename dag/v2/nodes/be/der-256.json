@@ -70,7 +70,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "0694142a9ecd0579e649592da9dd3c840669a9322a46c1c2a6be1783cd4a0c6e",
+      "bound_sha256": "bc38de402df4023feaeb686aaf675843740b7556286213616c43439bbf79ae3e",
       "crate": "checks_g08",
       "file": "code/rust/checks/checks_g08/tests/test_groupoid_coordinates_mutations.rs",
       "kind": "rust_check",
@@ -78,7 +78,7 @@
       "target": "test:test_groupoid_coordinates_mutations"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -106,7 +106,7 @@
     "N13",
     "N27"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/GroupoidCoordinates.lean (core-only reconstruction of TFQM@127b1519ded2786543d727ecb666dcdf079c1795:code/rust/quality/category_homology/proofs/FiniteGroupoid.lean, a Mathlib file, and of PFP@8050c66900899771766f33e8f5fdd200b7dd9120:code/rust/core_category_theory/src/finite_groupoid.rs; layer formal distinction, no physical reading): for a groupoid Grpd (dependent arrow types, diagrammatic composition, five laws) being joined by an arrow is an equivalence relation (related_equivalence); for connectors px : R -> x, py : R -> y given as data, coordinate px py f = (px then f) then py^-1 and reconstruct px py h = (px^-1 then h) then py are mutually inverse (reconstruct_coordinate, coordinate_reconstruct, coordinateBij, coordinate_injective, coordinate_surjective), so Hom(x, y) is in bijection with Aut(R) computably; coordinates send identities to the identity, composites to products in the same order and inverses to inverses (coordinate_identity, coordinate_composition, coordinate_inverse), and changing connectors translates coordinates on the left and right (coordinate_change_connectors). All parallel arrows x -> y are equal iff Aut(R) is a subsingleton (thin_from_root, root_from_thin); with connectors from R to every object the groupoid is connected-thin (nonempty, exactly one arrow between any two objects) iff Aut(R) is a subsingleton (connectedThin_iff_root), and a groupoid with no objects is not connected-thin (not_connectedThin_of_empty). Table presentations (objects Fin nObj, arrows Fin nArr, src, tgt, ident, comp, inv) have a decidable law set; a lawful table gives a groupoid (Table.toGrpd), the admission returns it exactly when the laws hold (accept_isSome_iff, accept_eq_none); on a lawful table the Rust coordinate p_y^-1 g p_x lies in the root isotropy and is injective (table_coord_isotropy, table_coord_injective), and the Rust is_connected_thin criterion holds with connectors as data (table_connectedThin_iff). Bridge to DER-02: the action groupoid of C2 on Bool is connected-thin from c2Act_free, and every arrow x -> y is c2Displacement x y, recovering the forward direction of c2Displacement_unique from thinness (c2Action_connectedThin, c2Action_hom_eq_displacement). Fixtures: S3 as one-object groupoid, lawful and non-abelian (s3_laws, s3_nonabelian); two-object groupoid with S3 arrow sets, |Hom(0,1)| = |Aut(0)| = 6, the six coordinates of Hom(0,1) are the six elements of Aut(0), a composition instance on non-commuting coordinates, not connected-thin (s3Pair_laws, s3Pair_connectors, s3Pair_counts, s3Pair_coordinates_distinct, s3Pair_composition_instance, s3Pair_not_connectedThin); three-object thin pair groupoid connected-thin (pair3_connectedThin); C3 lawful, not connected-thin (c3_not_connectedThin). Negative fixtures: two objects with identities only have trivial Aut(0) but are not connected-thin, so connectors cannot be dropped (discrete2_rootThin_not_connectedThin); the idempotent monoid {1, z} and C3 with identity inverse are refused (monoidZ_refused, c3BadInv_refused). Differences from the sources: coordinateEquiv (noncomputable, Mathlib Equiv) is a computable pair of functions with both inverse laws; the classical checks are a decidable law set; the legacy empty_not_connected_thin (a statement about 0 = 1 on Nat) is restated on an actual empty groupoid; removal_progress is not carried. Admissions: Lean core host, Fin carriers with total composition tables read on composable pairs, connectors as data, DecidableEq on Fin. No minimum is claimed. OPEN/OWED: the Rust deterministic component search, matrix_coordinates as a full map, the dagger structure, and the simple complex groupoid-algebra criterion.",
   "statement_sha256": "0b75af4eed7570e8b5b844a5d53c6ec61b601e863bfbd73ee47a271f50955f4b",
@@ -118,7 +118,7 @@
       "label": "Category theory; homological algebra",
       "review_slug": "groupoid-arrow-coordinates-using-supplied-root-connectors",
       "role": "primary",
-      "statement_sha256": "fb82e6ce3771b8ff96b28821d139a40a9bf6a08c4c7b577636ff8056eea2504f",
+      "statement_sha256": "0b75af4eed7570e8b5b844a5d53c6ec61b601e863bfbd73ee47a271f50955f4b",
       "system": "MSC2020"
     },
     {
@@ -127,13 +127,13 @@
       "label": "Group theory and generalizations",
       "review_slug": "groupoid-arrow-coordinates-using-supplied-root-connectors",
       "role": "secondary",
-      "statement_sha256": "fb82e6ce3771b8ff96b28821d139a40a9bf6a08c4c7b577636ff8056eea2504f",
+      "statement_sha256": "0b75af4eed7570e8b5b844a5d53c6ec61b601e863bfbd73ee47a271f50955f4b",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Given the root connectors, arrow spaces are explicitly in bijection with root automorphisms, preserving composition with the stated changes of connectors.",
-    "reviewed_statement_sha256": "fb82e6ce3771b8ff96b28821d139a40a9bf6a08c4c7b577636ff8056eea2504f",
+    "reviewed_statement_sha256": "0b75af4eed7570e8b5b844a5d53c6ec61b601e863bfbd73ee47a271f50955f4b",
     "slug": "groupoid-arrow-coordinates-using-supplied-root-connectors",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

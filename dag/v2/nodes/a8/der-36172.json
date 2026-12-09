@@ -75,7 +75,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "A quantity preserved by every passage event retains its genesis value at every reachable state. The occurrence-distinctness invariant excludes the duplicate fixture.",
   "statement_sha256": "5491b8716c60d8d1126c85195d2a57b9067d5236360657acbe2ed87f264e5522",

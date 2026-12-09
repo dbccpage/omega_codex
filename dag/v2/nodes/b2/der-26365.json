@@ -24,31 +24,31 @@
       "target": "test:grade_two_fixtures"
     },
     {
-      "content_sha256": "d384088833193a096f061e1a9def48fa86a3e423a519c6c2d60b629a558f659a",
+      "content_sha256": "6ee754792360df14f424f504fbcd4f0065cd174a5c193cf3ce911b6bccc4baab",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "cd08d8f0de85244f483b5fb96c548ff6db141207ab2e23acc374a65953f554a5",
+      "content_sha256": "4f7e428f9d162dd5b4edb7725d444029d44e67b88e946e4ffaf3f8f887ffe973",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/units/PFP-48.map.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e6f69ba6d23a27092e0b42614579f8ea7515c3469f83c328c15a4215de665f9c",
+      "content_sha256": "77ee76e3551996f9e31fb6dbef7d9e1ed45f497087777cd1e3c21afbd39eec23",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade2_agent4/fixtures/c043_poison_04.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e8b36f240b9bda45de7558f0a4fafa3508fbb9911cca117d581d306eae45c26d",
+      "content_sha256": "c5ecf37be84f553da88e3f60af69b406dc14065933e2b1d1c101c2bf0ddc8af0",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade2_agent4/fixtures/w23.cnf",
       "role": "document_reference"
     },
     {
-      "content_sha256": "83aa8beecaf3a5d112da10c5db52c29b5ff657887271bfe222af90ca1c0ce9e5",
+      "content_sha256": "9a13c2e3c8267c4367407fd241ad2850038035662be57688046b9f8acd23eee7",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade2_agent4/fixtures/w23.drat",
       "role": "document_reference"
@@ -79,7 +79,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "W(2,3)=9 by six avoiding words of length eight and none of length nine, with the pinned binary CNF independently refuted by a checked DRAT trace.",
   "statement_sha256": "beac1fe8ed2e9ca61753a79d360abe59fdfe1dea791dfbce1abbcba9479c168c",

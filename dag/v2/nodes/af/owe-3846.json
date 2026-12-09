@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): For a prime p, let phase space be Z_p x Z_p with symplectic form w(u,v) = u.q*v.p - u.p*v.q mod p. The p+1 lines through the origin, {q=0} and {p = m q} for m in Z_p, are isotropic (w = 0 on each line). Each line minus the origin has p-1 points, and these p+1 punctured lines partition the p^2-1 nonzero points. Points on one line pairwise commute, i.e. w = 0. These are the p+1 commuting bundles behind the Wootters-Fields / Weyl-Heisenberg construction of p+1 MUBs in dimension p. Listed in the legacy claim map tfqm_pfprust_2026-11-11/mub_numbertheory-0.map.json as mub_numbertheory-0/weyl-isotropic-ray-partition; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ab7d04cc2007cb68546c0d9e8824991008c3600e30a55a4c0d5ad120c040e3c9",

@@ -3,11 +3,11 @@
     {
       "content_sha256": "9dcc2a4e73620c8946b309e3a862f33f13a7f1f32c640afe0fa7bca19db4cc93",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "two-and-three-point-local-global-fixtures",
       "role": "primary",
-      "statement_sha256": "1c6906002cd367e69c3338ba44866fdf76212b5e72ed941371401231f9c6f11f",
+      "statement_sha256": "30b1b230e7bfd342a9be7eb565ef598084cb128291e40766d24e32fb8746ef8d",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "two-and-three-point-local-global-fixtures",
       "role": "secondary",
-      "statement_sha256": "1c6906002cd367e69c3338ba44866fdf76212b5e72ed941371401231f9c6f11f",
+      "statement_sha256": "30b1b230e7bfd342a9be7eb565ef598084cb128291e40766d24e32fb8746ef8d",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "04bb3b6d4437995a64b30c6fb6a0f9df567b93062ffd818237ae7f22cf21c98a"
     },
     "rationale": "The two-point fixture satisfies the declared LGGR test with differing linked verdicts. The fully related three-point fixture fails the supplied test.",
-    "reviewed_statement_sha256": "1c6906002cd367e69c3338ba44866fdf76212b5e72ed941371401231f9c6f11f",
+    "reviewed_statement_sha256": "30b1b230e7bfd342a9be7eb565ef598084cb128291e40766d24e32fb8746ef8d",
     "slug": "two-and-three-point-local-global-fixtures",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

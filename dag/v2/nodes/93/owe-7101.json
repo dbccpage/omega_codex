@@ -9,19 +9,19 @@
       "target": "test:test_snf_retirement_m3"
     },
     {
-      "content_sha256": "361d1b4828866c6bdd9c3d96fba652dc20071969a75c71787ac55e3a615be6fd",
+      "content_sha256": "ec1ddb35b699d2075a2bb9a75f769173dd92b5bbdb139e072fec3c1251bd3d73",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/m3_derivation_contracts.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f13bdb6a42f8d3bcf94dfbc8886522147c3fa325eb721a070ac571f412093b80",
+      "content_sha256": "98483b39c9a39bbc8d5d8939071df1dbf7108924529b471500da8a0e1a2c1f90",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b13f85e26cb1cc6eb5933388a5e667dfe176d752a0512797edae1b475515d316",
+      "content_sha256": "2e2d1de0a9152471341e3f91e979985c3e6bb90086cf9cb0465b9c867bd3076e",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/passage_and_face_matches.md",
       "role": "document_reference"
@@ -45,7 +45,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The contract nf.derivation.aonf declares this proof obligation, whitespace collapsed: id aonf.proposal_is_not_execution, status upstream_theorem, ref 19L57G1, section lean4/Derivation/PrimitivePassage.lean. The declaration does not discharge the obligation. unlicensed_fixture exhibits proposed extensions after funding, and proposal_not_execution leaves the state unchanged when the license is absent. Discharged by DER-250.",
   "statement_sha256": "2da8888e42a3ebee92644335329ebeaa45f32230a3376c7e5557f0c53dc79efe",
@@ -75,7 +75,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-250",
       "edge_note_sha256": "083e975ed78e22025565371a4abb87ad272efc2bb3e6bd077f0504641ebe7011",
-      "statement_sha256": "104112c9cbfc258209d1537d84935dcc27899b91ccb545f9dd9d24ebd92ebe89"
+      "statement_sha256": "c9ffbe749ac0dcbac3fd21f4d6aff0b2f333a603107f3be9706a554fef00e508"
     },
     "rationale": "Applying the declared add-column event without its license leaves the state fixed, even when there is a funded proposal.",
     "reviewed_statement_sha256": "2da8888e42a3ebee92644335329ebeaa45f32230a3376c7e5557f0c53dc79efe",

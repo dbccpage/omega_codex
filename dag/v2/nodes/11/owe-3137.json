@@ -1,19 +1,19 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "content_sha256": "1b199f291b6a1e61871aa005d1413248e78a217175172fdbe5653c81ed32bc83",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_100/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6756d532994eb0351585aace8821073a4380f800789158baa5775e91f24f4f29",
+      "content_sha256": "1fcb02cbc36ca312fcf8b1a0dd41bddd0c438493ccac8ccb90650c1086355d42",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_100/results.json",
       "role": "document_reference"
@@ -37,7 +37,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): Over Q(i): a weighted Kraus family (w_k >= 0 rational, K_k d_out x d_in) is admitted only when sum_k w_k K_k* K_k = I exactly (a 1/10^30 defect is refused). Its Choi matrix J = sum_{i,j} E_ij (x) Phi(E_ij) is Hermitian, PSD by exact LDL* and has Tr_out J = I. Conversely every such J yields a weighted Kraus family from its LDL* pivots and columns (constructive Choi theorem), with Kraus rank = rank J, and any two Kraus families with the same Choi matrix give the same channel on all matrix units (orthogonal remix U = [[3/5,4/5],[-4/5,3/5]] and zero padding keep J). Stinespring V = sum_k sqrt(w_k) K_k (x) |k> exists over Q(i) only when every weight is a rational square; otherwise it is refused, and the weighted dilation is used. Rectangular channels (trace C^2 -> C^1 with Choi I_2; an isometry C^2 -> C^3) are covered. Listed in the legacy claim map tfqm_pfprust_2026-11-11/pfp_quantum-1.map.json as pfp_quantum-1/exact-cptp-kernel-qi; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "4a4458a4f62791656ceceff0416d08a13365c1bba94474ea08924dfde1e04543",

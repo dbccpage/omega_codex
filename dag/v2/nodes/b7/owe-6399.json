@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-36399. The pinned run_self_test supplies literal arguments to H1 through H13 and packs their verdicts into the report. Its first two controls include accuracies 0.40 and 0.65 and stages 1, 3, 5 and 8. The separate H0 path consumes a gate receipt. The H1–H13 self-test establishes evaluator plumbing only. Historical intake: Recovered claim (low value): run_self_test feeds hard-coded numbers (e.g. acc 0.40 vs 0.65, stage {1:.45,...,8:.72}) to H1-H13; its report checks evaluator plumbing, not the hypotheses. Legacy source: workflows/wf22_certified_cost_ladder/pilots/certified_ladder/hypothesis_evaluator.py:CertifiedLadderEvaluator.run_self_test. Listed in the legacy claim map legacy_2026-11-10/PFP-56.map.json as PFP-56/evaluator-self-test-placeholders; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "2ee4987cd7965698cf1b4a4d45ec3f64e543423bb0d0e773c53314e44b7742a3",

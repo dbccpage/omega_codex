@@ -30,7 +30,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -38,21 +38,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d908439f188d8ff80a4c09cec314b2de69ba5a4667553922052cd619e3c5ff69",
+      "content_sha256": "f2809dfc4c4713d1900f28e48f9133ee2b4bbdfe993635cbc064599be97a833a",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0595_wdp_ch18_quantum_reconstruction_classical_corner.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "05878c6abccf8846f597d5a8eb4182f0342cfb6bdd2cbcaa2aaf4f3c9ea9507c",
       "kind": "local_disk",
-      "path": "code/rust/wdp/chapters/ch18_quantum_audit.rs",
+      "path": "code/rust/src/wdp/chapters/ch18_quantum_audit.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -92,7 +91,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "A signed negative indicator has no nonnegative classical realization, the PR value exceeds the squared quantum bound on stated integers, and a readout factors through a surjective report exactly when it is constant on report fibres. Not established here: that a column-stochastic matrix with a column-stochastic inverse is a permutation matrix (no matrix appears in the cited types; ClassicalCorner checks only the converse direction for the two 2x2 permutation matrices).",
   "statement_sha256": "5808a44907ae7b0f9c265c2816ed148178ca621f5baea4bf3926855bf5eb50f8",

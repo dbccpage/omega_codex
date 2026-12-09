@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "99d4209a745f8de68981f606d8f318199d95904b6ba67b6b8588ea2f3dad2fa2",
+      "content_sha256": "3fd90424179d9131f4cbf3f9d9cef829b43a7dbf236511a3be82d51d847f2bc2",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/gravity/der_12700_box_regge_action.md",
       "role": "document_reference"

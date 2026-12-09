@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): If x, y in Q with x^2 + y^2 = 1 and (x + i y)^n = 1 for some n > 0, then x + i y is one of 1, -1, i, -i (circle_torsion_iff); consequently every finite subgroup of the unit Gaussian rationals lies in mu_4, a cube root of unity on the rational circle is trivial, the torsion exponent divides 4, and (3/5, 4/5) has infinite order. Listed in the legacy claim map tfqm_pfprust_2026-11-11/genesis_computation-1.map.json as genesis_computation-1/rational-circle-torsion-mu4; main carries only a special case or weaker form (TFQ-1026). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "1cd8f05073cd9f4e9c20096862ed706f99c855b998506decb61a8ed79126e740",

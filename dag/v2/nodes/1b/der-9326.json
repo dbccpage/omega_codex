@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3DischargeTwentyfifth.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3DischargeTwentyfifth.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3DischargeTwentyfifth",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_twentyfifth.json",
@@ -39,7 +39,7 @@
       "target": "test:h3_discharge_twentyfifth"
     },
     {
-      "content_sha256": "7bcc57b053cb80a663a619baae2237a83acfd6d805895918f7ffe0acf035721d",
+      "content_sha256": "0a5c1f516530798e719ada0782cdf756ac582fb9815f9778fc857ea7533bf5f4",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9326_twentyfifth.md",
       "role": "document_reference"
@@ -67,7 +67,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the twenty-fifth pin carrier, a rename sends one table entry to the renamed entry, the record of a triple is that triple, and a rename keeps the blind bit. For n from 2 through 6 the shipped pair count is n times (n - 1) divided by 2 and the cone rank equals the pair count of n - 1. On this table nothing is filled, and the pinned cost, 3 plus the minimum over integer gauges of the shifted absolute sum of all nine entries, is 5: the gauge (0, 0, 1) attains 5, gauge zero gives 7, and two gauge-invariant pair sums give the lower bound 5. The value 6 is 3 plus the absolute record triple, a statistic of the record. A term count reaches another exactly when the other count is positive or both are zero. Task: the fewest changes to this table's result with nothing filled. Comparison class: every integer gauge on the three terms, and those six values of n. Cost: 3 plus the shifted absolute sum over all nine entries, and the cone rank on those n. The zero-loop rank stays DER-9302. Equality with Phi_1 is OWE-37, discharged by DER-11300 for antisymmetric tables only; this table is not antisymmetric, so only the identity at each gauge and the lower bound of DER-11300 apply.",
   "statement_sha256": "d8b23e73ebd6e50daffa2b65dc85c88a52bc0cf8b3e7957f84ffb8a5fb7f2d2f",

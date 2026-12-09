@@ -20,19 +20,18 @@
       ]
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
-      "bound_sha256": "afecfc46fa6c09df70f209977a3d996c52f7acfd56d299119c4868fca60f932e",
+      "bound_sha256": "1168ad9bf2de140713d25558692f5a65799a5e516ccd87d972265cb309c495de",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lggr_two_rate_dashboard.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_two_rate_dashboard.json",
       "role": "rust_check",
       "target": "test:test_lggr_two_rate_dashboard"
     },
@@ -51,13 +50,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "093619927dc1ec7e74a5889414f0e9c3756544f20363b3615bd9d6e2c7138c17",
+      "content_sha256": "4beef1b83ec98d82fc529ca7e271be1f80612e4d90f7f317273d028b867c6d36",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9113_lggr_i_e9_two_rate_dashboard.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ce291894a924500fe83af4bbcd5b5b3160dd1c0bfea922c3fc2259a5f55a24c0",
+      "content_sha256": "6e2a3744f73afdfcaa04f741abbc165add316468f9820607fcdacbca0ccc2356",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9113/evidence/source_custody.json",
       "role": "document_reference"
@@ -89,7 +88,7 @@
     "N28",
     "N29"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The exact published ordered clean and cancelling lists each have length two, local pass count one, global pass count one and signed defect sum zero, while their EGD, NGD, PGD and ZDR counts all differ: the packets are (0,0,0,2) and (2,1,1,0). Thus the equal normalized pass rates at their common positive length do not determine the defect packet. Both source fixture definitions, all five source leaf proofs and the complete eight-conjunct root statement/delegation are retained after LF normalization. Exact maps identify current Omega sampleD and sampleC, and a second derivation reuses all eight conclusions of dashboard_rates_countermodel in the reversed witness orientation through E1/E2/E6 adapters. All nine active Lean declarations are axiom-free. Rust combines independent Boolean class counts and signed nonzero-occurrence counts, comparing all eight actual profile values for 73 ordered lists of lengths zero through two, then all eight conclusion bits for their 5329 ordered pairs. Actual Lean source/Omega execution agrees, finding 72 complete witnesses and 729 equal dashboards in that bounded census. Sixteen corrupted tables and eighteen false Lean variants are rejected, including each root conjunct and both fixture definitions. Empty-list checks concern counts only. No empirical evaluator adequacy, minimality, nonbinary input or complete publication-migration claim is made.",
   "statement_sha256": "767d6c03406283dbe6567412f25aa396f996477ac58406baf10447206bdf458c",

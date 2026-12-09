@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/WdpBatch4.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/WdpBatch4.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WdpBatch4",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch4_verification.json",
@@ -56,7 +56,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -70,21 +70,20 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "94664e442a9d521613e78c287912c9323c8daf923c15a86c168768217ef51663",
+      "content_sha256": "ad1b4e8a155259e06ee6e0d7b253f7a4b59c144727994cfc4f896d9817f9d793",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0556_wdp_bridge_report_fiber_observer.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "15aba8624a7c5fd037f577ff074e5c093df00806f3ed33e3efd46cdd1f009a37",
       "kind": "local_disk",
-      "path": "code/rust/wdp/observer_completion.rs",
+      "path": "code/rust/src/wdp/observer_completion.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -121,7 +120,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Observation decoders descend to quotient report spaces if and only if they are constant on repair equivalence fibers. Decoders descend to quotient reports iff constant on fibers; multisets and final states exhibit mutual information loss.",
   "statement_sha256": "b838974c718884233c6269ea272de587f0bbb500c5058e065ecf77f871e5e172",

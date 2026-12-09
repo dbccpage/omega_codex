@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Number theory",
       "review_slug": "reduced-log-prime-form-vanishing-and-nonvanishing",
       "role": "primary",
-      "statement_sha256": "d40e379d35bc8af9b5acc1d97672bd9d66da34aa8cba3325779362bcb6943707",
+      "statement_sha256": "b416dfd7413d509eb1bb64813b158ff6d974b6626e0d421a3489e0e1321a8287",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Communication, information",
       "review_slug": "reduced-log-prime-form-vanishing-and-nonvanishing",
       "role": "secondary",
-      "statement_sha256": "d40e379d35bc8af9b5acc1d97672bd9d66da34aa8cba3325779362bcb6943707",
+      "statement_sha256": "b416dfd7413d509eb1bb64813b158ff6d974b6626e0d421a3489e0e1321a8287",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "e427b824aa3129973099602863826bd36075eddaa5d12e062ee92f968bfbdcf2"
     },
     "rationale": "Vanishing of all reduced numerators gives the zero form. The nonvanishing conclusion uses a nonzero reduced coefficient and the reduction theorem terms.",
-    "reviewed_statement_sha256": "d40e379d35bc8af9b5acc1d97672bd9d66da34aa8cba3325779362bcb6943707",
+    "reviewed_statement_sha256": "b416dfd7413d509eb1bb64813b158ff6d974b6626e0d421a3489e0e1321a8287",
     "slug": "reduced-log-prime-form-vanishing-and-nonvanishing",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -1,15 +1,15 @@
 {
   "artifacts": [
     {
-      "content_sha256": "f2a514bc76fff4c76263eeb9a230d181bcb23f9f499fac9035a66e4e445b78e4",
+      "content_sha256": "fdfd8a27c8055248db39bceb07c787142e557849b10d6b87826d681c3685def2",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10556_guarded_query.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "N14"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The process CPU clock, named refusal enumerations, the 65536-row partition search, the 262440-row guarded replay beyond the product 262440, the optimal query search beyond the recorded ticks, and the intervention search that returns initial error 7 are not finite Bool or Int identities in CognitiveWarfare.GuardedQuery. They stay owed. Prefix numerals are DER-10556. Query numerals are DER-10557. Planner and latency numerals are DER-10558. The query budget stays at DER-152.",
   "statement_sha256": "9278ceae1f48908fca61a7e6193ebda6e1dbeb0301e3fa3b10abd325fe701009",

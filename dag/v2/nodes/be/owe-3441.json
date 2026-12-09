@@ -3,7 +3,7 @@
     {
       "content_sha256": "95d8ea763628b04f6f225d5c10afe3092d7c13fdf7438b1c0cf96dd7fb51869a",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/TransportIdentities.lean",
+      "path": "fm/lean/Archive/TransportIdentities.lean",
       "role": "document_reference"
     }
   ],

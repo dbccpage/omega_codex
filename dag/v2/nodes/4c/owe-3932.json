@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): On the coordinate 4-simplex (vertices 0, e1..e4 in Z^4): every one of the 10 triangle bivectors B = u ^ w has Pfaffian 0 (simple). The sum of any two face bivectors of one boundary tetrahedron is simple (they share an edge). Exactly 15 of the 45 hinge pairs have a non-simple sum (Pfaffian != 0), for example [0,1,2] + [0,3,4] with Pfaffian 1. Each tetrahedron closes (alternating sum of its four face bivectors = 0), and the chain boundary d3 d4 = 0. The fields coordinate hinge area 1/2, outer area^2 3/4, Regge action 1/4 turn and Cayley SO4 trace 16/5 are literals. Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-1.map.json as wdp_functional-1/pentachoron-bivector-simplicity; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "45ec77aeb56ce6d7d4b84aa6bdd3461ace7fbfa7149381361b674b3ad706c34c",

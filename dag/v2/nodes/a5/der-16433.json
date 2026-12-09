@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/ProjectorSectors.lean",
+      "file": "fm/lean/Derivations/Reasoning/ProjectorSectors.lean",
       "kind": "lean_decl",
       "module": "Reasoning.ProjectorSectors",
       "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/ProjectorSectors.json",
@@ -19,7 +19,7 @@
       ]
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "With one weight D and all others zero, the weighted exponent sum is Db. For positive D the pure system’s log-prime form vanishes.",
   "statement_sha256": "2b45b30dd97846bac044e587830bf6ee8dfb11c46c29c0e3a01625e886d56f92",

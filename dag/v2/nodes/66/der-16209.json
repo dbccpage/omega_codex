@@ -27,12 +27,12 @@
       ]
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "2adffbeeeeca9a8ab89f0b4f99e8405cfdcf44e6528c5c99b22f4ecf950cfe58",
@@ -41,19 +41,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "a4e543ed8a93a4dfd59d6274dca1d5866824462349ca38f27989cca239844fb1",
+      "content_sha256": "e62188de76255e3fd34e248e13b86ed2b687d29291dd89a6cb1e7009e972ab50",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/geometry.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "0ca31a666185dcda8ee3f9df48ffea44d81b950955d85cd728b360b8e4f2b144",
+      "content_sha256": "fbbdc50e6774652b00b71fdce374ab4cb63eab471d08e9199b5dbc52c09e1b38",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16209_bloch_decay.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "2b795f95d790ab3c6184359016d09a689fad84802d728f54bea4149a5ade8172",
+      "content_sha256": "70d9cb06562f632f0b7b129fad74797a32675cc6dfd21600cdc1be859921f148",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/atlas_summaries/der_16209_bloch_decay.md",
       "role": "document_reference"
@@ -80,7 +80,7 @@
     "N22",
     "N23"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For rational orthogonal frames the squared Bloch distance scales by the square of the product of the per-step attenuation factors, and the traceless Bloch matrix squares to the squared vector length times the identity. Under 0 <= p <= p_i <= 1, attenuation is bounded by (1-p)^t and by the reciprocal of 1+t*p. The Rust census checks the identity and the three single-axis sign flips, entries in {-1, 0, 1}, every vector with coordinates in {-1, 0, 1}, factors in {0, 1/2, 1}, and histories of length 0 through 2 drawn from those frames and factors (108 turn rows, 8748 one-step rows, and 114453 history rows), the Pauli square on those 27 vectors, and for each p in {0, 1/2, 1} and each t from 0 through 8 the bound (1-p)^t <= 1/(1+t*p) together with the attenuation bound on the 251 histories whose factors lie between that p and 1; that census does not claim every rational frame or every attenuation.",
   "statement_sha256": "86a1ae94b7c707d7dc260d951a605c7617fbcb4388ac52452274b11709fdecb7",

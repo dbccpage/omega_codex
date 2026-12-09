@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Math/SnfRetirement/ExternalBqnf.lean",
+      "file": "fm/lean/nf/SnfRetirement/ExternalBqnf.lean",
       "kind": "lean_decl",
       "module": "SnfRetirement.ExternalBqnf",
       "receipt_path": "dag/derivations/10_snf_retirement/evidence/lean_receipts/external_bqnf_verification.json",
@@ -19,7 +19,7 @@
       ]
     },
     {
-      "bound_sha256": "b9db4ae8b38cada8504c86039ae416062883d36133daad2739d38b8ee725ba61",
+      "bound_sha256": "17407232f74911f29b5fdf58bcd33e29dee2708a50f9d8475cdd4df661e52f19",
       "crate": "checks_g03",
       "file": "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs",
       "kind": "rust_check",
@@ -33,13 +33,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "f1e35064a9063a4cf3232f4d833bb57753ab74eda2dee2c9931c185276ae4e2c",
+      "content_sha256": "81f616e04029e605e94c034ec2bb41a340e84054d0f57fc9138de57bd59238c8",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f13bdb6a42f8d3bcf94dfbc8886522147c3fa325eb721a070ac571f412093b80",
+      "content_sha256": "98483b39c9a39bbc8d5d8939071df1dbf7108924529b471500da8a0e1a2c1f90",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
       "role": "document_reference"
@@ -65,7 +65,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "A defect with zero circulation is routed to the unresolved residual, whatever the extension flag. The balanced defect (1 on a to b, -1 on b to c, 0 elsewhere) has zero circulation, the zero potential leaves residual 1 on a to b, and the potential 0, 1, 0 on a, b, c makes the residual zero on the three cycle arrows. These are exact_zero_circulation_is_not_the_zero_potential, balanced_defect_has_zero_circulation, zero_potential_does_not_cancel_balanced_defect and balanced_defect_is_exact in lean4/SnfRetirement/ExternalBqnf.lean. The source file lean4/SimplexNf/ExternalBqnf.lean at commit 73d3df71801edd9119c75c4ff7b744254c79ec04 has sha256 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e. Together they discharge OWE-4547.",
   "statement_sha256": "f510f8e430040f4877c5b068dbb6c33ed180ed34cc92bbdac66c63725e836b6b",

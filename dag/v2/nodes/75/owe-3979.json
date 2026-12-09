@@ -56,7 +56,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-708",
       "edge_note_sha256": "4214af47d6f0838bae87047d36271ddc3a7e5d7207fc5dcc61c9dc0fc5f3606c",
-      "statement_sha256": "39781d2f10f8fc80d1ed287641846d0ef036992df183e6acbc8c6340fe7d9f48"
+      "statement_sha256": "e715ed23d72885c60ccd512f9593a7913de9aae6e5237935b87e290f2e6e3747"
     },
     "rationale": "The recorded counts distinguish total presentations, those preserving local separation and those with two classes. The stated three-incidence class counts are computed by the Rust loop.",
     "reviewed_statement_sha256": "bf4e585a25b8dd87612dc74ad5a985a74dd8ea59faa05bd252c52aad8a3135c3",

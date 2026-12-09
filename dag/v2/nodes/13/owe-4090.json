@@ -37,7 +37,7 @@
       "label": "Numerical analysis",
       "review_slug": "dyadic-quadrature-fixture-replay",
       "role": "primary",
-      "statement_sha256": "f3e40c9239f99a7ec25fa4dfdc7ad9c0cecde46629d7af500f92b16084344951",
+      "statement_sha256": "284e259a76b36cd42ee6048fb6bd135cdb18a4d1cc7fe13cb4d847d972e13cb5",
       "system": "MSC2020"
     },
     {
@@ -46,7 +46,7 @@
       "label": "Real functions",
       "review_slug": "dyadic-quadrature-fixture-replay",
       "role": "secondary",
-      "statement_sha256": "f3e40c9239f99a7ec25fa4dfdc7ad9c0cecde46629d7af500f92b16084344951",
+      "statement_sha256": "284e259a76b36cd42ee6048fb6bd135cdb18a4d1cc7fe13cb4d847d972e13cb5",
       "system": "MSC2020"
     },
     {
@@ -55,13 +55,13 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "dyadic-quadrature-fixture-replay",
       "role": "secondary",
-      "statement_sha256": "f3e40c9239f99a7ec25fa4dfdc7ad9c0cecde46629d7af500f92b16084344951",
+      "statement_sha256": "284e259a76b36cd42ee6048fb6bd135cdb18a4d1cc7fe13cb4d847d972e13cb5",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The supplied rational replay covers 741 rows for dyadic partitions, left sums and error bounds.",
-    "reviewed_statement_sha256": "f3e40c9239f99a7ec25fa4dfdc7ad9c0cecde46629d7af500f92b16084344951",
+    "reviewed_statement_sha256": "284e259a76b36cd42ee6048fb6bd135cdb18a4d1cc7fe13cb4d847d972e13cb5",
     "slug": "dyadic-quadrature-fixture-replay",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

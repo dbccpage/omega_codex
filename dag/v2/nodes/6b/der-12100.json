@@ -43,22 +43,21 @@
       "target": "test:test_former_closure"
     },
     {
-      "bound_sha256": "170bec84840a008f945080777c85b72151893a3cea33f223d703c1fe8a0163cd",
+      "bound_sha256": "32f6324f0de8c8b24018a6b90ec9e23ccc17a2ab0985665e67cfa0f7b9fc9a30",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_former_closure_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_former_closure_mutations.json",
       "role": "rust_check",
       "target": "test:test_former_closure_mutations"
     },
     {
-      "content_sha256": "8f41da66125793b6a10c7f1c24c3bae6d89fcbe4d13b0915afda6d5c63c0fd46",
+      "content_sha256": "2ef7fd87974172cae908a2d0b39fceae44168ff770fa0047cb450dc9216c7e30",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/milestones/m1_left_side/former_closure/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5ec37fd0204774e7fd13368717f819ff915aa10550c709e20c6e35e9f5498126",
+      "content_sha256": "50f4726fcbee7cea94cc8f2616199d636e8f290d9c53ddf3030e51c404661f7b",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/milestones/top_ten_milestones.md",
       "role": "document_reference"
@@ -90,7 +89,7 @@
     "N03",
     "N05"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/FormerClosure.lean (formal distinction only; the statement is relative to one declared comparison class): the inductive predicate Formed X on carriers has the formers atom, unit, empty, proof P (PLift P), prod, arrow with arbitrary domain, subtype and quot of a formed carrier, sigma with a formed index and formed fibres, pi with arbitrary domain and formed fibres, wtype (well-founded trees W A B with a formed shape sort and arbitrary arities) and onto (target of an onto map from a formed carrier). Over a supplied sort with at most one point every formed carrier has at most one point (formed_atMostOne, by one induction; atMostOne_w for the W case), so no irreflexive relation on it relates anything (formed_no_floor). DER-401's Code is part of the grammar (code_formed) and its interp_atMostOne is recovered (interp_atMostOne_again). As consequences of closure, Bool, Prop, Unit+Unit and Option Unit are not formed (bool_not_formed, prop_not_formed, sum_not_formed, option_not_formed); the proofs of every proposition are formed while Prop is not (prop_roles_apart). Dropping a side condition gives two points: Sigma over Bool with Unit fibres, Unit -> Bool, W Bool (fun _ => Empty) (sigma_index_needed, pi_fibres_needed, wtype_shape_needed); over Bool the atom already has two (atom_needs_hypothesis). A composite carrier (Sigma over a quotient of X -> X, fibres proofs times a W type over a subtype) is covered in one statement (composite_atMostOne). Not claimed: OWE-201 (host-wide statement), minimality of the side conditions beyond the three fixtures, or any parametricity argument; sum, Prop as a carrier and inductives with two or more constructors remain boundaries.",
   "statement_sha256": "f8466b1c7dd64808fd50b5c133071a1ec72fd13c6e2d629586e7f23988f3f0c4",
@@ -102,7 +101,7 @@
       "label": "Type theory",
       "review_slug": "at-most-one-closure-under-the-declared-former-grammar",
       "role": "primary",
-      "statement_sha256": "8c19c27eac7abce8c7e3c9990861d5bda12edaa4f5a4f289241de6d75499d584",
+      "statement_sha256": "f8466b1c7dd64808fd50b5c133071a1ec72fd13c6e2d629586e7f23988f3f0c4",
       "system": "MSC2020"
     },
     {
@@ -111,13 +110,13 @@
       "label": "Proof theory and constructive mathematics",
       "review_slug": "at-most-one-closure-under-the-declared-former-grammar",
       "role": "secondary",
-      "statement_sha256": "8c19c27eac7abce8c7e3c9990861d5bda12edaa4f5a4f289241de6d75499d584",
+      "statement_sha256": "f8466b1c7dd64808fd50b5c133071a1ec72fd13c6e2d629586e7f23988f3f0c4",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Structural induction proves the closure from an at-most-one atom, including the stated W-type and onto-image cases. The result concerns the declared grammar.",
-    "reviewed_statement_sha256": "8c19c27eac7abce8c7e3c9990861d5bda12edaa4f5a4f289241de6d75499d584",
+    "reviewed_statement_sha256": "f8466b1c7dd64808fd50b5c133071a1ec72fd13c6e2d629586e7f23988f3f0c4",
     "slug": "at-most-one-closure-under-the-declared-former-grammar",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

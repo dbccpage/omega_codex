@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "content_sha256": "324a3dfb58c647733f05db331457a8c91e565143157f26a87c0d3e04d600d00a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-31829 (circle_generator). Recovered claim (low value): On Z/7 with (a,b)(c,d) = (ac - bd, ad + bc), the solutions of x^2 + y^2 = 1 are exactly the eight powers g^0..g^7 of g = (2,2), listed in exponent order (1,0),(2,2),(0,1),(5,2),(6,0),(5,5),(0,6),(2,5); g^8 = (1,0) and g^1..g^7 differ from (1,0); 8 = 7 + 1, not 4. Listed in the legacy claim map tfqm_pfprust_2026-11-11/genesis_computation-1.map.json as genesis_computation-1/mod7-unit-circle-cyclic-order-8; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "058e51a011c9f41d5118f19cd367605f69d7b397c5ac3760c61bfaa191bd4226",

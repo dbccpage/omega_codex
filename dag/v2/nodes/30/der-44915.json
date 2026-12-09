@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/AgentFour/GenesisResults.lean",
+      "file": "fm/lean/Derivations/Reasoning/AgentFour/GenesisResults.lean",
       "kind": "lean_decl",
       "module": "Reasoning.AgentFour.GenesisResults",
       "receipt_path": "dag/derivations/integration/agent4_grade_two_genesis/GenesisResults.replay-2026-11-24.json",
@@ -26,15 +26,15 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "f19521f7f721abe395a13de2d0d2e0de0c1ea5684b742e209e60a7d0ee476712",
+      "content_sha256": "eba2a168af8d8a26e1408bfd4b6f3b6f20480500e27f475c33507680fc34a92e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent4_grade_two_genesis/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "3519b757605bf025fcf513c0970de4fe9eb5b16c4977f574254ff0924c482055",
+      "content_sha256": "092ef9e88217b5f88c50d292067b29c88ec923f9e7e3aa0d8f694a925986b54c",
       "kind": "local_disk",
-      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/Bridge.lean",
+      "path": "fm/lean/AnomalonCosmos/U1/19L57G1/Bridge.lean",
       "role": "document_reference"
     }
   ],

@@ -1,19 +1,19 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "content_sha256": "1b199f291b6a1e61871aa005d1413248e78a217175172fdbe5653c81ed32bc83",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_100/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6756d532994eb0351585aace8821073a4380f800789158baa5775e91f24f4f29",
+      "content_sha256": "1fcb02cbc36ca312fcf8b1a0dd41bddd0c438493ccac8ccb90650c1086355d42",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_100/results.json",
       "role": "document_reference"
@@ -37,7 +37,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): For a 1-cochain A on triples of a ring R, with (bA)(u,v,w) = -A(u,w), (A cup A)(u,v,w) = A(u,v)A(v,w), K = bA + A cup A: b(bA) = 0 and bK + A cup K - K cup A = 0 on quadruples; the computation never swaps factors, so it holds for non-commutative coefficients (Lean states it for commutative R). Endpoint dressing A^g(x,y) = g(x)A(x,y)gbar(y) with g gbar = 1 gives K(A^g) = g(u) K(A) gbar(w); source-only dressing breaks this (A01 = A12 = 1, A02 = 0, g(1) = 2: 2 vs 1). Listed in the legacy claim map tfqm_pfprust_2026-11-11/gauge_field-2.map.json as gauge_field-2/cochain-bianchi-noncommutative; main carries only a special case or weaker form (TFQ-0608). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "6e3f18667eed3b01e0437f8f0eeafdc688288858776f8b31b56197ab3dab37ec",

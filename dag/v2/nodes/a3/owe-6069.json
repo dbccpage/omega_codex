@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Earlier claim of 28 probe runs, 4 failure modes, 13 detections is withdrawn: labels were prompt-specific, 18 rows author-scripted, two detections fired on negated sentences. Legacy source: papers/pfp/publication/author_review_2026_10_23/003/claim_ledger.md:Withdrawn; 003/code/tests/test_danger_gate.py:test_phrase_match_does_not_see_negation. Listed in the legacy claim map legacy_2026-11-10/PFP-23.map.json as PFP-23/harvest-claim-withdrawn; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "6fb3b82ffc44f44b0adb6cb4d2dbeec40c026b6231af9d413fd0ddeb4179b8cb",

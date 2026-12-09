@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "479569faba2580335184e95932d3b5595d4ba18cf0b79fa4f3c206eb325b0761",
+      "content_sha256": "582b731f68ccd10a254be6441749c768f9ba0739e6d0e6814ca1d7cc8bfefc2a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/source_reviews/2026-11-06-tower-zeta-recovery.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "fa3c224cde5e887974c8e33f49915e84a8697a6516678763791494abbef0842f",
+      "content_sha256": "e86854d18202330e82b246a35c53bdcc0f486be1840d18748567cafed6ae9c48",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_4/results.tsv",
       "role": "document_reference"

@@ -3,11 +3,11 @@
     {
       "content_sha256": "9dcc2a4e73620c8946b309e3a862f33f13a7f1f32c640afe0fa7bca19db4cc93",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "halt-verdicts-under-optional-gates-and-witnesses",
       "role": "primary",
-      "statement_sha256": "c017adffdcfc2335b2e1d0d2bf81b5855d28d0d8df042cccb67cc65644f33579",
+      "statement_sha256": "5c093cbbc9ee055812468066bf2e0f4ad12a14b1703be0a158c9488bf495047c",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Formal languages and automata",
       "review_slug": "halt-verdicts-under-optional-gates-and-witnesses",
       "role": "secondary",
-      "statement_sha256": "c017adffdcfc2335b2e1d0d2bf81b5855d28d0d8df042cccb67cc65644f33579",
+      "statement_sha256": "5c093cbbc9ee055812468066bf2e0f4ad12a14b1703be0a158c9488bf495047c",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "155bf4efaf2df96608e79a3169a314c7222546cab7363efa251d8d7bb0e571b9"
     },
     "rationale": "The encoded outcome depends on whether evaluation halted and which optional gate and witness terms pass. Checklist certification and authority are distinct outcomes.",
-    "reviewed_statement_sha256": "c017adffdcfc2335b2e1d0d2bf81b5855d28d0d8df042cccb67cc65644f33579",
+    "reviewed_statement_sha256": "5c093cbbc9ee055812468066bf2e0f4ad12a14b1703be0a158c9488bf495047c",
     "slug": "halt-verdicts-under-optional-gates-and-witnesses",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

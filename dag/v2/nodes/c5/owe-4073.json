@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "5eaa0717615889c0a9d859d549e76f11c89d767e60cdd7cd734c277659f0c4a5",
+      "content_sha256": "ead321163ab2fcefdcbea0fe1e41c1cd454863c3db5dd8c0dffd29f7668c89b7",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0594_wdp_ch17_finite_weighted_histories_grothendieck.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "content_sha256": "324a3dfb58c647733f05db331457a8c91e565143157f26a87c0d3e04d600d00a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Associative rings and algebras",
       "review_slug": "nonnegative-rational-weight-sum-zero-iff-terms-zero",
       "role": "primary",
-      "statement_sha256": "8be048c854749de773f0d08884647a71d366cc85b31e612c61d2cdaf124d69c3",
+      "statement_sha256": "5f805c37def60092c9cbfbf5b58e8d1445ded294b538f029df13ea11ffb8a319",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Probability theory and stochastic processes",
       "review_slug": "nonnegative-rational-weight-sum-zero-iff-terms-zero",
       "role": "secondary",
-      "statement_sha256": "8be048c854749de773f0d08884647a71d366cc85b31e612c61d2cdaf124d69c3",
+      "statement_sha256": "5f805c37def60092c9cbfbf5b58e8d1445ded294b538f029df13ea11ffb8a319",
       "system": "MSC2020"
     },
     {
@@ -62,13 +62,13 @@
       "label": "Enumerative combinatorics",
       "review_slug": "nonnegative-rational-weight-sum-zero-iff-terms-zero",
       "role": "secondary",
-      "statement_sha256": "8be048c854749de773f0d08884647a71d366cc85b31e612c61d2cdaf124d69c3",
+      "statement_sha256": "5f805c37def60092c9cbfbf5b58e8d1445ded294b538f029df13ea11ffb8a319",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The registered list theorem uses nonnegative terms and proves the finite zero-sum criterion.",
-    "reviewed_statement_sha256": "8be048c854749de773f0d08884647a71d366cc85b31e612c61d2cdaf124d69c3",
+    "reviewed_statement_sha256": "5f805c37def60092c9cbfbf5b58e8d1445ded294b538f029df13ea11ffb8a319",
     "slug": "nonnegative-rational-weight-sum-zero-iff-terms-zero",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/SmallMatrixFixtures.lean",
+      "file": "fm/lean/Math/LinearAlgebra/SmallMatrixFixtures.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.SmallMatrixFixtures",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/SmallMatrixFixtures.replay-2026-11-24.json",
@@ -24,13 +24,13 @@
       "target": "bin:check_grade_one_finite_fixtures"
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ca5bee82da918de2fc64b6d90c6f91beb5011bcac5027975ba093dc7f19f7dd8",
+      "content_sha256": "e18beb6eebd20d5bbebfd572c10c16d7326b9d001ffc566742c3abf5c2cb7447",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_13.md",
       "role": "document_reference"
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Smith normal form checked on all 729 2x3 matrices with entries in {-1,0,1}, det U=±1, det V=±1.",
   "statement_sha256": "aa6eb208284583ad3e99156e3a9b01d438caaf294c2f238262b602b5683b8224",

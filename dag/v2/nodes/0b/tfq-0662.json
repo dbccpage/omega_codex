@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/DyadicPresentation.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/DyadicPresentation.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.DyadicPresentation",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_dyadic_presentation_verification.json",
@@ -38,7 +38,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -52,21 +52,20 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "12ac49e3a4fdc8f211979cecf7e119c15e5bff7efd50986b725e80231079736f",
+      "content_sha256": "f41c7de105fa90eba1390eb294a328985ebdc57bdfb9d85eb611d6b35694b337",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0662_wdp_sc15_dyadic_presentation_inclusion_injectivity.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c69d71ce633ad2c0b035de0a64997e9882abd0af9f38a546a922e90d29944738",
       "kind": "local_disk",
-      "path": "code/rust/wdp_standalone_calculi/calculi.rs",
+      "path": "code/rust/src/wdp_standalone_calculi/calculi.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -103,7 +102,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp sc15 dyadic presentation inclusion injectivity formalizes exact relations verified by Lean theorems order_positive, inclusion_injective over declared finite carriers.",
   "statement_sha256": "92ca013423d96e0c10e74ffb23d053926a58a69fc0384b42291e5f04f8d007d7",

@@ -1,19 +1,19 @@
 {
   "artifacts": [
     {
-      "content_sha256": "045647ca4941eb878da5615271c90f333c1393eca5a41abd87e5cd5b2576cf9d",
+      "content_sha256": "e977b12a27b02675f897af7bf6ea1fabfa7e043ab7f9d7443d08bcaf9746fcbc",
       "kind": "local_disk",
       "path": "dag/derivations/integration/computation_2026-11-11/REPORT.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
+      "content_sha256": "8649a52a936a213aa828ed929301ab81122f9caad0d89010bc3a6dce484bd727",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d74b2d75d9fee1d8009d7b207b4772208781d70ca3255fc3ffcbf1b2253b14ea",
+      "content_sha256": "e15f36aa9ade181f86a46567c12ea8ad1dd146ffadf1f9e4b71e47caa071df24",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/external_hosts.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
     "N16",
     "N21"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Completed for the fixed interpreter of OWE-55 in the pinned Mathlib host. In core Lean, DER-188 establishes the normal-form reach obstruction relative to a decider class satisfying four interpreter premises. Its bool_fixed_interpreter_fixture illustrates why the choice of class matters. DER-16226 establishes the realization and closure properties of Kleene-computable predicates. DER-16227 supplies the arithmetic used by DER-16228 to compute the canonical start word and establish faithful finite-word numbering. The core bridge retains the fixed machine simulation as a premise. In the external host, KleeneEvaluation establishes agreement with Mathlib Code.eval, and FixedInterpreter supplies the concrete machine simulation. Its fixed_bundle instantiates all four premises for the computable class. Its no_mathlib_decider theorem rules out a total Boolean decider of normal-form reach on all finite words of this machine. The original obligation arose in the review of PR #41 (2026-11-11), ASK-02.",
   "statement_sha256": "c17ddefd3fc996921469e4f80c55867b1cd0b22f5fd145e4b008eb3c170e2546",

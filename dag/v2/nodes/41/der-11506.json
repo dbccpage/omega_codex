@@ -29,7 +29,7 @@
       ]
     },
     {
-      "bound_sha256": "3282598c1dbbac5d6679deca1dcd6793657cea9a9a448a07bd72750f4d16eede",
+      "bound_sha256": "fc82ab2e26faeabe00cf750ef323a99f48c0f3dcf88f988328e9b025983d5100",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_site_cost.rs",
       "kind": "rust_check",
@@ -37,11 +37,10 @@
       "target": "test:test_site_cost"
     },
     {
-      "bound_sha256": "30ca4442644da9bcba77d313cde57cdc76930954624d92589cd8b2d660fc7bee",
+      "bound_sha256": "9af2e46bbad922410b43c5fa894c9daf5d85ec0877708e077fd97b19c6c626b5",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_site_cost_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_site_cost_mutations.json",
       "role": "rust_check",
       "target": "test:test_site_cost_mutations"
     },
@@ -58,13 +57,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "adee39ba0ce0303ef192197627b7484db10330fc7a157e0e4bc193acfae2f4cd",
+      "content_sha256": "243f29b4951644c8c3ca3bd2e3b843d0ee1ac7bf192ea11a925b6a5d07eb65ee",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/phase_kernels/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4056bc2ee2c5ba70c0518db6a5a39559dea2bd301f1410e076593eea10ac0860",
+      "content_sha256": "df7dc16d7e4ef5ddb2e8ef4e3801e6cf41f91a88e55309dd827c2b93e8fcfaf2",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/schrodinger_from_terms.md",
       "role": "document_reference"
@@ -98,7 +97,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/PhaseKernels/SiteCost.lean (new, milestone 5.4; core only, axioms within propext and Quot.sound; imports PhaseKernels.GaussNorm, DER-11501). On the terms of DER-11500, plus p ones not zero (the scalars do not have characteristic p; kept here as a term), row y carries its own cost c_y(d) = alpha(y) d^2 + beta(y) d + gamma(y) and site x a potential phase z^(-V(x)), so K(y, x) = z^(c_y(x - y) - V(x)). A quadratic phase sum over x < p of z^(A x^2 + L x + C) is zero iff p divides A and p does not divide L (quad_sum_zero_iff; the nonzero side is gauss_norm of DER-11501 with p ones not zero, gauss_ne_zero). The potential V drops out of every row pair (potential_free) and every row pairs with itself to p ones (row_self). Rows y and y' pair to zero iff p divides alpha(y) - alpha(y') and p does not divide pi(y) - pi(y'), with the shifted drift pi(y) = beta(y) - 2 alpha(y) y (row_pair_zero_iff). So all distinct rows on 0..p-1 pair to zero iff alpha is constant mod p there and pi is a bijection of Z/p (site_mass_keeping_iff); mass keeping forces one quadratic coefficient at every site (uniform_coefficient), while gamma and V are free. Constant alpha not divisible by p with constant beta is the shift-invariant case of DER-11500 (recovers_shift_invariant); alpha = 0 with beta(y) = y gives K(y, x) = z^(y(x - y)), which keeps mass with no quadratic cost and is not shift invariant (linear_site_cost). Reading the row pairs as K K-dagger = p I uses conj z = z^(-1), a further term (IMG-03). At one step the potential is a diagonal end factor in the sense of DER-345; a potential between two steps and the continuum reading are not claimed. Rust: the criterion matches the kernel on all 729 (alpha, beta) tables at p = 3 (two choices of gamma and V; 18 keep mass) and at p = 5 on every alpha with five drifts and every drift with each constant alpha; every V at p = 3 and 5 leaves each pairing unchanged; row-indexed alpha keeps mass only when constant and nonzero (p - 1 of p^p at p = 3, 5, 7); with alpha constant p! drifts keep mass (p = 3, 5); the destination-indexed alpha(x)(x - y)^2 also gives p - 1 at p = 3, 5, 7 (Rust only, OWE-9503). Five statement mutations fail to compile.",
   "statement_sha256": "96e9dfa1e631d8533d79211cd2a357ee46c79b8518c7a2c24fc5c03c36ff6d02",
@@ -110,7 +109,7 @@
       "label": "Number theory",
       "review_slug": "row-indexed-phase-orthogonality-iff-common-quadratic-coefficient-and-bijective-drift",
       "role": "primary",
-      "statement_sha256": "0e8e4d05b0f294b7fb1dc6e5834fef5e02a4cda9b9abec825cb984d5dcb780f1",
+      "statement_sha256": "96e9dfa1e631d8533d79211cd2a357ee46c79b8518c7a2c24fc5c03c36ff6d02",
       "system": "MSC2020"
     },
     {
@@ -119,7 +118,7 @@
       "label": "Abstract harmonic analysis",
       "review_slug": "row-indexed-phase-orthogonality-iff-common-quadratic-coefficient-and-bijective-drift",
       "role": "secondary",
-      "statement_sha256": "0e8e4d05b0f294b7fb1dc6e5834fef5e02a4cda9b9abec825cb984d5dcb780f1",
+      "statement_sha256": "96e9dfa1e631d8533d79211cd2a357ee46c79b8518c7a2c24fc5c03c36ff6d02",
       "system": "MSC2020"
     },
     {
@@ -128,13 +127,13 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "row-indexed-phase-orthogonality-iff-common-quadratic-coefficient-and-bijective-drift",
       "role": "secondary",
-      "statement_sha256": "0e8e4d05b0f294b7fb1dc6e5834fef5e02a4cda9b9abec825cb984d5dcb780f1",
+      "statement_sha256": "96e9dfa1e631d8533d79211cd2a357ee46c79b8518c7a2c24fc5c03c36ff6d02",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Distinct rows pair to zero exactly when the quadratic terms agree and the shifted drifts differ. Thus the global criterion requires a common coefficient and bijective drift.",
-    "reviewed_statement_sha256": "0e8e4d05b0f294b7fb1dc6e5834fef5e02a4cda9b9abec825cb984d5dcb780f1",
+    "reviewed_statement_sha256": "96e9dfa1e631d8533d79211cd2a357ee46c79b8518c7a2c24fc5c03c36ff6d02",
     "slug": "row-indexed-phase-orthogonality-iff-common-quadratic-coefficient-and-bijective-drift",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -27,7 +27,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "2cd6ca79d6cd6f51ecbbb373f21c737cea046abfb82b18846d887bce1d8848a5",
+      "bound_sha256": "f38b51eafa8ff84ae854602e2843b70e2dfd822e36b8dfc41d95a577a17e2cd7",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_gaussian_born_and_ladder.rs",
       "kind": "rust_check",
@@ -41,7 +41,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "2648d516c20eebaa5bc40de5bea3aae93b0d16c3be4ec668b7eb68219d6406d7",
+      "content_sha256": "6bd6c2b58c55804e721ea171b4e84e683bb3d2d4e15dfe78c6cbfd0bea7f728d",
       "kind": "local_disk",
       "path": "dag/derivations/08_l1_to_l2/der_12310_gaussian_quadratic_selector.md",
       "role": "document_reference"
@@ -66,7 +66,7 @@
     "N20",
     "N21"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/GaussianQuadraticSelector.lean, establishes that under the four-sector cyclic discrete Fourier mixer c4Mix on Z[i]^4, separable anchored nonnegative nontrivial weight-keeping holds iff c = 4 and all four sector readouts equal A (m^2 + n^2) with A > 0 (cyclic_c4_forces_isotropic), because c4Mix embeds the quarter turn i inside its odd frequency rows.",
   "statement_sha256": "305decf9c1e2e9fa0db2be10dd097c7bcdfa34eb538d6ab81a55a9323f106952",
@@ -78,7 +78,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "four-sector-cyclic-fourier-mixer-selects-the-isotropic-readout",
       "role": "primary",
-      "statement_sha256": "70072b2a62976b0f362e439cecf1b0d53d4f01f1814b3398894d8fc7635a2f6e",
+      "statement_sha256": "305decf9c1e2e9fa0db2be10dd097c7bcdfa34eb538d6ab81a55a9323f106952",
       "system": "MSC2020"
     },
     {
@@ -87,13 +87,13 @@
       "label": "Abstract harmonic analysis",
       "review_slug": "four-sector-cyclic-fourier-mixer-selects-the-isotropic-readout",
       "role": "secondary",
-      "statement_sha256": "70072b2a62976b0f362e439cecf1b0d53d4f01f1814b3398894d8fc7635a2f6e",
+      "statement_sha256": "305decf9c1e2e9fa0db2be10dd097c7bcdfa34eb538d6ab81a55a9323f106952",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The cyclic mixer includes the quarter turn. Under the stated separable anchored nonnegative terms, it forces scale four and a common positive scalar norm square.",
-    "reviewed_statement_sha256": "70072b2a62976b0f362e439cecf1b0d53d4f01f1814b3398894d8fc7635a2f6e",
+    "reviewed_statement_sha256": "305decf9c1e2e9fa0db2be10dd097c7bcdfa34eb538d6ab81a55a9323f106952",
     "slug": "four-sector-cyclic-fourier-mixer-selects-the-isotropic-readout",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

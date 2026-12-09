@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/WdpBatch3.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/WdpBatch3.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WdpBatch3",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch3_verification.json",
@@ -56,7 +56,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -70,21 +70,20 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "cbe18dd401ff516448f573db075e6bf96c54ee5b7154ee23041b0c41058713eb",
+      "content_sha256": "7b056aeeb2f73c320c8767e279b00a6e0848b13dfab9cde9b6d447b47f0de221",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0573_wdp_out_3_realizable_future_observation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "15aba8624a7c5fd037f577ff074e5c093df00806f3ed33e3efd46cdd1f009a37",
       "kind": "local_disk",
-      "path": "code/rust/wdp/observer_completion.rs",
+      "path": "code/rust/src/wdp/observer_completion.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -122,7 +121,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Evaluating future observations from finite histories requires optimizing cost across transition graphs with state restoration. In the declared 8-state model, optimal observation costs satisfy $15/4 < 4 < 6$.",
   "statement_sha256": "6aa88b91cf9d8c7b15a010e3314b9af9f125de576403475395fc8bdb2b6ea9fd",

@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16452. Recovered claim (medium value): Its delooping bicategory is not strict (nonidentity_unitors_are_not_strict) Read in fm/lean/Math/CategoryTheory/Regression.lean (sha256 eb10852868d3), lines 35-41. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "cba6f9cd4215b817ece8e12ec1849df46756298174f57998da7ec0effcab0e32",
@@ -44,7 +44,7 @@
       "label": "Higher categories and homotopical algebra",
       "review_slug": "boolean-delooping-nonstrictness",
       "role": "primary",
-      "statement_sha256": "0fce1489f27f584dd6f01338799e0f6d5b61299659ac44c0e5bbe600da065396",
+      "statement_sha256": "cba6f9cd4215b817ece8e12ec1849df46756298174f57998da7ec0effcab0e32",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Monoidal categories, symmetric monoidal categories",
       "review_slug": "boolean-delooping-nonstrictness",
       "role": "secondary",
-      "statement_sha256": "0fce1489f27f584dd6f01338799e0f6d5b61299659ac44c0e5bbe600da065396",
+      "statement_sha256": "cba6f9cd4215b817ece8e12ec1849df46756298174f57998da7ec0effcab0e32",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "1a5a1280689aff9ba5262b4acdfc2d730b240098f7cb7a65ff8daf51fcd4f6cb"
     },
     "rationale": "The original obligation and its recorded result both concern boolean delooping nonstrictness.",
-    "reviewed_statement_sha256": "0fce1489f27f584dd6f01338799e0f6d5b61299659ac44c0e5bbe600da065396",
+    "reviewed_statement_sha256": "cba6f9cd4215b817ece8e12ec1849df46756298174f57998da7ec0effcab0e32",
     "slug": "boolean-delooping-nonstrictness",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

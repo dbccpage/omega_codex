@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): For loop-free adj : Nat→Nat→Bool and x<y, u<v: orderedCoeff adj (x,y) (u,v) = transportCoeff adj (x,y) (u,v) (hopB/flipB sign); scaled_eq for all t; finite_matrix_eq on Config n. Legacy source: research/exchange_coefficients/lean/ExchangeCoefficients.lean:ordered_eq_transport,scaled_eq,finite_matrix_eq,insert_left,insert_right,insert_zero_off_target. Listed in the legacy claim map legacy_2026-11-09/L57-research-06.map.json as L57-research-06/ec-ordered-eq-transport; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "692da850dd618bf166a3bfcceb0f584786d0904fe817a0ec113ad70cbc1e03d1",

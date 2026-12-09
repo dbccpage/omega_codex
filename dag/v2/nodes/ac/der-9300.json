@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3SeedEleventhThirteenth.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3SeedEleventhThirteenth.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3SeedEleventhThirteenth",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_eleventh_thirteenth.json",
@@ -120,7 +120,7 @@
       "target": "test:h3_seed_eleventh_thirteenth"
     },
     {
-      "content_sha256": "331ed451f0a30e532063aa087c9500beff5ee1d16940e2a61e52ba45cd5bb332",
+      "content_sha256": "a0af970c56aed901d5f414adc211c4931480af5f9f79b176fa9f05e25b458ab4",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9300_eleventh_thirteenth.md",
       "role": "document_reference"
@@ -150,7 +150,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the eleventh, twelfth, and thirteenth pin carriers, an injective reading determines the source record, a relation collision is not the second relation, and a tagged step costs more than a one-element carrier. Source paths are the eleventh, twelfth, and thirteenth Lean and code files at H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. Rename files and the ninth-state quotient stay on OWE-5010, OWE-5011, and OWE-5012.",
   "statement_sha256": "1ed763fa4a9e60c5b5e2520ecd22a5b729938f254b7ba1df88d0dc939d9f1bb3",

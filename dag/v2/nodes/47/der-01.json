@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/PrimitiveDifference.lean",
+      "file": "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
       "kind": "lean_decl",
       "module": "PrimitiveDifference",
       "receipt_path": "dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json",
@@ -42,11 +42,10 @@
     {
       "content_sha256": "5a6cd8798ecc6562a7ef2e73c197425b355bab45d661b3da7facb9bd6bb73aa3",
       "kind": "local_disk",
-      "path": "fm/lean/OmegaCodexEschaton/PrimitiveWitness.lean",
+      "path": "fm/lean/AnomalonCosmos/U0/PrimitiveWitness.lean",
       "role": "secondary_lean_source"
     },
     {
-      "content_sha256": "6300c2f5e4724c08185c642b80c083a3432e645d92f0383c36bdce89419b7e46",
       "kind": "local_disk",
       "path": "fm/lean/OmegaCodexEschaton/PrimitiveWitnessCompat.lean",
       "role": "secondary_lean_source"
@@ -86,19 +85,19 @@
     {
       "content_sha256": "6b96295514bcc0a873cd0e99147f535d29d556c8a8e8448490485c6a8689cabc",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Primitive_Witness.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Primitive_Witness.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7d56a104c4ea34743fae31d7972b732fd4432db83d5b33024c03f96414bedd8d",
+      "content_sha256": "5bc72b323890f83d2c718d6ddd503e9fabe33fe529d56efdf13def10624294bd",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/primitive_witness.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/primitive_witness.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "0e79ffc30e0a2ca67e04d576193011302de0f47d416ad4a005f7bde266457b1f",
+      "content_sha256": "d9115795bd50b7119ebd47296e663e629e92d754abdb9e7492ee46ca7e09d356",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/primitive_witness_compat.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/primitive_witness_compat.json",
       "role": "document_reference"
     },
     {
@@ -153,7 +152,7 @@
     "N06",
     "N08"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Global pairwise soundness of a relation R (every related pair is non-identical) is equivalent to irreflexivity of R; a local off-diagonal pair does not force global irreflexivity on larger carriers; on Bool, S2 is irreflexive, symmetric, and complete off-diagonal with unique counterpart involution.",
   "statement_sha256": "b3f5737a5b6683df52d41b3ea689c91a3b5b32f314f97b1bed089213a8a98f72",

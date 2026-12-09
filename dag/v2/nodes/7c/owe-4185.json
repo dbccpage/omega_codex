@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "a0765f4425165e65e0a7f829b750d1d07927432171a8ba49ad5b81a3908134c7",
+      "content_sha256": "04fbb61c51f982fdd46d70ab3806514008dcf2c5318e198714018b917ab1afc1",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/owe_116_discrete_fisher_open_items.md",
       "role": "document_reference"

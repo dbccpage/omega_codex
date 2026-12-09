@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): For k >= 3 paths, I_k(sigma) = sum over tau subset sigma of (-1)^{|sigma|-|tau|} P(tau) vanishes when P is quadratic in path indicators (degree-2 finite difference). Legacy source: research/p208a_path_interference/tests/test_interference.py:test_higher_order_path_interference_discrete_difference,test_bilinear_structure_algebraic_proof. Listed in the legacy claim map legacy_2026-11-09/L57-research-14.map.json as L57-research-14/p208a-Ik-zero-general; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e61468394603d97ea0b0acd690a031d82c388a653c0580f1677a172afaee50ed",

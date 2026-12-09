@@ -16,21 +16,21 @@
       ]
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6731cb65753be770c7a6d1eb93d2f2f09423cc123583828069970d375f1829ba",
+      "content_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/Anomalon/PrimitiveDifference.lean",
+      "path": "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
       "role": "document_reference"
     },
     {
       "content_sha256": "3b292fc7544be02d7e7afaae62c70e6ed20a1d152644f0897ba8dfe5db596e1b",
       "kind": "local_disk",
-      "path": "fm/lean/LGGRPrimitiveDifference.lean",
+      "path": "fm/lean/AnomalonCosmos/LGGRPrimitiveDifference.lean",
       "role": "document_reference"
     }
   ],

@@ -36,7 +36,7 @@
       "target": "test:test_bell_fragment_boundary_lp"
     },
     {
-      "content_sha256": "36f4709af4bc148540f1f49b49085a7d485b5989c78f0e62c74099aaed5025b5",
+      "content_sha256": "9c5fd35540162e972acb30c7becb97896519ae0b5c9d62e820b6e7ac549e9461",
       "kind": "local_disk",
       "path": "code/rust/checks/checks_g03/cf_negative_mass.rs",
       "role": "rust_implementation"
@@ -74,7 +74,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For supplied isotropic binary Bell reports of visibility p/d, with d positive and 0 <= p <= d, the two uniform-single triple reconstructions have shared-correlation intervals [2p-d,d] and [-d,d-2p] at numerator t. A common boundary exists exactly when 2p <= d, equivalently some nonnegative four-bit joint realizes the original reports. At p/d=3/5 each fragment is separately feasible with full-support pair tables, but the intervals are disjoint. Rust checks 502 fragment comparisons and 27 exact primal/dual LP baselines.",
   "statement_sha256": "c0fdfbf2d2b0add85e8c399acfa6eb8773b2e936fdeeccc14d5afd464517bcf3",

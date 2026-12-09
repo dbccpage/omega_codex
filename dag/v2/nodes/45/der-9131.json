@@ -33,7 +33,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "f9a8a012d7d8d05469565de563e3a0e28434ce05b51eb5e69427bc6d3a27affb",
+      "content_sha256": "dce48ab17dd15a81f4231ed833dd2c04fe8bae90bea5624ac3f93262982a5c5e",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9131_lggr_i_p3_reference_engine.md",
       "role": "document_reference"
@@ -45,13 +45,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "6223c35df4e92a782caa6df3620fab74e578f27ba8a2bda3ffb6d68ca71bfa5f",
+      "content_sha256": "31bd004ae72850cca0fb346c5873c3e174b603b0087011267e12b20137945960",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/host_adaptations.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c2c545b86748a3dbeede1dc83e52df67516d49b7a599859507d25ac505abd41c",
+      "content_sha256": "fca9566bc977a9cb34da317820cbf4cbdafb2e7bc2df1c77a0b1f5e7564f57ee",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/source_custody.json",
       "role": "document_reference"
@@ -75,19 +75,19 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "3ae08c083dea3c24ace6dace2d77bdbc5e80a848e8ed189d60beef65fe159851",
+      "content_sha256": "c201a0691f76b9c86e6791fb6b3f0e258f930c08345de02af55cb40d51f65c94",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/remote_correspondence.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "97bd2e8356970931bd402e3eb0b067afe2c4f7b349ced829dd348607d63bd977",
+      "content_sha256": "f67c670601c8fc862dcd17c704d7847b7b86a291b9faea43a0f8be974cde8a6e",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/validation.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "324668bac0195cf81d2ded8557dc12c89d9935a29bbb98a1819a19d3c0c88307",
+      "content_sha256": "fef6b9a2b0b1ace16cac7e933b2990b2d0790213a5621d7722f766996a2090d6",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_i_p3_reference_engine/author_review.json",
       "role": "document_reference"
@@ -126,7 +126,7 @@
     "N28",
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "IMPLEMENTATION_FACT for the LGGR I reference engine at source commit 5a132051a6ca5f44eed0d3e72c964d524b04208f. The typed Rust port maps all 139 declared API items, fields, constants and aliases, and classifies all 130 source test functions without changing the published source. Twelve scoped tests cover states, composition, metadata identity and hashes, forward/reverse G1 validation, strict verdict dispatch, exact counts and report integrity, three weight modes, residuals, expert facades and observed warnings. Original-source differential evidence comprises 4680 ordered Boolean samples, 1377 boundary cases, 657 detector cases, 480 kernel/residual pairs and 754 report-feasibility cases. Twenty-one unchanged Lean declarations from thirteen modules are reused; their full types and axioms are recorded, and actual Lean agrees with Rust on 4680 ordered count rows. Independent two-boundary composition checks cover 48 cases. The capture and 45-file source closure have rejected tamper controls. No new general Lean theorem about the complete Rust program, floating exp/pow, arbitrary Python objects or ndarray interfaces is asserted. Host bounds, explicit Rust defaults and error/warning representations are recorded; source limitations including unvalidated tolerance and sample-only adequacy warnings remain explicit. Existing F3/F4/F5 code is reused unchanged, with pending stack dependencies distinguished from current remote main. This does not close empirical P1, analytic obligations, full Volume I import, main integration or LGGR deletion eligibility.",
   "statement_sha256": "cacf5b431dfde9032818fd98fa47dc7ba0c94653ca7cd293ee1a13cd8f3ab715",

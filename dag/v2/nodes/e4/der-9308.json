@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3DischargeSixth.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3DischargeSixth.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3DischargeSixth",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_sixth.json",
@@ -35,7 +35,7 @@
       "target": "test:h3_discharge_sixth"
     },
     {
-      "content_sha256": "ac7bfac1f4f5ddce816fa5efd4be0e03af64f0e9b1febf4743a86bc4a953be6a",
+      "content_sha256": "3e60c8c352120f89fc7d4fde820915fcf6456ff307ac86ebb66cd7b00a681029",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9308_sixth.md",
       "role": "document_reference"
@@ -63,7 +63,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the sixth pin carrier, one change reaches loopState 1 from the given start, and the fifth potential on that loop is 6 while the sixth cost is 4, so the fifth potential is not the one-change bound. With both off-diagonal multiplicities equal to 1, the sum reading and the larger reading assign loop multiplicities 2 and 1, and the name count of both results is 1. Without the second multiplicity the two readings agree. Task: compare those two readings on this one state. Comparison class: that one identification, with and without the second multiplicity. Cost: one remaining term plus the loop multiplicity. A formula for every unchosen identification is not stated.",
   "statement_sha256": "4f67fa419d95b79ca8b35b03e216e83f7a32d4f561c84cb810789f0a036a5035",

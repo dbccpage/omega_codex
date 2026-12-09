@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "ab78c4fecb3b34a107b9d091f688d7f5391347245e8e2bee756479fec54b18ae",
+      "content_sha256": "26d2835b2cb9b43e625afb68cf75d0b34d0e9f535fc7563e6a28a6a7f4c267b6",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/ledgers/CW_LEDGER.md",
       "role": "document_reference"

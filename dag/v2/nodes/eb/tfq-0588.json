@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/LocalCompatibility.lean",
+      "file": "fm/lean/AnomalonCosmos/loose_files/LocalCompatibility.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LocalCompatibility",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_compatibility_verification.json",
@@ -38,7 +38,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -46,21 +46,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "00a2a481670c7b1e9a3fb5c39748326a5ff7e598652e978ee6af8fe8c681813c",
+      "content_sha256": "c534778b8b2b850ebd43dd0578ee9eb349346c3f11f35ff386d18e0644983dc7",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0588_wdp_ch11_intersubjective_presentation_descent.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "837862c66d74716dae21d897f77a817a86de451392b3272293682759e47d7541",
       "kind": "local_disk",
-      "path": "code/rust/wdp/chapters/ch11_intersubjective_descent.rs",
+      "path": "code/rust/src/wdp/chapters/ch11_intersubjective_descent.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -98,7 +97,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Intersubjective presentation descent on a 3-window cover exhibits a frustrated parity obstruction when overlap cycles sum to odd parity.",
   "statement_sha256": "d60cc7079362592cb43f29cbe232f50574f8de1b9f9ff3c73010940ffa50f90a",
@@ -127,7 +126,7 @@
     "comparison": {
       "basis": "shared-lean-declarations",
       "dag_id": "DER-52",
-      "statement_sha256": "fe2dadb84112da095470819143de4cd77ffa723a68deddf2d8ea6fc8b2652789"
+      "statement_sha256": "8be0190d2eb04412a0a85930e765a7f1632ee7af9accff12b68ef21f2677d517"
     },
     "rationale": "Two Boolean equality constraints and a third inequality each have a local assignment, and all three have no common assignment. The Lean witness uses the three-window case.",
     "reviewed_statement_sha256": "d60cc7079362592cb43f29cbe232f50574f8de1b9f9ff3c73010940ffa50f90a",

@@ -3,11 +3,11 @@
     {
       "content_sha256": "7aafb24c08769aecd7aa0b407307b6ff367c00500e8762ccfa4f2f6a5e1f5aa5",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FidelityAdequacy.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FidelityAdequacy.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "boolean-replay-of-eight-fidelity-clauses",
       "role": "primary",
-      "statement_sha256": "9d5f0a95cbf67af8c7dfe11f81a369c703fc1787838ad42b5c8b344a99724e9f",
+      "statement_sha256": "cf4b29faccf971c5c9e8d7e5b154fd1e99b535b47a897df293cedf4473e7c9e8",
       "system": "MSC2020"
     },
     {
@@ -53,14 +53,14 @@
       "label": "Proof theory and constructive mathematics",
       "review_slug": "boolean-replay-of-eight-fidelity-clauses",
       "role": "secondary",
-      "statement_sha256": "9d5f0a95cbf67af8c7dfe11f81a369c703fc1787838ad42b5c8b344a99724e9f",
+      "statement_sha256": "cf4b29faccf971c5c9e8d7e5b154fd1e99b535b47a897df293cedf4473e7c9e8",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "matching_source": "DER-24357",
     "rationale": "Inherited subject classification from discharged source DER-24357.",
-    "reviewed_statement_sha256": "9d5f0a95cbf67af8c7dfe11f81a369c703fc1787838ad42b5c8b344a99724e9f",
+    "reviewed_statement_sha256": "cf4b29faccf971c5c9e8d7e5b154fd1e99b535b47a897df293cedf4473e7c9e8",
     "slug": "boolean-replay-of-eight-fidelity-clauses",
     "status": "CURRENT",
     "topic_review": "identical-claim-text"

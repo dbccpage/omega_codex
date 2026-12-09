@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Networks and circuits as models of computation; circuit complexity",
       "review_slug": "edge-residual-bits-match-endpoint-xor",
       "role": "primary",
-      "statement_sha256": "81e85142f26f1b0ee13c7e58ebb988c8d2a7f08c1b5ff75678faa3c758faf71e",
+      "statement_sha256": "c7e8a71575f5f3a23c4734de7e1bbd933c55b745c88d3ce890339363f7061df0",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "edge-residual-bits-match-endpoint-xor",
       "role": "secondary",
-      "statement_sha256": "81e85142f26f1b0ee13c7e58ebb988c8d2a7f08c1b5ff75678faa3c758faf71e",
+      "statement_sha256": "c7e8a71575f5f3a23c4734de7e1bbd933c55b745c88d3ce890339363f7061df0",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "3e7e8784fa4d61231d9fe14f83864c3bd661d2ef34056db6ec9f429a2d12fbcd"
     },
     "rationale": "Every network edge residual equals the input edge bit XOR the two endpoint labels.",
-    "reviewed_statement_sha256": "81e85142f26f1b0ee13c7e58ebb988c8d2a7f08c1b5ff75678faa3c758faf71e",
+    "reviewed_statement_sha256": "c7e8a71575f5f3a23c4734de7e1bbd933c55b745c88d3ce890339363f7061df0",
     "slug": "edge-residual-bits-match-endpoint-xor",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

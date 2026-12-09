@@ -30,7 +30,7 @@
       ]
     },
     {
-      "bound_sha256": "8f8bb8b1131dce78ae07cdbab93450e72554b5737930f46be636a6d825af4637",
+      "bound_sha256": "b5336812ba78fbce16bbbc4cd535417c3f2d75ecb88791de94e272e5507791b4",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_f2_calculus.rs",
       "kind": "rust_check",
@@ -60,13 +60,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "e7d1aa6a63d44d9aad1c1860abf70c814bbfe1df8bb2d7b124bb3882685ee558",
+      "content_sha256": "83dd91249e6c6c9b7f398c102554c4abb633cd6049cea1723afd60406ce26596",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/f2_local_calculus.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a668b45ee4b4246447b717984deeeb2d1af43b2bab34aafabedc763acca79371",
+      "content_sha256": "51348b989cbe67c27e38bc131211dcf8d0fc1c25ae9523c7ed05eab9efe56c9c",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/f2_activation_helper.md",
       "role": "document_reference"
@@ -110,7 +110,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For supplied field-valued C and D differentiable at a with derivatives c and d, S(x)=C(x)*(1-D(x)) has derivative c*(1-D(a))-C(a)*d. At an interior local maximum relative to [0,1], c*(1-D(a))=C(a)*d. Rational examples exhibit a quadratic peak and give counterexamples to omitting interiority, differentiability or treating stationarity as sufficient. The archived integer expression and conditional rearrangement are retained as algebraic baselines. This is the local-calculus F2 reconstruction; the literal real-valued source specialization remains open, complete_f2_import and LGGR deletion eligibility stay false.",
   "statement_sha256": "0a3b48eed3cdcc5117c7eec4d4dc8b58e05efc8b195450567778bd82cd23cddd",

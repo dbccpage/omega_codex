@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): For the tetron cochain complexes over F2: code distance = min over nonzero H1 classes of the coset minimum weight. On an R x C torus it is min(R,C) for (2,3), (3,3), (3,4), (4,3) and 4x4. On a cylinder it is rows+1 for (2,3), (3,3), (2,4) and 3x4 (= 4). On the 3x4 torus the per-class minimum weights are 00->0, 01->4, 10->3, 11->7. Structure: the 3x3 torus has V9 E18 F9 with rank d0 = rank d1 = 8 and H1 = 2. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-1.map.json as fermion_lie-1/surface-code-distance; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "2635de6828a062f071dcea3d5145998852698d6a56f6febc990a32273dbe0572",

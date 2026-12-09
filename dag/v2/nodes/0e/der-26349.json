@@ -26,13 +26,13 @@
       "target": "test:grade_two_fixtures"
     },
     {
-      "content_sha256": "d384088833193a096f061e1a9def48fa86a3e423a519c6c2d60b629a558f659a",
+      "content_sha256": "6ee754792360df14f424f504fbcd4f0065cd174a5c193cf3ce911b6bccc4baab",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "447c967e9fd391fddda160f71d68f381489777cbfaf8d283116975e94e0966df",
+      "content_sha256": "2443c3767be8753d88290c9575947a403fade84f76d8de3754df9d5687c62a3e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/units/PFP-46.map.json",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "8711ecaa37407c4451076eff2f4c0f9d7939316791dd01fe8c9f91759bd10b81",
+      "content_sha256": "2acfcdf5fbd9b13613a2efc147ce4c12daeaf0eb88cf4733d480b2a1074cb6d4",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade2_agent4/fixtures/example_03_triplet_triangle_frustrated.json",
       "role": "document_reference"
@@ -75,7 +75,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Each triplet projector has kernel dimension two. All three two-projector stacks have bounded integral 6L and the full triangle integral 9L, giving exact left inverses.",
   "statement_sha256": "49565c0f556385f3af9cfaa5051d63afa92dd56ef1a3b14d816cc1a5a1a367ef",

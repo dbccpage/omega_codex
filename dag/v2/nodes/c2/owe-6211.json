@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6c8583d363b173fd6e3d390d9623723dc7d9627fd81b0a1fbd8f1eb34b66a07f",
+      "content_sha256": "62348a95dae721c17f9fc9481fe18578dc843184312ac22564eb36c133339cff",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_three_identification/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-26211 on the pinned finite runs. Recovered claim (low value): Reading R: every maximal branch reaches the all-collapsed fixpoint in <= n-1 identification rounds; no cut, no terminal_no_response. Legacy source: research/identification_dual/CLAIM_LEDGER.md:ID-09. Listed in the legacy claim map legacy_2026-11-09/L57-research-09.map.json as L57-research-09/idd-closure-round-bound; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "f1d33566deb4e70f9dea76ef551b95d2390d13485476fbad58482229b4b5aa76",

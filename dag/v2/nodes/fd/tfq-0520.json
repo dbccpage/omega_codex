@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/WdpBatch8.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/WdpBatch8.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WdpBatch8",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch8_verification.json",
@@ -26,13 +26,13 @@
       ]
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "eb2d5dd67e2f9c176d136e39bd8b0ba6681afb8004f939aff3c3f5e5706a4762",
+      "content_sha256": "8f50851948febd493485375257cdc1f1c5182c3a91d75e2c4012ca60b8ab9c22",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0520_sn_postnikov_refusal.md",
       "role": "document_reference"
@@ -42,7 +42,7 @@
   "claim_role": "impossibility",
   "code": "PGW-SN-POSTNIKOV-REFUSAL",
   "defines_terms": [],
-  "gate_status": "LEGACY_UNATTESTED",
+  "gate_status": "APPROVED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -60,7 +60,6 @@
     "parents": [
       "TFQ-0516"
     ],
-    "primary_rust_module": "code/rust/src/wdp/genesis_and_sn.rs",
     "stage": "06_wdp",
     "uuid": "e3ff16d7-f5d8-5b58-983b-34d9b2631e2b"
   },
@@ -71,7 +70,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The declared finite S(n) count is 0 at stage 0 and 1 at stage 1, so no natural number equals it at every stage. At fixed stage the declared count is independent of the separately supplied depth. A Postnikov comparison requires a topological realization whose component counts agree with this code and a fixed-space tower preserving those counts.",
   "statement_sha256": "6d53aa5ef0322d4c35ad29786696e321907d2221fb7c0ae269a1c4feede16ba5",

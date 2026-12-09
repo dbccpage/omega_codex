@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3DischargeTwentythird.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3DischargeTwentythird.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3DischargeTwentythird",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_twentythird.json",
@@ -48,7 +48,7 @@
       "target": "test:h3_discharge_twentythird"
     },
     {
-      "content_sha256": "483a386dd552b65de3353d952cb77104c6d8ba1b7c24b49d5fd3ebfd43c52c20",
+      "content_sha256": "f4aafb35c324a9ef5e80bb641a74e74e4d4513692d6766ee609cf2a5752b7311",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9324_twentythird.md",
       "role": "document_reference"
@@ -76,7 +76,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the twenty-third pin carrier, the example triple (1, -1, 0) on edges (0, 1), (1, 2), and (2, 0) has gauge 0 and shift sum 2, and the cost at n = 3 is 5. The example cost is n plus the least shift sum. The zero gauge is at most the shift sum at gauge (1, 0). A term count reaches another exactly when the other count is positive or both counts are zero. Task: compare term counts on this three-term example. Comparison class: term counts on this example. Cost: n plus the least shift sum on the example. Equality with Phi_1 is OWE-37, discharged by DER-11300 for antisymmetric tables only; this table is not antisymmetric, so only the identity at each gauge and the lower bound of DER-11300 apply.",
   "statement_sha256": "d5327f95071b4dd001c7c563e734ffad2660eac5e9c9e649591641bf43a4600a",

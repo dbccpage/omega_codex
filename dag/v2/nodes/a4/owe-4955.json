@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): PFP retired its fixed-section phi1 scorer as not the quotient minimum; notebooks 950.09-950.12 now raise NativeFunctionalUnavailable on every phi1 call; only cycle sums/residuals remain checkable. Legacy source: education/004_oepfp/curriculum/950_theory/concepts/lesson_950_09_3_compute_finite_cycle_with_exact_fractions.md. Listed in the legacy claim map legacy_2026-11-10/PFP-02.map.json as PFP-02/retired-fixed-section-phi1; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "f8c5ef4cc048ac12a1978a82f4ae7a5154878b488636ead7ce4412c7e13e7a39",

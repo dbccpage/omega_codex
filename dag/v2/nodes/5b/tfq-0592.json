@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/WdpBatch6.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/WdpBatch6.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WdpBatch6",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch6_verification.json",
@@ -45,7 +45,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -53,21 +53,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "211a3eb2cc4462adc1f649ef0a1e407a5524fc66c85da468e24fd5e371841baa",
+      "content_sha256": "fcc13b12db337eec6e79f0160a89a1ba84b5426c808350806304092ca8921ea5",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0592_wdp_ch15_authority_separate_layer_firewall.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "2f1377009da438c2ce464ccd5dd608cc3263f8f442781a170447a3182a4d9087",
       "kind": "local_disk",
-      "path": "code/rust/wdp/chapters/ch15_authority_isolation.rs",
+      "path": "code/rust/src/wdp/chapters/ch15_authority_isolation.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -105,7 +104,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Receipt verification is logically independent of administrative jurisdiction or policy authority.",
   "statement_sha256": "6ca8cee4cf417b97325e4349f81d3915883a8ad7936d3782625fe30e8502a444",

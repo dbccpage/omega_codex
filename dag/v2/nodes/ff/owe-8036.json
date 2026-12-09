@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "81cd19b217c9f610985e6fa4d15cda42f92caa07cd3e0ae05d3abb9b42d1d29c",
+      "content_sha256": "2c9d7e3d9307333978a03ec17332126a597049f621ec5eaf4266ea73bac5a493",
       "kind": "local_disk",
       "path": "dag/derivations/test_civ/der_10604_identity_across_presentations.md",
       "role": "document_reference"

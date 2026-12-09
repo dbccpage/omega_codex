@@ -63,7 +63,7 @@
       ]
     },
     {
-      "bound_sha256": "a90841f0713766c0129b4c4c2c94ac25a8b235fa987f4a3c89dff61ced0e8f2a",
+      "bound_sha256": "a93a5f2a336ec5acdef7d704f1ef02d0b2b9e63529ce62d8f1c61f912c03107a",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_trace_character_gauss.rs",
       "kind": "rust_check",
@@ -71,7 +71,7 @@
       "target": "test:test_trace_character_gauss"
     },
     {
-      "bound_sha256": "c0484d8803a039928a8ce5d1d4d5a745ee64e0e2ef2e803a96edc123ef8a845a",
+      "bound_sha256": "8f54e8489e03a3c885f3876f827c5c79f7adf0303dc25b6510299ea0308efbb5",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_trace_character_gauss_mutations.rs",
       "kind": "rust_check",
@@ -97,7 +97,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "1483da478b487b43a40ba346be3116982653bce7e162cc7c85d7069630c9105b",
+      "content_sha256": "95283178c25671a34f25a833ba3cd626a613c7109e010b6c2b68205d4f4c2872",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/phase_kernels/trace_character_gauss/README.md",
       "role": "document_reference"
@@ -126,7 +126,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/PhaseKernels/TraceCharacterGauss.lean (core Lean 4.33.0 only, restricted to propext and Quot.sound, zero Classical.choice; imports PhaseKernels.PrimeGaussSignLaw, DER-11516, and PhaseKernels.RootOrderAllModuli, DER-11510; extends DER-11515 and DER-11516): defines FinField.toScalars, derives x^q = x (finField_pow_card_eq_self), prime-characteristic Frobenius additivity (char_p_add_pow, frob_add), and absolute trace additivity and Frobenius invariance (absTrace_add, absTrace_frob_eq_self); establishes uniform p^(k-1) trace fibers (trace_surjective, trace_fiber_eq_ker_length, trace_ker_mul_prime_eq_card, trace_fiber_uniform_prime_pow); constructs traceStarAddChar and instantiates linear-sum dichotomy, quadratic Gauss norm q, and prime Gauss norm/sign laws (trace_linear_char_sum_dichotomy, trace_quad_gauss_norm_sq, prime_gauss_sum_norm_and_sq) with inhabited GF(9) and GF(27) Eisenstein fixtures and zero_trace_countermodel, discharging OWE-3847.",
   "statement_sha256": "38816422123bd383e3c2bb20e72f206d1829ad05523d91abddcfb05580fc6114",
@@ -138,7 +138,7 @@
       "label": "Number theory",
       "review_slug": "finite-field-trace-fibres-linear-character-dichotomy-and-gauss-laws",
       "role": "primary",
-      "statement_sha256": "17ed46fa414268f59f52c87ef0cb4d0b745114cc4a6d11c70d3c3a9aed7bf4c6",
+      "statement_sha256": "38816422123bd383e3c2bb20e72f206d1829ad05523d91abddcfb05580fc6114",
       "system": "MSC2020"
     },
     {
@@ -147,7 +147,7 @@
       "label": "Abstract harmonic analysis",
       "review_slug": "finite-field-trace-fibres-linear-character-dichotomy-and-gauss-laws",
       "role": "secondary",
-      "statement_sha256": "17ed46fa414268f59f52c87ef0cb4d0b745114cc4a6d11c70d3c3a9aed7bf4c6",
+      "statement_sha256": "38816422123bd383e3c2bb20e72f206d1829ad05523d91abddcfb05580fc6114",
       "system": "MSC2020"
     },
     {
@@ -156,13 +156,13 @@
       "label": "Associative rings and algebras",
       "review_slug": "finite-field-trace-fibres-linear-character-dichotomy-and-gauss-laws",
       "role": "secondary",
-      "statement_sha256": "17ed46fa414268f59f52c87ef0cb4d0b745114cc4a6d11c70d3c3a9aed7bf4c6",
+      "statement_sha256": "38816422123bd383e3c2bb20e72f206d1829ad05523d91abddcfb05580fc6114",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The additive trace has uniform fibres of the stated size. Its induced character gives linear vanishing and the quadratic norm and prime sign laws on their terms.",
-    "reviewed_statement_sha256": "17ed46fa414268f59f52c87ef0cb4d0b745114cc4a6d11c70d3c3a9aed7bf4c6",
+    "reviewed_statement_sha256": "38816422123bd383e3c2bb20e72f206d1829ad05523d91abddcfb05580fc6114",
     "slug": "finite-field-trace-fibres-linear-character-dichotomy-and-gauss-laws",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

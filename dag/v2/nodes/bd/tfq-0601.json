@@ -32,7 +32,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -40,21 +40,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "68d614ff1eb38174d68f5315bee5e7827a9e65a374b68dd12237741d876cc18a",
+      "content_sha256": "c9f1ee89883342a7bd36113bb98920a05ce5e6c538582e6bd3597f6242a1168b",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/tfq_0601_po001_covering_edge_descent_to_functorial_presheaves.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b23c043c4a092b4d40c7fdfd777398911f6ce6270fd9e3de261425104e6b8603",
       "kind": "local_disk",
-      "path": "code/rust/po/covering_edge.rs",
+      "path": "code/rust/src/po/covering_edge.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -94,7 +93,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Every covering-edge assignment extends to a unique strict functorial completion on saturated chains. This node's module (ProjectionObstruction.Presheaf.StrictCompletion) declares no curvature cochain: the identity delta_2 K = 0 for the composition curvature K is carried, on Int-valued restriction systems whose lowest restriction r_{1,0} respects subtraction, by TFQ-0682 (ProjectionObstruction.Curvature.ReggeBianchi, regge_bianchi_identity_unconditional) and, in quad-restriction form under the same hypothesis on r_{B,A}, by DER-120 (quad_delta2_curvature_eq_zero).",
   "statement_sha256": "ccde5575a75d445ee65d24b9f5498098414c6dfbb60118e718df43c1ec7f5317",

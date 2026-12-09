@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "content_sha256": "b2561ae0f7d7167342d4c2b57960b493c5ac76e34596afc50badc828ab3afa51",
       "kind": "local_disk",
       "path": "dag/derivations/integration/shortlist_44/README.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Associative rings and algebras",
       "review_slug": "finite-corpus-weighted-sum-over-boundary-classes",
       "role": "primary",
-      "statement_sha256": "4e9d57c747948642e90df9bf83be1ae7f8915e6b1f0007a61fd71cddf130ed9b",
+      "statement_sha256": "adaef6e53db5e75b0993da87cd57b3eba9ed5fddaa88456db7d59813b93ad714",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "finite-corpus-weighted-sum-over-boundary-classes",
       "role": "secondary",
-      "statement_sha256": "4e9d57c747948642e90df9bf83be1ae7f8915e6b1f0007a61fd71cddf130ed9b",
+      "statement_sha256": "adaef6e53db5e75b0993da87cd57b3eba9ed5fddaa88456db7d59813b93ad714",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "f390ae70493ee5b783119f1748e03024a5f9b3e16ab21661ffa8889396cc6a11"
     },
     "rationale": "The supplied boundary decomposition, conjunctive evaluator, and multiplicative action and proposal give a sum of products of two weighted sums for each boundary class.",
-    "reviewed_statement_sha256": "4e9d57c747948642e90df9bf83be1ae7f8915e6b1f0007a61fd71cddf130ed9b",
+    "reviewed_statement_sha256": "adaef6e53db5e75b0993da87cd57b3eba9ed5fddaa88456db7d59813b93ad714",
     "slug": "finite-corpus-weighted-sum-over-boundary-classes",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

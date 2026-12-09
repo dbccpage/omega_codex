@@ -1,15 +1,15 @@
 {
   "artifacts": [
     {
-      "content_sha256": "adee39ba0ce0303ef192197627b7484db10330fc7a157e0e4bc193acfae2f4cd",
+      "content_sha256": "243f29b4951644c8c3ca3bd2e3b843d0ee1ac7bf192ea11a925b6a5d07eb65ee",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/phase_kernels/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -33,7 +33,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-11510. OWED: DER-11503 decides which root orders M admit shift-invariant mass-keeping kernels on Z/N only for bounded M (N = 2 to M = 16 in Lean and 24 in Rust; N = 3 to 12 and 30; N = 5 to 6 and 20; N = 7 to 14 in Rust only). Owed: for N = 2 and for every odd prime N, keepers exist exactly when D(N) divides M and every phase lies in the subgroup of order D(N), for every M; or a reduction from an arbitrary M to a bounded census. DER-11504 forces the reduced denominator of the quadratic coefficient for every M; this asks the same for every cost table, with the even-site rivals (N = 4, 6, 8) kept apart.",
   "statement_sha256": "5573e6eac02636f4411a7f24f9660fff0002692a8127aa70f4bed68247895bc8",
@@ -72,7 +72,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-11510",
       "edge_note_sha256": "57946803ad8b925550c8930314536db54c669e91e2351b289be16e77bd5cbc38",
-      "statement_sha256": "5f76aa30dcd996a4c67851981f5e05b183386b6baae23298b2c6b7671c1f55b2"
+      "statement_sha256": "404f1d8284f88ada2eb5849c1096f071dc72d6cf0f89966a296749c61a2d48b1"
     },
     "rationale": "The all-moduli result covers the two-site and odd-prime settings. The four-site construction is a contrasting even-size result.",
     "reviewed_statement_sha256": "5573e6eac02636f4411a7f24f9660fff0002692a8127aa70f4bed68247895bc8",

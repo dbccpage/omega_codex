@@ -16,13 +16,13 @@
       ]
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f6ad0d9b8fda42fb392b797d8a2e93aa513aa6cd47b957ae1b5d5566848c66a6",
+      "content_sha256": "919ba8c8620b82a0d2d6d8dafd4b7c995ce1c02f8f124caf6918e347f73405ea",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_18.md",
       "role": "document_reference"
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "observer_functor: tag_reveal is not a group action (counterexample).",
   "statement_sha256": "d72cc004ca702e4e5dec40b31cac433248c5a07f9bc62855716154ca549a793b",

@@ -15,9 +15,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a9100ef53189f3d9a68cfceab33c584d09de4dde73e8484b783f9f9f975fa3c4",
+      "content_sha256": "bdcf64756e3041020be9a58f3e1895f0429a2330a1b63ab73960946fa6751110",
       "kind": "local_disk",
-      "path": "atlas/papers/005_local_green_global_red_lggr/README.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/README.md",
       "role": "document_reference"
     }
   ],
@@ -43,7 +43,7 @@
     "LGGR",
     "LGGR-C12"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the example histories the audit returns COMPOSITION_VERIFIED (good), OBSTRUCTION_DETECTED (bad: signed total 2 > 1), WITNESS_INCOMPLETE (reports only: missing endpoints), WITNESS_INCOMPLETE (open obligation retained) and AUTHORITY_REQUIRED (changed authority id).",
   "statement_sha256": "0acb16e3f6833ea0095dbb63666259ea01914de10829ec7ab17abad52a720133",

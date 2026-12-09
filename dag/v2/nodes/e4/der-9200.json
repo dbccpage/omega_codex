@@ -32,7 +32,7 @@
       "target": "test:test_gaussian_weight_width"
     },
     {
-      "content_sha256": "f30aa1ab23c3661919aac148cb97600c6a17fb985f049df852564023932d3f73",
+      "content_sha256": "de7320eddcc580740322f6ba69a90e63622cdc6e0a808bfbf71f57c8ec774a3f",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/gaussian_weight_width/README.md",
       "role": "document_reference"
@@ -62,7 +62,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Pairing adjacent real rational coordinates preserves square mass and uses the rounded-up half of the input length, including for DER-9136 blocks. At unit total mass the two specified sectors with masses 1/3 and 2/3 each require at least two Gaussian-rational coordinates, with an exact witness of total width four. The vector (1, 1+i) has squared mass ratio 1:2 and has no common Gaussian-rational rescaling to unit mass. Multiplication by the supplied i preserves sector mass, and two applications negate every coordinate. The sectors and carrier are inputs; the general geometry remains open.",
   "statement_sha256": "75bb449c185d516a72d91f8dac4e9bf3ca79677e9846f66b45213aea89f73430",

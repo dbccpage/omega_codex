@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/WolandSelectedRecheckVerdict.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/WolandSelectedRecheckVerdict.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WolandSelectedRecheckVerdict",
       "receipt_path": "dag/derivations/06_wdp/woland_selected_recheck_verdict/evidence/lean_receipts/woland_selected_recheck_verdict_verification.json",
@@ -43,7 +43,7 @@
       "role": "rust_verification_receipt"
     },
     {
-      "content_sha256": "c2695650de3f164f4e8c334ec938b2a5c749fb278e45bd5677df968e39cc79d9",
+      "content_sha256": "8a0b3acd75416f06b8b9f79e0d4a9621bec4fef7e03126748eafc4518f143d3c",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/woland_selected_recheck_verdict/README.md",
       "role": "document_reference"
@@ -76,7 +76,7 @@
   "research_map_refs": [
     "N14"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Fix a final candidate, its host-custodied manifest, an effective acceptance, and supplied historical replay and receipt data. The newest eligible replay pair determines the verdict. If no pair is eligible there is no host check on record. If the selected action's acceptance is stale, the verdict is CURRENT_ACCEPTANCE_UNCHECKED even when the pair is blocked. For a current action, blocking precedes receipt evaluation. For a current unblocked pair with a receipt, binding mismatch precedes manifest mismatch, and a correctly bound receipt on the final manifest gives CHECK_PASSED at exit zero or CHECK_FAILED otherwise. The verdict reads no other receipt once the pair is fixed.",
   "statement_sha256": "052dd8b463158d1c5ddd84b6e62ef2f59c696f9601c914f5c36486849e422bbc",

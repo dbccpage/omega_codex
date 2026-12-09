@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/SwarmClaimLedgerContract.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/SwarmClaimLedgerContract.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.SwarmClaimLedgerContract",
       "receipt_path": "dag/derivations/witnessed_difference/evidence/wdp_swarm_claim_ledger_contract_verification.json",
@@ -41,7 +41,7 @@
       ]
     },
     {
-      "bound_sha256": "b3e85ed0b40d1df95e0d6786da6f1f46b8220639ae35e554054fec3c43349c57",
+      "bound_sha256": "8fc56bf720917c3ef1f081a5a8cc2786c992c0682ef9eb94a0b9ef97a3facbc2",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_learning_swarm_stage9.rs",
       "kind": "rust_check",
@@ -49,11 +49,10 @@
       "target": "test:test_learning_swarm_stage9"
     },
     {
-      "bound_sha256": "a77c36b73d561c10958cbc2e284e6217419379557c3ab0183c1078600930add8",
+      "bound_sha256": "b4d0afaf4f5b98b0e0a4c870d1d8c461f1834cc0239d20c2d3d7b2b02cf674eb",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_learning_swarm_stage9_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_learning_swarm_stage9_mutations.json",
       "role": "rust_check",
       "target": "test:test_learning_swarm_stage9_mutations"
     },
@@ -64,7 +63,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "3ecc2066f48f3958b31e4b10c267209f2083ae75b4ce6fb393702f93438c19f2",
+      "content_sha256": "a760ecb1b2c33b525a41d965d2d685289286b3a3c97c33d0ed428c4ecccaa07f",
       "kind": "local_disk",
       "path": "dag/derivations/witnessed_difference/der_14850_learning_swarm_stage9.md",
       "role": "document_reference"
@@ -96,7 +95,7 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/SwarmClaimLedgerContract.lean (formal operational specification and claim contract; imports Reasoning.ClaimTerms and WitnessedDifference.EngineReasoningGates; dependencies within propext and Quot.sound): verifies local-checker elevation (elevateClaim_accepted_spec, elevateClaim_without_localCheck_refused, elevateClaim_missing_receipt_refused, elevateClaim_changed_statement_refused, claims_raised_without_local_check_zero), mandatory zero-silence closed-plus-abstained batch accounting (exhaustion_never_verifiedRefutation, total_accounting_closed_plus_abstained_eq_total, total_accounting_abstention_split, zero_silent_runs_of_batchAccounted, silent_run_breaks_batchAccounted) with checked microdollarsPerClosedOpt, frozen held-out non-leakage (heldOutDisjointBool_iff_heldOutDisjoint, heldOut_non_leakage_of_disjoint, heldOut_leakage_refused), and distinct-checker Woland separation (woland_separation_of_accepted, woland_shared_checker_refused, woland_cross_gate_shared_id_refused) instantiated on the canonical 32 = 16 + 16 obligation manifest (6 closed, 26 abstained = 4 verified refutations + 22 exhaustion, 0 silent, 3,300,000 total microdollars, 550,000 microdollars per closed problem, omega = 101 != woland = 202), replayed in code/rust/src/spine/information/learning_swarm_stage9.rs and omega_solvers::router_swarm_learning_client in anomalon.",
   "statement_sha256": "e87cc1a96021f51789cc3820e56a795b3090ce688339dfccc09cdbf6feb056bf",
@@ -108,7 +107,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "checker-bound-claim-elevation-and-complete-batch-accounting",
       "role": "primary",
-      "statement_sha256": "3dea3884886ca194a74e70a2139e3f7b19845bbb2dba835abfb1426dd14f9b88",
+      "statement_sha256": "e87cc1a96021f51789cc3820e56a795b3090ce688339dfccc09cdbf6feb056bf",
       "system": "MSC2020"
     },
     {
@@ -117,7 +116,7 @@
       "label": "Enumerative combinatorics",
       "review_slug": "checker-bound-claim-elevation-and-complete-batch-accounting",
       "role": "secondary",
-      "statement_sha256": "3dea3884886ca194a74e70a2139e3f7b19845bbb2dba835abfb1426dd14f9b88",
+      "statement_sha256": "e87cc1a96021f51789cc3820e56a795b3090ce688339dfccc09cdbf6feb056bf",
       "system": "MSC2020"
     },
     {
@@ -126,13 +125,13 @@
       "label": "Statistics",
       "review_slug": "checker-bound-claim-elevation-and-complete-batch-accounting",
       "role": "secondary",
-      "statement_sha256": "3dea3884886ca194a74e70a2139e3f7b19845bbb2dba835abfb1426dd14f9b88",
+      "statement_sha256": "e87cc1a96021f51789cc3820e56a795b3090ce688339dfccc09cdbf6feb056bf",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The stated gate checks receipt binding and separation, held-out disjointness and closed-plus-abstained counts. The finite benchmark terms are given.",
-    "reviewed_statement_sha256": "3dea3884886ca194a74e70a2139e3f7b19845bbb2dba835abfb1426dd14f9b88",
+    "reviewed_statement_sha256": "e87cc1a96021f51789cc3820e56a795b3090ce688339dfccc09cdbf6feb056bf",
     "slug": "checker-bound-claim-elevation-and-complete-batch-accounting",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

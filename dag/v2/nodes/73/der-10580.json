@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/Source/Divergence.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/Source/Divergence.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.Divergence",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/divergence_verification.json",
@@ -31,23 +31,23 @@
       ]
     },
     {
-      "bound_sha256": "302950dafb987a28ec23651a9de37f2bb2db53604474d7c89f651852f45d28bf",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "e0b8062d3b0ee79c862a493194d56265dc35dd3e74af968f605dd2cc236a5791",
+      "crate": "workspace",
       "file": "code/rust/tests/cw_divergence.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:cw_divergence"
+      "target": "file:cw_divergence"
     },
     {
-      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "content_sha256": "a40f2b3d066b843f62ba0f42eeb1da367557dce9daf78717a080f7032ea1c056",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -69,7 +69,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In CognitiveWarfare.Source.Divergence, 16 theorems check the following. Given a preimage selector for reports, some aggregation of reports reproduces pooled belief on every state exactly when pooled belief is constant on report fibres, and two states with one report carry total residual at least their pooled gap. Normalization only raises the threshold: from 1 the flights 1, 2, 3 give thresholds 2, 3, and 4, the gap at the observed level 3 is 0 on each proper prefix and 3 after all flights, it is 0 at threshold 1, and it is never negative for thresholds below 6. Reclassification at 4 is idempotent and no aggregation of the top report reproduces pooled evidence. The room of thresholds 0, 0, 3, 3, 4 stalls at 2, one added actor of threshold 2 tips all 6, and the falsification gap is 3. The tables are stipulated assumptions, not measured quantities. Axioms used are within propext and Quot.sound. code/rust/tests/cw_divergence.rs replays the threshold drift, the gap, the reclassification, and the cascade numerals in Rust.",
   "statement_sha256": "e914393a6f9773d3ac111d0cd78322b1d44d3350eb3cfda0f32d0fe7ddd9b7da",

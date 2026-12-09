@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16459. Recovered claim (medium value): The unit regular tetrahedron's Gram form (d0i+d0j-dij)/2 has all leading minors positive; negative distances fail at minor 2, coincident points at minor 3, d(1,2)=9 at minor 2. Read in fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/DistanceForm.lean (sha256 58500cc1c4fd), pos_form_positive, own_neg_*, near_degenerate_*. A check exists (level_engine/DistanceForm.lean:pos_form_positive) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "00ff5681d137ac038b4316e19ca82601765a594bfb19411c1c601a474c56ebec",
@@ -44,7 +44,7 @@
       "label": "Convex and discrete geometry",
       "review_slug": "tetrahedron-gram-minors-and-controls",
       "role": "primary",
-      "statement_sha256": "859e9e667ae39082d3ea0ce6d027216fd97c2d12adc4dcdb47413115ddc76ac2",
+      "statement_sha256": "00ff5681d137ac038b4316e19ca82601765a594bfb19411c1c601a474c56ebec",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "tetrahedron-gram-minors-and-controls",
       "role": "secondary",
-      "statement_sha256": "859e9e667ae39082d3ea0ce6d027216fd97c2d12adc4dcdb47413115ddc76ac2",
+      "statement_sha256": "00ff5681d137ac038b4316e19ca82601765a594bfb19411c1c601a474c56ebec",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "15fe35137bdf3817a1c0de68b9f7f53c187e68393eabd3de73bb91b6250eddf9"
     },
     "rationale": "The original obligation and its recorded result both concern tetrahedron gram minors and controls.",
-    "reviewed_statement_sha256": "859e9e667ae39082d3ea0ce6d027216fd97c2d12adc4dcdb47413115ddc76ac2",
+    "reviewed_statement_sha256": "00ff5681d137ac038b4316e19ca82601765a594bfb19411c1c601a474c56ebec",
     "slug": "tetrahedron-gram-minors-and-controls",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/ContextParityCertificates.lean",
+      "file": "fm/lean/AnomalonCosmos/loose_files/ContextParityCertificates.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ContextParityCertificates",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_context_parity_certificates_verification.json",
@@ -48,7 +48,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cfa14271e5cfe1a7118369b422f1504f0c68979519b7f78138028528ca62ef2a",
+      "bound_sha256": "004d249c83bc2b1c054e7d02d1fdfba062b500dd7546c2954b0286335dcea4af",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/tests/test_context_parity_certificates_mutations.rs",
       "kind": "rust_check",
@@ -56,7 +56,7 @@
       "target": "test:test_context_parity_certificates_mutations"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -98,7 +98,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/ContextParityCertificates.lean (core-only reconstruction of PFP@8050c66:workflows/tasks/certified_challenges/c027_kochen_specker_contextuality checker and ops/lean4/quantum_mechanics/DerivationDagQMClosure.lean:ds_qm120_mermin_peres_f2_no_global_section, and of LGGR@0b026fa:lean4/LggrVIII.lean:mermin_peres_magic_square_parity_obstruction and pairwise_compatible_three_cycle_contextual_obstruction; structural obstruction over finite context tables with Nat valuations, not a statement about quantum mechanics): for contexts given as List (List Nat) and v : Nat -> Nat, the total over contexts equals the sum of v over the flattened incidence list (sum_flatten) and, over any duplicate-free covering ray list, the sum of degree r * v r (double_count_degree); if every ray has even degree the total is even (sum_even_of_even_count, total_even), so with an odd number of contexts no valuation gives every context sum 1 (parity_certificate_sound), and with uniform odd context size and even degrees the number of contexts is even (even_contexts_of_odd_size, no_odd_size_certificate). Decided instances: a 3 x 3 Bool table with even row parities and column parities (even, even, odd) has no assignment (mermin_peres_no_assignment); signs for x1 y1 x2 y2 x3 y3 cannot give x1x2x3 = +1, x1y2y3 = y1x2y3 = y1y2x3 = -1 (ghz_no_sign_assignment); no Int masses with d000 and d111 nonnegative have the three pairwise anti-correlated marginals scaled by 2 (specker_no_global_table). Negative fixtures, decided or exhibited: an odd-degree table with a valuation (odd_degree_valuation), an even-count table with a valuation (even_count_valuation), an even-size table with odd count (even_size_triangle), a covering list with a repeated ray (double_count_needs_nodup), the Mermin-Peres, GHZ and Specker controls (mermin_peres_even_control, ghz_flipped_control, specker_two_pairs_table) and a signed Specker table (specker_needs_nonneg). Differences from the sources: the generic list statement is new (the legacy results are per fixture); the LGGR three-cycle theorem computes -1 on constants and ties no table to marginals, here all twelve marginal equations are hypotheses; only the two diagonal cells need nonnegativity. Sibling of DER-94, which fixes 18 rays over Fin and imports nothing here. Admissions: Lean core host, parity and sign constraints supplied as bits, Nat-valued valuations, degree read as List.count on the flattened list, GHZ sign convention sgn false = 1, Int masses scaled by 2. OPEN/OWED: derivation of the parity data from Pauli operators; the Kochen-Specker orthogonality-graph colouring check of the PFP checker.",
   "statement_sha256": "42f3ef7d570cda2ca4a99e3226814b6b49edf08287251a1e63b2e6375534ce9a",
@@ -110,7 +110,7 @@
       "label": "Contextuality in quantum theory",
       "review_slug": "parity-certificates-for-finite-context-tables",
       "role": "primary",
-      "statement_sha256": "fa5720e43dba60f593d011fc8260fc642d7f9806373753acf49c0fa0893929c8",
+      "statement_sha256": "42f3ef7d570cda2ca4a99e3226814b6b49edf08287251a1e63b2e6375534ce9a",
       "system": "MSC2020"
     },
     {
@@ -119,7 +119,7 @@
       "label": "Enumerative combinatorics",
       "review_slug": "parity-certificates-for-finite-context-tables",
       "role": "secondary",
-      "statement_sha256": "fa5720e43dba60f593d011fc8260fc642d7f9806373753acf49c0fa0893929c8",
+      "statement_sha256": "42f3ef7d570cda2ca4a99e3226814b6b49edf08287251a1e63b2e6375534ce9a",
       "system": "MSC2020"
     },
     {
@@ -128,13 +128,13 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "parity-certificates-for-finite-context-tables",
       "role": "secondary",
-      "statement_sha256": "fa5720e43dba60f593d011fc8260fc642d7f9806373753acf49c0fa0893929c8",
+      "statement_sha256": "42f3ef7d570cda2ca4a99e3226814b6b49edf08287251a1e63b2e6375534ce9a",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Odd parity of required context sums and even incidence at each entry obstruct a global valuation. The named examples verify the finite parity terms.",
-    "reviewed_statement_sha256": "fa5720e43dba60f593d011fc8260fc642d7f9806373753acf49c0fa0893929c8",
+    "reviewed_statement_sha256": "42f3ef7d570cda2ca4a99e3226814b6b49edf08287251a1e63b2e6375534ce9a",
     "slug": "parity-certificates-for-finite-context-tables",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

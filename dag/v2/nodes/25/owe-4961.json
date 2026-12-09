@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Register of 38 obligations: 2 shown, 6 TESTED-FINITE, 30 OPEN; earlier MECHANIZED entries cite Lean files and SG_L0..SG_L10 declarations that do not exist at the pin. Legacy source: education/004_oepfp/math/07_mathematical_obligations_register.yaml:audit_2026_10_20. Listed in the legacy claim map legacy_2026-11-10/PFP-05.map.json as PFP-05/obligations-register-audit; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c05cdb1075d5032de6d0386367c102af1c757b413256423cb49c998bf6249a90",

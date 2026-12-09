@@ -1,19 +1,19 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "content_sha256": "1b199f291b6a1e61871aa005d1413248e78a217175172fdbe5653c81ed32bc83",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_100/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6756d532994eb0351585aace8821073a4380f800789158baa5775e91f24f4f29",
+      "content_sha256": "1fcb02cbc36ca312fcf8b1a0dd41bddd0c438493ccac8ccb90650c1086355d42",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_100/results.json",
       "role": "document_reference"
@@ -37,7 +37,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): RepairQuotientProblem(D in Q^{m x n}, A in Q^{m x k}, w > 0): Gamma_raw(x) = ||Dx||_{1,w} and Gamma_quot(x) = min_u ||Dx + Au||_{1,w}. They agree for every x iff D^T K_w = D^T B_w, where K_w is the weighted box and B_w the box restricted to the annihilator of im A. The checker reduces this to the 2^m sign vertices (MAX_VERTEX_ROWS = 16). For a failed vertex, a Farkas certificate (upper multipliers, annihilator, restriction) yields an explicit (x,u) with a value gap, checked by verify_value_gap. Separately, the zero tests agree iff im D intersect im A = 0 (verify_zero_test_gap). A raw descent test (D d0 = 0) and a quotient descent test (D d0 = A G) are also provided. Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-0.map.json as wdp_functional-0/gamma-vertex-farkas-criterion; main carries only a special case or weaker form (DER-255:vertex_table_sufficiency). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ff728528c776fa311bd191bb9fb9e4123fe4789ea5e19cfdde7c38bc407b9e40",

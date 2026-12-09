@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7cca26ebc212af1a5952a35bf038467e9698293b4b7cbd1145163b22285a4b28",
+      "content_sha256": "fa975d5f44a1c32ea7894bad3852003696636b08f6092b4acf0c554c4d29ae28",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
       "role": "document_reference"
@@ -43,7 +43,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "DER-26128. A profitable unilateral change contradicts the requirement that every deviation have nonpositive gain. At (a,x) the first player can change to b for payoff 5 instead of 3. Recovered claim (low value): A claimed stable joint move is refuted by one profitable unilateral change; in the prisoner's-dilemma table, (a,x) is refuted since player 1 gets 5>3 by moving to b. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/stable_profiles/lean/StableProfiles.lean:own_neg_no_gain. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/stable-profiles-deviation; not found on main. Also stated in: pfp/infrastructure/tower_research/level_engine/payload/stable_profiles/spec.py; pfp/infrastructure/tower_research/level_engine/payload/stable_profiles/RESTATEMENT.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c916e92c589d216ff026145e22d803f4c1951d568e60defa31dcf13336582145",

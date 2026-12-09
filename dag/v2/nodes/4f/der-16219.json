@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Computation/TerminalTrack.lean",
+      "file": "fm/lean/Math/Computation/TerminalTrack.lean",
       "kind": "lean_decl",
       "module": "Computation.TerminalTrack",
       "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/TerminalTrack.json",
@@ -19,12 +19,12 @@
       ]
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "596b7eb7f5a11de2d656bdaf0ff5203424cca3bb10245bd20c8efd74e2b55390",
@@ -33,19 +33,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
+      "content_sha256": "8649a52a936a213aa828ed929301ab81122f9caad0d89010bc3a6dce484bd727",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "46510a7325be4759d876581504773b67f2a4b7f01f5ff38d1c7ac276e790aa98",
+      "content_sha256": "d324eb756e87d5f5534ae3e8798787665cb4647e504e4a94a77814997631ad0e",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16219_terminal_track.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b4a8906b011f0b57fb73b16309ff6144a803d7ecc7e5bdea88dba9db10b594f4",
+      "content_sha256": "90d30e9e8cb78c67465f9ffd00c9f64abd8853a7c5db01c406f8fdb817bbbe9f",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/atlas_summaries/der_16219_terminal_track.md",
       "role": "document_reference"
@@ -70,7 +70,7 @@
   "research_map_refs": [
     "N21"
   ],
-  "revision": 5,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In the projected marked track every finite representative of a terminal singleton output, including any padding and the empty binary numeral for zero, decodes to its natural value. The pinned compiler relations in the derivation transfer this representation to the terminal tape of the fixed machine M0. The Rust census checks decode of the reversed word mapped to some, followed by each padding k from 0 through 8, on none and on one positive for each of 1 through 255 (2304 rows), together with markedPrefix on those marks, the interior track some bit1 then none then some cons, decodeStack of each digits-plus-cons stack, the encodable construction on 0 through 255, and the four stacks empty, lone bit0, lone consList, and bit0 followed by consList, while leaving every natural, every padding, every track, and the machine M0 transfer in Lean.",
   "statement_sha256": "779e0a644fb22c32910551db43a3f5734fac35ecff06284a6cf412228da66cb8",

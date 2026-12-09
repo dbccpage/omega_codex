@@ -3,11 +3,11 @@
     {
       "content_sha256": "2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "protected-boundary-refusals",
       "role": "primary",
-      "statement_sha256": "c7072d75e8fe2a95e9b851ab053fccdcc4d7f442a464c462787bd675ff321c42",
+      "statement_sha256": "6694e4f591b2e54bbac35b2e0b5de1ccae51d09cc5815e0011ae882ce1db4beb",
       "system": "MSC2020"
     },
     {
@@ -53,14 +53,14 @@
       "label": "Grammars and rewriting systems",
       "review_slug": "protected-boundary-refusals",
       "role": "secondary",
-      "statement_sha256": "c7072d75e8fe2a95e9b851ab053fccdcc4d7f442a464c462787bd675ff321c42",
+      "statement_sha256": "6694e4f591b2e54bbac35b2e0b5de1ccae51d09cc5815e0011ae882ce1db4beb",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "matching_source": "DER-24566",
     "rationale": "Inherited subject classification from discharged source DER-24566.",
-    "reviewed_statement_sha256": "c7072d75e8fe2a95e9b851ab053fccdcc4d7f442a464c462787bd675ff321c42",
+    "reviewed_statement_sha256": "6694e4f591b2e54bbac35b2e0b5de1ccae51d09cc5815e0011ae882ce1db4beb",
     "slug": "protected-boundary-refusals",
     "status": "CURRENT",
     "topic_review": "identical-claim-text"

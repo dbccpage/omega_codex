@@ -1,19 +1,19 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "07e6d88bbe76601ebe1932dc0a51240a9f09e2a75a0c871c9a110aa55076d023",
+      "content_sha256": "a99f08d22c546bc72daf10b4883fa1e235df8622142e471f19ce6e99314f7d23",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "51b9056783d778775d36af762f52ca7d5c39765b8ea2d012a016b47666c5c3e1",
+      "content_sha256": "9613ef05f70d8010d30ec194363add956915d88f1d4b826f48fd4ad7cbbc3421",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/phase_kernels/finite_field_gauss_norm/README.md",
       "role": "document_reference"
@@ -39,7 +39,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Native comparison at DER-11515. The original Gram identities, orthogonality, and scaled reconstruction hold on the recovered terms. The original claim that the chirp families span over every commutative involutive domain fails over Z[omega] in dimension 9: gf9_chirp_not_eisenstein_basis shows that e_0 cannot be spanned. The corrected basis statement holds when q * 1_R is invertible, by chirp_basis_expansion and chirp_basis_unique. The historical original-host record remains at DER-16303, from tfqm_pfprust_2026-11-11/mub_numbertheory-2.map.json, mub_numbertheory-2/odd-characteristic-mub-theorem.",
   "statement_sha256": "ea863a3e9c0e3a0ee036ac1d0136f27806c9b4dd80d69b7a8cdf13264ccb9989",

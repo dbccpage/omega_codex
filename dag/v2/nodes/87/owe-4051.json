@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "b83fb0e8e9108c204963f1bd0b4505bfba2c8b7bd5aed022154d89ce8b56f695",
+      "content_sha256": "e61617bb72be78a11db0e83a0f2eeaf0d5461401e4f3406fafe0006065b259a4",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_relabel_noether.md",
       "role": "document_reference"

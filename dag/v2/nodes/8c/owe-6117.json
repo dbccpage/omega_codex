@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Incidence tables derived from cells must compose to zero; the rim is exactly edges with one incident face plus their endpoints; the split-square diagonal declared rim is refused. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/rim_cochains/lean/RimCochains.lean:pos_rim_exact,own_neg_rim_exact. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/rim-cochains; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "d405a2ac089e221eff9d1ffe61acb94c71bcee5cefc5184ecb312b815ae91930",

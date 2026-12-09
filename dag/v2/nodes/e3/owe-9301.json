@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "714d7795e09d33cc84f892cfce8a3db1ffdb3de394920c3fe457d7b9df0d5fe2",
+      "content_sha256": "a86c8ad27a8e2638b61cedb5508602aea102a63b9ef2207e7535081b8ea43a68",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/floor_and_joints/der_11300_shift_sum_phi_one.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e22c82246931db5c88f55122d2fcd03e6c3a9036d8602374c375816c0a58679f",
+      "content_sha256": "f2dd029562e35e1b4dcc56222b25370c2e78b7c94b485beea196b62c06bb3d9d",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/repair.md",
       "role": "document_reference"
@@ -33,7 +33,7 @@
     "N27",
     "N28"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "OWED: the relation between the least shift sum (min over g of the shift sum of DER-97) and Phi_1 for integer tables that are not antisymmetric. Known from DER-11300: at each shift g the shift sum is the loop sum plus the unit-weight objective on the complete graph K_n at g for e(x,y) plus the same objective at g for -e(y,x) (shiftSum_doubled); at every g it is at least the loop sum plus the two-way sum over x < y of |e(x,y) + e(y,x)| (shiftSum_ge_twoWay); and the least shift sum is not the loop sum plus the two least objectives: for the table e(0,1) = e(1,0) = 1 on two terms the least shift sum is 2 while the loop sum and both least objectives are 0 (swapState_least_gap). Owed: a closed form, or a checked two-sided bound, for the least shift sum on that class, stated against Phi_1 on a declared complex. Reconstruction: DER-16206 checks the following result. The least integer shift sum lies between the loop cost plus the pair disagreement and that same lower bound plus twice the oriented complete-graph objective at any comparison potential.",
   "statement_sha256": "6bc9928ec982e4c038cfa64ed5cdbc0e64e47bff7031c952158caf3c3e62dcbc",

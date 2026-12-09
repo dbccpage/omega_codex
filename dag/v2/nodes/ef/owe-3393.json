@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Operads (general)",
       "review_slug": "permutation-splice-units",
       "role": "primary",
-      "statement_sha256": "b1fb81e4870b54b6501b028685c691dda1573b2431af750fdb58db52d0c1621a",
+      "statement_sha256": "abcb76ae55e727b8ecfc15fe34fa81404eef050ec06cc54cc33e5252c729981c",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Group theory and generalizations",
       "review_slug": "permutation-splice-units",
       "role": "secondary",
-      "statement_sha256": "b1fb81e4870b54b6501b028685c691dda1573b2431af750fdb58db52d0c1621a",
+      "statement_sha256": "abcb76ae55e727b8ecfc15fe34fa81404eef050ec06cc54cc33e5252c729981c",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "020c0c816edbd1568d05c837a2a26f00ef545dd86f70c12957d8286ae7c97c5e"
     },
     "rationale": "The original obligation and its recorded result both concern permutation splice units.",
-    "reviewed_statement_sha256": "b1fb81e4870b54b6501b028685c691dda1573b2431af750fdb58db52d0c1621a",
+    "reviewed_statement_sha256": "abcb76ae55e727b8ecfc15fe34fa81404eef050ec06cc54cc33e5252c729981c",
     "slug": "permutation-splice-units",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

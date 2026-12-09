@@ -14,7 +14,7 @@ This Phase 1 snapshot copies Rust crates, missing crate modules, test suites, ro
 - **Workspace isolation:** `code/rust/Cargo.toml`, `code/rust/Cargo.lock`, and all pre-existing files in `code/rust/` outside `code/rust/anomalon/` remain unmodified.
 - **Repo-wide Rust scan in `C:\Users\a343o\source\repos\anomalon`:** Scanning the entire source checkout outside excluded directories yielded `3,497` Rust-related files (`.rs`, `Cargo.toml`, `Cargo.lock`, and `.rs.*` text references):
   - `3,459` under `[EXTERNAL_ANOMALON] omega_engine/crates_rs/`
-  - `37` under `[EXTERNAL_ANOMALON] omega_engine_ppo/architecture_review/swarm3/` (copied under `code/rust/anomalon/swarm3_pilots/`)
+  - `37` under `[EXTERNAL_ANOMALON] omega_engine_ppo/architecture_review/swarm3/` (copied under `experiments/anomalon/moscow/woland_v0000/swarm3_pilots/`, relocated from `code/rust/anomalon/swarm3_pilots/`)
   - `1` text reference `[EXTERNAL_ANOMALON] omega_engine_pfp/workflows/wf0002/reference/ddc_alphabet.rs.txt`, which already has a counterpart in `omega_codex_1` at `experiments/pfp/pfp/workflows/wf0002/reference/ddc_alphabet.rs.txt` and was therefore not duplicated here.
 - **Comparison rule for matched crates and matched test subdirs:**
   - Out of `53` remaining non-test crates from `[EXTERNAL_ANOMALON] omega_engine/crates_rs/` (`alpha_engine`, `omega_quantum_physics`, and `omega_mub` were deleted by user request after Wave 1, removing `42` files and updating the retained total from `1,274` to `1,232`), `12` crates have no counterpart crate in `code/rust/` (`absent_crate`), `2` runtime crates (`omega_engines`, `omega_symbol_game_runtime`) have diverged counterparts under `code/rust/runtime/` and are included as dependency snapshots for `omega_symbol_game` (`matched_but_diverged_snapshot`), and `39` crates match counterparts in `code/rust/`.
@@ -37,7 +37,7 @@ Every copied file under `code/rust/anomalon/` (excluding `inventory.tsv` and `RU
 | `absent_crate_or_shared_test` | `tests/Cargo.toml` + 18 absent-crate/shared workspace test subdirectories | 245 | 175 | 22,579,974 |
 | `matched_but_diverged_snapshot_test` | 2 diverged runtime test subdirectories (`tests/omega_engines`, `tests/omega_symbol_game_runtime`) | 35 | 32 | 1,143,746 |
 | `matched_crate_missing_test` | 404 missing-basename `.rs` test files across 37 matched-crate test subdirectories | 404 | 404 | 5,773,683 |
-| `swarm3_pilot_archive` | 2 Swarm3 pilot Rust crates + 27 run `.rs` snippets under `swarm3_pilots/` | 37 | 33 | 242,420 |
+| `swarm3_pilot_archive` | 2 Swarm3 pilot Rust crates + 27 run `.rs` snippets under `experiments/anomalon/moscow/woland_v0000/swarm3_pilots/` | 37 | 33 | 242,420 |
 | **Total** | **All retained copied artifacts under `code/rust/anomalon/`** | **1,232** | **1,121** | **46,861,888** |
 
 ---
@@ -171,15 +171,15 @@ Across the `37` remaining test subdirectories under `[EXTERNAL_ANOMALON] omega_e
 
 ---
 
-## 6. Swarm3 Pilot Archive (`swarm3_pilots/`)
+## 6. Swarm3 Pilot Archive (`experiments/anomalon/moscow/woland_v0000/swarm3_pilots/`)
 
-Copied from `[EXTERNAL_ANOMALON] omega_engine_ppo/architecture_review/swarm3/` to separate historical Swarm3 pilot artifacts from `crates_rs/` workspace crates while retaining complete Rust coverage.
+Copied from `[EXTERNAL_ANOMALON] omega_engine_ppo/architecture_review/swarm3/` (originally under `code/rust/anomalon/swarm3_pilots/`, relocated to `experiments/anomalon/moscow/woland_v0000/swarm3_pilots/`) to separate historical Swarm3 pilot artifacts from `crates_rs/` workspace crates while retaining complete Rust coverage.
 
 | Destination Subtree | Contents | Files | `.rs` Files | Bytes |
 |---|---|---:|---:|---:|
-| `code/rust/anomalon/swarm3_pilots/der10568_unit_catalogue_pilot/rust/` | `Cargo.toml`, `Cargo.lock`, `src/lib.rs`, `src/bin/catalogue_probe.rs`, `tests/pilot_verification.rs` | 5 | 3 | 44,512 |
-| `code/rust/anomalon/swarm3_pilots/tfq2520_vector_pilot/rust/` | `Cargo.toml`, `Cargo.lock`, `src/lib.rs`, `src/bin/pilot_probe.rs`, `tests/pilot_verification.rs` | 5 | 3 | 37,432 |
-| `code/rust/anomalon/swarm3_pilots/runs/` | `r1A.rs`, `r1B.rs`, `rfinalX1.rs` across 9 run directories | 27 | 27 | 160,476 |
+| `experiments/anomalon/moscow/woland_v0000/swarm3_pilots/der10568_unit_catalogue_pilot/rust/` | `Cargo.toml`, `Cargo.lock`, `src/lib.rs`, `src/bin/catalogue_probe.rs`, `tests/pilot_verification.rs` | 5 | 3 | 44,512 |
+| `experiments/anomalon/moscow/woland_v0000/swarm3_pilots/tfq2520_vector_pilot/rust/` | `Cargo.toml`, `Cargo.lock`, `src/lib.rs`, `src/bin/pilot_probe.rs`, `tests/pilot_verification.rs` | 5 | 3 | 37,432 |
+| `experiments/anomalon/moscow/woland_v0000/swarm3_pilots/runs/` | `r1A.rs`, `r1B.rs`, `rfinalX1.rs` across 9 run directories | 27 | 27 | 160,476 |
 | **Subtotal** | | **37** | **33** | **242,420** |
 
 ---

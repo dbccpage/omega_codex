@@ -26,7 +26,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -34,13 +34,13 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "8d8d04bdad97b794d95038cb3b6357cdef591786910a9a4e378a5c1ef5937353",
+      "content_sha256": "f92058c38606a1d3c41a749d404f4eddc862f955017c859fa82a1fc0a55d8951",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0673_wdp_sc26_cochain_transport_repair_retraction_square.md",
       "role": "document_reference"
@@ -78,7 +78,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp sc26 cochain transport repair retraction square formalizes exact relations verified by Lean theorems repair_transport, composed_square over declared finite carriers.",
   "statement_sha256": "741367e4c9419c2146c6167c327a6e3547a947f3003f31259d2a6e6a95aaf961",
@@ -107,7 +107,7 @@
     "comparison": {
       "basis": "shared-lean-declarations",
       "dag_id": "DER-38",
-      "statement_sha256": "bfa43734e6634553c6f668b43ec88d4545fed2f42ab8d266ac3e8dc992f483fa"
+      "statement_sha256": "296814301538be4cf156c4509456ee0f4ee396cc2d6c84f8f2f2f9860c142fb7"
     },
     "rationale": "A commuting square and a map preserving the supplied addition transport a repair. The two named declarations also cover composition of the squares.",
     "reviewed_statement_sha256": "741367e4c9419c2146c6167c327a6e3547a947f3003f31259d2a6e6a95aaf961",

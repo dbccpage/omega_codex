@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/GradeTwoAgentSix.lean",
+      "file": "fm/lean/Derivations/Reasoning/GradeTwoAgentSix.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeTwoAgentSix",
       "receipt_path": "dag/derivations/integration/grade_two_agent_6/GradeTwoAgentSix.json",
@@ -25,7 +25,7 @@
       "target": "test:test_grade_two_graph_replay"
     },
     {
-      "content_sha256": "7a0d3ea9499ef3b6704e75334a3e2666a39686bd3daf513cc4e043ea59a13e9a",
+      "content_sha256": "4c536ee89aad3fb0f050688f3e907284889511dde736543eee55e7d426bbdfb8",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_two_agent_6/README.md",
       "role": "document_reference"
@@ -51,7 +51,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "At the stated oriented graph and cochain inputs the tree-rooted residual masses are positive for all eight diamond and all 75 prism spanning trees.",
   "statement_sha256": "c3ce2020ec616ee18cf466134d5d12682131318cda9c8a9d72a9d23b493e76f8",

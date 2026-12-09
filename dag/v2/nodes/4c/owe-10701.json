@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "99d4209a745f8de68981f606d8f318199d95904b6ba67b6b8588ea2f3dad2fa2",
+      "content_sha256": "3fd90424179d9131f4cbf3f9d9cef829b43a7dbf236511a3be82d51d847f2bc2",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/gravity/der_12700_box_regge_action.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a4e543ed8a93a4dfd59d6274dca1d5866824462349ca38f27989cca239844fb1",
+      "content_sha256": "e62188de76255e3fd34e248e13b86ed2b687d29291dd89a6cb1e7009e972ab50",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/geometry.md",
       "role": "document_reference"

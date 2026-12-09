@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "7cca26ebc212af1a5952a35bf038467e9698293b4b7cbd1145163b22285a4b28",
+      "content_sha256": "fa975d5f44a1c32ea7894bad3852003696636b08f6092b4acf0c554c4d29ae28",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
       "role": "document_reference"
@@ -50,7 +50,7 @@
       "label": "Elementary number theory",
       "review_slug": "positive-exponent-terms-for-zero-power-sum",
       "role": "primary",
-      "statement_sha256": "24721e22c61f996dba02405376c45ce9f2b0006cb3e856175fd80e2ea318475d",
+      "statement_sha256": "6557c02b0571f104cece924c2a5c2d31f553f158893932748bf4fee5fc1e7693",
       "system": "MSC2020"
     },
     {
@@ -59,7 +59,7 @@
       "label": "Inequalities in real analysis",
       "review_slug": "positive-exponent-terms-for-zero-power-sum",
       "role": "secondary",
-      "statement_sha256": "24721e22c61f996dba02405376c45ce9f2b0006cb3e856175fd80e2ea318475d",
+      "statement_sha256": "6557c02b0571f104cece924c2a5c2d31f553f158893932748bf4fee5fc1e7693",
       "system": "MSC2020"
     }
   ],
@@ -70,7 +70,7 @@
       "statement_sha256": "778d65c9d5b94dd5f426542f064e1b9b7a8c2683e84a2fc2774638c88051fb0d"
     },
     "rationale": "The registered source proof assumes a positive exponent. At exponent zero the all-zero triple yields the sum three.",
-    "reviewed_statement_sha256": "24721e22c61f996dba02405376c45ce9f2b0006cb3e856175fd80e2ea318475d",
+    "reviewed_statement_sha256": "6557c02b0571f104cece924c2a5c2d31f553f158893932748bf4fee5fc1e7693",
     "slug": "positive-exponent-terms-for-zero-power-sum",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

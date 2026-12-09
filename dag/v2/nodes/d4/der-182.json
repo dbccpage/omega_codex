@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Computation/Rewriting.lean",
+      "file": "fm/lean/Math/Computation/Rewriting.lean",
       "kind": "lean_decl",
       "module": "Computation.Rewriting",
       "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_rewriting_verification.json",
@@ -36,13 +36,13 @@
       "target": "test:test_rewriting_mutations"
     },
     {
-      "content_sha256": "c44e1a82a59306982abfd4d55a8219b9a53645ab2b668d888eb25417af08a1bb",
+      "content_sha256": "da0a23f0c31b3372b9144b7951d09bbec67b5288e124ed4f563c8c2e12d9e01c",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_182_rewriting.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "045647ca4941eb878da5615271c90f333c1393eca5a41abd87e5cd5b2576cf9d",
+      "content_sha256": "e977b12a27b02675f897af7bf6ea1fabfa7e043ab7f9d7443d08bcaf9746fcbc",
       "kind": "local_disk",
       "path": "dag/derivations/integration/computation_2026-11-11/REPORT.md",
       "role": "document_reference"
@@ -72,7 +72,7 @@
     "N02",
     "N12"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/Rewriting.lean (core-only restatement of the rewriting relation of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:fm/lean/Studies/GenesisComputation.lean, Step, Reach and inRules; layer operational specification, no physical reading): for a declared rule relation R on words over a mark type, one step replaces an occurrence of a left side l by its right side r inside u ++ l ++ v (Step), Reach is its reflexive transitive closure grown at the end, inRules reads a finite rule list as a relation and Irreducible means no step applies. Carried: one step is a reach (Reach.single), reaches compose (Reach.trans), a step can be put in front of a reach (Reach.head), and steps and reaches are preserved under putting the words into a context (Step.context, Reach.context). The shared base of the computation slices; the legacy definitions are kept, with Mathlib's ReflTransGen replaced by an own inductive. Admission: the declared rule relation, an input of every statement.",
   "statement_sha256": "89bc2dd8ca49126b0b029cd14fd2cb56b702df99d6e06ea3a9e8877aa83debda",
@@ -84,7 +84,7 @@
       "label": "Grammars and rewriting systems",
       "review_slug": "word-rewriting",
       "role": "primary",
-      "statement_sha256": "cadc795002647357955ef4bce13657492a72ed486b936032de20c5d9d85bb500",
+      "statement_sha256": "89bc2dd8ca49126b0b029cd14fd2cb56b702df99d6e06ea3a9e8877aa83debda",
       "system": "MSC2020"
     },
     {
@@ -93,13 +93,13 @@
       "label": "Theory of computing",
       "review_slug": "word-rewriting",
       "role": "secondary",
-      "statement_sha256": "cadc795002647357955ef4bce13657492a72ed486b936032de20c5d9d85bb500",
+      "statement_sha256": "89bc2dd8ca49126b0b029cd14fd2cb56b702df99d6e06ea3a9e8877aa83debda",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "One-step rewriting and contextual reachability are constructed for supplied rules.",
-    "reviewed_statement_sha256": "cadc795002647357955ef4bce13657492a72ed486b936032de20c5d9d85bb500",
+    "reviewed_statement_sha256": "89bc2dd8ca49126b0b029cd14fd2cb56b702df99d6e06ea3a9e8877aa83debda",
     "slug": "word-rewriting",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

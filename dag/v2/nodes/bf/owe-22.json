@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b4a5c0a58536ce968dd880ded340adbca75a0fb4e2d67e54b6eff61788cc3633",
+      "content_sha256": "68f2bc3b7510f3859afe2bb20763b38899088665467d6cf5896811db802db5ac",
       "kind": "local_disk",
       "path": "dag/derivations/witnessed_difference/der_14800_reasoning_gates_stage8.md",
       "role": "document_reference"
@@ -65,7 +65,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-14802",
       "edge_note_sha256": "58b65b738323900a6b485729f6f404d9c72b6a3e474781c6cc7082057e05435c",
-      "statement_sha256": "3f86c1882eca85be078da666b899f155e931f2842b084648a65a3c874dcb0dc3"
+      "statement_sha256": "b8fe25273efd4037ff4c2750fbade47d42884ee96e534aeae9a6bb88e2da675b"
     },
     "rationale": "The all-unary shape gives the decision equivalences under the stated stake conditions. Higher arity and ill-formed examples test those terms.",
     "reviewed_statement_sha256": "b7b823e355afa25fda69c57198f8d498b1b33756759f4391713a1862816070e1",

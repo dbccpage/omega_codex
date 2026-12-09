@@ -47,7 +47,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "c2d915c699e90c5ecf98ec238262baa5e62f69196e1277a45e518d2b496704f5",
+      "bound_sha256": "48fb70771c851552b13d2aa7d25c765d59ad73c5e1468e7a316261123e1ec671",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_binary_visibility_mutations.rs",
       "kind": "rust_check",
@@ -55,12 +55,12 @@
       "target": "test:test_binary_visibility_mutations"
     },
     {
-      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a125cf2d79262ac7218d4b0ea7d0a16dbf55cbd51b2aca6df4bc3360903b58d7",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/distinction.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_distinction"
+      "target": "file:distinction"
     },
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
@@ -69,7 +69,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -101,7 +101,7 @@
     "N30",
     "N32"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/BinaryVisibility.lean (core-only reconstruction of 19L57G1@217130a:research/setting_translation/lean/Visible.lean; layer formal distinction): for a RungRegime all of whose forms have arity two, the well-formed contexts are the self-instance, row and column shapes (slots_two_iff, wfCtx_binary, wfCtx_row, wfCtx_column); two data are separable iff some form's self-instance, row at an admitted datum or column at an admitted datum differs (visible_of_separable, separable_of_visible, separable_iff_visible), collapsed iff not visible (collapsed_iff_not_visible), and on admitted data the self clause is redundant (iff_gap, rows_columns_of_self, visible_iff_rows_columns). A link derivable with the self-instance at the second endpoint not derivable separates the pair in both orders (A_separable, A_separable_rev, bothLinks_separable); the constant relation and the empty relation on two points leave the pair collapsed (everyPair_collapsed, noPair_collapsed, witness_alone_invisible). Negative fixtures: regimes with a unary or ternary form that are separable but not visible (unary_form_not_visible, ternary_form_not_visible) show the arity hypothesis needed; visible_needs_admitted and visible_needs_admitted_rev show the admitted-data hypothesis needed. Minima: none stated. Admissions without a catalog key, named in the module: chosen carrier RungRegime on Nat data, the Binary hypothesis, chosen two-point regimes. Differences from the source: exhibits stated on regimes, not on the legacy encoded setting. OPEN/OWED: Magnification-dependent engine minima, encoding of finite settings.",
   "statement_sha256": "6ea605495d798eb218266670b531a053241b9299c4eb71877d399ef5dee9464e",
@@ -113,7 +113,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "binary-contexts-separate-by-rows-and-columns",
       "role": "primary",
-      "statement_sha256": "ce76bf9606473f4bf655f6a10d2705001cb124acf6f393c6a6f15acbc7d731a5",
+      "statement_sha256": "6ea605495d798eb218266670b531a053241b9299c4eb71877d399ef5dee9464e",
       "system": "MSC2020"
     },
     {
@@ -122,7 +122,7 @@
       "label": "Graph theory",
       "review_slug": "binary-contexts-separate-by-rows-and-columns",
       "role": "secondary",
-      "statement_sha256": "ce76bf9606473f4bf655f6a10d2705001cb124acf6f393c6a6f15acbc7d731a5",
+      "statement_sha256": "6ea605495d798eb218266670b531a053241b9299c4eb71877d399ef5dee9464e",
       "system": "MSC2020"
     },
     {
@@ -131,13 +131,13 @@
       "label": "Formal languages and automata",
       "review_slug": "binary-contexts-separate-by-rows-and-columns",
       "role": "secondary",
-      "statement_sha256": "ce76bf9606473f4bf655f6a10d2705001cb124acf6f393c6a6f15acbc7d731a5",
+      "statement_sha256": "6ea605495d798eb218266670b531a053241b9299c4eb71877d399ef5dee9464e",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "With arity two, the permitted contexts are self, row and column evaluations. Any differing such evaluation is exactly a witness of separation.",
-    "reviewed_statement_sha256": "ce76bf9606473f4bf655f6a10d2705001cb124acf6f393c6a6f15acbc7d731a5",
+    "reviewed_statement_sha256": "6ea605495d798eb218266670b531a053241b9299c4eb71877d399ef5dee9464e",
     "slug": "binary-contexts-separate-by-rows-and-columns",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

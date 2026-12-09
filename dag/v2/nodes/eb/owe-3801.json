@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): boundary_bianchi vanishes for every choice of hinge weights, so it does not constrain deficit angles; it is not the Regge-Bianchi identity (which concerns the product of hinge rotations around an edge). Omega's TFQ-0682 regge_bianchi_identity_unconditional is a different statement again: cancellation of a linear operator coboundary on Int -> Int maps. Neither should be cited as the other. Listed in the legacy claim map tfqm_pfprust_2026-11-11/gauge_field-1.map.json as gauge_field-1/boundary-bianchi-is-not-regge-bianchi; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a76ccbb75604045510dbbc97941d79d65012db7d61b7011ff880123f3cebcef9",

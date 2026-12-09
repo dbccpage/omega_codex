@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "8e82383bd2356bafca8ecbc7576a501d2eea0b953e41ee1a94ff0cd7b4f6040f",
+      "content_sha256": "69ff284dd68e58d1b0b7e1b26b8522f34c485ce0299cdd973bf48bd06ac21c84",
       "kind": "local_disk",
       "path": "dag/derivations/12_reasoning/der_13002_report_descent.md",
       "role": "document_reference"

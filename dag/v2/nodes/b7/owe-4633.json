@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Set theory",
       "review_slug": "degree-one-residual-quotient-loses-degree-two-flag",
       "role": "primary",
-      "statement_sha256": "9d28eb8d194daa51f16eacee1b495720ed46f73327eb5eca26dd4181088767d9",
+      "statement_sha256": "d0fabcec34d62fff21e76f6c4a094e55d703df4d77820c258deedd489ff67050",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "degree-one-residual-quotient-loses-degree-two-flag",
       "role": "secondary",
-      "statement_sha256": "9d28eb8d194daa51f16eacee1b495720ed46f73327eb5eca26dd4181088767d9",
+      "statement_sha256": "d0fabcec34d62fff21e76f6c4a094e55d703df4d77820c258deedd489ff67050",
       "system": "MSC2020"
     },
     {
@@ -62,7 +62,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "degree-one-residual-quotient-loses-degree-two-flag",
       "role": "secondary",
-      "statement_sha256": "9d28eb8d194daa51f16eacee1b495720ed46f73327eb5eca26dd4181088767d9",
+      "statement_sha256": "d0fabcec34d62fff21e76f6c4a094e55d703df4d77820c258deedd489ff67050",
       "system": "MSC2020"
     }
   ],
@@ -74,7 +74,7 @@
       "statement_sha256": "73bf4b68abf0e66ada9d57dd0d86ef95725c7a5b7baae24b32f916d66f07c106"
     },
     "rationale": "The degree-model example rules out recovering the next-degree Boolean result from the degree-one residual quotient alone.",
-    "reviewed_statement_sha256": "9d28eb8d194daa51f16eacee1b495720ed46f73327eb5eca26dd4181088767d9",
+    "reviewed_statement_sha256": "d0fabcec34d62fff21e76f6c4a094e55d703df4d77820c258deedd489ff67050",
     "slug": "degree-one-residual-quotient-loses-degree-two-flag",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

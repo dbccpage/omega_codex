@@ -15,9 +15,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a9100ef53189f3d9a68cfceab33c584d09de4dde73e8484b783f9f9f975fa3c4",
+      "content_sha256": "bdcf64756e3041020be9a58f3e1895f0429a2330a1b63ab73960946fa6751110",
       "kind": "local_disk",
-      "path": "atlas/papers/005_local_green_global_red_lggr/README.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/README.md",
       "role": "document_reference"
     }
   ],
@@ -40,7 +40,7 @@
     "LGGR",
     "LGGR-C11"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "A report-fiber collision present in a trace persists in every extension of the trace; an online monitor's collision verdict never retracts.",
   "statement_sha256": "4f73387479855d37ccaa8f2742398ebb1d8ed0fbebcbdc83f3369ffb6d6c995a",

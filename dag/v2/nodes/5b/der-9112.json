@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/LggrISignedBalance.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/LggrISignedBalance.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrISignedBalance",
       "receipt_path": "dag/derivations/09_information/der_9112/evidence/lean.json",
@@ -28,19 +28,18 @@
       ]
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
-      "bound_sha256": "853387c0f5937c8a511c518ad3977042a454ae7caca40e5568b4fd96f9661647",
+      "bound_sha256": "e8cfb4811422034503be8d5493e57d1c0b18a0060ee7051221815fd746385604",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lggr_signed_balance.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_signed_balance.json",
       "role": "rust_check",
       "target": "test:test_lggr_signed_balance"
     },
@@ -59,13 +58,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "57b7cf21040d825d324b5b31265bfa9bcd5041fa99399c780d39facae93c4a2b",
+      "content_sha256": "749cd04cf60c5f5c0e917f25983fa724557e0053879b1e25295c74d5e740b4dd",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9112_lggr_i_e8_signed_balance.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ead61966f9be7d02c6d14665671ed53f06278994cdfd2325cb86079024cb1a57",
+      "content_sha256": "b2e7d4eecf0bbf45b7f60375416c84d9b0e40fcc24edde61e058644e130362e7",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9112/evidence/source_custody.json",
       "role": "document_reference"
@@ -97,7 +96,7 @@
     "N28",
     "N29"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For every finite list of supplied Boolean evaluation triples, the exact source signed defect sum equals PGD count minus NGD count as an integer, including empty lists, repeated occurrences and cancellation. The complete source leaf has ten proofs: eight proof terms and the complete root delegation are retained after LF normalization. Two original inductions use Classical.choice; the full archived leaf and historical replay remain preserved while the two active proof terms reuse current Omega signed balance and the checked E2 pass-gap theorem without changing their statements. Existing Omega zero-balance iff is also transported. Thirteen active Lean declarations are checked: five axiom-free and eight using only propext and Quot.sound. The pass-count gap equals the signed sum; zero signed sum and equal pass counts are each equivalent to equal NGD and PGD counts, without requiring either count to be zero. Rust counts classes from Boolean verdict patterns independently of the summed pointwise integer defects. Fresh E2/E6 fixture generation is checked against this independent E8 kernel and actual Lean source/Omega replay for all 37449 ordered lists of lengths zero through five. Fourteen corrupted paired tables and thirteen false Lean variants are rejected. Signed subtraction retains negative defects; balanced count equations alone do not identify the actual traces. The bounded census is distinct from the arbitrary-list theorem. No empirical evaluator adequacy, nonbinary input or complete publication-migration claim is made.",
   "statement_sha256": "97477cfdb02e4700952e37cf147329bbcfc05ff1fcc83c0b51d8830aa8d2049a",

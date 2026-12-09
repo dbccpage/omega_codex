@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The zero image intersects the zero subspace in zero, yet the integer evaluator J(x)=1 takes value 1 there. A premise on evaluators is needed to infer vanishing.",
   "statement_sha256": "dd233798b811a55c1d3e9d90e3558be8a732dc1273425c98f0761e52001f0b11",

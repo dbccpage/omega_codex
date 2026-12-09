@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/WdpBatch10.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/WdpBatch10.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WdpBatch10",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch10_verification.json",
@@ -57,13 +57,13 @@
       "target": "test:test_wdp_layer6_suites"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
+      "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -129,7 +129,7 @@
     "N29",
     "OQ-08"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.WdpBatch10 (18 theorems, zero sorry, zero Classical.choice) over the WdpBatch9 rung regime: composite dimension multiplicativity K_d(4) = K_d(2) * K_d(2) selects d = 2 and the Gaussian norm is multiplicative (composite_dimension_multiplicativity_selects_d_eq_two, gratNormSq_mul, l1_imp_complex_field_selection_and_gaussian_standin); the free stake carries no demand and supply preserves demands, while growth without instances generates apart pairs (free_stake_carries_no_demand, supply_preserves_demands, growth_generates_apart_of_no_insts, rung2a_stake_declared_label_and_growth_cases); the first-demand index is unique without decidability, is not a function of the reached regime, and a demand can cease (first_demand_unique, index_is_not_a_function_of_the_reached_regime, demand_can_cease, rung3_first_demand_index_uniqueness_and_countermodels); uniform stakes transport demand pairs along datum bijections while a non-uniform reader escapes (uniform_stake_transports_demand_pair, rung4_uniform_transport_and_nonuniform_escape); every valid step keeps the regime or adds one element (stepRung_eq_or_elems_succ, rung5_symmetry_step_law_and_both_ways_witness).",
   "statement_sha256": "b30e11191847911b6fe3090ea5a80a1693352a96e9ee1702e564335a894e4bbe",

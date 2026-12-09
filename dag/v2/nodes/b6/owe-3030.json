@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "07e6d88bbe76601ebe1932dc0a51240a9f09e2a75a0c871c9a110aa55076d023",
+      "content_sha256": "a99f08d22c546bc72daf10b4883fa1e235df8622142e471f19ce6e99314f7d23",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16316. Recovered claim (high value): Disjoint graft interchange: grafting at two distinct slots commutes, with the later slot shifted to k+m-1 (graft_disjoint, graft_disjoint_ordered). Read in fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean (sha256 1ce2525f6400), graft_disjoint, graft_disjoint_ordered. A check exists (woland/ExplicitGraftLaws.lean:graft_disjoint) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "71adcf8570bcb516ea105a5208588cdda3d6beec20ae6b6b5f14de3aaf5bbd28",
@@ -44,7 +44,7 @@
       "label": "Operads (general)",
       "review_slug": "disjoint-graft-interchange",
       "role": "primary",
-      "statement_sha256": "7f8e1f0e4d5e203c2c3cfe60e8353d2e6841d961b09203599974e467adb60fc0",
+      "statement_sha256": "71adcf8570bcb516ea105a5208588cdda3d6beec20ae6b6b5f14de3aaf5bbd28",
       "system": "MSC2020"
     },
     {
@@ -53,13 +53,13 @@
       "label": "Grammars and rewriting systems",
       "review_slug": "disjoint-graft-interchange",
       "role": "secondary",
-      "statement_sha256": "7f8e1f0e4d5e203c2c3cfe60e8353d2e6841d961b09203599974e467adb60fc0",
+      "statement_sha256": "71adcf8570bcb516ea105a5208588cdda3d6beec20ae6b6b5f14de3aaf5bbd28",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Grafting at distinct slots commutes after the index shift determined by the first insertion.",
-    "reviewed_statement_sha256": "7f8e1f0e4d5e203c2c3cfe60e8353d2e6841d961b09203599974e467adb60fc0",
+    "reviewed_statement_sha256": "71adcf8570bcb516ea105a5208588cdda3d6beec20ae6b6b5f14de3aaf5bbd28",
     "slug": "disjoint-graft-interchange",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

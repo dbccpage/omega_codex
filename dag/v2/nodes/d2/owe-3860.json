@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): For a stabilizer state, S(A) = rank(G_A) - |A| (bits). The GHZ4 entropy vector satisfies strong subadditivity, weak monotonicity, Araki-Lieb and subadditivity but violates monogamy of mutual information with I3 = +1 (MMI defect -1); the 6-qubit perfect tensor has S(A) = min(|A|, 6-|A|) and I3 = 0; Bell entropies are (0,1,1,0). Listed in the legacy claim map tfqm_pfprust_2026-11-11/pfp_quantum-1.map.json as pfp_quantum-1/stabilizer-entropy-vectors; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a48bd44499a33144041e286af3b400dc30d4352fa9e611b7f9e38e0133f329bc",

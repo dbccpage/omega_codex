@@ -28,22 +28,21 @@
       ]
     },
     {
-      "bound_sha256": "664c82dfcafc8a9b098d27d131477d8ae1c0bacc5ab057179e766110183a0f0a",
+      "bound_sha256": "669925b612fc9e21de38134f723b0c6ab6a7b871a51ec21e49902f301880933d",
       "crate": "checks_g05",
       "file": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_batch01_lean.json",
       "role": "rust_check",
       "target": "test:test_lggr_batch01_lean"
     },
     {
-      "content_sha256": "9a1e33f455d6e3b8f2d9b3acbf1f3d7fa18a67cfed3ef4dbe4edfc5e9f7236eb",
+      "content_sha256": "97c5baf51f85cc89141ba1a2ca7a355ae3a002a98ac338fe8056814f0a5f2f64",
       "kind": "local_disk",
       "path": "dag/derivations/integration/lggr_recovery_batch_01/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "14106ca0e4aa8125dcc9f4b501cb3cd61d6d5c776d4ba6944c917ea7e0cf44f1",
+      "content_sha256": "0180599833859d36a0bc09019003a67d476a0fdb4c5580671116ed9bb79a27fc",
       "kind": "local_disk",
       "path": "dag/derivations/integration/lggr_recovery_batch_01/completion_finite/review.md",
       "role": "document_reference"
@@ -53,7 +52,7 @@
   "claim_role": "countermodel",
   "code": "LGGR-BATCH01-COMPLETION-FINITE",
   "defines_terms": [],
-  "gate_status": "APPROVED",
+  "gate_status": "LEGACY_UNATTESTED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -71,7 +70,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/LggrRecovery/Batch01/CompletionFinite.lean (LGGR-PIV-M2 to LGGR-PIV-M5 on finite data; no imports). One last-stage element pulls back along a finite list of maps to a nonempty compatible thread of length maps.length + 1 (buildList_ne_nil, build_getLast, build_length, build_compat, finite_chain_thread); the stage values satisfy 3 x_n + 1 = (-2)^n and the step congruence (sub_three_mul, xAt_step, two_pow_dvd_neg_two_pow, finite_stage_closed_form, finite_stage_solution); no integer satisfies the divisibility for every n >= 1 (nat_lt_two_pow, dvd_natAbs_lt_zero, no_integral_global_lift). No 2-adic limit object is constructed; LGGR-PIV-M1 and LGGR-PIV-M8 are not formalized.",
   "statement_sha256": "f919373b604264736e1ed5b64214bc0fa66dd4527ea930c2f353c476649508da",
@@ -83,7 +82,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "finite-compatible-chains-and-no-integral-global-lift",
       "role": "primary",
-      "statement_sha256": "92e2c77e93ffddcd2ac84b9aa76b4b6d14d8d17d83ba916f7e39362facaf60a0",
+      "statement_sha256": "f919373b604264736e1ed5b64214bc0fa66dd4527ea930c2f353c476649508da",
       "system": "MSC2020"
     },
     {
@@ -92,7 +91,7 @@
       "label": "Elementary number theory",
       "review_slug": "finite-compatible-chains-and-no-integral-global-lift",
       "role": "secondary",
-      "statement_sha256": "92e2c77e93ffddcd2ac84b9aa76b4b6d14d8d17d83ba916f7e39362facaf60a0",
+      "statement_sha256": "f919373b604264736e1ed5b64214bc0fa66dd4527ea930c2f353c476649508da",
       "system": "MSC2020"
     },
     {
@@ -101,13 +100,13 @@
       "label": "Complete metric spaces",
       "review_slug": "finite-compatible-chains-and-no-integral-global-lift",
       "role": "secondary",
-      "statement_sha256": "92e2c77e93ffddcd2ac84b9aa76b4b6d14d8d17d83ba916f7e39362facaf60a0",
+      "statement_sha256": "f919373b604264736e1ed5b64214bc0fa66dd4527ea930c2f353c476649508da",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Every selected last element induces a compatible finite chain. The stated stage congruences have a closed solution formula and have no common integer solution.",
-    "reviewed_statement_sha256": "92e2c77e93ffddcd2ac84b9aa76b4b6d14d8d17d83ba916f7e39362facaf60a0",
+    "reviewed_statement_sha256": "f919373b604264736e1ed5b64214bc0fa66dd4527ea930c2f353c476649508da",
     "slug": "finite-compatible-chains-and-no-integral-global-lift",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

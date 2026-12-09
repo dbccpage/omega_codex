@@ -72,7 +72,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Swapping Boolean sides exchanges their counts. No permutation can undo that reflection on a list with unequal side counts.",
   "statement_sha256": "34f8e959d91f409790a8c2c978b4e744d966db26803df495bbc6d6066f2cca86",

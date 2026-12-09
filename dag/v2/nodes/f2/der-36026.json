@@ -30,7 +30,7 @@
     {
       "content_sha256": "6647e85e7a57d76df2e6cc5a7bbb39feb3c179ec442a65d280e2c88cb5e74e54",
       "kind": "local_disk",
-      "path": "fm/lean/Reasoning/AgentFour/ReportCalculus.lean",
+      "path": "fm/lean/Derivations/Reasoning/AgentFour/ReportCalculus.lean",
       "role": "document_reference"
     },
     {
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Every rational one-edge report t is fitted by potentials 0,t. Its residual and empty-face curvature vanish under full unit coverage, even for reports larger than any specified raw bound.",
   "statement_sha256": "f1d335eff1b0208112bf76bd49c69327b0f47116b9265be9a61ad7c78d6f66b5",

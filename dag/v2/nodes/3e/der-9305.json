@@ -45,7 +45,7 @@
       "target": "test:h3_discharge_third"
     },
     {
-      "content_sha256": "f581b847bfbee0695cd82833369a566539c2b7602c0898a27d5ff769e4c320e1",
+      "content_sha256": "73cd22102d910dcc259ea23c6fb11624718ab642eb20d53f5930245d2198cb8d",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9305_third.md",
       "role": "document_reference"
@@ -73,7 +73,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the third pin carrier, a later writing contains the earlier one, a reached writing has one length, and a nonempty extension does not return. A name swap preserves length. Adding one term raises the term-plus-assert count by 1 and does not lower the term count. Destroyed is 0 on that result. Task: compare the anchor with one added term. Comparison class: the record g0 and its one-term extension, plus one swap of names 0 and 1. Cost: the change in term-plus-assert count. Historical helper declarations are not restated one by one.",
   "statement_sha256": "4f57b29d6bffb68159c1b0e514548521b28e1b857893f051b43a0aa27b5490e0",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): In the discrete Hubbard-Stratonovich determinant representation (palindromic bond product T, r=2, h=8, M=4 slices): on the 4-site ring at fugacity z=2, field mask 15721 gives d_up > 0 > d_down, so W < 0. On the 3-site triangle at z=1, mask 1281 gives W < 0. The pairing relation d_down = d_up/h^{sum s} holds on all 256 fields of the 4-site ring at 2 slices (r=3/2, h=2, z=1). Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-1.map.json as fermion_lie-1/hubbard-negative-weight-witnesses; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "592a7f88494d065a8caee818fdd3675019ce7b9877ba3bce4860d4b04cebcae6",

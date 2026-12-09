@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3DischargeTwelfth.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3DischargeTwelfth.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3DischargeTwelfth",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_twelfth.json",
@@ -37,13 +37,13 @@
       "target": "test:h3_discharge_twelfth"
     },
     {
-      "content_sha256": "7fa9b67309857d351288286d9df6abfc3fb9841defab840a3e2c6b8fb4fa7ff9",
+      "content_sha256": "e70d453a5592d7d75298a949a5a1075e06d8e825b8631f76e6f6ed7dadb5fba2",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9314_twelfth.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"
@@ -71,7 +71,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the twelfth pin carrier, each of two tagged fixtures stays tagged under every finite sequence of the four changes, and the two fixtures differ. A non-identify change keeps the tag and an identification sets it. Task: return from each tagged fixture to the untagged state with the same term count and the same marks. Comparison class: finite sequences of the four changes. Cost: the number of changes. No sequence in this class returns the untagged state. Reading C-M2 is the record on the ninth state: the most recent identification, kept through later non-identify changes.",
   "statement_sha256": "c02e3f189008a568f5e58818b9b6b52f57d2d5f232048369897b8fb44bdee8e4",

@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "e551549e69bbf2609b8ab7f764792adfccf980e94b12959874bb0d2b1ac61911",
+      "content_sha256": "05ea0ef41bc06dd82766935521b8af8b161ec6bc2c2582429c8968676e700f61",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N029TheAnomalonBoundary/Lean4/FiniteBoundary.lean",
+      "path": "fm/lean/Math/GroupTheory/Thompson/FiniteBoundary.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"

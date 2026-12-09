@@ -65,13 +65,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
+      "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -116,7 +116,7 @@
     "N15",
     "N21"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/FaithfulRepresentation.lean, soundness transports along every history of witness-system transports (transported_sound, every_history_sound); with soundness and forward coverage a solution exists iff the final system accepts a certificate, and target emptiness reflects back only with coverage (solution_iff_certificate, reflected_exhaustion), while soundness alone can discard the sole solution (soundness_does_not_give_coverage); finite scans are sound and exhaustive (scan_sound, scan_none_iff, finite_exhaustion); fair enumerations test every certificate in a finite prefix and give coverage-relative search completeness (enumeration_prefix_contains, fair_certificate_eventually_tested, fair_finite_prefix_discovery, faithful_fair_search_complete), and interleaving retains proposals within a length bound (interleave_retains, interleave_length_bound); guarded reentry keeps anchor and ceiling, spends one unit per step within the ceiling, refuses changed anchors and cannot reset (reentry_invariants, reentry_budget_bound, changed_anchor_refused, reentry_cannot_reset); a whole-space formal repair need not solve, while a realized zero candidate is sound (whole_space_repair_does_not_solve, realized_repair_is_sound).",
   "statement_sha256": "f4eae1ccf7692d03ebae4108424539fdfe66d5e729ef4b100b6a0245c2733ef4",
@@ -128,7 +128,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "faithful-certificate-transport-and-search",
       "role": "primary",
-      "statement_sha256": "eb13ceb915523cb50f66bc3353e9b6c91a51243ab7e658381588854fd55ca9cd",
+      "statement_sha256": "f4eae1ccf7692d03ebae4108424539fdfe66d5e729ef4b100b6a0245c2733ef4",
       "system": "MSC2020"
     },
     {
@@ -137,13 +137,13 @@
       "label": "Formal languages and automata",
       "review_slug": "faithful-certificate-transport-and-search",
       "role": "secondary",
-      "statement_sha256": "eb13ceb915523cb50f66bc3353e9b6c91a51243ab7e658381588854fd55ca9cd",
+      "statement_sha256": "f4eae1ccf7692d03ebae4108424539fdfe66d5e729ef4b100b6a0245c2733ef4",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The certificate-transport lemmas distinguish soundness from coverage. The registration also proves finite scan exhaustion and conditional fair search with bounds for guarded reentry.",
-    "reviewed_statement_sha256": "eb13ceb915523cb50f66bc3353e9b6c91a51243ab7e658381588854fd55ca9cd",
+    "reviewed_statement_sha256": "f4eae1ccf7692d03ebae4108424539fdfe66d5e729ef4b100b6a0245c2733ef4",
     "slug": "faithful-certificate-transport-and-search",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

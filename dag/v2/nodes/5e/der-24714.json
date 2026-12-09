@@ -24,19 +24,19 @@
       "target": "bin:check_grade_one_finite_fixtures"
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "cfcaff34722188e642be99f96ad957d12baf0af670585673244628e7eabb22e6",
+      "content_sha256": "777ded746232653621a676de48498c69c16266c0b53993f1f0be78458729f46f",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_05_anom_wdp_p09.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d0fb4c360e64da52db44bc1e76feb611e2b28290668f2885135429643957ff34",
+      "content_sha256": "40ad5dc944b5b1d67fe4716dad51d95cc3c3254704c0e18fa0b8cadeff9e6d44",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/sources/c5fa96f68e/question_preserving_encoding.rs",
       "role": "document_reference"
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Quadratic-encoding negative control (125 triples in [-2,2]^3, 225 tasks): edge-difference report alone cannot decide correctness ((0,0,0) and (1,1,1) share edges), nor closure alone; cochain route gives no checker-call advantage over direct reconstruction.",
   "statement_sha256": "5c2bef81da4c5b1d4a5ba2ea4948c256f7277b5b9dfcdaa097e6c45e0dab81c0",

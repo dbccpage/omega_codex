@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -24,7 +24,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): All six packets: \"Exact checker (Rust)\" is Python importing reference_solver code; hidden sets are below spec after the 2026-09-29 hygiene cut (e.g. C024 28/30 base, 1 real trap of 6 -> 0). Legacy source: workflows/tasks/certified_challenges/c02[4-9]*/judge_packet/checkers/*.py; tests/test_*judge_set_hygiene.py. Listed in the legacy claim map legacy_2026-11-10/PFP-46.map.json as PFP-46/c024-c029-packet-hygiene; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "4d88837975a170a801db7118d823700f220a769bdc3e3ff578824ad22d119bd5",

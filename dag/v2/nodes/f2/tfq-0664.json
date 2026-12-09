@@ -59,7 +59,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -73,21 +73,20 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "de4e243aebc339928adf1acb1a96815e2a1c8cf9afa616952368550853040f42",
+      "content_sha256": "2520e52b2fb14f8c8e831fc16c437ed5be5ebef5ed6a610e0fd49e7fc9747b7c",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0664_wdp_sc17_native_future_compression_automata_quotient.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "774fa6cb7cfd325f85a621969ab7843bd5e11c3aa24c7e2b0d08efe90eb06ee6",
       "kind": "local_disk",
-      "path": "code/rust/wdp_genesis_bridges/observer_future_compression.rs",
+      "path": "code/rust/src/wdp_genesis_bridges/observer_future_compression.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -127,7 +126,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp sc17 native future compression automata quotient formalizes exact relations verified by Lean theorems sumOn_add, sumOn_sub over declared finite carriers.",
   "statement_sha256": "9f2404c9ac77732f2f19a5d9ae4c3d1d6986e244b9266c25eceae04fff77a06c",

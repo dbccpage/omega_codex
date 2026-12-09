@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/Source/ReportMemoryHorizonNotes.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/Source/ReportMemoryHorizonNotes.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.ReportMemoryHorizonNotes",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/report_memory_horizon_notes_verification.json",
@@ -109,7 +109,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "dd92b2c0f9ff54d7d468823b9445f3f56579a5edc33d5109009decc540ba1a99",
+      "content_sha256": "50e3e9bd970caa985e437223fba8958acaebeb367cdc5c2f01bc609075c119d2",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10570_report_memory_horizon_notes.md",
       "role": "document_reference"
@@ -121,15 +121,15 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "content_sha256": "a40f2b3d066b843f62ba0f42eeb1da367557dce9daf78717a080f7032ea1c056",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -151,7 +151,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "code/rust/src/cognitive_warfare/tests/m19_report_memory_notes.rs reads all 26 copied M19 READMEs under dag/derivations/cw_migration/source/ and checks their byte lengths, SHA-256 digests, nonempty headings, exact Lean/Rust/test link bindings (10 distinct Lean modules, 11 Rust source files, and 14 cited Rust test targets), and ported target paths. CognitiveWarfare.Source.ReportMemoryHorizonNotes checks the three row partitions, the strict grounded comparison bound with failure at a source tick k<N for N+1 covered observations, both A,B,A order fixtures, binary closed-walk parity for two and three edges, and the distinction between citing a test and reading a note. The 14 historical targets passed their finite cases on 2026-11-17 without reading the notes. Existing module registrations remain at DER-10575, DER-10576, DER-10579, DER-10589, DER-10591, DER-10592, DER-10594, DER-10595, DER-10596, and DER-10597. Report-only acceptance stays at DER-153.",
   "statement_sha256": "97f0a3ffebc54235c3847b9049e8de51654218007cebd75651be6a124e1bfa92",

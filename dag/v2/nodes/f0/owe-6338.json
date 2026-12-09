@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -24,7 +24,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Known limits: C049 independent checker accepts 31/48 corrupted answers (xfail); C027 dual judge fails closed on the 33-ray Peres set; C055 CHALLENGE.md headed C053; C052 has only a replay test. Legacy source: wiki/Demos-Pilots-And-Tests.md:'Known limits of the challenges'. Listed in the legacy claim map legacy_2026-11-10/PFP-57.map.json as PFP-57/challenge-known-limits; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "7cc5928404c1d8715aefdae547cfb17f8daeb74d95bc245af9c12f60fcc4af43",

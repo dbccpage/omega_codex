@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-36094. Recovered claim (low value): P:=(x3=x2)&(x5=x4)&(x1=0) on {0,1}: Ex1 Ax2 Ex3 Ax4 Ex5 P is true; Ex1 Ex3 Ax2 Ax4 Ex5 P is false. Moving Ex3 ahead of Ax2 changes truth (Skolem f3(x2)=x2). Legacy source: pfp/domain/tower/alternation.py:four_vs_five_predicate,evaluate_full_five_alternation,evaluate_naive_four_collapse. Listed in the legacy claim map legacy_2026-11-10/PFP-28.map.json as PFP-28/quantifier-order-countermodel; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c885b50509fc4bb336e0b7845c2b514ef400bb6de8b7acb76d1dd4b6fc903173",

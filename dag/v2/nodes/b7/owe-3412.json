@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Operads (general)",
       "review_slug": "typed-tree-composition-with-rejection",
       "role": "primary",
-      "statement_sha256": "62758dea2832cacfa220e44723c8e1fba67f29061011a45628d4b949acb6c39e",
+      "statement_sha256": "68f14135e890d65665f7c8353da2816ee8a64f2e463fc4ec1c1cb0c8117d18b5",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "General algebraic systems",
       "review_slug": "typed-tree-composition-with-rejection",
       "role": "secondary",
-      "statement_sha256": "62758dea2832cacfa220e44723c8e1fba67f29061011a45628d4b949acb6c39e",
+      "statement_sha256": "68f14135e890d65665f7c8353da2816ee8a64f2e463fc4ec1c1cb0c8117d18b5",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "6c9b3b7998f1e2b17d4fb8e6fbd3b6a4c650b891a78cc0d7010615f9b0b25b40"
     },
     "rationale": "The original obligation and its recorded result both concern typed tree composition with rejection.",
-    "reviewed_statement_sha256": "62758dea2832cacfa220e44723c8e1fba67f29061011a45628d4b949acb6c39e",
+    "reviewed_statement_sha256": "68f14135e890d65665f7c8353da2816ee8a64f2e463fc4ec1c1cb0c8117d18b5",
     "slug": "typed-tree-composition-with-rejection",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

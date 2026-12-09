@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/WitnessRoleAdapter.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/WitnessRoleAdapter.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WitnessRoleAdapter",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/WitnessRoleAdapter.verification.json",
@@ -18,11 +18,11 @@
     },
     {
       "bound_sha256": "e76a5cd2145855dbcdbd72026a64fd5cf68966e75b7d4f33c93ceea775143e09",
-      "crate": "omega_codex_kernels",
+      "crate": "workspace",
       "file": "code/rust/tests/port/wdp.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:port_wdp"
+      "target": "file:wdp"
     },
     {
       "content_sha256": "f47dd821093bcd989ae8583e2c24eb363524dc18bbeecd51e67bddc331e72305",
@@ -31,21 +31,21 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "80a723e814652e4e5c8d183b703ce143dc317c214b63c645c0b7c4fd2e91d7cc",
+      "content_sha256": "f5ac95e1de82da58cd82efcccc85012ef6a4e8c78975bf61cb874b48141590fb",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_341_witness_role_adapter_gate.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "1596c27b09af32aec26710dacafcbe1dcb5081bc06d35d094b4c0b0353932e64",
+      "content_sha256": "c8e6c5270b3beb0b33708f9539022b3de33b56055e46aafee43db71ce66ad0fc",
       "kind": "local_disk",
-      "path": "atlas/papers/001_witnessed_difference_programme/witnessed_difference_programme_claim_ledger.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-004-WDP/witnessed_difference_programme_claim_ledger.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "753d1c99c799f84f9a71912b98082d590c89c531f980c112b62ee2a86ab2726b",
+      "content_sha256": "41d8c2951f637fb94bf6eed1bd853dcfacfd7448a17300a50fcbc255255a71d7",
       "kind": "local_disk",
-      "path": "atlas/papers/001_witnessed_difference_programme/witnessed_difference_programme.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-004-WDP/witnessed_difference_programme.md",
       "role": "document_reference"
     }
   ],
@@ -67,7 +67,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For the seven Rust witness tags Registration, Distinction, Residual, Observation, Evaluation, Reaccess, and Receipt, a same-tag request passes the adapter gate. For distinct source and target tags the gate passes exactly when the ordered adapter is declared, and otherwise returns ScopeViolation. Lean models declarations as ordered tag pairs. Rust compares exact adapter names and checks all 49 ordered tag pairs, testing missing, reversed, and exact declarations on each of the 42 cross-tag pairs. Passing concerns declaration membership; hypothesis validity and token construction are separate.",
   "statement_sha256": "63c519f2b994437b56f6c465ecd6476ddcf95e01569516fcd427840ebb2098bc",

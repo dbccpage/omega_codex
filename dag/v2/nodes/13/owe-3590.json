@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "28a3753f6dc61a1561e9f0b6ae46d1a19ef4079df56e986c82cedd546ccf811d",
+      "content_sha256": "dcb359fae83a791d10bdc40125c09a80e93dbded0a3dc4fd8d15d628584acc68",
       "kind": "local_disk",
       "path": "dag/derivations/integration/tfqm_pfprust_2026-11-11/ERRATA.md",
       "role": "document_reference"

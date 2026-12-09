@@ -7,21 +7,23 @@
 
 ## 1. Directory Layout of `dag/`
 
-The [`dag/`](../../dag/README.md) tree co-locates the canonical v1 graph monograph, the sharded v2 store, the topic derivation dossiers, the subject taxonomy, and machine-generated audit ledgers:
+The [`dag/`](../README.md) tree co-locates the canonical v1 graph monograph, the sharded graph store (`dag/v2/`), the topic derivation dossiers, the subject taxonomy, and machine-generated audit ledgers:
 
 | Path | Role |
 |---|---|
-| [`dag/derivation_dag.json`](../../dag/derivation_dag.json) | Preserved v1 monograph (`schema_version: "1.0.0"`): single JSON holding `nodes`, `edges`, `terms_catalog`, `buckets`, `lean_inventory`, `review_checkpoints`, `claim_hygiene_scope`, and `source_graphs` (`tfqm`). |
-| [`dag/v2/`](../../dag/v2/README.md) | Sharded, doubly-linked, fail-closed v2 store (`schema_version: "2.0.0"`), deterministically derived from v1 + taxonomy via [`migrate_v1_to_v2.py`](../../operations/dag/v2_tools/migrate_v1_to_v2.py). |
-| [`dag/derivations/`](02_derivations_and_evidence_custody.md) | Topic dossiers, canonical five-field claim sections, Lean/Rust receipts, and `FILE_RECEIPTS.tsv`. |
+| [`dag/derivation_dag.json`](../derivation_dag.json) | Preserved v1 monograph (`schema_version: "1.0.0"`, cleaned via `operations/dag/clean_derivation_dag.py`): single JSON holding `nodes`, `edges`, `terms_catalog`, `buckets`, `lean_inventory`, `review_checkpoints`, `claim_hygiene_scope`, and `source_graphs` (`tfqm`). |
+| [`dag/v2/`](../v2/README.md) | Sharded Derivation Graph Store (`schema_version: "2.0.0"`, `snapshot_seq: 50`), deterministically derived from v1 + taxonomy via [`migrate_v1_to_v2.py`](../../operations/dag/v2_tools/migrate_v1_to_v2.py). Physical directory `dag/v2/` is retained because F2 `gated_execution_receipt/2` files cryptographically bind `dag/v2/receipts/f2_replay_sources/...` digests (`168` repository references). |
+| [`dag/derivations/`](02_derivations_and_evidence_custody.md) | `11,416` files across `44` top-level folders, canonical five-field claim sections, Lean/Rust receipts, and `FILE_RECEIPTS.tsv` (indexed into `codex_derivations` in PostgreSQL). |
+| [`dag/derivations_pg_catalog_summary.json`](../derivations_pg_catalog_summary.json) | Summary report of the category-theoretic `codex_derivations` PostgreSQL preparation and verification run. |
+| [`dag/documentation/dag_clean_audit.json`](dag_clean_audit.json) | Audit record of relocated paths repaired in `dag/derivation_dag.json` (`2,660` path updates, `47` deduped lists, `66` historical/external paths left unchanged). |
 | [`dag/taxonomy/`](03_taxonomy_and_subject_classification.md) | Controlled subject crosswalks (`MSC2020`, `PhySH`, `PhilPapers`, plus extension vocabularies), artifact/estate inventories, and statement review ledgers. |
-| [`dag/codex_spine.json`](../../dag/codex_spine.json) | Main-line ordering across 7 rungs (`R1`–`R7`) and 7 research bands (`B-GEO`–`B-INTAKE`). |
-| [`dag/terms_ledger.md`](../../dag/terms_ledger.md) | Rust-generated catalog of all `120` `terms_catalog` keys, their `supplies_terms` nodes, holder counts, and retirement fate (`terms_ledger --check`). |
-| [`dag/next_owed.md`](../../dag/next_owed.md) | Rust-generated open-work readiness queue (`next_owed --check`) partitioning open obligations into ready (`1,069`) vs. blocked (`283`). |
-| [`dag/derivation_layout.tsv`](../../dag/derivation_layout.tsv), [`dag/evidence_relocation.md`](../../dag/evidence_relocation.md), [`dag/evidence_relocation_inventory.tsv`](../../dag/evidence_relocation_inventory.tsv) | Path relocation records binding retired `docs/`, `research/`, `audit/`, and legacy derivation paths to current Git blobs and destinations. |
-| [`dag/tripartite_correspondence_audit.json`](../../dag/tripartite_correspondence_audit.json) / `.md` | Mechanization/prose/Rust correspondence audit ingested by `GitDagProjection` to resolve native audit `gate_env` requirements and Lean facets. |
-| [`dag/test_gap_catalog.json`](../../dag/test_gap_catalog.json) / `.md`, [`dag/test_gap_catalog_static.json`](../../dag/test_gap_catalog_static.json) | Recorded test-gap census across derivation claims. |
-| [`dag/wdp_adversarial_critiques.json`](../../dag/wdp_adversarial_critiques.json), [`dag/build_dag_inputs.json`](../../dag/build_dag_inputs.json), [`dag/derivations_ir.yaml`](../../dag/derivations_ir.yaml) | Adversarial WDP critique records, DAG build inputs, and intermediate YAML representation. |
+| [`dag/codex_spine.json`](../codex_spine.json) | Main-line ordering across 7 rungs (`R1`–`R7`) and 7 research bands (`B-GEO`–`B-INTAKE`). |
+| [`dag/terms_ledger.md`](../terms_ledger.md) | Rust-generated catalog of all `120` `terms_catalog` keys, their `supplies_terms` nodes, holder counts, and retirement fate (`terms_ledger --check`). |
+| [`dag/next_owed.md`](../next_owed.md) | Rust-generated open-work readiness queue (`next_owed --check`). |
+| [`dag/derivation_layout.tsv`](../derivation_layout.tsv), [`dag/evidence_relocation.md`](../evidence_relocation.md), [`dag/evidence_relocation_inventory.tsv`](../evidence_relocation_inventory.tsv) | Path relocation records binding retired `docs/`, `research/`, `audit/`, and legacy derivation paths to current Git blobs and destinations. |
+| [`dag/tripartite_correspondence_audit.json`](../tripartite_correspondence_audit.json) / `.md` | Mechanization/prose/Rust correspondence audit ingested by `GitDagProjection` to resolve native audit `gate_env` requirements and Lean facets. |
+| [`dag/test_gap_catalog.json`](../test_gap_catalog.json) / `.md`, [`dag/test_gap_catalog_static.json`](../test_gap_catalog_static.json) | Recorded test-gap census across derivation claims. |
+| [`dag/wdp_adversarial_critiques.json`](../wdp_adversarial_critiques.json), [`dag/build_dag_inputs.json`](../build_dag_inputs.json), [`dag/derivations_ir.yaml`](../derivations_ir.yaml) | Adversarial WDP critique records, DAG build inputs, and intermediate YAML representation. |
 
 ---
 
@@ -67,11 +69,11 @@ Current `status_detail` distribution across the `4,802` nodes (`schema` also all
 | `IMAGINED` | `PLANNED_STAGE` | `10` |
 
 Additional node fields:
-- **`gate_status`:** `APPROVED` (`981`), `LEGACY_UNATTESTED` (`2,365`), `OWED` (`1,427`), `NEEDS_RE_REVIEW` (`29`), plus schema-allowed `BLOCKED` and `QUARANTINED_UNVERIFIED`.
-- **`claim_alignment`:** Optional alignment record `{status: MATCHED | MISMATCH | STALE | UNREVIEWED, reviewed?, note?}` (`MATCHED: 8`, `MISMATCH: 2`, `NONE: 4,792` at `HEAD`).
+- **`gate_status`:** `APPROVED` (`998`), `LEGACY_UNATTESTED` (`2,377`), `OWED` (`1,427`), plus schema-allowed `NEEDS_RE_REVIEW`, `BLOCKED`, and `QUARANTINED_UNVERIFIED`.
+- **`claim_alignment`:** Optional alignment record `{status: MATCHED | MISMATCH | STALE | UNREVIEWED, reviewed?, note?}`.
 - **`discrepancy_record` / `evidence_class` / `price_evidence` / `related_results` / `legacy_source_record`:** Optional structured provenance fields.
 - **`subjects` and `taxonomy_review`:** Array of `SubjectRef` entries and statement-hash-bound classification review metadata.
-- **`outgoing_edge_ids` and `incoming_edge_ids`:** Required bidirectional edge-ID arrays that must exactly match the edges stored under `dag/v2/edges/`.
+- **`outgoing_edge_ids` and `incoming_edge_ids`:** Required bidirectional edge-ID arrays that must match the edges stored under `dag/v2/edges/`.
 
 ### 3.2 `EdgeTransitionV2` and `EdgeTermsDoc`
 
@@ -81,9 +83,9 @@ Edges have canonical IDs of the form `EDGE::<from_id>::<kind>::<to_id>` and carr
 |---|---:|---:|---|
 | `supplies_terms` | `true` | `4,982` | Supplies a required term listed in `to.holds_on` from a node defining it (`from.defines_terms` / `terms_catalog`). |
 | `extends_to` | `true` | `1,971` | Extends an existing result or construction to a downstream claim. |
-| `derives` | `true` | `1,443` | Direct derivational step from `from_id` to `to_id`. |
+| `derives` | `true` | `1,441` | Direct derivational step from `from_id` to `to_id`. |
 | `discharges` | `true` | `0` | Schema-supported explicit obligation discharge transition (note: node-level `discharged_by` links exist in v1/PostgreSQL even where v2 edge records use `derives`/`extends_to`). |
-| `motivates_bridge` | `false` | `2,835` | Non-deductive motivation/context bridge; excluded from deductive acyclicity checks and stored in `omega_memory.motivation_links`. |
+| `motivates_bridge` | `false` | `2,837` | Non-deductive motivation/context bridge; excluded from deductive acyclicity checks and stored in `omega_memory.motivation_links`. |
 
 **Honest baseline note:** At `HEAD`, all `11,231` edges have `gate_status: "LEGACY_UNATTESTED"` and `terms_docs: 0`. In `strict` gate mode, every deductive edge (`is_deductive: true`) and every edge entering a `DERIVED` node requires at least one `APPROVED` `EdgeTermsDoc` with canonical `doc_sha256` and witness locators.
 

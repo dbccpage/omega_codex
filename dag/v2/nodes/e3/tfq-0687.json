@@ -44,7 +44,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -52,7 +52,7 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -64,9 +64,8 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "05878c6abccf8846f597d5a8eb4182f0342cfb6bdd2cbcaa2aaf4f3c9ea9507c",
       "kind": "local_disk",
-      "path": "code/rust/wdp/chapters/ch18_quantum_audit.rs",
+      "path": "code/rust/src/wdp/chapters/ch18_quantum_audit.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -106,7 +105,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Closure of classical Markov transition kernels under identity, composition, and intertwined coarse-graining. Constructively formalized in Lean 4.33.0 module WitnessedDifference.ClassicalPackage across 21 checked declaration(s).",
   "statement_sha256": "83a3255102b6d18e166e32737d1a7af9a9d428b5b217cbea547bc370eeb00cdc",

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/RetentionAndRefusal.lean",
+      "file": "fm/lean/AnomalonCosmos/loose_files/RetentionAndRefusal.lean",
       "kind": "lean_decl",
       "module": "RetentionAndRefusal",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/retention_and_refusal_verification.json",
@@ -30,11 +30,11 @@
     {
       "content_sha256": "563dd3dee92ccd43570c867abbfbf0f1776ebcc07b87c5eb068f7d59ee808efd",
       "kind": "local_disk",
-      "path": "fm/lean/OmegaCodexEschaton/FactorDomainsCompat.lean",
+      "path": "fm/lean/AnomalonCosmos/U0/FactorDomainsCompat.lean",
       "role": "secondary_lean_source"
     },
     {
-      "bound_sha256": "9fa98321052dca39a4c3603d83207a697fc7b7f3be7adb2f51afe49042fa381f",
+      "bound_sha256": "aedd5e7daff8a515f2cd12819550ca8a0ff8aa49da4c3818e7513488670d1b67",
       "crate": "checks_g05",
       "file": "code/rust/checks/checks_g05/tests/test_lggr_finite_decoder_recovery.rs",
       "kind": "rust_check",
@@ -60,13 +60,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "35d9867b8b9d01c48523b0caa2283957f821c3e9fb1c9f7ac738ab51bd3816d9",
+      "content_sha256": "68a7da696e47b658a0867fd1438a652fdb5284504a0dfe33e2948503c95227e9",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_finite_decoder_recovery/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ea819ac69f9aa49f2f2ae348b4c62343842cf93ac7a52d0df0b464744c304e75",
+      "content_sha256": "985a2df071797a63afb1a4820011df7fbb03f2d8c3ca32665d529e4e3bc9ce31",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_finite_decoder_recovery/recovery.json",
       "role": "document_reference"
@@ -74,7 +74,7 @@
     {
       "content_sha256": "04342053b47efa5337495ad2961cc97d9611d3e06bbcfec17cb8ee85eea2cbfb",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/N09Information/LggrFiniteDecoderRecovery/DecoderRecovery.lean",
+      "path": "fm/lean/Derivations/Studies/N09Information/LggrFiniteDecoderRecovery/DecoderRecovery.lean",
       "role": "document_reference"
     },
     {
@@ -86,19 +86,19 @@
     {
       "content_sha256": "885afcdecdb5a7f071769f90170ce9dbd1723d1d48def94bb41ade5e4a25868d",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Factor_Domains.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Factor_Domains.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "acf8e609ab37ea5b18440e7d42d4b0376cd89f5ae145481dfc17dfd39925d9cb",
+      "content_sha256": "2e05d490fe033f8b2cd39b6f6930b321f3ef260ce29d8c8d94d19ec39d32a650",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/factor_domains.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/factor_domains.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "07912eae3bfbaff3d94ce117a8cac521bdc9a465e56dd9f52764ebc73365b401",
+      "content_sha256": "6b4dab841ff054ec6e43f610fa9fadcc21ac28295304aca3f5e0bc688638ea36",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/factor_domains_compat.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/factor_domains_compat.json",
       "role": "document_reference"
     },
     {
@@ -135,7 +135,7 @@
     "RT-05",
     "RT-10"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Over any finite history list H : List Hist with DecidableEq V, state factors through report on H iff state is constant on report-fibers, realized constructively by first-match lookup decodeFin without Classical.choice (OQ-06); on the report image of H, decodeFin is invariant under list reordering/duplication and fallback default changes, while off-image queries return defaultS (RT-10); global UnaryCongruent S phi is equivalent to fiber constancy across all finite lists D : List alpha, whereas fiber constancy on a single fixed list D = [false] is strictly weaker (RT-05).",
   "statement_sha256": "f4681fd57585656712dba3c593d87055b139f44a9cb771ee549ec18bc21776e1",

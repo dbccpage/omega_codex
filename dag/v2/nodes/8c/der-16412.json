@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/PresentationObligations.lean",
+      "file": "fm/lean/Derivations/Reasoning/PresentationObligations.lean",
       "kind": "lean_decl",
       "module": "Reasoning.PresentationObligations",
       "receipt_path": "dag/derivations/integration/shortlist_44/evidence/source_layout/PresentationObligations.json",
@@ -28,13 +28,13 @@
       "target": "test:test_grade_one_pairs"
     },
     {
-      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "content_sha256": "b2561ae0f7d7167342d4c2b57960b493c5ac76e34596afc50badc828ab3afa51",
       "kind": "local_disk",
       "path": "dag/derivations/integration/shortlist_44/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"
@@ -64,7 +64,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The enumerated class has 1024 controller kinds, of which 128 are response-live. Every controller pair admits distinct simulations, excluding an initial controller. A separate pair of distinct strict simulations witnesses failure of global genesis-preserving uniqueness.",
   "statement_sha256": "32a2ae00bdabd4856e4076ea47fa9e52825960c1f4bcf3df529489f7efcc2e4d",

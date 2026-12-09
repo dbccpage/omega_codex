@@ -27,22 +27,21 @@
       ]
     },
     {
-      "bound_sha256": "664c82dfcafc8a9b098d27d131477d8ae1c0bacc5ab057179e766110183a0f0a",
+      "bound_sha256": "669925b612fc9e21de38134f723b0c6ab6a7b871a51ec21e49902f301880933d",
       "crate": "checks_g05",
       "file": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_batch01_lean.json",
       "role": "rust_check",
       "target": "test:test_lggr_batch01_lean"
     },
     {
-      "content_sha256": "9a1e33f455d6e3b8f2d9b3acbf1f3d7fa18a67cfed3ef4dbe4edfc5e9f7236eb",
+      "content_sha256": "97c5baf51f85cc89141ba1a2ca7a355ae3a002a98ac338fe8056814f0a5f2f64",
       "kind": "local_disk",
       "path": "dag/derivations/integration/lggr_recovery_batch_01/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "74fda3ddbc2c7ae5ed702b34262fbeb4029cc025ec7069c0827e8668eca058b6",
+      "content_sha256": "c3355f5912384b793e0f1e244ad6ecab001cefa82d5347074c84b5e30a7e9677",
       "kind": "local_disk",
       "path": "dag/derivations/integration/lggr_recovery_batch_01/holonomy/review.md",
       "role": "document_reference"
@@ -52,7 +51,7 @@
   "claim_role": "bound",
   "code": "LGGR-BATCH01-HOLONOMY",
   "defines_terms": [],
-  "gate_status": "APPROVED",
+  "gate_status": "LEGACY_UNATTESTED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -68,7 +67,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/LggrRecovery/Batch01/Holonomy.lean (LGGR-P003-C4 to LGGR-P003-C6 at integer type; no imports). A coboundary sums to zero around a closed walk (sumInt_replicate_zero, sum_coboundary, closed_walk_coboundary_zero); strictly positive tolerances admit a nonzero integer field within them (zip_zero_pad, positive_tolerances_admit_nonzero_field); the absolute value of a sum is at most the sum of tolerances and equals it for a nonnegative list (absInt_of_nonneg, absInt_nonneg, abs_add, abs_sum_le, tolerance_sum_bound, sumInt_nonneg, tolerance_bound_sharp). No denominator is cleared and no rational value is constructed, so the rational rows and LGGR-P003-C2, C3, C9, C11 and C12 stay open.",
   "statement_sha256": "343a1e70330734dbb511e038ef2e159e40b1285c2ed22f32e9eecc42ef8a5c26",
@@ -80,7 +79,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "integer-holonomy-tolerance-sum-bound-and-attainment",
       "role": "primary",
-      "statement_sha256": "b8c7b413c1ce1d5037d7325b55a5ef999009ca80ca5211aec1912c500c9b887b",
+      "statement_sha256": "343a1e70330734dbb511e038ef2e159e40b1285c2ed22f32e9eecc42ef8a5c26",
       "system": "MSC2020"
     },
     {
@@ -89,7 +88,7 @@
       "label": "Inequalities in real analysis",
       "review_slug": "integer-holonomy-tolerance-sum-bound-and-attainment",
       "role": "secondary",
-      "statement_sha256": "b8c7b413c1ce1d5037d7325b55a5ef999009ca80ca5211aec1912c500c9b887b",
+      "statement_sha256": "343a1e70330734dbb511e038ef2e159e40b1285c2ed22f32e9eecc42ef8a5c26",
       "system": "MSC2020"
     },
     {
@@ -98,13 +97,13 @@
       "label": "Graph theory",
       "review_slug": "integer-holonomy-tolerance-sum-bound-and-attainment",
       "role": "secondary",
-      "statement_sha256": "b8c7b413c1ce1d5037d7325b55a5ef999009ca80ca5211aec1912c500c9b887b",
+      "statement_sha256": "343a1e70330734dbb511e038ef2e159e40b1285c2ed22f32e9eecc42ef8a5c26",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "An integer coboundary has zero sum on closed walks. The sum of tolerances bounds absolute total discrepancy and is attained on the declared nonnegative list.",
-    "reviewed_statement_sha256": "b8c7b413c1ce1d5037d7325b55a5ef999009ca80ca5211aec1912c500c9b887b",
+    "reviewed_statement_sha256": "343a1e70330734dbb511e038ef2e159e40b1285c2ed22f32e9eecc42ef8a5c26",
     "slug": "integer-holonomy-tolerance-sum-bound-and-attainment",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

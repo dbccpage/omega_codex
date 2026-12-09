@@ -1,15 +1,15 @@
 {
   "artifacts": [
     {
-      "content_sha256": "1ee838346e347878468f10892a49383adc72fed8f818fe1e6bc23502f68cab7f",
+      "content_sha256": "3f6b464294dd3a82a39c754f330193825b30afb3d8dbb4c6e6df44a9746eb7ea",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10553_cochain_boundary.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Named error enumerations, the exponential choice search, and the archived amplitude comparison are not finite Bool or Int identities in CognitiveWarfare.CochainBoundary. They stay owed. Coboundary numerals are DER-10553. Boundary residuals are DER-10554. Support-overlap numerals are DER-10555. Report-only acceptance stays at DER-153.",
   "statement_sha256": "30e538ff7600194d6f3394952aa69afedfea50b58e2156901fded9ae160686d1",

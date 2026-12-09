@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "4e81ebd53f41c8e55668ce29917a78e16e4ecc9242b52c5f80852350271e608e",
+      "content_sha256": "65a59a3afdde4b03e8a7e78df2ffdfdf9a960c0c9a76fcf60225bd3c56d431b3",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ShadowFactorization.lean",
+      "path": "fm/lean/AnomalonCosmos/ShadowFactorization.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "01b4578a8d17029fc68032d17d122e6041d852172a3d614d1c1991d81ccd8e84",
+      "content_sha256": "6671c0858449df1ee8f61c47c8575f786f5076d3a48438a906be00d57925a96a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/README.md",
       "role": "document_reference"

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-36268. Recovered claim (low value): recordReader and depthReader are functions of the state, and rstepDet/r2stepDet are stepDetOf at those readers by rfl (three_readers_one_runner). Legacy source: research/record_reading/lean/Depth.lean:three_readers_one_runner. Listed in the legacy claim map legacy_2026-11-09/L57-research-17.map.json as L57-research-17/three-readers-one-runner; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "d7c5d5c03b55337eb83a40c7870e2807f7e4af1be26515494e0796a62b9fbd12",

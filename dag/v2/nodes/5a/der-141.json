@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/RungAutomorphismMeet.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/RungAutomorphismMeet.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.RungAutomorphismMeet",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_rung_automorphism_meet_verification.json",
@@ -90,7 +90,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "32338f91303fca434b122eef1a6b1d13ce740fb9c4353b6aed752fa18951b23f",
+      "bound_sha256": "9c8f6a2459946374fb2dba07e49cf372751d1b3633d619607b07fdf007212851",
       "crate": "checks_g08",
       "file": "code/rust/checks/checks_g08/tests/test_rung_automorphism_meet_mutations.rs",
       "kind": "rust_check",
@@ -98,7 +98,7 @@
       "target": "test:test_rung_automorphism_meet_mutations"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -134,7 +134,7 @@
     "N12",
     "N30"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/RungAutomorphismMeet.lean (core-only reconstruction of 19L57G1@217130a:research/second_symmetry/lean/SecondSymmetry/IsoKernel.lean, Aut.lean, Grow.lean, Meet.lean, Witness.lean; layer formal distinction): an automorphism is a value of RungIso.Iso r r; it fixes an instance e when its image is e, a rule f when fmap f = f, a requirement q when its sorted image is q. A supply step returns the regime (supply_keeps). For a regime whose instance arguments and requirement components are admitted (datum_lift) or whose instances have a form in range or no arguments (form_lift), every automorphism has an agreeing extension, fixing the new index, to the regime after admitDatum and after admitForm (datum_lift, form_lift), so these two kinds lose none, and an orbit of admitted data persists after admitDatum (oneOrbit_datum_lift). For a new instance, rule or requirement with admitted form and arguments, an automorphism survives into the regime after (same four maps) exactly when it fixes the element (inst_meet, rule_meet, req_meet); for a regime before whose listed elements of that kind have admitted indices (one or two clauses per kind; _of_wf corollaries for wf r), an automorphism of the regime after fixes the element exactly when its four maps are those of an automorphism before (inst_meet_after, rule_meet_after, req_meet_after); both rest on cores stating that agreement on the admitted data and forms forces both to fix the element (inst_agrees_fix, rule_agrees_fix, req_agrees_fix), and a fixer keeps orbits (oneOrbit_fixer). Six witnesses on well-formed regimes with a new admitted element: for each adding kind one regime where an automorphism has no agreeing automorphism after (lost) and one where an automorphism after has no agreeing automorphism before (gained) (inst_loss, inst_gain, rule_loss, rule_gain, req_loss, req_gain, kinds_move_both_ways); the six meet statements apply to the loss regimes (meets_applied). WdpBatch10.rung5_symmetry_step_law_and_both_ways_witness covers admitInst by an S3 count and is cited, not restated. Negative fixtures: not already admitted (inst_meet_needs_new, rule_meet_needs_new, req_meet_needs_new), admitted form and arguments (inst_meet_needs_ok, rule_meet_needs_ok, req_meet_needs_ok), the clauses read by the after direction (inst_after_needs_wf, inst_after_needs_formlt, rule_after_needs_wf, req_after_needs_wf, req_after_needs_sorted, req_meet_needs_sorted, inst_meet_needs_hf) and by the lifts (datum_lift_needs_wf, datum_lift_needs_reqs1, datum_lift_needs_reqs2, form_lift_needs_wf). Minima: none stated, no count of automorphisms. Admissions without a catalog key, named in the module: chosen carrier RungRegime, DecidableEq through insertNew, supplied Iso values, the three fixing equations as readout, survival as equal maps and agreement as equal maps on admitted ranges. Differences from the source: Iso and sortPair cited from RungIso; two iff statements per kind and agreement cores in place of three one-direction facts; loss and gain use agreement on admitted ranges (stronger than equal maps); supply_keeps is true by the step; lifts are stated on stepRung. OPEN/OWED: counts of automorphisms, composition along a history.",
   "statement_sha256": "2d9abbf4bbed649ef10b87dad31db44655b03567057ee869e7fd8085dd92e019",
@@ -146,7 +146,7 @@
       "label": "Group theory and generalizations",
       "review_slug": "surviving-regime-automorphisms-as-fixer-meet",
       "role": "primary",
-      "statement_sha256": "0b8d10adc7c8575f786018c7f7c4c73da427427114cff747fa8ed3363295bdb2",
+      "statement_sha256": "2d9abbf4bbed649ef10b87dad31db44655b03567057ee869e7fd8085dd92e019",
       "system": "MSC2020"
     },
     {
@@ -155,13 +155,13 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "surviving-regime-automorphisms-as-fixer-meet",
       "role": "secondary",
-      "statement_sha256": "0b8d10adc7c8575f786018c7f7c4c73da427427114cff747fa8ed3363295bdb2",
+      "statement_sha256": "2d9abbf4bbed649ef10b87dad31db44655b03567057ee869e7fd8085dd92e019",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Preservation of the added instance, rule or requirement imposes the corresponding fixer condition on old automorphisms under the stated well-formedness terms.",
-    "reviewed_statement_sha256": "0b8d10adc7c8575f786018c7f7c4c73da427427114cff747fa8ed3363295bdb2",
+    "reviewed_statement_sha256": "2d9abbf4bbed649ef10b87dad31db44655b03567057ee869e7fd8085dd92e019",
     "slug": "surviving-regime-automorphisms-as-fixer-meet",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

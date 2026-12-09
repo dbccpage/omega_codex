@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "content_sha256": "324a3dfb58c647733f05db331457a8c91e565143157f26a87c0d3e04d600d00a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-31730 (bounded_budget). Recovered claim (medium value): bounded commitment over 8 rounds: arrivals 0,1,2,3,0,0,0,0; budget 1 backlog 0,0,1,3,2,1,0,0 clears, budget 0 leaves 6: least clearing budget 1 < peak arrival 3. Legacy source: textbook/growth_lab/06_test_the_budget_rule.md; recorded_lab.json. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-01.map.json as L57-textbook-01/budget-rule-refuted; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "7e979359514e69433d0df4bde790399d4e8c9bb7801bc13a3340877745d807cd",

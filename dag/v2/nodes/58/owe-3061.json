@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "ca5bee82da918de2fc64b6d90c6f91beb5011bcac5027975ba093dc7f19f7dd8",
+      "content_sha256": "e18beb6eebd20d5bbebfd572c10c16d7326b9d001ffc566742c3abf5c2cb7447",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_13.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "07e6d88bbe76601ebe1932dc0a51240a9f09e2a75a0c871c9a110aa55076d023",
+      "content_sha256": "a99f08d22c546bc72daf10b4883fa1e235df8622142e471f19ce6e99314f7d23",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Exact Rust result registered at DER-16345. Native Lean discharge remains open. Recovered claim (high value): Two-valued function 'third coordinate odd' on rational rays (box side 5) sums to 1 on every orthogonal triple; a 6-ray linear system shows no symmetric R reproduces it (non-Gleason valuation) Read in dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_13.md (sha256 ca5bee82da91), two_valued row. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "5a81685765aed104ec52b97cc78d65472c48a60afd05215aeb50c7c81c59fa25",

@@ -1,15 +1,15 @@
 {
   "artifacts": [
     {
-      "content_sha256": "867f9b052d75568fd355deb683af67ff4ee1527d17878ce1780a1eb7886ea346",
+      "content_sha256": "8ccf0ba460f99338d10bbc7e961518ffdae16b23d508e8a1085bbf5f3ab9d4c9",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10542_perception_divergence.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Actor names, flight labels, and the assumption essay in the perception-divergence notes are not finite Bool or Int identities in CognitiveWarfare.PerceptionDivergence. They stay owed. The residual numerals are DER-10543. The fibre criterion stays at DER-117.",
   "statement_sha256": "4c3ceb2866d29a916e8a9ee05201a34a564fea6ebf7f9f951b4d59d98320e670",

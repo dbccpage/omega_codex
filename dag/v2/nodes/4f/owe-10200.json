@@ -1,19 +1,19 @@
 {
   "artifacts": [
     {
-      "content_sha256": "7c05244ab5dfc2ad4a92fbdff7ca7e43dc43575af3991e739dc534aede96a8f4",
+      "content_sha256": "4bae99257a7940bde8728d13930ec987e9d5bddf4df229c7af196635e3d25b1a",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/maps_test/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5ec37fd0204774e7fd13368717f819ff915aa10550c709e20c6e35e9f5498126",
+      "content_sha256": "50f4726fcbee7cea94cc8f2616199d636e8f290d9c53ddf3030e51c404661f7b",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/milestones/top_ten_milestones.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "bd320371d5ffaf533624dc439cce560de6c410dfa93443d09f2cd98b47b83954",
+      "content_sha256": "c6715fcd7c496ea75f8853e88f39c284f167923e9bac4b320287ea602e051042",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/algebra.md",
       "role": "document_reference"
@@ -39,7 +39,7 @@
   "research_map_refs": [
     "N14"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "DER-12200 runs the maps test on Z/n with reduction maps, and DER-12201 on phase histograms with the reports Z[x]/(Phi_p) and F_l, including PR #293's Z[zeta_5] against F_11 pair. Still owed, per Milestone 2 sub-derivations 1 and 2: typed inclusions and Galois maps for Z[zeta_N] (with ring structure, not only the normal form), Z[sqrt2], Q and the dyadic tower, with their divisibility and root-relation terms, which readouts descend along each, and DER-41, DER-118 and DER-600 in one statement. A characteristic-zero host is not interchangeable with a finite field. Reconstruction: The derivation records the mathematical argument, its domain, and the remaining formal requirements. Reconstruction: DER-16220 checks the following result. Integral polynomial charts are commutative rings. Divisibility and unit-exponent substitution give ring maps with root-lifting and modular-inverse terms. A primitive eighth root in a domain yields an exact square root of two. Rational scalar extension and dyadic inclusions are typed. On the common map the descent, certified-answer transport and equality of finite-word emissions specialize to the Galois automorphisms. The complex realization and root lifts are specified in the derivation.",
   "statement_sha256": "d9c61bb2888145adae0f0a7b8370574a39e877b4c11b135dee4196dd71b52d9f",

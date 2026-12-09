@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Formal languages and automata",
       "review_slug": "path-acceptance-invariant-under-operator-name-erasure",
       "role": "primary",
-      "statement_sha256": "12e4dc9593a39c895fe58f25881c24b3f7ead3a0b11240effeacc71d7ac44221",
+      "statement_sha256": "2af40abf26ae2913fb6057cb9bf03dcb267d741b7e3e3ff1c3767e63328de133",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "path-acceptance-invariant-under-operator-name-erasure",
       "role": "secondary",
-      "statement_sha256": "12e4dc9593a39c895fe58f25881c24b3f7ead3a0b11240effeacc71d7ac44221",
+      "statement_sha256": "2af40abf26ae2913fb6057cb9bf03dcb267d741b7e3e3ff1c3767e63328de133",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "a0bd7dec6e6de81c93cbbfb8df5df97248cd0c72c240781060fcfa4068474828"
     },
     "rationale": "Erasing names from a finite list of steps leaves the Boolean path acceptance unchanged.",
-    "reviewed_statement_sha256": "12e4dc9593a39c895fe58f25881c24b3f7ead3a0b11240effeacc71d7ac44221",
+    "reviewed_statement_sha256": "2af40abf26ae2913fb6057cb9bf03dcb267d741b7e3e3ff1c3767e63328de133",
     "slug": "path-acceptance-invariant-under-operator-name-erasure",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

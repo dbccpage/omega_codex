@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "b4b3f8b1a586ccde5d114c45a52055763a25987e5b243e2ab17c88d8da06e49d",
+      "content_sha256": "1ef94f1ce28b8eaec41cc41fbfe463e3be0a8d4da3b59e2651cefcc2b196f2c3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
       "role": "document_reference"

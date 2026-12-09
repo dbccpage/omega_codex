@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Of 4282 exported creation rounds, 4119 have one-item minima, 157 have a chosen seed delta among the minima, and 6 have two-item mu2 minima of secondary cost 0 on existing forms. Legacy source: research/magnification/evidence/census.json; README.md. Listed in the legacy claim map legacy_2026-11-09/L57-research-12.map.json as L57-research-12/mg-minima-census; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "2d8538a00ed1d2a741881fb939f4066e9a58eaf2a31bac72829fe976b64b003f",

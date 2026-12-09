@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -24,7 +24,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Finite DPO rewrite L<-K->R on attributed graphs: injective match commuting with src/tgt maps; deletion with an unmatched incident link (dangling) is refused; identity-key interface inclusion required. Legacy source: workflows/wf21_structural_prompt_rewriting/pilots/acset_prompt_rewriting/tests/test_acset_prompt_rewriting.py:test_15_identification_is_refused_by_injective_match,test_16_deletion_with_unmatched_incident_link_is_refused. Listed in the legacy claim map legacy_2026-11-10/PFP-56.map.json as PFP-56/dpo-injective-match-gluing; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "8b5efc959f6639b1b601afd5b3898003abd8810b42af62971d2e43c90f50e16f",

@@ -15,13 +15,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "ec9ea609ea94a97ea2d1316b6418cd189f74e95dfe10d0c0e110e51f613a4861",
+      "content_sha256": "8eb1f1d913edfd31c4e1ea9ac2539d679584fc04900e50ebab9682ef60887d00",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "263ca9ce17591219bfc385b6c365bd0387cc8b51fc631e4cbe1915757d37aa7e",
+      "content_sha256": "2a6e2d1a1b21541c16236cddd396ea0e63997dedf4cce89f0f6261721bc02a81",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
       "role": "document_reference"
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For each positive probability x put z=(x−1)/(x+1). The first M≥1 terms of 2Σ z^(2j+1)/(2j+1) give s. All omitted terms are nonpositive and their absolute sum is bounded by T=2|z|^(2M+1)/((2M+1)(1−z²)). Hence −Σxs ≤ S ≤ −Σxs+ΣxT. A zero mass contributes zero. Exact power sums give purity Σx², equal to one exactly for a point mass of a normalized nonnegative spectrum.",
   "statement_sha256": "a1938ed996a5fc338c0c1d511b0b46494d897df34aeb0e5ae4a44cb190d78fb0",

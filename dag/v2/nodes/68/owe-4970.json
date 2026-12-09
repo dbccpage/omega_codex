@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-44970. The up family consists exactly of the specified legal one-edge extensions and attachment commutes with renaming on its stated terms. Extending the same three-vertex tree at two different positions yields nonisomorphic four-vertex path and star trees using equal-length event blocks. Historical intake: Recovered claim (low value): Up family equals LegalOneEdgeExtension (up_iff_legal); attachment is renaming-equivariant; path4 and star4 trees are non-isomorphic though equal size and cost, so cost supplies no law. Legacy source: lean4/Derivation/Attachment.lean:up_iff_legal,act_up_comm,path4_star4_not_isomorphic,equal_cost_non_isomorphic_extensions; RenamingStructure.lean:equal_cost_supplies_no_law. Listed in the legacy claim map legacy_2026-11-09/L57-lean4-code.map.json as L57-lean4-code/attachment-ladder; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e2226e5b2c0b15f5824f31ee12c975c610322d52f81de9408bd8d62c89570cf5",

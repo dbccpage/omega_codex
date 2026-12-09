@@ -8,7 +8,7 @@
       "file": "fm/lean/Math/CognitiveWarfare/Source/ReportFibers.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.ReportFibers",
-      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/report_fibers_verification.compat-4.33.json",
+      "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/report_fibers_verification.json",
       "role": "primary_lean_proof",
       "source_sha256": "73b00c2412c27a81d2eda068e9b5efc5507bcf05be48ddd556fd06602e2039e7",
       "theorems": [
@@ -109,15 +109,15 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "content_sha256": "a40f2b3d066b843f62ba0f42eeb1da367557dce9daf78717a080f7032ea1c056",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -139,7 +139,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 7,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In CognitiveWarfare.Source.ReportFibers, 19 theorems check the following. If every update preserves report fibres, equal reports stay equal after any word, and the converse holds. Equality at depth n is equality after every word of length at most n, and a depth that does not grow at the next step gives equality after all words. Given a complete action list and decidable reports, two states first split at depth n exactly when some distinguishing word has length n and none is shorter, and a shortest distinguishing word has no loop shared by both runs. Guarded steps accept safe moves, keep the state otherwise, and keep safety along a run. A memory encoding that commutes with the updates and decodes the report predicts every future report, so equal memories give equal futures. The reversed pair commutes with the pair step, the first bit alone fails after a swap, a commuting memory with c values needs c at least the number of states that some future word separates pairwise, and an encoding with a section whose fibres carry equal reports and are kept by every update decodes the report through its representatives. Axioms used are within propext and Quot.sound. The Rust port code/rust/src/cognitive_warfare/src/report_fibers.rs, code/rust/src/cognitive_warfare/src/memory_updates.rs, and code/rust/src/cognitive_warfare/src/guarded_updates.rs is listed under rust_modules, and its crate tests code/rust/src/cognitive_warfare/tests/report_fibers.rs (2 tests), code/rust/src/cognitive_warfare/tests/distinguishing_update_words.rs (4 tests), code/rust/src/cognitive_warfare/tests/future_equivalence_partition.rs (4 tests), code/rust/src/cognitive_warfare/tests/future_memory.rs (3 tests), code/rust/src/cognitive_warfare/tests/memory_updates.rs (3 tests), and code/rust/src/cognitive_warfare/tests/guarded_updates.rs (3 tests) passed on 2026-11-17. These crate tests are this node's Rust checks.",
   "statement_sha256": "fe97b4c71095d59ebb13180be4aa37f420330d7de290833025989b8ee50e586d",

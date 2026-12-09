@@ -37,7 +37,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "2cd6ca79d6cd6f51ecbbb373f21c737cea046abfb82b18846d887bce1d8848a5",
+      "bound_sha256": "f38b51eafa8ff84ae854602e2843b70e2dfd822e36b8dfc41d95a577a17e2cd7",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_gaussian_born_and_ladder.rs",
       "kind": "rust_check",
@@ -51,13 +51,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "03b54a087a3e2e4f2aea4065fa6a01a2aa338acf1acbedd5e6a8f353dd6e7731",
+      "content_sha256": "ed69924e14859df78f294fdc53c495229e152a7c5bcda27c99ab99a4aaedef61",
       "kind": "local_disk",
       "path": "dag/derivations/08_l1_to_l2/der_12410_born_presentation_bridge.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"
@@ -87,7 +87,7 @@
     "N21",
     "N22"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/BornPresentationBridge.lean, checks on quarter-turn terms (OWE-10301) that the Born weight readout (a1, a2) -> a1^2 + a2^2 satisfies the c = 2 Parseval balance under H_2 while erasing relative sign needed to predict the next interference step, and constructs the nine 4 x 4 Hermitian involutions of the Mermin-Peres 3 x 3 square over Z[i], showing row/column pairwise commutativity, row products +I, column products +I, +I, -I, and refuting all 512 context-independent {+1, -1} value assignments.",
   "statement_sha256": "ac9984de8cd9703ae229150205ea495ac4ba9faa05e951b894336f0329877159",
@@ -99,7 +99,7 @@
       "label": "Quantum measurement theory, state operations, state preparations",
       "review_slug": "gaussian-integer-born-readout-and-relative-sign-loss",
       "role": "primary",
-      "statement_sha256": "6a63c7c87a62cab24ecacadb17e170afdbc1894b6bc71ca66a262e33ee59340c",
+      "statement_sha256": "ac9984de8cd9703ae229150205ea495ac4ba9faa05e951b894336f0329877159",
       "system": "MSC2020"
     },
     {
@@ -108,7 +108,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "gaussian-integer-born-readout-and-relative-sign-loss",
       "role": "secondary",
-      "statement_sha256": "6a63c7c87a62cab24ecacadb17e170afdbc1894b6bc71ca66a262e33ee59340c",
+      "statement_sha256": "ac9984de8cd9703ae229150205ea495ac4ba9faa05e951b894336f0329877159",
       "system": "MSC2020"
     },
     {
@@ -117,13 +117,13 @@
       "label": "Contextuality in quantum theory",
       "review_slug": "gaussian-integer-born-readout-and-relative-sign-loss",
       "role": "secondary",
-      "statement_sha256": "6a63c7c87a62cab24ecacadb17e170afdbc1894b6bc71ca66a262e33ee59340c",
+      "statement_sha256": "ac9984de8cd9703ae229150205ea495ac4ba9faa05e951b894336f0329877159",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "On the quarter-turn terms the squared-coordinate readout has the supplied Parseval balance and hides relative sign needed for the next interference step. The separate finite Mermin–Peres table refutes context-independent assignments.",
-    "reviewed_statement_sha256": "6a63c7c87a62cab24ecacadb17e170afdbc1894b6bc71ca66a262e33ee59340c",
+    "reviewed_statement_sha256": "ac9984de8cd9703ae229150205ea495ac4ba9faa05e951b894336f0329877159",
     "slug": "gaussian-integer-born-readout-and-relative-sign-loss",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

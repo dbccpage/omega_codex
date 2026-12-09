@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "b94f95b02e218e1bd2a7d25a81b2b1189eb4cf16ab5043ff905170da9c6095a8",
+      "content_sha256": "eb657b334d890b8264091edc97a2aaccdf35a1429ce12d9f1a004e943eef433c",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_04_anom_quantum_physics_part_12.md",
       "role": "document_reference"

@@ -1,6 +1,11 @@
-# Omega Codex Derivation DAG v2 (`dag/v2/`)
+# Sharded Derivation Graph Store (`dag/v2/`)
 
-This directory holds the sharded, doubly-linked, fail-closed Derivation DAG v2 store (`schema_version: "2.0.0"`), coexisting alongside the preserved v1 monograph file `dag/derivation_dag.json` (`1.0.0`).
+This directory holds the sharded, doubly-linked, fail-closed derivation graph store (`schema_version: "2.0.0"`), paired with [`dag/derivation_dag.json`](../derivation_dag.json) (`1.0.0`) and indexed into PostgreSQL under `codex_derivations` and `omega_memory`.
+
+## Naming and Physical Path Custody
+
+- **Conceptual & database name:** Sharded Derivation Graph Store (`codex_derivations` schema in PostgreSQL).
+- **Retained filesystem path (`dag/v2/`):** The directory name `dag/v2/` is kept intact on disk because historical `omega_codex.gated_execution_receipt/2` files cryptographically bind `dag/v2/receipts/f2_replay_sources/v{edition}/{family}.json` paths inside `bound_sha256` (checked by [`gated_execution.rs`](../../code/rust/checks/checks_g07/gated_execution.rs), [`git_dag_projection.py`](../../apps/codex_search/atlas/infrastructure/git_dag_projection.py), and [`test_f2_fundamental_calculus.rs`](../../code/rust/checks/checks_g09/tests/test_f2_fundamental_calculus.rs)), alongside 168 repository references.
 
 ## Layout
 

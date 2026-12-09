@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/RungDemandAndClassCount.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/RungDemandAndClassCount.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.RungDemandAndClassCount",
       "receipt_path": "dag/derivations/witnessed_difference/evidence/wdp_rung_demand_and_class_count_verification.json",
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "bound_sha256": "b3e85ed0b40d1df95e0d6786da6f1f46b8220639ae35e554054fec3c43349c57",
+      "bound_sha256": "8fc56bf720917c3ef1f081a5a8cc2786c992c0682ef9eb94a0b9ef97a3facbc2",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_learning_swarm_stage9.rs",
       "kind": "rust_check",
@@ -58,11 +58,10 @@
       "target": "test:test_learning_swarm_stage9"
     },
     {
-      "bound_sha256": "a77c36b73d561c10958cbc2e284e6217419379557c3ab0183c1078600930add8",
+      "bound_sha256": "b4d0afaf4f5b98b0e0a4c870d1d8c461f1834cc0239d20c2d3d7b2b02cf674eb",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_learning_swarm_stage9_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_learning_swarm_stage9_mutations.json",
       "role": "rust_check",
       "target": "test:test_learning_swarm_stage9_mutations"
     },
@@ -73,7 +72,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "3ecc2066f48f3958b31e4b10c267209f2083ae75b4ce6fb393702f93438c19f2",
+      "content_sha256": "a760ecb1b2c33b525a41d965d2d685289286b3a3c97c33d0ed428c4ecccaa07f",
       "kind": "local_disk",
       "path": "dag/derivations/witnessed_difference/der_14850_learning_swarm_stage9.md",
       "role": "document_reference"
@@ -112,7 +111,7 @@
     "N29",
     "N30"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/RungDemandAndClassCount.lean (formal distinction and operational specification on WdpBatch9.RungRegime and RungIso; imports WitnessedDifference.RungIso, WitnessedDifference.UnaryCheckConverse, and WitnessedDifference.TwoNessFloor; dependencies within propext and Quot.sound): constructs explicit finite context enumeration allWfContexts (mem_allWfContexts_iff) across arbitrary arities and choice-free Boolean deciders separableGeneralBool_iff_separable, collapsedGeneralBool_iff_collapsed, honourGeneralBool_iff_honour, demandAtPairGeneralBool_iff_demand, hasDemandGeneralBool_iff_hasDemand, and firstDemandIndexGeneralOpt_eq_some_iff_isFirstDemandIndex (discharging OWE-21 demand_decidability_terms on R7 as DISCHARGED_BY DER-14851), plus constructive representative projection mapToRep and mutual injections reps_length_le establishing class_rep_list_length_eq, nodup_complete_reps_length_eq, reps_length_eq_classCount, classCount_iso, and holdsTwo_iff_two_le_classCount (discharging OWE-27 class_count_representative_length_terms on R7 as DISCHARGED_BY DER-14851), alongside binaryForm separation controls, repPairRegime ([0, 1] vs [0, 2]), 512 data = 3 binary regimes, and 256 data = 2 mixed-arity [1, 2] regimes replayed in code/rust/src/spine/information/learning_swarm_stage9.rs.",
   "statement_sha256": "3fb2b8b5a2bf70fc750a971d909859b092a5fba007b7befdaed425203305a30e",
@@ -124,7 +123,7 @@
       "label": "Grammars and rewriting systems",
       "review_slug": "general-arity-rung-demand-deciders-and-invariant-class-counts",
       "role": "primary",
-      "statement_sha256": "5ad422aafd08d8b5ecdaa683036b44d462d624c73504abcb8c205dee9a0dc171",
+      "statement_sha256": "3fb2b8b5a2bf70fc750a971d909859b092a5fba007b7befdaed425203305a30e",
       "system": "MSC2020"
     },
     {
@@ -133,7 +132,7 @@
       "label": "Enumerative combinatorics",
       "review_slug": "general-arity-rung-demand-deciders-and-invariant-class-counts",
       "role": "secondary",
-      "statement_sha256": "5ad422aafd08d8b5ecdaa683036b44d462d624c73504abcb8c205dee9a0dc171",
+      "statement_sha256": "3fb2b8b5a2bf70fc750a971d909859b092a5fba007b7befdaed425203305a30e",
       "system": "MSC2020"
     },
     {
@@ -142,13 +141,13 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "general-arity-rung-demand-deciders-and-invariant-class-counts",
       "role": "secondary",
-      "statement_sha256": "5ad422aafd08d8b5ecdaa683036b44d462d624c73504abcb8c205dee9a0dc171",
+      "statement_sha256": "3fb2b8b5a2bf70fc750a971d909859b092a5fba007b7befdaed425203305a30e",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Enumerating well-formed contexts gives the Boolean demand decisions. Mutual representative embeddings yield equal class counts.",
-    "reviewed_statement_sha256": "5ad422aafd08d8b5ecdaa683036b44d462d624c73504abcb8c205dee9a0dc171",
+    "reviewed_statement_sha256": "3fb2b8b5a2bf70fc750a971d909859b092a5fba007b7befdaed425203305a30e",
     "slug": "general-arity-rung-demand-deciders-and-invariant-class-counts",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

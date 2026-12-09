@@ -30,7 +30,7 @@
       "target": "test:test_shared_carrier_gluing"
     },
     {
-      "content_sha256": "e20269b84b606b76970dfc7647c1fd39c48b7b63fed2da26bedc382b00447e61",
+      "content_sha256": "c2880e062b85ff61e40cbb48f3bc2daf7f5bd267b68aba857e752115b3ed120b",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/shared_carrier_gluing/README.md",
       "role": "document_reference"
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For a supplied finite family of split cycles whose carrier identifies only the common root and common overlap and keeps all strict interiors private to each arc, pairwise joint attainment is equivalent to one rooted carrier potential attaining every independent chart minimum. Lean constructs the potential and checks the original costs. Identifying a third vertex can raise the joint minimum from zero to two in the two unit-price triangle example. OWE-05 and IMG-03 remain open.",
   "statement_sha256": "d497790ce0b13bcd9a20f26b46f383cf348cdd83a36c238a93455073ea492c14",

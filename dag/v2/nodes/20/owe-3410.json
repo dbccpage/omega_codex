@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Trees",
       "review_slug": "planar-context-skeleton-and-slot",
       "role": "primary",
-      "statement_sha256": "e57b21f1ba0373037e8387f90a59d9320a919b5f6fa6304be28c51d2a0db6b6c",
+      "statement_sha256": "8a7fd286af6d93e384af0b73e4340ba7577dd7b1ba7f7626ce29fe160342fa46",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Operads (general)",
       "review_slug": "planar-context-skeleton-and-slot",
       "role": "secondary",
-      "statement_sha256": "e57b21f1ba0373037e8387f90a59d9320a919b5f6fa6304be28c51d2a0db6b6c",
+      "statement_sha256": "8a7fd286af6d93e384af0b73e4340ba7577dd7b1ba7f7626ce29fe160342fa46",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "f444bc452121d79e4d86e1f5140a2f52206619804e9bc48914d8eab4f3263e4d"
     },
     "rationale": "The original obligation and its recorded result both concern planar context skeleton and slot.",
-    "reviewed_statement_sha256": "e57b21f1ba0373037e8387f90a59d9320a919b5f6fa6304be28c51d2a0db6b6c",
+    "reviewed_statement_sha256": "8a7fd286af6d93e384af0b73e4340ba7577dd7b1ba7f7626ce29fe160342fa46",
     "slug": "planar-context-skeleton-and-slot",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

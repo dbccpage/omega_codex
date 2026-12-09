@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3DischargeTwentysecond.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3DischargeTwentysecond.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3DischargeTwentysecond",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_twentysecond.json",
@@ -31,7 +31,7 @@
       "target": "test:h3_discharge_twentysecond"
     },
     {
-      "content_sha256": "dffcd0c03e78abf4f7ab444a34718ee44075661e2e9d00c2fa0b491eb97db982",
+      "content_sha256": "cc2a21731cda13ba1863fe2932d6be9df9f5d24cb67d0963078fe76babbaef95",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9323_twentysecond.md",
       "role": "document_reference"
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On a finite excess list chosen for the twenty-second gap, not the pin's merge, undo, or record, the cost is the term count plus the sum of absolute excesses. On the example slots (2, 0) and (0, 1) at n = 2 the cost is 5, and the seventh count of positive slots is 4. Task: compute that cost on a finite excess list. Comparison class: the example and the merge of two parts that returns under undo. Cost: n plus the sum of absolute excesses.",
   "statement_sha256": "535beae2061d906b5acd6320dc922f0d9631b08db86adb570877d137f7de5edd",

@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "3c4000f393255337cb4680b700daa9f369c13204d4b44f50b79f67bbf6f4a5ab",
+      "content_sha256": "9f356999638e2729962f515034f5ba1205ac538ae82bda90cabe9ba789239cb6",
       "kind": "local_disk",
       "path": "dag/derivations/integration/source_reviews/tfqm-proof-review-fibers-l1.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "1cc89cf857b77710925e30e1707c5d46b1e098a7cf49efe1d58dc79f16fe7c00",
+      "content_sha256": "69d080be6534a006d7498dcd58e6ed3eeda779432ac1595f6ff08e865951a9a6",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent4_source_readouts/results.tsv",
       "role": "document_reference"

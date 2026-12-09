@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Sequential Bayes: each posterior = weight x likelihood / evidence, recomputed exactly; zero evidence (likelihood 0 on all live alternatives) is refused. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/weighted_update/lean/WeightedUpdate.lean. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/weighted-update-bayes; not found on main. Also stated in: pfp/infrastructure/tower_research/level_engine/payload/weighted_update/spec.py; pfp/infrastructure/tower_research/level_engine/payload/weighted_update/RESTATEMENT.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "b664bfffaa0a4965c4a3e2919de160ee3f29c4acb75230c01d0eba9bcae93e68",

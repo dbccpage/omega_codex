@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6465b62af80e56f23a60b98c4b37574aa5e71024d9d55e5966374379e6df7667",
+      "content_sha256": "5eb9301c9b772fbf98a93a7907a1cf09b13e59506105a675b0e0292ecb41ea87",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_thousand/results.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16612. Recovered claim (medium value): Any deterministic machine on Fin k (init, step, emit) repeats a state, hence an observation, at some i<j<=k; constructive pigeonhole fin_pigeonhole for Nat->Fin k. Legacy source: research/self_interpreter/SelfInterpreterObstruction.lean:fin_pigeonhole,capacity_repetition,capacity_obs_repetition. Listed in the legacy claim map legacy_2026-11-09/L57-research-21.map.json as L57-research-21/si-capacity-repetition; main carries only a special case or weaker form (fm/lean/WitnessedDifference/BridgeObligationReductions.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "70f9d801e040fe4bb8ab9b7bea26c1942340741b2c5277955118232b7af24391",
@@ -44,7 +44,7 @@
       "label": "Formal languages and automata",
       "review_slug": "state-and-observation-repeat-by-state-capacity",
       "role": "primary",
-      "statement_sha256": "a72479f939657051e79020e46ebe03c71d0244e3af905adafd15753c3c62d608",
+      "statement_sha256": "70f9d801e040fe4bb8ab9b7bea26c1942340741b2c5277955118232b7af24391",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Enumerative combinatorics",
       "review_slug": "state-and-observation-repeat-by-state-capacity",
       "role": "secondary",
-      "statement_sha256": "a72479f939657051e79020e46ebe03c71d0244e3af905adafd15753c3c62d608",
+      "statement_sha256": "70f9d801e040fe4bb8ab9b7bea26c1942340741b2c5277955118232b7af24391",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "83b40bd357388172e3cae5b1b114e5837a7adc9e3af24e76b84608b745510f88"
     },
     "rationale": "A deterministic run with k states has a repeated state and observation among the first k plus one times.",
-    "reviewed_statement_sha256": "a72479f939657051e79020e46ebe03c71d0244e3af905adafd15753c3c62d608",
+    "reviewed_statement_sha256": "70f9d801e040fe4bb8ab9b7bea26c1942340741b2c5277955118232b7af24391",
     "slug": "state-and-observation-repeat-by-state-capacity",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

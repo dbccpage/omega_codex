@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "file": "fm/lean/WitnessedDifference/WolandSuccessorRecheck.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/WolandSuccessorRecheck.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WolandSuccessorRecheck",
       "receipt_path": "dag/derivations/06_wdp/woland_successor_recheck/evidence/lean_receipts/woland_successor_recheck_verification.json",
@@ -39,7 +39,7 @@
       "role": "rust_verification_receipt"
     },
     {
-      "content_sha256": "c27b02f1ee63c27f558cb9b8d188d716d99b29d34081024f1bfd28793c18067f",
+      "content_sha256": "3fe41fa300ad3a94d7b2bf35826a4df8651b522cca093dbaaff6def83e530148",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/woland_successor_recheck/README.md",
       "role": "document_reference"
@@ -72,7 +72,7 @@
   "research_map_refs": [
     "N14"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Fix an admitted, current Woland acceptance successor and an original replayed recheck. Before the successor has a replayed recheck, the verdict stays OPEN_RESIDUAL with CURRENT_ACCEPTANCE_UNCHECKED. The latest successor recheck controls the verdict regardless of the original exit: blocked gives LAST_RECHECK_BLOCKED, a binding mismatch gives CHECK_BINDING_MISMATCH, and a differing final manifest gives CHECK_NOT_ON_FINAL_CANDIDATE. A completed, correctly bound successor recheck on the final manifest gives CHECK_PASSED at exit zero and CHECK_FAILED otherwise. Six Lean theorems have no axiom dependencies. Seven Rust tests cover both original exits in each case.",
   "statement_sha256": "fb32af82b78cdc084c3bea854ef301b0c910aa190893958fab13ba7d3b79f914",

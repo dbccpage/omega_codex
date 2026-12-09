@@ -56,7 +56,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-709",
       "edge_note_sha256": "1e5fbcacdb530d48d76eb7bbf59372f84855fa1a7a8f24d9118db6eb803d8a89",
-      "statement_sha256": "03b68eda2864f823add6acf9fa2af9c119d4298b4305f90020959dfd3c1c3227"
+      "statement_sha256": "c5a88fdeb927fc48a21276bb4ebbce3097a77d7d2743846fc22f081084c9b51f"
     },
     "rationale": "Each tag has exactly one point with each bit. Sending a source point to the unique target point for its bit gives the required map, though the source and target points differ.",
     "reviewed_statement_sha256": "2cd6ddd4ccc8a12c4fa8be257fb9e0a48b949e81054cca85021670586e7160f6",

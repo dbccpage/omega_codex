@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16465. Recovered claim (medium value): The reduced density matrix of the state with table [[1/2,1/2],[1/2,-1/2]] is I/2: trace 1, nonnegative, exact. Read in fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SideReduction.lean (sha256 75ad6846183c), pos_reduced_exact, pos_trace_one. A check exists (level_engine/SideReduction.lean:pos_reduced_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a7dc484e263463f195a23dccaf60720981ea833d13cf70c953971a53cfe028f1",
@@ -44,7 +44,7 @@
       "label": "Quantum entanglement",
       "review_slug": "maximally-mixed-reduced-table",
       "role": "primary",
-      "statement_sha256": "f60b4843200deaf645b81757e931a572f63c8c03ee8dbee7b826ab8476b52e99",
+      "statement_sha256": "a7dc484e263463f195a23dccaf60720981ea833d13cf70c953971a53cfe028f1",
       "system": "PhySH"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "maximally-mixed-reduced-table",
       "role": "secondary",
-      "statement_sha256": "f60b4843200deaf645b81757e931a572f63c8c03ee8dbee7b826ab8476b52e99",
+      "statement_sha256": "a7dc484e263463f195a23dccaf60720981ea833d13cf70c953971a53cfe028f1",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "31e2cd0eb967a3bfa152fd065b2b1ddd1932c4642929f0829ed4e7a126202f43"
     },
     "rationale": "The original obligation and its recorded result both concern maximally mixed reduced table.",
-    "reviewed_statement_sha256": "f60b4843200deaf645b81757e931a572f63c8c03ee8dbee7b826ab8476b52e99",
+    "reviewed_statement_sha256": "a7dc484e263463f195a23dccaf60720981ea833d13cf70c953971a53cfe028f1",
     "slug": "maximally-mixed-reduced-table",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

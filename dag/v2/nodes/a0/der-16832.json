@@ -26,7 +26,7 @@
       "target": "test:test_grade_one_pairs"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"
@@ -51,7 +51,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The two oriented boundaries on (0,1,2) differ and have zero vertex boundary. The specified tetrahedral shell is present while the supplied list of three-cells is empty.",
   "statement_sha256": "a7089844f0ad215867c4458fdc4c9088a44fc871c640494abcb0b32202f2b4fc",

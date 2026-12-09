@@ -5,7 +5,7 @@
         "propext",
         "Quot.sound"
       ],
-      "file": "fm/lean/WitnessedDifference/LggrILocalQuotient.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/LggrILocalQuotient.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrILocalQuotient",
       "receipt_path": "dag/derivations/09_information/der_9108/evidence/lean.json",
@@ -46,19 +46,18 @@
       ]
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
-      "bound_sha256": "16170245251c89308cffadc354b172fcaa7448282f4c363e50ec485418944657",
+      "bound_sha256": "1e664382da24751081730d713985db8c845372d2d97952bae40e05f01d2e0728",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lggr_local_quotient.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_local_quotient.json",
       "role": "rust_check",
       "target": "test:test_lggr_local_quotient"
     },
@@ -77,13 +76,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "a153f836bc535adfc5202ae8c9ced87ca0a1da5262de8f108c9a3ce1f9f6ffbb",
+      "content_sha256": "84e9c4cb71b6eb661a2c2e2cd002658093d66f8e5664860b48f0bf8cc706777d",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9108_lggr_i_e4_local_quotient.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "0bc7cb4353431573c21d0a478526ca6cb68feeb2afe5cd2ccc7a0b5f4e2ef6c3",
+      "content_sha256": "1c7330bb6ff835bdbaebaa2ddc132264ffae1b5bd26dff330677206222403403",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9108/evidence/source_custody.json",
       "role": "document_reference"
@@ -278,7 +277,7 @@
     "N28",
     "N29"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The exact published Boolean local-dashboard kernel identifies the all-green and local-green/global-red triples. Its global verdict and signed evaluator defect are not invariant on that relation and do not factor through its residual quotient. The complete source leaf, its five proof declarations, the required primitive-kernel definitions and six supporting proof declarations, and the complete E4 root declaration are retained unchanged after LF normalization. An explicit bijective carrier adapter induces maps in both directions between the legacy quotient and the current Omega local-verdict setoid quotient; both round trips, relation correspondence and readout descent correspondence are established. Existing Omega unary_no_factor_of_witness is instantiated for both failed readouts. The local verdict itself descends and the quotient has exactly two classes, with explicit inverse class/readout maps. Thirty-one Lean declarations are checked: fifteen axiom-free, the rest within propext and Quot.sound. Rust reuses the existing finite-kernel and unary-factor implementations, keeps source and target enumeration distinct, and checks all eight carriers, 64 relation pairs, 256 Boolean readouts and 6561 ternary readouts against actual Lean quotient maps and readouts. Four Boolean and nine ternary readouts descend; global verdict and signed defect do not. Nine corrupted comparison tables and nine false Lean variants are rejected. This concerns supplied Boolean verdicts and this specified quotient; richer observations, empirical evaluator adequacy and complete publication migration remain separate.",
   "statement_sha256": "65c412ef8167f17380fdb15170ec0433787f6db9a1e821066399cf423984c46b",

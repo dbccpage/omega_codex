@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "efa440ccd2520eef33d41fd0d19e7ab04c9ed7a9d2d221c7ccc4f4d4c5cde9cf",
+      "bound_sha256": "6999917f97a25c4994acfa6c7b6b917060e22745ab1f0bd3b22adfe1d8fa94e3",
       "crate": "checks_g08",
       "file": "code/rust/checks/checks_g08/tests/test_ready_followup_evidence.rs",
       "kind": "rust_check",
@@ -9,13 +9,13 @@
       "target": "test:test_ready_followup_evidence"
     },
     {
-      "content_sha256": "ec9ea609ea94a97ea2d1316b6418cd189f74e95dfe10d0c0e110e51f613a4861",
+      "content_sha256": "8eb1f1d913edfd31c4e1ea9ac2539d679584fc04900e50ebab9682ef60887d00",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "263ca9ce17591219bfc385b6c365bd0387cc8b51fc631e4cbe1915757d37aa7e",
+      "content_sha256": "2a6e2d1a1b21541c16236cddd396ea0e63997dedf4cce89f0f6261721bc02a81",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
       "role": "document_reference"
@@ -23,7 +23,7 @@
     {
       "content_sha256": "3d5bac06bc4dd31c87c9080b558da5e6b12a3d50da04e2e99751b3f8bdfb15af",
       "kind": "local_disk",
-      "path": "atlas/papers/004_cognitive_warfare_and_limits_of_knowing/040_bell_positive_extensions_and_projection_residuals/axiom_census.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/axiom_census.json",
       "role": "document_reference"
     }
   ],
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The original-host proof receipt records the following result. For k ≥ 2 the smoothed Gram family gives a complete finite-dimensional quantum table with k² settings per party. Its signed extension minimizes negative mass and has strictly positive minimum. Dividing the comparison bound by that minimum gives CF/N_min ≥ 3k − 4 + 3/(k+1). Choosing k > max(C,0) + 4 gives CF/N_min > C. The archived build records both the bound and the existential theorem with their original dependencies.",
   "statement_sha256": "a452d8f468da20cc5a7fd54f47ffe3be0b46c6a3e3a971927631233f6c7dcb2c",

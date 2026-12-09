@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16463. Recovered claim (medium value): The normalized table [[1/2,1/2],[1/2,-1/2]] has Schmidt rank 2 (entangled); the product state [[3/5,0],[4/5,0]] has rank 1. Read in fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/JointRank.lean (sha256 dd6ad3515976), pos_rank_exact, own_neg_rank_exact. A check exists (level_engine/JointRank.lean:pos_rank_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "9223669b7e410c954928cc579f360dc00f9af38b391717cc54b679278f8d0b15",
@@ -44,7 +44,7 @@
       "label": "Quantum entanglement",
       "review_slug": "entangled-and-product-ranks",
       "role": "primary",
-      "statement_sha256": "09514301a14c48d880a38dd8f96f7365197e620f85a76dbc1ec761f63f9839e3",
+      "statement_sha256": "9223669b7e410c954928cc579f360dc00f9af38b391717cc54b679278f8d0b15",
       "system": "PhySH"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "entangled-and-product-ranks",
       "role": "secondary",
-      "statement_sha256": "09514301a14c48d880a38dd8f96f7365197e620f85a76dbc1ec761f63f9839e3",
+      "statement_sha256": "9223669b7e410c954928cc579f360dc00f9af38b391717cc54b679278f8d0b15",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "f342536981b059104eb593950f30592f51c9418f3ca3e1138d22ee7d1ae56160"
     },
     "rationale": "The original obligation and its recorded result both concern entangled and product ranks.",
-    "reviewed_statement_sha256": "09514301a14c48d880a38dd8f96f7365197e620f85a76dbc1ec761f63f9839e3",
+    "reviewed_statement_sha256": "9223669b7e410c954928cc579f360dc00f9af38b391717cc54b679278f8d0b15",
     "slug": "entangled-and-product-ranks",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -1,19 +1,19 @@
 {
   "artifacts": [
     {
-      "content_sha256": "f5d324ffbd44db599de5a7da67fb9e9182bf1d107e94b80e9129df9d2efdb5a7",
+      "content_sha256": "7c0eebe93ad4a99efa26c0edffd29a403bd50f172a8add2ba1a9437135f48bd2",
       "kind": "local_disk",
       "path": "dag/derivations/08_finite_to_continuum/integration_2026-11-11/FTC_OWED.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "58774539fa7ee29c9e0806b86f56deb2f163bc9db6e1d4b0d9653913303cff15",
+      "content_sha256": "c16084cf736f3b164022adafbcd8db0edbdf0906fc3a6b147b4fc975934587d4",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14700_relativity_stage7.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "content_sha256": "ce9a5f11c064e380bac0a4904a80f80025ccd21904acd7ccda2d3a520e802028",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
       "role": "document_reference"

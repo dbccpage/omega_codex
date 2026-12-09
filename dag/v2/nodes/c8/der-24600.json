@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/GradeOne/ConstructiveTopology.lean",
+      "file": "fm/lean/Derivations/Reasoning/GradeOne/ConstructiveTopology.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.ConstructiveTopology",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/ConstructiveTopology.replay-2026-11-24.json",
@@ -18,7 +18,7 @@
       ]
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
@@ -26,7 +26,7 @@
     {
       "content_sha256": "1075f465d704a209fbf04916feee6370bd4b65fa0b4ae0698a097bf59a83c6a6",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/Publication/AuthorReview20261023/N004/Lean4/Topology50.lean",
+      "path": "fm/lean/Archive/Topology50.lean",
       "role": "document_reference"
     }
   ],

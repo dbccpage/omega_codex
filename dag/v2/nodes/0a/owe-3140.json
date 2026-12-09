@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): For an exact qubit channel over Q(i), the affine Bloch map r -> T r + t has T_ij = Tr(sigma_i Phi(sigma_j))/2. Complete positivity is decided by the realified 8x8 Choi matrix with rational LDL; for unital diagonal T = diag(l1,l2,l3) it is the Fujiwara-Algoet condition |l1 + l2| <= 1 + l3 and |l1 - l2| <= 1 - l3; contraction is decided by I - T^T T PSD. Listed in the legacy claim map tfqm_pfprust_2026-11-11/pfp_quantum-1.map.json as pfp_quantum-1/bloch-map-fujiwara-algoet; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "6613f530b6fe401b85dd5ff938cdcb763e837658eeab1db2b8d9a56356e499d5",

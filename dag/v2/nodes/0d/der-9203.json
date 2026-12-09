@@ -28,7 +28,7 @@
       "target": "test:test_resolved_repair_capacity"
     },
     {
-      "content_sha256": "daa3488adea8dc2bc07ba7a0a834032ed02a09a06c2df152c342c22e3ec39537",
+      "content_sha256": "77b2fc4d8d63bfae4502955bed54f6bcea41dda12833a54bc855d6c99013ad2d",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/resolved_repair_capacity/README.md",
       "role": "document_reference"
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For a supplied weighted shared-root cycle family, multiply the claims of each sector by its integer staging coordinate. Squaring each separately attained minimum before summing gives the diagonal capacity with weights equal to the squares of the base weighted signed circulations. This capacity satisfies the parallelogram law and independent sign invariance. Polarization is four times the real dot product of the signed charge vectors. In the unit-price two-cycle model, every integer parallelogram capacity factoring through the scalar total minimum vanishes. The stages (2,0) and (1,1) share that minimum and their separate minima produce squared sums 4 and 2. The readout rule, fixed cycles and prices are supplied; complex phase and selection remain open.",
   "statement_sha256": "2bf60bc53cc4bd04fc3cedf55370a0674b84a4fc22008c7cf54eb8a397af9842",

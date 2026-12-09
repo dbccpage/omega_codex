@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): A self-mirrored 2x2 Gaussian-rational table squaring to 1 has real spectrum and a complete orthogonal idempotent split A = sum lambda P; the quarter turn (discriminant -4) is refused. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/square_one/lean/SquareOne.lean:pos_spectral,own_neg_real_split. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/square-one-spectral; main carries only a special case or weaker form (DER-62). Also stated in: pfp/infrastructure/tower_research/level_engine/payload/square_one/spec.py; pfp/infrastructure/tower_research/level_engine/payload/square_one/RESTATEMENT.md. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c674f647ea1d4aed876a6772e84120752aff82ee54299baa0a265965834b3994",

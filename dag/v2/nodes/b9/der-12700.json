@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/BoxReggeAction.lean",
+      "file": "fm/lean/Sciences/Physics/Relativity/BoxReggeAction.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.BoxReggeAction",
       "receipt_path": "dag/derivations/03_finite_obstruction/gravity/evidence/box_regge_action_lean.json",
@@ -54,11 +54,10 @@
       "target": "test:test_box_regge_action"
     },
     {
-      "bound_sha256": "1a4c44a530e33f2b6dffa7a788783a31dfd494afa6fbd854385b66dad050bda8",
+      "bound_sha256": "d72002a529f0f2f41008a818408df969e669829423bc42fa1a97afc93309adc5",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_box_regge_action_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_box_regge_action_mutations.json",
       "role": "rust_check",
       "target": "test:test_box_regge_action_mutations"
     },
@@ -71,13 +70,13 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "99d4209a745f8de68981f606d8f318199d95904b6ba67b6b8588ea2f3dad2fa2",
+      "content_sha256": "3fd90424179d9131f4cbf3f9d9cef829b43a7dbf236511a3be82d51d847f2bc2",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/gravity/der_12700_box_regge_action.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5ec37fd0204774e7fd13368717f819ff915aa10550c709e20c6e35e9f5498126",
+      "content_sha256": "50f4726fcbee7cea94cc8f2616199d636e8f290d9c53ddf3030e51c404661f7b",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/milestones/top_ten_milestones.md",
       "role": "document_reference"
@@ -111,7 +110,7 @@
     "N28",
     "N30"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/BoxReggeAction.lean (new core-only derivation; no imports; axioms within propext and Quot.sound; integers only; a structural statement on a declared finite variational problem, no physical reading). Terms declared before anything is varied: the complex is a finite list of hinges (edges of a three-dimensional complex of box cells), each with the number of cells around it and the zone whose length it carries; every cell is a rectangular box, so the four parallel edges of a cell carry one length and lengths live on zones; a geometry is a map from zones to integer lengths, nondegenerate when every length is positive; the hinge deficit in quarter turns is 4 minus the number of cells (that each box contributes one quarter turn at each edge whatever its sides is the box-angle term, OWE-10700; the integer part is checked: the two face normals at each edge direction of a box are coordinate axes independent of the sides with dot product zero, box_normals_orthogonal); the hinge measure is the edge length; the action is the sum over hinges of deficit times length; a variation adds integers to the lengths and zones marked fixed are boundary data. (1) The step is exact: action(L + delta) = action(L) + action(delta), with no second-order remainder and no Schlafli term, because no deficit reads a length (action_add). Moving one zone by e changes the action by exactly e times the zone total, the sum of the deficits in that zone (first_variation), and the action regroups by zone (action_regroup). (2) The finite Euler-Lagrange equation: the action is stationary under every variation that keeps the boundary zones fixed exactly when every free zone has zone total zero (stationary_iff); one equation per free zone, not one per hinge. (3) When every hinge has four cells the action is zero for every geometry and stationary for every boundary choice: the equation fixes no length (flat_action_zero, flat_stationary). (4) On a declared hinge table with deficits +1 and -1 in one zone (a table only; realisation by a closed box complex is not claimed) the action is stationary while no hinge is flat (per_zone_weaker): under box variations stationarity is weaker than flatness at every hinge. (5) Fixture, the boundary of the four-cube, generated from its 8 cubical facets: 32 hinges, each in 3 facets, zones taken by axis (the box condition holds by construction; Rust computes the zones from the cells and finds the same four), zone totals 8 each; the action is 8 (L0 + L1 + L2 + L3), positive on every nondegenerate geometry; shrinking a zone by 1 lowers it by 8; no geometry is stationary while any zone is free (tess_cells, tess_zone_totals, tess_action, tess_action_positive, tess_shrinks, tess_no_stationary_geometry). Rust builds complexes from their cells and computes the zones by union of parallel edges in each cell: on the four-cube boundary it reproduces 32 hinges, 4 zones, totals 8; on the cubical three-torus of n^3 cubes (n = 3, 4, 5) every hinge has 4 cells, there are 3n slab zones, the action is 0 and every geometry is stationary; on an open n x n x n block (n = 1..5) every slab zone meets the surface with total 8n + 4, so without a boundary term the equation is not met; the exact step and the first variation hold on 200 sampled integer geometries and moves. Eleven statement mutations fail to compile. Not claimed: the Einstein equations; a simplicial Regge step with angles that depend on lengths, which needs the Schlafli identity and a host for angles (OWE-10701); a boundary term (OWE-10701); a continuum limit, units, coupling to matter, or dynamical lengths in any physical sense (IMG-08, OWE-46).",
   "statement_sha256": "c2c557e3e0acb153612a0ed0c4e2f7cd44e47bea83f3257a4174bf9ce2aef530",
@@ -123,7 +122,7 @@
       "label": "General relativity",
       "review_slug": "box-regge-action",
       "role": "primary",
-      "statement_sha256": "a65c75ccb4ea5dd37604cc3964409b4075f4713f265044c5c006c00e3df623ad",
+      "statement_sha256": "c2c557e3e0acb153612a0ed0c4e2f7cd44e47bea83f3257a4174bf9ce2aef530",
       "system": "PhySH"
     },
     {
@@ -132,13 +131,13 @@
       "label": "Convex and discrete geometry",
       "review_slug": "box-regge-action",
       "role": "secondary",
-      "statement_sha256": "a65c75ccb4ea5dd37604cc3964409b4075f4713f265044c5c006c00e3df623ad",
+      "statement_sha256": "c2c557e3e0acb153612a0ed0c4e2f7cd44e47bea83f3257a4174bf9ce2aef530",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "An exact finite stationarity result for box cells uses supplied quarter-turn terms. The simplicial and continuum variational claims have separate obligations.",
-    "reviewed_statement_sha256": "a65c75ccb4ea5dd37604cc3964409b4075f4713f265044c5c006c00e3df623ad",
+    "reviewed_statement_sha256": "c2c557e3e0acb153612a0ed0c4e2f7cd44e47bea83f3257a4174bf9ce2aef530",
     "slug": "box-regge-action",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

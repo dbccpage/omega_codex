@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Operads (general)",
       "review_slug": "tree-reindexing-action",
       "role": "primary",
-      "statement_sha256": "e23919c00a70dba972727f6f5c4cec89fa1b4d76bb431111c1914bcbb3b234a5",
+      "statement_sha256": "964c40a7e83dae6b899fde04c2c5c37e2b8d7d21f5f545fd3622202a1011694c",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Group theory and generalizations",
       "review_slug": "tree-reindexing-action",
       "role": "secondary",
-      "statement_sha256": "e23919c00a70dba972727f6f5c4cec89fa1b4d76bb431111c1914bcbb3b234a5",
+      "statement_sha256": "964c40a7e83dae6b899fde04c2c5c37e2b8d7d21f5f545fd3622202a1011694c",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "37686e5834d4b0c9d14b8159f03058b11a551591f9ff45670d5c80bb22c1078d"
     },
     "rationale": "The original obligation and its recorded result both concern tree reindexing action.",
-    "reviewed_statement_sha256": "e23919c00a70dba972727f6f5c4cec89fa1b4d76bb431111c1914bcbb3b234a5",
+    "reviewed_statement_sha256": "964c40a7e83dae6b899fde04c2c5c37e2b8d7d21f5f545fd3622202a1011694c",
     "slug": "tree-reindexing-action",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

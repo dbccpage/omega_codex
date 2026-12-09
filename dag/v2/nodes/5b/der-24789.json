@@ -24,21 +24,21 @@
       "target": "bin:check_grade_one_finite_fixtures"
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "242d17bc043b9e09ebd30aa01eb0d87d7b1625dcc62b842dbd2a4fdd7400e5dd",
+      "content_sha256": "c161043d4015b53ba6c52c92f7c482296e0e8664c82b05e777d4948699b5416d",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b96461459df654d291a831df70c96d7f5f9cf0ee9c6d7343b17883bf62b15a2b",
+      "content_sha256": "40608466bbbce1ef317c8b7f40595dd991567a02737b6c84de325f68dfdbdd2c",
       "kind": "local_disk",
-      "path": "code/rust/wdp_engine/tests/derivation_controls/wdp_o12_real_time.rs",
+      "path": "code/rust/wdp/tests/derivation_controls/wdp_o12_real_time.rs",
       "role": "document_reference"
     }
   ],
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Fermion signs (+,-,-,+); CAR ring traces 1/4, 0, 1/2.",
   "statement_sha256": "6aadc0aa10e9fdf9f257ba4f9f69f466b403b7b9367816264329dee493221ff4",

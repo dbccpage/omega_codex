@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Stake apart only on {0,2}: from base L, [admitForm 1, admitInst [0], admitDatum] and [.., admitInst [1], ..] under pi=[1,0,2] get first counts absent and 3; transported stake gives absent/absent. Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/history_recovery/g04/universal_poison_v1/receipt.json; g04/scope.md:78. Listed in the legacy claim map legacy_2026-11-10/PFP-20.map.json as PFP-20/g04-nonuniform-stake-poison; main carries only a special case or weaker form (W/RungIso.lean,WdpBatch10.lean). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "b191dfe07bef48bd7fb121a96f882bda4373125765e887a2751443ff2ea4e9f4",

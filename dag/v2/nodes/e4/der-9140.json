@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/IncidenceIdentity.lean",
+      "file": "fm/lean/AnomalonCosmos/loose_files/IncidenceIdentity.lean",
       "kind": "lean_decl",
       "module": "IncidenceIdentity",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/incidence_identity_verification.json",
@@ -32,15 +32,15 @@
       ]
     },
     {
-      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a125cf2d79262ac7218d4b0ea7d0a16dbf55cbd51b2aca6df4bc3360903b58d7",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/distinction.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_distinction"
+      "target": "file:distinction"
     },
     {
-      "content_sha256": "cf4885f0ac0631c57e93cbc8b4ac86d7ebe08de7e36b7f5338b035edea4ccc01",
+      "content_sha256": "7c8f29a31cf85c3cc3aaba37fb397b7e5cbe0689df036811c7efe4e4f5eaefd7",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9140_incidence_identity.md",
       "role": "document_reference"

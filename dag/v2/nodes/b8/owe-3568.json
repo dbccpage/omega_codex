@@ -9,17 +9,17 @@
     {
       "content_sha256": "e167a51b17001eae86683e9bdb042a41feaa613919199fb9bf3d1b72e20c681d",
       "kind": "local_disk",
-      "path": "fm/lean/OmegaCodexEschaton/RelativeCompressionCompat.lean",
+      "path": "fm/lean/AnomalonCosmos/U0/RelativeCompressionCompat.lean",
       "role": "secondary_lean_source"
     },
     {
-      "content_sha256": "b4b3f8b1a586ccde5d114c45a52055763a25987e5b243e2ab17c88d8da06e49d",
+      "content_sha256": "1ef94f1ce28b8eaec41cc41fbfe463e3be0a8d4da3b59e2651cefcc2b196f2c3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7f837d62fba7bcad137830560bb34fd05bb285ab9542be4b079dcddccb05252d",
+      "content_sha256": "03ec10c332ce461fcfc9eb395d754ab84426aa7db2319a4f750eaaa480f3adfe",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/owe_3568_relative_compression.md",
       "role": "document_reference"
@@ -27,19 +27,19 @@
     {
       "content_sha256": "918d76c5b191b9a19923e6986de6cf5067c315cc014fd1235e4cae790e78265d",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Relative_Compression.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Relative_Compression.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ba257993b4c4458c1638b827e09485637c019055a341fabf908888173a0b1a39",
+      "content_sha256": "3c9f927914584ed0bd70af707a1a7966be3683f53fa15ba826112be772a6a562",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/relative_compression.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/relative_compression.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "9700b90e834035e73853f412f3581488320cd2df97f43e61fb84bb42b555cf88",
+      "content_sha256": "55431ac11b1694ef66f17ef29dcb85f8a1b79db52a2547ca93b9bb4689764154",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/relative_compression_compat.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/relative_compression_compat.json",
       "role": "document_reference"
     }
   ],
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): Compression: absolute adequacy iff injective on D; signature quotient pQ is exact, adequate and coarsest; chain class-count bound (chain_bounded). Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), Compression row. A check exists (lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Compression.lean:absolute_adequacy_iff_injective, pQ_coarsest) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ab874d1cb073d225b17e326ee4b9ffa096e2749e7f4b8ca842c314fb70dc7ff9",

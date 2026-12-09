@@ -20,7 +20,7 @@
       ]
     },
     {
-      "content_sha256": "7cca26ebc212af1a5952a35bf038467e9698293b4b7cbd1145163b22285a4b28",
+      "content_sha256": "fa975d5f44a1c32ea7894bad3852003696636b08f6092b4acf0c554c4d29ae28",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
       "role": "document_reference"
@@ -38,7 +38,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "85eab87f19b3efd65bde96c87b1b07ec18f95da05a2fba9fa9d09ca6fc4c71fb",
+      "content_sha256": "fd507177f1c87bede67d43be6c92d54a9aa051744486e41c98a84d19ab774293",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/units/PFP-47.map.json",
       "role": "document_reference"
@@ -63,7 +63,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The verifier enforces nonzero bounded entries, primitive gcd, both zero sums and chirality. The lexicographic minimum of the sorted multiset and its sorted negation is invariant under every permutation and global sign.",
   "statement_sha256": "6689ae0bde71932f4b90b6b6a5df5ca838a7cf8272e9ce4714409dbec7d7f877",

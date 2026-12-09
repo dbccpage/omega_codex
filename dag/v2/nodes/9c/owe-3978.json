@@ -56,7 +56,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-707",
       "edge_note_sha256": "fb2d4f08628c99a3640f6a3be7be676086d458c8248f9d69018853d50e42987c",
-      "statement_sha256": "23a6aff8d89594e13961f4b63aa215adfe7cadb688674ca808aadd166b634119"
+      "statement_sha256": "f839fc7a610ab0221144887531143563fb76df86b4276ed6c16e5db104d7f1b4"
     },
     "rationale": "Relabeling the poles transports both the non-collapse test and existence of a completion.",
     "reviewed_statement_sha256": "b22e31ed135649998903c7e607a5fddc90e35869194d9abb808c6e6046cfba29",

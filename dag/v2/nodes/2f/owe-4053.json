@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "2119734d4778438744ffe2709c9ba29a79eb7f06043f211a440b011ddcf8402e",
+      "content_sha256": "1a9248aceaf6c06816da2462c6a1d877e56f8aee4b8bc0d88ad6f18a31cd7531",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_relative_phase_witness.md",
       "role": "document_reference"

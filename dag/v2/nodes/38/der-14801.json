@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/TranscriptEvaluatorConverse.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/TranscriptEvaluatorConverse.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.TranscriptEvaluatorConverse",
       "receipt_path": "dag/derivations/witnessed_difference/evidence/wdp_transcript_evaluator_converse_verification.json",
@@ -37,7 +37,7 @@
       ]
     },
     {
-      "bound_sha256": "da0158ef5775a15bf350aa8b4983a4a728a5a8be79b7e76ae940154c8fddad59",
+      "bound_sha256": "85fdaad11a706d894cde5a86663c29c9f23193754522381ae87d3a7c91b9d9ef",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_reasoning_gates_stage8.rs",
       "kind": "rust_check",
@@ -45,11 +45,10 @@
       "target": "test:test_reasoning_gates_stage8"
     },
     {
-      "bound_sha256": "b043f46a008079ea69b95f24b626868c382a51f517f590cfdfcfcd903bcf5228",
+      "bound_sha256": "66791bac181d3d34114c1ec2650cd6f8c7f4eeb0778d133b5aaf0115584319dd",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_reasoning_gates_stage8_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_reasoning_gates_stage8_mutations.json",
       "role": "rust_check",
       "target": "test:test_reasoning_gates_stage8_mutations"
     },
@@ -60,7 +59,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "b4a5c0a58536ce968dd880ded340adbca75a0fb4e2d67e54b6eff61788cc3633",
+      "content_sha256": "68f2bc3b7510f3859afe2bb20763b38899088665467d6cf5896811db802db5ac",
       "kind": "local_disk",
       "path": "dag/derivations/witnessed_difference/der_14800_reasoning_gates_stage8.md",
       "role": "document_reference"
@@ -91,7 +90,7 @@
     "N15",
     "N16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/TranscriptEvaluatorConverse.lean (formal distinction and operational specification on the ProbeAcquisition carrier; imports WitnessedDifference.ProbeAcquisition; dependencies within propext and Quot.sound): defines the component-merging representative cls : Tr -> Nat -> Nat by structural recursion on the probe transcript T without choosing a consistent actor and sets closureEval T x y := decide (cls T x = cls T y); characterizes closureEval_eq_true_iff_eqvSame against inductive equivalence closure EqvSame T; establishes consistent_factors_cls and consistent_cls_of_consistent so instantiating Fixes n T at p and cls T yields fixes_implies_closureEval_acquires, closureEval_acquires_iff_fixes, and fixes_iff_exists_sharp_eval for all n : Nat and T : Tr (discharging OWE-18 transcript_evaluator_converse_terms on R4 as DISCHARGED_BY DER-14801), together with executable Bool decision equivalences transcriptConsistentBool_iff_exists_consistent, fixesBool_iff_fixes, and sharpBool_iff_sharp; and records negative controls chain_transcript_separates_sameT, out_of_range_bridge_breaks_restricted_closure, and two_false_probes_do_not_fix plus exhaustive partial-transcript censuses at n = 3 (27 transcripts: 24 consistent, 3 inconsistent, 17 fixing = 14 consistent + 3 vacuous, 14/14 closureEval sharp vs 11/14 sameT sharp, 6 raw sameT nontransitive) and n = 4 (729 transcripts: 470 consistent, 259 inconsistent, 250/250 consistent fixing sharp under closureEval vs 129/250 under sameT; 16/20 3-link positive spanning trees), replayed in code/rust/src/spine/information/reasoning_gates_stage8.rs.",
   "statement_sha256": "7992477a52e615a94f79683c6f724e84856cc7475e027f47a402fbfe08a6433a",
@@ -103,7 +102,7 @@
       "label": "Communication, information",
       "review_slug": "transcript-equivalence-closure-acquires-exactly-the-fixed-partitions",
       "role": "primary",
-      "statement_sha256": "8ec1d531f68f9b63e2383515865c99ca07699c6910886e719847b075a4f93f68",
+      "statement_sha256": "7992477a52e615a94f79683c6f724e84856cc7475e027f47a402fbfe08a6433a",
       "system": "MSC2020"
     },
     {
@@ -112,7 +111,7 @@
       "label": "Formal languages and automata",
       "review_slug": "transcript-equivalence-closure-acquires-exactly-the-fixed-partitions",
       "role": "secondary",
-      "statement_sha256": "8ec1d531f68f9b63e2383515865c99ca07699c6910886e719847b075a4f93f68",
+      "statement_sha256": "7992477a52e615a94f79683c6f724e84856cc7475e027f47a402fbfe08a6433a",
       "system": "MSC2020"
     },
     {
@@ -121,13 +120,13 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "transcript-equivalence-closure-acquires-exactly-the-fixed-partitions",
       "role": "secondary",
-      "statement_sha256": "8ec1d531f68f9b63e2383515865c99ca07699c6910886e719847b075a4f93f68",
+      "statement_sha256": "7992477a52e615a94f79683c6f724e84856cc7475e027f47a402fbfe08a6433a",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Component merging constructs the evaluator from the transcript. It acquires a supplied partition precisely on the partition-fixing terms.",
-    "reviewed_statement_sha256": "8ec1d531f68f9b63e2383515865c99ca07699c6910886e719847b075a4f93f68",
+    "reviewed_statement_sha256": "7992477a52e615a94f79683c6f724e84856cc7475e027f47a402fbfe08a6433a",
     "slug": "transcript-equivalence-closure-acquires-exactly-the-fixed-partitions",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

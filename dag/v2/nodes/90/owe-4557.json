@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Category theory; homological algebra",
       "review_slug": "index-equivalence-groupoid",
       "role": "primary",
-      "statement_sha256": "887ab680710f493e45f991b925730772b6e9ce3fac37b24def6b116ee8f0488b",
+      "statement_sha256": "964faf3db3a3115cb3289ab63412c547950bf924bbbb8fdca8cf29a3be02d628",
       "system": "MSC2020"
     },
     {
@@ -53,14 +53,14 @@
       "label": "Group theory and generalizations",
       "review_slug": "index-equivalence-groupoid",
       "role": "secondary",
-      "statement_sha256": "887ab680710f493e45f991b925730772b6e9ce3fac37b24def6b116ee8f0488b",
+      "statement_sha256": "964faf3db3a3115cb3289ab63412c547950bf924bbbb8fdca8cf29a3be02d628",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "matching_source": "DER-24557",
     "rationale": "Inherited subject classification from discharged source DER-24557.",
-    "reviewed_statement_sha256": "887ab680710f493e45f991b925730772b6e9ce3fac37b24def6b116ee8f0488b",
+    "reviewed_statement_sha256": "964faf3db3a3115cb3289ab63412c547950bf924bbbb8fdca8cf29a3be02d628",
     "slug": "index-equivalence-groupoid",
     "status": "CURRENT",
     "topic_review": "identical-claim-text"

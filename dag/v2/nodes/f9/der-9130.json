@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "55d16c8a92be151524b0fe4a789df4bebb77eb382e41b029c0b61956e1532c7f",
+      "bound_sha256": "4ac66f57b2d0e505a7777662da0f0d5461d01ee6aefee268966c78273109a5bd",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lggr_synthetic_figures.rs",
       "kind": "rust_check",
@@ -27,7 +27,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "887190c6bb50f69fd4e90686ce7a5ccc6f5769592ab85c72b25a7066f8bd80db",
+      "content_sha256": "f5f1181e109c65a30e22296a954bd4dab7364c0a1f712a9925858fe992fb0bb5",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9130_lggr_i_p2_synthetic_figures.md",
       "role": "document_reference"
@@ -111,7 +111,7 @@
     "N28",
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "FINITE_COMPUTATION on the exact LGGR I publication generator and eight shipped notebooks at LGGR commit 5a132051a6ca5f44eed0d3e72c964d524b04208f. The original capture executes all 37 code cells and renders nine figures. Independent Rust reproduces 185 named data/output views, including every figure model, both displayed data frames, the five-trace metrics, the two equal-dashboard counterexamples, boundary/action-weight calculations, guard matrix, cancellation and headless Boolean demonstrations. On the recorded Windows toolchain all 35948 compared numeric values have zero bit differences; the portable finite comparison budget is 32 epsilon times max(1, abs(reference)), with exact integer counts and text. Fifteen existing Lean proofs from ten modules are reused unchanged, their statements and axioms are printed, and fourteen exact count rows agree with Rust. No new Lean theorem is asserted for floating pow/exp or rendering. Eight Rust tests include one altered-output control per named view, sixteen altered/missing/duplicate Lean rows, capture-custody failures and data-sensitive rendering checks for all nine figures. Deterministic Rust SVG and numerical exports are source-hash-bound; original Matplotlib renders, publication PNG/PDF, notebooks and paper remain preserved. The published PNG replay is byte-identical; the replay PDF differs and remains a separate artifact. Publication panel D voting is the imposed synthetic curve 1-0.96^(0.6K), not a consequence of the F5 vote theorem. Grid maxima are not continuous optima, sample flags do not certify evaluator adequacy, and these are not deployment measurements. Full Volume I import and LGGR deletion eligibility remain false.",
   "statement_sha256": "89fd41cb730347629513749f0cdd31dd95825a821d48138d780d0d8024845842",

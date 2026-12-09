@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -24,7 +24,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): The judge accepts UNKNOWN only with one of 4 proof codes that holds on the case. A constant or generic refusal fails; this was fixed on 2026-09-29, after earlier judges accepted any UNKNOWN. Legacy source: workflows/tasks/certified_challenges/c057_sorting_network_synthesis/judge_packet/exact_checker.py:_verdict; tests/test_c057_unknown_and_trivial_responders.py. Listed in the legacy claim map legacy_2026-11-10/PFP-50.map.json as PFP-50/sn-warranted-refusal-judge; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e9de66698434bd66856e25973cdeddc01e27b3b71f3d05bab03f4336d9314873",

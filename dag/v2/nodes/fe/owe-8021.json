@@ -1,15 +1,15 @@
 {
   "artifacts": [
     {
-      "content_sha256": "059f348443b6811bd5714c81fb7f9ee2b0f506aacb060e96dbd561b6d21e75b3",
+      "content_sha256": "21b2a80f1943f99c9511c4955bda573a5fa10238a4a732b3dacf685e84d5dcbe",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10535_atlas_spine.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Institutional growth, actor narratives, and the embedded paper bodies in the atlas spine are not finite Bool or Int identities in CognitiveWarfare.AtlasSpineLinks. They stay owed. The fibre fixtures are DER-10535. The fibre criterion stays at DER-117. Report-only acceptance stays at DER-153.",
   "statement_sha256": "7b74915f828900fffc32c4a54fc614989bd35ab4876ebca8069f38a63a26120b",

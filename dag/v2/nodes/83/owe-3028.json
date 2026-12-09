@@ -3,11 +3,11 @@
     {
       "content_sha256": "c19b44ebc34e99eae57a5fdaa5172a29dff1cf9466928ed14ac89f8adadf3dfb",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "07e6d88bbe76601ebe1932dc0a51240a9f09e2a75a0c871c9a110aa55076d023",
+      "content_sha256": "a99f08d22c546bc72daf10b4883fa1e235df8622142e471f19ce6e99314f7d23",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16314. Recovered claim (high value): The hint square (root interface into root+hint+context edge) is a pushout with a constructed mediator that is unique (hint_pushout, mediator_unique). Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean (sha256 c19b44ebc34e), hint_pushout, mediator_host, mediator_rule, mediator_unique. A check exists (woland/ConcreteHintDPO.lean:hint_pushout) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a1a70e69d783ce2bb557e39b21980f1a5934421c3253e54d40ec7a84affebfb9",
@@ -44,7 +44,7 @@
       "label": "Category theory; homological algebra",
       "review_slug": "concrete-hint-square-pushout",
       "role": "primary",
-      "statement_sha256": "61ee40df8086cf69be00dcc0407434007d6655688163427c92d920a04dc731f5",
+      "statement_sha256": "a1a70e69d783ce2bb557e39b21980f1a5934421c3253e54d40ec7a84affebfb9",
       "system": "MSC2020"
     },
     {
@@ -53,13 +53,13 @@
       "label": "Grammars and rewriting systems",
       "review_slug": "concrete-hint-square-pushout",
       "role": "secondary",
-      "statement_sha256": "61ee40df8086cf69be00dcc0407434007d6655688163427c92d920a04dc731f5",
+      "statement_sha256": "a1a70e69d783ce2bb557e39b21980f1a5934421c3253e54d40ec7a84affebfb9",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The concrete hint square admits a unique mediator defined by the host and rule restrictions.",
-    "reviewed_statement_sha256": "61ee40df8086cf69be00dcc0407434007d6655688163427c92d920a04dc731f5",
+    "reviewed_statement_sha256": "a1a70e69d783ce2bb557e39b21980f1a5934421c3253e54d40ec7a84affebfb9",
     "slug": "concrete-hint-square-pushout",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

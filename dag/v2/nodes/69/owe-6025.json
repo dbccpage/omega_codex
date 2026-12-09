@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Counterexample 3.1: deleting an edge and its face from a filled triangle leaves a path; Phi'=Gamma'=0 so passesGuards 3 0 0 r = true. Descent+ratio guards do not detect constraint deletion. Legacy source: papers/non_pfp/007_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean:deletion_shaped_passes; constraint_regulation.md:Counterexample 3.1. Listed in the legacy claim map legacy_2026-11-10/PFP-14.map.json as PFP-14/deletion-passes-ratio-guard; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "0f1466145cd2b0033a7817754eb560a951bb6dfdc9b1e8997c58ebcedb11c1e2",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "0a9688f10ca471524f6513b4dbd71a3711492bd4665da8317008dfcf1132b1cf",
+      "content_sha256": "43dfdc870bb345218929e456707e8d440ddfe1387364b2afee6371b0743ff6a8",
       "kind": "local_disk",
       "path": "dag/derivations/integration/omega_products_2026-11-13/PROVENANCE.md",
       "role": "document_reference"

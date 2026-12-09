@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): For a finite simple graph G, let UD_2(G) be the discretized unordered 2-point configuration complex. Its vertices are disjoint vertex pairs, its edges move one token along an edge avoiding the other, and its squares are pairs of disjoint edges. Its b_1 is computed over Q and over F2 from the exact rank of the square boundary matrix, giving Z/2 torsion rank b1_F2 - b1_Q. Census: P3 0; Y-star 1; C4 b1 = 3 with 2 squares, b1_Q = 1; K4 b1 = 7 with 3 squares, b1_Q = 4; K5 10 vertices, 30 edges, b1 = 21, 15 squares, rank_Q 15, rank_F2 14, so b1_Q = 6, b1_F2 = 7 and the Z/2 torsion rank is 1. Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_python-1.map.json as qm_python-1/conf2-exchange-torsion-census; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "8d19ce25ef4caf67a3d58ceee688f99b7a06d8423ce2fbf7ad948c0644709123",

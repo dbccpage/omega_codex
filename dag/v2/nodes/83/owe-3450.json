@@ -3,11 +3,11 @@
     {
       "content_sha256": "cfa5690056db7af1d5a08d3312088eb297bb8a2ee2a9c43deb9f3fc717891d40",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "truthful-delta-guard-rejects-non-coboundary",
       "role": "primary",
-      "statement_sha256": "9bc33e3b99ff51f92f1357145a7308dc181cd9a84bf87a8e356fd09f4d188662",
+      "statement_sha256": "bd479e5fe45669978069b6ce3625a689506107e542d7e877663e7a5bdfed6e75",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "truthful-delta-guard-rejects-non-coboundary",
       "role": "secondary",
-      "statement_sha256": "9bc33e3b99ff51f92f1357145a7308dc181cd9a84bf87a8e356fd09f4d188662",
+      "statement_sha256": "bd479e5fe45669978069b6ce3625a689506107e542d7e877663e7a5bdfed6e75",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "bf10cf5442b2619dd1dc329daf15be1030ef5ba6861d93cd19532c2abdad85f5"
     },
     "rationale": "Truthfulness of the supplied delta guard turns a passing bit into a coboundary witness. This blocks an all-green guard verdict on a non-coboundary.",
-    "reviewed_statement_sha256": "9bc33e3b99ff51f92f1357145a7308dc181cd9a84bf87a8e356fd09f4d188662",
+    "reviewed_statement_sha256": "bd479e5fe45669978069b6ce3625a689506107e542d7e877663e7a5bdfed6e75",
     "slug": "truthful-delta-guard-rejects-non-coboundary",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

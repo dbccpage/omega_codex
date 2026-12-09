@@ -16,7 +16,7 @@
       ]
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
@@ -24,7 +24,7 @@
     {
       "content_sha256": "3d3f19d8d9295fa59e89481ca295dfee5c084067083a6d9859717d4a35aec8b0",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/HigherCategoryTheory/OperadicNerve.lean",
+      "path": "fm/lean/Archive/OperadicNerve.lean",
       "role": "document_reference"
     }
   ],

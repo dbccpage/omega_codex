@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): For p in Q[x], the Sturm chain (with content normalisation) counts the distinct real roots in (a,b] exactly. isolate_real_roots returns disjoint rational isolating intervals, and exact rational roots via the lattice (1/A)Z. largest_real_root(monic integer polynomial) takes the squarefree part and isolates, then returns an integer root, a quadratic surd (t + sqrt(D))/2, or a refinable isolated enclosure. Examples: x^2-x-1 gives the golden ratio, x^3-2x gives sqrt 2, x^3-x-1 gives the plastic-number enclosure. Listed in the legacy claim map tfqm_pfprust_2026-11-11/mub_numbertheory-0.map.json as mub_numbertheory-0/sturm-root-isolation; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "847583a49069af6037c659f1a64245e62dc7b1f3d15120c734e0e080179c4089",

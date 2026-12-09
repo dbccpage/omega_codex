@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/LocalGlobalObstructionSchema.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/LocalGlobalObstructionSchema.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LocalGlobalObstructionSchema",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_local_global_obstruction_schema_verification.json",
@@ -41,7 +41,7 @@
       ]
     },
     {
-      "bound_sha256": "b3abd74ae1f046c2c365bab9185c9183ff07aa572c46437be90c5523707009cc",
+      "bound_sha256": "a203f232cb61b57a772dfc65910688317ec6fccbbcf21f0a1315bbcc491aa0c3",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_cohomology_stage5.rs",
       "kind": "rust_check",
@@ -49,11 +49,10 @@
       "target": "test:test_cohomology_stage5"
     },
     {
-      "bound_sha256": "d0b44d3508751bf87bd52f5a2aebb97d1378ed6eae23875352b02ef68737d4d2",
+      "bound_sha256": "d88ed83f9a148d3f762deceea707e2e45a6c2e841c3cde0f96a8b1b0e2d01813",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_cohomology_stage5_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_cohomology_stage5_mutations.json",
       "role": "rust_check",
       "target": "test:test_cohomology_stage5_mutations"
     },
@@ -64,7 +63,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c7d7d55c36f06c09e8acc87b9439f234883df8db80a3fe343feeee8118be1c40",
+      "content_sha256": "617fa8b4f7eb33069416f620447e0ca444b404d3919f246a38d397770a58bfce",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14500_cohomology_stage5.md",
       "role": "document_reference"
@@ -108,7 +107,7 @@
     "N18",
     "N28"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/LocalGlobalObstructionSchema.lean (formal distinction and structural obstruction; imports Reasoning.ReportClosure, WitnessedDifference.CechContextCohomology, WitnessedDifference.ComponentHolonomy, and WitnessedDifference.RelatedFamily2Groupoid; dependencies within propext and Quot.sound; incorporates Sol 6.2 and Astra 6.2 schema guards and Fork5 Heyting separation): defines LocalGlobalSystem and CompleteLocalGlobalSystem (no_global_of_obstruction, localFine_of_globalExists, global_iff_obstruction_empty) and instantiates all three target domains: reasoningClosureCompleteInstance for DER-13004 report-closure residue pairs vs joint decoders (reasoningClosure_global_iff_recoverable, reasoningClosure_r12_separation), contextualityCompleteInstance for DER-116 and DER-14501 Z/2 Cech classes (contextuality_benchmarks_in_schema), and gaugeHolonomyInstance plus oneObjectBoolCompleteInstance for DER-361 natural sections vs closed-walk NonZeroPair holonomy (gaugeHolonomy_xor_and_square_obstructions). Establishes in S0_lean_core_host with zero WLEM that LoopFixed, LocalLoopPairs, fixed-point-free loop obstruction inhabitation, and HIsNatural section existence are equivalent across D, freeClosure D, and relatedClosure D E sound (loopFixed_iff_freeClosure, loopFixed_iff_relatedClosure, localLoopPairs_iff_closures, owe33_closure_obstruction_iff), retiring obstruction_witness_under_closure_terms on OWE-33 as DISCHARGED_BY DER-14502. Contrasts constructive gluing under ComponentRoutes D (routed_gluing_constructive) with proposition-indexed two-object sign families SignPropFamily p where LoopObstruction is empty (signPropFamily_localLoopPairs, signPropFamily_loopObstruction_empty) and unrouted gluing is equivalent to WLEM (unrestrictedGluing_on_signFamilies_iff_wlem, owe28_unrestrictedGluing_implies_wlem), retiring holonomy_root_choice_terms on OWE-28 as PRICED (WLEM / DER-14502), alongside the 5-element Fork5 Heyting lattice separation (fork5_heyting_wlem_separation). Integer-only Rust replay checks a 512-system report-closure census, contextuality and holonomy instances (including a 6-point Klein-4 multi-loop guard), closure invariance, and size <= 4 Heyting controls vs Fork5.",
   "statement_sha256": "3111b1e995de58b1ae92e082f9e0cd052d922c522837043fcb6918ab262ad323",
@@ -120,7 +119,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "local-global-obstruction-schema-and-constructive-routing-terms",
       "role": "primary",
-      "statement_sha256": "f24bb6b891097b069fd85f2b27f2eadd10dc9f27019a717b9f36e0878b6a79a4",
+      "statement_sha256": "3111b1e995de58b1ae92e082f9e0cd052d922c522837043fcb6918ab262ad323",
       "system": "MSC2020"
     },
     {
@@ -129,7 +128,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "local-global-obstruction-schema-and-constructive-routing-terms",
       "role": "secondary",
-      "statement_sha256": "f24bb6b891097b069fd85f2b27f2eadd10dc9f27019a717b9f36e0878b6a79a4",
+      "statement_sha256": "3111b1e995de58b1ae92e082f9e0cd052d922c522837043fcb6918ab262ad323",
       "system": "MSC2020"
     },
     {
@@ -138,7 +137,7 @@
       "label": "Proof theory and constructive mathematics",
       "review_slug": "local-global-obstruction-schema-and-constructive-routing-terms",
       "role": "secondary",
-      "statement_sha256": "f24bb6b891097b069fd85f2b27f2eadd10dc9f27019a717b9f36e0878b6a79a4",
+      "statement_sha256": "3111b1e995de58b1ae92e082f9e0cd052d922c522837043fcb6918ab262ad323",
       "system": "MSC2020"
     },
     {
@@ -147,13 +146,13 @@
       "label": "Contextuality in quantum theory",
       "review_slug": "local-global-obstruction-schema-and-constructive-routing-terms",
       "role": "secondary",
-      "statement_sha256": "f24bb6b891097b069fd85f2b27f2eadd10dc9f27019a717b9f36e0878b6a79a4",
+      "statement_sha256": "3111b1e995de58b1ae92e082f9e0cd052d922c522837043fcb6918ab262ad323",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Finite report, contextuality and holonomy instances have their own complete obstructions. Closure invariance and the weak-excluded-middle result use the stated comparison terms.",
-    "reviewed_statement_sha256": "f24bb6b891097b069fd85f2b27f2eadd10dc9f27019a717b9f36e0878b6a79a4",
+    "reviewed_statement_sha256": "3111b1e995de58b1ae92e082f9e0cd052d922c522837043fcb6918ab262ad323",
     "slug": "local-global-obstruction-schema-and-constructive-routing-terms",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

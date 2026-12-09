@@ -22,7 +22,7 @@
       ]
     },
     {
-      "bound_sha256": "68a6883fc62d114ae0c5c48d0b72640957f04f09ed08b2bd66b06ed730402a24",
+      "bound_sha256": "f216ae7639d71474467c38c111dc9847d96b0575ec0e67835940c6d3f9fd0df0",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_root_order_forced.rs",
       "kind": "rust_check",
@@ -30,11 +30,10 @@
       "target": "test:test_root_order_forced"
     },
     {
-      "bound_sha256": "b03f1198562e5f852bdf9cc00ba0b2ef8f05bc02f9e362fb788f2c6f61f2fa77",
+      "bound_sha256": "5f57de930c770212a45e1c04b0711158a5e1ade899e68a3bfd55980c6de7df3f",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_root_order_forced_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_root_order_forced_mutations.json",
       "role": "rust_check",
       "target": "test:test_root_order_forced_mutations"
     },
@@ -51,13 +50,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "adee39ba0ce0303ef192197627b7484db10330fc7a157e0e4bc193acfae2f4cd",
+      "content_sha256": "243f29b4951644c8c3ca3bd2e3b843d0ee1ac7bf192ea11a925b6a5d07eb65ee",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/phase_kernels/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4056bc2ee2c5ba70c0518db6a5a39559dea2bd301f1410e076593eea10ac0860",
+      "content_sha256": "df7dc16d7e4ef5ddb2e8ef4e3801e6cf41f91a88e55309dd827c2b93e8fcfaf2",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/schrodinger_from_terms.md",
       "role": "document_reference"
@@ -87,7 +86,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/PhaseKernels/RootOrderForced.lean (moved from the phase-kernel swarm of PR #293; standalone, core only, axioms within propext; the censuses are decided by decide +kernel). Shift-invariant kernels K(x, y) = z^(c(y - x)) on Z/N with c(0) = 0 and z of exact order M; mass keeping is decided as divisibility of every row-pairing count polynomial by Phi_M (characteristic-zero terms). Decided: Phi_12, Phi_8 and Phi_6 (phi_checks); N = 2, M up to 16: keepers exist exactly when 4 divides M, two of them, inside the order-4 subgroup, none self-composing; N = 3, M up to 12: exactly when 3 divides M, six of them, all self-composing, all inside order 3; N = 5, M up to 6: only M = 5, twenty, all self-composing, inside order 5; five sixth roots can sum to zero; N = 4, M up to 8: keepers at every even M, none self-composing, with the rival circ(1, 1, 1, -1). Rust replays the larger ranges, N = 2 to M = 24, N = 3 to 30, N = 5 to 20 and N = 7 to 14 (Rust only); the p = 5 keepers are exactly a d^2 + b d; N = 4, 6, 8 keep mass without self-composing, and their phases leave the small subgroups as M grows (N = 8, M = 8: 32 of 64 use order 8). These are bounded censuses: no reduction from an arbitrary M to the tested bounds is given, and that stays owed as OWE-9501. Four statement mutations fail to compile.",
   "statement_sha256": "fc8d512b5b04b1f9b902d417c0e0fbd471c881b531f76d1234e2a68620206687",
@@ -99,7 +98,7 @@
       "label": "Number theory",
       "review_slug": "bounded-cyclotomic-row-orthogonality-and-root-order-censuses",
       "role": "primary",
-      "statement_sha256": "d5fafbedec768347d52b763d9ec84738b4bbc7c7d65d5dece03ee26ff64b44b3",
+      "statement_sha256": "fc8d512b5b04b1f9b902d417c0e0fbd471c881b531f76d1234e2a68620206687",
       "system": "MSC2020"
     },
     {
@@ -108,7 +107,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "bounded-cyclotomic-row-orthogonality-and-root-order-censuses",
       "role": "secondary",
-      "statement_sha256": "d5fafbedec768347d52b763d9ec84738b4bbc7c7d65d5dece03ee26ff64b44b3",
+      "statement_sha256": "fc8d512b5b04b1f9b902d417c0e0fbd471c881b531f76d1234e2a68620206687",
       "system": "MSC2020"
     },
     {
@@ -117,13 +116,13 @@
       "label": "Enumerative combinatorics",
       "review_slug": "bounded-cyclotomic-row-orthogonality-and-root-order-censuses",
       "role": "secondary",
-      "statement_sha256": "d5fafbedec768347d52b763d9ec84738b4bbc7c7d65d5dece03ee26ff64b44b3",
+      "statement_sha256": "fc8d512b5b04b1f9b902d417c0e0fbd471c881b531f76d1234e2a68620206687",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The enumeration uses characteristic-zero polynomial divisibility and the recorded finite site and order ranges. The even-site fixture separates the odd-prime behavior.",
-    "reviewed_statement_sha256": "d5fafbedec768347d52b763d9ec84738b4bbc7c7d65d5dece03ee26ff64b44b3",
+    "reviewed_statement_sha256": "fc8d512b5b04b1f9b902d417c0e0fbd471c881b531f76d1234e2a68620206687",
     "slug": "bounded-cyclotomic-row-orthogonality-and-root-order-censuses",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

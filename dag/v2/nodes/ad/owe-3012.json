@@ -56,7 +56,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-11514",
       "edge_note_sha256": "069f31a844fac09ed8e0a4bdf805069340f5ccfa96aa35ef32bfde961144fd06",
-      "statement_sha256": "816e2add1bc6e8c997b0a4a115aa7163e6217d7b5173758adc91970c8f0b8a01"
+      "statement_sha256": "501932a95a190a8e3698ce8a2e7a9e49156ae945d2b9b0a29393fe3d2a26102d"
     },
     "rationale": "Under the declared Hamilton-Jacobi and continuity terms, the residual is the weighted amplitude Laplacian on the formal differential algebra.",
     "reviewed_statement_sha256": "f713dbe4748a51d054edb4cbeadca9bf6cd90741e24b7acdee670442f7121eea",

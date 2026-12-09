@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Studies/ZeroEquivalence.lean",
+      "file": "fm/lean/AnomalonCosmos/ZeroEquivalence.lean",
       "kind": "lean_decl",
       "module": "ZeroEquivalence",
       "receipt_path": "dag/derivations/01_pregenesis/lean_receipts/zero_equivalence_verification.json",
@@ -79,11 +79,10 @@
     {
       "content_sha256": "c731fa63aa6da50d5aac8484afd19d7f04a110b6d0aaa2f3eb71d68d95ae41af",
       "kind": "local_disk",
-      "path": "fm/lean/OmegaCodexEschaton/ObsDescentBridge.lean",
+      "path": "fm/lean/AnomalonCosmos/U0/ObsDescentBridge.lean",
       "role": "secondary_lean_source"
     },
     {
-      "content_sha256": "cbae28929e5bdc82bfd4c2bd5d2b65cb9a1a6440a976808fbf555a594283840b",
       "kind": "local_disk",
       "path": "fm/lean/OmegaCodexEschaton/Observation.lean",
       "role": "secondary_lean_source"
@@ -91,7 +90,7 @@
     {
       "content_sha256": "9136cfef4f3964373274aec6aa7b0a344e125bbfdddf0e3aecc069ac52f23bbc",
       "kind": "local_disk",
-      "path": "fm/lean/OmegaCodexEschaton/ObservationCompat.lean",
+      "path": "fm/lean/AnomalonCosmos/U0/ObservationCompat.lean",
       "role": "secondary_lean_source"
     },
     {
@@ -103,7 +102,7 @@
     {
       "content_sha256": "d9591951339326889e2c59f2cdfa8bcd6491aee8627ef7bf53aa5b8370592dc8",
       "kind": "local_disk",
-      "path": "fm/lean/OmegaCodexEschaton/StageRefinementCompat.lean",
+      "path": "fm/lean/AnomalonCosmos/U0/StageRefinementCompat.lean",
       "role": "secondary_lean_source"
     },
     {
@@ -115,15 +114,15 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a125cf2d79262ac7218d4b0ea7d0a16dbf55cbd51b2aca6df4bc3360903b58d7",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/distinction.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_distinction"
+      "target": "file:distinction"
     },
     {
-      "bound_sha256": "6674c6709885edb32fb6c34048b5306da714322fb046bae3335a7bf1969a2516",
+      "bound_sha256": "87f45fef2b765aa6692dfa100d4ad58dfa330d461153a55bdf35f130f0048b62",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lggr_carrier_recovery.rs",
       "kind": "rust_check",
@@ -155,13 +154,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "9c43b2a9bce10cab633c2dd76eb4af68f650f4503e930e7273778a41aad0a18c",
+      "content_sha256": "07c153a424cafd0219f61e9485b637038e0b97167023285dbc6672192eaba090",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_carrier_recovery/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "867a54911baea75ab3a224d80cfaecb2a02c258ff0c039860abfda9422e0f915",
+      "content_sha256": "3551d19d864163c5e6288567dfcc45b826281f3a491afea86bff712861428eb7",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_carrier_recovery/recovery.json",
       "role": "document_reference"
@@ -169,7 +168,7 @@
     {
       "content_sha256": "a4e38c23434f6cb2d364c18a5a8fa54e46cdb72ac53d9e50554481213a97b34e",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/N09Information/LggrCarrierRecovery/CarrierRecovery.lean",
+      "path": "fm/lean/Derivations/Studies/N09Information/LggrCarrierRecovery/CarrierRecovery.lean",
       "role": "document_reference"
     },
     {
@@ -179,51 +178,51 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a80992804073280ba21b89a06b4f1c11a7ac348977d73caaf5a8cdb1bc7aebf4",
+      "content_sha256": "36d816e7b40b3020769f9a2990c7a27cc2aeaecf61e8171a1f73339b5cc8afce",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/obs_descent_bridge.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/obs_descent_bridge.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "881c2f9f3a90e8f1035f0326297085dfc0e1a38cec144118cf49bcdd5416adeb",
+      "content_sha256": "d065d9b85bf0e3905f574c1464a7545053cae5fa353b45e4a4cf7f867400d77e",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Genesis_Reconstruction.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Genesis_Reconstruction.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "2844b67a9c3a15ee148c423758c40c707fdd526946822ef90449f1ecaa92815f",
+      "content_sha256": "c395b0332cffe1dd02fbdd9513007e2333161e4b512c4e45ca963ad7cfb07a9a",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/coverage_ledger.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/coverage_ledger.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d2912cfa38779f5d920ad79985fb1a668310660995fd53d53c72728cf81c5489",
+      "content_sha256": "ee75413ff6bbe74c32d8f4564745504d61387efc239b1c4ec3a1cde4e16f2ef8",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/observation.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/observation.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "601b064c1038ccb98bedb344bbd56040dbe1c1590b8182a91d067d74f525c048",
+      "content_sha256": "96c94a06900030a70c6e6507393dfb4a5fe7bdf9fe0bf5d167b0bfd922a04559",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/observation_compat.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/observation_compat.json",
       "role": "document_reference"
     },
     {
       "content_sha256": "9eb753e8612ef3fb4528897a50b5fbe1753ee02d94f2d96151df2ef288da0733",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Stage_Refinement.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Stage_Refinement.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "9dea1e7f7edcc0ed443e78221cec8411ece4209628609ff9c6e5f36217b2cbb4",
+      "content_sha256": "fd4a8dfaff1567bb28fc5e3b241ac7272eb577917c2c1446abb6ece824e691fe",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/stage_refinement.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/stage_refinement.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6712b764332ca7d0c621556002fb3528b9d6fbb8daa59100745e9ba940a36303",
+      "content_sha256": "a6a418e1dd55ac2010335b670ff3dc788f7db6c6b68e095bf106d9eee04b466b",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/stage_refinement_compat.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/stage_refinement_compat.json",
       "role": "document_reference"
     },
     {
@@ -338,7 +337,7 @@
     "N32",
     "N33"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For K : Kernel α β, the supplied zero laws make ZeroRel K an equivalence. Two inputs project to the same class exactly when they are zero-related. The quotient is subsingleton exactly when all pairs are zero-related. A unary question factors uniquely exactly when it is constant on classes. At any supplied class, halted and identity step relations give different successor behavior.",
   "statement_sha256": "29a6e22be03620db6d72fa4a3cc15ed21b0e4506dd4b071ca27f5425ff3fcace",

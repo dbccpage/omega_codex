@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "22ccd948d23dbe59afa05259b8e71863326764ff6a8f69408618ff0151bb5461",
+      "content_sha256": "c7a6404a809a8c5a5191c522b23b3ed84a48854da77ad954c92d2ecfdd647b0a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g7.md",
       "role": "document_reference"

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): For a regime r, Aut(r) is the set of colour-class-preserving bijection pairs (data, forms) whose renamed regime serialises equal to r, with tokens ignored. Pair orbits are the orbits of the collapsed data pairs under Aut(r). Equivariance: for any renaming b, the orbits of rename(r, b) are the b-images of the orbits of r. Fixtures: reading F's base has |Aut| = 6 and one orbit of 3 pairs; reading L has |Aut| = 2; a unary instance on datum 0 leaves 2 automorphisms, all fixing 0. Listed in the legacy claim map tfqm_pfprust_2026-11-11/finite_automata-0.map.json as finite_automata-0/automorphism-pair-orbits; main carries only a special case or weaker form (DER-105). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "b3ece60ce3af6994f5d4c65922cce9c4ccd01caaedb5d383a2725314a184919b",

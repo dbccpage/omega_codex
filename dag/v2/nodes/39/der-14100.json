@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/LeftTailMinimality.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/LeftTailMinimality.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LeftTailMinimality",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_left_tail_minimality_verification.replay-2026-11-24.json",
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "bound_sha256": "1f5fabe47db03fd1959ecb4e945a1dadff17da45210ca5c535eda4e018bec637",
+      "bound_sha256": "9a5ae850a0178e0fc8bb42dfb0fdd85c9b604d7484925f55dbf1afaaf038f4e8",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_left_tail_stage1.rs",
       "kind": "rust_check",
@@ -58,7 +58,7 @@
       "target": "test:test_left_tail_stage1"
     },
     {
-      "bound_sha256": "cf718755a00103766c6b0d17947ffe5b2bf3ad643e45e71a49856baac4c0b266",
+      "bound_sha256": "5fdea97bd8f9d6e2e99a2935a2c391ce6d3b698077112ce3cd72bbad26558873",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs",
       "kind": "rust_check",
@@ -72,7 +72,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "42d3c3405e1b7f138cfacb96fd5e106f2ad5354588684a238b873562da441fe4",
+      "content_sha256": "d980585a123010ebb9c52dba3bc169d7370b26e29842f9b78607d6c3fbad34f1",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14100_left_tail_stage1.md",
       "role": "document_reference"
@@ -109,7 +109,7 @@
     "N03",
     "N05"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/LeftTailMinimality.lean (formal distinction and structural obstruction only; imports OrientationPrice, ApartnessFibres, and FirstThings; dependencies within propext and Quot.sound): extends DER-804's yardstick to an explicit 14-bill R1 comparison class C_left_tail (LeftTailCandidate in Lean, LeftTailBill in Rust) ordered by (twonessRank, extraPrice) with three-way constructive verdict (refutedCountermodel, requiresChoicePrice, constructivelyInterprets). Candidate 1: W0Prop X plus TypeTight matches Nonempty (Ends X) (u0_gives_w0Prop_and_tight, w0Prop_tight_gives_ends, w0Prop_iff_ends_with_tight), while finite models on Tri (size 3) and Bool x Bool (size 4) satisfy W0Prop and W0Type yet refute TypeTight and Nonempty (Ends X) (cand1_tri_countermodel, cand1_four_point_countermodel); W0Type X induces an unchosen Bool readout (w0Type_induces_bool_readout), so equipping every U0 with W0Type implies UniqueChoiceBool (w0Type_on_u0_implies_uniqueChoiceBool), and any witnessed TypeApart pair forces two distinct points in S0_lean_core_host (typeApart_witness_forces_two). Candidate 2: RelPartner X plus PartnerUnique and FunctionalPartner (or DecidableEq X with PartnerUnique) recovers Ends X (relPartner_func_gives_ends, relPartner_unique_decidable_gives_ends), uniform Type-valued reconstruction from RelPartner plus PartnerUnique extracts UniqueChoiceBool (partnerUnique_uniform_ends_implies_uniqueChoiceBool), and K_{1,2} on Tri and K_{2,2} on Bool x Bool satisfy RelPartner and refute PartnerUnique and Ends X (cand2_tri_star_countermodel, cand2_k22_countermodel). Candidate 3: GlobalSection over Cycle3 carries Ends iff cycle flip holonomy has even parity (cycle3_sections_ends_iff_even_holonomy), and the twisted bundle (false, false, true) has zero global sections (cand3_twisted_cycle3_no_sections). Candidate 4: Unit has at most one mark (unit_mark_atMostOne), List Unit embeds Bool via lengths 0 and 1 yet lacks Ends (word1_borrows_two, word1_has_no_ends), absorbing/growing/full-swap rules fail freeness or two-word orbit coverage (cand4_absorbing_not_free, cand4_growing_no_two_cover, cand4_full_swap_fixes_empty), and an invariant two-word pair recovers Ends (twoWord_orbit_gives_ends). Candidate 5: across all 13 definite-verdict bills (c != .cand2PartnerUnique), interpretsU0 c matches c.verdict = .constructivelyInterprets (interpretsU0_iff), and among constructively U0-interpreting bills u0Floor and u0FieldEliminated (DER-801) achieve minimal cost (1, 0) while zero twonessRank = 0 bills interpret U0 (u0_minimal_in_c_left_tail), establishing that U0_free_single_orbit on OWE-203 is needed inside C_left_tail while OWE-05 remains open.",
   "statement_sha256": "47ed73efaee08866bde8383aebb765bc15d5d9e87af653f100da615566aa3ffc",
@@ -121,7 +121,7 @@
       "label": "Proof theory and constructive mathematics",
       "review_slug": "two-point-floor-minimum-in-the-fourteen-candidate-comparison",
       "role": "primary",
-      "statement_sha256": "1010803131cd017b9dba4a54cf7e3816873f6b8c080ac3e2e0de83954ff48dee",
+      "statement_sha256": "47ed73efaee08866bde8383aebb765bc15d5d9e87af653f100da615566aa3ffc",
       "system": "MSC2020"
     },
     {
@@ -130,7 +130,7 @@
       "label": "Type theory",
       "review_slug": "two-point-floor-minimum-in-the-fourteen-candidate-comparison",
       "role": "secondary",
-      "statement_sha256": "1010803131cd017b9dba4a54cf7e3816873f6b8c080ac3e2e0de83954ff48dee",
+      "statement_sha256": "47ed73efaee08866bde8383aebb765bc15d5d9e87af653f100da615566aa3ffc",
       "system": "MSC2020"
     },
     {
@@ -139,13 +139,13 @@
       "label": "Order, lattices, ordered algebraic structures",
       "review_slug": "two-point-floor-minimum-in-the-fourteen-candidate-comparison",
       "role": "secondary",
-      "statement_sha256": "1010803131cd017b9dba4a54cf7e3816873f6b8c080ac3e2e0de83954ff48dee",
+      "statement_sha256": "47ed73efaee08866bde8383aebb765bc15d5d9e87af653f100da615566aa3ffc",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The named candidate comparison is ordered by twoness rank and extra price. The classified interpreters attain the lexicographic minimum with their recorded countermodels.",
-    "reviewed_statement_sha256": "1010803131cd017b9dba4a54cf7e3816873f6b8c080ac3e2e0de83954ff48dee",
+    "reviewed_statement_sha256": "47ed73efaee08866bde8383aebb765bc15d5d9e87af653f100da615566aa3ffc",
     "slug": "two-point-floor-minimum-in-the-fourteen-candidate-comparison",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -24,7 +24,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): 52 rows reach E=LEAN via generated pos_* theorems (e.g. FlowCertificate.pos_zero_gap) that decide one positive fixture; K11 reads a pinned #print axioms report and does not rebuild. Legacy source: pfp/infrastructure/tower_research/reach/data/v1/receipts/*/*/*.json:lean. Listed in the legacy claim map legacy_2026-11-10/PFP-38.map.json as PFP-38/lean-grade-instance-level; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "207baafc8b53f791ea3a6dacb7c5812d062339f80fa1e31aaebdb3503959e80f",

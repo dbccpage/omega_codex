@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "9f475e533e4cb5b9c6ffe836666bf82f7d6c51e503bd39710c11c7dffd53a5d1",
+      "content_sha256": "06a5a1ee1b8fadb766085c6496c7557f3fd5e5f3136db2ef9bd375f8ee10af85",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/four_return_repair/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "content_sha256": "324a3dfb58c647733f05db331457a8c91e565143157f26a87c0d3e04d600d00a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
       "role": "document_reference"

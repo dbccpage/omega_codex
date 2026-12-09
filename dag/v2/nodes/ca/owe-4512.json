@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
@@ -44,14 +44,14 @@
       "label": "Higher categories and homotopical algebra",
       "review_slug": "reflexive-equality-two-isomorphism",
       "role": "primary",
-      "statement_sha256": "69ee886f451e5b6e9e8a5fa38153da9502515c04f8f3857bc39106479afc4a3e",
+      "statement_sha256": "ed73632029b211f6bfa9111f94bfb2961ccf3a3344ade8138f7c6bd181f18eff",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "matching_source": "DER-24512",
     "rationale": "Inherited subject classification from discharged source DER-24512.",
-    "reviewed_statement_sha256": "69ee886f451e5b6e9e8a5fa38153da9502515c04f8f3857bc39106479afc4a3e",
+    "reviewed_statement_sha256": "ed73632029b211f6bfa9111f94bfb2961ccf3a3344ade8138f7c6bd181f18eff",
     "slug": "reflexive-equality-two-isomorphism",
     "status": "CURRENT",
     "topic_review": "identical-claim-text"

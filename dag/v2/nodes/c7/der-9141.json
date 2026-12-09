@@ -29,7 +29,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "f6a4ba3cb01be64f5370036ce78a0b2f2bd2e6757f56ca12e63194993cf2f771",
+      "content_sha256": "1dc4a9802fd224a4f9be0f8c0893e67ac3b5f7677658f9369da8e37b39ac674d",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9141_energy_slope_recovery.md",
       "role": "document_reference"
@@ -41,13 +41,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "90ea5c8d04fc56ba285effda8d13c4fe24bab22cece14a359dd564d2a44dcf5e",
+      "content_sha256": "a3cec217585021e2f165a6d9e23ef1d4892272c42bf5abed051c76704cab4778",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9141/evidence/lean_axioms.txt",
       "role": "document_reference"
     },
     {
-      "content_sha256": "dc10b1b84507c871b528a86ea85221b7175490ba4df3c09400d7ac2e04970c76",
+      "content_sha256": "66fcc1815040f110e3dc8b14b6e6aea4a693d1c3b8a35a7cce7653ef5637de15",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9141/evidence/finite_replay.json",
       "role": "document_reference"
@@ -76,7 +76,7 @@
     "N28",
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "With a supplied rational Hamiltonian and a five-state fixture, momenta minus one and one have equal energies and opposite polynomial slopes. Identity updates preserve that collision. One admitted clamped shift separates the pair and is a shortest separating word. For the supplied Compression data, the behavioral relation pulls back along the compression. Rust compares the declared small grids with Moore refinement, covering 14,040 pairs. The formula, grid, and updates are supplied modelling inputs.",
   "statement_sha256": "9317553d832b03d24d1e8f92dafb229ba4be54ae87dcef23c33fd1dcfec21805",

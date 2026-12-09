@@ -3,11 +3,11 @@
     {
       "content_sha256": "cfa5690056db7af1d5a08d3312088eb297bb8a2ee2a9c43deb9f3fc717891d40",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "cochain-diagnostic-cannot-satisfy-scoped-authority",
       "role": "primary",
-      "statement_sha256": "22fb7422f3fcaea76ada6246a7b34e08b74411d7db81ea1e6d519af11b748498",
+      "statement_sha256": "5dc05f5ff2a9f5dbe9abbacd33fa13b2d8527478deeab5d9ed8980289a362e59",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "cochain-diagnostic-cannot-satisfy-scoped-authority",
       "role": "secondary",
-      "statement_sha256": "22fb7422f3fcaea76ada6246a7b34e08b74411d7db81ea1e6d519af11b748498",
+      "statement_sha256": "5dc05f5ff2a9f5dbe9abbacd33fa13b2d8527478deeab5d9ed8980289a362e59",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "d8846702caf9c68347981247d1896710c58429fedb4e351f9f993047bce73b19"
     },
     "rationale": "Mapping a supplied cochain obstruction to the diagnostic branch excludes the scoped-authority judgment on that terminal.",
-    "reviewed_statement_sha256": "22fb7422f3fcaea76ada6246a7b34e08b74411d7db81ea1e6d519af11b748498",
+    "reviewed_statement_sha256": "5dc05f5ff2a9f5dbe9abbacd33fa13b2d8527478deeab5d9ed8980289a362e59",
     "slug": "cochain-diagnostic-cannot-satisfy-scoped-authority",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

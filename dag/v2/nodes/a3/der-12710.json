@@ -49,7 +49,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "198e4fc2c2131486d8dba9bc6f58e8454e46d0fffa9817c686f8befed6d097e5",
+      "bound_sha256": "43208efcfb90845481b40e7c0a6d69acabe0cda33af049150723a6066855ea0c",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_relativity_m6_m7.rs",
       "kind": "rust_check",
@@ -63,7 +63,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "e3acae4fcbafe6e9df0b3c0e0204bcae541b54fa59d47cab194dc4127f54ae0c",
+      "content_sha256": "eef035667955be49de00f01f6504b55375a23b7283af8f460faa852a1b01342a",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/gravity/der_12710_finite_gravity_obstructions.md",
       "role": "document_reference"
@@ -99,7 +99,7 @@
     "N28",
     "N30"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/FiniteGravityObstructions.lean, booked on OWE-10700 and OWE-10707: (1) checks 4D integer box-frame fold transport foldTurn4 around four-cell flat hinges vs three-cell quarter-turn hinges; (2) constructs the Gibbons-Hawking-York boundary counterterm -(8n + 4) making every slab zone of the open n x n x n block stationary (addressing OWE-10701 part b while keeping part a Schlafli open); (3) discharges OWE-10704 by showing positive integer length rescaling leaves stationarity invariant and selects no gravitational unit; (4) discharges OWE-10705 by deriving the sourced zone law zoneTotal hs z = J z and the metric-stiffness dichotomy separating fixed-angle box Regge from discrete Einstein equations; (5) discharges OWE-10708 by checking multi-step closed-loop transport conjugacy and onsite-potential invariance.",
   "statement_sha256": "15331fded61423a8a0bb57c455b4868afd108a3701b1981c20ec880f2b3c27ec",
@@ -111,7 +111,7 @@
       "label": "Differential geometry",
       "review_slug": "fixed-angle-box-regge-stationarity-transport-and-scale-controls",
       "role": "primary",
-      "statement_sha256": "740214494986e3c6351ab5ec82e7787e74d88370ca34ba3e13ddc3941ce64548",
+      "statement_sha256": "15331fded61423a8a0bb57c455b4868afd108a3701b1981c20ec880f2b3c27ec",
       "system": "MSC2020"
     },
     {
@@ -120,7 +120,7 @@
       "label": "Quantum gravity",
       "review_slug": "fixed-angle-box-regge-stationarity-transport-and-scale-controls",
       "role": "secondary",
-      "statement_sha256": "740214494986e3c6351ab5ec82e7787e74d88370ca34ba3e13ddc3941ce64548",
+      "statement_sha256": "15331fded61423a8a0bb57c455b4868afd108a3701b1981c20ec880f2b3c27ec",
       "system": "PhySH"
     },
     {
@@ -129,7 +129,7 @@
       "label": "Calculus of variations and optimal control; optimization",
       "review_slug": "fixed-angle-box-regge-stationarity-transport-and-scale-controls",
       "role": "secondary",
-      "statement_sha256": "740214494986e3c6351ab5ec82e7787e74d88370ca34ba3e13ddc3941ce64548",
+      "statement_sha256": "15331fded61423a8a0bb57c455b4868afd108a3701b1981c20ec880f2b3c27ec",
       "system": "MSC2020"
     },
     {
@@ -138,13 +138,13 @@
       "label": "Yang-Mills and other gauge theories in quantum field theory",
       "review_slug": "fixed-angle-box-regge-stationarity-transport-and-scale-controls",
       "role": "secondary",
-      "statement_sha256": "740214494986e3c6351ab5ec82e7787e74d88370ca34ba3e13ddc3941ce64548",
+      "statement_sha256": "15331fded61423a8a0bb57c455b4868afd108a3701b1981c20ec880f2b3c27ec",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The declared box model gives flat and quarter-turn hinge transports, an open-block counterterm and a sourced zone law. Scale and closed-loop results use their named model terms.",
-    "reviewed_statement_sha256": "740214494986e3c6351ab5ec82e7787e74d88370ca34ba3e13ddc3941ce64548",
+    "reviewed_statement_sha256": "15331fded61423a8a0bb57c455b4868afd108a3701b1981c20ec880f2b3c27ec",
     "slug": "fixed-angle-box-regge-stationarity-transport-and-scale-controls",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

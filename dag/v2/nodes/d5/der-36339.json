@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For d₀(t)=(t,0) and d₁(a,b)=b, the displayed H₁,H₂ give the identity homotopy from identity to zero. The vector (0,1) is outside im d₀, so the two maps differ on the unreduced degree-one quotient.",
   "statement_sha256": "a0fb1685df979b103b1096327702413f5b3fb9312ce871ac81d415186c7f6383",

@@ -37,7 +37,7 @@
       "label": "Numerical analysis",
       "review_slug": "finite-calculus-error-replay",
       "role": "primary",
-      "statement_sha256": "f694b4a33aee48949924d7f64026cefd155b268a7bac4e52b983d9c16ff6e905",
+      "statement_sha256": "86cb937b19d4b075d3bf3037daf30f954e916a01775159740b9b72a7d033fda5",
       "system": "MSC2020"
     },
     {
@@ -46,7 +46,7 @@
       "label": "Real functions",
       "review_slug": "finite-calculus-error-replay",
       "role": "secondary",
-      "statement_sha256": "f694b4a33aee48949924d7f64026cefd155b268a7bac4e52b983d9c16ff6e905",
+      "statement_sha256": "86cb937b19d4b075d3bf3037daf30f954e916a01775159740b9b72a7d033fda5",
       "system": "MSC2020"
     },
     {
@@ -55,13 +55,13 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "finite-calculus-error-replay",
       "role": "secondary",
-      "statement_sha256": "f694b4a33aee48949924d7f64026cefd155b268a7bac4e52b983d9c16ff6e905",
+      "statement_sha256": "86cb937b19d4b075d3bf3037daf30f954e916a01775159740b9b72a7d033fda5",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The supplied rational replay covers 787 rows for the finite calculus identities and their error bounds.",
-    "reviewed_statement_sha256": "f694b4a33aee48949924d7f64026cefd155b268a7bac4e52b983d9c16ff6e905",
+    "reviewed_statement_sha256": "86cb937b19d4b075d3bf3037daf30f954e916a01775159740b9b72a7d033fda5",
     "slug": "finite-calculus-error-replay",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

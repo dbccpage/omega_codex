@@ -55,13 +55,13 @@
       "target": "test:test_wdp_layer6_suites"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
+      "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -108,7 +108,7 @@
     "N29",
     "RT-07"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Constructive Lean 4.33.0 port of WitnessedDifference.DaggerObserverPairing (16 theorems, zero sorry, zero Classical.choice): formalizes dagger involution on finite relations and observer pairings over the additive tensor completion, showing contra-involutive composition (R ; S)^dagger = S^dagger ; R^dagger and self-adjoint diagonal positivity.",
   "statement_sha256": "e528eead5d168a3fe59786fd87067df8ecf110fd1e7c06d61b8c48d7ad9fb1d2",

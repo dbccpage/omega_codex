@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/SuppressionCorrection.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/SuppressionCorrection.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.SuppressionCorrection",
       "receipt_path": "dag/derivations/cw_migration/evidence/suppression_correction_verification.json",
@@ -20,13 +20,13 @@
     {
       "content_sha256": "60173a7965f9a72794186f4802e1adbacb9065267d3a3aeadb4beab0ee18a15b",
       "kind": "local_disk",
-      "path": "atlas/papers/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/AST03_AST06_FOLLOWUP.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_darkening/AST03_AST06_FOLLOWUP.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "f9f1236c8386d33c241ca0507d7620bb3171dd2f8eb7aa778c9155d5641dc91a",
       "kind": "local_disk",
-      "path": "atlas/papers/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/lean4/SourceAudit.lean",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_darkening/lean4/SourceAudit.lean",
       "role": "document_reference"
     }
   ],
@@ -48,7 +48,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For the Paper 011 Attempt type, a corrector equal to the blocking voice yields the notSuppression class and exposes zero payload. When the voices differ, the guard preserves the source-bound Papers009to014 classification. The logged distinct-voice fixture exposes payload 3, the dropped fixture is droppedSuppression, and the no-write-access fixture is notSuppression.",
   "statement_sha256": "b5348e7d29985286b83c06fa773b8a6a79d04d847e0e66452c33d0405b5ff2a0",

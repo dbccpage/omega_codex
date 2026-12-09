@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "07e6d88bbe76601ebe1932dc0a51240a9f09e2a75a0c871c9a110aa55076d023",
+      "content_sha256": "a99f08d22c546bc72daf10b4883fa1e235df8622142e471f19ce6e99314f7d23",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16325. Recovered claim (high value): Substitution on the quotient is equivariant under the composite block action (TypedExternal.compose_action, quotientSubstitute_action). Read in fm/lean/Math/CategoryTheory/SymmetricGateQuotient.lean (sha256 8710d95814ef), quotientSubstitute_action. A check exists (woland/SymmetricGateQuotient.lean:quotientSubstitute_action) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "55c5616bff73f3684e258a84121c6c2dae60d254840dc1d5762f909fb99a8b45",
@@ -44,7 +44,7 @@
       "label": "Operads (general)",
       "review_slug": "quotient-substitution-equivariance",
       "role": "primary",
-      "statement_sha256": "3e87f16f2ab028c077b29d1ba9bd8f2ec75822556dd2b0dfa92d0e23a4e679a2",
+      "statement_sha256": "55c5616bff73f3684e258a84121c6c2dae60d254840dc1d5762f909fb99a8b45",
       "system": "MSC2020"
     },
     {
@@ -53,13 +53,13 @@
       "label": "Group theory and generalizations",
       "review_slug": "quotient-substitution-equivariance",
       "role": "secondary",
-      "statement_sha256": "3e87f16f2ab028c077b29d1ba9bd8f2ec75822556dd2b0dfa92d0e23a4e679a2",
+      "statement_sha256": "55c5616bff73f3684e258a84121c6c2dae60d254840dc1d5762f909fb99a8b45",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The input actions and induced block action give equivariance for the typed quotient substitution.",
-    "reviewed_statement_sha256": "3e87f16f2ab028c077b29d1ba9bd8f2ec75822556dd2b0dfa92d0e23a4e679a2",
+    "reviewed_statement_sha256": "55c5616bff73f3684e258a84121c6c2dae60d254840dc1d5762f909fb99a8b45",
     "slug": "quotient-substitution-equivariance",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

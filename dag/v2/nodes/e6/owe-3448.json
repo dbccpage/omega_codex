@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Set theory",
       "review_slug": "translation-separates-equal-residual-scores",
       "role": "primary",
-      "statement_sha256": "158482318b4a66dfc4acb362318312d9cb8bf7326b31a4ca3f1dc3503b3cfaa4",
+      "statement_sha256": "3e5965d4a5af5262a000c92d3652539b956743e39d295fbdb5a9c23ee91e729a",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Elementary number theory",
       "review_slug": "translation-separates-equal-residual-scores",
       "role": "secondary",
-      "statement_sha256": "158482318b4a66dfc4acb362318312d9cb8bf7326b31a4ca3f1dc3503b3cfaa4",
+      "statement_sha256": "3e5965d4a5af5262a000c92d3652539b956743e39d295fbdb5a9c23ee91e729a",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "920f201cf66f3edb5792dec5c1753dcd86c9277015f27a0432c477ce0808cbbc"
     },
     "rationale": "The two signed integer triples have score one. The specified translation gives them scores two and zero.",
-    "reviewed_statement_sha256": "158482318b4a66dfc4acb362318312d9cb8bf7326b31a4ca3f1dc3503b3cfaa4",
+    "reviewed_statement_sha256": "3e5965d4a5af5262a000c92d3652539b956743e39d295fbdb5a9c23ee91e729a",
     "slug": "translation-separates-equal-residual-scores",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

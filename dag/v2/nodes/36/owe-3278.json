@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "content_sha256": "b2561ae0f7d7167342d4c2b57960b493c5ac76e34596afc50badc828ab3afa51",
       "kind": "local_disk",
       "path": "dag/derivations/integration/shortlist_44/README.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Associative rings and algebras",
       "review_slug": "proposal-weighted-finite-kernel-factorization",
       "role": "primary",
-      "statement_sha256": "07c135eb42af38cb676371c87d32eb738eb3c4db305864d9aa3d365b481637a0",
+      "statement_sha256": "761e18185eadb5f6adedf9e71c07a49dfa517694ced99d950bcc15db6b9dcbe9",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "proposal-weighted-finite-kernel-factorization",
       "role": "secondary",
-      "statement_sha256": "07c135eb42af38cb676371c87d32eb738eb3c4db305864d9aa3d365b481637a0",
+      "statement_sha256": "761e18185eadb5f6adedf9e71c07a49dfa517694ced99d950bcc15db6b9dcbe9",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "deec794326e717b276cc0e6500e26d29c0d05dc3c65602fd5e0444a23115fd80"
     },
     "rationale": "Factoring evaluation, proposal and action at the listed segment pairs makes the flat integer sum agree with the matrix kernel of the two weighted evaluators.",
-    "reviewed_statement_sha256": "07c135eb42af38cb676371c87d32eb738eb3c4db305864d9aa3d365b481637a0",
+    "reviewed_statement_sha256": "761e18185eadb5f6adedf9e71c07a49dfa517694ced99d950bcc15db6b9dcbe9",
     "slug": "proposal-weighted-finite-kernel-factorization",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

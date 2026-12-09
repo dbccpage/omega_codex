@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): LP pair check for observation cost: a primal x >= 0 covering every unresolved pair (sum of x over separating instruments >= 1) and a dual y >= 0 with each instrument's load at most its price, with equal values, certify the LP relaxation value. On the Fano instance the LP value is 7/3 against fixed integer cost 3, an integrality gap. Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-1.map.json as wdp_functional-1/observation-cost-fano-lp; main carries only a special case or weaker form (DER-340). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "0900f3ea05ced9703fb81b4bfb7870927245ac9a558690656844c8a5a8bbff11",

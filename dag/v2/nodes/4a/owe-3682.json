@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "9ebf3d145d3928eeb998bae58c31720fd5ed033fa76227b2a9b09c83f8e64482",
+      "content_sha256": "6a4c7b31b44b44675852e0eae28851fbecd59fc258e758b1c914554651c12101",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-33682. Task is to separate the two retained marks. The four declared candidates are base, extra mark, keep labels and withdrawal of mark permutations. Cost mu1 counts changed capabilities. Only withdrawal separates the marks, giving a unique minimum of one. Recovered claim (medium value): Task: separate the two retained marks; class: 4 declared side-free candidates; cost mu1 (capabilities). Minimum 1, unique: withdraw_mark_permutations, satisfying by unfolding. Legacy source: research/side_free/STATUS.md:The answer; receipts/side_free.json. Listed in the legacy claim map legacy_2026-11-09/L57-research-22.map.json as L57-research-22/sf-side-free-minimum; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "8f8b3782f66ec38c89e1acf82e160ac138715734f8cf3e1124e69cdb48c421ed",

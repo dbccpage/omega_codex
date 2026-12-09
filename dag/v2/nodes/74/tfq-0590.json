@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/Measurement.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/Measurement.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.Measurement",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_measurement_verification.json",
@@ -27,7 +27,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -35,21 +35,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d4a76b0b3050374a1d3707db1eb084d5755b92b1048fe16444efa5f60cf610f7",
+      "content_sha256": "7918658d84231ddf2487c0f86634a62d33d01d2fa06f28d18131506f868244b6",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0590_wdp_ch13_measurement_typed_extension_calibration.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "530f4d33a27192c9d8b14d870d062e255f723c40a624d2ff62f44cd181a1c107",
       "kind": "local_disk",
-      "path": "code/rust/wdp/chapters/ch13_measurement_extension.rs",
+      "path": "code/rust/src/wdp/chapters/ch13_measurement_extension.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -89,7 +88,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Measurement packets require an unbroken calibration chain with non-negative uncertainties and documented procedures.",
   "statement_sha256": "698965e5f0ed2e7072ea738fffd997ae8919ba3793eead88c19222d679a55ef4",

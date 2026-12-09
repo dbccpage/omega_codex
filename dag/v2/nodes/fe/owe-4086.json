@@ -37,7 +37,7 @@
       "label": "Enumerative combinatorics",
       "review_slug": "bounded-path-kernel-class-counts",
       "role": "primary",
-      "statement_sha256": "6112220b49c3267fd058eb39805a8f3fc886e3258e98dcd7746c785fded6f2d1",
+      "statement_sha256": "e015c73ea54ac203173dac74d159ad6034cd7d3b0cfe8c80787a543cdace366d",
       "system": "MSC2020"
     },
     {
@@ -46,7 +46,7 @@
       "label": "Formal languages and automata",
       "review_slug": "bounded-path-kernel-class-counts",
       "role": "secondary",
-      "statement_sha256": "6112220b49c3267fd058eb39805a8f3fc886e3258e98dcd7746c785fded6f2d1",
+      "statement_sha256": "e015c73ea54ac203173dac74d159ad6034cd7d3b0cfe8c80787a543cdace366d",
       "system": "MSC2020"
     },
     {
@@ -55,13 +55,13 @@
       "label": "Communication, information",
       "review_slug": "bounded-path-kernel-class-counts",
       "role": "secondary",
-      "statement_sha256": "6112220b49c3267fd058eb39805a8f3fc886e3258e98dcd7746c785fded6f2d1",
+      "statement_sha256": "e015c73ea54ac203173dac74d159ad6034cd7d3b0cfe8c80787a543cdace366d",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The census counts classes for the two declared record projections on paths of length at most five.",
-    "reviewed_statement_sha256": "6112220b49c3267fd058eb39805a8f3fc886e3258e98dcd7746c785fded6f2d1",
+    "reviewed_statement_sha256": "e015c73ea54ac203173dac74d159ad6034cd7d3b0cfe8c80787a543cdace366d",
     "slug": "bounded-path-kernel-class-counts",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "053533d8f4b19706fc5484fed69c0f3cf62f5222ac95cec75a46e1a066f85482",
+      "content_sha256": "3be378db4c62e85133bcbd839028df48d30f7780c84647154431ff526a6693f9",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_363/evidence/fixed_basis_fit_worked_example.md",
       "role": "document_reference"

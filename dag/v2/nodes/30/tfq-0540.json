@@ -27,7 +27,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -35,21 +35,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "914b1d9b641a65794e9c97431b792566d180f2de155d934ed429e3bdc9b7b3b9",
+      "content_sha256": "b5112c6c57281fa51ffa68f3dd93667dbd337ba85233e19630caf906d3100091",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0540_wdp_asymmetry_injection_ledger.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4779c5880dd46a888e08cfd332e69dd27592cc8cb49bfb94194d921c1815a487",
       "kind": "local_disk",
-      "path": "code/rust/wdp/chapters/ch03_symmetry_retention.rs",
+      "path": "code/rust/src/wdp/chapters/ch03_symmetry_retention.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -86,7 +85,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Action of Sym(n) on n distinct items contains no fully invariant point, obstructing equivariant selection without symmetry breaking.",
   "statement_sha256": "93a7a28d8ebb9d21c32937c0b8347b291b93827414d95b9f0308deedef8b75b6",

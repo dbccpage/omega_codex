@@ -89,12 +89,12 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "8647f16b88bbbcfcb04c588cb9d00cfe61bb51785bb34b4e47359a4d9408f95f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "83bc744579959783b4c9df6cdc81b1ea8262269c64a0cc81ec8ad5f2c61db215",
+      "crate": "workspace",
       "file": "code/rust/tests/presentation/observers.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:presentation_observers"
+      "target": "file:observers"
     },
     {
       "content_sha256": "e2da49d14fb2742ce499b67a61dbac56cda0d22089a7c4f5ea6a301747656eb3",
@@ -115,7 +115,7 @@
       "role": "rust_adapter"
     },
     {
-      "content_sha256": "57942847ad2a16704808f7830b5840b4716681225c41a02c6a8219ed5cdaf9c8",
+      "content_sha256": "68f68e3c76eb464461fec825a0cd52af34e32bea980294645754b50bf1a90bb9",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/codex_spine.md",
       "role": "document_reference"
@@ -155,7 +155,7 @@
     "N15",
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/OmegaCodex/Presentation.lean, gives rung 5 one shared vocabulary: a Presentation over declared contexts and readouts is a carrier with an action and an observer; emission emit P x sends a finite context word to the readout after running it; two pointed presentations are Same when their emissions are equal (same_iff), which on one carrier is DER-39's behavioural equivalence (same_iff_behavioralEq). A Compression is a surjective carrier map commuting with action and observer; it preserves emission and sameness (Compression.emit_eq, Compression.preserves_same), compressions compose, and DER-39's behavioural quotient is a compression whose points are Same only when equal (quotient_same_iff_eq). Given a section of a compression's map as data, the compression factors the quotient map uniquely (quotient_coarsest_of_section, Compression.factor_unique); kernelComparison_unique is the kernel form. The current construction assumes the section; an attempted sectionless proof used Classical.choice and is not in the module, and no theorem states that a section or choice is necessary. A terminating, locally confluent rewrite system with a supplied normaliser presents its equivalence classes: two terms are Same iff their normal forms agree iff they are equivalent (rewrite_same_iff_nf_eq, rewrite_same_iff_eqv, via DER-89). Exit test, for presentations on Fin n and Fin m, a finite context list cs and decidable readout equality: Moore refinement on the n*m product table decides SameOn cs (decideSame_correct), and decides Same when cs lists every context (decideSame_iff_same). Three kinds of result are kept apart. On the refinement relation: it is stable after n*m - 1 rounds (price_rounds, rounds_lt), so any difference shows on a word over cs of length < n*m (distinguishing_word_lt, not_sameOn_iff_short_word). On the tables: the round-0 table has n*m entries, one readout comparison each (readoutComparisons_eq). On a supplied accounting model: lookupBudget is a stated expression and price_total is an inequality about it; it is not an instrumented count of an execution and not a runtime or optimality result. The comparison class is this one procedure; no lower bound is stated. Parity on 2 and 4 states is decided Same; parity against is-three on 4 states is decided not Same with the one-letter word exhibited.",
   "statement_sha256": "7dd7db0aae21d7d6a67321e2f0037bdb84ba3e97f853f419f42c4442d281f9cf",
@@ -167,7 +167,7 @@
       "label": "Formal languages and automata",
       "review_slug": "finite-presentation-sameness",
       "role": "primary",
-      "statement_sha256": "38849982543fbd070b5150a22aeb26acf7e6d4adfd89e922d95e12237fcd2151",
+      "statement_sha256": "7dd7db0aae21d7d6a67321e2f0037bdb84ba3e97f853f419f42c4442d281f9cf",
       "system": "MSC2020"
     },
     {
@@ -176,13 +176,13 @@
       "label": "Theory of computing",
       "review_slug": "finite-presentation-sameness",
       "role": "secondary",
-      "statement_sha256": "38849982543fbd070b5150a22aeb26acf7e6d4adfd89e922d95e12237fcd2151",
+      "statement_sha256": "7dd7db0aae21d7d6a67321e2f0037bdb84ba3e97f853f419f42c4442d281f9cf",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The finite presentations have a bounded sameness decision and a declared lookup cost model. Lean and Rust references have separate implementation, adapter, and check roles.",
-    "reviewed_statement_sha256": "38849982543fbd070b5150a22aeb26acf7e6d4adfd89e922d95e12237fcd2151",
+    "reviewed_statement_sha256": "7dd7db0aae21d7d6a67321e2f0037bdb84ba3e97f853f419f42c4442d281f9cf",
     "slug": "finite-presentation-sameness",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

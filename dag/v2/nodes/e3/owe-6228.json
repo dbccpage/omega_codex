@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Of aggregations a: {0..w} -> Bool with a 0 = false, the number whose induced non-separation is transitive on {0,1}^w is 2,3,4,4 at w=1,2,3,4 (4 of 8 at w=3). Legacy source: research/limit_and_observer/code/readers.py:lawful_aggregations; tests/test_guards.py. Listed in the legacy claim map legacy_2026-11-09/L57-research-11.map.json as L57-research-11/lawful-aggregation-counts; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "3cc4dc8da52ea7515b6450018f6b554408eb6d7447e1340c8b0ac9e056fd46e9",

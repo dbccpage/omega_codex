@@ -107,32 +107,31 @@
       ]
     },
     {
-      "bound_sha256": "6f080234272434ad950ce6e2688a13c9c5b8c1beebe8e844116c39df91260c60",
+      "bound_sha256": "89fab3fccdfefa8604f0763c1ab04033b7cb4bcc70af9efb56367edc04e24b77",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_f2_dyadic_schedules.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v22/test_f2_dyadic_schedules.json",
       "role": "rust_check",
       "target": "test:test_f2_dyadic_schedules"
-    },
-    {
-      "content_sha256": "c814747b201cab4def1b00f5841d7afd006e019a4983d116748ea6540f77ad9e",
-      "kind": "local_disk",
-      "path": "dag/derivations/09_information/f2_dyadic_schedules/README.md",
-      "role": "document_reference"
     },
     {
       "content_sha256": "f7151ff9266b4f6cd351a35e7bca77cf7a89aff5d94bac2edf6c1dcfbf3bb48e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v2/test_f2_dyadic_schedules.json",
       "role": "rust_verification_receipt"
+    },
+    {
+      "content_sha256": "c814747b201cab4def1b00f5841d7afd006e019a4983d116748ea6540f77ad9e",
+      "kind": "local_disk",
+      "path": "dag/derivations/09_information/f2_dyadic_schedules/README.md",
+      "role": "document_reference"
     }
   ],
   "bucket": "DERIVED",
   "claim_role": "theorem",
   "code": "LGGR-F2-DYADIC-SCHEDULES",
   "defines_terms": [],
-  "gate_status": "APPROVED",
+  "gate_status": "LEGACY_UNATTESTED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -155,7 +154,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 19,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/F2/DyadicSchedules.lean (imports FundamentalCalculus (DER-9702) and DyadicPresentation (DER-67) for the order 2^n). Dyadic grid values on [0,1] start at the left end, end at the right end, step by the cell width, are monotone and strictly monotone, stay in the unit interval and alternate even and odd cut points (dyadicGrid_zero, dyadicGrid_end, dyadicGrid_step, dyadicGrid_mono, dyadicGrid_strictMono, dyadicGrid_inUnit, dyadicGrid_even, dyadicGrid_odd). Iterated midpoint bisection doubles the cell count, refines, halves the mesh and lists exactly the grid cuts (bisect_size, bisect_refines, max_half, bisect_mesh, iterateBisect_nil, basePartition_eq_nil, basePartition_of_lt, basePartition_mesh, dyadicPartition_self, dyadicPartition_size_eq, dyadicPartition_size_lt, dyadic_refines, dyadic_mesh, dyadic_fine, cuts_head_tail, bisect_cuts, gridCuts_append_last, gridCuts_eq_range, bisectCuts_dyadicGrid, dyadicPartition_cuts_self, dyadicPartition_cuts_lt, dyadicPartition_endpoints); oriented sums handle reversed endpoints (orientedDyadicSum_self, orientedDyadicSum_forward, orientedDyadicSum_reverse). Under an explicit Archimedean hypothesis the dyadic schedule is cofinal while a fixed partition is not (selector_archimedean, dyadic_step_lt, dyadic_cofinal, fixed_partition_not_cofinal); dyadic sums meet explicit error bounds, are exact for affine curves and converge to the increment for square, bowl and peak curves (dyadic_error_bound, oriented_dyadic_error_bound, dyadic_affine_exact, oriented_dyadic_affine_exact, two_half_sq, bisect_sum_sq, dyadic_sum_sq, sum_congr_cells, sum_neg_cells, dyadic_square_remainder, dyadic_bowl_remainder, dyadic_peak_remainder, dyadic_square_error_bound, dyadic_bowl_error_bound, dyadic_peak_error_bound, dyadic_converges_to_increment, seq_neg, oriented_dyadic_converges, dyadic_accumulation_eq). On the repository rational carrier the Archimedean hypothesis is discharged and the rational schedules are cofinal and convergent without constructing a Cauchy completion (raw_ediv_invariant, rawUpperNat_resp, int_le_ofNat_toNat, ratUpperNat_spec, rat_archimedean, rat_dyadic_converges, rat_oriented_dyadic_converges, rat_peak_dyadic_converges, dyadicMeshFamily_cofinal, ratDyadicSchedule_cofinal, ratMeshFamily_cofinal). Cast and halving helpers: natCast_zero, natCast_one, natCast_succ, natCast_add, natCast_mul_two, natCast_nonneg, natCast_mono, natCast_strictMono, lt_order, order_cast_zero, order_cast_succ, order_cast_pos, order_cast_ne_zero, natCast_lt_order, div_two_mul, half_zero, half_nonneg, half_mono, sub_half, two_mul_half, midVal_left_sub, midVal_right_sub, midVal_gt_left, midVal_lt_right, mul_div_right_assoc.",
   "statement_sha256": "1725ed634b242c9a1301f694a93d7ea66e05e58c2f176365e360b44bcf234ef4",
@@ -167,7 +166,7 @@
       "label": "Real functions",
       "review_slug": "cofinal-dyadic-schedules-and-explicit-rational-sum-convergence",
       "role": "primary",
-      "statement_sha256": "a220f0460264e32cfd44b73315aeeec707dfb9ce131a99c815fe8e5c41fd4e88",
+      "statement_sha256": "1725ed634b242c9a1301f694a93d7ea66e05e58c2f176365e360b44bcf234ef4",
       "system": "MSC2020"
     },
     {
@@ -176,7 +175,7 @@
       "label": "Numerical analysis",
       "review_slug": "cofinal-dyadic-schedules-and-explicit-rational-sum-convergence",
       "role": "secondary",
-      "statement_sha256": "a220f0460264e32cfd44b73315aeeec707dfb9ce131a99c815fe8e5c41fd4e88",
+      "statement_sha256": "1725ed634b242c9a1301f694a93d7ea66e05e58c2f176365e360b44bcf234ef4",
       "system": "MSC2020"
     },
     {
@@ -185,13 +184,13 @@
       "label": "Ordered fields",
       "review_slug": "cofinal-dyadic-schedules-and-explicit-rational-sum-convergence",
       "role": "secondary",
-      "statement_sha256": "a220f0460264e32cfd44b73315aeeec707dfb9ce131a99c815fe8e5c41fd4e88",
+      "statement_sha256": "1725ed634b242c9a1301f694a93d7ea66e05e58c2f176365e360b44bcf234ef4",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Grid and bisection laws give the finite meshes. The Archimedean term gives cofinality and is proved for the named rational carrier. Controlled sums converge to supplied increments.",
-    "reviewed_statement_sha256": "a220f0460264e32cfd44b73315aeeec707dfb9ce131a99c815fe8e5c41fd4e88",
+    "reviewed_statement_sha256": "1725ed634b242c9a1301f694a93d7ea66e05e58c2f176365e360b44bcf234ef4",
     "slug": "cofinal-dyadic-schedules-and-explicit-rational-sum-convergence",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

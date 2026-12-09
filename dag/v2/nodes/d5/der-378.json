@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/EngineEvidence.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/EngineEvidence.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.EngineEvidence",
       "receipt_path": "dag/derivations/06_wdp/engine_evidence/evidence/lean_receipts/engine_evidence.json",
@@ -32,19 +32,19 @@
       "target": "test:test_engine_evidence"
     },
     {
-      "content_sha256": "2fac9bc1d68b460c33225d7329c9a5a6c9053b5f0527f0abed8de40abec86029",
+      "content_sha256": "e8bbed198b5f7702195a90bfd7cc67214b337de9a406caf2d4b5be1878c74108",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/engine_evidence/evidence/rust_verification.json",
       "role": "rust_verification_receipt"
     },
     {
-      "content_sha256": "697490643ff0a33b7afe36691a6da76cb5bed4c25af3afe527b65711753157e0",
+      "content_sha256": "065fe953e083bf20fa3f1477def15f8828ca6397f93a1ec54e0b1c10370e6cbc",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/engine_evidence/der_378/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f2caf31b2c293024dedaf22b10a33e9639f3a53bfce789a42d047cee6162d212",
+      "content_sha256": "39b7ef1a0ed76d1aba8a96f1c2ae62dff0cb0ba904ae71b85f4655e874d63594",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/engine_evidence/README.md",
       "role": "document_reference"
@@ -67,7 +67,7 @@
   "research_map_refs": [
     "N14"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "If the first matching key in an acknowledged prefix has outcome a, then appending any suffix preserves the stored-a decision for that key and the replay selects no execution.",
   "statement_sha256": "59b1f33087a3396a9ffca65a5e0734e6be016d14a4fe28ccc6852d11a88e0318",

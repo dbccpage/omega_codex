@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/LggrIOneBitReconstruction.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/LggrIOneBitReconstruction.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrIOneBitReconstruction",
       "receipt_path": "dag/derivations/09_information/der_9118/evidence/lean.json",
@@ -38,19 +38,18 @@
       ]
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
-      "bound_sha256": "b052a9937d67b91da49fa0153c8c73575a77cbfe8122fc2daaf6b7c432803e49",
+      "bound_sha256": "698f51fa6b6fb6c4a94f6e096cc4bd7307bbde599f9d47526151f3d19f8a876b",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lggr_one_bit_reconstruction.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_one_bit_reconstruction.json",
       "role": "rust_check",
       "target": "test:test_lggr_one_bit_reconstruction"
     },
@@ -69,13 +68,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "2484e2f3cb34888a0171c313065e70e8d47058f5a8327f1e009871b7fb9b7131",
+      "content_sha256": "9ca716e8d10c386c21de416c6891be015c10fa2f22274b816a6e098505aa0b8a",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9118_lggr_i_e14_one_bit_reconstruction.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "68b7ffab1d6ba78cbf29c9733670327d6f5b1a36e75dacf2d6a921fa4a40520d",
+      "content_sha256": "23b369901d6aeabb894b74ba5bc6cd082bde765125221749f294d9d5a0e8a0c4",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9118/evidence/source_custody.json",
       "role": "document_reference"
@@ -108,7 +107,7 @@
     "N28",
     "N29"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "E14 one-bit reconstruction for the complete five-field defect packet. Both packet-plus-local and packet-plus-global equality are equivalent to diagnostic equality; either supplied absolute verdict determines the other, and both packet/bit pairs factor through the diagnostic quotient. All six source leaf statements, both pair definitions and the published root are retained. Four leaf proof terms and the root are reused unchanged after LF normalization; two finite equivalence statements have constructive replacements, with original terms and prerequisite proofs preserved and replayed separately. Full-packet bridges invoke current Omega delta reconstruction and kind/bit equivalences; actual source/Omega quotient factors, computation, correspondence, source uniqueness and transported factor existence connect the entire source result. Twenty-three active declarations are checked: eight axiom-free and fifteen using only propext and/or Quot.sound. Rust reuses the finite factor engine and independently reconstructs both verdicts, rejecting malformed packets and incompatible packet/bit combinations. The executable comparison covers all eight traces, all 64 ordered pairs and all 8192 signed-i8 packet/bit inputs in both directions. Four admissible inputs per direction correspond to the four absolute dashboards. This is a supplied finite Boolean-verdict theorem, not evaluator adequacy, physical reconstruction or complete publication migration. Published papers are unchanged and LGGR deletion remains disabled.",
   "statement_sha256": "18856236dd3b09873ddcf7657693fe0bbbb2417f0acc7691dd713f90734a1760",

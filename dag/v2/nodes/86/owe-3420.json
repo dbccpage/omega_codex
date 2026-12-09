@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "weighted-three-cycle-coboundary-coercivity",
       "role": "primary",
-      "statement_sha256": "005ad626f5801ce68dc5b653f3bc911a22e161487c1c457e018925ae5c90d470",
+      "statement_sha256": "8096959ddc7389b5f26157cc66e8bf2990d4c04ed82f52e9416e7279ae637976",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Inequalities in real analysis",
       "review_slug": "weighted-three-cycle-coboundary-coercivity",
       "role": "secondary",
-      "statement_sha256": "005ad626f5801ce68dc5b653f3bc911a22e161487c1c457e018925ae5c90d470",
+      "statement_sha256": "8096959ddc7389b5f26157cc66e8bf2990d4c04ed82f52e9416e7279ae637976",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "0569fdf7054b3ce2905fd04c5181f0d5da4e217c1c328ac738f3febb47944997"
     },
     "rationale": "The weighted absolute edge sum bounds the scaled absolute vertex values with constants one and two on the root-fixed integer three-cycle.",
-    "reviewed_statement_sha256": "005ad626f5801ce68dc5b653f3bc911a22e161487c1c457e018925ae5c90d470",
+    "reviewed_statement_sha256": "8096959ddc7389b5f26157cc66e8bf2990d4c04ed82f52e9416e7279ae637976",
     "slug": "weighted-three-cycle-coboundary-coercivity",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

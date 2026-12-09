@@ -3,11 +3,11 @@
     {
       "content_sha256": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
       "kind": "local_disk",
-      "path": "fm/lean/Math/Computability/NormalFormsCore.lean",
+      "path": "fm/lean/nf/NormalFormsCore.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16431. Recovered claim (medium value): Scalar maximum does not descend under deletion of the maximum: [10,9] and [10,2] share max 10 but post-deletion maxima 9 != 2 (scalar_max_fails_quotient_descent) Read in fm/lean/Math/Computability/NormalFormsCore.lean (sha256 41d66f85238b), lines 203-210. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "2a95a00f4c3d96ba7a9739785f588a2702fcdaaa27b5d1c5b7c316b57aee7de3",
@@ -44,7 +44,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "maximum-does-not-recover-delete-maximum",
       "role": "primary",
-      "statement_sha256": "ff51dba0e3be6036d0be3c26242ab901c0ba6ed0cf33821d3b7d14496d083474",
+      "statement_sha256": "2a95a00f4c3d96ba7a9739785f588a2702fcdaaa27b5d1c5b7c316b57aee7de3",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Order, lattices, ordered algebraic structures",
       "review_slug": "maximum-does-not-recover-delete-maximum",
       "role": "secondary",
-      "statement_sha256": "ff51dba0e3be6036d0be3c26242ab901c0ba6ed0cf33821d3b7d14496d083474",
+      "statement_sha256": "2a95a00f4c3d96ba7a9739785f588a2702fcdaaa27b5d1c5b7c316b57aee7de3",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "d0d350f612e66eee1d5a3b9f8933057650ecabfe5069b157d2e64d0fdf5f8e33"
     },
     "rationale": "The original obligation and its recorded result both concern maximum does not recover delete maximum.",
-    "reviewed_statement_sha256": "ff51dba0e3be6036d0be3c26242ab901c0ba6ed0cf33821d3b7d14496d083474",
+    "reviewed_statement_sha256": "2a95a00f4c3d96ba7a9739785f588a2702fcdaaa27b5d1c5b7c316b57aee7de3",
     "slug": "maximum-does-not-recover-delete-maximum",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

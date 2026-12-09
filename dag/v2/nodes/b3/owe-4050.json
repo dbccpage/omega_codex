@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "d753924747df4cf9d0f3a89d12fe6b686f4f296587f78f3d6ada8c1b20359bfc",
+      "content_sha256": "8d82c84d1ddf35aa7ae0c3aba81f83edff73a0048aa2edae3d62a14ca9e6ffdd",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_path_sum_extensions.md",
       "role": "document_reference"

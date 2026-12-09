@@ -31,7 +31,7 @@
     {
       "content_sha256": "f2e8e3f4479092b508d798f1743bb904f87c069a89722aeb2964bf37688d9be2",
       "kind": "local_disk",
-      "path": "fm/lean/Reasoning/AgentFour/FiniteReaders.lean",
+      "path": "fm/lean/Derivations/Reasoning/AgentFour/FiniteReaders.lean",
       "role": "document_reference"
     },
     {
@@ -67,7 +67,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For n>0 independent Bernoulli trials the one-sided 95% upper endpoint after zero failures is 1−0.05^(1/n). Rational tail monotonicity is kernel-checked. Repeating a single fair bit gives a two-trial zero probability of 1/2 instead of 1/4.",
   "statement_sha256": "ccd370b90ed1bd8140576bc881913c7dfe947b4a3c41fae17a28093fe906b422",

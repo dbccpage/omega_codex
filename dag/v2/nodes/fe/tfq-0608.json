@@ -24,7 +24,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -32,21 +32,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7dc88faf2564dac3ab48e93fbc2c75c6293dca87c986221508511c959b31d669",
+      "content_sha256": "2a40205103ad96a27f4f4a33639f81f49956ff11132d91b813622a5f90acd829",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/tfq_0608_po035_zero_container_relational_spacetime_and_witness_holonomy.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7e0f1869d536afdd2588f906256093b1104a1e09b1cc7bc5c0ef600ad71156c2",
       "kind": "local_disk",
-      "path": "code/rust/po/relational_spacetime.rs",
+      "path": "code/rust/src/po/relational_spacetime.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -89,7 +88,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In a relational spacetime complex, curvature concentrates on codimension-2 bones, where holonomy deficit angles generate projection friction. Scope note: this node's Lean module (ProjectionObstruction.Curvature.CurvedDerivation) carries one checked theorem, delta2_delta1_eq_commutator_core, whose hypothesis h_cancel is its own goal after unfolding, so on its own it carries no identity. The derivation of delta_2 delta_1 t = [K, t] from additivity of two maps over Int is carried by DER-120 (delta2_delta1_eq_commutator_of_additive, cancel_hypothesis_of_additive). That additive cochain identity is not a statement about a Regge deficit: DER-53 separates the tetrahedral d1 cochain curvature from the combinatorial Regge vertex deficit (its four obl_r03 theorems), and no deficit angle and no spacetime reading is derived here.",
   "statement_sha256": "4bef69912372282bfec14c7d4f85461faa5a33c279799711a3b5b2a9e3b71cfb",

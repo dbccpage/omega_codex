@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "1ce291a208bab51697557e1760ef0da178e5657177b258d3c908ed23bc6ee40c",
+      "content_sha256": "5dad07e85e0ff32b4260294c657489393e9b67a9157b80fd9305f76bc045d69c",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0550_wdp_succession_strict_order.md",
       "role": "document_reference"

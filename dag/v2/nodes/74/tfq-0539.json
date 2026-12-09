@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/RetentionAndRefusal.lean",
+      "file": "fm/lean/AnomalonCosmos/loose_files/RetentionAndRefusal.lean",
       "kind": "lean_decl",
       "module": "RetentionAndRefusal",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/retention_and_refusal_verification.json",
@@ -52,7 +52,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -60,21 +60,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "36102bcb2990f5c7909ca6a4cabd5b2671bb4005ccd5a49a5811d34971e1ec95",
+      "content_sha256": "73468dc38ba045e4c6c88d565a04d6394d0c4bc790bf7a86157f4cdd08543ac7",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0539_wdp_seven_witness_roles.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f47dd821093bcd989ae8583e2c24eb363524dc18bbeecd51e67bddc331e72305",
       "kind": "local_disk",
-      "path": "code/rust/wdp/chapters/ch02_residuals_witness.rs",
+      "path": "code/rust/src/wdp/chapters/ch02_residuals_witness.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -113,7 +112,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Seven distinct witness roles govern the retention and refusal hierarchy, ensuring nonreified data preservation under duplication.",
   "statement_sha256": "3508df4fd7dac4f6481879dafecd333761eeb2808b7fb68302f5df9fc56e2175",

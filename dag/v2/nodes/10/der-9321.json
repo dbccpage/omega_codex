@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3DischargeTwentieth.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3DischargeTwentieth.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3DischargeTwentieth",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_twentieth.json",
@@ -28,13 +28,13 @@
       "target": "test:h3_discharge_twentieth"
     },
     {
-      "content_sha256": "fe42cfc56f6522ab74caf096ecd24b35ccdbe7dd2deb47d92a6b063885c6a338",
+      "content_sha256": "464dbe4d49ac87a218d2a3c66da77a957b84dc19319b3e257d91837a537e0076",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9321_twentieth.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"
@@ -62,7 +62,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the twentieth pin carrier, two orders of add-term 2, add-term 3, and add assertion 1 r 0 end at one state whose added count is 3, and a removal followed by an identification diverges from that added count. Task: compare the two orders and the removal-identification path. Comparison class: the six orders explored by the shipped breadth-first search, and the two-step removal path. Cost: the added count.",
   "statement_sha256": "e2bad329f9f4fea8dbede43db3fe27d2e1dab0bc2e1e196f62c874222e20e02a",
