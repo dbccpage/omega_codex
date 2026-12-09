@@ -33,3 +33,12 @@ import FiniteQM
 #print axioms c4_coboundary_same_class
 #print axioms chsh_ladder_squared_exact
 #print axioms pr_box_scaled_16_tight
+#print axioms zsqrt2_conj_add
+#print axioms zsqrt2_conj_mul
+#print axioms zsqrt2_conj_fixes_rational
+#print axioms dw_countermodel_norm_sum
+#print axioms slit_visibility_duality_polynomial
+#print axioms slit_pythagorean_9_1_10
+#print axioms slit_noisy_attenuation_gap
+#print axioms eraser_marginals_sum_flat
+#print axioms coherent_reversal_restores_offdiag

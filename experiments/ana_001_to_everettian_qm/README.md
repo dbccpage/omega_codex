@@ -1,3 +1,5 @@
+Status: CONSOLIDATED INTO 010_theory_of_finite_quantum_mechanics
+
 # Everett and many-worlds: two-route sheets, measurement, records, and reviews
 
 ## Two routes, one exit, and a record

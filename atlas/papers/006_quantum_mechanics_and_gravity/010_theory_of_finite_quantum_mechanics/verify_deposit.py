@@ -203,7 +203,7 @@ def check_hygiene_and_licenses() -> list[str]:
         rights_ids = {r.get("id") for r in meta.get("rights", []) if isinstance(r, dict)}
         if not {"cc-by-4.0", "polyform-noncommercial-1.0.0"}.issubset(rights_ids):
             errors.append(f"zenodo_metadata.json rights missing expected IDs: {sorted(rights_ids)}")
-        if meta.get("version") != "1.1.0":
+        if meta.get("version") != "1.2.0":
             errors.append(f"zenodo_metadata.json version mismatch: {meta.get('version')!r}")
     except (OSError, json.JSONDecodeError) as exc:
         errors.append(f"Invalid zenodo_metadata.json: {exc}")

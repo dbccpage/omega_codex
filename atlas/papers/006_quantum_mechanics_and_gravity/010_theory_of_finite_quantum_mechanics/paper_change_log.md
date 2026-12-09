@@ -4,6 +4,19 @@
 
 ---
 
+## Version 1.2.0 — 2026-12-09
+
+Package-local witnesses for field classification, slit complementarity, the eraser, and the generator crosswalk. Claims [TFQM-68] through [TFQM-80] are added. [TFQM-01] through [TFQM-67] are unchanged.
+
+- New modules: `code/python/exact_carriers.py`, `code/python/everettian_deutsch_wallace_control.py`, `code/python/double_slit_complementarity_control.py`, `code/python/wdp_generator_crosswalk_control.py`, `code/tests/test_everett_double_slit_wdp.py`, and `lean4/finite_qm_core/FiniteQM/EverettAndSlit.lean`.
+- `code/rust/finite_qm/src/lib.rs` gains `dw_galois_counterexample`, `double_slit_visibility_duality`, and `quantum_eraser_flat_sum`. `code/rust/finite_qm/tests/witnesses.rs` records the matching tests. A package-local run reported 20 passed tests in that file.
+- `lean4/finite_qm_core/axiom_report.txt` lists 36 audited declarations (24 with no extra axioms, 12 with dependencies). New declarations use only `propext` and `Quot.sound`, or none.
+- Source notes: `docs/sources/u0_to_everettian_qm.md`, `docs/sources/u0_to_finite_qm_wdp.md`, and `docs/sources/u0_to_double_slit.md`. The Everett, double-slit, and finite-QM WDP source trees stay in place. Each README and change log starts with the consolidation status line. Paper citations name those three notes and `code/python/everettian_deutsch_wallace_control.py`. The dynamics tree and the Hamilton–Jacobi tree stay.
+- OWE-3885, OWE-3008, OWE-3067, OWE-3135, OWE-3513, and OWE-4851 stay open. QM_091 is a scope fence. QM_094 / DS-QM094 is a finite overlap statement. DER-24425 and DER-24440 are cited and not re-implemented.
+- AuthorityEffect: None. The world predicate stays outside the arguments of Pred.
+
+---
+
 ## Version 1.0.0-draft — 2026-12-03
 
 ### 1. Consolidated Monograph & Ledger Creation in Archive Band 006
@@ -123,7 +136,7 @@ Sanitized and integrated the `U0 → L1–Hilbert → WDP` reading chains into `
 |---|---|---:|---|---|
 | `ana_001_to_l1_hilbert/07_l1_hilbert_source_map.md` (absorbed; pre-absorption `9,190` B, SHA-256 `e7bb69acb31207178b43d2b1e6249a5bca65abd41fb25d3d64404be43779a0d7`) | [`docs/sources/l1_hilbert_source_map.md`](docs/sources/l1_hilbert_source_map.md) | 9,079 | `55b92a4d98824b54c8acc57cac37e66bfbd5973bff0d1d7b1294d59e9ef49a13` | Replaced absolute host links with repo-relative `dag/derivations/` links and an explicit archival citation for the external adversary note; preserved `QM_122` SHA-256 custody hashes (`f4ef85f405ba846ddf92fd6bbd8fc7aaa86d658c4678b4b841989f2cb97ee004` v0.1.16 vs. `b9fbb3fe96d51eeffa65d4b5fb4bab27ab1a390b0b10a8e11058112f39683938` v0.2.0) and Paper 080 summary. |
 | `ana_001_to_l1_hilbert/ana_001_to_l1_hilbert.md` (absorbed; pre-absorption `7,552` B, SHA-256 `ae3c259695cca7547c152ddb795daaf81719296937a0401c7c7179549872fc22`) | [`docs/sources/u0_to_l1_hilbert.md`](docs/sources/u0_to_l1_hilbert.md) | 7,481 | `a1cd9de95417c5d72c2d9db34543e19f0b5f3cc47a297fdacc01d7bd49e8b3f0` | Adjusted relative links to `experiments/ana_001_to_dynamics/`, `l1_hilbert_source_map.md`, and `u0_to_finite_qm_wdp.md#source-connections-crosswalk`. |
-| [`ana_001_to_finite_qm_wdp.md`](../../../../experiments/ana_001_to_finite_qm_wdp/ana_001_to_finite_qm_wdp.md) | [`docs/sources/u0_to_finite_qm_wdp.md`](docs/sources/u0_to_finite_qm_wdp.md) | 10,148 | `644c094b409ae3a2c6b4b622d92eb65c40296d6b44a9856660a469691169a2b6` | Adjusted relative links to `experiments/ana_001_to_dynamics/` and preserved the full `Source connections crosswalk` (FQM v0.56.0, Proofs 2026-10-26, WDP v2.4.5). |
+| ana_001_to_finite_qm_wdp.md (removed) | [`docs/sources/u0_to_finite_qm_wdp.md`](docs/sources/u0_to_finite_qm_wdp.md) | 10,148 | `644c094b409ae3a2c6b4b622d92eb65c40296d6b44a9856660a469691169a2b6` | Adjusted relative links to `experiments/ana_001_to_dynamics/` and preserved the full `Source connections crosswalk` (FQM v0.56.0, Proofs 2026-10-26, WDP v2.4.5). |
 
 ### 3. R3 (`qm` Package) Pull, Provenance, and Deletion Log
 
@@ -207,7 +220,7 @@ The PDF build now handles small parenthesized matrices, long code identifiers an
 
 ## 2026-12-08 — Monograph Merge (`ana_001_to_everettian_qm`, `ana_001_to_finite_qm_wdp`, `dag/derivations/` Triage, & Containerless Five-Pillar Synthesis; `[TFQM-63]`–`[TFQM-67]`)
 
-- Added [`docs/sources/u0_to_everettian_qm.md`](docs/sources/u0_to_everettian_qm.md) integrating the containerless `'<>'` $\to$ dynamics $\to$ double-slit $\to$ Everettian QM (`EVE-00`–`EVE-07`) $\to$ Finite-QM WDP (`FQW-01`–`FQW-07`) $\to$ Hamilton–Jacobi (`HJ-01`–`HJ-07`) pipeline, and reconciled [`docs/sources/u0_to_finite_qm_wdp.md`](docs/sources/u0_to_finite_qm_wdp.md) against `experiments/ana_001_to_finite_qm_wdp/paper.md` (`FQW-01`–`FQW-07`).
+- Added [`docs/sources/u0_to_everettian_qm.md`](docs/sources/u0_to_everettian_qm.md) integrating the containerless `'<>'` $\to$ dynamics $\to$ double-slit $\to$ Everettian QM (`EVE-00`–`EVE-07`) $\to$ Finite-QM WDP (`FQW-01`–`FQW-07`) $\to$ Hamilton–Jacobi (`HJ-01`–`HJ-07`) pipeline, and reconciled [`docs/sources/u0_to_finite_qm_wdp.md`](docs/sources/u0_to_finite_qm_wdp.md) against the finite-QM WDP working paper (`FQW-01`–`FQW-07`).
 - Merged `[TFQM-63]`–`[TFQM-67]` into [`paper.md`](paper.md), [`paper_claim_ledger.md`](paper_claim_ledger.md) (also fixing the Part 1 header range typo to `TFQM-01`–`TFQM-67`), [`docs/claim_code_map.yaml`](docs/claim_code_map.yaml), and [`code/tests/test_finite_qm_package.py`](code/tests/test_finite_qm_package.py):
   - `[TFQM-63]` (§5.3): Everettian measurement coupling $\Psi'=\sum_i c_i |i\rangle|E_i\rangle|O_i\rangle$, local Gram factor $G_{ij}\langle O_j|O_i\rangle$, coherent reversal vs. record discard, irrational golden-angle Born weights $(5\pm\sqrt{5})/10 \notin \mathbb{Q}$, and $\mathcal{W}\notin\operatorname{args}(\operatorname{Pred})$.
   - `[TFQM-64]` (§7.1): `DER-330` pre-metric exchange character (`ExchangeSignCharacter.lean`, `character_laws_do_not_force_nontrivial`, `no_free_three_involution`, `ZeroSumFree`) and `DER-166` `1,098`-graph two-occupant balance census (`SignedGraphBalance.lean`, `249` forests vs. `672` nonbipartite + `177` bipartite obstructed graphs).

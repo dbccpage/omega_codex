@@ -1,3 +1,5 @@
+Status: CONSOLIDATED INTO 010_theory_of_finite_quantum_mechanics
+
 # Change Log — U0 to Finite QM and WDP (`ana_001_to_finite_qm_wdp`)
 
 **AuthorityEffect:** None.

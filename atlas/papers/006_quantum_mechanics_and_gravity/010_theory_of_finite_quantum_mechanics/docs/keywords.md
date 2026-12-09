@@ -12,3 +12,6 @@
 - Finite Gauge and Gravity Replays
 - Lean 4 Formalization
 - Exact Rational Arithmetic
+- Deutsch-Wallace Field Classification
+- Double-Slit Complementarity
+- Quantum Eraser

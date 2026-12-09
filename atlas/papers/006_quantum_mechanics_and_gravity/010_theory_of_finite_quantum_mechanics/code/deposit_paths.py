@@ -61,14 +61,24 @@ EXCLUDED_SUFFIXES = {
     ".pdb",
 }
 
+PYTHON_EXACT_MODULES = (
+    "code/python/exact_carriers.py",
+    "code/python/everettian_deutsch_wallace_control.py",
+    "code/python/double_slit_complementarity_control.py",
+    "code/python/wdp_generator_crosswalk_control.py",
+)
+
 STANDALONE_PYTHON_CONTROLS = (
+    "code/python/double_slit_complementarity_control.py",
     "code/python/electroweak_dfm_weinberg_control.py",
+    "code/python/everettian_deutsch_wallace_control.py",
     "code/python/finite_qm_expressibility_and_measurement_control.py",
     "code/python/four_wall_reconstruction_and_operad_control.py",
     "code/python/nonabelian_dfm_control.py",
     "code/python/observer_qm_witness.py",
     "code/python/pauli_spin_statistics_graph_control.py",
     "code/python/symanzik_two_forest_bphz_control.py",
+    "code/python/wdp_generator_crosswalk_control.py",
 )
 
 STANDALONE_RUST_CONTROLS = (

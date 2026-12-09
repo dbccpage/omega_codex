@@ -37,3 +37,35 @@ Companion to [`paper.md`](../paper.md) and [`paper_claim_ledger.md`](../paper_cl
 33. *Deterministic Polynomial Factorization over Prime Fields* (`142-01`), analyzed in [`experiments/rsabreak/paper.md`](../../../../../experiments/rsabreak/paper.md) and [`ContainerlessFactoringKernel.lean`](../../../../../experiments/rsabreak/lean4/ContainerlessFactoringKernel.lean) (`openai/math` archive: <https://github.com/openai/math>).
 34. J. H. Carroll, *Factoring Under Finite Witness Reconstruction*, [`experiments/rsabreak/paper.md`](../../../../../experiments/rsabreak/paper.md), alongside [`005_majorana/README.md`](../../005_majorana/README.md), [`004_sign_problem_fermions/README.md`](../../004_sign_problem_fermions/README.md), and [Omega Codex TFQM archive](https://github.com/dbccpage/theory_of_finite_quantum_mechanics).
 35. V. Chandrasekaran, *An algebraic quantization of gravity from the null cone*, [arXiv:2611.34924](https://arxiv.org/abs/2611.34924) (2026), replayed in [`null_cone_replay/README.md`](../../../../../code/rust/sciences/physics/relativity/null_cone_replay/README.md).
+36. D. Deutsch, “Quantum Theory of Probability and Decisions,” *Proc. R. Soc. A* **455**, 3129 (1999), [doi:10.1098/rspa.1999.0443](https://doi.org/10.1098/rspa.1999.0443). Full text not ingested; Supplied.
+37. D. Wallace, *The Emergent Multiverse*, Oxford University Press (2012). Full text not ingested; Supplied.
+38. C. T. Sebens and S. M. Carroll, “Self-Locating Uncertainty and the Origin of Probability in Everettian Quantum Mechanics” (2018), [arXiv:1405.7577](https://arxiv.org/abs/1405.7577). Full text not ingested; Supplied.
+39. B.-G. Englert, “Fringe Visibility and Which-Way Information: An Inequality,” *Phys. Rev. Lett.* **77**, 2154 (1996), [doi:10.1103/PhysRevLett.77.2154](https://doi.org/10.1103/PhysRevLett.77.2154). Full text not ingested; Supplied.
+40. M. O. Scully, B.-G. Englert, and H. Walther, “Quantum optical tests of complementarity,” *Nature* **351**, 111 (1991). Full text not ingested; Supplied.
+41. E. P. Storey, S. M. Tan, M. J. Collett, and D. F. Walls, “Path detection and the uncertainty principle,” *Nature* **367**, 626 (1994). Full text not ingested; Supplied.
+42. Y.-H. Kim, R. Yu, S. P. Kulik, Y. Shih, and M. O. Scully, “Delayed choice quantum eraser,” *Phys. Rev. Lett.* **84**, 1 (2000), [arXiv:quant-ph/9903047](https://arxiv.org/abs/quant-ph/9903047). Full text not ingested; Supplied.
+43. G. Jaeger, A. Shimony, and L. Vaidman, “Two interferometric complementarities,” *Phys. Rev. A* **51**, 54 (1995). Full text not ingested; Supplied.
+44. J. Lamperti, “On the isometries of certain function-spaces,” *Pacific J. Math.* **8**, 459 (1958). Full text not ingested; Supplied.
+45. C.-K. Li and W. So, linear isometries of ell-to-the-q spaces (1994). Page and DOI not re-verified; full text not ingested; Supplied.
+46. M.-O. Renou, D. Trillo, M. Weilenmann, T. P. Le, A. Tavakoli, N. Gisin, A. Acín, and M. Navascués, “Quantum theory based on real numbers can be experimentally falsified,” *Nature* **600**, 625 (2021), [arXiv:2101.10873](https://arxiv.org/abs/2101.10873). Full text not ingested; Supplied.
+47. S. Donadi and coauthors, underground test of the Diósi–Penrose model (2021). Page and DOI not re-verified; full text not ingested; Supplied.
+48. F. Dowker and A. Kent, “On the consistent histories approach to quantum mechanics” (1996). Full text not ingested; Supplied.
+49. J. Cotler, G. Penington, and D. Ranard, quantum mereology (2019). Full text not ingested; Supplied.
+50. K.-W. Bong and coauthors, a Local Friendliness no-go theorem (2020). Full text not ingested; Supplied.
+51. A. Bassi, K. Lochan, S. Satin, T. P. Singh, and H. Ulbricht, collapse-model review (2013). Full text not ingested; Supplied.
+52. J. Oppenheim, a postquantum theory of classical gravity (2023). Full text not ingested; Supplied.
+53. E. C. G. Stueckelberg, quantum theory in real Hilbert space (1960). Full text not ingested; Supplied.
+54. A. L. G. Mandolesi, [arXiv:1504.05259](https://arxiv.org/abs/1504.05259). Full text not ingested; Supplied.
+55. A. M. Steane, a quantum-information reading of Everett (2003). Full text not ingested; Supplied.
+56. D. Deutsch, “The logic of experimental tests, particularly of Everettian quantum theory,” [arXiv:1508.02048](https://arxiv.org/abs/1508.02048) (2016). Full text not ingested; Supplied.
+57. T. Banks, [arXiv:2001.07662](https://arxiv.org/abs/2001.07662) (2020), cited for the remark that the Gaussian rationals are not the complex numbers. Full text not ingested; Supplied.
+58. J. Tolar, [arXiv:1411.6390](https://arxiv.org/abs/1411.6390) (2014). Full text not ingested; Supplied.
+59. S. Gogioso, [arXiv:1709.09772](https://arxiv.org/abs/1709.09772) (2017). Full text not ingested; Supplied.
+60. N. Ormrod and J. Barrett, [arXiv:2401.18005](https://arxiv.org/abs/2401.18005) (2024). Full text not ingested; Supplied.
+61. C. Marletto and V. Vedral, [arXiv:2410.07262](https://arxiv.org/abs/2410.07262) (2024). Full text not ingested; Supplied.
+62. D. Ben-Zvi, A. Ma, and M. Reyes, [arXiv:1509.03618](https://arxiv.org/abs/1509.03618) (2017), as named in the integration brief. Full text not ingested; Supplied.
+63. C. Budroni, A. Cabello, O. Gühne, M. Kleinmann, and J.-Å. Larsson, [arXiv:2102.13036](https://arxiv.org/abs/2102.13036) (2022). Full text not ingested; Supplied.
+64. Chardonnet and coauthors, *Logical Methods in Computer Science* (2025). Full text not ingested; Supplied.
+65. M. P. Müller, law-without-law constructions (2021). Full text not ingested; Supplied.
+66. D. Deutsch and C. Marletto (2026). Full text not ingested; Supplied.
+67. Jaswal (2026). Full text not ingested; Supplied.

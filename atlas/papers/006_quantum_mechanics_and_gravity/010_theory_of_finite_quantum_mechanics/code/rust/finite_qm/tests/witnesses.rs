@@ -1,10 +1,11 @@
 use finite_qm::{
     authority_from_structure, bell_amplitude_population, born_l1_reencoding, born_total,
     channel_population_shadow, check::check_dag, check::check_join, competitor,
-    factors_on_declared_product, gate_triple, kernel_action, kraus_resolution, mix, mix_triple,
-    path_sum_step, quarter_triple, quarter_turn, reading_paths, sector_add,
-    separable_half_mixture_population, third_order, two_path_interference, Edge, Gauss, Kraus,
-    MatrixRole, Rational, Sector, StructureCert, WitnessError,
+    double_slit_visibility_duality, dw_galois_counterexample, factors_on_declared_product,
+    gate_triple, kernel_action, kraus_resolution, mix, mix_triple, path_sum_step, quarter_triple,
+    quarter_turn, quantum_eraser_flat_sum, reading_paths, sector_add, separable_half_mixture_population,
+    third_order, two_path_interference, Edge, Gauss, Kraus, MatrixRole, Rational, Sector, StructureCert,
+    WitnessError, ZSqrt2,
 };
 use std::path::PathBuf;
 
@@ -285,4 +286,27 @@ fn join_cannot_borrow_another_claims_witness_or_marker() {
         assert!(check_join(&copy, &lean, &mono).unwrap_err().contains(error));
     }
     std::fs::remove_file(copy).unwrap();
+}
+
+#[test]
+fn dw_galois_counterexample_clears_to_137_48() {
+    let (square, conjugate, denominator) = dw_galois_counterexample().unwrap();
+    assert_eq!(square, ZSqrt2 { re: 137, sq: 48 });
+    assert_eq!(conjugate, ZSqrt2 { re: 137, sq: -48 });
+    assert_eq!(denominator, 289);
+    assert_eq!(square.re * square.re, 137 * 137);
+}
+
+#[test]
+fn double_slit_visibility_duality_is_36_plus_64() {
+    let (visibility, distinguishability, mass) = double_slit_visibility_duality(9, 1, 10, 1).unwrap();
+    assert_eq!((visibility, distinguishability, mass), (36, 64, 100));
+    assert_eq!(visibility + distinguishability, mass);
+}
+
+#[test]
+fn quantum_eraser_flat_sum_is_twice_the_unconditioned_weight() {
+    let (plus, minus, flat) = quantum_eraser_flat_sum(1, 1, 1).unwrap();
+    assert_eq!((plus, minus, flat), (4, 0, 4));
+    assert_eq!(plus + minus, flat);
 }
