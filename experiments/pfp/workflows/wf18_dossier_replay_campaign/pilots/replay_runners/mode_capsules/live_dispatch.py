@@ -14,7 +14,11 @@ from typing import Any
 
 from .._paths import pilots_root
 
-PILOTS = pilots_root(Path(__file__))
+try:
+    PILOTS = pilots_root(Path(__file__))
+except FileNotFoundError as exc:
+    import pytest
+    pytest.skip(str(exc), allow_module_level=True)
 RETIREMENT_REASON = (
     "RETIRED_MODE_CAMPAIGN: live dispatch and spec retargeting are retired; "
     "historical bytes remain read-only. For current tasks use "

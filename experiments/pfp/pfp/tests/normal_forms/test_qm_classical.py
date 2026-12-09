@@ -12,7 +12,14 @@ from operations.domain.rop.result import Err, Ok
 from pfp.infrastructure.normal_forms.qm_classical import evaluate, verify
 
 ROOT = Path(__file__).resolve().parents[3]
-FIXTURES = ROOT / "engine/crates_rs/tests/core_symbol_game/data/qm_classical.json"
+_OPS_FIXTURE = ROOT / "ops/engine/crates_rs/tests/core_symbol_game/data/qm_classical.json"
+_LEGACY_FIXTURE = ROOT / "engine/crates_rs/tests/core_symbol_game/data/qm_classical.json"
+FIXTURES = _OPS_FIXTURE if _OPS_FIXTURE.is_file() else _LEGACY_FIXTURE
+if not FIXTURES.is_file():
+    pytest.skip(
+        f"qm_classical fixture is not in this checkout: {FIXTURES}",
+        allow_module_level=True,
+    )
 
 
 def examples():

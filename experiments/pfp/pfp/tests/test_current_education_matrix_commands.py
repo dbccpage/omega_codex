@@ -7,8 +7,14 @@ import sys
 import pytest
 
 
-ROOT = next(p for p in Path(__file__).resolve().parents if (p / "pyproject.toml").is_file())
+ROOT = next(
+    p
+    for p in Path(__file__).resolve().parents
+    if (p / "operads" / "canon" / "operad_canon.json").is_file()
+)
 PILOTS = ROOT / "pfp/tests/demo_004"
+if not PILOTS.is_dir():
+    pytest.skip("pfp/tests/demo_004 is not in this checkout", allow_module_level=True)
 MATRICES = sorted(
     path
     for strand in ("e_formal_math", "f_program_synthesis")

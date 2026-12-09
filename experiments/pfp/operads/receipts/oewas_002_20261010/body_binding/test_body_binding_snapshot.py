@@ -35,7 +35,9 @@ from operads.infrastructure.typed_contract_compiler import (
 )
 
 ROOT = next(
-    path for path in Path(__file__).resolve().parents if (path / "pyproject.toml").is_file()
+    path
+    for path in Path(__file__).resolve().parents
+    if (path / "operads" / "canon" / "operad_canon.json").is_file()
 )
 EFFECTS = frozenset({"read_subject", "emit_finding"})
 TREE = PlanNodeV01("adversary-claim-audit", ((0, PlanNodeV01("adversary-scope-falsifier")),))

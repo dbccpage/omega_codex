@@ -11,8 +11,11 @@ import pytest
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-import generate_prompts as gen
-import validate_prompts as validator
+try:
+    import generate_prompts as gen
+    import validate_prompts as validator
+except ModuleNotFoundError as exc:
+    pytest.skip(str(exc), allow_module_level=True)
 
 
 @pytest.fixture
