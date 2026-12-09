@@ -78,6 +78,14 @@ def closedGap : H1Schedule :=
   { delta0 := 2, sigmaV := 2, gammaNum := 1, gammaDen := 1
     tauNum := 1, tauDen := 4, snrNum := 3, snrDen := 1, length := 3 }
 
+def zeroGamma : H1Schedule := { quarter with gammaDen := 0 }
+
+def zeroTau : H1Schedule := { quarter with tauDen := 0 }
+
+def zeroSnr : H1Schedule := { quarter with snrDen := 0 }
+
+def lengthZero : H1Schedule := { quarter with length := 0 }
+
 theorem quarter_gap_meets_exposure :
     residualGap quarter > 0 ∧ leftCleared quarter ≤ rightCleared quarter := by
   decide
@@ -86,20 +94,69 @@ theorem sixteenth_gap_misses_exposure :
     residualGap sixteenth > 0 ∧ ¬ (leftCleared sixteenth ≤ rightCleared sixteenth) := by
   decide
 
-theorem quarter_domination_differs_from_sixteenth :
-    expDominatedByExposure quarter ≠ expDominatedByExposure sixteenth := by
+theorem quarter_is_exposure_dominated :
+    expDominatedByExposure quarter = true := by
   decide
 
-theorem low_snr_line_differs_from_its_exposure_comparison :
-    snrNotAboveDeclaredLine lowSnr ≠ expDominatedByExposure lowSnr := by
+theorem sixteenth_is_not_exposure_dominated :
+    expDominatedByExposure sixteenth = false := by
+  decide
+
+theorem quarter_stop_holds :
+    h1SufficientStop quarter = true := by
+  decide
+
+theorem sixteenth_stop_fails :
+    h1SufficientStop sixteenth = false := by
+  decide
+
+theorem low_snr_hits_the_declared_line :
+    snrNotAboveDeclaredLine lowSnr = true ∧
+      residualGap lowSnr > 0 ∧ lowSnr.delta0 > 0 ∧ exposureDen lowSnr > 0 := by
+  decide
+
+theorem low_snr_is_not_exposure_domination :
+    expDominatedByExposure lowSnr = false := by
+  decide
+
+theorem closed_gap_has_no_positive_residual :
+    noPositiveResidual closedGap = true := by
   decide
 
 theorem closed_gap_is_not_exposure_domination :
-    noPositiveResidual closedGap ≠ expDominatedByExposure closedGap := by
+    expDominatedByExposure closedGap = false := by
   decide
 
-theorem sixteenth_stop_differs_from_quarter_stop :
-    h1SufficientStop sixteenth ≠ h1SufficientStop quarter := by
+theorem closed_gap_snr_line_is_false :
+    snrNotAboveDeclaredLine closedGap = false := by
+  decide
+
+theorem closed_gap_stops_on_the_residual_arm :
+    h1SufficientStop closedGap = true := by
+  decide
+
+theorem low_snr_residual_is_positive :
+    noPositiveResidual lowSnr = false := by
+  decide
+
+theorem low_snr_stops_on_the_line :
+    h1SufficientStop lowSnr = true := by
+  decide
+
+theorem zero_gamma_den_blocks_domination :
+    exposureDen zeroGamma = 0 ∧ expDominatedByExposure zeroGamma = false := by
+  decide
+
+theorem zero_tau_den_blocks_domination :
+    zeroTau.tauDen = 0 ∧ expDominatedByExposure zeroTau = false := by
+  decide
+
+theorem zero_snr_den_trips_the_line :
+    zeroSnr.snrDen = 0 ∧ snrNotAboveDeclaredLine zeroSnr = true := by
+  decide
+
+theorem length_zero_misses_exposure :
+    lengthZero.length = 0 ∧ expDominatedByExposure lengthZero = false := by
   decide
 
 /-- Decoder/cooling account. `repairSlots` is `(d - 1) / 2` on `Nat`, the same
@@ -140,16 +197,37 @@ def d7Heavy : H2Account :=
 def coolShort : H2Account :=
   { n := 4, d := 31, bDec := 100, lambdaBurst := 0, depth := 5, pCool := 1 }
 
-theorem distance_two_burst_margin_differs_from_idle :
-    decoderMargin d2Burst ≠ decoderMargin d2Idle := by
+theorem repair_slots_on_distance_two :
+    repairSlots d2Burst = 0 := by
   decide
 
-theorem idle_d31_stop_differs_from_heavy_d7 :
-    h2SufficientStop d31Idle ≠ h2SufficientStop d7Heavy := by
+theorem repair_slots_on_idle_d31 :
+    repairSlots d31Idle = 15 := by
   decide
 
-theorem cooling_short_differs_from_its_decoder_margin :
-    decide (coolingMargin coolShort < 0) ≠ decide (decoderMargin coolShort < 0) := by
+theorem decoder_margin_on_distance_two_burst :
+    decoderMargin d2Burst = -8 := by
+  decide
+
+theorem decoder_margin_on_distance_two_idle :
+    decoderMargin d2Idle = 0 := by
+  decide
+
+theorem idle_distance_two_does_not_stop :
+    h2SufficientStop d2Idle = false := by
+  decide
+
+theorem idle_d31_does_not_stop :
+    h2SufficientStop d31Idle = false := by
+  decide
+
+theorem heavy_d7_stops :
+    h2SufficientStop d7Heavy = true := by
+  decide
+
+theorem cooling_short_stops_on_cooling :
+    coolingMargin coolShort < 0 ∧ ¬ (decoderMargin coolShort < 0) ∧
+      h2SufficientStop coolShort = true := by
   decide
 
 def bit (b : Bool) : Nat := if b then 1 else 0
@@ -162,19 +240,34 @@ def parity3 (a b c : Bool) : Bool := xor (xor a b) c
 def certificateHolds (claimedWeight : Nat) (claimedOdd : Bool) (a b c : Bool) : Bool :=
   weight3 a b c == claimedWeight && parity3 a b c == claimedOdd
 
+theorem this_plant_accepts_the_unflipped_certificate :
+    certificateHolds 1 true true false false = true := by
+  decide
+
 theorem this_plant_rejects_the_stale_certificate_after_one_flip :
-    certificateHolds 1 true true false false
-      ≠ certificateHolds 1 true false false false := by
+    certificateHolds 1 true false false false = false := by
+  decide
+
+theorem weight_match_with_parity_mismatch_fails :
+    certificateHolds 1 false true false false = false := by
+  decide
+
+theorem parity_match_with_weight_mismatch_fails :
+    certificateHolds 1 false true true false = false := by
   decide
 
 def evenWeight (a b : Bool) : Bool := (bit a + bit b) % 2 == 0
 
-theorem one_flip_changes_this_even_weight :
-    evenWeight false false ≠ evenWeight true false := by
+theorem even_weight_on_both_false :
+    evenWeight false false = true := by
   decide
 
-theorem double_flip_preserves_this_even_weight :
-    evenWeight false false = evenWeight true true := by
+theorem even_weight_on_both_true :
+    evenWeight true true = true := by
+  decide
+
+theorem even_weight_on_one_true :
+    evenWeight true false = false := by
   decide
 
 end QcLimitsSchedules
