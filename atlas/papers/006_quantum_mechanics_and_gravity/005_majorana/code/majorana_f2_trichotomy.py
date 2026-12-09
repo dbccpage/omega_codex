@@ -18,7 +18,9 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from enum import Enum
-from typing import Dict, List, Optional, Tuple
+from fractions import Fraction
+from collections import deque
+from typing import Dict, List, Optional, Sequence, Tuple
 import numpy as np
 
 
@@ -158,6 +160,50 @@ class GF2Matrix:
         for r, col in pivots:
             sol[col] = m[r][self.cols]
         return np.asarray(sol, dtype=int)
+
+    def transpose(self) -> GF2Matrix:
+        if self.rows == 0:
+            return GF2Matrix(rows=self.cols, cols=0, data=tuple(() for _ in range(self.cols)))
+        transposed = tuple(
+            tuple(self.data[r][c] for r in range(self.rows))
+            for c in range(self.cols)
+        )
+        return GF2Matrix(rows=self.cols, cols=self.rows, data=transposed)
+
+    def kernel_basis(self) -> List[Tuple[int, ...]]:
+        """Exact basis of ker(self) over GF(2) via RREF."""
+        m = [list(r) for r in self.data]
+        row = 0
+        pivots: List[Tuple[int, int]] = []
+        pivot_cols = set()
+        for col in range(self.cols):
+            piv = None
+            for r in range(row, self.rows):
+                if m[r][col] == 1:
+                    piv = r
+                    break
+            if piv is None:
+                continue
+            m[row], m[piv] = m[piv], m[row]
+            pivots.append((row, col))
+            pivot_cols.add(col)
+            for r in range(self.rows):
+                if r != row and m[r][col] == 1:
+                    for c in range(self.cols):
+                        m[r][c] ^= m[row][c]
+            row += 1
+            if row == self.rows:
+                break
+        basis: List[Tuple[int, ...]] = []
+        for free in range(self.cols):
+            if free in pivot_cols:
+                continue
+            vec = [0] * self.cols
+            vec[free] = 1
+            for r, pcol in pivots:
+                vec[pcol] = m[r][free]
+            basis.append(tuple(vec))
+        return basis
 
 
 @dataclass
@@ -408,3 +454,414 @@ def verify_norm_equivalence(vector: np.ndarray | List[int]) -> bool:
         if lp_norm_pow != wt:
             return False
     return True
+
+
+@dataclass(frozen=True)
+class Phi1LpDualReceipt:
+    """
+    Certified exact rational LP lower bound + dual witness for Phi_1([r]) over GF(2).
+    AuthorityEffect: None.
+    """
+    lp_lower_bound: Fraction
+    lp_ceiling: int
+    coset_upper_bound: int
+    coset_search_exact: bool
+    lp_certifies_exact: bool
+    exact_gap: Fraction
+    duality_gap: Fraction
+    dual_y: Tuple[Fraction, ...]
+    dual_edge_weights: Tuple[Fraction, ...]
+    cut_cycles: Tuple[Tuple[int, ...], ...]
+    primal_omega: Tuple[Fraction, ...]
+    dual_verified: bool
+    authority_effect: str = "None"
+
+
+def _fraction_ceil(val: Fraction) -> int:
+    if val <= 0:
+        return 0
+    return (val.numerator + val.denominator - 1) // val.denominator
+
+
+def _gf2_dot(a: Sequence[int], b: Sequence[int]) -> int:
+    acc = 0
+    for x, y in zip(a, b):
+        acc ^= (x & 1) & (y & 1)
+    return acc & 1
+
+
+def _shortest_odd_cycle_for_edge(
+    edge_idx: int,
+    endpoints: List[Tuple[int, int]],
+    adj: List[List[Tuple[int, int]]],
+    bits: List[int],
+    num_edges: int,
+) -> Optional[Tuple[int, ...]]:
+    u, v = endpoints[edge_idx]
+    target_parity = 1 ^ bits[edge_idx]
+    num_v = len(adj)
+    visited = [[False, False] for _ in range(num_v)]
+    parent: List[List[Optional[Tuple[int, int, int]]]] = [[None, None] for _ in range(num_v)]
+    visited[u][0] = True
+    queue: deque[Tuple[int, int]] = deque([(u, 0)])
+    while queue:
+        curr, par = queue.popleft()
+        if curr == v and par == target_parity:
+            cycle = [0] * num_edges
+            cycle[edge_idx] = 1
+            node, p = curr, par
+            while node != u or p != 0:
+                prev_info = parent[node][p]
+                assert prev_info is not None
+                prev_node, prev_p, e_id = prev_info
+                cycle[e_id] ^= 1
+                node, p = prev_node, prev_p
+            return tuple(cycle)
+        for nxt, e_id in adj[curr]:
+            if e_id == edge_idx:
+                continue
+            nxt_p = par ^ bits[e_id]
+            if not visited[nxt][nxt_p]:
+                visited[nxt][nxt_p] = True
+                parent[nxt][nxt_p] = (curr, par, e_id)
+                queue.append((nxt, nxt_p))
+    return None
+
+
+def extract_odd_parity_cycles(
+    d0: GF2Matrix,
+    residual: np.ndarray | Sequence[int],
+    d1: Optional[GF2Matrix] = None,
+) -> List[Tuple[int, ...]]:
+    """
+    Collects GF(2) dual-kernel cycles c in ker(d0^T) with <c, residual> = 1 (mod 2).
+    """
+    bits = _vector_bits(residual)
+    if len(bits) != d0.rows:
+        raise ValueError(f"Residual length {len(bits)} != d0 rows {d0.rows}")
+
+    d0_t = d0.transpose()
+    kernel_basis = d0_t.kernel_basis()
+    seen: set[Tuple[int, ...]] = set()
+    cycles: List[Tuple[int, ...]] = []
+
+    def _maybe_add(vec: Sequence[int]) -> None:
+        t = tuple(int(x) & 1 for x in vec)
+        if len(t) != d0.rows or sum(t) == 0:
+            return
+        if _gf2_dot(t, bits) != 1:
+            return
+        if any(b != 0 for b in d0_t.matvec(t).tolist()):
+            return
+        if t not in seen:
+            seen.add(t)
+            cycles.append(t)
+
+    if d1 is not None and d1.cols == d0.rows:
+        for row in d1.data:
+            _maybe_add(row)
+
+    odd_anchor: Optional[Tuple[int, ...]] = None
+    for b in kernel_basis:
+        if _gf2_dot(b, bits) == 1:
+            odd_anchor = b
+            _maybe_add(b)
+    if odd_anchor is not None:
+        for b in kernel_basis:
+            if _gf2_dot(b, bits) == 0:
+                _maybe_add([x ^ y for x, y in zip(b, odd_anchor)])
+
+    # For graph incidence complexes (each row of d0 has weight 2), collect shortest odd-parity cycles.
+    if d0.rows > 0 and all(sum(row) == 2 for row in d0.data):
+        endpoints: List[Tuple[int, int]] = []
+        adj: List[List[Tuple[int, int]]] = [[] for _ in range(d0.cols)]
+        for e_idx, row in enumerate(d0.data):
+            verts = [idx for idx, val in enumerate(row) if val == 1]
+            u, v = verts[0], verts[1]
+            endpoints.append((u, v))
+            adj[u].append((v, e_idx))
+            adj[v].append((u, e_idx))
+        for e_idx in range(d0.rows):
+            cyc = _shortest_odd_cycle_for_edge(e_idx, endpoints, adj, bits, d0.rows)
+            if cyc is not None:
+                _maybe_add(cyc)
+
+    # For small dual-kernel spaces, enumerate all odd-parity cycles for tightest LP relaxation.
+    if len(kernel_basis) <= 7:
+        k_dim = len(kernel_basis)
+        for mask in range(1, 1 << k_dim):
+            comb = [0] * d0.rows
+            for bit_idx in range(k_dim):
+                if (mask >> bit_idx) & 1:
+                    row_b = kernel_basis[bit_idx]
+                    for e in range(d0.rows):
+                        comb[e] ^= row_b[e]
+            _maybe_add(comb)
+
+    return cycles
+
+
+def _simplex_pivot(
+    tableau: List[List[Fraction]],
+    cost: List[Fraction],
+    basis: List[int],
+    row: int,
+    col: int,
+) -> None:
+    piv = tableau[row][col]
+    inv = Fraction(1) / piv
+    tableau[row] = [entry * inv for entry in tableau[row]]
+    piv_row = tableau[row]
+    for i, target in enumerate(tableau):
+        if i != row and target[col] != 0:
+            factor = target[col]
+            for j in range(len(target)):
+                target[j] -= factor * piv_row[j]
+    if cost[col] != 0:
+        factor = cost[col]
+        for j in range(len(cost)):
+            cost[j] -= factor * piv_row[j]
+    basis[row] = col
+
+
+def _run_simplex(
+    tableau: List[List[Fraction]],
+    cost: List[Fraction],
+    basis: List[int],
+    eligible: int,
+) -> None:
+    rhs = len(cost) - 1
+    while True:
+        entering = None
+        for j in range(eligible):
+            if cost[j] < 0:
+                entering = j
+                break
+        if entering is None:
+            return
+        leaving = None
+        best_ratio: Optional[Fraction] = None
+        for i, row in enumerate(tableau):
+            coeff = row[entering]
+            if coeff <= 0:
+                continue
+            ratio = row[rhs] / coeff
+            if (
+                leaving is None
+                or ratio < best_ratio
+                or (ratio == best_ratio and basis[i] < basis[leaving])
+            ):
+                leaving = i
+                best_ratio = ratio
+        if leaving is None:
+            raise ValueError("Linear program is unbounded")
+        _simplex_pivot(tableau, cost, basis, leaving, entering)
+
+
+def _solve_standard_min_lp(
+    objective: List[Fraction],
+    constraints: List[List[Fraction]],
+    rhs: List[Fraction],
+) -> Tuple[Fraction, List[Fraction]]:
+    """Exact two-phase Bland-rule rational simplex for min c^T x s.t. Ax = b, x >= 0."""
+    n = len(objective)
+    m = len(constraints)
+    if m == 0:
+        return Fraction(0), [Fraction(0)] * n
+
+    tableau: List[List[Fraction]] = []
+    for i in range(m):
+        row = [Fraction(x) for x in constraints[i]]
+        b = Fraction(rhs[i])
+        if b < 0:
+            b = -b
+            row = [-x for x in row]
+        row.extend([Fraction(0)] * m)
+        row[n + i] = Fraction(1)
+        row.append(b)
+        tableau.append(row)
+    basis = list(range(n, n + m))
+
+    phase1_cost = [Fraction(0)] * (n + m + 1)
+    for row in tableau:
+        for j in range(n):
+            phase1_cost[j] -= row[j]
+        phase1_cost[n + m] -= row[n + m]
+
+    _run_simplex(tableau, phase1_cost, basis, n + m)
+    if phase1_cost[n + m] != 0:
+        raise ValueError("Linear program is infeasible")
+
+    r = 0
+    while r < len(tableau):
+        if basis[r] >= n:
+            pivot_col = next((j for j in range(n) if tableau[r][j] != 0), None)
+            if pivot_col is not None:
+                _simplex_pivot(tableau, phase1_cost, basis, r, pivot_col)
+            else:
+                tableau.pop(r)
+                basis.pop(r)
+                continue
+        r += 1
+
+    for row in tableau:
+        b_val = row.pop()
+        del row[n:]
+        row.append(b_val)
+
+    phase2_cost = [Fraction(c) for c in objective] + [Fraction(0)]
+    for row, basic in zip(tableau, basis):
+        if phase2_cost[basic] != 0:
+            factor = phase2_cost[basic]
+            for j in range(len(phase2_cost)):
+                phase2_cost[j] -= factor * row[j]
+
+    _run_simplex(tableau, phase2_cost, basis, n)
+    x = [Fraction(0)] * n
+    for row, basic in zip(tableau, basis):
+        x[basic] = row[n]
+    return -phase2_cost[n], x
+
+
+def verify_phi1_lp_dual_witness(
+    d0: GF2Matrix,
+    residual: np.ndarray | Sequence[int],
+    cut_cycles: Sequence[Sequence[int]],
+    dual_y: Sequence[Fraction],
+    primal_omega: Sequence[Fraction],
+) -> Tuple[bool, Fraction, Tuple[Fraction, ...]]:
+    """
+    Independently verifies an exact rational primal-dual witness for the GF(2) odd-cut LP:
+    - Each cut c_i is in ker_{F2}(d0^T) and <c_i, residual> = 1 (mod 2).
+    - y >= 0, omega >= 0, C omega >= 1.
+    - z = C^T y satisfies 0 <= z_e <= 1 (so ||z||_inf <= 1).
+    - Exact zero duality gap: sum(y) == sum(omega).
+    """
+    bits = _vector_bits(residual)
+    num_edges = d0.rows
+    if len(bits) != num_edges or len(primal_omega) != num_edges or len(cut_cycles) != len(dual_y):
+        return False, Fraction(0), ()
+
+    d0_t = d0.transpose()
+    z_vec = [Fraction(0)] * num_edges
+    omega_q = []
+    for w in primal_omega:
+        if isinstance(w, (float, bool)):
+            raise TypeError("LP witness coordinates cannot be floats or booleans")
+        wq = Fraction(w)
+        if wq < 0:
+            return False, Fraction(0), ()
+        omega_q.append(wq)
+
+    for c_row, y_val in zip(cut_cycles, dual_y):
+        if isinstance(y_val, (float, bool)):
+            raise TypeError("Dual multipliers cannot be floats or booleans")
+        yq = Fraction(y_val)
+        if yq < 0 or len(c_row) != num_edges:
+            return False, Fraction(0), ()
+        c_bits = []
+        for entry in c_row:
+            if isinstance(entry, (float, bool)) or int(entry) not in (0, 1):
+                return False, Fraction(0), ()
+            c_bits.append(int(entry))
+        if any(b != 0 for b in d0_t.matvec(c_bits).tolist()):
+            return False, Fraction(0), ()
+        if _gf2_dot(c_bits, bits) != 1:
+            return False, Fraction(0), ()
+        cut_lhs = sum(omega_q[e] for e in range(num_edges) if c_bits[e] == 1)
+        if cut_lhs < 1:
+            return False, Fraction(0), ()
+        for e in range(num_edges):
+            if c_bits[e] == 1:
+                z_vec[e] += yq
+
+    if any(ze < 0 or ze > 1 for ze in z_vec):
+        return False, Fraction(0), ()
+
+    primal_obj = sum(omega_q, Fraction(0))
+    dual_obj = sum((Fraction(y) for y in dual_y), Fraction(0))
+    if primal_obj != dual_obj:
+        return False, primal_obj - dual_obj, tuple(z_vec)
+    return True, Fraction(0), tuple(z_vec)
+
+
+def certify_coset_weight_lp_dual(
+    cochain: F2CochainComplex,
+    residual: np.ndarray | Sequence[int],
+    budget_max: int = 1_000_000,
+) -> Phi1LpDualReceipt:
+    """
+    Solves the exact rational odd-parity-cut LP relaxation for Phi_1([r]) and compares
+    ceil(Phi_1^LP) against the capped Gray-code coset upper bound Phi_1^bound.
+    """
+    if not cochain.is_nilpotent():
+        raise ValueError("Complex is not nilpotent (d1 * d0 != 0)")
+    bits = _vector_bits(residual)
+    if len(bits) != cochain.n1:
+        raise ValueError(f"Residual length {len(bits)} != {cochain.n1}")
+
+    upper_bound, search_exact = compute_coset_weight(cochain, np.asarray(bits, dtype=int), budget_max=budget_max)
+    cycles = extract_odd_parity_cycles(cochain.d0, bits, cochain.d1)
+    num_edges = cochain.n1
+
+    if not cycles:
+        lp_val = Fraction(0)
+        dual_y: Tuple[Fraction, ...] = ()
+        primal_omega = (Fraction(0),) * num_edges
+        z_vec = (Fraction(0),) * num_edges
+        verified = True
+        duality_gap = Fraction(0)
+    else:
+        num_cuts = len(cycles)
+        # Primal: min sum omega_e s.t. C omega - s = 1, omega >= 0, s >= 0
+        p_obj = [Fraction(1)] * num_edges + [Fraction(0)] * num_cuts
+        p_rows: List[List[Fraction]] = []
+        p_rhs: List[Fraction] = []
+        for i, cyc in enumerate(cycles):
+            row = [Fraction(cyc[e]) for e in range(num_edges)] + [Fraction(0)] * num_cuts
+            row[num_edges + i] = Fraction(-1)
+            p_rows.append(row)
+            p_rhs.append(Fraction(1))
+        primal_obj, p_sol = _solve_standard_min_lp(p_obj, p_rows, p_rhs)
+        primal_omega = tuple(p_sol[:num_edges])
+
+        # Dual: max sum y_i s.t. C^T y + u = 1, y >= 0, u >= 0
+        d_obj = [Fraction(-1)] * num_cuts + [Fraction(0)] * num_edges
+        d_rows: List[List[Fraction]] = []
+        d_rhs: List[Fraction] = []
+        for e in range(num_edges):
+            row = [Fraction(cycles[i][e]) for i in range(num_cuts)] + [Fraction(0)] * num_edges
+            row[num_cuts + e] = Fraction(1)
+            d_rows.append(row)
+            d_rhs.append(Fraction(1))
+        neg_dual_obj, d_sol = _solve_standard_min_lp(d_obj, d_rows, d_rhs)
+        dual_obj = -neg_dual_obj
+        dual_y = tuple(d_sol[:num_cuts])
+        if primal_obj != dual_obj:
+            raise AssertionError(f"Exact rational LP duality gap nonzero: {primal_obj} vs {dual_obj}")
+        lp_val = dual_obj
+        verified, duality_gap, z_vec = verify_phi1_lp_dual_witness(
+            cochain.d0, bits, cycles, dual_y, primal_omega
+        )
+        if not verified:
+            raise AssertionError("Constructed LP dual witness failed independent verification")
+
+    lp_ceil = _fraction_ceil(lp_val)
+    lp_certifies = lp_ceil == upper_bound
+    exact_gap = Fraction(upper_bound) - lp_val
+
+    return Phi1LpDualReceipt(
+        lp_lower_bound=lp_val,
+        lp_ceiling=lp_ceil,
+        coset_upper_bound=upper_bound,
+        coset_search_exact=search_exact,
+        lp_certifies_exact=lp_certifies,
+        exact_gap=exact_gap,
+        duality_gap=duality_gap,
+        dual_y=dual_y,
+        dual_edge_weights=z_vec,
+        cut_cycles=tuple(cycles),
+        primal_omega=primal_omega,
+        dual_verified=verified,
+        authority_effect="None",
+    )

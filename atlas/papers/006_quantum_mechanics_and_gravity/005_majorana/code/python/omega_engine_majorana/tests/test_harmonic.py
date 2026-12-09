@@ -23,10 +23,13 @@ from omega_engine_majorana.carriers.surface_carrier import (
 from omega_engine_majorana.core.gf2_matrix import GF2Matrix
 from omega_engine_majorana.engines.harmonic import (
     L1HarmonicProjection,
+    Phi1LpDualReceipt,
+    certify_coset_weight_lp_dual,
     class_coordinates,
     code_distance,
     h1_basis,
     l1_harmonic_projection,
+    verify_phi1_lp_dual_witness,
 )
 
 
@@ -264,3 +267,48 @@ def test_projection_dataclass_is_frozen() -> None:
     assert isinstance(projection, L1HarmonicProjection)
     with pytest.raises(Exception):
         projection.weight = 99  # type: ignore[misc]
+
+
+def test_lp_dual_certifies_beyond_budget() -> None:
+    """6x6 torus has 2^35 coset elements; LP dual certifies Phi_1 = 6 under budget=16."""
+    carrier, report = build_tetron_array(6, 6, "torus")
+    lam = logical_class_representative(report, axis="column", index=0)
+    receipt = certify_coset_weight_lp_dual(carrier.D0, carrier.D1, lam, budget=16)
+    assert isinstance(receipt, Phi1LpDualReceipt)
+    assert not receipt.coset_search_exact
+    assert receipt.dual_verified
+    assert receipt.duality_gap == 0
+    assert receipt.lp_lower_bound == 6
+    assert receipt.lp_ceiling == 6
+    assert receipt.coset_upper_bound == 6
+    assert receipt.lp_certifies_exact
+    assert receipt.exact_gap == 0
+
+    d0 = GF2Matrix(carrier.D0)
+    alpha = [1 if i % 3 == 0 else 0 for i in range(report.num_mzm)]
+    coboundary = d0.mat_vec_mul(alpha)
+    capped_coboundary = certify_coset_weight_lp_dual(carrier.D0, carrier.D1, coboundary, budget=16)
+    assert capped_coboundary.lp_lower_bound == 0
+    assert capped_coboundary.lp_ceiling == 0
+    assert not capped_coboundary.coset_search_exact
+    assert not capped_coboundary.lp_certifies_exact
+    assert capped_coboundary.exact_gap == capped_coboundary.coset_upper_bound
+
+    small_carrier, small_report = build_tetron_array(3, 3, "torus")
+    small_coboundary = GF2Matrix(small_carrier.D0).mat_vec_mul(
+        [1 if i % 3 == 0 else 0 for i in range(small_report.num_mzm)]
+    )
+    exact_receipt = certify_coset_weight_lp_dual(small_carrier.D0, small_carrier.D1, small_coboundary)
+    assert exact_receipt.lp_lower_bound == 0
+    assert exact_receipt.coset_upper_bound == 0
+    assert exact_receipt.lp_certifies_exact
+
+    # Negative control: dual witness rejecting invalid/exact-coboundary cut fails verification
+    bad_ok, _, _ = verify_phi1_lp_dual_witness(
+        d0,
+        lam,
+        [[1] * report.num_channels],
+        [receipt.lp_lower_bound],
+        receipt.primal_omega,
+    )
+    assert not bad_ok

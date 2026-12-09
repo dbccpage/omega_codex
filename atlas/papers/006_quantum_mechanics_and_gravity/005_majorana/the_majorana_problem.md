@@ -136,7 +136,7 @@ then the experimental protocol cannot discriminate between:
 - A genuine topologically protected degenerate ground state manifold, and
 - A trivial non-topological low-energy Andreev bound state (ABS) localized near the wire junction.
 
-In the CODA verification taxonomy, this obstruction is classified as `DETECTOR_INADEQUATE`. Asserting topological protection on the basis of $M(\rho)$ alone constitutes an invalid realization projection.
+In the CODA verification taxonomy, this obstruction is classified as `DETECTOR_INADEQUATE`. Asserting topological protection on the basis of $M(\rho)$ alone constitutes an invalid realization projection. Executable finite-carrier audits (`DetectorAdequacyAudit.audit_measurement_map` and `DetectorAdequacyAudit.audit_kitaev_ring_twist` in Python; `dual_observer::audit_measurement_map_q` and `audit_kitaev_ring_twist` in Rust; and `kernel_blocks_linear_decoder` / `augmented_probe_separates` in `lean4/MajoranaExactWitnesses.lean` alongside `MajoranaReadoutObstructions.lean`) check exact kernel membership $M(\rho_1 - \rho_2) = 0$ and verify separation once an independent loop or boundary-twist observable is supplied. Physical hardware realization Terms (`QM_212-C1`) remain open external Terms.
 
 ### 3.3 Hardware Narrative Quarantine (Claim `MAJ-C10`)
 
@@ -287,6 +287,7 @@ On finite lattices of rank $k = \operatorname{rank}(d_0)$, exact exhaustive eval
 - A Gray-code search evaluates cosets up to a declared budget $B_{\max} = 2^{20}$.
 - If $2^k > B_{\max}$, the search terminates at $B_{\max}$, returning a certified upper bound $\Phi_1^{\text{bound}}$ with flag `exact = False`.
 - When an upper bound is returned, the terminal route degrades from `TypedHarmonic` to `ClosedResidual` to prevent false claims of exact quotient minimization.
+- Alongside the Gray-code upper bound, `certify_coset_weight_lp_dual` (Python `majorana_f2_trichotomy.py` / `omega_engine_majorana`, Rust `lp_dual.rs`) solves the exact rational **odd-parity-cut LP relaxation** over $\ker_{\mathbb{F}_2}(d_0^\top)$ ($\min_{\omega \ge 0} \sum_e \omega_e$ subject to $\sum_{e: c_e = 1} \omega_e \ge 1$ for dual cycles $c$ with $\langle c, r \rangle \equiv 1 \pmod 2$, with dual $\max_{y \ge 0} \sum_i y_i$ subject to $z = C^\top y \le \mathbf{1}$). Note that an unconstrained $\mathbb{Q}$-relaxed $\ell^1$ dual ($d_0^\top z = 0$ over $\mathbb{Q}$) can exceed $\Phi_1^{\mathbb{F}_2}$ on coboundaries $r \equiv d_0 \alpha \pmod 2$, whereas odd-parity-cut packing yields a sound lower bound (mechanized universally in Core Lean 4.33.0 via `odd_parity_cut_weak_duality` in `lean4/MajoranaExactWitnesses.lean`). When $\lceil \Phi_1^{\mathrm{LP}} \rceil = \Phi_1^{\text{bound}}$ (such as $\Phi_1 = 6$ on the $6 \times 6$ torus under budget $16$), exactness is certified beyond the Gray-code cap; otherwise the exact rational gap $\Phi_1^{\text{bound}} - \Phi_1^{\mathrm{LP}}$ is reported.
 
 ### 5.6 Benchmark Verification (Claim `MAJ-C16`)
 
@@ -339,12 +340,10 @@ Transforming to Majorana operators $\gamma_{2j-1} = c_j + c_j^\dagger$ and $\gam
 The Ising anyon model consists of three topological charges $\{1, \sigma, \psi\}$ obeying the fusion algebra:
 $$\sigma \otimes \sigma = 1 \oplus \psi, \quad \sigma \otimes \psi = \sigma, \quad \psi \otimes \psi = 1$$
 
-In the two-dimensional fusion space of four $\sigma$ anyons with total charge 1, the braid generators $\sigma_1, \sigma_2$ are represented by $2 \times 2$ unitary matrices over $\mathbb{Q}(\zeta_{16})$:
-$$R = e^{-i\pi/8} \begin{pmatrix} 1 & 0 \\ 0 & i \end{pmatrix}, \quad F = \frac{1}{\sqrt{2}} \begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}, \quad B = F R F$$
+In the two-dimensional fusion space of four $\sigma$ anyons with total charge 1, the braid generators $\sigma_1, \sigma_2$ are represented by $2 \times 2$ unitary matrices over $\mathbb{Q}(\zeta_{16})$ (with $\zeta_{16}^8 = -1$, $\sqrt{2} = \zeta_{16}^2 - \zeta_{16}^6$, and $i = \zeta_{16}^4$):
+$$R = \begin{pmatrix} e^{-i\pi/8} & 0 \\ 0 & e^{3i\pi/8} \end{pmatrix} = \begin{pmatrix} -\zeta_{16}^7 & 0 \\ 0 & \zeta_{16}^3 \end{pmatrix}, \quad F = \frac{1}{\sqrt{2}} \begin{pmatrix} 1 & 1 \\ 1 & -1 \end{pmatrix}, \quad B_1 = R, \quad B_2 = F R F$$
 
-The software engine validates the Yang-Baxter relation and hexagon equations:
-$$\sigma_1 \sigma_2 \sigma_1 = \sigma_2 \sigma_1 \sigma_2, \quad F^2 = I$$
-as exact algebraic identities over declared cyclotomic numbers. This validates software consistency, not experimental braiding of physical quasiparticles. Furthermore, Ising braiding alone is non-universal (generating only the single-qubit Clifford group), requiring non-topological magic state inputs for universality.
+The software engine checks quantum dimensions, $F^2 = I$, Yang–Baxter $B_1 B_2 B_1 = B_2 B_1 B_2$, and all four hexagon equations $R^{\sigma\sigma}_d F_{de} R^{\sigma\sigma}_e = \sum_{g \in \{1,\psi\}} F_{dg} R^{g\sigma}_\sigma F_{ge}$ as exact $\mathbb{Q}(\zeta_{16})$ rational polynomial identities with zero floating-point approximation (`majorana_mzm_ising.py`, Rust `gf2_terminalizer::verify_ising_braid_identities_q16`, and cleared-denominator $\mathbb{Z}[\zeta_{16}]$ Core Lean 4.33.0 proofs `z16_ising_f_sq_eq_id`, `z16_ising_yang_baxter`, `z16_ising_hexagon_all` in `lean4/MajoranaExactWitnesses.lean`). This validates software consistency, not experimental braiding of physical quasiparticles. Furthermore, Ising braiding alone is non-universal (generating only the single-qubit Clifford group), requiring non-topological magic state inputs for universality.
 
 ### 7.3 Parity Observable Bookkeeping & Capacitance Quarantine (Claim `MAJ-C8`)
 
@@ -416,12 +415,12 @@ When electrostatic disorder reaches or exceeds the threshold ($\sigma_V \ge \sig
 
 ## Section 9: Formal Mechanization & Lake Build Certification
 
-The algebraic foundations of this monograph are formalized in Lean 4 under package `po026` in `fm/lean/Studies/MajoranaCore.lean` and `fm/lean/Studies/MajoranaGinCore.lean`.
+The algebraic foundations of this monograph are formalized in Core Lean 4.33.0 (zero Mathlib imports, zero `sorry`) across the standalone local package `005_majorana/lean4/` (`MajoranaCore`, `MajoranaGinCore`, `MajoranaReadoutObstructions`, `MajoranaTorusDistance`, `MajoranaExactWitnesses`) and the nine Core Lean modules under `fm/lean/Sciences/Physics/Quantum/Majorana*.lean`.
 
-### Mechanized Theorems in `MajoranaCore.lean`
+### Mechanized Theorems in `MajoranaCore.lean` and `MajoranaExactWitnesses.lean`
 
-1. `coboundary_is_cocycle`: Formally proves that for any declared cochain complex over $\mathbb{F}_2$, boundary nilpotency ($d_1 \circ d_0 = 0$) implies $\operatorname{im}(d_0) \subseteq \ker(d_1)$.
-2. `exact_not_open`: Formally proves that `Exact` ($\omega \in \operatorname{im} d_0$) and `OpenObstruction` ($d_1 \omega \neq 0$) are mutually exclusive.
+1. `coboundary_is_cocycle`: Formally shows that for any declared cochain complex over $\mathbb{F}_2$, boundary nilpotency ($d_1 \circ d_0 = 0$) implies $\operatorname{im}(d_0) \subseteq \ker(d_1)$.
+2. `exact_not_open`: Formally shows that `Exact` ($\omega \in \operatorname{im} d_0$) and `OpenObstruction` ($d_1 \omega \neq 0$) are mutually exclusive.
 3. `f2_weight_l1_l2_coincide`: Formally verifies norm equivalence $\|v\|_1 = \|v\|_2^2 = \operatorname{wt}(v)$ on binary cochains.
 4. `mzm_boundary_decoupling`: Formally verifies that in a 1D Kitaev sweet-spot chain, the boundary Majorana operators remain decoupled from all bulk pairings.
 5. `transfer_defect_lower_bound_pos`: Mechanizes the integer positivity step (`Nat.mul_pos` on declared positive poisoning rate and duration parameters) for the linearized leakage term in the analytical transfer envelope model; this does not by itself derive open-system Lindblad dynamics or prove an unconditional physical trace-distance lower bound.
@@ -460,6 +459,7 @@ Recorded note, not a fresh Lake run in this correspondence pass: compilation of 
    - [COMPLETED 2026-09-19] Formulated continuous-to-discrete transfer bounds separating topological edge-state braiding robustness from quasiparticle poisoning leakage under open-system Lindblad master equations (Claim `MAJ-C18`).
    - [COMPLETED 2026-09-19] Formulated non-Markovian memory-kernel transfer bounds for topological edge modes coupled to structured bosonic bath cutoffs, demonstrating that sub-Ohmic ($s < 1$) and super-Ohmic ($s > 1$) spectra alter the Pareto scaling exponent $\beta = 2 / (p+2)$ (Claim `MAJ-C19`).
    - [COMPLETED 2026-09-19] Formulated continuum finite-element boundary representations for multi-terminal nanowire cross-junctions under inhomogeneous electrostatic potential disorder to evaluate continuous-to-discrete transfer bounds in multi-terminal geometry (Claim `MAJ-C20`).
+   - [COMPLETED 2026-12-08] Discharged `MAJ-ISING-BRAID-CHECK` (`TFQ-1171`), `MAJ-OPEN-LP-DUAL-CERTIFIED-CEILING` (`TFQ-1181`), and `MAJ-OPEN-EVIDENCE-ADEQUACY` (`TFQ-1182`) across Python (`005_majorana/code/` + `code/tests/`), Rust (`005_majorana/code/rust`, `engine_majorana`, `omega_majorana`), and Core Lean 4.33.0 (`005_majorana/lean4/MajoranaExactWitnesses.lean`). External physical realization (`QM_212-C1`), `MAJ-OPEN-LOCALITY-VIABILITY`, `MAJ-OPEN-POISSON-SCHRODINGER`, and continuum QMA-hardness (`275-01`/`275-02`) remain explicitly scoped as open external Terms.
    - Formulate self-consistent 3D Poisson-Schrödinger electrostatic solver coupling gate geometries, dielectric screening, and subband chemical potential pinning to evaluate topological phase boundary shrinkage in multi-terminal junctions.
 
 ---
@@ -481,13 +481,13 @@ Recorded note, not a fresh Lake run in this correspondence pass: compilation of 
 
 | Claim ID | Category | Summary | Verification |
 | :--- | :--- | :--- | :--- |
-| `MAJ-C1` | [DEFINITION] | Microsoft Majorana Problem = packet gap between hardware narratives and declared algebra | Monograph Section 3.1; Lean 4 `transfer_gap_strictly_positive`, `detector_inadequate_when_kernel_nontrivial`; Python `DetectorAdequacyAudit` |
+| `MAJ-C1` | [DEFINITION] | Microsoft Majorana Problem = packet gap between hardware narratives and declared algebra | Monograph Section 3.1–3.2; Lean 4 `transfer_gap_strictly_positive`, `detector_inadequate_when_kernel_nontrivial`, `kernel_blocks_linear_decoder`, `augmented_probe_separates`, `torus_syndrome_detector_inadequate`; Python `DetectorAdequacyAudit`; Rust `audit_measurement_map_q` |
 | `MAJ-C2` | [DERIVED] | $\mathbb{F}_2$ residual trichotomy (`Exact` / `ClosedResidual` / `OpenObstruction`) under $d_1 d_0 = 0$ | Monograph Section 4.1, Theorem 4.1; Lean 4 `coboundary_is_cocycle`, `exact_not_open`, `exact_not_closed_residual`, `closed_residual_not_open`, `trichotomy_pairwise_disjoint`; Python `classify_residual` |
 | `MAJ-C3` | [COMPUTATIONAL] | Lean `gaussian_elimination_cubic_bound` is `Nat.le_refl` of `n * n * n ≤ n * n * n`. It does not exhibit Gaussian elimination. | `fm/lean/Studies/MajoranaCore.lean` |
 | `MAJ-C4` | [DERIVED] | Boundary refusal (`RepresentationInvalid`) whenever $d_1 d_0 \neq 0$ | Monograph Section 4.3, Proposition 4.3; Lean 4 `coboundary_is_cocycle`, `nilpotency_refusal_sound`; Python `F2CochainComplex.is_nilpotent` |
 | `MAJ-C5` | [SCOPE FENCE] | Multi-plaquette surface toys are diagnostic shadows, not physical threshold proofs | Monograph Section 5.1; Lean 4 `SurfaceCodeShadow`, `surface_code_error_detection_bound`; Python `TetronCarrier` |
 | `MAJ-C6` | [SCOPE FENCE] | 1D Kitaev wire Hamiltonian and topological phase table are imported models | Monograph Section 7.1; Lean 4 `mzm_boundary_decoupling`, `disjoint_majorana_pair_commute`; Python `KitaevSweetSpotChain` |
-| `MAJ-C7` | [SCOPE FENCE] | Ising anyon fusion and $\mathbb{Q}(\zeta_{16})$ braid identities are algebraic checks, not universal TQC | Monograph Section 7.2; Lean 4 `ising_quantum_dim_squared`, `IsingAnyon`; Python `IsingFusionAlgebra` |
+| `MAJ-C7` | [SCOPE FENCE] | Ising anyon fusion and exact $\mathbb{Q}(\zeta_{16})$ braid/$F^2=I$/hexagon identities are checked algebraically, not universal TQC | Monograph Section 7.2; Lean 4 `ising_quantum_dim_squared`, `z16_ising_f_sq_eq_id`, `z16_ising_yang_baxter`, `z16_ising_hexagon_all`; Python `IsingFusionAlgebra`; Rust `verify_ising_braid_identities_q16` |
 | `MAJ-C8` | [SCOPE FENCE] | $\mathbb{Z}_2$ parity operator algebra does not prove physical quantum capacitance | Monograph Section 7.3; Lean 4 `parity_eigenvalues`, `ParityObservable`; Python `ParityAlgebraModel` |
 | `MAJ-C9` | [SCOPE FENCE] | Local Pfaffian non-negativity under BDI symmetries does not resolve generic FSP | Monograph Section 7.4; Lean 4 `pfaffian_topological_sign`; Python `pfaffian_z2_invariant` |
 | `MAJ-C10` | [Q-HELD] | Experimental transport narratives are quarantined as external observer projections | Monograph Section 3.3; Lean 4 `detector_inadequate_when_kernel_nontrivial`; Python `DetectorAdequacyAudit` |
@@ -495,7 +495,7 @@ Recorded note, not a fresh Lake run in this correspondence pass: compilation of 
 | `MAJ-C12` | [DERIVED] | Lean `torus_h1_dimension`, `cylinder_h1_dimension`, and `disk_h1_dimension` are `rfl` on an enum. They do not compute tetron-array homology. | `fm/lean/Studies/MajoranaCore.lean` |
 | `MAJ-C13` | [RETRACTION] | Supersession of legacy `tetron_carrier.py` which had $\dim H^1 = 0$ identically | Monograph Section 5.3; Lean 4 `legacy_carrier_obstruction`; Python `audit_legacy_carrier` |
 | `MAJ-C14` | [DERIVED] | Lean `toric_distance_3x4` is `rfl` of `min 3 4`. Lean `torus_3x4_additive_weight` is `rfl` of `3 + 4 = 7`. | `fm/lean/Studies/MajoranaCore.lean` |
-| `MAJ-C15` | [COMPLEXITY] | Computing $\Phi_1([r])$ over $\mathbb{F}_2$ across general linear code families is NP-hard syndrome decoding (code-family-dependent for restricted $d_0$); capped searches return upper bounds | Monograph Section 5.5, Theorem 5.5; Lean 4 `candidate_gauge_is_upper_bound`; Python `compute_coset_weight` |
+| `MAJ-C15` | [COMPLEXITY] | Computing $\Phi_1([r])$ over $\mathbb{F}_2$ across general linear code families is NP-hard syndrome decoding (code-family-dependent for restricted $d_0$); capped searches return upper bounds while odd-parity-cut LP dual witnesses certify lower bounds and exactness beyond budget when tight | Monograph Section 5.5, Theorem 5.5; Lean 4 `candidate_gauge_is_upper_bound`, `odd_parity_cut_weak_duality`; Python `certify_coset_weight_lp_dual`; Rust `lp_dual::certify_coset_weight_lp_dual` |
 | `MAJ-C16` | [COMPUTATIONAL] | The cited Lean declaration is the same reflexivity as MAJ-C3. It does not time a \(6 \times 6\) torus. | `fm/lean/Studies/MajoranaCore.lean` |
 | `MAJ-C17` | [DERIVED] | Exact norm equivalence $\|v\|_p^p = \operatorname{wt}(v)$ on binary cochains; no $\ell^1$-vs-$\ell^2$ separation over $\mathbb{F}_2$ | Monograph Section 6, Theorem 6.1; Lean 4 `f2_weight_l1_l2_coincide`; Python `verify_norm_equivalence` |
 | `MAJ-C18` | [DERIVED] | Analytical continuous-to-discrete transfer upper-bound envelope with positive trade-off minimum $\Delta_{\mathrm{min}} > 0$ under open-system poisoning (`transfer_defect_lower_bound_pos` checks `Nat.mul_pos` on declared positive parameters) | Monograph Section 8.1, Theorem 8.1; Lean 4 `transfer_defect_lower_bound_pos`, `transfer_pareto_defect_pos`, `transfer_gap_strictly_positive`; Python `OpenSystemMajoranaBraidModel` |

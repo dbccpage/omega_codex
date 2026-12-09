@@ -329,23 +329,8 @@ programme document is
   literature already treats as classically simulable — which is *why* Ising
   alone is not universal (§3.2 restriction fence). Any claim of novelty there
   is refuted on sight.
-- **Raising the certified ceiling (tractable).** The exact rational
-  $\ell^1$ projection with dual witness
-  (`crates/omega_solvers/src/exact_weighted_l1_lp.rs`) supplies a *certified
-  lower bound* on the GF(2) minimum weight. Where it meets the capped
-  search's upper bound, a coset larger than the budget becomes certifiable
-  without exhaustion; where it does not, the **gap** is reported. Expect
-  looseness: the relaxation's optimum can be fractional.
-- **Evidence adequacy (the real target).** The open question is not whether
-  the algebra is right but whether a declared protocol's observables
-  *discriminate* the hypotheses they are read as discriminating. In this
-  estate's vocabulary that is `DETECTOR_INADEQUATE`: a difference lying in
-  $\ker M$ for the protocol's measurement map $M$ is an **unmeasured
-  residual**, and any discrimination then rests on an assumption not carried
-  by $M$, which must be declared. This is a statement about evidence, never
-  about a device — and it is gated on sourcing a protocol's declared
-  observables precisely enough to build $M$ without guessing. If that cannot
-  be done, the programme stops and says so.
+- **Raising the certified ceiling (implemented).** The exact rational odd-parity-cut LP relaxation with dual witness over $\ker_{\mathbb{F}_2}(d_0^\top)$ (`code/rust/src/lp_dual.rs`, `engine_majorana::lp_dual`, `omega_majorana::lp_dual`, Python `certify_coset_weight_lp_dual`, and universal Lean theorem `odd_parity_cut_weak_duality` in `lean4/MajoranaExactWitnesses.lean`) supplies a certified lower bound on the $\mathbb{F}_2$ minimum weight (avoiding the coboundary looseness/invalidity of naive $\mathbb{Q}$-relaxed $\ell^1$ duals). Where $\lceil \Phi_1^{\mathrm{LP}} \rceil$ meets the capped search's upper bound (such as $\Phi_1 = 6$ on a $6\times 6$ torus under budget $= 16$), a coset larger than the budget is certified without exhaustion; where it does not, the exact rational **gap** is reported.
+- **Evidence adequacy (implemented for discrete carriers; device Terms open).** Whether a declared protocol's observables *discriminate* candidate hypotheses is audited by `DetectorAdequacyAudit.audit_measurement_map` / `audit_kitaev_ring_twist` (`majorana_transfer_bounds.py`) and `dual_observer::audit_measurement_map_q` / `audit_kitaev_ring_twist`, alongside `lean4/MajoranaReadoutObstructions.lean` and `lean4/MajoranaExactWitnesses.lean`. A difference lying in $\ker M$ is classified as `DETECTOR_INADEQUATE`, and discrimination requires an independent loop or boundary-twist observable. Hardware realization (`QM_212-C1`) remains an open external Term.
 
 ---
 

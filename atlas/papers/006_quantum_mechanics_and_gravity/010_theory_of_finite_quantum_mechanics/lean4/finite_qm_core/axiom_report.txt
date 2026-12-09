@@ -1,12 +1,12 @@
 CODA-theory_of_finite_quantum_mechanics axiom dependency report
-Verification date: 2026-12-07
+Verification date: 2026-12-08
 Lean toolchain: leanprover/lean4:v4.35.0
 Build command: lake build
 Inspection result: actual #print axioms output from successful Lean invocation(s).
-Scope: Named declaration census for FiniteQM (lean4/FiniteQM.lean, lean4/FiniteQM/Witnesses.lean).
-Declarations listed: 16
-Declarations with no axioms: 13
-Declarations with axiom dependencies: 3
+Scope: Named declaration census for FiniteQM (lean4/finite_qm_core/FiniteQM.lean, Witnesses.lean, ObserverQM.lean).
+Declarations listed: 27
+Declarations with no axioms: 20
+Declarations with axiom dependencies: 7
 Distinct axioms: Classical.choice, Quot.sound, l1_total_is_sum_of_born_values._native.native_decide.ax_1_1, propext
 
 'l1_total_is_sum_of_born_values' depends on axioms: [propext, Classical.choice, Quot.sound, l1_total_is_sum_of_born_values._native.native_decide.ax_1_1]
@@ -25,3 +25,14 @@ Distinct axioms: Classical.choice, Quot.sound, l1_total_is_sum_of_born_values._n
 'quarter_permutes_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
 'column_sums_do_not_resolve_identity' does not depend on any axioms
 'population_table_is_not_an_amplitude_test' does not depend on any axioms
+'l1_replica_scale' depends on axioms: [propext, Quot.sound]
+'l1_replica_additive' depends on axioms: [propext, Quot.sound]
+'l2sq_scale_counterexample' does not depend on any axioms
+'qm122_reports_collide' does not depend on any axioms
+'qm122_mixed_differ' does not depend on any axioms
+'qm122_no_postprocessing' depends on axioms: [propext]
+'s3_no_common_invariant' does not depend on any axioms
+'finite_commutator_trace' depends on axioms: [propext, Quot.sound]
+'c4_coboundary_same_class' does not depend on any axioms
+'chsh_ladder_squared_exact' does not depend on any axioms
+'pr_box_scaled_16_tight' does not depend on any axioms

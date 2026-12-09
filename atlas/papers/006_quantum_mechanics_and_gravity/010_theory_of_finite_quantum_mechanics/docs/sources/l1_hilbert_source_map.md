@@ -85,4 +85,4 @@ The strongest source-led entry is now:
 
 **comparison → allowed reference changes → invariant remainder → a report loses direction → the same operation exposes that loss → repeated turning → explicitly supplied dynamics.**
 
-This provides material for revising the opening of the classical v3 sheets. Those sheets have already been reviewed as a conditional construction, and remain preserved as such. Neither these reading notes nor their captions silently upgrade them to a derivation from the papers. Born, Everett and Bell still need their own constructions; they cannot be obtained merely by renaming a leftover.
+This provides material for revising the opening of the classical v3 sheets. Those sheets have already been reviewed as a conditional construction, and remain preserved as such. Neither these reading notes nor their captions silently upgrade them to a derivation from the papers. Born, Everett and Bell still need their own constructions; they cannot be obtained only by renaming a leftover.

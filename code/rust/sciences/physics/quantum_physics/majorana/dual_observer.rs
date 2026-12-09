@@ -12,6 +12,9 @@
 
 use crate::complexes::ChainComplexGf2;
 use crate::gf2_terminalizer::GF2Matrix;
+use crate::majorana_fock_algebra::kitaev_ring_parity_product;
+use engine_number_theory::rational::Rational;
+use num_traits::Zero;
 use serde::{Deserialize, Serialize};
 
 pub const DUAL_OBS_RECEIPT_TAG: &str = "omega.majorana-dual-observer-receipt.v1";
@@ -149,6 +152,115 @@ pub fn dual_observe(
         weight_disagreement,
         authority_effect: "None".into(),
         notes,
+    })
+}
+
+/// Receipt for exact rational measurement-map kernel auditing ($\Delta = \rho_{\mathrm{topo}} - \rho_{\mathrm{ABS}}$).
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct KernelAdequacyReceipt {
+    pub delta: Vec<Rational>,
+    pub residual: Vec<Rational>,
+    pub in_kernel: bool,
+    pub status: String,
+    pub separation_l1_norm: Rational,
+    pub authority_effect: String,
+}
+
+/// Audits whether an exact linear measurement map `M` fails to separate two
+/// states (`M (rho_topo - rho_abs) == 0 => DETECTOR_INADEQUATE`), or separates them.
+pub fn audit_measurement_map_q(
+    measurement_rows: &[Vec<Rational>],
+    rho_topo: &[Rational],
+    rho_abs: &[Rational],
+) -> Result<KernelAdequacyReceipt, String> {
+    if rho_topo.len() != rho_abs.len() {
+        return Err("rho_topo and rho_abs dimension mismatch".into());
+    }
+    let dim = rho_topo.len();
+    for (r_idx, row) in measurement_rows.iter().enumerate() {
+        if row.len() != dim {
+            return Err(format!(
+                "measurement row {r_idx} width {} does not match state dimension {dim}",
+                row.len()
+            ));
+        }
+    }
+    let delta: Vec<Rational> = rho_topo
+        .iter()
+        .zip(rho_abs.iter())
+        .map(|(a, b)| a - b)
+        .collect();
+    let mut residual = Vec::with_capacity(measurement_rows.len());
+    let mut sep_l1 = Rational::zero();
+    for row in measurement_rows {
+        let mut acc = Rational::zero();
+        for (coeff, d) in row.iter().zip(delta.iter()) {
+            acc += coeff * d;
+        }
+        if acc < Rational::zero() {
+            sep_l1 -= &acc;
+        } else {
+            sep_l1 += &acc;
+        }
+        residual.push(acc);
+    }
+    let in_kernel = residual.iter().all(|v| v.is_zero());
+    let status = if in_kernel {
+        "DETECTOR_INADEQUATE".to_string()
+    } else {
+        "SEPARATED".to_string()
+    };
+    Ok(KernelAdequacyReceipt {
+        delta,
+        residual,
+        in_kernel,
+        status,
+        separation_l1_norm: sep_l1,
+        authority_effect: "None".into(),
+    })
+}
+
+/// Receipt for Kitaev-ring boundary-twist Pfaffian parity separation.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct KitaevTwistAdequacyReceipt {
+    pub sites: usize,
+    pub trivial_parity_product: Option<i8>,
+    pub topological_parity_product: Option<i8>,
+    pub twist_separates: bool,
+    pub status: String,
+    pub authority_effect: String,
+}
+
+/// Audits whether periodic/antiperiodic boundary twist separates trivial and topological Kitaev rings.
+pub fn audit_kitaev_ring_twist(
+    sites: usize,
+    trivial_t: &Rational,
+    trivial_delta: &Rational,
+    trivial_mu: &Rational,
+    topo_t: &Rational,
+    topo_delta: &Rational,
+    topo_mu: &Rational,
+) -> Result<KitaevTwistAdequacyReceipt, String> {
+    let trivial_parity_product =
+        kitaev_ring_parity_product(sites, trivial_t, trivial_delta, trivial_mu)
+            .map_err(|e| e.to_string())?;
+    let topological_parity_product =
+        kitaev_ring_parity_product(sites, topo_t, topo_delta, topo_mu)
+            .map_err(|e| e.to_string())?;
+    let twist_separates =
+        matches!((trivial_parity_product, topological_parity_product), (Some(a), Some(b)) if a != b);
+    let status = if twist_separates {
+        "SEPARATED".to_string()
+    } else {
+        "DETECTOR_INADEQUATE".to_string()
+    };
+    Ok(KitaevTwistAdequacyReceipt {
+        sites,
+        trivial_parity_product,
+        topological_parity_product,
+        twist_separates,
+        status,
+        authority_effect: "None".into(),
     })
 }
 
@@ -319,6 +431,47 @@ mod tests {
         assert!(r.zero_a && r.zero_b);
         assert!(!r.zero_disagreement);
         assert!(!r.weight_disagreement);
+    }
+
+    #[test]
+    fn kernel_inadequacy_and_kitaev_twist_separation() {
+        use engine_number_theory::rational::{ri, rq};
+
+        let rho_topo = vec![ri(1), ri(0), ri(1)];
+        let rho_abs = vec![ri(0), ri(1), ri(1)];
+        // Local charge readout only sees coordinate sum x0 + x1 (blind to relative difference)
+        let local_map = vec![vec![ri(1), ri(1), ri(0)], vec![ri(0), ri(0), ri(1)]];
+        let inadeq = audit_measurement_map_q(&local_map, &rho_topo, &rho_abs).unwrap();
+        assert!(inadeq.in_kernel);
+        assert_eq!(inadeq.status, "DETECTOR_INADEQUATE");
+        assert_eq!(inadeq.separation_l1_norm, ri(0));
+
+        // Adding a relative/twist probe breaks kernel blindness
+        let augmented_map = vec![
+            vec![ri(1), ri(1), ri(0)],
+            vec![ri(0), ri(0), ri(1)],
+            vec![ri(1), ri(-1), ri(0)],
+        ];
+        let sep = audit_measurement_map_q(&augmented_map, &rho_topo, &rho_abs).unwrap();
+        assert!(!sep.in_kernel);
+        assert_eq!(sep.status, "SEPARATED");
+        assert_eq!(sep.separation_l1_norm, ri(2));
+
+        // Kitaev ring parity product separates trivial (t=Delta=0, mu=-1) vs topo (t=Delta=1/2, mu=0)
+        let twist = audit_kitaev_ring_twist(
+            4,
+            &ri(0),
+            &ri(0),
+            &ri(-1),
+            &rq(1, 2),
+            &rq(1, 2),
+            &ri(0),
+        )
+        .unwrap();
+        assert_eq!(twist.trivial_parity_product, Some(1));
+        assert_eq!(twist.topological_parity_product, Some(-1));
+        assert!(twist.twist_separates);
+        assert_eq!(twist.status, "SEPARATED");
     }
 }
 
