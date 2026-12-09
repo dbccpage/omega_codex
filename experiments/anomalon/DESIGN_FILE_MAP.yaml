@@ -58,8 +58,8 @@ moscow_component_designs:
     location: experiments/anomalon/moscow/woland_v0001/DESIGN.md
     category: component_design
     summary: "Woland supervisor design covering 22-role Retinue seats, SwarmSpecializationV1 narrowing, PRE_DISPATCH_REFUSED vs POST_DISPATCH_UNKNOWN ledger split, Teamwork v1-v4, WOL-DEC-01/02, and WolandBoutRequestV1 v0.1 contract."
-  - name: pfp/DESIGN.md
-    location: experiments/anomalon/pfp/DESIGN.md
+  - name: moscow/pfp_symbol_game/pfp/DESIGN.md
+    location: experiments/anomalon/moscow/pfp_symbol_game/pfp/DESIGN.md
     category: component_design
     summary: "PFP (Symbol Game & wire protocol) design covering 5-step P*-round pipeline, live_openrouter_transport.py:9 Wave 0 import blocker, allowlist StimulusProjectionV1 target over HIDDEN_KEYS, and canonical-JSON consolidation."
   - name: operads/DESIGN.md
@@ -96,16 +96,16 @@ wave1_decomposition_artifacts:
     location: experiments/anomalon/moscow/woland_v0001/tests/test_wave1_woland.py
     category: wave1_tests
     summary: "Zero-mock Wave 1 pytest suite verifying woland manifest counts, allowlist guards, ledger phases, and RQ-WOL-01..04."
-  - name: pfp/DECOMPOSITION_MANIFEST.yaml
-    location: experiments/anomalon/pfp/DECOMPOSITION_MANIFEST.yaml
+  - name: moscow/pfp_symbol_game/pfp/DECOMPOSITION_MANIFEST.yaml
+    location: experiments/anomalon/moscow/pfp_symbol_game/pfp/DECOMPOSITION_MANIFEST.yaml
     category: wave1_decomposition_manifest
     summary: "Disjoint Wave 1 decomposition inventory and disposition tags for Topic 2 (pfp)."
-  - name: pfp/contracts.py
-    location: experiments/anomalon/pfp/contracts.py
+  - name: moscow/pfp_symbol_game/pfp/contracts.py
+    location: experiments/anomalon/moscow/pfp_symbol_game/pfp/contracts.py
     category: wave1_contracts
     summary: "Executable PFP v0.1 contracts: StimulusProjectionV1 allowlist filter and float-free CanonicalJsonProfileV1 (omega-canonical-v1 / rfc8785-jcs)."
-  - name: pfp/tests/test_wave1_pfp.py
-    location: experiments/anomalon/pfp/tests/test_wave1_pfp.py
+  - name: moscow/pfp_symbol_game/pfp/tests/test_wave1_pfp.py
+    location: experiments/anomalon/moscow/pfp_symbol_game/pfp/tests/test_wave1_pfp.py
     category: wave1_tests
     summary: "Zero-mock Wave 1 pytest suite verifying pfp manifest counts, StimulusProjectionV1, W-02 float rejection, and retained negative controls."
   - name: operads/DECOMPOSITION_MANIFEST.yaml
@@ -180,40 +180,40 @@ rust_copy_inventory:
     summary: "Tab-separated SHA-256 and byte-size ledger mapping all 1,274 copied Rust files from anomalon@5b766e18 to code/rust/anomalon/."
 
 related_upstream_design_docs:
-  - name: pfp/docs/README.md
-    location: experiments/pfp/docs/README.md
+  - name: moscow/docs/readme.md
+    location: experiments/anomalon/moscow/docs/readme.md
     category: upstream_pfp_index
-    summary: "Reading order and index for the consolidated PFP, Operads, EIS, PCIV, and Woland architecture docs in experiments/pfp/docs/."
-  - name: 01_REVIEW_NOTES_PFP_AND_WORKFLOWS.md
-    location: experiments/pfp/docs/01_REVIEW_NOTES_PFP_AND_WORKFLOWS.md
+    summary: "Reading order and index for the consolidated PFP, Operads, EIS, PCIV, and Woland architecture docs in experiments/anomalon/moscow/docs/."
+  - name: 01_review_notes_pfp_and_workflows.md
+    location: experiments/anomalon/moscow/docs/01_review_notes_pfp_and_workflows.md
     category: upstream_pfp_review
     summary: "Disk audit of all 18 top-level directories, 57 workflows, 17 plan files, and 35 pfp_data fixtures in experiments/pfp/."
-  - name: 02_REVIEW_NOTES_WOLAND_AND_RUST_RUNTIME.md
-    location: experiments/pfp/docs/02_REVIEW_NOTES_WOLAND_AND_RUST_RUNTIME.md
+  - name: 02_review_notes_woland_and_rust_runtime.md
+    location: experiments/anomalon/moscow/docs/02_review_notes_woland_and_rust_runtime.md
     category: upstream_pfp_review
     summary: "Disk audit of experiments/woland/ (38 files), code/rust/protocol/ (9 crates), code/rust/runtime/ (5 crates), and dual-origin Rust splits."
-  - name: 03_PFP_CANONICAL_ARCHITECTURE_AND_PLAN.md
-    location: experiments/pfp/docs/03_PFP_CANONICAL_ARCHITECTURE_AND_PLAN.md
+  - name: 03_pfp_canonical_architecture_and_plan.md
+    location: experiments/anomalon/moscow/docs/03_pfp_canonical_architecture_and_plan.md
     category: upstream_pfp_plan
     summary: "Canonical PFP architecture and three-world reconciliation across code/rust/, deposited experiments/pfp/, and external anomalon references."
-  - name: 04_CRITIQUE_AND_DISSENT_RECORD.md
-    location: experiments/pfp/docs/04_CRITIQUE_AND_DISSENT_RECORD.md
+  - name: 04_critique_and_dissent_record.md
+    location: experiments/anomalon/moscow/docs/04_critique_and_dissent_record.md
     category: upstream_pfp_dissent
     summary: "Adversarial critique and dissent record capturing reproducible counter-evidence, negative empirical controls, and PFP plan/data dispositions."
-  - name: 05_EXPANSION_PLAN_OPERADS.md
-    location: experiments/pfp/docs/05_EXPANSION_PLAN_OPERADS.md
+  - name: 05_expansion_plan_operads.md
+    location: experiments/anomalon/moscow/docs/05_expansion_plan_operads.md
     category: upstream_pfp_plan
     summary: "Operads expansion plan mapping the 4 Rust/Python/Lean surfaces, v0.0 C_10 kernel, deposited tree, and cross-domain reuse decisions."
-  - name: 06_EXPANSION_PLAN_EIS.md
-    location: experiments/pfp/docs/06_EXPANSION_PLAN_EIS.md
+  - name: 06_expansion_plan_eis.md
+    location: experiments/anomalon/moscow/docs/06_expansion_plan_eis.md
     category: upstream_pfp_plan
     summary: "EIS expansion plan documenting the 4 parallel immune implementations, BigRational/Hill consensus gates, and caller convergence targets."
-  - name: 07_EXPANSION_PLAN_PCIV.md
-    location: experiments/pfp/docs/07_EXPANSION_PLAN_PCIV.md
+  - name: 07_expansion_plan_pciv.md
+    location: experiments/anomalon/moscow/docs/07_expansion_plan_pciv.md
     category: upstream_pfp_plan
     summary: "PCIV expansion plan covering stub-vs-deposited split, code/rust/protocol/prompt_civilization/ contracts, and float/curvature open decisions."
-  - name: 08_WOLAND_INTEGRATION_ARCHITECTURE.md
-    location: experiments/pfp/docs/08_WOLAND_INTEGRATION_ARCHITECTURE.md
+  - name: 08_woland_integration_architecture.md
+    location: experiments/anomalon/moscow/docs/08_woland_integration_architecture.md
     category: upstream_pfp_plan
     summary: "Integration architecture connecting Woland, PFP, Operads, EIS, PCIV, and code/rust/ boundaries under AuthorityEffect: None."
   - name: moscow/woland_v0001/00_INDEX.md

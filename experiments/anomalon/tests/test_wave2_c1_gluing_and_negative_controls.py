@@ -93,7 +93,7 @@ def test_mandatory_six_negative_and_null_controls_retained() -> None:
     assert "direct_with_public_checks" in wf53
 
     # 3. GUEST_SHOWCASE_V1RC zero holdout delta & absent showcase deploy workflow / PfpKernel.lean
-    showcase = (PFP_ROOT / "docs" / "GUEST_SHOWCASE_V1RC.md").read_text(encoding="utf-8")
+    showcase = (ANOMALON_DIR / "moscow" / "docs" / "guest_showcase_v1rc.md").read_text(encoding="utf-8")
     assert "zero holdout delta" in showcase
     assert not (REPO_ROOT / ".github" / "workflows" / "deploy_showcase_v1rc.yml").exists()
     assert not (PFP_ROOT / "lean4" / "PfpKernel.lean").exists()
@@ -103,7 +103,7 @@ def test_mandatory_six_negative_and_null_controls_retained() -> None:
     assert "-0.001` in-prompt" in p2 and "+0.268`" in p2
 
     # 5. 14.30x / non-semantic empty output refused under W-02 + StimulusProjectionV1
-    pfp_contracts = _load_module("w2_pfp_contracts", ANOMALON_DIR / "pfp" / "contracts.py")
+    pfp_contracts = _load_module("w2_pfp_contracts", ANOMALON_DIR / "moscow" / "pfp_symbol_game" / "pfp" / "contracts.py")
     proj = pfp_contracts.StimulusProjectionV1(
         task_id="pilot_008",
         attempt_id="a1",

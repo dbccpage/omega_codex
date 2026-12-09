@@ -20,8 +20,8 @@ from pydantic import ValidationError
 import pytest
 import yaml
 
-REPO_ROOT = pathlib.Path(__file__).resolve().parents[4]
-PFP_TOPIC_DIR = REPO_ROOT / "experiments" / "anomalon" / "pfp"
+PFP_TOPIC_DIR = pathlib.Path(__file__).resolve().parents[1]
+REPO_ROOT = pathlib.Path(__file__).resolve().parents[6]
 MANIFEST_PATH = PFP_TOPIC_DIR / "DECOMPOSITION_MANIFEST.yaml"
 CONTRACTS_PATH = PFP_TOPIC_DIR / "contracts.py"
 
@@ -422,7 +422,7 @@ def test_rq_pfp_01_to_03_and_negative_controls_retained() -> None:
 
     # RQ-PFP-03 + Mandatory Negative Controls
     committee_txt = (
-        REPO_ROOT / "experiments/pfp/docs/2026_11_05_committee_report.md"
+        REPO_ROOT / "experiments/anomalon/moscow/docs/2026_11_05_committee_report.md"
     ).read_text(encoding="utf-8")
     assert "Defects to fix first" in committee_txt
     assert "WF3" in committee_txt and "WF4/WF5" in committee_txt
@@ -447,14 +447,14 @@ def test_rq_pfp_01_to_03_and_negative_controls_retained() -> None:
     assert "pfp_eis_pciv_regulated` equals `direct_with_public_checks`" in wf53_readme
     assert "`decide()` holds only on host danger" in wf53_readme
 
-    showcase_txt = (REPO_ROOT / "experiments/pfp/docs/GUEST_SHOWCASE_V1RC.md").read_text(
+    showcase_txt = (REPO_ROOT / "experiments/anomalon/moscow/docs/guest_showcase_v1rc.md").read_text(
         encoding="utf-8"
     )
     assert "holdout accuracy of the full loop matches PFP alone" in showcase_txt
     assert not (REPO_ROOT / ".github/workflows/deploy_showcase_v1rc.yml").exists()
     assert not (REPO_ROOT / "experiments/pfp/lean4/PfpKernel.lean").exists()
 
-    modern_pfp_txt = (REPO_ROOT / "experiments/anomalon/woland/design/01_MODERN_SYMBOL_GAME_PFP.md").read_text(
+    modern_pfp_txt = (REPO_ROOT / "experiments/anomalon/moscow/woland_v0001/design/01_MODERN_SYMBOL_GAME_PFP.md").read_text(
         encoding="utf-8"
     )
     assert "14.30x" in modern_pfp_txt
