@@ -4,7 +4,7 @@ meta:
   schema: anomalon_cosmos.tower_of_babel.fm_lean_inventory.v1
   authority_effect: None
   genesis_effect: None
-  git_revision: 0da1f2fad1c0b0e3ff8339e1e52b703075f940e4
+  git_revision: bfcbdaf8a7ebc0191a509ce93a4b52d999100c59
   pr1147_folded_revision: 4d97fc37b6445d2535254319599ac32308de00fc
   generated_date: '2026-12-09'
   policy:
@@ -14,58 +14,39 @@ meta:
       to fm/lean/SourceTaxonomy.tsv, fm/lean/Math/MUB/source_map.tsv, dag/lean4_fm_placement.tsv, dag/derivation_layout.tsv,
       and fm/lean/_licenses/source_notices.tsv.
   summary_counts:
-    total_preexisting_tracked_files_in_fm_lean: 193035
-    directories_count: 3404
-    non_math_files_count: 2213
+    total_preexisting_tracked_files_in_fm_lean: 193039
+    directories_count: 3407
+    non_math_files_count: 2224
     by_top_level_dir:
-      Math: 190822
-      ProofChecks: 829
-      AnomalonCosmos: 708
-      Archive: 272
-      Sciences: 176
-      Derivations: 103
+      Math: 190815
+      ProofChecks: 827
+      AnomalonCosmos: 717
+      Archive: 271
+      Sciences: 172
+      Derivations: 102
       _licenses: 56
       Tfqm: 40
       _external: 14
+      nf: 10
       OmegaEngine: 7
       <root>: 6
       verification: 2
     by_extension:
-      .lean: 192906
-      .md: 54
+      .lean: 192904
+      .md: 55
       .patch: 27
       <noext>: 20
-      .json: 13
+      .json: 14
       .tsv: 8
       .toml: 2
       .gz: 2
       .txt: 2
+      .dot: 1
+      .svg: 1
+      .html: 1
+      .py: 1
       .yaml: 1
-untracked_new_modules:
-- path: AnomalonCosmos/TheLibraryOfBabel/CosmosAssemblyGate.lean
-  size_bytes: 23033
-  lines: 558
-  sha256: b49a9177954208213f27b23d5d1d25b4061f91d573b9f2f0bf668d828ff78f27
-  decl_count: 67
-  lake_modules:
-  - TheLibraryOfBabel.CosmosAssemblyGate
-  status: registered_pending_commit
-- path: AnomalonCosmos/TheLibraryOfBabel/DistinctionKernel.lean
-  size_bytes: 51364
-  lines: 992
-  sha256: 4dbe727d482893dffaf559dfd753d6372a0f85eee4349a3667a34d612d5e8a10
-  decl_count: 92
-  lake_modules:
-  - TheLibraryOfBabel.DistinctionKernel
-  status: registered_pending_commit
-- path: AnomalonCosmos/TheLibraryOfBabel/RsabreakTower.lean
-  size_bytes: 70243
-  lines: 1452
-  sha256: 83e94d8b50d924f489ceb4323e783b190b940b9c308bbccf7508660eacc1be6c
-  decl_count: 138
-  lake_modules:
-  - TheLibraryOfBabel.RsabreakTower
-  status: registered_pending_commit
+untracked_new_modules: []
 glm_part2_distillation:
   target_module: fm/lean/AnomalonCosmos/TheLibraryOfBabel/DistinctionKernel.lean
   integrated_hub: fm/lean/AnomalonCosmos/TheLibraryOfBabel/aleph_001.lean
@@ -174,8 +155,8 @@ pr1147_review_and_fold:
 single_cosmos_dag:
   acyclic: true
   cycles: 0
-  total_fm_lakefile_modules: 633
-  non_math_registered_modules_count: 117
+  total_fm_lakefile_modules: 640
+  non_math_registered_modules_count: 124
   directed_internal_edges_count: 188
   external_imports_in_anomalon_cosmos:
   - Init
@@ -797,6 +778,62 @@ single_cosmos_dag:
     imports_external: []
     imported_by:
     - AnomalonCosmos/loose_files/Ignition.lean
+  - module: Majorana.Core
+    path: Sciences/Physics/Quantum/Majorana/Core.lean
+    libraries:
+    - MajoranaQuantum
+    in_root_lakefile: false
+    imports_internal: []
+    imports_external: []
+    imported_by: []
+  - module: Majorana.ExactWitnesses
+    path: Sciences/Physics/Quantum/Majorana/ExactWitnesses.lean
+    libraries:
+    - MajoranaQuantum
+    in_root_lakefile: false
+    imports_internal: []
+    imports_external: []
+    imported_by: []
+  - module: Majorana.GinAndKitaev
+    path: Sciences/Physics/Quantum/Majorana/GinAndKitaev.lean
+    libraries:
+    - MajoranaQuantum
+    in_root_lakefile: false
+    imports_internal: []
+    imports_external: []
+    imported_by: []
+  - module: Majorana.QcLimitsSchedules
+    path: Sciences/Physics/Quantum/Majorana/QcLimitsSchedules.lean
+    libraries:
+    - MajoranaQuantum
+    in_root_lakefile: false
+    imports_internal: []
+    imports_external: []
+    imported_by: []
+  - module: Majorana.ReadoutControls
+    path: Sciences/Physics/Quantum/Majorana/ReadoutControls.lean
+    libraries:
+    - MajoranaQuantum
+    in_root_lakefile: false
+    imports_internal: []
+    imports_external: []
+    imported_by: []
+  - module: Majorana.ReadoutObstructions
+    path: Sciences/Physics/Quantum/Majorana/ReadoutObstructions.lean
+    libraries:
+    - MajoranaQuantum
+    in_root_lakefile: false
+    imports_internal: []
+    imports_external: []
+    imported_by: []
+  - module: Majorana.TorusDistance
+    path: Sciences/Physics/Quantum/Majorana/TorusDistance.lean
+    libraries:
+    - MajoranaQuantum
+    in_root_lakefile: false
+    imports_internal: []
+    imports_external: []
+    imported_by: []
   - module: Mention
     path: AnomalonCosmos/U1/19L57G1/Mention.lean
     libraries:
@@ -1593,10 +1630,10 @@ deduplication_plan:
     files_moved: 0
     files_deleted: 0
   anomalon_cosmos_audit:
-    total_files: 708
-    lean_files: 696
-    lake_registered: 103
-    unregistered: 605
+    total_files: 717
+    lean_files: 699
+    lake_registered: 106
+    unregistered: 611
     pinned_in_ledgers: 547
     by_subdir:
       U1: 269
@@ -1606,6 +1643,7 @@ deduplication_plan:
       CognitiveWarfare: 34
       U0: 32
       Research: 12
+      TheLibraryOfBabel: 9
       AlphaEngine: 5
       WdpReasoning: 4
       Imported: 3
@@ -1613,7 +1651,7 @@ deduplication_plan:
       ExternalHosts: 2
       Authorization: 1
       TheAleph: 1
-      TheLibraryOfBabel: 1
+      TheTowerOfBabel: 1
     exact_sha256_duplicate_groups:
     - cluster_id: EXACT-011
       sha256: 854148c786068400b3ebbe0301d20fca9d0dfa0216c55d17c2738658b72b1ef1
@@ -1698,161 +1736,161 @@ deduplication_plan:
       - AnomalonCosmos/WitnessedDifference/WdpBatch11.lean
       has_pinned_archive: false
       has_lake_registered: false
-    - cluster_id: BODY-128
+    - cluster_id: BODY-131
       body_sha256: 9583737e7523f1d52e587da029070f805a7250bf781fb0881f4c865c9c3d76c3
       paths:
       - AnomalonCosmos/TokenFrontier.lean
       - Archive/TokenFrontier.lean
       has_pinned_archive: false
       has_lake_registered: false
-    - cluster_id: BODY-165
+    - cluster_id: BODY-168
       body_sha256: 3fc8a6399fbd6d63843bce12ba4e310583bf806b0f6a9bcd1f6f2683c99a8da1
       paths:
       - AnomalonCosmos/U1/19L57G1/Basic.lean
       - AnomalonCosmos/U1/DerivationBasic.lean
       has_pinned_archive: false
       has_lake_registered: true
-    - cluster_id: BODY-191
+    - cluster_id: BODY-194
       body_sha256: bdc74693c953f634d2595e532347912dae3ea862c4423e8876f8a2cabbfb49bd
       paths:
       - AnomalonCosmos/U1/19L57G1/Derivation/G1Class.lean
       - AnomalonCosmos/U1/19L57G1/G1Class.lean
       has_pinned_archive: false
       has_lake_registered: false
-    - cluster_id: BODY-193
+    - cluster_id: BODY-196
       body_sha256: dd3690e2a2c110c80ec7174a3152af52caf5773a2dce2724efb4813db3a9be3b
       paths:
       - AnomalonCosmos/U1/19L57G1/Derivation/Quot.lean
       - AnomalonCosmos/U1/19L57G1/Quot.lean
       has_pinned_archive: false
       has_lake_registered: false
-    - cluster_id: BODY-194
+    - cluster_id: BODY-197
       body_sha256: 8b46b6af2ed309b642cf239b79a4020497a9fd9ec0e248455a007162bf132e36
       paths:
       - AnomalonCosmos/U1/19L57G1/DiffInterface.lean
       - AnomalonCosmos/U1/DiffInterface.lean
       has_pinned_archive: false
       has_lake_registered: true
-    - cluster_id: BODY-195
+    - cluster_id: BODY-198
       body_sha256: d71b6a43c21e51595998e8d82ec96d3c9107c2404d928dae2d525bd435ddcaa7
       paths:
       - AnomalonCosmos/U1/19L57G1/DirectTM.lean
       - Archive/DirectTuringMachineModels.lean
       has_pinned_archive: true
       has_lake_registered: false
-    - cluster_id: BODY-199
+    - cluster_id: BODY-202
       body_sha256: 496032a3a33d9bf9af31ac05595b0309ea1ab767709dada525c0714e60973441
       paths:
       - AnomalonCosmos/U1/19L57G1/Externality.lean
       - Archive/LogicalExternalityModels.lean
       has_pinned_archive: true
       has_lake_registered: false
-    - cluster_id: BODY-211
+    - cluster_id: BODY-214
       body_sha256: 720e58bf3dbbfdb32cf88402a19a77f028c8359c6460efb887fdb1d1f95101f2
       paths:
       - AnomalonCosmos/U1/19L57G1/GlobalLift.lean
       - Archive/GlobalComputabilityLiftModels.lean
       has_pinned_archive: true
       has_lake_registered: false
-    - cluster_id: BODY-239
+    - cluster_id: BODY-242
       body_sha256: 52e8b6e3f95a57d9e7ba31a990b517396bf1c94762ca3ebb9ebf9111102e1a37
       paths:
       - AnomalonCosmos/U1/19L57G1/PDModels.lean
       - Archive/PrimitiveDifferenceAuthorizationModels.lean
       has_pinned_archive: true
       has_lake_registered: false
-    - cluster_id: BODY-254
+    - cluster_id: BODY-257
       body_sha256: 0f90398c537d816c94a1228efbe3a1ec89a25ef256b87039e112751e78ef9d7f
       paths:
       - AnomalonCosmos/U1/19L57G1/PrimDiff.lean
       - AnomalonCosmos/U1/PrimDiff.lean
       has_pinned_archive: false
       has_lake_registered: true
-    - cluster_id: BODY-266
+    - cluster_id: BODY-269
       body_sha256: 936ad23c91fbe91d76ffe2b697aec5cca535834d4c1e61774941435c1a71901a
       paths:
       - AnomalonCosmos/U1/19L57G1/Replay.lean
       - Archive/ReplayPacketBindingModels.lean
       has_pinned_archive: true
       has_lake_registered: false
-    - cluster_id: BODY-283
+    - cluster_id: BODY-286
       body_sha256: fe608d01bae0787bdf47f20f7571c035621e55297585ce99eac78801487861ff
       paths:
       - AnomalonCosmos/U1/19L57G1/TapeControl.lean
       - Archive/TapeControlAuthorizationModels.lean
       has_pinned_archive: true
       has_lake_registered: false
-    - cluster_id: BODY-284
+    - cluster_id: BODY-287
       body_sha256: 5cc7e88151b27726d3873bb2c32ffb801df1e1e161e8972524f8ac6a37e63610
       paths:
       - AnomalonCosmos/U1/19L57G1/TapeTransition.lean
       - Archive/TapeTransitionInvariantModels.lean
       has_pinned_archive: true
       has_lake_registered: false
-    - cluster_id: BODY-286
+    - cluster_id: BODY-289
       body_sha256: 54b6bd72fe08e62f6069ecd09f22fd1c849f6afdd19e0e430859b82d58dab1d2
       paths:
       - AnomalonCosmos/U1/19L57G1/Terminal.lean
       - Archive/TerminalAuthorizationBoundaryModels.lean
       has_pinned_archive: true
       has_lake_registered: false
-    - cluster_id: BODY-287
+    - cluster_id: BODY-290
       body_sha256: f5983bceda8b36dd10846e93a9d7361192e51e936a87ff8a2c4263cdd0b25197
       paths:
       - AnomalonCosmos/U1/19L57G1/TokenCode.lean
       - Archive/DirectTuringMachineTokenCodeModels.lean
       has_pinned_archive: true
       has_lake_registered: false
-    - cluster_id: BODY-399
+    - cluster_id: BODY-402
       body_sha256: ef0bb80dab4b1a0b2e667934da3be0ce5fe2b5527bb7b974eb136043dd3191ae
       paths:
       - AnomalonCosmos/WdpReasoning/ReasoningAxioms.lean
       - Archive/ReasoningAxioms.lean
       has_pinned_archive: true
       has_lake_registered: true
-    - cluster_id: BODY-400
+    - cluster_id: BODY-403
       body_sha256: 03daf398abe066838f63381354d9d7086e065d5fb27b431d5db17f051c1861b8
       paths:
       - AnomalonCosmos/WdpReasoning/RefinementAxioms.lean
       - Archive/RefinementAxioms.lean
       has_pinned_archive: true
       has_lake_registered: true
-    - cluster_id: BODY-416
+    - cluster_id: BODY-419
       body_sha256: 475088b43b832fe17294586ae62291753d07292dc4d297f92121ef8620635aa1
       paths:
       - AnomalonCosmos/WitnessedDifference/Difference.lean
       - Archive/Difference.lean
       has_pinned_archive: false
       has_lake_registered: false
-    - cluster_id: BODY-555
+    - cluster_id: BODY-558
       body_sha256: ad96d2b6d6d140f301d0c78be6eaaa6ddee0f04a633c148f3f77c6b407c04139
       paths:
       - AnomalonCosmos/WitnessedDifference/Routing.lean
       - Archive/Routing.lean
       has_pinned_archive: false
       has_lake_registered: false
-    - cluster_id: BODY-614
+    - cluster_id: BODY-617
       body_sha256: acb21fa764cfceda9697ced416224ab887c2f150a80c71a2653f3e7b62067ebb
       paths:
       - AnomalonCosmos/loose_files/CarrierDependentInterpretation.lean
       - Archive/WTFATA.lean
       has_pinned_archive: true
       has_lake_registered: false
-    - cluster_id: BODY-673
+    - cluster_id: BODY-675
       body_sha256: ad9a2681d413e6b1fbfc3367204f2348083a7736b7179fd1e81a8be615880f77
       paths:
       - Archive/Balance.lean
       - Archive/LayerBalance.lean
       has_pinned_archive: true
       has_lake_registered: false
-    - cluster_id: BODY-685
+    - cluster_id: BODY-687
       body_sha256: eceeabcff8e86cd5f434d89ddca9737672470c53052d58d163f99ef5fe2c84c9
       paths:
       - Archive/CODAWitnessStandalone.lean
       - Archive/DualWitnessStandalone.lean
       has_pinned_archive: true
       has_lake_registered: false
-    - cluster_id: BODY-765
+    - cluster_id: BODY-767
       body_sha256: 546b113e852d10fad7ac199a84f993805da8d3dc6431af920dbaf234a7804e3b
       paths:
       - Archive/L1cLpHodgeDecomposition.lean
@@ -2438,11 +2476,11 @@ deduplication_plan:
       pinned_ledgers: &id038
       - fm/lean/SourceTaxonomy.tsv
   archive_audit:
-    total_files: 272
-    lean_files: 272
+    total_files: 271
+    lean_files: 271
     lake_registered: 1
-    unregistered: 271
-    pinned_in_ledgers: 194
+    unregistered: 270
+    pinned_in_ledgers: 193
     unpinned_files:
     - Archive/Action.lean
     - Archive/AxiomAudit.lean
@@ -4606,6 +4644,42 @@ non_math_file_catalog:
   source_taxonomy: null
   duplicate_cluster_id: null
   is_forwarding_stub: false
+- path: AnomalonCosmos/TheLibraryOfBabel/CosmosAssemblyGate.lean
+  top_dir: AnomalonCosmos
+  size_bytes: 23033
+  lines: 558
+  sha256: b49a9177954208213f27b23d5d1d25b4061f91d573b9f2f0bf668d828ff78f27
+  lake_modules:
+  - TheLibraryOfBabel.CosmosAssemblyGate
+  in_root_lakefile: false
+  pinned_ledgers: []
+  source_taxonomy: null
+  duplicate_cluster_id: null
+  is_forwarding_stub: false
+- path: AnomalonCosmos/TheLibraryOfBabel/DistinctionKernel.lean
+  top_dir: AnomalonCosmos
+  size_bytes: 51364
+  lines: 992
+  sha256: 4dbe727d482893dffaf559dfd753d6372a0f85eee4349a3667a34d612d5e8a10
+  lake_modules:
+  - TheLibraryOfBabel.DistinctionKernel
+  in_root_lakefile: false
+  pinned_ledgers: []
+  source_taxonomy: null
+  duplicate_cluster_id: null
+  is_forwarding_stub: false
+- path: AnomalonCosmos/TheLibraryOfBabel/RsabreakTower.lean
+  top_dir: AnomalonCosmos
+  size_bytes: 70243
+  lines: 1452
+  sha256: 83e94d8b50d924f489ceb4323e783b190b940b9c308bbccf7508660eacc1be6c
+  lake_modules:
+  - TheLibraryOfBabel.RsabreakTower
+  in_root_lakefile: false
+  pinned_ledgers: []
+  source_taxonomy: null
+  duplicate_cluster_id: null
+  is_forwarding_stub: false
 - path: AnomalonCosmos/TheLibraryOfBabel/aleph_001.lean
   top_dir: AnomalonCosmos
   size_bytes: 468269
@@ -4613,6 +4687,72 @@ non_math_file_catalog:
   sha256: 2a658e53716bc064fea96e416a3e3dc33e9fb57d5ae0c19404feab8924e2e5e2
   lake_modules:
   - TheLibraryOfBabel.aleph_001
+  in_root_lakefile: false
+  pinned_ledgers: []
+  source_taxonomy: null
+  duplicate_cluster_id: null
+  is_forwarding_stub: false
+- path: AnomalonCosmos/TheLibraryOfBabel/cosmos_dag/anomalon_cosmos_dag.dot
+  top_dir: AnomalonCosmos
+  size_bytes: 4641
+  lines: null
+  sha256: 2dff3e6037b81b099e9dd9c5c25f76677b03550ab744af215586d28a6f0affbf
+  lake_modules: []
+  in_root_lakefile: false
+  pinned_ledgers: []
+  source_taxonomy: null
+  duplicate_cluster_id: null
+  is_forwarding_stub: false
+- path: AnomalonCosmos/TheLibraryOfBabel/cosmos_dag/anomalon_cosmos_dag.json
+  top_dir: AnomalonCosmos
+  size_bytes: 1626528
+  lines: null
+  sha256: 28c532762bbce80d01a1fc3f5b9e4ac862da7baf337a2f34481e9f911a35ba88
+  lake_modules: []
+  in_root_lakefile: false
+  pinned_ledgers: []
+  source_taxonomy: null
+  duplicate_cluster_id: null
+  is_forwarding_stub: false
+- path: AnomalonCosmos/TheLibraryOfBabel/cosmos_dag/anomalon_cosmos_dag.svg
+  top_dir: AnomalonCosmos
+  size_bytes: 57152
+  lines: null
+  sha256: 983150aa3f397595dd68d6fdcad6ccb5e96120e80b5148bfbfaf5e4dfa095a63
+  lake_modules: []
+  in_root_lakefile: false
+  pinned_ledgers: []
+  source_taxonomy: null
+  duplicate_cluster_id: null
+  is_forwarding_stub: false
+- path: AnomalonCosmos/TheLibraryOfBabel/cosmos_dag/anomalon_cosmos_dag_explorer.html
+  top_dir: AnomalonCosmos
+  size_bytes: 1335447
+  lines: null
+  sha256: c63781e3540e9d39881fd8e85a675f20374eb7209046060acf51e472b991fc9a
+  lake_modules: []
+  in_root_lakefile: false
+  pinned_ledgers: []
+  source_taxonomy: null
+  duplicate_cluster_id: null
+  is_forwarding_stub: false
+- path: AnomalonCosmos/TheLibraryOfBabel/cosmos_dag/build_cosmos_dag.py
+  top_dir: AnomalonCosmos
+  size_bytes: 68112
+  lines: null
+  sha256: 43b730206734b9121633aad4205fc8052dda4cff423b42e9be1435274b773514
+  lake_modules: []
+  in_root_lakefile: false
+  pinned_ledgers: []
+  source_taxonomy: null
+  duplicate_cluster_id: null
+  is_forwarding_stub: false
+- path: AnomalonCosmos/TheTowerOfBabel/COSMOS_CONSTRUCTION_PLAN.md
+  top_dir: AnomalonCosmos
+  size_bytes: 20492
+  lines: null
+  sha256: e2a48dc3a1f33b87633f88c93cd5ef606a1d0ee19b80a2e2e89e69e5501f16a3
+  lake_modules: []
   in_root_lakefile: false
   pinned_ledgers: []
   source_taxonomy: null
@@ -4631,7 +4771,7 @@ non_math_file_catalog:
     disposition: preserve_historical
     role: historical source edition
     placement: placed
-  duplicate_cluster_id: BODY-128
+  duplicate_cluster_id: BODY-131
   is_forwarding_stub: false
 - path: AnomalonCosmos/TriggerNotLicense.lean
   top_dir: AnomalonCosmos
@@ -5188,7 +5328,7 @@ non_math_file_catalog:
   in_root_lakefile: false
   pinned_ledgers: []
   source_taxonomy: null
-  duplicate_cluster_id: BODY-165
+  duplicate_cluster_id: BODY-168
   is_forwarding_stub: false
 - path: AnomalonCosmos/U1/19L57G1/Blind.lean
   top_dir: AnomalonCosmos
@@ -5574,7 +5714,7 @@ non_math_file_catalog:
     disposition: preserve_historical
     role: historical source edition
     placement: placed
-  duplicate_cluster_id: BODY-191
+  duplicate_cluster_id: BODY-194
   is_forwarding_stub: false
 - path: AnomalonCosmos/U1/19L57G1/Derivation/IsoBridge.lean
   top_dir: AnomalonCosmos
@@ -5646,7 +5786,7 @@ non_math_file_catalog:
     disposition: preserve_historical
     role: historical source edition
     placement: placed
-  duplicate_cluster_id: BODY-193
+  duplicate_cluster_id: BODY-196
   is_forwarding_stub: false
 - path: AnomalonCosmos/U1/19L57G1/DiffInterface.lean
   top_dir: AnomalonCosmos
@@ -5661,7 +5801,7 @@ non_math_file_catalog:
     disposition: preserve_historical
     role: historical source edition
     placement: placed
-  duplicate_cluster_id: BODY-194
+  duplicate_cluster_id: BODY-197
   is_forwarding_stub: false
 - path: AnomalonCosmos/U1/19L57G1/DirectTM.lean
   top_dir: AnomalonCosmos
@@ -5676,7 +5816,7 @@ non_math_file_catalog:
     disposition: extract_math
     role: mixed application and mathematics
     placement: placed
-  duplicate_cluster_id: BODY-195
+  duplicate_cluster_id: BODY-198
   is_forwarding_stub: false
 - path: AnomalonCosmos/U1/19L57G1/EndogenousFidelityGenerator.lean
   top_dir: AnomalonCosmos
@@ -5729,7 +5869,7 @@ non_math_file_catalog:
     disposition: retain_with_application
     role: application or study
     placement: placed
-  duplicate_cluster_id: BODY-199
+  duplicate_cluster_id: BODY-202
   is_forwarding_stub: false
 - path: AnomalonCosmos/U1/19L57G1/Fewest.lean
   top_dir: AnomalonCosmos
@@ -5878,7 +6018,7 @@ non_math_file_catalog:
   in_root_lakefile: false
   pinned_ledgers: []
   source_taxonomy: null
-  duplicate_cluster_id: BODY-191
+  duplicate_cluster_id: BODY-194
   is_forwarding_stub: false
 - path: AnomalonCosmos/U1/19L57G1/Generator.lean
   top_dir: AnomalonCosmos
@@ -5905,7 +6045,7 @@ non_math_file_catalog:
     disposition: relocate_math
     role: mathematical implementation
     placement: placed
-  duplicate_cluster_id: BODY-211
+  duplicate_cluster_id: BODY-214
   is_forwarding_stub: false
 - path: AnomalonCosmos/U1/19L57G1/GraphGenesis.lean
   top_dir: AnomalonCosmos
@@ -6299,7 +6439,7 @@ non_math_file_catalog:
     disposition: retain_with_application
     role: application or study
     placement: placed
-  duplicate_cluster_id: BODY-239
+  duplicate_cluster_id: BODY-242
   is_forwarding_stub: false
 - path: AnomalonCosmos/U1/19L57G1/Paper.lean
   top_dir: AnomalonCosmos
@@ -6513,7 +6653,7 @@ non_math_file_catalog:
     disposition: preserve_historical
     role: historical source edition
     placement: placed
-  duplicate_cluster_id: BODY-254
+  duplicate_cluster_id: BODY-257
   is_forwarding_stub: false
 - path: AnomalonCosmos/U1/19L57G1/PrimitiveCore.lean
   top_dir: AnomalonCosmos
@@ -6551,7 +6691,7 @@ non_math_file_catalog:
   in_root_lakefile: false
   pinned_ledgers: []
   source_taxonomy: null
-  duplicate_cluster_id: BODY-193
+  duplicate_cluster_id: BODY-196
   is_forwarding_stub: false
 - path: AnomalonCosmos/U1/19L57G1/QuotientRetention.lean
   top_dir: AnomalonCosmos
@@ -6691,7 +6831,7 @@ non_math_file_catalog:
   in_root_lakefile: false
   pinned_ledgers: []
   source_taxonomy: null
-  duplicate_cluster_id: BODY-266
+  duplicate_cluster_id: BODY-269
   is_forwarding_stub: false
 - path: AnomalonCosmos/U1/19L57G1/Represented.lean
   top_dir: AnomalonCosmos
@@ -6938,7 +7078,7 @@ non_math_file_catalog:
     disposition: retain_with_application
     role: application or study
     placement: placed
-  duplicate_cluster_id: BODY-283
+  duplicate_cluster_id: BODY-286
   is_forwarding_stub: false
 - path: AnomalonCosmos/U1/19L57G1/TapeTransition.lean
   top_dir: AnomalonCosmos
@@ -6953,7 +7093,7 @@ non_math_file_catalog:
     disposition: retain_with_application
     role: application or study
     placement: placed
-  duplicate_cluster_id: BODY-284
+  duplicate_cluster_id: BODY-287
   is_forwarding_stub: false
 - path: AnomalonCosmos/U1/19L57G1/Tell.lean
   top_dir: AnomalonCosmos
@@ -6975,7 +7115,7 @@ non_math_file_catalog:
   in_root_lakefile: false
   pinned_ledgers: []
   source_taxonomy: null
-  duplicate_cluster_id: BODY-286
+  duplicate_cluster_id: BODY-289
   is_forwarding_stub: false
 - path: AnomalonCosmos/U1/19L57G1/TokenCode.lean
   top_dir: AnomalonCosmos
@@ -6990,7 +7130,7 @@ non_math_file_catalog:
     disposition: extract_math
     role: mixed application and mathematics
     placement: placed
-  duplicate_cluster_id: BODY-287
+  duplicate_cluster_id: BODY-290
   is_forwarding_stub: false
 - path: AnomalonCosmos/U1/19L57G1/TraceAlgebra.lean
   top_dir: AnomalonCosmos
@@ -8466,7 +8606,7 @@ non_math_file_catalog:
   in_root_lakefile: true
   pinned_ledgers: []
   source_taxonomy: null
-  duplicate_cluster_id: BODY-165
+  duplicate_cluster_id: BODY-168
   is_forwarding_stub: false
 - path: AnomalonCosmos/U1/DiffInterface.lean
   top_dir: AnomalonCosmos
@@ -8478,7 +8618,7 @@ non_math_file_catalog:
   in_root_lakefile: true
   pinned_ledgers: []
   source_taxonomy: null
-  duplicate_cluster_id: BODY-194
+  duplicate_cluster_id: BODY-197
   is_forwarding_stub: false
 - path: AnomalonCosmos/U1/EncounterAlignment.lean
   top_dir: AnomalonCosmos
@@ -8656,7 +8796,7 @@ non_math_file_catalog:
   in_root_lakefile: true
   pinned_ledgers: []
   source_taxonomy: null
-  duplicate_cluster_id: BODY-254
+  duplicate_cluster_id: BODY-257
   is_forwarding_stub: false
 - path: AnomalonCosmos/U1/PrimitiveCore.lean
   top_dir: AnomalonCosmos
@@ -8870,7 +9010,7 @@ non_math_file_catalog:
     disposition: preserve_historical
     role: historical source edition
     placement: placed
-  duplicate_cluster_id: BODY-399
+  duplicate_cluster_id: BODY-402
   is_forwarding_stub: false
 - path: AnomalonCosmos/WdpReasoning/RefinementAxioms.lean
   top_dir: AnomalonCosmos
@@ -8886,7 +9026,7 @@ non_math_file_catalog:
     disposition: preserve_historical
     role: historical source edition
     placement: placed
-  duplicate_cluster_id: BODY-400
+  duplicate_cluster_id: BODY-403
   is_forwarding_stub: false
 - path: AnomalonCosmos/WdpReasoning/WitnessedReasoning.lean
   top_dir: AnomalonCosmos
@@ -9179,7 +9319,7 @@ non_math_file_catalog:
     disposition: extract_math
     role: mixed application and mathematics
     placement: at_original
-  duplicate_cluster_id: BODY-416
+  duplicate_cluster_id: BODY-419
   is_forwarding_stub: false
 - path: AnomalonCosmos/WitnessedDifference/DyadicEncounterHandover.lean
   top_dir: AnomalonCosmos
@@ -11300,7 +11440,7 @@ non_math_file_catalog:
     disposition: retain_with_application
     role: application or study
     placement: at_original
-  duplicate_cluster_id: BODY-555
+  duplicate_cluster_id: BODY-558
   is_forwarding_stub: false
 - path: AnomalonCosmos/WitnessedDifference/RungAutomorphismMeet.lean
   top_dir: AnomalonCosmos
@@ -12169,7 +12309,7 @@ non_math_file_catalog:
   in_root_lakefile: false
   pinned_ledgers: []
   source_taxonomy: null
-  duplicate_cluster_id: BODY-614
+  duplicate_cluster_id: BODY-617
   is_forwarding_stub: false
 - path: AnomalonCosmos/loose_files/Checkpoint.lean
   top_dir: AnomalonCosmos
@@ -12967,21 +13107,6 @@ non_math_file_catalog:
   source_taxonomy: null
   duplicate_cluster_id: null
   is_forwarding_stub: false
-- path: Archive/BQNF.lean
-  top_dir: Archive
-  size_bytes: 10957
-  lines: 319
-  sha256: 655384d082205acd89190bfdfffce093e7dcd41830e13b4f2a16f9f5a747790e
-  lake_modules: []
-  in_root_lakefile: false
-  pinned_ledgers:
-  - fm/lean/SourceTaxonomy.tsv
-  source_taxonomy:
-    disposition: preserve_historical
-    role: historical source edition
-    placement: placed
-  duplicate_cluster_id: null
-  is_forwarding_stub: false
 - path: Archive/Balance.lean
   top_dir: Archive
   size_bytes: 17229
@@ -12991,7 +13116,7 @@ non_math_file_catalog:
   in_root_lakefile: false
   pinned_ledgers: []
   source_taxonomy: null
-  duplicate_cluster_id: BODY-673
+  duplicate_cluster_id: BODY-675
   is_forwarding_stub: false
 - path: Archive/Base.lean
   top_dir: Archive
@@ -13162,7 +13287,7 @@ non_math_file_catalog:
     disposition: preserve_historical
     role: historical source edition
     placement: placed
-  duplicate_cluster_id: BODY-685
+  duplicate_cluster_id: BODY-687
   is_forwarding_stub: false
 - path: Archive/Calibration.lean
   top_dir: Archive
@@ -13708,7 +13833,7 @@ non_math_file_catalog:
   in_root_lakefile: false
   pinned_ledgers: []
   source_taxonomy: null
-  duplicate_cluster_id: BODY-416
+  duplicate_cluster_id: BODY-419
   is_forwarding_stub: false
 - path: Archive/DirectTuringMachineModels.lean
   top_dir: Archive
@@ -13723,7 +13848,7 @@ non_math_file_catalog:
     disposition: preserve_historical
     role: historical source edition
     placement: placed
-  duplicate_cluster_id: BODY-195
+  duplicate_cluster_id: BODY-198
   is_forwarding_stub: false
 - path: Archive/DirectTuringMachineTokenCodeModels.lean
   top_dir: Archive
@@ -13738,7 +13863,7 @@ non_math_file_catalog:
     disposition: preserve_historical
     role: historical source edition
     placement: placed
-  duplicate_cluster_id: BODY-287
+  duplicate_cluster_id: BODY-290
   is_forwarding_stub: false
 - path: Archive/DoubleCategory.lean
   top_dir: Archive
@@ -13804,7 +13929,7 @@ non_math_file_catalog:
     disposition: preserve_historical
     role: historical source edition
     placement: placed
-  duplicate_cluster_id: BODY-685
+  duplicate_cluster_id: BODY-687
   is_forwarding_stub: false
 - path: Archive/Enriched.lean
   top_dir: Archive
@@ -14222,7 +14347,7 @@ non_math_file_catalog:
     disposition: preserve_historical
     role: historical source edition
     placement: placed
-  duplicate_cluster_id: BODY-211
+  duplicate_cluster_id: BODY-214
   is_forwarding_stub: false
 - path: Archive/GrammarCeiling.lean
   top_dir: Archive
@@ -14427,7 +14552,7 @@ non_math_file_catalog:
     disposition: preserve_historical
     role: historical source edition
     placement: placed
-  duplicate_cluster_id: BODY-765
+  duplicate_cluster_id: BODY-767
   is_forwarding_stub: false
 - path: Archive/L1cT04ComplementarySlackness.lean
   top_dir: Archive
@@ -14542,7 +14667,7 @@ non_math_file_catalog:
     disposition: preserve_historical
     role: historical source edition
     placement: placed
-  duplicate_cluster_id: BODY-673
+  duplicate_cluster_id: BODY-675
   is_forwarding_stub: false
 - path: Archive/Level15AuthorityCalculus.lean
   top_dir: Archive
@@ -14755,7 +14880,7 @@ non_math_file_catalog:
     disposition: preserve_historical
     role: historical source edition
     placement: placed
-  duplicate_cluster_id: BODY-199
+  duplicate_cluster_id: BODY-202
   is_forwarding_stub: false
 - path: Archive/LoopProducts.lean
   top_dir: Archive
@@ -14798,7 +14923,7 @@ non_math_file_catalog:
     disposition: preserve_historical
     role: historical source edition
     placement: placed
-  duplicate_cluster_id: BODY-765
+  duplicate_cluster_id: BODY-767
   is_forwarding_stub: false
 - path: Archive/LpStrictConvexity.lean
   top_dir: Archive
@@ -15231,7 +15356,7 @@ non_math_file_catalog:
     disposition: preserve_historical
     role: historical source edition
     placement: placed
-  duplicate_cluster_id: BODY-239
+  duplicate_cluster_id: BODY-242
   is_forwarding_stub: false
 - path: Archive/PrimitiveDifferenceLggr.lean
   top_dir: Archive
@@ -15403,7 +15528,7 @@ non_math_file_catalog:
     disposition: preserve_historical
     role: historical source edition
     placement: placed
-  duplicate_cluster_id: BODY-399
+  duplicate_cluster_id: BODY-402
   is_forwarding_stub: false
 - path: Archive/Receiver.lean
   top_dir: Archive
@@ -15474,7 +15599,7 @@ non_math_file_catalog:
     disposition: preserve_historical
     role: historical source edition
     placement: placed
-  duplicate_cluster_id: BODY-400
+  duplicate_cluster_id: BODY-403
   is_forwarding_stub: false
 - path: Archive/ReggeBianchiStandalone.lean
   top_dir: Archive
@@ -15545,7 +15670,7 @@ non_math_file_catalog:
     disposition: preserve_historical
     role: historical source edition
     placement: placed
-  duplicate_cluster_id: BODY-266
+  duplicate_cluster_id: BODY-269
   is_forwarding_stub: false
 - path: Archive/ReportRepair.lean
   top_dir: Archive
@@ -15656,7 +15781,7 @@ non_math_file_catalog:
   in_root_lakefile: false
   pinned_ledgers: []
   source_taxonomy: null
-  duplicate_cluster_id: BODY-555
+  duplicate_cluster_id: BODY-558
   is_forwarding_stub: false
 - path: Archive/Runner.lean
   top_dir: Archive
@@ -16156,7 +16281,7 @@ non_math_file_catalog:
     disposition: preserve_historical
     role: historical source edition
     placement: placed
-  duplicate_cluster_id: BODY-283
+  duplicate_cluster_id: BODY-286
   is_forwarding_stub: false
 - path: Archive/TapeTransitionInvariantModels.lean
   top_dir: Archive
@@ -16171,7 +16296,7 @@ non_math_file_catalog:
     disposition: preserve_historical
     role: historical source edition
     placement: placed
-  duplicate_cluster_id: BODY-284
+  duplicate_cluster_id: BODY-287
   is_forwarding_stub: false
 - path: Archive/TerminalAuthorizationBoundaryModels.lean
   top_dir: Archive
@@ -16186,7 +16311,7 @@ non_math_file_catalog:
     disposition: preserve_historical
     role: historical source edition
     placement: placed
-  duplicate_cluster_id: BODY-286
+  duplicate_cluster_id: BODY-289
   is_forwarding_stub: false
 - path: Archive/TerminalizerPolicy.lean
   top_dir: Archive
@@ -16241,7 +16366,7 @@ non_math_file_catalog:
   in_root_lakefile: false
   pinned_ledgers: []
   source_taxonomy: null
-  duplicate_cluster_id: BODY-128
+  duplicate_cluster_id: BODY-131
   is_forwarding_stub: false
 - path: Archive/Topology50.lean
   top_dir: Archive
@@ -16401,7 +16526,7 @@ non_math_file_catalog:
     disposition: preserve_historical
     role: historical source edition
     placement: placed
-  duplicate_cluster_id: BODY-614
+  duplicate_cluster_id: BODY-617
   is_forwarding_stub: false
 - path: Archive/WalkTransport.lean
   top_dir: Archive
@@ -17620,21 +17745,6 @@ non_math_file_catalog:
   lake_modules:
   - AdmissionReplay
   in_root_lakefile: true
-  pinned_ledgers:
-  - fm/lean/SourceTaxonomy.tsv
-  source_taxonomy:
-    disposition: retain_with_application
-    role: application or study
-    placement: placed
-  duplicate_cluster_id: null
-  is_forwarding_stub: false
-- path: Derivations/Studies/BqnfSignPacket.lean
-  top_dir: Derivations
-  size_bytes: 2771
-  lines: 88
-  sha256: bec302a6b103f3d810f26df46d8e0e90d4c462971edee53ed6ea8a3603828e0d
-  lake_modules: []
-  in_root_lakefile: false
   pinned_ledgers:
   - fm/lean/SourceTaxonomy.tsv
   source_taxonomy:
@@ -19997,23 +20107,6 @@ non_math_file_catalog:
     placement: at_original
   duplicate_cluster_id: null
   is_forwarding_stub: false
-- path: ProofChecks/DerivationSources/N10SnfRetirement/PassageAndFaceContracts.lean
-  top_dir: ProofChecks
-  size_bytes: 3936
-  lines: 78
-  sha256: 388d0107337f9376622d4c96af47aba4e623f34b2d4cee8b47d74b2ced1cd1d2
-  lake_modules: []
-  in_root_lakefile: false
-  pinned_ledgers:
-  - dag/lean4_fm_placement.tsv
-  - dag/derivation_layout.tsv
-  - fm/lean/SourceTaxonomy.tsv
-  source_taxonomy:
-    disposition: retain_verification_fixture
-    role: verification fixture
-    placement: at_original
-  duplicate_cluster_id: null
-  is_forwarding_stub: false
 - path: ProofChecks/EditableChordSquareCensus.lean
   top_dir: ProofChecks
   size_bytes: 484
@@ -20528,22 +20621,6 @@ non_math_file_catalog:
   size_bytes: 4190
   lines: 106
   sha256: 00062d2bd94b741046eaf7985edcaa4f4c82fe47dd7d220d6a984891a92bfa0e
-  lake_modules: []
-  in_root_lakefile: false
-  pinned_ledgers:
-  - dag/lean4_fm_placement.tsv
-  - fm/lean/SourceTaxonomy.tsv
-  source_taxonomy:
-    disposition: retain_verification_fixture
-    role: verification fixture
-    placement: at_original
-  duplicate_cluster_id: null
-  is_forwarding_stub: false
-- path: ProofChecks/Reasoning/FiniteNormalFormObligations.lean
-  top_dir: ProofChecks
-  size_bytes: 4147
-  lines: 92
-  sha256: ad99e41a47b950af82957d409828e46eb37011434645b49a8cf9ad8957607d3b
   lake_modules: []
   in_root_lakefile: false
   pinned_ledgers:
@@ -23454,9 +23531,9 @@ non_math_file_catalog:
   is_forwarding_stub: false
 - path: ProofChecks/Tfqm/Contract/Challenge/MajEnvelopeNatArithmetic.lean
   top_dir: ProofChecks
-  size_bytes: 2503
+  size_bytes: 2559
   lines: 56
-  sha256: d722877b875399a4e5c7fad6afb32810842e145de110336ab0fe093a211732ee
+  sha256: dc72c101abcd21ee4b33cf524679dfc80941d0aaaa35af069529f9a89d37c1c3
   lake_modules: []
   in_root_lakefile: false
   pinned_ledgers:
@@ -23499,9 +23576,9 @@ non_math_file_catalog:
   is_forwarding_stub: false
 - path: ProofChecks/Tfqm/Contract/Challenge/MajTrichotomyPairwiseExclusion.lean
   top_dir: ProofChecks
-  size_bytes: 1500
+  size_bytes: 1532
   lines: 32
-  sha256: 077e298ca310799066e799016a488f764d7e231ad0544fa3864e936022c9cac9
+  sha256: d6c0cfd30b27f2ac82fb7dc118931f4264a2a6d0c38816dd45af02dbfe91837b
   lake_modules: []
   in_root_lakefile: false
   pinned_ledgers:
@@ -23514,9 +23591,9 @@ non_math_file_catalog:
   is_forwarding_stub: false
 - path: ProofChecks/Tfqm/Contract/Challenge/MajTrivialH1NoClosed.lean
   top_dir: ProofChecks
-  size_bytes: 552
+  size_bytes: 564
   lines: 12
-  sha256: 30ce36a7d6bd99328fe94071cac2e5daa8a1d26064e6c31370ee6074d3fe1532
+  sha256: 217fb68ec33fa6af3bbf6adff429f250727f26beecda5e021e29dc73bd2a0abe
   lake_modules: []
   in_root_lakefile: false
   pinned_ledgers:
@@ -27686,9 +27763,9 @@ non_math_file_catalog:
   is_forwarding_stub: false
 - path: ProofChecks/Tfqm/Contract/Solution/MajEnvelopeNatArithmetic.lean
   top_dir: ProofChecks
-  size_bytes: 2838
+  size_bytes: 2894
   lines: 56
-  sha256: 71ee12cf35077b6146252757466840f9766f8962747e467e967e217b3b8f64c4
+  sha256: b02d38d0cf49afe3ea6f0b94c254db7f6cb883c5f90ca1b7a4b296adaec93675
   lake_modules: []
   in_root_lakefile: false
   pinned_ledgers:
@@ -27731,9 +27808,9 @@ non_math_file_catalog:
   is_forwarding_stub: false
 - path: ProofChecks/Tfqm/Contract/Solution/MajTrichotomyPairwiseExclusion.lean
   top_dir: ProofChecks
-  size_bytes: 1614
+  size_bytes: 1646
   lines: 32
-  sha256: b4cc1edd593d657f526f75e8ec6e6cf47cba6b0fda1295f962af72c843f7f12a
+  sha256: c7db9c99bc41d5effa5ad8de1020bbf8b0b8420bb2e93ace683ee612bb96c24d
   lake_modules: []
   in_root_lakefile: false
   pinned_ledgers:
@@ -27746,9 +27823,9 @@ non_math_file_catalog:
   is_forwarding_stub: false
 - path: ProofChecks/Tfqm/Contract/Solution/MajTrivialH1NoClosed.lean
   top_dir: ProofChecks
-  size_bytes: 580
+  size_bytes: 592
   lines: 12
-  sha256: 82e89d87929db23ad26795e69ea0877997a0c24431eab6bc31ad45f4f440d8b1
+  sha256: 8169257afd810fcf96a3d28f971d65b8442283b829afe9bc4bba106f05b0318b
   lake_modules: []
   in_root_lakefile: false
   pinned_ledgers:
@@ -31554,9 +31631,9 @@ non_math_file_catalog:
   is_forwarding_stub: false
 - path: Sciences/Physics/Quantum/FermionSign/FermionSignAll.lean
   top_dir: Sciences
-  size_bytes: 1023
-  lines: 37
-  sha256: 6a64700684ea6b35fd504c18a4ed26a6df636c186dbf857c25c5d42e3f240432
+  size_bytes: 1037
+  lines: 36
+  sha256: 840572b0804ec47fffe121eb75319dcdc13b72608d047c624b9e044ddf3197ca
   lake_modules: []
   in_root_lakefile: false
   pinned_ledgers:
@@ -32648,21 +32725,6 @@ non_math_file_catalog:
     placement: placed
   duplicate_cluster_id: null
   is_forwarding_stub: false
-- path: Sciences/Physics/Quantum/KitaevHoneycombCore.lean
-  top_dir: Sciences
-  size_bytes: 3075
-  lines: 109
-  sha256: 807ec7706fc2d8d340a3804c0b7e731f4255e72a45e095b98ef214a3aaa9ae6f
-  lake_modules: []
-  in_root_lakefile: false
-  pinned_ledgers:
-  - fm/lean/SourceTaxonomy.tsv
-  source_taxonomy:
-    disposition: extract_math
-    role: mixed application and mathematics
-    placement: placed
-  duplicate_cluster_id: null
-  is_forwarding_stub: false
 - path: Sciences/Physics/Quantum/L1ResidualSectorWeights.lean
   top_dir: Sciences
   size_bytes: 712
@@ -32708,154 +32770,110 @@ non_math_file_catalog:
     placement: placed
   duplicate_cluster_id: null
   is_forwarding_stub: false
-- path: Sciences/Physics/Quantum/MajoranaCore.lean
+- path: Sciences/Physics/Quantum/Majorana/Core.lean
   top_dir: Sciences
   size_bytes: 13157
   lines: 374
   sha256: 298fada2fe8ac8586a28babb801cee02d07ed6c0fa0783f09671fddc9adb869d
-  lake_modules: []
+  lake_modules:
+  - Majorana.Core
   in_root_lakefile: false
-  pinned_ledgers:
-  - fm/lean/SourceTaxonomy.tsv
-  source_taxonomy:
-    disposition: extract_math
-    role: mixed application and mathematics
-    placement: placed
+  pinned_ledgers: []
+  source_taxonomy: null
   duplicate_cluster_id: null
   is_forwarding_stub: false
-- path: Sciences/Physics/Quantum/MajoranaCosetWeightImport.lean
-  top_dir: Sciences
-  size_bytes: 1935
-  lines: 62
-  sha256: 4e3261fbe2ccdee609984f50074beb6d596465041a272c528ae4c7d3640918b8
-  lake_modules: []
-  in_root_lakefile: false
-  pinned_ledgers:
-  - fm/lean/SourceTaxonomy.tsv
-  source_taxonomy:
-    disposition: retain_verification_fixture
-    role: verification fixture
-    placement: placed
-  duplicate_cluster_id: null
-  is_forwarding_stub: false
-- path: Sciences/Physics/Quantum/MajoranaEvaluatorControls.lean
+- path: Sciences/Physics/Quantum/Majorana/EvaluatorControls.lean
   top_dir: Sciences
   size_bytes: 12657
   lines: 243
   sha256: 86aa7b2f12dc9d350f03de915cc862b20fb28576e12565e93a02d94f663c9115
   lake_modules: []
   in_root_lakefile: false
-  pinned_ledgers:
-  - fm/lean/SourceTaxonomy.tsv
-  source_taxonomy:
-    disposition: extract_math
-    role: mixed application and mathematics
-    placement: placed
+  pinned_ledgers: []
+  source_taxonomy: null
   duplicate_cluster_id: null
   is_forwarding_stub: false
-- path: Sciences/Physics/Quantum/MajoranaF2Trichotomy.lean
+- path: Sciences/Physics/Quantum/Majorana/ExactWitnesses.lean
   top_dir: Sciences
-  size_bytes: 6553
-  lines: 176
-  sha256: ed5025a06df1b640e798a6c2192982b3b7ed421bc858ecc2770d96b2fff559d5
-  lake_modules: []
+  size_bytes: 11636
+  lines: 309
+  sha256: 3aaad4d225b9c535b0e8bc2857a61c908299f17642146de3c42b698aa1b1363b
+  lake_modules:
+  - Majorana.ExactWitnesses
   in_root_lakefile: false
-  pinned_ledgers:
-  - fm/lean/SourceTaxonomy.tsv
-  source_taxonomy:
-    disposition: relocate_math
-    role: mathematical implementation
-    placement: placed
+  pinned_ledgers: []
+  source_taxonomy: null
   duplicate_cluster_id: null
   is_forwarding_stub: false
-- path: Sciences/Physics/Quantum/MajoranaGinCore.lean
+- path: Sciences/Physics/Quantum/Majorana/GinAndKitaev.lean
   top_dir: Sciences
-  size_bytes: 5639
-  lines: 140
-  sha256: 00133f46b352a3fdb15ce8a02f837308e26facdc0a6ce3853822cc0e8ac1cfff
-  lake_modules: []
+  size_bytes: 7857
+  lines: 222
+  sha256: 4a9633bbe7d5a5c4e79d0d7c3fcacb988d445bc72ba8625c56df452cdeb93c60
+  lake_modules:
+  - Majorana.GinAndKitaev
   in_root_lakefile: false
-  pinned_ledgers:
-  - fm/lean/SourceTaxonomy.tsv
-  source_taxonomy:
-    disposition: extract_math
-    role: mixed application and mathematics
-    placement: placed
+  pinned_ledgers: []
+  source_taxonomy: null
   duplicate_cluster_id: null
   is_forwarding_stub: false
-- path: Sciences/Physics/Quantum/MajoranaLegacyCarrierRetraction.lean
+- path: Sciences/Physics/Quantum/Majorana/QcLimitsSchedules.lean
   top_dir: Sciences
-  size_bytes: 1429
-  lines: 52
-  sha256: 81a3d3bef75c8550de5174c37588eb346cbd705557e3bcb480023a7b3148cc06
-  lake_modules: []
+  size_bytes: 8266
+  lines: 274
+  sha256: 1fe9c3390aa23f89524c5ef5d15c5c5360ef377089aecb93068977834bc02d89
+  lake_modules:
+  - Majorana.QcLimitsSchedules
   in_root_lakefile: false
-  pinned_ledgers:
-  - fm/lean/SourceTaxonomy.tsv
-  source_taxonomy:
-    disposition: relocate_math
-    role: mathematical implementation
-    placement: placed
+  pinned_ledgers: []
+  source_taxonomy: null
   duplicate_cluster_id: null
   is_forwarding_stub: false
-- path: Sciences/Physics/Quantum/MajoranaMZM.lean
+- path: Sciences/Physics/Quantum/Majorana/ReadoutControls.lean
   top_dir: Sciences
-  size_bytes: 2031
-  lines: 56
-  sha256: 674b1b4f8d8a071a7df6b40a3f77712ae63215a3ef55d1b973d030ead9ed3f6e
-  lake_modules: []
+  size_bytes: 4945
+  lines: 118
+  sha256: af1859d15b693f8f1479637599c9d101a630aad98e529a4c595831531b4e2024
+  lake_modules:
+  - Majorana.ReadoutControls
   in_root_lakefile: false
-  pinned_ledgers:
-  - fm/lean/SourceTaxonomy.tsv
-  source_taxonomy:
-    disposition: relocate_math
-    role: mathematical implementation
-    placement: placed
+  pinned_ledgers: []
+  source_taxonomy: null
   duplicate_cluster_id: null
   is_forwarding_stub: false
-- path: Sciences/Physics/Quantum/MajoranaOpenEvidenceAdequacy.lean
+- path: Sciences/Physics/Quantum/Majorana/ReadoutObstructions.lean
   top_dir: Sciences
-  size_bytes: 899
-  lines: 33
-  sha256: e45c6ff6876596edb3c629299079c5a0c9007299e2972eddc183447f7e2bfc64
-  lake_modules: []
+  size_bytes: 26787
+  lines: 644
+  sha256: fb4aba5d88deb3934adc8a04f9d30169a93756f59911be150f6e38a78eefacd8
+  lake_modules:
+  - Majorana.ReadoutObstructions
   in_root_lakefile: false
-  pinned_ledgers:
-  - fm/lean/SourceTaxonomy.tsv
-  source_taxonomy:
-    disposition: relocate_math
-    role: mathematical implementation
-    placement: placed
+  pinned_ledgers: []
+  source_taxonomy: null
   duplicate_cluster_id: null
   is_forwarding_stub: false
-- path: Sciences/Physics/Quantum/MajoranaOpenLindbladTransferEnvelope.lean
+- path: Sciences/Physics/Quantum/Majorana/TetronHomology.lean
   top_dir: Sciences
-  size_bytes: 876
-  lines: 32
-  sha256: 155e98450ce628f679f85c171e9bc0f323c8199e695b94085d32a4ba9c8af079
+  size_bytes: 11526
+  lines: 225
+  sha256: 200aee4d3cf749f9808c9f46ace9e507c21d228b813545526a3f2e38c5dd3450
   lake_modules: []
   in_root_lakefile: false
-  pinned_ledgers:
-  - fm/lean/SourceTaxonomy.tsv
-  source_taxonomy:
-    disposition: relocate_math
-    role: mathematical implementation
-    placement: placed
+  pinned_ledgers: []
+  source_taxonomy: null
   duplicate_cluster_id: null
   is_forwarding_stub: false
-- path: Sciences/Physics/Quantum/MajoranaTransferBounds.lean
+- path: Sciences/Physics/Quantum/Majorana/TorusDistance.lean
   top_dir: Sciences
-  size_bytes: 3008
-  lines: 97
-  sha256: bd77708dbb0646dc9bb5ffb823521f1f27efc8e392b04f846587ee8584051ed2
-  lake_modules: []
+  size_bytes: 3579
+  lines: 112
+  sha256: 3ca2e54b5937f99a9c840d9a7e1024c2851acf72ef21cbd5d34ebafe314134cb
+  lake_modules:
+  - Majorana.TorusDistance
   in_root_lakefile: false
-  pinned_ledgers:
-  - fm/lean/SourceTaxonomy.tsv
-  source_taxonomy:
-    disposition: relocate_math
-    role: mathematical implementation
-    placement: placed
+  pinned_ledgers: []
+  source_taxonomy: null
   duplicate_cluster_id: null
   is_forwarding_stub: false
 - path: Sciences/Physics/Quantum/MesonColorChannels.lean
@@ -33162,36 +33180,6 @@ non_math_file_catalog:
   source_taxonomy:
     disposition: retain_with_application
     role: application or study
-    placement: placed
-  duplicate_cluster_id: null
-  is_forwarding_stub: false
-- path: Sciences/Physics/Quantum/TetronFourModeCounts.lean
-  top_dir: Sciences
-  size_bytes: 883
-  lines: 34
-  sha256: be968a778d98f66735c626d11be80db87270f5e7a4b4c79bc5b7cd9221e9e612
-  lake_modules: []
-  in_root_lakefile: false
-  pinned_ledgers:
-  - fm/lean/SourceTaxonomy.tsv
-  source_taxonomy:
-    disposition: retain_verification_fixture
-    role: verification fixture
-    placement: placed
-  duplicate_cluster_id: null
-  is_forwarding_stub: false
-- path: Sciences/Physics/Quantum/TetronGf2Homology.lean
-  top_dir: Sciences
-  size_bytes: 11526
-  lines: 225
-  sha256: 200aee4d3cf749f9808c9f46ace9e507c21d228b813545526a3f2e38c5dd3450
-  lake_modules: []
-  in_root_lakefile: false
-  pinned_ledgers:
-  - fm/lean/SourceTaxonomy.tsv
-  source_taxonomy:
-    disposition: extract_math
-    role: mixed application and mathematics
     placement: placed
   duplicate_cluster_id: null
   is_forwarding_stub: false
@@ -35033,9 +35021,9 @@ non_math_file_catalog:
   is_forwarding_stub: false
 - path: lakefile.toml
   top_dir: <root>
-  size_bytes: 20880
+  size_bytes: 21165
   lines: null
-  sha256: 7303f69f7098c6dee811bfcbb70ed708588c25961060b080f958f87d0f5439f6
+  sha256: 0866489a0db9d4e42061b4916b51fc3f8eeb2c7c4a06eac76bf7b7c0b55ebcb4
   lake_modules: []
   in_root_lakefile: false
   pinned_ledgers: []
@@ -35047,6 +35035,116 @@ non_math_file_catalog:
   size_bytes: 25
   lines: null
   sha256: 302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b
+  lake_modules: []
+  in_root_lakefile: false
+  pinned_ledgers: []
+  source_taxonomy: null
+  duplicate_cluster_id: null
+  is_forwarding_stub: false
+- path: nf/BqnfSignPacket.lean
+  top_dir: nf
+  size_bytes: 2771
+  lines: 88
+  sha256: bec302a6b103f3d810f26df46d8e0e90d4c462971edee53ed6ea8a3603828e0d
+  lake_modules: []
+  in_root_lakefile: false
+  pinned_ledgers: []
+  source_taxonomy: null
+  duplicate_cluster_id: null
+  is_forwarding_stub: false
+- path: nf/FiniteNormalFormObligations.lean
+  top_dir: nf
+  size_bytes: 4147
+  lines: 92
+  sha256: ad99e41a47b950af82957d409828e46eb37011434645b49a8cf9ad8957607d3b
+  lake_modules: []
+  in_root_lakefile: false
+  pinned_ledgers: []
+  source_taxonomy: null
+  duplicate_cluster_id: null
+  is_forwarding_stub: false
+- path: nf/NormalFormLaws.lean
+  top_dir: nf
+  size_bytes: 3554
+  lines: 117
+  sha256: 2e202571f20ef5ada83b613d02cabe811be4b1580f84ccc4d32713d00f269b9d
+  lake_modules: []
+  in_root_lakefile: false
+  pinned_ledgers: []
+  source_taxonomy: null
+  duplicate_cluster_id: null
+  is_forwarding_stub: false
+- path: nf/NormalFormsCore.lean
+  top_dir: nf
+  size_bytes: 27943
+  lines: 604
+  sha256: 41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a
+  lake_modules: []
+  in_root_lakefile: false
+  pinned_ledgers: []
+  source_taxonomy: null
+  duplicate_cluster_id: null
+  is_forwarding_stub: false
+- path: nf/SnfRetirement/BqnfSlice.lean
+  top_dir: nf
+  size_bytes: 3638
+  lines: 109
+  sha256: b0c7ee1a7a21ccba36ab0c41567c6ccd2a4b7722a59fe9f05f95c64bcb13672f
+  lake_modules: []
+  in_root_lakefile: true
+  pinned_ledgers: []
+  source_taxonomy: null
+  duplicate_cluster_id: null
+  is_forwarding_stub: false
+- path: nf/SnfRetirement/ExternalBqnf.lean
+  top_dir: nf
+  size_bytes: 7928
+  lines: 235
+  sha256: bba020e71072b71f3d7d80fe5766e9d9be57ab02f7d6ee8e900cea605c36fbca
+  lake_modules: []
+  in_root_lakefile: true
+  pinned_ledgers: []
+  source_taxonomy: null
+  duplicate_cluster_id: null
+  is_forwarding_stub: false
+- path: nf/SnfRetirement/PassageAndFaceContracts.lean
+  top_dir: nf
+  size_bytes: 3936
+  lines: 78
+  sha256: 388d0107337f9376622d4c96af47aba4e623f34b2d4cee8b47d74b2ced1cd1d2
+  lake_modules: []
+  in_root_lakefile: false
+  pinned_ledgers: []
+  source_taxonomy: null
+  duplicate_cluster_id: null
+  is_forwarding_stub: false
+- path: nf/SnfRetirement/SixNf.lean
+  top_dir: nf
+  size_bytes: 6914
+  lines: 178
+  sha256: 228227797b62dc519e637bfe78e160761c90e1584343d56f447abf4a439d6431
+  lake_modules: []
+  in_root_lakefile: true
+  pinned_ledgers: []
+  source_taxonomy: null
+  duplicate_cluster_id: null
+  is_forwarding_stub: false
+- path: nf/SnfRetirement/SixNfDomains.lean
+  top_dir: nf
+  size_bytes: 7600
+  lines: 179
+  sha256: 886ae1c48e61a586b2f5176b4dda8aff5761c610c7582a153e2e7842e8b5861a
+  lake_modules: []
+  in_root_lakefile: true
+  pinned_ledgers: []
+  source_taxonomy: null
+  duplicate_cluster_id: null
+  is_forwarding_stub: false
+- path: nf/SwitchingNormalForm.lean
+  top_dir: nf
+  size_bytes: 49528
+  lines: 1335
+  sha256: e83ec8c3651888fd3ae7c2abba9e2b5216c5b0c027dd02308280f9bcaec09d05
   lake_modules: []
   in_root_lakefile: false
   pinned_ledgers: []
@@ -35088,7 +35186,9 @@ all_fm_lean_files_by_directory:
   "AnomalonCosmos/LGGR": ["LggrVIII.lean", "WorldLGGRWitness.lean", "lakefile.lean"]
   "AnomalonCosmos/Research": ["ApartFirst.lean", "ApartnessFibres.lean", "HalfExchangeExtension.lean", "LocalDifference.lean", "OrientationPrice.lean", "Presentations.lean", "QuantumFork.lean", "Rebuild.lean", "ReflectionBridges.lean", "Reflective.lean", "UnnamedStructure.lean", "Yardstick.lean"]
   "AnomalonCosmos/TheAleph": ["aleph.lean"]
-  "AnomalonCosmos/TheLibraryOfBabel": ["aleph_001.lean"]
+  "AnomalonCosmos/TheLibraryOfBabel": ["CosmosAssemblyGate.lean", "DistinctionKernel.lean", "RsabreakTower.lean", "aleph_001.lean"]
+  "AnomalonCosmos/TheLibraryOfBabel/cosmos_dag": ["anomalon_cosmos_dag.dot", "anomalon_cosmos_dag.json", "anomalon_cosmos_dag.svg", "anomalon_cosmos_dag_explorer.html", "build_cosmos_dag.py"]
+  "AnomalonCosmos/TheTowerOfBabel": ["COSMOS_CONSTRUCTION_PLAN.md"]
   "AnomalonCosmos/U0": ["BoundaryWeights.lean", "ClosureContinuation.lean", "ConcernRetake.lean", "CueWindows.lean", "DecisionMemory.lean", "FactorDomainsCompat.lean", "InterpreterLimits.lean", "KeepEndorsement.lean", "NetworkFidelity.lean", "ObsDescentBridge.lean", "Observation.lean", "ObservationCompat.lean", "ObserverPairsCompat.lean", "Participation.lean", "PassageAttachment.lean", "PointedOccurrence.lean", "PointedOccurrenceCompat.lean", "PrimitiveWitness.lean", "PrimitiveWitnessCompat.lean", "README.md", "ReadingFClasses.lean", "RelativeCompressionCompat.lean", "ReportCollision.lean", "ReportCollisionCompat.lean", "ResponsePrices.lean", "StageRefinementCompat.lean", "SuccessionDuration.lean", "SupplyAndDemand.lean", "ThreePointMapInvalidation.lean", "TransportObstruction.lean", "U0Beginning.lean", "WindowCapacity.lean"]
   "AnomalonCosmos/U1": ["BypassContact.lean", "ColumnInstallation.lean", "ComputationDescent.lean", "ContactHandoff.lean", "ContextProgram.lean", "ContextReadings.lean", "DerivationBasic.lean", "DiffInterface.lean", "EncounterAlignment.lean", "EncounterCollision.lean", "Eschaton.lean", "FixedCueResponse.lean", "FourStartingPoints.lean", "GenesisPassage.lean", "GenesisPrototype.lean", "GenesisReadings.lean", "GenesisRealization.lean", "GenesisRoster.lean", "LocalContactWarrant.lean", "PartialObservation.lean", "PartnerWalkObservation.lean", "PassageReadings.lean", "PrimDiff.lean", "PrimitiveCore.lean", "README.md", "ReciprocalHandoff.lean", "RelationFoundations.lean", "RosterPreparation.lean", "U1Genesis.lean", "UnaryDescent.lean", "WORK_QUEUE.md", "bypass_contact_verification.json", "contact_verification.json", "fixed_cue_verification.json", "program_review.json", "program_verification.json", "relocation.json", "source_inventory.yaml", "u1_file_summaries.json"]
   "AnomalonCosmos/U1/19L57G1": [".gitattributes", "Answers.lean", "Attachment.lean", "AuthIncompleteness.lean", "AuthorizationComparison.lean", "Balance.lean", "Basic.lean", "Blind.lean", "BoundaryCancellation.lean", "Breaking.lean", "Bridge.lean", "CanonicalMinimizer.lean", "CapacityBound.lean", "Carry.lean", "ClosureSymmetry.lean", "Cochain.lean", "Compare.lean", "Completion.lean", "Compression.lean", "Constitution.lean", "ContactBridge.lean", "ContactKernel.lean", "Contain.lean", "ControllerCategory.lean", "Core.lean", "CosmosBeginningChecks.lean", "Cost.lean", "CountTransport.lean", "Counting.lean", "Derivation.lean", "DiffInterface.lean", "DirectTM.lean", "EndogenousFidelityGenerator.lean", "Erasure.lean", "Ext.lean", "Externality.lean", "Fewest.lean", "FidelityClosure.lean", "Fill.lean", "Finite.lean", "ForestAcyclicity.lean", "ForestOracle.lean", "ForestStatements.lean", "FormRenaming.lean", "FormTransport.lean", "FreeAbelian.lean", "G1Class.lean", "Generator.lean", "GlobalLift.lean", "GraphGenesis.lean", "GraphHomology.lean", "HigherStructure.lean", "HistogramDescent.lean", "Homology.lean", "Horizon.lean", "Inertia.lean", "Initiality.lean", "InterpreterBoundary.lean", "InvolutionPrimitiveTrial.lean", "IsoCanon.lean", "IsoCollapse.lean", "Kernel.lean", "LadderGeneral.lean", "ListedHistorySummary.lean", "LocalStrategy.lean", "Map.lean", "MathlibBridge.lean", "Mention.lean", "Merge.lean", "N11Oq05ToOq08.lean", "N9Oq01ToOq04.lean", "Nothing.lean", "Observation.lean", "ObserverInventory.lean", "Order.lean", "PDBridge.lean", "PDModels.lean", "Paper.lean", "Paper000.lean", "PaperCanonical.lean", "PaperOrbit.lean", "PaperSearch.lean", "PaperWire.lean", "Paths.lean", "Permutation.lean", "Pigeonhole.lean", "Plain.lean", "PostMergeReviewChecks.lean", "PresentationDescent.lean", "PresentationNaturality.lean", "PresentationRelativity.lean", "PrimDiff.lean", "PrimitiveCore.lean", "Progress.lean", "Quot.lean", "QuotientRetention.lean", "Raise.lean", "Reach.lean", "Record.lean", "Refusal.lean", "RefusalFrontier.lean", "RegimeAction.lean", "Rename.lean", "RenamingStructure.lean", "Replay.lean", "Represented.lean", "ResidualClosure.lean", "Rounds.lean", "RuleBridge.lean", "Run.lean", "Same.lean", "SecondRun.lean", "SeparationCapacity.lean", "Seventh.lean", "SnCarrier.lean", "SnSyntax.lean", "SnTheorems.lean", "StableContent.lean", "State.lean", "Step.lean", "SupplyErasure.lean", "Swap.lean", "TapeControl.lean", "TapeTransition.lean", "Tell.lean", "Terminal.lean", "TokenCode.lean", "TraceAlgebra.lean", "TransitionAlphabet.lean", "TransitionTransport.lean", "TriangleHomology.lean", "Twentysecond.lean", "Twentythird.lean", "Undo.lean", "WeightProfile.lean", "WirPrimitiveChecks.lean", "WitnessedPackageComposition.lean"]
@@ -35118,7 +35218,7 @@ all_fm_lean_files_by_directory:
   "AnomalonCosmos/WitnessedDifference/Batch01": ["Histories.lean", "HostRule.lean", "Reports.lean"]
   "AnomalonCosmos/WitnessedDifference/WitnessedDifference": ["Obstruction.lean"]
   "AnomalonCosmos/loose_files": ["AcceptanceLawCollision.lean", "AttestationControls.lean", "AutonomousStepping.lean", "BinaryChannel.lean", "BinaryCoordinates.lean", "BinaryLawDistinction.lean", "BinaryVariation.lean", "BoundaryReceipt.lean", "CarrierDependentInterpretation.lean", "Checkpoint.lean", "CoherentPreparations.lean", "ComplexDimensionAndRungSymmetry.lean", "ContextParityCertificates.lean", "CorrectionCensus.lean", "CorrectionOrigins.lean", "CountingCost.lean", "CoupledRelationalProjectors.lean", "DiagonalErasure.lean", "DiagonalTrace.lean", "DifferenceVocabulary.lean", "DyadicThreadTopologyPrices.lean", "EdgeWithoutNodes.lean", "EmpiricalModel.lean", "EmpiricalRepair.lean", "EncounterAttestation.lean", "EncounterPerformance.lean", "FClassDistinctness.lean", "FamilyClosureNaturality.lean", "FamilyKnowledge.lean", "FixedReader.lean", "GeneralBoundaryCancellation.lean", "Ignition.lean", "IncidenceIdentity.lean", "LocalCompatibility.lean", "LocalReuse.lean", "LocalStrategyCapacity.lean", "LocalToGlobalConfluence.lean", "MirrorNonIdentification.lean", "OccasionNameBinding.lean", "OccasionNameVerdict.lean", "PartnerNameWarrant.lean", "PartnerOrbitCoverage.lean", "PointedInitiality.lean", "ReaderCorpusReuse.lean", "RegimeAndColon.lean", "ReportDescent.lean", "ReportReader.lean", "RetentionAndRefusal.lean", "RulerTransport.lean", "SituatedInquiry.lean", "SummarySufficiency.lean", "TorsorAndOperations.lean", "TwoSidedCorrection.lean", "TwoSidedCorrectionControls.lean", "VerdictMinimum.lean", "WarrantHistories.lean", "WitnessedComparison.lean"]
-  "Archive": ["Action.lean", "AdditiveTensorCompletion.lean", "AllDegreeCurvature.lean", "AnswerKeeping.lean", "AntimorphicInvolution.lean", "AssociatorTables.lean", "AuthorityDescent.lean", "AuthorityGap.lean", "AuthorityResidual.lean", "AuthorizationIncompletenessCore.lean", "AxiomAudit.lean", "AxiomReport.lean", "BQNF.lean", "Balance.lean", "Base.lean", "Basic.lean", "BehavioralQuotient.lean", "BinaryCycleFeasibility.lean", "Blindness.lean", "BookedPhase.lean", "BoundAxioms.lean", "BoundedStabilization.lean", "Braided.lean", "BudgetedReleases.lean", "C750AxiomCensus.lean", "CODAWitnessStandalone.lean", "Calibration.lean", "Capability.lean", "CarrierBridge.lean", "CarrierOrigin.lean", "CatalogueSignatures.lean", "Census.lean", "Central.lean", "Chain.lean", "Chains.lean", "Challenge1.lean", "Challenge2.lean", "Challenge3.lean", "Characters.lean", "ClassicalExclusion.lean", "CochainExactness.lean", "CoherenceTheorems.lean", "CohomologyClass.lean", "Commitment.lean", "CompactlyGenerated.lean", "ComplexTensorBalancing.lean", "ConcreteIncidence.lean", "ConfirmedRuns.lean", "Control.lean", "Core.lean", "CoreL02008PrimitiveDifferenceBridge.lean", "CoreL02530DiagonalShortcutRefusal.lean", "CoreL02539EpkLiftGate.lean", "CoreL02541PrimitiveSpineSummaryGate.lean", "CrossVerification.lean", "CurvatureCochain.lean", "CurvedDerivation.lean", "CurvedDerivationStandalone.lean", "Cycle.lean", "CycleWords.lean", "Demo3ProtocolInvariants.lean", "DendroidalSet.lean", "Depth.lean", "DerivationDagQMClosure.lean", "Diagonal.lean", "DiagonalIdentity.lean", "Difference.lean", "DirectTuringMachineModels.lean", "DirectTuringMachineTokenCodeModels.lean", "DoubleCategory.lean", "Dual.lean", "DualCertificate.lean", "DualEndpoints.lean", "DualWitnessStandalone.lean", "Enriched.lean", "Er007TowerZeta.lean", "ExceptionPipeline.lean", "ExchangeCoefficients.lean", "Execution.lean", "Expressivity.lean", "ExpressivityAxiomAudit.lean", "ExpressivityNorm.lean", "FaceProducts.lean", "Family.lean", "FiniteBoundary.lean", "FiniteConsequences.lean", "FiniteDistinction.lean", "FiniteHermitianization.lean", "FiniteProcessComposition.lean", "FiniteStateEffectReadout.lean", "FlatLossAndCurvature.lean", "FlowCertificate.lean", "Fork.lean", "FullCensus.lean", "Gauss.lean", "GenerativeHistoryCompression.lean", "GenesisBellCertificate.lean", "GenesisContinuation.lean", "GenesisJoint.lean", "GenesisJointOperations.lean", "GenesisSimulation.lean", "GenesisTrace.lean", "GleasonAudit.lean", "GlobalComputabilityLiftModels.lean", "GrammarCeiling.lean", "GrammarDepthCeiling.lean", "HeterogeneousIncidence.lean", "HingeDeficits.lean", "HopFixture.lean", "IdentityTypes.lean", "Instance.lean", "Institution.lean", "IsolatedRoots.lean", "JointDetectorAdequacy.lean", "JointPayoffs.lean", "Kernel.lean", "L1cCore.lean", "L1cLpDuality.lean", "L1cLpHodgeDecomposition.lean", "L1cT04ComplementarySlackness.lean", "L1cT05CycleInvariant.lean", "L1cT07BianchiNilpotency.lean", "LGGR.lean", "LGGR1.lean", "LGGR2.lean", "LGGR3.lean", "LayerBalance.lean", "Level15AuthorityCalculus.lean", "Level16IndObject.lean", "Level17HodgeDecomposition.lean", "Level18ZeroFloatLaw.lean", "Level19IharaZetaQuarantine.lean", "Level20AutopoieticCohomology.lean", "Level22FibredDependentContexts.lean", "Level23SheafDescent.lean", "Level80ScopedAuthorization.lean", "LggrIEvaluatedPathKernels.lean", "LggrNonFactorization.lean", "Lib.lean", "LiftPatchSemantics.lean", "LocalObservationCompletion.lean", "LogicalExternalityModels.lean", "LoopProducts.lean", "LpCore.lean", "LpHodgeHelmholtz.lean", "LpStrictConvexity.lean", "LpWeakDuality.lean", "Master.lean", "MirrorPairs.lean", "ModelCategory.lean", "MssnObstructionDetector.lean", "NamedFrames.lean", "Native.lean", "NaturalSections.lean", "Observe.lean", "Observer.lean", "ObserverRobustControlCore.lean", "Obstruction.lean", "OneClickGluing.lean", "OntologyBasic.lean", "OperadicNerve.lean", "OperationTreeFold.lean", "OrderedLog.lean", "OriginalGenesisObserver.lean", "OutwardBounds.lean", "OverlapChoices.lean", "Paper001.lean", "ParityLaws.lean", "Passage.lean", "PatchedViews.lean", "Path.lean", "Periodic.lean", "PhaseReceiver.lean", "PrimeTriadRouterStandalone.lean", "PrimitiveAdmissionFloor.lean", "PrimitiveDifferenceAuthorizationModels.lean", "PrimitiveDifferenceLggr.lean", "PrimitiveDifferenceP0Bridge.lean", "Probability.lean", "Product.lean", "ProjectiveSystem.lean", "Promotion.lean", "Qddc.lean", "QuotientBoundary.lean", "RatedLimits.lean", "RationalChshGluing.lean", "Reachable.lean", "ReasoningAxioms.lean", "Receiver.lean", "ReconstructionArithmetic.lean", "ReconstructionGeometry.lean", "Record.lean", "RefinementAxioms.lean", "ReggeBianchiStandalone.lean", "Regulate.lean", "ReindexedFibres.lean", "Rename.lean", "ReplayPacketBindingModels.lean", "ReportRepair.lean", "Representation.lean", "Residual.lean", "Restriction.lean", "Ribbon.lean", "RimCochains.lean", "RoleFailure.lean", "RootGaugeNormalization.lean", "Routing.lean", "Runner.lean", "RuntimeLimits.lean", "RustLeanNormAgreement.lean", "SameBackground.lean", "ScaleSteps.lean", "Schedule.lean", "ScopeFence.lean", "Select.lean", "Semantics.lean", "ShadowFactorization.lean", "SharedKernel.lean", "SheafContextualityStandalone.lean", "SignedCells.lean", "SignedTotals.lean", "SimplicialSet.lean", "SizeKeeping.lean", "SnOffImage.lean", "SnPacketGame.lean", "SnSymbolGameAndPackets.lean", "SnTower.lean", "StableInfinityCategory.lean", "StableProfiles.lean", "Stage0LiftNecessity.lean", "Stage1LiftNecessity.lean", "StepWeights.lean", "Steps.lean", "StrictCompletion.lean", "Sweeper.lean", "SymbolCarrier.lean", "SymbolGame.lean", "Symmetry.lean", "Syntax.lean", "SystemAudit.lean", "TablePolynomial.lean", "TableRoots.lean", "TapeControlAuthorizationModels.lean", "TapeTransitionInvariantModels.lean", "TerminalAuthorizationBoundaryModels.lean", "TerminalizerPolicy.lean", "ThreeWaySplit.lean", "ThymusScreening.lean", "TokenFrontier.lean", "Topology50.lean", "TowerLadder.lean", "Translation.lean", "TransportIdentities.lean", "TriggerNotLicense.lean", "TrotterObservableFiltering.lean", "TwoLoci.lean", "TwoPartyBound.lean", "TypedPacketShadow.lean", "UnitRows.lean", "UseOnceTerms.lean", "WTFATA.lean", "WalkTransport.lean", "WdpBatch10Rep.lean", "WdpBatch11Rep.lean", "WdpBatch12Rep.lean", "WdpBatch13Rep.lean", "WdpBatch9Rep.lean", "WeightedProfileDefect.lean", "WeightedUpdate.lean", "WitnessedTriples.lean", "Xi.lean", "lakefile.lean"]
+  "Archive": ["Action.lean", "AdditiveTensorCompletion.lean", "AllDegreeCurvature.lean", "AnswerKeeping.lean", "AntimorphicInvolution.lean", "AssociatorTables.lean", "AuthorityDescent.lean", "AuthorityGap.lean", "AuthorityResidual.lean", "AuthorizationIncompletenessCore.lean", "AxiomAudit.lean", "AxiomReport.lean", "Balance.lean", "Base.lean", "Basic.lean", "BehavioralQuotient.lean", "BinaryCycleFeasibility.lean", "Blindness.lean", "BookedPhase.lean", "BoundAxioms.lean", "BoundedStabilization.lean", "Braided.lean", "BudgetedReleases.lean", "C750AxiomCensus.lean", "CODAWitnessStandalone.lean", "Calibration.lean", "Capability.lean", "CarrierBridge.lean", "CarrierOrigin.lean", "CatalogueSignatures.lean", "Census.lean", "Central.lean", "Chain.lean", "Chains.lean", "Challenge1.lean", "Challenge2.lean", "Challenge3.lean", "Characters.lean", "ClassicalExclusion.lean", "CochainExactness.lean", "CoherenceTheorems.lean", "CohomologyClass.lean", "Commitment.lean", "CompactlyGenerated.lean", "ComplexTensorBalancing.lean", "ConcreteIncidence.lean", "ConfirmedRuns.lean", "Control.lean", "Core.lean", "CoreL02008PrimitiveDifferenceBridge.lean", "CoreL02530DiagonalShortcutRefusal.lean", "CoreL02539EpkLiftGate.lean", "CoreL02541PrimitiveSpineSummaryGate.lean", "CrossVerification.lean", "CurvatureCochain.lean", "CurvedDerivation.lean", "CurvedDerivationStandalone.lean", "Cycle.lean", "CycleWords.lean", "Demo3ProtocolInvariants.lean", "DendroidalSet.lean", "Depth.lean", "DerivationDagQMClosure.lean", "Diagonal.lean", "DiagonalIdentity.lean", "Difference.lean", "DirectTuringMachineModels.lean", "DirectTuringMachineTokenCodeModels.lean", "DoubleCategory.lean", "Dual.lean", "DualCertificate.lean", "DualEndpoints.lean", "DualWitnessStandalone.lean", "Enriched.lean", "Er007TowerZeta.lean", "ExceptionPipeline.lean", "ExchangeCoefficients.lean", "Execution.lean", "Expressivity.lean", "ExpressivityAxiomAudit.lean", "ExpressivityNorm.lean", "FaceProducts.lean", "Family.lean", "FiniteBoundary.lean", "FiniteConsequences.lean", "FiniteDistinction.lean", "FiniteHermitianization.lean", "FiniteProcessComposition.lean", "FiniteStateEffectReadout.lean", "FlatLossAndCurvature.lean", "FlowCertificate.lean", "Fork.lean", "FullCensus.lean", "Gauss.lean", "GenerativeHistoryCompression.lean", "GenesisBellCertificate.lean", "GenesisContinuation.lean", "GenesisJoint.lean", "GenesisJointOperations.lean", "GenesisSimulation.lean", "GenesisTrace.lean", "GleasonAudit.lean", "GlobalComputabilityLiftModels.lean", "GrammarCeiling.lean", "GrammarDepthCeiling.lean", "HeterogeneousIncidence.lean", "HingeDeficits.lean", "HopFixture.lean", "IdentityTypes.lean", "Instance.lean", "Institution.lean", "IsolatedRoots.lean", "JointDetectorAdequacy.lean", "JointPayoffs.lean", "Kernel.lean", "L1cCore.lean", "L1cLpDuality.lean", "L1cLpHodgeDecomposition.lean", "L1cT04ComplementarySlackness.lean", "L1cT05CycleInvariant.lean", "L1cT07BianchiNilpotency.lean", "LGGR.lean", "LGGR1.lean", "LGGR2.lean", "LGGR3.lean", "LayerBalance.lean", "Level15AuthorityCalculus.lean", "Level16IndObject.lean", "Level17HodgeDecomposition.lean", "Level18ZeroFloatLaw.lean", "Level19IharaZetaQuarantine.lean", "Level20AutopoieticCohomology.lean", "Level22FibredDependentContexts.lean", "Level23SheafDescent.lean", "Level80ScopedAuthorization.lean", "LggrIEvaluatedPathKernels.lean", "LggrNonFactorization.lean", "Lib.lean", "LiftPatchSemantics.lean", "LocalObservationCompletion.lean", "LogicalExternalityModels.lean", "LoopProducts.lean", "LpCore.lean", "LpHodgeHelmholtz.lean", "LpStrictConvexity.lean", "LpWeakDuality.lean", "Master.lean", "MirrorPairs.lean", "ModelCategory.lean", "MssnObstructionDetector.lean", "NamedFrames.lean", "Native.lean", "NaturalSections.lean", "Observe.lean", "Observer.lean", "ObserverRobustControlCore.lean", "Obstruction.lean", "OneClickGluing.lean", "OntologyBasic.lean", "OperadicNerve.lean", "OperationTreeFold.lean", "OrderedLog.lean", "OriginalGenesisObserver.lean", "OutwardBounds.lean", "OverlapChoices.lean", "Paper001.lean", "ParityLaws.lean", "Passage.lean", "PatchedViews.lean", "Path.lean", "Periodic.lean", "PhaseReceiver.lean", "PrimeTriadRouterStandalone.lean", "PrimitiveAdmissionFloor.lean", "PrimitiveDifferenceAuthorizationModels.lean", "PrimitiveDifferenceLggr.lean", "PrimitiveDifferenceP0Bridge.lean", "Probability.lean", "Product.lean", "ProjectiveSystem.lean", "Promotion.lean", "Qddc.lean", "QuotientBoundary.lean", "RatedLimits.lean", "RationalChshGluing.lean", "Reachable.lean", "ReasoningAxioms.lean", "Receiver.lean", "ReconstructionArithmetic.lean", "ReconstructionGeometry.lean", "Record.lean", "RefinementAxioms.lean", "ReggeBianchiStandalone.lean", "Regulate.lean", "ReindexedFibres.lean", "Rename.lean", "ReplayPacketBindingModels.lean", "ReportRepair.lean", "Representation.lean", "Residual.lean", "Restriction.lean", "Ribbon.lean", "RimCochains.lean", "RoleFailure.lean", "RootGaugeNormalization.lean", "Routing.lean", "Runner.lean", "RuntimeLimits.lean", "RustLeanNormAgreement.lean", "SameBackground.lean", "ScaleSteps.lean", "Schedule.lean", "ScopeFence.lean", "Select.lean", "Semantics.lean", "ShadowFactorization.lean", "SharedKernel.lean", "SheafContextualityStandalone.lean", "SignedCells.lean", "SignedTotals.lean", "SimplicialSet.lean", "SizeKeeping.lean", "SnOffImage.lean", "SnPacketGame.lean", "SnSymbolGameAndPackets.lean", "SnTower.lean", "StableInfinityCategory.lean", "StableProfiles.lean", "Stage0LiftNecessity.lean", "Stage1LiftNecessity.lean", "StepWeights.lean", "Steps.lean", "StrictCompletion.lean", "Sweeper.lean", "SymbolCarrier.lean", "SymbolGame.lean", "Symmetry.lean", "Syntax.lean", "SystemAudit.lean", "TablePolynomial.lean", "TableRoots.lean", "TapeControlAuthorizationModels.lean", "TapeTransitionInvariantModels.lean", "TerminalAuthorizationBoundaryModels.lean", "TerminalizerPolicy.lean", "ThreeWaySplit.lean", "ThymusScreening.lean", "TokenFrontier.lean", "Topology50.lean", "TowerLadder.lean", "Translation.lean", "TransportIdentities.lean", "TriggerNotLicense.lean", "TrotterObservableFiltering.lean", "TwoLoci.lean", "TwoPartyBound.lean", "TypedPacketShadow.lean", "UnitRows.lean", "UseOnceTerms.lean", "WTFATA.lean", "WalkTransport.lean", "WdpBatch10Rep.lean", "WdpBatch11Rep.lean", "WdpBatch12Rep.lean", "WdpBatch13Rep.lean", "WdpBatch9Rep.lean", "WeightedProfileDefect.lean", "WeightedUpdate.lean", "WitnessedTriples.lean", "Xi.lean", "lakefile.lean"]
   "Derivations/BlackHoles": ["HappyThreeReadings.lean"]
   "Derivations/GradeTwo": ["AgentTwo.lean", "CallerBoundChild.lean", "FiniteLedgers.lean", "JsonReplay.lean", "NativeModelBridge.lean", "RecoveredContracts.lean", "TypedQuery.lean"]
   "Derivations/Owe200/Review/CheckedEnvironment": ["FivePrinciples.lean", "TargetEnvironment.lean"]
@@ -35137,7 +35237,7 @@ all_fm_lean_files_by_directory:
   "Derivations/Reasoning/GradeOne/RationalGates": ["Agreement.lean", "Constructive.lean"]
   "Derivations/Reasoning/GradeOne/Remaining": ["ArchiveFacts.lean"]
   "Derivations/Reasoning/GradeTwo": ["Agent2ProbeOwners.lean", "FiniteEvidence.lean", "NoetherLadderCensus.lean", "RouteBridges.lean", "SourceChecks.lean", "SourceResults.lean"]
-  "Derivations/Studies": ["AdmissionAcyclicity.lean", "AdmissionReplay.lean", "BqnfSignPacket.lean", "CarrierAdmissionGate.lean", "GaussianMatrixRecoveryLift.lean", "GrandUnifiedMasterSynthesis.lean", "InternalMetatheory.lean", "InterpreterVerdict.lean", "MasterClassification.lean", "RequirementChannel.lean"]
+  "Derivations/Studies": ["AdmissionAcyclicity.lean", "AdmissionReplay.lean", "CarrierAdmissionGate.lean", "GaussianMatrixRecoveryLift.lean", "GrandUnifiedMasterSynthesis.lean", "InternalMetatheory.lean", "InterpreterVerdict.lean", "MasterClassification.lean", "RequirementChannel.lean"]
   "Derivations/Studies/Integration/MarkIMarkIiWitness/Lean4": ["ConditionalBookkeeping.lean", "MarkWitnessFinite.lean"]
   "Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4": ["FidelityAdequacy.lean", "SLevel.lean"]
   "Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland": ["ConcreteHintDPO.lean", "ConcretePromptRewrite.lean", "GateIdeal.lean", "ProtectedRewrite.lean"]
@@ -35905,7 +36005,7 @@ all_fm_lean_files_by_directory:
   "Math/AlgebraicGeometry/StableCoordinate": ["ActionWeightDerivative.lean", "AffineGeometry.lean", "AffineNormalization.lean", "All.lean", "AllFibers.lean", "AmbientMaps.lean", "AssociatedGradedPresentation.lean", "BundleCharts.lean", "BundlePrincipalization.lean", "ChartIntersection.lean", "ChartLNDConstant.lean", "CoactionAction.lean", "CoactionBaseNaturality.lean", "CoactionLND.lean", "CoordinateDerivation.lean", "CoordinateLeadingDerivation.lean", "CoordinateToQuadric.lean", "Definitions.lean", "Degree.lean", "DerivationScalarUpgrade.lean", "DerivationTopShift.lean", "DeterminantActionWeights.lean", "DeterminantCharts.lean", "DeterminantDomain.lean", "DeterminantFinalStep.lean", "DeterminantGradedObstruction.lean", "DeterminantGradings.lean", "DeterminantIntersection.lean", "DeterminantLeadingReduction.lean", "DeterminantLiftWeights.lean", "DeterminantNonzero.lean", "DeterminantPrimeA.lean", "DeterminantRigidity.lean", "DeterminantRing.lean", "DeterminantUFD.lean", "DeterminantWeights.lean", "ExponentialShift.lean", "FactorialClosure.lean", "FilteredRees.lean", "FilteredReesDerivation.lean", "FiltrationDerivationShift.lean", "FiltrationSeparation.lean", "FrameCoassociativity.lean", "FrameLiftCoassoc.lean", "FrameLiftUniqueness.lean", "FrameNormalization.lean", "FrameQuotientMap.lean", "FrameScaling.lean", "GeometricInterpretation.lean", "GradedDegeneration.lean", "GradedPresentationKernel.lean", "GradedPresentationMap.lean", "GradedRelation.lean", "GradedRelationSanity.lean", "HomogeneousQuotient.lean", "HomogeneousQuotientWeight.lean", "IntegerFiltrationDegree.lean", "IteratedQuotient.lean", "LNDAction.lean", "LNDExponential.lean", "LNDExponentialLaw.lean", "LaurentDerivationTransport.lean", "LaurentLNDDescent.lean", "LaurentPresentation.lean", "LaurentWeightObstruction.lean", "LaurentWeightedMap.lean", "LeadingComponent.lean", "LeadingLocallyNilpotent.lean", "LiftObstruction.lean", "Linearization.lean", "LocalizationIntersection.lean", "LocalizationLND.lean", "MatrixChange.lean", "ModificationEmbedding.lean", "ModificationPieces.lean", "NonCoordinate.lean", "NonnegativeWeights.lean", "NonzeroFiber.lean", "NonzeroFiberAssembly.lean", "NonzeroFiberTransport.lean", "NormalizedDeterminantLift.lean", "ObstructionDefinitions.lean", "ObstructionDomains.lean", "ObstructionPrincipalization.lean", "PicardUFD.lean", "PolynomialChartIntersection.lean", "PolynomialFrameNormalization.lean", "Presentation.lean", "Principal.lean", "PrincipalIdeal.lean", "PrincipalInitialRelation.lean", "QuadricFactorization.lean", "QuotientTransport.lean", "Rectifiability.lean", "ReesCoefficientCriterion.lean", "ReesCoefficientKernel.lean", "ReesToDegeneration.lean", "Rigidity.lean", "RigidityCoefficients.lean", "SourceCoordinateTransport.lean", "SourceFiltrationProper.lean", "SourceInvariant.lean", "SourceLocalizedDerivation.lean", "SourcePresentation.lean", "Stabilization.lean", "StabilizationEmbedding.lean", "StabilizedQuotient.lean", "UnitCocycle.lean", "UnivariateLND.lean", "VerticalLND.lean", "WeightedInitial.lean", "WeightedInitialIdeal.lean", "WeightedInitialKernel.lean", "ZeroFiber.lean", "ZeroFiberExact.lean", "ZeroFiberSpecialization.lean", "ZeroFiberTransport.lean", "ZeroLocusInterface.lean"]
   "Math/AlgebraicGeometry/Stratification": ["Analytification.lean", "AnalytificationIs.lean", "Basic.lean", "BasicLe.lean", "ClosedFiltration.lean", "LocalSupportVanishing.lean"]
   "Math/AlgebraicGeometry/SurfaceCones": ["AffineCanonicalCoordinates.lean", "AffineExteriorSections.lean", "AffineFrameSection.lean", "AffineLineEpiIso.lean", "AffineModelRank.lean", "AffineNaturalPower.lean", "Arithmetic.lean", "CMPuncture.lean", "CMReflexivity.lean", "CandidateRing.lean", "CanonicalConormal.lean", "CartierEquation.lean", "CartierFactorization.lean", "CartierGluing.lean", "CartierImageFiltration.lean", "CartierPullback.lean", "CartierSupport.lean", "ChartDominance.lean", "ClosedChartBaseChange.lean", "CoherentClosedFunctor.lean", "CoherentGlobalDual.lean", "CoherentGlobalHom.lean", "CoherentTensor.lean", "CompletedCartierNoetherian.lean", "CompletionParameters.lean", "ConeMorphism.lean", "CotangentCoordinates.lean", "CotangentSheaf.lean", "DeterminantTransport.lean", "ExteriorChangeScalars.lean", "ExteriorFunctor.lean", "ExteriorSheaf.lean", "GeometricChartSandwich.lean", "GlobalBaseChange.lean", "GradedCompletion.lean", "HomogeneousEvaluation.lean", "KummerCMRestriction.lean", "KummerCanonical.lean", "KummerCanonicalCharts.lean", "KummerCompletedBlowup.lean", "KummerGalois.lean", "KummerProjChart.lean", "KummerProjCover.lean", "KummerSectionAffineOpen.lean", "KummerShiftedDiagonalNormalization.lean", "KummerShiftedOpen.lean", "KummerSymmetry.lean", "KummerTripleDiagonalCoordinates.lean", "KummerTripleOpen.lean", "KummerUnramifiedNormalization.lean", "ModelSheaf.lean", "ModuleDepth.lean", "OriginTensor.lean", "PolynomialRangeTranscendence.lean", "PushforwardRestrictionNatural.lean", "ReesPunctureTopology.lean", "RestrictionRank.lean", "RingProperties.lean", "ScalarPullback.lean", "SectionCompletion.lean", "SectionFiniteChart.lean", "SpecCoordinates.lean", "SurfaceCharts.lean", "SurfaceSmooth.lean", "SwappedBaseChange.lean", "TensorLineCoherent.lean"]
-  "Math/AlgebraicTopology": ["CoboundaryHolonomy.lean", "DegreeSeparation.lean", "FiniteCochain.lean", "L1cGeneralCertificate.lean", "L1cLpCochains.lean", "L1cLpStrictUniqueness.lean", "L1cT01Attainment.lean", "L1cT02QuotientNorm.lean", "L1cT03WeakDuality.lean", "NormalFormLaws.lean", "Proposal.lean", "RationalCycle.lean", "RationalForest.lean"]
+  "Math/AlgebraicTopology": ["CoboundaryHolonomy.lean", "DegreeSeparation.lean", "FiniteCochain.lean", "L1cGeneralCertificate.lean", "L1cLpCochains.lean", "L1cLpStrictUniqueness.lean", "L1cT01Attainment.lean", "L1cT02QuotientNorm.lean", "L1cT03WeakDuality.lean", "Proposal.lean", "RationalCycle.lean", "RationalForest.lean"]
   "Math/AlgebraicTopology/CWComplex": ["CellularPaths.lean", "Collar.lean", "Cover.lean", "CoverTopology.lean", "Presentation.lean"]
   "Math/AlgebraicTopology/Cohomology": ["ModuleCarrier.lean"]
   "Math/AlgebraicTopology/Cohomology/Singular": ["Augmentation.lean", "Basic.lean", "CechComparison.lean", "CechDoubleComplex.lean", "ChainDual.lean", "ChainRepresentatives.lean", "Chains.lean", "ChartBalls.lean", "ChartCechCover.lean", "ChartLocalContractible.lean", "ChartOpenDiffeomorph.lean", "ChartSmoothComparison.lean", "CochainFlasque.lean", "Coefficients.lean", "ContinuousFormulas.lean", "Contractible.lean", "ConvexResolution.lean", "CubicalCancellation.lean", "CubicalDegenerate.lean", "CubicalEndpointFaces.lean", "CubicalFaces.lean", "CubicalPermutationReindex.lean", "CubicalPermutationSigns.lean", "CubicalTriangulation.lean", "CubicalTriangulationBoundary.lean", "CubicalTriangulationComparison.lean", "EuclideanBallCover.lean", "Evaluation.lean", "EvaluationNaturality.lean", "FiniteCoproduct.lean", "FiniteGermGluing.lean", "Formulas.lean", "Functor.lean", "GlobalSheafificationRepresentatives.lean", "GlobalSmoothComparison.lean", "Homotopy.lean", "HomotopyNaturality.lean", "IncreasingCochains.lean", "IndexedProduct.lean", "InjectiveChainDual.lean", "IntegralCochainComparison.lean", "IntegralCoefficientInjective.lean", "LeftExactHomology.lean", "LeftExactHomologyComposition.lean", "LeftExactHomologyIso.lean", "LocalPrimitives.lean", "LocallyFiniteGermGluing.lean", "LocallyZeroCochains.lean", "ManifoldSmooth.lean", "ManifoldSmoothCechComparison.lean", "ManifoldSmoothFunctor.lean", "ManifoldSmoothModels.lean", "ManifoldSmoothOpenReflection.lean", "ManifoldSmoothPresheaf.lean", "ManifoldSmoothRelativeCech.lean", "ManifoldSmoothSections.lean", "ManifoldSmoothSimplexComposition.lean", "ManifoldSmoothSmall.lean", "ManifoldSmoothSmallCech.lean", "ManifoldSmoothSmallComparison.lean", "ManifoldSmoothSmallRange.lean", "ManifoldSmoothSubdivision.lean", "NaturalSmallChains.lean", "Normalized.lean", "NormalizedCubicalTriangulation.lean", "OpenCechTransport.lean", "OpenCochainPresheafComparison.lean", "OpenParacompact.lean", "OpenSheafComparison.lean", "ParacompactComparison.lean", "ParacompactSheafificationRepresentatives.lean", "PullbackHomotopyNaturality.lean", "RationalComplex.lean", "RationalInjection.lean", "RationalRetraction.lean", "RelativeOpenKernel.lean", "RelativeOpenSupport.lean", "RelativeSequence.lean", "RelativeStalk.lean", "RelativeSupportedNaturality.lean", "Representatives.lean", "RepresentativesNaturality.lean", "SheafFlasque.lean", "SheafGluing.lean", "SheafQuasiIso.lean", "SheafResolution.lean", "SheafSectionGerm.lean", "SheafSectionStalk.lean", "SheafSections.lean", "ShortExactQuasiIso.lean", "SmallCochainCech.lean", "SmallCochainCechComparison.lean", "SmallCochainCechExact.lean", "SmallCochainComparison.lean", "Smooth.lean", "SmoothCechDoubleComplex.lean", "SmoothCechRestriction.lean", "SmoothComparison.lean", "SmoothConvexComparison.lean", "SmoothFunctor.lean", "SmoothHomotopy.lean", "SmoothOpen.lean", "SmoothRelativeCechTransport.lean", "SmoothSheafResolution.lean", "SmoothStalkComparison.lean", "SplitInjection.lean", "Stalk.lean", "StalkExactness.lean", "StalkExactnessAt.lean", "StalkLocalIso.lean", "StalkRestrictionIso.lean", "SubcomplexSubdivision.lean", "SupportedRelativeComparison.lean", "SupportedRelativeMap.lean", "SupportedSheafFlasque.lean", "SupportedStalk.lean", "SurjectiveQuasiIso.lean", "UniversalCoefficient.lean"]
@@ -36399,7 +36499,7 @@ all_fm_lean_files_by_directory:
   "Math/CheapPhases": ["CliffordFromBookedPhases.lean", "EighthTurnBoundary.lean", "QutritWigner.lean", "SymplecticPresentation.lean", "WeightsFromTable.lean"]
   "Math/CognitiveWarfare": ["BenchmarkWarrant.lean", "CochainBoundary.lean", "DeficiencyLp.lean", "ObserverCompletion.lean", "Paper003Bell.lean"]
   "Math/CognitiveWarfare/Source": ["AdaptiveQueries.lean", "BoundedLoss.lean", "CapBoundedElimination.lean", "CheckedArchive.lean", "ContextGraphBoundary.lean", "FiberMinimax.lean", "FinitePrefixBudget.lean", "FiniteSupportGluing.lean", "InstitutionsCore.lean", "JointReportStopping.lean", "LatencyEndpoints.lean", "PairwiseGlobalObstruction.lean", "ReportFibers.lean", "SharedReportRanking.lean", "WholeFiberAcceptance.lean"]
-  "Math/Combinatorics": ["CubicReflexivityCount.lean", "HoneycombChords.lean", "IncidenceBudgets.lean", "IncidenceGraphBudgets.lean", "IncidenceLabelExchange.lean", "LinkCensus.lean", "LowSpaceSubsetSum.lean", "OmittedEdgeTriangle.lean", "ProgressionColoring.lean", "SignedTriangleSwitching.lean", "SphericalRamsey.lean", "SwitchingNormalForm.lean", "VariableWL.lean", "VarietyGraph.lean"]
+  "Math/Combinatorics": ["CubicReflexivityCount.lean", "HoneycombChords.lean", "IncidenceBudgets.lean", "IncidenceGraphBudgets.lean", "IncidenceLabelExchange.lean", "LinkCensus.lean", "LowSpaceSubsetSum.lean", "OmittedEdgeTriangle.lean", "ProgressionColoring.lean", "SignedTriangleSwitching.lean", "SphericalRamsey.lean", "VariableWL.lean", "VarietyGraph.lean"]
   "Math/Combinatorics/Automata": ["Cells.lean", "Corners.lean", "Diagram.lean", "Diagrams.lean", "Main.lean", "Model.lean", "Network.lean", "Normalization.lean", "PathNFA.lean", "Rank.lean", "RankLoss.lean", "Recognition.lean", "Relations.lean", "Syntactic.lean", "Tours.lean", "Wiring.lean"]
   "Math/Combinatorics/BalancedRyser": ["Hypergraph.lean", "Main.lean", "Model.lean", "Results.lean"]
   "Math/Combinatorics/BalancedRyser/Candidates": ["CandidateAbundance.lean", "CandidateAbundanceAssembly.lean", "CandidateAsymptotics.lean", "CandidateBasics.lean", "CandidateConditionalMean.lean", "CandidateConstituentMoments.lean", "CandidateConstituentTail.lean", "CandidateConstituentTarget.lean", "CandidateConstituentTargets.lean", "CandidateCountAssembly.lean", "CandidateDistinctLaw.lean", "CandidateExposedWitness.lean", "CandidateExposure.lean", "CandidateExternalTransport.lean", "CandidateExternalTransport2.lean", "CandidateFirstMoment.lean", "CandidateGeneratorPairFamily.lean", "CandidateGeneratorPairModel.lean", "CandidateGeneratorPairMoments.lean", "CandidateGeneratorPairTail.lean", "CandidateGeometricUniform.lean", "CandidateGlobalLineMean.lean", "CandidateGlobalLineModel.lean", "CandidateGlobalLineTail.lean", "CandidateGlobalLineTotals.lean", "CandidateGraphEndpoint.lean", "CandidateGraphProbabilityReduction.lean", "CandidateGraphReduction.lean", "CandidateHighMoments.lean", "CandidateLabelBridge.lean", "CandidateLineGate.lean", "CandidateLineHitFamily.lean", "CandidateMixedExternal.lean", "CandidateMultiplicity.lean", "CandidateOccupancyBridge.lean", "CandidateOldExternal.lean", "CandidateOldExternalOverlap.lean", "CandidateOldOppositeOverlap.lean", "CandidateOppositeTransport.lean", "CandidatePairCounts.lean", "CandidatePairFibers.lean", "CandidatePairMoments.lean", "CandidatePairPatternModel.lean", "CandidatePointConsumer.lean", "CandidatePointFamily.lean", "CandidatePrescribedLine.lean", "CandidatePrescriptionTransport.lean", "CandidateProbabilityAssembly.lean", "CandidateRetention.lean", "CandidateRetentionBridge.lean", "CandidateRetentionTransport.lean", "CandidateRootCount.lean", "CandidateRootFibers.lean", "CandidateSecondary.lean", "CandidateSelectionBridge.lean", "CandidateSuccessfulAssembly.lean", "CandidateTwoLineFamily.lean", "CandidateTwoLineMoments.lean", "CandidateUniform.lean", "CandidateValidityAssembly.lean", "CandidateValidityWitness.lean", "CandidateWitnessProbability.lean", "Candidates.lean", "ConstituentMultiplicity.lean", "ConstituentOffsets.lean", "DeletedConstituentForcing.lean", "ExposedExternalFresh.lean", "ExposedExternalIndependent.lean", "ExposedExternalSum.lean", "ExposedOppositeSum.lean", "ExternalFreshGeneratorBound.lean", "ExternalModelIndependent.lean", "ExternalWitnessModel.lean", "ExternalWitnessModel2.lean", "ExternalWitnessMoments.lean", "ExternalWitnessOldBridge.lean", "ExternalWitnessTail.lean", "FreshExternalCount.lean", "FreshExternalCountBound.lean", "FreshExternalCounting.lean", "FreshExternalReview.lean", "FreshExternalWitness.lean", "MixedExternalAssembly.lean", "OppositeAssembly.lean", "OppositeCases.lean", "OppositeFreshConditional.lean", "OppositeFreshMean.lean", "OppositeTail.lean", "SelectedCandidateFixedLaw.lean", "SelectionCandidateLaw.lean"]
@@ -36633,7 +36733,7 @@ all_fm_lean_files_by_directory:
   "Math/Combinatorics/YoungDiagram": ["Capacity.lean", "CapacityFloor.lean", "LargeCapacity.lean", "LiteralCapacity.lean", "Prefixes.lean", "RealCapacity.lean", "RealLargeCapacity.lean"]
   "Math/ComparatorChallenges": ["AbhyankarSathaye.lean", "AmplitudeDamping.lean", "CirculantHadamard.lean", "HadamardCubeFiber.lean"]
   "Math/CompositionalAssurance": ["Basic.lean", "CarrierCollision.lean", "EvaluatedPathKernel.lean", "MasterSoundness.lean"]
-  "Math/Computability": ["ConfluenceFlip.lean", "DepthThree.lean", "Diagonalization.lean", "FreshLetterRecoveryContracts.lean", "NormalFormsCore.lean"]
+  "Math/Computability": ["ConfluenceFlip.lean", "DepthThree.lean", "Diagonalization.lean", "FreshLetterRecoveryContracts.lean"]
   "Math/Computability/BinPacking": ["Main.lean", "Model.lean"]
   "Math/Computability/BinPacking/Arithmetic": ["BinaryOrderMachine.lean", "BinaryPowerMachine.lean", "BinaryTallyMachine.lean", "BinaryToTallyMachine.lean", "GraphPackingRegisters.lean", "GraphTallyMachine.lean", "NatExpression.lean", "NatExpressionBounds.lean", "NatExpressionBranch.lean", "PackingRegisterFrame.lean", "PackingRegisterUpdate.lean", "ResetExpressionCompiler.lean"]
   "Math/Computability/BinPacking/Computation": ["FinalCNFCleanup.lean", "FinalCNFRowPlan.lean", "FinalCNFRowTrace.lean", "GraphCounterStart.lean", "GraphIterationBounds.lean", "Machine.lean", "MachineCanonicalOutput.lean", "MachineCeilingPower.lean", "MachineCloudPadding.lean", "MachineCloudPrefix.lean", "MachineCloudRank.lean", "MachineCloudSelect.lean", "MachineExpanderFamilyAffine.lean", "MachineExpanderFamilyBoundary.lean", "MachineExpanderRowDivision.lean", "MachineExpanderRowEmit.lean", "MachineExpanderTable.lean", "MachineExpanderTableReverse.lean", "MachineFiniteAlphabet.lean", "MachineFiniteTable.lean", "MachineHorner.lean", "MachineInitialHeaders.lean", "MachineLazyRows.lean", "MachineLazyTableRuntime.lean", "MachineOverlayRows.lean", "MachineOverlayTable.lean", "MachinePaddedExpanderFamily.lean", "MachinePaddedOverlayRuntime.lean", "MachinePortReindex.lean", "MachineRegularDummyRow.lean", "MachineRegularExecutionBounds.lean", "MachineRegularInternalRow.lean", "MachineRegularOwnerBodyBounds.lean", "MachineRegularOwnerProgram.lean", "MachineRegularTable.lean", "MachineRegularTableRuntime.lean", "MachineRegularVertexBlock.lean", "MachineUnaryEqualityBit.lean", "MachineUnaryLessAt.lean", "MachineVertexPadding.lean", "PoweringGlobalEnumeration.lean", "PoweringMachineRow.lean", "PoweringMachineRowBody.lean", "PoweringMachineRuntime.lean", "PoweringMasterState.lean", "TableIterationFiniteAlphabet.lean"]
@@ -38284,7 +38384,6 @@ all_fm_lean_files_by_directory:
   "Math/SetTheory/PartitionPrinciple/Geometry": ["AssignmentIndexLevels.lean", "AssignmentNestedSplices.lean", "AtomicEqualitySteps.lean", "AtomicSoundness.lean", "BinaryTiles.lean", "CheckCertificates.lean", "CompatibleCopies.lean", "CompleteProjectionPredensity.lean", "Compression.lean", "CompressionExternalTileOverlaps.lean", "CompressionTheorem.lean", "CompressionUnionBaseFilling.lean", "DecodedGroundGroups.lean", "DecodedMeetMaps.lean", "DepthLayerHeights.lean", "DirectSystem.lean", "EligibleBatchAgreement.lean", "EligibleTaskCovariance.lean", "ExternalColumnOrders.lean", "ExternalCopyDescent.lean", "ExternalHeights.lean", "ExternalOwnerCoordinateLaws.lean", "ExternalTileVertexPresentation.lean", "ExternalTranslation.lean", "FinalProfilePersistence.lean", "FinalRectangles.lean", "FiniteIntervalExtension.lean", "FiniteIterationTraces.lean", "FiniteWordOperations.lean", "FixedCompressionSeeds.lean", "GluingHeights.lean", "GroundAbsentLiftRangeCollisions.lean", "GroundAssignmentIndexLevels.lean", "GroundAssignmentLabelDomainTotality.lean", "GroundAssignmentRepresentativeClosure.lean", "GroundAssignmentRequestBatches.lean", "GroundAttachmentEmbeddings.lean", "GroundBatchAttachment.lean", "GroundBatchEmbeddingRecognition.lean", "GroundBatchHeightGraphs.lean", "GroundBelowExternalPoints.lean", "GroundBelowFamilies.lean", "GroundBelowInitialCompression.lean", "GroundBinaryRowRecordedPreparationBounds.lean", "GroundBinaryRows.lean", "GroundBinaryUnionFamilies.lean", "GroundCantorDiagonal.lean", "GroundCertificateBasisUnions.lean", "GroundCertificateProfileImageFamilies.lean", "GroundCodedBinaryHeights.lean", "GroundCoherentHeightUnion.lean", "GroundCompleteProjectionRefinementTests.lean", "GroundCompletedCompressionCertificateRecognition.lean", "GroundCompletedMapRecognition.lean", "GroundCompressionFiniteFieldGraphs.lean", "GroundCompressionHeightSteps.lean", "GroundCompressionMarkingRecognition.lean", "GroundCompressionOrigins.lean", "GroundCompressionStampBounds.lean", "GroundCompressionStarIncidence.lean", "GroundConstantBatchLayers.lean", "GroundContainmentOrders.lean", "GroundCumulativeHierarchyLevels.lean", "GroundDefinableIndexBounds.lean", "GroundDefinableRowAssignmentOrders.lean", "GroundDefinableSelections.lean", "GroundEligibleCaps.lean", "GroundEqualityStep.lean", "GroundExternalAlphabetInversion.lean", "GroundExternalCompressionFieldRecognition.lean", "GroundExternalCutoffCoherence.lean", "GroundExternalCutoffLayers.lean", "GroundExternalGenerators.lean", "GroundExternalGroupEmbeddings.lean", "GroundExternalLocalHeightFamilies.lean", "GroundExternalLocalHeightSelection.lean", "GroundExternalMainTransition.lean", "GroundExternalProfilePreservation.lean", "GroundExternalRawPriorLayers.lean", "GroundExternalRectangleFulfillment.lean", "GroundExternalRequestFieldRecognition.lean", "GroundExternalRequestOverlaps.lean", "GroundExternalRewriteSteps.lean", "GroundExternalSerializedCore.lean", "GroundExternalSlotCopies.lean", "GroundExternalStarOverlaps.lean", "GroundExternalTileSlotSupports.lean", "GroundFairPreparationEventOrigins.lean", "GroundFairPreparationMonotonicity.lean", "GroundFairRefinementAssignmentVisits.lean", "GroundFamilyValueUnions.lean", "GroundFinalInsertionExceptions.lean", "GroundFiniteAccounting.lean", "GroundFiniteSeedBounds.lean", "GroundFiniteWordLaws.lean", "GroundFiniteWordLength.lean", "GroundFixedTopOrders.lean", "GroundForcedSequenceReadings.lean", "GroundGeometry.lean", "GroundGrowthLayerRecognition.lean", "GroundHartogs.lean", "GroundHeightPushforward.lean", "GroundIdentityInsertionTasks.lean", "GroundIndexedClassInclusions.lean", "GroundIndexedImageCovers.lean", "GroundIndexedMixedOperationLifts.lean", "GroundIndexedOperationLifts.lean", "GroundIndexedSubstructures.lean", "GroundIndexedValueLifts.lean", "GroundInitialCompletedCompressionCertificates.lean", "GroundInitialCompressionCompletion.lean", "GroundInitialCompressionIterates.lean", "GroundInitialCompressionOrigin.lean", "GroundInitialExternalGroup.lean", "GroundInitialExternalHeights.lean", "GroundInitialLiftEmbeddings.lean", "GroundInitialMainAlgebra.lean", "GroundInitialSeedMatchedSerialization.lean", "GroundInitialSeedSerializationRanks.lean", "GroundInternalNoChooserConsequences.lean", "GroundInternalRowsInZF.lean", "GroundIntervalEmbeddingRelation.lean", "GroundIntervalSelection.lean", "GroundLayerSourceCongruence.lean", "GroundLiftedCompressionGraphs.lean", "GroundLinkedProfilePreservation.lean", "GroundLinkedProfileTransitionRecognition.lean", "GroundLinkedTransitionRetarget.lean", "GroundLiteralTaskFieldRecognition.lean", "GroundMainBoundTaskOutput.lean", "GroundMainCompressionActorCode.lean", "GroundMainDiagramAppend.lean", "GroundMainFinalDecidedVisibility.lean", "GroundMainFinalEnumeratedCertificateFamilies.lean", "GroundMainFinalExtensionBases.lean", "GroundMainFinalFairPreparationOrbits.lean", "GroundMainFinalFulfillmentConstruction.lean", "GroundMainFinalOrdinaryInsertion.lean", "GroundMainFinalPersistentAssignmentLabels.lean", "GroundMainFinalPreparedInsertionProfiles.lean", "GroundMainFinalRefinementSystem.lean", "GroundMainFinalRowModelDescent.lean", "GroundMainFinalRowOrdinaryZF.lean", "GroundMainFinalRowOrdinaryZFC.lean", "GroundMainFinalRowRectangles.lean", "GroundMainFinalRowTerms.lean", "GroundMainFinalSeparatedActors.lean", "GroundMainFinalStoredPreparedDensity.lean", "GroundMainFinalStructuralCompression.lean", "GroundMainFinalStructuralLateProfileExclusions.lean", "GroundMainFinalStructuralRectangleRefinements.lean", "GroundMainFinalStructuralRefinementOutputs.lean", "GroundMainFinalStructuralRowNoChooser.lean", "GroundMainFinalStructuralSeparationRefinements.lean", "GroundMainTaskCapFulfillment.lean", "GroundMainTransitionLaws.lean", "GroundMainTransitionValidity.lean", "GroundMeetGeneratorSteps.lean", "GroundMixtureDensityRecovery.lean", "GroundMixtureTermBounds.lean", "GroundNaturalFamilyShift.lean", "GroundNaturalNumbers.lean", "GroundNiceAssignmentClassFamilies.lean", "GroundNiceRefinementVisibility.lean", "GroundNormalizedRefinementOutputs.lean", "GroundOmegaOneRowModel.lean", "GroundOrdinarySubmodelReflection.lean", "GroundPartialCoverPartitions.lean", "GroundPredenseMeet.lean", "GroundPreparationFamilyImages.lean", "GroundPreparedAlignedReferenceCollisions.lean", "GroundPreparedMixedCollisions.lean", "GroundPreparedPositionCollisions.lean", "GroundPreparedSelectionProfiles.lean", "GroundPreparedStructuralInsertionCollisions.lean", "GroundPresentedPreimages.lean", "GroundProfiledExternalRequests.lean", "GroundProjectedRowUniqueFibers.lean", "GroundRankedCompressionSerialization.lean", "GroundRankedExternalSerialization.lean", "GroundRankedLayerSelection.lean", "GroundRawCandidateDensity.lean", "GroundRawLayerPushforward.lean", "GroundRawRefinementDataIdentification.lean", "GroundRecognizedInitialOrigin.lean", "GroundRefinementAbsentLiftInsertions.lean", "GroundRefinementAssignmentImages.lean", "GroundRefinementAssignmentLabelEntries.lean", "GroundRefinementCoarseVisibility.lean", "GroundRefinementDataOutputs.lean", "GroundRefinementFinitePowerSystems.lean", "GroundRefinementRawTestMonotonicity.lean", "GroundRefinementVisibleLiftInsertions.lean", "GroundRepresentativeIndexSteps.lean", "GroundRequestedCompressionTiles.lean", "GroundRequestedRectangleHeights.lean", "GroundRetainedPreparationSelections.lean", "GroundRowAssignmentCuts.lean", "GroundRowAssignmentProjections.lean", "GroundRowAssignmentTransitionFamilies.lean", "GroundRowDistinguishing.lean", "GroundSerialOrbits.lean", "GroundSerializedBoundNormalization.lean", "GroundSerializedCandidateLevels.lean", "GroundSharedRefinementValidity.lean", "GroundSingleAttachment.lean", "GroundStoredPreparationFamilyPersistence.lean", "GroundStoredVisitCertificates.lean", "GroundStructuralCompleteProjections.lean", "GroundStructuralFinitePowerTerms.lean", "GroundTaskBearingInsertionFulfillment.lean", "GroundTaskBearingRectangles.lean", "GroundTaskBearingSeparation.lean", "GroundTaskBearingStrictTop.lean", "GroundTaskRepresentativeRecognition.lean", "GroundTemplateHeightRanges.lean", "GroundTemplateIntervalFamilies.lean", "GroundTileStarIncidence.lean", "GroundTwoPointHeights.lean", "GroundUnionInterpretation.lean", "GroundVisibilitySupportIncidence.lean", "GrowthLayerSourceCongruence.lean", "HeightAttachment.lean", "HeightColumnBoundLaws.lean", "InitialCompressionAccounting.lean", "InitialCompressionUnionProfiles.lean", "InitialRepresentativeAgreement.lean", "IntervalEmbeddingFamilyCodes.lean", "IntervalTraceValidity.lean", "LiftedCompressionEmbeddings.lean", "LiftedCompressionFunctions.lean", "MainDiagramGluing.lean", "MainDiagrams.lean", "MainEndpoints.lean", "MainInitial.lean", "MainInsertion.lean", "MainProfilePersistence.lean", "MainRectangleMeets.lean", "MainRectangles.lean", "NodeCoding.lean", "OldProfilePreservationComposition.lean", "OutwardSchedule.lean", "PartialBatchStep.lean", "PresentedRowAssignmentDecoding.lean", "PresentedRowAssignmentTotality.lean", "PrincipalBatch.lean", "RationalHeightDescent.lean", "RationalOrderBounds.lean", "RawEqualitySteps.lean", "RectangleFulfillmentAtBound.lean", "RectangleTile.lean", "RefinementIndexThreeLevels.lean", "RefinementLevelThreeTestGuards.lean", "RefinementLevelThreeUnionGuards.lean", "RefinementValidityReindex.lean", "RepresentativeIndexSteps.lean", "RequestedOwnerSlotLaws.lean", "RootedSupportOrder.lean", "RowAssignmentOrderLaws.lean", "RowAssignmentTransitionFamilies.lean", "RowAtomicDescent.lean", "RowCopyRefinements.lean", "RowPositionBounds.lean", "SeparationTileCodes.lean", "StructuralPreparationSourceImages.lean", "TaggedGrowthLayerRanks.lean", "TaskSystem.lean", "TemplateHeightRangeCodes.lean", "TileStarIncomingCodes.lean", "TileTreeGluing.lean", "UniformAtomicEquality.lean"]
   "Math/SetTheory/PartitionPrinciple/Models": ["CopyQuotient.lean", "ExternalCopyQuotient.lean", "GroundChoiceEnumerationSteps.lean", "GroundChoiceEnumerationTraces.lean", "GroundCoherentHeightChoices.lean", "GroundCountableQuotients.lean", "GroundExternalWordQuotient.lean", "GroundFiniteWordInjections.lean", "GroundInjectionRestrictions.lean", "GroundInternalRowChoice.lean", "GroundMainFinalAssignmentLabelInjections.lean", "GroundMainFinalPartitionModel.lean", "GroundMainFinalStructuralRowNonchoice.lean", "GroundNameSupportEnumerationChoices.lean", "GroundOrdinalPartitionInjectionAssembly.lean", "GroundQuotientBinaryOperations.lean", "GroundQuotientUnaryOperations.lean", "GroundRefinementQuotientNames.lean", "GroundRowCoverPartitionPrinciple.lean", "GroundSuccessorInjections.lean", "GroundSupportedEqualityChoices.lean", "IncidenceQuotient.lean", "LiteralQuotientRankBounds.lean", "RootedGluingQuotient.lean", "Separation.lean"]
   "Math/SetTheory/PartitionPrinciple/Transfinite": ["AgreementLimits.lean", "AmalgamationCoinitiality.lean", "AttachmentCoinitiality.lean", "ChronologicalTheorem.lean", "CodedMainPrefixSystems.lean", "CoherentTower.lean", "CoinitialityPreservation.lean", "CompressionPrefixCoinitiality.lean", "CountableCoding.lean", "CrossStageParameterSupports.lean", "ExternalBirthLayerSeparation.lean", "ExternalChronologyStageLaws.lean", "ExternalRequestRankBounds.lean", "FairPreparationBirthPersistence.lean", "FinalCardinality.lean", "FinalInsertionStages.lean", "FinalRectangleStages.lean", "FinalStageBounds.lean", "FiniteFamilyRankBounds.lean", "FiniteFlatHistoryCoherence.lean", "GluingBirthRanges.lean", "GroundBatchBirths.lean", "GroundBinaryRowStageOneRefinement.lean", "GroundCanonicalCompressionHistory.lean", "GroundChronologicalBasis.lean", "GroundChronologicalCompressionCoinitiality.lean", "GroundChronologicalExternalCoinitiality.lean", "GroundChronologyFieldAppend.lean", "GroundChronologyLayerRelation.lean", "GroundChronologyPairRanks.lean", "GroundChronologyPairs.lean", "GroundCoinitialOperations.lean", "GroundCompressionBirthData.lean", "GroundCompressionBirths.lean", "GroundCompressionCarrierRankBounds.lean", "GroundCompressionPrefixGraphs.lean", "GroundCountableFunctionClosure.lean", "GroundCountableFunctionEnumerations.lean", "GroundCountableFunctionOrdinaryZFC.lean", "GroundCountableFunctionSequences.lean", "GroundCountableFunctionZF.lean", "GroundCountableLayerCodes.lean", "GroundCountableProducts.lean", "GroundCountableRelationSelections.lean", "GroundCountableRowExactUnions.lean", "GroundCountableRowSequenceReflection.lean", "GroundDefinableRefinementHistories.lean", "GroundExtensionOrdinals.lean", "GroundExternalBirthLayers.lean", "GroundExternalSerializedChronology.lean", "GroundFairPreparationLimitCertificates.lean", "GroundFiniteBirthHistories.lean", "GroundFixedFairPreparationLimitCertificates.lean", "GroundFlatLimitAdequacy.lean", "GroundFlatSuccessorAssignmentGraphs.lean", "GroundFlatSuccessorAtomicTransfer.lean", "GroundFlatSuccessorProjectedFilters.lean", "GroundFourFlatStageHistories.lean", "GroundHistoryFields.lean", "GroundHistoryUnionBounds.lean", "GroundInaccessibleOrdinalClosure.lean", "GroundInitialCompressionHistory.lean", "GroundInitialCompressionPrefix.lean", "GroundInitialExternalBirths.lean", "GroundInitialExternalChronology.lean", "GroundInitialMainSeedSuccessorSerialization.lean", "GroundInitialMainStage.lean", "GroundInitialPreservedMainPrefix.lean", "GroundInitialRecursiveSuccessor.lean", "GroundIntervalRecursion.lean", "GroundInvariantSuccessors.lean", "GroundLayerBirthFibers.lean", "GroundLinkedMainStageCodeLaws.lean", "GroundLinkedMainStageLevels.lean", "GroundMainFinalChronology.lean", "GroundMainFinalPersistentSuccessorLabels.lean", "GroundMainFinalPrefixCompatibleCaps.lean", "GroundMainFinalPrefixPreparationBatches.lean", "GroundMainFinalPreparedPrefixBounds.lean", "GroundMainFinalStageOneClosure.lean", "GroundMainFinalStageThreeClosure.lean", "GroundMainFinalStageThreeHistory.lean", "GroundMainFinalStageThreeSupport.lean", "GroundMainFinalStageTwoClosure.lean", "GroundMainFinalStageTwoIndices.lean", "GroundMainFinalStageTwoSupport.lean", "GroundMainFinalStructuralPrefixDescent.lean", "GroundMainFinalStructuralSizeFamilies.lean", "GroundMainFinalSuccessorPreparedProfiles.lean", "GroundMainOrdinalConstructionData.lean", "GroundMainPrefixConePreservation.lean", "GroundMainPrefixConeValues.lean", "GroundMainPrefixCoveredLimitAppend.lean", "GroundMainPrefixDecoding.lean", "GroundMainPrefixExtensionRelations.lean", "GroundMainPrefixFieldFamilies.lean", "GroundMainPrefixFinalDirectedness.lean", "GroundMainPrefixFinalInsertion.lean", "GroundMainPrefixFinalStrictGrowth.lean", "GroundMainPrefixInsertionSuccessors.lean", "GroundMainPrefixLimitBottom.lean", "GroundMainPrefixLimitChronologyCore.lean", "GroundMainPrefixLimitCoverageConstruction.lean", "GroundMainPrefixLimitCoverageGraph.lean", "GroundMainPrefixLimitGroupLaws.lean", "GroundMainPrefixLimitSizes.lean", "GroundMainPrefixOmegaOneAppend.lean", "GroundMainPrefixPreservedSeeds.lean", "GroundMainPrefixPriorFields.lean", "GroundMainPrefixRawCoveredAppend.lean", "GroundMainPrefixRectangleLocalization.lean", "GroundMainPrefixSelectedStepTotality.lean", "GroundMainPrefixSelectedSuccessors.lean", "GroundMainPrefixSuccessor.lean", "GroundMainPrefixTopColumns.lean", "GroundMainStageCandidates.lean", "GroundMainStageFromCodes.lean", "GroundMainStageInvariant.lean", "GroundMainSuccessorCompressionActors.lean", "GroundMainSuccessorProfilePreservation.lean", "GroundMainSuccessorSeparation.lean", "GroundNaturalRecursion.lean", "GroundOmegaOneTaskBearingSuccessorFunction.lean", "GroundOrdinalEnumerationFamilies.lean", "GroundOrdinalImagePartitions.lean", "GroundOrdinalOrderCodes.lean", "GroundOrdinalPartialMapCovers.lean", "GroundOrdinaryCountableFunctions.lean", "GroundRankedSerializedChronology.lean", "GroundRawFinitePowerStageSystems.lean", "GroundRawRefinementStageZF.lean", "GroundRecursiveOriginalRowFamilies.lean", "GroundRecursiveRefinementBinaryUnions.lean", "GroundRecursiveRefinementInternalClosure.lean", "GroundRecursiveRefinementMixedUnions.lean", "GroundRecursiveRowCompleteProjection.lean", "GroundRefinementFullIndexSize.lean", "GroundRefinementHistorySpliceSteps.lean", "GroundSelectedMainLimitCoverage.lean", "GroundSerializedChronologyRestrictions.lean", "GroundSerializedChronologyTimeEquality.lean", "GroundSerializedCompressionChronology.lean", "GroundSmallAssignmentCuts.lean", "GroundSmallFamilyRangeRanks.lean", "GroundSmallFunctionSpaces.lean", "GroundStageOneAssignmentImages.lean", "GroundStageOneAssignmentUnions.lean", "GroundStageOneOrder.lean", "GroundStageOneProjectedFilters.lean", "GroundStageOneSequenceProjections.lean", "GroundStageOneTestEquivalence.lean", "GroundStageThreeAssignmentFamilies.lean", "GroundStageThreeClosureData.lean", "GroundStageThreeInternalClosure.lean", "GroundStageThreeSuccessorLaws.lean", "GroundStageTwoAtomicLifting.lean", "GroundStageTwoIndexAnchors.lean", "GroundStageTwoProjectedFilters.lean", "GroundStageTwoRefinementObjects.lean", "GroundStandardInaccessible.lean", "GroundStrongLimitPowers.lean", "GroundStructuralBirthLevelSelectors.lean", "GroundStructuralFullIndexSize.lean", "GroundStructuralFullIndexWeakSize.lean", "GroundStructuralHistoryTestUnions.lean", "GroundStructuralRefinementHistories.lean", "GroundTaskBearingSuccessorDecoding.lean", "GroundTwoStageMainDiagram.lean", "HeightTower.lean", "InaccessibleBounds.lean", "InitialRecursiveTaskLaws.lean", "LimitGroup.lean", "LimitProfilePersistence.lean", "LinkedSuccessorOutputFieldEquality.lean", "MainBirthExtensions.lean", "MainBirthOrigins.lean", "MainOrdinalSteps.lean", "MainPrefixHistoryUnionRecognition.lean", "MainPrefixSelectedTraceLaws.lean", "MainStageFilterBases.lean", "MainStageTaskCodes.lean", "NaturalRecursionTraceValues.lean", "NonzeroLimitOrdinalCodes.lean", "OrdinalExternalHeights.lean", "OrdinalRecursionTraces.lean", "OrdinalSetCodes.lean", "OwnerBirthLayers.lean", "PartialBatchLimits.lean", "PreservedMainPrefixHistoryValues.lean", "RecursiveLiftAgreement.lean", "RecursiveMaps.lean", "RecursiveNextMapInputs.lean", "RecursiveRefinementInclusionCoherence.lean", "RecursiveRefinementMapCoherence.lean", "RecursiveStateFieldEnvironments.lean", "RecursiveStructuralRefinementHistories.lean", "RefinementBirthEnumerationFairness.lean", "RefinementBirthSchedules.lean", "RefinementFlatSuccessorUnions.lean", "RefinementHistoryPrefixLevels.lean", "SerializedChronologyCodes.lean", "SetRankBounds.lean", "SmallTileHeightInputs.lean", "StageOneDataBoundLaws.lean", "StageTwoAssignmentSplices.lean", "StageTwoClosureData.lean", "StageTwoSupportData.lean", "SuccessorBirths.lean"]
-  "Math/SnfRetirement": ["BqnfSlice.lean", "ExternalBqnf.lean", "SixNf.lean", "SixNfDomains.lean"]
   "Math/Tensor": ["ComplexTensorBalancing.lean", "TensorComposition.lean", "TensorCompositionBoundary.lean", "TensorConeReconstruction.lean", "TensorCoordinates.lean", "TensorCountermodelCones.lean", "TensorCountermodelEmbeddings.lean", "TensorCountermodelWitnesses.lean", "TensorEffectCone.lean", "TensorEffectOrder.lean", "TensorHiddenCoordinates.lean", "TensorMeasurements.lean", "TensorOperationalCone.lean", "TensorPartialTranspose.lean", "TensorProductImport.lean", "TensorReachability.lean", "TensorSchmidt.lean", "TensorTomography.lean", "TfqmTensorShift.lean"]
   "Math/Tfqm": ["AdmissionFloor.lean", "AdsCftDualityImport.lean", "AdsHappyToyNotDualityGap.lean", "AdsReggeAreaRtGap.lean", "AdsRtFormulaImport.lean", "ArbitraryDegreePolynomialReduction.lean", "B2SemidirectDressing.lean", "BellOperad.lean", "BellSeparatorExtension.lean", "BilinearProduct.lean", "BoostComposition.lean", "BornGaussianMod2ClassRigidity.lean", "BornGaussianRationalExtensionObstruction.lean", "BornMatrixCarrier.lean", "BornPsdDecomposition.lean", "BornRationalRayObstruction.lean", "BornRationalSphereObstruction.lean", "BornRedundancyAxioms.lean", "BornTraceRepresentation.lean", "CabelloSignPolytope.lean", "CancellationCertificates.lean", "CausalFactorizationImport.lean", "CellGrammar.lean", "ChainRetraction.lean", "ChiralAnomalyInflow.lean", "CliffordPauliConjugationAndTGateOrbit.lean", "Cobordism5dAnomaly.lean", "CochainCurvatureReggeDeficit.lean", "CochainWindow.lean", "CofiberBanachQuotient.lean", "CollapseBarrier.lean", "CollapseDilations.lean", "ComplexFieldSelection.lean", "Complexification.lean", "ConstructorTheoryMediatorEntanglement.lean", "CoupledRelationalProjectors.lean", "CyclicInclusionCharacterSums.lean", "CyclicSelfDualityMu4Characters.lean", "DemandAccounting.lean", "DescentFailureWithoutEscape.lean", "DilationCount.lean", "DiscreteCliffordSymplectic.lean", "DiscreteGroverSearch.lean", "DiscretePhaseEstimation.lean", "DiscretePythagoreanBellChsh.lean", "DiscreteQuantumTeleportation.lean", "DiscreteSpinfoamAmplitudes.lean", "DiscreteSuperdenseCoding.lean", "DiscreteTimeStoneSpec.lean", "DiscreteWignerNegativityResource.lean", "DressingFieldBphzContinuumFence.lean", "DressingFieldCkmPhysicsFence.lean", "DressingFieldContinuumInterface.lean", "DressingFieldElectroweakContinuumFence.lean", "DressingFieldGribovContinuumFence.lean", "DressingFieldHierarchicalBorel.lean", "DressingFieldRefinementLimit.lean", "DressingFieldReggeGravityFence.lean", "DressingFieldRelationalTimeFence.lean", "DyadicDirectLimitCircle.lean", "EntropyAxioms.lean", "EntropyReduction.lean", "EventEffects.lean", "ExactRat.lean", "ExactRatLaws.lean", "ExactRatLinear.lean", "ExactRatPoly.lean", "Expressivity.lean", "FiberDynamicsCongruence.lean", "FiberQuotientEquivalence.lean", "FibonacciAnyonBraiding.lean", "FiniteDynamicsInstrumentsPathSums.lean", "FiniteGaugeCochainHolonomy.lean", "FiniteGraphDressing.lean", "FinitePresentedCarrier.lean", "FourQubitCssSurfaceCode.lean", "FourSimplexSpinfoamS4.lean", "FqhLaughlinBraiding.lean", "FrameAdditivity.lean", "FreeMonoidNoniso.lean", "FrontierAreaSpectrum.lean", "FrontierDistinguishability.lean", "FrontierEntanglingPhase.lean", "FrontierLinearExtension.lean", "FrontierMyrheimMeyer.lean", "FrontierNoCloning.lean", "FrontierPosetNet.lean", "FrontierPrAllowedRegion.lean", "FrontierRsCyclicity.lean", "FrontierTvLevel2Pentagon.lean", "FrustratedSpectrumObstruction.lean", "GaussRatAutomorphisms.lean", "GleasonBoundaryWitnesses.lean", "GleasonCyclotomicObstruction.lean", "GrowthRefinement.lean", "HaltingQuotient.lean", "Higher2GroupBraiding.lean", "HilbertLiftCompletion.lean", "HilbertLiftComplexCarrier.lean", "HilbertLiftFiniteTower.lean", "HilbertLiftIntrinsicUniformity.lean", "HilbertLiftL2Model.lean", "HilbertLiftOperators.lean", "HilbertLiftRationalUniformity.lean", "HilbertWalkChannel.lean", "HilbertWalkDensity.lean", "HilbertWalkEnvelope.lean", "HilbertWalkGleasonFin.lean", "HilbertWalkHadamard.lean", "HilbertWalkInterface.lean", "HilbertWalkRationals.lean", "HilbertWalkSameContract.lean", "HilbertWalkScale.lean", "HistoryReport.lean", "InstantonDyonGas.lean", "IsingMajoranaBraiding.lean", "LggrFiniteResults.lean", "LiteralInvariance.lean", "LqgProjectiveLimit.lean", "MasterConstraintSpinfoamKernel.lean", "MatrixFiniteRecovery.lean", "MixingObstruction.lean", "NativeHistoryCost.lean", "NativeHistoryGuard.lean", "NonAbelianBfBraiding.lean", "NonAbelianGaugeSigns.lean", "NormApproximationFrontier.lean", "ObligationMonoid.lean", "OctahedralDepolarizingThreshold.lean", "OldImageInjective.lean", "OperationalBoundaryWitnesses.lean", "OperationalCoherence.lean", "OperationalFieldSelection.lean", "OperationalFilterFamily.lean", "OperationalIndependence.lean", "OperationalSymmetry.lean", "OperationalTomography.lean", "OperatorAlgebraShadow.lean", "PachnerMasterConstraintFiniteness.lean", "PositivePairMass.lean", "PregenConstructive.lean", "PregenesisWdpBridgeObligations.lean", "PregenesisWdpPhiWellDefinedL1Duality.lean", "PrimdiffAxioms.lean", "PrimePWignerPhaseSpace.lean", "PrimitiveDifferenceBridge.lean", "ProbabilitySimplex.lean", "ProjectionEscapeResidual.lean", "ProjectionFiberPrimitiveDifference.lean", "PromptBellRational.lean", "PromptBornGap.lean", "PromptBornRay.lean", "PromptC500Ledger.lean", "PromptCabelloParity.lean", "PromptCarrierContract.lean", "PromptCechF2.lean", "PromptDynamics.lean", "PromptEntropyExact.lean", "PromptStructure.lean", "PythagoreanPellTsirelsonConvergence.lean", "QuantumWalkSymmetricCayley.lean", "RealificationJ.lean", "ReehSchliederImport.lean", "RefineSeparates.lean", "ReggePachnerWdw.lean", "ReportDynamics.lean", "ResidualDensityBridge.lean", "ResidualSectorWeights.lean", "RichardsonErrorMitigation.lean", "RootDiffStructure.lean", "SectorFormUniqueness.lean", "SelectedProjectedMap.lean", "ShorNineQubitCode.lean", "Simplicial3complexCayleyEvolution.lean", "SimplicialAreaLawPageCurve.lean", "SnOffImageRefusal.lean", "SolverFrontier.lean", "SpinfoamBoundaryUnitarity.lean", "SteaneFanoCodeTransversalGates.lean", "StoneVonNeumannObstruction.lean", "SurfaceCodeToricTopology.lean", "ThreeQubitCodeSyndromeRecovery.lean", "TraceZeroDualityAxioms.lean", "TriangleNetworkComplexCarrier.lean", "U1CauchyCircleCompletion.lean", "U1CayleyProjectiveCircle.lean", "U1ChebyshevCauchyBridge.lean", "U1CyclotomicTorsionTower.lean", "U1PowerMapInjectivity.lean", "U1PythagoreanObstruction.lean", "U1QuadraticTowerAndCayleyStone.lean", "U1SelectorSegment.lean", "UniqueDescendedDynamics.lean", "VarietyFisher.lean", "VarietyGraph.lean", "WdpDegree1Window.lean", "WdpGrowthNoRepair.lean", "WdpProtectedQuestions.lean", "WdpQuotientSequence.lean", "WeightedL1Duality.lean", "WorldCHSH.lean", "WorldCycle3Quotient.lean", "WorldFiniteReconstruction.lean", "WorldResidualGrowth.lean"]
   "Math/Tfqm/Imported/LegacyTopLevel": ["Level21DiscreteRegge.lean"]
@@ -38389,7 +38488,6 @@ all_fm_lean_files_by_directory:
   "ProofChecks/DerivationSources/N09Information/LggrMinimaxRecovery": ["Oracle.lean"]
   "ProofChecks/DerivationSources/N09Information/LggrProposalRecovery": ["Oracle.lean"]
   "ProofChecks/DerivationSources/N09Information/LggrRationalDuality": ["Oracle.lean"]
-  "ProofChecks/DerivationSources/N10SnfRetirement": ["PassageAndFaceContracts.lean"]
   "ProofChecks/LGGR": ["CheckAxioms.lean"]
   "ProofChecks/Owe200/Review/CheckedEnvironment": ["NativeReplay.lean"]
   "ProofChecks/Owe200/Review/ConstructorRules": ["LicensedExamples.lean", "NativeRuleReplay.lean"]
@@ -38404,7 +38502,7 @@ all_fm_lean_files_by_directory:
   "ProofChecks/Owe200/Review/RecordProjection": ["RecordMetadata.lean"]
   "ProofChecks/Owe200/Review/TrackedQuotient": ["NativeQuotientRule.lean"]
   "ProofChecks/Owe3095": ["RationalAudit.lean"]
-  "ProofChecks/Reasoning": ["AccountabilityEvaluations.lean", "ArchivedGradeOne.lean", "ConcreteHintSteps.lean", "ExactFixtures.lean", "FiniteAuthorityObligations.lean", "FiniteNormalFormObligations.lean", "FiniteReadoutLaws.lean", "GradeOneRetained.lean", "HigherStageCensus.lean", "OperationalCensus.lean", "QuotientFactors.lean", "SetoidTransfers.lean", "StandingBudgets.lean", "StreamingRecovery.lean"]
+  "ProofChecks/Reasoning": ["AccountabilityEvaluations.lean", "ArchivedGradeOne.lean", "ConcreteHintSteps.lean", "ExactFixtures.lean", "FiniteAuthorityObligations.lean", "FiniteReadoutLaws.lean", "GradeOneRetained.lean", "HigherStageCensus.lean", "OperationalCensus.lean", "QuotientFactors.lean", "SetoidTransfers.lean", "StandingBudgets.lean", "StreamingRecovery.lean"]
   "ProofChecks/Reasoning/AgentFour": ["Aliases.lean", "RecordFacts.lean", "UpstreamProofs.lean"]
   "ProofChecks/Reasoning/GradeOne": ["AuthorityGaps.lean", "BoundaryRoles.lean", "CircuitCensus.lean", "CochainArithmetic.lean", "CutFactorization.lean", "DiagonalObstructions.lean", "EntropyReduction.lean", "FiniteCochainNorms.lean", "FiniteFixturesA.lean", "FiniteFixturesB.lean", "FiniteFixturesC.lean", "Grammar.lean", "GrammarCeilingBound.lean", "HigherCategories.lean", "IdentityTypes.lean", "Incidence.lean", "IntegerDifferences.lean", "LiftPatches.lean", "LpCochains.lean", "NativeKernelReplay.lean", "OperatorProposals.lean", "OriginalRationalGates.lean", "QuotientFactors.lean", "RefusalRoles.lean", "Representation.lean", "RoleQuotients.lean", "ShadowReadouts.lean", "SheafStatus.lean", "Stabilization.lean", "TerminalRouting.lean", "TowerCoordinates.lean", "TowerReadouts.lean", "TreeOperations.lean", "TypedSyntax.lean"]
   "ProofChecks/Reasoning/GradeOne/OriginalLiftsSub": ["KernelReplay.lean", "Replay.lean"]
@@ -38431,10 +38529,11 @@ all_fm_lean_files_by_directory:
   "Sciences/Chemistry": [".gitkeep"]
   "Sciences/Economics": [".gitkeep"]
   "Sciences/MachineLearning": [".gitkeep"]
-  "Sciences/Physics/Quantum": ["AmplitudeBridge.lean", "AnyonRibbonRacahGauge.lean", "BooleanValuationVsSimplex.lean", "BornGaussianFrameRays.lean", "BornGaussianParallelogramRigidity.lean", "BornGaussianRationalFrameObstruction.lean", "BornGaussianRationalNoColouring.lean", "BornGaussianTomographyReduction.lean", "BornHermitianCarrier.lean", "BornHermitianTraceRepresentation.lean", "BornPairingBoundary.lean", "BuildabilitySetS.lean", "CHSHNormAdmission.lean", "CabelloVertexData.lean", "CarrierTests.lean", "CausalPriceList.lean", "ChiralSuperconductorCore.lean", "ClassicalActionCounterexamples.lean", "ColorTwinCoverage.lean", "ComponentQuantum.lean", "ConfK5TorsionReadings.lean", "ContextualityThresholds.lean", "ContinuousTimeLocalityLimit.lean", "ContinuumDerivationSpine.lean", "ContinuumLiftBoundary.lean", "ContinuumVolumeInterfaceInventory.lean", "CptpChannelsStinespring.lean", "DerivationDagQMClosure.lean", "DiquarkAntitripletChannel.lean", "DiscreteDynamicsStone.lean", "DynamicsDichotomy.lean", "EmbeddingRelativity.lean", "EntropyDefs.lean", "FermionGinCore.lean", "FiniteGroupoidConvolutionAlgebra.lean", "FiniteHilbertBoundary.lean", "FiniteOperationalClosureContract.lean", "FiniteQM.lean", "FiniteQcdColorWilsonLoops.lean", "FiniteQedElectroweakShadow.lean", "GleasonBornCompletion.lean", "GleasonContinuumDevelopment.lean", "GleasonContinuumShadow.lean", "GleasonRationalPlane.lean", "GroupParameter.lean", "HWCarrierThread.lean", "HWFullThread.lean", "HWThread.lean", "HeisenbergRepresentationUniqueness.lean", "HigherDimConductorBounds.lean", "HilbertWalkAll.lean", "HilbertWalkCircle.lean", "HilbertWalkGleason.lean", "HilbertWalkGleasonExtras.lean", "HilbertWalkGleasonExtrasDropOne.lean", "HilbertWalkGleasonFinish.lean", "IntervalMeasurementEvidence.lean", "KitaevHoneycombCore.lean", "L1ResidualSectorWeights.lean", "LatticeDiracDoubling.lean", "LatticeGaugeManybodyBenchmark.lean", "MajoranaCore.lean", "MajoranaCosetWeightImport.lean", "MajoranaEvaluatorControls.lean", "MajoranaF2Trichotomy.lean", "MajoranaGinCore.lean", "MajoranaLegacyCarrierRetraction.lean", "MajoranaMZM.lean", "MajoranaOpenEvidenceAdequacy.lean", "MajoranaOpenLindbladTransferEnvelope.lean", "MajoranaTransferBounds.lean", "MesonColorChannels.lean", "NoSignallingCore.lean", "OperationalAxiomSelection.lean", "PrimToQmSelection.lean", "PromptBornBoundaries.lean", "PromptBoundaries.lean", "PromptDeclaredInterface.lean", "PromptL1Imports.lean", "PromptPhaseScope.lean", "PromptResources.lean", "QcSelfObstruction.lean", "QuantumReadouts.lean", "QuaternionQ8GaugeShadow.lean", "QuaternionQ8InSU2.lean", "README.md", "RationalQubitCarrier.lean", "RefinementSubsystemTower.lean", "RibbonCategoryCatalog.lean", "Su3GribovDiamond.lean", "TensorCommutingCorrelationFrontier.lean", "TerminalPriceList.lean", "TetronFourModeCounts.lean", "TetronGf2Homology.lean", "TowerTopologicalCompletion.lean", "U1PhaseSynthesis.lean", "U1SelectorBoundary.lean", "WeightedFlipChannel.lean", "WeylCcrResidual.lean", "WilsonSpeciesCount.lean", "WorldCovariantWignerYanase.lean", "WorldRebitHiddenDirection.lean", "WorldReconstructionRetraction.lean", "WorldWGOCSealedRefusal.lean"]
+  "Sciences/Physics/Quantum": ["AmplitudeBridge.lean", "AnyonRibbonRacahGauge.lean", "BooleanValuationVsSimplex.lean", "BornGaussianFrameRays.lean", "BornGaussianParallelogramRigidity.lean", "BornGaussianRationalFrameObstruction.lean", "BornGaussianRationalNoColouring.lean", "BornGaussianTomographyReduction.lean", "BornHermitianCarrier.lean", "BornHermitianTraceRepresentation.lean", "BornPairingBoundary.lean", "BuildabilitySetS.lean", "CHSHNormAdmission.lean", "CabelloVertexData.lean", "CarrierTests.lean", "CausalPriceList.lean", "ChiralSuperconductorCore.lean", "ClassicalActionCounterexamples.lean", "ColorTwinCoverage.lean", "ComponentQuantum.lean", "ConfK5TorsionReadings.lean", "ContextualityThresholds.lean", "ContinuousTimeLocalityLimit.lean", "ContinuumDerivationSpine.lean", "ContinuumLiftBoundary.lean", "ContinuumVolumeInterfaceInventory.lean", "CptpChannelsStinespring.lean", "DerivationDagQMClosure.lean", "DiquarkAntitripletChannel.lean", "DiscreteDynamicsStone.lean", "DynamicsDichotomy.lean", "EmbeddingRelativity.lean", "EntropyDefs.lean", "FermionGinCore.lean", "FiniteGroupoidConvolutionAlgebra.lean", "FiniteHilbertBoundary.lean", "FiniteOperationalClosureContract.lean", "FiniteQM.lean", "FiniteQcdColorWilsonLoops.lean", "FiniteQedElectroweakShadow.lean", "GleasonBornCompletion.lean", "GleasonContinuumDevelopment.lean", "GleasonContinuumShadow.lean", "GleasonRationalPlane.lean", "GroupParameter.lean", "HWCarrierThread.lean", "HWFullThread.lean", "HWThread.lean", "HeisenbergRepresentationUniqueness.lean", "HigherDimConductorBounds.lean", "HilbertWalkAll.lean", "HilbertWalkCircle.lean", "HilbertWalkGleason.lean", "HilbertWalkGleasonExtras.lean", "HilbertWalkGleasonExtrasDropOne.lean", "HilbertWalkGleasonFinish.lean", "IntervalMeasurementEvidence.lean", "L1ResidualSectorWeights.lean", "LatticeDiracDoubling.lean", "LatticeGaugeManybodyBenchmark.lean", "MesonColorChannels.lean", "NoSignallingCore.lean", "OperationalAxiomSelection.lean", "PrimToQmSelection.lean", "PromptBornBoundaries.lean", "PromptBoundaries.lean", "PromptDeclaredInterface.lean", "PromptL1Imports.lean", "PromptPhaseScope.lean", "PromptResources.lean", "QcSelfObstruction.lean", "QuantumReadouts.lean", "QuaternionQ8GaugeShadow.lean", "QuaternionQ8InSU2.lean", "README.md", "RationalQubitCarrier.lean", "RefinementSubsystemTower.lean", "RibbonCategoryCatalog.lean", "Su3GribovDiamond.lean", "TensorCommutingCorrelationFrontier.lean", "TerminalPriceList.lean", "TowerTopologicalCompletion.lean", "U1PhaseSynthesis.lean", "U1SelectorBoundary.lean", "WeightedFlipChannel.lean", "WeylCcrResidual.lean", "WilsonSpeciesCount.lean", "WorldCovariantWignerYanase.lean", "WorldRebitHiddenDirection.lean", "WorldReconstructionRetraction.lean", "WorldWGOCSealedRefusal.lean"]
   "Sciences/Physics/Quantum/FermionSign": ["BfLinkedFluxBraiding.lean", "FermionSignAll.lean", "FermionSignCore.lean", "FermionSignHubbardProtected.lean", "FermionSignImaginaryMuRealDet.lean", "FermionSignLatticeAnomalyInflow.lean", "FermionSignLatticeWessZuminoSusy.lean", "FermionSignOrbits.lean", "FermionSignQcdChemicalPotentialDet.lean", "FermionSignSu2AdjointRealDet.lean", "FermionSignThetaTermComplexWeight.lean", "FermionSignU1WilsonAction.lean", "FermionSignWilsonDiracGamma5.lean", "FoliatedFracton2Gauge.lean", "KitaevSectorBlock.lean", "LaughlinRootAmbiguity.lean", "MajoranaCliffordParity.lean", "MeronCharacter.lean", "MeronClusterInvolution.lean"]
   "Sciences/Physics/Quantum/Gauge": ["GaugeActionFoundationChecks.lean", "GaugeActionInteractionChecks.lean", "GaugeAuthorForcingCore.lean", "GaugeCalibrationAppendixChecks.lean", "GaugeChargePhaseDescent.lean", "GaugeDarkSectorObstructions.lean", "GaugeDeterminantInformationLoss.lean", "GaugeFiveSphereObstructions.lean", "GaugeFlavorPhaseObstructions.lean", "GaugeFormalBayesChecks.lean", "GaugeFoundationChecks.lean", "GaugeIntroductionChecks.lean", "GaugeNeutrinoModeObstructions.lean", "GaugePhaseInformationLoss.lean", "GaugePrequantizationChecks.lean", "GaugeRegularizationAnomalyObstructions.lean", "GaugeRenormalizationPredictionObstructions.lean", "GaugeRightActionEquivariance.lean", "GaugeSpectralDeterminantObstruction.lean", "GaugeSpectralFoundationChecks.lean", "GaugeSpectralReductionObstructions.lean", "GaugeTorsionQuadraticObstruction.lean", "GaugeTorsorOriginObstruction.lean", "GaugeTorusSpectralChecks.lean", "RaveraDfmFiniteToContinuum.lean"]
   "Sciences/Physics/Quantum/JordanQubit": ["CatalogueApplications.lean", "CatalogueGeometry.lean", "ClassicalModel.lean", "ConcreteJordanProducts.lean", "JordanConeSquares.lean", "QubitModel.lean", "SupportedJordanCatalogue.lean"]
+  "Sciences/Physics/Quantum/Majorana": ["Core.lean", "EvaluatorControls.lean", "ExactWitnesses.lean", "GinAndKitaev.lean", "QcLimitsSchedules.lean", "ReadoutControls.lean", "ReadoutObstructions.lean", "TetronHomology.lean", "TorusDistance.lean"]
   "Sciences/Physics/Relativity": ["BoxReggeAction.lean", "BoxSubdivision.lean", "CosmologicalCouplingReplay.lean", "FieldEquationConstraintReplay.lean", "FiniteQFTAndGravity.lean", "GaugeBlackHoleRegularityObstructions.lean", "GaugeConnectionMetricChoices.lean", "GaugeCosmologyWorldlineObstructions.lean", "GaugeGravityMeasurementObstructions.lean", "GaugeGroupGravityChecks.lean", "GravityProxyVsReggeSum.lean", "HappyMincut.lean", "LossLedgerAssociativity.lean", "PatchInterval.lean", "ReggeWdwCore.lean", "VarietyGraphLean.lean"]
   "Tfqm": ["AdmitCore.lean", "AdmitImport.lean", "AdmitInterpret.lean", "AdmitReflect.lean", "FiniteN3ResidualDual.lean", "GenesisCarrierBridge.lean", "GenesisDemandPolicy.lean", "GenesisFspBridge.lean", "GenesisHottHorns.lean", "GenesisHottModel.lean", "GenesisHottShadow.lean", "GenesisHottTruncation.lean", "GenesisNoReturn.lean", "GenesisOngoingRefinement.lean", "GenesisOngoingRename.lean", "GenesisProcessComparison.lean", "GenesisReplayRefinement.lean", "InertDiamond.lean", "IntegralRefinementC3C6.lean", "PointedObstructionClassifier.lean", "PregenesisLiftChecklist.lean", "PregenesisPresentationLift.lean", "PromptGenesisImplementation.lean", "ProtectedAnswerTransport.lean", "RetainedProfileCecBridge.lean", "SharedCharacter.lean", "SixOperations.lean", "SnCarrierPfp.lean", "T1ScalarPeriod.lean", "T2MarkedFreeLift.lean", "T4CharacterRemainder.lean", "T5TorsionNotZ.lean", "T7PiLocalization.lean", "WdpBridgeObligations.lean", "WdpDiagnosticRouting.lean", "WorldFiniteToInfinite.lean", "WorldGateVacuity.lean", "WorldLiftExhaustion.lean", "WorldObserverFunctoriality.lean", "WorldPresentation.lean"]
   "_external": ["13.lean", "23.lean", "35.lean", "4.lean", "Complexity.lean", "Measurement.lean", "P450GroundEnergy.lean", "PartialDensityOperator.lean", "PvsNP.lean", "ResourceCounting.lean", "RiemannHypothesis.lean", "Semantics.lean", "external_research_review__formal_quantum_computation__QuantumComputation__Algorithms__Grover__Verification.lean", "external_research_review__formal_quantum_computation__QuantumComputation__Algorithms__QFT__Verification.lean"]
@@ -38479,4 +38578,6 @@ all_fm_lean_files_by_directory:
   "_licenses/sphere-six-complex": ["README.md"]
   "_licenses/strong-pnt": ["README.md"]
   "_licenses/zeta3-irrational": ["README.md"]
+  "nf": ["BqnfSignPacket.lean", "FiniteNormalFormObligations.lean", "NormalFormLaws.lean", "NormalFormsCore.lean", "SwitchingNormalForm.lean"]
+  "nf/SnfRetirement": ["BqnfSlice.lean", "ExternalBqnf.lean", "PassageAndFaceContracts.lean", "SixNf.lean", "SixNfDomains.lean"]
   "verification": ["checkpoint_axioms.txt", "source_walk_build.log.gz"]
