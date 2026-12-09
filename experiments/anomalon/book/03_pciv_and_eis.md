@@ -8,4 +8,4 @@ Prompt origin, on the terms used here, is the proposer's lineage field. A revisi
 
 EIS in the deposit starts at [experiments/pfp/eis](../../../experiments/pfp/eis/README.md). The test-key signature path already in Omega is [authorization_envelope.rs](../../../code/rust/protocol/epistemic_immune_system/authorization_envelope.rs). It admits only `test-only/` key ids. This run does not enable live delegation. A key that does not start with `test-only/` is refused. Test keys stay test keys.
 
-Changing a checker, a grant, or the active version is not an edit the proposer can make. A change of powers, checker, or authorization rules needs a new grant whose versions match the current ones. That requirement is stated in [the Woland note](04_woland_workflows.md).
+Changing a checker, a grant, or the active version is not an edit the proposer can make. A change of powers, checker, or authorization rules needs a new grant whose versions match the current ones. That requirement is stated in [the Woland note](../moscow/woland_v0000/04_woland_workflows.md).
