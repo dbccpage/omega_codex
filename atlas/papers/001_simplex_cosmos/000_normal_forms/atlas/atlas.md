@@ -1,6 +1,6 @@
 # Simplex Normal Forms Atlas
 
-Reader entry for the corpus and for the first checked slice. The ten papers in [`archive/`](archive/00-reading-note.md) stay the reading notes. This page says which claims are proved, which are tested, and which remain the contract's own open obligations.
+Reader entry for the corpus and for the first checked slice. The ten papers in [`education/`](../education/00-reading-note.md) stay the reading notes. This page says which claims are proved, which are tested, and which remain the contract's own open obligations.
 
 **AuthorityEffect: None.** `certified_implies_authorized: false`.
 
@@ -24,8 +24,8 @@ An archive citation may support provenance. It is not a `depends_on` edge. A con
 | [`atlas/atlas.md`](atlas.md) | This entry. |
 | [`atlas/atlas_claim_ledger.md`](atlas_claim_ledger.md) | One row per claim or obligation. |
 | [`atlas/atlas_change_log.md`](atlas_change_log.md) | Dated shifts in scope, evidence, or status. |
-| [`atlas/archive/`](archive/00-reading-note.md) | The ten reading papers. |
-| [`atlas/archive/09-contract-register.md`](archive/09-contract-register.md) | Register of the 112 contract ids. |
+| [`education/`](../education/00-reading-note.md) | The ten reading papers. |
+| [`education/09-contract-register.md`](../education/09-contract-register.md) | Register of the 112 contract ids. |
 | [`normal_forms/`](../normal_forms/README.md) | YAML contracts. The BQNF file is [`normal_forms/nf.change.bqnf.yaml`](../normal_forms/nf.change.bqnf.yaml). |
 | [`dag/derivation_dag.json`](../dag/derivation_dag.json) | BQNF slice, edges, and the list of corpus files. |
 | [`dag/derivations/corpus/`](../dag/derivations/corpus/01-classical/nodes.json) | Corpus obligations and prose records. The checker composes these files with the index. |
@@ -40,11 +40,11 @@ The regimes are the ones named in [`wiki/Home.md`](../wiki/Home.md). `identity.f
 
 ### 1. Data at rest
 
-Classical relational forms. Eleven contracts set `qualifies_as_true_normal_form`. The reading is [paper 02](archive/02-classical-relational-normal-forms.md). The register is [paper 09](archive/09-contract-register.md). This slice does not add a classical proof.
+Classical relational forms. Eleven contracts set `qualifies_as_true_normal_form`. The reading is [paper 02](../education/02-classical-relational-normal-forms.md). The register is [paper 09](../education/09-contract-register.md). This slice does not add a classical proof.
 
 ### 2. Data in motion
 
-Boundary-Quotient Normal Form, `nf.change.bqnf`. The quotient story and the studio bound are [paper 03](archive/03-change-boundary-quotient-and-evidence.md). The contract lives at `normal_forms/nf.change.bqnf.yaml` and declares:
+Boundary-Quotient Normal Form, `nf.change.bqnf`. The quotient story and the studio bound are [paper 03](../education/03-change-boundary-quotient-and-evidence.md). The contract lives at `normal_forms/nf.change.bqnf.yaml` and declares:
 
 - `bqnf.boundary_exactness` (section 6.1), tracked as [`bqnf.obligation.boundary_exactness`](atlas_claim_ledger.md), status `OPEN`
 - `bqnf.boundary_repair_soundness` (section 6.2), tracked as [`bqnf.obligation.boundary_repair_soundness`](atlas_claim_ledger.md), status `OPEN`
@@ -55,15 +55,15 @@ The checked slice under this regime is the residual, the circulation obstruction
 
 ### 3. Data in representation
 
-CODA-MUR, representation, transport, and compilation. The reading is [paper 05](archive/05-representation-compilation-and-derivation.md). No representation transport theorem is in this DAG.
+CODA-MUR, representation, transport, and compilation. The reading is [paper 05](../education/05-representation-compilation-and-derivation.md). No representation transport theorem is in this DAG.
 
 ### 4. Data under observation
 
-Epistemic, authority, and evidence contracts, including the refusal and loss-ledger layer that paper 03 keeps apart from the quotient. The reading is [paper 04](archive/04-observation-authority-and-refusal.md). Certification still does not authorize.
+Epistemic, authority, and evidence contracts, including the refusal and loss-ledger layer that paper 03 keeps apart from the quotient. The reading is [paper 04](../education/04-observation-authority-and-refusal.md). Certification still does not authorize.
 
 ### 5. Simplicial, cochain, and physical substrate
 
-Topology, physics, runtime, and derivation contracts. The reading is [paper 06](archive/06-simplicial-physical-and-motion-contracts.md). The vendored Lean file covers witnessed difference, `d₁d₀ = 0`, repair laws, circulation, a scalar-mean example, SUM/COUNT examples, and route examples. Each group is its own claim. Build and axiom results are the receipt [`lean_build.json`](../dag/derivations/bqnf/receipts/lean_build.json), which replays the vendored bytes. The file header still says elaboration was not observed in the original edit.
+Topology, physics, runtime, and derivation contracts. The reading is [paper 06](../education/06-simplicial-physical-and-motion-contracts.md). The vendored Lean file covers witnessed difference, `d₁d₀ = 0`, repair laws, circulation, a scalar-mean example, SUM/COUNT examples, and route examples. Each group is its own claim. Build and axiom results are the receipt [`lean_build.json`](../dag/derivations/bqnf/receipts/lean_build.json), which replays the vendored bytes. The file header still says elaboration was not observed in the original edit.
 
 ## First BQNF slice
 
@@ -82,7 +82,7 @@ Python calls `web.app.simulate_bqnf_stream` with `use_cochain=False` and compare
 
 [`evidence.frozen_python_rust_v1`](atlas_claim_ledger.md) is the anomalon fixture `python_normal_forms_v1.json` at commit `703dd6de38ecd1b244f19811f2957f781538e687`. SHA-256 `18167a50d5cdea8cd24c0c7c09c88e4e6e7865baec2ff241d1b02592aed7ebfc`, 191004 bytes, freeze id `python-pfp-normal-forms-and-finite-dpo-v1`. The 249 cases are 177 relational, 8 relational_raw, 26 dpo, 16 bqnf, 12 micnf, and 10 tsnf. The fixture's `source_commit` prefix `eb5b7d675` resolves to `eb5b7d675e20b23a0af0f374d9f37e7f92078e75`. Tests `every_captured_case_matches` and `empty_payloads_are_refused_not_dropped` were not run for this record.
 
-Pins for the other external files used by the archive are in the [reading note](archive/00-reading-note.md).
+Pins for the other external files used by the archive are in the [reading note](../education/00-reading-note.md).
 
 ## Corpus obligations and recorded evidence
 

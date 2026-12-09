@@ -25,14 +25,24 @@ def _sha256_bytes(data: bytes) -> str:
     return hashlib.sha256(data).hexdigest()
 
 
+def resolve_atlas_25_dir(atlas_dir: Path) -> Path:
+    """Resolve active Atlas 25-file folder (`atlas/documentation/` or legacy `atlas/`)."""
+    if atlas_dir.is_dir():
+        has_files = any(entry.is_file() for entry in atlas_dir.iterdir())
+        if not has_files and (atlas_dir / "documentation").is_dir():
+            return atlas_dir / "documentation"
+    return atlas_dir
+
+
 class VerifyAtlas25CustodyUseCase:
-    """Verify byte custody of all 25 immediate files under `atlas/` without modifying them."""
+    """Verify byte custody of all 25 immediate files under `atlas/` or `atlas/documentation/` without altering them."""
 
     def execute(self, atlas_dir: Path, edition_revision: str) -> Result[Atlas25CustodyReport, Refusal]:
-        if not atlas_dir.is_dir():
-            return Err(Refusal(AtlasErrorCode.VALIDATION_ERROR, f"Atlas directory not found: {atlas_dir}"))
+        resolved = resolve_atlas_25_dir(atlas_dir)
+        if not resolved.is_dir():
+            return Err(Refusal(AtlasErrorCode.VALIDATION_ERROR, f"Atlas directory not found: {resolved}"))
         observed: dict[str, tuple[int, str]] = {}
-        for entry in sorted(atlas_dir.iterdir(), key=lambda p: p.name):
+        for entry in sorted(resolved.iterdir(), key=lambda p: p.name):
             if not entry.is_file():
                 continue
             raw = entry.read_bytes()
@@ -135,4 +145,5 @@ class BuildDagV2ThinReaderUseCase:
 __all__ = [
     "BuildDagV2ThinReaderUseCase",
     "VerifyAtlas25CustodyUseCase",
+    "resolve_atlas_25_dir",
 ]

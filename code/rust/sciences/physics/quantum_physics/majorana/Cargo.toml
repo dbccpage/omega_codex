@@ -13,6 +13,7 @@ authors = ["Engine contributors"]
 linear_algebra = { path = "../../../../math/linear_algebra" }
 engine_number_theory = { path = "../../../../math/number_theory" }
 engine_lie_theory = { path = "../../../../math/lie_theory" }
+engine_homology = { path = "../../../../math/homology" }
 engine_functional = { path = "../../../../functional" }
 num-traits = "0.2"
 thiserror = "2"
@@ -21,7 +22,6 @@ serde_json = "1.0"
 
 [dev-dependencies]
 engine_fusion_categories = { path = "../../../../math/fusion_categories" }
-engine_homology = { path = "../../../../math/homology" }
 
 [lib]
 doctest = false
@@ -30,4 +30,12 @@ path = "lib.rs"
 
 [[test]]
 name = "majorana_syndrome_readout"
-path = "../../../../tests/majorana_syndrome_readout.rs"
+path = "tests/majorana_syndrome_readout.rs"
+
+[[test]]
+name = "majorana_parity_algebra"
+path = "tests/majorana_parity_algebra.rs"
+
+[[test]]
+name = "homology_lattice_parity"
+path = "tests/homology_lattice_parity.rs"

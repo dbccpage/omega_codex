@@ -494,18 +494,25 @@ def _locator_rows(projection: Any) -> Iterable[dict]:
 
 
 def _studio_snapshot(projection: Any) -> Any:
+    doc_paths = [
+        path for path in sorted(projection.entries)
+        if path.startswith("atlas/documentation/") and path.count("/") == 2
+    ]
+    atlas_paths = doc_paths or [
+        path for path in sorted(projection.entries)
+        if path.startswith("atlas/") and path.count("/") == 1
+    ]
     descriptors = []
-    for path in sorted(projection.entries):
-        if path.startswith("atlas/") and path.count("/") == 1:
-            raw = projection.read(path)
-            descriptors.append(
-                AtlasFileDescriptor(
-                    path,
-                    _EXT_TO_MEDIA.get(Path(path).suffix.lower(), "binary"),
-                    len(raw),
-                    Sha256Digest(sha256(raw)),
-                )
+    for path in atlas_paths:
+        raw = projection.read(path)
+        descriptors.append(
+            AtlasFileDescriptor(
+                path,
+                _EXT_TO_MEDIA.get(Path(path).suffix.lower(), "binary"),
+                len(raw),
+                Sha256Digest(sha256(raw)),
             )
+        )
     outcome = build_corpus_snapshot(
         projection.dag,
         descriptors,

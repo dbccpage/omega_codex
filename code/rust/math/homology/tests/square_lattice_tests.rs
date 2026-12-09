@@ -2,12 +2,12 @@
 //! cylinder, with boundary maps over Z and over GF(2).
 //!
 //! Each test states the invariant it protects. The independent routes are
-//! `engine_majorana::complexes::surface_grid` (a separate construction of the
-//! same GF(2) complexes, compared entry by entry), `engine_majorana::h1_basis`
-//! (a separate GF(2) kernel and image computation), the existing rational and
-//! integral homology of `engine_homology::exact_betti` (Smith normal form over
-//! a `Carrier` built from the same matrices), and brute-force enumeration of
-//! every cochain of the smallest torus.
+//! the existing rational and integral homology of `engine_homology::exact_betti`
+//! (Smith normal form over a `Carrier` built from the same matrices) and
+//! brute-force enumeration of every cochain of the smallest torus. (Cross-crate
+//! comparison with `engine_majorana::complexes::surface_grid` lives in
+//! `engine_majorana`'s `homology_lattice_parity` integration test so `engine_homology`
+//! carries zero dependencies on physics crates.)
 //!
 //! AuthorityEffect: None.
 
@@ -23,7 +23,6 @@ use engine_homology::square_lattice::{
     cylinder_square_complex, open_square_complex, periodic_square_complex, Boundary, LatticeError,
     SquareLattice, MAX_LATTICE_PLAQUETTES,
 };
-use engine_majorana::complexes::surface_grid;
 use engine_number_theory::gf2::F2Vector;
 use std::collections::BTreeSet;
 
@@ -291,68 +290,6 @@ fn disks_and_cylinders_have_the_expected_f2_cohomology() {
             .unwrap();
         assert_eq!(dims(&complex), vec![1, 1, 0], "cylinder {l1} x {l2}");
     }
-}
-
-// ---------------------------------------------------------------------------
-// Comparison with engine_majorana
-// ---------------------------------------------------------------------------
-
-#[test]
-fn the_periodic_lattice_matches_surface_grid_entry_by_entry() {
-    for (m, n) in [(2, 2), (2, 3), (3, 2), (3, 3), (4, 5)] {
-        let theirs = surface_grid(m, n, true);
-        let ours = periodic_square_complex(m, n).unwrap().f2_complex().unwrap();
-        assert_eq!(
-            (theirs.num_vertices, theirs.num_edges, theirs.num_faces),
-            (ours.cell_count(0), ours.cell_count(1), ours.cell_count(2))
-        );
-        // Their d0 is |E| x |V| and d1 is |F| x |E|: our coboundaries.
-        assert_eq!(
-            theirs.d0.data,
-            ours.coboundary(0).unwrap().to_rows(),
-            "d0 of {m} x {n}"
-        );
-        assert_eq!(
-            theirs.d1.data,
-            ours.coboundary(1).unwrap().to_rows(),
-            "d1 of {m} x {n}"
-        );
-    }
-}
-
-#[test]
-fn the_open_lattice_matches_surface_grid_entry_by_entry() {
-    for (m, n) in [(1, 1), (2, 2), (2, 3), (4, 3)] {
-        let theirs = surface_grid(m, n, false);
-        let ours = open_square_complex(m, n).unwrap().f2_complex().unwrap();
-        assert_eq!(
-            (theirs.num_vertices, theirs.num_edges, theirs.num_faces),
-            (ours.cell_count(0), ours.cell_count(1), ours.cell_count(2))
-        );
-        assert_eq!(
-            theirs.d0.data,
-            ours.coboundary(0).unwrap().to_rows(),
-            "d0 of {m} x {n}"
-        );
-        assert_eq!(
-            theirs.d1.data,
-            ours.coboundary(1).unwrap().to_rows(),
-            "d1 of {m} x {n}"
-        );
-    }
-}
-
-#[test]
-fn an_independent_h1_computation_finds_the_same_dimension() {
-    for (m, n) in [(2, 2), (3, 3), (3, 5)] {
-        let theirs = surface_grid(m, n, true);
-        let basis = engine_majorana::h1_basis(&theirs.d0, &theirs.d1);
-        let ours = periodic_square_complex(m, n).unwrap().f2_complex().unwrap();
-        assert_eq!(basis.dim, ours.cohomology_dimension(1).unwrap());
-        assert_eq!(basis.dim, 2);
-    }
-    let planar = surface_grid(3, 3, false);
-    assert_eq!(engine_majorana::h1_basis(&planar.d0, &planar.d1).dim, 0);
 }
 
 // ---------------------------------------------------------------------------

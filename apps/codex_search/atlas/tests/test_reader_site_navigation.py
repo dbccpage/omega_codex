@@ -18,6 +18,7 @@ from urllib.parse import quote, urljoin, urlsplit
 from apps.codex_search.atlas.domain.services import render_thin_heatmap_html
 from apps.codex_search.atlas.pinned_sources import pilot_reader_links, pinned_github_blob_url
 from apps.codex_search.atlas.serve_reader_site import make_handler
+from apps.codex_search.atlas.use_cases.build_dag_v2_reader import resolve_atlas_25_dir
 from apps.codex_search.atlas.use_cases.render_pilot_pages import RenderPilotPagesUseCase
 from http.server import ThreadingHTTPServer
 
@@ -116,8 +117,9 @@ def test_original_atlas_links_and_pilot_exports_resolve(tmp_path: Path) -> None:
     site = tmp_path / "site"
     atlas = site / "atlas"
     atlas.mkdir(parents=True)
-    shutil.copy2(REPO_ROOT / "atlas" / "reconstruction_map.html", atlas / "reconstruction_map.html")
-    shutil.copy2(REPO_ROOT / "atlas" / "derivation_files.html", atlas / "derivation_files.html")
+    atlas_src = resolve_atlas_25_dir(REPO_ROOT / "atlas")
+    shutil.copy2(atlas_src / "reconstruction_map.html", atlas / "reconstruction_map.html")
+    shutil.copy2(atlas_src / "derivation_files.html", atlas / "derivation_files.html")
     (site / "edition.json").write_text(json.dumps({"commit": COMMIT}) + "\n", encoding="utf-8")
 
     map_html = (atlas / "reconstruction_map.html").read_text(encoding="utf-8")

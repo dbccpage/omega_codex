@@ -319,6 +319,7 @@ name = "checks_g03"
 version = "0.1.0"
 dependencies = [
  "codex_check_common",
+ "engine_wdp",
  "hex",
  "num-bigint",
  "num-integer",
@@ -938,7 +939,6 @@ dependencies = [
  "blake3",
  "engine_functional",
  "engine_homotopy_type_theory",
- "engine_majorana",
  "engine_number_theory",
  "governance",
  "hex",

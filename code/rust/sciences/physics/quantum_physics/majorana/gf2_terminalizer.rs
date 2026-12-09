@@ -168,6 +168,11 @@ impl GF2Matrix {
         }
     }
 
+    /// Converts this GF(2) matrix into the canonical math-crate [`engine_number_theory::gf2::F2Matrix`].
+    pub fn to_f2_matrix(&self) -> Result<engine_number_theory::gf2::F2Matrix, String> {
+        engine_number_theory::gf2::F2Matrix::from_rows(&self.data).map_err(|e| e.to_string())
+    }
+
     /// Computes a basis for the right kernel `ker(A) = { v in GF(2)^cols : A v = 0 }`.
     pub fn kernel_basis(&self) -> Vec<Vec<u8>> {
         let mut mat = self.data.clone();
