@@ -19,14 +19,13 @@
     "tracked": 4755
   },
   "lean_receipt_source_bindings": {
-    "relocated-source-and-digest-match": 101,
-    "source-digest-mismatch": 9,
-    "source-path-and-digest-match": 516,
-    "source-path-mismatch": 343
+    "relocated-source-and-digest-match": 432,
+    "source-digest-mismatch": 21,
+    "source-path-and-digest-match": 516
   },
   "estate_by_registration": {
     "atlas-archive/direct-reference": 103,
-    "atlas-archive/no-direct-reference": 25074,
+    "atlas-archive/no-direct-reference": 25096,
     "derivations/direct-reference": 2227,
     "derivations/no-direct-reference": 9189,
     "experiments/direct-reference": 1,
