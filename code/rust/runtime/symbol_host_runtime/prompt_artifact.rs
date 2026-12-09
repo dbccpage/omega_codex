@@ -798,12 +798,25 @@ fn format_exact_decimal(token: &str) -> Result<String, String> {
     digits.push_str(fraction);
     let mut point = whole.len() as i64 + i64::from(exponent);
     let first = digits.find(|character: char| character != '0');
+    let sign = if negative { "-" } else { "" };
     let Some(first) = first else {
-        return Ok("0.0".into());
+        return Ok(format!("{sign}0.0"));
     };
     point -= first as i64;
     let significant = digits[first..].trim_end_matches('0');
-    let sign = if negative { "-" } else { "" };
+    let scientific_exponent = point - 1;
+    if !(-4..16).contains(&scientific_exponent) {
+        let mantissa = if significant.len() == 1 {
+            significant.to_owned()
+        } else {
+            format!("{}.{}", &significant[..1], &significant[1..])
+        };
+        return Ok(format!(
+            "{sign}{mantissa}e{}{exponent:02}",
+            if scientific_exponent < 0 { '-' } else { '+' },
+            exponent = scientific_exponent.abs()
+        ));
+    }
     if point <= 0 {
         Ok(format!(
             "{sign}0.{}{significant}",
@@ -1149,15 +1162,25 @@ mod tests {
     fn float_repr_keeps_exact_decimal_digits() {
         let eighth: Value = serde_json::from_str("0.125").unwrap();
         assert_eq!(float_repr(eighth.as_number().unwrap()).unwrap(), "0.125");
+        let neg_zero: Value = serde_json::from_str("-0.0").unwrap();
+        assert_eq!(float_repr(neg_zero.as_number().unwrap()).unwrap(), "-0.0");
         let longer: Value = serde_json::from_str("0.30000000000000001").unwrap();
         assert_eq!(
             float_repr(longer.as_number().unwrap()).unwrap(),
             "0.30000000000000001"
         );
+        let python_sci_hi: Value = serde_json::from_str("1e100").unwrap();
+        assert_eq!(
+            float_repr(python_sci_hi.as_number().unwrap()).unwrap(),
+            "1e+100"
+        );
+        let python_sci_lo: Value = serde_json::from_str("1e-5").unwrap();
+        assert_eq!(
+            float_repr(python_sci_lo.as_number().unwrap()).unwrap(),
+            "1e-05"
+        );
         let huge: Value = serde_json::from_str("1e1000").unwrap();
-        let rendered = float_repr(huge.as_number().unwrap()).unwrap();
-        assert!(rendered.starts_with('1') && rendered.ends_with(".0"));
-        assert_eq!(rendered.chars().filter(|character| *character == '0').count(), 1001);
+        assert_eq!(float_repr(huge.as_number().unwrap()).unwrap(), "1e+1000");
         let too_big: Value = serde_json::from_str("1e1001").unwrap();
         assert_eq!(
             float_repr(too_big.as_number().unwrap()).unwrap_err(),

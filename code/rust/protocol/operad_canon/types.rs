@@ -24,17 +24,15 @@ pub enum DdcMotifError {
     UndeclaredLetter,
 }
 
-/// Admit a motif only when every letter is a declared `ddc_letter`. `"CP"` is refused because `P` is not.
+/// Check a motif against the canonical DDC alphabet `{E, R, C, I, Λ, D, M, T}`. `"CP"` is refused because `P` is not.
 pub fn admit_operand_ddc_motif(motif: &str) -> Result<(), DdcMotifError> {
     if motif.is_empty() {
         return Err(DdcMotifError::UndeclaredLetter);
     }
-    let alphabet = type_by_id("ddc_letter")
-        .expect("ddc_letter")
-        .values;
     for letter in motif.chars() {
-        let token = letter.to_string();
-        if !alphabet.iter().any(|allowed| *allowed == token) {
+        let mut buf = [0u8; 4];
+        let token = letter.encode_utf8(&mut buf);
+        if DdcOp::from_canonical_letter(token).is_none() {
             return Err(DdcMotifError::UndeclaredLetter);
         }
     }

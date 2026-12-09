@@ -1,26 +1,36 @@
 //! Nomination-only skill archival policy. This kernel performs no filesystem effects.
 use crate::Refusal;
+use num_bigint::BigInt;
+use num_rational::BigRational;
+use num_traits::{Signed, Zero};
 use serde::{Deserialize, Serialize};
-use serde_json::{json, Value};
+use serde_json::{json, Number, Value};
 use std::collections::{BTreeMap, BTreeSet};
 
 const DAY_US: i128 = 86_400_000_000;
+const MAX_FRACTION_EXPONENT: i32 = 4096;
 const FRACTION_INVALID: &str = "max_candidate_fraction must be a finite number from 0 to 1";
 fn invalid(message: impl Into<String>) -> Refusal {
     Refusal::new("SKILL_CULL_INPUT_INVALID", message)
 }
 
-/// Exact ceiling `num/den` in lowest terms, plus the JSON literal that produced it.
+/// Exact ceiling in `[0, 1]` paired with the JSON number literal that produced it.
 #[derive(Debug, Clone, PartialEq, Eq)]
 struct CandidateCeiling {
-    num: u128,
-    den: u128,
-    literal: String,
+    ratio: BigRational,
+    number: Number,
 }
 
 impl CandidateCeiling {
     fn as_json(&self) -> Value {
-        serde_json::from_str(&self.literal).unwrap_or(Value::Null)
+        Value::Number(self.number.clone())
+    }
+
+    fn exceeded_by(&self, candidates: usize, roster: usize) -> bool {
+        if roster == 0 {
+            return false;
+        }
+        BigRational::new(BigInt::from(candidates), BigInt::from(roster)) > self.ratio
     }
 }
 
@@ -41,87 +51,111 @@ fn parse_ceiling(value: &Value) -> Result<CandidateCeiling, String> {
     let Value::Number(number) = value else {
         return Err(FRACTION_INVALID.into());
     };
-    let literal = number.to_string();
-    let (num, den) = parse_unit_ratio(&literal)?;
-    Ok(CandidateCeiling { num, den, literal })
+    let ratio = parse_unit_ratio(&number.to_string())?;
+    Ok(CandidateCeiling {
+        ratio,
+        number: number.clone(),
+    })
 }
 
-/// Decimal or integer text, rejected when it is negative, non-finite, or above 1.
-fn parse_unit_ratio(text: &str) -> Result<(u128, u128), String> {
+/// Exact JSON decimal/scientific unit fraction in `[0, 1]`, rejected when negative, non-finite, or above `1`.
+fn parse_unit_ratio(text: &str) -> Result<BigRational, String> {
     let reject = || FRACTION_INVALID.to_string();
     let lower = text.to_ascii_lowercase();
     if text.is_empty()
-        || text.starts_with(['-', '+'])
-        || text.contains(['e', 'E'])
+        || text.starts_with('+')
         || lower.contains("nan")
         || lower.contains("inf")
     {
         return Err(reject());
     }
-    let (whole, frac) = match text.split_once('.') {
+    let (negative, body) = match text.strip_prefix('-') {
+        Some(rest) if !rest.is_empty() => (true, rest),
+        Some(_) => return Err(reject()),
+        None => (false, text),
+    };
+    let (mantissa, exp) = match body.find(['e', 'E']) {
+        Some(idx) => {
+            let exp_str = &body[idx + 1..];
+            if exp_str.is_empty() {
+                return Err(reject());
+            }
+            let exp_digits = exp_str.strip_prefix(['+', '-']).unwrap_or(exp_str);
+            if exp_digits.is_empty() || !exp_digits.bytes().all(|b| b.is_ascii_digit()) {
+                return Err(reject());
+            }
+            let exp: i32 = exp_str.parse().map_err(|_| reject())?;
+            if exp.abs() > MAX_FRACTION_EXPONENT {
+                return Err(reject());
+            }
+            (&body[..idx], exp)
+        }
+        None => (body, 0),
+    };
+    let (whole, frac) = match mantissa.split_once('.') {
         Some((whole, frac)) => {
             if whole.is_empty() || frac.is_empty() || frac.contains('.') {
                 return Err(reject());
             }
             (whole, frac)
         }
-        None => (text, ""),
+        None => {
+            if mantissa.is_empty() {
+                return Err(reject());
+            }
+            (mantissa, "")
+        }
     };
     if !whole.bytes().all(|byte| byte.is_ascii_digit())
         || !frac.bytes().all(|byte| byte.is_ascii_digit())
-        || frac.len() > 38
+        || whole.len().saturating_add(frac.len()) > MAX_FRACTION_EXPONENT as usize
     {
         return Err(reject());
     }
-    let scale = 10u128.pow(frac.len() as u32);
-    let whole_val: u128 = whole.parse().map_err(|_| reject())?;
-    let frac_val: u128 = if frac.is_empty() {
-        0
-    } else {
-        frac.parse().map_err(|_| reject())?
+    let mut digits = String::with_capacity(whole.len() + frac.len());
+    digits.push_str(whole);
+    digits.push_str(frac);
+    let Some(first_nonzero) = digits.bytes().position(|b| b != b'0') else {
+        return Ok(BigRational::zero());
     };
-    let num = whole_val
-        .checked_mul(scale)
-        .and_then(|value| value.checked_add(frac_val))
-        .ok_or_else(reject)?;
-    if num > scale {
+    if negative {
         return Err(reject());
     }
-    Ok(reduce_ratio(num, scale))
+    let trimmed = digits[first_nonzero..].trim_end_matches('0');
+    let trailing_zeros = digits.len() - first_nonzero - trimmed.len();
+    let effective_exp = i64::from(exp) - frac.len() as i64 + trailing_zeros as i64;
+    let leading_order = (trimmed.len() as i64 - 1) + effective_exp;
+    if leading_order > 0 {
+        return Err(reject());
+    }
+    if leading_order == 0 {
+        if trimmed == "1" {
+            return Ok(BigRational::from_integer(BigInt::from(1)));
+        }
+        return Err(reject());
+    }
+    let scale_exp = -effective_exp;
+    if scale_exp > i64::from(MAX_FRACTION_EXPONENT) {
+        return Err(reject());
+    }
+    let numer = BigInt::parse_bytes(trimmed.as_bytes(), 10).ok_or_else(reject)?;
+    let denom = BigInt::from(10u8).pow(scale_exp as u32);
+    let ratio = BigRational::new(numer, denom);
+    if ratio.is_negative() || ratio > BigRational::from_integer(BigInt::from(1)) {
+        return Err(reject());
+    }
+    Ok(ratio)
 }
 
-fn reduce_ratio(num: u128, den: u128) -> (u128, u128) {
-    let mut divisor = den;
-    let mut remainder = num;
-    while remainder != 0 {
-        let next = divisor % remainder;
-        divisor = remainder;
-        remainder = next;
-    }
-    if divisor == 0 {
-        return (0, 1);
-    }
-    (num / divisor, den / divisor)
-}
-
-fn rounded_percent(num: u128, den: u128) -> u128 {
-    let Some(scaled) = num.checked_mul(100) else {
-        return u128::MAX;
-    };
-    let quotient = scaled / den;
-    let remainder = scaled % den;
-    if remainder.saturating_mul(2) >= den {
-        quotient.saturating_add(1)
+fn rounded_percent(ratio: &BigRational) -> BigInt {
+    let scaled = ratio * BigInt::from(100);
+    let (numer, denom) = (scaled.numer(), scaled.denom());
+    let quotient = numer / denom;
+    let remainder = numer % denom;
+    if (&remainder * 2) >= *denom {
+        quotient + 1
     } else {
         quotient
-    }
-}
-
-/// `candidates/roster > num/den`, with an overflowing product treated as exceeding.
-fn ceiling_exceeded(candidates: u128, den: u128, num: u128, roster: u128) -> bool {
-    match (candidates.checked_mul(den), num.checked_mul(roster)) {
-        (Some(left), Some(right)) => left > right,
-        _ => true,
     }
 }
 
@@ -160,8 +194,10 @@ fn span_days_one_decimal(span_us: i128) -> String {
     format!("{sign}{}.{}", tenths / 10, tenths % 10)
 }
 
-fn span_days_value(span_us: i128) -> Value {
-    serde_json::from_str(&span_days_literal(span_us)).unwrap_or(Value::Null)
+fn span_days_value(span_us: i128) -> Result<Value, Refusal> {
+    let number: Number = serde_json::from_str(&span_days_literal(span_us))
+        .map_err(|_| invalid("span_days could not be represented as a JSON number"))?;
+    Ok(Value::Number(number))
 }
 
 #[derive(Debug, Deserialize, Serialize)]
@@ -304,7 +340,7 @@ fn nominate(request: Request) -> Result<Value, Refusal> {
         (Some(_), Some(_)) => return Err(invalid("ledger end precedes its start")),
         _ => 0,
     };
-    let span_days = span_days_value(span_us);
+    let span_days = span_days_value(span_us)?;
     let cutoff = i128::from(request.now_us) - i128::from(policy.window_days) * DAY_US;
     let mut refusals = Vec::new();
     if policy
@@ -348,13 +384,10 @@ fn nominate(request: Request) -> Result<Value, Refusal> {
     }
     if !roster.is_empty() {
         let ceiling = &policy.max_candidate_fraction;
-        if ceiling_exceeded(
-            candidates.len() as u128,
-            ceiling.den,
-            ceiling.num,
-            roster.len() as u128,
-        ) {
-            refusals.push(format!("{} of {} packages ({}%) would be nominated, above the {}% ceiling. Archiving that share of the garden in one action is a decision for a human, not the output of a script.", candidates.len(),roster.len(),rounded_percent(candidates.len() as u128, roster.len() as u128),rounded_percent(ceiling.num, ceiling.den)));
+        if ceiling.exceeded_by(candidates.len(), roster.len()) {
+            let actual_ratio =
+                BigRational::new(BigInt::from(candidates.len()), BigInt::from(roster.len()));
+            refusals.push(format!("{} of {} packages ({}%) would be nominated, above the {}% ceiling. Archiving that share of the garden in one action is a decision for a human, not the output of a script.", candidates.len(),roster.len(),rounded_percent(&actual_ratio),rounded_percent(&ceiling.ratio)));
         }
     }
     if request.parity_green == Some(false) {
