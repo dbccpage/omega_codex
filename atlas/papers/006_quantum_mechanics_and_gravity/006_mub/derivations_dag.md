@@ -1,6 +1,6 @@
 # Certify any positive global gap for any four bases in ℂ⁶
 
-The [global witness](#goal-global-gap) is the sole active target. [The indexed witness](#q6-witness) proves an explicit gap on imported symmetry and single-ray terms. The quantitative landing and direct polynomial routes remain open for an independent proof. [What remains](docs/what_remains.md) · [Dependency record](derivations_dag.json)
+The [global witness](#goal-global-gap) is the sole active target. [The indexed witness](#q6-witness) establishes an explicit gap on imported symmetry and single-ray terms. The quantitative landing and direct polynomial routes remain open for an independent proof. [What remains](docs/what_remains.md) · [Dependency record](derivations_dag.json)
 
 Rebuild this edition with `python3 -B atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/render_derivations_dag.py`. Add `--check` to compare it to the JSON and check the linked source declarations.
 
@@ -12,7 +12,7 @@ A quantitative witness for any four orthonormal bases in complex dimension six
 
 **Holds On (Terms)** Certify one explicit rational δ > 0, uniform over every ordered quadruple of complex 6 × 6 unitary basis matrices. · For each input return $r<s$ and original column indices $i,j$ with $\bigl|\,|\langle b_{r,i},b_{s,j}\rangle|^2-1/6\,\bigr|>\delta$.
 
-**Dependencies** Any one complete route. [Q6-WITNESS](#q6-witness), [ROUTE-QUANTITATIVE-LANDING](#route-quantitative-landing), [ROUTE-POLYNOMIAL-GAP](#route-polynomial-gap)
+**Dependencies** Any one complete route. [Q6-WITNESS](#q6-witness), [GOAL-GLOBAL-GAP-LOCAL](#goal-global-gap-local)
 
 Q6-WITNESS supplies δ = 10^(-6379·9^156) and an original-index selector on the published exact-triple symmetry and single-ray terms.
 
@@ -34,6 +34,8 @@ Quantitative landing among the six transitions
 
 **Holds On (Terms)** Under the closed hypothesis that every discrepancy is at most a chosen δ, certify that one of the six pairs enters a region with an exclusion valid at that tolerance. · Apply each ambient transformation to all four bases and track the two remaining bases’ approximate completion conditions and original indices.
 
+**Dependencies** All listed terms. [QLAND-DELTABAND-COVERS](#qland-deltaband-covers), [QLAND-APPROX-LANDING](#qland-approx-landing)
+
 The transition identities hold for arbitrary unitaries. The existing exact-quartet lemma assumes landing, and an exact-completion exclusion supplies no tolerance for near-unbiased inputs by itself.
 
 Bound the landing error and local exclusion margins over every region reached at the same rational δ. Use the reflected tile as a local test of ray coverage and index recovery.
@@ -51,6 +53,8 @@ Direct polynomial infeasibility for a rational gap
 **Status** `OPEN`.
 
 **Holds On (Terms)** Fix $U_0=I$ by a common unitary. Parameterize the three remaining unitary matrices by real and imaginary parts and impose $U_k^*U_k=I$. · For all six pairs and all 36 entries per pair, impose $1/6-\delta\le |(U_r^*U_s)_{ij}|^2\le 1/6+\delta$.
+
+**Dependencies** Any one complete route. [POLY-POSITIVSTELLENSATZ-HIGHER](#poly-positivstellensatz-higher), [POLY-EXACT-CAD-OR-BB](#poly-exact-cad-or-bb)
 
 A certified feasible tuple refutes the tested margin. Smaller rational candidates remain open.
 
@@ -106,6 +110,8 @@ A rotated orthonormal triple refutes the proposed uniform 1/40 collision floor
 
 **Paper claims** `MUB-04`.
 
+**Dependencies** All listed terms. [DAG-02](#dag-02)
+
 The exact maximum internal discrepancy is 14/591. One unit state gives m(T) ≤ C_T(v) = 37454688212/220178010375, below 409/2400 by 2154060461/7045696332000. For a real rotation pair (c,s) ≠ (0,0), the maximum internal discrepancy is |cs|/[3(c²+s²)], attained at column zero of H.
 
 This refutes every uniform floor L > 409/2400 on that class. The state itself has discrepancy 31/1230 at column 1 of R. Excluding an entire orthonormal fourth basis at 1/40 remains open.
@@ -127,6 +133,8 @@ Sharp discrepancy for four direct qubit–qutrit product bases
 **Holds On (Terms)** Minimize the largest absolute discrepancy from 1/6 across all 216 cross-basis probabilities. · Each of the four bases is a Cartesian product of a qubit basis and a qutrit basis in the same factorization of ℂ⁶.
 
 **Paper claims** `MUB-30`.
+
+**Dependencies** All listed terms. [DAG-01](#dag-01)
 
 The Bloch Gram bound forces a squared product overlap of at least 2/9. Tetrahedral qubit axes paired with four mutually unbiased qutrit bases give exactly 108 probabilities of 1/9 and 108 of 2/9 in the integer Rust replay. The restricted minimum is 1/18.
 
@@ -218,6 +226,8 @@ Imported OpenAI Lean upper bound N(6) <= 5 and core-only finite bridges
 
 **Paper claims** `MUB-11`, `MUB-12`, `MUB-19`, `MUB-20`, `MUB-21`, `MUB-22`, `MUB-23`, `MUB-24`.
 
+**Dependencies** All listed terms. [DAG-01](#dag-01)
+
 The imported Lean bound is five. The binary64 bound of three in Entry 266 is a separate computer-assisted result. The local finite bridges keep that upper-bound proposition as an explicit term.
 
 The imported Mathlib theorems give the bound five. `family_size_le_five`, `N6_le_five`. [OaiMub_Results_Bounds.lean](../../../../fm/lean/Math/MUB/OaiMub_Results_Bounds.lean)
@@ -276,7 +286,7 @@ Replay all 2,775 CWT seed records, including 402 subdivision trees, and all 383,
 
 **Paper claims** `MUB-03`.
 
-**Dependencies** All listed terms. [NEXT-CT-1](#next-ct-1)
+**Dependencies** All listed terms. [NEXT-CT-1](#next-ct-1), [DAG-08](#dag-08)
 
 ## NEXT-CT-3
 
@@ -314,7 +324,7 @@ Optional backup route: replay Jaswal 8,630 seed cover certificates and order-3 c
 
 **Paper claims** `MUB-03`.
 
-**Dependencies** All listed terms. [J-01](#j-01)
+**Dependencies** All listed terms. [J-01](#j-01), [J-CLOCK-ANALYTIC](#j-clock-analytic), [DAG-06](#dag-06)
 
 ## W-01
 
@@ -428,7 +438,7 @@ An end-to-end exhaustive nonextension or direct quartet-exclusion route with loc
 
 **Paper claims** `MUB-03`.
 
-**Dependencies** Any one complete route. [GOAL-CT-CHAIN](#goal-ct-chain), [GOAL-J-CHAIN](#goal-j-chain), [GOAL-LOCAL-FOURIER](#goal-local-fourier), [GOAL-GLOBAL-GAP](#goal-global-gap)
+**Dependencies** Any one complete route. [GOAL-GLOBAL-GAP-LOCAL](#goal-global-gap-local), [GOAL-LOCAL-FOURIER](#goal-local-fourier), [GOAL-CT-CHAIN](#goal-ct-chain), [GOAL-MMVW-CHAIN](#goal-mmvw-chain), [GOAL-OAI-DIRECT-CHAIN](#goal-oai-direct-chain), [GOAL-J-CHAIN](#goal-j-chain)
 
 ## GOAL-N6-EQ-3
 
@@ -497,6 +507,8 @@ Dimension-ten wall search and exact involution, with separate product, Weyl and 
 **Holds On (Terms)** Numerical Newton residual and PSLQ searches on rounded targets, without a certified relation exclusion · 72000 Clifford elements scanned at alignment tolerance 1e-9 · Exact Lean involution and fixed-locus identities for the specified operator
 
 **Paper claims** `MUB-08`, `MUB-13`, `MUB-14`, `MUB-15`.
+
+**Dependencies** All listed terms. [DAG-03](#dag-03)
 
 Exact statements concern the specified operator. The separate numerical ray search establishes the reported tolerance match. `uMat_antiunitary_involution`, `d10_real_fixed_locus_dimension_summary`. [DimensionTenStabilizer.lean](../../../../fm/lean/Math/MUB/DimensionTenStabilizer.lean)
 
@@ -596,6 +608,8 @@ Two products are necessary and sufficient on both refined graphs with free share
 
 **Paper claims** `MUB-28`.
 
+**Dependencies** All listed terms. [RAY-TILES](#ray-tiles)
+
 The Rust replay finds zero retained edges across each displayed product on both refined masks. The raw older masks retain 4 and 12, and 19 and 10 respectively. The one-bit selector routes every candidate pair.
 
 This optimization uses the refined graphs. Geometric separation on the tiles is independent of graph minimality.
@@ -614,7 +628,7 @@ Exclude a quartet by locally supplied Fourier landing and the indexed witness
 
 **Paper claims** `MUB-03`, `MUB-29`.
 
-**Dependencies** All listed terms. [NEXT-RAY-COVER](#next-ray-cover), [FOURIER-TRANSPORT](#fourier-transport), [FOURIER-INDEX-GAP](#fourier-index-gap)
+**Dependencies** All listed terms. [NEXT-RAY-COVER](#next-ray-cover), [FOURIER-TRANSPORT](#fourier-transport), [FOURIER-INDEX-GAP](#fourier-index-gap), [NEXT-W-1](#next-w-1)
 
 For this Fourier route, instantiate NEXT-RAY-COVER with the certified Fourier region. A landing proof that also uses supplementary regions must supply their quartet exclusions.
 
@@ -628,7 +642,7 @@ Combine covered chart reconstruction with exclusion on every chart used by the C
 
 **Holds On (Terms)** Checked cover union and compatible representation; entire analytic and finite exclusion chain supplied under the same chart terms
 
-**Dependencies** All listed terms. [NEXT-CT-3](#next-ct-3)
+**Dependencies** All listed terms. [NEXT-CT-3](#next-ct-3), [FOURIER-TRANSPORT](#fourier-transport), [FOURIER-INDEX-GAP](#fourier-index-gap), [DAG-03](#dag-03), [DAG-04](#dag-04)
 
 Record a pointwise map from the complete cover to checked nonextension certificates, including the Fourier shell. Neither a cover alone nor a seed count closes this route.
 
@@ -640,7 +654,7 @@ Combine a complete Jaswal classification reduction with exclusion on every survi
 
 **Holds On (Terms)** Full reconstruction terms for the upstream reduction and verified nonextension of all surviving classes
 
-**Dependencies** All listed terms. [J-01](#j-01), [OPT-J-1](#opt-j-1)
+**Dependencies** All listed terms. [J-01](#j-01), [J-CLOCK-ANALYTIC](#j-clock-analytic), [OPT-J-1](#opt-j-1), [FOURIER-TRANSPORT](#fourier-transport), [FOURIER-INDEX-GAP](#fourier-index-gap)
 
 Prove exhaustiveness and verify the nonextension map. List partition checks and a seed replay alone do not close this route.
 
@@ -784,11 +798,13 @@ Seek a math-only proof of the order-three symmetry for every exact MUB triple
 
 **Holds On (Terms)** Common order-three unitary of eigenvalue multiplicities 2,2,2, fixes one basis raywise and cycles each other basis in two cycles of length three. · This would replace the imported coverage step. The Fourier bridge and Sun Theorem 8.2 then give positivity without a classification into strata. · Current certified ray regions are local and do not imply this symmetry.
 
+**Dependencies** Any one complete route. [Q6-BSM6-LEMMA](#q6-bsm6-lemma), [NEXT-CT-3](#next-ct-3), [MMVW-CONJ2-LOCAL](#mmvw-conj2-local), [OPT-J-1](#opt-j-1)
+
 The proposed C2 row-quotient dichotomy fails even for the dephased order-six Fourier matrix (rows 0 and 3 give three copies each of +1 and -1). Additionally, pure C0/C1 projection-composition and quadratic/cubic matrix identities on X = 6vv^* - I_6 admit exact countermodels via orthogonal 5D subspaces D_0,D_1,D_2 in (6P - I_6)^perp, and full MASA + Bargmann 3-cycle data reduce faithfully to torus feasibility |z| = |A^* z| = |B^* z| = 1.
 
 Lean types the open order-three clock symmetry obligation and shows on declared Terms that it yields q6ResidualPoly > 0 under Sun Theorem 8.2 (stays OPEN). `HasOrderThreeClockSymmetry`, `OrderThreeTripleSymmetry`, `residualF_pos_of_order_three_symmetry`. [QuantGapTriples.lean](../../../../fm/lean/Math/MUB/QuantGapTriples.lean)
 
-Lean proves C0 orthogonality of traceless diagonal subspaces, row-norm 5 for any unbiased quadratic solution, and the exact cubic gap 120 - sum lambda_i^3 = sum (5 - lambda_i)(lambda_i + 1)^2 >= 0; abstract D_0,D_1,D_2 in X^perp countermodels block projection-only closure, leaving torus feasibility (|z|=|A^* z|=|B^* z|=1) open without classification. `IsUnbiasedQuadMatrix`, `mub_diag_orthogonality`, `diag_sq_eq_five_of_quad_matrix`, `cubic_trace_gap_identity`. [OneRayQuadBridge.lean](../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean)
+Lean establishes C0 orthogonality of traceless diagonal subspaces, row-norm 5 for any unbiased quadratic solution, and the exact cubic gap 120 - sum lambda_i^3 = sum (5 - lambda_i)(lambda_i + 1)^2 >= 0; abstract D_0,D_1,D_2 in X^perp countermodels block projection-only closure, leaving torus feasibility (|z|=|A^* z|=|B^* z|=1) open without classification. `IsUnbiasedQuadMatrix`, `mub_diag_orthogonality`, `diag_sq_eq_five_of_quad_matrix`, `cubic_trace_gap_identity`. [OneRayQuadBridge.lean](../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean)
 
 **Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md) · [QuantGapTriples.lean](../../../../fm/lean/Math/MUB/QuantGapTriples.lean) · [mub_gap_identities.rs](code/src/mub_gap_identities.rs) · [slice_C_stall.md](quantitative-gap/slice_C_stall.md) · [one_ray_quad_report.md](quantitative-gap/one_ray_quad_report.md) · [OneRayQuadBridge.lean](../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean) · [fugu_q6_symmetry_2026_12_09.md](docs/fugu_q6_symmetry_2026_12_09.md)
 
@@ -820,9 +836,9 @@ Return a violating tuple in the original measurement ordering
 
 **Dependencies** All listed terms. [Q6-BOUND](#q6-bound)
 
-Given a retained deviation above twice q6Eta, sound enclosures of width at most q6Eta suffice for the finite selector to return a violating index. The global existence theorem takes both fields of ExactTripleClockTerms and uses positivity to construct the height witness. `selectWitnessIndex`, `selectWitnessIndex_some`, `selectWitnessIndex_sound`, `Q6WitnessTerms`, `q6_global_gap_witness`, `q6_global_gap_witness_of_clock`. [QuantGapWitness.lean](../../../../fm/lean/Math/MUB/QuantGapWitness.lean)
+Given a retained deviation above twice q6Eta, sound enclosures of width at most q6Eta/2 suffice for the finite selector to return a violating index. Shared heightTerms helpers feed both ExactTripleClockTerms (via q6_global_gap_witness_of_clock and Q6WitnessTerms via q6_global_gap_witness) and quadratic-matrix bridges without duplicating witness assembly. `selectWitnessIndex`, `selectWitnessIndex_some`, `selectWitnessIndex_sound`, `exists_gt_two_eta_of_heightTerms`, `q6_global_gap_witness_of_heightTerms`, `Q6WitnessTerms`, `q6_global_gap_witness`, `q6_global_gap_witness_of_clock`. [QuantGapWitness.lean](../../../../fm/lean/Math/MUB/QuantGapWitness.lean)
 
-Lean proves the exact equivalence between IsUnbiasedQuadMatrix ![1,A,B] X and a common unbiased unit vector, and composes ¬∃X IsUnbiasedQuadMatrix directly through QuantGapHeightProof to GlobalGapWitness q6Eta independently of ExactTripleClockTerms. `IsUnbiasedQuadMatrix`, `isUnbiasedQuadMatrix_iff_common_ray`, `q6ResidualPoly_pos_of_no_quad_matrix`, `q6_global_gap_witness_of_no_quad_matrix`. [OneRayQuadBridge.lean](../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean)
+Lean establishes the exact equivalence between IsUnbiasedQuadMatrix ![1,A,B] X and a common unbiased unit vector, and composes ¬∃X IsUnbiasedQuadMatrix directly through QuantGapHeightProof and finite selectWitnessIndex to GlobalGapWitness q6Eta without an ExactTripleClockTerms hypothesis. `IsUnbiasedQuadMatrix`, `isUnbiasedQuadMatrix_iff_common_ray`, `q6ResidualPoly_pos_of_no_quad_matrix`, `exists_gt_two_eta_of_no_quad_matrix`, `q6_global_gap_witness_of_no_quad_matrix`, `q6_select_witness_of_no_quad_matrix`. [OneRayQuadBridge.lean](../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean)
 
 **Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md) · [QuantGapWitness.lean](../../../../fm/lean/Math/MUB/QuantGapWitness.lean) · [QuantGapHeightProof.lean](../../../../fm/lean/Math/MUB/QuantGapHeightProof.lean) · [one_ray_quad_report.md](quantitative-gap/one_ray_quad_report.md) · [OneRayQuadBridge.lean](../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean)
 
@@ -834,7 +850,9 @@ Trailing-year literature on MUB(6) and the closely related mathematics, 2025-12-
 
 **Holds On (Terms)** Search window 2025-12-08 through 2026-12-08, wider than the October–December 2026 radar. · Each kept hit is a legally copyable file under docs or a citation with a stated no-copy reason. · A published claim that N(6)=3, including OpenAI and Jaswal, stays a citation on this node.
 
-RECORDED citation inventory. GOAL-N6-EQ-3 stays TARGET. Q6-SYMMETRY stays OPEN. Q6-TRIPLES and FOURIER-TRIPLE-CLASS stay IMPORTED. GOAL-GLOBAL-GAP, Q6-BOUND, and Q6-WITNESS stay PROVED_WITH_IMPORTED_RESULTS.
+**Dependencies** All listed terms. [REFAC-03](#refac-03)
+
+RECORDED citation inventory. GOAL-N6-EQ-3 stays TARGET. GOAL-GLOBAL-GAP-LOCAL and Q6-SYMMETRY stay OPEN. Q6-TRIPLES and FOURIER-TRIPLE-CLASS stay IMPORTED. GOAL-GLOBAL-GAP, Q6-BOUND, and Q6-WITNESS stay PROVED_WITH_IMPORTED_RESULTS.
 
 **Evidence** [literature_year_2025-12-08_to_2026-12-08.md](docs/literature_year_2025-12-08_to_2026-12-08.md) · [External receipt 1](https://arxiv.org/abs/2611.06917) · [External receipt 2](https://arxiv.org/abs/2608.18053) · [External receipt 3](https://arxiv.org/abs/2611.19809) · [External receipt 4](https://arxiv.org/abs/2611.21188) · [External receipt 5](https://arxiv.org/abs/2610.12180) · [External receipt 6](https://arxiv.org/abs/2609.40311) · [External receipt 7](https://arxiv.org/abs/2610.33207) · [External receipt 8](https://arxiv.org/abs/2607.10615) · [External receipt 9](https://arxiv.org/abs/2606.13903) · [External receipt 10](https://arxiv.org/abs/2604.02234) · [External receipt 11](https://arxiv.org/abs/2607.11800) · [External receipt 12](https://arxiv.org/abs/2610.17170) · [External receipt 13](https://doi.org/10.83295/dgrj-mhcp) · [External receipt 14](https://doi.org/10.5281/zenodo.23991330) · [External receipt 15](https://doi.org/10.5281/zenodo.23991124) · [External receipt 16](https://doi.org/10.5281/zenodo.23051061) · [External receipt 17](https://doi.org/10.5281/zenodo.23255857) · [External receipt 18](https://doi.org/10.5281/zenodo.23255816) · [External receipt 19](https://doi.org/10.1007/s10801-026-01506-x) · [External receipt 20](https://doi.org/10.5281/zenodo.23111923) · [External receipt 21](https://doi.org/10.5281/zenodo.20670933) · [External receipt 22](https://doi.org/10.2478/qic-2026-0010) · [External receipt 23](https://doi.org/10.83295/ud98-8xkf) · [External receipt 24](https://doi.org/10.5281/zenodo.24296806) · [External receipt 25](https://doi.org/10.5281/zenodo.24803794) · [External receipt 26](https://doi.org/10.2478/qic-2026-0001) · [External receipt 27](https://doi.org/10.22331/q-2026-04-01-2051) · [External receipt 28](https://doi.org/10.5281/zenodo.24659615) · [External receipt 29](https://doi.org/10.5281/zenodo.24771471) · [External receipt 30](https://doi.org/10.54097/q1zz1g24)
 
@@ -846,9 +864,337 @@ Local omega_library pgvector search for the dimension-six quartet question
 
 **Holds On (Terms)** Fused lexical and semantic search on omega_codex.omega_library.embedding_hnsw returned twelve spans. · The nearest neighbors are OpenAI maximum-number cards and Jaswal triplet cards. Both state a maximum of three. · Those cards are citations. The search result is nonempty.
 
+**Dependencies** All listed terms. [REFAC-03](#refac-03)
+
 RECORDED library citation. The OpenAI bound stays imported on the existing graph. The Jaswal route stays deferred. The quant-ph/0406175 span and the SIC/MUB dimension-six span are adjacent constructions.
 
 **Evidence** [omega_library_mub6_2026_12_08.md](docs/omega_library_mub6_2026_12_08.md)
+
+## GOAL-GLOBAL-GAP-LOCAL
+
+Unconditional (zero-import) quantitative discrepancy witness for any four bases in C^6
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** Certify an explicit rational δ > 0 uniform over all ordered quadruples in U(6)^4 without imported triple classification or symmetry coverage. · Return original indices r < s and i, j with | |<b_{r,i}, b_{s,j}>|^2 - 1/6 | > δ.
+
+**Paper claims** `MUB-03`, `MUB-04`, `MUB-29`.
+
+**Dependencies** Any one complete route. [Q6-WITNESS-LOCAL](#q6-witness-local), [ROUTE-QUANTITATIVE-LANDING](#route-quantitative-landing), [ROUTE-POLYNOMIAL-GAP](#route-polynomial-gap)
+
+Separates the zero-import quantitative routes from Q6-WITNESS (which consumes imported ExactTripleClockTerms).
+
+Lean defines GlobalGapWitness, derives ¬ Attainable 4, and reduces both open independent quantitative routes. `GlobalGapWitness`, `no_four_mub_of_globalGapWitness`, `globalGapWitness_of_quantitativeLanding`, `globalGapWitness_of_polynomialGap`. [GlobalGapWitness.lean](../../../../fm/lean/Math/MUB/GlobalGapWitness.lean)
+
+**Evidence** [what_remains.md](docs/what_remains.md) · [GlobalGapWitness.lean](../../../../fm/lean/Math/MUB/GlobalGapWitness.lean) · [QuantGapWitness.lean](../../../../fm/lean/Math/MUB/QuantGapWitness.lean) · [OneRayQuadBridge.lean](../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean)
+
+## Q6-WITNESS-LOCAL
+
+Zero-import assembly from exact q6ResidualPoly positivity to GlobalGapWitness q6Eta
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** Strict positivity of q6ResidualPoly everywhere on Cube156 derived without imported literature results. · Certified input interval enclosures of width at most q6Eta/2 for finite original-order selection.
+
+**Paper claims** `MUB-03`, `MUB-04`.
+
+**Dependencies** All listed terms. [Q6-REDUCE](#q6-reduce), [Q6-HEIGHT](#q6-height), [Q6-EXACT-POSITIVITY](#q6-exact-positivity)
+
+Lean derives GlobalGapWitness q6Eta and original-order index selection from any zero-import positivity proof on Cube156. `exists_gt_two_eta_of_heightTerms`, `q6_global_gap_witness_of_heightTerms`, `selectWitnessIndex_some`, `selectWitnessIndex_sound`. [QuantGapWitness.lean](../../../../fm/lean/Math/MUB/QuantGapWitness.lean)
+
+**Evidence** [proof.md](quantitative-gap/proof.md) · [QuantGapWitness.lean](../../../../fm/lean/Math/MUB/QuantGapWitness.lean) · [QuantGapHeightProof.lean](../../../../fm/lean/Math/MUB/QuantGapHeightProof.lean) · [OneRayQuadBridge.lean](../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean)
+
+## Q6-EXACT-POSITIVITY
+
+Zero-import strict positivity of q6ResidualPoly on Cube156 (no common unbiased ray)
+
+**Status** `OPEN_GATE`.
+
+**Holds On (Terms)** Every exact complex MUB(6) triple (I_6, A, B) admits no unit vector unbiased to all three bases.
+
+**Paper claims** `MUB-03`, `MUB-04`.
+
+**Dependencies** Any one complete route. [Q6-CLOCK-POSITIVITY](#q6-clock-positivity), [Q6-ONE-RAY-TORUS](#q6-one-ray-torus), [Q6-STRATA-ONE-RAY](#q6-strata-one-ray)
+
+**Evidence** [proof.md](quantitative-gap/proof.md) · [QuantGapTriples.lean](../../../../fm/lean/Math/MUB/QuantGapTriples.lean) · [OneRayQuadBridge.lean](../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean)
+
+## Q6-CLOCK-POSITIVITY
+
+Positivity via zero-import clock symmetry and mechanized Sun Theorem 8.2
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** OrderThreeTripleSymmetry combined with mechanized SunTheorem82Terms via fourier_three_point_inversion.
+
+**Paper claims** `MUB-03`.
+
+**Dependencies** All listed terms. [Q6-SYMMETRY](#q6-symmetry), [Q6-SUN-THEOREM-8-2](#q6-sun-theorem-8-2)
+
+Lean connects OrderThreeTripleSymmetry and SunTheorem82Terms to strict positivity of q6ResidualPoly on Cube156. `residualF_pos_of_order_three_symmetry`, `clock_bridge_no_unbiased_vector`. [QuantGapTriples.lean](../../../../fm/lean/Math/MUB/QuantGapTriples.lean)
+
+**Evidence** [proof.md](quantitative-gap/proof.md) · [QuantGapTriples.lean](../../../../fm/lean/Math/MUB/QuantGapTriples.lean)
+
+## Q6-BSM6-LEMMA
+
+Balanced simultaneous monomialization (BSM_6) for exact MUB(6) triples
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** Any exact complex MUB(6) triple without assuming computer classification, Sun Theorem 8.2, or N(6) <= 5. · Existence of an anchor basis and balanced cube-root coloring diag(1,1,w,w,w^2,w^2) making both relative transitions monomial.
+
+**Paper claims** `MUB-03`.
+
+**Dependencies** All listed terms. [BARRIER-C0-C1-PROJECTION](#barrier-c0-c1-projection)
+
+Recorded in fugu_q6_symmetry_2026_12_09.md as the exact unresolved lemma cited for Q6-SYMMETRY.
+
+**Evidence** [fugu_q6_symmetry_2026_12_09.md](docs/fugu_q6_symmetry_2026_12_09.md) · [gate1b_char0_replay.py](quantitative-gap/gate1b_char0_replay.py) · [QuantGapTriples.lean](../../../../fm/lean/Math/MUB/QuantGapTriples.lean)
+
+## Q6-SUN-THEOREM-8-2
+
+Mechanize Sun Theorem 8.2 single-ray obstruction on clock-invariant MUB(6) triples
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** Standard 6D complex Hilbert space; pair (I_6, K_xi) and clockDiagT-invariant third basis V. · No reliance on external arXiv citations: formalize Theorem 6.1 completion E_eta(g), Lemma 8.1 qutrit marginal reduction, and Corollary 7.4 obstruction.
+
+**Paper claims** `MUB-03`.
+
+**Dependencies** All listed terms. [Q6-REDUCE](#q6-reduce)
+
+Lean defines sunK and types SunTheorem82Terms as an explicit open theorem target. `sunK`, `SunTheorem82Terms`. [QuantGapTriples.lean](../../../../fm/lean/Math/MUB/QuantGapTriples.lean)
+
+**Evidence** [sun_2610.12180v1.pdf](docs/sun_2610.12180v1.pdf) · [QuantGapTriples.lean](../../../../fm/lean/Math/MUB/QuantGapTriples.lean)
+
+## Q6-ONE-RAY-TORUS
+
+Direct coupled-torus obstruction excluding IsUnbiasedQuadMatrix ![1, A, B] X
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** Full MASA projector algebra plus Bargmann 3-cycle data over arbitrary exact complex Hadamard triples (I_6, A, B). · Certify coupled torus infeasibility (z in T^6 with |A^* z| = |B^* z| = 1) directly, bypassing Q6-SYMMETRY and Sun Theorem 8.2.
+
+**Paper claims** `MUB-03`.
+
+**Dependencies** All listed terms. [Q6-REDUCE](#q6-reduce), [BARRIER-C0-C1-PROJECTION](#barrier-c0-c1-projection)
+
+Lean connects ¬∃X IsUnbiasedQuadMatrix directly through QuantGapHeightProof and selectWitnessIndex to GlobalGapWitness q6Eta. `isUnbiasedQuadMatrix_iff_common_ray`, `q6ResidualPoly_pos_of_no_quad_matrix`, `exists_gt_two_eta_of_no_quad_matrix`, `q6_global_gap_witness_of_no_quad_matrix`, `q6_select_witness_of_no_quad_matrix`. [OneRayQuadBridge.lean](../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean)
+
+**Evidence** [one_ray_quad_report.md](quantitative-gap/one_ray_quad_report.md) · [gate1b_char0_replay.py](quantitative-gap/gate1b_char0_replay.py) · [OneRayQuadBridge.lean](../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean)
+
+## BARRIER-C0-C1-PROJECTION
+
+Refuted shortcuts: C^0/C^1 subspace projections, C2 row quotients on F_6, k=1/k=2 Welch confusion, and d=4,5 positive controls
+
+**Status** `VERIFIED`.
+
+**Holds On (Terms)** Orthogonal 5D subspaces D_0, D_1, D_2 in (6vv^* - I_6)^perp satisfy all C^0/C^1 projection and cubic trace identities identically. · Char-0 symbolic d=4,5 MUB triples satisfy identical local and dimension-blind moment constraints.
+
+**Paper claims** `MUB-06`, `MUB-08`.
+
+**Dependencies** All listed terms. [Q6-REDUCE](#q6-reduce)
+
+Blocks repeating C^0/C^1 projection-only arguments, C2 row-quotient dichotomies, or naive frame-potential arguments on C^6.
+
+**Evidence** [one_ray_quad_report.md](quantitative-gap/one_ray_quad_report.md) · [slice_C_stall.md](quantitative-gap/slice_C_stall.md) · [gate1b_char0_replay.py](quantitative-gap/gate1b_char0_replay.py) · [OneRayQuadBridge.lean](../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean)
+
+## Q6-STRATA-ONE-RAY
+
+Strata-wise single-ray positivity via local triple classification, isolated T_0 wall, and Szollosi T_1 floor
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** Combine local CWT chart reconstruction (NEXT-CT-3) with Lean-verified m(T) > 1/6 floors on the isolated triple and Szollosi family.
+
+**Paper claims** `MUB-01`, `MUB-02`, `MUB-03`, `MUB-04`, `MUB-16`.
+
+**Dependencies** All listed terms. [NEXT-CT-3](#next-ct-3), [DAG-02](#dag-02), [DAG-03](#dag-03), [DAG-04](#dag-04)
+
+**Evidence** [proof.md](quantitative-gap/proof.md) · [what_remains.md](docs/what_remains.md)
+
+## BARRIER-SOS-DEGREE-4
+
+Degree-4 vector-coordinate SoS cannot detect any MUB upper bound (Sarkar arXiv:2606.13903)
+
+**Status** `RECORDED`.
+
+**Holds On (Terms)** Independent Haar-random orthonormal bases supply a valid degree-4 vector-coordinate pseudoexpectation for every dimension d and count m.
+
+**Dependencies** All listed terms. [LIT-YEAR-2025-12-08](#lit-year-2025-12-08)
+
+Forces ROUTE-POLYNOMIAL-GAP SoS/Positivstellensatz formulations to use degree >= 6, projector-space coordinates, or exact symmetry reductions.
+
+**Evidence** [arxiv-2606.13903.pdf](docs/literature/2025-12-08_to_2026-12-08/arxiv-2606.13903.pdf) · [literature_year_2025-12-08_to_2026-12-08.md](docs/literature_year_2025-12-08_to_2026-12-08.md)
+
+## POLY-POSITIVSTELLENSATZ-HIGHER
+
+Degree >= 6 or projector-space exact rational Positivstellensatz refutation for δ in (0, 1/18)
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** Gauge U_0 = I, closed unitary equations U_k^* U_k = I (k=1..3), and closed δ-band inequalities below 1/18. · Zero-float exact rational Schmüdgen/Putinar identity replayed and checked in Rust/Lean.
+
+**Paper claims** `MUB-04`, `MUB-30`.
+
+**Dependencies** All listed terms. [BARRIER-SOS-DEGREE-4](#barrier-sos-degree-4), [BENCH-DIRECT-PRODUCT](#bench-direct-product), [COUNTER-APPROX-TRIPLE-FLOOR](#counter-approx-triple-floor)
+
+**Evidence** [what_remains.md](docs/what_remains.md) · [GlobalGapWitness.lean](../../../../fm/lean/Math/MUB/GlobalGapWitness.lean)
+
+## POLY-EXACT-CAD-OR-BB
+
+Exact rational branch-and-bound, interval Newton, or CAD infeasibility over U(6)^3 at rational δ < 1/18
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** Exact rational enclosure arithmetic across every cell covering U(6)^3 with mandatory mutated-leaf negative controls.
+
+**Paper claims** `MUB-04`, `MUB-30`.
+
+**Dependencies** All listed terms. [BENCH-DIRECT-PRODUCT](#bench-direct-product), [COUNTER-APPROX-TRIPLE-FLOOR](#counter-approx-triple-floor), [DAG-08](#dag-08)
+
+**Evidence** [what_remains.md](docs/what_remains.md) · [GlobalGapWitness.lean](../../../../fm/lean/Math/MUB/GlobalGapWitness.lean)
+
+## QLAND-DELTABAND-COVERS
+
+Lean-reflected DeltaBandCoverCert local exclusions across all 725 Fourier-Dita tiles and supplementary charts
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** Uniform tolerance 0 < δ < 1/6 with certified margins γH >= 13δ, γOrth >= 6δ, and γCross >= 13δ (or sharpened δ <= 1/8 bounds).
+
+**Paper claims** `MUB-28`, `MUB-29`.
+
+**Dependencies** All listed terms. [W-01](#w-01), [FOURIER-RAY-COVER](#fourier-ray-cover), [FOURIER-INDEX-GAP](#fourier-index-gap), [NEXT-W-1](#next-w-1)
+
+Lean certifies corner-box δ-band exclusion and lifts general DeltaBandCoverCert covers into original-index witnesses. `DeltaBandCoverCert`, `local_exclusion_of_deltaBandCoverCert`, `indexed_witness_of_deltaBandCoverCert`, `slice_collar_excludes_corner_box_delta`. [DeltaBandTransfer.lean](../../../../fm/lean/Math/MUB/DeltaBandTransfer.lean)
+
+**Evidence** [DeltaBandTransfer.lean](../../../../fm/lean/Math/MUB/DeltaBandTransfer.lean) · [ReflectedSlices.lean](../../../../fm/lean/Math/MUB/ReflectedSlices.lean) · [what_remains.md](docs/what_remains.md)
+
+## QLAND-APPROX-LANDING
+
+Ambient quantitative landing of any δ-approximate quadruple into DeltaBandCoverCert regions
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** For any ordered quadruple in U(6)^4 with all 216 discrepancies <= δ, exhibit an ambient unitary U and pair r < s entering a covered region.
+
+**Paper claims** `MUB-03`, `MUB-29`.
+
+**Dependencies** All listed terms. [COUNTER-APPROX-TRIPLE-FLOOR](#counter-approx-triple-floor), [NEXT-RAY-COVER](#next-ray-cover)
+
+Lean converts a certified quantitative landing map plus DeltaBandCoverCert exclusion into GlobalGapWitness δ. `globalGapWitness_of_deltaBandLanding`. [DeltaBandTransfer.lean](../../../../fm/lean/Math/MUB/DeltaBandTransfer.lean)
+
+**Evidence** [GlobalGapWitness.lean](../../../../fm/lean/Math/MUB/GlobalGapWitness.lean) · [DeltaBandTransfer.lean](../../../../fm/lean/Math/MUB/DeltaBandTransfer.lean) · [what_remains.md](docs/what_remains.md)
+
+## MMVW-CONJ2-LOCAL
+
+Mechanize Matolcsi-Matszangosz-Varga-Weiner Conjecture 2 and Proposition 4.2 moduli reduction
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** Zero-import derivation that all transition matrices in any exact MUB(6) triple obey the balanced degree-1/degree-3 vanishing identity. · Eliminates Tao S_6 via tao_normSq_eq_nine and restricts triples to Fourier, Szollosi, or isolated strata.
+
+**Paper claims** `MUB-05`, `MUB-06`, `MUB-22`.
+
+**Dependencies** All listed terms. [DAG-05](#dag-05), [DAG-06](#dag-06)
+
+Lean verifies Tao S_6 obstruction (taoNormSq = 9 != 0) and odd cubic exponent parity on recorded tables. `gamma1`, `taoNormSq`, `tao_normSq_eq_nine`, `tao_normSq_nonzero`. [Conjecture2GeneralMechanization.lean](../../../../fm/lean/Math/MUB/Conjecture2GeneralMechanization.lean)
+
+Lean defines the 50-variable Hadamard variety and conditional Conjecture 2 moduli bridge. `Coordinate50`, `HadamardVariety50`, `target_g1_orbit_exhaustiveness_theorem`. [TargetG1OrbitExhaustiveness.lean](../../../../fm/lean/Math/MUB/TargetG1OrbitExhaustiveness.lean)
+
+Exact cyclotomic Rust checker evaluates Conjecture 2 monomial sums over Q(zeta_24). `evaluate_g_h`, `verify_mub_triple_conjecture2`. [mub6_matolcsi_weiner_conj2.rs](../../../../code/rust/math/mub/src/mub6_matolcsi_weiner_conj2.rs)
+
+**Evidence** [Conjecture2GeneralMechanization.lean](../../../../fm/lean/Math/MUB/Conjecture2GeneralMechanization.lean) · [TargetG1OrbitExhaustiveness.lean](../../../../fm/lean/Math/MUB/TargetG1OrbitExhaustiveness.lean) · [mub6_matolcsi_weiner_conj2.rs](../../../../code/rust/math/mub/src/mub6_matolcsi_weiner_conj2.rs)
+
+## MMVW-CONJ3-SZOLLOSI
+
+Zero-float exact-rational nonextension certificate across the closed Szollosi two-circulant family
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** Entire closed two-parameter Szollosi family including boundary and degenerate loci under exact rational interval enclosures.
+
+**Paper claims** `MUB-02`, `MUB-05`, `MUB-25`.
+
+**Dependencies** All listed terms. [DAG-04](#dag-04), [W-01](#w-01), [DAG-08](#dag-08)
+
+**Evidence** [no-szollosi-quadruplet-zenodo-23051062.pdf](docs/literature/2025-12-08_to_2026-12-08/no-szollosi-quadruplet-zenodo-23051062.pdf) · [n6_cover.rs](../../../../code/rust/math/mub/src/n6_cover.rs)
+
+## GOAL-MMVW-CHAIN
+
+Complete zero-import MMVW route excluding four MUBs in C^6
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** Zero-import Conjecture 2 classification combined with certified Fourier and Szollosi quartet nonextension.
+
+**Paper claims** `MUB-03`, `MUB-05`, `MUB-06`.
+
+**Dependencies** All listed terms. [MMVW-CONJ2-LOCAL](#mmvw-conj2-local), [MMVW-CONJ3-SZOLLOSI](#mmvw-conj3-szollosi), [FOURIER-TRANSPORT](#fourier-transport), [FOURIER-INDEX-GAP](#fourier-index-gap), [DAG-03](#dag-03)
+
+**Evidence** [Conjecture2GeneralMechanization.lean](../../../../fm/lean/Math/MUB/Conjecture2GeneralMechanization.lean) · [TargetG1OrbitExhaustiveness.lean](../../../../fm/lean/Math/MUB/TargetG1OrbitExhaustiveness.lean) · [no-szollosi-quadruplet-zenodo-23051062.pdf](docs/literature/2025-12-08_to_2026-12-08/no-szollosi-quadruplet-zenodo-23051062.pdf)
+
+## J-CLOCK-ANALYTIC
+
+Formalize Jaswal Theorem 1.3 analytic clock characterization of MUB(6) triplets
+
+**Status** `DEFERRED`.
+
+**Holds On (Terms)** Pure-math equivalence between Zauner-construction membership and existence of a ray-fixing order-three clock symmetry.
+
+**Paper claims** `MUB-03`.
+
+**Dependencies** All listed terms. [DAG-06](#dag-06)
+
+**Evidence** [jaswal-triplets-zenodo-23991331.pdf](docs/literature/2025-12-08_to_2026-12-08/jaswal-triplets-zenodo-23991331.pdf)
+
+## OAI-EXACT-SEED-COVER
+
+Zero-float exact-rational finite cover of the full order-six Hadamard quotient
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** Explicit rational phase-coordinate balls covering all complex Hadamard matrices of order 6 up to equivalence, replacing binary64/compiler assumptions.
+
+**Paper claims** `MUB-03`, `MUB-25`.
+
+**Dependencies** All listed terms. [W-01](#w-01), [DAG-08](#dag-08)
+
+**Evidence** [openai-maximum-number-mub-dimension-six.pdf](docs/literature/2025-12-08_to_2026-12-08/openai-maximum-number-mub-dimension-six.pdf) · [jaswal-excluding-four-zenodo-23533384.pdf](docs/literature/2025-12-08_to_2026-12-08/jaswal-excluding-four-zenodo-23533384.pdf)
+
+## OAI-EXACT-QUARTET-EXCLUSION
+
+Zero-float exact-rational quartet exclusion across every covered Hadamard ball
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** Every ball in OAI-EXACT-SEED-COVER certifies that common unbiased vectors contain no mutually unbiased completing pair, with mutated-leaf negative controls.
+
+**Paper claims** `MUB-03`, `MUB-26`, `MUB-27`, `MUB-28`.
+
+**Dependencies** All listed terms. [OAI-EXACT-SEED-COVER](#oai-exact-seed-cover), [RAY-SEED-GAP](#ray-seed-gap), [RAY-FOURIER](#ray-fourier), [RAY-TILES](#ray-tiles), [RAY-REFINED-MIN](#ray-refined-min)
+
+**Evidence** [openai-maximum-number-mub-dimension-six.pdf](docs/literature/2025-12-08_to_2026-12-08/openai-maximum-number-mub-dimension-six.pdf) · [jaswal-excluding-four-zenodo-23533384.pdf](docs/literature/2025-12-08_to_2026-12-08/jaswal-excluding-four-zenodo-23533384.pdf)
+
+## GOAL-OAI-DIRECT-CHAIN
+
+Complete zero-float, zero-import direct quartet exclusion over H_6
+
+**Status** `OPEN`.
+
+**Holds On (Terms)** Combines OAI-EXACT-SEED-COVER and OAI-EXACT-QUARTET-EXCLUSION without triple strata classification or binary64 hardware assumptions.
+
+**Paper claims** `MUB-03`, `MUB-25`.
+
+**Dependencies** All listed terms. [OAI-EXACT-SEED-COVER](#oai-exact-seed-cover), [OAI-EXACT-QUARTET-EXCLUSION](#oai-exact-quartet-exclusion)
+
+**Evidence** [openai-maximum-number-mub-dimension-six.pdf](docs/literature/2025-12-08_to_2026-12-08/openai-maximum-number-mub-dimension-six.pdf) · [jaswal-excluding-four-zenodo-23533384.pdf](docs/literature/2025-12-08_to_2026-12-08/jaswal-excluding-four-zenodo-23533384.pdf)
+
+## Six zero-import routes to N(6) = 3
+
+Target [GOAL-N6-EQ-3](#goal-n6-eq-3) via [GOAL-EXH](#goal-exh). Zero IMPORTED, IMPORTED_AND_LOCAL, PROVED_WITH_IMPORTED_RESULTS, or CONDITIONAL ancestors permitted inside GOAL-N6-EQ-3 or GOAL-GLOBAL-GAP-LOCAL cones.
+
+`quantitative_global_gap`: [GOAL-GLOBAL-GAP-LOCAL](#goal-global-gap-local) ([Q6-WITNESS-LOCAL](#q6-witness-local), [ROUTE-QUANTITATIVE-LANDING](#route-quantitative-landing), [ROUTE-POLYNOMIAL-GAP](#route-polynomial-gap)) · `local_fourier_landing`: [GOAL-LOCAL-FOURIER](#goal-local-fourier) · `cwt_topology_and_cover`: [GOAL-CT-CHAIN](#goal-ct-chain) · `mmvw_conjecture2_and_szollosi`: [GOAL-MMVW-CHAIN](#goal-mmvw-chain) · `direct_h6_zero_float_cover`: [GOAL-OAI-DIRECT-CHAIN](#goal-oai-direct-chain) · `jaswal_backup`: [GOAL-J-CHAIN](#goal-j-chain)
 
 ## Supporting Fourier results
 
