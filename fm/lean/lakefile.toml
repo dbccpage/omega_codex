@@ -678,7 +678,6 @@ roots = [
   "WdpReasoning.ExecutableReasoning",
   "WdpReasoning.ReasoningAxioms",
   "WdpReasoning.RefinementAxioms",
-  "TheAleph.aleph",
   "TheLibraryOfBabel.DistinctionKernel",
   "TheLibraryOfBabel.RsabreakTower",
   "TheLibraryOfBabel.CosmosAssemblyGate",
@@ -828,3 +827,8 @@ roots = [
   "Majorana.ExactWitnesses",
   "Majorana.QcLimitsSchedules",
 ]
+
+[[lean_lib]]
+name = "Aleph"
+srcDir = "."
+roots = ["Aleph"]
