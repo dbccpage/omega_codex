@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16456. Recovered claim (medium value): The cup-square formula commutes with the fold map [0,1,2,0,1,2] (naturality); adding a constant term breaks naturality (near_natural). Read in fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ClassOperations.lean (sha256 62dec60ecec6), pos_natural, near_natural_*. A check exists (level_engine/ClassOperations.lean:pos_natural) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e0d2362347f1134c9ae780757cdb25966bb7181ef0ed22526e98b7994815bb1c",
@@ -44,7 +44,7 @@
       "label": "Algebraic topology",
       "review_slug": "fold-naturality-of-finite-cup-square",
       "role": "primary",
-      "statement_sha256": "69719f889e1307f22607aa5b80f0c3d04727f0208ce9a0edec413d69bdc04557",
+      "statement_sha256": "e0d2362347f1134c9ae780757cdb25966bb7181ef0ed22526e98b7994815bb1c",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Category theory; homological algebra",
       "review_slug": "fold-naturality-of-finite-cup-square",
       "role": "secondary",
-      "statement_sha256": "69719f889e1307f22607aa5b80f0c3d04727f0208ce9a0edec413d69bdc04557",
+      "statement_sha256": "e0d2362347f1134c9ae780757cdb25966bb7181ef0ed22526e98b7994815bb1c",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "0ca809b9be7aee7ae81292f289554556e5c9081b0b06d994fbf55d6ce37516e8"
     },
     "rationale": "The original asks for commutation with a particular fold and records a failed constant-term variant.",
-    "reviewed_statement_sha256": "69719f889e1307f22607aa5b80f0c3d04727f0208ce9a0edec413d69bdc04557",
+    "reviewed_statement_sha256": "e0d2362347f1134c9ae780757cdb25966bb7181ef0ed22526e98b7994815bb1c",
     "slug": "fold-naturality-of-finite-cup-square",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

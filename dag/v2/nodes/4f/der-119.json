@@ -51,21 +51,20 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "2684c89f9a664594eb7eaa6898c08b9f293cb134f6d2c6a8209f9b1b6c1489fa",
+      "bound_sha256": "053c132761565c2be7ed0c940eb15ad0f42cb07275e5674d9f5fc821c8a624ec",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/tests/test_representative_calibration_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_representative_calibration_mutations.json",
       "role": "rust_check",
       "target": "test:test_representative_calibration_mutations"
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
       "content_sha256": "7c138515a950f7fb9d35f0708e63e5125499cbb28ed79cda4cc93c529cb04dbf",
@@ -74,13 +73,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "1f54287cb17eb38d4fb60f675cd168baaa38191c80d76521b6045f5dd188128b",
+      "content_sha256": "3847358d6375e6d52614403d661b6e9076e715866b865901058666bcc77b1238",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_119_representative_calibration_minimum_probes.md",
       "role": "document_reference"
@@ -115,7 +114,7 @@
     "OQ-06",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/RepresentativeCalibration.lean (core-only reconstruction of LGGR@0b026fa:papers/190_authority_firewall_and_verification_limits/lean4/Calibration.lean, byte-identical PFP@8050c66 mirror under papers/non_pfp/011_authority_firewall_and_verification_limits, and the PFP@8050c66 wf41 README sentence; operational specification of a declared detector on declared classes, not an authority claim and not a claim that the spec is correct): for classes given as List (List Nat) and Bool-valued spec and det constant on each class, if the probe list meets every class then agreement on the probes gives agreement on every element of every class (calibration_complete), and agreement on every listed element gives agreement on every probe lying in some class (calibration_converse). For a class-constant spec and a listed class miss that no probe meets and that every other listed class is apart from, the detector flipping spec exactly on miss is class-constant, agrees with spec on all probes and differs on an element of miss (sharpness). When distinct class values are apart (DistinctApart, the legacy notion) and classes are nonempty, a probe list is valid iff it meets every class (valid_iff_meets); position-wise disjointness (List.Pairwise) gives DistinctApart (disj_apart). Minimum: task is to certify det = spec on every listed element for every class-constant det, comparison class is all probe lists, cost is R.length; for position-wise disjoint classes any meeting list has length at least classes.length (meets_length), the list of class heads attains it (heads_meets, heads_length), combined in min_probes. Negative fixtures: overlapping classes break the flip (overlap_flip_not_constant) and admit a valid probe list that misses a class (overlap_valid_not_meets); the repeated class [[1],[1]] satisfies the legacy disjointness, is not position-wise disjoint, and one probe meets both entries (repeated_legacy_disjoint, repeated_not_disjoint, repeated_one_probe); a nonconstant det defeats completeness (nonconstant_det_fails); decided three-class fixtures with a det that is a different function from the spec (fixture_det_differs, fixture_complete, fixture_sharp, fixture_min). Differences from the source: the counting statements use position-wise disjointness because the legacy notion accepts repeated classes, while sharpness keeps a hypothesis the legacy notion gives; the legacy example_complete compared zeroSpec with itself, and the fixture here does not; the lower bound uses the module's own del because the core List.erase lemmas depend on Classical.choice. Admissions: classes are a declared finite listing over Nat, Bool-valued spec and det, class-constancy of both assumed and not checked against a mechanism. OPEN/OWED: classes derived from a mechanism, non-Bool detectors, detectors that are not class-constant.",
   "statement_sha256": "e3f6a98d2b5c4fb072baeecef9861bc113531bb19dc28fd9e7a7fbe94498f39a",
@@ -127,7 +126,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "class-representative-calibration-and-probe-minimum",
       "role": "primary",
-      "statement_sha256": "dd9253d1dd64e94fc3e383cb84e4b1fe90f4d103b7a1e9315f30d3fe87681a8e",
+      "statement_sha256": "e3f6a98d2b5c4fb072baeecef9861bc113531bb19dc28fd9e7a7fbe94498f39a",
       "system": "MSC2020"
     },
     {
@@ -136,7 +135,7 @@
       "label": "Combinatorial optimization",
       "review_slug": "class-representative-calibration-and-probe-minimum",
       "role": "secondary",
-      "statement_sha256": "dd9253d1dd64e94fc3e383cb84e4b1fe90f4d103b7a1e9315f30d3fe87681a8e",
+      "statement_sha256": "e3f6a98d2b5c4fb072baeecef9861bc113531bb19dc28fd9e7a7fbe94498f39a",
       "system": "MSC2020"
     },
     {
@@ -145,13 +144,13 @@
       "label": "Set theory",
       "review_slug": "class-representative-calibration-and-probe-minimum",
       "role": "secondary",
-      "statement_sha256": "dd9253d1dd64e94fc3e383cb84e4b1fe90f4d103b7a1e9315f30d3fe87681a8e",
+      "statement_sha256": "e3f6a98d2b5c4fb072baeecef9861bc113531bb19dc28fd9e7a7fbe94498f39a",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "A probe in every nonempty disjoint class certifies agreement of class-constant functions. An unprobed class and overlapping classes give the named controls.",
-    "reviewed_statement_sha256": "dd9253d1dd64e94fc3e383cb84e4b1fe90f4d103b7a1e9315f30d3fe87681a8e",
+    "reviewed_statement_sha256": "e3f6a98d2b5c4fb072baeecef9861bc113531bb19dc28fd9e7a7fbe94498f39a",
     "slug": "class-representative-calibration-and-probe-minimum",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

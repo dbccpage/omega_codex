@@ -51,7 +51,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "84279af203f0c8996e28b4623d40aeeff17cef48882c8e86b8179bf28c728287",
+      "bound_sha256": "e85a22739d864525ad06cf29d284890c082d50253e6a093be559247d117d6761",
       "crate": "checks_g02",
       "file": "code/rust/checks/checks_g02/tests/test_phase_multiplicity_mutations.rs",
       "kind": "rust_check",
@@ -59,12 +59,12 @@
       "target": "test:test_phase_multiplicity_mutations"
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
       "content_sha256": "dbae07cb094fc73f8d895f4c058e95911c3f653a90ea131dcde411be21d80468",
@@ -73,13 +73,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "253bb579b39a5adccb18d41dddb4a1b2d66ded954c686b6a74197b6e8b8e3c9b",
+      "content_sha256": "04f11216bf553463f4acf669295ef4e2b17023a4bc1ab1e71d6c79475f3bd567",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_111_phase_multiplicity_reversal_orbit_count.md",
       "role": "document_reference"
@@ -109,7 +109,7 @@
   "research_map_refs": [
     "N30"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/PhaseMultiplicity.lean (core-only reconstruction of 19L57G1@217130a:research/qm_bridge/lean/ResearchQmBridge/Multiplicity.lean and Gauss.lean; formal distinction, a standalone finite counting node that is an involution-orbit count and not progress on any amplitude or quantum bridge): task: give k chosen indices pairwise different readout values; comparison class: integer readouts r : Nat -> Int invariant under j -> (N - j) % N on indices below N; cost measure: the order N (or the number k of separated values). States that reversal is an involution whose orbits are identified exactly by rep and number N/2+1 (neg_neg, rep_eq_iff, and orbit_count, one statement that the representative takes exactly the values 0..N/2, each attained, with the reversal orbits as fibres), that an invariant readout factors through rep (readout_factors), that indices below N with pairwise distinct invariant-readout values number at most N/2+1 (multiplicity_bound), and that for N >= 1 some invariant readout separates k indices iff 2k-2 <= N (realizable_iff); instances: order 2 carries exactly 2 (signs_iff), three values need order at least 4 for every N including 0 (three_needs_four), every k is realized at some positive order (finite_order_suffices; the order 2k+1 is the witness supplied by its construction, through realizable_iff), order 4 separates 3 and not 4 (order_four_boundary). Gaussian-integer witnesses built on GaussianIntQuantumReadout: equal weights with readouts 4,0 and 4,2,0 (sign_pair, mu4_triple), readout j -> |1+i^j|^2 invariant at order 4 with values 4,2,0 (mu4_readout_invariant, mu4_readout_values) and an explicit witness of Realizable 4 3 (mu4_realizes_three). Negative fixtures, decided: the identity readout is not invariant and separates 4 > 3 indices at N=4 (invariance_needed); at N=2 the identity readout separates 0,1,2 but 2 is not below 2 (index_bound_needed). Differences from the source: three_needs_four is stated as an iff for all N instead of three instances; orbit theorems added; realizable_iff and signs_iff drop 1 <= k and three_needs_four drops 0 < N; proofs rewritten from the statements rather than copied; GaussianInt of the existing module replaces the source GI; Gauss.lean polarization lemmas not carried. OPEN/OWED: injectivity of the real part on orbit representatives for general N (only N=4 over Z[i]) is not carried.",
   "statement_sha256": "753ebdd08fd34749af84ab7ba85c69bdf69aee6e735b2e685b43ddc93bf3f01b",
@@ -121,7 +121,7 @@
       "label": "Enumerative combinatorics",
       "review_slug": "reversal-orbit-readout-capacity",
       "role": "primary",
-      "statement_sha256": "0b8b10fe81a9e7cfb2fd81401ed928480cc87e3c6e6b373848e460fa20904820",
+      "statement_sha256": "753ebdd08fd34749af84ab7ba85c69bdf69aee6e735b2e685b43ddc93bf3f01b",
       "system": "MSC2020"
     },
     {
@@ -130,7 +130,7 @@
       "label": "Group theory and generalizations",
       "review_slug": "reversal-orbit-readout-capacity",
       "role": "secondary",
-      "statement_sha256": "0b8b10fe81a9e7cfb2fd81401ed928480cc87e3c6e6b373848e460fa20904820",
+      "statement_sha256": "753ebdd08fd34749af84ab7ba85c69bdf69aee6e735b2e685b43ddc93bf3f01b",
       "system": "MSC2020"
     },
     {
@@ -139,13 +139,13 @@
       "label": "Set theory",
       "review_slug": "reversal-orbit-readout-capacity",
       "role": "secondary",
-      "statement_sha256": "0b8b10fe81a9e7cfb2fd81401ed928480cc87e3c6e6b373848e460fa20904820",
+      "statement_sha256": "753ebdd08fd34749af84ab7ba85c69bdf69aee6e735b2e685b43ddc93bf3f01b",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Involution orbit representatives count the maximal number of different invariant readout values. The exact capacity and attained examples use the declared cyclic index set.",
-    "reviewed_statement_sha256": "0b8b10fe81a9e7cfb2fd81401ed928480cc87e3c6e6b373848e460fa20904820",
+    "reviewed_statement_sha256": "753ebdd08fd34749af84ab7ba85c69bdf69aee6e735b2e685b43ddc93bf3f01b",
     "slug": "reversal-orbit-readout-capacity",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/OmegaCodex/HistogramDescent.lean",
+      "file": "fm/lean/AnomalonCosmos/U1/19L57G1/HistogramDescent.lean",
       "kind": "lean_decl",
       "module": "OmegaCodex.HistogramDescent",
       "receipt_path": "dag/derivations/06_wdp/maps_test/evidence/histogram_lean.json",
@@ -25,7 +25,7 @@
       ]
     },
     {
-      "bound_sha256": "69bbe1993ca63aa9405b459d09de93430f8ff5a0a3326e3de74090a7a493c7ba",
+      "bound_sha256": "972e4ed14669076c8da08c605f8e721082a02b12edfd28f3988c258ed1aa108e",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_maps_test.rs",
       "kind": "rust_check",
@@ -33,11 +33,10 @@
       "target": "test:test_maps_test"
     },
     {
-      "bound_sha256": "40020b83eaf4670ec30b537048c22f2103b4af46ba166953364ac6adf8b3144b",
+      "bound_sha256": "7d84f008ddd2fa82519f806506f2fa2bcfe8488d6fa23d5f44b861380f15b286",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_histogram_descent_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_histogram_descent_mutations.json",
       "role": "rust_check",
       "target": "test:test_histogram_descent_mutations"
     },
@@ -54,13 +53,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "7c05244ab5dfc2ad4a92fbdff7ca7e43dc43575af3991e739dc534aede96a8f4",
+      "content_sha256": "4bae99257a7940bde8728d13930ec987e9d5bddf4df229c7af196635e3d25b1a",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/maps_test/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b9b78bf433abd081c3ee7c48158ffa00b5a36d262afd8fdbe6f6017ed08f563c",
+      "content_sha256": "caeea60e97f72241cbbcda1ea7b5dd3f8e3240116a37990aef074c3e7cf4ccf5",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/maps_test/evidence/histogram_run_003.json",
       "role": "document_reference"
@@ -96,7 +95,7 @@
     "N14",
     "N15"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/OmegaCodex/HistogramDescent.lean (core only, no imports): a histogram is a list of integer counts c j for the phases j < p, 0 < p; the readout Flat says every count equals the first. The characteristic-zero report is the normal form nf c j = c j - c (p-1) of sum c j x^j modulo Phi = 1 + x + ... + x^(p-1) (Z[zeta_p] for prime p; read as that presentation, no ring structure built). Flat descends along nf (flat_descends_nf). The finite-field report is ev_z(c) mod l; it factors through nf on every histogram iff l divides Phi(z) (ev_factors_through_nf, root_of_factors, ev_factors_iff_root). Phi_5(3) = 121 = 11 * 11, and the histograms (0,0,0,2,3) and 0 have equal F_11 reports at z = 3, different normal forms and different Flat readouts (phi_five_at_three, flat_not_descends_f11), so Flat descends along the map to Z[x]/(Phi_5) and not along its composite with the reduction x -> 3 to F_11 (reduction_loses_the_fibre); this is PR #293's finite_field_breaks_the_histogram_converse as a descent statement. The Rust checker runs the packet for (p, k) = (3, 4), (5, 3), (7, 2), every prime l < 50 and every z in 2..l: run 003, 933 claims, 0 disagreements; ev mod l factors through nf in all 36 cases with the root relation and in none of the 858 without, which led to root_of_factors; with the root relation Flat fails to descend in 28 of 36 cases with retained pairs and holds within the count bound in 8 (p = 3, l in 19, 31, 37, 43), which is not claimed beyond that bound. Not claimed: Galois maps, Z[sqrt2], Q and the dyadic tower (OWE-10200), any statement for all l, or a verdict on the working hypothesis.",
   "statement_sha256": "332eb3ff8424656893322297a536918efac71c3c11882512629bfe1af3511a7f",
@@ -108,7 +107,7 @@
       "label": "Number theory",
       "review_slug": "flat-histogram-descent-through-cyclotomic-normal-forms-and-mod-eleven-loss",
       "role": "primary",
-      "statement_sha256": "326bc9f66c5940ded2f60d6b15a6342f828bfa924b37e577b09ee32ae41fd3ea",
+      "statement_sha256": "332eb3ff8424656893322297a536918efac71c3c11882512629bfe1af3511a7f",
       "system": "MSC2020"
     },
     {
@@ -117,7 +116,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "flat-histogram-descent-through-cyclotomic-normal-forms-and-mod-eleven-loss",
       "role": "secondary",
-      "statement_sha256": "326bc9f66c5940ded2f60d6b15a6342f828bfa924b37e577b09ee32ae41fd3ea",
+      "statement_sha256": "332eb3ff8424656893322297a536918efac71c3c11882512629bfe1af3511a7f",
       "system": "MSC2020"
     },
     {
@@ -126,13 +125,13 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "flat-histogram-descent-through-cyclotomic-normal-forms-and-mod-eleven-loss",
       "role": "secondary",
-      "statement_sha256": "326bc9f66c5940ded2f60d6b15a6342f828bfa924b37e577b09ee32ae41fd3ea",
+      "statement_sha256": "332eb3ff8424656893322297a536918efac71c3c11882512629bfe1af3511a7f",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The characteristic-zero normal form retains Flat. Evaluation modulo eleven identifies the named flat and nonflat histograms.",
-    "reviewed_statement_sha256": "326bc9f66c5940ded2f60d6b15a6342f828bfa924b37e577b09ee32ae41fd3ea",
+    "reviewed_statement_sha256": "332eb3ff8424656893322297a536918efac71c3c11882512629bfe1af3511a7f",
     "slug": "flat-histogram-descent-through-cyclotomic-normal-forms-and-mod-eleven-loss",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

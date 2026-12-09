@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/ActorReport.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/ActorReport.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ActorReport",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_actor_report_verification.json",
@@ -30,19 +30,19 @@
       "target": "bin:check_actor_report"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "735782a562886891770b7eb791aa26ed5bdaccdbf40d6503acea54176e72ae35",
+      "content_sha256": "ef701618c78f93842d8580bec410fc98e859ac7a5506a1cf35588ff1bca4fbe2",
       "kind": "local_disk",
       "path": "dag/derivations/integration/der_9134_actor_report_observation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d1bf358462c3f85b201d0bb9057a0c48f9af71a1fbb0cd1151d1958bb73a64d4",
+      "content_sha256": "cdafa39b2adbe77c85faeeb46363a2b11f920f96368b550d59437f1d78fa9c54",
       "kind": "local_disk",
       "path": "dag/derivations/integration/der_9134/actor_report_run.json",
       "role": "document_reference"
@@ -71,7 +71,7 @@
     "RT-07",
     "N28"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In the supplied two-situation routing model the public report is constant, the required recommendation is the situation bit, rereading yields one outcome for price 1, and inspection returns the situation bit for price 3 without changing it. Actions are free. No decoder on the report image recovers the action, and every responder satisfying DER-349's Correct contract asks. Among all finite deterministic plans formed from answers, rereading and inspection, each correct plan pays at least 3 on each situation and inspecting once attains worst-case cost 3. Holding the routing situation fixed while varying the supplied permission gives the same recommendation, so no decoder of the recommendation recovers permission. Modeled dispatch yields an action exactly on a supplied grant. Rust enumerates 5,552 plans through observation depth three, evaluates both situations per plan, finds 1,386 correct plans with one minimum-cost plan, and finds no correct plan among the eight without inspection. It executes all six situation and permission cases. The world table, observations, cost rules and permission are supplied inputs. The experiment does not authenticate permission, establish sensor reliability in a real system, or demonstrate blind discovery or cross-domain transfer.",
   "statement_sha256": "430a9e58f54a28fc06ed06cafa70c85b840e561a62456dce5f7123144450c1d8",

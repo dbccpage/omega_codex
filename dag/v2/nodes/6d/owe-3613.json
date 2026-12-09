@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16835. Recovered claim (medium value): T01,T12 transpositions on {0,1,2}: K=[T01,T12]=R-R^2 is skew, tr K=0, K^3+3K=0 over Z, and (R^2+R+I)v=0, (K^2+3I)v=0 on W0={sum x=0}. Legacy source: operads/infrastructure/prompt_hierarchy/genesis_relational_derivation.py:derive_stage_04_three_element_swap_commutator_cyclotomic_receipt. Listed in the legacy claim map legacy_2026-11-10/PFP-07.map.json as PFP-07/s3-swap-commutator-cubic; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "62ebeb6d19273d36585f30d288d781f0d273e556fe2243b768ba06b43099516d",

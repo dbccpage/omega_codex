@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Computation/PeelCandidateBounds.lean",
+      "file": "fm/lean/Math/Computation/PeelCandidateBounds.lean",
       "kind": "lean_decl",
       "module": "Computation.PeelCandidateBounds",
       "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/PeelCandidateBounds.json",
@@ -29,12 +29,12 @@
       ]
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "43031090c22eba20f427002ba21bd5e3615eaf04fd8caf23cc58820baa4f509e",
@@ -43,19 +43,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "bd320371d5ffaf533624dc439cce560de6c410dfa93443d09f2cd98b47b83954",
+      "content_sha256": "c6715fcd7c496ea75f8853e88f39c284f167923e9bac4b320287ea602e051042",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/algebra.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b8b61a62fbba5c1b1ea28f358f029b6492d872b0dde5cf5e84cb8e00f181ee76",
+      "content_sha256": "d0857b64d98cd62bb28a794216ca580e1faab108b36b5f09b8b196197658de58",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16214_peel_candidate_bounds.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "43bff6ffbb9609e1344efde822066d693bf388102da5499a471d193abc937496",
+      "content_sha256": "2a2728cebf122369898e7d35582b69e36e6a4c48451b27225c75d4466f32e894",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/atlas_summaries/der_16214_peel_candidate_bounds.md",
       "role": "document_reference"
@@ -82,7 +82,7 @@
   "research_map_refs": [
     "N23"
   ],
-  "revision": 5,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In binary coordinates adapted to a null subspace of codimension k, a (k+1)-window avoiding the radical supplies a nonradical null-subspace point. Every contraction there factors through two k-bit row coordinates. A nonzero symmetric bilinear form vanishing on K x K has a nonzero row annihilating K. The product bounds include 9, 945, 893025 and 7059362625. The Rust census checks each bit width from 0 through 4 (31 vectors and 341 pairs) for the zero laws and the encode-unpack inverse, checks branch indices 1 through 4 against 9, 945, 893025 and 7059362625, checks all 7 linear windows and all 5 trilinear forms among 514 Boolean cubes on the coordinate pairs (0, 0), (0, 1) and (1, 0), checks all 1023 admissible count lists at j = 0, and at j = 1 checks only the 111 lists of length 0 through 2; the census does not claim every codimension or every list.",
   "statement_sha256": "fa20907ec513effb6f7586ef4aeb38c15e96e8c361ebbe4dfb470681962d0680",

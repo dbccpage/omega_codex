@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "840737d4f93c43331af57688fee3c22f01308d41aa67355a025041efee013c9d",
+      "content_sha256": "a3400b7bf0234948df46bfab622b7beebe1351e0ff49023e08f09660fefe3e0d",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_exchange_sign_character.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "content_sha256": "324a3dfb58c647733f05db331457a8c91e565143157f26a87c0d3e04d600d00a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
       "role": "document_reference"

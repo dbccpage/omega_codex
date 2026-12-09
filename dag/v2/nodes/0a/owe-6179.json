@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Lifted coarse potential y o pi is admissible on a fine edge if its projection is a coarse edge of equal mu1 or collapses; then coarse gap > budget refuses the fine path. Legacy source: research/endogenous_continuum/lean/DualCertificate.lean:coarsening_preserves_admissibility,coarsening_collapse_admissibility,hierarchical_refusal_soundness. Listed in the legacy claim map legacy_2026-11-09/L57-research-05.map.json as L57-research-05/hierarchical-refusal; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "fb9f50bd31a6fdc573730c13410bad0fde475135d384aa0bcff5c927f83a28c8",

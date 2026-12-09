@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-44972. Exactly 128 of the 1024 descriptors enable refinement, column addition and budgeting. These three flags are necessary and sufficient for the two specified repairs together. Disabling each flag has its own obstruction witness. Full and no-refusal controllers agree away from refusal and differ on a refusal at the certified obstruction. Historical intake: Recovered claim (low value): ResponseLive (refine+addCol+setBudget) is exactly the two-rule support (128 live controllers); full and no-refuse controllers agree off refusal events but differ at a certified obstruction. Legacy source: lean4/Derivation/ControllerCategory.lean:tworule_executable_of_live/nonrefuse_agree/refuse_distinguishes/dead_without_addcol. Listed in the legacy claim map legacy_2026-11-09/L57-paper-misc.map.json as L57-paper-misc/controller-live-family-nonunique; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "6fa820415e5fed6f2ff5056d9804ce14a17b435a6e30ca1c589832c99aa2410a",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "696bf7a3c52640a487516007519535bb2e9d3502a1a74894fa0bc9dc883dab5d",
+      "content_sha256": "c2ec0c7af57953ab3c7f31d31391b465fbfe8030a1145f9dc9b5bed9dd09a81a",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md",
       "role": "document_reference"
@@ -56,7 +56,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-705",
       "edge_note_sha256": "5630d4236d7409a68b9cf3d92d75a7e4495bebdd4888c4778e1e8a6abd190795",
-      "statement_sha256": "9ce80341a5a446fb1428d38a969ce86719bed9b0cabe8d1d36da033069af9a60"
+      "statement_sha256": "01e7d4df86446519f29ca5814bdaeaadb07c262a19a0f95dbc7096ad8745dd78"
     },
     "rationale": "The symmetric setting retains and protects the designated difference and asserts its reverse.",
     "reviewed_statement_sha256": "59a37fb695340e08cd30cb14c57e8b68c9266ba6c3f759f2dfd1b62c594ba600",

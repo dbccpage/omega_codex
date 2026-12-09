@@ -1,9 +1,9 @@
 {
   "artifacts": [
     {
-      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
+      "content_sha256": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
       "role": "document_reference"
     }
   ],

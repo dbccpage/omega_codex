@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): An l1 observation radius r on the table lowers a certified defect d to max(0, d - r) (nearest-distance 1-Lipschitz); sampling error 1/100 alone produces a raw positive defect so the evaluator refuses. Legacy source: papers/001_contextual_prediction_and_self_certification/lean4/ErrorBudget.lean:observation_radius, nearest_distance_lipschitz, uncertainty_adjusted_witness; code/uncertain_observation_example.py. Listed in the legacy claim map legacy_2026-11-10/CW-02.map.json as CW-02/uncertain-observation-radius; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "d78af3fad8a2671a3ad936604e3f71533df90a93e17dad2faae8abe3009a45cd",

@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The archived probe reports identical emitted and delivered pairs (0,0) and a prescribed Φ of 1/6. This observed positive value belongs to the stale-update rule.",
   "statement_sha256": "93016092d5fdaab29159d28b1f92ac9ccfcd958b1ee990340d7ef594110e5888",

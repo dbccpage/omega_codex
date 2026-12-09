@@ -3,11 +3,11 @@
     {
       "content_sha256": "cfa5690056db7af1d5a08d3312088eb297bb8a2ee2a9c43deb9f3fc717891d40",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "scoped-authority-contains-guarded-evidence",
       "role": "primary",
-      "statement_sha256": "74e9631ab9001e857751abeeadf370c2f07dfc3f4d9ada2750e6d738383b8e98",
+      "statement_sha256": "45492d643a1380f4c356137eb30e43bedc386268487065411b50a3a6fa3c2756",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Type theory",
       "review_slug": "scoped-authority-contains-guarded-evidence",
       "role": "secondary",
-      "statement_sha256": "74e9631ab9001e857751abeeadf370c2f07dfc3f4d9ada2750e6d738383b8e98",
+      "statement_sha256": "45492d643a1380f4c356137eb30e43bedc386268487065411b50a3a6fa3c2756",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "36529a5d313a9c9417737b5bfe60aa4bdda856e15ae8cac41d1d2357665d7a37"
     },
     "rationale": "The scoped-authority predicate on the typed terminal supplies the guarded evidence required by the result.",
-    "reviewed_statement_sha256": "74e9631ab9001e857751abeeadf370c2f07dfc3f4d9ada2750e6d738383b8e98",
+    "reviewed_statement_sha256": "45492d643a1380f4c356137eb30e43bedc386268487065411b50a3a6fa3c2756",
     "slug": "scoped-authority-contains-guarded-evidence",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

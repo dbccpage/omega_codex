@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/TraceAndGluing.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/TraceAndGluing.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.TraceAndGluing",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/trace_and_gluing_verification.json",
@@ -25,12 +25,12 @@
       ]
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "9de154404272cb673895da4f43294363212c2d30147fa84fc058230106551bc7",
@@ -39,19 +39,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "53c45dd3f24d8eedd2b8ecf0f2f5d19abb39b0cf4cc6c784d4a3074fbcd2f2d4",
+      "content_sha256": "3759f513a649d40d939ef1eb2cfe6e22ed9ece2df2bc3a5f1d7be9a0c2323c68",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/visible_trace_and_component_gluing.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "3ee983555b5a32745831250fcd3cdcfc513472bc9fa8df055e9b91a37608749a",
+      "content_sha256": "e9b78e49b9595588f67ce11718bd1cc85335cdb82cd8594896dbf76b8b4b332a",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_16040_trace_and_gluing.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "34eaa52c580b217fcff37581142db1660c2e3aa2dfe8401bcfb16a6fa45c833a",
+      "content_sha256": "8cd91bfc698af383993e32af95454e785df9898d915d48b2a065f02ab7197a34",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/atlas_summaries/der_16040_trace_and_gluing.md",
       "role": "document_reference"
@@ -84,7 +84,7 @@
     "N19",
     "N20"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The sheet and trivial lifts have identical visible traces for every initial state and horizon, so no trace predicate classifies hidden two-step irreflexivity. Three overlapping three-slot probes and a separate anchor fit in six slots. Independent Boolean writes to the nine probe positions and anchor are equivalent to slot injectivity and require at least ten slots. Endogenous terms forcing the hidden distinction and independent allocation remain open. For arbitrary HFamily, unrestricted gluing selects representatives of every setoid and entails excluded middle. The three-element Heyting chain separates weak excluded middle from excluded middle at the propositional level. A choice operation suffices for unrestricted gluing, and ClassicalComponentGluing supplies a checked classical host instance. DER-14502 gives the exact WLEM equivalence for sign families. No equivalence between unrestricted gluing and excluded middle is asserted. The Rust census compares the sheet and trivial lifts on the four states of Bool × Bool for horizons 0 through 8, places the three overlapping three-slot windows and the separate anchor on six slots including the shared cell, finds no injection of ten labels into fewer than ten slots and one injective ten-slot board, and separates weak excluded middle from excluded middle on the three-element Heyting chain; that census does not list every lift and does not decide unrestricted gluing, choice, or an equivalence with excluded middle.",
   "statement_sha256": "4d8b39bd582fa97891423712b59f06183aca1eebead632749cd0f6def21732a7",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Meron 2D/3D/4D/SU(2) replay compares wire strings to sealed fixtures; 24/24 rates are generate_mock_model_response; c2 in Z/2, Hopf linking, partition sums are fixture constants. Legacy source: papers/pfp/011_recreated_demos_and_proposal_fidelity_evidence/docs/fixture_replay_2026_10_03_meron_offline_mock/summary.json. Listed in the legacy claim map legacy_2026-11-10/PFP-19.map.json as PFP-19/meron-fixture-offline-mock; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "14e648fe44ece66b2c15be26cff4f64275d20e5bc8c4d232f4c9ccbefbf557e5",

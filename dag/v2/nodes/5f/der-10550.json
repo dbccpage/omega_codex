@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/ProbabilisticGluing.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/ProbabilisticGluing.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.ProbabilisticGluing",
       "receipt_path": "dag/derivations/cw_migration/evidence/probabilistic_gluing_verification.json",
@@ -33,23 +33,23 @@
       ]
     },
     {
-      "bound_sha256": "b28bc0fa377b21c96df502b73b703d602544a3a828aff7c03f6b4a841bdd734c",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "8ac3d0a40e3a88945da73c32d6c1541aeda7863349f384c7813efc16cb6e23eb",
+      "crate": "workspace",
       "file": "code/rust/tests/cw_probabilistic_gluing.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:cw_probabilistic_gluing"
+      "target": "file:cw_probabilistic_gluing"
     },
     {
-      "content_sha256": "d7f39ff40899f2b5b894dba270214d3fbfc6f069b339f2e42e8b4d007bed9a0a",
+      "content_sha256": "811cd5d4eadb8c99d4ba5e9a4077de7885f807ca2411505effaf779e6c7e5441",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10549_probabilistic_gluing.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -71,7 +71,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For each cycle length n from 3 through 8, the price 2 + (i+2) mod n is smallest at i = n-2 and equals 2 there, and it is strictly larger at every other index. The gap numerator identity 2*n*n - n*(n-1) = n*(n+1) holds, and the distance cross-multiplication 2*2*(n+1)*(3*n) = 2*(n+1)*(3*2*n) holds with both 2*(n+1) and 3*n positive. The symmetric losses 3,3,3,3 on scale 20 leave numerator 8, and 8*5 = 20*2, while 2*8*5 = 4*20. The asymmetric losses 25,25,25,81 on scale 250 leave 94, and 94*125 = 250*47, while 2*47 = 94. For every natural k, 2*k*5 = k*10. The box of four coordinates from 0 through 10 with sum at most 10 has 1001 cells, and 14*13*12*11 = 24*1001. Exactly 8 of the 16 deterministic strategies score +2 and the rest score -2, including the positive indices 0, 1, 4, 6, 9, 11, 14, and 15. The four strategies 0, 3, 12, and 15 hit each context-outcome pair once. The interval profiles (20,20,20), (0,0,10), and (1,2,15) close at 20, 10, and 12. The priced distances meet 2*2*1 = 4, 2*0*1 = 0, and 2*4*3*5 = 8*3*5, with 12*5 = 20*3. On the 4-cycle, an adjacent pair overlaps in one vertex and the opposite pair overlaps in none, and a later edge misses the shared vertices. The biased closing value is 2. The closing-mass interval is (0,0), and 2*(1-0) = 2. The row sums 2+0+0+1 and 1+1+1+0 both equal 3, and the three pairwise column sums agree. There are 10 compositions of 2 into 4 parts, and 40 ordered triples whose adjacent row sides agree. The constant-row numerals are 2*1+0 = 2, 2+1 = 3, and 0+0 = 0. These are finite identities in CognitiveWarfare.ProbabilisticGluing. Bell checks stay at DER-200.",
   "statement_sha256": "c091e030d087f80c0f7a240f3f469e150fad6f2c4704cada6160b13276850c99",

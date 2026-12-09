@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Wrong variant: taking g as the bond strength only (dropping one-local fields) fails. Instance strong_field_pair: H = (1/40) XX + Z(x)I + I(x)Z, start |00>, t = 4/5, g_bond = 1/40, nu = 1/20. The certified defect D (closed form D = 2 sqrt(pq) + 2pq with q = (J^2/omega^2) sin^2(omega t), omega = sqrt(4 + J^2), J = 1/40) is about 0.0253, below nu t - 24 g_bond^2 t^2, about 0.0304. With the correct g = 41/40 (fields included), the bound holds. Listed in the legacy claim map tfqm_pfprust_2026-11-11/wdp_functional-1.map.json as wdp_functional-1/po000-missing-field-counterexample; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "70a11a9e3c6276653b9fbf31961d178e5b7add2068164063a11644e8fdcc738e",

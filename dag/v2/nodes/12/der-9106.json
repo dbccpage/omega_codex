@@ -5,7 +5,7 @@
         "propext",
         "Quot.sound"
       ],
-      "file": "fm/lean/WitnessedDifference/LggrICountGap.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/LggrICountGap.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrICountGap",
       "receipt_path": "dag/derivations/09_information/der_9106/evidence/lean.json",
@@ -24,15 +24,15 @@
       ]
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
-      "bound_sha256": "6c0b9bb18d9f4910610c7513027734e6b1319ab415e54bcfc172198a2fdda6bf",
+      "bound_sha256": "5998d83ba19bc687fa5f6b8539a40056818aebb903415668cd648e449c271f37",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lggr_count_gap.rs",
       "kind": "rust_check",
@@ -54,13 +54,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "26cbaae2975b7ba3ef6b3b40d1b406bd4115361a9dc3f12691a128af5d2846db",
+      "content_sha256": "263535d430c0622f56e37c02162ff6730e88591b0064bc0c3410e7af6c44820d",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9106_lggr_i_e2_count_gap.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "482c0b6ee227b4707aaa0a8dc4cf7097bdcbda582892c629cf5eac61b1ba1d26",
+      "content_sha256": "18b0c0f3cc43ae925ffa1239d73030f5a0f70fde45c9528b5ba38478e3546ecb",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9106/evidence/source_custody.json",
       "role": "document_reference"
@@ -101,7 +101,7 @@
     "N28",
     "N29"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For every finite list of supplied Boolean evaluator triples, including the empty list, the global-pass count minus the local-pass count in Int equals the sum of pointwise evaluator defects. Local pass means conjunction of the two local verdicts. The published predicates, counters and map-sum definition are retained exactly and identified with the current remote Omega definitions; the complete source E2 conclusion is obtained from DER-162 global_minus_local_eq_sumDelta through the existing E1 source-count adapter. Eight correspondence/boundary theorems have empty axiom sets; the E2 identity depends only on propext and Quot.sound. Independent Rust computes both pass counts and the pointwise sum separately, retaining negative values, duplicate occurrences and ordered defect vectors. Actual Lean compares source and Omega results with fresh Rust on all 37449 lists of length zero through five; seven corrupted comparison tables and eight false Lean variants are rejected. This is an integer bookkeeping identity on supplied verdicts, without division, weight assumptions, inferred global verdicts, empirical adequacy or complete publication migration.",
   "statement_sha256": "e8b51afc37ba8367375810bf9cc975d0ca5e1c478b516ef58c28b569d9465259",

@@ -79,12 +79,12 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
       "content_sha256": "838262a3d6988c98e897c18e24a6da56c34ac6b7df54ff38513f177ab767d3fc",
@@ -93,19 +93,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "968ec72dc6cb71eddfb1bf1cf40aa2f67617bfe390d40e5dec0424d3f5295f62",
+      "content_sha256": "78f4e20754a8136e79ad8ff5dd4e5e653ce118e1ef445d0c6ea043ca62214c7f",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/one_way_of_seeing/02_glossary.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "9b19d18f455ebb4e36ac2f017846f9131fd42eff4994529b45f49a17ca95d2d7",
+      "content_sha256": "cea6f6bdf07c56ab5875ea61c22f9d652c7fbdcfb85dc94f2368e5c2b97a5b50",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/one_way_of_seeing/seam_slices.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "2202b124b2b989867332c45dcf14f33521ec447a93953fe129771e0d5c3e983b",
+      "content_sha256": "6cf6a57b28f51698ae0565f4cf730219a721065c652d325b71769a8a8150f83a",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/one_way_of_seeing/03_master_chain.md",
       "role": "document_reference"
@@ -117,7 +117,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "6a86211b3021c5e3eaba5df3a84b6c9343bb0d71bb25929861156b646ee9acc6",
+      "content_sha256": "550225c13cba008d0fa9c1b21ef9e9f0c65f68e0c27e64f1a3d93c83e68d9941",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_85_ows_bridge_pair_scalars_readout_nonselection_and_one_mechanism.md",
       "role": "document_reference"
@@ -172,7 +172,7 @@
     "N30",
     "N31"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In lean/OmegaCodex/Bridge.lean, with the pair type Rt2 for a + b sqrt 2 (product, conjugation, decidable positivity; sqrt2_squares_to_two, conj_involutive, sqrt2_times, rt2double_add): on (3, 4, 0)/5 the quartic total moves from 337/625 = 1348/2500 to 9608/10000 = 2402/2500 under the two-sector comparison while the quadratic total stays 1 (quartic_rival_not_conserved); on the conjugate state (-(3 + 8 sqrt 2)/17, (12 - 2 sqrt 2)/17) the quadratic, conjugate, and midpoint readouts sum to 1 with sector weights (137 +- 48 sqrt 2)/289 and (152 -+ 48 sqrt 2)/289, the midpoint reads 1 + sqrt 2 to 3 and 3 + 2 sqrt 2 to 17 (conjugate_state_divergence), and the conjugate readout reverses the order declared by the cost on (sqrt 2 - 1, 1) (conjugate_readout_reverses_order); the quadratic readout conserves the comparison total on all pair scalars and is sqrt 2-homogeneous (cross_identity, quadratic_readout_conserves, quadratic_readout_sqrt2_homogeneous, quadratic_readout_conserves_normalized, quadratic_readout_is_sqrt2_homogeneous), and all three readouts conserve on the 625-pair grid (conservation_on_grid, conjugate_sqrt2_homogeneous_on_grid); the two-sector quadratic capacity satisfies the law as DER-62's two-point identity per sector, is nonnegative, and is reciprocal (quadCapacity_conserves, quadCapacity_nonneg, quadCapacity_reciprocity) while the counting capacity violates the law at (e1, e2) (countCapacity_violates_law); DER-61's pairing is the polarization of its own self-pairing and that self-pairing satisfies the law (polarization_identity, sum_sq_identity, gram_pairing_is_polarization, gram_capacity_conserves); no integer scalar squares to 2 and none normalizes the shared part of e1, e2 (no_integer_scalar_squares_to_two via DER-62's int_two_mul_sq_ne_sq, shared_part_has_no_integer_normalizer); under the law the polarized pairing exists with symmetry, additivity, integer homogeneity and pol u u = 4 cap u (pairing_from_law). Finite boundaries: the third-order sum of the counting cost vanishes on nonnegative stagings while the same cost reaches 4 (counting_third_order_sum_zero with DER-83's pr_account_reaches_four); an indefinite capacity satisfies the law and is nonnegative on e1, e2, e1 + e2 but negative on e1 - e2 (indefinite_capacity_conserves, weak_positivity_does_not_give_pairing); no cost-preserving symmetry of the counting account sends e1 to (1, 1) (no_counting_symmetry_mixes_sectors). Declared: the fixed embedding of pair scalars; the continuous statements of the boundaries stay Supplied.",
   "statement_sha256": "0efc45a26dd4b82f95bcd058b1e9549fc44dbbf39f79287b3940c65e8bc95575",

@@ -1,19 +1,19 @@
 {
   "artifacts": [
     {
-      "content_sha256": "f521ee9eff1441cec67bcd538a177efc212d3ced7de515f4bdd12f4a3dbaedc5",
+      "content_sha256": "d2144408ccbca7de1fc521b9feede39ee50498bf86e8375c3a78e06b5f09796b",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_05_anom_wdp.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7a0d3ea9499ef3b6704e75334a3e2666a39686bd3daf513cc4e043ea59a13e9a",
+      "content_sha256": "4c536ee89aad3fb0f050688f3e907284889511dde736543eee55e7d426bbdfb8",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_two_agent_6/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b9cab1aab567b242e43a37fe8bc6f665cbf561d1fc76fc435450a3de31477225",
+      "content_sha256": "76a5785c87ec2b88cad4a5ef704c5e21020e53cc80acc3d5a8bb88f09aa363bf",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_two_native_follow_up/README.md",
       "role": "document_reference"

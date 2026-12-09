@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "1993951452fd0a5fa08a566dd24ff021155ccc66c6d31f3137918385fface989",
+      "content_sha256": "042d5de066089d7947a7303f9a078cf6887a41f1339d6d12d986698613664e50",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/gravity/der_12703_ruler_transport.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ae05e8f75429666549f15bc73c2cf915d433e2abc64d6106779560fa80db2a77",
+      "content_sha256": "9ced27b432b31a2f9aac0dfdb2d24dc78810f41e4eb597cbccd502451dcd939a",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/gravity/README.md",
       "role": "document_reference"
@@ -64,7 +64,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-12710",
       "edge_note_sha256": "7f0d0cc4c9d728c7114c61fc0894036c371074c972979250d283e51596711b47",
-      "statement_sha256": "740214494986e3c6351ab5ec82e7787e74d88370ca34ba3e13ddc3941ce64548"
+      "statement_sha256": "15331fded61423a8a0bb57c455b4868afd108a3701b1981c20ec880f2b3c27ec"
     },
     "rationale": "The composed closed transport changes by conjugacy under the permitted presentation changes. The registered result also gives the onsite-potential invariance.",
     "reviewed_statement_sha256": "a3dcfcdbbc9e6fba72a97d1c38bda17f0bc34b5d4802eafbdf532c24f26b443d",

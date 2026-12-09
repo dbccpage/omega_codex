@@ -27,12 +27,12 @@
       ]
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "c8417265d58a5cb0132c4284958cea805d8797162e2500e885236566de2d1d90",
@@ -41,19 +41,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "b80b0b9ea48e89b60678128c2a9ae00d4088294e0d5555bf5793282c50e59921",
+      "content_sha256": "43a6f8e65bc614f8aa98d9d8bf42db27e8e9bb30c5961df8ad6feb44bff2cbe4",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/readout.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "363b5f725def59fbe942911f79c0341d4b010090ddef249949a31e9f18ed8115",
+      "content_sha256": "ad5cbf04e2853b87f2aed64fcd1e200ea0c73e9b958dbdc472099bf7467221ca",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16213_disjoint_matrix.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "85b3ffcbe2338cb17f51d304c97f85b4ae67b1a13986ef141df09ddcb39ae5ad",
+      "content_sha256": "3461f7427e243e4e9044d2e64a3bc7b8403de170cc377b9a6b46bcd40c913f1c",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/atlas_summaries/der_16213_disjoint_matrix.md",
       "role": "document_reference"
@@ -80,7 +80,7 @@
     "N29",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "A finite integer matrix preserves disjointness exactly when its rows have at most one nonzero entry. Such a map is lossless exactly when each column is nonzero. Common weighted singleton calibration suffices for a common scale on all inputs. Eight fixed pairs obstruct the ordinary ordered-pair mixing bijection. The Rust census checks each of the 107 matrices with row count and column count from 0 through 2 and entries in {-1, 0, 1}: preservation holds on the 47 sparse matrices and fails on the other 60 by two standard basis vectors, and on each sparse matrix losslessness on entries in {-1, 0, 1} holds exactly when every column is nonzero (21 hold, 26 fail); each fixed count from 0 through 8 has square different from 8; the census does not claim every integer matrix or every natural number, and calibrated_scale stays in Lean.",
   "statement_sha256": "7ccdee11397818e68b6468fdc40b62eb5b67c5594dfb4bebf7c146d53e62b60a",

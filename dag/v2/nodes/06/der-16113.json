@@ -31,13 +31,13 @@
       ]
     },
     {
-      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "content_sha256": "ce9a5f11c064e380bac0a4904a80f80025ccd21904acd7ccda2d3a520e802028",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "200afad073d426c5ce716d3eccb0ab3071ff292acef3eb2654d256f3d93ef7e0",
+      "content_sha256": "8f2939f84aee537d74d7a295c753b51320acc9f29b63401d66bce4da67c011c3",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_discrete_fisher.md",
       "role": "document_reference"

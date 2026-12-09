@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "28eed7cd59a6ee0e6c709ca297a942fff0162815fdd48a33d57cc03c584fb5fe",
+      "content_sha256": "e6cd2855e5f1e4b6a4f992aaa0f67c6d0ce42943597b8967dfc27700fdb74b36",
       "kind": "local_disk",
       "path": "dag/derivations/integration/benchmarks/2026-11-14_hyp_b1_quotient/WAVE6.md",
       "role": "document_reference"
@@ -37,7 +37,7 @@
       "label": "Formal languages and automata",
       "review_slug": "behavioral-quotient-update-and-closed-carrier-lemmas",
       "role": "primary",
-      "statement_sha256": "7925c4aa831a74da98ed60dcc027ad52935e600aa8c465e622995aa9dfe5ee8e",
+      "statement_sha256": "535a6be5a47aaa4ba9be83d29d92adf97f088e974876eadad8cd6c687eeb1a7e",
       "system": "MSC2020"
     },
     {
@@ -46,13 +46,13 @@
       "label": "Mechanization of proofs and logical operations",
       "review_slug": "behavioral-quotient-update-and-closed-carrier-lemmas",
       "role": "secondary",
-      "statement_sha256": "7925c4aa831a74da98ed60dcc027ad52935e600aa8c465e622995aa9dfe5ee8e",
+      "statement_sha256": "535a6be5a47aaa4ba9be83d29d92adf97f088e974876eadad8cd6c687eeb1a7e",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The source names six update statements covering within-class changes, backward-cone scope, two batch cases, closed carriers and fresh merging.",
-    "reviewed_statement_sha256": "7925c4aa831a74da98ed60dcc027ad52935e600aa8c465e622995aa9dfe5ee8e",
+    "reviewed_statement_sha256": "535a6be5a47aaa4ba9be83d29d92adf97f088e974876eadad8cd6c687eeb1a7e",
     "slug": "behavioral-quotient-update-and-closed-carrier-lemmas",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

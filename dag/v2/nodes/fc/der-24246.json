@@ -24,25 +24,25 @@
       "target": "bin:check_finite_product_fixtures"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "85f8fcc9965a87a96671bcc0a24744bd790c55b9c0a93284ec22948d03de8485",
+      "content_sha256": "aaf220ca7f57720d33d264b176293b0ca0e7976aeff3449167ef9f6bf8f6cc83",
       "kind": "local_disk",
       "path": "dag/derivations/integration/omega_products_2026-11-13/s2/REPORT.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b69e9e6ebefd0e39d1536b708c5a9358b7e1ea1762b8e1cc5604be6e4ca39856",
+      "content_sha256": "42c42beb190a48cfde6149353464c7d2415b4d5b52b744e45f8a2f652e6d3cd3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/finite_product_fixtures.sha256",
       "role": "document_reference"
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
@@ -73,7 +73,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On subsets of the four binary rows, selection, projection, count, sum and keyed minimum agree with an independent enumeration on all 16 inputs. Union and equijoin agree on all 256 ordered pairs.",
   "statement_sha256": "54197c0a38e9306332dcc8dbc19cfbacc0dc711c2df10e60b4df71b44d6da0e2",

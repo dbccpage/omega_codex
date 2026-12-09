@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-36397. Recovered claim (low value): A self-loop u->u is exact only with cochain 0 (p(u)-p(u)=0); reversing an edge forces the negated weight. Legacy source: workflows/wf21_structural_prompt_rewriting/pilots/acset_cochain_rewriting/tests/test_acset_cochain_rewriting.py:test_self_loop_requires_zero_weight. Listed in the legacy claim map legacy_2026-11-10/PFP-56.map.json as PFP-56/self-loop-zero; main carries only a special case or weaker form (DER-214). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "eafa5e263362b40433af9612f5e6cbff5041388cc90c297498a3626a79846c59",

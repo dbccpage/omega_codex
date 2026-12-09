@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "9ebf3d145d3928eeb998bae58c31720fd5ed033fa76227b2a9b09c83f8e64482",
+      "content_sha256": "6a4c7b31b44b44675852e0eae28851fbecd59fc258e758b1c914554651c12101",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-33706. All 156 growth parents in the four pinned total_apart trees are demand-free and their children have at most one demand. There are 134 one-demand children and 22 zero-demand children. A parent with two data and a recorded instance has a one-demand child, refuting the off-viewless per-growth count n. Recovered claim (medium value): Under total_apart, growth from a demand-free state yields at most one demand (sometimes none); refutes per-growth count n off the viewless state. Legacy source: research/two_sided_commitment/receipts/two_sided_commitment.json:Q3,Q7; CLAIM_LEDGER.md:TS-09. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/ts-growth-at-most-one; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "f8a46372016a20c420fdc4dd1528b6cfc3d83746eff4229915e1001920184399",

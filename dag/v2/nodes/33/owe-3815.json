@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Over a linear ordered field K: (a) Farkas: for A in K^{m x n} and b in K^m, either Ax <= b has a solution or there is y >= 0 with yA = 0 and yb < 0, and not both. (b) LP strong duality: if max{cx : Ax <= b} is feasible and bounded, then min{yb : y >= 0, yA = c} is attained with an equal value. (c) Weighted l1 strong duality: min over vertex potentials alpha of sum_e w_e |x_e - (d0 alpha)_e| equals max{<gamma,x> : |gamma_e| <= w_e, d0^T gamma = 0}. Listed in the legacy claim map tfqm_pfprust_2026-11-11/genesis_computation-0.map.json as genesis_computation-0/lp-strong-duality-farkas; main carries only a special case or weaker form (DER-255). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "55631b206fa96b32b2e086a3247ba192ab9a4855a581373e2d7ea7c102ee196f",

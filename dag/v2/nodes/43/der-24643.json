@@ -15,19 +15,18 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5da907f6d32067c07d1e84ef4caf958debc6129a00f489eae95b223186b56379",
+      "content_sha256": "5b63e4538aa68380ff433ae0b3a770799d75d4db3653e81531c07d1ed46de0aa",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/OriginalRationalGates.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f88694fc02e8592bf0320db84e63176b8ecefbf3eae0cd34c17aeb16004768a0",
       "kind": "local_disk",
       "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N013OperatorLiftsTraceMetricsAndRepresentationLimits/Lean4/Lifts.lean",
       "role": "document_reference"
@@ -58,7 +57,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Primary decrease is accepted.",
   "statement_sha256": "29359fc2ce32ce70ee27d29e6385fb8fa08349959b5e6e155095b4131a05eb3a",

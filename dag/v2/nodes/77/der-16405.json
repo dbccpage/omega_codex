@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/PresentationObligations.lean",
+      "file": "fm/lean/Derivations/Reasoning/PresentationObligations.lean",
       "kind": "lean_decl",
       "module": "Reasoning.PresentationObligations",
       "receipt_path": "dag/derivations/integration/shortlist_44/evidence/source_layout/PresentationObligations.json",
@@ -16,25 +16,25 @@
       ]
     },
     {
-      "content_sha256": "769ed584fb911a638bd89779c787625315b0823d0b5b553a2555beb62b4eab99",
+      "content_sha256": "7fa4031b7d0d59a06aee8378119c25ea76079cd4e3876cc07f959f6d676f4d3f",
       "kind": "local_disk",
-      "path": "fm/lean/OmegaCodexEschaton/ThreePointMapInvalidation.lean",
+      "path": "fm/lean/AnomalonCosmos/U0/ThreePointMapInvalidation.lean",
       "role": "secondary_lean_source"
     },
     {
       "content_sha256": "f1bce87d8fee2eeed1275cadce2f38720b6f0f1bb3469f8e24b2b16c452636a6",
       "kind": "local_disk",
-      "path": "fm/lean/OmegaCodexEschaton/ClosureContinuation.lean",
+      "path": "fm/lean/AnomalonCosmos/U0/ClosureContinuation.lean",
       "role": "secondary_lean_source"
     },
     {
-      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "content_sha256": "b2561ae0f7d7167342d4c2b57960b493c5ac76e34596afc50badc828ab3afa51",
       "kind": "local_disk",
       "path": "dag/derivations/integration/shortlist_44/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b1ee4e0bf0f76250f282bc7cae333bd7abe0f65079e2673260a7947b466dc6cb",
+      "content_sha256": "9f37b51cd3e29a66ebe6203cc22b7e3adfefeccc50d5e7eaff67a2a9cbf39839",
       "kind": "local_disk",
       "path": "dag/derivations/integration/shortlist_44/der_16405_common_refinement.md",
       "role": "document_reference"
@@ -42,19 +42,19 @@
     {
       "content_sha256": "b545f03b609a7176d0cceffb51c6fbef98253005f3fc3f57d29642d5da876462",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Closure_Continuation.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Closure_Continuation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "8c56f5324dcaf03ea62d80c24fd524309c1cc363cf91e5530755ac84c926ea85",
+      "content_sha256": "d32462a88a0fa9eff3c34af3c375b252d75c2a663a63201aa2565ad5eebc203b",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/three_point_map_invalidation.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/three_point_map_invalidation.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "885451b0b977519db41ff70231af6bec92189a296596aec472ac30d3bc2a88d3",
+      "content_sha256": "f2ce87fb45c314988a395e8142858b9904ff1cde2e7fc4d992ea2a53ca686b5f",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/closure_continuation.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/closure_continuation.json",
       "role": "document_reference"
     }
   ],
@@ -77,7 +77,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On finite D, let b witness an internal symmetry break between p and q. Every common refinement r splits b’s witness pair, loses that symmetry, has more represented classes than p, and leaves neither a directional residual nor the specified symmetry break from r to q.",
   "statement_sha256": "72fd6d28c37fe15882983c309f00cd4faa4e7cc02d5cea5bb05b17d1c88d1ddb",

@@ -1,19 +1,19 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "content_sha256": "1b199f291b6a1e61871aa005d1413248e78a217175172fdbe5653c81ed32bc83",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_100/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6756d532994eb0351585aace8821073a4380f800789158baa5775e91f24f4f29",
+      "content_sha256": "1fcb02cbc36ca312fcf8b1a0dd41bddd0c438493ccac8ccb90650c1086355d42",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_100/results.json",
       "role": "document_reference"
@@ -37,7 +37,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): Let M be a finite memory machine with state map m : A* -> Q (reachable part) and let T be a finite word transducer (substitution, prefix and suffix constructors). The context w -> T(w) descends to a map on reachable memory states iff no two reachable vertices (q, t, q') of the finite product graph share q and t-run but differ in q'. Then the descended map is the state image map. Otherwise there are two words with the same memory state and different images. The same holds for report profiles (profile_noncongruence). A state action lifts to a word context iff it maps reachable states to reachable states. Listed in the legacy claim map tfqm_pfprust_2026-11-11/finite_automata-0.map.json as finite_automata-0/transducer-context-descent; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "45b473186e77653539bc202826db70dabd69be681dc9a8f50eb4b719f01ce065",

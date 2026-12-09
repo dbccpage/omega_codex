@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/FiniteProductObligations.lean",
+      "file": "fm/lean/Derivations/Reasoning/FiniteProductObligations.lean",
       "kind": "lean_decl",
       "module": "Reasoning.FiniteProductObligations",
       "receipt_path": "dag/derivations/integration/agent3_grade_one/FiniteProductObligations.replay-2026-11-24.json",
@@ -18,11 +18,11 @@
     {
       "content_sha256": "f6f029f73f9ab6ad9d2c51aaf07339dae9e433c0a7cc25ba431dabae5ede6af9",
       "kind": "local_disk",
-      "path": "fm/lean/OmegaCodexEschaton/WindowCapacity.lean",
+      "path": "fm/lean/AnomalonCosmos/U0/WindowCapacity.lean",
       "role": "secondary_lean_source"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -34,21 +34,21 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "c80d658392848dd29251ab68fe678cd205bd4709638eda7d1fc86c8b561e14b8",
+      "content_sha256": "6ab87bce3c83a2b792fb6cb2f2a2fb388737943febf800d0f37d9431602c8e3c",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/der_24263_shared_window_capacity.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "8d810a14c2247861e25bf8cd49f7166ebc128fddba5f676a52c1e2b286db5339",
+      "content_sha256": "a3410e1bd7ad4ce6a58188fe1f04d78b33a3d98f04514e166c341d087c674004",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Window_Capacity.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Window_Capacity.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "9277d490355d54f648e154c64d5694158de2d0560f39b89dfa6500c502008542",
+      "content_sha256": "4badb7e19101971ef83315df439bf23a99ef86adceaeda331adbce560bc54aed",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/window_capacity.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/window_capacity.json",
       "role": "document_reference"
     }
   ],
@@ -71,7 +71,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For every natural B, a function sending every index below B+1 to a value below B takes equal values at two distinct indices below B+1. The proof uses the finite list length bound and requires no choice axiom.",
   "statement_sha256": "6aa143356ef47377f9a2e30fa5eab31cc1cda7f68a23463cdb599232f77fd0c8",

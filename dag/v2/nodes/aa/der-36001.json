@@ -30,7 +30,7 @@
     {
       "content_sha256": "6647e85e7a57d76df2e6cc5a7bbb39feb3c179ec442a65d280e2c88cb5e74e54",
       "kind": "local_disk",
-      "path": "fm/lean/Reasoning/AgentFour/ReportCalculus.lean",
+      "path": "fm/lean/Derivations/Reasoning/AgentFour/ReportCalculus.lean",
       "role": "document_reference"
     },
     {
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The maximum 10 occurs in both [10,9] and [10,2]. Deleting one maximum gives 9 and 2. Equality of the maximum/runner-up pair forces equality of the post-deletion maximum, including tied inputs.",
   "statement_sha256": "fcc91e6020ef012f69688bfc723f682d4c18477e16e6c82d5a7ec4fa8e397890",

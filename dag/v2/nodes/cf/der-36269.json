@@ -72,7 +72,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the original twist program, forgetting the record enables the cycle only at 0 and produces the terminating tape [0,1].",
   "statement_sha256": "9dbc6b5cdd0fb15b1443fa6aea740766fe98e26191bddf899ab5c1eddc5e3ce2",

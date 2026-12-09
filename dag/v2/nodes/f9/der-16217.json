@@ -21,7 +21,7 @@
       ]
     },
     {
-      "bound_sha256": "694cf3e753a89625c55ba305fdcbed7554f93c903e3c1fe1c133bdc4319db886",
+      "bound_sha256": "d70fc1d548953bc14a84b90cb2783acf4fa5873bf5d29868ed3656b5d99ae2eb",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_obligation_derivations.rs",
       "kind": "rust_check",
@@ -35,7 +35,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "a4e543ed8a93a4dfd59d6274dca1d5866824462349ca38f27989cca239844fb1",
+      "content_sha256": "e62188de76255e3fd34e248e13b86ed2b687d29291dd89a6cb1e7009e972ab50",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/geometry.md",
       "role": "document_reference"
@@ -62,7 +62,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Kernel reduction counts the full 144 dephased mass tables and 625 profiles per table. Exactly 480 accepted profiles occur on 24 tables. The constructive prime-field orbit parameterization and its equivalence proof give unique representatives at every prime. The Rust implementation enumerates 6 and 12 inequivalent kernels at three and five sites.",
   "statement_sha256": "bc3b391fd11400e574a6e4a84f57f8d2da1ebe7f4c772b1c0191285325546acd",

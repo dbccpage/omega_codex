@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): With q = exp(i pi/4) ([2] = sqrt2, [3] = 1, [4] = 0) and twice-spin labels {0,1,2}: admissibility, quantum dimensions (1, sqrt2, 1), quantum factorials and the Racah 6j sum are exact in Q(sqrt2) once the square-root prefactor is kept as data; the normalised Ising F-symbols F^{abc}_d[e,f] = (-1)^{(a+b+c+d)/2} sqrt(d_e d_f Delta) * Racah lie in Q(sqrt2), and every F-block is real orthogonal (sum_f F[e,f] F[e',f] = delta_ee'). The raw 6j {0,1,1;1,0,0} needs 2^(-1/4) (squared value sqrt2/2) while F^{011}_0[1,0] = 1. Listed in the legacy claim map tfqm_pfprust_2026-11-11/gauge_field-1.map.json as gauge_field-1/su2-level2-racah-ising-f; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "42738d673def251c70c9f3fca3967575551e067fd58ce6c394b1c5222309f903",

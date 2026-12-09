@@ -5,10 +5,10 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Computation/ModularDigons.lean",
+      "file": "fm/lean/Math/Computation/ModularDigons.lean",
       "kind": "lean_decl",
       "module": "Computation.ModularDigons",
-      "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/ModularDigons.compat-4.33.json",
+      "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/ModularDigons.json",
       "role": "primary_lean_proof",
       "source_sha256": "a91619eedf6cf10d5e45ce2caf13218c84b595fc54e9e8267af489fcd2ef80b7",
       "theorems": [
@@ -22,12 +22,12 @@
       ]
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "bc7e8ff4c10abf6e3210bd1cbcafc17d1747a4ce223a6341d27f09dcd312eeba",
@@ -36,19 +36,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
+      "content_sha256": "8649a52a936a213aa828ed929301ab81122f9caad0d89010bc3a6dce484bd727",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c75983e83b854802e32b863301a2b7b4dec06aec7345f47f380d4bf0d1a93ab0",
+      "content_sha256": "1697f870b115804082098c4cc480f4557ad09ceafebcaba8c2442ec1443b6f34",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16208_modular_digons.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "92f608bd34eb9d96286cd7b43a886a3b65d051d477a6db35502153d8704df62f",
+      "content_sha256": "01bab2a08ff53de81eff754479a7ace23522b807385ed033d8eb18e4ba939cae",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/atlas_summaries/der_16208_modular_digons.md",
       "role": "document_reference"
@@ -76,7 +76,7 @@
     "N26",
     "RT-04"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For every p at least two, a graph with m edges gives m(p-1) digons. On the residue face checker their cost is m(p-2) plus the monochromatic-edge count. At p=2 it is the complement of cut size. The rational dual certificate is in DER-12910. The Rust census checks moduli 2 through 4, vertex counts 0 through 3, every edge list of length 0 through 2 whose endpoints are strictly below that vertex count, and every assignment of that length with each label strictly below the modulus (9648 rows): each such row has face count m(p-1) and unsatisfied-face count m(p-2) plus the monochromatic-edge count, and at p=2 the unsatisfied-face count plus the cut size equals m; that census does not claim every graph or every modulus.",
   "statement_sha256": "e4d094ae9f4620601c46966e51331cac36e00e57d47e6a5d382f3147addf6cda",

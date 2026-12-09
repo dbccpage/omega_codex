@@ -73,7 +73,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The per-hop Boolean slot assignment (false,t h) cancels each hop parity and hence the relabelled holonomy along every walk.",
   "statement_sha256": "6a498dccb206d8a74a17f28480a8cab700bb8019e9ee29216665da4a792854f4",

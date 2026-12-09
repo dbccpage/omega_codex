@@ -76,7 +76,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The instance and rule singleton lists agree on μ₁ and μ₂ and differ in response. Every function equal on equal μ₂ assigns them the same value, so any separator fails to factor through μ₂.",
   "statement_sha256": "75cacb2057dd9b4c1f0d542034b71ddae7a250bb9a44c94785094c2022a7d0fc",

@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Trees",
       "review_slug": "numerical-tree-context-selection",
       "role": "primary",
-      "statement_sha256": "0d1ea3261408caca6feb87d0af19adfd951445f38f3b1f23ee68625af778da59",
+      "statement_sha256": "ac721ff9ba1fc455ce2e5b83b6db547e0ec1e1ad81eb99c67808b872d2e1d03b",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Operads (general)",
       "review_slug": "numerical-tree-context-selection",
       "role": "secondary",
-      "statement_sha256": "0d1ea3261408caca6feb87d0af19adfd951445f38f3b1f23ee68625af778da59",
+      "statement_sha256": "ac721ff9ba1fc455ce2e5b83b6db547e0ec1e1ad81eb99c67808b872d2e1d03b",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "17938d9b318b83f0d2db93e81d7762204e540af6357066cc76ce4d07bfa10cef"
     },
     "rationale": "The original obligation and its recorded result both concern numerical tree context selection.",
-    "reviewed_statement_sha256": "0d1ea3261408caca6feb87d0af19adfd951445f38f3b1f23ee68625af778da59",
+    "reviewed_statement_sha256": "ac721ff9ba1fc455ce2e5b83b6db547e0ec1e1ad81eb99c67808b872d2e1d03b",
     "slug": "numerical-tree-context-selection",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

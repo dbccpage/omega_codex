@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Operads (general)",
       "review_slug": "nullary-substitution-slot-index",
       "role": "primary",
-      "statement_sha256": "02d888d4230066e287a2c3efacfc9fbb54c1c78b783f2e8385c6d14c89584e11",
+      "statement_sha256": "68237f2be3daafc404e3e9c85de917946d64b3c1a9e3a948cc827b6fa4dc6e8a",
       "system": "MSC2020"
     },
     {
@@ -53,14 +53,14 @@
       "label": "Trees",
       "review_slug": "nullary-substitution-slot-index",
       "role": "secondary",
-      "statement_sha256": "02d888d4230066e287a2c3efacfc9fbb54c1c78b783f2e8385c6d14c89584e11",
+      "statement_sha256": "68237f2be3daafc404e3e9c85de917946d64b3c1a9e3a948cc827b6fa4dc6e8a",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "matching_source": "DER-24565",
     "rationale": "Inherited subject classification from discharged source DER-24565.",
-    "reviewed_statement_sha256": "02d888d4230066e287a2c3efacfc9fbb54c1c78b783f2e8385c6d14c89584e11",
+    "reviewed_statement_sha256": "68237f2be3daafc404e3e9c85de917946d64b3c1a9e3a948cc827b6fa4dc6e8a",
     "slug": "nullary-substitution-slot-index",
     "status": "CURRENT",
     "topic_review": "identical-claim-text"

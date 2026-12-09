@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Computation/WitnessedOccurrenceCost.lean",
+      "file": "fm/lean/Math/Computation/WitnessedOccurrenceCost.lean",
       "kind": "lean_decl",
       "module": "Computation.WitnessedOccurrenceCost",
       "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_witnessed_occurrence_cost_verification.json",
@@ -37,7 +37,7 @@
       ]
     },
     {
-      "content_sha256": "6daebe0ea0acdc3ba8fc4e066bfe6d1efad421c0668c395f3dda7c1c35b04d27",
+      "content_sha256": "65c6220931c6532ce5d97a6b55b2f517b0bb48584867e3bcd6698cbb627176c1",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44985_witnessed_occurrence_cost.md",
       "role": "document_reference"
@@ -51,7 +51,7 @@
     {
       "content_sha256": "fd76a91ecf36dc2c5a5953760893ee12111ce74b2b5f61b4fe289a878c1aabb0",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Witness_Erasure_and_Budget.md",
       "role": "document_reference"
     }
   ],
@@ -59,7 +59,7 @@
   "claim_role": "characterization",
   "code": "COMP-WITNESSED-OCCURRENCE-COST-AND-ERASURE",
   "defines_terms": [],
-  "gate_status": "NEEDS_RE_REVIEW",
+  "gate_status": "APPROVED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -78,7 +78,7 @@
     "N01",
     "N21"
   ],
-  "revision": 8,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/WitnessedOccurrenceCost.lean (core-only Lean 4.33.0, 22 public theorems, 11 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): (1) zero-axiom equivalence pequalsnp_iff_second_end_erasure between PEqualsNP and polynomial decidability under bounded second-end erasure; (2) grammar_vs_output_length_charge_separation holding run charge fixed at output length while fnModel satisfies PEqualsNP and oOutLenModel diagOracle refutes it; and (3) three-target symmetry separation (FibreDecision, IsSection, IsEquivariantSection) distinguishing forgotten-base Bool -> Unit (2 sections, 0 swap-equivariant) from the actual punctured-Fano boundary projection (10 colorings -> {000, 111}, 0 fixed colorings, 25 sections, 5 global-flip-equivariant sections, fano_boundary_projection_equivariant_sections). Scope: leaves OWE-51 OPEN.",
   "statement_sha256": "26623efe0d51e889ad7e7b3ae45308cd321bc9f42d6603ffe0ade4d46f682835",

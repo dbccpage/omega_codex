@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): sufficient(Q,A) agrees with brute-force policy existence on all 585 cases: 0..3 presentations, 2 labels, all action subsets of {0,1} including empty. Legacy source: tests/test_finite.py:test_fiber_criterion_exhaustive_policy_enumeration. Listed in the legacy claim map legacy_2026-11-10/CW-05.map.json as CW-05/policy-criterion-exhaustive-585; main carries only a special case or weaker form (code/rust/src/checks/checks_g06/src/acquisition_minimax.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "efe07f6cdee2b331d3978c9d442c32012007c2091d4fbc2d8b921f2db698c745",

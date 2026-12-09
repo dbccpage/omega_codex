@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "cd15ab5ccd231d50e6d8c5b7b0a8dd92cf08d2cba028d21e9d8191e8f8ec15a6",
+      "content_sha256": "3aed688280e26fe895f4cb080c4597f7792491606a8b8c0c215c41b4e426742e",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0537_wdp_pointed_apartness.md",
       "role": "document_reference"

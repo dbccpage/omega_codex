@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-36024. Recovered claim (low value): R_eps policy: Phi<=eps and Gamma<=eps gives ratio 0; at Phi=1/4000, Gamma=1/2000, eps=1/1000 the policy ratio is 0 while the exact Gamma/Phi=2, so passing a policy ceiling <2 gives no exact ceiling. Legacy source: papers/non_pfp/070_operator_proposal_layer_for_finite_l1_obstruction_systems/operator_proposals.md:sec 3; papers/non_pfp/008_observer_robust_control_of_obstruction_diagnostics/observer_control.md:sec 3. Listed in the legacy claim map legacy_2026-11-10/PFP-14.map.json as PFP-14/tolerance-ratio-policy-gap; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c5541ee7624703986c6dbfd1a69d5e14a2fa2e29df4075f76cd9f4cf6b68d9cf",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Named space (carrier<=3, <=3 directed edges, 6 laws): un-oriented min bill 7, oriented min 8; oriented minimum retains two classes (irreflexive, asymmetric). Legacy source: research/priced_admissions/priced.py:orientation_report,_minimum; receipts/priced_admissions.json. Listed in the legacy claim map legacy_2026-11-09/L57-research-16.map.json as L57-research-16/pa-orientation-minimum; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "bf17d912c13e9ff89c068e95e815dd95a95cc533d7e3007b87953833e187fd26",

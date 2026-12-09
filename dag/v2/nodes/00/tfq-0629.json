@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/AdmissionCount.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/AdmissionCount.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.AdmissionCount",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_admission_count_verification.json",
@@ -35,7 +35,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -43,21 +43,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d0818433bb3b97d58b482efcf21f5c79272b272f3c943451ce946dfdfc0ac7d5",
+      "content_sha256": "9d29a80c410e8dc17a4c2f16bfdbafd32fc36019c6a8055699a8a63f0fd77cbf",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0629_wdp_gb04_admission_count_aggregate_monotonicity.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d41023227c7cf783d8304b7503a74245741639fe916364740fb9b99df787e922",
       "kind": "local_disk",
-      "path": "code/rust/wdp_genesis_bridges/admission_count.rs",
+      "path": "code/rust/src/wdp_genesis_bridges/admission_count.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -95,7 +94,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp gb04 admission count aggregate monotonicity formalizes exact relations verified by Lean theorems every_step_potential_upper, every_step_mass_monotone over declared finite carriers.",
   "statement_sha256": "4e3a6b2de63dad952825a4169fa6e79c835d91d5203e4458ed496da780895865",

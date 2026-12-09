@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-36029. Recovered claim (low value): Replacing reports c by fitted Bs makes quotient cost 0 by construction but does not make the original reports consistent; it changes the problem. Legacy source: papers/pfp/001_pfp_discrete_cochain_retraction_and_toy_involutions/paper.md:Sec 2. Listed in the legacy claim map legacy_2026-11-10/PFP-16.map.json as PFP-16/report-replacement-changes-question; main carries only a special case or weaker form (DER-215). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "476ae6022fb461758375788dd5dfa5f3ba0f383edec2447b2db02f1b4b9d6429",

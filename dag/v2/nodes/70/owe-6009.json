@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Frontier conjecture: the description/interpreter distinction is a Primitive Difference; needs a denotational bridge with an operationally effective non-identification. Legacy source: paper/primitive_interpreter_boundary.md:I5; InterpreterBoundary.openDenotationalBridge. Listed in the legacy claim map legacy_2026-11-09/L57-paper-misc.map.json as L57-paper-misc/interpreter-boundary-is-pd-open; main carries only a special case or weaker form (fm/lean/Studies/InternalMetatheory.lean (InterpreterBoundary docstring)). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "7fc2b808cd4038bff7e481e6dff248d339989c7d69e73109d5559de4dc86dbf0",
@@ -37,7 +37,7 @@
       "label": "Formal languages and automata",
       "review_slug": "description-interpreter-nonidentification-primitive-difference-question",
       "role": "primary",
-      "statement_sha256": "067212f977ca2f2cc494458af916faa2630ecd0f64421ea1463a07198f33166e",
+      "statement_sha256": "7fc2b808cd4038bff7e481e6dff248d339989c7d69e73109d5559de4dc86dbf0",
       "system": "MSC2020"
     },
     {
@@ -46,7 +46,7 @@
       "label": "Epistemology",
       "review_slug": "description-interpreter-nonidentification-primitive-difference-question",
       "role": "secondary",
-      "statement_sha256": "067212f977ca2f2cc494458af916faa2630ecd0f64421ea1463a07198f33166e",
+      "statement_sha256": "7fc2b808cd4038bff7e481e6dff248d339989c7d69e73109d5559de4dc86dbf0",
       "system": "PhilPapers"
     },
     {
@@ -55,13 +55,13 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "description-interpreter-nonidentification-primitive-difference-question",
       "role": "secondary",
-      "statement_sha256": "067212f977ca2f2cc494458af916faa2630ecd0f64421ea1463a07198f33166e",
+      "statement_sha256": "7fc2b808cd4038bff7e481e6dff248d339989c7d69e73109d5559de4dc86dbf0",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The proposed primitive distinction requires a denotational correspondence and an operational reading that distinguishes the two roles.",
-    "reviewed_statement_sha256": "067212f977ca2f2cc494458af916faa2630ecd0f64421ea1463a07198f33166e",
+    "reviewed_statement_sha256": "7fc2b808cd4038bff7e481e6dff248d339989c7d69e73109d5559de4dc86dbf0",
     "slug": "description-interpreter-nonidentification-primitive-difference-question",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

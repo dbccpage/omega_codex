@@ -3,11 +3,11 @@
     {
       "content_sha256": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
       "kind": "local_disk",
-      "path": "fm/lean/Math/Computability/NormalFormsCore.lean",
+      "path": "fm/lean/nf/NormalFormsCore.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "integer-observer-kernel-translation-invariance",
       "role": "primary",
-      "statement_sha256": "4240308580b34d10382e1fb6f804e693ba6b208a632701c72d37665ccb7ea85e",
+      "statement_sha256": "d81a6b829fc1927b6421777d0235f859d2046a9cf70690a947ae3bb2ff5115c7",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Set theory",
       "review_slug": "integer-observer-kernel-translation-invariance",
       "role": "secondary",
-      "statement_sha256": "4240308580b34d10382e1fb6f804e693ba6b208a632701c72d37665ccb7ea85e",
+      "statement_sha256": "d81a6b829fc1927b6421777d0235f859d2046a9cf70690a947ae3bb2ff5115c7",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "eecbe7d377459f135e229ac5228a85d41baeda3d1f6d902f4632d2c94a66271e"
     },
     "rationale": "Adding a vector in the kernel of the stated two-by-three matrix preserves both reported coordinates.",
-    "reviewed_statement_sha256": "4240308580b34d10382e1fb6f804e693ba6b208a632701c72d37665ccb7ea85e",
+    "reviewed_statement_sha256": "d81a6b829fc1927b6421777d0235f859d2046a9cf70690a947ae3bb2ff5115c7",
     "slug": "integer-observer-kernel-translation-invariance",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

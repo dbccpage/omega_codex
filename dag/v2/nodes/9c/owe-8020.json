@@ -1,15 +1,15 @@
 {
   "artifacts": [
     {
-      "content_sha256": "fa1b00953fa2e5818d6d4dbc110b54bed5f0a987936dfe8e1623f673f20a0258",
+      "content_sha256": "99d77d6cc7ee68201c00a123834cd52cc2377dd04738128a274da2583a43597f",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10531_research_dossiers.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The container-review narrative, quantum-round essays, proposal notes, large-archive custody notes, and measured rates in the minimum-card note are not finite Bool or Int identities in CognitiveWarfare.ResearchDossiers. The card cost identities are DER-10533. The coboundary obstruction stays at DER-52. The query budget stays at DER-152. Repair prose stays at OWE-8015.",
   "statement_sha256": "44127ffba1cd6b8c42e6a292e8bbc2b8dd7f970a71e75d000c78c2cc8c553604",

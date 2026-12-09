@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Computation/CostModelIndependence.lean",
+      "file": "fm/lean/Math/Computation/CostModelIndependence.lean",
       "kind": "lean_decl",
       "module": "Computation.CostModelIndependence",
       "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_cost_model_independence_verification.json",
@@ -47,7 +47,7 @@
       ]
     },
     {
-      "content_sha256": "ca92931281f8a07da94f34d06d42549eca2e368a5f710364b55a07a77635f467",
+      "content_sha256": "cd525b5cb1609ccbb006de9fe6e1c5ff15ead4f5ef8d5432c703bcd5ab4f9446",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44981_cost_model_independence.md",
       "role": "document_reference"
@@ -63,7 +63,7 @@
   "claim_role": "countermodel",
   "code": "COMP-COST-MODEL-INDEPENDENCE-BOUNDED-ORACLE",
   "defines_terms": [],
-  "gate_status": "NEEDS_RE_REVIEW",
+  "gate_status": "APPROVED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -83,7 +83,7 @@
     "N01",
     "N21"
   ],
-  "revision": 8,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/CostModelIndependence.lean (core-only Lean 4.33.0, 23 public theorems, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): constructs a finite-AST adaptive bounded-query oracle algebra OProg satisfying the CostModel size law, static per-program query budget, and exact query locality (evalWithLog_size_law, queries_le_budget, evalWithLog_agree) and instantiating CostModel, PairLen, Projection, and PairTransport over tpair for every oracle O. For every O, searchLang O lies in NP (oModel O) tpair (searchLang_in_NP). Using total coding/decoding (decode_encodeOProg) and constructive pigeonhole choice (firstUnqueried_some), stage diagonalization constructs a single computable oracle diagOracle (diagOracle_eq_stage) such that no OProg decides searchLang diagOracle (no_oprog_decides_diag, searchLang_not_in_P_diag, diag_not_PEqualsNP). Paired with fnModel_PEqualsNP (DER-191), PEqualsNP is independent of the four abstract PolyTimeClasses structures (pequalsnp_independent_of_costmodel_laws). Scope: bounded-query-per-program oracle algebra, not full unbounded-loop oracle Turing machines on StandardTapeClasses; OWE-51 stays open.",
   "statement_sha256": "fe8233360c3f8b79092da73db243da5f89f339ef1692dbb5b2deb158941665d2",

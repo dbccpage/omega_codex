@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/SourceReadouts.lean",
+      "file": "fm/lean/Derivations/Reasoning/SourceReadouts.lean",
       "kind": "lean_decl",
       "module": "Reasoning.SourceReadouts",
       "receipt_path": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
@@ -16,19 +16,19 @@
       ]
     },
     {
-      "content_sha256": "1cc89cf857b77710925e30e1707c5d46b1e098a7cf49efe1d58dc79f16fe7c00",
+      "content_sha256": "69d080be6534a006d7498dcd58e6ed3eeda779432ac1595f6ff08e865951a9a6",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent4_source_readouts/results.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c41873cc76594248415b4ded39a169b9882b303334cfbfcf992b2b5aff8158ea",
+      "content_sha256": "e117d29ab8ef356516132727632d89ed3ca81c044a6bfb3c65f22b8cdd400a6c",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent4_source_readouts/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e0436aee9c608983f42483594ef332d54ca17d2e5f8704a93e44e4633dcafa17",
+      "content_sha256": "f3bef18b43c774ea7154a5f19acdc15efc1b0b7b57722d8313139e41db9c610e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/units/PFP-05.map.json",
       "role": "document_reference"

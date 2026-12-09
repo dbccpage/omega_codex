@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "f30aa1ab23c3661919aac148cb97600c6a17fb985f049df852564023932d3f73",
+      "content_sha256": "de7320eddcc580740322f6ba69a90e63622cdc6e0a808bfbf71f57c8ec774a3f",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/gaussian_weight_width/README.md",
       "role": "document_reference"

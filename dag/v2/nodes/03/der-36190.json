@@ -72,7 +72,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The ordered and transport coefficient constructions agree at all Pair4 entries of the chain, square and star fixtures on the stipulated move and sign conventions.",
   "statement_sha256": "aefed5d25817691005d98dfafceed68353bd803d62127bb4bcd6c8820947511c",

@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/PrimitiveTermsFloor.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/PrimitiveTermsFloor.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.PrimitiveTermsFloor",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_primitive_terms_floor_verification.json",
@@ -30,7 +30,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -38,12 +38,12 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "bound_sha256": "f14c4e2e3f7a5ae52a13b5002a8fb6e99e62f0326b3f36c08bfee5420f2a3cc2",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a84cf8949725f948029a1d4e0d21d470ffe7b3738064b6e3d93d5b0db3273a79",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/floor.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_floor"
+      "target": "file:floor"
     },
     {
       "content_sha256": "8493f537d0daddcc1256118004454e189f84bece842fc102286c0a784fc38dd0",
@@ -52,21 +52,20 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a236b2c947c7351832fce4f6c0354cdd07c72a72ad4e30c03a4fe7e40165b7b5",
+      "content_sha256": "34e52451951e72f8c308344e27bc0e42519618021666549f9fd79da6b8eab8e8",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0630_wdp_gb05_primitive_admission_floor_subsingleton_refusal.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "702e2e2a115d47e19b7799556cb7c4b4d8e644806735c32530f0493ae9706525",
       "kind": "local_disk",
-      "path": "code/rust/wdp_genesis_bridges/primitive_floor.rs",
+      "path": "code/rust/src/wdp_genesis_bridges/primitive_floor.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -103,7 +102,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp gb05 primitive admission floor subsingleton refusal formalizes exact relations verified by Lean theorems endpoints_apart, no_cut_on_subsingleton over declared finite carriers.",
   "statement_sha256": "980e1aee7db363cee5cef04a0d2534b4a6be136dd29f0d70c7bca9b926d7612d",
@@ -132,7 +131,7 @@
     "comparison": {
       "basis": "shared-lean-declarations",
       "dag_id": "DER-45",
-      "statement_sha256": "8f6f6d1483d5bfcb566ab5996d8f45ecabd8a9372ac8dbb9a65d52880d8ab375"
+      "statement_sha256": "c22b99c5ba044645df501f1abb6dba7b6c3c90a561a3a96b1affdbb510eb472b"
     },
     "rationale": "An exhibited cut brings endpoints related by an irreflexive relation, so they differ. A subsingleton then gives a contradiction.",
     "reviewed_statement_sha256": "980e1aee7db363cee5cef04a0d2534b4a6be136dd29f0d70c7bca9b926d7612d",

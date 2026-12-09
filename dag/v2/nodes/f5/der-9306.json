@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3DischargeFourth.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3DischargeFourth.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3DischargeFourth",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_fourth.json",
@@ -44,7 +44,7 @@
       "target": "test:h3_discharge_fourth"
     },
     {
-      "content_sha256": "eb79c844ba477931e4e6556fadd9a7bf2371afabbf0bf3f3c8af4d5e477f6ef8",
+      "content_sha256": "ed7f250daebe303f3cb7744073c4b8cd569bd894a497283d2faa709358b295b9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9306_fourth.md",
       "role": "document_reference"
@@ -72,7 +72,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the fourth pin carrier, the free count plus the bra count equals r plus 2, and the bra-once shift is a bijection on indices up to r. Lattice paths to (i, j) equal the binomial count choose(i+j, i). The sum of 2^k from 0 through 100 equals 2^101 minus 1, by the closed recurrence. Task: count sequences by the recurrence. Comparison class: lattice paths and the powers of two through round 100. Cost: the path count and the summed powers. Historical helper declarations are not restated one by one.",
   "statement_sha256": "07cc61e244a9738b33f9d81f2353063337b031110ad82d95c850fc19752cea69",

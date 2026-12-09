@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/Observer.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/Observer.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.Observer",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_observer_verification.json",
@@ -31,7 +31,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -39,21 +39,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "cbb8b9b8ce0cc4567a3f37a27a06d0707e2833fdafad8ac69e70786070ee27be",
+      "content_sha256": "d5a44ec9b3b435ae4d35d0214a6fa2cccb69318b696a0b413230b424a81e2d0f",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0591_wdp_ch14_self_reference_awareness_boundary.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "effdb6da23910ee4c4119d00fbafa74bb1e71829f09f1c4de8065a2780e75ea9",
       "kind": "local_disk",
-      "path": "code/rust/wdp/chapters/ch14_self_reference.rs",
+      "path": "code/rust/src/wdp/chapters/ch14_self_reference.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -90,7 +89,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Presentation blind spots force evaluator invariance on undistinguished state pairs.",
   "statement_sha256": "7a91dffb945e2e5e16a51dd80de9c050ec29376ddc5d471865fa91b47fc3e243",

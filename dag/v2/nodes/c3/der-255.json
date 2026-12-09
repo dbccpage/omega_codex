@@ -115,7 +115,7 @@
       "target": "test:test_gamma_reconciliation"
     },
     {
-      "bound_sha256": "5a4882d41bfc570d570a899245578571caa828707f65914bbcdf4636e552caa8",
+      "bound_sha256": "20af4414a71fc56f558cbafbe6f1712bc501d24697e970ecce20c2c1eafebeb0",
       "crate": "checks_g06",
       "file": "code/rust/checks/checks_g06/tests/test_gamma_reconciliation_mutations.rs",
       "kind": "rust_check",
@@ -123,7 +123,7 @@
       "target": "test:test_gamma_reconciliation_mutations"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -161,7 +161,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/GammaReconciliation.lean (core-only reconstruction of TFQM@127b1519:code/rust/src/functional/gamma_reconciliation.rs and residual_splitting.rs and PFP@8050c66:code/rust/core_functional/src/gamma_reconciliation.rs, residual_splitting.rs, core_solvers/src/solver_cohomology_splitting.rs, core_wdp/src/solver_of_solvers.rs and tests/core_wdp/derivation_controls/wdp_repair_policy.rs; Int carrier at common denominator scale, rational data only, no real-valued reading). (1) Gamma reconciliation for D (m x n), A (m x k), weights w: a dual z in the weight box with A^T z = 0 bounds ||Dx + Au||_{1,w} below by <z, Dx> for every u (quotient_dual_bound); if every sign vector s has a vertex extension (box, A^T z = 0, D^T z = D^T(w o s)) then Gamma_raw(x) is the attained minimum Gamma_quot(x) at every x (vertex_table_sufficiency, vertex_table_raw_eq_quot); a Farkas certificate (upper, lower >= 0, upper - lower + A lam + D mu = 0, w.(upper+lower) + <mu, D^T(w o s)> < 0) gives the explicit gap ||Dx + Au|| < ||Dx|| at x = -mu, u = -lam (farkas_value_gap) and is excluded by any vertex extension (farkas_excludes_extension); zero-test gap, zero tests agree iff im D cap im A = 0 (zero_tests_agree_iff), raw descent (D d0 = 0) and quotient descent (D d0 = A G). Fixtures: duplicated repair raw 2 vs quot 1 and 5 vs 3 for weights (2,3), the source Farkas certificate replayed, no complete table (dup_no_vertex_table, from sufficiency and the gap); the opposite repair table is complete (opp_raw_eq_quot); box and annihilation are each needed. (2) Residual splitting: column masses sum_i w_i|L_ij| <= N w_j give ||Ly||_{1,w} <= N||y||_{1,w}; from c x - L x = d0(Px) and L d0 = 0, c Phi1(x) <= ||Lx|| <= N ||x - d0 a|| for all a (residual_sandwich); the condition im C in im d0 is needed (sandwich_needs_image: C + L = I, CC = C, L d0 = 0 alone fail); on the diagonal line in Q^2, ||L_H|| = |H| + |H - 1| >= 1 with equality iff 0 <= H <= 1, H = 2 gives 3 attained at e1, the weighted example gives 7, and the swap transports H = 0 to H = 1. (3) No contractive complement of span(1,1,1) in Q^3: the 13 rows of the source imply 4s <= 3T, so every tau < 4/3 is infeasible (four_thirds_relaxation, no_contractive_complement_line3), the floor 4/3 holds at every scale (four_thirds_floor) and is attained; the all-ones certificate replays as data (farkas13_replays). (4) Closure premium on the filled triangle 012 with pendant cycle 0-3-1, weights (1,1,1,5,5), omega = (-1,0,0,1,1): v* >= 4 through weak_duality_of_box_cocycle (premium_span_lower), v_closed >= 16/3 over closed residuals (premium_closed_lower), both attained, premium 4/3 (closure_premium at scale 3: 12 vs 16). (5) Repair policy: on Nat strict decrease terminates; the one-cell run 2^-n is accepted by the strict-decrease gate at every step and has no uniform positive decrement (one_cell_no_uniform_decrement, every epsilon); on the filled triangle with gauge repairs Phi1 = |d1 x| (tri_phi), and strict_decrease_does_not_terminate states that the iterates delta_n = 2^-n(1,1,0) (at scale 2^N, n <= N) have Phi1(delta_n) equal to the run value 2/2^n as an attained minimum, positive at every step, every step accepted, and the values fall below every epsilon = p/q > 0 (termination read as a finite accepted run reaching Phi1 = 0); a coboundary edit keeps Phi1 = 2 while raw l1 goes 2 -> 12, so the gate refuses it. Rust (code/rust/src/checks/checks_g04/src/bin/check_gamma_reconciliation.rs, reusing phi1/solve_exact/rank_exact as ported in code/rust/src/checks/checks_g04/src/exact.rs): exact replays of all certificates above plus the review counterexample (v* = v_closed = 3, b1 = 2), the bowtie with one lobe filled (Phi1 = 6, v* = 3) and a 13-edge carrier with d1 omega != 0 and zero premium. Status labels: the solver labels ExactRepair / ClosedResidual / ActiveClosureFailure compare v* and v_closed; the DER-54 classifier labels test d1 omega = 0 and membership in im d0; the repair-policy test uses ActiveClosureFailure for Gamma2 > 0; these are different predicates. Restated: the sandwich carries the image condition and does not use CC = C; only the sufficiency direction of the vertex criterion and the certificate-to-gap direction are theorems. OPEN/OWED: the necessity direction (Farkas lemma), LP strong duality, the LP4 H-parametrisation in Q^3, the window lift, the 30-edge carrier.",
   "statement_sha256": "1bd29704e027a619c27135c3343858257fbd3bf2ce1c76238966e630c82a5032",
@@ -173,7 +173,7 @@
       "label": "Combinatorial optimization",
       "review_slug": "weighted-l1-quotient-certificates-and-residual-splitting-controls",
       "role": "primary",
-      "statement_sha256": "08dad6ebf6ca3b55db7001d585c0bdbda3eef90db8a093057b05d58fde30f31e",
+      "statement_sha256": "1bd29704e027a619c27135c3343858257fbd3bf2ce1c76238966e630c82a5032",
       "system": "MSC2020"
     },
     {
@@ -182,7 +182,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "weighted-l1-quotient-certificates-and-residual-splitting-controls",
       "role": "secondary",
-      "statement_sha256": "08dad6ebf6ca3b55db7001d585c0bdbda3eef90db8a093057b05d58fde30f31e",
+      "statement_sha256": "1bd29704e027a619c27135c3343858257fbd3bf2ce1c76238966e630c82a5032",
       "system": "MSC2020"
     },
     {
@@ -191,13 +191,13 @@
       "label": "Inequalities in real analysis",
       "review_slug": "weighted-l1-quotient-certificates-and-residual-splitting-controls",
       "role": "secondary",
-      "statement_sha256": "08dad6ebf6ca3b55db7001d585c0bdbda3eef90db8a093057b05d58fde30f31e",
+      "statement_sha256": "1bd29704e027a619c27135c3343858257fbd3bf2ce1c76238966e630c82a5032",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Dual box and sign-vertex terms give sufficiency and exact lower bounds. The named residual and contractive examples test their distinct hypotheses.",
-    "reviewed_statement_sha256": "08dad6ebf6ca3b55db7001d585c0bdbda3eef90db8a093057b05d58fde30f31e",
+    "reviewed_statement_sha256": "1bd29704e027a619c27135c3343858257fbd3bf2ce1c76238966e630c82a5032",
     "slug": "weighted-l1-quotient-certificates-and-residual-splitting-controls",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

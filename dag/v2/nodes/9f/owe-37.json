@@ -70,7 +70,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-11300",
       "edge_note_sha256": "0cdd2f2137997038e58c0ab89af8f731e06bd0c17ac9de627d42d2c1d15c7309",
-      "statement_sha256": "efe1ae03e8e677a9df2cef892db334718fafe5d2a61d1ef57b8e1d4f93c131b6"
+      "statement_sha256": "8869142800a46c020652256ffdbca14649205f2f898da9083b4dc881c62c26f5"
     },
     "rationale": "The recorded discharge has the factor two and common minimizers on the complete graph under antisymmetry. For general tables the two objectives share a potential in the pointwise identity.",
     "reviewed_statement_sha256": "f234bbd430b02f7f34561c03bfc61fe80db4985845e4b88921a6a66aa1b9427e",

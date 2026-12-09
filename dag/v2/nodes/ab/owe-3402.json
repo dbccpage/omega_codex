@@ -3,11 +3,11 @@
     {
       "content_sha256": "502c29a079f2392e45a227407cf294c8e2eef41641ff174c77c8807c3181e35b",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Operads (general)",
       "review_slug": "rees-relation-substitution-congruence",
       "role": "primary",
-      "statement_sha256": "4f6e383bf1f9753c1eabd009cfe09631892d67b95925cff29fd1f5bfbb6f8ccd",
+      "statement_sha256": "634bcdec16dc2be21860b8e9c3ed299ddf741eacd4a4abea192775e8ae189022",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "General algebraic systems",
       "review_slug": "rees-relation-substitution-congruence",
       "role": "secondary",
-      "statement_sha256": "4f6e383bf1f9753c1eabd009cfe09631892d67b95925cff29fd1f5bfbb6f8ccd",
+      "statement_sha256": "634bcdec16dc2be21860b8e9c3ed299ddf741eacd4a4abea192775e8ae189022",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "dffc55c6c7d696146883c97b1889c9bfc75320586131210914b59aae0fdf71c2"
     },
     "rationale": "The original obligation and its recorded result both concern rees relation substitution congruence.",
-    "reviewed_statement_sha256": "4f6e383bf1f9753c1eabd009cfe09631892d67b95925cff29fd1f5bfbb6f8ccd",
+    "reviewed_statement_sha256": "634bcdec16dc2be21860b8e9c3ed299ddf741eacd4a4abea192775e8ae189022",
     "slug": "rees-relation-substitution-congruence",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

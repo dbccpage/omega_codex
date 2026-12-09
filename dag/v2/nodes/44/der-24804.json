@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/SmallMatrixFixtures.lean",
+      "file": "fm/lean/Math/LinearAlgebra/SmallMatrixFixtures.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.SmallMatrixFixtures",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/SmallMatrixFixtures.replay-2026-11-24.json",
@@ -16,13 +16,13 @@
       ]
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "eeff58f2f0990c3b921260528be003e4e5396142fe1b46d7f9eb84d819218c37",
+      "content_sha256": "e39d73049c26a0b89b5a871548ff296eb417218f41eadf14c70365028791e17e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_04_anom_quantum_physics.md",
       "role": "document_reference"
@@ -38,7 +38,7 @@
   "claim_role": "countermodel",
   "code": "INTAKE-RESULT-4804",
   "defines_terms": [],
-  "gate_status": "NEEDS_RE_REVIEW",
+  "gate_status": "APPROVED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Transpose map is not CP: exact Choi PSD test refuses it with a replayed negative vector.",
   "statement_sha256": "070c577028b83d5df6cb8ec199e7ee20397e25dfb6e2f65b84d3e9247ecba321",

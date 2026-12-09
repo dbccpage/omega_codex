@@ -49,7 +49,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -57,21 +57,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f7e51657bfeaa4ef210933fabc9a74ca9b4d113eb0b26f5528f9eb548de18c29",
+      "content_sha256": "e90b5b13661d022d503f1096b0dc59cf92e26c3f897401a1d15908ac141a5a09",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0547_wdp_trichotomy_bounds.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "1869587e72dab834b868c7889eaba6fd0810657908dff8c7786d52ac32853907",
       "kind": "local_disk",
-      "path": "code/rust/wdp/obstruction.rs",
+      "path": "code/rust/src/wdp/obstruction.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -108,7 +107,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On a degree-1 cochain window, cochain difference classes are evaluated through primal L1 quotient repair cost Phi1 and coboundary obstruction charge Gamma2. Every cochain signature $(\\Phi_1, \\Gamma_2)$ falls into exactly one of three diagnostic categories.",
   "statement_sha256": "5a3fe47c92ee4e6d5e437cf422c3b8a5188439d0fad014e9f2461ad292831020",

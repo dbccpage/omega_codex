@@ -1,19 +1,19 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "content_sha256": "1b199f291b6a1e61871aa005d1413248e78a217175172fdbe5653c81ed32bc83",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_100/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6756d532994eb0351585aace8821073a4380f800789158baa5775e91f24f4f29",
+      "content_sha256": "1fcb02cbc36ca312fcf8b1a0dd41bddd0c438493ccac8ccb90650c1086355d42",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_100/results.json",
       "role": "document_reference"
@@ -37,7 +37,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): A rotation R in SO(3,Q) lifts to a rational unit quaternion exactly when its spinor norm class (the norm of its Rodrigues quaternion modulo rational squares) is 1, and then the lift is +-q. In the octahedral group O (24 rotations) exactly the 12 with even permutation part (the tetrahedral group) lift, the other 12 have class 2, and the class is multiplicative mod squares; the quarter turn about z needs sqrt 2 and the cos 3/5 rotation needs sqrt 5. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-0.map.json as fermion_lie-0/spinor-norm-rational-lift; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "dcfa9233fc84205bfd9abd0493a1f0fe8dc7233e802d93f9b2595bbddf41e876",

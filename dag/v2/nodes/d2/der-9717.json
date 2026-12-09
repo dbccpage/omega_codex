@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/LggrRecovery/Batch01/HostRule.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/Batch01/HostRule.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrRecovery.Batch01.HostRule",
       "receipt_path": "dag/derivations/integration/lggr_recovery_batch_01/host_rule/evidence/execution/lean_receipt.json",
@@ -20,22 +20,21 @@
       ]
     },
     {
-      "bound_sha256": "664c82dfcafc8a9b098d27d131477d8ae1c0bacc5ab057179e766110183a0f0a",
+      "bound_sha256": "669925b612fc9e21de38134f723b0c6ab6a7b871a51ec21e49902f301880933d",
       "crate": "checks_g05",
       "file": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_batch01_lean.json",
       "role": "rust_check",
       "target": "test:test_lggr_batch01_lean"
     },
     {
-      "content_sha256": "9a1e33f455d6e3b8f2d9b3acbf1f3d7fa18a67cfed3ef4dbe4edfc5e9f7236eb",
+      "content_sha256": "97c5baf51f85cc89141ba1a2ca7a355ae3a002a98ac338fe8056814f0a5f2f64",
       "kind": "local_disk",
       "path": "dag/derivations/integration/lggr_recovery_batch_01/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a3acafa23e084efe72b4c0f82fb20525c9d151ed921ee78b7e74ce33f34d3b43",
+      "content_sha256": "b57b286d4d782d6efe5ad2220dcebfc0febb1b424d26bcf9c02f9c4e57d8b60f",
       "kind": "local_disk",
       "path": "dag/derivations/integration/lggr_recovery_batch_01/host_rule/review.md",
       "role": "document_reference"
@@ -45,7 +44,7 @@
   "claim_role": "characterization",
   "code": "LGGR-BATCH01-HOST-RULE",
   "defines_terms": [],
-  "gate_status": "APPROVED",
+  "gate_status": "LEGACY_UNATTESTED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -63,7 +62,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/LggrRecovery/Batch01/HostRule.lean (LGGR-C32 to LGGR-C34 on a finite hypothesis list; no imports). The host accepts when every survivor passes, rejects when every survivor fails and defers on a mix. When the true hypothesis is in the declared space and the observations are its own predictions, accept never lands on a failing system and reject never on a passing one (host_sound_in_model); for the witness space with predictions [[1],[0]], verdicts [true, false] and observation (0, 1) the host accepts a failing system (host_false_accept_out_of_model); for a nonempty survivor list the verdict pairs vanish exactly when the verdict is resolved (verdict_pairs_zero_iff_resolved); filter helpers filter_false_of_nil, filter_nil_of_false. An empty survivor list is a model mismatch, not a resolved verdict.",
   "statement_sha256": "ac7f4edb373801b0419397bd2d3e782ac609a5654e04d8694d42a6b3d0bcf2d6",
@@ -75,7 +74,7 @@
       "label": "Model theory",
       "review_slug": "finite-survivor-verdict-soundness-on-the-declared-hypothesis-space",
       "role": "primary",
-      "statement_sha256": "a57eed20a3dd7770abd77b0c54c55a255401f7db9e726976321d97bdb7c03b58",
+      "statement_sha256": "ac7f4edb373801b0419397bd2d3e782ac609a5654e04d8694d42a6b3d0bcf2d6",
       "system": "MSC2020"
     },
     {
@@ -84,13 +83,13 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "finite-survivor-verdict-soundness-on-the-declared-hypothesis-space",
       "role": "secondary",
-      "statement_sha256": "a57eed20a3dd7770abd77b0c54c55a255401f7db9e726976321d97bdb7c03b58",
+      "statement_sha256": "ac7f4edb373801b0419397bd2d3e782ac609a5654e04d8694d42a6b3d0bcf2d6",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "If the actual hypothesis is in the model and supplies the observations, unanimous survivors give a sound verdict. The witness outside the space gives false acceptance.",
-    "reviewed_statement_sha256": "a57eed20a3dd7770abd77b0c54c55a255401f7db9e726976321d97bdb7c03b58",
+    "reviewed_statement_sha256": "ac7f4edb373801b0419397bd2d3e782ac609a5654e04d8694d42a6b3d0bcf2d6",
     "slug": "finite-survivor-verdict-soundness-on-the-declared-hypothesis-space",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

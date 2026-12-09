@@ -5,12 +5,12 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/FiniteStateEffectReadout.lean",
+      "file": "fm/lean/Archive/FiniteStateEffectReadout.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.FiniteStateEffectReadout",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_state_effect_readout_verification.json",
       "role": "primary_lean_proof",
-      "source_sha256": "19bc0c3f3e165ea1c8d14ec980ce9ac99bac11347a1a9b225a6a1680a0d1f3bd",
+      "source_sha256": "552d96d99cd7b5fd15099bfa4f02b38fc47748a6f80aa01b3a6ff9b8bb76a39a",
       "theorems": [
         "matrix_ext",
         "gadd_comm",
@@ -52,7 +52,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -60,21 +60,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "3ff565e7dd7169ad76f6301439db7fea8d6efeb8071468fafceaadc5ebccf417",
+      "content_sha256": "e66a63a655219ec2c30e0e8b1a8884780b7e2f623a8cc4d507a7eced8c65895f",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0619_wdp_qs05_finite_state_effect_readout_trace_bounds.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "75b48b3b5fdbed5f3d4ca2bc9fae6bce2cf5f7061371869078ad022bf6cc4007",
       "kind": "local_disk",
-      "path": "code/rust/sciences/physics/quantum_physics/supplements/small_checks.rs",
+      "path": "code/rust/src/wdp_quantum_supplements/small_checks.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -111,7 +110,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For 2x2 Gaussian-rational state and two-outcome effect factors with C*C + D*D = I (conjugate transposes), the Frobenius-ratio probabilities are nonnegative, lie in [0, 1] and sum to 1 (frobenius_nonnegative, probability_normalized).",
   "statement_sha256": "37afe8c3f1084afe1117ed68b8d2eba1fd37e360d208d2d25b93d2d540e864da",

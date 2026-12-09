@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Formal languages and automata",
       "review_slug": "global-step-distinct-from-descent-fixture",
       "role": "primary",
-      "statement_sha256": "54644861cf49c969d1c50acfe74ada1ed3041b7d0825c1572feab8bc55b7138c",
+      "statement_sha256": "1e02640d602eb1b7e16fe9727c4df8005d9e98a5002fce05dffdcba57fc45bc9",
       "system": "MSC2020"
     },
     {
@@ -53,14 +53,14 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "global-step-distinct-from-descent-fixture",
       "role": "secondary",
-      "statement_sha256": "54644861cf49c969d1c50acfe74ada1ed3041b7d0825c1572feab8bc55b7138c",
+      "statement_sha256": "1e02640d602eb1b7e16fe9727c4df8005d9e98a5002fce05dffdcba57fc45bc9",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "matching_source": "DER-24665",
     "rationale": "Inherited subject classification from discharged source DER-24665.",
-    "reviewed_statement_sha256": "54644861cf49c969d1c50acfe74ada1ed3041b7d0825c1572feab8bc55b7138c",
+    "reviewed_statement_sha256": "1e02640d602eb1b7e16fe9727c4df8005d9e98a5002fce05dffdcba57fc45bc9",
     "slug": "global-step-distinct-from-descent-fixture",
     "status": "CURRENT",
     "topic_review": "identical-claim-text"

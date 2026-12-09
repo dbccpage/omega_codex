@@ -24,7 +24,7 @@
       "target": "test:test_grade_one_pairs"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"
@@ -49,7 +49,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For rational switch probability q/n, positive n and 0 ≤ q ≤ n, retention costs 2 and reacquisition costs 8 on a switch. Net expected saving is 8q/n−2, positive exactly above 1/4.",
   "statement_sha256": "61fc4e62f58ed45e2272477b13c91908fd3a21b12c367854dfac7b043069bd76",

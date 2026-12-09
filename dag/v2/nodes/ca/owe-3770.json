@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Take the 3-site spinless triangle with t=1, U=0, two fermions, beta=2 and three Euler slices (T = I - (2/3)H in the occupation basis). There are 27 closed paths: 3 have weight 1, 18 have weight 4/9 (all positive), and 6 have weight 8/27, all negative because the JW cycle sign for 2 fermions on the triangle is -1. The positive and negative weight sets are disjoint, so no weight-preserving sign-reversing involution exists. In the one-body eigenbasis, E in {-1,-1,2} and Z = 2e^2 + e^{-4}. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-1.map.json as fermion_lie-1/free-triangle-path-census; main carries only a special case or weaker form (DER-52). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "f4dd83c9a7387f10813ee62c11ad05dac9a8c87ef07add7ae3dc6e6558406a2d",

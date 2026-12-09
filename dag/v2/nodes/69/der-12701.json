@@ -40,11 +40,10 @@
       "target": "test:test_area_spectrum_six_j"
     },
     {
-      "bound_sha256": "2322a68c1bf158539cb1c7fe02fa71d2583554f7866d72435bc926b2a829da94",
+      "bound_sha256": "ea72c2a576f3b7a9b2b3d9a051de159581cc915e7ece12ae234e76b6b54009f8",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_area_spectrum_ladder_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_area_spectrum_ladder_mutations.json",
       "role": "rust_check",
       "target": "test:test_area_spectrum_ladder_mutations"
     },
@@ -57,13 +56,13 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "734f86cb7db48918e4655ebf47fb76718b8faf0d38de175771401eedb1bf9d1e",
+      "content_sha256": "79c77d3817a8b0054d805ba8568670fd5a778cafdd9f3f0646d0ccb514f553b5",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/gravity/der_12701_area_spectrum_ladder.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ae05e8f75429666549f15bc73c2cf915d433e2abc64d6106779560fa80db2a77",
+      "content_sha256": "9ced27b432b31a2f9aac0dfdb2d24dc78810f41e4eb597cbccd502451dcd939a",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/gravity/README.md",
       "role": "document_reference"
@@ -92,7 +91,7 @@
     "N28",
     "N30"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/AreaSpectrumLadder.lean (new core-only derivation; no imports; axioms within propext and Quot.sound; integers only, spins doubled, n = 2j and k = 2m; a formal identity on integer tables kept as a finite fixture of the loop-quantum-gravity area spectrum, not a theory of gravity). Terms: the spin-j ladder with weights m = -j..j and squared raising coefficient (j - m)(j + m + 1), four times which is ladder n k = (n - k)(n + k + 2) (su2_ladder_terms, OWE-10702); the reading of the Casimir as an area and the factor 8 pi gamma l_P^2 are imported and not claimed. (1) On every weight the Casimir is the same: ladder n k + k^2 + 2k = n(n + 2), four times j(j + 1), for all integers n and k (casimir_on_ladder). (2) Consecutive coefficients differ by the weight: ladder n (k - 2) - ladder n k = 4k, the doubled form of [J+, J-] = 2 J_z (ladder_commutator). (3) The coefficient vanishes at the top weight and below the bottom one and is positive strictly inside, so the ladder has n + 1 weights (ladder_ends, ladder_positive_inside). (4) The squared levels n(n + 2) are 0, 3, 8, 15; the smallest nonzero is 3 at spin one half; they strictly increase with gap 2n + 3 (area2_values, area2_smallest, area2_gap, area2_strict_mono). (5) For n at least 1, n(n + 2) is never a perfect square, since n^2 < n(n + 2) < (n + 1)^2 (area2_not_square): no nonzero level is a rational multiple of the unit. Rust (code/rust/src/checks/checks_g02/src/six_j.rs) checks the ladder identities on every weight for n up to 40 and the non-square property and gap for n up to 10,000. Seven statement mutations fail to compile. Not claimed: that the Casimir is an area, the value of gamma or l_P (OWE-10704), the area of several punctures (a sum of square roots, not compared here), or any theory of gravity.",
   "statement_sha256": "ff79c8a9f9f677aef7dc04ae143e3a182e7a60e0df572796a557e024e1192867",
@@ -104,7 +103,7 @@
       "label": "Group theory and generalizations",
       "review_slug": "doubled-spin-ladder-casimir-and-nonsquare-levels",
       "role": "primary",
-      "statement_sha256": "a2c3d24e87c2df6a0edc36f3ad49a4ed79cce9d4cdfcbab7f9f81b64e3c4fc17",
+      "statement_sha256": "ff79c8a9f9f677aef7dc04ae143e3a182e7a60e0df572796a557e024e1192867",
       "system": "MSC2020"
     },
     {
@@ -113,7 +112,7 @@
       "label": "Quantum gravity",
       "review_slug": "doubled-spin-ladder-casimir-and-nonsquare-levels",
       "role": "secondary",
-      "statement_sha256": "a2c3d24e87c2df6a0edc36f3ad49a4ed79cce9d4cdfcbab7f9f81b64e3c4fc17",
+      "statement_sha256": "ff79c8a9f9f677aef7dc04ae143e3a182e7a60e0df572796a557e024e1192867",
       "system": "PhySH"
     },
     {
@@ -122,13 +121,13 @@
       "label": "Elementary number theory",
       "review_slug": "doubled-spin-ladder-casimir-and-nonsquare-levels",
       "role": "secondary",
-      "statement_sha256": "a2c3d24e87c2df6a0edc36f3ad49a4ed79cce9d4cdfcbab7f9f81b64e3c4fc17",
+      "statement_sha256": "ff79c8a9f9f677aef7dc04ae143e3a182e7a60e0df572796a557e024e1192867",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The supplied ladder coefficients give a weight-independent integer Casimir, the gap and nonsquare laws. Reading the Casimir as area uses separate physical terms.",
-    "reviewed_statement_sha256": "a2c3d24e87c2df6a0edc36f3ad49a4ed79cce9d4cdfcbab7f9f81b64e3c4fc17",
+    "reviewed_statement_sha256": "ff79c8a9f9f677aef7dc04ae143e3a182e7a60e0df572796a557e024e1192867",
     "slug": "doubled-spin-ladder-casimir-and-nonsquare-levels",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

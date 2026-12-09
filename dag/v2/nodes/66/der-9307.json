@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3DischargeFifth.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3DischargeFifth.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3DischargeFifth",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_fifth.json",
@@ -81,7 +81,7 @@
       "target": "test:h3_discharge_fifth"
     },
     {
-      "content_sha256": "fd82e5f47b25009d5e4561f437e1f861f3b9f553fc535803a83d9827cac5f740",
+      "content_sha256": "c96f5e79d3df50949d368762c3f4561ee9223e30fa5975e61f14812d17f17bb3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9307_fifth.md",
       "role": "document_reference"
@@ -109,7 +109,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the fifth pin carrier, the cleared state is reached in two changes and is not reached in one, and that gap equals the cost difference. On one identification with both off-diagonal multiplicities equal to 1, the sum reading and the larger-of-the-two reading assign different costs. Without that second multiplicity the two readings agree. Task: compare the two readings on this one state. Comparison class: one bra-given identification and the same state with the second multiplicity absent. Cost: one remaining term plus the loop multiplicity. This comparison does not assign row D19 to another seed. The fifth potential is recorded here and is not the sixth one-change bound.",
   "statement_sha256": "82ebcab19e5dd71abaab942ce180e6eb9a9c5c7e17742cf48c1e7e36204973fb",

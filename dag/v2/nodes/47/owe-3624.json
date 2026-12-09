@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "746eeac93344ab1119b93833b74d3969dc7aa3fc72b0a67515955568caa43d5f",
+      "content_sha256": "1bf0d244d989553f1361e5440805e520c0b14afa6bd2b9bd5a25ad9f77c23cab",
       "kind": "local_disk",
       "path": "dag/derivations/integration/encounter_and_replay/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-10500. Recovered claim (medium value): If budget(k+1)+cost k <= budget k for k<L then spent cost k + budget k <= budget 0 for k<=L; unit-cost refinement/lift bounds L <= n*n, L <= budget 0; interleaved charged lift events bounded. Legacy source: papers/000_relational_reasoning_and_rsi_impossibility/lean4/PrefixBounds.lean:spending_prefix_invariant, unit_spending, refinement_prefix_bound, lift_prefix_bound, interleaved_lift_event_bound. Listed in the legacy claim map legacy_2026-11-10/CW-01.map.json as CW-01/prefix-spending-invariant; main carries only a special case or weaker form (DER-154). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "3465e962893f98a493ba603fc607a78051e1667763d0c1de1ec5c4418ae532c9",

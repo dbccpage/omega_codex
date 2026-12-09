@@ -46,7 +46,7 @@
       ]
     },
     {
-      "bound_sha256": "f13e19d00b3eb5b1134e95dec3ea1123957443f27adec5656662584532986fe7",
+      "bound_sha256": "fac0c9cb2bb57bafd26f6d148919328da74cd620fa70d2b52b388f9d557e83b5",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_quadratic_mass_keeping.rs",
       "kind": "rust_check",
@@ -54,11 +54,10 @@
       "target": "test:test_quadratic_mass_keeping"
     },
     {
-      "bound_sha256": "6ed8121602dada04f67a678f50dddd617b49ae4875e32bd508ac181bbd0f7d67",
+      "bound_sha256": "38529b0cab0b804489c72b3c5092a0132e47f419def17e590e5ffe7042411a47",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_quadratic_mass_keeping_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_quadratic_mass_keeping_mutations.json",
       "role": "rust_check",
       "target": "test:test_quadratic_mass_keeping_mutations"
     },
@@ -75,13 +74,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "adee39ba0ce0303ef192197627b7484db10330fc7a157e0e4bc193acfae2f4cd",
+      "content_sha256": "243f29b4951644c8c3ca3bd2e3b843d0ee1ac7bf192ea11a925b6a5d07eb65ee",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/phase_kernels/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4056bc2ee2c5ba70c0518db6a5a39559dea2bd301f1410e076593eea10ac0860",
+      "content_sha256": "df7dc16d7e4ef5ddb2e8ef4e3801e6cf41f91a88e55309dd827c2b93e8fcfaf2",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/schrodinger_from_terms.md",
       "role": "document_reference"
@@ -119,7 +118,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/PhaseKernels/QuadraticMassKeeping.lean (moved from the phase-kernel swarm of PR #293; standalone, core only, axioms within propext and Quot.sound; restates the Scalars, sumTo and pow toolkit of DER-176). Terms: S is a commutative ring with one and no zero divisors, z has exact order p, p is an odd prime given as Euclid's property over Int and p not dividing 2, and the phase of an integer k is zp k = z^(k mod p). For c(d) = alpha d^2 + beta d + gamma with p not dividing alpha and y, y' distinct mod p, the rows of K(y, x) = z^(c(x - y)) pair to zero: the sum over x < p of z^(c(x - y) - c(x - y')) is 0 (row_orth); each row pairs with itself to p ones (row_diag). Read with conj z = z^(-1), these say K K* = p I; that reading is a further term (the pairing of IMG-03). If p divides 4 a w - 1, the sum over x of z^(a (x - y)^2 + k x) is G(a) z^(k y - w k^2) with G(a) the sum over x of z^(a x^2) (plane_wave, which needs only z^p = 1). Fixture: Z/7 with z = 2 of order 3. Rust, integers only, zero in Z[z] read in characteristic zero: over all p^p cost tables at p = 3, 5, 7 exactly the quadratic tables keep mass (18, 100 and 294 of them); the reading 'all counts equal' agrees with reduction modulo Phi_5 on all 3125 tables at p = 5; the plane-wave law holds as an identity of count vectors to p = 11, and for the general cost to p = 7. Controls: the cubic d^3 fails at p = 7, the doubled spatial factor of an earlier draft fails exactly when p does not divide k y, and at the composite modulus 9 mass keeping holds exactly when 3 does not divide alpha. The converse for every odd prime (mass keeping forces a quadratic cost) is a cited theorem on planar functions and stays owed as OWE-9500. Known results; no novelty is claimed. Five statement mutations fail to compile.",
   "statement_sha256": "ad976fb8792706a89f21d983c59867ea4b2b4e49327e82c661a9daca5a517262",
@@ -131,7 +130,7 @@
       "label": "Number theory",
       "review_slug": "quadratic-odd-prime-phase-kernel-row-orthogonality",
       "role": "primary",
-      "statement_sha256": "871dd424eecd916f31c4db8a2db6cfbc030596a99e780dffa4036ddfa8bee028",
+      "statement_sha256": "ad976fb8792706a89f21d983c59867ea4b2b4e49327e82c661a9daca5a517262",
       "system": "MSC2020"
     },
     {
@@ -140,7 +139,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "quadratic-odd-prime-phase-kernel-row-orthogonality",
       "role": "secondary",
-      "statement_sha256": "871dd424eecd916f31c4db8a2db6cfbc030596a99e780dffa4036ddfa8bee028",
+      "statement_sha256": "ad976fb8792706a89f21d983c59867ea4b2b4e49327e82c661a9daca5a517262",
       "system": "MSC2020"
     },
     {
@@ -149,13 +148,13 @@
       "label": "Abstract harmonic analysis",
       "review_slug": "quadratic-odd-prime-phase-kernel-row-orthogonality",
       "role": "secondary",
-      "statement_sha256": "871dd424eecd916f31c4db8a2db6cfbc030596a99e780dffa4036ddfa8bee028",
+      "statement_sha256": "ad976fb8792706a89f21d983c59867ea4b2b4e49327e82c661a9daca5a517262",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The exact-order root and nonzero quadratic coefficient give zero distinct-row pairings and row mass p on the stated ring terms. The plane-wave formula has its own root term.",
-    "reviewed_statement_sha256": "871dd424eecd916f31c4db8a2db6cfbc030596a99e780dffa4036ddfa8bee028",
+    "reviewed_statement_sha256": "ad976fb8792706a89f21d983c59867ea4b2b4e49327e82c661a9daca5a517262",
     "slug": "quadratic-odd-prime-phase-kernel-row-orthogonality",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

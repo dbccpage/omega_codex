@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Operads (general)",
       "review_slug": "planar-context-composition",
       "role": "primary",
-      "statement_sha256": "f90f8429a26841f5c5df2e2964117eca3461a2b47ba485ae97fae29d90d64c8b",
+      "statement_sha256": "dd951490d14ffbdfb276ff0a204d70205f5cb15d3cf0fe70626bc991103d7c31",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Trees",
       "review_slug": "planar-context-composition",
       "role": "secondary",
-      "statement_sha256": "f90f8429a26841f5c5df2e2964117eca3461a2b47ba485ae97fae29d90d64c8b",
+      "statement_sha256": "dd951490d14ffbdfb276ff0a204d70205f5cb15d3cf0fe70626bc991103d7c31",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "77c9abea8b41fd42ababfc5eba5a8b776c2914a0e2bbf328c08eb21f32cd16d5"
     },
     "rationale": "The original obligation and its recorded result both concern planar context composition.",
-    "reviewed_statement_sha256": "f90f8429a26841f5c5df2e2964117eca3461a2b47ba485ae97fae29d90d64c8b",
+    "reviewed_statement_sha256": "dd951490d14ffbdfb276ff0a204d70205f5cb15d3cf0fe70626bc991103d7c31",
     "slug": "planar-context-composition",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

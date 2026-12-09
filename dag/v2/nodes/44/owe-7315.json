@@ -9,13 +9,13 @@
       "target": "test:test_snf_retirement_m5"
     },
     {
-      "content_sha256": "a0f8fad7588bef86714236b084280e6fd9b47e7ee24ae329213478f06bcd4832",
+      "content_sha256": "b91024f4faf9367ab31de51cd317949e722f3b626dda3d71e6dc774f4364cfa2",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f13bdb6a42f8d3bcf94dfbc8886522147c3fa325eb721a070ac571f412093b80",
+      "content_sha256": "98483b39c9a39bbc8d5d8939071df1dbf7108924529b471500da8a0e1a2c1f90",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
       "role": "document_reference"
@@ -38,7 +38,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The contract nf.mssn.mssnf declares this proof obligation, whitespace collapsed: id mssn.rent_rule_diagonal_avoidance, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 15 (repair obligations; no general diagonal-avoidance theorem claimed). The declaration does not discharge the obligation. No Lean module in this repo states it.",
   "statement_sha256": "b0115aa793fb24c46f557f6f2c73e1769e0f6b657ce67e5b5c807c8a55eea22b",

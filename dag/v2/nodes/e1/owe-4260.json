@@ -1,19 +1,19 @@
 {
   "artifacts": [
     {
-      "content_sha256": "080e0bf0784f7d8ba7719adb804ddc4ad9ebd575924a29638ad45848a7668836",
+      "content_sha256": "3ef80b60a445ec7b0e69ca40d01773fdedb7dbc17125f91fda3d6020130b7541",
       "kind": "local_disk",
       "path": "dag/derivations/integration/omega_products_2026-11-13/s4/review/REVIEW.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
@@ -50,7 +50,7 @@
       "label": "Mechanization of proofs and logical operations",
       "review_slug": "authored-circuit-theorem-and-generated-equality-dependency-receipt",
       "role": "primary",
-      "statement_sha256": "82f5b86bb70305ced15561dad22db12944a349fb1b6a659a6f8b3aad7ba0258b",
+      "statement_sha256": "727a4bace070290c3af2d61c5a893acdcc17f45eade8c35e1f7344fe187c2fcf",
       "system": "MSC2020"
     },
     {
@@ -59,7 +59,7 @@
       "label": "Networks and circuits as models of computation; circuit complexity",
       "review_slug": "authored-circuit-theorem-and-generated-equality-dependency-receipt",
       "role": "secondary",
-      "statement_sha256": "82f5b86bb70305ced15561dad22db12944a349fb1b6a659a6f8b3aad7ba0258b",
+      "statement_sha256": "727a4bace070290c3af2d61c5a893acdcc17f45eade8c35e1f7344fe187c2fcf",
       "system": "MSC2020"
     }
   ],
@@ -71,7 +71,7 @@
       "statement_sha256": "a220865bbb1237842601ceee4ad835db3159f2ce7d14e5463d035544e6642e49"
     },
     "rationale": "The historical receipt distinguishes the seven authored circuit dependency reports from the generated equality. The registered scope also includes the finite Rust replay.",
-    "reviewed_statement_sha256": "82f5b86bb70305ced15561dad22db12944a349fb1b6a659a6f8b3aad7ba0258b",
+    "reviewed_statement_sha256": "727a4bace070290c3af2d61c5a893acdcc17f45eade8c35e1f7344fe187c2fcf",
     "slug": "authored-circuit-theorem-and-generated-equality-dependency-receipt",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

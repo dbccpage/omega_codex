@@ -7,9 +7,9 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a9100ef53189f3d9a68cfceab33c584d09de4dde73e8484b783f9f9f975fa3c4",
+      "content_sha256": "bdcf64756e3041020be9a58f3e1895f0429a2330a1b63ab73960946fa6751110",
       "kind": "local_disk",
-      "path": "atlas/papers/005_local_green_global_red_lggr/README.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/README.md",
       "role": "document_reference"
     }
   ],
@@ -35,7 +35,7 @@
     "LGGR",
     "LGGR-E01"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "At 4 verification units, C - B = +0.268 correct decisions per (instance, draw), 95% CI [0.225, 0.309], p < 1e-4 (cap-sensitivity rerun: +0.271).",
   "statement_sha256": "25344c4c4a4509d941cf5efdebb40f4709d1949a852b9595a6070153c02e72fe",

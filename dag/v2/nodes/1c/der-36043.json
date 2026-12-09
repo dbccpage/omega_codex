@@ -30,7 +30,7 @@
     {
       "content_sha256": "6647e85e7a57d76df2e6cc5a7bbb39feb3c179ec442a65d280e2c88cb5e74e54",
       "kind": "local_disk",
-      "path": "fm/lean/Reasoning/AgentFour/ReportCalculus.lean",
+      "path": "fm/lean/Derivations/Reasoning/AgentFour/ReportCalculus.lean",
       "role": "document_reference"
     },
     {
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The transition from (0,0,1) to (0,0,0) decreases the lexicographic triple despite zero change in its first component.",
   "statement_sha256": "c6307bad49a82f1ef6bb5eb4bf04be018a5b585cd2715c35f58f464c1a4e461f",

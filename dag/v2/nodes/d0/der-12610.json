@@ -43,7 +43,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "198e4fc2c2131486d8dba9bc6f58e8454e46d0fffa9817c686f8befed6d097e5",
+      "bound_sha256": "43208efcfb90845481b40e7c0a6d69acabe0cda33af049150723a6066855ea0c",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_relativity_m6_m7.rs",
       "kind": "rust_check",
@@ -57,7 +57,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "3929f426afa043eb5c64f39ae680939acd2f4702efb3431fc6a627ee04e3e3b1",
+      "content_sha256": "3d17d81bed23b02cf57e20877cffa5bff0355576e0440fdd2ca1ff2248bb560b",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_12610_special_relativity_slices.md",
       "role": "document_reference"
@@ -89,7 +89,7 @@
     "N24",
     "N25"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/CausalOrder.lean, establishes bounded walk transitivity and rank-increasing acyclicity vs three-step cyclic self-loops on finite step graphs, and on the supplied (1+1) rational Lorentzian terms OWE-10600 checks lightcone interval factorization, strict partial order laws and orthochronous rational boost invariance of timelikeLt, spacelike non-transitivity ((0,0) to (1,2) to (2,0)), and coordinate-time order reversal on spacelike pairs under the (5/4, 3/4) boost.",
   "statement_sha256": "4532fc9ff6ae262d263000d8817f1edbc87e295e01c5388e55ec87d038d6b82f",
@@ -101,7 +101,7 @@
       "label": "Special relativity",
       "review_slug": "rational-causal-order",
       "role": "primary",
-      "statement_sha256": "e609bcc23c1b3d8787df3208242e2c48c8e90bd5a59eaf6c27e9952b590e2acf",
+      "statement_sha256": "4532fc9ff6ae262d263000d8817f1edbc87e295e01c5388e55ec87d038d6b82f",
       "system": "PhySH"
     },
     {
@@ -110,7 +110,7 @@
       "label": "Order, lattices, ordered algebraic structures",
       "review_slug": "rational-causal-order",
       "role": "secondary",
-      "statement_sha256": "e609bcc23c1b3d8787df3208242e2c48c8e90bd5a59eaf6c27e9952b590e2acf",
+      "statement_sha256": "4532fc9ff6ae262d263000d8817f1edbc87e295e01c5388e55ec87d038d6b82f",
       "system": "MSC2020"
     },
     {
@@ -119,13 +119,13 @@
       "label": "Graph theory",
       "review_slug": "rational-causal-order",
       "role": "secondary",
-      "statement_sha256": "e609bcc23c1b3d8787df3208242e2c48c8e90bd5a59eaf6c27e9952b590e2acf",
+      "statement_sha256": "4532fc9ff6ae262d263000d8817f1edbc87e295e01c5388e55ec87d038d6b82f",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Rational Lorentz kinematics is checked on supplied terms. The finite walk order and the boost-invariance characterization have separate subject connections.",
-    "reviewed_statement_sha256": "e609bcc23c1b3d8787df3208242e2c48c8e90bd5a59eaf6c27e9952b590e2acf",
+    "reviewed_statement_sha256": "4532fc9ff6ae262d263000d8817f1edbc87e295e01c5388e55ec87d038d6b82f",
     "slug": "rational-causal-order",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

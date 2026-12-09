@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
@@ -44,14 +44,14 @@
       "label": "Category theory; homological algebra",
       "review_slug": "composite-category-isomorphism",
       "role": "primary",
-      "statement_sha256": "302fca4e0687c839988acecfcabca142a230e3808d1c07b079f4bc67e7da0602",
+      "statement_sha256": "3045dd93b68d81635c52839fcf0a9ec6d406e807aff7e113991e3c8557bbccc3",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "matching_source": "DER-24501",
     "rationale": "Inherited subject classification from discharged source DER-24501.",
-    "reviewed_statement_sha256": "302fca4e0687c839988acecfcabca142a230e3808d1c07b079f4bc67e7da0602",
+    "reviewed_statement_sha256": "3045dd93b68d81635c52839fcf0a9ec6d406e807aff7e113991e3c8557bbccc3",
     "slug": "composite-category-isomorphism",
     "status": "CURRENT",
     "topic_review": "identical-claim-text"

@@ -52,21 +52,20 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "ab202c551b6604721b1284abc3232428cba4f9d8dadceae5ecd120197464672c",
+      "bound_sha256": "7754db7751d7df1f56520c7ad17a77109e65689c1a1077e3628f1da820022f03",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_path_action_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_path_action_mutations.json",
       "role": "rust_check",
       "target": "test:test_path_action_mutations"
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "c420abc9ec26e30740f8db1d62016e4fe38dfe0eb8fa9bae52471be04f5df439",
@@ -75,19 +74,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6003076af1a3fc0d837ad82fe6fd9278965f5fded04c95ad633b0b983bdbf968",
+      "content_sha256": "2ddb2fce93a2267bfca57d5696639b574ae956fe0ff71fbb8094358d732b9cfa",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_343/evidence/wdp_path_action.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "958f6edb16319089b1af05a432dd52f4e3634f908e5bfe427642c3a0ba564888",
+      "content_sha256": "7bc7a3f70aabf46ffe161ee7bb662a9bf922c75f31ee123b5ed9fa1e6cd0bd9d",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_343_path_action_pairing_additivity_phase.md",
       "role": "document_reference"
@@ -121,7 +120,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/PathAction.lean (new statements for the first three slices of the study 'where action first appears' of 2026-11-13; nothing copied from a legacy repository; only import WitnessedDifference.Succession, whose FinitePath, append, duration, duration_append and duration_potential (TFQ-0550, TFQ-0551) are used and not restated; formal distinctions on declared finite paths; none is an operational specification or a performed witnessing, and none is a statement about a physical system, an integral, a limit or an equation of motion). Supplied and not derived: the step relation, the per-step cost, the carrier of phases (PhaseCarrier: an associative product with a unit) and the unit phase. (1) Pairing. A relabelling (Relabel) is a map of configurations that carries steps to steps; push sends a path forward along it and pull brings a per-step value back. Pushing respects concatenation (push_append); the summed value on the pushed path equals the pulled-back value on the path, for values in any additive monoid (pairing_invariant); the pullback of a difference is the difference of the pullback (pull_difference); one step paired with a value is that value and one step paired with the difference of f is f b - f a (one_step, difference_on_step); a relabelling of one step relation that keeps every per-step value keeps every path total (total_kept). Control on two points with the flip: the unmoved value gives a different number and the moved value the same one (unmoved_value_changes, moved_value_agrees). (2) Action. action is duration read as cost; it is zero on empty paths and adds under concatenation (action_nil, action_append). Every value on paths that is zero on empty paths and adds under concatenation (Additive) is the action of its own one-step values (additive_is_action); the action of any cost is Additive (action_additive); the one-step values fix an additive value (additive_unique). Control: the fixture cost gives a one-step and a three-step path between the same ends the actions 1 and 2, and it is the difference of no function Bool -> Int (action_tells_paths_apart, lop_not_a_difference). (3) Phase, with costs in Nat. Powers add, powers of the unit are the unit, and if pow z n is the unit then pow z (n k) is the unit and pow z s = pow z (s mod n) (pow_add, one_pow, pow_mul_turn, pow_mod, declared in namespace PhaseCarrier). The product of the step phases of a path is pow z of its action (pathPhase_eq_pow_action); concatenation goes to the product (pathPhase_append); with a full turn at n, paths whose actions agree modulo n have one phase (phase_of_action_mod); a relabelling that keeps every cost keeps every phase (phase_kept). (4) The sign. Over the integers with z = -1: pow (-1) 2 = 1, even powers are 1 and odd powers are -1 (sign_turn, sign_even, sign_odd), so the phase of a path is 1 for even action and -1 for odd action (sign_of_path); an integer z with pow z n = 1 for some n > 0 is 1 or -1 (int_turn_is_sign); actions 0 and 2 have one sign, so the phase does not give back the action (phase_forgets_action). Minima: none stated. Admissions: S0_lean_core_host; S5_additive_cost_target (the per-step cost and its additive target are inputs). Compared and not imported: DER-125 additive_eq_edgeSum (lists of moves), TFQ-0639 pairing_preserved (integer vectors), DER-330 (the sign as the nontrivial character of the exchange; no theorem joins it to sign_of_path), DER-176 pow_add and no_integer_fourth_root, TFQ-0615 amp (a phase with no full turn). OPEN/OWED, not carried: any sum over paths, amplitude or composition law; signed actions (they need an inverse phase); a carrier with a primitive root for n > 2 (OWE-49); stationarity, a conserved count and every limit.",
   "statement_sha256": "f128161cdbbb5be11f45638fae0f22599f3d6fbe5370040846c1e7d637e5a5c9",
@@ -133,7 +132,7 @@
       "label": "General algebraic systems",
       "review_slug": "additive-finite-path-costs-and-phase-characters-under-relabeling",
       "role": "primary",
-      "statement_sha256": "6c6b37156d8d900853d5b7c202b251812e5ddd71d4e908e08e9d5796cc560dd4",
+      "statement_sha256": "f128161cdbbb5be11f45638fae0f22599f3d6fbe5370040846c1e7d637e5a5c9",
       "system": "MSC2020"
     },
     {
@@ -142,7 +141,7 @@
       "label": "Calculus of variations and optimal control; optimization",
       "review_slug": "additive-finite-path-costs-and-phase-characters-under-relabeling",
       "role": "secondary",
-      "statement_sha256": "6c6b37156d8d900853d5b7c202b251812e5ddd71d4e908e08e9d5796cc560dd4",
+      "statement_sha256": "f128161cdbbb5be11f45638fae0f22599f3d6fbe5370040846c1e7d637e5a5c9",
       "system": "MSC2020"
     },
     {
@@ -151,13 +150,13 @@
       "label": "Graph theory",
       "review_slug": "additive-finite-path-costs-and-phase-characters-under-relabeling",
       "role": "secondary",
-      "statement_sha256": "6c6b37156d8d900853d5b7c202b251812e5ddd71d4e908e08e9d5796cc560dd4",
+      "statement_sha256": "f128161cdbbb5be11f45638fae0f22599f3d6fbe5370040846c1e7d637e5a5c9",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Summed step values commute with matched relabeling. Additivity fixes a path value from its one-step values, and the supplied phase product carries integer costs.",
-    "reviewed_statement_sha256": "6c6b37156d8d900853d5b7c202b251812e5ddd71d4e908e08e9d5796cc560dd4",
+    "reviewed_statement_sha256": "f128161cdbbb5be11f45638fae0f22599f3d6fbe5370040846c1e7d637e5a5c9",
     "slug": "additive-finite-path-costs-and-phase-characters-under-relabeling",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

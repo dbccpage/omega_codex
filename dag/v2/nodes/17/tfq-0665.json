@@ -76,7 +76,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -84,21 +84,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "fa39972356d6bba43c2e6236295a040361dc4b03d3b7e5c6532f58671a8839c0",
+      "content_sha256": "a57fd222ac8a8fa3250b4ec701fde1785d4899207e9cffb04a17b40d5b9626a0",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0665_wdp_sc18_sparse_chain_transport_geometric_balance.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c69d71ce633ad2c0b035de0a64997e9882abd0af9f38a546a922e90d29944738",
       "kind": "local_disk",
-      "path": "code/rust/wdp_standalone_calculi/calculi.rs",
+      "path": "code/rust/src/wdp_standalone_calculi/calculi.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -135,7 +134,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp sc18 sparse chain transport geometric balance formalizes exact relations verified by Lean theorems geometricSum_balance, geometricSum_eq_powerSum over declared finite carriers.",
   "statement_sha256": "0b31f6dca72a8588c2fff7ec1861ba843ce2b0ca76ad8d8ff6ea79aa5fe2457f",

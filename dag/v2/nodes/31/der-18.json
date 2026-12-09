@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Studies/InternalMetatheory.lean",
+      "file": "fm/lean/Derivations/Studies/InternalMetatheory.lean",
       "kind": "lean_decl",
       "module": "InternalMetatheory",
       "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json",
@@ -29,12 +29,12 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "c4fcdc218a6afd6c928b9c0a3ca0ede6efe31f1e61819d45d2675e5d0575b2a9",
@@ -97,7 +97,7 @@
     "N12",
     "N18"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Any append-only transition that strictly increases the cumulative regime measure mu(R) = |items| + |forms| + |insts| is irreflexive and asymmetric, preventing return to any prior regime state along non-empty positive-step chains.",
   "statement_sha256": "9aa95d9eaf80d854e61f183c3fa35591dbb8abb186bab64bb26b9116521dd5f4",

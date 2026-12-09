@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "acceptance-requires-evaluation-flag",
       "role": "primary",
-      "statement_sha256": "9f0c0dd2eb6b6bba28d6491b502047e24017edda1fa252101f7b852d641e9b33",
+      "statement_sha256": "adedd5958fa51aa4b43628ac9eb3787f2d2f68c9395b81d3f5e41232db29d851",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Formal languages and automata",
       "review_slug": "acceptance-requires-evaluation-flag",
       "role": "secondary",
-      "statement_sha256": "9f0c0dd2eb6b6bba28d6491b502047e24017edda1fa252101f7b852d641e9b33",
+      "statement_sha256": "adedd5958fa51aa4b43628ac9eb3787f2d2f68c9395b81d3f5e41232db29d851",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "fb43797599e0eeb8262ddee88bbe713c4abe5f164739b401bceeb7b1b2f7a4bf"
     },
     "rationale": "In the model a false evaluation flag makes the declared acceptance predicate false.",
-    "reviewed_statement_sha256": "9f0c0dd2eb6b6bba28d6491b502047e24017edda1fa252101f7b852d641e9b33",
+    "reviewed_statement_sha256": "adedd5958fa51aa4b43628ac9eb3787f2d2f68c9395b81d3f5e41232db29d851",
     "slug": "acceptance-requires-evaluation-flag",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

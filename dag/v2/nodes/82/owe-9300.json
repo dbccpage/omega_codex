@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "2aaaa423cfb7348949d1847066942e785dfd2b345530bf211a4b5303263126ea",
+      "content_sha256": "fa1dab5110985a8739ce076c28db84d1030908faba0268fb6065d048b216e7dc",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/floor_and_joints/der_11301_corner_holonomy.md",
       "role": "document_reference"

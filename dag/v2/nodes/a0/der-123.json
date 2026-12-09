@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/ScopedAuthorization.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/ScopedAuthorization.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ScopedAuthorization",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_scoped_authorization_verification.json",
@@ -58,7 +58,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "00488dad81d748df7cb5e60a333b1cfb2fcf637a38189e33a553f1fa195b1eea",
+      "bound_sha256": "230e2a3d4f96dea88ca509503db6315cc7f239f8c6596997b5bbca2da8ed3276",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_scoped_authorization_mutations.rs",
       "kind": "rust_check",
@@ -66,7 +66,7 @@
       "target": "test:test_scoped_authorization_mutations"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -97,7 +97,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/ScopedAuthorization.lean (core-only reconstruction of 19L57G1@217130a:research/actor_institution/lean/ResearchActorInstitution/Policy.lean and Chain.lean, with the textbook units 08, 10 and 11 read for labels; layer formal distinction): the response policy asserts a claim iff the family Knows it and otherwise demurs with a retained residual list (respond_assert_iff, respond_demur_iff); a demurral carries a pair of data with equal signatures and unequal claim (demur_carries_witness); the demurred claim, with unsettled data marked 0 and settled values shifted by one, is always known and has no mark on D iff the claim is known (demurred_known, demurred_total_iff). Under the named admission ScopedSound, a hypothesis on the rule, no rule authorizes a claim with a residual (scoped_sound_refuses_residual), knowsB is ScopedSound and every ScopedSound rule authorizes only what knowsB authorizes (knowsB_scoped_sound, scoped_sound_le_knowsB). On a nonempty carrier knowsB authorizes two constant claims that agree nowhere (authorization_not_correctness) and every family knows two claims that agree nowhere (determination_not_truth); agreement is a further question (truth_is_a_further_question) and with the target admitted as a member agreement gives knowledge and agreement is known (truth_from_admitted_target, agreement_known_of_admitted). For pair claims, sameness is never supported, apartness never refuted, supported apartness and refuted sameness persist under extension, every family has an extension refuting sameness of distinct data, and sameness survives all extensions iff x = y (same_never_supported, apart_never_refuted, apart_persists, same_refuted_persists, same_never_established, same_survives_iff_eq); sameRel [] 0 1 holds and sameRel [id] 0 1 fails (identity_not_absolute). Negative fixtures: an always-authorizing rule is not ScopedSound (unsound_rule_exists); the empty carrier (no_correctness_on_empty_carrier, empty_carrier_no_determination_gap); no admitted target (agreement_not_known_without_target). No minimum is claimed. Admissions without a catalog key, named in the module: ScopedSound as a hypothesis, the 0 mark, the admitted target, the supplied indicator member, the three-valued Outcome. The words knows, authorization, determination and truth are labels for definitions. Differences from the source: knowsB is decide of Knows; residual_answerable is imported from FamilyKnowledge; evidence_is_not_a_digest is not carried. OPEN/OWED: any rule beyond scoped soundness, any derivation of ScopedSound.",
   "statement_sha256": "f02eb20b33c6d194e5831aa6089fe977a72bea23f4772fd8e71f57f5c3c0e752",
@@ -109,7 +109,7 @@
       "label": "Set theory",
       "review_slug": "fiber-determination-and-scoped-response-policy",
       "role": "primary",
-      "statement_sha256": "6edda694731a47f6abb12f80b2235782460b7b3735d45afb4eddb59b6698c777",
+      "statement_sha256": "f02eb20b33c6d194e5831aa6089fe977a72bea23f4772fd8e71f57f5c3c0e752",
       "system": "MSC2020"
     },
     {
@@ -118,7 +118,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "fiber-determination-and-scoped-response-policy",
       "role": "secondary",
-      "statement_sha256": "6edda694731a47f6abb12f80b2235782460b7b3735d45afb4eddb59b6698c777",
+      "statement_sha256": "f02eb20b33c6d194e5831aa6089fe977a72bea23f4772fd8e71f57f5c3c0e752",
       "system": "MSC2020"
     },
     {
@@ -127,13 +127,13 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "fiber-determination-and-scoped-response-policy",
       "role": "secondary",
-      "statement_sha256": "6edda694731a47f6abb12f80b2235782460b7b3735d45afb4eddb59b6698c777",
+      "statement_sha256": "f02eb20b33c6d194e5831aa6089fe977a72bea23f4772fd8e71f57f5c3c0e752",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The encoded policy asserts on a determined target and otherwise records a witness pair merged by the available readouts. This is a rule on the declared carrier and records.",
-    "reviewed_statement_sha256": "6edda694731a47f6abb12f80b2235782460b7b3735d45afb4eddb59b6698c777",
+    "reviewed_statement_sha256": "f02eb20b33c6d194e5831aa6089fe977a72bea23f4772fd8e71f57f5c3c0e752",
     "slug": "fiber-determination-and-scoped-response-policy",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

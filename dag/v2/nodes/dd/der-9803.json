@@ -39,22 +39,21 @@
       "target": "test:test_booked_phase"
     },
     {
-      "bound_sha256": "5bc667068126e4466b6d1f4b4354da2cdf089217d5c94cdd9720f6b4118a0b04",
+      "bound_sha256": "63d1ca7f137fa510c418c95bec74d9b70f3df065527efb472fc76975ba9fedd7",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_booked_phase_mutations.json",
       "role": "rust_check",
       "target": "test:test_booked_phase_mutations"
     },
     {
-      "content_sha256": "e0f1849a685b0f460f5e8dadeb9e24c0c1ee37ded1b226a4c73a98ffa7d1cea3",
+      "content_sha256": "843637666fc1cd078a0bd3f755a29fa08b11b21d41841be5df21457631544e9e",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/booked_phase_registered/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ea41fa70c284094efe0488ee451664206b6b36ed23962d19272de3a1ab07f43a",
+      "content_sha256": "cb1f0ed2c9e49c07c964d003ff796effeca85737277efb99c6de347febb788e5",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/booked_phase/llm.txt",
       "role": "document_reference"
@@ -81,7 +80,7 @@
   "research_map_refs": [
     "N23"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/BookedPhase/Compare.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Compare.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.AQEval (DER-9801).) On Clifford+CCZ phase presentations, coordinate booking of a prefix certifies AQ exactly when the prefix meets every cubic term (ccz_class_iff), a hitting set of the cubic monomials; fixtures show the stabilizer-type 2^k count is not tight, booking size and width are incomparable, and booking does not see support constraints. The hitting-set view of branching on non-Clifford variables is known. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
   "statement_sha256": "790af202d7ac81da605dc7c1574dc18da8f3957ff26c29c03fca2aad1a13ccfb",
@@ -93,7 +92,7 @@
       "label": "Quantum gates",
       "review_slug": "coordinate-conditioning-criterion-hits-every-cubic-term",
       "role": "primary",
-      "statement_sha256": "fd6f3bb08aca1eba1e9e1dbb393c4d9a2a12abe12b66d1ed48808b9e4df7c3a3",
+      "statement_sha256": "790af202d7ac81da605dc7c1574dc18da8f3957ff26c29c03fca2aad1a13ccfb",
       "system": "MSC2020"
     },
     {
@@ -102,7 +101,7 @@
       "label": "Combinatorial optimization",
       "review_slug": "coordinate-conditioning-criterion-hits-every-cubic-term",
       "role": "secondary",
-      "statement_sha256": "fd6f3bb08aca1eba1e9e1dbb393c4d9a2a12abe12b66d1ed48808b9e4df7c3a3",
+      "statement_sha256": "790af202d7ac81da605dc7c1574dc18da8f3957ff26c29c03fca2aad1a13ccfb",
       "system": "MSC2020"
     },
     {
@@ -111,13 +110,13 @@
       "label": "Enumerative combinatorics",
       "review_slug": "coordinate-conditioning-criterion-hits-every-cubic-term",
       "role": "secondary",
-      "statement_sha256": "fd6f3bb08aca1eba1e9e1dbb393c4d9a2a12abe12b66d1ed48808b9e4df7c3a3",
+      "statement_sha256": "790af202d7ac81da605dc7c1574dc18da8f3957ff26c29c03fca2aad1a13ccfb",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The declared syntactic certificate holds exactly when the booked coordinates hit each cubic monomial. The fixtures compare that cost with width and support-sensitive choices.",
-    "reviewed_statement_sha256": "fd6f3bb08aca1eba1e9e1dbb393c4d9a2a12abe12b66d1ed48808b9e4df7c3a3",
+    "reviewed_statement_sha256": "790af202d7ac81da605dc7c1574dc18da8f3957ff26c29c03fca2aad1a13ccfb",
     "slug": "coordinate-conditioning-criterion-hits-every-cubic-term",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

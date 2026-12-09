@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/WdpBatch6.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/WdpBatch6.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WdpBatch6",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch6_verification.json",
@@ -45,7 +45,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -53,21 +53,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "088e02a1310fdf89542cee3399756537cc50885d6d44acb6ffd8972a3a714a56",
+      "content_sha256": "f3a17e906fc0a2b75cae1394da530fbed7825b13a4b2112c6d97864f64a5afef",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0570_wdp_bridge_o05_authorization_firewall.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a715044055f6a15263f3f20f58a7e3ca8b786ff1f53ea8843a26505a1cf0089b",
       "kind": "local_disk",
-      "path": "code/rust/wdp/witness.rs",
+      "path": "code/rust/src/wdp/witness.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -104,7 +103,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Formal model check of deterministic witnesses is invariant under external governance jurisdictions. Mathematical receipt verification is invariant under institutional jurisdiction flags.",
   "statement_sha256": "df456389267ee546fd9d6130300d9fd3449e612560f392fea8ea350d255b3251",

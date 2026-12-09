@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "3fde6898897ac1aefab0d8abaecae67c63822f5de5b843fd96fb7937f39b45c6",
+      "content_sha256": "811f2377d21c15275a024eba132e3ffeae4f60f829e1b9d69f5f057447b235cb",
       "kind": "local_disk",
       "path": "dag/derivations/integration/tfqm/tensor_composition.md",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Over Q(i), the d^2 fiducial rank-one projectors of C^d are trace-one idempotents spanning the d^2-dimensional real space of Hermitian matrices (real rank d^2, d = 1..4). Products of the fiducials of n and m span (nm)^2, which is local tomography for (n,m) in {(1,3),(2,2),(2,3),(3,2)}. The controlled shift C is unitary and prepares declared Schmidt coefficients. The partial transpose of the Bell state is the swap/2, with <01 - 10|swap|01 - 10> = -1, so the minimal cone is excluded by one coherent gate. A twisted gate and a dephased gate agree with C on all classical inputs but are rejected by the full calibration table. Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_python-1.map.json as qm_python-1/local-tomography-product-fiducials; main carries only a special case or weaker form (DER-259; checks_g04/src/local_tomography.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "083ad6852ec80644e0241ca04598e8afb87b508f29b74d4d6e7502801bb3477a",

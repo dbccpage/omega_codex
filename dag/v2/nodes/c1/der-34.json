@@ -5,12 +5,12 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/FiniteDistinction.lean",
+      "file": "fm/lean/Archive/FiniteDistinction.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.FiniteDistinction",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_distinction_verification.json",
       "role": "primary_lean_proof",
-      "source_sha256": "f9d24bffacd77ea20333c3c3f24bb0cf82e4c72d317b3582db08797c522ff692",
+      "source_sha256": "9458758d47139bd1fad5161fc247dd0153ace8a5110ebc814abf4eeeb21a460f",
       "theorems": [
         "list_all_true",
         "nat_beq_self",
@@ -73,12 +73,12 @@
       "target": "test:test_wdp_earlier_layers_suites"
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "8ce6881803017fb08cc9463fb44acc617f9f6c777c599f330ebd841974fe3aa3",
@@ -87,13 +87,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
+      "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -148,7 +148,7 @@
     "N16",
     "N22"
   ],
-  "revision": 5,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Wd2 formalizes finite-horizon relations and their word kernels, the no-escape equivalence, shortest separating words, endpoint-factored reports, and the greatest observation-preserving update congruence and minimal deterministic quotient. For WD2-T2, stabilization_horizon_le_card_sub_b0 establishes N ≤ cardS − b 0 for a supplied class-count sequence with strict growth before N and b N ≤ cardS. sharp_chain_general_witness exhibits a separating word of length m − 2 for m ≥ 2, and sharp_m5_bound checks selected five-state relations. Rust checks the first stable horizon on chains of sizes 2–9 and the count bound on sampled machines. Open in Lean are the class-count bridge for arbitrary finite machines and the exact first stable horizon of the sharp family. WD2-T6 is formalized by rInfinity_coarsest_congruence and minimal_deterministic_quotient_factorization.",
   "statement_sha256": "67377262cebc4fd625e42a4de0e047712befa882b5cbda8750d0e2819231ff03",

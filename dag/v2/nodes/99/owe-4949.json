@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Historical M3 ablation 52/142 vs 134/142 first-attempt passes is contaminated: the renderer supplies evaluated RHS and tells the participant to set d1_d0 = true; shadow numbers derive from node index. Legacy source: education/004_oepfp/_how_to_play/v4_operad_container_and_p_star_loop/m3_decoy_ablation_and_empirical_evidence.md. Listed in the legacy claim map legacy_2026-11-10/PFP-04.map.json as PFP-04/m3-decoy-ablation-ceiling; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "4fe6f4cbb528a9cce56655f2b7cb83e5cdfb211b82db389d6ba447a631a8845e",

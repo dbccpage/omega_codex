@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/ObserverReadout.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/ObserverReadout.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ObserverReadout",
       "receipt_path": "dag/derivations/06_wdp/observer_readout/evidence/observer_readout_verification.json",
@@ -32,7 +32,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "d563eec1dabb04377c2836b1ddc1b8b9ea592f01cb13b0c5e60e47806dd4bafe",
+      "bound_sha256": "0d3aea8f40bddfc560c5dec42a7fb61547704f43aa438c886aee60c8b8d6d26b",
       "crate": "checks_g08",
       "file": "code/rust/checks/checks_g08/tests/test_observer_readout.rs",
       "kind": "rust_check",
@@ -40,7 +40,7 @@
       "target": "test:test_observer_readout"
     },
     {
-      "content_sha256": "4631e01fcebbbe4dc0b2cddce59ff9915eaf674d9da851ff0ca2db9b8c8e9b26",
+      "content_sha256": "2c67af8ae3f8ffe12a06b094ad95011614ede5b4a6027555eab807ac72c36004",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/observer_readout/README.md",
       "role": "document_reference"
@@ -70,7 +70,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Lean checks the declared two-value, three-message table. Error, lie and honest delivery are pairwise disjoint on each claim row. The constant choice of m2 can agree with witness 0 when the sender retained 1. In the request table, pay executes exactly when it is proposed and the external grant matches. For any report and proposal map into {keep, pay}, the intact gate returns keep when the external grant is absent or mismatched. The three finite statements use no axioms. The general conditional gate uses propext through TFQ-0626. The Rust comparison checks all 288 claim rows and 12 request rows with the Lean toolchain enabled. The grant is supplied separately and its validity is an input.",
   "statement_sha256": "8f616026403f73d3aa1870c6c75c1769a64187750ee7787a36eb9e5b3057849f",

@@ -25,7 +25,7 @@
       ]
     },
     {
-      "bound_sha256": "7916d6b11ba2d2a5d0d8732b6c02c12999cc981201d10a39df974020b869f4f1",
+      "bound_sha256": "900308d2936118afc0dd4a77e65080b6a1dff51e8379034614e895a8f6e91cc2",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_mixing_classification.rs",
       "kind": "rust_check",
@@ -33,11 +33,10 @@
       "target": "test:test_mixing_classification"
     },
     {
-      "bound_sha256": "2c71448f2329dad1c45977507efda43fdd409c8d178cacf5fb84da0947589c03",
+      "bound_sha256": "2db5f7f5880eb8a28fc78368c9a6a2013d66b0223661b17deb526b1863c98aff",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_sign_matrix_mixing_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_sign_matrix_mixing_mutations.json",
       "role": "rust_check",
       "target": "test:test_sign_matrix_mixing_mutations"
     },
@@ -48,7 +47,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "ced0c55e188872759d460e4641466ff021d9967d5a133dae30d07918e9c10ffb",
+      "content_sha256": "c919c371cba2cfc8883d4fd39e61dbd0c2fbf782d491dd453c78da664e50cd79",
       "kind": "local_disk",
       "path": "dag/derivations/08_l1_to_l2/der_12303_sign_matrix_mixing.md",
       "role": "document_reference"
@@ -78,7 +77,7 @@
     "N29",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/SignMatrixMixing.lean (new core-only derivation, imports WitnessedDifference.MixingClassification, axioms within propext and Quot.sound; the N-sector follow-up to DER-12301, from a further external model run (ChatGPT GPT-6 Astra Pro), rewritten here). Under the 4 x 4 Sylvester matrix H4 every common quadratic form keeps weight at scale 4 (h4_keeps), including the anisotropic m^2 + 2n^2 (h4_anisotropic_keeps): more sectors do not force the square of the modulus. A nonnegative, zero-normalised readout kept by H4 and nonzero somewhere has scale 4, from the eight signed singleton states (h4_scale_four). Under the cyclic sum map I + S, a_j to a_j + a_{j+1} (S the cyclic shift, a permutation, which itself keeps a common sector sum at scale 1), the only nonnegative, zero-normalised, separable keeping readout is zero for N = 3 (cyclic3_only_zero) and, for a positive scale, for N = 4 via the alternating kernel state (cyclic4_only_zero). Outside sign matrices unequal weights occur: T = [[1, 2], [1, -1]] keeps q(a) + 2q(b) at scale 3 for every quadratic form (weighted_keeps). The perturbation witness of the source reads 26 at (5, 0, 0, 0) and 101 after H4 (h4_perturbation_witness). Not mechanised here and owed as OWE-10303: the general sign-matrix theorem (a nonzero readout exists iff T^T T = N I, then c = N and all sectors equal one PSD form), the odd-part elimination for H4, and H8.",
   "statement_sha256": "56042864a4bf59b5cdb59a3206a2c185c87e7ed7b0ebcebba0fe9c2704a5d3e3",
@@ -90,7 +89,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "four-sector-hadamard-weight-keeping-and-cyclic-sum-zero-controls",
       "role": "primary",
-      "statement_sha256": "be7634c24e628731aecc0456c34b36e18205c833de92a4d3902fc96e93eba66c",
+      "statement_sha256": "56042864a4bf59b5cdb59a3206a2c185c87e7ed7b0ebcebba0fe9c2704a5d3e3",
       "system": "MSC2020"
     },
     {
@@ -99,13 +98,13 @@
       "label": "Enumerative combinatorics",
       "review_slug": "four-sector-hadamard-weight-keeping-and-cyclic-sum-zero-controls",
       "role": "secondary",
-      "statement_sha256": "be7634c24e628731aecc0456c34b36e18205c833de92a4d3902fc96e93eba66c",
+      "statement_sha256": "56042864a4bf59b5cdb59a3206a2c185c87e7ed7b0ebcebba0fe9c2704a5d3e3",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The declared Hadamard examples retain anisotropy and fix scale four. The cyclic sum maps have separate zero-readout results in sizes three and four.",
-    "reviewed_statement_sha256": "be7634c24e628731aecc0456c34b36e18205c833de92a4d3902fc96e93eba66c",
+    "reviewed_statement_sha256": "56042864a4bf59b5cdb59a3206a2c185c87e7ed7b0ebcebba0fe9c2704a5d3e3",
     "slug": "four-sector-hadamard-weight-keeping-and-cyclic-sum-zero-controls",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

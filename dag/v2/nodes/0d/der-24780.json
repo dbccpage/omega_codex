@@ -16,13 +16,13 @@
       ]
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f22bd607aec2b47c8e34c6f2e7bf8c20b40a7649d0466f4641bee1dbe46840e0",
+      "content_sha256": "bdfcecbcea83b8e06d2bb5639106df7bab22d663c2ee596b5872c5cd2e020f26",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_19.md",
       "role": "document_reference"
@@ -38,7 +38,7 @@
   "claim_role": "verification",
   "code": "INTAKE-RESULT-4780",
   "defines_terms": [],
-  "gate_status": "NEEDS_RE_REVIEW",
+  "gate_status": "APPROVED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Half-angle tower level 2 has norm 1/20.",
   "statement_sha256": "3a8c56ac0bb6cbf621afda13671448f824ece897412f6e2f5a91f3600a8ae357",

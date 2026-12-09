@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "f629eedc1ec343f72fa878b879fa67c430a58dfc9ebfa8483cb9d602139927b4",
+      "content_sha256": "f5c9b91ed53e2d79c90f26db1f2e12679511d6f0c363023c89a50221bb64e018",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N003L1ObstructionFramework/Lean4/LpCochains.lean",
+      "path": "fm/lean/ProofChecks/Reasoning/GradeOne/LpCochains.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"

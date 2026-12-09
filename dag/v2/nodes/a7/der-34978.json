@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The composite encoding reflects equality of attained values exactly when its first stage reflects their equality and the second stage reflects equality on the first stage's attained image.",
   "statement_sha256": "8e3f6f0792c291acf859eb08f1e469c8f86892f092e0b94ba37131010bd6c8ef",

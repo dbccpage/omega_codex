@@ -3,11 +3,11 @@
     {
       "content_sha256": "cfa5690056db7af1d5a08d3312088eb297bb8a2ee2a9c43deb9f3fc717891d40",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Type theory",
       "review_slug": "no-total-authority-extractor-on-residuals",
       "role": "primary",
-      "statement_sha256": "ea6cb9c695470500446f4e9a8030362167422b14af72b31102ef146b45c2b262",
+      "statement_sha256": "d30aba4fe923e80a40df7bc8b3b4185e223cf893b1f4cefea36d0298e21be355",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "no-total-authority-extractor-on-residuals",
       "role": "secondary",
-      "statement_sha256": "ea6cb9c695470500446f4e9a8030362167422b14af72b31102ef146b45c2b262",
+      "statement_sha256": "d30aba4fe923e80a40df7bc8b3b4185e223cf893b1f4cefea36d0298e21be355",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "7ce0b2d40f9bdd10dc2321e16cd563a68865af2ccfe2fc5f2d494269ba1e2100"
     },
     "rationale": "Given an actual residual outcome, a total extractor assigning authority to all such terminals would have to produce authority on that outcome.",
-    "reviewed_statement_sha256": "ea6cb9c695470500446f4e9a8030362167422b14af72b31102ef146b45c2b262",
+    "reviewed_statement_sha256": "d30aba4fe923e80a40df7bc8b3b4185e223cf893b1f4cefea36d0298e21be355",
     "slug": "no-total-authority-extractor-on-residuals",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

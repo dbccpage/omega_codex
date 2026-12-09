@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/FeedbackRecordReach.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/FeedbackRecordReach.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.FeedbackRecordReach",
       "receipt_path": "dag/derivations/08_succession/evidence/lean_receipts/wdp_feedback_record_reach_verification.json",
@@ -54,7 +54,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cf9327707d57860040c90dca8a6540c5ab2412bbc841afd7dadcb18feb85a674",
+      "bound_sha256": "a4d9df82decbbb199825e74b98f8d61eb6fd3275537d4ec5a3041ebcdff93c67",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_feedback_record_reach_mutations.rs",
       "kind": "rust_check",
@@ -62,13 +62,13 @@
       "target": "test:test_feedback_record_reach_mutations"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "532b319f5c92620646eb3546b694d875df7de99250f7323512f1e8fd8111f36d",
+      "content_sha256": "14ae9c014c9aa0bd54c8066bb4625d6141e84aff1a1cb7085dc38f09fd4d21a8",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_145_feedback_record_reach.md",
       "role": "document_reference"
@@ -101,7 +101,7 @@
     "N27",
     "N28"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/FeedbackRecordReach.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4/Sixteenth/Reach.lean and State.lean; layer operational specification) on the state RSt of FeedbackRecordCost: the mass never falls along a run (cited from FeedbackRecordCost, aggregate analogue AdmissionCount.every_run_mass_monotone) and is used for one-way reachability: oneTerm16 reaches ara16 in one change and ara16 never reaches oneTerm16, while on the ninth state ara reaches the one-term state, so the has-a-term criterion fails (one_way16, has_term_criterion_fails16, no_run_ara16_to_oneTerm16). Every state with a term reaches itself in two changes (cycle2_term, by the assertion, record-only or add-term route; the add-term route cycle2_term_route needs well-formedness); a state with an assertion reaches itself in two changes by removing its head assertion and admitting the leftover (cycle2_assert, cycle2_of_assertion); so runs of length 2k + j exist for every k (cycles16, unbounded_term, unbounded_assert, ara16_cycles); add-then-remove is not a cycle (add_remove_ne16). The empty state has no cycle and is never returned to (no_cycle_at_empty16, no_return_to_empty16). The ninth's results are exactly the empty-record results (results_ninth_iff16), and any two lists of pairs on the same terms with any record on those terms make a result (results_pair16); that a state is a result iff well formed is result16_iff of FeedbackRecordCost. Negative fixtures: term_cycle_route_needs_wf (route only), no_cycle_at_empty16, add_remove_ne16. No minimum is stated. Admissions without a catalog key, named in the module: record as a list of pairs (reading C-R1), admission as a fourth kind of assertion addition, sum reading of identification on the record, relations as Rel, list order as data. Differences from the source: list carrier instead of Finset multiplicity maps; cycle2_assert stated for the head assertion with exact return, covering every state with an assertion; results_pair16 over pair lists; empty-state facts added. OPEN/OWED: reach16_admit_all, the exchange reachability results, the map to AdmissionCount totals.",
   "statement_sha256": "5ae6f4e5abd5574db5057726ac38a5f9d14c5f7895e7fc66ff271880f243c8f6",
@@ -113,7 +113,7 @@
       "label": "Formal languages and automata",
       "review_slug": "feedback-record-mass-and-one-way-reach",
       "role": "primary",
-      "statement_sha256": "bbc794c4e3f82c8ff7453b0892e7f288a85281d8b6ababb2c96b20eafc0d4c94",
+      "statement_sha256": "5ae6f4e5abd5574db5057726ac38a5f9d14c5f7895e7fc66ff271880f243c8f6",
       "system": "MSC2020"
     },
     {
@@ -122,7 +122,7 @@
       "label": "Order, lattices, ordered algebraic structures",
       "review_slug": "feedback-record-mass-and-one-way-reach",
       "role": "secondary",
-      "statement_sha256": "bbc794c4e3f82c8ff7453b0892e7f288a85281d8b6ababb2c96b20eafc0d4c94",
+      "statement_sha256": "5ae6f4e5abd5574db5057726ac38a5f9d14c5f7895e7fc66ff271880f243c8f6",
       "system": "MSC2020"
     },
     {
@@ -131,13 +131,13 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "feedback-record-mass-and-one-way-reach",
       "role": "secondary",
-      "statement_sha256": "bbc794c4e3f82c8ff7453b0892e7f288a85281d8b6ababb2c96b20eafc0d4c94",
+      "statement_sha256": "5ae6f4e5abd5574db5057726ac38a5f9d14c5f7895e7fc66ff271880f243c8f6",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The mass invariant gives a one-way fixture. Other supplied runs show cycles and controls on admissible reversals.",
-    "reviewed_statement_sha256": "bbc794c4e3f82c8ff7453b0892e7f288a85281d8b6ababb2c96b20eafc0d4c94",
+    "reviewed_statement_sha256": "5ae6f4e5abd5574db5057726ac38a5f9d14c5f7895e7fc66ff271880f243c8f6",
     "slug": "feedback-record-mass-and-one-way-reach",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

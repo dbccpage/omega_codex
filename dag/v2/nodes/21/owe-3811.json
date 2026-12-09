@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -26,7 +26,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): With Y_Q = 1/6, Y_u = 2/3, Y_d = -1/3, Y_L = -1/2, Y_e = -1 and N_c colours: 2Y_Q - Y_u - Y_d = 0; N_c(2Y_Q - Y_u - Y_d) + 2Y_L - Y_e = 0; N_c Y_Q + Y_L = (N_c - 3)/6; N_c(2Y_Q^3 - Y_u^3 - Y_d^3) + 2Y_L^3 - Y_e^3 = (3 - N_c)/4. The last two vanish iff N_c = 3. Under Y_Q = 1/(2N_c), Y_u,d = Y_Q +- delta the cubic condition reduces to delta^2 = 1/4. Listed in the legacy claim map tfqm_pfprust_2026-11-11/gauge_field-2.map.json as gauge_field-2/sm-anomaly-traces-nc; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "70ea7304ba48d92f1be892ed50b57c2dcafb72ab3cfc2f811649ea919c32c607",

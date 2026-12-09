@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/AgentFour/Remainder.lean",
+      "file": "fm/lean/Derivations/Reasoning/AgentFour/Remainder.lean",
       "kind": "lean_decl",
       "module": "Reasoning.AgentFour.Remainder",
       "receipt_path": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json",
@@ -67,7 +67,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The pinned run_self_test supplies literal arguments to H1 through H13 and packs their verdicts into the report. Its first two controls include accuracies 0.40 and 0.65 and stages 1, 3, 5 and 8. The separate H0 path consumes a gate receipt. The H1–H13 self-test establishes evaluator plumbing only.",
   "statement_sha256": "6675f61ab24bde3172c0b20d1d5686cfdcf53ef43ec3964b048dac47e18895e5",

@@ -1,0 +1,227 @@
+{
+  "nodes": 4802,
+  "unique_node_ids": 4802,
+  "edges": 11231,
+  "unique_edge_triples": 11231,
+  "lean_inventory_count": 969,
+  "changes_by_kind": {
+    "lean_inventory.source:reloc_map": 424,
+    "node.doc_refs:atlas_documentation": 151,
+    "node.doc_refs:atlas_papers_cosmos": 73,
+    "node.doc_refs:atlas_papers_cosmos_suffix": 2,
+    "node.doc_refs:education_u1_genesis": 68,
+    "node.doc_refs:lean_relocated": 976,
+    "node.doc_refs:reloc_map": 1,
+    "node.doc_refs:rust_unique": 13,
+    "node.lean_file:lean_relocated": 343,
+    "node.lean_file:reloc_map": 584,
+    "node.lean_files:lean_relocated": 23,
+    "node.lean_files:reloc_map": 1,
+    "node.rust_modules:rust_unique": 1
+  },
+  "total_path_updates": 2660,
+  "deduped_artifact_lists": 47,
+  "remaining_missing_count": 66,
+  "remaining_missing_sample": [
+    {
+      "scope": "node:DER-01:lean_files",
+      "path": "fm/lean/OmegaCodexEschaton/PrimitiveWitnessCompat.lean"
+    },
+    {
+      "scope": "node:DER-05:lean_files",
+      "path": "fm/lean/OmegaCodexEschaton/Observation.lean"
+    },
+    {
+      "scope": "node:OWE-350:doc_refs",
+      "path": "agda/README.md"
+    },
+    {
+      "scope": "node:OWE-350:doc_refs",
+      "path": "agda/ObserverIdentity.agda"
+    },
+    {
+      "scope": "node:OWE-350:agda_files",
+      "path": "agda/ObserverIdentity.agda"
+    },
+    {
+      "scope": "node:OWE-350:agda_files",
+      "path": "agda/XorPresentation.agda"
+    },
+    {
+      "scope": "node:OWE-3387:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean"
+    },
+    {
+      "scope": "node:OWE-3388:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean"
+    },
+    {
+      "scope": "node:OWE-3389:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean"
+    },
+    {
+      "scope": "node:OWE-4361:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/LGGR.lean"
+    },
+    {
+      "scope": "node:OWE-4366:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/LggrNonFactorization.lean"
+    },
+    {
+      "scope": "node:OWE-4396:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean"
+    },
+    {
+      "scope": "node:OWE-4397:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean"
+    },
+    {
+      "scope": "node:OWE-4398:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean"
+    },
+    {
+      "scope": "node:OWE-4399:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean"
+    },
+    {
+      "scope": "node:OWE-4400:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean"
+    },
+    {
+      "scope": "node:OWE-4542:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/UnitRows.lean"
+    },
+    {
+      "scope": "node:OWE-4546:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean"
+    },
+    {
+      "scope": "node:OWE-4547:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean"
+    },
+    {
+      "scope": "node:OWE-4548:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/NormalForms/BQNF.lean"
+    },
+    {
+      "scope": "node:OWE-4571:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/Simplex/AutoP/Kernel.lean"
+    },
+    {
+      "scope": "node:OWE-4572:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/Simplex/AutoP/Kernel.lean"
+    },
+    {
+      "scope": "node:OWE-4639:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N013OperatorLiftsTraceMetricsAndRepresentationLimits/Lean4/Lifts.lean"
+    },
+    {
+      "scope": "node:OWE-4640:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N013OperatorLiftsTraceMetricsAndRepresentationLimits/Lean4/Lifts.lean"
+    },
+    {
+      "scope": "node:OWE-4641:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N013OperatorLiftsTraceMetricsAndRepresentationLimits/Lean4/Lifts.lean"
+    },
+    {
+      "scope": "node:OWE-4642:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N013OperatorLiftsTraceMetricsAndRepresentationLimits/Lean4/Lifts.lean"
+    },
+    {
+      "scope": "node:OWE-4643:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N013OperatorLiftsTraceMetricsAndRepresentationLimits/Lean4/Lifts.lean"
+    },
+    {
+      "scope": "node:OWE-4644:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N013OperatorLiftsTraceMetricsAndRepresentationLimits/Lean4/Lifts.lean"
+    },
+    {
+      "scope": "node:OWE-4645:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N013OperatorLiftsTraceMetricsAndRepresentationLimits/Lean4/Lifts.lean"
+    },
+    {
+      "scope": "node:OWE-4674:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/TotalUnimodularity.lean"
+    },
+    {
+      "scope": "node:OWE-4675:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/TotalUnimodularity.lean"
+    },
+    {
+      "scope": "node:OWE-4676:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/TotalUnimodularity.lean"
+    },
+    {
+      "scope": "node:DER-16570:doc_refs",
+      "path": "experiments/chalmers/sources/gerunds_reunion_astra/docs/tally_and_experience.md"
+    },
+    {
+      "scope": "node:DER-16571:doc_refs",
+      "path": "experiments/chalmers/sources/gerunds_reunion_astra/docs/tally_and_experience.md"
+    },
+    {
+      "scope": "node:DER-24639:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N013OperatorLiftsTraceMetricsAndRepresentationLimits/Lean4/Lifts.lean"
+    },
+    {
+      "scope": "node:DER-24641:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N013OperatorLiftsTraceMetricsAndRepresentationLimits/Lean4/Lifts.lean"
+    },
+    {
+      "scope": "node:DER-24642:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N013OperatorLiftsTraceMetricsAndRepresentationLimits/Lean4/Lifts.lean"
+    },
+    {
+      "scope": "node:DER-24542:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/UnitRows.lean"
+    },
+    {
+      "scope": "node:DER-24674:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/TotalUnimodularity.lean"
+    },
+    {
+      "scope": "node:DER-24675:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/TotalUnimodularity.lean"
+    },
+    {
+      "scope": "node:DER-24676:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/TotalUnimodularity.lean"
+    },
+    {
+      "scope": "node:DER-24361:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/LGGR.lean"
+    },
+    {
+      "scope": "node:DER-24361:doc_refs",
+      "path": "fm/lean/Tfqm/Imported/LegacyTopLevel/LGGR.lean"
+    },
+    {
+      "scope": "node:DER-24366:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/LggrNonFactorization.lean"
+    },
+    {
+      "scope": "node:DER-24366:doc_refs",
+      "path": "fm/lean/Tfqm/Imported/LegacyTopLevel/LggrNonFactorization.lean"
+    },
+    {
+      "scope": "node:DER-24271:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean"
+    },
+    {
+      "scope": "node:DER-24272:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean"
+    },
+    {
+      "scope": "node:DER-24273:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean"
+    },
+    {
+      "scope": "node:DER-24274:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean"
+    },
+    {
+      "scope": "node:DER-24396:doc_refs",
+      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/TowerZeta.lean"
+    }
+  ]
+}

@@ -31,7 +31,7 @@
       ]
     },
     {
-      "bound_sha256": "a73080e846d42590027695533009306aad8aa877744d398f00d80e0a7c6d60af",
+      "bound_sha256": "caf3c188dbe8456fe6029e78510ec9a74c055a16d29da8b0667ec6bb6eeb2e9e",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_transfer_sums.rs",
       "kind": "rust_check",
@@ -39,11 +39,10 @@
       "target": "test:test_transfer_sums"
     },
     {
-      "bound_sha256": "261bfd3e28b05aa87f512d2db98238c974d575b2c0b94024aee5fdaf00237a74",
+      "bound_sha256": "3bbe0fe6fc49832a5c08e4f214676a07fe526b42dd25ba6fa9c882e79f6ba437",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_transfer_sums_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_transfer_sums_mutations.json",
       "role": "rust_check",
       "target": "test:test_transfer_sums_mutations"
     },
@@ -54,13 +53,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "adee39ba0ce0303ef192197627b7484db10330fc7a157e0e4bc193acfae2f4cd",
+      "content_sha256": "243f29b4951644c8c3ca3bd2e3b843d0ee1ac7bf192ea11a925b6a5d07eb65ee",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/phase_kernels/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4056bc2ee2c5ba70c0518db6a5a39559dea2bd301f1410e076593eea10ac0860",
+      "content_sha256": "df7dc16d7e4ef5ddb2e8ef4e3801e6cf41f91a88e55309dd827c2b93e8fcfaf2",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/schrodinger_from_terms.md",
       "role": "document_reference"
@@ -91,7 +90,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/PhaseKernels/TransferSums.lean (new, milestone 5.6; standalone, core only, axioms within propext). For an integer matrix T on n sites (a rational transfer scaled by a common denominator) and every length m: |(T^m) i j| <= (|T|^m) i j entry by entry, with |T| the entry-by-entry absolute value (entry_bound), so the signed closed-path sum is bounded by the absolute one, |Tr T^m| <= Tr |T|^m (trace_bound); with no negative entry the two agree entry by entry (nonneg_equal, nonneg_trace). Fixture Triangle (by decide): the Euler transfer T = I - (2/3) H of two free fermions on the triangle, H with eigenvalues -1, -1, 2 in the occupation basis, kept as T3 = 3T = 3I - 2A. T3 (1, 1, 1) = -(1, 1, 1), so T has eigenvalue -1/3, and 5/3 twice; the 27 closed paths of length 3 split as 3 of weight 1, 18 of weight 4/9 and 6 of weight -8/27; the census sums to the signed trace 27 Tr T^3 = 249 = (-1)^3 + 5^3 + 5^3, against the absolute 345 (83/9 against 115/9, the gap 2 x 6 x 8 from the six paths round the triangle); at length 2 both are 51. Only the finite sums are claimed: exp(-beta H) and the partition function are not. Rust: |Tr T^m| <= Tr |T|^m and the entry bound on every 2 x 2 matrix with entries in -2..2 and every 3 x 3 with entries in -1..1, m = 1..4; equality for nonnegative entries; the closed-path census equals both traces, and the inequality is strict exactly when the census has a positive and a negative weight; the triangle fixture. Six statement mutations fail to compile.",
   "statement_sha256": "47d2bf3f4c157539591ae33f155109a5dc5a90889b3580ed458e9c4a4dd60116",
@@ -103,7 +102,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "signed-transfer-power-entries-and-traces-bounded-by-absolute-transfer",
       "role": "primary",
-      "statement_sha256": "e8e60080812ed9f830bfde3054472b0c903adac4b22c434d7fa421e9886f3abc",
+      "statement_sha256": "47d2bf3f4c157539591ae33f155109a5dc5a90889b3580ed458e9c4a4dd60116",
       "system": "MSC2020"
     },
     {
@@ -112,7 +111,7 @@
       "label": "Inequalities in real analysis",
       "review_slug": "signed-transfer-power-entries-and-traces-bounded-by-absolute-transfer",
       "role": "secondary",
-      "statement_sha256": "e8e60080812ed9f830bfde3054472b0c903adac4b22c434d7fa421e9886f3abc",
+      "statement_sha256": "47d2bf3f4c157539591ae33f155109a5dc5a90889b3580ed458e9c4a4dd60116",
       "system": "MSC2020"
     },
     {
@@ -121,13 +120,13 @@
       "label": "Enumerative combinatorics",
       "review_slug": "signed-transfer-power-entries-and-traces-bounded-by-absolute-transfer",
       "role": "secondary",
-      "statement_sha256": "e8e60080812ed9f830bfde3054472b0c903adac4b22c434d7fa421e9886f3abc",
+      "statement_sha256": "47d2bf3f4c157539591ae33f155109a5dc5a90889b3580ed458e9c4a4dd60116",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Entrywise absolute powers are bounded by powers of the entrywise absolute matrix. Summing the diagonal gives the traced path bound.",
-    "reviewed_statement_sha256": "e8e60080812ed9f830bfde3054472b0c903adac4b22c434d7fa421e9886f3abc",
+    "reviewed_statement_sha256": "47d2bf3f4c157539591ae33f155109a5dc5a90889b3580ed458e9c4a4dd60116",
     "slug": "signed-transfer-power-entries-and-traces-bounded-by-absolute-transfer",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

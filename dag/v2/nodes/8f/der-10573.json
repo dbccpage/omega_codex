@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/Source/GluingCycleRepairNotes.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/Source/GluingCycleRepairNotes.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.GluingCycleRepairNotes",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/gluing_cycle_repair_notes_verification.json",
@@ -32,7 +32,7 @@
       ]
     },
     {
-      "bound_sha256": "99f4472cad7f5e4f9730beb648b8d1ee48ad738d8daf925a573ff71cba997e1b",
+      "bound_sha256": "c041f79420859bb5c67acca95e690f0dabed1aaa16ddeb2f90bf809603d107b7",
       "crate": "inquiry-boundary",
       "file": "code/rust/cognitive_warfare/tests/m22_gluing_cycle_repair_notes.rs",
       "kind": "rust_check",
@@ -142,7 +142,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "deadfff18bc27bf0f90a08885ff3cc38ebe45e4bd86b8be49d400f02fcb61dd8",
+      "content_sha256": "33571dd3eb3b508d7af0934e7b0a6956a10b5a01526155d8fb56f97dd0dabd9a",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10573_gluing_cycle_repair_notes.md",
       "role": "document_reference"
@@ -154,15 +154,15 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "content_sha256": "a40f2b3d066b843f62ba0f42eeb1da367557dce9daf78717a080f7032ea1c056",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -184,7 +184,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "code/rust/src/cognitive_warfare/tests/m22_gluing_cycle_repair_notes.rs reads all 28 copied M22 README files under dag/derivations/cw_migration/source/ and checks byte lengths, SHA-256 digests, nonempty headings, exact archived destination links across nine Lean names (PairwiseGlobalObstruction at DER-10577, ContextGraphBoundary at DER-10578, CapBoundedElimination at DER-10587, and FiniteSupportGluing at DER-10593 ported across 5 notes, plus 5 core-Rat names absent from lean4/CognitiveWarfare/Source/ and owed at OWE-8032 across 23 notes), 17 Rust source files, and 11 Rust test files, alongside ledger case counts and independent corruption, truncation, heading, and link controls. CognitiveWarfare.Source.GluingCycleRepairNotes checks the manifest partition, note-reading separation, triangle and odd-cycle Boolean obstructions, integer coboundary path telescoping and closed-cycle sums, junction-tree running-intersection gluing, and two-support gluing decomposition across 17 theorems. The crate tests code/rust/src/cognitive_warfare/tests/archived_born_support.rs (3 tests), code/rust/src/cognitive_warfare/tests/biased_cycle.rs (4 tests), code/rust/src/cognitive_warfare/tests/binary_cycle_feasibility.rs (8 tests), code/rust/src/cognitive_warfare/tests/cochain_exactness.rs (9 tests), code/rust/src/cognitive_warfare/tests/constraint_triangle.rs (2 tests), code/rust/src/cognitive_warfare/tests/context_graph_boundary.rs (5 tests), code/rust/src/cognitive_warfare/tests/finite_support_gluing.rs (9 tests), code/rust/src/cognitive_warfare/tests/odd_cycle_repair.rs (5 tests), code/rust/src/cognitive_warfare/tests/one_click_gluing.rs (7 tests), code/rust/src/cognitive_warfare/tests/probabilistic_gluing.rs (32 tests), and code/rust/src/cognitive_warfare/tests/rational_chsh_gluing.rs (4 tests) passed on 2026-11-17. Those 88 historical cases did not read the notes. Existing Lean modules stay at DER-10577, DER-10578, DER-10587, and DER-10593, and missing core-Rat ports stay at OWE-8032.",
   "statement_sha256": "da84e3cf86479cfb0fd2d64ee8cc541230f85580fc238dc2fc8fb5a6348cf9b6",

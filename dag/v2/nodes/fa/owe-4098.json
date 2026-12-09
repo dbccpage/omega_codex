@@ -3,11 +3,11 @@
     {
       "content_sha256": "3c9749e8eda8269012c4d076f76256089ac80c809a0eb2a0d6abf110e62daf3f",
       "kind": "local_disk",
-      "path": "fm/lean/LGGR/LggrVIII.lean",
+      "path": "fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6465b62af80e56f23a60b98c4b37574aa5e71024d9d55e5966374379e6df7667",
+      "content_sha256": "5eb9301c9b772fbf98a93a7907a1cf09b13e59506105a675b0e0292ecb41ea87",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_thousand/results.tsv",
       "role": "document_reference"
@@ -62,7 +62,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-9714",
       "edge_note_sha256": "2e583c255a11f4dfc3e3af24457f76970b06bd6277171e73f6db4fab2df927f2",
-      "statement_sha256": "83d932fa8ff9ec6e03915844076239809c4b14e6814be9988a035ed743f809ad"
+      "statement_sha256": "7f0f8cc81b91a55e9d46458d365d44658509822210e2bbde291e2937f03bf18a"
     },
     "rationale": "The registered declaration bounds the sum of two positive integer expert totals and separately checks the opposite unit supports with zero product normalizer.",
     "reviewed_statement_sha256": "00be1435bfb98274de5ded26433caa7fec96e7c469c8bb76f28fb227bb63c924",

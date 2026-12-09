@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/LegacyObserverAdapters.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/LegacyObserverAdapters.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LegacyObserverAdapters",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_legacy_observer_adapters_verification.json",
@@ -28,7 +28,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -42,21 +42,20 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ca8bc9add21a8682455b73eaa2479095552a69de21b4ca65e6cb394bd081a4b2",
+      "content_sha256": "20c46cdd9e5776fc5affeae1a68deaadcd22592a5688ad6e00f56f72b70df0be",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0636_wdp_gb11_legacy_observer_adapters_repair_annihilation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "fc367e85e3489b557020a5fed1c1db7fc22840048755cacb29fcf73957100ae8",
       "kind": "local_disk",
-      "path": "code/rust/wdp_genesis_bridges/legacy_adapters.rs",
+      "path": "code/rust/src/wdp_genesis_bridges/legacy_adapters.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -93,7 +92,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp gb11 legacy observer adapters repair annihilation formalizes exact relations verified by Lean theorems repair_invariance_iff_annihilates, erased_packets_identical over declared finite carriers.",
   "statement_sha256": "cee0acf26aa991cc0a5f8b0f190fd088c1d132eba7332efeeacb42515f04a90a",

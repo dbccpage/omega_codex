@@ -8,7 +8,7 @@
       "file": "fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LorentzSprinklingObstruction",
-      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.compat-4.33.json",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
       "role": "primary_lean_proof",
       "source_sha256": "fc00b1b91546d06125643c02bfdd8284d3e28bea2b8745e004e0a47a9bf1df24",
       "theorems": [
@@ -26,7 +26,7 @@
       ]
     },
     {
-      "bound_sha256": "b83a7cb76d237d227b97a860c1a10991c33513f39fa7d3eaa484eb680216a8e9",
+      "bound_sha256": "39643bd81cf5fc52db1086cfef7709cee149443484a7b2df6fcfcde8d72b9384",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs",
       "kind": "rust_check",
@@ -34,11 +34,10 @@
       "target": "test:test_lorentz_sprinkling_obstruction"
     },
     {
-      "bound_sha256": "c639e030f1d7285bb5ce7af03f6398670c268553996f8b72df2937d3652d5722",
+      "bound_sha256": "7e82bb71c983cf2b9cb258881e0e4d79ac029466cbf142dceaf8b2a5dec942c4",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_lorentz_sprinkling_obstruction_mutations.json",
       "role": "rust_check",
       "target": "test:test_lorentz_sprinkling_obstruction_mutations"
     },
@@ -49,7 +48,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "3d696adec3e5573c327507d1d386a0d46345d1739358b076dbd97a0427622ef0",
+      "content_sha256": "c2701f29717ae3cd9559226d51db8e53673e43db50bf44902cf80ffa2d5cca5d",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_15031_boost_escape_lattice.md",
       "role": "document_reference"
@@ -80,7 +79,7 @@
     "N25",
     "RT-07"
   ],
-  "revision": 5,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean (Wave 1 Test 2, claim_version v1; imports WitnessedDifference.CausalOrder and WitnessedDifference.MyrheimMeyer; explicit (t, x) coordinates with (u, v) = (t - x, t + x) correspondence; dependencies within propext and Quot.sound): certifies forward L1 box escape |t_m| + |x_m| > R for all m >= floor(R / (|u(e)| * (k - 1))) + 1 whenever k > 1, R > 0, and u(e) != 0 (expanding_u_ray_box_escape), plus inverse-boost escape on v(e) != 0 (inverse_boost_v_ray_box_escape); exhibits the contracting null-ray countermodel e = (1, 1) (corresponding to (u, v) = (0, 2)) where iterBoost (5/4) (3/4) (1, 1) m = (1/2^m, 1/2^m) remains inside |t| + |x| <= 2 for every m while the inverse boost escapes (contracting_null_ray_countermodel); and certifies non-preservation of every lattice a Z x a Z (5a/4 notin a Z for a > 0: lattice_one_step_not_integer_multiple) together with exact reduced iterates iterBoost (5/4) (3/4) (1, 0) m = ((2^(2m) + 1)/2^(m+1), (1 - 2^(2m))/2^(m+1)) having odd coprime numerators (gcd = 1) and exact reduced denominator 2^(m+1) for every m >= 1 (threeFifths_iter_unit_timelike_exact). Replayed in exact CheckedRat Rust up to m = 12 with killed contracting-ray mutation.",
   "statement_sha256": "6595a876ae5475dd66217e8a5a18caa84a7674b426f2b5fe56b3890d32b76cfc",
@@ -92,7 +91,7 @@
       "label": "Special relativity",
       "review_slug": "rational-boost-ray-escape-and-lattice-denominator-growth",
       "role": "primary",
-      "statement_sha256": "aa5dcdcfd21fc6e88da8bd1d56e3ae17c4d4dd1df66b03c9f02b21ae4132b902",
+      "statement_sha256": "6595a876ae5475dd66217e8a5a18caa84a7674b426f2b5fe56b3890d32b76cfc",
       "system": "PhySH"
     },
     {
@@ -101,7 +100,7 @@
       "label": "Geometry",
       "review_slug": "rational-boost-ray-escape-and-lattice-denominator-growth",
       "role": "secondary",
-      "statement_sha256": "aa5dcdcfd21fc6e88da8bd1d56e3ae17c4d4dd1df66b03c9f02b21ae4132b902",
+      "statement_sha256": "6595a876ae5475dd66217e8a5a18caa84a7674b426f2b5fe56b3890d32b76cfc",
       "system": "MSC2020"
     },
     {
@@ -110,13 +109,13 @@
       "label": "Elementary number theory",
       "review_slug": "rational-boost-ray-escape-and-lattice-denominator-growth",
       "role": "secondary",
-      "statement_sha256": "aa5dcdcfd21fc6e88da8bd1d56e3ae17c4d4dd1df66b03c9f02b21ae4132b902",
+      "statement_sha256": "6595a876ae5475dd66217e8a5a18caa84a7674b426f2b5fe56b3890d32b76cfc",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Escape depends on the expanding null coordinate. The contracting null ray stays in a bounded box, and the specified boost iterates have the exact reduced denominators.",
-    "reviewed_statement_sha256": "aa5dcdcfd21fc6e88da8bd1d56e3ae17c4d4dd1df66b03c9f02b21ae4132b902",
+    "reviewed_statement_sha256": "6595a876ae5475dd66217e8a5a18caa84a7674b426f2b5fe56b3890d32b76cfc",
     "slug": "rational-boost-ray-escape-and-lattice-denominator-growth",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

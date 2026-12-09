@@ -7,13 +7,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "51b11abf1052a1c14efc079f0090b37b35068aa1780172b3ef046b7d27e19689",
+      "content_sha256": "9b2106be84731d57bb1f6a995611e5c5f6646aa625f1239052234cdced361db0",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/owe_36_leftover_classification_totality.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "content_sha256": "ce9a5f11c064e380bac0a4904a80f80025ccd21904acd7ccda2d3a520e802028",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
       "role": "document_reference"

@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "e1ba077e5b34df45ecf98253b77c8296f7a56c8fa1b3b6a547354526b310ee59",
+      "content_sha256": "fd4978452fce982a2fda8771f09f317e2607d47ffd09600b1e5fe009cfa43fb7",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9119_lggr_i_e15_defect_kind.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "content_sha256": "324a3dfb58c647733f05db331457a8c91e565143157f26a87c0d3e04d600d00a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
       "role": "document_reference"

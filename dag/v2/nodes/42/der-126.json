@@ -66,7 +66,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "e00cdf203e61e8a0f607b22274d9d08576d8a4b3cf9edd76015f145520a97878",
+      "bound_sha256": "f9d6e2422e970c7dc54e89fc09b12daac808b21134c739d124787383c674d666",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/tests/test_prefix_threads_mutations.rs",
       "kind": "rust_check",
@@ -74,12 +74,12 @@
       "target": "test:test_prefix_threads_mutations"
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "60167f9946deb9b7f569b0fc95cd2b714d57ae4bdc7d168aba087323a4d7d18a",
@@ -88,13 +88,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "832d87ef3dca8ae1d23ded5a45fd327f9a00425f284f9f7c488eaade84c15c67",
+      "content_sha256": "137376fe29099364c5bf86057eeb9a63e31923a604f3308a0509834d0493a20f",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_126_prefix_threads_twin_quotient_orbit_periodicity.md",
       "role": "document_reference"
@@ -136,7 +136,7 @@
     "N25",
     "N26"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/PrefixThreads.lean (core-only reconstruction of 19L57G1@217130a:research/coherent_process_limits/lean/Limits.lean, Periodic.lean, research/target_b_dynamics/lean/Limits.lean, Commute.lean, research/twin_pricing/lean/TwinRelation.lean, QuotientTopology.lean; layer formal distinction; no interval identification and no topology): threads are compatible families of words Fin n -> Fin c under the forget-last-entry bond, and ofSeq and toSeq are mutually inverse (toSeq_ofSeq, ofSeq_toSeq); a family over Fin 2 satisfying the bond from scale 2 on is not a thread (eventual_agrees, eventual_not_compatible); the even-scale subsystem has its own thread/sequence bijection and restriction to even scales equals eofSeq after toSeq, injective and onto (eofSeq_etoSeq, restrictEven_eq, restrictEven_injective, restrictEven_surjective); the shift is not a function of the observed 2-prefix on threads over Fin 2 and on lists, while a 3-prefix suffices (shift_not_local, shift_not_local_list, shift_local_on_three_prefix, shift_local_on_three_prefix_thread); a pointwise step lifts to threads as the sequence composed with F (stepThread_eq_ofSeq, stepThread_comp); elementary twins agree below coordinate p, differ at p, are distinct threads and TwinRel-related (twins_distinct_and_related), are one point of the quotient by TwinRel while their depth p + 1 cylinders are disjoint (twin_collapse_cylinders_disjoint), distinct quotient points have unrelated representatives, one direction only (unrelated_of_quotient_ne), and the integer base-c valuation of the two representations differs by exactly 1 at every depth p + 1 + k (dval_twin_diff); for g mapping [0, n) into itself and x < n the orbit satisfies orbit (i + k + t) = orbit (i + t) for some i, k with 0 < k and i + k <= n, the pigeonhole cited from ObserverResolution (orbit_eventually_periodic), and on the n-cycle every repetition has n <= i + k, so the bound is attained (cycle_period_sum_ge, cycle_period_sum_eq). Negative fixtures: eventual_not_compatible, shift_not_local against shift_local_on_three_prefix_thread, succ_orbit_not_periodic. Minima: task, find a repetition of an orbit; comparison class, every g on [0, n) and x < n; cost measure, i + k. Admissions without a catalog key, named in the module: carrier Fin c, bonding as prefix restriction, TwinRel as a chosen equivalence closure, Quotient of that setoid, base-c integer valuation, hypothesis that g maps [0, n) into itself; axioms propext and Quot.sound from funext, Subtype.ext and Quotient.sound. Differences from the source: the quotient-distinctness statement is one direction only (the legacy name said iff); the valuation is for every base; the stage-level square and toSeq_stepThread are definitional helpers; the 192-run census is replaced by the n-cycle. OPEN/OWED: fork compatibility (needs the legacy Control), every topological claim (OWE-10), general cofinal restriction, relation to the dyadic towers.",
   "statement_sha256": "4045979674f09f7e5d33342921b5e3719a71e2300d5d35338d3a06239b223978",
@@ -148,7 +148,7 @@
       "label": "Category theory; homological algebra",
       "review_slug": "compatible-prefix-threads-and-sequence-recovery",
       "role": "primary",
-      "statement_sha256": "486fbcca083b3227ce60c369a4ea3e692d91ba3a75f867840dbcf0e1d04d96f9",
+      "statement_sha256": "4045979674f09f7e5d33342921b5e3719a71e2300d5d35338d3a06239b223978",
       "system": "MSC2020"
     },
     {
@@ -157,7 +157,7 @@
       "label": "Set theory",
       "review_slug": "compatible-prefix-threads-and-sequence-recovery",
       "role": "secondary",
-      "statement_sha256": "486fbcca083b3227ce60c369a4ea3e692d91ba3a75f867840dbcf0e1d04d96f9",
+      "statement_sha256": "4045979674f09f7e5d33342921b5e3719a71e2300d5d35338d3a06239b223978",
       "system": "MSC2020"
     },
     {
@@ -166,13 +166,13 @@
       "label": "Formal languages and automata",
       "review_slug": "compatible-prefix-threads-and-sequence-recovery",
       "role": "secondary",
-      "statement_sha256": "486fbcca083b3227ce60c369a4ea3e692d91ba3a75f867840dbcf0e1d04d96f9",
+      "statement_sha256": "4045979674f09f7e5d33342921b5e3719a71e2300d5d35338d3a06239b223978",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The forget-last maps define compatible word threads, which are identified with sequences. The even subsystem, twin quotient and eventual orbit periodicity use their declared discrete terms.",
-    "reviewed_statement_sha256": "486fbcca083b3227ce60c369a4ea3e692d91ba3a75f867840dbcf0e1d04d96f9",
+    "reviewed_statement_sha256": "4045979674f09f7e5d33342921b5e3719a71e2300d5d35338d3a06239b223978",
     "slug": "compatible-prefix-threads-and-sequence-recovery",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

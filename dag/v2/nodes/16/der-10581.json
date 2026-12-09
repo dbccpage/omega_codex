@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/Source/ReplayObserverContext.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/Source/ReplayObserverContext.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.ReplayObserverContext",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/replay_observer_context_verification.json",
@@ -39,13 +39,13 @@
       "target": "test:m30_replay_observer_context"
     },
     {
-      "content_sha256": "678670d3c53d11de8778f9aadc208ce38937c4bae804888aa5647cc73c765f09",
+      "content_sha256": "73532d87e8da2f9f7a6b3dcfd1c3fb0900db503fa59e51885fd96e07379962d3",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10581_replay_observer_context.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b3e7d7f7bfe2f92827f30e46944b6c8fa468c7233659f80b8b9c2e8fe1459ecf",
+      "content_sha256": "964c894b2d26003e5b00b39269d0c683b660a97699fc821c93ba26366c6e9026",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/astra_DER-10581_audit.json",
       "role": "document_reference"
@@ -57,15 +57,15 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "content_sha256": "a40f2b3d066b843f62ba0f42eeb1da367557dce9daf78717a080f7032ea1c056",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -87,7 +87,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The M30 manifest comprises N-OBS-01 through N-OBS-15 and U-OBS-01 through U-OBS-15 from the 2026-11-15 run, each with manuscript.md, positive.json and negative.json. code/rust/src/cognitive_warfare/tests/m30_replay_observer_context.rs reads these 90 destination files, checks exact directory membership, byte lengths, SHA-256 pins, manuscript fields and record roles, and singles out the mutation key in N-OBS-07/negative.json. Its semantic checks cover the N-OBS-01 collision and injective control and the U-OBS-01 fixed versus enlarged evidence sets. CognitiveWarfare.Source.ReplayObserverContext specifies the duplicate-free partition, report-fiber obstruction, Case A invariance, conditional Case B shrinkage, refusal of disallowed or retroactive updates, and separation of certification and authorization from decoder existence across 16 theorems. Binding these copies neither runs replay_observer_context.rs on them nor replaces the papers 009-014 warrant numerals at DER-10525.",
   "statement_sha256": "929d0c9a11d5f308ee42537157b76ef7c1b922b6403956aa89bb22709ae170fd",

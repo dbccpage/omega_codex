@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d384088833193a096f061e1a9def48fa86a3e423a519c6c2d60b629a558f659a",
+      "content_sha256": "6ee754792360df14f424f504fbcd4f0065cd174a5c193cf3ce911b6bccc4baab",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade2_agent4/RESULTS.md",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-26365. Recovered claim (low value): W(2,3)=9: {1..8} has a 2-colouring with no mono 3-AP (e.g. 00110011); n=9 refuted by DRAT (poison_04). Legacy source: workflows/tasks/certified_challenges/c043_ramsey_vdw_constructions/judge_packet/cases/c043_poison_04.json. Listed in the legacy claim map legacy_2026-11-10/PFP-48.map.json as PFP-48/vdw-w23-threshold; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "20738372fea5f39400a0d1baf2f87dd67223762005cf05f2852175fe96de24b3",

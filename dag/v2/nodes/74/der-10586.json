@@ -32,7 +32,7 @@
       "target": "test:m35_archive_owed_census"
     },
     {
-      "content_sha256": "5f13eddc32fca6a575da6cc9c95dd3e67e88509f9f7a5e4a0dd747a975cd0249",
+      "content_sha256": "0bd5c58b5feb33209ca2d0fb695725a31ef39daa02596b5014b7f6aee7bc6107",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10586_archive_owed_census.md",
       "role": "document_reference"
@@ -50,15 +50,15 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "content_sha256": "a40f2b3d066b843f62ba0f42eeb1da367557dce9daf78717a080f7032ea1c056",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -80,7 +80,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For the observer-context run of 2026-11-15, CognitiveWarfare.Source.ArchiveOwedCensus specifies the 5-file census manifest and checks file-bucket conservation (841 + 121 + 5 + 208 = 1175), 1622 ledger rows with 447 member rows, the 999 <= 1175 distinct-digest bound, empty gap reconciliation, paper-by-paper open-obligation sums (745 + 247 + 665 + 806 = 2463), historical DAG fields (41002 nodes, papers_009_012_in_dag = false), and separation from live DAG counts across 9 theorems. code/rust/src/cognitive_warfare/tests/m35_archive_owed_census.rs verifies raw byte lengths and SHA-256 digests of the five JSON/JSONL snapshot files, recounts every bucket and subtotal, and tests corruption and subtotal-mutation controls. These checks reconcile the copied snapshot only, do not re-read another machine's archive or discharge listed obligations, and leave archive index numerals at DER-10531.",
   "statement_sha256": "a55deba9403236db3eb0c6c24f7fd6b9b80e8f9b9ee65e05dd2f9a2781df3a66",

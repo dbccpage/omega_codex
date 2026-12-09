@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "3fde6898897ac1aefab0d8abaecae67c63822f5de5b843fd96fb7937f39b45c6",
+      "content_sha256": "811f2377d21c15275a024eba132e3ffeae4f60f829e1b9d69f5f057447b235cb",
       "kind": "local_disk",
       "path": "dag/derivations/integration/tfqm/tensor_composition.md",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Under tomographic coordinates J, cone orbit kernel, controlled-shift reversibility, generated effect cone with saturation and finite POVM availability, the composite state cone is J(PSD) and effects are [0,I]: the conditional tensor reconstruction. Listed in the legacy claim map tfqm_pfprust_2026-11-11/qm_rust_dag-1.map.json as qm_rust_dag-1/tensor-reconstruction-conditional; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "de143c68ca865efa3973d5785134956d112d1cdd44ca84fedb209bcdab548f8c",

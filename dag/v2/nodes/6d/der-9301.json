@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3SeedFourteenFifteenNineteen.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3SeedFourteenFifteenNineteen.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3SeedFourteenFifteenNineteen",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_fourteen_fifteen_nineteen.json",
@@ -78,7 +78,7 @@
       "target": "test:h3_seed_fourteen_fifteen_nineteen"
     },
     {
-      "content_sha256": "fa6f71feff7a764a3464100f04fcd0feac68301c56a87ef474067234f0b74720",
+      "content_sha256": "85d0bef051299adf03a03962974a0bcf76e570537aa6edb4c40475de3f33aa49",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9301_fourteen_family.md",
       "role": "document_reference"
@@ -108,7 +108,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the fourteenth, fifteenth, and nineteenth pin carriers, a tagged removal reaches a one-term leftover in three changes at size 1, an admitted tag reaches its one-term result in two acts, and the one-term state is unreachable from the given start. Source paths are the fourteenth, fifteenth, and nineteenth files at H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. The two-relation census, Rename, and a closed form for the bounded walks stay on OWE-5013, OWE-5014, and OWE-5016.",
   "statement_sha256": "eb2f8c86e2f39921955b4ad45725d2b9aea170bc4c92bd2901f5b986c9a8b3f5",

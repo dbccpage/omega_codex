@@ -37,21 +37,20 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "7bc6e1ccafd7d697f163b2392cedae56df927ca6c2bc508db88a1f86343b1106",
+      "bound_sha256": "fd2a84fdabac25a3cf8f9b2d0e7b19d51346eafc27a2b509371169abfa4ff4d1",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_pointing_extraction_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_pointing_extraction_mutations.json",
       "role": "rust_check",
       "target": "test:test_pointing_extraction_mutations"
     },
     {
-      "bound_sha256": "7cfe1b08df25c35f2808cb2893b92bf56ef362c671ab0cc2b1ad404edf5a6dc7",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "e618a7978e2be24f18e7fb859e095055a4ebcd72543dc1ac37d39eb88b49c1a0",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/supply.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_supply"
+      "target": "file:supply"
     },
     {
       "content_sha256": "4ebf06e5148ef7923fbb0b5e703322337a7694bfb5d89aea6db19c79d1911e70",
@@ -60,13 +59,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "57942847ad2a16704808f7830b5840b4716681225c41a02c6a8219ed5cdaf9c8",
+      "content_sha256": "68f68e3c76eb464461fec825a0cd52af34e32bea980294645754b50bf1a90bb9",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/codex_spine.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "1941c97150db6c4593f98a32561cf1f7aecbc75926578ee86ad46859431183b6",
+      "content_sha256": "41a7f6568909d6354d2b6bbca9e5ea3e9c2b43f0be14d6cb0f5dd7a45153db9e",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_402_pointing_extraction_unique_choice.md",
       "role": "document_reference"
@@ -97,7 +96,7 @@
     "N03",
     "N05"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/PointingExtraction.lean (formal distinction only): a relation is single-edge when it relates exactly one ordered pair of distinct points (SingleEdge, a proposition); such a relation is irreflexive and its pair is unique (singleEdge_irrefl, singleEdge_pair_unique). PointingExtraction (on every carrier, a function from single-edge relations to a related ordered pair) is equivalent to UniqueChoice (a total single-valued relation between two types is the graph of a function) (pointingExtraction_iff_uniqueChoice), and UniqueChoice gives UniqueChoiceBool (uniqueChoice_bool). Nothing is paid when the relation comes from a quiver with one occurrence, whose relation relates exactly the pair of its two end values (one_occurrence_pointing, one_occurrence_singleEdge_iff), or from a Boolean table on a carrier with a supplied enumeration, where a search returns the pair (firstEdge_finds, firstEdge_is_pointing). PRICED; the pointing is not produced as data from a proposition-valued single-edge relation; no statement that unique choice lacks a derivation in the host.",
   "statement_sha256": "2d917778d31aedcf4244c8dab25e4a6615cef410cc974bc12622b026d432eb2b",
@@ -109,7 +108,7 @@
       "label": "Proof theory and constructive mathematics",
       "review_slug": "uniform-single-edge-pointing-extraction-equivalent-to-unique-choice",
       "role": "primary",
-      "statement_sha256": "7998248a989ac84a801c097bc3522f9808e6a1ba6765ddeb100dc29708c4e701",
+      "statement_sha256": "2d917778d31aedcf4244c8dab25e4a6615cef410cc974bc12622b026d432eb2b",
       "system": "MSC2020"
     },
     {
@@ -118,13 +117,13 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "uniform-single-edge-pointing-extraction-equivalent-to-unique-choice",
       "role": "secondary",
-      "statement_sha256": "7998248a989ac84a801c097bc3522f9808e6a1ba6765ddeb100dc29708c4e701",
+      "statement_sha256": "2d917778d31aedcf4244c8dab25e4a6615cef410cc974bc12622b026d432eb2b",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Extraction of data from an abstract single-edge predicate gives the stated choice schema. A supplied occurrence or finite Boolean table permits the direct construction.",
-    "reviewed_statement_sha256": "7998248a989ac84a801c097bc3522f9808e6a1ba6765ddeb100dc29708c4e701",
+    "reviewed_statement_sha256": "2d917778d31aedcf4244c8dab25e4a6615cef410cc974bc12622b026d432eb2b",
     "slug": "uniform-single-edge-pointing-extraction-equivalent-to-unique-choice",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

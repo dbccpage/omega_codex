@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): F2 double complex a in C20, c in C10, e in C11, f in C01 (dh a=c, dv e=c, dh e=f): column filtration E2 at (2,0),(0,1), d2 a = f via zig-zag, Einf=0; row E2=0; H(Tot)=0. Legacy source: workflows/tasks/certified_challenges/c020_spectral_sequence_double_complex/CHALLENGE.md:§3 worked example; participant_packet/examples/c020_ex01_worked_columns.json, c020_ex02_worked_rows.json. Listed in the legacy claim map legacy_2026-11-10/PFP-45.map.json as PFP-45/c020-worked-example-pages; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "bec609779c3e14882fda64fa4bc55058ed47da9ef1e5da2634a50e7b94409fc1",

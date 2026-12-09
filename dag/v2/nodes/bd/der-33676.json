@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
+      "file": "fm/lean/Derivations/Reasoning/GradeTwo/Agent2ProbeOwners.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeTwo.Agent2ProbeOwners",
       "receipt_path": "dag/derivations/integration/agent2_grade_two_native_follow_up/probes/Agent2ProbeOwners.archive-004.json",
@@ -17,7 +17,7 @@
       ]
     },
     {
-      "content_sha256": "9ebf3d145d3928eeb998bae58c31720fd5ed033fa76227b2a9b09c83f8e64482",
+      "content_sha256": "6a4c7b31b44b44675852e0eae28851fbecd59fc258e758b1c914554651c12101",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md",
       "role": "document_reference"
@@ -42,7 +42,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the presented finite setting, E holds exactly when no operation word identifies the designated pair. Cycle shortening bounds the search by the square of the number of states. The bounded NoChain condition is decidable.",
   "statement_sha256": "2ea875853519de75dc9ac8b498c09dfb2220252df70ac0995438abd14c9239b1",

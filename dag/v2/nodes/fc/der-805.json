@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Research/UnnamedStructure/C3/ApartFirst.lean",
+      "file": "fm/lean/AnomalonCosmos/Research/ApartFirst.lean",
       "kind": "lean_decl",
       "module": "Research.UnnamedStructure.C3.ApartFirst",
       "receipt_path": "dag/derivations/08_spine/unnamed_structure/lean_receipts/relocation/C3_ApartFirst.replay-2026-11-24.json",
@@ -23,13 +23,13 @@
       ]
     },
     {
-      "content_sha256": "d6adafe447fa539553703350d80e9cf054e253f8bce9445dab4f201efc0b7456",
+      "content_sha256": "9e71449f8fb77f72e86b462860e8651a2da5eba7868f9bae4626b47971f2133a",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/unnamed_structure/record/REGISTRATION.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "abf3b17234d07989911375aa8406be98a31df813fe71260c5bdd5cfbc536dc99",
+      "content_sha256": "ddd628038031df6a24ccf45ff692f44d195e71b98ab2e2aa7c8a3c225658a8f0",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/unnamed_structure/record/C3/REPORT.md",
       "role": "document_reference"

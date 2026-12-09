@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/PrimitiveContextFloor.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/PrimitiveContextFloor.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.PrimitiveContextFloor",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_primitive_context_floor_verification.json",
@@ -33,7 +33,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -41,12 +41,12 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a125cf2d79262ac7218d4b0ea7d0a16dbf55cbd51b2aca6df4bc3360903b58d7",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/distinction.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_distinction"
+      "target": "file:distinction"
     },
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
@@ -55,21 +55,20 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "168bd555045225cf3f825a104101be417939d72086dde7022c080f718932b25f",
+      "content_sha256": "9af904b4a53108ae42c1aabacc5447368a16c73f80b801c53f8e1acc723573ff",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0631_wdp_gb06_primitive_context_floor_mask_plugging.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "af23bc44e001744e0d972921235947162ed18338cbd0f5016ce587ce2f7dcf62",
       "kind": "local_disk",
-      "path": "code/rust/wdp_genesis_bridges/context_floor.rs",
+      "path": "code/rust/src/wdp_genesis_bridges/context_floor.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -106,7 +105,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp gb06 primitive context floor mask plugging formalizes exact relations verified by Lean theorems mask_plugs_to_tuple, mask_has_hole_of_mentioned over declared finite carriers.",
   "statement_sha256": "68a460337d7e6eb2bc41e9375cefeb20bf51c62fae72cac0685b3d9542ae7a99",
@@ -126,7 +125,7 @@
     "comparison": {
       "basis": "shared-lean-declarations",
       "dag_id": "DER-46",
-      "statement_sha256": "f7f7dad831353e0e844e69fa5c956b989acf290c975a41b211fc600a9628710a"
+      "statement_sha256": "01f52733946e1de00ef7dbb4b4bec0b2099fb22622d79c015101aa444ea14a70"
     },
     "rationale": "Plugging the chosen datum into positions masked for that datum reconstructs the tuple. A mentioned datum produces at least one hole.",
     "reviewed_statement_sha256": "68a460337d7e6eb2bc41e9375cefeb20bf51c62fae72cac0685b3d9542ae7a99",

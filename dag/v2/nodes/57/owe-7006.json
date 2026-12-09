@@ -9,13 +9,13 @@
       "target": "test:test_snf_retirement_m1"
     },
     {
-      "content_sha256": "ac4e547a45df70d848dcbce50504c36ee8b1325aa10b57af79351a7544b6cccb",
+      "content_sha256": "a9fd6661bc8afdff33a4af4d49d6f519194c3697785533fe01a10ca17fe31f83",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/m1_classical_contracts.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f13bdb6a42f8d3bcf94dfbc8886522147c3fa325eb721a070ac571f412093b80",
+      "content_sha256": "98483b39c9a39bbc8d5d8939071df1dbf7108924529b471500da8a0e1a2c1f90",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
       "role": "document_reference"
@@ -40,7 +40,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The contract nf.classical.bcnf declares obligation bcnf.functional_dependency_superkey_condition with declared status theorem_shaped. Every non-trivial functional dependency has a superkey determinant. The source Lean theorem bcnf_implies_3nf, recorded open as OWE-4378, shows that a list passing the Boyce-Codd checker also passes the third-normal-form checker. Dependency preservation across a decomposition is a separate obligation and can fail. The declaration does not discharge the obligation. No Lean module in this repo states it.",
   "statement_sha256": "e1cb7410ea2dbede2ae0ddd26841176b3f229002849836210a71804a1dc12173",

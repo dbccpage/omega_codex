@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/CategoryWitnesses.lean",
+      "file": "fm/lean/Derivations/Reasoning/CategoryWitnesses.lean",
       "kind": "lean_decl",
       "module": "Reasoning.CategoryWitnesses",
       "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/CategoryWitnesses.json",
@@ -16,7 +16,7 @@
       ]
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -41,7 +41,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The identity-on-cells pseudofunctor with the specified comparison cells fails strictness.",
   "statement_sha256": "1534b08073006ea537b1ff117cc05144062bbb039ff522d8e4bf030b1748cf45",

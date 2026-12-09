@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-36080. Recovered claim (low value): Stale-update helper injects Phi_1=1/6 even when emitted and delivered reports are equal (0,0); the 100% 'distribution shift' is a property of the injection rule. Legacy source: papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:R14; review_probes.json:equal_reports_receive_prescribed_stale_defect. Listed in the legacy claim map legacy_2026-11-10/CW-04.map.json as CW-04/prescribed-defect-fixture; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "18db8e2a5baded7b2ea884096d25f88f839ad2f91cf57f95d2aa22522acd3178",

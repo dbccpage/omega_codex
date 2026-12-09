@@ -3,11 +3,11 @@
     {
       "content_sha256": "a36be8a268d52ae6a285dc6bb261be7c72be0669c3d36926513eb1491ee8691d",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N001FromCoveringEdgeDescentComplexesToFunctorialPresheavesAndCoherenceDefects/Lean4/CohomologyClass.lean",
+      "path": "fm/lean/Archive/CohomologyClass.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218",
+      "content_sha256": "510164bdd80d8ba36102e683d00df9fa4dae84def51bba0fa0b9a915bba5bc2d",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_two_agent_5/README.md",
       "role": "document_reference"

@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c3bf8e4289dffb427fea0b4c12156730eea8701db7d782d2ad807085dcd310e3",
+      "content_sha256": "12da36d98230b7d95e074df4b4a61e60f0b738ae6d265a5318af379d502bf505",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_two_first20/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-33661. The partial guard accepts exactly one false green for every nonzero integer reported-sum error. Its induced cycle sum is the negative error, so the weighted absolute repair cost is positive when the chosen edge weight is positive. Recovered claim (medium value): Guard checking (i*, c_i*, c'_i*=c_i*-s_hat) but not s_hat=sum c admits exactly z1(ds), ds!=0, a bijection with Z\\{0}; the induced cochain has cycle sum -ds, so Layer 3 refuses it. Legacy source: papers/pfp/publication/author_review_2026_10_23/027/paper.md:Theorem 6; 027/code/replay.py:verify_partial_vs_complete_guard_kernel. Listed in the legacy claim map legacy_2026-11-10/PFP-24.map.json as PFP-24/partial-guard-false-green-kernel; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "d824e25e46b38ac338f597fcf6cc9ee2cbdd4d70ddef7e2dbda96aea2641cf52",

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/GradeOne/ObserverRuntime.lean",
+      "file": "fm/lean/Derivations/Reasoning/GradeOne/ObserverRuntime.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.ObserverRuntime",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_completion/ObserverRuntime.replay-2026-11-24.json",
@@ -16,15 +16,15 @@
       ]
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "3098ce5d29fd2dafe95aba064aae2ce0829ec8e19f910a8f19cbe81a879d14b3",
+      "content_sha256": "4beea9902f24f690a2a08f7090c5b5e94a62f279f4bbb66f884ba5601b1f2a26",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/OperationTreeFold.lean",
+      "path": "fm/lean/AnomalonCosmos/OperationTreeFold.lean",
       "role": "document_reference"
     }
   ],

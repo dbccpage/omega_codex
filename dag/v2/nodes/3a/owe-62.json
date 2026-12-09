@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "045647ca4941eb878da5615271c90f333c1393eca5a41abd87e5cd5b2576cf9d",
+      "content_sha256": "e977b12a27b02675f897af7bf6ea1fabfa7e043ab7f9d7443d08bcaf9746fcbc",
       "kind": "local_disk",
       "path": "dag/derivations/integration/computation_2026-11-11/REPORT.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
+      "content_sha256": "8649a52a936a213aa828ed929301ab81122f9caad0d89010bc3a6dce484bd727",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
@@ -40,7 +40,7 @@
     "N01",
     "N24"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "OWED: with the Turing instance of the cost-model laws (OWE-54) in hand, two equivalences for every language L of binary words: InP of the Turing model holds for L exactly when L is in P in the standard sense (a deterministic Turing machine deciding L in time polynomial in the input length), and NP of the Turing model with its pairing holds for L exactly when L is in NP in the standard sense (a polynomial-time verifier with certificates of polynomial length). The second direction needs the witness encoding, polynomial pairing and projection, realisation of the verifier as a machine program, and uniformity (one machine for all input lengths). Adversarial test for any discharge: the same structure instantiated by fnModel of Computation.PolyTimeClasses (DER-191) meets every law while every decidable language is in InP (fnModel_PEqualsNP), so a discharge has to use properties of the Turing instance beyond the laws. Instantiating the CostModel structure does not discharge this node. Source: review of PR #41 (2026-11-11), ASK-01. Discharge: both equivalences as core Lean theorems for the Turing instance. Reconstruction: DER-16212 supplies an actual machine clock and size law. DER-16224 checks both class correspondences for the clean-output convention. Reconstruction: DER-16224 checks the following result. For each language of binary words, the P and NP predicates of the clean tape model agree in both directions with polynomially clocked finite tape deciders and verifiers in the same terminal convention. A deterministic clock recovers the program and the number of transitions. Reconstruction: DER-16232 checks the following result. Two data stacks and two presence masks represent the finite halves of an arbitrary binary tape. Each tape transition takes at most four stack instructions and preserves all caller stacks. Finite halting runs transfer with that bound. Reconstruction: DER-16233 checks the following result. A deterministic one-head binary tape decides each language by its final control state with unrestricted head position and work tape. Its polynomial time class agrees in both directions with InP of the clean cost model. The same equivalence holds for polynomially bounded witnesses and one uniform state-accepting verifier on paired words. A normalization compiler and the reverse state-based output tester provide the two directions.",
   "statement_sha256": "fd532a6d57c6dc975af42fd6942ba5246d3910876263ac8ff50706c251dca5bc",

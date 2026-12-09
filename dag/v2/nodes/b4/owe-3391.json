@@ -3,11 +3,11 @@
     {
       "content_sha256": "9b72555b1c3d37d6f3021d763c45cbbb18dc6aa421f528b3b0e3c5547b85aa9c",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16469. Recovered claim (medium value): The hint rewrite is deterministic, locally confluent and confluent via a decreasing rank (hint_deterministic, hint_locally_confluent, hint_confluent). Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcretePromptRewrite.lean (sha256 9b72555b1c3d), hint_confluent. A check exists (woland/ConcretePromptRewrite.lean:hint_confluent) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "bf0746f1c2d9ac58f6cfee861a2ed006fc2ee2f9ba8e708b03ba685c8e2b87fa",
@@ -44,7 +44,7 @@
       "label": "Grammars and rewriting systems",
       "review_slug": "rank-decrease-and-confluent-hint-steps",
       "role": "primary",
-      "statement_sha256": "ddd8f849de16fcc021552659f2233b25cf828dd8a36bd5fc54f5e2e2b28b3d83",
+      "statement_sha256": "bf0746f1c2d9ac58f6cfee861a2ed006fc2ee2f9ba8e708b03ba685c8e2b87fa",
       "system": "MSC2020"
     }
   ],
@@ -56,7 +56,7 @@
       "statement_sha256": "3cb40732d559d72de1227f6695f5ba5dde85cbbcaeca006ccc2735834d0dafd7"
     },
     "rationale": "The named hint system has a decreasing rank and the stated determinism and confluence laws.",
-    "reviewed_statement_sha256": "ddd8f849de16fcc021552659f2233b25cf828dd8a36bd5fc54f5e2e2b28b3d83",
+    "reviewed_statement_sha256": "bf0746f1c2d9ac58f6cfee861a2ed006fc2ee2f9ba8e708b03ba685c8e2b87fa",
     "slug": "rank-decrease-and-confluent-hint-steps",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

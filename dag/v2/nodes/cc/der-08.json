@@ -5,12 +5,12 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Studies/MinimalSeparation.lean",
+      "file": "fm/lean/AnomalonCosmos/MinimalSeparation.lean",
       "kind": "lean_decl",
       "module": "MinimalSeparation",
       "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json",
       "role": "primary_lean_proof",
-      "source_sha256": "909c6e2e1d9102d92d5352ba05990a9d17e888166ab4709b32b34d900504530f",
+      "source_sha256": "cfe4a95271afd7810f68223ea6d6881f873aeeb3106e6999a46dd5ca6bfa76fe",
       "theorems": [
         "explicit_pair_round_bound",
         "quotient_refinement_bound",

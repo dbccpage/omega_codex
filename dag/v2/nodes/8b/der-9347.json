@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3SeedSeventeenFamily.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3SeedSeventeenFamily.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3SeedSeventeenFamily",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_seventeen_family.json",
@@ -72,31 +72,31 @@
       ]
     },
     {
-      "content_sha256": "5b779cd9d02a0051780439739dfeac26366048f6427fd1a2ab44953947db9752",
+      "content_sha256": "8db28f42e2b17e17fb1f1b459370383c34ec6708ba12454ad8d8daa94b9de06a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/ARCHIVE_GATE.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "dd28b3b15d61121cc898612e967ca3bb11535b8aa006cba1064a1581635be705",
+      "content_sha256": "0bd3eb293d9ab0d9fad0536570778736f130c2b18d07f7357a43b698b8c987be",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9319_eighteenth.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "59c98768c96dfde1d50fce6d6560232d1e45a3477294a8c8e87c3b960a418098",
+      "content_sha256": "ff0d65f38194a2167bb3e4421e704699dff006e23274a3c25f1edd1c6b044c10",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9320_nineteenth.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "fe42cfc56f6522ab74caf096ecd24b35ccdbe7dd2deb47d92a6b063885c6a338",
+      "content_sha256": "464dbe4d49ac87a218d2a3c66da77a957b84dc19319b3e257d91837a537e0076",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9321_twentieth.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4aaa144cfe1868baaba5cd9211a69bd16bdedadc72935154e9addd1eb4675709",
+      "content_sha256": "a71e8472cd977b1c9fc42a31db76325dc5a8ef157170ce345525182a8b682758",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9322_twentyfirst.md",
       "role": "document_reference"

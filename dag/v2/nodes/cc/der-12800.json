@@ -33,7 +33,7 @@
       ]
     },
     {
-      "bound_sha256": "c5c77166a05adbb24784e142ce8333831bb32095ecbca31e1b40beb1c34c3203",
+      "bound_sha256": "2e9d45fca63cf1c17db4123f9bc2010153320723e4735c153ea3121051982bad",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_report_fibre.rs",
       "kind": "rust_check",
@@ -41,11 +41,10 @@
       "target": "test:test_report_fibre"
     },
     {
-      "bound_sha256": "3be5424bd25ffee5a872b2f178e4e605e1527f564355b2ddd7369a51abfc7480",
+      "bound_sha256": "02e81293a3c942de5455088658bb743f6e8586d9603715682eb7a5fda9c47c35",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_report_fibre_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_report_fibre_mutations.json",
       "role": "rust_check",
       "target": "test:test_report_fibre_mutations"
     },
@@ -56,7 +55,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "4be398db75300669dc3ae18785259d703d36f62b021d9c37d80b49ac8f3898cc",
+      "content_sha256": "d3d8f7465706bc2af43cbeec3f1707d96dd49a0c35e35717f4c68d63b185d96d",
       "kind": "local_disk",
       "path": "dag/derivations/12_black_holes/der_12800_report_fibre.md",
       "role": "document_reference"
@@ -86,7 +85,7 @@
     "N11",
     "N31"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/BlackHoles/ReportFibre.lean (new core-only derivation, Milestone 8 sub-derivations 8.1 and 8.5; no imports; axioms within propext and Quot.sound). Terms: a carrier of full states, a step with an explicitly supplied two-sided inverse (Reversible), and a report r, the part of the state the outside keeps. A read-back of r recovers every state from its report; a horizon here means only a report with no read-back. A read-back forces an injective report (readsBack_injective, no_readBack_of_merge), and for a reversible step the report after the step has a read-back exactly when the report before it has one (readBack_after_step_iff), so a reversible step neither creates nor removes report loss. Mass keeping does not give injectivity: the population map of [[1,1],[0,0]] keeps the total of every count vector and merges (1,0) and (0,1) (mass_keeping_not_injective). The integer map (a,b) to (a+b,a-b) is injective and applied twice is doubling, yet no integer linear map undoes it (hadamard_no_integer_inverse); an inverse needs the coefficients extended by 1/2, a term not supplied here. Fixture on (inside, outside) bits: (i,o) to (i, o xor i) is its own inverse, the outside bit after it has no read-back and fibres of 2, and adding the inside bit restores a read-back. Rust checks every bijection of 0..n for n at most 5 against every report into 0..m for m at most 3 (35722 pairs), every 2 x 2 and 3 x 3 count matrix with entries 0..2 (mass kept exactly when columns sum to 1; injective among those exactly for permutation matrices, 2 of 4 and 6 of 27), and the 8 integer matrices with entries in -3..3 and K^T K = 2I (none has an integer inverse). Seven statement mutations fail to compile. Finite only: no claim about astrophysical black holes, Hawking radiation or the information problem. General fibre-size invariance is owed (OWE-10800).",
   "statement_sha256": "832c7bdf26e8430d195c5ca3d6aed7a214267f096fbfcfa238da2176495227ff",
@@ -98,7 +97,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "reversibility-preserves-report-readback-and-mass-can-merge-states",
       "role": "primary",
-      "statement_sha256": "edb8caeba5b098876c545459be41236edee7cadc7d3b85cd7e58321bd06c943b",
+      "statement_sha256": "832c7bdf26e8430d195c5ca3d6aed7a214267f096fbfcfa238da2176495227ff",
       "system": "MSC2020"
     },
     {
@@ -107,7 +106,7 @@
       "label": "Communication, information",
       "review_slug": "reversibility-preserves-report-readback-and-mass-can-merge-states",
       "role": "secondary",
-      "statement_sha256": "edb8caeba5b098876c545459be41236edee7cadc7d3b85cd7e58321bd06c943b",
+      "statement_sha256": "832c7bdf26e8430d195c5ca3d6aed7a214267f096fbfcfa238da2176495227ff",
       "system": "MSC2020"
     },
     {
@@ -116,13 +115,13 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "reversibility-preserves-report-readback-and-mass-can-merge-states",
       "role": "secondary",
-      "statement_sha256": "edb8caeba5b098876c545459be41236edee7cadc7d3b85cd7e58321bd06c943b",
+      "statement_sha256": "832c7bdf26e8430d195c5ca3d6aed7a214267f096fbfcfa238da2176495227ff",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "With a supplied inverse, precomposition preserves whether a report has a read-back. The count-matrix example preserves mass while merging distinct inputs.",
-    "reviewed_statement_sha256": "edb8caeba5b098876c545459be41236edee7cadc7d3b85cd7e58321bd06c943b",
+    "reviewed_statement_sha256": "832c7bdf26e8430d195c5ca3d6aed7a214267f096fbfcfa238da2176495227ff",
     "slug": "reversibility-preserves-report-readback-and-mass-can-merge-states",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

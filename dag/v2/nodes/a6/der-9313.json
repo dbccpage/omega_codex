@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3DischargeEleventh.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3DischargeEleventh.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3DischargeEleventh",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_eleventh.json",
@@ -33,13 +33,13 @@
       "target": "test:h3_discharge_eleventh"
     },
     {
-      "content_sha256": "7115b17f560445c3d5a7cb85550620c340d5a0dfb056dc958c314863ab8bf414",
+      "content_sha256": "b51ca897e2b99cc84654080f33ad374161f02f7d9f91a3903208ff4cfeb75c61",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9313_eleventh.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"
@@ -67,7 +67,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the eleventh pin carrier, the collision writing does not determine r and determines s, and the two writings of the pair canonicalize to one writing. Task: separate the r collision from s. Comparison class: the two writings of one pair and their canonical images. Cost: the size, which the relation swap and the name swap both preserve.",
   "statement_sha256": "7de1cd94e514a679441aa02ca3d8ca88b94e6e49a2bacda12a97d8d97dec980d",

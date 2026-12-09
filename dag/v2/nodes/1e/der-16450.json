@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/CategoryWitnesses.lean",
+      "file": "fm/lean/Derivations/Reasoning/CategoryWitnesses.lean",
       "kind": "lean_decl",
       "module": "Reasoning.CategoryWitnesses",
       "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/CategoryWitnesses.json",
@@ -17,7 +17,7 @@
       ]
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -42,7 +42,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Multiplying the mapping-cone block differential by the next differential gives zero under the two square-zero equations and the chain-map equation.",
   "statement_sha256": "b8e3560dbac75c6f036c06863a457c8b681ca730646ade4173f9a7e23da858e1",

@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16462. Recovered claim (medium value): With X:=U and Y:=U, the observed difference P(Y|X=1)-P(Y|X=0)=1 while the do-difference is 0; a cyclic model is rejected. Read in fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ForcedDifferences.lean (sha256 e92e39fd798f), pos_observed_exact, pos_forced_exact. A check exists (level_engine/ForcedDifferences.lean:pos_forced_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "47efe38f217ae72a4c90c95f2096048d2755048009c0be308dc9ec0c17cfdae6",
@@ -44,7 +44,7 @@
       "label": "Causal inference from observational studies",
       "review_slug": "confounded-observation-versus-intervention",
       "role": "primary",
-      "statement_sha256": "e1189454a96255db9fb9236cf03d25dd7a4ba102bf7755ef7f5befa8f9bb6b97",
+      "statement_sha256": "47efe38f217ae72a4c90c95f2096048d2755048009c0be308dc9ec0c17cfdae6",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Probability theory and stochastic processes",
       "review_slug": "confounded-observation-versus-intervention",
       "role": "secondary",
-      "statement_sha256": "e1189454a96255db9fb9236cf03d25dd7a4ba102bf7755ef7f5befa8f9bb6b97",
+      "statement_sha256": "47efe38f217ae72a4c90c95f2096048d2755048009c0be308dc9ec0c17cfdae6",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "94781f5329861d49eec68a98c9aea11788e05fed34a0742a346cd526a480c560"
     },
     "rationale": "The original obligation and its recorded result both concern confounded observation versus intervention.",
-    "reviewed_statement_sha256": "e1189454a96255db9fb9236cf03d25dd7a4ba102bf7755ef7f5befa8f9bb6b97",
+    "reviewed_statement_sha256": "47efe38f217ae72a4c90c95f2096048d2755048009c0be308dc9ec0c17cfdae6",
     "slug": "confounded-observation-versus-intervention",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

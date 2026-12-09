@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "a076e389830ec4442d9b9aae8965e7f33cba75cc0de66e08381cb53e27bd205a",
+      "content_sha256": "e9dc56552cc42664a42a9690e7031c33c44eb79c6533971558e854ed9dd09222",
       "kind": "local_disk",
-      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/Ext.lean",
+      "path": "fm/lean/AnomalonCosmos/U1/19L57G1/Ext.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "content_sha256": "b2561ae0f7d7167342d4c2b57960b493c5ac76e34596afc50badc828ab3afa51",
       "kind": "local_disk",
       "path": "dag/derivations/integration/shortlist_44/README.md",
       "role": "document_reference"

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -61,7 +61,7 @@
       "label": "Complete metric spaces",
       "review_slug": "compatible-thread-realization",
       "role": "primary",
-      "statement_sha256": "42324cf537ee633a1dd281d4b9f34d0d39247342c71a633b68759646188a9c5f",
+      "statement_sha256": "bab3e6fa7f5587ad507eb138852796d6f2692a5958ea70178b26c35c018ae6ad",
       "system": "MSC2020"
     },
     {
@@ -70,7 +70,7 @@
       "label": "General topology",
       "review_slug": "compatible-thread-realization",
       "role": "secondary",
-      "statement_sha256": "42324cf537ee633a1dd281d4b9f34d0d39247342c71a633b68759646188a9c5f",
+      "statement_sha256": "bab3e6fa7f5587ad507eb138852796d6f2692a5958ea70178b26c35c018ae6ad",
       "system": "MSC2020"
     },
     {
@@ -79,7 +79,7 @@
       "label": "Order, lattices, ordered algebraic structures",
       "review_slug": "compatible-thread-realization",
       "role": "secondary",
-      "statement_sha256": "42324cf537ee633a1dd281d4b9f34d0d39247342c71a633b68759646188a9c5f",
+      "statement_sha256": "bab3e6fa7f5587ad507eb138852796d6f2692a5958ea70178b26c35c018ae6ad",
       "system": "MSC2020"
     },
     {
@@ -88,13 +88,13 @@
       "label": "Algebraic topology",
       "review_slug": "compatible-thread-realization",
       "role": "secondary",
-      "statement_sha256": "42324cf537ee633a1dd281d4b9f34d0d39247342c71a633b68759646188a9c5f",
+      "statement_sha256": "bab3e6fa7f5587ad507eb138852796d6f2692a5958ea70178b26c35c018ae6ad",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Finite cochains and chosen dyadic restrictions supply compatible readings. The open state and continuum bridge needs the carrier to realize the relevant compatible threads.",
-    "reviewed_statement_sha256": "42324cf537ee633a1dd281d4b9f34d0d39247342c71a633b68759646188a9c5f",
+    "reviewed_statement_sha256": "bab3e6fa7f5587ad507eb138852796d6f2692a5958ea70178b26c35c018ae6ad",
     "slug": "compatible-thread-realization",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

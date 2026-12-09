@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): On the pure-square Target 7 complex, rule_span, width_at_admission, empty_admission and mention_deficit are all not cocycles (delta1 w != 0 on some pure square). Legacy source: research/m109_obstruction_homology/tests/test_homology.py:test_target7_native_candidates. Listed in the legacy claim map legacy_2026-11-09/L57-research-12.map.json as L57-research-12/m109-target7-costs-not-closed; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "8f605241f6f38e6724cd5f8e99688f10c975104052dab62a2528f5d6932fbce7",

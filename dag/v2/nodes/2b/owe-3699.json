@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c7991b917e03a48693fdcf4e18b9c29f1352edf9e3abe3a251aeb309c14de7d8",
+      "content_sha256": "d0d677cfe5572d06043e7389351be222e979972801fdcc5dfd1b2c4b955a9ec4",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_glyph_renamings/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-33698 through the independent exhaustive and orbit counts of 128 equivariant maps on eight inscriptions. Recovered claim (medium value): Over a closed 8-inscription carrier, exactly 128 of 16,777,216 maps are equivariant, matching the stabilizer-containment count. Legacy source: research/symmetry_floor/floor.py:counted_rule_count; test_exhaustion_over_every_map. Listed in the legacy claim map legacy_2026-11-09/L57-research-23.map.json as L57-research-23/sf-map-count; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c620c12d6e72def7260f1bd4abfa6f4416d0c8f076c9009c81e6fe1774942aee",

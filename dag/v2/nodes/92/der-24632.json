@@ -16,15 +16,15 @@
       ]
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f7e513883be1f5a7f2b64da2ec35b4ad4fc0fe406abf5c1e35c743c0be32cf85",
+      "content_sha256": "0692d5e9c7e23d5249991639d0c3724aca7986404028ccb235be2f28d13e4e7a",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/N003RepresentationAbundanceIsNotPhysicalAuthority/Lean4/Representation.lean",
+      "path": "fm/lean/ProofChecks/Reasoning/GradeOne/Representation.lean",
       "role": "document_reference"
     }
   ],

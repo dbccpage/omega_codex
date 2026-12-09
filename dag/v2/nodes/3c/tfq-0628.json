@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/Source25PairTransport.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/Source25PairTransport.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.Source25PairTransport",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_source25_pair_transport_verification.json",
@@ -33,7 +33,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -47,21 +47,20 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "0c5c5d0ad25d3858c1ac5662687c67cf81ab6c10e6e81beb897f5430d122475c",
+      "content_sha256": "5f437788bf65808d7f262690534a54be26319083ad33b0f505f0009bc2e6d4fb",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0628_wdp_gb03_source25_pair_transport_and_partial_execution.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f5b5291adc27e64436f31db4cf9d5fdd1622b78b3eeb5d10269ff4921a00b388",
       "kind": "local_disk",
-      "path": "code/rust/wdp_genesis_bridges/source25_transport.rs",
+      "path": "code/rust/src/wdp_genesis_bridges/source25_transport.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -100,7 +99,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp gb03 source25 pair transport and partial execution formalizes exact relations verified by Lean theorems sum_congr, sum_add over declared finite carriers.",
   "statement_sha256": "b2eacfe31456c738432b10a9fc83400fcc9f7f151456f1bb3437a06c85136b60",
@@ -129,7 +128,7 @@
     "comparison": {
       "basis": "shared-lean-declarations",
       "dag_id": "DER-37",
-      "statement_sha256": "a8813884505b8da218abc1fb7eb58b0eaecdf0b6c77cfee5c60a6fb414e70188"
+      "statement_sha256": "d3963505d6da2aa6c6039ef14d40a47eca156b221a2c32a47dcb73f4dc7e2358"
     },
     "rationale": "The two cited declarations establish congruence and pointwise additivity for summation over a list of natural-number indices.",
     "reviewed_statement_sha256": "b2eacfe31456c738432b10a9fc83400fcc9f7f151456f1bb3437a06c85136b60",

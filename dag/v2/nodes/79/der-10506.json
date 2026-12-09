@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/Paper000Relational.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/Paper000Relational.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Paper000Relational",
       "receipt_path": "dag/derivations/cw_migration/evidence/paper000_relational_verification.json",
@@ -20,23 +20,23 @@
       ]
     },
     {
-      "bound_sha256": "479502ef51b500e74ce6169707a73bd4bf3fb3a94c9417414d3e83d05d44e07c",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "22a48609ea10eb2b881519d862fd690098759069208f7bb2ba37fb6e09be7a2e",
+      "crate": "workspace",
       "file": "code/rust/tests/cw_paper000.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:cw_paper000"
+      "target": "file:cw_paper000"
     },
     {
-      "content_sha256": "6bf1fb8e631d6bde0e7ab6e93f1e0b334e616c0e429c8d4e1c73ff0da0aed288",
+      "content_sha256": "4281c26f9a8a725b9dfaa8d4297a2df386cf16d46525983235309f7bdf32d9dc",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10500_paper000_relational.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Readout (0, 0, 1, 1) with the action (0, 1, 2, 3) has two future classes and one fixed-length bit. The action (0, 2, 1, 3), read as a position list rather than cycle notation, has four future classes and two bits, and separates states 0 and 1 in one step.",
   "statement_sha256": "7cb0c54a7300e960905dc21c89e6f7d5e29d6976d473f49897cbf67f66a3718d",

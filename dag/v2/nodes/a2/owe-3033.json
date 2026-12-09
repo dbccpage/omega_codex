@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "07e6d88bbe76601ebe1932dc0a51240a9f09e2a75a0c871c9a110aa55076d023",
+      "content_sha256": "a99f08d22c546bc72daf10b4883fa1e235df8622142e471f19ce6e99314f7d23",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16319. Recovered claim (high value): Disjoint splice interchange: splicing at two distinct slots in either order agrees (splice_disjoint). Read in fm/lean/Math/CategoryTheory/ExplicitGraftLaws.lean (sha256 1ce2525f6400), splice_disjoint. A check exists (woland/ExplicitGraftLaws.lean:splice_disjoint) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a5d6b9ec0b8c8f43afad89886c4bc205176f3be94fc6606ff2c44709d5578d70",
@@ -44,7 +44,7 @@
       "label": "Operads (general)",
       "review_slug": "disjoint-coordinate-splices",
       "role": "primary",
-      "statement_sha256": "918e2af3698a47b7cd9daf1b445aeefd320fad8ff7b2ffcda9b58caa00b56808",
+      "statement_sha256": "a5d6b9ec0b8c8f43afad89886c4bc205176f3be94fc6606ff2c44709d5578d70",
       "system": "MSC2020"
     },
     {
@@ -53,13 +53,13 @@
       "label": "Grammars and rewriting systems",
       "review_slug": "disjoint-coordinate-splices",
       "role": "secondary",
-      "statement_sha256": "918e2af3698a47b7cd9daf1b445aeefd320fad8ff7b2ffcda9b58caa00b56808",
+      "statement_sha256": "a5d6b9ec0b8c8f43afad89886c4bc205176f3be94fc6606ff2c44709d5578d70",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Disjoint ordered coordinate splices agree after adjusting the index for the intervening block.",
-    "reviewed_statement_sha256": "918e2af3698a47b7cd9daf1b445aeefd320fad8ff7b2ffcda9b58caa00b56808",
+    "reviewed_statement_sha256": "a5d6b9ec0b8c8f43afad89886c4bc205176f3be94fc6606ff2c44709d5578d70",
     "slug": "disjoint-coordinate-splices",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

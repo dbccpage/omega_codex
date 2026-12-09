@@ -169,7 +169,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "91ce00f7762ced9ac9dc61590cad0d88d402e7fd05e7b593d1c4c52a186ae3e5",
+      "content_sha256": "b7387087e3fb9d3f4662e953fb1be9f664513b6b204b2322194d63e099900048",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/m13_rust_port.md",
       "role": "document_reference"
@@ -200,7 +200,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The Rust module code/rust/src/checks/normal_forms/src/domain ports the tower grammar and parser, the relational forms (attribute closure, candidate keys, minimal cover, chase and decomposition), the topology and quantum forms, reconciliation, ASRF, contract validation and the domain index from the simplex-normal-forms Python package at source commit 17a9adf. Its 25 tests in 6 test files replay the Python test cases and compare each result with an output recorded from the Python at that commit. What is checked is that the port agrees with those pinned reference outputs on the replayed cases. This is not a proof of any contract statement, and no obligation of the source contracts is discharged here. The behaviour differences and the parts left out are listed in dag/derivations/10_snf_retirement/m13_rust_port.md. There is no Lean module for this node.",
   "statement_sha256": "4810e007c9395bb674e609bf070706d4e999a37d05fbaa5e3204b6fdc1797b1a",

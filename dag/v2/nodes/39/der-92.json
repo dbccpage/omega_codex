@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Studies/RequirementChannel.lean",
+      "file": "fm/lean/Derivations/Studies/RequirementChannel.lean",
       "kind": "lean_decl",
       "module": "RequirementChannel",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/requirement_channel_verification.json",
@@ -33,7 +33,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "e83b8dbe7742df86b7311a2e52261bacd0dfc880abd9fed1729888024b0b7bd3",
+      "bound_sha256": "24119a9a4418f99dd69a050c6639044639dea953797d3d5a691f63fc373979a6",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/tests/test_requirement_channel_mutations.rs",
       "kind": "rust_check",
@@ -41,7 +41,7 @@
       "target": "test:test_requirement_channel_mutations"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -73,7 +73,7 @@
     "N03",
     "N12"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Studies/RequirementChannel.lean, re-models the sealed reqs-channel result of 19L57G1@217130a:research/endogenous_demand/lean/EndogenousDemand.lean on Omega's InternalMetatheory.World (adaptation: Omega's writer event is require with a total step, the source's is impose with a partial step). States that every non-require event leaves w.reqs unchanged (step_reqs_of_not_require), require i j appends (i, j) exactly when reqOkB holds and is a no-op otherwise (step_require_appends_iff, step_require_fails_keeps, step_reqs_mem), and for every history h, p is in (replay h genesis).reqs iff a successful require p occurs in h, i.e. an occurrence reached in a world where reqOkB holds (replay_reqs_iff_successful_require); corollaries: reqs cannot grow at a step that is not a successful require, and a require-free history leaves reqs unchanged (reqs_cannot_grow_without_require, replay_reqs_of_no_require). Fixtures carry that out-of-range, duplicate and diagonal requires leave reqs unchanged and that bare occurrence of require in a history is not enough (failed_guard_leaves_reqs, occurrence_without_guard_not_required). OPEN: the instance channel (requirements read from instance-encoded data that never enter World.reqs) is not covered and stays OPEN; no theorem here addresses it. Audit suite [5] in dag/derivations/01_pregenesis/der_19/evidence/minimal_chain/10_post_seal_checks.py hardcodes reqs_after = reqs_before as an assert rather than computing it; that check is not evidence for this node and is left unedited here.",
   "statement_sha256": "7a7999958a1b4769a8cd90648b8dc0ed8defba605735432f149c92dac64b49a1",
@@ -85,7 +85,7 @@
       "label": "Formal languages and automata",
       "review_slug": "single-guarded-writer-for-requirement-log",
       "role": "primary",
-      "statement_sha256": "94eb261ea2641aff8be82741c4129d8057933c166e8f5bd22558f5766864909d",
+      "statement_sha256": "7a7999958a1b4769a8cd90648b8dc0ed8defba605735432f149c92dac64b49a1",
       "system": "MSC2020"
     },
     {
@@ -94,13 +94,13 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "single-guarded-writer-for-requirement-log",
       "role": "secondary",
-      "statement_sha256": "94eb261ea2641aff8be82741c4129d8057933c166e8f5bd22558f5766864909d",
+      "statement_sha256": "7a7999958a1b4769a8cd90648b8dc0ed8defba605735432f149c92dac64b49a1",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Only a successful require event appends a requirement. Membership after replay is traced to a successful append in the history.",
-    "reviewed_statement_sha256": "94eb261ea2641aff8be82741c4129d8057933c166e8f5bd22558f5766864909d",
+    "reviewed_statement_sha256": "7a7999958a1b4769a8cd90648b8dc0ed8defba605735432f149c92dac64b49a1",
     "slug": "single-guarded-writer-for-requirement-log",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

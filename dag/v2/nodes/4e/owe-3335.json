@@ -3,11 +3,11 @@
     {
       "content_sha256": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
       "kind": "local_disk",
-      "path": "fm/lean/Math/Computability/NormalFormsCore.lean",
+      "path": "fm/lean/nf/NormalFormsCore.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16432. Recovered claim (medium value): Freshness authorization is monotone in the observer preorder, and two observers can disagree on one packet when lag lies between their budgets (observer_relative_monotonicity, observer_relativity_asymmetry) Read in fm/lean/Math/Computability/NormalFormsCore.lean (sha256 41d66f85238b), lines 385-425. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "7f23aa96846c0628cdf3dc9ecb0b5af31f5dff0c18594f2caa553f80aca28690",
@@ -44,7 +44,7 @@
       "label": "Order, lattices, ordered algebraic structures",
       "review_slug": "freshness-budget-monotonicity-and-disagreement",
       "role": "primary",
-      "statement_sha256": "b2224107641cae49be3541f14f30ef428ad0e4376d55e31eeab9959fd4ffef8b",
+      "statement_sha256": "7f23aa96846c0628cdf3dc9ecb0b5af31f5dff0c18594f2caa553f80aca28690",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "freshness-budget-monotonicity-and-disagreement",
       "role": "secondary",
-      "statement_sha256": "b2224107641cae49be3541f14f30ef428ad0e4376d55e31eeab9959fd4ffef8b",
+      "statement_sha256": "7f23aa96846c0628cdf3dc9ecb0b5af31f5dff0c18594f2caa553f80aca28690",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "7b4c64810cc0b38e665f61b10a38e540089944b1be5517a579fd3d56e653e6d1"
     },
     "rationale": "The original obligation and its recorded result both concern freshness budget monotonicity and disagreement.",
-    "reviewed_statement_sha256": "b2224107641cae49be3541f14f30ef428ad0e4376d55e31eeab9959fd4ffef8b",
+    "reviewed_statement_sha256": "7f23aa96846c0628cdf3dc9ecb0b5af31f5dff0c18594f2caa553f80aca28690",
     "slug": "freshness-budget-monotonicity-and-disagreement",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

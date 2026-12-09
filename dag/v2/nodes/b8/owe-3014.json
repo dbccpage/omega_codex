@@ -56,7 +56,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-11514",
       "edge_note_sha256": "2d38035873476739d9cb8ac443d05cbf1610b0747d2c552a2ae2caa8e0a70a6d",
-      "statement_sha256": "816e2add1bc6e8c997b0a4a115aa7163e6217d7b5173758adc91970c8f0b8a01"
+      "statement_sha256": "501932a95a190a8e3698ce8a2e7a9e49156ae945d2b9b0a29393fe3d2a26102d"
     },
     "rationale": "With both classical residuals zero, the branch satisfies the stated equation precisely when its amplitude Laplacian vanishes.",
     "reviewed_statement_sha256": "a0f63093046afaf22e94ae29c8cc60158af9db11ad59ed3dd53e6915dee7a6df",

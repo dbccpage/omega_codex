@@ -16,7 +16,7 @@
       ]
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -41,7 +41,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In the two-path example the off-diagonal entry of the signed square is zero. Replacing the signs by positive unit weights gives two.",
   "statement_sha256": "2fbfb2c3bdbe795c7fdd0188b070b0e82ce572fef401a0dca78757a40c420bbc",

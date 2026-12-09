@@ -25,7 +25,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -39,21 +39,20 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "99252ba42c1267fd327eae8da8d508aece0b40cf4ba8687dbf43b9cd9e6fa95a",
+      "content_sha256": "cc85826821264e8be14d3f2c895b3456e9e530e1f6912691ce78f78cdb247086",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0643_wdp_gb18_presentation_duality_character_lipschitz_extension.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "2012826518bb4de951c8cbc225435b6136f4ee4f1dfa7e25512b4e1b2a2fbad4",
       "kind": "local_disk",
-      "path": "code/rust/wdp_genesis_bridges/presentation_duality.rs",
+      "path": "code/rust/src/wdp_genesis_bridges/presentation_duality.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -90,7 +89,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp gb18 presentation duality character lipschitz extension formalizes exact relations verified by Lean theorems character_pc_of_lipschitz, unique_character_extension_to_completion over declared finite carriers.",
   "statement_sha256": "76fc3b36107aebc079ac7895429b7e12c31114d8aa1980eac66098324a01560e",

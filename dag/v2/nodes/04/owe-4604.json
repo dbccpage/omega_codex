@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "7cca26ebc212af1a5952a35bf038467e9698293b4b7cbd1145163b22285a4b28",
+      "content_sha256": "fa975d5f44a1c32ea7894bad3852003696636b08f6092b4acf0c554c4d29ae28",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
       "role": "document_reference"
@@ -50,7 +50,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "list-vector-addition-length-preservation",
       "role": "primary",
-      "statement_sha256": "c091f482d19d250e3c4197430157678f8e86a61507f7c8b807c7aa16faa20dc4",
+      "statement_sha256": "29a7095d8d4c7b47ee04db5c67eae4c93c9a4ddc2cc98d3460aa54058a1b6191",
       "system": "MSC2020"
     },
     {
@@ -59,7 +59,7 @@
       "label": "Enumerative combinatorics",
       "review_slug": "list-vector-addition-length-preservation",
       "role": "secondary",
-      "statement_sha256": "c091f482d19d250e3c4197430157678f8e86a61507f7c8b807c7aa16faa20dc4",
+      "statement_sha256": "29a7095d8d4c7b47ee04db5c67eae4c93c9a4ddc2cc98d3460aa54058a1b6191",
       "system": "MSC2020"
     }
   ],
@@ -70,7 +70,7 @@
       "statement_sha256": "5693b1ea0984d8a76549ca04612bf88b034bcc0d3548209918d7076f81c2ab54"
     },
     "rationale": "Zip truncation violates unconditional length preservation. The singleton and empty list exhibit the missing length term.",
-    "reviewed_statement_sha256": "c091f482d19d250e3c4197430157678f8e86a61507f7c8b807c7aa16faa20dc4",
+    "reviewed_statement_sha256": "29a7095d8d4c7b47ee04db5c67eae4c93c9a4ddc2cc98d3460aa54058a1b6191",
     "slug": "list-vector-addition-length-preservation",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

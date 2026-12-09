@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "8944e95dc8ad75e5838b2f0db1138f8e7d07c022ccbfb41cee4e7f04e0829d46",
+      "bound_sha256": "55f7c423e1af9158efda41d381c3be2ac9fa7223a7489b2a3b480eae91b5c5bf",
       "crate": "checks_g08",
       "file": "code/rust/checks/checks_g08/tests/test_ready_intake_receipts.rs",
       "kind": "rust_check",
@@ -9,13 +9,13 @@
       "target": "test:test_ready_intake_receipts"
     },
     {
-      "content_sha256": "07e6d88bbe76601ebe1932dc0a51240a9f09e2a75a0c871c9a110aa55076d023",
+      "content_sha256": "a99f08d22c546bc72daf10b4883fa1e235df8622142e471f19ce6e99314f7d23",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "fdfa5079eb15f9bca0817414012c7b46524f5959af5e86d94a9921a399811ce3",
+      "content_sha256": "6a32d6579a7f97d5912a751be47268a8a847fe12644fe3482383b4895edf2dcd",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/verified_results.rust-workspace.json",
       "role": "document_reference"
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The original Lean host records the following theorem. For g(0)=0, equality of three-sector squared lengths preserving total g implies g(x)=A(x²), with A(t)=g((t+1)/2)−g((t−1)/2) additive on the reals. The Rust check binds the declaration and its recorded dependencies to the archived source and successful elaboration.",
   "statement_sha256": "8f67549b727a020e8ebddde9712ecdda3f0c80f7ee71958cd953272fbd9c18b6",

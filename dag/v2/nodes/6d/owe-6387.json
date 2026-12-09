@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-36387. The six-arrow defect of pilot 51 has the displayed section as a preimage and represents zero modulo coboundaries. On each arrow its designated coordinate is one, and both coordinates retained by its observer vanish. Historical intake: Recovered claim (low value): In pilot 51 the defect d_0 s is an exact coboundary, so its H^1 class is zero; the local-green/global-red gap is projection blindness of the observers, not a nonzero cohomology class. Legacy source: workflows/wf10_local_to_global_obstruction_certificate/pilots/pilot_0000051/README.md:1.1-1.3. Listed in the legacy claim map legacy_2026-11-10/PFP-52.map.json as PFP-52/pilot51-not-cohomological; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "6d03b5c4070d043f8b4e64f13a75e0e518b22779b99c723dba804741982ff015",

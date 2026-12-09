@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "content_sha256": "324a3dfb58c647733f05db331457a8c91e565143157f26a87c0d3e04d600d00a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-31760 (eight_sectors, deficit_bound). Recovered claim (low value): A hinge star of 8 right-angle sectors (each frame rotation has cos 0, sin 1) has transport product R^8 = I, so the holonomy is trivial, while the deficit is 2pi - 8(pi/2) = -2pi (certified hi < -6). The holonomy does not recover an unwrapped deficit without branch or winding data. Listed in the legacy claim map tfqm_pfprust_2026-11-11/gauge_field-0.map.json as gauge_field-0/deficit-winding-countermodel; main carries only a special case or weaker form (DER-53). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "960627bd91000a49938d76de76ca1b5fea17f2622c13be0017be227870a12983",

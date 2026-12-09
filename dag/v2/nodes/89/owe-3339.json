@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16433. Recovered claim (medium value): For a pure term list (single weight D, all others 0) sum_j w_j a_j = D*b, hence G = 0, and a pure system has an identically zero log-prime form (sum_weighted_exps_of_pure, gamma_num_of_pure, gamma_vanishing_of_pure, purity_dichotomy_vanishing) Read in fm/lean/Math/QuantumInfo/C750Purity.lean (sha256 43bbd574a2d6), lines 18-95. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "bd458413321dead7dd63a3597ca29350c0f9739c2dcb258832aa718e4ccf8076",
@@ -44,7 +44,7 @@
       "label": "Elementary number theory",
       "review_slug": "pure-weight-exponent-sum",
       "role": "primary",
-      "statement_sha256": "7b278dddf4951de80cab9131a13d329dde681b4c455fed877581d4065eaefab1",
+      "statement_sha256": "bd458413321dead7dd63a3597ca29350c0f9739c2dcb258832aa718e4ccf8076",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "pure-weight-exponent-sum",
       "role": "secondary",
-      "statement_sha256": "7b278dddf4951de80cab9131a13d329dde681b4c455fed877581d4065eaefab1",
+      "statement_sha256": "bd458413321dead7dd63a3597ca29350c0f9739c2dcb258832aa718e4ccf8076",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "2b45b30dd97846bac044e587830bf6ee8dfb11c46c29c0e3a01625e886d56f92"
     },
     "rationale": "The original obligation and its recorded result both concern pure weight exponent sum.",
-    "reviewed_statement_sha256": "7b278dddf4951de80cab9131a13d329dde681b4c455fed877581d4065eaefab1",
+    "reviewed_statement_sha256": "bd458413321dead7dd63a3597ca29350c0f9739c2dcb258832aa718e4ccf8076",
     "slug": "pure-weight-exponent-sum",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

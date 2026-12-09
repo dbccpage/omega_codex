@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3DischargeNinth.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3DischargeNinth.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3DischargeNinth",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_ninth.json",
@@ -32,7 +32,7 @@
       "target": "test:h3_discharge_ninth"
     },
     {
-      "content_sha256": "ee60b71fba9b31ae87fafed0b59fc494a6b1358019ed33b17fcbfaef0a84fbd0",
+      "content_sha256": "0a92c17022274eee62d233d02f68ed4471cb161b08228f88284cab184ddce7e6",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9311_ninth.md",
       "role": "document_reference"
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the ninth pin carrier, the fewest changes from the empty state to the one-term state equal that state size, the two-term count at 7 is 1716 and at 8 is 3235, and the series of that count through total 5 is not the other recorded series. Task: count two-term writings past the bound used by the other series. Comparison class: the shipped relation-orbit count at bounds 2 and 8, and the closed two-term count. Cost: the size of the one-term state, which is the fewest changes. The count is not the twenty-fourth two-term orbits.",
   "statement_sha256": "46d364bbb85852feb9a6baf20f7a7eec7f0c2c50e3e57ee2a7be04d9ee8e2c64",

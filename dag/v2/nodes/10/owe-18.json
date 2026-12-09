@@ -7,13 +7,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "7613baf2be04ba8b009eff99988367b430c82990035d1e907744f79dcfbae85f",
+      "content_sha256": "4438ccffa981374bfa615146ce97633e09df35ac23a9514f6d62ea00f22ac8ff",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/owe_18_probe_acquisition_transcript_evaluator_converse.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b4a5c0a58536ce968dd880ded340adbca75a0fb4e2d67e54b6eff61788cc3633",
+      "content_sha256": "68f2bc3b7510f3859afe2bb20763b38899088665467d6cf5896811db802db5ac",
       "kind": "local_disk",
       "path": "dag/derivations/witnessed_difference/der_14800_reasoning_gates_stage8.md",
       "role": "document_reference"
@@ -70,7 +70,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-14801",
       "edge_note_sha256": "bf384aeb483f2a08e5c7a2b1ac924bb6e0b59e221aa246f7fe990e891a8a8720",
-      "statement_sha256": "8ec1d531f68f9b63e2383515865c99ca07699c6910886e719847b075a4f93f68"
+      "statement_sha256": "7992477a52e615a94f79683c6f724e84856cc7475e027f47a402fbfe08a6433a"
     },
     "rationale": "The equivalence closure is constructed without choosing a consistent actor and acquires exactly the fixed partitions on the declared terms.",
     "reviewed_statement_sha256": "0a080eebe4f339c3646ed7d608466a882bc8f83db93f322b6555950862c48b19",

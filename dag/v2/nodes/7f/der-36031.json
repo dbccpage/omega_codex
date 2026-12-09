@@ -30,7 +30,7 @@
     {
       "content_sha256": "6647e85e7a57d76df2e6cc5a7bbb39feb3c179ec442a65d280e2c88cb5e74e54",
       "kind": "local_disk",
-      "path": "fm/lean/Reasoning/AgentFour/ReportCalculus.lean",
+      "path": "fm/lean/Derivations/Reasoning/AgentFour/ReportCalculus.lean",
       "role": "document_reference"
     },
     {
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "An odd self-loop cannot be a Boolean coboundary. The labels (0,1,0) realize triangle bits (1,1,0), while no Boolean labelling realizes (1,1,1).",
   "statement_sha256": "b29654caf0585ef36238686b1cb11278915ef851049b99082ddca9684ef3c83b",

@@ -1,15 +1,15 @@
 {
   "artifacts": [
     {
-      "content_sha256": "4e5e21ae939251b35a3c9ee3865b04834ce043cf842b81a61ab74c803f44a8fe",
+      "content_sha256": "ba8584530a78f1f0ba3636f03b33f350317242d02ea9f378cc729b62fa8500ab",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10517_paper003_bell.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Source modules that use a choice principle or an external analysis library are not ported. The finite Bool and Nat shadows checked here do not restate the CHSH repair floor at DER-200, the contextual-fraction certificates at DER-201, or the fibre minimum at DER-153.",
   "statement_sha256": "e9ab8070bafa593f326f9cddde4147f0ed8c37913813e6c7fbbef999a7e748c8",

@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/LocalToGlobalConfluence.lean",
+      "file": "fm/lean/AnomalonCosmos/loose_files/LocalToGlobalConfluence.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LocalToGlobalConfluence",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_to_global_confluence_verification.json",
@@ -39,7 +39,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "903f139d39e8ccf33d2490bcb08346d4e6ff06c3532ebc29a206c132ce1a0637",
+      "bound_sha256": "c00f6ada5d4f35cdd7034d3de63928cba303901f6d4260a49065d2d4b60122e8",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/tests/test_local_to_global_confluence_mutations.rs",
       "kind": "rust_check",
@@ -53,7 +53,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -90,7 +90,7 @@
     "N16",
     "N18"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/LocalToGlobalConfluence.lean, over an arbitrary declared step relation: states that termination (every state Acc under the converse step) and local confluence give confluence by Acc induction (local_to_global_confluence), that confluence gives unique reachable normal forms (normal_form_terminal, normal_form_unique, normal_form_unique_of_terminating), that for confluent steps the equivalence closure coincides with joinability (eqv_of_reflTransStep, eqv_of_joinable, joinable_of_eqv, eqv_iff_joinable) and two states are equivalent exactly when their reachable normal forms coincide (canonical_minimizer_elimination), with external_minimizer_subsumption carried only as an immediate corollary of the selector fields. A Kleene-style fixture on Fin 4 (0<->1, 0->2, 1->3) is locally confluent, not confluent and not terminating, so the termination hypothesis cannot be dropped (kleene_locally_confluent, kleene_not_confluent, kleene_not_terminating, termination_hypothesis_needed). Termination, local confluence and confluence are supplied hypotheses, not derived.",
   "statement_sha256": "03ee1087896b2b6a1b1a7a04dcd5e55fafc4375b1bc5bb549bce1e52f0f9474a",
@@ -102,7 +102,7 @@
       "label": "Grammars and rewriting systems",
       "review_slug": "termination-and-local-confluence",
       "role": "primary",
-      "statement_sha256": "6e941adbec162f10b019664077ad391b4353490cdf2fab862c94d3cd86f1660b",
+      "statement_sha256": "03ee1087896b2b6a1b1a7a04dcd5e55fafc4375b1bc5bb549bce1e52f0f9474a",
       "system": "MSC2020"
     },
     {
@@ -111,13 +111,13 @@
       "label": "Proof theory and constructive mathematics",
       "review_slug": "termination-and-local-confluence",
       "role": "secondary",
-      "statement_sha256": "6e941adbec162f10b019664077ad391b4353490cdf2fab862c94d3cd86f1660b",
+      "statement_sha256": "03ee1087896b2b6a1b1a7a04dcd5e55fafc4375b1bc5bb549bce1e52f0f9474a",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Newman's lemma works under supplied termination and local confluence. The finite cyclic control shows the need for the termination term.",
-    "reviewed_statement_sha256": "6e941adbec162f10b019664077ad391b4353490cdf2fab862c94d3cd86f1660b",
+    "reviewed_statement_sha256": "03ee1087896b2b6a1b1a7a04dcd5e55fafc4375b1bc5bb549bce1e52f0f9474a",
     "slug": "termination-and-local-confluence",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

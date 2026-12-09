@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Open: construct a word encoding of the Genesis state space St = (T, A, a, b) under which each of the three Step3 moves (add a fresh term, add an assertion, identify two terms by merging) is a word-rewriting step, or show none exists. Related open items: startWord_computable (Primcodable structure on the mark type and computability of the start-word encoding), and undecidability of Reach to a fixed target word after adding erasing rules. Listed in the legacy claim map tfqm_pfprust_2026-11-11/genesis_computation-1.map.json as genesis_computation-1/step3-word-encoding-open; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "58a449d73be7019931e3dcb34e0d49bf2c7e66f0d2e5d892d465a79b0a0ccb1a",

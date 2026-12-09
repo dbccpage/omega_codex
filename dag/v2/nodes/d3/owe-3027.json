@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "07e6d88bbe76601ebe1932dc0a51240a9f09e2a75a0c871c9a110aa55076d023",
+      "content_sha256": "a99f08d22c546bc72daf10b4883fa1e235df8622142e471f19ce6e99314f7d23",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16313. Recovered claim (high value): For every depth k>=1, |g(2^-k)| <= 1/2 (shown for all k via halving_bound), so |L_{2^k} - 1/3| <= (1/2)2^-k; constant 1/3 fails at k=1 and 49/100 at k=5. Read in fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/RefinedSums.lean (sha256 4776257c850e), pos_every_depth, own_neg_*, near_sum_*. A check exists (level_engine/RefinedSums.lean:pos_every_depth) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "691d203564be416cd6010c539f8f1c38c52bb74ddbe0a3e18e04b8e0e1754da1",
@@ -44,7 +44,7 @@
       "label": "Numerical analysis",
       "review_slug": "dyadic-quadrature-error-bound",
       "role": "primary",
-      "statement_sha256": "f30ca00230d68dbee6d8c88eb67774b588c0b6b59094d5b6cfc6cf7c605fe231",
+      "statement_sha256": "691d203564be416cd6010c539f8f1c38c52bb74ddbe0a3e18e04b8e0e1754da1",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Real functions",
       "review_slug": "dyadic-quadrature-error-bound",
       "role": "secondary",
-      "statement_sha256": "f30ca00230d68dbee6d8c88eb67774b588c0b6b59094d5b6cfc6cf7c605fe231",
+      "statement_sha256": "691d203564be416cd6010c539f8f1c38c52bb74ddbe0a3e18e04b8e0e1754da1",
       "system": "MSC2020"
     },
     {
@@ -62,13 +62,13 @@
       "label": "Inequalities in real analysis",
       "review_slug": "dyadic-quadrature-error-bound",
       "role": "secondary",
-      "statement_sha256": "f30ca00230d68dbee6d8c88eb67774b588c0b6b59094d5b6cfc6cf7c605fe231",
+      "statement_sha256": "691d203564be416cd6010c539f8f1c38c52bb74ddbe0a3e18e04b8e0e1754da1",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The cited declarations bound the left-sum error polynomial by one half of the dyadic mesh at every positive refinement depth.",
-    "reviewed_statement_sha256": "f30ca00230d68dbee6d8c88eb67774b588c0b6b59094d5b6cfc6cf7c605fe231",
+    "reviewed_statement_sha256": "691d203564be416cd6010c539f8f1c38c52bb74ddbe0a3e18e04b8e0e1754da1",
     "slug": "dyadic-quadrature-error-bound",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

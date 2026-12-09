@@ -67,7 +67,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The three coordinate cochains of the unfilled rational triangle have nonzero periods and span all three edge coordinates. Two cochains differ by an exact one exactly when their periods agree, and every rational period occurs.",
   "statement_sha256": "c403dbc5e0258da4844ca76f80577963c9ccedc4ddab56bbff70bc9f626d3102",

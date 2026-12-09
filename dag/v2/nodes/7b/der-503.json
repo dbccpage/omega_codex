@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/Owe41Counterexample.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/Owe41Counterexample.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.Owe41Counterexample",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_owe41_counterexample_verification.json",
@@ -29,16 +29,15 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "a038fb844df659e67a4b964fe7c77604ed560cbc5b0884fee54a0df057d72cdd",
+      "bound_sha256": "b4fae9b703b766bdbaaead572dad714638fd2e03a45fa8ed5012ac1f092f2ff4",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_owe41_counterexample_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_owe41_counterexample_mutations.json",
       "role": "rust_check",
       "target": "test:test_owe41_counterexample_mutations"
     },
     {
-      "content_sha256": "bdab26b391bae55cc3bcf7272d04f6fb0c9fdafb9b859daa42ef3d8d3bbe32fd",
+      "content_sha256": "416033935e87577c88d77d74771edacc59ae2e810de347bd2bd8155f6c0d34c9",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/owe_41_obstruction_readings_cost_bound_attainment_every_target.md",
       "role": "document_reference"
@@ -68,7 +67,7 @@
     "N04",
     "N12"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/Owe41Counterexample.lean (review of PR #77, item 77-C, 2026-11-13; the counterexample text was compiled by the reviewer against c4247148381623c7006717dd558b4b81ae74f9e1 and is reconstructed unchanged apart from naming; layer structural obstruction): the fixture clearedRev of WitnessedDifference.ObstructionReadings (DER-95) is well formed (clearedRev_wf), loop-free (clearedRev_loopFree), has a = 0 and b = 0 or 1 (clearedRev_hyps) and costA clearedRev = 4 (clearedRev_cost); no n has Reach17 givenA clearedRev n with n + 3 = costA clearedRev (owe41_counterexample), since that would force n = 1 and fewest_depends_on_listing excludes a one-change run through Reach17.toReachAll; hence the givenA half of OWE-41 as stated on St listings is false (owe41_as_worded_false). Not claimed: anything about the givenB half with costB, and any replacement statement; a candidate replacement (a listing hypothesis, or a conclusion up to permutation of listings) is open under OWE-41.",
   "statement_sha256": "25015f2f6e8be6b244484d7658fe0842bb73faca05e99dcd5e0ceaf85c108edb",
@@ -80,7 +79,7 @@
       "label": "Grammars and rewriting systems",
       "review_slug": "reversed-listing-counterexample-to-given-a-cost-attainment",
       "role": "primary",
-      "statement_sha256": "b71fa7d50c2d76e93b7b10d49bb5e85b4b06c25112762f21ee18391961a22912",
+      "statement_sha256": "25015f2f6e8be6b244484d7658fe0842bb73faca05e99dcd5e0ceaf85c108edb",
       "system": "MSC2020"
     },
     {
@@ -89,13 +88,13 @@
       "label": "Combinatorial optimization",
       "review_slug": "reversed-listing-counterexample-to-given-a-cost-attainment",
       "role": "secondary",
-      "statement_sha256": "b71fa7d50c2d76e93b7b10d49bb5e85b4b06c25112762f21ee18391961a22912",
+      "statement_sha256": "25015f2f6e8be6b244484d7658fe0842bb73faca05e99dcd5e0ceaf85c108edb",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The four-cost fixture would require a one-step path. The comparison class of list-valued Reach17 paths excludes it.",
-    "reviewed_statement_sha256": "b71fa7d50c2d76e93b7b10d49bb5e85b4b06c25112762f21ee18391961a22912",
+    "reviewed_statement_sha256": "25015f2f6e8be6b244484d7658fe0842bb73faca05e99dcd5e0ceaf85c108edb",
     "slug": "reversed-listing-counterexample-to-given-a-cost-attainment",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/GradeTwo/FiniteEvidence.lean",
+      "file": "fm/lean/Derivations/Reasoning/GradeTwo/FiniteEvidence.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeTwo.FiniteEvidence",
       "receipt_path": "dag/derivations/integration/grade_two_agent_5/FiniteEvidence.replay-2026-11-24.json",
@@ -25,13 +25,13 @@
       "target": "test:grade_two_agent_5"
     },
     {
-      "content_sha256": "3ab819a65e809fe4b2ce1d4d7851adfe37fc01a5f3b509c81900efbbca1db218",
+      "content_sha256": "510164bdd80d8ba36102e683d00df9fa4dae84def51bba0fa0b9a915bba5bc2d",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_two_agent_5/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ce71aa4bd41590067da56f700e4f6ac2fe2037862264a41b2ce343ce67a1116b",
+      "content_sha256": "4a89c4f743593c6c5029fdc59cb7cfa569ff036d267575e61a03bf6d53cb95ad",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_11_probability_state_numbers.md",
       "role": "document_reference"
@@ -62,7 +62,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For inclusion j of the hollow tetrahedron into the solid, the degree-two source class maps to zero. Its induced rank is zero on a one-dimensional source, which obstructs a left chain inverse. The exact rational rank and retraction-equation checks also accept a filled-face control.",
   "statement_sha256": "fcd687fb76da65bfab45a8ae079e06606a28fc24806f10cffc949a9ad5e68f13",

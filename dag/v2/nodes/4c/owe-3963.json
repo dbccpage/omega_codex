@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4ae941492256d3a389702d7e033987c7d1e4d2fdb5749a4d1e7ddfe47d717119",
+      "content_sha256": "c8af2690df5d24bc2e4d8d2d68c6e4e58ecd2f87d46e166c1fb3bdd5fb34a7d9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_receipts/README.md",
       "role": "document_reference"

@@ -33,22 +33,21 @@
       "target": "test:test_booked_phase"
     },
     {
-      "bound_sha256": "5bc667068126e4466b6d1f4b4354da2cdf089217d5c94cdd9720f6b4118a0b04",
+      "bound_sha256": "63d1ca7f137fa510c418c95bec74d9b70f3df065527efb472fc76975ba9fedd7",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_booked_phase_mutations.json",
       "role": "rust_check",
       "target": "test:test_booked_phase_mutations"
     },
     {
-      "content_sha256": "e0f1849a685b0f460f5e8dadeb9e24c0c1ee37ded1b226a4c73a98ffa7d1cea3",
+      "content_sha256": "843637666fc1cd078a0bd3f755a29fa08b11b21d41841be5df21457631544e9e",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/booked_phase_registered/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ea41fa70c284094efe0488ee451664206b6b36ed23962d19272de3a1ab07f43a",
+      "content_sha256": "cb1f0ed2c9e49c07c964d003ff796effeca85737277efb99c6de347febb788e5",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/booked_phase/llm.txt",
       "role": "document_reference"
@@ -77,7 +76,7 @@
   "research_map_refs": [
     "N23"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/BookedPhase/Invariance.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/Invariance.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.MinTwoCCZ (DER-9809).) For an invertible affine substitution M with inverse M prime, a phase is bookable with k forms exactly when its pullback is (booking_invariant). Invariance of rank measures under change of basis is standard. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
   "statement_sha256": "3fcdfd74a5eca3fb1e64dd93da192dd36de5a924d7ea1107351c807f20988acf",
@@ -89,7 +88,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "bookable-form-count-invariant-under-invertible-affine-substitution",
       "role": "primary",
-      "statement_sha256": "11b29f16f7233931b1ce4167a4dcf9ee5316527919a42bf6460e6b7c70d3c26d",
+      "statement_sha256": "3fcdfd74a5eca3fb1e64dd93da192dd36de5a924d7ea1107351c807f20988acf",
       "system": "MSC2020"
     },
     {
@@ -98,13 +97,13 @@
       "label": "Quantum gates",
       "review_slug": "bookable-form-count-invariant-under-invertible-affine-substitution",
       "role": "secondary",
-      "statement_sha256": "11b29f16f7233931b1ce4167a4dcf9ee5316527919a42bf6460e6b7c70d3c26d",
+      "statement_sha256": "3fcdfd74a5eca3fb1e64dd93da192dd36de5a924d7ea1107351c807f20988acf",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Pullback along the supplied affine map preserves the k-form representation. Its inverse gives the converse.",
-    "reviewed_statement_sha256": "11b29f16f7233931b1ce4167a4dcf9ee5316527919a42bf6460e6b7c70d3c26d",
+    "reviewed_statement_sha256": "3fcdfd74a5eca3fb1e64dd93da192dd36de5a924d7ea1107351c807f20988acf",
     "slug": "bookable-form-count-invariant-under-invertible-affine-substitution",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

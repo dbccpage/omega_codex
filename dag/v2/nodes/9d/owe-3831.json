@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Three-term rational homological perturbation lemma (convention id - i r = d h + h d): A = (1 + delta h)^{-1} delta, i' = i - h A i, r' = r - r A h, h' = h - h A h, delta_D = r A i. Instances: split pair delta = [[0,1],[1,0]] gives delta_D = [-1], i0 = [1,-1], r1 = [1,-1]. In the contractible pair delta h = [1] is not nilpotent, giving h' = 1/2 and d_c = 2. The resolvent is singular at delta = -1 in degrees 1 and 2. The three-term example gives delta_D[0] = -1/2. Side conditions without the chain-map check are insufficient. Listed in the legacy claim map tfqm_pfprust_2026-11-11/linalg_homology-0.map.json as linalg_homology-0/homological-perturbation-instances; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e3b5a1a1f55c8adb8b3f86ef8c5c22979b5a0bc802d124881815209e25e8e61f",

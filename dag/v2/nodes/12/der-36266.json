@@ -74,7 +74,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The upstream ruledMark state satisfies the regime bounds and carries a rule. It is unreachable from either declared root.",
   "statement_sha256": "b3304f68c45097249d8b14deb8aaf3b5fdec8b8742e515a2b6676f92e6bd29c6",

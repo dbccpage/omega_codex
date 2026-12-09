@@ -25,7 +25,7 @@
       "target": "test:test_grade_one_pairs"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"
@@ -51,7 +51,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "A nonempty, duplicate-free extension preserving the profile set, with positive image cardinality, strictly raises family-size/profile-count. Adding a new profile can lower 100/1 to 101/2.",
   "statement_sha256": "57df9856eb1314501f45be364a074ae815e4e35b6dfb0aabfc15b24e2bc0f83f",

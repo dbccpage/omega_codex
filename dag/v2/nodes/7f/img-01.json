@@ -13,7 +13,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "c7d7d55c36f06c09e8acc87b9439f234883df8db80a3fe343feeee8118be1c40",
+      "content_sha256": "617fa8b4f7eb33069416f620447e0ca444b404d3919f246a38d397770a58bfce",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14500_cohomology_stage5.md",
       "role": "document_reference"

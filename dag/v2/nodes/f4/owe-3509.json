@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "0f7f4b4f866bfc70c2cc00866ce020fda63ffc0e6a849e9a3321320b923d893c",
+      "content_sha256": "986d980f55c876d6eef371121b5fb5245d67879bc2800993f90c10aba3f6e82f",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_01_anom_tests_a.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"

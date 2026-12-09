@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): grade_table: 108 rows (levels 0-100 minus 12,20, plus twins at 23,58-62,65,66,72), all EXPECTED vs frozen predictions; answer types M 98 / D 9 / A 1; ceilings LEAN_HARNESS_BUILD 52, COMPUTED 43, LEAN_CITED 13. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/bindings/generated/grade_table.json. Listed in the legacy claim map legacy_2026-11-10/PFP-29.map.json as PFP-29/grade-table-census; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "fcc45739edc7fd8bc756b55111d8614f8def3f3f6ff65af481dc6b357fc52063",

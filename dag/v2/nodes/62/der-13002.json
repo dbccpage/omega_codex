@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/ReportDescent.lean",
+      "file": "fm/lean/AnomalonCosmos/loose_files/ReportDescent.lean",
       "kind": "lean_decl",
       "module": "Reasoning.ReportDescent",
       "receipt_path": "dag/derivations/12_reasoning/evidence/lean_receipts/reasoning_report_descent_verification.json",
@@ -31,7 +31,7 @@
       ]
     },
     {
-      "bound_sha256": "55a26c8d668f3671f352eb98e74cc92cbb68674e59363d462c4d9bdfdad1c926",
+      "bound_sha256": "1711a78d7cb95274fab74cd7aaf6c6b20b4fb912e0a87a9fd021290a8e2e01ab",
       "crate": "checks_g03",
       "file": "code/rust/checks/checks_g03/tests/test_report_descent.rs",
       "kind": "rust_check",
@@ -45,7 +45,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "8e82383bd2356bafca8ecbc7576a501d2eea0b953e41ee1a94ff0cd7b4f6040f",
+      "content_sha256": "69ff284dd68e58d1b0b7e1b26b8522f34c485ce0299cdd973bf48bd06ac21c84",
       "kind": "local_disk",
       "path": "dag/derivations/12_reasoning/der_13002_report_descent.md",
       "role": "document_reference"
@@ -85,7 +85,7 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/ReportDescent.lean (new core-only derivation, Milestone 10.3; axioms within propext and Quot.sound; no imports). Records are Fin n, a report is q : Fin n -> K with decidable equality, a readout is a : Fin n -> Int. descends_iff_fibre_constant: a = abar o q for some abar exactly when q x = q y forces a x = a y (the factor is built by search, findVal_spec). This is the check an engine owes before 'same report, so same readout', for example 'we are back where we were'. two_records_one_report is the smallest failure; on the reunion report (P1 and P3 alike, P2 apart) the separations descend and the comparison of the people does not (reunion_separation_descends, reunion_people_do_not_descend). An actor keeping a memory m : Fin n -> Fin k beside the report answers the readout exactly when it descends through the joint report (q, m) (answers_iff_joint_descent); inside one fibre different readouts need different memory states (memory_separates), and j pairwise different readouts in one fibre need j <= k (fibre_memory_bound, from pigeonhole on Fin: pigeon, fin_injective_le). One state cannot answer the reunion and two can (reunion_needs_two_states, reunion_two_states_suffice). Readouts within [-B, B] need at most 2B+1 states per report, so N(2B+1) joint states for N reports (bounded_memory_suffices); no k-state memory answers k+1 repeats of a loop with nonzero drift at one report (unbounded_repeat). The Rust kernel code/rust/src/spine/information/report_descent.rs gives the factored readout or the first failing pair (descent_check), refuses tables that do not share one record domain, and gives joint states |image(q, a)| and per-fibre memory; its test replays the Lean fixtures and all 7,381 report and readout tables on up to 4 records. Source: an external GPT-6 Astra Pro write-up (finite reunion, 2026-11-18) whose Lean was statements only; re-derived here. DER-12200 (OmegaCodex.ReadoutDescent) has descent with a section supplied as a term; here the carrier is finite and no section is needed. Porting the check into the engine as a gate is OWE-11002.",
   "statement_sha256": "936bcbb78010ff65607c81ab1be822baa98c38ef4c7cb0713d13d4f2c0d91e7f",
@@ -97,7 +97,7 @@
       "label": "Set theory",
       "review_slug": "finite-report-descent-and-fibre-memory-bounds",
       "role": "primary",
-      "statement_sha256": "df2af8f48cb8cb65c936a8213c50bd2a7456ea40fcf193421d0c35e9fabd14f3",
+      "statement_sha256": "936bcbb78010ff65607c81ab1be822baa98c38ef4c7cb0713d13d4f2c0d91e7f",
       "system": "MSC2020"
     },
     {
@@ -106,7 +106,7 @@
       "label": "Communication, information",
       "review_slug": "finite-report-descent-and-fibre-memory-bounds",
       "role": "secondary",
-      "statement_sha256": "df2af8f48cb8cb65c936a8213c50bd2a7456ea40fcf193421d0c35e9fabd14f3",
+      "statement_sha256": "936bcbb78010ff65607c81ab1be822baa98c38ef4c7cb0713d13d4f2c0d91e7f",
       "system": "MSC2020"
     },
     {
@@ -115,13 +115,13 @@
       "label": "Enumerative combinatorics",
       "review_slug": "finite-report-descent-and-fibre-memory-bounds",
       "role": "secondary",
-      "statement_sha256": "df2af8f48cb8cb65c936a8213c50bd2a7456ea40fcf193421d0c35e9fabd14f3",
+      "statement_sha256": "936bcbb78010ff65607c81ab1be822baa98c38ef4c7cb0713d13d4f2c0d91e7f",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The factor exists exactly under fibre constancy. A joint report can contain extra memory, whose cardinality is bounded below by distinct target values in one fibre.",
-    "reviewed_statement_sha256": "df2af8f48cb8cb65c936a8213c50bd2a7456ea40fcf193421d0c35e9fabd14f3",
+    "reviewed_statement_sha256": "936bcbb78010ff65607c81ab1be822baa98c38ef4c7cb0713d13d4f2c0d91e7f",
     "slug": "finite-report-descent-and-fibre-memory-bounds",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

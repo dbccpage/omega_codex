@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Enumerative combinatorics",
       "review_slug": "replacement-index-bijection",
       "role": "primary",
-      "statement_sha256": "7cb715f4fbc19b40a7c85fb74ed670870e3c751656e92569537818e173737e37",
+      "statement_sha256": "bf7a113287a8ae4a61a21e3bd6a5fb8e77741984e1b3a3f5aa209839a598bbc9",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Operads (general)",
       "review_slug": "replacement-index-bijection",
       "role": "secondary",
-      "statement_sha256": "7cb715f4fbc19b40a7c85fb74ed670870e3c751656e92569537818e173737e37",
+      "statement_sha256": "bf7a113287a8ae4a61a21e3bd6a5fb8e77741984e1b3a3f5aa209839a598bbc9",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "35616d93f584a8fc7824908ce0e2155066c2b30dc684d7d50deb78238f02cb49"
     },
     "rationale": "The original isolates the bijection with the finite replacement-index set, within the grafting construction.",
-    "reviewed_statement_sha256": "7cb715f4fbc19b40a7c85fb74ed670870e3c751656e92569537818e173737e37",
+    "reviewed_statement_sha256": "bf7a113287a8ae4a61a21e3bd6a5fb8e77741984e1b3a3f5aa209839a598bbc9",
     "slug": "replacement-index-bijection",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

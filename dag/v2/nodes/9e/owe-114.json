@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "e1aafec72fc844dfd64b80dd040fdde4458a21b510b89c3aa11a08226a9ef863",
+      "content_sha256": "f8082b9f989a8210527510c6410f0cb0467e1368e9bf76419a749c3d945f230f",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_leibnizian_graph.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "02c28ffc15f6669aa5572c883c6c52647309b1feadb1c3619b32ebd92331c7de",
+      "content_sha256": "d0d5de09f69c62ee0194d18b5fba20992d64cf00d0055c5f71104c5f16a7f8e4",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/marked_graph_obligations.md",
       "role": "document_reference"

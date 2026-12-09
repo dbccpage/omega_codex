@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Euclidean JW gamma families from Pauli words (Z..Z X / Z..Z Y) satisfy {g_mu,g_nu}=2 eta. The volume element squares to (-1)^{n(n-1)/2} prod eta. The 2^n ordered products span the full matrix algebra (product_span_rank). The PFP regression test runs this for n=1..7. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-1.map.json as fermion_lie-1/jw-clifford-family-span; main carries only a special case or weaker form (DER-261). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "1e06bb63b5b976bf1d45559a9aaaee08516f8cf9840be94ca4e39eed5d2f4129",

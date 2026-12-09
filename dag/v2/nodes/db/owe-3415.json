@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Operads (general)",
       "review_slug": "graft-rejection-and-gate-projections",
       "role": "primary",
-      "statement_sha256": "ccc36e5c38f17b8585886c469ce851c5b701e66a2712a201a267f89d414f136a",
+      "statement_sha256": "10f6a4d8c6e79179048b10fdf15b682ccfd3fbc1f65a14de34bfcd2e951cd299",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "graft-rejection-and-gate-projections",
       "role": "secondary",
-      "statement_sha256": "ccc36e5c38f17b8585886c469ce851c5b701e66a2712a201a267f89d414f136a",
+      "statement_sha256": "10f6a4d8c6e79179048b10fdf15b682ccfd3fbc1f65a14de34bfcd2e951cd299",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "76b7566f0d4fd06246bb96045efb1e6571309bfd869334a298201ba84f7fb021"
     },
     "rationale": "The original obligation and its recorded result both concern graft rejection and gate projections.",
-    "reviewed_statement_sha256": "ccc36e5c38f17b8585886c469ce851c5b701e66a2712a201a267f89d414f136a",
+    "reviewed_statement_sha256": "10f6a4d8c6e79179048b10fdf15b682ccfd3fbc1f65a14de34bfcd2e951cd299",
     "slug": "graft-rejection-and-gate-projections",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

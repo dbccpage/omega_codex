@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Studies/ProfilePreorderAndGenerator.lean",
+      "file": "fm/lean/AnomalonCosmos/ProfilePreorderAndGenerator.lean",
       "kind": "lean_decl",
       "module": "ProfilePreorderAndGenerator",
       "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/profile_preorder_and_generator_verification.json",
@@ -39,12 +39,12 @@
       "target": "test:test_profile_preorder_and_generator"
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
       "content_sha256": "94937a3328301d50ab85b8b640195338da3844ddc22ca021fb97eb14c977d8b2",
@@ -53,13 +53,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
+      "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -108,7 +108,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 5,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Along the reflective chain reflState n on {0, ..., n}, the bidirectional radius-d endpoint-distance profile graphProfileD n i d = (backwardHit i d, forwardHit n i d) exhibits deep-interior collision at d + 1 != d + 2 whenever n >= 2 * d + 3 (graphProfileD_obstruction_of_ge) and is injective on {0, ..., n} whenever n <= 2 * d + 2 (graphProfileD_inj_of_le), yielding the exact iff threshold graphProfileD_separates_all_iff (separation of all pairs i, j <= n holds iff n <= 2 * d + 2). Reading the internal tag store length directly via adaptiveRadius s = s.tags.length / 2 without external round parameters satisfies n <= 2 * adaptiveRadius (reflState n) + 2 (adaptiveRadius_reflState_bound) and retains full pairwise separation at every round n (adaptive_radius_retains_full_separation_all_rounds). For general multi-round binary history retention, the constructive finite pigeonhole theorem (compressBelow, pigeonhole_inj_le) establishes that any encoder separating all 2^k histories of length k within a memory carrier of size mCard requires 2^k <= mCard (multi_round_memory_capacity_lower_bound), with mandatory collision whenever mCard < 2^k (multi_round_memory_collision_of_lt_pow2).",
   "statement_sha256": "5c5753d66b46c20c9ba437e6ab1aa8d1f4cc0dba1b33c303f0158cc61ac0e1ec",

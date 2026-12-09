@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "9ebf3d145d3928eeb998bae58c31720fd5ed033fa76227b2a9b09c83f8e64482",
+      "content_sha256": "6a4c7b31b44b44675852e0eae28851fbecd59fc258e758b1c914554651c12101",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-33667. For Gaussian-rational matrix coefficients on the oriented hollow triangle, vertex coboundaries have zero cycle sum. Taking the harmonic cycle mean commutes with a common matrix sandwich. Thus after vertex gauge addition and common conjugation by U and its adjoint the harmonic is U gamma U*. For the constant Pauli Y cycle, conjugation by Pauli X gives the negative harmonic. Recovered claim (medium value): omega'=U(omega+d alpha)U*: gauge addition fixes harmonic gamma, conjugation sends it to U gamma U*; on the hollow triangle cycle with coefficient sigma_y, U=sigma_x negates it. Legacy source: pfp/documentation/qddc_finite_calculus.md:Finite deformation. Listed in the legacy claim map legacy_2026-11-10/PFP-27.map.json as PFP-27/qddc-unitary-negates-harmonic; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a28901baf2710ab9e2d3fada0f4f7f65faa3664e0862e4b8e43105ddb00ba462",

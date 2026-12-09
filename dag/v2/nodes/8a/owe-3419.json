@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "trivial-kernel-of-root-fixed-three-cycle-coboundary",
       "role": "primary",
-      "statement_sha256": "3fa910a016c49e8e6aa16aa70c02f60a4b6a8082835078a9b74134c616b91c52",
+      "statement_sha256": "dcce2c450678bac86933045cf82dd59db01ae3140cfb02cba1cd812599158953",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "trivial-kernel-of-root-fixed-three-cycle-coboundary",
       "role": "secondary",
-      "statement_sha256": "3fa910a016c49e8e6aa16aa70c02f60a4b6a8082835078a9b74134c616b91c52",
+      "statement_sha256": "dcce2c450678bac86933045cf82dd59db01ae3140cfb02cba1cd812599158953",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "1962063741fb8a51c19276cbc01e75ecc6ce4a2ac43290fadc9e3521b9df6e5e"
     },
     "rationale": "Vanishing of the first two oriented edge differences and the root value implies vanishing at all vertices.",
-    "reviewed_statement_sha256": "3fa910a016c49e8e6aa16aa70c02f60a4b6a8082835078a9b74134c616b91c52",
+    "reviewed_statement_sha256": "dcce2c450678bac86933045cf82dd59db01ae3140cfb02cba1cd812599158953",
     "slug": "trivial-kernel-of-root-fixed-three-cycle-coboundary",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

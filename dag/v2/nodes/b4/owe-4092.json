@@ -37,7 +37,7 @@
       "label": "Mechanization of proofs and logical operations",
       "review_slug": "core-import-boundary-guards",
       "role": "primary",
-      "statement_sha256": "fedf51a0d73d0c85443182da898fb799de67f338ded5c730b3b97723172a1579",
+      "statement_sha256": "f31bd78ae89a8f3da41bb22ea804f05b0575ff6da2b6db49757e721e47488af4",
       "system": "MSC2020"
     },
     {
@@ -46,13 +46,13 @@
       "label": "Ordered fields",
       "review_slug": "core-import-boundary-guards",
       "role": "secondary",
-      "statement_sha256": "fedf51a0d73d0c85443182da898fb799de67f338ded5c730b3b97723172a1579",
+      "statement_sha256": "f31bd78ae89a8f3da41bb22ea804f05b0575ff6da2b6db49757e721e47488af4",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The diagnostic guards test the named field and real-number expressions in the particular Lean core import closure.",
-    "reviewed_statement_sha256": "fedf51a0d73d0c85443182da898fb799de67f338ded5c730b3b97723172a1579",
+    "reviewed_statement_sha256": "f31bd78ae89a8f3da41bb22ea804f05b0575ff6da2b6db49757e721e47488af4",
     "slug": "core-import-boundary-guards",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -33,7 +33,7 @@
       ]
     },
     {
-      "bound_sha256": "a30da2d70360aca6088b3bba4d612bb4fee5274dd4adea60b9e685cc30313eac",
+      "bound_sha256": "1b34344d856657b66f14d5d19913401670fc07b0f414ddaefc69bf164df80c12",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_repair_pieces.rs",
       "kind": "rust_check",
@@ -41,11 +41,10 @@
       "target": "test:test_repair_pieces"
     },
     {
-      "bound_sha256": "aedeb880d696d972d36631eed5533e3a3244716877e720e7c6cdff11d6e64a00",
+      "bound_sha256": "85f09afd01bcf7be1e1894f09f0def86a5384cb80001492c1410f3f2cfac6485",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_repair_pieces_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_repair_pieces_mutations.json",
       "role": "rust_check",
       "target": "test:test_repair_pieces_mutations"
     },
@@ -56,7 +55,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c72d7c45691d3bcab8776c52d82f2b74922307ade16686228f919156f9d1e507",
+      "content_sha256": "a08f6ade105519cc0f12574c0a9fae203c614b0ff9ec0f6c42c60c0df8a81d0d",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_11030_repair_pieces.md",
       "role": "document_reference"
@@ -87,7 +86,7 @@
     "N26",
     "N27"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/RepairPieces.lean (new core-only derivation; axioms within propext and Quot.sound; no imports; the statement comes from the Omega Engine synthesis of 2026-11-16, document 02, section 4.2, and nothing is copied from a legacy repository; layer formal distinction on integer lists and on five declared graphs, a finite-sum statement only, no reading of any physical system). Part 1, for every length k: there are 2^k sign lists (signs_length), and they are exactly the lists of that length with entries 1 or -1 (mem_signs, signs_sound); for every integer list h each sign piece s.h is at most the sum of absolute values of h (dot_le_sumAbs) and the piece that follows the signs of h reaches it (dot_signOf), so the sum of absolute values is the maximum of the listed sign pieces (sumAbs_is_max_of_sign_pieces); on the load s the piece s takes the value k and every other sign piece of that length is strictly below (dot_self, dot_le_length, piece_strict), so no listed piece can be left out (sign_piece_needed). Part 2, by decide: the number of edge labellings with entries in {-1, 0, 1} that are conserved at every vertex and whose zero edges contain none of the listed cycles is 2 on the 3-cycle, namely (1,1,1) and (-1,-1,-1) (tri_pieces), 6 on three parallel edges (theta_pieces), 6 on two triangles sharing an edge (diamond_pieces), 4 on two triangles sharing a vertex (eight_pieces) and 14 on the complete graph on four vertices (k4_pieces); 6 and 4 occur at the same number of independent cycles (count_not_a_function_of_cycle_rank). Minimum: task, write the sum of absolute values of h as a maximum of linear forms; comparison class, families of sign lists of length k; cost measure, the number of forms; value 2^k, and only that each sign list is needed within that family is carried. Read with DER-114 (least cost |h| on one cycle) Part 1 is the piece count 2^k for k cycles that meet only at vertices; the additivity of the least cost over such cycles is checked in Rust on one graph and is not a Lean statement. That the labellings of Part 2 are exactly the linear pieces of the least cost on every graph is OWE-9030.",
   "statement_sha256": "fdd5558665a3dfb3912ac50ba60c4dbf47be84d889a9cb0db3aaccc414594d50",
@@ -99,7 +98,7 @@
       "label": "Combinatorial optimization",
       "review_slug": "irredundant-sign-list-pieces-and-five-graph-circulation-counts",
       "role": "primary",
-      "statement_sha256": "d8cb6de3b3b1c709a70466ed1401727fa1f50d77a44f3a287e384d2d942a2de2",
+      "statement_sha256": "fdd5558665a3dfb3912ac50ba60c4dbf47be84d889a9cb0db3aaccc414594d50",
       "system": "MSC2020"
     },
     {
@@ -108,7 +107,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "irredundant-sign-list-pieces-and-five-graph-circulation-counts",
       "role": "secondary",
-      "statement_sha256": "d8cb6de3b3b1c709a70466ed1401727fa1f50d77a44f3a287e384d2d942a2de2",
+      "statement_sha256": "fdd5558665a3dfb3912ac50ba60c4dbf47be84d889a9cb0db3aaccc414594d50",
       "system": "MSC2020"
     },
     {
@@ -117,13 +116,13 @@
       "label": "Enumerative combinatorics",
       "review_slug": "irredundant-sign-list-pieces-and-five-graph-circulation-counts",
       "role": "secondary",
-      "statement_sha256": "d8cb6de3b3b1c709a70466ed1401727fa1f50d77a44f3a287e384d2d942a2de2",
+      "statement_sha256": "fdd5558665a3dfb3912ac50ba60c4dbf47be84d889a9cb0db3aaccc414594d50",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The maximum of the listed sign forms is the absolute sum and each sign list is needed within that family. Graph piece counts are separate finite fixtures.",
-    "reviewed_statement_sha256": "d8cb6de3b3b1c709a70466ed1401727fa1f50d77a44f3a287e384d2d942a2de2",
+    "reviewed_statement_sha256": "fdd5558665a3dfb3912ac50ba60c4dbf47be84d889a9cb0db3aaccc414594d50",
     "slug": "irredundant-sign-list-pieces-and-five-graph-circulation-counts",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

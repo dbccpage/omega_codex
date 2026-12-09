@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "content_sha256": "324a3dfb58c647733f05db331457a8c91e565143157f26a87c0d3e04d600d00a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-31662 (fair_bit_information). Recovered claim (medium value): Proposer-selected panel need not give I(verdict; improvement)=0: fair bit X encoded as |X>, proposer chooses Z measurement, verdict V=X, I=1 bit. Legacy source: papers/research/2026_10_23_rsi_review/supplied_packet/rsi_review_2026-10-23.txt:R07. Listed in the legacy claim map legacy_2026-11-10/CW-04.map.json as CW-04/zero-mi-counterexample; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "5b10e7c47e535592a34e7fe835173ca189cf5175c6cb9c508c7f3da9cc4ec3b7",

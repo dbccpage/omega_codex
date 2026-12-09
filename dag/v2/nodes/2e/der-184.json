@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Computation/BinaryCoding.lean",
+      "file": "fm/lean/Math/Computation/BinaryCoding.lean",
       "kind": "lean_decl",
       "module": "Computation.BinaryCoding",
       "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_binary_coding_verification.json",
@@ -42,21 +42,20 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "83597c53c865ac8dee0390585a2c61a58085ec98bc128e09afb577fe1cce1e9d",
+      "bound_sha256": "abac6b6dff7a582555eab55d4248da2ff5d37af6889ed8f7a7831336479a6d18",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/tests/test_binary_coding_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_binary_coding_mutations.json",
       "role": "rust_check",
       "target": "test:test_binary_coding_mutations"
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
       "content_sha256": "5f7aa5e192bc54a88fe6c30fefa5f3f4675afd2cdf51c40cf4c71c3e94ef3407",
@@ -65,13 +64,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "cf3f0a29efa7b38baf132efe363b17fa37670363cdad6ae8f020f82ec99996a8",
+      "content_sha256": "ea7ad3dc2d87f383bb02eeb8c9cda66feb44d2917ebb4156a4c6e44524b514da",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_184_binary_coding.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "045647ca4941eb878da5615271c90f333c1393eca5a41abd87e5cd5b2576cf9d",
+      "content_sha256": "e977b12a27b02675f897af7bf6ea1fabfa7e043ab7f9d7443d08bcaf9746fcbc",
       "kind": "local_disk",
       "path": "dag/derivations/integration/computation_2026-11-11/REPORT.md",
       "role": "document_reference"
@@ -103,7 +102,7 @@
     "N10",
     "N11"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/BinaryCoding.lean (core-only reconstruction of TFQM@fdf9bbd6e793378f2fb11b0fc715c0a7fa3e1b4d:fm/lean/Studies/GenesisComputation.lean COMP-C8 codeWidth, bits, bits_injective, enc, encodeWord, decode_encode, encodeWord_injective, encodeMarks, encodeMarks_injective and the COMP-C8 minimality fence, with experiments/computation/computation_proofs.md section 1.9; layer operational specification and structural obstruction, no physical reading): numbers below 2^w have w-bit codes computed by division (toBits, ofBits) with ofBits_toBits, toBits_ofBits, ofBits_lt, toBits_length, bitval and toBits_injective, using an own mod_two_mul (core Nat.mod_mul depends on Classical.choice). Floor, with task injective coding of N letters, comparison class fixed-width letter codes into Bool strings and cost measure the width w: an injective code of N letters at width w exists iff N <= 2^w (code_exists_of_le, le_of_code, code_exists_iff), so at N = 2^k the exact width is k (exact_width_pow) and the legacy width clog N + 1 is one more than needed for letter codes. For a supplied letter index below 2^w with a partial inverse (admission letter_enumeration), the word code is a monoid map (encWord_nil, encWord_append), has length w |word| (encWord_length), is decoded by a fuel-bounded decoder (decFuel_encWord, decWord_encWord) and is injective (encWord_injective); width 0 collapses words over one letter (width_zero_collapses), so for words the legacy width 1 at one letter is the least that decodes; relabelling the two digits by any injective map keeps the word code injective (encWord_marks_injective, admission two_separated_marks). Counting form only: no entropy or probability statement (that is owed, OWE-59).",
   "statement_sha256": "683b82d7abd74b852ea35b6f9fea24dc82711031bb38ca92168d7c66ce3234b5",
@@ -115,7 +114,7 @@
       "label": "Enumerative combinatorics",
       "review_slug": "fixed-width-binary-coding",
       "role": "primary",
-      "statement_sha256": "62a4b30e1bb9e2df79be9c434c272c55c50f7f00da99d2d5a05a34b69db6a51a",
+      "statement_sha256": "683b82d7abd74b852ea35b6f9fea24dc82711031bb38ca92168d7c66ce3234b5",
       "system": "MSC2020"
     },
     {
@@ -124,13 +123,13 @@
       "label": "Theory of computing",
       "review_slug": "fixed-width-binary-coding",
       "role": "secondary",
-      "statement_sha256": "62a4b30e1bb9e2df79be9c434c272c55c50f7f00da99d2d5a05a34b69db6a51a",
+      "statement_sha256": "683b82d7abd74b852ea35b6f9fea24dc82711031bb38ca92168d7c66ce3234b5",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The exact cardinality bound controls injective fixed-width coding. It carries no probabilistic terms.",
-    "reviewed_statement_sha256": "62a4b30e1bb9e2df79be9c434c272c55c50f7f00da99d2d5a05a34b69db6a51a",
+    "reviewed_statement_sha256": "683b82d7abd74b852ea35b6f9fea24dc82711031bb38ca92168d7c66ce3234b5",
     "slug": "fixed-width-binary-coding",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

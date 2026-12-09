@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Computation/BooleFromDifference.lean",
+      "file": "fm/lean/Math/Computation/BooleFromDifference.lean",
       "kind": "lean_decl",
       "module": "Computation.BooleFromDifference",
       "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_boole_from_difference_verification.json",
@@ -47,21 +47,20 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "726618ad7f7f08a1ebba929312854b0676d847a7ee7bd8f618a12fa0ec3d7f34",
+      "bound_sha256": "1b4b31f1914bfe0ec347be8b7450fa80368f7b71da72ade9a7ad0daa3819cbea",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_boole_from_difference_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_boole_from_difference_mutations.json",
       "role": "rust_check",
       "target": "test:test_boole_from_difference_mutations"
     },
     {
-      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a125cf2d79262ac7218d4b0ea7d0a16dbf55cbd51b2aca6df4bc3360903b58d7",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/distinction.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_distinction"
+      "target": "file:distinction"
     },
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
@@ -70,13 +69,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "ed252cfeacbe142e4ee91442ce6c1156a05eaf4b60283d489b09571ba5d97ff6",
+      "content_sha256": "f15bf10dbe69a21d01763b147ba41a85b869efb829fc015c6d64e41b422a9445",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_183_boole_from_difference.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "045647ca4941eb878da5615271c90f333c1393eca5a41abd87e5cd5b2576cf9d",
+      "content_sha256": "e977b12a27b02675f897af7bf6ea1fabfa7e043ab7f9d7443d08bcaf9746fcbc",
       "kind": "local_disk",
       "path": "dag/derivations/integration/computation_2026-11-11/REPORT.md",
       "role": "document_reference"
@@ -106,7 +105,7 @@
     "N05",
     "N06"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/BooleFromDifference.lean (new core-only derivation on the two-slot carrier of DER-01 for the route of experiments/computation/from_first_mark_to_quantum_computing.md sections 1 and 5; no legacy Lean; layer formal distinction and structural obstruction, no physical reading): on any type with a fixed-point-free involution c and a point a such that every element is a or c a (admission two_slot_carrier), reading a as false gives maps toBool and ofBool that are mutually inverse (toBool_ofBool, ofBool_toBool) and send c to not (toBool_counterpart); without the two-slot hypothesis the transfer fails (toBool_counterpart_needs_two_slot), and the carrier of DER-01 is such a carrier (primitive_difference_two_slot). The Boolean laws hold by cases (boole_laws). Formulas in the difference of DER-01 and constants denote affine functions (xorForm_affine), conjunction is not affine (andFn_not_affine), so the difference alone does not express and (and_not_xor_expressible); formulas in and, or and constants are monotone (monoForm_monotone), so they do not express not (not_monotone_expressible). With an admitted NAND (admission admitted_conjunction): the multiplexer evaluates as stated (eval_mux), Shannon expansion f = (x and f1) or (not x and f0) holds (shannon_expansion), and every n-input Boolean function has a NAND formula of size at most budget n with budget 0 = 3 and budget (n+1) = 2 budget n + 7 (nand_complete), that is 10 2^n - 7 (budget_closed); the size bound is an upper bound for this construction, not a minimum. The map (x, y) to (x, y xor f x) is a self-inverse injection that reads f in its second slot (revEmbed_involutive, revEmbed_injective, revEmbed_reads_f). Helper statements: cons_zero, cons_succ, cons_eta (own vector cons, Fin.cons is not core), NandForm.eval_lift, NandForm.size_lift, ite_bool_select.",
   "statement_sha256": "ca00a5526fad5bdc94f53bd1c869390c4717ff30209b57988fba6a05b2bd40ef",

@@ -3,11 +3,11 @@
     {
       "content_sha256": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
       "kind": "local_disk",
-      "path": "fm/lean/Math/Computability/NormalFormsCore.lean",
+      "path": "fm/lean/nf/NormalFormsCore.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "four-cycle-coboundary-orthogonal-to-constant-cochain",
       "role": "primary",
-      "statement_sha256": "a2180d2eea7f2d7fa9e3a1f23b47d9c88e6b2b480a93cbe0abbdbdff117fd9f9",
+      "statement_sha256": "73c107ddb157a8c83ecc41e448b594e8be778e9260a6dd4183ec89362e8685e2",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "four-cycle-coboundary-orthogonal-to-constant-cochain",
       "role": "secondary",
-      "statement_sha256": "a2180d2eea7f2d7fa9e3a1f23b47d9c88e6b2b480a93cbe0abbdbdff117fd9f9",
+      "statement_sha256": "73c107ddb157a8c83ecc41e448b594e8be778e9260a6dd4183ec89362e8685e2",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "de81789eee2a1a4ab889fc0ac6ec1ec4f79a0cc5bc4fde19544e9b8394030e8a"
     },
     "rationale": "The linked statement proves one orthogonality identity on the oriented four-cycle. The source declaration name refers to Hodge decomposition.",
-    "reviewed_statement_sha256": "a2180d2eea7f2d7fa9e3a1f23b47d9c88e6b2b480a93cbe0abbdbdff117fd9f9",
+    "reviewed_statement_sha256": "73c107ddb157a8c83ecc41e448b594e8be778e9260a6dd4183ec89362e8685e2",
     "slug": "four-cycle-coboundary-orthogonal-to-constant-cochain",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

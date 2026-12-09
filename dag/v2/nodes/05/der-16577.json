@@ -5,10 +5,10 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/DyadicEncounterHandover.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/DyadicEncounterHandover.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.DyadicEncounterHandover",
-      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_dyadic_encounter_handover_verification.compat-4.33.json",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_dyadic_encounter_handover_verification.json",
       "role": "primary_lean_proof",
       "source_sha256": "3af2f307f595b4830d69b7660a1451cd9300e53565559adf3fbd371802e9e0ef",
       "theorems": [
@@ -31,7 +31,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "86a58a9255ad426927e77d8e3dc11134869906b8190e783a6ca9d0b20aded5a9",
+      "bound_sha256": "6eb7af92338f90865f73c52931327130c93f3b0308c05028a03c62680de16bdb",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_chalmers_paths3_to_5_mainline.rs",
       "kind": "rust_check",
@@ -39,12 +39,12 @@
       "target": "test:test_chalmers_paths3_to_5_mainline"
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
       "content_sha256": "18afff9141c1c53b52325ffeb1cc57ce14d3454bae4434ddcf2dd8b68b78ec22",
@@ -53,13 +53,12 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c6c25bd3e54e1928b8f0bdd3b1e04d64924ed06df7f4be0dfa897a89cebec237",
+      "content_sha256": "04934c559146bf8f62dcd8a792c04b015ff14822764c3227baaecb4e44a75e3e",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f259a9a09dead035e0208c050f226dd2788961c4fe6d1d0c8de1f93e467ee460",
       "kind": "local_disk",
       "path": "experiments/chalmers/docs/five_omega_codex_unification_paths.md",
       "role": "document_reference"
@@ -89,7 +88,7 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Separates intersubjective O_coord from public packets (0/16), establishes 16/16 descent on sealed testimony with a k >= 4 (2-bit) extra-symbol lower bound on deterministic q_pub x Fin k decoders, preserves dark-copy non-factoring across 64 Prop. 2 states, and isolates 5 hostile mimics on S0_lean_core_host.",
   "statement_sha256": "6f70b5a02118e9d89873d8ebdfd1b1bda416486bc5dcd0a910a1b1243745d227",

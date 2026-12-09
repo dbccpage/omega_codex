@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/EngineReasoningGates.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/EngineReasoningGates.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.EngineReasoningGates",
       "receipt_path": "dag/derivations/witnessed_difference/evidence/wdp_engine_reasoning_gates_verification.json",
@@ -64,7 +64,7 @@
       ]
     },
     {
-      "bound_sha256": "da0158ef5775a15bf350aa8b4983a4a728a5a8be79b7e76ae940154c8fddad59",
+      "bound_sha256": "85fdaad11a706d894cde5a86663c29c9f23193754522381ae87d3a7c91b9d9ef",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_reasoning_gates_stage8.rs",
       "kind": "rust_check",
@@ -72,11 +72,10 @@
       "target": "test:test_reasoning_gates_stage8"
     },
     {
-      "bound_sha256": "b043f46a008079ea69b95f24b626868c382a51f517f590cfdfcfcd903bcf5228",
+      "bound_sha256": "66791bac181d3d34114c1ec2650cd6f8c7f4eeb0778d133b5aaf0115584319dd",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_reasoning_gates_stage8_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_reasoning_gates_stage8_mutations.json",
       "role": "rust_check",
       "target": "test:test_reasoning_gates_stage8_mutations"
     },
@@ -87,7 +86,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "b4a5c0a58536ce968dd880ded340adbca75a0fb4e2d67e54b6eff61788cc3633",
+      "content_sha256": "68f2bc3b7510f3859afe2bb20763b38899088665467d6cf5896811db802db5ac",
       "kind": "local_disk",
       "path": "dag/derivations/witnessed_difference/der_14800_reasoning_gates_stage8.md",
       "role": "document_reference"
@@ -124,7 +123,7 @@
     "N09",
     "N28"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/EngineReasoningGates.lean (formal operational specification of decidable finite checks with bidirectional soundness and completeness bridges; imports Reasoning.ClaimTerms, Reasoning.ObservationIdentity, Reasoning.ReportDescent, Reasoning.WalkHolonomy, Reasoning.ReportClosure, and WitnessedDifference.RecordDetermination; dependencies within propext and Quot.sound): constructs typed GateVerdict Cert GateRefusalReceipt checks deciding ReportDescent.Descends over Fin n -> Fin m (evalDescentGate_sound, evalDescentGate_complete, evalDescentGate_iff_descends, descentGate_reunion_fixtures, descentGate_binary_censuses: 28/64 on Fin 3 -> Fin 2 and 60/256 on Fin 4 -> Fin 2), ReportClosure.Recoverable for finite report families (evalClosureGate_sound, evalClosureGate_complete, evalClosureGate_iff_closes, closureGate_copy_protocol_and_r12_fixtures, closureGate_binary3_census: 344/512 accepted), rooted WalkHolonomy.Exact and ClosedZero on comparison graphs (evalHolonomyGate_sound, evalHolonomyGate_complete, evalHolonomyGate_iff_exact, evalHolonomyGate_iff_closedZero, holonomyGate_reunion_scream_fixtures: scream tally 38 refused and balanced +40/-40 accepted, holonomyGate_weight_censuses: 19/125 triangles and 5/25 parallel loops), and pointwise RecordDetermination.Determined, with evalDeterminationGate_iff_determined (acceptance of evalDeterminationGate is exactly Determined on the Boolean reading of the record predicate, before claim-receipt and custody checks; documented as forall-along-the-record fiber determination relative to a supplied record map, not an agent mental state) paired with ClaimTerms receipt digest and context binding, ObservationIdentity origin-deduplicated witness counting (witnessCount_single_origin_le_one), unbroken relay custody, distinct-checker Woland cross-verification (evalWolandCrossGate_refuses_shared_id), and refusal soundness across all five adversarial attack classes (adversarial_same_obs_refused, adversarial_changed_claim_refused, adversarial_missing_receipt_refused, adversarial_transplanted_evidence_refused, adversarial_interrupted_custody_refused, adversarial_all_classes_refused, adversarial_suite_zero_false_passes). Integer-only Rust replay in code/rust/src/spine/information/reasoning_gates_stage8.rs (with cross-repo engine gate omega_solvers::cert_reasoning_gates in anomalon) checks all finite censuses, NIST SHA-256 vectors, 10/10 adversarial refusal receipts, and 25 overflow/domain boundary refusals.",
   "statement_sha256": "6e9f593a09d5269502464956e15ea07208ba9ccccfccce2acbc4d865beb85dc1",
@@ -136,7 +135,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "finite-executable-gates-for-descent-closure-holonomy-and-determination",
       "role": "primary",
-      "statement_sha256": "e63bc01ef689a34277983f0b48a49d213060eb461d9571aff198e400856c2e81",
+      "statement_sha256": "6e9f593a09d5269502464956e15ea07208ba9ccccfccce2acbc4d865beb85dc1",
       "system": "MSC2020"
     },
     {
@@ -145,7 +144,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "finite-executable-gates-for-descent-closure-holonomy-and-determination",
       "role": "secondary",
-      "statement_sha256": "e63bc01ef689a34277983f0b48a49d213060eb461d9571aff198e400856c2e81",
+      "statement_sha256": "6e9f593a09d5269502464956e15ea07208ba9ccccfccce2acbc4d865beb85dc1",
       "system": "MSC2020"
     },
     {
@@ -154,13 +153,13 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "finite-executable-gates-for-descent-closure-holonomy-and-determination",
       "role": "secondary",
-      "statement_sha256": "e63bc01ef689a34277983f0b48a49d213060eb461d9571aff198e400856c2e81",
+      "statement_sha256": "6e9f593a09d5269502464956e15ea07208ba9ccccfccce2acbc4d865beb85dc1",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Soundness and completeness connect each finite gate to its own predicate, with separate decided fixtures.",
-    "reviewed_statement_sha256": "e63bc01ef689a34277983f0b48a49d213060eb461d9571aff198e400856c2e81",
+    "reviewed_statement_sha256": "6e9f593a09d5269502464956e15ea07208ba9ccccfccce2acbc4d865beb85dc1",
     "slug": "finite-executable-gates-for-descent-closure-holonomy-and-determination",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Set theory",
       "review_slug": "squared-aggregate-loses-residual-sign",
       "role": "primary",
-      "statement_sha256": "65cd16d351676101c74404b0de6a06c875673696edf996d9d3bce40cb9e595d7",
+      "statement_sha256": "cbe99c46c5badcf6ad7402632d7832477ebd5cf5f5ddfd81567ce18854126a66",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Elementary number theory",
       "review_slug": "squared-aggregate-loses-residual-sign",
       "role": "secondary",
-      "statement_sha256": "65cd16d351676101c74404b0de6a06c875673696edf996d9d3bce40cb9e595d7",
+      "statement_sha256": "cbe99c46c5badcf6ad7402632d7832477ebd5cf5f5ddfd81567ce18854126a66",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "459e468dc98e2fae680d2d216a8a8828399655f9f9c9e9f0ad5279d45b73a01a"
     },
     "rationale": "Two concrete signed integer residuals have equal squared aggregates and distinct signed values.",
-    "reviewed_statement_sha256": "65cd16d351676101c74404b0de6a06c875673696edf996d9d3bce40cb9e595d7",
+    "reviewed_statement_sha256": "cbe99c46c5badcf6ad7402632d7832477ebd5cf5f5ddfd81567ce18854126a66",
     "slug": "squared-aggregate-loses-residual-sign",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

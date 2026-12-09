@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/GradeOneQuantum.lean",
+      "file": "fm/lean/Derivations/Reasoning/GradeOneQuantum.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOneQuantum",
       "receipt_path": "dag/derivations/integration/grade_one_agent_1/paired/GradeOneQuantum.replay-2026-11-24.json",
@@ -32,7 +32,7 @@
       "target": "test:test_grade_one_pairs"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"
@@ -57,7 +57,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Nonnegative squared weights equal to the sector weights normalize pointwise to the same unit-sum report on a positive total. Support, ranking, ties and idempotence are preserved. On nonzero totals equality of reports characterizes a common nonzero scalar multiple.",
   "statement_sha256": "7c9d33e43f5e0b85d3394caee83431362363a6197513adbd7ec9e8e662aa0782",

@@ -51,7 +51,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -59,20 +59,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a125cf2d79262ac7218d4b0ea7d0a16dbf55cbd51b2aca6df4bc3360903b58d7",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/distinction.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_distinction"
+      "target": "file:distinction"
     },
     {
       "bound_sha256": "e76a5cd2145855dbcdbd72026a64fd5cf68966e75b7d4f33c93ceea775143e09",
-      "crate": "omega_codex_kernels",
+      "crate": "workspace",
       "file": "code/rust/tests/port/wdp.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:port_wdp"
+      "target": "file:wdp"
     },
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
@@ -81,21 +81,20 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "178b5beb4a95f6263446c79db28da95d56256927e5b6173aaa9c3582f25b9ce8",
+      "content_sha256": "3fac121760ac98becca04f47393ec2990995900421a8d63657b7be8a24406195",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0536_wdp_failed_sameness.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "1a27d3d04c82ce7b44360ad5e9e7d122c462449bef20a4d271877d5fa718b510",
       "kind": "local_disk",
-      "path": "code/rust/wdp/sameness_and_refinement.rs",
+      "path": "code/rust/src/wdp/sameness_and_refinement.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -134,7 +133,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For a type P of presentations, a supplied Boolean comparison SameK on P is reflexive when SameK x x = true for every x. If SameK p q = false, then p and q are not interchangeable under SameK and p is distinct from q. Interchangeability means equality of both left and right comparison profiles against every presentation.",
   "statement_sha256": "409e2c50947b495a1214b25a6492f27ae38c0371a914cb68e3d149c33030a9d8",

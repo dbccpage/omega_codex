@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "b5511fceeb179ba1c3161a7c20babff031d42fb459592baed57f9ed9dfc2afa6",
+      "content_sha256": "e74a91516fa25355e8655cf1844ca36e838726a3a101132dccf5ea9084a08ff8",
       "kind": "local_disk",
       "path": "dag/derivations/integration/omega_products_2026-11-13/s3/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Elementary number theory",
       "review_slug": "checked-finite-sum-and-least-distinct-key",
       "role": "primary",
-      "statement_sha256": "9f544ecd817785f7e2ddf2634f8ce111035eb7f7cff3f0e42652676389403388",
+      "statement_sha256": "8c8086a0b9e18eaf84f4810e2be8d360bf19abe72428e8ce5f3b497d63fa50c3",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Order, lattices, ordered algebraic structures",
       "review_slug": "checked-finite-sum-and-least-distinct-key",
       "role": "secondary",
-      "statement_sha256": "9f544ecd817785f7e2ddf2634f8ce111035eb7f7cff3f0e42652676389403388",
+      "statement_sha256": "8c8086a0b9e18eaf84f4810e2be8d360bf19abe72428e8ce5f3b497d63fa50c3",
       "system": "MSC2020"
     },
     {
@@ -62,7 +62,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "checked-finite-sum-and-least-distinct-key",
       "role": "secondary",
-      "statement_sha256": "9f544ecd817785f7e2ddf2634f8ce111035eb7f7cff3f0e42652676389403388",
+      "statement_sha256": "8c8086a0b9e18eaf84f4810e2be8d360bf19abe72428e8ce5f3b497d63fa50c3",
       "system": "MSC2020"
     }
   ],
@@ -74,7 +74,7 @@
       "statement_sha256": "e613c04afb65774bdaa3648b78a24016444137f71f945c70bd078b6dc343a958"
     },
     "rationale": "Successful checked accumulation gives the mathematical sum below the machine bound. The aggregate rules also return the stated empty outcomes and a least key.",
-    "reviewed_statement_sha256": "9f544ecd817785f7e2ddf2634f8ce111035eb7f7cff3f0e42652676389403388",
+    "reviewed_statement_sha256": "8c8086a0b9e18eaf84f4810e2be8d360bf19abe72428e8ce5f3b497d63fa50c3",
     "slug": "checked-finite-sum-and-least-distinct-key",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

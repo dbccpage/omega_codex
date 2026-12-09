@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "6a8514100412e23923e3fcd081321c1feee80c032da04641880f2110e61a87a5",
+      "content_sha256": "0a33359521e7e1a516fa404ceda47669b35318ab498e865d00540b41e4e99bf0",
       "kind": "local_disk",
       "path": "dag/derivations/integration/omega_products_2026-11-13/s2/review/REPORT.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"

@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "content_sha256": "b2561ae0f7d7167342d4c2b57960b493c5ac76e34596afc50badc828ab3afa51",
       "kind": "local_disk",
       "path": "dag/derivations/integration/shortlist_44/README.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Enumerative combinatorics",
       "review_slug": "defect-counts-on-all-locally-green-samples",
       "role": "primary",
-      "statement_sha256": "44a8b38cf9655cd5ff7975de6f98fa96f7a7c95ceac15b51fd2a2e03580c18f3",
+      "statement_sha256": "60e6a8be0998635431f9c2bb77cf781521fc141fafbf08735c51afb455078475",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "defect-counts-on-all-locally-green-samples",
       "role": "secondary",
-      "statement_sha256": "44a8b38cf9655cd5ff7975de6f98fa96f7a7c95ceac15b51fd2a2e03580c18f3",
+      "statement_sha256": "60e6a8be0998635431f9c2bb77cf781521fc141fafbf08735c51afb455078475",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "116196e20e42ee3067bbd6446501e826b57bc7dc0a03f804f2c58f96528f1ccc"
     },
     "rationale": "The finite sample count identities follow when every listed evaluation is locally green. The global failures count is the list length minus the number of passes.",
-    "reviewed_statement_sha256": "44a8b38cf9655cd5ff7975de6f98fa96f7a7c95ceac15b51fd2a2e03580c18f3",
+    "reviewed_statement_sha256": "60e6a8be0998635431f9c2bb77cf781521fc141fafbf08735c51afb455078475",
     "slug": "defect-counts-on-all-locally-green-samples",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

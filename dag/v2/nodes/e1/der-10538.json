@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/AtlasSpineLinks.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/AtlasSpineLinks.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.AtlasSpineLinks",
       "receipt_path": "dag/derivations/cw_migration/evidence/atlas_spine_verification.json",
@@ -21,23 +21,23 @@
       ]
     },
     {
-      "bound_sha256": "334d6952fac0e34db1f0739d40ef79ca5422481793a03d5f8b2485a7e6f87dc0",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "27dcfbc9259c4863032467c732d47f5d7cb0db350c978ec4283e7050371aecdf",
+      "crate": "workspace",
       "file": "code/rust/tests/cw_atlas_spine.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:cw_atlas_spine"
+      "target": "file:cw_atlas_spine"
     },
     {
-      "content_sha256": "059f348443b6811bd5714c81fb7f9ee2b0f506aacb060e96dbd561b6d21e75b3",
+      "content_sha256": "21b2a80f1943f99c9511c4955bda573a5fa10238a4a732b3dacf685e84d5dcbe",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10535_atlas_spine.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The fifteen status numerals in the source ledger header sum to 40781. The source-claim review numeral 27109 differs from 40781. The finite Rust replay numeral 1 differs from 40781. The Lean replay numeral 599 and the source-bound receipt numeral 725 sum to 1324. The change log has 111 section headings, and 111 differs from 40781. The state-pair numeral 2^16 equals 65536, and adaptive depth 2 is below panel size 3. These are arithmetic identities of the stated numerals in CognitiveWarfare.AtlasSpineLinks. They are not a replay of the 40781 rows. Individual rows stay at OWE-8022. Relational checks stay at DER-154.",
   "statement_sha256": "250cb556085b6777b674657bfe81f1a2b7b7532792f8b6c8af1b8eefba615489",

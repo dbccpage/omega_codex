@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): FC-17 CONJECTURE: for every n the V6 fresh total at step 1 (and at n-1) equals balance. Support only bounded; stated shown nowhere. Legacy source: research/fresh_characters/CLAIM_LEDGER.md:FC-17;STATUS.md. Listed in the legacy claim map legacy_2026-11-09/L57-research-07.map.json as L57-research-07/fc-conjecture-mu; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a8f824f118820784d2fb143b62088baf39b2c4251bec1a12a99d165333bda536",

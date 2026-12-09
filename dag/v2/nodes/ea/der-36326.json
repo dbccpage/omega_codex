@@ -30,7 +30,7 @@
     {
       "content_sha256": "f2e8e3f4479092b508d798f1743bb904f87c069a89722aeb2964bf37688d9be2",
       "kind": "local_disk",
-      "path": "fm/lean/Reasoning/AgentFour/FiniteReaders.lean",
+      "path": "fm/lean/Derivations/Reasoning/AgentFour/FiniteReaders.lean",
       "role": "document_reference"
     },
     {
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The zero relation on false and true is equivalent to P for the flag observer. A decision for that relation transports to a decision for P.",
   "statement_sha256": "8a0ccff0342d1016a91c5f0dc6a7f11a372fa71f5a377143283ef9b308f4d112",

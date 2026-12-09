@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Over F2, for the declared tetron torus r x c the code distance (minimum weight of a nontrivial class in H^1 = ker d1 / im d0) is min(r, c), for the cylinder it is rows + 1; on the 3x4 torus the minimum class weights are h1:00 = 0, 01 = 4, 10 = 3, 11 = 7; the 3x3 torus has V = 9, E = 18, F = 9, rank d0 = rank d1 = 8, dim H^1 = 2; the Phi1 coset projection agrees with brute force, and a budget cap yields an upper bound only. Listed in the legacy claim map tfqm_pfprust_2026-11-11/fermion_lie-0.map.json as fermion_lie-0/toric-code-distance-fixtures; main carries only a special case or weaker form (DER-205). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e7222778fba298c70be75da459e744fa49b52ca30b9c4b86f6902222bdfc8096",

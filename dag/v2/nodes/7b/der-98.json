@@ -42,7 +42,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "2465d42a3db5c5cfc4ab273d86b44024628101d53b12f196966d868ab088d66d",
+      "bound_sha256": "cf7beb279ce5fe999d642d027ed88db0722265415af0f5401aa41f9acd88f029",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/tests/test_triangle_blindness_mutations.rs",
       "kind": "rust_check",
@@ -50,12 +50,12 @@
       "target": "test:test_triangle_blindness_mutations"
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
       "content_sha256": "0bbd4ec511dafed287eb588a9e2242ede35c05fff9302b0a661e7add7667b400",
@@ -64,13 +64,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f0678e3f58d819de7fa3f6ea3987ec603792f7e30929551e4a0b927d6d071c69",
+      "content_sha256": "003f9c102e791cba28c15a25d7e02fb543c75e1b9415849697613954444496b2",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_98_triangle_blindness_and_cone_deciding_sets.md",
       "role": "document_reference"
@@ -96,7 +96,7 @@
     "N26",
     "OQ-02"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/TriangleBlindness.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4_core/Twentyfifth/Blind.lean and Balance.lean; structural obstruction over the class of integer tables on n terms, finite and formal only): a table is blind when every sum around three different terms, both orientations, is zero, and is nothing when every loop, two-way sum and sum around a triple is zero. For three terms, blind holds exactly when the sum around (0,1,2) is zero and the three two-way sums total zero (blind_three_iff, via blind_triangle); for four terms a blind table has equal two-way sums on the two pairs of each split, the three values totalling zero (blind_four, forward only, converse not carried); for five or more terms a blind table with zero loops is nothing (blind_five, three_others); with zero loops and zero two-way sums, vanishing sums around all oriented triples through one term c force nothing (cone_decides, gradient_is_nothing; the legacy hypothesis c < n is dropped, a strengthening). Negative fixtures, decided: blind_three_not_nothing, arc_not_blind, one_way_not_blind (each conjunct of blind_three_iff is needed), blind_four_not_nothing (five terms are needed), blind_four_conclusion_not_blind (the blind_four conclusion alone does not give blindness), blind_loops_not_nothing (zero loops are needed), cone_needs_two_way, cone_needs_loops, two_triples_do_not_decide (two of the three triples through one term at four terms do not decide). Differences from the source: states are integer tables, nothing is defined by the criterion all loops, two-way sums and sums around triples zero, and carried as equivalent to being an exact gradient on the n terms (nothing_iff_gradient), the source notion being sameness with the empty assertion list; blind_three_iff is stated for all ordered triples. OPEN/OWED: the state-change sameness and filled-triple machinery, the four-term converse, the root-normalization reading of cone_decides.",
   "statement_sha256": "a439fc2bd508a40da150cb2d91cfcbbb3254e349885237161739777ddb27db53",
@@ -108,7 +108,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "triangle-blindness-and-missing-cycle-information",
       "role": "primary",
-      "statement_sha256": "5925784d905ac9f699b683f1417846333631688da4bc64b55a7dc4b8734b7530",
+      "statement_sha256": "a439fc2bd508a40da150cb2d91cfcbbb3254e349885237161739777ddb27db53",
       "system": "MSC2020"
     },
     {
@@ -117,7 +117,7 @@
       "label": "Graph theory",
       "review_slug": "triangle-blindness-and-missing-cycle-information",
       "role": "secondary",
-      "statement_sha256": "5925784d905ac9f699b683f1417846333631688da4bc64b55a7dc4b8734b7530",
+      "statement_sha256": "a439fc2bd508a40da150cb2d91cfcbbb3254e349885237161739777ddb27db53",
       "system": "MSC2020"
     },
     {
@@ -126,13 +126,13 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "triangle-blindness-and-missing-cycle-information",
       "role": "secondary",
-      "statement_sha256": "5925784d905ac9f699b683f1417846333631688da4bc64b55a7dc4b8734b7530",
+      "statement_sha256": "a439fc2bd508a40da150cb2d91cfcbbb3254e349885237161739777ddb27db53",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The integer-table criteria distinguish cycle-sum blindness on distinct triples from full exactness, and describe the additional deciding data on the supplied cones.",
-    "reviewed_statement_sha256": "5925784d905ac9f699b683f1417846333631688da4bc64b55a7dc4b8734b7530",
+    "reviewed_statement_sha256": "a439fc2bd508a40da150cb2d91cfcbbb3254e349885237161739777ddb27db53",
     "slug": "triangle-blindness-and-missing-cycle-information",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

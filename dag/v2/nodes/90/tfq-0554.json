@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/FoundationalBridges.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/FoundationalBridges.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.FoundationalBridges",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_foundational_bridges_verification.json",
@@ -41,7 +41,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -49,21 +49,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "013ad6aa6f879561d22b034c62d9972b986bd9f2165e94f84ae8d6de095cb7b6",
+      "content_sha256": "82409946a473657d98fe4054ada8254ccd0d7674fd523348f7abd5a783e2485a",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0554_wdp_genesis_bridges_ledger.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7fca93774aa6befc4289726f45320a75544718ce8e40aa64cd4898dd26eb2242",
       "kind": "local_disk",
-      "path": "code/rust/wdp/chapters/ch21_open_obligations.rs",
+      "path": "code/rust/src/wdp/chapters/ch21_open_obligations.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -100,7 +99,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Foundational genesis bridges zero out authority effects, verifying mathematical receipts without self-authorization.",
   "statement_sha256": "59686101add2294fc59ba3fa74da5c8a8b6d73a17b582d5f293e76692badc9df",

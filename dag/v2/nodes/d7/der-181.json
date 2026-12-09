@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/FiniteToContinuum/EnclosureAlgebra.lean",
+      "file": "fm/lean/Math/FiniteToContinuum/EnclosureAlgebra.lean",
       "kind": "lean_decl",
       "module": "FiniteToContinuum.EnclosureAlgebra",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/ftc_enclosure_algebra_verification.json",
@@ -41,22 +41,21 @@
       "target": "test:test_check_ftc_python_slices"
     },
     {
-      "bound_sha256": "8becea44f9e5b48fc71a0cf591fe4a12aa04b26b0704d6352941059a2f9c87d1",
+      "bound_sha256": "4ee2f184218d45478d9891432363a427e247487b1d5014792c42f5cfd1a6d044",
       "crate": "checks_g08",
       "file": "code/rust/checks/checks_g08/tests/test_ftc_lean_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_ftc_lean_mutations.json",
       "role": "rust_check",
       "target": "test:test_ftc_lean_mutations"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "dc9a7d1855a2548256b5fa3ed2da162f181d460a39b874d6142d5366d5ece56b",
+      "content_sha256": "3779428d03d05ead0c193f586a9a276f29e67102da24b647c0f8c37373e41691",
       "kind": "local_disk",
       "path": "dag/derivations/08_finite_to_continuum/ftc_finite_to_continuum.md",
       "role": "document_reference"
@@ -90,7 +89,7 @@
     "N23",
     "N24"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Finite computation with exact rationals in code/rust/src/checks/checks_g08/src/bin/check_ftc_neville_extrapolation.rs (port of atlas/finite_to_continuum/code/wilsonian_extrapolator.py), anchored by Lean statements over Int in lean4/FiniteToContinuum/EnclosureAlgebra.lean: for data A_i g_i = f A_i + c the two-node tableau numerator A2 g2 - A1 g1 equals f (A2 - A1) (neville_two_node_exact); data f + c / L^3 with c different from 0, extrapolated as if the power were 1, do not return f for any two lengths 0 < L1 < L2 (neville_wrong_power). The check: Neville's tableau at x = 0 returns f exactly on 40 polynomials of degree < n in x = L^-p (n = 2..5 nodes, p = 1, 2, lengths from {4, 6, 8, 12, 16}); on the 8 interval cases checked the apex contains the extrapolant of all 120 corner choices; wrong-power data and too few nodes for the degree do not return f; one node, a repeated length and a non-positive length raise, and the input contract is exact: p must be an int >= 1 (0, -1, 1/2, a float or a bool are refused, since 6 ** 0.5 is a float), lengths and values must be exact, and there must be one value per length. Every output is labelled UNCERTIFIED_EXTRACTION_PROXY: the value at x = 0 of the interpolating polynomial, not a certified limit. The label travels with the value: neville_at_zero returns an immutable Extraction holding the value, the status, the assumptions (polynomial expansion in L^-p, no remainder bound) and the provenance (method, script, p, lengths, values), never a bare number; all 48 extractions of the check carry it, an Extraction with another status or with no assumptions is refused, and 15 malformed claims raise in all. Admissions: S0_lean_core_host. OPEN/OWED, not carried: that an observable has a polynomial finite-size expansion, or the size of its remainder (OWED OWE-50); extensive data and the finite-size residuals of the source; the Meron numbers of the source bridge, whose model module is not in the source folder.",
   "statement_sha256": "05c878bbba0c1a7095be4d37d3c673cb97d73bd9a40bd907749451d78c6648c6",

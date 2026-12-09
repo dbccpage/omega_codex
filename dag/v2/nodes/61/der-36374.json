@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/AgentFour/Remainder.lean",
+      "file": "fm/lean/Derivations/Reasoning/AgentFour/Remainder.lean",
       "kind": "lean_decl",
       "module": "Reasoning.AgentFour.Remainder",
       "receipt_path": "dag/derivations/integration/agent4_grade_one_remainder/Remainder.json",

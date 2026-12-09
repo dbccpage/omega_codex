@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Computation/StackMachineSimulation.lean",
+      "file": "fm/lean/Math/Computation/StackMachineSimulation.lean",
       "kind": "lean_decl",
       "module": "Computation.StackMachineSimulation",
       "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/StackMachineSimulation.json",
@@ -19,7 +19,7 @@
       ]
     },
     {
-      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
+      "content_sha256": "8649a52a936a213aa828ed929301ab81122f9caad0d89010bc3a6dce484bd727",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
@@ -48,7 +48,7 @@
     "N01",
     "N24"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Two data stacks and two presence masks represent the finite halves of an arbitrary binary tape. Each tape transition takes at most four stack instructions and preserves all caller stacks. Finite halting runs transfer with that bound.",
   "statement_sha256": "2bb3fc9e14de775c4ef4b73f5d044454ffaed27d16129c9805e0937e19afe116",

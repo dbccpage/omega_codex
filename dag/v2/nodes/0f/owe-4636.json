@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Set theory",
       "review_slug": "diagnostic-local-quotient-loses-acceptance-authority",
       "role": "primary",
-      "statement_sha256": "b94d45452f553bb3f51ce11730f62aa1415968a84c5a439559b9d52e1e16384b",
+      "statement_sha256": "86129ee26105aeb67bf23ed0cbdd4aaf31d2bf03b19b5168394596dfaa4076a1",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "diagnostic-local-quotient-loses-acceptance-authority",
       "role": "secondary",
-      "statement_sha256": "b94d45452f553bb3f51ce11730f62aa1415968a84c5a439559b9d52e1e16384b",
+      "statement_sha256": "86129ee26105aeb67bf23ed0cbdd4aaf31d2bf03b19b5168394596dfaa4076a1",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "5ec84f1b9892fe0e19990d4c1c452b4c3f2041665d7aae166dd88a18ac5a930d"
     },
     "rationale": "The declared acceptance predicate fails the quotient fiber criterion. This is a nonfactorization result in the supplied state model.",
-    "reviewed_statement_sha256": "b94d45452f553bb3f51ce11730f62aa1415968a84c5a439559b9d52e1e16384b",
+    "reviewed_statement_sha256": "86129ee26105aeb67bf23ed0cbdd4aaf31d2bf03b19b5168394596dfaa4076a1",
     "slug": "diagnostic-local-quotient-loses-acceptance-authority",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Postcomposition with the structural identity preserves every unary function. At input 3, successor after a doubling operation named id_Code returns 7 while successor after the identity returns 4.",
   "statement_sha256": "e129ac3b07655da793b9e0f4e4df71e4a36d1bda615321b1de78e7aebe4d60eb",

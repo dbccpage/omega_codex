@@ -7,13 +7,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "f421270c0d3ee420d36a3d6f087f5893c122fa15aefaf2b531f6fe889a41e5d7",
+      "content_sha256": "5940365abee804a3fc77ba7e9ff7c4d9f1cddb969318b4da33d10eecf8c234b7",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/owe_40_exhaustion_step_keep_on_rung_regimes.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "content_sha256": "ce9a5f11c064e380bac0a4904a80f80025ccd21904acd7ccda2d3a520e802028",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
       "role": "document_reference"

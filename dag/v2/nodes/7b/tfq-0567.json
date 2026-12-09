@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/WdpBatch6.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/WdpBatch6.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WdpBatch6",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch6_verification.json",
@@ -45,7 +45,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -53,21 +53,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a29dbba4f2c321aceaac417571f8f8d40dc5086846c2525ac86943d9f5e3a971",
+      "content_sha256": "3f013faa871c49fc22672f06d6befc34d939361f323ca41a1ab6a954c99528af",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0567_wdp_bridge_o02_observer_repair.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a715044055f6a15263f3f20f58a7e3ca8b786ff1f53ea8843a26505a1cf0089b",
       "kind": "local_disk",
-      "path": "code/rust/wdp/witness.rs",
+      "path": "code/rust/src/wdp/witness.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -104,7 +103,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Asymmetric transition step costs preclude spontaneous reflection of observation defects without physical compensation. Asymmetric transition costs prevent defect reflection without physical compensation.",
   "statement_sha256": "3b6f021f1bb91f3f0ba8fdb96fe83cbdf18a862ce609d3f58834c384fc0769e6",

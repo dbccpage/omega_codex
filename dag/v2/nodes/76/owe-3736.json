@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ecabb4c73b9c89e87f528af1083956fcb49d41a70a0d56ed1d33660a8eef1f4f",
+      "content_sha256": "324a3dfb58c647733f05db331457a8c91e565143157f26a87c0d3e04d600d00a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent2_grade_one_remaining/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Resolved by DER-31701 (countdown_horizon_countermodel, bounded_step_shift). Recovered claim (medium value): For every H, countdowns started at H and H+1 agree on lamp samples k<H and differ at k=H; bounded_step_shift keeps only H shifted comparisons from H+1 samples. Legacy source: textbook/reasoning_lab/clocks_lean.py:countdown_horizon_countermodel,bounded_step_shift. Listed in the legacy claim map legacy_2026-11-09/L57-textbook-03.map.json as L57-textbook-03/countdown-horizon-countermodel; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "4394f30e83ee8f92d1c4d2c397810d9a896f89058e63ecda0cd790caae75fa98",

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/FiniteRecoveryChecks.lean",
+      "file": "fm/lean/Derivations/Reasoning/FiniteRecoveryChecks.lean",
       "kind": "lean_decl",
       "module": "Reasoning.FiniteRecoveryChecks",
       "receipt_path": "dag/derivations/integration/grade_one_agent_4/FiniteRecoveryChecks.replay-2026-11-24.json",
@@ -17,13 +17,13 @@
       ]
     },
     {
-      "content_sha256": "989ff951fa056e92bd2dc81fe043aaf1ae620f68cf231afca3be25619334ac05",
+      "content_sha256": "9b22882575dde8454a28aabe12f300f027fc55a4d58f5223c685361bf738cc12",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_4/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "fa3c224cde5e887974c8e33f49915e84a8697a6516678763791494abbef0842f",
+      "content_sha256": "e86854d18202330e82b246a35c53bdcc0f486be1840d18748567cafed6ae9c48",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_4/results.tsv",
       "role": "document_reference"

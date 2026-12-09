@@ -37,7 +37,7 @@
       "label": "Enumerative combinatorics",
       "review_slug": "pair-identification-capacity-gap",
       "role": "primary",
-      "statement_sha256": "e2966577fa514159232faf941aa37e4c2667cde3fcbd89952dd1b7e0c68174dc",
+      "statement_sha256": "957904b578e3b9e632f90c4156d0dad25481c6271aa80c1ae7edbb8eb1b8bb43",
       "system": "MSC2020"
     },
     {
@@ -46,7 +46,7 @@
       "label": "Communication, information",
       "review_slug": "pair-identification-capacity-gap",
       "role": "secondary",
-      "statement_sha256": "e2966577fa514159232faf941aa37e4c2667cde3fcbd89952dd1b7e0c68174dc",
+      "statement_sha256": "957904b578e3b9e632f90c4156d0dad25481c6271aa80c1ae7edbb8eb1b8bb43",
       "system": "MSC2020"
     },
     {
@@ -55,13 +55,13 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "pair-identification-capacity-gap",
       "role": "secondary",
-      "statement_sha256": "e2966577fa514159232faf941aa37e4c2667cde3fcbd89952dd1b7e0c68174dc",
+      "statement_sha256": "957904b578e3b9e632f90c4156d0dad25481c6271aa80c1ae7edbb8eb1b8bb43",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The pair identification collapses two elements and the separate capacity formula is positive at the stipulated carrier sizes.",
-    "reviewed_statement_sha256": "e2966577fa514159232faf941aa37e4c2667cde3fcbd89952dd1b7e0c68174dc",
+    "reviewed_statement_sha256": "957904b578e3b9e632f90c4156d0dad25481c6271aa80c1ae7edbb8eb1b8bb43",
     "slug": "pair-identification-capacity-gap",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

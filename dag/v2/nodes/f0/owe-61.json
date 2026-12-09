@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "045647ca4941eb878da5615271c90f333c1393eca5a41abd87e5cd5b2576cf9d",
+      "content_sha256": "e977b12a27b02675f897af7bf6ea1fabfa7e043ab7f9d7443d08bcaf9746fcbc",
       "kind": "local_disk",
       "path": "dag/derivations/integration/computation_2026-11-11/REPORT.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a4e543ed8a93a4dfd59d6274dca1d5866824462349ca38f27989cca239844fb1",
+      "content_sha256": "e62188de76255e3fd34e248e13b86ed2b687d29291dd89a6cb1e7009e972ab50",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/geometry.md",
       "role": "document_reference"
@@ -52,7 +52,7 @@
       "label": "Quantum channels, fidelity",
       "review_slug": "rational-bloch-attenuation-and-complex-trace-distance-terms",
       "role": "primary",
-      "statement_sha256": "068e8010f66417a7a04c0c9a0e4278ba007941a06bc715e9b3b2651c2b3c8fba",
+      "statement_sha256": "0025d5a2081e69e4f648a168c9579d55ce2497bbf1fa016f6613188622850fe9",
       "system": "MSC2020"
     },
     {
@@ -61,7 +61,7 @@
       "label": "Operator theory",
       "review_slug": "rational-bloch-attenuation-and-complex-trace-distance-terms",
       "role": "secondary",
-      "statement_sha256": "068e8010f66417a7a04c0c9a0e4278ba007941a06bc715e9b3b2651c2b3c8fba",
+      "statement_sha256": "0025d5a2081e69e4f648a168c9579d55ce2497bbf1fa016f6613188622850fe9",
       "system": "MSC2020"
     },
     {
@@ -70,13 +70,13 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "rational-bloch-attenuation-and-complex-trace-distance-terms",
       "role": "secondary",
-      "statement_sha256": "068e8010f66417a7a04c0c9a0e4278ba007941a06bc715e9b3b2651c2b3c8fba",
+      "statement_sha256": "0025d5a2081e69e4f648a168c9579d55ce2497bbf1fa016f6613188622850fe9",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The reconstruction proves rational Bloch attenuation and scalar bounds. The historical complex trace-distance statement uses its declared matrix host.",
-    "reviewed_statement_sha256": "068e8010f66417a7a04c0c9a0e4278ba007941a06bc715e9b3b2651c2b3c8fba",
+    "reviewed_statement_sha256": "0025d5a2081e69e4f648a168c9579d55ce2497bbf1fa016f6613188622850fe9",
     "slug": "rational-bloch-attenuation-and-complex-trace-distance-terms",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "ad11d463b1fb6fe98e8f6af8d01983f03b2745a1cdceea296a2ae03ee9dc5ca8",
+      "content_sha256": "aed36515e8fc1816fd8c2815bfd224f932a7756f564cd1e421c298117faf694b",
       "kind": "local_disk",
       "path": "dag/derivations/12_reasoning/der_13001_observation_identity.md",
       "role": "document_reference"
@@ -65,7 +65,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-13012",
       "edge_note_sha256": "cde25f7f63316440aee5d2dc9c79bbcada6000fde31cda9fb42f013474945a34",
-      "statement_sha256": "09d062dad2fe8fbac495e8c6f7bf0044b5450b1ea0b78ee77ff4418621cbf11a"
+      "statement_sha256": "1e22c8d2536f3490ea25d9f33b3b32cdbdd316182b653e8bd26a3f8f2820e6b4"
     },
     "rationale": "The recovered demand adds a valid joint error model and independent lineage checking to the distinct-origin count.",
     "reviewed_statement_sha256": "d1e58ced70f356103f9399689b372c5c69868d216f97e30fa5d22c77c3942e27",

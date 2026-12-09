@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/WdpBatch6.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/WdpBatch6.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WdpBatch6",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch6_verification.json",
@@ -45,7 +45,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -53,21 +53,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "03108cb170056e1c536a8166b3103a3cd1f2f57d15e845f8692d593c857bcb4a",
+      "content_sha256": "eeb0d6ecf7f781314cdf1ef372da824cd1b3ce68f0dfdac7f31d00f0775ce96b",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0585_wdp_meron_m4_native_adapters.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "bac82e01e5697c0e23f168e1e3287e4540780be3e452609461998112b19a4e70",
       "kind": "local_disk",
-      "path": "code/rust/wdp/discrete_gauge_and_topology.rs",
+      "path": "code/rust/src/wdp/discrete_gauge_and_topology.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -104,7 +103,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On discrete lattice models, localized Meron defects produce syndrome signatures that permit exact single-bond recovery. Adjacent dual plaquette syndromes uniquely identify the intermediate flipped bond.",
   "statement_sha256": "9b1b72c7620dac718ad6f1da0aff6c0b1022febe5070f00da5a0077823d83ee9",

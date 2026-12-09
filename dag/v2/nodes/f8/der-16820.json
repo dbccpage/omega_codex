@@ -25,7 +25,7 @@
       "target": "test:test_grade_one_pairs"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"
@@ -50,7 +50,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the supplied evaluations of finite affine combinations, an affine map zero on a spanning family is zero throughout when constant-zero combinations evaluate to zero. An affine map fixing the family fixes every point. Properness rules out equality in either case.",
   "statement_sha256": "cbf2bea5e2a6ce9b830c4eab80f4a8bf3478d805caae1a80350f507e089b70c7",

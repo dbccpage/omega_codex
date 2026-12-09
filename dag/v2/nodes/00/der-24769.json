@@ -16,13 +16,13 @@
       ]
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a3c09431260139770ad2cc9fc82d48b31086d08402c77c246f87391eb84fd69c",
+      "content_sha256": "b19d1764c86e7e4c24e5d50c79ebb5112617391e5053fcd0ccc3615c1d4523bc",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_14.md",
       "role": "document_reference"
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Diamond graph has 8 spanning trees.",
   "statement_sha256": "eba46a9947c84e4b5d82a039df198b9ea7cc8021b383efaccc7b6e9d066dba86",

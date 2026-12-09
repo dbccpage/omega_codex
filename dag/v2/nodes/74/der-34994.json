@@ -31,7 +31,7 @@
     {
       "content_sha256": "6647e85e7a57d76df2e6cc5a7bbb39feb3c179ec442a65d280e2c88cb5e74e54",
       "kind": "local_disk",
-      "path": "fm/lean/Reasoning/AgentFour/ReportCalculus.lean",
+      "path": "fm/lean/Derivations/Reasoning/AgentFour/ReportCalculus.lean",
       "role": "document_reference"
     },
     {
@@ -67,7 +67,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Every prefix of a chain satisfying its successive link checks satisfies those same checks. A proper prefix has a different length, so an independently pinned length can detect truncation.",
   "statement_sha256": "0ebc4e1d4dfdd5d8d48273d56d6b89e7a8b5e9b228b5b8369f75e0cb2d0d7cbd",

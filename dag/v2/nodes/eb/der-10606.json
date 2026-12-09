@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "96364fff1d3918a2961051fb199b835754307cd8f84821e2fa7d6bd6cd266c77",
+      "bound_sha256": "0f7a1890cc00d2555ccddb18e95cccf873c186bb85717915f25186473280fdca",
       "crate": "inquiry-boundary",
       "file": "code/rust/cognitive_warfare/tests/blind_source_strong_control.rs",
       "kind": "rust_check",
@@ -29,13 +29,13 @@
     {
       "content_sha256": "60173a7965f9a72794186f4802e1adbacb9065267d3a3aeadb4beab0ee18a15b",
       "kind": "local_disk",
-      "path": "atlas/papers/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/AST03_AST06_FOLLOWUP.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_darkening/AST03_AST06_FOLLOWUP.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "00b6721a4657b111daeb99c5e6bfc4b3b458e1af1ec3f799f741ed114dc91005",
       "kind": "local_disk",
-      "path": "atlas/papers/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/receipts/ast06_strong_comparison.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_darkening/receipts/ast06_strong_comparison.json",
       "role": "document_reference"
     }
   ],
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the 27 synthetic submissions generated at seed 20261115, the warrant audit and the independently implemented source-checking verdict rule use the same trusted receipt registry and the same metered probe schedule per case. The warrant audit selects the schedule and the control reissues it. Both produce 3 supported, 12 refuted, 11 unresolved, and 1 scope or inconsistency refusal with 0 wrong decisions at 19 probe units each. Decision coverage matches in both the calibration and held-out splits. The fixture labels grade the decisions. The result applies to verdicts on these observations. Independently chosen schedules, probe acquisition outside the model, and attribution fall outside the comparison.",
   "statement_sha256": "edf86aec22137d047461da67d6ca11cc5f16ca90e7b9a3cdfa17295f58a415d0",

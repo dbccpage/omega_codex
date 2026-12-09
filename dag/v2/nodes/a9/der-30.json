@@ -41,13 +41,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
+      "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -107,7 +107,7 @@
     "OQ-02",
     "RT-04"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Establishes exactness of the simplicial cochain complexes on the 2-simplex Delta^2 over F2 and Z (ker d1 = im d0 via explicit rooted primitives primTriangleF2 and primTriangleInt in triangle_f2_exact_iff and triangle_int_exact_iff) and on the 3-simplex tetrahedron Delta^3 over Z (ker d2 = im d1 via primTet1Int in tet_int_exact_iff), and establishes the primal-dual L1 minimum defect theorem on Delta^2 showing that d1SignedCycInt is gauge-invariant across all 0-cochain shifts (d1SignedCycInt_residual_invariant), |d1 h| lower-bounds ||h - d0 c||_1 for every c in C^0 (triangle_l1_weak_duality_bound), and c* = primTriangleInt h attains ||h - d0 c*||_1 = |d1 h| with zero duality gap (triangle_l1_strong_duality_attained), narrowing OWE-10 and grounding IMG-01.",
   "statement_sha256": "87c0797b9f7314347334d448358f614873250eca8e0e740d0063bfabffa81a16",

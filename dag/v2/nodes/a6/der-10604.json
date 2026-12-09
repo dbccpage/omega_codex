@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/TestCiv/IdentityAcrossPresentations.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.TestCiv.IdentityAcrossPresentations",
       "receipt_path": "dag/derivations/test_civ/evidence/lean_receipts/identity_across_presentations_verification.json",
@@ -35,7 +35,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "81cd19b217c9f610985e6fa4d15cda42f92caa07cd3e0ae05d3abb9b42d1d29c",
+      "content_sha256": "2c9d7e3d9307333978a03ec17332126a597049f621ec5eaf4266ea73bac5a493",
       "kind": "local_disk",
       "path": "dag/derivations/test_civ/der_10604_identity_across_presentations.md",
       "role": "document_reference"
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In CognitiveWarfare.TestCiv.IdentityAcrossPresentations (core Lean, no imports; axioms within propext and Quot.sound), two occurrences have closed participant carriers Fin a and Fin b and a candidate identification is a partial map Fin a -> Option (Fin b). Its listed terms are partial injection, an invariant key carried across, relations on a preservation list, and a changing feature with a stated update relation (requiring every feature to stay equal would forbid aging by stipulation). With an injective key at the later occurrence two key-preserving identifications with one domain are equal (key_injective_unique); a key-preserving map is a partial injection when the earlier key is injective (key_partial_injection). Fixtures by decide: at the reunion the identification keeps the key and the partner relation (reunion_terms_hold); one common tally of 2 refuses the astronaut's forty-year account (false_account_refused) while per-participant tallies 2 and 40 accept both continuations (honest_account_accepted); when two later participants share the astronaut's key, two different key-preserving identifications exist (mistaken_identity). The Rust twin code/rust/src/cognitive_warfare/src/identity_across_presentations.rs returns the first broken term as a typed refusal and lists key candidates; its crate tests code/rust/src/cognitive_warfare/tests/identity_across_presentations.rs (6 tests, including all 243 key tables on 2 and 3 participants with keys in 0..3, and tables that break the shared carriers, refused as ShapeMismatch before any indexing; the mapping has one entry per earlier participant, None for one left unmapped) are this node's Rust checks. Which keys and update relations a civ adopts, and how clock records and witnesses support an update, are owed as OWE-8036.",
   "statement_sha256": "c4070b06ad29d6c2399b511269bd390ab90cb103a3f6bdc3bcc621fb221e6416",

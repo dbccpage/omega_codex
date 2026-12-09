@@ -72,7 +72,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "With the record and depth readers evaluated on the state, their deterministic steps specialize the same generic runner as the active reader.",
   "statement_sha256": "b006a4b7dd56def22833a5f35a50ead319adf9553489005bf63c777f07347887",

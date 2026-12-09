@@ -52,19 +52,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "05a22b72530d89a13984957f6034c33dfb6afaf47737ae57ea693b0a7a8a20eb",
+      "content_sha256": "2df3fc4a60df53f944649fa7e4cf4f02ba845ee5ff4dced6702fdf1e57b1f926",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9135_common_action_bellman.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "9052c7ad93082f95d6777b405e0f3f1e5d8893f1e684a991362d51dfd2fdcba8",
+      "content_sha256": "82da1ba0af1daec9e36c4e17672b270664a683f0352ff486b80571d05d1d76ec",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9135/evidence/rust_replay.json",
       "role": "document_reference"
@@ -95,7 +95,7 @@
     "N28",
     "N29"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In a declared residual-family model, a plan may stop at a common admissible action. A priced read either has the same state as its only child or has at least two children of smaller natural rank. Under exact local Bellman row conditions, a row fits a budget exactly when a finite deterministic plan fits it. A finite value is the least feasible worst-case additive observation cost and a missing value denotes impossibility in the model. Lean checks these statements and the seven nonempty DER-117 three-way rows, with minimum cost 1 for choosing a common action. Rust runs the existing Codex solver and the unchanged source-pinned Anomalon module on identical action and observation tables. The solvers agree on value, selected observation and terminal action for 147,484 nonempty rows across 16,388 requests, and on the full-mask budget verdicts. The reference verifier rejects eight certificate corruptions. The seven three-way Lean row values and choices agree with both Rust solvers. The action tables, outcomes and prices are supplied. Dispatch authority, arbitrary-input Rust-to-Lean translation and empirical outcomes are outside the result.",
   "statement_sha256": "eb53affc2a148ac917accbc59c03895a9297213270dd6cb5d0d10f81dd777d8b",

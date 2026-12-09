@@ -30,7 +30,7 @@
     {
       "content_sha256": "6647e85e7a57d76df2e6cc5a7bbb39feb3c179ec442a65d280e2c88cb5e74e54",
       "kind": "local_disk",
-      "path": "fm/lean/Reasoning/AgentFour/ReportCalculus.lean",
+      "path": "fm/lean/Derivations/Reasoning/AgentFour/ReportCalculus.lean",
       "role": "document_reference"
     },
     {
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Every fitted triangle report is exact by its own potential. No rational potential produces the original observed triple (1,1,1), whose circulation is 3.",
   "statement_sha256": "e34b9ca1fea35296e7f4db3c82eb5fdf36e5b3a112d8e6a62d6cda58f4d86353",

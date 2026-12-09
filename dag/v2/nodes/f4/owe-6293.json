@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): growth_generates_same: if S labels (e, data) same and the grown regime separates them, (e,data) is a demand after admitDatum and was not before. Legacy source: research/second_nofirst/lean/SecondNoFirst/Propagate.lean:growth_generates_same. Listed in the legacy claim map legacy_2026-11-09/L57-research-20.map.json as L57-research-20/growth-generates-same; main carries only a special case or weaker form (DER-136:admitDatum_not_inert). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "9d4867467bd246e31432fb81cef2fa2e5b1ece6107f585863bfda17172bd5c51",

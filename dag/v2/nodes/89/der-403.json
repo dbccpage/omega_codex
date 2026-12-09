@@ -37,21 +37,20 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "ce561f1867f2197bb14096bc98a5135d20dca5dedd2b633f5c24a754605c75a5",
+      "bound_sha256": "59db77e5307b63d1a77dda95dfbcfebd6269ad41c62d17a6fdbc434636aa82dd",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_horn_above_point_converse_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_horn_above_point_converse_mutations.json",
       "role": "rust_check",
       "target": "test:test_horn_above_point_converse_mutations"
     },
     {
-      "bound_sha256": "7cfe1b08df25c35f2808cb2893b92bf56ef362c671ab0cc2b1ad404edf5a6dc7",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "e618a7978e2be24f18e7fb859e095055a4ebcd72543dc1ac37d39eb88b49c1a0",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/supply.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_supply"
+      "target": "file:supply"
     },
     {
       "content_sha256": "4ebf06e5148ef7923fbb0b5e703322337a7694bfb5d89aea6db19c79d1911e70",
@@ -60,13 +59,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "57942847ad2a16704808f7830b5840b4716681225c41a02c6a8219ed5cdaf9c8",
+      "content_sha256": "68f68e3c76eb464461fec825a0cd52af34e32bea980294645754b50bf1a90bb9",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/codex_spine.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "2abb1fbb107c03517fe4a941a70122244b367985d013744b104a1c3c41844e56",
+      "content_sha256": "5ed5e5d19145764195af8ca4c0678936a999e61d8d545275d6c1f5aaa3867f1b",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/der_403_horn_above_point_converse_every_carrier.md",
       "role": "document_reference"
@@ -93,7 +92,7 @@
     "N03",
     "N05"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/HornAbovePointConverse.lean (formal distinction only, about the two-variable Horn grammar of DER-112): for every clause set phi with TransfersAbovePoint phi, every carrier alpha : Type with no DecidableEq argument, and every relation r on alpha with Holds r phi, the clause r x x -> x = y holds on r (transfers_above_point_imp_entails_forces_singleton); hence TransfersAbovePoint phi is equivalent to: on every type every model satisfies that clause (transfers_above_point_iff_entails_forces_singleton). The case split on x = y is replaced by a decidable search in the grammar: a Boolean table on Bool kept below the pullback of r along false to x, true to y is not a model, so some clause is violated at some pair (exists_violation); the head is falsum (absurd), the identity atom off the diagonal (x = y), or a relation atom that adds one entry (one_round); four entries bound the search (falseCount_upd_lt, search_ends). DERIVED; nothing about grammars with more variables, other atoms or carriers in other universes.",
   "statement_sha256": "e3e26738afd343c0b923838aa07c538ee60b9dd66653a418db4deb6deaa87d10",
@@ -105,7 +104,7 @@
       "label": "Model theory",
       "review_slug": "horn-transfer-above-singletons",
       "role": "primary",
-      "statement_sha256": "675c048c6f5bba3e8f9116dfff91e92e23f4aa0e40e6dac3789160c7cde15aa5",
+      "statement_sha256": "e3e26738afd343c0b923838aa07c538ee60b9dd66653a418db4deb6deaa87d10",
       "system": "MSC2020"
     },
     {
@@ -114,7 +113,7 @@
       "label": "General logic",
       "review_slug": "horn-transfer-above-singletons",
       "role": "secondary",
-      "statement_sha256": "675c048c6f5bba3e8f9116dfff91e92e23f4aa0e40e6dac3789160c7cde15aa5",
+      "statement_sha256": "e3e26738afd343c0b923838aa07c538ee60b9dd66653a418db4deb6deaa87d10",
       "system": "MSC2020"
     },
     {
@@ -123,13 +122,13 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "horn-transfer-above-singletons",
       "role": "secondary",
-      "statement_sha256": "675c048c6f5bba3e8f9116dfff91e92e23f4aa0e40e6dac3789160c7cde15aa5",
+      "statement_sha256": "e3e26738afd343c0b923838aa07c538ee60b9dd66653a418db4deb6deaa87d10",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "For the declared Horn grammar, transfer above one point is equivalent to every model satisfying the loop-forces-equality clause. The theorem quantifies over arbitrary carriers.",
-    "reviewed_statement_sha256": "675c048c6f5bba3e8f9116dfff91e92e23f4aa0e40e6dac3789160c7cde15aa5",
+    "reviewed_statement_sha256": "e3e26738afd343c0b923838aa07c538ee60b9dd66653a418db4deb6deaa87d10",
     "slug": "horn-transfer-above-singletons",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

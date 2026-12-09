@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/TwoRelationChangeCost.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/TwoRelationChangeCost.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.TwoRelationChangeCost",
       "receipt_path": "dag/derivations/09_information/evidence/lean_receipts/wdp_two_relation_change_cost_verification.json",
@@ -62,7 +62,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "3969cdec99636976f989b83a55465697e40dcb27f77fc68c5f978e146fbde6e3",
+      "bound_sha256": "a70216e3ff77d59d0cfd1755ea70f35e76fed15d90434c0700416f538a7b00a8",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_two_relation_change_cost_mutations.rs",
       "kind": "rust_check",
@@ -70,12 +70,12 @@
       "target": "test:test_two_relation_change_cost_mutations"
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
       "content_sha256": "bdbe15f00a6bb470deaea845bfde16e39ed4479c5464f839803e9197fe37f2e2",
@@ -84,13 +84,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "321feaec039b80107cf6978800b1ceea3f6879808f3bafa58e452f17d83dab5d",
+      "content_sha256": "9e52bc7982c36e9de48debaaef374ad442034379a450217b1f847618ea58e39d",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_99_two_relation_change_cost_equals_size.md",
       "role": "document_reference"
@@ -127,7 +127,7 @@
     "N27",
     "N28"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/TwoRelationChangeCost.lean (core-only reconstruction of H3V7N5QF@e38945d:lean4/Ninth/{State,Step,Cost,Reach}.lean with the additivity shape of lean4/Eighth/{Cost,Reach}.lean; operational specification, built on the PairExcessCost carrier of atom lists with the sum reading of identification): states that a sequence of additions raises the size by its length and a sequence of changes is additions only exactly when it does (addReach_size, addReach_iff_size), that every change flips the parity of the size (step_parity, reach_parity), that the fewest changes (task: reach the well-formed state g itself from the empty state; class: every finite sequence of the four changes; cost: number of changes) is size g, attained by additions only, and every sequence of that length is additions only (fewest_changes_size, shortest_attained_by_additions, shortest_are_additions), that the states reachable from the empty state are exactly the well-formed ones (result_iff), that the fewest changes equals the fewest changes to the q-part in the single-relation system plus the atoms of the other relation while the two single-relation minima add up to the two-relation minimum plus the number of terms (part_fewest_changes, part_minimum_same_with_and_without_restriction, cost_adds_up, cost_not_sum_of_parts), the part minimum being the same with and without the restriction of added atoms to relation q, and that reaching a state from a state is decided by having a term or starting empty, also for the single-relation part (reach_exact_iff, reach_decided_by_part; the hypothesis that every atom of the target satisfies the restriction is needed). Negative fixtures: an atom between absent terms is not reached, the one-term state costs 1 against parts 1 and 1, a length-3 sequence to the one-term state is not additions only, the state with 0r0 and 0s0 added costs 3 to reach itself and 1 to reach its result, an atom of the other relation is not a single-relation change, and the reachability criterion fails without its hypothesis on the target atoms (nonwf_not_a_result, one_term_costs_not_sum, non_shortest_uses_removal, exact_vs_result, restricted_step_class_is_smaller, reach_exact_needs_hp). Differences from the source: list carrier with exact list equality instead of multiplicity functions over a Finset, no well-formedness hypothesis for parity, the seventh seed on a part realised as a restricted change system, additivity stated for minima of sequences. OPEN/OWED: the eighth seed with two given names (costA8_eq, reach8_iff_r) and the relation exchange symmetry are not carried.",
   "statement_sha256": "003ae4fa5dd6bd9cdc0433ab70f21fefe449ef55b65f7df42a9865a35f9ee488",
@@ -139,7 +139,7 @@
       "label": "Combinatorial optimization",
       "review_slug": "two-relation-change-minimum-and-parity",
       "role": "primary",
-      "statement_sha256": "c7d6faffcbffecd131c258510f1270189ba849006c16ed4e45b8f98aecc77070",
+      "statement_sha256": "003ae4fa5dd6bd9cdc0433ab70f21fefe449ef55b65f7df42a9865a35f9ee488",
       "system": "MSC2020"
     },
     {
@@ -148,7 +148,7 @@
       "label": "Formal languages and automata",
       "review_slug": "two-relation-change-minimum-and-parity",
       "role": "secondary",
-      "statement_sha256": "c7d6faffcbffecd131c258510f1270189ba849006c16ed4e45b8f98aecc77070",
+      "statement_sha256": "003ae4fa5dd6bd9cdc0433ab70f21fefe449ef55b65f7df42a9865a35f9ee488",
       "system": "MSC2020"
     },
     {
@@ -157,13 +157,13 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "two-relation-change-minimum-and-parity",
       "role": "secondary",
-      "statement_sha256": "c7d6faffcbffecd131c258510f1270189ba849006c16ed4e45b8f98aecc77070",
+      "statement_sha256": "003ae4fa5dd6bd9cdc0433ab70f21fefe449ef55b65f7df42a9865a35f9ee488",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "On well-formed states, additions attain the target size from empty and each allowed change increases size by at most one. The parity and reverse controls use the declared operations.",
-    "reviewed_statement_sha256": "c7d6faffcbffecd131c258510f1270189ba849006c16ed4e45b8f98aecc77070",
+    "reviewed_statement_sha256": "003ae4fa5dd6bd9cdc0433ab70f21fefe449ef55b65f7df42a9865a35f9ee488",
     "slug": "two-relation-change-minimum-and-parity",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "516668047c634b815a131f7d8a98b6ad69a64bc1c8380be0da499d04c2de8f62",
+      "content_sha256": "4720a48796b7c094652ba2f95a698a9a44df98252eaa1cb3ce6047676c9e006e",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/gravity/der_12702_six_j_fixtures.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ae05e8f75429666549f15bc73c2cf915d433e2abc64d6106779560fa80db2a77",
+      "content_sha256": "9ced27b432b31a2f9aac0dfdb2d24dc78810f41e4eb597cbccd502451dcd939a",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/gravity/README.md",
       "role": "document_reference"

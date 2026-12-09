@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "746eeac93344ab1119b93833b74d3969dc7aa3fc72b0a67515955568caa43d5f",
+      "content_sha256": "1bf0d244d989553f1361e5440805e520c0b14afa6bd2b9bd5a25ad9f77c23cab",
       "kind": "local_disk",
       "path": "dag/derivations/integration/encounter_and_replay/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-10504. Recovered claim (medium value): On Bool x Bool with actions id/swap, the reversed-pair encoder commutes with swap and decoding its 2nd slot gives the 1st world bit after every word; storing only the 1st bit fails after one swap. Legacy source: papers/000_relational_reasoning_and_rsi_impossibility/lean4/MemoryImplementation.lean:pair_memory_commutes, pair_memory_preserves_all_words, first_bit_memory_fails_after_swap. Listed in the legacy claim map legacy_2026-11-10/CW-01.map.json as CW-01/pair-swap-memory-fixture; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "be83a3011b79f0b22f555ee8b6597befbf9ad8521c33631897bdfc215df6c73b",

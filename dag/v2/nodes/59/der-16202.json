@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Computation/ErasingReach.lean",
+      "file": "fm/lean/Math/Computation/ErasingReach.lean",
       "kind": "lean_decl",
       "module": "Computation.ErasingReach",
       "receipt_path": "dag/derivations/08_spine/obligation_derivations/evidence/ErasingReach.json",
@@ -19,12 +19,12 @@
       ]
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "6e1a3972194ddc34d233efc8dfc13784f3fd801c33e33db0ab14fe91360c9b86",
@@ -33,19 +33,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
+      "content_sha256": "8649a52a936a213aa828ed929301ab81122f9caad0d89010bc3a6dce484bd727",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a5212f48b436e9469fe534b9de8048ae1e6bb2788ae4cb54e4de916f7a442a2b",
+      "content_sha256": "18c5bd67872af85f3067ce064a9ee56cea153e6d33fdfc5f09bdf61dd046fc30",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16202_erasing_reach.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "170b3b5d03d405ad1d3ec3144a15f81aa7d0d78a40ec83ef20cff591a5bffeae",
+      "content_sha256": "8f378ccd2ae516d9c810505b1837e5b877b5b38fce571eea643f6e6422690621",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/atlas_summaries/der_16202_erasing_reach.md",
       "role": "document_reference"
@@ -71,7 +71,7 @@
   "research_map_refs": [
     "N12"
   ],
-  "revision": 5,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For the fixed zero-deletion rule in arbitrary word contexts, every reachable pair has a checked certificate of bit length at most (encoded instance length+2)^2. The Rust census checks words of length 0 through 4 with letters in {0,1}: every target reached by deleting zeros has a checked certificate of at most that bit length, and the deletion count plus the target length equals the source length; that census does not decide the claim for every word or every alphabet.",
   "statement_sha256": "ed754bf9f68ea26a07895b7e523a92dc0b3e437ac512c6102c7b5b881e6a4c22",

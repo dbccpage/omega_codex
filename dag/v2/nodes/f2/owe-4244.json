@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "cd1fd8798119471bdefef991343e3a4009a21e2dd8088793bdee6d2d62ff6dde",
+      "content_sha256": "49510aafbe51f6c933624a4b5658b33180a2c7de42045804b90448cbd3c31845",
       "kind": "local_disk",
       "path": "dag/derivations/integration/omega_products_2026-11-13/s1/REPORT.md",
       "role": "document_reference"

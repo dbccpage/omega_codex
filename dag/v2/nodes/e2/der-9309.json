@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3DischargeSeventh.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3DischargeSeventh.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3DischargeSeventh",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_seventh.json",
@@ -44,7 +44,7 @@
       "target": "test:h3_discharge_seventh"
     },
     {
-      "content_sha256": "48cf8341869d5882830cae2847ba421d3c6ad69a0170317227aabe75a466bfb6",
+      "content_sha256": "dece11bfdd9d3622d0afeaa96a7a4fd07a04dbb9d3c4b6ff677d3706737c5d37",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9309_seventh.md",
       "role": "document_reference"
@@ -72,7 +72,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the seventh pin carrier restricted to changes that add (the pin also removes and identifies), the fewest changes from the empty state to a state of n terms and m assertions, when m is 0 or n is positive, equal n plus m, and one rename leaves that size. Task: reach a counted state from the empty state, or add n terms and m assertions from a state that already has a term. Comparison class: adding a term, and adding an assertion only when a term is already present. Cost: the number of those changes. Historical helper declarations are not restated one by one.",
   "statement_sha256": "f50e61797ff73bbe796735dc4817bf8bc23cd308c31bbd3b6b25cfaa9279b7e1",

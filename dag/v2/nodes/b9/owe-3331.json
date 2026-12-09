@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16428. Recovered claim (medium value): Under R_orig={ab->c, bc->a}, abc rewrites to cc and aa, both normal forms, and the peak (cc,aa) is not joinable (r_orig_not_joinable) Read in fm/lean/Math/Computability/ConfluenceFlip.lean (sha256 34c9c5ad20a0), lines 120-200. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "8a164d23765108bb638111c521545757231396fa4f4cdf5c4b919aabb1e15a6e",
@@ -44,7 +44,7 @@
       "label": "Grammars and rewriting systems",
       "review_slug": "finite-word-peak-without-join",
       "role": "primary",
-      "statement_sha256": "e91ca5e893fbe11bc941bad7e7422445bda2776621c558253235d1a266435fb5",
+      "statement_sha256": "8a164d23765108bb638111c521545757231396fa4f4cdf5c4b919aabb1e15a6e",
       "system": "MSC2020"
     }
   ],
@@ -56,7 +56,7 @@
       "statement_sha256": "a9370bf285a1712bb87ba03afe72b7eb6429feec6d35e6a30ead14632169f573"
     },
     "rationale": "The original gives a concrete critical pair of a word-rewrite system and names its two distinct normal targets.",
-    "reviewed_statement_sha256": "e91ca5e893fbe11bc941bad7e7422445bda2776621c558253235d1a266435fb5",
+    "reviewed_statement_sha256": "8a164d23765108bb638111c521545757231396fa4f4cdf5c4b919aabb1e15a6e",
     "slug": "finite-word-peak-without-join",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

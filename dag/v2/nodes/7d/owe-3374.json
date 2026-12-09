@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16456. Recovered claim (medium value): On minimal RP^2 over F2, the per-face cup-square formula a -> a∪a sends cohomologous test cocycles (e.g. 4262) to cohomologous results (class kept). Read in fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/ClassOperations.lean (sha256 62dec60ecec6), pos_test_cocycles, pos_class_kept. A check exists (level_engine/ClassOperations.lean:pos_class_kept) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "f11a1b18deb60ace918c4b4835b7c75b0c9123c939eb14fdd0f3d3ea5780d161",
@@ -44,7 +44,7 @@
       "label": "Algebraic topology",
       "review_slug": "projective-plane-cup-square-class",
       "role": "primary",
-      "statement_sha256": "4ad154909b4a492cf4ef6cf7fbe0350763d3ee8f5e5194edc3ed3c49630683e6",
+      "statement_sha256": "f11a1b18deb60ace918c4b4835b7c75b0c9123c939eb14fdd0f3d3ea5780d161",
       "system": "MSC2020"
     }
   ],
@@ -56,7 +56,7 @@
       "statement_sha256": "0ca809b9be7aee7ae81292f289554556e5c9081b0b06d994fbf55d6ce37516e8"
     },
     "rationale": "This record concerns the cohomology class of the square for named cohomologous projective-plane cocycles.",
-    "reviewed_statement_sha256": "4ad154909b4a492cf4ef6cf7fbe0350763d3ee8f5e5194edc3ed3c49630683e6",
+    "reviewed_statement_sha256": "f11a1b18deb60ace918c4b4835b7c75b0c9123c939eb14fdd0f3d3ea5780d161",
     "slug": "projective-plane-cup-square-class",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

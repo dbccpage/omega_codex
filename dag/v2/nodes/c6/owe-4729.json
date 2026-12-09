@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "6fececcc2912349e73d86ffac6e33ec3abce02c03e21606c48dbd3c2ea6110d3",
+      "content_sha256": "485966488b12f7aae262eaf905ac112231250387861cee31b784f218df5a1b0f",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_06_mub_part_9.md",
       "role": "document_reference"

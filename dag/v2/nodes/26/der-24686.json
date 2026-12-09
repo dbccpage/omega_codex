@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/SmallMatrixFixtures.lean",
+      "file": "fm/lean/Math/LinearAlgebra/SmallMatrixFixtures.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.SmallMatrixFixtures",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/SmallMatrixFixtures.replay-2026-11-24.json",
@@ -16,21 +16,21 @@
       ]
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "22ccd948d23dbe59afa05259b8e71863326764ff6a8f69408618ff0151bb5461",
+      "content_sha256": "c7a6404a809a8c5a5191c522b23b3ed84a48854da77ad954c92d2ecfdd647b0a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g7.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "351189c306ad4287079d8364b0183d0d5bed7fc530d4cb30ba8156a97a1b5a96",
+      "content_sha256": "19517f214c6e5af7831870bae2a499257c9b0dd904cc2bfce082b6ef0d9b5a45",
       "kind": "local_disk",
-      "path": "code/rust/wdp_engine/tests/derivation_controls/wdp_ch17_semiring_classification.rs",
+      "path": "code/rust/wdp/tests/derivation_controls/wdp_ch17_semiring_classification.rs",
       "role": "document_reference"
     }
   ],
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Census of 81 integer 2x2 matrices over {-1,0,1}: 100 admitted (matrix,partition) pairs, 62 refused; constant block sums need not imply equal rows with signed entries.",
   "statement_sha256": "2ebd3c1ac123c23377cc71aa3649bea48a6b1e50871823963e607a5179079b96",

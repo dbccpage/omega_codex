@@ -3,11 +3,11 @@
     {
       "content_sha256": "c19b44ebc34e99eae57a5fdaa5172a29dff1cf9466928ed14ac89f8adadf3dfb",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16468. Recovered claim (medium value): The identity complement square is a pushout (identity_complement_pushout). Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ConcreteHintDPO.lean (sha256 c19b44ebc34e), identity_complement_pushout. A check exists (woland/ConcreteHintDPO.lean:identity_complement_pushout) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "8d2be899b9d6ed0a58c83d8e3f1efd446afa156b0dbdcbbcc4b37a344207dc67",
@@ -44,7 +44,7 @@
       "label": "Category theory; homological algebra",
       "review_slug": "identity-complement-pushout",
       "role": "primary",
-      "statement_sha256": "d37d30ee345231cead73f131687942dd681990889a9d7b317424fd0ae72010eb",
+      "statement_sha256": "8d2be899b9d6ed0a58c83d8e3f1efd446afa156b0dbdcbbcc4b37a344207dc67",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Grammars and rewriting systems",
       "review_slug": "identity-complement-pushout",
       "role": "secondary",
-      "statement_sha256": "d37d30ee345231cead73f131687942dd681990889a9d7b317424fd0ae72010eb",
+      "statement_sha256": "8d2be899b9d6ed0a58c83d8e3f1efd446afa156b0dbdcbbcc4b37a344207dc67",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "7c446c0c15d55393bf116f4b6ad9eeeb9d9b78689e7f46a52d710a8948fdcf33"
     },
     "rationale": "The recovered claim asks for the universal property of the concrete rewrite complement square.",
-    "reviewed_statement_sha256": "d37d30ee345231cead73f131687942dd681990889a9d7b317424fd0ae72010eb",
+    "reviewed_statement_sha256": "8d2be899b9d6ed0a58c83d8e3f1efd446afa156b0dbdcbbcc4b37a344207dc67",
     "slug": "identity-complement-pushout",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

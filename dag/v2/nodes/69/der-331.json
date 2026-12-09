@@ -79,21 +79,20 @@
       "target": "test:test_check_pointing_floor"
     },
     {
-      "bound_sha256": "5a1f15858a3f7a4dc1dc03430a3a558109a77b90e47ee4d8a93be078b8994002",
+      "bound_sha256": "fd9d0b1b8fec4e1911ddf4e4cb076ebc8d67e5c2a38da61b6a7ed21c445db001",
       "crate": "checks_g08",
       "file": "code/rust/checks/checks_g08/tests/test_pointing_floor_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_pointing_floor_mutations.json",
       "role": "rust_check",
       "target": "test:test_pointing_floor_mutations"
     },
     {
-      "bound_sha256": "f14c4e2e3f7a5ae52a13b5002a8fb6e99e62f0326b3f36c08bfee5420f2a3cc2",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a84cf8949725f948029a1d4e0d21d470ffe7b3738064b6e3d93d5b0db3273a79",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/floor.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_floor"
+      "target": "file:floor"
     },
     {
       "content_sha256": "8493f537d0daddcc1256118004454e189f84bece842fc102286c0a784fc38dd0",
@@ -102,13 +101,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "8c12629de3d854e1d5fe5214922a128099767296f4db13d8182f021cba8ea424",
+      "content_sha256": "d1a1033752bd85cd75c2b55db01a7d028c10264a5241a064348ce0fe2025fd99",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_pointing_floor.md",
       "role": "document_reference"
@@ -143,7 +142,7 @@
     "N03",
     "N05"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/PointingFloor.lean (sections C, D and F and the statement k5_padoa of lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean, the check file of the referee answer of 2026-11-11, taken over with their proofs; formal distinctions only, none an operational specification or a performed witnessing; a token is a term of a supplied sort, and that something occurred is not stated). (1) For a carrier and an ordered pair (a, b), the relation edge a b that relates a to b and nothing else is contained in every relation relating a to b (edge_least, edge_holds); its irreflexivity, the absence of the edge back, and a != b are one proposition (edge_irrefl_iff, edge_oneway_iff); so reading A of DER-103 holds of the setting rebuilt from carrier and pair exactly when a != b, and likewise the one-way property (rebuild_a_iff, rebuild_oneway_iff). (2) The pointing is not fixed by carrier, relation and irreflexivity: the path 0 -> 1 -> 2 pointed at its first and at its second edge shares all three and has no morphism of DER-102 in either direction (k2_padoa). (3) Irreflexivity is not recovered from the asserted edge, endpoint inequality and one-way-ness together: two settings on Fin 2 with the same pointing have all three, one with a loop and one without, and their relations differ at one diagonal place only (k5_padoa, k5_padoa_off_diagonal). (4) For a quiver (a sort of occurrences with source and target maps) the relation 'some occurrence runs from x to y' is irreflexive exactly when no occurrence has equal source and target (quiver_irrefl_iff). With unshared ends, vertex sort Oc x Bool, given the S0 host with Bool, an occurrence sort and one token, no additional relation or pointing need be supplied for this constructed setting to have reading A and the one-way property (own_ends_a_o); the inequality used is false != true of the host (own_ends_noloop, own_ends_bit_readout). Every quiver relation is the image of the unshared-ends relation under the gluing of ends, and irreflexivity says the gluing never joins the two ends of one occurrence (quiver_is_glued, irrefl_iff_glue_separates). (5) For half-occurrences with a partner map, the involution law makes the relation symmetric and excludes a one-way pair (half_symm, half_never_oneway); with the halves as vertices irreflexivity is fixed-point-freeness (half_self_irrefl_iff), which gives reading A without the involution law (half_a) and which the involution law alone does not give (half_law_allows_reflexive). The swap of the two unshared ends is a fixed-point-free involution, and its half relation is the symmetric closure of the quiver relation (deck_invol, deck_fixed_point_free, half_of_quiver). The half relation does not determine the direction: a quiver and its reverse have the same half relation (quiver_reverse_iff, half_reverse_iff), and the one-occurrence quiver from false to true on Bool and its reverse have quiver relations that are not equivalent (fwd_rev_quiver_differ, direction_not_recovered). Admissions: S0_lean_core_host, including Bool with two distinct constructors; the carrier, the ordered pair and a != b of items 1 to 3 enter as parameters and hypotheses or as concrete Fin fixtures, and the sort Oc with one term in items 4 and 5 as parameters, with the unshared-ends representation Oc x Bool as a chosen definition; own_ends_a_o is a conditional sufficiency statement and not a construction of two-ness, of an occurrence or of the representation. Not claimed: any minimum (no comparison class or cost measure is fixed under which one token is least); a derivation of two-ness; the pointing of a single-edge relation as data (pointing_of_single_edge is the propositional half); a formulation of irreflexivity without a readout; the Bool-valued relation and its price (OWE-44); the one-way property as a tenth reading of DER-103.",
   "statement_sha256": "054cb7c49b98786705ad50d21103aa2c86258be77e27cc207f4ab218ba493886",
@@ -155,7 +154,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "least-pointed-edge-relation-and-independent-pointing-terms",
       "role": "primary",
-      "statement_sha256": "5f8ef43e7ee0ed03fb116d95d7776e978765c7bc4411e071a665c6ee23e939f8",
+      "statement_sha256": "054cb7c49b98786705ad50d21103aa2c86258be77e27cc207f4ab218ba493886",
       "system": "MSC2020"
     },
     {
@@ -164,7 +163,7 @@
       "label": "Category theory; homological algebra",
       "review_slug": "least-pointed-edge-relation-and-independent-pointing-terms",
       "role": "secondary",
-      "statement_sha256": "5f8ef43e7ee0ed03fb116d95d7776e978765c7bc4411e071a665c6ee23e939f8",
+      "statement_sha256": "054cb7c49b98786705ad50d21103aa2c86258be77e27cc207f4ab218ba493886",
       "system": "MSC2020"
     },
     {
@@ -173,13 +172,13 @@
       "label": "General logic",
       "review_slug": "least-pointed-edge-relation-and-independent-pointing-terms",
       "role": "secondary",
-      "statement_sha256": "5f8ef43e7ee0ed03fb116d95d7776e978765c7bc4411e071a665c6ee23e939f8",
+      "statement_sha256": "054cb7c49b98786705ad50d21103aa2c86258be77e27cc207f4ab218ba493886",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The least relation on the ordered pair is irreflexive exactly at distinct endpoints. Finite pairs separate recovery of pointing and the other stated terms.",
-    "reviewed_statement_sha256": "5f8ef43e7ee0ed03fb116d95d7776e978765c7bc4411e071a665c6ee23e939f8",
+    "reviewed_statement_sha256": "054cb7c49b98786705ad50d21103aa2c86258be77e27cc207f4ab218ba493886",
     "slug": "least-pointed-edge-relation-and-independent-pointing-terms",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3DischargeThirteenth.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3DischargeThirteenth.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3DischargeThirteenth",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_thirteenth.json",
@@ -26,13 +26,13 @@
       "target": "test:h3_discharge_thirteenth"
     },
     {
-      "content_sha256": "8ceb13c42a76b3792300da82bb9c7d6caa3caed5c9c390d517186884d69cabfa",
+      "content_sha256": "8922ab6bb70913edd09c1802be0c866179da832565fe8116567ea36a0ef563ea",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9315_thirteenth.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the thirteenth pin carrier, the r side and the s side are unequal as pairs, their coarser sums agree, and both canonicalize to the same ninth cell. Task: separate 0 r 1 from 0 s 1 after the coarser sum. Comparison class: the two pair writings and the ninth cell of each. Cost: the coarser sum, which agrees, against the pair, which does not.",
   "statement_sha256": "cdb16b34c241212e8f36445d7856c10bcc7d9f80eaea905eef2e4ba58913da41",

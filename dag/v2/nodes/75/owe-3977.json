@@ -1,19 +1,19 @@
 {
   "artifacts": [
     {
-      "content_sha256": "bea39aec39d1bfd9b509ce7895b314ac43419ec5c8837488f10ef0178ad90c23",
+      "content_sha256": "dc30bf3125ac8fb2b5a72d4c7918a885504ba67e3d3bb53eb63e4ba72cc3f373",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/involution_primitive/evidence/WirPrimitiveChecks.axioms.txt",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d9688951d7fbc0dd27c21ad42e89816afa3755b153314c70583f5432840a0b30",
+      "content_sha256": "260a27f7d6a616269588b0dcc850776017da98124ab5f7d69ba483488cd2fa19",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_704_unordered_pointing.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a9a1c2ac58cf5413a6a499d3389ad6ca15c36d3d5e329532c9e2cd3b359d12fc",
+      "content_sha256": "4070e35c679b0846efc86d07bb4482d89caea23e80a8981a282fe1f36280094b",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_705_one_way_reading.md",
       "role": "document_reference"

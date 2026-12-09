@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/WolandNewestRecheck.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/WolandNewestRecheck.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WolandNewestRecheck",
       "receipt_path": "dag/derivations/06_wdp/woland_newest_recheck/evidence/lean_receipts/woland_newest_recheck_verification.json",
@@ -43,7 +43,7 @@
       "role": "rust_verification_receipt"
     },
     {
-      "content_sha256": "c8b2fea36365745144f20deee6fcb3daf740427de1b80ee93303c8d739fea940",
+      "content_sha256": "a43c1d8aef652a8e546197717817d46d31de6f7afa66eb117413ab492fe65f1c",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/woland_newest_recheck/README.md",
       "role": "document_reference"
@@ -75,7 +75,7 @@
   "research_map_refs": [
     "N14"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In a finite chronological Woland history with admitted continuation markers, replay at index i sees precisely the earlier observations and the markers effective at or before i. A pair is eligible when its observation carries a check or is blocked and the replayed action is a recheck with the same action ID. The selector returns the newest eligible pair, or none if every pair is ineligible. Later continuation markers leave earlier replay unchanged. A blocked eligible pair outranks any older completed check. The result concerns replay-pair selection; receipt binding and verdict evaluation follow selection.",
   "statement_sha256": "89a6e667ed61b149b29c115c5b5deef75105d6afb4eb76a8aa76c7bbcd434a1c",

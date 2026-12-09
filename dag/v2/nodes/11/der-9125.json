@@ -59,7 +59,7 @@
       ]
     },
     {
-      "bound_sha256": "8f8bb8b1131dce78ae07cdbab93450e72554b5737930f46be636a6d825af4637",
+      "bound_sha256": "b5336812ba78fbce16bbbc4cd535417c3f2d75ecb88791de94e272e5507791b4",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_f2_calculus.rs",
       "kind": "rust_check",
@@ -75,7 +75,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "e7d1aa6a63d44d9aad1c1860abf70c814bbfe1df8bb2d7b124bb3882685ee558",
+      "content_sha256": "83dd91249e6c6c9b7f398c102554c4abb633cd6049cea1723afd60406ce26596",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/f2_local_calculus.md",
       "role": "document_reference"
@@ -106,7 +106,7 @@
   "research_map_refs": [
     "N29"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Over a supplied decidably linearly ordered field, punctured epsilon-delta limits obey constant, identity, sum, negation, product and uniqueness laws. Actual difference-quotient derivatives obey the product rule and are unique. A differentiable local maximum has derivative zero; this applies to a maximum relative to [0,1] only when 0<a<1. No completeness, Archimedean law, constructed real host or arbitrary extremum existence is asserted.",
   "statement_sha256": "79ec6845f63d68f4aa484f632e3e7df622e5690bc9785e7afabd863a6a8cce29",

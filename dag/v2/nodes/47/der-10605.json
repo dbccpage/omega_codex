@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/CapabilityAdequacy.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/CapabilityAdequacy.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.CapabilityAdequacy",
       "receipt_path": "dag/derivations/cw_migration/evidence/capability_adequacy_verification.json",
@@ -27,7 +27,7 @@
     {
       "content_sha256": "60173a7965f9a72794186f4802e1adbacb9065267d3a3aeadb4beab0ee18a15b",
       "kind": "local_disk",
-      "path": "atlas/papers/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/AST03_AST06_FOLLOWUP.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_darkening/AST03_AST06_FOLLOWUP.md",
       "role": "document_reference"
     }
   ],
@@ -49,7 +49,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For a supplied list of candidate models, a fixed observation map with decidable equality on observations, and a separately declared profile with a fallback value, equality of observations implies equality of profiles on the list exactly when a decoder recovers the profile there. With decidable profile equality the pair-separation criterion is equivalent. Cloning the observation preserves adequacy. Two candidate models pass the precommitted calibration scope and differ on a transfer task. The supplied transfer scope and threshold two separate them, while threshold one does not. Missing sources yield the same public record and preclude a decoder for that profile. An accessible source separates the two models in this fixture and absence stays distinct from a negative answer. The theorem takes the candidate list and profile as inputs.",
   "statement_sha256": "542031c540b128e9b69e727206fdc4dccd5d3bab7577e589d356e327bb68f763",

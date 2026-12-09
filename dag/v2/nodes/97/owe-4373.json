@@ -3,11 +3,11 @@
     {
       "content_sha256": "41d66f85238b6c49fccfb472ea0957bc3a1c64ca746e2329ff90daffe6f05e1a",
       "kind": "local_disk",
-      "path": "fm/lean/Math/Computability/NormalFormsCore.lean",
+      "path": "fm/lean/nf/NormalFormsCore.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Group theory and generalizations",
       "review_slug": "binary-gauge-label-normalizes-one-edge-sign",
       "role": "primary",
-      "statement_sha256": "d4acb82cebe6ed0f2b69df54a46f39a41d0f670b077332603342016aa8478357",
+      "statement_sha256": "fe87d99a498d7d06a6debb1cd7efa20e60060b51b98bb9e7a9392a6b7c2bc3f2",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Graph theory",
       "review_slug": "binary-gauge-label-normalizes-one-edge-sign",
       "role": "secondary",
-      "statement_sha256": "d4acb82cebe6ed0f2b69df54a46f39a41d0f670b077332603342016aa8478357",
+      "statement_sha256": "fe87d99a498d7d06a6debb1cd7efa20e60060b51b98bb9e7a9392a6b7c2bc3f2",
       "system": "MSC2020"
     },
     {
@@ -62,7 +62,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "binary-gauge-label-normalizes-one-edge-sign",
       "role": "secondary",
-      "statement_sha256": "d4acb82cebe6ed0f2b69df54a46f39a41d0f670b077332603342016aa8478357",
+      "statement_sha256": "fe87d99a498d7d06a6debb1cd7efa20e60060b51b98bb9e7a9392a6b7c2bc3f2",
       "system": "MSC2020"
     }
   ],
@@ -74,7 +74,7 @@
       "statement_sha256": "67c2312a11c880b3f42727397112f3d0d6ea71b924d2b282905cda7194582e6c"
     },
     "rationale": "For either supplied sign, the destination bit can be selected modulo two to send the transformed sign to one on that edge.",
-    "reviewed_statement_sha256": "d4acb82cebe6ed0f2b69df54a46f39a41d0f670b077332603342016aa8478357",
+    "reviewed_statement_sha256": "fe87d99a498d7d06a6debb1cd7efa20e60060b51b98bb9e7a9392a6b7c2bc3f2",
     "slug": "binary-gauge-label-normalizes-one-edge-sign",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

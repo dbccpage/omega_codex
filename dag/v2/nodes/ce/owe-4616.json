@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Functional analysis",
       "review_slug": "integer-l1-triangle-helpers",
       "role": "primary",
-      "statement_sha256": "d6091d00c7edd86a73d66725ca9182401a7a58d7926a3c35d0cd892a1c704401",
+      "statement_sha256": "6e912e2d25b79221e66a3263c18108ecb48f491b51c3f37d7deb855851e125f3",
       "system": "MSC2020"
     },
     {
@@ -53,14 +53,14 @@
       "label": "Number theory",
       "review_slug": "integer-l1-triangle-helpers",
       "role": "secondary",
-      "statement_sha256": "d6091d00c7edd86a73d66725ca9182401a7a58d7926a3c35d0cd892a1c704401",
+      "statement_sha256": "6e912e2d25b79221e66a3263c18108ecb48f491b51c3f37d7deb855851e125f3",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "matching_source": "DER-24616",
     "rationale": "Inherited subject classification from discharged source DER-24616.",
-    "reviewed_statement_sha256": "d6091d00c7edd86a73d66725ca9182401a7a58d7926a3c35d0cd892a1c704401",
+    "reviewed_statement_sha256": "6e912e2d25b79221e66a3263c18108ecb48f491b51c3f37d7deb855851e125f3",
     "slug": "integer-l1-triangle-helpers",
     "status": "CURRENT",
     "topic_review": "identical-claim-text"

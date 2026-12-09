@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Math/SnfRetirement/BqnfSlice.lean",
+      "file": "fm/lean/nf/SnfRetirement/BqnfSlice.lean",
       "kind": "lean_decl",
       "module": "SnfRetirement.BqnfSlice",
       "receipt_path": "dag/derivations/10_snf_retirement/evidence/lean_receipts/bqnf_slice_verification.json",
@@ -17,7 +17,7 @@
       ]
     },
     {
-      "bound_sha256": "b9db4ae8b38cada8504c86039ae416062883d36133daad2739d38b8ee725ba61",
+      "bound_sha256": "17407232f74911f29b5fdf58bcd33e29dee2708a50f9d8475cdd4df661e52f19",
       "crate": "checks_g03",
       "file": "code/rust/checks/checks_g03/tests/test_snf_retirement_m9.rs",
       "kind": "rust_check",
@@ -31,13 +31,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "f1e35064a9063a4cf3232f4d833bb57753ab74eda2dee2c9931c185276ae4e2c",
+      "content_sha256": "81f616e04029e605e94c034ec2bb41a340e84054d0f57fc9138de57bd59238c8",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/m9_bqnf_slice.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f13bdb6a42f8d3bcf94dfbc8886522147c3fa325eb721a070ac571f412093b80",
+      "content_sha256": "98483b39c9a39bbc8d5d8939071df1dbf7108924529b471500da8a0e1a2c1f90",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
       "role": "document_reference"
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Appending rows adds their grouped integer sums, and appending one row whose label is the queried group adds that amount to the group sum. These are groupSum_append and insert_agrees_with_recomputed_group_sum in lean4/SnfRetirement/BqnfSlice.lean. The two statements do not use d1 or d0. The source file lean4/SimplexNf/BqnfSlice.lean at commit eae17dd09e441288aaea7ace9d5f1c1859abb0ee has sha256 2653882e5663d902fcd68909089c3abf7411f6e3b59288024dd70db446c4d341. The (SUM, COUNT) fibre separation and the empty-delete refusal are DER-10010.",
   "statement_sha256": "b54739810a06aac64c5fd450108586887e1ac0f9a0bde3ab5a3ea8bf238034df",

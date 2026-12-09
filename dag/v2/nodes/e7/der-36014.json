@@ -30,7 +30,7 @@
     {
       "content_sha256": "034734de7ee5bb346867767447c8c6889e50522a2eab5b8baef8b7b57ca264f0",
       "kind": "local_disk",
-      "path": "fm/lean/Reasoning/AgentFour/EmptyContexts.lean",
+      "path": "fm/lean/Derivations/Reasoning/AgentFour/EmptyContexts.lean",
       "role": "document_reference"
     },
     {
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For every positive rational ceiling the original passesGuards accepts geometry 3→0 with zero curvature and ratioAdmits accepts the collapsed zero pair.",
   "statement_sha256": "76ce27d9c9838fa0ff9459d0c20eaa129829e6d113ea8fef0d49bd182d286f2c",

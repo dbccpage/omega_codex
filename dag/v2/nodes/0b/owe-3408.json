@@ -3,11 +3,11 @@
     {
       "content_sha256": "2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Grammars and rewriting systems",
       "review_slug": "terminating-branch-two-normal-forms",
       "role": "primary",
-      "statement_sha256": "17b3952856fadc336527a5715bba6dbec8d16c1e24d4eb5642d14e1373070e23",
+      "statement_sha256": "979f26d04bc1656e0bad7e7d49fcfd8b8a1689b33ba13be88d4b6326b77fada2",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Trees",
       "review_slug": "terminating-branch-two-normal-forms",
       "role": "secondary",
-      "statement_sha256": "17b3952856fadc336527a5715bba6dbec8d16c1e24d4eb5642d14e1373070e23",
+      "statement_sha256": "979f26d04bc1656e0bad7e7d49fcfd8b8a1689b33ba13be88d4b6326b77fada2",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "82e826b5bf4eb0df966dce24ffbb2693462246db42ecbe99d96a9b63dfb115a0"
     },
     "rationale": "The original obligation and its recorded result both concern terminating branch two normal forms.",
-    "reviewed_statement_sha256": "17b3952856fadc336527a5715bba6dbec8d16c1e24d4eb5642d14e1373070e23",
+    "reviewed_statement_sha256": "979f26d04bc1656e0bad7e7d49fcfd8b8a1689b33ba13be88d4b6326b77fada2",
     "slug": "terminating-branch-two-normal-forms",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

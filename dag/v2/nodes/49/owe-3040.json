@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "07e6d88bbe76601ebe1932dc0a51240a9f09e2a75a0c871c9a110aa55076d023",
+      "content_sha256": "a99f08d22c546bc72daf10b4883fa1e235df8622142e471f19ce6e99314f7d23",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16326. Recovered claim (high value): Quotient substitution satisfies left and right unit laws (quotient_left_unit, quotient_right_unit). Read in fm/lean/Math/CategoryTheory/SymmetricGateQuotient.lean (sha256 8710d95814ef), quotient_left_unit, quotient_right_unit. A check exists (woland/SymmetricGateQuotient.lean:quotient_left_unit) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "6d10d18675e6d0bd698c96c2dc122d87f31c438b6d8924079ef4a86ce6ebc981",
@@ -44,13 +44,13 @@
       "label": "Operads (general)",
       "review_slug": "rees-quotient-units",
       "role": "primary",
-      "statement_sha256": "6408546b6a44c3f4e8beb49135491484a150f4d8d98a183e06ecaf9bd7f16281",
+      "statement_sha256": "6d10d18675e6d0bd698c96c2dc122d87f31c438b6d8924079ef4a86ce6ebc981",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The two unit identities hold for substitution on the declared symmetric colored quotient.",
-    "reviewed_statement_sha256": "6408546b6a44c3f4e8beb49135491484a150f4d8d98a183e06ecaf9bd7f16281",
+    "reviewed_statement_sha256": "6d10d18675e6d0bd698c96c2dc122d87f31c438b6d8924079ef4a86ce6ebc981",
     "slug": "rees-quotient-units",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

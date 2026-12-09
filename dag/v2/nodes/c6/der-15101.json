@@ -43,7 +43,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "63f46d665b42a29f3c7f726093b44380da2599f415968c8856a17c146fd27974",
+      "content_sha256": "fe98242f3f9b6c56c32d7b8c7404d48584be547acdf78f04cd758551e40f40c6",
       "kind": "local_disk",
       "path": "dag/derivations/integration/tfqm/classical_action_wave.md",
       "role": "document_reference"
@@ -53,7 +53,7 @@
   "claim_role": "theorem",
   "code": "TFQM-CLASSICAL-ACTION-WAVE-BRANCH-SUM",
   "defines_terms": [],
-  "gate_status": "NEEDS_RE_REVIEW",
+  "gate_status": "APPROVED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -67,7 +67,7 @@
     "N20",
     "N23"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On a supplied commutative ring with time and one spatial derivation and fixed coefficients I, h, mi and V, the doubled wave residual of a finite branch sum equals the sum of its individual residuals. The summed wave has zero residual exactly when the individual residuals sum to zero. In particular, a finite sum of zero-residual waves has zero residual.",
   "statement_sha256": "56045494e9d22d403fdd60ca8d2d0014016b944837659c061679fe4edf8282ba",

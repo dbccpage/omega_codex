@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/SourceReadouts.lean",
+      "file": "fm/lean/Derivations/Reasoning/SourceReadouts.lean",
       "kind": "lean_decl",
       "module": "Reasoning.SourceReadouts",
       "receipt_path": "dag/derivations/integration/agent4_source_readouts/SourceReadouts.replay-2026-11-24.json",
@@ -18,29 +18,29 @@
     {
       "content_sha256": "0b815bdde72f8bf5e59ae46c8e9e42d25597dc63bb32ed401828c530bbde68ae",
       "kind": "local_disk",
-      "path": "fm/lean/OmegaCodexEschaton/PassageAttachment.lean",
+      "path": "fm/lean/AnomalonCosmos/U0/PassageAttachment.lean",
       "role": "secondary_lean_source"
     },
     {
-      "content_sha256": "1cc89cf857b77710925e30e1707c5d46b1e098a7cf49efe1d58dc79f16fe7c00",
+      "content_sha256": "69d080be6534a006d7498dcd58e6ed3eeda779432ac1595f6ff08e865951a9a6",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent4_source_readouts/results.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c41873cc76594248415b4ded39a169b9882b303334cfbfcf992b2b5aff8158ea",
+      "content_sha256": "e117d29ab8ef356516132727632d89ed3ca81c044a6bfb3c65f22b8cdd400a6c",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent4_source_readouts/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e2fd0328bc499897f8615e92e5e3c0acce581b04c62fb7386deae680d28a8552",
+      "content_sha256": "dd2535c2e513ae346da495683120e3603b8e705b01e157fc159a971e41957337",
       "kind": "local_disk",
-      "path": "fm/lean/U1/Archive/N19L57G1/Derivation/GraphGenesis.lean",
+      "path": "fm/lean/AnomalonCosmos/U1/19L57G1/GraphGenesis.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "dbe5cb86aea29bac29f517ef8a90d02c84bf88c1a3f85b573331caf39d6097e1",
+      "content_sha256": "f32c31ec9f0ff1538953d013e29effcc5eb6d8559e264a23b21f1186f1152940",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent4_source_readouts/der_17119_passage_attachment.md",
       "role": "document_reference"
@@ -48,13 +48,13 @@
     {
       "content_sha256": "fe461d0057ec14c786ba83eadf05fc1474459a3f783a74cc67a91610a0e52af6",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Passage_Attachment.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Passage_Attachment.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "704a2a490f34aea32055929294f26aa2135b66442023d19505d0466039963f58",
+      "content_sha256": "2a71144de57921a7119e049058e6ab5ced339d73d7e260080afcf9b9610ef3cd",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/passage_attachment.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/passage_attachment.json",
       "role": "document_reference"
     }
   ],
@@ -78,7 +78,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Internal response blocks preserve the graph stores and all control fields other than observation and budget. A supplied attachment grows them under the source validity and liveness hypotheses. A proposal on a halted state has no effect, and the blind-pair example resolves obstruction internally without growing the stores.",
   "statement_sha256": "e0200f95213fd2c59e8454ddc2badba1282e09596d1ea4a4664f53b16f9810f8",

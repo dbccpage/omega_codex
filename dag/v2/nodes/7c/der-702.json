@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Computation/ReachCertificate.lean",
+      "file": "fm/lean/Math/Computation/ReachCertificate.lean",
       "kind": "lean_decl",
       "module": "Computation.ReachCertificate",
       "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/computation_reach_certificate_verification.json",
@@ -50,7 +50,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "3104dfd9b07b128520d9be37ecb8d510fb8b8124d3b76f0274c8e93686ed6e12",
+      "content_sha256": "925f59c3c449180863039e7a41f8bad56ec6830ab762dba38e62761ee564d888",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_702_reach_certificate_checker.md",
       "role": "document_reference"
@@ -85,7 +85,7 @@
     "N02",
     "N12"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/ReachCertificate.lean (new statements for spine rung 7, Own language; model Step, Reach, inRules of DER-182 over marks Nat; layer operational specification; nothing copied from a legacy repository): a certificate for 's reaches t under the rule list RL' is a list of moves (rule index, offset). stripPrefix l w = some v exactly when w = l ++ v (stripPrefix_eq_some_iff); applyMove looks up the rule, matches its left side at the offset and replaces it, and is sound and complete for one Step (applyMove_sound, applyMove_complete); run makes a list of moves, splits over concatenation (run_append) and its result is a Reach (run_sound); the Boolean checker check RL s t c (check_true_iff) is sound, an accepted certificate gives Reach (check_sound), and complete, every Reach has an accepted certificate (check_complete). Fixtures: under 1 2 -> 2 1 the certificate (0,0), (0,1) takes 1 2 2 to 2 2 1 (swap_certificate_accepted, swap_reach); refused: a rule index past the end (move_past_rules_refused), an offset where the left side does not occur (move_wrong_offset_refused), a certificate ending at another word (wrong_target_refused). The same checker runs outside Lean in code/rust/src/spine/own_language.rs; its bounded census (119 rule systems with one or two rules, sides of length at most 2 over marks {0, 1}; 15 start words of length at most 3; search depth 3) finds an accepted certificate for every word reached (10893 pairs) and no accepted one-move certificate outside the reached set, at those bounds only; the 49 one-rule systems are exhaustive at those bounds, the 70 two-rule systems are a sample (every fifth single rule paired with every seventh), not all two-rule systems. The checker is sound and complete for the supplied rule system and certificate language; it is not the Omega engine. Not here: a checker for any other judgement, a checker of the checker, the Omega engine's build.",
   "statement_sha256": "f5337f0e6a3806c7eb9713f668ea229d512e989fc11f15888ec171a59af58cd3",

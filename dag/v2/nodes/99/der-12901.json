@@ -5,7 +5,7 @@
         "propext",
         "Quot.sound"
       ],
-      "file": "lean4/Computation/SignCancellation.lean",
+      "file": "fm/lean/Math/Computation/SignCancellation.lean",
       "kind": "lean_decl",
       "module": "Computation.SignCancellation",
       "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_sign_cancellation_verification.json",
@@ -41,11 +41,10 @@
       "target": "test:test_sign_cancellation"
     },
     {
-      "bound_sha256": "a8886bd4fe3130f49c0dcd2e4d9d3e17c574d8535ade462d1cb42bec41b05db1",
+      "bound_sha256": "bb472c2e77f3953b86ca4894782636a85fed541b8f953d2a61489a592f700883",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_sign_cancellation_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_sign_cancellation_mutations.json",
       "role": "rust_check",
       "target": "test:test_sign_cancellation_mutations"
     },
@@ -56,7 +55,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "9e3f67b6e8da956ea9ae2a42912ab65ce778e8528686842f0e9bd13cd39a02a4",
+      "content_sha256": "30a340ca138a4cc02c2d09df41a523f0980f0c92ff5e499d62b27c80ec0d75f4",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_12901_sign_reversing_involution.md",
       "role": "document_reference"
@@ -85,7 +84,7 @@
   "research_map_refs": [
     "N12"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/SignCancellation.lean (Milestone 9, P versus NP: search against checking, sub-derivation 7, sign cancellation as a cheap presentation; new core-only statements written from the idea of TFQM FSP-INVOLUTION-PAIR-CANCELLATION, whose source was not read or copied; axioms within propext and Quot.sound; no imports; layer formal distinction): for a duplicate-free list l, an involution iota mapping l into itself (iota (iota x) = x) and an Int weight f reversed by iota off its fixed points (iota x != x gives f (iota x) = - f x), the signed sum of f over l equals the sum of fixedPart iota f, the weight kept only at fixed points (involution_cancel, by induction on a length bound in involution_cancel_le, with sum_map_erase and the core-only erase lemmas length_erase_mem and mem_erase_nodup), equally the sum of f over the fixed points listed alone (involution_cancel_filter), and, when f is 1 at every fixed point, the number of fixed points, a sign-free count (involution_cancel_count). Fixtures (decided): on the 8 Bool triples (cube3_nodup, mem_cube3) the weight (-1)^(x0 x1 x2) of the cubic x0 x1 x2 is reversed by the involution that flips x2 when x0 x1 holds and fixes the other 6 triples (cubic_hyps); the signed sum is 6 (cubic_signed_sum), the fixed points number 6 (cubic_fixed_count), and the signed sum is their count (cubic_cheap); this is the value S = 6 of DER-193 for the same cubic. Countermodel (decided): flipping x0 everywhere has no fixed point but does not reverse this weight (flip0_not_reversing), and the signed sum 6 differs from the empty fixed sum 0 (flip0_breaks_cancellation), so the reversing hypothesis carries the identity. Scope: the involution is supplied; finding a sign-reversing involution, or one with few fixed points, is not addressed, and for general degree-3 signed sums that question bears on the #P-hard counting cited in DER-193; nothing here bears on the fermion sign problem or on P versus NP (OWE-51). Terms: Lean 4.33 core host; a duplicate-free list as the finite enumeration; a supplied involution; integer weights.",
   "statement_sha256": "856c40c32dec42578c2768363dab19c0fa0a2232b9703e481b23ff2412b8992e",

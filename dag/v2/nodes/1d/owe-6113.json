@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): For f=x^2 on [0,1], left sums S_k satisfy |S_k - 1/3| <= (1/2) 2^-k for all k>=1 via error polynomial g=-1/2+h/6; bound 49/100 fails first at k=5. Legacy source: pfp/infrastructure/tower_evidence/level_engine/v1/payload/refined_sums/lean/RefinedSums.lean:pos_every_depth,near_far_every_depth. Listed in the legacy claim map legacy_2026-11-10/PFP-31.map.json as PFP-31/refined-sums-every-depth; the verifier could not decide whether main carries it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "5e2ab6066c361369909b5228aa8118690bbcd5373066919cb404d14436cdcd1e",

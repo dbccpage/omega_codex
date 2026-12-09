@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/CodeArena.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/CodeArena.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.CodeArena",
       "receipt_path": "dag/derivations/cw_migration/evidence/code_arena_verification.json",
@@ -27,23 +27,23 @@
       ]
     },
     {
-      "bound_sha256": "e61e3a79c906e8e175e991752a1b78e2ef4d4c53a303bb8541cce2053c472297",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "aad03ccf8adb6de80e8027300d126e7e22d244225bd1a7730095bf5742c4d6c2",
+      "crate": "workspace",
       "file": "code/rust/tests/cw_code_arena.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:cw_code_arena"
+      "target": "file:cw_code_arena"
     },
     {
-      "content_sha256": "bac110849f5e6aed8249046d52c8d1abc69944a31174121dcc4cbda4a4f4eb48",
+      "content_sha256": "1a98ca96e655033c3b9cf565333ee5bf51ca82a97e4bde2ab66082196f4fc5c6",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10539_code_arena.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -65,7 +65,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "A vacuous counter of 500 accepts every step and records 0 kills out of 12. On the positive system with rows (2, 1) and (1, 3) and right-hand side (5, 5), and the negative-determinant system with rows (1, 2) and (3, 4) and right-hand side (5, 11), the honest residuals hold, and the singular pair (1, 2; 2, 4) with right-hand side (3, 6) has determinant 0. Twelve altered numerators or denominators each fail that residual test or skip the determinant-0 refusal: sign flip, swapped first column, dropped cross term, bias 1, skipped 2 by 2 refusal, negated numerators, zero first numerator, doubled right-hand weight, swapped rows, absolute denominator, skipped 3 by 3 refusal, and flipped middle cofactor. Rungs 0 and 1 accept a bypass when 4 singular defects are present and accept the vacuous counter. Rungs 2 and 3 refuse both. These are finite identities in CognitiveWarfare.CodeArena. Report-only acceptance stays at DER-153.",
   "statement_sha256": "bc5a3e5680ca214464f10be26a26260b138b4be7b14c85950b3a32fbe4f2eb38",

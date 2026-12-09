@@ -34,16 +34,15 @@
       "target": "test:test_cheap_phases"
     },
     {
-      "bound_sha256": "caef7eae20d1d01bed3699e445b43754e0dc3af0b96ffa0a5340cdaa2d0b54a3",
+      "bound_sha256": "f78c9f7fc611b49b2d0d71a2b2a1c98a9a81dc7e12f2ff5d95f01faf426cd59a",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_cheap_phases_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_cheap_phases_mutations.json",
       "role": "rust_check",
       "target": "test:test_cheap_phases_mutations"
     },
     {
-      "content_sha256": "9160087a8cf9417740412c2fb074174a580952698ca614d8daa9a121468ec5e4",
+      "content_sha256": "13c8ff8db50068fc02aa3930e6d52d8ab0a8c5b548cfafa432f85611479b60a2",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/cheap_phases/README.md",
       "role": "document_reference"
@@ -70,7 +69,7 @@
   "research_map_refs": [
     "N23"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/CheapPhases/WeightsFromTable.lean (attack plan \"which booked phases keep a presentation cheap to simulate\"; core only, axioms within propext and Quot.sound). The states reached from the zero state by V, P and the controlled sign number 6 (one register) and 60 (two registers), closed under the generators with exact halving and pairwise not proportional; for two registers the 60 are written out and certified (each is reached from the zero state by a recorded gate word, and the list is closed), so the list is the orbit. Every such state has squared amplitudes 0 or N/s with support size s in {1, 2} or {1, 2, 4}; each two-register state is fixed up to sign by exactly 4 Pauli strings, and its support size equals the number of distinct x parts among them. This is the weight form of the Gottesman-Knill theorem for one and two registers; the all-register amplitude form is DER-9802 (clifford_amplitude). A Rust check extends the weight statement to three and four registers (1080 and 36720 states, affine supports). Known results; no novelty is claimed. A Rust check replays the definitions on exact integer values and statement mutations fail to compile.",
   "statement_sha256": "36e6663359bcea0e20d2462ee0148e12996af96e423bfb5e9cbcd0e62e2aea04",
@@ -82,7 +81,7 @@
       "label": "Clifford algebras, spinors",
       "review_slug": "reachable-stabilizer-state-census-at-one-and-two-registers",
       "role": "primary",
-      "statement_sha256": "8deb89d8f89b768efa485b695f0bbd9836c5da5ec98fc411aabe9784fc42b2a2",
+      "statement_sha256": "36e6663359bcea0e20d2462ee0148e12996af96e423bfb5e9cbcd0e62e2aea04",
       "system": "MSC2020"
     },
     {
@@ -91,7 +90,7 @@
       "label": "Quantum gates",
       "review_slug": "reachable-stabilizer-state-census-at-one-and-two-registers",
       "role": "secondary",
-      "statement_sha256": "8deb89d8f89b768efa485b695f0bbd9836c5da5ec98fc411aabe9784fc42b2a2",
+      "statement_sha256": "36e6663359bcea0e20d2462ee0148e12996af96e423bfb5e9cbcd0e62e2aea04",
       "system": "MSC2020"
     },
     {
@@ -100,13 +99,13 @@
       "label": "Enumerative combinatorics",
       "review_slug": "reachable-stabilizer-state-census-at-one-and-two-registers",
       "role": "secondary",
-      "statement_sha256": "8deb89d8f89b768efa485b695f0bbd9836c5da5ec98fc411aabe9784fc42b2a2",
+      "statement_sha256": "36e6663359bcea0e20d2462ee0148e12996af96e423bfb5e9cbcd0e62e2aea04",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The declared gate generators preserve the six and sixty state lists. The exact certificates check reachability and nonproportionality.",
-    "reviewed_statement_sha256": "8deb89d8f89b768efa485b695f0bbd9836c5da5ec98fc411aabe9784fc42b2a2",
+    "reviewed_statement_sha256": "36e6663359bcea0e20d2462ee0148e12996af96e423bfb5e9cbcd0e62e2aea04",
     "slug": "reachable-stabilizer-state-census-at-one-and-two-registers",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

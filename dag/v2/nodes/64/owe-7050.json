@@ -9,13 +9,13 @@
       "target": "test:test_snf_retirement_m2"
     },
     {
-      "content_sha256": "e4fde79c25b5b73b8d5b877bf8ef217d0f622d9dcacad7246563fea74775e45c",
+      "content_sha256": "a187068e3b19a7000bec20f5c1851473068ba90a41ee8e2abd72a19a99391f52",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/m2_epistemic_contracts.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f13bdb6a42f8d3bcf94dfbc8886522147c3fa325eb721a070ac571f412093b80",
+      "content_sha256": "98483b39c9a39bbc8d5d8939071df1dbf7108924529b471500da8a0e1a2c1f90",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
       "role": "document_reference"
@@ -38,7 +38,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The contract nf.epistemic.nar_nf declares this proof obligation, whitespace collapsed: id narnf.boxed_law_two, status upstream_theorem, ref 002_s_n, section sn.md. The declaration does not discharge the obligation. No Lean module in this repo states it.",
   "statement_sha256": "8a84e2ade77185c3cfb7173db010c9b1586b4573ab25aeff1fb94e356a57f680",

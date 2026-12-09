@@ -3,11 +3,11 @@
     {
       "content_sha256": "9dcc2a4e73620c8946b309e3a862f33f13a7f1f32c640afe0fa7bca19db4cc93",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/ProposalFidelityProtocolPfp/Papers/N028FiniteAuthorityAndNonTerminalComputation/Lean4/FiniteAuthority.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "counterfeit-residual-and-gate-witness-classification",
       "role": "primary",
-      "statement_sha256": "0e5801f3d5fdb717c4d9f095d94124d60d7ddb6f270241c8a24b36baabc89055",
+      "statement_sha256": "ac6a40f28dcd1f24cbb75b11e228c09ad27eb8573815c8011553c37f3495ed5d",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Formal languages and automata",
       "review_slug": "counterfeit-residual-and-gate-witness-classification",
       "role": "secondary",
-      "statement_sha256": "0e5801f3d5fdb717c4d9f095d94124d60d7ddb6f270241c8a24b36baabc89055",
+      "statement_sha256": "ac6a40f28dcd1f24cbb75b11e228c09ad27eb8573815c8011553c37f3495ed5d",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "6533095617dfb6f2b7860e80d31ee76ab1449861739c36a99e3442912296065f"
     },
     "rationale": "The verdict table distinguishes unhalted evaluation, surfaced and unsurfaced positive residuals, and the gate and witness cases at zero residual.",
-    "reviewed_statement_sha256": "0e5801f3d5fdb717c4d9f095d94124d60d7ddb6f270241c8a24b36baabc89055",
+    "reviewed_statement_sha256": "ac6a40f28dcd1f24cbb75b11e228c09ad27eb8573815c8011553c37f3495ed5d",
     "slug": "counterfeit-residual-and-gate-witness-classification",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

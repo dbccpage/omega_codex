@@ -1,19 +1,19 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d61feec24fe270823104ac513775141c2f4ccd4dcfd08a87e563d07b5261d6d5",
+      "content_sha256": "1b199f291b6a1e61871aa005d1413248e78a217175172fdbe5653c81ed32bc83",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_100/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6756d532994eb0351585aace8821073a4380f800789158baa5775e91f24f4f29",
+      "content_sha256": "1fcb02cbc36ca312fcf8b1a0dd41bddd0c438493ccac8ccb90650c1086355d42",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_100/results.json",
       "role": "document_reference"
@@ -37,7 +37,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): Over any linearly ordered field K (in particular Q): Farkas' lemma (Ax<=b feasible, or u>=0 with u^T A=0 and u^T b<0), shown by induction on the number of variables via Fourier-Motzkin elimination; LP strong duality (primal max c^T y s.t. Gy<=g and dual min g^T u s.t. u>=0, G^T u=c both feasible imply equal-value feasible pair); specialised to weighted l1 cochain repair: for finite V,E, coboundary D:E x V->K, weights w>=0 and any h, there exist x and y with D^T y=0, |y_e|<=w_e and sum_e w_e|h_e-(Dx)_e| = sum_e y_e h_e. 3-cycle fixture: unit weights, h=(1,0,0): optimum 1, two optimal residuals (1,0,0),(0,0,1), l2 harmonic residual (1/3,1/3,1/3) differs. Listed in the legacy claim map tfqm_pfprust_2026-11-11/tfqm_other-0.map.json as tfqm_other-0/weighted-l1-strong-duality; main carries only a special case or weaker form (DER-202; DER-255 OPEN). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c93c8d2d8b5b119244d4ebe01e2075be0876dd65fa8be3c28447365ee7961c54",

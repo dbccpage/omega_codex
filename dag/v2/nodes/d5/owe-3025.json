@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "9a1e33f455d6e3b8f2d9b3acbf1f3d7fa18a67cfed3ef4dbe4edfc5e9f7236eb",
+      "content_sha256": "97c5baf51f85cc89141ba1a2ca7a355ae3a002a98ac338fe8056814f0a5f2f64",
       "kind": "local_disk",
       "path": "dag/derivations/integration/lggr_recovery_batch_01/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "07e6d88bbe76601ebe1932dc0a51240a9f09e2a75a0c871c9a110aa55076d023",
+      "content_sha256": "a99f08d22c546bc72daf10b4883fa1e235df8622142e471f19ce6e99314f7d23",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -36,7 +36,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-9711, DER-9712, DER-9715, DER-9717, DER-9718. Recovered claim (high value): 48 LGGR rows shown at stated type in lean4/WitnessedDifference/LggrRecovery/Batch01/*.lean; no DAG node references LggrRecovery Read in dag/derivations/integration/lggr_recovery_batch_01/README.md (sha256 37224f2d248a), summary. A check exists (lean4/WitnessedDifference/LggrRecovery/Batch01/*.lean) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "96efefbfadcdcf9ce7daf2baac6b9c01c39d6009211871468aad6501da2b3114",

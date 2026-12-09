@@ -46,13 +46,13 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "content_sha256": "d9688951d7fbc0dd27c21ad42e89816afa3755b153314c70583f5432840a0b30",
+      "content_sha256": "260a27f7d6a616269588b0dcc850776017da98124ab5f7d69ba483488cd2fa19",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/der_704_unordered_pointing.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "696bf7a3c52640a487516007519535bb2e9d3502a1a74894fa0bc9dc883dab5d",
+      "content_sha256": "c2ec0c7af57953ab3c7f31d31391b465fbfe8030a1145f9dc9b5bed9dd09a81a",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md",
       "role": "document_reference"
@@ -82,7 +82,7 @@
     "N03",
     "N05"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/UnorderedPointing.lean (section E of lean4/Handoffs/InvolutionPrimitive/WirPrimitiveChecks.lean, the check file of the referee answer dag/derivations/01_pregenesis/involution_primitive/WIR_PRIMITIVE_ANSWER_fable.md of 2026-11-11, taken over with the same arguments; formal distinctions only, none an operational specification or a performed witnessing). A morphism that keeps the pointing only as an unordered pair (UHom) may swap the two designated points. (1) In any class of pointed witnessed relations that contains the symmetric two-point object s2 of DER-102, no object is initial for these morphisms: the Bool swap of an unordered map into s2 is a second unordered map (no_initial_unordered). (2) When the target's designated edge has no reverse, an unordered morphism is ordered (uhom_ordered_of_oneway). (3) Among targets whose designated edge has no reverse, d2 of DER-102 is initial for unordered morphisms (d2_initial_unordered_oneway). On the carrier Bool the identity and the swap are two distinct unordered endomorphisms of s2 (s2_id_ne_swap), and no unordered endomorphism of d2 is the swap (d2_swap_not_uhom). Equality of unordered morphisms is equality of their functions (uhom_ext). The Bool negation differs from its input (not_ne_self). Admissions: S0_lean_core_host, and the objects d2 and s2 of DER-102. Not claimed: a tenth reading of the one-way property in the matrix of DER-103; a derivation of two-ness; the price of producing the two ends of a symmetric single-edge relation as data (OWE-202); any minimum (no comparison class and no cost measure is fixed under which an unordered pointing is least). This node discharges OWE-3010, OWE-3011 and OWE-3200.",
   "statement_sha256": "8c43c4e65d1a91dbc97f9cd34350b2b056582033712f0d2e09c83835922677b4",
@@ -94,7 +94,7 @@
       "label": "Category theory; homological algebra",
       "review_slug": "initiality-under-unordered-and-one-way-pointing",
       "role": "primary",
-      "statement_sha256": "a128dcc586a5c5337cfb29a935168376bfe0e08d7cd423ffea2c6d759aee7f40",
+      "statement_sha256": "8c43c4e65d1a91dbc97f9cd34350b2b056582033712f0d2e09c83835922677b4",
       "system": "MSC2020"
     },
     {
@@ -103,7 +103,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "initiality-under-unordered-and-one-way-pointing",
       "role": "secondary",
-      "statement_sha256": "a128dcc586a5c5337cfb29a935168376bfe0e08d7cd423ffea2c6d759aee7f40",
+      "statement_sha256": "8c43c4e65d1a91dbc97f9cd34350b2b056582033712f0d2e09c83835922677b4",
       "system": "MSC2020"
     },
     {
@@ -112,13 +112,13 @@
       "label": "Group theory and generalizations",
       "review_slug": "initiality-under-unordered-and-one-way-pointing",
       "role": "secondary",
-      "statement_sha256": "a128dcc586a5c5337cfb29a935168376bfe0e08d7cd423ffea2c6d759aee7f40",
+      "statement_sha256": "8c43c4e65d1a91dbc97f9cd34350b2b056582033712f0d2e09c83835922677b4",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Unordered pointing allows an exchange that defeats initiality in the class containing the symmetric pair. For one-way targets, an unordered morphism is ordered and the oriented pair is initial.",
-    "reviewed_statement_sha256": "a128dcc586a5c5337cfb29a935168376bfe0e08d7cd423ffea2c6d759aee7f40",
+    "reviewed_statement_sha256": "8c43c4e65d1a91dbc97f9cd34350b2b056582033712f0d2e09c83835922677b4",
     "slug": "initiality-under-unordered-and-one-way-pointing",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

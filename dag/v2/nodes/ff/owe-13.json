@@ -9,13 +9,13 @@
       "target": "bin:profile_preorder_and_generator_models"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "content_sha256": "ce9a5f11c064e380bac0a4904a80f80025ccd21904acd7ccda2d3a520e802028",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
       "role": "document_reference"
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Equivariant deterministic repairs preserve symmetry at every round, including a pair of distinct triangle sites. Full recovery of all histories of length k requires and admits exactly 2^k memory values. Indexed landmarks or asymmetric input and the distinction task remain terms. Historical obligation: OWED: In fm/lean/Studies/ProfilePreorderAndGenerator.lean (DER-23 and DER-26) and fm/lean/WitnessedDifference/BridgeObligationReductions.lean (DER-56), the exact radius-d separation threshold is n <= 2 * d + 2, adaptiveRadius reading internal tag-store length retains separation across all rounds, direct shortcut-edge rewiring restores distance 1 <= 2 * d + 2 for all d >= 0 (shortcut_edge_repair_restores_radius_one_visibility), indexed periodic landmark beacons at spacing 0 < s <= 2 * d + 2 bound nearest-landmark distance by d + 1 and separate all vertices via (i / s, i % s) (indexed_periodic_landmark_restores_fixed_radius_separation), and factoring k-round history retention through a task quotient of size qCard <= mCard or a w-round sliding window (2^w <= mCard) retains target separation within bounded memory mCard < 2^k (quotient_target_retention_within_bounded_memory, sliding_window_memory_retention_and_full_history_shortfall). Conversely, without rewiring or indexed landmarks, fixed-distance endpoints at dist >= 2 * d + 3 exceed the radius-d horizon (fixed_distance_exceeds_horizon_without_rewiring), uniform unindexed interior tagging leaves deep-interior profiles identical at d + 1 != d + 2 (uniform_unindexed_mutation_preserves_interior_collision), anonymous periodic beacons collide across period shifts i vs. i + s, and unquotiented full 2^k history separation under mCard < 2^k has positive capacity shortfall 1 <= 2^k - mCard, keeping endogenous non-supplied shortcut/landmark acquisition and unquotiented sub-2^k full-history retention OWED.",
   "statement_sha256": "45d77e7211c98865e53ff5b65ad85975b99e35089e551e6e46bd0482f3e964d0",
@@ -65,7 +65,7 @@
       "label": "Formal languages and automata",
       "review_slug": "endogenous-repair-and-history-memory",
       "role": "primary",
-      "statement_sha256": "1b62e5cfd1dc8ac4152530894762928ce831b139df0994bec22bcb09c0f94b85",
+      "statement_sha256": "45d77e7211c98865e53ff5b65ad85975b99e35089e551e6e46bd0482f3e964d0",
       "system": "MSC2020"
     },
     {
@@ -74,7 +74,7 @@
       "label": "Communication, information",
       "review_slug": "endogenous-repair-and-history-memory",
       "role": "secondary",
-      "statement_sha256": "1b62e5cfd1dc8ac4152530894762928ce831b139df0994bec22bcb09c0f94b85",
+      "statement_sha256": "45d77e7211c98865e53ff5b65ad85975b99e35089e551e6e46bd0482f3e964d0",
       "system": "MSC2020"
     },
     {
@@ -83,13 +83,13 @@
       "label": "Group theory and generalizations",
       "review_slug": "endogenous-repair-and-history-memory",
       "role": "secondary",
-      "statement_sha256": "1b62e5cfd1dc8ac4152530894762928ce831b139df0994bec22bcb09c0f94b85",
+      "statement_sha256": "45d77e7211c98865e53ff5b65ad85975b99e35089e551e6e46bd0482f3e964d0",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Equivariant repair can preserve indistinguishable sites. Exact full-history memory depends on the declared task and grows as two to the history length.",
-    "reviewed_statement_sha256": "1b62e5cfd1dc8ac4152530894762928ce831b139df0994bec22bcb09c0f94b85",
+    "reviewed_statement_sha256": "45d77e7211c98865e53ff5b65ad85975b99e35089e551e6e46bd0482f3e964d0",
     "slug": "endogenous-repair-and-history-memory",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

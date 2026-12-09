@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -31,7 +31,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-36385. Under the four contextual rules the only successors of abc are dc and ae. Both reduce to e, which has no successor. Counts of a at abc and e are 1 and 0, so counting a cannot factor through the shared normal form. Historical intake: Recovered claim (low value): Adding dc->e and ae->e gives abc the unique normal form e, which is also the normal form of e. But #a(abc)=1 and #a(e)=0, so the 'count of a' query does not descend through the normal-form map. Legacy source: workflows/tasks/rewrite_normal_form_loss/run.py:exercise_report (quiz18.2-18.3), encode/decode. Listed in the legacy claim map legacy_2026-11-10/PFP-51.map.json as PFP-51/normal-form-erases-count; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c375c4d2ab145c7e5c6d5beed451add21d12e6d6f06f9d51ea50b1cdf12485cb",

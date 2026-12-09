@@ -3,11 +3,11 @@
     {
       "content_sha256": "cfa5690056db7af1d5a08d3312088eb297bb8a2ee2a9c43deb9f3fc717891d40",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4/ResidualNonCreation.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "residual-terminals-exclude-authority",
       "role": "primary",
-      "statement_sha256": "e31425b617b9fe01595302e1b6fe443d6760668e474c3fb9289f7f4916ef0894",
+      "statement_sha256": "cf941291756c13c865f4ae803b2937c81e02037d431fad226e8dab933e0206ad",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Type theory",
       "review_slug": "residual-terminals-exclude-authority",
       "role": "secondary",
-      "statement_sha256": "e31425b617b9fe01595302e1b6fe443d6760668e474c3fb9289f7f4916ef0894",
+      "statement_sha256": "cf941291756c13c865f4ae803b2937c81e02037d431fad226e8dab933e0206ad",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "10129c92f38780bf2c61ddc807706019037cebba8d961061ddfe23d729fa217b"
     },
     "rationale": "The authority predicate is false in the supplied residual constructor case.",
-    "reviewed_statement_sha256": "e31425b617b9fe01595302e1b6fe443d6760668e474c3fb9289f7f4916ef0894",
+    "reviewed_statement_sha256": "cf941291756c13c865f4ae803b2937c81e02037d431fad226e8dab933e0206ad",
     "slug": "residual-terminals-exclude-authority",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -1,7 +1,7 @@
 {
   "schema_version": "omega_codex.dag_v2_pilot_source_manifest/1",
   "authority_effect": "None",
-  "edition_revision": "ecd7eda048f9e5ffc9b640590295efef3fda97c1",
+  "edition_revision": "00edc34c8b9d9f5944a1a44fc6684772a0cd2a43",
   "historical_investigation_pin": "c83fe2e6c4dbadbc95f64f297d5935e5c7c58e3e",
   "packaging_base": "35edeff58136b1f9ec29797c020443b10e668858",
   "pilot_scope": "strictly_three_pages",
@@ -31,7 +31,7 @@
           "source_id": "der52_dag_node",
           "kind": "dag_node",
           "path": "dag/v2/nodes/b2/der-52.json",
-          "sha256": "cdd53637f2b007914a2f04a7658d091481c8cc5786d1f7193158acb0a559dc50",
+          "sha256": "4e2006595b7e43522c426782bd5eb14a001a1e4058bb22ef27f062f2ea62bc35",
           "change_impact": "semantic_scope"
         },
         {
@@ -39,20 +39,20 @@
           "kind": "canonical_prose",
           "path": "dag/derivations/06_wdp/der_52_wdp_local_compatibility_and_overlap_frustration.md",
           "line_span": "1-120",
-          "sha256": "1b56ddf4571f67c75959e76b055f278184b5e1f45df3a5d45dce3e581c0e1a5f",
+          "sha256": "58006d8bafaee5b51f17b9b644a0d96083d751438e8087974e8a5f10416af8a8",
           "change_impact": "semantic_scope"
         },
         {
           "source_id": "der52_lean",
           "kind": "lean_decl",
-          "path": "fm/lean/LocalCompatibility.lean",
+          "path": "fm/lean/AnomalonCosmos/loose_files/LocalCompatibility.lean",
           "sha256": "0bb63f9a93dd4816ef127ccb017161adda0691f93b034f4affebd627a99ce782",
           "change_impact": "formal_witness"
         },
         {
           "source_id": "der52_rust_impl",
           "kind": "rust_implementation",
-          "path": "code/rust/spine/information/local_observation.rs",
+          "path": "code/rust/math/information_theory/information/local_observation.rs",
           "sha256": "493b6b411c1216479da1e264c1678d7ca070560011b6ffc53bfe116298aaae5a",
           "change_impact": "formal_witness"
         },
@@ -60,7 +60,7 @@
           "source_id": "der52_rust_check",
           "kind": "rust_check",
           "path": "code/rust/tests/spine/information.rs",
-          "sha256": "693ed1596ff91afa487553faf1889e13bd5ce1a0dd50c9823c1111663ed2bfe6",
+          "sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
           "change_impact": "formal_witness"
         }
       ],
@@ -122,7 +122,7 @@
           "source_id": "der49_dag_node",
           "kind": "dag_node",
           "path": "dag/v2/nodes/b8/der-49.json",
-          "sha256": "9c26b8afe71ba104cda60fc50431a7af6f3b8b4dfe1ed8a07515692e2093bc4c",
+          "sha256": "fe4ad1558dceda9a865b3156f0d36e964a06b530d0f26970a28f7bcabd35c735",
           "change_impact": "semantic_scope"
         },
         {
@@ -130,7 +130,7 @@
           "kind": "canonical_prose",
           "path": "dag/derivations/06_wdp/der_49_wdp_trotter_char_poly_spectral_invariance.md",
           "line_span": "1-120",
-          "sha256": "4c77a0aa7916be959239142c92a93e462f7a85106390f2df438e1a7ea712f2d8",
+          "sha256": "318cd927248728cba7326bfb30b7f9daa40b488356d398737945645273879609",
           "change_impact": "semantic_scope"
         },
         {
@@ -203,7 +203,7 @@
           "source_id": "owe3665_dag_node",
           "kind": "dag_node",
           "path": "dag/v2/nodes/a4/owe-3665.json",
-          "sha256": "d1968a7c9a5be7649e0f7f360e4eef588a674d25193cd14cea4b4870a661db88",
+          "sha256": "0a227482f7d82a6b3745d655bb7380c8bab153319c8fa67d0f507ed8faf024a8",
           "change_impact": "semantic_scope"
         },
         {
@@ -211,7 +211,7 @@
           "kind": "canonical_prose",
           "path": "dag/derivations/integration/agent2_grade_two_native_follow_up/README.md",
           "line_span": "1-60",
-          "sha256": "9ebf3d145d3928eeb998bae58c31720fd5ed033fa76227b2a9b09c83f8e64482",
+          "sha256": "6a4c7b31b44b44675852e0eae28851fbecd59fc258e758b1c914554651c12101",
           "change_impact": "semantic_scope"
         }
       ],

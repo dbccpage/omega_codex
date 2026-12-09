@@ -84,13 +84,13 @@
       "target": "test:test_wdp_layer6_suites"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
+      "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -134,7 +134,7 @@
     "N29",
     "N30"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Over Nat, WitnessedDifference.SparseChainTransportBounds bounds geometric sums, ranked branching recurrences, support by coefficient mass, sums of column costs under per-column bounds, and map and homotopy growth under supplied degree bounds. The Rust finite check evaluates the geometric sum, rank and branching majorants, and a signed coefficient-vector fixture. Matrix operator norms and tightness lie outside these declarations.",
   "statement_sha256": "9364825b2a1606c983528982d65b51ab66fa52740aebc166f7cdeb02068d088e",

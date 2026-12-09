@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ec9ea609ea94a97ea2d1316b6418cd189f74e95dfe10d0c0e110e51f613a4861",
+      "content_sha256": "8eb1f1d913edfd31c4e1ea9ac2539d679584fc04900e50ebab9682ef60887d00",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Rust result registered at DER-16371. Native Lean discharge remains open. Recovered claim (medium value): For a rational distribution x, S(x) = -sum x_i ln x_i lies in [lo, hi] with lo = -sum x_i * s_i and hi = lo + sum x_i * tail_i. Here s_i is the M-term partial sum of 2 atanh((y-1)/(y+1)) for ln x_i, and tail_i = 2|z|^(2M+1)/((2M+1)(1-z^2)) bounds the remainder. It also gives purity, power sums and a PURE/MIXED decision for a supplied spectrum. Listed in the legacy claim map tfqm_pfprust_2026-11-11/contextuality-0.map.json as contextuality-0/entropy-atanh-enclosure; main carries only a special case or weaker form (DER-179). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "e3b023ff5e6cd136756391ee0212be264dfad4c646cc1672e1ea8633f1cb72a0",

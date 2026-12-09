@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/RetentionAndRefusal.lean",
+      "file": "fm/lean/AnomalonCosmos/loose_files/RetentionAndRefusal.lean",
       "kind": "lean_decl",
       "module": "RetentionAndRefusal",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/retention_and_refusal_verification.json",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "bound_sha256": "1bde4a5a08d9298f25e455e9c4af044945fdf6ee06694b6d7effe41fef17d05a",
+      "bound_sha256": "b993fbcab5790afa3d50f7421d8daecdd32c7449b6f9011f3401133758ac350e",
       "crate": "checks_g03",
       "file": "code/rust/checks/checks_g03/tests/test_owe12_cost_replay.rs",
       "kind": "rust_check",
@@ -90,7 +90,7 @@
     "RT-06",
     "RT-12"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In a simplified horizon model (WDPWorld / HWorld) that omits Represented.World guard conditions, guarded refinement steps commute with projection at c_adm = c_ret = 0 (rt12_guarded_refinement_commutes_at_zero_adm_ret_cost); DER-19 and DER-28 establish the 4 concrete guard-discrepancy regressions, adapted 5-gate FullWDPWorld single-step and multi-step replay commutation, and exact singleton-view HWorld-to-Represented guard equivalence (embedHWorld_addView_accepted_iff), while non-singleton multi-locus prose WDP-CH01-D03 alignment remains OWED (OWE-12).",
   "statement_sha256": "fbe787f62c9ca62a4766b93c3fba2ed02625d48f845622c191821ca8b8d6e474",

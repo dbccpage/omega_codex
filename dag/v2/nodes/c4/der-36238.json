@@ -30,7 +30,7 @@
     {
       "content_sha256": "f2e8e3f4479092b508d798f1743bb904f87c069a89722aeb2964bf37688d9be2",
       "kind": "local_disk",
-      "path": "fm/lean/Reasoning/AgentFour/FiniteReaders.lean",
+      "path": "fm/lean/Derivations/Reasoning/AgentFour/FiniteReaders.lean",
       "role": "document_reference"
     },
     {
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "All successor windows of the stated twist tape are checked at k and k+1 for each k from 1 through 5. Functionality fails at k and holds at k+1 in all five cases.",
   "statement_sha256": "0b45f6032dcbaf1f082d558637b33a1f36e8957668f1f2009cac1da14111cdc2",

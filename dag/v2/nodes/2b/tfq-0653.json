@@ -39,7 +39,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -47,21 +47,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "2af15e9c21ebc9a4329c067f9f5c5742e6a37d4eefc790490c983ebf0b7bc173",
+      "content_sha256": "a589a3e2b8986a1a269849fc7a51ede882f755ad87126e1c0ff782150137eeab",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0653_wdp_sc06_belief_game_quotient_budget_transport.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c69d71ce633ad2c0b035de0a64997e9882abd0af9f38a546a922e90d29944738",
       "kind": "local_disk",
-      "path": "code/rust/wdp_standalone_calculi/calculi.rs",
+      "path": "code/rust/src/wdp_standalone_calculi/calculi.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -98,7 +97,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp sc06 belief game quotient budget transport formalizes exact relations verified by Lean theorems reach_transport, budget_transport over declared finite carriers.",
   "statement_sha256": "c046c1db8ab0028acee3510a741f76ee5075183a8432c1cb3a7f16ef99ef0f0e",

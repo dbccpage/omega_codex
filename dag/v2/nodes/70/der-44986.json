@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "lean4/Computation/LinearMachineCompiler.lean",
+      "file": "fm/lean/Math/Computation/LinearMachineCompiler.lean",
       "kind": "lean_decl",
       "module": "Computation.LinearMachineCompiler",
       "receipt_path": "dag/derivations/29_computation/evidence/lean_receipts/computation_linear_machine_compiler_verification.json",
@@ -42,7 +42,7 @@
       ]
     },
     {
-      "content_sha256": "7ab133f3b7f4e8f5e45d3871258cec9f6f054cfacb5dea2b1a020697f8ed695a",
+      "content_sha256": "c12235cb69709eff0258d9ca843fc5d1bb6c3f1eb90c35571bb3f3ddf3f6351e",
       "kind": "local_disk",
       "path": "dag/derivations/29_computation/der_44986_linear_machine_compiler.md",
       "role": "document_reference"
@@ -58,7 +58,7 @@
   "claim_role": "construction",
   "code": "COMP-LINEAR-MACHINE-COMPILER",
   "defines_terms": [],
-  "gate_status": "NEEDS_RE_REVIEW",
+  "gate_status": "APPROVED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -78,7 +78,7 @@
     "N01",
     "N21"
   ],
-  "revision": 8,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In lean4/Computation/LinearMachineCompiler.lean (core-only Lean 4.33.0, 20 public theorems, 0 with zero axioms, all within [propext, Quot.sound], zero Classical.choice, zero sorryAx): replaces the repeated-port pipeline of DER-44977 (which inherited (flag, bot, bot) from SATGraphGadgets.cnf_to_nae) with a direct strictly 3-uniform linear compiler on LocalTableau.Machine (DER-16200). Introduces three distinct constant reference wires ref0, ref1, ref2 forced equal by 4 distinct-variable signed NAE-3 clauses (refEqClauses_distinct, refEqClauses_iff), compiles every CNF clause of width 0, 1, 2, or >= 3 into distinct-variable signed NAE-3 clauses (cnfToDistinctSigned_distinct, cnfToDistinctSigned_length, cnfToDistinctSigned_iff), and pipes them through compileLinear (DER-44982) into a strictly 3-uniform, strictly linear pure monotone AllMixed hypergraph (compileLinear_length, cnfToLinearMonotone_strictlyLinear, cnfToLinearMonotone_iff, cnfToLinearMonotone_length). Over the exact finite tableau carrier BoundedTableauVar w t ((t + 1) * w + t base variables, boundedFormula_iff, boundedFormula_size), every clocked LocalTableau.Machine w with tap arity <= k compiles to compileMachineLinear m s t satisfying StrictlyLinear, exact acceptance equisatisfiability, clause count <= w + t * (w * 2^(k + 1)) + 1, max clause width <= k + 2, and exact closed-form report count (local_machine_to_strictly_linear_monotone). Scope: establishes equisatisfiability and strict linearity without asserting exact x1 witness-count parsimony across CNF Tseitin splits or settling OWE-51.",
   "statement_sha256": "92f55504b3c95e0874b1debdcc922fcfff6954fe88323eb6a8710024c95f1d04",

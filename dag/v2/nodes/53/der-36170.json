@@ -73,7 +73,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The forever program's zero- and one-fuel observations agree at [0] but step differently. Under the upstream next-step premises the program and active datum determine the next active datum.",
   "statement_sha256": "f1c4766464ff8f97b1aff04c56bf7eb259b62aef1637370db1c4be21576d1296",

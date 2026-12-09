@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "6731cb65753be770c7a6d1eb93d2f2f09423cc123583828069970d375f1829ba",
+      "content_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/Anomalon/PrimitiveDifference.lean",
+      "path": "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "content_sha256": "b2561ae0f7d7167342d4c2b57960b493c5ac76e34596afc50badc828ab3afa51",
       "kind": "local_disk",
       "path": "dag/derivations/integration/shortlist_44/README.md",
       "role": "document_reference"

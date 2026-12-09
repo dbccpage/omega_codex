@@ -30,7 +30,7 @@
     {
       "content_sha256": "034734de7ee5bb346867767447c8c6889e50522a2eab5b8baef8b7b57ca264f0",
       "kind": "local_disk",
-      "path": "fm/lean/Reasoning/AgentFour/EmptyContexts.lean",
+      "path": "fm/lean/Derivations/Reasoning/AgentFour/EmptyContexts.lean",
       "role": "document_reference"
     },
     {
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Using the original Derivation.Basic definitions, neither R2L nor R2F has a well-formed context, so every pair of natural indices is collapsed, including out-of-range indices.",
   "statement_sha256": "a07d9a7163310fb44b2979ef81b78ef65a1a17c8da7f29215bad94fa14f10b4e",

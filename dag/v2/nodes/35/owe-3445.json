@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "equal-degree-one-costs-with-distinct-degree-two-readings",
       "role": "primary",
-      "statement_sha256": "06ed2beda8057c836c11cb52439697556e6e7838bf25bf34608f21092d8cadb1",
+      "statement_sha256": "04c57617b9242e9eb7b35bc768047b27afc3e7af98ecb95104e1ca7470a9e0f7",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Graph theory",
       "review_slug": "equal-degree-one-costs-with-distinct-degree-two-readings",
       "role": "secondary",
-      "statement_sha256": "06ed2beda8057c836c11cb52439697556e6e7838bf25bf34608f21092d8cadb1",
+      "statement_sha256": "04c57617b9242e9eb7b35bc768047b27afc3e7af98ecb95104e1ca7470a9e0f7",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "d2b82c597d4156d125b2c13559123ab664d474c0b7af23b2ea7349cc40b1ddf8"
     },
     "rationale": "The cycle and filled-cycle fixtures have the same degree-one costs and distinct optional degree-two readings.",
-    "reviewed_statement_sha256": "06ed2beda8057c836c11cb52439697556e6e7838bf25bf34608f21092d8cadb1",
+    "reviewed_statement_sha256": "04c57617b9242e9eb7b35bc768047b27afc3e7af98ecb95104e1ca7470a9e0f7",
     "slug": "equal-degree-one-costs-with-distinct-degree-two-readings",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

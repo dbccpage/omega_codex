@@ -37,7 +37,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "ff1b00e7a8466aa06d3053a2db624d75e5c6ab4e09ff00a898e82fe6c9133309",
+      "bound_sha256": "e826b2660b451d5d5c8bbefb3ee0a5c74c6f81784e646b30c29f19751b2762e9",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_report_grounded_improvement_mutations.rs",
       "kind": "rust_check",
@@ -45,12 +45,12 @@
       "target": "test:test_report_grounded_improvement_mutations"
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
       "content_sha256": "09df50d1ddb7cd9bbcd6be8a0002a0c01cc93d50dea664cc975f8e368a35a0c1",
@@ -59,13 +59,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a0c230fb5cb560fb7be408e811b7070a636b30320e2352447bc8d3d279adf5cd",
+      "content_sha256": "9529208dbe1daa160234f657dd4fb03b0a1070da900a5b4878f967b884a69844",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_154_report_grounded_improvement_charged_horizon.md",
       "role": "document_reference"
@@ -107,7 +107,7 @@
   "research_map_refs": [
     "N22"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/Order/ReportGroundedImprovement.lean (core-only reconstruction of CW@15df75f:papers/000_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean and ReviewCountermodels.lean, with the charged horizon written fresh against the unelaborated Mathlib text of papers/research/source_repo_support/quantum_relational_rsi/OmegaQuantumRelationalRsi/Core.lean; layer structural obstruction (DAG layer string 3_POST_SEAL_SEPARATION_AND_RETENTION, that of the parent), no reading beyond the stated relation): for a transitive strict relation gt and a chain improving at every step below m, gt holds between any two of the first m+1 states (chain_dominates); if gt is also irreflexive and grounded in a report (invariant when either argument is replaced by a state of equal report), the reports along the chain are pairwise different (report_collision); with every report below n, no trajectory improves at every step k < n (finite_carrier_bound, no decidability needed, via pigeonhole_inj_le of OmegaCodex.ProfilePreorderAndGenerator), with the existence form under DecidableRel gt (finite_carrier_bound_exists); for every n >= 1 the capped-report relation (grounded, irreflexive and transitive by capDom_grounded, capDom_irrefl, capDom_trans) has reports below n and improves at every step k+1 < n, so n is not replaceable by n-1 (finite_carrier_bound_sharp); if every improvement strictly lowers a Nat budget B, some step k < B 0 + 1 fails (budget_horizon) and combined, some step k < min n (B 0 + 1) fails (charged_horizon), both parts of the minimum being attained (charged_horizon_sharp, carrier_binding_instance, budget_binding_instance). Task: keep improving strictly; comparison class: trajectories Nat -> S under grounded irreflexive transitive gt with reports below n (and charged to a falling budget for the horizon); cost measure: number of consecutive improving steps. Negative fixture: with one report value, gt y x := x < y on Nat and the identity trajectory is irreflexive, transitive, improves at every step and is not grounded (grounding_necessary). Differences from the source: the finite-prefix form replaces the infinite trajectory and the DecidableEq carrier list; the legacy bound k <= card is not sharp and the sharp form is k < n; every improvement is charged directly, with no purification predicate (the monotone-budget hypothesis belongs to the omitted lift_budget lemmas); no Fintype. Admissions: Lean core host, supplied state type, strict relation and report map, grounding and charging as hypotheses, report carrier {0..n-1} in Nat. OPEN/OWED: succ_is_structurally_aligned (alignment countermodel, not carried; grounding_necessary corresponds to growing_trajectory_is_not_report_grounded); the purification-event count; the statement that a finite alphabet does not bound histories is prose only.",
   "statement_sha256": "9df203802822f816bf2cd97015132308d4284170ea6d0d5a95dfd53791d43c58",
@@ -119,7 +119,7 @@
       "label": "Formal languages and automata",
       "review_slug": "finite-report-and-charged-budget-bounds-on-strict-improvement",
       "role": "primary",
-      "statement_sha256": "f856c39198f0aeacd2c9c852115f1d03ee874aa382a35c1f45be62cac10d7724",
+      "statement_sha256": "9df203802822f816bf2cd97015132308d4284170ea6d0d5a95dfd53791d43c58",
       "system": "MSC2020"
     },
     {
@@ -128,7 +128,7 @@
       "label": "Communication, information",
       "review_slug": "finite-report-and-charged-budget-bounds-on-strict-improvement",
       "role": "secondary",
-      "statement_sha256": "f856c39198f0aeacd2c9c852115f1d03ee874aa382a35c1f45be62cac10d7724",
+      "statement_sha256": "9df203802822f816bf2cd97015132308d4284170ea6d0d5a95dfd53791d43c58",
       "system": "MSC2020"
     },
     {
@@ -137,13 +137,13 @@
       "label": "Order, lattices, ordered algebraic structures",
       "review_slug": "finite-report-and-charged-budget-bounds-on-strict-improvement",
       "role": "secondary",
-      "statement_sha256": "f856c39198f0aeacd2c9c852115f1d03ee874aa382a35c1f45be62cac10d7724",
+      "statement_sha256": "9df203802822f816bf2cd97015132308d4284170ea6d0d5a95dfd53791d43c58",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Grounded strict improvements separate reports. The finite range and directly charged budget give the respective horizon bounds.",
-    "reviewed_statement_sha256": "f856c39198f0aeacd2c9c852115f1d03ee874aa382a35c1f45be62cac10d7724",
+    "reviewed_statement_sha256": "9df203802822f816bf2cd97015132308d4284170ea6d0d5a95dfd53791d43c58",
     "slug": "finite-report-and-charged-budget-bounds-on-strict-improvement",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

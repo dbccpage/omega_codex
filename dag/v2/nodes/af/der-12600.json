@@ -51,11 +51,10 @@
       "target": "test:test_rational_boost_group"
     },
     {
-      "bound_sha256": "e96e985682c01a86de9d3c7567d319895b662a8b295fc60cc23aa4aff3862ed5",
+      "bound_sha256": "7c09c0546e8547d85ba4ff96f27d80114c5801102247dc4824a689076080460b",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_rational_boost_group_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_rational_boost_group_mutations.json",
       "role": "rust_check",
       "target": "test:test_rational_boost_group_mutations"
     },
@@ -66,7 +65,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "386ef87012f43edc2a809efce66c5abacf569c0a468658604445d5a0a6a7c6bd",
+      "content_sha256": "62b96b57dc23265442abd22c3f7afdc2511fa0e76d77ce0343ecf8f3724595e8",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/rational_boost_group/README.md",
       "role": "document_reference"
@@ -100,7 +99,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/RationalBoostGroup.lean (imports RationalLorentzBoost, DER-9708; constructive rationals of FiniteHermitianization; c = 1; Milestone 6 sub-derivation 1). With the boost form (t, x) -> (a t - b x, a x - b t) and the normalization a^2 - b^2 = 1 supplied as terms (OWE-10600): (1) applying (c, d) then (a, b) is the boost with coefficients (ac + bd, ad + bc) (boost_comp); the normalization factor multiplies, so normalized pairs are closed (compose_norm, normalized_compose); composition is commutative and associative, (1, 0) is the identity, and (a, -b) is normalized and undoes (a, b) on every displacement (compose_comm, compose_assoc, boost_identity, compose_inverse, boost_inverse). (2) The Doppler factor k = a + b multiplies under composition (doppler_compose); for a normalized pair k(a - b) = 1, so k is nonzero and a - b = 1/k (doppler_times_conjugate, doppler_ne_zero, conjugate_eq_inv). (3) Every nonzero rational k gives the normalized pair ((k + 1/k)/2, (k - 1/k)/2) with Doppler factor k, and every normalized pair is that pair for its own k (fromDoppler_normalized, fromDoppler_doppler, eq_fromDoppler, doppler_injective): the normalized rational boosts are the multiplicative group of nonzero rationals, with composition read as multiplication of k. (4) Positive k gives positive a (time direction kept) and positive factors are closed under composition (fromDoppler_time_positive, doppler_compose_pos). (5) The 3/5 boost of DER-9708 has k = 2, and composed with itself gives (17/8, 15/8), speed 15/17 (three_fifths_doppler, three_fifths_twice). A Rust mirror finds every normalized pair in lowest terms with denominator at most 24 and numerators at most 80 by integer search, independently of the k formula, and checks on it the faithful k label, the group laws, the composite map against applying both maps on a rational grid, exact velocity addition v12 (1 + v1 v2) = v1 + v2, and negative controls. Not derived here: the interval, the clock law, the value of c, or why boosts are linear; the converse (positive a forces positive k) is checked in Rust only; eight statement mutations fail to compile.",
   "statement_sha256": "5015e4249734ed5168b75fbb38f70a90eadcd9d4253dcd21faeb508a44f5a6e6",
@@ -112,7 +111,7 @@
       "label": "Special relativity",
       "review_slug": "normalized-rational-boosts-classified-by-doppler-factors",
       "role": "primary",
-      "statement_sha256": "29f54f9daa39935397c790ac2a52878f940cdf1172563c9a7b87878a4ada1c50",
+      "statement_sha256": "5015e4249734ed5168b75fbb38f70a90eadcd9d4253dcd21faeb508a44f5a6e6",
       "system": "PhySH"
     },
     {
@@ -121,7 +120,7 @@
       "label": "Group theory and generalizations",
       "review_slug": "normalized-rational-boosts-classified-by-doppler-factors",
       "role": "secondary",
-      "statement_sha256": "29f54f9daa39935397c790ac2a52878f940cdf1172563c9a7b87878a4ada1c50",
+      "statement_sha256": "5015e4249734ed5168b75fbb38f70a90eadcd9d4253dcd21faeb508a44f5a6e6",
       "system": "MSC2020"
     },
     {
@@ -130,13 +129,13 @@
       "label": "Ordered fields",
       "review_slug": "normalized-rational-boosts-classified-by-doppler-factors",
       "role": "secondary",
-      "statement_sha256": "29f54f9daa39935397c790ac2a52878f940cdf1172563c9a7b87878a4ada1c50",
+      "statement_sha256": "5015e4249734ed5168b75fbb38f70a90eadcd9d4253dcd21faeb508a44f5a6e6",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Nonzero rational factors give a bijection preserving composition through multiplication. Positive factors give the stated time-orientation restriction.",
-    "reviewed_statement_sha256": "29f54f9daa39935397c790ac2a52878f940cdf1172563c9a7b87878a4ada1c50",
+    "reviewed_statement_sha256": "5015e4249734ed5168b75fbb38f70a90eadcd9d4253dcd21faeb508a44f5a6e6",
     "slug": "normalized-rational-boosts-classified-by-doppler-factors",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

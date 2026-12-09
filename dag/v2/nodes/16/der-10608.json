@@ -33,15 +33,15 @@
       ]
     },
     {
-      "content_sha256": "5e05ebaa7d9c4fcb6483618275e5d7a844935a31375505161cf28bb9531014cf",
+      "content_sha256": "b001a0dd5b9cdf1662165fc8dd767bebf497006ea6cbd846006cdaa43354ae63",
       "kind": "local_disk",
-      "path": "atlas/papers/004_cognitive_warfare_and_limits_of_knowing/when_a_joint_ban_leaves_every_panel_split/CAND-03_constrained_observer_completion_hierarchy.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/239_when_a_joint_ban_leaves_every_panel_split/CAND-03_constrained_observer_completion_hierarchy.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "f94b36377db4874c84d3d01ac159cfce1f3315780d128dd54c8f2262459efa65",
       "kind": "local_disk",
-      "path": "atlas/papers/004_cognitive_warfare_and_limits_of_knowing/institutional_darkening/paper_claim_ledger.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_darkening/paper_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -49,7 +49,7 @@
   "claim_role": "characterization",
   "code": "CW-OBSERVER-COMPLETION",
   "defines_terms": [],
-  "gate_status": "NEEDS_RE_REVIEW",
+  "gate_status": "APPROVED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -63,7 +63,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "A decoder on the supplied case list exists exactly when the panel covers every target-distinct pair tied by the initial report. A permitted tree agrees on states with equal allowed replies. Witnesses include a Boolean (0,1,1) bundle ban, a four-world unit-cost path of two with all three identities required in every decoding support, and disjoint joint supports with equal full coordinate marginals. Path and union billing are separate contracts. The general six-optimizer hierarchy and solver validation have separate argument and execution evidence.",
   "statement_sha256": "64f058c99085a0442f2d0437d8ae8577667b3d6fd46c50a62950efa6fafbd496",

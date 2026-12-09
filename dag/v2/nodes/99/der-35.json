@@ -58,12 +58,12 @@
       "target": "test:test_wdp_earlier_layers_suites"
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "f3b6e5cacc749db2de70fcf95f3788f999ddbcca71fd1bea603b2a97fcdbe6a0",
@@ -72,13 +72,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
+      "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -122,7 +122,7 @@
     "N18",
     "N19"
   ],
-  "revision": 5,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/RelationalRetention.lean, establishes report-respecting strong bisimulation closure under identity, converse, and relational composition (identity_bisimulation, converse_bisimulation, composite_bisimulation, bisimilar_refl, bisimilar_symm, bisimilar_trans, greatest_bisimulation), quotient transition representative independence and unique comparison factorization from any equivalence bisimulation (quotient_successor_representative_independence, quotient_step_from_representative, comparison_unique), descending approximation refinement and stabilization to Bisimilar (refinement_fixed_point_is_bisimulation, refinement_fixed_point_below_bisimilar, refinement_preserves_equivalence, approximation_equivalence, bisimilar_below_approximation, stabilized_approximation_iff_bisimilar), and generated reachability acyclicity vs. swapping-symmetry orientation obstruction (reachability_strict_iff_acyclic, cycle_refutes_any_strict_extension, swapping_symmetry_forbids_asymmetric_pair).",
   "statement_sha256": "71f6558a0b786b8de4b69e0513a0fc88a79fe5b48df7c9df79c690d9253867cc",
@@ -134,7 +134,7 @@
       "label": "Formal languages and automata",
       "review_slug": "greatest-bisimulation-quotient-and-refinement",
       "role": "primary",
-      "statement_sha256": "29bb2c420e600e78e441b32e371fb32183d341ff434754d53ea8b7eb095decc0",
+      "statement_sha256": "71f6558a0b786b8de4b69e0513a0fc88a79fe5b48df7c9df79c690d9253867cc",
       "system": "MSC2020"
     },
     {
@@ -143,7 +143,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "greatest-bisimulation-quotient-and-refinement",
       "role": "secondary",
-      "statement_sha256": "29bb2c420e600e78e441b32e371fb32183d341ff434754d53ea8b7eb095decc0",
+      "statement_sha256": "71f6558a0b786b8de4b69e0513a0fc88a79fe5b48df7c9df79c690d9253867cc",
       "system": "MSC2020"
     },
     {
@@ -152,13 +152,13 @@
       "label": "Order, lattices, ordered algebraic structures",
       "review_slug": "greatest-bisimulation-quotient-and-refinement",
       "role": "secondary",
-      "statement_sha256": "29bb2c420e600e78e441b32e371fb32183d341ff434754d53ea8b7eb095decc0",
+      "statement_sha256": "71f6558a0b786b8de4b69e0513a0fc88a79fe5b48df7c9df79c690d9253867cc",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The greatest report-respecting bisimulation gives a quotient and a comparison factorization. The registration includes stabilization of refinement and distinct results about reachability and swapping symmetry.",
-    "reviewed_statement_sha256": "29bb2c420e600e78e441b32e371fb32183d341ff434754d53ea8b7eb095decc0",
+    "reviewed_statement_sha256": "71f6558a0b786b8de4b69e0513a0fc88a79fe5b48df7c9df79c690d9253867cc",
     "slug": "greatest-bisimulation-quotient-and-refinement",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

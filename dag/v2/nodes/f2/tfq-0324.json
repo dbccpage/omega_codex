@@ -30,7 +30,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -44,21 +44,20 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "629eb75c4c6519be520ab94462fb2808b86535e3b14f92894083a0ddf082c8f5",
+      "content_sha256": "29df3371ce3724aef7f585843b9a844a38878830e21c05d8bfeec88bb40dc561",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/tfq_0324_fiber_preserving_descended_map_vs_selected_representative.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ae6047d776c432ed6ef6817f6384dd3be83b1c0f698f7aaa9f50935fd0770e7d",
       "kind": "local_disk",
-      "path": "code/rust/po/core_types.rs",
+      "path": "code/rust/src/po/core_types.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -95,7 +94,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "A function f : X -> Y descends to the quotient X/~ if and only if f is constant on every equivalence class (FiberConstant).",
   "statement_sha256": "c44d938e2d338d8fdf2b6173a6b8359ff2d11147a1af3681469ccdf2a0cee97f",

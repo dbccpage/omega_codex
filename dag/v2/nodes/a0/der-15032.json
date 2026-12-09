@@ -8,7 +8,7 @@
       "file": "fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LorentzSprinklingObstruction",
-      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.compat-4.33.json",
+      "receipt_path": "dag/derivations/08_spine/evidence/lean_receipts/wdp_lorentz_sprinkling_obstruction_verification.json",
       "role": "primary_lean_proof",
       "source_sha256": "fc00b1b91546d06125643c02bfdd8284d3e28bea2b8745e004e0a47a9bf1df24",
       "theorems": [
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "bound_sha256": "b83a7cb76d237d227b97a860c1a10991c33513f39fa7d3eaa484eb680216a8e9",
+      "bound_sha256": "39643bd81cf5fc52db1086cfef7709cee149443484a7b2df6fcfcde8d72b9384",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_lorentz_sprinkling_obstruction.rs",
       "kind": "rust_check",
@@ -58,11 +58,10 @@
       "target": "test:test_lorentz_sprinkling_obstruction"
     },
     {
-      "bound_sha256": "c639e030f1d7285bb5ce7af03f6398670c268553996f8b72df2937d3652d5722",
+      "bound_sha256": "7e82bb71c983cf2b9cb258881e0e4d79ac029466cbf142dceaf8b2a5dec942c4",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lorentz_sprinkling_obstruction_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_lorentz_sprinkling_obstruction_mutations.json",
       "role": "rust_check",
       "target": "test:test_lorentz_sprinkling_obstruction_mutations"
     },
@@ -73,7 +72,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "e4abad14b58dee0a3d592db39e6d440f74fea53b51ce1e69932c2aff3c688aa6",
+      "content_sha256": "4bbd9e8a7859d279314c105d9eabd33e8ad4042f00b5483264903cc0b257434c",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_15032_uniform_grid_sprinkling.md",
       "role": "document_reference"
@@ -106,7 +105,7 @@
     "N25",
     "RT-07"
   ],
-  "revision": 5,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/LorentzSprinklingObstruction.lean (Wave 1 Test 2, claim_version v1; imports WitnessedDifference.CausalOrder and WitnessedDifference.MyrheimMeyer; declared equal tuple weight term (A * B)^(-N) on (Fin A x Fin B)^N with identical-site ties counted as 0; dependencies within propext and Quot.sound): defines finite-tuple meanR, meanSqR, and tailFrac and certifies for all A, B, N >= 2 exact mean p_{A,B} = ((A + 1)(B + 1) - 4) / (2 A B) (meanR_eq_pGrid; p_{2,2} = 5/8, square bias |p_{M,M} - 1/2| <= 1/M: pGrid_square_bias_bound), exact overlap covariance gamma_{A,B} = (A^2 - 1)(B^2 - 1) / (36 A^2 B^2), exact second moment decomposition meanSqR = p^2 + V_{A,B,N} with V_{A,B,N} = (2 p(1 - p) + 4(N - 2) gamma) / (N(N - 1)) (meanSqR_eq_pGrid_sq_add_varGrid; witnesses (2,2,3) -> 5/8, 1/64, 17/192 and (2,3,4) -> 2/3, 1/54, 4/81: grid_moments_concrete_witnesses), uniform variance bounds V_{A,B,N} <= (2 N + 5)/(18 N(N - 1)) <= 1/(2 N) sharp at N = 2 (varGrid_uniform_bounds, varGrid_sharp_at_N2), and finite Chebyshev tail tailFrac <= min(1, V_{A,B,N} / eps^2) (tailFrac_chebyshev_bound); and separates exact tuple pushforward order preservation at every k > 0 (boost_pushforward_preserves_tuple_hatR) from boosted-grid resampling A = max(1, floor(k M)), B = max(1, floor(M / k)) with B = 1 collapse p_{A,1} = 1 - 1/A, r_{A,1} = 1 for k >= M (boosted_grid_resampling_and_collapse). Independently confirmed by exhaustive Rust tuple enumeration on (2,2,3) (64 tuples) and (2,3,4) (1,296 tuples) plus three killed tie/covariance mutations.",
   "statement_sha256": "3c118cb19effdcc1c690ccd38e5f792775c578e1d195e735e10948b92180ef9e",
@@ -118,7 +117,7 @@
       "label": "Statistics",
       "review_slug": "uniform-grid-ordering-statistic-moments-and-boost-resampling-contrast",
       "role": "primary",
-      "statement_sha256": "e37f135629dfa2e5f12fa092bbd6bb08d4364ecebc6a526a350714dbc8f78228",
+      "statement_sha256": "3c118cb19effdcc1c690ccd38e5f792775c578e1d195e735e10948b92180ef9e",
       "system": "MSC2020"
     },
     {
@@ -127,7 +126,7 @@
       "label": "Probability theory and stochastic processes",
       "review_slug": "uniform-grid-ordering-statistic-moments-and-boost-resampling-contrast",
       "role": "secondary",
-      "statement_sha256": "e37f135629dfa2e5f12fa092bbd6bb08d4364ecebc6a526a350714dbc8f78228",
+      "statement_sha256": "3c118cb19effdcc1c690ccd38e5f792775c578e1d195e735e10948b92180ef9e",
       "system": "MSC2020"
     },
     {
@@ -136,13 +135,13 @@
       "label": "Special relativity",
       "review_slug": "uniform-grid-ordering-statistic-moments-and-boost-resampling-contrast",
       "role": "secondary",
-      "statement_sha256": "e37f135629dfa2e5f12fa092bbd6bb08d4364ecebc6a526a350714dbc8f78228",
+      "statement_sha256": "3c118cb19effdcc1c690ccd38e5f792775c578e1d195e735e10948b92180ef9e",
       "system": "PhySH"
     }
   ],
   "taxonomy_review": {
     "rationale": "On equally weighted finite tuples the mean, covariance, variance and tail bounds are exact. Boost pushforward preserves tuple order, and grid resampling has a separate collapse regime.",
-    "reviewed_statement_sha256": "e37f135629dfa2e5f12fa092bbd6bb08d4364ecebc6a526a350714dbc8f78228",
+    "reviewed_statement_sha256": "3c118cb19effdcc1c690ccd38e5f792775c578e1d195e735e10948b92180ef9e",
     "slug": "uniform-grid-ordering-statistic-moments-and-boost-resampling-contrast",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

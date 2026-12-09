@@ -26,7 +26,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -34,21 +34,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a8f5744c2f9a56abdf11e14b434006d8362133a9eba69337e041ce1cbb62f96d",
+      "content_sha256": "17981dd61b1d5b65fb60139ba489aa609cfeff96968ea3de3316e50e9c2392b9",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/tfq_0614_po001_coboundary_curvature_duality_prime_triad.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "77a0bee5e5325feb75256f45f9af6e9887dd990bde6cb328d9348b00502f478b",
       "kind": "local_disk",
-      "path": "code/rust/po/dual_certifier.rs",
+      "path": "code/rust/src/po/dual_certifier.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -85,7 +84,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Curvature accumulation along chains is monotonic under extension; if a chain prefix breaches budget B, the full chain exceeds B (early halting soundness).",
   "statement_sha256": "cb36883e43c80f6cdb7065609f13a4778b138001e731680dc1457baf20a27e62",

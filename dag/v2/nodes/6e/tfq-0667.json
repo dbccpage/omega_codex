@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/EmpiricalRepair.lean",
+      "file": "fm/lean/AnomalonCosmos/loose_files/EmpiricalRepair.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.EmpiricalRepair",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_empirical_repair_verification.json",
@@ -33,7 +33,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -41,21 +41,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e943ea0c6fd17711b9e619da1a911488b24c6c23806b06f119b8a7e2f7b3cc03",
+      "content_sha256": "7d7474f15fbd5e35e257b9d57acb534aba33d7cd56c4c735a0abf760ba7f932c",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0667_wdp_sc20_empirical_repair_integer_primal_dual_duality.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "c69d71ce633ad2c0b035de0a64997e9882abd0af9f38a546a922e90d29944738",
       "kind": "local_disk",
-      "path": "code/rust/wdp_standalone_calculi/calculi.rs",
+      "path": "code/rust/src/wdp_standalone_calculi/calculi.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -97,7 +96,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp sc20 empirical repair integer primal dual duality formalizes exact relations verified by Lean theorems sum_add, sum_mul over declared finite carriers.",
   "statement_sha256": "4aaeefc00dfb9436e751b396b0998c66c15621ed48c7c9bc72fc70324af4c857",

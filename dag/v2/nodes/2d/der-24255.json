@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/FiniteProductObligations.lean",
+      "file": "fm/lean/Derivations/Reasoning/FiniteProductObligations.lean",
       "kind": "lean_decl",
       "module": "Reasoning.FiniteProductObligations",
       "receipt_path": "dag/derivations/integration/agent3_grade_one/FiniteProductObligations.replay-2026-11-24.json",
@@ -24,7 +24,7 @@
       "target": "bin:check_finite_product_fixtures"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -36,7 +36,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "b69e9e6ebefd0e39d1536b708c5a9358b7e1ea1762b8e1cc5604be6e4ca39856",
+      "content_sha256": "42c42beb190a48cfde6149353464c7d2415b4d5b52b744e45f8a2f652e6d3cd3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/finite_product_fixtures.sha256",
       "role": "document_reference"
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For every edge word and vertex labelling of the chord square, the Lean function generated from the supplied TSV netlist equals the output bits of the authored network by definitional equality.",
   "statement_sha256": "8a8f0636e8e6fc856168542cdd6a43513af8cc778e7bf640a9aac1dcef5bc005",

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3DischargeSecond.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3DischargeSecond.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3DischargeSecond",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_discharge_second.json",
@@ -32,7 +32,7 @@
       "target": "test:h3_discharge_second"
     },
     {
-      "content_sha256": "2f6c464f48075ea44ae6f9c0c85fbc9d146e3fdac5d6f50428a124951a087bfe",
+      "content_sha256": "8a5b2aae58c2e82bebae858de0823c0a09ae1a837519a8158db6e8d062ad2289",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9304_second.md",
       "role": "document_reference"
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On the second pin carrier, one rename does not return the start and two renames do, and the size is unchanged under the swap. On the concrete step, terms plus assertions minus the size of what is given equals 1, destroyed is 0, and the class count does not fall. The swap keeps that difference. Task: compare that one step with the size of what is given. Comparison class: the concrete state and its one added assertion. Cost: the size difference. Historical helper declarations are not restated one by one.",
   "statement_sha256": "82b80beb48e89fabf38d7f65b4ba6cb9247b52c0f33943c815d5a6fe242bfd77",

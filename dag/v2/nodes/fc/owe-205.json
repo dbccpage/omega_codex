@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "588346150b71757269685212b48f0068c43a56356aa000cff505ea0c2ecb0c06",
+      "content_sha256": "7a92c416873ae646b24f2a4d81593268d148735e89e7dd6b0ac5c71af57f0ba4",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9128_lggr_i_f4_product_of_experts.md",
       "role": "document_reference"

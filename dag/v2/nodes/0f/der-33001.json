@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/GradeTwo/RouteBridges.lean",
+      "file": "fm/lean/Derivations/Reasoning/GradeTwo/RouteBridges.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeTwo.RouteBridges",
       "receipt_path": "dag/derivations/integration/grade2_agent3/RouteBridges.replay-2026-11-24.json",
@@ -17,15 +17,15 @@
       ]
     },
     {
-      "content_sha256": "a16430f15dbab6b918ba0067f9a998950b27e580dc0c1855517b3a43928fa114",
+      "content_sha256": "653bbbd80e2dab6d7f8948a99ccdd345aab389e311af16b04a5bd5721babba8c",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade2_agent3/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7e236c1733356c34f65aafd79a47bf78f4a2a4c9eb1b13fb67266063764f8d79",
+      "content_sha256": "22fcce9a754950721bc56674fef83ff3910b73d73f8919c6bd576f6e28500d60",
       "kind": "local_disk",
-      "path": "fm/lean/CoupledRelationalProjectors.lean",
+      "path": "fm/lean/Math/Tfqm/CoupledRelationalProjectors.lean",
       "role": "document_reference"
     }
   ],

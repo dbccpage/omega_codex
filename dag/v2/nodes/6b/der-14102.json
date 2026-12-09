@@ -47,7 +47,7 @@
       ]
     },
     {
-      "bound_sha256": "1f5fabe47db03fd1959ecb4e945a1dadff17da45210ca5c535eda4e018bec637",
+      "bound_sha256": "9a5ae850a0178e0fc8bb42dfb0fdd85c9b604d7484925f55dbf1afaaf038f4e8",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_left_tail_stage1.rs",
       "kind": "rust_check",
@@ -55,7 +55,7 @@
       "target": "test:test_left_tail_stage1"
     },
     {
-      "bound_sha256": "cf718755a00103766c6b0d17947ffe5b2bf3ad643e45e71a49856baac4c0b266",
+      "bound_sha256": "5fdea97bd8f9d6e2e99a2935a2c391ce6d3b698077112ce3cd72bbad26558873",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_left_tail_stage1_mutations.rs",
       "kind": "rust_check",
@@ -69,7 +69,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "42d3c3405e1b7f138cfacb96fd5e106f2ad5354588684a238b873562da441fe4",
+      "content_sha256": "d980585a123010ebb9c52dba3bc169d7370b26e29842f9b78607d6c3fbad34f1",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14100_left_tail_stage1.md",
       "role": "document_reference"
@@ -103,7 +103,7 @@
     "N05",
     "N14"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/ChoicePrinciplePrices.lean (formal distinction and structural obstruction only; imports OrientationPrice; dependencies within propext and Quot.sound): BinarySelection implies UniqueChoice and UniqueChoiceBool (binarySelection_implies_uniqueChoiceBool), and U0FamilySection directly implies UniqueChoice by padding {y : Y // R i y} with a Bool flip coordinate (u0FamilySection_implies_uniqueChoice), collapsing BinarySelection <-> UniqueChoice and U0FamilySection to BinarySelection <-> U0FamilySection (binarySelection_iff_u0FamilySection) and matching pointed FamilyOrientation (familyOrientation_iff_binarySelection). UniqueChoiceBool matches PartialTests (partialTests_iff_uniqueChoiceBool) and supplies a uniform Bool equality test across any family of two-element fibres without EM or WLEM (uniqueChoiceBool_uniform_twoFibre_eqb). Pointed initiality Initial (orient p a) matches Nonempty (DecidableEq p.H) (pointed_initial_iff_decidableEq) alongside u0_decidableEq_schema_iff_uniqueChoiceBool and carrier_decidableEq_schema_iff_boolComp (scoped separately from OWE-45, discharged by DER-403); observer cotransitivity matches WLEM (observer_cotransitivity_iff_wlem), observer zero-stability matches DNE (observer_stability_iff_dne), and unrestricted RelUndone totality across arbitrary transition systems matches EM (undone_totality_schema_iff_em), while enumerated finite reachability is decidable via relUndone_decidable_of_enumerated and OWE-36's concrete PairExcessCost four-change decision procedure remains open. For Z/2-actions, equivariant single-valued graphs force equivariant unique selectors on Fin n unconditionally (z2_graph_equivariant_unique, z2_finiteSource_uniqueChoice) whereas arbitrary triv X sources into finite target Bool cost UniqueChoiceBool (z2_finiteTarget_choice_iff_uniqueChoiceBool); global equivariant selectors and Z2U0Bundle sections fail on triv Unit -> flip Bool and Quot SameFlip -> flip Bool (z2_flip_no_global_selector, z2_bundle_global_section_refuted, z2_quotient_modulo_flip_obstruction) while Kripke-Joyal cover lifting holds (z2_cover_lift_holds). External host non-derivability transfer remains open in OWE-200.",
   "statement_sha256": "110edddea3ac4b7b542fff44e9765cb776eb4a3d8fa08278c468d4aec97bab9f",
@@ -115,7 +115,7 @@
       "label": "Proof theory and constructive mathematics",
       "review_slug": "choice-and-decision-terms-for-family-orientation-and-observer-laws",
       "role": "primary",
-      "statement_sha256": "a3051a82a2b2eeb729425bcb2645ec85e44f8cf9790e339d32becc14940fb342",
+      "statement_sha256": "110edddea3ac4b7b542fff44e9765cb776eb4a3d8fa08278c468d4aec97bab9f",
       "system": "MSC2020"
     },
     {
@@ -124,7 +124,7 @@
       "label": "General logic",
       "review_slug": "choice-and-decision-terms-for-family-orientation-and-observer-laws",
       "role": "secondary",
-      "statement_sha256": "a3051a82a2b2eeb729425bcb2645ec85e44f8cf9790e339d32becc14940fb342",
+      "statement_sha256": "110edddea3ac4b7b542fff44e9765cb776eb4a3d8fa08278c468d4aec97bab9f",
       "system": "MSC2020"
     },
     {
@@ -133,13 +133,13 @@
       "label": "Type theory",
       "review_slug": "choice-and-decision-terms-for-family-orientation-and-observer-laws",
       "role": "secondary",
-      "statement_sha256": "a3051a82a2b2eeb729425bcb2645ec85e44f8cf9790e339d32becc14940fb342",
+      "statement_sha256": "110edddea3ac4b7b542fff44e9765cb776eb4a3d8fa08278c468d4aec97bab9f",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Binary selection, uniform sections and the stated decidable-equality and observer schemas have explicit equivalences. The two-valued actions separate local lifts from global selectors.",
-    "reviewed_statement_sha256": "a3051a82a2b2eeb729425bcb2645ec85e44f8cf9790e339d32becc14940fb342",
+    "reviewed_statement_sha256": "110edddea3ac4b7b542fff44e9765cb776eb4a3d8fa08278c468d4aec97bab9f",
     "slug": "choice-and-decision-terms-for-family-orientation-and-observer-laws",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -167,7 +167,7 @@
       "target": "test:test_shadow_descent"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -306,7 +306,7 @@
     "N31",
     "N33"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/ShadowPhaseBlindDescent.lean (core-only reconstruction of TFQM@127b151:dag/derivations/09_finite_hilbert/sources/qm_122_finite_hilbert_boundary_from_primitive_difference.md, dag/derivations/08_l1_to_l2/sources/qm_020_born_normalization_and_conditional_hilbert_lift.md, tfq_0300_descent_compatible_maps_stay_row_sparse.md, tfq_0302_phase_averaged_shadow_under_declared_phases.md, dag/derivations/11_finite_qm_dynamics/tfq_0248_finite_history_decoherence_matrix.md, dag/derivations/16_finite_qm_structure/sources/qm_043_gellmann_hartle_cochain_decoherence.md, finite_quantum_foundations_proofs.md sections 3.3 and 3.4, code/rust/src/finite_probability/classical_instrument.rs, and of PFP@8050c66:code/rust/core_quantum_physics/src/phase_blind_quotient.rs, phase_averaged_shadow.rs, population_shadow.rs, core_finite_probability/src/classical_instrument.rs and signed_representation.rs, core_wdp/src/stochastic_package.rs with their tests; layer structural obstruction for the descent statements and formal distinction for the fixtures, no physical reading): Row-sparse descent. For an Int matrix M the squared report u -> (M u)_j^2 is a function of the input squares exactly when every row of M has at most one nonzero entry (descendsSq_iff_rowSparse); over Z[i] with the norm readout the same holds (descendsG_iff_rowSparseG), and the test pairs need the i twist (i_twist_needed); the Hadamard map [[1,1],[1,-1]] sends the equal-square inputs (1,1), (1,-1) to squares (4,0), (0,4) (hadamard_not_descends). The normalised report, with denominators cleared and the zero vector kept as its own point, descends exactly for row-sparse maps (descendsRay_iff_rowSparse); without the zero point [[1,1],[1,1]] descends and is not row-sparse (onesMat_descendsCross_not_rowSparse). Population kernels: diagonal inputs go through popK M = (M_ji^2) (population_action); popK(BA) = popK B popK A when A has one nonzero per column (popK_mul_of_colSparse), and fails for H (popK H popK H = 2 popK H, popK(H^2) = 4 I) and for the rotation [[3,-4],[4,3]] then its transpose ([[337,288],[288,337]] against 625 I) (hadamard_population_composition_fails, rotation_population_composition_fails). Phase averages: summing (sum_j s_j A_j)^2 over all 2^n sign vectors gives 2^n sum_j A_j^2 (rademacher_sign_average); for any list G of unit Gaussian integers with zero sum, the sum of |sum_j g_j a_j|^2 over all |G|^n phase vectors is |G|^n sum_j |a_j|^2 (phase_average_readout, phase_average_inner_product), and the conjugation average of a matrix keeps its diagonal and kills every off-diagonal entry (phase_average_dephases), covering {1,-1} and {1,i,-1,-i}; a single common phase keeps the cross term (196 against 100 at amplitudes (3,4)), and the trivial list does not dephase (correlated_phase_keeps_cross_terms). l1: ||x+y||_1 = ||x||_1 + ||y||_1 iff x_i y_i >= 0 for all i (l1_additive_iff); a nonnegative matrix with column sums d has ||T x||_1 <= d ||x||_1 on signed vectors (stochastic_l1_contraction), strictly for the averaging kernel on (1,-1) (averaging_kernel_strict). Decoherence: for a Hermitian D over Z[i] and Int weights c, sum_jk c_j c_k D_jk is real and exceeds sum_j c_j^2 D_jj by twice the upper sum of c_j c_k Re D_jk (coarse_grain_residual); Re D_jk = 0 off the diagonal makes every coarse-graining additive (weak_decoherence_additive); the Gaussian product identity (i b)(i b') = -b b', nonzero for b, b' != 0, behind the tensor example is stated (weak_decoherence_not_tensor_stable), with no decoherence matrix or Kronecker product formed. Classical instruments: forgetting outcomes commutes with nonadaptive composition, U(L o K) = U(L) U(K) in the column convention (forget_law); a local instrument with column mass d keeps the other marginal (local_instrument_keeps_marginal); the source adaptive fixture differs from each declared continuation (adaptive_differs_from_each_continuation), and a labelled reset followed by outcome-controlled preparation gives the identity, which no matrix L reaches as L U(K) (adaptive_not_of_product_form); postselection changes the marginal (2,1)/3 against (3,3)/6 (postselection_changes_marginal). Mixtures: for any Int matrix T with column sums d, the product weights prod_j T(f j, j) over all functions f sum to d^n (funWeight_total) and their f-mixture reproduces T times d^(n-1) (mixture_of_functions_general), the cleared form of T = sum_f w_f P_f for every size n. Signed hidden models: a signed transfer matrix descends to a map on report blocks iff it is lumpable (descends_iff_lumpable, no representative map assumed; the report map lumpT uses the first member of each hit block), and to a report map with nonnegative transitions iff it is lumpable with nonnegative block row sums (descends_markov_iff); for a signed instrument whose outcomes are lumpable with nonnegative block row sums and whose hidden rows have mass d, each outcome descends to lumpT, the forgotten report map is nonnegative and has row mass d on every hit block (quotient_forgetting_markov); the column shear [[2,1],[-1,0]] preserves mass and has column sums 1 but sends e_0 to (2,-1) (column_shear_mass_not_stochastic); |sum_i w_i f_i| <= B (sum w + 2 N) with N the negative mass (signed_expectation_bound), with a non-lumpable and a fair-report signed fixture (badLump_not_lumpable, signed_hidden_fair_report). Normalisation fibres: nonnegative vectors with nonzero totals have equal normalised reports iff they are positive multiples (normalisation_fibres_are_rays); equal totals force equality (same_normalisation_same_total); |psi| = |phi| over Z[i] iff psi is phi times a unit factor, stated in cleared form (same_norm_iff_unit_factor). Rust (code/rust/src/checks/checks_g06/src/bin/check_shadow_descent.rs, exact rationals and Gaussian rationals, FINITE_COMPUTATION): the Hadamard unitary channel and the completely depolarising channel (the source pair) and Hadamard then dephasing share the population shadow J/2 and act differently; the shadow is the Choi diagonal and depends on the basis; the composition defect 337/288 over 625; the measure-and-prepare lift with Kraus sqrt(K(j|i)) |j><i| for K = (9/25, 16/25 | 0, 1), the Choi-diagonal lift of a general 3 x 3 kernel (diagonal Choi matrix tested PSD exactly, partial trace I), the lift tensored with id_2 (Choi PSD, trace preserving) against the signed column shear tensored with id_2 (not CP); amplitude damping with decay probability 16/25 sends the diagonal (1,-1) of Z to (9/25,-9/25); l1 contraction on 125 signed vectors; mu2 and mu4 averages dephase for n = 1..3; the diagonal map is a bimodule map over diagonal matrices and self-adjoint for the trace pairing; the decoherence functional fixture D = [[2,1],[1,3]], residual 2, positivity through A = sum_j conj(z_j) C_j, and the completeness-premise countermodel with diagonal sum 3; (1/4,3/4) has no Gaussian preimage, (1/3,2/3) has a Gaussian preimage and none in Q^2; eight refusals (leaky Kraus family, signed kernel lifts, float entry, non-unit phase, forged shadow, trivial-group dephasing claim, non-probability vector). Admissions: S0_lean_core_host; chosen carriers (Int and ClassicalCorner.GaussInt, hand-written finite sums), rational data only after clearing denominators, declared sector basis, quadratic readout, declared phase list, declared report map. OPEN/OWED, not carried: descent through the normalised ray over Z[i]; the weak-decoherence tensor example on decoherence matrices with its composite residual -2 b b'; the Haar phase average; that dephasing holds only when the phase list separates coordinates; that medium decoherence is the least tensor-stable condition; stochastic left inverses only for permutations at general n; classical instrument word laws beyond ClassicalPackage; any real or complex version.",
   "statement_sha256": "c17d14596a4abef6991106a19a2ea28a999b42c1875f0081fd6233381dddb668",
@@ -318,7 +318,7 @@
       "label": "Quantum correlations, foundations & formalism",
       "review_slug": "row-sparse-phase-blind-descent-and-finite-phase-averaging",
       "role": "primary",
-      "statement_sha256": "04b7fd175f8ce4288d3f73fb0fbcf8428eb2bdca9c7c6eb6c00cf70a0f050b21",
+      "statement_sha256": "c17d14596a4abef6991106a19a2ea28a999b42c1875f0081fd6233381dddb668",
       "system": "PhySH"
     },
     {
@@ -327,7 +327,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "row-sparse-phase-blind-descent-and-finite-phase-averaging",
       "role": "secondary",
-      "statement_sha256": "04b7fd175f8ce4288d3f73fb0fbcf8428eb2bdca9c7c6eb6c00cf70a0f050b21",
+      "statement_sha256": "c17d14596a4abef6991106a19a2ea28a999b42c1875f0081fd6233381dddb668",
       "system": "MSC2020"
     },
     {
@@ -336,13 +336,13 @@
       "label": "Probability theory and stochastic processes",
       "review_slug": "row-sparse-phase-blind-descent-and-finite-phase-averaging",
       "role": "secondary",
-      "statement_sha256": "04b7fd175f8ce4288d3f73fb0fbcf8428eb2bdca9c7c6eb6c00cf70a0f050b21",
+      "statement_sha256": "c17d14596a4abef6991106a19a2ea28a999b42c1875f0081fd6233381dddb668",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Phase-blind descent is classified by row sparsity on the given integer and Gaussian terms. The finite averages give diagonal readouts, with distinct terms for population composition.",
-    "reviewed_statement_sha256": "04b7fd175f8ce4288d3f73fb0fbcf8428eb2bdca9c7c6eb6c00cf70a0f050b21",
+    "reviewed_statement_sha256": "c17d14596a4abef6991106a19a2ea28a999b42c1875f0081fd6233381dddb668",
     "slug": "row-sparse-phase-blind-descent-and-finite-phase-averaging",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

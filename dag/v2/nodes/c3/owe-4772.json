@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "57ee5fc68794ed14f243efb6607090f5c3bfb8cc8681eb0ff1729ddc9ad241e4",
+      "content_sha256": "34b93f95714678d7f1f838aede503d02a188dff6ad9a183256a418a66e4adb7c",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_15.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7a0d3ea9499ef3b6704e75334a3e2666a39686bd3daf513cc4e043ea59a13e9a",
+      "content_sha256": "4c536ee89aad3fb0f050688f3e907284889511dde736543eee55e7d426bbdfb8",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_two_agent_6/README.md",
       "role": "document_reference"

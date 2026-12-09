@@ -89,7 +89,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "e0b73414996aa0a51593c30cb39dcf14d9114cb7fb050753948159c62bfa253b",
+      "bound_sha256": "ff51986c6503cc4ce4375ed47ea905234ad6a691fd18a40b7a16d316b0ade6d5",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_car_jordan_wigner_mutations.rs",
       "kind": "rust_check",
@@ -113,7 +113,7 @@
       "target": "test:test_car_jordan_wigner"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -168,7 +168,7 @@
     "N23",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/CarJordanWigner.lean (core-only reconstructions of PFP@8050c66 code/rust/tests/core_majorana/majorana_parity_algebra.rs, core_majorana/src/majorana_fock_algebra.rs, core_lie_theory/src/clifford.rs, core_quantum_physics/src/pauli_spin_statistics_graph.rs and TFQM@127b151 code/rust/src/majorana/majorana_fock_algebra.rs, code/python/src/majorana/majorana_modes.py, code/python/src/qm/pauli_spin_stat.py, code/rust/src/fsp/fock.rs, code/rust/src/fsp/witness.rs, code/rust/src/fsp/foliated_fracton_lineon.rs, dag/derivations/independent/fsp-majorana-clifford-parity.md; layer formal distinction with two structural obstructions, no performed witnessing and no physical superselection law). On the Pauli-string carrier of WitnessedDifference.PauliStrings (imported; product = matrix product on basis states, commutation sign = symplectic form), for every number of modes n: the Jordan-Wigner strings jw n (2j) = Z^j X I and jw n (2j+1) = Z^j Y I, together with jw n (2n) = Z^n, anticommute pairwise iff the indices differ (jw_symp), square to I and are Hermitian (jw_clifford, jw_mul_self, jw_hermitian), so {gamma_a, gamma_b} = 2 delta_ab I; the local parity -i gamma_(2j) gamma_(2j+1) is Z on site j (localParity_eq), their ordered product is Z^n (parityProd_eq), which multiplies each basis state by (-1)^(occupied modes) (parity_act), is Hermitian with square I, anticommutes with every Majorana and commutes with every bilinear (parity_anticomm, parity_comm_bilinear), and each parity sector of n+1 modes has 2^n basis states (even_sector_card, odd_sector_card). On occupation lists the sign rule c_j (annihilate mode j with sign (-1)^(occupied modes before j)) and its transpose c_j* (low_cre_transpose) satisfy CAR: for j != k the two orders of any two of c_j, c_j*, c_k, c_k* cancel on every basis state (car_anticommute_ne), c_j^2 = (c_j*)^2 = 0 (car_square_zero), exactly one of c_j c_j*, c_j* c_j keeps each basis state (car_mixed_eq), so {c_j, c_k*} = delta_jk I and {c_j, c_k} = 0 entrywise (car_matrix, car_matrix_same), and c_j* c_j projects onto occupied mode j (number_op); on every basis state 2 c_j = gamma_(2j) + i gamma_(2j+1) and 2 c_j* = gamma_(2j) - i gamma_(2j+1) in Z[i] (two_lowering, two_raising, lowering_gauss, raising_gauss, each with the fact that both Majoranas reach the same basis state). Composition is matrix product for every pair of creation and annihilation operators on two and three modes (matOf_comp_two, matOf_comp_three), and the negation in jw_clifford is the negative matrix (act_neg of PauliStrings). Decided fixtures: pinned values of mul, act, adj, herm, symp (`carrier_fixtures` of PauliStrings) and of the sign rule (op_fixtures); the legacy words for n = 3 (jw_words), gamma_1 = X, gamma_2 = Y, P = diag(1,-1) (one_mode_fixture), no failing pair for n = 1..4 (clifford_failure_none), the stringless family X I, Y I, I X, I Y first fails at 0-based (0,2) where the strings commute (stringless_first_failure), the 2x2 integer CAR with N^2 = N, tr N = 1, det N = 0 (single_mode_car, one_mode_matrix), the TFQM 4x4 two-mode matrices are the sign-rule matrices with all CAR identities and number trace 4 (two_mode_car), one-mode parity superselection is not forced: J = 2 rho = all-ones is symmetric, tr J = 2, J^2 = 2J, J = w w^T, v^T J v = (v0+v1)^2 >= 0, P J - J P = 2[[0,1],[-1,0]] != 0 (superselection_countermodel, rho_psd); the TFQM mask rule on 4 sites is the list rule (mask_rule_matches) with the TFQM sign fixtures (fock_sign_fixtures); on the star K_(1,3) the six CAR hops visit the six two-particle masks once and close with signs (1,-1,1,1,-1,-1), product -1, although the site graph is a tree (star_exchange, star_is_tree); the parity sum stays odd under all 64 vertex gauges, a telescoping fact (star_gauge_invariant); the legacy Y-junction trajectory is a collision-free exchange through exactly these six masks, so its exchange sign is the computed -1 (y_junction_exchange); on a path graph single-particle unit steps without collision keep the order, so no exchange exists (path_order_preserved, path_no_exchange). Rust check code/rust/src/checks/checks_g05/src/bin/check_car_jordan_wigner.rs (exact Q(i)): the Euclidean JW Clifford families for n = 1..7 satisfy the anticommutators, the volume element squares to (-1)^(n(n-1)/2) (so -1 exactly for n mod 4 in {2,3}), even families have a chirality and odd ones none, the 2^n ordered products span the full matrix algebra; Minkowski (1,3) has volume square -1; the even two-mode algebra has dimension 8, center dimension 2, minimal central projections (I +- P)/2 with block size 2 and multiplicity 1, and the pinching is idempotent and hides the cross-parity phase; 11 refusal controls. Admissions: Lean core host, the Pauli-string carrier and its reading, occupation lists with true = occupied, the Jordan-Wigner ordering, DecidableEq on the carriers, GaussInt as Int x Int. No minimum or bound is claimed. OPEN/OWED: an abstract Clifford-algebra identification, the exterior-algebra Fock construction, Majorana braids and the Kitaev chain (a later slice).",
   "statement_sha256": "1720b60087230fa85527c3808284672c62c2b0c7bfbcf1d4982cca27441e2f71",
@@ -180,7 +180,7 @@
       "label": "Clifford algebras, spinors",
       "review_slug": "jordan-wigner-car-and-parity-over-finite-mode-counts",
       "role": "primary",
-      "statement_sha256": "2d43d8f0f3fe06544ee01c007a1f72cc030fec782e19c7bd6985c1844238dcba",
+      "statement_sha256": "1720b60087230fa85527c3808284672c62c2b0c7bfbcf1d4982cca27441e2f71",
       "system": "MSC2020"
     },
     {
@@ -189,7 +189,7 @@
       "label": "Quantum correlations, foundations & formalism",
       "review_slug": "jordan-wigner-car-and-parity-over-finite-mode-counts",
       "role": "secondary",
-      "statement_sha256": "2d43d8f0f3fe06544ee01c007a1f72cc030fec782e19c7bd6985c1844238dcba",
+      "statement_sha256": "1720b60087230fa85527c3808284672c62c2b0c7bfbcf1d4982cca27441e2f71",
       "system": "PhySH"
     },
     {
@@ -198,13 +198,13 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "jordan-wigner-car-and-parity-over-finite-mode-counts",
       "role": "secondary",
-      "statement_sha256": "2d43d8f0f3fe06544ee01c007a1f72cc030fec782e19c7bd6985c1844238dcba",
+      "statement_sha256": "1720b60087230fa85527c3808284672c62c2b0c7bfbcf1d4982cca27441e2f71",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The Pauli-string representation satisfies the indicated Clifford and CAR laws. Parity acts with the stated signs and the finite mode classes give exact sector counts.",
-    "reviewed_statement_sha256": "2d43d8f0f3fe06544ee01c007a1f72cc030fec782e19c7bd6985c1844238dcba",
+    "reviewed_statement_sha256": "1720b60087230fa85527c3808284672c62c2b0c7bfbcf1d4982cca27441e2f71",
     "slug": "jordan-wigner-car-and-parity-over-finite-mode-counts",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

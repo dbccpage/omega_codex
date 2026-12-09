@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "content_sha256": "b2561ae0f7d7167342d4c2b57960b493c5ac76e34596afc50badc828ab3afa51",
       "kind": "local_disk",
       "path": "dag/derivations/integration/shortlist_44/README.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Algebraic topology",
       "review_slug": "editable-chord-square-assembly-criterion",
       "role": "primary",
-      "statement_sha256": "4404096c3705bd598fae94f465cb3d3213145e0e1701429b8fa0fd9074ec79bf",
+      "statement_sha256": "faac494ab53812275c32426ed7bde151f632c30521910d9bb2eb0b7491e3a88a",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "General logic",
       "review_slug": "editable-chord-square-assembly-criterion",
       "role": "secondary",
-      "statement_sha256": "4404096c3705bd598fae94f465cb3d3213145e0e1701429b8fa0fd9074ec79bf",
+      "statement_sha256": "faac494ab53812275c32426ed7bde151f632c30521910d9bb2eb0b7491e3a88a",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "9abe07bb3ff22c6134f64e3062373e8d1bb76af5257bbdb3a6d2500547f14e88"
     },
     "rationale": "The original obligation and its recorded result both concern editable chord square assembly criterion.",
-    "reviewed_statement_sha256": "4404096c3705bd598fae94f465cb3d3213145e0e1701429b8fa0fd9074ec79bf",
+    "reviewed_statement_sha256": "faac494ab53812275c32426ed7bde151f632c30521910d9bb2eb0b7491e3a88a",
     "slug": "editable-chord-square-assembly-criterion",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

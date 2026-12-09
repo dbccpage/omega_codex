@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/RungRoundCounts.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/RungRoundCounts.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.RungRoundCounts",
       "receipt_path": "dag/derivations/08_succession/evidence/lean_receipts/wdp_rung_round_counts_verification.json",
@@ -68,7 +68,7 @@
     {
       "content_sha256": "5ec455bdefe1fd0d6b587b1848ea90eae7671ab8425daffc1a5e16118f662978",
       "kind": "local_disk",
-      "path": "fm/lean/OmegaCodexEschaton/SuccessionDuration.lean",
+      "path": "fm/lean/AnomalonCosmos/U0/SuccessionDuration.lean",
       "role": "secondary_lean_source"
     },
     {
@@ -80,7 +80,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "21af11950bf67b09d990904038b136024f400a0991781bcaf3bdec7a8abdad9f",
+      "bound_sha256": "132a6bc94e4ccde64c35ad2e252f5090ae145dcbfa74255f016d527fdeba7293",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_rung_round_counts_mutations.rs",
       "kind": "rust_check",
@@ -88,12 +88,12 @@
       "target": "test:test_rung_round_counts_mutations"
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "58cbd00308e461bcc70214145a76c32ae45e80a24502a69efce7305dc115f41b",
@@ -102,13 +102,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "262d4f0ec85a27f575940a69a1ccfc665125235f898c326a020b683f3cdedee7",
+      "content_sha256": "575c0cd807cb036e6993e30e22e70bdadd36cd8a52770d8d5d65c53a540d3279",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_134_rung_round_counts_growth_rest_split.md",
       "role": "document_reference"
@@ -116,19 +116,19 @@
     {
       "content_sha256": "a3584a898372b122136aa57a58adc1f572673d6e56043f3a3de3762791f3e889",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Succession_and_Duration.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Succession_and_Duration.md",
       "role": "document_reference"
     },
     {
       "content_sha256": "9d1a66c670e57390c094dc5e4de04064c56e0428f0997df39f659be1bfeb6c52",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/research_readings/s6_2.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/research_readings/s6_2.json",
       "role": "document_reference"
     },
     {
-      "content_sha256": "44a3e17707c67371a01d1e8e1eab2aca44ef7f5c379957afd185ed51ad01984e",
+      "content_sha256": "1a1285162f12effd696f16a9267a63eb5a84681bc279843e7162ef7c8ec99158",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/verification/succession_duration.json",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/verification/succession_duration.json",
       "role": "document_reference"
     }
   ],
@@ -167,7 +167,7 @@
     "N30",
     "N32"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/RungRoundCounts.lean (core-only reconstruction of 19L57G1@217130a:research/second_duration/lean/SecondDuration/{Rounds,Gaps}.lean and research/second_class/lean/SecondClass/{Rounds,Recur}.lean; layer formal distinction): on WdpBatch9.RungRegime, one recursion tally sums a step weight over a replayed history and gives four counts, growths (datum count rises), rest (regime changes, datum count does not rise), changes (regime changes) and after t (rest rounds taken while the regime has more than t data); step_kinds classifies an accepted event as stutter, growth or rest round. States: for a replayed history the datum count reached is the base's plus the growths and the element count is the base's plus the growths plus the rest rounds (growths_counted, rest_counted), with both counts equal to WdpBatch11.growthCountFromState and restSumFromState of base and regime reached (growths_rest_from_regimes); changes is growths plus rest, the unsplit law rungElems r = rungElems b + changes b h is derived from the split as a helper, and changes is WdpBatch11.changingCount on replayable histories (changes_eq_growths_add_rest, elems_eq_base_add_changes, changingCount_eq_changes); counts of a concatenation add (tally_append) and a replayed history with zero changes reaches its base (still_of_no_changes). On a RungIso.Clean base: after a changing first event no later regime is Iso to the base (no_return_class), a regime reached after the whole history that is Iso to one reached after a prefix equals it and the remainder changes nothing (recurrence_is_stutter), and two histories to Iso regimes share changes, growths and rest (counts_of_class, counts_of_class_genesis); these use RungIso.no_return_to_class, components_iso, size_iso, clean_replay and replay_append; the same three statements hold for every base with no Clean hypothesis (counts_of_class_noclean, recurrence_noclean, no_return_noclean, through the extension relation Ext and elems_iso_of_reach). Naming: a replayed history leaves the number of instances with an argument at or above t plus requirements with second datum at or above t at most the base's value plus after t b h, with no well-formedness hypothesis (naming_step, after_le_rest, naming_bounded); if the base names nothing and the regime reached names as many as the history has rest rounds, every rest round is taken after t (tail_forced); every history from genesisRegime to baseR2L has exactly one rest round, taken after the second growth (pinned_by_requirement). Fixtures: split_fixture, pinned_fixture, naming_bound_attained, no_return_instance, recurrence_instance, recurrence_applies, counts_of_class_instance, counts_of_class_applies. Negative fixtures: split_fixture (element count differs from base plus growths, so the rest term is needed), tail_needs_empty_base_naming (base already naming a datum), no_return_needs_change (stutter step with an Iso of the regime to itself). Minima: none stated; naming_bounded is an upper bound and pinned_by_requirement an equality attained on pinned_fixture. Admissions without a catalog key, named in the module: chosen CHANGING reading of a round, chosen carrier RungRegime, chosen naming readout with supplied threshold t, supplied Iso datum, Clean base hypothesis of the legacy-form theorems, DecidableEq RungRegime. Differences from the source: four recursions become one weighted recursion; growths_given_base and rest_given_base become explicit equalities with WdpBatch11 functions; replayE_split is cited as RungIso.replay_append; counts_not_of_class is not carried (duplicate of WdpBatch11.rung6_succession_element_count_and_countermodels). OPEN/OWED: the duration vectors and during counts of Gaps.lean are not carried; the headline unsplit succession law and its countermodels belong to WitnessedDifference.RungSuccessionCount.",
   "statement_sha256": "21147088d4c7b3db5b7d26e2c84d214e9c7c837d5b34b77512bdb7a91ef95e4b",
@@ -179,7 +179,7 @@
       "label": "Formal languages and automata",
       "review_slug": "replay-growth-rest-and-stutter-round-counts",
       "role": "primary",
-      "statement_sha256": "126ca360fea0f5d090969861a36dee11d47431933554f0f2dcd24c0b0cee26f2",
+      "statement_sha256": "21147088d4c7b3db5b7d26e2c84d214e9c7c837d5b34b77512bdb7a91ef95e4b",
       "system": "MSC2020"
     },
     {
@@ -188,7 +188,7 @@
       "label": "Enumerative combinatorics",
       "review_slug": "replay-growth-rest-and-stutter-round-counts",
       "role": "secondary",
-      "statement_sha256": "126ca360fea0f5d090969861a36dee11d47431933554f0f2dcd24c0b0cee26f2",
+      "statement_sha256": "21147088d4c7b3db5b7d26e2c84d214e9c7c837d5b34b77512bdb7a91ef95e4b",
       "system": "MSC2020"
     },
     {
@@ -197,13 +197,13 @@
       "label": "Order, lattices, ordered algebraic structures",
       "review_slug": "replay-growth-rest-and-stutter-round-counts",
       "role": "secondary",
-      "statement_sha256": "126ca360fea0f5d090969861a36dee11d47431933554f0f2dcd24c0b0cee26f2",
+      "statement_sha256": "21147088d4c7b3db5b7d26e2c84d214e9c7c837d5b34b77512bdb7a91ef95e4b",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "One replay tally distinguishes growth, proper rest and stutter. The stated order and recurrence laws use those event classes.",
-    "reviewed_statement_sha256": "126ca360fea0f5d090969861a36dee11d47431933554f0f2dcd24c0b0cee26f2",
+    "reviewed_statement_sha256": "21147088d4c7b3db5b7d26e2c84d214e9c7c837d5b34b77512bdb7a91ef95e4b",
     "slug": "replay-growth-rest-and-stutter-round-counts",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

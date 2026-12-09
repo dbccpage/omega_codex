@@ -16,13 +16,13 @@
       ]
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b2b589ff9edd54beafc140c27b4b4e76801c2096c4f6f8926fbd4a678f717acd",
+      "content_sha256": "5e3c2c77e1dc529c2c385a13cd06cbaf3482cd9645db20cbf8f9c511076f665e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_09_qm_homology_linalg.md",
       "role": "document_reference"
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Leibniz rule for matrix 2-jets: (AB)'' = A''B + 2A'B' + AB''.",
   "statement_sha256": "e2b0e3d780126f3621cdd3dca1b6322c51bbe649fbae5c2ad7aaaf838c144076",

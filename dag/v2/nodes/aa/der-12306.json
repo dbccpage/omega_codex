@@ -194,7 +194,7 @@
       ]
     },
     {
-      "bound_sha256": "be7cdc97a86d4b08d7a4a91e09272910a5d946589cb846ef9c7c6c784db17ba6",
+      "bound_sha256": "3cdad7c3d99d20eefd38d58e28e674f6ab4820e8330503b6cddf25259b0d11c1",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_gaussian_readout.rs",
       "kind": "rust_check",
@@ -202,11 +202,10 @@
       "target": "test:test_gaussian_readout"
     },
     {
-      "bound_sha256": "a9dfe2b8cc4cde77b04f5c440b75e73d993ce241705f97a479622589de156e18",
+      "bound_sha256": "b647ca4d24ccc0b693681a2f02fb3901258a36ead3c3a7a2de7b9095aad49d38",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_gaussian_readout_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_gaussian_readout_mutations.json",
       "role": "rust_check",
       "target": "test:test_gaussian_readout_mutations"
     },
@@ -217,7 +216,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "d9028dfe43e9a2a7c2a3dc52bd43ff58aebc9ed32669070a6ccb065ed4860d98",
+      "content_sha256": "05500bc67e86e26a62e567179292a4cea686a91e41f075306135205eb637ff41",
       "kind": "local_disk",
       "path": "dag/derivations/08_l1_to_l2/der_12306_gaussian_readout.md",
       "role": "document_reference"
@@ -248,7 +247,7 @@
     "N29",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/GaussianReadout.lean (new core-only derivation; axioms within propext and Quot.sound; imports WitnessedDifference.ConstructiveRationalHost; Milestone 3, sub-derivation 3.6 follow-up to DER-12300; formal distinction on Gaussian-integer pairs over constructive rationals, no reading of any physical system). Let G = Z[i] as an additive group, L = G^2, and M(a, b) = (a + b, a - b). Part 1 (Orbit structure): s = (u, v) lies in M(L) exactly when u == v mod 2 Z[i] (image_m), M^(2k) s = 2^k s and M^(2k+1) s = 2^k M s (even_odd_levels), every nonzero s factors uniquely as M^n p with isRoot p (ray_decomposition), carries a unique 2-adic valuation k = v_2(s) (unique_vTwo), satisfies the closed-form depth identity n(s) = v_2(s) + v_2(M s) (depth_and_root, depth_sum), and has D_4 signed-permutation root-class size 4 on axes and 8 off axes (root_class_sizes). Part 2 (Mix and Swap): readouts R : L -> Q>=0 with R(0, 0) = 0 satisfying Mix at scale c > 0 are freely parameterized on roots P = L \\ M(L) by nonnegative functions f : P -> Q>=0 via R(M^n p) = c^n f(p) (mix_alone_class, free_mix_data); adding Swap restricts f to D_4-invariant root data (orbit_class, free_data), leaving every positive rational c realizable by nonzero readouts (possible_scales). Part 3 (Parallelogram and Lagrange squares): Par alone characterizes homogeneous symmetric rational quadratic forms on Z^4 via lattice polarization (par_alone), nonnegativity on Z^4 matches positive semidefiniteness on Q^4 (par_readout), 4-step rational pivot peeling decomposes every 4 x 4 rational PSD matrix into at most four nonnegative weighted squares of rational linear forms (rational_squares), and Mix + Swap + Par selects R = 0 or c = 2 with R(a, b) = q(a) + q(b) for one binary rational PSD quadratic form q (mix_swap_par, mix_swap_par_separable). Part 4 (Axis additivity and bounded cutNorm): with R(0, 0) = 0, AddAxes matches full separability (add_iff_separable) and Mix + AddAxes selects the same separable binary PSD family at c = 2 (mix_add, mix_add_separable). Membership in testComponent has mixing depth bounded by |a_1| + |a_2| + |b_1| + |b_2| (testComponent_depth_le_l1Bound, task: decide membership in testComponent; comparison class: nonnegative mixing depths from the 8 signed-permutation roots of ((1, 0), (0, 1)); cost measure: depth horizon n), giving computable bounded search testComponentBool (testComponentBool_iff) and certifying the two non-separable counterexamples exReIm and exReal under WeakReIm and WeakReal (weak_axis_re_im_counterexample, weak_real_axes_counterexample). Eight statement mutations fail to compile.",
   "statement_sha256": "319705906ac99fd9c941658427876bfc7ed7097207a648498570a0ba3999ac3b",
@@ -260,7 +259,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "gaussian-pair-orbit-depth-and-rational-psd-readout-selection",
       "role": "primary",
-      "statement_sha256": "aafe7bab5d8efacd681fa26246809ef93340a113fab1ebb2681fe3570eb46b65",
+      "statement_sha256": "319705906ac99fd9c941658427876bfc7ed7097207a648498570a0ba3999ac3b",
       "system": "MSC2020"
     },
     {
@@ -269,13 +268,13 @@
       "label": "Number theory",
       "review_slug": "gaussian-pair-orbit-depth-and-rational-psd-readout-selection",
       "role": "secondary",
-      "statement_sha256": "aafe7bab5d8efacd681fa26246809ef93340a113fab1ebb2681fe3570eb46b65",
+      "statement_sha256": "319705906ac99fd9c941658427876bfc7ed7097207a648498570a0ba3999ac3b",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The mixing map has the stated parity image and valuation depth. Different readout-law combinations select the common separable quadratic family and admit explicit controls.",
-    "reviewed_statement_sha256": "aafe7bab5d8efacd681fa26246809ef93340a113fab1ebb2681fe3570eb46b65",
+    "reviewed_statement_sha256": "319705906ac99fd9c941658427876bfc7ed7097207a648498570a0ba3999ac3b",
     "slug": "gaussian-pair-orbit-depth-and-rational-psd-readout-selection",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

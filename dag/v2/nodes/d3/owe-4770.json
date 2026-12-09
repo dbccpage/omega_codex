@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "57ee5fc68794ed14f243efb6607090f5c3bfb8cc8681eb0ff1729ddc9ad241e4",
+      "content_sha256": "34b93f95714678d7f1f838aede503d02a188dff6ad9a183256a418a66e4adb7c",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_09_qm_homology_linalg_remaining_15.md",
       "role": "document_reference"

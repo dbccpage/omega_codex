@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Higher categories and homotopical algebra",
       "review_slug": "composing-two-isomorphisms",
       "role": "primary",
-      "statement_sha256": "5d86d8cbe39c505ccfaf12295f39dc26e2135c4222b42ca74958ffe141616825",
+      "statement_sha256": "8f17053b64a46bf093a4fcef8eaf6e7a8598161b8b387b79d9f4f2a64f557b31",
       "system": "MSC2020"
     },
     {
@@ -53,14 +53,14 @@
       "label": "Category theory; homological algebra",
       "review_slug": "composing-two-isomorphisms",
       "role": "secondary",
-      "statement_sha256": "5d86d8cbe39c505ccfaf12295f39dc26e2135c4222b42ca74958ffe141616825",
+      "statement_sha256": "8f17053b64a46bf093a4fcef8eaf6e7a8598161b8b387b79d9f4f2a64f557b31",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "matching_source": "DER-24475",
     "rationale": "Inherited subject classification from discharged source DER-24475.",
-    "reviewed_statement_sha256": "5d86d8cbe39c505ccfaf12295f39dc26e2135c4222b42ca74958ffe141616825",
+    "reviewed_statement_sha256": "8f17053b64a46bf093a4fcef8eaf6e7a8598161b8b387b79d9f4f2a64f557b31",
     "slug": "composing-two-isomorphisms",
     "status": "CURRENT",
     "topic_review": "identical-claim-text"

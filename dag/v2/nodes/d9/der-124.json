@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/Regime4Uncollapse.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/Regime4Uncollapse.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.Regime4Uncollapse",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_regime4_uncollapse_verification.json",
@@ -72,7 +72,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "e3efe32c09c7b288c984c84fcef876a7800a651245e9a20e892d6b893f33c94e",
+      "bound_sha256": "8cb9300813c74e5940d87d2c3e8b3c6c66562eedbbdb76411230cbeed28fc60b",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_regime4_uncollapse_mutations.rs",
       "kind": "rust_check",
@@ -80,12 +80,12 @@
       "target": "test:test_regime4_uncollapse_mutations"
     },
     {
-      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a125cf2d79262ac7218d4b0ea7d0a16dbf55cbd51b2aca6df4bc3360903b58d7",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/distinction.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_distinction"
+      "target": "file:distinction"
     },
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
@@ -94,7 +94,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -132,7 +132,7 @@
     "N12",
     "N17"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/Regime4Uncollapse.lean (core-only restatement on MinimalSeparation.Regime4 of 19L57G1@217130a:research/uncollapse/lean/ResearchUncollapse.lean and textbook/institutions/units/16_uncollapse_and_recollapse.md; layer formal distinction): with a local well-formedness predicate Wf4 stated as a hypothesis (instances name declared forms and admitted data), an admitted item that is not an instance mentioning d or d' keeps a collapsed pair collapsed, and so does a whole delta none of whose items is such an instance (uncollapse_item_only_by_mention, uncollapse_delta_only_by_mention); for d distinct from d' a collapsed pair is uncollapsed by one item exactly when the item is an instance new to the regime that mentions d or d' (uncollapse_item_iff_new_mention, newInst_mention_separates), which on a regime with no instances is the Regime4 form of the one-instance touch criterion of PrimitiveContextFloor.one_instance_separates_iff_touches (one_instance_separates_iff_mentions, TFQ-0631); a separated pair is re-collapsed by an instance (recollapse_by_instance), and a delta whose result collapses an imposed requirement or its own target is not a valid response (not_validResponse4_of_collapsed_req, not_validResponse4_of_collapsed_target, recollapse_breaks_requirement); separable4 ranges over bare naturals (separable4_unadmitted_audit, collapsed4_unadmitted_pair, which needs only the range clause of Wf4); for a list of regimes that collapse d, d', adding a regime uncollapses them exactly when it separates them (family_uncollapse_iff_separates), the raw-index family depends on presentation through a Ren4 swap of Regime4Renaming (family_index_dependence), and carrying index maps repairs it (family_index_repaired, collapsedInR4_rename_cons); and every delta from a regime with no forms and no instances that separates any pair has at least two items, attained on R2L4 (genesis_floor_two_items, genesis_valid_response_floor, genesis_two_items_attained). Negative fixtures: each clause of Wf4 (wf_range_clause_needed, wf_form_clause_needed), mention without newness (mention_not_sufficient), the failure of the item criterion at delta level (delta_mentions_not_sufficient), d equal to d' (iff_needs_distinct_pair), and each genesis clause of the floor (genesis_floor_needs_no_form, genesis_floor_needs_no_instance). Minima: task separate any pair from a genesis regime, comparison class every Item4 list on which applyDelta4 succeeds and whose result separates the pair, cost measure item count; DER-07 gives the length-one case on R2L4 and arity-weighted uniqueness, which are not restated. Admissions without a catalog key, named in the module: Wf4, raw natural-number indices, identical-index family comparison and supplied index maps, DecidableEq on Nat, lists and Regime4, chosen fixtures. Differences from the source: restated on Regime4 with new proofs; necessity strengthened to an exact criterion for one item; rule-based fixtures replaced by re-admission because Regime4 has no rules. OPEN/OWED: rule re-collapse, unit 16 recollapse_changes_views and verdict_mono, Apartness packaging, an exact criterion for deltas, any statement outside Wf4.",
   "statement_sha256": "44954663ccbbdd97a19d53107c56fe2466c7691c9af19aac4e483954b83bbca7",
@@ -144,7 +144,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "instance-mention-and-pair-uncollapse",
       "role": "primary",
-      "statement_sha256": "3fee0a45a3294766360bbaf07c31f4442992cdfa10e7ed6f62d04d8591adb852",
+      "statement_sha256": "44954663ccbbdd97a19d53107c56fe2466c7691c9af19aac4e483954b83bbca7",
       "system": "MSC2020"
     },
     {
@@ -153,13 +153,13 @@
       "label": "Formal languages and automata",
       "review_slug": "instance-mention-and-pair-uncollapse",
       "role": "secondary",
-      "statement_sha256": "3fee0a45a3294766360bbaf07c31f4442992cdfa10e7ed6f62d04d8591adb852",
+      "statement_sha256": "44954663ccbbdd97a19d53107c56fe2466c7691c9af19aac4e483954b83bbca7",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "A previously collapsed pair persists through an extension lacking the relevant instance mention. The declared requirement and family controls give further changes of separation.",
-    "reviewed_statement_sha256": "3fee0a45a3294766360bbaf07c31f4442992cdfa10e7ed6f62d04d8591adb852",
+    "reviewed_statement_sha256": "44954663ccbbdd97a19d53107c56fe2466c7691c9af19aac4e483954b83bbca7",
     "slug": "instance-mention-and-pair-uncollapse",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Studies/RuleCoverageBlindness.lean",
+      "file": "fm/lean/AnomalonCosmos/RuleCoverageBlindness.lean",
       "kind": "lean_decl",
       "module": "RuleCoverageBlindness",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/rule_coverage_blindness_verification.json",
@@ -42,7 +42,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "58d231f21428b70d55caaccc78ab62089531603966f261c524c4c8f6643c4018",
+      "bound_sha256": "a5ca1c88365fb3f14137a7652e40db63ed6e1ccac516196034a2fe603ec32c85",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/tests/test_rule_coverage_blindness_mutations.rs",
       "kind": "rust_check",
@@ -50,12 +50,12 @@
       "target": "test:test_rule_coverage_blindness_mutations"
     },
     {
-      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a125cf2d79262ac7218d4b0ea7d0a16dbf55cbd51b2aca6df4bc3360903b58d7",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/distinction.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_distinction"
+      "target": "file:distinction"
     },
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
@@ -64,7 +64,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -90,7 +90,7 @@
     "N12",
     "N17"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Studies/RuleCoverageBlindness.lean: (core-only reconstruction of 19L57G1@217130a:research/limit_and_observer/lean/LimitObserver.lean; formal distinction): states that a context whose form is in the rule list identifies every pair of data under derivableWithRules, that full form coverage removes all rule-separation (covered_context_identifies, full_coverage_no_rule_separation), and that the converse of separableWithRules_implies_separable4 is false, with the explicit regime coveredRegime = (2 data, forms [1], insts [(0,[0])]) where separable4 holds for (0,1) and the rule list [0] separates no pair (countermodel_explicit, covered_separable4, covered_not_rule_separated, rule_separation_converse_false). Negative fixtures: no_rules_separates and uncovered_rule_still_separates (empty or non-covering rule list still separates). Bool-level facts, labelled as not regime results: sealedDerivable c a = c || a is blind where covered and reads admission where uncovered, the admission-only rival separates where sealed identifies and agrees where coverage is absent, behaviour determines separation, and the 16 enumerated truth tables give exactly 4 behaviours with 4 preimages each (decide). Differences from the source: the regime-level statements have no legacy counterpart; the Bool-level readout (coverage, admission) is a chosen abstraction. OPEN: a characterisation of all separable4-but-not-rule-separated triples is not given; no minimum is claimed.",
   "statement_sha256": "5ad1a93896dc060d65f120aa8e3595b0eabbc64e0d9b9add5ee8dbea86622141",
@@ -102,7 +102,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "rule-coverage-can-remove-separation",
       "role": "primary",
-      "statement_sha256": "3a17b17e29eb009bfa73a985d356ee4b92d23097a6c3b7f4ff933e8220460c2e",
+      "statement_sha256": "5ad1a93896dc060d65f120aa8e3595b0eabbc64e0d9b9add5ee8dbea86622141",
       "system": "MSC2020"
     },
     {
@@ -111,13 +111,13 @@
       "label": "Formal languages and automata",
       "review_slug": "rule-coverage-can-remove-separation",
       "role": "secondary",
-      "statement_sha256": "3a17b17e29eb009bfa73a985d356ee4b92d23097a6c3b7f4ff933e8220460c2e",
+      "statement_sha256": "5ad1a93896dc060d65f120aa8e3595b0eabbc64e0d9b9add5ee8dbea86622141",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Covering a form under the rule reading collapses its context. The explicit two-datum regime remains separable under the original relation.",
-    "reviewed_statement_sha256": "3a17b17e29eb009bfa73a985d356ee4b92d23097a6c3b7f4ff933e8220460c2e",
+    "reviewed_statement_sha256": "5ad1a93896dc060d65f120aa8e3595b0eabbc64e0d9b9add5ee8dbea86622141",
     "slug": "rule-coverage-can-remove-separation",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

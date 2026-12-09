@@ -9,13 +9,13 @@
       "target": "test:test_snf_retirement_m6"
     },
     {
-      "content_sha256": "146388d5d0b731106b0198ad19d744be8ad02b7447be111e08c5ad2373e10a71",
+      "content_sha256": "31f85e3b573877d85cb9160ca0258349917eef30d1b6c4fa9b14cca08619e2fe",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/m6_package_tooling.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f13bdb6a42f8d3bcf94dfbc8886522147c3fa325eb721a070ac571f412093b80",
+      "content_sha256": "98483b39c9a39bbc8d5d8939071df1dbf7108924529b471500da8a0e1a2c1f90",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
       "role": "document_reference"
@@ -38,7 +38,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The tower grammar module states parsing law 5: siblings require no commas because every child is self-delimiting. The declaration does not discharge the obligation. No Lean module in this repo states it.",
   "statement_sha256": "4dcfc2ebae527b9342f5f2d7b9f1655982db1077d6dbdd42420a4deebe89f012",

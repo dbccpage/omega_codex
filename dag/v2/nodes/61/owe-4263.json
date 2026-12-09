@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Enumerative combinatorics",
       "review_slug": "finite-pigeonhole-collision-without-choice",
       "role": "primary",
-      "statement_sha256": "8d494f3d551d7fcdd162803c6d584f7a61d92436b3678d081bdec6925258a357",
+      "statement_sha256": "72134001faa75b1fc7c9f16ce22f74f08332eaf2c0017a4656a1d3b162f2f633",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Set theory",
       "review_slug": "finite-pigeonhole-collision-without-choice",
       "role": "secondary",
-      "statement_sha256": "8d494f3d551d7fcdd162803c6d584f7a61d92436b3678d081bdec6925258a357",
+      "statement_sha256": "72134001faa75b1fc7c9f16ce22f74f08332eaf2c0017a4656a1d3b162f2f633",
       "system": "MSC2020"
     },
     {
@@ -62,7 +62,7 @@
       "label": "Proof theory and constructive mathematics",
       "review_slug": "finite-pigeonhole-collision-without-choice",
       "role": "secondary",
-      "statement_sha256": "8d494f3d551d7fcdd162803c6d584f7a61d92436b3678d081bdec6925258a357",
+      "statement_sha256": "72134001faa75b1fc7c9f16ce22f74f08332eaf2c0017a4656a1d3b162f2f633",
       "system": "MSC2020"
     }
   ],
@@ -74,7 +74,7 @@
       "statement_sha256": "6aa143356ef47377f9a2e30fa5eab31cc1cda7f68a23463cdb599232f77fd0c8"
     },
     "rationale": "A map from B+1 bounded indices into B values must identify two distinct domain indices.",
-    "reviewed_statement_sha256": "8d494f3d551d7fcdd162803c6d584f7a61d92436b3678d081bdec6925258a357",
+    "reviewed_statement_sha256": "72134001faa75b1fc7c9f16ce22f74f08332eaf2c0017a4656a1d3b162f2f633",
     "slug": "finite-pigeonhole-collision-without-choice",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

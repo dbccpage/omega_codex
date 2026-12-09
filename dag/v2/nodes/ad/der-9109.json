@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/LggrINormalForms.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/LggrINormalForms.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LggrINormalForms",
       "receipt_path": "dag/derivations/09_information/der_9109/evidence/lean.json",
@@ -25,19 +25,18 @@
       ]
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
-      "bound_sha256": "9666c97613e73a3afa6b07c12548065041282672a0c4cc4e444699d2aeeea0f4",
+      "bound_sha256": "c5039a47d51781e983cb1f7f3b1dfbae7a437e306786b114f3c9d1b888347504",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lggr_normal_forms.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_normal_forms.json",
       "role": "rust_check",
       "target": "test:test_lggr_normal_forms"
     },
@@ -56,13 +55,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "5aeb379c477594b9243c5187ae4f1ab2a47084fde47b8157b24b049e080636d6",
+      "content_sha256": "bc2a175284c9b4efd9b01ba12ac038cfbc49710a0264fd5ed6e6532868906d94",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9109_lggr_i_e5_normal_forms.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "2136a2400da1a9afe360131f544b5de577603552c1ac441dd599bb780cedddc4",
+      "content_sha256": "c43950bda8ae1a350747ce49273d909ace9877b82866910543b5bb1b756a2c93",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_9109/evidence/source_custody.json",
       "role": "document_reference"
@@ -90,7 +89,7 @@
     "N28",
     "N29"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For supplied Boolean local and global verdicts, the complete source E5 statement identifies NGD with localProduct=1 and global bit=0, PGD with localProduct=0 and global bit=1, and ZDR with equality of the global bit and local product. All three iff statements, all five source leaf proofs and the complete root declaration are retained unchanged after LF normalization. A second derivation transports current Omega Boolean normal forms through the existing E1 predicate adapters and an explicit arithmetic-embedding adapter. Existing Omega exactly_one_defect_class and delta_eq_zero_iff_zdr supply the three signed-class equivalences, transported through E2 signed-defect correspondence. Eleven Lean declarations are checked: seven axiom-free and four using only propext. Rust independently calculates the integer product/defect classes and Boolean semantic forms, and actual source/Omega Lean execution agrees with fresh Rust on every one of the eight Boolean triples. All three classes, both sides of every equivalence, input identity and coverage are retained. Eight corrupted comparison tables and eight false Lean variants are rejected. The checks distinguish NGD from all global failures, allow PGD on mixed local verdicts, and include both all-green and local-red/global-red zero-defect cases. This is the finite Boolean classification; it does not establish empirical evaluator adequacy, nonbinary evaluator behavior, weighted kernels or complete publication migration.",
   "statement_sha256": "bac5a997220e4c26a791d7ff41fb05bed74f3360f23061f47c5774569dfac04e",

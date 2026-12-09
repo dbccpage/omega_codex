@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/GuardedReadouts.lean",
+      "file": "fm/lean/Derivations/Reasoning/GuardedReadouts.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GuardedReadouts",
       "receipt_path": "dag/derivations/integration/next_50_easy/evidence/source_layout/GuardedReadouts.json",
@@ -16,7 +16,7 @@
       ]
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -42,7 +42,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "A detector that passes a positive control and fails a negative control can be neither constant-pass nor constant-fail.",
   "statement_sha256": "e0c6c834a9010ca53f5401d37f6655f395af37fb3a3dc97c33ef401dd7ade351",

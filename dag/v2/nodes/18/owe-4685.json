@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "17817c9844c04fecc0a2dcb4cc606f9487fe746cfaa4efc5351ba9f68946050d",
+      "content_sha256": "86901c73f8d01e0793323cb463c94ab86215ffb2c6dafcc697c4596813b0db2a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g4.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"

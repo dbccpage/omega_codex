@@ -38,7 +38,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -46,20 +46,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "bound_sha256": "a24e76e3be92222ada0a7fcf42608a52fd39aa9cd61f4ae74abf0167b781e380",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "13c9230d32839dd751d32283c9b23422b2797f118a5e70987096907c87d4268a",
+      "crate": "workspace",
       "file": "code/rust/tests/port/standalone_calculi.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:port_standalone_calculi"
+      "target": "file:standalone_calculi"
     },
     {
-      "bound_sha256": "fddeffe4973190944e871d6c6368e2cb6bfcf55206b98dd3f738780e14de8b72",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a125cf2d79262ac7218d4b0ea7d0a16dbf55cbd51b2aca6df4bc3360903b58d7",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/distinction.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_distinction"
+      "target": "file:distinction"
     },
     {
       "content_sha256": "e43a836ba71868408e7042e70fbade230e5af2c3b3dbb7996fb93a9919bff830",
@@ -68,7 +68,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -80,9 +80,8 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "93fec7f3d2b1f4c0df66799c9fa791d0de094d97bc1fa27bdde09457ba7d3bf2",
       "kind": "local_disk",
-      "path": "code/rust/wdp_standalone_calculi/witnessed_reasoning.rs",
+      "path": "code/rust/src/wdp_standalone_calculi/witnessed_reasoning.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -115,7 +114,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Soundness and completeness of forward Horn-clause derivability relative to least fixed-point models on finite atom sets. Constructively formalized in Lean 4.33.0 module WitnessedDifference.WitnessedReasoning across 15 checked declaration(s).",
   "statement_sha256": "0f6df2be39f0ce3a3bfdabb3fecb3684c148e321316b2d275f87b4fb3d5d922c",

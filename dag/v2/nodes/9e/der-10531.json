@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/ResearchDossiers.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/ResearchDossiers.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.ResearchDossiers",
       "receipt_path": "dag/derivations/cw_migration/evidence/research_dossiers_verification.json",
@@ -24,23 +24,23 @@
       ]
     },
     {
-      "bound_sha256": "e4353e7490f11a01d6a7061516df6472cf8fb96ac3e204d0c4c7296c7893c9e2",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "4ff4f104b7d8b918f9d9b5a54e076c7232602733f2945cd62240bd2b3eb66700",
+      "crate": "workspace",
       "file": "code/rust/tests/cw_research_dossiers.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:cw_research_dossiers"
+      "target": "file:cw_research_dossiers"
     },
     {
-      "content_sha256": "fa1b00953fa2e5818d6d4dbc110b54bed5f0a987936dfe8e1623f673f20a0258",
+      "content_sha256": "99d77d6cc7ee68201c00a123834cd52cc2377dd04738128a274da2583a43597f",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10531_research_dossiers.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -64,7 +64,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The pairs (80, 20) and (120, -20) both sum to 100. The first pair is componentwise nonnegative and the second is not, because -20 is negative. Keeping the second coordinate 20 retains only the first pair, and keeping -20 retains only the second. Any Bool function of the sum alone agrees on the two pairs. Five named lenses receive five distinct codes, and 5 is not 1. A constant observation on two Bool states agrees while the state bit differs. These are finite checks in CognitiveWarfare.ResearchDossiers. The fibre criterion stays at DER-117.",
   "statement_sha256": "3f39ab94f1610f42dd8656c9123a1ec0670ab01a8ef38e09eb46e746c2c441ff",

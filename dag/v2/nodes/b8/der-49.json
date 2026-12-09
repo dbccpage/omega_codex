@@ -79,13 +79,13 @@
       "target": "test:test_trotter_characteristic_polynomials"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
+      "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
@@ -129,7 +129,7 @@
     "N20",
     "N29"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/ProofChecks/WitnessedDifference/TrotterCharPoly.lean, establishes cyclic permutation invariance of the trace, quadratic trace invariant, determinant, and full characteristic polynomial of 3x3 integer/ring matrix products (including Trotter-ordered operator words), shows transpose reversal invariance comparing forward and reversed update words, and exhibits non-cyclic word-order pairs where trace and characteristic polynomial split.",
   "statement_sha256": "9a0a4721edefcd287408fca66b9da63fd7cf5f22d0c351722d866624386e3bfe",
@@ -141,7 +141,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "matrix-word-spectral-invariance",
       "role": "primary",
-      "statement_sha256": "b61e8e4f58f285fea1e988417382c9ea74ee065af8c5c79804c470168c41077f",
+      "statement_sha256": "9a0a4721edefcd287408fca66b9da63fd7cf5f22d0c351722d866624386e3bfe",
       "system": "MSC2020"
     },
     {
@@ -150,13 +150,13 @@
       "label": "Elementary number theory",
       "review_slug": "matrix-word-spectral-invariance",
       "role": "secondary",
-      "statement_sha256": "b61e8e4f58f285fea1e988417382c9ea74ee065af8c5c79804c470168c41077f",
+      "statement_sha256": "9a0a4721edefcd287408fca66b9da63fd7cf5f22d0c351722d866624386e3bfe",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The DAG describes general cyclic and reversal laws for matrix words. The registered Lean file checks recorded fractions, dimensions and multiplicities in three supplied cases. The registered Rust source has finite rational trace and transpose tests.",
-    "reviewed_statement_sha256": "b61e8e4f58f285fea1e988417382c9ea74ee065af8c5c79804c470168c41077f",
+    "reviewed_statement_sha256": "9a0a4721edefcd287408fca66b9da63fd7cf5f22d0c351722d866624386e3bfe",
     "slug": "matrix-word-spectral-invariance",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

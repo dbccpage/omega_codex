@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-36014. Recovered claim (low value): Ratio ceiling plus non-increase admits deletion-shaped candidates (geom 3 -> 0, curv 0) and the collapsed 0/0 pair, so it does not preserve constraints against deletion. Legacy source: papers/130_constraint_level_regulation_via_multi_channel_obstruction_diagnostics/lean4/Regulate.lean:deletion_shaped_passes,collapsed_pair_passes. Listed in the legacy claim map legacy_2026-11-10/LGGR-00.map.json as LGGR-00/reg-ratio-ceiling-deletion; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "8560bb8a80335eafdc20f93f1717b2e7d0d0cb75ecc9926ce17322f05aa1bcbd",

@@ -15,13 +15,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "ec9ea609ea94a97ea2d1316b6418cd189f74e95dfe10d0c0e110e51f613a4861",
+      "content_sha256": "8eb1f1d913edfd31c4e1ea9ac2539d679584fc04900e50ebab9682ef60887d00",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "263ca9ce17591219bfc385b6c365bd0387cc8b51fc631e4cbe1915757d37aa7e",
+      "content_sha256": "2a6e2d1a1b21541c16236cddd396ea0e63997dedf4cce89f0f6261721bc02a81",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_25/verified_results.rust-workspace.json",
       "role": "document_reference"
@@ -46,7 +46,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 4,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Use one claim on the PR box with parities (0,0,0,1). Each deterministic assignment violates at least one context, giving L¹ defect at least 2 by the ±1 parity functional. The uniform mixture of the eight assignments violating exactly one attains 2. On the first two contexts the uniform restricted extension is exact. The full PR box itself is no-signalling, giving defect zero for that comparison class. Doubling the norm gives 4. Keeping defect 2 and empty support, the obstruction rule and the rule “exact below 3” give different terminal verdicts. For each omitted component, these two completions disagree on a common input, so there is no single evaluation function that agrees with every completion on all claims. Individual inputs may still have invariant receipts.",
   "statement_sha256": "b274ddc98038d6800850193a3152f021b29bbc336564682910621d314338017d",

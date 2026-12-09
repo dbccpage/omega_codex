@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "f6ba84becfb2e681b1cb6b23becb28a10f12b88d322fec5d5ab6721aae1937b8",
+      "content_sha256": "b12bc817612d0ade032cb5eed56d3bccf9d122562dfff5f925717fb419ac2f91",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/pass2/slice_03_tfqm_wdp_g3.md",
       "role": "document_reference"
@@ -65,7 +65,7 @@
       "basis": "recorded-discharge",
       "dag_id": "DER-11020",
       "edge_note_sha256": "f9e2443504570d63c1cf02dae60fd354ec07808d88304e8da4604a8ea8c5d111",
-      "statement_sha256": "a7411843193ab73adefda31f0942622acb3a1fcd772055764b532a27cb6475e4"
+      "statement_sha256": "d55110b68e0b64dc3b99508373742a201e4173887ac3473d8c4ecc501e61eef7"
     },
     "rationale": "The directed cycle attains the absolute minimum by its balanced residual. The two-triangle example gives a strict gap.",
     "reviewed_statement_sha256": "412d3be2ca1e42f1d2bef55a0627a514bf10549b638c1606d71f4c0614cc3fe4",

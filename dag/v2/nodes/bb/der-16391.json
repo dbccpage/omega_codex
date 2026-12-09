@@ -17,15 +17,15 @@
       ]
     },
     {
-      "bound_sha256": "5cffdc5ea71cba1249b07b2ade9b6b50b299d5f4473c670cfc268b6233fa9299",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "9a5d0ad98d7b3202f10991444b0bd65f9c484a852cc810f6f72aa297d11b8fec",
+      "crate": "workspace",
       "file": "code/rust/tests/m1_starting_point_audit.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:m1_starting_point_audit"
+      "target": "file:m1_starting_point_audit"
     },
     {
-      "content_sha256": "a36b963bb67660b15665c69ea3e685dfc17343975f14947f7f447999dcbbda94",
+      "content_sha256": "b2561ae0f7d7167342d4c2b57960b493c5ac76e34596afc50badc828ab3afa51",
       "kind": "local_disk",
       "path": "dag/derivations/integration/shortlist_44/README.md",
       "role": "document_reference"

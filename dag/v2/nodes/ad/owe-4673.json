@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "d0e55ef5ba198a905491fd149b0a58fdbd4d89d2a5d6d924e40f1baaa9512789",
+      "content_sha256": "35daff8966edb8053cd04b305da4f41aafbca3e47bb6710176f834363fc87db2",
       "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/PapersLeanRecovery/Publication/AuthorReview20261023/N004/Lean4/IdentityTypes.lean",
+      "path": "fm/lean/ProofChecks/Reasoning/GradeOne/IdentityTypes.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e525b73f810def8022b9076fc8b0f2f0abff39fec25d6791144c1169db2c89eb",
+      "content_sha256": "69a0d5633ddaa31f38bd3999623bb9d5adb345c9aa1f251d2b285b06b514a0f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_completion/RESULTS.md",
       "role": "document_reference"

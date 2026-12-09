@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/WdpBatch3.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/WdpBatch3.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.WdpBatch3",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_batch3_verification.json",
@@ -56,7 +56,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -70,21 +70,20 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b0f33bff55c993949a1ec36049f72f122f2ba153b1ecdb911f6e1fa86e635b6f",
+      "content_sha256": "a4eae415ffd40c29a8e91fa080a5d63a9345124dc66c576f52f07c9c139ca12e",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0575_wdp_out_5_future_faithful_compression.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "41f64ba22e50e2883404d45b62ae2f68032bc42bc425d16f4ead1734e0291bdc",
       "kind": "local_disk",
-      "path": "code/rust/wdp/rejection_and_compression.rs",
+      "path": "code/rust/src/wdp/rejection_and_compression.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -121,7 +120,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Lossless history compression depth is bounded by horizon limits where clipped count statistics become non-injective. Clipped signed counts are injective on event traces if and only if $T \\le 2h$.",
   "statement_sha256": "de6f9f36f6b7c3416d075de3a242c4f531e94d3fc76e5d6fded7c8db5046a6e0",

@@ -7,7 +7,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16466. Recovered claim (medium value): For the unit state (3/5, 4i/5), the computational projectors form a complete PVM with Born weights 9/25 and 16/25. Read in fm/lean/ProofChecks/DerivationSources/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/LevelEngine/SplitWeights.lean (sha256 189d51984c3d), pos_complete, pos_weights_exact. A check exists (level_engine/SplitWeights.lean:pos_weights_exact) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ae6501a00803850710a064313cfe7f401cbe50b2960101b327f9509718d0916b",
@@ -44,7 +44,7 @@
       "label": "Quantum measurement theory, state operations, state preparations",
       "review_slug": "computational-projector-probabilities",
       "role": "primary",
-      "statement_sha256": "5e72bf32ccde59354f57681045c15cc4293c83bca3ff83c8e12486216f5e016d",
+      "statement_sha256": "ae6501a00803850710a064313cfe7f401cbe50b2960101b327f9509718d0916b",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "computational-projector-probabilities",
       "role": "secondary",
-      "statement_sha256": "5e72bf32ccde59354f57681045c15cc4293c83bca3ff83c8e12486216f5e016d",
+      "statement_sha256": "ae6501a00803850710a064313cfe7f401cbe50b2960101b327f9509718d0916b",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "b2baf74d266c6223d54a2d3c284acaa4129ff74161d6f4b098948a1e78ee5254"
     },
     "rationale": "The original obligation and its recorded result both concern computational projector probabilities.",
-    "reviewed_statement_sha256": "5e72bf32ccde59354f57681045c15cc4293c83bca3ff83c8e12486216f5e016d",
+    "reviewed_statement_sha256": "ae6501a00803850710a064313cfe7f401cbe50b2960101b327f9509718d0916b",
     "slug": "computational-projector-probabilities",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

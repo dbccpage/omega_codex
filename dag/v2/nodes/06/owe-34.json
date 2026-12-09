@@ -7,19 +7,19 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "bf9397ac09afde42cfa69512d54516526dd99a2d3cf158f5289fb04b1111019c",
+      "content_sha256": "b06376cae56ee62e71f3ba94706e89fc936250a5f1e69674cd8d0e8a339b2c95",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/owe_34_translation_event_list_selection_rule.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "4b6396ba2c8253ade0a4cb8b22ffe993ce419e1fa7935d569f9e493398a0f6f8",
+      "content_sha256": "2661531921b5d0a7a6cd47038bb038e9f86fae0fe36e7369e32f7950bb304820",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14200_code_universe_stage2.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "content_sha256": "ce9a5f11c064e380bac0a4904a80f80025ccd21904acd7ccda2d3a520e802028",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
       "role": "document_reference"

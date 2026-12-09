@@ -45,7 +45,7 @@
       "target": "test:test_cf_negative_mass"
     },
     {
-      "content_sha256": "0b13afca71b42a8b6e873cdd3d32dc68a57efa5ffe175b06b403ec67617df349",
+      "content_sha256": "04db7da9f9d9aa8d2f812f190c8dd517f853e7a19068ea0dfbcc42d1d5d4331e",
       "kind": "local_disk",
       "path": "dag/derivations/03_finite_obstruction/signed_bell_reconstruction/README.md",
       "role": "document_reference"
@@ -123,7 +123,7 @@
     "N08",
     "RT-03"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For a supplied binary two-setting report, a signed section reproduces all reported moments after the declared scaling. On the supplied isotropic CHSH family with visibility p/d between zero and one and d positive, the minimum negative mass of normalized signed extensions is max(0,p/d-1/2), attained by the signed section, and a nonnegative joint exists exactly when 2p is at most d. For an all-correlations-one report the canonical signed section has negative mass 3/8 but the same report has a nonnegative joint. The scope is finite signed weights at a common integer scale.",
   "statement_sha256": "47f37ef35f269966b19c215ca26bca0923565e3d13c241bd55b987e45893b77e",

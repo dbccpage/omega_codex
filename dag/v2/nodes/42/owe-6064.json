@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): At the audited commit the obstruction receipt states annihilates_coboundary and norm_bounded as constants true, also for an unbalanced witness; evidence ref is a hash of the run key (F3). Legacy source: papers/pfp/publication/009/claim_ledger.source.md:G009-16,G009-17. Listed in the legacy claim map legacy_2026-11-10/PFP-25.map.json as PFP-25/p009-constant-receipt-fields; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "26a859a5f7de9b3f9860985479617390ca0d4b5290ab3927b5c82eb388c8521f",

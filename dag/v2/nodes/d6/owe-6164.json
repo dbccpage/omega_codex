@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-36164. Recovered claim (low value): If countOn p false ≠ countOn p true then no q with q ~ map not p (List.Perm) equals p: side exchange is in no automorphism; shown over every permutation. Legacy source: research/boundary_seed/lean/BoundarySeed/Challenge3.lean:countOn_perm,countOn_map_not,reflect_not_undone_by_renaming,retainedPlus_reflection_is_not_an_automorphism. Listed in the legacy claim map legacy_2026-11-09/L57-research-02.map.json as L57-research-02/unequal-count-obstruction; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "a91a831ef3524d754e882b4219ae73b8145cde83c4b508bb04db403db57a9dfa",

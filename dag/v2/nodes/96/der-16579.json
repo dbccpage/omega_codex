@@ -117,7 +117,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "7e92dbe7d584e833d83aa638b13a1c73f85207be263ef5effab683307b0dbf9e",
+      "bound_sha256": "f0dd3c269ffc3bb4e9ae62110aced668faa3da3bf7bac58f33c0ed05b7b4e2d4",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_chalmers_s3_joint_lorentzian_spinor.rs",
       "kind": "rust_check",
@@ -125,19 +125,19 @@
       "target": "test:test_chalmers_s3_joint_lorentzian_spinor"
     },
     {
-      "content_sha256": "c6c25bd3e54e1928b8f0bdd3b1e04d64924ed06df7f4be0dfa897a89cebec237",
+      "content_sha256": "04934c559146bf8f62dcd8a792c04b015ff14822764c3227baaecb4e44a75e3e",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "3f2b8e870f27c7e82413d00a56c765bb6a8a278638e166da41b4d49341d3d559",
+      "content_sha256": "cceb97a4230bbdba9d6a00de3fdb18fcdd59317d4f106d444fafca2b869d0204",
       "kind": "local_disk",
-      "path": "education/004_u1_genesis/primitives/omega_codex_eschaton/Campaign_Audit.md",
+      "path": "atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/omega_codex_eschaton/Campaign_Audit.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e25a684b7991868c5ce28f5649a3254672287d51e65de6d9941cf772a3d91ffc",
+      "content_sha256": "422e793e5951b1c920a4cadf9141c56f8169b628dec920cd7ed06f89c1dff2e6",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16579_eschaton_readout.md",
       "role": "document_reference"
@@ -170,7 +170,7 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 5,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Promotes WitnessedDifference.JointLorentzianCausalSpinor (94 checked Lean 4.33.0 theorems, zero classical axioms, exact zero-float Rust replay): a single shared rational squared-interval table lSq determines table consistency, timelike tracks, spatial slice minors, 24 pentachora (3,1) Lorentzian inertia (rejecting (2,2) table tampered22 via tampered_2_2_rejected), 6-sector hinge holonomy, cover-compatible order-4 Spin2LiftState transitions, 1-bit sheet report descent, and proper joint SR x GR x QM image (excluding ⟨1, negP, 4⟩) on six declared terms.",
   "statement_sha256": "401c9ccb974443782640529f835d0d9edaade8d23f6836f94c7df3e008f36ddd",

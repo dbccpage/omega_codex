@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): Conf_2(K_5) 2-complex built from the 15 disjoint-edge commuting squares: the 30x15 boundary matrix has rank_Q 7, so b_1^(2)(Q)=21-7=14; the Rust test and FiniteQM.lean literals use rank_Q=15, rank_F2=14 (b_1(Q)=6, b_1(F2)=7, torsion Z/2). The two cannot both describe that complex (Delta rank 8). A Z+Z/2 countermodel shows nonzero torsion rank does not identify the exchange loop as the torsion class. Listed in the legacy claim map tfqm_pfprust_2026-11-11/tfqm_other-0.map.json as tfqm_other-0/tfq0038-conf2-k5-rank-mismatch; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ff5d7cba5d3d45a2d9d055907ca556e5d0edcb50c653b3bbd7e2d20cd8678a30",

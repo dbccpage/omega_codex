@@ -9,19 +9,19 @@
       "target": "test:test_snf_retirement_m5"
     },
     {
-      "content_sha256": "a0f8fad7588bef86714236b084280e6fd9b47e7ee24ae329213478f06bcd4832",
+      "content_sha256": "b91024f4faf9367ab31de51cd317949e722f3b626dda3d71e6dc774f4364cfa2",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/m5_remaining_contracts.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f13bdb6a42f8d3bcf94dfbc8886522147c3fa325eb721a070ac571f412093b80",
+      "content_sha256": "98483b39c9a39bbc8d5d8939071df1dbf7108924529b471500da8a0e1a2c1f90",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/source_file_receipts.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b13f85e26cb1cc6eb5933388a5e667dfe176d752a0512797edae1b475515d316",
+      "content_sha256": "2e2d1de0a9152471341e3f91e979985c3e6bb90086cf9cb0465b9c867bd3076e",
       "kind": "local_disk",
       "path": "dag/derivations/10_snf_retirement/passage_and_face_matches.md",
       "role": "document_reference"
@@ -45,7 +45,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The contract nf.mssn.bqnf declares this proof obligation, whitespace collapsed: id mssn.bqnf.nilpotence, status theorem_shaped, ref omega_engine_atlas/coda_atlas/F004_papers/001_finite_obstruction_calculus/000_pre_genesis_to_mssn/paper.md, section 13.3 (the explicitly declared triangle face). The declaration does not discharge the obligation. d1_d0_of_declared_face gives zero integer circulation on the three arrows of a declared triangle whose endpoints match cyclically. Discharged by DER-10003.",
   "statement_sha256": "6e406cd7272e8de2ac0fd01184212d8102ba7b8f57126856a3deacb81262f136",

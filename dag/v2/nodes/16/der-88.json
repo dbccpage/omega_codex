@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/PairExcessCost.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/PairExcessCost.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.PairExcessCost",
       "receipt_path": "dag/derivations/09_information/evidence/lean_receipts/wdp_pair_excess_cost_verification.json",
@@ -119,11 +119,10 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "6216251712e58e7c9918e839f8aab339864287d43d7975920d0624611302ab54",
+      "bound_sha256": "f5b5bceacc93b66ee6355987244649056154faadec0ce2b94a47c38cc0e912de",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/tests/test_pair_excess_cost_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_pair_excess_cost_mutations.json",
       "role": "rust_check",
       "target": "test:test_pair_excess_cost_mutations"
     },
@@ -144,12 +143,12 @@
       "target": "test:test_pair_excess_counts"
     },
     {
-      "bound_sha256": "49d3b0675d59ca80e1ddead48b26efe87e3bfb0b716538b2233234b47e63690f",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "510507c285bdb02b6a9152836e20365c4fbfd6a68bb2e42dedb59d5107aab4a5",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/information.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_information"
+      "target": "file:information"
     },
     {
       "content_sha256": "bdbe15f00a6bb470deaea845bfde16e39ed4479c5464f839803e9197fe37f2e2",
@@ -158,19 +157,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "edf63c58f027adb7e6f2102065335ab63fc7b82cf962ee8ac24e04133036193e",
+      "content_sha256": "4fce813c4955cd780763e339ede5c865288a0dce8c56cd897a761b53aafc71b5",
       "kind": "local_disk",
       "path": "dag/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "569ea6ad4334ee0bddcc30798f920611c385f48fb4691520a9178d99eb3e433e",
+      "content_sha256": "2195a4aea6ddac109bd3e6ff9b79aeab6f0cd18f8ae2619625179b64386c9459",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_88_pair_excess_exact_change_minimum.md",
       "role": "document_reference"
@@ -206,7 +205,7 @@
     "N27",
     "N28"
   ],
-  "revision": 5,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/PairExcessCost.lean (core-only rebuild of H3V7N5QF@e38945d:lean4_core/Twentysecond/{State,Plain,Same,Cost,Reach}.lean): states with n terms and assertions as atom lists taken up to List.Perm, the four changes (add term, add assertion, remove assertion, identify two terms), the plain/together split and the integer excess M_r(x,y) - M_s(x,y). States that sameness at a fixed writing is equal term count plus WdpBatch4.Same22 on excess functions (same_iff_excess, same_iff_same22), that phi G = n + plain length equals n + sum over x,y < n of |excess| on well-formed states (phi_eq_excess), that one change raises phi by at most one and flips its parity so no single change returns to its result (Step.phi_le, Step.phi_parity, Step.not_same), that phi additions reach the plain state and phi is the fewest changes from the empty state over all finite Step sequences counted by number of changes (reach_plainSt, fewest_changes), that a shortest sequence is additions only ending with no pair asserted in both relations (shortest_additions), the reachability criterion between results (reach_criterion), that the first change only adds a term and the empty result is never returned to (first_change_adds_term, empty_never_returned), and carries negative fixtures: two changes adding 0r0 then 0s0 return to the start's result, and phi = 1 < 3 = size on that state (two_changes_return, fixture_phi_lt_size).",
   "statement_sha256": "4db16e63c69cbdabc59b8ebc494b3491ae53cb040fbc4e47a11b90d4b83e6323",
@@ -218,7 +217,7 @@
       "label": "Combinatorial optimization",
       "review_slug": "pair-excess-potential-gives-exact-step-minimum",
       "role": "primary",
-      "statement_sha256": "104b87ef7372e58a8eb62d8ba78612545c6b79aa89df47b398360c82585cd94a",
+      "statement_sha256": "4db16e63c69cbdabc59b8ebc494b3491ae53cb040fbc4e47a11b90d4b83e6323",
       "system": "MSC2020"
     },
     {
@@ -227,7 +226,7 @@
       "label": "Formal languages and automata",
       "review_slug": "pair-excess-potential-gives-exact-step-minimum",
       "role": "secondary",
-      "statement_sha256": "104b87ef7372e58a8eb62d8ba78612545c6b79aa89df47b398360c82585cd94a",
+      "statement_sha256": "4db16e63c69cbdabc59b8ebc494b3491ae53cb040fbc4e47a11b90d4b83e6323",
       "system": "MSC2020"
     },
     {
@@ -236,13 +235,13 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "pair-excess-potential-gives-exact-step-minimum",
       "role": "secondary",
-      "statement_sha256": "104b87ef7372e58a8eb62d8ba78612545c6b79aa89df47b398360c82585cd94a",
+      "statement_sha256": "4db16e63c69cbdabc59b8ebc494b3491ae53cb040fbc4e47a11b90d4b83e6323",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "Term count plus absolute excess gives the minimum number of the four declared changes from empty. The proof pairs a per-step bound with an explicit additions-only route.",
-    "reviewed_statement_sha256": "104b87ef7372e58a8eb62d8ba78612545c6b79aa89df47b398360c82585cd94a",
+    "reviewed_statement_sha256": "4db16e63c69cbdabc59b8ebc494b3491ae53cb040fbc4e47a11b90d4b83e6323",
     "slug": "pair-excess-potential-gives-exact-step-minimum",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -48,7 +48,7 @@
       ]
     },
     {
-      "bound_sha256": "f2b64a1218e3331fa16bcbfab273f583e48e0e66c44b668b88fa4874c8ecc4c5",
+      "bound_sha256": "d54c864303303df1d732ecc94e2f2a9a3d511b2b078adde37b48b53a1a9698c3",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_higher_categories_stage4.rs",
       "kind": "rust_check",
@@ -56,11 +56,10 @@
       "target": "test:test_higher_categories_stage4"
     },
     {
-      "bound_sha256": "ddd8980fa8282b7e875614619ea7bfe3b84209160fe4398d594b070026fc6a08",
+      "bound_sha256": "3fb6dc8e88930b59bfcc4c30909a8161c3fa8d59112e9d41acba481d191b2bb7",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_higher_categories_stage4_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_higher_categories_stage4_mutations.json",
       "role": "rust_check",
       "target": "test:test_higher_categories_stage4_mutations"
     },
@@ -71,7 +70,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c59348a01d917d94c6f8418bbd12acf089217c96802f51041bdbeefb415cc0f7",
+      "content_sha256": "1dae81fe077692d63881aa5121d6d53ae4587fbfe32ba3cd1e2ef3b44475af32",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_14400_higher_categories_stage4.md",
       "role": "document_reference"
@@ -104,7 +103,7 @@
     "N17",
     "N18"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/MonoidalAssociatorObstruction.lean (formal distinction and structural obstruction; imports Z2Associator and WitnessedIdentityGroupoid; dependencies within Quot.sound): equips a Bool-graded monoidal presentation family with grade tensor xor, unit grade false, fiber xorPres at each grade, and rebracketing 1-paths alpha : Bool^3 -> WPath xorPres xorPres. Establishes the exhaustive group isomorphism (Bool, xor) <-> (WPath xorPres xorPres, compPath) via isoOfBit and bitOfIso (isoOfBit_false, isoOfBit_true, bitOfIso_isoOfBit, isoOfBit_injective, isoOfBit_xor, isoOfBit_inv, bij_fwd_injective, every_wpath_xorPres_eq_isoOfBit, bitOfIso_compPath, compPath_xorPres_comm_and_self_inv, every_associator_eq_isoAssociator, tableOfAssociator_isoAssociator). Equates PentagonXor (isoAssociator a) with Z2Associator.Coherent a (pentagonXor2_iff_pentagonXor, pentagonXor_iff_diagram_order, pentagonXor_isoAssociator_iff) and TriangleXor (isoAssociator a) with forall x z, a x false z = false (triangleXor_isoAssociator_iff), showing strictAssociator and xyzAssociator := isoAssociator Z2Associator.xyz satisfy both pentagon and triangle and exhaust PentagonXor /\\ TriangleXor across all 256 3-tables (strictAssociator_pentagon_and_triangle, xyzAssociator_pentagon_and_triangle, coherent_and_normalized_vals, pentagonXor_and_triangleXor_iff_strict_or_xyz). Equates monoidal rebracketing to strictAssociator with Z2Associator.cob (bool_hexagon_solve, monoidalRebracket_table_eq_xor_cob, monoidalRebracket_to_strict_eq_cob, strictifiable_isoAssociator_iff_isCoboundary), and shows monoidalParityReadout equals Z2Associator.inv (monoidalParityReadout_eq_inv), is invariant under all rebracketings (monoidalParityReadout_rebracket_eq, monoidalParityReadout_rebracketAssociator_eq), takes false on strictAssociator and true on xyzAssociator (monoidalParityReadout_strictAssociator, monoidalParityReadout_xyzAssociator), showing no permitted rebracketing strictifies xyzAssociator and replacing it with any strictifiable table changes monoidalParityReadout (xyzAssociator_not_strictifiable, strictification_must_change_readout, pentagonXor_dichotomy, ownNegAssociator_readout_false_not_pentagon_not_strictifiable). Exhaustive integer-only Rust census over all 256 3-tables a : Bool^3 -> Bool and 16 rebracketings b : Bool^2 -> Bool confirms 8 PentagonXor tables (4 coboundaries {0, 90, 170, 240} with readout false + 4 non-coboundaries {42, 112, 128, 218} with readout true), 16 TriangleXor tables, and 2 coherent normalized tables {0, 128} spanning 2 unit-normalized cohomology classes across 4,096 checked rebracketing pairs (0 failures).",
   "statement_sha256": "7b72b5ff5cad6880b8a7a3a5d191245e1a1d8a8edb585a74e71de8685935c715",
@@ -116,7 +115,7 @@
       "label": "Monoidal categories, symmetric monoidal categories",
       "review_slug": "bool-graded-pentagon-triangle-classification-and-associator-obstruction",
       "role": "primary",
-      "statement_sha256": "61b3a42004977682e1b5166186c3c95de15bba7ab91c871cbcc3532dc5c32487",
+      "statement_sha256": "7b72b5ff5cad6880b8a7a3a5d191245e1a1d8a8edb585a74e71de8685935c715",
       "system": "MSC2020"
     },
     {
@@ -125,7 +124,7 @@
       "label": "Higher categories and homotopical algebra",
       "review_slug": "bool-graded-pentagon-triangle-classification-and-associator-obstruction",
       "role": "secondary",
-      "statement_sha256": "61b3a42004977682e1b5166186c3c95de15bba7ab91c871cbcc3532dc5c32487",
+      "statement_sha256": "7b72b5ff5cad6880b8a7a3a5d191245e1a1d8a8edb585a74e71de8685935c715",
       "system": "MSC2020"
     },
     {
@@ -134,13 +133,13 @@
       "label": "Group theory and generalizations",
       "review_slug": "bool-graded-pentagon-triangle-classification-and-associator-obstruction",
       "role": "secondary",
-      "statement_sha256": "61b3a42004977682e1b5166186c3c95de15bba7ab91c871cbcc3532dc5c32487",
+      "statement_sha256": "7b72b5ff5cad6880b8a7a3a5d191245e1a1d8a8edb585a74e71de8685935c715",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The two coherent normalized associator tables exhaust the declared grading. The nontrivial table resists the supplied two-table rebracketing equivalence.",
-    "reviewed_statement_sha256": "61b3a42004977682e1b5166186c3c95de15bba7ab91c871cbcc3532dc5c32487",
+    "reviewed_statement_sha256": "7b72b5ff5cad6880b8a7a3a5d191245e1a1d8a8edb585a74e71de8685935c715",
     "slug": "bool-graded-pentagon-triangle-classification-and-associator-obstruction",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

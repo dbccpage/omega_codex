@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/GenesisConstruction.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/GenesisConstruction.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.GenesisConstruction",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_genesis_construction_verification.json",
@@ -29,7 +29,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -37,21 +37,20 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5cd9a812bdf5e8674836a332808fcf88b973d5c168b8f81820eb7edf59500464",
+      "content_sha256": "23c0d945bde2c4b5bb8dc689811c458afe15b5227c874ab493713c8d18d17a4d",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0634_wdp_gb09_genesis_construction_history_replay.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7c79e9e140f20d7a61a34b4252a1b5d3bca923c6f04f64b37b3c2cf25cb03f7b",
       "kind": "local_disk",
-      "path": "code/rust/wdp_genesis_bridges/vacuum_inscription.rs",
+      "path": "code/rust/src/wdp_genesis_bridges/vacuum_inscription.rs",
       "role": "tfq_primary_rust_module"
     }
   ],
@@ -88,7 +87,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp gb09 genesis construction history replay formalizes exact relations verified by Lean theorems accepted_replay_has_typed_history, replay_commutes over declared finite carriers.",
   "statement_sha256": "5c5cc889b70090af856d7244c159686beb9b1a29bfe74f634f1daf09f633c288",
@@ -117,7 +116,7 @@
     "comparison": {
       "basis": "shared-lean-declarations",
       "dag_id": "DER-32",
-      "statement_sha256": "9ee6a6f7558ed82cc029145938e0997ee87ada3e5601b337f09231a27b881456"
+      "statement_sha256": "7f530eea3ec43df0197300cffcb3274cd5e5862d3a39a3a9dba741d72a2044d6"
     },
     "rationale": "Accepted partial replay yields a typed history. The named replay transport law uses a commuting simulation between the two event systems.",
     "reviewed_statement_sha256": "5c5cc889b70090af856d7244c159686beb9b1a29bfe74f634f1daf09f633c288",

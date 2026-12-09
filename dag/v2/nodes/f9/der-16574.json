@@ -103,7 +103,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "fbcc9eb6f910921e626840aaa1ec0e64e3ebef1d81f9f8921bc7e2c03fa22559",
+      "bound_sha256": "88b2bc89b3a98b7e4a11daad622b56e05ed3da4597b0bef15a55ad7e26e8845d",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_chalmers_path1_path2_mainline.rs",
       "kind": "rust_check",
@@ -123,13 +123,12 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c6c25bd3e54e1928b8f0bdd3b1e04d64924ed06df7f4be0dfa897a89cebec237",
+      "content_sha256": "04934c559146bf8f62dcd8a792c04b015ff14822764c3227baaecb4e44a75e3e",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_16573_chalmers_unification_paths.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f259a9a09dead035e0208c050f226dd2788961c4fe6d1d0c8de1f93e467ee460",
       "kind": "local_disk",
       "path": "experiments/chalmers/docs/five_omega_codex_unification_paths.md",
       "role": "document_reference"
@@ -167,7 +166,7 @@
   "research_map_refs": [
     "N28"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Derives So4Q star-loop holonomy directly from exact Cayley-Menger normal determinants and Schur-complement inner products on Pythagorean plane rotations, enforcing cyclic shared-face metric compatibility (sectorsMetricCompatibleB) on MetricHingeStar, separating flatMetricLoop (4*p_+ = 4) from curvedMetricLoop (m_22 = 277729/390625, 4*p_+ = 1336708/390625) with four hostile term-drop and ungluable-5-sector mimics on S0_lean_core_host; OWE-10705 remains OWED.",
   "statement_sha256": "fc0c39d95ba4246e54c87fc157dae5f6b7403e4b9428fc074da9ead541d688c7",

@@ -45,7 +45,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "cbb0b7ce88ee98273a4ff66660f0ef3a4cf64faa9deda75a831bda3cc77fa6e8",
+      "bound_sha256": "a93b624c6a40e72b3f956ff91721d8a85fc468c6bf945c28e76b48becff8ad94",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/bin/check_wave2_and_po.rs",
       "kind": "rust_check",
@@ -53,12 +53,12 @@
       "target": "bin:check_wave2_and_po"
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
       "content_sha256": "2f1367f2497cfb13cc52257cfa4e9d2902dd5cd28f8f741f8ebe65e6487619af",
@@ -67,13 +67,13 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "9b1a9f2ada82ea00dba217e0301eb7fafd011f895e9d1cf41c2960a60230ad4d",
+      "content_sha256": "ad37a775330fcbff3b3a4fbe01a4ed6717e7a9c0e60db440802a4f899f83dda4",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/tfq_0650_wdp_sc03_finite_process_composition_unitary_reversal.md",
       "role": "document_reference"
@@ -111,7 +111,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discrete wdp sc03 finite process composition unitary reversal formalizes exact relations verified by Lean theorems mdagger_involutive, mmul_assoc over declared finite carriers.",
   "statement_sha256": "bab84d438e463ea976da10910067fc1f70785ffc0a16d4877d2e91ddc658b3bd",

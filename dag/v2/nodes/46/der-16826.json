@@ -29,7 +29,7 @@
       "target": "file:semantics"
     },
     {
-      "content_sha256": "65a69d01fe2ffb65537743fcc6e0601d14fa3a70b6d16c27d8e40623562acecc",
+      "content_sha256": "36955a82cae7fb6dc343f15785c5d9d09db482ae9699f789c379ef7450f54464",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/paired/README.md",
       "role": "document_reference"
@@ -54,7 +54,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Successful predicate/projection evaluation yields the canonicalized finite query or join image. Membership has a selected witness, and canonicalization preserves membership and removes duplicates.",
   "statement_sha256": "8c5e7e4d71f42246d716b2e8e662a782afe1b452444cb3d15bd876e216b6161c",

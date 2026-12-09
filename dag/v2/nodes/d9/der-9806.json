@@ -33,22 +33,21 @@
       "target": "test:test_booked_phase"
     },
     {
-      "bound_sha256": "5bc667068126e4466b6d1f4b4354da2cdf089217d5c94cdd9720f6b4118a0b04",
+      "bound_sha256": "63d1ca7f137fa510c418c95bec74d9b70f3df065527efb472fc76975ba9fedd7",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_booked_phase_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_booked_phase_mutations.json",
       "role": "rust_check",
       "target": "test:test_booked_phase_mutations"
     },
     {
-      "content_sha256": "e0f1849a685b0f460f5e8dadeb9e24c0c1ee37ded1b226a4c73a98ffa7d1cea3",
+      "content_sha256": "843637666fc1cd078a0bd3f755a29fa08b11b21d41841be5df21457631544e9e",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/booked_phase_registered/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "ea41fa70c284094efe0488ee451664206b6b36ed23962d19272de3a1ab07f43a",
+      "content_sha256": "cb1f0ed2c9e49c07c964d003ff796effeca85737277efb99c6de347febb788e5",
       "kind": "local_disk",
       "path": "dag/derivations/10_finite_qm_core/booked_phase/llm.txt",
       "role": "document_reference"
@@ -77,7 +76,7 @@
   "research_map_refs": [
     "N23"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/BookedPhase/SupportAware.lean (Namespaced copy of lean4/DerivationSources/N10FiniteQmCore/BookedPhase/Lean/SupportAware.lean (booked_phase_round0@87784a4); core only, axioms within propext and Quot.sound. Imports BookedPhase.CCZCompiler (DER-9805).) Rewriting booked cubic factors modulo the support rows with supplied hints preserves the amplitude (reduce_correct), and the controlled-equality fixture drops a booking that coordinate booking needs. Known results, checked here; no novelty is claimed. A Rust check replays the definitions on exact Gaussian-integer values and a statement mutation fails to compile.",
   "statement_sha256": "2b24fcade0d997363f14ed388dff30050c28fec564cf1db29684debf46efb4f2",
@@ -89,7 +88,7 @@
       "label": "Quantum gates",
       "review_slug": "support-row-reduction-preserves-conditioned-phase-amplitude",
       "role": "primary",
-      "statement_sha256": "024a4645dc3444185a56475cab90162e1aa6aa6770c20bfa86dd5d4b34d34397",
+      "statement_sha256": "2b24fcade0d997363f14ed388dff30050c28fec564cf1db29684debf46efb4f2",
       "system": "MSC2020"
     },
     {
@@ -98,7 +97,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "support-row-reduction-preserves-conditioned-phase-amplitude",
       "role": "secondary",
-      "statement_sha256": "024a4645dc3444185a56475cab90162e1aa6aa6770c20bfa86dd5d4b34d34397",
+      "statement_sha256": "2b24fcade0d997363f14ed388dff30050c28fec564cf1db29684debf46efb4f2",
       "system": "MSC2020"
     },
     {
@@ -107,13 +106,13 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "support-row-reduction-preserves-conditioned-phase-amplitude",
       "role": "secondary",
-      "statement_sha256": "024a4645dc3444185a56475cab90162e1aa6aa6770c20bfa86dd5d4b34d34397",
+      "statement_sha256": "2b24fcade0d997363f14ed388dff30050c28fec564cf1db29684debf46efb4f2",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The supplied rewrite hints replace cubic factors modulo affine support and preserve the amplitude. The equality fixture removes one booked form.",
-    "reviewed_statement_sha256": "024a4645dc3444185a56475cab90162e1aa6aa6770c20bfa86dd5d4b34d34397",
+    "reviewed_statement_sha256": "2b24fcade0d997363f14ed388dff30050c28fec564cf1db29684debf46efb4f2",
     "slug": "support-row-reduction-preserves-conditioned-phase-amplitude",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

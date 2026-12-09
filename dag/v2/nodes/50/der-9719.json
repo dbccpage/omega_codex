@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Handoffs/InvolutionPrimitive/InvolutionPrimitiveTrial.lean",
+      "file": "fm/lean/AnomalonCosmos/U1/19L57G1/InvolutionPrimitiveTrial.lean",
       "kind": "lean_decl",
       "module": "Handoffs.InvolutionPrimitive.InvolutionPrimitiveTrial",
       "receipt_path": "dag/derivations/11_registered_modules/involution_primitive_trial/evidence/lean.json",
@@ -41,13 +41,13 @@
       ]
     },
     {
-      "content_sha256": "f4cd7fb2f8c50b18e0315d5a7a610df43ac4d8096070b8a76e04a88af23f3e03",
+      "content_sha256": "5d8febbf57fbc9209fc1ae16c6c0f0ccb96b13093ad896570367e566411e3344",
       "kind": "local_disk",
       "path": "dag/derivations/11_registered_modules/involution_primitive_trial/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "cc472064a52d863a70c1d610c32b688b971004c9bbc6a6c6a9451995ea8f4d21",
+      "content_sha256": "45517b044bb6ae845ecac3b2ef3c5484dc569d05fa1cb51cd22c97ee42cec3a2",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/involution_primitive/README.md",
       "role": "document_reference"

@@ -3,11 +3,11 @@
     {
       "content_sha256": "502c29a079f2392e45a227407cf294c8e2eef41641ff174c77c8807c3181e35b",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "07e6d88bbe76601ebe1932dc0a51240a9f09e2a75a0c871c9a110aa55076d023",
+      "content_sha256": "a99f08d22c546bc72daf10b4883fa1e235df8622142e471f19ce6e99314f7d23",
       "kind": "local_disk",
       "path": "dag/derivations/integration/ready_intake_50/README.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16323. Recovered claim (high value): Projection to the Rees quotient commutes with substitution, and bottom absorbs on both sides (project_substitution, bottom_outer_absorbs, bottom_inner_absorbs). Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/GateIdeal.lean (sha256 502c29a079f2), project_substitution, bottom_*_absorbs. A check exists (woland/GateIdeal.lean:project_substitution) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "2fa05d11fb97965e40e1ded23fdc9fe3d1e8140ef73eb0d78340669d226de1c7",
@@ -44,7 +44,7 @@
       "label": "Operads (general)",
       "review_slug": "rees-substitution-and-absorption",
       "role": "primary",
-      "statement_sha256": "de7256f93d467ec459fe9403d9a2c7b720ec01f64a91571675b27ac986bed599",
+      "statement_sha256": "2fa05d11fb97965e40e1ded23fdc9fe3d1e8140ef73eb0d78340669d226de1c7",
       "system": "MSC2020"
     },
     {
@@ -53,13 +53,13 @@
       "label": "Associative rings and algebras",
       "review_slug": "rees-substitution-and-absorption",
       "role": "secondary",
-      "statement_sha256": "de7256f93d467ec459fe9403d9a2c7b720ec01f64a91571675b27ac986bed599",
+      "statement_sha256": "2fa05d11fb97965e40e1ded23fdc9fe3d1e8140ef73eb0d78340669d226de1c7",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The projection preserves substitution and bottom absorbs composition in either input on the specified quotient.",
-    "reviewed_statement_sha256": "de7256f93d467ec459fe9403d9a2c7b720ec01f64a91571675b27ac986bed599",
+    "reviewed_statement_sha256": "2fa05d11fb97965e40e1ded23fdc9fe3d1e8140ef73eb0d78340669d226de1c7",
     "slug": "rees-substitution-and-absorption",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

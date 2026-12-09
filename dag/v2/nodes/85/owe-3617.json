@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): The untagged reifying refusal discipline's stepper equals occurrence admission on every state and event; only the tagged discipline yields a witnessed oriented pair in two admissions. Legacy source: paper/refusal_difference.md:R4; lean4/Derivation/Refusal.lean:reifyUntagged_eq_occurrence/reifyTagged_two_admissions. Listed in the legacy claim map legacy_2026-11-09/L57-paper-misc.map.json as L57-paper-misc/refusal-untagged-is-occurrence; main carries only a special case or weaker form (DER-09 / fm/lean/RetentionAndRefusal.lean:reifyUntagged_grows_carrier_on_dup,tag_separates_reified_modes). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "7f886fb7350d296eb7b9d2b0bf2ad850a45706a6f1cfc6268729a2a9bff11df7",
@@ -37,7 +37,7 @@
       "label": "Formal languages and automata",
       "review_slug": "untagged-refusal-step-equivalence-and-tagged-orientation-witness",
       "role": "primary",
-      "statement_sha256": "d8e0a87da52f8d0b562eaaafe637ab5cd07808e6d9f32ef560f502e63a30b453",
+      "statement_sha256": "7f886fb7350d296eb7b9d2b0bf2ad850a45706a6f1cfc6268729a2a9bff11df7",
       "system": "MSC2020"
     },
     {
@@ -46,13 +46,13 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "untagged-refusal-step-equivalence-and-tagged-orientation-witness",
       "role": "secondary",
-      "statement_sha256": "d8e0a87da52f8d0b562eaaafe637ab5cd07808e6d9f32ef560f502e63a30b453",
+      "statement_sha256": "7f886fb7350d296eb7b9d2b0bf2ad850a45706a6f1cfc6268729a2a9bff11df7",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The untagged stepper agrees with occurrence insertion. The tagged case supplies the witness of orientation over two steps.",
-    "reviewed_statement_sha256": "d8e0a87da52f8d0b562eaaafe637ab5cd07808e6d9f32ef560f502e63a30b453",
+    "reviewed_statement_sha256": "7f886fb7350d296eb7b9d2b0bf2ad850a45706a6f1cfc6268729a2a9bff11df7",
     "slug": "untagged-refusal-step-equivalence-and-tagged-orientation-witness",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

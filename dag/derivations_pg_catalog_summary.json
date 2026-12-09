@@ -1,0 +1,298 @@
+{
+  "catalog_summary": {
+    "revision": "00edc34c8b9d9f5944a1a44fc6684772a0cd2a43",
+    "object_count": 11416,
+    "text_body_count": 11296,
+    "binary_meta_count": 120,
+    "section_count": 63123,
+    "claim_count": 4802,
+    "dag_morphism_count": 11231,
+    "derivation_claim_morphism_count": 10854,
+    "relocation_morphism_count": 1308,
+    "categories_count": 45,
+    "artifact_type_counts": {
+      "archive_blob": 102,
+      "audit_record": 278,
+      "binary_image": 12,
+      "claim_ledger": 18,
+      "claim_prose": 2110,
+      "config_manifest": 47,
+      "control_file": 13,
+      "document_pdf": 6,
+      "figure_asset": 19,
+      "general_prose": 2493,
+      "lean_receipt": 1145,
+      "log_trace": 34,
+      "plain_text": 922,
+      "rust_receipt": 399,
+      "source_code": 386,
+      "structured_data": 2954,
+      "table_data": 73,
+      "topic_readme": 405
+    },
+    "naming_status_counts": {
+      "canonical_claim_md": 2083,
+      "canonical_snake_case": 3366,
+      "canonical_special": 383,
+      "legacy_nonconforming": 5584
+    },
+    "top_categories_by_file_count": [
+      [
+        "tfqm",
+        4282
+      ],
+      [
+        "integration",
+        2131
+      ],
+      [
+        "09_information",
+        1027
+      ],
+      [
+        "cw_migration",
+        724
+      ],
+      [
+        "06_wdp",
+        642
+      ],
+      [
+        "01_pregenesis",
+        334
+      ],
+      [
+        "08_spine",
+        315
+      ],
+      [
+        "lggr",
+        290
+      ],
+      [
+        "03_finite_obstruction",
+        263
+      ],
+      [
+        "29_computation",
+        172
+      ],
+      [
+        "10_snf_retirement",
+        161
+      ],
+      [
+        "08_succession",
+        126
+      ],
+      [
+        "evidence",
+        121
+      ],
+      [
+        "02_genesis",
+        120
+      ],
+      [
+        "10_finite_qm_core",
+        83
+      ]
+    ],
+    "sample_legacy_nonconforming": [
+      {
+        "rel_path": "01_pregenesis/checks/pgw-context-fidelity.contract.score.yaml",
+        "category_code": "01_pregenesis",
+        "artifact_type": "structured_data"
+      },
+      {
+        "rel_path": "01_pregenesis/checks/pgw-context-fidelity.py.txt",
+        "category_code": "01_pregenesis",
+        "artifact_type": "plain_text"
+      },
+      {
+        "rel_path": "01_pregenesis/checks/pgw-identity-convention-undecidable.contract.score.yaml",
+        "category_code": "01_pregenesis",
+        "artifact_type": "structured_data"
+      },
+      {
+        "rel_path": "01_pregenesis/checks/pgw-identity-convention-undecidable.py.txt",
+        "category_code": "01_pregenesis",
+        "artifact_type": "plain_text"
+      },
+      {
+        "rel_path": "01_pregenesis/checks/tfq-0374.contract.score.yaml",
+        "category_code": "01_pregenesis",
+        "artifact_type": "structured_data"
+      },
+      {
+        "rel_path": "01_pregenesis/checks/tfq-0374.py.txt",
+        "category_code": "01_pregenesis",
+        "artifact_type": "plain_text"
+      },
+      {
+        "rel_path": "01_pregenesis/checks/tfq-0376.py.txt",
+        "category_code": "01_pregenesis",
+        "artifact_type": "plain_text"
+      },
+      {
+        "rel_path": "01_pregenesis/der_19/evidence/minimal_chain/0_README.md",
+        "category_code": "01_pregenesis",
+        "artifact_type": "general_prose"
+      },
+      {
+        "rel_path": "01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/README.md",
+        "category_code": "01_pregenesis",
+        "artifact_type": "topic_readme"
+      },
+      {
+        "rel_path": "01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/SHA256SUMS",
+        "category_code": "01_pregenesis",
+        "artifact_type": "plain_text"
+      },
+      {
+        "rel_path": "01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/audit.md",
+        "category_code": "01_pregenesis",
+        "artifact_type": "general_prose"
+      },
+      {
+        "rel_path": "01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/finite_checks.json",
+        "category_code": "01_pregenesis",
+        "artifact_type": "structured_data"
+      },
+      {
+        "rel_path": "01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/finite_checks.py",
+        "category_code": "01_pregenesis",
+        "artifact_type": "source_code"
+      },
+      {
+        "rel_path": "01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/prompt_development_chat.json",
+        "category_code": "01_pregenesis",
+        "artifact_type": "structured_data"
+      },
+      {
+        "rel_path": "01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/prompt_development_chat.md",
+        "category_code": "01_pregenesis",
+        "artifact_type": "general_prose"
+      },
+      {
+        "rel_path": "01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/SHA256SUMS",
+        "category_code": "01_pregenesis",
+        "artifact_type": "plain_text"
+      },
+      {
+        "rel_path": "01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/answers.md",
+        "category_code": "01_pregenesis",
+        "artifact_type": "general_prose"
+      },
+      {
+        "rel_path": "01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/01_round1_chat1.request.json",
+        "category_code": "01_pregenesis",
+        "artifact_type": "structured_data"
+      },
+      {
+        "rel_path": "01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/01_round1_chat1.response.json",
+        "category_code": "01_pregenesis",
+        "artifact_type": "structured_data"
+      },
+      {
+        "rel_path": "01_pregenesis/der_20_seed_audit/seed_audit_2026-11-01/run/calls/02_round1_chat2.request.json",
+        "category_code": "01_pregenesis",
+        "artifact_type": "structured_data"
+      }
+    ]
+  },
+  "postgres_verification": {
+    "copy_load_seconds": 192.287,
+    "db_counts": {
+      "objects": 11416,
+      "text_bodies": 11296,
+      "binary_meta": 120,
+      "sections": 63123,
+      "claims": 4802,
+      "dag_morphisms": 11231,
+      "claim_morphisms": 10854
+    },
+    "nullable_columns": 0,
+    "explain_plans": {
+      "fts_gin_body": [
+        "Limit  (cost=3041.88..3100.58 rows=10 width=82) (actual time=1183.656..1197.987 rows=10.00 loops=1)",
+        "  Buffers: shared hit=26463 read=14632 dirtied=2 written=3479",
+        "  ->  Nested Loop  (cost=3041.88..4092.59 rows=179 width=82) (actual time=1183.651..1197.964 rows=10.00 loops=1)",
+        "        Buffers: shared hit=26463 read=14632 dirtied=2 written=3479",
+        "        ->  Gather Merge  (cost=3041.59..3061.99 rows=179 width=160) (actual time=1181.562..1181.696 rows=10.00 loops=1)",
+        "              Workers Planned: 1",
+        "              Workers Launched: 1",
+        "              Buffers: shared hit=26406 read=14554 written=3479",
+        "              ->  Sort  (cost=2041.58..2041.85 rows=105 width=160) (actual time=1036.436..1036.488 rows=101.50 loops=2)",
+        "                    Sort Key: (ts_rank_cd(b.fts_doc, '''obstruct'' & ''compat'''::tsquery)) DESC",
+        "                    Sort Method: quicksort  Memory: 48kB",
+        "                    Buffers: shared hit=26406 read=14554 written=3479",
+        "                    Worker 0:  Sort Method: quicksort  Memory: 44kB",
+        "                    ->  Parallel Seq Scan on derivation_text_body b  (cost=0.00..2038.06 rows=105 width=160) (actual time=20.671..1034.349 rows=216.00 loops=2)",
+        "                          Filter: (fts_doc @@ '''obstruct'' & ''compat'''::tsquery)",
+        "                          Rows Removed by Filter: 5432",
+        "                          Buffers: shared hit=26367 read=14553 written=3478",
+        "        ->  Index Scan using derivation_object_pkey on derivation_object o  (cost=0.29..5.76 rows=1 width=55) (actual time=1.353..1.353 rows=1.00 loops=10)",
+        "              Index Cond: (object_id = b.object_id)",
+        "              Index Searches: 10",
+        "              Buffers: shared hit=9 read=29",
+        "Planning:",
+        "  Buffers: shared hit=44 read=36 dirtied=3 written=36",
+        "Planning Time: 20.829 ms",
+        "Execution Time: 1202.709 ms"
+      ],
+      "jsonb_gin_meta": [
+        "Bitmap Heap Scan on derivation_text_body  (cost=378.41..445.45 rows=18 width=55) (actual time=3.889..3.898 rows=19.00 loops=1)",
+        "  Recheck Cond: (metadata_jsonb @> '{\"ext\": \".svg\"}'::jsonb)",
+        "  Heap Blocks: exact=10",
+        "  Buffers: shared hit=1 read=98",
+        "  ->  Bitmap Index Scan on ix_derivation_text_body_meta_gin  (cost=0.00..378.40 rows=18 width=0) (actual time=3.448..3.449 rows=38.00 loops=1)",
+        "        Index Cond: (metadata_jsonb @> '{\"ext\": \".svg\"}'::jsonb)",
+        "        Index Searches: 1",
+        "        Buffers: shared hit=1 read=88",
+        "Planning:",
+        "  Buffers: shared hit=3 read=16 dirtied=2",
+        "Planning Time: 3.077 ms",
+        "Execution Time: 5.255 ms"
+      ],
+      "cat_type_covering": [
+        "Index Only Scan using ix_derivation_object_cat_type on derivation_object  (cost=0.41..300.08 rows=119 width=112) (actual time=0.912..3.526 rows=221.00 loops=1)",
+        "  Index Cond: ((category_code = '06_wdp'::text) AND (artifact_type_code = 'claim_prose'::text))",
+        "  Heap Fetches: 417",
+        "  Index Searches: 1",
+        "  Buffers: shared read=41 dirtied=5",
+        "Planning Time: 0.194 ms",
+        "Execution Time: 3.573 ms"
+      ],
+      "claim_morphism_join": [
+        "Nested Loop  (cost=0.57..20.93 rows=2 width=85) (actual time=0.684..0.756 rows=4.00 loops=1)",
+        "  Buffers: shared hit=15 read=7",
+        "  ->  Index Only Scan using ix_derivation_claim_morphism_claim on derivation_claim_morphism m  (cost=0.29..4.32 rows=2 width=28) (actual time=0.311..0.315 rows=4.00 loops=1)",
+        "        Index Cond: (claim_id = 'DER-52'::text)",
+        "        Heap Fetches: 0",
+        "        Index Searches: 1",
+        "        Buffers: shared hit=1 read=2",
+        "  ->  Index Scan using derivation_object_pkey on derivation_object o  (cost=0.29..8.30 rows=1 width=89) (actual time=0.105..0.105 rows=1.00 loops=4)",
+        "        Index Cond: (object_id = m.object_id)",
+        "        Index Searches: 4",
+        "        Buffers: shared hit=11 read=5",
+        "Planning:",
+        "  Buffers: shared hit=7 read=7",
+        "Planning Time: 0.721 ms",
+        "Execution Time: 0.792 ms"
+      ],
+      "pgvector_hnsw": [
+        "Limit  (cost=4.01..8.02 rows=1 width=276) (actual time=0.029..0.038 rows=5.00 loops=1)",
+        "  Buffers: shared hit=21",
+        "  ->  Index Scan using ix_derivation_embedding_hnsw on derivation_embedding  (cost=4.01..8.02 rows=1 width=276) (actual time=0.027..0.036 rows=5.00 loops=1)",
+        "        Order By: (embedding <=> '[0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031,0.051031]'::vector(384))",
+        "        Index Searches: 1",
+        "        Buffers: shared hit=21",
+        "Planning:",
+        "  Buffers: shared hit=17 read=4",
+        "Planning Time: 0.329 ms",
+        "Execution Time: 0.337 ms"
+      ]
+    }
+  }
+}

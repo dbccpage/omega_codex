@@ -20,23 +20,23 @@
       ]
     },
     {
-      "bound_sha256": "56f434898e8b1b23c49ab118a147df9bd32202dafc6120eee547a688a5b7b3b0",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a700450b950495b1a0f664599d812f78ca47e6b5cc98867d7233af98972a56f0",
+      "crate": "workspace",
       "file": "code/rust/tests/cw_synthetic_trials.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:cw_synthetic_trials"
+      "target": "file:cw_synthetic_trials"
     },
     {
-      "content_sha256": "3d486daf8e66fe052fbd9200d2ebdc5fcac1c309ef50f717949c405f099c8595",
+      "content_sha256": "2402e5dc8a411d9a8df999764c1e3004b0dc565cf463e305a4e3e5ad78456f20",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10563_synthetic_trials.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -58,7 +58,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "On three hidden bits with the seven parity queries of masks 4, 2, 1, 6, 5, 3, and 7, for each observed mask and each true world, a query is constant on the worlds that agree with the truth on the observed bits exactly when the query reads only observed bits. The known-query counts are 0, 1, 3, 7, and 3 for the observed masks 0, 4, 6, 7, and 3. In the clean schedule over rounds 0 through 9 the counts are 1, 3, and then 7. In the correspondence schedule, which drops the first bit in rounds 5 and 6, the counts are 3 in rounds 5 and 6, 7 in rounds 4 and 7, and 1 in round 0. The design numerals 8 * 5 * 3 * 3 = 360 and 5 * 3 = 15 are recorded. These are finite identities in CognitiveWarfare.SyntheticTrials. Contextual checks stay at DER-201.",
   "statement_sha256": "650db89a9c298b67cb4070990f5a47d692c6807b17fc6d5bcfbeab5714b949a0",

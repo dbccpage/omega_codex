@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -33,7 +33,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-106. Clean isomorphic regimes have equal element counts. The isomorphic regimes instOutside and instOnce have unequal counts despite both passing the Boolean cleanliness test. DER-134 supplies no_return_noclean for a changed first step followed by a successful replay. Historical intake: Recovered claim (low value): That isomorphic regimes have equal element count (Z-1), hence class-level no-return, is OPEN; the numeric size/images law is not shown. Legacy source: research/second_symmetry/CLAIM_LEDGER.md:SYM-14,CENSUS-irreversibility. Listed in the legacy claim map legacy_2026-11-09/L57-research-21.map.json as L57-research-21/sym-count-across-iso-open; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "26bbfec3384e5ae0097d0b78764b7f131ccd0ce539eeca4596e04f1d8a58e532",

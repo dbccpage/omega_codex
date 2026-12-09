@@ -28,25 +28,25 @@
       "target": "bin:check_finite_product_fixtures"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "2e6dc999b38a71263c9c427f754611841e85d92d6b704964cccda9be6e546108",
+      "content_sha256": "da7c1b7042fb6d683bc8c6386d5da27b60e95569692833de0c943d510c9bec3f",
       "kind": "local_disk",
       "path": "dag/derivations/integration/omega_products_2026-11-13/s4/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b69e9e6ebefd0e39d1536b708c5a9358b7e1ea1762b8e1cc5604be6e4ca39856",
+      "content_sha256": "42c42beb190a48cfde6149353464c7d2415b4d5b52b744e45f8a2f652e6d3cd3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/finite_product_fixtures.sha256",
       "role": "document_reference"
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
@@ -77,7 +77,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For the encoded 128-byte BENCH command in the protocol fixture, decoding rejects each of the 1,024 single-bit changes. The byte receiver emits exactly the original command once for each input chunk width from 1 to 127.",
   "statement_sha256": "978c22c80c767c4684f3485942a8f1f86d79cc114922ec3e630e9dcbca4914eb",

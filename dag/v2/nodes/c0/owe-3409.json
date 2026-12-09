@@ -3,11 +3,11 @@
     {
       "content_sha256": "2ed294751b426f470e0a4f8a511a6557673d8ebfe0651b3af1b5bce59ca03b68",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland/ProtectedRewrite.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "731f24c1f55c050935a630c3781840a58e738e2140257ad3edf582314b204902",
+      "content_sha256": "5dafe6bb3d3a9fe2de7a99903b7009fdf8a2b108cbfcb8df59ddc889d9836016",
       "kind": "local_disk",
       "path": "dag/derivations/integration/parallel_50_after_3391/results.md",
       "role": "document_reference"
@@ -44,7 +44,7 @@
       "label": "Grammars and rewriting systems",
       "review_slug": "confluence-and-unique-normal-forms",
       "role": "primary",
-      "statement_sha256": "59eca3909144021dde6190fea36bd7107232c5176c41cac7b272d30bd3729ff8",
+      "statement_sha256": "b5859f73203daa18501b5c5064fb7d12cca6769cf03b1d4d6115f8448876a247",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "Proof theory and constructive mathematics",
       "review_slug": "confluence-and-unique-normal-forms",
       "role": "secondary",
-      "statement_sha256": "59eca3909144021dde6190fea36bd7107232c5176c41cac7b272d30bd3729ff8",
+      "statement_sha256": "b5859f73203daa18501b5c5064fb7d12cca6769cf03b1d4d6115f8448876a247",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "2ce9d07c65cff4d67c94495447021ae912d69ca9c207a29cc8f4a1fdca6c45e6"
     },
     "rationale": "The original obligation and its recorded result both concern confluence and unique normal forms.",
-    "reviewed_statement_sha256": "59eca3909144021dde6190fea36bd7107232c5176c41cac7b272d30bd3729ff8",
+    "reviewed_statement_sha256": "b5859f73203daa18501b5c5064fb7d12cca6769cf03b1d4d6115f8448876a247",
     "slug": "confluence-and-unique-normal-forms",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

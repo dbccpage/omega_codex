@@ -103,7 +103,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "b20d1644d256beca2216f07da10b0ab8e7022d204c15e6661d00dea4e55fdddb",
+      "bound_sha256": "597e5e070d11771f428991c7a6be94cf031d4975e3bc9585590d37acd3270200",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_local_tomography_tensor_mutations.rs",
       "kind": "rust_check",
@@ -127,13 +127,13 @@
       "target": "test:test_local_tomography"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "3fde6898897ac1aefab0d8abaecae67c63822f5de5b843fd96fb7937f39b45c6",
+      "content_sha256": "811f2377d21c15275a024eba132e3ffeae4f60f829e1b9d69f5f057447b235cb",
       "kind": "local_disk",
       "path": "dag/derivations/integration/tfqm/tensor_composition.md",
       "role": "document_reference"
@@ -188,7 +188,7 @@
     "N30",
     "N31"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/LocalTomographyTensor.lean (core-only reconstruction of TFQM@127b151:code/rust/src/finite_probability/complex_selection.rs, code/python/src/qm/complex_selection.py, code/lean4/ComplexFieldSelection.lean, code/lean4/BilinearProduct.lean, lean4/TensorProductImport.lean, lean4/FrontierEntanglingPhase.lean, code/rust/src/qm/report_fiber.rs, dag/derivations/27_tensor_composition (TFQ-0410 to TFQ-0416, qm_071) and finite_quantum_foundations_proofs.md, and of PFP@8050c66:code/rust/core_quantum_physics/src/operational_axiom_selection.rs, composition_tomography.rs and the tests descent_census.rs and product_non_factorization.rs; layers formal distinction, structural obstruction and operational specification; no minimum or bound is claimed): with K d n = n + d C(n, 2), equal to DER-72's carrierDimK (K_eq_carrierDimK), 4 (K_d(nm) - K_d(n) K_d(m)) = d (2 - d) n m (n - 1)(m - 1) for all n, m (dimension_identity); for n, m >= 2 multiplicativity holds iff d = 0 or d = 2 (K_mul_iff; the source states the selection for multiplicativity over all n, m >= 2 (via n = m = 2); K_mul_iff adds the iff for each fixed pair and the explicit identity), so among positive d only d = 2 (positive_parameter_selects_two), and der72_case re-derives DER-72's statement; the real deficit is C(n,2) C(m,2) and the quaternionic excess 8 C(n,2) C(m,2) (real_deficit, quaternion_excess), with the table 16/16, 9/10, 36/28, 64/64, 27/36, 216/120 (count_table); for two real qutrits K_1(9) = 45 = 36 + 9 (real_qutrit_deficit). For d in {1, 2} the Kronecker map of local Hermitian spaces is injective, so the count equality is equivalent to the local products filling the composite (cited, not stated; the real 2 x 2 case is hidden_direction_unique); for d = 4 local products are not Hermitian and the count is not the relevant test. Real witness: Delta = Y (x) Y is trace-orthogonal to every A (x) B with A real symmetric (real_product_orthogonality); the scaled states I +- Delta are positive semidefinite by an explicit Gram identity (rho_psd), agree on all such products (rho_same_product_statistics) and give +-4 on Delta (rho_separated); on symmetric 4 x 4 matrices the product pairings determine everything except the Delta coordinate (hidden_direction_unique). An integer 2 x 2 matrix anticommuting with X and Z is skew, so no integer matrix, symmetric or not, squares to k^2 I with k != 0 and anticommutes with X and Z (anticommute_XZ_forces_skew, no_real_pauli_y; the cleared form of: no rational R with R^2 = I anticommutes with X and Z), and sigma_y (x) sigma_y = -Delta over Z[i] (sigmaY_complex_witness). Over Z[i] (cleared Q(i) data): the scaled witness is the Lagrange square |conj a0 b1 - conj a1 b0|^2 on product vectors (witness_on_product), nonnegative on product mixtures (witness_nonneg_on_mixtures) and -2 on the scaled Bell state, which is no positive multiple of a Z[i] product mixture with nonnegative integer weights (bell_not_separable); separability is thus over Q(i) (cleared Q(i)-rational separable decompositions), which is weaker than separability over C; product vectors are taken up to nonzero integer multiples, and a Gaussian multiple lambda reduces to the integer |lambda|^2 by replacing a with conj(lambda) a (cited, not stated); the Bell state and the dephased mixture share their computational table and the witness reads 0 on the mixture (bell_mixture_collision); the uniform-table state (1,1,1,-1)/2 is entangled (uniform_table_entangled); the 2 x 2 product defect is +-det at each cell (table_defect). Premise countermodels: Gamma(2 rho_B) = SWAP, negative on the singlet, block positive on products; the controlled shift maps the separable seed to 2 rho_B and its inverse takes SWAP negative on |-,1> (cone_countermodels, swap_block_positive); the twisted gate Gamma Ad_C Gamma and the dephased gate agree with Ad_C on basis inputs but read 4 versus 0 and 2 versus 4 on coherent product tests, and dephasing identifies 2 rho_B with 2 rho_C (calibration_countermodels). No signalling: for V over Z[i] with V^dagger V = s I and for Kraus families with sum V^dagger V = s I, the reduced state on A is s times the original (no_signalling, no_signalling_channel). Entangling phase: for u = p / q, psi_u is a product iff u = 1 (psiU_product_iff), the squared concurrence formula holds in scaled form (concurrence_formula), diag(1,1,1,u) maps psi_1 to psi_u (phase_gate_entangles), and local maps keep a zero coefficient determinant (local_ops_keep_product_det). On Bool x Bool, an additive map sending Kronecker deltas to Kronecker deltas is the Kronecker product (additive_kronecker_unique, embed_eq_tensor), with homogeneity over Int implied by additivity (additive_int_linear); rivals that drop the delta law, left additivity or covariance exist (dumpRight_rival, gateLeft_rival, sumRival_not_covariant) while the Kronecker product is covariant (tensor_covariant). Rust (code/rust/src/checks/checks_g04/src/bin/check_local_tomography.rs, exact rationals and Q(i)): the span tuples (3,10,9,9,0), (4,16,16,16,0), (6,28,31,28,6), product fiducials, the two-qubit tomographic basis, the doubled hidden-coordinate countermodel, and the Tiles state, which is PPT with range(rho) equal to the orthogonal complement of an unextendible product basis; its entanglement follows from the cited range criterion (product vectors of a separable decomposition lie in the range), which is not checked. Declared: the Kronecker trace pairing of composites (composite_tensor_pairing_terms); rational data only, through cleared denominators.",
   "statement_sha256": "3358382ea8ec4daf754782a610967f7b1161b9fca5f6ae82751d426fc78f901f",
@@ -200,7 +200,7 @@
       "label": "Quantum correlations, foundations & formalism",
       "review_slug": "local-tomography-dimension-criterion-and-real-hidden-direction",
       "role": "primary",
-      "statement_sha256": "cef29b176723998a6d2ab142ec98d4d4855815ec7cd562b4d5971408ccd0ca0f",
+      "statement_sha256": "3358382ea8ec4daf754782a610967f7b1161b9fca5f6ae82751d426fc78f901f",
       "system": "PhySH"
     },
     {
@@ -209,7 +209,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "local-tomography-dimension-criterion-and-real-hidden-direction",
       "role": "secondary",
-      "statement_sha256": "cef29b176723998a6d2ab142ec98d4d4855815ec7cd562b4d5971408ccd0ca0f",
+      "statement_sha256": "3358382ea8ec4daf754782a610967f7b1161b9fca5f6ae82751d426fc78f901f",
       "system": "MSC2020"
     },
     {
@@ -218,13 +218,13 @@
       "label": "Enumerative combinatorics",
       "review_slug": "local-tomography-dimension-criterion-and-real-hidden-direction",
       "role": "secondary",
-      "statement_sha256": "cef29b176723998a6d2ab142ec98d4d4855815ec7cd562b4d5971408ccd0ca0f",
+      "statement_sha256": "3358382ea8ec4daf754782a610967f7b1161b9fca5f6ae82751d426fc78f901f",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The polynomial dimension identity selects d equal to two among positive d on the stated count family. The real tensor example gives a hidden direction and equal product statistics for two positive scaled forms.",
-    "reviewed_statement_sha256": "cef29b176723998a6d2ab142ec98d4d4855815ec7cd562b4d5971408ccd0ca0f",
+    "reviewed_statement_sha256": "3358382ea8ec4daf754782a610967f7b1161b9fca5f6ae82751d426fc78f901f",
     "slug": "local-tomography-dimension-criterion-and-real-hidden-direction",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -5,10 +5,10 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/BlackHoles/HappyThreeReadings.lean",
+      "file": "fm/lean/Derivations/BlackHoles/HappyThreeReadings.lean",
       "kind": "lean_decl",
       "module": "BlackHoles.HappyThreeReadings",
-      "receipt_path": "dag/derivations/12_black_holes/evidence/lean_receipts/happy_three_readings_verification.compat-4.33.json",
+      "receipt_path": "dag/derivations/12_black_holes/evidence/lean_receipts/happy_three_readings_verification.json",
       "role": "primary_lean_proof",
       "source_sha256": "aead2f0d92c057f5d69df1547ff7f89575bb237939dc30f567b31746db581fce",
       "theorems": [
@@ -59,7 +59,7 @@
       ]
     },
     {
-      "bound_sha256": "cf305d6603eb81036931b3c6fc2ec26a0a72aa9fbb13901886b26d49af09e218",
+      "bound_sha256": "22c90603d1a8eb8c29ec2b76583a0ff2a4d8bae3c9f35971c3f18a678c6d052a",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_happy_three_readings.rs",
       "kind": "rust_check",
@@ -67,11 +67,10 @@
       "target": "test:test_happy_three_readings"
     },
     {
-      "bound_sha256": "5d0648b3eb9427769c7857e20151da2c1e22c15209b9b869bf9208750ae45691",
+      "bound_sha256": "9707df5f3ff9f0a623a9fdad3e62fba2c38eb69ab0e1cf9e554c0b515bcf325c",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_happy_three_readings_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/v19/test_happy_three_readings_mutations.json",
       "role": "rust_check",
       "target": "test:test_happy_three_readings_mutations"
     },
@@ -82,7 +81,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "4b3f1b1a1104e6678e427dce39fd7ee38e3af082b81e73579af9eb0d124e8e90",
+      "content_sha256": "3ac5b5bf63e8fe40f78e77fc68f711d89926b32b916830cae4caa3deb26c4c39",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/der_15042_happy_mechanisms_orbits.md",
       "role": "document_reference"
@@ -116,7 +115,7 @@
     "N28",
     "N31"
   ],
-  "revision": 5,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/BlackHoles/HappyThreeReadings.lean (Wave 2 Test 3 slice 3/3, claim_version v1; imports BlackHoles.HappyMincut, WitnessedDifference.LocalGlobalObstructionSchema, and WitnessedDifference.FiniteHermitianization; dependencies within propext and Quot.sound): classifies strict S_QM < c_grav deficits across four mechanisms showing Mechanism A (missing Z-probe domain c_grav - dim E = 1) paired with Mechanism C (feasible cut-assignment E-probe collision d_0_e = 1) while Mechanism B (dim ker f = 0), Mechanism D (symplectic t = 0), and global collision d_0_all = 0 vanish across all 8 Lean orbit representatives and all 70/70 Rust deficit pairs (happy_witness_identities_ties_and_mechanisms); enforces the strict F_2 cohomology gate verifying H^1(star_6; F_2) = 0 (d0 surjects onto all 32 1-cochains, zero valid (z, w) witnesses) contrasted with positive C_3 and twoLoopOneFace witnesses (cohomology_gate_star6_trivial_vs_c3_witness); certifies |D_5| = 10 stabilizer invariance, orbit sizes in {5, 10}, 5 deficit orbits [10, 10, 5, 10, 5], covariance on orbit images, and the reflection off-by-one negative control (happy_d5_orbits_and_covariance_reps, bad_reflection_off_by_one_breaks_deficit); and ports the core-compatible Renyi defect algebra ((n - 1)/(2n)) S_1, orthogonal code codimensions, and disconnected mutual-information witnesses from TFQM@8938928218 over Q together with Gate 0 W_6 Regge-to-cut squared-area separation 9/8 vs 3/2 (tfqm_renyi_defect_formula, tfqm_renyi_defect_pos_of_gt_one, tfqm_exact_renyi_defects_one_fourth_one_third_three_eighths, tfqm_code_orthogonal_codimensions, happy_disconnected_mutual_information_witnesses, gate0_regge_to_cut_scope_separation). Replayed in exact Rust with killed Lean mutations M04..M05.",
   "statement_sha256": "cc1e34d2d08a7c47102412d5a8237e83e41675339870000c2ab6205631e40a03",
@@ -128,7 +127,7 @@
       "label": "Correspondence, duality, holography (AdS/CFT, gauge/gravity, etc.)",
       "review_slug": "happy-deficit-mechanisms-dihedral-orbits-and-cohomology-control",
       "role": "primary",
-      "statement_sha256": "3c321093d86eea070b8ce768b66fd3e666b95ed3975a47b98bf8dc442500f544",
+      "statement_sha256": "cc1e34d2d08a7c47102412d5a8237e83e41675339870000c2ab6205631e40a03",
       "system": "MSC2020"
     },
     {
@@ -137,7 +136,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "happy-deficit-mechanisms-dihedral-orbits-and-cohomology-control",
       "role": "secondary",
-      "statement_sha256": "3c321093d86eea070b8ce768b66fd3e666b95ed3975a47b98bf8dc442500f544",
+      "statement_sha256": "cc1e34d2d08a7c47102412d5a8237e83e41675339870000c2ab6205631e40a03",
       "system": "MSC2020"
     },
     {
@@ -146,13 +145,13 @@
       "label": "Quantum theory",
       "review_slug": "happy-deficit-mechanisms-dihedral-orbits-and-cohomology-control",
       "role": "secondary",
-      "statement_sha256": "3c321093d86eea070b8ce768b66fd3e666b95ed3975a47b98bf8dc442500f544",
+      "statement_sha256": "cc1e34d2d08a7c47102412d5a8237e83e41675339870000c2ab6205631e40a03",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The named deficit mechanisms and orbit representatives apply to the finite patch. The tree has zero cohomology with explicit positive-cycle controls.",
-    "reviewed_statement_sha256": "3c321093d86eea070b8ce768b66fd3e666b95ed3975a47b98bf8dc442500f544",
+    "reviewed_statement_sha256": "cc1e34d2d08a7c47102412d5a8237e83e41675339870000c2ab6205631e40a03",
     "slug": "happy-deficit-mechanisms-dihedral-orbits-and-cohomology-control",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "045647ca4941eb878da5615271c90f333c1393eca5a41abd87e5cd5b2576cf9d",
+      "content_sha256": "e977b12a27b02675f897af7bf6ea1fabfa7e043ab7f9d7443d08bcaf9746fcbc",
       "kind": "local_disk",
       "path": "dag/derivations/integration/computation_2026-11-11/REPORT.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5272d647b71083782e454a46440a864bc98248b535081638e2ae7f81123b2fba",
+      "content_sha256": "8649a52a936a213aa828ed929301ab81122f9caad0d89010bc3a6dce484bd727",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/computation.md",
       "role": "document_reference"
@@ -33,7 +33,7 @@
   "research_map_refs": [
     "N07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "IMPORTED (Karp 1972; Garey, Johnson and Stockmeyer 1976), not derived here: 3-colourability is NP-complete, hence by the apex reduction q-colourability for every fixed q >= 3, in particular a b-bit tag for b >= 2; MAX-CUT is NP-hard, hence the frustration index of signed graphs is NP-hard to compute. Under ETH (also imported, Impagliazzo, Paturi and Zane 2001) 3-colouring of graphs with O(n) edges needs 2^Omega(n) time; that conditional is recorded and not used. Carried in Lean: the reductions themselves (tag iff 2^b-colouring, apex k to k+1, frustration of the all-negative signing equals edges minus maximum cut) in Computation.TagColouring. Source: p_vs_np_and_eth_from_genesis.md Prop 3.1, Conditional 3.2, Prop 4.3. Discharge: core Lean reductions from SAT (with O02) to 3-colouring and MAX-CUT with polynomial size bounds. Reconstruction: DER-16210 checks the following result. A CNF instance reduces to one not-all-equal triple per clause and literal occurrence. Exactly 15 graph edges per triple suffice for 3-colouring and six edges per triple for MAX-CUT with threshold five per triple. Both equivalences compose with DER-16200.",
   "statement_sha256": "2a9c12af251ce2926863fb7ca259d068f2c6353643be0654660ac27ed4f253c2",

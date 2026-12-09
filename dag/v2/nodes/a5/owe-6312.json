@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "baacd5abf49fcfeecc057fc7728ab1293394c30ebfe9ecc2dcb6b386dc8d0ec4",
+      "content_sha256": "c58c95517524fdbbeb995bf383d40cea17202bbf61e04c6ac3f28a8f8e89a18c",
       "kind": "local_disk",
       "path": "dag/derivations/FILE_RECEIPTS.tsv",
       "role": "document_reference"
@@ -25,7 +25,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (low value): For 2 models, 9 action assignments and 16 two-test tables: minimax cost is 0 if actions intersect, else the cheapest separating test, else no solution. Legacy source: tests/test_finite.py:test_two_state_oracle_against_independent_closed_form. Listed in the legacy claim map legacy_2026-11-10/CW-05.map.json as CW-05/two-model-closed-form; main carries only a special case or weaker form (code/rust/src/checks/checks_g06/src/acquisition_minimax.rs). Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "dbc4b45e05272db226eee924580ffaab6bdd459003fd66f344c0b8ee8ecd92a9",

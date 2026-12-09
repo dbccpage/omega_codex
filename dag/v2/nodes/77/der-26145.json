@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/GradeOne/Remaining/ArchiveFacts.lean",
+      "file": "fm/lean/Derivations/Reasoning/GradeOne/Remaining/ArchiveFacts.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.Remaining.ArchiveFacts",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_final/ArchiveFacts.json",
@@ -16,7 +16,7 @@
       ]
     },
     {
-      "content_sha256": "7cca26ebc212af1a5952a35bf038467e9698293b4b7cbd1145163b22285a4b28",
+      "content_sha256": "fa975d5f44a1c32ea7894bad3852003696636b08f6092b4acf0c554c4d29ae28",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
       "role": "document_reference"
@@ -34,7 +34,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "8652097d6ee682e23b714b9deeb6d04ff9105431860d11154eb3715ae9e06949",
+      "content_sha256": "deae570f664188cc79d08e9c78ba3ac2f5383e58e3c7fe755fabdd480a8587cb",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/units/PFP-34.map.json",
       "role": "document_reference"
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For any finite fixture list and any point outside it, the always-true predicate and the predicate excluding that point agree on every fixture. Passing those fixtures cannot establish that the clause split or input class matches the intended row.",
   "statement_sha256": "cd1885c4f05d18d01f12cedc60a41c385a035619ca363cd86cad8ab249a56d57",

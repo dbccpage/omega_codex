@@ -21,23 +21,23 @@
       ]
     },
     {
-      "bound_sha256": "56f434898e8b1b23c49ab118a147df9bd32202dafc6120eee547a688a5b7b3b0",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "a700450b950495b1a0f664599d812f78ca47e6b5cc98867d7233af98972a56f0",
+      "crate": "workspace",
       "file": "code/rust/tests/cw_synthetic_trials.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:cw_synthetic_trials"
+      "target": "file:cw_synthetic_trials"
     },
     {
-      "content_sha256": "3d486daf8e66fe052fbd9200d2ebdc5fcac1c309ef50f717949c405f099c8595",
+      "content_sha256": "2402e5dc8a411d9a8df999764c1e3004b0dc565cf463e305a4e3e5ad78456f20",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10563_synthetic_trials.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Over the 121 splits a + b = 100 with a from 0 through 120, the reserve b is nonnegative in 101 splits and negative in 20. Exactly one split has b = 20, at a = 80, and exactly one has b = -20, at a = 120. No split has both. The scan opens at a limit of 121 and not at 120. In each of the blocks 0 through 7, the methods at offsets 0, 1, and 2 are distinct, and blocks 0 and 1 start with methods 0 and 1. Over the six orders of three methods, each method stands at each position twice. The numerals 4 * 6 * 3 = 72, b = 100 at a = 0, b = 0 at a = 100, and b = -1 at a = 101 are recorded. These are finite identities in CognitiveWarfare.SyntheticTrials. Institutional reading stays at DER-209.",
   "statement_sha256": "1ef0d00906ec7cda76d9fcb5e70edb88c2c03b1cff5f59e5d70d6be9134627cf",

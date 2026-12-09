@@ -3,11 +3,11 @@
     {
       "content_sha256": "7aafb24c08769aecd7aa0b407307b6ff367c00500e8762ccfa4f2f6a5e1f5aa5",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FidelityAdequacy.lean",
+      "path": "fm/lean/Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FidelityAdequacy.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5c8485f5127da4f6ff31ac4b2deaeff12f66b0552261b1bcd5af03a3c89bbfc8",
+      "content_sha256": "d3adac9f69b6c22482529335de2f319a85bff5beae1654b8d0815aa20642049e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/next_50_easy/results.md",
       "role": "document_reference"
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16429. Recovered claim (medium value): Any DetectorAdequacy certificate (positive control passes, negative control fails) rules out both constant detectors (detector_adequacy_rejects_constant_detectors) Read in fm/lean/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/FidelityAdequacy.lean (sha256 7aafb24c0876), lines 175-192. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "dd397e5f6025c7dacacdc1acdb29ea73c3cc5e136009d3214c012b65192d7685",
@@ -44,7 +44,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "detector-controls-exclude-constant-classifiers",
       "role": "primary",
-      "statement_sha256": "bb0563286b3cab6b364b21f2f0cd939006b08c4f9d1aa16931f69ad330cebe22",
+      "statement_sha256": "dd397e5f6025c7dacacdc1acdb29ea73c3cc5e136009d3214c012b65192d7685",
       "system": "MSC2020"
     },
     {
@@ -53,7 +53,7 @@
       "label": "General logic",
       "review_slug": "detector-controls-exclude-constant-classifiers",
       "role": "secondary",
-      "statement_sha256": "bb0563286b3cab6b364b21f2f0cd939006b08c4f9d1aa16931f69ad330cebe22",
+      "statement_sha256": "dd397e5f6025c7dacacdc1acdb29ea73c3cc5e136009d3214c012b65192d7685",
       "system": "MSC2020"
     }
   ],
@@ -65,7 +65,7 @@
       "statement_sha256": "e0c6c834a9010ca53f5401d37f6655f395af37fb3a3dc97c33ef401dd7ade351"
     },
     "rationale": "The original obligation and its recorded result both concern detector controls exclude constant classifiers.",
-    "reviewed_statement_sha256": "bb0563286b3cab6b364b21f2f0cd939006b08c4f9d1aa16931f69ad330cebe22",
+    "reviewed_statement_sha256": "dd397e5f6025c7dacacdc1acdb29ea73c3cc5e136009d3214c012b65192d7685",
     "slug": "detector-controls-exclude-constant-classifiers",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

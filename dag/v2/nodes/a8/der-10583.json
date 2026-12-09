@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/Source/ReplayDeceptionCorrection.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/Source/ReplayDeceptionCorrection.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.Source.ReplayDeceptionCorrection",
       "receipt_path": "dag/derivations/cw_migration/evidence/lean_receipts/replay_deception_correction_verification.json",
@@ -47,7 +47,7 @@
       "target": "test:m32_replay_deception_correction"
     },
     {
-      "content_sha256": "e54a21f0e9a5b92644c973420d0b8764826a4d9e42d883f7adc1d88b6e553b4b",
+      "content_sha256": "a0fa1dbacedbd6892ded7ce25d5bd2109b870b1915fcfbd45771f8af96af94f1",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10583_replay_deception_correction.md",
       "role": "document_reference"
@@ -65,15 +65,15 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "4bc1c48eadc594c54872519c4f9bec7425c8fe91442592ad8205561c4c9c21c8",
+      "content_sha256": "a40f2b3d066b843f62ba0f42eeb1da367557dce9daf78717a080f7032ea1c056",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10568_bulk_registration.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -95,7 +95,7 @@
   "research_map_refs": [
     "N15"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For the 2026-11-15 observer-context run, CognitiveWarfare.Source.ReplayDeceptionCorrection specifies the exact N-DEC-01 through N-DEC-15 and U-DEC-01 through U-DEC-15 manifest (90 files) and formalizes partial-mask separation, ordered checkpoint retention versus overwrite, fresh-receipt promotion, state-time obligations, rule-indexed validity, and storage without new mandate authority across 24 theorems. code/rust/src/cognitive_warfare/tests/m32_replay_deception_correction.rs reads the 90 copies, checks directory and leaf sets, byte lengths, SHA-256 digests, manuscript markers, JSON roles and mechanisms, and selected positive and negative witnesses. The edition binary replay_observer_context.rs has a separate target; this test neither runs it nor replaces DER-10525. The paper 009 to 014 warrant numerals stay at DER-10525.",
   "statement_sha256": "b694d2178287bbac32007851a4996a456cbe203d02c57e4923b7017054be64e8",

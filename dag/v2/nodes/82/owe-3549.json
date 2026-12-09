@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "db419f06755310386f37cebf97650f3645ba11148173d0c8293ac4e63bfa91da",
+      "content_sha256": "06c642de6e6a2e190f5e1cf3fe81ec630178b1b95620c88f97a59240e8785775",
       "kind": "local_disk",
       "path": "dag/derivations/integration/source_reviews/2026-11-09-dag-node-text-corrections.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "01b4578a8d17029fc68032d17d122e6041d852172a3d614d1c1991d81ccd8e84",
+      "content_sha256": "6671c0858449df1ee8f61c47c8575f786f5076d3a48438a906be00d57925a96a",
       "kind": "local_disk",
       "path": "dag/derivations/integration/grade_one_agent_1/README.md",
       "role": "document_reference"

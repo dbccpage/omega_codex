@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/H3SeedTwentysecond.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/H3SeedTwentysecond.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.H3SeedTwentysecond",
       "receipt_path": "dag/derivations/integration/h3_completion_2026-11-15/receipts/evidence/h3_seed_twentysecond.json",
@@ -26,7 +26,7 @@
       ]
     },
     {
-      "bound_sha256": "75608d2d4256229176ba3e6a8dd6afa2ad45f360aeaaefcf408ee0b5abc893f9",
+      "bound_sha256": "ae7e3db67dcd66a4bb0d44eb6ac9140cc069e68481799978ee81e55e7bd72ff3",
       "crate": "checks_g10",
       "file": "code/rust/checks/checks_g10/tests/h3_seed_twentysecond.rs",
       "kind": "rust_check",
@@ -34,7 +34,7 @@
       "target": "test:h3_seed_twentysecond"
     },
     {
-      "content_sha256": "dffcd0c03e78abf4f7ab444a34718ee44075661e2e9d00c2fa0b491eb97db982",
+      "content_sha256": "cc2a21731cda13ba1863fe2932d6be9df9f5d24cb67d0963078fe76babbaef95",
       "kind": "local_disk",
       "path": "dag/derivations/integration/h3_completion_2026-11-15/accounts/der_9323_twentysecond.md",
       "role": "document_reference"
@@ -62,7 +62,7 @@
   "research_map_refs": [
     "N16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Task: a state whose plain part is not a seventh state, and a partner pair that leaves the plain part. Comparison class: atom lists on which a partner pair cancels, including the spread of width c before one identification, and states whose atoms lie strictly below n. Cost measure: phi = n + plain length. On that class, a missing seventh read-back costs at least 2. The grid-sum identity is not this gap. Lean module WitnessedDifference.H3SeedTwentysecond at pin H3V7N5QF e38945d146faaa2c60dcae96cb6b6c6c5123bf38. It supports the account of the twentysecond seed (DER-9323; row partial). It does not change any seed row.",
   "statement_sha256": "2a3c617b5fb5f21cc83279d802c574450ce91f01707cc5fbb13d9997e0f07413",

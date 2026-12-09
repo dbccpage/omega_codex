@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Starting at P=diag(1,0) with Q the all-ones matrix divided by 2, the trace of the unnormalized sequential state is 1/2 for P then Q and 1/4 for Q then P.",
   "statement_sha256": "843456a5da61b1532efedc725fee357964bb097f3e620de9ede3361b5b158766",

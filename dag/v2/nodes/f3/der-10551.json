@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/CognitiveWarfare/ProbabilisticGluing.lean",
+      "file": "fm/lean/AnomalonCosmos/CognitiveWarfare/ProbabilisticGluing.lean",
       "kind": "lean_decl",
       "module": "CognitiveWarfare.ProbabilisticGluing",
       "receipt_path": "dag/derivations/cw_migration/evidence/probabilistic_gluing_verification.json",
@@ -27,23 +27,23 @@
       ]
     },
     {
-      "bound_sha256": "b28bc0fa377b21c96df502b73b703d602544a3a828aff7c03f6b4a841bdd734c",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "8ac3d0a40e3a88945da73c32d6c1541aeda7863349f384c7813efc16cb6e23eb",
+      "crate": "workspace",
       "file": "code/rust/tests/cw_probabilistic_gluing.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:cw_probabilistic_gluing"
+      "target": "file:cw_probabilistic_gluing"
     },
     {
-      "content_sha256": "d7f39ff40899f2b5b894dba270214d3fbfc6f069b339f2e42e8b4d007bed9a0a",
+      "content_sha256": "811cd5d4eadb8c99d4ba5e9a4077de7885f807ca2411505effaf779e6c7e5441",
       "kind": "local_disk",
       "path": "dag/derivations/cw_migration/der_10549_probabilistic_gluing.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     }
   ],
@@ -65,7 +65,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 6,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For natural numbers x, y, and z, (y+z)+(x+z)+(x+y) equals (x+y+z)+(x+y+z), and twice the left side equals 4*(x+y+z). The packing numerals are 3*1*2 = 2*3, 1*2 = 2, 2 < 3, and 4 = 2*2. The capacity numeral is 1*2*6 = 4*3*1. Separator costs are 4+5 = 9, 2+5 = 7, and 2+4 = 6, with 6 < 7 < 9, and the unit cost is 2+2 = 4. The forest numeral is 1*2+1*3 = 5, with 2*5*3 = 6*5 and 10*3 = 6*5. The lighter-context comparison is 2*2 = 4 and 1*3 < 4*2. Elimination lengths 1, 2, and 3 are at most 3, the parent indices satisfy 0 < 1, 1 < 2, and 1 < 3, and the assigned indices 3 and 2 are below 4. After joining index 3 with 0 and then index 0 with 4, the roots are 4, 1, 2, 4, and 4. The singleton gap is (3-2)+(3-2) = 2 and the complement is 5-2 = 3. Also 2^5 = 32, a shift by 5 equals 32, a shift by 130 equals 2^130, and an index list of 130 positions has length 130. These are finite identities in CognitiveWarfare.ProbabilisticGluing. The contextual-fraction checks stay at DER-201.",
   "statement_sha256": "1b42f57951749ff4613dab91c395a57c521d4c7007411f9c626dc998eb049fb5",

@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/EffectAckCrash.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/EffectAckCrash.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.EffectAckCrash",
       "receipt_path": "dag/derivations/06_wdp/effect_ack_crash/evidence/lean_receipts/effect_ack_crash.json",
@@ -33,19 +33,19 @@
       "target": "test:test_effect_ack_crash"
     },
     {
-      "content_sha256": "e7c9aa74ac563e8695076b11840fa6a117cf737bcf361fb4d714f58aa2b273d3",
+      "content_sha256": "35da9023c03ac2225a0be5919307c7d1b287624fde8091a10a510cefb28b40c3",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/effect_ack_crash/evidence/rust_verification.json",
       "role": "rust_verification_receipt"
     },
     {
-      "content_sha256": "40f76c465702b846c049b3dc70bdeda5bfec4bf27fd6b8df55a245a8bc8c0aed",
+      "content_sha256": "a170e8744ce65c43f13873bbdfc215aa4abcbe50730d5e9e7bcf1d1771539be4",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/effect_ack_crash/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "5a864d872afcb1a1db33a274ad76a309df1068116d77d6fe45a0c612eb6f767d",
+      "content_sha256": "c04aa5be59b93b9a6db8a0bf6362fb27c410edae36c0bffa2c8d4887ddfa9990",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/effect_ack_crash/evidence/replay.json",
       "role": "document_reference"
@@ -71,7 +71,7 @@
   "research_map_refs": [
     "N14"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "For a single non-idempotent effect with one serial recovery decision, if a crash before execution and a crash after execution but before any durable outcome give the same recovery observation, no deterministic hold-or-retry policy based on that observation yields exactly one execution in both cases. Retrying after the effect has occurred gives two executions. Correct per-effect readback of which cut occurred supplies a policy that yields exactly one.",
   "statement_sha256": "c391b5cb085de0b6a9ff20554abffb0260b54f2cf83bd8dd0c1b23eb8b945c01",

@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "52d9421d3cb40e024d1c930f054c4c71903b1499b3325042d8a7ef04e508e26d",
+      "content_sha256": "d19a436f15c7c726907e80b01fc80ab7a50488a15b7e2f4339392ba9e18151a7",
       "kind": "local_disk",
       "path": "dag/derivations/integration/source_reviews/tfqm-proof-review-growth-demand.md",
       "role": "document_reference"

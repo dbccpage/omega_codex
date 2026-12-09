@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/GradeOne/BudgetGate.lean",
+      "file": "fm/lean/Derivations/Reasoning/GradeOne/BudgetGate.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.BudgetGate",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_fixtures/BudgetGate.replay-2026-11-24.json",
@@ -16,21 +16,15 @@
       ]
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "00bdd9d49688fbf0c8028a3cea04aef1c7f19386e8b1f7b1ffaeada00d8741e9",
-      "kind": "local_disk",
-      "path": "fm/lean/Archive/RecoveredSources/ExternalSources/Anomalon/Lean4/QuantumMechanics/DerivationDagQMClosure.lean",
-      "role": "document_reference"
-    },
-    {
       "content_sha256": "c9ad9c23a460d7a791d7a22180c2b552f066d11150b391e5241ef20687bd8154",
       "kind": "local_disk",
-      "path": "fm/lean/DerivationDagQMClosure.lean",
+      "path": "fm/lean/Sciences/Physics/Quantum/DerivationDagQMClosure.lean",
       "role": "document_reference"
     }
   ],

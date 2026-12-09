@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "content_sha256": "367a1a13c79cce8e8dc825bb053cef2eb81f47a0e39d3bbaa2d0a009c04af161",
+      "content_sha256": "9fd940b12a831dfd84d2e18ab5efc2aa3ec47a46ff2aa35660205417fbf40b6b",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/owe_05/review.md",
       "role": "document_reference"

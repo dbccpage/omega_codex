@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/SelfUpdateAdoptionGate.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/SelfUpdateAdoptionGate.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.SelfUpdateAdoptionGate",
       "receipt_path": "dag/derivations/witnessed_difference/evidence/wdp_self_update_adoption_gate_verification.json",
@@ -39,7 +39,7 @@
       ]
     },
     {
-      "bound_sha256": "083d4d6470ce8fa5b96ad06167140ea96029bf1411940fe90cfe60070d7aa846",
+      "bound_sha256": "f1f77ed900836c2649c18a54e85f88be95b05c3e4ecb73c831efc17aef8965cb",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_self_improvement_stage10.rs",
       "kind": "rust_check",
@@ -47,11 +47,10 @@
       "target": "test:test_self_improvement_stage10"
     },
     {
-      "bound_sha256": "e20836f12b1c1709b47f52e1aabdd12a37666172bb0591847d210191e60d1a7d",
+      "bound_sha256": "24df2666f2eb9702f6ab0d4d7b5490eb0f5c9bbb06940356759f5035eabd5a9c",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_self_improvement_stage10_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_self_improvement_stage10_mutations.json",
       "role": "rust_check",
       "target": "test:test_self_improvement_stage10_mutations"
     },
@@ -62,7 +61,7 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "d84b092f09d37e7c82e9b225fc3773c0d964338a79cf31a16ed04f1b1738a270",
+      "content_sha256": "2ed3a7d5e1c1a0e610e1f20b247b628288825b207d5b476cd0f9f4941aa71096",
       "kind": "local_disk",
       "path": "dag/derivations/witnessed_difference/der_14900_self_improvement_stage10.md",
       "role": "document_reference"
@@ -95,7 +94,7 @@
     "N24",
     "N28"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/WitnessedDifference/SelfUpdateAdoptionGate.lean (operational specification and structural obstruction on R7; imports InternalMetatheory, Reasoning.ClaimTerms, and WitnessedDifference.SwarmClaimLedgerContract; dependencies within propext and Quot.sound): defines EvalSnapshot, HeldOutEvalRecord, ValidSnapshot, AdoptUpdate, evaluateSelfUpdateGate, and AdoptChain anchored to a fixed external digest heldOutHash, establishing adoptUpdateBool_iff, evaluateSelfUpdateGate_accepted_iff, adoptUpdate_refl, adoptUpdate_trans, adoptChain_monotone_closed, adoptChain_zero_false_claims, record_toEvalSnapshot_valid_of_contracts, and five single-fault refusal theorems (hash mismatch, adaptive leakage, closed-count drop, nonzero false claims, nonzero unverified elevations), paired with unanchored diagonal self-certification negatives (diagonal_unanchored_self_cert_obstruction, unanchored_partial_certifier_unsound_or_refuses, unanchored_self_cert_rejected_by_gate) and executable finite censuses across all 16 Fin 2 -> Fin 2 -> Bool tables (0/16 self-certifying rows) and 256 snapshot pairs (3 accepted, 253 refused), replayed with checked integer arithmetic and SHA-256 refusal receipts in code/rust/src/spine/own_language_stage10.rs. Scope note: OWE-63, OWE-24, and OWE-25 stay open.",
   "statement_sha256": "5fa81beb624e9c73994b18607409966d5fac08fd6f9866d7afb663feef7cc2af",
@@ -107,7 +106,7 @@
       "label": "Computer science support for mathematical research and practice",
       "review_slug": "held-out-digest-bound-self-update-adoption-and-unanchored-diagonal-control",
       "role": "primary",
-      "statement_sha256": "073997190b48c43964710fc9ed5a3962fe21ea5b647456bd87e6b8616dc02abb",
+      "statement_sha256": "5fa81beb624e9c73994b18607409966d5fac08fd6f9866d7afb663feef7cc2af",
       "system": "MSC2020"
     },
     {
@@ -116,7 +115,7 @@
       "label": "Formal languages and automata",
       "review_slug": "held-out-digest-bound-self-update-adoption-and-unanchored-diagonal-control",
       "role": "secondary",
-      "statement_sha256": "073997190b48c43964710fc9ed5a3962fe21ea5b647456bd87e6b8616dc02abb",
+      "statement_sha256": "5fa81beb624e9c73994b18607409966d5fac08fd6f9866d7afb663feef7cc2af",
       "system": "MSC2020"
     },
     {
@@ -125,13 +124,13 @@
       "label": "General logic",
       "review_slug": "held-out-digest-bound-self-update-adoption-and-unanchored-diagonal-control",
       "role": "secondary",
-      "statement_sha256": "073997190b48c43964710fc9ed5a3962fe21ea5b647456bd87e6b8616dc02abb",
+      "statement_sha256": "5fa81beb624e9c73994b18607409966d5fac08fd6f9866d7afb663feef7cc2af",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The supplied validation predicates characterize the adoption gate and chain monotonicity. The unanchored comparison has a separate diagonal failure.",
-    "reviewed_statement_sha256": "073997190b48c43964710fc9ed5a3962fe21ea5b647456bd87e6b8616dc02abb",
+    "reviewed_statement_sha256": "5fa81beb624e9c73994b18607409966d5fac08fd6f9866d7afb663feef7cc2af",
     "slug": "held-out-digest-bound-self-update-adoption-and-unanchored-diagonal-control",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

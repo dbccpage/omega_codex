@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/GradeOne/Remaining/ArchiveFacts.lean",
+      "file": "fm/lean/Derivations/Reasoning/GradeOne/Remaining/ArchiveFacts.lean",
       "kind": "lean_decl",
       "module": "Reasoning.GradeOne.Remaining.ArchiveFacts",
       "receipt_path": "dag/derivations/integration/agent3_grade_one_final/ArchiveFacts.json",
@@ -16,7 +16,7 @@
       ]
     },
     {
-      "content_sha256": "7cca26ebc212af1a5952a35bf038467e9698293b4b7cbd1145163b22285a4b28",
+      "content_sha256": "fa975d5f44a1c32ea7894bad3852003696636b08f6092b4acf0c554c4d29ae28",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_final/RESULTS.md",
       "role": "document_reference"
@@ -34,7 +34,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "0b84278811f4e13e039f4f797fcc5b20cf215823aa8cb12bc71a96080c85baa0",
+      "content_sha256": "d18bfad35424b467fcaa9a87d1a0c8a50c75dbb0fa2241acaf42a3cbc6ebe240",
       "kind": "local_disk",
       "path": "dag/derivations/integration/legacy_2026-11-10/units/PFP-39.map.json",
       "role": "document_reference"
@@ -59,7 +59,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "The pinned registry covers levels 0–100. All 202 digests match and all 1,033 fixture verdicts and refusal codes agree with their independently executed stage checkers.",
   "statement_sha256": "86153a6983b1d90d1102e5e65ca748e821fe5582d5791dd2d118408a04bde7e0",

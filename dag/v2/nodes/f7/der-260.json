@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/PauliStrings.lean",
+      "file": "fm/lean/Math/QuantumInfo/PauliStrings.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.PauliStrings",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_pauli_strings_verification.json",
@@ -61,7 +61,7 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "2f23d7ed0964e05f31d3534b0a9150660f044128a633eb36fa4d6769e0607c32",
+      "bound_sha256": "6bbbd7a0bb6eb5a79dc0469c3aa9735cf579837f3073ac208021262de65a3238",
       "crate": "checks_g08",
       "file": "code/rust/checks/checks_g08/tests/test_pauli_strings_mutations.rs",
       "kind": "rust_check",
@@ -69,7 +69,7 @@
       "target": "test:test_pauli_strings_mutations"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
@@ -112,7 +112,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/PauliStrings.lean (core-only, no imports; reconstruction of the Pauli strings behind PFP@8050c66 code/rust/core_lie_theory/src/clifford.rs (jordan_wigner_operator) and code/rust/core_majorana/src/majorana_fock_algebra.rs, and TFQM@127b151 code/rust/src/majorana/majorana_fock_algebra.rs; layer formal distinction, no physical claim and no Hilbert-space completion). A Pauli string (phase in Fin 4, x and z lists over Bool) denotes i^phase X^x Z^z with Y = i X Z and Z = diag(1,-1). Its action act on a computational basis state (phase, c) is a signed monomial matrix with entries 0, +-1, +-i. For every length n (no size bound): the product mul is the matrix product on every basis state of length n (act_mul), and two strings of length n with the same action are equal (act_faithful); neg and smul k act as the scalars -1 and i^k (act_neg, act_smul); the commutation sign is the symplectic form symp = z_a . x_b + x_a . z_b: b a = a b when symp a b is false and b a = -(a b) when it is true (mul_swap, commute_of_symp_false, anticommute_of_symp_true, anticommute_ne), and symp is additive in each argument (symp_mul_right, symp_mul_left); mul is associative with identity ident n on strings of length n (mul_assoc, mul_ident_left, mul_ident_right, each needing the length hypotheses); a string squares to ident n exactly when it is Hermitian and to -ident n otherwise (mul_self), and adj a = a iff herm a (adj_eq_self_iff). Decided fixtures: Y = i X Z (y_eq_i_x_z), the single-qubit multiplication table and Hermiticity (single_qubit_table, single_qubit_hermitian), the Y matrix (y_matrix), and pinned values of mul, act, adj, herm and symp on two-site strings, including (X Z)(Z Y) = -(Y X) (carrier_fixtures). Admissions: Lean core host, the chosen carrier and its reading, DecidableEq on the carrier. No minimum or bound is claimed. OPEN/OWED: linear combinations of strings, traces and the Clifford group action (later slices).",
   "statement_sha256": "e7fccc101c1e00094ac7a26e45646e84137a8f5428cd353a9093d0a99a812147",
@@ -124,7 +124,7 @@
       "label": "Clifford algebras, spinors",
       "review_slug": "faithful-signed-monomial-pauli-strings-at-every-length",
       "role": "primary",
-      "statement_sha256": "4152215e88015dc13fc497faad3443e626276e202964091ddfcb1c64b3aaa2c5",
+      "statement_sha256": "e7fccc101c1e00094ac7a26e45646e84137a8f5428cd353a9093d0a99a812147",
       "system": "MSC2020"
     },
     {
@@ -133,7 +133,7 @@
       "label": "Linear and multilinear algebra; matrix theory",
       "review_slug": "faithful-signed-monomial-pauli-strings-at-every-length",
       "role": "secondary",
-      "statement_sha256": "4152215e88015dc13fc497faad3443e626276e202964091ddfcb1c64b3aaa2c5",
+      "statement_sha256": "e7fccc101c1e00094ac7a26e45646e84137a8f5428cd353a9093d0a99a812147",
       "system": "MSC2020"
     },
     {
@@ -142,13 +142,13 @@
       "label": "Group theory and generalizations",
       "review_slug": "faithful-signed-monomial-pauli-strings-at-every-length",
       "role": "secondary",
-      "statement_sha256": "4152215e88015dc13fc497faad3443e626276e202964091ddfcb1c64b3aaa2c5",
+      "statement_sha256": "e7fccc101c1e00094ac7a26e45646e84137a8f5428cd353a9093d0a99a812147",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The signed monomial action preserves products on the computational basis and is faithful at each fixed length. The binary pairing determines commutation.",
-    "reviewed_statement_sha256": "4152215e88015dc13fc497faad3443e626276e202964091ddfcb1c64b3aaa2c5",
+    "reviewed_statement_sha256": "e7fccc101c1e00094ac7a26e45646e84137a8f5428cd353a9093d0a99a812147",
     "slug": "faithful-signed-monomial-pauli-strings-at-every-length",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

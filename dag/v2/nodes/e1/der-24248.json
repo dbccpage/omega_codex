@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/Reasoning/FiniteProductObligations.lean",
+      "file": "fm/lean/Derivations/Reasoning/FiniteProductObligations.lean",
       "kind": "lean_decl",
       "module": "Reasoning.FiniteProductObligations",
       "receipt_path": "dag/derivations/integration/agent3_grade_one/FiniteProductObligations.replay-2026-11-24.json",
@@ -24,19 +24,19 @@
       "target": "bin:check_finite_product_fixtures"
     },
     {
-      "content_sha256": "a18dd707777b6d5addbb501228b4fa58b96065bfbda1c289ea2eeb08cc2f22c8",
+      "content_sha256": "4eb7e0f80e492093e39eb28891931cfe97f455e55e472f43030f8a846f9977f9",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "6a8514100412e23923e3fcd081321c1feee80c032da04641880f2110e61a87a5",
+      "content_sha256": "0a33359521e7e1a516fa404ceda47669b35318ab498e865d00540b41e4e99bf0",
       "kind": "local_disk",
       "path": "dag/derivations/integration/omega_products_2026-11-13/s2/review/REPORT.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b69e9e6ebefd0e39d1536b708c5a9358b7e1ea1762b8e1cc5604be6e4ca39856",
+      "content_sha256": "42c42beb190a48cfde6149353464c7d2415b4d5b52b744e45f8a2f652e6d3cd3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one/finite_product_fixtures.sha256",
       "role": "document_reference"
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Starting with one scalar node, each of six bindings adds a record root with eight copies of its previous field type. The expanded type has 299,593 nodes. The S2 compiler rejects this fixture even when the returned expression is the literal zero.",
   "statement_sha256": "3a1b8d0602f968bed007dc6581d3804b8a81a0299c020708cb7bb55f7d11a7d4",

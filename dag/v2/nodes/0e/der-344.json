@@ -38,24 +38,23 @@
       "target": "bin:check_primitive_difference"
     },
     {
-      "bound_sha256": "b8e84fc5d498aa2246d4074dc04ca5cea03d08c7d477afdb1805c1c225165a3e",
+      "bound_sha256": "e083e91fd687b6559c910df08e6141a899ac9175e9c05881289d16a78b14db96",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_path_sum_mutations.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/test_path_sum_mutations.json",
       "role": "rust_check",
       "target": "test:test_path_sum_mutations"
     },
     {
-      "bound_sha256": "b16355151e8d8467e41598fad652be5178868938779af9513e018f8dc1a73f2a",
-      "crate": "omega_codex_kernels",
+      "bound_sha256": "06a2a07009f9382829c291ddb2bcb031053f3454dda0e91afd099b7c260a7ddb",
+      "crate": "workspace",
       "file": "code/rust/tests/spine/succession.rs",
       "kind": "rust_check",
       "role": "rust_check",
-      "target": "test:spine_succession"
+      "target": "file:succession"
     },
     {
-      "bound_sha256": "86ea2cdeb3cbd7233a5f0867b06466ba6ab5d70af167270803b2f0a21e677df6",
+      "bound_sha256": "ae864f7307925308aeae38003bbc12c87b80450992593ba21686ac9612e27bfc",
       "crate": "checks_g09",
       "file": "code/rust/checks/checks_g09/tests/test_lggr_proposal_recovery.rs",
       "kind": "rust_check",
@@ -69,31 +68,31 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c94f0060805e166fd52d1616039aac0446c7ca33ce0bb2360a4d0be379720779",
+      "content_sha256": "4954519a1037f36b9ebf61ebc6b777e926f279b9825b052c1d3e097efc1f4029",
       "kind": "local_disk",
       "path": "dag/derivations/01_pregenesis/foundation_notes/research_map.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "2e914d674eeb6ff2bf45ce6afd6587abe5ba8e4f5da9d4f6e317a11019225e2b",
+      "content_sha256": "c783f242da791e2b1216fe61967313ede319800a6263920eb2b79b08b3ef0829",
       "kind": "local_disk",
       "path": "dag/derivations/06_wdp/notes/wdp_path_sum.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "f745f77669fcaaf738bcf1deea750ddaeafc38d2aef95b19ee2a77c18bdfd23c",
+      "content_sha256": "362b6ba8c958383b2938f57a0631b3039b755713b18d6c53452043db787eb635",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_344_path_sum_composition.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e552b40939b16c34770e3cde83f50388991c19c5767bd1e93c5f1cb4ff2272d3",
+      "content_sha256": "41ca7d7105bff76647f6d01888b999dbd176ed5b1878e88e708ea57a64884ef0",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_proposal_recovery/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "7c47f01c86d8aa2bdc9bbf88d35542a055bbe5fbef5151949bc995c03ab18d6d",
+      "content_sha256": "9efa7cd2e5b22fe1aa095e2f86a2a0be47358e22fd9b286182e3e15bcef5eac6",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/lggr_proposal_recovery/recovery.json",
       "role": "document_reference"
@@ -101,7 +100,7 @@
     {
       "content_sha256": "f94e6d27a437d8875b9e03dde78d8533c8d20e2fa4230a95ed9ef20f0063cf04",
       "kind": "local_disk",
-      "path": "fm/lean/Studies/N09Information/LggrProposalRecovery/ProposalRecovery.lean",
+      "path": "fm/lean/Derivations/Studies/N09Information/LggrProposalRecovery/ProposalRecovery.lean",
       "role": "document_reference"
     },
     {
@@ -148,7 +147,7 @@
     "N14",
     "RT-07"
   ],
-  "revision": 3,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/Math/WitnessedDifference/PathSum.lean (new statements for the fourth slice of the study 'where action first appears' of 2026-11-13; nothing copied from a legacy repository; only import WitnessedDifference.PathAction (DER-343), whose PhaseCarrier, pow, pathPhase and intPhases are used, and through it FinitePath of TFQ-0550; formal statements on declared finite lists; none is an operational specification or a performed witnessing, and none is a statement about a physical system, an integral, a limit or an equation of motion). Supplied and not derived: the carrier AmpCarrier (a PhaseCarrier with a zero and an addition that is associative and commutative, over which the product distributes on both sides; the product is not assumed commutative), that is, the rule that amplitudes of different paths add; the list cfg of middle configurations, with repeated entries counted with multiplicity; the one-step amplitude K. (1) Sums over a list. sum folds the addition over a list; it respects pointwise equality, joined lists, mapped lists and flatMap (sum_congr, sum_append, sum_map, sum_flatMap); a factor moves in and out on either side (mul_sum, sum_mul); sums of sums add and the zero function sums to zero (sum_add, sum_zero); two sums over lists may be exchanged (sum_swap). (2) Amplitude and composition. amp K cfg n a b is the amplitude from a to b with n middle configurations each summed over cfg, defined by recursion on n from amp 0 = K. For all m and n, amp (m + n + 1) a b is the sum over x in cfg of amp m a x times amp n x b (amp_compose): cutting a path at one middle configuration and summing over it is exact. (3) The sum over paths. Full is the step relation in which every configuration may follow every other; through a w b is the path of TFQ-0550 from a through the listed middle configurations w to b; pathWeight is the product of the one-step amplitudes along a path; words cfg n lists all length-n words from cfg with multiplicity. Then amp K cfg n a b is the sum over w in words cfg n of pathWeight (through a w b) (amp_eq_sum_over_paths). With K x y = pow z (cost x y) the weight of a path is its phase in the sense of DER-343 (pathWeight_is_phase). (4) The sign on two configurations, over the integers with z = -1 and cost the squared difference: the sum over one middle configuration is twice the sign of the direct step for all four pairs of ends, so it does not cancel (sign_two_step); the single sums of pow (-1) (y y) and of pow (-1) y over y in [0, 1] are zero (sign_single_sum_zero, sign_linear_cancels). Minima: none stated. Admissions: S0_lean_core_host; S5_additive_cost_target (the per-step cost behind K is an input). The general path sum uses the supplied amplitude carrier path_amplitude_carrier (OWE-118). The integer fixtures instantiate this carrier. Compared and not imported: TFQ-0615 amp (a walk amplitude over a fixed phase with no full turn), DER-175 nontrivial_sum_zero (cancellation of a nontrivial character sum). OPEN/OWED, not carried: a carrier with a primitive root for n > 2 (OWE-49); the composition law for the quadratic cost at odd n with the phase of the stationary action, and its failure at n = 4; stationarity, a conserved count and every limit.",
   "statement_sha256": "aff1a4bd327b1672165f9ff0403dfa6de3fd0d97f229994b97304bafbc616e3d",
@@ -160,7 +159,7 @@
       "label": "Associative rings and algebras",
       "review_slug": "finite-path-sum-composition",
       "role": "primary",
-      "statement_sha256": "9111c90deca607667eb7baf10a082276acafe3bfc753535c156535b8f3b66729",
+      "statement_sha256": "aff1a4bd327b1672165f9ff0403dfa6de3fd0d97f229994b97304bafbc616e3d",
       "system": "MSC2020"
     },
     {
@@ -169,13 +168,13 @@
       "label": "Quantum correlations, foundations & formalism",
       "review_slug": "finite-path-sum-composition",
       "role": "secondary",
-      "statement_sha256": "9111c90deca607667eb7baf10a082276acafe3bfc753535c156535b8f3b66729",
+      "statement_sha256": "aff1a4bd327b1672165f9ff0403dfa6de3fd0d97f229994b97304bafbc616e3d",
       "system": "PhySH"
     }
   ],
   "taxonomy_review": {
     "rationale": "An additive multiplicative weight carrier and a supplied list of middle configurations give the exact finite composition law, counting repetitions with multiplicity.",
-    "reviewed_statement_sha256": "9111c90deca607667eb7baf10a082276acafe3bfc753535c156535b8f3b66729",
+    "reviewed_statement_sha256": "aff1a4bd327b1672165f9ff0403dfa6de3fd0d97f229994b97304bafbc616e3d",
     "slug": "finite-path-sum-composition",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

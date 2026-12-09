@@ -40,22 +40,21 @@
       ]
     },
     {
-      "bound_sha256": "664c82dfcafc8a9b098d27d131477d8ae1c0bacc5ab057179e766110183a0f0a",
+      "bound_sha256": "669925b612fc9e21de38134f723b0c6ab6a7b871a51ec21e49902f301880933d",
       "crate": "checks_g05",
       "file": "code/rust/checks/checks_g05/tests/test_lggr_batch01_lean.rs",
       "kind": "rust_check",
-      "receipt_path": "dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_lggr_batch01_lean.json",
       "role": "rust_check",
       "target": "test:test_lggr_batch01_lean"
     },
     {
-      "content_sha256": "9a1e33f455d6e3b8f2d9b3acbf1f3d7fa18a67cfed3ef4dbe4edfc5e9f7236eb",
+      "content_sha256": "97c5baf51f85cc89141ba1a2ca7a355ae3a002a98ac338fe8056814f0a5f2f64",
       "kind": "local_disk",
       "path": "dag/derivations/integration/lggr_recovery_batch_01/README.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "b0afe2c2d43ede31359053fd27bee78bf51f6710f2e8a265044c1f4a6dfe95b0",
+      "content_sha256": "6661065345e040973e8a8b3d1fd395bb541cf0c2bd82d4354637c6e12b32f1f3",
       "kind": "local_disk",
       "path": "dag/derivations/integration/lggr_recovery_batch_01/finite_structures/review.md",
       "role": "document_reference"
@@ -65,7 +64,7 @@
   "claim_role": "verification",
   "code": "LGGR-BATCH01-FINITE-STRUCTURES",
   "defines_terms": [],
-  "gate_status": "APPROVED",
+  "gate_status": "LEGACY_UNATTESTED",
   "holds_on": [
     "S0_lean_core_host"
   ],
@@ -83,7 +82,7 @@
   "research_map_refs": [
     "RT-07"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "In fm/lean/ProofChecks/WitnessedDifference/LggrRecovery/Batch01/FiniteStructures.lean (no imports; each theorem keeps the source type, and a concrete arithmetic fixture does not discharge a stronger general theorem). Dual witnesses and repair: l1_dual_witness_subgradient_weight_sensitivity, cycle_bottleneck_weight_pivot_threshold, realizable_defect_soundness_kernel_intersection, product_retraction_residual_vs_local_extension, skew_repair_norm_attainment_divergence_and_obstruction. Collisions and channels: single_colliding_pair_error_lower_bound, disjoint_colliding_pairs_additive_error_lower_bound (two colliding pairs; the disjointness hypothesis is unused), side_information_channel_capacity_and_fiber_error_floor, product_of_experts_disjoint_support_collapse_vs_mixture (positive expert sums give a mixture sum at least 2, with the concrete (1,0) versus (0,1) collapse). Cochain and complex fixtures: simplicial_cup_product_and_leibniz_cocycle_identity, mayer_vietoris_local_exactness_gluing_obstruction, discrete_hodge_harmonic_orthogonality_and_decomposition (the vector h = (3,0,0), not the general decomposition), hodge_laplacian_energy_sum_of_squares_kernel, discrete_regge_hinge_deficit_and_gauss_bonnet, fibered_pullback_compatibility_and_mediator_uniqueness, dfa_concatenation_state_mismatch_obstruction. Aggregation, dynamics and monitoring: two_player_shapley_efficiency_and_symmetry, quorum_threshold_vs_product_defect_separation, kraus_trace_preservation_and_blindspot_residual, catalyst_residual_accumulation_and_cycle_ceiling, optional_stopping_expectation_conservation_vs_skew, closed_loop_receipt_feedback_repair_convergence_vs_uninformed_retry, coupled_multi_monitor_joint_repair_whack_a_mole_vs_pareto_convergence, infeasible_coupled_multi_monitor_empty_intersection_oscillation_vs_escalation, linearized_pipeline_jacobian_soundness_vs_stealth_blindspot. The historical names are kept where the statement is fixed arithmetic; DiscreteHodgeSplit and ProductOfExperts stay open.",
   "statement_sha256": "7f0f8cc81b91a55e9d46458d365d44658509822210e2bbde291e2937f03bf18a",
@@ -95,7 +94,7 @@
       "label": "Relational systems, laws of composition",
       "review_slug": "finite-source-fixtures-for-repair-gluing-and-observation",
       "role": "primary",
-      "statement_sha256": "83d932fa8ff9ec6e03915844076239809c4b14e6814be9988a035ed743f809ad",
+      "statement_sha256": "7f0f8cc81b91a55e9d46458d365d44658509822210e2bbde291e2937f03bf18a",
       "system": "MSC2020"
     },
     {
@@ -104,7 +103,7 @@
       "label": "Chain complexes (category-theoretic aspects), dg categories",
       "review_slug": "finite-source-fixtures-for-repair-gluing-and-observation",
       "role": "secondary",
-      "statement_sha256": "83d932fa8ff9ec6e03915844076239809c4b14e6814be9988a035ed743f809ad",
+      "statement_sha256": "7f0f8cc81b91a55e9d46458d365d44658509822210e2bbde291e2937f03bf18a",
       "system": "MSC2020"
     },
     {
@@ -113,7 +112,7 @@
       "label": "Combinatorial optimization",
       "review_slug": "finite-source-fixtures-for-repair-gluing-and-observation",
       "role": "secondary",
-      "statement_sha256": "83d932fa8ff9ec6e03915844076239809c4b14e6814be9988a035ed743f809ad",
+      "statement_sha256": "7f0f8cc81b91a55e9d46458d365d44658509822210e2bbde291e2937f03bf18a",
       "system": "MSC2020"
     },
     {
@@ -122,7 +121,7 @@
       "label": "Communication, information",
       "review_slug": "finite-source-fixtures-for-repair-gluing-and-observation",
       "role": "secondary",
-      "statement_sha256": "83d932fa8ff9ec6e03915844076239809c4b14e6814be9988a035ed743f809ad",
+      "statement_sha256": "7f0f8cc81b91a55e9d46458d365d44658509822210e2bbde291e2937f03bf18a",
       "system": "MSC2020"
     },
     {
@@ -131,13 +130,13 @@
       "label": "Probability theory and stochastic processes",
       "review_slug": "finite-source-fixtures-for-repair-gluing-and-observation",
       "role": "secondary",
-      "statement_sha256": "83d932fa8ff9ec6e03915844076239809c4b14e6814be9988a035ed743f809ad",
+      "statement_sha256": "7f0f8cc81b91a55e9d46458d365d44658509822210e2bbde291e2937f03bf18a",
       "system": "MSC2020"
     }
   ],
   "taxonomy_review": {
     "rationale": "The 25 registered source types include exact identities and fixed arithmetic controls. Their cochain, error, combination and compatibility terms are recorded separately.",
-    "reviewed_statement_sha256": "83d932fa8ff9ec6e03915844076239809c4b14e6814be9988a035ed743f809ad",
+    "reviewed_statement_sha256": "7f0f8cc81b91a55e9d46458d365d44658509822210e2bbde291e2937f03bf18a",
     "slug": "finite-source-fixtures-for-repair-gluing-and-observation",
     "status": "CURRENT",
     "topic_review": "statement-reviewed"

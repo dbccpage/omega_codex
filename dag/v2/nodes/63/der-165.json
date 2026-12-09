@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/WitnessedDifference/ObstructionReadings.lean",
+      "file": "fm/lean/AnomalonCosmos/WitnessedDifference/ObstructionReadings.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ObstructionReadings",
       "receipt_path": "dag/derivations/08_succession/evidence/lean_receipts/wdp_obstruction_readings_verification.json",
@@ -46,7 +46,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "76757bedc91737a37ff54cb2d253fc7c1e23fca93b05bd2c630a2e183d4fbc40",
+      "content_sha256": "c9c5854b8bff1bc9f143411c70a43154e399eff41c992231abbb32e53115f288",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/der_165_obstruction_readings_census.md",
       "role": "document_reference"
@@ -83,7 +83,7 @@
     "N04",
     "N12"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "FINITE_COMPUTATION. Enumerated all labelled one-relation states with 1 to 3 terms, both name conventions (662 loop-free, 4542 with a loop; 129 loop-free classes) and compared the local-cause reading M1 with the outcome reading M2 on every change: 8444 changes on loop-free states, 0 disagreements; 58604 changes on states with a loop, 40717 disagreements, none with M1 true and M2 false. These census counts are new. Closed the given state under A-replace and A-perform (3 terms, 6 rounds, four runs): 201 results (20, 85, 20, 76) and 1188 results (105, 486, 111, 486), no A-replace result with a loop, the two loop beginnings reached only under A-perform, 874 term-bound exits and 400 round-bound unexpanded results; one-term state at depth 2 in both. The class depth equals the least written depth (0 disagreements; a second computation sharing helper functions). Written closure (3 terms, 12 rounds): names kept 137 writings, 109 classes (28 split); names forgotten 69, 20 (15 split); orbit size times stabilizer size equals n! on all 206 reached writings. Cost measure: (state, change) pairs examined in the first census and in the closures, 100151; canonical-form, orbit and verification work is not counted, so it is no running-time bound. Negative cases: a wrong reading refused by the census comparison; a corrupted depth table refused. The M1/M2 counts instantiate m1_imp_m2, m1_iff_m2_of_loopFree, loopy_disagree and hasXrx_iff_not_loopFree, and the closures instantiate Reach17.loopFree, no_xrx_unobstructed, refusal_does_not_enter, perform_first_givenA and identify_given_eq of DER-95. A pass shows nothing beyond 3 terms and 6 or 12 rounds, and does not recompute the legacy base cost formula, remove_first_differs or refusal_changes_something. Source: H3V7N5QF@e38945d.",
   "statement_sha256": "98e35c5495e518d1e58e1baaf3b1cf75715a2c65fd58e22439c52ab6fd058356",

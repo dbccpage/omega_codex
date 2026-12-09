@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "bound_sha256": "694cf3e753a89625c55ba305fdcbed7554f93c903e3c1fe1c133bdc4319db886",
+      "bound_sha256": "d70fc1d548953bc14a84b90cb2783acf4fa5873bf5d29868ed3656b5d99ae2eb",
       "crate": "checks_g07",
       "file": "code/rust/checks/checks_g07/tests/test_obligation_derivations.rs",
       "kind": "rust_check",
@@ -15,19 +15,19 @@
       "role": "rust_implementation"
     },
     {
-      "content_sha256": "c72d7c45691d3bcab8776c52d82f2b74922307ade16686228f919156f9d1e507",
+      "content_sha256": "a08f6ade105519cc0f12574c0a9fae203c614b0ff9ec0f6c42c60c0df8a81d0d",
       "kind": "local_disk",
       "path": "dag/derivations/09_information/der_11030_repair_pieces.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "d22efe0839be3d298d338dc828a40c886a196ab6bee5be26cc266600ef0f3c7d",
+      "content_sha256": "577a757a06dfd6ac850452685ac542aba8e1c52e619a0dd23570035d761e981a",
       "kind": "local_disk",
-      "path": "atlas/atlas_claim_ledger.md",
+      "path": "atlas/documentation/atlas_claim_ledger.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "e22c82246931db5c88f55122d2fcd03e6c3a9036d8602374c375816c0a58679f",
+      "content_sha256": "f2dd029562e35e1b4dcc56222b25370c2e78b7c94b485beea196b62c06bb3d9d",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/obligation_derivations/repair.md",
       "role": "document_reference"
@@ -51,7 +51,7 @@
   "research_map_refs": [
     "N26"
   ],
-  "revision": 9,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "Three statements of the Omega Engine synthesis of 2026-11-16 (document 02, sections 3 and 4) are written by hand there and are carried here only on fixtures. Setting: a finite directed multigraph, an integer edge load, repair by a vertex potential, cost the sum of absolute residuals with unit weights. (a) Counting rule: the least cost is the largest value y.w over the edge labellings y with entries in {-1, 0, 1} that are conserved at every vertex and whose zero edges contain no cycle, and no such labelling can be left out. DER-11030 carries the counts on five graphs and the case of sign lists; Rust agrees on ten graphs and on small loads. (b) Cycle-disjointness criterion: the balanced residual has least cost for every load exactly when every edge lies on at most one cycle. DER-11020 carries one graph on each side. (c) Spanning-forest lemma: some least-cost potential has zero residual on a spanning forest, so an integer load has an integer least-cost potential. Owed: state each in Lean or Rust for every finite graph and register it, or record why it is not needed. Finite checks on 771 simple graphs and 236 multigraphs exist outside this repository. Reconstruction: The proof characterizes each vertex of the circulation polytope, establishes the cactus criterion for the balanced projection, and establishes existence of an integral spanning-forest minimizer. Rust implements the structural criterion and the minimum for arbitrary finite directed multigraphs.",
   "statement_sha256": "2c3e8b811bf7a70e69a89f5fb0c639a075a8243fa32750ebbb85e90f1117e5a3",

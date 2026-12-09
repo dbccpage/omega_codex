@@ -16,21 +16,21 @@
       ]
     },
     {
-      "content_sha256": "81c49edde56d239f3baa32f289286730ca926d89b36a9d2d0793a37a6063984c",
+      "content_sha256": "910715fb1736601ca5dc7ef2787b9fccf3e3200e75b57f26bdb0c439d70b777e",
       "kind": "local_disk",
       "path": "dag/derivations/integration/agent3_grade_one_fixtures/RESULTS.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "242d17bc043b9e09ebd30aa01eb0d87d7b1625dcc62b842dbd2a4fdd7400e5dd",
+      "content_sha256": "c161043d4015b53ba6c52c92f7c482296e0e8664c82b05e777d4948699b5416d",
       "kind": "local_disk",
       "path": "dag/derivations/integration/rust_source_review_2026-11-12/slice_02_anom_tests_b.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "08ba5b4ad4d5a4d5321d217db98efa56dc4a15fbc5a60628e30917c595ccb21d",
+      "content_sha256": "53bed56977f348072a15451930ea20f0a69195258013377cd6b51280a000eab9",
       "kind": "local_disk",
-      "path": "code/rust/wdp_engine/tests/derivation_controls/wdp_appw_uniform_volume.rs",
+      "path": "code/rust/wdp/tests/derivation_controls/wdp_appw_uniform_volume.rs",
       "role": "document_reference"
     }
   ],
@@ -53,7 +53,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "lambda1 closed form gives -1/87426958080 at r=1/192 and -1/706440 at r=1/10.",
   "statement_sha256": "16fd2eed8fd04f302db4733d260bf2b484320592a937f03dd398686ecf1a38e8",

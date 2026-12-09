@@ -7,13 +7,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "c616467ad76af1c55aba67f8c0f56b4eba2cdb60c1bf4875f6214237d912ba31",
+      "content_sha256": "af7b495deb2d527d07a31b0bd6fa0b72120df40d59e8c594e279931605a1e051",
       "kind": "local_disk",
       "path": "dag/derivations/08_succession/owe_38_split_number_clique_size_lower_bound.md",
       "role": "document_reference"
     },
     {
-      "content_sha256": "a666a1d0c6de0f2e2da386bc323f6e51ff17f744015276c37a8666acc3eea9db",
+      "content_sha256": "ce9a5f11c064e380bac0a4904a80f80025ccd21904acd7ccda2d3a520e802028",
       "kind": "local_disk",
       "path": "dag/derivations/08_spine/ready_obligations_2026_11_20.md",
       "role": "document_reference"

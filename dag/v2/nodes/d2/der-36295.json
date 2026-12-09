@@ -30,7 +30,7 @@
     {
       "content_sha256": "f2e8e3f4479092b508d798f1743bb904f87c069a89722aeb2964bf37688d9be2",
       "kind": "local_disk",
-      "path": "fm/lean/Reasoning/AgentFour/FiniteReaders.lean",
+      "path": "fm/lean/Derivations/Reasoning/AgentFour/FiniteReaders.lean",
       "role": "document_reference"
     },
     {
@@ -66,7 +66,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 2,
+  "revision": 1,
   "schema_version": "2.0.0",
   "statement": "If the constant-false reader is among the supplied controls, no renaming changes its value. The upstream OPEN_AT_CONTROLS_REFUTED label therefore records workflow state.",
   "statement_sha256": "2ffefa734f39f182a217c5c6e1e544aa7af457061e16bc52bfd21f14206d6fe1",
