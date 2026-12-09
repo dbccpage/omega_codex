@@ -43,10 +43,10 @@ OEOS is the host substrate under the the city occurrence arena. It hosts machine
 ## 3. Curriculum Documents & Conceptual Lessons
 
 - [`curriculum/README.md`](curriculum/README.md): Master curriculum syllabus.
-- [`curriculum/concepts/lesson_01_cas_blob_storage_and_merkle_trees.md`](curriculum/concepts/lesson_01_cas_blob_storage_and_merkle_trees.md): Architecture of content-addressed blob storage.
-- [`curriculum/concepts/lesson_02_durable_event_streams_and_monotonicity.md`](curriculum/concepts/lesson_02_durable_event_streams_and_monotonicity.md): Append-only journaling and lock concurrency.
-- [`curriculum/concepts/lesson_03_turn_replay_cache_and_deliberation.md`](curriculum/concepts/lesson_03_turn_replay_cache_and_deliberation.md): Turn caching for offline deterministic replay.
-- [`curriculum/concepts/lesson_04_autopoiesis_and_bounded_attribution.md`](curriculum/concepts/lesson_04_autopoiesis_and_bounded_attribution.md): Autopoietic feedback and resource limits.
+- [`_design_docs/lesson_01_cas_blob_storage_and_merkle_trees.md`](_design_docs/lesson_01_cas_blob_storage_and_merkle_trees.md): Architecture of content-addressed blob storage.
+- [`_design_docs/lesson_02_durable_event_streams_and_monotonicity.md`](_design_docs/lesson_02_durable_event_streams_and_monotonicity.md): Append-only journaling and lock concurrency.
+- [`_design_docs/lesson_03_turn_replay_cache_and_deliberation.md`](_design_docs/lesson_03_turn_replay_cache_and_deliberation.md): Turn caching for offline deterministic replay.
+- [`_design_docs/lesson_04_autopoiesis_and_bounded_attribution.md`](_design_docs/lesson_04_autopoiesis_and_bounded_attribution.md): Autopoietic feedback and resource limits.
 
 ---
 

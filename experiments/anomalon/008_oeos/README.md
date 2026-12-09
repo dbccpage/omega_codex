@@ -83,10 +83,10 @@ The Omega Engine Operating System (OEOS) is the host substrate under the live st
 
 - [`00_index.md`](00_index.md): Master curriculum syllabus, kernel crosswalk, and invariants.
 - [`curriculum/README.md`](curriculum/README.md): Conceptual syllabus and laboratory roadmap.
-  - [Lesson 01: CAS Blob Storage & Merkle Trees](curriculum/concepts/lesson_01_cas_blob_storage_and_merkle_trees.md)
-  - [Lesson 02: Durable Event Streams & Monotonicity](curriculum/concepts/lesson_02_durable_event_streams_and_monotonicity.md)
-  - [Lesson 03: Turn Replay Cache & Deliberation](curriculum/concepts/lesson_03_turn_replay_cache_and_deliberation.md)
-  - [Lesson 04: Autopoiesis & Bounded Attribution](curriculum/concepts/lesson_04_autopoiesis_and_bounded_attribution.md)
+  - [Lesson 01: CAS Blob Storage & Merkle Trees](_design_docs/lesson_01_cas_blob_storage_and_merkle_trees.md)
+  - [Lesson 02: Durable Event Streams & Monotonicity](_design_docs/lesson_02_durable_event_streams_and_monotonicity.md)
+  - [Lesson 03: Turn Replay Cache & Deliberation](_design_docs/lesson_03_turn_replay_cache_and_deliberation.md)
+  - [Lesson 04: Autopoiesis & Bounded Attribution](_design_docs/lesson_04_autopoiesis_and_bounded_attribution.md)
 
 ---
 
