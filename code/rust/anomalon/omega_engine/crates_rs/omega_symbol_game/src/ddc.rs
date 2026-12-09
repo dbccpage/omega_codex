@@ -172,14 +172,18 @@ impl DdcInternalState {
     }
 }
 
-/// The tape dialect accepts the canonical letters plus `Lambda` and `L` for `Λ`
-/// (and not the other `DdcOp::from_letter` aliases, so no input widens).
+/// The tape dialect is exactly `DdcOp::from_letter` (canonical home:
+/// `code/rust/wdp/ddc/`, see `DDC_HOME.md`): the eight spine letters
+/// plus the declared `Λ` aliases `\Lambda`, `Lambda`, `Meta`.
+/// `L` is NOT a letter (it was accepted here before this change and
+/// is refused by the single-alphabet census test).
 fn canonical_letter(letter: &str) -> Result<&'static str, String> {
-    let op = match letter {
-        "Lambda" | "L" => Some(omega_types::ddc_op::DdcOp::Lift),
-        other => omega_types::ddc_op::DdcOp::from_canonical_letter(other),
-    };
-    op.map(|op| op.letter())
+    // Canonical accept set: `DdcOp::from_letter` (see DDC_HOME.md).
+    // Previously this special-cased "Lambda" | "L" and used
+    // `from_canonical_letter` for the rest, which accepted "L" and
+    // rejected "\Lambda"/"Meta" — neither a subset of the other.
+    omega_types::ddc_op::DdcOp::from_letter(letter)
+        .map(|op| op.letter())
         .ok_or_else(|| format!("UNKNOWN_LETTER: {letter:?}"))
 }
 
