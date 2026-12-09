@@ -15,7 +15,7 @@ python -m pytest pfp_core/workflow_families/tests/test_families.py -q -k "WF43-"
 
 **The check:** `answer_free_probe_replay`. Only this check can certify; a model reply is evidence for it, never a verdict. The Rust host runs it: `pfp_operad family` reads the task, writes the prompt, refuses a prompt that carries a sealed value and returns the verdict. Python asks the model and carries the reply back.
 
-**Check (Rust):** [`code/rust/pfp_operads/src/families/wf43.rs`](../../code/rust/pfp_operads/src/families/wf43.rs) · **Registry entry and fixtures:** [`pfp_core/workflow_families/layer5.py`](../../pfp_core/workflow_families/layer5.py) (`GateHonestyAudit`) · [tests](../../pfp_core/workflow_families/tests/test_families.py)
+**Check (Rust):** [`../../code/rust/protocol/pfp_operads/families/wf43.rs`](../../../../code/rust/protocol/pfp_operads/families/wf43.rs) · **Registry entry and fixtures:** [`pfp_core/workflow_families/layer5.py`](../../pfp_core/workflow_families/layer5.py) (`GateHonestyAudit`) · [tests](../../pfp_core/workflow_families/tests/test_families.py)
 <!-- end generated -->
 
 **Kind:** harness gate. **Builds on:** [WF23](../wf23_judge_packet_custody_audit/README.md).

@@ -5,39 +5,38 @@ authority_effect: None
 genesis_effect: None
 terms:
   holds_on: >-
-    Direct read-only disk inspection of omega_codex_1@0f84e12180
+    Direct read-only disk inspection of omega_codex_1@75da14856a
     (experiments/pfp/operads/, experiments/pfp/pfp_core/,
-    experiments/pfp/code/rust/, experiments/pfp/docs/05_EXPANSION_PLAN_OPERADS.md,
-    experiments/woland/, code/rust/protocol/, code/rust/math/operad_theory/,
-    code/rust/anomalon/crates_rs/, and experiments/anomalon/wave0_spine_lock.json).
+    experiments/pfp/docs/05_EXPANSION_PLAN_OPERADS.md,
+    experiments/anomalon/woland/, code/rust/protocol/,
+    code/rust/math/operad_theory/, code/rust/anomalon/omega_engine/crates_rs/,
+    and experiments/anomalon/wave0_spine_lock.json).
   supplies_terms: >-
     Disjoint Wave 1 Topic 3 (operads) ownership manifest, verified disk file
     counts, dual-origin overlay documentation, World B/C Rust reconciliation map,
     open human decisions (OP-DEC-01..06, D-wo_005-1), and retained negative controls.
 
 counting_convention: >-
-  file_count excludes Python bytecode cache directories (__pycache__,
-  .pytest_cache) for deterministic cross-run counts; raw_disk_file_count is
-  recorded wherever cache files exist on disk.
+  file_count and rs_count exclude Python bytecode and Rust/Lean build cache
+  directories (__pycache__, .pytest_cache, target, .lake) for deterministic
+  cross-run counts.
 
 owned_pfp_paths:
   - path: experiments/pfp/operads
     kind: directory
-    file_count: 2190
-    raw_disk_file_count: 2273
-    cache_excluded_files: 83
+    file_count: 2195
     disposition: retain_dual_origin_split
     dual_origin_overlay:
       overlay_a_v0_kernel:
         description: >-
-          Isolated omega_codex v0.0 C_10 kernel with Lean 4.33.0 formal module
-          (import Init only, 0 sorry, 52 theorems), 11 pure-stdlib Python modules,
-          parity_vectors.json, and standalone Rust crate (#![forbid(unsafe_code)]).
+          Isolated omega_codex v0.0 C_10 kernel with Lean 4.33.0 formal modules
+          (import Init only, 0 sorry, PfpOperads + Subcolours), pure-stdlib Python
+          modules, parity_vectors.json, and standalone Rust crate (#![forbid(unsafe_code)]).
         subpaths:
           - path: experiments/pfp/operads/lean4
-            file_count: 2
+            file_count: 3
           - path: experiments/pfp/operads/code
-            file_count: 34
+            file_count: 37
       overlay_b_deposited_tree:
         description: >-
           Deposited proposal_fidelity_protocol_pfp tree (skills, patterns,
@@ -60,12 +59,11 @@ owned_pfp_paths:
   - path: experiments/pfp/pfp_core/workflow_families
     kind: directory
     file_count: 31
-    raw_disk_file_count: 50
-    cache_excluded_files: 19
-    disposition: port_remaining_wf19_wf41_wf51_to_world_b_and_align_layer7_layer8
+    disposition: aligned_with_world_b_45_hosted_plus_3_cli_48_of_48_parity
     notes: >-
       Registers 48 families in registry.py (36 HostedFamily + 3 CLI wf55..wf57
-      + 9 Python WorkflowFamily classes across layer7.py and layer8.py).
+      + 9 Python WorkflowFamily classes across layer7.py and layer8.py), aligned
+      with code/rust/protocol/pfp_operads (45 wf* modules + 3 CLI = 48/48 parity).
   - path: experiments/pfp/pfp_core/operad_ledger.py
     kind: file
     file_count: 1
@@ -76,20 +74,31 @@ owned_pfp_paths:
     disposition: retain_thin_adapter_over_canonical_quotient
   - path: experiments/pfp/code/rust/pfp_operads
     kind: directory
-    file_count: 292
-    rs_count: 137
-    disposition: archive_provenance_superseded_by_world_b_code_rust_protocol_pfp_operads
-    notes: "Frozen historical snapshot with 36 wf* modules (World B has 42)."
+    present_on_disk: false
+    file_count: 0
+    rs_count: 0
+    disposition: archive_provenance_removed_in_ced10b864b_superseded_by_world_b_code_rust_protocol_pfp_operads
+    notes: >-
+      Historical 36-wf* snapshot deleted in commit ced10b864b; superseded by
+      canonical World B crate code/rust/protocol/pfp_operads (45 wf* modules).
   - path: experiments/pfp/code/rust/core_operads
     kind: directory
-    file_count: 11
-    rs_count: 10
-    disposition: archive_provenance_superseded_by_world_b_code_rust_protocol_operads
+    present_on_disk: false
+    file_count: 0
+    rs_count: 0
+    disposition: archive_provenance_removed_in_ced10b864b_superseded_by_world_b_code_rust_protocol_operads
+    notes: >-
+      Historical snapshot deleted in commit ced10b864b; superseded by
+      canonical World B crate code/rust/protocol/operads.
   - path: experiments/pfp/code/rust/core_operad_canon
     kind: directory
-    file_count: 8
-    rs_count: 6
-    disposition: archive_provenance_superseded_by_world_b_code_rust_protocol_operad_canon
+    present_on_disk: false
+    file_count: 0
+    rs_count: 0
+    disposition: archive_provenance_removed_in_ced10b864b_superseded_by_world_b_code_rust_protocol_operad_canon
+    notes: >-
+      Historical snapshot deleted in commit ced10b864b; superseded by
+      canonical World B crate code/rust/protocol/operad_canon.
   - path: experiments/pfp/docs/05_EXPANSION_PLAN_OPERADS.md
     kind: file
     file_count: 1
@@ -113,26 +122,28 @@ owned_woland_paths:
 world_b_rust_owners:
   - path: code/rust/protocol/operad_canon
     crate_name: omega_operad_canon
-    file_count: 8
-    rs_count: 6
+    file_count: 9
+    rs_count: 7
     disposition: canonical_live_owner_c10_and_operad_types
+    completed_m4_repairs:
+      - "OBS-04 resolved in types.rs and regenerated canon/operad_canon.json; added lifecycle_terms (TermsFacet) and tests/wire_reader.rs"
   - path: code/rust/protocol/operads
     crate_name: omega_operads
     file_count: 35
     rs_count: 26
     disposition: canonical_live_owner_quotient_skill_garden_and_immune_ports
-    pending_repairs:
-      - "OBS-10 / OP-DEC-06: replace f64 in skill_garden.rs with integer microseconds and BigRational cross-multiplication"
-      - "OP-DEC-01: bind omega_operad_canon dependency for C_10 port parity"
+    completed_m4_repairs:
+      - "OBS-10 / OP-DEC-06 resolved in skill_garden.rs using exact integer microseconds (i128) and BigRational cross-multiplication"
+      - "OP-DEC-01: bound omega_operad_canon dependency and exported TermsFacet"
   - path: code/rust/protocol/pfp_operads
     crate_name: pfp_operads
-    file_count: 170
-    rs_count: 149
-    wf_module_count: 42
-    disposition: canonical_live_owner_42_wf_modules_and_pfp_operad_bin
-    pending_repairs:
-      - "OP-DEC-03 / RQ-OP-02: retire 348-line families/immune.rs onto ImmuneScreenPort / pfp_immune without omega_epistemic_immune_system Cargo dep"
-      - "OP-DEC-04 / RQ-OP-02: host wf19, wf41, wf51 to reach 45 HostedFamily + 3 CLI = 48/48 parity"
+    file_count: 175
+    rs_count: 154
+    wf_module_count: 45
+    disposition: canonical_live_owner_45_wf_modules_and_pfp_operad_bin
+    completed_m4_repairs:
+      - "OP-DEC-03 / RQ-OP-02: retired families/immune.rs onto 13-line re-export shim over families/immune_port.rs (ImmuneScreenPort) without omega_epistemic_immune_system Cargo dep"
+      - "OP-DEC-04 / RQ-OP-02: hosted wf19, wf41, wf51 for 45 HostedFamily + 3 CLI = 48/48 parity and ported tests/wire_reader.rs"
   - path: code/rust/protocol/obstruction_transfer
     crate_name: omega_obstruction_transfer
     file_count: 8
@@ -143,30 +154,262 @@ world_b_rust_owners:
     file_count: 38
     rs_count: 35
     disposition: canonical_live_owner_5tier_theory_and_estate_kernel
-    pending_repairs:
-      - "OBS-03 / OP-DEC-05 / RQ-OP-03: close OperadColour::new behind admit_colour / C_10 (UNDECLARED_COLOUR) and replace starts_with('id_') in OperationId::is_identity"
+    completed_m4_repairs:
+      - "OBS-03 / OP-DEC-05 / RQ-OP-03: added OperadColour::try_admit / try_admit_c10 (UNDECLARED_COLOUR) and structural OperationKind::is_identity"
 
 world_c_rust_references:
-  - path: code/rust/anomalon/crates_rs/omega_operad_canon
+  - path: code/rust/anomalon/omega_engine/crates_rs/omega_operad_canon
     present_on_disk: true
-    file_count: 1
+    file_count: 9
     files:
-      - code/rust/anomalon/crates_rs/omega_operad_canon/tests/wire_reader.rs
-    disposition: wave2_port_wire_reader_test_into_world_b
-  - path: code/rust/anomalon/crates_rs/omega_operads
-    present_on_disk: false
-    file_count: 0
-    disposition: absent_on_disk_all_basenames_matched_in_world_b
-    notes: >-
-      Zero missing files were copied from anomalon/omega_engine/crates_rs/omega_operads
-      into code/rust/anomalon/crates_rs/omega_operads because all .rs basenames
-      already matched code/rust/protocol/operads/ per RUST_COPY_INVENTORY.md.
-  - path: code/rust/anomalon/crates_rs/pfp_operads
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_canon/Cargo.toml
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_canon/canon/operad_canon.json
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_canon/src/bin/operad_canon.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_canon/src/lib.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_canon/src/render.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_canon/src/subcolour.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_canon/src/types.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_canon/tests/canon.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_canon/tests/wire_reader.rs
+    disposition: frozen_phase1_snapshot_relocated_in_1127
+  - path: code/rust/anomalon/omega_engine/crates_rs/omega_operads
     present_on_disk: true
-    file_count: 1
+    file_count: 15
     files:
-      - code/rust/anomalon/crates_rs/pfp_operads/tests/wire_reader.rs
-    disposition: wave2_port_wire_reader_test_into_world_b
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operads/Cargo.toml
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operads/src/compose.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operads/src/estate.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operads/src/graph.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operads/src/immune_guards.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operads/src/immune_ports.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operads/src/lib.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operads/src/op_inventory.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operads/src/operad_runtime.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operads/src/planar.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operads/src/policy.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operads/src/skill_garden.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operads/src/skill_listing.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operads/src/workflow.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operads/src/workflow_quotient.rs
+    disposition: frozen_phase1_snapshot_relocated_in_1127
+  - path: code/rust/anomalon/omega_engine/crates_rs/pfp_operads
+    present_on_disk: true
+    file_count: 171
+    files:
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/Cargo.toml
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/README.md
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/examples/check.json
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/examples/envelope.json
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/examples/failure.json
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/examples/family_judge.json
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/examples/family_next.json
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/examples/grounding.json
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/examples/judge.json
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/examples/laws.json
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/examples/ledger_after_first_run.jsonl
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/examples/load.json
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/examples/loaded.json
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/examples/mining.json
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/examples/repair/request.json
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/examples/repair/source/answer.json
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/examples/repair/source/control.json
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/examples/run.json
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/examples/trial.json
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/examples/witness.json
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/examples/witness_turn.json
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/bin/pfp_operad.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/datum.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/envelope.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/exact.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/attempts.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/cochain.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/domains.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/duality.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/fence.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/immune.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/labelled.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/layer4.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/layer5.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/layer678.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/monic.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/pattern.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/reading.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/sealed.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf06.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf07.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf08.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf09.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf10.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf11.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf12.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf13.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf14.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf15.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf16.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf17.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf18.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf20.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf21.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf22.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf23.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf24.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf25.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf26.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf27.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf28.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf29.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf30.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf31.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf32.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf33.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf34.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf35.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf36.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf37.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf38.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf39.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf40.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf42.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf43.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf44.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf45.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf46.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf47.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf48.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/wf49.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/families/xor.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/graph.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/grounding.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/host.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/judge.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/laws.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/learning.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/ledger.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/lib.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/loading.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/mining.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/patch.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/perm.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/remaining_claim_closure.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/repair.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/running.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/term.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/turns.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/src/workshop.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/attempts.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/cochain.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/datum.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/domains.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/duality.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/envelope.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/exact.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/families.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/fence.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/graph.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/grounding.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/host.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/immune.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/judge.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/labelled.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/laws.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/layer4.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/layer5.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/layers678.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/learning.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/ledger.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/loading.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/mining.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/monic.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/patch.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/pattern.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/perm.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/repair.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/running.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/sealed.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/turns.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf06.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf07.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf08.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf09.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf10.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf11.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf12.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf13.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf14.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf16.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf17.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf18.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf20.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf21.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf23.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf24.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf25.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf26.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf27.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf29.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf30.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf31.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf32.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf33.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf35.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf36.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf38.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf39.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf40.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf42.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf43.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf44.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf45.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf46.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf47.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wf48.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/wire_reader.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/workshop.rs
+      - code/rust/anomalon/omega_engine/crates_rs/pfp_operads/tests/xor.rs
+    disposition: frozen_phase1_snapshot_relocated_in_1127
+  - path: code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory
+    present_on_disk: true
+    file_count: 37
+    files:
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/Cargo.toml
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/applications/mod.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/applications/oeas_workflow_operad.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/catalog/operad_colours.v1.json
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/deformation/bar_cobar.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/deformation/cooperad.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/deformation/koszul_duality.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/deformation/mod.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/deformation/quadratic_operad.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/foundation/colored_operad.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/foundation/colour.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/foundation/colour_catalog.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/foundation/mod.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/foundation/monoidal_operad.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/foundation/operation.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/foundation/planar_tree.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/foundation/span_operand.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/geometric/en_algebra.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/geometric/little_disks.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/geometric/mod.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/kernel/canonical.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/kernel/capability.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/kernel/cells.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/kernel/mod.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/kernel/model.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/kernel/obligations.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/kernel/observer.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/kernel/reindex.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/kernel/result.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/kernel/terms.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/kernel/trace.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/lib.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/python.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/realization/algebra_over_operad.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/realization/associativity_witness.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/realization/mod.rs
+      - code/rust/anomalon/omega_engine/crates_rs/omega_operad_theory/src/realization/module_over_operad.rs
+    disposition: frozen_phase1_snapshot_relocated_in_1127
 
 read_only_dependencies:
   - dependency: ImmuneScreenPort
@@ -199,7 +442,7 @@ read_only_dependencies:
   - dependency: experiments/anomalon/operating_system
     provider_topic: operating_system
     invariant: "Single OEOS FFI seam for operad_ledger.py and host binary calls."
-  - dependency: education/anomalon/002_oeop
+  - dependency: experiments/anomalon/002_oeop
     provider_topic: education_reference
     invariant: "Read-only OEOP curriculum and WasOperads.lean reference."
 
@@ -207,27 +450,27 @@ open_decisions:
   - id: OP-DEC-01
     topic: "Converge 4 live Rust operad crates with experiments/pfp/operads v0.0 reference oracle"
     default_option: A
-    status: OPEN
+    status: IMPLEMENTED_IN_M4_BRIDGE
   - id: OP-DEC-02
-    topic: "Ratify D-wo_005-1 Rows 6-8 retaining code/rust/protocol/ as canonical over experiments/pfp/code/rust/"
+    topic: "Ratify D-wo_005-1 Rows 6-8 retaining code/rust/protocol/ as canonical over archived experiments/pfp/code/rust/"
     default_option: c
-    status: OPEN_FORMAL_RULING_LOCKED_IN_WAVE0
+    status: LOCKED_IN_WAVE0_AND_CED10B864B
   - id: OP-DEC-03
-    topic: "Retire code/rust/protocol/pfp_operads/families/immune.rs (348 lines) onto ImmuneScreenPort / pfp_immune"
+    topic: "Retire code/rust/protocol/pfp_operads/families/immune.rs onto ImmuneScreenPort / pfp_immune"
     default_option: A
-    status: OPEN
+    status: IMPLEMENTED_IN_M4_SHIM_AND_IMMUNE_PORT
   - id: OP-DEC-04
     topic: "Host remaining WF19, WF41, WF51 in code/rust/protocol/pfp_operads/families/ (48/48 parity)"
     default_option: A
-    status: OPEN
+    status: IMPLEMENTED_IN_M4_48_OF_48_PARITY
   - id: OP-DEC-05
-    topic: "Gate engine_operad_theory::foundation::OperadColour::new behind admit_colour / C_10"
+    topic: "Gate engine_operad_theory::foundation::OperadColour::new behind try_admit / C_10"
     default_option: B_then_A
-    status: OPEN
+    status: IMPLEMENTED_IN_M4_TRY_ADMIT_AND_TRY_ADMIT_C10
   - id: OP-DEC-06
     topic: "Replace f64 in code/rust/protocol/operads/skill_garden.rs with integer microseconds and BigRational"
     default_option: A
-    status: OPEN
+    status: IMPLEMENTED_IN_M4_BIG_RATIONAL
   - id: D-wo_005-1
     topic: "Rust crate ownership across World A / World B / World C (Rows 6-8)"
     status: LOCKED_IN_WAVE0_SPINE_LOCK

@@ -23,3 +23,7 @@ Months 4–12 of the proposal are later periods. This run does not build them.
 - A new vector store
 
 The months 1–3 bar for this edition is the traceable index, explicit terms on the two new cards, and the offline triangle replay.
+
+## 2026-12-08 — canonical operads paper (`M1a`)
+
+Added the single canonical operads paper under [operads/](operads/README.md) ([paper.md](operads/paper.md) and [paper_claim_ledger.md](operads/paper_claim_ledger.md)), fixed the stale `papers/README.md` link in [README.md](README.md) to point to [pfp/README.md](pfp/README.md), and added a cross-link from [pfp/018_pfp_operadic_composition_and_bounded_ddc_repair/README.md](pfp/018_pfp_operadic_composition_and_bounded_ddc_repair/README.md) without altering any frozen author-review deposit or manifest bytes.

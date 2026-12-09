@@ -800,3 +800,8 @@ roots = [
 name = "AnomalonCosmosMathWDCore"
 srcDir = "Math/Imported/WitnessedDifference"
 roots = ["WitnessedDifference.Core"]
+
+[[lean_lib]]
+name = "OmegaEngineMoscowOperads"
+srcDir = "."
+roots = ["OmegaEngine.Moscow.Operads"]

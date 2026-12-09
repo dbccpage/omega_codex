@@ -15,7 +15,7 @@ python -m pytest pfp_core/workflow_families/tests/test_families.py -q -k "WF42-"
 
 **The check:** `rational_lp_primal_dual_check`. Only this check can certify; a model reply is evidence for it, never a verdict. The Rust host runs it: `pfp_operad family` reads the task, writes the prompt, refuses a prompt that carries a sealed value and returns the verdict. Python asks the model and carries the reply back.
 
-**Check (Rust):** [`code/rust/pfp_operads/src/families/wf42.rs`](../../code/rust/pfp_operads/src/families/wf42.rs) · **Registry entry and fixtures:** [`pfp_core/workflow_families/layer5.py`](../../pfp_core/workflow_families/layer5.py) (`ReasoningTraceValidation`) · [tests](../../pfp_core/workflow_families/tests/test_families.py)
+**Check (Rust):** [`../../code/rust/protocol/pfp_operads/families/wf42.rs`](../../../../code/rust/protocol/pfp_operads/families/wf42.rs) · **Registry entry and fixtures:** [`pfp_core/workflow_families/layer5.py`](../../pfp_core/workflow_families/layer5.py) (`ReasoningTraceValidation`) · [tests](../../pfp_core/workflow_families/tests/test_families.py)
 <!-- end generated -->
 
 **Kind:** procedure extension. **Builds on:** [WF10](../wf10_local_to_global_obstruction_certificate/README.md), [WF21](../wf21_structural_prompt_rewriting/README.md).

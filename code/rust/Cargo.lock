@@ -2272,6 +2272,25 @@ dependencies = [
 ]
 
 [[package]]
+name = "omega_moscow_operads"
+version = "0.1.0"
+dependencies = [
+ "engine_operad_theory",
+ "engine_symbol_host_runtime",
+ "engine_types",
+ "hex",
+ "num-bigint",
+ "num-rational",
+ "omega_obstruction_transfer",
+ "omega_operad_canon",
+ "omega_operads",
+ "pfp_operads",
+ "serde",
+ "serde_json",
+ "sha2 0.10.9",
+]
+
+[[package]]
 name = "omega_mub"
 version = "0.1.0"
 dependencies = [

@@ -1,5 +1,7 @@
 # Operad coverage
 
+> **Canonical Consolidated Derivation DAG (`R2`):** See [`experiments/anomalon/moscow/operads/dag/derivation_dag.json`](../../anomalon/moscow/operads/dag/derivation_dag.json) and [`experiments/anomalon/moscow/operads/dag/derivation_dag.md`](../../anomalon/moscow/operads/dag/derivation_dag.md) for the consolidated Moscow Operads derivation DAG (`OP-01`..`OP-24`, `SW-01`..`SW-02`, `WOL-OP-01`..`WOL-OP-05`, `OP-DEC-01`..`06`, `WOL-DEC-01`) aligned with [`dag/v2/schemas/dag_v2.schema.json`](../../../dag/v2/schemas/dag_v2.schema.json) and [`atlas/papers/008_proposal_fidelity_protocol/operads/paper_claim_ledger.md`](../../../atlas/papers/008_proposal_fidelity_protocol/operads/paper_claim_ledger.md). Root [`dag/derivation_dag.json`](../../../dag/derivation_dag.json) and historical [`experiments/pfp/dag/derivations_dag.json`](derivations_dag.json) remain preserved untouched (`OP-24`).
+
 How well the operads are tested by the workflows, and how the prose (atlas), DAG
 derivations, Lean 4 and Rust layers back them. Reviewed 2026-11-14 on `main`
 at `149ce3a5`. AuthorityEffect: None.

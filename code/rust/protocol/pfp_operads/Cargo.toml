@@ -296,6 +296,10 @@ path = "tests/layer5.rs"
 name = "layers678"
 path = "tests/layers678.rs"
 
+[[test]]
+name = "wire_reader"
+path = "tests/wire_reader.rs"
+
 
 [lib]
 path = "lib.rs"

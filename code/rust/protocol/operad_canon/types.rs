@@ -4,7 +4,7 @@
 //! `code/rust` to regenerate the Python and JSON consumers, and update the sources listed for the
 //! type in `operads/skill_operad/yaml/operad_types/`.
 
-use crate::{DdcOp, Family, OperadColour, OperadType, Status};
+use crate::{DdcOp, Family, OperadColour, OperadType, Status, TermsFacet};
 
 /// Types that Python code uses as an `Enum`, and the class name the generated module gives each.
 pub const PYTHON_ENUMS: &[(&str, &str)] = &[
@@ -114,16 +114,36 @@ pub const OPERAD_TYPES: &[OperadType] = &[
         legacy_map: &[],
     },
     OperadType {
+        id: "lifecycle_terms",
+        family: Family::CapabilitiesAndLifecycle,
+        description: "Lifecycle facet 5 of 5, whether the operation holds on declared terms.",
+        status: Status::Settled,
+        closed: true,
+        values: TermsFacet::NAMES,
+        decision: None,
+        note: Some("Canonical replacement for legacy lifecycle_admission."),
+        letters_of: None,
+        legacy_map: &[
+            ("Unadmitted", "Unheld"),
+            ("Admitted", "Held"),
+            ("lifecycle_admission", "lifecycle_terms"),
+        ],
+    },
+    OperadType {
         id: "lifecycle_admission",
         family: Family::CapabilitiesAndLifecycle,
-        description: "Lifecycle facet 5 of 5, the admission state.",
+        description: "Lifecycle facet 5 of 5, backward-compatible legacy alias for lifecycle_terms.",
         status: Status::Settled,
         closed: true,
         values: &["Unadmitted", "Admitted", "Retired"],
         decision: None,
-        note: None,
+        note: Some("Backward-compatible alias retained alongside lifecycle_terms."),
         letters_of: None,
-        legacy_map: &[],
+        legacy_map: &[
+            ("Unadmitted", "Unheld"),
+            ("Admitted", "Held"),
+            ("lifecycle_admission", "lifecycle_terms"),
+        ],
     },
     OperadType {
         id: "lifecycle_stage_legacy",
@@ -176,14 +196,17 @@ pub const OPERAD_TYPES: &[OperadType] = &[
     OperadType {
         id: "operand_colour",
         family: Family::ColoursAndWires,
-        description: "Source and target colours that registered operands declare; they should be operad colours.",
-        status: Status::Proposed,
+        description: "Source and target colours that registered operands declare; settled on closed C_10.",
+        status: Status::Settled,
         closed: true,
-        values: &["Audit", "Code", "Contract", "Diagram", "Ledger", "Paper", "Post", "Proof", "Receipt", "State"],
-        decision: Some("Four of the seven operands use Open and Closed as colours. These are not colours: they describe the obstruction before and after the operand (an open obstruction, then a closed one). Proposed: replace them with the operad colours of the actual input and output, and keep before and after in obstruction_signature."),
-        note: None,
+        values: OperadColour::NAMES,
+        decision: None,
+        note: Some("Settled on closed C_10; obstruction before/after state lives in obstruction_signature."),
         letters_of: None,
-        legacy_map: &[],
+        legacy_map: &[
+            ("Open", "(moved to obstruction_signature)"),
+            ("Closed", "(moved to obstruction_signature)"),
+        ],
     },
     OperadType {
         id: "prompt_colour",
@@ -525,11 +548,11 @@ pub const OPERAD_TYPES: &[OperadType] = &[
         id: "obstruction_class",
         family: Family::Operands,
         description: "The diagnostic class an operand addresses (GTLA invariant 6, diagnostic class axis).",
-        status: Status::Proposed,
+        status: Status::Settled,
         closed: true,
         values: &["ExactRepair", "ClosedResidual", "OpenObstruction"],
-        decision: Some("The schema and GTLA invariant 6 fix the diagnostic axis at three values, but three operands use EvidenceLeakage, SchemaCoercion and SmuggledAxiom. These are failure classes, not diagnostic classes. Using them here mixes the failure axis into the diagnostic axis, which GTLA invariant 4 forbids. Proposed: give each of those operands a diagnostic class, and record its failure class in a separate failure_class field."),
-        note: None,
+        decision: None,
+        note: Some("Diagnostic class axis separated from failure_class per GTLA invariants 4 and 6."),
         letters_of: None,
         legacy_map: &[],
     },
@@ -549,13 +572,13 @@ pub const OPERAD_TYPES: &[OperadType] = &[
         id: "operand_ddc_motif",
         family: Family::Operands,
         description: "DDC letter sequence an operand applies; every letter must be a ddc_letter.",
-        status: Status::Proposed,
+        status: Status::Settled,
         closed: false,
         values: &["CE", "CM", "CR", "EM", "ID"],
-        decision: Some("op_lean4_constructive_kernel_axiom_audit declares motif CP, but P is not a DDC letter. An axiom audit that refuses a smuggled axiom reads as C then M. Proposed: CM, which the operand's owner should confirm."),
-        note: None,
+        decision: None,
+        note: Some("Settled (OBS-04): CP replaced with CM so every letter belongs to ddc_letter."),
         letters_of: Some("ddc_letter"),
-        legacy_map: &[],
+        legacy_map: &[("CP", "CM")],
     },
     OperadType {
         id: "constraint_type",

@@ -6,6 +6,9 @@ use std::collections::HashMap;
 use std::sync::Arc;
 use serde::{Deserialize, Serialize};
 use crate::foundation::{OperadColour, PlanarColoredOperad, PlanarTree, TreeChild};
+use crate::kernel::capability::{authorize_term, AgentLicense, LicensedTerm};
+use crate::kernel::model::{AuthorityEffect, InvocationGrade, OperationSpec, OperationSpecInput, PortSpec};
+use crate::kernel::terms::{self, OperationTerm};
 
 /// External policy decision reference.
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
@@ -59,6 +62,8 @@ pub struct OperadAlgebra {
     pub agent_id: String,
     carriers: HashMap<String, String>,
     actions: HashMap<String, ActionFn>,
+    capability_license: Option<AgentLicense>,
+    license_error: Option<String>,
 }
 
 impl OperadAlgebra {
@@ -69,7 +74,48 @@ impl OperadAlgebra {
             agent_id: agent_id.into(),
             carriers: HashMap::new(),
             actions: HashMap::new(),
+            capability_license: None,
+            license_error: None,
         }
+    }
+
+    /// Attaches a frozen [`AgentLicense`] so [`Self::evaluate_tree`] checks
+    /// [`crate::kernel::capability::authorize_term`] before dispatching actions.
+    pub fn with_capability_license(mut self, license: AgentLicense) -> Self {
+        self.capability_license = Some(license);
+        self.license_error = None;
+        self
+    }
+
+    /// Records a license-construction failure so [`Self::authorize_tree`] and
+    /// [`Self::evaluate_tree`] fail closed rather than running unlicensed.
+    pub fn with_capability_license_error(mut self, err: impl Into<String>) -> Self {
+        self.capability_license = None;
+        self.license_error = Some(err.into());
+        self
+    }
+
+    pub fn capability_license(&self) -> Option<&AgentLicense> {
+        self.capability_license.as_ref()
+    }
+
+    pub fn capability_license_error(&self) -> Option<&str> {
+        self.license_error.as_deref()
+    }
+
+    /// Authorizes a [`PlanarTree`] against the attached [`AgentLicense`], if present.
+    /// Returns `Err` if capability license construction failed (fail-closed).
+    pub fn authorize_tree(&self, tree: &PlanarTree) -> Result<Option<LicensedTerm>, String> {
+        if let Some(err) = &self.license_error {
+            return Err(format!("CAPABILITY_LICENSE_INVALID: {err}"));
+        }
+        let Some(license) = &self.capability_license else {
+            return Ok(None);
+        };
+        let term = planar_tree_to_operation_term(tree)?;
+        authorize_term(license, &term)
+            .map(Some)
+            .map_err(|refusal| format!("{}: {}", refusal.code, refusal.message))
     }
 
     pub fn set_carrier(&mut self, colour: &OperadColour, carrier_space: impl Into<String>) -> Result<(), String> {
@@ -102,6 +148,14 @@ impl OperadAlgebra {
         leaf_inputs: &[serde_json::Value],
         policy_ref: Option<PolicyDecisionRef>,
     ) -> EvaluationOutcome {
+        if let Err(err) = self.authorize_tree(tree) {
+            return EvaluationOutcome {
+                is_completed: false,
+                value: None,
+                receipt: None,
+                error_message: Some(err),
+            };
+        }
         if leaf_inputs.len() != tree.arity() {
             return EvaluationOutcome {
                 is_completed: false,
@@ -181,6 +235,54 @@ impl OperadAlgebra {
             }))
         }
     }
+}
+
+const OEAS_ZERO_DIGEST: &str =
+    "sha256:0000000000000000000000000000000000000000000000000000000000000000";
+
+/// Converts a foundation [`PlanarTree`] into an inert kernel [`OperationTerm`] for
+/// capability authorization via [`authorize_term`].
+pub fn planar_tree_to_operation_term(tree: &PlanarTree) -> Result<OperationTerm, String> {
+    if tree.root.is_identity() {
+        let port = PortSpec::new("id_port", tree.output_colour().as_str(), "oeas.port.v1")
+            .map_err(|e| e.to_string())?;
+        return Ok(OperationTerm::Identity(port));
+    }
+    let input_ports: Vec<PortSpec> = tree
+        .root
+        .inputs()
+        .iter()
+        .enumerate()
+        .map(|(i, c)| PortSpec::new(&format!("slot_{i}"), c.as_str(), "oeas.port.v1"))
+        .collect::<Result<Vec<_>, _>>()
+        .map_err(|e| e.to_string())?;
+    let output_port = PortSpec::new("out", tree.root.output().as_str(), "oeas.port.v1")
+        .map_err(|e| e.to_string())?;
+    let spec = OperationSpec::new(OperationSpecInput {
+        operation_id: tree.root.op_id.as_str(),
+        version: "1.0.0",
+        input_ports,
+        output_port,
+        executor_ref: "oeas_workflow",
+        executor_digest: OEAS_ZERO_DIGEST,
+        tool_refs: Vec::new(),
+        effects: Vec::new(),
+        invocation_grade: InvocationGrade::Discipline,
+        authority_effect: AuthorityEffect::None,
+        authority_ceiling: AuthorityEffect::None,
+    })
+    .map_err(|e| e.to_string())?;
+
+    let mut term = OperationTerm::Primitive(spec);
+    for (slot, child) in tree.children.iter().enumerate().rev() {
+        if let TreeChild::Subtree(sub) = child {
+            let sub_term = planar_tree_to_operation_term(sub)?;
+            let normalized = terms::substitute(&term, slot, &sub_term)
+                .map_err(|r| format!("{}: {}", r.code, r.message))?;
+            term = terms::term_from_normalized(&normalized);
+        }
+    }
+    Ok(term)
 }
 
 // Origin: code/rust/src/engine/engine_operad_theory/src/realization/algebra_over_operad.rs

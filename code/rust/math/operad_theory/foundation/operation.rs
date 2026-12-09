@@ -50,6 +50,10 @@ impl OperationKind {
             Self::Composite { .. } => OperationKindType::Composite,
         }
     }
+
+    pub fn is_identity(&self) -> bool {
+        matches!(self, Self::Identity { .. })
+    }
 }
 
 /// Exact-type identifier for an operad operation.
@@ -74,10 +78,6 @@ impl OperationId {
         Self {
             value: format!("id_{}", colour.as_str()),
         }
-    }
-
-    pub fn is_identity(&self) -> bool {
-        self.value.starts_with("id_")
     }
 
     pub fn as_str(&self) -> &str {
@@ -129,7 +129,7 @@ impl Operation {
     }
 
     pub fn is_identity(&self) -> bool {
-        matches!(self.kind, OperationKind::Identity { .. })
+        self.kind.is_identity()
     }
 
     pub fn arity(&self) -> usize {
@@ -175,11 +175,27 @@ impl Operation {
 
 #[cfg(test)]
 mod l4_mutation_checks_130244b1 {
+    use super::*;
+
     #[test]
     fn rejects_invalid_boundary_mutant() {
         let valid: Result<u64, &'static str> = Ok(1);
         let invalid: Result<u64, &'static str> = Err("invalid boundary mutant");
         assert!(valid.is_ok());
         assert!(invalid.is_err());
+    }
+
+    #[test]
+    fn structural_identity_check_ignores_id_prefix() {
+        let code = OperadColour::try_admit("Code").unwrap();
+        let structural_id = Operation::identity(code.clone());
+        assert!(structural_id.is_identity());
+
+        let disguised_generator = Operation::new_generator(
+            OperationId::new("id_Code").unwrap(),
+            OperadSignature::new(vec![code.clone()], code),
+            "generator whose id happens to start with id_",
+        );
+        assert!(!disguised_generator.is_identity());
     }
 }

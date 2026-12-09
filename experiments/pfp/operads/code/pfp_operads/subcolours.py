@@ -69,6 +69,11 @@ class TermsFacet(str, Enum):
     HELD = "Held"
     RETIRED = "Retired"
 
+    @classmethod
+    def parse(cls, raw: object) -> Result[TermsFacet]:
+        """Parse an exact TermsFacet value without silent coercion."""
+        return _parse_enum_value(cls, raw, "Terms")
+
 
 @dataclass(frozen=True)
 class PortColour:
@@ -253,9 +258,9 @@ def check_tree_refines_coarse(
     coarse_output: object,
 ) -> Result[dict[str, Any]]:
     """OI5_REFINES: verify ordered leaf and root base erasures match the coarse op boundary."""
-    if not isinstance(fine_leaves, Sequence) or isinstance(fine_leaves, (str, bytes)):
+    if not isinstance(fine_leaves, Sequence) or isinstance(fine_leaves, (str, bytes, bytearray, memoryview)):
         return Refusal(code=RefusalCode.OI5_REFINES, message="fine_leaves must be a sequence")
-    if not isinstance(coarse_inputs, Sequence) or isinstance(coarse_inputs, (str, bytes)):
+    if not isinstance(coarse_inputs, Sequence) or isinstance(coarse_inputs, (str, bytes, bytearray, memoryview)):
         return Refusal(code=RefusalCode.OI5_REFINES, message="coarse_inputs must be a sequence")
 
     parsed_leaves: list[PortColour] = []
@@ -430,7 +435,7 @@ class LifecycleFacets:
 
 def check_facet_names(facets: Sequence[object]) -> Result[tuple[str, ...]]:
     """Validate that a lifecycle facet axis list contains all 5 axes cleanly."""
-    if not isinstance(facets, Sequence) or isinstance(facets, (str, bytes)):
+    if not isinstance(facets, Sequence) or isinstance(facets, (str, bytes, bytearray, memoryview)):
         return Refusal(
             code=RefusalCode.FACET_INVALID,
             message="facets must be a sequence of axis names",

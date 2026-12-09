@@ -567,7 +567,7 @@ def test_a_layer_6_fixture_ends_with_the_code_and_the_findings_its_name_says(wf_
 
 def test_the_duality_pin_is_the_rust_source():
     from pfp_core.workflow_families import layer6
-    source = REPO_ROOT / 'code' / 'rust' / 'pfp_operads' / 'src' / 'families' / 'duality.rs'
+    source = REPO_ROOT.parent.parent / 'code' / 'rust' / 'protocol' / 'pfp_operads' / 'families' / 'duality.rs'
     text = source.read_bytes().decode('utf-8').replace('\r\n', '\n').replace('\r', '\n')
     assert hashlib.sha256(text.encode('utf-8')).hexdigest() == layer6.GRADER_PIN
 
@@ -844,8 +844,13 @@ def test_docs_build_writes_only_without_check(monkeypatch):
 def test_docs_a_missing_host_file_is_refused(monkeypatch, tmp_path):
     from pfp_core.workflow_families import docs
     assert docs.host_files(REGISTRY['WF7']) is not None
-    monkeypatch.setattr(docs, 'REPO_ROOT', tmp_path)
-    with pytest.raises(ValueError, match=r'WF7: the host file code/rust/pfp_operads/src/families/wf07\.rs is missing'):
+    fake_root = tmp_path / 'a' / 'b' / 'pfp'
+    fake_root.mkdir(parents=True)
+    monkeypatch.setattr(docs, 'REPO_ROOT', fake_root)
+    with pytest.raises(
+        ValueError,
+        match=r'WF7: the host file \.\./\.\./code/rust/protocol/pfp_operads/families/wf07\.rs is missing',
+    ):
         docs.host_files(REGISTRY['WF7'])
 
 

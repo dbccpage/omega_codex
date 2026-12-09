@@ -1,5 +1,7 @@
 # PFP Operads v0.0: A Unified Coloured Planar Polarized Operad Kernel for Non-Authoritative Multi-Agent Composition
 
+> **Canonical Consolidation Pointer:** For the consolidated Archive Band 008 operads paper (unifying `OP-01`–`OP-24`, `OP-18`, `OP-19`, the three-stratum Rust/Python/Lean architecture, and Woland swarm operad obligations), see [`../../../atlas/papers/008_proposal_fidelity_protocol/operads/paper.md`](../../../atlas/papers/008_proposal_fidelity_protocol/operads/paper.md) and [`../../anomalon/moscow/operads/README.md`](../../anomalon/moscow/operads/README.md). This `v0.0` baseline paper remains preserved intact in place.
+
 **AuthorityEffect:** None.  
 **GenesisEffect:** None.  
 **Version / Status:** `v0.0` Experimental Baseline (Day 1 of the 7-day `v0.0` -> `v1.0RC` migration inside `omega_codex`).  

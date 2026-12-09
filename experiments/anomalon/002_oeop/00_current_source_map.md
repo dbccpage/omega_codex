@@ -1,5 +1,7 @@
 # Current source map: 008 Operads
 
+> **Canonical Consolidation Pointer:** The single canonical documentation hub for Moscow and Woland swarm operads is [`../moscow/operads/README.md`](../moscow/operads/README.md) (source reconciliation in [`../moscow/operads/00_source_map_and_reconciliation.md`](../moscow/operads/00_source_map_and_reconciliation.md)). This source map remains preserved in place.
+
 AuthorityEffect: None.
 Review date: 2026-11-16.
 This page is a map of source on disk. It is not a general theory of operads and not a learner outcome.

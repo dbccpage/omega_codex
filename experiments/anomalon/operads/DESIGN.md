@@ -1,5 +1,7 @@
 # Moscow Component Design: Coloured Operads (`operads` / `omega_engine_operads`)
 
+> **Canonical Consolidation Pointer:** The single canonical documentation hub for Moscow and Woland swarm operads is [`../moscow/operads/README.md`](../moscow/operads/README.md) (see also the canonical operads paper at [`../../../atlas/papers/008_proposal_fidelity_protocol/operads/paper.md`](../../../atlas/papers/008_proposal_fidelity_protocol/operads/paper.md)). This Phase 1/2 component design document and `contracts.py` remain preserved in place.
+
 **AuthorityEffect:** None.  
 **GenesisEffect:** None.  
 **Terms (`holds_on`, `supplies_terms`, `Receipt`):** This design specification has force only on its declared inspection **terms**:

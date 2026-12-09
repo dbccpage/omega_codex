@@ -1,6 +1,6 @@
 """Layer 1 families: built directly on WF1 (typed answer).
 
-All three are checked by the Rust host (``code/rust/pfp_operads/src/families``).
+All three are checked by the Rust host (``code/rust/protocol/pfp_operads/families``).
 This module holds their registry entries and offline fixtures, and decides nothing.
 """
 from __future__ import annotations
