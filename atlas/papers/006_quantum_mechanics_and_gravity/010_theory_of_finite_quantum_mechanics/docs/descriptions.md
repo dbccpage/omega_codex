@@ -2,7 +2,7 @@
 
 This deposit contains the consolidated research package for Theory of Finite Quantum Mechanics (TFQM), authored by Jeremy H. Carroll.
 
-Edition 1.1.0, dated 2026-12-07.
+Edition 1.1.0, dated 2026-12-08.
 
 ## Abstract
 
@@ -12,7 +12,7 @@ On two-sector Gaussian-integer carriers, separable Sylvester H_{2^k} weight-keep
 
 ## What Changed
 
-Version 1.1.0 integrates the U0 → L1–Hilbert → WDP experiment reading chains (signed mixing, balance versus Noether, quarter-turn Gaussian-integer arithmetic, holonomy versus intensity, and algebraic product-rule generators versus symplectic flow), pulls and reconciles the standalone FiniteQM Lean 4.35.0 and finite_qm Rust verification layer (`FQ-RIVAL`, `FQ-SELECTOR`, `FQ-I3-DEBT`, `FQ-CHANNEL-ISO`, `FQ-POP-TABLE`, `FQ-INERT`, `FQ-FIREWALL`), adds live repository coverage for Sylvester/C₄ Gaussian quadratic selectors (`DER-12310`–`DER-12312`), the calibrated Jordan qubit state-space catalogue, SU(2)_k q-Racah weighted-metric unitarity (`TFQ-0044`), discrete Stone half-step obstructions, and rational gravity-bridge replays (`TFQ-0106`, `TFQ-0107`, `null_cone_replay`), archives the misplaced Fermion Sign reference sheet at `docs/fsp_references.md`, repairs all repository cross-links, and enforces claim-hygiene and spine-header compliance.
+Version 1.1.0 integrates the U0 → L1–Hilbert → Everettian → Finite-QM WDP & Hamilton–Jacobi reading chains (`TFQM-54`, `TFQM-63`), adds observer-regime alignment and beyond-Bell certificates (`TFQM-62`), merges the pre-metric C₂ exchange-character and 1,098-graph balance census (`TFQM-64`), documents the containerless Wheeler–DeWitt indefinite supermetric and Regge/Hamilton–Jacobi bridge (`TFQM-65`), records the full `dag/derivations/` triage through Stage 10 reasoning gates (`TFQM-66`), synthesizes the five containerless foundations (`TFQM-67`), pulls and reconciles the standalone FiniteQM Lean 4.35.0 and finite_qm Rust verification layer (`FQ-RIVAL`, `FQ-SELECTOR`, `FQ-I3-DEBT`, `FQ-CHANNEL-ISO`, `FQ-POP-TABLE`, `FQ-INERT`, `FQ-FIREWALL`), adds live repository coverage for Sylvester/C₄ Gaussian quadratic selectors (`DER-12310`–`DER-12312`), the calibrated Jordan qubit state-space catalogue, SU(2)_k q-Racah weighted-metric unitarity (`TFQ-0044`), discrete Stone half-step obstructions, and rational gravity-bridge replays (`TFQ-0106`, `TFQ-0107`, `null_cone_replay`), archives the misplaced Fermion Sign reference sheet at `docs/fsp_references.md`, repairs all repository cross-links, and enforces claim-hygiene and spine-header compliance.
 
 ## Replication and Limitations
 

@@ -16,13 +16,16 @@ Mechanizes:
 from __future__ import annotations
 
 from dataclasses import dataclass
-from typing import List, Optional, Tuple
+from fractions import Fraction
+from typing import List, Optional, Sequence, Tuple, Union
 import numpy as np
 
 try:
     from .majorana_f2_trichotomy import TetronCarrier, logical_representative
+    from .majorana_mzm_ising import kitaev_ring_bdg_matrix_q, kitaev_ring_parity_product
 except (ImportError, ValueError):
     from majorana_f2_trichotomy import TetronCarrier, logical_representative
+    from majorana_mzm_ising import kitaev_ring_bdg_matrix_q, kitaev_ring_parity_product
 
 
 @dataclass(frozen=True)
@@ -219,6 +222,148 @@ class DetectorAdequacyAudit:
             readout_mode="syndrome_plus_h1_class",
             status="DETECTOR_ADEQUATE",
         )
+
+    @staticmethod
+    def audit_measurement_map(
+        matrix_m: Sequence[Sequence[Union[Fraction, int]]],
+        state_topo: Sequence[Union[Fraction, int]],
+        state_abs: Sequence[Union[Fraction, int]],
+        observable_name: str = "M",
+        mod2: bool = False,
+    ) -> KernelAdequacyReceipt:
+        """
+        Audits whether a declared linear measurement map M separates two distinct
+        candidate state vectors (rho_topo, rho_ABS) over Q (or GF(2) if mod2=True).
+        M(rho_topo - rho_ABS) == 0 -> DETECTOR_INADEQUATE.
+        """
+        dim = len(state_topo)
+        if len(state_abs) != dim:
+            raise ValueError(f"State dimension mismatch: {dim} != {len(state_abs)}")
+        if len(matrix_m) == 0:
+            raise ValueError("Measurement matrix M must have at least one row")
+        for row in matrix_m:
+            if len(row) != dim:
+                raise ValueError(f"Measurement row width {len(row)} != state dim {dim}")
+
+        def _exact_q(val: object) -> Fraction:
+            if isinstance(val, (float, bool)):
+                raise TypeError("Measurement map audit refuses floats and booleans")
+            return Fraction(val)  # type: ignore[arg-type]
+
+        topo_q = tuple(_exact_q(v) for v in state_topo)
+        abs_q = tuple(_exact_q(v) for v in state_abs)
+        diff_q = tuple(a - b for a, b in zip(topo_q, abs_q))
+        if mod2:
+            if any(x.denominator != 1 for x in diff_q):
+                raise ValueError("GF(2) measurement audit requires integer state vectors")
+            diff_check = tuple(int(x.numerator) & 1 for x in diff_q)
+            if all(d == 0 for d in diff_check):
+                raise ValueError("Candidate states coincide modulo 2; cannot test separation")
+            proj = tuple(
+                Fraction(sum((int(_exact_q(row[j]).numerator) & 1) * diff_check[j] for j in range(dim)) & 1)
+                for row in matrix_m
+            )
+            diff_out = tuple(Fraction(d) for d in diff_check)
+        else:
+            if all(d == 0 for d in diff_q):
+                raise ValueError("Candidate states coincide; cannot test separation")
+            proj = tuple(
+                sum((_exact_q(row[j]) * diff_q[j] for j in range(dim)), Fraction(0))
+                for row in matrix_m
+            )
+            diff_out = diff_q
+
+        in_kernel = all(p == 0 for p in proj)
+        is_adequate = not in_kernel
+        status = "DETECTOR_ADEQUATE" if is_adequate else "DETECTOR_INADEQUATE"
+        return KernelAdequacyReceipt(
+            observable_name=observable_name,
+            diff_vector=diff_out,
+            projected_diff=proj,
+            in_kernel=in_kernel,
+            is_adequate=is_adequate,
+            status=status,
+            authority_effect="None",
+        )
+
+    @staticmethod
+    def audit_kitaev_ring_twist(
+        sites: int = 3,
+        t_onsite: Union[Fraction, int] = 0,
+        delta_onsite: Union[Fraction, int] = 0,
+        mu_onsite: Union[Fraction, int] = -1,
+        t_intersite: Union[Fraction, int] = Fraction(1, 2),
+        delta_intersite: Union[Fraction, int] = Fraction(1, 2),
+        mu_intersite: Union[Fraction, int] = 0,
+    ) -> KitaevTwistAdequacyReceipt:
+        """
+        Compares single-particle spectrum observer (A_s^2 = -I_{2L} at both twists)
+        against boundary-twist Pfaffian parity product nu = sgn(Pf A_+ * Pf A_-).
+        """
+        def _sq_neg_id(mat: List[List[Fraction]]) -> bool:
+            n = len(mat)
+            for i in range(n):
+                for j in range(n):
+                    acc = sum((mat[i][k] * mat[k][j] for k in range(n)), Fraction(0))
+                    if acc != (Fraction(-1) if i == j else Fraction(0)):
+                        return False
+            return True
+
+        equal_sq = True
+        for twist in (1, -1):
+            a_on = kitaev_ring_bdg_matrix_q(sites, t_onsite, delta_onsite, mu_onsite, twist)
+            a_in = kitaev_ring_bdg_matrix_q(sites, t_intersite, delta_intersite, mu_intersite, twist)
+            if not (_sq_neg_id(a_on) and _sq_neg_id(a_in)):
+                equal_sq = False
+                break
+
+        nu_on = kitaev_ring_parity_product(sites, t_onsite, delta_onsite, mu_onsite)
+        nu_in = kitaev_ring_parity_product(sites, t_intersite, delta_intersite, mu_intersite)
+
+        spectrum_adequate = not equal_sq
+        if nu_on is None or nu_in is None:
+            twist_adequate = False
+            status = "UNDETERMINED_ZERO_MODE"
+        elif nu_on != nu_in:
+            twist_adequate = True
+            status = "DETECTOR_ADEQUATE"
+        else:
+            twist_adequate = False
+            status = "DETECTOR_INADEQUATE"
+
+        return KitaevTwistAdequacyReceipt(
+            sites=sites,
+            equal_spectra_sq_neg_id=equal_sq,
+            onsite_parity_product=nu_on,
+            intersite_parity_product=nu_in,
+            spectrum_adequate=spectrum_adequate,
+            twist_adequate=twist_adequate,
+            status=status,
+            authority_effect="None",
+        )
+
+
+@dataclass(frozen=True)
+class KernelAdequacyReceipt:
+    observable_name: str
+    diff_vector: Tuple[Fraction, ...]
+    projected_diff: Tuple[Fraction, ...]
+    in_kernel: bool
+    is_adequate: bool
+    status: str
+    authority_effect: str = "None"
+
+
+@dataclass(frozen=True)
+class KitaevTwistAdequacyReceipt:
+    sites: int
+    equal_spectra_sq_neg_id: bool
+    onsite_parity_product: Optional[int]
+    intersite_parity_product: Optional[int]
+    spectrum_adequate: bool
+    twist_adequate: bool
+    status: str
+    authority_effect: str = "None"
 
 
 @dataclass(frozen=True)

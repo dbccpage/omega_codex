@@ -30,6 +30,8 @@
 //!
 //! Canonical crate home: `omega_majorana` (re-exported from `omega_engines::quantum`).
 
+use num_traits::Zero;
+use omega_number_theory::rational::{ri, rq, Rational};
 use serde::{Deserialize, Serialize};
 
 /// Explicit fence for importers / skills.
@@ -149,6 +151,68 @@ impl GF2Matrix {
             col += 1;
         }
         (rank, mat)
+    }
+
+    /// Returns the transpose of this GF(2) matrix.
+    pub fn transpose(&self) -> Self {
+        let mut out = vec![vec![0u8; self.rows]; self.cols];
+        for (r, row) in self.data.iter().enumerate() {
+            for (c, &bit) in row.iter().enumerate() {
+                out[c][r] = bit & 1;
+            }
+        }
+        Self {
+            rows: self.cols,
+            cols: self.rows,
+            data: out,
+        }
+    }
+
+    /// Computes a basis for the right kernel `ker(A) = { v in GF(2)^cols : A v = 0 }`.
+    pub fn kernel_basis(&self) -> Vec<Vec<u8>> {
+        let mut mat = self.data.clone();
+        let mut pivots: Vec<(usize, usize)> = Vec::new();
+        let mut pivot_cols: Vec<bool> = vec![false; self.cols];
+        let mut row = 0usize;
+        for col in 0..self.cols {
+            let mut piv = None;
+            for r in row..self.rows {
+                if mat[r][col] == 1 {
+                    piv = Some(r);
+                    break;
+                }
+            }
+            let Some(p_row) = piv else {
+                continue;
+            };
+            mat.swap(row, p_row);
+            pivots.push((row, col));
+            pivot_cols[col] = true;
+            for r in 0..self.rows {
+                if r != row && mat[r][col] == 1 {
+                    for c in 0..self.cols {
+                        mat[r][c] ^= mat[row][c];
+                    }
+                }
+            }
+            row += 1;
+            if row == self.rows {
+                break;
+            }
+        }
+        let mut basis = Vec::new();
+        for free in 0..self.cols {
+            if pivot_cols[free] {
+                continue;
+            }
+            let mut v = vec![0u8; self.cols];
+            v[free] = 1;
+            for &(r, pcol) in &pivots {
+                v[pcol] = mat[r][free];
+            }
+            basis.push(v);
+        }
+        basis
     }
 }
 
@@ -299,6 +363,182 @@ impl Cyclotomic16Element {
         let mut c = [0; 8];
         c[1] = 1;
         Self { coeffs: c }
+    }
+}
+
+/// Exact element of the cyclotomic field $\mathbb{Q}(\zeta_{16}) \cong \mathbb{Q}[\zeta]/(\zeta^8 + 1)$
+/// represented over exact rationals (`Rational`), supporting Ising fusion/braid/hexagon checks.
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct Cyclotomic16Rational {
+    /// Coefficients $[c_0, c_1, \dots, c_7]$ for basis $1, \zeta, \zeta^2, \dots, \zeta^7$.
+    pub coeffs: [Rational; 8],
+}
+
+impl Cyclotomic16Rational {
+    pub fn zero() -> Self {
+        Self {
+            coeffs: std::array::from_fn(|_| Rational::zero()),
+        }
+    }
+
+    pub fn from_rational(val: Rational) -> Self {
+        let mut coeffs = std::array::from_fn(|_| Rational::zero());
+        coeffs[0] = val;
+        Self { coeffs }
+    }
+
+    pub fn from_i64(val: i64) -> Self {
+        Self::from_rational(ri(val))
+    }
+
+    pub fn one() -> Self {
+        Self::from_i64(1)
+    }
+
+    pub fn zeta() -> Self {
+        let mut coeffs = std::array::from_fn(|_| Rational::zero());
+        coeffs[1] = ri(1);
+        Self { coeffs }
+    }
+
+    /// Exact $\sqrt{2} = \zeta^2 - \zeta^6$ in $\mathbb{Q}(\zeta_{16})$.
+    pub fn sqrt2() -> Self {
+        let mut coeffs = std::array::from_fn(|_| Rational::zero());
+        coeffs[2] = ri(1);
+        coeffs[6] = ri(-1);
+        Self { coeffs }
+    }
+
+    /// Exact $1/\sqrt{2} = \frac{1}{2}(\zeta^2 - \zeta^6)$ in $\mathbb{Q}(\zeta_{16})$.
+    pub fn inv_sqrt2() -> Self {
+        let mut coeffs = std::array::from_fn(|_| Rational::zero());
+        coeffs[2] = rq(1, 2);
+        coeffs[6] = rq(-1, 2);
+        Self { coeffs }
+    }
+
+    /// Exact $i = \zeta^4$ in $\mathbb{Q}(\zeta_{16})$.
+    pub fn i_imag() -> Self {
+        let mut coeffs = std::array::from_fn(|_| Rational::zero());
+        coeffs[4] = ri(1);
+        Self { coeffs }
+    }
+
+    pub fn neg(&self) -> Self {
+        Self {
+            coeffs: std::array::from_fn(|k| -&self.coeffs[k]),
+        }
+    }
+
+    pub fn add(&self, rhs: &Self) -> Self {
+        Self {
+            coeffs: std::array::from_fn(|k| &self.coeffs[k] + &rhs.coeffs[k]),
+        }
+    }
+
+    pub fn sub(&self, rhs: &Self) -> Self {
+        Self {
+            coeffs: std::array::from_fn(|k| &self.coeffs[k] - &rhs.coeffs[k]),
+        }
+    }
+
+    pub fn scale(&self, factor: &Rational) -> Self {
+        Self {
+            coeffs: std::array::from_fn(|k| &self.coeffs[k] * factor),
+        }
+    }
+
+    pub fn mul(&self, rhs: &Self) -> Self {
+        let mut raw: [Rational; 16] = std::array::from_fn(|_| Rational::zero());
+        for i in 0..8 {
+            for j in 0..8 {
+                raw[i + j] = &raw[i + j] + &(&self.coeffs[i] * &rhs.coeffs[j]);
+            }
+        }
+        Self {
+            coeffs: std::array::from_fn(|k| &raw[k] - &raw[k + 8]),
+        }
+    }
+}
+
+/// Receipt for exact $\mathbb{Q}(\zeta_{16})$ verification of the Ising anyon identities.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
+pub struct IsingBraidExactReceipt {
+    pub quantum_dimensions_ok: bool,
+    pub f_involution_ok: bool,
+    pub yang_baxter_ok: bool,
+    pub hexagon_ok: bool,
+    pub all_passed: bool,
+    pub authority_effect: String,
+}
+
+fn mat2_mul_q16(
+    a: &[[Cyclotomic16Rational; 2]; 2],
+    b: &[[Cyclotomic16Rational; 2]; 2],
+) -> [[Cyclotomic16Rational; 2]; 2] {
+    std::array::from_fn(|r| {
+        std::array::from_fn(|c| {
+            a[r][0].mul(&b[0][c]).add(&a[r][1].mul(&b[1][c]))
+        })
+    })
+}
+
+/// Verifies Ising quantum dimensions, $F^2 = I$, Yang-Baxter $B_1 B_2 B_1 = B_2 B_1 B_2$,
+/// and all four hexagon equations in exact $\mathbb{Q}(\zeta_{16})$ arithmetic.
+pub fn verify_ising_braid_identities_q16() -> IsingBraidExactReceipt {
+    let one = Cyclotomic16Rational::one();
+    let zero = Cyclotomic16Rational::zero();
+    let sqrt2 = Cyclotomic16Rational::sqrt2();
+    let inv_sqrt2 = Cyclotomic16Rational::inv_sqrt2();
+    let two = Cyclotomic16Rational::from_i64(2);
+
+    let quantum_dimensions_ok = sqrt2.mul(&sqrt2) == two && sqrt2.mul(&one) == sqrt2;
+
+    let mut r_1 = Cyclotomic16Rational::zero();
+    r_1.coeffs[7] = ri(-1);
+    let mut r_psi = Cyclotomic16Rational::zero();
+    r_psi.coeffs[3] = ri(1);
+
+    let r_mat = [[r_1.clone(), zero.clone()], [zero.clone(), r_psi.clone()]];
+    let f_mat = [
+        [inv_sqrt2.clone(), inv_sqrt2.clone()],
+        [inv_sqrt2.clone(), inv_sqrt2.neg()],
+    ];
+    let ident = [[one.clone(), zero.clone()], [zero.clone(), one.clone()]];
+
+    let f_sq = mat2_mul_q16(&f_mat, &f_mat);
+    let f_involution_ok = f_sq == ident;
+
+    let b1 = r_mat;
+    let b2 = mat2_mul_q16(&mat2_mul_q16(&f_mat, &b1), &f_mat);
+    let lhs_yb = mat2_mul_q16(&mat2_mul_q16(&b1, &b2), &b1);
+    let rhs_yb = mat2_mul_q16(&mat2_mul_q16(&b2, &b1), &b2);
+    let yang_baxter_ok = lhs_yb == rhs_yb;
+
+    let r_ss = [r_1, r_psi];
+    let r_gs = [one, Cyclotomic16Rational::i_imag().neg()];
+    let mut hexagon_ok = true;
+    for d in 0..2 {
+        for e in 0..2 {
+            let lhs = r_ss[d].mul(&f_mat[d][e]).mul(&r_ss[e]);
+            let mut rhs = Cyclotomic16Rational::zero();
+            for g in 0..2 {
+                rhs = rhs.add(&f_mat[d][g].mul(&r_gs[g]).mul(&f_mat[g][e]));
+            }
+            if lhs != rhs {
+                hexagon_ok = false;
+            }
+        }
+    }
+
+    let all_passed = quantum_dimensions_ok && f_involution_ok && yang_baxter_ok && hexagon_ok;
+    IsingBraidExactReceipt {
+        quantum_dimensions_ok,
+        f_involution_ok,
+        yang_baxter_ok,
+        hexagon_ok,
+        all_passed,
+        authority_effect: "None".into(),
     }
 }
 
@@ -480,6 +720,24 @@ mod tests {
             Cyclotomic16Element::from_scalar(3).checked_mul(&Cyclotomic16Element::from_scalar(-4)),
             Some(Cyclotomic16Element::from_scalar(-12))
         );
+    }
+
+    #[test]
+    fn exact_q16_ising_identities_and_gf2_kernel() {
+        let receipt = verify_ising_braid_identities_q16();
+        assert!(receipt.quantum_dimensions_ok);
+        assert!(receipt.f_involution_ok);
+        assert!(receipt.yang_baxter_ok);
+        assert!(receipt.hexagon_ok);
+        assert!(receipt.all_passed);
+        assert_eq!(receipt.authority_effect, "None");
+
+        let mat = GF2Matrix::from_data(vec![vec![1, 1, 0], vec![0, 1, 1]]);
+        let ker = mat.kernel_basis();
+        assert_eq!(ker, vec![vec![1, 1, 1]]);
+        let mat_t = mat.transpose();
+        assert_eq!(mat_t.rows, 3);
+        assert_eq!(mat_t.cols, 2);
     }
 }
 

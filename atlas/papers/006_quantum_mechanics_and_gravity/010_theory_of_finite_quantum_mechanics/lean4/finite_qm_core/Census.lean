@@ -22,3 +22,14 @@ import FiniteQM
 #print axioms quarter_permutes_triple
 #print axioms column_sums_do_not_resolve_identity
 #print axioms population_table_is_not_an_amplitude_test
+#print axioms l1_replica_scale
+#print axioms l1_replica_additive
+#print axioms l2sq_scale_counterexample
+#print axioms qm122_reports_collide
+#print axioms qm122_mixed_differ
+#print axioms qm122_no_postprocessing
+#print axioms s3_no_common_invariant
+#print axioms finite_commutator_trace
+#print axioms c4_coboundary_same_class
+#print axioms chsh_ladder_squared_exact
+#print axioms pr_box_scaled_16_tight

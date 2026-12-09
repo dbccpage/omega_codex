@@ -1,7 +1,7 @@
 # Theory of Finite Quantum Mechanics
 
 **Author:** Jeremy H. Carroll  
-**Edition:** 1.1.0 (2026-12-07)  
+**Edition:** 1.1.0 (2026-12-08)  
 **License:** Creative Commons Attribution 4.0 International (manuscript and documentation; `LICENSE`) and PolyForm-Noncommercial-1.0.0 (source code, Lean formalizations, and release tooling; `LICENSE-CODE`)  
 **AuthorityEffect:** None.
 
@@ -22,19 +22,19 @@ The preceding v1.0.2 consolidated paper, the retained v0.55 manuscript, and the 
 | Six principal results, from zero-sensitive descent to the rational power test | Original §11 and consolidated §§2.3, 3.2, 4.1–4.3, 5.2 |
 | Reproduction, conditional updates, record erasure, and classical-storage limits | Original §§12–13 and consolidated §§5.3, 7–8 |
 
-The FQ companion distinguishes a Born value for specified weights from uniqueness of that rule. Its all-triples third-order law remains a supplied term. Of the 32 FQ bindings, 13 refer to theorems. The remaining bindings locate a representation or record the status of a claim. The separate 61-row TFQM ledger covers a broader body of work. [Original v0.55 paper](docs/finite_quantum_mechanics.md) · [Earlier consolidated paper](https://github.com/dbccpage/omega_codex/blob/aa43d02f5264403da4ac2e6a4ebeeef5954127f1/atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/paper.md) · [FQ companion](docs/sources/finite_qm_monograph_fq.md) · [Current claim ledger](paper_claim_ledger.md)
+The FQ companion distinguishes a Born value for specified weights from uniqueness of that rule. Its all-triples third-order law remains a supplied term. Of the 32 FQ bindings, 13 refer to theorems. The remaining bindings locate a representation or record the status of a claim. The separate 67-row TFQM ledger covers a broader body of work. [Original v0.55 paper](docs/finite_quantum_mechanics.md) · [Earlier consolidated paper](https://github.com/dbccpage/omega_codex/blob/aa43d02f5264403da4ac2e6a4ebeeef5954127f1/atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/paper.md) · [FQ companion](docs/sources/finite_qm_monograph_fq.md) · [Observer-QM companion](docs/observer_qm_l1_l2_regimes.md) · [Everettian chain](docs/sources/u0_to_everettian_qm.md) · [Current claim ledger](paper_claim_ledger.md)
 
 ## Directory Layout
 
-- `paper.md` — Consolidated TFQM monograph (Version 1.1.0, `[TFQM-01]`–`[TFQM-61]`).
-- `paper_claim_ledger.md` — Claim ledger (Part 1: `[TFQM-01]`–`[TFQM-61]`; Part 2: 36-stage DAG census; Part 3: `QM-207`–`QM-231` crosswalk; Part 4: refuted claims and open obligations).
+- `paper.md` — Consolidated TFQM monograph (Version 1.1.0, `[TFQM-01]`–`[TFQM-67]`).
+- `paper_claim_ledger.md` — Claim ledger (Part 1: `[TFQM-01]`–`[TFQM-67]`; Part 2: 36-stage DAG census; Part 3: `QM-207`–`QM-231` crosswalk; Part 4: refuted claims and open obligations).
 - `paper_change_log.md` — Relocation, integration, and verification provenance log.
 - `paper_math_spine.md`, `paper_math_spine.json` — Canonical equation spine extracted via Pandoc AST.
-- `docs/` — Companion expositions (`finite_carriers_to_born.md`, `finite_dynamics_and_action.md`, `finite_quantum_mechanics.md`), frozen v0.55.0 historical ledger (`finite_quantum_mechanics_claim_ledger.md`), metadata sheets (`descriptions.md`, `keywords.md`, `references.md`, `fsp_references.md`, `claim_code_map.yaml`, `lean_claim_map.md`), and integrated reading chains/sources (`docs/sources/`).
-- `lean4/finite_qm_core/` — Standalone Lean 4.35.0 `FiniteQM` kernel (`FiniteQM.lean`, `FiniteQM/Witnesses.lean`, `FiniteQM/Fences.lean`, `claim_join.json`, `Census.lean`, `axiom_report.txt`).
+- `docs/` — Companion expositions (`finite_carriers_to_born.md`, `finite_dynamics_and_action.md`, `finite_quantum_mechanics.md`, `observer_qm_l1_l2_regimes.md`), frozen v0.55.0 historical ledger (`finite_quantum_mechanics_claim_ledger.md`), metadata sheets (`descriptions.md`, `keywords.md`, `references.md`, `fsp_references.md`, `claim_code_map.yaml`, `lean_claim_map.md`), and integrated reading chains/sources (`docs/sources/`).
+- `lean4/finite_qm_core/` — Standalone Lean 4.35.0 `FiniteQM` kernel (`FiniteQM.lean`, `FiniteQM/Witnesses.lean`, `FiniteQM/Fences.lean`, `FiniteQM/ObserverQM.lean`, `claim_join.json`, `Census.lean`, `axiom_report.txt`).
 - `code/rust/finite_qm/` — Standalone stdlib Rust verification crate (`finite_qm_witness`, `dag_check`, `lean_join_check`).
 - `code/rust/` — Standalone exact-integer controls (`review_controls.rs`, `sign_controls.rs`).
-- `code/python/` — 19 relocated Python controls (6 stdlib-only runnable scripts plus 13 `finite_qm`-dependent scripts).
+- `code/python/` — 20 Python controls (7 stdlib-only runnable scripts including `observer_qm_witness.py` plus 13 `finite_qm`-dependent scripts).
 - `code/deposit_paths.py` — Shared deposit path, exclusion, and manifest helpers.
 - `code/tests/` — Package test suite (`test_finite_qm_package.py`).
 - `scripts/` — `paper_spine.py`, `obstruction-preamble.tex`, `regen_sha256sums.py`, `build_deposit_zip.py`, `build_pdf.py`.
@@ -97,6 +97,7 @@ py -3.12 -B code/python/electroweak_dfm_weinberg_control.py
 py -3.12 -B code/python/finite_qm_expressibility_and_measurement_control.py
 py -3.12 -B code/python/four_wall_reconstruction_and_operad_control.py
 py -3.12 -B code/python/nonabelian_dfm_control.py
+py -3.12 -B code/python/observer_qm_witness.py
 py -3.12 -B code/python/pauli_spin_statistics_graph_control.py
 py -3.12 -B code/python/symanzik_two_forest_bphz_control.py
 ```

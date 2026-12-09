@@ -61,6 +61,8 @@ impl<T, E: std::fmt::Debug> CheckedInvariantExt_3fe777e2<T> for std::result::Res
         }
     }
 }
+use std::cmp::Ordering;
+
 use linear_algebra::backend::basic_matrix::BasicMatrix;
 use linear_algebra::exact_field::{matrix as mx, ExactFieldError};
 use linear_algebra::exact_pfaffian::{pfaffian, PfaffianError};
@@ -75,6 +77,9 @@ pub const AUTHORITY_EFFECT: &str = "AuthorityEffect: None";
 /// The largest number of modes a carrier declares (`2^5 = 32` dimensions).
 pub const MAX_MODES: usize = 5;
 
+/// Each site contributes two rows to the exact Pfaffian's dimension-128 carrier.
+pub const MAX_RING_SITES: usize = 64;
+
 /// Refusals for Fock carriers and their operators.
 #[derive(Debug, Clone, PartialEq, Eq, thiserror::Error)]
 pub enum MajoranaError {
@@ -86,6 +91,8 @@ pub enum MajoranaError {
     Clifford(#[from] CliffordError),
     #[error("boundary sign must be +1 or -1")]
     BoundarySign,
+    #[error("the finite ring requires between 2 and {MAX_RING_SITES} sites, got {sites}")]
+    RingSites { sites: usize },
     #[error("a Fock carrier declares between 1 and {MAX_MODES} modes, not {modes}")]
     Modes { modes: usize },
     #[error("Majorana index {index} is outside 1..={count}")]
@@ -133,6 +140,61 @@ pub fn first_anticommutation_failure(
         Err(CliffordError::Shape { index }) => Err(MajoranaError::FamilyShape { index }),
         Err(other) => Err(MajoranaError::Clifford(other)),
     }
+}
+
+fn bdg_matrix(
+    sites: usize,
+    t: &Rational,
+    delta: &Rational,
+    mu: &Rational,
+    boundary: Option<i8>,
+) -> Result<BasicMatrix<Rational>, MajoranaError> {
+    if boundary.is_some_and(|s| s != 1 && s != -1) {
+        return Err(MajoranaError::BoundarySign);
+    }
+    let n = 2 * sites;
+    let mut data = vec![Rational::zero(); n * n];
+    let mut add = |a: usize, b: usize, value: Rational| {
+        data[a * n + b] += &value;
+        data[b * n + a] -= value;
+    };
+    for j in 0..sites {
+        add(2 * j, 2 * j + 1, -mu);
+    }
+    for j in 0..sites - 1 {
+        add(2 * j, 2 * (j + 1) + 1, delta - t);
+        add(2 * j + 1, 2 * (j + 1), delta + t);
+    }
+    if let Some(sign) = boundary {
+        let sign = Rational::from_integer(sign.into());
+        let last = sites - 1;
+        add(2 * last, 1, &sign * (delta - t));
+        add(2 * last + 1, 0, &sign * (delta + t));
+    }
+    Ok(BasicMatrix::from_row_major(n, n, data).map_err(ExactFieldError::from)?)
+}
+
+/// Product of ground-state fermion parities for periodic and antiperiodic
+/// boundary conditions on a finite, uniform Kitaev ring. Both matrices use
+/// the same interleaved Majorana order. A zero Pfaffian at either twist
+/// returns `None` because zero modes leave ground-state parity undetermined.
+/// Works on the two 2L-dimensional matrices without building a Fock basis.
+pub fn kitaev_ring_parity_product(
+    sites: usize,
+    t: &Rational,
+    delta: &Rational,
+    mu: &Rational,
+) -> Result<Option<i8>, MajoranaError> {
+    if !(2..=MAX_RING_SITES).contains(&sites) {
+        return Err(MajoranaError::RingSites { sites });
+    }
+    let periodic = pfaffian(&bdg_matrix(sites, t, delta, mu, Some(1))?)?;
+    let antiperiodic = pfaffian(&bdg_matrix(sites, t, delta, mu, Some(-1))?)?;
+    Ok(match (periodic * antiperiodic).cmp(&Rational::zero()) {
+        Ordering::Less => Some(-1),
+        Ordering::Equal => None,
+        Ordering::Greater => Some(1),
+    })
 }
 
 /// A declared Fock space of `L` fermionic modes.
@@ -235,30 +297,7 @@ impl FockCarrier {
         mu: &Rational,
         boundary: Option<i8>,
     ) -> Result<BasicMatrix<Rational>, MajoranaError> {
-        if boundary.is_some_and(|s| s != 1 && s != -1) {
-            return Err(MajoranaError::BoundarySign);
-        }
-        let n = 2 * self.modes;
-        let mut data = vec![Rational::zero(); n * n];
-        let mut add = |a: usize, b: usize, value: Rational| {
-            data[a * n + b] += &value;
-            data[b * n + a] -= value;
-        };
-        for j in 0..self.modes {
-            add(2 * j, 2 * j + 1, -mu);
-        }
-        for j in 0..self.modes - 1 {
-            add(2 * j, 2 * (j + 1) + 1, delta - t);
-            add(2 * j + 1, 2 * (j + 1), delta + t);
-        }
-        if let Some(sign) = boundary {
-            let sign = Rational::from_integer(sign.into());
-            let last = self.modes - 1;
-            add(2 * last, 1, &sign * (delta - t));
-            add(2 * last + 1, 0, &sign * (delta + t));
-        }
-        Ok(BasicMatrix::from_row_major(n, n, data)
-            .checked_invariant_3fe777e2("the BdG carrier has 2L squared entries"))
+        bdg_matrix(self.modes, t, delta, mu, boundary)
     }
 
     /// The Kitaev chain Hamiltonian with optional boundary twist.
@@ -398,6 +437,69 @@ mod tests {
     use linear_algebra::exact_field::involution as iv;
     use linear_algebra::exact_field::matrix as mx;
     use omega_number_theory::rational::ri;
+
+    #[test]
+    fn kitaev_ring_equal_spectra_distinct_parity_products() {
+        for sites in 2..=12 {
+            let minus_identity = mx::scale(&mx::identity(2 * sites).unwrap(), &ri(-1)).unwrap();
+            for (t, delta, mu, intersite) in [
+                (ri(0), ri(0), ri(-1), false),
+                (rq(1, 2), rq(1, 2), ri(0), true),
+            ] {
+                for twist in [1, -1] {
+                    let a = bdg_matrix(sites, &t, &delta, &mu, Some(twist)).unwrap();
+                    assert_eq!(mx::transpose(&a).unwrap(), mx::scale(&a, &ri(-1)).unwrap());
+                    assert_eq!(mx::multiply(&a, &a).unwrap(), minus_identity);
+                    let expected = if intersite { -i64::from(twist) } else { 1 };
+                    assert_eq!(pfaffian(&a).unwrap(), ri(expected));
+                }
+                let product = kitaev_ring_parity_product(sites, &t, &delta, &mu).unwrap();
+                assert_eq!(product, Some(if intersite { -1 } else { 1 }));
+            }
+        }
+    }
+
+    #[test]
+    fn kitaev_ring_pfaffian_sign_selects_the_ground_state_sector() {
+        use linear_algebra::exact_field::elimination::determinant;
+
+        let carrier = FockCarrier::new(3).unwrap();
+        let shift = mx::scale(&mx::identity(carrier.dimension()).unwrap(), &gq(3, 2, 0, 1)).unwrap();
+        for (t, delta, mu) in [(ri(0), ri(0), ri(-1)), (rq(1, 2), rq(1, 2), ri(0))] {
+            for twist in [Some(1), Some(-1)] {
+                let h = carrier.kitaev_chain_with_boundary(&t, &delta, &mu, twist).unwrap();
+                let shifted = mx::add(&h, &shift).unwrap();
+                let pf = carrier.kitaev_pfaffian(&t, &delta, &mu, twist).unwrap();
+                for even in [false, true] {
+                    let block = carrier.restrict_to_sector(&shifted, even).unwrap();
+                    let has_ground_state = determinant(&block).unwrap() == gi(0, 0);
+                    assert_eq!(has_ground_state, even == (pf > ri(0)));
+                }
+            }
+        }
+    }
+
+    #[test]
+    fn kitaev_ring_parity_requires_two_nonsingular_twists() {
+        let half = rq(1, 2);
+        for (mu, singular_twist) in [(ri(-1), 1), (ri(1), -1)] {
+            for twist in [1, -1] {
+                let a = bdg_matrix(3, &half, &half, &mu, Some(twist)).unwrap();
+                assert_eq!(pfaffian(&a).unwrap().is_zero(), twist == singular_twist);
+            }
+            assert_eq!(kitaev_ring_parity_product(3, &half, &half, &mu), Ok(None));
+        }
+        for sites in [0, 1, MAX_RING_SITES + 1, usize::MAX] {
+            assert_eq!(
+                kitaev_ring_parity_product(sites, &half, &half, &ri(0)),
+                Err(MajoranaError::RingSites { sites }),
+            );
+        }
+        assert_eq!(
+            kitaev_ring_parity_product(MAX_RING_SITES, &ri(0), &ri(0), &ri(0)),
+            Ok(None),
+        );
+    }
 
     fn anticommutator(
         a: &BasicMatrix<GaussianRat>,

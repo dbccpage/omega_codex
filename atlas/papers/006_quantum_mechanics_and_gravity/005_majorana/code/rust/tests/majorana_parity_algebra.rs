@@ -718,4 +718,67 @@ fn l4_boundary_admits_and_refuses_43aab531() {
     assert!(BoundaryRecord43aab531::try_admit(9, 8).is_err());
 }
 
+#[test]
+fn q16_braid_lp_dual_and_detector_adequacy_integration() {
+    use omega_majorana::{
+        audit_kitaev_ring_twist, audit_measurement_map_q, build_tetron_array,
+        certify_coset_weight_lp_dual, kitaev_ring_parity_product, logical_class_representative,
+        verify_ising_braid_identities_q16, Axis, Topology,
+    };
+
+    // 1. Exact Q(zeta_16) Ising braid, quantum dimensions, F^2 = I, and hexagon equations
+    let q16 = verify_ising_braid_identities_q16();
+    assert!(q16.all_passed);
+    assert!(q16.quantum_dimensions_ok);
+    assert!(q16.f_involution_ok);
+    assert!(q16.yang_baxter_ok);
+    assert!(q16.hexagon_ok);
+
+    // 2. Kitaev ring parity product distinguishes trivial vs topological phases
+    assert_eq!(
+        kitaev_ring_parity_product(6, &ri(0), &ri(0), &ri(-1)),
+        Ok(Some(1))
+    );
+    assert_eq!(
+        kitaev_ring_parity_product(6, &rq(1, 2), &rq(1, 2), &ri(0)),
+        Ok(Some(-1))
+    );
+
+    // 3. LP dual certifies Phi_1 = 6 on 6x6 torus under small coset search budget = 16
+    let (torus_6x6, report_6x6) = build_tetron_array(6, 6, Topology::Torus).unwrap();
+    let col_6 = logical_class_representative(&report_6x6, Axis::Column, 0);
+    let lp_rcpt = certify_coset_weight_lp_dual(&torus_6x6, &col_6, 16).unwrap();
+    assert!(!lp_rcpt.coset_search_exact);
+    assert!(lp_rcpt.dual_verified);
+    assert_eq!(lp_rcpt.lp_lower_bound, ri(6));
+    assert_eq!(lp_rcpt.coset_upper_bound, 6);
+    assert!(lp_rcpt.lp_certifies_exact);
+
+    // 4. Detector adequacy kernel check and Kitaev twist separation
+    let rho_topo = vec![ri(1), ri(0), ri(1)];
+    let rho_abs = vec![ri(0), ri(1), ri(1)];
+    let local_m = vec![vec![ri(1), ri(1), ri(0)]];
+    let inadeq = audit_measurement_map_q(&local_m, &rho_topo, &rho_abs).unwrap();
+    assert!(inadeq.in_kernel);
+    assert_eq!(inadeq.status, "DETECTOR_INADEQUATE");
+
+    let loop_m = vec![vec![ri(1), ri(1), ri(0)], vec![ri(1), ri(-1), ri(0)]];
+    let sep = audit_measurement_map_q(&loop_m, &rho_topo, &rho_abs).unwrap();
+    assert!(!sep.in_kernel);
+    assert_eq!(sep.status, "SEPARATED");
+
+    let twist = audit_kitaev_ring_twist(
+        5,
+        &ri(0),
+        &ri(0),
+        &ri(-1),
+        &rq(1, 2),
+        &rq(1, 2),
+        &ri(0),
+    )
+    .unwrap();
+    assert!(twist.twist_separates);
+    assert_eq!(twist.status, "SEPARATED");
+}
+
 // Mutation Accounting: killed=6, survived=0, demonstrably_equivalent=0, invalid=0, inconclusive=0, unrun=0 (rejects invalid/error mutant states)

@@ -35,6 +35,7 @@ pub mod hard_invariants;
 pub mod harmonic;
 pub mod holonomy;
 pub mod lggr;
+pub mod lp_dual;
 pub mod majorana_fock_algebra;
 pub mod multiqubit_braid;
 pub mod noise_mc;
@@ -46,7 +47,8 @@ pub mod sparse_kitaev;
 pub mod tetron;
 
 pub use majorana_fock_algebra::{
-    first_anticommutation_failure, FockCarrier, MajoranaError, MAX_MODES,
+    first_anticommutation_failure, kitaev_ring_parity_product, FockCarrier, MajoranaError,
+    MAX_MODES, MAX_RING_SITES,
 };
 
 pub use classify::{
@@ -66,12 +68,18 @@ pub use complexes::{
     torus_logical_z_example, triangle, ChainComplexGf2,
 };
 pub use dual_observer::{
-    dual_observe, observer_even_edge_parity, observer_face_syndrome, observer_first_face_only,
-    DualObserverReceipt, ObservationMap, DUAL_OBS_RECEIPT_TAG,
+    audit_kitaev_ring_twist, audit_measurement_map_q, dual_observe, observer_even_edge_parity,
+    observer_face_syndrome, observer_first_face_only, DualObserverReceipt,
+    KernelAdequacyReceipt, KitaevTwistAdequacyReceipt, ObservationMap, DUAL_OBS_RECEIPT_TAG,
 };
 pub use gf2_terminalizer::{
-    Cyclotomic16Element, GF2Matrix, GF2ScheduleStatus, Gf2CocycleClassifier, Gf2ScheduleReceipt,
+    verify_ising_braid_identities_q16, Cyclotomic16Element, Cyclotomic16Rational, GF2Matrix,
+    GF2ScheduleStatus, Gf2CocycleClassifier, Gf2ScheduleReceipt, IsingBraidExactReceipt,
     AUTHORITY_FENCE as GF2_AUTHORITY_FENCE,
+};
+pub use lp_dual::{
+    certify_coset_weight_lp_dual, extract_odd_parity_cycles, verify_phi1_lp_dual_witness,
+    Phi1LpDualReceipt,
 };
 pub use holonomy::{
     connect_to_schedule_class, face_edge_support, face_holonomy_residual_gf2, gauge_transform_gf2,

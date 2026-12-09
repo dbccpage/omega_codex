@@ -66,6 +66,7 @@ STANDALONE_PYTHON_CONTROLS = (
     "code/python/finite_qm_expressibility_and_measurement_control.py",
     "code/python/four_wall_reconstruction_and_operad_control.py",
     "code/python/nonabelian_dfm_control.py",
+    "code/python/observer_qm_witness.py",
     "code/python/pauli_spin_statistics_graph_control.py",
     "code/python/symanzik_two_forest_bphz_control.py",
 )

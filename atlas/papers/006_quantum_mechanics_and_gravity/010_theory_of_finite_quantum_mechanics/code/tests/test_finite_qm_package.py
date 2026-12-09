@@ -16,6 +16,7 @@ import deposit_paths
 from python import (
     finite_qm_expressibility_and_measurement_control,
     four_wall_reconstruction_and_operad_control,
+    observer_qm_witness,
 )
 
 PACKAGE_ROOT = deposit_paths.PACKAGE_ROOT
@@ -137,15 +138,15 @@ def test_tfqm_claim_bijection() -> None:
     ledger_rows = re.findall(r"^\| `(TFQM-\d{2})`", part1_text, re.MULTILINE)
     claim_map_ids = re.findall(r'^\s*-\s*id:\s*"(TFQM-\d{2})"\s*$', claim_map_text, re.MULTILINE)
 
-    expected = {f"TFQM-{i:02d}" for i in range(1, 62)}
+    expected = {f"TFQM-{i:02d}" for i in range(1, 68)}
     assert paper_ids == expected
-    assert len(ledger_rows) == 61
+    assert len(ledger_rows) == 67
     assert set(ledger_rows) == expected
-    assert len(claim_map_ids) == 61
+    assert len(claim_map_ids) == 67
     assert set(claim_map_ids) == expected
 
     targets = re.findall(r'^\s*target:\s*"([^"]+)"\s*$', claim_map_text, re.MULTILINE)
-    assert len(targets) == 61
+    assert len(targets) == 67
     broken_targets = [
         target for target in targets if not _resolve_repo_or_package_path(target.split(":", 1)[0])
     ]
@@ -159,7 +160,7 @@ def test_claim_code_map_symbols_exist() -> None:
     )
 
     entries = _parse_claim_code_map(claim_map_text)
-    assert len(entries) == 61
+    assert len(entries) == 67
 
     ledger_rows: dict[str, tuple[str, str]] = {}
     for line in ledger_part1.splitlines():
@@ -169,7 +170,7 @@ def test_claim_code_map_symbols_exist() -> None:
             assert len(parts) >= 5, f"Malformed ledger row for {row_match.group(1)}: {line}"
             ledger_rows[row_match.group(1)] = (parts[3].strip(), line)
 
-    assert len(ledger_rows) == 61
+    assert len(ledger_rows) == 67
 
     by_id = {claim_id: (kind, target) for claim_id, kind, target in entries}
     assert by_id["TFQM-08"] == (
@@ -245,6 +246,7 @@ def test_markdown_links_and_backtick_paths_resolve() -> None:
         PACKAGE_ROOT / "docs" / "references.md",
         PACKAGE_ROOT / "docs" / "fsp_references.md",
         PACKAGE_ROOT / "docs" / "finite_quantum_mechanics.md",
+        PACKAGE_ROOT / "docs" / "observer_qm_l1_l2_regimes.md",
         *sorted((PACKAGE_ROOT / "docs" / "sources").glob("*.md")),
     ]
     broken_links: list[str] = []
@@ -360,7 +362,13 @@ def test_no_absolute_host_paths() -> None:
 
 
 def test_claim_hygiene_no_banned_hype_words() -> None:
-    target_docs = ("paper.md", "paper_claim_ledger.md", "docs/descriptions.md", "README.md")
+    target_docs = (
+        "paper.md",
+        "paper_claim_ledger.md",
+        "docs/descriptions.md",
+        "docs/observer_qm_l1_l2_regimes.md",
+        "README.md",
+    )
     violations: list[str] = []
     for rel in target_docs:
         text = (PACKAGE_ROOT / rel).read_text(encoding="utf-8")
@@ -526,6 +534,7 @@ def test_standalone_python_controls_smoke() -> None:
     for rel in (
         "code/python/finite_qm_expressibility_and_measurement_control.py",
         "code/python/four_wall_reconstruction_and_operad_control.py",
+        "code/python/observer_qm_witness.py",
     ):
         cli_res = subprocess.run(
             [sys.executable, "-B", str(PACKAGE_ROOT / rel)],
@@ -553,3 +562,14 @@ def test_standalone_python_controls_smoke() -> None:
     assert fw_report.wall2_audit.sos_psd_in_all_galois_embeddings is True
     assert fw_report.wall3_audit.choi_separates_positive_witness_from_cptp is True
     assert fw_report.wall4_audit.interval_width_below_1e_12 is True
+
+    oqm_receipt = observer_qm_witness.evaluate_observer_qm_witness()
+    assert oqm_receipt["checks_run"] == 19
+    assert oqm_receipt["checks_passed"] == 19
+    assert oqm_receipt["failures"] == []
+    by_id = {c["id"]: c["values"] for c in oqm_receipt["checks"]}
+    assert by_id["W05"]["d0_h_ab"] == [1, 1, -1, -1]
+    assert by_id["W09"]["scaled_16_W_sum"] == 16
+    assert by_id["W09"]["scaled_16_N_neg"] == 8
+    assert by_id["W11"]["ratio"] == "698/167"
+    assert by_id["W15"]["gap"] == "3/2"

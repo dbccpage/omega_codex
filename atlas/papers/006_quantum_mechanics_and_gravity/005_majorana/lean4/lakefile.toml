@@ -1,0 +1,29 @@
+name = "Majorana005"
+version = "0.1.0"
+defaultTargets = [
+  "MajoranaCore",
+  "MajoranaGinCore",
+  "MajoranaReadoutObstructions",
+  "MajoranaTorusDistance",
+  "MajoranaExactWitnesses",
+]
+
+[[lean_lib]]
+name = "MajoranaCore"
+roots = ["MajoranaCore"]
+
+[[lean_lib]]
+name = "MajoranaGinCore"
+roots = ["MajoranaGinCore"]
+
+[[lean_lib]]
+name = "MajoranaReadoutObstructions"
+roots = ["MajoranaReadoutObstructions"]
+
+[[lean_lib]]
+name = "MajoranaTorusDistance"
+roots = ["MajoranaTorusDistance"]
+
+[[lean_lib]]
+name = "MajoranaExactWitnesses"
+roots = ["MajoranaExactWitnesses"]

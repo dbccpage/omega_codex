@@ -62,4 +62,18 @@ Balance, the algebraic generator, Born, records, and Bell remain inputs or obstr
   - *Squared rule (Proofs §2.2, FQM §13.8.13):* $(3/5)^p + (4/5)^p = 1$ selects $p = 2$ in the power family; positive normalized effect-additive valuations have trace form on the supplied matrix carrier.
   - *Records & branch counting (FQM §13.4, Proofs §4.5):* coherent joint state and dephased mixture share pointer reports yet differ under joint control; finite equal-weight counting cannot represent irrational weights.
   - *Bell (Proofs §§3.1–3.3):* positive common joint law bounds CHSH by $2$; rational quantum model gives $14/5$; real algebraic model attains $2\sqrt{2}$.
-- **Later-source resolutions:** FQM §11.2 distinguishes scalar-identity vertex divergence (trace-zero repairs) from literal zero divergence (unrestricted Hermitian); FQM §11.3 proves all-dimensional CPTP contractivity selects trace norm up to scale; WDP §8.5 states strong disjoint additivity directly.
+- **Later-source resolutions:** FQM §11.2 distinguishes scalar-identity vertex divergence (trace-zero repairs) from literal zero divergence (unrestricted Hermitian); FQM §11.3 shows in this model that all-dimensional CPTP contractivity selects trace norm up to scale; WDP §8.5 states strong disjoint additivity directly.
+
+## Consolidated Working-Paper Reconciliation (`FQW-01`–`FQW-07`)
+
+The consolidated experiment working paper [`experiments/ana_001_to_finite_qm_wdp/paper.md`](../../../../../../experiments/ana_001_to_finite_qm_wdp/paper.md) and its ledger [`experiments/ana_001_to_finite_qm_wdp/paper_claim_ledger.md`](../../../../../../experiments/ana_001_to_finite_qm_wdp/paper_claim_ledger.md) index the seven bounded steps above as `[FQW-01]` through `[FQW-07]`, matching this reading line and connecting directly to the sibling Everettian derivation in [`u0_to_everettian_qm.md`](u0_to_everettian_qm.md):
+
+| Claim ID | Topic | Reconciled Scope in TFQM |
+|---|---|---|
+| `FQW-01` | Opening sequence `(D, Z) -> g_L -> J` | Matches `TFQM-54` (§2.4) and `S0`–`S2` of [`u0_to_everettian_qm.md`](u0_to_everettian_qm.md); balance identities (`WDP §5.12`) stay separate from Noether. |
+| `FQW-02` | Algebraic generator $\delta = -i[H_0,\cdot]$ on $M_d(\mathbb{Q}(i))$ | Matches `TFQM-54` (§6.1) and `DYN-08`; supplies no clock, exponential flow, or physical energy; distinct from classical symplectic flow. |
+| `FQW-03` | Mixing non-descent for $\psi_\pm = (3, \pm 4)/5$ | Matches `TFQM-11`, `TFQM-54` (§2.4, §3.2), and `EVE-02`; row-sparsity iff descent (`PhaseBlindFiber`). |
+| `FQW-04` | $(3/5)^p + (4/5)^p = 1$ ($p=2$) vs. effect additivity | Matches `TFQM-14` and `TFQM-16` (§4.1); projection-only rational frame additivity stays a weaker boundary (`TFQM-17`). |
+| `FQW-05` | Coherent records vs. mixture & branch-counting bound | Matches `TFQM-25`, `TFQM-29`, `TFQM-54`, and `TFQM-63` (`EVE-03`–`EVE-06`); worlds stay neither needed nor excluded. |
+| `FQW-06` | Bell hierarchy $2 < 14/5 < 2\sqrt{2}$ | Matches `TFQM-23` (§5.2) and `TFQM-54`; sign conventions agree up to local sign relabeling; locality & setting independence stay interpretive. |
+| `FQW-07` | Later-source resolutions (`FQM §11.2–11.3`, `WDP §8.5`) & $\mathbb{Q}/\mathbb{Z} \to \mathbb{R}/\mathbb{Z}$ | Matches `TFQM-07`, `TFQM-08`, and `TFQM-54` (§2.3, §2.4, §3.3); target reading only, not a standalone Lean/Cargo run. |

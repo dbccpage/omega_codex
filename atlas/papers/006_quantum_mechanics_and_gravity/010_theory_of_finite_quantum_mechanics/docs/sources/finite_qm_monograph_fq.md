@@ -83,7 +83,7 @@ Each claim has five fields: Statement, Type, Holds on, Source, Witness. A counte
 - Type: mechanized
 - Holds on: terms: nonnegative weights on a shared finite carrier, and a declared event of positive mass.
 - Source: `pre-deletion qm archive: 003_quantum_foundations/qm_021_measurement_update_as_idempotent_conditioning.md`, "Proposition (Finite conditioning and compatible composition)": `C_S(C_S(w)) = C_S(w)` when the sector mass is positive, and conditioning is undefined at zero sector mass.
-- Witness: Lean `conditioning_mask_idempotent`. The mask form is the linear indicator; the source separates it from the normalized retraction and proves both idempotent on their domain.
+- Witness: Lean `conditioning_mask_idempotent`. The mask form is the linear indicator; the source separates it from the normalized retraction and shows both idempotent in this model on their domain.
 
 ### FQ-LUDERS
 

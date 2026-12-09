@@ -2,10 +2,10 @@
   "title": "Theory of Finite Quantum Mechanics",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "publication_date": "2026-12-07",
+  "publication_date": "2026-12-08",
   "version": "1.1.0",
   "language": "eng",
-  "description": "<p>Consolidated research package for Theory of Finite Quantum Mechanics (TFQM), authored by Jeremy H. Carroll. Synthesizes 36 declared derivation stages (1,026 nodes, 1,034 routes, 1,078 records), the U0 comparison-to-dynamics reading chains, the standalone FiniteQM Lean 4.35.0 kernel and finite_qm Rust verification crate, and connected formalizations and exact controls covering weighted L1 cochain repair, conditional amplitude lifts, Sylvester H_{2^k} and C4 Gaussian quadratic selectors (DER-12310 to DER-12312), the FQ-RIVAL versus FQ-SELECTOR Sorkin I3 separation, rational Gleason countermodels and uniform completion, Bell-CHSH hierarchy 2 &lt; 14/5 &lt; 2*sqrt(2) &lt; 4, discrete Cayley and Stone half-step obstructions, classical-action wave harmonicity, fermion-sign and Majorana parity obstructions, SU(2)_k q-Racah weighted-metric unitarity (TFQ-0044), rational gravity-bridge replays (TFQ-0106, TFQ-0107, null_cone_replay), and QM-207 to QM-231 finite maps.</p>",
+  "description": "<p>Consolidated research package for Theory of Finite Quantum Mechanics (TFQM), authored by Jeremy H. Carroll. Synthesizes 36 declared derivation stages (1,026 nodes, 1,034 routes, 1,078 records; claims TFQM-01 through TFQM-67), the U0 comparison-to-dynamics, Everettian QM, and Finite-QM WDP reading chains, the standalone FiniteQM Lean 4.35.0 kernel (including ObserverQM) and finite_qm Rust verification crate, and connected formalizations and exact controls covering weighted L1 cochain repair, conditional amplitude lifts, Sylvester H_{2^k} and C4 Gaussian quadratic selectors (DER-12310 to DER-12312), the FQ-RIVAL versus FQ-SELECTOR Sorkin I3 separation, rational Gleason countermodels and uniform completion, Bell-CHSH hierarchy 2 &lt; 14/5 &lt; 2*sqrt(2) &lt; 4, discrete Cayley and Stone half-step obstructions, classical-action wave harmonicity, fermion-sign and Majorana parity obstructions, SU(2)_k q-Racah weighted-metric unitarity (TFQ-0044), rational gravity-bridge and Wheeler-DeWitt replays (TFQ-0106, TFQ-0107, tfq_1213, null_cone_replay), and QM-207 to QM-231 finite maps.</p>",
   "creators": [
     {
       "name": "Carroll, Jeremy H.",
