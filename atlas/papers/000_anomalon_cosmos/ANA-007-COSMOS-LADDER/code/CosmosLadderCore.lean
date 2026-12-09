@@ -81,8 +81,7 @@ theorem D_irrefl (x : Nat) : D x x = false := by
   rw [e, h]
   rfl
 
-/-- G3 obstacle: neighboring agreement does not force agreement of the
-endpoints. Disagreement refuses to chain. -/
+/-- G3 obstacle: neighboring agreement does not force agreement of the endpoints. Disagreement refuses to chain. -/
 theorem g3_not_transitive :
     D 10 11 = false ∧ D 11 12 = false ∧ D 10 12 = true := by
   unfold D near
