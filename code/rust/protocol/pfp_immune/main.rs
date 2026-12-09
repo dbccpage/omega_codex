@@ -13,6 +13,9 @@
 use num_bigint::BigInt;
 use num_rational::BigRational;
 use omega_epistemic_immune_system::anti_skill::{AntiSkillSpecV2, FailureClass};
+use omega_epistemic_immune_system::independence::{
+    assert_signals_independent, DangerEvidence, DetectorContext, MatchEvidence,
+};
 use omega_epistemic_immune_system::thymus::{ThymusGate, ThymusVerdict};
 use omega_prompt_civilization::forge::PopulationPolicyV1;
 use serde::{Deserialize, Serialize};
@@ -84,6 +87,15 @@ pub struct DecideInput {
     pub signal1_matches: Vec<String>,
     pub danger_score: WireRational,
     pub threshold: WireRational,
+    /// Structured Signal 1 records. Absent on older callers. HOLD requires them.
+    #[serde(default)]
+    pub matches: Vec<MatchEvidence>,
+    /// Structured Signal 2 record. Absent on older callers. HOLD requires it.
+    #[serde(default)]
+    pub danger: Option<DangerEvidence>,
+    /// Matcher context for `assert_signals_independent`. HOLD requires it.
+    #[serde(default)]
+    pub context: Option<DetectorContext>,
 }
 
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
@@ -322,25 +334,19 @@ pub fn handle_decide(payload: &str) -> Result<Outcome, String> {
             "rule match without host danger: diagnostic only".to_string(),
         ),
         (false, true) => (
-            "HOLD_OR_REPAIR".to_string(),
+            "DIAGNOSTIC_OR_NORMALIZE".to_string(),
             format!(
-                "host danger score {}/{} exceeds threshold {}/{}",
+                "Signal 2 alone is diagnostic; danger score {}/{} exceeds threshold {}/{} without an independent Signal 1 match",
                 input.danger_score.num,
                 input.danger_score.den,
                 input.threshold.num,
                 input.threshold.den
             ),
         ),
-        (true, true) => (
-            "HOLD_OR_REPAIR".to_string(),
-            format!(
-                "two-signal activation: rule match and host danger score {}/{} exceeds threshold {}/{}",
-                input.danger_score.num,
-                input.danger_score.den,
-                input.threshold.num,
-                input.threshold.den
-            ),
-        ),
+        (true, true) => match hold_if_independent(&input) {
+            Ok(disposition) => ("HOLD_OR_REPAIR".to_string(), disposition),
+            Err(disposition) => ("DIAGNOSTIC_OR_NORMALIZE".to_string(), disposition),
+        },
     };
 
     let is_pass = status == "PASS";
@@ -353,6 +359,32 @@ pub fn handle_decide(payload: &str) -> Result<Outcome, String> {
         Ok(Outcome::Pass { json })
     } else {
         Ok(Outcome::Fail { json })
+    }
+}
+
+/// HOLD_OR_REPAIR only when the payload proves the two signals are independent.
+/// A thin score, a missing record, or a collapsed pair stays diagnostic.
+fn hold_if_independent(input: &DecideInput) -> Result<String, String> {
+    let activation = format!(
+        "two-signal activation: rule match and host danger score {}/{} exceeds threshold {}/{}",
+        input.danger_score.num,
+        input.danger_score.den,
+        input.threshold.num,
+        input.threshold.den
+    );
+    let (Some(danger), Some(context)) = (input.danger.as_ref(), input.context.as_ref()) else {
+        return Err(format!(
+            "{activation}; payload cannot prove signal independence, so HOLD_OR_REPAIR is refused"
+        ));
+    };
+    if input.matches.is_empty() {
+        return Err(format!(
+            "{activation}; payload cannot prove signal independence, so HOLD_OR_REPAIR is refused"
+        ));
+    }
+    match assert_signals_independent(&input.matches, Some(danger), context) {
+        Ok(_) => Ok(activation),
+        Err(refusal) => Err(format!("{activation}; independence refused: {refusal}")),
     }
 }
 

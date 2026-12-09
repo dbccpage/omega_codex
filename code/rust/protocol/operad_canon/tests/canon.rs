@@ -4,7 +4,10 @@ use std::collections::HashSet;
 use std::path::Path;
 
 use omega_operad_canon::render::{to_json, to_python, JSON_PATH, SCHEMA_VERSION};
-use omega_operad_canon::{type_by_id, DdcOp, OperadColour, Status, OPERAD_COLOURS, OPERAD_TYPES};
+use omega_operad_canon::{
+    admit_operand_ddc_motif, type_by_id, ColourAdmitError, DdcMotifError, DdcOp, OperadColour,
+    Status, OPERAD_COLOURS, OPERAD_TYPES,
+};
 
 fn committed(relative: &str) -> String {
     let path = Path::new(env!("CARGO_MANIFEST_DIR"))
@@ -45,6 +48,40 @@ fn letters_of_points_at_a_registered_alphabet() {
                 type_by_id(alphabet).is_some(),
                 "{} names unknown alphabet {alphabet}",
                 entry.id
+            );
+        }
+    }
+}
+
+#[test]
+fn undeclared_colour_is_refused() {
+    assert_eq!(
+        OperadColour::try_admit("NotAColour"),
+        Err(ColourAdmitError::UndeclaredSort)
+    );
+    for colour in OperadColour::ALL {
+        assert_eq!(OperadColour::try_admit(colour.as_str()), Ok(colour));
+    }
+}
+
+#[test]
+fn operand_ddc_motif_refuses_cp() {
+    let motifs = type_by_id("operand_ddc_motif").unwrap();
+    assert!(motifs.values.contains(&"CM"));
+    assert!(!motifs.values.contains(&"CP"));
+    assert_eq!(
+        admit_operand_ddc_motif("CP"),
+        Err(DdcMotifError::UndeclaredLetter)
+    );
+    assert!(admit_operand_ddc_motif("CM").is_ok());
+    let alphabet = type_by_id("ddc_letter").unwrap().values;
+    for motif in motifs.values {
+        assert!(admit_operand_ddc_motif(motif).is_ok(), "{motif}");
+        for letter in motif.chars() {
+            let token = letter.to_string();
+            assert!(
+                alphabet.iter().any(|allowed| *allowed == token),
+                "{motif} uses undeclared letter {token}"
             );
         }
     }

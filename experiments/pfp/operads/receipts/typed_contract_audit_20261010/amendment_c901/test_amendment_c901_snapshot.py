@@ -11,33 +11,33 @@ import pytest
 from pydantic import TypeAdapter
 
 from operations.domain.rop.result import Err, Ok
-from workflows_agents_skills.application.typed_contract_audit import (
+from operads.application.typed_contract_audit import (
     TypedContractAuditReceiptV1,
     audit_typed_contracts,
 )
-from workflows_agents_skills.application.adversary_candidate_plan import (
+from operads.application.adversary_candidate_plan import (
     PlanNodeV01,
     compile_candidate_plan,
 )
-from workflows_agents_skills.application.adversary_instruction_admission import (
+from operads.application.adversary_instruction_admission import (
     source_snapshot_digest,
 )
-from workflows_agents_skills.application.adversary_task_selection import (
+from operads.application.adversary_task_selection import (
     AdversaryCandidateRouteV01,
     AdversaryTaskShapeV01,
     select_candidate_plan,
 )
-from workflows_agents_skills.domain.anti_skills import AntiSkillSubjectV1
-from workflows_agents_skills.infrastructure.typed_contract_compiler import (
+from operads.domain.anti_skills import AntiSkillSubjectV1
+from operads.infrastructure.typed_contract_compiler import (
     compile_typed_contracts,
 )
 
 ROOT = next(
     path
     for path in Path(__file__).resolve().parents
-    if (path / ".git").exists() and (path / "workflows_agents_skills").is_dir()
+    if (path / "operads" / "catalog" / "contracts" / "v1").is_dir()
 )
-CONTRACTS = Path("workflows_agents_skills/catalog/contracts/v1")
+CONTRACTS = ROOT / "operads" / "catalog" / "contracts" / "v1"
 EFFECTS = frozenset({"read_subject", "emit_finding"})
 
 
@@ -293,7 +293,7 @@ def test_receipt_refuses_malformed_wire_and_transplanted_evidence() -> None:
 
 
 def test_signed_helper_refuses_unavailable_fresh_evidence_before_signature(tmp_path: Path) -> None:
-    from workflows_agents_skills.application.typed_contract_audit import (
+    from operads.application.typed_contract_audit import (
         verify_typed_contract_admission,
     )
 
@@ -394,7 +394,7 @@ def _signed_fixture(tmp_path: Path):
 
 
 def test_external_signature_admits_only_exact_fresh_instruction_evidence(tmp_path: Path) -> None:
-    from workflows_agents_skills.application.typed_contract_audit import (
+    from operads.application.typed_contract_audit import (
         verify_typed_contract_admission,
     )
 
@@ -440,7 +440,7 @@ def test_external_signature_admits_only_exact_fresh_instruction_evidence(tmp_pat
 
 
 def test_signed_instruction_refuses_subject_transplant_and_actual_finding(tmp_path: Path) -> None:
-    from workflows_agents_skills.application.typed_contract_audit import (
+    from operads.application.typed_contract_audit import (
         verify_typed_contract_admission,
     )
 
@@ -460,7 +460,7 @@ def test_signed_instruction_refuses_subject_transplant_and_actual_finding(tmp_pa
 
 
 def test_old_signature_refuses_rebound_source_and_fixture_changes(tmp_path: Path) -> None:
-    from workflows_agents_skills.application.typed_contract_audit import (
+    from operads.application.typed_contract_audit import (
         verify_typed_contract_admission,
     )
 
@@ -504,7 +504,7 @@ def test_old_signature_refuses_rebound_source_and_fixture_changes(tmp_path: Path
 
 
 def test_missing_and_tampered_signature_evidence_refuses(tmp_path: Path) -> None:
-    from workflows_agents_skills.application.typed_contract_audit import (
+    from operads.application.typed_contract_audit import (
         verify_typed_contract_admission,
     )
 

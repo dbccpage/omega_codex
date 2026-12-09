@@ -784,7 +784,9 @@ class OuterLoopCompressionControllerV1:
             defects=len(failed_predicates),
         )
         decision = immunity.decide([], danger)
-        if decision.disposition != immunity.HOLD:
+        # An admitted host observer with no Signal 1 match is diagnostic, not a hold.
+        # Only an unwitnessed observer is refused before a failure record is written.
+        if decision.disposition == immunity.PASS or decision.refusal_code == "UNWITNESSED_DANGER_SIGNAL":
             raise ValueError(
                 f"UNWITNESSED_DANGER_SIGNAL: observer {observer_id!r} cannot originate host failure records"
             )

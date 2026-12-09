@@ -35,7 +35,12 @@ from omega_engine_pfp.infrastructure.adapters.pfp_campaign import micro
 from omega_engine_pfp.tests.matrix_fixture import make_solver_gateway
 from omega_engine_adversary.domain.providers.types import CandidateRequest, ChatMessage, DecodingParamsV1
 
-C055_DIR = Path(__file__).resolve().parent / "c055_assignment_with_potentials"
+C055_DIR = (
+    Path(__file__).resolve().parents[2]
+    / "wf11_dual_certificate_synthesis"
+    / "pilots"
+    / "c055_assignment_with_potentials"
+)
 MUTATIONS_DIR = C055_DIR / "judge_packet" / "hostile_mutations"
 
 

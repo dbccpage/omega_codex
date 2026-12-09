@@ -298,4 +298,25 @@ mod tests {
         assert_eq!(picked[0].operand_id, "op1");
         assert_eq!(picked[2].operand_id, "op3");
     }
+
+    #[test]
+    fn promoted_operand_over_token_cap_is_refused_while_total_stays_under_cap() {
+        let operand = sample_operand(
+            "op_wide",
+            OperandStatus::Promoted,
+            "Open",
+            MAX_OPERAND_TOKENS + 1,
+        );
+        assert!(operand.token_estimate < MAX_TOTAL_INJECTED_TOKENS);
+        assert!(matches!(
+            operand.validate_size(),
+            Err(OperandValidationError::OperandTooLargeTokens { actual, max })
+                if actual == MAX_OPERAND_TOKENS + 1 && max == MAX_OPERAND_TOKENS
+        ));
+        assert!(select_operands_for_injection(&[operand.clone()], Some("Open")).is_empty());
+        assert!(matches!(
+            select_operands_for_injection_checked(&[operand], Some("Open")),
+            Err(OperandFilterRefusal::SizeValidationFailed { .. })
+        ));
+    }
 }

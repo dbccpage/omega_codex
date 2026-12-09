@@ -171,6 +171,10 @@ roots = [
 ]
 
 [[lean_lib]]
+name = "SunTheorem82"
+roots = ["SunTheorem82"]
+
+[[lean_lib]]
 name = "MUBTfqmReference"
 roots = [
   "AdditiveCharacter",

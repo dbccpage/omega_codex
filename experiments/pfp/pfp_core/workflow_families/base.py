@@ -43,7 +43,13 @@ from typing import Any, ClassVar, Protocol
 from pfp.infrastructure import operad_host
 
 from ..fidelity import HostOracleContext, WholeRunBudget, sha256_hex
-from ..operad_ledger import record_failure
+from ..operad_ledger import (
+    OperadLedgerError,
+    propose_candidate,
+    record_admission,
+    record_failure,
+    record_trial,
+)
 
 AUTHORITY_NONE = 'None'
 CERTIFIED = 'HOST_CERTIFIED'
@@ -426,12 +432,60 @@ class HostedFamily(WorkflowFamily):
         host.uncertified_obligations = tuple(report['uncertified_obligations'])
         detail = dict(report['detail'])
         self._append_to_ledger(task, detail.pop('ledger_failures', ()))
+        self._append_chain(task, detail.pop('ledger_chain', ()))
         return Verdict(report['verdict'], report['code'], detail)
 
     def _append_to_ledger(self, task: Mapping[str, Any], entries: Iterable[Mapping[str, str]]) -> None:
         """Move the failure entries the host chose to the ledger file the task names."""
         for entry in entries:
             record_failure(task['ledger_path'], workflow=self.spec.wf_id, run=task.get('run_id', 'run'), **entry)
+
+    def _append_chain(self, task: Mapping[str, Any], chain: Iterable[Mapping[str, Any]]) -> None:
+        """Append the host's ordered ledger chain. Admission cites the trial the host wrote."""
+        path = task.get('ledger_path')
+        if not path:
+            return
+        trial_at: dict[str, int] = {}
+        for entry in chain:
+            kind = entry.get('kind')
+            if kind == 'failure':
+                outcome = record_failure(
+                    path,
+                    failure_id=entry['id'],
+                    workflow=self.spec.wf_id,
+                    run=task.get('run_id', 'run'),
+                    failure_class=entry['failure_class'],
+                    ddc_trace=entry['ddc_trace'],
+                    evidence_sha256=entry['evidence_sha256'],
+                )
+            elif kind == 'candidate':
+                outcome = propose_candidate(
+                    path,
+                    candidate_id=entry['id'],
+                    capability_kind=entry['capability_kind'],
+                    constraint=entry['constraint'],
+                    derived_from=entry['derived_from'],
+                )
+            elif kind == 'trial':
+                outcome = record_trial(
+                    path,
+                    candidate_id=entry['candidate'],
+                    held_out=entry['held_out'],
+                    baseline_correct=entry['baseline_correct'],
+                    treated_correct=entry['treated_correct'],
+                    clean_panel_hits=entry['clean_panel_hits'],
+                )
+                trial_at[entry['candidate']] = _appended_seq(outcome)
+                continue
+            elif kind == 'admission':
+                outcome = record_admission(
+                    path,
+                    candidate_id=entry['candidate'],
+                    trial_seq=trial_at[entry['candidate']],
+                )
+            else:
+                continue
+            _appended_seq(outcome)
 
     def validate(self, task: Mapping[str, Any]) -> Mapping[str, Any]:
         """The host reads the task and refuses a malformed one before any proposal."""
@@ -454,6 +508,19 @@ class HostedFamily(WorkflowFamily):
 
 class MalformedCandidateError(ValueError):
     """Raised by a host check when the candidate does not parse; becomes REFUSED."""
+
+
+def _appended_seq(outcome: Mapping[str, Any]) -> int:
+    """The sequence ``Ledger::append`` assigned. A refusal is not a written entry."""
+    if outcome.get('status') != 'PASS':
+        refusal = outcome.get('refusal') or {}
+        code = refusal.get('code', 'REFUSED')
+        message = refusal.get('message', outcome)
+        raise OperadLedgerError(f'{code}: {message}')
+    seq = (outcome.get('result') or {}).get('seq')
+    if type(seq) is not int:
+        raise OperadLedgerError('ledger append did not return the entry seq')
+    return seq
 
 
 def require(cond: bool, reason: str) -> None:

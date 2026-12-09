@@ -55,12 +55,12 @@ owned_pfp_paths:
       60/30/10 vs 60/25/15, and PCIV-DEC-01..05.
 
 owned_woland_paths:
-  - path: experiments/woland/design/03_PCIV_AND_EIS_LIFECYCLE.md
+  - path: experiments/anomalon/woland/design/03_PCIV_AND_EIS_LIFECYCLE.md
     kind: file
     file_count: 1
     count_mode: all_files
     disposition: shared_pciv_eis_lifecycle_spec
-  - path: experiments/woland/design/P3_PCIV_AND_EIS_LIFECYCLE.md
+  - path: experiments/anomalon/woland/design/P3_PCIV_AND_EIS_LIFECYCLE.md
     kind: file
     file_count: 1
     count_mode: all_files
@@ -119,7 +119,7 @@ read_only_dependencies:
     file_count: 81
     count_mode: all_files
     disposition: read_only_turn_wire_dependency
-  - path: experiments/woland/06_RUST_CRATES_MATH_OPERADS_IMMUNE_PCIV.md
+  - path: experiments/anomalon/woland/06_RUST_CRATES_MATH_OPERADS_IMMUNE_PCIV.md
     kind: file
     file_count: 1
     count_mode: all_files

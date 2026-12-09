@@ -162,8 +162,13 @@ def verify_custody(declared: dict) -> None:
 
 def _recompute_custody() -> dict:
     """Return build_manifests.custody() computed in a fresh -I -B interpreter (no bytecode cache)."""
-    probe = ('import json,sys; sys.path[:0]=[%r,%r]; import build_manifests; '
-             'sys.stdout.write(json.dumps(build_manifests.custody()))' % (str(HERE), str(REPO)))
+    probe = (
+        'import json,site,sys; sys.path[:0]=[%r,%r]; '
+        '_user_site=site.getusersitepackages(); '
+        '_user_site and _user_site not in sys.path and sys.path.append(_user_site); '
+        'import build_manifests; '
+        'sys.stdout.write(json.dumps(build_manifests.custody()))' % (str(HERE), str(REPO))
+    )
     try:
         out = subprocess.run([sys.executable, '-I', '-B', '-c', probe],
                              capture_output=True, text=True, check=True, cwd=str(HERE))

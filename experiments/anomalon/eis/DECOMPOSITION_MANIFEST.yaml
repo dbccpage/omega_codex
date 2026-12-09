@@ -79,22 +79,22 @@ world_c_rust_references:
     status: unwired_wave2_reconciliation_reference
 
 read_only_dependencies:
-  - path: experiments/woland/06_RUST_CRATES_MATH_OPERADS_IMMUNE_PCIV.md
+  - path: experiments/anomalon/woland/06_RUST_CRATES_MATH_OPERADS_IMMUNE_PCIV.md
     kind: file
     file_count: 1
     owner: woland
     role: rust_crate_inventory_reference
-  - path: experiments/woland/design/03_PCIV_AND_EIS_LIFECYCLE.md
+  - path: experiments/anomalon/woland/design/03_PCIV_AND_EIS_LIFECYCLE.md
     kind: file
     file_count: 1
     owner: pciv
     role: pciv_eis_lifecycle_reference
-  - path: experiments/woland/design/P3_PCIV_AND_EIS_LIFECYCLE.md
+  - path: experiments/anomalon/woland/design/P3_PCIV_AND_EIS_LIFECYCLE.md
     kind: file
     file_count: 1
     owner: pciv
     role: pciv_eis_lifecycle_precision_reference
-  - path: experiments/woland/design/P5_CROSS_PILLAR_SEAM_GLUING.md
+  - path: experiments/anomalon/woland/design/P5_CROSS_PILLAR_SEAM_GLUING.md
     kind: file
     file_count: 1
     owner: woland
@@ -213,5 +213,5 @@ negative_controls_retained:
     source: experiments/pfp/workflows/wf53_industry_replacement_benchmark/README.md
     finding: "Zero offline delivery delta: pfp_eis_pciv_regulated equals direct_with_public_checks on t1-t4 (6/7 on t1/t2/t4, 5/6 on t3); decide() holds only on host danger."
   - id: R2-R4
-    source: experiments/woland/design/05_AUTOPOIETIC_SWARM_ARCHITECTURE_AND_PROMPTS.md
+    source: experiments/anomalon/woland/design/05_AUTOPOIETIC_SWARM_ARCHITECTURE_AND_PROMPTS.md
     finding: "In-prompt guidance delta -0.001 vs deterministic host enforcement +0.268."

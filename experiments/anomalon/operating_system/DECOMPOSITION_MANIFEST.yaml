@@ -79,15 +79,15 @@ world_c_rust_references:
     notes: "Not included in code/rust/anomalon/inventory.tsv (1,274 files); external anomalon checkout holds windows.rs Job Object / CreateRestrictedToken WIP while posix.rs returns IsolationUnavailable."
 
 read_only_dependencies:
-  - path: experiments/woland/05_RUST_CRATES_WOLAND_AND_SYMBOL_GAME.md
+  - path: experiments/anomalon/woland/05_RUST_CRATES_WOLAND_AND_SYMBOL_GAME.md
     owner: woland
     file_count: 1
     notes: "Owned by Topic 1 (woland); cross-references omega_sandbox, omega_intelligence, omega_task_harness, omega_context_verify."
-  - path: experiments/woland/90_DECOMPOSITION_AND_RECOMPOSITION_BLUEPRINT.md
+  - path: experiments/anomalon/woland/90_DECOMPOSITION_AND_RECOMPOSITION_BLUEPRINT.md
     owner: woland
     file_count: 1
     notes: "Owned by Topic 1 (woland); FFI seam diagram and runtime ownership matrix."
-  - path: experiments/woland/design/P5_CROSS_PILLAR_SEAM_GLUING.md
+  - path: experiments/anomalon/woland/design/P5_CROSS_PILLAR_SEAM_GLUING.md
     owner: woland
     file_count: 1
     notes: "Owned by Topic 1 (woland); sandbox and custody seam checks."

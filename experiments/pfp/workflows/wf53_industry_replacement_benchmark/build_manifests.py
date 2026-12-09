@@ -36,8 +36,14 @@ def file_digests(paths) -> dict:
 
 REPO = HERE.parent.parent
 CLOSURE_PROBE = '''
-import json, sys
+import json, site, sys
 sys.path[:0] = [sys.argv[1], sys.argv[2]]
+# -I hides the Windows Store user site, which is where this interpreter
+# installs declared libraries. Append that directory without importing
+# sitecustomize, so a user startup hook cannot forge the closure.
+_user_site = site.getusersitepackages()
+if _user_site and _user_site not in sys.path:
+    sys.path.append(_user_site)
 import pfp_core, arms, run_live, build_manifests, sealed_evaluator.grade
 from tasks import sandbox, vercel_sandbox
 from sealed_evaluator import t1_sealed, t2_sealed, t3_sealed, t4_sealed

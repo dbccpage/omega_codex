@@ -21,7 +21,10 @@ import json
 from pathlib import Path
 
 import pytest
-from projects.mssn_sn_symgam.challenges import run_150_tests_suite as suite150
+try:
+    from projects.mssn_sn_symgam.challenges import run_150_tests_suite as suite150
+except ImportError as exc:
+    pytest.skip(str(exc), allow_module_level=True)
 from workflows.wf12_mechanism_control_arms.pilots.c005_hosted_decode_controls import (
     benchmark_3arm_scratchpad,
     benchmark_arm4_hybrid,

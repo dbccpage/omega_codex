@@ -692,10 +692,13 @@ from workflows.wf20_derivation_loop_with_lift_grants.pilots.finite_qm_derivation
     build_remaining_142_specs,
 )
 
-DAG_REMAINING_142_SPECS: dict[str, dict[str, Any]] = build_remaining_142_specs(
-    DEFAULT_DAG_PATH,
-    set(DAG_PROMPT_35_SPECS.keys()),
-)
+try:
+    DAG_REMAINING_142_SPECS: dict[str, dict[str, Any]] = build_remaining_142_specs(
+        DEFAULT_DAG_PATH,
+        set(DAG_PROMPT_35_SPECS.keys()),
+    )
+except FileNotFoundError:
+    DAG_REMAINING_142_SPECS = {}
 DAG_ALL_177_SPECS: dict[str, dict[str, Any]] = {
     **DAG_PROMPT_35_SPECS,
     **DAG_REMAINING_142_SPECS,

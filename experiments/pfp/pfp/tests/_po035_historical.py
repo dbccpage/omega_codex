@@ -55,5 +55,9 @@ def _load(name, *, derivation=None):
     return module
 
 
-historical_derivation = _load("pfp_derivation")
-historical_experiment = _load("pfp_experiment", derivation=historical_derivation)
+if (_SOURCE / "pfp_derivation.py").is_file() and (_SOURCE / "pfp_experiment.py").is_file():
+    historical_derivation = _load("pfp_derivation")
+    historical_experiment = _load("pfp_experiment", derivation=historical_derivation)
+else:
+    historical_derivation = None
+    historical_experiment = None

@@ -96,16 +96,16 @@ owned_pfp_paths:
     disposition: retain_canonical_upstream_reference
 
 owned_woland_paths:
-  - path: experiments/woland/06_RUST_CRATES_MATH_OPERADS_IMMUNE_PCIV.md
+  - path: experiments/anomalon/woland/06_RUST_CRATES_MATH_OPERADS_IMMUNE_PCIV.md
     kind: file
     file_count: 1
     slice: "Operads sections (§1 M4 crate accounting, §2.1 tier topology, §2.2 PyO3/CLI seams, §3.1 operads ecosystem)"
     disposition: absorb_operads_slices_into_anomalon_operads
-  - path: experiments/woland/design/02_EXACT_OPERADS_AND_REUSE.md
+  - path: experiments/anomalon/woland/design/02_EXACT_OPERADS_AND_REUSE.md
     kind: file
     file_count: 1
     disposition: absorb_exact_operad_and_reuse_spec_read_only_source
-  - path: experiments/woland/design/P2_EXACT_OPERADS_AND_REUSE.md
+  - path: experiments/anomalon/woland/design/P2_EXACT_OPERADS_AND_REUSE.md
     kind: file
     file_count: 1
     disposition: absorb_pillar2_contract_and_refusal_spec_read_only_source
@@ -244,10 +244,10 @@ negative_controls_retained:
     path: experiments/pfp/plans/GUEST_SHOWCASE_V1RC.md
     finding: "Zero holdout delta (full loop == PFP alone); deploy_showcase_v1rc.yml and PfpKernel.lean absent"
   - id: R2_R4_IN_PROMPT_VS_HOST
-    path: experiments/woland/design/02_EXACT_OPERADS_AND_REUSE.md
+    path: experiments/anomalon/woland/design/02_EXACT_OPERADS_AND_REUSE.md
     finding: "-0.001 in-prompt guidance delta vs +0.268 deterministic host enforcement delta"
   - id: COPP_V2_COMPACT_14_30X
-    path: experiments/woland/design/P2_EXACT_OPERADS_AND_REUSE.md
+    path: experiments/anomalon/woland/design/P2_EXACT_OPERADS_AND_REUSE.md
     finding: "14.30x token ratio (18162 -> 1270); pilot_008 empty output recorded passed=true; LEXICAL_COMPRESSION_NOT_VERIFICATION"
   - id: OMEGA_SANDBOX_ISOLATION_UNAVAILABLE
     path: code/rust/protocol/sandbox

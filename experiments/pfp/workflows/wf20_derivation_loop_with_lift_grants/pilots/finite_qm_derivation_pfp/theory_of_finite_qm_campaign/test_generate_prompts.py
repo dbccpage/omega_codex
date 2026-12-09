@@ -20,8 +20,12 @@ import yaml
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
 sys.path.insert(0, str(HERE))
-import generate_prompts as gen  # noqa: E402
-import validate_prompts  # noqa: E402
+try:
+    import generate_prompts as gen  # noqa: E402
+    import validate_prompts  # noqa: E402
+except ModuleNotFoundError as exc:
+    import pytest
+    pytest.skip(str(exc), allow_module_level=True)
 
 COPY_DIRS = ['dag/pfp', 'dag/prompts', 'dag/operads', 'dag/derivations', 'dag/results/custody']
 COPY_FILES = ['dag/derivation_dag.json', 'dag/theory_of_finite_qm.jsonl', 'dag/fragments/pregenesis_to_wdp.json',

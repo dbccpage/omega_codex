@@ -35,23 +35,23 @@ from typing import Any
 import pytest
 
 _REPO_ROOT = Path(__file__).resolve().parent.parent
-_PFP007_ROOT = (
-    _REPO_ROOT
-    / "atlas"
-    / "archive"
-    / "pfp"
-    / "007_pfp_executable_lessons_and_evidence_boundaries"
-)
+
+
+def _paper_pfp() -> Path:
+    """The manuscript series now lives under atlas/papers, not experiments/pfp/atlas/archive."""
+    for parent in _REPO_ROOT.parents:
+        candidate = parent / "atlas" / "papers" / "008_proposal_fidelity_protocol" / "pfp"
+        if candidate.is_dir():
+            return candidate
+    raise RuntimeError("proposal fidelity paper tree was not found")
+
+
+_PAPER_PFP = _paper_pfp()
+_PFP007_ROOT = _PAPER_PFP / "007_pfp_executable_lessons_and_evidence_boundaries"
 _PFP007_TESTS = _PFP007_ROOT / "code" / "tests"
 _PFP007_QUIZ_DIR = _PFP007_ROOT / "_lev_examiner_theoretical_minimum_quiz"
 
-_PFP008_ROOT = (
-    _REPO_ROOT
-    / "atlas"
-    / "archive"
-    / "pfp"
-    / "008_pfp_mssn_tower_challenges_and_retraction_benchmarks"
-)
+_PFP008_ROOT = _PAPER_PFP / "008_pfp_mssn_tower_challenges_and_retraction_benchmarks"
 _PFP008_CODE = _PFP008_ROOT / "code"
 _PFP008_TESTS = _PFP008_CODE / "tests"
 _TOWER_REGISTRY_PATH = _REPO_ROOT / "pfp" / "domain" / "tower" / "registry.py"

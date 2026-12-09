@@ -57,10 +57,10 @@ world_c_python_references:
       establishes a positive empirical delta over direct_with_public_checks.
 
 read_only_dependencies:
-  - path: experiments/woland/02_WOLAND_RETINUE_GATES_AND_TEAMWORK.md
+  - path: experiments/anomalon/woland/02_WOLAND_RETINUE_GATES_AND_TEAMWORK.md
     owner: woland
     role: "PFP-IG-05..10 and cogwar_shield.py gate documentation"
-  - path: experiments/woland/03_WOLAND_RESEARCH_PROVIDERS_AND_DIGESTION.md
+  - path: experiments/anomalon/woland/03_WOLAND_RESEARCH_PROVIDERS_AND_DIGESTION.md
     owner: woland
     role: "Intelligence digestion and provider mediation reference"
   - path: experiments/pfp/ops/adversary/domain/intergates/cogwar_shield.py

@@ -33,7 +33,7 @@ from operads.infrastructure.typed_contract_compiler import (
 )
 
 REPO = next(
-    path for path in Path(__file__).resolve().parents if (path / "pyproject.toml").is_file()
+    path for path in Path(__file__).resolve().parents if (path / "operads" / "canon" / "operad_canon.json").is_file()
 )
 
 

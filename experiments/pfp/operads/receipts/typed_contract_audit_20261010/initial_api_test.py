@@ -4,11 +4,11 @@ from dataclasses import replace
 from pathlib import Path
 
 from operations.domain.rop.result import Ok
-from workflows_agents_skills.application.typed_contract_audit import (
+from operads.application.typed_contract_audit import (
     audit_typed_contracts,
 )
-from workflows_agents_skills.domain.anti_skills import AntiSkillSubjectV1
-from workflows_agents_skills.infrastructure.typed_contract_compiler import (
+from operads.domain.anti_skills import AntiSkillSubjectV1
+from operads.infrastructure.typed_contract_compiler import (
     compile_typed_contracts,
 )
 

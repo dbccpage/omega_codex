@@ -13,7 +13,7 @@ use crate::datum::Datum;
 
 use super::layer678::as_map;
 use super::reading::{integers, object};
-use super::{no_reply, refused, typed_refusal, Checks, Family, Run, Stop, Verdict};
+use super::{no_reply, refused, sha256_hex, typed_refusal, Checks, Family, Run, Stop, Verdict};
 
 pub const FAMILY: Family = Family {
     workflow: "WF51",
@@ -359,9 +359,28 @@ fn walk(run: &mut Run, checks: &mut Checks) -> Result<Verdict, Stop> {
         if !checks.record("no_root_in_open_branches", all_nonzero, &open_datum) {
             return Ok(refused("MISSED_ROOT_IN_OPEN_BRANCH", Datum::Map(base_detail())));
         }
+        let mut detail = base_detail();
+        if all_nonzero && !retest {
+            if let Some(hidden) = hidden_root_branch(&coeffs, &branches, &closed) {
+                if ledger_requested(run.task) {
+                    detail.insert(
+                        "ledger_failures".to_owned(),
+                        Datum::List(vec![Datum::map([
+                            ("failure_id", Datum::text(format!("branch_drop:{hidden}"))),
+                            ("failure_class", Datum::from("BRANCH_DROP_EXHAUSTION")),
+                            ("ddc_trace", Datum::from("CRM")),
+                            (
+                                "evidence_sha256",
+                                Datum::text(sha256_hex(&format!("{hidden}:{coeffs:?}"))),
+                            ),
+                        ])]),
+                    );
+                }
+            }
+        }
         return Ok(typed_refusal(
             "NO_ROOT_IN_OPEN_BRANCHES",
-            Datum::Map(base_detail()),
+            Datum::Map(detail),
         ));
     }
 
@@ -383,4 +402,24 @@ fn walk(run: &mut Run, checks: &mut Checks) -> Result<Verdict, Stop> {
     let mut detail = base_detail();
     detail.insert("root".to_owned(), Datum::Int(root));
     Ok(checks.judge("ROOT_CERTIFIED", Datum::Map(detail)))
+}
+
+fn ledger_requested(task: &Datum) -> bool {
+    task.get("ledger_path")
+        .and_then(Datum::as_text)
+        .is_some_and(|path| !path.is_empty())
+}
+
+/// A closed branch that still contains an integer root. Retest was not spent there.
+fn hidden_root_branch(
+    coeffs: &[BigInt],
+    branches: &BTreeMap<String, (i64, i64)>,
+    closed: &BTreeSet<&str>,
+) -> Option<String> {
+    closed.iter().find_map(|branch| {
+        let (lo, hi) = branches[*branch];
+        (lo..=hi)
+            .any(|x| poly(coeffs, &BigInt::from(x)).is_zero())
+            .then(|| (*branch).to_owned())
+    })
 }

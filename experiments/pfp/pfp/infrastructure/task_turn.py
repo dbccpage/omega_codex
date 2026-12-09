@@ -240,7 +240,9 @@ def complete_task_turn(  # noqa: PLR0915
         except ValueError:
             pass
 
-    if not checked["schema_valid"] or verdict.disposition == cf.HOLD:
+    # A failed checker refuses the turn on its own receipt. Immune HOLD is only
+    # the corroborated two-signal case; Signal 2 alone stays diagnostic.
+    if host_failed or verdict.disposition == cf.HOLD:
         raise PfpTurnRefusal(checked, candidate=candidate, budget_receipt=receipt)
     answer = checked["answer"]
     if type(answer) is str:

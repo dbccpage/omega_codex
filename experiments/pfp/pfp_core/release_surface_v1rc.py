@@ -552,7 +552,7 @@ def live_campaign_status() -> str:
     if len(manifest) != 64 or not cap.isdigit():
         return "BLOCKED: WholeRunBudget manifest digest is absent"
     if int(cap) > CAMPAIGN_CAP_MICROUSD:
-        return "BLOCKED: campaign cap exceeds USD 5.00"
+        return "BLOCKED: campaign cap exceeds the USD 5 ceiling"
     return "READY"
 
 
