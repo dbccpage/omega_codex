@@ -788,9 +788,9 @@ The proposed C2 row-quotient dichotomy fails even for the dephased order-six Fou
 
 Lean types the open order-three clock symmetry obligation and shows on declared Terms that it yields q6ResidualPoly > 0 under Sun Theorem 8.2 (stays OPEN). `HasOrderThreeClockSymmetry`, `OrderThreeTripleSymmetry`, `residualF_pos_of_order_three_symmetry`. [QuantGapTriples.lean](../../../../fm/lean/Math/MUB/QuantGapTriples.lean)
 
-Lean establishes C0 orthogonality of traceless diagonal subspaces, row-norm 5 for any unbiased quadratic solution, and the exact cubic gap 120 - sum lambda_i^3 = sum (5 - lambda_i)(lambda_i + 1)^2 >= 0; abstract D_0,D_1,D_2 in X^perp countermodels block projection-only closure, leaving torus feasibility (|z|=|A^* z|=|B^* z|=1) open without classification. `IsUnbiasedQuadMatrix`, `mub_diag_orthogonality`, `diag_sq_eq_five_of_quad_matrix`, `cubic_trace_gap_identity`. [OneRayQuadBridge.lean](../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean)
+Lean proves C0 orthogonality of traceless diagonal subspaces, row-norm 5 for any unbiased quadratic solution, and the exact cubic gap 120 - sum lambda_i^3 = sum (5 - lambda_i)(lambda_i + 1)^2 >= 0; abstract D_0,D_1,D_2 in X^perp countermodels block projection-only closure, leaving torus feasibility (|z|=|A^* z|=|B^* z|=1) open without classification. `IsUnbiasedQuadMatrix`, `mub_diag_orthogonality`, `diag_sq_eq_five_of_quad_matrix`, `cubic_trace_gap_identity`. [OneRayQuadBridge.lean](../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean)
 
-**Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md) · [QuantGapTriples.lean](../../../../fm/lean/Math/MUB/QuantGapTriples.lean) · [mub_gap_identities.rs](code/src/mub_gap_identities.rs) · [slice_C_stall.md](quantitative-gap/slice_C_stall.md) · [one_ray_quad_report.md](quantitative-gap/one_ray_quad_report.md) · [OneRayQuadBridge.lean](../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean)
+**Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md) · [QuantGapTriples.lean](../../../../fm/lean/Math/MUB/QuantGapTriples.lean) · [mub_gap_identities.rs](code/src/mub_gap_identities.rs) · [slice_C_stall.md](quantitative-gap/slice_C_stall.md) · [one_ray_quad_report.md](quantitative-gap/one_ray_quad_report.md) · [OneRayQuadBridge.lean](../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean) · [fugu_q6_symmetry_2026_12_09.md](docs/fugu_q6_symmetry_2026_12_09.md)
 
 ## Q6-BOUND
 
@@ -820,11 +820,35 @@ Return a violating tuple in the original measurement ordering
 
 **Dependencies** All listed terms. [Q6-BOUND](#q6-bound)
 
-Given a retained deviation above twice q6Eta, sound enclosures of width at most q6Eta/2 suffice for the finite selector to return a violating index. Shared heightTerms helpers feed both ExactTripleClockTerms and quadratic-matrix bridges without duplicating witness assembly. `selectWitnessIndex`, `selectWitnessIndex_some`, `selectWitnessIndex_sound`, `exists_gt_two_eta_of_heightTerms`, `q6_global_gap_witness_of_heightTerms`, `Q6WitnessTerms`, `q6_global_gap_witness`, `q6_global_gap_witness_of_clock`. [QuantGapWitness.lean](../../../../fm/lean/Math/MUB/QuantGapWitness.lean)
+Given a retained deviation above twice q6Eta, sound enclosures of width at most q6Eta suffice for the finite selector to return a violating index. The global existence theorem takes both fields of ExactTripleClockTerms and uses positivity to construct the height witness. `selectWitnessIndex`, `selectWitnessIndex_some`, `selectWitnessIndex_sound`, `Q6WitnessTerms`, `q6_global_gap_witness`, `q6_global_gap_witness_of_clock`. [QuantGapWitness.lean](../../../../fm/lean/Math/MUB/QuantGapWitness.lean)
 
-Lean establishes the exact equivalence between IsUnbiasedQuadMatrix ![1,A,B] X and a common unbiased unit vector, and composes ¬∃X IsUnbiasedQuadMatrix directly through QuantGapHeightProof and finite selectWitnessIndex to GlobalGapWitness q6Eta without an ExactTripleClockTerms hypothesis. `IsUnbiasedQuadMatrix`, `isUnbiasedQuadMatrix_iff_common_ray`, `q6ResidualPoly_pos_of_no_quad_matrix`, `exists_gt_two_eta_of_no_quad_matrix`, `q6_global_gap_witness_of_no_quad_matrix`, `q6_select_witness_of_no_quad_matrix`. [OneRayQuadBridge.lean](../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean)
+Lean proves the exact equivalence between IsUnbiasedQuadMatrix ![1,A,B] X and a common unbiased unit vector, and composes ¬∃X IsUnbiasedQuadMatrix directly through QuantGapHeightProof to GlobalGapWitness q6Eta independently of ExactTripleClockTerms. `IsUnbiasedQuadMatrix`, `isUnbiasedQuadMatrix_iff_common_ray`, `q6ResidualPoly_pos_of_no_quad_matrix`, `q6_global_gap_witness_of_no_quad_matrix`. [OneRayQuadBridge.lean](../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean)
 
 **Evidence** [proof.md](quantitative-gap/proof.md) · [README.md](quantitative-gap/README.md) · [QuantGapWitness.lean](../../../../fm/lean/Math/MUB/QuantGapWitness.lean) · [QuantGapHeightProof.lean](../../../../fm/lean/Math/MUB/QuantGapHeightProof.lean) · [one_ray_quad_report.md](quantitative-gap/one_ray_quad_report.md) · [OneRayQuadBridge.lean](../../../../fm/lean/Math/MUB/OneRayQuadBridge.lean)
+
+## LIT-YEAR-2025-12-08
+
+Trailing-year literature on MUB(6) and the closely related mathematics, 2025-12-08 through 2026-12-08
+
+**Status** `RECORDED`.
+
+**Holds On (Terms)** Search window 2025-12-08 through 2026-12-08, wider than the October–December 2026 radar. · Each kept hit is a legally copyable file under docs or a citation with a stated no-copy reason. · A published claim that N(6)=3, including OpenAI and Jaswal, stays a citation on this node.
+
+RECORDED citation inventory. GOAL-N6-EQ-3 stays TARGET. Q6-SYMMETRY stays OPEN. Q6-TRIPLES and FOURIER-TRIPLE-CLASS stay IMPORTED. GOAL-GLOBAL-GAP, Q6-BOUND, and Q6-WITNESS stay PROVED_WITH_IMPORTED_RESULTS.
+
+**Evidence** [literature_year_2025-12-08_to_2026-12-08.md](docs/literature_year_2025-12-08_to_2026-12-08.md) · [External receipt 1](https://arxiv.org/abs/2611.06917) · [External receipt 2](https://arxiv.org/abs/2608.18053) · [External receipt 3](https://arxiv.org/abs/2611.19809) · [External receipt 4](https://arxiv.org/abs/2611.21188) · [External receipt 5](https://arxiv.org/abs/2610.12180) · [External receipt 6](https://arxiv.org/abs/2609.40311) · [External receipt 7](https://arxiv.org/abs/2610.33207) · [External receipt 8](https://arxiv.org/abs/2607.10615) · [External receipt 9](https://arxiv.org/abs/2606.13903) · [External receipt 10](https://arxiv.org/abs/2604.02234) · [External receipt 11](https://arxiv.org/abs/2607.11800) · [External receipt 12](https://arxiv.org/abs/2610.17170) · [External receipt 13](https://doi.org/10.83295/dgrj-mhcp) · [External receipt 14](https://doi.org/10.5281/zenodo.23991330) · [External receipt 15](https://doi.org/10.5281/zenodo.23991124) · [External receipt 16](https://doi.org/10.5281/zenodo.23051061) · [External receipt 17](https://doi.org/10.5281/zenodo.23255857) · [External receipt 18](https://doi.org/10.5281/zenodo.23255816) · [External receipt 19](https://doi.org/10.1007/s10801-026-01506-x) · [External receipt 20](https://doi.org/10.5281/zenodo.23111923) · [External receipt 21](https://doi.org/10.5281/zenodo.20670933) · [External receipt 22](https://doi.org/10.2478/qic-2026-0010) · [External receipt 23](https://doi.org/10.83295/ud98-8xkf) · [External receipt 24](https://doi.org/10.5281/zenodo.24296806) · [External receipt 25](https://doi.org/10.5281/zenodo.24803794) · [External receipt 26](https://doi.org/10.2478/qic-2026-0001) · [External receipt 27](https://doi.org/10.22331/q-2026-04-01-2051) · [External receipt 28](https://doi.org/10.5281/zenodo.24659615) · [External receipt 29](https://doi.org/10.5281/zenodo.24771471) · [External receipt 30](https://doi.org/10.54097/q1zz1g24)
+
+## LIB-OMEGA-2026-12-08
+
+Local omega_library pgvector search for the dimension-six quartet question
+
+**Status** `RECORDED`.
+
+**Holds On (Terms)** Fused lexical and semantic search on omega_codex.omega_library.embedding_hnsw returned twelve spans. · The nearest neighbors are OpenAI maximum-number cards and Jaswal triplet cards. Both state a maximum of three. · Those cards are citations. The search result is nonempty.
+
+RECORDED library citation. The OpenAI bound stays imported on the existing graph. The Jaswal route stays deferred. The quant-ph/0406175 span and the SIC/MUB dimension-six span are adjacent constructions.
+
+**Evidence** [omega_library_mub6_2026_12_08.md](docs/omega_library_mub6_2026_12_08.md)
 
 ## Supporting Fourier results
 
