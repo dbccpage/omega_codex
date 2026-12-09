@@ -1,0 +1,1 @@
+Status: CONSOLIDATED INTO 010_theory_of_finite_quantum_mechanics
