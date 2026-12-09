@@ -45,6 +45,7 @@ from workflows.wf20_derivation_loop_with_lift_grants.pilots.relational_spacetime
 from workflows.wf20_derivation_loop_with_lift_grants.pilots.relational_spacetime.tasks import SOURCE
 from workflows.wf20_derivation_loop_with_lift_grants.pilots.relational_spacetime.tasks import STAGES
 from workflows.wf20_derivation_loop_with_lift_grants.pilots.relational_spacetime.tasks import TEMPLATE
+from workflows.wf20_derivation_loop_with_lift_grants.pilots.relational_spacetime.tasks import template_file
 from workflows.wf20_derivation_loop_with_lift_grants.pilots.relational_spacetime.tasks import load
 from workflows.wf20_derivation_loop_with_lift_grants.pilots.relational_spacetime.tasks import prompt_container
 from workflows.wf20_derivation_loop_with_lift_grants.pilots.relational_spacetime.tasks import proposal_body
@@ -294,7 +295,7 @@ def prepare():
             source_obligations=row["obligations"],
         )
         write_once(folder / "seed.yaml", yaml.safe_dump(seed, sort_keys=False).encode())
-        write_once(folder / "prompt_template.yaml", (ROOT / TEMPLATE).read_bytes())
+        write_once(folder / "prompt_template.yaml", template_file().read_bytes())
         write_once(
             folder / "p_star.yaml",
             yaml.safe_dump(

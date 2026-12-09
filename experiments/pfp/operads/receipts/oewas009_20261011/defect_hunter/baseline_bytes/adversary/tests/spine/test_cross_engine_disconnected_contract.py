@@ -11,7 +11,7 @@ from adversary.infrastructure.estates.oewas_anti_skill import OewasAntiSkillAdap
 from adversary.runtime import build_adversary_swarm
 from adversary.use_cases.base_swarm.specializations import RESEARCH_PROFILE_V01
 from adversary.use_cases.base_swarm.adversary_swarm import AdversarySwarm
-from workflows_agents_skills.domain.anti_skills.anti_skill_v2 import AntiSkillSubjectV1
+from operads.domain.anti_skills.anti_skill_v2 import AntiSkillSubjectV1
 
 
 @pytest.fixture

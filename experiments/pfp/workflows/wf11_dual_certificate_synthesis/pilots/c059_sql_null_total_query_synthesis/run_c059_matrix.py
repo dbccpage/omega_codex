@@ -22,7 +22,7 @@ import sys
 from .judge_packet.exact_checker import (
     verify_candidate,
 )
-from .judge_packet.generate_cases import (
+from .generate_cases import (
     create_sample_dbs,
 )
 from .judge_packet.independent_checker import (

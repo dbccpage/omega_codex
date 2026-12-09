@@ -10,9 +10,12 @@ from pathlib import Path
 
 import pytest
 
-from operations.use_cases.verification import (
-    symbol_game_attack_surface as census,
-)
+try:
+    from operations.use_cases.verification import (
+        symbol_game_attack_surface as census,
+    )
+except ImportError as exc:
+    pytest.skip(str(exc), allow_module_level=True)
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 

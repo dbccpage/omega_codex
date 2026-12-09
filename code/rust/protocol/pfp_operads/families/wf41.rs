@@ -4,7 +4,7 @@
 //! AuthorityEffect: None.
 //! Contract: urn:pfp-operads:families-wf41:v1
 
-use std::collections::BTreeSet;
+use std::collections::{BTreeMap, BTreeSet};
 
 use crate::datum::Datum;
 
@@ -221,16 +221,67 @@ fn walk(run: &mut Run, checks: &mut Checks) -> Result<Verdict, Stop> {
         .iter()
         .map(|c| c.expected.len().saturating_sub(1))
         .collect();
-    let detail = Datum::map([
-        ("rule", Datum::text(det_rule.id)),
+    let mut detail = BTreeMap::from([
+        ("rule".to_owned(), Datum::text(det_rule.id.clone())),
         (
-            "self_panel",
+            "self_panel".to_owned(),
             Datum::map([
                 ("size", Datum::from(clean.len())),
                 ("distinct_degrees", Datum::from(distinct_degrees.len())),
             ]),
         ),
     ]);
-    Ok(checks.judge("DETECTOR_ADMITTED", detail))
+    if checks.certified() && ledger_requested(run.task) && !pos.is_empty() && !neg.is_empty() {
+        detail.insert(
+            "ledger_chain".to_owned(),
+            detector_chain(&det_rule, &pos, &neg),
+        );
+    }
+    Ok(checks.judge("DETECTOR_ADMITTED", Datum::Map(detail)))
+}
+
+fn ledger_requested(task: &Datum) -> bool {
+    task.get("ledger_path")
+        .and_then(Datum::as_text)
+        .is_some_and(|path| !path.is_empty())
+}
+
+/// One positive witness, then the admitted detector scored on the silent negatives.
+fn detector_chain(rule: &super::immune_port::Rule, pos: &[&str], neg: &[&str]) -> Datum {
+    let failure_id = format!("positive:{}", sha256_hex(pos[0]));
+    let held_out = Datum::List(
+        neg.iter()
+            .enumerate()
+            .map(|(index, _)| Datum::text(format!("negative:{index}")))
+            .collect(),
+    );
+    Datum::List(vec![
+        Datum::map([
+            ("kind", Datum::from("failure")),
+            ("id", Datum::text(failure_id.clone())),
+            ("failure_class", Datum::from("CounterfeitExactness")),
+            ("ddc_trace", Datum::from("CRM")),
+            ("evidence_sha256", Datum::text(sha256_hex(pos[0]))),
+        ]),
+        Datum::map([
+            ("kind", Datum::from("candidate")),
+            ("id", Datum::text(rule.id.clone())),
+            ("capability_kind", Datum::from("antibody")),
+            ("constraint", Datum::text(rule.pattern.clone())),
+            ("derived_from", Datum::List(vec![Datum::text(failure_id)])),
+        ]),
+        Datum::map([
+            ("kind", Datum::from("trial")),
+            ("candidate", Datum::text(rule.id.clone())),
+            ("held_out", held_out),
+            ("baseline_correct", Datum::from(0i64)),
+            ("treated_correct", Datum::from(neg.len() as i64)),
+            ("clean_panel_hits", Datum::from(0i64)),
+        ]),
+        Datum::map([
+            ("kind", Datum::from("admission")),
+            ("candidate", Datum::text(rule.id.clone())),
+        ]),
+    ])
 }
 

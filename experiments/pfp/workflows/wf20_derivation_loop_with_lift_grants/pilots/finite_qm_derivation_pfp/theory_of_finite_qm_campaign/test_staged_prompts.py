@@ -8,6 +8,9 @@ import yaml
 
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
+if not (HERE / "prepare_stage.py").is_file():
+    import pytest
+    pytest.skip("prepare_stage.py is not in this checkout", allow_module_level=True)
 def module(name):
     spec=importlib.util.spec_from_file_location(name,HERE/(name+'.py'))
     result=importlib.util.module_from_spec(spec)

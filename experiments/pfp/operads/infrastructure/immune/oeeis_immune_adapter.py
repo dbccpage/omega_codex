@@ -67,9 +67,15 @@ class OeeisImmuneAdapter:
         quorum_gate: AllostericConsensusGate | None = None,
     ) -> None:
         self._self_panel = tuple(self_panel)
-        self._quorum_gate = (
-            quorum_gate if quorum_gate is not None else NativeAllostericConsensusGate()
-        )
+        # The native allosteric binary is only required for a quorum verdict.
+        # Building it in __init__ refused two-signal danger checks when the
+        # host executable was absent.
+        self._quorum_gate = quorum_gate
+
+    def _quorum(self) -> AllostericConsensusGate:
+        if self._quorum_gate is None:
+            self._quorum_gate = NativeAllostericConsensusGate()
+        return self._quorum_gate
 
     def danger_verdict(
         self,
@@ -113,7 +119,7 @@ class OeeisImmuneAdapter:
                 )
             signals[reading.sensor_id] = reading.value
         try:
-            decision = self._quorum_gate.evaluate_quorum(signals)
+            decision = self._quorum().evaluate_quorum(signals)
         except AllosteryRefusal as exc:
             raise ImmuneEvidenceRefusal(exc.code, exc.detail) from exc
         return ImmuneVerdict(

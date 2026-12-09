@@ -121,4 +121,7 @@ class OeopAntiSkillAdapter:
         return run_probe(self.estate, self.port, self.adapter_id, body)
 
 
-__all__ = ["OeopAntiSkillAdapter"]
+# Receipt snapshots still import the historical class name.
+OewasAntiSkillAdapter = OeopAntiSkillAdapter
+
+__all__ = ["OeopAntiSkillAdapter", "OewasAntiSkillAdapter"]

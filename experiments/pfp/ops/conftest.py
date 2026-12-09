@@ -96,7 +96,10 @@ class _MssnSnSymgamAliasFinder(MetaPathFinder):
                 target_name = f"workflows.wf23_judge_packet_custody_audit.pilots.judge_packet_audit{sub[len('.judge_audit'):]}"
             else:
                 target_name = f"{self._PREFIX_NEW}{sub}"
-            target_mod = importlib.import_module(target_name)
+            try:
+                target_mod = importlib.import_module(target_name)
+            except ModuleNotFoundError:
+                return None
             return ModuleSpec(
                 fullname,
                 _AliasLoader(target_mod),

@@ -7,13 +7,12 @@ from __future__ import annotations
 
 from typing import Any
 
-import yaml
-
 
 def mapping_from_yaml_text(content: str | None) -> dict[str, Any]:
     """Parse one YAML mapping. Empty or non-mapping text is an empty mapping."""
     if not content:
         return {}
+    import yaml
     data = yaml.safe_load(content)
     if isinstance(data, dict):
         return data

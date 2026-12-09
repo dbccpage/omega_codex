@@ -22,10 +22,13 @@ import random
 import unittest
 from pathlib import Path
 
+import pytest
+
 _EDU_ROOT = next(
-    p / "education"
-    for p in Path(__file__).resolve().parents
-    if (p / "education/documentation/014_normal_forms").is_dir()
+    base
+    for parent in Path(__file__).resolve().parents
+    for base in (parent / "education", parent / "ops" / "education")
+    if (base / "documentation" / "014_normal_forms").is_dir()
 )
 _CANDIDATE_DIRS = [
     _EDU_ROOT / "documentation" / "014_normal_forms" / "demos",
@@ -85,6 +88,12 @@ def _load_module(path: Path, module_name: str):
     return mod
 
 
+if not _CERT_EVALUATOR_PATH.is_file() or not _FRESH_EVALUATOR_PATH.is_file():
+    pytest.skip(
+        "normal-forms certificate evaluators are not in this checkout: "
+        f"{_CERT_EVALUATOR_PATH}; {_FRESH_EVALUATOR_PATH}",
+        allow_module_level=True,
+    )
 cert_mod = _load_module(_CERT_EVALUATOR_PATH, "cert_eval_module")
 fresh_mod = _load_module(_FRESH_EVALUATOR_PATH, "fresh_eval_module")
 

@@ -11,18 +11,16 @@
   ======================  =========================  ===========================
   no                      no                         PASS
   yes                     no                         DIAGNOSTIC_OR_NORMALIZE
-  no                      yes                        HOLD_OR_REPAIR (host refusal)
+  no                      yes                        DIAGNOSTIC_OR_NORMALIZE
+                                                     (Signal 2 alone; not a hold)
   yes                     yes, independent           HOLD_OR_REPAIR (activation)
-  yes                     yes, collapsed             HOLD_OR_REPAIR (host refusal) +
+  yes                     yes, collapsed             DIAGNOSTIC_OR_NORMALIZE +
                                                      the refusal code recorded
   ======================  =========================  ===========================
 
-  The disposition is monotone in Signal 2: an allowlisted host failure holds
-  the candidate whatever Signal 1 says. A Signal 1 match that cannot be
-  separated from the host evidence only loses its own activation credit; it
-  never downgrades the host's refusal. (Before 2026-11-11 the collapsed row
-  returned DIAGNOSTIC_OR_NORMALIZE, so adding a rule could release a candidate
-  that the host check alone would hold.)
+  ``HOLD_OR_REPAIR`` requires an independent Signal 1 match. Signal 2 alone
+  stays diagnostic and does not lock down. A collapsed pair records the
+  independence refusal and does not hold.
 
   Signal 2 counts only when its observer is in ``HOST_OBSERVERS``; a danger
   signal from any other producer (a model name, ``MODEL``, a detector) is
@@ -145,7 +143,34 @@ def decide(matches: list[Signal1Match], danger: Signal2Danger | None,
         danger_score = (defects, 1)
         threshold = (1, 2)
         rule_ids = [m.detector_id for m in matches]
-        res = immune_host.decide(rule_ids, danger_score, threshold)
+        proof_matches = None
+        proof_danger = None
+        proof_context = None
+        if matches and danger is not None:
+            proof_matches = [
+                {
+                    "epitope_name": item.epitope_name,
+                    "pattern_matched": item.pattern_matched,
+                    "offset": item.offset,
+                }
+                for item in matches
+            ]
+            proof_danger = {
+                "danger_type": danger.danger_type,
+                "observer_id": danger.observer_id,
+                "evidence_digest": danger.evidence_digest,
+                "defect_count": danger.defect_count,
+                "evidence_spans": [[span[0], span[1]] for span in danger.evidence_spans],
+            }
+            proof_context = {
+                "detector_id": MATCHER_ID,
+                "detector_predicates": [],
+                "offsets_are_content": True,
+            }
+        proof = {}
+        if proof_matches is not None:
+            proof = {"matches": proof_matches, "danger": proof_danger, "context": proof_context}
+        res = immune_host.decide(rule_ids, danger_score, threshold, **proof)
         status = res['status']
         disposition_text = res['disposition']
 
@@ -155,15 +180,22 @@ def decide(matches: list[Signal1Match], danger: Signal2Danger | None,
         return Decision(status or DIAGNOSTIC, disposition_text or 'rule match without host danger: diagnostic only',
                         matches)
     if not matches:
-        return Decision(status or HOLD, f'host predicate refusal: {danger.danger_type} by {danger.observer_id}')
+        return Decision(
+            DIAGNOSTIC,
+            f'Signal 2 alone is diagnostic: {danger.danger_type} by {danger.observer_id}',
+            matches,
+            'TWO_SIGNAL_COLLAPSE',
+        )
 
     try:
         basis = assert_signals_independent(matches, danger, detector_id=MATCHER_ID,
                                            detector_predicates=frozenset(), offsets_are_content=True)
     except SignalIndependenceRefusal as err:
-        return Decision(HOLD, f'host predicate refusal: {danger.danger_type} by {danger.observer_id}; '
-                              f'Signal 1 adds no independent activation: {err.detail}', matches, err.code)
-    return Decision(status or HOLD, basis, matches)
+        return Decision(DIAGNOSTIC, f'Signal 1 is not independent of {danger.danger_type} by {danger.observer_id}: '
+                                    f'{err.detail}', matches, err.code)
+    if status == HOLD or status is None:
+        return Decision(HOLD, basis, matches)
+    return Decision(status, disposition_text or basis, matches)
 
 
 class AntibodyRegistry:

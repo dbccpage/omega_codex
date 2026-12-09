@@ -247,10 +247,80 @@ fn walk(run: &mut Run, checks: &mut Checks) -> Result<Verdict, Stop> {
         &Datum::text(format!("{acc_rules}-{acc_base}")),
     );
 
-    let detail = Datum::map([
-        ("gain", Datum::from(acc_rules - acc_base)),
-        ("held_out", Datum::from(held.len())),
-        ("rules", status_datum),
+    let mut detail = BTreeMap::from([
+        ("gain".to_owned(), Datum::from(acc_rules - acc_base)),
+        ("held_out".to_owned(), Datum::from(held.len())),
+        ("rules".to_owned(), status_datum),
     ]);
-    Ok(checks.judge("RULES_TRANSFER", detail))
+    if checks.certified() && ledger_requested(run.task) {
+        detail.insert(
+            "ledger_chain".to_owned(),
+            transfer_chain(&train, &held, &final_compiled, acc_base, acc_rules),
+        );
+    }
+    Ok(checks.judge("RULES_TRANSFER", Datum::Map(detail)))
+}
+
+fn ledger_requested(task: &Datum) -> bool {
+    task.get("ledger_path")
+        .and_then(Datum::as_text)
+        .is_some_and(|path| !path.is_empty())
+}
+
+/// Failures the rules were taken from, then each admitted rule, its held-out
+/// score, and the admission of that score. Counts are the host's set-level gain.
+fn transfer_chain(
+    train: &[Failure],
+    held: &[Failure],
+    admitted: &[(Rule, Pattern)],
+    baseline: i64,
+    treated: i64,
+) -> Datum {
+    let mut chain = Vec::new();
+    for item in train {
+        chain.push(Datum::map([
+            ("kind", Datum::from("failure")),
+            ("id", Datum::text(item.id.clone())),
+            ("failure_class", Datum::from("StructuralNonFit")),
+            ("ddc_trace", Datum::from("CRM")),
+            ("evidence_sha256", Datum::text(sha256_hex(item.case.text))),
+        ]));
+    }
+    let derived = Datum::List(
+        train
+            .iter()
+            .map(|item| Datum::text(item.id.clone()))
+            .collect(),
+    );
+    let held_out = Datum::List(
+        held.iter()
+            .map(|item| Datum::text(item.id.clone()))
+            .collect(),
+    );
+    for (rule, _) in admitted {
+        chain.push(Datum::map([
+            ("kind", Datum::from("candidate")),
+            ("id", Datum::text(rule.id.clone())),
+            ("capability_kind", Datum::from("antibody")),
+            ("constraint", Datum::text(rule.pattern.clone())),
+            ("derived_from", derived.clone()),
+        ]));
+    }
+    for (rule, _) in admitted {
+        chain.push(Datum::map([
+            ("kind", Datum::from("trial")),
+            ("candidate", Datum::text(rule.id.clone())),
+            ("held_out", held_out.clone()),
+            ("baseline_correct", Datum::from(baseline)),
+            ("treated_correct", Datum::from(treated)),
+            ("clean_panel_hits", Datum::from(0i64)),
+        ]));
+    }
+    for (rule, _) in admitted {
+        chain.push(Datum::map([
+            ("kind", Datum::from("admission")),
+            ("candidate", Datum::text(rule.id.clone())),
+        ]));
+    }
+    Datum::List(chain)
 }

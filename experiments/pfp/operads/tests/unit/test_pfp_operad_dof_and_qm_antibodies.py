@@ -53,12 +53,20 @@ from operads.infrastructure.parser.prompt_hierarchy_loader import (
 def _find_repo_root() -> Path:
     current = Path(__file__).resolve().parent
     for parent in [current, *current.parents]:
-        if (parent / ".agents").is_dir() and (parent / "pyproject.toml").is_file():
+        if (parent / "operads" / "antibodies" / "specs").is_dir():
             return parent
     raise RuntimeError("Could not find repository root")
 
 
+def _find_git_root() -> Path:
+    for parent in Path(__file__).resolve().parents:
+        if (parent / ".git").exists() and (parent / "code" / "rust").is_dir():
+            return parent
+    raise RuntimeError("Could not find the git root that holds code/rust")
+
+
 REPO = _find_repo_root()
+GIT = _find_git_root()
 
 
 @pytest.mark.parametrize(
@@ -70,8 +78,8 @@ REPO = _find_repo_root()
     ],
 )
 def test_qm_dfm_antibody_candidates_have_deciding_controls_and_native_bindings(filename: str) -> None:
-    source = REPO / ".agents/antibodies" / filename
-    projection = REPO / ".agents/antibodies/specs" / filename
+    source = REPO / "operads/antibodies" / filename
+    projection = REPO / "operads/antibodies/specs" / filename
     assert source.is_file(), f"Missing antibody file {source}"
     assert projection.is_file(), f"Missing antibody spec projection {projection}"
     assert source.read_bytes() == projection.read_bytes()
@@ -91,11 +99,11 @@ def test_qm_dfm_antibody_candidates_have_deciding_controls_and_native_bindings(f
     assert not trigger.search(spec["repaired_invariant_fixture"])
     assert not trigger.search(spec["benign_control_fixture"])
 
-    native = (REPO / spec["native_test_binding"]).read_text(encoding="utf-8")
+    native = (GIT / spec["native_test_binding"]).read_text(encoding="utf-8")
     for name in spec["harmful_control_tests"] + spec["benign_control_tests"]:
         assert re.search(r"fn\s+" + re.escape(name) + r"\s*\(", native)
 
-    impl_text = (REPO / spec["implementation_binding"]).read_text(encoding="utf-8")
+    impl_text = (GIT / spec["implementation_binding"]).read_text(encoding="utf-8")
     assert not trigger.search(impl_text)
 
 
@@ -837,11 +845,11 @@ def test_stage5_to_7_code_and_proof_witness_slots_bind_to_rust_and_lean4_modules
     binding = load_coupled_native_rust_and_lean4_witnesses(REPO)
     assert (
         binding.rust_module_relpath
-        == "engine/crates_rs/core_symbol_game/src/coupled_relational_operad.rs"
+        == "ops/engine/crates_rs/core_symbol_game/src/coupled_relational_operad.rs"
     )
     assert (
         binding.rust_test_relpath
-        == "engine/crates_rs/tests/core_symbol_game/coupled_relational_operad.rs"
+        == "ops/engine/crates_rs/tests/core_symbol_game/coupled_relational_operad.rs"
     )
     assert binding.rust_runtime_action == "coupled_relational_operad_verify"
     assert (
@@ -850,7 +858,7 @@ def test_stage5_to_7_code_and_proof_witness_slots_bind_to_rust_and_lean4_modules
     )
     assert (
         binding.lean4_module_relpath
-        == "lean4/quantum_mechanics/CoupledRelationalProjectors.lean"
+        == "atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/lean4/CoupledRelationalProjectors.lean"
     )
     assert binding.lean4_theorem_names == (
         "stage1_survivor_tower_and_retraction_eq",
@@ -886,7 +894,7 @@ def test_stage5_to_7_code_and_proof_witness_slots_bind_to_rust_and_lean4_modules
         nb = payload["native_witness_binding"]
         assert nb["rust_module"] == binding.rust_module_relpath
         assert nb["rust_runtime_action"] == "coupled_relational_operad_verify"
-        assert nb["lean4_module"] == "lean4/quantum_mechanics/CoupledRelationalProjectors.lean"
+        assert nb["lean4_module"] == binding.lean4_module_relpath
         assert nb["lean4_theorem"] == expected_thm
         assert payload["code_witness"] == payload["proof_witness"]
 

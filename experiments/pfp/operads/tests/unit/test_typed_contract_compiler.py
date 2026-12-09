@@ -29,7 +29,7 @@ from operads.infrastructure.typed_contract_compiler import (
     compile_typed_contracts,
 )
 
-ROOT = next(p for p in Path(__file__).resolve().parents if (p / "pyproject.toml").is_file())
+ROOT = next(p for p in Path(__file__).resolve().parents if (p / "operads" / "canon" / "operad_canon.json").is_file())
 
 
 def test_generated_markdown_exposes_the_typed_signature_to_existing_discovery():

@@ -25,6 +25,25 @@ _REPO_ROOT = Path(__file__).resolve().parent.parent
 _EDU_TREE_REMOVAL = "0aa967c4dfa285495b47da3e15f48575d6980fbf"
 
 
+def _paper_007() -> Path:
+    """Paper 007 now lives under atlas/papers, not experiments/pfp/atlas/archive."""
+    for parent in _REPO_ROOT.parents:
+        candidate = (
+            parent
+            / "atlas"
+            / "papers"
+            / "008_proposal_fidelity_protocol"
+            / "pfp"
+            / "007_pfp_executable_lessons_and_evidence_boundaries"
+        )
+        if candidate.is_dir():
+            return candidate
+    raise RuntimeError("paper 007 tree was not found")
+
+
+_P007 = _paper_007()
+
+
 def _education_blob_text(relative: str) -> str:
     """Return a curriculum file from the commit before it left this worktree."""
     assert not (_REPO_ROOT / relative).exists()
@@ -102,15 +121,7 @@ class TestDeepRouteInventory:
 
     def test_source_inventory_json_route_notebooks_census(self) -> None:
         """Cross-verify route notebook count in archived source inventory JSON."""
-        inventory_path = (
-            _REPO_ROOT
-            / "atlas"
-            / "archive"
-            / "pfp"
-            / "007_pfp_executable_lessons_and_evidence_boundaries"
-            / "docs"
-            / "source_inventory_2026_10_02.json"
-        )
+        inventory_path = _P007 / "docs" / "source_inventory_2026_10_02.json"
         assert inventory_path.exists()
         data = json.loads(inventory_path.read_text(encoding="utf-8"))
 
@@ -381,15 +392,7 @@ class TestLeanReceiptCensus:
 
     def test_axiom_report_declares_twenty_one_entries(self) -> None:
         """Parse axiom_report.txt and confirm 21 declarations (19 axiom-free, 2 with axioms)."""
-        report_path = (
-            _REPO_ROOT
-            / "atlas"
-            / "archive"
-            / "pfp"
-            / "007_pfp_executable_lessons_and_evidence_boundaries"
-            / "lean4"
-            / "axiom_report.txt"
-        )
+        report_path = _P007 / "lean4" / "axiom_report.txt"
         assert report_path.exists()
         text = report_path.read_text(encoding="utf-8")
 
@@ -415,15 +418,7 @@ class TestLeanReceiptCensus:
 
     def test_full_axiom_report_declares_sixty_four_entries(self) -> None:
         """Parse full_axiom_report.txt and confirm 64 package-local declarations."""
-        full_report_path = (
-            _REPO_ROOT
-            / "atlas"
-            / "archive"
-            / "pfp"
-            / "007_pfp_executable_lessons_and_evidence_boundaries"
-            / "lean4"
-            / "full_axiom_report.txt"
-        )
+        full_report_path = _P007 / "lean4" / "full_axiom_report.txt"
         assert full_report_path.exists()
         text = full_report_path.read_text(encoding="utf-8")
 
@@ -446,15 +441,7 @@ class TestLeanReceiptCensus:
 
     def test_release_validation_matches_toolchain_and_census(self) -> None:
         """Inspect release_validation_2026_10_02.json and confirm Lean metadata."""
-        validation_path = (
-            _REPO_ROOT
-            / "atlas"
-            / "archive"
-            / "pfp"
-            / "007_pfp_executable_lessons_and_evidence_boundaries"
-            / "docs"
-            / "release_validation_2026_10_02.json"
-        )
+        validation_path = _P007 / "docs" / "release_validation_2026_10_02.json"
         assert validation_path.exists()
         val_json = json.loads(validation_path.read_text(encoding="utf-8"))
 
@@ -471,15 +458,7 @@ class TestLeanReceiptCensus:
 
     def test_falsification_detects_count_mismatch_or_unapproved_axioms(self) -> None:
         """Falsification control: unexpected declaration counts or unapproved axioms fail."""
-        report_path = (
-            _REPO_ROOT
-            / "atlas"
-            / "archive"
-            / "pfp"
-            / "007_pfp_executable_lessons_and_evidence_boundaries"
-            / "lean4"
-            / "full_axiom_report.txt"
-        )
+        report_path = _P007 / "lean4" / "full_axiom_report.txt"
         text = report_path.read_text(encoding="utf-8")
 
         # Whitelist of allowed axioms

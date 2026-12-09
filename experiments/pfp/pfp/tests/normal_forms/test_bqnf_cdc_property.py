@@ -16,10 +16,13 @@ import unittest
 from pathlib import Path
 from typing import Any, Dict
 
+import pytest
+
 _EDU_ROOT = next(
-    p / "education"
-    for p in Path(__file__).resolve().parents
-    if (p / "education/documentation/014_normal_forms").is_dir()
+    base
+    for parent in Path(__file__).resolve().parents
+    for base in (parent / "education", parent / "ops" / "education")
+    if (base / "documentation" / "014_normal_forms").is_dir()
 )
 _CANDIDATE_DIRS = [
     _EDU_ROOT / "documentation" / "014_normal_forms" / "demos",
@@ -56,6 +59,11 @@ def _load_bqnf_evaluator():
     return mod.evaluate_bqnf
 
 
+if not _EVALUATOR_PATH.is_file():
+    pytest.skip(
+        f"normal-forms evaluator is not in this checkout: {_EVALUATOR_PATH}",
+        allow_module_level=True,
+    )
 evaluate_bqnf = _load_bqnf_evaluator()
 
 

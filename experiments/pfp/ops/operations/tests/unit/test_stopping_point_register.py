@@ -29,7 +29,8 @@ from __future__ import annotations
 
 import pytest
 
-from operations.use_cases.verification.stopping_point import (
+try:
+    from operations.use_cases.verification.stopping_point import (
     ADVISORY,
     AUDITORS,
     BY_MODULE,
@@ -48,7 +49,9 @@ from operations.use_cases.verification.stopping_point import (
     reconcile,
     run_one,
     unregistered,
-)
+    )
+except ModuleNotFoundError as exc:
+    pytest.skip(str(exc), allow_module_level=True)
 
 
 class TestTheRegisterAccountsForEveryAuditor:

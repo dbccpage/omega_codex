@@ -29,9 +29,10 @@ def test_render_keeps_section_sign_from_pandoc_body(tmp_path: Path, monkeypatch)
             env=env,
             check=False,
             text=True,
+            capture_output=True,
         )
-        sys.stdout.write(completed.stdout)
-        sys.stderr.write(completed.stderr)
+        sys.stdout.write(completed.stdout or "")
+        sys.stderr.write(completed.stderr or "")
         assert completed.returncode == 0
         return
     package = Path(__file__).resolve().parents[2]
