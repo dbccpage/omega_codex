@@ -19,14 +19,14 @@ import yaml
 from pydantic import ValidationError
 
 COG_OPS_DIR = pathlib.Path(__file__).resolve().parents[1]
-REPO_ROOT = pathlib.Path(__file__).resolve().parents[4]
+REPO_ROOT = pathlib.Path(__file__).resolve().parents[5]
 MANIFEST_PATH = COG_OPS_DIR / "DECOMPOSITION_MANIFEST.yaml"
 CONTRACTS_PATH = COG_OPS_DIR / "contracts.py"
 
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
-from experiments.anomalon.cog_ops.contracts import (  # noqa: E402
+from experiments.anomalon.moscow.cogops.contracts import (  # noqa: E402
     ALLOWED_CARRIER_CONTEXT_KEYS,
     CogOpsDispatchReceiptV1,
     CogOpsProbeEnvelopeV1,

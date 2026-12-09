@@ -74,8 +74,8 @@ moscow_component_designs:
     location: experiments/anomalon/eis/DESIGN.md
     category: component_design
     summary: "Epistemic Immune System (EIS) design covering ThymusGate, TwoSignalDangerGate, AllostericConsensusGate, DEFENSIVE_LOCKDOWN divergence across 4 implementations, EIS-DEC-01..06, and ImmuneScreenPort adapter alignment."
-  - name: cog_ops/DESIGN.md
-    location: experiments/anomalon/cog_ops/DESIGN.md
+  - name: moscow/cogops/DESIGN.md
+    location: experiments/anomalon/moscow/cogops/DESIGN.md
     category: component_design
     summary: "Cognitive Operations (cog_ops) design covering 4 static probes, 16 CCRIC bureau fixtures, 3 fail-closed omega_wdp adapters, WolandBoutRequestV1 CLI handoff, and Tier 2 scope pending empirical gain."
   - name: operating_system/DESIGN.md
@@ -144,16 +144,16 @@ wave1_decomposition_artifacts:
     location: experiments/anomalon/eis/tests/test_wave1_eis.py
     category: wave1_tests
     summary: "Zero-mock Wave 1 pytest suite verifying eis manifest counts, 4-state TwoSignalDangerGateV1 truth table, ImmuneScreenPort compatibility, and FDP bounds."
-  - name: cog_ops/DECOMPOSITION_MANIFEST.yaml
-    location: experiments/anomalon/cog_ops/DECOMPOSITION_MANIFEST.yaml
+  - name: moscow/cogops/DECOMPOSITION_MANIFEST.yaml
+    location: experiments/anomalon/moscow/cogops/DECOMPOSITION_MANIFEST.yaml
     category: wave1_decomposition_manifest
     summary: "Disjoint Wave 1 Tier 2 decomposition inventory and disposition tags for Topic 6 (cog_ops)."
-  - name: cog_ops/contracts.py
-    location: experiments/anomalon/cog_ops/contracts.py
+  - name: moscow/cogops/contracts.py
+    location: experiments/anomalon/moscow/cogops/contracts.py
     category: wave1_contracts
     summary: "Executable Tier 2 CogOps v0.1 contracts: CogOpsProbeEnvelopeV1, WolandBoutPayloadV1 allowlist projection, EXECUTION_UNAVAILABLE dispatch, and CountermeasureUidBindingV1."
-  - name: cog_ops/tests/test_wave1_cog_ops.py
-    location: experiments/anomalon/cog_ops/tests/test_wave1_cog_ops.py
+  - name: moscow/cogops/tests/test_wave1_cog_ops.py
+    location: experiments/anomalon/moscow/cogops/tests/test_wave1_cog_ops.py
     category: wave1_tests
     summary: "Zero-mock Wave 1 pytest suite verifying cog_ops manifest paths, allowlist filtering, absent-Woland fail-closed dispatch, and UID bijection."
   - name: operating_system/DECOMPOSITION_MANIFEST.yaml

@@ -126,7 +126,7 @@ def test_mandatory_six_negative_and_null_controls_retained() -> None:
 
 
 def test_cross_pillar_c1_contract_gluing() -> None:
-    cog = _load_module("w2_cog_ops_contracts", ANOMALON_DIR / "cog_ops" / "contracts.py")
+    cog = _load_module("w2_cog_ops_contracts", ANOMALON_DIR / "moscow" / "cogops" / "contracts.py")
     wol = _load_module("w2_woland_contracts", ANOMALON_DIR / "moscow" / "woland_v0001" / "contracts.py")
     op = _load_module("w2_operads_contracts", ANOMALON_DIR / "moscow" / "operads" / "contracts.py")
     eis = _load_module("w2_eis_contracts", ANOMALON_DIR / "eis" / "contracts.py")

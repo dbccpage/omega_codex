@@ -32,10 +32,10 @@ owned_woland_note: >-
   by Topic 1 (woland) and consumed only via read_only_dependencies.
 
 owned_cog_ops_paths:
-  - experiments/anomalon/cog_ops/DESIGN.md
-  - experiments/anomalon/cog_ops/DECOMPOSITION_MANIFEST.yaml
-  - experiments/anomalon/cog_ops/contracts.py
-  - experiments/anomalon/cog_ops/tests/test_wave1_cog_ops.py
+  - experiments/anomalon/moscow/cogops/DESIGN.md
+  - experiments/anomalon/moscow/cogops/DECOMPOSITION_MANIFEST.yaml
+  - experiments/anomalon/moscow/cogops/contracts.py
+  - experiments/anomalon/moscow/cogops/tests/test_wave1_cog_ops.py
 
 world_b_rust_owners:
   - path: code/rust/cognitive_warfare
@@ -57,10 +57,10 @@ world_c_python_references:
       establishes a positive empirical delta over direct_with_public_checks.
 
 read_only_dependencies:
-  - path: experiments/anomalon/woland/02_WOLAND_RETINUE_GATES_AND_TEAMWORK.md
+  - path: experiments/anomalon/moscow/woland_v0001/02_WOLAND_RETINUE_GATES_AND_TEAMWORK.md
     owner: woland
     role: "PFP-IG-05..10 and cogwar_shield.py gate documentation"
-  - path: experiments/anomalon/woland/03_WOLAND_RESEARCH_PROVIDERS_AND_DIGESTION.md
+  - path: experiments/anomalon/moscow/woland_v0001/03_WOLAND_RESEARCH_PROVIDERS_AND_DIGESTION.md
     owner: woland
     role: "Intelligence digestion and provider mediation reference"
   - path: experiments/pfp/ops/adversary/domain/intergates/cogwar_shield.py
