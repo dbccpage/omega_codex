@@ -28,7 +28,7 @@ authority_effect: None
 
 ## Witness
 
-Historical disposition. This digest did not rerun local CI, git, or the ancestry check, and did not check out the trusted head. Source folder `_ic/darpa/research/po000_review_repairs_receipts/`.
+Historical disposition. This digest did not rerun local CI, git, or the ancestry check, and did not check out the trusted head. Source folder `intelligence_community/darpa/research/po000_review_repairs_receipts/`.
 
 `reviewed_head_direct_interpreter_disposition.json` requests head `43461b2fae959db1f6fd43ac1f397672d07f5376` and trusted head `37438f8783110324d15c38762c418be936a70d83`. The result name is `local_ci`, status `FAIL`. Its detail is:
 

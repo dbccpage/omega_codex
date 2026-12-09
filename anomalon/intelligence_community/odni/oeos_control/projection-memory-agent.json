@@ -1,0 +1,28 @@
+{
+  "schema": "omega.memory.agent-policy.v1",
+  "max_total_bytes": 16384,
+  "contracts": [
+    {
+      "schema": "omega.memory.contract.v1",
+      "scope": "research.contextual-release",
+      "keep": ["version"],
+      "task": {"key": "tests", "equals": null},
+      "max_context_bytes": 8192,
+      "repair": false
+    }
+  ],
+  "sources": [
+    {
+      "scope": "research.contextual-release",
+      "path": "omega_engine_atlas/coda_atlas/F004_papers/012_rsi/001_contextual_prediction_and_self_certification/docs/verification_run_v151.json",
+      "numbers": ["tests=/pytest/tests"],
+      "labels": ["version=/version"]
+    },
+    {
+      "scope": "research.contextual-release",
+      "path": "omega_engine_atlas/coda_atlas/F004_papers/012_rsi/001_contextual_prediction_and_self_certification/docs/verification_run_v160.json",
+      "numbers": ["tests=/pytest/tests"],
+      "labels": ["version=/version"]
+    }
+  ]
+}

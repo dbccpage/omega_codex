@@ -31,7 +31,14 @@ or prior to initiating a new proof or refactoring path, to review previously fal
 2. Query indexed historical retraction records and negative result ledgers using lexical and trigram matching.
 3. Extract relevant falsification witnesses, disproven candidate premises, and recorded 9-dot gauge break transformations.
 4. Filter out obsolete or superseded traces.
-5. Formulate a structured negative prior dossier informing the agent of dead-end branches and orthogonal alternative angles.
+5. Formulate a structured negative prior dossier (`Receipt` with `holds_on`, `supplies_terms`, `AuthorityEffect: None`) informing the agent of dead-end branches and orthogonal alternative angles.
+
+## Canonical Vocabulary & Bounds
+
+- Colours: closed `C_10` base colours and 8 `OP-18` settled subcolours (`Audit.hype_hits`, `Audit.lint_diff`, `Audit.sfh_findings`, `Audit.shadow_violations`, `Audit.layout_findings`, `Audit.verdict`, `Code.purged`, `Ledger.source_hashes`).
+- Lifecycle: `TermsFacet` (`Unheld`, `Held`, `Retired`; legacy `AdmissionFacet` aliases preserved).
+- `DdcOp`: 8 canonical letters (`E, R, C, I, Λ, D, M, T`; `"CP"` replaced by `"CM"`).
+- Woland bounds: 5-seat blind handoff, 7 stages, `<= 3` injected operands / `<= 1200` tokens, exact integer/rational arithmetic (zero floats).
 
 ## Terminals
 

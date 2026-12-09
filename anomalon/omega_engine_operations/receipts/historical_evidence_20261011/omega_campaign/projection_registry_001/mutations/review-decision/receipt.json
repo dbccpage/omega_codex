@@ -1,0 +1,109 @@
+{
+  "authority_effect": "None",
+  "commands": [
+    {
+      "argv": [
+        "rustc",
+        "-vV"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T04:28:25.666058+00:00",
+      "name": "rustc-version",
+      "started_utc": "2026-09-05T04:28:25.622793+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "1fb10dcd2dd67ff767f95bad0b2d205e34c03d0a346f60593f2cbc35abf4bf52"
+    },
+    {
+      "argv": [
+        "cargo",
+        "--version"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T04:28:25.720423+00:00",
+      "name": "cargo-version",
+      "started_utc": "2026-09-05T04:28:25.666104+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "fb3f25aefd6d5441842d285f5a9b125b3f0f0b0bf2013d9a32677f9e99c6c854"
+    },
+    {
+      "argv": [
+        "C:\\Users\\a343o\\source\\repos\\anomalonpy\\.codex_test_envs\\anomalonpy-pr248\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "-q",
+        "-p",
+        "no:cacheprovider",
+        "-n",
+        "8",
+        "--import-mode=importlib",
+        "-o",
+        "xfail_strict=true",
+        "--basetemp",
+        "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-evidence\\projection-registry-mutations-001\\review-decision\\pytest-tmp",
+        "--junitxml",
+        "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-evidence\\projection-registry-mutations-001\\review-decision\\pytest.junit.xml",
+        "omega_engine_operations/tests/unit/test_omega_contract_projections.py::test_review_decision_replays_git_baseline_and_rejects_weakened_law"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904",
+      "exit_code": 1,
+      "failure": null,
+      "finished_utc": "2026-09-05T04:28:30.890076+00:00",
+      "name": "python-witness",
+      "started_utc": "2026-09-05T04:28:25.720499+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "1df16f7983ee0c2d9a1d336980f11aa8233c83f4047fc9d5b72fe08ff5bfb223"
+    }
+  ],
+  "finished_utc": "2026-09-05T04:28:30.890992+00:00",
+  "host": "Windows-11-10.0.26200-SP0",
+  "lockfiles": {
+    "omega_engine/crates_rs/Cargo.lock": "55a7405dfc5efda554e19b198f85e68fc025778c776b524d6538ce8a1a02f676"
+  },
+  "mutation": {
+    "anchor": "and before_document == after_document",
+    "applied": "and True",
+    "applied_sha256": "e384be25ec2a29f8eca7b24cc105e60398741f6d2565abe3f678e6da7042ad0c",
+    "expected_failure": "test_review_decision_replays_git_baseline_and_rejects_weakened_law",
+    "original_sha256": "a29ff6e75ee98c98e58b190540c9a6324305bc60e159e2d42ed6b918dd937df5",
+    "path": "omega_engine_operations/use_cases/verification/omega_contract_projections.py"
+  },
+  "name": "review-decision",
+  "nonclaims": [
+    "whole governance acceptance",
+    "M1-M5 completion",
+    "all operational gates mutated",
+    "Linux",
+    "live providers"
+  ],
+  "populations": [
+    {
+      "collected": 1,
+      "executed": 1,
+      "failed": 1,
+      "failing_tests": [
+        "test_review_decision_replays_git_baseline_and_rejects_weakened_law"
+      ],
+      "name": "python-witness",
+      "passed": 0
+    }
+  ],
+  "python": "3.14.2 (main, Jan 27 2026, 23:46:05) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\a343o\\source\\repos\\anomalonpy\\.codex_test_envs\\anomalonpy-pr248\\Scripts\\python.exe",
+  "restoration_sha256": null,
+  "runner_sha256": "2c39bd95a7c64faf83e20e7111e3c38627a2754cb5cdffab063ed50d808114c6",
+  "schema_version": "omega.projection-registry.isolated-mutation.v1",
+  "source_commit": "c89c985b2b32490f8d09ff1e6ba387b8c9f63f92",
+  "source_tree": "c6b33dd180b3329dd8c9c73482658274e1871765",
+  "started_utc": "2026-09-05T04:28:25.622636+00:00",
+  "status": "EXPECTED_BYPASS_REJECTED",
+  "tracked_dirty": true,
+  "untracked_paths": []
+}

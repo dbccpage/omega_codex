@@ -52,16 +52,16 @@ reinterpret this failure as a mathematical defect or fabricate an accepting chec
 
 ## Destination and Bundle
 
-Every `/woland` and `/woland-digests` run will write their output directly to `_ic/woland/` and nowhere else:
+Every `/woland` and `/woland-digests` run will write their output directly to `intelligence_community/woland/` and nowhere else:
 
 ```text
-<durable repository>/_ic/woland/runs/<task_key>/
+<durable repository>/intelligence_community/woland/runs/<task_key>/
 ```
 
 The existing [root resolver](../../../../omega_engine_operating_system/adapters/intelligence_custody/intelligence_root.py)
 uses `OMEGA_INTELLIGENCE_ROOT` when set, otherwise the main git checkout.
 Outside git without that setting it returns `INTELLIGENCE_ROOT_UNRESOLVED`.
-Canonical `_ic` routing needs no activation marker. Historical bindings and NARA
+Canonical `intelligence_community` routing needs no activation marker. Historical bindings and NARA
 copies preserve old receipt resolution; historical receipt bytes are not rewritten.
 A repeated task key is refused with `RUN_FOLDER_EXISTS`.
 

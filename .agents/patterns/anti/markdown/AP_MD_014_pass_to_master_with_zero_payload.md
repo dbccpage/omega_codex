@@ -27,7 +27,7 @@ A landing note quotes `PASS_TO_MASTER` or `PASS`, together with exit 0, as if th
 
 ## Witness
 
-Historical landing record, not a fresh education-gate run. This digest did not rerun the gate and did not read its stdout. Source folder `_ic/inr/omega_paper_reviews/paper_landing_20261009/`.
+Historical landing record, not a fresh education-gate run. This digest did not rerun the gate and did not read its stdout. Source folder `intelligence_community/inr/omega_paper_reviews/paper_landing_20261009/`.
 
 `README.md`:
 

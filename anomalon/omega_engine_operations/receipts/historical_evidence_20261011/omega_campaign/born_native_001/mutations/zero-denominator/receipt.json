@@ -1,0 +1,115 @@
+{
+  "authority_effect": "None",
+  "build_environment": {
+    "CARGO_PROFILE_DEV_DEBUG": "0",
+    "CARGO_PROFILE_TEST_DEBUG": "0",
+    "CARGO_TARGET_DIR": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build",
+    "RUSTUP_TOOLCHAIN": "stable-x86_64-pc-windows-msvc"
+  },
+  "commands": [
+    {
+      "argv": [
+        "rustc",
+        "-vV"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T07:19:25.874842+00:00",
+      "name": "rustc-version",
+      "started_utc": "2026-09-05T07:19:25.825156+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "1fb10dcd2dd67ff767f95bad0b2d205e34c03d0a346f60593f2cbc35abf4bf52"
+    },
+    {
+      "argv": [
+        "cargo",
+        "--version"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 0,
+      "failure": null,
+      "finished_utc": "2026-09-05T07:19:25.925062+00:00",
+      "name": "cargo-version",
+      "started_utc": "2026-09-05T07:19:25.874887+00:00",
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdin_sha256": null,
+      "stdout_sha256": "fb3f25aefd6d5441842d285f5a9b125b3f0f0b0bf2013d9a32677f9e99c6c854"
+    },
+    {
+      "argv": [
+        "cargo",
+        "test",
+        "--offline",
+        "--locked",
+        "-j",
+        "1",
+        "-p",
+        "omega_functional",
+        "--lib",
+        "born_probabilities::tests::invalid_rationals_are_refused_before_weight_or_amplitude_arithmetic",
+        "--",
+        "--exact"
+      ],
+      "cwd": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\worktrees\\omega-campaign-verification-20260904\\omega_engine\\crates_rs",
+      "exit_code": 101,
+      "failure": null,
+      "finished_utc": "2026-09-05T07:19:34.393409+00:00",
+      "name": "native-witness",
+      "started_utc": "2026-09-05T07:19:25.925107+00:00",
+      "stderr_sha256": "e43a4962e5d685fac0e2884c40ef25ed65fe5a9337dbcc76558bde8b5f4faf0f",
+      "stdin_sha256": null,
+      "stdout_sha256": "36e9035f4bb5e50c07ea29fca88c371747d39c63398db34f31198f85f5ea9010"
+    }
+  ],
+  "finished_utc": "2026-09-05T07:19:34.397006+00:00",
+  "host": "Windows-11-10.0.26200-SP0",
+  "lockfiles": {
+    "omega_engine/crates_rs/Cargo.lock": "55a7405dfc5efda554e19b198f85e68fc025778c776b524d6538ce8a1a02f676"
+  },
+  "mutation": {
+    "anchor": "if value.denom().is_zero() {",
+    "applied": "if false { // isolated denominator bypass",
+    "applied_sha256": "012d5070e53a1991eeb4e413fa7c2ee5285cfcc4b9ba6496c1d8d46e841e169c",
+    "original_sha256": "6506e1dc0b0fb1846cfa064b7206fa4a81916d8dd0d6a08646ef7923c786c6d5",
+    "path": "omega_engine/crates_rs/omega_functional/src/born_probabilities.rs",
+    "test": "born_probabilities::tests::invalid_rationals_are_refused_before_weight_or_amplitude_arithmetic"
+  },
+  "name": "zero-denominator",
+  "nonclaims": [
+    "operational contract completeness",
+    "M1-M5 completion",
+    "native workloads",
+    "Linux",
+    "live providers"
+  ],
+  "populations": [
+    {
+      "binary": {
+        "path": "C:\\Users\\a343o\\.codex\\visualizations\\2026\\09\\01\\01a05ec1-d080-7fc1-80cc-4ebdac839985\\omega-campaign-build\\debug\\deps\\omega_functional-1b819533c9d52b4e.exe",
+        "sha256": "d9c60ceec40b9f877d9c667212e0206d4454547b35c741223bd0673b2fb4a821"
+      },
+      "collected": 1,
+      "executed": 1,
+      "failed": 1,
+      "failing_tests": [
+        "born_probabilities::tests::invalid_rationals_are_refused_before_weight_or_amplitude_arithmetic"
+      ],
+      "filtered_out": 186,
+      "ignored": 0,
+      "passed": 0
+    }
+  ],
+  "python": "3.14.2 (main, Jan 27 2026, 23:46:05) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "C:\\Users\\a343o\\source\\repos\\anomalonpy\\.codex_test_envs\\anomalonpy-pr248\\Scripts\\python.exe",
+  "restoration_sha256": null,
+  "runner_sha256": "e172f24e8d16f4e3441faa8e74efe272dc8eef4c619b20205c82d7deddbd0e91",
+  "schema_version": "omega.born-normalization.mutation.v1",
+  "source_commit": "a477befecafdd9b3588f3573342f9e651439420c",
+  "source_tree": "67ea76c5f72e001471ebaaaeedf4656cfdb391cf",
+  "started_utc": "2026-09-05T07:19:25.825009+00:00",
+  "status": "EXPECTED_BYPASS_REJECTED",
+  "tracked_dirty": true,
+  "untracked_paths": []
+}

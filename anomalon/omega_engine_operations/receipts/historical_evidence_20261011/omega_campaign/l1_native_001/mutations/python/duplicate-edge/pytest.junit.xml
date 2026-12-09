@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="5.222" timestamp="2026-09-05T05:49:32.645913-04:00" hostname="OOUTWIRE"><testcase classname="omega_engine_operations.tests.unit.test_omega_contract_projections" name="test_dependency_addition_review_preserves_every_other_law_and_old_edge[duplicate]" time="1.085"><failure message="Failed: DID NOT RAISE ProjectionError">corpus = (WindowsPath('C:/Users/a343o/.codex/visualizations/2026/09/01/01a05ec1-d080-7fc1-80cc-4ebdac839985/omega-campaign-evid...a256': '465aa8809a38da14db36a8e8ae2f3ab0d630fa72416ffe4ea26d5916541aa234', 'disposition': 'RECONCILIATION_REQUIRED'}]})
+mutation = 'duplicate'
+
+    @pytest.mark.parametrize("mutation", ["none", "empty-before", "remove", "reorder", "duplicate", "self", "non-urn", "non-string", "same", "law", "authority", "proofs", "missing-descriptor", "missing-contracts", "not-list"])
+    def test_dependency_addition_review_preserves_every_other_law_and_old_edge(corpus, mutation):
+        root, manifest = corpus
+        original = gate._document(RAW, TARGET)
+        original["contract_id"] = "urn:omega:test:projection:v1"
+        original["descriptor"] = {
+            "authority_effect": "none", "runtime_enforcement": False,
+            "dependencies": {"contracts": ["urn:omega:math:a:v1", "urn:omega:math:b:v1"], "proof_obligations": []},
+        }
+        original["laws"] = ["always refuse unbound claims"]
+        if mutation == "empty-before":
+            original["descriptor"]["dependencies"]["contracts"] = []
+        before = (json.dumps(original) + "\n").encode()
+        write(root, TARGET, before)
+        def git(*args):
+            return subprocess.run(["git", *args], cwd=root, capture_output=True, check=True).stdout.decode().strip()
+        git("init", "--quiet")
+        git("-c", "core.autocrlf=false", "add", "--", TARGET)
+        git("-c", "user.name=Projection fixture", "-c", "user.email=fixture@example.invalid", "-c", "core.hooksPath=", "commit", "-qm", "pinned dependency law")
+        entry = manifest["entries"][0]
+        entry["contract_id"] = original["contract_id"]
+        entry["review"] = {"baseline_commit": git("rev-parse", "HEAD"), "previous_projection_sha256": digest(before), "decision": "GOVERNANCE_ADDS_DEPENDENCIES"}
+        after = deepcopy(original)
+        edges = after["descriptor"]["dependencies"]["contracts"]
+        edges.append("urn:omega:math:c:v1")
+        if mutation == "remove": edges.remove("urn:omega:math:a:v1")
+        elif mutation == "reorder": edges[0], edges[1] = edges[1], edges[0]
+        elif mutation == "duplicate": edges.append(edges[-1])
+        elif mutation == "self": edges.append(original["contract_id"])
+        elif mutation == "non-urn": edges.append("arbitrary module label")
+        elif mutation == "non-string": edges.append([])
+        elif mutation == "same": edges.pop()
+        elif mutation == "law": after["laws"] = []
+        elif mutation == "authority": after["descriptor"]["authority_effect"] = "state_transition"
+        elif mutation == "proofs": after["descriptor"]["dependencies"]["proof_obligations"] = ["declared-satisfied"]
+        elif mutation == "missing-descriptor": after.pop("descriptor")
+        elif mutation == "missing-contracts": after["descriptor"]["dependencies"].pop("contracts")
+        elif mutation == "not-list": after["descriptor"]["dependencies"]["contracts"] = {}
+        raw = (json.dumps(after) + "\n").encode()
+        write(root, SOURCE, raw)
+        write(root, TARGET, raw)
+        entry["source_sha256"] = digest(raw)
+        save(root, manifest)
+        if mutation in {"none", "empty-before"}:
+            assert gate.verify_review(root) == 1
+            assert subprocess.check_output(["git", "cat-file", "blob", "HEAD:" + TARGET], cwd=root) == before
+        else:
+&gt;           with pytest.raises(gate.ProjectionError, match="PROJECTION_REVIEW_DECISION_MISMATCH"):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E           Failed: DID NOT RAISE ProjectionError
+
+omega_engine_operations\tests\unit\test_omega_contract_projections.py:404: Failed</failure></testcase></testsuite></testsuites>

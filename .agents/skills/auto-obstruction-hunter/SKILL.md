@@ -60,7 +60,6 @@ When invoked as `/auto-obstruction-hunter <target_path | scope | all> [--level 0
 
 - [`panep-math-and-physics-prof`](../panep-math-and-physics-prof/SKILL.md) — Chair of Projection Obstruction Theory.
 - [`auto-symmetry-hunter`](../auto-symmetry-hunter/SKILL.md) — Cross-skill & cross-agent invariant detector.
-- [`lib-master-librarian`](../lib-master-librarian/SKILL.md) — O(1) FTS5 research library search engine.
 
 ---
 

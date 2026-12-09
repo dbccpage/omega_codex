@@ -1,0 +1,166 @@
+{
+  "schema": "omega.graph-aggregation-mutation-journal.v1",
+  "authority_effect": "None",
+  "source_commit": "48211c66f0006f268adada079db0af7133b7b89e",
+  "source_tree": "c1ec3fa0cb7f1529a78924bd1bbebf060e76de6a",
+  "state": "BYTE_IDENTICAL_RESTORATION_PASSED",
+  "worktree": "C:/Users/a343o/.codex/visualizations/2026/09/01/01a05ec1-d080-7fc1-80cc-4ebdac839985/worktrees/omega-campaign-verification-20260904",
+  "current": null,
+  "completed": [
+    "block-label",
+    "missing-block",
+    "edge-endpoint",
+    "value-count",
+    "denominator",
+    "average",
+    "fine-absolute",
+    "collapsed-edges",
+    "counterexample",
+    "source-edge-reference",
+    "block-zero-1d",
+    "block-zero-2d",
+    "leftover-1d",
+    "empty-axis",
+    "grid-overflow",
+    "grid-origin",
+    "periodic-horizontal",
+    "canonical-values"
+  ],
+  "declared_cases": [
+    "block-label",
+    "missing-block",
+    "edge-endpoint",
+    "value-count",
+    "denominator",
+    "average",
+    "fine-absolute",
+    "collapsed-edges",
+    "counterexample",
+    "source-edge-reference",
+    "block-zero-1d",
+    "block-zero-2d",
+    "leftover-1d",
+    "empty-axis",
+    "grid-overflow",
+    "grid-origin",
+    "periodic-horizontal",
+    "canonical-values"
+  ],
+  "cases": {
+    "block-label": {
+      "path": "omega_engine/crates_rs/omega_functional/src/aggregation.rs",
+      "anchor": "if label >= vertices {",
+      "applied": "if false { // isolated partition label bypass",
+      "test": "aggregation::tests::invalid_labels_and_edge_endpoints_are_typed_refusals_before_indexing"
+    },
+    "missing-block": {
+      "path": "omega_engine/crates_rs/omega_functional/src/aggregation.rs",
+      "anchor": "if size == 0 {",
+      "applied": "if false { // isolated onto partition bypass",
+      "test": "aggregation::tests::invalid_labels_and_edge_endpoints_are_typed_refusals_before_indexing"
+    },
+    "edge-endpoint": {
+      "path": "omega_engine/crates_rs/omega_functional/src/aggregation.rs",
+      "anchor": "if endpoint >= vertices {",
+      "applied": "if false { // isolated endpoint bypass",
+      "test": "aggregation::tests::invalid_labels_and_edge_endpoints_are_typed_refusals_before_indexing"
+    },
+    "value-count": {
+      "path": "omega_engine/crates_rs/omega_functional/src/aggregation.rs",
+      "anchor": "if values.len() != self.partition.len() {",
+      "applied": "if false { // isolated value count bypass",
+      "test": "aggregation::tests::missing_extra_and_invalid_rational_values_cannot_enter_even_edgeless_results"
+    },
+    "denominator": {
+      "path": "omega_engine/crates_rs/omega_functional/src/aggregation.rs",
+      "anchor": "if value.denom().is_zero() {",
+      "applied": "if false { // isolated rational admission bypass",
+      "test": "aggregation::tests::missing_extra_and_invalid_rational_values_cannot_enter_even_edgeless_results"
+    },
+    "average": {
+      "path": "omega_engine/crates_rs/omega_functional/src/aggregation.rs",
+      "anchor": "*value /= BigRational::from_integer(size.into());",
+      "applied": "let _ = size; // isolated averaging bypass",
+      "test": "aggregation::tests::noncontiguous_unequal_blocks_use_the_declared_partition_and_exact_averages"
+    },
+    "fine-absolute": {
+      "path": "omega_engine/crates_rs/omega_functional/src/aggregation.rs",
+      "anchor": ".map(|[a, b]| (&fine_values[*b] - &fine_values[*a]).abs())",
+      "applied": ".map(|[a, b]| &fine_values[*b] - &fine_values[*a])",
+      "test": "aggregation::tests::parallel_reversed_and_self_loop_edges_retain_their_actual_multiplicity"
+    },
+    "collapsed-edges": {
+      "path": "omega_engine/crates_rs/omega_functional/src/aggregation.rs",
+      "anchor": "if endpoints[0] == endpoints[1] {",
+      "applied": "if false { // isolated collapsed edge bypass",
+      "test": "aggregation::tests::collapsed_edges_preserve_fine_evidence_and_do_not_invent_a_chain"
+    },
+    "counterexample": {
+      "path": "omega_engine/crates_rs/omega_functional/src/aggregation.rs",
+      "anchor": "std::cmp::Ordering::Greater => DefectComparison::Increased,",
+      "applied": "std::cmp::Ordering::Greater => DefectComparison::Unchanged,",
+      "test": "aggregation::tests::arbitrary_averaging_has_a_decisive_monotonicity_counterexample"
+    },
+    "source-edge-reference": {
+      "path": "omega_engine/crates_rs/omega_functional/src/aggregation.rs",
+      "anchor": "coarse_edges.push(CoarseEdge {\n                    fine_edge_index,\n                    endpoints,\n                });",
+      "applied": "coarse_edges.push(CoarseEdge {\n                    fine_edge_index: 0,\n                    endpoints,\n                });",
+      "test": "aggregation::tests::parallel_reversed_and_self_loop_edges_retain_their_actual_multiplicity"
+    },
+    "block-zero-1d": {
+      "path": "omega_engine/crates_rs/omega_functional/src/aggregation.rs",
+      "anchor": "pub fn blocks_1d(\n        values: &[BigRational],\n        edges: &[[usize; 2]],\n        block_size: usize,\n    ) -> Result<AggregationEvidence, AggregationError> {\n        if block_size == 0 {",
+      "applied": "pub fn blocks_1d(\n        values: &[BigRational],\n        edges: &[[usize; 2]],\n        block_size: usize,\n    ) -> Result<AggregationEvidence, AggregationError> {\n        if false { // isolated zero block bypass",
+      "test": "aggregation::tests::block_sizes_leftovers_grid_shapes_and_overflow_are_distinct_refusals"
+    },
+    "block-zero-2d": {
+      "path": "omega_engine/crates_rs/omega_functional/src/aggregation.rs",
+      "anchor": "pub fn grid_2d(\n        values: &[BigRational],\n        rows: usize,\n        columns: usize,\n        block_size: usize,\n        boundary: GridBoundary,\n    ) -> Result<AggregationEvidence, AggregationError> {\n        if block_size == 0 {",
+      "applied": "pub fn grid_2d(\n        values: &[BigRational],\n        rows: usize,\n        columns: usize,\n        block_size: usize,\n        boundary: GridBoundary,\n    ) -> Result<AggregationEvidence, AggregationError> {\n        if false { // isolated zero block bypass",
+      "test": "aggregation::tests::block_sizes_leftovers_grid_shapes_and_overflow_are_distinct_refusals"
+    },
+    "leftover-1d": {
+      "path": "omega_engine/crates_rs/omega_functional/src/aggregation.rs",
+      "anchor": "if !values.len().is_multiple_of(block_size) {",
+      "applied": "if false { // isolated leftover bypass",
+      "test": "aggregation::tests::block_sizes_leftovers_grid_shapes_and_overflow_are_distinct_refusals"
+    },
+    "empty-axis": {
+      "path": "omega_engine/crates_rs/omega_functional/src/aggregation.rs",
+      "anchor": "if (rows == 0) != (columns == 0) {",
+      "applied": "if false { // bounded empty-axis bypass",
+      "test": "aggregation::tests::empty_axis_refusal_and_grid_origin_do_not_disappear_in_zero_evidence"
+    },
+    "grid-overflow": {
+      "path": "omega_engine/crates_rs/omega_functional/src/aggregation.rs",
+      "anchor": ".checked_mul(columns)\n            .ok_or(AggregationError::GridShapeOverflow)?;",
+      "applied": ".saturating_mul(columns);",
+      "test": "aggregation::tests::block_sizes_leftovers_grid_shapes_and_overflow_are_distinct_refusals"
+    },
+    "grid-origin": {
+      "path": "omega_engine/crates_rs/omega_functional/src/aggregation.rs",
+      "anchor": "presentation.origin = AggregationOrigin::Grid {\n            rows,\n            columns,\n            block_size,\n            boundary,\n        };",
+      "applied": "presentation.origin = AggregationOrigin::PartitionedGraph;",
+      "test": "aggregation::tests::empty_axis_refusal_and_grid_origin_do_not_disappear_in_zero_evidence"
+    },
+    "periodic-horizontal": {
+      "path": "omega_engine/crates_rs/omega_functional/src/aggregation.rs",
+      "anchor": "} else if boundary == GridBoundary::Periodic {\n                    edges.push([here, row * columns]);",
+      "applied": "} else if false { // isolated periodic horizontal omission\n                    edges.push([here, row * columns]);",
+      "test": "aggregation::tests::grid_open_and_periodic_boundaries_are_explicit_not_inferred"
+    },
+    "canonical-values": {
+      "path": "omega_engine/crates_rs/omega_functional/src/aggregation.rs",
+      "anchor": ".map(|v| BigRational::new(v.numer().clone(), v.denom().clone()))",
+      "applied": ".cloned() // isolated canonical rational encoding bypass",
+      "test": "aggregation::tests::signed_unreduced_input_is_canonical_immutable_and_has_no_terminal_claim"
+    }
+  },
+  "native_killed": 18,
+  "checkout_killed": 1,
+  "survived": [],
+  "restored_population": 247,
+  "restoration_sha256": {
+    "omega_engine/crates_rs/omega_functional/src/aggregation.rs": "30e9300c1145b0037e6f3731955eb1720554727ecfefe11d6a46ea4938b9a125"
+  }
+}

@@ -39,9 +39,10 @@ The verifier executes a 4-stage validation pass over candidate operad terms:
 
 For a candidate operation $f: (C_1, C_2, \dots, C_n) \to C_{\text{out}}$:
 
-1. Every input colour $C_i$ and output colour $C_{\text{out}}$ must be a valid member of the 10 canonical colours.
+1. Every input colour $C_i$ and output colour $C_{\text{out}}$ must be a valid member of the 10 canonical `C_10` colours or the 8 `OP-18` settled subcolours (`Audit.hype_hits`, `Audit.lint_diff`, `Audit.sfh_findings`, `Audit.shadow_violations`, `Audit.layout_findings`, `Audit.verdict`, `Code.purged`, `Ledger.source_hashes`).
 2. The arity $n = \operatorname{length}(\text{profile})$ must match the declared operation signature.
 3. If an explicit coordination convention token $\kappa \in \mathcal{K}$ is declared, it must occupy the final slot: $(C_1, \dots, C_n, \text{Convention}[\kappa]) \to C_{\text{out}}$.
+4. Lifecycle facet 5 of 5 uses `TermsFacet` (`Unheld`, `Held`, `Retired`; legacy `AdmissionFacet` `Unadmitted`/`Admitted` aliases kept for compatibility), `DdcOp` uses the 8 canonical letters (`E, R, C, I, Λ, D, M, T`; rejecting `"CP"`), and Woland bounds enforce 5-seat blind handoff, 7 stages, `<= 3` operands (`<= 1200` tokens), zero floats, and `AuthorityEffect: None`.
 
 ### Stage 2: Planar Associativity Witness
 
@@ -65,13 +66,17 @@ The operation is evaluated against the Discrete Deformation Calculus (DDC) resid
 2. **Provisional Operations**: Any operation with $< 3$ verified descent runs is marked `provisional` with `operad_residual: unknown`.
 
 ### Stage 4: Receipt Emission
-Upon completion, the verifier emits a typed `OperadVerificationReceiptV1`:
+Upon completion, the verifier emits a typed `OperadVerificationReceiptV1` (`Receipt` on declared `Terms`, noting `OPERAD_TERM_HELD` supersedes legacy `OPERAD_TERM_ADMITTED` which remains readable as a compatibility alias):
 
 ```yaml
 schema_version: omega.operad-verification-receipt.v1
 status: VERIFIED
 authority_effect: None
 operation_digest: sha256/full-64-lower-hex
+holds_on:
+  - term.operad.c10
+supplies_terms:
+  - omega_operad_canon
 profile:
   inputs: [Code, Contract]
   output: Audit
@@ -81,7 +86,8 @@ residual_status:
   classification: CONTRACTIVE_OBSERVED
   evidence_runs_count: 5
   strict_descent_verified: true
-disposition: OPERAD_TERM_ADMITTED
+terms_facet: Held
+disposition: OPERAD_TERM_HELD
 ```
 
 ## 3. Invariants

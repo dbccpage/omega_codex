@@ -1,0 +1,86 @@
+{
+  "schema": "omega.exact-dual-verification.migration.v1",
+  "authority_effect": "None",
+  "source_commit_before_changes": "4a9735d643ef1ca872fafa51f1b4956ebd1306b2",
+  "source": "omega_engine/crates_rs/omega_functional/src/dual_verification.rs",
+  "file_contract": "omega_engine_governance/contracts/contracts_omega_engine_crates/functional/exact_dual_lower_bound.contract.yaml",
+  "mathematical_declaration": {
+    "source": "omega_engine_governance/contracts/contracts_omega_engine_crates/mathematics/meta_theory/dual_verification.contract.yaml",
+    "restored_from": "f7da93d649abcecf72b133211bd98849d7c8e5a6",
+    "blob_oid": "9ed2465a9140815f121ffbe61695b474f1376b60",
+    "sha256": "312970f65da0d921f157710b47b1ade7bdd698fc7767667181897335478a7f5e",
+    "projection": "omega_engine/crates_rs/omega_contracts/src/contract_canonical_definitions/math/dual_verification.contract.yaml",
+    "disposition": "BYTE_IDENTICAL_HISTORICAL_DECLARATION_RESTORED; not operational or optimality credit"
+  },
+  "legacy": {
+    "path": "omega_engine/crates/functional/dual_verification.py",
+    "literal_absolute_importers": [
+      "omega_engine/_tests_unit/test_omega_functional_audit.py"
+    ],
+    "literal_relative_importers": [
+      "omega_engine/crates/functional/__init__.py"
+    ],
+    "disposition": "RETAIN_UNCHANGED_PENDING_FULL_ENTRYPOINT_AND_CALLER_MIGRATION",
+    "limitations": "Literal tracked Python/Rust/workflow inspection, not a complete reflection or dynamic-caller census; legacy accept re-export is not ported."
+  },
+  "semantics": {
+    "claim": "Exact nonnegative feasible unweighted L1 dual lower bound on the submitted matrix/residual; not equality with the primal optimum.",
+    "conditions": [
+      "nonempty residual; dimensions and rectangular matrix agree",
+      "every rational has a nonzero denominator and is canonicalized before arithmetic",
+      "B^T dual = 0",
+      "abs(dual_i) <= 1 for every coordinate",
+      "claimed_value >= 0 and claimed_value = pairing(dual,residual)"
+    ],
+    "counterexample_to_optimality": {
+      "boundary": [
+        [
+          1
+        ],
+        [
+          0
+        ]
+      ],
+      "residual": [
+        3,
+        4
+      ],
+      "dual": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "accepted_lower_bound": 2,
+      "independent_quotient_distance": 4
+    },
+    "native_api": "private VerifiedDualLowerBound; no deserializer or conversion into VerifiedExactPhi1",
+    "compatibility": "New exact typed API, not legacy NumPy/dict/tolerance compatibility."
+  },
+  "population_delta": {
+    "rust_files": 1,
+    "reviewed_projections": 1,
+    "unreconciled_projections": -1,
+    "source_bindings": 1,
+    "native_unit_tests": 8,
+    "compile_time_documentation_witnesses": 2
+  },
+  "nonclaims": [
+    "primal optimality",
+    "full Phi1 certification",
+    "weighted/floating API equivalence",
+    "actor licensing",
+    "native workload completion",
+    "Linux portability",
+    "live providers"
+  ],
+  "open_obligations": [
+    "eight remaining native functional declarations",
+    "remaining contract reconciliation and operational schema coverage",
+    "full M1-M5 acceptance and migration accounting"
+  ]
+}

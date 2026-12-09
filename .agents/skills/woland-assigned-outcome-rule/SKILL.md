@@ -4,7 +4,7 @@ description: "Count all assigned task outcomes."
 metadata:
   omega-arity: "1"
   omega-contract: "omega_engine_operads/catalog/contracts/v1/lessons/woland-assigned-outcome-rule.json"
-  omega-contracts-digest: "sha256:e459b0eaf5ad27db4dda4ece648312c9e20d6e2a38ed98be19f818fc39cf5817"
+  omega-contracts-digest: "sha256:14a594f4cd26b999efdef814e2b217f110d373612f5efb40a3d3bd8bf1534ecd"
   omega-generated: "oewas.typed-capability.v1"
   omega-kind: "rule"
   omega-residual: "unknown"
@@ -22,7 +22,7 @@ Before reporting a success rate, state the assigned unit, eligibility population
 
 ## Digested lesson
 
-Source: `_ic/nara/historical/oewas007/research/inputs/pfp_second_pass_20261008/integration_evidence.md` @ `32454fda2b42454792f6d49ec22e7304a4e30ba6` (sha256:48141cda3a979576cdf92a16b5e6411dbb6208433461183ec9d8cd78e9b9b0e2).
+Source: `intelligence_community/nara/historical/oewas007/research/inputs/pfp_second_pass_20261008/integration_evidence.md` @ `32454fda2b42454792f6d49ec22e7304a4e30ba6` (sha256:48141cda3a979576cdf92a16b5e6411dbb6208433461183ec9d8cd78e9b9b0e2).
 
 Source excerpt (evidence to inspect):
 
@@ -54,7 +54,7 @@ One solved + 99 allowed-task valid refusals yields S/(S+F)=100% but S/N=1%.
 
 Ordered signature: `(candidate: Code) -> result: Audit`.
 
-Contracts: `sha256:e459b0eaf5ad27db4dda4ece648312c9e20d6e2a38ed98be19f818fc39cf5817`.
+Contracts: `sha256:14a594f4cd26b999efdef814e2b217f110d373612f5efb40a3d3bd8bf1534ecd`.
 
 Source admission: `Unadmitted`. AuthorityEffect: None.
 This on-demand instruction package does not install an ambient rule, execute a detector or activate an antibody.

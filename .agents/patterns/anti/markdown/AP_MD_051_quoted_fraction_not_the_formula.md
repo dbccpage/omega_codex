@@ -29,7 +29,7 @@ A markdown proof quotes an exact rational at a named point. The formula printed 
 
 ## Witness
 
-Historical review, not a fresh recomputation. Source folder `_ic/nro/code_reviews/`. PR #583, head reviewed `f0c385f7c`, file `docs/meron_euclidean_thermodynamic_limit.md` line 475. This digest did not rerun the window arithmetic, pytest, or the independent script.
+Historical review, not a fresh recomputation. Source folder `intelligence_community/nro/code_reviews/`. PR #583, head reviewed `f0c385f7c`, file `docs/meron_euclidean_thermodynamic_limit.md` line 475. This digest did not rerun the window arithmetic, pytest, or the independent script.
 
 The review summary:
 

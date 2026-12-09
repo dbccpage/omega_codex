@@ -24,7 +24,7 @@ fn fraction(v: &Q) -> String {
 }
 fn verify_inputs() {
     let root = repo_root();
-    let raw = fs::read_to_string(root.join("operations/cicd/receipts/derivation_source_layout/lggr_minimax_recovery_inputs.json"))
+    let raw = fs::read_to_string(root.join("anomalon/omega_engine_operations/operations/cicd/receipts/derivation_source_layout/lggr_minimax_recovery_inputs.json"))
         .unwrap()
         .replace("\r\n", "\n");
     assert_eq!(sha256_hex(raw.as_bytes()), INPUTS_SHA, "manifest binding");

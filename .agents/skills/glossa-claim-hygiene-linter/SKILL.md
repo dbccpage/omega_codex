@@ -65,4 +65,4 @@ with sign `+1`, contradicting the historical geometric-sign substitution `-1`.
 Do not silently repair the old source or call the augmented map a geometric Hodge
 star. Distinguish a written argument, finite examples and a kernel-checked theorem.
 
-[Motivating Hodge convention and counterexample](../../../_ic/nara/historical/oewas007/research/briefs/pfp_migration/hodge_companion_candidate/README.md).
+[Motivating Hodge convention and counterexample](../../../intelligence_community/nara/historical/oewas007/research/briefs/pfp_migration/hodge_companion_candidate/README.md).

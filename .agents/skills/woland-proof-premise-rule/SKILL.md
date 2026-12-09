@@ -4,7 +4,7 @@ description: "Carry used premises."
 metadata:
   omega-arity: "1"
   omega-contract: "omega_engine_operads/catalog/contracts/v1/lessons/woland-proof-premise-rule.json"
-  omega-contracts-digest: "sha256:e459b0eaf5ad27db4dda4ece648312c9e20d6e2a38ed98be19f818fc39cf5817"
+  omega-contracts-digest: "sha256:14a594f4cd26b999efdef814e2b217f110d373612f5efb40a3d3bd8bf1534ecd"
   omega-generated: "oewas.typed-capability.v1"
   omega-kind: "rule"
   omega-residual: "unknown"
@@ -29,7 +29,7 @@ premises and unavailable checks in the next brief.
 
 ## Digested lesson
 
-Source: `_ic/nara/historical/oewas007/research/briefs/meron_r3_stage6_critic.json` @ `17caaede2c876ff53a8225ba0f810db638a35c94` (sha256:3234a053523aa6321d741da8b17643e61bdf8ae31393936cfe64080389b43c4f).
+Source: `intelligence_community/nara/historical/oewas007/research/briefs/meron_r3_stage6_critic.json` @ `17caaede2c876ff53a8225ba0f810db638a35c94` (sha256:3234a053523aa6321d741da8b17643e61bdf8ae31393936cfe64080389b43c4f).
 
 Source excerpt (evidence to inspect):
 
@@ -61,7 +61,7 @@ The round-2 B1 acceptance required both.
 
 Ordered signature: `(candidate: Code) -> result: Audit`.
 
-Contracts: `sha256:e459b0eaf5ad27db4dda4ece648312c9e20d6e2a38ed98be19f818fc39cf5817`.
+Contracts: `sha256:14a594f4cd26b999efdef814e2b217f110d373612f5efb40a3d3bd8bf1534ecd`.
 
 Source admission: `Unadmitted`. AuthorityEffect: None.
 This on-demand instruction package does not install an ambient rule, execute a detector or activate an antibody.

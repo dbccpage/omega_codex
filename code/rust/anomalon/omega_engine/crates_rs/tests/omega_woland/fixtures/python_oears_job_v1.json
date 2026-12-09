@@ -1,0 +1,776 @@
+{
+ "schema": "omega.woland.oears_job_golden.v1",
+ "authority_effect": "None",
+ "cases": [
+  {
+   "state": "DRAFT",
+   "step": "qualify",
+   "to": "QUALIFIED",
+   "note": "structural qualify",
+   "refusal": null
+  },
+  {
+   "state": "DRAFT",
+   "step": "freeze",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition DRAFT → FROZEN"
+  },
+  {
+   "state": "DRAFT",
+   "step": "start_stage",
+   "to": null,
+   "note": null,
+   "refusal": "cannot start stage from DRAFT"
+  },
+  {
+   "state": "DRAFT",
+   "step": "propose",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition DRAFT → PROPOSED"
+  },
+  {
+   "state": "DRAFT",
+   "step": "await_human",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition DRAFT → AWAITING_HUMAN"
+  },
+  {
+   "state": "DRAFT",
+   "step": "bind_authorization",
+   "to": null,
+   "note": null,
+   "refusal": "bind_authorization only from AWAITING_HUMAN"
+  },
+  {
+   "state": "DRAFT",
+   "step": "mark_snapshotted",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition DRAFT → SNAPSHOTTED"
+  },
+  {
+   "state": "DRAFT",
+   "step": "complete",
+   "to": null,
+   "note": null,
+   "refusal": "cannot complete from DRAFT"
+  },
+  {
+   "state": "DRAFT",
+   "step": "fail",
+   "to": "FAILED",
+   "note": "n",
+   "refusal": null
+  },
+  {
+   "state": "DRAFT",
+   "step": "mark_undone",
+   "to": null,
+   "note": null,
+   "refusal": "cannot undo from DRAFT"
+  },
+  {
+   "state": "QUALIFIED",
+   "step": "qualify",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition QUALIFIED → QUALIFIED"
+  },
+  {
+   "state": "QUALIFIED",
+   "step": "freeze",
+   "to": "FROZEN",
+   "note": "freeze carrier",
+   "refusal": null
+  },
+  {
+   "state": "QUALIFIED",
+   "step": "start_stage",
+   "to": null,
+   "note": null,
+   "refusal": "cannot start stage from QUALIFIED"
+  },
+  {
+   "state": "QUALIFIED",
+   "step": "propose",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition QUALIFIED → PROPOSED"
+  },
+  {
+   "state": "QUALIFIED",
+   "step": "await_human",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition QUALIFIED → AWAITING_HUMAN"
+  },
+  {
+   "state": "QUALIFIED",
+   "step": "bind_authorization",
+   "to": null,
+   "note": null,
+   "refusal": "bind_authorization only from AWAITING_HUMAN"
+  },
+  {
+   "state": "QUALIFIED",
+   "step": "mark_snapshotted",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition QUALIFIED → SNAPSHOTTED"
+  },
+  {
+   "state": "QUALIFIED",
+   "step": "complete",
+   "to": null,
+   "note": null,
+   "refusal": "cannot complete from QUALIFIED"
+  },
+  {
+   "state": "QUALIFIED",
+   "step": "fail",
+   "to": "FAILED",
+   "note": "n",
+   "refusal": null
+  },
+  {
+   "state": "QUALIFIED",
+   "step": "mark_undone",
+   "to": null,
+   "note": null,
+   "refusal": "cannot undo from QUALIFIED"
+  },
+  {
+   "state": "FROZEN",
+   "step": "qualify",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition FROZEN → QUALIFIED"
+  },
+  {
+   "state": "FROZEN",
+   "step": "freeze",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition FROZEN → FROZEN"
+  },
+  {
+   "state": "FROZEN",
+   "step": "start_stage",
+   "to": "RUNNING",
+   "note": "start s1",
+   "refusal": null
+  },
+  {
+   "state": "FROZEN",
+   "step": "propose",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition FROZEN → PROPOSED"
+  },
+  {
+   "state": "FROZEN",
+   "step": "await_human",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition FROZEN → AWAITING_HUMAN"
+  },
+  {
+   "state": "FROZEN",
+   "step": "bind_authorization",
+   "to": null,
+   "note": null,
+   "refusal": "bind_authorization only from AWAITING_HUMAN"
+  },
+  {
+   "state": "FROZEN",
+   "step": "mark_snapshotted",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition FROZEN → SNAPSHOTTED"
+  },
+  {
+   "state": "FROZEN",
+   "step": "complete",
+   "to": null,
+   "note": null,
+   "refusal": "cannot complete from FROZEN"
+  },
+  {
+   "state": "FROZEN",
+   "step": "fail",
+   "to": "FAILED",
+   "note": "n",
+   "refusal": null
+  },
+  {
+   "state": "FROZEN",
+   "step": "mark_undone",
+   "to": null,
+   "note": null,
+   "refusal": "cannot undo from FROZEN"
+  },
+  {
+   "state": "RUNNING",
+   "step": "qualify",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition RUNNING → QUALIFIED"
+  },
+  {
+   "state": "RUNNING",
+   "step": "freeze",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition RUNNING → FROZEN"
+  },
+  {
+   "state": "RUNNING",
+   "step": "start_stage",
+   "to": "RUNNING",
+   "note": "stage receipt s1",
+   "refusal": null
+  },
+  {
+   "state": "RUNNING",
+   "step": "propose",
+   "to": "PROPOSED",
+   "note": "PROPOSAL_READY",
+   "refusal": null
+  },
+  {
+   "state": "RUNNING",
+   "step": "await_human",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition RUNNING → AWAITING_HUMAN"
+  },
+  {
+   "state": "RUNNING",
+   "step": "bind_authorization",
+   "to": null,
+   "note": null,
+   "refusal": "bind_authorization only from AWAITING_HUMAN"
+  },
+  {
+   "state": "RUNNING",
+   "step": "mark_snapshotted",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition RUNNING → SNAPSHOTTED"
+  },
+  {
+   "state": "RUNNING",
+   "step": "complete",
+   "to": "COMPLETE",
+   "note": "JOB_COMPLETE",
+   "refusal": null
+  },
+  {
+   "state": "RUNNING",
+   "step": "fail",
+   "to": "FAILED",
+   "note": "n",
+   "refusal": null
+  },
+  {
+   "state": "RUNNING",
+   "step": "mark_undone",
+   "to": null,
+   "note": null,
+   "refusal": "cannot undo from RUNNING"
+  },
+  {
+   "state": "PROPOSED",
+   "step": "qualify",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition PROPOSED → QUALIFIED"
+  },
+  {
+   "state": "PROPOSED",
+   "step": "freeze",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition PROPOSED → FROZEN"
+  },
+  {
+   "state": "PROPOSED",
+   "step": "start_stage",
+   "to": "PROPOSED",
+   "note": "stage receipt s1",
+   "refusal": null
+  },
+  {
+   "state": "PROPOSED",
+   "step": "propose",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition PROPOSED → PROPOSED"
+  },
+  {
+   "state": "PROPOSED",
+   "step": "await_human",
+   "to": "AWAITING_HUMAN",
+   "note": "await operator",
+   "refusal": null
+  },
+  {
+   "state": "PROPOSED",
+   "step": "bind_authorization",
+   "to": null,
+   "note": null,
+   "refusal": "bind_authorization only from AWAITING_HUMAN"
+  },
+  {
+   "state": "PROPOSED",
+   "step": "mark_snapshotted",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition PROPOSED → SNAPSHOTTED"
+  },
+  {
+   "state": "PROPOSED",
+   "step": "complete",
+   "to": null,
+   "note": null,
+   "refusal": "cannot complete from PROPOSED"
+  },
+  {
+   "state": "PROPOSED",
+   "step": "fail",
+   "to": "FAILED",
+   "note": "n",
+   "refusal": null
+  },
+  {
+   "state": "PROPOSED",
+   "step": "mark_undone",
+   "to": null,
+   "note": null,
+   "refusal": "cannot undo from PROPOSED"
+  },
+  {
+   "state": "AWAITING_HUMAN",
+   "step": "qualify",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition AWAITING_HUMAN → QUALIFIED"
+  },
+  {
+   "state": "AWAITING_HUMAN",
+   "step": "freeze",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition AWAITING_HUMAN → FROZEN"
+  },
+  {
+   "state": "AWAITING_HUMAN",
+   "step": "start_stage",
+   "to": "AWAITING_HUMAN",
+   "note": "stage receipt s1",
+   "refusal": null
+  },
+  {
+   "state": "AWAITING_HUMAN",
+   "step": "propose",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition AWAITING_HUMAN → PROPOSED"
+  },
+  {
+   "state": "AWAITING_HUMAN",
+   "step": "await_human",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition AWAITING_HUMAN → AWAITING_HUMAN"
+  },
+  {
+   "state": "AWAITING_HUMAN",
+   "step": "bind_authorization",
+   "to": "AUTHORIZED_APPLY",
+   "note": "human authorized",
+   "refusal": null
+  },
+  {
+   "state": "AWAITING_HUMAN",
+   "step": "mark_snapshotted",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition AWAITING_HUMAN → SNAPSHOTTED"
+  },
+  {
+   "state": "AWAITING_HUMAN",
+   "step": "complete",
+   "to": null,
+   "note": null,
+   "refusal": "cannot complete from AWAITING_HUMAN"
+  },
+  {
+   "state": "AWAITING_HUMAN",
+   "step": "fail",
+   "to": "FAILED",
+   "note": "n",
+   "refusal": null
+  },
+  {
+   "state": "AWAITING_HUMAN",
+   "step": "mark_undone",
+   "to": "UNDONE",
+   "note": "undo restored pre_tree",
+   "refusal": null
+  },
+  {
+   "state": "AUTHORIZED_APPLY",
+   "step": "qualify",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition AUTHORIZED_APPLY → QUALIFIED"
+  },
+  {
+   "state": "AUTHORIZED_APPLY",
+   "step": "freeze",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition AUTHORIZED_APPLY → FROZEN"
+  },
+  {
+   "state": "AUTHORIZED_APPLY",
+   "step": "start_stage",
+   "to": "AUTHORIZED_APPLY",
+   "note": "stage receipt s1",
+   "refusal": null
+  },
+  {
+   "state": "AUTHORIZED_APPLY",
+   "step": "propose",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition AUTHORIZED_APPLY → PROPOSED"
+  },
+  {
+   "state": "AUTHORIZED_APPLY",
+   "step": "await_human",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition AUTHORIZED_APPLY → AWAITING_HUMAN"
+  },
+  {
+   "state": "AUTHORIZED_APPLY",
+   "step": "bind_authorization",
+   "to": null,
+   "note": null,
+   "refusal": "bind_authorization only from AWAITING_HUMAN"
+  },
+  {
+   "state": "AUTHORIZED_APPLY",
+   "step": "mark_snapshotted",
+   "to": "SNAPSHOTTED",
+   "note": "applied + snapshotted",
+   "refusal": null
+  },
+  {
+   "state": "AUTHORIZED_APPLY",
+   "step": "complete",
+   "to": null,
+   "note": null,
+   "refusal": "cannot complete from AUTHORIZED_APPLY"
+  },
+  {
+   "state": "AUTHORIZED_APPLY",
+   "step": "fail",
+   "to": "FAILED",
+   "note": "n",
+   "refusal": null
+  },
+  {
+   "state": "AUTHORIZED_APPLY",
+   "step": "mark_undone",
+   "to": null,
+   "note": null,
+   "refusal": "cannot undo from AUTHORIZED_APPLY"
+  },
+  {
+   "state": "SNAPSHOTTED",
+   "step": "qualify",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition SNAPSHOTTED → QUALIFIED"
+  },
+  {
+   "state": "SNAPSHOTTED",
+   "step": "freeze",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition SNAPSHOTTED → FROZEN"
+  },
+  {
+   "state": "SNAPSHOTTED",
+   "step": "start_stage",
+   "to": "RUNNING",
+   "note": "resume s1",
+   "refusal": null
+  },
+  {
+   "state": "SNAPSHOTTED",
+   "step": "propose",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition SNAPSHOTTED → PROPOSED"
+  },
+  {
+   "state": "SNAPSHOTTED",
+   "step": "await_human",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition SNAPSHOTTED → AWAITING_HUMAN"
+  },
+  {
+   "state": "SNAPSHOTTED",
+   "step": "bind_authorization",
+   "to": null,
+   "note": null,
+   "refusal": "bind_authorization only from AWAITING_HUMAN"
+  },
+  {
+   "state": "SNAPSHOTTED",
+   "step": "mark_snapshotted",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition SNAPSHOTTED → SNAPSHOTTED"
+  },
+  {
+   "state": "SNAPSHOTTED",
+   "step": "complete",
+   "to": "COMPLETE",
+   "note": "JOB_COMPLETE",
+   "refusal": null
+  },
+  {
+   "state": "SNAPSHOTTED",
+   "step": "fail",
+   "to": "FAILED",
+   "note": "n",
+   "refusal": null
+  },
+  {
+   "state": "SNAPSHOTTED",
+   "step": "mark_undone",
+   "to": "UNDONE",
+   "note": "undo restored pre_tree",
+   "refusal": null
+  },
+  {
+   "state": "COMPLETE",
+   "step": "qualify",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition COMPLETE → QUALIFIED"
+  },
+  {
+   "state": "COMPLETE",
+   "step": "freeze",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition COMPLETE → FROZEN"
+  },
+  {
+   "state": "COMPLETE",
+   "step": "start_stage",
+   "to": "COMPLETE",
+   "note": "stage receipt s1",
+   "refusal": null
+  },
+  {
+   "state": "COMPLETE",
+   "step": "propose",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition COMPLETE → PROPOSED"
+  },
+  {
+   "state": "COMPLETE",
+   "step": "await_human",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition COMPLETE → AWAITING_HUMAN"
+  },
+  {
+   "state": "COMPLETE",
+   "step": "bind_authorization",
+   "to": null,
+   "note": null,
+   "refusal": "bind_authorization only from AWAITING_HUMAN"
+  },
+  {
+   "state": "COMPLETE",
+   "step": "mark_snapshotted",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition COMPLETE → SNAPSHOTTED"
+  },
+  {
+   "state": "COMPLETE",
+   "step": "complete",
+   "to": null,
+   "note": null,
+   "refusal": "cannot complete from COMPLETE"
+  },
+  {
+   "state": "COMPLETE",
+   "step": "fail",
+   "to": "FAILED",
+   "note": "n",
+   "refusal": null
+  },
+  {
+   "state": "COMPLETE",
+   "step": "mark_undone",
+   "to": "UNDONE",
+   "note": "undo restored pre_tree",
+   "refusal": null
+  },
+  {
+   "state": "FAILED",
+   "step": "qualify",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition FAILED → QUALIFIED"
+  },
+  {
+   "state": "FAILED",
+   "step": "freeze",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition FAILED → FROZEN"
+  },
+  {
+   "state": "FAILED",
+   "step": "start_stage",
+   "to": null,
+   "note": null,
+   "refusal": "cannot start stage from FAILED"
+  },
+  {
+   "state": "FAILED",
+   "step": "propose",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition FAILED → PROPOSED"
+  },
+  {
+   "state": "FAILED",
+   "step": "await_human",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition FAILED → AWAITING_HUMAN"
+  },
+  {
+   "state": "FAILED",
+   "step": "bind_authorization",
+   "to": null,
+   "note": null,
+   "refusal": "bind_authorization only from AWAITING_HUMAN"
+  },
+  {
+   "state": "FAILED",
+   "step": "mark_snapshotted",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition FAILED → SNAPSHOTTED"
+  },
+  {
+   "state": "FAILED",
+   "step": "complete",
+   "to": null,
+   "note": null,
+   "refusal": "cannot complete from FAILED"
+  },
+  {
+   "state": "FAILED",
+   "step": "fail",
+   "to": null,
+   "note": null,
+   "refusal": "already terminal: FAILED"
+  },
+  {
+   "state": "FAILED",
+   "step": "mark_undone",
+   "to": null,
+   "note": null,
+   "refusal": "cannot undo from FAILED"
+  },
+  {
+   "state": "UNDONE",
+   "step": "qualify",
+   "to": "QUALIFIED",
+   "note": "structural qualify",
+   "refusal": null
+  },
+  {
+   "state": "UNDONE",
+   "step": "freeze",
+   "to": "FROZEN",
+   "note": "freeze carrier",
+   "refusal": null
+  },
+  {
+   "state": "UNDONE",
+   "step": "start_stage",
+   "to": null,
+   "note": null,
+   "refusal": "cannot start stage from UNDONE"
+  },
+  {
+   "state": "UNDONE",
+   "step": "propose",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition UNDONE → PROPOSED"
+  },
+  {
+   "state": "UNDONE",
+   "step": "await_human",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition UNDONE → AWAITING_HUMAN"
+  },
+  {
+   "state": "UNDONE",
+   "step": "bind_authorization",
+   "to": null,
+   "note": null,
+   "refusal": "bind_authorization only from AWAITING_HUMAN"
+  },
+  {
+   "state": "UNDONE",
+   "step": "mark_snapshotted",
+   "to": null,
+   "note": null,
+   "refusal": "illegal transition UNDONE → SNAPSHOTTED"
+  },
+  {
+   "state": "UNDONE",
+   "step": "complete",
+   "to": null,
+   "note": null,
+   "refusal": "cannot complete from UNDONE"
+  },
+  {
+   "state": "UNDONE",
+   "step": "fail",
+   "to": null,
+   "note": null,
+   "refusal": "already terminal: UNDONE"
+  },
+  {
+   "state": "UNDONE",
+   "step": "mark_undone",
+   "to": null,
+   "note": null,
+   "refusal": "cannot undo from UNDONE"
+  }
+ ]
+}

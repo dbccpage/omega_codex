@@ -28,7 +28,7 @@ When a finite cost certificate stores `null`, the summary quotes that stored val
 
 ## Limit
 
-The witness in [AP_MD_044_null_certificate_called_infinity](../../anti/markdown/AP_MD_044_null_certificate_called_infinity.md) is the historical folder `_ic/darpa/research/wdp_joint_report_costs`, mission `wdp_joint_report_costs_20261009`. The review sentence is: "The p=q counterexample and same-free-report control reproduce costs 0 and infinity respectively." The probe JSON stores `[null, null]` for the same-free-report costs. No probe, pytest, solver, checker, or publication gate was rerun.
+The witness in [AP_MD_044_null_certificate_called_infinity](../../anti/markdown/AP_MD_044_null_certificate_called_infinity.md) is the historical folder `intelligence_community/darpa/research/wdp_joint_report_costs`, mission `wdp_joint_report_costs_20261009`. The review sentence is: "The p=q counterexample and same-free-report control reproduce costs 0 and infinity respectively." The probe JSON stores `[null, null]` for the same-free-report costs. No probe, pytest, solver, checker, or publication gate was rerun.
 
 `/woland-proof-premise-rule` still owns the omitted same-free-report hypothesis in the complete-vector shortcut. The p=q worlds with different free reports recover at cost 0, and that premise was not given this id. Round 2 records those prose objections as `RESOLVED`. That label is historical and was not rerun.
 

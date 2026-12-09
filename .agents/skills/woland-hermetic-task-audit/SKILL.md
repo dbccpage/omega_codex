@@ -14,7 +14,7 @@ families: [governance, woland, audit, verification]
 
 ## Purpose
 
-Enforce that execution runs, teamwork packets, and review artifacts in `_ic/darpa/woland/runs/` adhere strictly to hermetic task scope:
+Enforce that execution runs, teamwork packets, and review artifacts in `intelligence_community/darpa/woland/runs/` adhere strictly to hermetic task scope:
 1. **Zero Evidence Borrowing**: Evidence and receipts must originate exclusively from local test executions against the current task's frozen candidate bytes. Borrowing or inheriting an antecedent task's `PASS_TO_MASTER` receipt without fresh local execution is refused.
 2. **Strict Schema Enforcement**: Input steps and arguments must be strictly checked against declared schemas; silent coercion of scalars into operations or silent dropping of non-matching items is refused.
 
@@ -44,7 +44,7 @@ assert r.get('candidate_digest') == '<expected_hash>'
 "
 
 # 2. Check for cross-task borrowing leakage
-grep -rn "evidence.*=.*antecedent" _ic/darpa/woland/runs/<task_id>/
+grep -rn "evidence.*=.*antecedent" intelligence_community/darpa/woland/runs/<task_id>/
 ```
 
 ## Emission

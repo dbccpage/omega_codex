@@ -620,13 +620,6 @@ packages:
     target_colour: Ledger
     arity: 2
     residual: unknown
-  lib-master-librarian:
-    source_colours:
-    - Ledger
-    - Paper
-    target_colour: Ledger
-    arity: 2
-    residual: unknown
   lib-pedagogy-improvement:
     source_colours:
     - Ledger
@@ -702,7 +695,7 @@ packages:
     target_colour: Audit
     arity: 2
     residual: unknown
-  meta-dda-dag-emitter:
+  meta-ddc-dag-emitter:
     source_colours:
     - Receipt
     target_colour: Diagram
@@ -856,13 +849,13 @@ packages:
     target_colour: State
     arity: 1
     residual: unknown
-  oikonomia-promote-ooutwire:
+  oikonomia-product-manager:
     source_colours:
     - State
     target_colour: State
     arity: 1
     residual: unknown
-  omega-engine-product-manager:
+  oikonomia-promote-ooutwire:
     source_colours:
     - State
     target_colour: State

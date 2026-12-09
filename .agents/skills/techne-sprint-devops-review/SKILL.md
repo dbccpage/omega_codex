@@ -1,6 +1,6 @@
 ---
 name: techne-sprint-devops-review
-description: "Pre-retro sprint CI gate. local_ci.py, clippy, contract gates, registry integrity, claim IDs, Lean sorry scan."
+description: "Pre-retro CI and deploy gate: pr_fast_gate, local_ci, clippy, Vercel, Render, Supabase, CircleCI receipts."
 
 operad_source_colours: ["State"]
 operad_target_colour: "State"
@@ -8,44 +8,56 @@ operad_arity: 1
 operad_residual: "unknown"
 ---
 
-# Sprint Devops Review
+# `techne-sprint-devops-review`
 
-## invariance_level: Tier 11
+**AuthorityEffect:** `None`. Verifies CI, build, security, and platform deploy receipts before retrospective or production promotion.
+**Canonical Root:** `omega_engine_ppo/plans/sprints/{NNN}/`
+**Shared Laws:** [sprint_gates.md](../_shared/sprint_gates.md#cicd-and-production-deploy-gates).
 
-## Audit Checklist
+## 1. Repo & Local CI Gate Chain
 
-1. **Local CI (`python scripts/local_ci.py`):**
-   - `rustfmt --check` (incremental or full)
-   - `v1_contract_gate.ps1` (Rust contract tests pass)
-   - `packet-registry integrity` (14 mappings resolve clean)
-   - `claim_id_bijection.py` (001_coda claim ID bijection passes 100%)
-2. **Lean 4 Sorry-Scan:**
-   - Run `lean_gate_audit` sorry-scan across `omega_engine/lean4/`.
-3. **Crate & Build Integrity:**
-   - Verify touched crates build clean with zero warnings under `clippy -D warnings`.
+Run only applicable lanes based on changed files; record every output path in `devops_review.md`:
 
----
+1. **Fast PR Gate:**
+   ```bash
+   python -m omega_engine_operations.use_cases.cicd.pr_fast_gate --base origin/main
+   ```
+   Covers syntax, ruff, line endings, targeted Python tests, `rule-gate`, `op-inventory`, `skill-listing`, `f64-contract`, `language-census`, `provider-channel`, `py-float-contract`, and `web`.
+2. **Local CI & Cryptographic Receipt (core crates / release-bound):**
+   ```bash
+   python -m omega_engine_operations.entrypoints.local_ci
+   ```
+   Verify with `python -m omega_engine_operations.entrypoints.local_ci_receipt_verifier verify ...` when external verification is required.
+3. **Rust Format & Clippy (`-j 1` OOM guard, when Rust touched):**
+   ```bash
+   cargo fmt --manifest-path omega_engine/crates_rs/Cargo.toml --all --check
+   cargo clippy -j 1 --manifest-path omega_engine/crates_rs/Cargo.toml -p <crate> --all-targets -- -D warnings
+   ```
+4. **Host Parity & Operad (when skills/rules/workflows touched):**
+   ```bash
+   python omega_engine_operads/skills/governance-host-parity/scripts/check_host_parity.py
+   python omega_engine_operads/skill_operad/validate_operad.py
+   python omega_engine_operads/skill_operad/skill_compiler/rule_gate.py
+   ```
 
-## Verdict
+## 2. Platform Deploy & Receipt Matrix
 
-```text
-SPRINT_DEVOPS_REVIEW: PASS | BLOCKED
-Local CI: PASS / FAIL
-Contracts Gate: PASS / FAIL
-Lean Sorry-Scan: PASS / FAIL
-Clippy: PASS / FAIL
-Next step: Proceed to /techne-sprint-retrospective
+Every row in `devops_review.md` must record `PASS` + receipt or `N/A -- <reason>`:
 
-```
+| Platform | Verification & Receipt Standard |
+| --- | --- |
+| **Vercel** (`anomalon_web`) | Run `pr_fast_gate --base origin/main --web-only` (add `--release-candidate` for Playwright E2E on P3). Confirm `web_dependencies.json` is current (`vercel-ignore-build.mjs`), server secrets are not in `NEXT_PUBLIC_*`, and log preview URL + deploy ID + rollback ID. |
+| **Render** (`anomalon-pfp-engine`) | Verify `omega_engine_pfp/infrastructure/deployment/render.yaml` and `omega_symbol_game serve` (`--locked` release build, `sync: false` secrets). Confirm `/healthz` returns `200` on deployed SHA, `PFP_SPONSOR_*` / `PFP_WORK_*` spend caps match policy, and log rollback SHA. |
+| **Supabase** (when DB/RLS touched) | Run migration up + down cleanly on local DB, confirm `ENABLE ROW LEVEL SECURITY` on every new table + authorized/unauthorized negative-control query PASS, verify zero `SUPABASE_SERVICE_ROLE_KEY` in client bundles, check generated TS types, and record PITR/backup checkpoint before `db push`. |
+| **CircleCI + Docker** (`.circleci/config.yml`, `docker/`) | Confirm CircleCI `anomalon-ci-cd` passes `governance-and-anti-slop`, `web-product-gate`, `engine-rust-gate`, and (on `main`/`release/*`) `docker-build-and-smoke`, and archive `release_packet_summary.json` / `docker_smoke_receipt.json` before `human-prod-approval`. |
 
-### Mandatory Defect Investigation Logging (`RULE_DEFECT_INVESTIGATION_LOGGING_001`)
+## 3. Human Promotion Fence & Exit Gate
 
-Whenever this skill encounters any error, build failure, veto, linter defect, anti-pattern breach, proof/contract obstruction, or process violation:
-
-1. Automatically create a formal investigation report under:
-   `_intelligence/blackrod/investigations/investigation_{YYYYMMDD}_{skill_name}_{defect_id}.md`
-2. Include full error trace/context, root cause analysis, affected files, and recommended workflow remediation plan for Blackrod review.
-
-## Mandatory De-Linting & Encoding Cleanliness (`RULE_MARKDOWN_DELINTING_001`)
-
-Every file created or modified during the execution of this skill MUST be de-linted prior to turn completion. Run `/techne-docs-lint-hunter-killer` or `npx markdownlint-cli --fix` to verify **0 linter errors and 0 linter warnings**, and ensure no CP437/Windows-1252 Mojibake character artifacts remain (`RULE_UTF8_MOJIBAKE_CLEANLINESS_001`).
+1. Enforce `human-promotion-firewall`: agents emit `SPRINT_DEVOPS_REVIEW: PASS` and preview/verification receipts only; production promotion (`release-verification.yml` / prod deploy) requires explicit human action.
+2. Emit `omega_engine_ppo/plans/sprints/{NNN}/devops_review.md` and run:
+   ```bash
+   python -m omega_engine_operations.use_cases.cicd.sprint_gate_verifier \
+     --sprint-dir omega_engine_ppo/plans/sprints/{NNN} --stage devops \
+     --receipt-out omega_engine_ppo/plans/sprints/{NNN}/evidence/devops_gate_receipt.json
+   ```
+3. If `PASS`, proceed to `/techne-sprint-retrospective {NNN}`. If `BLOCKED`, log blockers in `1_issues/`.

@@ -1,0 +1,31 @@
+--- a/omega_engine/crates_rs/omega_symbol_game/src/invoke/wire.rs
++++ b/omega_engine/crates_rs/omega_symbol_game/src/invoke/wire.rs
+@@ -228,7 +228,13 @@
+         assert!(zero_items.is_err());
+         let zero_cap = BoundaryRecord31b3f58e::try_admit(1, 0);
+         assert!(zero_cap.is_err());
+-        assert_eq!(BoundaryError31b3f58e::EmptyAdmission.violated_invariant(), "admitted_items >= 1");
+-        assert_eq!(BoundaryError31b3f58e::CapacityZero.violated_invariant(), "capacity_bound >= 1");
+-    }
+-}
++        assert_eq!(
++            BoundaryError31b3f58e::EmptyAdmission.violated_invariant(),
++            "admitted_items >= 1"
++        );
++        assert_eq!(
++            BoundaryError31b3f58e::CapacityZero.violated_invariant(),
++            "capacity_bound >= 1"
++        );
++    }
++}
+--- a/omega_engine_operations/use_cases/cicd/challenge_harness_lints.py
++++ b/omega_engine_operations/use_cases/cicd/challenge_harness_lints.py
+@@ -285,7 +285,7 @@
+     ),
+     (
+         "omega_engine/crates_rs/omega_symbol_game/src/invoke/wire.rs",
+-        "af325d2e7d25f3745ee28ef9df04ece684febed1c6d39752ea6c03bb20740ee1",
++        "921af4ad9a3cd42b8c9bdaa0f012fc802de3cd95b4a3a111fd5e0c1cb415e700",
+         "canonical_json_claim", "claims the RFC-numbered canonical JSON scheme", 2,
+         "two error-arm diagnostic labels, not successful conformance evidence",
+     ),

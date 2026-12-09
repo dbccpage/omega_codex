@@ -35,7 +35,7 @@ def _get_digest_path(repo_root: Path) -> Path:
 def _find_farmed_antibodies(repo_root: Path) -> list[Path]:
     files = list((repo_root / ".agents" / "antibodies").glob("ab_*.json"))
     if not files:
-        files = list((repo_root / "_ic" / "nara" / "_archive" / "telemetry" / "antibodies").glob("ab_*.json"))
+        files = list((repo_root / "intelligence_community" / "nara" / "_archive" / "telemetry" / "antibodies").glob("ab_*.json"))
     if not files:
         files = list(repo_root.rglob("ab_*.json"))
     return files

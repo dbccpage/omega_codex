@@ -204,7 +204,7 @@ for another explicit snapshot; preserve all prior bundles.
 
 Cleanup is optional: `teamwork cleanup --state <completed.json> --plan
 <operator-plan.json> --receipt <new-receipt.json>`. Use the guide's small explicit
-plan for named untracked copies under `_ic/woland/working/<task>/` only.
+plan for named untracked copies under `intelligence_community/woland/working/<task>/` only.
 Require exact retained bytes and pinned Git recovery, current original-task and
 final-digestion readback, and the existing native lifecycle/retention decision.
 An open finding, live reference, lease, hold, failed readback or grace refusal
@@ -248,7 +248,7 @@ Geometry is diagnostic: entropy/purity never admit a candidate or establish mean
 See the [geometry runbook](../../../omega_engine_woland/documentation/prompt_geometry.md).
 
 Checkpoints write UNS `uns.md`, UTS `uts.jsonl` and the single DDA tape `ddc.jsonl`
-beside state in `<state-stem>.reports/`. Terminal bundles under `_ic/woland/` add
+beside state in `<state-stem>.reports/`. Terminal bundles under `intelligence_community/woland/` add
 `summary.json`, `receipt.json` and a `mam/` story, with no separate `dda*` file. Retain state on
 `REPORTING_FAILED`; retry `teamwork persist --state <state>`. Use actual dialogue, checks and outcomes; missing roles stay missing and IDE billing stays unobserved.
 Historical `novella.md`/DDA bytes/readers and DDC semantics remain; replay creates no run. AutoP/learning runs once per outer run.

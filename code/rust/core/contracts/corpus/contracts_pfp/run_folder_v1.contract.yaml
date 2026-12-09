@@ -30,7 +30,7 @@ descriptor:
 doctrine:
   summary: >-
     RunFolderV1 encapsulates an immutable, content-addressed execution directory
-    under _ic/darpa/symbol_game/runs/ sealed with a receipt binding all files
+    under intelligence_community/darpa/symbol_game/runs/ sealed with a receipt binding all files
     and stream heads.
   invariants:
     - "Every execution produces exactly one sealed folder whose receipt.json binds all SHA-256 digests."

@@ -1,102 +1,18 @@
-# Architecture drift response
+# Architecture Drift & Report Style
 
-`AuthorityEffect: None.` Reference material for [`sprint-vp-briefing`](../SKILL.md).
+`AuthorityEffect: None.` Reference for [`techne-sprint-vp-briefing`](../SKILL.md).
 
-Moved out of `SKILL.md` on 2026-09-03 to bring that file under the
-300-line ceiling `auto-oe-autop` declares. The content is
-unchanged; only its location moved.
+## Drift Triggers
 
-## If architecture drift is severe
+Flag immediately and halt new feature scope if the sprint introduced:
+- Agents or skills claiming execution or promotion authority (`AuthorityEffect != None`)
+- Re-export shims or outward imports from `domain/`
+- Unverified LLM outputs promoted without a deterministic verifier or falsifier
+- Tautological, skipped, or mock-only tests replacing behavioral assertions
+- Client-side exposure of server secrets (`SUPABASE_SERVICE_ROLE_KEY`, `CLERK_SECRET_KEY`) or missing RLS
 
-```text
-Stop adding features.
-Schedule architecture cleanup sprint.
+## Blunt Style Law
 
-``` ext
-
----
-
-# Style Rules
-
-Use direct language.
-
-Allowed:
-
-```text
-This is not DONE.
-This evidence does not support the claim.
-This test is decorative.
-This story must lose credit.
-This requires Blackrod action.
-This is an SVP-level risk.
-
-``` ext
-
-Forbidden:
-
-```text
-Looks good overall.
-Probably fine.
-Seems implemented.
-I assume tests passed.
-The team did a great job.
-This should be okay.
-
-``` ext
-
----
-
-# Report Artifact Paths
-
-Unless the user specifies otherwise, write or recommend these paths:
-
-```text
-coda_project_planning/sprints/{SPRINT_ID}/vp_engineering_report.md
-coda_project_planning/sprints/{SPRINT_ID}/blackrod_action_report.md
-coda_project_planning/sprints/{SPRINT_ID}/svp_report.md
-
-``` ext
-
-The SVP report is created only if escalation is needed or requested.
-
----
-
-# Story Credit Rule
-
-A story receives delivered-point credit only if:
-
-* verified status is `DONE_WITH_EVIDENCE` ext
-* required tests passed
-* evidence path exists
-* no critical test-quality findings remain
-
-If claimed DONE but evidence is missing:
-
-```text
-Verified status: DONE_BUT_EVIDENCE_MISSING
-Delivered points: 0
-Blackrod action: revoke DONE credit
-
-``` ext
-
----
-
-# Optional Woland Handoff
-
-If the sprint reveals hidden contradiction, unrouted solver power, architecture drift,
-fake certainty, or unexplained residue, VP Engineering may recommend Woland review.
-
-Woland provides adversarial diagnosis.
-Blackrod retains final enforcement authority.
-
----
-
-# Final Rule
-
-```text
-Engineering truth first.
-Blackrod action next.
-SVP clarity when needed.
-No fake DONE.
-
-``` ext
+- **Use:** `"This is not DONE."`, `"Evidence missing; 0 points credited."`, `"Requires Blackrod enforcement."`, `"Risk Score 0.85 -> SVP escalation required."`
+- **Omit:** `"Looks good overall"`, `"Probably fine"`, `"Seems implemented"`.
+- **Story Credit Rule:** A story receives credit only when `DONE_WITH_RECEIPT` has a verified `evidence/` path, passing tests, and 0 open Soviet Inspector vetoes.

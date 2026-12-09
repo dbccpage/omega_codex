@@ -28,7 +28,7 @@ Differentiate every factor in the product. Keep every Leibniz summand. Read the 
 
 ## Limit
 
-The witness is the 2026-10-06 brief `_ic/darpa/research/briefs/projection_obstruction_jets`. No proposal bytes were decoded, no pytest or Lean command was rerun, and `paper_candidate.md` was not opened. Controller status `Verified` does not extend these arithmetic notes to the analytic limit.
+The witness is the 2026-10-06 brief `intelligence_community/darpa/research/briefs/projection_obstruction_jets`. No proposal bytes were decoded, no pytest or Lean command was rerun, and `paper_candidate.md` was not opened. Controller status `Verified` does not extend these arithmetic notes to the analytic limit.
 
 `AP_MD_003` still owns the sentence that calls the ambient traceless space the product tangent space. It does not state this product-rule summand. `AP_MD_005` still owns a quotient, evaluation, or cohomology name at the wrong degree. `AP_MD_029` still owns an intersection with no common ambient set. `AP_MD_051` still owns a printed rational that is not the value of the formula beside it. `AP_MD_022` still owns axiom-free lines quoted in place of a failed `.olean` create.
 

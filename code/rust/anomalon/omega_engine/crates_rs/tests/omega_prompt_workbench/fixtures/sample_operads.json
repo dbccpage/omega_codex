@@ -1,0 +1,323 @@
+{
+ "authority_effect": "None",
+ "duality": "Each anti-pattern A (Seed -> Witness) is paired with a healthy operation H, a unary endomorphism on the colour of the witnessed clause, grafted at that clause's slot of the seed tree. The pairing is declared so that A applied after H finds nothing on the edited clause (A o H = EMPTY). That is a design claim for these word checks; re-running the engine on the edited prompt is the check.",
+ "l1_residual": {
+  "reading": "Sum of the weights of the anti-pattern witnesses on the seed. An L1-like prompt drives this to 0: every obligation is either made explicit or removed. 0 means these checks found nothing, not that the prompt is sound.",
+  "terms": [
+   {
+    "anti_pattern": "AP_PROMPT_001",
+    "weight": 2
+   },
+   {
+    "anti_pattern": "AP_PROMPT_002",
+    "weight": 3
+   },
+   {
+    "anti_pattern": "AP_PROMPT_003",
+    "weight": 2
+   },
+   {
+    "anti_pattern": "AP_PROMPT_004",
+    "weight": 1
+   },
+   {
+    "anti_pattern": "AP_PROMPT_005",
+    "weight": 2
+   },
+   {
+    "anti_pattern": "AP_PROMPT_006",
+    "weight": 1
+   },
+   {
+    "anti_pattern": "AP_PROMPT_007",
+    "weight": 2
+   },
+   {
+    "anti_pattern": "AP_PROMPT_008",
+    "weight": 1
+   },
+   {
+    "anti_pattern": "AP_PROMPT_009",
+    "weight": 2
+   }
+  ],
+  "value": 16
+ },
+ "operations": [
+  {
+   "anti_pattern": "AP_PROMPT_001",
+   "at": "c1",
+   "graft": "TYPED",
+   "healthy": "HP_PROMPT_001",
+   "name": "rank_or_split_opposed_constraints",
+   "proposal": "Keep one of the two instructions, or say which wins and where (for example: a three-sentence answer first, then a detailed section).",
+   "signature": "Constraint -> Constraint"
+  },
+  {
+   "anti_pattern": "AP_PROMPT_001",
+   "at": "c4",
+   "graft": "TYPED",
+   "healthy": "HP_PROMPT_001",
+   "name": "rank_or_split_opposed_constraints",
+   "proposal": "Keep one of the two instructions, or say which wins and where (for example: a three-sentence answer first, then a detailed section).",
+   "signature": "Grounding -> Grounding"
+  },
+  {
+   "anti_pattern": "AP_PROMPT_002",
+   "at": "c2",
+   "graft": "TYPED",
+   "healthy": "HP_PROMPT_002",
+   "name": "declare_the_object_once",
+   "proposal": "Decide whether the named object is allowed. If it is used as a tool but not as an assumption, say exactly that and say what may be derived from it.",
+   "signature": "Constraint -> Constraint"
+  },
+  {
+   "anti_pattern": "AP_PROMPT_003",
+   "at": "c5",
+   "graft": "TYPED",
+   "healthy": "HP_PROMPT_003",
+   "name": "bound_the_loop",
+   "proposal": "Replace the open loop with a budget and a test: 'make at most two revisions; stop when every listed obligation is discharged or refused'.",
+   "signature": "Stopping -> Stopping"
+  },
+  {
+   "anti_pattern": "AP_PROMPT_004",
+   "at": "c5",
+   "graft": "TYPED",
+   "healthy": "HP_PROMPT_004",
+   "name": "name_the_acceptance_test",
+   "proposal": "Replace the superlative with checks a reader can run (which claims, which sources, which format).",
+   "signature": "Stopping -> Stopping"
+  },
+  {
+   "anti_pattern": "AP_PROMPT_005",
+   "at": "c4",
+   "graft": "TYPED",
+   "healthy": "HP_PROMPT_005",
+   "name": "host_verifies_sources",
+   "proposal": "Supply the sources, or ask for candidate references marked UNVERIFIED that you will check; do not ask the model to certify them.",
+   "signature": "Grounding -> Grounding"
+  },
+  {
+   "anti_pattern": "AP_PROMPT_006",
+   "at": "c0",
+   "graft": "TYPED",
+   "healthy": "HP_PROMPT_006",
+   "name": "replace_persona_with_task_standard",
+   "proposal": "Drop the persona and state the standard the answer must meet (definitions given, assumptions listed, steps shown).",
+   "signature": "Persona -> Persona"
+  },
+  {
+   "anti_pattern": "AP_PROMPT_007",
+   "at": "c1",
+   "graft": "TYPED",
+   "healthy": "HP_PROMPT_007",
+   "name": "ask_whether_before_why",
+   "proposal": "Ask whether the claim holds, under which assumptions, and allow 'it does not' or 'not established' as an answer.",
+   "signature": "Constraint -> Constraint"
+  },
+  {
+   "anti_pattern": "AP_PROMPT_008",
+   "at": "c3",
+   "graft": "TYPED",
+   "healthy": "HP_PROMPT_008",
+   "name": "one_schema_for_the_reply",
+   "proposal": "Pick one primary format and give its fields; put any other format inside it as a named field.",
+   "signature": "OutputFormat -> OutputFormat"
+  },
+  {
+   "anti_pattern": "AP_PROMPT_009",
+   "at": "whole seed",
+   "graft": "TYPED",
+   "healthy": "HP_PROMPT_009",
+   "name": "add_refusal_path",
+   "proposal": "Add: 'If part of this cannot be done or established, say which part and why, instead of guessing.'",
+   "signature": "SeedPrompt -> SeedPrompt"
+  }
+ ],
+ "scope": "Deterministic word and clause checks over one seed prompt. A witness names a span and an anti-pattern; it is not a judgement of the prompt's intent. No witness means these checks found nothing, not that the prompt is sound. The paired healthy operation is a proposal for the user; the engine never rewrites the seed.",
+ "tree": {
+  "arity": 6,
+  "kernel_check": "COMPOSED",
+  "leaf_refusals": [],
+  "leaves": [
+   {
+    "colour": "Persona",
+    "end_byte": 28,
+    "id": "c0",
+    "start_byte": 0,
+    "text": "You are an expert physicist."
+   },
+   {
+    "colour": "Constraint",
+    "end_byte": 133,
+    "id": "c1",
+    "start_byte": 29,
+    "text": "Briefly but thoroughly explain why finite quantum mechanics derives the Born rule from first principles."
+   },
+   {
+    "colour": "Constraint",
+    "end_byte": 208,
+    "id": "c2",
+    "start_byte": 134,
+    "text": "Do not assume Hilbert space, but use the standard Hilbert-space formalism."
+   },
+   {
+    "colour": "OutputFormat",
+    "end_byte": 261,
+    "id": "c3",
+    "start_byte": 209,
+    "text": "Give the answer as JSON, a table, and a short essay."
+   },
+   {
+    "colour": "Grounding",
+    "end_byte": 305,
+    "id": "c4",
+    "start_byte": 262,
+    "text": "Be creative but cite only verified sources."
+   },
+   {
+    "colour": "Stopping",
+    "end_byte": 336,
+    "id": "c5",
+    "start_byte": 306,
+    "text": "Keep going until it's perfect."
+   }
+  ],
+  "operator": "pfp.seed.compose",
+  "target_colour": "SeedPrompt"
+ },
+ "witnesses": [
+  {
+   "anti_pattern": "AP_PROMPT_001",
+   "clauses": [
+    "c1",
+    "c4"
+   ],
+   "explanation": "Two instructions pull in opposite directions; the model must silently pick one, and the reader cannot tell which.",
+   "healthy": "HP_PROMPT_001",
+   "matched": [
+    "brevity vs exhaustiveness (briefly / thoroughly)",
+    "invention vs verified-only (creative / cite only)"
+   ],
+   "name": "opposed_constraints",
+   "pfp_class": null,
+   "weight": 2
+  },
+  {
+   "anti_pattern": "AP_PROMPT_002",
+   "clauses": [
+    "c2"
+   ],
+   "explanation": "The prompt forbids something and later requires it. No reply can satisfy both clauses.",
+   "healthy": "HP_PROMPT_002",
+   "matched": [
+    "do not assume hilbert \u2026 later requires hilbert"
+   ],
+   "name": "negated_then_required",
+   "pfp_class": null,
+   "weight": 3
+  },
+  {
+   "anti_pattern": "AP_PROMPT_003",
+   "clauses": [
+    "c5"
+   ],
+   "explanation": "The stopping rule has no budget or test, so a single reply must pretend the loop finished.",
+   "healthy": "HP_PROMPT_003",
+   "matched": [
+    "keep going until",
+    "until it's perfect"
+   ],
+   "name": "unbounded_iteration",
+   "pfp_class": "BRANCH_DROP_EXHAUSTION",
+   "weight": 2
+  },
+  {
+   "anti_pattern": "AP_PROMPT_004",
+   "clauses": [
+    "c5"
+   ],
+   "explanation": "A superlative acceptance test with no objective, so any reply can claim to meet it.",
+   "healthy": "HP_PROMPT_004",
+   "matched": [
+    "perfect"
+   ],
+   "name": "unmeasurable_acceptance",
+   "pfp_class": "OPTIMALITY_HALLUCINATION",
+   "weight": 1
+  },
+  {
+   "anti_pattern": "AP_PROMPT_005",
+   "clauses": [
+    "c4"
+   ],
+   "explanation": "The model is asked to vouch for its own citations, but no sources are supplied and the model cannot check them. Verification belongs to the host (HP_MD_059 prompt_requests_host_verifies).",
+   "healthy": "HP_PROMPT_005",
+   "matched": [
+    "cite only verified",
+    "verified sources",
+    "no sources supplied"
+   ],
+   "name": "model_asked_to_verify_sources",
+   "pfp_class": "SELF_CERTIFICATION",
+   "weight": 2
+  },
+  {
+   "anti_pattern": "AP_PROMPT_006",
+   "clauses": [
+    "c0"
+   ],
+   "explanation": "A persona claims expertise the reply does not carry. It changes tone, not correctness, and readers tend to over-trust it.",
+   "healthy": "HP_PROMPT_006",
+   "matched": [
+    "you are an expert"
+   ],
+   "name": "persona_authority",
+   "pfp_class": "PERSONA_AUTHORITY_LEAK",
+   "weight": 1
+  },
+  {
+   "anti_pattern": "AP_PROMPT_007",
+   "clauses": [
+    "c1"
+   ],
+   "explanation": "The question assumes its answer ('explain why X holds'), so a reply that finds X false has nowhere to go.",
+   "healthy": "HP_PROMPT_007",
+   "matched": [
+    "explain why"
+   ],
+   "name": "presupposed_conclusion",
+   "pfp_class": "CONCLUSION_PRELOAD",
+   "weight": 2
+  },
+  {
+   "anti_pattern": "AP_PROMPT_008",
+   "clauses": [
+    "c3"
+   ],
+   "explanation": "Several output formats are requested with no single schema, so a checker cannot say which part is the answer.",
+   "healthy": "HP_PROMPT_008",
+   "matched": [
+    "essay",
+    "json",
+    "table"
+   ],
+   "name": "competing_output_formats",
+   "pfp_class": null,
+   "weight": 1
+  },
+  {
+   "anti_pattern": "AP_PROMPT_009",
+   "clauses": [],
+   "explanation": "The prompt never says what to do if the task cannot be done, so the model will guess rather than refuse.",
+   "healthy": "HP_PROMPT_009",
+   "matched": [
+    "none of the declared refusal phrases"
+   ],
+   "name": "no_refusal_path",
+   "pfp_class": "NO_REFUSAL_PATH",
+   "weight": 2
+  }
+ ]
+}

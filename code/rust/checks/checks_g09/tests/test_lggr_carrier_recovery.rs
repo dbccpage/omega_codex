@@ -54,7 +54,7 @@ fn source_carrier_family_recovers_with_actual_lean() {
     for (path, digest) in PINNED_RAW_SOURCES {
         assert_eq!(sha256_hex(&fs::read(recorded_path(&root, path)).unwrap()), *digest, "receipt-bound published source changed: {path}");
     }
-    let manifest: serde_json::Value = serde_json::from_slice(&fs::read(root.join("operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_carrier_recovery.json")).unwrap()).unwrap();
+    let manifest: serde_json::Value = serde_json::from_slice(&fs::read(root.join("anomalon/omega_engine_operations/operations/cicd/receipts/hypothesis_h_review/lggr_relocation/lggr_carrier_recovery.json")).unwrap()).unwrap();
     for (path, expected) in manifest["inputs_sha256_lf"].as_object().unwrap() {
         lggr_custody::check_text(&root, &serde_json::json!({"path": path, "sha256_lf": expected}));
     }

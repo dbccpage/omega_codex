@@ -2,7 +2,13 @@
 
 **AuthorityEffect:** None.
 
-Parent: [Education Documentation Naming](../../../../../rules/docs/rl_education_documentation_naming.md). Load for the matching predicate, not every task.
+Anomalon keeps the four historical candidate clauses below as a reference. The
+curriculum moved to the education estate in omega_codex. That repository
+retains the rule text, whose recorded load path still uses the former directory.
+The archived paths and enforcement descriptions below refer to the earlier estate.
+[Transfer commit](https://github.com/dbccpage/anomalon/commit/12db7d7589f417ee96fc904d5868e16f3f1df0b2)
+and [owner rule at the reviewed revision](https://github.com/dbccpage/omega_codex/blob/4a004a8470025f0f9968fd60c03e05c84ccc7da9/.agents/rules/docs/rl_education_documentation_naming.md)
+for the [transferred curriculum](https://github.com/dbccpage/omega_codex/tree/4a004a8470025f0f9968fd60c03e05c84ccc7da9/education/9_omega_engine_documentation).
 
 # Education Documentation Naming Convention
 

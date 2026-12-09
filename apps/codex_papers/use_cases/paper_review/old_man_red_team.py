@@ -72,7 +72,7 @@ class OldManRedTeam:
 
     def __init__(self, repo_root: Optional[pathlib.Path] = None, output_dir: Optional[pathlib.Path] = None):
         self.repo_root = repo_root or _find_repo_root()
-        self.output_dir = output_dir or (self.repo_root / "_ic/nga/omc_dags")
+        self.output_dir = output_dir or (self.repo_root / "intelligence_community/nga/omc_dags")
 
     def audit_paper(
         self,

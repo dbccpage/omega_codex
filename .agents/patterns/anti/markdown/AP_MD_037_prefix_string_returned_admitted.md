@@ -30,7 +30,7 @@ An admission interface treats a signature-shaped prefix as authorization. The st
 
 Historical integration note, not a fresh admission run. This digest did not run `integration_repro.py`, `integration_domain_repro.ps1`, `replay.ps1`, or `lake`, and it did not rebuild the native binary.
 
-`_ic/darpa/research/inputs/pfp_second_pass_20261008/integration_evidence.md`, finding D3, 2026-10-08:
+`intelligence_community/darpa/research/inputs/pfp_second_pass_20261008/integration_evidence.md`, finding D3, 2026-10-08:
 
 > Executed `authorize_admission(...,"SIG_HUMAN_OPERATOR_forged")` returned ADMITTED and updated the controller's ephemeral state. This demonstrates that this named admission interface is not a cryptographic authorization gate, not that an external production service has been breached.
 

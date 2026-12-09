@@ -57,7 +57,7 @@ Three defects stopped or silently damaged one monograph build on 2026-10-06:
 2. **No backslash command glued to a word in prose.** Under `raw_tex`, `W\T` (a set difference) or `C:\Users` becomes an undefined control sequence. Write `∖` (U+2216) or `$W\setminus T$`, and put paths in code spans.
 3. **Zero `Missing character` lines in the TeX log.** XeLaTeX drops a glyph the font lacks and still exits 0. Map each one in the preamble with `\newunicodechar`, using the kit's `\um{...}` macro for math symbols.
 
-Checked by `omega_engine_research_papers/domain/rules/pandoc_build_rules.py` (gate rules `R_PANDOC_SINGLE_BACKSLASH_MATH`, `R_MD_PROSE_BACKSLASH` and `R_TEX_MISSING_GLYPHS`). The same log scan runs in `paper_edition` rebuild, in review Stage 5, and in checklist `C03`.
+Checked by `omega_codex/atlas/research/domain/rules/pandoc_build_rules.py` (gate rules `R_PANDOC_SINGLE_BACKSLASH_MATH`, `R_MD_PROSE_BACKSLASH` and `R_TEX_MISSING_GLYPHS`). The same log scan runs in `paper_edition` rebuild, in review Stage 5, and in checklist `C03`.
 
 ---
 

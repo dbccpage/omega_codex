@@ -27,7 +27,7 @@ An efficiency sentence compares a cochain reconstruction only with brute-force e
 
 ## Witness
 
-Historical review and receipts, not a fresh experiment. This digest did not rerun native tests, the replay, lake, or XeLaTeX. Run `wdp_question_encoding_20261008`, read from `_ic/darpa/research/`. Audit row `QPE_AUDIT_4` in `wdp_question_encoding_inputs/r1_stage3.json` says:
+Historical review and receipts, not a fresh experiment. This digest did not rerun native tests, the replay, lake, or XeLaTeX. Run `wdp_question_encoding_20261008`, read from `intelligence_community/darpa/research/`. Audit row `QPE_AUDIT_4` in `wdp_question_encoding_inputs/r1_stage3.json` says:
 
 > Comparing a cochain reconstruction only with brute force would attribute a generic linear-structure gain to cochains.
 

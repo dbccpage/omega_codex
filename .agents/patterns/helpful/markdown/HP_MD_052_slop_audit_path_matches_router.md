@@ -16,7 +16,7 @@ authority_effect: None
 
 ## Description
 
-The skill, the taxonomy, and `comment_slop_router.py` name one output directory. For this router that directory is `_ic/nro/documentation/slop_audit/<relative_path>.md`.
+The skill, the taxonomy, and `comment_slop_router.py` name one output directory. For this router that directory is `intelligence_community/nro/documentation/slop_audit/<relative_path>.md`.
 
 ## Structural Signature
 

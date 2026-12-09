@@ -4,7 +4,7 @@ description: "Reject syntax before costly parsing."
 metadata:
   omega-arity: "1"
   omega-contract: "omega_engine_operads/catalog/contracts/v1/lessons/woland-parser-work-antipattern.json"
-  omega-contracts-digest: "sha256:e459b0eaf5ad27db4dda4ece648312c9e20d6e2a38ed98be19f818fc39cf5817"
+  omega-contracts-digest: "sha256:14a594f4cd26b999efdef814e2b217f110d373612f5efb40a3d3bd8bf1534ecd"
   omega-generated: "oewas.typed-capability.v1"
   omega-kind: "anti_pattern"
   omega-residual: "unknown"
@@ -22,7 +22,7 @@ Review every public parsing entry and helper. Reject out-of-grammar text before 
 
 ## Digested lesson
 
-Source: `_ic/nara/historical/oewas007/research/wdp_calibrated_recovery/reviews/r1_code.json` @ `32454fda2b42454792f6d49ec22e7304a4e30ba6` (sha256:32f2b965aa32c08af29a76b202e98e2104d3e787d52d7edfaf7ab74ef8e1d27f).
+Source: `intelligence_community/nara/historical/oewas007/research/wdp_calibrated_recovery/reviews/r1_code.json` @ `32454fda2b42454792f6d49ec22e7304a4e30ba6` (sha256:32f2b965aa32c08af29a76b202e98e2104d3e787d52d7edfaf7ab74ef8e1d27f).
 
 Source excerpt (evidence to inspect):
 
@@ -54,7 +54,7 @@ Both parsers call Fraction(value) before checking canonical rational syntax.
 
 Ordered signature: `(candidate: Code) -> result: Audit`.
 
-Contracts: `sha256:e459b0eaf5ad27db4dda4ece648312c9e20d6e2a38ed98be19f818fc39cf5817`.
+Contracts: `sha256:14a594f4cd26b999efdef814e2b217f110d373612f5efb40a3d3bd8bf1534ecd`.
 
 Source admission: `Unadmitted`. AuthorityEffect: None.
 This on-demand instruction package does not install an ambient rule, execute a detector or activate an antibody.

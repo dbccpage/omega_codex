@@ -98722,7 +98722,7 @@
       "status_detail": "OPEN_PROOF_OBLIGATION",
       "layer": "6_OWED_BRIDGES",
       "title": "An unavailable or timed-out checker must yield verification-unavailable or budget refusal, never a …",
-      "statement": "Recovered claim (low value): An unavailable or timed-out checker must yield verification-unavailable or budget refusal, never a certificate-mismatch (refutation) verdict. Legacy source: eis/antibodies/ab_checker_outage_is_not_certificate_refutation.json; _ic/darpa/adversary/self_digestion/witnesses/adversary-native-gate-unavailable-then-native-gates-fail.json. Listed in the legacy claim map legacy_2026-11-10/PFP-43.map.json as PFP-43/checker-outage-not-refutation; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
+      "statement": "Recovered claim (low value): An unavailable or timed-out checker must yield verification-unavailable or budget refusal, never a certificate-mismatch (refutation) verdict. Legacy source: eis/antibodies/ab_checker_outage_is_not_certificate_refutation.json; intelligence_community/darpa/adversary/self_digestion/witnesses/adversary-native-gate-unavailable-then-native-gates-fail.json. Listed in the legacy claim map legacy_2026-11-10/PFP-43.map.json as PFP-43/checker-outage-not-refutation; not found on main. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
       "research_map_refs": [
         "INTAKE-2026-11-16"
       ],

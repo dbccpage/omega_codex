@@ -64,14 +64,14 @@ Preserve historical evidence already present and reference it when useful.
 
 ## Exclusive Output Destination Invariant
 
-Every `/woland-digests` and `/woland` run will write their output directly to `_ic/woland/` and nowhere else:
-- All digestion analysis outputs, reports, extracted lesson proposals, and state files must be written directly under `_ic/woland/` (e.g. `_ic/woland/<task_key>_digestion.md`, `_ic/woland/<task_key>_digestion.json`).
-- When explicit machine packets or exchange states are needed, use paths directly within `_ic/woland/`:
-  - `--output _ic/woland/intake.json`
-  - `--lessons _ic/woland/lessons.json`
-  - `--output _ic/woland/learned.json`
-  - `--state _ic/woland/task.json`
-- Digestion runs must never write output files or intermediate notes to other agency folders, active research paths, scratch directories, or arbitrary locations outside `_ic/woland/`.
+Every `/woland-digests` and `/woland` run will write their output directly to `intelligence_community/woland/` and nowhere else:
+- All digestion analysis outputs, reports, extracted lesson proposals, and state files must be written directly under `intelligence_community/woland/` (e.g. `intelligence_community/woland/<task_key>_digestion.md`, `intelligence_community/woland/<task_key>_digestion.json`).
+- When explicit machine packets or exchange states are needed, use paths directly within `intelligence_community/woland/`:
+  - `--output intelligence_community/woland/intake.json`
+  - `--lessons intelligence_community/woland/lessons.json`
+  - `--output intelligence_community/woland/learned.json`
+  - `--state intelligence_community/woland/task.json`
+- Digestion runs must never write output files or intermediate notes to other agency folders, active research paths, scratch directories, or arbitrary locations outside `intelligence_community/woland/`.
 
 ## Choose the Structure That Helps
 
@@ -142,7 +142,7 @@ return observations to this outer finish and never recurse through more hooks.
 Report what was read, the actual applied paths, recheck results and the remaining
 next task. Guidance in the normal response/next worker brief is enough. In
 accordance with the active vs terminal estate demarcation, no digested source
-file may remain in the active `_ic/` tree once digestion completes: remove fully
+file may remain in the active `intelligence_community/` tree once digestion completes: remove fully
 processed files via `git rm` (pruning any now-empty directory branches) or relocate
 non-reproducible historical records to immutable archive storage so that completed
 files do not linger to be repeatedly re-digested across sessions. All newly codified
@@ -154,12 +154,12 @@ immutable custody.
 ## Optional Typed Interchange and Custody
 
 When the task needs a source-bound machine packet, use the existing commands;
-the format and backend remain compatible. Output paths must resolve directly to `_ic/woland/`.
+the format and backend remain compatible. Output paths must resolve directly to `intelligence_community/woland/`.
 
 ```bash
-python -m omega_engine_woland.entrypoints.cli teamwork intake --repo-root . --source path/to/report.md --output _ic/woland/intake.json
-python -m omega_engine_woland.entrypoints.cli teamwork learn --repo-root . --intake _ic/woland/intake.json --lessons _ic/woland/lessons.json --output _ic/woland/learned.json
-python -m omega_engine_woland.entrypoints.cli teamwork start --objective "<next task>" --brief _ic/woland/learned.json --state _ic/woland/next-task.json
+python -m omega_engine_woland.entrypoints.cli teamwork intake --repo-root . --source path/to/report.md --output intelligence_community/woland/intake.json
+python -m omega_engine_woland.entrypoints.cli teamwork learn --repo-root . --intake intelligence_community/woland/intake.json --lessons intelligence_community/woland/lessons.json --output intelligence_community/woland/learned.json
+python -m omega_engine_woland.entrypoints.cli teamwork start --objective "<next task>" --brief intelligence_community/woland/learned.json --state intelligence_community/woland/next-task.json
 ```
 
 The optional `lessons.json` uses the existing nine fields: `source_path`,

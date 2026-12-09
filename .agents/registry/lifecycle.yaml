@@ -452,11 +452,6 @@ packages:
     scripts: false
     tests: false
     declared_status: null
-  lib-master-librarian:
-    stage: TYPED
-    scripts: false
-    tests: false
-    declared_status: null
   lib-pedagogy-improvement:
     stage: TYPED
     scripts: false
@@ -512,7 +507,7 @@ packages:
     scripts: false
     tests: false
     declared_status: provisional
-  meta-dda-dag-emitter:
+  meta-ddc-dag-emitter:
     stage: TYPED
     scripts: false
     tests: false
@@ -632,12 +627,12 @@ packages:
     scripts: false
     tests: false
     declared_status: null
-  oikonomia-promote-ooutwire:
+  oikonomia-product-manager:
     stage: TYPED
     scripts: false
     tests: false
     declared_status: null
-  omega-engine-product-manager:
+  oikonomia-promote-ooutwire:
     stage: TYPED
     scripts: false
     tests: false

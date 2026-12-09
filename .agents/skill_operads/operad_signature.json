@@ -24,7 +24,7 @@
       "agent_scope": [
         "all"
       ],
-      "residual_effect": "residual_unknown"
+      "residual_effect": "unknown"
     },
     {
       "skill_id": "id_code",
@@ -38,7 +38,7 @@
       "agent_scope": [
         "all"
       ],
-      "residual_effect": "residual_unknown"
+      "residual_effect": "unknown"
     },
     {
       "skill_id": "id_contract",
@@ -52,7 +52,7 @@
       "agent_scope": [
         "all"
       ],
-      "residual_effect": "residual_unknown"
+      "residual_effect": "unknown"
     },
     {
       "skill_id": "id_diagram",
@@ -66,7 +66,7 @@
       "agent_scope": [
         "all"
       ],
-      "residual_effect": "residual_unknown"
+      "residual_effect": "unknown"
     },
     {
       "skill_id": "id_ledger",
@@ -80,7 +80,7 @@
       "agent_scope": [
         "all"
       ],
-      "residual_effect": "residual_unknown"
+      "residual_effect": "unknown"
     },
     {
       "skill_id": "id_paper",
@@ -94,7 +94,7 @@
       "agent_scope": [
         "all"
       ],
-      "residual_effect": "residual_unknown"
+      "residual_effect": "unknown"
     },
     {
       "skill_id": "id_post",
@@ -108,7 +108,7 @@
       "agent_scope": [
         "all"
       ],
-      "residual_effect": "residual_unknown"
+      "residual_effect": "unknown"
     },
     {
       "skill_id": "id_proof",
@@ -122,7 +122,7 @@
       "agent_scope": [
         "all"
       ],
-      "residual_effect": "residual_unknown"
+      "residual_effect": "unknown"
     },
     {
       "skill_id": "id_receipt",
@@ -136,7 +136,7 @@
       "agent_scope": [
         "all"
       ],
-      "residual_effect": "residual_unknown"
+      "residual_effect": "unknown"
     },
     {
       "skill_id": "id_state",
@@ -150,7 +150,7 @@
       "agent_scope": [
         "all"
       ],
-      "residual_effect": "residual_unknown"
+      "residual_effect": "unknown"
     }
   ],
   "operations": [
@@ -864,17 +864,6 @@
       "description": "Gate for operational pipeline attestation, exact pseudometric separation, probe firewall and receipt replay."
     },
     {
-      "skill_id": "governance-research-paper-edit-publish",
-      "name": "governance-research-paper-edit-publish",
-      "arity": 1,
-      "source_colours": [
-        "Paper"
-      ],
-      "target_colour": "Receipt",
-      "residual_effect": "unknown",
-      "description": "Use to scaffold, harmonize, rebuild or republish a research paper in omega_engine_atlas."
-    },
-    {
       "skill_id": "governance-rop-runtime",
       "name": "governance-rop-runtime",
       "arity": 2,
@@ -1031,18 +1020,6 @@
       "description": "Use to search papers or verify citations via arXiv, OpenAlex, Crossref, with a receipt. Never invents citations."
     },
     {
-      "skill_id": "lib-master-librarian",
-      "name": "lib-master-librarian",
-      "arity": 2,
-      "source_colours": [
-        "Ledger",
-        "Paper"
-      ],
-      "target_colour": "Ledger",
-      "residual_effect": "unknown",
-      "description": "Navigate and search the whole repo (FTS5 plus TF-IDF), govern publication skeletons, claim ledgers and archives."
-    },
-    {
       "skill_id": "lib-pedagogy-improvement",
       "name": "lib-pedagogy-improvement",
       "arity": 2,
@@ -1185,15 +1162,15 @@
       "description": "Operad morphism (Contract, Code) -> Audit verifying code implementations against contract boundary specifications."
     },
     {
-      "skill_id": "meta-dda-dag-emitter",
-      "name": "meta-dda-dag-emitter",
+      "skill_id": "meta-ddc-dag-emitter",
+      "name": "meta-ddc-dag-emitter",
       "arity": 1,
       "source_colours": [
         "Receipt"
       ],
       "target_colour": "Diagram",
       "residual_effect": "unknown",
-      "description": "Operad morphism Receipt -> Diagram parsing DDA execution receipts and emitting directed acyclic graph visualizations."
+      "description": "Operad morphism Receipt -> Diagram parsing DDC execution receipts and emitting directed acyclic graph visualizations."
     },
     {
       "skill_id": "meta-glossa-proof-to-proof-verifier",
@@ -1274,7 +1251,7 @@
         "Audit"
       ],
       "target_colour": "Code",
-      "residual_effect": "contractive",
+      "residual_effect": "unknown",
       "description": "Strip inline comments from code, keeping docstrings and test files intact."
     },
     {
@@ -1528,17 +1505,6 @@
       "description": "Job search help for the project author. Resumes, cover letters, interview prep, application tracking, branding."
     },
     {
-      "skill_id": "omega-engine-product-manager",
-      "name": "omega-engine-product-manager",
-      "arity": 1,
-      "source_colours": [
-        "State"
-      ],
-      "target_colour": "State",
-      "residual_effect": "unknown",
-      "description": "Plan products, epics and sprints in the planning office; formal sprints under coda_project_planning/sprints."
-    },
-    {
       "skill_id": "omega-old-man-red-team",
       "name": "omega-old-man-red-team",
       "arity": 5,
@@ -1605,78 +1571,6 @@
       "description": "Check multi-input operad morphisms against operad_signature.json, substitution laws and evidence_trace.json."
     },
     {
-      "skill_id": "ow-bureau-gauge-breaks",
-      "name": "ow-bureau-gauge-breaks",
-      "arity": 2,
-      "source_colours": [
-        "State",
-        "Audit"
-      ],
-      "target_colour": "State",
-      "residual_effect": "unknown",
-      "description": "Break agent or council deadlock with orthogonal moves and reframing when progress stalls."
-    },
-    {
-      "skill_id": "ow-bureau-interrogation",
-      "name": "ow-bureau-interrogation",
-      "arity": 2,
-      "source_colours": [
-        "State",
-        "Audit"
-      ],
-      "target_colour": "State",
-      "residual_effect": "unknown",
-      "description": "Stress-test agents and claims with Socratic questioning and pressure; evaluate apprentices."
-    },
-    {
-      "skill_id": "ow-bureau-lamplighters",
-      "name": "ow-bureau-lamplighters",
-      "arity": 2,
-      "source_colours": [
-        "State",
-        "Audit"
-      ],
-      "target_colour": "State",
-      "residual_effect": "unknown",
-      "description": "Passively capture agent DAG telemetry and sanitize operational logs into intelligence folders."
-    },
-    {
-      "skill_id": "ow-bureau-mole-hunting",
-      "name": "ow-bureau-mole-hunting",
-      "arity": 2,
-      "source_colours": [
-        "State",
-        "Audit"
-      ],
-      "target_colour": "State",
-      "residual_effect": "unknown",
-      "description": "Detect subtle structural subversion, deception, history revision and sabotage in the repo and agents."
-    },
-    {
-      "skill_id": "ow-directorate-circus",
-      "name": "ow-directorate-circus",
-      "arity": 2,
-      "source_colours": [
-        "State",
-        "Audit"
-      ],
-      "target_colour": "State",
-      "residual_effect": "unknown",
-      "description": "Internal counter-intelligence. Detect prompt-injection leaks and rogue agent behavior; stress-test system limits."
-    },
-    {
-      "skill_id": "ow-directorate-epistemological",
-      "name": "ow-directorate-epistemological",
-      "arity": 2,
-      "source_colours": [
-        "State",
-        "Audit"
-      ],
-      "target_colour": "State",
-      "residual_effect": "unknown",
-      "description": "Challenge assumptions with dialectical philosopher personas; probe epistemic manipulation and disinformation."
-    },
-    {
       "skill_id": "panep-cs-prof",
       "name": "panep-cs-prof",
       "arity": 1,
@@ -1708,7 +1602,7 @@
         "Code"
       ],
       "target_colour": "Proof",
-      "residual_effect": "ExactRationalCertificate",
+      "residual_effect": "unknown",
       "description": "Review mathematical rigor and derivations in math and physics claims; evaluate formal and discrete models."
     },
     {
@@ -2262,20 +2156,8 @@
         "State"
       ],
       "target_colour": "Receipt",
-      "residual_effect": "exact",
-      "description": "Use for OEOS kernel and systems work. User-space stability, zero-copy I/O, pure math kernels, CAS storage."
-    },
-    {
-      "skill_id": "techne-oewas-developer",
-      "name": "techne-oewas-developer",
-      "arity": 2,
-      "source_colours": [
-        "Code",
-        "Audit"
-      ],
-      "target_colour": "Code",
       "residual_effect": "unknown",
-      "description": "Develop the existing OEOP typed compiler, planar operation bindings and executable falsifiers."
+      "description": "Use for OEOS kernel and systems work. User-space stability, zero-copy I/O, pure math kernels, CAS storage."
     },
     {
       "skill_id": "techne-operad-swarm-router",
@@ -2302,16 +2184,16 @@
       "description": "Retrieve falsified hypotheses and negative witnesses from past retractions so deadlocks do not repeat dead paths."
     },
     {
-      "skill_id": "techne-paper-deposit-preflight-gate",
-      "name": "techne-paper-deposit-preflight-gate",
+      "skill_id": "techne-pfp-developer",
+      "name": "techne-pfp-developer",
       "arity": 2,
       "source_colours": [
-        "Paper",
-        "Contract"
+        "Code",
+        "Audit"
       ],
-      "target_colour": "Receipt",
+      "target_colour": "Code",
       "residual_effect": "unknown",
-      "description": "Preflight verification gate for paper deposits, build scripts, rendering parity, path limits, and witness certificates."
+      "description": "Develop the existing OEOP typed compiler, planar operation bindings and executable falsifiers."
     },
     {
       "skill_id": "techne-projector-endomorphism-purity-auditor",
@@ -2393,7 +2275,7 @@
       ],
       "target_colour": "State",
       "residual_effect": "unknown",
-      "description": "Pre-retro sprint CI gate. local_ci.py, clippy, contract gates, registry integrity, claim IDs, Lean sorry scan."
+      "description": "Pre-retro CI and deploy gate: pr_fast_gate, local_ci, clippy, Vercel, Render, Supabase, CircleCI receipts."
     },
     {
       "skill_id": "techne-sprint-execution",

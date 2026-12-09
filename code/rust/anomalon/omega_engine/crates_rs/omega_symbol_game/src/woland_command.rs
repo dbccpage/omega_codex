@@ -45,7 +45,7 @@ pub fn execute(
         )?,
     };
     let resources = resources_root()?;
-    let output = repo_root.join("_ic").join("woland");
+    let output = repo_root.join("intelligence_community").join("woland");
     let payload = serde_json::json!({
         "task_key": flags.task_key,
         "objective": flags.objective,

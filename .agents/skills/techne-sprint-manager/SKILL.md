@@ -8,50 +8,35 @@ operad_arity: 1
 operad_residual: "unknown"
 ---
 
-# Sprint Manager
+# `techne-sprint-manager`
 
-**AuthorityEffect:** `None`. You facilitate, execute, and verify. Blackrod enforces. Humans promote.
+**AuthorityEffect:** `None`. You coordinate, verify, and ship receipts. Blackrod enforces; humans promote to production.
 
-## invariance_level: Tier 12
-
-## Sprint Lifecycle & Workflow Sequence
+## Sprint Lifecycle (Executable Gate at Every Edge)
 
 ```mermaid
 flowchart TD
-    A["1. /techne-sprint-planning<br/>(Product Manager + Sprint Manager + Specialists)"] --> B["2. /techne-sprint-planning-review<br/>(PO + Blackrod Approval + Techne Code Soviet Inspector)"]
-    B -->|Approved| C["3. /techne-sprint-execution<br/>(Scrum Master + Rust/Python Specialists + Testers)"]
-    B -->|Changes/Blocked| A
-    C --> D["4. /techne-sprint-devops-review<br/>(DevOps/CI Audit + Clippy + Contracts)"]
-    D -->|PASS| E["5. /techne-sprint-retrospective<br/>(SADC Architects + Lessons Learned)"]
-    E --> F["6. /techne-sprint-vp-briefing<br/>(Brief VP of Engineering for Logos Techne Council)"]
-
+    A["1. /techne-sprint-planning"] -->|"--stage planning PASS"| B["2. /techne-sprint-planning-review"]
+    B -->|"APPROVED + --stage review PASS"| C["3. /techne-sprint-execution"]
+    B -->|"CHANGES_REQUESTED / BLOCKED"| A
+    C -->|"--stage execution PASS"| D["4. /techne-sprint-devops-review"]
+    D -->|"PASS + --stage devops PASS"| E["5. /techne-sprint-retrospective"]
+    E -->|"--stage retrospective PASS"| F["6. /techne-sprint-vp-briefing"]
+    F -->|"Risk > 0.7"| G["/techne-sprint-svp-briefing"]
 ```
 
----
+## Specialist Roster
 
-## Specialist Roster & Roles
+| Domain | Canonical Skills |
+| --- | --- |
+| **Product & Coordination** | `oikonomia-product-manager`, `techne-sprint-manager`, `techne-documentation-manager` |
+| **Enforcement & QA** | `blackrod`, `techne-software-qa-manager`, `techne-code-soviet-inspector`, `techne-code-soviet-builder`, `techne-test-silent-skip-detector`, `techne-ast-anti-mock-and-facade-auditor`, `techne-silent-failure-hunter`, `techne-mutation-evidence-custody`, `omega-old-man-red-team` |
+| **Rust & Python** | `techne-software-dev-manager`, `techne-code-rust-principal-developer`, `techne-code-rust-code-reviewer`, `techne-code-rust-tester`, `techne-code-python-principal-developer`, `techne-code-python-code-reviewer`, `techne-code-python-tester` |
+| **Web, DB & Deploy** | `techne-front-end-designer-dev`, `techne-database-architect`, `techne-run-tests`, `techne-qa-pr-reviewer`, `github`, `human-promotion-firewall`, `governance-host-parity` |
 
-| Domain | Primary Specialist Skills |
-|---|---|
-| **Product & Backlog** | `omega-engine-product-manager`, `sprint-manager` |
-| **Governance & Quality** | `blackrod`, `techne-code-soviet-inspector` |
-| **Rust Implementation & Code Quality** | `rust-principal-developer`, `rust-code-reviewer`, `rust-tester` |
-| **Python & Database** | `python-manager`, `pydantic-models`, `postgresql` |
-| **Math & Physics Formalization** | `math-prover`, `math-adversary`, `panep-math-and-physics-prof`, `omega-lggr-qmcoda`, `panep-cs-prof`, `omega-qm-manager` |
-| **Librarians & Documentation** | `documentation-manager`, `lib-master-librarian`, `lib-literature-lookup`, `lib-pedagogy-improvement`, `lib-scientific-hypothesis-tree`, `lib-verification-loop` |
-| **DevOps & Verification** | `techne-sprint-devops-review`, `lint`, `run-tests` |
+## Fast-to-Prod Discipline
 
----
-
-## Core Operations
-
-1. **Planning (`/techne-sprint-planning`):** Draft backlog with Product Manager and technical specialists. Enforce the <= 20 point capacity rule.
-2. **Review (`/techne-sprint-planning-review`):** Run Techne Code Soviet Inspector test-quality audit, verify PO and Blackrod signatures.
-3. **Execution (`/techne-sprint-execution`):** Assign tickets to specialists (`rust-principal-developer`, `python-manager`, `math-prover`), collect evidence files under `omega_engine/omega_engine_ppo/plans/sprints/{N}/evidence/`. No path = no credit.
-4. **DevOps Review (`/techne-sprint-devops-review`):** Verify CI, clippy, contracts gate, and formatting before retrospective.
-5. **Retrospective (`/techne-sprint-retrospective`):** Gather 1-minute reports from SADC architects, log lessons learned in `retrospective.md`.
-6. **VP Briefing (`/techne-sprint-vp-briefing`):** Brief the VP of Engineering for the next `L3_logos_techne` meeting called via `procurators`.
-
-## Mandatory De-Linting & Encoding Cleanliness (`RULE_MARKDOWN_DELINTING_001`)
-
-Every file created or modified during the execution of this skill MUST be de-linted prior to turn completion. Run `/techne-docs-lint-hunter-killer` or `npx markdownlint-cli --fix` to verify **0 linter errors and 0 linter warnings**, and ensure no CP437/Windows-1252 Mojibake character artifacts remain (`RULE_UTF8_MOJIBAKE_CLEANLINESS_001`).
+1. Keep sprints tight (`<= 20` pts target, `30` hard max) in `omega_engine_ppo/plans/sprints/{NNN}/`.
+2. Enforce every transition with `python -m omega_engine_operations.use_cases.cicd.sprint_gate_verifier`.
+3. Pair speed with hard gates: `pr_fast_gate`, AST/static anti-slop scans, negative-control tests, mutation witnesses, and explicit platform receipts (**Vercel**, **Render**, **Supabase**, **CircleCI**).
+4. Shared laws: [sprint_gates.md](../_shared/sprint_gates.md#hard-gates).

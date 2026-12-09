@@ -2,8 +2,6 @@
 
 AuthorityEffect: None.
 
-Omega Codex imported this Anomalon discovery snapshot for reference and paper authoring. See the [paper tool guide](../apps/codex_papers/README.md) for runnable commands and source pins. The upstream mirroring and hook instructions below apply in Anomalon.
-
 Editable Markdown skills and workflow specifications live in
 `omega_engine_operads/skills/` and `omega_engine_operads/workflows/`.
 The `.agents`, `.claude`, `.codex`, and `.grok` copies are generated discovery
