@@ -18,7 +18,7 @@
   - `anomalon/omega_engine/crates_rs/omega_operads/src/{lib.rs,workflow_quotient.rs,operad_runtime.rs,skill_garden.rs,immune_guards.rs,immune_ports.rs}`
   - `anomalon/omega_engine/crates_rs/pfp_operads/src/{lib.rs,term.rs,laws.rs,ledger.rs,mining.rs,grounding.rs,envelope.rs,running.rs,turns.rs,loading.rs,families/wf49.rs,families/immune.rs}`
   - `anomalon/omega_engine/crates_rs/omega_symbol_game_runtime/src/{operad.rs,operand.rs,catalog/prompt_operads.v1.json}`
-  - `anomalon/omega_engine_pfp/infrastructure/yaml/prompts/templates/{template_operad_categorical.yaml,template_operad_compressed.yaml}`
+  - `anomalon/omega_engine/pfp/infrastructure/yaml/prompts/templates/{template_operad_categorical.yaml,template_operad_compressed.yaml}`
   - `anomalon/omega_engine/crates_rs/omega_woland_bench/src/learn/{reuse.rs,transport.rs,mine.rs,formulary.rs,warm.rs}`
   - [`../../pfp/docs/governance/rust_ownership_ruling_2026-11-16.md`](../../pfp/docs/governance/rust_ownership_ruling_2026-11-16.md) (`D-wo_005-1`)
 - **`supplies_terms`:** Pillar 2 exact coloured operad alignment, capture/anti-contamination pipeline, bounded real-time injection vs. longitudinal reuse specification, and 4-crate consolidation plan consumed at `PROMPT_5_CROSS_PILLAR_SEAM_GLUING`.

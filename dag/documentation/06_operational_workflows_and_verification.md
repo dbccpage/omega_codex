@@ -72,38 +72,38 @@ uv run --offline --python 3.12 --with pgserver --with "psycopg[binary]" python a
 
 ---
 
-### DAG Cleaning, Layout Validation & `codex_derivations` PostgreSQL ETL (`anomalon/omega_engine_operations/operations/dag/`)
+### DAG Cleaning, Layout Validation & `codex_derivations` PostgreSQL ETL (`anomalon/omega_engine/operations/operations/dag/`)
 
 ```sh
 # Clean moved paths in dag/derivation_dag.json without altering node statements
-python3 -m anomalon.omega_engine_operations.operations.dag.clean_derivation_dag
-python3 -m anomalon.omega_engine_operations.operations.dag.clean_derivation_dag --apply
+python3 -m anomalon.omega_engine.operations.operations.dag.clean_derivation_dag
+python3 -m anomalon.omega_engine.operations.operations.dag.clean_derivation_dag --apply
 
 # Validate or refresh the tracked folder/file layout under dag/derivations/
-python3 -m anomalon.omega_engine_operations.operations.dag.derivation_layout check
-python3 -m anomalon.omega_engine_operations.operations.dag.derivation_layout refresh
+python3 -m anomalon.omega_engine.operations.operations.dag.derivation_layout check
+python3 -m anomalon.omega_engine.operations.operations.dag.derivation_layout refresh
 
 # Apply codex_derivations DDL, COPY-load dag/derivations/ + DAG, and verify ZERO NULLs & EXPLAIN plans
-python3 -m anomalon.omega_engine_operations.operations.dag.derivations_pg_prep --apply-schema --load-postgres --verify-postgres
+python3 -m anomalon.omega_engine.operations.operations.dag.derivations_pg_prep --apply-schema --load-postgres --verify-postgres
 ```
 
-### Taxonomy Generation & Validation (`anomalon/omega_engine_operations/operations/dag/taxonomy/`)
+### Taxonomy Generation & Validation (`anomalon/omega_engine/operations/operations/dag/taxonomy/`)
 
 ```sh
-python3 -m anomalon.omega_engine_operations.operations.dag.taxonomy.catalogue generate
-python3 -m anomalon.omega_engine_operations.operations.dag.taxonomy.catalogue check
-python3 -m anomalon.omega_engine_operations.operations.dag.taxonomy.catalogue check --v2-root dag/v2
-python3 -m unittest discover -s anomalon/omega_engine_operations/operations/dag/taxonomy -p "test_*.py"
+python3 -m anomalon.omega_engine.operations.operations.dag.taxonomy.catalogue generate
+python3 -m anomalon.omega_engine.operations.operations.dag.taxonomy.catalogue check
+python3 -m anomalon.omega_engine.operations.operations.dag.taxonomy.catalogue check --v2-root dag/v2
+python3 -m unittest discover -s anomalon/omega_engine/operations/operations/dag/taxonomy -p "test_*.py"
 ```
 
-### Sharded Store Migration, Custody Tools & E2E Suite (`anomalon/omega_engine_operations/operations/dag/`)
+### Sharded Store Migration, Custody Tools & E2E Suite (`anomalon/omega_engine/operations/operations/dag/`)
 
 ```sh
-python3 -m anomalon.omega_engine_operations.operations.dag.v2_tools.migrate_v1_to_v2 --v1-path dag/derivation_dag.json --taxonomy-dir dag/taxonomy --out-dir dag/v2
-python3 -m anomalon.omega_engine_operations.operations.dag.v2_tools.repair_evidence_paths
-python3 -m anomalon.omega_engine_operations.operations.dag.v2_tools.rebuild_f2_replay_sources --check
-pytest --basetemp=C:\Users\a343o\AppData\Local\Temp\pytest_dag_v2 -v anomalon/omega_engine_operations/operations/dag/test_derivation_layout.py anomalon/omega_engine_operations/operations/dag/test_clean_derivation_dag.py anomalon/omega_engine_operations/operations/dag/test_derivations_pg_prep.py
-python3 -m unittest discover -s anomalon/omega_engine_operations/operations/dag/v2_tools -p "test_migrate*.py"
+python3 -m anomalon.omega_engine.operations.operations.dag.v2_tools.migrate_v1_to_v2 --v1-path dag/derivation_dag.json --taxonomy-dir dag/taxonomy --out-dir dag/v2
+python3 -m anomalon.omega_engine.operations.operations.dag.v2_tools.repair_evidence_paths
+python3 -m anomalon.omega_engine.operations.operations.dag.v2_tools.rebuild_f2_replay_sources --check
+pytest --basetemp=C:\Users\a343o\AppData\Local\Temp\pytest_dag_v2 -v anomalon/omega_engine/operations/operations/dag/test_derivation_layout.py anomalon/omega_engine/operations/operations/dag/test_clean_derivation_dag.py anomalon/omega_engine/operations/operations/dag/test_derivations_pg_prep.py
+python3 -m unittest discover -s anomalon/omega_engine/operations/operations/dag/v2_tools -p "test_migrate*.py"
 ```
 
 ### Sovereign Rust Gates (`code/rust/`)

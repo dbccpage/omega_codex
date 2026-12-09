@@ -1,0 +1,93 @@
+{
+  "schema": "omega.language_census.v1",
+  "authority_effect": "None",
+  "decision": "Jeremy, 2026-10-27 03:55Z: the Rust:Python 4:1 target counts live source with declared exclusions. Plan: /mnt/project-files/reports/rust_ratio_plan_2026-10-27/plan.md",
+  "target_ratio": "4:1",
+  "rules": [
+    {
+      "class": "mirror",
+      "path_prefixes": [
+        ".agents/",
+        ".claude/",
+        ".codex/"
+      ],
+      "reason": "harness copies of anomalon/omega_engine/operads/skills and hooks; the source copy is counted"
+    },
+    {
+      "class": "generated",
+      "path_prefixes": [
+        "omega_engine_governance/_law/"
+      ],
+      "file_suffixes": [
+        "_contract.py"
+      ],
+      "reason": "Pydantic twins generated from the sibling *.contract.yaml"
+    },
+    {
+      "class": "frozen",
+      "dir_segments": [
+        "docs",
+        "evidence",
+        "receipts",
+        "source_files",
+        "aggregate_recreated_run",
+        "archive",
+        "_archive",
+        "snapshot",
+        "snapshots"
+      ],
+      "reason": "recorded copies kept for replay; not run as source"
+    },
+    {
+      "class": "frozen",
+      "dir_segment_prefixes": [
+        "historical_evidence"
+      ],
+      "reason": "recorded copies kept for replay; not run as source"
+    },
+    {
+      "class": "frozen",
+      "path_prefixes": [
+        "anomalon/omega_engine/pfp/infrastructure/level_engine/v1/",
+        "anomalon/omega_engine/ppo/architecture_review/099_project_anomalon/"
+      ],
+      "reason": "pinned historical copies kept for replay (Level Engine v1 evidence with its own PINS.json/HISTORY.json, Alpha Engine paper code superseded by crates_rs/alpha_engine). Proposed 2026-11-08 as decision D2 in reports/python_thin_redesign_2026-11-08/report.md; merging is the approval"
+    },
+    {
+      "class": "test",
+      "dir_segments": [
+        "tests",
+        "tests_e2e",
+        "test",
+        "benches",
+        "fixtures",
+        "_fixtures"
+      ],
+      "reason": "tests and their fixtures"
+    },
+    {
+      "class": "test",
+      "file_prefixes": [
+        "test_"
+      ],
+      "reason": "test modules outside a tests directory"
+    },
+    {
+      "class": "test",
+      "file_suffixes": [
+        "_test.py"
+      ],
+      "reason": "test modules outside a tests directory"
+    },
+    {
+      "class": "test",
+      "file_names": [
+        "conftest.py"
+      ],
+      "reason": "pytest configuration"
+    }
+  ],
+  "budget": {
+    "python_live_max": 657353
+  }
+}

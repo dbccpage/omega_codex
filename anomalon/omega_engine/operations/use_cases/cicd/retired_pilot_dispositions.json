@@ -1,0 +1,63 @@
+{
+  "schema": "omega.local_ci.retired_pilot_dispositions.v1",
+  "authority_effect": "None",
+  "retired_by": "84102f4e5eb02ff64f4d91c21e4b7c4892d8b3b8",
+  "destination_repository": "https://github.com/dbccpage/proposal_fidelity_protocol_pfp",
+  "destination_path": "pilots/anomalon_woland/",
+  "scope": "Preserved former local exemption registry. No active exemption, replay result, or current verification of externally owned source bytes is conferred by this record.",
+  "snapshot_parent": "omega_engine_woland/tests/pilots/evidence/demo004_pfp_learning/live",
+  "replay_configs": {
+    "c005_dev_typed_witness_v3": "ebf9cda2490d5cb2a48d0c8868dcc7f71623b0451f8f0ae79b048e4bc552ed6e",
+    "c005_dev_typed_witness_v4": "da2b9149a64377da117ca967d70f558407f427f5ed66ae2cfaefd35a3688162c",
+    "c005_dev_typed_witness_v5": "fba81f9a900dc3f095bae359af8203c28827d581c8b9548ec4f57efbc06492b2",
+    "c011_dev_baseline_v2": "b1bd6700b8a6f65b96367fcf99791ab9447c7c777af569d79ec9ce09119b6e10",
+    "c011_dev_typed_witness_v2": "469efb97ef41d27c8041db73be510803ba20c6e978d5dbf1dcad08188704cc8e",
+    "c011_development_baseline_deepseek": "7fa9bcf8a816274380d3f614770f0c16f5f0abe05ba7392ab3f63ee355805bcf",
+    "c011_development_typed_v2": "469efb97ef41d27c8041db73be510803ba20c6e978d5dbf1dcad08188704cc8e",
+    "c011_held_out_transfer_v2": "2d23954186fb9f304ca737a7793850e9d1a2e825ba63dbc8a258a8afd4d18f0b",
+    "c021_dev_baseline_v2": "d2913848f5094b35c64dd5d48f497c0d9d895c92e56bbe35a8380c2099a8a761",
+    "c021_dev_baseline_v3": "61053266ab0fcc6f6d6746574907dddcac2b0478ba61beee289fc219192ce865",
+    "c021_dev_typed_witness_v2": "2eb00ba72ac92947b8a419c921ac5aa9d6084188ad472c295829b677e92bac9f",
+    "c039_dev_baseline_v2": "bf1313d15d5e51b0a796cf4cc4c294dfe81fddd95fb3545468f169553a79f2a0",
+    "c039_dev_typed_witness_v2": "6c510788b8c2fae7e6ce1619375e7d03accdda6dd31f8fe7410e4434a85ca468",
+    "c039_dev_typed_witness_v3": "cc999ae8fef991dfbe8314d7ac14034faf61cdd4f64cc006610fef9c8bf493bd",
+    "c050_dev_baseline_v2": "d1a478ee0a30f162ec914c5322ff1049a7621f65166f64a23b8fd190dececdda",
+    "c050_dev_typed_witness_v2": "360c71add00f1d0336e7cbf857eb8e6e665c6207f098bd17811b8fcdd8879a77",
+    "c050_dev_typed_witness_v3": "e526ded7aea53a9110ee1da86f2caef6f3a57b6d7679688d4b004816e9c33774",
+    "c055_dev_baseline_v2": "ed2fd25effc1445aa8d1d84509d3436b032facca0ea194d1ad85d1a970444069",
+    "c055_dev_typed_witness_v2": "eced577465051657176e93a73fafecf7e3a9af08015527c07b3f435a425af210",
+    "c055_dev_typed_witness_v5": "50f54932d7a8eff05097756191f70f09888a5a15678e9181061b6447d221f387"
+  },
+  "manifest_trees": [
+    [
+      "omega_engine_woland/tests/pilots/pilot_0000001/misc/retired_mode_trials_runner_v1/manifest.json",
+      "35009cfde230468568a7e9036be5603ec50c216b26e8f040dd66f5ac2cf46728",
+      "anomalon/omega_engine/pfp/tests/pilot_0000001/misc/retired_mode_trials_runner_v1",
+      "retired_runner_sources"
+    ],
+    [
+      "omega_engine_woland/tests/pilots/pilot_0000188/misc/retired_dossier_trials_runner_v1/manifest.json",
+      "c24840dc5011ab62a062e6dfacd1eee6c691771a02c8f1eaea8e9b61d7ae878a",
+      "omega_engine_education/pilots/pilot_0000188/misc/retired_dossier_trials_runner_v1",
+      "retired_runner_sources"
+    ],
+    [
+      "omega_engine_woland/tests/pilots/evidence/pfp_ownership_migration_20261012/frozen_runtime.json",
+      "1fee67254b33a804e4ca016ad5cf75063d4ec568bc308d7da403687dac6cd66b",
+      "frozen_sources",
+      "digests"
+    ],
+    [
+      "omega_engine_woland/tests/pilots/evidence/po035_simplified_20261012/manifest.json",
+      "283191a62c931525bdc3c889e6942ae3265635662cc7784221808da7065af1f9",
+      "source_snapshot",
+      "sized"
+    ],
+    [
+      "omega_engine_woland/tests/pilots/evidence/po035_experiments_20261012/manifest.json",
+      "635e5fae65501996968780860d608d50484338e021b495ff216a67dc31eecc0b",
+      "source_snapshot",
+      "sized"
+    ]
+  ]
+}

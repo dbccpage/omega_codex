@@ -16,9 +16,9 @@
     }
   },
   "adapted_upstream_specs": [
-    "anomalon/omega_engine_pfp/infrastructure/yaml/prompts/finite_qm/workflow.yaml",
-    "anomalon/omega_engine_pfp/infrastructure/yaml/contracts/pfp_stage_transition_contract.yaml",
-    "anomalon/omega_engine_pfp/infrastructure/yaml/modes/mode_02..mode_14",
+    "anomalon/omega_engine/pfp/infrastructure/yaml/prompts/finite_qm/workflow.yaml",
+    "anomalon/omega_engine/pfp/infrastructure/yaml/contracts/pfp_stage_transition_contract.yaml",
+    "anomalon/omega_engine/pfp/infrastructure/yaml/modes/mode_02..mode_14",
     "proposal_fidelity_protocol_pfp/workflows/dag/workflow_dag.json (WF1, WF2, WF3, WF9, WF15, WF54, WF55, WF56)",
     "proposal_fidelity_protocol_pfp/ops/adversary/domain/prompt_family.py (PromptFamilyV1)",
     "proposal_fidelity_protocol_pfp/eis/use_cases/antibody_admission.py",

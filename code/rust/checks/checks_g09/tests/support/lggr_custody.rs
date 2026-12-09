@@ -4,7 +4,7 @@ use serde_json::Value;
 use std::path::{Path, PathBuf};
 
 const RUST_PINS: &str = include_str!(
-    "../../../../../../anomalon/omega_engine_operations/operations/cicd/receipts/derivation_source_layout/lggr_rust_inputs.tsv"
+    "../../../../../../anomalon/omega_engine/operations/operations/cicd/receipts/derivation_source_layout/lggr_rust_inputs.tsv"
 );
 
 pub fn input_path(root: &Path, recorded: &str) -> PathBuf {

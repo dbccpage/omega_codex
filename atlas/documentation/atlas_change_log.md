@@ -1125,7 +1125,7 @@ Moved `dag/derivations/derivation_dag.json` to `dag/derivation_dag.json`. Reader
 
 ## 2026-11-16: move the workflows tree
 
-Moved `workflows/` to `anomalon/omega_engine_ppo/architecture_review/099_project_anomalon/workflows`. Empirical claim sources point there. LGGR-C36 still checks the hash-chain rule, now on a constructed two-record log, because the recorded logs left this repository with that tree.
+Moved `workflows/` to `anomalon/omega_engine/ppo/architecture_review/099_project_anomalon/workflows`. Empirical claim sources point there. LGGR-C36 still checks the hash-chain rule, now on a constructed two-record log, because the recorded logs left this repository with that tree.
 
 ## 2026-11-15: retire root Python application
 

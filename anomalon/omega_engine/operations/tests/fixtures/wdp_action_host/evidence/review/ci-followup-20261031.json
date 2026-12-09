@@ -1,0 +1,102 @@
+{
+  "scope": "CI repair: portable repository-relative paths and explicit focused native test build",
+  "versions": {
+    "python": "Python 3.13.11",
+    "pytest": "pytest 9.1.1",
+    "cargo": "cargo 1.99.0 (5f94df478 2026-08-27)",
+    "ruff": "ruff 0.17.1"
+  },
+  "sha256": {
+    "anomalon/omega_engine/research_papers/domain/workbench/codec.py": "6c0b4fab927534b27e8459c06428ec698848a5ca770dcf69339f2606b2ec4a4c",
+    "anomalon/omega_engine/research_papers/tests/workbench/test_oerp_workbench_falsification.py": "3efd2a7683bf85c82acd77ee99fea7af4f898c3d0f34ae96b3909e29482a4b76",
+    "omega_engine_cognitive_operations/tests/test_action_observation_native.py": "2042935bee0f08866d71f316a9f46ed836499ad24d09e99fac9cc9a39979090c",
+    "omega_engine_applications/wdp_products/p4_observation_budget/ACTION_SETS_V2.md": "dbe862b150618c4d5a73f3f60adb648cae4694a3e58334522789eb4ffbf8da83"
+  },
+  "commands": [
+    {
+      "command": [
+        "cargo",
+        "test",
+        "--manifest-path",
+        "omega_engine/crates_rs/omega_wdp/action_host/Cargo.toml",
+        "--locked",
+        "--offline"
+      ],
+      "exit_code": 0,
+      "stdout": "\nrunning 6 tests\ntest action_observation::tests::loss_need_not_be_stalled ... ok\ntest action_observation::tests::rejects_duplicate_table_keys ... ok\ntest action_observation::tests::triple_is_not_pairwise ... ok\ntest action_observation::tests::impossible_and_budget ... ok\ntest action_observation::tests::zero_and_resource ... ok\ntest action_observation::tests::tampering ... ok\n\ntest result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s\n\n",
+      "stderr": "    Finished `test` profile [unoptimized] target(s) in 0.22s\n     Running unittests src\\main.rs (omega_engine\\crates_rs\\omega_wdp\\action_host\\target\\debug\\deps\\omega_wdp_action_host-e789e28bf3067de8.exe)\n"
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\source\\repos\\anomalon\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "omega_engine_cognitive_operations/tests/test_action_observation_native.py",
+        "omega_engine_applications/tests/test_p4_adapter.py",
+        "omega_engine_applications/tests/test_wave2_runtime_bindings.py",
+        "-q",
+        "-o",
+        "addopts=",
+        "-p",
+        "no:cacheprovider"
+      ],
+      "exit_code": 0,
+      "stdout": "...........................                                              [100%]\n27 passed in 3.81s\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\source\\repos\\anomalon\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "anomalon/omega_engine/research_papers/tests/workbench/test_oerp_workbench_falsification.py",
+        "anomalon/omega_engine/operations/tests/research_workbench/test_catalog.py",
+        "-q",
+        "-o",
+        "addopts=",
+        "-p",
+        "no:cacheprovider"
+      ],
+      "exit_code": 0,
+      "stdout": ".............................                                            [100%]\n29 passed in 0.64s\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\source\\repos\\anomalon\\.venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "omega_engine_applications/tests/test_wdp_reference_relocation.py",
+        "omega_engine_applications/tests/test_wdp_product_frames.py",
+        "omega_engine_applications/tests/wdp_kernel/test_kernel_kill_availability.py",
+        "-q",
+        "-o",
+        "addopts=",
+        "-p",
+        "no:cacheprovider"
+      ],
+      "exit_code": 0,
+      "stdout": "........................................................................ [ 93%]\n.....                                                                    [100%]\n77 passed in 3.75s\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\a343o\\source\\repos\\anomalon\\.venv\\Scripts\\python.exe",
+        "-m",
+        "ruff",
+        "check",
+        "--select",
+        "F,E9",
+        "anomalon/omega_engine/research_papers/domain/workbench/codec.py",
+        "anomalon/omega_engine/research_papers/tests/workbench/test_oerp_workbench_falsification.py",
+        "omega_engine_cognitive_operations/tests/test_action_observation_native.py"
+      ],
+      "exit_code": 0,
+      "stdout": "All checks passed!\n",
+      "stderr": ""
+    }
+  ]
+}

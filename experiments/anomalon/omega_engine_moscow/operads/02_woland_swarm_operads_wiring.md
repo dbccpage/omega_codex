@@ -3,7 +3,7 @@
 **AuthorityEffect:** None.  
 **GenesisEffect:** None.  
 **Terms (`holds_on`, `supplies_terms`, `Receipt`):**
-- **`holds_on`:** Declared protocol contracts across `experiments/woland_swarm/`, `experiments/anomalon/MOSCOW_SYSTEM_MAP.md`, `experiments/anomalon/WOLAND_CRATE_BOUNDARY_REVIEW.md`, `anomalon/omega_engine_woland/`, `anomalon/omega_engine_pfp/`, `anomalon/omega_engine_operads/`, and `anomalon/omega_engine/crates_rs/{omega_woland,omega_symbol_game,omega_symbol_game_runtime}`.
+- **`holds_on`:** Declared protocol contracts across `experiments/woland_swarm/`, `experiments/anomalon/MOSCOW_SYSTEM_MAP.md`, `experiments/anomalon/WOLAND_CRATE_BOUNDARY_REVIEW.md`, `anomalon/omega_engine_woland/`, `anomalon/omega_engine/pfp/`, `anomalon/omega_engine/operads/`, and `anomalon/omega_engine/crates_rs/{omega_woland,omega_symbol_game,omega_symbol_game_runtime}`.
 - **`supplies_terms`:** End-to-end wiring of Woland swarm operads across the 5-seat blind protocol, 7-stage perimeter, 22 primary gates, `TypedWolandOperad`, staged PFP composition, `GateIdeal`, `ExplicitInputAction`, 3-state `BudgetLedger`, `TwoSignalDangerGate`, and `SYMBOL_GAME_PROTOCOL_V2` mediation.
 - **`Receipt`:** Wiring diagrams capture static source correspondence and target contracts; runtime execution holds only when verified by crate tests and offline replay receipts.
 

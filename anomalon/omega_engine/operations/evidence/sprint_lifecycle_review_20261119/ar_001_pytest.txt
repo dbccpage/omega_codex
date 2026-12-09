@@ -1,0 +1,17 @@
+Sprint: ar_001
+Candidate: aafe43368ef0ec56715b0ba729b61a036be6353d
+Command: python -m pytest -q -o addopts= -p no:cacheprovider anomalon/omega_engine/operations/tests/cicd/test_pytest_ini_paths_resolve.py anomalon/omega_engine/operations/tests/cicd/test_gate_evaluation_decode.py anomalon/omega_engine/operations/tests/hooks/test_v1_contract_gate_fail_closed.py anomalon/omega_engine/operations/tests/hooks/test_install_git_hooks_paths.py --basetemp <external-temp> --tb=short
+Git for Windows bin was prepended to PATH.
+
+..........F....                                                          [100%]
+================================== FAILURES ===================================
+___________________ test_ps1_gate_without_cargo_is_nonzero ____________________
+anomalon\omega_engine\operations\tests\hooks\test_v1_contract_gate_fail_closed.py:76: in test_ps1_gate_without_cargo_is_nonzero
+    assert done.returncode == 3
+E   assert 1 == 3
+E    +  where 1 = CompletedProcess(args=['C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1117-1425-0_26.1117.1425.0_x64_...      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~.\x1b[0m\nv1 gate: REFUSED NOT_A_REPOSITORY: not inside a git work tree.\n").returncode
+=========================== short test summary info ===========================
+FAILED anomalon/omega_engine/operations/tests/hooks/test_v1_contract_gate_fail_closed.py::test_ps1_gate_without_cargo_is_nonzero
+1 failed, 14 passed in 3.08s
+
+EXIT_CODE=1

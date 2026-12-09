@@ -48,7 +48,7 @@ under `.lake/` before invoking the checker. See
 - [Cubical Agda](fm/agda/README.md) has a standalone checker for the XOR presentation under OWE-350, with its own pinned tool and library.
 - Rust: one Cargo workspace in `code/rust` (the kernel crate `omega_codex_kernels` and the check crates `code/rust/src/checks/checks_g01` ... `checks_g10` plus `common`). Each former `scripts/X.py` is the bin `X` of one check crate, each former `tests/X.py` the test target `X`. Exact arithmetic (`num-bigint`, `num-rational`); dependencies are fetched by Cargo, so `--offline` needs a filled Cargo cache.
 - Local environment: no project dependency on PFP's environment.
-- CI: per-PR gates run through local-gate (`anomalon/omega_engine_operations/operations/cicd/gates.toml`); hosted Actions are not used.
+- CI: per-PR gates run through local-gate (`anomalon/omega_engine/operations/operations/cicd/gates.toml`); hosted Actions are not used.
 
 The source-bound receipt in `dag/derivations/01_pregenesis/lean_receipts/primitive_difference_verification.json` records the earlier local theorem check. Running the checker normally prints a fresh result without rewriting that receipt.
 
@@ -67,7 +67,7 @@ shared local connection settings and explicit offline SQLite caches.
 
 ## Local commands
 
-Per-PR gate: run `local-gate run` (see `anomalon/omega_engine_operations/operations/cicd/local_ci/README.md`). The REQUIRED gates are the Rust workspace build and the full Lake build when their watched paths change. Fisher changes also require the narrow test-compilation gate in `anomalon/omega_engine_operations/operations/cicd/gates.toml` (the two Fisher test targets with `--no-run`). AutoP S1 changes require its finite execution gate, including its explicitly enabled Lean comparison; that comparison builds its own scoped target. AutoP S2 changes also require `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2`; its gate watches S1 dependencies and the workspace manifests. See [the executable finite profile](code/rust/src/autop/autop_s2/README.md). Other deeper execution checks are opt-in.
+Per-PR gate: run `local-gate run` (see `anomalon/omega_engine/operations/operations/cicd/local_ci/README.md`). The REQUIRED gates are the Rust workspace build and the full Lake build when their watched paths change. Fisher changes also require the narrow test-compilation gate in `anomalon/omega_engine/operations/operations/cicd/gates.toml` (the two Fisher test targets with `--no-run`). AutoP S1 changes require its finite execution gate, including its explicitly enabled Lean comparison; that comparison builds its own scoped target. AutoP S2 changes also require `cargo test --offline --manifest-path code/rust/Cargo.toml -p omega_autop_s2`; its gate watches S1 dependencies and the workspace manifests. See [the executable finite profile](code/rust/src/autop/autop_s2/README.md). Other deeper execution checks are opt-in.
 
 From the repository root, with Lean/Elan available:
 
@@ -113,8 +113,8 @@ checks the source-bound theorem receipt, and rejects semantic definition mutants
 The ordinary workspace test run deliberately ignores the Lean integration test;
 the `autop_s3` gate explicitly enables it. `lake build` also builds the core.
 The S3 and S4 gates compare their Lean results with the
-[current S3 and S4 receipts](anomalon/omega_engine_operations/operations/cicd/receipts/u0_decision_memory/).
-S4 checks the Arm image against the [current firmware bundle](anomalon/omega_engine_operations/operations/cicd/receipts/u0_decision_memory/firmware/).
+[current S3 and S4 receipts](anomalon/omega_engine/operations/operations/cicd/receipts/u0_decision_memory/).
+S4 checks the Arm image against the [current firmware bundle](anomalon/omega_engine/operations/operations/cicd/receipts/u0_decision_memory/firmware/).
 For a new edition, select a fresh receipt directory in the tests and gate catalog,
 then run both Lean comparisons with `OMEGA_S4_REVIEW_RECORD_RECEIPTS=1`.
 Run both gates again with recording disabled to check the deposited results.
@@ -270,7 +270,7 @@ the scoped module, checks all 24 theorem axiom reports and source bindings,
 rejects eight mutants, and runs the exact Rust/Lean extension comparison.
 The three ignored Lean tests must be enabled; `lake build` alone does not cover
 this scoped module. This command is not automatically selected by the shared
-`anomalon/omega_engine_operations/operations/cicd/gates.toml` catalog, whose bytes are bound into historical product receipts.
+`anomalon/omega_engine/operations/operations/cicd/gates.toml` catalog, whose bytes are bound into historical product receipts.
 Real-host specialization remains open. The subsequent DER-9127 registration
 uses a separate receipt; the original slice evidence remains unchanged.
 

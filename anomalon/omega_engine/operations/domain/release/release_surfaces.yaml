@@ -1,0 +1,81 @@
+schema_version: 1.0.0
+authority_effect: "None"
+purpose: "Release surface map defining G1-G5 measurement coordinates for OEv1.0.0-rc.1 release policy"
+surfaces:
+  OEWAS:
+    name: "OEWAS"
+    display_name: "Workflows, Agents, and Skills"
+    root_path: "anomalon/omega_engine/operads"
+    owning_document: "plans/specs/spec_oe_oewas_002_skill_compiler.md"
+    runbook_path: null
+    fixture_command: null
+    receipt_verifier: null
+    fire_witness_ids: []
+    is_policy_surface: true
+    notes: "No execution engine; compile and validate only. Runbook and fixture absent."
+
+  OEWOLAND:
+    name: "OEWOLAND"
+    display_name: "Woland 7-Act Dialectical Bout"
+    root_path: "omega_engine_woland"
+    owning_document: "plans/specs/spec_oe_woland_001.md"
+    runbook_path: "omega_engine_product_planning_office/_project_anomalon_codename_woland/runbooks/woland_woland_fixture/RUNBOOK.md"
+    fixture_command: null
+    receipt_verifier: null
+    fire_witness_ids: []
+    is_policy_surface: true
+    notes: "Spec targets unbuilt versioned envelopes; bout outputs canned critique fixtures."
+
+  PROVIDERS_OEARS:
+    name: "PROVIDERS/OEARS"
+    display_name: "Providers & Agentic Research Swarm"
+    root_path: "omega_engine_providers"
+    secondary_paths:
+      - "omega_engine_woland/entrypoints/research"
+      - "omega_engine_woland/use_cases/research"
+    owning_document: null
+    runbook_path: null
+    fixture_command: null
+    receipt_verifier: null
+    fire_witness_ids: []
+    is_policy_surface: true
+    notes: "Relocated from legacy omega_engine_agentic_research_swarm; no owning spec or epic exists."
+
+  OEOS:
+    name: "OEOS"
+    display_name: "Operating System Host & Seam"
+    root_path: "anomalon/omega_engine/os"
+    owning_document: null
+    runbook_path: null
+    fixture_command: null
+    receipt_verifier: null
+    fire_witness_ids: []
+    is_policy_surface: true
+    notes: "Adapters only; neutral host and composition root remain NOT_IMPLEMENTED."
+
+informational_surfaces:
+  SYMBOL_GAME:
+    name: "SYMBOL_GAME"
+    display_name: "Symbol Game Retraction Harness"
+    root_path: "anomalon/omega_engine/pfp"
+    owning_document: "anomalon/omega_engine/pfp/README.md"
+    runbook_path: null
+    fixture_command: "python -m anomalon.omega_engine.pfp.entrypoints.cli.symbol_game gate11-self"
+    receipt_verifier: "python -m anomalon.omega_engine.operations.use_cases.cicd.theory_fixture_suite"
+    fire_witness_ids:
+      - theory_fixture_suite_v1
+    is_policy_surface: false
+    notes: "Foundation surface built by release train PRs 1-7; for information only. Dossier SYMGAM-010-RELEASE-DOSSIER verdict: release_ready=false (LAYER_4_LEAN_CONCORDANCE unverifiable; test_module gap recorded). Runbook retired."
+
+  CRATES_RS:
+    name: "CRATES_RS"
+    display_name: "Sovereign Rust Engine Crates"
+    root_path: "omega_engine/crates_rs"
+    owning_document: "omega_engine/crates_rs/Cargo.toml"
+    runbook_path: "omega_engine_product_planning_office/_project_anomalon_codename_woland/runbooks/rust/RUNBOOK.md"
+    fixture_command: "cargo test -j 1 --manifest-path omega_engine/crates_rs/Cargo.toml -p omega_types"
+    receipt_verifier: "python -m anomalon.omega_engine.operations.use_cases.cicd.cargo_impacted_crate_tests"
+    fire_witness_ids:
+      - cargo_impacted_crate_tests_v1
+    is_policy_surface: false
+    notes: "Rust engine crates providing sovereign math and types; for information only."

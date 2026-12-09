@@ -1,0 +1,9 @@
+Candidate: aafe43368ef0ec56715b0ba729b61a036be6353d
+Command: pwsh -NoProfile -File anomalon/omega_engine/operations/infrastructure/git_hooks/v1_contract_gate.ps1
+Environment: inherited Windows environment; PATH set to Git cmd directory only (Cargo excluded).
+
+exit: 3
+stdout:
+
+stderr:
+v1 gate: REFUSED CARGO_UNAVAILABLE: cargo not found on PATH; contracts not validated.

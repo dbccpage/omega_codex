@@ -1597,7 +1597,7 @@ def build_clean_target_repo(base_dir: Path, *, generate_lockfile: bool = True) -
 
     # Non-code/rust consumers
     _write_text(
-        base_dir / "anomalon/omega_engine_operations/operations/cicd/gates.toml",
+        base_dir / "anomalon/omega_engine/operations/operations/cicd/gates.toml",
         '[[gate]]\n'
         'id = "rust_build"\n'
         'disposition = "REQUIRED"\n'
@@ -1611,7 +1611,7 @@ def build_clean_target_repo(base_dir: Path, *, generate_lockfile: bool = True) -
         'paths = ["code/rust/domains/cognitive_warfare/**"]\n',
     )
     _write_text(
-        base_dir / "anomalon/omega_engine_operations/operations/dag/taxonomy/reviewed_language_pairs.json",
+        base_dir / "anomalon/omega_engine/operations/operations/dag/taxonomy/reviewed_language_pairs.json",
         json.dumps(
             [
                 {
@@ -1656,7 +1656,7 @@ def build_clean_target_repo(base_dir: Path, *, generate_lockfile: bool = True) -
     )
 
     # Preservation synthetic trees
-    _write_text(base_dir / "anomalon/omega_engine_operations/operations/cicd/receipts/s3_lean_receipt.json", '{"status":"PASS"}\n')
+    _write_text(base_dir / "anomalon/omega_engine/operations/operations/cicd/receipts/s3_lean_receipt.json", '{"status":"PASS"}\n')
     _write_text(base_dir / "dag/derivations/01_pregenesis/lean_receipts/receipt.json", '{"status":"PASS"}\n')
     _write_text(base_dir / "governance/rust/retired/absent_subjects/sample.yaml", 'retired: true\n')
     _write_text(base_dir / "governance/rust/history/history_ledger.jsonl", '{"event":"init"}\n')
@@ -2186,14 +2186,14 @@ def inject_f12_governance_conflict(repo_root: Path) -> Path:
 def inject_f12_stale_consumer_path(repo_root: Path, *, consumer: str = "gates.toml") -> Path:
     """Inject a stale pre-migration consumer path into `gates.toml`, `reviewed_language_pairs.json`, or `zed`."""
     if consumer == "gates.toml":
-        p = repo_root / "anomalon/omega_engine_operations/operations/cicd/gates.toml"
+        p = repo_root / "anomalon/omega_engine/operations/operations/cicd/gates.toml"
         txt = p.read_text(encoding="utf-8")
         return _write_text(
             p,
             txt.replace("code/rust/domains/cognitive_warfare/**", "code/rust/src/cognitive_warfare/**"),
         )
     if consumer == "reviewed_language_pairs.json":
-        p = repo_root / "anomalon/omega_engine_operations/operations/dag/taxonomy/reviewed_language_pairs.json"
+        p = repo_root / "anomalon/omega_engine/operations/operations/dag/taxonomy/reviewed_language_pairs.json"
         data = json.loads(p.read_text(encoding="utf-8"))
         data[0]["rust"]["path"] = "code/rust/math/mub/missing_cube_fibers.rs"
         return _write_text(p, json.dumps(data, indent=2))

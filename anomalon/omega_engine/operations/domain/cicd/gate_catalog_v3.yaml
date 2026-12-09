@@ -1,0 +1,411 @@
+schema: "omega.local_ci.gate_catalog.v3"
+gates:
+  - gate_id: "rustfmt_changed_candidate_v1"
+    disposition: "REQUIRED"
+    timeout_seconds: 90
+    cwd: "."
+    route:
+      runner_kind: "TOOL"
+      tool_id: "rustfmt"
+      argv_prefix:
+        - "--check"
+        - "--edition"
+        - "2021"
+      argument_source: "CANDIDATE_RUST_PATHS"
+
+  - gate_id: "module_shadow_scan_v1"
+    disposition: "REQUIRED"
+    timeout_seconds: 60
+    cwd: "."
+    route:
+      runner_kind: "PYTHON"
+      entrypoint: "anomalon/omega_engine/operations/infrastructure/cicd/workflow_validator_registration.py"
+      argv:
+        - "-m"
+        - "anomalon.omega_engine.operations.infrastructure.cicd.workflow_validator_registration"
+        - "--repo-root"
+        - "."
+
+  - gate_id: "contracts_import_boundary_v1"
+    disposition: "REQUIRED"
+    timeout_seconds: 480
+    cwd: "."
+    route:
+      runner_kind: "PYTHON"
+      entrypoint: "omega_engine_governance/frontend/cli/import_boundary_cli.py"
+      argv:
+        - "-m"
+        - "omega_engine_governance.frontend.cli.import_boundary_cli"
+        - "--repo-root"
+        - "."
+
+  - gate_id: "gate_truth_schema_v1"
+    disposition: "ADVISORY"
+    timeout_seconds: 30
+    cwd: "."
+    route:
+      runner_kind: "PYTHON"
+      entrypoint: "anomalon/omega_engine/operations/use_cases/cicd/research_papers_relocated.py"
+      argv:
+        - "-m"
+        - "anomalon.omega_engine.operations.use_cases.cicd.research_papers_relocated"
+
+  - gate_id: "operad_structure_v1"
+    disposition: "ADVISORY"
+    timeout_seconds: 60
+    cwd: "."
+    route:
+      runner_kind: "PYTHON"
+      entrypoint: "anomalon/omega_engine/operads/skill_operad/validate_operad.py"
+      argv:
+        - "anomalon/omega_engine/operads/skill_operad/validate_operad.py"
+
+  - gate_id: "rule_gate_v1"
+    disposition: "REQUIRED"
+    timeout_seconds: 60
+    cwd: "."
+    route:
+      runner_kind: "PYTHON"
+      entrypoint: "anomalon/omega_engine/operads/skill_operad/skill_compiler/rule_gate.py"
+      argv:
+        - "anomalon/omega_engine/operads/skill_operad/skill_compiler/rule_gate.py"
+
+  - gate_id: "rust_tautology_ratchet_v1"
+    disposition: "REQUIRED"
+    timeout_seconds: 120
+    cwd: "."
+    route:
+      runner_kind: "PYTHON"
+      entrypoint: "anomalon/omega_engine/operations/infrastructure/cicd/tautology_allowlist_store.py"
+      argv:
+        - "-m"
+        - "anomalon.omega_engine.operations.infrastructure.cicd.tautology_allowlist_store"
+        - "omega_engine/crates_rs"
+
+  - gate_id: "lean_target_resolution_falsifiers_v1"
+    disposition: "ADVISORY"
+    timeout_seconds: 30
+    cwd: "."
+    route:
+      runner_kind: "PYTHON"
+      entrypoint: "anomalon/omega_engine/operations/use_cases/cicd/research_papers_relocated.py"
+      argv:
+        - "-m"
+        - "anomalon.omega_engine.operations.use_cases.cicd.research_papers_relocated"
+
+  # cognitive_warfare_binding_v1 retired with explicit human authorization:
+  # the four-host agent-manifest estate was removed by the earlier migration.
+  # Its standalone implementation and historical tests remain available.
+  - gate_id: "cargo_impacted_crate_tests_v1"
+    disposition: "REQUIRED"
+    timeout_seconds: 300
+    cwd: "."
+    route:
+      runner_kind: "PYTHON"
+      entrypoint: "anomalon/omega_engine/operations/use_cases/cicd/cargo_impacted_crate_tests.py"
+      argv:
+        - "anomalon/omega_engine/operations/use_cases/cicd/cargo_impacted_crate_tests.py"
+        - "--manifest-path"
+        - "omega_engine/crates_rs/Cargo.toml"
+        - "--batch-size"
+        - "1"
+
+  - gate_id: "functional_ownership_v1"
+    disposition: "ADVISORY"
+    timeout_seconds: 60
+    cwd: "."
+    route:
+      runner_kind: "PYTHON"
+      entrypoint: "tools/check_functional_ownership.py"
+      argv:
+        - "tools/check_functional_ownership.py"
+
+  - gate_id: "theory_fixture_suite_v1"
+    disposition: "REQUIRED"
+    timeout_seconds: 720
+    cwd: "."
+    route:
+      runner_kind: "PYTHON"
+      entrypoint: "anomalon/omega_engine/operations/use_cases/cicd/theory_fixture_suite.py"
+      argv:
+        - "anomalon/omega_engine/operations/use_cases/cicd/theory_fixture_suite.py"
+
+  - gate_id: "dda_tape_native_v1"
+    disposition: "REQUIRED"
+    timeout_seconds: 240
+    cwd: "."
+    route:
+      runner_kind: "PYTHON"
+      entrypoint: "anomalon/omega_engine/operations/use_cases/cicd/ddc_tape_native.py"
+      argv:
+        - "anomalon/omega_engine/operations/use_cases/cicd/ddc_tape_native.py"
+
+  - gate_id: "paper_deposit_verify_v1"
+    disposition: "REQUIRED"
+    timeout_seconds: 120
+    cwd: "."
+    route:
+      runner_kind: "PYTHON"
+      entrypoint: "anomalon/omega_engine/operations/use_cases/cicd/paper_deposit_verify.py"
+      argv:
+        - "anomalon/omega_engine/operations/use_cases/cicd/paper_deposit_verify.py"
+
+  - gate_id: "runbook_execution_v1"
+    disposition: "REQUIRED"
+    timeout_seconds: 300
+    cwd: "."
+    route:
+      runner_kind: "PYTHON"
+      entrypoint: "anomalon/omega_engine/operations/use_cases/cicd/runbook_execution.py"
+      argv:
+        - "anomalon/omega_engine/operations/use_cases/cicd/runbook_execution.py"
+
+  - gate_id: "challenge_import_boundary_ratchet_v1"
+    disposition: "REQUIRED"
+    timeout_seconds: 180
+    cwd: "."
+    route:
+      runner_kind: "PYTHON"
+      entrypoint: "anomalon/omega_engine/operations/use_cases/cicd/challenge_harness_lints.py"
+      argv:
+        - "anomalon/omega_engine/operations/use_cases/cicd/challenge_harness_lints.py"
+        - "--lint"
+        - "import_boundary"
+        - "--repo-root"
+        - "."
+
+  - gate_id: "challenge_provider_path_ratchet_v1"
+    disposition: "REQUIRED"
+    timeout_seconds: 180
+    cwd: "."
+    route:
+      runner_kind: "PYTHON"
+      entrypoint: "anomalon/omega_engine/operations/use_cases/cicd/challenge_harness_lints.py"
+      argv:
+        - "anomalon/omega_engine/operations/use_cases/cicd/challenge_harness_lints.py"
+        - "--lint"
+        - "provider_path"
+        - "--repo-root"
+        - "."
+
+  - gate_id: "challenge_prompt_leak_ratchet_v1"
+    disposition: "REQUIRED"
+    timeout_seconds: 180
+    cwd: "."
+    route:
+      runner_kind: "PYTHON"
+      entrypoint: "anomalon/omega_engine/operations/use_cases/cicd/challenge_harness_lints.py"
+      argv:
+        - "anomalon/omega_engine/operations/use_cases/cicd/challenge_harness_lints.py"
+        - "--lint"
+        - "prompt_leak"
+        - "--repo-root"
+        - "."
+
+  - gate_id: "challenge_run_roots_ratchet_v1"
+    disposition: "REQUIRED"
+    timeout_seconds: 180
+    cwd: "."
+    route:
+      runner_kind: "PYTHON"
+      entrypoint: "anomalon/omega_engine/operations/use_cases/cicd/challenge_harness_lints.py"
+      argv:
+        - "anomalon/omega_engine/operations/use_cases/cicd/challenge_harness_lints.py"
+        - "--lint"
+        - "run_roots"
+        - "--repo-root"
+        - "."
+
+  - gate_id: "challenge_canonical_json_claim_ratchet_v1"
+    disposition: "REQUIRED"
+    timeout_seconds: 180
+    cwd: "."
+    route:
+      runner_kind: "PYTHON"
+      entrypoint: "anomalon/omega_engine/operations/use_cases/cicd/challenge_harness_lints.py"
+      argv:
+        - "anomalon/omega_engine/operations/use_cases/cicd/challenge_harness_lints.py"
+        - "--lint"
+        - "canonical_json_claim"
+        - "--repo-root"
+        - "."
+
+  - gate_id: "receipt_truth_falsifiers_legacy_v1"
+    disposition: "QUARANTINED"
+    timeout_seconds: 0
+    cwd: "."
+    route:
+      runner_kind: "QUARANTINED"
+      legacy_route: "anomalon/omega_engine/operations/tests/cicd/test_receipt_truth_gate.py"
+      reason: "Runnable but deliberately skips; the old CI could launder skip."
+      residual_code: "LEGACY_ROUTE_QUARANTINED"
+
+  - gate_id: "cargo_fmt_workspace_legacy_v1"
+    disposition: "QUARANTINED"
+    timeout_seconds: 0
+    cwd: "."
+    route:
+      runner_kind: "QUARANTINED"
+      legacy_route: "cargo fmt --check (cwd omega_engine)"
+      reason: "omega_engine/Cargo.toml is absent."
+      residual_code: "STALE_TOPOLOGY"
+
+  - gate_id: "cargo_workspace_tests_legacy_v1"
+    disposition: "QUARANTINED"
+    timeout_seconds: 0
+    cwd: "."
+    route:
+      runner_kind: "QUARANTINED"
+      legacy_route: "cargo test -j 1 --workspace (cwd omega_engine)"
+      reason: "The workspace manifest is absent."
+      residual_code: "STALE_TOPOLOGY"
+
+  - gate_id: "rust_v1_contract_corpus_legacy_v1"
+    disposition: "QUARANTINED"
+    timeout_seconds: 0
+    cwd: "."
+    route:
+      runner_kind: "QUARANTINED"
+      legacy_route: "anomalon/omega_engine/operations/infrastructure/git_hooks/v1_contract_gate.ps1 | anomalon/omega_engine/operations/infrastructure/git_hooks/v1_contract_gate.sh"
+      reason: "Package omega_contracts, target v1_corpus_gate, the old workspace, and a complete governance Cargo target are absent."
+      residual_code: "STALE_TOPOLOGY"
+
+  - gate_id: "packet_registry_integrity_legacy_v1"
+    disposition: "QUARANTINED"
+    timeout_seconds: 0
+    cwd: "."
+    route:
+      runner_kind: "QUARANTINED"
+      legacy_route: "anomalon/omega_engine/operations/domain/packet_registry.json old inline evaluator"
+      reason: "All twelve prefixes and packet targets are absent."
+      residual_code: "STALE_TOPOLOGY"
+
+  - gate_id: "claim_id_bijection_legacy_v1"
+    disposition: "QUARANTINED"
+    timeout_seconds: 0
+    cwd: "."
+    route:
+      runner_kind: "QUARANTINED"
+      legacy_route: "anomalon/omega_engine/operations/domain/claim_id_bijection.py"
+      reason: "The root and import topology are stale."
+      residual_code: "STALE_TOPOLOGY"
+
+  - gate_id: "lean_target_resolution_live_legacy_v1"
+    disposition: "QUARANTINED"
+    timeout_seconds: 0
+    cwd: "."
+    route:
+      runner_kind: "QUARANTINED"
+      legacy_route: "anomalon/omega_engine/operations/use_cases/lean_target_resolution_gate.py default route"
+      reason: "The default route writes a baseline when absent."
+      residual_code: "MUTATING_ROUTE"
+
+  - gate_id: "genx_transport_legacy_v1"
+    disposition: "QUARANTINED"
+    timeout_seconds: 0
+    cwd: "."
+    route:
+      runner_kind: "QUARANTINED"
+      legacy_route: "anomalon/omega_engine/operations/use_cases/genx_transport_gate.py"
+      reason: "The frontier topology is stale."
+      residual_code: "STALE_TOPOLOGY"
+
+  - gate_id: "estate_chain_build_legacy_v1"
+    disposition: "QUARANTINED"
+    timeout_seconds: 0
+    cwd: "."
+    route:
+      runner_kind: "QUARANTINED"
+      legacy_route: "anomalon/omega_engine/operations/use_cases/estate_chain_gate.py --report"
+      reason: "The route builds estate.db and uses the wrong root."
+      residual_code: "MUTATING_ROUTE"
+
+  - gate_id: "estate_dual_run_fixture_legacy_v1"
+    disposition: "QUARANTINED"
+    timeout_seconds: 0
+    cwd: "."
+    route:
+      runner_kind: "QUARANTINED"
+      legacy_route: "omega_engine/anomalon/omega_engine/operations/use_cases/dual_run_indexes.py --fixture"
+      reason: "The route is absent."
+      residual_code: "ABSENT_ROUTE"
+
+  - gate_id: "estate_dual_run_sample_legacy_v1"
+    disposition: "QUARANTINED"
+    timeout_seconds: 0
+    cwd: "."
+    route:
+      runner_kind: "QUARANTINED"
+      legacy_route: "omega_engine/anomalon/omega_engine/operations/use_cases/dual_run_indexes.py --sample N"
+      reason: "The route is absent."
+      residual_code: "ABSENT_ROUTE"
+
+  - gate_id: "estate_dual_run_vs_index_legacy_v1"
+    disposition: "QUARANTINED"
+    timeout_seconds: 0
+    cwd: "."
+    route:
+      runner_kind: "QUARANTINED"
+      legacy_route: "omega_engine/anomalon/omega_engine/operations/use_cases/dual_run_indexes.py --vs-claim-index N"
+      reason: "The route is absent."
+      residual_code: "ABSENT_ROUTE"
+
+  - gate_id: "estate_legacy_inventory_legacy_v1"
+    disposition: "QUARANTINED"
+    timeout_seconds: 0
+    cwd: "."
+    route:
+      runner_kind: "QUARANTINED"
+      legacy_route: "omega_engine/anomalon/omega_engine/operations/use_cases/legacy_index_generators.py --inventory"
+      reason: "The route is absent."
+      residual_code: "ABSENT_ROUTE"
+
+  - gate_id: "estate_strict_census_legacy_v1"
+    disposition: "QUARANTINED"
+    timeout_seconds: 0
+    cwd: "."
+    route:
+      runner_kind: "QUARANTINED"
+      legacy_route: "omega_engine/anomalon/omega_engine/operations/use_cases/export_strict_claim_index.py --census"
+      reason: "The route is absent."
+      residual_code: "ABSENT_ROUTE"
+
+  - gate_id: "estate_identity_ratchet_legacy_v1"
+    disposition: "QUARANTINED"
+    timeout_seconds: 0
+    cwd: "."
+    route:
+      runner_kind: "QUARANTINED"
+      legacy_route: "omega_engine/anomalon/omega_engine/operations/use_cases/claim_index_strict_gate.py --check"
+      reason: "The route is absent."
+      residual_code: "ABSENT_ROUTE"
+
+  - gate_id: "dual_home_protected_legacy_v1"
+    disposition: "QUARANTINED"
+    timeout_seconds: 0
+    cwd: "."
+    route:
+      runner_kind: "QUARANTINED"
+      legacy_route: "omega_engine/anomalon/omega_engine/operations/applications/oecicd/dual_home_gate_entry.py"
+      reason: "The old route is absent and the root replacement imports removed playpen code."
+      residual_code: "STALE_TOPOLOGY"
+
+  - gate_id: "dda_trajectory_legacy_v1"
+    disposition: "QUARANTINED"
+    timeout_seconds: 0
+    cwd: "."
+    route:
+      runner_kind: "QUARANTINED"
+      legacy_route: "omega_engine/anomalon/omega_engine/operations/use_cases/dda_tape_validator.py"
+      reason: "The old route is absent and its replacement is a hard-coded self-test only."
+      residual_code: "STALE_TOPOLOGY"
+
+  - gate_id: "lean_axiom_sorry_legacy_v1"
+    disposition: "QUARANTINED"
+    timeout_seconds: 0
+    cwd: "."
+    route:
+      runner_kind: "QUARANTINED"
+      legacy_route: "omega_engine/lean4/scripts/lean_gate_audit.py --sorry-scan --strict"
+      reason: "The route is absent."
+      residual_code: "ABSENT_ROUTE"
