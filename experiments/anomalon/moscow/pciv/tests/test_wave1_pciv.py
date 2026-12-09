@@ -15,7 +15,7 @@ import pytest
 import yaml
 
 PCIV_DIR = Path(__file__).resolve().parents[1]
-REPO_ROOT = PCIV_DIR.parents[2]
+REPO_ROOT = PCIV_DIR.parents[3]
 MANIFEST_PATH = PCIV_DIR / "DECOMPOSITION_MANIFEST.yaml"
 CONTRACTS_PATH = PCIV_DIR / "contracts.py"
 

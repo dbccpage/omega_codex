@@ -66,8 +66,8 @@ moscow_component_designs:
     location: experiments/anomalon/moscow/operads/DESIGN.md
     category: component_design
     summary: "Coloured prompt and skill operads design reconciling World A/B/C crates, C_10 kernel, BigRational exactness fixes, OP-DEC-01..06, and the inbound ImmuneScreenPort v0.1 Rust trait."
-  - name: pciv/DESIGN.md
-    location: experiments/anomalon/pciv/DESIGN.md
+  - name: moscow/pciv/DESIGN.md
+    location: experiments/anomalon/moscow/pciv/DESIGN.md
     category: component_design
     summary: "Prompt Civilization (PCIV) design covering genome lineage, ExactPageRankSolverV1/ProtectedSpanV1/60-30-10 reserves in World B, PCIV-DEC-01..05, and Tier 2 empirical quarantine for workbench and AST curvature."
   - name: moscow/eis/DESIGN.md
@@ -120,16 +120,16 @@ wave1_decomposition_artifacts:
     location: experiments/anomalon/moscow/operads/tests/test_wave1_operads.py
     category: wave1_tests
     summary: "Zero-mock Wave 1 pytest suite verifying operads manifest counts, AST EIS-isolation, ImmuneScreenPort, and OP-DEC-06 exact arithmetic."
-  - name: pciv/DECOMPOSITION_MANIFEST.yaml
-    location: experiments/anomalon/pciv/DECOMPOSITION_MANIFEST.yaml
+  - name: moscow/pciv/DECOMPOSITION_MANIFEST.yaml
+    location: experiments/anomalon/moscow/pciv/DECOMPOSITION_MANIFEST.yaml
     category: wave1_decomposition_manifest
     summary: "Disjoint Wave 1 decomposition inventory and disposition tags for Topic 4 (pciv)."
-  - name: pciv/contracts.py
-    location: experiments/anomalon/pciv/contracts.py
+  - name: moscow/pciv/contracts.py
+    location: experiments/anomalon/moscow/pciv/contracts.py
     category: wave1_contracts
     summary: "Executable PCIV v0.1 contracts: PopulationPolicyV1 exact integer reserve partitioning, TwoGraphEdgeV1, and Tier2EmpiricalGateV1."
-  - name: pciv/tests/test_wave1_pciv.py
-    location: experiments/anomalon/pciv/tests/test_wave1_pciv.py
+  - name: moscow/pciv/tests/test_wave1_pciv.py
+    location: experiments/anomalon/moscow/pciv/tests/test_wave1_pciv.py
     category: wave1_tests
     summary: "Zero-mock Wave 1 pytest suite verifying pciv manifest counts, reserve invariants, RetrievedPrecedent invariance, and Tier 2 gating."
   - name: moscow/eis/DECOMPOSITION_MANIFEST.yaml
