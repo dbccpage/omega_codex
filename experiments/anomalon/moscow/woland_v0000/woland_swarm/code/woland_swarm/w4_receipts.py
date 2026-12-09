@@ -25,8 +25,12 @@ _LICENSE = "sha256:" + ("cd" * 32)
 
 
 def repo_root() -> Path:
-    """omega_codex root, four parents above this file."""
-    return Path(__file__).resolve().parents[4]
+    """Resolve the omega_codex repository root dynamically."""
+    here = Path(__file__).resolve()
+    for candidate in here.parents:
+        if (candidate / "code" / "rust" / "Cargo.toml").is_file():
+            return candidate
+    raise RuntimeError(f"cannot locate omega_codex root above {here}")
 
 
 def _ensure_ops(root: Path) -> None:

@@ -127,21 +127,21 @@ def test_mandatory_six_negative_and_null_controls_retained() -> None:
 
 def test_cross_pillar_c1_contract_gluing() -> None:
     cog = _load_module("w2_cog_ops_contracts", ANOMALON_DIR / "cog_ops" / "contracts.py")
-    wol = _load_module("w2_woland_contracts", ANOMALON_DIR / "woland" / "contracts.py")
+    wol = _load_module("w2_woland_contracts", ANOMALON_DIR / "moscow" / "woland_v0001" / "contracts.py")
     op = _load_module("w2_operads_contracts", ANOMALON_DIR / "operads" / "contracts.py")
     eis = _load_module("w2_eis_contracts", ANOMALON_DIR / "eis" / "contracts.py")
     os_mod = _load_module("w2_os_contracts", ANOMALON_DIR / "operating_system" / "contracts.py")
 
     # cog_ops -> woland bout payload gluing
     env = cog.CogOpsProbeEnvelopeV1(
-        subject_path="experiments/anomalon/woland/DESIGN.md",
+        subject_path="experiments/anomalon/moscow/woland_v0001/DESIGN.md",
         subject_kind="design_doc",
         bout_id="bout-w2-01",
         findings=[
             cog.CogOpsFindingV1(
                 probe_id="probe_1",
                 code="DIAGNOSTIC_NOTE",
-                path="experiments/anomalon/woland/DESIGN.md",
+                path="experiments/anomalon/moscow/woland_v0001/DESIGN.md",
                 line=1,
             )
         ],

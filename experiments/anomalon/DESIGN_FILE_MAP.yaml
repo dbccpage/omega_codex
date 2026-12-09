@@ -16,8 +16,8 @@ moscow_top_level_plans:
     location: experiments/anomalon/MOSCOW_SYSTEM_MAP.md
     category: top_level_architecture
     summary: "End-to-end 4-layer Moscow architecture wrapping PFP, Woland, Operads, PCIV, EIS, CogOps, and OEOS, with static LLM wire trace, FFI seam catalog, budget-ledger states, and component authority-vs-effect table."
-  - name: WOLAND_RETINUE_V01_OUTLINE.md
-    location: experiments/anomalon/WOLAND_RETINUE_V01_OUTLINE.md
+  - name: moscow/WOLAND_RETINUE_V01_OUTLINE.md
+    location: experiments/anomalon/moscow/WOLAND_RETINUE_V01_OUTLINE.md
     category: top_level_outline
     summary: "v0.1 outline for the 22-seat Woland Retinue swarm and target woland.exe supervisor across 4 pillars, separating World B live gates from [UNCOMPILED_UNVERIFIED] World C crates and Greenfield RuntimeRequestV2 contracts."
   - name: PHASE2_RESEARCH_DESIGN.md
@@ -28,14 +28,10 @@ moscow_top_level_plans:
     location: experiments/anomalon/EXTERNAL_OPPOSITION_REVIEW.md
     category: adversarial_review_record
     summary: "Receipted external opposition review (Sakana fugu-max across all 11 docs, OpenRouter and NVIDIA NIM free/API models, plus fugu-ultra-v2.0 timeout/402 receipts) with disk fact-checked OPP-01..11 and rejected OPP-R1..R4."
-  - name: WOLAND_CRATE_BOUNDARY_REVIEW.md
-    location: experiments/anomalon/WOLAND_CRATE_BOUNDARY_REVIEW.md
+  - name: moscow/WOLAND_CRATE_BOUNDARY_REVIEW.md
+    location: experiments/anomalon/moscow/WOLAND_CRATE_BOUNDARY_REVIEW.md
     category: adversarial_review_record
     summary: "Disk-fact-checked OpenRouter :free adversarial review of Prompts A-D locking the thin woland.exe zero-math crate boundary, unified HttpPort/OPP-03 3-state ledger, 4-pillar SHA-256 crate DAG, and W-02 float/BoundaryRecord quarantine policy."
-  - name: GROK_WOLAND_SWARM_CONSOLIDATION_PROMPT.md
-    location: experiments/anomalon/GROK_WOLAND_SWARM_CONSOLIDATION_PROMPT.md
-    category: delegated_swarm_prompt
-    summary: "Master consolidation prompt, 7 modular subprompts, and 4-track External API Dispatch Template for Grok / subagents / external API models covering Moscow, Woland, PFP, PCIV, Operads, EIS, CogOps, OEOS, LGGR, Gov/Ops, omega_engine_v0, 000_oepfp..009_oeops, architecture_review, swarm, qm_reasoner, myasi, swarm3_pilots, Genesis Controls, and 178 read-only reference files across 2,622 indexed non-cache files."
   - name: MASTER_FILE_LIST.tsv
     location: experiments/anomalon/MASTER_FILE_LIST.tsv
     category: machine_readable_map
@@ -58,8 +54,8 @@ moscow_top_level_plans:
     summary: "Zero-mock Wave 2 pytest regression suite verifying W-02 adversary_swarm._digest float/type refusals, RQ-OP-02 pfp_operads ImmuneScreenPort & 45-family parity, 6 mandatory negative controls, and cross-pillar C1 contract gluing."
 
 moscow_component_designs:
-  - name: woland/DESIGN.md
-    location: experiments/anomalon/woland/DESIGN.md
+  - name: moscow/woland_v0001/DESIGN.md
+    location: experiments/anomalon/moscow/woland_v0001/DESIGN.md
     category: component_design
     summary: "Woland supervisor design covering 22-role Retinue seats, SwarmSpecializationV1 narrowing, PRE_DISPATCH_REFUSED vs POST_DISPATCH_UNKNOWN ledger split, Teamwork v1-v4, WOL-DEC-01/02, and WolandBoutRequestV1 v0.1 contract."
   - name: pfp/DESIGN.md
@@ -88,16 +84,16 @@ moscow_component_designs:
     summary: "OEOS runtime design covering RustSymbolGameHost/SymgamHost/RustSandboxHost FFI surfaces, 12 MiB tempfile vs daemon latency trade-off, provider_http_file secret isolation, _ic/ custody routing, omega_sandbox IsolationUnavailable, and RuntimeRequestV2/RuntimeOutcomeV2 sketch."
 
 wave1_decomposition_artifacts:
-  - name: woland/DECOMPOSITION_MANIFEST.yaml
-    location: experiments/anomalon/woland/DECOMPOSITION_MANIFEST.yaml
+  - name: moscow/woland_v0001/DECOMPOSITION_MANIFEST.yaml
+    location: experiments/anomalon/moscow/woland_v0001/DECOMPOSITION_MANIFEST.yaml
     category: wave1_decomposition_manifest
     summary: "Disjoint Wave 1 decomposition inventory and disposition tags for Topic 1 (woland)."
-  - name: woland/contracts.py
-    location: experiments/anomalon/woland/contracts.py
+  - name: moscow/woland_v0001/contracts.py
+    location: experiments/anomalon/moscow/woland_v0001/contracts.py
     category: wave1_contracts
     summary: "Executable Woland v0.1 contracts: WolandBoutRequestV1 allowlist, split PRE_DISPATCH_REFUSED vs POST_DISPATCH_UNKNOWN ledger, SwarmSpecializationV1 narrowing, and WOL-DEC-01/02 records."
-  - name: woland/tests/test_wave1_woland.py
-    location: experiments/anomalon/woland/tests/test_wave1_woland.py
+  - name: moscow/woland_v0001/tests/test_wave1_woland.py
+    location: experiments/anomalon/moscow/woland_v0001/tests/test_wave1_woland.py
     category: wave1_tests
     summary: "Zero-mock Wave 1 pytest suite verifying woland manifest counts, allowlist guards, ledger phases, and RQ-WOL-01..04."
   - name: pfp/DECOMPOSITION_MANIFEST.yaml
@@ -220,16 +216,16 @@ related_upstream_design_docs:
     location: experiments/pfp/docs/08_WOLAND_INTEGRATION_ARCHITECTURE.md
     category: upstream_pfp_plan
     summary: "Integration architecture connecting Woland, PFP, Operads, EIS, PCIV, and code/rust/ boundaries under AuthorityEffect: None."
-  - name: woland/00_INDEX.md
-    location: experiments/anomalon/woland/00_INDEX.md
+  - name: moscow/woland_v0001/00_INDEX.md
+    location: experiments/anomalon/moscow/woland_v0001/00_INDEX.md
     category: upstream_woland_index
     summary: "Master index of the 38-file Woland, Rust crates, PFP, EIS, and PCIV architectural review against anomalon main and experiments/pfp/."
-  - name: woland/design/00_DESIGN_INDEX.md
-    location: experiments/anomalon/woland/design/00_DESIGN_INDEX.md
+  - name: moscow/woland_v0001/design/00_DESIGN_INDEX.md
+    location: experiments/anomalon/moscow/woland_v0001/design/00_DESIGN_INDEX.md
     category: upstream_woland_design
-    summary: "Stage 2C master design index and cross-document contract synthesis across P0-P5 in experiments/anomalon/woland/design/."
-  - name: woland/90_DECOMPOSITION_AND_RECOMPOSITION_BLUEPRINT.md
-    location: experiments/anomalon/woland/90_DECOMPOSITION_AND_RECOMPOSITION_BLUEPRINT.md
+    summary: "Stage 2C master design index and cross-document contract synthesis across P0-P5 in experiments/anomalon/moscow/woland_v0001/design/."
+  - name: moscow/woland_v0001/90_DECOMPOSITION_AND_RECOMPOSITION_BLUEPRINT.md
+    location: experiments/anomalon/moscow/woland_v0001/90_DECOMPOSITION_AND_RECOMPOSITION_BLUEPRINT.md
     category: upstream_woland_blueprint
     summary: "Decomposition and recomposition blueprint identifying canonical Rust owners, immune/JSON consolidation cuts, and negative empirical controls."
 
