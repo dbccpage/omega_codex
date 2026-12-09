@@ -66,7 +66,7 @@ Balance, the algebraic generator, Born, records, and Bell remain inputs or obstr
 
 ## Consolidated Working-Paper Reconciliation (`FQW-01`–`FQW-07`)
 
-The consolidated experiment working paper [`experiments/ana_001_to_finite_qm_wdp/paper.md`](../../../../../../experiments/ana_001_to_finite_qm_wdp/paper.md) and its ledger [`experiments/ana_001_to_finite_qm_wdp/paper_claim_ledger.md`](../../../../../../experiments/ana_001_to_finite_qm_wdp/paper_claim_ledger.md) index the seven bounded steps above as `[FQW-01]` through `[FQW-07]`, matching this reading line and connecting directly to the sibling Everettian derivation in [`u0_to_everettian_qm.md`](u0_to_everettian_qm.md):
+This note indexes the seven bounded steps above as `[FQW-01]` through `[FQW-07]`, matching this reading line and connecting directly to the sibling Everettian derivation in [`u0_to_everettian_qm.md`](u0_to_everettian_qm.md):
 
 | Claim ID | Topic | Reconciled Scope in TFQM |
 |---|---|---|
