@@ -2,7 +2,7 @@
   "version": 1,
   "scope": "dag/derivations",
   "legacy_revision": "f414db1a5c1cb9ba416cc8825ea5e37ebcdf0387",
-  "top_level_folders": 43,
+  "top_level_folders": 44,
   "root_files": [
     ".gitattributes",
     "CLAIM_LEDGER.md",
@@ -12,8 +12,8 @@
     "qm_problem_and_proof_atlas.md"
   ],
   "totals": {
-    "folders": 1920,
-    "files": 11401,
+    "folders": 1921,
+    "files": 11416,
     "file_extensions": {
       "(no extension)": 26,
       ".bin": 2,
@@ -27,7 +27,7 @@
       ".jsonl": 10,
       ".lock": 3,
       ".log": 8,
-      ".md": 5011,
+      ".md": 5026,
       ".mjs": 1,
       ".out": 18,
       ".patch": 4,
@@ -49,7 +49,7 @@
       "control": 13,
       "document": 6,
       "figure": 19,
-      "prose": 5011,
+      "prose": 5026,
       "receipt": 10,
       "record": 4776,
       "retained:(no extension)": 13,
@@ -70,7 +70,7 @@
       "table": 73,
       "text": 990
     },
-    "paths_sha256": "70c1e57ab141210caf1aefde1bd51b19c382c18f1ce59750d7b8f3e52958bf96"
+    "paths_sha256": "a5a022de1ce05ab5ab58cb7263a1cc030c5f58df0a799ec681e2a95eec4fd1c7"
   },
   "folders": {
     "01_pregenesis": {
@@ -113,6 +113,19 @@
       },
       "paths_sha256": "163c8a55795e4e438519c9cd389ccc04974a8165298bae54b17c76bd3beb09ad"
     },
+    "02_genesis_original_open": {
+      "role": "stage",
+      "title": "Genesis original arbitration (open targets)",
+      "folders": 0,
+      "files": 11,
+      "file_extensions": {
+        ".md": 11
+      },
+      "file_types": {
+        "prose": 11
+      },
+      "paths_sha256": "5d51041512a8786ec3eb658f749b8a396b298cfe02a1f5fe30f948fd7d434bd0"
+    },
     "03_finite_obstruction": {
       "role": "stage",
       "title": "Finite obstruction calculus",
@@ -149,27 +162,27 @@
       "role": "stage",
       "title": "S(n) and MSS-N presentations",
       "folders": 0,
-      "files": 36,
+      "files": 38,
       "file_extensions": {
         "(no extension)": 1,
-        ".md": 35
+        ".md": 37
       },
       "file_types": {
         "control": 1,
-        "prose": 35
+        "prose": 37
       },
-      "paths_sha256": "f929beff0d3f122e99d33ac4900518201803130eca5e58723f2f9ace34e208d2"
+      "paths_sha256": "a09ede27ab5b08f60e4c27b3c8dcc22c980737fb03d94cdc038bfbdf1bfbb6e4"
     },
     "06_wdp": {
       "role": "stage",
       "title": "Witnessed Difference Programme",
       "folders": 109,
-      "files": 641,
+      "files": 642,
       "file_extensions": {
         "(no extension)": 1,
         ".json": 232,
         ".lock": 1,
-        ".md": 315,
+        ".md": 316,
         ".rs": 3,
         ".toml": 1,
         ".txt": 88
@@ -177,13 +190,13 @@
       "file_types": {
         "config": 1,
         "control": 1,
-        "prose": 315,
+        "prose": 316,
         "record": 232,
         "retained:.lock": 1,
         "source": 3,
         "text": 88
       },
-      "paths_sha256": "835ce8b9d08bd6821fe1a0f8894230983f84ff0ae036910c0942bebe564e62b0"
+      "paths_sha256": "6c4a586722042da5df0e9528b37f9a2d5aae7ed88d38f63538bfe96171ff5830"
     },
     "07_l1_emergence": {
       "role": "stage",
@@ -705,18 +718,18 @@
       "role": "obligation",
       "title": "OWE-05 · Occurrence license",
       "folders": 1,
-      "files": 15,
+      "files": 16,
       "file_extensions": {
         ".json": 2,
-        ".md": 12,
+        ".md": 13,
         ".toml": 1
       },
       "file_types": {
         "config": 1,
-        "prose": 12,
+        "prose": 13,
         "record": 2
       },
-      "paths_sha256": "bb95db1ca70c444d4f9cc33cbab5b689958e9bf9348616c4a252c5f3551d8013"
+      "paths_sha256": "1c1aed42dfd887d8c367d2ba4d7ad620130eb6c82094a21e4f4fe73b6a992da6"
     },
     "owe_10601_scalar_walk_terms": {
       "role": "obligation",

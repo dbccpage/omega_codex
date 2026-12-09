@@ -20,8 +20,7 @@ import Cobordism5dAnomaly
 import InstantonDyonGas
 import FoliatedFracton2Gauge
 import ChiralSuperconductorCore
-import KitaevHoneycombCore
-import MajoranaGinCore
+import Majorana.GinAndKitaev
 import ReggeWdwCore
 
 namespace FermionSignAll

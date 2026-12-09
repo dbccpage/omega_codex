@@ -47,6 +47,24 @@ impl ChainComplexGf2 {
     pub fn verify_boundary(&self) -> bool {
         crate::gf2_terminalizer::Gf2CocycleClassifier::verify_boundary(&self.d0, &self.d1)
     }
+
+    /// Constructs a `ChainComplexGf2` from a canonical [`engine_homology::square_lattice::SquareLattice`].
+    pub fn try_from_homology_lattice(
+        name: &'static str,
+        lattice: &engine_homology::square_lattice::SquareLattice,
+    ) -> Result<Self, String> {
+        let f2 = lattice.f2_complex().map_err(|e| e.to_string())?;
+        let d0_rows = f2.coboundary(0).map_err(|e| e.to_string())?.to_rows();
+        let d1_rows = f2.coboundary(1).map_err(|e| e.to_string())?.to_rows();
+        Ok(Self {
+            name,
+            d0: GF2Matrix::from_data(d0_rows),
+            d1: GF2Matrix::from_data(d1_rows),
+            num_vertices: f2.cell_count(0),
+            num_edges: f2.cell_count(1),
+            num_faces: f2.cell_count(2),
+        })
+    }
 }
 
 /// Triangle: 3 vertices, 3 edges, 1 face.

@@ -1,0 +1,254 @@
+{
+  "schema_version": "1.3.0",
+  "authority_effect": "None",
+  "program": "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana",
+  "target_question": "What formal finite-carrier obstructions are already mechanized for Majorana GF(2) / Fock / Ising models, and what open physical-device Terms (M-R6) decide whether MS Majorana topological qubits fail or succeed at hardware scale?",
+  "parent_dag": "atlas/papers/006_quantum_mechanics_and_gravity/qc_limits_and_classical_solvers_dag.json",
+  "nodes": [
+    {
+      "id": "MAJ-01",
+      "kind": "mechanized_core",
+      "status": "ESTABLISHED_ON_DECLARED_TERMS",
+      "title": "GF(2) cochain complex nilpotency and exclusive residual trichotomy (QM_212-C2..C4)",
+      "holds_on": [
+        "Declared finite GF(2) chain complex C0 -> C1 -> C2 satisfying d1 * d0 = 0 mod 2."
+      ],
+      "depends_on": [],
+      "evidence_paths": [
+        "fm/lean/Sciences/Physics/Quantum/Majorana/Core.lean",
+        "code/rust/sciences/physics/quantum_physics/majorana/gf2_terminalizer.rs",
+        "code/rust/sciences/physics/quantum_physics/majorana/classify.rs"
+      ]
+    },
+    {
+      "id": "MAJ-02",
+      "kind": "mechanized_core",
+      "status": "ESTABLISHED_ON_DECLARED_TERMS",
+      "title": "CAR / Jordan-Wigner Clifford anticommutation and Fermion parity grading",
+      "holds_on": [
+        "Finite declared Fock carrier of L fermionic modes over exact Q(i)."
+      ],
+      "depends_on": [
+        "MAJ-01"
+      ],
+      "evidence_paths": [
+        "fm/lean/Math/WitnessedDifference/CarJordanWigner.lean",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean",
+        "code/rust/sciences/physics/quantum_physics/majorana/majorana_fock_algebra.rs"
+      ]
+    },
+    {
+      "id": "MAJ-03",
+      "kind": "mechanized_obstruction",
+      "status": "ESTABLISHED_ON_DECLARED_TERMS",
+      "title": "Kitaev honeycomb GIN cancellation and boundary-mode bulk decoupling",
+      "holds_on": [
+        "Discrete Kitaev lattice edge pairing with involution-pair cancellation and edge modes 1 and 2L."
+      ],
+      "depends_on": [
+        "MAJ-02"
+      ],
+      "evidence_paths": [
+        "fm/lean/Sciences/Physics/Quantum/Majorana/GinAndKitaev.lean",
+        "fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean"
+      ]
+    },
+    {
+      "id": "MAJ-04",
+      "kind": "mechanized_obstruction",
+      "status": "ESTABLISHED_ON_DECLARED_TERMS",
+      "title": "Equal-spectrum Kitaev rings have opposite boundary-parity Pfaffian products for all L >= 2 (M-R1)",
+      "holds_on": [
+        "Finite quadratic form H = (i/4) gamma^T A gamma for L >= 2 under periodic s=+1 and antiperiodic s=-1 twists; gap-closing 3-site control has Pfaffian 0."
+      ],
+      "depends_on": [
+        "MAJ-02"
+      ],
+      "evidence_paths": [
+        "fm/lean/Sciences/Physics/Quantum/Majorana/ReadoutObstructions.lean",
+        "code/rust/sciences/physics/quantum_physics/majorana/majorana_fock_algebra.rs",
+        "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/python/readout_replay.py",
+        "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/readout_replay.rs"
+      ]
+    },
+    {
+      "id": "MAJ-05",
+      "kind": "mechanized_obstruction",
+      "status": "ESTABLISHED_ON_DECLARED_TERMS",
+      "title": "2x2 torus zero-syndrome loop blindness (4 loop classes vs face syndrome, M-R2)",
+      "holds_on": [
+        "4 vertices, 8 edges, 4 faces over F2; 32 closed records, 8 coboundaries, 4 H1 classes."
+      ],
+      "depends_on": [
+        "MAJ-01"
+      ],
+      "evidence_paths": [
+        "fm/lean/Sciences/Physics/Quantum/Majorana/ReadoutObstructions.lean",
+        "code/rust/sciences/physics/quantum_physics/majorana/complexes.rs",
+        "code/rust/sciences/physics/quantum_physics/majorana/dual_observer.rs",
+        "code/rust/sciences/physics/quantum_physics/majorana/tests/majorana_syndrome_readout.rs"
+      ]
+    },
+    {
+      "id": "MAJ-06",
+      "kind": "mechanized_obstruction",
+      "status": "ESTABLISHED_ON_DECLARED_TERMS",
+      "title": "2x2 torus nontrivial closed weight = 2 gives repair radius 0; scalable grid distance min(rows, cols) (M-R3)",
+      "holds_on": [
+        "Discrete grid complex; Hamming distance t = floor((d-1)/2) requires d >= 3 for single-fault unique decode."
+      ],
+      "depends_on": [
+        "MAJ-05"
+      ],
+      "evidence_paths": [
+        "fm/lean/Sciences/Physics/Quantum/Majorana/TorusDistance.lean",
+        "code/rust/sciences/physics/quantum_physics/majorana/repair_limit.rs",
+        "code/rust/sciences/physics/quantum_physics/majorana/tetron.rs"
+      ]
+    },
+    {
+      "id": "MAJ-07",
+      "kind": "negative_control",
+      "status": "ESTABLISHED_ON_DECLARED_TERMS",
+      "title": "GF(2) l1/l2 norm coincidence, coset weight, and legacy one-step retraction (M-R4)",
+      "holds_on": [
+        "Binary GF(2) coordinates (l1 == l2 by rfl) and single-edge legacy carrier retraction."
+      ],
+      "depends_on": [
+        "MAJ-01"
+      ],
+      "evidence_paths": [
+        "fm/lean/Sciences/Physics/Quantum/Majorana/Core.lean",
+        "fm/lean/Sciences/Physics/Quantum/Majorana/ReadoutControls.lean"
+      ]
+    },
+    {
+      "id": "MAJ-08",
+      "kind": "mechanized_core",
+      "status": "ESTABLISHED_ON_DECLARED_TERMS",
+      "title": "Exact Z[zeta_16] Ising braid/hexagon identities vs stabilizer octahedron magic-state puncture",
+      "holds_on": [
+        "Cyclotomic ring Z[zeta_16] / (zeta^8 + 1) and discrete stabilizer octahedron boundary."
+      ],
+      "depends_on": [
+        "MAJ-02"
+      ],
+      "evidence_paths": [
+        "fm/lean/Sciences/Physics/Quantum/Majorana/ExactWitnesses.lean",
+        "fm/lean/Math/Tfqm/IsingMajoranaBraiding.lean",
+        "code/rust/sciences/physics/quantum_physics/majorana/gf2_terminalizer.rs",
+        "code/rust/sciences/physics/quantum_physics/majorana/braid_action.rs",
+        "code/rust/sciences/physics/quantum_physics/majorana/multiqubit_braid.rs"
+      ]
+    },
+    {
+      "id": "MAJ-09",
+      "kind": "mechanized_obstruction",
+      "status": "ESTABLISHED_ON_DECLARED_TERMS",
+      "title": "Odd-parity-cut LP weak duality, exact rational ceilings, and general Phi_1 NP-hardness wall (QM_212-C15)",
+      "holds_on": [
+        "Exact Rational LP dual certificates on bounded grids vs worst-case unconstrained cochain repair."
+      ],
+      "depends_on": [
+        "MAJ-06",
+        "MAJ-08"
+      ],
+      "evidence_paths": [
+        "fm/lean/Sciences/Physics/Quantum/Majorana/ExactWitnesses.lean",
+        "code/rust/sciences/physics/quantum_physics/majorana/lp_dual.rs",
+        "fm/lean/Sciences/Physics/Quantum/Majorana/EvaluatorControls.lean"
+      ]
+    },
+    {
+      "id": "MAJ-10",
+      "kind": "mechanized_obstruction",
+      "status": "ESTABLISHED_ON_DECLARED_TERMS",
+      "title": "Open-system non-Markovian, sub-Ohmic, disorder, and M(M-1)/2 crosstalk defect bounds + QSP theta=0 blindness",
+      "holds_on": [
+        "Positive QP poisoning, Lindblad drag, disorder sigma_V < Delta_0, and theta=0 QSP response terms."
+      ],
+      "depends_on": [
+        "MAJ-03",
+        "MAJ-04"
+      ],
+      "evidence_paths": [
+        "fm/lean/Sciences/Physics/Quantum/Majorana/Core.lean",
+        "fm/lean/Sciences/Physics/Quantum/Majorana/ReadoutControls.lean",
+        "fm/lean/Sciences/Physics/Quantum/Majorana/ReadoutObstructions.lean",
+        "code/rust/sciences/physics/quantum_physics/majorana/pauli_noise.rs",
+        "code/rust/sciences/physics/quantum_physics/majorana/noise_mc.rs"
+      ]
+    },
+    {
+      "id": "MAJ-11",
+      "kind": "complexity_barrier",
+      "status": "ESTABLISHED_ON_DECLARED_TERMS",
+      "title": "Clamped-nuclei continuum electronic structure QMA-hardness fence (promise gap b - a >= 1)",
+      "holds_on": [
+        "Spinful continuum Coulomb Hamiltonians without supplied orbital reduction."
+      ],
+      "depends_on": [
+        "MAJ-09",
+        "MAJ-10"
+      ],
+      "evidence_paths": [
+        "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/README.md",
+        "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/qm_212_microsoft_majorana_problem_claim_ledger.md"
+      ]
+    },
+    {
+      "id": "MAJ-12",
+      "kind": "open_bridge",
+      "status": "OPEN",
+      "title": "M-R6 Term 1 (Device): Physical device Hamiltonian, bath spectrum, and disorder distribution",
+      "holds_on": [
+        "Measured nanowire gap, sub-gap ABS density, QP poisoning rate gamma_qp, and non-Markovian noise PSD."
+      ],
+      "depends_on": [
+        "MAJ-04",
+        "MAJ-10"
+      ],
+      "evidence_paths": [
+        "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/finite_readout_program.md",
+        "fm/lean/Sciences/Physics/Quantum/Majorana/TetronHomology.lean"
+      ]
+    },
+    {
+      "id": "MAJ-13",
+      "kind": "open_bridge",
+      "status": "OPEN",
+      "title": "M-R6 Terms 2 & 3 (Readout & Carrier): Non-local two-loop parity correlator + Fock identification",
+      "holds_on": [
+        "Simultaneous boundary-twist and two-loop interferometric readout SNR above disorder-ABS confusion threshold."
+      ],
+      "depends_on": [
+        "MAJ-05",
+        "MAJ-06",
+        "MAJ-12"
+      ],
+      "evidence_paths": [
+        "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/finite_readout_program.md",
+        "code/rust/sciences/physics/quantum_physics/majorana/dual_observer.rs"
+      ]
+    },
+    {
+      "id": "MAJ-14",
+      "kind": "decision_gate",
+      "status": "OPEN",
+      "title": "MS Majorana viability vs loss-of-route falsifier gate",
+      "holds_on": [
+        "Explicit rational scaling inequality in L, gamma_qp, sigma_V / Delta_0, and loop SNR vs experimental tetron benchmarks."
+      ],
+      "depends_on": [
+        "MAJ-09",
+        "MAJ-11",
+        "MAJ-13"
+      ],
+      "evidence_paths": [
+        "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/microsoft_majorana_problem.md",
+        "atlas/papers/006_quantum_mechanics_and_gravity/GROK_QC_LIMITS_MAJORANA_PNP_PROMPT.md"
+      ]
+    }
+  ]
+}
+

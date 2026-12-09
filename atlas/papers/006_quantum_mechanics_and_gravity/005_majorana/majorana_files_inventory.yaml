@@ -1,0 +1,1025 @@
+# Majorana-related Lean 4 and Rust File Inventory (pre-consolidation scan -> canonical target map)
+# AuthorityEffect: None
+schema_version: '1.0'
+authority_effect: None
+naming_schema:
+  lean_canonical_dir: fm/lean/Sciences/Physics/Quantum/Majorana/
+  lean_lake_lib: MajoranaQuantum
+  lean_lake_src_dir: Sciences/Physics/Quantum
+  lean_modules:
+    - Majorana/Core.lean
+    - Majorana/GinAndKitaev.lean
+    - Majorana/ReadoutControls.lean
+    - Majorana/ReadoutObstructions.lean
+    - Majorana/TorusDistance.lean
+    - Majorana/ExactWitnesses.lean
+    - Majorana/EvaluatorControls.lean
+    - Majorana/TetronHomology.lean
+  rust_canonical_crate_dir: code/rust/sciences/physics/quantum_physics/majorana/
+  rust_canonical_crate_name: engine_majorana
+  rust_math_crate_inheritance:
+    - linear_algebra
+    - engine_number_theory
+    - engine_lie_theory
+    - engine_homology
+    - engine_fusion_categories
+  paper_lean_pointer: atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/README.md
+  paper_rust_pointer: atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/README.md
+
+summary_counts:
+  lean_files_discovered: 34
+  rust_files_discovered: 77
+
+lean_files:
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/MajoranaCore.lean'
+    name: 'MajoranaCore.lean'
+    bytes: 15596
+    lines: 391
+    theorems: 34
+    sha256_lf: '10e0d2ffb73e63771564891d2ced8c72798f1c36c9adb82afdd574d86ad0d071'
+    registered_in_root_lakefile: false
+    imports: []
+    group: 'canonical_gf2_core'
+    disposition: 'DELETE_STALE_DUPLICATE'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/Core.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/MajoranaExactWitnesses.lean'
+    name: 'MajoranaExactWitnesses.lean'
+    bytes: 11636
+    lines: 308
+    theorems: 8
+    sha256_lf: '3aaad4d225b9c535b0e8bc2857a61c908299f17642146de3c42b698aa1b1363b'
+    registered_in_root_lakefile: false
+    imports: []
+    group: 'exact_witnesses'
+    disposition: 'RELOCATE_TO_CANONICAL'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/ExactWitnesses.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/MajoranaGinCore.lean'
+    name: 'MajoranaGinCore.lean'
+    bytes: 4042
+    lines: 107
+    theorems: 6
+    sha256_lf: '33ca2d4ec9a96398a74c96207caf0aa46d91b15ff4f10d245f394440a5102102'
+    registered_in_root_lakefile: false
+    imports: []
+    group: 'gin_and_kitaev'
+    disposition: 'DELETE_STALE_DUPLICATE'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/GinAndKitaev.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/MajoranaReadoutObstructions.lean'
+    name: 'MajoranaReadoutObstructions.lean'
+    bytes: 26787
+    lines: 643
+    theorems: 19
+    sha256_lf: 'fb4aba5d88deb3934adc8a04f9d30169a93756f59911be150f6e38a78eefacd8'
+    registered_in_root_lakefile: false
+    imports: []
+    group: 'readout_obstructions'
+    disposition: 'RELOCATE_TO_CANONICAL'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/ReadoutObstructions.lean'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/MajoranaTorusDistance.lean'
+    name: 'MajoranaTorusDistance.lean'
+    bytes: 3579
+    lines: 111
+    theorems: 8
+    sha256_lf: '3ca2e54b5937f99a9c840d9a7e1024c2851acf72ef21cbd5d34ebafe314134cb'
+    registered_in_root_lakefile: false
+    imports: []
+    group: 'torus_distance'
+    disposition: 'RELOCATE_TO_CANONICAL'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/TorusDistance.lean'
+  - path: 'fm/lean/Math/Tfqm/IsingMajoranaBraiding.lean'
+    name: 'IsingMajoranaBraiding.lean'
+    bytes: 1890
+    lines: 64
+    theorems: 7
+    sha256_lf: '2e3d89024f4dfdde655d380e8c79e147226a0bfd1a7aa78fe306770620bb9511'
+    registered_in_root_lakefile: false
+    imports: []
+    group: 'math_foundation'
+    disposition: 'KEEP_IN_PLACE_MATH'
+    canonical_target: 'fm/lean/Math/Tfqm/IsingMajoranaBraiding.lean'
+  - path: 'fm/lean/ProofChecks/KitaevChainImport.lean'
+    name: 'KitaevChainImport.lean'
+    bytes: 938
+    lines: 29
+    theorems: 4
+    sha256_lf: '1a3b19e68a5eabbcc2e289a60aaa9f0ca22d0bf5ce93d4800d69a5813998b36f'
+    registered_in_root_lakefile: false
+    imports: []
+    group: 'proof_check_contract'
+    disposition: 'KEEP_IN_PLACE_CONTRACT'
+    canonical_target: 'fm/lean/ProofChecks/KitaevChainImport.lean'
+  - path: 'fm/lean/ProofChecks/Tfqm/Contract/Challenge/DsQm212MajoranaProblem.lean'
+    name: 'DsQm212MajoranaProblem.lean'
+    bytes: 3810
+    lines: 58
+    theorems: 2
+    sha256_lf: '14f3ab3aeafeb8b2dfe3d5c73325b9f8c2a3e713673d7e9edfc93721a4860d12'
+    registered_in_root_lakefile: false
+    imports: ['DerivationDagQMClosure']
+    group: 'proof_check_contract'
+    disposition: 'KEEP_IN_PLACE_CONTRACT'
+    canonical_target: 'fm/lean/ProofChecks/Tfqm/Contract/Challenge/DsQm212MajoranaProblem.lean'
+  - path: 'fm/lean/ProofChecks/Tfqm/Contract/Challenge/MajEnvelopeNatArithmetic.lean'
+    name: 'MajEnvelopeNatArithmetic.lean'
+    bytes: 2503
+    lines: 55
+    theorems: 11
+    sha256_lf: 'd722877b875399a4e5c7fad6afb32810842e145de110336ab0fe093a211732ee'
+    registered_in_root_lakefile: false
+    imports: ['MajoranaCore']
+    group: 'proof_check_contract'
+    disposition: 'KEEP_IN_PLACE_CONTRACT'
+    canonical_target: 'fm/lean/ProofChecks/Tfqm/Contract/Challenge/MajEnvelopeNatArithmetic.lean'
+  - path: 'fm/lean/ProofChecks/Tfqm/Contract/Challenge/MajGinInvolutionPairCancel.lean'
+    name: 'MajGinInvolutionPairCancel.lean'
+    bytes: 507
+    lines: 10
+    theorems: 1
+    sha256_lf: 'e7b0e6df30ef05c9e04165f6f61670b7cc77893033b28b77ddbd8bbfcdebbc8e'
+    registered_in_root_lakefile: false
+    imports: ['FermionGinCore']
+    group: 'proof_check_contract'
+    disposition: 'KEEP_IN_PLACE_CONTRACT'
+    canonical_target: 'fm/lean/ProofChecks/Tfqm/Contract/Challenge/MajGinInvolutionPairCancel.lean'
+  - path: 'fm/lean/ProofChecks/Tfqm/Contract/Challenge/MajKitaevEdgeIndexDisjoint.lean'
+    name: 'MajKitaevEdgeIndexDisjoint.lean'
+    bytes: 720
+    lines: 14
+    theorems: 2
+    sha256_lf: '369673005d545ff9b3e64f213ba9fc151b3fce3ea10f6a0864751af097245452'
+    registered_in_root_lakefile: false
+    imports: ['FermionGinCore']
+    group: 'proof_check_contract'
+    disposition: 'KEEP_IN_PLACE_CONTRACT'
+    canonical_target: 'fm/lean/ProofChecks/Tfqm/Contract/Challenge/MajKitaevEdgeIndexDisjoint.lean'
+  - path: 'fm/lean/ProofChecks/Tfqm/Contract/Challenge/MajTrichotomyPairwiseExclusion.lean'
+    name: 'MajTrichotomyPairwiseExclusion.lean'
+    bytes: 1500
+    lines: 31
+    theorems: 5
+    sha256_lf: '077e298ca310799066e799016a488f764d7e231ad0544fa3864e936022c9cac9'
+    registered_in_root_lakefile: false
+    imports: ['MajoranaCore']
+    group: 'proof_check_contract'
+    disposition: 'KEEP_IN_PLACE_CONTRACT'
+    canonical_target: 'fm/lean/ProofChecks/Tfqm/Contract/Challenge/MajTrichotomyPairwiseExclusion.lean'
+  - path: 'fm/lean/ProofChecks/Tfqm/Contract/Challenge/MajTrivialH1NoClosed.lean'
+    name: 'MajTrivialH1NoClosed.lean'
+    bytes: 552
+    lines: 11
+    theorems: 1
+    sha256_lf: '30ce36a7d6bd99328fe94071cac2e5daa8a1d26064e6c31370ee6074d3fe1532'
+    registered_in_root_lakefile: false
+    imports: ['MajoranaCore']
+    group: 'proof_check_contract'
+    disposition: 'KEEP_IN_PLACE_CONTRACT'
+    canonical_target: 'fm/lean/ProofChecks/Tfqm/Contract/Challenge/MajTrivialH1NoClosed.lean'
+  - path: 'fm/lean/ProofChecks/Tfqm/Contract/Solution/DsQm212MajoranaProblem.lean'
+    name: 'DsQm212MajoranaProblem.lean'
+    bytes: 3992
+    lines: 58
+    theorems: 2
+    sha256_lf: '40f6c8829916cfc017b44d383317fe28c55334d237cd514102d11b7caa52e0b4'
+    registered_in_root_lakefile: false
+    imports: ['DerivationDagQMClosure']
+    group: 'proof_check_contract'
+    disposition: 'KEEP_IN_PLACE_CONTRACT'
+    canonical_target: 'fm/lean/ProofChecks/Tfqm/Contract/Solution/DsQm212MajoranaProblem.lean'
+  - path: 'fm/lean/ProofChecks/Tfqm/Contract/Solution/MajEnvelopeNatArithmetic.lean'
+    name: 'MajEnvelopeNatArithmetic.lean'
+    bytes: 2838
+    lines: 55
+    theorems: 11
+    sha256_lf: '71ee12cf35077b6146252757466840f9766f8962747e467e967e217b3b8f64c4'
+    registered_in_root_lakefile: false
+    imports: ['MajoranaCore']
+    group: 'proof_check_contract'
+    disposition: 'KEEP_IN_PLACE_CONTRACT'
+    canonical_target: 'fm/lean/ProofChecks/Tfqm/Contract/Solution/MajEnvelopeNatArithmetic.lean'
+  - path: 'fm/lean/ProofChecks/Tfqm/Contract/Solution/MajGinInvolutionPairCancel.lean'
+    name: 'MajGinInvolutionPairCancel.lean'
+    bytes: 552
+    lines: 10
+    theorems: 1
+    sha256_lf: '99d588f1d9e84c872aac119906a790cd16699679c5f0223d9efeb6ce3adfb1bf'
+    registered_in_root_lakefile: false
+    imports: ['FermionGinCore']
+    group: 'proof_check_contract'
+    disposition: 'KEEP_IN_PLACE_CONTRACT'
+    canonical_target: 'fm/lean/ProofChecks/Tfqm/Contract/Solution/MajGinInvolutionPairCancel.lean'
+  - path: 'fm/lean/ProofChecks/Tfqm/Contract/Solution/MajKitaevEdgeIndexDisjoint.lean'
+    name: 'MajKitaevEdgeIndexDisjoint.lean'
+    bytes: 799
+    lines: 14
+    theorems: 2
+    sha256_lf: '8013e3c518cea4368f760e09f3186b882f6a3480a050e0396751deb0d030a0ed'
+    registered_in_root_lakefile: false
+    imports: ['FermionGinCore']
+    group: 'proof_check_contract'
+    disposition: 'KEEP_IN_PLACE_CONTRACT'
+    canonical_target: 'fm/lean/ProofChecks/Tfqm/Contract/Solution/MajKitaevEdgeIndexDisjoint.lean'
+  - path: 'fm/lean/ProofChecks/Tfqm/Contract/Solution/MajTrichotomyPairwiseExclusion.lean'
+    name: 'MajTrichotomyPairwiseExclusion.lean'
+    bytes: 1614
+    lines: 31
+    theorems: 5
+    sha256_lf: 'b4cc1edd593d657f526f75e8ec6e6cf47cba6b0fda1295f962af72c843f7f12a'
+    registered_in_root_lakefile: false
+    imports: ['MajoranaCore']
+    group: 'proof_check_contract'
+    disposition: 'KEEP_IN_PLACE_CONTRACT'
+    canonical_target: 'fm/lean/ProofChecks/Tfqm/Contract/Solution/MajTrichotomyPairwiseExclusion.lean'
+  - path: 'fm/lean/ProofChecks/Tfqm/Contract/Solution/MajTrivialH1NoClosed.lean'
+    name: 'MajTrivialH1NoClosed.lean'
+    bytes: 580
+    lines: 11
+    theorems: 1
+    sha256_lf: '82e89d87929db23ad26795e69ea0877997a0c24431eab6bc31ad45f4f440d8b1'
+    registered_in_root_lakefile: false
+    imports: ['MajoranaCore']
+    group: 'proof_check_contract'
+    disposition: 'KEEP_IN_PLACE_CONTRACT'
+    canonical_target: 'fm/lean/ProofChecks/Tfqm/Contract/Solution/MajTrivialH1NoClosed.lean'
+  - path: 'fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean'
+    name: 'KitaevSectorBlock.lean'
+    bytes: 1572
+    lines: 37
+    theorems: 7
+    sha256_lf: '5de45b17a7ae6cf93a2455172086d10e846b1f2ea0ed9d69ea973f79daa6abcf'
+    registered_in_root_lakefile: false
+    imports: ['Std']
+    group: 'fermion_sign_domain'
+    disposition: 'KEEP_IN_PLACE_FERMION_SIGN'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/FermionSign/KitaevSectorBlock.lean'
+  - path: 'fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean'
+    name: 'MajoranaCliffordParity.lean'
+    bytes: 12385
+    lines: 306
+    theorems: 31
+    sha256_lf: 'fc18f654b974824154b0f93102d48073b0c6a2b2e2141b94280a4b05b0a69f04'
+    registered_in_root_lakefile: false
+    imports: []
+    group: 'fermion_sign_domain'
+    disposition: 'KEEP_IN_PLACE_FERMION_SIGN'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/FermionSign/MajoranaCliffordParity.lean'
+  - path: 'fm/lean/Sciences/Physics/Quantum/KitaevHoneycombCore.lean'
+    name: 'KitaevHoneycombCore.lean'
+    bytes: 3075
+    lines: 108
+    theorems: 11
+    sha256_lf: '807ec7706fc2d8d340a3804c0b7e731f4255e72a45e095b98ef214a3aaa9ae6f'
+    registered_in_root_lakefile: false
+    imports: []
+    group: 'gin_and_kitaev'
+    disposition: 'CONDENSE_AND_DELETE_ORIGINAL'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/GinAndKitaev.lean'
+  - path: 'fm/lean/Sciences/Physics/Quantum/MajoranaCore.lean'
+    name: 'MajoranaCore.lean'
+    bytes: 13157
+    lines: 373
+    theorems: 39
+    sha256_lf: '298fada2fe8ac8586a28babb801cee02d07ed6c0fa0783f09671fddc9adb869d'
+    registered_in_root_lakefile: false
+    imports: []
+    group: 'canonical_gf2_core'
+    disposition: 'RELOCATE_TO_CANONICAL'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/Core.lean'
+  - path: 'fm/lean/Sciences/Physics/Quantum/MajoranaCosetWeightImport.lean'
+    name: 'MajoranaCosetWeightImport.lean'
+    bytes: 1935
+    lines: 61
+    theorems: 9
+    sha256_lf: '4e3261fbe2ccdee609984f50074beb6d596465041a272c528ae4c7d3640918b8'
+    registered_in_root_lakefile: false
+    imports: []
+    group: 'readout_controls'
+    disposition: 'CONDENSE_AND_DELETE_ORIGINAL'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/ReadoutControls.lean'
+  - path: 'fm/lean/Sciences/Physics/Quantum/MajoranaEvaluatorControls.lean'
+    name: 'MajoranaEvaluatorControls.lean'
+    bytes: 12657
+    lines: 242
+    theorems: 10
+    sha256_lf: '86aa7b2f12dc9d350f03de915cc862b20fb28576e12565e93a02d94f663c9115'
+    registered_in_root_lakefile: false
+    imports: ['Mathlib.Data.Rat.Defs', 'Mathlib.Tactic.Ring', 'Mathlib.Tactic.Linarith', 'Mathlib.Tactic.NormNum']
+    group: 'mathlib_companions'
+    disposition: 'RELOCATE_TO_CANONICAL'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/EvaluatorControls.lean'
+  - path: 'fm/lean/Sciences/Physics/Quantum/MajoranaF2Trichotomy.lean'
+    name: 'MajoranaF2Trichotomy.lean'
+    bytes: 6553
+    lines: 175
+    theorems: 18
+    sha256_lf: 'ed5025a06df1b640e798a6c2192982b3b7ed421bc858ecc2770d96b2fff559d5'
+    registered_in_root_lakefile: false
+    imports: []
+    group: 'canonical_gf2_core'
+    disposition: 'DELETE_STRICT_SUBSET'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/Core.lean'
+  - path: 'fm/lean/Sciences/Physics/Quantum/MajoranaGinCore.lean'
+    name: 'MajoranaGinCore.lean'
+    bytes: 5639
+    lines: 139
+    theorems: 8
+    sha256_lf: '00133f46b352a3fdb15ce8a02f837308e26facdc0a6ce3853822cc0e8ac1cfff'
+    registered_in_root_lakefile: false
+    imports: []
+    group: 'gin_and_kitaev'
+    disposition: 'CONDENSE_AND_DELETE_ORIGINAL'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/GinAndKitaev.lean'
+  - path: 'fm/lean/Sciences/Physics/Quantum/MajoranaLegacyCarrierRetraction.lean'
+    name: 'MajoranaLegacyCarrierRetraction.lean'
+    bytes: 1429
+    lines: 51
+    theorems: 6
+    sha256_lf: '81a3d3bef75c8550de5174c37588eb346cbd705557e3bcb480023a7b3148cc06'
+    registered_in_root_lakefile: false
+    imports: []
+    group: 'readout_controls'
+    disposition: 'CONDENSE_AND_DELETE_ORIGINAL'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/ReadoutControls.lean'
+  - path: 'fm/lean/Sciences/Physics/Quantum/MajoranaMZM.lean'
+    name: 'MajoranaMZM.lean'
+    bytes: 2031
+    lines: 55
+    theorems: 5
+    sha256_lf: '674b1b4f8d8a071a7df6b40a3f77712ae63215a3ef55d1b973d030ead9ed3f6e'
+    registered_in_root_lakefile: false
+    imports: []
+    group: 'canonical_gf2_core'
+    disposition: 'DELETE_STRICT_SUBSET'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/Core.lean'
+  - path: 'fm/lean/Sciences/Physics/Quantum/MajoranaOpenEvidenceAdequacy.lean'
+    name: 'MajoranaOpenEvidenceAdequacy.lean'
+    bytes: 899
+    lines: 32
+    theorems: 3
+    sha256_lf: 'e45c6ff6876596edb3c629299079c5a0c9007299e2972eddc183447f7e2bfc64'
+    registered_in_root_lakefile: false
+    imports: []
+    group: 'readout_controls'
+    disposition: 'CONDENSE_AND_DELETE_ORIGINAL'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/ReadoutControls.lean'
+  - path: 'fm/lean/Sciences/Physics/Quantum/MajoranaOpenLindbladTransferEnvelope.lean'
+    name: 'MajoranaOpenLindbladTransferEnvelope.lean'
+    bytes: 876
+    lines: 31
+    theorems: 5
+    sha256_lf: '155e98450ce628f679f85c171e9bc0f323c8199e695b94085d32a4ba9c8af079'
+    registered_in_root_lakefile: false
+    imports: []
+    group: 'readout_controls'
+    disposition: 'CONDENSE_AND_DELETE_ORIGINAL'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/ReadoutControls.lean'
+  - path: 'fm/lean/Sciences/Physics/Quantum/MajoranaTransferBounds.lean'
+    name: 'MajoranaTransferBounds.lean'
+    bytes: 3008
+    lines: 96
+    theorems: 11
+    sha256_lf: 'bd77708dbb0646dc9bb5ffb823521f1f27efc8e392b04f846587ee8584051ed2'
+    registered_in_root_lakefile: false
+    imports: []
+    group: 'canonical_gf2_core'
+    disposition: 'DELETE_STRICT_SUBSET'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/Core.lean'
+  - path: 'fm/lean/Sciences/Physics/Quantum/TetronFourModeCounts.lean'
+    name: 'TetronFourModeCounts.lean'
+    bytes: 883
+    lines: 33
+    theorems: 5
+    sha256_lf: 'be968a778d98f66735c626d11be80db87270f5e7a4b4c79bc5b7cd9221e9e612'
+    registered_in_root_lakefile: false
+    imports: []
+    group: 'readout_controls'
+    disposition: 'CONDENSE_AND_DELETE_ORIGINAL'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/ReadoutControls.lean'
+  - path: 'fm/lean/Sciences/Physics/Quantum/TetronGf2Homology.lean'
+    name: 'TetronGf2Homology.lean'
+    bytes: 11526
+    lines: 224
+    theorems: 10
+    sha256_lf: '200aee4d3cf749f9808c9f46ace9e507c21d228b813545526a3f2e38c5dd3450'
+    registered_in_root_lakefile: false
+    imports: ['Mathlib.Data.Rat.Defs', 'Mathlib.Tactic.Ring', 'Mathlib.Tactic.Linarith', 'Mathlib.Tactic.NormNum']
+    group: 'mathlib_companions'
+    disposition: 'RELOCATE_TO_CANONICAL'
+    canonical_target: 'fm/lean/Sciences/Physics/Quantum/Majorana/TetronHomology.lean'
+
+rust_files:
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/Cargo.toml'
+    name: 'Cargo.toml'
+    bytes: 1045
+    lines: 30
+    sha256_lf: 'f62b76c585c39e87821193620c6ebd5faf8c58ce551f25409d56849e28135015'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_MANIFEST'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/Cargo.toml'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/readout_replay.rs'
+    name: 'readout_replay.rs'
+    bytes: 6427
+    lines: 254
+    sha256_lf: 'd7c860870eeddeda8ef972a7e2fb28a58dcd31db41aec20fe3af5758bac1d2e4'
+    group: 'paper_rust_replay'
+    disposition: 'KEEP_PAPER_REPLAY_SCRIPT'
+    canonical_target: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/readout_replay.rs'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/braid_action.rs'
+    name: 'braid_action.rs'
+    bytes: 15088
+    lines: 414
+    sha256_lf: 'bacf4abc41aed8945561aa078195764680e4ed5cd78a17bd25db87f32d6d38b5'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/braid_action.rs'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/classify.rs'
+    name: 'classify.rs'
+    bytes: 36399
+    lines: 973
+    sha256_lf: '3dc6d171bfe32a4f17272cfdf5ce3e536f4568abc2e89216aa17587597f8dfef'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/classify.rs'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/complexes.rs'
+    name: 'complexes.rs'
+    bytes: 19229
+    lines: 564
+    sha256_lf: '3a42487dfd700390738ac77a48f820d2d08a60d380e0257b0274421544cee579'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/complexes.rs'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/dual_observer.rs'
+    name: 'dual_observer.rs'
+    bytes: 18432
+    lines: 523
+    sha256_lf: '1286d5ea55cc7f0c7736e3a9acbd97cbae9e36f8b7b0dbd39b78c35d25283a49'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/dual_observer.rs'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/fixtures/classify_residual.json'
+    name: 'classify_residual.json'
+    bytes: 25478
+    lines: 1049
+    sha256_lf: '83fcf84de4493d7ba4bd0f432f534a5adf18b251e87103e50755141d11b8e8ac'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/fixtures/classify_residual.json'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/fixtures/multiqubit_braid_scaling.json'
+    name: 'multiqubit_braid_scaling.json'
+    bytes: 700
+    lines: 37
+    sha256_lf: '94859a849eaefc08e2e8900eb3ef6478b4d23aedb75b0b38f7ec72dcde7f426a'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/fixtures/multiqubit_braid_scaling.json'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/fixtures/pauli_noise_scaling.json'
+    name: 'pauli_noise_scaling.json'
+    bytes: 3950
+    lines: 122
+    sha256_lf: '054e8b5692f0871ee1fbcdab6746e44218e748470934fde5ea2a8dad24ecede8'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/fixtures/pauli_noise_scaling.json'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/fixtures/sparse_kitaev_scaling.json'
+    name: 'sparse_kitaev_scaling.json'
+    bytes: 1492
+    lines: 86
+    sha256_lf: 'f9b5a943aa2c8afc99717c277d9d43c585dde9065a68db8726014e242b22e439'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/fixtures/sparse_kitaev_scaling.json'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/fixtures/tetron_lattice_scaling.json'
+    name: 'tetron_lattice_scaling.json'
+    bytes: 6195
+    lines: 317
+    sha256_lf: '7a565be0a73b25d8b1ba3b4d17e5f8fd9555594ee58fef4aa5bd9b6f05bf8581'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/fixtures/tetron_lattice_scaling.json'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/gf2_terminalizer.rs'
+    name: 'gf2_terminalizer.rs'
+    bytes: 26078
+    lines: 769
+    sha256_lf: '4ef22ab311f0b80116a954a51a0401a7787e9db7bbd530f76e595acb84c2ce7e'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/gf2_terminalizer.rs'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/hard_invariants.rs'
+    name: 'hard_invariants.rs'
+    bytes: 21261
+    lines: 565
+    sha256_lf: '36f9a0f185b8144f292809a922c8d81b4d457a136ac8e2e615dcc7f1a2bb9f9b'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/hard_invariants.rs'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/harmonic.rs'
+    name: 'harmonic.rs'
+    bytes: 26920
+    lines: 726
+    sha256_lf: 'a28fd5b626cc6270ed5fe6bd57ffab4b4fe511a924ab4352c166007791205e7d'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/harmonic.rs'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/holonomy.rs'
+    name: 'holonomy.rs'
+    bytes: 17125
+    lines: 457
+    sha256_lf: '0d7d1528ef1c7b97562575e55f05bfa56416c74415941ebf5a0b8517a30b3350'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/holonomy.rs'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/lggr.rs'
+    name: 'lggr.rs'
+    bytes: 9468
+    lines: 267
+    sha256_lf: '4fb3dd241b17113953d45160dc285519826de4b1c8cffdcb8f95817521b12b48'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/lggr.rs'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/lib.rs'
+    name: 'lib.rs'
+    bytes: 10661
+    lines: 274
+    sha256_lf: '88c9eebd3340085c87ea5089a25fe6c89f7802b2727725c07cfd44678b218a62'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/lib.rs'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/lp_dual.rs'
+    name: 'lp_dual.rs'
+    bytes: 20495
+    lines: 594
+    sha256_lf: 'd938d2da582c6914d835694e44cc280a191b79f36bde7d37a729e91fcf6c9aee'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/lp_dual.rs'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/majorana_fock_algebra.rs'
+    name: 'majorana_fock_algebra.rs'
+    bytes: 27694
+    lines: 719
+    sha256_lf: '3f0a20e1cc2622b67a214fd286c5669e2e9c7741ae97ecfa8fbcc1d55a1a83ad'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/majorana_fock_algebra.rs'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/multiqubit_braid.rs'
+    name: 'multiqubit_braid.rs'
+    bytes: 16270
+    lines: 473
+    sha256_lf: 'c68b003c74c104cbb6ecda16c7374fa139d9ddec0ce4214e832f53813b3343bf'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/multiqubit_braid.rs'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/noise_mc.rs'
+    name: 'noise_mc.rs'
+    bytes: 11549
+    lines: 347
+    sha256_lf: '9f32516163691f4eddebe5359bdd0ee73c2986a71d9632c559a8723a444a935f'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/noise_mc.rs'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/packet_wall.rs'
+    name: 'packet_wall.rs'
+    bytes: 34047
+    lines: 960
+    sha256_lf: '0f108dd37fff8ea573bd17658d96da0012c91b5be7df9c269927b71af9eea7cc'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/packet_wall.rs'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/pauli_noise.rs'
+    name: 'pauli_noise.rs'
+    bytes: 41601
+    lines: 1167
+    sha256_lf: '41c7293417968b126b83cde5364ce3dac68688ec52179d80e72a761004de65be'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/pauli_noise.rs'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/repair_capacity.rs'
+    name: 'repair_capacity.rs'
+    bytes: 7760
+    lines: 224
+    sha256_lf: '46de73c5a40726d0b5c25e6c7d2b90c639931cf1a5b130a6c5b422878b08bab1'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/repair_limit.rs'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/repair_limit.rs'
+    name: 'repair_limit.rs'
+    bytes: 26738
+    lines: 735
+    sha256_lf: 'c2972728547217c50c92ff1d92c6c2f8c3f9fb60edc8d2150d5ea796cfea0018'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/repair_limit.rs'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/sparse_kitaev.rs'
+    name: 'sparse_kitaev.rs'
+    bytes: 13582
+    lines: 391
+    sha256_lf: '2493bc4e9038d431a8202a30ae84920998dd25d77dd07efbc6aef4995ee80cc4'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/sparse_kitaev.rs'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/src/tetron.rs'
+    name: 'tetron.rs'
+    bytes: 24266
+    lines: 698
+    sha256_lf: 'cf4530125be733684e39ad0fbd709f4e0456990e445a60a99ecc9e3a8632ee5f'
+    group: 'paper_rust_duplicate'
+    disposition: 'DELETE_DUPLICATE_CRATE_COPY'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/tetron.rs'
+  - path: 'atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/rust/tests/majorana_parity_algebra.rs'
+    name: 'majorana_parity_algebra.rs'
+    bytes: 27495
+    lines: 784
+    sha256_lf: 'f3a99b2dc31d4d46429fc8e644a7c4026d747a2dbf0f9b0f0e608ff32172d242'
+    group: 'rust_tests_duplicate'
+    disposition: 'MERGE_AND_MOVE_TO_CANONICAL_TESTS'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/tests/majorana_parity_algebra.rs'
+  - path: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/Cargo.toml'
+    name: 'Cargo.toml'
+    bytes: 910
+    lines: 30
+    sha256_lf: 'd0903c14599c8631892354b629115fbe86a2e2e5a2eee4e40407ae63634060c3'
+    group: 'anomalon_upstream_snapshot'
+    disposition: 'KEEP_PINNED_ANOMALON_SNAPSHOT'
+    canonical_target: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/Cargo.toml'
+  - path: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/braid_action.rs'
+    name: 'braid_action.rs'
+    bytes: 15088
+    lines: 414
+    sha256_lf: 'bacf4abc41aed8945561aa078195764680e4ed5cd78a17bd25db87f32d6d38b5'
+    group: 'anomalon_upstream_snapshot'
+    disposition: 'KEEP_PINNED_ANOMALON_SNAPSHOT'
+    canonical_target: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/braid_action.rs'
+  - path: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/classify.rs'
+    name: 'classify.rs'
+    bytes: 36399
+    lines: 973
+    sha256_lf: '3dc6d171bfe32a4f17272cfdf5ce3e536f4568abc2e89216aa17587597f8dfef'
+    group: 'anomalon_upstream_snapshot'
+    disposition: 'KEEP_PINNED_ANOMALON_SNAPSHOT'
+    canonical_target: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/classify.rs'
+  - path: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/complexes.rs'
+    name: 'complexes.rs'
+    bytes: 19229
+    lines: 564
+    sha256_lf: '3a42487dfd700390738ac77a48f820d2d08a60d380e0257b0274421544cee579'
+    group: 'anomalon_upstream_snapshot'
+    disposition: 'KEEP_PINNED_ANOMALON_SNAPSHOT'
+    canonical_target: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/complexes.rs'
+  - path: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/dual_observer.rs'
+    name: 'dual_observer.rs'
+    bytes: 18430
+    lines: 523
+    sha256_lf: '6d8b5921f5c0b2b2658cdd0babaf417eb16e3d1fb7718213f5284a4b5f7f6d0b'
+    group: 'anomalon_upstream_snapshot'
+    disposition: 'KEEP_PINNED_ANOMALON_SNAPSHOT'
+    canonical_target: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/dual_observer.rs'
+  - path: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/gf2_terminalizer.rs'
+    name: 'gf2_terminalizer.rs'
+    bytes: 26077
+    lines: 769
+    sha256_lf: '33bfdb3e0dc99b20a827ad239cf88b7d96c8bb013c1b4e53daaee040eb1b15e9'
+    group: 'anomalon_upstream_snapshot'
+    disposition: 'KEEP_PINNED_ANOMALON_SNAPSHOT'
+    canonical_target: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/gf2_terminalizer.rs'
+  - path: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/hard_invariants.rs'
+    name: 'hard_invariants.rs'
+    bytes: 21261
+    lines: 565
+    sha256_lf: '36f9a0f185b8144f292809a922c8d81b4d457a136ac8e2e615dcc7f1a2bb9f9b'
+    group: 'anomalon_upstream_snapshot'
+    disposition: 'KEEP_PINNED_ANOMALON_SNAPSHOT'
+    canonical_target: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/hard_invariants.rs'
+  - path: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/harmonic.rs'
+    name: 'harmonic.rs'
+    bytes: 26919
+    lines: 726
+    sha256_lf: '60dcaedc07ed5fc6f16313ea3ac439306476d196bafe21161528671766fd1a42'
+    group: 'anomalon_upstream_snapshot'
+    disposition: 'KEEP_PINNED_ANOMALON_SNAPSHOT'
+    canonical_target: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/harmonic.rs'
+  - path: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/holonomy.rs'
+    name: 'holonomy.rs'
+    bytes: 17125
+    lines: 457
+    sha256_lf: '0d7d1528ef1c7b97562575e55f05bfa56416c74415941ebf5a0b8517a30b3350'
+    group: 'anomalon_upstream_snapshot'
+    disposition: 'KEEP_PINNED_ANOMALON_SNAPSHOT'
+    canonical_target: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/holonomy.rs'
+  - path: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/lggr.rs'
+    name: 'lggr.rs'
+    bytes: 9468
+    lines: 267
+    sha256_lf: '4fb3dd241b17113953d45160dc285519826de4b1c8cffdcb8f95817521b12b48'
+    group: 'anomalon_upstream_snapshot'
+    disposition: 'KEEP_PINNED_ANOMALON_SNAPSHOT'
+    canonical_target: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/lggr.rs'
+  - path: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/lib.rs'
+    name: 'lib.rs'
+    bytes: 10835
+    lines: 277
+    sha256_lf: '3433ac363891d5aa79b8cac840ed2f3b98ea632070970026b9054f0488c71d55'
+    group: 'anomalon_upstream_snapshot'
+    disposition: 'KEEP_PINNED_ANOMALON_SNAPSHOT'
+    canonical_target: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/lib.rs'
+  - path: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/lp_dual.rs'
+    name: 'lp_dual.rs'
+    bytes: 20494
+    lines: 594
+    sha256_lf: 'c09572a946d30c9feaa368c0064b63f88489b8424a104ac3193fa7f663114e1e'
+    group: 'anomalon_upstream_snapshot'
+    disposition: 'KEEP_PINNED_ANOMALON_SNAPSHOT'
+    canonical_target: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/lp_dual.rs'
+  - path: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/majorana_fock_algebra.rs'
+    name: 'majorana_fock_algebra.rs'
+    bytes: 27689
+    lines: 719
+    sha256_lf: '77113f0c0a9aa2dd7415175a43a9e111eaef5474efbbca6a509eae543ac66f4e'
+    group: 'anomalon_upstream_snapshot'
+    disposition: 'KEEP_PINNED_ANOMALON_SNAPSHOT'
+    canonical_target: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/majorana_fock_algebra.rs'
+  - path: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/multiqubit_braid.rs'
+    name: 'multiqubit_braid.rs'
+    bytes: 16270
+    lines: 473
+    sha256_lf: 'c68b003c74c104cbb6ecda16c7374fa139d9ddec0ce4214e832f53813b3343bf'
+    group: 'anomalon_upstream_snapshot'
+    disposition: 'KEEP_PINNED_ANOMALON_SNAPSHOT'
+    canonical_target: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/multiqubit_braid.rs'
+  - path: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/noise_mc.rs'
+    name: 'noise_mc.rs'
+    bytes: 11549
+    lines: 347
+    sha256_lf: '9f32516163691f4eddebe5359bdd0ee73c2986a71d9632c559a8723a444a935f'
+    group: 'anomalon_upstream_snapshot'
+    disposition: 'KEEP_PINNED_ANOMALON_SNAPSHOT'
+    canonical_target: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/noise_mc.rs'
+  - path: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/packet_wall.rs'
+    name: 'packet_wall.rs'
+    bytes: 34047
+    lines: 960
+    sha256_lf: '0f108dd37fff8ea573bd17658d96da0012c91b5be7df9c269927b71af9eea7cc'
+    group: 'anomalon_upstream_snapshot'
+    disposition: 'KEEP_PINNED_ANOMALON_SNAPSHOT'
+    canonical_target: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/packet_wall.rs'
+  - path: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/pauli_noise.rs'
+    name: 'pauli_noise.rs'
+    bytes: 41600
+    lines: 1167
+    sha256_lf: '186099eb95163c96f6322a0303e8fc5841df8a7c5a4e72e7ec1a02a71cf1b7d9'
+    group: 'anomalon_upstream_snapshot'
+    disposition: 'KEEP_PINNED_ANOMALON_SNAPSHOT'
+    canonical_target: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/pauli_noise.rs'
+  - path: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/repair_capacity.rs'
+    name: 'repair_capacity.rs'
+    bytes: 7760
+    lines: 224
+    sha256_lf: '46de73c5a40726d0b5c25e6c7d2b90c639931cf1a5b130a6c5b422878b08bab1'
+    group: 'anomalon_upstream_snapshot'
+    disposition: 'KEEP_PINNED_ANOMALON_SNAPSHOT'
+    canonical_target: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/repair_capacity.rs'
+  - path: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/repair_limit.rs'
+    name: 'repair_limit.rs'
+    bytes: 26738
+    lines: 735
+    sha256_lf: 'c2972728547217c50c92ff1d92c6c2f8c3f9fb60edc8d2150d5ea796cfea0018'
+    group: 'anomalon_upstream_snapshot'
+    disposition: 'KEEP_PINNED_ANOMALON_SNAPSHOT'
+    canonical_target: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/repair_limit.rs'
+  - path: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/sparse_kitaev.rs'
+    name: 'sparse_kitaev.rs'
+    bytes: 13580
+    lines: 391
+    sha256_lf: '5640e5a63b323f5eb9510f606e98549d25481562e23be9d8d148c7f4f8268b97'
+    group: 'anomalon_upstream_snapshot'
+    disposition: 'KEEP_PINNED_ANOMALON_SNAPSHOT'
+    canonical_target: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/sparse_kitaev.rs'
+  - path: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/tetron.rs'
+    name: 'tetron.rs'
+    bytes: 24266
+    lines: 698
+    sha256_lf: 'cf4530125be733684e39ad0fbd709f4e0456990e445a60a99ecc9e3a8632ee5f'
+    group: 'anomalon_upstream_snapshot'
+    disposition: 'KEEP_PINNED_ANOMALON_SNAPSHOT'
+    canonical_target: 'code/rust/anomalon/omega_engine/crates_rs/omega_majorana/src/tetron.rs'
+  - path: 'code/rust/anomalon/omega_engine/crates_rs/omega_quantum_physics/src/majorana_fock_algebra.rs'
+    name: 'majorana_fock_algebra.rs'
+    bytes: 23489
+    lines: 617
+    sha256_lf: '736cd8bee1480eb0532e2fd742f1c76fd288eb4d781ab1fdff390fe5aff087b4'
+    group: 'anomalon_upstream_snapshot'
+    disposition: 'KEEP_PINNED_ANOMALON_SNAPSHOT'
+    canonical_target: 'code/rust/anomalon/omega_engine/crates_rs/omega_quantum_physics/src/majorana_fock_algebra.rs'
+  - path: 'code/rust/anomalon/omega_engine/crates_rs/omega_symbol_game/src/invoke/majorana_math.rs'
+    name: 'majorana_math.rs'
+    bytes: 44294
+    lines: 1173
+    sha256_lf: 'bbb591178d8f05bba41787d01869dd10ee780d0f9adeb6cded16a961b9d7c1c9'
+    group: 'anomalon_upstream_snapshot'
+    disposition: 'KEEP_PINNED_ANOMALON_SNAPSHOT'
+    canonical_target: 'code/rust/anomalon/omega_engine/crates_rs/omega_symbol_game/src/invoke/majorana_math.rs'
+  - path: 'code/rust/sciences/physics/quantum_physics/majorana/Cargo.toml'
+    name: 'Cargo.toml'
+    bytes: 1015
+    lines: 33
+    sha256_lf: '56158102e9ba3b34c3f5678fe5968bed46f95bd02a9e10166bf756c965a6c1c4'
+    group: 'engine_majorana_canonical'
+    disposition: 'KEEP_IN_CANONICAL_CRATE'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/Cargo.toml'
+  - path: 'code/rust/sciences/physics/quantum_physics/majorana/braid_action.rs'
+    name: 'braid_action.rs'
+    bytes: 15087
+    lines: 414
+    sha256_lf: 'eabe7438dcbeb45cfbb4e9e9de7d463a320fbf1cf98364c1d654eae78054b3ef'
+    group: 'engine_majorana_canonical'
+    disposition: 'KEEP_IN_CANONICAL_CRATE'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/braid_action.rs'
+  - path: 'code/rust/sciences/physics/quantum_physics/majorana/classify.rs'
+    name: 'classify.rs'
+    bytes: 36398
+    lines: 973
+    sha256_lf: '2d7ac19d38f8047fe052d3bc7923a52b445c7b8b23858a61178c88f97ec49fc3'
+    group: 'engine_majorana_canonical'
+    disposition: 'KEEP_IN_CANONICAL_CRATE'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/classify.rs'
+  - path: 'code/rust/sciences/physics/quantum_physics/majorana/complexes.rs'
+    name: 'complexes.rs'
+    bytes: 19228
+    lines: 564
+    sha256_lf: 'e782a38ebbec27058a19984db45f1607b76f1b52ead728a922fd5e1b1565a4b0'
+    group: 'engine_majorana_canonical'
+    disposition: 'KEEP_IN_CANONICAL_CRATE'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/complexes.rs'
+  - path: 'code/rust/sciences/physics/quantum_physics/majorana/dual_observer.rs'
+    name: 'dual_observer.rs'
+    bytes: 18695
+    lines: 526
+    sha256_lf: '1ca04f619c0c34a39b39a306476d6b6e5c3bbd5375aba216875f0d97e928f2d5'
+    group: 'engine_majorana_canonical'
+    disposition: 'KEEP_IN_CANONICAL_CRATE'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/dual_observer.rs'
+  - path: 'code/rust/sciences/physics/quantum_physics/majorana/gf2_terminalizer.rs'
+    name: 'gf2_terminalizer.rs'
+    bytes: 26385
+    lines: 772
+    sha256_lf: '6e6899988f6409f3b5097e2d30379130b18d8bebbbfc67c3d696da465db5167b'
+    group: 'engine_majorana_canonical'
+    disposition: 'KEEP_IN_CANONICAL_CRATE'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/gf2_terminalizer.rs'
+  - path: 'code/rust/sciences/physics/quantum_physics/majorana/hard_invariants.rs'
+    name: 'hard_invariants.rs'
+    bytes: 21260
+    lines: 565
+    sha256_lf: 'e5de68054c4efd94685e3242fbe0ddfb959d1101fe8880886d7e62948ba1d6f2'
+    group: 'engine_majorana_canonical'
+    disposition: 'KEEP_IN_CANONICAL_CRATE'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/hard_invariants.rs'
+  - path: 'code/rust/sciences/physics/quantum_physics/majorana/harmonic.rs'
+    name: 'harmonic.rs'
+    bytes: 26919
+    lines: 726
+    sha256_lf: '9f16135ebf0859adb7541bf36ad389a5956ea478838e65bc63dee92d1bbc9f46'
+    group: 'engine_majorana_canonical'
+    disposition: 'KEEP_IN_CANONICAL_CRATE'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/harmonic.rs'
+  - path: 'code/rust/sciences/physics/quantum_physics/majorana/holonomy.rs'
+    name: 'holonomy.rs'
+    bytes: 17124
+    lines: 457
+    sha256_lf: 'c92e189bc196ef2d906b18c220ea45844a8d1e8aa85f72430df4d58294cee2af'
+    group: 'engine_majorana_canonical'
+    disposition: 'KEEP_IN_CANONICAL_CRATE'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/holonomy.rs'
+  - path: 'code/rust/sciences/physics/quantum_physics/majorana/lggr.rs'
+    name: 'lggr.rs'
+    bytes: 9467
+    lines: 267
+    sha256_lf: 'ae505b2588e2a0194c2450151d3ab491c8eae3f20f5747eed5906ba1434dbadc'
+    group: 'engine_majorana_canonical'
+    disposition: 'KEEP_IN_CANONICAL_CRATE'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/lggr.rs'
+  - path: 'code/rust/sciences/physics/quantum_physics/majorana/lib.rs'
+    name: 'lib.rs'
+    bytes: 10840
+    lines: 277
+    sha256_lf: '5a9a36b46be281023fb89ec7127b60a89b04635ca21d318281431c77b5570a51'
+    group: 'engine_majorana_canonical'
+    disposition: 'KEEP_IN_CANONICAL_CRATE'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/lib.rs'
+  - path: 'code/rust/sciences/physics/quantum_physics/majorana/lp_dual.rs'
+    name: 'lp_dual.rs'
+    bytes: 20495
+    lines: 594
+    sha256_lf: 'd938d2da582c6914d835694e44cc280a191b79f36bde7d37a729e91fcf6c9aee'
+    group: 'engine_majorana_canonical'
+    disposition: 'KEEP_IN_CANONICAL_CRATE'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/lp_dual.rs'
+  - path: 'code/rust/sciences/physics/quantum_physics/majorana/majorana_fock_algebra.rs'
+    name: 'majorana_fock_algebra.rs'
+    bytes: 28161
+    lines: 725
+    sha256_lf: '92e45fc853cd51508cdbf19038b59bad7c4c1fa8f2aaf742a6cd93a19ca07800'
+    group: 'engine_majorana_canonical'
+    disposition: 'KEEP_IN_CANONICAL_CRATE'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/majorana_fock_algebra.rs'
+  - path: 'code/rust/sciences/physics/quantum_physics/majorana/multiqubit_braid.rs'
+    name: 'multiqubit_braid.rs'
+    bytes: 16269
+    lines: 473
+    sha256_lf: '7a49cf7c812e85151bd038bfbb8634e493d1b779cae649b4c9368c682db43ed8'
+    group: 'engine_majorana_canonical'
+    disposition: 'KEEP_IN_CANONICAL_CRATE'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/multiqubit_braid.rs'
+  - path: 'code/rust/sciences/physics/quantum_physics/majorana/noise_mc.rs'
+    name: 'noise_mc.rs'
+    bytes: 11548
+    lines: 347
+    sha256_lf: '620381ccffa814aabfb950fb745f013713e90c3f7853bfc98ad53fba6e3254d8'
+    group: 'engine_majorana_canonical'
+    disposition: 'KEEP_IN_CANONICAL_CRATE'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/noise_mc.rs'
+  - path: 'code/rust/sciences/physics/quantum_physics/majorana/packet_wall.rs'
+    name: 'packet_wall.rs'
+    bytes: 34046
+    lines: 960
+    sha256_lf: 'eb84d23fc7beac0d3b15b7ae3ff9d6c82873c95aa8bb3fd4a0db2238e2ebb3c0'
+    group: 'engine_majorana_canonical'
+    disposition: 'KEEP_IN_CANONICAL_CRATE'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/packet_wall.rs'
+  - path: 'code/rust/sciences/physics/quantum_physics/majorana/pauli_noise.rs'
+    name: 'pauli_noise.rs'
+    bytes: 41600
+    lines: 1167
+    sha256_lf: '112b79bed7867492ebf9f2623bb0800e3277ab51e975cd5380c5ce609368055c'
+    group: 'engine_majorana_canonical'
+    disposition: 'KEEP_IN_CANONICAL_CRATE'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/pauli_noise.rs'
+  - path: 'code/rust/sciences/physics/quantum_physics/majorana/repair_capacity.rs'
+    name: 'repair_capacity.rs'
+    bytes: 7759
+    lines: 224
+    sha256_lf: '7f9c86fe336a56e4138b4853dcc19f703d22a29ca4a9aa6248de2f4e8833ac91'
+    group: 'engine_majorana_canonical'
+    disposition: 'CONDENSE_INTO_REPAIR_LIMIT_AND_DELETE'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/repair_limit.rs'
+  - path: 'code/rust/sciences/physics/quantum_physics/majorana/repair_limit.rs'
+    name: 'repair_limit.rs'
+    bytes: 26737
+    lines: 735
+    sha256_lf: 'b740e5bd9a669598931bfe6358032207fdbf9120f8cd142ebd97ddc6e0cf4991'
+    group: 'engine_majorana_canonical'
+    disposition: 'KEEP_IN_CANONICAL_CRATE'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/repair_limit.rs'
+  - path: 'code/rust/sciences/physics/quantum_physics/majorana/sparse_kitaev.rs'
+    name: 'sparse_kitaev.rs'
+    bytes: 13581
+    lines: 391
+    sha256_lf: '09b2264e593440f4a3afc9216f9dce239c4a51b76a00d7bf2b76df090498b6ba'
+    group: 'engine_majorana_canonical'
+    disposition: 'KEEP_IN_CANONICAL_CRATE'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/sparse_kitaev.rs'
+  - path: 'code/rust/sciences/physics/quantum_physics/majorana/tetron.rs'
+    name: 'tetron.rs'
+    bytes: 24265
+    lines: 698
+    sha256_lf: 'bb29f3abadc10d9a12f6c1a22281cbef6a60c29856d9ecbb824f830c5f54ae3f'
+    group: 'engine_majorana_canonical'
+    disposition: 'KEEP_IN_CANONICAL_CRATE'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/tetron.rs'
+  - path: 'code/rust/tests/majorana_syndrome_readout.rs'
+    name: 'majorana_syndrome_readout.rs'
+    bytes: 2398
+    lines: 40
+    sha256_lf: '06a85fe60ecee29d84076252b3585e9955a363b81ad21de4ccf761b902bd2316'
+    group: 'rust_tests_duplicate'
+    disposition: 'MOVE_TO_CANONICAL_TESTS_AND_DELETE_DUP'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/tests/majorana_syndrome_readout.rs'
+  - path: 'code/rust/tests/tfqm_majorana/Cargo.toml'
+    name: 'Cargo.toml'
+    bytes: 671
+    lines: 24
+    sha256_lf: '3165da76ea44fcba0ff879285c1e01d6c1689e3d3fa2cb6f0ce2f2bedde9582e'
+    group: 'rust_tests_duplicate'
+    disposition: 'DELETE_DUPLICATE_TEST_CRATE'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/Cargo.toml'
+  - path: 'code/rust/tests/tfqm_majorana/majorana_parity_algebra.rs'
+    name: 'majorana_parity_algebra.rs'
+    bytes: 25144
+    lines: 721
+    sha256_lf: 'c13f4150f2337b1d2b62dd38a271bcfa1b8021df6cd04c556759533b3d6f0fb7'
+    group: 'rust_tests_duplicate'
+    disposition: 'MERGE_AND_MOVE_TO_CANONICAL_TESTS'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/tests/majorana_parity_algebra.rs'
+  - path: 'code/rust/tests/tfqm_majorana/majorana_syndrome_readout.rs'
+    name: 'majorana_syndrome_readout.rs'
+    bytes: 2398
+    lines: 40
+    sha256_lf: '06a85fe60ecee29d84076252b3585e9955a363b81ad21de4ccf761b902bd2316'
+    group: 'rust_tests_duplicate'
+    disposition: 'MOVE_TO_CANONICAL_TESTS_AND_DELETE_DUP'
+    canonical_target: 'code/rust/sciences/physics/quantum_physics/majorana/tests/majorana_syndrome_readout.rs'
+  - path: 'code/rust/wdp/tests/derivation_controls/wdp_21_16_majorana.rs'
+    name: 'wdp_21_16_majorana.rs'
+    bytes: 19041
+    lines: 640
+    sha256_lf: 'f2fd24cfb63636b297e27c4080ae2e4bae92d61206877b44f6496b84fcc8c4cc'
+    group: 'wdp_control'
+    disposition: 'KEEP_WDP_CONTROL'
+    canonical_target: 'code/rust/wdp/tests/derivation_controls/wdp_21_16_majorana.rs'

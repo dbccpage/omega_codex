@@ -1,0 +1,309 @@
+{
+  "schema_version": "1.3.0",
+  "authority_effect": "None",
+  "program": "atlas/papers/006_quantum_mechanics_and_gravity",
+  "target_question": "What formal Terms, physical obstructions, and complexity separations are needed to establish or refute (H1) engineering failure of MS Majorana hardware, (H2) non-scalability of fault-tolerant quantum computing, and (H3) P = NP or classical tractability of QC-target problem families?",
+  "companion_prompt": "atlas/papers/006_quantum_mechanics_and_gravity/GROK_QC_LIMITS_MAJORANA_PNP_PROMPT.md",
+  "related_dags": [
+    "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/majorana_research_dag.json",
+    "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/derivations_dag.json"
+  ],
+  "nodes": [
+    {
+      "id": "QC-ROOT-01",
+      "kind": "foundation",
+      "branch": "FOUNDATIONS",
+      "status": "ESTABLISHED_ON_DECLARED_TERMS",
+      "title": "Containerless observer-indexed finite QM and bounded phase precision",
+      "holds_on": [
+        "Finite rational arithmetic (Int, Nat, Rational) with no ambient infinite-dimensional container.",
+        "Explicit observer terms (L1/L2 regimes, booked phase, mutually unbiased base frames)."
+      ],
+      "depends_on": [],
+      "evidence_paths": [
+        "atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/paper.md",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/derivations_dag.json"
+      ]
+    },
+    {
+      "id": "QC-ROOT-02",
+      "kind": "foundation",
+      "branch": "FOUNDATIONS",
+      "status": "ESTABLISHED_ON_DECLARED_TERMS",
+      "title": "Finite-carrier fermion signs, GF(2) cochains, and Ising anyon algebra",
+      "holds_on": [
+        "Declared finite Fock carrier C^(2^L) over Q(i) and finite GF(2) chain complex with d1 * d0 = 0.",
+        "Zero external hardware or continuum claims."
+      ],
+      "depends_on": [
+        "QC-ROOT-01"
+      ],
+      "evidence_paths": [
+        "fm/lean/Math/WitnessedDifference/CarJordanWigner.lean",
+        "fm/lean/Math/Tfqm/IsingMajoranaBraiding.lean",
+        "code/rust/sciences/physics/quantum_physics/fermion_sign_problem/lib.rs",
+        "code/rust/sciences/physics/quantum_physics/majorana/lib.rs"
+      ]
+    },
+    {
+      "id": "QC-H1-01",
+      "kind": "mechanized_obstruction",
+      "branch": "H1_MS_MAJORANA",
+      "status": "ESTABLISHED_ON_DECLARED_TERMS",
+      "title": "Equal-spectrum Kitaev ring parity ambiguity across all chain lengths L >= 2",
+      "holds_on": [
+        "Sites L >= 2 ordered (a_1, b_1, ..., a_L, b_L) with periodic s = +1 and antiperiodic s = -1 twists.",
+        "Spectroscopy alone records positive single-particle eigenvalues {+1}^L without resolving relative Pfaffian signs."
+      ],
+      "depends_on": [
+        "QC-ROOT-02"
+      ],
+      "evidence_paths": [
+        "fm/lean/Sciences/Physics/Quantum/Majorana/ReadoutObstructions.lean",
+        "code/rust/sciences/physics/quantum_physics/majorana/majorana_fock_algebra.rs"
+      ]
+    },
+    {
+      "id": "QC-H1-02",
+      "kind": "mechanized_obstruction",
+      "branch": "H1_MS_MAJORANA",
+      "status": "ESTABLISHED_ON_DECLARED_TERMS",
+      "title": "Face-syndrome loop blindness, distance-2 zero radius, and QSP zero-angle phase blindness",
+      "holds_on": [
+        "2x2 periodic GF(2) torus (4 vertices, 8 edges, 4 faces) and ideal theta = 0 QSP map.",
+        "Binary GF(2) norm identity ||v||_1 = ||v||_2^2 via rfl."
+      ],
+      "depends_on": [
+        "QC-ROOT-02"
+      ],
+      "evidence_paths": [
+        "fm/lean/Sciences/Physics/Quantum/Majorana/TorusDistance.lean",
+        "fm/lean/Sciences/Physics/Quantum/Majorana/ReadoutObstructions.lean",
+        "fm/lean/Sciences/Physics/Quantum/Majorana/Core.lean"
+      ]
+    },
+    {
+      "id": "QC-H1-03",
+      "kind": "empirical_bridge_obligation",
+      "branch": "H1_MS_MAJORANA",
+      "status": "OPEN",
+      "title": "Disorder-ABS indistinguishability and correlated quasiparticle poisoning device Terms (M-R6)",
+      "holds_on": [
+        "Experimental nanowire/tetron Hamiltonian, bath spectral density (sub-Ohmic 1/f + QP rate gamma_qp), and disorder variance sigma_V.",
+        "Non-local boundary-twist parity correlator replacing local conductance peaks."
+      ],
+      "depends_on": [
+        "QC-H1-01",
+        "QC-H1-02"
+      ],
+      "next_check": "Specify explicit rational threshold on sigma_V / Delta_0 and gamma_qp * tau_braid separating Andreev mimics from topological parity protection.",
+      "evidence_paths": [
+        "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/majorana_research_dag.json",
+        "fm/lean/Sciences/Physics/Quantum/Majorana/ReadoutControls.lean"
+      ]
+    },
+    {
+      "id": "QC-H1-GATE",
+      "kind": "decision_gate",
+      "branch": "H1_MS_MAJORANA",
+      "status": "OPEN",
+      "title": "H1 falsifier and engineering viability boundary for MS Majorana tetrons",
+      "holds_on": [
+        "Verified exponential logical-error suppression vs chain length L under independent two-loop twist parity readout.",
+        "Positive empirical control falsifies H1; sub-threshold scaling violation under M-R6 supports H1."
+      ],
+      "depends_on": [
+        "QC-H1-03"
+      ],
+      "evidence_paths": [
+        "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/majorana_research_dag.json"
+      ]
+    },
+    {
+      "id": "QC-H2-01",
+      "kind": "mechanized_obstruction",
+      "branch": "H2_SCALABLE_QC",
+      "status": "ESTABLISHED_ON_DECLARED_TERMS",
+      "title": "Correlated non-Markovian / sub-Ohmic crosstalk and stabilizer octahedron magic-state cost",
+      "holds_on": [
+        "Multi-terminal crosstalk count M(M-1)/2 for M >= 4 terminals and positive Markovian/non-Markovian Pareto defect terms.",
+        "Distilled magic-state Chern/octahedron puncture mass on discrete stabilizer complex."
+      ],
+      "depends_on": [
+        "QC-ROOT-02"
+      ],
+      "evidence_paths": [
+        "fm/lean/Sciences/Physics/Quantum/Majorana/Core.lean",
+        "fm/lean/Sciences/Physics/Quantum/Majorana/ReadoutControls.lean",
+        "fm/lean/Math/Tfqm/IsingMajoranaBraiding.lean"
+      ]
+    },
+    {
+      "id": "QC-H2-02",
+      "kind": "open_obstruction",
+      "branch": "H2_SCALABLE_QC",
+      "status": "OPEN",
+      "title": "Audit independent-noise Terms vs long-range correlated burst and classical decoder latency bounds",
+      "holds_on": [
+        "Enumeration of independence, local decay, ancilla supply, and decoder throughput assumptions inside standard FTQC threshold derivations.",
+        "NP-hardness of unconstrained Phi_1 cochain repair as worst-case decoder latency wall."
+      ],
+      "depends_on": [
+        "QC-H2-01"
+      ],
+      "evidence_paths": [
+        "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/microsoft_majorana_problem.md",
+        "code/rust/sciences/physics/quantum_physics/majorana/pauli_noise.rs",
+        "code/rust/sciences/physics/quantum_physics/majorana/noise_mc.rs"
+      ]
+    },
+    {
+      "id": "QC-H2-03",
+      "kind": "open_obstruction",
+      "branch": "H2_SCALABLE_QC",
+      "status": "OPEN",
+      "title": "Observer-indexed finite phase precision and thermodynamic control-bandwidth ceiling",
+      "holds_on": [
+        "Finite distinguishable phase resolution delta_phi per control line tied to thermal dissipation and cryogenic cooling budget P_cool.",
+        "Coupled scaling relation bounding reachable coherent volume N * D under finite precision."
+      ],
+      "depends_on": [
+        "QC-ROOT-01",
+        "QC-H2-02"
+      ],
+      "evidence_paths": [
+        "atlas/papers/006_quantum_mechanics_and_gravity/010_theory_of_finite_quantum_mechanics/paper.md",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/quantitative-gap/proof.md"
+      ]
+    },
+    {
+      "id": "QC-H2-GATE",
+      "kind": "decision_gate",
+      "branch": "H2_SCALABLE_QC",
+      "status": "OPEN",
+      "title": "H2 falsifier: reproducible logical-error decay across d = 7 -> 15 -> 31 below break-even",
+      "holds_on": [
+        "Empirical multi-distance FTQC scaling curve with full syndrome-decoder power and burst-error accounting.",
+        "Monotone exponential logical suppression across three code distances falsifies H2."
+      ],
+      "depends_on": [
+        "QC-H2-03"
+      ],
+      "evidence_paths": [
+        "code/rust/sciences/physics/quantum_physics/majorana/lp_dual.rs"
+      ]
+    },
+    {
+      "id": "QC-H3A-01",
+      "kind": "complexity_barrier",
+      "branch": "H3A_P_EQ_NP",
+      "status": "OPEN",
+      "title": "Relativization, natural proofs, and algebrization barriers for P vs NP",
+      "holds_on": [
+        "Standard Turing-machine polynomial-time uniformity.",
+        "Any separation or collapse proof must evade all three declared complexity barriers."
+      ],
+      "depends_on": [],
+      "evidence_paths": [
+        "fm/lean/Math/WitnessedDifference/F2WitnessTrichotomy.lean"
+      ]
+    },
+    {
+      "id": "QC-H3A-02",
+      "kind": "complexity_barrier",
+      "branch": "H3A_P_EQ_NP",
+      "status": "OPEN",
+      "title": "Extended-formulation and LP/SDP integrality gaps for general Phi_1 cochain repair and 3-SAT",
+      "holds_on": [
+        "Unconstrained finite GF(2) cochain complex vs LP odd-parity-cut relaxation (`lp_dual.rs`).",
+        "Integrality gap vanishes on small planar/toric controls while general graphs retain NP-hardness (QM_212-C15)."
+      ],
+      "depends_on": [
+        "QC-H3A-01",
+        "QC-ROOT-02"
+      ],
+      "evidence_paths": [
+        "code/rust/sciences/physics/quantum_physics/majorana/lp_dual.rs",
+        "fm/lean/Sciences/Physics/Quantum/Majorana/ExactWitnesses.lean",
+        "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/qm_212_microsoft_majorana_problem_claim_ledger.md"
+      ]
+    },
+    {
+      "id": "QC-H3A-GATE",
+      "kind": "decision_gate",
+      "branch": "H3A_P_EQ_NP",
+      "status": "OPEN",
+      "title": "H3a constructive protocol: poly-time certified witness generator + adversarial kill suite",
+      "holds_on": [
+        "Exact rational or Boolean polynomial-time solver + independent polynomial-time verifier surviving adversarial plant/mutation benchmarks.",
+        "Any demonstrated asymptotic blowup or integrality-gap counterexample refutes candidate P = NP routes."
+      ],
+      "depends_on": [
+        "QC-H3A-02"
+      ],
+      "evidence_paths": [
+        "code/rust/sciences/physics/quantum_physics/majorana/lp_dual.rs"
+      ]
+    },
+    {
+      "id": "QC-H3B-01",
+      "kind": "mechanized_obstruction",
+      "branch": "H3B_CLASSICAL_SOLVERS",
+      "status": "ESTABLISHED_ON_DECLARED_TERMS",
+      "title": "Sign-free meron/cluster and SU(2) adjoint fermion subclasses vs generic Troyer-Wiese NP-hard sector",
+      "holds_on": [
+        "Bipartite meron-cluster pairing or real-determinant SU(2) adjoint structure vs generic frustrated Hubbard models.",
+        "Clamped-nuclei continuum electronic structure remains QMA-hard (b - a >= 1)."
+      ],
+      "depends_on": [
+        "QC-ROOT-02"
+      ],
+      "evidence_paths": [
+        "atlas/papers/006_quantum_mechanics_and_gravity/002_sign_problem_meron/README.md",
+        "atlas/papers/006_quantum_mechanics_and_gravity/003_sign_problem_hubbard/README.md",
+        "atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/README.md",
+        "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/README.md"
+      ]
+    },
+    {
+      "id": "QC-H3B-02",
+      "kind": "open_research",
+      "branch": "H3B_CLASSICAL_SOLVERS",
+      "status": "OPEN",
+      "title": "Classify classical dequantization, tensor-network, and factoring boundaries independent of P = NP",
+      "holds_on": [
+        "Bounded entanglement area-law vs volume-law states; structured number-field sieves vs Shor subgroup structure.",
+        "Failure of BQP hardware does not imply P = NP and leaves RSA intact unless classical integer factoring drops to P."
+      ],
+      "depends_on": [
+        "QC-H3B-01",
+        "QC-H3A-01"
+      ],
+      "evidence_paths": [
+        "code/rust/sciences/physics/quantum_physics/majorana/majorana_fock_algebra.rs",
+        "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/finite_readout_program.md"
+      ]
+    },
+    {
+      "id": "QC-SYNTH-01",
+      "kind": "synthesis",
+      "branch": "SYNTHESIS",
+      "status": "OPEN",
+      "title": "Tri-branch regime matrix: (H1 MS Majorana, H2 Scalable FTQC, H3a P=NP, H3b Classical Solvers)",
+      "holds_on": [
+        "Strict independence preservation across branches: refuting MS Majorana does not refute all FTQC; refuting FTQC does not imply P = NP.",
+        "Joint Grok deliverables mapped to Lean Core + num-rational Rust falsifiers."
+      ],
+      "depends_on": [
+        "QC-H1-GATE",
+        "QC-H2-GATE",
+        "QC-H3A-GATE",
+        "QC-H3B-02"
+      ],
+      "evidence_paths": [
+        "atlas/papers/006_quantum_mechanics_and_gravity/GROK_QC_LIMITS_MAJORANA_PNP_PROMPT.md",
+        "atlas/papers/006_quantum_mechanics_and_gravity/qc_limits_and_classical_solvers_dag.md"
+      ]
+    }
+  ]
+}

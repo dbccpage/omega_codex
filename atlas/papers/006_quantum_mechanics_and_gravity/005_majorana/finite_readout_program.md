@@ -8,16 +8,16 @@ The moved package is `code/python/omega_engine_majorana`, copied from `omega_eng
 
 | Witness | Path | What this note uses it for |
 | --- | --- | --- |
-| All-L Kitaev parity product and the 2×2 syndrome obstructions | `lean4/MajoranaReadoutObstructions.lean` | Core Lean 4.33.0 build (`lake -d atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4 build`). |
-| 2×2 distance and correction radius | `lean4/MajoranaTorusDistance.lean` | Elaborated in `lean4/` Core Lean 4.33.0 build. |
-| Exact $\mathbb{Z}[\zeta_{16}]$ braid/hexagon, LP weak duality, and kernel/probe separation | `lean4/MajoranaExactWitnesses.lean` | Core Lean 4.33.0 proofs (zero Mathlib, zero `sorry`) resolving `TFQ-1171`, `TFQ-1181`, and `TFQ-1182`. |
-| GF(2) class labels already in the folder | `lean4/MajoranaCore.lean` | The weight identity is `rfl`. It does not supply a norm gap. |
+| All-L Kitaev parity product and the 2×2 syndrome obstructions | `../../../../fm/lean/Sciences/Physics/Quantum/Majorana/ReadoutObstructions.lean` | Core Lean 4.33.0 build (`lake build MajoranaQuantum` in `fm/lean`). |
+| 2×2 distance and correction radius | `../../../../fm/lean/Sciences/Physics/Quantum/Majorana/TorusDistance.lean` | Elaborated in `MajoranaQuantum` Core Lean 4.33.0 build (`fm/lean`). |
+| Exact $\mathbb{Z}[\zeta_{16}]$ braid/hexagon, LP weak duality, and kernel/probe separation | `../../../../fm/lean/Sciences/Physics/Quantum/Majorana/ExactWitnesses.lean` | Core Lean 4.33.0 proofs (zero Mathlib, zero `sorry`) resolving `TFQ-1171`, `TFQ-1181`, and `TFQ-1182`. |
+| GF(2) class labels already consolidated | `../../../../fm/lean/Sciences/Physics/Quantum/Majorana/Core.lean` | The weight identity is `rfl`. It does not supply a norm gap. |
 | Integer replay | `code/python/readout_replay.py` and `code/rust/readout_replay.rs` | Same census for L = 2..12 and the 2×2 carrier; both Python and Rust replay run and match. |
-| Regression suite | `code/tests/` and `code/rust/src/lp_dual.rs` | Exact $\mathbb{Q}(\zeta_{16})$ Ising checks, odd-parity-cut LP dual ceiling/gap, and kernel/twist adequacy audits. |
+| Regression suite | `code/tests/` and `../../../../code/rust/sciences/physics/quantum_physics/majorana/lp_dual.rs` | Exact $\mathbb{Q}(\zeta_{16})$ Ising checks, odd-parity-cut LP dual ceiling/gap, and kernel/twist adequacy audits. |
 | Engine demo trichotomy | `code/python/omega_engine_majorana/engines/terminalizer.py` | Exact / ClosedResidual / OpenObstruction on the demo complex. |
 | Crate, not copied | `code/rust/sciences/physics/quantum_physics/majorana/majorana_fock_algebra.rs` | `kitaev_ring_parity_product` for rational parameters and 2 ≤ L ≤ 64. |
 
-`fm/lean/Sciences/Physics/Quantum` was visited and not bulk-copied. `MajoranaCore.lean`, `MajoranaF2Trichotomy.lean`, `MajoranaMZM.lean`, and `MajoranaGinCore.lean` there are Init-style restatements. The paper folder already holds `MajoranaCore.lean` and `MajoranaGinCore.lean`. `TetronGf2Homology.lean` and `FermionSign/MajoranaCliffordParity.lean` import Mathlib. `code/rust/sciences/physics/quantum_physics/computing/topological_quantum_computing.rs`, `error_correction/toric_code.rs`, `error_correction/stabilizer_code_distance.rs`, `matter/anyon.rs`, `majorana/multiqubit_braid.rs`, and `majorana/braid_action.rs` are finite braid or code calculations. They do not compute the ring Pfaffian.
+Consolidated Majorana Lean sources sit under `fm/lean/Sciences/Physics/Quantum/Majorana/` (Core 4.33.0 library `MajoranaQuantum`: `Core.lean`, `GinAndKitaev.lean`, `ReadoutControls.lean`, `ReadoutObstructions.lean`, `TorusDistance.lean`, `ExactWitnesses.lean`, plus Mathlib companions `EvaluatorControls.lean` and `TetronHomology.lean`; `FermionSign/MajoranaCliffordParity.lean` is Core-only). See [majorana_research_dag.md](majorana_research_dag.md), [majorana_files_inventory.yaml](majorana_files_inventory.yaml), and [majorana_consolidation_and_math_audit.md](majorana_consolidation_and_math_audit.md). `code/rust/sciences/physics/quantum_physics/computing/topological_quantum_computing.rs`, `error_correction/toric_code.rs`, `error_correction/stabilizer_code_distance.rs`, `matter/anyon.rs`, `majorana/multiqubit_braid.rs`, and `majorana/braid_action.rs` are finite braid or code calculations. They do not compute the ring Pfaffian.
 
 ## Claim M-R1
 

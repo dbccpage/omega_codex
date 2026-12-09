@@ -30,9 +30,6 @@ sha2 = "0.10"
 [build-dependencies]
 governance = { path = "../../governance" }
 
-[dev-dependencies]
-engine_majorana = { path = "../../sciences/physics/quantum_physics/majorana" }
-
 [lib]
 path = "lib.rs"
 

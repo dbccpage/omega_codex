@@ -1,6 +1,6 @@
 const COMMIT = /^[0-9a-f]{40}$/;
 const EXACT = new Set(["lean-toolchain"]);
-const PREFIXES = ["dag/", "lean4/"];
+const PREFIXES = ["dag/", "lean4/", "fm/", "code/"];
 
 export function pinnedSourceLocation(commit, repoPath) {
   if (!COMMIT.test(commit)) return null;

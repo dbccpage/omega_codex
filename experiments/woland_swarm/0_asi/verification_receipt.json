@@ -1,0 +1,230 @@
+{
+  "authorized": false,
+  "authority_effect": "None",
+  "proposal_is_execution": false,
+  "status": "PASS",
+  "program": "0_asi",
+  "checks": [
+    {
+      "name": "pytest_zero_asi",
+      "summary": "C:\\Users\\a343o\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.12_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python312\\site-packages\\pytest_asyncio\\plugin.py:247: PytestDeprecationWarning: The configuration option \"asyncio_default_fixture_loop_scope\" is unset.\nThe event loop scope for asynchronous fixtures will default to the fixture caching scope. Future versions of pytest-asyncio will default the loop scope for asynchronous fixtures to function scope. Set the default fixture loop scope explicitly in order to avoid unexpected behavior in the future. Valid fixture loop scopes are: \"function\", \"class\", \"module\", \"package\", \"session\"\n\n  warnings.warn(PytestDeprecationWarning(_DEFAULT_FIXTURE_LOOP_SCOPE_UNSET))\n......                                                                   [100%]\n6 passed in 3.06s",
+      "exit_code": 0,
+      "command": "py -3.12 -m pytest -q experiments/woland_swarm/0_asi/code/tests --basetemp=experiments/woland_swarm/0_asi/.pytest_tmp"
+    },
+    {
+      "name": "cli_self_check",
+      "payload": {
+        "program": "0_asi",
+        "authority_effect": "None",
+        "authorized": false,
+        "proposal_is_execution": false,
+        "provenance": "VerifierProduced",
+        "integrated_pass": {
+          "problem_id": "integrated_c5_witness_clear",
+          "status": "PASS",
+          "masses": {
+            "phi_1": "0/1",
+            "gamma_2": "3/1"
+          },
+          "tape": [
+            {
+              "letter": "E",
+              "phase": 1,
+              "summary": "Envelope declared for integrated_c5_witness_clear",
+              "provenance": "VerifierProduced"
+            },
+            {
+              "letter": "C",
+              "phase": 1,
+              "summary": "Checked carrier & masses {'phi_1': '0/1', 'gamma_2': '3/1'}",
+              "provenance": "VerifierProduced"
+            },
+            {
+              "letter": "I",
+              "phase": 1,
+              "summary": "Isolated witness & boundary invariants",
+              "provenance": "VerifierProduced"
+            },
+            {
+              "letter": "D",
+              "phase": 2,
+              "summary": "Witness-tower move accepted: discharge",
+              "provenance": "VerifierProduced"
+            },
+            {
+              "letter": "T",
+              "phase": 3,
+              "summary": "Closed finite check with AuthorityEffect=None",
+              "provenance": "VerifierProduced"
+            }
+          ],
+          "findings": {
+            "fiber_descent": {
+              "constant_on_fibers": true,
+              "descended": {
+                "r0": "0",
+                "r1": "1"
+              },
+              "image": [
+                "r0",
+                "r1"
+              ]
+            },
+            "chromatic_check": {
+              "vertices": 5,
+              "edge_count": 5,
+              "chromatic_number": 3,
+              "report_width": 3,
+              "feasible": true,
+              "meets_chromatic_lower_bound": true
+            },
+            "quantum_tripotent": true,
+            "budget_covers": true
+          },
+          "tower_result": {
+            "authority_effect": "None",
+            "authorized": false,
+            "proposal_is_execution": false,
+            "actually_ran": false,
+            "passed_locally": true,
+            "holds_jointly": false,
+            "stage_n": 0,
+            "glyphs": [],
+            "obstruction_before": true,
+            "obstruction_after": false,
+            "accepted": true,
+            "move": "discharge",
+            "reason": "accepted",
+            "demands": [],
+            "s_next": 0
+          },
+          "authority_effect": "None",
+          "authorized": false,
+          "proposal_is_execution": false,
+          "provenance": "VerifierProduced"
+        },
+        "integrated_refusal": {
+          "problem_id": "integrated_split_fiber_refusal",
+          "status": "REFUSED",
+          "masses": {
+            "phi_1": "1/1",
+            "gamma_2": "0/1"
+          },
+          "tape": [
+            {
+              "letter": "E",
+              "phase": 1,
+              "summary": "Envelope declared for integrated_split_fiber_refusal",
+              "provenance": "VerifierProduced"
+            },
+            {
+              "letter": "C",
+              "phase": 1,
+              "summary": "Checked carrier & masses {'phi_1': '1/1', 'gamma_2': '0/1'}",
+              "provenance": "VerifierProduced"
+            },
+            {
+              "letter": "I",
+              "phase": 1,
+              "summary": "Isolated witness & boundary invariants",
+              "provenance": "VerifierProduced"
+            },
+            {
+              "letter": "M",
+              "phase": 2,
+              "summary": "Refused: split_fiber",
+              "provenance": "VerifierProduced"
+            },
+            {
+              "letter": "T",
+              "phase": 3,
+              "summary": "Terminal refusal under declared terms",
+              "provenance": "VerifierProduced"
+            }
+          ],
+          "findings": {
+            "fiber_descent": {
+              "constant_on_fibers": false,
+              "descended": null,
+              "image": [
+                "r"
+              ]
+            }
+          },
+          "tower_result": {
+            "authority_effect": "None",
+            "authorized": false,
+            "proposal_is_execution": false,
+            "actually_ran": false,
+            "passed_locally": false,
+            "holds_jointly": false,
+            "stage_n": 0,
+            "glyphs": [],
+            "obstruction_before": true,
+            "obstruction_after": true,
+            "accepted": false,
+            "move": "refuse",
+            "reason": "split_fiber"
+          },
+          "authority_effect": "None",
+          "authorized": false,
+          "proposal_is_execution": false,
+          "provenance": "VerifierProduced"
+        },
+        "open_terms_and_bisim": {
+          "sealed_blind_status": "INVARIANT",
+          "revealed_addr1_status": "SEPARATED",
+          "lamp_wired_status": "SEPARATED",
+          "destructive_two_bit_status": "SEPARATED"
+        },
+        "quantum_checks": {
+          "path_constant_zero_mode": [
+            "0",
+            "0",
+            "0"
+          ],
+          "ridge_weights": [
+            "3/4",
+            "3/4"
+          ],
+          "maxent_half": [
+            "3/4",
+            "1/4"
+          ],
+          "overlap_equal": "1",
+          "envelope": [
+            "none",
+            "0_asi_suite"
+          ]
+        }
+      },
+      "exit_code": 0,
+      "command": "py -3.12 experiments/woland_swarm/0_asi/code/cli.py --self-check"
+    },
+    {
+      "name": "lean4_zero_asi_core",
+      "toolchain": "leanprover/lean4:v4.33.0",
+      "axioms_output": [
+        "'ZeroAsi.OpenTerms.same_decision' depends on axioms: [propext]",
+        "'ZeroAsi.OpenTerms.persistent_limit' depends on axioms: [propext]",
+        "'ZeroAsi.OpenTerms.no_finite_certificate' depends on axioms: [propext]",
+        "'ZeroAsi.OpenTerms.Witness.sealed_blind' depends on axioms: [propext]",
+        "'ZeroAsi.OpenTerms.Witness.cannot_certify_exhaustion' depends on axioms: [propext, Quot.sound]",
+        "'ZeroAsi.OpenTerms.Witness.exhaustion_by_D_iff' depends on axioms: [propext, Quot.sound]",
+        "'ZeroAsi.Tower.noDecoder' does not depend on any axioms",
+        "'ZeroAsi.Tower.noZeroEnlargement' depends on axioms: [propext, Quot.sound]",
+        "'ZeroAsi.Tower.split_fiber_refused' does not depend on any axioms",
+        "'ZeroAsi.Tower.valid_discharge_accepted' does not depend on any axioms",
+        "'ZeroAsi.QuantumFinite.swapMat4_tripotent' does not depend on any axioms",
+        "'ZeroAsi.QuantumFinite.swapMat4_laplacian_twice' does not depend on any axioms",
+        "'ZeroAsi.QuantumFinite.pathLap3_constant_zero' does not depend on any axioms",
+        "'ZeroAsi.QuantumFinite.maxent_bloch_nonneg' depends on axioms: [propext]",
+        "'ZeroAsi.Firewall.receipt_never_authorizes' depends on axioms: [propext]",
+        "'ZeroAsi.Firewall.sample_receipt_passes' does not depend on any axioms"
+      ],
+      "exit_code": 0,
+      "command": "lake -d fm/lean env lean -DwarningAsError=true experiments/woland_swarm/0_asi/lean4/ZeroAsiCore.lean"
+    }
+  ]
+}
+

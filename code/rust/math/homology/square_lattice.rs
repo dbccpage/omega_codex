@@ -15,8 +15,8 @@
 //!   `h(pr, pc) + v(pr, pc+1) - h(pr+1, pc) - v(pr, pc)`.
 //!
 //! Indices wrap modulo the site count in a periodic direction. With this
-//! numbering the mod-2 matrices match `engine_majorana::complexes::surface_grid`,
-//! which `tests/square_lattice_tests.rs` compares entry by entry. A periodic
+//! numbering the mod-2 matrices match `engine_majorana::complexes::surface_grid`
+//! (verified in `engine_majorana`'s `homology_lattice_parity` integration test). A periodic
 //! direction needs at least 2 sites: with one
 //! site every edge in that direction would be a loop; with two sites the two
 //! edges between a pair of vertices are distinct cells joining the same

@@ -29,6 +29,7 @@ from apps.codex_search.atlas.domain.services import (
 from apps.codex_search.atlas.use_cases.build_dag_v2_reader import (
     BuildDagV2ThinReaderUseCase,
     VerifyAtlas25CustodyUseCase,
+    resolve_atlas_25_dir,
 )
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
@@ -110,7 +111,7 @@ def test_t2_least_fixed_point_and_or_routes_retraction_discharge_and_cycles() ->
 
 def test_t2_real_tfqm_multi_input_route_from_atlas_tsv() -> None:
     """T2: Parse real multi-input routes from atlas/reconstruction_tfqm.tsv and test joint-input retraction."""
-    tsv_path = REPO_ROOT / "atlas" / "reconstruction_tfqm.tsv"
+    tsv_path = resolve_atlas_25_dir(REPO_ROOT / "atlas") / "reconstruction_tfqm.tsv"
     bases, routes = parse_tfqm_routes_tsv(tsv_path.read_text(encoding="utf-8"))
     multi_routes = [r for r in routes if len(r.premise_ids) >= 2 and r.reviewed]
     assert len(multi_routes) >= 50, f"Expected substantial real multi-input TFQM routes, found {len(multi_routes)}"

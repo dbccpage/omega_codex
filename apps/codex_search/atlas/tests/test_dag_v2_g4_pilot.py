@@ -21,7 +21,7 @@ from apps.codex_search.atlas.domain.services import (
     build_thin_heatmap_model,
     render_thin_heatmap_html,
 )
-from apps.codex_search.atlas.use_cases.build_dag_v2_reader import VerifyAtlas25CustodyUseCase
+from apps.codex_search.atlas.use_cases.build_dag_v2_reader import VerifyAtlas25CustodyUseCase, resolve_atlas_25_dir
 from apps.codex_search.atlas.use_cases.render_pilot_pages import RenderPilotPagesUseCase
 
 REPO_ROOT = Path(__file__).resolve().parents[4]
@@ -95,8 +95,8 @@ def test_g0_g4_thin_heatmap_html_xss_negative_control() -> None:
 
 def test_g4_t7_all_25_original_atlas_files_deep_invariants_read_only() -> None:
     """T7: Exercise all 25 immediate atlas/ files: 36x24 PDFs, SVG links & // breaks, 8 TSVs, ledger<->map round trip."""
-    atlas_dir = REPO_ROOT / "atlas"
-    report = VerifyAtlas25CustodyUseCase().execute(atlas_dir, edition_revision="7d9d38a0").unwrap()
+    atlas_dir = resolve_atlas_25_dir(REPO_ROOT / "atlas")
+    report = VerifyAtlas25CustodyUseCase().execute(REPO_ROOT / "atlas", edition_revision="7d9d38a0").unwrap()
     assert report.total_files == 25
     assert {f.filename for f in report.files} == {name for name, _, _ in ATLAS_25_MANIFEST}
 
