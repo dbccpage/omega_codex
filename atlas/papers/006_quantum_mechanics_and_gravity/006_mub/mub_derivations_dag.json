@@ -6,7 +6,7 @@
   "merged_prs": [848, 881, 892, 900, 901, 903, 943, 945],
   "related_dags": [
     "experiments/product_paper_ripper/mub6_classification/2_dag.json",
-    "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/mub6_roadmap.md",
+    "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/mub6_roadmap.md",
     "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/_dag/dag_nodes.tsv"
   ],
   "target_question": "Establish N(6) = 3 (equivalently N(6) < 4 given certified N(6) >= 3) and extract atlas/papers/006_quantum_mechanics_and_gravity/006_mub as a standalone Apache-2.0 / CC BY 4.0 dual-language (Rust + Python + Lean 4) repository.",
@@ -150,7 +150,7 @@
       ],
       "evidence_paths": [
         "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/paper_claim_ledger.md",
-        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/mub6_roadmap.md",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/mub6_roadmap.md",
         "code/rust/sciences/physics/quantum_physics/mub/runtime_adapter.rs"
       ],
       "depends_on": []
@@ -447,7 +447,7 @@
       "holds_on": [
         "Retain the upstream MIT copyright and permission notice with the distributed verification materials"
       ],
-      "evidence_paths": ["atlas/papers/006_quantum_mechanics_and_gravity/006_mub/docs/literature_radar_2026_12.md"],
+      "evidence_paths": ["atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/literature_radar_2026_12.md"],
       "depends_on": []
     }
   ]

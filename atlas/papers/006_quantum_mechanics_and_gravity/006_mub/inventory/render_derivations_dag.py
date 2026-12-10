@@ -207,7 +207,7 @@ def render(dag):
         f"The [global witness](#{dag['target_node'].lower()}) is the sole active target. "
         "[The indexed witness](#q6-witness) establishes an explicit gap on imported symmetry and single-ray terms. "
         "The quantitative landing and direct polynomial routes remain open for an independent proof. "
-        f"[What remains]({repo_href('atlas/papers/006_quantum_mechanics_and_gravity/006_mub/docs/what_remains.md')}) · "
+        f"[What remains]({repo_href('atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/what_remains.md')}) · "
         "[Dependency record](derivations_dag.json)", "",
         "Rebuild this edition with `python3 -B atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/render_derivations_dag.py`. "
         "Add `--check` to compare it to the JSON and check the linked source declarations.", "",

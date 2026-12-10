@@ -8,7 +8,7 @@ import Mathlib.Tactic.LinearCombination
 
 Formalizes the sharp direct tensor-product benchmark (`Δ₆ ≤ 1/18`) from
 `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/quantitative-gap/direct-product-replay.md` and
-`atlas/papers/006_quantum_mechanics_and_gravity/006_mub/docs/what_remains.md`:
+`atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/what_remains.md`:
 1. Explicit 4 tetrahedral qubit bases `A_tetra` and 4 mutually unbiased qutrit bases `Q_mub`,
    forming `B_prod r := ThreeTensor.tensorMatrix (A_tetra r) (Q_mub r)`.
 2. `B_prod_unitary`, `B_prod_cross_normSq`, exact counts `tetra_qutrit_probability_counts`

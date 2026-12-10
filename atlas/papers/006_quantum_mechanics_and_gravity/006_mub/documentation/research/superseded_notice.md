@@ -5,7 +5,7 @@
 The files listed below are kept unchanged. All but the synthesis note are
 byte-pinned members of the historical archive
 `zenodo/mub6_formal_archive_v1.0.tar.gz` (see `zenodo/release_manifest.sha256`),
-so their digests still replay. Some of their status lines are withdrawn. Read [the paper](../mub6.md) and
+so their digests still replay. Some of their status lines are withdrawn. Read [the paper](../../mub6/mub6.md) and
 [the gap registry](mub6_gap_registry.json) for the current scope.
 
 ## Withdrawn statements

@@ -23,7 +23,7 @@ Companion to the [monograph](../paper.md). Each regular file in the reviewed edi
 | --- | --- |
 | [mub6_quadrant_cell_vector_cover_20260728.json](../evidence/t0/mub6_quadrant_cell_vector_cover_20260728.json) | COMPLETE local vector-level exclusion on the stated cell: no fourth mutually unbiased VECTOR exists for the canonical triple inside that cell. |
 
-### docs/omega-extension
+### documentation/omega-extension
 
 | Source | Contents |
 | --- | --- |
@@ -254,53 +254,53 @@ Companion to the [monograph](../paper.md). Each regular file in the reviewed edi
 | [test_mub6_round6_wall_ladders.py](../kits/isolated-wall/tests/test_mub6_round6_wall_ladders.py) | Python routines include test_round6_ladder_modules_compile, test_t1_wall_closed_form_artifact, test_d12_d24_defect_relation_artifact, test_d10_closed_form_miss_is_not_qutrit_defect_ladder. |
 | [test_mub6_round7_profile_lift_algebra.py](../kits/isolated-wall/tests/test_mub6_round7_profile_lift_algebra.py) | Python routines include test_round7_profile_lift_algebra_module_builds_receipt, test_round7_profile_lift_algebra_evidence_artifact. |
 
-### Comparison crate in `code/src`
+### Comparison crate in `code/rust`
 
 | Source | Contents |
 | --- | --- |
-| [apache_verifier.rs](../code/src/apache_verifier.rs) | Apache-derived verifier lane. This lane contains the Rust verifier surfaces that are derived from the Apache-2.0 MUB(6) artifact bundle. Omega-native carrier declarations live in the separate omega_mub crate (omega_mub::omega_native) and… |
-| [artifact_manifest.rs](../code/src/artifact_manifest.rs) | Artifact manifest and replay target gate for the MUB(6) wall verifier. |
-| [d10_extension.rs](../code/src/d10_extension.rs) | Shareable d=10 extension receipt for the Zenodo MUB(6) artifact line. This module does not verify a new theorem. It binds the published d=10 baseline receipt from the Invariant Systems bundle to the local extension scripts that improve the… |
-| [omega_comparison.rs](../code/src/omega_comparison.rs) | Exact MUB(6) projector-polytope wall verifier — the Apache reproduction lane. Upstream: Apache-2.0 / Invariant Systems (c) 2026. See public-export/ for the original bundle and PROVENANCE.md for the quarantine boundary. This crate is a… |
+| [apache_verifier.rs](../code/rust/apache_verifier.rs) | Apache-derived verifier lane. This lane contains the Rust verifier surfaces that are derived from the Apache-2.0 MUB(6) artifact bundle. Omega-native carrier declarations live in the separate omega_mub crate (omega_mub::omega_native) and… |
+| [artifact_manifest.rs](../code/rust/artifact_manifest.rs) | Artifact manifest and replay target gate for the MUB(6) wall verifier. |
+| [d10_extension.rs](../code/rust/d10_extension.rs) | Shareable d=10 extension receipt for the Zenodo MUB(6) artifact line. This module does not verify a new theorem. It binds the published d=10 baseline receipt from the Invariant Systems bundle to the local extension scripts that improve the… |
+| [omega_comparison.rs](../code/rust/omega_comparison.rs) | Exact MUB(6) projector-polytope wall verifier — the Apache reproduction lane. Upstream: Apache-2.0 / Invariant Systems (c) 2026. See public-export/ for the original bundle and PROVENANCE.md for the quarantine boundary. This crate is a… |
 
-### Comparison entry points in `code/src`
-
-| Source | Contents |
-| --- | --- |
-| [mub_cover.rs](../code/src/mub_cover.rs) | Run an exact finite-cover exclusion certificate and write it as JSON. Usage: mub_cover \[--region full\|quadrant\] \[--depth N\] \[--nodes N\] \[--out FILE\] The certificate is local and vector-level: it says no fourth mutually unbiased VECTOR exists… |
-| [verify_global_certificate.rs](../code/src/verify_global_certificate.rs) | Independent Rust verification of the MUB(6) global-wall PSD certificate. Loads (never rebuilds) Q + the PSD witness from an evidence directory and checks \[A\] well-formedness, \[B\] the identity, and \[C\] PSD, proving max_{\|v\|=1} f(v) &lt;= W =… |
-
-### Comparison arithmetic in `code/src`
+### Comparison entry points in `code/rust`
 
 | Source | Contents |
 | --- | --- |
-| [exact_algebraic_field.rs](../code/src/exact_algebraic_field.rs) | An algebraic number field K = Q(alpha) represented by a multiplication table over a rational basis, with exact element sign via isolating-interval refinement of the primitive generator. Sparse multiplication rule: basis_i * basis_j… |
-| [exact_cyclotomic.rs](../code/src/exact_cyclotomic.rs) | Exact cyclotomic arithmetic for the d=6 wall attainment proof. Cyc is the cyclotomic field Q(zeta_24): elements sum_{k&lt;8} a_k zeta^k with Phi_24(x) = x^8 - x^4 + 1 (so zeta^8 = zeta^4 - 1). L1 is the degree-2 extension K = Q(zeta_24)(sqrt5)… |
-| [exact_f4.rs](../code/src/exact_f4.rs) | Exact arithmetic in F4 = Q(sqrt2, sqrt3) on basis (1, sqrt2, sqrt3, sqrt6), and complex numbers over it (Cf4). Used by the global-wall certificate verifier (the upper bound max f &lt;= W). Basis product table: B\[i\]*B\[j\] = (k, m) meaning m *… |
-| [exact_interval.rs](../code/src/exact_interval.rs) | Closed intervals \[lo, hi\] over exact rationals, with the standard interval-arithmetic add/sub/mul. |
-| [comparison_exact.rs](../code/src/comparison_exact.rs) | Genuinely-new exact-arithmetic layer (no equivalent in our crates), ported from the upstream Apache-2.0 Python math/ and python/ modules. |
-| [exact_real_algebraic_number.rs](../code/src/exact_real_algebraic_number.rs) | A real algebraic number as a minimal polynomial plus an isolating interval (coefficients low-degree first). refine bisects the interval. |
+| [mub_cover.rs](../code/rust/mub_cover.rs) | Run an exact finite-cover exclusion certificate and write it as JSON. Usage: mub_cover \[--region full\|quadrant\] \[--depth N\] \[--nodes N\] \[--out FILE\] The certificate is local and vector-level: it says no fourth mutually unbiased VECTOR exists… |
+| [verify_global_certificate.rs](../code/rust/verify_global_certificate.rs) | Independent Rust verification of the MUB(6) global-wall PSD certificate. Loads (never rebuilds) Q + the PSD witness from an evidence directory and checks \[A\] well-formedness, \[B\] the identity, and \[C\] PSD, proving max_{\|v\|=1} f(v) &lt;= W =… |
 
-### Comparison enclosure in `code/src`
+### Comparison arithmetic in `code/rust`
 
 | Source | Contents |
 | --- | --- |
-| [finite_cover_enclosure.rs](../code/src/finite_cover_enclosure.rs) | Certified rational-interval enclosures for elements of Q(zeta_24). zeta = e^{i*pi/12}, so zeta^k = cos(pi k/12) + i sin(pi k/12). Every such cosine and sine lies in the real subfield Q(sqrt2, sqrt3, sqrt6): it is q0 + q2*sqrt2 + q3*sqrt3 +… |
-| [comparison_finite_cover.rs](../code/src/comparison_finite_cover.rs) | Exact finite-cover exclusion certificates for a fourth mutually unbiased vector in dimension six. # What this computes Fix a mutually unbiased (MU) triple of orthonormal bases of C^6 whose first basis is the standard basis. Write the 18… |
+| [exact_algebraic_field.rs](../code/rust/exact_algebraic_field.rs) | An algebraic number field K = Q(alpha) represented by a multiplication table over a rational basis, with exact element sign via isolating-interval refinement of the primitive generator. Sparse multiplication rule: basis_i * basis_j… |
+| [exact_cyclotomic.rs](../code/rust/exact_cyclotomic.rs) | Exact cyclotomic arithmetic for the d=6 wall attainment proof. Cyc is the cyclotomic field Q(zeta_24): elements sum_{k&lt;8} a_k zeta^k with Phi_24(x) = x^8 - x^4 + 1 (so zeta^8 = zeta^4 - 1). L1 is the degree-2 extension K = Q(zeta_24)(sqrt5)… |
+| [exact_f4.rs](../code/rust/exact_f4.rs) | Exact arithmetic in F4 = Q(sqrt2, sqrt3) on basis (1, sqrt2, sqrt3, sqrt6), and complex numbers over it (Cf4). Used by the global-wall certificate verifier (the upper bound max f &lt;= W). Basis product table: B\[i\]*B\[j\] = (k, m) meaning m *… |
+| [exact_interval.rs](../code/rust/exact_interval.rs) | Closed intervals \[lo, hi\] over exact rationals, with the standard interval-arithmetic add/sub/mul. |
+| [comparison_exact.rs](../code/rust/comparison_exact.rs) | Genuinely-new exact-arithmetic layer (no equivalent in our crates), ported from the upstream Apache-2.0 Python math/ and python/ modules. |
+| [exact_real_algebraic_number.rs](../code/rust/exact_real_algebraic_number.rs) | A real algebraic number as a minimal polynomial plus an isolating interval (coefficients low-degree first). refine bisects the interval. |
 
-### Comparison agreement wall in `code/src`
-
-| Source | Contents |
-| --- | --- |
-| [wall_attainment.rs](../code/src/wall_attainment.rs) | EXACT attainment of the d=6 wall: f(v*) = W = (88 + 3*sqrt6)/100 is a theorem. Verifies, in exact field arithmetic over K = Q(zeta_24)(sqrt5) (degree 16), that an explicit algebraic vector v* attains feasibility W after the canonical triple… |
-| [wall_certificate.rs](../code/src/wall_certificate.rs) | Independent verifier of the global-wall PSD certificate (the upper bound max_{\|v\|=1} f(v) &lt;= W = (88+3*sqrt6)/100). Q is LOADED, never rebuilt. The canonical triple is rebuilt from first principles here so the verifier shares no construction… |
-| [comparison_wall.rs](../code/src/comparison_wall.rs) | The d=6 MUB wall calculation (the load-bearing theorem max f = W). Ported from the upstream Apache-2.0 python/ modules. attainment is the exact lower bound (f(v*) = W); certificate is the independent upper-bound verifier (max f &lt;= W) over… |
-
-### Comparison integration test in `code/src`
+### Comparison enclosure in `code/rust`
 
 | Source | Contents |
 | --- | --- |
-| [test_global_certificate_target.rs](../code/src/test_global_certificate_target.rs) | Declarations include global_certificate_target_is_non_ignored_and_manifest_bound. |
+| [finite_cover_enclosure.rs](../code/rust/finite_cover_enclosure.rs) | Certified rational-interval enclosures for elements of Q(zeta_24). zeta = e^{i*pi/12}, so zeta^k = cos(pi k/12) + i sin(pi k/12). Every such cosine and sine lies in the real subfield Q(sqrt2, sqrt3, sqrt6): it is q0 + q2*sqrt2 + q3*sqrt3 +… |
+| [comparison_finite_cover.rs](../code/rust/comparison_finite_cover.rs) | Exact finite-cover exclusion certificates for a fourth mutually unbiased vector in dimension six. # What this computes Fix a mutually unbiased (MU) triple of orthonormal bases of C^6 whose first basis is the standard basis. Write the 18… |
+
+### Comparison agreement wall in `code/rust`
+
+| Source | Contents |
+| --- | --- |
+| [wall_attainment.rs](../code/rust/wall_attainment.rs) | EXACT attainment of the d=6 wall: f(v*) = W = (88 + 3*sqrt6)/100 is a theorem. Verifies, in exact field arithmetic over K = Q(zeta_24)(sqrt5) (degree 16), that an explicit algebraic vector v* attains feasibility W after the canonical triple… |
+| [wall_certificate.rs](../code/rust/wall_certificate.rs) | Independent verifier of the global-wall PSD certificate (the upper bound max_{\|v\|=1} f(v) &lt;= W = (88+3*sqrt6)/100). Q is LOADED, never rebuilt. The canonical triple is rebuilt from first principles here so the verifier shares no construction… |
+| [comparison_wall.rs](../code/rust/comparison_wall.rs) | The d=6 MUB wall calculation (the load-bearing theorem max f = W). Ported from the upstream Apache-2.0 python/ modules. attainment is the exact lower bound (f(v*) = W); certificate is the independent upper-bound verifier (max f &lt;= W) over… |
+
+### Comparison integration test in `code/rust`
+
+| Source | Contents |
+| --- | --- |
+| [test_global_certificate_target.rs](../code/rust/test_global_certificate_target.rs) | Declarations include global_certificate_target_is_non_ignored_and_manifest_bound. |
 
 ## December manuscript and verification package
 
@@ -487,168 +487,168 @@ Companion to the [monograph](../paper.md). Each regular file in the reviewed edi
 | --- | --- |
 | [deposit_paths.py](../mub6/code/deposit_paths.py) | Fail-closed paths shared by deposit verification, manifests and ZIP assembly. |
 
-### mub6/documentation
+### documentation
 
 | Source | Contents |
 | --- | --- |
-| [category_deltoid_cusp_collar_singularity.md](../mub6/documentation/category_deltoid_cusp_collar_singularity.md) | Category: deltoid_cusp_collar_singularity. Sections include Entries. |
-| [category_krawczyk_unsubdivided_candidate_blowup.md](../mub6/documentation/category_krawczyk_unsubdivided_candidate_blowup.md) | Category: krawczyk_unsubdivided_candidate_blowup. Sections include Entries. |
-| [category_moore_penrose_least_squares_annihilation.md](../mub6/documentation/category_moore_penrose_least_squares_annihilation.md) | Category: moore_penrose_least_squares_annihilation. Sections include Entries. |
-| [category_off_domain_balance_artifact.md](../mub6/documentation/category_off_domain_balance_artifact.md) | Category: off_domain_balance_artifact. Sections include Entries. |
-| [category_polar_u2_block_completion_dimensional_hallucination.md](../mub6/documentation/category_polar_u2_block_completion_dimensional_hallucination.md) | Category: polar_u2_block_completion_dimensional_hallucination. Sections include Entries. |
-| [category_sos_degree4_tractability_and_pseudo_moment_gap.md](../mub6/documentation/category_sos_degree4_tractability_and_pseudo_moment_gap.md) | Category: sos_degree4_tractability_and_pseudo_moment_gap. Sections include Entries. |
-| [category_unimodular_zerosum_continuous_phase_breakdown.md](../mub6/documentation/category_unimodular_zerosum_continuous_phase_breakdown.md) | Category: unimodular_zerosum_continuous_phase_breakdown. Sections include Entries. |
-| [category_unproved_hadamard_moduli_bridge.md](../mub6/documentation/category_unproved_hadamard_moduli_bridge.md) | Category: unproved_hadamard_moduli_bridge. Sections include Entries. |
-| [index.md](../mub6/documentation/index.md) | Knowledge Index. Sections include Failed Approach Categories (158 entries in 8 categories), Theorems, Observations, References, Node Directions, Iteration 1, Round 1. |
-| [mub6_master_classification_and_openai_comparative_synthesis.md](../mub6/documentation/mub6_master_classification_and_openai_comparative_synthesis.md) | Grand Unified Master Classification Closure & OpenAI Comparator Monograph. Sections include 1. Executive Summary & Epistemic Demarcation, 2. Mathematical Comparison: Exact Rational Arithmetic vs. Empirical Floating-Point Search, 2.1 What is… |
-| [mub6_provenance_and_bridge_coverage.md](../mub6/documentation/mub6_provenance_and_bridge_coverage.md) | MUB(6) Provenance Delineation & Bridge Coverage Specification. Sections include 1. Foundational Governance, 2. Rigorous Delineation: Computer Search vs Exact Rational Certificates, 2.1 Empirical Branch-and-Bound Floating-Point Search Bound… |
-| [mub_openai_bridge_compile_receipt.md](../mub6/documentation/mub_openai_bridge_compile_receipt.md) | Compile receipt: lean4/MubOpenAIBridge.lean. Sections include Full compile output, What is and is not proved. |
-| [observation_balance_equations_algebraic_syzygy.md](../mub6/documentation/observation_balance_equations_algebraic_syzygy.md) | Algebraic Syzygy Status and Preconditioner Norm Inflation of Balance Equations. Sections include Statement, Evidence, Implications, Caveats. |
-| [observation_balance_hyperplane_chart_zero_residual.md](../mub6/documentation/observation_balance_hyperplane_chart_zero_residual.md) | Feasible Balance Hyperplane Configurations Admit Zero Residual within Candidate Charts. Sections include Statement, Evidence, Implications, Caveats. |
-| [observation_candidate_basis_120_real_variables_scaling.md](../mub6/documentation/observation_candidate_basis_120_real_variables_scaling.md) | Candidate Basis Dimension Scaling and Coordinate Misidentification. Sections include Statement, Evidence, Implications, Caveats. |
-| [observation_deltoid_cusp_imaginary_factorization_lines.md](../mub6/documentation/observation_deltoid_cusp_imaginary_factorization_lines.md) | Zero-Residual Factoring Lines and Deficit Separation at Deltoid Boundary Cusps. Sections include Statement, Evidence, Implications, Claim Hygiene Summary. |
-| [observation_deltoid_cusp_imaginary_hessian_zero.md](../mub6/documentation/observation_deltoid_cusp_imaginary_hessian_zero.md) | Zero Hessian of Imaginary Boundary Constraint at Deltoid Cusp. Sections include Statement, Evidence, Implications, Caveats. |
-| [observation_distinct_label_metric_ball_repulsion.md](../mub6/documentation/observation_distinct_label_metric_ball_repulsion.md) | Metric Ball Repulsion and Distinct Label Property for Candidate MUB Vectors. Sections include Statement, Evidence, Implications, Claim Hygiene Summary. |
-| [observation_frobenius_displacement_taylor_remainder_dominance.md](../mub6/documentation/observation_frobenius_displacement_taylor_remainder_dominance.md) | Frobenius Displacement Inflation and Taylor Remainder Dominance in Stage B Dual Separation. Sections include Statement, Evidence, Implications, Caveats, Claim Hygiene Summary. |
-| [observation_haagerup_dephased_minus_one_rows.md](../mub6/documentation/observation_haagerup_dephased_minus_one_rows.md) | Haagerup Complex Hadamard Matrix Dephased Row Sign Multiplicity. Sections include Statement, Evidence, Implications, Claim Hygiene Summary. |
-| [observation_karlsson_ansatz_minus_one_rows.md](../mub6/documentation/observation_karlsson_ansatz_minus_one_rows.md) | Karlsson Affine Family Minus-One Row Multiplicity and Invariant Vanishing. Sections include Statement, Evidence, Implications, Claim Hygiene Summary. |
-| [observation_permuted_hadamard_breaks_balance_sum.md](../mub6/documentation/observation_permuted_hadamard_breaks_balance_sum.md) | Row Permutations in Hadamard Equivalence Orbits Break Transition Balance Identities. Sections include Statement, Evidence, Implications, Caveats. |
-| [observation_phase_ball_atlas_hausdorff_measure_deficit.md](../mub6/documentation/observation_phase_ball_atlas_hausdorff_measure_deficit.md) | Geometric Measure Deficit of the 22,379 Phase Ball Atlas on Continuous Hadamard Submanifolds. Sections include Statement, Evidence, Implications, Claim Hygiene Summary. |
-| [observation_puiseux_chain_rule_zero_derivative.md](../mub6/documentation/observation_puiseux_chain_rule_zero_derivative.md) | Vanishing Derivative Artifact in Cusp Puiseux Reparameterization. Sections include Statement, Evidence, Implications, Caveats. |
-| [observation_quadratic_origin_jacobian_degeneracy.md](../mub6/documentation/observation_quadratic_origin_jacobian_degeneracy.md) | Jacobian Degeneracies and Gauge Nullspace Obstructions in Lifted Quadratic MUB Formulations. Sections include Statement, Evidence, Implications, Caveats. |
-| [observation_quartic_overlap_secant_failure.md](../mub6/documentation/observation_quartic_overlap_secant_failure.md) | Secant Remainder Breakdown for Degree-4 Two-Basis Overlap Polynomials. Sections include Statement, Evidence, Implications, Caveats. |
-| [observation_rational_torus_diophantine_obstruction.md](../mub6/documentation/observation_rational_torus_diophantine_obstruction.md) | Rational Torus Diophantine Obstruction to Circle Transition Centers. Sections include Statement, Evidence, Implications, Claim Hygiene Summary. |
-| [observation_stage_c_lloyd_clustering_corner_leakage.md](../mub6/documentation/observation_stage_c_lloyd_clustering_corner_leakage.md) | Stage C Multi-Bin Lloyd Clustering Corner Leakage. Sections include Statement, Evidence, Implications, Claim Hygiene Summary. |
-| [observation_tao_matrix_fails_conjecture2_slice.md](../mub6/documentation/observation_tao_matrix_fails_conjecture2_slice.md) | Tao Matrix Obstruction to Conjecture 2 Hadamard Slice Reduction. Sections include Statement, Evidence, Implications, Caveats. |
-| [openai_bridge_definition_check.md](../mub6/documentation/openai_bridge_definition_check.md) | Symbol-by-Symbol Definition Check: lean4/MubOpenAIBridge.lean Against Upstream openai/math. Sections include 1. Executive Summary & Claim Hygiene, Claim Hygiene Summary, 2. Upstream Files Inspected at Commit… |
-| [openai_mub6_le5_external_import.md](../mub6/documentation/openai_mub6_le5_external_import.md) | OpenAI's kernel-checked bound N(6) &lt;= 5: recorded as an external, imported theorem. Sections include 1. The imported statement, 2. Why it is not vendored or built here, 3. What this repository does with it, 4. External context (not imported). |
-| [reference_brierley_weigert2010_mub_ceilings.md](../mub6/documentation/reference_brierley_weigert2010_mub_ceilings.md) | Brierley-Weigert MUB Extension Ceilings for Dimension Six. Sections include Bibliographic Info, Key Result, Hypotheses / Conditions, How It Applies, Caveats. |
-| [reference_jaming2010_fourier_dita.md](../mub6/documentation/reference_jaming2010_fourier_dita.md) | Fourier-Dita Family MUB Quartet Exclusion (Jaming et al. 2010). Sections include Bibliographic Info, Key Result, Hypotheses / Conditions, How It Applies, Caveats. |
-| [reference_matolcsi2025_conjecture2.md](../mub6/documentation/reference_matolcsi2025_conjecture2.md) | Laurent Monomial Vanishing and MUB Conjectures (Matolcsi et al. 2025). Sections include Bibliographic Info, Key Result, Hypotheses / Conditions, How It Applies, Caveats. |
-| [reference_szollosi2010_two_circulant.md](../mub6/documentation/reference_szollosi2010_two_circulant.md) | Szöllősi Two-Circulant Complex Hadamard Matrix Construction (Szöllősi 2010). Sections include Bibliographic Info, Key Result, Hypotheses / Conditions, How It Applies, Caveats. |
-| [theorem_exact_polar_kernel_isometry.md](../mub6/documentation/theorem_exact_polar_kernel_isometry.md) | Exact Polar Kernel Isometry for (2+4) Block Completions. Sections include Statement, Proof, Hypotheses / Conditions, How It Applies, Caveats. |
-| [theorem_first_row_gauge_balance_conservation.md](../mub6/documentation/theorem_first_row_gauge_balance_conservation.md) | First-Row Column Gauge and Transition Balance Conservation. Sections include Statement, Proof, Hypotheses / Conditions, How It Applies, Caveats. |
-| [theorem_mub6_lower_bound_kronecker_construction.md](../mub6/documentation/theorem_mub6_lower_bound_kronecker_construction.md) | Constructive Lower Bound N(6) &gt;= 3 via Kronecker Products. Sections include Statement, Proof, Hypotheses / Conditions, How It Applies, Caveats. |
-| [theorem_mub_projector_gram_spectrum.md](../mub6/documentation/theorem_mub_projector_gram_spectrum.md) | Positive Semidefiniteness and Spectrum of the 24x24 MUB Quartet Projector Gram Matrix. Sections include Statement, Proof, Hypotheses / Conditions, How It Applies, Caveats. |
-| [theorem_polar_deficit_trace_bound.md](../mub6/documentation/theorem_polar_deficit_trace_bound.md) | Polar Deficit Trace Bound and Polar Factor Contraction for (2+4) Block Completions. Sections include Statement, Proof, Hypotheses / Conditions, How It Applies, Caveats. |
-| [theorem_quadratic_midpoint_secant_identity.md](../mub6/documentation/theorem_quadratic_midpoint_secant_identity.md) | Exact Quadratic Midpoint Secant Identity and Rectangular Enclosure. Sections include Statement, Proof, Hypotheses / Conditions, How It Applies, Caveats. |
-| [theorem_qubit_odd_parity_laurent_vanishing.md](../mub6/documentation/theorem_qubit_odd_parity_laurent_vanishing.md) | Qubit Odd-Parity Laurent Monomial Vanishing for Tensor-Product MUB Transitions. Sections include Statement, Proof, Hypotheses / Conditions, How It Applies, Caveats. |
-| [theorem_six_chart_transition_pigeonhole_cover.md](../mub6/documentation/theorem_six_chart_transition_pigeonhole_cover.md) | Six-Chart Transition Pigeonhole Cover for Gauged MUB Candidates. Sections include Statement, Proof, Hypotheses / Conditions, How It Applies, Caveats. |
-| [theorem_two_circulant_parity_pairing.md](../mub6/documentation/theorem_two_circulant_parity_pairing.md) | Two-Circulant Parity Pairing and Laurent Monomial Cancellation. Sections include Statement, Proof, Hypotheses / Conditions, How It Applies, Caveats. |
+| [category_deltoid_cusp_collar_singularity.md](category_deltoid_cusp_collar_singularity.md) | Category: deltoid_cusp_collar_singularity. Sections include Entries. |
+| [category_krawczyk_unsubdivided_candidate_blowup.md](category_krawczyk_unsubdivided_candidate_blowup.md) | Category: krawczyk_unsubdivided_candidate_blowup. Sections include Entries. |
+| [category_moore_penrose_least_squares_annihilation.md](category_moore_penrose_least_squares_annihilation.md) | Category: moore_penrose_least_squares_annihilation. Sections include Entries. |
+| [category_off_domain_balance_artifact.md](category_off_domain_balance_artifact.md) | Category: off_domain_balance_artifact. Sections include Entries. |
+| [category_polar_u2_block_completion_dimensional_hallucination.md](category_polar_u2_block_completion_dimensional_hallucination.md) | Category: polar_u2_block_completion_dimensional_hallucination. Sections include Entries. |
+| [category_sos_degree4_tractability_and_pseudo_moment_gap.md](category_sos_degree4_tractability_and_pseudo_moment_gap.md) | Category: sos_degree4_tractability_and_pseudo_moment_gap. Sections include Entries. |
+| [category_unimodular_zerosum_continuous_phase_breakdown.md](category_unimodular_zerosum_continuous_phase_breakdown.md) | Category: unimodular_zerosum_continuous_phase_breakdown. Sections include Entries. |
+| [category_unproved_hadamard_moduli_bridge.md](category_unproved_hadamard_moduli_bridge.md) | Category: unproved_hadamard_moduli_bridge. Sections include Entries. |
+| [index.md](index.md) | Knowledge Index. Sections include Failed Approach Categories (158 entries in 8 categories), Theorems, Observations, References, Node Directions, Iteration 1, Round 1. |
+| [mub6_master_classification_and_openai_comparative_synthesis.md](mub6_master_classification_and_openai_comparative_synthesis.md) | Grand Unified Master Classification Closure & OpenAI Comparator Monograph. Sections include 1. Executive Summary & Epistemic Demarcation, 2. Mathematical Comparison: Exact Rational Arithmetic vs. Empirical Floating-Point Search, 2.1 What is… |
+| [mub6_provenance_and_bridge_coverage.md](mub6_provenance_and_bridge_coverage.md) | MUB(6) Provenance Delineation & Bridge Coverage Specification. Sections include 1. Foundational Governance, 2. Rigorous Delineation: Computer Search vs Exact Rational Certificates, 2.1 Empirical Branch-and-Bound Floating-Point Search Bound… |
+| [mub_openai_bridge_compile_receipt.md](mub_openai_bridge_compile_receipt.md) | Compile receipt: lean4/MubOpenAIBridge.lean. Sections include Full compile output, What is and is not proved. |
+| [observation_balance_equations_algebraic_syzygy.md](observation_balance_equations_algebraic_syzygy.md) | Algebraic Syzygy Status and Preconditioner Norm Inflation of Balance Equations. Sections include Statement, Evidence, Implications, Caveats. |
+| [observation_balance_hyperplane_chart_zero_residual.md](observation_balance_hyperplane_chart_zero_residual.md) | Feasible Balance Hyperplane Configurations Admit Zero Residual within Candidate Charts. Sections include Statement, Evidence, Implications, Caveats. |
+| [observation_candidate_basis_120_real_variables_scaling.md](observation_candidate_basis_120_real_variables_scaling.md) | Candidate Basis Dimension Scaling and Coordinate Misidentification. Sections include Statement, Evidence, Implications, Caveats. |
+| [observation_deltoid_cusp_imaginary_factorization_lines.md](observation_deltoid_cusp_imaginary_factorization_lines.md) | Zero-Residual Factoring Lines and Deficit Separation at Deltoid Boundary Cusps. Sections include Statement, Evidence, Implications, Claim Hygiene Summary. |
+| [observation_deltoid_cusp_imaginary_hessian_zero.md](observation_deltoid_cusp_imaginary_hessian_zero.md) | Zero Hessian of Imaginary Boundary Constraint at Deltoid Cusp. Sections include Statement, Evidence, Implications, Caveats. |
+| [observation_distinct_label_metric_ball_repulsion.md](observation_distinct_label_metric_ball_repulsion.md) | Metric Ball Repulsion and Distinct Label Property for Candidate MUB Vectors. Sections include Statement, Evidence, Implications, Claim Hygiene Summary. |
+| [observation_frobenius_displacement_taylor_remainder_dominance.md](observation_frobenius_displacement_taylor_remainder_dominance.md) | Frobenius Displacement Inflation and Taylor Remainder Dominance in Stage B Dual Separation. Sections include Statement, Evidence, Implications, Caveats, Claim Hygiene Summary. |
+| [observation_haagerup_dephased_minus_one_rows.md](observation_haagerup_dephased_minus_one_rows.md) | Haagerup Complex Hadamard Matrix Dephased Row Sign Multiplicity. Sections include Statement, Evidence, Implications, Claim Hygiene Summary. |
+| [observation_karlsson_ansatz_minus_one_rows.md](observation_karlsson_ansatz_minus_one_rows.md) | Karlsson Affine Family Minus-One Row Multiplicity and Invariant Vanishing. Sections include Statement, Evidence, Implications, Claim Hygiene Summary. |
+| [observation_permuted_hadamard_breaks_balance_sum.md](observation_permuted_hadamard_breaks_balance_sum.md) | Row Permutations in Hadamard Equivalence Orbits Break Transition Balance Identities. Sections include Statement, Evidence, Implications, Caveats. |
+| [observation_phase_ball_atlas_hausdorff_measure_deficit.md](observation_phase_ball_atlas_hausdorff_measure_deficit.md) | Geometric Measure Deficit of the 22,379 Phase Ball Atlas on Continuous Hadamard Submanifolds. Sections include Statement, Evidence, Implications, Claim Hygiene Summary. |
+| [observation_puiseux_chain_rule_zero_derivative.md](observation_puiseux_chain_rule_zero_derivative.md) | Vanishing Derivative Artifact in Cusp Puiseux Reparameterization. Sections include Statement, Evidence, Implications, Caveats. |
+| [observation_quadratic_origin_jacobian_degeneracy.md](observation_quadratic_origin_jacobian_degeneracy.md) | Jacobian Degeneracies and Gauge Nullspace Obstructions in Lifted Quadratic MUB Formulations. Sections include Statement, Evidence, Implications, Caveats. |
+| [observation_quartic_overlap_secant_failure.md](observation_quartic_overlap_secant_failure.md) | Secant Remainder Breakdown for Degree-4 Two-Basis Overlap Polynomials. Sections include Statement, Evidence, Implications, Caveats. |
+| [observation_rational_torus_diophantine_obstruction.md](observation_rational_torus_diophantine_obstruction.md) | Rational Torus Diophantine Obstruction to Circle Transition Centers. Sections include Statement, Evidence, Implications, Claim Hygiene Summary. |
+| [observation_stage_c_lloyd_clustering_corner_leakage.md](observation_stage_c_lloyd_clustering_corner_leakage.md) | Stage C Multi-Bin Lloyd Clustering Corner Leakage. Sections include Statement, Evidence, Implications, Claim Hygiene Summary. |
+| [observation_tao_matrix_fails_conjecture2_slice.md](observation_tao_matrix_fails_conjecture2_slice.md) | Tao Matrix Obstruction to Conjecture 2 Hadamard Slice Reduction. Sections include Statement, Evidence, Implications, Caveats. |
+| [openai_bridge_definition_check.md](openai_bridge_definition_check.md) | Symbol-by-Symbol Definition Check: lean4/MubOpenAIBridge.lean Against Upstream openai/math. Sections include 1. Executive Summary & Claim Hygiene, Claim Hygiene Summary, 2. Upstream Files Inspected at Commit… |
+| [openai_mub6_le5_external_import.md](openai_mub6_le5_external_import.md) | OpenAI's kernel-checked bound N(6) &lt;= 5: recorded as an external, imported theorem. Sections include 1. The imported statement, 2. Why it is not vendored or built here, 3. What this repository does with it, 4. External context (not imported). |
+| [reference_brierley_weigert2010_mub_ceilings.md](reference_brierley_weigert2010_mub_ceilings.md) | Brierley-Weigert MUB Extension Ceilings for Dimension Six. Sections include Bibliographic Info, Key Result, Hypotheses / Conditions, How It Applies, Caveats. |
+| [reference_jaming2010_fourier_dita.md](reference_jaming2010_fourier_dita.md) | Fourier-Dita Family MUB Quartet Exclusion (Jaming et al. 2010). Sections include Bibliographic Info, Key Result, Hypotheses / Conditions, How It Applies, Caveats. |
+| [reference_matolcsi2025_conjecture2.md](reference_matolcsi2025_conjecture2.md) | Laurent Monomial Vanishing and MUB Conjectures (Matolcsi et al. 2025). Sections include Bibliographic Info, Key Result, Hypotheses / Conditions, How It Applies, Caveats. |
+| [reference_szollosi2010_two_circulant.md](reference_szollosi2010_two_circulant.md) | Szöllősi Two-Circulant Complex Hadamard Matrix Construction (Szöllősi 2010). Sections include Bibliographic Info, Key Result, Hypotheses / Conditions, How It Applies, Caveats. |
+| [theorem_exact_polar_kernel_isometry.md](theorem_exact_polar_kernel_isometry.md) | Exact Polar Kernel Isometry for (2+4) Block Completions. Sections include Statement, Proof, Hypotheses / Conditions, How It Applies, Caveats. |
+| [theorem_first_row_gauge_balance_conservation.md](theorem_first_row_gauge_balance_conservation.md) | First-Row Column Gauge and Transition Balance Conservation. Sections include Statement, Proof, Hypotheses / Conditions, How It Applies, Caveats. |
+| [theorem_mub6_lower_bound_kronecker_construction.md](theorem_mub6_lower_bound_kronecker_construction.md) | Constructive Lower Bound N(6) &gt;= 3 via Kronecker Products. Sections include Statement, Proof, Hypotheses / Conditions, How It Applies, Caveats. |
+| [theorem_mub_projector_gram_spectrum.md](theorem_mub_projector_gram_spectrum.md) | Positive Semidefiniteness and Spectrum of the 24x24 MUB Quartet Projector Gram Matrix. Sections include Statement, Proof, Hypotheses / Conditions, How It Applies, Caveats. |
+| [theorem_polar_deficit_trace_bound.md](theorem_polar_deficit_trace_bound.md) | Polar Deficit Trace Bound and Polar Factor Contraction for (2+4) Block Completions. Sections include Statement, Proof, Hypotheses / Conditions, How It Applies, Caveats. |
+| [theorem_quadratic_midpoint_secant_identity.md](theorem_quadratic_midpoint_secant_identity.md) | Exact Quadratic Midpoint Secant Identity and Rectangular Enclosure. Sections include Statement, Proof, Hypotheses / Conditions, How It Applies, Caveats. |
+| [theorem_qubit_odd_parity_laurent_vanishing.md](theorem_qubit_odd_parity_laurent_vanishing.md) | Qubit Odd-Parity Laurent Monomial Vanishing for Tensor-Product MUB Transitions. Sections include Statement, Proof, Hypotheses / Conditions, How It Applies, Caveats. |
+| [theorem_six_chart_transition_pigeonhole_cover.md](theorem_six_chart_transition_pigeonhole_cover.md) | Six-Chart Transition Pigeonhole Cover for Gauged MUB Candidates. Sections include Statement, Proof, Hypotheses / Conditions, How It Applies, Caveats. |
+| [theorem_two_circulant_parity_pairing.md](theorem_two_circulant_parity_pairing.md) | Two-Circulant Parity Pairing and Laurent Monomial Cancellation. Sections include Statement, Proof, Hypotheses / Conditions, How It Applies, Caveats. |
 
-### mub6/research
-
-| Source | Contents |
-| --- | --- |
-| [balanced_coefficients_20261011.md](../mub6/research/balanced_coefficients_20261011.md) | Exact coefficients for the 320-coordinate quartet model. Sections include Formal connection, Export and density evidence, Falsification checks and search consequence, Closure at the user request. |
-| [balanced_reduction_20261011.md](../mub6/research/balanced_reduction_20261011.md) | Global affine reduction to 320 real coordinates. Sections include Completion formula and coverage, Polynomial semantics and bounds, Evidence and next obligation. |
-| [bounded_export_20261011.md](../mub6/research/bounded_export_20261011.md) | Complete numbered coefficient system for the bounded quartet problem. Sections include Checked coverage and polynomial semantics, Native artifact and its boundary, Subsequent positive-factor cancellation. |
-| [bounded_expressions_20261011.md](../mub6/research/bounded_expressions_20261011.md) | Bounded quartet expression semantics, degree and coefficient expansion. Sections include Checked expression semantics, Degree bounds, Finite coefficient representation, Verification and remaining obligation, Subsequent numbered coefficient… |
-| [bounded_polynomials_20261011.md](../mub6/research/bounded_polynomials_20261011.md) | Bounded quartet coordinates and rational polynomial semantics. Sections include Exact coordinate domain, Polynomial carrier and equations, Verification and limits. |
-| [bounded_quartet_equations_20261011.md](../mub6/research/bounded_quartet_equations_20261011.md) | Bounded reconstruction and division-free quartet equations. Sections include Exact coverage by a bounded block chart, Removing the inverse without admitting singular solutions, Coordinates, verification and remaining work. |
-| [derivation_20261011.md](../mub6/research/derivation_20261011.md) | MUB6 derivation checkpoint, 2026-10-11. Sections include What changed mathematically, Dependency graph, Sources and scope corrections, Operational recommendation, Immediate continuation. |
-| [finite_corner_and_minor_20261011.md](../mub6/research/finite_corner_and_minor_20261011.md) | Finite-corner audit and a quantitative minor bound. Sections include 1. The external coverage theorem has passed replay, 2. The concrete quartet bridge has passed replay, 3. Canonical quantitative bounds, 4. Strategic consequences and next… |
-| [mu_factor_cancellation_20261011.md](../mub6/research/mu_factor_cancellation_20261011.md) | Positive determinant factor cancellation in 36 MU equations. Sections include Polynomial identity and domain, Coefficient replacement artifact, Replay and remaining obligation. |
-| [mub6.md](../mub6/research/mub6.md) | MUB(6) — Mathematical Foundations, Orbit Classification, and Gluing Obstructions. Sections include 1. Introduction and Problem Formulation, 2. Equivalence to Complex Hadamard Matrices, 3. Extension Curvature and the Non-Extendibility… |
-| [mub6_frontier_synthesis.md](../mub6/research/mub6_frontier_synthesis.md) | Frontier diagnostics and outstanding proof obligations. Sections include Supported scope, Certification boundary, Formal interfaces, Replay, Open obligations. |
-| [mub6_gap_registry.json](../mub6/research/mub6_gap_registry.json) | Recorded data. Fields include schema_version, firewall, authority_effect, gap_id_scope, last_updated, active_front, gaps, open_residuals, literature_landscape. |
-| [mub6_review_and_next_derivation.md](../mub6/research/mub6_review_and_next_derivation.md) | MUB(6) review on main and the next derivation. Sections include 1. Where the problem stands, 2. The 2026-10-15 status changes and what they rest on, 3. The next derivation, 4. The omega_mub crate, 5. Envelope. |
-| [mub6_roadmap.md](../mub6/research/mub6_roadmap.md) | MUB(6) Strategic Research Roadmap & Decisive Bifurcation Analysis. Sections include 1. Discharged Milestones & Certified Interfaces, 2. Active Prioritized Queue: Next Research Horizon, 3. Decisive Bifurcation: Regional Obstruction (Branch A)… |
-| [next_five_derivations_20261015.md](../mub6/research/next_five_derivations_20261015.md) | Five derivations toward MUB(6) = 3. Sections include Starting evidence, Derivation 1 — Family identification and the common-ray reduction, Derivation 2 — From the sample solutions to an open exclusion region, Derivation 3 — Complete family… |
-| [prompt05_campaign_checks.md](../mub6/research/prompt05_campaign_checks.md) | Prompt 05 campaign: claims checked in Rust. Sections include Code and rerun, Next step B-0.1 and B-0.2, Statuses, The walls, What needs the owner's machine. |
-| [quadratic_coefficients_20261011.md](../mub6/research/quadratic_coefficients_20261011.md) | Exact coefficients for the full quadratic lift. Sections include Defined coefficients and numbering, Native replay and literal table, Replay. |
-| [quadratic_compatibility_20261011.md](../mub6/research/quadratic_compatibility_20261011.md) | Transition compatibility and a regional exclusion. Sections include Matrix and polynomial consequences, A quantitative exclusion criterion, Native replay. |
-| [quadratic_lift_20261011.md](../mub6/research/quadratic_lift_20261011.md) | Full matrix and transition lift for the quartet problem. Sections include Coordinates and equations, Coverage, soundness and degree, Validation and next obligation. |
-| [quadratic_native_20261011.md](../mub6/research/quadratic_native_20261011.md) | Exact inspection and a smaller box for the quadratic lift. Sections include What the contractor does, Independent formal bound, Replay and limits. |
-| [subgap_r7_adversarial_audit_note.md](../mub6/research/subgap_r7_adversarial_audit_note.md) | Adversarial Reality Audit: Subgap R7 (ENC-1147 Singular Segre Positivstellensatz). Sections include 1. Executive Summary & The Nocebo Challenge, 2. Anatomy of the Candidate Algebraic Identity, 3. The Adversarial Variety Evaluation, 4. Why… |
-| [subgap_r7_genuine_separation_specification.md](../mub6/research/subgap_r7_genuine_separation_specification.md) | Subgap R7 Authentic Semi-Algebraic Separation Specification. Sections include Non-Tautological Positivstellensatz Refutation on the Singular Segre Locus, 1. Executive Summary & Defect of Candidate Tautologies, 2. Coordinates and the Defining… |
-| [superseded_notice.md](../mub6/research/superseded_notice.md) | Superseded research statements. Sections include Withdrawn statements, What this notice does not do, Correction notes added in place (2026-10-21). |
-| [transport_and_syzygy_20261011.md](../mub6/research/transport_and_syzygy_20261011.md) | Concrete transport and gauge syzygies. Sections include Concrete transport, Exact balance identities, Tao semantic bridge and nonextension source, Pinned classification audit, Remaining decisive obligation. |
-
-### mub6/research/five_derivations_20261015
+### documentation/research
 
 | Source | Contents |
 | --- | --- |
-| [derivations.md](../mub6/research/five_derivations_20261015/derivations.md) | Five derivations: execution on 2026-10-15. Sections include 1. Family transport and concrete rays, 2. Exact special-point replay and local continuation, 3. The whole phase base and its boundary, 4. Laurent cancellation and orientation, 5… |
-| [execution_receipt.json](../mub6/research/five_derivations_20261015/execution_receipt.json) | Recorded data. Fields include status, base_commit, lean_toolchain, lean_build, python_tests, lint, symbolic_receipt_sha256, special_replay_sha256, special_pair_gap_strict_lower_bound. |
-| [generic_replay.json](../mub6/research/five_derivations_20261015/generic_replay.json) | Recorded data. Fields include status, point, parameter_point, roots_count, roots, system. |
-| [replay_rur.py](../mub6/research/five_derivations_20261015/replay_rur.py) | Check a supplied RUR, isolate its real roots, and enclose common-ray pairs. |
-| [special_replay.json](../mub6/research/five_derivations_20261015/special_replay.json) | Recorded data. Fields include status, rur, sturm_counts, real_solutions, groups, jacobians, sources, checker_sha256, python_flint_version. |
-| [symbolic_receipt.json](../mub6/research/five_derivations_20261015/symbolic_receipt.json) | specified symbolic identities and three explicit bases |
-| [test_rur.py](../mub6/research/five_derivations_20261015/test_rur.py) | Mutation controls for the RUR's soundness and separating-form checks. |
-| [test_symbolic.py](../mub6/research/five_derivations_20261015/test_symbolic.py) | Focused negative controls for the symbolic derivation checker. |
-| [verify_symbolic.py](../mub6/research/five_derivations_20261015/verify_symbolic.py) | Replay exact identities used in the five MUB(6) derivations. |
+| [balanced_coefficients_20261011.md](research/balanced_coefficients_20261011.md) | Exact coefficients for the 320-coordinate quartet model. Sections include Formal connection, Export and density evidence, Falsification checks and search consequence, Closure at the user request. |
+| [balanced_reduction_20261011.md](research/balanced_reduction_20261011.md) | Global affine reduction to 320 real coordinates. Sections include Completion formula and coverage, Polynomial semantics and bounds, Evidence and next obligation. |
+| [bounded_export_20261011.md](research/bounded_export_20261011.md) | Complete numbered coefficient system for the bounded quartet problem. Sections include Checked coverage and polynomial semantics, Native artifact and its boundary, Subsequent positive-factor cancellation. |
+| [bounded_expressions_20261011.md](research/bounded_expressions_20261011.md) | Bounded quartet expression semantics, degree and coefficient expansion. Sections include Checked expression semantics, Degree bounds, Finite coefficient representation, Verification and remaining obligation, Subsequent numbered coefficient… |
+| [bounded_polynomials_20261011.md](research/bounded_polynomials_20261011.md) | Bounded quartet coordinates and rational polynomial semantics. Sections include Exact coordinate domain, Polynomial carrier and equations, Verification and limits. |
+| [bounded_quartet_equations_20261011.md](research/bounded_quartet_equations_20261011.md) | Bounded reconstruction and division-free quartet equations. Sections include Exact coverage by a bounded block chart, Removing the inverse without admitting singular solutions, Coordinates, verification and remaining work. |
+| [derivation_20261011.md](research/derivation_20261011.md) | MUB6 derivation checkpoint, 2026-10-11. Sections include What changed mathematically, Dependency graph, Sources and scope corrections, Operational recommendation, Immediate continuation. |
+| [finite_corner_and_minor_20261011.md](research/finite_corner_and_minor_20261011.md) | Finite-corner audit and a quantitative minor bound. Sections include 1. The external coverage theorem has passed replay, 2. The concrete quartet bridge has passed replay, 3. Canonical quantitative bounds, 4. Strategic consequences and next… |
+| [mu_factor_cancellation_20261011.md](research/mu_factor_cancellation_20261011.md) | Positive determinant factor cancellation in 36 MU equations. Sections include Polynomial identity and domain, Coefficient replacement artifact, Replay and remaining obligation. |
+| [mub6.md](research/mub6.md) | MUB(6) — Mathematical Foundations, Orbit Classification, and Gluing Obstructions. Sections include 1. Introduction and Problem Formulation, 2. Equivalence to Complex Hadamard Matrices, 3. Extension Curvature and the Non-Extendibility… |
+| [mub6_frontier_synthesis.md](research/mub6_frontier_synthesis.md) | Frontier diagnostics and outstanding proof obligations. Sections include Supported scope, Certification boundary, Formal interfaces, Replay, Open obligations. |
+| [mub6_gap_registry.json](research/mub6_gap_registry.json) | Recorded data. Fields include schema_version, firewall, authority_effect, gap_id_scope, last_updated, active_front, gaps, open_residuals, literature_landscape. |
+| [mub6_review_and_next_derivation.md](research/mub6_review_and_next_derivation.md) | MUB(6) review on main and the next derivation. Sections include 1. Where the problem stands, 2. The 2026-10-15 status changes and what they rest on, 3. The next derivation, 4. The omega_mub crate, 5. Envelope. |
+| [mub6_roadmap.md](research/mub6_roadmap.md) | MUB(6) Strategic Research Roadmap & Decisive Bifurcation Analysis. Sections include 1. Discharged Milestones & Certified Interfaces, 2. Active Prioritized Queue: Next Research Horizon, 3. Decisive Bifurcation: Regional Obstruction (Branch A)… |
+| [next_five_derivations_20261015.md](research/next_five_derivations_20261015.md) | Five derivations toward MUB(6) = 3. Sections include Starting evidence, Derivation 1 — Family identification and the common-ray reduction, Derivation 2 — From the sample solutions to an open exclusion region, Derivation 3 — Complete family… |
+| [prompt05_campaign_checks.md](research/prompt05_campaign_checks.md) | Prompt 05 campaign: claims checked in Rust. Sections include Code and rerun, Next step B-0.1 and B-0.2, Statuses, The walls, What needs the owner's machine. |
+| [quadratic_coefficients_20261011.md](research/quadratic_coefficients_20261011.md) | Exact coefficients for the full quadratic lift. Sections include Defined coefficients and numbering, Native replay and literal table, Replay. |
+| [quadratic_compatibility_20261011.md](research/quadratic_compatibility_20261011.md) | Transition compatibility and a regional exclusion. Sections include Matrix and polynomial consequences, A quantitative exclusion criterion, Native replay. |
+| [quadratic_lift_20261011.md](research/quadratic_lift_20261011.md) | Full matrix and transition lift for the quartet problem. Sections include Coordinates and equations, Coverage, soundness and degree, Validation and next obligation. |
+| [quadratic_native_20261011.md](research/quadratic_native_20261011.md) | Exact inspection and a smaller box for the quadratic lift. Sections include What the contractor does, Independent formal bound, Replay and limits. |
+| [subgap_r7_adversarial_audit_note.md](research/subgap_r7_adversarial_audit_note.md) | Adversarial Reality Audit: Subgap R7 (ENC-1147 Singular Segre Positivstellensatz). Sections include 1. Executive Summary & The Nocebo Challenge, 2. Anatomy of the Candidate Algebraic Identity, 3. The Adversarial Variety Evaluation, 4. Why… |
+| [subgap_r7_genuine_separation_specification.md](research/subgap_r7_genuine_separation_specification.md) | Subgap R7 Authentic Semi-Algebraic Separation Specification. Sections include Non-Tautological Positivstellensatz Refutation on the Singular Segre Locus, 1. Executive Summary & Defect of Candidate Tautologies, 2. Coordinates and the Defining… |
+| [superseded_notice.md](research/superseded_notice.md) | Superseded research statements. Sections include Withdrawn statements, What this notice does not do, Correction notes added in place (2026-10-21). |
+| [transport_and_syzygy_20261011.md](research/transport_and_syzygy_20261011.md) | Concrete transport and gauge syzygies. Sections include Concrete transport, Exact balance identities, Tao semantic bridge and nonextension source, Pinned classification audit, Remaining decisive obligation. |
 
-### mub6/research/g1_foundation
-
-| Source | Contents |
-| --- | --- |
-| [branch_elimination_receipt.md](../mub6/research/g1_foundation/branch_elimination_receipt.md) | Branch Elimination & Case Coverage Receipt: Target C2. Sections include 1. Executive Summary, 2. Formal Branch Ledger Table, 3. Exact Mathematical Certificates, 3.1 Annihilated Entry Nullstellensatz Identity, 3.2 All-Ones Row Orthogonality… |
-| [case_ledger.json](../mub6/research/g1_foundation/case_ledger.json) | omega.mub.g1_case_ledger.v1. Fields include schema, generated_at, authority_effect, firewall_line, target, coordinate_system, master_routing_theorem, branches, verification_summary. |
-| [catalog_crosswalk.md](../mub6/research/g1_foundation/catalog_crosswalk.md) | Complex Hadamard Dimension 6 Catalog Crosswalk. Sections include 1. Executive Summary, 2. Catalog Crosswalk Matrix, 3. Detailed Crosswalk Analysis, 3.1 The Beauchamp–Nicoară Scope Error, 3.2 The Missing Higher-Dimensional Families ($X_6$ and… |
-| [classification_manifest.json](../mub6/research/g1_foundation/classification_manifest.json) | omega.mub.g1_classification_manifest.v1. Fields include schema, generated_at, authority_effect, firewall_line, claim_status, target, moduli_components, eliminated_subvarieties, theorems. |
-| [foundation_receipt.md](../mub6/research/g1_foundation/foundation_receipt.md) | Scoped Foundation Receipt & Bridge Synthesis (Prompt 09). Sections include 1. Executive Summary & Foundation Scope, 1.1 Foundation Deliverables Released in this Pass, 1.2 Explicit Global Classification Status: OPEN, 2. Independent Build and… |
-| [g1_elimination_receipt.md](../mub6/research/g1_foundation/g1_elimination_receipt.md) | Master Classification & Premise G1 Elimination Receipt: Target C3. Sections include 1. Executive Summary, 2. Certified Moduli Components, 3. Discharged & Eliminated Subvarieties, 4. Formal Theorems & Axiom Footprint, 5. Claim Hygiene &… |
-| [polynomial_manifest.json](../mub6/research/g1_foundation/polynomial_manifest.json) | Recorded data. Fields include meta, variable_order, variable_order_hash, monomial_order, monomial_order_hash, coefficient_hash, equations, content_hash, overall_sha256. |
-| [premise_ledger.json](../mub6/research/g1_foundation/premise_ledger.json) | Recorded data. Fields include $schema, title, metadata, premises. |
-| [rejection_suite_receipt.json](../mub6/research/g1_foundation/rejection_suite_receipt.json) | Recorded data. Fields include results, hashes. |
-| [reuse_audit.md](../mub6/research/g1_foundation/reuse_audit.md) | Upstream Reuse Audit Report: all_hadamard_matrices_in_dimension_six. Sections include 1. Executive Summary and Primary Audit Outcomes, Explicit Tri-Fold Determination, 2. Pinned Upstream Specification & Environment, 2.1 Git Ingest & Commit… |
-| [target_audit.md](../mub6/research/g1_foundation/target_audit.md) | Target and Premise Audit Report: MUB(6) G1 and Moduli Foundations. Sections include 1. Environment and File Hash Integrity, 1.1 Repository State, 1.2 Cryptographic Digests (SHA-256), 2. Type and Constructor Audit: Syntactic vs Concrete… |
-
-### mub6/research/szollosi_vectors
-
-| Source | Contents |
-| --- | --- |
-| [README.md](../mub6/research/szollosi_vectors/README.md) | Vectors unbiased to I and a Szöllősi matrix: exact computations (2026-10-15). Sections include Setup, Method, Result at (x, y, u, v) = (1, −1, 1, i), Result at a generic point, Controls, Reproduce. |
-
-### mub6/research/szollosi_vectors/generic_point
+### documentation/research/five_derivations_20261015
 
 | Source | Contents |
 | --- | --- |
-| [clique_check.txt](../mub6/research/szollosi_vectors/generic_point/clique_check.txt) | Warning: new maximum stack size = 2000003072 (1907.352 Mbytes). clique 1: 15 pairs exactly orthogonal: 1 clique 2: 15 pairs exactly orthogonal: 1 |
-| [pt2.ms](../mub6/research/szollosi_vectors/generic_point/pt2.ms) | Source artifact in mub6/research/szollosi_vectors/generic_point. |
-| [pt2_approx.txt](../mub6/research/szollosi_vectors/generic_point/pt2_approx.txt) | Source artifact in mub6/research/szollosi_vectors/generic_point. |
-| [pt2_cert.json](../mub6/research/szollosi_vectors/generic_point/pt2_cert.json) | Recorded data. Fields include nreal_per_factor, factor_degrees, sols. |
-| [pt2_certgraph.json](../mub6/research/szollosi_vectors/generic_point/pt2_certgraph.json) | Recorded data. Fields include groups. |
-| [pt2_check.json](../mub6/research/szollosi_vectors/generic_point/pt2_check.json) | Recorded data. Fields include deg, subst_ok, factor_degrees. |
-| [pt2_clq.gp](../mub6/research/szollosi_vectors/generic_point/pt2_clq.gp) | Source artifact in mub6/research/szollosi_vectors/generic_point. |
+| [derivations.md](research/five_derivations_20261015/derivations.md) | Five derivations: execution on 2026-10-15. Sections include 1. Family transport and concrete rays, 2. Exact special-point replay and local continuation, 3. The whole phase base and its boundary, 4. Laurent cancellation and orientation, 5… |
+| [execution_receipt.json](research/five_derivations_20261015/execution_receipt.json) | Recorded data. Fields include status, base_commit, lean_toolchain, lean_build, python_tests, lint, symbolic_receipt_sha256, special_replay_sha256, special_pair_gap_strict_lower_bound. |
+| [generic_replay.json](research/five_derivations_20261015/generic_replay.json) | Recorded data. Fields include status, point, parameter_point, roots_count, roots, system. |
+| [replay_rur.py](research/five_derivations_20261015/replay_rur.py) | Check a supplied RUR, isolate its real roots, and enclose common-ray pairs. |
+| [special_replay.json](research/five_derivations_20261015/special_replay.json) | Recorded data. Fields include status, rur, sturm_counts, real_solutions, groups, jacobians, sources, checker_sha256, python_flint_version. |
+| [symbolic_receipt.json](research/five_derivations_20261015/symbolic_receipt.json) | specified symbolic identities and three explicit bases |
+| [test_rur.py](research/five_derivations_20261015/test_rur.py) | Mutation controls for the RUR's soundness and separating-form checks. |
+| [test_symbolic.py](research/five_derivations_20261015/test_symbolic.py) | Focused negative controls for the symbolic derivation checker. |
+| [verify_symbolic.py](research/five_derivations_20261015/verify_symbolic.py) | Replay exact identities used in the five MUB(6) derivations. |
 
-### mub6/research/szollosi_vectors/scripts
-
-| Source | Contents |
-| --- | --- |
-| [analyse.py](../mub6/research/szollosi_vectors/scripts/analyse.py) | Exact graph analysis from the GP status file: 0 orthogonal, 1 unbiased, 2 neither. |
-| [certgraph.py](../mub6/research/szollosi_vectors/scripts/certgraph.py) | Ball-arithmetic orthogonality / unbiasedness graph from certroots.py output. A pair is certified not orthogonal when Re or Im of &lt;v,v'&gt; excludes 0, and certified not unbiased when \|&lt;v,v'&gt;\|^2 - 6 excludes 0. Pairs whose balls contain 0 are… |
-| [certroots.py](../mub6/research/szollosi_vectors/scripts/certroots.py) | Certified real solutions from an msolve rational parametrization, independent of msolve's own boxes. Real roots of each exact factor of ELIM: isolated by FLINT (arb_fmpz_poly_complex_roots), refined by Newton in ball arithmetic, then… |
-| [clique_exact.gp](../mub6/research/szollosi_vectors/scripts/clique_exact.gp) | Source artifact in mub6/research/szollosi_vectors/scripts. |
-| [clique_prep.py](../mub6/research/szollosi_vectors/scripts/clique_prep.py) | For the candidate cliques of certgraph.py, write a small GP file: the factors holding their rays, the coordinates reduced exactly to Q\[A\]/f (x_i = -NUM_i/(c_i DER) mod f), and each ray's (factor, root index). Usage: clique_prep.py output.par… |
-| [eqs2gp.py](../mub6/research/szollosi_vectors/scripts/eqs2gp.py) | Python replay or fixture. |
-| [exactcheck.py](../mub6/research/szollosi_vectors/scripts/exactcheck.py) | Exact checks on an msolve rational parametrization with python-flint: every root of the eliminating polynomial gives a solution of the input system (checked modulo ELIM), ELIM is squarefree, DER is invertible modulo ELIM, and the factor… |
-| [gen.py](../mub6/research/szollosi_vectors/scripts/gen.py) | Write the msolve input for M(H): unit vectors v (v_0=1) unbiased to the columns of H. Real coordinates v_j = a_j + i b_j (j=1..5). Entries of H may contain the complex unknowns U=(au+i bu), W=(aw+i bw) (unit roots of a cubic) when a point of… |
-| [gen_pt2.py](../mub6/research/szollosi_vectors/scripts/gen_pt2.py) | Exact system for M(S) at x=(-8-15i)/17, y=(56-33i)/65, u=(3+4i)/5 (all Gaussian rational). v and w=1/(uv) are the other two unit roots of t^3 - d t^2 + conj(d) t - 1, d=-phi(x,y); they satisfy w^2+(u-d)w+(u^2-du+conj d)=0. Unknown w=aw+i*bw… |
-| [graph.gp](../mub6/research/szollosi_vectors/scripts/graph.gp) | Source artifact in mub6/research/szollosi_vectors/scripts. |
-| [mksing.py](../mub6/research/szollosi_vectors/scripts/mksing.py) | Python replay or fixture. |
-| [param.py](../mub6/research/szollosi_vectors/scripts/param.py) | Python routines include load_param. |
-| [parse.py](../mub6/research/szollosi_vectors/scripts/parse.py) | Python routines include load. |
-| [roots.gp](../mub6/research/szollosi_vectors/scripts/roots.gp) | Source artifact in mub6/research/szollosi_vectors/scripts. |
-| [search6.py](../mub6/research/szollosi_vectors/scripts/search6.py) | Points of D with x, y, u in Q(i): u a Gaussian-rational root of t^3 - d t^2 + conj(d) t - 1. |
-| [tailsols.py](../mub6/research/szollosi_vectors/scripts/tailsols.py) | Extract the real-solution boxes (last top-level element) of an msolve output without parsing the rest. |
-| [togp.py](../mub6/research/szollosi_vectors/scripts/togp.py) | Write a gp data file from an msolve parametrization: elim, der, nums, lin. |
-
-### mub6/research/szollosi_vectors/special_1_m1_1_i
+### documentation/research/g1_foundation
 
 | Source | Contents |
 | --- | --- |
-| [clique_check.txt](../mub6/research/szollosi_vectors/special_1_m1_1_i/clique_check.txt) | Warning: new maximum stack size = 2000003072 (1907.352 Mbytes). clique 1: 15 pairs exactly orthogonal: 1 clique 2: 15 pairs exactly orthogonal: 1 clique 3: 15 pairs exactly orthogonal: 1 clique 4: 15 pairs exactly orthogonal: 1 |
-| [control_fake_clique.gp](../mub6/research/szollosi_vectors/special_1_m1_1_i/control_fake_clique.gp) | Source artifact in mub6/research/szollosi_vectors/special_1_m1_1_i. |
-| [control_fake_clique.txt](../mub6/research/szollosi_vectors/special_1_m1_1_i/control_fake_clique.txt) | Warning: new maximum stack size = 2000003072 (1907.352 Mbytes). pair 16 not zero: -0.89442719099991587856366946749251049418 -1.7888543819998317571273389349850209884 pair 36 not zero: -0.45897258491721281241485175430172290014… |
-| [special.ms](../mub6/research/szollosi_vectors/special_1_m1_1_i/special.ms) | Source artifact in mub6/research/szollosi_vectors/special_1_m1_1_i. |
-| [special.par](../mub6/research/szollosi_vectors/special_1_m1_1_i/special.par) | Source artifact in mub6/research/szollosi_vectors/special_1_m1_1_i. |
-| [special_approx.txt](../mub6/research/szollosi_vectors/special_1_m1_1_i/special_approx.txt) | Source artifact in mub6/research/szollosi_vectors/special_1_m1_1_i. |
-| [special_cert.json](../mub6/research/szollosi_vectors/special_1_m1_1_i/special_cert.json) | Recorded data. Fields include nreal_per_factor, factor_degrees, sols. |
-| [special_certgraph.json](../mub6/research/szollosi_vectors/special_1_m1_1_i/special_certgraph.json) | Recorded data. Fields include groups. |
-| [special_check.json](../mub6/research/szollosi_vectors/special_1_m1_1_i/special_check.json) | Recorded data. Fields include deg, subst_ok, factor_degrees. |
-| [special_result.json](../mub6/research/szollosi_vectors/special_1_m1_1_i/special_result.json) | Recorded data. Fields include rays, orth, bases, mub_pairs. |
+| [branch_elimination_receipt.md](research/g1_foundation/branch_elimination_receipt.md) | Branch Elimination & Case Coverage Receipt: Target C2. Sections include 1. Executive Summary, 2. Formal Branch Ledger Table, 3. Exact Mathematical Certificates, 3.1 Annihilated Entry Nullstellensatz Identity, 3.2 All-Ones Row Orthogonality… |
+| [case_ledger.json](research/g1_foundation/case_ledger.json) | omega.mub.g1_case_ledger.v1. Fields include schema, generated_at, authority_effect, firewall_line, target, coordinate_system, master_routing_theorem, branches, verification_summary. |
+| [catalog_crosswalk.md](research/g1_foundation/catalog_crosswalk.md) | Complex Hadamard Dimension 6 Catalog Crosswalk. Sections include 1. Executive Summary, 2. Catalog Crosswalk Matrix, 3. Detailed Crosswalk Analysis, 3.1 The Beauchamp–Nicoară Scope Error, 3.2 The Missing Higher-Dimensional Families ($X_6$ and… |
+| [classification_manifest.json](research/g1_foundation/classification_manifest.json) | omega.mub.g1_classification_manifest.v1. Fields include schema, generated_at, authority_effect, firewall_line, claim_status, target, moduli_components, eliminated_subvarieties, theorems. |
+| [foundation_receipt.md](research/g1_foundation/foundation_receipt.md) | Scoped Foundation Receipt & Bridge Synthesis (Prompt 09). Sections include 1. Executive Summary & Foundation Scope, 1.1 Foundation Deliverables Released in this Pass, 1.2 Explicit Global Classification Status: OPEN, 2. Independent Build and… |
+| [g1_elimination_receipt.md](research/g1_foundation/g1_elimination_receipt.md) | Master Classification & Premise G1 Elimination Receipt: Target C3. Sections include 1. Executive Summary, 2. Certified Moduli Components, 3. Discharged & Eliminated Subvarieties, 4. Formal Theorems & Axiom Footprint, 5. Claim Hygiene &… |
+| [polynomial_manifest.json](research/g1_foundation/polynomial_manifest.json) | Recorded data. Fields include meta, variable_order, variable_order_hash, monomial_order, monomial_order_hash, coefficient_hash, equations, content_hash, overall_sha256. |
+| [premise_ledger.json](research/g1_foundation/premise_ledger.json) | Recorded data. Fields include $schema, title, metadata, premises. |
+| [rejection_suite_receipt.json](research/g1_foundation/rejection_suite_receipt.json) | Recorded data. Fields include results, hashes. |
+| [reuse_audit.md](research/g1_foundation/reuse_audit.md) | Upstream Reuse Audit Report: all_hadamard_matrices_in_dimension_six. Sections include 1. Executive Summary and Primary Audit Outcomes, Explicit Tri-Fold Determination, 2. Pinned Upstream Specification & Environment, 2.1 Git Ingest & Commit… |
+| [target_audit.md](research/g1_foundation/target_audit.md) | Target and Premise Audit Report: MUB(6) G1 and Moduli Foundations. Sections include 1. Environment and File Hash Integrity, 1.1 Repository State, 1.2 Cryptographic Digests (SHA-256), 2. Type and Constructor Audit: Syntactic vs Concrete… |
+
+### documentation/research/szollosi_vectors
+
+| Source | Contents |
+| --- | --- |
+| [README.md](research/szollosi_vectors/README.md) | Vectors unbiased to I and a Szöllősi matrix: exact computations (2026-10-15). Sections include Setup, Method, Result at (x, y, u, v) = (1, −1, 1, i), Result at a generic point, Controls, Reproduce. |
+
+### documentation/research/szollosi_vectors/generic_point
+
+| Source | Contents |
+| --- | --- |
+| [clique_check.txt](research/szollosi_vectors/generic_point/clique_check.txt) | Warning: new maximum stack size = 2000003072 (1907.352 Mbytes). clique 1: 15 pairs exactly orthogonal: 1 clique 2: 15 pairs exactly orthogonal: 1 |
+| [pt2.ms](research/szollosi_vectors/generic_point/pt2.ms) | Source artifact in documentation/research/szollosi_vectors/generic_point. |
+| [pt2_approx.txt](research/szollosi_vectors/generic_point/pt2_approx.txt) | Source artifact in documentation/research/szollosi_vectors/generic_point. |
+| [pt2_cert.json](research/szollosi_vectors/generic_point/pt2_cert.json) | Recorded data. Fields include nreal_per_factor, factor_degrees, sols. |
+| [pt2_certgraph.json](research/szollosi_vectors/generic_point/pt2_certgraph.json) | Recorded data. Fields include groups. |
+| [pt2_check.json](research/szollosi_vectors/generic_point/pt2_check.json) | Recorded data. Fields include deg, subst_ok, factor_degrees. |
+| [pt2_clq.gp](research/szollosi_vectors/generic_point/pt2_clq.gp) | Source artifact in documentation/research/szollosi_vectors/generic_point. |
+
+### documentation/research/szollosi_vectors/scripts
+
+| Source | Contents |
+| --- | --- |
+| [analyse.py](research/szollosi_vectors/scripts/analyse.py) | Exact graph analysis from the GP status file: 0 orthogonal, 1 unbiased, 2 neither. |
+| [certgraph.py](research/szollosi_vectors/scripts/certgraph.py) | Ball-arithmetic orthogonality / unbiasedness graph from certroots.py output. A pair is certified not orthogonal when Re or Im of &lt;v,v'&gt; excludes 0, and certified not unbiased when \|&lt;v,v'&gt;\|^2 - 6 excludes 0. Pairs whose balls contain 0 are… |
+| [certroots.py](research/szollosi_vectors/scripts/certroots.py) | Certified real solutions from an msolve rational parametrization, independent of msolve's own boxes. Real roots of each exact factor of ELIM: isolated by FLINT (arb_fmpz_poly_complex_roots), refined by Newton in ball arithmetic, then… |
+| [clique_exact.gp](research/szollosi_vectors/scripts/clique_exact.gp) | Source artifact in documentation/research/szollosi_vectors/scripts. |
+| [clique_prep.py](research/szollosi_vectors/scripts/clique_prep.py) | For the candidate cliques of certgraph.py, write a small GP file: the factors holding their rays, the coordinates reduced exactly to Q\[A\]/f (x_i = -NUM_i/(c_i DER) mod f), and each ray's (factor, root index). Usage: clique_prep.py output.par… |
+| [eqs2gp.py](research/szollosi_vectors/scripts/eqs2gp.py) | Python replay or fixture. |
+| [exactcheck.py](research/szollosi_vectors/scripts/exactcheck.py) | Exact checks on an msolve rational parametrization with python-flint: every root of the eliminating polynomial gives a solution of the input system (checked modulo ELIM), ELIM is squarefree, DER is invertible modulo ELIM, and the factor… |
+| [gen.py](research/szollosi_vectors/scripts/gen.py) | Write the msolve input for M(H): unit vectors v (v_0=1) unbiased to the columns of H. Real coordinates v_j = a_j + i b_j (j=1..5). Entries of H may contain the complex unknowns U=(au+i bu), W=(aw+i bw) (unit roots of a cubic) when a point of… |
+| [gen_pt2.py](research/szollosi_vectors/scripts/gen_pt2.py) | Exact system for M(S) at x=(-8-15i)/17, y=(56-33i)/65, u=(3+4i)/5 (all Gaussian rational). v and w=1/(uv) are the other two unit roots of t^3 - d t^2 + conj(d) t - 1, d=-phi(x,y); they satisfy w^2+(u-d)w+(u^2-du+conj d)=0. Unknown w=aw+i*bw… |
+| [graph.gp](research/szollosi_vectors/scripts/graph.gp) | Source artifact in documentation/research/szollosi_vectors/scripts. |
+| [mksing.py](research/szollosi_vectors/scripts/mksing.py) | Python replay or fixture. |
+| [param.py](research/szollosi_vectors/scripts/param.py) | Python routines include load_param. |
+| [parse.py](research/szollosi_vectors/scripts/parse.py) | Python routines include load. |
+| [roots.gp](research/szollosi_vectors/scripts/roots.gp) | Source artifact in documentation/research/szollosi_vectors/scripts. |
+| [search6.py](research/szollosi_vectors/scripts/search6.py) | Points of D with x, y, u in Q(i): u a Gaussian-rational root of t^3 - d t^2 + conj(d) t - 1. |
+| [tailsols.py](research/szollosi_vectors/scripts/tailsols.py) | Extract the real-solution boxes (last top-level element) of an msolve output without parsing the rest. |
+| [togp.py](research/szollosi_vectors/scripts/togp.py) | Write a gp data file from an msolve parametrization: elim, der, nums, lin. |
+
+### documentation/research/szollosi_vectors/special_1_m1_1_i
+
+| Source | Contents |
+| --- | --- |
+| [clique_check.txt](research/szollosi_vectors/special_1_m1_1_i/clique_check.txt) | Warning: new maximum stack size = 2000003072 (1907.352 Mbytes). clique 1: 15 pairs exactly orthogonal: 1 clique 2: 15 pairs exactly orthogonal: 1 clique 3: 15 pairs exactly orthogonal: 1 clique 4: 15 pairs exactly orthogonal: 1 |
+| [control_fake_clique.gp](research/szollosi_vectors/special_1_m1_1_i/control_fake_clique.gp) | Source artifact in documentation/research/szollosi_vectors/special_1_m1_1_i. |
+| [control_fake_clique.txt](research/szollosi_vectors/special_1_m1_1_i/control_fake_clique.txt) | Warning: new maximum stack size = 2000003072 (1907.352 Mbytes). pair 16 not zero: -0.89442719099991587856366946749251049418 -1.7888543819998317571273389349850209884 pair 36 not zero: -0.45897258491721281241485175430172290014… |
+| [special.ms](research/szollosi_vectors/special_1_m1_1_i/special.ms) | Source artifact in documentation/research/szollosi_vectors/special_1_m1_1_i. |
+| [special.par](research/szollosi_vectors/special_1_m1_1_i/special.par) | Source artifact in documentation/research/szollosi_vectors/special_1_m1_1_i. |
+| [special_approx.txt](research/szollosi_vectors/special_1_m1_1_i/special_approx.txt) | Source artifact in documentation/research/szollosi_vectors/special_1_m1_1_i. |
+| [special_cert.json](research/szollosi_vectors/special_1_m1_1_i/special_cert.json) | Recorded data. Fields include nreal_per_factor, factor_degrees, sols. |
+| [special_certgraph.json](research/szollosi_vectors/special_1_m1_1_i/special_certgraph.json) | Recorded data. Fields include groups. |
+| [special_check.json](research/szollosi_vectors/special_1_m1_1_i/special_check.json) | Recorded data. Fields include deg, subst_ok, factor_degrees. |
+| [special_result.json](research/szollosi_vectors/special_1_m1_1_i/special_result.json) | Recorded data. Fields include rays, orth, bases, mub_pairs. |
 
 ### mub6/scripts
 

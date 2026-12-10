@@ -19,10 +19,10 @@ lean4/*.lean -text
 lean4/*.json -text
 lean4/lakefile.toml -text
 lean4/lean-toolchain -text
-code/src/** -text
+code/rust/** -text
 code/tests/fixtures/** -text
 code/DESIGN.md -text -whitespace
-code/src/openai_bridge.rs whitespace=-blank-at-eof
+code/rust/openai_bridge.rs whitespace=-blank-at-eof
 
 # Preserve the bytes bound by the model request and answer digests.
 quantitative-gap/prompts/** -text -whitespace

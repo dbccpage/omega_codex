@@ -3,7 +3,7 @@
 AuthorityEffect: None.
 
 This checkpoint follows the [expression and degree reduction](bounded_expressions_20261011.md).
-Its receipt is [`mub6_bounded_export_20261011_receipt.json`](../artifacts/mub6_bounded_export_20261011_receipt.json).
+Its receipt is [`mub6_bounded_export_20261011_receipt.json`](../../mub6/artifacts/mub6_bounded_export_20261011_receipt.json).
 The global quartet exclusion and `N(6)=3` remain open.
 
 ## Checked coverage and polynomial semantics
