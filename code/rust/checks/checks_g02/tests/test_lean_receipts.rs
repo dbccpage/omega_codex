@@ -499,6 +499,11 @@ fn test_closure_parser_follows_every_import_form() {
     assert_eq!(lean_imported_modules("import «l1c_lp_cochains»"), ["l1c_lp_cochains"]);
     let flat = "Aleph.«0.1.4.0.0.SeparationProgress»";
     assert_eq!(lean_imported_modules(&format!("import {flat} B.C")), [flat, "B.C"]);
+    let nested = "AnomalonCosmos.U1.«19L57G1».Core";
+    assert_eq!(lean_imported_modules(&format!("import {nested} «05_witness» B.«Plain».C")),
+               [nested, "«05_witness»", "B.Plain.C"]);
+    assert_eq!(codex_check_common::lean_module_components(nested).unwrap(),
+               ["AnomalonCosmos", "U1", "19L57G1", "Core"]);
     assert_eq!(module_source_rel(flat), "fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean");
     assert!(lean_imported_modules("import Aleph.«unclosed.1 Invalid.").is_empty());
     assert_eq!(lean_imported_modules("import A B.C -- D\nimport all\n-- import E\nimporting F\n"), ["A", "B.C"]);

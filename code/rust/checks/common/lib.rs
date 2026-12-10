@@ -18,6 +18,10 @@ pub fn repo_root() -> PathBuf {
     here.ancestors().nth(4).expect("repo root above code/rust/checks/common").to_path_buf()
 }
 
+fn starts_lean_identifier(c: char) -> bool {
+    c.is_alphabetic() || c == '_'
+}
+
 /// Source-name components. Dots inside a quoted identifier belong to its filename.
 pub fn lean_module_components(mut name: &str) -> Option<Vec<&str>> {
     let mut parts = Vec::new();
@@ -33,7 +37,7 @@ pub fn lean_module_components(mut name: &str) -> Option<Vec<&str>> {
             let end = name.find('.').unwrap_or(name.len());
             let part = &name[..end];
             let mut chars = part.chars();
-            if !chars.next().is_some_and(|c| c.is_alphabetic() || c == '_') || !chars.all(word) {
+            if !chars.next().is_some_and(starts_lean_identifier) || !chars.all(word) {
                 return None;
             }
             (part, &name[end..])
@@ -90,9 +94,13 @@ pub fn lean_imported_names(text: &str) -> Vec<String> {
         // A bare modifier is not a module. The quoted identifier «all» is.
         for name in code.split_whitespace().filter(|&name| name != "all") {
             if let Some(parts) = lean_module_components(name) {
-                // Retain the quote when removing it would change the module's path.
+                // A digit-leading or dotted component needs quoting when the name is parsed again.
                 let spelling: Vec<String> = parts.into_iter().map(|part| {
-                    if part.contains('.') { format!("«{part}»") } else { part.to_owned() }
+                    if part.contains('.') || !part.starts_with(starts_lean_identifier) {
+                        format!("«{part}»")
+                    } else {
+                        part.to_owned()
+                    }
                 }).collect();
                 out.push(spelling.join("."));
             }
