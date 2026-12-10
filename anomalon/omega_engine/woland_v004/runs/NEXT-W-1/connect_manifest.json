@@ -1,0 +1,222 @@
+{
+  "authority_effect": "None",
+  "authorized_by": null,
+  "socket_opened": false,
+  "env_read": false,
+  "model_called": false,
+  "prompt_template_loaded": false,
+  "cross_version_mining_equivalence": false,
+  "next_w_1": "OPEN",
+  "obs_11": "OPEN",
+  "chal_12": "OPEN",
+  "chal_12_is_this_row": false,
+  "historical_rows_updated": false,
+  "executables": {
+    "v001": {
+      "source_sha256": "55e27f767447666de727408a4b8d4d48465f82f3ff0b11d3b5f2155285a9e31a",
+      "source_revision": "9eaab0dad50a3e6357452515cb1575e5a39ee203"
+    },
+    "v002": {
+      "source_sha256": "c02a347479dc09afff25f3db4cc1816261f662563733876f92f07d7211ee650e",
+      "source_revision": "9eaab0dad50a3e6357452515cb1575e5a39ee203"
+    },
+    "v003": {
+      "source_sha256": "2173630eeaca591323cdbee1de6e64ac798975d4d1fe08393a51c1a8211c9c7a",
+      "source_revision": "94fe5fbdafd4e017acf8611b9e60d489a10e3531"
+    },
+    "v004": {
+      "source_sha256": "02adfdf17756ddf67d9b85e285b4a783038daa894876f03e0e67d823b28209a6",
+      "source_revision": "ebbc6e3037de4c011420b0c44d49736005c0c586"
+    }
+  },
+  "calls": [
+    {
+      "version": "v001",
+      "label": "mine_recorded_traces",
+      "input_sha256": "35611018f27653c04430b1461b9da0eef570fa4037cbd73f98afc259b327822f",
+      "exit": 0,
+      "error": null,
+      "source_revision": "9eaab0dad50a3e6357452515cb1575e5a39ee203",
+      "operad_ids": [
+        "op_a755e66d44ad9dbb8302fab5161865f7262b671f6055e2d37eaead3ea241a18e",
+        "op_7b56f58e6743300c26d146e07aa6146a2fcd86c0c0670e7730bd64c7b68733b9",
+        "op_97f2f4a6ee01dd786c7ea39c686b3043efd36dfb513b732e8cd3356c50cad546"
+      ]
+    },
+    {
+      "version": "v001",
+      "label": "mine_attachment_trace",
+      "input_sha256": "addf798b369e71d773c9c98484a7a02d5b4010eec1de6cca274be6cf867907e8",
+      "exit": 0,
+      "error": null,
+      "source_revision": "9eaab0dad50a3e6357452515cb1575e5a39ee203",
+      "operad_ids": [
+        "op_dbb295b2e7391546d24ea194534d6cf131434b0a8098369a3802b5eb1c685b60"
+      ]
+    },
+    {
+      "version": "v002",
+      "label": "settle_zero",
+      "input_sha256": "b5eef603c39aa0448016c3714130467415c2a9764d3f6e388641c089706064dc",
+      "exit": 0,
+      "error": null,
+      "source_revision": "9eaab0dad50a3e6357452515cb1575e5a39ee203",
+      "budget_state": "Settled",
+      "spend_microusd": 0
+    },
+    {
+      "version": "v002",
+      "label": "mine_command",
+      "input_sha256": "b0c94847e5ac05e312f59aa01f34ca81934d023d3d79a8a854ba25d1f9dde8a3",
+      "exit": 1,
+      "error": "unknown command: mine-operads",
+      "source_revision": "9eaab0dad50a3e6357452515cb1575e5a39ee203"
+    },
+    {
+      "version": "v003",
+      "label": "tape_eight_glyph_fixture",
+      "input_sha256": "0a2f18d43ced3a51df2e6dfd0594eb6cc30ad4e799dbd904159e609ee87758df",
+      "exit": 0,
+      "error": null,
+      "source_revision": "94fe5fbdafd4e017acf8611b9e60d489a10e3531",
+      "tape_id": "op_0cb858847960969e455bc647353c815573fb6daf9437c61772794f69916e9e9f"
+    },
+    {
+      "version": "v003",
+      "label": "leave_recorded",
+      "input_sha256": "51d9f2b28ec570092fff8d708f93037a9bff0d4c1777dd4300d0f349af67f8ce",
+      "exit": 0,
+      "error": null,
+      "source_revision": "94fe5fbdafd4e017acf8611b9e60d489a10e3531",
+      "recorded_tapes_null": true
+    },
+    {
+      "version": "v003",
+      "label": "mine_command",
+      "input_sha256": "b0c94847e5ac05e312f59aa01f34ca81934d023d3d79a8a854ba25d1f9dde8a3",
+      "exit": 1,
+      "error": "unknown command: mine-operads",
+      "source_revision": "94fe5fbdafd4e017acf8611b9e60d489a10e3531"
+    },
+    {
+      "version": "v004",
+      "label": "mine_command",
+      "input_sha256": "b0c94847e5ac05e312f59aa01f34ca81934d023d3d79a8a854ba25d1f9dde8a3",
+      "exit": 1,
+      "error": "unknown command: mine-operads",
+      "source_revision": "ebbc6e3037de4c011420b0c44d49736005c0c586"
+    },
+    {
+      "version": "v004",
+      "label": "both_signals_high",
+      "input_sha256": "dcef09fd109213576040991eeb3002fe6c7a30b4d5b12e29415290c28bcd0821",
+      "exit": 0,
+      "error": null,
+      "source_revision": "ebbc6e3037de4c011420b0c44d49736005c0c586",
+      "tape_id": "op_0cb858847960969e455bc647353c815573fb6daf9437c61772794f69916e9e9f",
+      "budget_state": "Settled",
+      "quarantine_written": true,
+      "lockdown_selected": false,
+      "signal_2_alone": false,
+      "status": "CANDIDATE",
+      "quarantine_id": "op_37f98b057720938a51c4591fd2e53afb77958e6bd2d9c5dbb896582b0df76dcd",
+      "historical_rows_updated": false
+    },
+    {
+      "version": "v004",
+      "label": "signal2_high",
+      "input_sha256": "c727d79b80250f6ba43e1d7a78978a9c38e2503a45d3ee87c0bb51484bd2a866",
+      "exit": 0,
+      "error": null,
+      "source_revision": "ebbc6e3037de4c011420b0c44d49736005c0c586",
+      "tape_id": "op_0cb858847960969e455bc647353c815573fb6daf9437c61772794f69916e9e9f",
+      "budget_state": "Settled",
+      "quarantine_written": false,
+      "lockdown_selected": false,
+      "signal_2_alone": true,
+      "historical_rows_updated": false
+    },
+    {
+      "version": "v004",
+      "label": "signal2_critical",
+      "input_sha256": "d845d8e98cf10c37f2da886e6f1861879d0e5de519d5952d82468efd404c41e9",
+      "exit": 0,
+      "error": null,
+      "source_revision": "ebbc6e3037de4c011420b0c44d49736005c0c586",
+      "tape_id": "op_0cb858847960969e455bc647353c815573fb6daf9437c61772794f69916e9e9f",
+      "budget_state": "Settled",
+      "quarantine_written": false,
+      "lockdown_selected": false,
+      "signal_2_alone": true,
+      "historical_rows_updated": false
+    },
+    {
+      "version": "v004",
+      "label": "both_signals_low",
+      "input_sha256": "5b88d0cb374bd1a7ac9410099848cdbff3eb3ae60199c30b1615ee979e5d3bc3",
+      "exit": 0,
+      "error": null,
+      "source_revision": "ebbc6e3037de4c011420b0c44d49736005c0c586",
+      "tape_id": "op_0cb858847960969e455bc647353c815573fb6daf9437c61772794f69916e9e9f",
+      "budget_state": "Settled",
+      "quarantine_written": true,
+      "lockdown_selected": false,
+      "signal_2_alone": false,
+      "status": "CANDIDATE",
+      "quarantine_id": "op_b81df8c7d094c260b467fd1ab79875b05979d88b576bf39b264ee27152c47096",
+      "historical_rows_updated": false
+    },
+    {
+      "version": "v004",
+      "label": "pattern_only",
+      "input_sha256": "38dc3ee1a168109614072b2896a1b55f52d5cbecf86bdc4b3d72ac0b5a61f9fe",
+      "exit": 0,
+      "error": null,
+      "source_revision": "ebbc6e3037de4c011420b0c44d49736005c0c586",
+      "tape_id": "op_0cb858847960969e455bc647353c815573fb6daf9437c61772794f69916e9e9f",
+      "budget_state": "Settled",
+      "quarantine_written": false,
+      "lockdown_selected": false,
+      "signal_2_alone": false,
+      "historical_rows_updated": false
+    },
+    {
+      "version": "v004",
+      "label": "danger_not_independent",
+      "input_sha256": "b659fdcfca080c552970031ed04c393cb40cc1eb3be87b3547487645957bb03c",
+      "exit": 0,
+      "error": null,
+      "source_revision": "ebbc6e3037de4c011420b0c44d49736005c0c586",
+      "tape_id": "op_0cb858847960969e455bc647353c815573fb6daf9437c61772794f69916e9e9f",
+      "budget_state": "Settled",
+      "quarantine_written": false,
+      "lockdown_selected": false,
+      "signal_2_alone": false,
+      "historical_rows_updated": false
+    },
+    {
+      "version": "v004",
+      "label": "bad_operad",
+      "input_sha256": "7d8a6802c2690b3a9e43ee8228fb091932ac85a0b7c62c85f249a8c1c1896857",
+      "exit": 1,
+      "error": "OPERAD_ID_SHAPE quarantine_written=false lockdown_selected=false",
+      "source_revision": "ebbc6e3037de4c011420b0c44d49736005c0c586"
+    },
+    {
+      "version": "v004",
+      "label": "bad_tape",
+      "input_sha256": "1740e003fa315f2574e9a3d73d519619eb3e55fc541996f83447ba83cc82e2dd",
+      "exit": 1,
+      "error": "TAPE_ID_SHAPE quarantine_written=false lockdown_selected=false",
+      "source_revision": "ebbc6e3037de4c011420b0c44d49736005c0c586"
+    },
+    {
+      "version": "v004",
+      "label": "bad_budget",
+      "input_sha256": "5171434af34fde14b580a8fcd29470d670dbd137ba4c6e019b20f26fcb655e70",
+      "exit": 1,
+      "error": "BUDGET_STATE_SHAPE quarantine_written=false lockdown_selected=false",
+      "source_revision": "ebbc6e3037de4c011420b0c44d49736005c0c586"
+    }
+  ]
+}
