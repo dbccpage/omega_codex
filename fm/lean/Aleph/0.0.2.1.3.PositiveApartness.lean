@@ -167,7 +167,7 @@ theorem two_point_indist_trans (r : Bool → Bool → Prop)
 three laws hold, cotransitivity by the two-point automatism. -/
 theorem s2_isApart : IsApart S2 :=
   { irrefl := S2_irrefl,
-    symm := fun _ _ h => match h with
+    symm := fun x y h => match (show S2 x y from h) with
       | Or.inl h' => Or.inr h'
       | Or.inr h' => Or.inl h',
     cotrans := cotrans_auto_on_two S2 S2_irrefl }

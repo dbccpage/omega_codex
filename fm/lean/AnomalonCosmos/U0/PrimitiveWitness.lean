@@ -1,4 +1,4 @@
-import ZeroEquivalence
+import Aleph.«0.0.2.1.1.ZeroEquivalence»
 
 /-! Relation evidence, irreflexivity and the extra laws required for an apartness partition. -/
 set_option autoImplicit false
@@ -10,6 +10,14 @@ universe u v
 variable {X : Type u} {Y : Type v}
 
 def WitnessedIrrefl (r : X → X → Prop) (a b : X) : Prop := r a b ∧ Irrefl r
+
+/-- Store this supplied pair and its diagonal law in the core witness type. -/
+def toWitnessed {r : X → X → Prop} {a b : X} (h : WitnessedIrrefl r a b) :
+    Aleph.Relation.Witnessed X :=
+  ⟨r, h.2, a, b, h.1⟩
+
+theorem toWitnessed_endpoints {r : X → X → Prop} {a b : X} (h : WitnessedIrrefl r a b) :
+    (toWitnessed h).left = a ∧ (toWitnessed h).right = b := ⟨rfl, rfl⟩
 
 theorem irrefl_witness_ne {r : X → X → Prop} {a b : X} (hi : Irrefl r) (h : r a b) :
     a ≠ b := OmegaCodex.PrimitiveDifference.irrefl_witness_ne hi h

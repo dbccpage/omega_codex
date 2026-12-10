@@ -1,11 +1,11 @@
-import WitnessedDifference.Beginning
+import Aleph.«0.0.2.0.1.OccurrenceSupport»
 import WitnessedDifference.PointingExtraction
 
 /-! The unnamed structure as one orbit of a free involution. The coverage proof
 is in Prop. Turning that proof into a case distinction in Type is a separate step. -/
 namespace Unnamed
 
-open WitnessedDifference.PointedInitiality (PtdRel Hom comp idH hom_ext)
+open Aleph.PointedRelations (PtdRel Hom comp idH hom_ext)
 open WitnessedDifference.Beginning (oneOcc oneOcc_initial oneOcc_edge_iff)
 open WitnessedDifference.PointingExtraction (UniqueChoice)
 
@@ -178,7 +178,7 @@ def orient (p : U0) (a : p.H) : PtdRel :=
   ⟨p.H, fun x y => x = a ∧ y = p.ends.swap a, a, p.ends.swap a, ⟨rfl, rfl⟩⟩
 
 theorem orient_initial (p : U0) [DecidableEq p.H] (a : p.H) :
-    WitnessedDifference.PointedInitiality.Initial (orient p a) := by
+    Aleph.PointedRelations.Initial (orient p a) := by
   intro T
   have cover : ∀ x : p.H, x = a ∨ x = p.ends.swap a := by
     obtain ⟨c, hc⟩ := p.ends.oneOrbit
@@ -211,8 +211,8 @@ theorem oriented_iso_oneOcc (p : U0) [DecidableEq p.H] (a : p.H) :
   let hi := orient_initial p a
   obtain ⟨f, _⟩ := hi oneOcc
   obtain ⟨g, _⟩ := oneOcc_initial (orient p a)
-  exact ⟨f, g, WitnessedDifference.PointedInitiality.initial_unique hi _ _,
-    WitnessedDifference.PointedInitiality.initial_unique oneOcc_initial _ _⟩
+  exact ⟨f, g, Aleph.PointedRelations.initial_unique hi _ _,
+    Aleph.PointedRelations.initial_unique oneOcc_initial _ _⟩
 
 /-- Choosing on fibres presented as predicates with exactly two solutions. -/
 def BinarySelection : Prop :=
@@ -327,7 +327,7 @@ theorem iso_bool (p : U0) [DecidableEq p.H] : IsIso p boolModel := by
 pointed initiality. Unique choice is used only for a single-valued label. -/
 theorem selection_orients (select : BinarySelection) (p : U0) :
     ∃ a : p.H, Nonempty (DecidableEq p.H) ∧
-      WitnessedDifference.PointedInitiality.Initial (orient p a) := by
+      Aleph.PointedRelations.Initial (orient p a) := by
   have two (_ : Unit) : ∃ a b : p.H, a ≠ b ∧ ∀ y : p.H, True ↔ y = a ∨ y = b := by
     obtain ⟨a, ha⟩ := p.ends.oneOrbit
     exact ⟨a, p.ends.swap a, (p.ends.free a).symm, fun y => ⟨fun _ => ha y, fun _ => trivial⟩⟩
