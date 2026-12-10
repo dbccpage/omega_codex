@@ -1,0 +1,46 @@
+{
+  "selection": {
+    "tasks": {
+      "equality": {
+        "shortlist": [
+          12,
+          6
+        ],
+        "threshold": 6,
+        "train_bytes": {
+          "12": 1991,
+          "2": 2014,
+          "3": 2003,
+          "4": 2003,
+          "6": 1997,
+          "8": 1997
+        },
+        "validation_bytes": {
+          "12": 3838,
+          "6": 3835
+        }
+      },
+      "exact": {
+        "shortlist": [
+          12,
+          6
+        ],
+        "threshold": 6,
+        "train_bytes": {
+          "12": 3568,
+          "2": 3591,
+          "3": 3580,
+          "4": 3580,
+          "6": 3574,
+          "8": 3574
+        },
+        "validation_bytes": {
+          "12": 6547,
+          "6": 6544
+        }
+      }
+    },
+    "train_digest": "f72bc3b6218434de8f037f9859abe808c557f17966249e92f989899a897e0950",
+    "validation_digest": "7953cc9415f5dbb07f6f0b7cc5be9d33afe09a7285337faa89e3780e345ed956"
+  }
+}

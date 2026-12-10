@@ -29,7 +29,7 @@ private def examples : List Replay :=
    ⟨"missing label", repeated, [0, 2, 0, 1], false⟩,
    ⟨"inconsistent source", [(4, 30), (4, 80)], [0, 0], false⟩]
 
-def main : IO Unit := do
+private def fixture : IO Unit := do
   for sample in examples do
     unless check sample.rows sample.certificate == sample.accepted do
       throw <| IO.userError s!"finite report replay disagrees on {sample.name}"
@@ -42,3 +42,18 @@ def main : IO Unit := do
     ("idempotence", toJson "Aleph.FiniteReport.IR.normalizedRows_idempotent")]
   IO.println ((Json.mkObj [("format", toJson "aleph.finite-report.v1"),
     ("provenance", provenance), ("examples", toJson examples)]).pretty 100)
+
+/-- Replay arbitrary ordered tables through the same checker used by the fixture. -/
+private def batch : IO Unit := do
+  let source ← (← IO.getStdin).readToEnd
+  let tables : List Rows ← IO.ofExcept (Json.parse source >>= fromJson?)
+  let accepted := tables.map fun rows =>
+    let word := labels rows
+    if check rows word then some word else none
+  IO.println (toJson accepted).compress
+
+def main (args : List String) : IO Unit :=
+  match args with
+  | [] => fixture
+  | ["--batch"] => batch
+  | _ => throw (IO.userError "usage: FiniteReportReplay.lean [--batch]")
