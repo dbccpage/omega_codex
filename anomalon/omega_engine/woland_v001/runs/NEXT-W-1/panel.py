@@ -6,8 +6,9 @@ Reads the repo .env without printing values. Writes only under this directory.
 from __future__ import annotations
 
 import json
-import os
 import ssl
+import subprocess
+import sys
 import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -27,7 +28,24 @@ BINARY = (
     / "woland_v001.exe"
 )
 CTX = ssl.create_default_context()
-COLOURS = {"Proof", "Code", "Audit", "Receipt", "Prompt", "Claim", "Counterexample"}
+PANEL_COLOURS = {"Claim", "Counterexample", "Audit", "Proof", "Code"}
+MISSING_WITNESS = {"hroot", "hray", "hclique", "none"}
+WELCH = {"unset", "k1", "k2", "other"}
+REPLY_KEYS = {
+    "seat",
+    "colour",
+    "trace_id",
+    "supports_full_tile_cover",
+    "corner_box_excluded",
+    "missing_witness",
+    "claim_text",
+    "breaks_d4",
+    "breaks_d5",
+    "projection_only",
+    "moment_only",
+    "welch_k",
+}
+RECORDED = HERE / "as-recorded"
 
 MODELS = [
     ("openrouter", "meta/muse-ember-1.1:free", "Discriminate"),
@@ -130,6 +148,225 @@ def extract_text(provider: str, body: str) -> str:
     return body[:4000]
 
 
+def expected_trace_id(provider: str, model: str) -> str:
+    return f"tr-{provider}-{model.replace('/', '-')[:48]}"
+
+
+def validate_reply(parsed: object, expected_seat: str, expected_trace: str) -> list[str]:
+    """Require the prompt's exact keys and types.
+
+    `breaks_d4`, `breaks_d5`, and `claim_text` must be non-empty strings.
+    The prompt says the break fields say where a dimension-6 argument stops.
+    Booleans and empty strings do not. `Receipt` and `Prompt` are not panel colours.
+    `trace_id` must already be the assigned string. A number is not coerced.
+    """
+    if type(parsed) is not dict:
+        return ["response is not an object"]
+    errors: list[str] = []
+    for key in sorted(REPLY_KEYS - set(parsed)):
+        errors.append(f"missing {key}")
+    for key in sorted(set(parsed) - REPLY_KEYS):
+        errors.append(f"unexpected {key}")
+
+    def need_str(key: str, *, nonempty: bool = False, allowed: set[str] | None = None, exact: str | None = None) -> None:
+        if key not in parsed:
+            return
+        value = parsed[key]
+        if type(value) is not str:
+            errors.append(f"{key} is not a string")
+            return
+        if nonempty and value == "":
+            errors.append(f"{key} is empty")
+        if allowed is not None and value not in allowed:
+            errors.append(f"{key} is not in the closed set")
+        if exact is not None and value != exact:
+            errors.append(f"{key} is not the assigned value")
+
+    def need_bool(key: str) -> None:
+        if key not in parsed:
+            return
+        if type(parsed[key]) is not bool:
+            errors.append(f"{key} is not a boolean")
+
+    need_str("seat", exact=expected_seat)
+    need_str("colour", allowed=PANEL_COLOURS)
+    need_str("trace_id", exact=expected_trace)
+    need_bool("supports_full_tile_cover")
+    need_bool("corner_box_excluded")
+    need_str("missing_witness", allowed=MISSING_WITNESS)
+    need_str("claim_text", nonempty=True)
+    need_str("breaks_d4", nonempty=True)
+    need_str("breaks_d5", nonempty=True)
+    need_bool("projection_only")
+    need_bool("moment_only")
+    need_str("welch_k", allowed=WELCH)
+    return errors
+
+
+def annotate_validation(rows: list[dict]) -> list[dict]:
+    kept: list[dict] = []
+    for row in rows:
+        if row.get("status") != "ok":
+            continue
+        errors = validate_reply(
+            row.get("parsed"),
+            str(row.get("seat") or ""),
+            expected_trace_id(str(row.get("provider") or ""), str(row.get("model") or "")),
+        )
+        row["validation_errors"] = errors
+        if not errors:
+            kept.append(row)
+    return kept
+
+
+def recover_timeout_identities(rows: list[dict]) -> str:
+    """Pair unknown error rows with MODELS entries that have no other row.
+
+    The stored handler did not keep the future. File order of those rows is
+    paired with MODELS order of the unrecovered calls. That pairing is a
+    recovery note, not a record of which socket timed out.
+    """
+    seen = {(row.get("provider"), row.get("model")) for row in rows if row.get("model")}
+    missing = [(provider, model, seat) for provider, model, seat in MODELS if (provider, model) not in seen]
+    blanks = [
+        row
+        for row in rows
+        if row.get("status") == "error" and row.get("provider") == "unknown" and row.get("model") == ""
+    ]
+    if not blanks:
+        return ""
+    if len(blanks) != len(missing):
+        return (
+            f"timeout identity recovery refused: {len(blanks)} unknown errors, "
+            f"{len(missing)} unrecovered calls"
+        )
+    names = ", ".join(f"{provider}/{model}" for provider, model, _seat in missing)
+    for row, (provider, model, seat) in zip(blanks, missing, strict=True):
+        row["provider"] = provider
+        row["model"] = model
+        row["seat"] = seat
+        row["identity_source"] = "request_list"
+        prior = (row.get("note") or "").rstrip()
+        if prior and prior[-1] not in ".!?":
+            prior += "."
+        row["note"] = (
+            f"{prior} Identity recovered from the request list in file order "
+            f"against unrecovered MODELS entries. The handler that stored this row "
+            f"did not keep the future identity. The unrecovered calls are {names}."
+        )
+    return ""
+
+
+def proposal_trace(row: dict) -> dict:
+    return {
+        "stage_sequence": ["PROPOSE"],
+        "input_colours": ["Prompt"],
+        "output_colour": row["parsed"]["colour"],
+        "arity": 1,
+        "trace_id": row["parsed"]["trace_id"],
+        "check_passed": None,
+    }
+
+
+def host_trace(kept: list[dict]) -> dict:
+    colours = [row["parsed"]["colour"] for row in kept]
+    passed = all(
+        row["parsed"]["supports_full_tile_cover"] is False
+        and row["parsed"]["corner_box_excluded"] is True
+        for row in kept
+    )
+    return {
+        "stage_sequence": ["PROPOSE", "CHECK"],
+        "input_colours": sorted(colours),
+        "output_colour": "Audit",
+        "arity": len(kept),
+        "trace_id": "tr-host-check",
+        "check_passed": passed,
+    }
+
+
+def build_traces(kept: list[dict]) -> list[dict]:
+    traces = [proposal_trace(row) for row in kept]
+    if kept:
+        traces.append(host_trace(kept))
+    return traces
+
+
+def run_miner(traces: list, binary: Path | None = None, runner=None) -> tuple[int, str, str]:
+    """Return exit code, stdout, and a note. Write nothing."""
+    binary = BINARY if binary is None else binary
+    if not binary.is_file():
+        return 2, "", f"BINARY_MISSING {binary}"
+    if runner is None:
+        envelope = json.dumps({"cmd": "mine-operads", "body": {"traces": traces}})
+        proc = subprocess.run(
+            [str(binary)],
+            input=envelope,
+            text=True,
+            capture_output=True,
+            check=False,
+        )
+        code, stdout, stderr = proc.returncode, proc.stdout, proc.stderr
+    else:
+        code, stdout, stderr = runner(binary, traces)
+    if code != 0:
+        return code or 1, "", (stderr or "")[-400:]
+    try:
+        payload = json.loads(stdout)
+    except json.JSONDecodeError:
+        return 3, "", "miner stdout is not JSON"
+    if payload.get("ok") is not True or not isinstance(payload.get("operads"), list):
+        return 4, "", "miner JSON needs ok true and an operads array"
+    return 0, stdout, ""
+
+
+def publish(dest: Path, rows: list, traces: list, operads_text: str) -> None:
+    dest.mkdir(parents=True, exist_ok=True)
+    panel_text = "".join(json.dumps(row, ensure_ascii=False) + "\n" for row in rows)
+    traces_text = json.dumps({"traces": traces}, indent=2) + "\n"
+    if operads_text and not operads_text.endswith("\n"):
+        operads_text += "\n"
+    panel_tmp = dest / "panel.jsonl.tmp"
+    traces_tmp = dest / "traces.json.tmp"
+    operads_tmp = dest / "operads.json.tmp"
+    panel_tmp.write_text(panel_text, encoding="utf-8", newline="\n")
+    traces_tmp.write_text(traces_text, encoding="utf-8", newline="\n")
+    operads_tmp.write_text(operads_text, encoding="utf-8", newline="\n")
+    panel_tmp.replace(dest / "panel.jsonl")
+    traces_tmp.replace(dest / "traces.json")
+    operads_tmp.replace(dest / "operads.json")
+
+
+def commit_run(rows: list[dict], dest: Path, binary: Path | None = None, runner=None) -> int:
+    kept = annotate_validation(rows)
+    traces = build_traces(kept)
+    code, stdout, note = run_miner(traces, binary, runner)
+    if code != 0:
+        print(note or f"MINE_EXIT={code}")
+        return code
+    publish(dest, rows, traces, stdout)
+    print(f"MINE_EXIT=0 TRACES={len(traces)} KEPT={len(kept)}")
+    return 0
+
+
+def preserve_recorded(src: Path, dest: Path) -> None:
+    if dest.exists():
+        return
+    dest.mkdir(parents=True)
+    for name in ("panel.jsonl", "traces.json", "operads.json"):
+        file_path = src / name
+        if file_path.is_file():
+            (dest / name).write_bytes(file_path.read_bytes())
+
+
+def load_panel(path: Path) -> list[dict]:
+    rows = []
+    for line in path.read_text(encoding="utf-8").splitlines():
+        if line.strip():
+            rows.append(json.loads(line))
+    return rows
+
+
 def parse_seat(text: str) -> dict | None:
     start = text.find("{")
     end = text.rfind("}")
@@ -153,7 +390,10 @@ def call_one(provider: str, model: str, seat: str, env: dict[str, str], free: di
         "parsed": None,
         "note": "",
     }
-    user = PROMPT + f"\nYour seat name is {seat}. Put that exact string in the seat field. trace_id is tr-{provider}-{model.replace('/', '-')[:48]}.\n"
+    user = PROMPT + (
+        f"\nYour seat name is {seat}. Put that exact string in the seat field. "
+        f"trace_id is {expected_trace_id(provider, model)}.\n"
+    )
     if provider == "openrouter":
         if model not in free or not free[model]:
             row["note"] = "openrouter id is absent or its listed prices are not the string 0"
@@ -220,7 +460,33 @@ def call_one(provider: str, model: str, seat: str, env: dict[str, str], free: di
     return row
 
 
-def main() -> None:
+def revalidate(src: Path | None = None) -> int:
+    """Rebuild traces from panel.jsonl. Do not open a socket or read .env."""
+    src = HERE if src is None else src
+    panel_path = src / "panel.jsonl"
+    if not panel_path.is_file():
+        print(f"PANEL_MISSING {panel_path}")
+        return 2
+    if src == HERE:
+        preserve_recorded(src, RECORDED)
+    rows = load_panel(panel_path)
+    note = recover_timeout_identities(rows)
+    if note:
+        print(note)
+        return 2
+    return commit_run(rows, src)
+
+
+def main(argv: list[str] | None = None) -> int:
+    args = list(sys.argv[1:] if argv is None else argv)
+    if args == ["--revalidate"]:
+        return revalidate()
+    if args:
+        print("usage: panel.py [--revalidate]")
+        return 2
+    if not BINARY.is_file():
+        print(f"BINARY_MISSING {BINARY}")
+        return 2
     env = load_env(ENV_PATH)
     secrets = [env.get(name, "") for name in env if "KEY" in name or "TOKEN" in name or "URI" in name]
     fugu_base = env.get("FUGU_BASE_URL", "")
@@ -243,18 +509,19 @@ def main() -> None:
         (HERE / "openrouter_error.txt").write_text(redact(str(exc), secrets), encoding="utf-8")
     rows = []
     with ThreadPoolExecutor(max_workers=6) as pool:
-        futures = [
-            pool.submit(call_one, provider, model, seat, env, free)
+        future_map = {
+            pool.submit(call_one, provider, model, seat, env, free): (provider, model, seat)
             for provider, model, seat in MODELS
-        ]
-        for fut in as_completed(futures):
+        }
+        for fut in as_completed(future_map):
+            provider, model, seat = future_map[fut]
             try:
                 row = fut.result()
             except Exception as exc:  # noqa: BLE001
                 row = {
-                    "provider": "unknown",
-                    "model": "",
-                    "seat": "",
+                    "provider": provider,
+                    "model": model,
+                    "seat": seat,
                     "status": "error",
                     "http": None,
                     "text": "",
@@ -264,64 +531,8 @@ def main() -> None:
             rows.append(row)
             print(f"{row['status']}\t{row.get('http')}\t{row['provider']}\t{row['model']}\t{row['note'][:120]}")
     rows.append(fugu_note)
-    (HERE / "panel.jsonl").write_text(
-        "".join(json.dumps(row, ensure_ascii=False) + "\n" for row in rows),
-        encoding="utf-8",
-    )
-    traces = []
-    kept = []
-    for row in rows:
-        parsed = row.get("parsed") or {}
-        colour = parsed.get("colour")
-        trace_id = str(parsed.get("trace_id") or "")
-        if row["status"] != "ok" or colour not in COLOURS or not trace_id:
-            continue
-        kept.append(row)
-        traces.append(
-            {
-                "stage_sequence": ["PROPOSE"],
-                "input_colours": ["Prompt"],
-                "output_colour": colour,
-                "arity": 1,
-                "trace_id": trace_id,
-                "check_passed": None,
-            }
-        )
-    host_passed = all(
-        (row.get("parsed") or {}).get("supports_full_tile_cover") is False
-        and (row.get("parsed") or {}).get("corner_box_excluded") is True
-        for row in kept
-    ) if kept else False
-    if kept:
-        traces.append(
-            {
-                "stage_sequence": ["PROPOSE", "CHECK"],
-                "input_colours": sorted({row["parsed"]["colour"] for row in kept}),
-                "output_colour": "Audit",
-                "arity": len({row["parsed"]["colour"] for row in kept}),
-                "trace_id": "tr-host-check",
-                "check_passed": host_passed,
-            }
-        )
-    (HERE / "traces.json").write_text(json.dumps({"traces": traces}, indent=2), encoding="utf-8")
-    if not BINARY.is_file():
-        print(f"BINARY_MISSING {BINARY}")
-        return
-    import subprocess
-
-    envelope = json.dumps({"cmd": "mine-operads", "body": {"traces": traces}})
-    proc = subprocess.run(
-        [str(BINARY)],
-        input=envelope,
-        text=True,
-        capture_output=True,
-        check=False,
-    )
-    (HERE / "operads.json").write_text(proc.stdout, encoding="utf-8")
-    print(f"MINE_EXIT={proc.returncode} TRACES={len(traces)} KEPT={len(kept)}")
-    if proc.returncode != 0:
-        print(redact(proc.stderr[-400:], secrets))
+    return commit_run(rows, HERE)
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
