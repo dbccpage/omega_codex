@@ -512,6 +512,8 @@ def main() -> None:
     report["hubbard_ring"]=gauge_obstruction(occupation_hubbard(4,ring,2,1))
     report["hubbard_half_filled_ring_gauge"]=gauge_obstruction(occupation_hubbard(4,ring,2,2))
     report["hubbard_star"]=gauge_obstruction(occupation_hubbard(4,[(0,1),(0,2),(0,3)],2,1))
+    report["hubbard_star_one_each"]=gauge_obstruction(occupation_hubbard(4,[(0,1),(0,2),(0,3)],1,1))
+    report["hubbard_half_filled_bond_gauge"]=gauge_obstruction(occupation_hubbard(2,[(0,1)],1,1))
     report["hubbard_half_filled_auxiliary"]=auxiliary_summary(auxiliary_hubbard(4,ring))
     report["hubbard_attractive_auxiliary"]=auxiliary_summary(auxiliary_hubbard(3,[(0,1),(1,2),(0,2)],fugacity="3/2",attractive=True))
     report["hubbard_doped_witness"]=auxiliary_summary(auxiliary_hubbard(4,ring,4,"2","8","2",field_masks=[15721]))
