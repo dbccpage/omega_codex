@@ -2,7 +2,36 @@
 
 Wave 0 record and Wave 1 status. Outcome: partial. Wave 1 is in the working tree, the review items on that core are fixed there, and the Aleph aggregate built. Later waves are queued. This is not a completed baseline edition.
 
-## Revisions and git
+## Current handoff
+
+This section is the resumption point for the published Wave 1 slice. The implementation-session account below stays as history. Do not follow it into another checkout.
+
+- Pull request: `https://github.com/dbccpage/omega_codex/pull/1183`
+- Branch: `feat/aleph-mark-relation-core`
+- Reviewed head: `9ba2ebd8b522d5466fcc09bb9c82ea300d4fa047`
+- Base at publication: `e4e3d51ed680e343b4f91b7c6b6764c996252454`
+- Do not resume on `chore/anomalon-moscow-woland-cleanup`. That checkout is a separate dirty tree and is not this pull request.
+- Do not merge pull request 1183 from this record. Do not merge pull request 1177 onto this aggregate.
+- `Aleph.ANA000.«001.Mark»` imports `Aleph.«000_010_Relation»`. A file that imports only the historical module obtains `Aleph.Mark.Presentation` and `Aleph.Relation.Irrefl` through that import.
+- The next mathematical slice is still Wave 2. It is not started.
+
+## Publication check
+
+Checked on 2026-12-10 from `fm/lean`. `Get-Process -Name lake,lean` showed no such process before the commands. Toolchain file `fm/lean/lean-toolchain` is `leanprover/lean4:v4.33.0`.
+
+The Lean inputs were the files in reviewed head `9ba2ebd8b522d5466fcc09bb9c82ea300d4fa047`, except `fm/lean/Aleph/ANA000/001.Mark.lean`. Every other path under `fm/lean/Aleph`, plus `fm/lean/Aleph.lean` and `fm/lean/nf/NormalFormsCore.lean`, had the same blob as that commit. This record is not a Lean input. A temporary file `Aleph/ANA000/RedirectCheck.lean` imported only `Aleph.ANA000.«001.Mark»` and was deleted after the check. It is not a library module.
+
+| Command | Exit |
+| --- | --- |
+| `lake lean Aleph/ANA000/RedirectCheck.lean` | 0. Printed `Aleph.Mark.Presentation : Type` and `Aleph.Relation.Irrefl {α : Type} (r : Aleph.Relation.On α) : Prop` |
+| `lake build Aleph` | 0. `Build completed successfully (46 jobs).` |
+| `lake lean nf/NormalFormsCore.lean` | 0. `extremum2Cochain_is_joint`, `scalar_max_fails_quotient_descent_witness_is_O`, `two_deletion_obstruction`, and `two_deletion_misses_one_deletion_pair` depend on no axioms |
+
+The receipts in Implementation session were runs on the dirty checkout at `9ddf0faee4`. They are not this publication check.
+
+## Implementation session
+
+This section records the session that wrote the working tree before pull request 1183. It is not the current handoff.
 
 - HEAD: `9ddf0faee4b6912ac0de875d6d5d2aaff33aced5`
 - Branch: `chore/anomalon-moscow-woland-cleanup` (not switched)
@@ -59,7 +88,7 @@ Reading addresses `000_000` through `000_040` are not parents, not values of S(n
 | `Aleph.«000_030_Obstruction»` | `Aleph.Obstruction` | `O`, `Factors`, `Cert` |
 | `Aleph.«000_040_Refinement»` | `Aleph.Refinement` | `Joint` |
 
-`002.Bare.lean` is deleted. It is not an import. The historical redirect `ANA000/001.Mark.lean` does not declare `Aleph.Mark`. It names the two carriers and `Aleph.Relation.Irrefl`.
+`002.Bare.lean` is deleted. It is not an import. The historical module `ANA000/001.Mark.lean` does not define `Aleph.Mark` or `Aleph.Relation` itself. It imports `Aleph.«000_010_Relation»`, which imports `Aleph.«000_000_Mark»`, and those modules define `Aleph.Mark.Presentation`, `Aleph.EmptyCarrier.Presentation`, and `Aleph.Relation.Irrefl`.
 
 `Aleph.Collision`, `Aleph.ANA002.DemandCover.Collision`, `Aleph.ANA006.Mind.Collision`, and `Aleph.ANA007.Kernel.Collision` are abbreviations of `Aleph.Obstruction.O`. They are not a second defining equation.
 
@@ -121,7 +150,9 @@ Queried. Not updated, not pushed, and not merged.
 - `ANA005/Gluing.lean` `localGreen` was not edited
 - PR 1177 stays open with its Bare import
 
-## Resume
+## Session resume, historical
+
+Superseded by Current handoff. Kept as the instruction written during the implementation session.
 
 Stay on `chore/anomalon-moscow-woland-cleanup`. This pass recorded the Wave 1 review and did not start Wave 2. The next mathematical slice is Wave 2: presentations, S(n), MSS, and an attained extension minimum with its comparison class and cost. The declared carrier table is not a derived tower.
 
