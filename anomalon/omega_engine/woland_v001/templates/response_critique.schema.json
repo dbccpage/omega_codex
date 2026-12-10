@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["seat", "colour", "trace_id", "bound_trace_id", "objections"],
+  "properties": {
+    "seat": {"const": "Critique"},
+    "colour": {"enum": ["Proof", "Code", "Audit", "Receipt", "Prompt", "Claim", "Counterexample"]},
+    "trace_id": {"type": "string", "minLength": 1},
+    "bound_trace_id": {"type": "string"},
+    "objections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["text", "asks_check"],
+        "properties": {
+          "text": {"type": "string"},
+          "asks_check": {"type": "boolean"}
+        }
+      }
+    }
+  }
+}

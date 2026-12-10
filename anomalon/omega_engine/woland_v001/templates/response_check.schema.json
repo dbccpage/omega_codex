@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["seat", "colour", "trace_id", "passed", "loss", "residuals", "target_trace_ids"],
+  "properties": {
+    "seat": {"const": "Check"},
+    "colour": {"const": "Audit"},
+    "trace_id": {"type": "string", "minLength": 1},
+    "passed": {"type": "boolean"},
+    "loss": {"type": "string"},
+    "residuals": {"type": "array", "items": {"type": "string"}},
+    "target_trace_ids": {"type": "array", "items": {"type": "string"}}
+  }
+}
