@@ -1,0 +1,647 @@
+{
+  "version": "v011",
+  "profile": "offline",
+  "sources": {
+    "v001": {
+      "revision": "9e03f5c3cdef0d5191edcbe3ee17a4a6f7f5e20e",
+      "sha256": "55e27f767447666de727408a4b8d4d48465f82f3ff0b11d3b5f2155285a9e31a"
+    },
+    "v010": {
+      "revision": "8dcea4d2f8c710df8da1eae6fb74b610890c3bd1",
+      "sha256": "97f5999faa0e7643768eb0315266723796551799f95e1446de650478d1fe5f76"
+    },
+    "v011": {
+      "revision": "9ccbd3fe797f7e28178c9d9dae0b5ad5b2c50771",
+      "sha256": "a63404796280f0d88873226c62bd60c2c70105406347999fde705c7d565dd68d"
+    }
+  },
+  "calls": [
+    {
+      "label": "previous_command",
+      "version": "v010",
+      "input_sha256": "00a1380ba22004bc618d65fbd34903b29b5823481b5258640e52bdbbc08599c5",
+      "reply_id": "op_0d35b125a3b931bc2dadb3b1132ed2e0c16a414454875953af0ffae6fc175db8",
+      "exit": 1,
+      "payload": {
+        "error": "unknown command: mine-operads",
+        "ok": false,
+        "row": null
+      }
+    },
+    {
+      "label": "original_miner",
+      "version": "v001",
+      "input_sha256": "5e2c14de4f1e0a46a2abb3c9c0c293ba7bbbbf14fb0db817f2f2a4578b472ddf",
+      "reply_id": "op_16453fe8f91090ce37ec31d67adbcbe5a4be9970555cbfbf3e179a95397e8e4d",
+      "exit": 0,
+      "payload": {
+        "ok": true,
+        "operads": [
+          {
+            "arity": 1,
+            "input_colours": [
+              "Prompt"
+            ],
+            "operad_id": "op_e43794ec136dd78482ad502031078d43956bb9e01cf03c8a1e51f52187362773",
+            "outcome_count": 1,
+            "output_colour": "Audit",
+            "residual_note": "",
+            "stage_sequence": [
+              "INTAKE",
+              "CHECK"
+            ],
+            "trace_ids": [
+              "fresh-α",
+              "fresh-γ"
+            ]
+          },
+          {
+            "arity": 1,
+            "input_colours": [
+              "Prompt"
+            ],
+            "operad_id": "op_0412b38be04bc60931d8363d39ad60130db507906a5caf006cc47434e7b28c2e",
+            "outcome_count": 0,
+            "output_colour": "Audit",
+            "residual_note": "",
+            "stage_sequence": [
+              "CHECK",
+              "INTAKE"
+            ],
+            "trace_ids": [
+              "fresh-b"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "original_rejects_template",
+      "version": "v001",
+      "input_sha256": "00a1380ba22004bc618d65fbd34903b29b5823481b5258640e52bdbbc08599c5",
+      "reply_id": "op_4a8130abb430b78a6c307e5595442c3dd0cf1f64aed0af3810f1c374355dc6a5",
+      "exit": 1,
+      "payload": {
+        "error": "extra property: prompt_template_id",
+        "ok": false
+      }
+    },
+    {
+      "label": "template_omega.pfp.finite-qm.prompt-template.v2",
+      "version": "v011",
+      "input_sha256": "25447a7427287985f88d9833f7d00f655cd0d9e686352a61a2a3f2899a9b983b",
+      "reply_id": "op_78f4307b26f804a193c4245b216a69c8b45938af3df09f14b9decbfdbf22a633",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "operads": [],
+          "prompt_template_id": "omega.pfp.finite-qm.prompt-template.v2",
+          "source": {
+            "blob": "5396ed91b11201170093b6c7bd5759aefaa3b590",
+            "path": "omega_engine_pfp/infrastructure/yaml/prompts/finite_qm/prompt_template.yaml",
+            "repository": "dbccpage/anomalon",
+            "revision": "9bd9ef0881e2b54fc9e1cd63a1c93159479fa78e"
+          }
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "template_operad_categorical",
+      "version": "v011",
+      "input_sha256": "81c8277513730eafa5aeeac7f8caf77c40894b2138b6a798f10a4d54034b6ca3",
+      "reply_id": "op_b501dcb8005f24ec383d3432ed5728d892435f41285121092d69d8200aa65972",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "operads": [],
+          "prompt_template_id": "operad_categorical",
+          "source": {
+            "blob": "1c9de1e14492b5c7900922455a5b027fca64615d",
+            "path": "omega_engine_pfp/infrastructure/yaml/prompts/templates/template_operad_categorical.yaml",
+            "repository": "dbccpage/anomalon",
+            "revision": "9bd9ef0881e2b54fc9e1cd63a1c93159479fa78e"
+          }
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "template_operad_compressed",
+      "version": "v011",
+      "input_sha256": "00a1380ba22004bc618d65fbd34903b29b5823481b5258640e52bdbbc08599c5",
+      "reply_id": "op_67a439c42435482a4fb565fc60064ecf24c6caebd561f0950d033a82dae05982",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "operads": [
+            {
+              "arity": 1,
+              "input_colours": [
+                "Prompt"
+              ],
+              "operad_id": "op_e43794ec136dd78482ad502031078d43956bb9e01cf03c8a1e51f52187362773",
+              "outcome_count": 1,
+              "output_colour": "Audit",
+              "residual_note": "",
+              "stage_sequence": [
+                "INTAKE",
+                "CHECK"
+              ],
+              "trace_ids": [
+                "fresh-α",
+                "fresh-γ"
+              ]
+            },
+            {
+              "arity": 1,
+              "input_colours": [
+                "Prompt"
+              ],
+              "operad_id": "op_0412b38be04bc60931d8363d39ad60130db507906a5caf006cc47434e7b28c2e",
+              "outcome_count": 0,
+              "output_colour": "Audit",
+              "residual_note": "",
+              "stage_sequence": [
+                "CHECK",
+                "INTAKE"
+              ],
+              "trace_ids": [
+                "fresh-b"
+              ]
+            }
+          ],
+          "prompt_template_id": "operad_compressed",
+          "source": {
+            "blob": "00a996b225cbb41515d0fbee959a33b2adc91313",
+            "path": "omega_engine_pfp/infrastructure/yaml/prompts/templates/template_operad_compressed.yaml",
+            "repository": "dbccpage/anomalon",
+            "revision": "9bd9ef0881e2b54fc9e1cd63a1c93159479fa78e"
+          }
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "template_p_star_family",
+      "version": "v011",
+      "input_sha256": "40a6043751f06128a207741c4b660e845283b8c1447b7103a53cb9d523814891",
+      "reply_id": "op_cd758cc3792d467e224b0a5036a83c74e6936ca46b96b68970caa3faa9aeb01d",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "operads": [],
+          "prompt_template_id": "p_star_family",
+          "source": {
+            "blob": "92066952074cec04c0e6b738771e0f5b42b62a70",
+            "path": "omega_engine_pfp/infrastructure/yaml/prompts/templates/template_p_star_family.yaml",
+            "repository": "dbccpage/anomalon",
+            "revision": "9bd9ef0881e2b54fc9e1cd63a1c93159479fa78e"
+          }
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "template_p_subprompt_family",
+      "version": "v011",
+      "input_sha256": "dac0e45a222fc591cc75ea579634154eddd03157c90073ceee1f8961bda61ef6",
+      "reply_id": "op_a78ba1f3b91ebaaec0520aa6893224722aca2cabb1805b5e9323366a7059637d",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "operads": [],
+          "prompt_template_id": "p_subprompt_family",
+          "source": {
+            "blob": "dcb0b667f612a35d3bc94a0cacddd89df8027ff6",
+            "path": "omega_engine_pfp/infrastructure/yaml/prompts/templates/template_p_subprompt_family.yaml",
+            "repository": "dbccpage/anomalon",
+            "revision": "9bd9ef0881e2b54fc9e1cd63a1c93159479fa78e"
+          }
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "template_pfp_r0001",
+      "version": "v011",
+      "input_sha256": "c455f9c7a70fb9b193983a9080765e38067f09ef27b1fdce8d58d22e83d85863",
+      "reply_id": "op_14e424dbe4cda4d67660f20eef90a668368570f7151a1a5049886f30c6d58a19",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "operads": [],
+          "prompt_template_id": "pfp_r0001",
+          "source": {
+            "blob": "6f1796a986bc894039bad56c5369ab8c5a65ce50",
+            "path": "omega_engine_pfp/infrastructure/yaml/prompts/templates/template_pfp_r0001.yaml",
+            "repository": "dbccpage/anomalon",
+            "revision": "9bd9ef0881e2b54fc9e1cd63a1c93159479fa78e"
+          }
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "template_pfp_t0001",
+      "version": "v011",
+      "input_sha256": "ff7df9ea9486eaae42de140ff93337ae58265172ec4a1935bec7a46112e8b5c7",
+      "reply_id": "op_0da4ceb7bd17baa735e5b3d5d34570ef6dd27991e127671d49863583d7808c43",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "operads": [],
+          "prompt_template_id": "pfp_t0001",
+          "source": {
+            "blob": "3243e7bd94c6372d95b1985b6aab5eddf17f4875",
+            "path": "omega_engine_pfp/infrastructure/yaml/prompts/templates/template_pfp_t0001.yaml",
+            "repository": "dbccpage/anomalon",
+            "revision": "9bd9ef0881e2b54fc9e1cd63a1c93159479fa78e"
+          }
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "template_pfp_t0002",
+      "version": "v011",
+      "input_sha256": "65294fc8b964bb009a0a5d030644458a4bb9aad67df9036f41b96b8b378ca97f",
+      "reply_id": "op_64fab155810af45a4ceddbc2ab9432e29444362fed2e20a68fd4b7d6f6812fd8",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "operads": [],
+          "prompt_template_id": "pfp_t0002",
+          "source": {
+            "blob": "6c17a9b5c9b06cfd2a7bebd2f6fd456c680a9943",
+            "path": "omega_engine_pfp/infrastructure/yaml/prompts/templates/template_pfp_t0002.yaml",
+            "repository": "dbccpage/anomalon",
+            "revision": "9bd9ef0881e2b54fc9e1cd63a1c93159479fa78e"
+          }
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "template_pfp_t0003",
+      "version": "v011",
+      "input_sha256": "71bc2458822f4ef1dd6634ac8a0edf808fbdba3e6735f9b246542b13f092fe6b",
+      "reply_id": "op_df39ade4670a3eee00585b2618465852368f9ac831385c7a0b871c571c35b798",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "operads": [],
+          "prompt_template_id": "pfp_t0003",
+          "source": {
+            "blob": "a53231640e2b0c56ba1323e295c078545073a154",
+            "path": "omega_engine_pfp/infrastructure/yaml/prompts/templates/template_pfp_t0003.yaml",
+            "repository": "dbccpage/anomalon",
+            "revision": "9bd9ef0881e2b54fc9e1cd63a1c93159479fa78e"
+          }
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "template_role_registry",
+      "version": "v011",
+      "input_sha256": "423e0417da99cf2616a6f972fa622c99f43e48ca6ff67c343ed9afd81271bb72",
+      "reply_id": "op_95880569ac244836aaf2f5c1f3d2e67e1c2d939a2fe976f398c6c251956cae00",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "operads": [],
+          "prompt_template_id": "role_registry",
+          "source": {
+            "blob": "a8ce37c837ef8e81f35e70351067e21a66a40b48",
+            "path": "omega_engine_pfp/infrastructure/yaml/prompts/templates/template_role_registry.yaml",
+            "repository": "dbccpage/anomalon",
+            "revision": "9bd9ef0881e2b54fc9e1cd63a1c93159479fa78e"
+          }
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "template_single_slot",
+      "version": "v011",
+      "input_sha256": "4f4adcea94200d52055de517f5eb1349f9a94c09d5628c55a2a4ee0b8f7e95d4",
+      "reply_id": "op_04ef93ff99526000077a9df23ff348d4c51847aab24cc234b9b3417d572e38a3",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "operads": [],
+          "prompt_template_id": "single_slot",
+          "source": {
+            "blob": "d4458694f12cc3cb419b6f64b0e2f09b1b194319",
+            "path": "omega_engine_pfp/infrastructure/yaml/prompts/templates/template_single_slot.yaml",
+            "repository": "dbccpage/anomalon",
+            "revision": "9bd9ef0881e2b54fc9e1cd63a1c93159479fa78e"
+          }
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "template_standard_base",
+      "version": "v011",
+      "input_sha256": "c8b42c54c75a7515972ff319dca5dbafa35fdda11cba3ad322c272b3038bff12",
+      "reply_id": "op_5c367128aacf1a56f9c3a0c07391a939dc383e2b38a3e46ffd8e625142cf8304",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "operads": [],
+          "prompt_template_id": "standard_base",
+          "source": {
+            "blob": "f90cb2f95c8e58031339d25588ec2d0afbb8c2cf",
+            "path": "omega_engine_pfp/infrastructure/yaml/prompts/templates/template_standard_base.yaml",
+            "repository": "dbccpage/anomalon",
+            "revision": "9bd9ef0881e2b54fc9e1cd63a1c93159479fa78e"
+          }
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "template_typed_contract",
+      "version": "v011",
+      "input_sha256": "ac1f8492febbb785a6162345316eabd25495dc270e7b22529f9e3775a84ead1e",
+      "reply_id": "op_d1854efd94d18c70f4749a4273e30e9afeb20fc061b006719232e7167b445e65",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "operads": [
+            {
+              "arity": 1,
+              "input_colours": [
+                "Prompt"
+              ],
+              "operad_id": "op_e43794ec136dd78482ad502031078d43956bb9e01cf03c8a1e51f52187362773",
+              "outcome_count": 1,
+              "output_colour": "Audit",
+              "residual_note": "",
+              "stage_sequence": [
+                "INTAKE",
+                "CHECK"
+              ],
+              "trace_ids": [
+                "fresh-α",
+                "fresh-γ"
+              ]
+            },
+            {
+              "arity": 1,
+              "input_colours": [
+                "Prompt"
+              ],
+              "operad_id": "op_0412b38be04bc60931d8363d39ad60130db507906a5caf006cc47434e7b28c2e",
+              "outcome_count": 0,
+              "output_colour": "Audit",
+              "residual_note": "",
+              "stage_sequence": [
+                "CHECK",
+                "INTAKE"
+              ],
+              "trace_ids": [
+                "fresh-b"
+              ]
+            }
+          ],
+          "prompt_template_id": "typed_contract",
+          "source": {
+            "blob": "bbc772baaf9111b89ad755d84bdeaf04341a291d",
+            "path": "omega_engine_pfp/infrastructure/yaml/prompts/templates/template_typed_contract.yaml",
+            "repository": "dbccpage/anomalon",
+            "revision": "9bd9ef0881e2b54fc9e1cd63a1c93159479fa78e"
+          }
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "missing_template",
+      "version": "v011",
+      "input_sha256": "57d481bec0ea8a8ecd2e9febe602a0187320a7582ecd90058afee018bfde0f69",
+      "reply_id": "op_ee3de59a6ebf23ff2eadb6b8c13283ffb4e9fb53af7fe9761e005022486fed0c",
+      "exit": 1,
+      "payload": {
+        "error": "missing property: prompt_template_id",
+        "ok": false,
+        "row": null
+      }
+    },
+    {
+      "label": "unknown_before_trace",
+      "version": "v011",
+      "input_sha256": "7373576518e245d0fb277f1795e0ad14e05f669623ea8b0897a7e22915de8188",
+      "reply_id": "op_63d58cb36a9680fe356b60804a7ebb1f6c14e36ca81fb65eb864d239f712581f",
+      "exit": 1,
+      "payload": {
+        "error": "unknown prompt_template_id",
+        "ok": false,
+        "row": null
+      }
+    },
+    {
+      "label": "wrong_case",
+      "version": "v011",
+      "input_sha256": "57b6f891dfbf9d6c510511ba7e0ab6830106a096d23d91ec1c60f5a8237e526d",
+      "reply_id": "op_63d58cb36a9680fe356b60804a7ebb1f6c14e36ca81fb65eb864d239f712581f",
+      "exit": 1,
+      "payload": {
+        "error": "unknown prompt_template_id",
+        "ok": false,
+        "row": null
+      }
+    },
+    {
+      "label": "null_id",
+      "version": "v011",
+      "input_sha256": "e94ae9e107dd2c00e6c9a13cee2b48e1acccf8afb1db580fd3ecf2e3a1ac5764",
+      "reply_id": "op_4989b32cb45cd7d320c78e6a2feebda4b0af195fafc463bec9b43e53cedef1cc",
+      "exit": 1,
+      "payload": {
+        "error": "property prompt_template_id must be a string",
+        "ok": false,
+        "row": null
+      }
+    },
+    {
+      "label": "extra_field",
+      "version": "v011",
+      "input_sha256": "c3e75d5ae403a6576cab7b6f339a3240e0678525d941283b82268d426e4f570a",
+      "reply_id": "op_854b5606997d8b90b274fadc85919907425b4a460dc7d68bfda936b85feb06fd",
+      "exit": 1,
+      "payload": {
+        "error": "extra property: render",
+        "ok": false,
+        "row": null
+      }
+    },
+    {
+      "label": "missing_traces",
+      "version": "v011",
+      "input_sha256": "aca7b86f534a94c9c0fc575b14977ceecc47226513e013b3e40c27da87459703",
+      "reply_id": "op_5f4be1a891f9b5c6b03e9251619095aa0799a62ac14dc05fc5fbf35efebde277",
+      "exit": 1,
+      "payload": {
+        "error": "missing property: traces",
+        "ok": false,
+        "row": null
+      }
+    },
+    {
+      "label": "no_trace_array",
+      "version": "v011",
+      "input_sha256": "57f5001fc0001c0a1ad05db0e0bf311c4d466502521c83f3de40e7dbedd0a5c1",
+      "reply_id": "op_de0a6ece0822482f92699b3cc7317eb832f25cb1ccfc8b1cd5e89228ad69d8f2",
+      "exit": 1,
+      "payload": {
+        "error": "property traces must be an array",
+        "ok": false,
+        "row": null
+      }
+    },
+    {
+      "label": "bad_last_trace",
+      "version": "v011",
+      "input_sha256": "94556c84008c4d1e657d51b5f1bad34665352e339754c44adb6358da49444b69",
+      "reply_id": "op_13c05f519a42a455913c87584f4cb4e2de721bc6045f7bbe2b511bd1f4446c51",
+      "exit": 1,
+      "payload": {
+        "error": "float in hashed field",
+        "ok": false,
+        "row": null
+      }
+    },
+    {
+      "label": "pfp_stage_in_trace",
+      "version": "v011",
+      "input_sha256": "4053971a00ede918426a33ab00c1b2eed563e7c11889d64ee8db7de9bf89ec2f",
+      "reply_id": "op_c26c3ce03ebdf5939956d68b81391b345e6219985492c5cbb8248ed06e015746",
+      "exit": 1,
+      "payload": {
+        "error": "undeclared stage: stage_2_ideation.yaml",
+        "ok": false,
+        "row": null
+      }
+    }
+  ]
+}

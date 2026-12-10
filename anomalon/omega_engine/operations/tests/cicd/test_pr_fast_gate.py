@@ -512,3 +512,20 @@ def test_woland_v010_routes(monkeypatch, tmp_path, path, unit, connect):
     plan = _plan(monkeypatch, tmp_path, [path])
     assert plan["woland_v010"] is unit
     assert plan["woland_v010_connect"] is connect
+
+
+@pytest.mark.parametrize(("path", "unit", "connect"), [
+    ("src/rust/omega_engine/woland_v011/src/lib.rs", True, True),
+    ("src/rust/omega_engine/woland_v011/Cargo.lock", True, True),
+    ("anomalon/omega_engine/woland_v011/runs/NEXT-W-1/connect.py", False, True),
+    ("anomalon/omega_engine/woland_v011/runs/NEXT-W-1/connect_manifest.json", False, True),
+    ("src/rust/omega_engine/woland_v010/src/lib.rs", False, True),
+    ("anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py", False, True),
+    ("anomalon/omega_engine/ppo/plans/proposal.md", False, False),
+    ("src/rust/omega_engine/woland_v001/src/mine.rs", True, True),
+    ("anomalon/omega_engine/woland_v001/runs/NEXT-W-1/traces.json", False, False),
+])
+def test_woland_v011_routes(monkeypatch, tmp_path, path, unit, connect):
+    plan = _plan(monkeypatch, tmp_path, [path])
+    assert plan["woland_v011"] is unit
+    assert plan["woland_v011_connect"] is connect

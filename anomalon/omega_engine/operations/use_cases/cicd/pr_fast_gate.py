@@ -474,21 +474,23 @@ WOLAND_CONNECT_PREFIXES = (
 )
 
 
-def woland_version_lanes(files: Sequence[str], version: str, inputs: Sequence[str]) -> dict[str, bool]:
+def woland_version_lanes(files: Sequence[str], version: str, inputs: Sequence[str],
+                         *, unit_dependencies: Sequence[str] = ()) -> dict[str, bool]:
     crate = f"src/rust/omega_engine/woland_{version}/"
     run = f"anomalon/omega_engine/woland_{version}/runs/NEXT-W-1/"
     exact_files = {
         run + "connect.py", run + "connect_manifest.json",
         "anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py",
     }
-    if "v001" in inputs:
+    if version == "v010":
         exact_files.add("anomalon/omega_engine/woland_v001/runs/NEXT-W-1/traces.json")
     def source_input(path: str, name: str) -> bool:
         relative = path.removeprefix(f"src/rust/omega_engine/woland_{name}/")
         return relative != path and (relative in ("Cargo.toml", "Cargo.lock")
                                      or (relative.startswith("src/") and relative.endswith(".rs")))
     return {
-        f"woland_{version}": any(path.startswith(crate) for path in files),
+        f"woland_{version}": any(path.startswith(crate) or any(source_input(path, dep) for dep in unit_dependencies)
+                                 for path in files),
         f"woland_{version}_connect": any(path in exact_files or any(source_input(path, name) for name in inputs)
                                          for path in files),
     }
@@ -541,6 +543,7 @@ def development_plan(root: Path, base: str) -> dict:
         **woland_version_lanes(files, "v008", ("v007", "v008")),
         **woland_version_lanes(files, "v009", ("v008", "v009")),
         **woland_version_lanes(files, "v010", ("v001", "v009", "v010")),
+        **woland_version_lanes(files, "v011", ("v001", "v010", "v011"), unit_dependencies=("v001",)),
         "notebooks": any(p.startswith("omega_engine_education/") for p in remaining),
         "paper_tools": False,
         "alpha_source": any("099_project_anomalon/000_the_alpha_engine_replayable_harness/code/" in p
