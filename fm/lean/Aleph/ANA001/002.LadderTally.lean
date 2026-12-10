@@ -1,14 +1,14 @@
 import Aleph.ANA000.«001.Mark»
 
 /-!
-# Aleph.ANA001.Ladder.Tally — zero, next, previous, count, order, add, multiply
+# Aleph.ANA001.«002.LadderTally» — zero, next, previous, count, order, add, multiply
 
 AuthorityEffect: None.
 
 Tallies of marks: `zero` and `next`. Previous carries a typed refusal at zero.
 Counting a list, a strict order, addition and multiplication follow, each read
 back into host `Nat` through `toNat`. The subtraction obstruction closes the
-file; `Aleph.ANA001.Ladder.Signed` removes it.
+file; `Aleph.ANA001.«003.LadderSigned»` removes it.
 
 Terms: Lean core `Nat`, `List`, `Option`, and `omega` for host arithmetic after
 the `toNat` crosswalk. These are host specifications adjacent to the learner,
