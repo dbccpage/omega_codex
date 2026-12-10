@@ -1,0 +1,19 @@
+[package]
+name = "woland_v005"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "MIT OR Apache-2.0"
+description = "Woland genome, causal edge, and retrieved precedent"
+
+[dependencies]
+serde_json = "=1.0.151"
+sha2 = "=0.10.9"
+
+[lib]
+name = "woland_v005"
+path = "src/lib.rs"
+
+[[bin]]
+name = "woland_v005"
+path = "src/main.rs"

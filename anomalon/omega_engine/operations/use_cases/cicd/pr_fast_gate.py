@@ -474,6 +474,26 @@ WOLAND_CONNECT_PREFIXES = (
 )
 
 
+def woland_version_lanes(files: Sequence[str], version: str, inputs: Sequence[str]) -> dict[str, bool]:
+    crate = f"src/rust/omega_engine/woland_{version}/"
+    run = f"anomalon/omega_engine/woland_{version}/runs/NEXT-W-1/"
+    exact_files = {
+        run + "connect.py", run + "connect_manifest.json",
+        "anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py",
+    }
+    if "v001" in inputs:
+        exact_files.add("anomalon/omega_engine/woland_v001/runs/NEXT-W-1/traces.json")
+    def source_input(path: str, name: str) -> bool:
+        relative = path.removeprefix(f"src/rust/omega_engine/woland_{name}/")
+        return relative != path and (relative in ("Cargo.toml", "Cargo.lock")
+                                     or (relative.startswith("src/") and relative.endswith(".rs")))
+    return {
+        f"woland_{version}": any(path.startswith(crate) for path in files),
+        f"woland_{version}_connect": any(path in exact_files or any(source_input(path, name) for name in inputs)
+                                         for path in files),
+    }
+
+
 def woland_connect_selected(files: Sequence[str]) -> bool:
     """True when the v004 replay's runner, manifest, fixtures, or crate inputs change."""
     return any(path in WOLAND_CONNECT_FILES or path.startswith(WOLAND_CONNECT_PREFIXES) for path in files)
@@ -515,6 +535,7 @@ def development_plan(root: Path, base: str) -> dict:
         "woland_v003": any(p.startswith("src/rust/omega_engine/woland_v003/") for p in files),
         "woland_v004": any(p.startswith("src/rust/omega_engine/woland_v004/") for p in files),
         "woland_v004_connect": woland_connect_selected(files),
+        **woland_version_lanes(files, "v005", ("v004", "v005")),
         "notebooks": any(p.startswith("omega_engine_education/") for p in remaining),
         "paper_tools": False,
         "alpha_source": any("099_project_anomalon/000_the_alpha_engine_replayable_harness/code/" in p

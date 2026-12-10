@@ -218,3 +218,19 @@ run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/C
 paths = ["code/rust/src/cognitive_warfare/**", "code/rust/Cargo.toml", "code/rust/Cargo.lock", "dag/derivations/cw_migration/**", "lean4/CognitiveWarfare/Source/**", "anomalon/omega_engine/operations/operations/cicd/gates.toml"]
 timeout = 900
 why = "DER-10568..10574 and DER-10581..10586 Rust checks under code/rust/src/cognitive_warfare."
+
+[[gate]]
+id = "woland_v005_genome_tests"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "src/rust/omega_engine/woland_v005/Cargo.toml"]
+paths = ["src/rust/omega_engine/woland_v005/**"]
+timeout = 1200
+why = "Run the standalone v005 tests. A clean machine fetches locked dependencies before offline execution."
+
+[[gate]]
+id = "woland_v005_connect_replay"
+disposition = "REQUIRED"
+run = ["python", "anomalon/omega_engine/woland_v005/runs/NEXT-W-1/connect.py"]
+paths = ["src/rust/omega_engine/woland_v004/Cargo.toml", "src/rust/omega_engine/woland_v004/Cargo.lock", "src/rust/omega_engine/woland_v004/src/**/*.rs", "src/rust/omega_engine/woland_v004/src/*.rs", "src/rust/omega_engine/woland_v005/Cargo.toml", "src/rust/omega_engine/woland_v005/Cargo.lock", "src/rust/omega_engine/woland_v005/src/**/*.rs", "src/rust/omega_engine/woland_v005/src/*.rs", "anomalon/omega_engine/woland_v005/runs/NEXT-W-1/connect.py", "anomalon/omega_engine/woland_v005/runs/NEXT-W-1/connect_manifest.json", "anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py"]
+timeout = 1200
+why = "Build and run the command fixtures. Fetch the locked dependencies of each participating crate on a clean machine."
