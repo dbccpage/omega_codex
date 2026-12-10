@@ -1,39 +1,40 @@
-import Aleph.Mark
-import Aleph.PreGenesis
-import Aleph.TwoRules
-import Aleph.Collision
-import Aleph.Decoder
-import Aleph.Ladder.Apartness
-import Aleph.Ladder.Tally
-import Aleph.Ladder.Signed
-import Aleph.Ladder.Ratio
-import Aleph.SN.Apartness
-import Aleph.SN.EmptyReport
-import Aleph.SN.FourTerms
-import Aleph.SN.DropReportEmpty
-import Aleph.SN.DropRetain
-import Aleph.SN.DropDistinct
-import Aleph.SN.DropRenew
-import Aleph.SN.DropReportOnly
-import Aleph.SN.Counting
-import Aleph.SN.CarrierCut
-import Aleph.Features
-import Aleph.Learner.Terms
-import Aleph.Learner.Listing
-import Aleph.Learner.Acting
-import Aleph.Learner.ReceiptWorld
-import Aleph.Memory.Recall
-import Aleph.Memory.ClassLedger
-import Aleph.Pool.Residual
-import Aleph.Pool.LengthBound
-import Aleph.Memory.SectionReceipts
-import Aleph.CogOps.Liar
-import Aleph.CogOps.Mind
-import Aleph.CogOps.Nash
-import Aleph.CogOps.Crowd
-import Aleph.CogOps.Encounter
-import Aleph.LGGR.Gluing
-import Aleph.AlephZero.Kernel
+import Aleph.ANA000.«001.Mark»
+import Aleph.ANA000.«000.PreGen»
+import Aleph.ANA000.«002.Bare»
+import Aleph.ANA001.TwoRules
+import Aleph.ANA004.Collision
+import Aleph.ANA004.Decoder
+import Aleph.ANA001.Ladder.Apartness
+import Aleph.ANA001.Ladder.Tally
+import Aleph.ANA001.Ladder.Signed
+import Aleph.ANA001.Ladder.Ratio
+import Aleph.ANA001.Apartness
+import Aleph.ANA001.EmptyReport
+import Aleph.ANA001.FourTerms
+import Aleph.ANA001.EarlyReport
+import Aleph.ANA001.EarlyRetain
+import Aleph.ANA001.EarlyDistinct
+import Aleph.ANA001.EarlyRenew
+import Aleph.ANA001.EarlyReportOnly
+import Aleph.ANA001.Counting
+import Aleph.ANA001.CarrierCut
+import Aleph.ANA002.Features
+import Aleph.ANA002.Learner.Terms
+import Aleph.ANA002.Learner.Listing
+import Aleph.ANA002.Learner.Acting
+import Aleph.ANA002.Learner.ReceiptWorld
+import Aleph.ANA002.Memory.Recall
+import Aleph.ANA002.Memory.ClassLedger
+import Aleph.ANA002.DemandCover
+import Aleph.ANA002.Pool.LengthBound
+import Aleph.ANA002.Memory.SectionReceipts
+import Aleph.ANA006.Liar
+import Aleph.ANA006.Mind
+import Aleph.ANA006.Nash
+import Aleph.ANA006.Crowd
+import Aleph.ANA006.DemandVacuum
+import Aleph.ANA005.Gluing
+import Aleph.ANA007.Kernel
 import Aleph.AxiomReport
 
 /-!
@@ -43,46 +44,60 @@ AuthorityEffect: None.
 
 Root index only. Each module is small and restates one section of the cosmos
 DAG (`AnomalonCosmos/TheLibraryOfBabel/cosmos_dag/anomalon_cosmos_dag.json`,
-`aleph_sections`), in DAG order, over Lean core with no Mathlib:
+`aleph_sections`), in DAG order, over Lean core with no Mathlib.
+
+Folder names are the paper ids with the hyphen removed. A Lean path has no `-`.
+
+- `ANA000` is ANA-000 Pre-Genesis. A file stem there is an ordinal, a dot, and a name: `000.PreGen`, `001.Mark`, `002.Bare`.
+- `ANA001` is ANA-001 S(n). `TwoRules` is the transition pair on this rung, and it is not a counting theorem. `Ladder` is tally, signed difference, and ratio.
+- `ANA002` is ANA-002 MSS-N.
+- `ANA003` is ANA-003 Genesis. This library has no module for it.
+- `ANA004` is ANA-004 WDP. Collision and Decoder are filed here, off the S(n) rung.
+- `ANA005` is ANA-005 LGGR.
+- `ANA006` is ANA-006 CogOps.
+- `ANA007` is ANA-007 cosmos ladder.
+
+A stem with no prefix states terms that hold on that paper. `Early` marks a term taken on before that carrier supports it. `Demand` marks a requirement the file shows is not supplied. One file is one boundary.
 
 | Module | DAG section |
 | --- | --- |
-| `Aleph.Mark` | `aleph:sec_0` the bare mark `<>` |
-| `Aleph.PreGenesis` | `aleph:sec_0A` Pre-Genesis core |
-| `Aleph.TwoRules` | `aleph:sec_1` the two rules |
-| `Aleph.Collision` | `aleph:sec_2` the witnessed irreflexive difference |
-| `Aleph.Decoder` | `aleph:sec_2` finite decoder criterion |
-| `Aleph.Ladder.Apartness` | `aleph:sec_3` apartness, distinctness, identity |
-| `Aleph.Ladder.Tally` | `aleph:sec_3` zero, next, count, order, add, multiply |
-| `Aleph.Ladder.Signed` | `aleph:sec_3` signed difference |
-| `Aleph.Ladder.Ratio` | `aleph:sec_3` ratio and modulus |
-| `Aleph.SN.Apartness` | `aleph:sec_3A` apartness interface |
-| `Aleph.SN.EmptyReport` | `aleph:sec_3A` empty expression carries no report |
-| `Aleph.SN.FourTerms` | `aleph:sec_3A` four terms on a report system |
-| `Aleph.SN.DropReportEmpty` | `aleph:sec_3A` empty carrier drops the report term |
-| `Aleph.SN.DropRetain` | `aleph:sec_3A` counted list drops the retain term |
-| `Aleph.SN.DropDistinct` | `aleph:sec_3A` rebinding drops the distinct term |
-| `Aleph.SN.DropRenew` | `aleph:sec_3A` one-shot carrier drops the renew term |
-| `Aleph.SN.DropReportOnly` | `aleph:sec_3A` missing initial report on a one-point carrier |
-| `Aleph.SN.Counting` | `aleph:sec_3A` generated counting and addition |
-| `Aleph.SN.CarrierCut` | `aleph:sec_3A` directed cut and symmetric link |
-| `Aleph.Features` | `aleph:sec_4` reports as lists of added features |
-| `Aleph.Learner.Terms` | `aleph:sec_5` terms and the learner |
-| `Aleph.Learner.Listing` | `aleph:sec_6` finite listing and mistake budget |
-| `Aleph.Learner.Acting` | `aleph:sec_7` acting learner |
-| `Aleph.Learner.ReceiptWorld` | `aleph:sec_8` receipts on a four-occasion world |
-| `Aleph.Memory.Recall` | `aleph:sec_9` replies from memory |
-| `Aleph.Memory.ClassLedger` | `aleph:sec_10` ledger bound by need classes |
-| `Aleph.Pool.Residual` | `aleph:sec_11` pool learner without a cover row |
-| `Aleph.Pool.LengthBound` | `aleph:sec_11A` pool-length bound |
-| `Aleph.Memory.SectionReceipts` | `aleph:sec_12` receipts for sections 9 to 11 |
-| `Aleph.CogOps.Liar` | `aleph:sec_13` memory conflict and stratified liar |
-| `Aleph.CogOps.Mind` | `aleph:sec_14` belief shift on a carrier |
-| `Aleph.CogOps.Nash` | `aleph:sec_15` two-actor Nash profiles |
-| `Aleph.CogOps.Crowd` | `aleph:sec_16` joint report of a crowd |
-| `Aleph.CogOps.Encounter` | `aleph:sec_17` vacuum step bound |
-| `Aleph.LGGR.Gluing` | `aleph:sec_18` cochain gluing |
-| `Aleph.AlephZero.Kernel` | `aleph:sec_19` bilateral kernel |
+| `Aleph.ANA000.«001.Mark»` | `aleph:sec_0` the mark `<>`, and `Relation` on `Unit` |
+| `Aleph.ANA000.«000.PreGen»` | `aleph:sec_0A` Pre-Genesis core |
+| `Aleph.ANA000.«002.Bare»` | `aleph:sec_0` `Mark`, `Relation`, `Admission`; `aleph:sec_2` `Demand`, `Factors`, `O` |
+| `Aleph.ANA001.TwoRules` | `aleph:sec_1` transition pair on the S(n) rung, not a counting theorem |
+| `Aleph.ANA004.Collision` | `aleph:sec_2` the witnessed irreflexive difference |
+| `Aleph.ANA004.Decoder` | `aleph:sec_2` finite decoder criterion |
+| `Aleph.ANA001.Ladder.Apartness` | `aleph:sec_3` apartness, distinctness, identity |
+| `Aleph.ANA001.Ladder.Tally` | `aleph:sec_3` zero, next, count, order, add, multiply |
+| `Aleph.ANA001.Ladder.Signed` | `aleph:sec_3` signed difference |
+| `Aleph.ANA001.Ladder.Ratio` | `aleph:sec_3` ratio and modulus |
+| `Aleph.ANA001.Apartness` | `aleph:sec_3A` apartness interface |
+| `Aleph.ANA001.EmptyReport` | `aleph:sec_3A` empty expression carries no report |
+| `Aleph.ANA001.FourTerms` | `aleph:sec_3A` four terms on a report system |
+| `Aleph.ANA001.EarlyReport` | `aleph:sec_3A` report term taken on before the empty carrier supports it |
+| `Aleph.ANA001.EarlyRetain` | `aleph:sec_3A` retain term taken on before the counted list supports it |
+| `Aleph.ANA001.EarlyDistinct` | `aleph:sec_3A` distinct term taken on before the rebinding supports it |
+| `Aleph.ANA001.EarlyRenew` | `aleph:sec_3A` renew term taken on before the one-shot carrier supports it |
+| `Aleph.ANA001.EarlyReportOnly` | `aleph:sec_3A` initial report taken on before the one-point carrier supports it |
+| `Aleph.ANA001.Counting` | `aleph:sec_3A` generated counting and addition |
+| `Aleph.ANA001.CarrierCut` | `aleph:sec_3A` directed cut and symmetric link |
+| `Aleph.ANA002.Features` | `aleph:sec_4` reports as lists of added features |
+| `Aleph.ANA002.Learner.Terms` | `aleph:sec_5` terms and the learner |
+| `Aleph.ANA002.Learner.Listing` | `aleph:sec_6` finite listing and mistake budget |
+| `Aleph.ANA002.Learner.Acting` | `aleph:sec_7` acting learner |
+| `Aleph.ANA002.Learner.ReceiptWorld` | `aleph:sec_8` receipts on a four-occasion world |
+| `Aleph.ANA002.Memory.Recall` | `aleph:sec_9` replies from memory |
+| `Aleph.ANA002.Memory.ClassLedger` | `aleph:sec_10` ledger bound by need classes |
+| `Aleph.ANA002.DemandCover` | `aleph:sec_11` cover row demanded and not supplied |
+| `Aleph.ANA002.Pool.LengthBound` | `aleph:sec_11A` pool-length bound |
+| `Aleph.ANA002.Memory.SectionReceipts` | `aleph:sec_12` receipts for sections 9 to 11 |
+| `Aleph.ANA006.Liar` | `aleph:sec_13` memory conflict and stratified liar |
+| `Aleph.ANA006.Mind` | `aleph:sec_14` belief shift on a carrier |
+| `Aleph.ANA006.Nash` | `aleph:sec_15` two-actor Nash profiles |
+| `Aleph.ANA006.Crowd` | `aleph:sec_16` joint report of a crowd |
+| `Aleph.ANA006.DemandVacuum` | `aleph:sec_17` superluminal proper time demanded and refused |
+| `Aleph.ANA005.Gluing` | `aleph:sec_18` cochain gluing |
+| `Aleph.ANA007.Kernel` | `aleph:sec_19` bilateral kernel |
 | `Aleph.AxiomReport` | `aleph:sec_20` axiom report |
 -/
 

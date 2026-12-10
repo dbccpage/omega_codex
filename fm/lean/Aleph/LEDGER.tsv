@@ -1,10 +1,10 @@
 path	pillar	rung	aleph_section	disposition	aleph_module	archived_to	note
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/lean4/lakefile.lean	atlas	R0		SCAFFOLD			DAG lifecycle scaffold
-atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/lean4/ListedHistorySummary.lean	atlas	R0	aleph:sec_0A	LESSON_ONLY	Aleph.PreGenesis		crosswalk names this id; module restates aleph_001, not this file body
-atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/lean4/PreGenesisOwe05Bridge.lean	atlas	R0	aleph:sec_0A	LESSON_ONLY	Aleph.PreGenesis		crosswalk names this id; module restates aleph_001, not this file body
+atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/lean4/ListedHistorySummary.lean	atlas	R0	aleph:sec_0A	LESSON_ONLY	Aleph.ANA000.«000.PreGen»		crosswalk names this id; module restates aleph_001, not this file body
+atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/lean4/PreGenesisOwe05Bridge.lean	atlas	R0	aleph:sec_0A	LESSON_ONLY	Aleph.ANA000.«000.PreGen»		crosswalk names this id; module restates aleph_001, not this file body
 atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/lakefile.lean	atlas	R1		SCAFFOLD			DAG lifecycle scaffold
 atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/MirrorWitnessTransport.lean	atlas	R1		PENDING			source file is on disk; no per-file restatement in Aleph
-atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/SnArithmetic.lean	atlas	R1	aleph:sec_3A	LESSON_ONLY	Aleph.SN.FourTerms		crosswalk names this id; module restates aleph_001, not this file body
+atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/SnArithmetic.lean	atlas	R1	aleph:sec_3A	LESSON_ONLY	Aleph.ANA001.FourTerms		crosswalk names this id; module restates aleph_001, not this file body
 atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/SnCarrier.lean	atlas	R1		PENDING			source file is on disk; no per-file restatement in Aleph
 atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/SnOffImage.lean	atlas	R1		PENDING			source file is on disk; no per-file restatement in Aleph
 atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/SnSyntax.lean	atlas	R1		PENDING			source file is on disk; no per-file restatement in Aleph
@@ -29,7 +29,7 @@ atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/domains/physics/lean4/ph
 atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/domains/physics/lean4/regge_wdw_core.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
 atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/lean4/lakefile.lean	atlas	R2		SCAFFOLD			DAG lifecycle scaffold
 atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/lean4/MssnFiniteAlgebra.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
-atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/lean4/MssnObstructionDetector.lean	atlas	R2	aleph:sec_8	LESSON_ONLY	Aleph.Learner.ReceiptWorld		crosswalk names this id; module restates aleph_001, not this file body
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/lean4/MssnObstructionDetector.lean	atlas	R2	aleph:sec_8	LESSON_ONLY	Aleph.ANA002.Learner.ReceiptWorld		crosswalk names this id; module restates aleph_001, not this file body
 atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/lean4/MssnQuantumTransfer.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
 atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/lean4/MssnSimplicialGauge.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
 atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/lean4/MssnSmithNormalForm.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
@@ -327,7 +327,7 @@ atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8
 atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8Rep.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
 atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
 atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9Rep.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
-atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference.lean	atlas	R4	aleph:sec_2	OUT_OF_SCOPE_CLASSICAL	Aleph.Collision		DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference.lean	atlas	R4	aleph:sec_2	OUT_OF_SCOPE_CLASSICAL	Aleph.ANA004.Collision		DAG uses_classical
 atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
 atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
 atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/03_kernel_composition.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
@@ -514,17 +514,17 @@ atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_darkening/lean4/In
 atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_darkening/lean4/ObserverCompletionModel.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
 atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_darkening/lean4/SourceAudit.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
 atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_knowledge_transfer/lean4/PartialSender.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
-atlas/papers/000_anomalon_cosmos/ANA-007-COSMOS-LADDER/code/CosmosLadderCore.lean	atlas	R7	aleph:sec_19	LESSON_ONLY	Aleph.AlephZero.Kernel		crosswalk names this id; module restates aleph_001, not this file body
+atlas/papers/000_anomalon_cosmos/ANA-007-COSMOS-LADDER/code/CosmosLadderCore.lean	atlas	R7	aleph:sec_19	LESSON_ONLY	Aleph.ANA007.Kernel		crosswalk names this id; module restates aleph_001, not this file body
 atlas/papers/000_anomalon_cosmos/provenance/cosmos/Anomalon.lean	atlas	R0		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U0/BoundaryWeights.lean	U0	R2		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U0/ClosureContinuation.lean	U0	R3		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U0/ConcernRetake.lean	U0	R3		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U0/CueWindows.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
-fm/lean/AnomalonCosmos/U0/DecisionMemory.lean	U0	R3	aleph:sec_9	LESSON_ONLY	Aleph.Memory.Recall		crosswalk names this id; module restates aleph_001, not this file body
+fm/lean/AnomalonCosmos/U0/DecisionMemory.lean	U0	R3	aleph:sec_9	LESSON_ONLY	Aleph.ANA002.Memory.Recall		crosswalk names this id; module restates aleph_001, not this file body
 fm/lean/AnomalonCosmos/U0/FactorDomainsCompat.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U0/InterpreterLimits.lean	U0	R2		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U0/KeepEndorsement.lean	U0	R3		PENDING			source file is on disk; no per-file restatement in Aleph
-fm/lean/AnomalonCosmos/U0/NetworkFidelity.lean	U0	R5	aleph:sec_14	LESSON_ONLY	Aleph.CogOps.Mind		crosswalk names this id; module restates aleph_001, not this file body
+fm/lean/AnomalonCosmos/U0/NetworkFidelity.lean	U0	R5	aleph:sec_14	LESSON_ONLY	Aleph.ANA006.Mind		crosswalk names this id; module restates aleph_001, not this file body
 fm/lean/AnomalonCosmos/U0/ObsDescentBridge.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U0/Observation.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U0/ObservationCompat.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
@@ -545,7 +545,7 @@ fm/lean/AnomalonCosmos/U0/SuccessionDuration.lean	U0	R1		PENDING			source file i
 fm/lean/AnomalonCosmos/U0/SupplyAndDemand.lean	U0	R2		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U0/ThreePointMapInvalidation.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U0/TransportObstruction.lean	U0	R5		PENDING			source file is on disk; no per-file restatement in Aleph
-fm/lean/AnomalonCosmos/U0/U0Beginning.lean	U0	R0	aleph:sec_0A	LESSON_ONLY	Aleph.PreGenesis		crosswalk names this id; module restates aleph_001, not this file body
+fm/lean/AnomalonCosmos/U0/U0Beginning.lean	U0	R0	aleph:sec_0A	LESSON_ONLY	Aleph.ANA000.«000.PreGen»		crosswalk names this id; module restates aleph_001, not this file body
 fm/lean/AnomalonCosmos/U0/WindowCapacity.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U1/19L57G1/Answers.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U1/19L57G1/Attachment.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
@@ -780,15 +780,15 @@ fm/lean/AnomalonCosmos/U1/BypassContact.lean	U1	R3		PENDING			source file is on 
 fm/lean/AnomalonCosmos/U1/ColumnInstallation.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U1/ComputationDescent.lean	U1	R1		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U1/ContactHandoff.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
-fm/lean/AnomalonCosmos/U1/ContextProgram.lean	U1	R3	aleph:sec_3A	LESSON_ONLY	Aleph.SN.FourTerms		crosswalk names this id; module restates aleph_001, not this file body
+fm/lean/AnomalonCosmos/U1/ContextProgram.lean	U1	R3	aleph:sec_3A	LESSON_ONLY	Aleph.ANA001.FourTerms		crosswalk names this id; module restates aleph_001, not this file body
 fm/lean/AnomalonCosmos/U1/ContextReadings.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U1/DerivationBasic.lean	U1	R0		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U1/DiffInterface.lean	U1	R0		PENDING			source file is on disk; no per-file restatement in Aleph
-fm/lean/AnomalonCosmos/U1/EncounterAlignment.lean	U1	R7	aleph:sec_19	LESSON_ONLY	Aleph.AlephZero.Kernel		crosswalk names this id; module restates aleph_001, not this file body
+fm/lean/AnomalonCosmos/U1/EncounterAlignment.lean	U1	R7	aleph:sec_19	LESSON_ONLY	Aleph.ANA007.Kernel		crosswalk names this id; module restates aleph_001, not this file body
 fm/lean/AnomalonCosmos/U1/EncounterCollision.lean	U1	R1		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U1/Eschaton.lean	U1	R0		SCAFFOLD			DAG lifecycle scaffold
 fm/lean/AnomalonCosmos/U1/FixedCueResponse.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
-fm/lean/AnomalonCosmos/U1/FourStartingPoints.lean	U1	R0	aleph:sec_0A	LESSON_ONLY	Aleph.PreGenesis		crosswalk names this id; module restates aleph_001, not this file body
+fm/lean/AnomalonCosmos/U1/FourStartingPoints.lean	U1	R0	aleph:sec_0A	LESSON_ONLY	Aleph.ANA000.«000.PreGen»		crosswalk names this id; module restates aleph_001, not this file body
 fm/lean/AnomalonCosmos/U1/GenesisPassage.lean	U1	R3		SCAFFOLD			DAG lifecycle scaffold
 fm/lean/AnomalonCosmos/U1/GenesisPrototype.lean	U1	R0		SCAFFOLD			DAG lifecycle scaffold
 fm/lean/AnomalonCosmos/U1/GenesisReadings.lean	U1	R3		SCAFFOLD			DAG lifecycle scaffold
