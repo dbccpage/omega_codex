@@ -3,7 +3,7 @@
 **AuthorityEffect:** None
 **authorized_by:** null
 
-**Terms.** These are drafts for review. This file sits outside the three trees named by the compressed-documentation ledger, so that ledger is unchanged. v004 through v010 keep the single capability already written in `experiments/anomalon/omega_engine_moscow/woland_v0001/roadmap_v002_v010.md`. This file does not rebuild those versions and does not assign their capability to a second version. v011 is one milestone because a mine then accepts an allowed template id. v012 is one catalog registration. The eleven stage rows and twenty mode paths are data rows inside that registration. They are not thirty-one versions. The yaml is cited from anomalon commit `9bd9ef0881e2b54fc9e1cd63a1c93159479fa78e`, tree `omega_engine_pfp/`, and it is not copied. Versions after v012 are not assigned. A later milestone is added only when the four answers below can be written for it. `authority_effect` stays `None`. `authorized_by` stays null. This file is not a receipt and not a V1.0RC.
+**Terms.** These are drafts for review. This file sits outside the three trees named by the compressed-documentation ledger, so that ledger is unchanged. v004 through v010 each keep one capability. The v008 seat membership decision below revises the earlier five-seat draft in `experiments/anomalon/omega_engine_moscow/woland_v0001/roadmap_v002_v010.md`. This file does not rebuild those versions and does not assign their capability to a second version. v011 is one milestone because a mine then accepts an allowed template id. v012 is one catalog registration. The eleven stage rows and twenty mode paths are data rows inside that registration. They are not thirty-one versions. The yaml is cited from anomalon commit `9bd9ef0881e2b54fc9e1cd63a1c93159479fa78e`, tree `omega_engine_pfp/`, and it is not copied. Versions after v012 are not assigned. A later milestone is added only when the four answers below can be written for it. `authority_effect` stays `None`. `authorized_by` stays null. This file is not a receipt and not a V1.0RC.
 
 ## Milestone rule
 
@@ -22,13 +22,13 @@ The mine that prompted this draft is `anomalon/omega_engine/woland_versions/runs
 
 The v001 stage list is `INTAKE`, `PROPOSE`, `CHECK`, `CRITIQUE`, `INTEGRATE`, `MINE`, `SEAL`. The PFP public pipeline is eleven other stages, controller `pfp-staged.0.3`, files `stage_1_admit.yaml` through `stage_11_evidence_plan.yaml`. The four lists already kept apart in `experiments/anomalon/omega_engine_moscow/woland_v0001/documentation/06_opponent_open.md` stay apart. The eleven-stage pipeline is a further list. `RQ-WOL-04` stays OPEN. No version in this file merges those schedulers.
 
-The live call set named for v008 remains Construct, Discriminate, Check, Critique, and Integrate. PFP stage seats `seat_begemot`, `seat_koroviev`, `seat_woland`, `seat_margarita`, and `seat_the_master` are inactive labels on the stage row that cites them. A binding version records the label and does not dispatch it.
+The December 10, 2026 product decision retains the 22 primary Teamwork seats from the retinue review section 2.1 in their listed order. A smaller active roster needs a paired outcome comparison. Construct, Discriminate, Check, Critique, and Integrate remain the five v001 protocol roles. The v008 binding is recorded locally. PFP stage seats `seat_begemot`, `seat_koroviev`, `seat_woland`, `seat_margarita`, and `seat_the_master` are inactive labels on the stage row that cites them. A binding version records the label and does not dispatch it.
 
 The eight-letter tape stays the v003 alphabet. A PFP stage name, a mode id, and a template slug are not tape letters.
 
 ## v004–v010
 
-Each row's capability, demo, and falsifier stay in `experiments/anomalon/omega_engine_moscow/woland_v0001/roadmap_v002_v010.md`. The neighbor is a catalog file a later reader may open. The neighbor is not the capability, and this draft does not import it.
+Except for the revised v008 seat count, each row's capability, demo, and falsifier stay in `experiments/anomalon/omega_engine_moscow/woland_v0001/roadmap_v002_v010.md`. The neighbor is a catalog file a later reader may open. The neighbor is not the capability, and this draft does not import it.
 
 | Version | Capability that stays | Catalog neighbor, not imported |
 | --- | --- | --- |
@@ -36,7 +36,7 @@ Each row's capability, demo, and falsifier stay in `experiments/anomalon/omega_e
 | v005 | One genome id, no self-edge, retrieved precedent at causal weight zero. | `prompts/templates/template_p_star_family.yaml` and `template_p_subprompt_family.yaml` |
 | v006 | One `import Init` Lean snippet and its exit code. | `modes/mode_09_lean4_proof_kernel_elaboration/contract.yaml` |
 | v007 | Local Symbol Game shell: a typed refusal or a replay id. No path dependency on `symbol_host_runtime`. | `modes/modes_manifest.yaml` |
-| v008 | Active seats stay the five v001 names. Other names stay inactive. | PFP stage seats listed above |
+| v008 | Bind the 22 ordered primary Teamwork seats. Refuse an extra, missing, or reordered name. See the [v008 decision and test](../../../src/rust/omega_engine/woland_v008/NOTE.md). | PFP stage seats listed above |
 | v009 | Moves discharge, build, enlarge, refuse. `authorized_by` stays null. | `modes/mode_14_fail_closed_typed_refusal/contract.yaml` |
 | v010 | Adjacent identical idempotent labels collapse. Distinct labels keep order. | `modes/mode_05_skill_injection_and_operad_morphisms/contract.yaml` |
 

@@ -538,6 +538,7 @@ def development_plan(root: Path, base: str) -> dict:
         **woland_version_lanes(files, "v005", ("v004", "v005")),
         **woland_version_lanes(files, "v006", ("v005", "v006")),
         **woland_version_lanes(files, "v007", ("v006", "v007")),
+        **woland_version_lanes(files, "v008", ("v007", "v008")),
         "notebooks": any(p.startswith("omega_engine_education/") for p in remaining),
         "paper_tools": False,
         "alpha_source": any("099_project_anomalon/000_the_alpha_engine_replayable_harness/code/" in p
