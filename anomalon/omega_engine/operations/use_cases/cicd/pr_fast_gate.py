@@ -536,6 +536,7 @@ def development_plan(root: Path, base: str) -> dict:
         "woland_v004": any(p.startswith("src/rust/omega_engine/woland_v004/") for p in files),
         "woland_v004_connect": woland_connect_selected(files),
         **woland_version_lanes(files, "v005", ("v004", "v005")),
+        **woland_version_lanes(files, "v006", ("v005", "v006")),
         "notebooks": any(p.startswith("omega_engine_education/") for p in remaining),
         "paper_tools": False,
         "alpha_source": any("099_project_anomalon/000_the_alpha_engine_replayable_harness/code/" in p
