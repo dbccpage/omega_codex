@@ -40,3 +40,27 @@ class TestGF2Matrix(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_zero_row_matrix_preserves_ambient_space_through_numeric_bridge():
+    original = GF2Matrix([], cols=4)
+    assert GF2Matrix.from_basic_matrix(original.to_basic_matrix()).shape() == (0, 4)
+
+
+def test_shape_and_exact_scalar_refusals():
+    import pytest
+    from omega_engine_majorana.engines.terminalizer import terminalize, validate_complex
+
+    for d0, d1, residual in [
+        ([[1], [0, 1]], [], [1, 0]),
+        ([[1]], GF2Matrix([], cols=2), [0]),
+        ([[1]], [], [0.25]),
+        ([["0"]], [], [0]),
+    ]:
+        assert terminalize(d0, d1, residual)["terminal_status"] == "RepresentationInvalid"
+    assert not validate_complex([[1]], GF2Matrix([], cols=2))
+    assert terminalize([[-3]], [], [5])["terminal_status"] == "Exact"
+    with pytest.raises(ValueError):
+        GF2Matrix([[0]], cols=2)
+    with pytest.raises(ValueError):
+        GF2Matrix([], cols=-1)

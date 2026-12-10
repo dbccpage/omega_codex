@@ -38,9 +38,9 @@ class GF2ChainComplex:
         """
         data = [[0] * self.num_edges for _ in range(self.num_vertices)]
         for edge_idx, (u, v) in enumerate(self.graph.edges()):
-            data[u][edge_idx] = 1
-            data[v][edge_idx] = 1
-        return GF2Matrix(data)
+            data[u][edge_idx] ^= 1
+            data[v][edge_idx] ^= 1
+        return GF2Matrix(data, cols=self.num_edges)
 
     def boundary_2(self) -> GF2Matrix:
         """
@@ -56,8 +56,8 @@ class GF2ChainComplex:
             for edge_idx in edge_indices:
                 if edge_idx < 0 or edge_idx >= self.num_edges:
                     raise ValueError(f"Face {face_idx} references invalid edge {edge_idx}")
-                data[edge_idx][face_idx] = 1
-        return GF2Matrix(data)
+                data[edge_idx][face_idx] ^= 1
+        return GF2Matrix(data, cols=self.num_faces)
 
     def validate_chain(self) -> None:
         """

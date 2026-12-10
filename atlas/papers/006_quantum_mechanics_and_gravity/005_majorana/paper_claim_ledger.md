@@ -1,0 +1,159 @@
+# The Majorana problem — claim ledger
+
+Consolidated edition, 10 December 2026 · [Paper](paper.md) · [Edition history](paper_change_log.md)
+
+The original IDs retain their meanings. A row can contain a model definition, a prose proof, a finite computation, and an open device question with different evidence for each. “Lean” below refers to the proposition in the linked local file. “Recorded” identifies a result deposited by an earlier edition. All receipts have `AuthorityEffect: None›.
+
+## Monograph and QM-212 crosswalk
+
+| Original IDs | Result and terms in this edition | Evidence and limit |
+|---|---|---|
+| MAJ-C1 · QM_212-C1 | Identifying a target from measured data requires the target to be constant on each measurement fiber. The device realization remains open. | §1 and §7. `kernel_blocks_linear_decoder› and `augmented_probe_separates› apply to declared maps. [Lean](lean4/Majorana/ExactWitnesses.lean) |
+| MAJ-C2 · QM_212-C2 | If $D_1D_0=0$, image, closed non-image, and open residuals partition $C^1$. | §2 proves exhaustion by cases. `trichotomy_pairwise_disjoint› proves exclusion on the given complex. [Lean](lean4/Majorana/Core.lean) |
+| MAJ-C3 · QM_212-C3 | Dense elimination decides the three-way split in $O(n^3)$ field operations, where $n$ bounds all three dimensions. | Algorithm and prose bound. `gaussian_elimination_cubic_bound› proves $n^3\le n^3$ for a defined cost. End-to-end complexity in Lean remains open. [Implementation](code/python/omega_engine_majorana/engines/terminalizer.py) |
+| MAJ-C4 · QM_212-C4 | A failed boundary composition or malformed carrier receives `RepresentationInvalid›. | `nilpotency_refusal_sound› gives the formal implication from a counterexample vector. The executable checks shape and composition. [Regression inventory](code/python/omega_engine_majorana/tests/test_representation_invalid_inventory.py) |
+| MAJ-C5 · QM_212-C5 | Planar and periodic schedules are finite cell models. Threshold and hardware conclusions require a noise model and an architecture. | The Lean implication from `err_weight < code_distance› to itself supplies no threshold estimate. [Paper §3](paper.md#3-recovery-from-a-syndrome) |
+| MAJ-C6 · QM_212-C6 | The wire Hamiltonian and its phase diagram are imported. Sweet-spot bulk pairs leave the boundary modes unpaired in the model. | Finite index and decoupling facts. The all-length two-twist result has its own terms in M-R1. [GIN and Kitaev](lean4/Majorana/GinAndKitaev.lean) |
+| MAJ-C7 · QM_212-C7 | With the stated Ising data, $F^2=I$, $B_1B_2B_1=B_2B_1B_2$, and all four specialized hexagon entries agree. | Exact cyclotomic arithmetic, with cleared denominators in Lean. The older floating comparison and its correction are dated below. [Lean](lean4/Majorana/ExactWitnesses.lean) · [Python](code/python/omega_engine_majorana/engines/exact_algebraic_verifier.py) |
+| MAJ-C8 · QM_212-C8 | Parity eigenvalues and sector bookkeeping are algebraic observables. A capacitance measurement requires a separate forward and readout model. | Declared CAR/parity structure and finite-sector controls. [Clifford parity](lean4/mathlib/MajoranaCliffordParity.lean) |
+| MAJ-C9 · QM_212-C9 | Sign cancellation or Pfaffian positivity holds for specified symmetries and pairings. General sign sampling remains open here. | Involution argument and signed pushforward counterexample. [GIN](lean4/FermionGinCore.lean) · [Pushforward](lean4/ContainerlessSignPushforward.lean) |
+| MAJ-C10 · QM_212-C10 | A vendor narrative supplies neither a carrier identification nor an error-qualified detector map. | Experimental inference remains open. [Readout boundary](code/python/omega_engine_majorana/engines/finite_readout.py) |
+| MAJ-C11 · QM_212-C11 | A zero face syndrome can contain a nontrivial logical class. | `local_green_not_global_red› unpacks a definition. The eight-edge obstruction and class counts have a separate proof. [Readout obstructions](lean4/Majorana/ReadoutObstructions.lean) |
+| MAJ-C12 · QM_212-C12 | The disk, cylinder and torus fixtures give first cohomology dimensions 0, 1 and 2 from matrix ranks. | Python computes the ranks. Lean's topology-tag equalities evaluate assigned integers, and the Mathlib companion checks arithmetic on supplied ranks. [Carrier tests](code/python/omega_engine_majorana/tests/test_surface_carrier.py) · [Companion](lean4/mathlib/EvaluatorControls.lean) |
+| MAJ-C13 · QM_212-C13 | The former tetron construction fills its independent cycles at $T=1,\dots,4$, leaving no logical class. | Retraction of a carrier interpretation. An identity-map model in Lean illustrates the obstruction. [Legacy carrier](code/python/omega_engine_majorana/carriers/tetron_carrier.py) · [Controls](lean4/Majorana/ReadoutControls.lean) |
+| MAJ-C14 · QM_212-C14 | The $3\times4$ torus fixture gives class weights $0,3,4,7$. Grid-family formulas describe the computed fixtures. | The $2\times2$ minimum is proved by enumeration in Lean. The all-grid distance formula remains a separate obligation. [Finite proof](lean4/Majorana/TorusDistance.lean) · [Report](code/python/omega_engine_majorana/artifacts/tetron_homology_report.json) |
+| MAJ-C15 · QM_212-C15 | Arbitrary binary minimum coset weight is NP-hard. A visited candidate gives an upper bound. A feasible cut dual gives a lower bound. Equality after rounding certifies the weight. | Complexity is imported for the general code family. The search and LP witnesses are checked on supplied instances. [Lean weak duality](lean4/Majorana/ExactWitnesses.lean) · [Python](code/python/omega_engine_majorana/engines/harmonic.py) |
+| MAJ-C16 · QM_212-C16 | The historical $6\times6$ run reported about 17 ms per residual for the three-way split. | Historical machine timing. It supplies neither a worst-case wall-clock guarantee nor the cost of computing a minimum. [Deposited benchmark](code/python/omega_engine_majorana/artifacts/tetron_homology_report.json) |
+| MAJ-C17 · QM_212-C17 | On the binary alphabet and finite $p\ge1$, the sum of the $p$th powers equals Hamming weight. The minimizers coincide. | Coordinatewise prose proof. The Core statement repeats the weight fold. The Mathlib companion checks each binary coordinate for positive integral exponent. [Core](lean4/Majorana/Core.lean) · [Companion](lean4/mathlib/EvaluatorControls.lean) |
+| MAJ-C18 | Minimizing the positive model envelope compares leakage with poisoning. Inferring a lower bound on measured defect remains open. | `transfer_defect_lower_bound_pos› proves a product of positive naturals is positive. `defect_zero_below_envelope› supplies the zero-defect control. [Controls](lean4/Majorana/ReadoutControls.lean) |
+| MAJ-C19 | For the stipulated terms $a/T^2+bT^p$ the minimized power of $b$ is $2/(p+2)$. A bath-to-exponent and device-error derivation remains open. | Conditional calculation and numerical model. [Python transfer models](code/majorana_transfer_bounds.py) |
+| MAJ-C20 | A model with $M$ arms has $\binom M2$ unordered pairs. Disorder and transfer estimates depend on the specified gap and couplings. | `multiterminal_crosstalk_channels_pos› proves positive channel count for $M\ge4$. Physical disorder law and error floor remain open. [Core](lean4/Majorana/Core.lean) · [Model tests](code/tests/unit/test_open_system_transfer_bounds.py) |
+
+## Terminalization preprint
+
+| ID | Original subject | Current disposition |
+|---|---|---|
+| CLM-MJ-001 | Polynomial finite terminalization | §2 gives the elimination algorithm and its field-operation bound. Minimum-weight repair has separate complexity. |
+| CLM-MJ-002 | Residual trichotomy | MAJ-C2. Exactness and closedness refer to the supplied maps. |
+| CLM-MJ-003 | 30 unit tests in 0.126 seconds | Historical measurement from the July preprint. This edition's runs are recorded in the change log. |
+| CLM-MJ-004 | Three-channel example | §2 gives each residual and its witness. M-R5 identifies the runnable demonstration. |
+| CLM-MJ-005 | Proposed nilpotency, trichotomy and runtime formalization | Pairwise exclusion and the refusal implication now have proofs. The preprint's proposed full algorithm, complexity and refinement theorem remains open. |
+| CLM-MJ-006 | Device and authority boundary | §1 and §7 state the missing physical terms. A recomputed certificate is a finite algebraic receipt. |
+
+## Readout program
+
+| ID | Source status | Result in the unified paper |
+|---|---|---|
+| M-R1 | recorded | For every $L=m+2$, the two fixed points have equal squared matrices and Pfaffian products $+1,-1$. The local integer census covers $L=2,\ldots,12$. [Proof](lean4/Majorana/ReadoutObstructions.lean) |
+| M-R2 | recorded | All 32 closed records have zero syndrome. Eight coboundaries partition them into four loop classes. Two binary readings are minimal for naming the four classes. [Proof](lean4/Majorana/ReadoutObstructions.lean) |
+| M-R3 | checked | Minimum nontrivial weight two, no closed single edge, guaranteed correction radius zero, on the specified eight edges. [Proof](lean4/Majorana/TorusDistance.lean) |
+| M-R4 | killed | The proposed unweighted binary $\ell^1$ versus $\ell^2$ minimizer separation is refuted. [Paper §4](paper.md#4-tetron-arrays-and-the-cost-of-a-representative) |
+| M-R5 | reported | The three-channel engine emits the exact, closed and open witnesses in §2. These fixture outputs are independently replayed. [Replay](code/python/readout_replay.py) |
+| M-R6 | open | Device Hamiltonian and bath, resolved twist and loop measurements, carrier identification, and a justified bridge to the measured apparatus remain outstanding. [Refusal code](code/python/omega_engine_majorana/engines/finite_readout.py) |
+
+## Tetron benchmark and falsifiers
+
+IDs in this table belong to the 5 August tetron ledger. “Measured” refers to the recorded instances. The artifact retains the exact inputs and outputs of its ten certificate rows. [Report](code/python/omega_engine_majorana/artifacts/tetron_homology_report.json)
+
+| ID | Result, cost or unresolved comparison |
+|---|---|
+| A1 | The constructed surfaces satisfy $D_1D_0=0$ on the tested sizes. |
+| A2 | Computed Betti numbers match the rank and Euler-characteristic calculations. |
+| A3 | The former tetron carrier has trivial first cohomology on sizes 1–4. |
+| A4 | Exhaustive image search agrees with an independent enumeration over all vertex assignments on the small fixtures. |
+| A5 | Exact minimum and canonical bit-mask tie break are constant over the coset. |
+| A6 | The returned gauge $\alpha$ reconstructs the exhibited representative. |
+| A7 | Closed-class coordinates are additive and gauge invariant. Open residuals have no $H^1$ coordinates. |
+| A8 | Disk, cylinder and torus fixture distances have the values described in MAJ-C14. |
+| A9 | The $3\times4$ diagonal class has weight $3+4=7$. |
+| A10 | Each closed class contains $2^{\operatorname{rank} D_0}$ records. The small-carrier census checks this independently. |
+| A11 | The search-budget flag controls whether the classifier emits `TypedHarmonic›. |
+| A12 | Classified receipts replay from matrices, residual and budget. Tampering with a derived certificate field fails verification. |
+| A13 | One historical uniform sample gave 400/400 open records. The exact uniform probability of closedness is $2^{-\operatorname{rank}D_1}$. |
+| B1 | The RREF representative attained the minimum on the reported closed cosets of four small fixtures. Generalization is open. |
+| B2 | On the sampled open cosets, RREF exceeded the minimum in 36–54%, with largest observed gap four. |
+| B3 | Equivalence to a private-Majorana construction with explicit coupler plaquettes remains unverified. |
+| C1 | Three-way classification uses elimination. The $6\times6$ timing is historical. |
+| C2 | Exact Gray-code traversal costs $2^{\operatorname{rank}D_0}$ visits. On graph incidence matrices the objective counts unsatisfied signed edge constraints. |
+| C3 | The $6\times6$ torus image has $2^{35}$ elements. The historical dense-Hilbert baseline estimated 1,024 GiB at that size and did not run it. |
+| D1 | Binary $\ell^p$ minimizers coincide. A real-valued Hodge comparison uses another carrier. |
+| D2 | A tetron 2-cell is a model input. Physical Majorana operation requires experimental evidence. |
+| D3 | A dense eigensolve and a parity-class computation have different outputs. Their timings cannot establish a capability comparison. |
+| D4 | `AuthorityEffect: None›. The diagnostic terminal carries its algebraic witness. |
+| D5 | Minimizing within one gauge coset on an open residual does not decode the full syndrome fiber. |
+| E | The dated record leaves higher-genus extrapolation, private modes, stronger search methods, Rust benchmarking and live cross-language parity open for that implementation. |
+| F1 | Historical Rust structure tables agreed with static Python fixtures on seven instances. |
+| F2 | Historical Rust and Python four-class weight tables agreed on the $3\times4$ fixture. |
+| F3 | The recorded Rust projection agreed with brute force on its tested domain. |
+| F4 | The recorded Rust classifier also downgraded capped searches. |
+| F5 | The originating Rust suite recorded 79 tests and eight killed mutations. This entry preserves that run's provenance. |
+
+The proposed discrimination tiers ask whether an exhibited dual closes a cost gap, whether a specified detector distinguishes alternative states, and which operations lie in a proposed simulation class. An LP gap, equal readings on differently labeled states, and an operation outside the class are the respective falsifiers. [Paper §7](paper.md#7-transfer-to-a-device-remains-open)
+
+## Research register
+
+| Nodes | Role |
+|---|---|
+| MAJ-01 · MAJ-02 · MAJ-03 | Cochain split, CAR/Jordan–Wigner, involution cancellation and sweet-spot boundary modes. |
+| MAJ-04 · MAJ-05 · MAJ-06 | Ring twist product, torus detector inadequacy, finite distance and repair radius. |
+| MAJ-07 · MAJ-08 · MAJ-09 | Binary norm identity and carrier retraction, exact Ising data, minimum coset weight and LP dual bounds. |
+| MAJ-10 · MAJ-11 | Conditional noise/disorder schedules and the imported continuum complexity boundary. |
+| MAJ-12 · MAJ-13 · MAJ-14 | Device and readout terms, then an engineering viability assessment. All three remain open. |
+
+The deposited [research DAG](majorana_research_dag.json) records dependencies. The following crosswalk preserves the October audit so that later finite results can be compared with what was open at the time. TFQ-1171 now has exact specialized algebra, TFQ-1181 has the finite weak-duality certificate, and TFQ-1182 has finite measurement counterexamples. The lower bounds and device obligations retain the scopes above.
+
+## Historical DAG reconciliation
+
+The audit of 21 October recorded 46 new records and three aliases, with 29 unchanged dispositions, 13 lowered, one raised, and three reclassified among the new records. The source and audited columns below are the recorded labels for that date. The [machine-readable ledger](claim_ledger.yaml) preserves the source record and errata.
+
+| Source id | Kind | TFQ record | DAG node | Source claimed | Audited | Reconciliation |
+|---|---|---|---|---|---|---|
+| `MAJ-C1` | NEW | TFQ-1162 | `MAJ-REALIZATION-PACKET-GAP` | DEFINITION | **DEFINITION** | same |
+| `MAJ-C2` | NEW | TFQ-1141 | `MAJ-TRICHOTOMY-PAIRWISE-EXCLUSION` | PROVED_LEAN | **PROVED_LEAN** | same |
+| `MAJ-C3` | NEW | TFQ-1143 | `MAJ-TRICHOTOMY-ELIMINATION-DECISION` | COMPUTATIONALLY_CHECKED | **PROVED_PROSE** | raised |
+| `MAJ-C4` | NEW | TFQ-1144 | `MAJ-NILPOTENCY-REFUSAL` | PROVED_LEAN | **DEFINITION** | reclassified |
+| `MAJ-C5` | NEW | TFQ-1150 | `MAJ-SURFACE-SHADOW-FENCE` | DEFINITION | **DEFINITION** | same |
+| `MAJ-C6` | NEW | TFQ-1167 | `MAJ-IMPORT-KITAEV-CHAIN` | DEFINITION | **IMPORTED_ASSUMPTION** | reclassified |
+| `MAJ-C7` | NEW | TFQ-1170 | `MAJ-IMPORT-ISING-ANYONS` | DEFINITION | **IMPORTED_ASSUMPTION** | reclassified |
+| `MAJ-C8` | NEW | TFQ-1173 | `MAJ-PARITY-OBSERVABLE-FENCE` | DEFINITION | **DEFINITION** | same |
+| `MAJ-C9` | ALIAS | TFQ-0409 | `FSP-EFFICIENT-SAMPLING-OBLIGATIONS` | FENCED | **OPEN** | restated in trunk |
+| `MAJ-C10` | NEW | TFQ-1165 | `MAJ-HARDWARE-NARRATIVE-QUARANTINE` | DEFINITION | **DEFINITION** | same |
+| `MAJ-C11` | NEW | TFQ-1146 | `MAJ-LGGR-TORUS-INSTANCE` | PROVED_LEAN | **COMPUTATIONALLY_CHECKED** | lowered |
+| `MAJ-C12` | ALIAS | TFQ-0184 | `TFQ-0184` | VERIFIED | **OPEN** | restated in trunk |
+| `MAJ-C13` | NEW | TFQ-1154 | `MAJ-LEGACY-CARRIER-RETRACTION` | PROVED_LEAN | **CONDITIONAL** | lowered |
+| `MAJ-C14` | NEW | TFQ-1155 | `MAJ-TORUS-3X4-COSET-WEIGHTS` | COMPUTATIONALLY_CHECKED | **COMPUTATIONALLY_CHECKED** | same |
+| `MAJ-C15` | NEW | TFQ-1158 | `MAJ-PHI1-SYNDROME-DECODING` | PROVED_LEAN | **CONDITIONAL** | lowered |
+| `MAJ-C16` | NEW | TFQ-1160 | `MAJ-TORUS-6X6-BENCHMARK` | COMPUTATIONALLY_CHECKED | **COMPUTATIONALLY_CHECKED** | same |
+| `MAJ-C17` | NEW | TFQ-1161 | `MAJ-LP-INVARIANCE-BINARY` | PROVED_LEAN | **PROVED_PROSE** | lowered |
+| `MAJ-C18` | NEW | TFQ-1177 | `MAJ-OPEN-LINDBLAD-TRANSFER-ENVELOPE` | PROVED_LEAN | **OPEN** | lowered |
+| `MAJ-C19` | NEW | TFQ-1178 | `MAJ-OPEN-NON-MARKOVIAN-ENVELOPE` | PROVED_LEAN | **OPEN** | lowered |
+| `MAJ-C20` | NEW | TFQ-1179 | `MAJ-OPEN-MULTITERMINAL-ENVELOPE` | PROVED_LEAN | **OPEN** | lowered |
+| `MAJ-CLAIM-DISTANCE-FAMILY` | NEW | TFQ-1156 | `MAJ-OPEN-DISTANCE-FAMILY` | PROVED_PROSE | **OPEN** | lowered |
+| `MAJ-COMP-BUDGET-CAP` | NEW | TFQ-1159 | `MAJ-CAPPED-COSET-SEARCH` | COMPUTATIONALLY_CHECKED | **COMPUTATIONALLY_CHECKED** | same |
+| `MAJ-COMP-SYNDROME-READOUT` | NEW | TFQ-1164 | `MAJ-SYNDROME-READOUT-INADEQUATE` | COMPUTATIONALLY_CHECKED | **COMPUTATIONALLY_CHECKED** | same |
+| `MAJ-COMP-TETRON-BETTI` | NEW | TFQ-1152 | `MAJ-TETRON-BETTI-COMPUTED` | COMPUTATIONALLY_CHECKED | **COMPUTATIONALLY_CHECKED** | same |
+| `MAJ-COR-DISTANCE-WEIGHT` | NEW | TFQ-1148 | `MAJ-DISTANCE-WEIGHT-CORRECTION` | PROVED_PROSE | **OPEN** | lowered |
+| `MAJ-DEF-DETECTOR-INADEQUATE` | NEW | TFQ-1163 | `MAJ-DETECTOR-INADEQUATE` | DEFINITION | **DEFINITION** | same |
+| `MAJ-DEF-PARITY-SCHEDULE` | NEW | TFQ-1138 | `MAJ-F2-PARITY-SCHEDULE` | DEFINITION | **DEFINITION** | same |
+| `MAJ-DEF-PHI1-F2` | NEW | TFQ-1140 | `MAJ-PHI1-HAMMING-COSET` | DEFINITION | **DEFINITION** | same |
+| `MAJ-DEF-TETRON-CARRIER` | NEW | TFQ-1151 | `MAJ-TETRON-ARRAY-CARRIER` | DEFINITION | **DEFINITION** | same |
+| `MAJ-DEF-TRICHOTOMY-LABELS` | NEW | TFQ-1139 | `MAJ-TRICHOTOMY-LABELS` | DEFINITION | **DEFINITION** | same |
+| `MAJ-EX-TORUS-2X2` | NEW | TFQ-1145 | `MAJ-TORUS-2X2-WORKED-GRID` | PROVED_PROSE | **COMPUTATIONALLY_CHECKED** | lowered |
+| `MAJ-FENCE-DIAGNOSTIC-LABELS` | ALIAS | - | `DS-QM212-MAJORANA-PROBLEM` | - | **PROVED_LEAN** | restated in trunk |
+| `MAJ-FENCE-NONCLAIMS` | NEW | TFQ-1166 | `MAJ-BINDING-NONCLAIMS` | DEFINITION | **DEFINITION** | same |
+| `MAJ-GIN-INVOLUTION-CANCEL` | NEW | TFQ-1175 | `MAJ-GIN-INVOLUTION-PAIR-CANCEL` | PROVED_LEAN | **PROVED_LEAN** | same |
+| `MAJ-GIN-ROUTING` | NEW | TFQ-1176 | `MAJ-GIN-TERMINAL-ROUTING` | DEFINITION | **DEFINITION** | same |
+| `MAJ-IMPORT-BMVT` | NEW | TFQ-1157 | `MAJ-IMPORT-COSET-WEIGHT-NP-HARD` | IMPORTED_ASSUMPTION | **IMPORTED_ASSUMPTION** | same |
+| `MAJ-ISING-BRAID-CHECK` | NEW | TFQ-1171 | `MAJ-ISING-BRAID-EXACT-OPEN` | COMPUTATIONALLY_CHECKED | **OPEN** | lowered |
+| `MAJ-KITAEV-EDGE-INDEX` | NEW | TFQ-1168 | `MAJ-KITAEV-EDGE-INDEX-DISJOINT` | PROVED_LEAN | **PROVED_LEAN** | same |
+| `MAJ-KITAEV-SWEETSPOT-EXACT` | NEW | TFQ-1169 | `MAJ-KITAEV-SWEETSPOT-EXACT` | PROVED_LEAN | **COMPUTATIONALLY_CHECKED** | lowered |
+| `MAJ-LEAN-ENVELOPE-NAT` | NEW | TFQ-1180 | `MAJ-ENVELOPE-NAT-ARITHMETIC` | PROVED_LEAN | **PROVED_LEAN** | same |
+| `MAJ-LEMMA-TRIVIAL-H1` | NEW | TFQ-1153 | `MAJ-TRIVIAL-H1-NO-CLOSED` | PROVED_LEAN | **PROVED_LEAN** | same |
+| `MAJ-MAJORANA-BRAID-YB` | NEW | TFQ-1172 | `MAJ-MAJORANA-BRAID-YB-EXACT` | COMPUTATIONALLY_CHECKED | **COMPUTATIONALLY_CHECKED** | same |
+| `MAJ-OPEN-EVIDENCE-ADEQUACY` | NEW | TFQ-1182 | `MAJ-OPEN-EVIDENCE-ADEQUACY` | OPEN | **OPEN** | same |
+| `MAJ-OPEN-LOCALITY-VIABILITY` | NEW | TFQ-1149 | `MAJ-OPEN-LIEB-ROBINSON-LOCALITY` | OPEN | **OPEN** | same |
+| `MAJ-OPEN-LP-DUAL-CEILING` | NEW | TFQ-1181 | `MAJ-OPEN-LP-DUAL-CERTIFIED-CEILING` | OPEN | **OPEN** | same |
+| `MAJ-OPEN-POISSON-SCHRODINGER` | NEW | TFQ-1183 | `MAJ-OPEN-POISSON-SCHRODINGER` | OPEN | **OPEN** | same |
+| `MAJ-PARITY-SECTOR-EXACT` | NEW | TFQ-1174 | `MAJ-PARITY-SECTOR-SPLIT-EXACT` | COMPUTATIONALLY_CHECKED | **COMPUTATIONALLY_CHECKED** | same |
+| `MAJ-THM-SYNDROME-RECOVERY` | NEW | TFQ-1147 | `MAJ-SYNDROME-RECOVERY-CRITERION` | PROVED_PROSE | **PROVED_PROSE** | same |
+| `MAJ-THM-TRICHOTOMY-EXHAUSTIVE` | NEW | TFQ-1142 | `MAJ-TRICHOTOMY-EXHAUSTIVE` | PROVED_LEAN | **PROVED_PROSE** | lowered |

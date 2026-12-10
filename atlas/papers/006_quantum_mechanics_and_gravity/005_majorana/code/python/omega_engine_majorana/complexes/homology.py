@@ -10,55 +10,22 @@ from pathlib import Path
 from typing import Any
 
 from omega_engine_majorana.core.gf2_matrix import GF2Matrix
+from omega_engine_majorana.engines.harmonic import h1_basis
 
 
 def compute_homology(d0_data: list[list[int]], d1_data: list[list[int]]) -> dict[str, Any]:
     """Compute the homology group and a minimal homology basis for H1 over GF(2)."""
     d0_mat = GF2Matrix(d0_data)
-    d1_mat = GF2Matrix(d1_data)
-
-    # C1 dimension (number of edges/coherence carriers)
-    dim_C1 = d0_mat.rows
-
-    # Find a basis of im(D0) by transposing D0 and finding non-zero rows of RREF
-    d0_t = d0_mat.transpose()
-    rref_d0_t, _ = d0_t.rref()
-    im_d0_basis = [row for row in rref_d0_t.to_list() if any(row)]
-    rank_D0 = len(im_d0_basis)
-
-    # Find rank of D1
-    _, pivots_d1 = d1_mat.rref()
-    rank_D1 = len(pivots_d1)
-
-    # Find basis of ker(D1)
-    ker_d1_basis = d1_mat.kernel_basis()
-    dim_ker_D1 = len(ker_d1_basis)
-
-    # Compute homology dimension
-    dim_H1 = dim_ker_D1 - rank_D0
-
-    # Build homology basis (quotient space basis)
-    B = [list(v) for v in im_d0_basis]
-    basis_H1: list[list[int]] = []
-
-    for v in ker_d1_basis:
-        if not B:
-            B.append(v)
-            basis_H1.append(v)
-        else:
-            # Check linear independence against B
-            A = GF2Matrix(B)
-            A_T = A.transpose()
-            if A_T.solve(v) is None:
-                B.append(v)
-                basis_H1.append(v)
-
+    d1_mat = GF2Matrix(d1_data, cols=d0_mat.rows)
+    if any(any(d1_mat.mat_vec_mul(column)) for column in d0_mat.transpose().data):
+        raise ValueError("Homology requires D1 * D0 = 0")
+    basis = h1_basis(d0_mat.data, d1_mat.data)
     return {
-        "rank_D0": rank_D0,
-        "rank_D1": rank_D1,
-        "dim_C1": dim_C1,
-        "dim_H1": dim_H1,
-        "basis_H1": basis_H1,
+        "rank_D0": len(d0_mat.rref()[1]),
+        "rank_D1": len(d1_mat.rref()[1]),
+        "dim_C1": d0_mat.rows,
+        "dim_H1": basis.dim,
+        "basis_H1": basis.generators,
     }
 
 

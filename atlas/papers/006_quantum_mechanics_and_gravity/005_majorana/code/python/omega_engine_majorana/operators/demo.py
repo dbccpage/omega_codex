@@ -5,20 +5,13 @@ from __future__ import annotations
 
 import argparse
 import json
-import sys
-import os
 from typing import Any
 
-from demos.ising_demo import run_ising_demo
-from demos.tgp_demo import run_tgp_demo
-from demos.ambiguity_demo import run_ambiguity_demo
-from demos.gallery_demo import run_gallery_demo
+from omega_engine_majorana.demos.ising_demo import run_ising_demo
+from omega_engine_majorana.demos.tgp_demo import run_tgp_demo
+from omega_engine_majorana.demos.ambiguity_demo import run_ambiguity_demo
+from omega_engine_majorana.demos.gallery_demo import run_gallery_demo
 
-
-# Insert root directory into sys.path to allow sibling demo imports
-_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-if _root not in sys.path:
-    sys.path.insert(0, _root)
 
 def main() -> int:
     parser = argparse.ArgumentParser(
@@ -84,4 +77,4 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    raise SystemExit(main())

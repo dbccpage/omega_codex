@@ -1,4 +1,3 @@
-
 [project]
 name = "omega-engine-majorana"
 version = "0.1.0"
@@ -7,21 +6,44 @@ requires-python = ">=3.11"
 license = { text = "Apache-2.0" }
 authors = [{ name = "Jeremy H. Carroll" }]
 
+[project.optional-dependencies]
+benchmarks = ["numpy>=1.24"]
+test = ["pytest>=7", "numpy>=1.24"]
+
 [project.scripts]
-omega-majorana-demo = "demos.demo:main"
-omega-majorana-terminalize = "omega_engine_majorana.terminalizer:main"
-omega-majorana-dashboard = "omega_engine_majorana.dashboard:main"
-omega-majorana-homology = "omega_engine_majorana.arithmos.homology:main"
-omega-majorana-diff = "omega_engine_majorana.diff:main"
-omega-majorana-trace = "omega_engine_majorana.trace:main"
-omega-majorana-ambiguity-demo = "demos.ambiguity_demo:main"
-omega-majorana-tgp-demo = "omega_engine_majorana.tgp_demo:main"
-omega-majorana-gallery = "demos.gallery_demo:main"
-omega-majorana-ising-demo = "omega_engine_majorana.ising_demo:main"
+omega-majorana-demo = "omega_engine_majorana.demos.demo:main"
+omega-majorana-terminalize = "omega_engine_majorana.engines.terminalizer:main"
+omega-majorana-dashboard = "omega_engine_majorana.evaluators.dashboard:main"
+omega-majorana-homology = "omega_engine_majorana.complexes.homology:main"
+omega-majorana-diff = "omega_engine_majorana.certificates.diff:main"
+omega-majorana-trace = "omega_engine_majorana.engines.trace:main"
+omega-majorana-ambiguity-demo = "omega_engine_majorana.demos.ambiguity_demo:main"
+omega-majorana-tgp-demo = "omega_engine_majorana.demos.tgp_demo:main"
+omega-majorana-gallery = "omega_engine_majorana.demos.gallery_demo:main"
+omega-majorana-ising-demo = "omega_engine_majorana.demos.ising_demo:main"
 
 [build-system]
 requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
-[tool.setuptools.packages.find]
-exclude = ["artifacts*", "tests*", "docs*", "demos*"]
+[tool.setuptools]
+package-dir = {omega_engine_majorana = "."}
+packages = [
+    "omega_engine_majorana",
+    "omega_engine_majorana.adapters",
+    "omega_engine_majorana.arithmos",
+    "omega_engine_majorana.arithmos.linear_algebra",
+    "omega_engine_majorana.carriers",
+    "omega_engine_majorana.certificates",
+    "omega_engine_majorana.complexes",
+    "omega_engine_majorana.core",
+    "omega_engine_majorana.demos",
+    "omega_engine_majorana.engines",
+    "omega_engine_majorana.evaluators",
+    "omega_engine_majorana.operators",
+]
+include-package-data = false
+
+[tool.pytest.ini_options]
+pythonpath = [".."]
+testpaths = ["tests"]

@@ -16,13 +16,11 @@ class GF2Matrix:
         self.data = [[mod2(x) for x in row] for row in data]
         self.rows = len(self.data)
 
-        if self.rows == 0:
-            self.cols = 0 if cols is None else cols
-        else:
-            self.cols = len(self.data[0])
-
-        if self.rows > 0 and any(len(row) != self.cols for row in self.data):
-            raise ValueError("All matrix rows must have equal length")
+        if cols is not None and (type(cols) is not int or cols < 0):
+            raise ValueError("Matrix column count must be a nonnegative integer")
+        self.cols = cols if cols is not None else (len(self.data[0]) if self.rows else 0)
+        if any(len(row) != self.cols for row in self.data):
+            raise ValueError("All matrix rows must have equal length matching the column count")
 
     @classmethod
     def zeros(cls, rows: int, cols: int) -> "GF2Matrix":
@@ -33,11 +31,11 @@ class GF2Matrix:
     @classmethod
     def from_basic_matrix(cls, basic: BasicMatrix) -> GF2Matrix:
         """Convert a BasicMatrix[int] to a GF2Matrix."""
-        return cls(basic.to_nested())
+        return cls(basic.to_nested(), cols=basic.cols)
 
     def to_basic_matrix(self) -> BasicMatrix:
         """Convert this GF2Matrix to a BasicMatrix[int]."""
-        return BasicMatrix.from_nested(self.to_list())
+        return BasicMatrix.from_row_major(self.rows, self.cols, (x for row in self.data for x in row))
 
     def to_list(self) -> list[list[int]]:
         """Return the matrix as a standard list of lists of integers."""
