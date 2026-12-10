@@ -7,9 +7,9 @@ from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 HERE = Path(__file__).resolve().parent.parent
-REPO = HERE.parents[4]
-CRATE = REPO / "code/rust/sciences/physics/relativity/null_cone_replay"
-PREFIX = "null-cone-replay-0.2.3/"
+PAPER = HERE.parent
+CRATE = PAPER / "rust/null_cone_replay"
+PREFIX = "null-cone-replay-monograph/"
 
 
 def files():
@@ -19,8 +19,7 @@ def files():
         "README.md",
         "LICENSE",
         "fixtures/gram_example.json",
-        "lean/lean-toolchain",
-        "lean/8_proofs.lean",
+        "fixtures/boundary_gluing.json",
         "tests/replay.rs",
         "NATIVE_CALCULATIONS.md",
         "fixtures/native_cone.json",
@@ -39,17 +38,18 @@ def files():
         "verification/rust-results.json",
         "verification/lean-axioms.txt",
     )
-    # Ship every Rust source and test, including both runnable examples.
+    # Ship every Rust source and test, including the monograph boundary comparison.
     names = sorted(set(names).union(
         path.relative_to(CRATE).as_posix() for tree in ("src", "examples", "tests")
         for path in (CRATE / tree).rglob("*.rs")
     ))
     content = {name: (CRATE / name).read_bytes() for name in names}
+    content["lean/BoundaryGluing.lean"] = (PAPER / "lean4/Monograph/BoundaryGluing.lean").read_bytes()
+    content["lean/8_proofs.lean"] = (HERE / "8_proofs.lean").read_bytes()
+    content["lean/lean-toolchain"] = (PAPER / "lean4/lean-toolchain").read_bytes()
     for copy, original in [
-        ("lean/8_proofs.lean", HERE / "8_proofs.lean"),
-        ("lean/lean-toolchain", REPO / "lean-toolchain"),
         ("fixtures/gram_example.json", HERE / "records/gram_example.json"),
-        ("LICENSE", REPO / "LICENSE"),
+        ("LICENSE", PAPER / "lean4/LICENSE"),
     ]:
         if content[copy] != original.read_bytes():
             raise ValueError(f"source copy differs: {copy}")

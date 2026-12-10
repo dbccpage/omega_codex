@@ -1,0 +1,685 @@
+# Claim ledger for *What a Repair Must Preserve*
+
+**Companion manuscript:** [paper.md](paper.md)  
+**Edition:** Standalone working edition, 10 December 2026  
+**Author of the consolidated research draft:** Jeremy H. Carroll
+
+## 1. Purpose and evidence rules
+
+This is the active claim ledger for the consolidated monograph. It records the exact terms of the manuscript's 29 numbered claims, the disposition of the earlier claims, and the checks actually performed for this edition. The original consolidation used 18 supplied files. Section 7 retains their hashes and identifies the additions to the standalone edition.
+
+The current corrected manuscripts and ledgers take precedence over older reviews of earlier versions. A historical finding that has already been corrected is not relabeled as a present defect. Conversely, a later document's statement that a module or theorem exists is not an execution of that artifact.
+
+### Status vocabulary
+
+| Status | Meaning in this edition |
+|---|---|
+| **DEFINED** | Terms or conventions explicitly supplied by this paper. Their physical selection is not claimed. |
+| **PROVED** | A mathematical proof is supplied in `paper.md`, using its stated assumptions and any named standard imported theorem. This is not a claim of Lean verification or research priority. |
+| **IMPORTED** | A standard external theorem is used within the cited source's scope. |
+| **CHECKED** | The finite instance was independently reconstructed and executed for this edition. Exact and floating checks are distinguished. |
+| **REPORTED** | An attached document describes an earlier computation, test, or formal proof; the underlying artifact was not supplied and rerun here. |
+| **OPEN** | A specific bridge or construction is still needed. The missing object is identified. |
+| **RETIRED AS STATED** | The old inference is false, underspecified, circular, or unsupported by its stated construction. This does not prohibit a different future model with additional premises. |
+
+These labels apply to a claim together with its hypotheses. A finite theorem can be proved while a physical interpretation of it remains open. An exact computation can check a supplied example while leaving a universal theorem unproved. A source hash identifies the bytes reviewed; it does not certify the mathematics in those bytes.
+
+## 2. Active manuscript claims
+
+Source IDs `S01`–`S18` refer to §7. External references `R1`–`R10` are listed in the manuscript. `V01`–`V11` identify the exact check groups in §6; `N01` is explicitly floating point.
+
+### 2.1 Repairs, closure, and growth
+
+| ID | Claim and required terms | Status and evidence | Provenance / boundary |
+|---|---|---|---|
+| **P01** | Finite real spaces, a linear repair map, strictly positive coordinate weights, and a datum define a weighted absolute residual problem. | **DEFINED.** Paper §1. | S01, S02, S04, S07. The carrier, weights, and notion of admissible repair are supplied. No claim that counting alone forces \(\ell^1\). |
+| **P02** | Distance to \(\operatorname{im}D\) is attained and defines a quotient norm; zero iff image membership; translation invariance, absolute homogeneity, triangle inequality, and a Lipschitz estimate. | **PROVED.** Finite-dimensional closed-subspace argument, paper §2.1. | S01/S02, `GR-THM-4.1`, `GR-DEF-4.2`, `GR-THM-8.6`. Real quotient completeness does not imply completeness of a rational vector space in the same metric. Zero weights are excluded. |
+| **P03** | Exact weighted duality: \(\Phi=\max_{D^Tw=0,\,\lvert w_i\rvert\le a_i}w^T\omega\). Feasible primal and dual data with equal objective certify optimality; rational data admit rational optimal certificates. | **PROVED**, using standard finite LP duality [R1]. **CHECKED** on V01's 375 instances. | S01/S02, `GR-THM-5.1`, `5.2`, `8.4`. Annihilator in general; circulation only with the requisite incidence interpretation. Elimination alone is not a general LP algorithm. |
+| **P04** | On the cyclic triangle, \(\Phi=a_{\min}\lvert\sum_i\omega_i\rvert\). Equal spreading is optimal for equal weights, generally not for unequal weights. | **PROVED** by a lower bound and saturating certificate. **CHECKED**, V01. | S01, S02 `GR-INT-M4.3b`, S08. The weighted formula corrects an ambiguity in the earlier symmetric fit. No claim about an uninspected implementation. |
+| **P05** | For \(ED=0\), \(0\to\ker E/\operatorname{im}D\to V/\operatorname{im}D\to\operatorname{im}E\to0\). | **PROVED**, paper §3.1. | Compact synthesis of S01, S04, S08. This is a new derivation in this edition, using standard quotient algebra. Nonclosure is not itself a cohomology class; no canonical norm splitting follows. |
+| **P06** | Faithful cell inclusion with the same old positive weights gives \(\Phi_K(i^*\omega')\le\Phi_{K'}(\omega')\). Adding only successor cells leaves the old predecessor repair quotient unchanged. | **PROVED** by restriction, paper §3.2. | S04/S05, S08, `GR-INT-M4.5`. Requires full cellular repair spaces or the stated compatible restriction property; it is not an assertion about arbitrary separately imposed boundary-repair constraints. |
+| **P07** | Filling a triangle changes \(H^1:\mathbb R\to0\), exposes \(E\omega=1\), preserves \(\Phi(1,0,0)=1\), and changes the counting-inner-product Laplacian spectrum from \(\{0,3,3\}\) to \(\{3,3,3\}\). | **PROVED**, **CHECKED**, V01–V02. | S01, S03 `HELL-C5A`, S04, S08. Finite gap is retained; physical mass/inertia is not inferred. |
+| **P08** | A class extends as a closed class iff its relative connecting class is zero. The filled-triangle connecting map is an isomorphism. | **PROVED** via the short exact sequence of cellular cochains, paper §3.3. | S08 and standard relative cohomology. Absolute exactness and relative nontriviality are compatible. |
+| **P09** | Bounded finite filtrations converge to associated-graded cohomology; integral extension data may remain. The displayed cokernels are \(\mathbb Z/4\) and \((\mathbb Z/2)^2\). | **IMPORTED** convergence [R2]; **PROVED/CHECKED** elementary cokernel example, V10. | S08. No guarantee for arbitrary future growth. A general nonclosed cochain is not automatically an object with the asserted nonzero derived-category class. |
+
+### 2.2 Transport and witnesses
+
+| ID | Claim and required terms | Status and evidence | Provenance / boundary |
+|---|---|---|---|
+| **P10** | Repair-compatible contractions decrease quotient cost. Reflection of zero holds exactly when \(F^{-1}(\operatorname{im}D')=\operatorname{im}D\). A contractive repair-compatible retraction gives equality. | **PROVED**, paper §4.1; elementary controls **CHECKED**, V03. | S07/S08 plus strengthened criterion in this edition. Raw injectivity alone is insufficient. Successor injectivity preserves nonclosure only with its commuting square. |
+| **P11** | Residual-cost loss is nonnegative and telescopes under composition. | **PROVED**, paper §4.2; **CHECKED**, V03. | S07. This cost can change through reweighting or a changed repair image without loss of raw information; no entropy interpretation is automatic. |
+| **P12** | Signals encoded inside the repair image are erased by the quotient. A direct-sum block with zero repair component retains an independent signal and yields \(\Phi_D(p)+\lVert H\rVert\). | **PROVED**, paper §4.3. | S01/S02 `GR-THM-8.3`. Corrects an encoding blind spot, not the ADM/Wheeler–DeWitt constraint algebra. Block units must be normalized. |
+| **P13** | An observable factors through a report iff it is constant on report fibres. A preceding bijection does not turn a noninjective report into an injective one. | **PROVED**, paper §4.4. | S06, S12, `GR-INT-M4.2`, `DER-12800/12802`. Finite/report-theoretic conclusion; no astrophysical irreversibility theorem. |
+| **P14** | A deterministic exact readout alternating sign after each repeatable loop needs two states and has a two-state realization; constant return needs one. | **PROVED** for fixed initial output and state-determined output, paper §4.4. | S06 and the finite history discussion in S04. Does not determine particle statistics or the cost of a many-body computation. |
+| **P15** | For the five-triangle fan, a private-edge residual increases under every positive coexact quadratic-gradient step. The common-edge fixture changes \(5\to20/3\) at step \(1/3\). | **PROVED**, paper §5.1; **CHECKED** exact Gram/formula and four positive step controls, V04. The universal quantifier comes from the proof. | S01/S02 `GR-THM-8.7`; all-step failure is strengthened here. Damping at \(1/7\) fixes the common-edge fixture only. |
+| **P16** | A dual linearization witness with \(\lVert J^Ty\rVert_\infty\le\eta\) and a validated remainder budget excludes roots locally when \(y^TF_0-\eta\rho-M\rho^2/2>0\). | **PROVED**, paper §5.2. | S06's nonlinear-certificate program. Actual geometric derivative bounds and branch admissibility are required inputs, still OPEN in the general Regge application. |
+
+### 2.3 Geometry and limits
+
+| ID | Claim and required terms | Status and evidence | Provenance / boundary |
+|---|---|---|---|
+| **P17** | The explicit \(\Delta^2*C_6\) edge data give positive-definite simplex Grams, isometric shared-face gluings, and identity/half-turn normal return. | **PROVED**, paper §6.1; rational return products **CHECKED**, V05. | S06. Hinge area is \(1/2\), not the area of a distinct equilateral fixture. No global ambient embedding or emergent dimension is assumed. |
+| **P18** | Sector-development and deficit-holonomy conventions are inverse; generic rotations detect the distinction. A half-turn endpoint has order-four lifts under \(\mathrm{Spin}(2)\to\mathrm{SO}(2)\). | **DEFINED/PROVED** covering algebra; orientation control **CHECKED**, V05. | S06. An endpoint preimage does not construct a spin structure, coherent path lift, Dirac dynamics, exchange statistics, or an efficient sign-problem solver. |
+| **P19** | On a nondegenerate piecewise-Euclidean manifold, signed Regge action, area-weighted absolute curvature, and edge stationarity residual are different quantities. Boundary turning uses \(\pi\). Restricted hinge subdivision and scaling statements hold. | **DEFINED**, with elementary **PROVED** identities and imported geometric conventions [R3–R4]. | S01, S09, S11. \(S_R,M_R\) have scaling degree \(d-2\); \(F_e\) has degree \(d-3\). Zero interior magnitude alone is not a global embedding theorem. |
+| **P20** | The analytic \(\partial\Delta^5\) family with \(s_{01}=x\in(1,8/3)\) is realizable and gives \(d_2\varepsilon=2\theta_B-\theta_C-\theta_0<0\). | **PROVED**, paper §7.2. Exact inverse-Gram controls **CHECKED**, V11; full-incidence decimal reconstruction **CHECKED**, N01. | S01's numerical family is strengthened to an analytic proof here. The derivative at \(x=1\) is about a curved sphere. The separate flat-background Freudenthal witness remains REPORTED. |
+| **P21** | Appropriate dual-cell Regge Bianchi identities use ordered transported rotations. | **IMPORTED**, [R5], paper §7.2. | S01/S02, S06, S12. An arbitrary hinge word or deliberately inverse-paired word is not the full geometric construction. General integration remains OPEN. |
+| **P22** | A nonzero Lorentz-algebra element conjugate to all positive multiples prevents a finite-valued, positive-definite, homogeneous, fully conjugation-invariant magnitude. | **PROVED**, paper §7.3; exact boost witness **CHECKED**, V06. | S01/S07. Does not exclude observer-relative norms, joint-frame formulations, or indefinite invariants. |
+| **P23** | For any two nondegenerate Euclidean tetrahedra, the consistent interior or exterior phase satisfies \(\lvert S(J')-S(J)\rvert\le\pi\lVert J'-J\rVert_1\). | **PROVED**, paper §8, using Schläfli. Squared-edge interpolation supplies the required path. | Strengthens S01/S02 `GR-THM-6.1`. No bound on volume prefactor, asymptotic remainder, or degenerate-regime approximation is claimed. No priority claim. |
+| **P24** | A positive finite Hilbert-space Gram form gives the Schur residual, span-inclusion criterion, and rank increment formula, including singular preparation blocks. | **PROVED**, paper §9.1; exact rank-one fixture **CHECKED**, V07. | S06, S12/S13, `GR-INT-M4.4`; comparison with S18 §5.4 only. A partial sample does not certify all product preparations. |
+| **P25** | Bounded positive \(A\) plus finite \(\operatorname{Tr}(e^{-A})\) implies finite dimension. Boundedness alone does not. Fixed-regulator convergence does not imply uniform convergence. | **PROVED**, paper §9.2, by functional calculus and explicit counterexamples. | S13/S15/S18. The external paper makes a separate cut/uncut argument; this ledger does not attribute the simpler invalid inference to it. |
+| **P26** | A synchronous radius-\(r\) update has radius-\(rt\) dependency after \(t\) steps. | **PROVED** by induction, paper §10.1. | S03/S07. A physical speed requires spatial/time calibration; diffusive scaling does not retain a finite speed bound. |
+| **P27** | The coordinate \(\ell^1\) gradient cost distinguishes Euclidean-unit gradients by \(1\) versus \(7/5\), and uniform refinement does not remove that anisotropy. | **PROVED** by explicit linear fields, paper §10.2. | S07; imported variational context [R9–R10]. Isotropy and continuum solution convergence require further hypotheses. |
+| **P28** | Fixed linear quotient energies are absolutely homogeneous and convex along affine lines; no separated wells arise on that fixed ray. Nonlinear encodings can create two minima. | **PROVED**, paper Appendix A.1. | S01/S02 `GR-THM-8.6`. No general impossibility theorem for symmetry breaking. |
+| **P29** | With orthogonal degree spaces, \((d+d^*)^2=\Delta\), parity anticommutes, and the finite index is Euler characteristic. The graded tensor sign is necessary in characteristic zero. | **PROVED**, paper Appendix A.2; tensor control **CHECKED**, V08. | S01/S03/S07. Finite Hodge algebra is not a particle supersymmetry or a mass scale. |
+
+### 2.4 Statement-level alignment
+
+Follow the first column to the statement in the manuscript. Each Lean link names a declaration checked by the standalone command. Its hypotheses determine which part of the statement it supports. Numbered V/N controls belong to the original embedded program. Linked Python test functions are also run individually in this edition.
+
+| Manuscript statement | Lean declaration and terms | Executable evidence and remaining scope |
+|---|---|---|
+| [P01](paper.md#p01) Repair data | [`repairCost`](lean4/GR002/RestrictionContractivity.lean#L78) sums the weighted residual over a list with rational entries. | Definition in the paper over the reals with strictly positive weights. V01 instantiates it on a cycle. |
+| [P02](paper.md#p02) Quotient norm | [`isRepairMin_gauge_invariant`](lean4/GR002/QuotientL1Duality.lean#L147) preserves a rational minimum under translation by an allowed repair. | V01 checks optimality on the triangle. The full real norm and attainment arguments are in §2.1. |
+| [P03](paper.md#p03) Primal–dual certificates | [`weighted_l1_strong_duality_exists`](lean4/GR002/StrongLPDuality.lean#L1290) produces an optimal rational repair and annihilating dual witness for any rational matrix and nonnegative rational weights. [`weighted_zero_gap_optimality`](lean4/GR002/QuotientL1Duality.lean#L260) certifies a supplied pair. | V01 checks 375 primal–dual pairs. The manuscript uses finite LP duality for arbitrary real inputs. |
+| [P04](paper.md#p04) Weighted triangle | [`cyc_strong_duality_check`](lean4/GR002/StrongLPDuality.lean#L1691) proves an exact unit-weight cyclic example. | V01 covers 125 integer data with each of three weight choices. The arbitrary positive-weight formula follows from the lower bound and saturating repair in §2.3. |
+| [P05](paper.md#p05) Repair and closure sequence | [`class_eq_iff`](lean4/GR002/SimplicialComplex.lean#L269) identifies degree-one integral cocycle classes modulo coboundaries. | The exact sequence for general real linear maps with zero composite is proved in §3.1. V02 checks the zero composite for the triangle. |
+| [P06](paper.md#p06) Faithful growth | [`restriction_inf_contractivity`](lean4/GR002/RestrictionContractivity.lean#L202) compares rational costs under a cellular inclusion, matching weights and commuting restrictions. | [`test_triangle_attachment_and_loss_cocycle`](code/tests/test_f6_relative_kasner_wall.py#L24) checks a face attachment and a restriction. The successor-only equality uses the fixed predecessor map. |
+| [P07](paper.md#p07) Hollow and filled triangle | [`ring3_h1_nontrivial`](lean4/GR002/SimplicialComplex.lean#L445) and [`tri3_h1_trivial`](lean4/GR002/SimplicialComplex.lean#L503) distinguish integral cocycles on these complexes. [`delta1_is_3_identity`](lean4/GR002/HodgeDiracSUSY.lean#L36) computes the filled degree-one Laplacian on rational triples. | V01–V02 check the residual and both counting-inner-product spectra. §3.1 identifies the real cohomology groups. |
+| [P08](paper.md#p08) Relative extension | [`tri3_omega_not_closed`](lean4/GR002/SimplicialComplex.lean#L471) gives the specific obstruction on the filled triangle. | The general connecting homomorphism and its vanishing criterion use the relative cochain sequence in §3.3. The triangle theorem covers one example. |
+| [P09](paper.md#p09) Filtered cohomology | The bounded-filtration convergence result comes from R2. The ledger assigns no Lean proof to convergence. | V10 and [`test_snf_invariants_and_graded_tensor_sign`](code/tests/test_f6_relative_kasner_wall.py#L36) check the two integral Smith examples. Their agreement leaves general convergence to the imported theorem. |
+| [P10](paper.md#p10) Change of representation | [`cochain_map_contractive_transport`](lean4/GR002/LossCocycle.lean#L36) compares rational costs under compatible, contractive maps with the stated infimum terms. | V03 exhibits changed weights and an enlarged repair image. The inverse-image criterion for reflecting zero and the retraction result are proved in §4.1. |
+| [P11](paper.md#p11) Telescoping loss | [`loss_cocycle_additivity`](lean4/GR002/LossCocycle.lean#L26) telescopes the difference of rational costs. [`contractive_transport_loss_nonneg`](lean4/GR002/LossCocycle.lean#L61) gives its sign under contractivity. | V03 checks reweighting. The same subtraction identity over the reals is the proof in §4.2. |
+| [P12](paper.md#p12) Retaining a signal | [`weighted_gauge_pairing_invariant`](lean4/GR002/QuotientL1Duality.lean#L214) preserves pairing with a dual witness that annihilates all repairs. | §4.3 proves the weighted direct-sum formula. Annihilation covers its hidden-signal part. The retained block and its norm are supplied separately. |
+| [P13](paper.md#p13) Recovery from a report | [`readBack_after_step_iff`](lean4/GR002/HorizonReportFibre.lean#L73) treats full-state recovery after a reversible step. [`no_readBack_of_merge`](lean4/GR002/HorizonReportFibre.lean#L60) excludes a left inverse at a merge. | The factorization of an arbitrary observable constant on fibres is proved in §4.4. Whole-state recovery is one case. |
+| [P14](paper.md#p14) Memory of a loop | The two-state minimum is a manuscript proof for deterministic, state-determined output and repeatable traversal. | The lower bound distinguishes the empty history from one loop. V05 tests geometric return only. |
+| [P15](paper.md#p15) Failure of descent | The all-positive-step inequality for the private-edge datum is proved in §5.1. | V04 checks the exact fan Gram and four step sizes. [`test_five_triangle_fan_descent_exact`](code/tests/test_gr_review_extensions.py#L47) checks the common-edge overshoot and its fixture-specific damping. |
+| [P16](paper.md#p16) Local nonlinear exclusion | [`conditional_no_root_in_ball`](lean4/GR002/NonlinearL1Bound.lean#L132) excludes rational roots under a supplied uniform remainder bound, dual box and positive margin. | [`test_nonlinear_certificate_quadratic_1d_fixture`](code/tests/test_nonlinear_regge_certificate.py#L106) exercises the scalar quadratic example. A verified derivative budget for the proposed Regge problem remains O01. |
+| [P17](paper.md#p17) Metric hinge return | [`star_holonomy_examples`](lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean#L950) gives exact returns for other oriented, glued rational sector stars, including noncommuting returns in distinct planes. | V05 verifies P17’s own six-sector products. §6.1 supplies their shared-face geometry. The imported stars are complementary examples. |
+| [P18](paper.md#p18) Orientation and spin lift | The order-four endpoint lift uses the double covering in §6.2. The hinge-star Lean result concerns vector transport. | V05 and [`test_metric_returns_reversal_and_spin2_lifts`](code/tests/test_gr_review_extensions.py#L99) cover orientation and endpoint controls. Compatible spin transport and coupled dynamics remain O02. |
+| [P19](paper.md#p19) Action and stationarity | [`zero_action_does_not_imply_flat`](lean4/GR002/ReggeFiniteAction.lean#L74) cancels two supplied rational deficits. [`first_variation`](lean4/WitnessedDifference/BoxReggeAction.lean#L150) and [`stationary_iff`](lean4/WitnessedDifference/BoxReggeAction.lean#L212) vary integer zone lengths with fixed boundary in the quarter-turn box model. | The [live Rust producer](rust/src/bin/regge_4d.rs) checks a rational 4D proxy and finite geometry. Scaling, boundary turning and simplicial edge stationarity have the terms in §7.1. |
+| [P20](paper.md#p20) Scalar nonclosure | [`cayley_menger_d4`](lean4/WitnessedDifference/CayleyMengerSchlafli.lean#L1875) relates determinants for a four-dimensional squared-edge table. It supplies algebra used in checking a metric. | V11 checks inverse Grams at three rational metrics. N01 reconstructs one scalar coboundary numerically. The sign on the whole interval follows from the angle inequalities in §7.2. |
+| [P21](paper.md#p21) Ordered Bianchi identity | [`cartan_regge_hinge_holonomy_witness`](lean4/GR002/RaveraDfmCartanRegge.lean#L332) evaluates two boost matrices and a word followed by its inverse. | [`test_ordered_dual_cell_bianchi_word_and_negative_controls`](code/tests/test_gr_review_extensions.py#L68) exercises ordered words. The geometric Bianchi identity in §7.2 is imported from R5 and requires appropriate dual cells and transported frames. |
+| [P22](paper.md#p22) Lorentz-invariant magnitude | [`no_positive_homogeneous_conjugation_invariant_separating_scalar_on_so13_rat`](lean4/GR002/LorentzNormObstruction.lean#L381) excludes the indicated rational invariant on the formalized Lorentz algebra. | V06 checks the boost scaling. The real obstruction uses homogeneity on that nonzero witness. |
+| [P23](paper.md#p23) Tetrahedral phase bound | [`fixed_angle_holder_6`](lean4/GR002/PonzanoRegge6j.lean#L166) bounds a rational fixed-angle pairing. [`discrete_path_action_bound_two_step`](lean4/GR002/PonzanoRegge6j.lean#L191) assumes both step bounds. [`schlafli_rational_d3`](lean4/WitnessedDifference/CayleyMengerSchlafli.lean#L2243) proves a rational Gram-variation identity under symmetry and nonzero diagonal terms. | The squared-edge interpolation, nondegeneracy along it, and real angle integration between arbitrary nondegenerate tetrahedra are the proof in §8. |
+| [P24](paper.md#p24) Preparation span | [`schur_zero_iff_connected_in_product_span`](lean4/GR002/GramSchurCompleteness.lean#L408) assumes rational vectors and a solution of the Gram normal equations. [`gram_example_schur_witness`](algebraic_quantization_of_gravity_from_the_null_cone/8_proofs.lean#L1020) is a concrete integer comparison. [`two_filling_gluing_forms`](lean4/Monograph/BoundaryGluing.lean#L35) computes the complex two-filling example and its isometric control. | The [two-form Rust example](rust/null_cone_replay/examples/boundary_gluing.rs) independently evaluates both sides of (5.71) on two finite families. V07 and [`test_generated_family_is_not_complete_and_residuals_match`](code/tests/test_boundary_filling.py#L29) check residual rank one. §9.1 covers the finite Hilbert-space projector and rank increment, including singular preparation blocks. |
+| [P25](paper.md#p25) Cutoffs and dimension | [`two_cutoff_mode_cost_bounds`](algebraic_quantization_of_gravity_from_the_null_cone/8_proofs.lean#L260) bounds two natural-number cutoffs under a specific cost inequality. | The bounded-operator trace implication and the distinction between pointwise and uniform convergence are proved in §9.2. The cutoff lemma concerns a model with an explicit joint bound. |
+| [P26](paper.md#p26) Finite propagation | The radius bound is a manuscript induction for synchronous radius-limited graph updates. | [`test_lattice_anisotropy_and_kasner_vacuum_jet`](code/tests/test_f6_relative_kasner_wall.py#L55) includes five diffusive-scaling speed controls. Physical units and a continuum speed require additional terms. |
+| [P27](paper.md#p27) Directional cost | The manuscript evaluates the coordinate cost on two linear fields and follows it under uniform refinement. | [`test_lattice_anisotropy_and_kasner_vacuum_jet`](code/tests/test_f6_relative_kasner_wall.py#L55) checks axis cost 1 and rotated cost 7/5 on five meshes. Isotropic convergence remains O04. |
+| [P28](paper.md#p28) Fixed quotient energy | [`linear_energy_convex`](lean4/GR002/LinearEnergy.lean#L122) treats the rational scalar function given by a nonnegative coefficient times the absolute value. | Appendix A.1 supplies the general affine-line quotient argument and the nonlinear two-minimum counterexample. |
+| [P29](paper.md#p29) Grading and index | [`hodge_kernel_iff_harmonic`](lean4/GR002/HodgeComplexGeneral.lean#L137) characterizes the kernel of the rational degree-one Laplacian. [`hodge_filled_triangle_witten_index`](lean4/GR002/WittenSpectralPairing.lean#L101) treats the filled-triangle mode count. | V08 and [`test_snf_invariants_and_graded_tensor_sign`](code/tests/test_f6_relative_kasner_wall.py#L36) check the tensor sign. Appendix A.2 proves the stated finite graded operator and index identities. |
+
+The reading route also uses [`finite_connected_potential_iff`](lean4/WitnessedDifference/ClockComparison.lean#L188). It starts with registered clocks, matched event pairs and a connected graph with reversible offsets. The conclusion concerns choosing origins. [`triangle_inconsistent`](lean4/WitnessedDifference/ClockComparison.lean#L303) supplies the three-edge counterexample. Neither statement constructs the relata. For the corresponding hinge calculation, [`ungluable_five_asymmetric_sectors_rejected`](lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean#L822) checks why locally accepted sector data still need compatible shared faces. For the quantum comparison, [`regular_fixture_arithmetic_equals_one_sixth`](lean4/GR002/PonzanoRegge6j.lean#L69) evaluates one Racah fixture. Its arithmetic is independent of the global phase estimate.
+
+## 3. Mathematical improvements made in this consolidation
+
+The paper is a connected argument rather than a concatenation of the earlier files. The following steps are reconstructed or strengthened in this edition. “Here” describes where the proof is supplied, not a claim of novelty in the literature.
+
+1. **One quotient contains two obstruction types.** P05 connects the residual quotient to actual cohomology and the successor's image through a canonical short exact sequence. This replaces ambiguous uses of “cohomological obstruction” for nonclosed data.
+2. **Weighted cycle optimization is explicit.** P04 proves the minimum-weight-edge formula and identifies exactly when the earlier equal-residual fit is optimal.
+3. **Preservation is a quotient question.** P10 gives the exact preimage criterion for reflecting zero. It detects the case where raw coordinates are retained but the repair image has grown.
+4. **One triangle connects growth, topology, and spectrum.** P07 proves that these can change independently of the old optimization residual. This retains the valid finite content of the earlier mass-gap language.
+5. **Damping is not a universal repair of coexact descent.** P15 supplies a datum for which every positive step along the specified quadratic-gradient direction increases absolute residual.
+6. **The scalar Regge counterexample is analytic.** P20 proves a full interval of valid metrics with nonzero scalar coboundary, rather than relying on a numerical tolerance at one metric.
+7. **The tetrahedral phase estimate is global.** P23 constructs a positive-definite, coordinate-monotone path by interpolating squared lengths. The earlier path-existence condition is discharged for all nondegenerate Euclidean endpoint tetrahedra.
+
+### P20 angle derivation retained for audit
+
+For \(d=8-3x\), the inverse of the paper's Gram matrix has
+
+\[
+(G^{-1})_{11}=\frac8{xd},\qquad
+(G^{-1})_{14}=-\frac2d,\qquad
+(G^{-1})_{44}=\frac{4(3-x)}d.
+\]
+
+Hence the interior angle at hinge \((0,2,3)\) satisfies
+
+\[
+\cos\theta_B=-\frac{(G^{-1})_{14}}{\sqrt{(G^{-1})_{11}(G^{-1})_{44}}}
+=\sqrt{\frac{x}{8(3-x)}}.
+\]
+
+For the opposite pair of vertices \(0,1\), use the dual-basis normal \(n_0=-\sum_i v^i\), \(n_1=v^1\). The required sums are
+
+\[
+\|n_0\|^2=\|n_1\|^2=\frac8{xd},\qquad
+-n_0\cdot n_1=\frac{2(4-3x)}{xd}.
+\]
+
+Thus \(\cos\theta_C=(4-3x)/4\), with its sign preserved even for \(x>4/3\). The paper supplies the simplex incidence count and strict inequality. No scalar-angle averaging substitutes for the geometry.
+
+## 4. Migration of the earlier ledgers
+
+The following dispositions preserve historical traceability without transferring verification labels from unsupplied artifacts. The source ledgers' theorem names, paths, and test totals remain reports of their own snapshots.
+
+### 4.1 Core constraint-closure ledger (S02)
+
+| Legacy IDs | Disposition in this edition |
+|---|---|
+| `GR-THM-1.1` | Retain nilpotency of cellular/simplicial boundary and coboundary maps; used in P05–P09 and P29. |
+| `GR-THM-2.1` | Retain the positive-area zero-deficit criterion in P19. Additional local-flatness claims need the manifold and geometric hypotheses; global embedding is separate. |
+| `GR-THM-3.1` | Conditional local-star variation: at stationarity, a specified shared-coordinate variation can yield \(-\sum_w\varepsilon_{vw}\widehat e_{vw}=0\). A generic curved star need not admit one simultaneous Euclidean vertex embedding. Not retained as a general gauge identity. |
+| `GR-THM-3.2` | Split: abelian \(F=dA\) gives \(dF=0\); explicitly symmetric cancellations remain finite examples. Universal scalar Regge closure is RETIRED AS STATED; the revised source already retires its general linearized subclaim. P20 supplies a fresh analytic family; P21 retains geometric Bianchi. |
+| `GR-THM-4.1`; `GR-DEF-4.2` | Retain as P02. The word “closure” in the old optimization definition meant exact repairability; distinguish it from successor closure in P05. |
+| `GR-THM-5.1`; `GR-THM-5.2` | Retain as P03, with a general annihilator and the narrower incidence/circulation interpretation. The full LP existence theorem is not claimed as freshly mechanized. |
+| `GR-THM-6.1` | Fixed-angle Hölder and Schläfli path bounds retained; the endpoint statement is strengthened by P23's explicit admissible path. |
+| `GR-THM-8.3` | Retain P12. On the source's regular \(\partial\Delta^4\) fixture, the reported direct-sum scalar cost is about \(51.8061411\), not its earlier doubled value. That fixture is not rerun here. |
+| `GR-THM-8.4` | Retain rational certificate mathematics in P03. Correct the implication that Gauss–Jordan elimination alone solves an LP. The referenced solver implementation is REPORTED. |
+| `GR-THM-8.5` | Retain P07/P29; no physical SUSY inference. |
+| `GR-THM-8.6` | Retain P02/P28 with convexity, not strict convexity, and the zero-ray exception. |
+| `GR-THM-8.7` | Retain and strengthen the finite descent counterexample in P15. The behavior of the subsequently repaired engine remains REPORTED. |
+| `GR-QRN-7.1`–`7.5` | Keep retired as physical derivations: forced Standard Model group, derived 246 GeV scale, the angle-number SUSY scale, the proposed fine-structure constant, and isolated edges as cold dark matter. See §4.4. |
+
+### 4.2 Current M4 integration rows (S02, S06, S12)
+
+There are nine integration rows, including `M4.3b`. Their historical execution status is **REPORTED** here. Where this edition reconstructs their elementary content, a separate P/V identifier above records the new evidence.
+
+| Legacy ID | Retained content | Remaining boundary |
+|---|---|---|
+| `GR-INT-M4.1` | Finite \(GL_2(\mathbb Q)\)/Borel transport, tree gauge, gauge-trivial/flat-nontrivial/curved distinctions, two-stage dressing, and a finite DGA identity. | Finite invariance, completion import, and structural import (`QM-207`–`211`) are separate. General Lorentz/spinor dynamics and `TFQ-1137` remain OPEN. |
+| `GR-INT-M4.2` | Report fibres, reversible readback, factorization, and the Hadamard matrix \(K^2=2I\). | An unrestricted integer-linear inverse needs \(1/2\); inversion on the image is a different problem. Finite fibre/refinement counts do not establish black-hole physics. P13 retains the general report theorem. |
+| `GR-INT-M4.3` | Diamond diagnostics can have zero Hasse mismatch and nonzero shared-past mismatch. | Preserve the unsigned-fit counterexample: a label swap changes that fit from 0 to 4. The different signed adapter does not repair this diagnostic. |
+| `GR-INT-M4.3b` | Signed triangular adapter, two tetrahedral cofaces, a constant dual witness, and coordinated orientation covariance. | One adapter only. Equal spreading needs equal weights (P04); an arbitrary newly chosen LP minimizer need not transform covariantly. General simplicial/presheaf coupling remains OPEN. |
+| `GR-INT-M4.4` | Product vectors \(e_1,e_2,e_1+e_2\), connected vectors \((2,1,0),(2,1,1),(0,0,2)\), rank-one residual Gram. | P24/V07 reconstruct the exact finite calculation. Unexamined fillings and the physical boundary-algebra bridge remain OPEN. |
+| `GR-INT-M4.5` | Attachment can expose nonclosure without reducing old cost; restriction can conceal new defects. | P05–P08 retain the rigorous core. General gluing and arbitrary attachment repair require declared maps, compatibility, and diagnostics. |
+| `GR-INT-M4.6` | A finite Lorentzian hinge-star/Dirac fixture retains nonidentity boost despite a vanishing surrogate; joint frame/spinor/connection covariance is reported. | Full \(\mathrm{Spin}^+(1,3)\) dressing, a justified deficit enclosure, and `TFQ-1137` remain OPEN. Changing the connection alone is not a joint frame transformation. |
+| `GR-INT-M4.7` | Finite Kasner scalar-ODE fixtures and a negative control. | The scalar equation \(u''=(10/9)u^4\) does not impose the extra vacuum first integral \((u')^2=(4/9)u^5\). No four-dimensional Regge solve or convergence theorem follows. |
+| `GR-INT-M4.8` | Finite diagonal-clock surrogate, low-energy stabilization, counting bounds, and a truncation that loses a constraint partner. | Fixed finite surrogate is not the limiting null-cone clock; the joint cutoff/domain obligation `D.1` remains OPEN. |
+
+The source also reports a curved-hinge Dirac action \(-1+\sqrt2/4\) invariant under a joint transformation and a different result after changing only the connection. These numbers are not newly checked in this edition. The six-sector Euclidean construction in P17 is a separate, fully specified example.
+
+### 4.3 Big-bang/GTOC ledger (S05)
+
+| Legacy IDs | Disposition |
+|---|---|
+| `BB-C1`, `C7`–`C9`, `C13`–`C14`, `C17`–`C18`, `C22` | Supplied terms or interpretation: “no container,” first cut, precedence, chosen cost, exchange characters, geometry, family/scale indices. Not promoted to emergent physical theorems. |
+| `BB-C2`–`C6`, `C20`, `C26`–`C28`, `C30`–`C32` | Finite algebra retained where covered by P02, P05–P06, P10–P13. Open implies nonexact; exactification must change the relevant image or preservation terms. The unit-cost lower bound needs a zero-separating integer-valued cost and an attainable unit residual. |
+| `BB-C10`–`C12` | Retain the triangle's distinct old cost, newly exposed closure defect, and separately allowed repair as P04–P08. Attachment alone is not a repair. |
+| `BB-C19`, `C23`–`C24`, `C29` | Higher-degree finite fixtures remain REPORTED, with their stated incidence/degree hypotheses. String, gerbe, or M-theory interpretation is OPEN. |
+| `BB-C25` | Bounded \(\mathbb F_2\) searches in degrees 1–62 are REPORTED, not a universal dimensional theorem or fresh replay. |
+| `BB-C15` | Retain the counterexample to dimensional forcing: a two-dimensional angular deficit does not force a third spatial dimension. |
+| `BB-C16` | OPEN bridge from primitive difference to a selected four-dimensional metric carrier, signature, action, and dynamics. |
+| `BB-C21` | Imported complexity statements apply to their specified instance families. They do not make a single fixed fixture NP-hard or establish a DDA/meron/bosonization solver. No new complexity claim is made by this paper. |
+
+The named upgrade obligations retain these historical dispositions:
+
+| Legacy upgrade | Proof-ledger identifier | Current disposition |
+|---|---|---|
+| `BB-U1`, `BB-U3`, `BB-U4`, `BB-U7` | `PL-GTOC-BB1`, `BB3`, `BB5`, `BB8` | Source-reported discharge in finite scope; no new formal run. |
+| — | `PL-GTOC-BB2` | Retired dimensional-forcing inference. |
+| `BB-U2` | `PL-GTOC-BB4` | Partial: split embeddings; arbitrary nonsplit growth remains OPEN. |
+| `BB-U5` | `PL-GTOC-BB6` | OPEN typed Regge carrier/map and physical bridge, related to `TFQ-1137`. |
+| `BB-U6` | `PL-GTOC-BB7` | Partial finite evaluator refinement; general Čech/Postnikov descent and coupling remain OPEN. |
+| `BB-U8` | `PL-GTOC-BB9` | OPEN differential-cohomology/gerbe realization with gauge and quantization conditions. |
+| `BB-U9` | `PL-GTOC-BB11` | OPEN wider runtime domains, sparse proof-carrying minimum-distance computation, and formal refinement. |
+| `BB-U10` | `PL-GTOC-BB12` | Partial generic lower bound; uniform formal simplex incidence and open unit witness remain OPEN. |
+
+No `PL-GTOC-BB10` is present in the supplied ledger; none is invented here.
+
+### 4.4 Earlier toy and physical claims (S03, S09, S10)
+
+| Legacy IDs / idea | Disposition and surviving content |
+|---|---|
+| `HELL-C0`–`C2`, `C4`–`C5`, `C23`–`C25`; `HELL-W0`, `W2C`, `W2F`; `HELL-META` | Retain adopted definitions and scoped finite identities, including noncancellation, admissibility under supplied representation data, Hodge algebra, update reach, and a telescoping series conditional on its chosen ansatz. A candidate-generation rule is not evidence for its candidates. |
+| `HELL-C3`: fixed-angle phase closure implies zero charge | RETIRED AS STATED. Closure gives \(\theta\sum_iq_i\in2\pi\mathbb Z\). Three unit charges at \(\theta=2\pi/3\) close with total charge 3 (V09). Closure on an open angle interval forces zero total; a fixed irrational-angle alternative additionally needs an arithmetic restriction on total charge. Arbitrary real charges do not satisfy that alternative. |
+| `HELL-C5A`; `HELL-W2B`: rank drop or stiffness yields mass/inertia/Higgs/W–Z–photon spectrum | Retain the declared topological or operator calculation only. P07 shows exactly what a finite gap can mean. Physical units, dynamics, and identification are absent. |
+| `HELL-C4A`–`C4B`, `C18A`, `C20`–`C22`; `HELL-W1`–`W4`, `W5` | Finite fixture or distance reports, without a derivation of four-dimensional chirality, Einstein dynamics, physical SUSY, or particle masses. The compact `W1`–`W4` grouping does not erase the distinct suffixed `W2B`–`W2G` corrections. |
+| `HELL-C6`–`C9`, `C11`–`C12`, `C19`; matching `GR-QRN` rows | RETIRED physical derivations: generations selected through an imposed \(\mathbb Z_3\), Standard Model group from boundary counts, injected Higgs potential, hard-coded 246 GeV scale, unsupported hypercharge assignments, free Yukawa parameters, and a scale built from \(v\times360\). The numerical angle-unit convention is not a physical scale derivation. |
+| `HELL-C10`, `C13`–`C18`; `HELL-W2D`, `W2G` | Unsupported identification with weak bosons, \(\alpha\), neutrino masses, dark matter/energy, black holes, or unique Hawking behavior. Any explicitly supplied Boolean diagnostic remains only that finite diagnostic. |
+| `HELL-W2E`; Regge-wall \(\alpha\) conjecture | The boundary-inclusive count \(6+18R\) used an interior full-turn convention at a boundary. Correct flat-disk total turning is \(2\pi\). A post-hoc polynomial near 137 is not a QED derivation. |
+| Isolated edge as a persistent obstruction / dark matter | An arbitrary one-cochain on an isolated interval is exact: choose endpoint potentials with the required difference. No noncontractible cycle is present. A dark-matter claim would independently require stress-energy, dynamics, clustering, and an equation of state. |
+| A linear quotient necessarily generates a double well | RETIRED for the fixed linear ray. P28 gives the exact conclusion and a nonlinear encoding that changes its premises. |
+
+### 4.5 Historical reviews and implementation plans (S11–S17)
+
+The audit findings are preserved as historical reports:
+
+| Historical bundle | Disposition |
+|---|---|
+| `OMC-GR-2026-11-26-01`, `02`, `03`, `05`, `06`, `08`, `14` | Discharged in the run reported by S13; underlying artifacts were not supplied for this consolidation. |
+| `OMC-GR-2026-11-26-04`, `07`, `09`, `10`, `11`, `12`, `13`; `OMC-GR-2026-11-27-15` | Partially discharged in that historical snapshot. Current mathematical content is governed by the P claims above. |
+| `OMC-GR-2026-11-27-16`–`20` | Open in that snapshot. Do not infer the present repository state without inspecting it. |
+| `TFQ-1134` | Reported formal proof in a \(2\times2\) rational boost plane; not a general four-dimensional theorem. |
+| `TFQ-1135` | Lowered to prose; general dressed affine transport is not supplied as a 4D Lean theorem. |
+| `TFQ-1136` | Scoped hinge computation; inverse-word cancellation is not the complete simplicial Bianchi construction. |
+| `TFQ-1106` | Scoped two-stage Borel computation; cited Lean construction is one fixed triangle. |
+| `TFQ-1130`, `TFQ-1131` | Narrow finite controls, not general \(SU(3)\) Gribov resolution. |
+| `TFQ-1137` | OPEN: edge-derived 4D Regge transport with curved-hinge \(\mathrm{Spin}^+(1,3)\) dressing preserving the coupled discrete Dirac action. |
+| `ReggeWdwCore.lean` and eleven Tier-D scaffolds | Quarantined source artifacts. Names or tautological declarations do not serve as proof citations. |
+| S14 refactor plan and S17 package configuration | Architecture and dependency information; static/collection statements are not runtime verification of the mathematical functions. |
+| S15 prompt sequences 1–10 | Research proposals, not theorem receipts. A requested Lean theorem name does not establish existence or correctness. |
+| Later module listings in S16 versus older absence reports | Documentation evolution. No fresh execution and no basis for reasserting an already corrected absence as a current defect. |
+
+Four proposed tests/statements in the planning material need explicit correction:
+
+1. General density-matrix marginal feasibility has positive-semidefinite constraints and is generally an SDP. It is an LP only after an appropriate classical/diagonal restriction or explicit polyhedral approximation.
+2. Vanishing third-order Sorkin interference does not imply pairwise decoherence. For a quadratic measure, the third-order inclusion–exclusion terms cancel even when second-order interference remains.
+3. Determinant sign alone does not certify the desired Lorentzian inertia in four dimensions; a signature/inertia check is needed.
+4. For the same finite linear repair image and positive norms, exact \(\ell^1\) quotient zero and exact \(\ell^2\) projection residual zero are equivalent. A proposed exact test with zero of one and nonzero of the other cannot succeed under those terms.
+
+### 4.6 The external null-cone proposal (S18)
+
+**Identity:** Venkatesa Chandrasekaran, *An algebraic quantization of gravity from the null cone*, arXiv:2611.34924v1, 83 pages. The title-page date is 23 November 2026 and the arXiv header date is 25 November 2026. DOI: [10.48550/arXiv.2611.34924](https://doi.org/10.48550/arXiv.2611.34924). The attached PDF hash matches the hash recorded in the supplied audit.
+
+Chandrasekaran supplies the physical construction in [§9.3 of the monograph](paper.md#null-cone). Equation references follow arXiv v1 of 25 November 2026. The version history lists v4 on 9 December 2026. The equation audit and examples here apply to v1. The Omega Codex review supplies a conditional reconstruction and a native comparison. This monograph adds an exact complex two-form calculation for (5.71). [Pinned v1](https://arxiv.org/abs/2611.34924v1) · [Version history](https://arxiv.org/abs/2611.34924)
+
+| Location / audit IDs | Accurate disposition |
+|---|---|
+| §3, (3.25f)–(3.27) | The expanding caustic-free ray supplies an affine-invariant clock. [Native characteristic evolution](rust/null_cone_replay/src/characteristic.rs) tests prescribed data. A derivation of Lorentzian geometry remains O07. |
+| §4, (4.32)–(4.34) | The single-angular-channel amplitude sums radial modes. The [native replay](rust/null_cone_replay/src/analytic.rs) checks truncation and small-coupling behavior against Python. |
+| §5.1, pp. 35–38 | The clock spectral projection is part of a cutoff-removal argument. Footnote 18, p. 37, explicitly labels a classical-estimate substitution for the exact noncommuting clock matrix element as heuristic. P25 preserves the uniformity/domain distinction. |
+| §5.2, equation (5.21), and subsequent cut/uncut argument | The proposal bounds an area operator and separately argues for finite dimension. Do not attribute “bounded area alone implies finite dimension” to the author. Finite trace is an additional premise in P25. [`cauchy_schwarz_area_clock_bound`](algebraic_quantization_of_gravity_from_the_null_cone/8_proofs.lean#L112) proves the natural-number implication from supplied clock, area and cutoff inequalities. |
+| §5.4, p. 50, (5.70) | A Gram form describes filling-state inner products and rank. P24 is a finite linear-algebra comparison. |
+| §5.4, (5.71)–(5.74) | Gluing/Hilbert–Schmidt identification and product-preparation completeness support the proposal's factorization conclusion. P24 does not establish these physical premises. |
+| §5.3, (5.67c)–(5.69) and §6, (6.11)–(6.14) | The [local spin and ghost contractions](rust/null_cone_replay/src/schwarzschild.rs) and [plane-wave response](rust/null_cone_replay/src/plane_wave.rs) evaluate specific terms. [`sen_log_coefficient_and_fn23_consistency`](algebraic_quantization_of_gravity_from_the_null_cone/8_proofs.lean#L140) proves the cleared-denominator identities. Full saddle control and a conserved renormalized coincidence limit are inputs to a general conclusion. |
+| `G1`–`G6`; `C1`–`C18`, including `C7a/b/c`, `C8a`, `C9a`, `C12a/b`, `C13a` | Identifiers of the source-reported audit bundle, not newly supplied proof artifacts. |
+| `O1`–`O6` | Unresolved representation, domains/uniform limits, joint cutoff, trace, completeness, and renormalized-smearing obligations. |
+| `W1`–`W8` | Withdrawn audit objections remain withdrawn. In particular, the spectral-calculus objection `W7` and overbroad baby-universe/trace objection `W8` are not revived. |
+| `DER-12800`, `DER-12802` | Finite report-fibre models; P13 retains their abstract mathematics without astrophysical conclusions. |
+| `DER-12801` | Finite HaPPY comparison; the reported 340/40 mincut split is not a continuum Ryu–Takayanagi theorem. |
+
+## 5. Active construction obligations
+
+The main paper is complete as a finite mathematical synthesis. These obligations identify what a stronger physical or computational claim would require. They are not hidden hypotheses of the already proved finite results.
+
+| ID | Target | Concrete completion criterion |
+|---|---|---|
+| **O01** | Certified nonlinear Regge solve or exclusion | Specify the edge-length domain, boundary data, action, and equation residual; derive a valid Jacobian and uniform remainder enclosure; produce a positive bound in P16 or a validated existence certificate. User-supplied derivative bounds alone do not close this obligation. |
+| **O02** | Geometric transport coupled to spinor dynamics | Derive hinge transports from the same metric, construct compatible frame paths and spin lifts, and prove the coupled action transforms as claimed. Covers the general content of `TFQ-1137`. |
+| **O03** | Physical preparation completeness | Specify the boundary state space, positive form, admitted preparation operations, and gluing map; prove exhaustion or produce an admissible state outside the claimed span. A finite sampled residual only answers the sampled question. |
+| **O04** | Continuum and isotropic limit | State mesh families, weights, interpolants, topology, compactness, consistency, and convergence target; establish the needed limit theorem and preservation of observables. A finite residual sequence or a vanishing scalar ODE error alone is insufficient. |
+| **O05** | Limiting clock and finite-dimensionality argument | Supply common operator domains, constraint-preserving truncations, joint-cutoff control, the required trace bound, and regulator-uniform estimates. Connect the finite surrogate to the actual proposed clock. |
+| **O06** | General structural growth/descent | Specify nonsplit attachments, extension/restriction maps, repair spaces, and retained diagnostics; certify any claimed decrease. Extend bounded field-specific computations only with the necessary coefficient and incidence arguments. |
+| **O07** | Selection of physical terms from the primitive program | Construct the bridge selecting carrier, dimension, signature, metric, action, and physical readout from earlier admitted structure. These remain explicit inputs in the present paper. |
+| **O08** | Fermion-sign computational result | Name the family of amplitudes or Hamiltonians, allowed transformation, required observable accuracy, and resource measure; demonstrate exact preservation and the claimed complexity/variance improvement. A negative loop, memory lift, or spin covering calculation alone does not close this target. |
+
+An acceptable next experiment can close one obligation on a limited family. It need not assert a universal physical theory. A negative result is also useful when it specifies which premise or readout cannot be preserved.
+
+## 6. Verification of the original consolidation and the standalone edition
+
+### 6.1 Original finite replay
+
+The replay below uses only the Python standard library. It was executed with Python **3.12.16**. All assertions completed successfully. It contains **11 exact check groups**, including **375 triangle primal–dual cases**, plus one separately identified floating-point geometric crosscheck. These groups are arithmetic controls, not a count of independently proved universal theorems.
+
+| Check | What was actually verified | Arithmetic |
+|---|---|---|
+| **V01** | All 125 integer triples in \([-2,2]^3\), each with weights \((1,1,1),(1,2,3),(3,1,2)\): potential, residual, dual feasibility, and zero objective gap. | Exact `Fraction`; 375 cases. |
+| **V02** | \(ED=0\), ranks, both triangle Laplacians, and a basis of hollow-triangle eigenvectors. | Exact. |
+| **V03** | Reweighting loss telescopes; allowing the identity repair removes a previously nonzero scalar datum. | Exact elementary controls. |
+| **V04** | Five-fan Gram, common-edge \(5\to20/3\), its \(1/7\) cancellation, and the private-edge formula at four positive steps. | Exact. The all-step assertion follows from P15's proof. |
+| **V05** | Six-sector identity and half-turn products, positive normal Gram determinants, and generic rotation distinct from its inverse. | Exact. |
+| **V06** | Lorentz-algebra membership, metric preservation, and boost conjugation \(N\mapsto2N\). | Exact. |
+| **V07** | Orthogonal preparation projector, full three-filling residual Gram, residual rank 1, combined rank 3. | Exact. |
+| **V08** | Graded tensor differential squares to zero; unsigned version has the nonzero cross term. | Exact. |
+| **V09** | Three copies of a primitive cube-root phase multiply to 1 with charge sum 3. | Exact arithmetic in \(\mathbb Q(i\sqrt3)\), represented by pairs. |
+| **V10** | Two 2-by-2 integer matrices have Smith invariants \((1,4)\) and \((2,2)\). | Exact determinant and entry-gcd calculation. |
+| **V11** | Three rational metrics: Gram positive definiteness, determinant formula, inverse-Gram dihedral cosine squares and signs. | Exact. A finite control of P20's analytic proof. |
+| **N01** | Independently enumerate all six four-simplices and all 20 triangle hinges of \(\partial\Delta^5\); reconstruct deficit angles and compare the scalar coboundary with P20's formula at \(x=121/100\). | Floating `acos`/`sqrt`, tolerance \(10^{-12}\), explicitly not an interval certificate. |
+
+N01 returned both the incidence reconstruction and formula as **−0.24457065100482644**, with an observed floating difference of **0.0**. The theorem's strict sign rests on the analytic inequalities in P20, not on the equality of rounded outputs.
+
+The original two-file consolidation ran the embedded Python program. Its scope excluded the repository-wide test suite, Lean builds, historical Rust searches, the Lorentzian Dirac fixture, the Kasner mesh experiment, and the null-clock implementation. The reported historical totals—such as 286 Python passes, 11 skips, and 20 Lean theorems in S02—belong to S02. The manuscript's proofs were additionally checked for algebraic, geometric, and provenance consistency; that review is not machine formalization.
+
+### 6.2 Replay instructions
+
+Copy the single Python block in §8 to a file and run it with Python 3.12 or newer, without optimization flags that disable assertions. It needs no external packages and does not access files or the network. Its JSON result distinguishes exact controls from the floating reconstruction. The embedded program is the executed program; its digest is recorded after the source inventory.
+
+### 6.3 Standalone replay
+
+From the paper folder run `python scripts/verify_monograph.py` after the [dependency setup](README.md#standalone-replay). The runner checks the source fingerprints and statement links, runs the §8 code with assertions enabled, and runs the Python cases linked in §2.4. It builds the Lean 4.33.0 monograph target, checks the local null-cone audit separately, and prints the axiom dependencies of the cited declarations.
+
+The Cargo step builds the local [Regge producer](rust/src/bin/regge_4d.rs) and compares its fresh JSON with the [stored fixture](rust/fixtures/regge_4d_receipt.json). The existing [Python domain checker](src/gr_l1/application/regge/rust_parity.py) independently recomputes the orthogonal simplex volume, the closed boundary counts, the 16-child volume sum, the single-cell simplicity and closure checks, and an inverse-paired holonomy. Its other receipt flags remain producer-reported. The rational gravity proxy uses squared areas and a rational holonomy defect. The actual angle-weighted classical action is unevaluated in this replay.
+
+The same runner executes the [reviewers’ Rust package](rust/null_cone_replay/README.md), checks nine source passages against the pinned transcription and compares every one of its 41 numerical or exact rows with the original Python comparison. It also requires the new gluing example to recover the rank-one difference printed in [§9.3](paper.md#null-cone) and to agree on all four complex pairings after the omitted components are set to zero. These two results use separate state and operator inputs. The [Rust user guide](rust/null_cone_replay/README.md) gives the commands and input convention.
+
+## 7. Source inventory and edition fingerprints
+
+All 18 supplied source files were included in the consolidation inventory. The Markdown/text sources were reviewed for their relevant mathematical, physical, implementation, and historical content. The external PDF was examined for the comparisons described in §4.6. Original attachments were not edited.
+
+| ID | Supplied file | Role | Bytes |
+|---|---|---|---:|
+| **S01** | [constraint_closure_and_the_l1structure_of_physical_law(1).md](constraint_closure_and_the_l1structure_of_physical_law.md) | Current core manuscript; finite quotient, geometry, and corrected physical scope. | 64,211 |
+| **S02** | [constraint_closure_and_the_l1structure_of_physical_law_claim_ledger.md](constraint_closure_and_the_l1structure_of_physical_law_claim_ledger.md) | Current core ledger and M4 integration history. | 42,373 |
+| **S03** | [constraint_closure_l1_toy_model_claim_ledger(2).md](constraint_closure_l1_toy_model_claim_ledger.md) | Earlier HELL claims; dispositions retained in section 4.4. | 6,266 |
+| **S04** | [big_bang_and_the_gtoc_universe.md](big_bang_and_the_gtoc_universe.md) | Finite cochain growth, obstruction, and physical bridge proposals. | 45,352 |
+| **S05** | [big_bang_and_the_gtoc_universe_claim_ledger.md](big_bang_and_the_gtoc_universe_claim_ledger.md) | BB claims and PL-GTOC upgrade obligations. | 13,383 |
+| **S06** | [REGGE_WALK.md](REGGE_WALK.md) | Metric return constructions and scoped integration examples. | 24,312 |
+| **S07** | [scaling_limits_on_l1_causal_lattice.md](scaling_limits_on_l1_causal_lattice.md) | Transport, norms, propagation, grading, and continuum conditions. | 21,246 |
+| **S08** | [spectral_sequences_growth_filtration(1).md](spectral_sequences_growth_filtration.md) | Growth filtration, relative obstruction, and spectral-sequence scope. | 15,689 |
+| **S09** | [regge_wall_alpha_conjecture(1).md](regge_wall_alpha_conjecture.md) | Regge-wall proposal and boundary/constant corrections. | 14,632 |
+| **S10** | [salvage_assessment_20260802(1).md](salvage_assessment_20260802.md) | Early salvage assessment and physical-claim withdrawals. | 9,821 |
+| **S11** | [GR_REVIEW_2026-11-26(1).md](GR_REVIEW_2026-11-26.md) | Historical mathematical/physical audit. | 34,024 |
+| **S12** | [SOURCE_TRIAGE_2026-11-28.md](SOURCE_TRIAGE_2026-11-28.md) | Source hierarchy, narrowed formal claims, and open TFQ-1137 bridge. | 26,254 |
+| **S13** | [panep_math_phys_review.md](panep_math_phys_review.md) | Historical audit, external-paper comparison, and reported receipts. | 69,340 |
+| **S14** | [gr_py_refactor.md](gr_py_refactor.md) | Refactor and verification plan; not executable evidence. | 82,735 |
+| **S15** | [progressive_prompt_sequences.md](progressive_prompt_sequences.md) | Planned research tasks; corrected theorem requests. | 48,095 |
+| **S16** | [llm.txt](llm.txt) | Later organizational map and intended scope. | 29,914 |
+| **S17** | [pyproject(20261210-063723).toml](pyproject.toml) | Package/dependency configuration, not a test result. | 1,977 |
+| **S18** | [3_paper(1).pdf](algebraic_quantization_of_gravity_from_the_null_cone/3_paper.pdf) | External Chandrasekaran proposal; comparison scope in section 4.6. | 1,979,526 |
+
+### Original attachment hashes
+
+| ID | SHA-256 of the original attachment |
+|---|---|
+| S01 | `7247a5b4dd1b0b1f40d67253997a8ec79e5a7e02a0d94ebfbd6de765ea3b3dad` |
+| S02 | `ed0a4ae5d42544380ea0bdc33c1ce7e3208b4f6fdf453b920b6070bccc073fa9` |
+| S03 | `9b84993fd9d4ac8a38f060faa23f27bfd26b12564eb4415287b7f5fb1ef8b8be` |
+| S04 | `076b48948e2379a917b01fb8c2039963833ae0e0866fb66ff5d679b33c785fd5` |
+| S05 | `72e1b8933a6c3a19a957340f10b94d9251b50961a7b3be732d4c719250b50ab3` |
+| S06 | `5b059d89d219b244833fdc93df2423a521efa0d0c52f8802413cc5e066789a46` |
+| S07 | `38ca0ee2540c12ac230e5bd16541d0cc68f116580be4253e40ee1337e93ada31` |
+| S08 | `21d93d895ef4c83f781b819e52ab2568d69caaec05a55e51873ee45b0487a1ba` |
+| S09 | `8e8f7b8b3fa2c8300cba6db45763e79f9d909485490b1b53e8a885eed43896c8` |
+| S10 | `203b8055813b882221d1daca3aa97fdb47f46167d95af91d09141d53e9f6121d` |
+| S11 | `ceabdf945cb90316820f22f081c95cfa1f48d502051191a59d6869d0c4baa9f5` |
+| S12 | `909cdd583480b80e8057434a70f4c7728f9bf0362e17c82f2d670c2b3cb86bdc` |
+| S13 | `bd8ccd33295edc1adbad13b7fb597f5ec8bd342502ffee85088fc00e6a69c47d` |
+| S14 | `6b46fbed75035427a926eb0e0ccf77c1be9784b754586026d677a5aac64f1fc0` |
+| S15 | `497c1a366c3715748e1a7192757667285f917ff2719cfd7dd77589d439c189f5` |
+| S16 | `e9680b01d64dacdeed8a9ceccd224e7f13f60417e6c0565a342258399f4dadf5` |
+| S17 | `b7a783b931d7a0fcebcc139985cde11f286d4458a20a1e67c03fad1f42a81d26` |
+| S18 | `d17caccbee57cfbee6fc2eeed2e5a53467c9401be979fd2952aa2bf92d5443af` |
+
+### Standalone additions and code families
+
+| Material | Place in this edition |
+|---|---|
+| [Hector’s Bucket 001](ideas/hectors_bucket_001_comparison_of_comparisons.md) and [Carlo Rovelli’s *Partial observables*](ideas/sources/partial_observables.pdf) | Later sources for the reading route. The satellite/base pairing in Rovelli §III gives a physical example of the correspondence Hector asks about. |
+| [Imported source manifest](evidence/standalone_sources.json) | Byte-preserved Lean modules, Rust producer and exact arithmetic, fixture, and license texts, with upstream paths and revision. The local Lake target and the two Cargo crate roots assemble those modules in their original namespaces. The local manifests select only the live Regge producer. |
+| [GR002](lean4/GR002.lean), [Python domain](src/gr_l1/domain), and [application code](src/gr_l1/application) | Theorem, model and parity implementations. Section 2.4 names the declarations and Python cases replayed. Existing package services and CLIs have a [module guide](code/README.md). |
+| [Null-cone comparison](algebraic_quantization_of_gravity_from_the_null_cone/1_README.md) | Chandrasekaran’s original paper, the separate dissection, numerical checks and finite audit. The standalone Lean check elaborates the existing audit file directly. The [Rust companion](rust/null_cone_replay/README.md) retains the reviewers’ native calculations and adds the two-form test in §9.3. |
+| [Reviewer notebook](jupyter_notebooks/reviewer_constraint_closure_l1.ipynb), [speculative models](speculative/llm.txt), and [source triage](SOURCE_TRIAGE_2026-11-28.md) | Reviewer demonstrations, historical model families and prior cross-repository audit, respectively. Earlier plans, experiments, and external Rust parity reports retain their dispositions in §4. |
+
+### Edition fingerprints
+
+- SHA-256 of the standalone companion `paper.md`: `86e26c9754898c59731be0a638cdb53d7474682d217f2404e20c4c2b9ec7b4a1`.
+- SHA-256 of the standalone source manifest: `e0189f8d131ab2cdfe059babeb7a955b8efea373958317291f360cd83cbb1a5b`.
+- SHA-256 of the original supplied manuscript: `676e4ece2df2e5781e22a5cf79916b5e9cb05c61d5b68d21a016ebe3bf71544b`.
+- SHA-256 of the complete Python program below, including its final newline: `85aea99d27561901ed64545e9d7623e9bf2da671ba3dcf119f895ea89a5ad5e7`.
+- Hashes identify the reviewed edition; they are not proof certificates.
+
+
+## 8. Complete finite replay
+
+```python
+"""Finite checks for paper.md. Python standard library only.
+
+Exact arithmetic checks use Fraction. The final dihedral comparison is
+explicitly floating point and is not the proof of the analytic family.
+"""
+from fractions import Fraction as Q
+from itertools import product, combinations
+from functools import reduce
+from math import acos, sqrt, pi, gcd
+import json
+import platform
+
+
+def mat(rows):
+    return [[Q(v) for v in row] for row in rows]
+
+
+def eye(n):
+    return mat([[int(i == j) for j in range(n)] for i in range(n)])
+
+
+def tr(A):
+    return [list(row) for row in zip(*A)]
+
+
+def mm(A, B):
+    return [[sum(x * y for x, y in zip(row, col))
+             for col in tr(B)] for row in A]
+
+
+def add(A, B):
+    return [[x + y for x, y in zip(a, b)] for a, b in zip(A, B)]
+
+
+def scale(c, A):
+    return [[c * x for x in row] for row in A]
+
+
+def rank(A):
+    A = mat(A)
+    r = 0
+    for j in range(len(A[0])):
+        p = next((i for i in range(r, len(A)) if A[i][j]), None)
+        if p is None:
+            continue
+        A[r], A[p] = A[p], A[r]
+        pivot = A[r][j]
+        A[r] = [x / pivot for x in A[r]]
+        for i in range(len(A)):
+            if i != r:
+                c = A[i][j]
+                A[i] = [x - c * y for x, y in zip(A[i], A[r])]
+        r += 1
+        if r == len(A):
+            break
+    return r
+
+
+def det(A):
+    A = mat(A)
+    value = Q(1)
+    for j in range(len(A)):
+        p = next((i for i in range(j, len(A)) if A[i][j]), None)
+        if p is None:
+            return Q(0)
+        if p != j:
+            A[j], A[p] = A[p], A[j]
+            value = -value
+        pivot = A[j][j]
+        value *= pivot
+        for i in range(j + 1, len(A)):
+            c = A[i][j] / pivot
+            A[i] = [x - c * y for x, y in zip(A[i], A[j])]
+    return value
+
+
+def inv(A):
+    n = len(A)
+    A = [row + unit for row, unit in zip(mat(A), eye(n))]
+    for j in range(n):
+        p = next(i for i in range(j, n) if A[i][j])
+        A[j], A[p] = A[p], A[j]
+        pivot = A[j][j]
+        A[j] = [x / pivot for x in A[j]]
+        for i in range(n):
+            if i != j:
+                c = A[i][j]
+                A[i] = [x - c * y for x, y in zip(A[i], A[j])]
+    return [row[n:] for row in A]
+
+
+def kron(A, B):
+    return [[a * b for a in row_a for b in row_b]
+            for row_a in A for row_b in B]
+
+
+def mpow(A, n):
+    result = eye(len(A))
+    for _ in range(n):
+        result = mm(result, A)
+    return result
+
+
+checks = {}
+D = mat([[-1, 1, 0], [0, -1, 1], [1, 0, -1]])
+E = mat([[1, 1, 1]])
+triangle_cases = 0
+for w0 in product(range(-2, 3), repeat=3):
+    w = list(map(Q, w0))
+    total = sum(w)
+    for weights in ((1, 1, 1), (1, 2, 3), (3, 1, 2)):
+        j = min(range(3), key=lambda k: weights[k])
+        r = [Q(0)] * 3
+        r[j] = total
+        v = [x - y for x, y in zip(w, r)]
+        alpha = mat([[0], [v[0]], [v[0] + v[1]]])
+        assert [row[0] for row in mm(D, alpha)] == v
+        sign = (total > 0) - (total < 0)
+        dual = [Q(min(weights) * sign)] * 3
+        assert mm(tr(D), [[x] for x in dual]) == mat([[0], [0], [0]])
+        assert all(abs(x) <= a for x, a in zip(dual, weights))
+        cost = sum(a * abs(x) for a, x in zip(weights, r))
+        assert cost == sum(x * y for x, y in zip(dual, w))
+        assert cost == min(weights) * abs(total)
+        triangle_cases += 1
+checks['triangle_primal_dual_cases'] = triangle_cases
+assert Q(1, 3) * (1 + 2 + 3) == 2
+
+J3 = mat([[1] * 3 for _ in range(3)])
+H = mm(D, tr(D))
+assert mm(E, D) == mat([[0, 0, 0]])
+assert H == add(scale(3, eye(3)), scale(-1, J3))
+assert add(H, mm(tr(E), E)) == scale(3, eye(3))
+for vec, eig in (([1, 1, 1], 0), ([1, -1, 0], 3), ([1, 0, -1], 3)):
+    assert mm(H, [[Q(x)] for x in vec]) == [[Q(eig * x)] for x in vec]
+assert rank(D) == 2 and rank(E) == 1
+checks['triangle_topology_and_laplacian'] = 'exact'
+
+# A loss account can change while the raw coordinates remain identical.
+source, middle, target = Q(6), Q(3), Q(3, 2)
+assert source - target == (source - middle) + (middle - target)
+assert Q(1) > 0 and abs(Q(1) - Q(1)) == 0
+checks['transport_controls'] = 'reweighting telescopes; enlarged image kills 1'
+
+L = mat([[1] + [int(j // 2 == i) for j in range(10)] for i in range(5)])
+LL = mm(L, tr(L))
+assert LL == add(scale(2, eye(5)), mat([[1] * 5 for _ in range(5)]))
+ones = mat([[1]] * 5)
+common = add(ones, scale(-Q(1, 3), mm(LL, ones)))
+assert sum(abs(v[0]) for v in common) == Q(20, 3)
+assert add(ones, scale(-Q(1, 7), mm(LL, ones))) == mat([[0]] * 5)
+private = mat([[1], [0], [0], [0], [0]])
+for step in (Q(1, 10), Q(1, 7), Q(1, 3), Q(1)):
+    out = add(private, scale(-step, mm(LL, private)))
+    assert out == [[1 - 3 * step]] + [[-step]] * 4
+    assert sum(abs(row[0]) for row in out) > 1
+checks['coexact_fan'] = 'exact Gram; 5 -> 20/3; 4 private-edge step controls'
+
+R = mat([[Q(3, 5), -Q(4, 5)], [Q(4, 5), Q(3, 5)]])
+T = mat([[Q(4, 5), -Q(3, 5)], [Q(3, 5), Q(4, 5)]])
+quarter = mat([[0, -1], [1, 0]])
+triple = mm(mm(R, T), quarter)
+assert triple == scale(-1, eye(2))
+assert mpow(triple, 2) == eye(2)
+assert mpow(quarter, 6) == scale(-1, eye(2))
+generic = mpow(R, 6)
+assert generic != inv(generic)
+for s in (Q(4, 5), Q(2, 5), Q(2)):
+    c = 1 - s / 2
+    assert 1 - c * c > 0
+checks['sector_returns'] = 'exact identity, half-turn, and orientation control'
+
+eta = mat([[0, 0, 1, 0], [0, 1, 0, 0], [1, 0, 0, 0], [0, 0, 0, 1]])
+boost = mat([[2, 0, 0, 0], [0, 1, 0, 0], [0, 0, Q(1, 2), 0], [0, 0, 0, 1]])
+N = mat([[0, -1, 0, 0], [0, 0, 1, 0], [0, 0, 0, 0], [0, 0, 0, 0]])
+assert add(mm(tr(N), eta), mm(eta, N)) == mat([[0] * 4 for _ in range(4)])
+assert mm(mm(tr(boost), eta), boost) == eta
+assert mm(mm(boost, N), inv(boost)) == scale(2, N)
+checks['lorentz_scaling_witness'] = 'exact'
+
+A = mat([[1, 0, 1], [0, 1, 1], [0, 0, 0]])
+B = mat([[2, 2, 0], [1, 1, 0], [0, 1, 2]])
+P = mat([[1, 0, 0], [0, 1, 0], [0, 0, 0]])
+assert mm(P, P) == P == tr(P)
+assert mm(P, A) == A and rank(P) == rank(A) == 2
+S = mm(mm(tr(B), add(eye(3), scale(-1, P))), B)
+assert S == mat([[0, 0, 0], [0, 1, 2], [0, 2, 4]])
+joint = [a + b for a, b in zip(A, B)]
+assert rank(joint) == rank(A) + rank(S) == 3
+checks['boundary_gram_residual'] = 'exact rank 1; combined rank 3'
+
+d = mat([[0, 0], [1, 0]])
+parity = mat([[1, 0], [0, -1]])
+graded = add(kron(d, eye(2)), kron(parity, d))
+unsigned = add(kron(d, eye(2)), kron(eye(2), d))
+zero4 = mat([[0] * 4 for _ in range(4)])
+assert mm(graded, graded) == zero4
+assert mm(unsigned, unsigned) == scale(2, kron(d, d)) != zero4
+checks['graded_tensor_sign'] = 'exact'
+
+# Pairs represent a + i*b*sqrt(3), so this is exact algebra, not trig numerics.
+def cmul(p, q):
+    a, b = p
+    c, d0 = q
+    return a * c - 3 * b * d0, a * d0 + b * c
+
+z = (Q(-1, 2), Q(1, 2))
+assert cmul(cmul(z, z), z) == (Q(1), Q(0))
+assert 1 + 1 + 1 != 0
+checks['fixed_phase_counterexample'] = 'exact cube-root closure, charge sum 3'
+
+AA = mat([[2, 0], [1, 2]])
+BB = mat([[2, 0], [0, 2]])
+invariants = []
+for C in (AA, BB):
+    first = reduce(gcd, (abs(int(x)) for row in C for x in row))
+    invariants.append((first, int(abs(det(C))) // first))
+assert invariants == [(1, 4), (2, 2)]
+checks['integer_extension_data'] = 'Smith invariants (1,4) and (2,2)'
+
+# Check inverse-Gram angle expressions at three rational metrics.
+for x in (Q(1), Q(121, 100), Q(2)):
+    G = mat([[x, x/2, x/2, x/2], [x/2, 1, Q(1,2), Q(1,2)],
+             [x/2, Q(1,2), 1, Q(1,2)], [x/2, Q(1,2), Q(1,2), 1]])
+    assert all(det([row[:k] for row in G[:k]]) > 0 for k in range(1, 5))
+    assert det(G) == x * (8 - 3*x) / 16
+    Gi = inv(G)
+    cosB2 = Gi[0][3] ** 2 / (Gi[0][0] * Gi[3][3])
+    assert cosB2 == x / (8 * (3 - x)) and Gi[0][3] < 0
+    row_sum = sum(Gi[0])
+    all_sum = sum(map(sum, Gi))
+    assert row_sum ** 2 / (all_sum * Gi[0][0]) == ((4 - 3*x)/4) ** 2
+    assert ((row_sum > 0) - (row_sum < 0)) == ((4-3*x > 0) - (4-3*x < 0))
+checks['regge_inverse_gram_controls'] = '3 rational metrics; exact signs and cosines squared'
+
+# Independent floating reconstruction from all simplices and hinge incidences.
+def squared(u, v, x):
+    if u == v:
+        return Q(0)
+    return x if {u, v} == {0, 1} else Q(1)
+
+
+def hinge_angle(simplex, hinge, x):
+    o, *vertices = simplex
+    G = [[(squared(o, u, x) + squared(o, v, x) - squared(u, v, x))/2
+          for v in vertices] for u in vertices]
+    Gi = inv(G)
+    normals = [[Q(0)] * 5 for _ in range(5)]
+    normals[0][0] = sum(map(sum, Gi))
+    for i in range(4):
+        normals[0][i+1] = normals[i+1][0] = -sum(Gi[i])
+        for j in range(4):
+            normals[i+1][j+1] = Gi[i][j]
+    p, q = [i for i, v in enumerate(simplex) if v not in hinge]
+    c = -float(normals[p][q]) / sqrt(float(normals[p][p] * normals[q][q]))
+    return acos(max(-1.0, min(1.0, c)))
+
+
+x = Q(121, 100)
+simplices = list(combinations(range(6), 5))
+deficits = {}
+for hinge in combinations(range(6), 3):
+    cofaces = [s for s in simplices if set(hinge) <= set(s)]
+    assert len(cofaces) == 3
+    deficits[hinge] = 2*pi - sum(hinge_angle(s, hinge, x) for s in cofaces)
+tetra = (0, 2, 3, 4)
+scalar = sum((-1)**j * deficits[tetra[:j] + tetra[j+1:]] for j in range(4))
+xf = float(x)
+formula = 2*acos(sqrt(xf/(8*(3-xf)))) - acos((4-3*xf)/4) - acos(0.25)
+assert abs(scalar-formula) < 1e-12 and scalar < 0
+numeric = {'scalar_deficit_coboundary': scalar,
+           'analytic_formula_float': formula,
+           'absolute_difference': abs(scalar-formula)}
+print(json.dumps({'python': platform.python_version(),
+                  'exact_check_groups': len(checks),
+                  'checks': checks, 'floating_crosscheck': numeric}, indent=2))
+```
+
+## 9. Final disposition
+
+The active mathematical object is a finite datum modulo declared repairs, together with a witness that survives those repairs and a specified observable to preserve across extensions. The main paper proves the statements listed in §2 at that scope. The historical high-energy and cosmological claims have explicit dispositions in §4. The next physical and computational constructions have explicit completion criteria in §5. Neither a renamed variable, a solver's success flag, nor a change of representation silently promotes one category into another.

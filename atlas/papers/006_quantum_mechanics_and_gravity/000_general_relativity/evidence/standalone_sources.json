@@ -1,0 +1,1015 @@
+{
+  "revision": "62385639f9391f9ec8278657e7e530770efa6e07",
+  "repository": "https://github.com/dbccpage/omega_codex",
+  "imports": [
+    {
+      "path": "lean4/LICENSE",
+      "upstream": "LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "lean4/Reasoning/WalkHolonomy.lean",
+      "upstream": "fm/lean/Math/Probability/WalkHolonomy.lean",
+      "sha256": "a6ed1cf1a45a94dd16e7a9f0f51348a61d8c42bb130d550f78cbe5d3a30d2cc9"
+    },
+    {
+      "path": "lean4/WitnessedDifference/AdditiveTensorCompletion.lean",
+      "upstream": "fm/lean/Archive/AdditiveTensorCompletion.lean",
+      "sha256": "f5f5504ce303dfb3e38986ff006c7dfd34b7e77b91a0821efc965d05f3e49957"
+    },
+    {
+      "path": "lean4/WitnessedDifference/BoxReggeAction.lean",
+      "upstream": "fm/lean/Sciences/Physics/Relativity/BoxReggeAction.lean",
+      "sha256": "34089a09aa6a06fdc4f24054cf9ed38e8b8ba99963bb3121e10c6d2bfb924d9c"
+    },
+    {
+      "path": "lean4/WitnessedDifference/CayleyMengerSchlafli.lean",
+      "upstream": "fm/lean/Math/Geometry/CayleyMengerSchlafli.lean",
+      "sha256": "1ddab1dd12a8435e066676c9ba09aa42e7ac0ce6f764f56fb0f8d57461247737"
+    },
+    {
+      "path": "lean4/WitnessedDifference/ClockComparison.lean",
+      "upstream": "fm/lean/AnomalonCosmos/WitnessedDifference/ClockComparison.lean",
+      "sha256": "ddaf72988650198f170dce7cd11de097cbd5db2f10111e2e6e67eb262ec6c621"
+    },
+    {
+      "path": "lean4/WitnessedDifference/Core.lean",
+      "upstream": "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean",
+      "sha256": "36e37dc59bf0c0e635a7cd1ca4a2fa654d02685865541602535c9acbd605f4bd"
+    },
+    {
+      "path": "lean4/WitnessedDifference/DaggerObserverPairing.lean",
+      "upstream": "fm/lean/Math/WitnessedDifference/DaggerObserverPairing.lean",
+      "sha256": "c2ef874a00fa5fc13215eb04f3e60b2caa04e0a714dbd8477632e2b8b92f76b7"
+    },
+    {
+      "path": "lean4/WitnessedDifference/Difference.lean",
+      "upstream": "fm/lean/AnomalonCosmos/WitnessedDifference/Difference.lean",
+      "sha256": "50af42c7f401381fae86c4edbe3de9efc0678d22489534b678c32b1f01de6653"
+    },
+    {
+      "path": "lean4/WitnessedDifference/FamilyClosureNaturality.lean",
+      "upstream": "fm/lean/AnomalonCosmos/loose_files/FamilyClosureNaturality.lean",
+      "sha256": "f3c43b38e817f914e66ee60006a245cb2132988e620d950727c58d502a354dd1"
+    },
+    {
+      "path": "lean4/WitnessedDifference/FiniteGravityObstructions.lean",
+      "upstream": "fm/lean/Math/WitnessedDifference/FiniteGravityObstructions.lean",
+      "sha256": "7328bfe4126adb32ddea687890609ca22218c45ff70d59573af58c4d5a9d76ed"
+    },
+    {
+      "path": "lean4/WitnessedDifference/FiniteHermitianization.lean",
+      "upstream": "fm/lean/Math/WitnessedDifference/FiniteHermitianization.lean",
+      "sha256": "cb1614d31c3fe5c4924ddc1efd43e7ca48f10a0c60a4bd01d9ef792f70ae5b38"
+    },
+    {
+      "path": "lean4/WitnessedDifference/GraphTallyCohomology.lean",
+      "upstream": "fm/lean/Math/WitnessedDifference/GraphTallyCohomology.lean",
+      "sha256": "8bbca2104dbd42f54e401f37ff26b18aa44a881aebcc0388a92d0f9aabe17d75"
+    },
+    {
+      "path": "lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean",
+      "upstream": "fm/lean/Math/WitnessedDifference/MetricInducedReggeHolonomy.lean",
+      "sha256": "5b23352e5bd2a3569bdc50ebb1a181bdc528c4e4e71b535de08f4fb7b5c72269"
+    },
+    {
+      "path": "lean4/WitnessedDifference/NonabelianCurvatureShadow.lean",
+      "upstream": "fm/lean/Math/WitnessedDifference/NonabelianCurvatureShadow.lean",
+      "sha256": "5509b344d48fe2e4ab6fe1e20af866c0d1bd91214ff3d775943c0c675a615ec4"
+    },
+    {
+      "path": "lean4/WitnessedDifference/Observer.lean",
+      "upstream": "fm/lean/AnomalonCosmos/WitnessedDifference/Observer.lean",
+      "sha256": "1ebf9c94fcbf05ef0d8db4127d0c14f5a46fa6863a34ba1955f6ecd0aefd32de"
+    },
+    {
+      "path": "lean4/WitnessedDifference/RulerTransport.lean",
+      "upstream": "fm/lean/AnomalonCosmos/loose_files/RulerTransport.lean",
+      "sha256": "23b87c5ac89b80ffa3b0a82c3d2700226a56e382607860a428fef3556320f29f"
+    },
+    {
+      "path": "lean4/WitnessedDifference/Succession.lean",
+      "upstream": "fm/lean/AnomalonCosmos/WitnessedDifference/Succession.lean",
+      "sha256": "5713213024bcd74fdadfb0dd0895b5efb13b35cd198e6a0328f9ad83f0c93223"
+    },
+    {
+      "path": "rust/LICENSE",
+      "upstream": "code/rust/math/linear_algebra/LICENSE",
+      "sha256": "fdc1b580085fb2812b93559cd3d5568149dc027d2616b6c636eaee6126a82bb4"
+    },
+    {
+      "path": "rust/fixtures/regge_4d_receipt.json",
+      "upstream": "code/rust/sciences/physics/relativity/general_relativity/fixtures/regge_4d_receipt.json",
+      "sha256": "bc5167b432ddc991ad5496006e136d0f5dc563982ee7a93a690ab367d365dcd2"
+    },
+    {
+      "path": "rust/linear_algebra/src/regge_exact/bivector.rs",
+      "upstream": "code/rust/math/linear_algebra/regge_exact/bivector.rs",
+      "sha256": "419411f6066e89afb4219031d8b9c734e91127ca75672416a7f7890667d6440d"
+    },
+    {
+      "path": "rust/linear_algebra/src/regge_exact/cayley_menger.rs",
+      "upstream": "code/rust/math/linear_algebra/regge_exact/cayley_menger.rs",
+      "sha256": "444e8e4ff24e2a45c37b38616853df5a1124a0da0e9848295f6a8c4f838aba66"
+    },
+    {
+      "path": "rust/linear_algebra/src/regge_exact/gaussian.rs",
+      "upstream": "code/rust/math/linear_algebra/regge_exact/gaussian.rs",
+      "sha256": "16795b6fa7f26f8d731d41e9bf4b77185105c86de798be4c7950068e264426e3"
+    },
+    {
+      "path": "rust/linear_algebra/src/regge_exact/mod.rs",
+      "upstream": "code/rust/math/linear_algebra/regge_exact/mod.rs",
+      "sha256": "1bbafe911d3936d0d7abf03c2e96d91fa1073663a607fe44b969140455b7c791"
+    },
+    {
+      "path": "rust/linear_algebra/src/regge_exact/so4.rs",
+      "upstream": "code/rust/math/linear_algebra/regge_exact/so4.rs",
+      "sha256": "ea90c7417c16ea31c53fbd817a7ef69f1346b9f6ecc75a1857446e936e32e054"
+    },
+    {
+      "path": "rust/null_cone_replay/Cargo.lock",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/Cargo.lock",
+      "sha256": "d06a5a8012612a7880ddb87567a57cb770d20704323cdcafe6170e33e86e9f81"
+    },
+    {
+      "path": "rust/null_cone_replay/Cargo.toml",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/Cargo.toml",
+      "sha256": "6167ef878328245629deffd6475faf641bbba2512a71b1578523a7dbea624b3b"
+    },
+    {
+      "path": "rust/null_cone_replay/LICENSE",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "rust/null_cone_replay/examples/characteristic_cut.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/examples/characteristic_cut.rs",
+      "sha256": "c98f1d92954ffb80ea4f51ded376e54bdcd33480d9dfe34f847aae4e5292941a"
+    },
+    {
+      "path": "rust/null_cone_replay/examples/null_cone.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/examples/null_cone.rs",
+      "sha256": "c7f8a698d87d538fd57cd4a682a0ecf5c18c56622f79e38b60d1d9a977a48bb7"
+    },
+    {
+      "path": "rust/null_cone_replay/fixtures/gram_example.json",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/fixtures/gram_example.json",
+      "sha256": "41a8db69551ada0740843c278464ac04abb6f93ff718a96715e7f6d9bfb9db85"
+    },
+    {
+      "path": "rust/null_cone_replay/fixtures/native_cone.json",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/fixtures/native_cone.json",
+      "sha256": "96e872db922bd73cb22405e4a4dba050874cff7cf1e28e67d78def882f6e73cd"
+    },
+    {
+      "path": "rust/null_cone_replay/src/ads.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/src/ads.rs",
+      "sha256": "749b1e70f8c957700a9e984f84c0a0440bd5800ec17b4b8dbfaf1421c747da98"
+    },
+    {
+      "path": "rust/null_cone_replay/src/amplitudes.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/src/amplitudes.rs",
+      "sha256": "b123139423cbfabeada0205428f0bff5edbf7ee073710bad35cd26e2bed67147"
+    },
+    {
+      "path": "rust/null_cone_replay/src/analytic.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/src/analytic.rs",
+      "sha256": "45e8a608fe734cb18aef3d09ec8f10d138a90a73073d0d53d703f42b95f5354c"
+    },
+    {
+      "path": "rust/null_cone_replay/src/analytic_tests.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/src/analytic_tests.rs",
+      "sha256": "3f2befa20c268ca0521749eff2380d33d69472c49cfdc2180c29a827388fe6d6"
+    },
+    {
+      "path": "rust/null_cone_replay/src/characteristic.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/src/characteristic.rs",
+      "sha256": "1895cfac96faddeff468eb258c12090f59438e6cb9fdc4bc8508da23162f4f69"
+    },
+    {
+      "path": "rust/null_cone_replay/src/clock.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/src/clock.rs",
+      "sha256": "52b5977f8b0e300d6827a7a6625af7e71e3f9158f35eca1b9ddf5f75ba7f5334"
+    },
+    {
+      "path": "rust/null_cone_replay/src/diamond.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/src/diamond.rs",
+      "sha256": "85e129f337f943da263e807e24f61dcfc825d93dd406b5ccebb52202a2ef2a2e"
+    },
+    {
+      "path": "rust/null_cone_replay/src/finite.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/src/finite.rs",
+      "sha256": "f522aa7504677b894bc4165d07c58453a220fdadf970c6770f38e87eaebc96f3"
+    },
+    {
+      "path": "rust/null_cone_replay/src/focusing.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/src/focusing.rs",
+      "sha256": "9c93904c677da21ad319e81e2f0fa68f7c868423f763a57104afa2636ba27816"
+    },
+    {
+      "path": "rust/null_cone_replay/src/geometry.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/src/geometry.rs",
+      "sha256": "c29ff6effa596618278a826165573728eaaeff1b2945e820bc9b5fc7560eeed4"
+    },
+    {
+      "path": "rust/null_cone_replay/src/gluing.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/src/gluing.rs",
+      "sha256": "86b41e3001743e6e41322b8ee56eafcadec9c0585fa195710d085774b4615700"
+    },
+    {
+      "path": "rust/null_cone_replay/src/gram.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/src/gram.rs",
+      "sha256": "79f436a9c9e8a10ac856e298210a2fdf1d05fd665908a386c74de1a5eac28aec"
+    },
+    {
+      "path": "rust/null_cone_replay/src/jt.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/src/jt.rs",
+      "sha256": "92cb45184953f9a4cdfdbe1a7f829cf2f72051a5df9ba7a336fbafcb39026b1e"
+    },
+    {
+      "path": "rust/null_cone_replay/src/lib.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/src/lib.rs",
+      "sha256": "9bfc5520e185d922acb9b7a5b4eba3e77568706f93d554ffb4827a8035d755d9"
+    },
+    {
+      "path": "rust/null_cone_replay/src/main.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/src/main.rs",
+      "sha256": "24b1af883ef83ff1d6e72ba23aff7a1758e33086e35043fe7e29e971bd3e0183"
+    },
+    {
+      "path": "rust/null_cone_replay/src/plane_wave.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/src/plane_wave.rs",
+      "sha256": "89f2b7879fcd5f1b9e54304d8978a0a7f0d6cfc9920da4bf529fe8fc0646a04b"
+    },
+    {
+      "path": "rust/null_cone_replay/src/quantum.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/src/quantum.rs",
+      "sha256": "c6f0fc61595cd39e1488963ad289bbcfdfff01a0c2598a9ec087560fbb825566"
+    },
+    {
+      "path": "rust/null_cone_replay/src/schwarzschild.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/src/schwarzschild.rs",
+      "sha256": "507d90843fd51457a5fab488222030b05267fb4fe7b52f5dee4979431ca278c1"
+    },
+    {
+      "path": "rust/null_cone_replay/src/shear.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/src/shear.rs",
+      "sha256": "5e23f94f0f9f6e88d65e8d4f028cdd720286438e05588204d7217ad5139c8d75"
+    },
+    {
+      "path": "rust/null_cone_replay/src/source.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/src/source.rs",
+      "sha256": "e4ac280167abfbd0b2109e149a1f43656b906902788fbec51e0cc4f9e68fba3b"
+    },
+    {
+      "path": "rust/null_cone_replay/tests/native_calculations.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/tests/native_calculations.rs",
+      "sha256": "a658965e4196ecdb09e270f6fa6ee62d16b23a084b8163cf0ccf64c9773d44f2"
+    },
+    {
+      "path": "rust/null_cone_replay/tests/physical_controls.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/tests/physical_controls.rs",
+      "sha256": "ca3f4b591b7c513ddadbf37a8e9f58083f98239a091c9c7d2cffae9ec557c11b"
+    },
+    {
+      "path": "rust/null_cone_replay/tests/replay.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/tests/replay.rs",
+      "sha256": "a9dab26992c4380db970cedfb65ff6a42e4c0dc230ab0e2c2565c18e956fd89e"
+    },
+    {
+      "path": "rust/null_cone_replay/tests/rosen_wave.rs",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/tests/rosen_wave.rs",
+      "sha256": "f693ea833d672b5188ee934776ada5123b95b24687691c3ea7acb5185f7b67a4"
+    },
+    {
+      "path": "rust/null_cone_replay/verification/compare.py",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/verification/compare.py",
+      "sha256": "5c4801c71124b7cb910ed7c1b9d4f9771504f7d7a0299bf86c0bbb537cf6fbce"
+    },
+    {
+      "path": "rust/null_cone_replay/verification/lean-axioms.txt",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/verification/lean-axioms.txt",
+      "sha256": "12aed16691dc84e14415ff13392689f4ab1a6460cbf8aa5549b58f7e47a367c8"
+    },
+    {
+      "path": "rust/null_cone_replay/verification/mutation-results.txt",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/verification/mutation-results.txt",
+      "sha256": "f72e91c45a33fad54967a7c41fe29ead66f5663ef35b7b84e71706e8b1985057"
+    },
+    {
+      "path": "rust/null_cone_replay/verification/mutations.py",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/verification/mutations.py",
+      "sha256": "4184bfe3e2005a7c6c75d7f241ffa85ab18e79dec761419737ee98dd9df3be28"
+    },
+    {
+      "path": "rust/null_cone_replay/verification/native-results.json",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/verification/native-results.json",
+      "sha256": "78bea757b46d63c9cc4bf318c509331778ca82641b3c62563ff54233b25ae24a"
+    },
+    {
+      "path": "rust/null_cone_replay/verification/reference_hashes.json",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/verification/reference_hashes.json",
+      "sha256": "5dd7230040ced41a2ebb11c8b94909778942c113755448e096adae8706be812b"
+    },
+    {
+      "path": "rust/null_cone_replay/verification/requirements.txt",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/verification/requirements.txt",
+      "sha256": "7a9b1d22eb0015bccf7856252dcf46cc48760c6cc13200484f35f4ade0a531c4"
+    },
+    {
+      "path": "rust/null_cone_replay/verification/rust-results.json",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/verification/rust-results.json",
+      "sha256": "12e150a95a222bf8592d774d121e96b6307ff7f9622907efbf6ab7afcab47689"
+    },
+    {
+      "path": "rust/src/bin/regge_4d.rs",
+      "upstream": "code/rust/sciences/physics/relativity/general_relativity/bin/regge_4d.rs",
+      "sha256": "eb1a9a29d043680947d30c3060819baa7eb8c1bd514116b829ddcf72ca24fc30"
+    },
+    {
+      "path": "rust/src/exact_regge/action.rs",
+      "upstream": "code/rust/sciences/physics/relativity/general_relativity/exact_regge/action.rs",
+      "sha256": "388c09ac9ddefe5a96f3b3d0d9773d001942c9d15181500d81d108769b38db83"
+    },
+    {
+      "path": "rust/src/exact_regge/closure.rs",
+      "upstream": "code/rust/sciences/physics/relativity/general_relativity/exact_regge/closure.rs",
+      "sha256": "116c33c8e5b1703ab65b444e36f4f9c6baee90158598ec3c34b26b1212f6814e"
+    },
+    {
+      "path": "rust/src/exact_regge/connection.rs",
+      "upstream": "code/rust/sciences/physics/relativity/general_relativity/exact_regge/connection.rs",
+      "sha256": "d5191fc986c3a732a506f690845ebea69bb8a8a4b3e5224089ed1257b23928bc"
+    },
+    {
+      "path": "rust/src/exact_regge/manifold.rs",
+      "upstream": "code/rust/sciences/physics/relativity/general_relativity/exact_regge/manifold.rs",
+      "sha256": "c134f357fb26bb5aa28fd46430b751b267f572db73b97d0a61e8edf3b79dfe8a"
+    },
+    {
+      "path": "rust/src/exact_regge/mod.rs",
+      "upstream": "code/rust/sciences/physics/relativity/general_relativity/exact_regge/mod.rs",
+      "sha256": "6aa0d81fb7029b76b810418e2c8cb1184e0f813706d5949e950ff16cb18bbd6c"
+    },
+    {
+      "path": "rust/src/exact_regge/orientation.rs",
+      "upstream": "code/rust/sciences/physics/relativity/general_relativity/exact_regge/orientation.rs",
+      "sha256": "428ac629810f3c1c7039be28769a53ec11918aec7a21aa0203a7f048d05efad5"
+    },
+    {
+      "path": "rust/src/exact_regge/permute.rs",
+      "upstream": "code/rust/sciences/physics/relativity/general_relativity/exact_regge/permute.rs",
+      "sha256": "10792d4c47c5aa215c0bf3346ec8db92e568377c33000f6969cfaf36c36f2d78"
+    },
+    {
+      "path": "rust/src/exact_regge/refinement.rs",
+      "upstream": "code/rust/sciences/physics/relativity/general_relativity/exact_regge/refinement.rs",
+      "sha256": "7cb766580d64b51c85b76f2a948ed240e9c4ae36aa0e8ce6c55d1b27d0f414aa"
+    },
+    {
+      "path": "rust/src/exact_regge/simplicity.rs",
+      "upstream": "code/rust/sciences/physics/relativity/general_relativity/exact_regge/simplicity.rs",
+      "sha256": "0fbe0deadf78e679f260f4a55ad59b578139c73d96f03582f7cefdfe8df7b745"
+    },
+    {
+      "path": "rust/src/exact_regge/sphere.rs",
+      "upstream": "code/rust/sciences/physics/relativity/general_relativity/exact_regge/sphere.rs",
+      "sha256": "3c01c7a36f9f9ba160daf9fd142b52eb29578974fb7dfdb413cee64f9da73041"
+    }
+  ],
+  "supplementary_sources": [
+    {
+      "path": "ideas/sources/partial_observables.pdf",
+      "source": "https://arxiv.org/abs/gr-qc/0110035v3",
+      "author": "Carlo Rovelli",
+      "sha256": "fd00094d9af52aa4de7bb641a5eef537b6eb6dbdd72263203a20c55c3824ea1b"
+    },
+    {
+      "path": "ideas/hectors_bucket_001_comparison_of_comparisons.md",
+      "source": "Hector’s Bucket 001, supplied in this chat on 2026-12-10, with a subsequent reading note on Rovelli.",
+      "sha256": "7a9306a372986d165b0eb143d2932583244094490ae517a28fc2a65f823477e8"
+    }
+  ],
+  "selection": {
+    "lean_declarations": [
+      "GR002.GramSchurCompleteness.schur_zero_iff_connected_in_product_span",
+      "GR002.HodgeComplexGeneral.hodge_kernel_iff_harmonic",
+      "GR002.HodgeDiracSUSY.delta1_is_3_identity",
+      "GR002.HorizonReportFibre.no_readBack_of_merge",
+      "GR002.HorizonReportFibre.readBack_after_step_iff",
+      "GR002.LinearEnergy.linear_energy_convex",
+      "GR002.LorentzNormObstruction.no_positive_homogeneous_conjugation_invariant_separating_scalar_on_so13_rat",
+      "GR002.LossCocycle.cochain_map_contractive_transport",
+      "GR002.LossCocycle.contractive_transport_loss_nonneg",
+      "GR002.LossCocycle.loss_cocycle_additivity",
+      "GR002.NonlinearL1Bound.conditional_no_root_in_ball",
+      "GR002.PonzanoRegge6j.discrete_path_action_bound_two_step",
+      "GR002.PonzanoRegge6j.fixed_angle_holder_6",
+      "GR002.PonzanoRegge6j.regular_fixture_arithmetic_equals_one_sixth",
+      "GR002.QuotientL1Duality.isRepairMin_gauge_invariant",
+      "GR002.QuotientL1Duality.weighted_gauge_pairing_invariant",
+      "GR002.QuotientL1Duality.weighted_zero_gap_optimality",
+      "GR002.RaveraDfmCartanRegge.cartan_regge_hinge_holonomy_witness",
+      "GR002.ReggeFiniteAction.zero_action_does_not_imply_flat",
+      "GR002.RestrictionContractivity.repairCost",
+      "GR002.RestrictionContractivity.restriction_inf_contractivity",
+      "GR002.SimplicialComplex.class_eq_iff",
+      "GR002.SimplicialComplex.ring3_h1_nontrivial",
+      "GR002.SimplicialComplex.tri3_h1_trivial",
+      "GR002.SimplicialComplex.tri3_omega_not_closed",
+      "GR002.StrongLPDuality.cyc_strong_duality_check",
+      "GR002.StrongLPDuality.weighted_l1_strong_duality_exists",
+      "GR002.WittenSpectralPairing.hodge_filled_triangle_witten_index",
+      "Monograph.BoundaryGluing.two_filling_gluing_forms",
+      "NullConeAudit.cauchy_schwarz_area_clock_bound",
+      "NullConeAudit.gram_example_schur_witness",
+      "NullConeAudit.sen_log_coefficient_and_fn23_consistency",
+      "NullConeAudit.two_cutoff_mode_cost_bounds",
+      "WitnessedDifference.BoxReggeAction.first_variation",
+      "WitnessedDifference.BoxReggeAction.stationary_iff",
+      "WitnessedDifference.CayleyMengerSchlafli.cayley_menger_d4",
+      "WitnessedDifference.CayleyMengerSchlafli.schlafli_rational_d3",
+      "WitnessedDifference.ClockComparison.finite_connected_potential_iff",
+      "WitnessedDifference.ClockComparison.triangle_inconsistent",
+      "WitnessedDifference.MetricInducedReggeHolonomy.star_holonomy_examples",
+      "WitnessedDifference.MetricInducedReggeHolonomy.ungluable_five_asymmetric_sectors_rejected"
+    ],
+    "python_tests": [
+      "code/tests/test_boundary_filling.py::test_generated_family_is_not_complete_and_residuals_match",
+      "code/tests/test_f6_relative_kasner_wall.py::test_lattice_anisotropy_and_kasner_vacuum_jet",
+      "code/tests/test_f6_relative_kasner_wall.py::test_snf_invariants_and_graded_tensor_sign",
+      "code/tests/test_f6_relative_kasner_wall.py::test_triangle_attachment_and_loss_cocycle",
+      "code/tests/test_gr_review_extensions.py::test_five_triangle_fan_descent_exact",
+      "code/tests/test_gr_review_extensions.py::test_metric_returns_reversal_and_spin2_lifts",
+      "code/tests/test_gr_review_extensions.py::test_ordered_dual_cell_bianchi_word_and_negative_controls",
+      "code/tests/test_nonlinear_regge_certificate.py::test_nonlinear_certificate_quadratic_1d_fixture"
+    ]
+  },
+  "replay_inputs": [
+    {
+      "path": "algebraic_quantization_of_gravity_from_the_null_cone/1_README.md",
+      "sha256": "6ec1867129caf733a46d0f1ec1f95dc147ef94f313bf3751a7eec2b1ca384137"
+    },
+    {
+      "path": "algebraic_quantization_of_gravity_from_the_null_cone/2_dag.json",
+      "sha256": "52356897423081207d2c28b839964b7a55057484b323cb9896b2e0f6cd421720"
+    },
+    {
+      "path": "algebraic_quantization_of_gravity_from_the_null_cone/3_paper.md",
+      "sha256": "510e2e906d4eac3796661fa5e56a4a17c2fd58255c25507330b2accf71fa5737"
+    },
+    {
+      "path": "algebraic_quantization_of_gravity_from_the_null_cone/5_dissection.md",
+      "sha256": "e446713b8a74fdf8c69dc392bd5e734d9bd4b7a7d0fa4b16008381f54a7d0765"
+    },
+    {
+      "path": "algebraic_quantization_of_gravity_from_the_null_cone/7_paper_rewritten.md",
+      "sha256": "d393aa1254bd93e84776c1da9fa22a573185c3c0bab2e530bb6ce6212a0779de"
+    },
+    {
+      "path": "algebraic_quantization_of_gravity_from_the_null_cone/7_paper_rewritten_checks.py",
+      "sha256": "691dda2eab837c94ea2be28e8d34ad8045ef86aa0e79ce9e847c8fd8893cc4cd"
+    },
+    {
+      "path": "algebraic_quantization_of_gravity_from_the_null_cone/8_proofs.lean",
+      "sha256": "2f48c22edb2649380c00a548e1e9d162dc027c999d12c37d5c4d901d204a0e1a"
+    },
+    {
+      "path": "algebraic_quantization_of_gravity_from_the_null_cone/records/gram_example.json",
+      "sha256": "41a8db69551ada0740843c278464ac04abb6f93ff718a96715e7f6d9bfb9db85"
+    },
+    {
+      "path": "algebraic_quantization_of_gravity_from_the_null_cone/scripts/gram_audit.py",
+      "sha256": "b3fc3b9b9f530bbd8b95e4494f09cefa47020063f4a84ff057696da518c86592"
+    },
+    {
+      "path": "algebraic_quantization_of_gravity_from_the_null_cone/scripts/package_rust_replay.py",
+      "sha256": "72dc967685f2987479094917536dfada1b1dc06bb91181bd48bfc79360e58bbd"
+    },
+    {
+      "path": "code/tests/conftest.py",
+      "sha256": "1ca41ba77d55434946c80b0bce3b3dfe71b2cec351c64084379e948b200953aa"
+    },
+    {
+      "path": "code/tests/test_boundary_filling.py",
+      "sha256": "d2510fc46a25a7da5f1da98f1907db694a11d7aad4e56e08705f689c19d8aa27"
+    },
+    {
+      "path": "code/tests/test_f6_relative_kasner_wall.py",
+      "sha256": "17c26de1c9f12fbdb7455bb1fbf8ed3e90244b84f3e2a213bb3a2e2a6099c7e0"
+    },
+    {
+      "path": "code/tests/test_gr_review_extensions.py",
+      "sha256": "068b6557ff84c7339d8c0706e8af6c7b62c8e37287f9869e507c27c101222b95"
+    },
+    {
+      "path": "code/tests/test_nonlinear_regge_certificate.py",
+      "sha256": "fc2461bcd4b181938d3513f328015209d4b953e5ab407090d2806231d0dccc14"
+    },
+    {
+      "path": "lean4/GR002.lean",
+      "sha256": "2caafc2c807cfb6684e678481e370126fe744452c79db88241fa42bd92fdbf1b"
+    },
+    {
+      "path": "lean4/GR002/ConformalScaleDescent.lean",
+      "sha256": "01aab542fa50fda0235a14a267f030308d8e302f8331b7abc132ada547affd0d"
+    },
+    {
+      "path": "lean4/GR002/ExactRat.lean",
+      "sha256": "f74c6fc607463ea98132b7e15544908eb79edd2fc8ed695ec64ed30c2113704f"
+    },
+    {
+      "path": "lean4/GR002/GramSchurCompleteness.lean",
+      "sha256": "a5997e67584cae52d21b447cb66647bfc8a5c8bf18e7be56331f041bce1f84be"
+    },
+    {
+      "path": "lean4/GR002/HodgeComplexGeneral.lean",
+      "sha256": "c12bb8b8b2de48823b8c6fdda7a299eb6f3b50c34cc57962b6c67743f5c685a3"
+    },
+    {
+      "path": "lean4/GR002/HodgeDiracSUSY.lean",
+      "sha256": "a7ddabfca9353df94346dfdfe01258b957675c3a0b6f6b111b66792d93e99f98"
+    },
+    {
+      "path": "lean4/GR002/HodgeSplitC3.lean",
+      "sha256": "bc7dbc30ea9034f438071e179a1f11f028476e620af280bee4538967fc2772de"
+    },
+    {
+      "path": "lean4/GR002/HorizonReportFibre.lean",
+      "sha256": "c53d7d2a627e0631cd086a1e4fccb0f3701f573314850cfc8508fae353de1883"
+    },
+    {
+      "path": "lean4/GR002/IntrinsicLorentzianRegge.lean",
+      "sha256": "316037ea3e233d61e46aff4c8f9ae1e331dcf7bb8ab50be44ea2838edd218a7e"
+    },
+    {
+      "path": "lean4/GR002/LinearEnergy.lean",
+      "sha256": "2363abb5bda602f3bb7b9b921f9c3ad4fd35352d5846cfb55bb995ec1a76b2fa"
+    },
+    {
+      "path": "lean4/GR002/LorentzNormObstruction.lean",
+      "sha256": "b72590aff762819c57171a5bb5107ea551d615ff8781cfbc76a983fea3a1ee9f"
+    },
+    {
+      "path": "lean4/GR002/LossCocycle.lean",
+      "sha256": "6ccda642652f71c90bf24f98c427556cb6dcfb708f8c7bc10d600ba77f0b25f9"
+    },
+    {
+      "path": "lean4/GR002/NonlinearL1Bound.lean",
+      "sha256": "f66f75d51184ed4daea1026703b4ea15c299d7bd6b62ca230a0360bfaa1c0497"
+    },
+    {
+      "path": "lean4/GR002/ObserverCovariantPairing.lean",
+      "sha256": "b0fdf8a8612cb2b717626b96d8e72807c15f9a31f03c75f990b136edfa6fd647"
+    },
+    {
+      "path": "lean4/GR002/ObserverRefinementAndLGGR.lean",
+      "sha256": "51971fc6384d9115f5c2aded79f729fccc7c2f9ba662310455a1bd05d6c63dcb"
+    },
+    {
+      "path": "lean4/GR002/PatchGluingHorizon.lean",
+      "sha256": "90f30d07099afd6bac0650246cded77c209879c77afcb459beabb6eda7794d7f"
+    },
+    {
+      "path": "lean4/GR002/PhaseClosureCounterexample.lean",
+      "sha256": "e63d4fb27249c4e4420419cf8e57de624bda146a25a1b9f19b71f7b8d8517954"
+    },
+    {
+      "path": "lean4/GR002/PonzanoRegge6j.lean",
+      "sha256": "11dda47f03a7fa784ad834e85a06db45a1ae867d89dca3f9724a1039826bf57e"
+    },
+    {
+      "path": "lean4/GR002/QuotientL1Duality.lean",
+      "sha256": "d5ac846d57efd1003306bbc6b8b4363a1a4130f0e88d9de7fabc1511aa556408"
+    },
+    {
+      "path": "lean4/GR002/RaveraDfmCartanRegge.lean",
+      "sha256": "fb7e89bc98a3d2a08b20c1f351ba4c9b3768d4fee71e3872ad58b1e7a8ae625e"
+    },
+    {
+      "path": "lean4/GR002/ReggeDeficit.lean",
+      "sha256": "2c2bf7bbcb27a8689f52bbe1b237b1eb068ed1bbd772e6c8272605359b46c00a"
+    },
+    {
+      "path": "lean4/GR002/ReggeFiniteAction.lean",
+      "sha256": "cdf982a2770692a5bc41e2b5cdae22382c1c49b38c952b4688e2ead6b4326502"
+    },
+    {
+      "path": "lean4/GR002/RestrictionContractivity.lean",
+      "sha256": "73f282fac0e77f48ae8d40f04744af3e13708657eddce8af53922d9c511068bc"
+    },
+    {
+      "path": "lean4/GR002/SimplicialComplex.lean",
+      "sha256": "a1e4567bd87a13404e2ef602fe42fd192f2c30dce42992f0cbadd9fec0cad3f7"
+    },
+    {
+      "path": "lean4/GR002/StrongLPDuality.lean",
+      "sha256": "64dc69ed536b72bdaa456cde5b8cfd4d9f3abf198b01b8b1733ceadbea82ebad"
+    },
+    {
+      "path": "lean4/GR002/TopDimensionVanishing.lean",
+      "sha256": "32c8b23faaab42098c9ba2d944c48c6efcdc14177752b49f1a3f3b5956d7533a"
+    },
+    {
+      "path": "lean4/GR002/WittenSpectralPairing.lean",
+      "sha256": "25c0e722043050bec83e2992f488dbdfcf0a9cd06786c5954838587977cedc1d"
+    },
+    {
+      "path": "lean4/Monograph.lean",
+      "sha256": "55bf1a336854ac239c20fe54df4f6e22c7b1e2ac1124fc5881e140cbcbb5c68d"
+    },
+    {
+      "path": "lean4/Monograph/BoundaryGluing.lean",
+      "sha256": "b12eed815c4a8840184cbbf50663863dd103b6713def3fdc82c87d45cecd4920"
+    },
+    {
+      "path": "lean4/lake-manifest.json",
+      "sha256": "1a05fed13f0488f7ef97f19d11a65483b145d2a707f1b3a47d42ef541d51cd77"
+    },
+    {
+      "path": "lean4/lakefile.toml",
+      "sha256": "5eab51450196203012815b2293d78803a0ad3800dadbbd37ea8567194b7049f1"
+    },
+    {
+      "path": "lean4/lean-toolchain",
+      "sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b"
+    },
+    {
+      "path": "requirements-replay.txt",
+      "sha256": "c39ac568e8b838b843995e26c779226476f69f5853a45071a600fab6b410e05f"
+    },
+    {
+      "path": "rust/Cargo.lock",
+      "sha256": "8f559ab81c1b32d8627dbe8bf858101c7b9a442f95221b0cb8dc8b9958b5b5c7"
+    },
+    {
+      "path": "rust/Cargo.toml",
+      "sha256": "96c80a76cf31c4a75ab248f45e5f25294199d43462a1e199a010fb913b0a5995"
+    },
+    {
+      "path": "rust/linear_algebra/Cargo.toml",
+      "sha256": "f7a43342730d4a64350e128e56fa9a8de461f173929576ed4687ad1d1f7f7adf"
+    },
+    {
+      "path": "rust/linear_algebra/src/lib.rs",
+      "sha256": "1a5f839d9a094995f868dfbd497c5216d1b9cf52129d2439e87fb26d46dfa42b"
+    },
+    {
+      "path": "rust/null_cone_replay/NATIVE_CALCULATIONS.md",
+      "sha256": "57a4338d96c0052b62aac300cb373a4ac4f2ce1fb7fca31595934a8f6c2afec0"
+    },
+    {
+      "path": "rust/null_cone_replay/README.md",
+      "sha256": "f5d77bfa31af88abb8ff478f7a5ff24bdfa5bfe6dd149897cfb9c9028c79e8e1"
+    },
+    {
+      "path": "rust/null_cone_replay/examples/boundary_gluing.rs",
+      "sha256": "0791bccfdae17e8f3e1fd5cc1a7487c5d070cb6e4cb029518fb9f7e955641cca"
+    },
+    {
+      "path": "rust/null_cone_replay/fixtures/boundary_gluing.json",
+      "sha256": "f7a3d24f07af17f33418fc4ee7fe3d064e24d91f5a090857dd846424e5144e77"
+    },
+    {
+      "path": "rust/src/lib.rs",
+      "sha256": "50d7b5884caf7337cf5dacf4449bdc1901279d90dd8c5529eec21c10d23f0ece"
+    },
+    {
+      "path": "scripts/monograph_sources.py",
+      "sha256": "4a1185e6d8cfed53e47a31b23a0f4bbb28a9f9658f101743378f7d7b2025fc5e"
+    },
+    {
+      "path": "scripts/verify_monograph.py",
+      "sha256": "d320f47c464894e8f76c7facc78374326ae441aea04de2bdc491604cc1e58a1c"
+    },
+    {
+      "path": "src/gr_l1/__init__.py",
+      "sha256": "8ec5787a1542999c7cc4a57dde0fce40b4edf1d756d266671f13887a6ff441b9"
+    },
+    {
+      "path": "src/gr_l1/application/__init__.py",
+      "sha256": "cd1a92a01520366a95afdee6ac941de2a84992af7c2d9d379ad6e5aa7fc10ef3"
+    },
+    {
+      "path": "src/gr_l1/application/fences/__init__.py",
+      "sha256": "035e21a9d83c28254807b455fc2551d4f95b970e93eba22929207fad26f63418"
+    },
+    {
+      "path": "src/gr_l1/application/fences/l1_topological_defects.py",
+      "sha256": "be850b04214f05642dda1fb40a4ae90faa221145d09d6d7a78dc7fb0ccfff3c1"
+    },
+    {
+      "path": "src/gr_l1/application/regge/__init__.py",
+      "sha256": "b9c3eb037de81b6f6f9c0f173cd76b3e96f3252452073290184ab272139f53a1"
+    },
+    {
+      "path": "src/gr_l1/application/regge/l1_regge.py",
+      "sha256": "e452f549f05cb667ebf2508bf9f60f13fc11eaeb87af0903b66e517bf1a049d6"
+    },
+    {
+      "path": "src/gr_l1/application/regge/rust_parity.py",
+      "sha256": "cde1cb983cdd18dd220226adb5d31e4f1f331490a3577465b3fc3c5d7243bec5"
+    },
+    {
+      "path": "src/gr_l1/application/regge/wdw_constraint.py",
+      "sha256": "3ec50db9c7e872e86a0784a5e05b076ddb612c9509413b8a21efe9425620c157"
+    },
+    {
+      "path": "src/gr_l1/application/solvers/__init__.py",
+      "sha256": "0bcaf38fad60d26d70bf5fc2012003b47216ef37897e00668a6e3448892388a8"
+    },
+    {
+      "path": "src/gr_l1/application/solvers/_dual_witness_core.py",
+      "sha256": "a3b84b325d957bfb9a1a9d404c650637334d1aa4e2fd2cbadc33f94bcc36f456"
+    },
+    {
+      "path": "src/gr_l1/application/solvers/degree2_dual_witness.py",
+      "sha256": "2ea589ef3ae25ecf5a0971a91ffa5a0a357da802e1a44dedd8942e8de48b0ec9"
+    },
+    {
+      "path": "src/gr_l1/application/solvers/degree_generic_residual.py",
+      "sha256": "30f726b69dfb744750cb7907e42c6938d685a5a52e45f5e19ec0c3625efaefbb"
+    },
+    {
+      "path": "src/gr_l1/application/solvers/dual_witness.py",
+      "sha256": "11a64a4bd330a78e28d92dd8132b066b7f2cd731b3f4143aa10b64c850053e2c"
+    },
+    {
+      "path": "src/gr_l1/application/solvers/network_lp.py",
+      "sha256": "e834063abc21e07d6d8e71619b184031994c73e8f0774d0a1833165e6f891014"
+    },
+    {
+      "path": "src/gr_l1/application/solvers/phi_l1_lp.py",
+      "sha256": "e9d317c6d79aa86698845ecf3ecaf5636576aba5f17f7dc207689267a3ee805d"
+    },
+    {
+      "path": "src/gr_l1/domain/__init__.py",
+      "sha256": "a7cd4168948e62afcefb58f8d513446010af8a409d0ca77b5773e8982e040309"
+    },
+    {
+      "path": "src/gr_l1/domain/cochain/__init__.py",
+      "sha256": "fcfc98820ea6b742a4e6f76c498e0d31369a74364b31f4dd33ecad6e58536e44"
+    },
+    {
+      "path": "src/gr_l1/domain/cochain/dual_certificate.py",
+      "sha256": "75ee0fd65667cf4410ebcb53f7f62414b81fea4ff72363983da25244a9e15e59"
+    },
+    {
+      "path": "src/gr_l1/domain/cochain/holonomy.py",
+      "sha256": "1d5179703ae6eca52e0fb13009467a480f2e6df8fae403c4e111f3dba98a2f70"
+    },
+    {
+      "path": "src/gr_l1/domain/cochain/l1_functor.py",
+      "sha256": "d39a20069ff79236290f4b38c7560b43cdc1e1cbaac07817af063736add41db2"
+    },
+    {
+      "path": "src/gr_l1/domain/cochain/l1_seminorm.py",
+      "sha256": "f60a6ccad0e9ec1daa69ce406b10fdb056a6a598fe96df178e62110335d37fb7"
+    },
+    {
+      "path": "src/gr_l1/domain/cochain/network.py",
+      "sha256": "3363c3a277393bf0fa3a93ff7e875632b627cea539ddef13cfdcc47d693f8fff"
+    },
+    {
+      "path": "src/gr_l1/domain/cochain/nonabelian_dfm.py",
+      "sha256": "f3cb724b5fb7556a9025ca6b092872126d7b165551c3eea12b06ceeea08c034c"
+    },
+    {
+      "path": "src/gr_l1/domain/cochain/presentation.py",
+      "sha256": "1dbf4b7d019d4b785a65067f46a8553d38685034f0d6dbecb57c339cefe942b6"
+    },
+    {
+      "path": "src/gr_l1/domain/cochain/relative_extension.py",
+      "sha256": "dc358d1f7b50b30fc3b1842a6ff793ca5263c877ddd54157d4cbcaa5f74074e1"
+    },
+    {
+      "path": "src/gr_l1/domain/geometry/__init__.py",
+      "sha256": "5486f7f879b49a85175399cc80b3ec92a9f7eb6925492aa5e6dcf1b0c72a6f5e"
+    },
+    {
+      "path": "src/gr_l1/domain/geometry/complex.py",
+      "sha256": "126e02dd445981cdba6e4be044a020a850823b56131f659cfb7166bc711bc047"
+    },
+    {
+      "path": "src/gr_l1/domain/geometry/finite_cochain_complex.py",
+      "sha256": "da09505f233d613ccc0b1fc335e8ffc392fcfb31d9b82364e783ac218b24b2e5"
+    },
+    {
+      "path": "src/gr_l1/domain/geometry/higher_simplex_assembly.py",
+      "sha256": "f22fee7680bc16be729972cbfa457bd4d7da2f95e91f35be258644ef417e033f"
+    },
+    {
+      "path": "src/gr_l1/domain/geometry/poset.py",
+      "sha256": "a2f9bb13a7fd8ba7fc8e33e8b999887f6f966a14971d9e0e15ae8b7ecd6ada04"
+    },
+    {
+      "path": "src/gr_l1/domain/geometry/simplex.py",
+      "sha256": "e4cb944a4994d90d2fa4cdd72d0793963864bd185d0fa4dd02b8f4fd8e3340f4"
+    },
+    {
+      "path": "src/gr_l1/domain/geometry/two_patch_carrier.py",
+      "sha256": "da38892678d609e917146aac9540502d51b6d7c6040d22a0f5f147cc07d50d83"
+    },
+    {
+      "path": "src/gr_l1/domain/ports.py",
+      "sha256": "2f832087a39bde365188dae2e08a247d5bd3eb1e40d3436b2a76071c9ba46d84"
+    },
+    {
+      "path": "src/gr_l1/domain/presheaf/__init__.py",
+      "sha256": "ab7b5083882909dc6b803fdb9f93e26e528b5a446036e9f17c34cfc01a6d32be"
+    },
+    {
+      "path": "src/gr_l1/domain/presheaf/basic_matrix.py",
+      "sha256": "0d0319a560763f6d6b8ef03977eaff810004f7e4fbcf441b9621fe900c6e55db"
+    },
+    {
+      "path": "src/gr_l1/domain/presheaf/boundary_filling.py",
+      "sha256": "72a5cea5fe3256461af197ba8378da04a60d18f4fa68369e2095f5c92ec5e2f2"
+    },
+    {
+      "path": "src/gr_l1/domain/presheaf/causal_set.py",
+      "sha256": "f6ee5736bf34878329545be0f338297f92c47741a9e48cd2b03d52ac0d84ebfb"
+    },
+    {
+      "path": "src/gr_l1/domain/presheaf/decoherence.py",
+      "sha256": "7938a14dd3427eb37aa2260edaaf9e555664ff2f40109f89b1034cb30227e018"
+    },
+    {
+      "path": "src/gr_l1/domain/presheaf/density.py",
+      "sha256": "00082ca61f45f757ed3fe62718d93c561c867fab6f9b9c2fef94801aad68ee05"
+    },
+    {
+      "path": "src/gr_l1/domain/presheaf/horizon_gluing.py",
+      "sha256": "ecc5514df594e047e11c3b884b138f232696a8f09d608a55ffb77cbb7fa765b0"
+    },
+    {
+      "path": "src/gr_l1/domain/presheaf/horizon_report_fibre.py",
+      "sha256": "75084b7bee9ebdfc7558edcc79931e6fec6d52231b87a64166bcab6b1ca3a848"
+    },
+    {
+      "path": "src/gr_l1/domain/presheaf/quantum_presheaf.py",
+      "sha256": "2532df677b4d3c316f34f23e0da7f69e07c3adec08ecf53129e9843b18b0526e"
+    },
+    {
+      "path": "src/gr_l1/domain/regge/__init__.py",
+      "sha256": "1334a6f8c4d097d698caf06bca1e37a8a9d093b83d0e5dafff27791bd0f605b8"
+    },
+    {
+      "path": "src/gr_l1/domain/regge/alpha_wall.py",
+      "sha256": "3fbee987ee15babf07c7c11e2dec79cb844b9575cf7b67ecf6beccae4bcc9eda"
+    },
+    {
+      "path": "src/gr_l1/domain/regge/bianchi.py",
+      "sha256": "143f0fe7289d13bafe685435450fe877e08d709b14530e1bc4f1424bec28349e"
+    },
+    {
+      "path": "src/gr_l1/domain/regge/cauchy_sandwich.py",
+      "sha256": "36fc4182db22b8c30c4ccd7803a7b3d39092a7b5b0fcf629264d1a64f60f6cc1"
+    },
+    {
+      "path": "src/gr_l1/domain/regge/climb.py",
+      "sha256": "74e56fc4616ed18f7e2b38bac829fa6540463609e9dd1a60e74c548a8e43418c"
+    },
+    {
+      "path": "src/gr_l1/domain/regge/conformal_descent.py",
+      "sha256": "a69c817f1074c9eb047b92679a015688348a60fd56c7e4f1df716d8d7b10beba"
+    },
+    {
+      "path": "src/gr_l1/domain/regge/deficit_hexwall.py",
+      "sha256": "ae494f12de7429826bae821237d496627a5a634d37cef8fe3eb881d86658f75f"
+    },
+    {
+      "path": "src/gr_l1/domain/regge/freudenthal_bianchi.py",
+      "sha256": "5085ebcef377a54072fdcc1ebb900aef59e5e0f8e1d92e95cad90c1f8596940e"
+    },
+    {
+      "path": "src/gr_l1/domain/regge/kasner.py",
+      "sha256": "854f2a1f637f54b75329ea9f8fafebe3399e17cfd6c0999466304f5971ae2220"
+    },
+    {
+      "path": "src/gr_l1/domain/regge/lorentz_norm.py",
+      "sha256": "3b50713a49b2b9fd7435657d61e739adb6e812bcc2e12c83e749f796b337c871"
+    },
+    {
+      "path": "src/gr_l1/domain/regge/lorentzian_regge.py",
+      "sha256": "9b5d4c1e35f92ffac7bba3f8f465f40e501818d2e4b76dcb33018fc1d5a09df7"
+    },
+    {
+      "path": "src/gr_l1/domain/regge/metric_returns.py",
+      "sha256": "6707bfad4142f258c40abe5190cc411756e1a3a2150f24303dc02f7953e2e7e0"
+    },
+    {
+      "path": "src/gr_l1/domain/regge/monte_carlo.py",
+      "sha256": "4d9434985ba5be82f30238b3f3ce79c3c035a15c2ab117787629c5741d853e77"
+    },
+    {
+      "path": "src/gr_l1/domain/regge/path_kernel_lift.py",
+      "sha256": "3da182d3c54cc9300427a485bf70748784ed143e21f1daa0c633270707c1443c"
+    },
+    {
+      "path": "src/gr_l1/domain/regge/ponzano_regge.py",
+      "sha256": "63aa2b6d00ed5f8f3fd6cd23487dc3dd5cf3e993e0c3903dbb755d1b381e197e"
+    },
+    {
+      "path": "src/gr_l1/domain/regge/ponzano_regge_6j.py",
+      "sha256": "bb36df567d504b9c5ea5ecfcb5777ddc97ecb3fcd272d4524660ee984402a5e4"
+    },
+    {
+      "path": "src/gr_l1/domain/regge/regge_residual.py",
+      "sha256": "127403fe2ace74d49fce602abeef7645bdb945bf8d9750de1aa7a2da9466a476"
+    },
+    {
+      "path": "src/gr_l1/domain/regge/walk.py",
+      "sha256": "9deaddbd4251078ffcffe5b2c3dec5d34e94579160d94b03e15a16ad6ed36fb4"
+    },
+    {
+      "path": "src/gr_l1/domain/result.py",
+      "sha256": "e821ffd54a437f7d9bc93002ef9241c2c44a188ec726686116f3603754452cd7"
+    },
+    {
+      "path": "src/gr_l1/domain/solvers/__init__.py",
+      "sha256": "9ab9e4546c4007c56b26143d97039b0f6b42c865267cddd9f803a0a8c2712e8e"
+    },
+    {
+      "path": "src/gr_l1/domain/solvers/evidence.py",
+      "sha256": "e8f4948d337b6453516dbc6df36f30e5882010f8724576e78ec01ffef778f92c"
+    },
+    {
+      "path": "src/gr_l1/domain/solvers/exact_lp.py",
+      "sha256": "d7240b45b9f527586da2a12e39005359a21322235da77b18aa91790ea5f05afd"
+    },
+    {
+      "path": "src/gr_l1/domain/solvers/finite_obstruction.py",
+      "sha256": "5d7eb67d38612869d2e7345211a9d56ec9d41042de85b311ef6c399ebf85dbf0"
+    },
+    {
+      "path": "src/gr_l1/domain/solvers/gram_audit.py",
+      "sha256": "b79a53646b963de2578489f05486d1c8c22119c31773117ba9a3be3753611f65"
+    },
+    {
+      "path": "src/gr_l1/domain/solvers/hodge_primal_dual.py",
+      "sha256": "0343d74e4c824009cb9c6dcd0d34c6f5ee27b1e2ad51a498edec48a4b8735b11"
+    },
+    {
+      "path": "src/gr_l1/domain/solvers/nonlinear_certificate.py",
+      "sha256": "05c7fd876cbb55526209b301087e0781a6d3fdf112411cd7a141476fe29a77c0"
+    },
+    {
+      "path": "src/gr_l1/domain/solvers/q_obstruction.py",
+      "sha256": "020bb2dfa97f5e744883bc603d52c87bfcbb342e15f378ba3cafc43586c3e2a8"
+    },
+    {
+      "path": "src/gr_l1/infrastructure/__init__.py",
+      "sha256": "7ca48640a917df24036726090c230e2ab5313e9d108dc7557ef6b9dc20fe2cd5"
+    },
+    {
+      "path": "src/gr_l1/infrastructure/rust_bridge/__init__.py",
+      "sha256": "2e4f4a477cf4ffd949699280cf7a6d390cf6b17c127383da0997ec83ed419d03"
+    },
+    {
+      "path": "src/gr_l1/infrastructure/rust_bridge/physics_crates_bridge.py",
+      "sha256": "4e54e02eb33fe4f4b89ab97ea3b8929bbed63626bc619763cf08f1d194af532a"
+    },
+    {
+      "path": "src/gr_l1/infrastructure/rust_bridge/regge_4d_receipt.py",
+      "sha256": "ff435258d69fcd3c1100f583ccfb85fed2f6da6c9cce8a91239dec1311e57927"
+    },
+    {
+      "path": "src/gr_l1/infrastructure/trace_recorder.py",
+      "sha256": "20d98eb9f6d8e220430e44d6cd17b9fc4870ee0b8350c64989d0e357f3541d36"
+    }
+  ],
+  "packaging_notes": {
+    "lean": "The imported Git blobs are unmodified. Their local paths restore qualified module names from the pre-relocation tree. The local Monograph library imports these modules together with the existing Core Lean GR002 package.",
+    "rust": "The binary, exact_regge and regge_exact modules, and fixture are unmodified Git blobs. Two local library roots expose only these modules. The package manifests select the live binary dependencies. Cargo.lock retains the selected versions from the upstream workspace.",
+    "local_bridge": {
+      "path": "src/gr_l1/infrastructure/rust_bridge/regge_4d_receipt.py",
+      "upstream_sha256": "e476d3cebb33d19d55431e910c76c673346703cb0bb3d22f55db23fdaa47d0b0",
+      "change": "Default the selected Regge producer and fixture to the standalone workspace. Keep explicit Cargo manifest overrides."
+    },
+    "null_cone": "The local workspace includes the reviewers’ null-cone-replay 0.2.3 source and original Apache license at the recorded Git revision. The combined Cargo lock preserves all registry versions in both selected locks. The standalone crate lock is also provided for the source archive. Chapters and source checks refer to Chandrasekaran v1. The complex boundary_gluing example and its filling fixture belong to this edition."
+  },
+  "adaptations": [
+    {
+      "path": "algebraic_quantization_of_gravity_from_the_null_cone/1_README.md",
+      "upstream": "atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/1_README.md",
+      "upstream_sha256": "4ea38dbf6f412f4e3466fb70fd7480f0ed46754986822ba60990c3395eba5707"
+    },
+    {
+      "path": "algebraic_quantization_of_gravity_from_the_null_cone/scripts/package_rust_replay.py",
+      "upstream": "atlas/papers/006_quantum_mechanics_and_gravity/000_general_relativity/algebraic_quantization_of_gravity_from_the_null_cone/scripts/package_rust_replay.py",
+      "upstream_sha256": "807e3e7f4a81f2518b6d997b01a61ab09b11347df2485aae6cca14c9220ef169"
+    },
+    {
+      "path": "rust/null_cone_replay/NATIVE_CALCULATIONS.md",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/NATIVE_CALCULATIONS.md",
+      "upstream_sha256": "863061504b69a4c92ffd3afb15d5a0e00a5a4879322f8541f99d3ebbb6475b8c"
+    },
+    {
+      "path": "rust/null_cone_replay/README.md",
+      "upstream": "code/rust/sciences/physics/relativity/null_cone_replay/README.md",
+      "upstream_sha256": "1523feb64226003effcaf6752056e7f27a60d4583ac344666177aba27903152c"
+    }
+  ]
+}

@@ -1,0 +1,435 @@
+{
+  "fingerprints": {
+    "paper.md": "86e26c9754898c59731be0a638cdb53d7474682d217f2404e20c4c2b9ec7b4a1",
+    "evidence/standalone_sources.json": "e0189f8d131ab2cdfe059babeb7a955b8efea373958317291f360cd83cbb1a5b",
+    "embedded_python": "85aea99d27561901ed64545e9d7623e9bf2da671ba3dcf119f895ea89a5ad5e7",
+    "paper_claim_ledger.md": "0968696205ca0652edff4ff6761055babef4ecd80ee675d5c3e8d8db3f98253d"
+  },
+  "python_replay": {
+    "python": "3.12.10",
+    "exact_check_groups": 11,
+    "checks": {
+      "triangle_primal_dual_cases": 375,
+      "triangle_topology_and_laplacian": "exact",
+      "transport_controls": "reweighting telescopes; enlarged image kills 1",
+      "coexact_fan": "exact Gram; 5 -> 20/3; 4 private-edge step controls",
+      "sector_returns": "exact identity, half-turn, and orientation control",
+      "lorentz_scaling_witness": "exact",
+      "boundary_gram_residual": "exact rank 1; combined rank 3",
+      "graded_tensor_sign": "exact",
+      "fixed_phase_counterexample": "exact cube-root closure, charge sum 3",
+      "integer_extension_data": "Smith invariants (1,4) and (2,2)",
+      "regge_inverse_gram_controls": "3 rational metrics; exact signs and cosines squared"
+    },
+    "floating_crosscheck": {
+      "scalar_deficit_coboundary": -0.24457065100482644,
+      "analytic_formula_float": -0.24457065100482644,
+      "absolute_difference": 0.0
+    }
+  },
+  "python_packages": {
+    "pytest": "8.3.5",
+    "numpy": "2.4.2",
+    "scipy": "1.17.0",
+    "sympy": "1.13.1"
+  },
+  "python_tests": [
+    "code/tests/test_boundary_filling.py::test_generated_family_is_not_complete_and_residuals_match",
+    "code/tests/test_f6_relative_kasner_wall.py::test_lattice_anisotropy_and_kasner_vacuum_jet",
+    "code/tests/test_f6_relative_kasner_wall.py::test_snf_invariants_and_graded_tensor_sign",
+    "code/tests/test_f6_relative_kasner_wall.py::test_triangle_attachment_and_loss_cocycle",
+    "code/tests/test_gr_review_extensions.py::test_five_triangle_fan_descent_exact",
+    "code/tests/test_gr_review_extensions.py::test_metric_returns_reversal_and_spin2_lifts",
+    "code/tests/test_gr_review_extensions.py::test_ordered_dual_cell_bianchi_word_and_negative_controls",
+    "code/tests/test_nonlinear_regge_certificate.py::test_nonlinear_certificate_quadratic_1d_fixture"
+  ],
+  "lean": {
+    "toolchain": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+    "declarations": {
+      "GR002.GramSchurCompleteness.schur_zero_iff_connected_in_product_span": [
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.HodgeComplexGeneral.hodge_kernel_iff_harmonic": [
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.HodgeDiracSUSY.delta1_is_3_identity": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.HorizonReportFibre.no_readBack_of_merge": [],
+      "GR002.HorizonReportFibre.readBack_after_step_iff": [],
+      "GR002.LinearEnergy.linear_energy_convex": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.LorentzNormObstruction.no_positive_homogeneous_conjugation_invariant_separating_scalar_on_so13_rat": [
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.LossCocycle.cochain_map_contractive_transport": [
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.LossCocycle.contractive_transport_loss_nonneg": [
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.LossCocycle.loss_cocycle_additivity": [
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.NonlinearL1Bound.conditional_no_root_in_ball": [
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.PonzanoRegge6j.discrete_path_action_bound_two_step": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.PonzanoRegge6j.fixed_angle_holder_6": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.PonzanoRegge6j.regular_fixture_arithmetic_equals_one_sixth": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.QuotientL1Duality.isRepairMin_gauge_invariant": [
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.QuotientL1Duality.weighted_gauge_pairing_invariant": [
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.QuotientL1Duality.weighted_zero_gap_optimality": [
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.RaveraDfmCartanRegge.cartan_regge_hinge_holonomy_witness": [
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.ReggeFiniteAction.zero_action_does_not_imply_flat": [
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.RestrictionContractivity.repairCost": [
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.RestrictionContractivity.restriction_inf_contractivity": [
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.SimplicialComplex.class_eq_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.SimplicialComplex.ring3_h1_nontrivial": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.SimplicialComplex.tri3_h1_trivial": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.SimplicialComplex.tri3_omega_not_closed": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.StrongLPDuality.cyc_strong_duality_check": [
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.StrongLPDuality.weighted_l1_strong_duality_exists": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "GR002.WittenSpectralPairing.hodge_filled_triangle_witten_index": [
+        "Quot.sound",
+        "propext"
+      ],
+      "Monograph.BoundaryGluing.two_filling_gluing_forms": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "NullConeAudit.cauchy_schwarz_area_clock_bound": [
+        "propext"
+      ],
+      "NullConeAudit.gram_example_schur_witness": [
+        "propext"
+      ],
+      "NullConeAudit.sen_log_coefficient_and_fn23_consistency": [],
+      "NullConeAudit.two_cutoff_mode_cost_bounds": [],
+      "WitnessedDifference.BoxReggeAction.first_variation": [
+        "Quot.sound",
+        "propext"
+      ],
+      "WitnessedDifference.BoxReggeAction.stationary_iff": [
+        "Quot.sound",
+        "propext"
+      ],
+      "WitnessedDifference.CayleyMengerSchlafli.cayley_menger_d4": [
+        "Quot.sound",
+        "propext"
+      ],
+      "WitnessedDifference.CayleyMengerSchlafli.schlafli_rational_d3": [
+        "Quot.sound",
+        "propext"
+      ],
+      "WitnessedDifference.ClockComparison.finite_connected_potential_iff": [
+        "Quot.sound",
+        "propext"
+      ],
+      "WitnessedDifference.ClockComparison.triangle_inconsistent": [
+        "Quot.sound",
+        "propext"
+      ],
+      "WitnessedDifference.MetricInducedReggeHolonomy.star_holonomy_examples": [
+        "Quot.sound",
+        "propext"
+      ],
+      "WitnessedDifference.MetricInducedReggeHolonomy.ungluable_five_asymmetric_sectors_rejected": [
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "rust": {
+    "compiler": "rustc 1.99.0 (b940084d7 2026-09-28)",
+    "cargo": "cargo 1.99.0 (5f94df478 2026-08-27)",
+    "producer": "regge_4d",
+    "fixture_equal": true,
+    "classical_regge_action": "not_evaluated_transcendental_deficit",
+    "python_parity": {
+      "s4_vertices": 32,
+      "s4_pentatopes": 240,
+      "s4_euler_characteristic": 2,
+      "orthogonal_signed_volume": "1/24",
+      "orthogonal_volume_squared": "1/576",
+      "freudenthal_children": 16,
+      "freudenthal_volume_sum": "1/24",
+      "all_hinges_simple": true,
+      "all_tetra_closures_vanish": true,
+      "d3_d4_nilpotent": true,
+      "pythagorean_holonomy_identity": true,
+      "authority_effect": "None"
+    }
+  },
+  "null_cone": {
+    "edition": "arXiv:2611.34924v1",
+    "transcription_sha256": "510e2e906d4eac3796661fa5e56a4a17c2fd58255c25507330b2accf71fa5737",
+    "source_equations": [
+      "(4.17)",
+      "(C.13)",
+      "(C.15a)",
+      "(5.19)",
+      "(5.44)",
+      "(5.71)",
+      "(6.14)",
+      "(D.55)",
+      "(E.9)"
+    ],
+    "native_rows": 41,
+    "python_comparison": "32/32 original Python checks passed. All 41 native result rows matched the Python comparison.",
+    "rust_tests": [
+      "analytic::tests::pair_phase_and_normalization_from_fock_space",
+      "gram::tests::zero_empty_and_all_product_sectors",
+      "gram::tests::refuses_bad_matrices_and_types",
+      "analytic::tests::dilogarithm_against_fourier_real_part_and_clausen_integral",
+      "gram::tests::exact_input_preserves_large_integers_and_decimal_strings",
+      "gram::tests::relabeling_product_vectors_preserves_residual",
+      "analytic::tests::report_horizon_accuracy_at_widely_separated_arms",
+      "analytic::tests::quadrupole_thermal_pair_and_horizon_integral",
+      "free_reflected_double_cannot_normalize_boundary_coefficients",
+      "open_sewing_checks_the_shared_hessian_before_integrating",
+      "optical_tensors_and_clock_match_integrated_log_shear",
+      "jt_flux_clock_states_and_projected_area_entropy",
+      "occupancy_bins_enclose_explicit_bosonic_counts",
+      "closed_gaussian_distinguishes_shared_flat_directions_from_resolved_curvature",
+      "gaussians_glue_with_sources_and_the_free_cylinder_has_a_zero_mode",
+      "horizon_extreme_arm_and_unit_circle_pair_branches",
+      "repeated_open_sewing_checks_the_inherited_endpoint_precision",
+      "sewn_free_particle_keeps_its_divergent_trace",
+      "schwarzschild_spin_and_ghost_traces_and_radial_integral",
+      "two_boundary_norm_and_product_overlaps_are_computed_separately",
+      "angular_radii_solve_the_affine_raychaudhuri_equation_at_each_latitude",
+      "transverse_normal_connection_matches_independent_initial_value_integral",
+      "weak_shear_sources_retain_the_relative_boost_signal",
+      "quantum_ordering_is_covariant_for_complex_noncommuting_area_data",
+      "ads_radial_solver_and_unrestricted_bose_sum",
+      "quantum_clock_agrees_with_both_scalar_channels",
+      "null_shear_boost_with_disjoint_compact_support",
+      "ordered_clock_recovers_the_noncommuting_rank_one_projector",
+      "angular_hierarchy_closes_the_gauss_bonnet_and_cross_focusing_integrals",
+      "backreaction_matches_an_exact_gaussian_tidal_perturbation",
+      "thermal_cut_with_finite_energy_windows_crosses_a_trace_threshold",
+      "shear_clock_from_affine_evolution",
+      "product_completeness_depends_on_complex_phases_and_the_sample",
+      "source_command_rejects_an_unrelated_edition",
+      "default_command_covers_the_reference_and_followup_rows",
+      "local_vacuum_wave_has_a_nonzero_quadratic_source",
+      "tests::rejects_malformed_or_incompatible_data",
+      "tests::dependent_fillings_can_be_isometric_in_different_bases",
+      "tests::conjugation_changes_an_overlap_even_when_both_norms_agree"
+    ],
+    "omitted_direction": {
+      "fillings": 2,
+      "state_dimension": 5,
+      "boundary_dimension": 2,
+      "glued_gram": [
+        [
+          [
+            "2",
+            "0"
+          ],
+          [
+            "1/2",
+            "2"
+          ]
+        ],
+        [
+          [
+            "1/2",
+            "-2"
+          ],
+          [
+            "13/4",
+            "0"
+          ]
+        ]
+      ],
+      "hilbert_schmidt_gram": [
+        [
+          [
+            "1",
+            "0"
+          ],
+          [
+            "1/2",
+            "1"
+          ]
+        ],
+        [
+          [
+            "1/2",
+            "-1"
+          ],
+          [
+            "9/4",
+            "0"
+          ]
+        ]
+      ],
+      "difference": [
+        [
+          [
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "1"
+          ]
+        ],
+        [
+          [
+            "0",
+            "-1"
+          ],
+          [
+            "1",
+            "0"
+          ]
+        ]
+      ],
+      "isometric_on_supplied_span": false
+    },
+    "isometric_control": {
+      "fillings": 2,
+      "state_dimension": 5,
+      "boundary_dimension": 2,
+      "glued_gram": [
+        [
+          [
+            "1",
+            "0"
+          ],
+          [
+            "1/2",
+            "1"
+          ]
+        ],
+        [
+          [
+            "1/2",
+            "-1"
+          ],
+          [
+            "9/4",
+            "0"
+          ]
+        ]
+      ],
+      "hilbert_schmidt_gram": [
+        [
+          [
+            "1",
+            "0"
+          ],
+          [
+            "1/2",
+            "1"
+          ]
+        ],
+        [
+          [
+            "1/2",
+            "-1"
+          ],
+          [
+            "9/4",
+            "0"
+          ]
+        ]
+      ],
+      "difference": [
+        [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "isometric_on_supplied_span": true
+    }
+  }
+}

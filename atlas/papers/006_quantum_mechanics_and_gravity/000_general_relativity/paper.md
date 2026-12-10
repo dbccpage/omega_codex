@@ -1,0 +1,850 @@
+# What a Repair Must Preserve
+
+## Finite obstruction certificates, structural growth, and Regge geometry
+
+**Jeremy H. Carroll**  
+**Standalone working edition — 10 December 2026**  
+**Companion:** [claim ledger and standalone checks](paper_claim_ledger.md)
+
+## Abstract
+
+A residual becomes an obstruction only relative to specified operations that are allowed to remove it. We study finite data modulo a linear repair map, using a weighted \(\ell^1\) quotient norm and independently checkable primal–dual certificates. For a cochain segment, this quotient fits into a short exact sequence whose kernel is cohomology and whose image records failure of closure. The distinction explains how attaching a face can remove a cohomology class, create a finite spectral gap, and leave every old repair residual unchanged. For a change of representation, preservation of obstruction is controlled by the induced quotient map: injectivity of the raw data map alone is insufficient. We give an exact criterion for reflecting zero, a telescoping residual-loss identity, and a factorization criterion for observable recovery.
+
+These results organize several geometric constructions. A six-sector simplicial star realizes identity and half-turn return from consistent edge lengths. An analytic family of four-dimensional Regge metrics disproves a universal scalar coboundary identity for deficit angles, while retaining the role of ordered, transported holonomies. Squared-edge interpolation gives a global \(\ell^1\) bound for the dihedral phase of any two nondegenerate Euclidean tetrahedra. We also prove that a standard coexact gradient direction can increase an \(\ell^1\) residual for every positive step size, and give a local nonlinear exclusion certificate with an explicit remainder budget. A finite Gram residual measures completeness of a declared preparation family. We relate it to Venkatesa Chandrasekaran’s proposed null-cone quantization and test the boundary gluing identity on independently supplied complex data. Together these constructions specify what a finite witness establishes, what a structural extension changes, and what additional hypotheses a continuum or physical interpretation requires.
+
+**Keywords:** quotient norm; obstruction; cohomology; exact certificate; Regge calculus; holonomy; observation; Gram matrix.
+
+## A reading route from comparisons to geometry
+
+Hector’s two cameras record a clock, a person, and a sandwich changing in each of two places. Someone sets an hour of one recording beside a year of the other. What in the recordings warrants matching those stretches? In Carlo Rovelli’s satellite example, the base receives a transmitted clock reading and reads its own clock at reception. Reception supplies the pairing. Given the physical model and its initial data, GR constrains which pairs can occur. Hector’s earlier question is how the parties could warrant a comparison while the identities of what they compare are still at issue. [Hector’s Bucket 001](ideas/hectors_bucket_001_comparison_of_comparisons.md) · [Rovelli, §III, p. 3](ideas/sources/partial_observables.pdf#page=3)
+
+We can ask a narrower question once each clock has an observer, a record of local succession, and specified pairs of events. Could we shift each clock’s zero so that every matched pair agrees? On a connected finite comparison graph with reversible edges and rational offsets, the answer is yes exactly when the offsets sum to zero on every closed walk. Going around a triangle can expose a discrepancy that any one pair of clocks could absorb. This is a result about clock **origins**. A comparison of rates or a physical account of the stipulated hour and year would require more. [Clock comparison in Lean](lean4/WitnessedDifference/ClockComparison.lean)
+
+The hollow triangle in [P07](#p07) gives that discrepancy a geometric setting. Attaching its face makes a new test possible while the price of the old repairs stays fixed. To speak of the shape of a simplex we next **supply squared edge lengths**. A Gram matrix then gives a determinant test, and the Cayley–Menger identity relates that determinant to the squared volume. To transport a frame around a hinge we also need compatible face data, a choice of plane and orientation, and sector angles consistent with the metric. The bundled rational examples exhibit both identity return and noncommuting returns. [Squared-edge algebra](lean4/WitnessedDifference/CayleyMengerSchlafli.lean) · [Metric hinge transport](lean4/WitnessedDifference/MetricInducedReggeHolonomy.lean)
+
+An equation of motion requires a choice of action, allowed variations, and fixed boundary data. For a finite three-dimensional complex of box cells with quarter-turn dihedral angles, changing one zone length by an integer step changes the action by that step times the zone’s total deficit. Stationarity for all variations fixing boundary zones is equivalent to zero total deficit in every free zone. In the simplicial problem of [P19](#p19), the angles can themselves vary with the lengths. Recovering continuum Einstein dynamics would require a specified family of such metrics, a controlled limit of their stationarity equations, and a boundary observable that can be compared across that family. [Box-cell variation in Lean](lean4/WitnessedDifference/BoxReggeAction.lean) · [Open constructions O01–O07](paper_claim_ledger.md#5-active-construction-obligations)
+
+[Section 9.3](#null-cone) follows Chandrasekaran from a clock defined by null focusing to a proposed equality between two boundary measurements. The finite example computes both measurements independently.
+
+## 1. The question and its supplied terms
+
+Suppose a calculation encounters a residual that cannot be removed by its present moves. There are several possible next actions: change the datum, admit additional moves, extend the carrier, or change the representation in which the residual is observed. These actions have different mathematical effects. A useful obstruction theory must say which action has occurred and what survives it.
+
+The question of this paper is:
+
+> When a residual disappears, has an allowed repair removed it, has a larger system changed the available repairs, or has the report ceased to distinguish it?
+
+We begin with finite vector spaces, maps, and positive weights. Their admission is explicit. The results do not require a claim that these mathematical objects, spacetime, or a physical observer have already been derived from a more primitive ontology. This gives the obstruction-removal/structure-building program a definite mathematical interface: every move acts on declared terms, and every successful repair has a witness that can be checked in those terms.
+
+<a id="p01"></a>
+
+**Definition 1 — repair datum [P01].** A finite linear repair datum consists of
+
+\[
+U=\mathbb R^n,\qquad V=\mathbb R^m,\qquad D:U\to V,
+\qquad a_i>0,\qquad \omega\in V.
+\]
+
+The allowed repairs are the vectors in \(\operatorname{im}D\). We write
+
+\[
+\|r\|_{1,a}=\sum_{i=1}^m a_i|r_i|,
+\qquad
+\Phi_{D,a}(\omega)=\inf_{\alpha\in U}\|\omega-D\alpha\|_{1,a}.
+\tag{1}
+\]
+
+The weights specify the price or normalization of each residual component. If components have different physical units, the weights must account for them. Positive weights are essential: a zero-weight coordinate would introduce an additional invisibility not supplied by \(D\).
+
+The choice of \(\ell^1\) expresses additive absolute residual cost. Counting or multiplicity alone does not force this choice. Other norms give other costs on the same quotient. In finite dimension, changing from a positive \(\ell^1\) norm to a positive \(\ell^2\) norm does not change whether a datum belongs to the same repair image.
+
+The central results are self-contained finite arguments. Standard imported results are cited where used. The companion ledger records source provenance, historical corrections, executable finite checks, and the exact status of claims that require further construction. No claim of priority is made for the standard algebra or for the elementary extensions proved here.
+
+## 2. A quotient residual and its certificate
+
+### 2.1 The quotient norm
+
+<a id="p02"></a>
+
+**Theorem 2 — residual norm [P02].** The infimum in (1) is attained. It defines a norm on
+
+\[
+Q_D=V/\operatorname{im}D.
+\]
+
+In particular,
+
+\[
+\begin{aligned}
+\Phi_{D,a}(\omega)&=0\iff\omega\in\operatorname{im}D,\\
+\Phi_{D,a}(\omega+D\gamma)&=\Phi_{D,a}(\omega),\\
+\Phi_{D,a}(t\omega)&=|t|\Phi_{D,a}(\omega),\\
+\Phi_{D,a}(\omega+\nu)&\le\Phi_{D,a}(\omega)+\Phi_{D,a}(\nu),\\
+|\Phi_{D,a}(\omega)-\Phi_{D,a}(\nu)|&\le\|\omega-\nu\|_{1,a}.
+\end{aligned}
+\tag{2}
+\]
+
+**Proof.** The image of \(D\) is a closed subspace of a finite-dimensional normed space. A minimizing sequence of image vectors can be restricted to a bounded set: if \(\|\omega-y\|_{1,a}\) is bounded, then so is \(\|y\|_{1,a}\). A convergent subsequence therefore attains the distance. Positivity of the weights and closedness of the image give zero separation. Translation by \(D\gamma\), scaling of repair variables, and the triangle inequality prove the remaining statements. \(\square\)
+
+The residual norm records what the declared repairs cannot remove. It does not by itself select a unique representative or a unique repairing potential. Multiple optimal residuals and the kernel of \(D\) can both produce nonuniqueness.
+
+### 2.2 A witness independent of the optimizer
+
+<a id="p03"></a>
+
+**Theorem 3 — weighted dual certificate [P03].**
+
+\[
+\boxed{
+\Phi_{D,a}(\omega)
+=\max_{D^Tw=0,\ |w_i|\le a_i}w^T\omega.
+}
+\tag{3}
+\]
+
+**Proof.** Introduce \(r=\omega-D\alpha\) and nonnegative variables \(u_i\) with \(-u_i\le r_i\le u_i\). The primal linear program minimizes \(\sum_i a_i u_i\). Its dual is exactly the maximization in (3). The primal is feasible and has a finite optimum, so finite linear-programming duality applies [R1]. Equivalently, weak duality is immediate from
+
+\[
+w^T\omega=w^T(\omega-D\alpha)
+\le\sum_i a_i|\omega_i-(D\alpha)_i|.
+\]
+
+Strong duality supplies a witness attaining the lower bound. \(\square\)
+
+A certificate is therefore a candidate \(\alpha\), its residual \(r\), and a dual vector \(w\) satisfying
+
+\[
+r=\omega-D\alpha,\quad D^Tw=0,\quad |w_i|\le a_i,
+\quad w^T\omega=\sum_i a_i|r_i|.
+\tag{4}
+\]
+
+Checking these equalities and inequalities proves the claimed optimum without trusting the search procedure. Rational inputs admit rational optimal certificates. Exact rational verification is particularly useful when the question is whether the residual is exactly zero. A small floating-point residual answers a different question unless an error enclosure is supplied.
+
+The condition \(D^Tw=0\) says that the witness annihilates every allowed repair. For an incidence matrix this is a circulation condition. For a general matrix it is the annihilator condition, without an automatic graph interpretation.
+
+### 2.3 The complete triangle calculation
+
+<a id="p04"></a>
+
+**Proposition 4 — weighted cycle residual [P04].** Orient the three edges of a triangle cyclically and set
+
+\[
+D=\begin{pmatrix}-1&1&0\\0&-1&1\\1&0&-1\end{pmatrix}.
+\]
+
+For \(s=\omega_1+\omega_2+\omega_3\),
+
+\[
+\boxed{\Phi_{D,a}(\omega)=a_{\min}|s|,
+\qquad a_{\min}=\min_i a_i.}
+\tag{5}
+\]
+
+**Proof.** The image of \(D\) is the plane of vectors with zero coordinate sum. Every residual therefore has sum \(s\), and
+
+\[
+\sum_i a_i|r_i|\ge a_{\min}\left|\sum_i r_i\right|=a_{\min}|s|.
+\]
+
+Concentrating \(s\) on an edge of minimum weight attains the bound. The constant dual vector \(w_i=a_{\min}\operatorname{sgn}(s)\), with \(w=0\) when \(s=0\), certifies it. \(\square\)
+
+With unit weights, both a concentrated residual and \((s/3,s/3,s/3)\) are optimal. Equal spreading is generally not optimal with unequal weights: for weights \((1,2,3)\) and \(s=1\), it costs \(2\), whereas the optimum is \(1\). This distinction matters whenever a symmetric fit is presented as a weighted optimization result.
+
+## 3. Closure, topology, and structural growth
+
+### 3.1 What the quotient contains
+
+Suppose the repair datum belongs to a cochain segment
+
+\[
+C^k\xrightarrow{D}C^{k+1}\xrightarrow{E}C^{k+2},
+\qquad ED=0.
+\tag{6}
+\]
+
+A datum is **exact** if it lies in \(\operatorname{im}D\), **closed** if it lies in \(\ker E\), and **open** if \(E\omega\ne0\). Exactness implies closure. An open datum cannot be repaired by \(D\), because \(E(\omega-D\alpha)=E\omega\) for every \(\alpha\).
+
+<a id="p05"></a>
+
+**Theorem 5 — quotient/closure exact sequence [P05].** There is a canonical short exact sequence
+
+\[
+0\longrightarrow H^{k+1}
+\longrightarrow Q_D
+\xrightarrow{\ \overline E\ }\operatorname{im}E
+\longrightarrow0,
+\qquad
+\overline E[\omega]=E\omega,
+\tag{7}
+\]
+
+where \(H^{k+1}=\ker E/\operatorname{im}D\).
+
+**Proof.** Equation (6) makes \(\overline E\) well-defined. It is onto its indicated image, and its kernel is precisely \(\ker E/\operatorname{im}D\). \(\square\)
+
+Thus a positive quotient residual can carry two different kinds of information: a nonzero cohomology class, or failure of the next closure test. Over a field, (7) splits as a sequence of vector spaces, but it supplies neither a canonical splitting nor an additive decomposition of the \(\ell^1\) norm. A nonclosed residual is not automatically a cohomology class.
+
+### 3.2 Faithful extension cannot erase the old residual
+
+<a id="p06"></a>
+
+**Theorem 6 — restriction bound [P06].** Let \(i:K\hookrightarrow K'\) be an inclusion of finite cell complexes. Give old cells the same positive weights in both complexes and use the full cellular coboundaries as repair maps. For every extended datum \(\omega'\),
+
+\[
+\Phi_K(i^*\omega')\le\Phi_{K'}(\omega').
+\tag{8}
+\]
+
+**Proof.** Restriction commutes with the coboundary, and discarding new coordinates cannot increase the weighted norm. Restrict every candidate repair upstairs and take the infimum. \(\square\)
+
+If \(i^*\omega'=\omega\), a faithful extension therefore cannot lower the old residual. In degree one, adding only cells of dimension two or higher leaves \(C^0,C^1,d_0\) unchanged, so the degree-one quotient residual is exactly unchanged. What can change is the successor test \(d_1\).
+
+<a id="p07"></a>
+
+**Example 7 — one attachment, three different changes [P07].** Start with the hollow triangle of Proposition 4, then attach its face. The new successor map is \(E=(1,1,1)\). For \(\omega=(1,0,0)\),
+
+\[
+\Phi_D(\omega)=1\quad\text{before and after},
+\qquad E\omega=1\quad\text{after attachment}.
+\]
+
+The hollow triangle has \(H^1\cong\mathbb R\); the filled triangle has \(H^1=0\). Its former class has failed to extend as a closed datum. It has not become exact under the unchanged \(D\).
+
+With the counting inner product, the degree-one Hodge Laplacian also changes:
+
+\[
+\Delta_1^{\mathrm{hollow}}=DD^T=3I-\mathbf1\mathbf1^T,
+\qquad
+\Delta_1^{\mathrm{filled}}=DD^T+E^TE=3I.
+\tag{9}
+\]
+
+The spectra are \(\{0,3,3\}\) and \(\{3,3,3\}\), respectively. A specified finite operator has acquired a positive gap, topology has changed, and the old repair residual has remained fixed. A physical mass would require an additional operator interpretation and scale.
+
+### 3.3 Relative obstruction and the scope of a filtration
+
+<a id="p08"></a>
+
+**Proposition 8 — obstruction to closed extension [P08].** The short exact sequence of cellular cochain complexes
+
+\[
+0\to C^*(K',K)\to C^*(K')\to C^*(K)\to0
+\]
+
+gives a connecting map
+
+\[
+H^k(K')\to H^k(K)\xrightarrow{\delta}H^{k+1}(K',K).
+\tag{10}
+\]
+
+A closed class on \(K\) extends to a closed class on \(K'\) exactly when its image under \(\delta\) vanishes. To construct \(\delta\), extend a cocycle as a cochain and take its coboundary; this coboundary vanishes on \(K\), so it is a relative cocycle. Different extensions change it by a relative coboundary. Exactness follows by subtracting that relative cochain when the connecting class is zero.
+
+For the filled triangle, \(H^1(K)\to H^2(K',K)\) is an isomorphism. The exposed face value represents a nonzero relative class even though it is an exact absolute two-cochain. Relative and absolute exactness answer different extension questions.
+
+<a id="p09"></a>
+
+**Filtration statement [P09].** A finite, bounded filtration of a fixed terminal cochain complex yields a spectral sequence converging to the associated graded of its cohomology [R2]. This organizes when classes are born, obstructed, or killed within that specified filtration. It does not certify stability under every possible future extension. Over the integers, the associated graded can also leave extension data unresolved: the matrices
+
+\[
+A=\begin{pmatrix}2&0\\1&2\end{pmatrix},
+\qquad B=\begin{pmatrix}2&0\\0&2\end{pmatrix}
+\]
+
+have cokernels \(\mathbb Z/4\) and \((\mathbb Z/2)^2\), while suitable two-step filtrations give two \(\mathbb Z/2\) graded pieces in each case.
+
+The dimension of a cochain, the stage of a construction, and the dimension of a physical spacetime remain separate supplied quantities. None is identified with another by (7)–(10).
+
+## 4. Changes of representation and observable recovery
+
+### 4.1 The correct preservation criterion
+
+Let \((U,V,D)\) and \((U',V',D')\) be repair data, with linear maps \(F_0:U\to U'\), \(F:V\to V'\), satisfying
+
+\[
+FD=D'F_0.
+\tag{11}
+\]
+
+This says that allowed source repairs remain allowed after transport.
+
+<a id="p10"></a>
+
+**Theorem 10 — transport and reflection of zero [P10].** If \(F\) is contractive for the declared weighted norms, then
+
+\[
+\Phi_{D'}(F\omega)\le\Phi_D(\omega).
+\tag{12}
+\]
+
+Moreover, the target residual vanishes only when the source residual vanishes, for every datum, exactly when
+
+\[
+\boxed{F^{-1}(\operatorname{im}D')=\operatorname{im}D.}
+\tag{13}
+\]
+
+This is injectivity of the induced map \(V/\operatorname{im}D\to V'/\operatorname{im}D'\).
+
+**Proof.** Equation (11) transports a candidate residual to
+\(F(\omega-D\alpha)=F\omega-D'F_0\alpha\). Contractivity and infimization give (12). By Theorem 2, reflection of zero is exactly the preimage equality (13). \(\square\)
+
+If a contractive, repair-compatible map \(R:V'\to V\) satisfies \(RF=I\), applying (12) in both directions gives equality of residuals on the image of \(F\).
+
+Raw injectivity is insufficient. Take source \(D=0\) on \(\mathbb R\), target \(D'=I\), and \(F=I\). The raw datum is retained perfectly, but the target declares every datum repairable. Its quotient residual is zero. Conversely, with both repair maps zero, the projection \(F(x,y)=x+y\) erases \((1,-1)\) through an actual kernel. The two mechanisms are different.
+
+If successor maps are also present and \(E'F=F_2E\) with \(F_2\) injective, an open source datum remains open. Exactification of that datum requires changing at least one of these preservation conditions.
+
+### 4.2 A loss account without an information-theoretic assumption
+
+<a id="p11"></a>
+
+**Proposition 11 — residual loss under composition [P11].** For contractive, repair-compatible maps define
+
+\[
+L_F(\omega)=\Phi_D(\omega)-\Phi_{D'}(F\omega)\ge0.
+\]
+
+For composable \(F,G\),
+
+\[
+L_{GF}(\omega)=L_F(\omega)+L_G(F\omega).
+\tag{14}
+\]
+
+The equality is telescoping. It supplies an exact account of residual-cost reduction along a chain of representations.
+
+This quantity is not automatically entropy or loss of raw information. It can decrease because the raw map is noninjective, because the target admits more repairs, or because the target weights are smaller. For example, identity transport with all weights halved loses half the measured residual while retaining every coordinate and every repair class. Equation (14) is useful precisely when these terms are recorded.
+
+### 4.3 Preventing a diagnostic from being repaired away
+
+<a id="p12"></a>
+
+**Proposition 12 — hidden signal and separate retention [P12].** If a signal \(h\) is encoded by a linear map \(A\) with \(\operatorname{im}A\subseteq\operatorname{im}D\), then
+
+\[
+\Phi_D(\omega+Ah)=\Phi_D(\omega).
+\tag{15}
+\]
+
+In particular, an encoding \(p+d_0H\) cannot make the \(d_0\)-quotient sensitive to \(H\). To retain an independent signal, use
+
+\[
+\Omega=(p,H),\qquad \widetilde D\alpha=(D\alpha,0).
+\]
+
+With a sum norm and declared block weights,
+
+\[
+\Phi_{\widetilde D}(p,H)=\Phi_D(p)+\|H\|.
+\tag{16}
+\]
+
+Both statements follow directly from the repair image. They explain an encoding failure and its repair. Calling \(H\) a gravitational constraint does not by itself establish the gravitational constraint algebra.
+
+### 4.4 The observable is the recovery target
+
+<a id="p13"></a>
+
+**Theorem 13 — factorization through a report [P13].** For maps \(r:X\to Y\) and \(O:X\to Z\), a function \(\overline O:r(X)\to Z\) with \(O=\overline O\circ r\) exists exactly when \(O\) is constant on every fibre of \(r\).
+
+**Proof.** Necessity follows by applying \(\overline O\) to equal reports. For sufficiency, define \(\overline O(r(x))=O(x)\); constancy on fibres makes this well-defined. \(\square\)
+
+Full-state recovery requires \(r\) to be injective. Recovering a particular observable can require much less. If \(U:X\to X\) is a bijection, then \(r\circ U\) is injective exactly when \(r\) is injective. Reversible evolution cannot repair a reporting collision merely by preceding it with a permutation of the states.
+
+For the quotient report \(q:V\to Q_D\), an observable descends exactly when it is constant on repair cosets. This is the operational meaning of the annihilator condition in (3): the dual witness is a linear observable that survives every declared repair.
+
+<a id="p14"></a>
+
+**Finite memory example [P14].** Consider a repeatable loop whose required output changes sign after every traversal, with fixed initial output \(+1\). Any deterministic finite-state realization with output determined by its state needs at least two states, because the empty history and one traversal have different outputs. A two-state toggle realizes the requirement. If the return is always \(+1\), one state suffices. This is a minimal memory result for a specified task. It requires no claim about a physical particle, consciousness, or computational speed.
+
+## 5. A certificate is not a descent algorithm
+
+### 5.1 Positive quadratic structure does not ensure absolute-residual descent
+
+<a id="p15"></a>
+
+**Proposition 15 — every positive step can fail [P15].** Let five triangles share one common edge, with two private edges per triangle. Orient the common edge consistently and write \(L=d_1\). Then
+
+\[
+LL^T=2I_5+\mathbf1\mathbf1^T.
+\]
+
+Choose \(\omega\) on a private edge so that \(r=L\omega=e_1\). For every \(\eta>0\), the simultaneous coexact update
+
+\[
+\omega'=\omega-\eta L^TL\omega
+\]
+
+strictly increases \(\|L\omega\|_1\).
+
+**Proof.** The updated residual is
+
+\[
+r'=(1-3\eta,-\eta,-\eta,-\eta,-\eta),
+\qquad \|r'\|_1=|1-3\eta|+4\eta.
+\]
+
+For \(0<\eta\le1/3\), this equals \(1+\eta>1\); for \(\eta\ge1/3\), it equals \(7\eta-1\ge4/3>1\). \(\square\)
+
+For the different datum \(r=\mathbf1\), a step of \(1/3\) changes the mass from \(5\) to \(20/3\), while a step of \(1/7\) cancels it. Damping repairs that particular example but supplies no general \(\ell^1\)-descent theorem. A proposed dynamics must be assessed against the quantity it claims to decrease.
+
+Enlarging the repair map from \(D\) to \([D\ B]\) is another operation entirely. It can reduce the quotient residual by enlarging its image. In the dual, the new columns impose the extra condition \(B^Tw=0\). An old positive witness survives the extension if it remains feasible.
+
+### 5.2 A local certificate for a nonlinear equation
+
+Suppose a nonlinear residual \(F(q)\) is evaluated along permitted parameters \(q=q_0+Bz\). Write
+
+\[
+F(q_0+Bz)=F_0+Jz+r(z),\qquad
+\|r(z)\|_1\le\frac M2\|z\|_1^2
+\tag{17}
+\]
+
+throughout \(\|z\|_1\le\rho\), on one admissible branch of the model.
+
+<a id="p16"></a>
+
+**Theorem 16 — nonlinear exclusion certificate [P16].** If
+
+\[
+\|y\|_\infty\le1,
+\qquad \|J^Ty\|_\infty\le\eta,
+\]
+
+then throughout that ball,
+
+\[
+\boxed{
+\|F(q_0+Bz)\|_1
+\ge y^TF_0-\eta\rho-\frac M2\rho^2.
+}
+\tag{18}
+\]
+
+**Proof.** Pair (17) with \(y\). The linear term is bounded below by \(-\eta\|z\|_1\), the remainder by \(-\|r(z)\|_1\), and \(y^TF\le\|F\|_1\). \(\square\)
+
+A positive right-hand side excludes a zero of the named residual within the named ball. The Jacobian and remainder bound are part of the evidence. A checker that accepts user-supplied bounds establishes the implication in (18), but does not establish that those bounds hold for a particular geometric model. Outside the ball or after a branch change, a new certificate is required.
+
+## 6. A metric realization of return
+
+The preceding sections do not require geometry. Geometry enters when the carrier, lengths, gluing, and measured transport are supplied together.
+
+### 6.1 A six-sector simplicial star
+
+<a id="p17"></a>
+
+**Construction 17 — edge-derived normal return [P17].** Let
+
+\[
+K=\Delta^2*C_6
+\]
+
+be the join of the triangle \((0,1,2)\) with a six-cycle of vertices \(v_i\). Its top-dimensional simplices are \((0,1,2,v_i,v_{i+1})\), with cyclic indices. Assign squared edge lengths
+
+\[
+l_{01}^2=l_{02}^2=l_{0v_i}^2=1,\qquad
+l_{12}^2=l_{1v_i}^2=l_{2v_i}^2=2,\qquad
+l_{v_iv_{i+1}}^2=s_i\in(0,4).
+\]
+
+The vertex-based Gram matrix of each four-simplex is
+
+\[
+G_i=\operatorname{diag}\left(I_2,
+\begin{pmatrix}1&c_i\\c_i&1\end{pmatrix}\right),
+\qquad c_i=1-\frac{s_i}{2}.
+\tag{19}
+\]
+
+It is positive definite because \(|c_i|<1\). Shared tetrahedral faces have identical edge data, so the vertex identifications define isometric face gluings. An ambient embedding of the entire star in \(\mathbb R^4\) is unnecessary. The hinge triangle is right-angled, with area \(1/2\).
+
+The normal sector angle is \(\theta_i=\arccos c_i\). Two exact cases follow:
+
+| Squared cycle-edge lengths | Total sector angle | Deficit \(\varepsilon=2\pi-\sum_i\theta_i\) | Normal return |
+|---|---:|---:|---|
+| \((4/5,2/5,2,4/5,2/5,2)\) | \(2\pi\) | \(0\) | \(I_2\) |
+| \((2,2,2,2,2,2)\) | \(3\pi\) | \(-\pi\) | \(-I_2\) |
+
+In the first row, the two acute angles have cosine/sine pairs \((3/5,4/5)\) and \((4/5,3/5)\); their sum is \(\pi/2\). Each group of three sectors therefore sums to \(\pi\). In the second row all six sectors are right angles. Tangential transport is the identity, so the full half-turn return is \(\operatorname{diag}(1,1,-1,-1)\).
+
+### 6.2 Orientation and a lift must also be specified
+
+<a id="p18"></a>
+
+**Convention and lift [P18].** Define
+
+\[
+R(c,s)=\begin{pmatrix}c&-s\\s&c\end{pmatrix}.
+\]
+
+An oriented sector-development product gives \(R(\sum\theta_i)=R(-\varepsilon)\). In the deficit convention used here, holonomy is its inverse, \(U=R(\varepsilon)\). Identity and half-turn examples cannot distinguish these conventions because they equal their inverses. A generic rational rotation, such as \(R(3/5,4/5)^6\), supplies a check: its inverse is different.
+
+Under the double cover \(\mathrm{Spin}(2)\to\mathrm{SO}(2)\), represented by \(u\mapsto u^2\), a vector half-turn lifts to either \(+i\) or \(-i\). Each lift has order four, whereas the vector return has order two. This identifies a distinction that becomes visible after choosing a lift. Lifting an endpoint matrix does not itself choose a coherent lift of the ordered transport path, a spin bundle, or a spin connection. It is not a derivation of exchange statistics or a solution of the fermion sign problem; those require a specified many-body amplitude, exchange operation, and computational task.
+
+## 7. What Regge geometry asks the residual to measure
+
+### 7.1 Action, curvature magnitude, and equation residual
+
+For a supplied nondegenerate piecewise-Euclidean triangulation of a \(d\)-dimensional manifold with boundary, curvature is concentrated at codimension-two hinges. Interior hinge links are circles and boundary hinge links are intervals. With interior angles \(\theta_{h\sigma}\), define interior deficit and boundary turning by
+
+\[
+\varepsilon_h=2\pi-\sum_{\sigma\supset h}\theta_{h\sigma},
+\qquad
+\tau_h=\pi-\sum_{\sigma\supset h}\theta_{h\sigma},
+\tag{20}
+\]
+
+using the first expression for interior hinges and the second for boundary hinges. The boundary distinction is necessary in the Regge action [R3, R4].
+
+<a id="p19"></a>
+
+**Geometric quantities [P19].** Suppressing a fixed gravitational prefactor and choosing no cosmological or matter term, set
+
+\[
+S_R(l)=\sum_{h\text{ interior}}A_h(l)\varepsilon_h(l)
++\sum_{h\text{ boundary}}A_h(l)\tau_h(l),
+\tag{21}
+\]
+
+\[
+M_R(l)=\sum_{h\text{ interior}}A_h(l)|\varepsilon_h(l)|,
+\qquad
+F_e(l)=\frac{\partial S_R}{\partial l_e}
+\tag{22}
+\]
+
+for the declared interior variations and boundary conditions. Here \(A_h\) is the \((d-2)\)-volume of the hinge; it is an area in four dimensions.
+
+The signed action, the positive curvature magnitude, and the stationarity equations serve different purposes. Since \(A_h>0\), \(M_R=0\) exactly when all included deficits vanish. This does not assert a global Euclidean embedding. Conversely, a curved vacuum metric need not have zero curvature magnitude. Minimizing \(M_R\) is therefore not automatically solving \(F=0\).
+
+The area weight is geometrically meaningful: subdividing one hinge into pieces with the same deficit preserves its total contribution because their areas sum to the original area. This restricted identity does not imply invariance under arbitrary retriangulation. Under a uniform length scaling by \(\lambda\), \(S_R\) and \(M_R\) scale as \(\lambda^{d-2}\), while \(F_e\) scales as \(\lambda^{d-3}\), before any external coupling constant is included.
+
+Thus applying (18) to gravity requires a named equation residual such as \(F_e\), an admissible metric domain, actual derivatives, and boundary data. A scalar count of nonzero curvature alone does not provide them. Discrete gauge symmetry also requires its own analysis; it is not generic on curved Regge configurations [R6].
+
+### 7.2 An analytic counterexample to scalar closure
+
+Deficit angles are scalar descriptions of rotations in different normal planes. Treating them as an ordinary scalar cochain and assuming \(d_2\varepsilon=0\) discards those planes and their transports.
+
+<a id="p20"></a>
+
+**Theorem 20 — scalar closure fails on genuine metrics [P20].** On the boundary \(\partial\Delta^5\), give edge \(01\) squared length \(x\in(1,8/3)\), and every other edge squared length \(1\). All four-simplices are nondegenerate Euclidean simplices, but scalar \(d_2\varepsilon\) is nonzero.
+
+**Proof.** A four-simplex containing the distinguished edge has Gram matrix
+
+\[
+G(x)=\begin{pmatrix}
+x&x/2&x/2&x/2\\
+x/2&1&1/2&1/2\\
+x/2&1/2&1&1/2\\
+x/2&1/2&1/2&1
+\end{pmatrix}.
+\tag{23}
+\]
+
+Two eigenvalues are \(1/2\). On the remaining two-dimensional invariant subspace the leading diagonal entry is \(x>0\) and the determinant is \(x(8-3x)/4>0\). Hence (23) is positive definite. Simplices not containing the edge are regular.
+
+Let
+
+\[
+\theta_0=\arccos(1/4),\quad
+\theta_B=\arccos\sqrt{\frac{x}{8(3-x)}},\quad
+\theta_C=\arccos\frac{4-3x}{4}.
+\tag{24}
+\]
+
+The inverse-Gram formula for the angle between opposite facets gives \(\theta_B\) at a triangle containing one endpoint of \(01\) in a perturbed simplex, and \(\theta_C\) at a triangle containing neither endpoint. Each triangle belongs to three four-simplices. For example, \((2,3,4)\) belongs to one perturbed and two regular simplices, whereas \((0,2,3)\) belongs to two perturbed and one regular simplex. Therefore their deficits are
+
+\[
+\varepsilon_{234}=2\pi-(\theta_C+2\theta_0),
+\qquad
+\varepsilon_{023}=\varepsilon_{024}=\varepsilon_{034}
+=2\pi-(2\theta_B+\theta_0).
+\]
+
+With the standard ascending orientation of \((0,2,3,4)\),
+
+\[
+(d_2\varepsilon)_{0234}
+=\varepsilon_{234}-\varepsilon_{034}+\varepsilon_{024}-\varepsilon_{023}
+=2\theta_B-\theta_C-\theta_0.
+\tag{25}
+\]
+
+For \(x>1\), \(\theta_B<\theta_0<\theta_C\), so (25) is strictly negative. \(\square\)
+
+At \(x=121/100\), (25) is approximately \(-0.2445706510\). The proof uses the exact inequalities, not that decimal. Its derivative at \(x=1\) is \(-3\sqrt{15}/10\); this background is the regular curved sphere, so that derivative is not being presented as a flat-background counterexample.
+
+<a id="p21"></a>
+
+**Imported geometric identity [P21].** Exact Regge Bianchi identities use ordered rotations transported into compatible frames around the appropriate dual-cell construction [R5]. Schematically,
+
+\[
+\prod_h T_hU_h^{\sigma_h}T_h^{-1}=I.
+\tag{26}
+\]
+
+The order, orientations, paths, and incidence construction are part of the statement. An arbitrary word in two hinge rotations need not satisfy (26). Likewise, cancellation in a deliberately supplied inverse word does not establish that a simplicial geometry generates that word. The analytic counterexample above rejects scalar closure while leaving this geometric identity intact.
+
+### 7.3 A limitation on invariant positive magnitudes
+
+<a id="p22"></a>
+
+**Proposition 22 — Lorentz-conjugation norm obstruction [P22].** There is no finite, positive-definite, positively homogeneous function on the Lorentz Lie algebra that is invariant under all proper orthochronous Lorentz conjugations.
+
+**Proof.** In a null basis take
+
+\[
+\eta=\begin{pmatrix}0&0&1&0\\0&1&0&0\\1&0&0&0\\0&0&0&1\end{pmatrix},
+\quad
+B(t)=\operatorname{diag}(t,1,t^{-1},1),\quad t>0,
+\]
+
+\[
+N=\begin{pmatrix}0&-1&0&0\\0&0&1&0\\0&0&0&0\\0&0&0&0\end{pmatrix}.
+\]
+
+Direct multiplication gives \(N^T\eta+\eta N=0\), \(B(t)^T\eta B(t)=\eta\), and \(B(t)NB(t)^{-1}=tN\). The boost path lies in the identity component. Conjugation invariance and positive homogeneity imply \(f(N)=f(2N)=2f(N)\), so \(f(N)=0\) despite \(N\ne0\). \(\square\)
+
+A positive residual norm can still be used after choosing an observer, frame, or positive inner product. Such a choice must transform jointly with the quantities it measures. Traces and indefinite invariants answer different questions and need not separate all nonzero elements.
+
+## 8. A global bound for the tetrahedral phase
+
+The geometric phase associated with a Euclidean tetrahedron is another place where the additive norm gives a precise estimate. Let \(J=(J_e)\) be its six edge lengths, let \(\theta_e(J)\in(0,\pi)\) be consistently chosen interior dihedral angles, and put
+
+\[
+S(J)=\sum_e J_e\theta_e(J).
+\]
+
+The same argument works with all angles exterior. Euclidean Schläfli's identity is \(\sum_e J_e\,d\theta_e=0\), hence \(dS=\sum_e\theta_e\,dJ_e\). These conventions matter when comparing to the exterior-angle phase in the classical \(6j\) asymptotics [R7].
+
+<a id="p23"></a>
+
+**Theorem 23 — global endpoint bound [P23].** For any two nondegenerate Euclidean tetrahedra with corresponding edge lengths \(J,J'\),
+
+\[
+\boxed{|S(J')-S(J)|\le\pi\|J'-J\|_1.}
+\tag{27}
+\]
+
+**Proof.** Interpolate the squared lengths,
+
+\[
+s_e(t)=(1-t)J_e^2+t(J'_e)^2,
+\qquad J_e(t)=\sqrt{s_e(t)}.
+\tag{28}
+\]
+
+Choose one vertex as origin. The tetrahedral Gram matrix has entries
+
+\[
+G_{ij}(t)=\frac{s_{0i}(t)+s_{0j}(t)-s_{ij}(t)}2.
+\]
+
+It is the convex combination of the positive-definite endpoint Gram matrices, so the entire path remains a nondegenerate Euclidean tetrahedron. Each \(J_e(t)\) is monotone, and therefore
+
+\[
+\int_0^1\|\dot J(t)\|_1\,dt=\|J'-J\|_1.
+\]
+
+Schläfli's identity gives
+
+\[
+|S(J')-S(J)|
+\le\int_0^1\sum_e|\theta_e\dot J_e|\,dt
+\le\pi\int_0^1\|\dot J(t)\|_1\,dt,
+\]
+
+which proves (27). \(\square\)
+
+The interpolation removes a path-existence qualification: a nondegenerate coordinate-monotone path exists between every pair of endpoint tetrahedra. The bound concerns the phase. It does not bound a volume-dependent amplitude such as \(V^{-1/2}\), a quantum \(6j\) remainder, or the validity of an asymptotic expansion near degeneracy.
+
+## 9. Boundary preparations and completeness of a readout
+
+### 9.1 A finite Gram test
+
+Let \(\mathcal H\) be a finite-dimensional complex Hilbert space with a specified positive inner product. The columns of \(A\) are a declared preparation family, and the columns of \(B\) are tested states, such as connected fillings. Let \({}^\dagger\) denote adjoint and \({}^+\) the Moore–Penrose inverse.
+
+<a id="p24"></a>
+
+**Theorem 24 — residual Gram criterion [P24].** Set
+
+\[
+P=A(A^\dagger A)^+A^\dagger,
+\qquad
+\mathcal S=B^\dagger(I-P)B.
+\tag{29}
+\]
+
+Then \(P\) is the orthogonal projector onto \(\operatorname{span}A\), and
+
+\[
+\begin{aligned}
+\mathcal S&=G_{BB}-G_{BA}G_{AA}^+G_{AB}\succeq0,\\
+\mathcal S=0&\iff\operatorname{span}B\subseteq\operatorname{span}A,\\
+\operatorname{rank}G_{[A,B]}&=\operatorname{rank}G_{AA}+\operatorname{rank}\mathcal S.
+\end{aligned}
+\tag{30}
+\]
+
+**Proof.** The projector formula follows from a singular-value decomposition of \(A\). Since \(I-P\) is an orthogonal projector,
+\(\mathcal S=((I-P)B)^\dagger((I-P)B)\). Positivity and the zero criterion follow. Decomposing the combined span into \(\operatorname{span}A\) and its orthogonal residual proves the rank identity. \(\square\)
+
+For example, let \(A\) contain \(e_1,e_2,e_1+e_2\) in \(\mathbb R^3\), and test \(b=(2,1,1)\). Its projection is \((2,1,0)\), residual is \(e_3\), and residual Gram value is \(1\). The tested state adds one independent direction.
+
+The conclusion is relative to the declared family. A residual against an incomplete sample of product preparations does not prove intrinsic nonfactorization. In \(\mathbb C^2\otimes\mathbb C^2\), the sample \(\{|00\rangle\}\) misses \(|11\rangle\), although the full product basis spans the entire space. If the initial form is only positive semidefinite, its null space must first be quotiented consistently.
+
+This finite criterion provides a precise comparison with the Gram and product-preparation completeness argument in Chandrasekaran's null-cone proposal [R8, §5.4, equations (5.70)–(5.74)]. The imported proposal also uses gluing and Hilbert–Schmidt identifications. Equation (30) tests a finite span; it does not prove those identifications or completeness over every physical preparation.
+
+### 9.2 A cutoff is one term in a larger argument
+
+<a id="p25"></a>
+
+**Proposition 25 — trace and uniformity distinctions [P25].** If a self-adjoint operator obeys \(0\le A\le a_*I\), then functional calculus gives
+
+\[
+e^{-a_*}I\le e^{-A}\le I.
+\]
+
+Consequently \(\operatorname{Tr}(e^{-A})<\infty\) implies finite Hilbert-space dimension. The operator bound alone does not imply finite trace: \(A=0\) on an infinite-dimensional Hilbert space is a counterexample.
+
+Likewise, fixed-regulator convergence need not be uniform. For
+
+\[
+f_N(L)=\frac{N}{L+N},\qquad N\in\mathbb N_{>0},
+\]
+
+every fixed-\(N\) limit as \(L\to\infty\) is zero, while \(\sup_N f_N(L)=1\) for every finite \(L\).
+
+These distinctions locate the extra obligations in a cutoff argument. The null-cone proposal makes an area bound and a separate cut/uncut argument for finite dimension [R8, §§5.1–5.2]; it should not be reduced to the invalid assertion that bounded area alone forces finite dimension. Its clock-estimate heuristic, domain choices, trace bounds, and uniform limits remain separate objects for analysis. A finite number of bosonic modes also permits unbounded occupation unless an additional restriction is imposed.
+
+<a id="null-cone"></a>
+
+### 9.3 From a null clock to a boundary prediction
+
+Venkatesa Chandrasekaran starts with first-order vacuum gravity in four Lorentzian dimensions. Two intersecting null hypersurfaces meet on a spacelike corner \(S\). His question is how much state information can be prepared and recovered at the boundary of the resulting causal diamond. This gives our program a concrete observable to aim for. Constructing the dimension, signature and gravitational action from more primitive comparisons remains O07. All equation numbers attributed to Chandrasekaran here refer to the 83-page v1 in the source packet. [Chandrasekaran, §§3–6](algebraic_quantization_of_gravity_from_the_null_cone/3_paper.pdf) · [arXiv v1](https://arxiv.org/abs/2611.34924v1)
+
+**A clock from focusing.** On a smooth expanding null generator before a caustic, let \(\rho_S(y)\) be the corner area radius, \(v=\rho/\rho_S\), and \(p_{\epsilon,y}>0\) the initial affine slope of \(\rho\). Integrating the null Raychaudhuri constraint gives the clock in (3.26)–(3.27),
+\[
+ u_*(y)=p_{\epsilon,y}\,[u(1,y)-u(\epsilon,y)]
+       =\rho_S(y)\int_\epsilon^1 e^{\Xi_y(v)}\,dv .
+\]
+The integrated shear \(\Xi_y\) vanishes for a shear-free generator. The reading is then \((1-\epsilon)\rho_S\). A positive affine rescaling multiplies the interval and divides the slope by the same factor. Hector’s comparison question now has an answer in one supplied geometry: two affine descriptions agree on this reading. The native characteristic calculation takes optical data as input and tests the focusing equation along individual generators. [Source, §3](algebraic_quantization_of_gravity_from_the_null_cone/3_paper.pdf) · [Characteristic evolution](rust/null_cone_replay/src/characteristic.rs)
+
+**From a reading to a state count.** At fixed corner area Chandrasekaran quantizes the reduced canonical pairs, chooses a state extension to the full algebra, and uses a clock spectral projection to select allowed preparations. A Gaussian must have weight on the limiting clock support to prepare a nonzero projected state. Appendix C constructs the limiting clock on its support. Footnote 18 identifies the approximation used to estimate the Gaussian weight in (5.19). In §5.2 the author uses a further cut-and-glue argument for finite dimension. [P25](#p25) explains the role of that step. A bound on the area gives a lower bound on each term of a thermal trace; bounding their sum controls how many orthogonal states fit. The Rust examples compute finite projected spectra, radial-mode sums and closed oscillator amplitudes. Extending these calculations to joint regulator removal and gravitational closed gluing requires the estimates in O05. [Conditional reconstruction](algebraic_quantization_of_gravity_from_the_null_cone/7_paper_rewritten.md) · [Calculation guide](rust/null_cone_replay/NATIVE_CALCULATIONS.md)
+
+**An identity that can be tested two ways.** For a connected filling \(M_i\), Chandrasekaran obtains a state overlap \(G_{ij}\) by gluing \(M_j\) to the reflection of \(M_i\). Separate single-boundary insertions give a matrix \(N_i\) in an orthonormal cap basis. Equation (5.71) identifies the two forms,
+\[
+ G_{ij}=\langle M_i\mid M_j\rangle
+        =\operatorname{Tr}(N_i^\dagger N_j)=H_{ij}.
+\]
+If this identity holds for every allowed filling, and the boundary basis is complete with the required convergence, (5.72)–(5.74) recover a filling from its product overlaps up to a null state. This is where the proposal meets [P24](#p24). Giving a finite Gram matrix alone settles which directions its sample spans. Testing the physical identification requires an independent way to obtain the glued form. [Source, §5.4, p. 50](algebraic_quantization_of_gravity_from_the_null_cone/3_paper.pdf#page=50)
+
+In our finite experiment each filling has independent state coordinates and a supplied boundary matrix. Take \(N_1=E_{00}\) and \(N_2=(\tfrac12+i)E_{00}+E_{01}\), where \(E_{ab}\) are matrix units on a two-dimensional cap. In an orthonormal five-dimensional state basis, take \(x_1=(1,0,0,0,1)\) and \(x_2=(\tfrac12+i,1,0,0,i)\). The first four coordinates reproduce the boundary entries in row order. The fifth is an orthogonal direction invisible at the cap. Computing \(G\) from the states and \(H\) from the matrices gives
+\[
+ G-H=\begin{pmatrix}1&i\\-i&1\end{pmatrix}.
+\]
+This matrix has rank one. Setting the fifth coordinates to zero gives equality on the entire span of these two fillings, by sesquilinearity. A reader can change either input independently and recover every overlap with exact complex rational arithmetic. A mismatch on arbitrary supplied data diagnoses failure of the proposed identification on that sample. Interpreting the difference as an omitted-state Gram requires a genuine projection, as supplied in this example. The Lean proof independently evaluates both forms and identifies the difference with the Gram matrix of the two omitted coordinates. [`two_filling_gluing_forms`](lean4/Monograph/BoundaryGluing.lean#L35) · [Rust calculation](rust/null_cone_replay/examples/boundary_gluing.rs) · [Two-filling input](rust/null_cone_replay/fixtures/boundary_gluing.json)
+
+Chandrasekaran goes on to calculate a Schwarzschild logarithmic correction and a one-loop semiclassical response. The native reconstruction evaluates the local curvature coefficient and an explicitly specified wave family. Extending the first calculation to the full projected gravitational trace requires control of other saddle contributions. Extending the second requires a prescription for the coincident graviton tensor and its conserved finite part. A bridge from our Regge data would also have to construct null boundary data and show that refinement preserves both sides of the overlap test. The null-cone proposal and its physical conclusions are Chandrasekaran’s. The conditional reconstruction, Lean audit and earlier Rust replay are work of the Omega Codex reviewers. The two-form experiment above is an addition for this monograph. [Source ledger](paper_claim_ledger.md#46-the-external-null-cone-proposal-s18) · [Reviewer calculations](rust/null_cone_replay/README.md)
+
+## 10. What a continuum construction must preserve
+
+### 10.1 Finite propagation
+
+<a id="p26"></a>
+
+**Proposition 26 — dependency cone [P26].** Suppose a synchronous update at each graph vertex depends only on data within graph radius \(r\). After \(t\) updates its value depends only on initial data within radius \(rt\).
+
+**Proof.** The initial statement is immediate at one step. A radius-\(r\) neighborhood of a radius-\(rt\) dependency set lies within radius \(r(t+1)\); induction completes the proof. \(\square\)
+
+With spatial mesh scale \(h\) and time increment \(\Delta t\), the resulting dependency-speed bound is \(rh/\Delta t\). Under diffusive scaling \(\Delta t=h^2\), it diverges as \(h\to0\). A finite graph cone therefore does not by itself select a finite continuum light speed, Lorentz symmetry, or a physical time variable.
+
+### 10.2 Refinement does not erase a directional cost
+
+<a id="p27"></a>
+
+**Example 27 — persistent anisotropy [P27].** A coordinate-edge finite-difference cost that converges to
+
+\[
+\int \bigl(|\partial_x u|+|\partial_y u|\bigr)\,dx\,dy
+\tag{31}
+\]
+
+has a directional preference. On a unit-area region, linear fields with gradients \((1,0)\) and \((3/5,4/5)\) both have Euclidean gradient magnitude \(1\), but their costs in (31) are \(1\) and \(7/5\). Uniform refinement preserves this difference. Isotropy requires a construction that changes or averages the directional terms, with a corresponding convergence argument. Discrete-perimeter limits provide relevant conditional results [R9].
+
+A continuum claim must name the spaces of interpolated fields, convergence topology, mesh conditions, and weights. A variational limit additionally needs the relevant lower-bound and recovery-sequence arguments, and compactness or equicoercivity when convergence of minimizers is claimed. Convergence of equations, their solutions, and residuals evaluated on sampled continuum solutions are distinct questions; this distinction is already significant in Regge convergence studies [R10].
+
+For nonlinear geometry, the preservation target must also include nondegeneracy, signature, boundary conditions, and the observables compared across meshes. A fixed finite certificate remains useful at each stage, but a uniform family of such certificates is an additional theorem.
+
+## 11. Consequences and the next construction
+
+The results give a precise interpretation to the choice between removing an obstruction and building structure. With fixed terms, a repair is witnessed by membership in \(\operatorname{im}D\), and its failure can be witnessed by a dual observable. A structural extension can add closure tests, change topology, change a chosen spectrum, or enlarge the repair image. These effects should be recorded separately. A representation can preserve raw data while collapsing repair classes, or preserve the needed observable while discarding other data. Equations (7), (13), and the factorization theorem distinguish these cases.
+
+The geometric examples make these distinctions concrete. Edge lengths can realize a return obstruction. A lift can distinguish histories that the vector return identifies. Scalar deficit bookkeeping can fail where framed transport is the correct object. A phase estimate can be globally valid while the associated amplitude remains uncontrolled. A positive boundary Gram residual can expose an incomplete preparation family without settling a claim about all possible preparations.
+
+The next substantial construction is therefore specific: choose a family of nondegenerate Regge metrics with fixed boundary data; derive the connection, frame transport, and equation residual from the same edge data; supply validated derivative bounds; and use (18) either to exclude a proposed repair region or to guide a certified solve. Couple the construction to a declared boundary observable and check whether its report factors through the proposed simplification. A sequence of such constructions would then need the continuum conditions of §10.
+
+This target retains the ambition of the obstruction program while making success a mathematical event: the datum, allowed change, preserved readout, and verifying witness are all present.
+
+### 11.1 What would a quantum construction have to preserve?
+
+A vector carried around the six-sector hinge of [P17](#p17) has a definite return. Asking what a spinor would do introduces a choice of lift. The two endpoint lifts in [P18](#p18) tell us what is possible at that endpoint. Coupling spinors to geometry requires lifts that agree along shared paths and an action for which those choices give consistent predictions. The tetrahedral phase bound in [P23](#p23) controls one ingredient of a semiclassical amplitude. Its prefactor and approximation error are further quantities to control, especially near a degenerate tetrahedron.
+
+A boundary experiment supplies a way to ask which predictions would distinguish two proposed quantum theories. Venkatesa Chandrasekaran asks about boundary preparations in a null-cone quantization. In the finite comparison of [P24](#p24), one may choose a family of preparations in advance, set one filling aside, and ask whether its observable component lies outside their span. A positive residual answers that question for the declared family. To apply the question to gravity one must specify the physical state space, allowed preparations, gluing rule, and limiting clock, then establish how the boundary prediction relates to the classical geometry. O02, O03, and O05 record those open constructions. [Null-cone construction and executable example](#null-cone) · [Boundary comparison and its limits](paper_claim_ledger.md#46-the-external-null-cone-proposal-s18)
+
+## Appendix A. Two finite algebraic boundaries
+
+<a id="p28"></a>
+
+### A.1 Fixed linear quotient energy [P28]
+
+Theorem 2 gives
+
+\[
+E(t)=\Phi_D(t\omega)=|t|\Phi_D(\omega).
+\]
+
+If \(\Phi_D(\omega)>0\), the origin is the unique minimizer; if it is zero, the ray is flat. Along any affine line the quotient norm is convex, so it cannot have two wells separated by a higher value. Nonlinear encodings change the premise: \(\Phi_D((t^2-1)\omega)=|t^2-1|\Phi_D(\omega)\) has minima at \(\pm1\) when the base residual is positive. A double-well physical model therefore requires additional structure beyond this fixed linear ray.
+
+<a id="p29"></a>
+
+### A.2 Grading and a finite Hodge–Dirac operator [P29]
+
+On a finite inner-product cochain complex with the degrees orthogonal, \(d^2=0\) gives
+
+\[
+\mathcal D=d+d^*,\qquad
+\mathcal D^2=dd^*+d^*d=\Delta.
+\]
+
+Even/odd grading anticommutes with \(\mathcal D\); the index of its even-to-odd part is the Euler characteristic. These are finite algebraic identities with a supplied inner product and grading.
+
+On a tensor product, the differential is
+
+\[
+d(x\otimes y)=dx\otimes y+(-1)^{\deg x}x\otimes dy.
+\]
+
+The sign cancels the cross terms in \(d^2\). Omitting it gives \(2d_1\otimes d_2\), which need not vanish in characteristic zero. Characteristic-two examples can conceal this error. These facts do not select a spacetime supersymmetry, particle spectrum, or energy scale.
+
+## References
+
+- **[R1]** S. Boyd and L. Vandenberghe, *Convex Optimization*, Cambridge University Press, 2004. [Author-hosted book and materials](https://stanford.edu/~boyd/cvxbook/). Used for standard finite convex and linear-programming duality.
+- **[R2]** The Stacks Project Authors, *Homological Algebra*, §12.24, “Spectral sequences: filtered complexes,” especially the bounded-filtration convergence statement. [Section](https://stacks.math.columbia.edu/tag/012K); [Lemma 12.24.11](https://stacks.math.columbia.edu/tag/012W).
+- **[R3]** T. Regge, “General relativity without coordinates,” *Il Nuovo Cimento* **19** (1961), 558–571. [DOI](https://doi.org/10.1007/BF02733251).
+- **[R4]** J. B. Hartle and R. Sorkin, “Boundary Terms in the Action for the Regge Calculus,” *General Relativity and Gravitation* **13** (1981). [Author-hosted paper](https://web.physics.ucsb.edu/~quniverse/papers/boundary_terms_regge84-wSorkin.pdf).
+- **[R5]** H. W. Hamber and G. Kagel, “Exact Bianchi Identity in Regge Gravity,” *Classical and Quantum Gravity* **21** (2004), 5915–5948. [arXiv:gr-qc/0107031](https://arxiv.org/abs/gr-qc/0107031).
+- **[R6]** B. Bahr and B. Dittrich, “(Broken) Gauge Symmetries and Constraints in Regge Calculus,” *Classical and Quantum Gravity* **26** (2009), 225011. [arXiv:0905.1670](https://arxiv.org/abs/0905.1670).
+- **[R7]** J. Roberts, “Classical 6j-symbols and the tetrahedron,” *Geometry & Topology* **3** (1999), 21–66. [arXiv:math-ph/9812013](https://arxiv.org/abs/math-ph/9812013). Used for geometric phase conventions and the scope of the semiclassical comparison.
+- **[R8]** V. Chandrasekaran, *An algebraic quantization of gravity from the null cone*, arXiv:2611.34924v1, 2026. [Preprint](https://arxiv.org/abs/2611.34924v1). Section 9.3 follows the attached 83-page edition through its optical clock, state preparation and two-boundary gluing argument.
+- **[R9]** A. Chambolle, A. Giacomini, and L. Lussardi, “Continuous limits of discrete perimeters,” *ESAIM: Mathematical Modelling and Numerical Analysis* **44** (2010), 207–230. [arXiv:0902.2313](https://arxiv.org/abs/0902.2313).
+- **[R10]** L. C. Brewin and A. P. Gentle, “On the convergence of Regge calculus to general relativity,” *Classical and Quantum Gravity* **18** (2001), 517–526. [arXiv:gr-qc/0006017](https://arxiv.org/abs/gr-qc/0006017).
+
+## Provenance note
+
+This draft consolidates the supplied constraint-closure manuscripts and ledgers, the Regge construction notes, the scaling and spectral-sequence notes, and their historical reviews. The original edition drew on 18 files, individually identified in the claim ledger. Current corrected formulations take precedence over superseded versions in those reviews. Particle-physics and cosmological identifications that lack the required constructions are retained there as withdrawn or open claims, rather than asserted in this paper. Section 9.3 credits Venkatesa Chandrasekaran for the null-cone construction and identifies the reviewers’ and this edition’s finite computations.
+
+The standalone evidence table names the locally tested results, the hypotheses of the cited Lean declarations, and the steps proved in the manuscript. Earlier test totals retain their original source and date. [Statement-level alignment](paper_claim_ledger.md#24-statement-level-alignment)

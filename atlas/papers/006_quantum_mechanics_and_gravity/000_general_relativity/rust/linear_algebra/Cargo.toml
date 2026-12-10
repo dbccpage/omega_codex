@@ -1,0 +1,11 @@
+[package]
+name = "linear_algebra"
+version = "0.1.0"
+edition = "2021"
+license = "PolyForm-Noncommercial-1.0.0"
+publish = false
+
+[dependencies]
+num-bigint = "0.4"
+num-rational = "0.4.2"
+num-traits = "0.2.19"

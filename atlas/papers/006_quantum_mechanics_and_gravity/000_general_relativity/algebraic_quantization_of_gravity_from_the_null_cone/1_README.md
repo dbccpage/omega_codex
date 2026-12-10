@@ -54,16 +54,15 @@ py -3.12 scripts/build_records.py --from-receipt records/check_execution_receipt
 py -3.12 8_checks.py --selftest
 py -3.12 7_paper_rewritten_checks.py
 lean 8_proofs.lean
-cargo run --offline --manifest-path ../../../../../code/rust/Cargo.toml -p engine_wdp --example validate_claim_dag -- records/claim_dag.json
 ```
 
 ## Rust replay
 
-The workspace member below runs the native calculations. Its README gives the Python comparison command and the pinned Lean toolchain. The packaging script builds a standalone archive with both reference implementations. [Rust replay and usage](../../../../../code/rust/sciences/physics/relativity/null_cone_replay/README.md)
+The paper-local package contains the reviewers’ native calculations and the monograph’s exact two-boundary comparison for equation (5.71). The archived claim-DAG check has its own [historical receipt](records/claim_dag_validation_receipt.json). [Native calculations](../rust/null_cone_replay/NATIVE_CALCULATIONS.md) · [Rust usage and attribution](../rust/null_cone_replay/README.md)
+
+From this review directory:
 
 ```sh
-cargo run --locked --manifest-path ../../../../../code/rust/Cargo.toml -p null-cone-replay
-python scripts/package_rust_replay.py null-cone-replay-0.2.3.zip
+cargo run --locked --manifest-path ../rust/Cargo.toml -p null-cone-replay
+python scripts/package_rust_replay.py null-cone-rust-companion.zip
 ```
-
-The library examples compute optical data, regulated spectra, local curvature contractions, free AdS thermal traces and Gaussian backreaction directly from physical inputs. [Run the calculations and inspect the checks](../../../../../code/rust/sciences/physics/relativity/null_cone_replay/NATIVE_CALCULATIONS.md)
