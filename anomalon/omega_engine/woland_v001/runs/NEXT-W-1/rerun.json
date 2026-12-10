@@ -1,0 +1,99 @@
+{
+  "origin_main": "986e183c7f154843f47fe0c490c44a709572578d",
+  "crate_blobs_match_origin_main": {
+    "screen.rs": "f7153f4c9cc2a819a62c84cd3743de0dd194c958",
+    "receipt.rs": "b0952fd247e7f7ab7572202539077f9e6a995adf"
+  },
+  "lean_blobs_match_origin_main": {
+    "ReflectedSlices.lean": "a3dbf38100d20c718e55aeb7a0131aad9abcce96",
+    "DeltaBandTransfer.lean": "f1a9563c95ea409c5876776fb6f1d265ba850c8f"
+  },
+  "binary_relative": "src/rust/omega_engine/woland_v001/target/debug/woland_v001.exe",
+  "binary_bytes": 688640,
+  "socket_opened": false,
+  "env_read": false,
+  "receipt_json_written": false,
+  "dag": {
+    "path": "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/_dag/derivations_dag.json",
+    "schema_version": "1.4.0",
+    "baseline_git_head": "375396f99ad9747978c1863a9ff5450151a46ef3",
+    "selected": "NEXT-W-1",
+    "selected_status": "OPEN",
+    "dependency_mode": "all",
+    "dependencies": {
+      "FOURIER-INDEX-GAP": "CERTIFIED",
+      "FOURIER-TRANSPORT": "ANALYTIC"
+    },
+    "next_ready_open_in_document_order": "NEXT-RAY-COVER"
+  },
+  "mine": {
+    "kept": 5,
+    "validated_trace_ids": [
+      "tr-openrouter-meta-muse-ember-1.1:free",
+      "tr-cohere-command-a-plus-05-2026",
+      "tr-cohere-north-mini-code-1.0",
+      "tr-openrouter-nvidia-nemotron-3.5-super-vl:free",
+      "tr-openrouter-nvidia-nemotron-3-ultra-550b-a55b:free"
+    ],
+    "traces_match_recorded": true,
+    "operads_match_recorded": true,
+    "operad_ids": [
+      "op_a755e66d44ad9dbb8302fab5161865f7262b671f6055e2d37eaead3ea241a18e",
+      "op_7b56f58e6743300c26d146e07aa6146a2fcd86c0c0670e7730bd64c7b68733b9",
+      "op_97f2f4a6ee01dd786c7ea39c686b3043efd36dfb513b732e8cd3356c50cad546"
+    ]
+  },
+  "as_recorded_sha256": {
+    "panel.jsonl": "97c6ca4dde97f1b07a33681027517aa9617f0231255891f3243b01feab2d7335",
+    "traces.json": "2e0b5e812dd1ac0fae7aedbe7cf5e19f8f6a5bae064820aa973241d93d31271f",
+    "operads.json": "a41cbb26fdb9cc4757d36c711e1492ef3aa8a77adede7caa3c2ab57c451c08e4"
+  },
+  "contract_probes": {
+    "receipt_null_input_sha256": {
+      "exit": 1,
+      "error": "property input_sha256 must be a string"
+    },
+    "receipt_empty_string_input_sha256": {
+      "exit": 0,
+      "ok": true
+    },
+    "receipt_empty_file_digest": {
+      "exit": 0,
+      "ok": true
+    },
+    "receipt_refusal_reason": {
+      "exit": 1,
+      "error": "extra property: refusal_reason"
+    },
+    "receipt_unchecked_candidate_sha256": {
+      "exit": 1,
+      "error": "extra property: unchecked_candidate_sha256"
+    },
+    "receipt_nonzero_cost": {
+      "exit": 1,
+      "error": "cost_usd must be integer 0"
+    },
+    "screen_never_a_seat": {
+      "witness_trace_id": "tr-openrouter-meta-muse-ember-1.1:free",
+      "exit": 0,
+      "status": "CANDIDATE",
+      "drop_reason": null,
+      "antibody_id": "ab_f571e810d0964f9ffcc49303117b878a87782e81a6575629a0a9925f0af99fb9"
+    },
+    "screen_absent_witness_then_clean_panel": {
+      "witness_trace_id": "tr-absent-from-panel",
+      "clean_panel_0": "tr-openrouter-meta-muse-ember-1.1:free",
+      "exit": 0,
+      "status": "CANDIDATE",
+      "drop_reason": "matched clean_panel[0]",
+      "antibody_id": "ab_475c761ea92e7f235f28e5a53108bd647ec13769fd450e2e61907bed2ced17bc"
+    },
+    "screen_projection_only_witness_present": {
+      "witness_trace_id": "tr-openrouter-meta-muse-ember-1.1:free",
+      "exit": 0,
+      "status": "CANDIDATE",
+      "drop_reason": null,
+      "antibody_id": "ab_d036af1830a063a93e221cf55377934b53dc9e1f1ba571609288e45ab24caecc"
+    }
+  }
+}

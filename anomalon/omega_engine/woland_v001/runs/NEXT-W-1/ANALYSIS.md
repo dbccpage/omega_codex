@@ -71,9 +71,46 @@ The corner exclusion on this reflected tile stands as written in the two Lean fi
 
 A later run pivots if a `CertifiedRay` for this tile appears in Lean, or if a vector in the corner box `[0, 1/64]^5` meets squared overlap `1/6` against column 1 inside the collar. A Proof-coloured trace with `supports_full_tile_cover` true would be a third pivot, and it would be a new operad only because the colour changed.
 
+## Re-run after the design merge
+
+`origin/main` is `986e183c7f154843f47fe0c490c44a709572578d`, the merge of the v001 design. The DAG file on that commit is still schema 1.4.0 with baseline `375396f99ad9747978c1863a9ff5450151a46ef3`. The first `OPEN` node whose `dependency_mode` is `all` and whose dependencies are closed is still `NEXT-W-1`. `FOURIER-INDEX-GAP` is `CERTIFIED`. `FOURIER-TRANSPORT` is `ANALYTIC`. The next ready `OPEN` node in document order is `NEXT-RAY-COVER`. This pass left that node alone.
+
+`ReflectedSlices.lean` blob `a3dbf38100d20c718e55aeb7a0131aad9abcce96` and `DeltaBandTransfer.lean` blob `f1a9563c95ea409c5876776fb6f1d265ba850c8f` match `origin/main`. The tile bounds, the collar, the corner exclusion, and the hypotheses on `slice_collar_no_four_mub_of_ray_cover` and `indexed_witness_of_deltaBandCoverCert` are the statements already quoted above.
+
+The process was the existing debug binary `woland_v001.exe` (688640 bytes). `screen.rs` blob `f7153f4c9cc2a819a62c84cd3743de0dd194c958` and `receipt.rs` blob `b0952fd247e7f7ab7572202539077f9e6a995adf` match `origin/main`. No provider was called. `.env` was not read. The `as-recorded/` hashes are unchanged. `rerun.json` stores the command results.
+
+Rebuilding traces from `panel.jsonl` with the schema gate kept the same five replies. `mine-operads` returned the three operad ids already in `operads.json`.
+
+The merged outline names receipt fields the crate command refuses. This pass sent synthetic bodies whose `command` is `contract-probe` and wrote no `receipt.json`.
+
+| probe | command result |
+| --- | --- |
+| JSON null `input_sha256` | `property input_sha256 must be a string` |
+| empty string `input_sha256` | exit 0, `ok` true |
+| empty-file digest `e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855` | exit 0, `ok` true |
+| extra key `refusal_reason` | `extra property: refusal_reason` |
+| extra key `unchecked_candidate_sha256` | `extra property: unchecked_candidate_sha256` |
+| `cost_usd` integer 1 | `cost_usd must be integer 0` |
+
+The outline says a missing or unreadable path stores JSON null, a readable empty file stores the empty-bytes digest together with `refusal_reason` `empty`, and an Integrate revision that Check never received is stored in `unchecked_candidate_sha256`. The command's key set ends at the twelve keys already on main.
+
+Screen probes used a trigger object and the excerpt `probe label`. The excerpt is a probe label. The seat transcripts stay in `panel.jsonl`.
+
+| probe | measured `drop_reason` |
+| --- | --- |
+| `{"kind":"field_equals","field":"seat","value":"NeverASeat"}` with witness `tr-openrouter-meta-muse-ember-1.1:free` and the five validated replies as the clean panel | JSON null. Status stayed `CANDIDATE`. Id `ab_f571e810d0964f9ffcc49303117b878a87782e81a6575629a0a9925f0af99fb9`. |
+| `projection_only` equals `true`, witness trace `tr-absent-from-panel`, same five replies as the clean panel | `matched clean_panel[0]`. That row is `tr-openrouter-meta-muse-ember-1.1:free`. Id `ab_475c761ea92e7f235f28e5a53108bd647ec13769fd450e2e61907bed2ced17bc`. |
+| `projection_only` equals `true`, witness the muse-ember trace, clean panel the other four validated replies | JSON null. Status stayed `CANDIDATE`. Id `ab_d036af1830a063a93e221cf55377934b53dc9e1f1ba571609288e45ab24caecc`. |
+
+The outline's first screen step names `drop_reason` `failing_witness_unmatched` when the trigger misses the response identified by `failing_witness.trace_id`. The `NeverASeat` trigger is the outline's example of that step. The command returned JSON null for it. The absent-witness probe returned `matched clean_panel[0]` for a trace id that was `tr-absent-from-panel`.
+
+`moment_only` is true only on the flint row. The schema gate kept that row out of the mined traces. `welch_k` on the seven JSON objects is `unset`. No antibody was promoted.
+
+`NEXT-W-1` stays `OPEN`. This re-run leaves `N(6) = 3` unstated.
+
 ## Claim boundary
 
-1. **Supports:** The DAG selection of `NEXT-W-1`, the corner-box statements named above, the conditional shape of `slice_collar_no_four_mub_of_ray_cover`, the extra hypotheses on `indexed_witness_of_deltaBandCoverCert`, and the three operad ids mined after schema validation.
-2. **Does not support:** A cover of `[0, 1]^5` on the reflected tile, an indexed gap for every omitted cross edge of that tile, a result for all 725 tiles, `N(6) = 3`, or an identification of which timeout belonged to which model beyond the request-list pairing.
-3. **Narrowest defensible claim:** On the files read here, the reflected-tile corner is excluded against column 1, the full-tile exact bridge still waits on `hroot`, `hray`, and `hclique`, and the indexed gap also waits on the quantitative certificate and the three margin inequalities.
-4. **Next test:** Construct those three witnesses for `sliceS` and `sliceHconj`, accept the 51-label reflected fixture, and reject a rehashed one-label cover whose graph still passes.
+1. **Supports:** The DAG selection of `NEXT-W-1` on `origin/main` `986e183c7f154843f47fe0c490c44a709572578d`, the corner-box statements named above, the conditional shape of `slice_collar_no_four_mub_of_ray_cover`, the extra hypotheses on `indexed_witness_of_deltaBandCoverCert`, the same three operad ids from a second offline `mine-operads`, and the receipt and screen command results in `rerun.json`.
+2. **Does not support:** A cover of `[0, 1]^5` on the reflected tile, an indexed gap for every omitted cross edge of that tile, a result for all 725 tiles, `N(6) = 3`, an identification of which timeout belonged to which model beyond the request-list pairing, or a sealed receipt for the earlier model calls. The measured screen drop reasons are the command's own strings. The outline's `failing_witness_unmatched` step is a separate sentence in the merged design.
+3. **Narrowest defensible claim:** On the files and the binary used here, the reflected-tile corner is excluded against column 1, the full-tile exact bridge still waits on `hroot`, `hray`, and `hclique`, the indexed gap also waits on the quantitative certificate and the three margin inequalities, and `mine-operads` returns the same three operad ids.
+4. **Next test:** Construct those three witnesses for `sliceS` and `sliceHconj`, accept the 51-label reflected fixture, and reject a rehashed one-label cover whose graph still passes. After the crate accepts the merged receipt keys and the failing-witness step, repeat the `NeverASeat` probe.
