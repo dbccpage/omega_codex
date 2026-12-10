@@ -56,6 +56,23 @@ lake env lean verification/RepairContracts.lean | python3 verification/check_rep
 lake env lean --run verification/ExportPassageCases.lean | python3 verification/check_passage_replays.py
 ```
 
+## Cosmos experiments
+
+The five Babel sources have 1,385 named source declarations and 5,264 compiled constants. All five are retired. The full crosswalk covers arithmetic, quotient and localization universal properties, reconstruction and finite readouts. Across the campaign 52 original Anomalon paths are retired and 647 remain. [Babel contracts](../verification/aleph_babel_contracts.tsv)
+
+| Experiment | Result under the stated terms |
+| --- | --- |
+| Feature acquisition | The policy sees reported residual pairs, offered features, prices and budget. On 48 held-out tasks the witnessed policy matched exhaustive minimum plans and ties, evaluating 128 subsets against 1,820. Greedy evaluated 387, missed a feasible budget and paid above minimum on two repairs. |
+| Minimum cost | At the original two-item/arities-at-most-two bounds the preserved executable gives three L classes and five F classes. The unrestricted proofs apply to the declared grammar. An explicit acquisition schedule costs four with local minima and three with a globally optimal shared instrument. |
+| Finite report encoding and task-bound replay | On 48 held-out tables, canonical equality frames used 5,436 bytes and literal frames 13,563. For exact values the selected frames used 9,439 bytes, with losses on some inputs. Proof and replay evidence adds its own cost. The independent checkers agreed on 3,396 typed trace cases and 467 remaining pairs across 107 policy prefixes. |
+| Dynamics | A weak simulation can write its state into an unobserved budget. The native observation is constant on the relevant cycle. An admitted reversible visible bit produces a faithful toggle with explicit old-state projection. |
+| Finite quantum and topology | For two rational preparations the Z report is (½, ½) while X yields 1 or 0. Both dephased preparations yield ½ on X. A classical two-box model shares the coarse-report obstruction. The torus needs exactly two charged binary readings to distinguish its four closed classes. All 256 edge records were replayed. |
+| Geometry and transport | Equal Regge zone totals preserve every zone variation while local deficit lists can differ. Three reported integer translations admit compatible origins exactly when their cycle fixes every reading. Tagged presentation transport preserves witnessed paths, including its automorphisms. |
+
+The common obstruction theorem explains failed decoding in these examples. The operations, measurement prices, rational matrices and evolution laws are supplied. Held-out subset counts and exact finite costs answer the stated tasks. They give no general search-speed or physical-selection theorem.
+
+Run the physics, geometry and clock examples from `fm/lean` with `lake env lean --run verification/RunCosmosExperiments.lean | python3 verification/check_cosmos_experiments.py`. The grouped build is `lake build Aleph`. From the repository root, `python3 fm/replay_aleph_genesis_minima.py` reconstructs the original bounded minimum certificates. The exact wire protocol and mutation entry points are in [task-bound replay](../verification/task-bound-replay.md).
+
 ## Historical Wave 1 handoff
 
 The following records the published Wave 1 slice and its implementation session.

@@ -801,6 +801,7 @@ roots = [
   "LocalReuse",
   "RetentionAndRefusal",
   "ReportDescent",
+  "FamilyClosureNaturality",
 ]
 
 [[lean_lib]]
@@ -887,6 +888,9 @@ roots = [
   "Reasoning.ReportClosure",
   "WitnessedDifference.TseitinParity",
   "WitnessedDifference.CancellationCertificate",
+  "WitnessedDifference.SimulationCycleCollapse",
+  "WitnessedDifference.PresentationIdentity",
+  "WitnessedDifference.WitnessedIdentityGroupoid",
 ]
 
 [[lean_lib]]
@@ -1010,3 +1014,18 @@ roots = [
   "Derivation.Represented",
   "Derivation.SeparationCapacity",
 ]
+
+[[lean_lib]]
+name = "NativePassageSources"
+srcDir = "."
+roots = ["Archive.Path", "Archive.Passage"]
+
+[[lean_lib]]
+name = "AlephQubitMatrixSource"
+srcDir = "Sciences/Physics/Quantum"
+roots = ["FiniteQM"]
+
+[[lean_lib]]
+name = "AlephReggeSource"
+srcDir = "Sciences/Physics/Relativity"
+roots = ["BoxReggeAction"]
