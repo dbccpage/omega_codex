@@ -1,10 +1,24 @@
 # Aleph campaign record
 
-Wave 0 record and Wave 1 status. Outcome: partial. Wave 1 is in the working tree, the review items on that core are fixed there, and the Aleph aggregate built. Later waves are queued. This is not a completed baseline edition.
+## Wave 2 naming migration
 
-## Current handoff
+The implementation starts at `9e03f5c3cdef0d5191edcbe3ee17a4a6f7f5e20e`. Its Aleph and Anomalon trees have the same Git objects as the reviewed `62385639f9391f9ec8278657e7e530770efa6e07`.
 
-This section is the resumption point for the published Wave 1 slice. The implementation-session account below stays as history. Do not follow it into another checkout.
+The 43 original Aleph modules now have 41 source owners. Forty-one files moved to flat five-field addresses. The aggregate imports Relation directly in place of the empty Mark redirect. Mark now owns the two empty-report theorems in `Aleph.EmptyCarrier`. The old and new file paths, semantic namespace changes and original blobs are recorded in [the ledger](LEDGER.tsv). The arithmetic and Boolean-difference declarations from the old shared Ladder namespace are assigned by source.
+
+The source census can be reproduced from the repository root.
+
+```sh
+git ls-tree -r 9e03f5c3cd fm/lean/AnomalonCosmos | awk '/\.lean$/ { n++; blobs[$3]=1 } END { print n, length(blobs) }'
+```
+
+The result is **699 paths and 698 distinct Lean blobs**. The five Babel sources are included. The historical Wave 1 table below records the 405 paths counted in that checkout. The original `aleph_001.lean` ledger row is partial because the existing restatements cover selected theorems.
+
+Lean 4.33.0 (compiler commit `d8b18978322de05a8f3dba51ef03cf5461676c17`) compiled the first quoted dotted import in a fresh package. From a clean worktree, `lake build Aleph` in `fm/lean` completed 44 jobs. `lake lean nf/NormalFormsCore.lean` succeeded and reported no axioms for its four printed theorems. The normal-forms consumer continues to use the public Obstruction and Refinement declarations.
+
+## Historical Wave 1 handoff
+
+The following records the published Wave 1 slice and its implementation session.
 
 - Pull request: `https://github.com/dbccpage/omega_codex/pull/1183`
 - Branch: `feat/aleph-mark-relation-core`
@@ -152,7 +166,7 @@ Queried. Not updated, not pushed, and not merged.
 
 ## Session resume, historical
 
-Superseded by Current handoff. Kept as the instruction written during the implementation session.
+Superseded by the Wave 2 handoff. Kept as the instruction written during the implementation session.
 
 Stay on `chore/anomalon-moscow-woland-cleanup`. This pass recorded the Wave 1 review and did not start Wave 2. The next mathematical slice is Wave 2: presentations, S(n), MSS, and an attained extension minimum with its comparison class and cost. The declared carrier table is not a derived tower.
 
