@@ -12,7 +12,7 @@ The preserved [Sun draft](../lean4/SunTheorem82.lean) contains intermediate lemm
 
 ## Proof obligations and prompts
 
-The active [program DAG](../derivations_dag.json) records these nodes, terms and proof dependencies. The existing local cover route has its own obligations.
+The active [program DAG](../_dag/derivations_dag.json) records these nodes, terms and proof dependencies. The existing local cover route has its own obligations.
 
 | Node | Task |
 | --- | --- |

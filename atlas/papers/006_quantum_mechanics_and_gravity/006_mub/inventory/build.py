@@ -280,9 +280,10 @@ def rust_and_dag(revision):
     dest = ROOT / PROJECT / "inventory"
     save(dest, "rust.tsv", tsv(("path", "selection", "first_topic_line", "matched_term", "version", "sha256",
                                 "explicit_node_and_artifact_field", "review_mentions_by_unique_basename"), rows))
-    save(dest, "dag_nodes.tsv", tsv(("id", "bucket", "recorded_status", "title", "holds_on", "explicit_rust_paths",
-                                     "existing_doc_refs"), sorted(subjects)))
-    save(dest, "dag_evidence.tsv", tsv(("path", "git_blob", "ids_printed_in_file"), evidence))
+    dag_dir = ROOT / PROJECT / "_dag"
+    save(dag_dir, "dag_nodes.tsv", tsv(("id", "bucket", "recorded_status", "title", "holds_on", "explicit_rust_paths",
+                                        "existing_doc_refs"), sorted(subjects)))
+    save(dag_dir, "dag_evidence.tsv", tsv(("path", "git_blob", "ids_printed_in_file"), evidence))
     return len(rust), len(rows), sum(bool(direct[p]) for p in selected), len(subjects), len(evidence)
 
 

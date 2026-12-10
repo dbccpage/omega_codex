@@ -19,7 +19,7 @@
   "related_dags": [
     "experiments/product_paper_ripper/mub6_classification/2_dag.json",
     "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/mub6_roadmap.md",
-    "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/dag_nodes.tsv"
+    "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/_dag/dag_nodes.tsv"
   ],
   "nodes": [
     {
@@ -1973,7 +1973,7 @@
         "Q6-REDUCE"
       ],
       "evidence_paths": [
-        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/docs/sun_2610.12180v1.pdf",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/sun_2610.12180v1.pdf",
         "fm/lean/Math/MUB/QuantGapTriples.lean"
       ],
       "source_interfaces": [
@@ -2087,7 +2087,7 @@
       ],
       "boundary": "Forces ROUTE-POLYNOMIAL-GAP SoS/Positivstellensatz formulations to use degree >= 6, projector-space coordinates, or exact symmetry reductions.",
       "evidence_paths": [
-        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/docs/literature/2025-12-08_to_2026-12-08/arxiv-2606.13903.pdf",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/arxiv-2606.13903.pdf",
         "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/docs/literature_year_2025-12-08_to_2026-12-08.md"
       ]
     },
@@ -2275,7 +2275,7 @@
         "DAG-08"
       ],
       "evidence_paths": [
-        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/docs/literature/2025-12-08_to_2026-12-08/no-szollosi-quadruplet-zenodo-23051062.pdf",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/no-szollosi-quadruplet-zenodo-23051062.pdf",
         "code/rust/math/mub/src/n6_cover.rs"
       ]
     },
@@ -2302,7 +2302,7 @@
       "evidence_paths": [
         "fm/lean/Math/MUB/Conjecture2GeneralMechanization.lean",
         "fm/lean/Math/MUB/TargetG1OrbitExhaustiveness.lean",
-        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/docs/literature/2025-12-08_to_2026-12-08/no-szollosi-quadruplet-zenodo-23051062.pdf"
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/no-szollosi-quadruplet-zenodo-23051062.pdf"
       ]
     },
     {
@@ -2320,7 +2320,7 @@
         "DAG-06"
       ],
       "evidence_paths": [
-        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/docs/literature/2025-12-08_to_2026-12-08/jaswal-triplets-zenodo-23991331.pdf"
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/jaswal-triplets-zenodo-23991331.pdf"
       ]
     },
     {
@@ -2340,8 +2340,8 @@
         "DAG-08"
       ],
       "evidence_paths": [
-        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/docs/literature/2025-12-08_to_2026-12-08/openai-maximum-number-mub-dimension-six.pdf",
-        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/docs/literature/2025-12-08_to_2026-12-08/jaswal-excluding-four-zenodo-23533384.pdf"
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/openai-maximum-number-mub-dimension-six.pdf",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/jaswal-excluding-four-zenodo-23533384.pdf"
       ]
     },
     {
@@ -2366,8 +2366,8 @@
         "RAY-REFINED-MIN"
       ],
       "evidence_paths": [
-        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/docs/literature/2025-12-08_to_2026-12-08/openai-maximum-number-mub-dimension-six.pdf",
-        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/docs/literature/2025-12-08_to_2026-12-08/jaswal-excluding-four-zenodo-23533384.pdf"
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/openai-maximum-number-mub-dimension-six.pdf",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/jaswal-excluding-four-zenodo-23533384.pdf"
       ]
     },
     {
@@ -2387,8 +2387,8 @@
         "OAI-EXACT-QUARTET-EXCLUSION"
       ],
       "evidence_paths": [
-        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/docs/literature/2025-12-08_to_2026-12-08/openai-maximum-number-mub-dimension-six.pdf",
-        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/docs/literature/2025-12-08_to_2026-12-08/jaswal-excluding-four-zenodo-23533384.pdf"
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/openai-maximum-number-mub-dimension-six.pdf",
+        "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/jaswal-excluding-four-zenodo-23533384.pdf"
       ]
     }
   ],
@@ -2459,6 +2459,8 @@
   "superseded_edition": {
     "path": "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub_derivations_dag.json",
     "schema_version": "1.0.0",
+    "authority_effect": "None",
+    "program": "atlas/papers/006_quantum_mechanics_and_gravity/006_mub",
     "baseline_git_head": "436db19bbf4a61ff4bef50d4aeebfa0d5f2f43ed",
     "target_question": "Establish N(6) = 3 (equivalently N(6) < 4 given certified N(6) >= 3) and extract atlas/papers/006_quantum_mechanics_and_gravity/006_mub as a standalone Apache-2.0 / CC BY 4.0 dual-language (Rust + Python + Lean 4) repository.",
     "merged_prs": [
@@ -2470,6 +2472,11 @@
       903,
       943,
       945
+    ],
+    "related_dags": [
+      "experiments/product_paper_ripper/mub6_classification/2_dag.json",
+      "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/mub6_roadmap.md",
+      "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/_dag/dag_nodes.tsv"
     ],
     "disposition": "Every node of the earlier edition keeps its ID in nodes, and the current entries govern. Status and dependency changes are listed below. The earlier titles, terms and evidence paths are kept verbatim in nodes here. Those evidence paths use retired prefixes (fm/lean/MUB/ and code/rust/math/mub/<file>.rs). They are history, not checked evidence.",
     "changes": [
