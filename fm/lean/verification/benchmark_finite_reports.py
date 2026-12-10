@@ -96,6 +96,11 @@ def invoke(command, payload):
     return json.loads(result.stdout)
 
 
+def require(condition, message):
+    if not condition:
+        raise ValueError(message)
+
+
 def expect(error, function, *args):
     try:
         function(*args)
@@ -138,16 +143,21 @@ def controls():
             for control in [[], [[0, 7]], [[(1 << 64) - 1, (1 << 64) - 1]],
                             [[0, 1 << 53], [1, (1 << 53) + 1]], rows, rows[::-1]]:
                 result = decode(encode(control, task, method))
-                assert result.labels == normalize(control)
-                assert result.sources == [r[0] for r in control]
+                require(result.labels == normalize(control),
+                        "control changed the class sequence")
+                require(result.sources == [r[0] for r in control],
+                        "control changed the source enumeration")
                 if task == "exact":
-                    assert result.values == [r[1] for r in control]
+                    require(result.values == [r[1] for r in control],
+                            "control changed an exact value")
     frame = decode(literal)
     for i in [-1, True, 3]:
         expect(InvalidInput, frame.same, 0, i)
     expect(Unsupported, frame.value, 0)
-    assert encode([[0, 7]], "equality", "packed") == encode([[0, 8]], "equality", "packed")
-    assert encode([[0, 7]], "exact", "packed") != encode([[0, 8]], "exact", "packed")
+    require(encode([[0, 7]], "equality", "packed") == encode([[0, 8]], "equality", "packed"),
+            "singleton relabeling changed the equality bytes")
+    require(encode([[0, 7]], "exact", "packed") != encode([[0, 8]], "exact", "packed"),
+            "singleton relabeling lost an exact value")
     return packet, list(frames)
 
 
@@ -166,8 +176,10 @@ def small_wire_domain():
                         counts["invalid_encodings_refused"] += 1
                     else:
                         frame = decode(encode(rows, task, method))
-                        assert frame.labels == expected and frame.sources == [s for s, _ in rows]
-                        assert frame.values == ([v for _, v in rows] if task == "exact" else None)
+                        require(frame.labels == expected and frame.sources == [s for s, _ in rows],
+                                "small-domain reconstruction changed a class or source")
+                        require(frame.values == ([v for _, v in rows] if task == "exact" else None),
+                                "small-domain reconstruction changed the permitted value readout")
                         counts["round_trips"] += 1
     return counts
 
@@ -203,15 +215,20 @@ def rust_replay(rust, samples, packet):
         expected.append({"status": "InvalidInput"})
     payload = {"format": READOUT_FORMAT, "requests": requests}
     result = invoke(rust, payload)
-    assert result == {"status": "Verified", "answers": expected}
+    require(result == {"status": "Verified", "answers": expected},
+            "Rust witnesses, certificate verdicts or statement identities disagree with the original rows")
     calibration = {"rows": [[0, 7]], "certificate": [0], "need": [7]}
     changed = {"rows": [[0, 8]], "certificate": [0], "need": [7]}
     message = invoke(rust, {"format": READOUT_FORMAT, "requests": [calibration, changed]})
     first, second = message["answers"]
-    assert first["raw"] == second["raw"] == []
-    assert first["request_sha256"] != second["request_sha256"]
-    assert invoke(rust, {"format": "unknown", "requests": []}) == {"status": "Unsupported"}
-    assert invoke(rust, {"format": READOUT_FORMAT, "requests": None}) == {"status": "InvalidInput"}
+    require(first["raw"] == second["raw"] == [],
+            "singleton calibration produced a witnessed pair")
+    require(first["request_sha256"] != second["request_sha256"],
+            "one stored receipt covers two distinct reports")
+    require(invoke(rust, {"format": "unknown", "requests": []}) == {"status": "Unsupported"},
+            "unknown readout format has the wrong verdict")
+    require(invoke(rust, {"format": READOUT_FORMAT, "requests": None}) == {"status": "InvalidInput"},
+            "malformed readout envelope has the wrong verdict")
     return {"requests": len(requests), "well_typed_mathematical_witnesses":
             sum(len(r.get("raw", [])) for r in expected),
             "compact_request_bytes": len(json.dumps(payload, separators=(",", ":")).encode()),
@@ -288,7 +305,8 @@ def score(selection, lean, rust, timing):
     extremes = [[0, 1 << 53], [1, (1 << 53) + 1], [2, (1 << 64) - 1], [0, 1 << 53]]
     rows_batch = [rows for _, rows in samples] + controls_rows + [extremes]
     native = invoke(lean, rows_batch)
-    assert native == [normalize(rows) for rows in rows_batch]
+    require(native == [normalize(rows) for rows in rows_batch],
+            "native Lean words disagree with last-occurrence reconstruction")
     rust_checks = rust_replay(rust, samples + [("u64-boundaries", extremes)], packet)
     report = {"held_out_digest": digest(samples), "rows": sum(len(rows) for _, rows in samples),
               "samples": len(samples), "native_tables": len(native), "native_accepted": sum(word is not None for word in native),
@@ -312,12 +330,15 @@ def score(selection, lean, rust, timing):
             for method in METHODS:
                 data = encode(rows, task, method)
                 frame = decode(data)
-                assert frame.sources == sources and frame.labels == expected
+                require(frame.sources == sources and frame.labels == expected,
+                        "held-out frame changed its source enumeration or label word")
                 for i, j in combinations(range(len(rows)), 2):
-                    assert frame.same(i, j) == (values[i] == values[j])
+                    require(frame.same(i, j) == (values[i] == values[j]),
+                            "held-out frame changed a pairwise equality")
                     comparisons += 1
                 if task == "exact":
-                    assert [frame.value(i) for i in range(len(rows))] == values
+                    require([frame.value(i) for i in range(len(rows))] == values,
+                            "held-out frame changed an exact readout")
                 else:
                     expect(Unsupported, frame.value, len(rows) - 1)
                 sizes[method] = len(data)
