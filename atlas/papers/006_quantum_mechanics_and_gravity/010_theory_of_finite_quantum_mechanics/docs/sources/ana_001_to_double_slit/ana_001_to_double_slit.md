@@ -7,7 +7,7 @@ This is a reading line over the folder's double-slit notes. It is separate from 
 
 ## Start
 
-The shared U0 comparison is the pair of maps D: X → X → R and Z: R → Prop in [virtual work from primitive difference](../ana_001_to_dynamics/virtual_work_from_difference.md). N(x, y) := Z(D(x, y)) is the zero test. The double-slit notes do not derive the screen rule from that pair.
+The shared U0 comparison is the pair of maps D: X → X → R and Z: R → Prop in [virtual work from primitive difference](../../../../../../../experiments/ana_001_to_dynamics/virtual_work_from_difference.md). N(x, y) := Z(D(x, y)) is the zero test. The double-slit notes do not derive the screen rule from that pair.
 
 [The research receipt](../ana_001_to_double_slit/double_slit_research_receipt.md) states the imports the public note relies on: complex amplitudes, the squared-size rule, the tensor-product combined state, and the partial trace. The receipt's residual obligation is that the paper can report what that formalism predicts and cannot claim that any of it follows from primitive difference. No audited source in the receipt bridges a report-fiber criterion to physical decoherence, so the public note keeps that idea as plain-language bookkeeping.
 
@@ -69,7 +69,7 @@ The public note's three non-establishments stand: consciousness, simulation, and
 
 ## Sources
 
-- [virtual_work_from_difference.md](../ana_001_to_dynamics/virtual_work_from_difference.md), U0 comparison
+- [virtual_work_from_difference.md](../../../../../../../experiments/ana_001_to_dynamics/virtual_work_from_difference.md), U0 comparison
 - [double_slit_measurement_and_interpretation.md](../ana_001_to_double_slit/double_slit_measurement_and_interpretation.md)
 - [double_slit_research_receipt.md](../ana_001_to_double_slit/double_slit_research_receipt.md)
 - [everett/README.md](../ana_001_to_everettian_qm/README.md), status of the computational checks
