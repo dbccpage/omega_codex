@@ -6,16 +6,9 @@ benchmarks topological braiding parity defect solvability against dense Hilbert 
 and certifies F2 rank stability under AuthorityEffect = None.
 """
 
-import sys
 import time
-from pathlib import Path
 from typing import Dict, List, Tuple, Any
 import numpy as np
-
-# Ensure omega_engine_majorana is in sys.path
-majorana_dir = Path(__file__).resolve().parents[1]
-if str(majorana_dir) not in sys.path:
-    sys.path.insert(0, str(majorana_dir))
 
 from omega_engine_majorana.core.gf2_matrix import GF2Matrix
 

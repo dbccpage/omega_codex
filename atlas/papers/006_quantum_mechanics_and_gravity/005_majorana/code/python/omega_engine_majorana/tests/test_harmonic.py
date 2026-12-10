@@ -312,3 +312,15 @@ def test_lp_dual_certifies_beyond_budget() -> None:
         receipt.primal_omega,
     )
     assert not bad_ok
+
+
+def test_lp_cut_cannot_truncate_a_fraction_to_a_bit():
+    from fractions import Fraction
+    from omega_engine_majorana.engines.harmonic import verify_phi1_lp_dual_witness
+    from omega_engine_majorana.core.gf2_matrix import GF2Matrix
+
+    def verify(cut):
+        return verify_phi1_lp_dual_witness(GF2Matrix([[0]]), [1], [cut], [Fraction(1)], [Fraction(1)])[0]
+
+    assert verify([1])
+    assert not verify([Fraction(3, 2)])

@@ -48,3 +48,38 @@ class TestGraphComplex(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_adapter_counts_incidences_mod_two_and_keeps_empty_faces():
+    from omega_engine_majorana.adapters.graph_to_complex import GraphToComplexAdapter
+
+    pair = GraphToComplexAdapter(["u", "v"], [(0, 1)], [])
+    assert pair.D1.shape() == (0, 1)
+    assert pair.create_carrier([1]).C2_dim == 0
+    folded = GraphToComplexAdapter(["u"], [(0, 0)], [[0, 0]])
+    assert folded.D0.data == folded.D1.data == [[0]]
+
+
+def test_missing_or_malformed_trace_cannot_certify_a_zero_record():
+    from omega_engine_majorana.engines.trace import process_trace
+
+    base = {"declared_parity_checks": [[0, 1], [1, 2]], "shots": [0, 0]}
+    assert process_trace(base)["terminal_status"] == "Exact"
+    for patch in ({"shots": []}, {"shots": [0]}, {"shots": [0, 2]}, {"shot_checks": [0]},
+                  {"shot_checks": [0, 2]}, {"readout_policy": "unknown"},
+                  {"readout_policy": "declared_window"}, {"declared_window": [1, 1]},
+                  {"declared_window": [0, 3]}, {"readout_policy": "threshold", "threshold": 2}):
+        assert process_trace(base | patch)["terminal_status"] == "RepresentationInvalid", patch
+
+def test_chain_and_graph_adapter_agree_on_a_retraced_edge():
+    from omega_engine_majorana.adapters.graph_to_complex import GraphToComplexAdapter
+    from omega_engine_majorana.arithmos.linear_algebra.proof import ProvenanceKind, TheoremId, TheoremProvenance
+    from omega_engine_majorana.complexes.chain_complex import GF2ChainComplex
+    from omega_engine_majorana.complexes.finite_directed_graph import DirectedGraphBuilder
+
+    origin = TheoremProvenance(kind=ProvenanceKind.FOUNDATION, theorem_id=TheoremId("folded-face"))
+    graph = DirectedGraphBuilder.from_named(nodes=["u", "v"], named_edges=[("u", "v")], provenance=origin)
+    chain = GF2ChainComplex(graph, ((0, 0),)).to_cochain()
+    adapter = GraphToComplexAdapter.from_finite_directed_graph(graph, [[0, 0]])
+    assert chain.d0.data == adapter.D0.data
+    assert chain.d1.data == adapter.D1.data == [[0]]

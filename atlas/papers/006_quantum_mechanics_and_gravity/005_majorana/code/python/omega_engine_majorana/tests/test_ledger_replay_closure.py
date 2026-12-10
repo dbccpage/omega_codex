@@ -22,6 +22,8 @@ import pytest
 
 from omega_engine_majorana.certificates.ledger import (
     classified_ledger_row,
+    ledger_row,
+    verify_ledger,
     verify_classified_ledger,
     write_classified_ledger,
 )
@@ -119,3 +121,30 @@ def test_committed_report_certificates_replay() -> None:
         replayed += 1
 
     assert replayed > 0, "no committed certificate row was replayable"
+
+
+@pytest.mark.parametrize(("make_row", "verify"), [
+    (ledger_row, verify_ledger),
+    (classified_ledger_row, verify_classified_ledger),
+])
+def test_replay_rejects_missing_null_unknown_fields_and_type_substitution(tmp_path, make_row, verify):
+    path = tmp_path / "ledger.jsonl"
+    original = make_row(D0, D1, RESIDUAL)
+    for key, value in [("reason", "altered"), ("C1_dim", 3.0),
+                       ("residual", [True, 1, 0]), ("unbound", None)]:
+        write_classified_ledger(path, [dict(original, **{key: value})])
+        assert not verify(path)["verified"], key
+    del original["normal_form"]  # The field is required even when its value would be null.
+    write_classified_ledger(path, [original])
+    assert not verify(path)["verified"]
+
+
+@pytest.mark.parametrize("verify", [verify_ledger, verify_classified_ledger])
+def test_empty_or_unreadable_certificate_cannot_verify(tmp_path, verify):
+    path = tmp_path / "ledger.jsonl"
+    path.write_text("\n", encoding="utf-8")
+    assert not verify(path)["verified"]
+    path.write_text('null\n{"residual": [], "residual": []}\n{\n', encoding="utf-8")
+    result = verify(path)
+    assert not result["verified"] and result["checked"] == 3
+    assert [failure["line"] for failure in result["failures"]] == [1, 2, 3]

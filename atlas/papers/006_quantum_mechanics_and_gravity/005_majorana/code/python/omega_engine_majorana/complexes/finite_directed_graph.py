@@ -192,13 +192,11 @@ def _require_mapping(value: object, field: str) -> Mapping[str, object]:
 # Provenance and witness.
 # ---------------------------------------------------------------------------
 
-try:
-    from arithmos.linear_algebra.proof import TheoremProvenance, TheoremId, CertificateId, ReplayHash, BoundaryId, ReviewerId
-except ImportError:
-    try:
-        from omega_engine_majorana.arithmos.linear_algebra.proof import TheoremProvenance, TheoremId, CertificateId, ReplayHash, BoundaryId, ReviewerId
-    except ImportError:
-        from omega_runtime.arithmos.linear_algebra.proof import TheoremProvenance, TheoremId, CertificateId, ReplayHash, BoundaryId, ReviewerId
+from omega_engine_majorana.arithmos.linear_algebra.proof import (
+    BoundaryId, CertificateId, ProvenanceKind, ReplayHash, ReviewerId,
+    TheoremBoundaryRisk, TheoremId, TheoremProvenance,
+)
+
 
 @dataclass(frozen=True)
 class DirectedGraphWitness:
@@ -438,13 +436,6 @@ class FiniteDirectedGraph:
 
         # In this POC, we reconstruct provenance from dict fields.
         # This is a bit simplified compared to the full proof.py logic.
-        try:
-            from arithmos.linear_algebra.proof import ProvenanceKind, TheoremBoundaryRisk
-        except ImportError:
-            try:
-                from omega_engine_majorana.arithmos.linear_algebra.proof import ProvenanceKind, TheoremBoundaryRisk
-            except ImportError:
-                from omega_runtime.arithmos.linear_algebra.proof import ProvenanceKind, TheoremBoundaryRisk
         # Provenance: require explicit, well-typed fields; do not fabricate defaults.
         kind_raw = provenance_payload.get("kind")
         if not isinstance(kind_raw, str):

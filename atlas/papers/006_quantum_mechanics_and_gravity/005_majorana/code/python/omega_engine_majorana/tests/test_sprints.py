@@ -1,114 +1,9 @@
 # SPDX-License-Identifier: Apache-2.0
 # Copyright 2026 Jeremy H. Carroll
 
-import os
-import sys
 import unittest
-from enum import Enum
-from types import ModuleType
+
 from omega_engine_majorana.core.gf2_matrix import GF2Matrix
-
-# Create module objects first
-basic_matrix_mod = ModuleType("omega_runtime.arithmos.linear_algebra.basic_matrix")
-proof_mod = ModuleType("omega_runtime.arithmos.linear_algebra.proof")
-
-# Inject mock packages/modules to satisfy omega_runtime imports in arithmos homology
-sys.modules["omega_runtime"] = ModuleType("omega_runtime")
-sys.modules["omega_runtime"].__path__ = []
-
-sys.modules["omega_runtime.arithmos"] = ModuleType("omega_runtime.arithmos")
-sys.modules["omega_runtime.arithmos"].__path__ = []
-
-sys.modules["omega_runtime.arithmos.linear_algebra"] = ModuleType("omega_runtime.arithmos.linear_algebra")
-sys.modules["omega_runtime.arithmos.linear_algebra"].__path__ = []
-sys.modules["omega_runtime.arithmos.linear_algebra.basic_matrix"] = basic_matrix_mod
-sys.modules["omega_runtime.arithmos.linear_algebra.proof"] = proof_mod
-
-# Resolve local paths to self-contained module files
-_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-if _root not in sys.path:
-    sys.path.insert(0, _root)
-
-
-# Dynamically execute basic_matrix.py to populate mock basic_matrix_mod
-_basic_matrix_path = os.path.join(_root, "core", "basic_matrix.py")
-with open(_basic_matrix_path, "r", encoding="utf-8") as _f:
-    _basic_matrix_code = _f.read()
-
-class MatrixError(Exception):
-    pass
-
-setattr(basic_matrix_mod, "MatrixError", MatrixError)
-exec(_basic_matrix_code, basic_matrix_mod.__dict__)
-
-# Pre-define mock proof structures to satisfy finite_directed_graph.py self-imports during execution
-class ProvenanceKind(Enum):
-    FOUNDATION = "FOUNDATION"
-    LEMMA = "LEMMA"
-    COROLLARY = "COROLLARY"
-    CONJECTURE = "CONJECTURE"
-
-class TheoremBoundaryRisk(str):
-    pass
-
-class TheoremProvenance:
-    def __init__(self, kind, theorem_id, certificate_id=None, replay_hash=None, boundary_id=None, reviewer=None, risk=None):
-        self.kind = kind
-        self.theorem_id = theorem_id
-        self.certificate_id = certificate_id
-        self.replay_hash = replay_hash
-        self.boundary_id = boundary_id
-        self.reviewer = reviewer
-        self.risk = risk
-
-    def to_dict(self):
-        res = {
-            "kind": self.kind.value if isinstance(self.kind, Enum) else str(self.kind),
-            "theorem_id": str(self.theorem_id)
-        }
-        if self.certificate_id is not None:
-            res["certificate_id"] = str(self.certificate_id)
-        if self.replay_hash is not None:
-            res["replay_hash"] = self.replay_hash.hex() if isinstance(self.replay_hash, bytes) else str(self.replay_hash)
-        if self.boundary_id is not None:
-            res["boundary_id"] = str(self.boundary_id)
-        if self.reviewer is not None:
-            res["reviewer"] = str(self.reviewer)
-        if self.risk is not None:
-            res["risk"] = self.risk.value if isinstance(self.risk, Enum) else str(self.risk)
-        return res
-
-class TheoremId(str):
-    pass
-
-class CertificateId(str):
-    pass
-
-class ReplayHash(bytes):
-    pass
-
-class BoundaryId(str):
-    pass
-
-class ReviewerId(str):
-    pass
-
-setattr(proof_mod, "TheoremProvenance", TheoremProvenance)
-setattr(proof_mod, "TheoremId", TheoremId)
-setattr(proof_mod, "CertificateId", CertificateId)
-setattr(proof_mod, "ReplayHash", ReplayHash)
-setattr(proof_mod, "BoundaryId", BoundaryId)
-setattr(proof_mod, "ReviewerId", ReviewerId)
-setattr(proof_mod, "ProvenanceKind", ProvenanceKind)
-setattr(proof_mod, "TheoremBoundaryRisk", TheoremBoundaryRisk)
-
-# Dynamically execute finite_directed_graph.py to populate mock proof_mod
-_graph_path = os.path.join(_root, "complexes", "finite_directed_graph.py")
-with open(_graph_path, "r", encoding="utf-8") as _f:
-    _graph_code = _f.read()
-
-exec(_graph_code, proof_mod.__dict__)
-
 
 
 class TestSprintFeatures(unittest.TestCase):
@@ -234,7 +129,7 @@ class TestSprintFeatures(unittest.TestCase):
         self.assertEqual(res["q1_norm"], 1)
 
     def test_ambiguity_demo(self):
-        from demos.ambiguity_demo import run_ambiguity_demo
+        from omega_engine_majorana.demos.ambiguity_demo import run_ambiguity_demo
         res = run_ambiguity_demo()
         self.assertEqual(res["topological_carrier"]["terminal_status"], "ClosedResidual")
         self.assertEqual(res["trivial_carrier"]["terminal_status"], "Exact")
@@ -242,14 +137,14 @@ class TestSprintFeatures(unittest.TestCase):
         self.assertEqual(res["trivial_carrier"]["q1_norm"], "0")
 
     def test_tgp_demo(self):
-        from demos.tgp_demo import run_tgp_demo
+        from omega_engine_majorana.demos.tgp_demo import run_tgp_demo
         res = run_tgp_demo()
         self.assertEqual(res["parameter_t_window_A"]["terminal_status"], "Exact")
         self.assertEqual(res["parameter_t_window_B"]["terminal_status"], "OpenObstruction")
         self.assertEqual(res["transport_status"], "SilentMutationDetected")
 
     def test_gallery_demo(self):
-        from demos.gallery_demo import run_gallery_demo
+        from omega_engine_majorana.demos.gallery_demo import run_gallery_demo
         res = run_gallery_demo()
         self.assertEqual(len(res), 5)
         for name in ("line_wire", "t_junction", "measurement_loop", "two_island_parity_box", "braid_like_square_move"):
@@ -257,7 +152,7 @@ class TestSprintFeatures(unittest.TestCase):
             self.assertTrue(res[name]["D1_D0_exact_validation"])
 
     def test_ising_demo(self):
-        from demos.ising_demo import run_ising_demo
+        from omega_engine_majorana.demos.ising_demo import run_ising_demo
         res = run_ising_demo()
         self.assertTrue(res["fusion_associativity"])
         self.assertTrue(res["ising_braid_relation"])

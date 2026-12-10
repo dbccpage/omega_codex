@@ -42,3 +42,15 @@ def test_zero_face_exact_residual_still_classifies_exact() -> None:
     # d0 * (1,0) = (1,1): an exact residual.
     result = classify(D0, D1_ZERO, [1, 1])
     assert result["terminal_status"] == "Exact", result
+
+def test_homology_reporter_retains_faceless_ambient_space_and_checks_nilpotency():
+    import pytest
+    from omega_engine_majorana.complexes.homology import compute_homology
+
+    cycle = [[1, 1, 0], [0, 1, 1], [1, 0, 1]]
+    result = compute_homology(cycle, [])
+    assert result == compute_homology(cycle, [[0, 0, 0]])
+    assert result["dim_H1"] == len(result["basis_H1"]) == 1
+    assert compute_homology([[], []], [])["dim_H1"] == 2
+    with pytest.raises(ValueError, match="D1"):
+        compute_homology([[1]], [[1]])

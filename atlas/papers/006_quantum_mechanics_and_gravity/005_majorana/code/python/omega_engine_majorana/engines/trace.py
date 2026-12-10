@@ -9,8 +9,6 @@ import sys
 from pathlib import Path
 from typing import Any
 
-from omega_engine_majorana.core.gf2_schema import mod2
-from omega_engine_majorana.core.gf2_matrix import GF2Matrix
 from omega_engine_majorana.adapters.graph_to_complex import GraphToComplexAdapter
 from omega_engine_majorana.engines.terminalizer import terminalize
 
@@ -24,126 +22,90 @@ def resolve_trace_residual(
     declared_window: list[int] | None = None,
 ) -> list[int]:
     """Resolve a raw sequence of shots into a binary residual vector of size num_checks."""
-    if not shots:
-        return [0] * num_checks
+    if type(num_checks) is not int or num_checks < 1:
+        raise ValueError("A trace requires at least one check")
+    if not shots or any(type(bit) is not int or bit not in (0, 1) for bit in shots):
+        raise ValueError("Supply observed binary shots")
+    if readout_policy not in ("majority", "threshold", "declared_window"):
+        raise ValueError("Unknown readout policy")
+    if readout_policy == "threshold" and (type(threshold) not in (int, float) or not 0 <= threshold <= 1):
+        raise ValueError("Threshold must be a number between 0 and 1")
+    if readout_policy == "declared_window" and declared_window is None:
+        raise ValueError("Missing declared window")
+    if declared_window is not None and (
+        len(declared_window) != 2 or any(type(i) is not int for i in declared_window)
+        or not 0 <= declared_window[0] < declared_window[1]
+    ):
+        raise ValueError("A window needs integer bounds 0 <= start < end")
 
-    # Group shots by check index
-    check_shots: list[list[int]] = [[] for _ in range(num_checks)]
-
-    if shot_checks is not None:
-        for idx, shot in enumerate(shots):
-            if idx < len(shot_checks):
-                check_idx = shot_checks[idx]
-                if 0 <= check_idx < num_checks:
-                    check_shots[check_idx].append(shot)
+    groups: list[list[int]] = [[] for _ in range(num_checks)]
+    if shot_checks is None:
+        block, remainder = divmod(len(shots), num_checks)
+        for index, bit in enumerate(shots):
+            target = index % num_checks if remainder else index // block
+            groups[target].append(bit)
     else:
-        # If shot_checks is not provided, map based on simple grouping or round-robin
-        if len(shots) == num_checks:
-            for i, s in enumerate(shots):
-                check_shots[i].append(s)
-        elif len(shots) % num_checks == 0:
-            k = len(shots) // num_checks
-            for i in range(num_checks):
-                check_shots[i] = shots[i * k : (i + 1) * k]
+        for target, bit in zip(shot_checks, shots, strict=True):
+            if type(target) is not int or not 0 <= target < num_checks:
+                raise ValueError("Shot references an unknown check")
+            groups[target].append(bit)
+
+    residual = []
+    for index, group in enumerate(groups):
+        if declared_window is not None:
+            start, end = declared_window
+            if end > len(group):
+                raise ValueError(f"Check {index} lacks the requested observation window")
+            group = group[start:end]
+        if not group:
+            raise ValueError(f"No observations for check {index}")
+        if readout_policy == "threshold":
+            residual.append(int(sum(group) / len(group) >= threshold))
         else:
-            # Round-robin mapping
-            for idx, s in enumerate(shots):
-                check_idx = idx % num_checks
-                check_shots[check_idx].append(s)
-
-    # Apply policy and windowing
-    residual = [0] * num_checks
-    for i in range(num_checks):
-        shots_i = list(check_shots[i])
-        
-        # Apply windowing if declared
-        if declared_window is not None and len(declared_window) == 2:
-            start, end = declared_window[0], declared_window[1]
-            shots_i = shots_i[start:end]
-
-        if not shots_i:
-            residual[i] = 0
-            continue
-
-        one_count = sum(1 for s in shots_i if s == 1)
-        fraction = one_count / len(shots_i)
-
-        if readout_policy == "majority" or readout_policy == "declared_window":
-            residual[i] = 1 if fraction > 0.5 else 0
-        elif readout_policy == "threshold":
-            residual[i] = 1 if fraction >= threshold else 0
-        else:
-            # Default fallback
-            residual[i] = 1 if fraction > 0.5 else 0
-
+            residual.append(int(2 * sum(group) > len(group)))
     return residual
 
 
+def _invalid_trace(reason: str, code: str) -> dict[str, Any]:
+    return {
+        "terminal_status": "RepresentationInvalid",
+        "reason": reason,
+        "certificate_alpha": None,
+        "normal_form": None,
+        "coherence_witness": None,
+        "q1_norm": None,
+        "algebraic_class_id": f"representation-invalid:{code}",
+    }
+
+
 def process_trace(trace_data: dict[str, Any]) -> dict[str, Any]:
-    """Parse raw trace dict, build chain complex, and evaluate parity obstruction class."""
-    shots = trace_data.get("shots", [])
-    declared_checks = trace_data.get("declared_parity_checks", [])
-    shot_checks = trace_data.get("shot_checks")
-    declared_cycles = trace_data.get("declared_cycles")
-    readout_policy = trace_data.get("readout_policy", "majority")
-    threshold = trace_data.get("threshold", 0.5)
-    declared_window = trace_data.get("declared_window")
-
-    if not declared_checks:
-        return {
-            "terminal_status": "RepresentationInvalid",
-            "reason": "Missing declared_parity_checks",
-            "certificate_alpha": None,
-            "normal_form": None,
-            "coherence_witness": None,
-            "q1_norm": None,
-            "algebraic_class_id": "representation-invalid:missing_checks",
-        }
-
-    # Re-index unique vertices to contiguous index values for GraphToComplexAdapter
-    v_set = set()
-    for edge in declared_checks:
-        if not isinstance(edge, (list, tuple)) or len(edge) != 2:
-            return {
-                "terminal_status": "RepresentationInvalid",
-                "reason": "Each declared check must be an edge pair of length 2",
-                "certificate_alpha": None,
-                "normal_form": None,
-                "coherence_witness": None,
-                "q1_norm": None,
-                "algebraic_class_id": "representation-invalid:malformed_checks",
-            }
-        v_set.update(edge)
-
-    v_list = sorted(list(v_set))
-    v_to_idx = {v: idx for idx, v in enumerate(v_list)}
-    edges = [(v_to_idx[u], v_to_idx[v]) for u, v in declared_checks]
-
-    # Resolve trace into binary residual vector
-    residual = resolve_trace_residual(
-        shots=shots,
-        num_checks=len(declared_checks),
-        shot_checks=shot_checks,
-        readout_policy=readout_policy,
-        threshold=threshold,
-        declared_window=declared_window,
-    )
-
-    # Reconstruct the adapter cell complex
+    """Resolve the declared readings and classify their residual on the supplied graph."""
+    if not isinstance(trace_data, dict):
+        return _invalid_trace("Expected a trace object", "malformed_trace")
+    checks = trace_data.get("declared_parity_checks")
+    if not checks:
+        return _invalid_trace("Missing declared_parity_checks", "missing_checks")
+    if not isinstance(checks, (list, tuple)) or any(
+        not isinstance(edge, (list, tuple)) or len(edge) != 2 for edge in checks
+    ):
+        return _invalid_trace("Each declared check must be an edge pair of length 2", "malformed_checks")
     try:
-        adapter = GraphToComplexAdapter(v_list, edges, declared_cycles or [])
-    except ValueError as exc:
-        return {
-            "terminal_status": "RepresentationInvalid",
-            "reason": f"Complex reconstruction failed: {str(exc)}",
-            "certificate_alpha": None,
-            "normal_form": None,
-            "coherence_witness": None,
-            "q1_norm": None,
-            "algebraic_class_id": "representation-invalid:complex_reconstruction_error",
-        }
+        vertices = sorted({v for edge in checks for v in edge})
+        indices = {v: i for i, v in enumerate(vertices)}
+        edges = [(indices[u], indices[v]) for u, v in checks]
+        faces = trace_data.get("declared_cycles", [])
+        adapter = GraphToComplexAdapter(vertices, edges, [] if faces is None else faces)
+    except (TypeError, ValueError) as exc:
+        return _invalid_trace(str(exc), "complex_reconstruction_error")
 
-    # Execute exact terminalizer
+    try:
+        residual = resolve_trace_residual(
+            trace_data.get("shots", []), len(checks), trace_data.get("shot_checks"),
+            trace_data.get("readout_policy", "majority"), trace_data.get("threshold", 0.5),
+            trace_data.get("declared_window"),
+        )
+    except (TypeError, ValueError) as exc:
+        return _invalid_trace(str(exc), "invalid_observations")
     return terminalize(adapter.D0, adapter.D1, residual)
 
 
@@ -160,8 +122,8 @@ def main() -> int:
 
         result = process_trace(trace_data)
         print(json.dumps(result, indent=2))
-        return 0
-    except Exception as e:
+        return int(result["terminal_status"] == "RepresentationInvalid")
+    except (OSError, ValueError) as e:
         print(json.dumps({"error": f"Trace processing failed: {str(e)}"}, indent=2))
         return 1
 

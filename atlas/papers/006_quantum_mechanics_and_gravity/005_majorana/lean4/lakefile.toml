@@ -1,0 +1,33 @@
+name = "majoranaPaper"
+defaultTargets = ["MajoranaPaper"]
+
+[[lean_lib]]
+name = "MajoranaPaper"
+roots = [
+  "Majorana.Core",
+  "Majorana.Recovery",
+  "Majorana.GinAndKitaev",
+  "Majorana.ReadoutControls",
+  "Majorana.ReadoutObstructions",
+  "Majorana.ExactWitnesses",
+  "Majorana.TorusDistance",
+  "Majorana.QcLimitsSchedules",
+  "WitnessedDifference.CarJordanWigner",
+  "WitnessedDifference.ClassicalCorner",
+  "WitnessedDifference.F2WitnessTrichotomy",
+  "WitnessedDifference.FiniteWindowObstruction",
+  "WitnessedDifference.PauliStrings",
+  "WitnessedDifference.AmplitudeBridge",
+  "IsingMajoranaBraiding",
+  "KitaevChainImport",
+  "FermionGinCore",
+  "KitaevSectorBlock",
+  "DerivationDagQMClosure",
+  "ContainerlessSignPushforward",
+  "Contracts.DsQm212MajoranaProblem",
+  "Contracts.MajEnvelopeNatArithmetic",
+  "Contracts.MajGinInvolutionPairCancel",
+  "Contracts.MajKitaevEdgeIndexDisjoint",
+  "Contracts.MajTrichotomyPairwiseExclusion",
+  "Contracts.MajTrivialH1NoClosed",
+]

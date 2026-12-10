@@ -3,8 +3,8 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass, field
-from typing import Any, Literal
+from operator import index
+from typing import Literal
 
 
 GF2Bit = Literal[0, 1]
@@ -17,7 +17,7 @@ TerminalStatus = Literal[
 
 
 def mod2(value: int) -> int:
-    return int(value) & 1
+    return index(value) & 1
 
 
 def normalize_vector(vector: list[int]) -> list[int]:

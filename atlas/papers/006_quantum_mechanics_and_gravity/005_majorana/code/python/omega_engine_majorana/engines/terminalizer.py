@@ -9,7 +9,6 @@ from pathlib import Path
 from typing import Any
 
 from omega_engine_majorana.core.gf2_schema import mod2
-from omega_engine_majorana.carriers.parity_carrier import MajoranaParityCarrier
 from omega_engine_majorana.core.gf2_matrix import GF2Matrix
 
 
@@ -23,7 +22,7 @@ RESIDUALS_DEMO = {
 
 
 def xor_vec(left: list[int], right: list[int]) -> list[int]:
-    return [mod2(a + b) for a, b in zip(left, right)]
+    return [mod2(a) ^ mod2(b) for a, b in zip(left, right, strict=True)]
 
 
 def hamming_weight(vector: list[int]) -> int:
@@ -37,38 +36,29 @@ def transpose(matrix: list[list[int]]) -> list[list[int]]:
 
 
 def mat_vec_mul(matrix: list[list[int]], vector: list[int]) -> list[int]:
-    return [
-        mod2(sum(mod2(a) * mod2(b) for a, b in zip(row, vector)))
-        for row in matrix
-    ]
+    return GF2Matrix(matrix, cols=len(vector)).mat_vec_mul(vector)
+
+
+def _checked_maps(d0: list[list[int]] | GF2Matrix, d1: list[list[int]] | GF2Matrix) -> tuple[GF2Matrix, GF2Matrix]:
+    first = d0 if isinstance(d0, GF2Matrix) else GF2Matrix(d0)
+    second = d1 if isinstance(d1, GF2Matrix) else GF2Matrix(d1, cols=None if d1 else first.rows)
+    if second.cols != first.rows:
+        raise ValueError("D1 column count must equal D0 row count")
+    if first.rows == 0 or first.cols == 0:
+        raise ValueError("D0 must have at least one row and one column")
+    return first, second
+
+
+def _boundary_squared_zero(d0: GF2Matrix, d1: GF2Matrix) -> bool:
+    return all(not any(d1.mat_vec_mul(column)) for column in d0.transpose().data)
 
 
 def validate_complex(d0: list[list[int]] | GF2Matrix, d1: list[list[int]] | GF2Matrix) -> bool:
-    if not isinstance(d0, GF2Matrix):
-        d0_mat = GF2Matrix(d0)
-    else:
-        d0_mat = d0
-    if not isinstance(d1, GF2Matrix):
-        d1_mat = GF2Matrix(d1, cols=d0_mat.rows)
-    else:
-        d1_mat = d1
-
     try:
-        carrier = MajoranaParityCarrier(
-            carrier_kind="majorana_parity_gf2",
-            coefficient_field="GF2",
-            D0=d0_mat.data,
-            D1=d1_mat.data,
-            residual=[0] * d0_mat.rows,
-        ).normalized()
-        carrier.validate_shape()
-    except ValueError:
+        first, second = _checked_maps(d0, d1)
+    except (TypeError, ValueError):
         return False
-
-    for column in transpose(carrier.D0):
-        if any(d1_mat.mat_vec_mul(column)):
-            return False
-    return True
+    return _boundary_squared_zero(first, second)
 
 
 def solve_exact(d0: list[list[int]] | GF2Matrix, residual: list[int]) -> list[int] | None:
@@ -97,6 +87,8 @@ def normal_form_mod_image(
     else:
         d0_mat = d0
 
+    if len(residual) != d0_mat.rows:
+        raise ValueError("residual length must equal C1 dimension")
     normal = [mod2(x) for x in residual]
     d0_t = d0_mat.transpose()
     rref_d0_t, _ = d0_t.rref()
@@ -126,25 +118,12 @@ def terminalize(
     d1: list[list[int]] | GF2Matrix,
     residual: list[int]
 ) -> dict[str, Any]:
-    if not isinstance(d0, GF2Matrix):
-        d0_mat = GF2Matrix(d0)
-    else:
-        d0_mat = d0
-    if not isinstance(d1, GF2Matrix):
-        d1_mat = GF2Matrix(d1, cols=d0_mat.rows)
-    else:
-        d1_mat = d1
-
     try:
-        carrier = MajoranaParityCarrier(
-            carrier_kind="majorana_parity_gf2",
-            coefficient_field="GF2",
-            D0=d0_mat.data,
-            D1=d1_mat.data,
-            residual=residual,
-        ).normalized()
-        carrier.validate_shape()
-    except ValueError as exc:
+        d0_mat, d1_mat = _checked_maps(d0, d1)
+        if len(residual) != d0_mat.rows:
+            raise ValueError("residual length must equal C1 dimension")
+        bits = [mod2(x) for x in residual]
+    except (TypeError, ValueError) as exc:
         reason_slug = str(exc).lower().replace(" ", "_")
         return {
             "terminal_status": "RepresentationInvalid",
@@ -156,7 +135,7 @@ def terminalize(
             "algebraic_class_id": f"representation-invalid:{reason_slug}",
         }
 
-    if not validate_complex(d0_mat, d1_mat):
+    if not _boundary_squared_zero(d0_mat, d1_mat):
         return {
             "terminal_status": "RepresentationInvalid",
             "reason": "D1*D0 != 0",
@@ -167,7 +146,7 @@ def terminalize(
             "algebraic_class_id": "representation-invalid:complex_relation_violation",
         }
 
-    alpha = solve_exact(d0_mat, carrier.residual)
+    alpha = solve_exact(d0_mat, bits)
     if alpha is not None:
         return {
             "terminal_status": "Exact",
@@ -179,9 +158,9 @@ def terminalize(
             "algebraic_class_id": "exact",
         }
 
-    witness = compute_coherence(d1_mat, carrier.residual)
+    witness = compute_coherence(d1_mat, bits)
     if any(witness):
-        normal_form = normal_form_mod_image(d0_mat, d1_mat, carrier.residual)
+        normal_form = normal_form_mod_image(d0_mat, d1_mat, bits)
         witness_str = "".join(str(x) for x in witness)
         return {
             "terminal_status": "OpenObstruction",
@@ -193,7 +172,7 @@ def terminalize(
             "algebraic_class_id": f"open-obstruction:{witness_str}",
         }
 
-    normal_form = normal_form_mod_image(d0_mat, d1_mat, carrier.residual)
+    normal_form = normal_form_mod_image(d0_mat, d1_mat, bits)
     nf_str = "".join(str(x) for x in normal_form)
     return {
         "terminal_status": "ClosedResidual",

@@ -6,7 +6,7 @@ from __future__ import annotations
 import json
 import hashlib
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable
 
 from omega_engine_majorana.core.gf2_schema import mod2
 from omega_engine_majorana.carriers.parity_carrier import MajoranaParityCarrier
@@ -47,6 +47,7 @@ def canonical_json_bytes(payload: Any) -> bytes:
         sort_keys=True,
         separators=(",", ":"),
         ensure_ascii=False,
+        allow_nan=False,
     ).encode("utf-8")
 
 
@@ -182,94 +183,51 @@ def write_classified_ledger(path: Path, rows: list[dict[str, Any]]) -> None:
             output.write(json.dumps(row, allow_nan=False, sort_keys=True) + "\n")
 
 
-def verify_classified_ledger(path: Path) -> dict[str, Any]:
-    """Recompute every classified row from its declared carrier and budget."""
+def _unique_fields(pairs: list[tuple[str, Any]]) -> dict[str, Any]:
+    row = {}
+    for key, value in pairs:
+        if key in row:
+            raise ValueError(f"Duplicate JSON field {key!r}")
+        row[key] = value
+    return row
+
+
+def _verify_rows(path: Path, rebuild: Callable[[dict[str, Any]], dict[str, Any]]) -> dict[str, Any]:
     checked = 0
-    failures: list[dict[str, Any]] = []
-
-    # REVIEW P1: this used to be a hand-maintained tuple, and it had already
-    # rotted -- `reason` was emitted but never compared. A list that must be kept
-    # in sync with the row builder will drift again. So the partition is computed
-    # instead: everything the builder returns is compared EXCEPT the declared
-    # inputs, and any field that is neither is a hard failure.
-    #
-    # NON_REPLAYED are the row's INPUTS (they define what is recomputed, so
-    # comparing them against themselves proves nothing) plus the free-text label.
-    non_replayed = {"D0", "D1", "residual", "budget", "instance"}
-
+    failures = []
     with path.open("r", encoding="utf-8") as input_file:
         for line_number, line in enumerate(input_file, start=1):
             if not line.strip():
                 continue
-            row = json.loads(line)
             checked += 1
-            expected = classified_ledger_row(
-                row["D0"],
-                row["D1"],
-                row["residual"],
-                budget=row.get("budget"),
-                instance=row.get("instance"),
-            )
-            # Every derived field the builder produces must match.
-            for key in sorted(set(expected) - non_replayed):
-                if row.get(key) != expected.get(key):
-                    failures.append({
-                        "line": line_number,
-                        "field": key,
-                        "expected": expected.get(key),
-                        "actual": row.get(key),
-                    })
-            # A row carrying a field the builder does not produce is unverifiable:
-            # nothing recomputes it, so it could say anything.
-            for key in sorted(set(row) - set(expected) - non_replayed):
-                failures.append({
-                    "line": line_number,
-                    "field": key,
-                    "expected": "<field not produced by the classifier>",
-                    "actual": row.get(key),
-                })
+            try:
+                row = json.loads(line, object_pairs_hook=_unique_fields)
+                if not isinstance(row, dict):
+                    raise ValueError("Expected a JSON object")
+                expected = rebuild(row)
+                for key in sorted(row.keys() | expected.keys()):
+                    if key not in row or key not in expected:
+                        failures.append({"line": line_number, "field": key,
+                                         "error": "missing field" if key not in row else "unexpected field"})
+                    elif canonical_json_bytes(row[key]) != canonical_json_bytes(expected[key]):
+                        failures.append({"line": line_number, "field": key,
+                                         "expected": expected[key], "actual": row[key]})
+            except (ValueError, KeyError, TypeError) as exc:
+                failures.append({"line": line_number, "error": str(exc)})
+    if not checked:
+        failures.append({"error": "Ledger contains no certificates"})
+    return {"checked": checked, "verified": not failures, "failures": failures}
 
-    return {
-        "checked": checked,
-        "verified": not failures,
-        "failures": failures,
-    }
+
+def verify_classified_ledger(path: Path) -> dict[str, Any]:
+    """Replay the carrier, budget, and every derived field. Instance is a free-text label."""
+    def rebuild(row: dict[str, Any]) -> dict[str, Any]:
+        return classified_ledger_row(
+            row["D0"], row["D1"], row["residual"], budget=row["budget"], instance=row.get("instance")
+        )
+    return _verify_rows(path, rebuild)
 
 
 def verify_ledger(path: Path) -> dict[str, Any]:
-    checked = 0
-    failures: list[dict[str, Any]] = []
-
-    with path.open("r", encoding="utf-8") as input_file:
-        for line_number, line in enumerate(input_file, start=1):
-            if not line.strip():
-                continue
-            row = json.loads(line)
-            checked += 1
-            expected = ledger_row(row["D0"], row["D1"], row["residual"])
-
-            comparable_keys = (
-                "certificate_id",
-                "carrier_hash",
-                "terminal_status",
-                "interpretation",
-                "certificate_alpha",
-                "normal_form",
-                "coherence_witness",
-                "q1_norm",
-                "replay_hash",
-            )
-            for key in comparable_keys:
-                if row.get(key) != expected.get(key):
-                    failures.append({
-                        "line": line_number,
-                        "field": key,
-                        "expected": expected.get(key),
-                        "actual": row.get(key),
-                    })
-
-    return {
-        "checked": checked,
-        "verified": not failures,
-        "failures": failures,
-    }
+    """Replay a three-way ledger using the same format checks as a classified ledger."""
+    return _verify_rows(path, lambda row: ledger_row(row["D0"], row["D1"], row["residual"]))

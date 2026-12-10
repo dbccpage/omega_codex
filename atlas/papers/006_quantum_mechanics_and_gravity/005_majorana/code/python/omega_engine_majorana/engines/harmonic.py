@@ -30,6 +30,7 @@ from fractions import Fraction
 from typing import Optional, Sequence
 
 from omega_engine_majorana.core.gf2_matrix import GF2Matrix
+from omega_engine_majorana.core.gf2_schema import mod2
 
 #: Default cap on coset elements examined by the l1 search.
 DEFAULT_BUDGET: int = 1 << 22
@@ -79,7 +80,7 @@ class H1Basis:
 def _vector_to_mask(vector: list[int]) -> int:
     mask = 0
     for index, value in enumerate(vector):
-        if value % 2:
+        if mod2(value):
             mask |= 1 << index
     return mask
 
@@ -126,13 +127,15 @@ def image_basis(d0_rows: list[list[int]]) -> list[tuple[int, int]]:
         return []
     num_channels = len(d0_rows)
     num_mzm = len(d0_rows[0])
+    if any(len(row) != num_mzm for row in d0_rows):
+        raise ValueError("D0 must be rectangular")
 
     pivots: dict[int, tuple[int, int]] = {}
     basis: list[tuple[int, int]] = []
     for column in range(num_mzm):
         mask = 0
         for row_index in range(num_channels):
-            if d0_rows[row_index][column] % 2:
+            if mod2(d0_rows[row_index][column]):
                 mask |= 1 << row_index
         alpha_mask = 1 << column
         residue, accumulated = _reduce(pivots, mask)
@@ -161,7 +164,7 @@ def l1_harmonic_projection(
     ``budget`` caps the number of elements examined. When the coset is larger
     than the budget the result is an **upper bound** and ``exact`` is ``False``.
     """
-    if budget < 1:
+    if type(budget) is not int or budget < 1:
         raise ValueError("budget must be >= 1")
 
     num_channels = len(d0_rows)
@@ -605,7 +608,7 @@ def verify_phi1_lp_dual_witness(
             return False, Fraction(0), ()
         c_bits = []
         for entry in c_row:
-            if isinstance(entry, (float, bool)) or int(entry) not in (0, 1):
+            if type(entry) is not int or entry not in (0, 1):
                 return False, Fraction(0), ()
             c_bits.append(int(entry))
         if any(b != 0 for b in d0_t.mat_vec_mul(c_bits)):

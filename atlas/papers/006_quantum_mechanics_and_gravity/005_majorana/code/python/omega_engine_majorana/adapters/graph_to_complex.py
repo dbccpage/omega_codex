@@ -66,27 +66,20 @@ class GraphToComplexAdapter:
         for j, (u, v) in enumerate(self.edges):
             if u < 0 or u >= self.num_vertices or v < 0 or v >= self.num_vertices:
                 raise ValueError(f"Invalid vertex indices in edge {j}: ({u}, {v})")
-            d0_data[j][u] = 1
-            d0_data[j][v] = 1
+            d0_data[j][u] ^= 1
+            d0_data[j][v] ^= 1
 
-        self.D0 = GF2Matrix(d0_data)
+        self.D0 = GF2Matrix(d0_data, cols=self.num_vertices)
 
         # D1 has shape |F| x |E|. Maps C1 -> C2.
-        # For face i, it has 1 at edge j if e_j is in face i.
-        # NOTE: If num_faces == 0, we use a zero-row placeholder [[0, 0, ...]]
-        # of shape 1 x num_edges as a convenience placeholder because the default
-        # GF2Matrix class expects a non-empty sequence to infer shape. This is
-        # mapped to metadata["zero_coherence_placeholder"] = True.
-        if self.num_faces == 0:
-            d1_data = [[0] * self.num_edges]
-        else:
-            d1_data = [[0] * self.num_edges for _ in range(self.num_faces)]
+        # Repeated appearances of an edge cancel over GF(2).
+        d1_data = [[0] * self.num_edges for _ in range(self.num_faces)]
 
         for i, face_edges in enumerate(self.faces):
             for edge_idx in face_edges:
                 if edge_idx < 0 or edge_idx >= self.num_edges:
                     raise ValueError(f"Invalid edge index {edge_idx} in face {i}")
-                d1_data[i][edge_idx] = 1
+                d1_data[i][edge_idx] ^= 1
 
         self.D1 = GF2Matrix(d1_data, cols=self.num_edges)
 
@@ -115,8 +108,6 @@ class GraphToComplexAdapter:
             "graph_edges": self.edges,
             "graph_faces": self.faces,
         })
-        if self.num_faces == 0:
-            meta["zero_coherence_placeholder"] = True
 
         carrier = MajoranaParityCarrier(
             carrier_kind="majorana_parity_gf2",
