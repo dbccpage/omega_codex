@@ -1,4 +1,4 @@
-import Aleph.ANA000.«001.Mark»
+import Aleph.«000_010_Relation»
 
 /-!
 # Aleph.ANA000.«000.PreGen» — mark frame, two ends, and pointed initiality
@@ -20,6 +20,8 @@ fixed in advance.
 Source: §0A of `AnomalonCosmos/TheLibraryOfBabel/aleph_001.lean`
 (`aleph:sec_0A`, from `ANA-000-PREGEN`).
 -/
+
+open Aleph.Relation
 
 namespace Aleph.ANA000.«000.PreGen»
 

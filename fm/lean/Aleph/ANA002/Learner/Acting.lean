@@ -1,9 +1,10 @@
 /-!
-# Acting learner
+# Witness extraction
 
-This file defines consult, answer, and act on a report sheet.
-A wrong answer supplies a mistake witness between the consulted occasion
-and the occasion that was answered.
+This file defines consult, answer, and `extractWitness` on a report sheet.
+`extractWitness` returns the input sheet on every branch. A wrong answer
+supplies a mistake witness between the consulted occasion and the occasion
+that was answered. The sheet is not updated.
 
 AuthorityEffect: None.
 
@@ -56,16 +57,17 @@ theorem wrong_answer_is_mistake {H A : Type} (need : H → A) (W : List H) (σ :
   rw [hc]
   exact congrArg some hn
 
-def act {H A : Type} [DecidableEq A] (need : H → A) (W : List H) (σ : Sheet H) (x : H) :
+/-- Returns the input sheet. The mistake witness is `extract_witness_on_wrong`. -/
+def extractWitness {H A : Type} [DecidableEq A] (need : H → A) (W : List H) (σ : Sheet H) (x : H) :
     Sheet H :=
   match consult W σ x with
   | some h => if need h = need x then σ else σ
   | none => σ
 
-theorem right_answer_act_noop {H A : Type} [DecidableEq A] (need : H → A) (W : List H)
+theorem right_answer_extract_witness_noop {H A : Type} [DecidableEq A] (need : H → A) (W : List H)
     (σ : Sheet H) {x : H} (hright : answer need W σ x = some (need x)) :
-    act need W σ x = σ := by
-  unfold act answer at *
+    extractWitness need W σ x = σ := by
+  unfold extractWitness answer at *
   cases hc : consult W σ x with
   | none => rfl
   | some h =>
@@ -73,8 +75,8 @@ theorem right_answer_act_noop {H A : Type} [DecidableEq A] (need : H → A) (W :
     have hn : need h = need x := Option.some.inj hright
     simp [hn]
 
-/-- The mistake witness is the consulted pair. -/
-theorem act_improves_on_wrong {H A : Type} (need : H → A) (W : List H) (σ : Sheet H)
+/-- The mistake witness is the consulted pair. The sheet is not an output. -/
+theorem extract_witness_on_wrong {H A : Type} (need : H → A) (W : List H) (σ : Sheet H)
     {x : H} (hx : x ∈ W) (hwrong : answer need W σ x ≠ some (need x)) :
     ∃ h, consult W σ x = some h ∧ Mistake need σ h x :=
   wrong_answer_is_mistake need W σ hx hwrong

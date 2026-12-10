@@ -1,4 +1,4 @@
-import Aleph.ANA000.«001.Mark»
+import Aleph.«000_000_Mark»
 
 /-!
 # The signed-difference rung over the host
@@ -117,11 +117,12 @@ theorem subtraction_obstruction_removed_toInt :
       (Diff.ofNat 0).toInt :=
   (same_iff_toInt _ _).mp subtraction_obstruction_removed
 
-/-! ## The mark carrier -/
+/-! ## The empty carrier -/
 
-/-- On `Mark` no pair stands in any relation. -/
-theorem mark_no_separated_pair (r : Mark → Mark → Prop) :
+/-- On the empty carrier no pair stands in any relation. -/
+theorem empty_carrier_no_separated_pair
+    (r : Aleph.EmptyCarrier.Presentation → Aleph.EmptyCarrier.Presentation → Prop) :
     ¬ ∃ a b, r a b :=
-  mark_no_witness r
+  Aleph.EmptyCarrier.no_witness r
 
 end Aleph.ANA001.Ladder.Signed

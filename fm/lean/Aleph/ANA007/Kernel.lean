@@ -1,13 +1,18 @@
+import Aleph.«000_030_Obstruction»
+
 /-!
-`Aleph.ANA007.Kernel` defines a containerless bilateral micro-kernel:
-party sheets, an involutive flip, collision preservation under that flip,
-and a six-stratum derivation checker.
+`Aleph.ANA007.Kernel` defines party sheets, an involutive flip, collision
+preservation under that flip, and a checker over supplied `KernelRecord` fields.
+
+`checkStep` and `checkCosmosDerivation` read stored fields: `authority`,
+`scopeOk`, `uniqueFibersCheck`, `collisionResolved`, `poolLen`, `ledgerLen`,
+and `cocycleSum`. Passing those checks is a fact about the stored fields.
+The flags are not bound here to a report, a demand, a witness, or a repair.
 
 AuthorityEffect: None.
 
-Results hold on the terms shared by the two readouts and the need map:
-what each party can tell apart, the record each keeps, and the handover
-under flip. No outside viewer is part of those terms.
+Results about the flip hold on the two readouts and the need map.
+The checker results hold on the stored record fields.
 
 DAG section: aleph:sec_19.
 
@@ -16,9 +21,9 @@ This file restates aleph_001.lean lines 11390-11585.
 
 namespace Aleph.ANA007.Kernel
 
-/-- Same report, different needed answers. -/
-def Collision {H R A : Type} (report : H → R) (need : H → A) (a b : H) : Prop :=
-  report a = report b ∧ need a ≠ need b
+/-- `Aleph.Obstruction.O` under the collision name. -/
+abbrev Collision {H R A : Type} (report : H → R) (need : H → A) (a b : H) : Prop :=
+  Aleph.Obstruction.O report need a b
 
 /-- Readout columns for the two parties. -/
 structure PartySheet (H : Type) where

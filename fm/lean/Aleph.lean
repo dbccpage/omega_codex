@@ -1,7 +1,11 @@
-import Aleph.ANA000.«001.Mark»
+import Aleph.«000_000_Mark»
+import Aleph.«000_010_Relation»
+import Aleph.«000_020_Reports»
+import Aleph.«000_030_Obstruction»
+import Aleph.«000_040_Refinement»
 import Aleph.ANA000.«000.PreGen»
+import Aleph.ANA000.«001.Mark»
 import Aleph.Issue1.Carrier
-import Aleph.ANA000.«002.Bare»
 import Aleph.ANA001.«000.TwoRules»
 import Aleph.ANA004.Collision
 import Aleph.ANA004.Decoder
@@ -47,9 +51,11 @@ Root index only. Each module is small and restates one section of the cosmos
 DAG (`AnomalonCosmos/TheLibraryOfBabel/cosmos_dag/anomalon_cosmos_dag.json`,
 `aleph_sections`), in DAG order, over Lean core with no Mathlib.
 
-Folder names are the paper ids with the hyphen removed. A Lean path has no `-`.
+Folder names under `ANA*` are the paper ids with the hyphen removed. A Lean path has no `-`.
+The active core uses reading addresses `000_000` through `000_040`. Those numbers are not parents, not values of S(n), and not dimensions. Paper citations ANA-000 Pre-Genesis and ANA-001 S(n) stay the historical names.
 
-- `ANA000` is ANA-000 Pre-Genesis. A file stem there is an ordinal, a dot, and a name: `000.PreGen`, `001.Mark`, `002.Bare`.
+- `000_000_Mark` through `000_040_Refinement` are the active core: mark presentation, relation, report, obstruction, and joint report.
+- `ANA000` is ANA-000 Pre-Genesis. `000.PreGen` remains that paper's floor and pointed-relation module. `001.Mark` is a redirect to the active core and is not a declaration site.
 - `ANA001` is ANA-001 S(n). A file stem there is an ordinal, a dot, and a name, and the folder has no subfolder. `000.TwoRules` is the transition pair on this rung, and it is not a counting theorem. `001.LadderApartness` through `004.LadderRatio` are apartness, tally, signed difference, and ratio.
 - `ANA002` is ANA-002 MSS-N.
 - `ANA003` is ANA-003 Genesis. This library has no module for it.
@@ -62,10 +68,13 @@ A stem with no prefix states terms that hold on that paper. `Early` marks a term
 
 | Module | DAG section |
 | --- | --- |
-| `Aleph.ANA000.«001.Mark»` | `aleph:sec_0` the mark `<>`, and `Relation` on `Unit` |
+| `Aleph.«000_000_Mark»` | inhabited one-token presentation `Aleph.Mark.Presentation` = `Unit`; empty carrier `Aleph.EmptyCarrier.Presentation` = `Empty` |
+| `Aleph.«000_010_Relation»` | `ofComparison`, trivial relation on the mark, `Irrefl`, `Witnessed` |
+| `Aleph.«000_020_Reports»` | `Report`, `Demand`, one-valued occasion report |
+| `Aleph.«000_030_Obstruction»` | `O`, `Factors`, `Cert`, empty-source counterexample |
+| `Aleph.«000_040_Refinement»` | `Joint` pairs the report with the demanded answer |
 | `Aleph.ANA000.«000.PreGen»` | `aleph:sec_0A` Pre-Genesis core |
 | `Aleph.Issue1.Carrier` | PreGen carrier; inner product, completeness, bounded operators, ℓ², and closed subspaces are not supplied |
-| `Aleph.ANA000.«002.Bare»` | `aleph:sec_0` `Mark`, `Relation`, `Admission`; `aleph:sec_2` `Demand`, `Factors`, `O`, joint report |
 | `Aleph.ANA001.«000.TwoRules»` | `aleph:sec_1` transition pair on the S(n) rung, not a counting theorem |
 | `Aleph.ANA004.Collision` | `aleph:sec_2` the witnessed irreflexive difference |
 | `Aleph.ANA004.Decoder` | `aleph:sec_2` finite decoder criterion |
@@ -86,7 +95,7 @@ A stem with no prefix states terms that hold on that paper. `Early` marks a term
 | `Aleph.ANA002.Features` | `aleph:sec_4` reports as lists of added features |
 | `Aleph.ANA002.Learner.Terms` | `aleph:sec_5` terms and the learner |
 | `Aleph.ANA002.Learner.Listing` | `aleph:sec_6` finite listing and mistake budget |
-| `Aleph.ANA002.Learner.Acting` | `aleph:sec_7` acting learner |
+| `Aleph.ANA002.Learner.Acting` | `aleph:sec_7` witness extraction; the sheet is returned unchanged |
 | `Aleph.ANA002.Learner.ReceiptWorld` | `aleph:sec_8` receipts on a four-occasion world |
 | `Aleph.ANA002.Memory.Recall` | `aleph:sec_9` replies from memory |
 | `Aleph.ANA002.Memory.ClassLedger` | `aleph:sec_10` ledger bound by need classes |
@@ -98,8 +107,8 @@ A stem with no prefix states terms that hold on that paper. `Early` marks a term
 | `Aleph.ANA006.Nash` | `aleph:sec_15` two-actor Nash profiles |
 | `Aleph.ANA006.Crowd` | `aleph:sec_16` joint report of a crowd |
 | `Aleph.ANA006.DemandVacuum` | `aleph:sec_17` superluminal proper time demanded and refused |
-| `Aleph.ANA005.Gluing` | `aleph:sec_18` cochain gluing |
-| `Aleph.ANA007.Kernel` | `aleph:sec_19` bilateral kernel |
+| `Aleph.ANA005.Gluing` | `aleph:sec_18` edge difference `d0` and loop sum `period` |
+| `Aleph.ANA007.Kernel` | `aleph:sec_19` checker of supplied record fields |
 | `Aleph.AxiomReport` | `aleph:sec_20` axiom report |
 -/
 

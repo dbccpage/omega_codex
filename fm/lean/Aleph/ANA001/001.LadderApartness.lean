@@ -1,4 +1,4 @@
-import Aleph.ANA000.«001.Mark»
+import Aleph.«000_010_Relation»
 
 /-!
 # First rungs of the ladder over the host `Bool`
@@ -7,7 +7,7 @@ This file defines the two-position difference `S2` on the host `Bool`, the
 counterpart map `counterpart`, and the classifier `difference`. It then
 restates the first rungs of the ladder: apartness, distinctness,
 distinguishability, and identity, together with four small side facts about
-the two ends, the counterpart, and `Mark`.
+the two ends, the counterpart, and the empty carrier.
 
 `AuthorityEffect: None.`
 
@@ -19,6 +19,8 @@ and no choice and no classical reasoning are used.
 Restates: `AnomalonCosmos/TheAleph/aleph.lean`, section `Ladder`,
 lines 477-500.
 -/
+
+open Aleph.Relation
 
 namespace Aleph.ANA001.Ladder
 
@@ -98,10 +100,11 @@ theorem S2_two_ends :
 theorem counterpart_apart (x : Bool) : S2 (counterpart x) x :=
   counterpart_ne x
 
-/-- On `Mark` every relation is irreflexive and has no witness, so no
+/-- On the empty carrier every relation is irreflexive and has no witness, so no
 rung of the ladder is reached there. -/
-theorem mark_has_no_rung (r : Mark → Mark → Prop) :
+theorem empty_carrier_has_no_rung
+    (r : Aleph.EmptyCarrier.Presentation → Aleph.EmptyCarrier.Presentation → Prop) :
     Irrefl r ∧ ¬ ∃ a b, r a b :=
-  ⟨mark_every_relation_irrefl r, mark_no_witness r⟩
+  ⟨empty_irrefl r, Aleph.EmptyCarrier.no_witness r⟩
 
 end Aleph.ANA001.Ladder

@@ -71,10 +71,10 @@ theorem decoder_of_no_collision [DecidableEq A] (W : List H) (hW : ∀ h, h ∈ 
   rw [hf]
   exact Decidable.byContradiction (fun hne => hno h x ⟨(lookupByReport_spec hf).2, hne⟩)
 
-/-- On a finite listing, a decoder exists iff no witnessed collision exists. -/
+/-- On a finite listing, `Factors` holds iff no witnessed collision exists. -/
 theorem decoder_iff_no_collision [DecidableEq A] (W : List H) (hW : ∀ h, h ∈ W)
     (report : H → R) (need : H → A) (fallback : A) :
-    (∃ decode : R → A, ∀ x, decode (report x) = need x) ↔
+    Aleph.Obstruction.Factors report need ↔
       ∀ a b, ¬ Collision report need a b := by
   constructor
   · intro hd a b hc

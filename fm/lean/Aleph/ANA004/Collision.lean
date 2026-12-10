@@ -1,10 +1,10 @@
-import Aleph.ANA000.«001.Mark»
+import Aleph.«000_030_Obstruction»
 
 /-!
 # Collision: the witnessed irreflexive difference between report and need
 
-This file defines `Collision report need a b`: two occasions that send the same
-report yet call for different answers. It gives the decision procedure for that
+`Collision` is `Aleph.Obstruction.O`. This file does not give a second equation.
+It gives the decision procedure for that
 relation, its irreflexivity, its symmetry, the distinctness of the two ends of a
 witness, the failure of every decoder from reports to answers once a collision
 is present, the survival of a collision under any re-reading of the report, the
@@ -24,13 +24,15 @@ takes from other modules are restated inline here and shown directly.
 AuthorityEffect: None.
 -/
 
+open Aleph.Relation
+
 namespace Aleph
 
 variable {H R A : Type}
 
-/-- Two occasions with the same report and different needed answers. -/
-def Collision (report : H → R) (need : H → A) (a b : H) : Prop :=
-  report a = report b ∧ need a ≠ need b
+/-- `Aleph.Obstruction.O` under the collision name. -/
+abbrev Collision (report : H → R) (need : H → A) (a b : H) : Prop :=
+  Aleph.Obstruction.O report need a b
 
 /-- Collision can be decided when reports and answers have decidable equality. -/
 instance instDecidableCollision [DecidableEq R] [DecidableEq A]
@@ -53,12 +55,11 @@ theorem collision_ends_distinct {report : H → R} {need : H → A} {a b : H}
     (h : Collision report need a b) : a ≠ b :=
   irrefl_witness_ne (collision_irrefl report need) h
 
-/-- A collision rules out every map from reports that returns the needed answer each time. -/
+/-- A collision rules out `Factors` for that report and demand. -/
 theorem collision_blocks_decoder {report : H → R} {need : H → A} {a b : H}
     (h : Collision report need a b) :
-    ¬ ∃ decode : R → A, ∀ x, decode (report x) = need x :=
-  fun ⟨decode, hd⟩ =>
-    h.2 (((hd a).symm.trans (congrArg decode h.1)).trans (hd b))
+    ¬ Aleph.Obstruction.Factors report need :=
+  Aleph.Obstruction.O_blocks_factors report need h
 
 /-- Re-reading the old report through any further map keeps the collision. -/
 theorem removal_needs_structure {R' : Type} (g : R → R')

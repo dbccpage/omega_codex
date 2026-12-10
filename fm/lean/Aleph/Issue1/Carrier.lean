@@ -1,23 +1,24 @@
 import Aleph.ANA000.«000.PreGen»
 
 /-!
-# Issue 1 — first step from the mark frame
+# Issue 1 — a two-end floor is not Nat-indexed
 
 AuthorityEffect: None.
 
-This file starts from `000.PreGen` and stops there.
+This file starts from `000.PreGen`.
 The first file gives the mark frame `<>` as the bytes `[0x3C, 0x3E]`,
 a receipt for those bytes, a two-end floor, and pointed initiality of `d2`.
 
-`pregen_does_not_supply_ell2_carrier` names an inner product, completeness,
-a bounded operator, ℓ², and a closed subspace, and records that the first
-file does not supply them: each name is a parameter, and putting those
-predicates on a two-end floor still leaves a two-point carrier.
-`OnL2` is not stated here.
+`OnL2`, `ISP`, and `HilbertSpaceForm` are hosted here only as structures
+that each require an injective `Nat → X`, plus an inner product, completeness,
+a bounded operator, and a closed subspace. A two-end floor has two points,
+so that injection is absent and none of the three hosts is inhabited.
 
 Terms: `markBytes`, `Receipt`, `receive`, `Ends`, `TwoPointCarrier`,
 `floor_has_two_ends`, `unit_no_ends`, `d2`, `Initial`, `receive_exact`,
-`pregen_carrier`, `pregen_does_not_supply_ell2_carrier`.
+`NatIndexed`, `ends_not_nat_indexed`, `OnL2Host`, `NotISPHost`,
+`HilbertSpaceFormHost`, `pregen_carrier`,
+`pregen_blocks_onL2_notISP_hilbertSpaceForm`.
 -/
 
 namespace Aleph.Issue1
@@ -36,25 +37,71 @@ theorem pregen_carrier :
 
 #print axioms pregen_carrier
 
-/-- An inner product, completeness, a bounded operator, ℓ², and a closed
-subspace are not data of the first file. They enter only as parameters.
-Assuming them on every two-end floor still yields a two-point carrier. -/
-theorem pregen_does_not_supply_ell2_carrier
-    (innerProduct : ∀ {X : Type}, Ends X → X → X → Prop)
-    (completeness : ∀ {X : Type}, Ends X → Prop)
-    (boundedOperator : ∀ {X : Type}, Ends X → (X → X) → Prop)
-    (ell2 : ∀ {X : Type}, Ends X → Prop)
-    (closedSubspace : ∀ {X : Type}, Ends X → (X → Prop) → Prop) :
-    (∀ {X : Type} (_e : Ends X), TwoPointCarrier X) ∧
-    ((∀ {X : Type} (e : Ends X),
-        (∀ x y, innerProduct e x y) ∧
-          completeness e ∧
-          ell2 e ∧
-          (∀ T : X → X, boundedOperator e T) ∧
-          (∀ S : X → Prop, closedSubspace e S)) →
-      ∀ {X : Type} (_e : Ends X), TwoPointCarrier X) :=
-  ⟨floor_has_two_ends, fun _ => floor_has_two_ends⟩
+/-- An injective map from `Nat` into `X`. -/
+def NatIndexed (X : Type) : Prop :=
+  ∃ f : Nat → X, Function.Injective f
 
-#print axioms pregen_does_not_supply_ell2_carrier
+/-- A two-end floor has two points, so it admits no injection from `Nat`. -/
+theorem ends_not_nat_indexed {X : Type} (e : Ends X) : ¬ NatIndexed X := by
+  intro ⟨f, inj⟩
+  obtain ⟨_a, _b, _hab, cover⟩ := floor_has_two_ends e
+  have n01 : f 0 ≠ f 1 := fun h => absurd (inj h) (by decide : (0 : Nat) ≠ 1)
+  have n02 : f 0 ≠ f 2 := fun h => absurd (inj h) (by decide : (0 : Nat) ≠ 2)
+  have n12 : f 1 ≠ f 2 := fun h => absurd (inj h) (by decide : (1 : Nat) ≠ 2)
+  cases cover (f 0) with
+  | inl h0 =>
+    cases cover (f 1) with
+    | inl h1 => exact n01 (h0.trans h1.symm)
+    | inr h1 =>
+      cases cover (f 2) with
+      | inl h2 => exact n02 (h0.trans h2.symm)
+      | inr h2 => exact n12 (h1.trans h2.symm)
+  | inr h0 =>
+    cases cover (f 1) with
+    | inr h1 => exact n01 (h0.trans h1.symm)
+    | inl h1 =>
+      cases cover (f 2) with
+      | inl h2 => exact n12 (h1.trans h2.symm)
+      | inr h2 => exact n02 (h0.trans h2.symm)
+
+/-- What `OnL2` asks of a carrier: Nat-indexed coordinates, an inner product,
+completeness, a bounded operator, and a closed subspace. -/
+structure OnL2Host (X : Type) where
+  coords : Nat → X
+  inj : Function.Injective coords
+  innerProduct : X → X → Prop
+  completeness : Prop
+  boundedOperator : (X → X) → Prop
+  closedSubspace : (X → Prop) → Prop
+
+/-- What `not ISP` asks of a carrier. Same missing index as `OnL2Host`. -/
+structure NotISPHost (X : Type) where
+  coords : Nat → X
+  inj : Function.Injective coords
+  innerProduct : X → X → Prop
+  completeness : Prop
+  boundedOperator : (X → X) → Prop
+  closedSubspace : (X → Prop) → Prop
+
+/-- What `HilbertSpaceForm` asks of a carrier. Same missing index as `OnL2Host`. -/
+structure HilbertSpaceFormHost (X : Type) where
+  coords : Nat → X
+  inj : Function.Injective coords
+  innerProduct : X → X → Prop
+  completeness : Prop
+  boundedOperator : (X → X) → Prop
+  closedSubspace : (X → Prop) → Prop
+
+/-- A two-end floor blocks `OnL2`, `not ISP`, and `HilbertSpaceForm`:
+each host requires an injection from `Nat`, and `ends_not_nat_indexed` refuses it. -/
+theorem pregen_blocks_onL2_notISP_hilbertSpaceForm {X : Type} (e : Ends X) :
+    ¬ Nonempty (OnL2Host X) ∧
+    ¬ Nonempty (NotISPHost X) ∧
+    ¬ Nonempty (HilbertSpaceFormHost X) :=
+  ⟨fun ⟨h⟩ => ends_not_nat_indexed e ⟨h.coords, h.inj⟩,
+   fun ⟨h⟩ => ends_not_nat_indexed e ⟨h.coords, h.inj⟩,
+   fun ⟨h⟩ => ends_not_nat_indexed e ⟨h.coords, h.inj⟩⟩
+
+#print axioms pregen_blocks_onL2_notISP_hilbertSpaceForm
 
 end Aleph.Issue1
