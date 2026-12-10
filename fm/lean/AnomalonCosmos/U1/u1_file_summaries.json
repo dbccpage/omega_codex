@@ -1530,11 +1530,6 @@
     "summary": "Imports `PassageReadings` and defines namespace `OmegaCodex.U1.GenesisRealization` (no `axiom`/`sorry`). Formalizes installing a declared finite context table into a prepared Genesis passage-simulator state (`PState`) via event replay. Defines the `Prepared n s` predicate (fixed roster size `n`, non-halted state, retained and protected distinct ordered pairs, and licensed extensions) and `columnEvents`, which emits `[.setBudget 1, .addCol c]` per bounded column so the simulator's own guard can decline redundant columns. Main theorems: `install_exact` establishes that replaying `columnEvents cs` from a prepared state preserves `Prepared` and yields an observation whose `zeroP` equivalence agrees with column membership across `old ++ cs`; `realize_regime` specializes this to `contextColumns r` from an empty observation, showing in this model that the installed partition matches `collapsed r` without selecting representatives."
   },
   {
-    "name": "ComputationDescent.lean",
-    "location": "fm/lean/U1/ComputationDescent.lean",
-    "summary": "Imports `RelationFoundations` and defines namespace `Eschaton.ComputationDescent` (no `axiom`/`sorry`). Formalizes three short descent-obstruction results on top of `RelationFoundations`'s `ZeroRel`, `kernelObs`, and `edge3Sym` terms. `rejectsPair` derives `False` when a single decoder maps equal reports to distinct answers. `noDecoder` establishes that if two inputs `x, y` are `ZeroRel (kernelObs report)`-equivalent but not `ZeroRel (kernelObs question)`-equivalent, no function `decode : R → A` can satisfy `decode (report z) = question z` for all `z`. `bystanderBlocksSingleView` shows in this model that no single `view : Fin 3 → V` (with `DecidableEq V`) can satisfy `edge3Sym x y ↔ view x ≠ view y` for all `x, y : Fin 3`."
-  },
-  {
     "name": "ContactHandoff.lean",
     "location": "fm/lean/U1/ContactHandoff.lean",
     "summary": "Imports `LocalContactWarrant` and defines namespace `OmegaCodex.U1.ContactHandoff` (no `axiom`/`sorry`). Formalizes a two-port handoff where each port sends a value computed from its current contact and each grip receives the opposite port's value (`fromPeer`). `exchange_iff` characterizes simultaneous `WarrantsAt` for `bothClosed` at `live` on both grips in terms of both send maps distinguishing `false` from `true`. `compare_at_either_grip` shows that the identity peer handoff recovers `bothClosed` at either grip, while `own_reencoding_fails` establishes that re-encoding a port's own contact cannot warrant `bothClosed` at `live`. Defines `bothBecameClosed` over paired contact samples and establishes `held_contacts_defeat_freshness`, showing in this model that any readout depending only on the second sample fails to warrant freshness against held contacts."
@@ -1616,8 +1611,8 @@
   },
   {
     "name": "PartialObservation.lean",
-    "location": "fm/lean/U1/PartialObservation.lean",
-    "summary": "Imports `ComputationDescent` and defines namespace `Eschaton.PartialObservation` (no `axiom`/`sorry`). Ports the partial-observation recovery definitions from the round-001 proof of concept and specializes them to report kernels. Defines `SingleValued`, `Recovers`, and `Graph`, and establishes `no_recovery_of_collision` (a single-valued decoder cannot recover distinct observed values from colliding encodings), `graph_singleValued`, `graph_recovers_iff`, and `no_decoder_of_collision`. Specializes to `kernelNoDecoder` (connecting `ZeroRel (kernelObs report)` collisions to non-existence of a decoder for `question`) and `oneInputBlocks` (showing no single-valued decoder recovers a multi-valued relation on `Unit`)."
+    "location": "fm/lean/AnomalonCosmos/U1/PartialObservation.lean",
+    "summary": "Defines `SingleValued`, `Recovers` and `Graph` in `Eschaton.PartialObservation`. Its collision theorem rules out recovering distinct observed values at the same encoding with a single-valued decoder. `kernelNoDecoder` applies `Aleph.Obstruction.O_blocks_factors` to the supplied Genesis kernels. `oneInputBlocks` gives a multi-valued observation on `Unit`. The `Eschaton.ComputationDescent` theorems preserve the two-report conflict (`rejectsPair`), failed total decoding (`noDecoder`), and the finite three-position relation that no single view with decidable output equality can present (`bystanderBlocksSingleView`)."
   },
   {
     "name": "PartnerWalkObservation.lean",
