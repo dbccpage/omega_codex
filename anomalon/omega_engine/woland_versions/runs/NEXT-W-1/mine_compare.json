@@ -92,7 +92,9 @@
             "tr-host-check"
           ]
         }
-      ]
+      ],
+      "input_sha256": "35611018f27653c04430b1461b9da0eef570fa4037cbd73f98afc259b327822f",
+      "source_revision": "9eaab0dad50a3e6357452515cb1575e5a39ee203"
     },
     {
       "version": "v001",
@@ -102,7 +104,9 @@
       "ok": false,
       "error": "extra property: prompt_template_id",
       "operad_ids": [],
-      "stderr_empty": true
+      "stderr_empty": true,
+      "input_sha256": "dba702217fb0c3e52b1ce576ada88b13fa25c1087cb563ff05b64583c83867bf",
+      "source_revision": "9eaab0dad50a3e6357452515cb1575e5a39ee203"
     },
     {
       "version": "v001",
@@ -112,7 +116,9 @@
       "ok": false,
       "error": "extra property: prompt_template_id",
       "operad_ids": [],
-      "stderr_empty": true
+      "stderr_empty": true,
+      "input_sha256": "98e11c754f909683d856cc02345f50390e70d34c9c8eb68f750dc5c775dbf1ec",
+      "source_revision": "9eaab0dad50a3e6357452515cb1575e5a39ee203"
     },
     {
       "version": "v001",
@@ -122,7 +128,9 @@
       "ok": false,
       "error": "missing property: antibodies",
       "operad_ids": [],
-      "stderr_empty": true
+      "stderr_empty": true,
+      "input_sha256": "52aa0bd847946f772a56ed7d84a2686f9ef5ebdb4e6d67e9560bcf415cadfa2a",
+      "source_revision": "9eaab0dad50a3e6357452515cb1575e5a39ee203"
     },
     {
       "version": "v002",
@@ -132,7 +140,9 @@
       "ok": false,
       "error": "unknown command: mine-operads",
       "operad_ids": [],
-      "stderr_empty": true
+      "stderr_empty": true,
+      "input_sha256": "b0c94847e5ac05e312f59aa01f34ca81934d023d3d79a8a854ba25d1f9dde8a3",
+      "source_revision": "9eaab0dad50a3e6357452515cb1575e5a39ee203"
     },
     {
       "version": "v002",
@@ -142,7 +152,9 @@
       "ok": false,
       "error": "unknown command: screen",
       "operad_ids": [],
-      "stderr_empty": true
+      "stderr_empty": true,
+      "input_sha256": "52aa0bd847946f772a56ed7d84a2686f9ef5ebdb4e6d67e9560bcf415cadfa2a",
+      "source_revision": "9eaab0dad50a3e6357452515cb1575e5a39ee203"
     },
     {
       "version": "v003",
@@ -152,7 +164,9 @@
       "ok": false,
       "error": "unknown command: mine-operads",
       "operad_ids": [],
-      "stderr_empty": true
+      "stderr_empty": true,
+      "input_sha256": "b0c94847e5ac05e312f59aa01f34ca81934d023d3d79a8a854ba25d1f9dde8a3",
+      "source_revision": "94fe5fbdafd4e017acf8611b9e60d489a10e3531"
     },
     {
       "version": "v003",
@@ -162,7 +176,9 @@
       "ok": false,
       "error": "unknown command: screen",
       "operad_ids": [],
-      "stderr_empty": true
+      "stderr_empty": true,
+      "input_sha256": "52aa0bd847946f772a56ed7d84a2686f9ef5ebdb4e6d67e9560bcf415cadfa2a",
+      "source_revision": "94fe5fbdafd4e017acf8611b9e60d489a10e3531"
     },
     {
       "version": "v003",
@@ -172,7 +188,9 @@
       "ok": false,
       "error": "NOT_TAPE_V001_STAGE token=PROPOSE operad_id_emitted=false",
       "operad_ids": [],
-      "stderr_empty": true
+      "stderr_empty": true,
+      "input_sha256": "46e2cd67e86343af28dd4161806dd242a2874831fe4ca3fcdcc11d9d5220b42b",
+      "source_revision": "94fe5fbdafd4e017acf8611b9e60d489a10e3531"
     },
     {
       "version": "v003",
@@ -182,7 +200,104 @@
       "ok": false,
       "error": "CLOSED_ALPHABET token=operad_compressed operad_id_emitted=false",
       "operad_ids": [],
+      "stderr_empty": true,
+      "input_sha256": "7a32ed3c4afd74cb70db8009b40b72a00e4316689288d967c0adac80a3dce748",
+      "source_revision": "94fe5fbdafd4e017acf8611b9e60d489a10e3531"
+    },
+    {
+      "version": "v001",
+      "label": "mine_attachment_trace",
+      "cmd": "mine-operads",
+      "exit": 0,
+      "ok": true,
+      "error": null,
+      "operad_ids": [
+        "op_dbb295b2e7391546d24ea194534d6cf131434b0a8098369a3802b5eb1c685b60"
+      ],
+      "tape_id": null,
+      "source_operad_id": null,
+      "input_sha256": "addf798b369e71d773c9c98484a7a02d5b4010eec1de6cca274be6cf867907e8",
+      "source_revision": "9eaab0dad50a3e6357452515cb1575e5a39ee203",
+      "stderr_empty": true
+    },
+    {
+      "version": "v003",
+      "label": "tape_eight_glyph_fixture",
+      "cmd": "tape",
+      "exit": 0,
+      "ok": true,
+      "error": null,
+      "operad_ids": [],
+      "tape_id": "op_0cb858847960969e455bc647353c815573fb6daf9437c61772794f69916e9e9f",
+      "source_operad_id": null,
+      "input_sha256": "0a2f18d43ced3a51df2e6dfd0594eb6cc30ad4e799dbd904159e609ee87758df",
+      "source_revision": "94fe5fbdafd4e017acf8611b9e60d489a10e3531",
+      "stderr_empty": true
+    },
+    {
+      "version": "v003",
+      "label": "tape_rejects_template_field",
+      "cmd": "tape",
+      "exit": 1,
+      "ok": false,
+      "error": "extra property: prompt_template_id",
+      "operad_ids": [],
+      "tape_id": null,
+      "source_operad_id": null,
+      "input_sha256": "2e040e77deb1e233b868845b8455638ab4ef540f075dfe6c669f7c5ad62dc696",
+      "source_revision": "94fe5fbdafd4e017acf8611b9e60d489a10e3531",
+      "stderr_empty": true
+    },
+    {
+      "version": "v003",
+      "label": "attach_explicit_fixture",
+      "cmd": "tape",
+      "exit": 0,
+      "ok": true,
+      "error": null,
+      "operad_ids": [],
+      "tape_id": "op_0cb858847960969e455bc647353c815573fb6daf9437c61772794f69916e9e9f",
+      "source_operad_id": "op_dbb295b2e7391546d24ea194534d6cf131434b0a8098369a3802b5eb1c685b60",
+      "input_sha256": "ed0896e3c8fcf568c4b2a2225bcb9da338ba0df151bf11f7e019d61e4455ad53",
+      "source_revision": "94fe5fbdafd4e017acf8611b9e60d489a10e3531",
+      "stderr_empty": true
+    },
+    {
+      "version": "v003",
+      "label": "leave_recorded",
+      "cmd": "tape",
+      "exit": 0,
+      "ok": true,
+      "error": null,
+      "operad_ids": [],
+      "tape_id": null,
+      "source_operad_id": null,
+      "input_sha256": "51d9f2b28ec570092fff8d708f93037a9bff0d4c1777dd4300d0f349af67f8ce",
+      "source_revision": "94fe5fbdafd4e017acf8611b9e60d489a10e3531",
       "stderr_empty": true
     }
-  ]
+  ],
+  "cross_version_mining_equivalence": false,
+  "replay_driver": "anomalon/omega_engine/woland_versions/runs/NEXT-W-1/replay.py",
+  "replay_manifest": "anomalon/omega_engine/woland_versions/runs/NEXT-W-1/replay_manifest.json",
+  "executables": {
+    "v001": {
+      "manifest": "src/rust/omega_engine/woland_v001/Cargo.toml",
+      "source_revision": "9eaab0dad50a3e6357452515cb1575e5a39ee203",
+      "source_sha256": "55e27f767447666de727408a4b8d4d48465f82f3ff0b11d3b5f2155285a9e31a",
+      "recorded_binary_sha256": "a81bd105bd488195f043d055375eb36a69288cbbe814e1b1267e76a6b6cb17bf"
+    },
+    "v002": {
+      "manifest": "src/rust/omega_engine/woland_v002/Cargo.toml",
+      "source_revision": "9eaab0dad50a3e6357452515cb1575e5a39ee203",
+      "source_sha256": "c02a347479dc09afff25f3db4cc1816261f662563733876f92f07d7211ee650e",
+      "recorded_binary_sha256": "0186b3f62968dd9a23295d0f0774dae8494e8a04e78b7a0bf9b3e2300fc8354c"
+    },
+    "v003": {
+      "manifest": "src/rust/omega_engine/woland_v003/Cargo.toml",
+      "source_revision": "94fe5fbdafd4e017acf8611b9e60d489a10e3531",
+      "source_sha256": "2173630eeaca591323cdbee1de6e64ac798975d4d1fe08393a51c1a8211c9c7a",
+      "recorded_binary_sha256": "0956c3f4d5ab15565c96d096e6a40213ebd41f459658897e37f5741a7d2f065a"
+    }
+  }
 }

@@ -3,7 +3,18 @@
 **AuthorityEffect:** None
 **authorized_by:** null
 
-**Terms.** These are drafts for review. This file sits outside the three trees named by the compressed-documentation ledger, so that ledger is unchanged. v004 through v010 keep the single capability already written in `experiments/anomalon/omega_engine_moscow/woland_v0001/roadmap_v002_v010.md`. This file does not rebuild those versions and does not assign their capability to a second version. v011 through v042 each add one catalog binding taken from anomalon commit `9bd9ef0881e2b54fc9e1cd63a1c93159479fa78e`, tree `omega_engine_pfp/`. The yaml is cited, not copied. v043 through v100 have no capability until a later census names one unbound file in that tree. A version whose demo cannot be stated as a failing test does not start. `authority_effect` stays `None`. `authorized_by` stays null. This file is not a receipt and not a V1.0RC.
+**Terms.** These are drafts for review. This file sits outside the three trees named by the compressed-documentation ledger, so that ledger is unchanged. v004 through v010 keep the single capability already written in `experiments/anomalon/omega_engine_moscow/woland_v0001/roadmap_v002_v010.md`. This file does not rebuild those versions and does not assign their capability to a second version. v011 is one milestone because a mine then accepts an allowed template id. v012 is one catalog registration. The eleven stage rows and twenty mode paths are data rows inside that registration. They are not thirty-one versions. The yaml is cited from anomalon commit `9bd9ef0881e2b54fc9e1cd63a1c93159479fa78e`, tree `omega_engine_pfp/`, and it is not copied. Versions after v012 are not assigned. A later milestone is added only when the four answers below can be written for it. `authority_effect` stays `None`. `authorized_by` stays null. This file is not a receipt and not a V1.0RC.
+
+## Milestone rule
+
+Each milestone after v010 answers four questions:
+
+1. What obstruction currently stops a specified run?
+2. What new operation or structure addresses it?
+3. Which positive example now succeeds that previously could not?
+4. Which near miss does the implementation reject, and what evidence explains the rejection?
+
+A version that only prints a file name, or whose falsifier already holds while the operation is absent, does not answer those questions and is not a separate version.
 
 The mine that prompted this draft is `anomalon/omega_engine/woland_versions/runs/NEXT-W-1/MINE.md`. v001 through v003 do not load a prompt template. v001 rejects the key `prompt_template_id`. v002 and v003 have no `mine-operads` command and no `screen` command.
 
@@ -33,83 +44,81 @@ Each row's capability, demo, and falsifier stay in `experiments/anomalon/omega_e
 
 ## v011 prompt template gate
 
-**New capability.** A mine body carries `prompt_template_id`. The id is one of the twelve `templates/` slugs, or the finite-QM profile id `omega.pfp.finite-qm.prompt-template.v2`. Any other string, and a missing id, is refused before an operad id is made.
+**Obstruction.** v001 refuses `prompt_template_id` as an extra property, so a mine that names a template cannot run.
 
-Slugs read from `omega_engine_pfp/infrastructure/yaml/prompts/templates/` on that anomalon commit: `operad_compressed`, `operad_categorical`, `p_star_family`, `p_subprompt_family`, `pfp_r0001`, `pfp_t0001`, `pfp_t0002`, `pfp_t0003`, `role_registry`, `single_slot`, `standard_base`, `typed_contract`. The finite-QM header is `prompts/finite_qm/prompt_template.yaml`. The operad catalog json stays out of the system prompt, as that directory's README says. This version does not send the template to a model.
+**Operation.** A mine body carries `prompt_template_id`. The id is one of the twelve `templates/` slugs, or the finite-QM profile id `omega.pfp.finite-qm.prompt-template.v2`. Any other string, and a missing id, is refused before an operad id is made.
 
-**Demo.** A fixture whose id is `operad_compressed` passes the gate and may then be mined by the v001 rules. A fixture with no id fails before an id exists.
+**Positive example.** A fixture whose id is `operad_compressed` passes the gate and may then be mined by the v001 rules. That call does not succeed on v001 today.
 
-**Falsifier.** A test that mines the recorded NEXT-W-1 traces with no `prompt_template_id`, or with a slug outside that list, and still emits an operad id, must fail.
+**Near miss.** A fixture with no id, or with a slug outside that list, fails before an id exists. The error is the evidence. The recorded NEXT-W-1 traces stay without a template id.
 
-The recorded NEXT-W-1 traces do not receive a template id in this draft. The finite-QM profile was not the prompt those rows used.
+Slugs read from `omega_engine_pfp/infrastructure/yaml/prompts/templates/` on that anomalon commit: `operad_compressed`, `operad_categorical`, `p_star_family`, `p_subprompt_family`, `pfp_r0001`, `pfp_t0001`, `pfp_t0002`, `pfp_t0003`, `role_registry`, `single_slot`, `standard_base`, `typed_contract`. The finite-QM header is `prompts/finite_qm/prompt_template.yaml`. The operad catalog json stays out of the system prompt, as that directory's README says. This version does not send the template to a model. The recorded NEXT-W-1 traces do not receive a template id in this draft. The finite-QM profile was not the prompt those rows used.
 
-## v012–v022 one PFP stage each
+## v012 catalog registration
 
-**New capability.** The version records one stage file name, the requires list below, and the executor kind. It does not run the pipeline. It does not rename the stage into a v001 stage. The seat string is an inactive label.
+**Obstruction.** Woland has no operation that returns one of these cited stage rows or mode paths. A run that asks for the stage 2 requires list cannot get that row from this engine.
 
-| Version | File | Requires | Executor | Inactive seat label |
-| --- | --- | --- | --- | --- |
-| v012 | `stage_1_admit.yaml` | none | host | none |
-| v013 | `stage_2_ideation.yaml` | 1 | model | `seat_begemot` |
-| v014 | `stage_3_audit.yaml` | 1, 2 | model | `seat_koroviev` |
-| v015 | `stage_4_l2_extraction.yaml` | 2, 3 | model | `seat_begemot` |
-| v016 | `stage_5_evaluation.yaml` | 2, 4 | host | `seat_woland` |
-| v017 | `stage_6_adversarial.yaml` | 2, 4, 5 | model | `seat_margarita` |
-| v018 | `stage_7_challenge_replay.yaml` | 4, 5, 6 | host | none |
-| v019 | `stage_8_selection.yaml` | 5, 7 | host | `seat_the_master` |
-| v020 | `stage_9_receipt.yaml` | 1, 5, 7 | host | none |
-| v021 | `stage_10_hand_off.yaml` | 9 | host | none |
-| v022 | `stage_11_evidence_plan.yaml` | 9 | model | none |
+**Structure.** One registration stores the eleven stage rows and the twenty mode paths below as data. It does not run the pipeline. It does not rename a stage into a v001 stage. The seat string is an inactive label. It does not execute a mode, does not open a socket, and does not treat a mode title as a mathematical result. Mode 18's catalog title mentions a moduli variety. Naming that file does not close `NEXT-W-1`.
 
-Source of the requires table: `omega_engine_pfp/infrastructure/yaml/stages/README.md` on the cited commit. A later build reads the stage yaml and checks that the README row still matches. A mismatch is a refusal, not a silent edit.
+**Positive example.** A request for `stage_2_ideation.yaml` returns requires `1`, executor `model`, and inactive seat label `seat_begemot`. A request for mode 2 returns `mode_02_packets_and_sealed_envelopes/contract.yaml`. Neither request succeeds before this registration exists.
 
-**Demo.** The version prints its one file name and its requires list, with `authorized_by` null.
+**Near miss.** A request that accepts a PFP file name as a v001 stage token, dispatches an inactive seat, executes a mode contract, or changes `NEXT-W-1` because mode 18 was named, is refused. The refusal text is the evidence. Those refusals already hold while the registration is absent, so this milestone also has to return the positive row.
 
-**Falsifier.** A test that accepts the PFP name as a v001 stage token, or that dispatches the inactive seat, must fail.
+### Stage rows
 
-## v023–v042 one mode each
+| File | Requires | Executor | Inactive seat label |
+| --- | --- | --- | --- |
+| `stage_1_admit.yaml` | none | host | none |
+| `stage_2_ideation.yaml` | 1 | model | `seat_begemot` |
+| `stage_3_audit.yaml` | 1, 2 | model | `seat_koroviev` |
+| `stage_4_l2_extraction.yaml` | 2, 3 | model | `seat_begemot` |
+| `stage_5_evaluation.yaml` | 2, 4 | host | `seat_woland` |
+| `stage_6_adversarial.yaml` | 2, 4, 5 | model | `seat_margarita` |
+| `stage_7_challenge_replay.yaml` | 4, 5, 6 | host | none |
+| `stage_8_selection.yaml` | 5, 7 | host | `seat_the_master` |
+| `stage_9_receipt.yaml` | 1, 5, 7 | host | none |
+| `stage_10_hand_off.yaml` | 9 | host | none |
+| `stage_11_evidence_plan.yaml` | 9 | model | none |
 
-**New capability.** The version records one mode file path from `modes/modes_manifest.yaml`. It does not execute the mode, does not open a socket, and does not treat the mode title as a mathematical result. Mode 18's catalog title mentions a moduli variety. Binding that file does not close `NEXT-W-1`.
+Source of the requires table: `omega_engine_pfp/infrastructure/yaml/stages/README.md` on the cited commit. A later build reads the stage yaml and checks that the README row still matches. A mismatch is a refusal, not a silent edit. Source of the mode paths: `omega_engine_pfp/infrastructure/yaml/modes/modes_manifest.yaml` on the same commit.
 
-| Version | Manifest id | File |
-| --- | --- | --- |
-| v023 | 1 | `mode_01_hieroglyphics_and_glyph_alphabets/contract.yaml` |
-| v024 | 2 | `mode_02_packets_and_sealed_envelopes/contract.yaml` |
-| v025 | 3 | `mode_03_attention_head_and_logit_steering/contract.yaml` |
-| v026 | 4 | `mode_04_epistemic_antibody_injections/contract.yaml` |
-| v027 | 5 | `mode_05_skill_injection_and_operad_morphisms/contract.yaml` |
-| v028 | 6 | `mode_06_cot_scratchpad_boundary_probes/contract.yaml` |
-| v029 | 7 | `mode_07_sn_permutation_and_braid_equivariance/contract.yaml` |
-| v030 | 8 | `mode_08_discrete_cochain_involutions/contract.yaml` |
-| v031 | 9 | `mode_09_lean4_proof_kernel_elaboration/contract.yaml` |
-| v032 | 10 | `mode_10_cemetery_dag_mining/contract.yaml` |
-| v033 | 11 | `mode_11_woland_adversarial_tribunal/contract.yaml` |
-| v034 | 12 | `mode_12_simplicial_triangulation_and_regge/contract.yaml` |
-| v035 | 13 | `mode_13_normal_form_confluent_chase/contract.yaml` |
-| v036 | 14 | `mode_14_fail_closed_typed_refusal/contract.yaml` |
-| v037 | 15 | `mode_15_interactive_tui_repl_board/contract.yaml` |
-| v038 | 16 | `mode_16_4e_cognitive_autopoiesis/contract.yaml` |
-| v039 | 17 | `mode_17_polygraph_confluence_consensus/contract.yaml` |
-| v040 | 18 | `mode_18_mub6_moduli_variety/contract.yaml` |
-| v041 | 19 | `mode_19_genesis_first_cut_arb/contract.yaml` |
-| v042 | 20 | `mode_20_multi_agent_debate_oversight/contract.yaml` |
+### Mode rows
 
-**Demo.** The version prints its manifest id and file path, with `authority_effect` `None`.
+| Manifest id | File |
+| --- | --- |
+| 1 | `mode_01_hieroglyphics_and_glyph_alphabets/contract.yaml` |
+| 2 | `mode_02_packets_and_sealed_envelopes/contract.yaml` |
+| 3 | `mode_03_attention_head_and_logit_steering/contract.yaml` |
+| 4 | `mode_04_epistemic_antibody_injections/contract.yaml` |
+| 5 | `mode_05_skill_injection_and_operad_morphisms/contract.yaml` |
+| 6 | `mode_06_cot_scratchpad_boundary_probes/contract.yaml` |
+| 7 | `mode_07_sn_permutation_and_braid_equivariance/contract.yaml` |
+| 8 | `mode_08_discrete_cochain_involutions/contract.yaml` |
+| 9 | `mode_09_lean4_proof_kernel_elaboration/contract.yaml` |
+| 10 | `mode_10_cemetery_dag_mining/contract.yaml` |
+| 11 | `mode_11_woland_adversarial_tribunal/contract.yaml` |
+| 12 | `mode_12_simplicial_triangulation_and_regge/contract.yaml` |
+| 13 | `mode_13_normal_form_confluent_chase/contract.yaml` |
+| 14 | `mode_14_fail_closed_typed_refusal/contract.yaml` |
+| 15 | `mode_15_interactive_tui_repl_board/contract.yaml` |
+| 16 | `mode_16_4e_cognitive_autopoiesis/contract.yaml` |
+| 17 | `mode_17_polygraph_confluence_consensus/contract.yaml` |
+| 18 | `mode_18_mub6_moduli_variety/contract.yaml` |
+| 19 | `mode_19_genesis_first_cut_arb/contract.yaml` |
+| 20 | `mode_20_multi_agent_debate_oversight/contract.yaml` |
 
-**Falsifier.** A test that runs the mode contract, or that changes `NEXT-W-1` because mode 18 was named, must fail.
+## Versions after v012
 
-## v043–v100
+No further version is assigned. A later milestone starts only when its four answers name an obstruction, a new operation, a positive example that previously failed, and a near miss with the evidence for the refusal. This draft does not pre-count those milestones and does not invent file names for them.
 
-No capability is assigned. Each number is reserved for one unbound file under `omega_engine_pfp/` named by a later census of a named anomalon commit. The census skips files already bound in v011 through v042. A version in this range does not start without that file name. This draft does not invent the file, the demo, or the falsifier.
-
-Directories seen at the yaml root, and not scheduled above, include `contracts`, `cycle_balance`, `demo_runners`, `fixtures`, `gates`, `judge_audit`, `rewriting`, `schemas`, `taxonomy`, and `wires`, plus `pfp_data_types.yaml`. They are eligible for a later census. They are not assigned here. The rest of `omega_engine_pfp/` outside `infrastructure/yaml/` is also unassigned. Package roots seen and not scheduled: `controllers`, `convergence`, `documentation`, `domain`, `entrypoints`, `experiments`, `fixtures`, `infrastructure`, `packet_schemas`, `regimes`, `scripts`, `tests`, `type_register`, `use_cases`, `workflows`.
+Directories seen at the yaml root, and not rows in the registration above, include `contracts`, `cycle_balance`, `demo_runners`, `fixtures`, `gates`, `judge_audit`, `rewriting`, `schemas`, `taxonomy`, and `wires`, plus `pfp_data_types.yaml`. They are not assigned to version numbers. The rest of `omega_engine_pfp/` outside `infrastructure/yaml/` is also unassigned. Package roots seen and not scheduled: `controllers`, `convergence`, `documentation`, `domain`, `entrypoints`, `experiments`, `fixtures`, `infrastructure`, `packet_schemas`, `regimes`, `scripts`, `tests`, `type_register`, `use_cases`, `workflows`.
 
 ## Claim boundary
 
-Supports: a schedule that leaves v004–v010 on their signed capabilities, names one prompt-template gate, names eleven stage files, and names twenty mode files, each as one future version.
+Supports: a schedule that leaves v004–v010 on their signed capabilities, names one prompt-template gate, and keeps the eleven stage rows and twenty mode paths as data in one later registration.
 
-Does not support: that any version from v004 onward is built, that a PFP stage or mode has been executed, that the recorded NEXT-W-1 traces used a template, or that a catalog title is a mathematical result.
+Does not support: that any version from v004 onward is built, that a PFP stage or mode has been executed, that the recorded NEXT-W-1 traces used a template, that v002 or v003 mined those operads, or that a catalog title is a mathematical result.
 
-Narrowest defensible claim: v001–v003 mine without a prompt template, and the next designs cite the anomalon PFP tree one file at a time without merging its stages or seats into the v001 lists.
+Narrowest defensible claim: v001 reproduces the three recorded operad IDs. v002 and v003 do not implement `mine-operads`, so this run does not establish cross-version mining equivalence. None of these calls loaded a prompt template. v003's `tape` command is a separate letter-fixture operation.
 
 Next test: review this draft against `experiments/anomalon/omega_engine_moscow/woland_v0001/roadmap_v002_v010.md` before v004 is built. v004's failing test is still the one in that file.
