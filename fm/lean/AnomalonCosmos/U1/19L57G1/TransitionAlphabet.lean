@@ -7,7 +7,7 @@
                     Port notes (version drift): none.
    Renamed        : 2026-10-27, directory and namespace names only (lean4/RENAMES.json).
    AuthorityEffect: None. -/
-import PrimitivePassage
+import Aleph.«0.3.3.0.0.Passage»
 
 /-!
 # A declared one-step codebook for the passage dynamics
