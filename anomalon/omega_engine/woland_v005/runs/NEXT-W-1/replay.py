@@ -61,6 +61,8 @@ class Case:
 
 def compare(case, got, validate):
     # Encoding preserves bool/int/null distinctions recursively, including missing keys.
+    if not isinstance(got, dict):
+        return [f"{case.label}: malformed observation"]
     problems = []
     if wire(got, sort=True) != wire(case.expected(), sort=True):
         problems.append(f"{case.label}: full reply or envelope differs")
@@ -127,24 +129,34 @@ def check_rows(cases, rows, validate):
 
 
 def build(versions):
-    env = os.environ.copy()
-    env.pop("CARGO_TARGET_DIR", None)
+    binaries = {}
     for version in versions:
-        result = subprocess.run(["cargo", "build", "--offline", "--locked", "--manifest-path",
-                                 str(crate(version) / "Cargo.toml")], cwd=ROOT, env=env, capture_output=True)
+        name = f"woland_{version}"
+        result = subprocess.run(
+            ["cargo", "build", "--offline", "--locked", "--bin", name, "--message-format=json",
+             "--manifest-path", str(crate(version) / "Cargo.toml")],
+            cwd=ROOT, capture_output=True,
+        )
         if result.returncode:
-            raise ValueError(result.stderr.decode(errors="replace"))
+            raise ValueError((result.stderr + result.stdout).decode(errors="replace"))
+        artifacts = [json.loads(line) for line in result.stdout.splitlines()]
+        executables = [item["executable"] for item in artifacts
+                       if item["reason"] == "compiler-artifact" and item["target"]["name"] == name
+                       and "bin" in item["target"]["kind"] and item.get("executable")]
+        if len(executables) != 1:
+            raise ValueError(f"Cargo reported {len(executables)} executables for {name}")
+        binaries[version] = Path(executables[0])
+    return binaries
 
 
 def execute(cases, validate):
     versions = sorted({case.version for case in cases})
-    build(versions)
+    binaries = build(versions)
     env = {key: os.environ[key] for key in BIN_ENV if key in os.environ}
     rows = []
     with tempfile.TemporaryDirectory(prefix="woland-replay-") as directory:
         for case in cases:
-            exe = crate(case.version) / "target/debug" / (f"woland_{case.version}" + (".exe" if os.name == "nt" else ""))
-            result = subprocess.run([str(exe)], input=wire({"cmd": case.cmd, "body": case.body}),
+            result = subprocess.run([str(binaries[case.version])], input=wire({"cmd": case.cmd, "body": case.body}),
                                     cwd=directory, env=env, capture_output=True, timeout=90)
             if result.stderr:
                 raise ValueError(f"{case.label}: executable wrote stderr")
@@ -181,9 +193,12 @@ def run(here, version, make_cases, validate, self_cases, profile="offline", prof
     for name in ("self-test", "check-live", "record"):
         modes.add_argument("--" + name, action="store_true")
     parser.add_argument("--revision", action="append", default=[], metavar="VERSION=COMMIT")
+    parser.add_argument("--require-profile", choices=profiles)
     args = parser.parse_args()
     path = Path(here).resolve().with_name("connect_manifest.json")
     try:
+        if args.require_profile is not None and args.require_profile != profile:
+            raise ValueError(f"required profile {args.require_profile}, found {profile}")
         if args.self_test:
             self_test(version, *self_cases(), validate)
             print(f"{version} self-test PASS: altered payload, non-null absent row, bogus source revision")
