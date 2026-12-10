@@ -460,6 +460,25 @@ def wdp_owned_test(path: str) -> bool:
     return path in WDP_TESTS
 
 
+WOLAND_CONNECT_FILES = (
+    "anomalon/omega_engine/woland_v004/runs/NEXT-W-1/connect.py",
+    "anomalon/omega_engine/woland_v004/runs/NEXT-W-1/connect_manifest.json",
+    "anomalon/omega_engine/woland_v001/runs/NEXT-W-1/traces.json",
+    "anomalon/omega_engine/woland_v003/runs/NEXT-W-1/attachment_trace.json",
+)
+WOLAND_CONNECT_PREFIXES = (
+    "src/rust/omega_engine/woland_v001/",
+    "src/rust/omega_engine/woland_v002/",
+    "src/rust/omega_engine/woland_v003/",
+    "src/rust/omega_engine/woland_v004/",
+)
+
+
+def woland_connect_selected(files: Sequence[str]) -> bool:
+    """True when the v004 replay's runner, manifest, fixtures, or crate inputs change."""
+    return any(path in WOLAND_CONNECT_FILES or path.startswith(WOLAND_CONNECT_PREFIXES) for path in files)
+
+
 def development_plan(root: Path, base: str) -> dict:
     """Select work before installing dependencies; never truncate test coverage."""
     files = affected_paths(root, base)
@@ -494,6 +513,8 @@ def development_plan(root: Path, base: str) -> dict:
         "providers": providers, "wdp": wdp, "integration": integration,
         "build_host": host, "build_example": example,
         "woland_v003": any(p.startswith("src/rust/omega_engine/woland_v003/") for p in files),
+        "woland_v004": any(p.startswith("src/rust/omega_engine/woland_v004/") for p in files),
+        "woland_v004_connect": woland_connect_selected(files),
         "notebooks": any(p.startswith("omega_engine_education/") for p in remaining),
         "paper_tools": False,
         "alpha_source": any("099_project_anomalon/000_the_alpha_engine_replayable_harness/code/" in p
