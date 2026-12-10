@@ -43,9 +43,20 @@ theorem question_labels_kernel (D : List Nat) (questions : List (Nat → Nat))
   (canonicalLabels_kernel D _ i j).trans
     (pQ_exact D questions _ (List.getElem_mem i.isLt) _ (List.getElem_mem j.isLt))
 
+/-- An observer missing a distinction can agree with two presentations that
+normalize to different words, even with the source enumeration fixed. -/
+theorem observer_does_not_fix_labels (D : List Nat) (E : Evaluator) {x y : Nat}
+    (hx : x ∈ D) (hy : y ∈ D) (distinct : x ≠ y) (missed : verdictB E x y = false) :
+    ∃ p q : Presentation, Consistent D E p ∧ Consistent D E q ∧
+      canonicalLabels D p ≠ canonicalLabels D q := by
+  obtain ⟨p, q, hp, hq, same, separated⟩ :=
+    observer_cannot_read_resolution D E hx hy distinct missed
+  exact ⟨p, q, hp, hq, fun eq => separated (((canonicalLabels_eq_iff D p q).mp eq x hx y hy).mp same)⟩
+
 #print axioms canonicalLabels_kernel
 #print axioms canonicalLabels_eq_iff
 #print axioms canonicalLabels_idempotent
 #print axioms question_labels_kernel
+#print axioms observer_does_not_fix_labels
 
 end Aleph.FiniteReport

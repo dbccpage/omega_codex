@@ -34,7 +34,7 @@ Sections
      theorem that a raw inscription alone never terminalizes to Contact.
 -/
 import WTFATA
-import ObserverBridge
+import Aleph.«0.2.3.0.0.ObserverBridge»
 
 set_option autoImplicit false
 

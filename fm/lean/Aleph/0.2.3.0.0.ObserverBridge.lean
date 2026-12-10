@@ -1,3 +1,7 @@
+import Aleph.«0.0.0.0.4.Refinement»
+import AnomalonCosmos.U0.Observation
+import ReportFiberDescent
+
 /-!
 # ObserverBridge — referee experiments (core Lean 4.33, no Mathlib)
 
@@ -14,11 +18,11 @@ variable {S : Type u} {OA : Type v} {OB : Type w}
 
 /-- Kernel inclusion: whatever A cannot tell apart, B cannot either. -/
 def KerLE (QA : S → OA) (QB : S → OB) : Prop :=
-  ∀ s t, QA s = QA t → QB s = QB t
+  ReportFiberDescent.ConstantOnFibers QA QB
 
 /-- A translation realizes B on the image of A. -/
 def Translates (QA : S → OA) (QB : S → OB) : Prop :=
-  ∃ T : OA → OB, ∀ s, T (QA s) = QB s
+  Aleph.Obstruction.Factors QA QB
 
 /-! ## 1. Factorization obstruction (candidate B of the directive) -/
 
@@ -272,12 +276,82 @@ theorem kerLE_not_decidable_misaligned :
 
 /-- (c) Aligned joint data decides it: on a finite carrier with decidable
 report equality, `KerLE` is a decidable proposition and `decide` settles it. -/
-instance : Decidable (KerLE q3A q3A) := by unfold KerLE; infer_instance
-instance : Decidable (KerLE q3A q3B) := by unfold KerLE; infer_instance
+instance : Decidable (KerLE q3A q3A) := by unfold KerLE ReportFiberDescent.ConstantOnFibers; infer_instance
+instance : Decidable (KerLE q3A q3B) := by unfold KerLE ReportFiberDescent.ConstantOnFibers; infer_instance
 theorem aligned_decides_pos : KerLE q3A q3A := by decide
 theorem aligned_decides_neg : ¬ KerLE q3A q3B := by decide
 
 end ObserverBridge
+
+namespace Aleph.ReportDescent
+
+open ObserverBridge Obstruction
+
+universe u v w z
+variable {X : Type u} {R : Type v} {Q : Type w} {T : Type z}
+
+/-- Inclusion of the report kernel gives exactly one decoder on its actual
+image. This uses the representative in the existing image-descent theorem. -/
+theorem image_decoder_iff (p : X → R) (q : X → Q) :
+    (∃ d : ReportFiberDescent.Image p → Q, (∀ x, d (ReportFiberDescent.lifted p x) = q x) ∧
+      ∀ d', (∀ x, d' (ReportFiberDescent.lifted p x) = q x) → d' = d) ↔ KerLE p q :=
+  ReportFiberDescent.unique_decoder_iff p q
+
+/-- On the quotient by equality of reported values, `Quotient.lift` gives
+a decoder from kernel inclusion without choosing a representative. -/
+theorem quotient_decoder_iff (p : X → R) (q : X → Q) :
+    Factors (OmegaCodexEschaton.Observation.project
+      (OmegaCodexEschaton.Observation.kernelObs p)) q ↔ KerLE p q :=
+  OmegaCodexEschaton.Observation.descends_iff (OmegaCodexEschaton.Observation.kernelObs p) q
+
+/-- On the empty source, kernel inclusion is vacuous, while a total
+translation would have to return an element of the empty need type. -/
+theorem empty_inclusion_without_translation :
+    KerLE emptyReport emptyAnswer ∧ ¬ Translates emptyReport emptyAnswer :=
+  ⟨fun x => (nomatch x), empty_source_no_factors⟩
+
+/-- A witnessed equal-report/unequal-need pair refutes kernel inclusion. -/
+theorem witness_blocks_inclusion {p : X → R} {q : X → Q} {a b : X}
+    (h : O p q a b) : ¬ KerLE p q :=
+  fun includes => h.2 (includes a b h.1)
+
+/-- With stable equality of need values, absence of an obstruction on every
+pair suffices for kernel inclusion. -/
+theorem inclusion_iff_no_witness (p : X → R) (q : X → Q)
+    (stable : ∀ x y : Q, ¬ (x ≠ y) → x = y) :
+    KerLE p q ↔ ∀ a b, ¬ O p q a b := by
+  constructor
+  · exact fun includes _ _ h => witness_blocks_inclusion h includes
+  · exact fun none a b same => stable _ _ (fun differs => none a b ⟨same, differs⟩)
+
+/-- An old-coordinate function transports the same witnessed obstruction. -/
+theorem coarsened_witness {p : X → R} {q : X → Q} {a b : X}
+    (h : O p q a b) (g : R → T) : O (g ∘ p) q a b :=
+  ⟨congrArg g h.1, h.2⟩
+
+/-- Successful decoding after adding a coordinate requires this coordinate
+to distinguish the witnessed pair. -/
+theorem added_coordinate_must_separate {p : X → R} {q : X → Q} {a b : X}
+    (h : O p q a b) (extra : X → T) (decoded : Factors (Refinement.Joint p extra) q) :
+    extra a ≠ extra b :=
+  fun e => O_blocks_factors _ q ⟨(Refinement.joint_eq_iff p extra a b).mpr ⟨h.1, e⟩, h.2⟩ decoded
+
+/-- Computing the new coordinate from the old report preserves its witnessed
+collision, and the resulting pair report cannot decode the need. -/
+theorem derived_coordinate_blocks {p : X → R} {q : X → Q} {a b : X}
+    (h : O p q a b) (g : R → T) : ¬ Factors (Refinement.Joint p (g ∘ p)) q :=
+  fun decoded => added_coordinate_must_separate h (g ∘ p) decoded (congrArg g h.1)
+
+#print axioms image_decoder_iff
+#print axioms quotient_decoder_iff
+#print axioms empty_inclusion_without_translation
+#print axioms witness_blocks_inclusion
+#print axioms inclusion_iff_no_witness
+#print axioms coarsened_witness
+#print axioms added_coordinate_must_separate
+#print axioms derived_coordinate_blocks
+
+end Aleph.ReportDescent
 
 #print axioms ObserverBridge.kerLE_not_decidable_from_A_alone
 #print axioms ObserverBridge.kerLE_not_decidable_misaligned
