@@ -1,6 +1,8 @@
 # SPDX-License-Identifier: Apache-2.0
 # Copyright 2026 Jeremy H. Carroll
 
+from dataclasses import replace
+
 import pytest
 
 from omega_engine_majorana.engines.finite_readout import (
@@ -136,33 +138,25 @@ def test_float_and_bool_are_not_exact_witnesses():
         algebraic_parity_or_refuse(True, 1, -1)
 
 
-def test_cleared_pair_flips_and_a_zero_denominator_is_not_domination():
-    q_left = left_cleared(quarter())
-    q_right = right_cleared(quarter())
-    s_left = left_cleared(sixteenth())
-    s_right = right_cleared(sixteenth())
-    z_left = left_cleared(zero_gamma())
-    z_right = right_cleared(zero_gamma())
-    t_left = left_cleared(zero_tau())
-    t_right = right_cleared(zero_tau())
-    c_left = left_cleared(closed_gap())
-    c_right = right_cleared(closed_gap())
-    n_left = left_cleared(length_zero())
-    n_right = right_cleared(length_zero())
-    assert q_left <= q_right
-    assert s_left > s_right
-    assert q_right == s_right
-    assert q_left != s_left
-    assert exposure_dominated(quarter())
-    assert not exposure_dominated(sixteenth())
-    assert z_left <= z_right
-    assert t_left <= t_right
-    assert c_left <= c_right
-    assert not exposure_dominated(zero_gamma())
-    assert not exposure_dominated(zero_tau())
-    assert not exposure_dominated(closed_gap())
-    assert n_left > n_right
-    assert not exposure_dominated(length_zero())
+@pytest.mark.parametrize(
+    ("carrier", "left", "right", "dominated"),
+    [
+        (quarter(), 4, 8, True),
+        (sixteenth(), 16, 8, False),
+        (replace(quarter(), tau_den=8), 8, 8, True),
+        (zero_gamma(), 0, 8, False),
+        (zero_tau(), 0, 8, False),
+        (closed_gap(), 0, 8, False),
+        (length_zero(), 4, 1, False),
+        (replace(quarter(), sigma_v=3), -4, 8, False),
+        (replace(quarter(), sigma_v=3, length=2), 4, 4, False),
+        (replace(quarter(), delta0=0, sigma_v=0, length=0), 4, 1, False),
+    ],
+)
+def test_cleared_schedule(carrier, left, right, dominated):
+    assert left_cleared(carrier) == left
+    assert right_cleared(carrier) == right
+    assert exposure_dominated(carrier) is dominated
 
 
 def test_bool_float_and_negative_are_not_carrier_nats():

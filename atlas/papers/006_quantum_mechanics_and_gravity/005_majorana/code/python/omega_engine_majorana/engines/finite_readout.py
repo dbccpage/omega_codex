@@ -6,7 +6,7 @@
 
 from __future__ import annotations
 
-from dataclasses import dataclass, replace
+from dataclasses import dataclass, fields, replace
 
 
 class MissingReadoutTerm(Exception):
@@ -234,8 +234,8 @@ def algebraic_parity_or_refuse(
     if missing:
         raise MissingReadoutTerm(tuple(missing))
     onsite_pf = pfaffian(onsite_matrix(sites_int))
-    intersite_product = pfaffian(intersite_matrix(sites_int, 1)) * pfaffian(
-        intersite_matrix(sites_int, -1)
+    intersite_product = pfaffian(intersite_matrix(sites_int, twist)) * pfaffian(
+        intersite_matrix(sites_int, -twist)
     )
     return AlgebraicParity(
         sites=sites_int,
@@ -244,12 +244,11 @@ def algebraic_parity_or_refuse(
     )
 
 
-def _nat(value: object, name: str) -> int:
+def _check_nat(value: object, name: str) -> None:
     if isinstance(value, bool) or not isinstance(value, int):
         raise TypeError(f"{name} requires a non-negative int, got {type(value).__name__}")
     if value < 0:
         raise ValueError(f"{name} requires a non-negative int, got {value}")
-    return value
 
 
 @dataclass(frozen=True)
@@ -262,46 +261,33 @@ class ClearedCarrier:
     tau_den: int
     length: int
 
-
-def _checked(s: ClearedCarrier) -> ClearedCarrier:
-    return ClearedCarrier(
-        delta0=_nat(s.delta0, "delta0"),
-        sigma_v=_nat(s.sigma_v, "sigma_v"),
-        gamma_num=_nat(s.gamma_num, "gamma_num"),
-        gamma_den=_nat(s.gamma_den, "gamma_den"),
-        tau_num=_nat(s.tau_num, "tau_num"),
-        tau_den=_nat(s.tau_den, "tau_den"),
-        length=_nat(s.length, "length"),
-    )
+    def __post_init__(self) -> None:
+        for field in fields(self):
+            _check_nat(getattr(self, field.name), field.name)
 
 
 def residual_gap(s: ClearedCarrier) -> int:
-    carrier = _checked(s)
-    return carrier.delta0 - carrier.sigma_v
+    return s.delta0 - s.sigma_v
 
 
 def exposure_den(s: ClearedCarrier) -> int:
-    carrier = _checked(s)
-    return carrier.gamma_den * carrier.tau_den
+    return s.gamma_den * s.tau_den
 
 
 def left_cleared(s: ClearedCarrier) -> int:
-    carrier = _checked(s)
-    return (residual_gap(carrier) ** carrier.length) * exposure_den(carrier)
+    return residual_gap(s) ** s.length * exposure_den(s)
 
 
 def right_cleared(s: ClearedCarrier) -> int:
-    carrier = _checked(s)
-    return (carrier.gamma_num * carrier.tau_num) * (carrier.delta0 ** carrier.length)
+    return s.gamma_num * s.tau_num * s.delta0 ** s.length
 
 
 def exposure_dominated(s: ClearedCarrier) -> bool:
-    carrier = _checked(s)
     return (
-        residual_gap(carrier) > 0
-        and carrier.delta0 > 0
-        and exposure_den(carrier) > 0
-        and left_cleared(carrier) <= right_cleared(carrier)
+        residual_gap(s) > 0
+        and s.delta0 > 0
+        and exposure_den(s) > 0
+        and left_cleared(s) <= right_cleared(s)
     )
 
 
