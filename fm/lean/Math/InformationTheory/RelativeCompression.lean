@@ -1,5 +1,6 @@
-import Reasoning.ObserverResolution
-import OmegaCodexEschaton.FactorDomains
+import Aleph.«0.2.2.0.0.ObserverResolution»
+import AnomalonCosmos.U0.Observation
+import RetentionAndRefusal
 
 /-! Relative compression on a supplied list of natural numbers. The ledger pins the archived proofs and identifies the maintained signature and decoder owners. -/
 set_option autoImplicit false
@@ -22,7 +23,7 @@ def FactorsOn (D : List Nat) (p q : Nat → Nat) : Prop :=
 
 theorem factors_iff_fiberConstant (D : List Nat) (p q : Nat → Nat) :
     FactorsOn D p q ↔ FiberConstant D p q :=
-  OmegaCodexEschaton.FactorDomains.list_factor_iff D p q 0
+  OmegaCodex.RetentionAndRefusal.oq06_history_report_criterion_fin D p q 0
 
 abbrev pQ := Reasoning.ObserverResolution.pQ
 

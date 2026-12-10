@@ -1,5 +1,5 @@
-import Derivation.ObsDescent
-import OmegaCodexEschaton.RelativeCompression
+import ObsDescent
+import InformationTheory.RelativeCompression
 
 set_option autoImplicit false
 namespace OmegaCodexEschaton.RelativeCompressionCompat
