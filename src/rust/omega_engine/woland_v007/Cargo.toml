@@ -1,0 +1,19 @@
+[package]
+name = "woland_v007"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "MIT OR Apache-2.0"
+description = "Woland local Symbol Game shell"
+
+[dependencies]
+serde_json = { version = "=1.0.151", features = ["arbitrary_precision"] }
+sha2 = "=0.10.9"
+
+[lib]
+name = "woland_v007"
+path = "src/lib.rs"
+
+[[bin]]
+name = "woland_v007"
+path = "src/main.rs"
