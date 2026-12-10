@@ -1,7 +1,7 @@
 import RosterPreparation
 import EncounterAlignment
 import ReaderCorpusReuse
-import PrimitiveVocabulary
+import Aleph.«0.0.2.2.1.PrimitiveVocabulary»
 import FixedCueResponse
 
 /-!

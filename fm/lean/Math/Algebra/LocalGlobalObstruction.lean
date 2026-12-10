@@ -1,5 +1,5 @@
 import TorsorAndOperations
-import ZeroEquivalence
+import Aleph.«0.0.2.1.1.ZeroEquivalence»
 
 /-!
 # Cochain windows, L1 weights, natural sections, and local-global obstructions (Slice 4)

@@ -1,10 +1,10 @@
-import Research.UnnamedStructure.C1.Yardstick
+import Research.Yardstick
 
 /-! General reconstruction from a supplied pair, and a separate replay on
 the Boolean presentation that the existing Codex uses. -/
 namespace Unnamed.Rebuild
 
-open WitnessedDifference.PointedInitiality (PtdRel Initial Irrefl d2)
+open Aleph.PointedRelations (PtdRel Initial Irrefl d2)
 open WitnessedDifference.Beginning (Forced beginningBill HasSecondEdge HasThird)
 open WitnessedDifference.PointingFloor (edge edge_irrefl_iff edge_holds)
 open UnnamedStructure.C1 (localBill local_iff_initial)

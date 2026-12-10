@@ -1,5 +1,5 @@
 import WitnessedDifference.EvaluatorGluingDefect
-import ZeroEquivalence
+import Aleph.«0.0.2.1.1.ZeroEquivalence»
 import RetentionAndRefusal
 import WitnessedDifference.FiberMinimaxAcceptor
 import WitnessedDifference.PathSum

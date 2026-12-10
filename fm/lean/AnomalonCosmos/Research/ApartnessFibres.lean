@@ -1,4 +1,4 @@
-import Research.UnnamedStructure.C3.ApartFirst
+import Research.ApartFirst
 
 namespace Unnamed.ApartFirst
 

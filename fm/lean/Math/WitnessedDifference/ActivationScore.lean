@@ -1,5 +1,5 @@
 import WitnessedDifference.LocalCalculus
-import WitnessedDifference.ConstructiveRationalHost
+import Algebra.ConstructiveRationalHost
 
 /-! LGGR F2: genuine local differentiation and a necessary interior condition.
 The field and functions are supplied. The rational examples do not instantiate

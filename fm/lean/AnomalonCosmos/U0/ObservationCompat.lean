@@ -1,5 +1,5 @@
-import OmegaCodexEschaton.Observation
-import Derivation.ObsDescent
+import AnomalonCosmos.U0.Observation
+import ObsDescent
 
 /-! Correspondence on the small types of the pinned Genesis observer. -/
 set_option autoImplicit false

@@ -1,10 +1,10 @@
-import Research.UnnamedStructure.C2.UnnamedStructure
+import Research.UnnamedStructure
 
 namespace Unnamed.C2Mutants
 
 local instance : DecidableEq boolModel.H := inferInstanceAs (DecidableEq Bool)
 
-open WitnessedDifference.PointedInitiality (Initial)
+open Aleph.PointedRelations (Initial)
 open WitnessedDifference.Beginning (oneOcc)
 open WitnessedDifference.PointingExtraction (UniqueChoice)
 
@@ -46,7 +46,7 @@ example (h : M07) : False := no_invariant_selection h
 def M08 : Prop := ¬ Initial (orient boolModel false)
 example (h : M08) : False := h (orient_initial boolModel false)
 
-open WitnessedDifference.PointedInitiality (Hom comp idH)
+open Aleph.PointedRelations (Hom comp idH)
 def M09 : Prop :=
   ¬ ∃ (f : Hom (orient boolModel true) oneOcc) (g : Hom oneOcc (orient boolModel true)),
     comp g f = idH (orient boolModel true) ∧ comp f g = idH oneOcc
@@ -84,7 +84,7 @@ example (h : M14) : False := by
   exact Bool.noConfusion ((inv false).symm.trans (inv true))
 
 def M15 : Prop := ∃ _a : boolModel.H, Nonempty (DecidableEq boolModel.H) ∧
-    WitnessedDifference.PointedInitiality.Irrefl (fun _ _ : boolModel.H => True)
+    Aleph.PointedRelations.Irrefl (fun _ _ : boolModel.H => True)
 example (h : M15) : False := by
   obtain ⟨a, _, ir⟩ := h
   exact ir a trivial

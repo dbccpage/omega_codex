@@ -1,5 +1,5 @@
-import WitnessedDifference.Beginning
-import WitnessedDifference.EdgeWithoutNodes
+import Aleph.«0.0.2.0.1.OccurrenceSupport»
+import EdgeWithoutNodes
 import WitnessedDifference.ExternalWitness
 import WitnessedDifference.OccurrenceCoverage
 
@@ -55,11 +55,11 @@ theorem four_two_cycles :
 theorem swap_invariant_relation (r : Bool → Bool → Prop)
     (inv : ∀ x y, r x y ↔ r (!x) (!y)) (irr : ∀ x, ¬ r x x)
     (edge : r false true ∨ r true false) :
-    ∀ x y, r x y ↔ PointedInitiality.S2 x y := by
+    ∀ x y, r x y ↔ Aleph.PointedRelations.S2 x y := by
   have ft : r false true := edge.elim id ((inv true false).mp)
   have tf : r true false := (inv false true).mp ft
   intro x y
-  cases x <;> cases y <;> simp [PointedInitiality.S2, irr, ft, tf]
+  cases x <;> cases y <;> simp [Aleph.PointedRelations.S2, irr, ft, tf]
 
 theorem supported_one_iff {X : Type} (s t : Unit → X) :
     Beginning.Supported s t ↔ ∀ v, s () = v ∨ t () = v := by
@@ -75,7 +75,7 @@ theorem inhabited_edges_need_filling (I : Type) (i : I) :
   EdgeWithoutNodes.no_empty_filling i
 
 theorem initial_with_no_boolean_licence :
-    PointedInitiality.Initial Beginning.oneOcc ∧
+    Aleph.PointedRelations.Initial Beginning.oneOcc ∧
       ∀ s : ExternalWitness.Lic Bool, ExternalWitness.Irrefl s → ∀ c x y, ¬ s.L c x y :=
   ⟨Beginning.oneOcc_initial, ExternalWitness.no_licence_on_bool⟩
 

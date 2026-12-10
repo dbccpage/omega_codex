@@ -1,8 +1,8 @@
-import Research.UnnamedStructure.C2.UnnamedStructure
+import Research.UnnamedStructure
 
 namespace Unnamed.Presentations
 
-open WitnessedDifference.PointedInitiality (S2)
+open Aleph.PointedRelations (S2)
 
 /-- The Boolean partner graph is exactly the symmetric relation of DER-102. -/
 theorem bool_graph_iff_s2 :

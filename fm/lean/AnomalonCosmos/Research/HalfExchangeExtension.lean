@@ -1,4 +1,4 @@
-import Research.UnnamedStructure.C4.QuantumFork
+import Research.QuantumFork
 
 namespace Unnamed.QuantumFork
 

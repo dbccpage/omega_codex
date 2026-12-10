@@ -1,7 +1,7 @@
-import OmegaCodexEschaton.PointedOccurrence
-import Derivation.Bridge
-import Derivation.Breaking
-import Derivation.PrimitiveCats
+import AnomalonCosmos.U0.PointedOccurrence
+import Bridge
+import Breaking
+import PrimitiveCats
 
 set_option autoImplicit false
 namespace OmegaCodexEschaton.PointedOccurrenceCompat
@@ -9,17 +9,17 @@ namespace OmegaCodexEschaton.PointedOccurrenceCompat
 open OmegaCodexEschaton.PointedOccurrence
 open WitnessedDifference
 
-def toPointed (P : PrimitiveCats.PtdRel) : PointedInitiality.PtdRel :=
+def toPointed (P : PrimitiveCats.PtdRel) : Aleph.PointedRelations.PtdRel :=
   ⟨P.X, P.r, P.a, P.b, P.w⟩
 
 def toHom {P Q : PrimitiveCats.PtdRel} (h : PrimitiveCats.Hom P Q) :
-    PointedInitiality.Hom (toPointed P) (toPointed Q) := ⟨h.f, h.ha, h.hb, h.hr⟩
+    Aleph.PointedRelations.Hom (toPointed P) (toPointed Q) := ⟨h.f, h.ha, h.hb, h.hr⟩
 
-def fromHom {P Q : PrimitiveCats.PtdRel} (h : PointedInitiality.Hom (toPointed P) (toPointed Q)) :
+def fromHom {P Q : PrimitiveCats.PtdRel} (h : Aleph.PointedRelations.Hom (toPointed P) (toPointed Q)) :
     PrimitiveCats.Hom P Q := ⟨h.f, h.ha, h.hb, h.hr⟩
 
 theorem initial_iff (P : PrimitiveCats.PtdRel) :
-    PrimitiveCats.Initial P ↔ PointedInitiality.Initial (toPointed P) := by
+    PrimitiveCats.Initial P ↔ Aleph.PointedRelations.Initial (toPointed P) := by
   constructor
   · intro h Q
     obtain ⟨f, only⟩ := h ⟨Q.X, Q.r, Q.a, Q.b, Q.w⟩
@@ -30,13 +30,13 @@ theorem initial_iff (P : PrimitiveCats.PtdRel) :
     exact ⟨fromHom f, fun g => congrArg fromHom (only (toHom g))⟩
 
 theorem frozen_initial : type_of% PrimitiveCats.d2_initial :=
-  (initial_iff PrimitiveCats.d2Obj).mpr PointedInitiality.d2_initial
+  (initial_iff PrimitiveCats.d2Obj).mpr Aleph.PointedRelations.d2_initial
 
 theorem frozen_swap_invariant : type_of% @Bridge.equivariant_witness_is_S2 :=
   by
     intro S hinv hi hedge x y
     refine (swap_invariant_relation S hinv hi hedge x y).trans ?_
-    cases x <;> cases y <;> simp [PointedInitiality.S2, PrimDiff.S2, PrimDiff.Sym, PrimDiff.D2]
+    cases x <;> cases y <;> simp [Aleph.PointedRelations.S2, PrimDiff.S2, PrimDiff.Sym, PrimDiff.D2]
 
 /-- Two different interpreted ends must actually occur in the output token list.
 Under this link to the replay, the frozen history needs another datum token. -/

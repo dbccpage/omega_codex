@@ -1,8 +1,8 @@
-import Research.UnnamedStructure.C6.Rebuild
+import Research.Rebuild
 
 namespace Unnamed.Rebuild.C6Mutants
 
-open WitnessedDifference.PointedInitiality (PtdRel Initial Irrefl d2 loop)
+open Aleph.PointedRelations (PtdRel Initial Irrefl d2 loop)
 open WitnessedDifference.Beginning (Forced beginningBill HasThird)
 open UnnamedStructure.C1 (localBill)
 

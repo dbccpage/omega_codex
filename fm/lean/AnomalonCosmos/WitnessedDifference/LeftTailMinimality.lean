@@ -1,5 +1,5 @@
-import Research.UnnamedStructure.C6.OrientationPrice
-import Research.UnnamedStructure.C3.ApartnessFibres
+import Research.OrientationPrice
+import Research.ApartnessFibres
 import WitnessedDifference.FirstThings
 
 /-!
@@ -74,7 +74,7 @@ open Unnamed (Ends U0 boolModel orient)
 open Unnamed.Presentations (free_single_orbit_is_involutive labelAt)
 open Unnamed.Rebuild (oriented_local_iff_decidable_eq per_object_orientation_iff_unique_choice_bool)
 open UnnamedStructure.C1 (localBill)
-open WitnessedDifference.PointedInitiality (PtdRel)
+open Aleph.PointedRelations (PtdRel)
 open WitnessedDifference.ApartnessSchemaPrices (Tri)
 open WitnessedDifference.LocatedCellPrices (UniqueChoiceBool)
 open WitnessedDifference.TwonessSupply (Two AtMostOne two_iff_bool_embeds)

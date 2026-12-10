@@ -1,4 +1,4 @@
-import Research.UnnamedStructure.C6.OrientationPrice
+import Research.OrientationPrice
 
 /-!
 # ChoicePrinciplePrices: choice, decidability, and logic prices on U0 and Z/2-models (DER-14102)
@@ -74,7 +74,7 @@ open Unnamed.Presentations (labelAt)
 open Unnamed.Rebuild
   (oriented_local_iff_decidable_eq per_object_orientation_iff_unique_choice_bool)
 open UnnamedStructure.C1 (localBill local_iff_initial)
-open WitnessedDifference.PointedInitiality (Initial)
+open Aleph.PointedRelations (Initial)
 open WitnessedDifference.PointingExtraction (UniqueChoice uniqueChoice_bool)
 open WitnessedDifference.LocatedCellPrices
   (EM BoolComp UniqueChoiceBool boolComp_iff)

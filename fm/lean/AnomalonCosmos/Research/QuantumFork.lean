@@ -1,4 +1,4 @@
-import Research.UnnamedStructure.C2.UnnamedStructure
+import Research.UnnamedStructure
 import WitnessedDifference.DropOneImports
 import WitnessedDifference.ShadowPhaseBlindDescent
 

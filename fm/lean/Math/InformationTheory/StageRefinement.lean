@@ -1,4 +1,4 @@
-import OmegaCodexEschaton.Observation
+import AnomalonCosmos.U0.Observation
 
 /-! Stages, three-gate obstructions and maps between observer quotients. -/
 set_option autoImplicit false

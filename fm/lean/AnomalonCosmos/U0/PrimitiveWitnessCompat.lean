@@ -1,5 +1,5 @@
-import OmegaCodexEschaton.PrimitiveWitness
-import Derivation.Apartness
+import AnomalonCosmos.U0.PrimitiveWitness
+import Aleph.«0.0.2.1.3.PositiveApartness»
 
 set_option autoImplicit false
 namespace OmegaCodexEschaton.PrimitiveWitnessCompat

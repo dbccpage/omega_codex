@@ -1,4 +1,4 @@
-import Research.UnnamedStructure.C5.Reflective
+import Research.Reflective
 
 namespace Unnamed.Reflective.C5Mutants
 
