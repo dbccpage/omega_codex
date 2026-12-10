@@ -12,7 +12,7 @@ The source census can be reproduced from the repository root.
 git ls-tree -r 9e03f5c3cd fm/lean/AnomalonCosmos | awk '/\.lean$/ { n++; blobs[$3]=1 } END { print n, length(blobs) }'
 ```
 
-The result is **699 paths and 698 distinct Lean blobs**. The five Babel sources are included. At the naming checkpoint, the monolith was partial because the original restatements covered selected theorems.
+The result is **699 paths and 698 distinct Lean blobs**. The five Babel sources are included. The historical Wave 1 table below records the 405 paths counted in that checkout. The original `aleph_001.lean` ledger row is partial because the existing restatements cover selected theorems.
 
 Lean 4.33.0 (compiler commit `d8b18978322de05a8f3dba51ef03cf5461676c17`) compiled the first quoted dotted import in a fresh package. From a clean worktree, `lake build Aleph` in `fm/lean` completed 44 jobs. `lake lean nf/NormalFormsCore.lean` succeeded and reported no axioms for its four printed theorems. The normal-forms consumer continues to use the public Obstruction and Refinement declarations.
 
@@ -120,7 +120,7 @@ Counts are `*.lean` files on this working tree. A file count is not an elaborate
 | Root | Lean files | Role recorded here |
 | --- | --- | --- |
 | `fm/lean/Aleph` | 43 | Active core plus later-wave modules still on ANA paths |
-| `fm/lean/AnomalonCosmos` | 699 | Complete Git-tree census at the reviewed baseline. The original Wave 1 count covered 405 paths |
+| `fm/lean/AnomalonCosmos` | 405 | Separate source tree. Not absorbed in this pass |
 | `fm/lean/Math` | 200828 | Separate package and compiler. Not a current theorem audit |
 | `fm/lean/Tfqm` | 40 | Not edited |
 | `fm/lean/Sciences/Physics` | 166 | Quantum 150, Relativity 16. Not edited |
