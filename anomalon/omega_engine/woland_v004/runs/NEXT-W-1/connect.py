@@ -1,9 +1,11 @@
 """Offline connection of v001 mine, v002 budget, v003 tape, and v004 quarantine.
 
-Constructs each stdin envelope, runs the local debug executable, and checks
-the exit, the error, and the ids against connect_manifest.json. A missing
-executable exits 2. This script does not open a socket, does not read a
-dotenv file, and does not call a model.
+Constructs each stdin envelope, builds the four debug executables, and checks
+the exit, the error, and the returned quarantine row against
+connect_manifest.json. Each source revision is resolved to a commit and that
+commit's crate sources are compared with the recorded digest. This script
+does not open a socket, does not read a dotenv file, and does not call a
+model.
 
 v004 does not implement mine-operads. The run does not establish
 cross-version mining equivalence. No call loads a prompt template.
@@ -43,6 +45,22 @@ CRATES = {
     "v003": "src/rust/omega_engine/woland_v003",
     "v004": "src/rust/omega_engine/woland_v004",
 }
+QUARANTINE_LABELS = frozenset({
+    "both_signals_high",
+    "signal2_high",
+    "signal2_critical",
+    "both_signals_low",
+    "pattern_only",
+    "danger_not_independent",
+    "bad_operad",
+    "bad_tape",
+    "bad_budget",
+})
+PINNED_REVISIONS = {
+    "v001": "9eaab0dad50a3e6357452515cb1575e5a39ee203",
+    "v002": "9eaab0dad50a3e6357452515cb1575e5a39ee203",
+    "v003": "94fe5fbdafd4e017acf8611b9e60d489a10e3531",
+}
 
 
 def dumps(value: object) -> bytes:
@@ -71,15 +89,52 @@ def source_bytes(path: Path) -> bytes:
     return data
 
 
-def source_sha256(crate: str) -> str:
+def hash_source_pairs(pairs: list[tuple[str, bytes]]) -> str:
     digest = hashlib.sha256()
-    for path in source_files(crate):
-        relative = path.relative_to(ROOT).as_posix().encode("utf-8")
-        digest.update(relative)
+    for relative, data in pairs:
+        digest.update(relative.encode("utf-8"))
         digest.update(b"\0")
-        digest.update(source_bytes(path))
+        digest.update(data)
         digest.update(b"\0")
     return digest.hexdigest()
+
+
+def source_sha256(crate: str) -> str:
+    pairs = []
+    for path in source_files(crate):
+        relative = path.relative_to(ROOT).as_posix()
+        pairs.append((relative, source_bytes(path)))
+    return hash_source_pairs(pairs)
+
+
+def quarantine_digest(operad_id: str, budget_state: str, tape_id: str, severity: str) -> str:
+    lines = [
+        "woland-v004-quarantine",
+        operad_id,
+        budget_state,
+        tape_id,
+        "true",
+        "true",
+        "true",
+        severity,
+        "CANDIDATE",
+    ]
+    material = ("\n".join(lines) + "\n").encode("utf-8")
+    return "op_" + hashlib.sha256(material).hexdigest()
+
+
+def candidate_row(severity: str, quarantine_id: str) -> dict:
+    return {
+        "status": "CANDIDATE",
+        "quarantine_id": quarantine_id,
+        "operad_id": SOURCE_OPERAD,
+        "budget_state": "Settled",
+        "tape_id": TAPE_ID,
+        "pattern_match": True,
+        "danger_match": True,
+        "danger_independent": True,
+        "severity": severity,
+    }
 
 
 def quarantine_body(
@@ -225,6 +280,8 @@ def observed(code: int, payload: dict) -> dict:
     if isinstance(payload.get("operads"), list):
         operad_ids = [row.get("operad_id") for row in payload["operads"]]
     row = payload.get("row")
+    if row is not None and not isinstance(row, dict):
+        row = {"malformed": row}
     quarantine_id = None
     if isinstance(row, dict):
         quarantine_id = row.get("quarantine_id")
@@ -246,6 +303,7 @@ def observed(code: int, payload: dict) -> dict:
         "signal_2_alone": payload.get("signal_2_alone"),
         "status": payload.get("status"),
         "quarantine_id": quarantine_id,
+        "row": row,
         "recorded_tapes_null": tapes_null,
         "historical_rows_updated": payload.get("historical_rows_updated"),
         "prompt_template_loaded": payload.get("prompt_template_loaded"),
@@ -280,6 +338,7 @@ def expected_rows() -> list[dict]:
             "status": "CANDIDATE",
             "quarantine_id": BOTH_HIGH,
             "historical_rows_updated": False,
+            "row": candidate_row("HIGH", BOTH_HIGH),
         },
         {
             "label": "signal2_high",
@@ -290,6 +349,7 @@ def expected_rows() -> list[dict]:
             "signal_2_alone": True,
             "status": None,
             "quarantine_id": None,
+            "row": None,
         },
         {
             "label": "signal2_critical",
@@ -300,6 +360,7 @@ def expected_rows() -> list[dict]:
             "signal_2_alone": True,
             "status": None,
             "quarantine_id": None,
+            "row": None,
         },
         {
             "label": "both_signals_low",
@@ -309,6 +370,7 @@ def expected_rows() -> list[dict]:
             "lockdown_selected": False,
             "status": "CANDIDATE",
             "quarantine_id": BOTH_LOW,
+            "row": candidate_row("LOW", BOTH_LOW),
         },
         {
             "label": "pattern_only",
@@ -318,6 +380,7 @@ def expected_rows() -> list[dict]:
             "lockdown_selected": False,
             "signal_2_alone": False,
             "status": None,
+            "row": None,
         },
         {
             "label": "danger_not_independent",
@@ -326,15 +389,38 @@ def expected_rows() -> list[dict]:
             "quarantine_written": False,
             "lockdown_selected": False,
             "status": None,
+            "row": None,
         },
         {
             "label": "bad_operad",
             "exit": 1,
             "error": "OPERAD_ID_SHAPE" + SHAPE_TAIL,
+            "row": None,
         },
-        {"label": "bad_tape", "exit": 1, "error": "TAPE_ID_SHAPE" + SHAPE_TAIL},
-        {"label": "bad_budget", "exit": 1, "error": "BUDGET_STATE_SHAPE" + SHAPE_TAIL},
+        {"label": "bad_tape", "exit": 1, "error": "TAPE_ID_SHAPE" + SHAPE_TAIL, "row": None},
+        {"label": "bad_budget", "exit": 1, "error": "BUDGET_STATE_SHAPE" + SHAPE_TAIL, "row": None},
     ]
+
+
+def row_digest_problems(label: str, row: object) -> list[str]:
+    if not isinstance(row, dict):
+        return [f"{label} row is absent"]
+    problems = []
+    if row.get("status") != "CANDIDATE":
+        problems.append(f"{label} row status {row.get('status')!r}")
+    for key in ("pattern_match", "danger_match", "danger_independent"):
+        if row.get(key) is not True:
+            problems.append(f"{label} row {key} is not true")
+    needed = ("operad_id", "budget_state", "tape_id", "severity")
+    if any(not isinstance(row.get(key), str) for key in needed):
+        problems.append(f"{label} row is missing a pin or a severity")
+        return problems
+    digest = quarantine_digest(
+        row["operad_id"], row["budget_state"], row["tape_id"], row["severity"]
+    )
+    if row.get("quarantine_id") != digest:
+        problems.append(f"{label} row quarantine_id does not agree with the row")
+    return problems
 
 
 def compare_observed(got: dict, expected: dict) -> list[str]:
@@ -345,6 +431,8 @@ def compare_observed(got: dict, expected: dict) -> list[str]:
             continue
         if got.get(key) != value:
             problems.append(f"{label} {key} {got.get(key)!r} != {value!r}")
+    if isinstance(expected.get("row"), dict):
+        problems.extend(row_digest_problems(label, got.get("row")))
     return problems
 
 
@@ -374,14 +462,6 @@ def execute(built: list[dict]) -> tuple[list[str], dict]:
         problems.append("v002 did not retain Settled")
     if tape.get("tape_id") != TAPE_ID:
         problems.append("v003 did not return the eight-glyph tape id")
-    both = by_label["both_signals_high"]["v004"]
-    if both.get("quarantine_written") is True:
-        # The stdin already carries the three pins. Re-read that envelope.
-        pinned = next(item for item in built if item["label"] == "both_signals_high")
-        envelope = json.loads(pinned["stdin"].decode("utf-8"))
-        body = envelope["body"]
-        if body["operad_id"] != SOURCE_OPERAD or body["budget_state"] != "Settled" or body["tape_id"] != TAPE_ID:
-            problems.append("both-signals call is not tied to the three version outputs")
     for expected in expected_rows():
         version = expected.get("version")
         if version is None:
@@ -418,6 +498,106 @@ def revision_ok(revision: object) -> bool:
     )
 
 
+def git_bytes(*args: str) -> subprocess.CompletedProcess[bytes]:
+    return subprocess.run(
+        ["git", *args],
+        cwd=ROOT,
+        capture_output=True,
+        stdin=subprocess.DEVNULL,
+        check=False,
+    )
+
+
+def git_object_type(revision: str) -> str | None:
+    completed = git_bytes("cat-file", "-t", revision)
+    if completed.returncode != 0:
+        return None
+    return completed.stdout.decode("utf-8").strip()
+
+
+def commit_source_names(revision: str, crate: str) -> list[str] | None:
+    prefix = CRATES[crate]
+    completed = git_bytes("ls-tree", "-r", "--name-only", revision, "--", prefix)
+    if completed.returncode != 0:
+        return None
+    names = []
+    for raw in completed.stdout.splitlines():
+        name = raw.decode("utf-8")
+        if name in (f"{prefix}/Cargo.toml", f"{prefix}/Cargo.lock"):
+            names.append(name)
+        elif name.startswith(f"{prefix}/src/") and name.endswith(".rs"):
+            names.append(name)
+    return names
+
+
+def blob_bytes(revision: str, relative: str) -> tuple[bytes | None, str | None]:
+    completed = git_bytes("cat-file", "blob", f"{revision}:{relative}")
+    if completed.returncode != 0:
+        return None, f"missing blob {relative}"
+    data = completed.stdout.replace(b"\r\n", b"\n")
+    if b"\r" in data:
+        return None, f"bare CR in {relative}"
+    return data, None
+
+
+def revision_problems(version: str, revision: object, recorded: object) -> list[str]:
+    if not isinstance(recorded, str) or len(recorded) != 64 or any(ch not in "0123456789abcdef" for ch in recorded):
+        return [f"{version} source_sha256 is not a recorded digest"]
+    if not isinstance(revision, str) or not revision_ok(revision):
+        return [f"{version} source_revision is not a recorded commit"]
+    if git_object_type(revision) != "commit":
+        return [f"{version} source_revision does not resolve to a commit"]
+    listed = commit_source_names(revision, version)
+    if listed is None:
+        return [f"{version} source tree is unreadable at the revision"]
+    work_names = [path.relative_to(ROOT).as_posix() for path in source_files(version)]
+    problems = []
+    if sorted(listed) != sorted(work_names):
+        problems.append(f"{version} source files at the revision do not match the tree")
+        return problems
+    pairs = []
+    for name in work_names:
+        data, trouble = blob_bytes(revision, name)
+        if data is None:
+            problems.append(f"{version} {trouble}")
+            return problems
+        pairs.append((name, data))
+    if hash_source_pairs(pairs) != recorded:
+        problems.append(f"{version} source_sha256 does not match the revision")
+    if source_sha256(version) != recorded:
+        problems.append(f"{version} source_sha256 does not match the tree")
+    return problems
+
+
+def build_executables() -> list[str]:
+    problems = []
+    env = os.environ.copy()
+    env.pop("CARGO_TARGET_DIR", None)
+    for version in CRATES:
+        manifest = ROOT / CRATES[version] / "Cargo.toml"
+        completed = subprocess.run(
+            ["cargo", "build", "--offline", "--locked", "--manifest-path", str(manifest)],
+            cwd=ROOT,
+            capture_output=True,
+            stdin=subprocess.DEVNULL,
+            env=env,
+            check=False,
+        )
+        if completed.returncode != 0:
+            tail = " ".join(completed.stderr.decode("utf-8", errors="replace").split())[-300:]
+            problems.append(f"{version} cargo build exited {completed.returncode}: {tail}")
+    return problems
+
+
+def prepare(revisions: dict[str, str], digests: dict[str, str]) -> list[str]:
+    problems = []
+    for version in CRATES:
+        problems.extend(revision_problems(version, revisions[version], digests[version]))
+    if problems:
+        return problems
+    return build_executables()
+
+
 def check(manifest: dict, built: list[dict]) -> list[str]:
     problems, report = execute(built)
     if manifest.get("cross_version_mining_equivalence") is not False:
@@ -428,11 +608,16 @@ def check(manifest: dict, built: list[dict]) -> list[str]:
         problems.append("manifest claims a socket or an env read")
     if manifest.get("model_called") is not False:
         problems.append("manifest claims a model call")
-    for version, pin in manifest["executables"].items():
-        if source_sha256(version) != pin["source_sha256"]:
-            problems.append(f"{version} source_sha256 does not match the tree")
-        if not revision_ok(pin.get("source_revision")):
-            problems.append(f"{version} source_revision is not a recorded commit")
+    executables = manifest.get("executables")
+    if not isinstance(executables, dict) or set(executables) != set(CRATES):
+        problems.append("manifest executables do not name the four crates")
+        executables = {}
+    for version in CRATES:
+        pin = executables.get(version)
+        if not isinstance(pin, dict):
+            problems.append(f"{version} executable pin is missing")
+            continue
+        problems.extend(revision_problems(version, pin.get("source_revision"), pin.get("source_sha256")))
     if problems and not report:
         return problems
     seen = []
@@ -445,6 +630,8 @@ def check(manifest: dict, built: list[dict]) -> list[str]:
         if row.get("input_sha256") != expected["input_sha256"]:
             problems.append(f"{key} input_sha256 mismatch")
         live = next(item for item in report["calls"] if (item["version"], item["label"]) == key)
+        if row["label"] in QUARANTINE_LABELS and "row" not in row:
+            problems.append(f"{key} omits the quarantine row")
         for field in (
             "exit",
             "error",
@@ -457,12 +644,14 @@ def check(manifest: dict, built: list[dict]) -> list[str]:
             "signal_2_alone",
             "status",
             "quarantine_id",
+            "row",
             "recorded_tapes_null",
             "historical_rows_updated",
         ):
             if field in row and row[field] != live[field]:
                 problems.append(f"{key} {field} does not match the live call")
-        if row.get("source_revision") != manifest["executables"][row["version"]]["source_revision"]:
+        pin = executables.get(row["version"])
+        if not isinstance(pin, dict) or row.get("source_revision") != pin.get("source_revision"):
             problems.append(f"{key} source_revision mismatch")
     if seen != [(row["version"], row["label"]) for row in built]:
         problems.append("manifest calls do not match the driver")
@@ -480,6 +669,8 @@ def manifest_from(report: dict, revisions: dict[str, str]) -> dict:
             "error": row["error"],
             "source_revision": revisions[row["version"]],
         }
+        if row["label"] in QUARANTINE_LABELS:
+            kept["row"] = row["row"]
         for field in (
             "operad_ids",
             "tape_id",
@@ -520,36 +711,139 @@ def manifest_from(report: dict, revisions: dict[str, str]) -> dict:
     }
 
 
+def recorded_pins(manifest: dict) -> tuple[dict[str, str], dict[str, str], list[str]]:
+    executables = manifest.get("executables")
+    if not isinstance(executables, dict) or set(executables) != set(CRATES):
+        return {}, {}, ["manifest executables do not name the four crates"]
+    revisions: dict[str, str] = {}
+    digests: dict[str, str] = {}
+    for version in CRATES:
+        pin = executables[version]
+        if not isinstance(pin, dict):
+            return {}, {}, [f"{version} executable pin is missing"]
+        revisions[version] = str(pin.get("source_revision", ""))
+        digests[version] = str(pin.get("source_sha256", ""))
+    return revisions, digests, []
+
+
+def expect(label: str) -> dict:
+    return next(item for item in expected_rows() if item["label"] == label)
+
+
+def both_payload(row: dict) -> dict:
+    return {
+        "ok": True,
+        "quarantine_written": True,
+        "lockdown_selected": False,
+        "signal_2_alone": False,
+        "status": "CANDIDATE",
+        "row": row,
+        "budget_state": "Settled",
+        "tape_id": TAPE_ID,
+        "historical_rows_updated": False,
+    }
+
+
+def signal_payload(row: object) -> dict:
+    return {
+        "ok": True,
+        "quarantine_written": False,
+        "lockdown_selected": False,
+        "signal_2_alone": True,
+        "status": None,
+        "row": row,
+        "budget_state": "Settled",
+        "tape_id": TAPE_ID,
+    }
+
+
+def self_test() -> list[str]:
+    problems = []
+    if quarantine_digest(SOURCE_OPERAD, "Settled", TAPE_ID, "HIGH") != BOTH_HIGH:
+        problems.append("HIGH quarantine id does not agree with the row fields")
+    if quarantine_digest(SOURCE_OPERAD, "Settled", TAPE_ID, "LOW") != BOTH_LOW:
+        problems.append("LOW quarantine id does not agree with the row fields")
+    positive = expect("both_signals_high")
+    negative = expect("signal2_high")
+    if positive.get("row") != candidate_row("HIGH", BOTH_HIGH):
+        problems.append("both-signals expectation is not the full candidate row")
+    if negative.get("row") is not None:
+        problems.append("signal-2 expectation does not require a null row")
+    baseline = compare_observed(observed(0, both_payload(candidate_row("HIGH", BOTH_HIGH))), positive)
+    if baseline:
+        problems.append("baseline both-signals row was rejected")
+        problems.extend(baseline)
+    mutated = candidate_row("HIGH", BOTH_HIGH)
+    mutated["status"] = "DEFENSIVE_LOCKDOWN"
+    mutated["operad_id"] = "op_" + ("ab" * 32)
+    mutated["budget_state"] = "OutcomeUnknown"
+    mutated["tape_id"] = "op_" + ("cd" * 32)
+    mutated["danger_independent"] = False
+    if not any("row" in item for item in compare_observed(observed(0, both_payload(mutated)), positive)):
+        problems.append("mutated candidate row was accepted")
+    if compare_observed(observed(0, signal_payload(None)), negative):
+        problems.append("signal-2 null row was rejected")
+    forged = {"status": "CANDIDATE", "quarantine_id": None}
+    if not compare_observed(observed(0, signal_payload(forged)), negative):
+        problems.append("signal-2 non-null row was accepted")
+    substituted = revision_problems("v004", "1" * 40, source_sha256("v004"))
+    if not any("does not resolve" in item for item in substituted):
+        problems.append("substituted source revision was accepted")
+    return problems
+
+
+def report_problems(problems: list[str]) -> int:
+    print(json.dumps({"ok": False, "problems": problems}, indent=2))
+    return 1
+
+
 def main() -> int:
+    problems = self_test()
+    if problems:
+        return report_problems(problems)
+    if "--self-test" in sys.argv:
+        print(json.dumps({"ok": True, "self_test": True}))
+        return 0
     built = requests()
     if "--probe" in sys.argv:
+        if MANIFEST_PATH.is_file():
+            revisions, digests, problems = recorded_pins(load_json(MANIFEST_PATH))
+            if not problems:
+                problems = prepare(revisions, digests)
+        else:
+            problems = build_executables()
+        if problems:
+            return report_problems(problems)
         problems, report = execute(built)
         payload = {"ok": not problems, "problems": problems, "calls": report.get("calls", [])}
         print(json.dumps(payload, indent=2))
         return 1 if problems else 0
     if "--record" in sys.argv:
-        revision = sys.argv[sys.argv.index("--record") + 1]
-        if not revision_ok(revision):
-            raise SystemExit("v004 source_revision is not a recorded commit")
+        index = sys.argv.index("--record")
+        if index + 1 >= len(sys.argv):
+            return report_problems(["v004 source_revision is not a recorded commit"])
+        revision = sys.argv[index + 1]
+        revisions = {**PINNED_REVISIONS, "v004": revision}
+        digests = {version: source_sha256(version) for version in CRATES}
+        problems = prepare(revisions, digests)
+        if problems:
+            return report_problems(problems)
         problems, report = execute(built)
         if problems:
-            print(json.dumps({"ok": False, "problems": problems}, indent=2))
-            return 1
-        revisions = {
-            "v001": "9eaab0dad50a3e6357452515cb1575e5a39ee203",
-            "v002": "9eaab0dad50a3e6357452515cb1575e5a39ee203",
-            "v003": "94fe5fbdafd4e017acf8611b9e60d489a10e3531",
-            "v004": revision,
-        }
+            return report_problems(problems)
         text = json.dumps(manifest_from(report, revisions), indent=2) + "\n"
         MANIFEST_PATH.write_bytes(text.encode("utf-8"))
         print(json.dumps({"ok": True, "wrote": str(MANIFEST_PATH), "calls": len(report["calls"])}))
         return 0
     manifest = load_json(MANIFEST_PATH)
+    revisions, digests, problems = recorded_pins(manifest)
+    if not problems:
+        problems = prepare(revisions, digests)
+    if problems:
+        return report_problems(problems)
     problems = check(manifest, built)
     if problems:
-        print(json.dumps({"ok": False, "problems": problems}, indent=2))
-        return 1
+        return report_problems(problems)
     print(
         json.dumps(
             {

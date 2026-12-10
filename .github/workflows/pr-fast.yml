@@ -27,6 +27,7 @@ jobs:
       alpha_source: ${{ steps.plan.outputs.alpha_source }}
       woland_v003: ${{ steps.plan.outputs.woland_v003 }}
       woland_v004: ${{ steps.plan.outputs.woland_v004 }}
+      woland_v004_connect: ${{ steps.plan.outputs.woland_v004_connect }}
     env:
       BASE_REF: ${{ github.event.pull_request.base.sha || 'origin/main' }}
     steps:
@@ -202,10 +203,39 @@ jobs:
         run: cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v004/Cargo.toml
       - name: Test woland_v004
         run: cargo test --offline --locked --manifest-path src/rust/omega_engine/woland_v004/Cargo.toml
+  woland-v004-connect:
+    name: woland v004 connection replay
+    needs: route
+    if: needs.route.outputs.woland_v004_connect == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CARGO_PROFILE_DEV_DEBUG: "0"
+      CARGO_BUILD_JOBS: "2"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Rust for the standalone crates
+        run: |
+          rustup toolchain install 1.97.0 --profile minimal
+          echo "RUSTUP_TOOLCHAIN=1.97.0" >> "$GITHUB_ENV"
+      - name: Fetch locked woland dependencies
+        run: |
+          cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v001/Cargo.toml
+          cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v002/Cargo.toml
+          cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v003/Cargo.toml
+          cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v004/Cargo.toml
+      - name: Replay the v004 connection
+        run: python anomalon/omega_engine/woland_v004/runs/NEXT-W-1/connect.py
   development:
     name: Development CI
     if: always()
-    needs: [route, fast-gate, web, integration, wdp, woland-v003, woland-v004]
+    needs: [route, fast-gate, web, integration, wdp, woland-v003, woland-v004, woland-v004-connect]
     runs-on: ubuntu-latest
     timeout-minutes: 2
     steps:
@@ -219,7 +249,7 @@ jobs:
           if results["route"]["result"] != "success":
               raise SystemExit("Routing failed; no lane selection to trust")
           expected = results["route"].get("outputs", {})
-          lanes = {"fast-gate": "engine", "web": "web", "integration": "integration", "wdp": "wdp", "woland-v003": "woland_v003", "woland-v004": "woland_v004"}
+          lanes = {"fast-gate": "engine", "web": "web", "integration": "integration", "wdp": "wdp", "woland-v003": "woland_v003", "woland-v004": "woland_v004", "woland-v004-connect": "woland_v004_connect"}
           # Fail closed on a missing or malformed selection: an empty output
           # would otherwise skip every lane and leave this job green.
           bad = [lane for lane in lanes.values() if expected.get(lane) not in ("true", "false")]

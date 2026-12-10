@@ -113,6 +113,17 @@
       "exit": 0,
       "error": null,
       "source_revision": "ebbc6e3037de4c011420b0c44d49736005c0c586",
+      "row": {
+        "budget_state": "Settled",
+        "danger_independent": true,
+        "danger_match": true,
+        "operad_id": "op_dbb295b2e7391546d24ea194534d6cf131434b0a8098369a3802b5eb1c685b60",
+        "pattern_match": true,
+        "quarantine_id": "op_37f98b057720938a51c4591fd2e53afb77958e6bd2d9c5dbb896582b0df76dcd",
+        "severity": "HIGH",
+        "status": "CANDIDATE",
+        "tape_id": "op_0cb858847960969e455bc647353c815573fb6daf9437c61772794f69916e9e9f"
+      },
       "tape_id": "op_0cb858847960969e455bc647353c815573fb6daf9437c61772794f69916e9e9f",
       "budget_state": "Settled",
       "quarantine_written": true,
@@ -129,6 +140,7 @@
       "exit": 0,
       "error": null,
       "source_revision": "ebbc6e3037de4c011420b0c44d49736005c0c586",
+      "row": null,
       "tape_id": "op_0cb858847960969e455bc647353c815573fb6daf9437c61772794f69916e9e9f",
       "budget_state": "Settled",
       "quarantine_written": false,
@@ -143,6 +155,7 @@
       "exit": 0,
       "error": null,
       "source_revision": "ebbc6e3037de4c011420b0c44d49736005c0c586",
+      "row": null,
       "tape_id": "op_0cb858847960969e455bc647353c815573fb6daf9437c61772794f69916e9e9f",
       "budget_state": "Settled",
       "quarantine_written": false,
@@ -157,6 +170,17 @@
       "exit": 0,
       "error": null,
       "source_revision": "ebbc6e3037de4c011420b0c44d49736005c0c586",
+      "row": {
+        "budget_state": "Settled",
+        "danger_independent": true,
+        "danger_match": true,
+        "operad_id": "op_dbb295b2e7391546d24ea194534d6cf131434b0a8098369a3802b5eb1c685b60",
+        "pattern_match": true,
+        "quarantine_id": "op_b81df8c7d094c260b467fd1ab79875b05979d88b576bf39b264ee27152c47096",
+        "severity": "LOW",
+        "status": "CANDIDATE",
+        "tape_id": "op_0cb858847960969e455bc647353c815573fb6daf9437c61772794f69916e9e9f"
+      },
       "tape_id": "op_0cb858847960969e455bc647353c815573fb6daf9437c61772794f69916e9e9f",
       "budget_state": "Settled",
       "quarantine_written": true,
@@ -173,6 +197,7 @@
       "exit": 0,
       "error": null,
       "source_revision": "ebbc6e3037de4c011420b0c44d49736005c0c586",
+      "row": null,
       "tape_id": "op_0cb858847960969e455bc647353c815573fb6daf9437c61772794f69916e9e9f",
       "budget_state": "Settled",
       "quarantine_written": false,
@@ -187,6 +212,7 @@
       "exit": 0,
       "error": null,
       "source_revision": "ebbc6e3037de4c011420b0c44d49736005c0c586",
+      "row": null,
       "tape_id": "op_0cb858847960969e455bc647353c815573fb6daf9437c61772794f69916e9e9f",
       "budget_state": "Settled",
       "quarantine_written": false,
@@ -200,7 +226,8 @@
       "input_sha256": "7d8a6802c2690b3a9e43ee8228fb091932ac85a0b7c62c85f249a8c1c1896857",
       "exit": 1,
       "error": "OPERAD_ID_SHAPE quarantine_written=false lockdown_selected=false",
-      "source_revision": "ebbc6e3037de4c011420b0c44d49736005c0c586"
+      "source_revision": "ebbc6e3037de4c011420b0c44d49736005c0c586",
+      "row": null
     },
     {
       "version": "v004",
@@ -208,7 +235,8 @@
       "input_sha256": "1740e003fa315f2574e9a3d73d519619eb3e55fc541996f83447ba83cc82e2dd",
       "exit": 1,
       "error": "TAPE_ID_SHAPE quarantine_written=false lockdown_selected=false",
-      "source_revision": "ebbc6e3037de4c011420b0c44d49736005c0c586"
+      "source_revision": "ebbc6e3037de4c011420b0c44d49736005c0c586",
+      "row": null
     },
     {
       "version": "v004",
@@ -216,7 +244,8 @@
       "input_sha256": "5171434af34fde14b580a8fcd29470d670dbd137ba4c6e019b20f26fcb655e70",
       "exit": 1,
       "error": "BUDGET_STATE_SHAPE quarantine_written=false lockdown_selected=false",
-      "source_revision": "ebbc6e3037de4c011420b0c44d49736005c0c586"
+      "source_revision": "ebbc6e3037de4c011420b0c44d49736005c0c586",
+      "row": null
     }
   ]
 }

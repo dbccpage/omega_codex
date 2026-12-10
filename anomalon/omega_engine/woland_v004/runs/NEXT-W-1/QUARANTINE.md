@@ -25,13 +25,13 @@ v003 `tape` `mine` of the eight glyphs returned `op_0cb858847960969e455bc647353c
 
 v004 `quarantine` `record` with pattern match, danger match, and `danger_independent` all true, severity `HIGH`, and those three pins wrote one row. Status is `CANDIDATE`. The quarantine id is `op_37f98b057720938a51c4591fd2e53afb77958e6bd2d9c5dbb896582b0df76dcd`. The same conjunction at severity `LOW` also has status `CANDIDATE`, with id `op_b81df8c7d094c260b467fd1ab79875b05979d88b576bf39b264ee27152c47096`.
 
-Signal 2 alone, severity `HIGH`, and Signal 2 alone, severity `CRITICAL`, wrote no row. `lockdown_selected` is false on both. Pattern alone, and both signals with `danger_independent` false, also wrote no row.
+Signal 2 alone, severity `HIGH`, and Signal 2 alone, severity `CRITICAL`, wrote no row. `lockdown_selected` is false on both. Pattern alone, and both signals with `danger_independent` false, also wrote no row. The checker requires `row` null on every call that does not write a quarantine row. A written row is accepted only when its three pins, status `CANDIDATE`, signal flags, severity, and quarantine id agree. The id is recomputed from the returned row.
 
 A both-signals call with a bad operad id, a bad tape id, or a budget state outside the three v002 names was refused before a row. Each refusal says `quarantine_written=false` and `lockdown_selected=false`. `historical_rows_updated` is false. `OBS-11` stays OPEN. `CHAL-12` stays OPEN and is not this row.
 
 ## Revisions
 
-v001 and v002 source revision `9eaab0dad50a3e6357452515cb1575e5a39ee203`. v003 source revision `94fe5fbdafd4e017acf8611b9e60d489a10e3531`. v004 source revision `ebbc6e3037de4c011420b0c44d49736005c0c586`. Source digests are in `connect_manifest.json`. A later debug rebuild can hash differently. The binary digest is not a pass/fail check.
+v001 and v002 source revision `9eaab0dad50a3e6357452515cb1575e5a39ee203`. v003 source revision `94fe5fbdafd4e017acf8611b9e60d489a10e3531`. v004 source revision `ebbc6e3037de4c011420b0c44d49736005c0c586`. Source digests are in `connect_manifest.json`. The checker resolves each revision as a commit and compares that commit's crate sources with the recorded digest. Before the calls, it runs `cargo build --offline --locked` for each of the four crates. A binary hash is not a pass/fail check.
 
 ## Claim boundary
 
@@ -39,6 +39,6 @@ Supports: the v001 reproduction of the three recorded operad ids, the v004 `CAND
 
 Does not support: cross-version mining equivalence, a lockdown status, a change to v001 antibodies, a tape written onto the three recorded rows, a closed `OBS-11`, or a mathematical result about those operads.
 
-Narrowest defensible claim: v001 still returns the three recorded ids, and v004 writes a `CANDIDATE` quarantine row only when the pattern signal and an independent danger signal both match.
+Narrowest defensible claim: v001 still returns the three recorded ids, and v004 writes a `CANDIDATE` quarantine row only when the pattern signal and an independent danger signal both match. The replay accepts that row only when its pins, status, signals, severity, and quarantine id agree, and it accepts a negative call only when the row is null.
 
 Next test: v005, the prompt genome split. Not started here. EIS and PCIV are later and are not started here.

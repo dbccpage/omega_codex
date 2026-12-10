@@ -202,7 +202,7 @@ def _plan(monkeypatch, tmp_path, files, selected=()):
 
 def test_planning_only_change_needs_no_native_build(monkeypatch, tmp_path):
     plan = _plan(monkeypatch, tmp_path, ["anomalon/omega_engine/ppo/plans/proposal.md"])
-    assert not any(plan[k] for k in ("integration", "providers", "build_host", "build_example", "wdp", "woland_v003", "woland_v004"))
+    assert not any(plan[k] for k in ("integration", "providers", "build_host", "build_example", "wdp", "woland_v003", "woland_v004", "woland_v004_connect"))
     assert plan["selected_tests"] == []
 
 
@@ -210,6 +210,7 @@ def test_woland_v003_crate_selects_its_own_lane(monkeypatch, tmp_path):
     plan = _plan(monkeypatch, tmp_path, ["src/rust/omega_engine/woland_v003/src/tape.rs"])
     assert plan["woland_v003"] is True
     assert plan["woland_v004"] is False
+    assert plan["woland_v004_connect"] is True
     assert plan["selected_tests"] == []
     assert plan["dev_tests"] == []
     assert plan["integration"] is False
@@ -219,6 +220,26 @@ def test_woland_v003_crate_selects_its_own_lane(monkeypatch, tmp_path):
 def test_woland_v004_crate_selects_its_own_lane(monkeypatch, tmp_path):
     plan = _plan(monkeypatch, tmp_path, ["src/rust/omega_engine/woland_v004/src/quarantine.rs"])
     assert plan["woland_v004"] is True
+    assert plan["woland_v003"] is False
+    assert plan["woland_v004_connect"] is True
+    assert plan["selected_tests"] == []
+    assert plan["dev_tests"] == []
+    assert plan["integration"] is False
+    assert plan["build_host"] is False
+
+
+@pytest.mark.parametrize("path", [
+    "anomalon/omega_engine/woland_v004/runs/NEXT-W-1/connect.py",
+    "anomalon/omega_engine/woland_v004/runs/NEXT-W-1/connect_manifest.json",
+    "anomalon/omega_engine/woland_v001/runs/NEXT-W-1/traces.json",
+    "anomalon/omega_engine/woland_v003/runs/NEXT-W-1/attachment_trace.json",
+    "src/rust/omega_engine/woland_v001/src/lib.rs",
+    "src/rust/omega_engine/woland_v002/src/lib.rs",
+])
+def test_woland_v004_connect_replay_selects_its_lane(monkeypatch, tmp_path, path):
+    plan = _plan(monkeypatch, tmp_path, [path])
+    assert plan["woland_v004_connect"] is True
+    assert plan["woland_v004"] is False
     assert plan["woland_v003"] is False
     assert plan["selected_tests"] == []
     assert plan["dev_tests"] == []

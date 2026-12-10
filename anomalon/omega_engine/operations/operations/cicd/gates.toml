@@ -29,6 +29,14 @@ timeout = 1200
 why = "woland_v004 is a standalone crate outside code/rust. This runs its quarantine tests when that tree changes. A clean machine runs cargo fetch --locked on the same manifest before --offline."
 
 [[gate]]
+id = "woland_v004_connect_replay"
+disposition = "REQUIRED"
+run = ["python", "anomalon/omega_engine/woland_v004/runs/NEXT-W-1/connect.py"]
+paths = ["src/rust/omega_engine/woland_v001/**", "src/rust/omega_engine/woland_v002/**", "src/rust/omega_engine/woland_v003/**", "src/rust/omega_engine/woland_v004/**", "anomalon/omega_engine/woland_v004/runs/NEXT-W-1/connect.py", "anomalon/omega_engine/woland_v004/runs/NEXT-W-1/connect_manifest.json", "anomalon/omega_engine/woland_v001/runs/NEXT-W-1/traces.json", "anomalon/omega_engine/woland_v003/runs/NEXT-W-1/attachment_trace.json"]
+timeout = 1200
+why = "The replay builds the four CLI executables and runs connect.py. cargo test is not a substitute. A clean machine runs cargo fetch --locked on each of the four manifests before this offline replay."
+
+[[gate]]
 id = "zed_adapter_tests"
 disposition = "REQUIRED"
 run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/solvers/zed/Cargo.toml", "-p", "omega_zed_solver"]
