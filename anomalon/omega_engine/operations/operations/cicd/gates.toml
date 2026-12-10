@@ -21,6 +21,14 @@ timeout = 1200
 why = "woland_v003 is a standalone crate outside code/rust. This runs its tape tests when that tree changes. A clean machine runs cargo fetch --locked on the same manifest before --offline."
 
 [[gate]]
+id = "woland_v004_quarantine_tests"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "src/rust/omega_engine/woland_v004/Cargo.toml"]
+paths = ["src/rust/omega_engine/woland_v004/**"]
+timeout = 1200
+why = "woland_v004 is a standalone crate outside code/rust. This runs its quarantine tests when that tree changes. A clean machine runs cargo fetch --locked on the same manifest before --offline."
+
+[[gate]]
 id = "zed_adapter_tests"
 disposition = "REQUIRED"
 run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/solvers/zed/Cargo.toml", "-p", "omega_zed_solver"]

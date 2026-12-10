@@ -494,6 +494,7 @@ def development_plan(root: Path, base: str) -> dict:
         "providers": providers, "wdp": wdp, "integration": integration,
         "build_host": host, "build_example": example,
         "woland_v003": any(p.startswith("src/rust/omega_engine/woland_v003/") for p in files),
+        "woland_v004": any(p.startswith("src/rust/omega_engine/woland_v004/") for p in files),
         "notebooks": any(p.startswith("omega_engine_education/") for p in remaining),
         "paper_tools": False,
         "alpha_source": any("099_project_anomalon/000_the_alpha_engine_replayable_harness/code/" in p
