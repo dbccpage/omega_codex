@@ -1,0 +1,151 @@
+{
+  "version": "v007",
+  "profile": "offline",
+  "sources": {
+    "v006": {
+      "revision": "8e13a03400292e1a0bd8ba98eca0b7a9173e3e18",
+      "sha256": "7c9e01b77f432ecb8d8e30baac5ae5e2ae816ad8762ec6035aa80346ac2f332a"
+    },
+    "v007": {
+      "revision": "42c8d2d64941d8be9b22a639e2d1a2964b424b8c",
+      "sha256": "af37d6b872079176045b310dfa24b2bab91f3de90ac9550aee3567fd2463768f"
+    }
+  },
+  "calls": [
+    {
+      "label": "older_command",
+      "version": "v006",
+      "input_sha256": "a60701dbe2828a20972a8776527a447ca9dfa2df2599dbd34c4b3d769b4ebe48",
+      "reply_id": "op_6a4a308e07fea2cdcf177959bda14228362a1668a859a4bbc554fc94594aac02",
+      "exit": 1,
+      "payload": {
+        "error": "unknown command: symbol",
+        "ok": false,
+        "row": null
+      }
+    },
+    {
+      "label": "typed_refusal",
+      "version": "v007",
+      "input_sha256": "91c8f2124af187cdbcbaa3886fa0af78347dddf2df49c040573b49e5227b04a2",
+      "reply_id": "op_73f02f8029a50df1c3395a1e09ef0ecbdb926b00f97f48f19d7525f129bb6abf",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "candidate": {
+            "disposition": "refuse",
+            "id": "local"
+          },
+          "refusal": "CANDIDATE_REFUSED",
+          "replay_id": null
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "local_replay",
+      "version": "v007",
+      "input_sha256": "f30ed41363d84eb9a87fc5d22b9004d0dae67c2b6df84f760ebf5ceefdd94bbb",
+      "reply_id": "op_1604a284bc12ff32cd60650a8e9e1f2c1293feca2c689a73bcfe8346780e6b92",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "candidate": {
+            "a": "x\ny",
+            "z": [
+              "λ",
+              {
+                "huge": 1000000000000000000000000000000000000000000000000000000000000
+              }
+            ]
+          },
+          "refusal": null,
+          "replay_id": "op_93296debdbca3b3af01f0a4c0dfbc11c68c871985560f5c1ca941d7d8413cae6"
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "exact_disposition",
+      "version": "v007",
+      "input_sha256": "55e495370d9af9d7be7791dbd3f24022846e0eb2741905d5bc083d2b107cf09b",
+      "reply_id": "op_5960d1aed829631e94b9fbe7912c186a7a32cd38110d02a6c503f519ec4a8c30",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "candidate": {
+            "disposition": {
+              "value": "refuse"
+            }
+          },
+          "refusal": null,
+          "replay_id": "op_719a085f39cb722abf236f77cd89146c703024b8c82a5d4063ec8864706194c5"
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "empty",
+      "version": "v007",
+      "input_sha256": "f3a7d6f08d6b4299c9e63a656806686f7574275194c74703e80d3b2892d0fd09",
+      "reply_id": "op_893f0e36f09fd696ce271bbb702978f60dd0864d504dd7887ea04f1de0a4c013",
+      "exit": 1,
+      "payload": {
+        "error": "EMPTY_CANDIDATE",
+        "ok": false,
+        "row": null
+      }
+    },
+    {
+      "label": "float",
+      "version": "v007",
+      "input_sha256": "6b93939c71d7f17d634588779492c10e5850b76da39f5b366a7a9bc9f55367f3",
+      "reply_id": "op_7c22ca355a6fb60fed982ce65de8423dec910cb34ed80e907775a898c1c3f6a2",
+      "exit": 1,
+      "payload": {
+        "error": "FLOAT_REFUSED",
+        "ok": false,
+        "row": null
+      }
+    },
+    {
+      "label": "missing_before_extra",
+      "version": "v007",
+      "input_sha256": "6309de334c09dfb69cb465de106ea899e230a15dbfaad0d8fe405a0b167440d9",
+      "reply_id": "op_8d5fdf75be965fb2c65550a51add92c8aac78020e54df59bce43ddc322cf0266",
+      "exit": 1,
+      "payload": {
+        "error": "missing property: candidate",
+        "ok": false,
+        "row": null
+      }
+    }
+  ]
+}
