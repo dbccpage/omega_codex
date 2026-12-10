@@ -3,7 +3,7 @@
 
 AuthorityEffect: None.
 
-One file. The English of the construction is this comment. Seventeen theorems
+One file. The English of the construction is this comment. Sixteen theorems
 follow. They use Lean's `True : Prop`. No Boolean computation is introduced.
 
 ## The definitions
@@ -54,14 +54,13 @@ while the report has one possible value.
 Preserving the demand forces separation: every adequate replacement report
 must distinguish cases whose required answers differ.
 
-The refinement `rho a = (pi a, N a)` retains the report and supplies the
-demanded answer. The same shape, for an arbitrary report and demand, is
-`Joint pi need a = (pi a, need a)`. The old report and the demand both
-factor through it. Two cases receive the same joint report exactly when
-the old report agrees and the demanded answer agrees. Any other report
-through which both factor separates every pair that `Joint` separates.
-That comparison is about retained distinctions. It does not assign a
-numeric cost, and it does not build a free object.
+The joint report is `Joint pi need a = (pi a, need a)`. The old report
+and the demand both factor through it. Two cases receive the same joint
+report exactly when the old report agrees and the demanded answer agrees.
+Any other report through which both factor separates every pair that
+`Joint` separates. The witnessed refinement is that report:
+`rho := Joint pi N`. That comparison is about retained distinctions.
+It does not assign a numeric cost, and it does not build a free object.
 
 Weakening the demand works: a constant required answer can be supplied by the
 original mark report.
@@ -167,24 +166,6 @@ theorem adequate_preserves {X R Q : Type} (rho : Report X R) (need : Demand X Q)
     (hne : need a ≠ need b) : rho a ≠ rho b :=
   fun heq => hne ((hd a).symm.trans ((congrArg d heq).trans (hd b)))
 
-/-- The report that keeps `pi` and adds `N`. -/
-def rho (a : Occasion) : Mark × Occasion := (pi a, N a)
-
-/-- The refined report separates the two cases. -/
-theorem paired_separates : rho .alpha ≠ rho .omega :=
-  fun h => cases_distinct (congrArg Prod.snd h)
-
-/-- The refined report supplies the demand, by reading the added coordinate. -/
-theorem paired_factors : Factors rho N :=
-  ⟨Prod.snd, fun _ => rfl⟩
-
-/-- The weakened demand: both cases require `()`. -/
-def Nsame : Demand Occasion Mark := fun _ => ()
-
-/-- Under that weakened demand, the mark report supplies the answer. -/
-theorem constant_need_factors : Factors pi Nsame :=
-  ⟨fun _ => (), fun _ => rfl⟩
-
 /-- The report that keeps the old report and the demanded answer. -/
 def Joint {X R Q : Type} (pi : Report X R) (need : Demand X Q) : X → R × Q :=
   fun a => (pi a, need a)
@@ -204,17 +185,32 @@ theorem joint_eq_iff {X R Q : Type} (pi : Report X R) (need : Demand X Q)
 
 /-- A report that keeps both separates every pair `Joint` separates. -/
 theorem joint_least {X R Q R' : Type} (pi : Report X R) (need : Demand X Q)
-    (rho : X → R') (p : R' → R) (hp : ∀ a, p (rho a) = pi a)
-    (d : R' → Q) (hd : ∀ a, d (rho a) = need a) {a b : X}
-    (hne : Joint pi need a ≠ Joint pi need b) : rho a ≠ rho b := by
+    (refined : X → R') (p : R' → R) (hp : ∀ a, p (refined a) = pi a)
+    (d : R' → Q) (hd : ∀ a, d (refined a) = need a) {a b : X}
+    (hne : Joint pi need a ≠ Joint pi need b) : refined a ≠ refined b := by
   intro heq
   apply hne
   exact (joint_eq_iff pi need a b).mpr
     ⟨(hp a).symm.trans ((congrArg p heq).trans (hp b)),
      (hd a).symm.trans ((congrArg d heq).trans (hd b))⟩
 
-/-- The witnessed refinement is the joint report of `pi` and `N`. -/
-theorem rho_eq_joint (a : Occasion) : rho a = Joint pi N a := rfl
+/-- The witnessed refinement: the joint report of `pi` and `N`. -/
+def rho : Occasion → Mark × Occasion := Joint pi N
+
+/-- The refined report separates the two cases. -/
+theorem paired_separates : rho .alpha ≠ rho .omega :=
+  fun h => cases_distinct (congrArg Prod.snd h)
+
+/-- The refined report supplies the demand, by reading the added coordinate. -/
+theorem paired_factors : Factors rho N :=
+  (joint_adequate pi N).2
+
+/-- The weakened demand: both cases require `()`. -/
+def Nsame : Demand Occasion Mark := fun _ => ()
+
+/-- Under that weakened demand, the mark report supplies the answer. -/
+theorem constant_need_factors : Factors pi Nsame :=
+  ⟨fun _ => (), fun _ => rfl⟩
 
 #print axioms relation_holds
 #print axioms mark_no_distinction
@@ -226,12 +222,11 @@ theorem rho_eq_joint (a : Occasion) : rho a = Joint pi N a := rfl
 #print axioms obstruction_irrefl
 #print axioms obstruction_blocks_factor
 #print axioms adequate_preserves
-#print axioms paired_separates
-#print axioms paired_factors
-#print axioms constant_need_factors
 #print axioms joint_adequate
 #print axioms joint_eq_iff
 #print axioms joint_least
-#print axioms rho_eq_joint
+#print axioms paired_separates
+#print axioms paired_factors
+#print axioms constant_need_factors
 
 end Aleph.ANA000.«002.Bare»
