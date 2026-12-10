@@ -64,7 +64,7 @@ Toolchain file `lean4/lean-toolchain` contains `leanprover/lean4:v4.33.0`, which
 
 `lean4/wolandswarmcore.lean` imports `Init` only. `AuthorityEffect` has one constructor, `none`. `AuthorizedBy` has `none`. `coreReceipt` sets both to `none`. Theorems present include `core_receipt_on_terms` and `quotient_factorization_iff`. The file's term ids are `quotientFiber`, `carrierCollision`, `threeBitJoin`, `tagWidth`, `componentBound`, `improvementHorizon`, and `lggrDefect`.
 
-`lean4/wolandswarmmachine.lean` imports `Init` only. `AuthorityEffect` has `none` and `kernelCertified`. Moves are `discharge`, `build`, `enlarge`, and `refuse`. `demandStep` is `s - d + b` on `Int`. The header says `HostStep` is indexed by `AuthorityEffect.none` and that `no_kernel_host` branches on `kernelCertified`.
+`lean4/wolandswarmmachine.lean` imports `Init` only. `AuthorityEffect` has `none` and `kernelCertified`. Moves are `discharge`, `build`, `enlarge`, and `refuse`. `demandStep` is `s - d + b` on `Int`. The effect type includes `kernelCertified`, but `HostStep` can be constructed only at `none`; `host_effect_is_none` and `no_kernel_host` establish this restriction.
 
 `0_asi/lean4/zeroasicore.lean` is a third Lean file, Init-only, with theorems such as `sealed_blind`, `exhausted_iff`, and `twoPointNotZero`. It is the `0_asi` core, not `WolandSwarmCore`.
 

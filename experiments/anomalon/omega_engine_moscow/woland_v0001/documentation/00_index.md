@@ -4,7 +4,7 @@
 
 This directory is the merged reading set for three source trees. It adds files only. It does not modify those trees. Counts and commit ids copied from the review series are inherited claims about other checkouts. They were not re-measured on this worktree.
 
-The checker is `experiments/anomalon/omega_engine_moscow/woland_v0001/tests/test_woland_documentation_set.py`. It walks the three trees, reads `01_coverage_ledger.md`, and checks this set. That test file lives outside this directory, so the ledger lists it as a source.
+The checker is `experiments/anomalon/omega_engine_moscow/woland_v0001/tests/test_woland_documentation_set.py`. It walks the three trees, skips generated build and cache directories (`__pycache__`, `.pytest_cache`, and `.lake`), reads `01_coverage_ledger.md`, and checks this set. Ledger byte sizes are LF-normalized lengths, so a CRLF checkout and an LF checkout name the same source. That test file lives outside this directory, so the ledger lists it as a source.
 
 ## Teams and roles
 

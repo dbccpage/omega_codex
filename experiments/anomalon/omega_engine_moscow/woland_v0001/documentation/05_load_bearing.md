@@ -13,7 +13,7 @@ Source of the subject phrases: `experiments/anomalon/omega_engine_moscow/woland_
 - WOL-03 Seven-Act Dialectic Bout Pipeline. Acts I–VII are the seven-act retinue.
 - WOL-04 Adaptive Stability and 9-dot gauge breaks.
 - WOL-05 StructureBench quad artifacts: `receipt.json`, `novella.md`, `dda_actions.jsonl`, `summary.json`.
-- WOL-06 Research-grounded debate and solver routing. The index names evaluators Cochain, Simulation, ProofReplay, Test, and Security. Those tokens are an index claim; the opponent pass did not find them in the spec file. The spec's own scene table is a different seven-row list from WOL-03. No Lean file in `005_oewoland` backs ProofReplay.
+- WOL-06 Research-grounded debate and solver routing. The index names evaluators Cochain, Simulation, ProofReplay, Test, and Security. Those tokens are an inherited index claim; they are not in the specification. The specification requires that shared model lineage is disclosed and never counted as independent support, and that a reframe does not transport validity to a new carrier. The spec's own scene table is a different seven-row list from WOL-03. No Lean file in `005_oewoland` backs ProofReplay.
 - WOL-07 Governance simulation. Synthetic-only probes.
 - WOL-08 Clean-architecture runtime. Verdicts `PASS_TO_MASTER`, `REFUSE`, `OPEN_RESIDUAL`.
 - WOL-09 OEWAS and OEEIS ingress. The index says the cutover is not yet runtime-enforced.

@@ -17,7 +17,7 @@ The same index says Woland does not use the OEWAS op resolver under `omega_engin
 
 ### WOL-01 through WOL-14
 
-Subjects are the index table. One invariant is taken from the named spec. Full sentences of those specs are not copied.
+Subjects are the index table. One retained claim is taken from the named spec, except where the cell says the claim is an inherited index claim. Full sentences of those specs are not copied.
 
 | Id | Spec | Subject in `00_index.md` | Invariant kept |
 | --- | --- | --- | --- |
@@ -26,7 +26,7 @@ Subjects are the index table. One invariant is taken from the named spec. Full s
 | WOL-03 | `03_woland_7act_dialectic_bout_execution_pipeline.md` | Seven-Act Dialectic Bout Pipeline | Seven named scenes from Act I through Act VII, then a four-file sink |
 | WOL-04 | `04_spec_adaptive_stability_detection_and_gauge_break.md` | Adaptive Stability & 9-Dot Gauge Breaks | Orthogonal surprise injection on residual stagnation |
 | WOL-05 | `05_spec_structurebench_artifact_contracts_and_lossless_rendering.md` | StructureBench Quad Artifacts | Bundle `receipt.json`, `novella.md`, `dda_actions.jsonl`, `summary.json` |
-| WOL-06 | `06_spec_research_grounded_debate_and_solver_routing.md` | Research-Grounded Debate & Solver Routing | Evaluator contracts named Cochain, Simulation, ProofReplay, Test, Security |
+| WOL-06 | `06_spec_research_grounded_debate_and_solver_routing.md` | Research-Grounded Debate & Solver Routing | Inherited index claim: evaluators Cochain, Simulation, ProofReplay, Test, Security. Spec invariant: shared model lineage is disclosed and never counted as independent support; a reframe does not transport validity to a new carrier |
 | WOL-07 | `07_spec_church_of_the_anomalon_political_machinery_and_carceral_epistemology.md` | Governance Simulation & Adversarial Review | Synthetic-only probes |
 | WOL-08 | `08_clean_architecture_runtime_and_persistence.md` | Clean Architecture Runtime & Persistence | Terminal gate verdicts `PASS_TO_MASTER`, `REFUSE`, `OPEN_RESIDUAL` |
 | WOL-09 | `09_woland_retinue_v0_1_oewas_ingress.md` | OEWAS/OEEIS Composition & Swarm Ingress | Index marks the cutover proposed and not yet runtime-enforced |
@@ -62,7 +62,7 @@ Search of `005_oewoland` found no `.lean` file, no `lakefile.toml`, and no `lean
 
 no Lean files in 005_oewoland.
 
-WOL-06 names a ProofReplay evaluator as a contract in prose. That name is not backed by a Lean file in this tree. The index verification block is pytest commands against `omega_engine_woland/tests/`, not `lake build`.
+The index names a ProofReplay evaluator. That name is an inherited index claim. The WOL-06 specification does not contain it, and no Lean file in this tree backs it. The specification requires that shared model lineage is disclosed and never counted as independent support, and that a reframe does not transport validity to a new carrier. The index verification block is pytest commands against `omega_engine_woland/tests/`, not `lake build`.
 
 Dev lean verdict: Lean is not a source in this tree; proof language here is a specification label.
 
@@ -90,7 +90,7 @@ The seven-stage perimeter (Intake through Close) is not stated in `005_oewoland`
 
 ### literary cast
 
-`02_woland_retinue_casting_and_cognitive_operators.md` section 2 names Woland (`E_terminal`), Koroviev/Fagotto (`E_nocebo`), Behemoth/Begemot (`E_surprise`), Azazello (`E_muscle`), and Hella (`E_syntax`). Section 1 of the same file is a household delegation list and is not this retinue list. `00_index.md` also says the canonical operators include `DIVERGENT_PROPOSER` and `STRUCTURAL_CRITIC`. Those two tokens do not appear in the casting spec. Both wordings stay on the record.
+`02_woland_retinue_casting_and_cognitive_operators.md` section 2 names Woland (`E_terminal`), Koroviev/Fagotto (`E_nocebo`), Behemoth/Begemot (`E_surprise`), Azazello (`E_muscle`), Hella (`E_syntax`), and Abadonna (`E_falsifier`). Abadonna is the silent terminal falsifier of empty tautologies, vacuous proofs, and circular logic. Section 1 of the same file is a household delegation list and is not this retinue list. `00_index.md` also says the canonical operators include `DIVERGENT_PROPOSER` and `STRUCTURAL_CRITIC`. Those two tokens do not appear in the casting spec. Both wordings stay on the record.
 
 ### PFP gate personas
 

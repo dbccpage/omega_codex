@@ -86,14 +86,24 @@ def _source_roots(root: Path) -> list[Path]:
     ]
 
 
+# Generated trees a normal build or test run can create. A new source file
+# outside these names still changes the inventory.
+_GENERATED_DIR_NAMES = frozenset({"__pycache__", ".pytest_cache", ".lake"})
+
+
 def _ignore_dir(path: Path, documentation: Path) -> bool:
-    if path.name == "__pycache__":
+    if path.name in _GENERATED_DIR_NAMES:
         return True
     try:
         path.relative_to(documentation)
     except ValueError:
         return False
     return True
+
+
+def canonical_byte_size(path: Path) -> int:
+    """Length after CRLF is rewritten to LF. Checkout line endings do not change it."""
+    return len(path.read_bytes().replace(b"\r\n", b"\n"))
 
 
 def iter_source_files(root: Path) -> dict[str, Path]:
@@ -175,7 +185,7 @@ def test_documentation_set_covers_sources_and_keeps_anchors() -> None:
     for source_path, byte_size, kind, recomposed_in in rows:
         disk = sources[source_path]
         assert disk.is_file()
-        assert disk.stat().st_size == byte_size
+        assert canonical_byte_size(disk) == byte_size
         assert _kind(disk) == kind
         assert recomposed_in in doc_names
         assert (documentation / recomposed_in).is_file()
@@ -185,8 +195,8 @@ def test_documentation_set_covers_sources_and_keeps_anchors() -> None:
 
     md_sources = [path for path in sources.values() if path.suffix.lower() == ".md"]
     assert len(doc_files) < len(md_sources)
-    assert sum(path.stat().st_size for path in doc_files) < sum(
-        path.stat().st_size for path in md_sources
+    assert sum(canonical_byte_size(path) for path in doc_files) < sum(
+        canonical_byte_size(path) for path in md_sources
     )
 
     source_hashes = {_sha256(path) for path in sources.values()}
