@@ -1,4 +1,4 @@
-import Aleph.ANA000.«001.Mark»
+import Aleph.«000_010_Relation»
 
 /-!
 # Aleph.ANA001.«002.LadderTally» — zero, next, previous, count, order, add, multiply
@@ -16,6 +16,8 @@ not structures it synthesizes.
 
 Source: §3 `Tally` of `AnomalonCosmos/TheAleph/aleph.lean` (`aleph:sec_3`).
 -/
+
+open Aleph.Relation
 
 namespace Aleph.ANA001.Ladder
 

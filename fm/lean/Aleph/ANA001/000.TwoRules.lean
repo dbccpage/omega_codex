@@ -1,5 +1,3 @@
-import Aleph.ANA000.«001.Mark»
-
 /-!
 # Aleph.ANA001.«000.TwoRules» — the only two kinds of transition
 

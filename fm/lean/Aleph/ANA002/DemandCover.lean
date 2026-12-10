@@ -1,3 +1,5 @@
+import Aleph.«000_030_Obstruction»
+
 /-!
 # A pool learner without the cover row
 
@@ -17,9 +19,9 @@ namespace Aleph.ANA002.DemandCover
 
 variable {H A : Type}
 
-/-- Two occasions with the same report and different needed answers. -/
-def Collision {R : Type} (report : H → R) (need : H → A) (a b : H) : Prop :=
-  report a = report b ∧ need a ≠ need b
+/-- `Aleph.Obstruction.O` under the collision name. -/
+abbrev Collision {R : Type} (report : H → R) (need : H → A) (a b : H) : Prop :=
+  Aleph.Obstruction.O report need a b
 
 structure Aleph (H : Type) where
   features : List (H → Bool)

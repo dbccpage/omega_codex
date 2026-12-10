@@ -1,7 +1,9 @@
+import Aleph.«000_040_Refinement»
+
 /-!
   Relational Normal Forms and BQNF under Genesis Principles
   AuthorityEffect: None
-  Gate: Lean 4 (leanprover/lean4:v4.35.0, per lean4/lean-toolchain). Elaboration not observed in this edit.
+  Owning toolchain: Lean 4.33.0 in `fm/lean/lean-toolchain`.
 -/
 
 set_option linter.unusedVariables false
@@ -192,9 +194,20 @@ def eraseFirst (v : Nat) : List Nat → List Nat
 def eraseMax (xs : List Nat) : List Nat :=
   eraseFirst (maxL xs) xs
 
+/-- Maximum after two deletions of the current maximum.
+`two_deletion_misses_one_deletion_pair` is the check on `[10, 9]` and `[10, 2]`.
+`two_deletion_obstruction` is a different pair. -/
+def twoDeletionDemand (xs : List Nat) : Nat :=
+  maxL (eraseMax (eraseMax xs))
+
 /-- 2-cochain normalizer N_2(xs) = (max(xs), max(eraseMax(xs))) tracking (extremum, runner_up) -/
 def extremum2Cochain (xs : List Nat) : Nat × Nat :=
   (maxL xs, maxL (eraseMax xs))
+
+/-- `extremum2Cochain` is the joint report of `maxL` and the one-deletion demand. -/
+theorem extremum2Cochain_is_joint :
+    extremum2Cochain =
+      Aleph.Refinement.Joint maxL (fun xs : List Nat => maxL (eraseMax xs)) := rfl
 
 /-- Quotient transition operator on the 2-cochain representation after deleting the maximum -/
 def deleteMaxCochain (c : Nat × Nat) : Nat :=
@@ -208,6 +221,27 @@ theorem scalar_max_fails_quotient_descent :
   refine ⟨[10, 9], [10, 2], ?_, ?_⟩
   · decide
   · decide
+
+/-- `[10, 9]` and `[10, 2]`, the lists used for `scalar_max_fails_quotient_descent`, form an `O` witness. -/
+theorem scalar_max_fails_quotient_descent_witness_is_O :
+    Aleph.Obstruction.O maxL (fun xs : List Nat => maxL (eraseMax xs)) [10, 9] [10, 2] := by
+  decide
+
+/-- `[10, 9, 8]` and `[10, 9, 2]` agree under `extremum2Cochain` and differ under `twoDeletionDemand`. -/
+theorem two_deletion_obstruction :
+    Aleph.Obstruction.O extremum2Cochain twoDeletionDemand [10, 9, 8] [10, 9, 2] := by
+  decide
+
+/-- On `[10, 9]` and `[10, 2]`, two deletions agree and one deletion does not. -/
+theorem two_deletion_misses_one_deletion_pair :
+    twoDeletionDemand [10, 9] = twoDeletionDemand [10, 2] ∧
+      maxL (eraseMax [10, 9]) ≠ maxL (eraseMax [10, 2]) := by
+  decide
+
+#print axioms extremum2Cochain_is_joint
+#print axioms scalar_max_fails_quotient_descent_witness_is_O
+#print axioms two_deletion_obstruction
+#print axioms two_deletion_misses_one_deletion_pair
 
 /-- THEOREM: For the two list functions `maxL ∘ eraseMax` and `extremum2Cochain`: the square
     maxL (eraseMax xs) = deleteMaxCochain (extremum2Cochain xs) holds (by `rfl`); if

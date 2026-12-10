@@ -1,0 +1,128 @@
+# Aleph campaign record
+
+Wave 0 record and Wave 1 status. Outcome: partial. Wave 1 is in the working tree, the review items on that core are fixed there, and the Aleph aggregate built. Later waves are queued. This is not a completed baseline edition.
+
+## Revisions and git
+
+- HEAD: `9ddf0faee4b6912ac0de875d6d5d2aaff33aced5`
+- Branch: `chore/anomalon-moscow-woland-cleanup` (not switched)
+- Integration revision for this pass: the working tree, not a new commit
+- `fm/lean/Aleph/` and `fm/lean/Aleph.lean` are untracked relative to HEAD
+- `fm/lean/nf/NormalFormsCore.lean` was already modified. The review pass set its header to the owning Lean 4.33.0 toolchain and added `two_deletion_misses_one_deletion_pair`
+- No stage, commit, push, merge, or PR edit. PR 1177 was queried and was not updated
+- Accepted commits this pass: none
+
+## Profiles
+
+| Profile | Toolchain file | Compiler | This pass |
+| --- | --- | --- | --- |
+| `fm/lean` Aleph | `fm/lean/lean-toolchain` | Lean 4.33.0 | Built. Init only. No Mathlib import in the active core |
+| `fm/lean/Math` | `fm/lean/Math/lean-toolchain` | Lean 4.34.1 | Not built |
+| `fm/lean/Math/MUB` | `fm/lean/Math/MUB/lean-toolchain` | Lean 4.36.0 | Not built |
+
+No `lean-toolchain` at depth 3 named a Lean 4.35.0 package. A 4.35.0 route was not established. `NormalFormsCore.lean` names the owning toolchain in `fm/lean/lean-toolchain`, Lean 4.33.0.
+
+Aleph package: `fm/lean/lakefile.toml`, library `Aleph`, `srcDir = "."`, `roots = ["Aleph"]`. `Aleph` is not in `defaultTargets`. Build route: from `fm/lean`, `lake build Aleph`. A guillemet module name is not a PowerShell lake target; the aggregate target is `Aleph`, which imports `Aleph.«000_030_Obstruction»`.
+
+Evidence for the aggregate, from `fm/lean`, after `Get-Process -Name lake,lean` showed no such process: `lake build Aleph` exit code 0. `Build completed successfully (46 jobs).` An earlier attempt in the review pass exited 1: `ANA006/Mind.lean` unfolded only `Collision`, so `rw` did not see the report inside `O`. The successful rebuild unfolds `Collision` and `Aleph.Obstruction.O` at those two sites. New core theorems in that rebuild print as depending on no axioms, including `markComparison_const`, `mark_source_no_obstruction`, `cert_blocks`, `empty_source_no_pair`, and `occasion_obstruction`. A later `lake build Aleph` from `fm/lean`, after the same process check, also exited 0 with `Build completed successfully (46 jobs).` That run elaborated `empty_source_no_factors`, which prints as depending on no axioms. `000_030_Obstruction` imports `Aleph.ANA001.«006.EmptyReport»`. That file has no imports, so the import does not cycle. `Aleph.Issue1.pregen_carrier` depends on `[propext, Quot.sound]`. `pregen_blocks_onL2_notISP_hilbertSpaceForm` depends on no axioms. Pre-existing modules still print `propext`, `Quot.sound`, and, for `Aleph.ANA006.DemandVacuum.vacuum_superluminal_no_proper_time`, `Classical.choice`.
+
+That aggregate build is not evidence for `nf/NormalFormsCore.lean`. The file is not an Aleph root.
+
+Evidence for that file, from `fm/lean`, after the same process check and after the aggregate rebuild: `lake lean nf/NormalFormsCore.lean`. Revision: working tree on HEAD `9ddf0faee4b6912ac0de875d6d5d2aaff33aced5`, not a new commit. Exit code 0. Printed that these four depend on no axioms: `NormalForms.extremum2Cochain_is_joint`, `NormalForms.scalar_max_fails_quotient_descent_witness_is_O`, `NormalForms.two_deletion_obstruction`, `NormalForms.two_deletion_misses_one_deletion_pair`.
+
+## Cohort
+
+Counts are `*.lean` files on this working tree. A file count is not an elaborated-proof census. `fm/lean/SourceTaxonomy.md` and `fm/lean/SourceTaxonomy.tsv` are absent and stay absent.
+
+| Root | Lean files | Role recorded here |
+| --- | --- | --- |
+| `fm/lean/Aleph` | 43 | Active core plus later-wave modules still on ANA paths |
+| `fm/lean/AnomalonCosmos` | 405 | Separate source tree. Not absorbed in this pass |
+| `fm/lean/Math` | 200828 | Separate package and compiler. Not a current theorem audit |
+| `fm/lean/Tfqm` | 40 | Not edited |
+| `fm/lean/Sciences/Physics` | 166 | Quantum 150, Relativity 16. Not edited |
+| `fm/lean/ProofChecks/Tfqm` | 572 | 22 root files, Contract/Challenge 268, Contract/Solution 268, Contract/Group 14 |
+
+The earlier 189504 Math figure and the earlier 699-file AnomalonCosmos figure are not these counts.
+
+The Aleph aggregate builds the modules imported by `fm/lean/Aleph.lean`: the five `000_` modules, `ANA000/000.PreGen`, `ANA000/001.Mark`, `Issue1/Carrier`, the ANA001 ladder and early modules, ANA002, ANA004 Collision and Decoder, ANA005 Gluing, ANA006, ANA007 Kernel, and `AxiomReport`. `Aleph.lean` imports the redirect `ANA000/001.Mark`. `ANA001/000.TwoRules` does not. `nf/NormalFormsCore.lean` is not an Aleph root. Its elaboration receipt is the `lake lean` command above.
+
+## API
+
+Reading addresses `000_000` through `000_040` are not parents, not values of S(n), and not dimensions.
+
+| Module | Namespace | Carrier or main declaration |
+| --- | --- | --- |
+| `Aleph.«000_000_Mark»` | `Aleph.Mark`, `Aleph.EmptyCarrier` | `Presentation` is `Unit`; empty carrier `Presentation` is `Empty` |
+| `Aleph.«000_010_Relation»` | `Aleph.Relation` | `ofComparison`, `trivialOnMark`, `Irrefl`, `Witnessed` |
+| `Aleph.«000_020_Reports»` | `Aleph.Report` | `Report`, `Demand`, occasion `pi` |
+| `Aleph.«000_030_Obstruction»` | `Aleph.Obstruction` | `O`, `Factors`, `Cert` |
+| `Aleph.«000_040_Refinement»` | `Aleph.Refinement` | `Joint` |
+
+`002.Bare.lean` is deleted. It is not an import. The historical redirect `ANA000/001.Mark.lean` does not declare `Aleph.Mark`. It names the two carriers and `Aleph.Relation.Irrefl`.
+
+`Aleph.Collision`, `Aleph.ANA002.DemandCover.Collision`, `Aleph.ANA006.Mind.Collision`, and `Aleph.ANA007.Kernel.Collision` are abbreviations of `Aleph.Obstruction.O`. They are not a second defining equation.
+
+### Declaration crosswalk
+
+| Former | Current |
+| --- | --- |
+| `Aleph.Mark` as `Empty` in `001.Mark` | `Aleph.EmptyCarrier.Presentation` |
+| `Aleph.ANA000.«002.Bare».Mark` | `Aleph.Mark.Presentation` |
+| `Aleph.Relation` on `Unit` | `Aleph.Relation.trivialOnMark` |
+| `Aleph.Irrefl`, `Aleph.Symm`, `Aleph.irrefl_witness_ne` | `Aleph.Relation.Irrefl`, `Symm`, `irrefl_witness_ne` |
+| `Aleph.mark_nothing_required`, `Aleph.mark_no_witness` | `Aleph.EmptyCarrier.nothing_required`, `no_witness` |
+| `Aleph.mark_every_relation_irrefl`, `Aleph.mark_every_relation_symm` | `Aleph.Relation.empty_irrefl`, `empty_symm` |
+| `Aleph.constant_question_decodes` | `Aleph.Report.constant_demand_decodes` |
+| Bare `Admission`, `Report`, `Demand` | `Aleph.Report.Admission`, `Report`, `Demand` |
+| Bare `Relation`, `C`, `S` | `Aleph.Relation.ofComparison`, `markComparison`, `markCriterion` |
+| Bare `O`, `Factors` | `Aleph.Obstruction.O`, `Factors` |
+| Bare `obstruction_blocks_factor` | `Aleph.Obstruction.O_blocks_factors` |
+| Bare `subsingleton_source_no_obstruction` | `Aleph.Obstruction.subsingleton_source_no_obstruction` |
+| Bare `unit_no_obstruction` | dropped. Mark refusal is `Aleph.Obstruction.mark_source_no_obstruction` |
+| Bare `Joint` and `joint_adequate`, `joint_eq_iff`, `joint_least`, `adequate_preserves` | `Aleph.Refinement` with the same statement shapes |
+| Bare `pi`, `N`, `Nsame` | `Aleph.Report.pi`, `keepCase`, `Aleph.Refinement.sameToken` |
+| `mark_has_no_rung`, `mark_no_separated_pair`, `mark_no_ratio_pair` | `empty_carrier_has_no_rung`, `empty_carrier_no_separated_pair`, `empty_carrier_no_ratio_pair` |
+
+Added in this pass, not renames: `presentation_not_empty_carrier`, `markComparison_const`, `Witnessed`, `Cert`, `ExistsPair`, `cert_to_witnessed`, `directed_not_obstruction_relation`, `mark_source_no_obstruction`, `empty_source_no_pair`. `directedWitness` is not in the module. `empty_source_no_factors` is `¬ Factors emptyReport emptyAnswer`. Its proof applies `Aleph.ANA001.EmptyReport.no_report_in_empty_expr` to the decoder `Factors` would require. The refusal is the missing function `Unit → Empty`, not a recovery equation at a source element. `empty_source_no_pair` stays the separate no-witness fact.
+
+`two_deletion_misses_one_deletion_pair` is a check of the existing `twoDeletionDemand` on `[10, 9]` and `[10, 2]`. `two_deletion_obstruction` is the different pair `[10, 9, 8]` and `[10, 9, 2]`.
+
+## Open pull request 1177
+
+Queried. Not updated, not pushed, and not merged.
+
+- Number: 1177
+- URL: `https://github.com/dbccpage/omega_codex/pull/1177`
+- State: open
+- Title: `feat(aleph): record the first Issue1 step from PreGen`
+- Base: `main`
+- Head branch: `feat/aleph-issue1-pregen-carrier`
+- Head SHA: `37cc95833d85b85ab695df37d1787661fa8b2614`
+- Its `fm/lean/Aleph.lean` imports `Aleph.ANA000.«002.Bare»`, after `001.Mark`, `000.PreGen`, and `Issue1.Carrier`
+- Its `Issue1/Carrier.lean` states `pregen_does_not_supply_ell2_carrier`. Inner product, completeness, a bounded operator, ell-two, and a closed subspace enter as parameters. That text says `OnL2` is not stated there
+- The working-tree `Issue1/Carrier.lean` is the Nat-index text: `NatIndexed`, `ends_not_nat_indexed`, `OnL2Host`, `NotISPHost`, `HilbertSpaceFormHost`, and `pregen_blocks_onL2_notISP_hilbertSpaceForm`. This pass did not edit that file
+- The local Bare removal does not reconcile that branch. The branch must not be merged onto the rewritten aggregate until the Bare import is gone
+
+## Tasks
+
+| ID | Status | Owner | Reviewer | Prerequisite | Result |
+| --- | --- | --- | --- | --- | --- |
+| W0-intake | integrated as this record | this pass | recorded with W1 | working tree | cohort, profiles, build route, PR 1177 |
+| W1-core | built, review items fixed, uncommitted | this pass | review items 1–15 fixed in tree | W0 route | five modules, Bare removed, Collision abbreviations, both receipts above |
+| W2 through W12 | queued | unset | unset | W1 review recorded | not started |
+
+## Open items
+
+- Waves 2–12 were not started
+- Math, Tfqm, Physics, and ProofChecks were not built
+- ANA001 and later folders stay on their current paths
+- `Issue1/Carrier.lean` is unchanged. Its OnL2 statement is not a claim about that condition outside the recorded host
+- `ANA005/Gluing.lean` `localGreen` was not edited
+- PR 1177 stays open with its Bare import
+
+## Resume
+
+Stay on `chore/anomalon-moscow-woland-cleanup`. This pass recorded the Wave 1 review and did not start Wave 2. The next mathematical slice is Wave 2: presentations, S(n), MSS, and an attained extension minimum with its comparison class and cost. The declared carrier table is not a derived tower.
+
+Still queued, and not Wave 1 code: finite partition forms, the mixing-repair example, and the torus loop-parity readout. Do not recreate `SourceTaxonomy.md` or `SourceTaxonomy.tsv`. Do not restore `002.Bare.lean`. Do not merge PR 1177 onto this aggregate while it imports Bare. Rebuild with `lake build Aleph` from `fm/lean` only when the sources changed and no `lake` or `lean` process is running.

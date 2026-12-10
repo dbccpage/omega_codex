@@ -1,3 +1,5 @@
+import Aleph.«000_030_Obstruction»
+
 /-!
 `Mind` is a carrier of feature reports, a memory list, and a belief field,
 with no neural container. This file defines readout transport along a carrier
@@ -36,16 +38,16 @@ theorem readout_transport {H₁ H₂ : Type} (e : H₁ → H₂) :
         (f (e x) :: readout fs (e x))
     exact congrArg (List.cons (f (e x))) (readout_transport e fs x)
 
-/-- Same report at two points, with distinct need. -/
-def Collision {H A : Type} (report : H → List Bool) (need : H → A) (a b : H) : Prop :=
-  report a = report b ∧ need a ≠ need b
+/-- `Aleph.Obstruction.O` under the collision name. -/
+abbrev Collision {H A : Type} (report : H → List Bool) (need : H → A) (a b : H) : Prop :=
+  Aleph.Obstruction.O report need a b
 
 /-- Replacing the carrier along `e` keeps each collision. -/
 theorem mind_substrate_invariance {H₁ H₂ A : Type} (e : H₁ → H₂)
     (fs : List (H₂ → Bool)) (need₂ : H₂ → A) (a b : H₁) :
     Collision (readout (transportFeatures e fs)) (fun x => need₂ (e x)) a b ↔
       Collision (readout fs) need₂ (e a) (e b) := by
-  unfold Collision
+  unfold Collision Aleph.Obstruction.O
   rw [readout_transport e fs a, readout_transport e fs b]
 
 /-- Carrier held by a mind: feature predicates and a ledger of pairs. -/
@@ -78,7 +80,7 @@ theorem uncoupled_shift_keeps_collision {H A B : Type}
     (hneed : bw.need b' = bw.need m.belief) :
     Collision (readout (shiftBelief b' m).self.features) (bw.need b') a b ↔
       Collision (readout m.self.features) (bw.need m.belief) a b := by
-  unfold Collision
+  unfold Collision Aleph.Obstruction.O
   rw [(shiftBelief_keeps_structure b' m).1, hneed]
 
 end Aleph.ANA006.Mind

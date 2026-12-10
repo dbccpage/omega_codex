@@ -1,4 +1,4 @@
-import Aleph.ANA000.«001.Mark»
+import Aleph.«000_000_Mark»
 
 /-!
 # Ratio rung
@@ -15,8 +15,8 @@ AuthorityEffect: None.
 
 Terms: arithmetic and decidable equality come from the host `Int` and `Nat`
 types; each `Ratio` carries the term `den_pos : 0 < den`; `residual_bounded`
-holds on the term `hd : 0 < d`; `mark_no_ratio_pair` holds on the empty carrier
-`Aleph.Mark`. The other results hold on no further terms.
+holds on the term `hd : 0 < d`; `empty_carrier_no_ratio_pair` holds on
+`Aleph.EmptyCarrier.Presentation`. The other results hold on no further terms.
 
 Restates AnomalonCosmos/TheAleph/aleph.lean lines 633-685, the ratio and
 residual material of that section; the fold and coordinate material of those
@@ -109,8 +109,10 @@ theorem seven_by_two_keeps_residual : 7 % 2 = 1 ∧ ¬ (2 ∣ 7) :=
 theorem seven_by_two_rebuilt : 2 * (7 / 2) + 7 % 2 = 7 :=
   residual_retained 7 2
 
-/-- With `Mark` there is no pair to compare, so no ratio question is raised. -/
-theorem mark_no_ratio_pair (r : Aleph.Mark → Aleph.Mark → Prop) : ¬ ∃ a b, r a b :=
-  Aleph.mark_no_witness r
+/-- On the empty carrier there is no pair to compare, so no ratio question is raised. -/
+theorem empty_carrier_no_ratio_pair
+    (r : Aleph.EmptyCarrier.Presentation → Aleph.EmptyCarrier.Presentation → Prop) :
+    ¬ ∃ a b, r a b :=
+  Aleph.EmptyCarrier.no_witness r
 
 end Aleph.ANA001.Ladder.Ratio
