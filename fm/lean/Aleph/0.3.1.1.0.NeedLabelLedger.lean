@@ -145,6 +145,23 @@ theorem byNeed_ledger_le_classes (need : H → A) (W : List H) (es : List (H × 
     (live_classInv need W es hes bare (classInv_bare need W)) (needClasses need W)
     (fun x hx => List.mem_map.mpr ⟨x, hx, rfl⟩)
 
+/-- Count each required answer once, even if the input listing repeats it. -/
+def distinctNeedClasses (need : H → A) (W : List H) : List A :=
+  (needClasses need W).eraseDups
+
+theorem byNeed_ledger_le_distinct_classes (need : H → A) (W : List H) (es : List (H × H))
+    (hes : ∀ e ∈ es, e.1 ∈ W ∧ e.2 ∈ W) :
+    liveByNeed need bare es = [] ∨
+      (liveByNeed need bare es).length + 1 ≤ (distinctNeedClasses need W).length :=
+  classInv_ledger_bound need W
+    (live_classInv need W es hes bare (classInv_bare need W)) (distinctNeedClasses need W)
+    (fun x hx => List.mem_eraseDups.mpr (List.mem_map.mpr ⟨x, hx, rfl⟩))
+
+example : (needClasses (fun x : Nat => x % 2) [0, 1, 2, 1]).length = 4 ∧
+    (distinctNeedClasses (fun x : Nat => x % 2) [0, 1, 2, 1]).length = 2 := by decide
+
+#print axioms byNeed_ledger_le_distinct_classes
+
 end NeedClasses
 
 end Aleph.NeedLabelLedger

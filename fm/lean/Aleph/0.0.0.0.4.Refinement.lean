@@ -24,28 +24,30 @@ Terms: `pi` and `need` are supplied. No cost order is used.
 
 namespace Aleph.Refinement
 
+universe u v w z
+
 open Aleph.Report
 open Aleph.Obstruction
 
 /-- The report that keeps the old report and the demanded answer. -/
-def Joint {X R Q : Type} (pi : Report X R) (need : Demand X Q) : X → R × Q :=
+def Joint {X : Type u} {R : Type v} {Q : Type w} (pi : Report X R) (need : Demand X Q) : X → R × Q :=
   fun a => (pi a, need a)
 
 /-- The old report and the demand both factor through `Joint`. -/
-theorem joint_adequate {X R Q : Type} (pi : Report X R) (need : Demand X Q) :
+theorem joint_adequate {X : Type u} {R : Type v} {Q : Type w} (pi : Report X R) (need : Demand X Q) :
     (∃ p : R × Q → R, ∀ a, p (Joint pi need a) = pi a) ∧
       (∃ d : R × Q → Q, ∀ a, d (Joint pi need a) = need a) :=
   ⟨⟨Prod.fst, fun _ => rfl⟩, ⟨Prod.snd, fun _ => rfl⟩⟩
 
 /-- Agreement of the joint report is agreement of both coordinates. -/
-theorem joint_eq_iff {X R Q : Type} (pi : Report X R) (need : Demand X Q)
+theorem joint_eq_iff {X : Type u} {R : Type v} {Q : Type w} (pi : Report X R) (need : Demand X Q)
     (a b : X) :
     Joint pi need a = Joint pi need b ↔ pi a = pi b ∧ need a = need b :=
   ⟨fun h => ⟨congrArg Prod.fst h, congrArg Prod.snd h⟩,
    fun h => Prod.ext h.1 h.2⟩
 
 /-- A report that keeps both separates every pair `Joint` separates. -/
-theorem joint_least {X R Q R' : Type} (pi : Report X R) (need : Demand X Q)
+theorem joint_least {X : Type u} {R : Type v} {Q : Type w} {R' : Type z} (pi : Report X R) (need : Demand X Q)
     (refined : X → R') (p : R' → R) (hp : ∀ a, p (refined a) = pi a)
     (d : R' → Q) (hd : ∀ a, d (refined a) = need a) {a b : X}
     (hne : Joint pi need a ≠ Joint pi need b) : refined a ≠ refined b := by
@@ -56,7 +58,7 @@ theorem joint_least {X R Q R' : Type} (pi : Report X R) (need : Demand X Q)
      (hd a).symm.trans ((congrArg d heq).trans (hd b))⟩
 
 /-- An adequate report preserves every distinction the demand requires. -/
-theorem adequate_preserves {X R Q : Type} (rho : Report X R) (need : Demand X Q)
+theorem adequate_preserves {X : Type u} {R : Type v} {Q : Type w} (rho : Report X R) (need : Demand X Q)
     (d : R → Q) (hd : ∀ a, d (rho a) = need a) {a b : X}
     (hne : need a ≠ need b) : rho a ≠ rho b :=
   fun heq => hne ((hd a).symm.trans ((congrArg d heq).trans (hd b)))

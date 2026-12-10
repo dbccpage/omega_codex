@@ -1,3 +1,6 @@
+import Aleph.«0.3.0.3.0.FinitePractice»
+import Aleph.«0.3.0.4.0.PoolRefusal»
+
 /-!
 Section receipts for the four-occasion world.
 
@@ -77,12 +80,56 @@ theorem receipt_pool_verdicts :
         ([.refused, .resolved, .refused, .confirmed, .refused] : List PoolVerdict) := by
   decide
 
-/-- One resolved mistake, four retained residuals, eight collisions, four still active. -/
+/-- Historical counts. The fixture records four residuals. The stream retains two distinct residual pairs. -/
 def poolResidual : Nat × Nat × Nat × Nat :=
   (1, 4, world4.length * 2, 4)
 
 theorem receipt_pool_residual :
     poolResidual = (1, 4, 8, 4) := by
   decide
+
+/-- Project the fields actually measured by the finite-practice run. -/
+def Receipt.practiceCounts (r : Receipt) : FinitePractice.Receipt :=
+  ⟨r.occasions, r.wrongReplies, r.mistakesRetained, r.obstructionsBefore, r.obstructionsAfter⟩
+
+theorem practice_counts_replayed :
+    (counted 1 1).practiceCounts = FinitePractice.practiceReceipt FinitePractice.byNeed FinitePractice.twoPasses ∧
+    (counted 3 3).practiceCounts = FinitePractice.practiceReceipt FinitePractice.byIdentity FinitePractice.twoPasses ∧
+    (counted 2 2).practiceCounts = FinitePractice.practiceReceipt FinitePractice.poolLesson FinitePractice.twoPasses := by
+  decide
+
+/-- Replay a stream with the single supplied feature. Each verdict uses the state before that step. -/
+def replayPool (s : PoolRefusal.PoolAleph (Fin 4)) :
+    List (Fin 4 × Fin 4) → List PoolRefusal.PoolVerdict × PoolRefusal.PoolAleph (Fin 4)
+  | [] => ([], s)
+  | e :: es =>
+    let verdict := PoolRefusal.poolVerdict FinitePractice.parity [FinitePractice.isZero] s e
+    let next := PoolRefusal.poolLearn FinitePractice.parity [FinitePractice.isZero] s e
+    let (later, finalState) := replayPool next es
+    (verdict :: later, finalState)
+
+def replay := replayPool ⟨⟨[], []⟩, []⟩ poolStream
+
+def PoolVerdict.toPoolVerdict : PoolVerdict → PoolRefusal.PoolVerdict
+  | .refused => .refused
+  | .resolved => .resolved
+  | .confirmed => .confirmed
+
+theorem replay_verdicts : replay.1 = (poolStreamPositions.map poolVerdictAt).map PoolVerdict.toPoolVerdict := by
+  decide
+
+/-- The stream has three refusals, two distinct retained pairs and four remaining ordered collisions. -/
+theorem replay_residual_counts :
+    (replay.1.filter (· == .refused)).length = 3 ∧ replay.2.residual.length = 2 ∧
+    replay.2.self.ledger.length = 1 ∧
+    FinitePractice.obstructions ⟨replay.2.self.features, replay.2.self.ledger⟩ world4 = 4 := by
+  decide
+
+theorem stored_residual_count_differs : poolResidual.2.1 ≠ replay.2.residual.length := by decide
+
+#print axioms stored_residual_count_differs
+#print axioms practice_counts_replayed
+#print axioms replay_verdicts
+#print axioms replay_residual_counts
 
 end Aleph.RecordedReceipts

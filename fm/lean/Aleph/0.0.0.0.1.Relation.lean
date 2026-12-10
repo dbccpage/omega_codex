@@ -28,11 +28,13 @@ arbitrary comparison is not given symmetry or transitivity.
 
 namespace Aleph.Relation
 
+universe u v
+
 /-- A binary relation on a carrier. -/
-abbrev On (X : Type) : Type := X → X → Prop
+abbrev On (X : Type u) : Type u := X → X → Prop
 
 /-- Apply a comparison, then a criterion. -/
-def ofComparison {X R : Type} (c : X → X → R) (s : R → Prop) : On X :=
+def ofComparison {X : Type u} {R : Type v} (c : X → X → R) (s : R → Prop) : On X :=
   fun a b => s (c a b)
 
 /-- Mark comparison. Both arguments are discarded. The result is the token. -/
@@ -56,20 +58,20 @@ theorem markComparison_const (a b : Aleph.Mark.Presentation) :
   rfl
 
 /-- No element is related to itself. -/
-def Irrefl {α : Type} (r : On α) : Prop := ∀ x, ¬ r x x
+def Irrefl {α : Type u} (r : On α) : Prop := ∀ x, ¬ r x x
 
 /-- The relation reads the same in both directions. -/
-def Symm {α : Type} (r : On α) : Prop := ∀ x y, r x y → r y x
+def Symm {α : Type u} (r : On α) : Prop := ∀ x y, r x y → r y x
 
 /-- The endpoints of a related pair of an irreflexive relation differ. -/
-theorem irrefl_witness_ne {α : Type} {r : On α} (h : Irrefl r) {a b : α}
+theorem irrefl_witness_ne {α : Type u} {r : On α} (h : Irrefl r) {a b : α}
     (hab : r a b) : a ≠ b := by
   intro e
   subst e
   exact h a hab
 
 /-- Irreflexive relation with a related pair stored as data. -/
-structure Witnessed (α : Type) where
+structure Witnessed (α : Type u) where
   r : On α
   irrefl : Irrefl r
   left : α
@@ -77,11 +79,11 @@ structure Witnessed (α : Type) where
   holds : r left right
 
 /-- The stored endpoints of a witnessed irreflexive relation differ. -/
-theorem witnessed_endpoints_ne {α : Type} (w : Witnessed α) : w.left ≠ w.right :=
+theorem witnessed_endpoints_ne {α : Type u} (w : Witnessed α) : w.left ≠ w.right :=
   irrefl_witness_ne w.irrefl w.holds
 
 /-- An irreflexive relation on a subsingleton has no related pair. -/
-theorem subsingleton_irrefl_no_pair {α : Type} [Subsingleton α] (r : On α)
+theorem subsingleton_irrefl_no_pair {α : Type u} [Subsingleton α] (r : On α)
     (h : Irrefl r) : ¬ ∃ a b, r a b :=
   fun ⟨a, b, hab⟩ => irrefl_witness_ne h hab (Subsingleton.elim a b)
 

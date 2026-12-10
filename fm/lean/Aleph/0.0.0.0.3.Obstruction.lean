@@ -39,48 +39,80 @@ Terms: `pi` and `need` are supplied.
 
 namespace Aleph.Obstruction
 
+universe u v w
+
 open Aleph.Report
 
 /-- Equal report and unequal demand at a supplied pair. -/
-abbrev O {X R Q : Type} (pi : Report X R) (need : Demand X Q) (a b : X) : Prop :=
+abbrev O {X : Type u} {R : Type v} {Q : Type w} (pi : Report X R) (need : Demand X Q) (a b : X) : Prop :=
   pi a = pi b ∧ need a ≠ need b
 
+/-- A pair agrees under the supplied report relation and fails the supplied need relation. -/
+def RelWitness {X : Type u} {R : Type v} {Q : Type w}
+    (rr : Relation.On R) (rq : Relation.On Q) (pi : Report X R) (need : Demand X Q) :
+    Relation.On X := fun a b => rr (pi a) (pi b) ∧ ¬ rq (need a) (need b)
+
+section RelWitnessLaws
+
+variable {X : Type u} {R : Type v} {Q : Type w} {rr : Relation.On R} {rq : Relation.On Q}
+    {pi : Report X R} {need : Demand X Q}
+
+theorem relWitness_irrefl (refl : ∀ q, rq q q) : Relation.Irrefl (RelWitness rr rq pi need) :=
+  fun x h => h.2 (refl (need x))
+
+theorem relWitness_symm (rs : Relation.Symm rr) (qs : Relation.Symm rq) :
+    Relation.Symm (RelWitness rr rq pi need) :=
+  fun _ _ h => ⟨rs _ _ h.1, fun rev => h.2 (qs _ _ rev)⟩
+
+/-- A decoder recovering every answer would carry the related reports to related answers. -/
+theorem relWitness_blocks_decoder {a b : X} (h : RelWitness rr rq pi need a b)
+    (decode : R → Q) (respects : ∀ r s, rr r s → rq (decode r) (decode s)) :
+    ¬ ∀ x, decode (pi x) = need x := by
+  intro recovers
+  apply h.2
+  rw [← recovers a, ← recovers b]
+  exact respects _ _ h.1
+
+theorem relWitness_eq_iff {a b : X} : RelWitness Eq Eq pi need a b ↔ O pi need a b := Iff.rfl
+
+end RelWitnessLaws
+
 /-- Some decoder recovers the demand from the report at every source element. -/
-abbrev Factors {X R Q : Type} (pi : Report X R) (need : Demand X Q) : Prop :=
+abbrev Factors {X : Type u} {R : Type v} {Q : Type w} (pi : Report X R) (need : Demand X Q) : Prop :=
   ∃ d : R → Q, ∀ a, d (pi a) = need a
 
 /-- A witnessed `O` rules out a decoder for that report and demand. -/
-theorem O_blocks_factors {X R Q : Type} (pi : Report X R) (need : Demand X Q)
+theorem O_blocks_factors {X : Type u} {R : Type v} {Q : Type w} (pi : Report X R) (need : Demand X Q)
     {a b : X} (h : O pi need a b) : ¬ Factors pi need :=
   fun ⟨d, hd⟩ =>
     h.2 ((hd a).symm.trans ((congrArg d h.1).trans (hd b)))
 
 /-- No source element meets `O` with itself. -/
-theorem O_irrefl {X R Q : Type} (pi : Report X R) (need : Demand X Q) (a : X) :
+theorem O_irrefl {X : Type u} {R : Type v} {Q : Type w} (pi : Report X R) (need : Demand X Q) (a : X) :
     ¬ O pi need a a :=
   fun h => h.2 rfl
 
 /-- `O` read in the other order is again `O`. -/
-theorem O_symm {X R Q : Type} {pi : Report X R} {need : Demand X Q} {a b : X}
+theorem O_symm {X : Type u} {R : Type v} {Q : Type w} {pi : Report X R} {need : Demand X Q} {a b : X}
     (h : O pi need a b) : O pi need b a :=
   ⟨h.1.symm, fun e => h.2 e.symm⟩
 
 /-- Demand-side refusal: a subsingleton source supplies no `O` pair.
 The proof uses `need a ≠ need b` and `Subsingleton.elim`. It does not use
 `pi a = pi b`. `O_blocks_factors` and `occasion_obstruction` use that conjunct. -/
-theorem subsingleton_source_no_obstruction {X R Q : Type} [Subsingleton X]
+theorem subsingleton_source_no_obstruction {X : Type u} {R : Type v} {Q : Type w} [Subsingleton X]
     (pi : Report X R) (need : Demand X Q) (a b : X) : ¬ O pi need a b :=
   fun h => h.2 (congrArg need (Subsingleton.elim a b))
 
 /-- The mark presentation is a subsingleton source, so it supplies no `O` pair. -/
-theorem mark_source_no_obstruction {R Q : Type}
+theorem mark_source_no_obstruction {R : Type v} {Q : Type w}
     (pi : Report Aleph.Mark.Presentation R)
     (need : Demand Aleph.Mark.Presentation Q)
     (a b : Aleph.Mark.Presentation) : ¬ O pi need a b :=
   subsingleton_source_no_obstruction pi need a b
 
 /-- The obstructing pair stored as data, with the report and the demand. -/
-structure Cert (X R Q : Type) where
+structure Cert (X : Type u) (R : Type v) (Q : Type w) where
   pi : Report X R
   need : Demand X Q
   a : X
@@ -88,27 +120,27 @@ structure Cert (X R Q : Type) where
   sameReport : pi a = pi b
   diffNeed : need a ≠ need b
 
-theorem cert_is_O {X R Q : Type} (c : Cert X R Q) : O c.pi c.need c.a c.b :=
+theorem cert_is_O {X : Type u} {R : Type v} {Q : Type w} (c : Cert X R Q) : O c.pi c.need c.a c.b :=
   ⟨c.sameReport, c.diffNeed⟩
 
 /-- The stored pair rules out a decoder for that report and demand. -/
-theorem cert_blocks {X R Q : Type} (c : Cert X R Q) : ¬ Factors c.pi c.need :=
+theorem cert_blocks {X : Type u} {R : Type v} {Q : Type w} (c : Cert X R Q) : ¬ Factors c.pi c.need :=
   O_blocks_factors c.pi c.need (cert_is_O c)
 
 /-- A subsingleton source admits no `Cert`. -/
-theorem subsingleton_source_no_cert {X R Q : Type} [Subsingleton X]
+theorem subsingleton_source_no_cert {X : Type u} {R : Type v} {Q : Type w} [Subsingleton X]
     (c : Cert X R Q) : False :=
   subsingleton_source_no_obstruction c.pi c.need c.a c.b (cert_is_O c)
 
 /-- Proposition that some obstructing pair exists. This is not a `Cert`. -/
-abbrev ExistsPair {X R Q : Type} (pi : Report X R) (need : Demand X Q) : Prop :=
+abbrev ExistsPair {X : Type u} {R : Type v} {Q : Type w} (pi : Report X R) (need : Demand X Q) : Prop :=
   ∃ a b, O pi need a b
 
-theorem cert_gives_exists {X R Q : Type} (c : Cert X R Q) : ExistsPair c.pi c.need :=
+theorem cert_gives_exists {X : Type u} {R : Type v} {Q : Type w} (c : Cert X R Q) : ExistsPair c.pi c.need :=
   ⟨c.a, c.b, cert_is_O c⟩
 
 /-- One `Cert` is one witnessed irreflexive relation. -/
-def cert_to_witnessed {X R Q : Type} (c : Cert X R Q) : Aleph.Relation.Witnessed X where
+def cert_to_witnessed {X : Type u} {R : Type v} {Q : Type w} (c : Cert X R Q) : Aleph.Relation.Witnessed X where
   r := fun a b => O c.pi c.need a b
   irrefl := fun a => O_irrefl c.pi c.need a
   left := c.a
@@ -129,7 +161,7 @@ theorem occasion_obstruction : O pi keepCase .alpha .omega :=
 
 /-- The directed pair is not the `O` relation of any report and demand. -/
 theorem directed_not_obstruction_relation :
-    ¬ ∃ (R Q : Type) (report : Bool → R) (need : Bool → Q),
+    ¬ ∃ (R : Type v) (Q : Type w) (report : Bool → R) (need : Bool → Q),
       ∀ a b, Aleph.Relation.directed a b ↔ O report need a b := by
   intro hex
   have ⟨_, hex1⟩ := hex
@@ -165,6 +197,10 @@ theorem empty_source_no_factors :
     Aleph.EmptyCarrier.no_report_in_empty_expr ⟨d, True.intro⟩
 
 #print axioms O_blocks_factors
+#print axioms relWitness_irrefl
+#print axioms relWitness_symm
+#print axioms relWitness_blocks_decoder
+#print axioms relWitness_eq_iff
 #print axioms O_irrefl
 #print axioms O_symm
 #print axioms subsingleton_source_no_obstruction

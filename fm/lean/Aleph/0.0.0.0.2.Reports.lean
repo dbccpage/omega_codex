@@ -24,14 +24,16 @@ Terms: the source, the report codomain, and the answer type are supplied.
 
 namespace Aleph.Report
 
+universe u v w
+
 /-- What is reported from each supplied case. -/
-abbrev Admission (X R : Type) := X → R
+abbrev Admission (X : Type u) (R : Type v) := X → R
 
 /-- `Report` and `Admission` are the same role. -/
-abbrev Report (X R : Type) := Admission X R
+abbrev Report (X : Type u) (R : Type v) := Admission X R
 
 /-- One required answer for each case. -/
-abbrev Demand (X Q : Type) := X → Q
+abbrev Demand (X : Type u) (Q : Type w) := X → Q
 
 /-- Two supplied cases. The mark presentation does not contain this distinction. -/
 inductive Occasion where
@@ -64,7 +66,7 @@ theorem report_eq_through_relation (a b : Occasion) :
   ⟨fun h => h, fun h => h⟩
 
 /-- A constant required answer is recovered without inspecting the report value. -/
-theorem constant_demand_decodes {H R A : Type} (report : Report H R) (answer : A) :
+theorem constant_demand_decodes {H : Type u} {R : Type v} {A : Type w} (report : Report H R) (answer : A) :
     ∃ decode : R → A, ∀ h, decode (report h) = answer :=
   ⟨fun _ => answer, fun _ => rfl⟩
 

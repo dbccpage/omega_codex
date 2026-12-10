@@ -28,7 +28,9 @@ open Aleph.Relation
 
 namespace Aleph
 
-variable {H R A : Type}
+universe u v w z
+
+variable {H : Type u} {R : Type v} {A : Type w}
 
 /-- `Aleph.Obstruction.O` under the collision name. -/
 abbrev Collision (report : H → R) (need : H → A) (a b : H) : Prop :=
@@ -62,7 +64,7 @@ theorem collision_blocks_decoder {report : H → R} {need : H → A} {a b : H}
   Aleph.Obstruction.O_blocks_factors report need h
 
 /-- Re-reading the old report through any further map keeps the collision. -/
-theorem removal_needs_structure {R' : Type} (g : R → R')
+theorem removal_needs_structure {R' : Type z} (g : R → R')
     {report : H → R} {need : H → A} {a b : H}
     (h : Collision report need a b) :
     Collision (fun x => g (report x)) need a b :=
@@ -76,7 +78,7 @@ theorem needApart_irrefl (need : H → A) : Irrefl (NeedApart need) :=
   fun _ h => h rfl
 
 /-- The image of a relation along a map: two points are related when some related pair maps to them. -/
-def Push {H R : Type} (r : H → H → Prop) (f : H → R) (u v : R) : Prop :=
+def Push {H : Type u} {R : Type v} (r : H → H → Prop) (f : H → R) (u v : R) : Prop :=
   ∃ a b, r a b ∧ f a = u ∧ f b = v
 
 /-- Need-apartness pushed along the report stays irreflexive exactly when the report has no collision. -/
