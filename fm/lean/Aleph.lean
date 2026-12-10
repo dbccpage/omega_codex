@@ -64,7 +64,7 @@ A stem with no prefix states terms that hold on that paper. `Early` marks a term
 | --- | --- |
 | `Aleph.ANA000.«001.Mark»` | `aleph:sec_0` the mark `<>`, and `Relation` on `Unit` |
 | `Aleph.ANA000.«000.PreGen»` | `aleph:sec_0A` Pre-Genesis core |
-| `Aleph.Issue1.Carrier` | first step from PreGen; `OnL2` is not stated |
+| `Aleph.Issue1.Carrier` | PreGen carrier; inner product, completeness, bounded operators, ℓ², and closed subspaces are not supplied |
 | `Aleph.ANA000.«002.Bare»` | `aleph:sec_0` `Mark`, `Relation`, `Admission`; `aleph:sec_2` `Demand`, `Factors`, `O`, joint report |
 | `Aleph.ANA001.«000.TwoRules»` | `aleph:sec_1` transition pair on the S(n) rung, not a counting theorem |
 | `Aleph.ANA004.Collision` | `aleph:sec_2` the witnessed irreflexive difference |
