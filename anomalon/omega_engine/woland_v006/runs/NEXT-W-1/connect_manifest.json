@@ -1,0 +1,151 @@
+{
+  "version": "v006",
+  "profile": "lean-4.33.0",
+  "sources": {
+    "v005": {
+      "revision": "10ec8d826c2ea7c05a85b129f50177e2378e060a",
+      "sha256": "d6a3fe1757aa7161f1387befc883edf80f1d33c8913a7f5ccd6185704f223a6a"
+    },
+    "v006": {
+      "revision": "8e13a03400292e1a0bd8ba98eca0b7a9173e3e18",
+      "sha256": "7c9e01b77f432ecb8d8e30baac5ae5e2ae816ad8762ec6035aa80346ac2f332a"
+    }
+  },
+  "calls": [
+    {
+      "label": "older_command",
+      "version": "v005",
+      "input_sha256": "702f831085ecd7cf155c143c5e5938fa3beaec1e40c2ad55a8c8ff9d04dc1f8a",
+      "reply_id": "op_967a321f7aa99f691c17ebe8d9f26270060c67c990ca253f4a96c4b7dcc30e45",
+      "exit": 1,
+      "payload": {
+        "error": "unknown command: lean",
+        "ok": false,
+        "row": null
+      }
+    },
+    {
+      "label": "quiet_init",
+      "version": "v006",
+      "input_sha256": "f1547285022d67bc3a2eaeda57646d66acdf42428dcef62cbc088e8935d41921",
+      "reply_id": "op_41412ca6e6397bdc88929b74a351800e1229297e475508f1eb092ff3eccc3a3a",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "exit": 0,
+          "snippet": "import Init",
+          "stderr_empty": true,
+          "stdout_empty": true
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "implicit_init",
+      "version": "v006",
+      "input_sha256": "a5fa3c55e2cac25c7926d24533442a6535594c04717649eddef88e0d2507f284",
+      "reply_id": "op_c008df682f17ff62bc9a2636faa3d336b96809483e2e67640f8bbee49485bd9a",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "exit": 0,
+          "snippet": "example : Nat := 1",
+          "stderr_empty": true,
+          "stdout_empty": true
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "type_error",
+      "version": "v006",
+      "input_sha256": "e686144d86c5c819da50ae42c65148dceb27f73ea4e38fe07a9a0cccfa3a45f2",
+      "reply_id": "op_c4a46d8cdba393ed4307a2040d245d84e6140c3f81ccbfbddae049d24f16ee14",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "exit": 1,
+          "snippet": "import Init\nexample : Nat := \"bad\"",
+          "stderr_empty": true,
+          "stdout_empty": false
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "foreign_import",
+      "version": "v006",
+      "input_sha256": "df8ca800dc2e1e6aac62cddda0c292e84641764a23cc3b4162c1778b526e4302",
+      "reply_id": "op_40fd8c491819a91429d8a46c20777c5d453382ee4a1fd0407b2f444171b147fe",
+      "exit": 1,
+      "payload": {
+        "error": "IMPORT_NOT_INIT",
+        "ok": false,
+        "row": null
+      }
+    },
+    {
+      "label": "duplicate_import",
+      "version": "v006",
+      "input_sha256": "6758a9e153d02a92b9a37780c818f8bbe265095ccc7fbe4b4584d04836c5f4c0",
+      "reply_id": "op_f31eb1862405e51f8a5c965434b5fa3ce12bfaa9f21ed8415152a7b9f62934c8",
+      "exit": 1,
+      "payload": {
+        "error": "MULTIPLE_IMPORTS",
+        "ok": false,
+        "row": null
+      }
+    },
+    {
+      "label": "empty",
+      "version": "v006",
+      "input_sha256": "99d41892deda2cb6e2e01f6f8efb5c9b074ab8503d1ee162522cf8b558767417",
+      "reply_id": "op_88d4537c4ce75844b18cb50e6887f431babce0ccf4922ce4b200acff5852f7bc",
+      "exit": 1,
+      "payload": {
+        "error": "EMPTY_SNIPPET",
+        "ok": false,
+        "row": null
+      }
+    },
+    {
+      "label": "missing_before_extra",
+      "version": "v006",
+      "input_sha256": "d5d93a722f19b814909387f66fd2fccd85c879bcdce05b0c1c674ed72de451de",
+      "reply_id": "op_84ecba9dba6e89237c06c946c9570f6ec6c9dc5ad63e76a0e5173440e970453f",
+      "exit": 1,
+      "payload": {
+        "error": "missing property: snippet",
+        "ok": false,
+        "row": null
+      }
+    }
+  ]
+}
