@@ -21,14 +21,18 @@ v003 was run offline on two fixtures. No socket was opened. `.env` was not read.
 
 A fixture of the eight glyphs mined id `op_0cb858847960969e455bc647353c815573fb6daf9437c61772794f69916e9e9f`. The same id is returned when the fifth token is the word `Lambda` instead of `Λ`. The stored glyph is `Λ`. `machine.py` still stores `Lambda`. That file was not edited.
 
-The fixture `["CP"]` exited 1 with `MOTIF_CP_BEFORE_MINING operad_id_emitted=false`. No operad id is in that error. The fixture `["Z"]` exited 1 with `CLOSED_ALPHABET token=Z operad_id_emitted=false`.
+The fixture `["CP"]` exited 1 with `MOTIF_CP_BEFORE_MINING operad_id_emitted=false`. No tape id is in that error. The fixture `["Z"]` exited 1 with `CLOSED_ALPHABET token=Z operad_id_emitted=false`. A mine body that also carries `operad_id` or `prompt_template_id` exits 1 with `extra property` and returns no tape id. The digest field on a successful mine is `tape_id`. The hash prefix and the eight-glyph digest are unchanged.
+
+## Explicit attachment
+
+`leave_recorded` does not read a caller-supplied mined record. A separate `attach` call stores three caller-supplied pieces: the source `operad_id`, the `tape_id` of the validated letters, and the evidence string. The fixture for that call is `attachment.json`. Its source id is `op_dbb295b2e7391546d24ea194534d6cf131434b0a8098369a3802b5eb1c685b60`, from `attachment_trace.json` mined by v001. That trace is one PROPOSE from Prompt to Receipt. It is not one of the three rows above. Those rows stay `tape` null. The attached tape id is the eight-glyph fixture `op_0cb858847960969e455bc647353c815573fb6daf9437c61772794f69916e9e9f`.
 
 ## Claim boundary
 
-Supports: the recorded stage-name operads carry no tape, and a separate legal letter fixture receives one id.
+Supports: the recorded stage-name operads carry no tape, a separate legal letter fixture receives one `tape_id`, and an explicit attachment keeps that tape id beside a caller-supplied source operad id.
 
-Does not support: a new model call, a tape written onto those three operad ids, a closed `OBS-04`, or a count of mutually unbiased bases.
+Does not support: a new model call, a tape written onto those three operad ids by `leave_recorded`, a closed `OBS-04`, or a count of mutually unbiased bases.
 
-Narrowest defensible claim: v003 left the three recorded NEXT-W-1 operads without a tape because their stages are not letters from the closed eight.
+Narrowest defensible claim: v003 left the three recorded NEXT-W-1 rows without a tape because their stages are not letters from the closed eight, and a tape id is associated with a source operad id only when the caller supplies that id, the letters, and the evidence.
 
 Next test: v004 after review. Not started here.

@@ -3,10 +3,10 @@
 //! Alphabet glyph set: E, R, C, I, Λ, D, M, T.
 //! `machine.py` stores the word Lambda and accepts Λ as an alias.
 //! This crate stores the glyph Λ and does not edit that file.
-//! The string CP is refused before an operad id is made.
+//! The string CP is refused before a tape id is made.
 //! Stage lists, seats, literary energies, and gate ids are not letters.
 
-use serde_json::{json, Value};
+use serde_json::{json, Map, Value};
 use sha2::{Digest, Sha256};
 
 pub const AUTHORITY_EFFECT: &str = "None";
@@ -155,7 +155,7 @@ pub struct Letter {
 
 #[derive(Clone, Debug, PartialEq, Eq)]
 pub struct MinedTape {
-    pub operad_id: String,
+    pub tape_id: String,
     pub glyphs: Vec<String>,
     pub letters: Vec<Letter>,
 }
@@ -172,9 +172,9 @@ pub fn mine(tokens: &[&str]) -> Result<MinedTape, String> {
         letters.push(accept(token)?);
     }
     let glyphs: Vec<String> = letters.iter().map(|letter| letter.glyph.clone()).collect();
-    let operad_id = operad_id(&glyphs);
+    let tape_id = tape_digest(&glyphs);
     Ok(MinedTape {
-        operad_id,
+        tape_id,
         glyphs,
         letters,
     })
@@ -189,20 +189,39 @@ pub fn tape(body: &Value) -> Result<Value, String> {
     };
     match op {
         "mine" => {
+            exact(map, &["op", "letters"])?;
             let owned = string_letters(map.get("letters"))?;
             let refs: Vec<&str> = owned.iter().map(String::as_str).collect();
             Ok(mined_json(&mine(&refs)?))
         }
+        "attach" => attach(map),
         "leave_recorded" => {
             if map.contains_key("letters") {
                 return Err(
                     "RECORDED_OPERADS_TAKE_NO_TAPE operad_id_emitted=false".to_string(),
                 );
             }
+            exact(map, &["op"])?;
             Ok(recorded_json())
         }
         other => Err(format!("unknown op: {other}")),
     }
+}
+
+fn attach(map: &Map<String, Value>) -> Result<Value, String> {
+    exact(map, &["op", "operad_id", "letters", "evidence"])?;
+    let Some(operad_value) = map.get("operad_id") else {
+        return Err("missing property: operad_id".to_string());
+    };
+    let Some(evidence_value) = map.get("evidence") else {
+        return Err("missing property: evidence".to_string());
+    };
+    let operad_id = source_operad_id(operad_value)?;
+    let evidence = evidence_text(evidence_value)?;
+    let owned = string_letters(map.get("letters"))?;
+    let refs: Vec<&str> = owned.iter().map(String::as_str).collect();
+    let mined = mine(&refs)?;
+    Ok(attachment_json(operad_id, evidence, &mined))
 }
 
 fn accept(token: &str) -> Result<Letter, String> {
@@ -276,7 +295,46 @@ fn refusal(code: &str, token: &str) -> String {
     format!("{code} token={token} operad_id_emitted=false")
 }
 
-fn operad_id(glyphs: &[String]) -> String {
+fn exact(map: &Map<String, Value>, keys: &[&str]) -> Result<(), String> {
+    for key in keys {
+        if !map.contains_key(*key) {
+            return Err(format!("missing property: {key}"));
+        }
+    }
+    for key in map.keys() {
+        if !keys.contains(&key.as_str()) {
+            return Err(format!("extra property: {key}"));
+        }
+    }
+    Ok(())
+}
+
+fn source_operad_id(value: &Value) -> Result<&str, String> {
+    let Some(text) = value.as_str() else {
+        return Err("property operad_id must be a string operad_id_emitted=false".to_string());
+    };
+    let Some(rest) = text.strip_prefix("op_") else {
+        return Err("OPERAD_ID_SHAPE operad_id_emitted=false".to_string());
+    };
+    let shaped = rest.len() == 64
+        && rest
+            .bytes()
+            .all(|byte| byte.is_ascii_hexdigit() && !byte.is_ascii_uppercase());
+    if !shaped {
+        return Err("OPERAD_ID_SHAPE operad_id_emitted=false".to_string());
+    }
+    Ok(text)
+}
+
+fn evidence_text(value: &Value) -> Result<&str, String> {
+    match value.as_str() {
+        Some(text) if !text.is_empty() => Ok(text),
+        Some(_) => Err("EVIDENCE_REQUIRED operad_id_emitted=false".to_string()),
+        None => Err("property evidence must be a string operad_id_emitted=false".to_string()),
+    }
+}
+
+fn tape_digest(glyphs: &[String]) -> String {
     let mut material = Vec::from(&b"woland-v003-tape\n"[..]);
     for glyph in glyphs {
         material.extend(glyph.as_bytes());
@@ -360,7 +418,7 @@ fn mined_json(mined: &MinedTape) -> Value {
             "pfp_gate",
             "protocol_seat",
         ],
-        "operad_id": mined.operad_id,
+        "tape_id": mined.tape_id,
         "tape": mined.glyphs,
         "letters": letters,
     })
@@ -397,6 +455,26 @@ fn recorded_json() -> Value {
     })
 }
 
+fn attachment_json(operad_id: &str, evidence: &str, mined: &MinedTape) -> Value {
+    json!({
+        "ok": true,
+        "authority_effect": AUTHORITY_EFFECT,
+        "authorized_by": null,
+        "attached": true,
+        "operad_id": operad_id,
+        "tape_id": mined.tape_id,
+        "tape": mined.glyphs,
+        "evidence": evidence,
+        "next_w_1": "OPEN",
+        "historical_rows_updated": false,
+        "obs_04": "OPEN",
+        "live_motif_edited": false,
+        "machine_py_edited": false,
+        "socket_opened": false,
+        "env_read": false,
+    })
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -405,9 +483,12 @@ mod tests {
     fn legal_trace_mines_and_lambda_alias_matches_glyph() {
         let glyph = mine(&["E", "R", "C", "I", "Λ", "D", "M", "T"]).unwrap();
         let alias = mine(&["E", "R", "C", "I", "Lambda", "D", "M", "T"]).unwrap();
-        assert_eq!(glyph.operad_id, alias.operad_id);
-        assert!(glyph.operad_id.starts_with("op_"));
-        assert_eq!(glyph.operad_id.len(), 67);
+        assert_eq!(glyph.tape_id, alias.tape_id);
+        assert_eq!(
+            glyph.tape_id,
+            "op_0cb858847960969e455bc647353c815573fb6daf9437c61772794f69916e9e9f"
+        );
+        assert_eq!(glyph.tape_id.len(), 67);
         assert_eq!(
             glyph.glyphs,
             vec!["E", "R", "C", "I", "Λ", "D", "M", "T"]
@@ -415,7 +496,7 @@ mod tests {
         assert_eq!(glyph.letters[4].python_token, "Lambda");
         assert_eq!(glyph.letters[4].glyph, "Λ");
         assert_eq!(alias.letters[4].input, "Lambda");
-        assert_ne!(mine(&["E"]).unwrap().operad_id, mine(&["R"]).unwrap().operad_id);
+        assert_ne!(mine(&["E"]).unwrap().tape_id, mine(&["R"]).unwrap().tape_id);
     }
 
     #[test]
@@ -505,6 +586,11 @@ mod tests {
         assert_eq!(value["letters"][1]["python_closed_tape_token"], "Lambda");
         assert_eq!(value["spelling"]["machine_py_token"], "Lambda");
         assert_eq!(value["letter_i_is_tape_letter"], true);
+        assert_eq!(
+            value["tape_id"],
+            mine(&["E", "Lambda", "T"]).unwrap().tape_id
+        );
+        assert!(value.get("operad_id").is_none());
         let cp = tape(&json!({"op": "mine", "letters": ["CP"]})).unwrap_err();
         assert!(cp.contains("MOTIF_CP_BEFORE_MINING"));
         assert!(!cp.contains("op_"));
@@ -532,5 +618,95 @@ mod tests {
         let refused = tape(&json!({"op": "leave_recorded", "letters": ["E"]})).unwrap_err();
         assert!(refused.contains("RECORDED_OPERADS_TAKE_NO_TAPE"));
         assert!(!refused.contains("op_a755"));
+        let extra = tape(&json!({"op": "leave_recorded", "prompt_template_id": "operad_compressed"}))
+            .unwrap_err();
+        assert_eq!(extra, "extra property: prompt_template_id");
+        assert!(value.get("tape_id").is_none());
+    }
+
+    #[test]
+    fn mine_rejects_fields_it_does_not_read() {
+        for key in ["operad_id", "prompt_template_id"] {
+            let mut body = Map::new();
+            body.insert("op".to_string(), json!("mine"));
+            body.insert(
+                "letters".to_string(),
+                json!(["E", "R", "C", "I", "Λ", "D", "M", "T"]),
+            );
+            body.insert(
+                key.to_string(),
+                json!("op_a755e66d44ad9dbb8302fab5161865f7262b671f6055e2d37eaead3ea241a18e"),
+            );
+            let err = tape(&Value::Object(body)).unwrap_err();
+            assert_eq!(err, format!("extra property: {key}"));
+            assert!(!err.contains("op_0cb858"));
+        }
+    }
+
+    #[test]
+    fn attach_keeps_the_source_operad_and_the_tape_id() {
+        let source = "op_a755e66d44ad9dbb8302fab5161865f7262b671f6055e2d37eaead3ea241a18e";
+        let evidence = "caller_supplied_fixture";
+        let value = tape(&json!({
+            "op": "attach",
+            "operad_id": source,
+            "letters": ["E", "R", "C", "I", "Lambda", "D", "M", "T"],
+            "evidence": evidence,
+        }))
+        .unwrap();
+        assert_eq!(value["operad_id"], source);
+        assert_eq!(
+            value["tape_id"],
+            "op_0cb858847960969e455bc647353c815573fb6daf9437c61772794f69916e9e9f"
+        );
+        assert_eq!(value["evidence"], evidence);
+        assert_eq!(value["attached"], true);
+        assert_eq!(value["historical_rows_updated"], false);
+        assert_eq!(value["next_w_1"], "OPEN");
+        assert_eq!(value["authority_effect"], "None");
+        assert!(value["authorized_by"].is_null());
+        let recorded = tape(&json!({"op": "leave_recorded"})).unwrap();
+        assert!(recorded["rows"][0]["tape"].is_null());
+        assert_eq!(recorded["rows"][0]["attached"], false);
+    }
+
+    #[test]
+    fn attach_refuses_a_foreign_letter_and_an_unshaped_operad_id() {
+        let source = "op_a755e66d44ad9dbb8302fab5161865f7262b671f6055e2d37eaead3ea241a18e";
+        let foreign = tape(&json!({
+            "op": "attach",
+            "operad_id": source,
+            "letters": ["PROPOSE"],
+            "evidence": "caller_supplied_fixture",
+        }))
+        .unwrap_err();
+        assert!(foreign.contains("NOT_TAPE_V001_STAGE"));
+        assert!(!foreign.contains("op_0cb858"));
+        let shape = tape(&json!({
+            "op": "attach",
+            "operad_id": "not-an-operad",
+            "letters": ["E"],
+            "evidence": "caller_supplied_fixture",
+        }))
+        .unwrap_err();
+        assert_eq!(shape, "OPERAD_ID_SHAPE operad_id_emitted=false");
+        assert!(!shape.contains("op_0cb858"));
+        let extra = tape(&json!({
+            "op": "attach",
+            "operad_id": source,
+            "letters": ["E"],
+            "evidence": "caller_supplied_fixture",
+            "prompt_template_id": "operad_compressed",
+        }))
+        .unwrap_err();
+        assert_eq!(extra, "extra property: prompt_template_id");
+        let empty = tape(&json!({
+            "op": "attach",
+            "operad_id": source,
+            "letters": ["E"],
+            "evidence": "",
+        }))
+        .unwrap_err();
+        assert_eq!(empty, "EVIDENCE_REQUIRED operad_id_emitted=false");
     }
 }

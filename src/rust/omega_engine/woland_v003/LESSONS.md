@@ -3,7 +3,7 @@
 **AuthorityEffect:** None
 **authorized_by:** null
 
-v003 adds one capability: a mined pattern may carry a letter sequence from `{E, R, C, I, Λ, D, M, T}` only. The string `CP` is refused before an operad id is made. v004 through v010 stay unbuilt. This file is not a V1.0RC.
+v003 adds one capability: a mined pattern may carry a letter sequence from `{E, R, C, I, Λ, D, M, T}` only. That digest is stored as `tape_id`. The string `CP` is refused before a tape id is made. An attachment record is a separate call: the caller supplies the source operad id, the letters, and the evidence. Unknown body fields are refused. v004 through v010 stay unbuilt. This file is not a V1.0RC.
 
 ## Carried
 
@@ -28,10 +28,10 @@ v003 adds one capability: a mined pattern may carry a letter sequence from `{E, 
 
 ## Claim boundary
 
-Supports: a v003 id for a fixture whose tokens are in the eight-letter tape, with `Λ` and `Lambda` stored as the glyph `Λ`, and a refusal that emits no id for `CP`, for a ninth letter, or for a token from a list the compressed notes kept separate.
+Supports: a v003 `tape_id` for a fixture whose tokens are in the eight-letter tape, with `Λ` and `Lambda` stored as the glyph `Λ`, an attachment record that keeps the caller-supplied source operad id beside that tape id, and a refusal that emits no id for `CP`, for a ninth letter, for an unknown body field, or for a token from a list the compressed notes kept separate.
 
-Does not support: a change to the live motif string, a repair of the `Lambda` spelling in `machine.py`, a tape on the recorded NEXT-W-1 operads, a closed `OBS-04`, a new model call, or a sealed v001 receipt.
+Does not support: a change to the live motif string, a repair of the `Lambda` spelling in `machine.py`, a tape written onto the three `leave_recorded` rows, a closed `OBS-04`, a new model call, or a sealed v001 receipt.
 
-Narrowest defensible claim: v003 mines an operad id only after every token is one of the eight letters, refuses `CP` before that id exists, and leaves the recorded stage-name operads without a tape.
+Narrowest defensible claim: v003 emits a `tape_id` only after every token is one of the eight letters, refuses `CP` and unknown body fields before that id is returned, and leaves the recorded stage-name rows with `tape` null unless a separate `attach` call supplies the source id, the letters, and the evidence.
 
 Next test: v004, the two-signal quarantine record, after this tape has been reviewed. That version is not started here.

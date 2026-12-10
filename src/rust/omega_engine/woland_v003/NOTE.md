@@ -3,7 +3,7 @@
 **AuthorityEffect:** None
 **authorized_by:** null
 
-One capability is in this crate. A mined letter fixture may carry `{E, R, C, I, Λ, D, M, T}`. The string `CP` is refused before an operad id is made. This note follows the four-role shape of `experiments/anomalon/omega_engine_moscow/woland_v0001/documentation/00_index.md`. It does not copy that set and does not edit it. Opponent items stay open. Counts inherited from v001 and v002 are not re-measured.
+One capability is in this crate. A mined letter fixture may carry `{E, R, C, I, Λ, D, M, T}`. The digest of that fixture is a `tape_id`. The string `CP` is refused before that id is made. An `attach` call keeps a caller-supplied source `operad_id`, that `tape_id`, and the caller-supplied evidence. `leave_recorded` still returns the three NEXT-W-1 rows with `tape` null. This note follows the four-role shape of `experiments/anomalon/omega_engine_moscow/woland_v0001/documentation/00_index.md`. It does not copy that set and does not edit it. Opponent items stay open. Counts inherited from v001 and v002 are not re-measured.
 
 ## researchers
 
@@ -34,10 +34,10 @@ The load-bearing tape check does not close the opponent file. These stay separat
 
 ## Claim boundary
 
-Supports: the fixture mine and the refusals named in `LESSONS.md`.
+Supports: the fixture mine, the `tape_id` field, an explicit attachment record, and the refusals named in `LESSONS.md`.
 
-Does not support: editing the live motif, closing `OBS-04`, attaching letters to the three recorded NEXT-W-1 operads, or a mathematical result about those operads.
+Does not support: editing the live motif, closing `OBS-04`, writing a tape onto the three `leave_recorded` rows, or a mathematical result about those operads.
 
-Narrowest defensible claim: a legal letter fixture receives one id, and `CP` or a foreign token receives none.
+Narrowest defensible claim: a legal letter fixture receives one `tape_id`, a caller can store that id beside a source operad id only by supplying both and the evidence, and `CP` or a foreign token receives none.
 
 Next test: v004 after review. Not started here.

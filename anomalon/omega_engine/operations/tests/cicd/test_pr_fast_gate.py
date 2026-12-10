@@ -202,8 +202,17 @@ def _plan(monkeypatch, tmp_path, files, selected=()):
 
 def test_planning_only_change_needs_no_native_build(monkeypatch, tmp_path):
     plan = _plan(monkeypatch, tmp_path, ["anomalon/omega_engine/ppo/plans/proposal.md"])
-    assert not any(plan[k] for k in ("integration", "providers", "build_host", "build_example", "wdp"))
+    assert not any(plan[k] for k in ("integration", "providers", "build_host", "build_example", "wdp", "woland_v003"))
     assert plan["selected_tests"] == []
+
+
+def test_woland_v003_crate_selects_its_own_lane(monkeypatch, tmp_path):
+    plan = _plan(monkeypatch, tmp_path, ["src/rust/omega_engine/woland_v003/src/tape.rs"])
+    assert plan["woland_v003"] is True
+    assert plan["selected_tests"] == []
+    assert plan["dev_tests"] == []
+    assert plan["integration"] is False
+    assert plan["build_host"] is False
 
 
 @pytest.mark.parametrize("path", [

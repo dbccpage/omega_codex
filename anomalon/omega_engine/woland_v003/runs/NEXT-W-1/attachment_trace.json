@@ -1,0 +1,16 @@
+{
+  "traces": [
+    {
+      "stage_sequence": [
+        "PROPOSE"
+      ],
+      "input_colours": [
+        "Prompt"
+      ],
+      "output_colour": "Receipt",
+      "arity": 1,
+      "trace_id": "tr-v003-attachment-fixture",
+      "check_passed": null
+    }
+  ]
+}
