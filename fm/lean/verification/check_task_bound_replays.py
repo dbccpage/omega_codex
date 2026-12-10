@@ -16,21 +16,26 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-from finite_report_ir import normalize
+import finite_report_ir
 
 
 FIXTURE = Path(__file__).with_name("task-bound-replay-v1.json")
 FORMAT = "aleph.priced-feature-replay.v1"
 
 
-def binding(task):
-    return hashlib.sha256(json.dumps(task, sort_keys=True, ensure_ascii=False,
+def digest(value):
+    return hashlib.sha256(json.dumps(value, sort_keys=True, ensure_ascii=False,
                                      separators=(",", ":")).encode()).hexdigest()
 
 
 def residual(task, rows):
     return [[i,j] for i,j in itertools.combinations(range(len(rows)), 2)
             if rows[i] == rows[j] and task["need"][i] != task["need"][j]]
+
+
+def numbered_readings(rows):
+    # Give each composite reading its first position in this enumeration.
+    return [[i, rows.index(row)] for i, row in enumerate(rows)]
 
 
 def make_record(task, names, outcome, witness=None):
@@ -46,10 +51,8 @@ def make_record(task, names, outcome, witness=None):
             row["bits"].append(bit)
         trace.append({"ordinal": ordinal, "instrument": name, "spent": spent,
                       "active": residual(task, rows)})
-    # The existing normal-form codec uses natural-value tables. Give each observed
-    # composite reading its first position, so its equality relation is exact.
-    labels = normalize([[i, rows.index(row)] for i, row in enumerate(rows)])
-    result = {"task": task["id"], "taskBinding": binding(task), "outcome": outcome,
+    labels = finite_report_ir.normalize(numbered_readings(rows))
+    result = {"task": task["id"], "taskBinding": digest(task), "outcome": outcome,
               "initial": initial, "selected": names, "cost": spent, "trace": trace,
               "report": rows, "normal": labels}
     if witness is not None:
@@ -210,7 +213,38 @@ def exhaustive(checker):
     return total
 
 
-def compare_decisions(checker, tasks_path, decisions_path, exact):
+def compare_readout_prefixes(binary, prefixes):
+    version = "aleph.finite-report.readouts.v1"
+    fixture = Path(finite_report_ir.__file__).with_name("finite_report_v1.json")
+    fiber_source = json.loads(fixture.read_text())["provenance"]["sourceBlob"]
+    requests, expected = [], []
+    tasks = set()
+    out_of_range = 0
+    for task, selected in prefixes.values():
+        if any(v >= 2**64 for v in task["need"]):
+            out_of_range += 1
+            continue
+        record = make_record(task, selected, "repaired")
+        rows, labels = numbered_readings(record["report"]), record["normal"]
+        pairs = record["trace"][-1]["active"] if selected else record["initial"]
+        requests.append({"rows": rows, "certificate": labels, "need": task["need"]})
+        statement = [version, fiber_source, rows, labels, task["need"]]
+        expected.append((task["id"], selected, [[str(a), str(b)] for a,b in pairs], digest(statement)))
+        tasks.add(task["id"])
+    packet = json.dumps({"format": version, "requests": requests})
+    answer = json.loads(subprocess.check_output([binary], input=packet, text=True))
+    if answer.get("status") != "Verified" or len(answer.get("answers", [])) != len(expected):
+        raise ValueError("finite-report readout checker could not evaluate the shared fragment")
+    for result, (task, ids, pairs, fingerprint) in zip(answer["answers"], expected, strict=True):
+        if (result.get("status") != "Verified" or result.get("raw") != pairs or result.get("normalized") != pairs
+                or result.get("request_sha256") != fingerprint):
+            raise ValueError(f"readout disagrees on executed prefix {ids} for {task}: {result}")
+    print(f"{len(requests)} distinct prefix reports across {len(tasks)} tasks agreed with independent finite-report replay "
+          f"on {sum(len(row[2]) for row in expected)} remaining pairs and every statement digest. "
+          f"{out_of_range} prefixes exceeded the readout checker's scalar range.")
+
+
+def compare_decisions(checker, tasks_path, decisions_path, exact, prefixes):
     packet = json.loads(tasks_path.read_text())
     tasks = packet if isinstance(packet, list) else packet["controls"] + packet["heldout"]
     original = {t["id"]:t for t in tasks}
@@ -231,6 +265,10 @@ def compare_decisions(checker, tasks_path, decisions_path, exact):
                     if exact:
                         record["minimumTies"] = issued["ties"]
                 checker.batch(task, [(issued["task"], record, "Unsupported" if outcome == "unsupported" else "Verified")])
+                if prefixes is not None:
+                    for length in range(len(record["selected"]) + 1):
+                        ids = record["selected"][:length]
+                        prefixes[record["taskBinding"], tuple(ids)] = task, ids
             count += 1
     return count
 
@@ -239,11 +277,14 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--checker", type=Path, required=True)
     parser.add_argument("--export", type=Path, default=FIXTURE)
-    parser.add_argument("--decisions", type=Path)
+    parser.add_argument("--decisions", type=Path, action="append", default=[])
+    parser.add_argument("--readout-checker", type=Path)
     parser.add_argument("--tasks", type=Path, default=Path(__file__).parent / "priced_features/tasks.json")
     parser.add_argument("--exact-policy", action="store_true")
     parser.add_argument("--exhaustive", action="store_true")
     args = parser.parse_args()
+    if args.readout_checker and not args.decisions:
+        parser.error("--readout-checker needs policy output from --decisions")
     with tempfile.TemporaryDirectory() as tmpdir:
         checker = Checker(args.checker.resolve(), tmpdir)
         exported = json.loads(args.export.read_text())
@@ -256,8 +297,11 @@ def main():
             tasks = exhaustive(checker)
             print(f"Complete two-case grid: {tasks} tasks, {checker.count-before} typed claim/trace combinations passed.")
         if args.decisions:
-            count = compare_decisions(checker, args.tasks, args.decisions, args.exact_policy)
+            prefixes = {} if args.readout_checker else None
+            count = sum(compare_decisions(checker, args.tasks, path, args.exact_policy, prefixes) for path in args.decisions)
             print(f"{count} independently supplied Lean policy decisions agreed with Rust replay.")
+            if args.readout_checker:
+                compare_readout_prefixes(args.readout_checker.resolve(), prefixes)
 
 
 if __name__ == "__main__":
