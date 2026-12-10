@@ -220,18 +220,24 @@ def annotate_validation(rows: list[dict]) -> list[dict]:
 
 
 def recover_timeout_identities(rows: list[dict]) -> str:
-    """Pair unknown error rows with MODELS entries that have no other row.
+    """Record unrecovered requests without inventing a row-to-request pairing.
 
-    The stored handler did not keep the future. File order of those rows is
-    paired with MODELS order of the unrecovered calls. That pairing is a
-    recovery note, not a record of which socket timed out.
+    The stored handler did not keep the future. Those rows were written in
+    completion order. MODELS lists submission order. The two orders do not
+    determine which blank row belongs to which request. A blank keeps
+    provider ``unknown`` and gains ``identity_candidates`` for the whole
+    unrecovered set. An exact provider, model, and seat are written only when
+    one unrecovered request remains.
     """
     seen = {(row.get("provider"), row.get("model")) for row in rows if row.get("model")}
     missing = [(provider, model, seat) for provider, model, seat in MODELS if (provider, model) not in seen]
     blanks = [
         row
         for row in rows
-        if row.get("status") == "error" and row.get("provider") == "unknown" and row.get("model") == ""
+        if row.get("status") == "error"
+        and row.get("provider") == "unknown"
+        and row.get("model") == ""
+        and "identity_candidates" not in row
     ]
     if not blanks:
         return ""
@@ -240,21 +246,41 @@ def recover_timeout_identities(rows: list[dict]) -> str:
             f"timeout identity recovery refused: {len(blanks)} unknown errors, "
             f"{len(missing)} unrecovered calls"
         )
+    candidates = [
+        {"provider": provider, "model": model, "seat": seat}
+        for provider, model, seat in missing
+    ]
     names = ", ".join(f"{provider}/{model}" for provider, model, _seat in missing)
-    for row, (provider, model, seat) in zip(blanks, missing, strict=True):
-        row["provider"] = provider
-        row["model"] = model
-        row["seat"] = seat
-        row["identity_source"] = "request_list"
-        prior = (row.get("note") or "").rstrip()
-        if prior and prior[-1] not in ".!?":
-            prior += "."
-        row["note"] = (
-            f"{prior} Identity recovered from the request list in file order "
-            f"against unrecovered MODELS entries. The handler that stored this row "
-            f"did not keep the future identity. The unrecovered calls are {names}."
+    if len(missing) == 1:
+        provider, model, seat = missing[0]
+        sentence = (
+            f"The handler that stored this row did not keep the future identity. "
+            f"One unrecovered request remained, so this row is {provider}/{model}."
         )
+        for row in blanks:
+            row["provider"] = provider
+            row["model"] = model
+            row["seat"] = seat
+            row["identity_source"] = "sole_unmatched_request"
+            _append_note(row, sentence)
+        return ""
+    sentence = (
+        "The handler that stored this row did not keep the future identity. "
+        "Completion order and submission order do not determine which unrecovered "
+        f"request belongs to this row. identity_candidates lists {names}."
+    )
+    for row in blanks:
+        row["identity_candidates"] = candidates
+        row["identity_source"] = "ambiguous"
+        _append_note(row, sentence)
     return ""
+
+
+def _append_note(row: dict, sentence: str) -> None:
+    prior = (row.get("note") or "").rstrip()
+    if prior and prior[-1] not in ".!?":
+        prior += "."
+    row["note"] = f"{prior} {sentence}".strip()
 
 
 def proposal_trace(row: dict) -> dict:

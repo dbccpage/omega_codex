@@ -43,10 +43,31 @@
       "op_97f2f4a6ee01dd786c7ea39c686b3043efd36dfb513b732e8cd3356c50cad546"
     ]
   },
+  "timeout_identity": {
+    "rows": 2,
+    "provider": "unknown",
+    "model": "",
+    "seat": "",
+    "identity_source": "ambiguous",
+    "identity_candidates": [
+      "nvidia/z-ai/glm-5.3-flash",
+      "gemini/gemini-3.8-flash"
+    ]
+  },
   "as_recorded_sha256": {
-    "panel.jsonl": "97c6ca4dde97f1b07a33681027517aa9617f0231255891f3243b01feab2d7335",
-    "traces.json": "2e0b5e812dd1ac0fae7aedbe7cf5e19f8f6a5bae064820aa973241d93d31271f",
-    "operads.json": "a41cbb26fdb9cc4757d36c711e1492ef3aa8a77adede7caa3c2ab57c451c08e4"
+    "normalization": "git_lf is the committed LF byte string. worktree_crlf is that string with each LF replaced by CRLF. A Windows checkout of these files hashes to worktree_crlf. The earlier single value was worktree_crlf.",
+    "panel.jsonl": {
+      "git_lf": "9357af2fe2f7166314dcc6c49e513f5ada070e46919d99eddc05e272e92fd8cc",
+      "worktree_crlf": "97c6ca4dde97f1b07a33681027517aa9617f0231255891f3243b01feab2d7335"
+    },
+    "traces.json": {
+      "git_lf": "834fc65df4b9544d2e7de7c5e93a665e959111a2997c6fb71bd2773ae2598d0b",
+      "worktree_crlf": "2e0b5e812dd1ac0fae7aedbe7cf5e19f8f6a5bae064820aa973241d93d31271f"
+    },
+    "operads.json": {
+      "git_lf": "1e7162d9ed2e58865539b398d4bda8bc94b85b3f2a18d62c5eb2a483559d43ed",
+      "worktree_crlf": "a41cbb26fdb9cc4757d36c711e1492ef3aa8a77adede7caa3c2ab57c451c08e4"
+    }
   },
   "contract_probes": {
     "receipt_null_input_sha256": {
