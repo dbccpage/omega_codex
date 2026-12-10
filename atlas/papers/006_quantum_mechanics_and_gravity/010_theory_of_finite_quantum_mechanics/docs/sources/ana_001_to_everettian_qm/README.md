@@ -6,11 +6,11 @@ Status: CONSOLIDATED INTO 010_theory_of_finite_quantum_mechanics
 
 [Print the two sheets](two_sheets.pdf) ([picture preview](pictures.png)). Read the pictures from left to right. Each strip starts a fresh run of the same two-route experiment. The reverse move in the last strip happens before the particle is tested at the exit.
 
-The second sheet states the preparation, measurement rule, and ideal control terms. It gives the probabilities for the dark exit in each run and identifies Everett's interpretation of the two records. The preceding [Hamilton and Noether sheets](../two_sheets_v5.pdf) develop the notation for joining and cancelling moves.
+The second sheet states the preparation, measurement rule, and ideal control terms. It gives the probabilities for the dark exit in each run and identifies Everett's interpretation of the two records. The preceding [Hamilton and Noether sheets](../../../../../../../experiments/two_sheets_v5.pdf) develop the notation for joining and cancelling moves.
 
 An unread path record suppresses interference at the exit. In an ideal reversible experiment, controlling every record permits a joint test that reveals the coherence again. Loss of contrast in the exit counts alone has several possible causes.
 
-For the original relative-state formulation, see [Hugh Everett III (1957)](https://doi.org/10.1103/RevModPhys.29.454). To regenerate the PDF and picture preview, install the [parent renderer dependencies](../requirements.txt) and run `python render.py` from this folder.
+For the original relative-state formulation, see [Hugh Everett III (1957)](https://doi.org/10.1103/RevModPhys.29.454). To regenerate the PDF and picture preview, install the [parent renderer dependencies](../../../../../../../experiments/requirements.txt) and run `python render.py` from this folder.
 
 [Read the independent sheet review](review.md) and [the response to all eight findings](response.md).
 
@@ -34,7 +34,7 @@ Working notes, 2026-11-02. Every **[D]** claim is checked numerically by the scr
 | [test_measurement_boundaries.py](test_measurement_boundaries.py) | Regression witnesses: unequal-weight visibility, exact unitary dilation of dephasing, and coherent reversal of distributed records |
 | [test_post_counters.py](test_post_counters.py) | Counter regressions: complete multiline posts, malformed or missing sections, duplicate posts, count mismatches, Unicode, and EOF |
 
-Run the [native Rust measurement checks](../../../code/rust/tests/tfqm_everett/measurement.rs) from the Omega root with `cargo test --locked --offline --jobs 1 --manifest-path code/rust/tests/tfqm_everett/Cargo.toml`. Run the Python checks from this folder with `python -I -X utf8`, e.g. `python -I -X utf8 test_measurement_boundaries.py` and `python -I -X utf8 test_post_counters.py` (install NumPy for the numerical scripts and SciPy to include the optional linear-program check in `check_everett.py`).
+Run the [native Rust measurement checks](../../../../../../../code/rust/tests/tfqm_everett/measurement.rs) from the Omega root with `cargo test --locked --offline --jobs 1 --manifest-path code/rust/tests/tfqm_everett/Cargo.toml`. Run the Python checks from this folder with `python -I -X utf8`, e.g. `python -I -X utf8 test_measurement_boundaries.py` and `python -I -X utf8 test_post_counters.py` (install NumPy for the numerical scripts and SciPy to include the optional linear-program check in `check_everett.py`).
 
 The draft counters use Python `len()` on the complete post body, retaining internal line breaks and blank paragraphs with LF line endings. Numbered posts end at the next heading; the final sources section is excluded. The memo and pocket posts are selected by their section headings; quote markers and the separate trailing count annotation are excluded. Both counters verify the stated count and the 500-character limit, and reject missing or malformed sections. Keep annotations on their own line, separated from the post by a blank line.
 

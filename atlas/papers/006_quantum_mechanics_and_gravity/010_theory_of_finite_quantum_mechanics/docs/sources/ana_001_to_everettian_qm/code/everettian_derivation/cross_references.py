@@ -192,7 +192,12 @@ CROSS_REFERENCES: Dict[str, Tuple[RustCrossReference, ...]] = {
 def verify_cross_references(repo_root: Path | None = None) -> Dict[str, int]:
     """Verify every cited Rust file exists on disk and contains all listed symbols."""
     if repo_root is None:
-        repo_root = Path(__file__).resolve().parents[4]
+        for parent in Path(__file__).resolve().parents:
+            if (parent / "experiments" / "ana_001_to_dynamics").is_dir() and (parent / "code" / "rust").is_dir():
+                repo_root = parent
+                break
+        else:
+            raise RuntimeError("repository root not found above this file")
     checked_files = 0
     checked_symbols = 0
     for stage_id, refs in CROSS_REFERENCES.items():

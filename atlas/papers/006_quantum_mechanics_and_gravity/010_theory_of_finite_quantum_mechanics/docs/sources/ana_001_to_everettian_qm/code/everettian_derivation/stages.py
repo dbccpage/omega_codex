@@ -9,7 +9,14 @@ from typing import Dict, Tuple
 
 import numpy as np
 
-_DYN_CODE_ROOT = Path(__file__).resolve().parents[3] / "ana_001_to_dynamics" / "code"
+def _repo_root() -> Path:
+    for parent in Path(__file__).resolve().parents:
+        if (parent / "experiments" / "ana_001_to_dynamics").is_dir() and (parent / "code" / "rust").is_dir():
+            return parent
+    raise RuntimeError("repository root not found above this file")
+
+
+_DYN_CODE_ROOT = _repo_root() / "experiments" / "ana_001_to_dynamics" / "code"
 if str(_DYN_CODE_ROOT) not in sys.path:
     sys.path.insert(0, str(_DYN_CODE_ROOT))
 
