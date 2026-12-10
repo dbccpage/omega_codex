@@ -14,17 +14,17 @@ v001 is a small offline-capable swarm that attacks one prompt file, mines operad
 The later build, not this pass, is:
 
 - Rust binary `woland_v001` at `src\rust\omega_engine\woland_v001\`, its own Cargo workspace and its own `Cargo.lock`. It is not added to `code\rust\Cargo.toml`. It does not take a Cargo path dependency on `code\rust\`.
-- Python shared by later Woland versions at `anomalon\omega_engine\woland\`. `providers.py` there is the NVIDIA NIM and OpenRouter adapter over `urllib.request`.
+- Python shared by later Woland versions at `anomalon\omega_engine\woland\`. `providers.py` there is the NVIDIA NIM, Gemini, OpenRouter, and Fugu adapter over `urllib.request`. The checked-in tier lists do not name Fugu.
 - Python for v001 at `anomalon\omega_engine\woland_v001\`, importing `anomalon.omega_engine.woland`. `swarm.py` runs the stage list and sends the Rust commands named in the Receipt section. `cli.py` is the entry point named there.
 - Prompt and response templates under `anomalon\omega_engine\woland_v001\templates\`. This pass names those files and does not create them. It does not create the Python files, `target\`, or a run directory, and it does not read `.env`. The review packet, transcripts, and jsonl files are not written here.
 
-`src\rust\omega_engine\` exists in this worktree and has no `woland_v001` child yet. The retired root `src\omega_engine` (no `rust` segment) is not present and is not the design path.
+The design pass found `src\rust\omega_engine\` with no `woland_v001` child. That crate and `anomalon\omega_engine\woland_v001\` are on main now. A null `input_sha256`, `refusal_reason`, `unchecked_candidate_sha256`, and the failing-witness match before negative selection are not implemented there. This document does not edit that crate. The retired root `src\omega_engine` (no `rust` segment) is not the design path.
 
 ## Paths checked for the later build
 
 | Role | Path in this worktree | This pass |
 | --- | --- | --- |
-| New Rust, later | `src\rust\omega_engine\woland_v001\` | Absent. Do not create it in the design pass. |
+| New Rust | `src\rust\omega_engine\woland_v001\` | Absent in the design pass. Present on main after the v001 build. This document does not edit that crate. |
 | Live operads package to copy ideas from later | `code\rust\omega_engine\moscow\operads` | Present. `Cargo.toml` package name is `omega_moscow_operads`. `code\rust\Cargo.toml` already lists `omega_engine/moscow/operads` as a workspace member. Do not add a second member with that name. Do not link v001 to it. |
 | Archive, never build or test | `code\rust\anomalon\omega_engine\crates_rs\omega_woland` | Present. Package name `omega_woland`. `code\rust\Cargo.toml` `exclude` includes `anomalon`. |
 | Read-only idea sources, not linked | `code\rust\protocol\operads`, `code\rust\protocol\operad_canon`, `code\rust\protocol\pfp_operads`, `code\rust\protocol\epistemic_immune_system`, `code\rust\protocol\pfp_immune`, `code\rust\protocol\prompt_civilization`, `code\rust\runtime\symbol_host_runtime` | Present as directories. v001 does not depend on them. |
@@ -80,7 +80,7 @@ This list is not the check perimeter in `non_woland_swarm_design.md` lines 59–
 
 Pending candidate. When Integrate is schema-valid and the SHA-256 of `revised_text` differs from the candidate Check read, that revision is the pending candidate and that digest identifies it. The same digest again does not create a pending candidate and does not consume the next round. `continue` is acted on only when rounds used is less than 3. That continuation does not call `PROPOSE` and does not start new proposals from the original intake. `CHECK`, `CRITIQUE`, and `INTEGRATE` read the pending candidate and its digest. On round 3, `continue` is stored and the host forces `stop`. When the host stops, a pending candidate that Check did not read is stored in `unchecked_candidate_sha256`, including a revision left by the round-3 stop. That field is separate from seat-exhaustion `incomplete`. A stop with no unchecked revision stores JSON null.
 
-Provider HTTP, in `anomalon\omega_engine\woland\providers.py`, is separate from schema retry. A call is retried at most twice. HTTP 429 or a timeout tries the next model in that seat's tier list. Keys are loaded from the repo-root `.env` names `NVIDIA_API_KEY`, `NVIDIA_BASE_URL`, `NVIDIA_MODEL_*`, and `OPENROUTER_API_KEY`. The adapter must not print, log, or write a key. OpenRouter calls are refused unless the model id ends in `:free` and both listed prices are the string `"0"`.
+Provider HTTP, in `anomalon\omega_engine\woland\providers.py`, is separate from schema retry. A call is retried at most twice. HTTP 429 or a timeout tries the next model in that seat's tier list. Keys are loaded from the repo-root `.env` names `NVIDIA_API_KEY`, `NVIDIA_BASE_URL`, `NVIDIA_MODEL_*`, `GEMINI_API_KEY`, and `OPENROUTER_API_KEY`. The adapter must not print, log, or write a key. OpenRouter calls are refused unless the model id ends in `:free` and both listed prices are the string `"0"`.
 
 ## Prompt and response templates
 
@@ -96,7 +96,7 @@ Shared required fields on every seat response: `seat` (the seat name), `colour` 
 | Critique | `bound_trace_id` (string); `objections` (array of objects with string `text` and boolean `asks_check`). |
 | Integrate | `decision` (`stop` or `continue`); `revised_text` (string); `reused_witness_digest` (string, empty if unused); `byte_change_is_new_candidate` (boolean). |
 
-The spec file named in the MUB section, lines 124–128, says: every argument must say where it breaks in d = 4 and d = 5; no projection-only or moment-only argument; no Welch k = 1 / k = 2 confusion; no claim beyond "no common unbiased ray for an exact triple". v001 stores `breaks_d4`, `breaks_d5`, `projection_only`, `moment_only`, `welch_k`, and `claim_bound` on Construct and Discriminate. Rust `validate` checks that those keys are present and match the types in the schema. It does not reject a projection-only argument, a moment-only argument, a Welch k = 1 / k = 2 confusion, or a claim beyond that sentence. Line 130 of that file says each violation is antibody material. That use is not a schema check. The prompt file those fences refer to is the blob named in the MUB section.
+`grok.md` lines 124–128 say: every argument must say where it breaks in d = 4 and d = 5; no projection-only or moment-only argument; no Welch k = 1 / k = 2 confusion; no claim beyond "no common unbiased ray for an exact triple". v001 stores `breaks_d4`, `breaks_d5`, `projection_only`, `moment_only`, `welch_k`, and `claim_bound` on Construct and Discriminate. Rust `validate` checks that those keys are present and match the types in the schema. It does not reject a projection-only argument, a moment-only argument, a Welch k = 1 / k = 2 confusion, or a claim beyond that sentence. Line 130 of that file says each violation is antibody material. That use is not a schema check. The prompt file those fences refer to is the blob named in the MUB section.
 
 ## Operad record
 
@@ -135,7 +135,7 @@ A detector learned from a failure. Fields:
 
 | Field | Rule |
 | --- | --- |
-| `antibody_id` | `ab_` plus the SHA-256 hex of the canonical JSON of `trigger` and `failing_witness.trace_id`. |
+| `antibody_id` | `ab_` plus the SHA-256 hex of the canonical JSON of the object with keys `trace_id` (the failing witness trace id) and `trigger`. |
 | `trigger` | Either `{"kind":"regex","pattern":"<string>"}` or `{"kind":"field_equals","field":"<string>","value":"<string>"}`. Any other kind is refused. |
 | `failing_witness` | `trace_id` and `excerpt`. The excerpt is at most 400 characters and is taken only after key redaction. |
 | `benign_control` | One response object that must not match `trigger`. |
