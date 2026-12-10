@@ -1,0 +1,156 @@
+name = "AlephRelationReceipts"
+version = "0.1.0"
+buildDir = ".lake/aleph_relation_receipts"
+
+[[lean_lib]]
+name = "AlephAndAnomalon"
+srcDir = "fm/lean"
+roots = [
+  "Aleph.«0.0.0.0.0.Mark»",
+  "Aleph.«0.0.0.0.1.Relation»",
+  "Aleph.«0.0.0.0.2.Reports»",
+  "Aleph.«0.0.0.0.3.Obstruction»",
+  "Aleph.«0.0.1.0.0.PointedRelations»",
+  "Aleph.«0.0.1.1.0.BooleanDifference»",
+  "Aleph.«0.0.2.0.0.PointedInitiality»",
+  "Aleph.«0.0.2.0.1.OccurrenceSupport»",
+  "Aleph.«0.0.2.1.0.PrimitiveDifference»",
+  "Aleph.«0.0.2.1.1.ZeroEquivalence»",
+  "Aleph.«0.0.2.1.2.ApartnessSchemaPrices»",
+  "Aleph.«0.1.4.0.0.SeparationProgress»",
+  "Aleph.«0.2.1.0.0.Collision»",
+  "AnomalonCosmos.PrimitiveDifference_sharedkernel_c90fbc22",
+  "AnomalonCosmos.U1.«19L57G1».Core",
+]
+
+[[lean_lib]]
+name = "WitnessedRelations"
+srcDir = "fm/lean/AnomalonCosmos"
+roots = [
+  "OccurrenceLadder",
+  "ProfilePreorderAndGenerator",
+  "Research.ApartFirst",
+  "Research.ApartnessFibres",
+  "Research.HalfExchangeExtension",
+  "Research.LocalDifference",
+  "Research.OrientationPrice",
+  "Research.Presentations",
+  "Research.QuantumFork",
+  "Research.Rebuild",
+  "Research.ReflectionBridges",
+  "Research.Reflective",
+  "Research.UnnamedStructure",
+  "Research.Yardstick",
+  "WitnessedDifference.EvaluatorGluingDefect",
+  "WitnessedDifference.FirstThings",
+  "WitnessedDifference.LawfulDiagonal",
+  "WitnessedDifference.LeftTailMinimality",
+  "WitnessedDifference.LggrICountGap",
+  "WitnessedDifference.LggrILocalQuotient",
+  "WitnessedDifference.LggrIMetricDefinitions",
+  "WitnessedDifference.NineReadings",
+  "WitnessedDifference.OneWayReading",
+]
+
+[[lean_lib]]
+name = "PrimitiveRequirements"
+srcDir = "fm/lean/AnomalonCosmos/loose_files"
+roots = [
+  "ContextParityCertificates",
+  "EmpiricalModel",
+  "EmpiricalRepair",
+  "LocalToGlobalConfluence",
+  "MirrorNonIdentification",
+  "RetentionAndRefusal",
+  "TorsorAndOperations",
+]
+
+[[lean_lib]]
+name = "Archive"
+srcDir = "fm/lean/Archive"
+roots = [
+  "AdditiveTensorCompletion",
+  "BehavioralQuotient",
+  "FiniteDistinction",
+]
+
+[[lean_lib]]
+name = "Interpreter"
+srcDir = "fm/lean/Derivations/Studies"
+roots = [
+  "InternalMetatheory",
+  "InterpreterVerdict",
+]
+
+[[lean_lib]]
+name = "Math"
+srcDir = "fm/lean/Math"
+roots = [
+  "Algebra.ConstructiveOrderedField",
+  "Algebra.ConstructiveRationalHost",
+  "BookedPhase.Kernel",
+  "Computation.AuthorizationBoundary",
+  "Computation.BooleFromDifference",
+  "Computation.BoundaryProjectionBridge",
+  "Computation.CountDerivLowerBounds",
+  "Computation.DifferencePatchAlgebra",
+  "Computation.FanoRetractionAndMatchgates",
+  "Computation.LocalReplacementObstructions",
+  "Computation.LocalTableau",
+  "Computation.PolyTimeClasses",
+  "Computation.ReachCertificate",
+  "Computation.ReplacementCostAndReversalBarrier",
+  "Computation.Rewriting",
+  "Computation.SATGraphGadgets",
+  "Computation.TagColouring",
+  "Computation.WitnessedDifferenceErasure",
+  "Contextuality.ContextualModels",
+  "OmegaCodex.Presentation",
+  "OmegaCodex.Recovery",
+  "WitnessedDifference.ActivationScore",
+  "WitnessedDifference.ChoicePrinciplePrices",
+  "WitnessedDifference.ChshRepairFloor",
+  "WitnessedDifference.ClassicalCorner",
+  "WitnessedDifference.DaggerObserverPairing",
+  "WitnessedDifference.DropOneImports",
+  "WitnessedDifference.ExternalWitness",
+  "WitnessedDifference.FiniteHermitianization",
+  "WitnessedDifference.LocalCalculus",
+  "WitnessedDifference.LocatedCellPrices",
+  "WitnessedDifference.MorphismClasses",
+  "WitnessedDifference.PointingExtraction",
+  "WitnessedDifference.PointingFloor",
+  "WitnessedDifference.ShadowPhaseBlindDescent",
+  "WitnessedDifference.SignedGraphBalance",
+  "WitnessedDifference.TwonessSupply",
+  "WitnessedDifference.UnorderedPointing",
+]
+
+[[lean_lib]]
+name = "Algebra"
+srcDir = "fm/lean/Math/Algebra"
+roots = [
+  "LocalGlobalObstruction",
+]
+
+[[lean_lib]]
+name = "Logic"
+srcDir = "fm/lean/Math/Logic"
+roots = [
+  "HornSoundnessTransfer",
+]
+
+[[lean_lib]]
+name = "ProofChecks"
+srcDir = "fm/lean/ProofChecks"
+roots = [
+  "WitnessedDifference.LggrIFiveTraceSource",
+]
+
+[[lean_lib]]
+name = "SciencesPhysicsQuantum"
+srcDir = "fm/lean/Sciences/Physics/Quantum"
+roots = [
+  "AmplitudeBridge",
+  "ComponentQuantum",
+]

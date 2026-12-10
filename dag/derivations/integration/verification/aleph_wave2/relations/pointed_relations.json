@@ -1,0 +1,34 @@
+{
+  "verified": true,
+  "source": "fm/lean/Aleph/0.0.1.0.0.PointedRelations.lean",
+  "source_sha256": "58745af57b2085c4e2c781ebd7f99a369589a0896871c5f9f94d7e6cbc5098b8",
+  "direct_imports": {
+    "fm/lean/Aleph/0.0.0.0.1.Relation.lean": "fc3c515070efda4459440ef450878f7ae1733b37c5a2692fe6f1430b3e184967"
+  },
+  "import_closure": {
+    "fm/lean/Aleph/0.0.0.0.0.Mark.lean": "ff5a80f3c7661f23b8888a70447eaf69566ca13f51824971faaf97f15a126097",
+    "fm/lean/Aleph/0.0.0.0.1.Relation.lean": "fc3c515070efda4459440ef450878f7ae1733b37c5a2692fe6f1430b3e184967"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 9,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "receive_exact": [],
+    "malformed_refused": [],
+    "floor_has_two_ends": [],
+    "unit_no_ends": [],
+    "inscription_underdetermines_floor": [],
+    "hom_ext": [],
+    "d2_initial": [
+      "Quot.sound"
+    ],
+    "d2_map_injective": [],
+    "s2_no_hom_to_d2": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "5fba3a23c9f62531268c42d86d36e2f231ca04f1186fd428aef1840a8b8ca149"
+}

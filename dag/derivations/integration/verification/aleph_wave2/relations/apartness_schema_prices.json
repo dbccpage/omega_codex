@@ -1,0 +1,39 @@
+{
+  "verified": true,
+  "source": "fm/lean/Aleph/0.0.2.1.2.ApartnessSchemaPrices.lean",
+  "source_sha256": "879a98cf99983834e010fb7058bca407ab3f3e931a7a09e34f8772027d0f3850",
+  "direct_imports": {
+    "fm/lean/Aleph/0.0.2.1.1.ZeroEquivalence.lean": "43e283dc07d1a8d03934305d0a1f241b3b4f8e7db8f7a72c1dd5da5b33dc2acb"
+  },
+  "import_closure": {
+    "fm/lean/Aleph/0.0.0.0.0.Mark.lean": "ff5a80f3c7661f23b8888a70447eaf69566ca13f51824971faaf97f15a126097",
+    "fm/lean/Aleph/0.0.0.0.1.Relation.lean": "fc3c515070efda4459440ef450878f7ae1733b37c5a2692fe6f1430b3e184967",
+    "fm/lean/Aleph/0.0.0.0.2.Reports.lean": "f7758acc637a651225690575617b5d30ef0f901a035c451ca69c87a930ffd04c",
+    "fm/lean/Aleph/0.0.0.0.3.Obstruction.lean": "276c44c77b782973f23166c9373fef3d76c535fd90807eeb79f75d3473218104",
+    "fm/lean/Aleph/0.0.1.1.0.BooleanDifference.lean": "ad1d943bd92c070b7b77928837f59d40b24e94ad64d8e1981524c49f382cef4b",
+    "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean": "ccb04159351e1bf5debcd6d94ce21303bce6288abcbceec1f30ece029acfd4b3",
+    "fm/lean/Aleph/0.0.2.1.1.ZeroEquivalence.lean": "43e283dc07d1a8d03934305d0a1f241b3b4f8e7db8f7a72c1dd5da5b33dc2acb",
+    "fm/lean/Aleph/0.2.1.0.0.Collision.lean": "d98f7bcf6c625217fe93b1d5ee9bb61febf9a86225b0c677ce94b73bb3d38436"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 11,
+  "allowed_axioms": [
+    "propext"
+  ],
+  "dependencies": {
+    "cotrans_schema_iff_wlem": [],
+    "stability_schema_iff_dne": [],
+    "located_schema_implies_wlem": [],
+    "located_of_decidable": [],
+    "obsApart_cotrans_of_decidable": [],
+    "boolObs_cotrans": [],
+    "boolObs_located": [],
+    "oriented_not_cotrans": [],
+    "DiffObs.of_toKernel": [],
+    "DiffObs.to_ofKernel": [],
+    "obsApart_iff_nonzero": []
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "5fba3a23c9f62531268c42d86d36e2f231ca04f1186fd428aef1840a8b8ca149"
+}
