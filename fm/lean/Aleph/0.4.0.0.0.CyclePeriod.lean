@@ -96,8 +96,14 @@ def certifyGluing (g : C1) : GluingReceipt where
 theorem certifyGluing_authority_none (g : C1) :
     (certifyGluing g).authority = AuthorityEffect.none := rfl
 
+/-- The computed global verdict recognizes precisely the exact integer cochains on this cycle. -/
+theorem globallyGreen_iff_exact (g : C1) :
+    (certifyGluing g).globallyGreen = true ↔ IsExact g := by
+  simpa only [certifyGluing, decide_eq_true_eq] using (exact_iff_period_zero g).symm
+
 #print axioms period_comp_d0_zero
 #print axioms exact_iff_period_zero
+#print axioms globallyGreen_iff_exact
 #print axioms nonzero_period_not_exact
 
 end Aleph.CyclePeriod
