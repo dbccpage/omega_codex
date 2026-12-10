@@ -5,7 +5,7 @@ Maps ALL Lean 4 files across:
   - atlas/papers/000_anomalon_cosmos (ANA-000-PREGEN .. ANA-007-COSMOS-LADDER + provenance)
   - fm/lean/AnomalonCosmos/U0
   - fm/lean/AnomalonCosmos/U1 (root, 19L57G1, Archive)
-  - fm/lean/AnomalonCosmos/TheLibraryOfBabel/aleph_001.lean (24 top-level sections)
+  - fm/lean/Aleph (flat reading addresses and their actual import edges)
 
 Detects exact duplicates, drifted multi-version stem forks, repeated public theorem
 symbols, Classical/Mathlib boundaries, and real tactic-level sorry/admit holes.
@@ -34,7 +34,7 @@ REPO_ROOT = ANOMALON_COSMOS.parent.parent.parent
 
 U0_DIR = ANOMALON_COSMOS / "U0"
 U1_DIR = ANOMALON_COSMOS / "U1"
-ALEPH_FILE = ANOMALON_COSMOS / "TheLibraryOfBabel" / "aleph_001.lean"
+ALEPH_DIR = ANOMALON_COSMOS.parent / "Aleph"
 ATLAS_DIR = REPO_ROOT / "atlas" / "papers" / "000_anomalon_cosmos"
 
 # ---------------------------------------------------------------------------
@@ -46,7 +46,7 @@ RUNGS = [
     ("R2", "MSS-N & Obstruction Pressure", "4-gate obstP, Aleph/Agent, pool bounds, pricing", "#f59e0b"),
     ("R3", "Genesis Realization & Warrants", "5-step program, endorsement, cue/contact, 19L57G1", "#10b981"),
     ("R4", "Witnessed Difference (WDP / CODA)", "Co-boundary calculus, DDC, residual chains, 9-layer", "#06b6d4"),
-    ("R5", "Local-to-Global Gluing (LGGR I-VI)", "d1 o d0 = 0, H1 != 0 cycles, holonomy, LP duals", "#a855f7"),
+    ("R5", "Local-to-Global Gluing (LGGR I-VI)", "zero periods, exact three-edge cochains, finite holonomy and LP duals", "#a855f7"),
     ("R6", "Cognitive Ops & Bell (COGOPS)", "Liar, Mind/Nash/Crowd, RSI no-go, Bell residuals", "#f97316"),
     ("R7", "Cosmos Ladder & AlephZero Kernel", "Quiescence floor, PartySheet flip, 6-stratum audit", "#ec4899"),
 ]
@@ -129,14 +129,9 @@ ATLAS_RUNG_MAP: dict[str, str] = {
     "ANA-007-COSMOS-LADDER": "R7",
 }
 
-ALEPH_SEC_RUNG_MAP: dict[str, str] = {
-    "0": "R0", "0A": "R0",
-    "1": "R1", "2": "R1", "3": "R1", "3A": "R1",
-    "4": "R2", "5": "R2", "6": "R2", "7": "R2", "8": "R2",
-    "9": "R2", "10": "R2", "11": "R2", "11A": "R2", "12": "R2",
-    "13": "R6", "14": "R6", "15": "R6", "16": "R6", "17": "R6",
-    "18": "R5", "19": "R7", "20": "R7",
-}
+# The atlas has eight display rows. Numeric Aleph addresses remain their own identifiers.
+ALEPH_BRANCH_RUNG = {"0": "R0", "1": "R1", "2": "R4", "3": "R2", "4": "R5",
+                     "5": "R3", "6": "R6", "7": "R4", "8": "R7", "9": "R7"}
 
 
 def strip_lean_comments(text: str) -> str:
@@ -170,7 +165,7 @@ def parse_lean_metrics(text: str) -> dict[str, Any]:
 
     has_classical = "Classical" in code
     imports_mathlib = bool(re.search(r"^\s*import\s+Mathlib", code, re.M))
-    imports = re.findall(r"^\s*import\s+([A-Za-z0-9_.]+)", code, re.M)
+    imports = re.findall(r"^\s*import\s+([^\s]+)", code, re.M)
     namespaces = re.findall(r"^\s*namespace\s+([A-Za-z0-9_.]+)", code, re.M)
     return {
         "lines": len(text.splitlines()),
@@ -213,8 +208,8 @@ def find_package_scope(f: Path) -> str:
         return "fm/lean/AnomalonCosmos/U1/Archive"
     if rel.startswith("fm/lean/AnomalonCosmos/U1/"):
         return "fm/lean/AnomalonCosmos/U1"
-    if rel.startswith("fm/lean/AnomalonCosmos/TheLibraryOfBabel/"):
-        return "fm/lean/AnomalonCosmos/TheLibraryOfBabel"
+    if rel.startswith("fm/lean/Aleph/"):
+        return "fm/lean"
     if "/coda_component_packages/" in rel:
         m = re.search(r"(.*/coda_component_packages/[^/]+)", rel)
         if m:
@@ -245,36 +240,6 @@ def classify_lifecycle(f: Path, lines: int) -> str:
     if lines <= 4:
         return "scaffold"
     return "active"
-
-
-def extract_aleph_sections(text: str) -> list[dict[str, Any]]:
-    lines = text.splitlines()
-    headers: list[tuple[int, str, str]] = []
-    for idx, ln in enumerate(lines, start=1):
-        m = re.match(r"^/-!\s+##\s+(\d+A?)\.\s+(.+?)(?:\s*-/)?$", ln.strip())
-        if m:
-            headers.append((idx, m.group(1), m.group(2).rstrip("-/ ").strip()))
-
-    sections: list[dict[str, Any]] = []
-    for i, (start_ln, sec_id, title) in enumerate(headers):
-        end_ln = headers[i + 1][0] - 1 if i + 1 < len(headers) else len(lines)
-        chunk = "\n".join(lines[start_ln - 1 : end_ln])
-        metrics = parse_lean_metrics(chunk)
-        metrics.pop("public_theorems", None)
-        sections.append(
-            {
-                "id": f"aleph:sec_{sec_id}",
-                "section_no": sec_id,
-                "title": title,
-                "rung": ALEPH_SEC_RUNG_MAP.get(sec_id, "R2"),
-                "pillar": "aleph_001",
-                "file": "fm/lean/AnomalonCosmos/TheLibraryOfBabel/aleph_001.lean",
-                "line_start": start_ln,
-                "line_end": end_ln,
-                **metrics,
-            }
-        )
-    return sections
 
 
 def topological_check(node_ids: list[str], directed_edges: list[tuple[str, str]]) -> dict[str, Any]:
@@ -388,16 +353,30 @@ def build_dag() -> dict[str, Any]:
             nid = "U1." + ".".join(Path(*rel_u1).with_suffix("").parts)
         add_file(f, "U1", subgrp, rung, nid)
 
-    # 4. aleph_001.lean (1 file + 24 sections)
-    aleph_txt = ALEPH_FILE.read_text(encoding="utf-8", errors="replace")
-    aleph_sections = extract_aleph_sections(aleph_txt)
-    add_file(ALEPH_FILE, "aleph_001", "aleph_001", "R0-R7", "TheLibraryOfBabel.aleph_001")
+    # Keep the historic “section” data shape for readers, now keyed by real owner addresses.
+    aleph_sections = []
+    section_by_module = {}
+    for f in sorted(ALEPH_DIR.glob("*.lean")):
+        address, title = f.stem.rsplit(".", 1)
+        branch = address.split(".")[1]
+        rung = ALEPH_BRANCH_RUNG[branch]
+        module = f"Aleph.«{f.stem}»"
+        add_file(f, "Aleph", "Aleph", rung, module)
+        node = file_nodes[-1]
+        section_id = f"aleph:sec_{address}"
+        section_by_module[module] = section_id
+        aleph_sections.append({
+            **node, "id": section_id, "section_no": address, "title": title,
+            "file": node["path"], "line_start": 1, "line_end": node["lines"],
+        })
 
     # Resolve package-scoped formal import edges (no false sibling/dotted collisions)
     scope_index: dict[str, dict[str, list[str]]] = collections.defaultdict(lambda: collections.defaultdict(list))
     for n in file_nodes:
         sc = n["pkg_scope"]
         scope_index[sc][n["stem"]].append(n["id"])
+        if n["pillar"] == "Aleph":
+            scope_index[sc][n["id"]].append(n["id"])
         # Dotted module suffixes (up to 6 path components)
         p_parts = Path(n["path"]).with_suffix("").parts
         for k in range(2, min(7, len(p_parts) + 1)):
@@ -418,39 +397,32 @@ def build_dag() -> dict[str, Any]:
             else:
                 external_imports.append({"from_external": imp, "to": n["id"], "kind": "external_import"})
 
-    # Internal section dependency edges for aleph_001.lean
-    sec_spine_pairs = [
-        ("0", "0A"), ("0A", "1"), ("1", "2"), ("2", "3"),
-        ("3", "3A"), ("3", "4"), ("3A", "4"),
-        ("4", "5"), ("5", "6"), ("5", "7"), ("6", "8"), ("7", "8"),
-        ("5", "9"), ("8", "9"), ("9", "10"), ("9", "11"), ("11", "11A"),
-        ("10", "12"), ("11", "12"),
-        ("9", "13"), ("11", "13"), ("13", "14"), ("14", "15"),
-        ("14", "16"), ("15", "16"), ("3", "17"), ("16", "17"),
-        ("17", "18"), ("0A", "19"), ("3A", "19"), ("11A", "19"), ("18", "19"), ("19", "20"),
-    ]
     internal_section_edges = [
-        {"from": f"aleph:sec_{a}", "to": f"aleph:sec_{b}", "kind": "internal_section_dep"}
-        for a, b in sec_spine_pairs
+        {"from": section_by_module[e["from"]], "to": section_by_module[e["to"]],
+         "kind": "lean_import", "import_name": e["import_name"]}
+        for e in formal_import_edges
+        if e["from"] in section_by_module and e["to"] in section_by_module
     ]
 
-    # Crosswalk & Consolidation Bridges linking atlas + U0 + U1 into single aleph_001 cosmos spine
+    # Semantic reading links are distinct from the measured Lean import edges.
+    present_ids = {node["id"] for node in file_nodes} | {s["id"] for s in aleph_sections}
     crosswalk_edges = [
-        {"from": "atlas.ANA-000-PREGEN.lean4.PreGenesisOwe05Bridge", "to": "aleph:sec_0A", "kind": "consolidated_in_aleph", "note": "Integrated verbatim as PreGenesis §0A"},
-        {"from": "atlas.ANA-000-PREGEN.education.lean4.ListedHistorySummary", "to": "aleph:sec_0A", "kind": "consolidated_in_aleph", "note": "Integrated as PreGenesis.ListedHistory"},
-        {"from": "atlas.ANA-001-SN.lean4.SnArithmetic", "to": "aleph:sec_3A", "kind": "consolidated_in_aleph", "note": "All 12 ANA-001-SN suite modules integrated as SN §3A"},
-        {"from": "atlas.ANA-002-MSSN.education.lean4.MssnObstructionDetector", "to": "aleph:sec_8", "kind": "crosswalk_bridge", "note": "Four-gate obstP shape matched"},
-        {"from": "atlas.ANA-003-GEN.lean4.GenesisAtlas", "to": "aleph:sec_9", "kind": "crosswalk_bridge", "note": "Endogenous stepping & genesis atlas concepts"},
-        {"from": "atlas.ANA-004-WDP.lean4.WitnessedDifference", "to": "aleph:sec_2", "kind": "crosswalk_bridge", "note": "PrimitiveDifference & WitnessedReasoning core"},
-        {"from": "atlas.ANA-005-LGGR.050_lggr_v_local_green_global_red", "to": "aleph:sec_18", "kind": "crosswalk_bridge", "note": "LGGR 3-cycle H1!=0 & local-green/global-red"},
-        {"from": "atlas.ANA-006-COGOPS.010_relational_reasoning_and_rsi_impossibility", "to": "aleph:sec_13", "kind": "crosswalk_bridge", "note": "Self-reference, RSI limits & Bell residuals"},
-        {"from": "atlas.ANA-007-COSMOS-LADDER.code.CosmosLadderCore", "to": "aleph:sec_19", "kind": "crosswalk_bridge", "note": "Quiescence floor & bilateral kernel peer"},
-        {"from": "U0.U0Beginning", "to": "aleph:sec_0A", "kind": "crosswalk_bridge", "note": "Two-end marks"},
-        {"from": "U0.DecisionMemory", "to": "aleph:sec_9", "kind": "crosswalk_bridge", "note": "Retained decision memory"},
-        {"from": "U0.NetworkFidelity", "to": "aleph:sec_14", "kind": "crosswalk_bridge", "note": "No third-party observer fidelity"},
-        {"from": "U1.FourStartingPoints", "to": "aleph:sec_0A", "kind": "crosswalk_bridge", "note": "Directed D2 vs symmetric S2"},
-        {"from": "U1.ContextProgram", "to": "aleph:sec_3A", "kind": "crosswalk_bridge", "note": "5-step Genesis program realization"},
-        {"from": "U1.EncounterAlignment", "to": "aleph:sec_19", "kind": "crosswalk_bridge", "note": "Reciprocal two-party alignment"},
+        {"from": source, "to": f"aleph:sec_{address}", "kind": "crosswalk_bridge", "note": note}
+        for source, address, note in [
+            ('atlas.ANA-000-PREGEN.lean4.PreGenesisOwe05Bridge', '0.4.2.1.0', 'Licensed frame and fiber conditions'),
+            ('atlas.ANA-000-PREGEN.education.lean4.ListedHistorySummary', '0.4.2.1.0', 'Finite history reconstruction'),
+            ('atlas.ANA-001-SN.lean4.SnArithmetic', '0.1.5.1.0', 'Generated tally operations and readout'),
+            ('atlas.ANA-002-MSSN.education.lean4.MssnObstructionDetector', '0.3.0.4.0', 'Pool refusal and retained residuals'),
+            ('atlas.ANA-004-WDP.lean4.WitnessedDifference', '0.0.2.1.0', 'Witnessed primitive differences'),
+            ('U0.NetworkFidelity', '0.3.2.1.0', 'Report and belief transport'),
+            ('atlas.ANA-007-COSMOS-LADDER.code.CosmosLadderCore', '0.4.2.1.1', 'Finite ladder readings'),
+            ('U0.U0Beginning', '0.4.2.1.0', 'Two-end marks'),
+            ('U0.DecisionMemory', '0.3.4.0.0', 'Retained decisions'),
+            ('U1.FourStartingPoints', '0.0.1.0.0', 'Directed and symmetric pointed relations'),
+            ('U1.ContextProgram', '0.3.4.2.0', 'Context warrants'),
+            ('U1.EncounterAlignment', '0.8.0.0.0', 'Bilateral terms'),
+        ]
+        if source in present_ids and f"aleph:sec_{address}" in present_ids
     ]
 
     # Duplicate, Drift, and Defect Analysis
@@ -508,7 +480,7 @@ def build_dag() -> dict[str, Any]:
 
     # Corpus aggregation
     pillar_stats: dict[str, dict[str, int]] = {}
-    for pk in ["atlas", "U0", "U1", "aleph_001"]:
+    for pk in ["atlas", "U0", "U1", "Aleph"]:
         sub = [n for n in file_nodes if n["pillar"] == pk]
         pillar_stats[pk] = {
             "files": len(sub),
@@ -605,7 +577,7 @@ def build_dag() -> dict[str, Any]:
                 + (
                     [
                         {
-                            "name": f"aleph_001.lean ({len([s for s in aleph_sections if s['rung']==rid])} §§)",
+                            "name": f"Aleph ({len([s for s in aleph_sections if s['rung']==rid])} §§)",
                             "children": [
                                 {"name": f"§{s['section_no']} {s['title']}", "id": s["id"], "lines": s["lines"], "theorems": s["theorem_count"], "line_span": f"{s['line_start']}-{s['line_end']}"}
                                 for s in aleph_sections
@@ -662,7 +634,7 @@ def write_dot(dag: dict[str, Any], out_path: Path) -> None:
     for row in dag["rung_matrix"]:
         rid = row["rung"]
         col = row["color"]
-        al_lbl = f"aleph §§ {','.join(row['aleph_sections'])}\\n({row['aleph_theorems']} thms)" if row["aleph_sections"] else "aleph_001: GAP (not absorbed)"
+        al_lbl = f"Aleph owners {','.join(row['aleph_sections'])}\\n({row['aleph_theorems']} thms)" if row["aleph_sections"] else "No Aleph owners in this row"
         at_lbl = f"atlas {rid}\\n{row['atlas_active']} active / {row['atlas_files']} tot ({row['atlas_theorems']} thms)"
         fm_lbl = f"U0 ({row['u0_files']}f/{row['u0_theorems']}t) + U1 ({row['u1_files']}f/{row['u1_theorems']}t)"
         lines.append(f'  subgraph cluster_{rid} {{')
@@ -765,8 +737,8 @@ def write_svg(dag: dict[str, Any], out_path: Path) -> None:
     add('<text x="38" y="42" font-family="Segoe UI, Arial, sans-serif" font-size="21" font-weight="700" fill="#f8fafc">Anomalon Single-Cosmos Unified DAG — From No-Thing-Ness &lt;&gt; (R0) to Bilateral Kernel &amp; Ladder (R7)</text>')
     subline = (
         f"Measured census (excl .lake): {summ['total_files']} Lean files ({ps['atlas']['files']} atlas + {ps['U0']['files']} U0 + "
-        f"{ps['U1']['files']} U1 + 1 aleph_001) · {summ['total_lines']:,} lines · {summ['total_theorems']:,} theorems · "
-        f"0 sorry · {summ['exact_duplicate_clusters']} exact dup pairs · {summ['drifted_stem_forks']} drifted forks"
+        f"{ps['U1']['files']} U1 + {ps['Aleph']['files']} Aleph) · {summ['total_lines']:,} lines · {summ['total_theorems']:,} theorems · "
+        f"{summ['total_sorry']} proof placeholders · {summ['exact_duplicate_clusters']} exact dup pairs · {summ['drifted_stem_forks']} drifted forks"
     )
     add(f'<text x="38" y="67" font-family="Segoe UI, Arial, sans-serif" font-size="12.2" fill="#94a3b8">{xml_esc(subline)}</text>')
 
@@ -774,7 +746,7 @@ def write_svg(dag: dict[str, Any], out_path: Path) -> None:
     add('<line x1="1450" y1="32" x2="1474" y2="32" stroke="#f59e0b" stroke-width="2.2"/>')
     add('<text x="1480" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#cbd5e1">Cosmos Spine (R0-&gt;R7)</text>')
     add('<line x1="1645" y1="32" x2="1669" y2="32" stroke="#10b981" stroke-width="2.0"/>')
-    add('<text x="1675" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#cbd5e1">Absorbed into aleph_001</text>')
+    add('<text x="1675" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#cbd5e1">Aleph sources</text>')
     add('<line x1="1450" y1="58" x2="1474" y2="58" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="5,3"/>')
     add('<text x="1480" y="62" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#cbd5e1">Crosswalk (needs merge)</text>')
     add('<line x1="1645" y1="58" x2="1669" y2="58" stroke="#fb7185" stroke-width="1.8" stroke-dasharray="3,3"/>')
@@ -784,7 +756,7 @@ def write_svg(dag: dict[str, Any], out_path: Path) -> None:
     cols = [
         (20, 148, "8-RUNG LADDER", "R0 -> R7", "#64748b"),
         (180, 444, f"1. atlas/000_anomalon_cosmos ({ps['atlas']['files']} files)", f"{ps['atlas']['active']} act / {ps['atlas']['archived']} arch · {ps['atlas']['theorems']:,} thms", "#38bdf8"),
-        (658, 430, f"2. aleph_001.lean Init Spine ({ps['aleph_001']['lines']:,} ln)", f"24 §§ · {ps['aleph_001']['theorems']} thms · 0 Classical", "#f59e0b"),
+        (658, 430, f"2. Aleph reading addresses ({ps['Aleph']['lines']:,} ln)", f"{ps['Aleph']['files']} owners · {ps['Aleph']['theorems']} thms", "#f59e0b"),
         (1122, 376, f"3. fm/U0 ({ps['U0']['files']}) + U1 ({ps['U1']['files']}) ({ps['U0']['files']+ps['U1']['files']} files)", f"{ps['U0']['theorems']+ps['U1']['theorems']:,} thms · 0 sorry", "#10b981"),
         (1516, 384, "4. Duplicates, Drift & Defects Radar", f"{summ['exact_duplicate_clusters']} dups · {summ['drifted_stem_forks']} drifted · {summ['mathlib_files_count']} Mathlib", "#fb7185"),
     ]
@@ -811,87 +783,27 @@ def write_svg(dag: dict[str, Any], out_path: Path) -> None:
 
     # Node card data per Rung (tight 126px boxes centered inside 144px band -> sy + 9)
     A: dict[str, dict[str, tuple[float, float]]] = {}
-    R_SPEC = [
-        ("R0",
-         ("ANA-000-PREGEN + provenance", f"{af['ANA-000-PREGEN']['files']+af['provenance']['files']}f · {af['ANA-000-PREGEN']['theorems']+af['provenance']['theorems']}t",
-          ["├─ PreGenesisOwe05Bridge (Init-only, 0 sorry)", "├─ ListedHistorySummary (choice-free recon)", f"└─ provenance/Anomalon ({af['provenance']['theorems']} thms)"]),
-         ("§§0–0A Bare <> + PreGenesis", f"{rm['R0']['aleph_theorems']} thms",
-          ["├─ ABSORBED: PreGenesis §0A + Listed + DiffKernel", "├─ 0 sorry · 0 Classical.choice · Init-only", "└─ OPEN OWE-05 raw-byte license boundary"], True),
-         ("U0 Marks + U1 Foundations", f"{rm['R0']['u0_files']+rm['R0']['u1_files']}f · {rm['R0']['u0_theorems']+rm['R0']['u1_theorems']}t",
-          [f"├─ U0 ({rm['R0']['u0_files']}f): U0Beginning, PointedOcc*, Witness*", f"├─ U1 ({rm['R0']['u1_files']-1}r+1a): PrimDiff->Core->RelFound", "└─ U1/Archive/PreGenesisToMssn (1f)"]),
-         ("R0 Drift & Duplication", "Low drift",
-          ["├─ DRIFT: ListedHistorySummary (PREGEN vs 19L57G1)", "├─ DRIFT: PrimitiveDifference (GEN vs WDP/foc)", "└─ External bridge OWE-05 stays open"])),
-
-        ("R1",
-         ("ANA-001-SN S(n) Arithmetic", f"{af['ANA-001-SN']['files']}f+zip · {af['ANA-001-SN']['theorems']}t",
-          ["├─ SnArithmetic.lean (Tally->BalInt->Gauss->Q[i])", "├─ MirrorWitnessTransport, SnOffImage, SnSyntax", "└─ docs/ANA-001_Sn_Suite.zip (12 modules, Init)"]),
-         ("§§1–3 & §3A S(n) Suite (All 12)", f"{rm['R1']['aleph_theorems']} thms",
-          ["├─ ABSORBED: 12-module ANA-001_Sn_Suite inside SN", "├─ §§1–3 Rules, Collision iff Push loop, Ladder", "└─ Heron non-contract + Q-01..Q-07 open ledger"], True),
-         ("U0 Obs/Cap + U1 Descent", f"{rm['R1']['u0_files']+rm['R1']['u1_files']}f · {rm['R1']['u0_theorems']+rm['R1']['u1_theorems']}t",
-          [f"├─ U0 ({rm['R1']['u0_files']}f): Observation, ReportCollision, CueWin", f"├─ U1 ({rm['R1']['u1_files']}f): Computation->PartialObs", "└─ UnaryDescent + EncounterCollision"]),
-         ("R1 Drift & Duplication", "3 drifted stems",
-          ["├─ DRIFT: SnCarrier, SnSyntax, SnTheorems", "│  (ANA-001-SN/lean4 vs U1/19L57G1 legacy copies)", "└─ Keep ANA-001_Sn_Suite / aleph_001 §3A canonical"])),
-
-        ("R2",
-         ("ANA-002-MSSN Obstruction", f"{af['ANA-002-MSSN']['files']}f · {af['ANA-002-MSSN']['theorems']}t",
-          ["├─ 7 education/lean4 + 18 education/domains files", "├─ MssnObstructionDetector (obstP 4-gate)", "└─ 0 sorry · 0 Classical · Init-only"]),
-         ("§§4–12 + §11A Aleph & PoolBounds", f"{rm['R2']['aleph_theorems']} thms",
-          ["├─ §§4–10 Aleph/Agent, autopoietic, class bounds", "├─ §11–11A poolLive + NEW firstSepIdx <= pool.len", "└─ Shape-matches obstP (needs MSSN domain import)"], True),
-         ("U0 Prices & Limits", f"{rm['R2']['u0_files']}f · {rm['R2']['u0_theorems']}t",
-          [f"├─ U0 ({rm['R2']['u0_files']}f): BoundaryWeights, ResponsePrices", "├─ SupplyAndDemand, ReadingFClasses", "└─ InterpreterLimits (0 sorry)"]),
-         ("R2 Duplication & Status", "Clean Init",
-          ["├─ Pool-length ledger bound CLOSED in §11A", "├─ Candidate merge: ANA-002 domains (18f) not yet", "│  in aleph_001.lean (shape-matched only)", "└─ Second-order pool growth stays next test"])),
-
-        ("R3",
-         ("ANA-003-GEN Genesis Atlas", f"{af['ANA-003-GEN']['files']}f · {af['ANA-003-GEN']['theorems']}t",
-          ["├─ lean4/GenesisAtlas (9 files)", "├─ education/primitives (22 files)", "└─ 0 sorry · 0 Classical · Init-only"]),
-         ("Partial Overlap Only (§9 / §11)", "GAP: 5-step",
-          ["├─ GAP: 5-step ContextProgram pipeline lives in U1", "├─ GAP: GenesisAtlas (9f) + education/prim (22f)", "└─ aleph_001 §9 models single-agent memory only"], False),
-         ("U0 Memory + U1 5-Step + Trees", f"{rm['R3']['u0_files']+rm['R3']['u1_files']}f · {rm['R3']['u0_theorems']+rm['R3']['u1_theorems']}t",
-          [f"├─ U0 ({rm['R3']['u0_files']}f): Participation->Retake, DecisionMem", f"├─ U1 root (14f): 5-step Genesis + 5 Contact/Cue", f"└─ U1 trees: 146 19L57G1 + 82 Archive/Ongoing"]),
-         ("R3 Heavy Duplication Hotspot", "4+ drifted stems",
-          ["├─ DRIFT: ObserverInventory, PresentationRelativity,", "│  RenamingStructure (ANA-003 vs U1/19L57G1)", "├─ DRIFT: U1/19L57G1 vs U1/Archive (82 files)", "└─ High compression payoff if unified via U1/root"])),
-
-        ("R4",
-         ("ANA-004-WDP Difference Program", f"{af['ANA-004-WDP']['files']}f · {af['ANA-004-WDP']['theorems']:,}t",
-          [f"├─ Active: {af['ANA-004-WDP']['active']}f (126 WitnessedDifference)", f"├─ Archived: {af['ANA-004-WDP']['archived']}f (source_archive/coda_*)", f"└─ FLAGS: {af['ANA-004-WDP']['classical_files']} Classical · {af['ANA-004-WDP']['mathlib_files']} Mathlib"]),
-         ("WDP Imports Only (Reused Core)", "GAP: full WDP",
-          ["├─ Imports WitnessedReasoning + PrimitiveDiff", "├─ GAP: Cochain exactness, DDC, 9-layer CODA", "└─ Only tiny fraction compressed into §2/§3"], False),
-         ("No U0 / U1 WDP Modules", "0 files",
-          ["├─ Covered conceptually in U0/U1/19L57G1", "└─ Main formal body lives under ANA-004-WDP", "   (263 files total; heaviest duplication cluster)"]),
-         ("R4 Biggest Duplication & Mathlib!", "9x Algebra fork!",
-          ["├─ DRIFT: Algebra.lean x9 variants, Foundations x5,", "│  D01D02Records x6 across coda_component_packages", "├─ Quarantine: 117 files in 03_deletion_and_archive", "└─ Boundary: 30 Classical / 15 Mathlib files"])),
-
-        ("R5",
-         ("ANA-005-LGGR Local-Global Gluing", f"{af['ANA-005-LGGR']['files']}f · {af['ANA-005-LGGR']['theorems']}t",
-          ["├─ 010_epk (28f) .. 050_lggr_v (5f) .. 060_vi (3f)", "├─ d^2=0, H^1!=0, LP weak duality, presentations", f"└─ FLAGS: {af['ANA-005-LGGR']['classical_files']} Classical · {af['ANA-005-LGGR']['mathlib_files']} Mathlib"]),
-         ("§18 CochainGluing (3-Cycle Core)", f"{rm['R5']['aleph_theorems']} thms",
-          ["├─ ABSORBED core: d1 o d0 = 0, H1!=0 twistedCycle", "├─ twistCycle LGGR witness + AuthorityEffect.none", "└─ GAP: general epk, LP duality & LGGR III-VI"], True),
-         ("U0 Fidelity & Transport", f"{rm['R5']['u0_files']}f · {rm['R5']['u0_theorems']}t",
-          ["├─ NetworkFidelity.lean (NaturalSectionHolonomy)", "├─ TransportObstruction.lean (chord repair price)", "└─ Feeds both §14 Mind and §18 CochainGluing"]),
-         ("R5 Subtle Boundary Flags", "2 Mathlib files",
-          ["├─ Mostly Init-clean (56/58 files free of Mathlib)", "├─ Check LGGR I 010 subpackage duplication vs", "│  core/Core.lean & root PrimitiveDifference", "└─ Next: fold LP duality witness into §18"])),
-
-        ("R6",
-         ("ANA-006-COGOPS Cognitive & Bell", f"{af['ANA-006-COGOPS']['files']}f · {af['ANA-006-COGOPS']['theorems']:,}t",
-          [f"├─ Active: {af['ANA-006-COGOPS']['active']}f (010 RSI, 020 Ctx, 030 Inst, 040 Bell)", f"├─ Snapshots: {af['ANA-006-COGOPS']['archived']}f in 020/.../v1_5_review", f"└─ FLAGS: {af['ANA-006-COGOPS']['classical_files']} Classical · {af['ANA-006-COGOPS']['mathlib_files']} Mathlib"]),
-         ("§§13–17 Liar, Mind, Nash, Rel.", f"{rm['R6']['aleph_theorems']} thms",
-          ["├─ Bounded finite models: Liar, Mind, Placebo, Nash", "├─ Crowd vs person + Schwarzschild v_rel !> c", "└─ GAP: Bell positive cones (59f) & RSI/Instit"], True),
-         ("No U0 / U1 COGOPS Folder", "0 files",
-          ["├─ Earlier U0/KeepEndorsement + U1/BypassContact", "│  prefigure self-cert & cue indistinguishability", "└─ Full Bell & Institutional proofs only in ANA-006"]),
-         ("R6 Subtle False-Positive & Forks", "v1_5_review drift",
-          ["├─ NOTE: RelationalRsiNoGo `| admit` is a", "│  constructor name, NOT a tactic proof hole", "├─ DRIFT: FullCensus x4, SimplexDriver (v1_5 vs 020)", "└─ Boundary: 16 Classical / 20 Mathlib files"])),
-
-        ("R7",
-         ("ANA-007-COSMOS-LADDER", f"{af['ANA-007-COSMOS-LADDER']['files']}f · {af['ANA-007-COSMOS-LADDER']['theorems']}t",
-          ["├─ code/CosmosLadderCore.lean (rung 0 floor)", "├─ Minimal Init-only core (0 sorry, 0 Classical)", "└─ Governs five-step epistemic ladder prose"]),
-         ("§§19–20 AlephZero + Axiom Audit", f"{rm['R7']['aleph_theorems']} thms",
-          ["├─ ABSORBED: PartySheet.flip (no 3rd container)", "├─ decidable checkCosmosDerivation (6 strata)", "└─ 136/140 #print axioms: 0 Classical, 0 sorryAx"], True),
-         ("U1 Bilateral Alignment", f"{rm['R7']['u1_files']}f · {rm['R7']['u1_theorems']}t",
-          ["├─ ReciprocalHandoff.lean (two-party handoff)", "├─ EncounterAlignment.lean (mutual alignment)", "└─ Closes 5-step ContextProgram loop in U1"]),
-         ("R7 Integration Next Step", "Quiescence link",
-          ["├─ Consolidate CosmosLadderCore + EncounterAlign", "│  directly with AlephZero §19 bilateral sheets", "├─ Keep Classical/Mathlib strictly quarantined", "└─ Register canonical roots in lakefile.toml"])),
-    ]
+    R_SPEC = []
+    for row in dag["rung_matrix"]:
+        rid = row["rung"]
+        files = [n for n in dag["file_nodes"] if n["rung"] == rid]
+        atlas = [n for n in files if n["pillar"] == "atlas"]
+        owners = [s for s in dag["aleph_sections"] if s["rung"] == rid]
+        upstream = [n for n in files if n["pillar"] in {"U0", "U1"}]
+        imports = sum(len(n["imports"]) for n in files)
+        holes = sum(n["sorry_count"] for n in files)
+        branches = sorted({s["section_no"].split(".")[1] for s in owners})
+        R_SPEC.append((
+            rid,
+            ("Atlas sources", f"{len(atlas)} files", [n["stem"] for n in atlas[:3]]),
+            ("Aleph owners", f"{len(owners)} files",
+             [s["title"] for s in owners[:3]], bool(owners)),
+            ("U0 and U1", f"{len(upstream)} files",
+             [f"U0 files: {row['u0_files']}", f"U1 files: {row['u1_files']}"]),
+            ("Source census", f"{sum(n['theorem_count'] for n in files)} theorem declarations",
+             [f"Textual imports: {imports}", f"Proof placeholders: {holes}",
+              f"Aleph branches: {', '.join(branches)}"]),
+        ))
 
     for idx, (rid, c1, c2, c3, c4) in enumerate(R_SPEC):
         sy = BAND_Y[rid] + 9
@@ -901,7 +813,7 @@ def write_svg(dag: dict[str, Any], out_path: Path) -> None:
         A[f"{rid}_fm"] = node_box(f"{rid}_fm", 1122, sy, 376, 126, "#10b981", "#052e16", *c3)
         A[f"{rid}_df"] = node_box(f"{rid}_df", 1516, sy, 384, 126, "#fb7185", "#1f121b", *c4)
 
-    # Vertical Spine Arrows (aleph_001 Col 2: R0 -> R1 -> ... -> R7)
+    # Vertical Spine Arrows (Aleph Col 2: R0 -> R1 -> ... -> R7)
     for i in range(len(RUNGS) - 1):
         u = f"{RUNGS[i][0]}_al"
         v = f"{RUNGS[i+1][0]}_al"
@@ -909,7 +821,7 @@ def write_svg(dag: dict[str, Any], out_path: Path) -> None:
         x2, y2 = A[v]["top"]
         add(f'<line x1="{x1}" y1="{y1+1}" x2="{x2}" y2="{y2-2}" stroke="#f59e0b" stroke-width="2.2" marker-end="url(#arrAmber)"/>')
 
-    # Crosswalk arrows between Col 1 (atlas) -> Col 2 (aleph_001) and Col 3 (U0/U1) -> Col 2 (aleph_001)
+    # Crosswalk arrows between Col 1 (atlas) -> Col 2 (Aleph) and Col 3 (U0/U1) -> Col 2 (Aleph)
     for idx, (rid, _, c2, _, _) in enumerate(R_SPEC):
         x1, y1 = A[f"{rid}_at"]["right"]
         x2, y2 = A[f"{rid}_al"]["left"]
@@ -927,18 +839,18 @@ def write_svg(dag: dict[str, Any], out_path: Path) -> None:
     f1 = (
         f"Unified Topological Check: file_import_dag acyclic={summ['topological_checks']['file_import_dag']['acyclic']} "
         f"({summ['topological_checks']['file_import_dag']['node_count']} nodes, {summ['formal_internal_import_edges']} package-scoped imports) · "
-        f"aleph_section_dag acyclic={summ['topological_checks']['aleph_section_dag']['acyclic']} (24 sections, 33 edges)."
+        f"aleph_section_dag acyclic={summ['topological_checks']['aleph_section_dag']['acyclic']} ({summ['topological_checks']['aleph_section_dag']['node_count']} owners, {summ['internal_section_edges']} imports)."
     )
     f2 = (
-        f"Compression Key: {summ['total_files']} Lean files ({ps['atlas']['files']} atlas + {ps['U0']['files']} U0 + {ps['U1']['files']} U1 + aleph_001) "
+        f"Compression Key: {summ['total_files']} Lean files ({ps['atlas']['files']} atlas + {ps['U0']['files']} U0 + {ps['U1']['files']} U1 + Aleph) "
         f"contain {summ['exact_duplicate_clusters']} exact duplicate pairs ({summ['exact_duplicate_files']} files) & {summ['drifted_stem_forks']} drifted forks; "
-        f"{summ['mathlib_files_count']} Mathlib & {summ['classical_files_count']} Classical files live only in ANA-004/005/006."
+        f"{summ['mathlib_files_count']} Mathlib & {summ['classical_files_count']} Classical files across the scanned sources."
     )
     add(f'<text x="38" y="1410" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">{xml_esc(f1)}</text>')
     add(f'<text x="38" y="1438" font-family="Consolas, Segoe UI Mono, monospace" font-size="11.5" fill="#94a3b8">{xml_esc(f2)}</text>')
     add('<rect x="1660" y="1396" width="220" height="50" rx="8" fill="#064e3b" stroke="#10b981" stroke-width="1.4"/>')
-    add('<text x="1770" y="1418" text-anchor="middle" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#6ee7b7">807 Files Mapped</text>')
-    add('<text x="1770" y="1436" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#d1fae5">0 sorry · DAG ACYCLIC</text>')
+    add(f'<text x="1770" y="1418" text-anchor="middle" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#6ee7b7">{summ["total_files"]} Files Mapped</text>')
+    add(f'<text x="1770" y="1436" text-anchor="middle" font-family="Consolas, monospace" font-size="11" fill="#d1fae5">{summ["total_sorry"]} proof placeholders</text>')
     add("</svg>")
 
     # Non-overlap verification
@@ -962,7 +874,7 @@ def write_html_explorer(dag: dict[str, Any], svg_path: Path, out_path: Path) -> 
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Anomalon Single-Cosmos Unified DAG Explorer (807 Files)</title>
+<title>Anomalon Single-Cosmos Unified DAG Explorer ({dag["summary"]["total_files"]} Files)</title>
 <style>
   :root {{
     --bg: #0b0f19; --panel: #111827; --card: #0f172a; --border: #1e293b;
@@ -1012,12 +924,12 @@ def write_html_explorer(dag: dict[str, Any], svg_path: Path, out_path: Path) -> 
 <body>
 <header>
   <div>
-    <h1>Anomalon Single-Cosmos Unified DAG Explorer (atlas + U0 + U1 + aleph_001)</h1>
+    <h1>Anomalon Single-Cosmos Unified DAG Explorer (atlas + U0 + U1 + Aleph)</h1>
     <div class="stats" id="hdr-stats"></div>
   </div>
   <div class="tabs">
     <button class="tab active" onclick="showTab('svg', this)">8-Rung SVG Map</button>
-    <button class="tab" onclick="showTab('tree', this)">807-File Tree &amp; Inspector</button>
+    <button class="tab" onclick="showTab('tree', this)">Source Tree &amp; Inspector</button>
     <button class="tab" onclick="showTab('dups', this)">Duplicates, Drift &amp; Defects</button>
     <button class="tab" onclick="showTab('matrix', this)">Rung Consolidation Matrix</button>
   </div>
@@ -1029,7 +941,7 @@ def write_html_explorer(dag: dict[str, Any], svg_path: Path, out_path: Path) -> 
     <button class="btn" onclick="zoom(0.85)">Zoom -</button>
     <button class="btn" onclick="resetZoom()">Reset (100%)</button>
     <span id="zoom-lbl">100%</span>
-    <span>| Covers all 807 Lean files (R0 No-Thing-Ness &lt;&gt; to R7 AlephZero)</span>
+    <span>| Covers {dag["summary"]["total_files"]} Lean files (R0 No-Thing-Ness &lt;&gt; to R7 AlephZero)</span>
   </div>
   <div id="svg-stage">
     <div id="svg-wrap">{svg_inline}</div>
@@ -1043,7 +955,7 @@ def write_html_explorer(dag: dict[str, Any], svg_path: Path, out_path: Path) -> 
       <select id="pillarFilter" onchange="renderTree()">
         <option value="">All pillars</option>
         <option value="atlas">atlas (517)</option>
-        <option value="aleph_001">aleph_001 (24 §§)</option>
+        <option value="Aleph">Aleph owners</option>
         <option value="U0">U0 (31)</option>
         <option value="U1">U1 (258)</option>
       </select>
@@ -1063,7 +975,7 @@ def write_html_explorer(dag: dict[str, Any], svg_path: Path, out_path: Path) -> 
   </div>
   <div class="inspector" id="inspector">
     <div class="card">
-      <h3>Select any node in the 807-file tree</h3>
+      <h3>Select any node in the source tree</h3>
       <p style="color:var(--muted)">Inspect package scope, lifecycle (active vs archived), Classical/Mathlib flags, internal formal imports, and sample theorems.</p>
     </div>
   </div>
@@ -1119,7 +1031,7 @@ function inspectNode(id) {{
       <div class="kv">
         <div class="k">Rung / Pillar</div><div class="v">${{n.rung}} / ${{n.pillar}} (${{n.subgroup || 'section'}})</div>
         <div class="k">Path</div><div class="v">${{n.path || n.file}}${{n.line_start ? ' (L'+n.line_start+'-'+n.line_end+')' : ''}}</div>
-        <div class="k">Lifecycle / Scope</div><div class="v">${{n.lifecycle || 'active'}} · ${{n.pkg_scope || 'aleph_001'}}</div>
+        <div class="k">Lifecycle / Scope</div><div class="v">${{n.lifecycle || 'active'}} · ${{n.pkg_scope || 'Aleph'}}</div>
         <div class="k">Metrics</div><div class="v">${{n.lines}} lines · ${{n.theorem_count}} thms · ${{n.def_count}} defs · ${{n.sorry_count}} sorry</div>
         <div class="k">Boundaries</div><div class="v">Classical=${{n.uses_classical}} · Mathlib=${{!!n.uses_mathlib}} · SHA=${{n.norm_sha16 || '-'}}</div>
         <div class="k">Sample theorems</div><div class="v">${{(n.sample_theorems || []).join(', ') || '(none)'}}</div>
@@ -1141,8 +1053,8 @@ function renderTree() {{
   const rf = document.getElementById('rungFilter').value;
   const lf = document.getElementById('lifeFilter').value;
   const items = [];
-  DAG.file_nodes.forEach(n => {{ if (n.id !== 'TheLibraryOfBabel.aleph_001') items.push(n); }});
-  DAG.aleph_sections.forEach(s => items.push({{...s, label: `§${{s.section_no}} ${{s.title}}`, subgroup: 'aleph_001', lifecycle: 'active', path: s.file}}));
+  DAG.file_nodes.forEach(n => {{ if (n.pillar !== 'Aleph') items.push(n); }});
+  DAG.aleph_sections.forEach(s => items.push({{...s, label: `§${{s.section_no}} ${{s.title}}`, subgroup: 'Aleph', lifecycle: 'active', path: s.file}}));
 
   const filtered = items.filter(n => {{
     if (pf && n.pillar !== pf) return false;
@@ -1205,7 +1117,7 @@ function init() {{
   document.getElementById('matrix-body').innerHTML = `
     <div class="card">
       <h2 style="margin-top:0">8-Rung Single-Cosmos Consolidation Matrix</h2>
-      <table><tr><th>Rung</th><th>Name</th><th>atlas (active/tot, thms)</th><th>aleph_001 §§ (thms)</th><th>U0 (files, thms)</th><th>U1 (files, thms)</th></tr>
+      <table><tr><th>Rung</th><th>Name</th><th>atlas (active/tot, thms)</th><th>Aleph owners (thms)</th><th>U0 (files, thms)</th><th>U1 (files, thms)</th></tr>
       ${{DAG.rung_matrix.map(r => `<tr><td><b style="color:${{r.color}}">${{r.rung}}</b></td><td>${{r.name}}</td><td>${{r.atlas_active}}/${{r.atlas_files}}f · ${{r.atlas_theorems}}t</td><td>${{r.aleph_sections.length ? '§§ '+r.aleph_sections.join(',') + ' ('+r.aleph_theorems+'t)' : '<span style="color:var(--rose)">GAP</span>'}}</td><td>${{r.u0_files}}f · ${{r.u0_theorems}}t</td><td>${{r.u1_files}}f · ${{r.u1_theorems}}t</td></tr>`).join('')}}
       </table>
     </div>

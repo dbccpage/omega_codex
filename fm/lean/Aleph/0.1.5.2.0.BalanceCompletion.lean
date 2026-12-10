@@ -1322,6 +1322,10 @@ theorem balInt_iso_int :
   ⟨balIntToInt_intToBalInt, intToBalInt_balIntToInt, rfl, rfl,
    balIntToInt_add, balIntToInt_neg, balIntToInt_mul, balIntToInt_embed⟩
 
+/-- Equality of host integer readouts reflects equality of balances. -/
+theorem balIntToInt_injective {x y : BalInt} (h : balIntToInt x = balIntToInt y) : x = y := by
+  rw [← intToBalInt_balIntToInt x, ← intToBalInt_balIntToInt y, h]
+
 /-- Send a retained pair of host counts to its class in the balance quotient. -/
 def ofSignedDifference (d : Aleph.Arithmetic.Signed.Diff) : BalInt :=
   bMk (natToTally d.pos) (natToTally d.neg)

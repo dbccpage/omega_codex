@@ -1,83 +1,28 @@
-import Beginning
+import Aleph.«0.0.2.0.1.OccurrenceSupport»
 import FourStartingPoints
 import NoOutside
 import U0Beginning
 import KeepEndorsement
 import ContextProgram
-import TheAleph.aleph
+import Aleph.«0.3.4.0.0.LearnerRun»
 
 /-!
-# Distinction Kernel (`DistinctionKernel`): Generalization, Merge Theorem, and Stage 1 Kernel
+# Witness transports and finite reconstruction controls
 
-AuthorityEffect: None. GenesisEffect: None.
-
-Integrates GLM's Part II distillation and the repaired `CosmosV2` kernel into
-`AnomalonCosmos.TheLibraryOfBabel`, directly over the maintained upstream modules
-without duplicating `Beginning` or `TheAleph.aleph`.
-
-## Scope and `Terms` ledger
-
-* **Supplied, not derived:** Lean 4.33.0 core (`Empty`, `Unit`, `Bool`, `Option`,
-  `Prod`, `List`, `Nat`, `Fin`, `DecidableEq`, `Quot`); one-token occurrence sort
-  `Unit` and unglued-ends representation `Oc × Bool` in `WitnessedDifference.Beginning`;
-  injectivity hypotheses where re-housing is used; caller-supplied `need : H → A`,
-  lessons, and finite listings `W : List H` in `TheAleph`; U1 regimes and U0
-  endorsement filings in their respective modules.
-* **Explicitly outside Lean 4 (Stages 2–3):** (1) a party-indexed elaboration
-  kernel (Lean's kernel is global); (2) definitional equality decided by
-  panel-indistinguishability profiles (modeled here as an explicit `Setoid`/
-  `Equivalence` `PanelEquivGen`); and (3) a typing rule for priced evidence erasure
-  (witnessed here at theorem level via `Eschaton.Evidence.no_query_decoder`).
-* **Open node kept open:** the origin of `need` (what available observation ties
-  a correction to a particular party without a host oracle) remains an unclosed
-  supplied term.
-
-## Contents
-
-1. **§1 Six Kernel Declarations:** `Occ`, `Positive`, `Refusal`, `ne_of_status`
-   (with all 6 named repository coats as one-line instances + single `no_decoder`
-   theorem with 7 named instantiations), `Budget` (instantiated across
-   `step_oneway`, `TheAleph.live_potential`, `poolLive_ledger_le_pool`,
-   `Paper000`-shape prefix spend, and repaired `CosmosV2.budget_run`), and
-   `PanelEquivGen` / `Warrant` (bridging `NoOutside`).
-2. **§2 Primitive Selection (`PredA`):** formal 72-cell separation between `PredA`
-   (pointed witnessed irreflexive) and weaker candidates (`PredW`, `PredC`,
-   `PredD`, `PredE`), plus finite countermodels showing symmetry (`PredBs`, size 2)
-   and cotransitivity (`PredBc`, size 3 minimum) are enrichments rather than floor
-   hypotheses.
-3. **§3 Classical Boundary:** repaired `located_p_decides` and
-   `em_of_uniform_located_realization` pricing uniform choice-free Boolean
-   locatedness as classical `p ∨ ¬ p`.
-4. **§4 Merge Theorem (`one_warrant_three_witnesses`):** unites U1 contact
-   (`LocalContactWarrant` + `ContextProgram`), U0 endorsement record (`KeepEndorsement`
-   + pure `Init` `DecisionMemory`), and CW institutional mandate (`Mandate` +
-   `NoOutside.certC_ceiling`) under one `Warrant` / outside-column structure.
-5. **§5 Stage 1 Compilation Bridge:** `runWord` / `run_updates_commute` preservation,
-   `StageOneArtifact`, and repaired two-mark execution receipt over `TheAleph.live`.
-
-## Claim Hygiene summary
-
-1. **Supports:** Conditional deductions over Lean 4.33.0 showing one `ne_of_status`
-   engine, one `no_decoder` schema, one strictly-dropping `Budget` bound, and one
-   panel-relative `Warrant` unify the cited U1, U0, CW-shape, and `TheAleph` theorems
-   on their declared `Terms` with zero `sorry` and zero `Classical.choice`.
-2. **Does not support:** Claims about real-world physics, LLMs, social institutions,
-   unconditional uniqueness across arbitrary unpriced foundations, or automated closure
-   of the open origin of `need`.
-3. **Narrowest defensible claim:** Given Lean 4.33.0 core `Terms` and the imported
-   upstream modules, all declarations in this module elaborate under `-DwarningAsError=true`
-   with axioms confined to at most `{propext, Quot.sound}`.
-4. **Next test:** Implement the Stage 2 Rust ledger-of-kernels verifier over JSON
-   receipts and connect `DistinctionKernel` directly to `CosmosLadder` inside `aleph_001.lean`.
+The relation, source occurrence, finite listing, distinction criterion and update are
+supplied in the respective statements. The two-mark case runs the feature-and-ledger
+learner. Context and endorsement results retain their independent warrant premises.
 -/
 
-namespace AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel
+namespace Aleph.DistinctionTransports
 
 open WitnessedDifference.PointingFloor
-open WitnessedDifference.PointedInitiality
+open Aleph.PointedRelations
 open WitnessedDifference.Beginning
-open AnomalonCosmos.TheAleph
-open AnomalonCosmos.TheAleph.Aleph
+open Aleph.LearnerRun
+open Aleph.SeparatingLessons (Terms)
+open Aleph.PoolRefusal (PoolAleph)
+open Aleph.PoolRefusal.Aleph (retain addStructure)
 
 /-! ## 1. The six kernel declarations -/
 
@@ -178,7 +123,7 @@ theorem coat4_inputs_ne_of_observed_difference {X V : Type}
     (different : v₁ ≠ v₂) : x ≠ y :=
   Eschaton.Observation.inputs_ne_of_observed_difference (Observe := Observe) single hx hy different
 
-/-- Coat 5 (`TheAleph.Collision` endpoints differ whenever their needs differ). -/
+/-- Coat 5 (`Aleph.Obstruction.O` endpoints differ whenever their needs differ). -/
 theorem coat5_collision_ends_distinct {H R A : Type}
     {report : H → R} {need : H → A} {a b : H}
     (_hc : Collision report need a b) (hne : need a ≠ need b) : a ≠ b :=
@@ -198,7 +143,7 @@ theorem no_decoder {X : Sort u} {P : Sort v} {V : Sort w}
     ¬ ∃ decode : P → V, ∀ z, decode (encode z) = readout z :=
   Eschaton.Kernel.no_decoder encode readout same different
 
-/-- Instantiation 1 (`TheAleph.Collision`): a report colliding across unequal needs
+/-- Instantiation 1 (`Aleph.Obstruction.O`): a report colliding across unequal needs
 blocks any deterministic decoder from report to need. -/
 theorem no_decoder_aleph_collision {H R A : Type}
     (report : H → R) (need : H → A) {a b : H}
@@ -306,27 +251,27 @@ theorem Budget.prefix_bound (budget cost : Nat → Nat) (L : Nat)
     rw [spentPrefix, hre]
     exact Nat.le_trans hsum hp
 
-/-- Instantiation onto `TheAleph.live_potential`: ledger length plus remaining active
-obstructions is bounded by initial bare obstructions over `W`. -/
+/-- Instantiation onto `LearnerRun.live_potential`: ledger length plus remaining active
+obstructions is bounded by the number of obstructions in `initialState` over `W`. -/
 theorem budget_inst_aleph_live {H A : Type} [DecidableEq A]
     (T : Terms H A) (W : List H) (es : List (H × H))
     (hes : ∀ e ∈ es, e.1 ∈ W ∧ e.2 ∈ W) :
-    (live T bare es).ledger.length + obstructions T W (live T bare es) ≤
-      obstructions T W bare := by
-  have h := live_potential T W es hes bare
-  simpa [bare] using h
+    (live T initialState es).ledger.length + obstructions T W (live T initialState es) ≤
+      obstructions T W initialState := by
+  have h := live_potential T W es hes initialState
+  simpa [initialState] using h
 
 /-- Instantiation onto `TheAleph.poolLive`: pool ledger length is bounded by `pool.length`. -/
 theorem budget_inst_aleph_poolLive {H A : Type} [DecidableEq H] [DecidableEq A]
     (need : H → A) (pool : List (H → Bool)) (es : List (H × H)) :
-    (poolLive need pool PoolAleph.start es).self.ledger.length ≤ pool.length :=
+    (poolLive need pool initialPool es).self.ledger.length ≤ pool.length :=
   poolLive_ledger_le_pool need pool es
 
-/-- Repaired `CosmosV2.Run` budget over canonical `TheAleph.live` (zero duplicate
+/-- Repaired `CosmosV2.Run` budget over canonical `LearnerRun.live` (zero duplicate
 `Learner`/`pairsWith`/`filter_length_lt` machinery). -/
 structure CosmosRun (H : Type) where
   wrongs : Nat
-  state : Aleph H
+  state : _root_.Aleph.PoolRefusal.Aleph H
 
 /-- Step `CosmosRun` using canonical `TheAleph.Mistake` and `TheAleph.learn`. -/
 def cosmosRunStep {H A : Type} [DecidableEq A] (need : H → A)
@@ -370,17 +315,17 @@ theorem cosmosRun_budget_from {H A : Type} [DecidableEq A]
     have hrest := ih (cosmosRunStep need r d) (fun e he => hW e (List.Mem.tail d he))
     exact Nat.le_trans hrest hstep
 
-/-- Repaired `CosmosV2.budget_run` (fixing `Nat.zero_add`) starting from `bare H`. -/
+/-- Repaired `CosmosV2.budget_run` (fixing `Nat.zero_add`) starting from `initialState H`. -/
 def runCosmos {H A : Type} [DecidableEq A] (need : H → A) (es : List (H × H)) : CosmosRun H :=
-  es.foldl (cosmosRunStep need) ⟨0, bare⟩
+  es.foldl (cosmosRunStep need) ⟨0, initialState⟩
 
 theorem budget_inst_cosmosv2_run {H A : Type} [DecidableEq A]
     (need : H → A) (es : List (H × H)) (W : List H)
     (hW : ∀ e ∈ es, e.1 ∈ W ∧ e.2 ∈ W) :
     (runCosmos need es).wrongs +
         obstructions (Terms.byNeed need) W (runCosmos need es).state ≤
-      obstructions (Terms.byNeed need) W bare := by
-  have h := cosmosRun_budget_from need ⟨0, bare⟩ W es hW
+      obstructions (Terms.byNeed need) W initialState := by
+  have h := cosmosRun_budget_from need ⟨0, initialState⟩ W es hW
   simpa [runCosmos, Nat.zero_add] using h
 
 /-! ### Generic Panel Equivalence & `Warrant` (bridging `NoOutside`) -/
@@ -861,7 +806,7 @@ theorem run_updates_commute {X A M : Type} (step : X → A → X)
     rw [ih (step x a), commutes]
 
 /-- Compilation bundle uniting one encounter stream, a compile-time `Budget` upper
-bound, and deterministic replay over `TheAleph.live`. -/
+bound, and deterministic replay over `LearnerRun.live`. -/
 structure StageOneArtifact (H A : Type) [DecidableEq A] where
   need : H → A
   listing : List H
@@ -874,14 +819,14 @@ theorem StageOneArtifact.certified {H A : Type} [DecidableEq A]
     (art : StageOneArtifact H A) :
     ((runCosmos art.need art.events).wrongs +
         obstructions (Terms.byNeed art.need) art.listing (runCosmos art.need art.events).state ≤
-      obstructions (Terms.byNeed art.need) art.listing bare) ∧
-    (∀ σ : Aleph H, ∀ e : H × H,
+      obstructions (Terms.byNeed art.need) art.listing initialState) ∧
+    (∀ σ : _root_.Aleph.PoolRefusal.Aleph H, ∀ e : H × H,
       (learn (Terms.byNeed art.need) σ e = σ) ∨
       (∃ f, learn (Terms.byNeed art.need) σ e = retain e (addStructure f σ))) :=
   ⟨budget_inst_cosmosv2_run art.need art.events art.listing art.inListing,
    fun σ e => (learn_two_rules (Terms.byNeed art.need) σ e).elim Or.inl (fun h => Or.inr ⟨_, h.2.1⟩)⟩
 
-/-- Repaired two-mark Stage 1 receipt executed directly over `TheAleph.live` and
+/-- Repaired two-mark Stage 1 receipt executed directly over `LearnerRun.live` and
 `runCosmos` (without duplicating `Learner`). -/
 def evTwoMarks : List (Bool × Bool) := [(false, true), (true, false), (false, false)]
 
@@ -889,103 +834,11 @@ theorem receipt_two_marks_repaired :
     (runCosmos id evTwoMarks).wrongs = 1 ∧
       (runCosmos id evTwoMarks).state.features.length = 1 ∧
       obstructions (Terms.byNeed id) [false, true] (runCosmos id evTwoMarks).state = 0 ∧
-      obstructions (Terms.byNeed id) [false, true] bare = 2 := by
+      obstructions (Terms.byNeed id) [false, true] initialState = 2 := by
   decide
 
 end CompilationBridge
 
-end AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel
+#print axioms receipt_two_marks_repaired
 
-/-! ## 6. Exhaustive `#print axioms` ledger (verified 0 `sorryAx`, 0 `Classical.choice`) -/
-
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.Occ
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.Occ.rel
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.Occ.isEnd
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.Occ.one
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.Occ.one_eq_beginning
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.support_can_fail_witness
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.oneOcc_initial_hom
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.oneOcc_ne_forced
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.oneOcc_embeds
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.oneOcc_bill_leaves_open
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.oneOcc_collapse_makes_loop
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.Positive
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.Refusal
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.ne_of_status
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.coat1_irrefl_witness_ne
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.coat2_ne_of_local_refusal
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.coat3_distinctIfNoSelfMark
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.coat4_inputs_ne_of_observed_difference
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.coat5_collision_ends_distinct
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.coat6_imp_a_d
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.no_decoder
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.no_decoder_aleph_collision
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.no_decoder_evidence_erasure
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.no_decoder_u0_endorsement
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.no_decoder_u1_sender_contact
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.no_decoder_hidden_bit_swap
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.no_decoder_code_collision
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.no_decoder_postprocessing
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.Budget
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.Budget.oneway_of_raise
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.spentPrefix
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.Budget.prefix_bound
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.budget_inst_aleph_live
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.budget_inst_aleph_poolLive
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.CosmosRun
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.cosmosRunStep
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.cosmosRunStep_potential
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.cosmosRun_budget_from
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.runCosmos
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.budget_inst_cosmosv2_run
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.PanelEquivGen
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.panelEquivGen_equiv
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.Warrant
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.warrant_refuted_by_outside_column
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.noOutside_warrant_bridge
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.Setting
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.PredW
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.PredC
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.PredD
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.PredE
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.PredA
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.PredBs
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.PredBc
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.A_implies_W
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.A_implies_D
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.one_point_refutes_W_E_vs_A_D
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.A_does_not_imply_Bs
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.A_does_not_imply_Bc
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.cotrans_automatic_on_two
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.LocatedDec
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.located_p_decides
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.em_of_uniform_located_realization
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.warrant_u1_contact_fiber
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.warrant_u1_compiled_regime_fiber
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.EndorsementEvent
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.advanceRecord
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.keepId
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.EndorsementMemory
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.retainRecord
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.acceptsMemory
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.acceptsMemory_iff_allowed
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.updateMemory
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.retainRecord_advance
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.bothStandMemory
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.bothStandMemory_retainRecord
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.endorsement_run_updates_commute
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.equal_retain_preserves_future
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.warrant_u0_record_fiber
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.u0_stance_panel_loses_citation
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.MandateRecord
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.mandateValid
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.relative_non_identification
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.warrant_cw_institution_fiber
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.cw_unpinned_panel_loses_tip
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.one_warrant_three_witnesses
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.runWord
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.run_updates_commute
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.StageOneArtifact
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.StageOneArtifact.certified
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.evTwoMarks
-#print axioms AnomalonCosmos.TheLibraryOfBabel.DistinctionKernel.receipt_two_marks_repaired
+end Aleph.DistinctionTransports
