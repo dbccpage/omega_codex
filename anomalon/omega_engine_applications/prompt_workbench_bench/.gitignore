@@ -1,0 +1,13 @@
+__pycache__/
+test-scratch/
+runs/
+
+# Expanded v7 capsules remain local; verified ZIPs and summaries are committed.
+/evidence/v7/label-pilot-0/
+/evidence/v7/label-corrected-pilot-0/
+/evidence/v7/margin-pilot-0/
+/evidence/v7/deadline-pilot-0/
+/evidence/v7/deadline-pilot-1/
+/evidence/v7/deadline-pilot-2/
+/evidence/v7/holdout-main/
+/evidence/v7/holdout-retry/

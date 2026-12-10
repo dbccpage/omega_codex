@@ -1,0 +1,64 @@
+# Product frame. AuthorityEffect: None.
+schema_id: omega.wdp_products.frame.v1
+product_id: P3
+name: Transferable guard library
+one_line: Withdrawn. omega_wdp has no guard_transfer owner, so this folder is not an offered product.
+stage: withdrawn
+authority_effect: None
+depends_on:
+- KERNEL
+mechanisms:
+- wdp_id: WDP-CHS-P19
+  role: optional actions and restrictive guards on changed tasks
+- wdp_id: WDP-CH11-P01
+  role: witness-rank invariance across presentations
+- wdp_id: WDP-CH11-O01
+  role: explicit observer descent on a finite inclusion site
+- wdp_id: GEN-WDP-48
+  role: Appendix Q results leave the canonical claim rows unchanged
+wdp_sections:
+- heading: '## Chapter 11 — Intersubjective presentation, descent, and redundancy'
+- heading: '### Q.3 Conservative accumulation'
+- heading: '### Q.4 Amortization on a declared workload'
+- heading: '### Q.5 Evidence, reuse and remaining obligations'
+- heading: '### Q.6 A checked finite example across two representation changes'
+- heading: '### S.7 Optional actions and restrictive guards'
+reference_code:
+- path: antibody_transfer/checker.py
+  symbol: transfer
+  role: sound transfer check
+- path: antibody_transfer/checker.py
+  symbol: cost
+  role: accounted cost
+- path: antibody_transfer/checker.py
+  symbol: verify
+  role: independent replay
+contracts_module: omega_engine_applications.wdp_products.p3_guard_transfer.contracts
+buyer:
+- Teams running large candidate-generation pipelines with an expensive verifier
+wedge: Say in exact arithmetic when a guard pays for itself on a declared workload, and refuse transfer
+  when soundness fails.
+defensibility: The saving formula of Q.4 is exact and checkable, so a guard's value is not a benchmark
+  claim.
+risks:
+- Workloads may change faster than hit rates can be measured.
+- Sound transfer may hold only across narrow representation changes.
+kill_conditions:
+- On pilot workloads no guard reaches strict benefit.
+- Transfer soundness fails for the representation changes buyers care about.
+fences:
+- wdp_id: WDP-CH00-N03
+  text: No proof, test run, receipt or dashboard is operational authority.
+- wdp_id: WDP-CH15-N01
+  text: The product assigns no authorization and changes no jurisdiction.
+- text: Q.4 is a conditional calculation on declared counts, not a measured hit rate or performance claim.
+- text: Source soundness alone is insufficient; each transfer needs its own check or an adapter audit
+    covering every rule (Q.3).
+open_obligations: []
+review_corrections:
+- Source review is model-written; its per-claim summaries were not verified against the proofs.
+- The review lists CH11-O01 as an obligation; in the manuscript WDP-CH11-O01 is labelled a finite proposition
+  (explicit observer descent).
+next_steps:
+- Implement GuardTransferChecker over antibody_transfer.transfer and cost.
+- Reproduce the Q.4 worked example (13 hits for strict benefit) in a test.

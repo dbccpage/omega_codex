@@ -1,0 +1,218 @@
+{
+  "authority_effect": "None",
+  "chain": {
+    "detail": null,
+    "scope": "log segments from genesis against the retained head pin",
+    "status": "COMPLETE"
+  },
+  "executed_sha256": "sha256:3575e3c3e12c7c79116a44d5b68e1a4613216969a0081c6cd7640bbb504bdea2",
+  "failed": 0,
+  "incomplete": 0,
+  "log_run": "host-log",
+  "mode": "HISTORICAL",
+  "records": [
+    {
+      "axes": {
+        "answer_validation": {
+          "detail": "VERIFIED",
+          "scope": "verify_certificate_json (omega_wdp) on a solve's recorded certificate",
+          "status": "VERIFIED"
+        },
+        "attestation": {
+          "detail": null,
+          "scope": "attestation.v1 sidecar bytes against the record's digests",
+          "status": "MATCH"
+        },
+        "chain_membership": {
+          "detail": null,
+          "scope": "record custody digest named in the log",
+          "status": "PRESENT"
+        },
+        "manifest": {
+          "detail": null,
+          "scope": "evidence manifest bytes against the record; statuses copied",
+          "status": "MATCH"
+        },
+        "proof_status": {
+          "detail": null,
+          "scope": "lean and correspondence statuses as the manifest states them",
+          "status": "COPIED"
+        },
+        "record_envelope": {
+          "detail": null,
+          "scope": "ENV-01 signature and record shape",
+          "status": "VERIFIED"
+        },
+        "replay": {
+          "detail": "recorded binary sha256:3575e3c3e12c7c79116a44d5b68e1a4613216969a0081c6cd7640bbb504bdea2, executed sha256:3575e3c3e12c7c79116a44d5b68e1a4613216969a0081c6cd7640bbb504bdea2",
+          "scope": "HISTORICAL: the recorded binary on the recorded command",
+          "status": "AGREES"
+        },
+        "replay_material": {
+          "detail": null,
+          "scope": "replay store bytes rehashed; stored output consistent with the record",
+          "status": "RETAINED"
+        }
+      },
+      "operation": "observation-cost/solve",
+      "outcome_kind": "resolved",
+      "proof_status": [
+        {
+          "correspondence": "PASSED",
+          "id": "T0",
+          "lean": "PASSED"
+        },
+        {
+          "correspondence": "PASSED",
+          "id": "T1",
+          "lean": "PASSED"
+        },
+        {
+          "correspondence": "PASSED",
+          "id": "T2",
+          "lean": "PASSED"
+        },
+        {
+          "correspondence": "PASSED",
+          "id": "T3",
+          "lean": "PASSED"
+        },
+        {
+          "correspondence": "PASSED",
+          "id": "T4",
+          "lean": "PASSED"
+        },
+        {
+          "correspondence": "PASSED",
+          "id": "T5",
+          "lean": "PASSED"
+        },
+        {
+          "correspondence": "PASSED",
+          "id": "T6",
+          "lean": "PASSED"
+        },
+        {
+          "correspondence": "PASSED",
+          "id": "T7",
+          "lean": "PASSED"
+        },
+        {
+          "correspondence": "PASSED",
+          "id": "EXE",
+          "lean": "PASSED"
+        }
+      ],
+      "record_custody": "sha256:b0e18220ff3faa8b225934dd7a3e1a022cd7f85cad611c0c75ae57c11d1bbcb3",
+      "recorded_executable_sha256": "sha256:3575e3c3e12c7c79116a44d5b68e1a4613216969a0081c6cd7640bbb504bdea2",
+      "run_id": "run-326a3c56dc5952af5ebfe64f"
+    },
+    {
+      "axes": {
+        "answer_validation": {
+          "detail": "a verify outcome is itself a verdict",
+          "scope": "verify_certificate_json (omega_wdp) on a solve's recorded certificate",
+          "status": "NOT_APPLICABLE"
+        },
+        "attestation": {
+          "detail": null,
+          "scope": "attestation.v1 sidecar bytes against the record's digests",
+          "status": "MATCH"
+        },
+        "chain_membership": {
+          "detail": null,
+          "scope": "record custody digest named in the log",
+          "status": "PRESENT"
+        },
+        "manifest": {
+          "detail": null,
+          "scope": "evidence manifest bytes against the record; statuses copied",
+          "status": "MATCH"
+        },
+        "proof_status": {
+          "detail": null,
+          "scope": "lean and correspondence statuses as the manifest states them",
+          "status": "COPIED"
+        },
+        "record_envelope": {
+          "detail": null,
+          "scope": "ENV-01 signature and record shape",
+          "status": "VERIFIED"
+        },
+        "replay": {
+          "detail": "recorded binary sha256:3575e3c3e12c7c79116a44d5b68e1a4613216969a0081c6cd7640bbb504bdea2, executed sha256:3575e3c3e12c7c79116a44d5b68e1a4613216969a0081c6cd7640bbb504bdea2",
+          "scope": "HISTORICAL: the recorded binary on the recorded command",
+          "status": "AGREES"
+        },
+        "replay_material": {
+          "detail": null,
+          "scope": "replay store bytes rehashed; stored output consistent with the record",
+          "status": "RETAINED"
+        }
+      },
+      "operation": "observation-cost/verify",
+      "outcome_kind": "resolved",
+      "proof_status": [
+        {
+          "correspondence": "PASSED",
+          "id": "T0",
+          "lean": "PASSED"
+        },
+        {
+          "correspondence": "PASSED",
+          "id": "T1",
+          "lean": "PASSED"
+        },
+        {
+          "correspondence": "PASSED",
+          "id": "T2",
+          "lean": "PASSED"
+        },
+        {
+          "correspondence": "PASSED",
+          "id": "T3",
+          "lean": "PASSED"
+        },
+        {
+          "correspondence": "PASSED",
+          "id": "T4",
+          "lean": "PASSED"
+        },
+        {
+          "correspondence": "PASSED",
+          "id": "T5",
+          "lean": "PASSED"
+        },
+        {
+          "correspondence": "PASSED",
+          "id": "T6",
+          "lean": "PASSED"
+        },
+        {
+          "correspondence": "PASSED",
+          "id": "T7",
+          "lean": "PASSED"
+        },
+        {
+          "correspondence": "PASSED",
+          "id": "EXE",
+          "lean": "PASSED"
+        }
+      ],
+      "record_custody": "sha256:972b9726114e00350e32dfda076ffbf5ec429105b25ee8e580066f9c19c448dc",
+      "recorded_executable_sha256": "sha256:3575e3c3e12c7c79116a44d5b68e1a4613216969a0081c6cd7640bbb504bdea2",
+      "run_id": "run-402d2457e2b1081d67c3eab9"
+    }
+  ],
+  "rollouts": {
+    "detail": "the bundle records no live rollout",
+    "scope": "rollouts.json: provider, endpoint, quantization, live",
+    "status": "ABSENT"
+  },
+  "schema": "omega.context_verify_report.v1",
+  "verifier": {
+    "executable_sha256": "sha256:428f3ef4080d3829b0dc8cfbc3777c3c9d2163801d77d14ca9ed3840828c14c8",
+    "name": "omega_context_verify",
+    "version": "0.1.0"
+  }
+}
