@@ -18,7 +18,7 @@ class StandalonePackages(unittest.TestCase):
         )
         paths = [
             parity.HERE / "documentation/mub6/artifacts/quadratic_lift_coefficients_20261011.jsonl",
-            parity.CODE / "src/dita_witness.rs",
+            parity.CODE / "rust/dita_witness.rs",
             parity.CODE / "tests/fixtures/cube_fibers_lean.tsv",
             audit_axioms,
             parity.HERE / "archive/source_manifest.tsv",

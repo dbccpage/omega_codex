@@ -87,7 +87,7 @@ Jeremy H. Carroll supplied *Two pairs of phase regions* in this thread on 4 Dece
 
 ## 5. Trailing-year literature copies (2025-12-08 through 2026-12-08)
 
-All 18 PDFs in [literature/](literature/) and the companion license file under [documentation/literature/2025-12-08_to_2026-12-08/](documentation/literature/2025-12-08_to_2026-12-08/) are reproduced unmodified from their declared release editions and indexed in [literature_year_2025-12-08_to_2026-12-08.md](docs/literature_year_2025-12-08_to_2026-12-08.md). Published claims that \(N(6)=3\) remain cited literature only and do not discharge open zero-import DAG obligations.
+All 18 PDFs in [literature/](literature/) and the companion license file under [documentation/literature/2025-12-08_to_2026-12-08/](documentation/literature/2025-12-08_to_2026-12-08/) are reproduced unmodified from their declared release editions and indexed in [literature_year_2025-12-08_to_2026-12-08.md](documentation/literature_year_2025-12-08_to_2026-12-08.md). Published claims that \(N(6)=3\) remain cited literature only and do not discharge open zero-import DAG obligations.
 
 | Stored file (`literature/`) | Author(s), title, and version | Record | License | SHA-256 |
 | --- | --- | --- | --- | --- |

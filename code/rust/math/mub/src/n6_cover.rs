@@ -42,7 +42,12 @@ mod source_audit_tests {
 
     #[test]
     fn zero_float_and_zero_unix_tokens_in_crate_sources() {
-        let src_dir = PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("src");
+        let manifest_dir = PathBuf::from(env!("CARGO_MANIFEST_DIR"));
+        let src_dir = ["src", "rust"]
+            .into_iter()
+            .map(|name| manifest_dir.join(name))
+            .find(|dir| dir.join("n6_cover.rs").is_file())
+            .expect("cover source directory");
         let tok_a = concat!("f", "32");
         let tok_b = concat!("f", "64");
         let tok_c = concat!("as f", "32");
