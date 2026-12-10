@@ -4,7 +4,7 @@ atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/lean4/ListedHistorySum
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/lean4/PreGenesisOwe05Bridge.lean	atlas	R0	aleph:sec_0A	LESSON_ONLY	Aleph.ANA000.«000.PreGen»		crosswalk names this id; module restates aleph_001, not this file body
 atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/lakefile.lean	atlas	R1		SCAFFOLD			DAG lifecycle scaffold
 atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/MirrorWitnessTransport.lean	atlas	R1		PENDING			source file is on disk; no per-file restatement in Aleph
-atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/SnArithmetic.lean	atlas	R1	aleph:sec_3A	LESSON_ONLY	Aleph.ANA001.FourTerms		crosswalk names this id; module restates aleph_001, not this file body
+atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/SnArithmetic.lean	atlas	R1	aleph:sec_3A	LESSON_ONLY	Aleph.ANA001.«007.FourTerms»		crosswalk names this id; module restates aleph_001, not this file body
 atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/SnCarrier.lean	atlas	R1		PENDING			source file is on disk; no per-file restatement in Aleph
 atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/SnOffImage.lean	atlas	R1		PENDING			source file is on disk; no per-file restatement in Aleph
 atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/SnSyntax.lean	atlas	R1		PENDING			source file is on disk; no per-file restatement in Aleph
@@ -780,7 +780,7 @@ fm/lean/AnomalonCosmos/U1/BypassContact.lean	U1	R3		PENDING			source file is on 
 fm/lean/AnomalonCosmos/U1/ColumnInstallation.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U1/ComputationDescent.lean	U1	R1		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U1/ContactHandoff.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
-fm/lean/AnomalonCosmos/U1/ContextProgram.lean	U1	R3	aleph:sec_3A	LESSON_ONLY	Aleph.ANA001.FourTerms		crosswalk names this id; module restates aleph_001, not this file body
+fm/lean/AnomalonCosmos/U1/ContextProgram.lean	U1	R3	aleph:sec_3A	LESSON_ONLY	Aleph.ANA001.«007.FourTerms»		crosswalk names this id; module restates aleph_001, not this file body
 fm/lean/AnomalonCosmos/U1/ContextReadings.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U1/DerivationBasic.lean	U1	R0		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U1/DiffInterface.lean	U1	R0		PENDING			source file is on disk; no per-file restatement in Aleph
