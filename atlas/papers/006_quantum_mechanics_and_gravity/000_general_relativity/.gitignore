@@ -1,0 +1,6 @@
+/.venv/
+/lean4/.lake/
+/rust/target/
+__pycache__/
+.pytest_cache/
+.pytest_tmp/

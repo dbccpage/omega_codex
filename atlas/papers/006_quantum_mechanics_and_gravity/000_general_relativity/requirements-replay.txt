@@ -1,0 +1,10 @@
+# Tested standalone replay environment, Python 3.12
+numpy==2.4.2
+scipy==1.17.0
+sympy==1.13.1
+mpmath==1.3.0
+pytest==8.3.5
+iniconfig==2.1.0
+packaging==26.0
+pluggy==1.5.0
+colorama==0.4.6 ; sys_platform == "win32"

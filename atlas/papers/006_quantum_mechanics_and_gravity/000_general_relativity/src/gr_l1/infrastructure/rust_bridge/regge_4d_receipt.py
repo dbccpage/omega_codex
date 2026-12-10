@@ -20,6 +20,7 @@ from gr_l1.domain.geometry.simplex import cayley_menger_volume_sq
 from gr_l1.domain.ports import OrthogonalPentatopeCheck, Regge4DReceipt
 from gr_l1.domain.result import DomainError, Err, Ok, Result
 
+_PAPER_RUST = Path(__file__).resolve().parents[4] / "rust"
 _TEAMWORK_TMP_ANCHOR = Path(
     r"C:\Users\a343o\.gemini\antigravity\scratch\teamwork_tmp"
 )
@@ -65,22 +66,22 @@ def find_repo_root(start: Path | None = None) -> Path | None:
 
 
 def default_cargo_manifest_path(repo_root: Path | None = None) -> Path | None:
-    """Return path to code/rust/Cargo.toml if discoverable."""
-    root = find_repo_root() if repo_root is None else repo_root
-    if root is None:
-        return None
-    manifest = root / "code" / "rust" / "Cargo.toml"
+    """Return the bundled workspace by default, or a specified repository workspace."""
+    workspace = _PAPER_RUST if repo_root is None else repo_root / "code" / "rust"
+    manifest = workspace / "Cargo.toml"
     return manifest if manifest.is_file() else None
+
+
+def _workspace_binary(workspace: Path, binary_name: str) -> Path | None:
+    exe_name = f"{binary_name}.exe" if os.name == "nt" else binary_name
+    binary = (workspace / "target" / "debug" / exe_name).resolve()
+    return binary if binary.is_relative_to(workspace.resolve()) and binary.is_file() else None
 
 
 def resolve_rust_binary(binary_name: str, repo_root: Path | None = None) -> Path | None:
     """Locate a checkout-local opt-in binary without attesting its build provenance."""
     root = find_repo_root() if repo_root is None else repo_root
-    if root is None:
-        return None
-    exe_name = f"{binary_name}.exe" if os.name == "nt" else binary_name
-    direct = (root / "code" / "rust" / "target" / "debug" / exe_name).resolve()
-    return direct if direct.is_relative_to(root.resolve()) and direct.is_file() else None
+    return None if root is None else _workspace_binary(root / "code" / "rust", binary_name)
 
 
 def resolve_isolated_temp_dir(
@@ -317,33 +318,8 @@ def parse_and_verify_regge_4d_json(
 
 
 def default_regge_4d_receipt_path() -> Path:
-    """Locate code/rust/sciences/physics/.../regge_4d_receipt.json."""
-    rel_candidates = (
-        Path("code")
-        / "rust"
-        / "sciences"
-        / "physics"
-        / "relativity"
-        / "general_relativity"
-        / "fixtures"
-        / "regge_4d_receipt.json",
-        Path("code")
-        / "rust"
-        / "src"
-        / "sciences"
-        / "physics"
-        / "relativity"
-        / "general_relativity"
-        / "fixtures"
-        / "regge_4d_receipt.json",
-    )
-    resolved = Path(__file__).resolve()
-    for parent in resolved.parents:
-        for rel_fixture in rel_candidates:
-            candidate = parent / rel_fixture
-            if candidate.is_file():
-                return candidate
-    return resolved.parents[8] / rel_candidates[0]
+    """Return the exact fixture shipped with the paper."""
+    return _PAPER_RUST / "fixtures" / "regge_4d_receipt.json"
 
 
 def load_and_verify_regge_4d_receipt(
@@ -365,15 +341,10 @@ def _resolve_regge_4d_command(
     prefer_prebuilt: bool,
     allow_cargo_run: bool,
 ) -> Result[tuple[list[str], Path, str], DomainError]:
-    root = cargo_manifest.resolve().parents[2] if cargo_manifest is not None else find_repo_root()
-    if root is None:
-        return Err(
-            DomainError("MISSING_CARGO_MANIFEST", "Could not locate code/rust/Cargo.toml"),
-            refusal=True,
-        )
-    manifest = (root / "code" / "rust" / "Cargo.toml") if cargo_manifest is None else cargo_manifest
+    manifest = (_PAPER_RUST / "Cargo.toml") if cargo_manifest is None else cargo_manifest.resolve()
+    root = manifest.parent
     if prefer_prebuilt:
-        binary = resolve_rust_binary("regge_4d", repo_root=root)
+        binary = _workspace_binary(root, "regge_4d")
         if binary is not None:
             return Ok(([str(binary)], root, "prebuilt_bin"))
     if not allow_cargo_run:
@@ -424,7 +395,7 @@ def run_live_regge_4d_receipt(
         proc = subprocess.run(
             cmd,
             cwd=str(root),
-            env=build_rust_clean_env(temp_dir=temp_dir, repo_root=root),
+            env=build_rust_clean_env(temp_dir=temp_dir or root / ".pytest_tmp" / "regge_4d"),
             stdin=subprocess.DEVNULL,
             capture_output=True,
             text=True,

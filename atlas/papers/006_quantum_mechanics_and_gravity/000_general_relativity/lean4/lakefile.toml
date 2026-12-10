@@ -66,3 +66,7 @@ srcDir = "."
 [[lean_lib]]
 name = "TopDimensionVanishing"
 srcDir = "."
+
+[[lean_lib]]
+name = "Monograph"
+globs = ["Monograph", "Monograph.+", "WitnessedDifference.+", "Reasoning.+"]
