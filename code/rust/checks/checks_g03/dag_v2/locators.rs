@@ -526,7 +526,7 @@ pub fn verify_lean_locator(
     }
     let expected_closure = compute_lean_closure(reader, memo, relocations, &scoped_sources, module, file);
     for (name, source) in &scoped_sources {
-        if !expected_closure.iter().any(|path| path == lean_source_path(relocations, source)) {
+        if expected_closure.get(name).map(String::as_str) != Some(lean_source_path(relocations, source)) {
             failures.push(format!("{context}: scoped source {source} is not imported as {name}"));
         }
     }
@@ -534,14 +534,14 @@ pub fn verify_lean_locator(
     if recorded.len() != closure.len() {
         failures.push(format!("{context}: Lean receipt '{rec_rel}' repeats a relocated import"));
     }
-    for exp_rel in &expected_closure {
-        if !recorded.contains(exp_rel.as_str()) {
+    let expected_set: BTreeSet<&str> = expected_closure.values().map(String::as_str).collect();
+    for exp_rel in &expected_set {
+        if !recorded.contains(exp_rel) {
             failures.push(format!(
                 "{context}: Lean receipt '{rec_rel}' import_closure omits transitive import '{exp_rel}'"
             ));
         }
     }
-    let expected_set: BTreeSet<&str> = expected_closure.iter().map(String::as_str).collect();
     for k in recorded {
         if !expected_set.contains(k) {
             failures.push(format!(
@@ -642,7 +642,7 @@ fn compute_lean_closure(
     scoped_sources: &BTreeMap<String, String>,
     root_module: &str,
     root_file: &str,
-) -> Vec<String> {
+) -> BTreeMap<String, String> {
     let module_file = |name: &str| codex_check_common::lean_module_components(name)
         .map(|parts| format!("{}.lean", parts.join("/")))
         .unwrap_or_else(|| format!("{}.lean", name.replace('.', "/")));
@@ -650,7 +650,7 @@ fn compute_lean_closure(
     let package_dir = root_file.strip_suffix(&module_path);
     let mut seen = BTreeSet::from([root_module.to_string()]);
     let mut stack = vec![(root_module.to_string(), Some(root_file.to_string()))];
-    let mut out = Vec::new();
+    let mut out = BTreeMap::new();
     while let Some((m, explicit_rel)) = stack.pop() {
         let rel = explicit_rel.unwrap_or_else(|| {
             if let Some(path) = scoped_sources.get(&m) {
@@ -669,7 +669,7 @@ fn compute_lean_closure(
             continue;
         }
         if m != root_module {
-            out.push(rel.to_owned());
+            out.insert(m.clone(), rel.to_owned());
         }
         for imp in memo.lean_imports_for(reader, rel) {
             if seen.insert(imp.clone()) {
@@ -677,7 +677,6 @@ fn compute_lean_closure(
             }
         }
     }
-    out.sort();
     out
 }
 
