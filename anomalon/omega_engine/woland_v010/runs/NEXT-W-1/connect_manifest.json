@@ -1,0 +1,374 @@
+{
+  "version": "v010",
+  "profile": "offline",
+  "sources": {
+    "v001": {
+      "revision": "9e03f5c3cdef0d5191edcbe3ee17a4a6f7f5e20e",
+      "sha256": "55e27f767447666de727408a4b8d4d48465f82f3ff0b11d3b5f2155285a9e31a"
+    },
+    "v009": {
+      "revision": "77709e76717c9a5d6a505ad26961be0cebd8bd34",
+      "sha256": "b2a384bef9042e038714c666608d023c38f4b736993a97428a316208b002ce1c"
+    },
+    "v010": {
+      "revision": "8dcea4d2f8c710df8da1eae6fb74b610890c3bd1",
+      "sha256": "97f5999faa0e7643768eb0315266723796551799f95e1446de650478d1fe5f76"
+    }
+  },
+  "calls": [
+    {
+      "label": "older_command",
+      "version": "v009",
+      "input_sha256": "0ba0149ca14b3f38601a6f4bdd73cd2293f0482af424172124e807633541abf6",
+      "reply_id": "op_5e782a5995f9d7f35389abcd78cf1f5a01b99c3ad7987710ac85dc968c83ede4",
+      "exit": 1,
+      "payload": {
+        "authorized_by": null,
+        "error": "unknown command: collapse",
+        "ok": false,
+        "row": null
+      }
+    },
+    {
+      "label": "single",
+      "version": "v010",
+      "input_sha256": "0ba0149ca14b3f38601a6f4bdd73cd2293f0482af424172124e807633541abf6",
+      "reply_id": "op_f54d58d78c0effcd177ff3b749e94168b5f66df8e3125b73709810748bc93123",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "labels": [
+            "A"
+          ]
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "identical",
+      "version": "v010",
+      "input_sha256": "682e202e1fcd5edf91c2012cab3839e4803d21a3851e837ed4c8863b0019d285",
+      "reply_id": "op_f54d58d78c0effcd177ff3b749e94168b5f66df8e3125b73709810748bc93123",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "labels": [
+            "A"
+          ]
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "triple",
+      "version": "v010",
+      "input_sha256": "001d423c9b3ec64ea97364559403eea845eb7d1b9cdb069d8b0b66c82c0054de",
+      "reply_id": "op_f54d58d78c0effcd177ff3b749e94168b5f66df8e3125b73709810748bc93123",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "labels": [
+            "A"
+          ]
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "prefix_run",
+      "version": "v010",
+      "input_sha256": "df4b084cc69aa6d00745da3ede89f60f686b164203664bad65450610328bc99b",
+      "reply_id": "op_a8a2da1bd58c1f99c5a4347ecab190a9f90631743e89d9dbcc8d429fbe34f8a8",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "labels": [
+            "A",
+            "B"
+          ]
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "distinct",
+      "version": "v010",
+      "input_sha256": "f64a674c45b7ee76d012ae4f8a6524037d3825cbd9ab6327a5ad4c6e5e2ccb38",
+      "reply_id": "op_a8a2da1bd58c1f99c5a4347ecab190a9f90631743e89d9dbcc8d429fbe34f8a8",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "labels": [
+            "A",
+            "B"
+          ]
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "separated",
+      "version": "v010",
+      "input_sha256": "88d5edd2f24c3f7a9bf685827f26be8994f0cfd968ffa09ca72ec8f918098f35",
+      "reply_id": "op_80f82b2745dd9731546ec6c239b0b9ee176378b933c969e6202d2d4332266a24",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "labels": [
+            "A",
+            "B",
+            "A"
+          ]
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "several_runs",
+      "version": "v010",
+      "input_sha256": "ea162e72a20d881bd4bacd16ccbe2b79fc827a6facb4240edd2196064e3af749",
+      "reply_id": "op_f2675e79fcea5f6e1c544d2d5609213d9958ccf99a51b6bc82df0f372fd9536a",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "labels": [
+            "B",
+            "A",
+            "B"
+          ]
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "unicode",
+      "version": "v010",
+      "input_sha256": "0f6e256be9387dc3e3222c49d05fd49db7e3959f884c0962ef323d09661212e2",
+      "reply_id": "op_0fb4d52f0430328954f7226da709dc20268e839cb9f0f6c36f5f5328982117a2",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "labels": [
+            "é",
+            "é",
+            "é"
+          ]
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "spaces_are_data",
+      "version": "v010",
+      "input_sha256": "e5a64bd9ea4913f1d77a2f46c228b7f7ceafd77f7df8a9f3a98963597fba0d04",
+      "reply_id": "op_a5866870d5f6a58a3b2673bdfaf35c1e61b6e489e537e5dbf310e462fd2b800f",
+      "exit": 0,
+      "payload": {
+        "authority_effect": "None",
+        "authorized_by": null,
+        "cross_version_mining_equivalence": false,
+        "env_read": false,
+        "historical_rows_updated": false,
+        "model_called": false,
+        "next_w_1": "OPEN",
+        "ok": true,
+        "prompt_template_loaded": false,
+        "row": {
+          "labels": [
+            " ",
+            "  "
+          ]
+        },
+        "socket_opened": false
+      }
+    },
+    {
+      "label": "empty",
+      "version": "v010",
+      "input_sha256": "d624bc5ea38ac902a1ba4020ba04142d7e4da0990faf116e968b2f6597bcfce7",
+      "reply_id": "op_e80b8b502196c3601bd41beafb19f996fd061e63babb5260b817542aaa145fec",
+      "exit": 1,
+      "payload": {
+        "error": "EMPTY_LABEL_LIST",
+        "ok": false,
+        "row": null
+      }
+    },
+    {
+      "label": "bad_tail",
+      "version": "v010",
+      "input_sha256": "98c3b8dda2735ad357fa81ef2aa1dce0afce6a2174e568c65718cdc5ca90e817",
+      "reply_id": "op_1014c89e075a4a4ac2caf4855d60118a6fa054de8997ab11b8f0fd41bdc1b119",
+      "exit": 1,
+      "payload": {
+        "error": "NONEMPTY_LABEL_REQUIRED",
+        "ok": false,
+        "row": null
+      }
+    },
+    {
+      "label": "number",
+      "version": "v010",
+      "input_sha256": "361439276128e9b17e4d4aa46ed3882be2f764ef239523219ecedd5ff7c03126",
+      "reply_id": "op_1014c89e075a4a4ac2caf4855d60118a6fa054de8997ab11b8f0fd41bdc1b119",
+      "exit": 1,
+      "payload": {
+        "error": "NONEMPTY_LABEL_REQUIRED",
+        "ok": false,
+        "row": null
+      }
+    },
+    {
+      "label": "wrapped",
+      "version": "v010",
+      "input_sha256": "221b278e1f2e45c37d1c8f94db5ac7f9ab0a3000de933c806d52829bffde82d6",
+      "reply_id": "op_f92e0e82c626a5b90eda07e93436583cc715a6fd985dc23d508ed6a0ed9df93e",
+      "exit": 1,
+      "payload": {
+        "error": "body must be an array",
+        "ok": false,
+        "row": null
+      }
+    },
+    {
+      "label": "historical_mine",
+      "version": "v001",
+      "input_sha256": "35611018f27653c04430b1461b9da0eef570fa4037cbd73f98afc259b327822f",
+      "reply_id": "op_95fada688b2344e580b238c3a3fdea03a88f21e02923cc85409df2eac7da36ac",
+      "exit": 0,
+      "payload": {
+        "ok": true,
+        "operads": [
+          {
+            "arity": 1,
+            "input_colours": [
+              "Prompt"
+            ],
+            "operad_id": "op_a755e66d44ad9dbb8302fab5161865f7262b671f6055e2d37eaead3ea241a18e",
+            "outcome_count": 0,
+            "output_colour": "Audit",
+            "residual_note": "",
+            "stage_sequence": [
+              "PROPOSE"
+            ],
+            "trace_ids": [
+              "tr-openrouter-meta-muse-ember-1.1:free",
+              "tr-cohere-north-mini-code-1.0",
+              "tr-openrouter-nvidia-nemotron-3.5-super-vl:free",
+              "tr-openrouter-nvidia-nemotron-3-ultra-550b-a55b:free"
+            ]
+          },
+          {
+            "arity": 1,
+            "input_colours": [
+              "Prompt"
+            ],
+            "operad_id": "op_7b56f58e6743300c26d146e07aa6146a2fcd86c0c0670e7730bd64c7b68733b9",
+            "outcome_count": 0,
+            "output_colour": "Claim",
+            "residual_note": "",
+            "stage_sequence": [
+              "PROPOSE"
+            ],
+            "trace_ids": [
+              "tr-cohere-command-a-plus-05-2026"
+            ]
+          },
+          {
+            "arity": 5,
+            "input_colours": [
+              "Audit",
+              "Audit",
+              "Audit",
+              "Audit",
+              "Claim"
+            ],
+            "operad_id": "op_97f2f4a6ee01dd786c7ea39c686b3043efd36dfb513b732e8cd3356c50cad546",
+            "outcome_count": 1,
+            "output_colour": "Audit",
+            "residual_note": "",
+            "stage_sequence": [
+              "PROPOSE",
+              "CHECK"
+            ],
+            "trace_ids": [
+              "tr-host-check"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

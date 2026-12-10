@@ -298,3 +298,19 @@ run = ["python", "anomalon/omega_engine/woland_v009/runs/NEXT-W-1/connect.py"]
 paths = ["src/rust/omega_engine/woland_v008/Cargo.toml", "src/rust/omega_engine/woland_v008/Cargo.lock", "src/rust/omega_engine/woland_v008/src/**/*.rs", "src/rust/omega_engine/woland_v008/src/*.rs", "src/rust/omega_engine/woland_v009/Cargo.toml", "src/rust/omega_engine/woland_v009/Cargo.lock", "src/rust/omega_engine/woland_v009/src/**/*.rs", "src/rust/omega_engine/woland_v009/src/*.rs", "anomalon/omega_engine/woland_v009/runs/NEXT-W-1/connect.py", "anomalon/omega_engine/woland_v009/runs/NEXT-W-1/connect_manifest.json", "anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py"]
 timeout = 1200
 why = "Build and run the command fixtures. Fetch the locked dependencies of each participating crate on a clean machine."
+
+[[gate]]
+id = "woland_v010_collapse_tests"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "src/rust/omega_engine/woland_v010/Cargo.toml"]
+paths = ["src/rust/omega_engine/woland_v010/**"]
+timeout = 1200
+why = "Run the standalone v010 tests. A clean machine fetches locked dependencies before offline execution."
+
+[[gate]]
+id = "woland_v010_connect_replay"
+disposition = "REQUIRED"
+run = ["python", "anomalon/omega_engine/woland_v010/runs/NEXT-W-1/connect.py"]
+paths = ["src/rust/omega_engine/woland_v001/Cargo.toml", "src/rust/omega_engine/woland_v001/Cargo.lock", "src/rust/omega_engine/woland_v001/src/**/*.rs", "src/rust/omega_engine/woland_v001/src/*.rs", "src/rust/omega_engine/woland_v009/Cargo.toml", "src/rust/omega_engine/woland_v009/Cargo.lock", "src/rust/omega_engine/woland_v009/src/**/*.rs", "src/rust/omega_engine/woland_v009/src/*.rs", "src/rust/omega_engine/woland_v010/Cargo.toml", "src/rust/omega_engine/woland_v010/Cargo.lock", "src/rust/omega_engine/woland_v010/src/**/*.rs", "src/rust/omega_engine/woland_v010/src/*.rs", "anomalon/omega_engine/woland_v010/runs/NEXT-W-1/connect.py", "anomalon/omega_engine/woland_v010/runs/NEXT-W-1/connect_manifest.json", "anomalon/omega_engine/woland_v005/runs/NEXT-W-1/replay.py", "anomalon/omega_engine/woland_v001/runs/NEXT-W-1/traces.json"]
+timeout = 1200
+why = "Build and run the command fixtures. Fetch the locked dependencies of each participating crate on a clean machine."
