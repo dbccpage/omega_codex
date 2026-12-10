@@ -1,8 +1,8 @@
-import ZeroEquivalence
+import Aleph.«0.0.2.1.1.ZeroEquivalence»
 import ObsDescent
-import Minimality
-import MinimalSeparation
-import PrimitiveDifference
+import Aleph.«0.1.3.1.0.GrammarMinimum»
+import Aleph.«0.1.4.0.0.SeparationProgress»
+import Aleph.«0.0.2.1.0.PrimitiveDifference»
 import Apartness
 import U0Beginning
 import KeepEndorsement
