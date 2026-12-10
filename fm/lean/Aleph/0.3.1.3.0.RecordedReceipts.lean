@@ -80,7 +80,7 @@ theorem receipt_pool_verdicts :
         ([.refused, .resolved, .refused, .confirmed, .refused] : List PoolVerdict) := by
   decide
 
-/-- Historical counts. The second entry is checked against distinct retained pairs below. -/
+/-- Historical counts. The fixture records four residuals. The stream retains two distinct residual pairs. -/
 def poolResidual : Nat × Nat × Nat × Nat :=
   (1, 4, world4.length * 2, 4)
 
@@ -125,6 +125,9 @@ theorem replay_residual_counts :
     FinitePractice.obstructions ⟨replay.2.self.features, replay.2.self.ledger⟩ world4 = 4 := by
   decide
 
+theorem stored_residual_count_differs : poolResidual.2.1 ≠ replay.2.residual.length := by decide
+
+#print axioms stored_residual_count_differs
 #print axioms practice_counts_replayed
 #print axioms replay_verdicts
 #print axioms replay_residual_counts

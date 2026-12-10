@@ -64,9 +64,14 @@ theorem ends_not_nat_indexed {X : Type} (e : Ends X) : ¬ NatIndexed X := by
       | inl h2 => exact n12 (h1.trans h2.symm)
       | inr h2 => exact n02 (h0.trans h2.symm)
 
-/-- What `OnL2` asks of a carrier: Nat-indexed coordinates, an inner product,
-completeness, a bounded operator, and a closed subspace. -/
-structure OnL2Host (X : Type) where
+/-- The three readings of the supplied host data. -/
+inductive HostRole where
+  | onL2
+  | notISP
+  | hilbertSpaceForm
+
+/-- Each role requires an injective indexing and the same supplied analytic fields. -/
+structure IndexedHost (role : HostRole) (X : Type) where
   coords : Nat → X
   inj : Function.Injective coords
   innerProduct : X → X → Prop
@@ -74,23 +79,13 @@ structure OnL2Host (X : Type) where
   boundedOperator : (X → X) → Prop
   closedSubspace : (X → Prop) → Prop
 
-/-- What `not ISP` asks of a carrier. Same missing index as `OnL2Host`. -/
-structure NotISPHost (X : Type) where
-  coords : Nat → X
-  inj : Function.Injective coords
-  innerProduct : X → X → Prop
-  completeness : Prop
-  boundedOperator : (X → X) → Prop
-  closedSubspace : (X → Prop) → Prop
+abbrev OnL2Host := IndexedHost .onL2
+abbrev NotISPHost := IndexedHost .notISP
+abbrev HilbertSpaceFormHost := IndexedHost .hilbertSpaceForm
 
-/-- What `HilbertSpaceForm` asks of a carrier. Same missing index as `OnL2Host`. -/
-structure HilbertSpaceFormHost (X : Type) where
-  coords : Nat → X
-  inj : Function.Injective coords
-  innerProduct : X → X → Prop
-  completeness : Prop
-  boundedOperator : (X → X) → Prop
-  closedSubspace : (X → Prop) → Prop
+theorem ends_no_indexed_host {X : Type} (e : Ends X) (role : HostRole) :
+    ¬ Nonempty (IndexedHost role X) :=
+  fun ⟨h⟩ => ends_not_nat_indexed e ⟨h.coords, h.inj⟩
 
 /-- A two-end floor blocks `OnL2`, `not ISP`, and `HilbertSpaceForm`:
 each host requires an injection from `Nat`, and `ends_not_nat_indexed` refuses it. -/
@@ -98,10 +93,10 @@ theorem pregen_blocks_onL2_notISP_hilbertSpaceForm {X : Type} (e : Ends X) :
     ¬ Nonempty (OnL2Host X) ∧
     ¬ Nonempty (NotISPHost X) ∧
     ¬ Nonempty (HilbertSpaceFormHost X) :=
-  ⟨fun ⟨h⟩ => ends_not_nat_indexed e ⟨h.coords, h.inj⟩,
-   fun ⟨h⟩ => ends_not_nat_indexed e ⟨h.coords, h.inj⟩,
-   fun ⟨h⟩ => ends_not_nat_indexed e ⟨h.coords, h.inj⟩⟩
+  ⟨ends_no_indexed_host e .onL2, ends_no_indexed_host e .notISP,
+    ends_no_indexed_host e .hilbertSpaceForm⟩
 
+#print axioms ends_no_indexed_host
 #print axioms pregen_blocks_onL2_notISP_hilbertSpaceForm
 
 end Aleph.TwoPointIndexObstruction

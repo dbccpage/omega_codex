@@ -16,6 +16,8 @@ The result is **699 paths and 698 distinct Lean blobs**. The five Babel sources 
 
 Lean 4.33.0 (compiler commit `d8b18978322de05a8f3dba51ef03cf5461676c17`) compiled the first quoted dotted import in a fresh package. From a clean worktree, `lake build Aleph` in `fm/lean` completed 44 jobs. `lake lean nf/NormalFormsCore.lean` succeeded and reported no axioms for its four printed theorems. The normal-forms consumer continues to use the public Obstruction and Refinement declarations.
 
+Draft review for the naming migration is [PR #1190](https://github.com/dbccpage/omega_codex/pull/1190).
+
 ### Compiled declaration comparison
 
 The independent baseline-to-`f4509b8634` comparison matched all 1,757 compiled declarations. It covers 562 theorem constants (including generated theorems), 79 registered instances, 66 constructors, 48 inductives, 48 recursors and 25 private declarations. The theorem types, axiom dependencies, and instance priorities and ordering match under the file-scoped name map. Ten derived `Repr` definitions display 22 renamed constructor labels. The [compiled crosswalk](DeclarationOwners.tsv) records the old and new source, declaration, kind, axioms and changed display strings at this migration checkpoint.
@@ -23,6 +25,8 @@ The independent baseline-to-`f4509b8634` comparison matched all 1,757 compiled d
 ### Comparison laws and executed receipts
 
 Report and need types can inhabit independent universes. `Aleph.Obstruction.RelWitness` takes one relation for reports and one for needs. Reflexivity of the need relation rules out a diagonal witness. Symmetry of both relations supplies symmetry. A relation-preserving decoder which recovers every need conflicts with a witness. Equality for both relations specializes definitionally to `O`.
+
+The three analytic host records now specialize the single role-indexed `Aleph.TwoPointIndexObstruction.IndexedHost`. The constructor, projections and recursor take the former host’s role. The two-point obstruction holds for every role on its supplied Nat indexing.
 
 The class ledger uses deduplicated need labels for its sharper bound. The existing finite-practice computation recovers the five corresponding fields of all three historic practice receipts. In the one-feature pool stream, execution finds three refusals, **two distinct retained residual pairs**, one resolved mistake, and four remaining ordered collisions. The literal historical tuple has a different residual count. The global verdict on the supplied three-edge integer cycle is true exactly when the cochain is exact.
 
