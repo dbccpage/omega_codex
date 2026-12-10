@@ -1,10 +1,10 @@
 path	pillar	rung	aleph_section	disposition	aleph_module	archived_to	note
 atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/lean4/lakefile.lean	atlas	R0		SCAFFOLD			DAG lifecycle scaffold
-atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/lean4/ListedHistorySummary.lean	atlas	R0	aleph:sec_0A	LESSON_ONLY	Aleph.ANA000.«000.PreGen»		crosswalk names this id; module restates aleph_001, not this file body
-atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/lean4/PreGenesisOwe05Bridge.lean	atlas	R0	aleph:sec_0A	LESSON_ONLY	Aleph.ANA000.«000.PreGen»		crosswalk names this id; module restates aleph_001, not this file body
+atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/lean4/ListedHistorySummary.lean	atlas	R0	aleph:sec_0A	LESSON_ONLY	Aleph.«0.0.1.0.0.PointedRelations»		crosswalk names this id; module restates aleph_001, not this file body
+atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/lean4/PreGenesisOwe05Bridge.lean	atlas	R0	aleph:sec_0A	LESSON_ONLY	Aleph.«0.0.1.0.0.PointedRelations»		crosswalk names this id; module restates aleph_001, not this file body
 atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/lakefile.lean	atlas	R1		SCAFFOLD			DAG lifecycle scaffold
 atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/MirrorWitnessTransport.lean	atlas	R1		PENDING			source file is on disk; no per-file restatement in Aleph
-atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/SnArithmetic.lean	atlas	R1	aleph:sec_3A	LESSON_ONLY	Aleph.ANA001.«007.FourTerms»		crosswalk names this id; module restates aleph_001, not this file body
+atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/SnArithmetic.lean	atlas	R1	aleph:sec_3A	LESSON_ONLY	Aleph.«0.2.0.0.0.ReportTerms»		crosswalk names this id; module restates aleph_001, not this file body
 atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/SnCarrier.lean	atlas	R1		PENDING			source file is on disk; no per-file restatement in Aleph
 atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/SnOffImage.lean	atlas	R1		PENDING			source file is on disk; no per-file restatement in Aleph
 atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/SnSyntax.lean	atlas	R1		PENDING			source file is on disk; no per-file restatement in Aleph
@@ -29,7 +29,7 @@ atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/domains/physics/lean4/ph
 atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/domains/physics/lean4/regge_wdw_core.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
 atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/lean4/lakefile.lean	atlas	R2		SCAFFOLD			DAG lifecycle scaffold
 atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/lean4/MssnFiniteAlgebra.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
-atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/lean4/MssnObstructionDetector.lean	atlas	R2	aleph:sec_8	LESSON_ONLY	Aleph.ANA002.Learner.ReceiptWorld		crosswalk names this id; module restates aleph_001, not this file body
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/lean4/MssnObstructionDetector.lean	atlas	R2	aleph:sec_8	LESSON_ONLY	Aleph.«0.3.0.3.0.FinitePractice»		crosswalk names this id; module restates aleph_001, not this file body
 atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/lean4/MssnQuantumTransfer.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
 atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/lean4/MssnSimplicialGauge.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
 atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/lean4/MssnSmithNormalForm.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
@@ -327,7 +327,7 @@ atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8
 atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8Rep.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
 atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
 atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9Rep.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
-atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference.lean	atlas	R4	aleph:sec_2	OUT_OF_SCOPE_CLASSICAL	Aleph.ANA004.Collision		DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference.lean	atlas	R4	aleph:sec_2	OUT_OF_SCOPE_CLASSICAL	Aleph.«0.2.1.0.0.Collision»		DAG uses_classical
 atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
 atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
 atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/03_kernel_composition.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
@@ -514,17 +514,17 @@ atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_darkening/lean4/In
 atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_darkening/lean4/ObserverCompletionModel.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
 atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_darkening/lean4/SourceAudit.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
 atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_knowledge_transfer/lean4/PartialSender.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
-atlas/papers/000_anomalon_cosmos/ANA-007-COSMOS-LADDER/code/CosmosLadderCore.lean	atlas	R7	aleph:sec_19	LESSON_ONLY	Aleph.ANA007.Kernel		crosswalk names this id; module restates aleph_001, not this file body
+atlas/papers/000_anomalon_cosmos/ANA-007-COSMOS-LADDER/code/CosmosLadderCore.lean	atlas	R7	aleph:sec_19	LESSON_ONLY	Aleph.«0.8.0.0.0.BilateralRecordChecker»		crosswalk names this id; module restates aleph_001, not this file body
 atlas/papers/000_anomalon_cosmos/provenance/cosmos/Anomalon.lean	atlas	R0		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U0/BoundaryWeights.lean	U0	R2		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U0/ClosureContinuation.lean	U0	R3		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U0/ConcernRetake.lean	U0	R3		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U0/CueWindows.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
-fm/lean/AnomalonCosmos/U0/DecisionMemory.lean	U0	R3	aleph:sec_9	LESSON_ONLY	Aleph.ANA002.Memory.Recall		crosswalk names this id; module restates aleph_001, not this file body
+fm/lean/AnomalonCosmos/U0/DecisionMemory.lean	U0	R3	aleph:sec_9	LESSON_ONLY	Aleph.«0.3.1.0.0.MemoryRecall»		crosswalk names this id; module restates aleph_001, not this file body
 fm/lean/AnomalonCosmos/U0/FactorDomainsCompat.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U0/InterpreterLimits.lean	U0	R2		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U0/KeepEndorsement.lean	U0	R3		PENDING			source file is on disk; no per-file restatement in Aleph
-fm/lean/AnomalonCosmos/U0/NetworkFidelity.lean	U0	R5	aleph:sec_14	LESSON_ONLY	Aleph.ANA006.Mind		crosswalk names this id; module restates aleph_001, not this file body
+fm/lean/AnomalonCosmos/U0/NetworkFidelity.lean	U0	R5	aleph:sec_14	LESSON_ONLY	Aleph.«0.3.2.1.0.BeliefTransport»		crosswalk names this id; module restates aleph_001, not this file body
 fm/lean/AnomalonCosmos/U0/ObsDescentBridge.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U0/Observation.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U0/ObservationCompat.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
@@ -545,7 +545,7 @@ fm/lean/AnomalonCosmos/U0/SuccessionDuration.lean	U0	R1		PENDING			source file i
 fm/lean/AnomalonCosmos/U0/SupplyAndDemand.lean	U0	R2		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U0/ThreePointMapInvalidation.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U0/TransportObstruction.lean	U0	R5		PENDING			source file is on disk; no per-file restatement in Aleph
-fm/lean/AnomalonCosmos/U0/U0Beginning.lean	U0	R0	aleph:sec_0A	LESSON_ONLY	Aleph.ANA000.«000.PreGen»		crosswalk names this id; module restates aleph_001, not this file body
+fm/lean/AnomalonCosmos/U0/U0Beginning.lean	U0	R0	aleph:sec_0A	LESSON_ONLY	Aleph.«0.0.1.0.0.PointedRelations»		crosswalk names this id; module restates aleph_001, not this file body
 fm/lean/AnomalonCosmos/U0/WindowCapacity.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U1/19L57G1/Answers.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U1/19L57G1/Attachment.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
@@ -780,15 +780,15 @@ fm/lean/AnomalonCosmos/U1/BypassContact.lean	U1	R3		PENDING			source file is on 
 fm/lean/AnomalonCosmos/U1/ColumnInstallation.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U1/ComputationDescent.lean	U1	R1		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U1/ContactHandoff.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
-fm/lean/AnomalonCosmos/U1/ContextProgram.lean	U1	R3	aleph:sec_3A	LESSON_ONLY	Aleph.ANA001.«007.FourTerms»		crosswalk names this id; module restates aleph_001, not this file body
+fm/lean/AnomalonCosmos/U1/ContextProgram.lean	U1	R3	aleph:sec_3A	LESSON_ONLY	Aleph.«0.2.0.0.0.ReportTerms»		crosswalk names this id; module restates aleph_001, not this file body
 fm/lean/AnomalonCosmos/U1/ContextReadings.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U1/DerivationBasic.lean	U1	R0		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U1/DiffInterface.lean	U1	R0		PENDING			source file is on disk; no per-file restatement in Aleph
-fm/lean/AnomalonCosmos/U1/EncounterAlignment.lean	U1	R7	aleph:sec_19	LESSON_ONLY	Aleph.ANA007.Kernel		crosswalk names this id; module restates aleph_001, not this file body
+fm/lean/AnomalonCosmos/U1/EncounterAlignment.lean	U1	R7	aleph:sec_19	LESSON_ONLY	Aleph.«0.8.0.0.0.BilateralRecordChecker»		crosswalk names this id; module restates aleph_001, not this file body
 fm/lean/AnomalonCosmos/U1/EncounterCollision.lean	U1	R1		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U1/Eschaton.lean	U1	R0		SCAFFOLD			DAG lifecycle scaffold
 fm/lean/AnomalonCosmos/U1/FixedCueResponse.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
-fm/lean/AnomalonCosmos/U1/FourStartingPoints.lean	U1	R0	aleph:sec_0A	LESSON_ONLY	Aleph.ANA000.«000.PreGen»		crosswalk names this id; module restates aleph_001, not this file body
+fm/lean/AnomalonCosmos/U1/FourStartingPoints.lean	U1	R0	aleph:sec_0A	LESSON_ONLY	Aleph.«0.0.1.0.0.PointedRelations»		crosswalk names this id; module restates aleph_001, not this file body
 fm/lean/AnomalonCosmos/U1/GenesisPassage.lean	U1	R3		SCAFFOLD			DAG lifecycle scaffold
 fm/lean/AnomalonCosmos/U1/GenesisPrototype.lean	U1	R0		SCAFFOLD			DAG lifecycle scaffold
 fm/lean/AnomalonCosmos/U1/GenesisReadings.lean	U1	R3		SCAFFOLD			DAG lifecycle scaffold
@@ -805,4 +805,47 @@ fm/lean/AnomalonCosmos/U1/RelationFoundations.lean	U1	R0		PENDING			source file 
 fm/lean/AnomalonCosmos/U1/RosterPreparation.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
 fm/lean/AnomalonCosmos/U1/U1Genesis.lean	U1	R3		SCAFFOLD			DAG lifecycle scaffold
 fm/lean/AnomalonCosmos/U1/UnaryDescent.lean	U1	R1		PENDING			source file is on disk; no per-file restatement in Aleph
-fm/lean/AnomalonCosmos/TheLibraryOfBabel/aleph_001.lean	aleph_001	R0-R7	aleph:sec_0..aleph:sec_20	ABSORBED	Aleph		section modules restate sample theorems from this file
+fm/lean/AnomalonCosmos/TheLibraryOfBabel/aleph_001.lean	aleph_001	R0-R7	aleph:sec_0..aleph:sec_20	PARTIAL	Aleph		Section modules cover examples. Remaining owners include generated tally, balance quotient/ring, Gaussian integers, fraction localization and lawful schedules; see the campaign record.
+fm/lean/Aleph/000_000_Mark.lean	Aleph			MOVED	Aleph.«0.0.0.0.0.Mark»		9e03f5c3cd blob 2a1f7981242e6fd0113379d02365c97f1ed218e3. Public declaration names preserved.
+fm/lean/Aleph/000_010_Relation.lean	Aleph			MOVED	Aleph.«0.0.0.0.1.Relation»		9e03f5c3cd blob 2b23f2737342d0e6339637cba37bf8ed6f8d3041. Public declaration names preserved.
+fm/lean/Aleph/000_020_Reports.lean	Aleph			MOVED	Aleph.«0.0.0.0.2.Reports»		9e03f5c3cd blob cbdf62ae65734f7babe6b1bbc5407bfd7ee2738d. Public declaration names preserved.
+fm/lean/Aleph/000_030_Obstruction.lean	Aleph			MOVED	Aleph.«0.0.0.0.3.Obstruction»		9e03f5c3cd blob f717d60ddc138083b11a5dc6f1c4a421bb2bcc22. Public declaration names preserved.
+fm/lean/Aleph/000_040_Refinement.lean	Aleph			MOVED	Aleph.«0.0.0.0.4.Refinement»		9e03f5c3cd blob 59fd0f165b024ac28a991b1b177b71201fc03938. Public declaration names preserved.
+fm/lean/Aleph/ANA000/000.PreGen.lean	Aleph			MOVED	Aleph.«0.0.1.0.0.PointedRelations»		9e03f5c3cd blob 907b14f547bd9acbad461fb90dda067cfee3b3ed. Aleph.ANA000.«000.PreGen» → Aleph.PointedRelations in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA000/001.Mark.lean	Aleph			WRAPPER_REMOVED	Aleph.«0.0.0.0.1.Relation»		9e03f5c3cd blob fb4bef3eac77ca8f5fbe44f4ffd2d13f3f1223d6. Import-only redirect; the aggregate imports Relation directly.
+fm/lean/Aleph/ANA001/000.TwoRules.lean	Aleph			MOVED	Aleph.«0.1.0.0.0.ExtensionLabels»		9e03f5c3cd blob 906c9d4ebcdfda2dd40959fcb2860dcf6b6f4258. Public declaration names preserved.
+fm/lean/Aleph/ANA001/001.LadderApartness.lean	Aleph			MOVED	Aleph.«0.0.1.1.0.BooleanDifference»		9e03f5c3cd blob 66411c36634a4ddc3054cfb6dc708c057cb5cf01. Aleph.ANA001.Ladder → Aleph.BooleanDifference in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA001/002.LadderTally.lean	Aleph			MOVED	Aleph.«0.1.1.1.0.TallyArithmetic»		9e03f5c3cd blob 1acd47b762f616bed83e04992872f4a12ed4f34a. Aleph.ANA001.Ladder → Aleph.Arithmetic in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA001/003.LadderSigned.lean	Aleph			MOVED	Aleph.«0.1.1.2.0.SignedDifference»		9e03f5c3cd blob e5feadd88fe104717d5d0a01b76fc9b01268d00d. Aleph.ANA001.Ladder.Signed → Aleph.Arithmetic.Signed in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA001/004.LadderRatio.lean	Aleph			MOVED	Aleph.«0.1.1.3.0.RatioResidual»		9e03f5c3cd blob ba640206f40e157908a977b786adc4c301610856. Aleph.ANA001.Ladder.Ratio → Aleph.Arithmetic.Ratio in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA001/005.Apartness.lean	Aleph			MOVED	Aleph.«0.0.1.2.0.Apartness»		9e03f5c3cd blob 0c3e7ddb84b2bb16d24b4ef275a69353e17450ba. Aleph.ANA001.Apartness → Aleph.Apartness in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA001/006.EmptyReport.lean	Aleph			MERGED	Aleph.«0.0.0.0.0.Mark»		9e03f5c3cd blob 0eb854fdc619747d480f38dceb255fa1256449ca. Both theorem suffixes are preserved in Aleph.EmptyCarrier; Obstruction uses the new owner.
+fm/lean/Aleph/ANA001/007.FourTerms.lean	Aleph			MOVED	Aleph.«0.2.0.0.0.ReportTerms»		9e03f5c3cd blob f954ce503a9f15047356e4f073b90af79a0f15a7. Aleph.ANA001.FourTerms → Aleph.ReportTerms in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA001/008.EarlyReport.lean	Aleph			MOVED	Aleph.«0.2.0.1.0.EmptyReportBoundary»		9e03f5c3cd blob 631929b9cd5c339f7594b7fbbbbe98704f85d67d. Aleph.ANA001.EarlyReport → Aleph.EmptyReportBoundary in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA001/009.EarlyRetain.lean	Aleph			MOVED	Aleph.«0.2.0.1.1.RetainBoundary»		9e03f5c3cd blob fafe5d1268c1860896ecec87a34c058dd978da5f. Aleph.ANA001.EarlyRetain → Aleph.RetainBoundary in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA001/010.EarlyDistinct.lean	Aleph			MOVED	Aleph.«0.2.0.1.2.StableLabelBoundary»		9e03f5c3cd blob 15b96efef675feaa216b989070165f8b721873d2. Aleph.ANA001.EarlyDistinct → Aleph.StableLabelBoundary in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA001/011.EarlyRenew.lean	Aleph			MOVED	Aleph.«0.2.0.1.3.RenewBoundary»		9e03f5c3cd blob 09719580b45940f2ae951b3cf766eb927b99b702. Aleph.ANA001.EarlyRenew → Aleph.RenewBoundary in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA001/012.EarlyReportOnly.lean	Aleph			MOVED	Aleph.«0.2.0.1.4.InitialReportBoundary»		9e03f5c3cd blob 992409612f3a936d053925b8957ec51d61a5f765. Aleph.ANA001.EarlyReportOnly → Aleph.InitialReportBoundary in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA001/013.Counting.lean	Aleph			MOVED	Aleph.«0.1.1.0.0.GeneratedCounting»		9e03f5c3cd blob bea1f764e8d717a406cffb6f84af41c1336e5e28. Aleph.ANA001.Counting → Aleph.GeneratedCounting in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA001/014.CarrierCut.lean	Aleph			MOVED	Aleph.«0.0.1.3.0.CarrierCut»		9e03f5c3cd blob ad8c7b53558f0823b4fb6ac0c5da489de3b36b0d. Aleph.ANA001.CarrierCut → Aleph.CarrierCut in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA002/DemandCover.lean	Aleph			MOVED	Aleph.«0.3.0.4.0.PoolRefusal»		9e03f5c3cd blob 6263abf5540cb71ddd34abce618854049437daf3. Aleph.ANA002.DemandCover → Aleph.PoolRefusal in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA002/Features.lean	Aleph			MOVED	Aleph.«0.2.1.2.0.FeatureReports»		9e03f5c3cd blob 076e1f756e3561dcef75e4c38140c430c998e313. Public declaration names preserved.
+fm/lean/Aleph/ANA002/Learner/Acting.lean	Aleph			MOVED	Aleph.«0.3.0.2.0.WitnessExtraction»		9e03f5c3cd blob b79934dda3196fe94ba7622def58ef28a214090c. Aleph.ANA002.Learner.Acting → Aleph.WitnessExtraction in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA002/Learner/Listing.lean	Aleph			MOVED	Aleph.«0.3.0.1.0.ActivePairLedger»		9e03f5c3cd blob 8da871933d885db67037673042e42d4955cd7e36. Aleph.ANA002.Learner.Listing → Aleph.ActivePairLedger in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA002/Learner/ReceiptWorld.lean	Aleph			MOVED	Aleph.«0.3.0.3.0.FinitePractice»		9e03f5c3cd blob 700495b5e7a6cbfc2f42dacf6d7d67b54ead9fb7. Aleph.ANA002.Learner.ReceiptWorld → Aleph.FinitePractice in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA002/Learner/Terms.lean	Aleph			MOVED	Aleph.«0.3.0.0.0.SeparatingLessons»		9e03f5c3cd blob 66696f779475648313b175b7c7d7224313806bd2. Aleph.ANA002.Learner.Terms → Aleph.SeparatingLessons in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA002/Memory/ClassLedger.lean	Aleph			MOVED	Aleph.«0.3.1.1.0.NeedLabelLedger»		9e03f5c3cd blob c3a5a010596831992c0ca37c69fb549d8da6932c. Aleph.ANA002.Memory.ClassLedger → Aleph.NeedLabelLedger in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA002/Memory/Recall.lean	Aleph			MOVED	Aleph.«0.3.1.0.0.MemoryRecall»		9e03f5c3cd blob ab3a755fa605669151ca0fcaec3b370348d602d5. Aleph.ANA002.Memory.Recall → Aleph.MemoryRecall in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA002/Memory/SectionReceipts.lean	Aleph			MOVED	Aleph.«0.3.1.3.0.RecordedReceipts»		9e03f5c3cd blob 25bec25f8b3d0a707dcdce6643dc88ed8a953361. Aleph.ANA002.Memory.SectionReceipts → Aleph.RecordedReceipts in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA002/Pool/LengthBound.lean	Aleph			MOVED	Aleph.«0.3.1.2.0.PoolCapacity»		9e03f5c3cd blob 374858743a2fada8f7846349a58eac0acf637ad9. Aleph.ANA002.Pool.LengthBound → Aleph.PoolCapacity in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA004/Collision.lean	Aleph			MOVED	Aleph.«0.2.1.0.0.Collision»		9e03f5c3cd blob 7463ee648661326b6c5ac5a151a9f8bd97451fac. Public declaration names preserved.
+fm/lean/Aleph/ANA004/Decoder.lean	Aleph			MOVED	Aleph.«0.2.1.1.0.FiniteDecoder»		9e03f5c3cd blob 57b69cc9f391e6f18bbb98234d35ca8804ec6375. Public declaration names preserved.
+fm/lean/Aleph/ANA005/Gluing.lean	Aleph			MOVED	Aleph.«0.4.0.0.0.CyclePeriod»		9e03f5c3cd blob 3ccf70895d46fd5b473a91069d5de5d7009010d1. Aleph.ANA005.Gluing → Aleph.CyclePeriod in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA006/Crowd.lean	Aleph			MOVED	Aleph.«0.3.2.3.0.JointReports»		9e03f5c3cd blob 72cbbba3880623af72b9b5b6b518d22cd4184f66. Aleph.ANA006.Crowd → Aleph.JointReports in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA006/DemandVacuum.lean	Aleph			MOVED	Aleph.«0.6.0.0.0.IntegerInterval»		9e03f5c3cd blob eb1ff52c9ebbca3eacd9d37934609cd40dc564b3. Aleph.ANA006.DemandVacuum → Aleph.IntegerInterval in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA006/Liar.lean	Aleph			MOVED	Aleph.«0.3.2.0.0.MemoryConflict»		9e03f5c3cd blob d008f92ad6ae3335fb10dfedfb4fb70d5731faa5. Aleph.ANA006.Liar → Aleph.MemoryConflict in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA006/Mind.lean	Aleph			MOVED	Aleph.«0.3.2.1.0.BeliefTransport»		9e03f5c3cd blob af64e4f0dbead58ede1ee8e6271b46637b9a4823. Aleph.ANA006.Mind → Aleph.BeliefTransport in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA006/Nash.lean	Aleph			MOVED	Aleph.«0.3.2.2.0.PotentialGame»		9e03f5c3cd blob 96937d61a3377bef255628dec362503d7ad98e58. Aleph.ANA006.Nash → Aleph.PotentialGame in this source; declaration suffixes preserved.
+fm/lean/Aleph/ANA007/Kernel.lean	Aleph			MOVED	Aleph.«0.8.0.0.0.BilateralRecordChecker»		9e03f5c3cd blob 6c963c78367925cab94764ce3df7b3d2d6a3da6e. Aleph.ANA007.Kernel → Aleph.BilateralRecordChecker in this source; declaration suffixes preserved.
+fm/lean/Aleph/AxiomReport.lean	Aleph			MOVED	Aleph.«0.9.0.0.0.AxiomReport»		9e03f5c3cd blob 981a3ef3388bac16284cea59e81dbbc1ebac5e6a. Public declaration names preserved.
+fm/lean/Aleph/Issue1/Carrier.lean	Aleph			MOVED	Aleph.«0.1.2.0.0.TwoPointIndexObstruction»		9e03f5c3cd blob c1fe8c7c4676ded4c80541c935ea895c308c4229. Aleph.Issue1 → Aleph.TwoPointIndexObstruction in this source; declaration suffixes preserved.

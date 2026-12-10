@@ -1,13 +1,13 @@
 # Aleph
 
-Names in the current modules. Later-wave files stay in their folders.
+Active modules are flat. Import a dotted stem as a single component, for example `import Aleph.«0.0.0.0.4.Refinement»`. The aggregate is `Aleph`.
 
 ## Mark presentation and empty carrier
 
 | Module | Name | Type | Role |
 | --- | --- | --- | --- |
-| `Aleph.«000_000_Mark»` | `Aleph.Mark.Presentation` | `Unit` | Inhabited one-token presentation. One element, `token`. |
-| `Aleph.«000_000_Mark»` | `Aleph.EmptyCarrier.Presentation` | `Empty` | Empty carrier. No inhabitants. |
+| `Aleph.«0.0.0.0.0.Mark»` | `Aleph.Mark.Presentation` | `Unit` | Inhabited one-token presentation. One element, `token`. |
+| `Aleph.«0.0.0.0.0.Mark»` | `Aleph.EmptyCarrier.Presentation` | `Empty` | Empty carrier. No inhabitants. |
 
 `presentation_not_empty_carrier` states that the two types differ. They are not substituted for each other.
 
@@ -25,9 +25,9 @@ Names in the current modules. Later-wave files stay in their folders.
 | `d1_comp_d0_zero` | `period_comp_d0_zero` | `period (d0 f) = 0`. |
 | `nonExactCocycle_h1_nonzero` | `nonzero_period_not_exact` | The chosen cochain has nonzero period and is not exact. |
 
-`exact_iff_period_zero` says `IsExact g ↔ period g = 0` for the maps in `ANA005.Gluing`. That file does not state an H¹ class.
+`exact_iff_period_zero` says `IsExact g ↔ period g = 0` for the maps in `Aleph.CyclePeriod`. That file does not state an H¹ class.
 
-`ANA007.Kernel` checks stored record fields (`scopeOk`, `collisionResolved`, lengths, `cocycleSum`, `authority`). Those flags are not bound there to a report, a demand, a witness, or a repair.
+`Aleph.BilateralRecordChecker` checks stored record fields (`scopeOk`, `collisionResolved`, lengths, `cocycleSum`, `authority`). Those flags are not bound there to a report, a demand, a witness, or a repair.
 
 ## Maximum under deletion
 
