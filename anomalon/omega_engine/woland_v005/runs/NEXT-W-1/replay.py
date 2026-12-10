@@ -193,9 +193,12 @@ def run(here, version, make_cases, validate, self_cases, profile="offline", prof
     for name in ("self-test", "check-live", "record"):
         modes.add_argument("--" + name, action="store_true")
     parser.add_argument("--revision", action="append", default=[], metavar="VERSION=COMMIT")
+    parser.add_argument("--require-profile", choices=profiles)
     args = parser.parse_args()
     path = Path(here).resolve().with_name("connect_manifest.json")
     try:
+        if args.require_profile is not None and args.require_profile != profile:
+            raise ValueError(f"required profile {args.require_profile}, found {profile}")
         if args.self_test:
             self_test(version, *self_cases(), validate)
             print(f"{version} self-test PASS: altered payload, non-null absent row, bogus source revision")
