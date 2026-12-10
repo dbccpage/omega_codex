@@ -1,0 +1,77 @@
+name = "AlephWave2Receipts"
+version = "0.1.0"
+buildDir = ".lake/aleph_wave2_receipts"
+
+[[lean_lib]]
+name = "AlephWave2"
+srcDir = "fm/lean"
+roots = [
+  "Aleph.«0.0.0.0.0.Mark»",
+  "Aleph.«0.0.0.0.1.Relation»",
+  "Aleph.«0.0.0.0.2.Reports»",
+  "Aleph.«0.0.0.0.3.Obstruction»",
+  "Aleph.«0.0.1.1.0.BooleanDifference»",
+  "Aleph.«0.0.2.1.0.PrimitiveDifference»",
+  "Aleph.«0.0.2.1.1.ZeroEquivalence»",
+  "Aleph.«0.1.4.0.0.SeparationProgress»",
+  "Aleph.«0.2.1.0.0.Collision»",
+]
+
+[[lean_lib]]
+name = "HistoryCompression"
+srcDir = "fm/lean/Archive"
+roots = [
+  "GenerativeHistoryCompression",
+]
+
+[[lean_lib]]
+name = "RegisteredRequirements"
+srcDir = "fm/lean/AnomalonCosmos/loose_files"
+roots = [
+  "MirrorNonIdentification",
+  "RetentionAndRefusal",
+  "TorsorAndOperations",
+]
+
+[[lean_lib]]
+name = "RegimeStudies"
+srcDir = "fm/lean/AnomalonCosmos"
+roots = [
+  "Regime4Renaming",
+  "RuleCoverageBlindness",
+  "WitnessedDifference.GenesisConstruction",
+  "WitnessedDifference.IdentificationUndo",
+  "WitnessedDifference.PairExcessCost",
+  "WitnessedDifference.TwoRelationChangeCost",
+  "WitnessedDifference.WdpBatch4",
+]
+
+[[lean_lib]]
+name = "ReasoningStudies"
+srcDir = "fm/lean/Derivations"
+roots = [
+  "Reasoning.RegimeControls",
+]
+
+[[lean_lib]]
+name = "AdmissionStudies"
+srcDir = "fm/lean/Derivations/Studies"
+roots = [
+  "AdmissionAcyclicity",
+  "AdmissionReplay",
+  "InternalMetatheory",
+]
+
+[[lean_lib]]
+name = "CancellationStudies"
+srcDir = "fm/lean/Math"
+roots = [
+  "WitnessedDifference.CancellationCertificate",
+]
+
+[[lean_lib]]
+name = "WitnessedDifferenceCore"
+srcDir = "fm/lean/Math/Imported/WitnessedDifference"
+roots = [
+  "WitnessedDifference.Core",
+]

@@ -5,7 +5,7 @@
 use checks_g04::pyjson::{self, obj, s, J};
 use checks_g04::tripartite::{
     build_audit, check_hygiene, generate, verify_rust_mechanization, AuditDeps, Options,
-    REQUIRED_RUST_FILES, REQUIRED_RUST_SYMBOLS, RUST_RECEIPT_REL,
+    REQUIRED_RUST_FILES, REQUIRED_RUST_SYMBOLS, RUST_RECEIPT_REL, RUST_MECHANIZED_LEAN_MODULES,
 };
 use std::collections::BTreeMap;
 use std::path::{Path, PathBuf};
@@ -298,6 +298,10 @@ fn rust_mechanization_positive_control_accepts_all_bound_files() {
         Err(err) => panic!("complete 8-file bound receipt must validate: {err}"),
     };
     assert!(info.verified);
+    for name in ["PrimitiveDifference", "Aleph.«0.0.2.1.0.PrimitiveDifference»",
+                 "MinimalSeparation", "Aleph.«0.1.4.0.0.SeparationProgress»"] {
+        assert!(RUST_MECHANIZED_LEAN_MODULES.contains(&name));
+    }
     assert!(info.errors.is_empty(), "{:?}", info.errors);
     std::fs::remove_dir_all(&root).unwrap();
 }

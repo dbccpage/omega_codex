@@ -101,10 +101,15 @@ fn module_rel(module: &str) -> String {
 /// Repository Lean sources in the transitive import closure of `module` (module excluded),
 /// sorted. Import commands are read with their `public`, `meta` and `all` modifiers.
 pub fn lean_import_closure(src: &Source, module: &str) -> Vec<String> {
-    closure_with(module, |rel| src.is_file(rel), |rel| src.lean_imports(rel))
+    closure_with(module, module_rel, |rel| src.is_file(rel), |rel| src.lean_imports(rel))
 }
 
-fn closure_with(module: &str, is_file: impl Fn(&str) -> bool, imports: impl Fn(&str) -> Vec<String>) -> Vec<String> {
+fn closure_with(
+    module: &str,
+    module_rel: impl Fn(&str) -> String,
+    is_file: impl Fn(&str) -> bool,
+    imports: impl Fn(&str) -> Vec<String>,
+) -> Vec<String> {
     let mut seen: HashSet<String> = HashSet::from([module.to_string()]);
     let mut stack = vec![module.to_string()];
     let mut out = Vec::new();
@@ -323,11 +328,27 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
             }
         }
         // The recorded closure must be the closure of the current sources, file for file.
-        let expected_closure = closure_with(module, |rel| memo.is_file(rel), |rel| memo.lean_imports(rel));
+        let overrides = match entry.get("scoped_import_sources") {
+            None => &EMPTY,
+            Some(paths @ J::Obj(_)) if entry.get("scoped_project") == Some(&J::Bool(true)) => paths,
+            _ => return Err(format!("Invalid scoped import sources for {module}")),
+        };
+        for (name, path) in overrides.members() {
+            let source = path.as_str().ok_or("Scoped import source path must be a string")?;
+            codex_check_common::validate_scoped_import(name, source)?;
+        }
+        let resolve = |name: &str| overrides.get(name).and_then(J::as_str)
+            .map(str::to_owned).unwrap_or_else(|| module_rel(name));
+        let expected_closure = closure_with(module, resolve, |rel| memo.is_file(rel), |rel| memo.lean_imports(rel));
         if let Some(omitted) = expected_closure.iter().find(|rel| !closure.has(rel)) {
             return Err(format!("Receipt {rec_rel} import_closure omits transitive import {omitted}"));
         }
         let expected_set: HashSet<&str> = expected_closure.iter().map(String::as_str).collect();
+        for (name, path) in overrides.members() {
+            if !expected_set.contains(path.as_str().unwrap_or_default()) {
+                return Err(format!("Scoped import source {name} is outside the closure of {module}"));
+            }
+        }
         let extra = sorted(
             closure.members().iter().filter(|(k, _)| !expected_set.contains(k.as_str())).map(|(k, _)| k.clone()),
         );

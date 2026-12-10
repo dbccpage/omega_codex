@@ -138,69 +138,7 @@ pub fn is_ident(s: &str) -> bool {
     }
 }
 
-fn skip_blank(s: &str) -> (&str, usize) {
-    let t = s.trim_start_matches([' ', '\t']);
-    (t, s.len() - t.len())
-}
-
-/// The module-name tails of Lean import commands, one per matching line:
-/// `^[ \t]*(?:public[ \t]+)?(?:meta[ \t]+)?import[ \t]+(?:all[ \t]+)?([^\r\n]*)`.
-pub fn lean_import_tails(text: &str) -> Vec<String> {
-    let mut out = Vec::new();
-    for line in text.split('\n') {
-        let line = line.split('\r').next().unwrap_or("");
-        let (mut rest, _) = skip_blank(line);
-        for modifier in ["public", "meta"] {
-            if let Some(after) = rest.strip_prefix(modifier) {
-                let (t, n) = skip_blank(after);
-                if n > 0 {
-                    rest = t;
-                }
-            }
-        }
-        let Some(after) = rest.strip_prefix("import") else { continue };
-        let (mut tail, n) = skip_blank(after);
-        if n == 0 {
-            continue;
-        }
-        if let Some(after_all) = tail.strip_prefix("all") {
-            let (t, n) = skip_blank(after_all);
-            if n > 0 {
-                tail = t;
-            }
-        }
-        out.push(tail.to_string());
-    }
-    out
-}
-
-/// Module names of the Lean import commands of `text` (comment tails after `--` dropped).
-pub fn lean_imported_names(text: &str) -> Vec<String> {
-    let mut out = Vec::new();
-    for tail in lean_import_tails(text) {
-        let code = tail.split("--").next().unwrap_or("");
-        // A bare modifier is not a module. The quoted identifier «all» is.
-        for name in code.split_whitespace().filter(|&name| name != "all") {
-            let parts: Option<Vec<_>> = name
-                .split('.')
-                .map(|part| {
-                    if let Some(quoted) = part.strip_prefix('«').and_then(|s| s.strip_suffix('»')) {
-                        let valid = !quoted.is_empty() && quoted.chars().all(|c| is_word(c) || c == '\'');
-                        return valid.then_some(quoted);
-                    }
-                    let mut chars = part.chars();
-                    let valid = chars.next().is_some_and(|c| c.is_alphabetic() || c == '_')
-                        && chars.all(|c| is_word(c) || c == '\'');
-                    valid.then_some(part)
-                })
-                .collect();
-            if let Some(parts) = parts {
-                out.push(parts.join("."));
-            }
-        }
-    }
-    out
-}
+pub use codex_check_common::{lean_import_tails, lean_imported_names};
 
 /// All matches of `(?:N\d{2}|OQ-\d{2}|RT-\d{2})` (no word boundaries, as in the validator).
 pub fn research_ref_tokens(text: &str) -> Vec<String> {

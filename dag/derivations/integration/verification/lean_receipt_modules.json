@@ -395,7 +395,8 @@
       "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/torsor_and_operations_verification.json"
     },
     {
-      "module": "MinimalSeparation",
+      "module": "Aleph.«0.1.4.0.0.SeparationProgress»",
+      "aliases": ["MinimalSeparation"],
       "namespace": "OmegaCodex.MinimalSeparation.",
       "allowed_axioms": [
         "Quot.sound",
@@ -403,9 +404,10 @@
       ],
       "imports": [
         "TorsorAndOperations",
-        "ZeroEquivalence"
+        "Aleph.«0.0.2.1.1.ZeroEquivalence»"
       ],
-      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json"
+      "receipt": "dag/derivations/integration/verification/aleph_wave2/separation_progress.json",
+      "scoped_project": true
     },
     {
       "module": "RetentionAndRefusal",
@@ -442,10 +444,11 @@
       ],
       "imports": [
         "TorsorAndOperations",
-        "MinimalSeparation",
+        "Aleph.«0.1.4.0.0.SeparationProgress»",
         "RetentionAndRefusal"
       ],
-      "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json"
+      "receipt": "dag/derivations/integration/verification/aleph_wave2/internal_metatheory.json",
+      "scoped_project": true
     },
     {
       "module": "ProfilePreorderAndGenerator",
@@ -489,10 +492,14 @@
         "propext"
       ],
       "imports": [
-        "MinimalSeparation",
+        "Aleph.«0.1.4.0.0.SeparationProgress»",
         "WitnessedDifference.GenesisConstruction"
       ],
-      "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/admission_replay_verification.json"
+      "receipt": "dag/derivations/integration/verification/aleph_wave2/admission_replay.json",
+      "scoped_project": true,
+      "scoped_import_sources": {
+        "GenerativeHistoryCompression": "fm/lean/Archive/GenerativeHistoryCompression.lean"
+      }
     },
     {
       "module": "WitnessedDifference.FiniteDistinction",
@@ -2136,10 +2143,11 @@
         "propext"
       ],
       "imports": [
-        "MinimalSeparation",
+        "Aleph.«0.1.4.0.0.SeparationProgress»",
         "InternalMetatheory"
       ],
-      "receipt": "dag/derivations/08_succession/evidence/lean_receipts/admission_acyclicity_verification.json"
+      "receipt": "dag/derivations/integration/verification/aleph_wave2/admission_acyclicity.json",
+      "scoped_project": true
     },
     {
       "module": "WitnessedDifference.CabelloParity",
@@ -2326,9 +2334,10 @@
         "propext"
       ],
       "imports": [
-        "MinimalSeparation"
+        "Aleph.«0.1.4.0.0.SeparationProgress»"
       ],
-      "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/rule_coverage_blindness_verification.json"
+      "receipt": "dag/derivations/integration/verification/aleph_wave2/rule_coverage_blindness.json",
+      "scoped_project": true
     },
     {
       "module": "Regime4Renaming",
@@ -2338,9 +2347,10 @@
         "propext"
       ],
       "imports": [
-        "MinimalSeparation"
+        "Aleph.«0.1.4.0.0.SeparationProgress»"
       ],
-      "receipt": "dag/derivations/integration/evidence/lean_receipts/regime4_renaming_verification.json"
+      "receipt": "dag/derivations/integration/verification/aleph_wave2/regime4_renaming.json",
+      "scoped_project": true
     },
     {
       "module": "WitnessedDifference.RungIso",
@@ -10120,13 +10130,17 @@
         "propext"
       ],
       "imports": [
-        "MinimalSeparation",
+        "Aleph.«0.1.4.0.0.SeparationProgress»",
         "AdmissionReplay",
         "WitnessedDifference.IdentificationUndo",
         "WitnessedDifference.CancellationCertificate"
       ],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/math_pascal_layout/RegimeControls.json",
-      "scoped_project": true
+      "receipt": "dag/derivations/integration/verification/aleph_wave2/regime_controls.json",
+      "scoped_project": true,
+      "scoped_import_sources": {
+        "GenerativeHistoryCompression": "fm/lean/Archive/GenerativeHistoryCompression.lean",
+        "WitnessedDifference.Core": "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
+      }
     },
     {
       "module": "Reasoning.OperationalCensus",

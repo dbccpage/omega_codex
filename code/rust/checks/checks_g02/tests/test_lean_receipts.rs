@@ -481,7 +481,17 @@ fn test_closure_parser_follows_every_import_form() {
         assert_eq!(closure, ["lean4/ScratchLeaf.lean", "lean4/ScratchMiddle.lean"], "{form}");
     }
     assert_eq!(lean_imported_modules("import «l1c_lp_cochains»"), ["l1c_lp_cochains"]);
+    let flat = "Aleph.«0.1.4.0.0.SeparationProgress»";
+    assert_eq!(lean_imported_modules(&format!("import {flat} B.C")), [flat, "B.C"]);
+    assert_eq!(module_source_rel(flat), "fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean");
+    assert!(lean_imported_modules("import Aleph.«unclosed.1 Invalid.").is_empty());
     assert_eq!(lean_imported_modules("import A B.C -- D\nimport all\n-- import E\nimporting F\n"), ["A", "B.C"]);
+    let previous = module_config("MinimalSeparation").unwrap();
+    assert_eq!(previous.module, flat);
+    let scoped = module_config("Reasoning.RegimeControls").unwrap();
+    assert_eq!(scoped.scoped_import_sources["WitnessedDifference.Core"],
+        "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean");
+    assert!(codex_check_common::validate_scoped_import("X", "../old/X.lean").is_err());
 }
 
 // ---------------------------------------------------------------------------------------
@@ -591,6 +601,8 @@ fn scoped_project_checks_lakes_resolved_import_source() {
         module: "FixtureResult".into(), namespace: "FixtureResult.".into(),
         allowed_axioms: BTreeSet::new(), imports: vec!["FixtureInput".into()],
         receipt: "FixtureResult.json".into(), standalone: false, scoped_lakefile: Some("lakefile.toml".into()),
+        aliases: Vec::new(),
+        scoped_import_sources: Default::default(),
     };
     set_input_root("lean4");
     assert_eq!(check(root, &config).unwrap().value()["theorems_checked"], 1);

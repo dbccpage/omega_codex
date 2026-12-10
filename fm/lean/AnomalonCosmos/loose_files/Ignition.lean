@@ -2,7 +2,7 @@ import DerivationBasic
 import Inertia
 import Mention
 import Progress
-import Minimality
+import Aleph.«0.1.3.1.0.GrammarMinimum»
 import Rounds
 import Compression
 import PresentationRelativity
