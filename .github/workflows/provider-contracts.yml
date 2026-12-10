@@ -193,4 +193,4 @@ jobs:
           echo "ALPHA_ENGINE_SOURCE_CLONE=$RUNNER_TEMP/alpha-engine-source" >> "$GITHUB_ENV"
       - name: Complete selected integration tests without truncation
         if: inputs.run_selected
-        run: python -m omega_engine_operations.use_cases.cicd.pr_fast_gate --base "$BASE_REF" --tests-only --lane integration --max-test-files 0
+        run: python -m anomalon.omega_engine.operations.use_cases.cicd.pr_fast_gate --base "$BASE_REF" --tests-only --lane integration --max-test-files 0
