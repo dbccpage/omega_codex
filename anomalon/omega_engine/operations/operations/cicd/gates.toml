@@ -13,6 +13,14 @@ timeout = 1200
 why = "The Rust kernels and every check crate (code/rust/checks/*) must compile. --workspace includes the check crates alongside the default packages."
 
 [[gate]]
+id = "woland_v003_tape_tests"
+disposition = "REQUIRED"
+run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "src/rust/omega_engine/woland_v003/Cargo.toml"]
+paths = ["src/rust/omega_engine/woland_v003/**"]
+timeout = 1200
+why = "woland_v003 is a standalone crate outside code/rust. This runs its tape tests when that tree changes. A clean machine runs cargo fetch --locked on the same manifest before --offline."
+
+[[gate]]
 id = "zed_adapter_tests"
 disposition = "REQUIRED"
 run = ["cargo", "test", "--offline", "--locked", "--manifest-path", "code/rust/solvers/zed/Cargo.toml", "-p", "omega_zed_solver"]
