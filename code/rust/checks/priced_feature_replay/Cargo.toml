@@ -1,0 +1,12 @@
+[package]
+name = "priced_feature_replay"
+version = "0.1.0"
+edition = "2021"
+description = "Replay task-bound Aleph priced-feature receipts against an independently supplied instrument table"
+
+[dependencies]
+normal_forms = { path = "../normal_forms" }
+num-bigint = "0.4"
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["arbitrary_precision", "raw_value"] }
+sha2 = "0.10"
