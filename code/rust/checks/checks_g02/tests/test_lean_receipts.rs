@@ -345,6 +345,22 @@ mod with_dag_validator {
     }
 
     #[test]
+    fn unused_scoped_module_cannot_borrow_an_imported_source() {
+        let config = module_config("Reasoning.RegimeControls").unwrap();
+        let receipt = reviewed(&config);
+        let mut sources = config.scoped_import_sources.clone();
+        sources.insert("UnimportedModule".into(), sources["WitnessedDifference.Core"].clone());
+        let mut dag = read_json("dag/derivation_dag.json").unwrap();
+        dag["lean_inventory"] = json!([{
+            "module": config.module, "source": receipt["source"], "receipt": config.receipt,
+            "scoped_project": true, "scoped_import_sources": sources,
+            "theorems_checked": receipt["theorems_checked"], "allowed_axioms": config.allowed_axioms,
+        }]);
+        let error = validate(&J::parse(&dag.to_string()).unwrap(), &Source::repo()).unwrap_err();
+        assert_eq!(error, "Scoped import source UnimportedModule is outside the closure of Reasoning.RegimeControls");
+    }
+
+    #[test]
     fn recovered_structures_discharge_the_assigned_claims() {
         let dag = read_json("dag/derivation_dag.json").unwrap();
         let nodes: BTreeMap<_, _> = dag["nodes"].as_array().unwrap().iter()

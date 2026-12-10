@@ -101,7 +101,7 @@ fn module_rel(module: &str) -> String {
 /// Repository Lean sources in the transitive import closure of `module` (module excluded),
 /// sorted. Import commands are read with their `public`, `meta` and `all` modifiers.
 pub fn lean_import_closure(src: &Source, module: &str) -> Vec<String> {
-    closure_with(module, module_rel, |rel| src.is_file(rel), |rel| src.lean_imports(rel))
+    sorted(closure_with(module, module_rel, |rel| src.is_file(rel), |rel| src.lean_imports(rel)).into_values())
 }
 
 fn closure_with(
@@ -109,17 +109,17 @@ fn closure_with(
     module_rel: impl Fn(&str) -> String,
     is_file: impl Fn(&str) -> bool,
     imports: impl Fn(&str) -> Vec<String>,
-) -> Vec<String> {
+) -> BTreeMap<String, String> {
     let mut seen: HashSet<String> = HashSet::from([module.to_string()]);
     let mut stack = vec![module.to_string()];
-    let mut out = Vec::new();
+    let mut out = BTreeMap::new();
     while let Some(m) = stack.pop() {
         let rel = module_rel(&m);
         if !is_file(&rel) {
             continue;
         }
         if m != module {
-            out.push(rel.clone());
+            out.insert(m, rel.clone());
         }
         for name in imports(&rel) {
             if seen.insert(name.clone()) {
@@ -127,7 +127,6 @@ fn closure_with(
             }
         }
     }
-    out.sort();
     out
 }
 
@@ -340,14 +339,14 @@ pub fn validate_dag_data(data: &J, src: &Source, opts: Options) -> Result<Summar
         let resolve = |name: &str| overrides.get(name).and_then(J::as_str)
             .map(str::to_owned).unwrap_or_else(|| module_rel(name));
         let expected_closure = closure_with(module, resolve, |rel| memo.is_file(rel), |rel| memo.lean_imports(rel));
-        if let Some(omitted) = expected_closure.iter().find(|rel| !closure.has(rel)) {
-            return Err(format!("Receipt {rec_rel} import_closure omits transitive import {omitted}"));
-        }
-        let expected_set: HashSet<&str> = expected_closure.iter().map(String::as_str).collect();
         for (name, path) in overrides.members() {
-            if !expected_set.contains(path.as_str().unwrap_or_default()) {
+            if expected_closure.get(name).map(String::as_str) != path.as_str() {
                 return Err(format!("Scoped import source {name} is outside the closure of {module}"));
             }
+        }
+        let expected_set: BTreeSet<&str> = expected_closure.values().map(String::as_str).collect();
+        if let Some(omitted) = expected_set.iter().find(|rel| !closure.has(rel)) {
+            return Err(format!("Receipt {rec_rel} import_closure omits transitive import {omitted}"));
         }
         let extra = sorted(
             closure.members().iter().filter(|(k, _)| !expected_set.contains(k.as_str())).map(|(k, _)| k.clone()),
