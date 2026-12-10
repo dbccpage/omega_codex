@@ -1,5 +1,5 @@
 import Research.UnnamedStructure.C2.UnnamedStructure
-import WitnessedDifference.ContextParityCertificates
+import ContextParityCertificates
 
 namespace Unnamed.LocalDifference
 

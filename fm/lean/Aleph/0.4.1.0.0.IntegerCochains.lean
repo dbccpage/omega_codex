@@ -1,28 +1,12 @@
-/- Imported so that this repository carries its own Lean evidence.
-   Original sha256: 6fe043d3096d4b03b5bcb575feb37dd7cd4d4898f7799d7205bdef1fb7aafcb7 (bytes as found)
-   Imported on    : 2026-10-23
-   Module         : Imported.LegacyTopLevel.Level17HodgeDecomposition
-   Reason         : MSS-N
-   Changes        : local import lines rewritten to the Imported namespace; line endings normalised to LF;
-                    no declaration, proof or comment of the original was edited.
-                    Port notes (version drift): none.
-   Renamed        : 2026-10-27, directory and namespace names only (lean4/RENAMES.json).
-   AuthorityEffect: None. -/
-/-!
-# Level 17: Discrete Hodge Decomposition & BQNF Cochains
+import Aleph.«0.4.0.0.0.CyclePeriod»
 
-Formalizes the discrete Hodge decomposition on finite 1-cochains:
-* Cochain complex C⁰ --d₀--> C¹ --d₁--> C² with d₁ ∘ d₀ = 0
-* Coboundary operator d₀, cocycle operator d₁
-* Adjoint boundary d₀* and coboundary d₁*
-* Harmonic cocycles: H¹ = ker(d₁) ∩ ker(d₀*)
-* Orthogonality: im(d₀) ⟂ H¹
-* Direct sum decomposition: C¹ = im(d₀) ⊕ H¹ ⊕ im(d₁*)
+/-!
+Three integer edge values with two vertex potentials. The induced coboundary is nilpotent and orthogonal to every cochain satisfying the two harmonic equations.
 -/
 
 namespace MSSN.Level17
 
-/-- A 3-dimensional discrete cochain vector over integers or rationals. -/
+/-- The three integer edge values of the restricted cycle. -/
 structure Cochain1 where
   e1 : Int
   e2 : Int
@@ -97,3 +81,29 @@ theorem exact_harmonic_flow_vanishes (v1 v2 : Int) (hHarm : isHarmonic (d0 v1 v2
 #print axioms exact_harmonic_flow_vanishes
 
 end MSSN.Level17
+
+namespace Aleph.CyclePeriod
+
+/-- Coordinates in cycle edge order 0→1, 1→2, 2→0. -/
+def threeValues (x y z : Int) : Fin 3 → Int
+  | ⟨0, _⟩ => x
+  | ⟨1, _⟩ => y
+  | ⟨2, _⟩ => z
+
+def fromCochain (c : MSSN.Level17.Cochain1) : C1 := threeValues c.e1 c.e2 c.e3
+
+theorem period_fromCochain (c : MSSN.Level17.Cochain1) : period (fromCochain c) = MSSN.Level17.d1 c :=
+  rfl
+
+/-- The restricted two-potential model identifies vertices 0 and 2 of the cycle. -/
+theorem from_restricted_d0 (x y : Int) :
+    fromCochain (MSSN.Level17.d0 x y) = d0 (threeValues x y x) := by
+  funext i
+  match i with
+  | ⟨0, _⟩ => rfl
+  | ⟨1, _⟩ => rfl
+  | ⟨2, _⟩ => simp [fromCochain, MSSN.Level17.d0, d0, threeValues, tgt, src]
+
+#print axioms from_restricted_d0
+
+end Aleph.CyclePeriod

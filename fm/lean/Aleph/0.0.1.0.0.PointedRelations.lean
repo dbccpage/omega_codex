@@ -42,8 +42,14 @@ theorem receive_exact (frame : List UInt8) :
     receive frame = some .mark ↔ frame = markBytes := by
   unfold receive
   by_cases h : frame = markBytes
-  · simp [h]
-  · simp [h]
+  · rw [if_pos h]
+    exact ⟨fun _ => h, fun _ => rfl⟩
+  · rw [if_neg h]
+    constructor
+    · intro bad
+      nomatch bad
+    · intro eq
+      exact False.elim (h eq)
 
 /-- A near-miss frame `<?` is refused. -/
 theorem malformed_refused : receive [0x3C, 0x3F] = none := by decide

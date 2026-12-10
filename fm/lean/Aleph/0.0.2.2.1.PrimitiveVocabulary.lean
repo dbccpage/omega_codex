@@ -1,6 +1,6 @@
 import Aleph.«0.0.1.2.0.Apartness»
 import Aleph.«0.0.2.2.0.DifferenceVocabulary»
-import Eschaton
+import RelationFoundations
 import EncounterAlignment
 import EncounterPerformance
 

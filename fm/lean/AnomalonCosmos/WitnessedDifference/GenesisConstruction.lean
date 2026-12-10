@@ -1,4 +1,4 @@
-import WitnessedDifference.GenerativeHistoryCompression
+import GenerativeHistoryCompression
 
 /-!
 # Literal-root construction and replay correspondence

@@ -1,5 +1,5 @@
-import Level17HodgeDecomposition
-import Level18ZeroFloatLaw
+import Aleph.«0.4.1.0.0.IntegerCochains»
+import Aleph.«0.4.1.0.1.ObjectiveGap»
 
 namespace Reasoning.GradeOne.CochainArithmetic
 

@@ -1,21 +1,8 @@
-/- Review scope: integer finite fixtures and stated hypotheses; no general real Lp, Clarkson, or Schatten theorem. AuthorityEffect: None. -/
-import Init.Omega
 import LpCochains
+import Aleph.«0.4.1.0.0.IntegerCochains»
 
 /-!
-# LP-WEAK-DUALITY: Universal Hölder Weak Duality for Circulation Witnesses
-
-This module mechanizes universal Hölder weak duality for discrete cochain complexes
-and circulation witnesses in Paper 037 (Finite Obstruction Calculus).
-
-For any circulation W satisfying the divergence-free condition d₀* W = 0,
-and for any gauge potential p:
-  ⟨W, h⟩ ≤ ‖W‖_q * ‖h - d₀ p‖_p
-
-Specifically, for the conjugate pair (p, q) = (1, ∞):
-  ⟨W, h⟩ ≤ ‖W‖_∞ * ‖h - d₀ p‖_1
-
-AuthorityEffect: None.
+The integer three-edge model uses the residual h − d₀p. A divergence-free test vector supplies a lower bound for every supplied potential.
 -/
 
 /-- Discrete adjoint divergence operator d0* mapping edge cochain to vertex charges. -/
@@ -97,3 +84,17 @@ theorem holder_weak_duality_divergence_free (W : Cochain3) (h : Cochain3) (p : P
 #print axioms dot3_le_linf_mul_l1
 #print axioms holder_weak_duality_1_inf
 #print axioms holder_weak_duality_divergence_free
+
+namespace Aleph.CyclePeriod
+
+def circulationEdges (c : Cochain3) : C1 := threeValues c.e0 c.e1 c.e2
+
+/-- In the subtractive residual convention, changing the potential preserves the signed period. -/
+theorem residual_period (h : Cochain3) (p : Potential3) :
+    period (circulationEdges (residual3 h p)) = period (circulationEdges h) := by
+  dsimp [period, circulationEdges, threeValues, residual3]
+  omega
+
+#print axioms residual_period
+
+end Aleph.CyclePeriod
