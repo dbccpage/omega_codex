@@ -3,7 +3,7 @@
 
 AuthorityEffect: None.
 
-One file. The English of the construction is this comment. Thirteen theorems
+One file. The English of the construction is this comment. Seventeen theorems
 follow. They use Lean's `True : Prop`. No Boolean computation is introduced.
 
 ## The definitions
@@ -55,7 +55,13 @@ Preserving the demand forces separation: every adequate replacement report
 must distinguish cases whose required answers differ.
 
 The refinement `rho a = (pi a, N a)` retains the report and supplies the
-demanded answer.
+demanded answer. The same shape, for an arbitrary report and demand, is
+`Joint pi need a = (pi a, need a)`. The old report and the demand both
+factor through it. Two cases receive the same joint report exactly when
+the old report agrees and the demanded answer agrees. Any other report
+through which both factor separates every pair that `Joint` separates.
+That comparison is about retained distinctions. It does not assign a
+numeric cost, and it does not build a free object.
 
 Weakening the demand works: a constant required answer can be supplied by the
 original mark report.
@@ -66,7 +72,7 @@ claim that the admission supplies it.
 Terms: `Mark` is `Unit`. `Admission` and `Report` are `X → R`. `Demand` is
 `X → Q`. `C` and `S` are the mark comparison and the unconditional predicate.
 The occasions are `alpha` and `omega`. `pi` sends both to `()`. `N` returns
-the occasion.
+the occasion. `Joint pi need a` is the pair `(pi a, need a)`.
 
 Source: stipulated in this file. `Mark` is the shape of `aleph:sec_0`.
 The witnessed obstruction is the shape of `aleph:sec_2`.
@@ -179,6 +185,37 @@ def Nsame : Demand Occasion Mark := fun _ => ()
 theorem constant_need_factors : Factors pi Nsame :=
   ⟨fun _ => (), fun _ => rfl⟩
 
+/-- The report that keeps the old report and the demanded answer. -/
+def Joint {X R Q : Type} (pi : Report X R) (need : Demand X Q) : X → R × Q :=
+  fun a => (pi a, need a)
+
+/-- The old report and the demand both factor through `Joint`. -/
+theorem joint_adequate {X R Q : Type} (pi : Report X R) (need : Demand X Q) :
+    (∃ p : R × Q → R, ∀ a, p (Joint pi need a) = pi a) ∧
+      (∃ d : R × Q → Q, ∀ a, d (Joint pi need a) = need a) :=
+  ⟨⟨Prod.fst, fun _ => rfl⟩, ⟨Prod.snd, fun _ => rfl⟩⟩
+
+/-- Agreement of the joint report is agreement of both coordinates. -/
+theorem joint_eq_iff {X R Q : Type} (pi : Report X R) (need : Demand X Q)
+    (a b : X) :
+    Joint pi need a = Joint pi need b ↔ pi a = pi b ∧ need a = need b :=
+  ⟨fun h => ⟨congrArg Prod.fst h, congrArg Prod.snd h⟩,
+   fun h => Prod.ext h.1 h.2⟩
+
+/-- A report that keeps both separates every pair `Joint` separates. -/
+theorem joint_least {X R Q R' : Type} (pi : Report X R) (need : Demand X Q)
+    (rho : X → R') (p : R' → R) (hp : ∀ a, p (rho a) = pi a)
+    (d : R' → Q) (hd : ∀ a, d (rho a) = need a) {a b : X}
+    (hne : Joint pi need a ≠ Joint pi need b) : rho a ≠ rho b := by
+  intro heq
+  apply hne
+  exact (joint_eq_iff pi need a b).mpr
+    ⟨(hp a).symm.trans ((congrArg p heq).trans (hp b)),
+     (hd a).symm.trans ((congrArg d heq).trans (hd b))⟩
+
+/-- The witnessed refinement is the joint report of `pi` and `N`. -/
+theorem rho_eq_joint (a : Occasion) : rho a = Joint pi N a := rfl
+
 #print axioms relation_holds
 #print axioms mark_no_distinction
 #print axioms unit_no_obstruction
@@ -192,5 +229,9 @@ theorem constant_need_factors : Factors pi Nsame :=
 #print axioms paired_separates
 #print axioms paired_factors
 #print axioms constant_need_factors
+#print axioms joint_adequate
+#print axioms joint_eq_iff
+#print axioms joint_least
+#print axioms rho_eq_joint
 
 end Aleph.ANA000.«002.Bare»
