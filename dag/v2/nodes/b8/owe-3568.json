@@ -1,13 +1,13 @@
 {
   "artifacts": [
     {
-      "content_sha256": "78a7594c5d41cdf89d72d6fd416c1fa762f11a68209c82cb4b29219d432a448b",
+      "content_sha256": "636d11bc691b5df79481544a78a55119bcc3eb6b97ba71568406dacedb6c9415",
       "kind": "local_disk",
       "path": "fm/lean/Math/InformationTheory/RelativeCompression.lean",
       "role": "secondary_lean_source"
     },
     {
-      "content_sha256": "e167a51b17001eae86683e9bdb042a41feaa613919199fb9bf3d1b72e20c681d",
+      "content_sha256": "3423ecc9e61ce61b2e9ef6489db547753b3b0eca9208d8162850682c0d4e91df",
       "kind": "local_disk",
       "path": "fm/lean/AnomalonCosmos/U0/RelativeCompressionCompat.lean",
       "role": "secondary_lean_source"
@@ -61,7 +61,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Recovered claim (medium value): Compression: absolute adequacy iff injective on D; signature quotient pQ is exact, adequate and coarsest; chain class-count bound (chain_bounded). Read in dag/derivations/integration/source_reviews/tfqm-proof-review-genesis-derivation.md (sha256 90d53b795bc8), Compression row. A check exists (lean4/DerivationSources/Integration/RecoveredSources/ExternalSources/N19L57G1/Lean4/Derivation/Compression.lean:absolute_adequacy_iff_injective, pQ_coarsest) but no node states this result. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "ab874d1cb073d225b17e326ee4b9ffa096e2749e7f4b8ca842c314fb70dc7ff9",

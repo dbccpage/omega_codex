@@ -8525,37 +8525,41 @@ atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/the_majorana_problem
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/the_majorana_problem_claim_ledger.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/.gitattributes	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/README.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/_dag/dag_evidence.tsv	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/_dag/dag_nodes.tsv	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/_dag/derivations_dag.json	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/_dag/derivations_dag.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/README.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/omega-extension.gitattributes	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/md/03036deabab366037e6ceb43c7b6fc1e828ca7ad42c3f1abaf6650ba2a66ddcc.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/md/09909b94a902521fddbe85e5553da597a1246951fa56fbabb126ea9eedfd859d.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/py/0d44de47ec935170c950038527e33ed0d027f80f596cd606beff0637954fbf71.py	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/rs/0d8db9d5ed3ee6bf92c001037eae8f6ab644ae1c3f0ae1f137882603117e5e51.rs	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/md/0e5866c8c56eb624576b512e2f51f0378271797285bb11c764a9708a234085e1.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/md/0e8c02469dbb30e5280dab7988a3ab812d7b3f9148ba21f84d951e6e44382392.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/rs/1e16f35780cd5ca853d32b6cedff8268678714937d030e34916f6782059e6edd.rs	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/toml/22236bed3c758efa50908cb3b8b6451f3dd09b81bd141b2b0f2b883345387fb7.toml	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/rs/28c855e41dd7fb07467090b2f3de2f51a1e47b82b92fbc1d8b47f4d7ec61f9b0.rs	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/md/2fb2e82be838c2fab14b4b9bb0b5b2fc1b636441780545b6322f9f1f9f174519.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/md/524360bb9ae70ad765b3d4af3f48fac1e710e6bb3e30d20817d3b264414c06b5.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/md/5b02a9cd74ae32c5922770ea1911940e4db265571cb96e3c8a0879bb2615abec.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/rs/659af234e55bb398c55eeeaebab654540618f184c34d268776942b416812d26f.rs	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/md/6991957c4eb15b9550b00904333eef6560530f4f26e769722b54b5c4ca6ff03e.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/md/7e62a501d192da77c2cfcdf165f053ad1ac87c6ba8c29291e8a4a7ab6505f10a.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/rs/7fbf6a51d12bf76b1231bf6f2a85114bf8aa3ade251ddc1afbc745b61cb504c5.rs	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/md/94d599e65738f154ef0604e436b2e084b04c879c965f6015916781ef857a1209.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/rs/975e77f8967dfbc3c2e918bcc9ec39a8faffe97148642ff7dc58966b1c3c89ca.rs	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/md/a53c8117a8762a5c61f37077fc0e1cbc55a9a3516dc6b1055ced6a74969f2460.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/rs/b3aa065a4168dc70cdcf127ebc253638163f3bfb9b5bf3e53cc6ded6c0a7339b.rs	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/md/b4860d325cad8aba746008e05faad7679f560d99e9967da0503ce80d2af36807.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/rs/b8cace3135331d864fd42f7c31593a266f6270dd21ef57d1487fead925d96ca4.rs	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/rs/c0baa5fdc22e11d0c4a65103a5847cdc1eb1efa8808c96323b69993d83881ccc.rs	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/md/d31a50dc48947f359a0519c6452c9b5eb030b0d31a22715312db4e45103cd83d.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/py/d6b681f8446baec3f50e86081c97bcda58a4f9165a96c3083607cba6a93226db.py	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/md/e27d44aa29a9dd9500425c7f55b6336d5af9a34da6c0f7a29981822cb9c421e9.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/md/e7051a16ca9465aba60ebc5c3efc6eb73a096c0f9883339e65d519994e0dfe7d.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/md/e7d912051fb91611a402578555c364fe3126d9500ca21083a3ddb63cae7fcef9.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/md/ef3075ddd7922126b8257e37d23c3784d7a4cd71fa445961f3049da7d9ceff0a.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/py/0d44de47ec935170c950038527e33ed0d027f80f596cd606beff0637954fbf71.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/py/d6b681f8446baec3f50e86081c97bcda58a4f9165a96c3083607cba6a93226db.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/rs/0d8db9d5ed3ee6bf92c001037eae8f6ab644ae1c3f0ae1f137882603117e5e51.rs	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/rs/1e16f35780cd5ca853d32b6cedff8268678714937d030e34916f6782059e6edd.rs	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/rs/28c855e41dd7fb07467090b2f3de2f51a1e47b82b92fbc1d8b47f4d7ec61f9b0.rs	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/rs/659af234e55bb398c55eeeaebab654540618f184c34d268776942b416812d26f.rs	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/rs/7fbf6a51d12bf76b1231bf6f2a85114bf8aa3ade251ddc1afbc745b61cb504c5.rs	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/rs/975e77f8967dfbc3c2e918bcc9ec39a8faffe97148642ff7dc58966b1c3c89ca.rs	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/rs/b3aa065a4168dc70cdcf127ebc253638163f3bfb9b5bf3e53cc6ded6c0a7339b.rs	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/rs/b8cace3135331d864fd42f7c31593a266f6270dd21ef57d1487fead925d96ca4.rs	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/rs/c0baa5fdc22e11d0c4a65103a5847cdc1eb1efa8808c96323b69993d83881ccc.rs	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/originals/toml/22236bed3c758efa50908cb3b8b6451f3dd09b81bd141b2b0f2b883345387fb7.toml	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/archive/source_manifest.tsv	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/attribution_and_licenses.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/Cargo.lock	atlas-archive		no-direct-reference		
@@ -8590,7 +8594,6 @@ atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/python/published_rat
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/python/reference.py	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/python/sources.yaml	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/python/tests/test_macaulay.py	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/sources.yaml	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/rust/agreement.rs	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/rust/apache_verifier.rs	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/rust/approximate_triple_floor.rs	atlas-archive		no-direct-reference		
@@ -8767,37 +8770,27 @@ atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/rust/two_circulant.r
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/rust/verify_global_certificate.rs	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/rust/wall_attainment.rs	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/rust/wall_certificate.rs	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/sources.yaml	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/tests/fixtures/center_witness.txt	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/tests/fixtures/cube_fibers_lean.tsv	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/tests/fixtures/dita_fourier_tile.json	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/tests/fixtures/local-witness/near_fourier.txt	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/tests/fixtures/local-witness/receipt.json	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/tests/fixtures/local-witness/reflected.txt	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/_dag/derivations_dag.json	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/_dag/derivations_dag.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/approximate_triple_floor_counterexample.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/category_deltoid_cusp_collar_singularity.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/category_krawczyk_unsubdivided_candidate_blowup.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/category_moore_penrose_least_squares_annihilation.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/category_off_domain_balance_artifact.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/category_polar_u2_block_completion_dimensional_hallucination.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/category_sos_degree4_tractability_and_pseudo_moment_gap.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/category_unimodular_zerosum_continuous_phase_breakdown.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/category_unproved_hadamard_moduli_bridge.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/derive_mub_c6_ledger.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/fugu_q6_symmetry_2026_12_09.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/grassl-sic-mub-dimension-six.pdf	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/index.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/jsonl_inventory.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/arxiv-2606.13903.pdf	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/arxiv-2607.10615.pdf	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/arxiv-2607.11800.pdf	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/arxiv-2608.18053.pdf	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/arxiv-2609.40311.pdf	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/arxiv-2610.17170.pdf	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/arxiv-2611.06917.pdf	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/arxiv-2611.19809.pdf	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/arxiv-2611.21188.pdf	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/exact-mub-triple-two-fourier-edges-zenodo-23111924.pdf	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/exact-relaxation-four-bases-zenodo-24659616.pdf	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/jaswal-excluding-four-zenodo-23533384.pdf	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/jaswal-triplets-zenodo-23991331.pdf	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/no-szollosi-quadruplet-zenodo-23051062.pdf	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/literature/2025-12-08_to_2026-12-08/openai-math-LICENSE-7ef5c0cc.txt	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/openai-maximum-number-mub-dimension-six.pdf	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/quantum-composite-dimensions-review-q-2026-04-01-2051.pdf	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/robust-nonextension-d6-d15-zenodo-24771472.pdf	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/specified-families-d6-d15-zenodo-24803795.pdf	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/literature/web-leads.jsonl	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/literature_radar_2026_12.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/literature_year_2025-12-08_to_2026-12-08.md	atlas-archive		no-direct-reference		
@@ -8805,19 +8798,132 @@ atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/monograph_d
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6/artifacts/mub6_mu_factor_replacements_20261011.jsonl	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6/artifacts/quadratic_lift_coefficients_20261011.jsonl	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6/theory_of_finite_mub6.jsonl	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_master_classification_and_openai_comparative_synthesis.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_provenance_and_bridge_coverage.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub_openai_bridge_compile_receipt.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_balance_equations_algebraic_syzygy.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_balance_hyperplane_chart_zero_residual.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_candidate_basis_120_real_variables_scaling.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_deltoid_cusp_imaginary_factorization_lines.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_deltoid_cusp_imaginary_hessian_zero.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_distinct_label_metric_ball_repulsion.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_frobenius_displacement_taylor_remainder_dominance.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_haagerup_dephased_minus_one_rows.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_karlsson_ansatz_minus_one_rows.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_permuted_hadamard_breaks_balance_sum.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_phase_ball_atlas_hausdorff_measure_deficit.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_puiseux_chain_rule_zero_derivative.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_quadratic_origin_jacobian_degeneracy.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_quartic_overlap_secant_failure.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_rational_torus_diophantine_obstruction.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_stage_c_lloyd_clustering_corner_leakage.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_tao_matrix_fails_conjecture2_slice.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/omega-extension/artifact_manifest.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/omega-extension/deep_run_ledgers.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/omega-extension/deep_run_report.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/omega-extension/deep_run_terminalization_ledger.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/omega-extension/mub_first_run_A_F.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/omega_library_mub6_2026_12_08.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/openai_bridge_definition_check.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/openai_mub6_le5_external_import.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/reference_brierley_weigert2010_mub_ceilings.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/reference_jaming2010_fourier_dita.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/reference_matolcsi2025_conjecture2.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/reference_szollosi2010_two_circulant.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/balanced_coefficients_20261011.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/balanced_reduction_20261011.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/bounded_export_20261011.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/bounded_expressions_20261011.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/bounded_polynomials_20261011.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/bounded_quartet_equations_20261011.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/derivation_20261011.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/finite_corner_and_minor_20261011.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/derivations.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/execution_receipt.json	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/generic_replay.json	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/replay_rur.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/special_replay.json	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/symbolic_receipt.json	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/test_rur.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/test_symbolic.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/verify_symbolic.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/g1_foundation/branch_elimination_receipt.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/g1_foundation/case_ledger.json	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/g1_foundation/catalog_crosswalk.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/g1_foundation/classification_manifest.json	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/g1_foundation/foundation_receipt.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/g1_foundation/g1_elimination_receipt.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/g1_foundation/polynomial_manifest.json	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/g1_foundation/premise_ledger.json	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/g1_foundation/rejection_suite_receipt.json	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/g1_foundation/reuse_audit.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/g1_foundation/target_audit.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/mu_factor_cancellation_20261011.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/mub6.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/mub6_frontier_synthesis.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/mub6_gap_registry.json	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/mub6_review_and_next_derivation.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/mub6_roadmap.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/next_five_derivations_20261015.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/prompt05_campaign_checks.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/quadratic_coefficients_20261011.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/quadratic_compatibility_20261011.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/quadratic_lift_20261011.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/quadratic_native_20261011.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/subgap_r7_adversarial_audit_note.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/subgap_r7_genuine_separation_specification.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/superseded_notice.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/README.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/generic_point/clique_check.txt	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/generic_point/pt2.ms	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/generic_point/pt2_approx.txt	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/generic_point/pt2_cert.json	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/generic_point/pt2_certgraph.json	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/generic_point/pt2_check.json	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/generic_point/pt2_clq.gp	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/analyse.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/certgraph.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/certroots.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/clique_exact.gp	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/clique_prep.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/eqs2gp.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/exactcheck.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/gen.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/gen_pt2.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/graph.gp	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/mksing.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/param.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/parse.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/roots.gp	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/search6.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/tailsols.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/togp.py	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/special_1_m1_1_i/clique_check.txt	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/special_1_m1_1_i/control_fake_clique.gp	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/special_1_m1_1_i/control_fake_clique.txt	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/special_1_m1_1_i/special.ms	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/special_1_m1_1_i/special.par	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/special_1_m1_1_i/special_approx.txt	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/special_1_m1_1_i/special_cert.json	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/special_1_m1_1_i/special_certgraph.json	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/special_1_m1_1_i/special_check.json	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/special_1_m1_1_i/special_result.json	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/transport_and_syzygy_20261011.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/seed-2312-fixed-cap/fixed-cap.jsonl	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/seed-2312-fixed-cap/neighbors-expanded.jsonl	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/seed-2312-fixed-cap/neighbors.jsonl	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/seed-2312-fixed-cap/parent.jsonl	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/seed-2312-fixed-cap/seed2312.jsonl	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/source-catalog.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/sun_2610.12180v1.pdf	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/theorem_exact_polar_kernel_isometry.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/theorem_first_row_gauge_balance_conservation.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/theorem_mub6_lower_bound_kronecker_construction.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/theorem_mub_projector_gram_spectrum.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/theorem_polar_deficit_trace_bound.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/theorem_quadratic_midpoint_secant_identity.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/theorem_qubit_odd_parity_laurent_vanishing.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/theorem_six_chart_transition_pigeonhole_cover.md	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/theorem_two_circulant_parity_pairing.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/verification-kits.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/what_remains.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/evidence/SHA256SUMS	atlas-archive		no-direct-reference		
@@ -8839,8 +8945,6 @@ atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/README.md	atlas
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/build.py	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/check_decomposition_bijection.py	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/check_dual_home_parity.py	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/_dag/dag_evidence.tsv	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/_dag/dag_nodes.tsv	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/language_maps.py	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/lean_intake.txt	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/render_derivations_dag.py	atlas-archive		no-direct-reference		
@@ -12794,6 +12898,26 @@ atlas/papers/006_quantum_mechanics_and_gravity/006_mub/lean4/lakefile.toml	atlas
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/lean4/lean-toolchain	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/lean4/sources.yaml	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/lean4/v_eq_iu_compact_cover.json	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/arxiv-2606.13903.pdf	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/arxiv-2607.10615.pdf	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/arxiv-2607.11800.pdf	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/arxiv-2608.18053.pdf	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/arxiv-2609.40311.pdf	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/arxiv-2610.17170.pdf	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/arxiv-2611.06917.pdf	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/arxiv-2611.19809.pdf	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/arxiv-2611.21188.pdf	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/exact-mub-triple-two-fourier-edges-zenodo-23111924.pdf	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/exact-relaxation-four-bases-zenodo-24659616.pdf	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/grassl-sic-mub-dimension-six.pdf	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/jaswal-excluding-four-zenodo-23533384.pdf	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/jaswal-triplets-zenodo-23991331.pdf	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/no-szollosi-quadruplet-zenodo-23051062.pdf	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/openai-maximum-number-mub-dimension-six.pdf	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/quantum-composite-dimensions-review-q-2026-04-01-2051.pdf	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/robust-nonextension-d6-d15-zenodo-24771472.pdf	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/specified-families-d6-d15-zenodo-24803795.pdf	atlas-archive		no-direct-reference		
+atlas/papers/006_quantum_mechanics_and_gravity/006_mub/literature/sun_2610.12180v1.pdf	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscript/forced-rays/README.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscript/forced-rays/build.py	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscript/forced-rays/local-replacement/CWT-LICENSE	atlas-archive		no-direct-reference		
@@ -12947,135 +13071,11 @@ atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/artifacts/quadratic_
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/artifacts/quadratic_lift_full_box_compatibility_20261011.json	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/code/deposit_paths.py	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/completion_supplement.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/category_deltoid_cusp_collar_singularity.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/category_krawczyk_unsubdivided_candidate_blowup.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/category_moore_penrose_least_squares_annihilation.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/category_off_domain_balance_artifact.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/category_polar_u2_block_completion_dimensional_hallucination.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/category_sos_degree4_tractability_and_pseudo_moment_gap.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/category_unimodular_zerosum_continuous_phase_breakdown.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/category_unproved_hadamard_moduli_bridge.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/derive_mub_c6_ledger.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/index.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_master_classification_and_openai_comparative_synthesis.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub6_provenance_and_bridge_coverage.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/mub_openai_bridge_compile_receipt.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_balance_equations_algebraic_syzygy.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_balance_hyperplane_chart_zero_residual.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_candidate_basis_120_real_variables_scaling.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_deltoid_cusp_imaginary_factorization_lines.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_deltoid_cusp_imaginary_hessian_zero.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_distinct_label_metric_ball_repulsion.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_frobenius_displacement_taylor_remainder_dominance.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_haagerup_dephased_minus_one_rows.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_karlsson_ansatz_minus_one_rows.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_permuted_hadamard_breaks_balance_sum.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_phase_ball_atlas_hausdorff_measure_deficit.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_puiseux_chain_rule_zero_derivative.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_quadratic_origin_jacobian_degeneracy.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_quartic_overlap_secant_failure.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_rational_torus_diophantine_obstruction.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_stage_c_lloyd_clustering_corner_leakage.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/observation_tao_matrix_fails_conjecture2_slice.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/openai_bridge_definition_check.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/openai_mub6_le5_external_import.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/reference_brierley_weigert2010_mub_ceilings.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/reference_jaming2010_fourier_dita.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/reference_matolcsi2025_conjecture2.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/reference_szollosi2010_two_circulant.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/theorem_exact_polar_kernel_isometry.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/theorem_first_row_gauge_balance_conservation.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/theorem_mub6_lower_bound_kronecker_construction.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/theorem_mub_projector_gram_spectrum.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/theorem_polar_deficit_trace_bound.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/theorem_quadratic_midpoint_secant_identity.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/theorem_qubit_odd_parity_laurent_vanishing.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/theorem_six_chart_transition_pigeonhole_cover.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/theorem_two_circulant_parity_pairing.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/mub6.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/mub6_claim_ledger.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/mub6_executive_checkpoint.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/mub6_global_proof_atlas.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/mub6_paper_update_and_frontier_synthesis_plan.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/balanced_coefficients_20261011.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/balanced_reduction_20261011.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/bounded_export_20261011.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/bounded_expressions_20261011.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/bounded_polynomials_20261011.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/bounded_quartet_equations_20261011.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/derivation_20261011.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/finite_corner_and_minor_20261011.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/derivations.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/execution_receipt.json	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/generic_replay.json	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/replay_rur.py	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/special_replay.json	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/symbolic_receipt.json	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/test_rur.py	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/test_symbolic.py	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/verify_symbolic.py	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/g1_foundation/branch_elimination_receipt.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/g1_foundation/case_ledger.json	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/g1_foundation/catalog_crosswalk.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/g1_foundation/classification_manifest.json	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/g1_foundation/foundation_receipt.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/g1_foundation/g1_elimination_receipt.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/g1_foundation/polynomial_manifest.json	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/g1_foundation/premise_ledger.json	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/g1_foundation/rejection_suite_receipt.json	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/g1_foundation/reuse_audit.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/g1_foundation/target_audit.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/mu_factor_cancellation_20261011.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/mub6.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/mub6_frontier_synthesis.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/mub6_gap_registry.json	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/mub6_review_and_next_derivation.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/mub6_roadmap.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/next_five_derivations_20261015.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/prompt05_campaign_checks.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/quadratic_coefficients_20261011.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/quadratic_compatibility_20261011.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/quadratic_lift_20261011.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/quadratic_native_20261011.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/subgap_r7_adversarial_audit_note.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/subgap_r7_genuine_separation_specification.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/superseded_notice.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/README.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/generic_point/clique_check.txt	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/generic_point/pt2.ms	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/generic_point/pt2_approx.txt	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/generic_point/pt2_cert.json	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/generic_point/pt2_certgraph.json	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/generic_point/pt2_check.json	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/generic_point/pt2_clq.gp	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/analyse.py	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/certgraph.py	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/certroots.py	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/clique_exact.gp	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/clique_prep.py	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/eqs2gp.py	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/exactcheck.py	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/gen.py	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/gen_pt2.py	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/graph.gp	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/mksing.py	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/param.py	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/parse.py	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/roots.gp	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/search6.py	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/tailsols.py	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/togp.py	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/special_1_m1_1_i/clique_check.txt	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/special_1_m1_1_i/control_fake_clique.gp	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/special_1_m1_1_i/control_fake_clique.txt	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/special_1_m1_1_i/special.ms	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/special_1_m1_1_i/special.par	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/special_1_m1_1_i/special_approx.txt	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/special_1_m1_1_i/special_cert.json	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/special_1_m1_1_i/special_certgraph.json	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/special_1_m1_1_i/special_check.json	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/special_1_m1_1_i/special_result.json	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/transport_and_syzygy_20261011.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/scripts/check_manuscript_math.mjs	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/scripts/compute_r7_singular_segre_sos.py	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/scripts/compute_subgap_r6_closure_receipt.py	atlas-archive		no-direct-reference		
@@ -34167,10 +34167,10 @@ dag/derivations/01_pregenesis/evidence/lean_receipts/boundary_receipt_verificati
 dag/derivations/01_pregenesis/evidence/lean_receipts/first_things_verification.json	derivations		no-direct-reference		
 dag/derivations/01_pregenesis/evidence/lean_receipts/horn_soundness_transfer_verification.json	derivations		direct-reference	DER-112	enumeration,logic,model-theory
 dag/derivations/01_pregenesis/evidence/lean_receipts/incidence_label_exchange_verification.json	derivations		direct-reference	DER-707	group-theory,relational-structures,sets-and-relations
-dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json	derivations		direct-reference	DER-16,DER-17,DER-18,DER-19,DER-28	finite-state-behavior,formal-verification,logic,order-theory
+dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json	derivations		no-direct-reference		
 dag/derivations/01_pregenesis/evidence/lean_receipts/link_census_verification.json	derivations		direct-reference	DER-708	enumeration,graph-theory,relational-structures
 dag/derivations/01_pregenesis/evidence/lean_receipts/local_global_obstruction_verification.json	derivations		direct-reference	DER-13,DER-14,DER-15,DER-27,DER-30,OWE-09	algebraic-topology,category-theory,chain-complexes,functional-analysis,graph-theory,group-theory,linear-algebra,optimization,relational-structures
-dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json	derivations		direct-reference	DER-06,DER-07,DER-08,DER-24	discrete-optimization,enumeration,order-theory,relational-structures,sets-and-relations
+dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json	derivations		no-direct-reference		
 dag/derivations/01_pregenesis/evidence/lean_receipts/profile_preorder_and_generator_verification.json	derivations		direct-reference	DER-21,DER-22,DER-23,DER-25,DER-26	discrete-optimization,finite-state-behavior,graph-theory,group-theory,information-theory,order-theory,relational-structures,sets-and-relations
 dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_admission_verification.json	derivations		no-direct-reference		
 dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_admission_verification.replay-2026-11-24.json	derivations		direct-reference	DER-9149	formal-verification,relational-structures
@@ -34909,13 +34909,13 @@ dag/derivations/06_wdp/engine_evidence/der_382/README.md	derivations		direct-ref
 dag/derivations/06_wdp/engine_evidence/evidence/lean_receipts/engine_evidence.json	derivations		direct-reference	DER-373,DER-374,DER-375,DER-376,DER-377,DER-378,DER-379,DER-380,DER-381,DER-382	enumeration,finite-state-behavior,formal-verification,inequalities,logic,order-theory,relational-structures,statistics
 dag/derivations/06_wdp/engine_evidence/evidence/rust_verification.json	derivations		direct-reference	DER-373,DER-374,DER-375,DER-376,DER-377,DER-378,DER-379,DER-380,DER-381,DER-382	enumeration,finite-state-behavior,formal-verification,inequalities,logic,order-theory,relational-structures,statistics
 dag/derivations/06_wdp/evidence/lean_receipts/WitnessRoleAdapter.verification.json	derivations		direct-reference	DER-341	formal-verification,relational-structures
-dag/derivations/06_wdp/evidence/lean_receipts/admission_replay_verification.json	derivations		direct-reference	DER-33,TFQ-0557	category-theory,finite-state-behavior,formal-verification
+dag/derivations/06_wdp/evidence/lean_receipts/admission_replay_verification.json	derivations		no-direct-reference		
 dag/derivations/06_wdp/evidence/lean_receipts/marked_graph_bounds_verification.json	derivations		direct-reference	DER-16041	graph-theory,linear-algebra
 dag/derivations/06_wdp/evidence/lean_receipts/omega_codex_bridge_verification.json	derivations		direct-reference	DER-85,OWE-17	inequalities,linear-algebra,ordered-fields,quantum-formalism,rings-and-algebras
 dag/derivations/06_wdp/evidence/lean_receipts/omega_codex_core_verification.json	derivations		direct-reference	DER-83	functional-analysis,linear-algebra,quantum-formalism
 dag/derivations/06_wdp/evidence/lean_receipts/omega_codex_presentation_verification.json	derivations		direct-reference	DER-600	automata-and-languages,finite-state-behavior
 dag/derivations/06_wdp/evidence/lean_receipts/omega_codex_recovery_verification.json	derivations		direct-reference	DER-84	inequalities,linear-algebra,quantum-formalism
-dag/derivations/06_wdp/evidence/lean_receipts/rule_coverage_blindness_verification.json	derivations		direct-reference	DER-104	finite-state-behavior,relational-structures
+dag/derivations/06_wdp/evidence/lean_receipts/rule_coverage_blindness_verification.json	derivations		no-direct-reference		
 dag/derivations/06_wdp/evidence/lean_receipts/stake_menu_transport_verification.json	derivations		direct-reference	DER-16039	discrete-optimization,enumeration,relational-structures
 dag/derivations/06_wdp/evidence/lean_receipts/trace_and_gluing_verification.json	derivations		direct-reference	DER-16040	enumeration,finite-state-behavior,logic
 dag/derivations/06_wdp/evidence/lean_receipts/wdp_additive_tensor_completion_verification.json	derivations		direct-reference	DER-60,TFQ-0648	category-theory,universal-algebra
@@ -35921,7 +35921,7 @@ dag/derivations/08_succession/der_500_naturals_from_succession.md	derivations		d
 dag/derivations/08_succession/der_93_regime4_admission_acyclicity.md	derivations		direct-reference	DER-93	finite-state-behavior,order-theory
 dag/derivations/08_succession/der_95_obstruction_readings_refuse_perform_rename_cost.md	derivations		direct-reference	DER-95	discrete-optimization,finite-state-behavior,relational-structures
 dag/derivations/08_succession/der_96_obstruction_protocol_witnesses_refusal_memory_guard.md	derivations		direct-reference	DER-96	discrete-optimization,finite-state-behavior,relational-structures
-dag/derivations/08_succession/evidence/lean_receipts/admission_acyclicity_verification.json	derivations		direct-reference	DER-93	finite-state-behavior,order-theory
+dag/derivations/08_succession/evidence/lean_receipts/admission_acyclicity_verification.json	derivations		no-direct-reference		
 dag/derivations/08_succession/evidence/lean_receipts/wdp_additive_reach_containment_verification.json	derivations		direct-reference	DER-149	finite-state-behavior,order-theory,relational-structures
 dag/derivations/08_succession/evidence/lean_receipts/wdp_cancellation_certificate_verification.json	derivations		direct-reference	DER-129	elementary-number-theory,enumeration
 dag/derivations/08_succession/evidence/lean_receipts/wdp_carrying_map_obstruction_verification.json	derivations		direct-reference	DER-147	finite-state-behavior,graph-theory,relational-structures
@@ -38675,7 +38675,7 @@ dag/derivations/integration/agent2_grade_one_remaining/FiniteAuditControls.json	
 dag/derivations/integration/agent2_grade_one_remaining/FiniteImageAndRoots.json	derivations		direct-reference	DER-32067	enumeration,number-theory,sets-and-relations
 dag/derivations/integration/agent2_grade_one_remaining/FiniteTableWitnesses.json	derivations		direct-reference	DER-31746	contextuality,enumeration,sets-and-relations
 dag/derivations/integration/agent2_grade_one_remaining/HigherStageCensus.json	derivations		direct-reference	DER-31727	algebraic-topology,enumeration
-dag/derivations/integration/agent2_grade_one_remaining/ObserverResolution.json	derivations		direct-reference	DER-31708	enumeration,information-theory,relational-structures
+dag/derivations/integration/agent2_grade_one_remaining/ObserverResolution.json	derivations		no-direct-reference		
 dag/derivations/integration/agent2_grade_one_remaining/OperationalCensus.json	derivations		no-direct-reference		
 dag/derivations/integration/agent2_grade_one_remaining/OperationalCensus.replay-2026-11-24.json	derivations		direct-reference	DER-32242	circuit-complexity,enumeration,formal-verification
 dag/derivations/integration/agent2_grade_one_remaining/OrderedPolynomialControls.json	derivations		no-direct-reference		
@@ -38685,7 +38685,7 @@ dag/derivations/integration/agent2_grade_one_remaining/PhaseAndAmplitude.replay-
 dag/derivations/integration/agent2_grade_one_remaining/README.md	derivations		direct-reference	DER-31660,DER-31662,DER-31678,DER-31683,DER-31701,DER-31708,DER-31727,DER-31730,DER-31746,DER-31753,DER-31760,DER-31772,DER-31806,DER-31829,DER-31877,DER-31918,DER-31959,DER-31997,DER-31999,DER-32046,DER-32062,DER-32067,DER-32076,DER-32089,DER-32201,DER-32242,OWE-3660,OWE-3662,OWE-3678,OWE-3679,OWE-3680,OWE-3681,OWE-3683,OWE-3701,OWE-3702,OWE-3708,OWE-3711,OWE-3712,OWE-3727,OWE-3730,OWE-3731,OWE-3736,OWE-3737,OWE-3746,OWE-3748,OWE-3753,OWE-3760,OWE-3772,OWE-3798,OWE-3800,OWE-3806,OWE-3822,OWE-3829,OWE-3844,OWE-3877,OWE-3899,OWE-3900,OWE-3907,OWE-3912,OWE-3918,OWE-3924,OWE-3941,OWE-3943,OWE-3947,OWE-3959,OWE-3960,OWE-3961,OWE-3966,OWE-3967,OWE-3968,OWE-3970,OWE-3972,OWE-3975,OWE-3995,OWE-3997,OWE-3999,OWE-4000,OWE-4003,OWE-4010,OWE-4015,OWE-4021,OWE-4022,OWE-4024,OWE-4025,OWE-4036,OWE-4039,OWE-4042,OWE-4044,OWE-4046,OWE-4054,OWE-4057,OWE-4058,OWE-4060,OWE-4061,OWE-4062,OWE-4063,OWE-4064,OWE-4065,OWE-4067,OWE-4068,OWE-4069,OWE-4070,OWE-4072,OWE-4073,OWE-4076,OWE-4079,OWE-4081,OWE-4083,OWE-4085,OWE-4087,OWE-4088,OWE-4089,OWE-4094,OWE-4096,OWE-4097,OWE-4184,OWE-4190,OWE-4193,OWE-4201,OWE-4205,OWE-4209,OWE-4216,OWE-4217,OWE-4219,OWE-4220,OWE-4223,OWE-4224,OWE-4225,OWE-4229,OWE-4238,OWE-4239,OWE-4240,OWE-4242,OWE-4245	algebraic-topology,category-theory,chain-complexes,circuit-complexity,clifford-algebra,contextuality,differential-equations,differential-geometry,discrete-optimization,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,functional-analysis,geometry,graph-theory,group-theory,inequalities,information-theory,linear-algebra,logic,mechanized-proof,model-theory,monoidal-categories,number-theory,numerical-analysis,operator-theory,optimization,ordered-fields,probability,proof-theory,quantum-bases,quantum-channels,quantum-measurement,quantum-theory,real-analysis,relational-structures,rewriting,rings-and-algebras,scheduling,sets-and-relations,special-relativity,statistics,type-theory,variational-calculus
 dag/derivations/integration/agent2_grade_one_remaining/RankAndSectorModels.json	derivations		direct-reference	DER-32076	linear-algebra,optimization
 dag/derivations/integration/agent2_grade_one_remaining/RegimeControls.json	derivations		no-direct-reference		
-dag/derivations/integration/agent2_grade_one_remaining/RegimeControls.replay-2026-11-24.json	derivations		direct-reference	DER-31959	discrete-optimization,enumeration,rewriting
+dag/derivations/integration/agent2_grade_one_remaining/RegimeControls.replay-2026-11-24.json	derivations		no-direct-reference		
 dag/derivations/integration/agent2_grade_one_remaining/SideFreeExamples.json	derivations		direct-reference	DER-31683	group-theory,relational-structures
 dag/derivations/integration/agent2_grade_one_remaining/SmallGroupTables.json	derivations		direct-reference	DER-31760	algebraic-topology,differential-geometry,enumeration,group-theory
 dag/derivations/integration/agent2_grade_one_remaining/SwapCycleEvidence.json	derivations		direct-reference	DER-31678	chain-complexes,discrete-optimization,group-theory
@@ -38945,7 +38945,7 @@ dag/derivations/integration/evidence/lean_receipts/po_dual_witness_certificate_c
 dag/derivations/integration/evidence/lean_receipts/po_dual_witness_combinatorial_certificates_verification.json	derivations		direct-reference	DER-203	discrete-optimization,graph-theory,linear-algebra
 dag/derivations/integration/evidence/lean_receipts/po_dual_witness_general_certificate_verification.json	derivations		direct-reference	DER-115	formal-verification,linear-algebra,optimization
 dag/derivations/integration/evidence/lean_receipts/po_dual_witness_linear_certificates_verification.json	derivations		direct-reference	DER-202	formal-verification,linear-algebra,optimization
-dag/derivations/integration/evidence/lean_receipts/regime4_renaming_verification.json	derivations		direct-reference	DER-105	category-theory,finite-state-behavior,relational-structures
+dag/derivations/integration/evidence/lean_receipts/regime4_renaming_verification.json	derivations		no-direct-reference		
 dag/derivations/integration/evidence/lean_receipts/requirement_channel_verification.json	derivations		direct-reference	DER-92	finite-state-behavior,formal-verification
 dag/derivations/integration/evidence/lean_receipts/retention_and_refusal_verification.json	derivations		direct-reference	DER-09,DER-10,DER-11,DER-12,TFQ-0539	enumeration,finite-state-behavior,formal-verification,relational-structures,sets-and-relations
 dag/derivations/integration/evidence/lean_receipts/wdp_accountability_instances_verification.json	derivations		direct-reference	DER-349	formal-verification,model-theory,relational-structures
@@ -40333,6 +40333,16 @@ dag/derivations/integration/tfqm_pfprust_2026-11-11/units/tfqm_other-0.map.json	
 dag/derivations/integration/tfqm_pfprust_2026-11-11/units/wdp_functional-0.map.json	derivations		no-direct-reference		
 dag/derivations/integration/tfqm_pfprust_2026-11-11/units/wdp_functional-1.map.json	derivations		no-direct-reference		
 dag/derivations/integration/tfqm_wave1_pure_core_dag_nodes.json	derivations		no-direct-reference		
+dag/derivations/integration/verification/aleph_wave2/admission_acyclicity.json	derivations		direct-reference	DER-93	finite-state-behavior,order-theory
+dag/derivations/integration/verification/aleph_wave2/admission_replay.json	derivations		direct-reference	DER-33,TFQ-0557	category-theory,finite-state-behavior,formal-verification
+dag/derivations/integration/verification/aleph_wave2/internal_metatheory.json	derivations		direct-reference	DER-16,DER-17,DER-18,DER-19,DER-28	finite-state-behavior,formal-verification,logic,order-theory
+dag/derivations/integration/verification/aleph_wave2/lakefile.toml	derivations		no-direct-reference		
+dag/derivations/integration/verification/aleph_wave2/observer_resolution/lakefile.toml	derivations		no-direct-reference		
+dag/derivations/integration/verification/aleph_wave2/observer_resolution/reasoning_observer_resolution.json	derivations		direct-reference	DER-31708	enumeration,information-theory,relational-structures
+dag/derivations/integration/verification/aleph_wave2/regime4_renaming.json	derivations		direct-reference	DER-105	category-theory,finite-state-behavior,relational-structures
+dag/derivations/integration/verification/aleph_wave2/regime_controls.json	derivations		direct-reference	DER-31959	discrete-optimization,enumeration,rewriting
+dag/derivations/integration/verification/aleph_wave2/rule_coverage_blindness.json	derivations		direct-reference	DER-104	finite-state-behavior,relational-structures
+dag/derivations/integration/verification/aleph_wave2/separation_progress.json	derivations		direct-reference	DER-06,DER-07,DER-08,DER-24	discrete-optimization,enumeration,order-theory,relational-structures,sets-and-relations
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/before_derivation_source_layout/test_lggr_finite_decoder_recovery.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/before_derivation_source_layout/v2/test_lggr_collision_recovery.json	derivations		no-direct-reference		
 dag/derivations/integration/verification/evidence/gated_execution_receipts/current/test_code_universe_stage2_mutations.json	derivations		no-direct-reference		
@@ -76084,16 +76094,90 @@ experiments/woland_swarm/paper_claim_ledger.md	experiments		no-direct-reference
 experiments/woland_swarm/paper_claim_ledger.yaml	experiments		no-direct-reference		
 experiments/woland_swarm/verification_receipt.json	experiments		no-direct-reference		
 fm/lean/.gitattributes	lean		no-direct-reference		
+fm/lean/Aleph/0.0.0.0.0.Mark.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.0.0.0.1.Relation.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.0.0.0.2.Reports.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.0.0.0.3.Obstruction.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.0.0.0.4.Refinement.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.0.1.0.0.PointedRelations.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.0.1.1.0.BooleanDifference.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.0.1.2.0.Apartness.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.0.1.3.0.CarrierCut.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.0.2.0.0.PointedInitiality.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.0.2.0.1.OccurrenceSupport.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean	lean	mixed-or-other	direct-reference	DER-16520,DER-16521,DER-16522,DER-16523,DER-16524,DER-16525,DER-16526,DER-16527,DER-16528,DER-16530,DER-16531,DER-16532,DER-16533,DER-24288,DER-24289,DER-24290,DER-24291,DER-24677,DER-24678,DER-24679,OWE-3318,OWE-3319,OWE-3320,OWE-3321,OWE-3322,OWE-3451,OWE-3452,OWE-3453,OWE-3454,OWE-3455,OWE-3456,OWE-3457,OWE-3458,OWE-3460,OWE-3461,OWE-4288,OWE-4289,OWE-4290,OWE-4291,OWE-4305,OWE-4306,OWE-4307,OWE-4308,OWE-4309,OWE-4310,OWE-4311,OWE-4312,OWE-4313,OWE-4314,OWE-4315,OWE-4316,OWE-4317,OWE-4318,OWE-4677,OWE-4678,OWE-4679	category-theory,chain-complexes,elementary-number-theory,formal-verification,linear-algebra,number-theory,order-theory,relational-structures,sets-and-relations,universal-algebra
+fm/lean/Aleph/0.0.2.1.1.ZeroEquivalence.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.0.2.1.2.ApartnessSchemaPrices.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.0.2.1.3.PositiveApartness.lean	lean	mixed-or-other	direct-reference	DER-44914	relational-structures,sets-and-relations
+fm/lean/Aleph/0.0.2.2.0.DifferenceVocabulary.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.0.2.2.1.PrimitiveVocabulary.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.1.0.0.0.ExtensionLabels.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.1.1.0.0.GeneratedCounting.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.1.1.1.0.TallyArithmetic.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.1.1.2.0.SignedDifference.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.1.1.3.0.RatioResidual.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.1.2.0.0.TwoPointIndexObstruction.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.1.3.0.0.ExtensionMinimum.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.1.3.1.0.GrammarMinimum.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.1.3.2.0.ContextualRepair.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.1.3.3.0.InstrumentCosts.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean	lean	mixed-or-other	direct-reference	DER-06,DER-07,DER-08,DER-24	discrete-optimization,enumeration,order-theory,relational-structures,sets-and-relations
+fm/lean/Aleph/0.2.0.0.0.ReportTerms.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.2.0.1.0.EmptyReportBoundary.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.2.0.1.1.RetainBoundary.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.2.0.1.2.StableLabelBoundary.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.2.0.1.3.RenewBoundary.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.2.0.1.4.InitialReportBoundary.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.2.1.0.0.Collision.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.2.1.1.0.FiniteDecoder.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.2.1.2.0.FeatureReports.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.2.2.0.0.ObserverResolution.lean	lean	mixed-or-other	direct-reference	DER-31708	enumeration,information-theory,relational-structures
+fm/lean/Aleph/0.2.2.0.1.FiniteReportNormalForm.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.2.3.0.0.ObserverBridge.lean	lean	mixed-or-other	direct-reference	OWE-3338	information-theory,sets-and-relations
+fm/lean/Aleph/0.2.3.1.0.QuotientDescent.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.3.0.0.0.SeparatingLessons.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.3.0.1.0.ActivePairLedger.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.3.0.2.0.WitnessExtraction.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.3.0.3.0.FinitePractice.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.3.0.4.0.PoolRefusal.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.3.1.0.0.MemoryRecall.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.3.1.1.0.NeedLabelLedger.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.3.1.2.0.PoolCapacity.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.3.1.3.0.RecordedReceipts.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.3.2.0.0.MemoryConflict.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.3.2.1.0.BeliefTransport.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.3.2.2.0.PotentialGame.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.3.2.3.0.JointReports.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.3.3.0.0.Passage.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.3.3.0.1.PassageReports.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.3.3.1.0.PracticePassage.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.3.3.1.1.PracticeReceipts.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.4.1.0.0.IntegerCochains.lean	lean	mixed-or-other	direct-reference	DER-24362,DER-24363,OWE-4362,OWE-4363	chain-complexes,linear-algebra
+fm/lean/Aleph/0.4.1.0.1.ObjectiveGap.lean	lean	mixed-or-other	direct-reference	DER-24364,DER-24365,OWE-4364,OWE-4365	inequalities,optimization,order-theory,rings-and-algebras
+fm/lean/Aleph/0.4.1.1.0.CirculationBounds.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.6.0.0.0.IntegerInterval.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.8.0.0.0.BilateralRecordChecker.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.8.1.0.0.FiniteReportIR.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.8.2.0.0.PassageCertificates.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.8.2.1.0.QuotientClassifiers.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.8.2.1.1.RepairWitnesses.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.8.2.1.2.ReportedBoundaries.lean	lean	mixed-or-other	direct-reference	DER-17109,DER-17110	formal-verification,logic,relational-structures
+fm/lean/Aleph/0.8.2.1.3.ReportedLifts.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.8.2.1.4.ReportedSpines.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.8.2.2.0.MeasuredRepairs.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.8.4.0.0.BoundedMachineEvaluation.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.8.4.0.1.KleeneEvaluationCertificates.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.8.4.1.0.UnaryGrammarWords.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.9.0.0.0.AxiomReport.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/DeclarationOwners.tsv	lean		no-direct-reference		
 fm/lean/AnomalonCosmos/AlphaEngine/Branch.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/AlphaEngine/Grades.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/AlphaEngine/Kernel.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/AlphaEngine/Lift.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/AlphaEngine/Phases.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/AntimorphicInvolution.lean	lean	pascal-case	direct-reference	DER-16556,DER-16557,OWE-4341,OWE-4342	category-theory,graph-theory,group-theory
-fm/lean/AnomalonCosmos/Apartness.lean	lean	pascal-case	direct-reference	DER-44914	relational-structures,sets-and-relations
-fm/lean/AnomalonCosmos/ApartnessSchemaPrices.lean	lean	pascal-case	direct-reference	DER-90	logic,proof-theory,relational-structures
 fm/lean/AnomalonCosmos/Authorization/AuthIncompleteness/Core.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/Beginning.lean	lean	pascal-case	direct-reference	DER-333	category-theory,graph-theory,relational-structures
 fm/lean/AnomalonCosmos/CognitiveWarfare/AtlasSpineLinks.lean	lean	pascal-case	direct-reference	DER-10535,DER-10536,DER-10537,DER-10538	chain-complexes,contextuality,enumeration,finite-state-behavior,formal-verification,graph-theory,logic,sets-and-relations
 fm/lean/AnomalonCosmos/CognitiveWarfare/CapabilityAdequacy.lean	lean	pascal-case	direct-reference	DER-10605	formal-verification,sets-and-relations
 fm/lean/AnomalonCosmos/CognitiveWarfare/CodeArena.lean	lean	pascal-case	direct-reference	DER-10539,DER-10540,DER-10541	elementary-number-theory,enumeration,finite-state-behavior,formal-verification,linear-algebra
@@ -76140,7 +76224,6 @@ fm/lean/AnomalonCosmos/GenesisCompUniv.lean	lean	pascal-case	no-direct-reference
 fm/lean/AnomalonCosmos/GenesisComputation.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/GenesisContextDecision.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/GrammarCeiling.lean	lean	pascal-case	direct-reference	DER-24359,OWE-4359	elementary-number-theory,inequalities
-fm/lean/AnomalonCosmos/GrammarDepthCeiling.lean	lean	pascal-case	direct-reference	DER-24360,OWE-4360	automata-and-languages,universal-algebra
 fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/LGGR.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/LggrNonFactorization.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/ShadowBoundary.lean	lean	pascal-case	direct-reference	DER-24385,DER-24386,DER-24387,DER-24388,DER-24389,OWE-3336,OWE-3337,OWE-4385,OWE-4386,OWE-4387,OWE-4388,OWE-4389	category-theory,information-theory,sets-and-relations
@@ -76148,46 +76231,23 @@ fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean	lean	pascal-case	direct-reference	OWE-
 fm/lean/AnomalonCosmos/LGGR/WorldLGGRWitness.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/LGGR/lakefile.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/AnomalonCosmos/LGGRPrimitiveDifference.lean	lean	pascal-case	direct-reference	DER-24288,DER-24289,DER-24290,DER-24291,DER-24677,DER-24679	category-theory,chain-complexes,elementary-number-theory,formal-verification,order-theory,relational-structures,sets-and-relations
-fm/lean/AnomalonCosmos/Level17HodgeDecomposition.lean	lean	pascal-case	direct-reference	DER-24362,DER-24363,OWE-4362,OWE-4363	chain-complexes,linear-algebra
-fm/lean/AnomalonCosmos/Level18ZeroFloatLaw.lean	lean	pascal-case	direct-reference	DER-24364,DER-24365,OWE-4364,OWE-4365	inequalities,optimization,order-theory,rings-and-algebras
 fm/lean/AnomalonCosmos/Lib.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/LiftPatchSemantics.lean	lean	pascal-case	direct-reference	DER-24367,OWE-4367	finite-state-behavior,formal-verification
-fm/lean/AnomalonCosmos/LpWeakDuality.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/LpWeakDuality_legacy.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/MinimalSeparation.lean	lean	pascal-case	direct-reference	DER-06,DER-07,DER-08,DER-24	discrete-optimization,enumeration,order-theory,relational-structures,sets-and-relations
-fm/lean/AnomalonCosmos/MinimalSeparation_studies.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/Minimality.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/MinimalityF.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/NoOutside.lean	lean	pascal-case	direct-reference	DER-44923	formal-verification,sets-and-relations
 fm/lean/AnomalonCosmos/NoOutsideFidelity.lean	lean	pascal-case	direct-reference	DER-17106	category-theory,relational-structures
 fm/lean/AnomalonCosmos/ObsDescent.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/Observation.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/ObservationIdentity.lean	lean	pascal-case	direct-reference	DER-13001	enumeration,epistemology,formal-verification
-fm/lean/AnomalonCosmos/ObserverBridge.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/ObserverResolution.lean	lean	pascal-case	direct-reference	DER-31708	enumeration,information-theory,relational-structures
 fm/lean/AnomalonCosmos/OccurrenceLadder.lean	lean	pascal-case	direct-reference	DER-86	finite-state-behavior,logic,relational-structures,sets-and-relations
 fm/lean/AnomalonCosmos/OntologyBasic.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/OntologyPrimitiveBridge.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/OperationTreeFold.lean	lean	pascal-case	direct-reference	DER-24379,OWE-4379	formal-verification,universal-algebra
 fm/lean/AnomalonCosmos/PencilReleaseTest.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/PrimitiveAdmissibleRepair.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/PrimitiveCats.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/PrimitiveContact.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/PrimitiveDifference.lean	lean	pascal-case	direct-reference	DER-01,DER-16520,DER-16521,DER-16522,DER-16523,DER-16524,DER-16525,DER-16526,DER-16527,DER-16528,DER-16530,DER-16531,DER-16532,DER-16533,DER-24288,DER-24289,DER-24290,DER-24291,DER-24677,DER-24678,DER-24679,OWE-3318,OWE-3319,OWE-3320,OWE-3321,OWE-3322,OWE-3451,OWE-3452,OWE-3453,OWE-3454,OWE-3455,OWE-3456,OWE-3457,OWE-3458,OWE-3460,OWE-3461,OWE-4288,OWE-4289,OWE-4290,OWE-4291,OWE-4305,OWE-4306,OWE-4307,OWE-4308,OWE-4309,OWE-4310,OWE-4311,OWE-4312,OWE-4313,OWE-4314,OWE-4315,OWE-4316,OWE-4317,OWE-4318,OWE-4677,OWE-4678,OWE-4679	category-theory,chain-complexes,elementary-number-theory,formal-verification,group-theory,linear-algebra,number-theory,order-theory,relational-structures,sets-and-relations,universal-algebra
 fm/lean/AnomalonCosmos/PrimitiveDifference_legacy_8b0bfec5.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/AnomalonCosmos/PrimitiveDifference_sharedkernel_c90fbc22.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/AnomalonCosmos/PrimitiveDifference_tfqm_c10d4792.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/PrimitiveLiftCandidate.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/PrimitiveLiftCertificate.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/PrimitiveObstructionPipeline.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/PrimitivePassage.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/PrimitiveRepairBoundary.lean	lean	pascal-case	direct-reference	DER-17109	formal-verification,logic
-fm/lean/AnomalonCosmos/PrimitiveRepairCertificate.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/PrimitiveRepairWitness.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/PrimitiveSpineSummary.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/PrimitiveTerminalPacket.lean	lean	pascal-case	direct-reference	DER-17110	formal-verification,relational-structures
-fm/lean/AnomalonCosmos/PrimitiveVocabulary.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/PrimitiveWitness.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/PrimitiveWitnessCompat.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/ProfilePreorderAndGenerator.lean	lean	pascal-case	direct-reference	DER-21,DER-22,DER-23,DER-25,DER-26	discrete-optimization,finite-state-behavior,graph-theory,group-theory,information-theory,order-theory,relational-structures,sets-and-relations
 fm/lean/AnomalonCosmos/Regime4Renaming.lean	lean	pascal-case	direct-reference	DER-105	category-theory,finite-state-behavior,relational-structures
@@ -76207,9 +76267,7 @@ fm/lean/AnomalonCosmos/RuleCoverageBlindness.lean	lean	pascal-case	direct-refere
 fm/lean/AnomalonCosmos/RungRegimesAndSectorWeights.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/RungSuccessionAndReachability.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/RuntimeLimits.lean	lean	pascal-case	direct-reference	DER-24380,DER-24381,DER-24382,OWE-4380,OWE-4381,OWE-4382	finite-state-behavior,formal-verification,inequalities
-fm/lean/AnomalonCosmos/ShadowFactorization.lean	lean	pascal-case	direct-reference	OWE-3338	information-theory,sets-and-relations
 fm/lean/AnomalonCosmos/StagingBridge.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/StagingCore.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/StagingRecovery.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/Sweeper.lean	lean	pascal-case	direct-reference	DER-24390,DER-24391,DER-24392,OWE-4390,OWE-4391,OWE-4392	finite-state-behavior,formal-verification,order-theory,proof-theory,universal-algebra
 fm/lean/AnomalonCosmos/TerminalizerPolicy.lean	lean	pascal-case	direct-reference	DER-24393,DER-24394,OWE-4393,OWE-4394	enumeration,formal-verification,proof-theory,type-theory
@@ -76487,7 +76545,6 @@ fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentythird/S
 fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/PreGenesisToMssn/Paper.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/U1/BypassContact.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/U1/ColumnInstallation.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/U1/ComputationDescent.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/U1/ContactHandoff.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/U1/ContextProgram.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/U1/ContextReadings.lean	lean	pascal-case	no-direct-reference		
@@ -76495,14 +76552,8 @@ fm/lean/AnomalonCosmos/U1/DerivationBasic.lean	lean	pascal-case	no-direct-refere
 fm/lean/AnomalonCosmos/U1/DiffInterface.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/U1/EncounterAlignment.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/U1/EncounterCollision.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/U1/Eschaton.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/U1/FixedCueResponse.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/U1/FourStartingPoints.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/U1/GenesisPassage.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/U1/GenesisPrototype.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/U1/GenesisReadings.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/U1/GenesisRealization.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/U1/GenesisRoster.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/U1/LocalContactWarrant.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/U1/PartialObservation.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/U1/PartnerWalkObservation.lean	lean	pascal-case	no-direct-reference		
@@ -76513,7 +76564,6 @@ fm/lean/AnomalonCosmos/U1/README.md	lean		no-direct-reference
 fm/lean/AnomalonCosmos/U1/ReciprocalHandoff.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/U1/RelationFoundations.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/U1/RosterPreparation.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/U1/U1Genesis.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/U1/UnaryDescent.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/U1/WORK_QUEUE.md	lean		no-direct-reference		
 fm/lean/AnomalonCosmos/U1/bypass_contact_verification.json	lean		no-direct-reference		
@@ -76531,20 +76581,16 @@ fm/lean/AnomalonCosmos/WdpReasoning/WitnessedReasoning.lean	lean	pascal-case	no-
 fm/lean/AnomalonCosmos/WitnessedDifference/AccountabilityInstances.lean	lean	pascal-case	direct-reference	DER-349	formal-verification,model-theory,relational-structures
 fm/lean/AnomalonCosmos/WitnessedDifference/ActorReport.lean	lean	pascal-case	direct-reference	DER-9134	discrete-optimization,information-theory,model-theory
 fm/lean/AnomalonCosmos/WitnessedDifference/AdmissionCount.lean	lean	pascal-case	direct-reference	DER-70,TFQ-0629	discrete-optimization,finite-state-behavior,inequalities
-fm/lean/AnomalonCosmos/WitnessedDifference/ApartnessSchemaPrices.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/WitnessedDifference/Batch01/Histories.lean	lean	pascal-case	direct-reference	DER-9715	finite-state-behavior,inequalities,information-theory
 fm/lean/AnomalonCosmos/WitnessedDifference/Batch01/HostRule.lean	lean	pascal-case	direct-reference	DER-9717	formal-verification,model-theory
 fm/lean/AnomalonCosmos/WitnessedDifference/Batch01/Reports.lean	lean	pascal-case	direct-reference	DER-9718	enumeration,information-theory,relational-structures
-fm/lean/AnomalonCosmos/WitnessedDifference/Beginning.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/WitnessedDifference/Boundaries.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/WitnessedDifference/BoundaryReceipt.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/WitnessedDifference/BridgeObligationReductions.lean	lean	pascal-case	direct-reference	DER-56	mechanized-proof,relational-structures,topology
 fm/lean/AnomalonCosmos/WitnessedDifference/CarryingMapObstruction.lean	lean	pascal-case	direct-reference	DER-147	finite-state-behavior,graph-theory,relational-structures
 fm/lean/AnomalonCosmos/WitnessedDifference/CechToHolonomyBridge.lean	lean	pascal-case	direct-reference	DER-16576	algebraic-topology,general-relativity,quantum-entanglement
 fm/lean/AnomalonCosmos/WitnessedDifference/ChalmersCoreBridge.lean	lean	pascal-case	direct-reference	DER-16575	formal-verification,philosophy-of-mind,sets-and-relations
 fm/lean/AnomalonCosmos/WitnessedDifference/ClockComparison.lean	lean	pascal-case	direct-reference	DER-384	chain-complexes,graph-theory,special-relativity
 fm/lean/AnomalonCosmos/WitnessedDifference/CompatibilityProbe.lean	lean	pascal-case	direct-reference	DER-9704	ordered-fields,real-analysis
-fm/lean/AnomalonCosmos/WitnessedDifference/ContextParityCertificates.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/WitnessedDifference/DetectorAdmissionLemmas.lean	lean	pascal-case	direct-reference	DER-157	formal-verification,inequalities,logic
 fm/lean/AnomalonCosmos/WitnessedDifference/Difference.lean	lean	pascal-case	direct-reference	TFQ-0538	chain-complexes,relational-structures
 fm/lean/AnomalonCosmos/WitnessedDifference/DyadicEncounterHandover.lean	lean	pascal-case	direct-reference	DER-16577	codes,epistemology,information-theory
@@ -76570,7 +76616,6 @@ fm/lean/AnomalonCosmos/WitnessedDifference/FormExhaustionSteps.lean	lean	pascal-
 fm/lean/AnomalonCosmos/WitnessedDifference/FoundationalBridges.lean	lean	pascal-case	direct-reference	DER-58,TFQ-0554,TFQ-0627	chain-complexes,formal-verification,order-theory,relational-structures,type-theory
 fm/lean/AnomalonCosmos/WitnessedDifference/GaugeCostDistance.lean	lean	pascal-case	direct-reference	DER-97	chain-complexes,discrete-optimization,relational-structures
 fm/lean/AnomalonCosmos/WitnessedDifference/GaussianIntQuantumReadout.lean	lean	pascal-case	direct-reference	DER-62	elementary-number-theory,linear-algebra,quantum-bases,quantum-formalism
-fm/lean/AnomalonCosmos/WitnessedDifference/GenerativeHistoryCompression.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/WitnessedDifference/GenesisConstruction.lean	lean	pascal-case	direct-reference	DER-32,TFQ-0634	finite-state-behavior,formal-verification
 fm/lean/AnomalonCosmos/WitnessedDifference/GenesisIsoTransport.lean	lean	pascal-case	direct-reference	DER-135	finite-state-behavior,group-theory,relational-structures
 fm/lean/AnomalonCosmos/WitnessedDifference/H3AccountBase.lean	lean	pascal-case	direct-reference	DER-9327	enumeration,rewriting
@@ -76650,7 +76695,6 @@ fm/lean/AnomalonCosmos/WitnessedDifference/LggrIPacketInsufficiency.lean	lean	pa
 fm/lean/AnomalonCosmos/WitnessedDifference/LggrISignedBalance.lean	lean	pascal-case	direct-reference	DER-9112	enumeration,statistics
 fm/lean/AnomalonCosmos/WitnessedDifference/LggrIZeroGate.lean	lean	pascal-case	direct-reference	DER-9110	enumeration,statistics
 fm/lean/AnomalonCosmos/WitnessedDifference/ListingAttainment.lean	lean	pascal-case	direct-reference	DER-16104	discrete-optimization,relational-structures,rewriting
-fm/lean/AnomalonCosmos/WitnessedDifference/LocalCompatibility.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/WitnessedDifference/LocalGlobalObstructionSchema.lean	lean	pascal-case	direct-reference	DER-14502	chain-complexes,contextuality,proof-theory,relational-structures
 fm/lean/AnomalonCosmos/WitnessedDifference/MarkBytePositions.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/WitnessedDifference/MarkedGaugeTransport.lean	lean	pascal-case	direct-reference	DER-64,TFQ-0633	chain-complexes,graph-theory
@@ -76672,7 +76716,6 @@ fm/lean/AnomalonCosmos/WitnessedDifference/OriginalGenesisObserver.lean	lean	pas
 fm/lean/AnomalonCosmos/WitnessedDifference/Owe41Counterexample.lean	lean	pascal-case	direct-reference	DER-503	discrete-optimization,rewriting
 fm/lean/AnomalonCosmos/WitnessedDifference/PacketAdapter.lean	lean	pascal-case	direct-reference	TFQ-0596	contextuality,probability
 fm/lean/AnomalonCosmos/WitnessedDifference/PairExcessCost.lean	lean	pascal-case	direct-reference	DER-88	discrete-optimization,finite-state-behavior,relational-structures
-fm/lean/AnomalonCosmos/WitnessedDifference/PointedInitiality.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/WitnessedDifference/PolicyObserverAdapter.lean	lean	pascal-case	direct-reference	TFQ-0637	formal-verification,order-theory,sets-and-relations
 fm/lean/AnomalonCosmos/WitnessedDifference/PrimitiveContextFloor.lean	lean	pascal-case	direct-reference	DER-46,TFQ-0631	relational-structures,sets-and-relations
 fm/lean/AnomalonCosmos/WitnessedDifference/PrimitivePassage.lean	lean	pascal-case	direct-reference	DER-250	finite-state-behavior,formal-verification,relational-structures
@@ -76739,7 +76782,6 @@ fm/lean/AnomalonCosmos/WitnessedDifference/WolandSuccessorRecheck.lean	lean	pasc
 fm/lean/AnomalonCosmos/WitnessedDifference/ZeroObstructionWithoutFidelity.lean	lean	pascal-case	direct-reference	DER-215	chain-complexes,discrete-optimization,formal-verification
 fm/lean/AnomalonCosmos/WorldLGGRWitness.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/WorldObserverDirectedColimitNoGo.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/ZeroEquivalence.lean	lean	pascal-case	direct-reference	DER-05	relational-structures,universal-algebra
 fm/lean/AnomalonCosmos/loose_files/AcceptanceLawCollision.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/AnomalonCosmos/loose_files/AttestationControls.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/AnomalonCosmos/loose_files/AutonomousStepping.lean	lean	mixed-or-other	no-direct-reference		
@@ -76759,7 +76801,6 @@ fm/lean/AnomalonCosmos/loose_files/CountingCost.lean	lean	mixed-or-other	direct-
 fm/lean/AnomalonCosmos/loose_files/CoupledRelationalProjectors.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/AnomalonCosmos/loose_files/DiagonalErasure.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/AnomalonCosmos/loose_files/DiagonalTrace.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/DifferenceVocabulary.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/AnomalonCosmos/loose_files/DyadicThreadTopologyPrices.lean	lean	mixed-or-other	direct-reference	DER-14703	group-theory,pontryagin-duality,topology
 fm/lean/AnomalonCosmos/loose_files/EdgeWithoutNodes.lean	lean	mixed-or-other	direct-reference	DER-9167	graph-theory,relational-structures
 fm/lean/AnomalonCosmos/loose_files/EmpiricalModel.lean	lean	mixed-or-other	direct-reference	TFQ-0690	contextuality,probability
@@ -76782,7 +76823,6 @@ fm/lean/AnomalonCosmos/loose_files/OccasionNameBinding.lean	lean	mixed-or-other	
 fm/lean/AnomalonCosmos/loose_files/OccasionNameVerdict.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/AnomalonCosmos/loose_files/PartnerNameWarrant.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/AnomalonCosmos/loose_files/PartnerOrbitCoverage.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/PointedInitiality.lean	lean	mixed-or-other	direct-reference	DER-102	category-theory,relational-structures
 fm/lean/AnomalonCosmos/loose_files/ReaderCorpusReuse.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/AnomalonCosmos/loose_files/RegimeAndColon.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/AnomalonCosmos/loose_files/ReportDescent.lean	lean	mixed-or-other	direct-reference	DER-13002	enumeration,information-theory,sets-and-relations
@@ -76901,7 +76941,7 @@ fm/lean/Archive/GenesisTrace.lean	lean	pascal-case	no-direct-reference
 fm/lean/Archive/GleasonAudit.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Archive/GlobalComputabilityLiftModels.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Archive/GrammarCeiling.lean	lean	pascal-case	no-direct-reference		
-fm/lean/Archive/GrammarDepthCeiling.lean	lean	pascal-case	no-direct-reference		
+fm/lean/Archive/GrammarDepthCeiling.lean	lean	pascal-case	direct-reference	DER-24360,OWE-4360	automata-and-languages,universal-algebra
 fm/lean/Archive/HeterogeneousIncidence.lean	lean	pascal-case	direct-reference	DER-24626,DER-24627,OWE-3052,OWE-3053,OWE-3054,OWE-3427,OWE-3428,OWE-3429,OWE-3430,OWE-3431,OWE-3432,OWE-3433,OWE-4626,OWE-4627	category-theory,chain-complexes,linear-algebra,order-theory,rings-and-algebras,type-theory
 fm/lean/Archive/HingeDeficits.lean	lean	pascal-case	direct-reference	DER-24520,OWE-4520	algebraic-topology,differential-geometry
 fm/lean/Archive/HopFixture.lean	lean	pascal-case	no-direct-reference		
@@ -269116,7 +269156,17 @@ fm/lean/nf/SnfRetirement/PassageAndFaceContracts.lean	lean	mixed-or-other	no-dir
 fm/lean/nf/SnfRetirement/SixNf.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/nf/SnfRetirement/SixNfDomains.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/nf/SwitchingNormalForm.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/verification/ExportPassageCases.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/verification/FiniteReportReplay.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/verification/RepairContracts.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/verification/aleph_relation_contracts.tsv	lean		no-direct-reference		
+fm/lean/verification/check_passage_replays.py	lean		no-direct-reference		
+fm/lean/verification/check_repair_contracts.py	lean		no-direct-reference		
 fm/lean/verification/checkpoint_axioms.txt	lean		no-direct-reference		
+fm/lean/verification/finite_report_ir.py	lean		no-direct-reference		
+fm/lean/verification/finite_report_v1.json	lean		no-direct-reference		
+fm/lean/verification/passage-cases.json	lean		no-direct-reference		
+fm/lean/verification/repair-contracts.json	lean		no-direct-reference		
 fm/lean/verification/source_walk_build.log.gz	lean		no-direct-reference		
 normal_forms/README.md	normal-forms		no-direct-reference		
 normal_forms/_golden_nfs/naming_rule.yaml	normal-forms		no-direct-reference		

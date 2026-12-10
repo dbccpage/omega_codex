@@ -10200,15 +10200,18 @@
       "standalone": true
     },
     {
-      "module": "Reasoning.ObserverResolution",
+      "module": "Aleph.«0.2.2.0.0.ObserverResolution»",
       "namespace": "Reasoning.ObserverResolution",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [],
-      "receipt": "dag/derivations/integration/agent2_grade_one_remaining/ObserverResolution.json",
-      "standalone": true
+      "receipt": "dag/derivations/integration/verification/aleph_wave2/observer_resolution/reasoning_observer_resolution.json",
+      "aliases": [
+        "Reasoning.ObserverResolution"
+      ],
+      "scoped_project": true
     },
     {
       "module": "Reasoning.ElementaryGradeOne",

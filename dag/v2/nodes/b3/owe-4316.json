@@ -1,9 +1,9 @@
 {
   "artifacts": [
     {
-      "content_sha256": "8ea8cc47eae4bedcc2a0e00b6af257313918b2165a159f85f54f866da03d41c8",
+      "content_sha256": "ccb04159351e1bf5debcd6d94ce21303bce6288abcbceec1f30ece029acfd4b3",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/PrimitiveDifference.lean",
+      "path": "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
       "role": "document_reference"
     },
     {
@@ -32,7 +32,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "Discharged by DER-16531. Recovered claim (low value): Counterexample boolAllZeroNonconstant (delta x y = x, all zero): not DeltaCongruent, delta and identity classifier do not factor through the one-class quotient Read in lean4/DerivationSources/Integration/RecoveredSources/Archive/SharedKernel/PrimitiveDifference.lean (sha256 befd30cb8ff4), lines 265-295, 676-692. Found only in prose, Python or a legacy copy; no Lean in lean4/ and no Rust in code/rust states it. Also stated in: lean4/DerivationSources/Integration/RecoveredSources/Archive/ShortKernel/PrimitiveDifference.lean. Owed: state it in Lean or Rust and register it, or record why it is not needed.",
   "statement_sha256": "c3ca771f472ccfc79796aae327d2be6d59d5dba4788e8593befaecdf3078c78c",

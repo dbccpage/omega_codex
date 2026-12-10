@@ -5,12 +5,12 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/MinimalSeparation.lean",
+      "file": "fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean",
       "kind": "lean_decl",
-      "module": "MinimalSeparation",
-      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json",
+      "module": "Aleph.«0.1.4.0.0.SeparationProgress»",
+      "receipt_path": "dag/derivations/integration/verification/aleph_wave2/separation_progress.json",
       "role": "primary_lean_proof",
-      "source_sha256": "cfe4a95271afd7810f68223ea6d6881f873aeeb3106e6999a46dd5ca6bfa76fe",
+      "source_sha256": "29f08a9429ac9a3a5563d53665478e0c9604f32c6ae55f2888b9cce37feff6eb",
       "theorems": [
         "cost1_insufficient_general",
         "genesis_mark_not_separable4",
@@ -104,7 +104,7 @@
     "OQ-04",
     "RT-01"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For any arity weight phi : Nat -> Nat with phi(1) >= 1 and phi(1) < phi(k) for all k >= 2, no response list of total cost <= 1 separates (0, 1) from R2L4, and among 2-item responses [a, b] (mu1 = 2) with phiSum4 phi [a, b] <= phi(1), the unary separator U0_4 (and U0F_4) is unique up to regime isomorphism (OQ-04); if phi(1) = 0 is allowed without fixing response length to 2, the 3-item response [newForm 1, newForm 1, newInst 0 [0]] separates (0, 1) on R2L4 at phiSum4 = 0 with 2 forms instead of 1 (RT-01).",
   "statement_sha256": "43b5188cab43b4abf78a72b95af29dde0e4bc6f4a5a52fd89462bbf78eb84d8d",

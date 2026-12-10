@@ -1,5 +1,5 @@
 {
-  "dag_sha256_lf": "3fe383c3840f3b1fb41c2d9eeea78f7d5dffd3969f93ba6d423c92db8eb0c157",
+  "dag_sha256_lf": "df37b5010f45fa00cddface9c58084330c472ad151de0de786b38c209e2ff78e",
   "canonical_nodes": 4802,
   "canonical_edges": 11231,
   "topic_review": {
@@ -16,22 +16,23 @@
   },
   "file_index_by_resolution": {
     "missing-from-tree": 18,
-    "tracked": 4755
+    "source-digest-mismatch": 5,
+    "tracked": 4749
   },
   "lean_receipt_source_bindings": {
-    "relocated-source-and-digest-match": 432,
-    "source-digest-mismatch": 21,
-    "source-path-and-digest-match": 516
+    "relocated-source-and-digest-match": 395,
+    "source-digest-mismatch": 77,
+    "source-path-and-digest-match": 497
   },
   "estate_by_registration": {
     "atlas-archive/direct-reference": 103,
     "atlas-archive/no-direct-reference": 25096,
     "derivations/direct-reference": 2227,
-    "derivations/no-direct-reference": 9189,
+    "derivations/no-direct-reference": 9199,
     "experiments/direct-reference": 1,
     "experiments/no-direct-reference": 30666,
-    "lean/direct-reference": 1237,
-    "lean/no-direct-reference": 191798,
+    "lean/direct-reference": 1232,
+    "lean/no-direct-reference": 191843,
     "normal-forms/no-direct-reference": 396,
     "rust/direct-reference": 1158,
     "rust/no-direct-reference": 7644

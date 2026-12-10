@@ -28,13 +28,13 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "145e29668229807d900f8bd17de98c2999cd5d34b76451e01a1feff474af50ba",
+      "content_sha256": "5a889d4b7529fe6e80db5214d43bd7f792b7231aca73068f403854c9bc69a07f",
       "kind": "local_disk",
-      "path": "fm/lean/AnomalonCosmos/PrimitiveTerminalPacket.lean",
+      "path": "fm/lean/Aleph/0.8.2.1.2.ReportedBoundaries.lean",
       "role": "document_reference"
     },
     {
-      "content_sha256": "232b34a8cd7c4c65dd92654cc595699195f1c7dbf862a3e0973aed5181ddcbef",
+      "content_sha256": "cf8e6912741d2ea683f922b8872c3676928eef504e914b850d1eba9d78cc8960",
       "kind": "local_disk",
       "path": "fm/lean/ProofChecks/DerivationSources/Integration/Agent4SourceReadouts/Legacy/SourceChecks.lean",
       "role": "document_reference"
@@ -60,7 +60,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For the unit classifier with both scores one the status is open obstruction. A packet with boundary repaired and flag true satisfies PacketRepaired, while an independently supplied empty admissibility system has no repair certificate.",
   "statement_sha256": "60c589b705f9e0823157744d8962cd2a0c3cfe10cff4be7d0b3e75700ec309d6",
