@@ -1,0 +1,50 @@
+{
+  "schema": "aleph-priced-features-v1",
+  "candidateLanguage": "Every subset of the ordered, predeclared instrument table, at most once per ID; execute selected columns in table order.",
+  "cost": "Sum of strictly positive integer instrument prices. Budget includes zero.",
+  "preservation": "Output is the original base accompanied by the selected Boolean column readings; projecting its first component recovers the original report for every original case.",
+  "access": "Evaluator alone reads the complete finite need table. Policies receive the original case indices, base, instrument values/prices, budget, and the complete lexicographically ordered list of unordered pairs with equal base and unequal need. No label values or evaluator callbacks.",
+  "refusal": "A pair inseparable throughout the pool certifies pool refusal. Complete budget search can certify budget refusal. A partial policy may only report unsupported when no certificate applies.",
+  "policies": [
+    "ratio greedy (maximum newly separated pairs per positive price, then table order)",
+    "bounded exhaustive (all subsets in the bound)",
+    "first minimum-branching residual, branch on its separating unused instruments within the budget, retaining minimum-cost ties"
+  ],
+  "limits": {
+    "maxCases": 12,
+    "maxInstruments": 8
+  },
+  "holdout": {
+    "seeds": [
+      1729,
+      9341,
+      61153
+    ],
+    "tasksPerSeed": 16,
+    "generator": "32-bit LCG (1664525*s+1013904223) modulo 2^32. next(k) uses bits above the bottom 8 modulo k. Case count 4..12, feature count 2..8, prices 1..5, 2..4 labels. Draw independent instrument columns and budget before drawing labels.",
+    "canonicalTaskSHA256": "0d9bca132e89ed503f2fbaa027a7c38cb4ab12d00c666a404218e7598b81c957"
+  },
+  "controls": {
+    "canonicalTaskSHA256": "ed1383e0de7500198e88b192c917a235937ccf78381a6922b951720bd2a0a53b",
+    "ids": [
+      "tied-feasible",
+      "incapable",
+      "budget-short",
+      "adequate",
+      "off-image",
+      "constant-demand",
+      "over-cap",
+      "invalid-id",
+      "greedy-gap",
+      "greedy-stuck"
+    ]
+  },
+  "metrics": [
+    "checked policy outcome and replayed image adequacy",
+    "charged feature prices, optimality gap and tied plans",
+    "subsets examined, instrument probes and peak pending candidates",
+    "elapsed search nanoseconds under the same timed boundary",
+    "peak RSS for isolated policy process, including Lean runtime and input/output"
+  ],
+  "totalDecoding": "A report adequate on its finite image need not have a total decoder. Empty source and need codomain Empty have no total map from the inhabited report codomain."
+}
