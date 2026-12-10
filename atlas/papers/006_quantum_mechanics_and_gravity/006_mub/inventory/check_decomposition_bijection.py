@@ -47,6 +47,12 @@ def validate_file(path, sha, size):
         raise ValueError(f"Size or SHA-256 differs: {path} (expected {sha})")
 
 
+def preserved_original(pin):
+    suffix = Path(pin["repository_path"]).suffix.lower()
+    kind = suffix[1:] if suffix else "none"
+    return PROJECT / "archive/originals" / kind / f"{pin['sha256']}{suffix}"
+
+
 def load_editions():
     rows = [json.loads(line) for line in (PROJECT / "docs/monograph_disposition.jsonl").read_bytes().splitlines()]
     identities = sorted((r["path"], r["git_mode"], r["git_blob"], r["sha256"], r["bytes"]) for r in rows)
@@ -128,7 +134,7 @@ def recover(edition, out=None):
                     dest.write_bytes(data)
                 break
         else:
-            preserved = PROJECT / "archive/originals" / pin["sha256"]
+            preserved = preserved_original(pin)
             validate_file(preserved, pin["sha256"], int(pin["bytes"]))
             if dest:
                 shutil.copyfile(preserved, dest)

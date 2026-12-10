@@ -701,7 +701,7 @@ Companion to the [monograph](../paper.md). Each regular file in the reviewed edi
 | --- | --- |
 | [.gitattributes](../.gitattributes) | Checkout rules for byte-exact source and certificate files. |
 | [attribution_and_licenses.md](../attribution_and_licenses.md) | Source attribution, declared licenses, retained notices and Rust dependency terms. |
-| [derivations_dag.md](../derivations_dag.md) | Generated reading edition of the derivation graph, including the quantitative Fourier-family witness, its imported classification terms and the local proof obligations. |
+| [derivations_dag.md](../_dag/derivations_dag.md) | Generated reading edition of the derivation graph, including the quantitative Fourier-family witness, its imported classification terms and the local proof obligations. |
 | [README.md](../README.md) | Mutually unbiased bases and invariant systems. Sections include Archive provenance. |
 | [grok_research_prompt.md](../grok_research_prompt.md) | Grok research handoff · One MUB paper with attributable, reproducible results. Sections include Start here, 1. Freeze the corpus and establish credit, 2. Recover the actual Rust and DAG map, 3. Consolidate Lean under fm/lean/MUB/, 4. Write… |
 | [monograph_disposition.jsonl](monograph_disposition.jsonl) | Machine-readable 429-line disposition ledger covering 100% of tracked `HEAD` entries across the four frozen research subtrees with live SHA-256 digests, symlink/LFS dual custody, contributor/license records, and exact reconciliation to 607 `PIN` rows in `archive/source_manifest.tsv`. |
@@ -724,8 +724,8 @@ Companion to the [monograph](../paper.md). Each regular file in the reviewed edi
 | --- | --- |
 | [README.md](../inventory/README.md) | Sources connecting the Rust calculations to the DAG The Rust index surveys the working checkout under code/rust/. Dedicated MUB package files, tests, related representation and math sources, text matches and broader Hadamard leads carry… |
 | [build.py](../inventory/build.py) | Index the working Rust sources and pinned MUB corpus and DAG using the standard library. |
-| [dag_evidence.tsv](../inventory/dag_evidence.tsv) | Columns include path, git_blob, ids_printed_in_file. |
-| [dag_nodes.tsv](../inventory/dag_nodes.tsv) | Columns include id, bucket, recorded_status, title, holds_on, explicit_rust_paths, existing_doc_refs. |
+| [dag_evidence.tsv](../_dag/dag_evidence.tsv) | Columns include path, git_blob, ids_printed_in_file. |
+| [dag_nodes.tsv](../_dag/dag_nodes.tsv) | Columns include id, bucket, recorded_status, title, holds_on, explicit_rust_paths, existing_doc_refs. |
 | [lean_intake.txt](../inventory/lean_intake.txt) | lean4/AuditMub6Axioms.lean lean4/DerivationSources/Integration/ReadyIntake50/OddCharacteristic/MubPrimePowerOddCharacteristic.lean lean4/DitaTorus.lean lean4/DitaTorus/Algebra.lean lean4/DitaTorus/Arithmetic.lean |
 | [rust.tsv](../inventory/rust.tsv) | Columns include path, selection, first_topic_line, matched_term, version, sha256, explicit_node_and_artifact_field, review_mentions_by_unique_basename. |
 | [test_build.py](../inventory/test_build.py) | Python replay or fixture. |

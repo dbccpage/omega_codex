@@ -6,15 +6,15 @@ $$
 \left|\,|\langle b_{r,i},b_{s,j}\rangle|^2-\tfrac16\,\right|>\delta.
 $$
 
-**Result on the published terms.** The order-three symmetry coverage for exact triples and Sun’s clock-invariant single-ray theorem imply that the 156-coordinate residual in the proof has no zero. Its integer coefficient bound supplies $\eta=10^{-6379\cdot 9^{156}}$ for arbitrary ordered quadruples. Scanning the 108 entries of the first three bases and the 18 entries against column zero of the fourth already suffices. An independent proof of positivity, or a direct exclusion of a fourth basis at an explicit tolerance, is still needed to remove reliance on the imported symmetry coverage. [Proof and indexed selector](../quantitative-gap/proof.md) · [Proof dependencies](../derivations_dag.md#q6-witness)
+**Result on the published terms.** The order-three symmetry coverage for exact triples and Sun’s clock-invariant single-ray theorem imply that the 156-coordinate residual in the proof has no zero. Its integer coefficient bound supplies $\eta=10^{-6379\cdot 9^{156}}$ for arbitrary ordered quadruples. Scanning the 108 entries of the first three bases and the 18 entries against column zero of the fourth already suffices. An independent proof of positivity, or a direct exclusion of a fourth basis at an explicit tolerance, is still needed to remove reliance on the imported symmetry coverage. [Proof and indexed selector](../quantitative-gap/proof.md) · [Proof dependencies](../_dag/derivations_dag.md#q6-witness)
 
-**Holds on (terms).** Each input basis is orthonormal. The same $\delta$ works for all inputs. Common unitary changes of coordinates preserve every squared overlap. If a proof permutes the bases or their columns, its witness must map back to the input order. [Machine-readable target](../derivations_dag.json)
+**Holds on (terms).** Each input basis is orthonormal. The same $\delta$ works for all inputs. Common unitary changes of coordinates preserve every squared overlap. If a proof permutes the bases or their columns, its witness must map back to the input order. [Machine-readable target](../_dag/derivations_dag.json)
 
 **Discharges / extends.** For a quadruple $B$, let $D(B)$ be the largest of its $6\cdot36=216$ absolute discrepancies in the display. Set $\Delta_6=\min_{B\in U(6)^4}D(B)$. The minimum exists because $U(6)^4$ is compact and $D$ is continuous. A minimizer has value zero exactly when it is a MUB quartet. Thus qualitative nonexistence implies $\Delta_6>0$. Any independent proof must establish a particular rational $0<\delta<\Delta_6$ and recover a violating entry. Given rigorous approximations to the input, one can refine enclosures for all 216 entries until one lower bound exceeds $\delta$. The strict inequality ensures termination under these terms.
 
 **Counterexamples / excluded scope.** **$1/40{,}000$ is a candidate to test globally.** The deposited bound applies when the references are the standard and Fourier-family bases and the other two bases are exactly unbiased to both. Five of the six pair discrepancies then vanish, so the witness must lie between the two completing bases. An exactly verified arbitrary quadruple with $D(B)\le 1/40{,}000$ would refute that candidate and leave smaller margins open. [Fourier theorem](../manuscript/forced-rays/local-replacement/fourier-witness.md) · [Rust replay](../manuscript/forced-rays/local-replacement/fourier-witness-replay.md)
 
-**Lean / Rust / receipt pointers.** The bound above is proved on imported terms. The two independent routes below remain open. Either would suffice with full input coverage and a strict gap at original indices. [Dependency graph](../derivations_dag.md#goal-global-gap)
+**Lean / Rust / receipt pointers.** The bound above is proved on imported terms. The two independent routes below remain open. Either would suffice with full input coverage and a strict gap at original indices. [Dependency graph](../_dag/derivations_dag.md#goal-global-gap)
 
 ## A sharp benchmark for four direct tensor-product bases
 
@@ -44,7 +44,7 @@ $$
 
 At $\delta=1/40$, a uniform pure-state collision floor above $1/6+6\delta^2=409/2400$ would have excluded even one compatible vector. The exact triple $(R,H,K)$ disproves that sufficient bound. Its largest internal discrepancy is $14/591<1/40$, and an explicit state has collision cost below $409/2400$. One of that state's readings already misses $1/6$ by $31/1230>1/40$. The example leaves the fourth-basis obligation open at $1/40$ and the separate candidate $1/40{,}000$. [Matrices, state and exact Rust replay](approximate_triple_floor_counterexample.md)
 
-For the 126-entry proof specifically, a sufficient replacement for the imported coverage is the following exact statement. Every exact complex MUB triple in dimension six has a common unitary $T$ of order three, with each cube root of unity of multiplicity two. It fixes the six rays of one basis individually and permutes the original rays of each other basis in two three-cycles. An independent proof of this statement would allow the same application of Sun’s theorem and the same explicit gap. A proof that excludes a whole fourth basis can instead use orthogonality among its six columns. [Clock obligation](../derivations_dag.md#q6-symmetry) · [Single-ray reduction](../quantitative-gap/proof.md)
+For the 126-entry proof specifically, a sufficient replacement for the imported coverage is the following exact statement. Every exact complex MUB triple in dimension six has a common unitary $T$ of order three, with each cube root of unity of multiplicity two. It fixes the six rays of one basis individually and permutes the original rays of each other basis in two three-cycles. An independent proof of this statement would allow the same application of Sun’s theorem and the same explicit gap. A proof that excludes a whole fourth basis can instead use orthogonality among its six columns. [Clock obligation](../_dag/derivations_dag.md#q6-symmetry) · [Single-ray reduction](../quantitative-gap/proof.md)
 
 ## Route 1. Quantify landing among the six transitions
 
@@ -69,7 +69,7 @@ These are polynomial constraints with rational coefficients. A checkable certifi
 
 ## Route architecture on the derivation graph
 
-The checked graph ([derivations_dag.json](../derivations_dag.json), rendered in [derivations_dag.md](../derivations_dag.md)) enforces zero isolated nodes and a strict zero-import boundary on `GOAL-N6-EQ-3` and `GOAL-GLOBAL-GAP-LOCAL`. Completing any **one** of the six zero-import routes below closes `GOAL-EXH` (`OPEN_GATE`) and, together with `DAG-01`, discharges `GOAL-N6-EQ-3` (`TARGET`).
+The checked graph ([derivations_dag.json](../_dag/derivations_dag.json), rendered in [derivations_dag.md](../_dag/derivations_dag.md)) enforces zero isolated nodes and a strict zero-import boundary on `GOAL-N6-EQ-3` and `GOAL-GLOBAL-GAP-LOCAL`. Completing any **one** of the six zero-import routes below closes `GOAL-EXH` (`OPEN_GATE`) and, together with `DAG-01`, discharges `GOAL-N6-EQ-3` (`TARGET`).
 
 ### Six complete zero-import routes to `GOAL-N6-EQ-3`
 

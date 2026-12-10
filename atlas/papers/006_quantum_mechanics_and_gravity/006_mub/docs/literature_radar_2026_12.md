@@ -2,7 +2,7 @@
 
 **AuthorityEffect** `None`
 
-Search window 1 October through 3 December 2026 (America/New_York). Records retrieved 4 December at 04:53–05:00 UTC. The baseline is the [M5 program DAG](../derivations_dag.md). The comparisons below use publication records, source files and release metadata. They record no local execution of a foreign proof.
+Search window 1 October through 3 December 2026 (America/New_York). Records retrieved 4 December at 04:53–05:00 UTC. The baseline is the [M5 program DAG](../_dag/derivations_dag.md). The comparisons below use publication records, source files and release metadata. They record no local execution of a foreign proof.
 
 | Work and edition | What the checked source adds | Program consequence |
 | --- | --- | --- |

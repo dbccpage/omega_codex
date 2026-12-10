@@ -10,8 +10,9 @@ import subprocess
 
 EXPERIMENT = Path(__file__).resolve().parents[1]
 ROOT = EXPERIMENT.parents[3]
-DAG = EXPERIMENT / "derivations_dag.json"
-PAPER = EXPERIMENT / "derivations_dag.md"
+DAG_DIR = EXPERIMENT / "_dag"
+DAG = DAG_DIR / "derivations_dag.json"
+PAPER = DAG_DIR / "derivations_dag.md"
 
 
 def unique_object(pairs):
@@ -115,10 +116,85 @@ def verify(dag, *, source_files, read):
                 expected.append(change)
         if old["changes"] != expected:
             raise ValueError("superseded edition change list differs from the recomputed status and dependency changes")
+        earlier_file = json.loads(read(old["path"]), object_pairs_hook=unique_object)
+        for key in (
+            "schema_version",
+            "authority_effect",
+            "program",
+            "baseline_git_head",
+            "merged_prs",
+            "related_dags",
+            "target_question",
+            "nodes",
+        ):
+            if old.get(key) != earlier_file[key]:
+                raise ValueError(f"superseded edition {key} differs from {old['path']}")
+
+
+def repo_href(path):
+    return Path(os.path.relpath(ROOT / path, DAG_DIR)).as_posix()
 
 
 def evidence_link(path):
-    return f"[{Path(path).name}]({Path(os.path.relpath(ROOT / path, EXPERIMENT)).as_posix()})"
+    return f"[{Path(path).name}]({repo_href(path)})"
+
+
+def earlier_dependency_sentence(node):
+    mode = node.get("dependency_mode", "all")
+    if mode in {"any", "any_one_route_suffices"}:
+        label = "Any one complete route"
+    elif mode == "all":
+        label = "All listed terms"
+    else:
+        label = mode
+    links = ", ".join(f"[{name}](#{name.lower()})" for name in node["depends_on"])
+    return f"**Dependencies** {label}. {links}"
+
+
+def append_superseded_edition(lines, old):
+    prs = ", ".join(str(number) for number in old["merged_prs"])
+    related = " · ".join(evidence_link(path) for path in old["related_dags"])
+    lines.extend([
+        "## Superseded edition", "",
+        f"[{Path(old['path']).name}]({repo_href(old['path'])}) (schema {old['schema_version']}, "
+        f"baseline `{old['baseline_git_head'][:10]}`) asked: {old['target_question']}", "",
+        f"AuthorityEffect is {old['authority_effect']}. "
+        f"The program is `{old['program']}`. "
+        f"Merged pull requests: {prs}.", "",
+        f"**Related records** {related}.", "",
+        old["disposition"], "",
+        "The schema 1.0.0 node text follows. Current entries above govern. "
+        "Evidence paths are the earlier strings and include retired prefixes.", "",
+        "| Node | Earlier status | Current status | Earlier dependencies | Current dependencies |",
+        "| --- | --- | --- | --- | --- |",
+    ])
+    for change in old["changes"]:
+        name = change["id"]
+        cells = [
+            f"`{change['earlier_status']}`" if "earlier_status" in change else "same",
+            f"`{change['current_status']}`" if "current_status" in change else "same",
+            ", ".join(change["earlier_depends_on"]) or "none" if "earlier_depends_on" in change else "same",
+            ", ".join(change["current_depends_on"]) or "none" if "current_depends_on" in change else "same",
+        ]
+        lines.append(f"| [{name}](#{name.lower()}) | " + " | ".join(cells) + " |")
+    lines.append("")
+    for node in old["nodes"]:
+        lines.extend([
+            f"### Earlier {node['id']}", "",
+            node["title"], "",
+            f"**Status** `{node['status']}`. **Kind** `{node['kind']}`.", "",
+            "**Holds On (Terms)** " + " · ".join(node["holds_on"]), "",
+        ])
+        if node.get("claim_ids"):
+            lines.extend(["**Paper claims** " + ", ".join(f"`{claim}`" for claim in node["claim_ids"]) + ".", ""])
+        if node.get("upstream_refs"):
+            refs = ", ".join(f"`{name}`" for name in node["upstream_refs"])
+            lines.extend([f"**Upstream** {refs}.", ""])
+        if node["depends_on"]:
+            lines.extend([earlier_dependency_sentence(node), ""])
+        if node.get("evidence_paths"):
+            evidence = " · ".join(f"`{path}`" for path in node["evidence_paths"])
+            lines.extend([f"**Evidence** {evidence}", ""])
 
 
 def render(dag):
@@ -131,7 +207,8 @@ def render(dag):
         f"The [global witness](#{dag['target_node'].lower()}) is the sole active target. "
         "[The indexed witness](#q6-witness) establishes an explicit gap on imported symmetry and single-ray terms. "
         "The quantitative landing and direct polynomial routes remain open for an independent proof. "
-        "[What remains](docs/what_remains.md) · [Dependency record](derivations_dag.json)", "",
+        f"[What remains]({repo_href('atlas/papers/006_quantum_mechanics_and_gravity/006_mub/docs/what_remains.md')}) · "
+        "[Dependency record](derivations_dag.json)", "",
         "Rebuild this edition with `python3 -B atlas/papers/006_quantum_mechanics_and_gravity/006_mub/inventory/render_derivations_dag.py`. "
         "Add `--check` to compare it to the JSON and check the linked source declarations.", "",
     ]
@@ -174,32 +251,14 @@ def render(dag):
             " · ".join(route_items), "",
         ])
     if "superseded_edition" in dag:
-        old = dag["superseded_edition"]
-        lines.extend([
-            "## Superseded edition", "",
-            f"[{Path(old['path']).name}]({Path(old['path']).name}) (schema {old['schema_version']}, "
-            f"baseline `{old['baseline_git_head'][:10]}`) asked: {old['target_question']}", "",
-            old["disposition"], "",
-            "| Node | Earlier status | Current status | Earlier dependencies | Current dependencies |",
-            "| --- | --- | --- | --- | --- |",
-        ])
-        for change in old["changes"]:
-            name = change["id"]
-            cells = [
-                f"`{change['earlier_status']}`" if "earlier_status" in change else "same",
-                f"`{change['current_status']}`" if "current_status" in change else "same",
-                ", ".join(change["earlier_depends_on"]) or "none" if "earlier_depends_on" in change else "same",
-                ", ".join(change["current_depends_on"]) or "none" if "current_depends_on" in change else "same",
-            ]
-            lines.append(f"| [{name}](#{name.lower()}) | " + " | ".join(cells) + " |")
-        lines.append("")
+        append_superseded_edition(lines, dag["superseded_edition"])
     lines.extend([
         "## Supporting Fourier results", "",
         " → ".join(f"[{name}](#{name.lower()})" for name in dag["fourier_witness_route"]), "",
         dag["preferred_compression_reason"], "",
         f"Local inputs are {local_inputs}. The open exact landing is [{landing}](#{landing.lower()}). "
         f"The qualitative route is {local_conclusion}. "
-        "[Fourier theorem and proof](manuscript/forced-rays/local-replacement/fourier-witness.md)", "",
+        f"[Fourier theorem and proof]({repo_href('atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscript/forced-rays/local-replacement/fourier-witness.md')})", "",
     ])
     return "\n".join(lines).rstrip() + "\n"
 

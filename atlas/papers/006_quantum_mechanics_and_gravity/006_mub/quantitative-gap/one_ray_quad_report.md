@@ -62,7 +62,7 @@ Both `fugu-ultra-v2.0` and `fugu-max` converge on the same boundary:
 
 ## 2. Hypothesis Ledger (`801984fe0e2d9a5821b9237079d8379bd5d9efd9`)
 
-- **Atlas packet (`omega_memory.py build-packet "MUB Q6-REDUCE Q6-HEIGHT Q6-SYMMETRY Q6-WITNESS" --token-budget 3000`):** Snapshot `27fd981d06bc7ea03b2a2c638846dbaf33e18a87`, `estimated_tokens_used = 121`, `included_result_cards = []` (the `Q6-*` claims are registered in `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/derivations_dag.json` rather than active PostgreSQL `DER` sections).
+- **Atlas packet (`omega_memory.py build-packet "MUB Q6-REDUCE Q6-HEIGHT Q6-SYMMETRY Q6-WITNESS" --token-budget 3000`):** Snapshot `27fd981d06bc7ea03b2a2c638846dbaf33e18a87`, `estimated_tokens_used = 121`, `included_result_cards = []` (the `Q6-*` claims are registered in `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/_dag/derivations_dag.json` rather than active PostgreSQL `DER` sections).
 - **Lean module hypotheses at `801984fe0e` (plus `OneRayQuadBridge.lean`):**
 
 | Module | Key Declarations | Hypotheses / Terms Consumed |
