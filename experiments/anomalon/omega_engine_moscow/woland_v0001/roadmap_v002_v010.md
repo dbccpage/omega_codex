@@ -63,9 +63,9 @@ v001 is the base: five seats, one stage list, closed colours, candidate antibodi
 
 **Draws on.** `woland_swarm\paper.md` line 34 says `WolandSwarmCore.lean` imports `Init` only. Line 35 says `WolandSwarmMachine.lean` imports `Init` only. Line 33 names those two libraries in `lakefile.toml` and does not state an import. This draft does not claim those files were built in the design pass.
 
-**Demo.** A fixture snippet with a type error is recorded with a non-zero exit. A one-line `Init` snippet the test expects to compile is recorded with exit `0`. Empty output is not a pass.
+**Demo.** A fixture snippet with a type error is recorded with a non-zero exit. A one-line `Init` snippet the test expects to compile is recorded with exit `0`. An empty submitted snippet is refused before the command. A missing process result is refused. Exit `0` with empty stdout and empty stderr is quiet compiler success and is stored with that exit. Lean prints diagnostics rather than an unconditional success message, so empty stdout and stderr on exit `0` is a legal success record.
 
-**Falsifier.** A snippet whose import line is not `Init` must be refused, and a zero-length output must not be stored as a pass.
+**Falsifier.** A snippet whose import line is not `Init` must be refused. An empty submitted snippet, or a missing process result, must not be stored as a pass. Quiet compiler success must not be refused for empty stdout or empty stderr.
 
 ## v007
 

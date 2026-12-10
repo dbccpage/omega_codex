@@ -70,13 +70,15 @@ This list is not the check perimeter in `non_woland_swarm_design.md` lines 59–
 
 | Stage | Input | Output | Stop rule |
 | --- | --- | --- | --- |
-| INTAKE | Prompt path, output directory, dry-run flag, cost ceiling. | Intake record: path, byte length, `input_sha256`, `git_rev`, cost ceiling integer `0`, colour `Prompt`. | Missing, unreadable, or empty file: no model call. Cost ceiling other than integer `0`: no model call. Then `SEAL` with `status` `refused`. |
-| PROPOSE | Intake record. Two isolated calls. | Two schema-valid responses, or a recorded invalid attempt per seat. | Each seat: one validation retry, then stop calling that seat. If either seat has no valid response, do not open another proposal call. Skip `CHECK`, `CRITIQUE`, and `INTEGRATE`. This attempt counts as one round. Then `MINE` and `SEAL` with `status` `incomplete`. |
-| CHECK | Sealed proposal JSON and the intake digest. | One Check response. | One validation retry. `passed: false` does not by itself open a new round. |
-| CRITIQUE | One sealed candidate id and the Check record. | Objections bound to that id. | One validation retry. An objection does not by itself call another model. |
-| INTEGRATE | Check record, Critique record, witness digests, rounds already used. | `decision` `stop` or `continue`, revised text, digest reuse. | One validation retry. `continue` is acted on only when rounds used is less than 3. On round 3, `continue` is stored and the host forces `stop`. A byte change from the prior sealed candidate is a new candidate and consumes the next round. Reuse by digest does not. |
+| INTAKE | Prompt path, output directory, dry-run flag, cost ceiling. | Intake record: path, byte length, `input_sha256`, `git_rev`, cost ceiling integer `0`, colour `Prompt`. | Apply the first matching stop, then `SEAL` with `status` `refused` and no model call. Missing file: `input_sha256` is JSON null and `refusal_reason` is `missing`. Unreadable file: `input_sha256` is JSON null and `refusal_reason` is `unreadable`. Empty but readable file: `input_sha256` is the SHA-256 of those bytes and `refusal_reason` is `empty`. Any other file whose cost ceiling is not integer `0`: `input_sha256` keeps the digest of the bytes just read and `refusal_reason` is `cost_ceiling`. |
+| PROPOSE | Intake record on round 1. Two isolated calls. A continuation does not call this stage. | Two schema-valid responses, or a recorded invalid attempt per seat. | Each seat: one validation retry, then stop calling that seat. If either seat has no valid response, retain the failed attempts or the routing refusal. Do not open another proposal call. Skip `CHECK`, `CRITIQUE`, and `INTEGRATE`. This attempt counts as one round. Then `MINE` and `SEAL` with `status` `incomplete`. |
+| CHECK | On round 1, the sealed proposal JSON and the intake digest. On a continuation, the pending candidate and its digest. | One Check response. | One validation retry. If the seat still has no schema-valid response, retain the failed attempts or the routing refusal, skip `CRITIQUE` and `INTEGRATE`, do not open another round, then `MINE` and `SEAL` with `status` `incomplete`. `passed: false` does not by itself open a new round. |
+| CRITIQUE | The candidate id Check read, and the Check record. On a continuation, that id is the pending candidate. | Objections bound to that id. | One validation retry. If the seat still has no schema-valid response, retain the failed attempts or the routing refusal, skip `INTEGRATE`, do not open another round, then `MINE` and `SEAL` with `status` `incomplete`. An objection does not by itself call another model. |
+| INTEGRATE | Check record, Critique record, witness digests, rounds already used. On a continuation, those records are about the pending candidate. | `decision` `stop` or `continue`, revised text, digest reuse. | One validation retry. If the seat still has no schema-valid response, retain the failed attempts or the routing refusal, store no pending candidate, do not open another round, then `MINE` and `SEAL` with `status` `incomplete`. A schema-valid response follows the pending-candidate rule below. |
 | MINE | Stage trace of the rounds that ran. No model call. | `operads.jsonl` and `antibodies.jsonl`, including dropped antibodies and the drop reason. | Stop when both files are written. An empty trace still writes both files with zero kept rows. |
-| SEAL | Run records. | One `receipt.json`. | Rust refuses a missing required key, a float in a hashed field, and `cost_usd` other than integer `0`. `status` is `sealed` only when both proposal seats returned a schema-valid response and `MINE` has run. One receipt per run. No second seal. |
+| SEAL | Run records. | One `receipt.json`. | Rust refuses a missing required key, a float in a hashed field, and `cost_usd` other than integer `0`. `status` is `sealed` only when both proposal seats, Check, Critique, and Integrate each returned a schema-valid response and `MINE` has run. An unchecked pending candidate does not by itself change `sealed` to `incomplete`. One receipt per run. No second seal. |
+
+Pending candidate. When Integrate is schema-valid and the SHA-256 of `revised_text` differs from the candidate Check read, that revision is the pending candidate and that digest identifies it. The same digest again does not create a pending candidate and does not consume the next round. `continue` is acted on only when rounds used is less than 3. That continuation does not call `PROPOSE` and does not start new proposals from the original intake. `CHECK`, `CRITIQUE`, and `INTEGRATE` read the pending candidate and its digest. On round 3, `continue` is stored and the host forces `stop`. When the host stops, a pending candidate that Check did not read is stored in `unchecked_candidate_sha256`, including a revision left by the round-3 stop. That field is separate from seat-exhaustion `incomplete`. A stop with no unchecked revision stores JSON null.
 
 Provider HTTP, in `anomalon\omega_engine\woland\providers.py`, is separate from schema retry. A call is retried at most twice. HTTP 429 or a timeout tries the next model in that seat's tier list. Keys are loaded from the repo-root `.env` names `NVIDIA_API_KEY`, `NVIDIA_BASE_URL`, `NVIDIA_MODEL_*`, and `OPENROUTER_API_KEY`. The adapter must not print, log, or write a key. OpenRouter calls are refused unless the model id ends in `:free` and both listed prices are the string `"0"`.
 
@@ -89,12 +91,12 @@ Shared required fields on every seat response: `seat` (the seat name), `colour` 
 | Schema | Required fields besides `seat`, `colour`, `trace_id` |
 | --- | --- |
 | Construct | `candidate_text`, `route_or_gap`, `breaks_d4`, `breaks_d5` (strings); `projection_only`, `moment_only` (booleans); `welch_k` (`unset`, `k1`, `k2`, or `other`); `claim_bound` (string). |
-| Discriminate | `counterexample_or_observation`, `conflated_pair`, `breaks_d4`, `breaks_d5` (strings; `conflated_pair` may be empty); `projection_only`, `moment_only`; `welch_k` as above. |
+| Discriminate | `counterexample_or_observation`, `conflated_pair`, `breaks_d4`, `breaks_d5`, `claim_bound` (strings; `conflated_pair` may be empty); `projection_only`, `moment_only`; `welch_k` as above. |
 | Check | `passed` (boolean); `loss` (string); `residuals` (array of strings); `target_trace_ids` (array of strings). `colour` must be `Audit`. |
 | Critique | `bound_trace_id` (string); `objections` (array of objects with string `text` and boolean `asks_check`). |
 | Integrate | `decision` (`stop` or `continue`); `revised_text` (string); `reused_witness_digest` (string, empty if unused); `byte_change_is_new_candidate` (boolean). |
 
-The spec file named in the MUB section, lines 124–128, says: every argument must say where it breaks in d = 4 and d = 5; no projection-only or moment-only argument; no Welch k = 1 / k = 2 confusion; no claim beyond "no common unbiased ray for an exact triple". v001 stores `breaks_d4`, `breaks_d5`, `projection_only`, `moment_only`, `welch_k`, and `claim_bound` on Construct and Discriminate. Rust `validate` checks that those keys are present and match the types in the schema. It does not reject a projection-only argument, a moment-only argument, a Welch k = 1 / k = 2 confusion, or a claim beyond that sentence. Line 130 of that file says each violation is antibody material. That use is not a schema check. This pass did not find the prompt file those fences refer to. See MUB input.
+The spec file named in the MUB section, lines 124–128, says: every argument must say where it breaks in d = 4 and d = 5; no projection-only or moment-only argument; no Welch k = 1 / k = 2 confusion; no claim beyond "no common unbiased ray for an exact triple". v001 stores `breaks_d4`, `breaks_d5`, `projection_only`, `moment_only`, `welch_k`, and `claim_bound` on Construct and Discriminate. Rust `validate` checks that those keys are present and match the types in the schema. It does not reject a projection-only argument, a moment-only argument, a Welch k = 1 / k = 2 confusion, or a claim beyond that sentence. Line 130 of that file says each violation is antibody material. That use is not a schema check. The prompt file those fences refer to is the blob named in the MUB section.
 
 ## Operad record
 
@@ -140,7 +142,12 @@ A detector learned from a failure. Fields:
 | `status` | The string `CANDIDATE` only. Any other status is refused in v001. |
 | `drop_reason` | Null when kept. A string when dropped. |
 
-Before an antibody is kept, Rust `screen` tests `trigger` against `benign_control` and against every object in the later fixture `anomalon\omega_engine\woland_v001\fixtures\clean_panel.jsonl`. That fixture is not created in this pass. The later test panel has at least three clean responses. If the trigger matches the benign control or any clean response, the antibody is dropped and `drop_reason` says which object matched. Dropped rows stay in `antibodies.jsonl`.
+Before an antibody is kept, screening has two steps, and a failure at either step drops the candidate with a recorded `drop_reason`. Dropped rows stay in `antibodies.jsonl`.
+
+1. The trigger must match the full response identified by `failing_witness.trace_id`. If that response is absent, or the trigger does not match it, `drop_reason` is `failing_witness_unmatched`. The trigger `{"kind":"field_equals","field":"seat","value":"NeverASeat"}` fails this step when the failing witness has any other `seat`, because the trigger does not match that response.
+2. Rust `screen` then tests `trigger` against `benign_control` and against every object in the later fixture `anomalon\omega_engine\woland_v001\fixtures\clean_panel.jsonl`. That fixture is not created in this pass. The later test panel has at least three clean responses. If the trigger matches the benign control or any clean response, `drop_reason` names the object that matched.
+
+The crate already on main runs only step 2. This document adds step 1. This pass does not edit that crate.
 
 v001 does not promote an antibody. Status does not change after a keep.
 
@@ -150,10 +157,12 @@ One JSON object per run. Keys, and no others:
 
 | Key | Value |
 | --- | --- |
-| `status` | `refused` when `INTAKE` stops before a model call. `incomplete` when `PROPOSE` has no schema-valid response for a proposal seat. `sealed` when both proposal seats returned a schema-valid response and the receipt is written after `MINE`. `sealed` does not mean the prompt task succeeded. |
+| `status` | `refused` when `INTAKE` stops before a model call. `incomplete` when any required seat has no schema-valid response after its validation retry: either proposal seat, Check, Critique, or Integrate. The failed attempts or the routing refusal are retained, dependent seats are skipped, and `MINE` still runs before `SEAL`. `sealed` when both proposal seats, Check, Critique, and Integrate each returned a schema-valid response and the receipt is written after `MINE`. An unchecked pending candidate does not by itself make the status `incomplete`. `sealed` does not mean the prompt task succeeded. |
 | `command` | The CLI string that started the run. |
 | `git_rev` | `git rev-parse HEAD` in the worktree at run time. This design does not fill it. |
-| `input_sha256` | SHA-256 hex of the prompt file bytes. This pass did not compute one. |
+| `input_sha256` | SHA-256 hex of the prompt bytes once those bytes have been read, including a readable empty file. JSON null when the path is missing or unreadable. A cost-ceiling refusal after a successful read keeps the digest. |
+| `refusal_reason` | JSON null unless `status` is `refused`. Then one of `missing`, `unreadable`, `empty`, or `cost_ceiling`. |
+| `unchecked_candidate_sha256` | JSON null unless Integrate produced a revised digest that Check never received, including when round 3 forces stop. Then the SHA-256 hex of that `revised_text`. |
 | `models` | Object `{"requested":[...],"returned":[...]}` of model id strings. |
 | `calls` | Integer count of model HTTP calls. Dry-run stores `0`. |
 | `cost_usd` | Integer `0`. A float, including `0.0`, is refused on the hashed receipt. A non-zero value is refused. |
@@ -163,6 +172,8 @@ One JSON object per run. Keys, and no others:
 | `authority_effect` | The string `None`. |
 | `authorized_by` | JSON `null`. |
 
+The receipt command already on main requires `input_sha256` to be a string, empty or 64 lowercase hex characters, and it refuses keys outside the previous set. JSON null, `refusal_reason`, and `unchecked_candidate_sha256` are part of this contract and are not accepted by that command yet. This pass does not edit the crate.
+
 `swarm.py` sends `validate`, `canon`, `mine-operads`, `screen`, and `receipt`. `canon` is the only writer of canonical JSON and SHA-256. Python sends `canon` for transcript bytes and for the receipt object. Floats in hashed fields are refused there. `receipt` assembles this object, refuses `cost_usd` other than integer `0`, and stores the digest `canon` returned. It does not hash by another path.
 
 Later CLI, not run in this pass:
@@ -171,7 +182,7 @@ Later CLI, not run in this pass:
 
 `--dry-run` uses canned responses and makes no network calls. Canned responses are a later fixture, `anomalon\omega_engine\woland_v001\fixtures\canned_responses.json`. The later live output directory, also not created here, is `experiments\anomalon\omega_engine_moscow\woland_v0001\runs\<UTC timestamp>_mub_one_ray_torus\`.
 
-Later tests, not run here, include four falsifiers: an undeclared colour is refused; a float in a hashed field is refused; an antibody that matches its own benign control is dropped; a receipt with non-zero cost is refused.
+Later tests, not run here, include these falsifiers: an undeclared colour is refused; a float in a hashed field is refused; an antibody that matches its own benign control is dropped; an antibody whose trigger does not match the response named by `failing_witness.trace_id` is dropped, including `{"kind":"field_equals","field":"seat","value":"NeverASeat"}` against a witness with another seat; a receipt with non-zero cost is refused; a missing path stored with a non-null `input_sha256` is refused; an empty readable file whose `input_sha256` is not the SHA-256 of the zero-length byte string is refused.
 
 ## Ideas v001 must not repeat
 
@@ -204,19 +215,18 @@ One line each. The version named is the only version that picks the item up. Sig
 
 ## MUB input
 
-The spec names `atlas\papers\006_quantum_mechanics_and_gravity\006_mub\quantitative-gap\prompts\08_one_ray_torus.md`. This pass did not find that file.
+The spec names `atlas\papers\006_quantum_mechanics_and_gravity\006_mub\quantitative-gap\prompts\08_one_ray_torus.md`.
 
-Checks, from this worktree:
+At head `d11e45445535eed4fa2493bd90187c7a9bc2d27f` and at base `ac736f273d646e1454642652abbc60c36ff56416`, that path is present. Both revisions hold the same blob: 6276 bytes, SHA-256 `2b13ef3e3217d258826ebfc221fdaa24e43d888a43de8b932187c4106f5b0c04`. `experiments\anomalon\omega_engine_moscow\woland_v0001\grok.md` is present at both revisions. A later `INTAKE` can read the prompt and store that digest. This paragraph records the observed blob. It is not a live receipt.
 
-- The path is not on disk. The prompts directory lists `01_reduction.md`, `02_triple_agreement.md`, `03_effective_cube.md`, `04_shorter_geometry.md`, `05_witness_audit.md`, `06_synthesis.md`, and `07_clock_bridge_review.md`.
-- `git cat-file -e HEAD:<that path>` exited 128. The path does not exist in `HEAD`.
-- `git rev-parse origin/main` printed `4a1e361cc464e14f01e720bcefeed67301d59b34`. `git cat-file -e origin/main:<that path>` exited 128. The path does not exist in `origin/main`.
-- `git log --all --oneline -- <that path>` printed no commits.
-- The same prompts directory in `C:\Users\a343o\source\repos\omega_codex_1` lists those seven files and not `08_one_ray_torus.md`.
+Checks from an earlier worktree stay here as history. They do not block this revision:
 
-Those seven files were not used as a substitute. No SHA-256 was computed. The later receipt stores the digest of the file bytes when the file is present. Until then, `INTAKE` stops as a missing file.
+- `git rev-parse origin/main` in that worktree printed `4a1e361cc464e14f01e720bcefeed67301d59b34`. `git cat-file -e` on the prompt path exited 128 for that revision and for that worktree's `HEAD`.
+- `git log --all --oneline -- <that path>` printed no commits there.
+- The prompts directory listed there had `01_reduction.md` through `07_clock_bridge_review.md` and not `08_one_ray_torus.md`. The same seven names were what `C:\Users\a343o\source\repos\omega_codex_1` listed at that time.
+- `grok.md` was not in that worktree. The design text was read from `C:\Users\a343o\source\repos\omega_codex_1\experiments\anomalon\omega_engine_moscow\woland_v0001\grok.md`.
 
-The spec for this design was read from `C:\Users\a343o\source\repos\omega_codex_1\experiments\anomalon\omega_engine_moscow\woland_v0001\grok.md`. That file is not in this worktree.
+Those seven files were not used as a substitute prompt.
 
 `atlas\papers\006_quantum_mechanics_and_gravity\005_majorana` is present. `007_majorana` is not. v001 does not use either folder.
 
@@ -226,7 +236,7 @@ The spec for this design was read from `C:\Users\a343o\source\repos\omega_codex_
 
 ## Claim boundary
 
-1. **What this supports:** A build plan for v001: five blind seats, the stage list in this file, schema paths, a seven-colour list owned by the later Rust crate, operad and antibody records, and a receipt whose `cost_usd` is integer `0` and whose `authority_effect` is `None`.
-2. **What this does not support:** That the Rust or Python trees exist, that a model tier is populated, that `08_one_ray_torus.md` is on disk, that any OPEN row in the decision register is closed, or that a seat transcript is a mathematical result.
-3. **Narrowest defensible claim:** On the files and path checks named above, v001 is specified as that five-seat pipeline and those records, and the prompt file the receipt is supposed to hash was not found in this worktree or in `origin/main` at the revision named in the MUB section.
-4. **Next test needed:** After the later build exists, run the dry-run pipeline with no network, and run the four falsifiers named in the Receipt section. Before a live run, locate `08_one_ray_torus.md` and store its observed SHA-256 in the receipt. Do not invent the digest.
+1. **What this supports:** A build plan for v001: five blind seats, the stage list in this file, schema paths, a seven-colour list owned by the later Rust crate, operad and antibody records, a receipt whose `cost_usd` is integer `0` and whose `authority_effect` is `None`, and the prompt blob named in the MUB section at the two revisions named there.
+2. **What this does not support:** That the receipt command already on main accepts a null `input_sha256` or the two new keys, that the screen command already on main matches `failing_witness.trace_id` before negative selection, that any OPEN row in the decision register is closed, or that a seat transcript is a mathematical result.
+3. **Narrowest defensible claim:** On the files named above, v001 is specified as that five-seat pipeline and those records, and the prompt file at head `d11e45445535eed4fa2493bd90187c7a9bc2d27f` and base `ac736f273d646e1454642652abbc60c36ff56416` is the 6276-byte blob whose SHA-256 is `2b13ef3e3217d258826ebfc221fdaa24e43d888a43de8b932187c4106f5b0c04`.
+4. **Next test needed:** After the crate accepts this receipt contract, run the dry-run pipeline with no network and the falsifiers named in the Receipt section: a missing path stores null and `refusal_reason` `missing`; an empty readable file stores the empty-bytes digest and `refusal_reason` `empty`; a cost-ceiling refusal after a successful read keeps the digest; Check, Critique, or Integrate exhaustion reaches `MINE` and `SEAL` with `status` `incomplete`; a continuation checks the pending candidate; a round-3 stop records an unchecked revision digest; the `NeverASeat` trigger is dropped because it misses its failing witness.
