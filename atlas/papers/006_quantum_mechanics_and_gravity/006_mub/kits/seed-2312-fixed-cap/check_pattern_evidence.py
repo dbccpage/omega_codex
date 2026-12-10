@@ -1,5 +1,6 @@
 """Offline checks of the row inequalities and the region excluded by eight child balls."""
 
+from collections import Counter
 from fractions import Fraction
 from functools import cache
 import gzip
@@ -17,6 +18,7 @@ sys.path.insert(0, str(PAPER / "manuscript/forced-rays/local-replacement"))
 from ct_seed_geometry import CELL_IDS, EVIDENCE, TREE_HASH, rational, read_packet, solve
 from integer_edges import phase_table
 from pattern_geometry import row_intervals, row_margin
+from upstream import REV
 
 
 PADDING = Fraction(1, 2**53)
@@ -62,22 +64,24 @@ def check_empty_child_balls(packet, results):
     return len(empty), lower_patterns
 
 
-def check():
+def check(report_path=HERE / "pattern-replay.json"):
     domains = json.loads(gzip.decompress((HERE / "pattern-domains.json.gz").read_bytes()))
     hints = json.loads((HERE / "row-separators.json").read_bytes())
-    report = json.loads((HERE / "pattern-replay.json").read_bytes())
+    report = json.loads(report_path.read_bytes())
     tree = (EVIDENCE / "tree.json").read_bytes()
     archive = (EVIDENCE / "leaves.tar").read_bytes()
     digest = hashlib.sha256(b"tree.json\0" + tree + b"leaves.tar\0" + archive).hexdigest()
     cells = {"".join(map(str, bits)) for bits in CELL_IDS}
     hint_bytes = json.dumps(hints, sort_keys=True, separators=(",", ":")).encode()
     if (digest != TREE_HASH or report["certificate_sha256"] != digest or report["seed"] != 2312
+            or report["cwt_revision"] != REV
             or report["separator_sha256"] != hashlib.sha256(hint_bytes).hexdigest()):
         raise ValueError("wrong seed archive")
     if any(set(data) != cells for data in (domains, hints, report["cells"])):
         raise ValueError("incomplete seed address set")
     table = phase_table()
     checks = single = 0
+    methods = Counter()
     with tarfile.open(fileobj=BytesIO(archive)) as leaves:
         for cell in sorted(cells):
             data = domains[cell]
@@ -89,6 +93,17 @@ def check():
             rows = report["cells"][cell]
             if len(rows) != len(data["cliques"]) or len(rows) != cert["pattern_count"]:
                 raise ValueError(f"wrong pattern count in {cell}")
+            for i, (row, colors) in enumerate(zip(rows, data["cliques"])):
+                pattern = cert["patterns"][str(i)]
+                if colors != pattern["colours"] or len(colors) != 6 or len(set(colors)) != 6:
+                    raise ValueError(f"wrong colours for {cell}/{i}")
+                method = row["method"]
+                if method not in {"row", "graph", "empty_boxes", "symmetry"}:
+                    raise ValueError(f"unknown method for {cell}/{i}")
+                status = "CLASSIFIED" if method == "symmetry" else "EXCLUDED"
+                if status != pattern["status"]:
+                    raise ValueError(f"pattern verdict differs from authenticated leaf at {cell}/{i}")
+                methods[method] += 1
             expected = {str(i) for i, row in enumerate(rows) if row["method"] == "row"}
             if set(hints[cell]) != expected:
                 raise ValueError(f"row witness inventory differs in {cell}")
@@ -100,16 +115,19 @@ def check():
             for key, weights in hints[cell].items():
                 i = int(key)
                 colors = data["cliques"][i]
-                if colors != cert["patterns"][key]["colours"] or len(set(colors)) != 6:
-                    raise ValueError(f"wrong colours for {cell}/{i}")
                 lower = row_margin(colors, intervals, weights)
-                if lower <= 0 or lower != rows[i]["margin_units"]:
+                recorded = rows[i]["margin_units"]
+                if type(recorded) is not int or lower <= 0 or lower != recorded:
                     raise ValueError(f"invalid row inequality for {cell}/{i}")
                 checks += 1
                 single += sum(w != 0 for w in weights) == 1
                 if (cell, i) == ("1111", 25):
                     if row_margin(colors, intervals, [-w for w in weights]) > 0:
                         raise ValueError("reversed witness passed")
+    declared = report["method_counts"]
+    if (not isinstance(declared, dict) or any(type(n) is not int for n in declared.values())
+            or declared != dict(methods)):
+        raise ValueError("reported method counts differ from per-pattern results")
     if (checks, single) != (91, 34):
         raise ValueError("incomplete row derivation")
     balls, patterns = check_empty_child_balls(read_packet(), report["cells"])
