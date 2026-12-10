@@ -1,0 +1,808 @@
+path	pillar	rung	aleph_section	disposition	aleph_module	archived_to	note
+atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/lean4/lakefile.lean	atlas	R0		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/education/lean4/ListedHistorySummary.lean	atlas	R0	aleph:sec_0A	LESSON_ONLY	Aleph.PreGenesis		crosswalk names this id; module restates aleph_001, not this file body
+atlas/papers/000_anomalon_cosmos/ANA-000-PREGEN/lean4/PreGenesisOwe05Bridge.lean	atlas	R0	aleph:sec_0A	LESSON_ONLY	Aleph.PreGenesis		crosswalk names this id; module restates aleph_001, not this file body
+atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/lakefile.lean	atlas	R1		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/MirrorWitnessTransport.lean	atlas	R1		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/SnArithmetic.lean	atlas	R1	aleph:sec_3A	LESSON_ONLY	Aleph.SN.FourTerms		crosswalk names this id; module restates aleph_001, not this file body
+atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/SnCarrier.lean	atlas	R1		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/SnOffImage.lean	atlas	R1		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/SnSyntax.lean	atlas	R1		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/SnTheorems.lean	atlas	R1		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/domains/ansi_sql/lean4/ansi_sql_core.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/domains/ansi_sql/lean4/byzantine_consensus_core.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/domains/ansi_sql/lean4/distributed_sharding_core.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/domains/ansi_sql/lean4/KitaevHoneycombCore.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/domains/ansi_sql/lean4/nonabelian_anyon_core.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/domains/ansi_sql/lean4/quantum_state_transfer_core.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/domains/ansi_sql/lean4/toric_surface_code_core.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/domains/computation/lean4/computation_core.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/domains/cosmology_astrophysics/lean4/cosmology_astrophysics_core.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/domains/cosmology_astrophysics/lean4/cosmology_core.lean	atlas	R2		DUPLICATE_OF atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/domains/cosmology_astrophysics/lean4/cosmology_astrophysics_core.lean			exact-duplicate cluster
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/domains/llms/lean4/llms_core.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/domains/mathematics/lean4/integral_homology_torsion.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/domains/mathematics/lean4/k_simplex_homology.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/domains/mathematics/lean4/mathematics_core.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/domains/mathematics/lean4/simplicial_complex.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/domains/physics/lean4/higher_order_cohomology_core.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/domains/physics/lean4/physics_core.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/domains/physics/lean4/regge_wdw_core.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/lean4/lakefile.lean	atlas	R2		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/lean4/MssnFiniteAlgebra.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/lean4/MssnObstructionDetector.lean	atlas	R2	aleph:sec_8	LESSON_ONLY	Aleph.Learner.ReceiptWorld		crosswalk names this id; module restates aleph_001, not this file body
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/lean4/MssnQuantumTransfer.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/lean4/MssnSimplicialGauge.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/lean4/MssnSmithNormalForm.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/education/lean4/MssnSyntax.lean	atlas	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/primitives/lean4/Apartness.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/primitives/lean4/AttachmentLadder.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/primitives/lean4/AxiomAudit.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/primitives/lean4/ControllerCategory.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/primitives/lean4/DerivationEngine.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/primitives/lean4/EndogenousFidelity.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/primitives/lean4/lakefile.lean	atlas	R3		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/primitives/lean4/ObserverInventory.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/primitives/lean4/PresentationRelativity.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/primitives/lean4/PrimitiveContact.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/primitives/lean4/PrimitiveDifference.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/primitives/lean4/PrimitivePassage.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/primitives/lean4/RefusalAndBoundary.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/primitives/lean4/RenamingStructure.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/primitives/lean4/RepresentedProgress.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/primitives/lean4/SeedAndRegime.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/primitives/lean4/SimplicialComplex.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/primitives/lean4/StableContent.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/primitives/lean4/SupplyErasure.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/primitives/lean4/TraceAlgebra.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/primitives/lean4/TransitionAndTrace.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/education/primitives/primitives/lean4/WeightProfile.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/lean4/GenesisAtlas/Audit_AllAxioms.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/lean4/GenesisAtlas/Ch01_GroundAndDiff.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/lean4/GenesisAtlas/Ch02_FibersAndU1.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/lean4/GenesisAtlas/Ch03_SnMssnCapacity.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/lean4/GenesisAtlas/Ch04_HorizonAndEndogenous.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/lean4/GenesisAtlas/Ch05_ObstructionAndGluing.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/lean4/GenesisAtlas/Ch06_SignedBell.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/lean4/GenesisAtlas/Ch07_AuthTriadOpenTerms.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-003-GEN/lean4/GenesisAtlas/Ch08_WdpInterface.lean	atlas	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/code/calibrated_recovery/TransferLaws.lean	atlas	R4		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/code/realizable_observation/RelationLaws.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/code/rejection_reuse/rejection_reuse.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/a/lean4/A.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/a/lean4/Algebra.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/a/lean4/Census.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/a/lean4/Core.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/a/lean4/D01D02Records.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/a/lean4/Foundations.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/a/lean4/lakefile.lean	atlas	R4		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/a/lean4/T01AnomalonTerminal.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/a/lean4/T02ResidualNonCreation.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/a/lean4/T03ToyAnomalonWitness.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/lean4/AxiomAudit.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/lean4/Boundaries.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/lean4/Census.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/lean4/Coda.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/lean4/Discipline.lean	atlas	R4		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/lean4/DisciplineCore.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/lean4/Foundations.lean	atlas	R4		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda/lean4/lakefile.lean	atlas	R4		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda_gtla/lean4/A.lean	atlas	R4		DUPLICATE_OF atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/a/lean4/A.lean			exact-duplicate cluster
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda_gtla/lean4/Algebra.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda_gtla/lean4/Census.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda_gtla/lean4/Core.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda_gtla/lean4/D01D02Records.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda_gtla/lean4/Foundations.lean	atlas	R4		DUPLICATE_OF atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/a/lean4/Foundations.lean			exact-duplicate cluster
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda_gtla/lean4/lakefile.lean	atlas	R4		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda_gtla/lean4/T01SpanPullback.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda_gtla/lean4/T02MasterNormalForm.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/coda_gtla/lean4/T03AuthorityFirewall.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/Algebra.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/Census.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/Core.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/D01D02Records.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/L01ContinuumNonCreation.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/L02QueryAuthority.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/lakefile.lean	atlas	R4		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/T01FiberConstancy.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs/lean4/T02BridgeAdmissibility.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs_q/lean4/Algebra.lean	atlas	R4		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs_q/lean4/Census.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs_q/lean4/Core.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs_q/lean4/D01D02Records.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs_q/lean4/lakefile.lean	atlas	R4		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs_q/lean4/T01FactorizationFiberConstancy.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs_q/lean4/T02BridgeAdmissibility.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/cs_q/lean4/T03NamedTerminalizers.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/Algebra.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/Census.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/Core.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/FDA.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/Foundations.lean	atlas	R4		DUPLICATE_OF atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/a/lean4/Foundations.lean			exact-duplicate cluster
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/GtfdaAuthorityCore.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/GtfdaAuthorityCoreAudit.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/fda/lean4/lakefile.lean	atlas	R4		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/foc/lean4/Algebra.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/foc/lean4/AxiomAudit.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/foc/lean4/Census.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/foc/lean4/Core.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/foc/lean4/EpkPrimitiveDifference.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/foc/lean4/FOC.lean	atlas	R4		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/foc/lean4/Foundations.lean	atlas	R4		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/foc/lean4/L20AKernel.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/foc/lean4/lakefile.lean	atlas	R4		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/foc/lean4/PrimitiveDifference.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/foc/lean4/TerminalCompleteness.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/lean4/Algebra.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/lean4/Census.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/lean4/Core.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/lean4/D01D02D03Records.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/lean4/L01FiniteCoreAction.lean	atlas	R4		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/lean4/L02TerminalNonBypass.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/lean4/L03P01T06Soundness.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/lean4/lakefile.lean	atlas	R4		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/lean4/T01CertificatePasting.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/lean4/T02T07Instances.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/lean4/T02T07Kernel.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/lean4/T03T04T05LossNoCreation.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/mur/lean4/T04LossAlgebra.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/Algebra.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/Census.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/Core.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/D01D02Records.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/L01NonCreation.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/L02SupportSieve.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/lakefile.lean	atlas	R4		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/T01SquareClassification.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/or/lean4/T02LimitAuthority.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/lean4/Algebra.lean	atlas	R4		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/lean4/Census.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/lean4/Core.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/lean4/D01D02Records.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/lean4/lakefile.lean	atlas	R4		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/lean4/T01ModeDescentFirewall.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/lean4/T02AdmissionDebt.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/coda_component_packages/q/lean4/T03ProfileCollision.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/lean4/AxiomCensus.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/lean4/Ddc/Basic.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/lean4/Ddc/ContextExposure.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/lean4/Ddc/Descent.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/lean4/Ddc/ExactRepair.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/lean4/Ddc/Integration.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/lean4/Ddc/Law.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/lean4/Ddc/ResidualProjection.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/lean4/Ddc/StructuralLift.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/lean4/Ddc/Terminalization.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/lean4/Ddc/Theorems.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/lean4/Ddc/TypedRefusal.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/lean4/Ddc.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/discrete_deformation_calculus_package/lean4/lakefile.lean	atlas	R4		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/lean4/AxiomCensus.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/lean4/lakefile.lean	atlas	R4		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/lean4/Prime/Basic.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/lean4/Prime/Theorems.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/prime_algorithm_package/lean4/Prime.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/wd2_standalone/lean4/Census.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/wd2_standalone/lean4/FiniteDistinction.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/03_deletion_and_archive/source_archive/wd2_standalone/lean4/lakefile.lean	atlas	R4		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/authorization_incompleteness_core.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_models.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/direct_turing_machine_token_code_models.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/global_computability_lift_models.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/logical_externality_models.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/primitive_difference_authorization_models.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/primitive_difference_p0_bridge.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/replay_packet_binding_models.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/tape_control_authorization_models.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/tape_transition_invariant_models.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/docs/authorization_incompleteness/evidence/original/formal/terminal_authorization_boundary_models.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/education/lean4/GenesisIncidence.lean	atlas	R4		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/education/lean4/lakefile.lean	atlas	R4		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/education/lean4/Main.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/education/lean4/WdpParser.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/education/lean4/WdpSyntax.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/lakefile.lean	atlas	R4		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/AdditiveTensorCompletion.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/AdmissionCount.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/AmplitudeBridge.lean	atlas	R4		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/AxiomReport.lean	atlas	R4		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/BalancePreservingEdits.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/BehavioralQuotient.lean	atlas	R4		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/BeliefGameQuotient.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/Boundaries.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/CARResponseWitness.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/CertifiedPreservers.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/CertifiedProgress.lean	atlas	R4		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/ClassicalCorner.lean	atlas	R4		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/ClassicalPackage.lean	atlas	R4		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/CochainTransport.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/ComplexGrowth.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/ComplexTensorBalancing.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/ComponentCompletion.lean	atlas	R4		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/ComponentQuantum.lean	atlas	R4		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/ComponentRepair.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/ComponentReports.lean	atlas	R4		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/Composition.lean	atlas	R4		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/ContextReflection.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/Core.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/DaggerObserverPairing.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/Descent.lean	atlas	R4		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/Difference.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/DistinctImageCompletion.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/DyadicCompactOpen.lean	atlas	R4		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/DyadicCompactOpenAxiomReport.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/DyadicPresentation.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/EmpiricalModel.lean	atlas	R4		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/EmpiricalRepair.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/ExactProgressQuotient.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/FaithfulRepresentation.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/FiniteConstraintRepresentation.lean	atlas	R4		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/FiniteDerivations.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinction.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/FiniteDistinctionAxiomReport.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/FiniteHermitianization.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/FiniteProcessComposition.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/FiniteRouting.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/FiniteStateEffectReadout.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/FoundationalBridges.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/FunctionalClassification.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/GenerativeHistoryCompression.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/GenesisConstruction.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/GuardedChainTransport.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/GuardedChainTransportAxiomReport.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/GuardedHistoryCoherence.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/GuardedScheduleTopology.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/GuardedScheduleTopologyAxiomReport.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/History.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/InstrumentAdapter.lean	atlas	R4		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/InstrumentRepeatability.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/Interference.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/LegacyObserverAdapters.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/LocalObservationCompletion.lean	atlas	R4		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/MarkedGaugeTransport.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/Measurement.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/MeronThermoLimitConstants.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/NativeFutureCompression.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/Observer.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/ObserverAdapterCompleteness.lean	atlas	R4		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/ObserverDescent.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/ObserverResolution.lean	atlas	R4		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/Obstruction.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/OriginalGenesisObserver.lean	atlas	R4		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/PacketAdapter.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/PointedRelation.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/PolicyObserverAdapter.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/PresentationCompletion.lean	atlas	R4		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/PresentationCompletionAxiomReport.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/PresentationDuality.lean	atlas	R4		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/PresentationDualityAxiomReport.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/PrimitiveAdmissionFloor.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/PrimitiveContextFloor.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/Probability.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/ProjectiveFrameRigidity.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/ProposalAdmissionBridge.lean	atlas	R4		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/ProtectedCharacterQuotient.lean	atlas	R4		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/ProtectedCharacterQuotientAxiomReport.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/QuantumImports.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/RationalPhaseBoundary.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/RationalUnitaryReachability.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/ReconstructionClassification.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/RefinementFactorization.lean	atlas	R4		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/RelationalRetention.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/RetentionChoices.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/RootGaugeNormalization.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/Routing.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/SelfReferenceBridges.lean	atlas	R4		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/SemiringCoarseGraining.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/SemiringTransport.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/Source25PairTransport.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/SparseChainTransportBounds.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/SparseChainTransportBoundsAxiomReport.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/Succession.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/Symmetry.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/ToleranceAdapter.lean	atlas	R4		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/ToricSyndromeCorrespondence.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/TrotterCharPoly.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/TrotterObservableFiltering.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch10.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch10Rep.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch11.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch11Rep.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch12Rep.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch13Rep.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch2Rep.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch3Rep.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4.lean	atlas	R4		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch4Rep.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch5Rep.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch6Rep.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch7Rep.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch8Rep.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference/WdpBatch9Rep.lean	atlas	R4		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-004-WDP/lean4/WitnessedDifference.lean	atlas	R4	aleph:sec_2	OUT_OF_SCOPE_CLASSICAL	Aleph.Collision		DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/01_local_green_counterexample.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/02_delta_partition.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/03_kernel_composition.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/03b_product_of_sums.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/03c_g1_set_isomorphism.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/04_defect_corrected_kernel.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/05_proposal_weighted_composition.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/06_activation_density.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/07_dashboard_insufficiency.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/08_primitive_difference_bridge.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/09_defect_class_normal_forms.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/10_egd_zero_gate.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/11_egd_decomposition.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/12_signed_defect_balance.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/13_two_rate_dashboard_insufficiency.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/14_defect_moment_reconstruction.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/15_ngd_exposure_decomposition.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/16_diagnostic_quotient_sufficiency.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/17_defect_packet_non_sufficiency.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/18_defect_packet_one_bit_reconstruction.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/19_defect_kind_normal_form.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/20_bool_dashboard_minimality.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/21_carrier_kernel_quotient.lean	atlas	R5		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/22_detector_adequacy.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/core.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/lakefile.lean	atlas	R5		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/lggr_i_evaluated_path_kernels.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/010_lggr_i_evaluated_path_kernels/lean4/primitive_difference.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/020_lggr_ii_organizational_gluing/lean4/01_certified_closure.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/020_lggr_ii_organizational_gluing/lean4/02_boundary_sufficiency.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/020_lggr_ii_organizational_gluing/lean4/03_non_additivity.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/020_lggr_ii_organizational_gluing/lean4/04_carrier_boundary_obstruction.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/020_lggr_ii_organizational_gluing/lean4/05_detector_adequacy.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/020_lggr_ii_organizational_gluing/lean4/check_axioms.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/020_lggr_ii_organizational_gluing/lean4/core.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/020_lggr_ii_organizational_gluing/lean4/lakefile.lean	atlas	R5		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/020_lggr_ii_organizational_gluing/lean4/lggr_ii_organizational_gluing.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/020_lggr_ii_organizational_gluing/lean4/primitive_difference.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/030_lggr_iii_epk_gtla_overlay/lean4/check_axioms.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/030_lggr_iii_epk_gtla_overlay/lean4/Core.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/030_lggr_iii_epk_gtla_overlay/lean4/lakefile.lean	atlas	R5		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/040_lggr_iv_finite_presentations_completion_relative/lean4/check_axioms.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/040_lggr_iv_finite_presentations_completion_relative/lean4/core.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/040_lggr_iv_finite_presentations_completion_relative/lean4/lakefile.lean	atlas	R5		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/050_lggr_v_local_green_global_red/lean4/Census.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/050_lggr_v_local_green_global_red/lean4/lakefile.lean	atlas	R5		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/050_lggr_v_local_green_global_red/lean4/minkowski_repair.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/050_lggr_v_local_green_global_red/lean4/observer_visibility.lean	atlas	R5		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/050_lggr_v_local_green_global_red/lean4/po000_l004_observer_visibility.lean	atlas	R5		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/check_axioms.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/Core.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/060_lggr_vi_nonlinear_aggregation_and_adjoint_probing/lean4/lakefile.lean	atlas	R5		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/070_lggr_vii_projection_residuals_and_witness_composition/lean4/CheckAxioms.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/070_lggr_vii_projection_residuals_and_witness_composition/lean4/lakefile.lean	atlas	R5		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/070_lggr_vii_projection_residuals_and_witness_composition/lean4/LggrVII.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4/CheckAxioms.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4/lakefile.lean	atlas	R5		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-005-LGGR/080_lggr_viii_online_streaming_discovery_and_runtime_gluing/lean4/LggrVIII.lean	atlas	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4/Census.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4/Core.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4/evidence/embedded_limits/Census.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4/evidence/embedded_limits/EmbeddedLimits.lean	atlas	R6		DUPLICATE_OF atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean			exact-duplicate cluster
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4/evidence/quantum_relational_rsi/OmegaQuantumRelationalRsi/Core.lean	atlas	R6		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4/evidence/rsi_review/ReviewCountermodels.lean	atlas	R6		DUPLICATE_OF atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4/ReviewCountermodels.lean			exact-duplicate cluster
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4/FullCensus.lean	atlas	R6		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4/lakefile.lean	atlas	R6		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4/LiveMemory.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4/MemoryImplementation.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4/PrefixBounds.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4/RelationalRsiNoGo.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4/ReviewCountermodels.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4/RsiImpossible.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/Bridge.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/Census.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/ContextualDuality.lean	atlas	R6		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/Core.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/ErrorBudget.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/FullCensus.lean	atlas	R6		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/RationalCertificates.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/ResultI.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/ResultII.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/ResultIII.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/ResultIV.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/Simplex.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/SimplexDriver.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/lean4/Bridge.lean	atlas	R6		DUPLICATE_OF atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/Bridge.lean			exact-duplicate cluster
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/lean4/Census.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/lean4/CertifiedOutcomes.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/lean4/ContextualDuality.lean	atlas	R6		DUPLICATE_OF atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/ContextualDuality.lean			exact-duplicate cluster
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/lean4/Core.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/lean4/EmbeddedLimits.lean	atlas	R6		DUPLICATE_OF atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4/EmbeddedLimits.lean			exact-duplicate cluster
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/lean4/EmbeddedQuantitative.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/lean4/ErrorBudget.lean	atlas	R6		DUPLICATE_OF atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/ErrorBudget.lean			exact-duplicate cluster
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/lean4/FullCensus.lean	atlas	R6		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/lean4/lakefile.lean	atlas	R6		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/lean4/LiveMemory.lean	atlas	R6		DUPLICATE_OF atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/010_relational_reasoning_and_rsi_impossibility/lean4/LiveMemory.lean			exact-duplicate cluster
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/lean4/MindContracts.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/lean4/QueryBudget.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/lean4/RationalCertificates.lean	atlas	R6		DUPLICATE_OF atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/RationalCertificates.lean			exact-duplicate cluster
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/lean4/ResultI.lean	atlas	R6		DUPLICATE_OF atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/ResultI.lean			exact-duplicate cluster
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/lean4/ResultII.lean	atlas	R6		DUPLICATE_OF atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/ResultII.lean			exact-duplicate cluster
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/lean4/ResultIII.lean	atlas	R6		DUPLICATE_OF atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/ResultIII.lean			exact-duplicate cluster
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/lean4/ResultIV.lean	atlas	R6		DUPLICATE_OF atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/ResultIV.lean			exact-duplicate cluster
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/lean4/Simplex.lean	atlas	R6		DUPLICATE_OF atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/docs/source_inputs/v1_5_review/lean4/Simplex.lean			exact-duplicate cluster
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/lean4/SimplexDriver.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/020_contextual_prediction_and_self_certification/lean4/vendor/lakefile.lean	atlas	R6		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/030_institutions_that_can_know/lean4/Census.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/030_institutions_that_can_know/lean4/Core.lean	atlas	R6		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/030_institutions_that_can_know/lean4/FullCensus.lean	atlas	R6		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/030_institutions_that_can_know/lean4/lakefile.lean	atlas	R6		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/docs/source_inputs/glm_2026_10_23/BellNegMass.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Averaging.lean	atlas	R6		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/BinaryScenarios.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainAnalysis.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainAsymptotic.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainedComparison.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainedData.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainedQuantum.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ChainWitness.lean	atlas	R6		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CHSH.lean	atlas	R6		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Clifford.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CliffordObservables.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Comparison.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ComparisonData.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CompleteQuantumUnbounded.lean	atlas	R6		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ContextualFraction.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ContinuumShadows.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ConvexDistance.lean	atlas	R6		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CycleLifting.lean	atlas	R6		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CycleLimits.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CycleParity.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/CyclicProfile.lean	atlas	R6		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Dynamics.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Extension.lean	atlas	R6		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/FiveComparison.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/FiveData.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/FiveQuantum.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/FullChainBounds.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/GHZEvolution.lean	atlas	R6		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/GramQuantum.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Integral.lean	atlas	R6		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/LinearProgramming.lean	atlas	R6		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/LocalGram.lean	atlas	R6		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/MaximallyEntangled.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/NegativeMassFamilies.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Observer.lean	atlas	R6		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/PlanarQuantum.lean	atlas	R6		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Polyhedral.lean	atlas	R6		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/PolyhedralProjection.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Quantum.lean	atlas	R6		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumComparisons.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumExample.lean	atlas	R6		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumMeasurement.lean	atlas	R6		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumState.lean	atlas	R6		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumTrace.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/QuantumWindows.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/RampSums.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Repair.lean	atlas	R6		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/RepairGeometry.lean	atlas	R6		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/ScenarioRestriction.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/Separable.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/SignedDuality.lean	atlas	R6		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/SmoothedComparison.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/SmoothedFamily.lean	atlas	R6		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/SparseCertificates.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell/TangentCone.lean	atlas	R6		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Bell.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/Census.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/lakefile.lean	atlas	R6		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/040_bell_positive_extensions_and_projection_residuals/lean4/vendor/lakefile.lean	atlas	R6		SCAFFOLD			DAG lifecycle scaffold
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/080_mathematics_without_a_human_container/lean/ObserverBridge.lean	atlas	R6		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/090_carrier_relative_first_contact/lean/CarrierBridge.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/090_carrier_relative_first_contact/lean/WTFATA.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/090_carrier_relative_first_contact/sources/WTFATA.lean	atlas	R6		DUPLICATE_OF atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/090_carrier_relative_first_contact/lean/WTFATA.lean			exact-duplicate cluster
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/100_compressed_assertions_and_epistemic_integrity/editions/0.2/lean4/ProcessWitnessEdition.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/100_compressed_assertions_and_epistemic_integrity/lean/WarrantAndDeception.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/110_situated_inquiry_coupling_feedback_and_retained_distinctions/lean/SituatedInquiry.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/120_institutions_shared_warrant_and_suppression_of_correction/editions/0.2/lean4/SuppressionEdition.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/120_institutions_shared_warrant_and_suppression_of_correction/lean/InstitutionalCorrection.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/140_same_assertion_benchmark/lean4/SameAssertion.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/150_evaluation_authority_separation/lean4/EvaluationSeparation.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_darkening/lean4/InstitutionalCorrectionModel.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_darkening/lean4/ObserverCompletionModel.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_darkening/lean4/SourceAudit.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-006-COGOPS/institutional_knowledge_transfer/lean4/PartialSender.lean	atlas	R6		PENDING			source file is on disk; no per-file restatement in Aleph
+atlas/papers/000_anomalon_cosmos/ANA-007-COSMOS-LADDER/code/CosmosLadderCore.lean	atlas	R7	aleph:sec_19	LESSON_ONLY	Aleph.AlephZero.Kernel		crosswalk names this id; module restates aleph_001, not this file body
+atlas/papers/000_anomalon_cosmos/provenance/cosmos/Anomalon.lean	atlas	R0		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/BoundaryWeights.lean	U0	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/ClosureContinuation.lean	U0	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/ConcernRetake.lean	U0	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/CueWindows.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/DecisionMemory.lean	U0	R3	aleph:sec_9	LESSON_ONLY	Aleph.Memory.Recall		crosswalk names this id; module restates aleph_001, not this file body
+fm/lean/AnomalonCosmos/U0/FactorDomainsCompat.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/InterpreterLimits.lean	U0	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/KeepEndorsement.lean	U0	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/NetworkFidelity.lean	U0	R5	aleph:sec_14	LESSON_ONLY	Aleph.CogOps.Mind		crosswalk names this id; module restates aleph_001, not this file body
+fm/lean/AnomalonCosmos/U0/ObsDescentBridge.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/Observation.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/ObservationCompat.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/ObserverPairsCompat.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/Participation.lean	U0	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/PassageAttachment.lean	U0	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/PointedOccurrence.lean	U0	R0		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/PointedOccurrenceCompat.lean	U0	R0		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/PrimitiveWitness.lean	U0	R0		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/PrimitiveWitnessCompat.lean	U0	R0		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/ReadingFClasses.lean	U0	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/RelativeCompressionCompat.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/ReportCollision.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/ReportCollisionCompat.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/ResponsePrices.lean	U0	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/StageRefinementCompat.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/SuccessionDuration.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/SupplyAndDemand.lean	U0	R2		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/ThreePointMapInvalidation.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/TransportObstruction.lean	U0	R5		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U0/U0Beginning.lean	U0	R0	aleph:sec_0A	LESSON_ONLY	Aleph.PreGenesis		crosswalk names this id; module restates aleph_001, not this file body
+fm/lean/AnomalonCosmos/U0/WindowCapacity.lean	U0	R1		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Answers.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Attachment.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/AuthIncompleteness.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/AuthorizationComparison.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Balance.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Basic.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Blind.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/BoundaryCancellation.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Breaking.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Bridge.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/CanonicalMinimizer.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/CapacityBound.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Carry.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/ClosureSymmetry.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Cochain.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Compare.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Completion.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Compression.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Constitution.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/ContactBridge.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/ContactKernel.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Contain.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/ControllerCategory.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Core.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/CosmosBeginningChecks.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Cost.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Counting.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/CountTransport.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Derivation/Composing.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Derivation/DiffAnchor.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Derivation/DiffAnchorCompat.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Derivation/FormTransportCompat.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Derivation/G1Class.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Derivation/IsoBridge.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Derivation/IsoBridgeCompat.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Derivation/IsoCanonCompat.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Derivation/IsoCollapseCompat.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Derivation/Quot.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Derivation.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/DiffInterface.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/DirectTM.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/EndogenousFidelityGenerator.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Erasure.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Ext.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Externality.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Fewest.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/FidelityClosure.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Fill.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Finite.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/ForestAcyclicity.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/ForestOracle.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/ForestStatements.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/FormRenaming.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/FormTransport.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/FreeAbelian.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/G1Class.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Generator.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/GlobalLift.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/GraphGenesis.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/GraphHomology.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/HigherStructure.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/HistogramDescent.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Homology.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Horizon.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Inertia.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Initiality.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/InterpreterBoundary.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/InvolutionPrimitiveTrial.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/IsoCanon.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/IsoCollapse.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Kernel.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/LadderGeneral.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/ListedHistorySummary.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/LocalStrategy.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Map.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/MathlibBridge.lean	U1	R3		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+fm/lean/AnomalonCosmos/U1/19L57G1/Mention.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Merge.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/N11Oq05ToOq08.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/N9Oq01ToOq04.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Nothing.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Observation.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/ObserverInventory.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Order.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Paper.lean	U1	R3		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+fm/lean/AnomalonCosmos/U1/19L57G1/Paper000.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/PaperCanonical.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/PaperOrbit.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/PaperSearch.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/PaperWire.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Paths.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/PDBridge.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/PDModels.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Permutation.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Pigeonhole.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Plain.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/PostMergeReviewChecks.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/PresentationDescent.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/PresentationNaturality.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/PresentationRelativity.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/PrimDiff.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/PrimitiveCore.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Progress.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Quot.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/QuotientRetention.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Raise.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Reach.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Record.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Refusal.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/RefusalFrontier.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/RegimeAction.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Rename.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/RenamingStructure.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Replay.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Represented.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/ResidualClosure.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Rounds.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/RuleBridge.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Run.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Same.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/SecondRun.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/SeparationCapacity.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Seventh.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/SnCarrier.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/SnSyntax.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/SnTheorems.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/StableContent.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/State.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Step.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/SupplyErasure.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Swap.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/TapeControl.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/TapeTransition.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Tell.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Terminal.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/TokenCode.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/TraceAlgebra.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/TransitionAlphabet.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/TransitionTransport.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/TriangleHomology.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Twentysecond.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Twentythird.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/Undo.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/WeightProfile.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/WirPrimitiveChecks.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/19L57G1/WitnessedPackageComposition.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Eleventh/Compare.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Eleventh/Rename.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Eleventh/State.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Eleventh/Step.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Fifteenth/Compare.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Fifteenth/Rename.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Fifteenth/State.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Fifteenth/Step.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Fifth/Compare.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Fifth/Cost.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Fifth/Reach.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Fifth/Rename.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Fifth/State.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Fifth/Step.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Fourteenth/Compare.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Fourteenth/Rename.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Fourteenth/State.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Fourteenth/Step.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Fourth/Answers.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Fourth/Compare.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Fourth/Cost.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Fourth/Rename.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Fourth/State.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Fourth/Step.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/H3V7N5QF/Answers.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/H3V7N5QF/Basic.lean	U1	R3		OUT_OF_SCOPE_MATHLIB			DAG uses_mathlib
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/H3V7N5QF/Cost.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Ninth/Compare.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Ninth/Cost.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Ninth/Reach.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Ninth/Rename.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Ninth/State.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Ninth/Step.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Second/Answers.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Second/Cost.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Second/Rename.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Second/Step.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Seventh/Compare.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Seventh/Cost.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Seventh/Reach.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Seventh/Rename.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Seventh/State.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Seventh/Step.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Sixteenth/Cost.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Sixteenth/Reach.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Sixteenth/State.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Sixteenth/Step.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Sixth/Compare.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Sixth/Cost.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Sixth/Reach.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Sixth/Rename.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Sixth/State.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Sixth/Step.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Tenth/Compare.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Tenth/Rename.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Tenth/State.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Tenth/Step.lean	U1	R3		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Third/Answers.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Third/Contain.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Third/Cost.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Third/Rename.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Third/Step.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Thirteenth/Compare.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Thirteenth/Rename.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Thirteenth/State.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Thirteenth/Step.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Twelfth/Compare.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Twelfth/Rename.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Twelfth/State.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Twelfth/Step.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoing/Twentyfirst/Refusal.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentyfourth/Basic.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentysecond/Basic.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentysecond/Cost.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentysecond/Reach.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentysecond/Rename.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentysecond/Same.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentysecond/State.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentythird/Cost.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentythird/Reach.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentythird/Rename.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/GenesisOngoingCore/Twentythird/Same.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Archive/Tfqm/Imported/PreGenesisToMssn/Paper.lean	U1	R0		OUT_OF_SCOPE_CLASSICAL			DAG uses_classical
+fm/lean/AnomalonCosmos/U1/BypassContact.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/ColumnInstallation.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/ComputationDescent.lean	U1	R1		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/ContactHandoff.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/ContextProgram.lean	U1	R3	aleph:sec_3A	LESSON_ONLY	Aleph.SN.FourTerms		crosswalk names this id; module restates aleph_001, not this file body
+fm/lean/AnomalonCosmos/U1/ContextReadings.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/DerivationBasic.lean	U1	R0		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/DiffInterface.lean	U1	R0		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/EncounterAlignment.lean	U1	R7	aleph:sec_19	LESSON_ONLY	Aleph.AlephZero.Kernel		crosswalk names this id; module restates aleph_001, not this file body
+fm/lean/AnomalonCosmos/U1/EncounterCollision.lean	U1	R1		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/Eschaton.lean	U1	R0		SCAFFOLD			DAG lifecycle scaffold
+fm/lean/AnomalonCosmos/U1/FixedCueResponse.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/FourStartingPoints.lean	U1	R0	aleph:sec_0A	LESSON_ONLY	Aleph.PreGenesis		crosswalk names this id; module restates aleph_001, not this file body
+fm/lean/AnomalonCosmos/U1/GenesisPassage.lean	U1	R3		SCAFFOLD			DAG lifecycle scaffold
+fm/lean/AnomalonCosmos/U1/GenesisPrototype.lean	U1	R0		SCAFFOLD			DAG lifecycle scaffold
+fm/lean/AnomalonCosmos/U1/GenesisReadings.lean	U1	R3		SCAFFOLD			DAG lifecycle scaffold
+fm/lean/AnomalonCosmos/U1/GenesisRealization.lean	U1	R3		SCAFFOLD			DAG lifecycle scaffold
+fm/lean/AnomalonCosmos/U1/GenesisRoster.lean	U1	R3		SCAFFOLD			DAG lifecycle scaffold
+fm/lean/AnomalonCosmos/U1/LocalContactWarrant.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/PartialObservation.lean	U1	R1		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/PartnerWalkObservation.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/PassageReadings.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/PrimDiff.lean	U1	R0		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/PrimitiveCore.lean	U1	R0		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/ReciprocalHandoff.lean	U1	R7		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/RelationFoundations.lean	U1	R0		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/RosterPreparation.lean	U1	R3		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/U1/U1Genesis.lean	U1	R3		SCAFFOLD			DAG lifecycle scaffold
+fm/lean/AnomalonCosmos/U1/UnaryDescent.lean	U1	R1		PENDING			source file is on disk; no per-file restatement in Aleph
+fm/lean/AnomalonCosmos/TheLibraryOfBabel/aleph_001.lean	aleph_001	R0-R7	aleph:sec_0..aleph:sec_20	ABSORBED	Aleph		section modules restate sample theorems from this file
