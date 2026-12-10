@@ -3,7 +3,7 @@ import ObsDescent
 import Aleph.«0.1.3.1.0.GrammarMinimum»
 import Aleph.«0.1.4.0.0.SeparationProgress»
 import Aleph.«0.0.2.1.0.PrimitiveDifference»
-import Apartness
+import Aleph.«0.0.2.1.3.PositiveApartness»
 import U0Beginning
 import KeepEndorsement
 import ThreePointMapInvalidation
