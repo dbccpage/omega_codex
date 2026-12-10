@@ -68,7 +68,7 @@ def expected_rust_files():
         if entry.is_dir():
             raise ValueError(f"unexpected nested directory under canonical src/: {entry}")
         if entry.suffix == ".rs":
-            files[CODE / "src" / entry.name] = entry
+            files[CODE / "rust" / entry.name] = entry
     math_fixtures = COVER / "tests/fixtures"
     for dirpath, dirnames, filenames in os.walk(math_fixtures):
         dirnames.sort()
@@ -195,11 +195,11 @@ def check(write=False):
             else:
                 errors.append(f"missing or different: {dest.relative_to(HERE)}")
 
-    for dirpath, dirnames, filenames in os.walk(CODE / "src"):
+    for dirpath, dirnames, filenames in os.walk(CODE / "rust"):
         dirnames.sort()
         if dirnames:
             for d in dirnames:
-                errors.append(f"unexpected subfolder in standalone code/src: {d}")
+                errors.append(f"unexpected subfolder in standalone code/rust: {d}")
         for filename in sorted(filenames):
             actual = Path(dirpath) / filename
             if actual not in files:

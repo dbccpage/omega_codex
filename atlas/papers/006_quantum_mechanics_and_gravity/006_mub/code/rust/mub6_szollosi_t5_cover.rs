@@ -656,7 +656,7 @@ fn parse_replay_roots(v: &serde_json::Value) -> Result<Vec<RayBox10D>, CoverTree
 
 pub fn load_special_replay() -> Result<(SquarePolynomialSystem, Vec<RayBox10D>), CoverTreeError> {
     let json_path = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
-        .join("../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/five_derivations_20261015/special_replay.json");
+        .join("../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/special_replay.json");
     let content = std::fs::read_to_string(&json_path)
         .map_err(|e| CoverTreeError::SerializationError(format!("Failed to read special_replay.json: {}", e)))?;
     let v: serde_json::Value = serde_json::from_str(&content)
@@ -703,7 +703,7 @@ fn parse_replay_component(eq: &serde_json::Value, n: usize) -> QuadraticComponen
 
 pub fn load_generic_replay() -> Result<(SquarePolynomialSystem, Vec<RayBox10D>), CoverTreeError> {
     let json_path = std::path::Path::new(env!("CARGO_MANIFEST_DIR"))
-        .join("../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/five_derivations_20261015/generic_replay.json");
+        .join("../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/generic_replay.json");
     let content = std::fs::read_to_string(&json_path)
         .map_err(|e| CoverTreeError::SerializationError(format!("Failed to read generic_replay.json: {}", e)))?;
     let v: serde_json::Value = serde_json::from_str(&content)

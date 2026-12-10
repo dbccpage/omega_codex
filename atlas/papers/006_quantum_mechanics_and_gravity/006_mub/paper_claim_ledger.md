@@ -105,7 +105,7 @@ For seed 2312, the recorded tangents supply affine phase predictions on the 16 c
 - `countermodel:` At exact equality $L = 1/6 + 6(r + e)^2$ the strict inequality fails and `agreement.rs` returns `inconclusive`; an experiment with unbounded preparation, sampling, or calibration error violates $|q_{Bj} - p_{Bj}| \le e$.
 - `obstructs:` Claiming strict exclusion at zero gap or without an established per-entry error budget.
 - `countermodel:` The rotated triple has all 108 internal discrepancies at most $14/591<1/40$, while one unit state has $C_T(v)=37454688212/220178010375<409/2400$.
-- `obstructs:` Inferring the required pure-state floor from approximate mutual unbiasedness of the triple. The fourth-basis exclusion at $1/40$ remains open. [Exact counterexample and replay](docs/approximate_triple_floor_counterexample.md)
+- `obstructs:` Inferring the required pure-state floor from approximate mutual unbiasedness of the triple. The fourth-basis exclusion at $1/40$ remains open. [Exact counterexample and replay](documentation/approximate_triple_floor_counterexample.md)
 
 **Lean / Rust / Receipt Pointers** [`agreement.rs`](../../code/rust/math/mub/agreement.rs) · [`MUB.AgreementMargin`](../../fm/lean/Math/MUB/AgreementMargin.lean) (3 public thms, `⊆ {propext, Classical.choice, Quot.sound}`) · [Change log commands](paper_change_log.md)
 
@@ -477,4 +477,4 @@ The projected solver has $D=4|A_cb_c|^2>8$ at every feasible ray on both origina
 
 **Counterexamples / Excluded Scope** The attaining example rules out a strict universal gap of $1/18$. The lower-bound argument uses the Cartesian choice of columns within each basis. The unrestricted gap at $1/40$ remains open.
 
-**Lean / Rust / Receipt Pointers** [Analytic proof](docs/what_remains.md#a-sharp-benchmark-for-four-direct-tensor-product-bases) · [Rust replay of the attaining configuration](quantitative-gap/direct-product-replay.md)
+**Lean / Rust / Receipt Pointers** [Analytic proof](documentation/what_remains.md#a-sharp-benchmark-for-four-direct-tensor-product-bases) · [Rust replay of the attaining configuration](quantitative-gap/direct-product-replay.md)

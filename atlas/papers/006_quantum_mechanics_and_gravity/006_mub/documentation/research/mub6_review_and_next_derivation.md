@@ -72,7 +72,7 @@ Other records corrected here:
   the 2026-10-11 checkpoint in favour of the finite-corner classification. The
   registry also put Conjecture 3 and Prop 4.2 under arXiv:2503.14752. Both are
   corrected.
-- [Atlas](../mub6_global_proof_atlas.md): the R6 to R9 rows, and the native gap
+- [Atlas](../../mub6/mub6_global_proof_atlas.md): the R6 to R9 rows, and the native gap
   solver row. Its Φ1 values are fixtures (`mub6_g1_variety.rs:385`, "no
   circulation is computed here"). Its 13/13 count cannot fail, because the
   classifier always returns one of its classes
@@ -87,7 +87,7 @@ Other records corrected here:
     component". The Lean theorem (`MasterClassification.lean:779`) concludes
     only that some component c in {szollosiDeltoid, karlssonVolume} exists,
     with no link from c to H.
-  - [Synthesis](../documentation/mub6_master_classification_and_openai_comparative_synthesis.md),
+  - [Synthesis](../mub6_master_classification_and_openai_comparative_synthesis.md),
     line 132: the Szöllősi branch is "Certified across 56 global cells".
   - The [roadmap](mub6_roadmap.md) lines that call `NoCompleteMUB6`
     unconditionally mechanized were already withdrawn there.

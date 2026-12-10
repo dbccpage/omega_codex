@@ -3,7 +3,7 @@
 language: Python
 path_base: repository root
 entrypoint: atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/python/mub_invariant_systems.py
-archive_member_index: atlas/papers/006_quantum_mechanics_and_gravity/006_mub/docs/verification-kits.md
+archive_member_index: atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/verification-kits.md
 groups:
   "Additional named repository sources and comparisons":
     - "atlas/papers/001_witnessed_difference_programme/code/derivation_controls/bridge_mub6_coverage/__init__.py"
@@ -170,24 +170,24 @@ groups:
     - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/manuscript/one-equator-three-axes/figures/draw_floor_range.py"
   "mub6":
     - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/code/deposit_paths.py"
-    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/five_derivations_20261015/replay_rur.py"
-    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/five_derivations_20261015/test_rur.py"
-    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/five_derivations_20261015/test_symbolic.py"
-    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/five_derivations_20261015/verify_symbolic.py"
-    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/szollosi_vectors/scripts/analyse.py"
-    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/szollosi_vectors/scripts/certgraph.py"
-    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/szollosi_vectors/scripts/certroots.py"
-    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/szollosi_vectors/scripts/clique_prep.py"
-    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/szollosi_vectors/scripts/eqs2gp.py"
-    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/szollosi_vectors/scripts/exactcheck.py"
-    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/szollosi_vectors/scripts/gen.py"
-    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/szollosi_vectors/scripts/gen_pt2.py"
-    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/szollosi_vectors/scripts/mksing.py"
-    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/szollosi_vectors/scripts/param.py"
-    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/szollosi_vectors/scripts/parse.py"
-    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/szollosi_vectors/scripts/search6.py"
-    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/szollosi_vectors/scripts/tailsols.py"
-    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/szollosi_vectors/scripts/togp.py"
+    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/replay_rur.py"
+    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/test_rur.py"
+    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/test_symbolic.py"
+    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/verify_symbolic.py"
+    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/analyse.py"
+    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/certgraph.py"
+    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/certroots.py"
+    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/clique_prep.py"
+    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/eqs2gp.py"
+    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/exactcheck.py"
+    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/gen.py"
+    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/gen_pt2.py"
+    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/mksing.py"
+    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/param.py"
+    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/parse.py"
+    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/search6.py"
+    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/tailsols.py"
+    - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/szollosi_vectors/scripts/togp.py"
     - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/scripts/compute_r7_singular_segre_sos.py"
     - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/scripts/compute_subgap_r6_closure_receipt.py"
     - "atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/scripts/execute_decisive_bifurcation_terminal_sentry.py"

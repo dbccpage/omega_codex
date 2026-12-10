@@ -11,7 +11,7 @@ autotests = false
 
 [lib]
 name = "omega_mub"
-path = "src/lib.rs"
+path = "rust/lib.rs"
 doctest = false
 
 [features]
@@ -24,43 +24,43 @@ extension-module = []
 
 [[bin]]
 name = "mub_invariant_systems"
-path = "src/mub_invariant_systems.rs"
+path = "rust/mub_invariant_systems.rs"
 
 [[bin]]
 name = "ct_seed_geometry"
-path = "src/ct_seed_geometry.rs"
+path = "rust/ct_seed_geometry.rs"
 
 [[bin]]
 name = "mub_n6_cover"
-path = "src/mub_n6_cover.rs"
+path = "rust/mub_n6_cover.rs"
 
 [[bin]]
 name = "verify_global_certificate"
-path = "src/verify_global_certificate.rs"
+path = "rust/verify_global_certificate.rs"
 
 [[bin]]
 name = "mub_cover"
-path = "src/mub_cover.rs"
+path = "rust/mub_cover.rs"
 
 [[bin]]
 name = "verify_approximate_triple_floor"
-path = "src/approximate_triple_floor.rs"
+path = "rust/approximate_triple_floor.rs"
 
 [[test]]
 name = "cube_fibers_lean"
-path = "src/test_cube_fibers_lean.rs"
+path = "rust/test_cube_fibers_lean.rs"
 
 [[test]]
 name = "interval_lean"
-path = "src/test_interval_lean.rs"
+path = "rust/test_interval_lean.rs"
 
 [[test]]
 name = "published_deposit"
-path = "src/test_published_deposit.rs"
+path = "rust/test_published_deposit.rs"
 
 [[test]]
 name = "global_certificate_target"
-path = "src/test_global_certificate_target.rs"
+path = "rust/test_global_certificate_target.rs"
 
 [dependencies]
 flate2 = "1"

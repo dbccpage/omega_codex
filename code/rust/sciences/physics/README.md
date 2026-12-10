@@ -22,7 +22,7 @@ The quantum library groups states, observables, measurement, foundations, dynami
 | Semiclassical action wave | `tfqm_classical_action_wave` | [semiclassical/classical_action_wave/Cargo.toml](quantum_physics/semiclassical/classical_action_wave/Cargo.toml) | `Tier 3` — stays |
 | Tensor composition | `tfqm_tensor_composition` | [states/tensor_composition/Cargo.toml](quantum_physics/states/tensor_composition/Cargo.toml) | `Tier 3` — stays |
 | Gleason verification | `tfqm_gleason_checks` | [verification/gleason_checks/Cargo.toml](quantum_physics/verification/gleason_checks/Cargo.toml) | `Tier 3` — breaks `L3 -> L7` `codex_check_common` dep in M4 |
-| MUB applications/research | `omega_mub` | [math/mub/Cargo.toml](../../math/mub/Cargo.toml) | **Relocated** to [`code/rust/math/mub/`](../../math/mub/README.md) (synced 1:1 with `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/src/`) |
+| MUB applications/research | `omega_mub` | [math/mub/Cargo.toml](../../math/mub/Cargo.toml) | **Relocated** to [`code/rust/math/mub/`](../../math/mub/README.md) (synced 1:1 with `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/rust/`) |
 
 ### Relativity & Verification packages (`3` manifests)
 

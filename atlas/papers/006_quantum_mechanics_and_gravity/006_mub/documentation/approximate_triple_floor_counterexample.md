@@ -8,7 +8,7 @@
 
 **Counterexamples / excluded scope.** The countermodel obstructs extending the exact-triple floor to all triples in that band. It supplies three bases and one state. In fact $p_{0,1}(v)=29/205$, with discrepancy $31/1230>1/40$. Thus the low collision cost is compatible with an individual reading outside the band. The fourth-basis question at $1/40$ remains open. A smaller uniform gap follows on imported symmetry and single-ray terms. [Remaining four-basis obligation](what_remains.md#the-fourth-basis-obligation)
 
-**Lean / Rust / receipt pointers.** The replay below uses exact Rust arithmetic. The existing Lean lemma takes the floor as a hypothesis. The starting triple is the $\alpha=1$ boundary example from the deposited family. Only its displayed matrices are needed here. [Rust verifier](../code/src/approximate_triple_floor.rs) · [Lean agreement lemma](../lean4/MUB/AgreementMargin.lean) · [Family and source credits](https://github.com/dbccpage/omega_codex/blob/f69dc2db5da356c757319a773618d48211a07051/atlas/papers/006_quantum_mechanics_and_gravity/006_mub/paper.md#L246-L273)
+**Lean / Rust / receipt pointers.** The replay below uses exact Rust arithmetic. The existing Lean lemma takes the floor as a hypothesis. The starting triple is the $\alpha=1$ boundary example from the deposited family. Only its displayed matrices are needed here. [Rust verifier](../code/rust/approximate_triple_floor.rs) · [Lean agreement lemma](../lean4/MUB/AgreementMargin.lean) · [Family and source credits](https://github.com/dbccpage/omega_codex/blob/f69dc2db5da356c757319a773618d48211a07051/atlas/papers/006_quantum_mechanics_and_gravity/006_mub/paper.md#L246-L273)
 
 ## Matrices and state
 

@@ -73,7 +73,7 @@ def main():
                  "language: " + language, "path_base: repository root",
                  "entrypoint: " + ENTRYPOINTS[language], "groups:"]
         if language == "Python":
-            lines.insert(-1, "archive_member_index: " + EXPERIMENT + "/docs/verification-kits.md")
+            lines.insert(-1, "archive_member_index: " + EXPERIMENT + "/documentation/verification-kits.md")
         for role, paths in sorted(groups.items()):
             lines.append("  " + json.dumps(role, ensure_ascii=False) + ":")
             lines.extend("    - " + json.dumps(p, ensure_ascii=False) for p in sorted(paths))

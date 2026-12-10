@@ -2,7 +2,7 @@
 
 **AuthorityEffect:** None. Index of the consolidated `omega_mub` Rust crate and replay commands under `code/rust/math/mub/` ([ARCHITECTURE.md](../../ARCHITECTURE.md), [rust_file_inventory.md](../../rust_file_inventory.md), [DESIGN.md](DESIGN.md)).
 
-The unified `omega_mub` crate under `code/rust/math/mub` owns the standalone exact kernels (`omega_mub` library, `n6_cover` module, and `omega_comparison` module) as well as the `omega_workspace` exact cyclotomic (`Cyc24`) verification suites and `mub_invariant_systems` command. All Rust sources live directly under [`src/`](src) and match `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/src/` byte-for-byte. [Library root](src/lib.rs) · [CLI](src/mub_invariant_systems.rs) · [Earlier replay protocol](INVARIANT_SYSTEMS.md)
+The unified `omega_mub` crate under `code/rust/math/mub` owns the standalone exact kernels (`omega_mub` library, `n6_cover` module, and `omega_comparison` module) as well as the `omega_workspace` exact cyclotomic (`Cyc24`) verification suites and `mub_invariant_systems` command. All Rust sources live directly under [`src/`](src) and match `atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/rust/` byte-for-byte. [Library root](src/lib.rs) · [CLI](src/mub_invariant_systems.rs) · [Earlier replay protocol](INVARIANT_SYSTEMS.md)
 
 | Module | Input and result |
 | --- | --- |
@@ -48,7 +48,7 @@ cargo test --release --locked --offline --manifest-path code/rust/Cargo.toml -p 
 
 ## Standalone Dual Home (`atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code`)
 
-All `src/*.rs` files in `code/rust/math/mub/src/` (including `n6_cover` and the standalone exact kernels) are mirrored 1:1 by filename and SHA-256 into [atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/src](../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/src) with standalone manifest [atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/Cargo.toml](../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/Cargo.toml) (zero workspace `engine_*` dependencies). Run standalone offline tests with:
+All `src/*.rs` files in `code/rust/math/mub/src/` (including `n6_cover` and the standalone exact kernels) are mirrored 1:1 by filename and SHA-256 into [atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/rust](../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/rust) with standalone manifest [atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/Cargo.toml](../../../../atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/Cargo.toml) (zero workspace `engine_*` dependencies). Run standalone offline tests with:
 
 ```sh
 cargo test --offline --locked --manifest-path atlas/papers/006_quantum_mechanics_and_gravity/006_mub/code/Cargo.toml

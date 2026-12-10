@@ -11,9 +11,9 @@ Global infeasibility and `N(6)=3` remain open.
 
 Artifacts:
 
-- [Complete coefficient table](../../docs/mub6/artifacts/quadratic_lift_coefficients_20261011.jsonl).
-- [Source and execution receipt](../artifacts/mub6_quadratic_coefficients_20261011_receipt.json).
-- [Literal-table formatter](../scripts/reflect_quadratic_lift.py).
+- [Complete coefficient table](../../documentation/mub6/artifacts/quadratic_lift_coefficients_20261011.jsonl).
+- [Source and execution receipt](../../mub6/artifacts/mub6_quadratic_coefficients_20261011_receipt.json).
+- [Literal-table formatter](../../mub6/scripts/reflect_quadratic_lift.py).
 
 ## Defined coefficients and numbering
 

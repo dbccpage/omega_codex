@@ -8,7 +8,7 @@ There are 386 ambient real coordinates, and every polynomial has total degree
 at most two. This is a checked reformulation; it does not establish either
 infeasibility or an exact quartet witness. `N(6)=3` remains open.
 
-The receipt is [`mub6_quadratic_lift_20261011_receipt.json`](../artifacts/mub6_quadratic_lift_20261011_receipt.json).
+The receipt is [`mub6_quadratic_lift_20261011_receipt.json`](../../mub6/artifacts/mub6_quadratic_lift_20261011_receipt.json).
 The subsequent [coefficient checkpoint](quadratic_coefficients_20261011.md)
 adds the native table and its checked literal representation; the receipt
 linked here continues to describe the preceding derivation checkpoint.

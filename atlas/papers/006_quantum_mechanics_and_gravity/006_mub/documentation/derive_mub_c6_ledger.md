@@ -34,7 +34,7 @@ Region: Existence only: three mutually unbiased orthonormal bases of C^6 already
 
 Survey status: certified_in_repo
 
-Artifact: C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/documentation/theorem_mub6_lower_bound_kronecker_construction.md
+Artifact: C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/theorem_mub6_lower_bound_kronecker_construction.md
 
 Bound: N(6) >= 3
 
@@ -52,11 +52,11 @@ Computation: python -c with fractions only, exit 0. Elements a+bω with ω^2=-1-
 
 Files read:
 - C:/Users/a343o/Downloads/grok_mub.md
-- C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/documentation/theorem_mub6_lower_bound_kronecker_construction.md
-- C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/five_derivations_20261015/verify_symbolic.py
-- C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/five_derivations_20261015/test_symbolic.py
-- C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/five_derivations_20261015/derivations.md
-- C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/atlas/papers/006_quantum_mechanics_and_gravity/006_mub/mub6/research/prompt05_campaign_checks.md
+- C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/theorem_mub6_lower_bound_kronecker_construction.md
+- C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/verify_symbolic.py
+- C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/test_symbolic.py
+- C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/five_derivations_20261015/derivations.md
+- C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/atlas/papers/006_quantum_mechanics_and_gravity/006_mub/documentation/research/prompt05_campaign_checks.md
 - C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/code/rust/sciences/physics/quantum_physics/mub/native/mub6_prompt05_campaign_checks.rs
 - C:/Users/a343o/.grok/worktrees/repos-omega-codex/grokmub/code/rust/math/number_theory/cyclotomic.rs
 
