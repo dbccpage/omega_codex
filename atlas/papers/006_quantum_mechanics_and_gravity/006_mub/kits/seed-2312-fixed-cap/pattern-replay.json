@@ -1,0 +1,897 @@
+{
+  "seed": 2312,
+  "cwt_revision": "ab10f340db18562797139a8e8cd2abc72aaf9fb4",
+  "certificate_sha256": "51469cd5125493d5af8f73ff0205b4acf455ee1d1e471fdc056941a20bdcadbc",
+  "separator_sha256": "9e2de75b9e02e8080665af9ff7f02b09f7e92ed4587f30b798a4b6353309f8bf",
+  "method_counts": {
+    "graph": 101,
+    "row": 91,
+    "symmetry": 23
+  },
+  "cells": {
+    "0000": [
+      {
+        "method": "graph"
+      }
+    ],
+    "0001": [
+      {
+        "method": "graph"
+      }
+    ],
+    "0010": [
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "symmetry",
+        "q_millionths": 529573,
+        "terminals": {
+          "residual": 26,
+          "tube": 12
+        },
+        "control": "zero moving inverse rejected"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "symmetry",
+        "q_millionths": 529573,
+        "terminals": {
+          "residual": 27,
+          "tube": 8
+        }
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "symmetry",
+        "q_millionths": 529573,
+        "terminals": {
+          "residual": 33,
+          "tube": 14
+        }
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "symmetry",
+        "q_millionths": 529573,
+        "terminals": {
+          "residual": 27,
+          "tube": 8
+        }
+      }
+    ],
+    "0011": [
+      {
+        "method": "row",
+        "margin_units": 79783906
+      },
+      {
+        "method": "row",
+        "margin_units": 186395842
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 25503177
+      },
+      {
+        "method": "row",
+        "margin_units": 119405896
+      },
+      {
+        "method": "row",
+        "margin_units": 49165654
+      },
+      {
+        "method": "row",
+        "margin_units": 55310019
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 45726924
+      },
+      {
+        "method": "row",
+        "margin_units": 76353098
+      },
+      {
+        "method": "row",
+        "margin_units": 1006430
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 25615131
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "symmetry",
+        "q_millionths": 564769,
+        "terminals": {
+          "residual": 23,
+          "tube": 7
+        }
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 462
+      },
+      {
+        "method": "graph"
+      }
+    ],
+    "0100": [
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      }
+    ],
+    "0101": [
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 8335956
+      },
+      {
+        "method": "graph"
+      }
+    ],
+    "0110": [
+      {
+        "method": "symmetry",
+        "q_millionths": 517393,
+        "terminals": {
+          "residual": 30,
+          "tube": 12
+        }
+      },
+      {
+        "method": "symmetry",
+        "q_millionths": 517393,
+        "terminals": {
+          "residual": 35,
+          "tube": 11
+        }
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 58310268
+      },
+      {
+        "method": "row",
+        "margin_units": 66033510
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "symmetry",
+        "q_millionths": 517393,
+        "terminals": {
+          "residual": 36,
+          "tube": 13
+        }
+      },
+      {
+        "method": "symmetry",
+        "q_millionths": 517393,
+        "terminals": {
+          "residual": 32,
+          "tube": 12
+        }
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 50184900
+      },
+      {
+        "method": "row",
+        "margin_units": 55577823
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      }
+    ],
+    "0111": [
+      {
+        "method": "symmetry",
+        "q_millionths": 615729,
+        "terminals": {
+          "residual": 21,
+          "tube": 3
+        }
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "symmetry",
+        "q_millionths": 615729,
+        "terminals": {
+          "residual": 19,
+          "tube": 3
+        }
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 31676552
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 32450065
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 72755991
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 54870391
+      },
+      {
+        "method": "symmetry",
+        "q_millionths": 615729,
+        "terminals": {
+          "residual": 21,
+          "tube": 3
+        }
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "symmetry",
+        "q_millionths": 615729,
+        "terminals": {
+          "residual": 19,
+          "tube": 3
+        }
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 33802598
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 44516347
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 68333363
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 91166306
+      }
+    ],
+    "1000": [
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      }
+    ],
+    "1001": [
+      {
+        "method": "row",
+        "margin_units": 15280440
+      },
+      {
+        "method": "row",
+        "margin_units": 1131
+      },
+      {
+        "method": "row",
+        "margin_units": 197939395
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 68350807
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 116254218
+      },
+      {
+        "method": "row",
+        "margin_units": 186805737
+      },
+      {
+        "method": "row",
+        "margin_units": 2685
+      }
+    ],
+    "1010": [
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 984
+      },
+      {
+        "method": "row",
+        "margin_units": 949
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "symmetry",
+        "q_millionths": 498715,
+        "terminals": {
+          "residual": 23,
+          "tube": 8
+        }
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "symmetry",
+        "q_millionths": 498715,
+        "terminals": {
+          "residual": 22,
+          "tube": 6
+        }
+      },
+      {
+        "method": "row",
+        "margin_units": 26034517
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 32425502
+      },
+      {
+        "method": "graph"
+      }
+    ],
+    "1011": [
+      {
+        "method": "row",
+        "margin_units": 389
+      },
+      {
+        "method": "row",
+        "margin_units": 700
+      },
+      {
+        "method": "row",
+        "margin_units": 4432
+      },
+      {
+        "method": "row",
+        "margin_units": 805
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 10785678
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 1675
+      },
+      {
+        "method": "row",
+        "margin_units": 73148244
+      },
+      {
+        "method": "row",
+        "margin_units": 270054847
+      },
+      {
+        "method": "row",
+        "margin_units": 174912279
+      },
+      {
+        "method": "row",
+        "margin_units": 271
+      },
+      {
+        "method": "row",
+        "margin_units": 271
+      },
+      {
+        "method": "row",
+        "margin_units": 1506
+      },
+      {
+        "method": "row",
+        "margin_units": 483
+      },
+      {
+        "method": "row",
+        "margin_units": 108490202
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 86158638
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 610
+      },
+      {
+        "method": "row",
+        "margin_units": 505
+      },
+      {
+        "method": "row",
+        "margin_units": 3903
+      },
+      {
+        "method": "row",
+        "margin_units": 505
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 37358766
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "symmetry",
+        "q_millionths": 529369,
+        "terminals": {
+          "residual": 21,
+          "tube": 6
+        }
+      },
+      {
+        "method": "symmetry",
+        "q_millionths": 529369,
+        "terminals": {
+          "residual": 21,
+          "tube": 5
+        }
+      },
+      {
+        "method": "symmetry",
+        "q_millionths": 529369,
+        "terminals": {
+          "residual": 20,
+          "tube": 4
+        }
+      },
+      {
+        "method": "symmetry",
+        "q_millionths": 529369,
+        "terminals": {
+          "residual": 21,
+          "tube": 5
+        }
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 14284815
+      },
+      {
+        "method": "graph"
+      }
+    ],
+    "1100": [
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      }
+    ],
+    "1101": [
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 134384706
+      },
+      {
+        "method": "graph"
+      }
+    ],
+    "1110": [
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 43528969
+      },
+      {
+        "method": "row",
+        "margin_units": 89889414
+      },
+      {
+        "method": "row",
+        "margin_units": 2529
+      },
+      {
+        "method": "row",
+        "margin_units": 2086
+      },
+      {
+        "method": "row",
+        "margin_units": 171339503
+      },
+      {
+        "method": "row",
+        "margin_units": 110753852
+      },
+      {
+        "method": "row",
+        "margin_units": 309995875
+      },
+      {
+        "method": "row",
+        "margin_units": 680
+      },
+      {
+        "method": "symmetry",
+        "q_millionths": 485995,
+        "terminals": {
+          "residual": 22,
+          "tube": 6
+        }
+      },
+      {
+        "method": "symmetry",
+        "q_millionths": 485995,
+        "terminals": {
+          "residual": 22,
+          "tube": 6
+        }
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 396
+      },
+      {
+        "method": "row",
+        "margin_units": 84733992
+      },
+      {
+        "method": "row",
+        "margin_units": 164099
+      },
+      {
+        "method": "row",
+        "margin_units": 42730054
+      },
+      {
+        "method": "row",
+        "margin_units": 1004
+      },
+      {
+        "method": "row",
+        "margin_units": 1257
+      },
+      {
+        "method": "row",
+        "margin_units": 1700
+      }
+    ],
+    "1111": [
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 26660044
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 73718029
+      },
+      {
+        "method": "row",
+        "margin_units": 1263
+      },
+      {
+        "method": "row",
+        "margin_units": 1263
+      },
+      {
+        "method": "row",
+        "margin_units": 820
+      },
+      {
+        "method": "row",
+        "margin_units": 820
+      },
+      {
+        "method": "row",
+        "margin_units": 206997374
+      },
+      {
+        "method": "row",
+        "margin_units": 143595114
+      },
+      {
+        "method": "symmetry",
+        "q_millionths": 523546,
+        "terminals": {
+          "residual": 26,
+          "tube": 9
+        }
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "symmetry",
+        "q_millionths": 523546,
+        "terminals": {
+          "residual": 27,
+          "tube": 10
+        }
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 72409448
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 87986978
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 126351307
+      },
+      {
+        "method": "row",
+        "margin_units": 2694
+      },
+      {
+        "method": "graph"
+      },
+      {
+        "method": "row",
+        "margin_units": 16382475
+      },
+      {
+        "method": "row",
+        "margin_units": 311657517
+      },
+      {
+        "method": "row",
+        "margin_units": 4795
+      },
+      {
+        "method": "row",
+        "margin_units": 162980338
+      },
+      {
+        "method": "row",
+        "margin_units": 3308
+      },
+      {
+        "method": "row",
+        "margin_units": 2738
+      },
+      {
+        "method": "row",
+        "margin_units": 2738
+      }
+    ]
+  }
+}

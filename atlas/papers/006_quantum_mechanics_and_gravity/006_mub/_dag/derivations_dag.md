@@ -264,7 +264,7 @@ The deposited input audit checks seed IDs, scope and Fourier shell accounting. T
 
 ## NEXT-CT-1
 
-Seed 2312 has independent exact cell geometry, 32 oriented center-side roots and 16 center unitary completions enclosing 144 proposed entries. All 32 side branches continue throughout their child balls with the center orientation. All 32 match the labelled parent branches on their intersections. Whole-cell corner flatness follows on the published weighted-defect terms. The 215 independent pattern inequalities remain open.
+Seed 2312 has 192 excluded patterns and 23 symmetry-classified patterns on the CWT enclosure terms
 
 **Status** `PARTIAL`.
 
@@ -274,7 +274,13 @@ Seed 2312 has independent exact cell geometry, 32 oriented center-side roots and
 
 **Dependencies** All listed terms. [CT-01](#ct-01)
 
-**Evidence** [b2312-replay.json](../../../../../experiments/product_paper_ripper/mub6_classification/evidence/b2312-replay.json) · [geometry.md](../../../../../experiments/product_paper_ripper/mub6_classification/evidence/b2312/geometry.md) · [ct_seed_geometry.rs](../../../../../code/rust/math/mub/src/ct_seed_geometry.rs) · [ct_seed_geometry.py](../code/python/ct_seed_geometry.py) · [side-bridge.json](../kits/seed-2312-fixed-cap/side-bridge.json)
+Independent seed geometry encloses all 16 cells, checks 32 oriented center roots and matches 32 side branches to the parent. The 16 center completions enclose 144 entries. On the rebuilt colour domains, 91 integer row-orthogonality inequalities and 101 six-colour graph exclusions rule out 192 patterns. Closed-box localization and contraction with q ≤ 615729/1000000 force balanced order-three symmetry for any completion in each of the other 23. A zero moving inverse is rejected on cell 0010, pattern 9. The 28 patterns on the eight lower children are empty. Exact containment of the nominal balls with radius 1 + 2^(-53) forces ||u||² + u₃ - Σ_{i≠3}|uᵢ| > 2^(-52) + 2^(-106) for any completing basis in normalized parent coordinates.
+
+Whole-cell corner flatness uses the published weighted-defect theorem. The bin cover, common-matrix pair bounds and cubic and moving-derivative enclosures come from the pinned CWT implementation. This replay covers seed 2312.
+
+Independently certify the Stage C bin cover, the common-matrix pair bounds used for 101 graph exclusions and the analytic enclosures used for 23 symmetry classifications.
+
+**Evidence** [b2312-replay.json](../../../../../experiments/product_paper_ripper/mub6_classification/evidence/b2312-replay.json) · [geometry.md](../../../../../experiments/product_paper_ripper/mub6_classification/evidence/b2312/geometry.md) · [ct_seed_geometry.rs](../../../../../code/rust/math/mub/src/ct_seed_geometry.rs) · [ct_seed_geometry.py](../code/python/ct_seed_geometry.py) · [side-bridge.json](../kits/seed-2312-fixed-cap/side-bridge.json) · [pattern-derivation.md](../kits/seed-2312-fixed-cap/pattern-derivation.md) · [check_patterns.py](../kits/seed-2312-fixed-cap/check_patterns.py) · [pattern_geometry.py](../kits/seed-2312-fixed-cap/pattern_geometry.py) · [pattern_symmetry.py](../kits/seed-2312-fixed-cap/pattern_symmetry.py) · [check_pattern_evidence.py](../kits/seed-2312-fixed-cap/check_pattern_evidence.py) · [pattern-domains.json.gz](../kits/seed-2312-fixed-cap/pattern-domains.json.gz) · [row-separators.json](../kits/seed-2312-fixed-cap/row-separators.json) · [pattern-replay.json](../kits/seed-2312-fixed-cap/pattern-replay.json)
 
 ## NEXT-CT-2
 
