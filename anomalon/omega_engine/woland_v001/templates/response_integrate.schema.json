@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "seat",
+    "colour",
+    "trace_id",
+    "decision",
+    "revised_text",
+    "reused_witness_digest",
+    "byte_change_is_new_candidate"
+  ],
+  "properties": {
+    "seat": {"const": "Integrate"},
+    "colour": {"enum": ["Proof", "Code", "Audit", "Receipt", "Prompt", "Claim", "Counterexample"]},
+    "trace_id": {"type": "string", "minLength": 1},
+    "decision": {"enum": ["stop", "continue"]},
+    "revised_text": {"type": "string"},
+    "reused_witness_digest": {"type": "string"},
+    "byte_change_is_new_candidate": {"type": "boolean"}
+  }
+}

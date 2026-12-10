@@ -1,0 +1,24 @@
+[workspace]
+resolver = "2"
+members = ["."]
+
+[package]
+name = "woland_v001"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "MIT OR Apache-2.0"
+description = "Woland v001 deterministic validate, canon, mine, screen, and receipt commands"
+
+[dependencies]
+serde = { version = "=1.0.229", default-features = false, features = ["std"] }
+serde_json = "=1.0.151"
+sha2 = "=0.10.9"
+
+[lib]
+name = "woland_v001"
+path = "src/lib.rs"
+
+[[bin]]
+name = "woland_v001"
+path = "src/main.rs"
