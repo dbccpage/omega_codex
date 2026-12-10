@@ -1,0 +1,34 @@
+{
+  "status": "INCOMPLETE_EXTERNAL_FILE_LOSS",
+  "base_commit": "18b5d31d9fd970a8f92dee5f43f1f3c4eab59bc1",
+  "v1": {
+    "calls": 360,
+    "reported_cost_usd": 0.10727808,
+    "A_majority_id": 29,
+    "B_majority_id": 0,
+    "raw_evidence_currently_available": false
+  },
+  "v2": {
+    "calls": 360,
+    "reported_cost_usd": 0.088086562,
+    "A_majority_id": 0,
+    "B_majority_id": 36,
+    "confounded_by_missing_explicit_U5_instruction": true,
+    "posthoc_omit_u5_A": 38,
+    "posthoc_omit_u5_B": 36,
+    "raw_evidence_currently_available": false
+  },
+  "v3": {
+    "saved_progress_before_failure": 16,
+    "pending_batch_maximum_calls": 4,
+    "status": "receipt files disappeared; paid outcomes unknown; do not retry"
+  },
+  "validation_observed_before_file_loss": {
+    "rust_tests": 91,
+    "python_tests": 6,
+    "v2_offline_calibration_cases": 513,
+    "v3_offline_calibration_cases": 501,
+    "calibration_disagreements": 0
+  },
+  "scope": "Historical tool observations only; aggregate values cannot currently be reverified from missing raw files. No newly generated provider evidence may be substituted."
+}

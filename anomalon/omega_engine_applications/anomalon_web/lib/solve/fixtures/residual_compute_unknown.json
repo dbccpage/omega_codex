@@ -1,0 +1,15 @@
+{
+  "kind": "residual",
+  "residual": {
+    "cause": "compute",
+    "scope_refused": [],
+    "scope_not_refused": [
+      "fixed_suite"
+    ],
+    "price": "unknown",
+    "replay_ref": null,
+    "would_change": [
+      "a larger state cap"
+    ]
+  }
+}
