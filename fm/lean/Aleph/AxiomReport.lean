@@ -1,19 +1,19 @@
-import Aleph.Learner.Terms
-import Aleph.Learner.Listing
-import Aleph.Learner.Acting
-import Aleph.Learner.ReceiptWorld
-import Aleph.Memory.Recall
-import Aleph.Memory.ClassLedger
-import Aleph.Pool.Residual
-import Aleph.Pool.LengthBound
-import Aleph.Memory.SectionReceipts
-import Aleph.CogOps.Liar
-import Aleph.CogOps.Mind
-import Aleph.CogOps.Nash
-import Aleph.CogOps.Crowd
-import Aleph.CogOps.Encounter
-import Aleph.LGGR.Gluing
-import Aleph.AlephZero.Kernel
+import Aleph.ANA002.Learner.Terms
+import Aleph.ANA002.Learner.Listing
+import Aleph.ANA002.Learner.Acting
+import Aleph.ANA002.Learner.ReceiptWorld
+import Aleph.ANA002.Memory.Recall
+import Aleph.ANA002.Memory.ClassLedger
+import Aleph.ANA002.DemandCover
+import Aleph.ANA002.Pool.LengthBound
+import Aleph.ANA002.Memory.SectionReceipts
+import Aleph.ANA006.Liar
+import Aleph.ANA006.Mind
+import Aleph.ANA006.Nash
+import Aleph.ANA006.Crowd
+import Aleph.ANA006.DemandVacuum
+import Aleph.ANA005.Gluing
+import Aleph.ANA007.Kernel
 
 /-!
 # Axiom report
@@ -31,19 +31,19 @@ Restates `fm/lean/AnomalonCosmos/TheLibraryOfBabel/aleph_001.lean` lines
 11586-11729.
 -/
 
-#print axioms Aleph.Learner.Terms.ofPool_lesson_reads_no_need
-#print axioms Aleph.Learner.Listing.obstructions_learn_le
-#print axioms Aleph.Learner.Acting.consult_some
-#print axioms Aleph.Learner.ReceiptWorld.receipt_byNeed
-#print axioms Aleph.Memory.Recall.recall_spec
-#print axioms Aleph.Memory.ClassLedger.byNeed_ledger_le_classes
-#print axioms Aleph.Pool.Residual.poolVerdict_refused_iff
-#print axioms Aleph.Pool.LengthBound.poolIdxInv_learn_ofPool
-#print axioms Aleph.Memory.SectionReceipts.receipt_memory_byNeed
-#print axioms Aleph.CogOps.Liar.no_bool_self_negation
-#print axioms Aleph.CogOps.Mind.mind_substrate_invariance
-#print axioms Aleph.CogOps.Nash.potential_min_is_nash
-#print axioms Aleph.CogOps.Crowd.crowd_selfProduced
-#print axioms Aleph.CogOps.Encounter.vacuum_superluminal_no_proper_time
-#print axioms Aleph.LGGR.Gluing.d1_comp_d0_zero
-#print axioms Aleph.AlephZero.Kernel.cosmos_authority_none
+#print axioms Aleph.ANA002.Learner.Terms.ofPool_lesson_reads_no_need
+#print axioms Aleph.ANA002.Learner.Listing.obstructions_learn_le
+#print axioms Aleph.ANA002.Learner.Acting.consult_some
+#print axioms Aleph.ANA002.Learner.ReceiptWorld.receipt_byNeed
+#print axioms Aleph.ANA002.Memory.Recall.recall_spec
+#print axioms Aleph.ANA002.Memory.ClassLedger.byNeed_ledger_le_classes
+#print axioms Aleph.ANA002.DemandCover.poolVerdict_refused_iff
+#print axioms Aleph.ANA002.Pool.LengthBound.poolIdxInv_learn_ofPool
+#print axioms Aleph.ANA002.Memory.SectionReceipts.receipt_memory_byNeed
+#print axioms Aleph.ANA006.Liar.no_bool_self_negation
+#print axioms Aleph.ANA006.Mind.mind_substrate_invariance
+#print axioms Aleph.ANA006.Nash.potential_min_is_nash
+#print axioms Aleph.ANA006.Crowd.crowd_selfProduced
+#print axioms Aleph.ANA006.DemandVacuum.vacuum_superluminal_no_proper_time
+#print axioms Aleph.ANA005.Gluing.d1_comp_d0_zero
+#print axioms Aleph.ANA007.Kernel.cosmos_authority_none
