@@ -1,0 +1,188 @@
+{
+  "authority_effect": "None",
+  "authorized_by": null,
+  "socket_opened": false,
+  "env_read": false,
+  "model_called": false,
+  "prompt_template_loaded": false,
+  "prompt_template_id": null,
+  "source_traces": "anomalon/omega_engine/woland_v001/runs/NEXT-W-1/traces.json",
+  "derivation": "NEXT-W-1",
+  "anomalon_pfp": {
+    "repo": "dbccpage/anomalon",
+    "commit": "9bd9ef0881e2b54fc9e1cd63a1c93159479fa78e",
+    "prompts": "omega_engine_pfp/infrastructure/yaml/prompts",
+    "stages": "omega_engine_pfp/infrastructure/yaml/stages",
+    "modes": "omega_engine_pfp/infrastructure/yaml/modes"
+  },
+  "recorded_operad_ids": [
+    "op_a755e66d44ad9dbb8302fab5161865f7262b671f6055e2d37eaead3ea241a18e",
+    "op_7b56f58e6743300c26d146e07aa6146a2fcd86c0c0670e7730bd64c7b68733b9",
+    "op_97f2f4a6ee01dd786c7ea39c686b3043efd36dfb513b732e8cd3356c50cad546"
+  ],
+  "v001_operad_ids_match_recorded": true,
+  "calls": [
+    {
+      "version": "v001",
+      "label": "mine_recorded_traces",
+      "cmd": "mine-operads",
+      "exit": 0,
+      "ok": true,
+      "error": null,
+      "operad_ids": [
+        "op_a755e66d44ad9dbb8302fab5161865f7262b671f6055e2d37eaead3ea241a18e",
+        "op_7b56f58e6743300c26d146e07aa6146a2fcd86c0c0670e7730bd64c7b68733b9",
+        "op_97f2f4a6ee01dd786c7ea39c686b3043efd36dfb513b732e8cd3356c50cad546"
+      ],
+      "stderr_empty": true,
+      "operads": [
+        {
+          "arity": 1,
+          "input_colours": [
+            "Prompt"
+          ],
+          "operad_id": "op_a755e66d44ad9dbb8302fab5161865f7262b671f6055e2d37eaead3ea241a18e",
+          "outcome_count": 0,
+          "output_colour": "Audit",
+          "residual_note": "",
+          "stage_sequence": [
+            "PROPOSE"
+          ],
+          "trace_ids": [
+            "tr-openrouter-meta-muse-ember-1.1:free",
+            "tr-cohere-north-mini-code-1.0",
+            "tr-openrouter-nvidia-nemotron-3.5-super-vl:free",
+            "tr-openrouter-nvidia-nemotron-3-ultra-550b-a55b:free"
+          ]
+        },
+        {
+          "arity": 1,
+          "input_colours": [
+            "Prompt"
+          ],
+          "operad_id": "op_7b56f58e6743300c26d146e07aa6146a2fcd86c0c0670e7730bd64c7b68733b9",
+          "outcome_count": 0,
+          "output_colour": "Claim",
+          "residual_note": "",
+          "stage_sequence": [
+            "PROPOSE"
+          ],
+          "trace_ids": [
+            "tr-cohere-command-a-plus-05-2026"
+          ]
+        },
+        {
+          "arity": 5,
+          "input_colours": [
+            "Audit",
+            "Audit",
+            "Audit",
+            "Audit",
+            "Claim"
+          ],
+          "operad_id": "op_97f2f4a6ee01dd786c7ea39c686b3043efd36dfb513b732e8cd3356c50cad546",
+          "outcome_count": 1,
+          "output_colour": "Audit",
+          "residual_note": "",
+          "stage_sequence": [
+            "PROPOSE",
+            "CHECK"
+          ],
+          "trace_ids": [
+            "tr-host-check"
+          ]
+        }
+      ]
+    },
+    {
+      "version": "v001",
+      "label": "mine_rejects_template_on_body",
+      "cmd": "mine-operads",
+      "exit": 1,
+      "ok": false,
+      "error": "extra property: prompt_template_id",
+      "operad_ids": [],
+      "stderr_empty": true
+    },
+    {
+      "version": "v001",
+      "label": "mine_rejects_template_on_trace",
+      "cmd": "mine-operads",
+      "exit": 1,
+      "ok": false,
+      "error": "extra property: prompt_template_id",
+      "operad_ids": [],
+      "stderr_empty": true
+    },
+    {
+      "version": "v001",
+      "label": "screen_command_present",
+      "cmd": "screen",
+      "exit": 1,
+      "ok": false,
+      "error": "missing property: antibodies",
+      "operad_ids": [],
+      "stderr_empty": true
+    },
+    {
+      "version": "v002",
+      "label": "mine_command",
+      "cmd": "mine-operads",
+      "exit": 1,
+      "ok": false,
+      "error": "unknown command: mine-operads",
+      "operad_ids": [],
+      "stderr_empty": true
+    },
+    {
+      "version": "v002",
+      "label": "screen_command",
+      "cmd": "screen",
+      "exit": 1,
+      "ok": false,
+      "error": "unknown command: screen",
+      "operad_ids": [],
+      "stderr_empty": true
+    },
+    {
+      "version": "v003",
+      "label": "mine_command",
+      "cmd": "mine-operads",
+      "exit": 1,
+      "ok": false,
+      "error": "unknown command: mine-operads",
+      "operad_ids": [],
+      "stderr_empty": true
+    },
+    {
+      "version": "v003",
+      "label": "screen_command",
+      "cmd": "screen",
+      "exit": 1,
+      "ok": false,
+      "error": "unknown command: screen",
+      "operad_ids": [],
+      "stderr_empty": true
+    },
+    {
+      "version": "v003",
+      "label": "tape_of_stage_names",
+      "cmd": "tape",
+      "exit": 1,
+      "ok": false,
+      "error": "NOT_TAPE_V001_STAGE token=PROPOSE operad_id_emitted=false",
+      "operad_ids": [],
+      "stderr_empty": true
+    },
+    {
+      "version": "v003",
+      "label": "tape_of_template_slug",
+      "cmd": "tape",
+      "exit": 1,
+      "ok": false,
+      "error": "CLOSED_ALPHABET token=operad_compressed operad_id_emitted=false",
+      "operad_ids": [],
+      "stderr_empty": true
+    }
+  ]
+}
