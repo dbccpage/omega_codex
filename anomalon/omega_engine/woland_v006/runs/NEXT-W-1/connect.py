@@ -16,6 +16,8 @@ ABSENT = "lean-unavailable"
 def profile():
     name = "lean.exe" if os.name == "nt" else "lean"
     roots = [Path.home() / ".elan/toolchains" / PIN / "bin"]
+    if elan_home := os.environ.get("ELAN_HOME"):
+        roots.insert(0, Path(elan_home) / "toolchains" / PIN / "bin")
     if os.name == "nt":
         roots.append(Path(r"C:\Users\a343o\source\repos\.elan\toolchains") / PIN / "bin")
     for entry in os.get_exec_path():

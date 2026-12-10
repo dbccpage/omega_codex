@@ -336,8 +336,19 @@ jobs:
         run: |
           cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v005/Cargo.toml
           cargo fetch --locked --manifest-path src/rust/omega_engine/woland_v006/Cargo.toml
-      - name: Replay the v006 connection
-        run: python anomalon/omega_engine/woland_v006/runs/NEXT-W-1/connect.py
+      - name: Replay without the pinned compiler
+        run: python anomalon/omega_engine/woland_v006/runs/NEXT-W-1/connect.py --require-profile lean-unavailable
+      - name: Install the pinned Lean compiler for the live fixtures
+        run: |
+          archive="$RUNNER_TEMP/lean-4.33.0-linux.tar.zst"
+          toolchain="$RUNNER_TEMP/leanprover--lean4---v4.33.0"
+          curl --fail --location --retry 3 --output "$archive" https://github.com/leanprover/lean4/releases/download/v4.33.0/lean-4.33.0-linux.tar.zst
+          echo "4b3fb03c29a1e0a253fb1d11f9bae3725f19a0dc6fc09b3ea16d2c9df3349e2c  $archive" | sha256sum --check
+          mkdir -p "$toolchain"
+          tar --zstd -xf "$archive" --strip-components=1 -C "$toolchain"
+          echo "$toolchain/bin" >> "$GITHUB_PATH"
+      - name: Replay with Lean 4.33.0
+        run: python anomalon/omega_engine/woland_v006/runs/NEXT-W-1/connect.py --require-profile lean-4.33.0
   woland-v007:
     name: woland v007 symbol tests
     needs: route
