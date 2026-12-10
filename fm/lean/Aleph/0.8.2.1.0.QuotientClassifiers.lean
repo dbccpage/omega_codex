@@ -1,6 +1,11 @@
-
 import PointedObstructionClassifier
 
+/-!
+# Congruent raw residuals on pointed quotients
+
+The two natural-valued residuals can descend independently. Noncongruence blocks
+the corresponding readout.
+-/
 
 namespace ObstructionCore
 namespace PrimitiveObstructionPipeline
@@ -163,6 +168,3 @@ theorem no_gammaQuot_if_not_congruent
 
 end PrimitiveObstructionPipeline
 end ObstructionCore
-
-private def l5aProvenance : String :=
-  "Origin: lean4/PrimitiveObstructionPipeline.lean Claim: phiQuot_classOf AuthorityEffect: None Scope Fence: this file does not claim unproved continuum physics and does not inherit authority beyond its proved statements Level: L5"

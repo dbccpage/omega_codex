@@ -1,5 +1,5 @@
-import PrimitiveSpineSummary
-import Imported.LegacyTopLevel.FiniteConsequences
+import Aleph.«0.8.2.1.4.ReportedSpines»
+import FiniteConsequences
 import GradeTwo.NativeModelBridge
 
 namespace GradeTwo.AgentTwo
@@ -158,13 +158,13 @@ theorem epk_spine_raw_phi_noncongruent_blocks_classifier
 
 theorem epk_spine_repair_boundary_repaired_iff
     (input : ObstructionCore.PrimitiveRepairBoundary.RepairBoundaryInput) :
-    ObstructionCore.PrimitiveRepairBoundary.repairBoundaryDecision input =
+    ObstructionCore.PrimitiveRepairBoundary.reportedDecision input =
         ObstructionCore.PrimitiveRepairBoundary.RepairBoundaryStatus.repaired ↔
       input.policyAllowed = true ∧
       input.hasRule = true ∧
       input.withinBudget = true ∧
       input.hasAdmissibleWitness = true :=
-  ObstructionCore.PrimitiveSpineSummary.spine_repair_boundary_repaired_iff input
+  ObstructionCore.PrimitiveRepairBoundary.repairBoundary_repaired_iff input
 
 theorem epk_spine_summary_terminal_status_matches_classifier
     (P : ObstructionCore.PointedPrimitiveDifference α β)
@@ -216,8 +216,8 @@ theorem epk_spine_not_ready_iff_repaired_without_certificate
       summary.terminal_packet.boundary =
           ObstructionCore.PrimitiveRepairBoundary.RepairBoundaryStatus.repaired ∧
         summary.terminal_packet.hasCertificate = false :=
-  ObstructionCore.PrimitiveSpineSummary.spine_packet_not_ready_iff_repaired_without_certificate
-    P C q summary.terminal_packet
+  ObstructionCore.PrimitiveTerminalPacket.packet_not_ready_iff_repaired_boundary_without_certificate
+    C q summary.terminal_packet
 
 theorem epk_spine_ready_decomposes
     (P : ObstructionCore.PointedPrimitiveDifference α β)
@@ -230,7 +230,7 @@ theorem epk_spine_ready_decomposes
     EpkPrimitiveSpineReady summary →
       (ObstructionCore.PrimitiveTerminalPacket.PacketBlocked
           summary.terminal_packet ∨
-        ObstructionCore.PrimitiveTerminalPacket.PacketRepaired
+        ObstructionCore.PrimitiveTerminalPacket.ReportedRepaired
           summary.terminal_packet) ∧
       summary.lift_candidate.hasReplay = true ∧
       summary.lift_candidate.reducesPhi = true ∧
@@ -255,7 +255,7 @@ theorem missing_source_obstruction_blocks_epk_spine_ready
     ¬ EpkPrimitiveSpineReady summary := by
   intro hReady
   exact
-    ObstructionCore.PrimitiveSpineSummary.spine_lift_missing_source_blocks
+    ObstructionCore.PrimitiveLiftCandidate.missing_source_obstruction_blocks_lift
       summary.lift_candidate hSource hReady.right
 
 theorem missing_new_carrier_blocks_epk_spine_ready
@@ -271,7 +271,7 @@ theorem missing_new_carrier_blocks_epk_spine_ready
     ¬ EpkPrimitiveSpineReady summary := by
   intro hReady
   exact
-    ObstructionCore.PrimitiveSpineSummary.spine_lift_missing_new_carrier_blocks
+    ObstructionCore.PrimitiveLiftCandidate.missing_new_carrier_blocks_lift
       summary.lift_candidate hCarrier hReady.right
 
 
@@ -290,7 +290,8 @@ theorem missing_reduction : (type_of% @ObstructionCore.PrimitiveLiftCandidate.mi
 
 theorem missing_closure : (type_of% @ObstructionCore.PrimitiveLiftCandidate.missing_closure_preservation_blocks_lift) := @ObstructionCore.PrimitiveLiftCandidate.missing_closure_preservation_blocks_lift
 
-theorem packetization_contract_no_authority : (type_of% @SnPacketGame.packetization_contract_no_authority) := @SnPacketGame.packetization_contract_no_authority
+theorem packetization_contract_no_authority : (type_of% @SnSymbolGameAndPackets.packetization_contract_no_authority) :=
+  @SnSymbolGameAndPackets.packetization_contract_no_authority
 
 theorem operation_tree_output_not_authority : (type_of% @SnPacketGame.operation_tree_output_not_authority) := @SnPacketGame.operation_tree_output_not_authority
 

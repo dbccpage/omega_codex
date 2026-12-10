@@ -1,5 +1,5 @@
 import WorldLiftExhaustion
-import PrimitiveTerminalPacket
+import Aleph.«0.8.2.1.2.ReportedBoundaries»
 
 namespace AgentFour.ArchivedReadouts
 open ObstructionCore PrimitiveRepairBoundary PrimitiveRepairCertificate PrimitiveTerminalPacket
@@ -14,15 +14,15 @@ theorem unlisted_move :
 
 theorem boundary_table :
     (∀ policy rule budget witness : Bool,
-      repairBoundaryDecision ⟨rule,budget,policy,witness⟩ = .repaired ↔
+      reportedDecision ⟨rule,budget,policy,witness⟩ = .repaired ↔
       (policy ∧ rule ∧ budget ∧ witness)) ∧
-    (∀ b w : Bool, repairBoundaryDecision ⟨false,b,true,w⟩ = .noRule) ∧
-    repairBoundaryDecision ⟨true,true,true,false⟩ = .noRule := by decide
+    (∀ b w : Bool, reportedDecision ⟨false,b,true,w⟩ = .noRule) ∧
+    reportedDecision ⟨true,true,true,false⟩ = .noRule := by decide
 
 theorem reported_but_inadmissible :
     let C : ObstructionClassifier Unit := ⟨fun _ => 1, fun _ => 1⟩
     let packet := packetFor C () .repaired true
-    packet.status = .openObstruction ∧ PacketRepaired packet ∧
+    packet.status = .openObstruction ∧ ReportedRepaired packet ∧
       ¬ HasRepairCertificate C (certificateEmptyRepairSystem Unit) () () := by
   exact ⟨rfl, ⟨rfl,rfl⟩, no_certificate_under_certificate_empty_system _ _ _⟩
 

@@ -1,6 +1,12 @@
+import Aleph.«0.8.2.1.2.ReportedBoundaries»
 
-import PrimitiveTerminalPacket
+/-!
+# Lift flags, supplied claims, and comparison of residual tuples
 
+A lift record proves its chosen propositions. The rollback rule compares
+candidate residual tuples lexicographically. The zero assignment returns
+`(0, 0, none)` for every pair of input counters.
+-/
 
 namespace ObstructionCore
 namespace PrimitiveLiftCandidate
@@ -202,14 +208,21 @@ structure EvaluationResult where
   gamma_after : Nat
   xi_after : Option Nat
 
-def adjoinRepairGeneratorResult (p_before g_before : Nat) : EvaluationResult where
+set_option linter.unusedVariables false in
+def assignedZeroResult (p_before g_before : Nat) : EvaluationResult where
   phi_after := 0
   gamma_after := 0
   xi_after := none
 
-theorem adjoinRepairGenerator_makes_exact (p_before g_before : Nat) :
-    (adjoinRepairGeneratorResult p_before g_before).phi_after = 0 :=
+theorem assignedZeroResult_phi (p_before g_before : Nat) :
+    (assignedZeroResult p_before g_before).phi_after = 0 :=
   rfl
+
+theorem assignedZeroResult_fields (p g : Nat) :
+    (assignedZeroResult p g).phi_after = 0 ∧
+    (assignedZeroResult p g).gamma_after = 0 ∧
+    (assignedZeroResult p g).xi_after = none :=
+  ⟨rfl, rfl, rfl⟩
 
 def rollback (p_before g_before : Nat) (x_before : Option Nat) (res : EvaluationResult) : EvaluationResult :=
   if strictly_improves p_before g_before x_before res.phi_after res.gamma_after res.xi_after then
@@ -227,5 +240,119 @@ theorem rollback_fixed_point_of_rejected
 end PrimitiveLiftCandidate
 end ObstructionCore
 
-private def l5aProvenance : String :=
-  "Origin: lean4/PrimitiveLiftCandidate.lean Claim: rawCarrier_class_eq AuthorityEffect: None Scope Fence: this file does not claim unproved continuum physics and does not inherit authority beyond its proved statements Level: L5"
+namespace ObstructionCore
+namespace PrimitiveLiftCertificate
+
+structure LiftEvidence where
+  sourceObstruction : Prop
+  newCarrierDeclared : Prop
+  replayAvailable : Prop
+  residualReduced : Prop
+  closurePreserved : Prop
+
+structure LiftCertificate where
+  evidence : LiftEvidence
+  source_obstruction : evidence.sourceObstruction
+  new_carrier : evidence.newCarrierDeclared
+  replay : evidence.replayAvailable
+  reduction : evidence.residualReduced
+  closure : evidence.closurePreserved
+
+def HasLiftCertificate (evidence : LiftEvidence) : Prop :=
+  Nonempty { cert : LiftCertificate // cert.evidence = evidence }
+
+/-- For a fixed set of caller-selected claims the record exists exactly when
+all five claims hold. An execution interpretation specifies how those claims
+describe the source, step and target. -/
+theorem hasLift_iff_fields (e : LiftEvidence) :
+    HasLiftCertificate e ↔ e.sourceObstruction ∧ e.newCarrierDeclared ∧
+      e.replayAvailable ∧ e.residualReduced ∧ e.closurePreserved := by
+  constructor
+  · rintro ⟨⟨cert, same⟩⟩
+    rw [← same]
+    exact ⟨cert.source_obstruction, cert.new_carrier, cert.replay, cert.reduction, cert.closure⟩
+  · rintro ⟨source, carrier, replay, reduced, preserved⟩
+    exact ⟨⟨⟨e, source, carrier, replay, reduced, preserved⟩, rfl⟩⟩
+
+namespace LiftCertificate
+
+def toCandidate (_cert : LiftCertificate) :
+    PrimitiveLiftCandidate.LiftCandidate where
+  hasSourceObstruction := true
+  hasNewCarrier := true
+  hasReplay := true
+  reducesPhi := true
+  preservesClosure := true
+
+end LiftCertificate
+
+theorem liftCertificate_implies_source_obstruction
+    (cert : LiftCertificate) :
+    cert.evidence.sourceObstruction :=
+  cert.source_obstruction
+
+theorem liftCertificate_implies_new_carrier
+    (cert : LiftCertificate) :
+    cert.evidence.newCarrierDeclared :=
+  cert.new_carrier
+
+theorem liftCertificate_implies_replay
+    (cert : LiftCertificate) :
+    cert.evidence.replayAvailable :=
+  cert.replay
+
+theorem liftCertificate_implies_residual_reduction
+    (cert : LiftCertificate) :
+    cert.evidence.residualReduced :=
+  cert.reduction
+
+theorem liftCertificate_implies_closure_preservation
+    (cert : LiftCertificate) :
+    cert.evidence.closurePreserved :=
+  cert.closure
+
+theorem liftCertificate_toCandidate_is_licensed
+    (cert : LiftCertificate) :
+    PrimitiveLiftCandidate.IsLicensedLiftCandidate cert.toCandidate :=
+  ⟨rfl, rfl, rfl, rfl, rfl⟩
+
+theorem licensed_boolean_candidate_is_not_certificate
+    (L : PrimitiveLiftCandidate.LiftCandidate)
+    (_hLicensed : PrimitiveLiftCandidate.IsLicensedLiftCandidate L) :
+    ∃ evidence : LiftEvidence, ¬ HasLiftCertificate evidence := by
+  let evidence : LiftEvidence := {
+    sourceObstruction := True
+    newCarrierDeclared := True
+    replayAvailable := False
+    residualReduced := True
+    closurePreserved := True
+  }
+  refine ⟨evidence, ?_⟩
+  intro hCert
+  cases hCert with
+  | intro cert =>
+      have hReplay : evidence.replayAvailable := by
+        rw [← cert.property]
+        exact cert.val.replay
+      exact hReplay
+
+theorem no_lift_certificate_without_replay
+    (evidence : LiftEvidence)
+    (hNoReplay : ¬ evidence.replayAvailable) :
+    ¬ HasLiftCertificate evidence :=
+  fun cert => hNoReplay ((hasLift_iff_fields evidence).mp cert).2.2.1
+
+theorem no_lift_certificate_without_reduction
+    (evidence : LiftEvidence)
+    (hNoReduction : ¬ evidence.residualReduced) :
+    ¬ HasLiftCertificate evidence :=
+  fun cert => hNoReduction ((hasLift_iff_fields evidence).mp cert).2.2.2.1
+
+theorem no_lift_certificate_without_closure
+    (evidence : LiftEvidence)
+    (hNoClosure : ¬ evidence.closurePreserved) :
+    ¬ HasLiftCertificate evidence :=
+  fun cert => hNoClosure ((hasLift_iff_fields evidence).mp cert).2.2.2.2
+
+end PrimitiveLiftCertificate
+end ObstructionCore

@@ -10,7 +10,7 @@
                     and supplied the finite `PaperAE004` and `PaperAE006` kernel definitions above `SnPacketGame`.
    Renamed        : 2026-10-27, directory and namespace names only (lean4/RENAMES.json).
    AuthorityEffect: None. -/
-import Imported.LegacyTopLevel.PrimitiveDifference
+import Imported.CoordinateWiseAdditivity.PrimitiveDifference
 
 /-!
 LGGR bridge for the S(n) packetization paper.
