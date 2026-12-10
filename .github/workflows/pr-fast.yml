@@ -37,7 +37,7 @@ jobs:
           python-version: "3.12"
       - name: Select lanes
         id: plan
-        run: python -m omega_engine_operations.use_cases.cicd.pr_fast_gate --base "$BASE_REF" --plan --plan-output "$RUNNER_TEMP/ci-plan.json"
+        run: python -m anomalon.omega_engine.operations.use_cases.cicd.pr_fast_gate --base "$BASE_REF" --plan --plan-output "$RUNNER_TEMP/ci-plan.json"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -109,7 +109,7 @@ jobs:
           git -C "$RUNNER_TEMP/alpha-engine-source" checkout --detach FETCH_HEAD
           echo "ALPHA_ENGINE_SOURCE_CLONE=$RUNNER_TEMP/alpha-engine-source" >> "$GITHUB_ENV"
       - name: Fast gate
-        run: python -m omega_engine_operations.use_cases.cicd.pr_fast_gate --base "$BASE_REF" --lane dev --no-web
+        run: python -m anomalon.omega_engine.operations.use_cases.cicd.pr_fast_gate --base "$BASE_REF" --lane dev --no-web
   web:
     # P1 product: anomalon_web and everything web_dependencies.json names.
     name: Web product checks
@@ -137,7 +137,7 @@ jobs:
         working-directory: omega_engine_applications/anomalon_web
         run: npm ci
       - name: Web checks
-        run: python -m omega_engine_operations.use_cases.cicd.pr_fast_gate --base "$BASE_REF" --web-only
+        run: python -m anomalon.omega_engine.operations.use_cases.cicd.pr_fast_gate --base "$BASE_REF" --web-only
   integration:
     needs: [route, fast-gate]
     if: needs.route.outputs.integration == 'true'
