@@ -5,12 +5,12 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/MinimalSeparation.lean",
+      "file": "fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean",
       "kind": "lean_decl",
-      "module": "MinimalSeparation",
-      "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json",
+      "module": "Aleph.«0.1.4.0.0.SeparationProgress»",
+      "receipt_path": "dag/derivations/integration/verification/aleph_wave2/separation_progress.json",
       "role": "primary_lean_proof",
-      "source_sha256": "cfe4a95271afd7810f68223ea6d6881f873aeeb3106e6999a46dd5ca6bfa76fe",
+      "source_sha256": "29f08a9429ac9a3a5563d53665478e0c9604f32c6ae55f2888b9cce37feff6eb",
       "theorems": [
         "explicit_pair_round_bound",
         "quotient_refinement_bound",
@@ -75,7 +75,7 @@
     "OQ-05",
     "RT-09"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "On a fixed finite carrier of size n (r.data = n fixed), any QuotRefRun sequence whose transitions satisfy per-step class-count growth c + 1 <= c' satisfies c0 + m <= n and m <= n - 1 when 1 <= c0 (quotient_refinement_bound, quotient_refinement_from_one), strictly below the explicit pair-demand bound n*(n - 1)/2 for n >= 3 (explicit_pair_round_bound, strict_gap_for_n_ge_3). Includes an n = 3 fresh-form existence witness (rt09_fresh_form_strictly_refines_all_pairs) and preserves the existing-form re-collapse counterexample (rt09_unrequested_pair_recollapse_witness) where appending an instance of an existing form can re-collapse an unrequested pair; connected to general Regime4 transitions by DER-24.",
   "statement_sha256": "54a135e72958ef0e2039bd7e36b1c43a9c4bb5fd9c8064761004c9e8dc39571c",

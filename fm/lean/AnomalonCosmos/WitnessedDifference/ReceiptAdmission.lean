@@ -1,4 +1,4 @@
-import WitnessedDifference.BoundaryReceipt
+import BoundaryReceipt
 import WitnessedDifference.FirstThings
 
 namespace WitnessedDifference.ReceiptAdmission

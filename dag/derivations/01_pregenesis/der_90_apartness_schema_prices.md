@@ -53,7 +53,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** A directed 3-point one-edge relation (`oriented_not_cotrans`) fails cotransitivity outright; the converse implication from `WLEM` to schema-wide locatedness remains OPEN (`OWE-44`) because function comprehension beyond `WLEM` is not carried and no finite decidable countermodel can distinguish them (`located_of_decidable`).
 
-- **Lean / Rust / Receipt Pointers** [ApartnessSchemaPrices Lean](../../../fm/lean/AnomalonCosmos/ApartnessSchemaPrices.lean) · [Lean receipt](evidence/lean_receipts/wdp_apartness_schema_prices_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust mutation tests](../../../code/rust/checks/checks_g10/tests/test_apartness_schema_prices_mutations.rs) · [Rust spine distinction tests](../../../code/rust/tests/spine/distinction.rs)
+- **Lean / Rust / Receipt Pointers** [ApartnessSchemaPrices Lean](../../../fm/lean/Aleph/0.0.2.1.2.ApartnessSchemaPrices.lean) · [Lean receipt](evidence/lean_receipts/wdp_apartness_schema_prices_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust mutation tests](../../../code/rust/checks/checks_g10/tests/test_apartness_schema_prices_mutations.rs) · [Rust spine distinction tests](../../../code/rust/tests/spine/distinction.rs)
 
 countermodel: On a 3-point carrier, an oriented single-edge relation (`0 -> 1`, no edge from `0 -> 2` or `2 -> 1`) fails cotransitivity (`oriented_not_cotrans`), and non-decidable observer relations require `WLEM` (`cotrans_schema_iff_wlem`) or `DNE` (`stability_schema_iff_dne`) at the schema level.
 

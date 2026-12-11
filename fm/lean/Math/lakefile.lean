@@ -158,37 +158,100 @@ lean_lib topology where globs := #[`Topology.+]
 lean_lib OmegaCodexMathImports where
   srcDir := "../../../lean4"
   leanOptions := #[⟨`autoImplicit, true⟩]
-  roots := #[`BookedPhase.Kernel, `LGGR.PrimitiveDifference, `LocalStrategyCapacity,
-    `MirrorNonIdentification, `OmegaCodex.Presentation, `PrimitiveDifference, `ProfilePreorderAndGenerator,
+  roots := #[
+    `LGGR.PrimitiveDifference, `LocalStrategyCapacity, `ProfilePreorderAndGenerator,
     `Research.UnnamedStructure.C2.UnnamedStructure, `Research.UnnamedStructure.C4.ContextualModels,
-    `Research.UnnamedStructure.C4.LocalDifference, `TorsorAndOperations,
-    `WitnessedDifference.ActivationScore, `WitnessedDifference.AdditiveTensorCompletion,
-    `WitnessedDifference.AmplitudeBridge, `WitnessedDifference.ApartnessSchemaPrices,
-    `WitnessedDifference.Beginning, `WitnessedDifference.BehavioralQuotient,
-    `WitnessedDifference.BridgeObligationReductions, `WitnessedDifference.ChshRepairFloor,
-    `WitnessedDifference.ClassicalCorner, `WitnessedDifference.ComponentHolonomy,
+    `Research.UnnamedStructure.C4.LocalDifference, `WitnessedDifference.AdditiveTensorCompletion,
+    `WitnessedDifference.AmplitudeBridge, `WitnessedDifference.BehavioralQuotient,
+    `WitnessedDifference.BridgeObligationReductions, `WitnessedDifference.ComponentHolonomy,
     `WitnessedDifference.ConstructiveOrderedField, `WitnessedDifference.ConstructiveRationalHost,
-    `WitnessedDifference.ContextParityCertificates, `WitnessedDifference.Core,
-    `WitnessedDifference.DaggerObserverPairing, `WitnessedDifference.Descent,
-    `WitnessedDifference.DiagonalFlip, `WitnessedDifference.DyadicPresentation,
-    `WitnessedDifference.DyadicThreadTopologyPrices, `WitnessedDifference.EmpiricalModel,
-    `WitnessedDifference.EmpiricalRepair, `WitnessedDifference.F2.DyadicSchedules,
-    `WitnessedDifference.F2.FundamentalCalculus, `WitnessedDifference.F2.IntervalDomain,
+    `WitnessedDifference.Descent, `WitnessedDifference.DiagonalFlip,
+    `WitnessedDifference.DyadicPresentation, `WitnessedDifference.DyadicThreadTopologyPrices,
+    `WitnessedDifference.EmpiricalModel, `WitnessedDifference.EmpiricalRepair,
+    `WitnessedDifference.F2.DyadicSchedules, `WitnessedDifference.F2.FundamentalCalculus,
     `WitnessedDifference.FaithfulRepresentation, `WitnessedDifference.FamilyClosureNaturality,
-    `WitnessedDifference.FiniteDistinction, `WitnessedDifference.FiniteHermitianization,
-    `WitnessedDifference.LocalCalculus, `WitnessedDifference.LocalToGlobalConfluence,
-    `WitnessedDifference.LocatedCellPrices, `WitnessedDifference.NaturalSectionHolonomy,
-    `WitnessedDifference.NineReadings, `WitnessedDifference.ObserverResolution,
-    `WitnessedDifference.PointedInitiality, `WitnessedDifference.PointingExtraction,
-    `WitnessedDifference.PointingFloor, `WitnessedDifference.PresentationIdentity,
-    `WitnessedDifference.ProbeAndLiftSelection, `WitnessedDifference.ReachCheckerAsReach,
-    `WitnessedDifference.RungDemandAndClassCount, `WitnessedDifference.RungIso,
+    `WitnessedDifference.FiniteDistinction, `WitnessedDifference.LocalToGlobalConfluence,
+    `WitnessedDifference.NaturalSectionHolonomy, `WitnessedDifference.ObserverResolution,
+    `WitnessedDifference.PresentationIdentity, `WitnessedDifference.ProbeAndLiftSelection,
+    `WitnessedDifference.ReachCheckerAsReach, `WitnessedDifference.RungDemandAndClassCount,
+    `WitnessedDifference.RungIso, `WitnessedDifference.TraceAndGluing,
+    `WitnessedDifference.TwoNessFloor, `WitnessedDifference.UnaryCheckConverse,
+    `WitnessedDifference.UniversalImageDescent, `WitnessedDifference.WdpBatch10,
+    `WitnessedDifference.WdpBatch11, `WitnessedDifference.WdpBatch9,
+    `WitnessedDifference.WitnessedIdentityGroupoid, `WitnessedDifference.WitnessedUnivalencePrice
+  ]
+
+lean_lib AlephRelationImports where
+  srcDir := ".."
+  leanOptions := #[⟨`autoImplicit, true⟩]
+  roots := #[
+    `Aleph.«0.0.0.0.0.Mark», `Aleph.«0.0.0.0.1.Relation», `Aleph.«0.0.0.0.2.Reports»,
+    `Aleph.«0.0.0.0.3.Obstruction», `Aleph.«0.0.1.0.0.PointedRelations»,
+    `Aleph.«0.0.1.1.0.BooleanDifference», `Aleph.«0.0.2.0.0.PointedInitiality»,
+    `Aleph.«0.0.2.0.1.OccurrenceSupport», `Aleph.«0.0.2.1.0.PrimitiveDifference»,
+    `Aleph.«0.0.2.1.1.ZeroEquivalence», `Aleph.«0.0.2.1.2.ApartnessSchemaPrices»,
+    `Aleph.«0.2.1.0.0.Collision», `AnomalonCosmos.PrimitiveDifference_sharedkernel_c90fbc22,
+    `AnomalonCosmos.U0.Observation, `AnomalonCosmos.U0.PrimitiveWitness,
+    `AnomalonCosmos.U1.«19L57G1».Core
+  ]
+
+lean_lib AnomalonPointingImports where
+  srcDir := "../AnomalonCosmos"
+  leanOptions := #[⟨`autoImplicit, true⟩]
+  roots := #[
+    `Research.LocalDifference, `Research.OrientationPrice, `Research.Presentations, `Research.Rebuild,
+    `Research.ReflectionBridges, `Research.Reflective, `Research.UnnamedStructure, `Research.Yardstick,
+    `WitnessedDifference.EvaluatorGluingDefect,
+    `WitnessedDifference.NineReadings, `WitnessedDifference.Succession
+  ]
+
+lean_lib AnomalonLooseImports where
+  srcDir := "../AnomalonCosmos/loose_files"
+  leanOptions := #[⟨`autoImplicit, true⟩]
+  roots := #[
+    `BoundaryReceipt, `LocalCompatibility, `ContextParityCertificates, `EmpiricalModel, `EmpiricalRepair, `LocalToGlobalConfluence,
+    `MirrorNonIdentification, `RetentionAndRefusal, `TorsorAndOperations
+  ]
+
+lean_lib ExtensionalObservationImports where
+  srcDir := "../Archive"
+  leanOptions := #[⟨`autoImplicit, true⟩]
+  roots := #[
+    `AdditiveTensorCompletion, `BehavioralQuotient, `FiniteDistinction
+  ]
+
+lean_lib WitnessedRelationMathImports where
+  srcDir := "."
+  leanOptions := #[⟨`autoImplicit, true⟩]
+  roots := #[
+    `BookedPhase.Kernel, `Contextuality.ContextualModels, `OmegaCodex.Presentation,
+    `OmegaCodex.ReadoutDescent, `OmegaCodex.Recovery, `WitnessedDifference.ActivationScore,
+    `WitnessedDifference.ChoicePrinciplePrices, `WitnessedDifference.ChshRepairFloor,
+    `WitnessedDifference.ClassicalCorner, `WitnessedDifference.ComponentReports,
+    `WitnessedDifference.DaggerObserverPairing, `WitnessedDifference.DropOneImports,
+    `WitnessedDifference.ExternalWitness, `WitnessedDifference.F2.IntervalDomain,
+    `WitnessedDifference.F2.MinimumPolynomial, `WitnessedDifference.FiberMinimaxAcceptor,
+    `WitnessedDifference.FiniteHermitianization, `WitnessedDifference.LocalCalculus,
+    `WitnessedDifference.LocatedCellPrices, `WitnessedDifference.MorphismClasses,
+    `WitnessedDifference.PathAction, `WitnessedDifference.PathSum,
+    `WitnessedDifference.PointingExtraction, `WitnessedDifference.PointingFloor,
     `WitnessedDifference.ShadowPhaseBlindDescent, `WitnessedDifference.SignedGraphBalance,
-    `WitnessedDifference.TraceAndGluing, `WitnessedDifference.TwoNessFloor,
-    `WitnessedDifference.UnaryCheckConverse, `WitnessedDifference.UniversalImageDescent,
-    `WitnessedDifference.WdpBatch10, `WitnessedDifference.WdpBatch11, `WitnessedDifference.WdpBatch9,
-    `WitnessedDifference.WitnessedIdentityGroupoid, `WitnessedDifference.WitnessedUnivalencePrice,
-    `ZeroEquivalence]
+    `WitnessedDifference.TwonessSupply, `WitnessedDifference.UnorderedPointing
+  ]
+
+lean_lib AnomalonQuantumInputs where
+  srcDir := "../Sciences/Physics/Quantum"
+  leanOptions := #[⟨`autoImplicit, true⟩]
+  roots := #[
+    `AmplitudeBridge, `ComponentQuantum
+  ]
+
+lean_lib WitnessedRelationFoundation where
+  srcDir := "Imported/WitnessedDifference"
+  leanOptions := #[⟨`autoImplicit, true⟩]
+  roots := #[
+    `WitnessedDifference.Core
+  ]
 
 lean_lib DitaTorus where
   srcDir := "MUB"

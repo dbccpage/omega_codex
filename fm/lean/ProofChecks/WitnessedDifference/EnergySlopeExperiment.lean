@@ -1,6 +1,6 @@
-import PrimitiveDifference
-import ZeroEquivalence
-import WitnessedDifference.BehavioralQuotient
+import Aleph.«0.0.2.1.0.PrimitiveDifference»
+import Aleph.«0.0.2.1.1.ZeroEquivalence»
+import BehavioralQuotient
 import OmegaCodex.Presentation
 import WitnessedDifference.F2.MinimumPolynomial
 

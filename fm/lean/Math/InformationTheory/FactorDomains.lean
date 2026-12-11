@@ -1,4 +1,4 @@
-import OmegaCodexEschaton.Observation
+import AnomalonCosmos.U0.Observation
 import OmegaCodex.ReadoutDescent
 import RetentionAndRefusal
 

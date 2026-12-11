@@ -72,7 +72,7 @@ namespace WitnessedDifference.TwonessSupply
 
 open WitnessedDifference.ApartnessSchemaPrices (WLEM)
 open WitnessedDifference.NineReadings
-open WitnessedDifference.PointedInitiality (PtdRel Hom loop hom_ext)
+open Aleph.PointedRelations (PtdRel Hom loop hom_ext)
 open WitnessedDifference.PointingFloor (edge edge_holds edge_irrefl_iff qRel)
 open WitnessedDifference.LocatedCellPrices (BoolComp)
 

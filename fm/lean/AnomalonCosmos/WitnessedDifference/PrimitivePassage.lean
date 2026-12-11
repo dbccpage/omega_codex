@@ -1,4 +1,4 @@
-import PrimitiveDifference
+import Aleph.«0.0.2.1.0.PrimitiveDifference»
 
 /-!
 # Primitive passage: four obstruction gates, their independence, and the passage step
@@ -14,7 +14,7 @@ Executable twins used as oracles: TFQM at `127b1519ded2786543d727ecb666dcdf079c1
 carrier); PFP at `8050c66900899771766f33e8f5fdd200b7dd9120`,
 `code/rust/tests/core_wdp/genesis_passage_parity.rs` (gate omission witnesses, the refinement
 fixture, the unlicensed proposal fixture). This module is a Lean 4.33 core-only
-reconstruction from the statements, not a copy. It imports only `PrimitiveDifference` (for
+reconstruction from the statements, not a copy. It imports the canonical `Aleph.«0.0.2.1.0.PrimitiveDifference»` (for
 `Irrefl`), in place of the archive's `PrimDiff` and `PrimitiveCore`.
 
 Layers. Formal distinction: the four gates and their independence (`gate_*_independent`),

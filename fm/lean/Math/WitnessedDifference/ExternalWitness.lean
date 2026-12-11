@@ -1,4 +1,4 @@
-import WitnessedDifference.PointedInitiality
+import Aleph.«0.0.2.0.0.PointedInitiality»
 
 /-!
 # The external witness (SelD): what a mandatory third costs the two-point floor
@@ -69,7 +69,7 @@ is wanted. No minimum across a common class is claimed.
 
 namespace WitnessedDifference.ExternalWitness
 
-open WitnessedDifference.PointedInitiality (PtdRel Initial d2 D2 S2 d2_initial)
+open Aleph.PointedRelations (PtdRel Initial d2 D2 S2 d2_initial)
 
 /-! ## The admitted structure -/
 
@@ -439,11 +439,11 @@ theorem triad_site_not_initial : ¬ Initial triadSite := by
     subst hx
     subst hy
     exact ⟨ha, hb⟩
-  let hA : WitnessedDifference.PointedInitiality.Hom triadSite d2 :=
+  let hA : Aleph.PointedRelations.Hom triadSite d2 :=
     ⟨fA, rfl, rfl, pres fA rfl rfl⟩
-  let hB : WitnessedDifference.PointedInitiality.Hom triadSite d2 :=
+  let hB : Aleph.PointedRelations.Hom triadSite d2 :=
     ⟨fB, rfl, rfl, pres fB rfl rfl⟩
-  have e : hA = hB := WitnessedDifference.PointedInitiality.initial_unique hI hA hB
+  have e : hA = hB := Aleph.PointedRelations.initial_unique hI hA hB
   have : fA .c = fB .c := congrArg (fun h => h.f .c) e
   cases this
 

@@ -629,6 +629,9 @@ def render_topics(
 
 
 def references(artifacts: dict):
+    for proof in artifacts.get("supporting_lean_proofs", []):
+        yield proof["lean_file"], ARTIFACT_FIELDS["lean_file"]
+        yield proof["receipt_json"], ARTIFACT_FIELDS["receipt_json"]
     for field, role in ARTIFACT_FIELDS.items():
         value = artifacts.get(field)
         if value is None:
@@ -960,13 +963,15 @@ def _lean_binding_index(inventory, nodes, tree, placements):
     referencing_ids = defaultdict(set)
     for dag_id, node in nodes.items():
         artifacts = node["artifacts"]
-        source = artifacts.get("lean_file")
-        receipt = artifacts.get("receipt_json")
-        if source and receipt:
-            referencing_ids[source, receipt].add(dag_id)
+        for proof in [artifacts, *artifacts.get("supporting_lean_proofs", [])]:
+            source = proof.get("lean_file")
+            receipt = proof.get("receipt_json")
+            if source and receipt:
+                referencing_ids[source, receipt].add(dag_id)
 
     tree.preload(path for entry in inventory
                  for path in (placements.current_path(entry["source"]), entry["receipt"]))
+
     for entry in sorted(inventory, key=lambda row: row["module"]):
         source, receipt = entry["source"], entry["receipt"]
         current = placements.current_path(source)

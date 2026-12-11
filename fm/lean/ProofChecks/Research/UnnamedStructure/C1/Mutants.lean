@@ -1,11 +1,11 @@
-import Research.UnnamedStructure.C1.Yardstick
+import Research.Yardstick
 
 /-! False-statement certificates for the fifteen Yardstick theorems.
 These theorems are falsity certificates. Their own mutants drop the outer negation, giving the same M01-M15 statements.
 Each corresponding file in mutants/ attempts to prove the false statement.
 -/
 namespace UnnamedStructure.C1.Mutants
-open WitnessedDifference.PointedInitiality
+open Aleph.PointedRelations
 open WitnessedDifference.Beginning
 
 def M01 : Prop := ∀ P, localBill P ↔ ¬ Initial P

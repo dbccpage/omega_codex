@@ -1,4 +1,4 @@
-import MinimalSeparation
+import Aleph.«0.1.4.0.0.SeparationProgress»
 
 /-!
 # Rule coverage blindness on Regime4, and the failed converse

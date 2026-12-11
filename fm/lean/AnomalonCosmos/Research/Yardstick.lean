@@ -1,5 +1,5 @@
-import Research.UnnamedStructure.C2.UnnamedStructure
-import WitnessedDifference.Beginning
+import Research.UnnamedStructure
+import Aleph.«0.0.2.0.1.OccurrenceSupport»
 import WitnessedDifference.TwonessSupply
 
 /-!
@@ -11,7 +11,7 @@ The grammar below is an admission. It is not a census of all possible grammars.
 -/
 namespace UnnamedStructure.C1
 
-open WitnessedDifference.PointedInitiality
+open Aleph.PointedRelations
 open WitnessedDifference.PointingFloor
 open WitnessedDifference.Beginning
 open WitnessedDifference.TwonessSupply (AtMostOne)

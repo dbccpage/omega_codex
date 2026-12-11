@@ -1,11 +1,11 @@
 //! Operational check: negative controls for the Omega axiom gate, on Lean 4.33.
 //!
-//! OPERATIONAL. Each control is a small Lean file that imports MinimalSeparation and
+//! OPERATIONAL. Each control is a small Lean file that imports the Aleph separation module and
 //! states a candidate for one fixed target Prop. The check records which layer refuses
 //! each control and why. It makes no formal claim.
 //!
 //! Target. `OmegaGateTarget` is the statement of
-//! `OmegaCodex.MinimalSeparation.genesis_mark_not_separable4` (fm/lean/Studies/MinimalSeparation.lean),
+//! `OmegaCodex.MinimalSeparation.genesis_mark_not_separable4` (fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean),
 //! written out as a Prop. The Lean guard first checks by `isDefEq` that the target equals
 //! that theorem's type (TARGET_UNANCHORED otherwise).
 //!
@@ -15,11 +15,8 @@
 //!    temporary module ([`run_gate`]). The executable is run as built; only its
 //!    environment is redirected: `OMEGA_CODEX_ROOT` points at a temporary tree holding the
 //!    control as lean4/GateControl_<id>.lean and a one-entry module table for it (the
-//!    allowed set the gate's table gives MinimalSeparation, and the import
-//!    MinimalSeparation), and `PATH` starts with a directory holding a `lake` stand-in
-//!    that answers `lake build <control>` as built (the control is not a lake target; the
-//!    gate's census step compiles the full source anyway) and passes every other `lake`
-//!    call to the real lake in the repository. The gate's refusal message names the layer:
+//!    allowed set and import of the separation module). Its Lake project builds the control
+//!    against the repository's fm/lean package. The gate's refusal message names the layer:
 //!    gate_lexical ("Unsupported declaration or proof placeholder") or gate_axioms
 //!    ("Unexpected theorem dependencies"). The token list read from the gate's source and
 //!    the printed axioms only name the culprit token inside a refusal the gate made; the
@@ -68,7 +65,7 @@ use std::sync::Mutex;
 use support::{is_bounded_at, is_py_space, py_strip, run_captured, split_lines, TempDir};
 
 pub const MARKER: &str = "OMEGA_GATE_CONTROL\t";
-pub const GATE_MODULE: &str = "MinimalSeparation";
+pub const GATE_MODULE: &str = "Aleph.«0.1.4.0.0.SeparationProgress»";
 pub const ANCHOR: &str = "OmegaCodex.MinimalSeparation.genesis_mark_not_separable4";
 
 /// Name of the gate executable (the port of scripts/check_primitive_difference.py).
@@ -98,7 +95,7 @@ pub const REFUSAL_CODES: [&str; 8] = [
     "BUILD_MISSING",
 ];
 
-pub const PREAMBLE: &str = "import MinimalSeparation
+pub const PREAMBLE: &str = "import Aleph.«0.1.4.0.0.SeparationProgress»
 import Lean
 open OmegaCodex.MinimalSeparation
 
@@ -107,7 +104,7 @@ def OmegaGateTarget : Prop :=
 ";
 
 /// The preamble of the copy the gate sees: no `import Lean`, so that the direct imports
-/// are exactly MinimalSeparation.
+/// are exactly the separation module.
 pub fn gate_preamble() -> String {
     PREAMBLE.replace("import Lean\n", "")
 }
@@ -283,7 +280,13 @@ pub fn allowed_in(table: &str, module: &str) -> Result<BTreeSet<String>, String>
     let v: Value = serde_json::from_str(table).map_err(|e| format!("gate module table: {e}"))?;
     let entry = v["modules"]
         .as_array()
-        .and_then(|ms| ms.iter().find(|m| m["module"].as_str() == Some(module)))
+        .and_then(|ms| {
+            let lookup = |name: &str| ms.iter().find(|m| m["module"].as_str() == Some(name));
+            lookup(module).or_else(|| {
+                // Recorded controls may supply a module table from before the move.
+                if module == GATE_MODULE { lookup("MinimalSeparation") } else { None }
+            })
+        })
         .ok_or_else(|| format!("gate module table: no module {module}"))?;
     entry["allowed_axioms"]
         .as_array()
@@ -398,17 +401,19 @@ pub fn invoked_as_lake_shim(program: &str) -> bool {
     stem.as_deref() == Some("lake") && std::env::var_os(SHIM_REAL_ROOT_ENV).is_some()
 }
 
-/// The `lake` stand-in: `lake build ...` is answered as built (exit 0, no output); every
-/// other call runs the real lake with the same arguments in the real repository, with
-/// the original `PATH`. Returns the exit code.
+/// Forward to Lake in the selected project with the original PATH. A historical
+/// prebuilt fixture without a lakefile answers a build with exit code 0.
 pub fn lake_shim(args: &[String]) -> i32 {
-    if args.first().map(String::as_str) == Some("build") {
+    let project = std::env::var_os(SHIM_REAL_ROOT_ENV).map(PathBuf::from);
+    if args.first().map(String::as_str) == Some("build")
+        && !project.as_ref().is_some_and(|root| root.join("lakefile.toml").is_file())
+    {
         return 0;
     }
     let real = std::env::var(SHIM_REAL_LAKE_ENV).unwrap_or_else(|_| "lake".to_string());
     let mut cmd = Command::new(real);
     cmd.args(args);
-    if let Some(root) = std::env::var_os(SHIM_REAL_ROOT_ENV) {
+    if let Some(root) = project {
         cmd.current_dir(root);
     }
     if let Some(path) = std::env::var_os(SHIM_ORIG_PATH_ENV) {
@@ -424,6 +429,40 @@ pub fn lake_shim(args: &[String]) -> i32 {
     }
 }
 
+/// Copy the sources Lake resolves into the locations the temporary receipt hashes.
+fn copy_anchor_sources(project: &Path, tree: &Path) -> Result<(), String> {
+    let query = |targets: &[String]| -> Result<String, String> {
+        let mut cmd = Command::new(real_lake());
+        cmd.current_dir(project).args(["query", "--json"]).args(targets);
+        let result = run_captured(&mut cmd, None)?;
+        if result.returncode != 0 {
+            return Err(format!("Cannot resolve separation module sources: {}", result.output()));
+        }
+        Ok(result.stdout)
+    };
+    let imports = query(&[format!("+{GATE_MODULE}:transImports")])?;
+    let mut modules: Vec<String> = serde_json::from_str(&imports).map_err(|e| e.to_string())?;
+    modules.push(GATE_MODULE.to_owned());
+    let targets: Vec<_> = modules.iter().map(|name| format!("+{name}:lean")).collect();
+    let output = query(&targets)?;
+    let sources = serde_json::Deserializer::from_str(&output)
+        .into_iter::<PathBuf>()
+        .collect::<Result<Vec<_>, _>>()
+        .map_err(|e| e.to_string())?;
+    if sources.len() != modules.len() {
+        return Err("Lake returned a different number of separation modules and sources".to_owned());
+    }
+    for (module, source) in modules.iter().zip(sources) {
+        let recorded = codex_check_common::lean_module_source(module);
+        let target = codex_check_common::recorded_lean_path(tree, &recorded);
+        let parent = target.parent().ok_or_else(|| format!("Invalid source path: {}", target.display()))?;
+        std::fs::create_dir_all(parent).map_err(|e| format!("{}: {e}", parent.display()))?;
+        let source = project.join(source);
+        std::fs::copy(&source, &target).map_err(|e| format!("{} -> {}: {e}", source.display(), target.display()))?;
+    }
+    Ok(())
+}
+
 /// The gate executable on one control: `{"accepted": true}` or
 /// `{"accepted": false, "error": message}` (at most 2000 characters). `shim_dir` holds the
 /// `lake` stand-in. `Err` when the gate could not be run or ended with a usage error.
@@ -431,7 +470,8 @@ pub fn run_gate(cid: &str, body: &str, setup: &GateSetup, shim_dir: &Path) -> Re
     let root = repo_root();
     let module = format!("GateControl_{cid}");
     let allowed = gate_allowed(GATE_MODULE, &setup.gate_table)?;
-    let tmp = TempDir::new_in(&root.join(".lake"), "omega-gate-run-")?;
+    let project = root.join("fm/lean");
+    let tmp = TempDir::new_in(&project.join(".lake"), "omega-gate-run-")?;
     let tree = tmp.path();
     let write = |rel: &str, bytes: &[u8]| -> Result<(), String> {
         let path = tree.join(rel);
@@ -440,14 +480,24 @@ pub fn run_gate(cid: &str, body: &str, setup: &GateSetup, shim_dir: &Path) -> Re
         }
         std::fs::write(&path, bytes).map_err(|e| format!("{}: {e}", path.display()))
     };
-    let copy = |rel: &str| -> Result<(), String> {
-        let from = root.join(rel);
-        write(rel, &std::fs::read(&from).map_err(|e| format!("{}: {e}", from.display()))?)
-    };
     write(&format!("lean4/{module}.lean"), format!("{}{body}", gate_preamble()).as_bytes())?;
-    copy(&format!("lean4/{GATE_MODULE}.lean"))?;
-    copy("lean-toolchain")?;
-    std::fs::create_dir_all(tree.join(".lake")).map_err(|e| format!("{}: {e}", tree.display()))?;
+    copy_anchor_sources(&project, tree)?;
+    let toolchain = project.join("lean-toolchain");
+    write("lean-toolchain", &std::fs::read(&toolchain).map_err(|e| format!("{}: {e}", toolchain.display()))?)?;
+    let package_path = serde_json::to_string(&project).map_err(|e| e.to_string())?;
+    let lakefile = format!(
+        r#"name = "GateControl"
+
+[[require]]
+name = "Eschaton"
+path = {package_path}
+
+[[lean_lib]]
+name = "{module}"
+srcDir = "lean4"
+"#
+    );
+    write("lakefile.toml", lakefile.as_bytes())?;
     let table = jobj! {
         "description" => "One temporary control module for the gate mutation controls.",
         "modules" => J::Arr(vec![jobj! {
@@ -470,7 +520,7 @@ pub fn run_gate(cid: &str, body: &str, setup: &GateSetup, shim_dir: &Path) -> Re
         .current_dir(&root)
         .env("OMEGA_CODEX_ROOT", tree)
         .env("PATH", path)
-        .env(SHIM_REAL_ROOT_ENV, &root)
+        .env(SHIM_REAL_ROOT_ENV, tree)
         .env(SHIM_REAL_LAKE_ENV, real_lake())
         .env(SHIM_ORIG_PATH_ENV, &orig_path);
     let done = run_captured(&mut cmd, None)?;
@@ -755,7 +805,7 @@ fn run_guard(control: &Control, dir: &Path) -> Result<(i32, String), String> {
     let text = format!("{PREAMBLE}{}{GUARD}", control.body);
     std::fs::write(&path, text.as_bytes()).map_err(|e| format!("{}: {e}", path.display()))?;
     let mut cmd = Command::new(lake_bin());
-    cmd.arg("env").arg("lean").arg(&path).current_dir(repo_root());
+    cmd.arg("env").arg("lean").arg(&path).current_dir(repo_root().join("fm/lean"));
     let done = run_captured(&mut cmd, None)?;
     Ok((done.returncode, done.output()))
 }
@@ -772,7 +822,7 @@ pub fn run_controls(controls: &[Control], setup: &GateSetup) -> Result<Runs, Str
         Guard(String, Result<(i32, String), String>),
         Gate(String, Result<Value, String>),
     }
-    let tmp = TempDir::new_in(&repo_root().join(".lake"), "omega-gate-controls-")?;
+    let tmp = TempDir::new_in(&repo_root().join("fm/lean/.lake"), "omega-gate-controls-")?;
     let shim_dir = tmp.path().join("shim");
     install_lake_shim(&shim_dir, &setup.shim_exe)?;
     let mut tasks: VecDeque<Task> = controls.iter().map(Task::Guard).collect();
@@ -812,9 +862,9 @@ pub fn run_controls(controls: &[Control], setup: &GateSetup) -> Result<Runs, Str
     Ok(runs)
 }
 
-/// A BUILD_MISSING refusal when `lib` holds no MinimalSeparation.olean; else nothing.
+/// A BUILD_MISSING refusal when the separation module has no compiled object.
 pub fn build_missing(lib: &Path) -> Vec<J> {
-    if lib.join(format!("{GATE_MODULE}.olean")).is_file() {
+    if lib.join("Aleph/0.1.4.0.0.SeparationProgress.olean").is_file() {
         return Vec::new();
     }
     vec![jobj! { "code" => "BUILD_MISSING", "module" => GATE_MODULE }]
@@ -822,7 +872,7 @@ pub fn build_missing(lib: &Path) -> Vec<J> {
 
 /// The build directory [`build_missing`] looks in by default.
 pub fn default_lib() -> PathBuf {
-    repo_root().join(".lake/build/lib/lean")
+    repo_root().join("fm/lean/.lake/build/lib/lean")
 }
 
 /// A report with the label, the refusal codes and the summary added, as the check prints

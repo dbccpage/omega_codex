@@ -27,6 +27,8 @@ fn local(root: &Path, write: bool) -> Result<(), String> {
             imports: imports.iter().map(|s| (*s).to_owned()).collect(),
             receipt: format!("{DIR}/{name}.json"),
             scoped_lakefile: (!standalone).then(|| format!("{DIR}/lakefile.toml")),
+            aliases: Vec::new(),
+            scoped_import_sources: Default::default(),
             standalone,
         };
         let result = check(root, &config)?;

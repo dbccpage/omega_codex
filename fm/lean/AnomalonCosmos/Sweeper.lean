@@ -8,7 +8,7 @@
                     Port notes (version drift): none.
    Renamed        : 2026-10-27, directory and namespace names only (lean4/RENAMES.json).
    AuthorityEffect: None. -/
-import Imported.LegacyTopLevel.SLevel
+import SLevel
 /-!
 Sweeper and authority/firewall kernels.
 

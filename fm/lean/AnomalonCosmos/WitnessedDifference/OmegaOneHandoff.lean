@@ -1,5 +1,5 @@
-import WitnessedDifference.BoundaryReceipt
-import Research.UnnamedStructure.C2.UnnamedStructure
+import BoundaryReceipt
+import Research.UnnamedStructure
 
 /-! Typed OmegaOne handoff checks. The packet contains natural-number names.
 Their interpretation on an intended carrier is a separate term. -/

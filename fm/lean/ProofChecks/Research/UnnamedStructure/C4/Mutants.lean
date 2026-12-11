@@ -1,5 +1,5 @@
-import Research.UnnamedStructure.C4.QuantumFork
-import Research.UnnamedStructure.C4.LocalDifference
+import Research.QuantumFork
+import Research.LocalDifference
 
 namespace Unnamed.QuantumFork.C4Mutants
 

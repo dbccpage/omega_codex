@@ -81,7 +81,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** Gluing or collapsing the two ends creates a self-loop (`merge_makes_loop`); adding a second independent occurrence gives two distinct maps (`twoOccA_ne_twoOccB`), refuting initiality; and `bill_leaves_open` leaves multi-edge dynamics, third elements, and performed occurrence receipts outside its scope.
 
-- **Lean / Rust / Receipt Pointers** [Beginning Lean](../../../fm/lean/AnomalonCosmos/Beginning.lean) · [Lean receipt](evidence/lean_receipts/wdp_beginning_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust mutation tests](../../../code/rust/checks/checks_g07/tests/test_beginning_mutations.rs) · [Rust spine floor tests](../../../code/rust/tests/spine/floor.rs)
+- **Lean / Rust / Receipt Pointers** [Beginning Lean](../../../fm/lean/Aleph/0.0.2.0.1.OccurrenceSupport.lean) · [Lean receipt](evidence/lean_receipts/wdp_beginning_verification.json) · [Rust primitive check](../../../code/rust/checks/checks_g02/bin/check_primitive_difference.rs) · [Rust mutation tests](../../../code/rust/checks/checks_g07/tests/test_beginning_mutations.rs) · [Rust spine floor tests](../../../code/rust/tests/spine/floor.rs)
 
 countermodel: Collapsing the two unglued ends creates a loop (`merge_makes_loop`), two occurrences admit two distinct maps (`twoOcc_not_initial`), and the minimal `oneOcc` carrier itself witnesses that neither a third point nor a second edge is forced (`third_not_forced`, `second_edge_not_forced`).
 

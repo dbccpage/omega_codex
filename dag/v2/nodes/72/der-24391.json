@@ -22,7 +22,7 @@
       "role": "document_reference"
     },
     {
-      "content_sha256": "9715f4d4fda11856afb802329242ec5f4c16b19b068be543281e36f3f220563d",
+      "content_sha256": "7734d4a9659ff003849db2e008194ddef2c3dc28e28dd68b81ec769b13ca5acb",
       "kind": "local_disk",
       "path": "fm/lean/AnomalonCosmos/Sweeper.lean",
       "role": "document_reference"
@@ -47,7 +47,7 @@
   "research_map_refs": [
     "INTAKE-2026-11-16"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "hostTerminalize returns certificate only if strictClean, survivorVerdict, witnessNonempty and authorBlind all hold; missing witness or author-blind gate blocks certificate (certificate_requires_all_gates etc.).",
   "statement_sha256": "2063300f8f2c1a7eb0d736635b929472445cbcd74acc4e0458da3c0797a64769",

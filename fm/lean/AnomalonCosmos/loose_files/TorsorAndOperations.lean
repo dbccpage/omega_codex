@@ -1,4 +1,4 @@
-import PrimitiveDifference
+import Aleph.«0.0.2.1.0.PrimitiveDifference»
 import MirrorNonIdentification
 
 /-!
@@ -57,7 +57,7 @@ theorem offdiag_nonempty_iff (R : Rel2) :
       cases x <;> cases y <;> simp [D2, hff, hft, htf, htt]
     · right; right
       intro x y
-      cases x <;> cases y <;> simp [S2Bool, difference, hff, hft, htf, htt]
+      cases x <;> cases y <;> simp [S2Bool, difference_eq_xor, hff, hft, htf, htt]
   · rintro (hD2 | hD2r | hS2)
     · refine ⟨Or.inl (hD2 false true), hD2 false false, hD2 true true⟩
     · refine ⟨Or.inr (hD2r true false), hD2r false false, hD2r true true⟩
@@ -124,7 +124,7 @@ theorem S2_automorphism_iff (f : Bool → Bool) :
       cases x <;> simp [id, hf0, hf1]
     · right
       intro x
-      cases x <;> simp [counterpart, hf0, hf1]
+      cases x <;> simp [counterpart, Aleph.BooleanDifference.counterpart, hf0, hf1]
     · rw [hf0, hf1] at hft; cases hft
   · rintro (hf | hf)
     · intro x y
@@ -405,7 +405,7 @@ theorem equivariant_witness_is_S2Bool (R : Rel2)
   have hff : R false false = false := hirr false
   have htt : R true true = false := hirr true
   intro x y
-  cases x <;> cases y <;> simp [S2Bool, difference, hff, hft, htf, htt]
+  cases x <;> cases y <;> simp [S2Bool, difference_eq_xor, hff, hft, htf, htt]
 
 theorem no_swap_fixed_offdiag_pair :
     ¬ ∃ p : Bool × Bool, p.1 ≠ p.2 ∧ (counterpart p.1, counterpart p.2) = p := by

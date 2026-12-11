@@ -3,7 +3,7 @@
 <!-- markdownlint-configure-file { "MD013": false, "MD033": { "allowed_elements": ["details", "summary"] } } -->
 
 **AuthorityEffect:** None.  
-**Sources Integrated:** Audio Transcripts [`03`](../education/audio_transcripts/03_primitive_difference_irreflexivity_and_choice_cost.md) and [`04`](../education/audio_transcripts/04_containerless_greenfield_derivation_primitive_difference.md); teaching exercises `07_swap_the_names.md`, `08_three_castles.md`, and `09_cross_off_a_box.md`; [`../../../../../fm/lean/AnomalonCosmos/U1/19L57G1/PrimDiff.lean`](../../../../../fm/lean/AnomalonCosmos/U1/19L57G1/PrimDiff.lean); [`../../../../../fm/lean/AnomalonCosmos/PrimitiveDifference.lean`](../../../../../fm/lean/AnomalonCosmos/PrimitiveDifference.lean); [`../lean4/PreGenesisOwe05Bridge.lean`](../lean4/PreGenesisOwe05Bridge.lean).
+**Sources Integrated:** Audio Transcripts [`03`](../education/audio_transcripts/03_primitive_difference_irreflexivity_and_choice_cost.md) and [`04`](../education/audio_transcripts/04_containerless_greenfield_derivation_primitive_difference.md); teaching exercises `07_swap_the_names.md`, `08_three_castles.md`, and `09_cross_off_a_box.md`; [`../../../../../fm/lean/AnomalonCosmos/U1/19L57G1/PrimDiff.lean`](../../../../../fm/lean/AnomalonCosmos/U1/19L57G1/PrimDiff.lean); [`../../../../../fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean`](../../../../../fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean); [`../lean4/PreGenesisOwe05Bridge.lean`](../lean4/PreGenesisOwe05Bridge.lean).
 
 ---
 
@@ -98,7 +98,7 @@ Both messages read A, A. The crease is still on your paper. Your partner’s cop
 
 The paper supplies two places you can point to. U0 writes `<>` for the distinction, with neither side first. The exercise gives no way to infer an order of events, who felt something, or whether any particular encounter occurred from that sign alone. If someone says only “I am,” which two experiences, if any, have they offered to compare?
 
-- **Lean 4 & paper references:** [`PrimitiveDifference.lean`](../../../../../fm/lean/AnomalonCosmos/PrimitiveDifference.lean) (`S2`, `counterpart`, `swap_preserves_relation`, `no_invariant_unary_separator`, `binary_difference_swap_invariant`) · [`ANA-003-GEN/paper.md`](../../ANA-003-GEN/paper.md) · [`../paper.md`](../paper.md)
+- **Lean 4 & paper references:** [`PrimitiveDifference.lean`](../../../../../fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean) (`S2`, `counterpart`, `swap_preserves_relation`, `no_invariant_unary_separator`, `binary_difference_swap_invariant`) · [`ANA-003-GEN/paper.md`](../../ANA-003-GEN/paper.md) · [`../paper.md`](../paper.md)
 
 ---
 

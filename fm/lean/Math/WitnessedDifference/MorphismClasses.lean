@@ -1,4 +1,4 @@
-import WitnessedDifference.PointedInitiality
+import Aleph.«0.0.2.0.0.PointedInitiality»
 
 /-!
 # Morphism classes and initiality of two-element candidates
@@ -66,7 +66,7 @@ finite computation there and is replaced here by an independent enumeration in
 
 namespace WitnessedDifference.MorphismClasses
 
-open WitnessedDifference.PointedInitiality (D2 S2 Irrefl)
+open Aleph.PointedRelations (D2 S2 Irrefl)
 
 /-! ## The menu, as predicates on a map out of a two-element candidate -/
 
@@ -721,7 +721,7 @@ to the bundled form uses function extensionality through `hom_ext`. -/
 /-- `Initial d2` of PointedInitiality is equivalent to the `{P,E}` cell of `D2` in the
 unbundled form of the menu (the statement of `D2_initial_P_E`). -/
 theorem d2_initial_iff_P_E_cell :
-    PointedInitiality.Initial PointedInitiality.d2 ↔
+    Aleph.PointedRelations.Initial Aleph.PointedRelations.d2 ↔
       ∀ (α : Type) (r : α → α → Prop) (a b : α), r a b →
         ∃ f : Bool → α, (PreservesPoints f false true a b ∧ PreservesEdges D2 r f) ∧
           ∀ g : Bool → α, (PreservesPoints g false true a b ∧ PreservesEdges D2 r g) →
@@ -732,20 +732,20 @@ theorem d2_initial_iff_P_E_cell :
     refine ⟨u.f, ⟨⟨u.ha, u.hb⟩, u.hr⟩, ?_⟩
     intro g ⟨hp, he⟩ t
     exact congrArg
-      (fun k : PointedInitiality.Hom PointedInitiality.d2 ⟨α, r, a, b, h⟩ => k.f t)
+      (fun k : Aleph.PointedRelations.Hom Aleph.PointedRelations.d2 ⟨α, r, a, b, h⟩ => k.f t)
       (hu ⟨g, hp.1, hp.2, he⟩)
   · intro hc T
     obtain ⟨f, ⟨hp, he⟩, hu⟩ := hc T.X T.r T.a T.b T.w
     refine ⟨⟨f, hp.1, hp.2, he⟩, ?_⟩
     intro h'
-    apply PointedInitiality.hom_ext
+    apply Aleph.PointedRelations.hom_ext
     funext t
     exact hu h'.f ⟨⟨h'.ha, h'.hb⟩, h'.hr⟩ t
 
 /-- `s2_no_hom_to_d2` of PointedInitiality is equivalent to the negative `{P,E}` cell of
 `S2` against `D2` in the unbundled form (the statement of `S2_not_P_E_into_D2`). -/
 theorem s2_no_hom_iff_P_E_cell :
-    ¬ Nonempty (PointedInitiality.Hom PointedInitiality.s2 PointedInitiality.d2) ↔
+    ¬ Nonempty (Aleph.PointedRelations.Hom Aleph.PointedRelations.s2 Aleph.PointedRelations.d2) ↔
       ∀ f : Bool → Bool, PreservesPoints f false true false true → ¬ PreservesEdges S2 D2 f := by
   constructor
   · intro hn f hp he

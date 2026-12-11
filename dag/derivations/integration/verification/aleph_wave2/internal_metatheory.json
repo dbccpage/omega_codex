@@ -1,0 +1,144 @@
+{
+  "verified": true,
+  "source": "lean4/InternalMetatheory.lean",
+  "source_sha256": "7224073fb23fb4ef266d150e179c6947ceb0db5fef75c73c7ae7a5025b956b2f",
+  "direct_imports": {
+    "lean4/TorsorAndOperations.lean": "5f0d2561796e9efee71f2db48af156d39c12065502172f42e027b607aa071138",
+    "fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean": "29f08a9429ac9a3a5563d53665478e0c9604f32c6ae55f2888b9cce37feff6eb",
+    "lean4/RetentionAndRefusal.lean": "964882bfdc21dc1e69510235e597b08cd5b902f4026de6522dad8b9e396c4e6a"
+  },
+  "import_closure": {
+    "fm/lean/Aleph/0.0.0.0.0.Mark.lean": "ff5a80f3c7661f23b8888a70447eaf69566ca13f51824971faaf97f15a126097",
+    "fm/lean/Aleph/0.0.0.0.1.Relation.lean": "fc3c515070efda4459440ef450878f7ae1733b37c5a2692fe6f1430b3e184967",
+    "fm/lean/Aleph/0.0.0.0.2.Reports.lean": "f7758acc637a651225690575617b5d30ef0f901a035c451ca69c87a930ffd04c",
+    "fm/lean/Aleph/0.0.0.0.3.Obstruction.lean": "276c44c77b782973f23166c9373fef3d76c535fd90807eeb79f75d3473218104",
+    "fm/lean/Aleph/0.0.1.1.0.BooleanDifference.lean": "ad1d943bd92c070b7b77928837f59d40b24e94ad64d8e1981524c49f382cef4b",
+    "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean": "ccb04159351e1bf5debcd6d94ce21303bce6288abcbceec1f30ece029acfd4b3",
+    "fm/lean/Aleph/0.0.2.1.1.ZeroEquivalence.lean": "43e283dc07d1a8d03934305d0a1f241b3b4f8e7db8f7a72c1dd5da5b33dc2acb",
+    "fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean": "29f08a9429ac9a3a5563d53665478e0c9604f32c6ae55f2888b9cce37feff6eb",
+    "fm/lean/Aleph/0.2.1.0.0.Collision.lean": "d98f7bcf6c625217fe93b1d5ee9bb61febf9a86225b0c677ce94b73bb3d38436",
+    "lean4/MirrorNonIdentification.lean": "24f7d68e8c67608d95274044f7c3038daf0bd4ad91eb9f97fbebb8ed3030387c",
+    "lean4/RetentionAndRefusal.lean": "964882bfdc21dc1e69510235e597b08cd5b902f4026de6522dad8b9e396c4e6a",
+    "lean4/TorsorAndOperations.lean": "5f0d2561796e9efee71f2db48af156d39c12065502172f42e027b607aa071138"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 35,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "support_determines": [
+      "propext",
+      "Quot.sound"
+    ],
+    "support_determines_replay": [
+      "propext",
+      "Quot.sound"
+    ],
+    "interp_describe": [
+      "propext",
+      "Quot.sound"
+    ],
+    "allDescs_length": [],
+    "allDescs_complete": [
+      "propext"
+    ],
+    "d20_unique_compliant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "guard_independence_six_countermodels": [
+      "propext",
+      "Quot.sound"
+    ],
+    "extension_retract_to_U0": [
+      "propext",
+      "Quot.sound"
+    ],
+    "effectual_outside_dichotomy": [
+      "propext",
+      "Quot.sound"
+    ],
+    "panel_equiv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unapplied_outside_leaves_separable_unchanged": [
+      "propext"
+    ],
+    "panel_reentry_preserves_counts": [
+      "propext"
+    ],
+    "diagNeg_differs_at_self": [],
+    "diagonal_non_exhaustion": [],
+    "tower_persists_at_every_stage": [
+      "propext"
+    ],
+    "lt_maxNote_of_mem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "tower_persists": [
+      "propext",
+      "Quot.sound"
+    ],
+    "evalOpt_typed_refusal_and_embedding": [
+      "propext",
+      "Quot.sound"
+    ],
+    "strict_measure_irrefl": [],
+    "strict_measure_asymm": [],
+    "strict_measure_plus_lt": [],
+    "strict_measure_no_return": [],
+    "regime4Measure_newDatum_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "regime4Measure_newForm_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "oq08_singleton_discrepancy_regression": [
+      "propext",
+      "Quot.sound"
+    ],
+    "oq08_duplicate_view_regression": [
+      "propext",
+      "Quot.sound"
+    ],
+    "oq08_disabled_license_regression": [
+      "propext",
+      "Quot.sound"
+    ],
+    "oq08_no_new_separation_regression": [
+      "propext",
+      "Quot.sound"
+    ],
+    "oq08_full_guard_refinement_commutes_at_zero_adm_ret_cost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "oq08_full_guard_trace_commutes_at_zero_adm_ret_cost": [
+      "propext",
+      "Quot.sound"
+    ],
+    "singleton_view_bounded_eq": [],
+    "singleton_view_mem_map_iff": [],
+    "embedHWorld_commutes_admit_require_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "embedHWorld_addView_commutes_of_novel_separating_licensed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "embedHWorld_addView_accepted_iff": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "93d8c1d1b9140400c993cc231dc0cbb8d44bf6e30bfe87fab9e9cd5b11cbf101"
+}

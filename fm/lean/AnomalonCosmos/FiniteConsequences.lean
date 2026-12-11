@@ -11,12 +11,12 @@
    Renamed        : 2026-10-27, directory and namespace names only (lean4/RENAMES.json).
    AuthorityEffect: None. -/
 import Imported.LegacyTopLevel.LGGR
-import Imported.LegacyTopLevel.SLevel
-import Imported.LegacyTopLevel.Sweeper
+import SLevel
+import Sweeper
 
 namespace PaperER006
 
-open SnPacketGame
+open SnPacketGame SnSymbolGameAndPackets
 
 theorem symbol_game_lggr_authority_firewall :
     (∃ e1 e2 eg : Bool,
@@ -52,7 +52,7 @@ theorem symbol_game_lggr_authority_firewall :
   ⟨SnPacketGame.local_green_does_not_force_global_green,
    SnPacketGame.local_dashboard_quotient_cannot_carry_global_green,
    SnPacketGame.local_dashboard_quotient_cannot_carry_evaluator_defect,
-   SnPacketGame.packetization_contract_no_authority,
+   SnSymbolGameAndPackets.packetization_contract_no_authority,
    SnPacketGame.operation_tree_output_not_authority,
    SnPacketGame.local_sheaf_consistency_does_not_prove_epk_equivalence⟩
 
@@ -75,7 +75,7 @@ authority firewall and does not mint authority.
 
 namespace LggrFiniteConsequences
 
-open SnPacketGame
+open SnPacketGame SnSymbolGameAndPackets
 
 /--
 LggrFiniteConsequences/ENC-0933 wrapper of the existing finite-consequences conjunction.

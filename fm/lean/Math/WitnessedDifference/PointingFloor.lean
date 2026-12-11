@@ -1,5 +1,5 @@
 import WitnessedDifference.NineReadings
-import WitnessedDifference.PointedInitiality
+import Aleph.«0.0.2.0.0.PointedInitiality»
 
 /-!
 # The pointing floor: what one supplied pair, or one supplied token, already gives
@@ -68,7 +68,7 @@ relation and the one-way property as a reading against the nine readings are not
 namespace WitnessedDifference.PointingFloor
 
 open WitnessedDifference.NineReadings
-open WitnessedDifference.PointedInitiality (PtdRel Hom)
+open Aleph.PointedRelations (PtdRel Hom)
 
 /-! ## The least relation on a pair -/
 

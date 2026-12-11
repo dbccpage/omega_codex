@@ -1,4 +1,4 @@
-import PrimitiveVocabulary
+import Aleph.«0.0.2.2.1.PrimitiveVocabulary»
 import WarrantHistories
 
 /-! An attestation has a requested occurrence, content, and local entries.

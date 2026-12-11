@@ -15,21 +15,21 @@
   },
   "claim_hygiene_scope": {
     "does_not_support": "Any claim that the 1352 open proof obligations (the OWED nodes with status_detail OPEN_PROOF_OBLIGATION) are unconditionally discharged, that simplified or externally stepped models substitute for endogenous source mechanisms, or that finite constructive models establish continuous physical field theories.",
-    "narrowest_defensible_claim": "The DAG types the 4802 nodes as DERIVED (2096), OWED (2696), or IMAGINED (10). The Lean inventory records 23661 theorem checks across 969 modules. Each node's statement, terms, and linked receipts determine what the evidence supports.",
+    "narrowest_defensible_claim": "The DAG types the 4802 nodes as DERIVED (2096), OWED (2696), or IMAGINED (10). The Lean inventory records 23668 theorem checks across 969 modules. Each node's statement, terms, and linked receipts determine what the evidence supports.",
     "next_test_needed": "Re-run (from code/rust) cargo run --offline -p checks_g03 --bin validate_derivation_dag -- --run-checks and OMEGA_TEST_LEAN_MUTATIONS=1 cargo test --offline -p checks_g02 --test test_lean_receipts whenever Lean modules, receipts, or DAG nodes are updated. For the U0 research modules run pwsh -NoProfile -File operations/cicd/replays/check_u0.ps1 from the repository root. For DER-9127 run the three explicitly enabled F2 suites in CONTRIBUTING.md; neither default Lake nor the standard library receipt runner checks this scoped source.",
     "supports": "A machine-readable, acyclicity-checked dependency graph that records 2096 derived results, 2696 supplied terms and historical or open obligations, and 10 planned downstream Cosmos extensions. The registered Lean inventory records 23661 theorem checks across 969 modules. Rust checks are recorded on their associated nodes."
   },
   "counts": {
     "edges": 11231,
     "lean_modules": 969,
-    "lean_theorems": 23661,
+    "lean_theorems": 23668,
     "nodes": 4802,
     "terms_catalog": 120,
     "terms_docs": 0
   },
   "description": "Directed acyclic graph recording the initial mark '<>' with R1 led by the supplied U0 orbit and the oriented floor retained for comparison, classifying each node in the Omega Codex program into DERIVED (checked in Lean 4.33.0 or by Rust checks with source-bound receipts), OWED (explicit host admissions, supplied premises, unfreezing choices, and proof obligations), and IMAGINED (downstream WDP, L1/L2, finite quantum, gauge, gravity, and self-hosting metatheory targets still to come).",
   "lean_inventory_ref": "indexes/lean_inventory.json",
-  "migrated_from_v1_sha256": "3fe383c3840f3b1fb41c2d9eeea78f7d5dffd3969f93ba6d423c92db8eb0c157",
+  "migrated_from_v1_sha256": "df37b5010f45fa00cddface9c58084330c472ad151de0de786b38c209e2ff78e",
   "review_checkpoints": [
     {
       "artifacts": [
@@ -471,7 +471,7 @@
     "max_stem_chars": 80,
     "prefix_hex_chars": 2
   },
-  "snapshot_seq": 50,
+  "snapshot_seq": 51,
   "source_graphs_ref": "indexes/source_graphs_tfqm.json",
   "subject_systems_ref": "dag/taxonomy/subject_systems.json",
   "terms_catalog_ref": "indexes/terms_catalog.json",

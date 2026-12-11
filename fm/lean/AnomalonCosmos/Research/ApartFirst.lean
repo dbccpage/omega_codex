@@ -1,4 +1,4 @@
-import Research.UnnamedStructure.C2.UnnamedStructure
+import Research.UnnamedStructure
 import WitnessedDifference.TwonessSupply
 
 namespace Unnamed.ApartFirst
@@ -105,7 +105,7 @@ structure Catalog (M : Type u) where
 def ForcedOn {M : Type u} (C : Catalog M) (bill fact : M → Prop) : Prop :=
   ∀ i : C.Index, bill (C.object i) → fact (C.object i)
 
-def oneOccCatalog : Catalog WitnessedDifference.PointedInitiality.PtdRel :=
+def oneOccCatalog : Catalog Aleph.PointedRelations.PtdRel :=
   ⟨Unit, fun _ => oneOcc⟩
 
 theorem restricted_forcing_can_be_stronger :

@@ -1,5 +1,4 @@
-import Minimality
-import MinimalityF
+import Aleph.«0.1.3.1.0.GrammarMinimum»
 
 /-!
 # Reading-F Challenge-3 mu1 class distinctness

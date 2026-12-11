@@ -1,6 +1,6 @@
-import Research.UnnamedStructure.C6.Rebuild
-import Research.UnnamedStructure.C2.Presentations
-import Research.UnnamedStructure.C5.ReflectionBridges
+import Research.Rebuild
+import Research.Presentations
+import Research.ReflectionBridges
 
 namespace Unnamed.Rebuild
 

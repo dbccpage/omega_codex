@@ -1,5 +1,5 @@
-import DifferenceVocabulary
-import PrimitiveWitness
+import Aleph.«0.0.2.2.0.DifferenceVocabulary»
+import AnomalonCosmos.U0.PrimitiveWitness
 
 /-! A witnessed relation and a comparison on the same ordered inputs. -/
 set_option autoImplicit false

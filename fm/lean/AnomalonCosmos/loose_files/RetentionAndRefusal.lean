@@ -1,5 +1,5 @@
 import TorsorAndOperations
-import ZeroEquivalence
+import Aleph.«0.0.2.1.1.ZeroEquivalence»
 
 /-!
 # Refusal modes, memory retention, choice-free decoding, and closure symmetry (Slice 3)

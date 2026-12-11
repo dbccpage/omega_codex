@@ -8,6 +8,28 @@
    "Quot.sound",
    "propext"
   ],
+  "Aleph.«0.0.2.0.0.PointedInitiality»": [
+   "Quot.sound",
+   "propext"
+  ],
+  "Aleph.«0.0.2.0.1.OccurrenceSupport»": [
+   "Quot.sound",
+   "propext"
+  ],
+  "Aleph.«0.0.2.1.0.PrimitiveDifference»": [
+   "propext"
+  ],
+  "Aleph.«0.0.2.1.1.ZeroEquivalence»": [
+   "Quot.sound",
+   "propext"
+  ],
+  "Aleph.«0.0.2.1.2.ApartnessSchemaPrices»": [
+   "propext"
+  ],
+  "Aleph.«0.1.4.0.0.SeparationProgress»": [
+   "Quot.sound",
+   "propext"
+  ],
   "Computation.AuthorizationBoundary": [
    "Quot.sound",
    "propext"

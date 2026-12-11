@@ -1,7 +1,7 @@
 import FourStartingPoints
 import Ignition
 import UnaryDescent
-import PrimitivePassage
+import Aleph.«0.3.3.0.1.PassageReports»
 import EncounterPerformance
 
 /-!
@@ -16,31 +16,6 @@ namespace OmegaCodex.U1.GenesisReadings
 
 open Derivation PrimitivePassage DiffInterface
 open OmegaCodex.Cosmos.EncounterPerformance
-
-/-- The bits a reader with access to these columns gets at one position. -/
-def columnReading : List (List Nat) → Nat → List Bool
-  | [], _ => []
-  | c :: cs, i => decide (i ∈ c) :: columnReading cs i
-
-theorem reading_eq_iff (cols : List (List Nat)) (i j : Nat) :
-    columnReading cols i = columnReading cols j ↔
-      ∀ c ∈ cols, (i ∈ c ↔ j ∈ c) := by
-  induction cols with
-  | nil => simp [columnReading]
-  | cons c cs ih =>
-    have bit : decide (i ∈ c) = decide (j ∈ c) ↔ (i ∈ c ↔ j ∈ c) := by
-      by_cases hi : i ∈ c <;> by_cases hj : j ∈ c <;> simp [hi, hj]
-    simp only [columnReading, List.cons.injEq, List.forall_mem_cons, bit, ih]
-
-/-- This is the zero judgment used by the archived passage simulator. -/
-theorem zero_iff_reading (cols : List (List Nat)) (i j : Nat) :
-    zeroP cols i j = true ↔ columnReading cols i = columnReading cols j := by
-  induction cols with
-  | nil => simp [zeroP, sepP, columnReading]
-  | cons c cs ih =>
-    rw [zeroP_cons]
-    by_cases hi : i ∈ c <;> by_cases hj : j ∈ c <;>
-      simp [columnReading, sepCol, hi, hj, ih]
 
 /-- Only the data registered in the regime enter a compiled column. -/
 def contextColumn (r : Regime) (c : Ctx) : List Nat :=

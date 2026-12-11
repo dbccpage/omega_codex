@@ -77,7 +77,7 @@
       ]
     },
     {
-      "content_sha256": "c731fa63aa6da50d5aac8484afd19d7f04a110b6d0aaa2f3eb71d68d95ae41af",
+      "content_sha256": "ef9d8ef4c33321d1762ce64e1d9450e845aa34e8932c6a3c0f99c9af256e239b",
       "kind": "local_disk",
       "path": "fm/lean/AnomalonCosmos/U0/ObsDescentBridge.lean",
       "role": "secondary_lean_source"
@@ -88,13 +88,13 @@
       "role": "secondary_lean_source"
     },
     {
-      "content_sha256": "9136cfef4f3964373274aec6aa7b0a344e125bbfdddf0e3aecc069ac52f23bbc",
+      "content_sha256": "7568b8cc60ea9690f650eea97e4612bce979faf0d68abd87d15f1fb09a183634",
       "kind": "local_disk",
       "path": "fm/lean/AnomalonCosmos/U0/ObservationCompat.lean",
       "role": "secondary_lean_source"
     },
     {
-      "content_sha256": "a790329118df28dc62c35aa772ff738decce230d1a9345df050199fcc093eaef",
+      "content_sha256": "2a381fe57cda8744cb5e348c997d0c10ed458b7364c8c0781db04459aad75a42",
       "kind": "local_disk",
       "path": "fm/lean/Math/InformationTheory/StageRefinement.lean",
       "role": "secondary_lean_source"
@@ -337,7 +337,7 @@
     "N32",
     "N33"
   ],
-  "revision": 1,
+  "revision": 2,
   "schema_version": "2.0.0",
   "statement": "For K : Kernel α β, the supplied zero laws make ZeroRel K an equivalence. Two inputs project to the same class exactly when they are zero-related. The quotient is subsingleton exactly when all pairs are zero-related. A unary question factors uniquely exactly when it is constant on classes. At any supplied class, halted and identity step relations give different successor behavior.",
   "statement_sha256": "29a6e22be03620db6d72fa4a3cc15ed21b0e4506dd4b071ca27f5425ff3fcace",

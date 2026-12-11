@@ -18,8 +18,8 @@ roots = [
   "OccasionNameBinding",
   "PartnerNameWarrant",
   "PartnerOrbitCoverage",
-  "DifferenceVocabulary",
-  "PrimitiveVocabulary",
+  "Aleph.«0.0.2.2.0.DifferenceVocabulary»",
+  "Aleph.«0.0.2.2.1.PrimitiveVocabulary»",
   "ReaderCorpusReuse",
   "ReportReader",
   "TwoSidedCorrection",
@@ -42,27 +42,39 @@ roots = [
 
 [[lean_lib]]
 name = "U1Foundations"
-srcDir = "U1"
+srcDir = "AnomalonCosmos/U1"
 roots = [
-  "PrimDiff", "PrimitiveCore", "DerivationBasic", "DiffInterface", "RelationFoundations",
-  "ComputationDescent", "EncounterAlignment", "EncounterCollision", "PartialObservation", "ReciprocalHandoff",
-  "ContextReadings", "PassageReadings", "ColumnInstallation", "RosterPreparation", "ContextProgram",
-  "FourStartingPoints", "UnaryDescent",
+  "PrimDiff",
+  "PrimitiveCore",
+  "DerivationBasic",
+  "DiffInterface",
+  "RelationFoundations",
+  "EncounterAlignment",
+  "EncounterCollision",
+  "PartialObservation",
+  "ReciprocalHandoff",
+  "ContextReadings",
+  "PassageReadings",
+  "ColumnInstallation",
+  "RosterPreparation",
+  "ContextProgram",
+  "FourStartingPoints",
+  "UnaryDescent",
 ]
 
 [[lean_lib]]
 name = "GenesisFoundations"
-srcDir = "U1"
-roots = ["Eschaton", "GenesisReadings", "GenesisPassage", "GenesisRealization", "GenesisRoster", "U1Genesis"]
+srcDir = "AnomalonCosmos/U1"
+roots = ["RelationFoundations", "ContextReadings", "PassageReadings", "ColumnInstallation", "RosterPreparation", "ContextProgram"]
 
 [[lean_lib]]
 name = "GenesisPrototype"
-srcDir = "U1"
-roots = ["GenesisPrototype"]
+srcDir = "AnomalonCosmos/U1"
+roots = ["FourStartingPoints"]
 
 [[lean_lib]]
 name = "U1ContactChecks"
-srcDir = "U1"
+srcDir = "AnomalonCosmos/U1"
 roots = ["LocalContactWarrant", "ContactHandoff", "FixedCueResponse", "BypassContact"]
 
 [[lean_lib]]
@@ -92,7 +104,7 @@ roots = [
 [[lean_lib]]
 name = "QuantumPhysics"
 srcDir = "Sciences/Physics/Quantum"
-roots = ["GleasonRationalPlane"]
+roots = ["AmplitudeBridge", "ComponentQuantum", "GleasonRationalPlane"]
 
 [[lean_lib]]
 name = "GleasonSpheres"
@@ -117,6 +129,7 @@ defaultFacets = ["extraDep"]
 
 [[lean_lib]]
 name = "SpineReferenceModules"
+needs = ["ObserverBridgeConsumers"]
 roots = [
   "ActivationScore",
   "AdmissionReplay",
@@ -137,12 +150,11 @@ roots = [
   "AllowedCollarConcatenation",
   "AllowedCountableConcatenation",
   "AllowedPathRestriction",
-  "AmplitudeBridge",
-  "Apartness",
-  "ApartnessSchemaPrices",
+  "Aleph.«0.0.2.1.3.PositiveApartness»",
+  "Aleph.«0.0.2.1.2.ApartnessSchemaPrices»",
   "Attachment",
   "BasePathCodes",
-  "Beginning",
+  "Aleph.«0.0.2.0.1.OccurrenceSupport»",
   "BehavioralQuotient",
   "BilipschitzPathCost",
   "BlockOperators",
@@ -165,7 +177,6 @@ roots = [
   "BoxSubdivision",
   "Bridge",
   "CHSHNormAdmission",
-  "CarrierBridge",
   "CarrierDependentInterpretation",
   "CayleyMengerSchlafli",
   "CechContextCohomology",
@@ -195,7 +206,6 @@ roots = [
   "ComponentControl",
   "ComponentHolonomy",
   "ComponentLocalization",
-  "ComponentQuantum",
   "ComponentTopology",
   "Composing",
   "ConcatenatedIncidenceBounds",
@@ -326,9 +336,6 @@ roots = [
   "MeanVisits",
   "Mention",
   "MetricInducedReggeHolonomy",
-  "MinimalSeparation",
-  "Minimality",
-  "MinimalityF",
   "MirrorNonIdentification",
   "MixingClassification",
   "MomentLawBounds",
@@ -346,9 +353,9 @@ roots = [
   "NoSignallingCore",
   "NonabelianCurvatureShadow",
   "Nonseparation",
-  "Observation",
+  "AnomalonCosmos.U0.Observation",
   "ObservationIdentity",
-  "ObserverBridge",
+  "Aleph.«0.2.3.0.0.ObserverBridge»",
   "OccurrenceChartGluing",
   "OccurrenceCoverage",
   "OuterContours",
@@ -383,7 +390,7 @@ roots = [
   "PhysicalTimeLength",
   "PhysicalTimeSupport",
   "PointFiberConcentration",
-  "PointedInitiality",
+  "Aleph.«0.0.2.0.0.PointedInitiality»",
   "PointedOccurrence",
   "PointingExtraction",
   "PointingFloor",
@@ -402,9 +409,8 @@ roots = [
   "PreterminalVisits",
   "PrimitiveCats",
   "PrimitiveContact",
-  "PrimitiveDifference",
-  "PrimitivePassage",
-  "PrimitiveWitness",
+  "Aleph.«0.0.2.1.0.PrimitiveDifference»",
+  "AnomalonCosmos.U0.PrimitiveWitness",
   "PrincipalRealBeltrami",
   "PriorityInterpolation",
   "PriorityPointTrace",
@@ -523,11 +529,12 @@ roots = [
   "WitnessedIdentityGroupoid",
   "Witnesses",
   "Yardstick",
-  "ZeroEquivalence",
+  "Aleph.«0.0.2.1.1.ZeroEquivalence»",
 ]
 
 [[lean_lib]]
 name = "SourceWalk"
+needs = ["EschatonRelativeCompression"]
 roots = [
   "AutonomousStepping",
   "BoundaryCancellation",
@@ -547,7 +554,7 @@ roots = [
   "HistogramDescent",
   "Ignition",
   "InterpreterBoundary",
-  "InterpreterLimits",
+  "AnomalonCosmos.U0.InterpreterLimits",
   "IsoCollapse",
   "LGGRPrimitiveDifference",
   "LadderGeneral",
@@ -559,22 +566,19 @@ roots = [
   "ObserverInventory",
   "ObserverPairs",
   "ObserverPairsCompat",
-  "ObserverResolution",
+  "Aleph.«0.2.2.0.0.ObserverResolution»",
   "Pigeonhole",
   "PointedOccurrenceCompat",
-  "PrimitiveWitnessCompat",
   "Quot",
   "ReadingFClasses",
-  "RelativeCompression",
-  "RelativeCompressionCompat",
+  "AnomalonCosmos.U0.RelativeCompressionCompat",
   "RenamingStructure",
   "ReportCollisionCompat",
   "SeparationCapacity",
   "StageRefinement",
   "StageRefinementCompat",
   "StagingBridge",
-  "StagingCore",
-  "StagingRecovery",
+  "AnomalonCosmos.U1.«19L57G1».Core",
   "SupplyAndDemand",
   "TraceAlgebra",
   "TransitionAlphabet",
@@ -589,10 +593,17 @@ roots = [
 name = "SourceWalkShared"
 srcDir = "."
 roots = [
-  "OmegaCodex.Core",
+  "AnomalonCosmos.U0.ObsDescentBridge",
+  "AnomalonCosmos.U0.ObservationCompat",
+  "AnomalonCosmos.U0.PointedOccurrence",
+  "AnomalonCosmos.U0.PointedOccurrenceCompat",
+  "AnomalonCosmos.U0.PrimitiveWitnessCompat",
+  "AnomalonCosmos.PrimitiveDifference_sharedkernel_c90fbc22",
+  "AnomalonCosmos.U0.BoundaryWeights",
+  "AnomalonCosmos.U1.«19L57G1».Core",
   "OmegaCodex.HistogramDescent",
-  "OmegaCodexEschaton.Observation",
-  "OmegaCodexEschaton.PrimitiveWitness",
+  "AnomalonCosmos.U0.Observation",
+  "AnomalonCosmos.U0.PrimitiveWitness",
 ]
 
 [[lean_lib]]
@@ -608,6 +619,11 @@ roots = [
   "Computation.BinaryCoding",
   "Computation.BooleFromDifference",
   "Computation.CircuitCounting",
+  "Computation.CanonicalStartWord",
+  "Computation.KleeneArithmetic",
+  "Computation.KleeneDeciders",
+  "Computation.DiagonalHalting",
+  "WitnessedDifference.DiagonalFlip",
   "Computation.PolyTimeClasses",
   "Computation.RationalCircuitError",
   "Computation.ReachCertificate",
@@ -643,33 +659,47 @@ roots = ["AlgebraicTopology.Cohomology.Singular.Coefficients", "Probability.Enta
 name = "AnomalonCosmos"
 srcDir = "AnomalonCosmos"
 roots = [
+  "Research.Yardstick",
+  "Research.Presentations",
+  "Research.ApartFirst",
+  "Research.ApartnessFibres",
+  "Research.LocalDifference",
+  "Research.QuantumFork",
+  "Research.HalfExchangeExtension",
+  "Research.Reflective",
+  "Research.ReflectionBridges",
+  "Research.Rebuild",
+  "Research.OrientationPrice",
+  "OccurrenceLadder",
+  "ProfilePreorderAndGenerator",
+  "StagingRecovery",
+  "PrimitiveWitnessCompat",
+  "PrimitiveCats",
+  "WitnessedDifference.OneWayReading",
+  "WitnessedDifference.LeftTailMinimality",
+  "WitnessedDifference.LggrILocalQuotient",
+  "WitnessedDifference.EvaluatorGluingDefect",
+  "WitnessedDifference.LawfulDiagonal",
+  "WitnessedDifference.LggrICountGap",
+  "WitnessedDifference.LggrIMetricDefinitions",
+  "WitnessedDifference.Succession",
+  "OntologyBasic",
+  "OntologyPrimitiveBridge",
+  "FiniteConsequences",
+  "Sweeper",
+  "Imported.LegacyTopLevel.LGGR",
+  "Imported.LegacyTopLevel.LggrNonFactorization",
   "CosmosSpineChecks",
-  "Beginning",
-  "ZeroEquivalence",
   "ObsDescent",
-  "Minimality",
-  "MinimalSeparation",
-  "PrimitiveDifference",
-  "Apartness",
-  "ApartnessSchemaPrices",
   "NoOutside",
-  "PrimitivePassage",
-  "PrimitiveVocabulary",
   "ObservationIdentity",
   "WitnessedDifference.FirstThings",
-  "WitnessedDifference.Beginning",
   "WitnessedDifference.OccurrenceChartGluing",
   "WitnessedDifference.OccurrenceCoverage",
   "WitnessedDifference.ReceiptAdmission",
   "WitnessedDifference.ReceiptPartnerIncidence",
   "WitnessedDifference.NineReadings",
   "WitnessedDifference.GenesisConstruction",
-  "WitnessedDifference.ApartnessSchemaPrices",
-  "WitnessedDifference.BoundaryReceipt",
-  "WitnessedDifference.PointedInitiality",
-  "WitnessedDifference.ContextParityCertificates",
-  "WitnessedDifference.LocalCompatibility",
-  "WitnessedDifference.GenerativeHistoryCompression",
   "WitnessedDifference.EngineReasoningGates",
   "WitnessedDifference.SwarmClaimLedgerContract",
   "WitnessedDifference.SelfUpdateAdoptionGate",
@@ -683,6 +713,13 @@ roots = [
   "TheLibraryOfBabel.CosmosAssemblyGate",
   "TheLibraryOfBabel.GenesisDiscoveries",
   "TheLibraryOfBabel.aleph_001",
+  "WitnessedDifference.OmegaOneHandoff",
+  "Regime4Renaming",
+  "RuleCoverageBlindness",
+  "WitnessedDifference.IdentificationUndo",
+  "WitnessedDifference.TwoRelationChangeCost",
+  "WitnessedDifference.PairExcessCost",
+  "WitnessedDifference.WdpBatch4",
 ]
 
 [[lean_lib]]
@@ -700,7 +737,6 @@ roots = [
   "DiffInterface",
   "UnaryDescent",
   "RelationFoundations",
-  "ComputationDescent",
   "EncounterAlignment",
   "EncounterCollision",
   "PartialObservation",
@@ -711,12 +747,6 @@ roots = [
   "RosterPreparation",
   "ContextProgram",
   "FourStartingPoints",
-  "Eschaton",
-  "GenesisReadings",
-  "GenesisPassage",
-  "GenesisRealization",
-  "GenesisRoster",
-  "U1Genesis",
   "LocalContactWarrant",
   "ContactHandoff",
   "FixedCueResponse",
@@ -727,6 +757,7 @@ roots = [
 name = "AnomalonCosmos19L57G1"
 srcDir = "AnomalonCosmos/U1/19L57G1"
 roots = [
+  "Breaking",
   "Compression",
   "Inertia",
   "Erasure",
@@ -750,15 +781,20 @@ roots = [
 name = "AnomalonCosmosLoose"
 srcDir = "AnomalonCosmos/loose_files"
 roots = [
+  "WitnessedComparison",
+  "EmpiricalModel",
+  "EmpiricalRepair",
+  "LocalToGlobalConfluence",
+  "EdgeWithoutNodes",
+  "GeneralBoundaryCancellation",
+  "EncounterAttestation",
   "BoundaryReceipt",
-  "PointedInitiality",
   "ContextParityCertificates",
   "LocalCompatibility",
   "TorsorAndOperations",
   "MirrorNonIdentification",
   "IncidenceIdentity",
   "CorrectionOrigins",
-  "DifferenceVocabulary",
   "EncounterPerformance",
   "FixedReader",
   "ReaderCorpusReuse",
@@ -774,27 +810,76 @@ roots = [
 [[lean_lib]]
 name = "AnomalonCosmosArchive"
 srcDir = "Archive"
-roots = ["GenerativeHistoryCompression"]
+roots = ["BehavioralQuotient", "FiniteDistinction", "AdditiveTensorCompletion", "GenerativeHistoryCompression"]
 
 [[lean_lib]]
 name = "AnomalonCosmosStudies"
 srcDir = "Derivations/Studies"
-roots = ["AdmissionReplay", "InternalMetatheory"]
+roots = ["InterpreterVerdict", "AdmissionReplay", "InternalMetatheory", "AdmissionAcyclicity"]
 
 [[lean_lib]]
 name = "AnomalonCosmosReasoning"
 srcDir = "Derivations"
 roots = [
+  "GradeTwo.NativeModelBridge",
+  "GradeTwo.AgentTwo",
+  "GradeTwo.JsonReplay",
   "Reasoning.ClaimTerms",
   "Reasoning.ObservationIdentity",
   "Reasoning.ReportDescent",
   "Reasoning.WalkHolonomy",
+  "Reasoning.RegimeControls",
 ]
 
 [[lean_lib]]
 name = "AnomalonCosmosMathWD"
 srcDir = "Math"
 roots = [
+  "WitnessedDifference.ChoicePrinciplePrices",
+  "WitnessedDifference.ChshRepairFloor",
+  "WitnessedDifference.ExternalWitness",
+  "WitnessedDifference.MorphismClasses",
+  "WitnessedDifference.SignedGraphBalance",
+  "WitnessedDifference.TwonessSupply",
+  "WitnessedDifference.UnorderedPointing",
+  "BookedPhase.Kernel",
+  "Contextuality.ContextualModels",
+  "OmegaCodex.Presentation",
+  "OmegaCodex.ReadoutDescent",
+  "InformationTheory.ObserverPairs",
+  "InformationTheory.StageRefinement",
+  "InformationTheory.FactorDomains",
+  "Analysis.HarmonicResidualL1",
+  "Algebra.ConstructiveOrderedField",
+  "Algebra.ConstructiveRationalHost",
+  "Algebra.LocalGlobalObstruction",
+  "Computation.AuthorizationBoundary",
+  "Computation.BoundaryProjectionBridge",
+  "Computation.CountDerivLowerBounds",
+  "Computation.DifferencePatchAlgebra",
+  "Computation.FanoRetractionAndMatchgates",
+  "Computation.LocalReplacementObstructions",
+  "Computation.LocalTableau",
+  "Computation.ReplacementCostAndReversalBarrier",
+  "Computation.SATGraphGadgets",
+  "Computation.TagColouring",
+  "Computation.WitnessedDifferenceErasure",
+  "Logic.HornSoundnessTransfer",
+  "OmegaCodex.Recovery",
+  "WitnessedDifference.ActivationScore",
+  "WitnessedDifference.ClassicalCorner",
+  "WitnessedDifference.ComponentReports",
+  "WitnessedDifference.DaggerObserverPairing",
+  "WitnessedDifference.DropOneImports",
+  "WitnessedDifference.F2.IntervalDomain",
+  "WitnessedDifference.F2.MinimumPolynomial",
+  "WitnessedDifference.FiberMinimaxAcceptor",
+  "WitnessedDifference.FiniteHermitianization",
+  "WitnessedDifference.LocalCalculus",
+  "WitnessedDifference.PathAction",
+  "WitnessedDifference.PathSum",
+  "WitnessedDifference.ShadowPhaseBlindDescent",
+  "Imported.CoordinateWiseAdditivity.PrimitiveDifference",
   "WitnessedDifference.PointingFloor",
   "WitnessedDifference.LocatedCellPrices",
   "WitnessedDifference.PointingExtraction",
@@ -804,6 +889,8 @@ roots = [
   "WitnessedDifference.CechContextCohomology",
   "Probability.WalkHolonomy",
   "Reasoning.ReportClosure",
+  "WitnessedDifference.TseitinParity",
+  "WitnessedDifference.CancellationCertificate",
 ]
 
 [[lean_lib]]
@@ -832,3 +919,98 @@ roots = [
 name = "Aleph"
 srcDir = "."
 roots = ["Aleph"]
+
+[[lean_lib]]
+name = "EschatonRelativeCompression"
+srcDir = "Math"
+roots = ["InformationTheory.RelativeCompression"]
+
+[[lean_lib]]
+name = "ReportFiberDescent"
+srcDir = "Math/InformationTheory"
+
+[[lean_lib]]
+name = "ObserverBridgeConsumers"
+srcDir = "Archive"
+roots = ["CarrierBridge", "WTFATA"]
+
+# Verified finite integer models sharing the three-edge Aleph interpretation.
+[[lean_lib]]
+name = "AlephDualWitnessSources"
+srcDir = "Math"
+roots = ["ProjectionObstruction.DualWitness.DiscreteLinearSystem", "ProjectionObstruction.DualWitness.ZeroGap"]
+
+[[lean_lib]]
+name = "LpCochains"
+srcDir = "Math/Imported/L1ObstructionFramework"
+
+[[lean_lib]]
+name = "AlephCochainConsumerSources"
+srcDir = "Sciences/Physics/Quantum"
+roots = ["DerivationDagQMClosure"]
+
+[[lean_lib]]
+name = "AnomalonRelationEvidence"
+srcDir = "ProofChecks"
+roots = ["DerivationSources.Lggr.N11ArchivePapers.VolumeI.OmegaCensus", "Research.UnnamedStructure.C1.Mutants", "Research.UnnamedStructure.C2.Mutants", "Research.UnnamedStructure.C3.Mutants", "Research.UnnamedStructure.C4.Mutants", "Research.UnnamedStructure.C5.Mutants", "Research.UnnamedStructure.C6.Mutants", "Research.UnnamedStructure.C6.ReviewMutants", "WitnessedDifference.EnergySlopeExperiment", "WitnessedDifference.LggrIFiveTraceSource"]
+
+# Replay the four boundary laws in their shared original Lean 4.33 source edition.
+
+[[lean_lib]]
+name = "AnomalonBoundaryLaws"
+srcDir = "../../atlas/papers/008_proposal_fidelity_protocol/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4"
+roots = ["Derivation.Attachment", "Derivation.BoundaryCancellation", "Derivation.Compression", "Derivation.HigherStructure", "Derivation.LadderGeneral", "Derivation.PrimDiff", "Derivation.PrimitiveCore", "Derivation.PrimitivePassage", "Derivation.RenamingStructure", "Derivation.TraceAlgebra", "Derivation.TransitionAlphabet", "Derivation.WeightProfile"]
+
+[[lean_lib]]
+name = "PassageClassifierReadouts"
+srcDir = "Tfqm"
+roots = ["PointedObstructionClassifier", "WorldPresentation", "WorldLiftExhaustion"]
+
+[[lean_lib]]
+name = "GradeTwoTreeSources"
+srcDir = "Math/CategoryTheory"
+roots = ["PlanarTree", "SlotSelection", "ExplicitInputAction", "ExplicitGraftLaws", "SymmetricGateQuotient"]
+
+[[lean_lib]]
+name = "GradeTwoGateSource"
+srcDir = "Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4/ResearchPrograms/Woland"
+roots = ["GateIdeal"]
+
+[[lean_lib]]
+name = "GradeTwoPacketSource"
+srcDir = "Derivations/Studies/Integration/RecoveredSources/ExternalSources/Anomalon/Lean4"
+roots = ["SLevel"]
+
+[[lean_lib]]
+name = "PrimitiveRepairReadoutChecks"
+srcDir = "ProofChecks"
+roots = ["DerivationSources.Integration.Agent4SourceReadouts.Legacy.SourceChecks"]
+
+[[lean_lib]]
+name = "UnaryGrammarOwner"
+roots = ["Archive.GrammarDepthCeiling"]
+
+[[lean_lib]]
+name = "EschatonInterpreterSources"
+srcDir = "../../atlas/papers/008_proposal_fidelity_protocol/pfp/011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g12/original/lean4"
+roots = [
+  "Derivation.Basic",
+  "Derivation.Bridge",
+  "Derivation.CapacityBound",
+  "Derivation.Completion",
+  "Derivation.Constitution",
+  "Derivation.ControllerCategory",
+  "Derivation.Erasure",
+  "Derivation.G1Class",
+  "Derivation.Generator",
+  "Derivation.Inertia",
+  "Derivation.Initiality",
+  "Derivation.InterpreterBoundary",
+  "Derivation.LocalStrategy",
+  "Derivation.NoOutside",
+  "Derivation.Pigeonhole",
+  "Derivation.Refusal",
+  "Derivation.RefusalFrontier",
+  "Derivation.Represented",
+  "Derivation.SeparationCapacity",
+]

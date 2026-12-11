@@ -1,4 +1,4 @@
-import WitnessedDifference.ApartnessSchemaPrices
+import Aleph.«0.0.2.1.2.ApartnessSchemaPrices»
 
 /-!
 # NineReadings: nine readings of one primitive difference, implication matrix

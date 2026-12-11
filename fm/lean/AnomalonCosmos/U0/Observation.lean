@@ -1,4 +1,4 @@
-import ZeroEquivalence
+import Aleph.«0.0.2.1.1.ZeroEquivalence»
 
 /-! Observer primitives for the Eschaton lessons. The observer supplies the
 comparison, the meaning of zero and three laws. Unary descent specializes
@@ -22,6 +22,17 @@ def ZeroRel (O : Observer X R) (x y : X) : Prop := O.Zero (O.delta x y)
 def obsSetoid (O : Observer X R) : Setoid X where
   r := ZeroRel O
   iseqv := ⟨O.zero_refl, fun h => O.zero_symm h, fun h k => O.zero_trans h k⟩
+
+/-- The observer keeps the full comparison readout when interpreted as a law-bearing kernel. -/
+def Observer.toKernel (O : Observer X R) : OmegaCodex.ZeroEquivalence.Kernel X R where
+  δ := O.delta
+  Zero := O.Zero
+  zero_refl := O.zero_refl
+  zero_symm _ _ := O.zero_symm
+  zero_trans _ _ _ := O.zero_trans
+
+theorem obsSetoid_eq_zeroSetoid (O : Observer X R) :
+    obsSetoid O = OmegaCodex.ZeroEquivalence.zeroSetoid O.toKernel := rfl
 
 def ObsQuotient (O : Observer X R) := Quotient (obsSetoid O)
 

@@ -1,0 +1,212 @@
+{
+  "verified": true,
+  "source": "lean4/AdmissionReplay.lean",
+  "source_sha256": "998618ed79ae8ae67bd50799014adfe58a82f6346361294df99406b1c19f2ae7",
+  "direct_imports": {
+    "fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean": "29f08a9429ac9a3a5563d53665478e0c9604f32c6ae55f2888b9cce37feff6eb",
+    "lean4/WitnessedDifference/GenesisConstruction.lean": "7fdb300b1a537d2a46940340b9f1023f5cd5f654f162b933d2981026d889990d"
+  },
+  "import_closure": {
+    "fm/lean/Aleph/0.0.0.0.0.Mark.lean": "ff5a80f3c7661f23b8888a70447eaf69566ca13f51824971faaf97f15a126097",
+    "fm/lean/Aleph/0.0.0.0.1.Relation.lean": "fc3c515070efda4459440ef450878f7ae1733b37c5a2692fe6f1430b3e184967",
+    "fm/lean/Aleph/0.0.0.0.2.Reports.lean": "f7758acc637a651225690575617b5d30ef0f901a035c451ca69c87a930ffd04c",
+    "fm/lean/Aleph/0.0.0.0.3.Obstruction.lean": "276c44c77b782973f23166c9373fef3d76c535fd90807eeb79f75d3473218104",
+    "fm/lean/Aleph/0.0.1.1.0.BooleanDifference.lean": "ad1d943bd92c070b7b77928837f59d40b24e94ad64d8e1981524c49f382cef4b",
+    "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean": "ccb04159351e1bf5debcd6d94ce21303bce6288abcbceec1f30ece029acfd4b3",
+    "fm/lean/Aleph/0.0.2.1.1.ZeroEquivalence.lean": "43e283dc07d1a8d03934305d0a1f241b3b4f8e7db8f7a72c1dd5da5b33dc2acb",
+    "fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean": "29f08a9429ac9a3a5563d53665478e0c9604f32c6ae55f2888b9cce37feff6eb",
+    "fm/lean/Aleph/0.2.1.0.0.Collision.lean": "d98f7bcf6c625217fe93b1d5ee9bb61febf9a86225b0c677ce94b73bb3d38436",
+    "fm/lean/Archive/GenerativeHistoryCompression.lean": "abab9706505ac69a71fb69d6b5155d9ae6a4df0e686935a329aa1e9b086e0d21",
+    "lean4/MirrorNonIdentification.lean": "24f7d68e8c67608d95274044f7c3038daf0bd4ad91eb9f97fbebb8ed3030387c",
+    "lean4/TorsorAndOperations.lean": "5f0d2561796e9efee71f2db48af156d39c12065502172f42e027b607aa071138",
+    "lean4/WitnessedDifference/GenesisConstruction.lean": "7fdb300b1a537d2a46940340b9f1023f5cd5f654f162b933d2981026d889990d"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 51,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "replay_eq_applyDelta": [
+      "propext"
+    ],
+    "accepted_iff_history": [
+      "propext"
+    ],
+    "history_endpoint": [
+      "propext"
+    ],
+    "refusal_iff_no_history": [
+      "propext"
+    ],
+    "composed_events": [
+      "propext"
+    ],
+    "composed_cost": [
+      "propext"
+    ],
+    "endpoint_question": [
+      "propext"
+    ],
+    "history_keeps_separation": [
+      "propext"
+    ],
+    "move_step_commutes": [
+      "propext"
+    ],
+    "presented_moves_replay": [
+      "propext",
+      "Quot.sound"
+    ],
+    "literal_prefix_replay": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rooted_accepted_history": [
+      "propext",
+      "Quot.sound"
+    ],
+    "rooted_refusal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "supply_empty": [
+      "propext"
+    ],
+    "datum_changes_empty": [
+      "propext"
+    ],
+    "data_prefix_replay": [
+      "propext"
+    ],
+    "reading_initializations": [],
+    "unary_endpoints": [
+      "propext"
+    ],
+    "unary_separations": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unary_prices": [
+      "propext"
+    ],
+    "invalid_order_refuses": [
+      "propext"
+    ],
+    "malformed_refuses": [
+      "propext"
+    ],
+    "same_endpoint_different_occurrences": [
+      "propext"
+    ],
+    "accepted_idle_not_refusal": [
+      "propext"
+    ],
+    "fresh_response_has_history": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mul_div_cancel_pos": [
+      "propext"
+    ],
+    "le_mul_iff_pos_right": [
+      "propext"
+    ],
+    "mul_pred_eq_mul_sub": [
+      "propext"
+    ],
+    "mul_sub_div_pos": [
+      "propext"
+    ],
+    "decide_le_mul_eq_decide_pos": [
+      "propext"
+    ],
+    "multi_ledger_scaled_budget_arithmetic": [
+      "propext"
+    ],
+    "step_multi_ledger_wdp_world_admit_commutes_of_funded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_multi_ledger_wdp_world_require_commutes_of_funded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_multi_ledger_wdp_world_non_aux_events_commute": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multi_ledger_resolves_interleaved_embezzlement_trace": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multi_ledger_prevents_intra_auxiliary_cross_subsidization": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multi_ledger_residual_boundaries_cEv_zero_and_underfunded": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multi_locus_co_membership_collapses_pair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mem_decide_eq_of_all_singleton_sepB_false": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sepB_multi_locus_false_of_all_singletons_false": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sepB_cons_of_ne": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sepB_multi_locus_implies_exists_singleton_sepB": [
+      "propext",
+      "Quot.sound"
+    ],
+    "increaseB_false_of_constituent_singletons_present": [
+      "propext",
+      "Quot.sound"
+    ],
+    "multi_locus_mark_refinement_protocol_and_obstruction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "proj_replenish_aux_pools_invariant": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_admitTok_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_require_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_refuse_budget": [
+      "propext",
+      "Quot.sound"
+    ],
+    "step_replenished_multi_ledger_commutes_all_events": [
+      "propext",
+      "Quot.sound"
+    ],
+    "replay_replenished_multi_ledger_commutes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unreplenished_aux_pools_monotone_and_exhaustion_boundary": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "93d8c1d1b9140400c993cc231dc0cbb8d44bf6e30bfe87fab9e9cd5b11cbf101"
+}

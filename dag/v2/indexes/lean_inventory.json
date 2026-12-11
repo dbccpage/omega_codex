@@ -51,10 +51,11 @@
       "Quot.sound",
       "propext"
     ],
-    "module": "MinimalSeparation",
-    "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/minimal_separation_verification.json",
-    "source": "fm/lean/AnomalonCosmos/MinimalSeparation.lean",
-    "theorems_checked": 65
+    "module": "Aleph.«0.1.4.0.0.SeparationProgress»",
+    "receipt": "dag/derivations/integration/verification/aleph_wave2/separation_progress.json",
+    "scoped_project": true,
+    "source": "fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean",
+    "theorems_checked": 72
   },
   {
     "allowed_axioms": [
@@ -82,7 +83,8 @@
       "propext"
     ],
     "module": "InternalMetatheory",
-    "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/internal_metatheory_verification.json",
+    "receipt": "dag/derivations/integration/verification/aleph_wave2/internal_metatheory.json",
+    "scoped_project": true,
     "source": "fm/lean/Derivations/Studies/InternalMetatheory.lean",
     "theorems_checked": 35
   },
@@ -121,7 +123,11 @@
       "propext"
     ],
     "module": "AdmissionReplay",
-    "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/admission_replay_verification.json",
+    "receipt": "dag/derivations/integration/verification/aleph_wave2/admission_replay.json",
+    "scoped_import_sources": {
+      "GenerativeHistoryCompression": "fm/lean/Archive/GenerativeHistoryCompression.lean"
+    },
+    "scoped_project": true,
     "source": "fm/lean/Derivations/Studies/AdmissionReplay.lean",
     "theorems_checked": 51
   },
@@ -1666,7 +1672,8 @@
       "propext"
     ],
     "module": "AdmissionAcyclicity",
-    "receipt": "dag/derivations/08_succession/evidence/lean_receipts/admission_acyclicity_verification.json",
+    "receipt": "dag/derivations/integration/verification/aleph_wave2/admission_acyclicity.json",
+    "scoped_project": true,
     "source": "fm/lean/Derivations/Studies/AdmissionAcyclicity.lean",
     "theorems_checked": 12
   },
@@ -1802,7 +1809,8 @@
       "propext"
     ],
     "module": "RuleCoverageBlindness",
-    "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/rule_coverage_blindness_verification.json",
+    "receipt": "dag/derivations/integration/verification/aleph_wave2/rule_coverage_blindness.json",
+    "scoped_project": true,
     "source": "fm/lean/AnomalonCosmos/RuleCoverageBlindness.lean",
     "theorems_checked": 19
   },
@@ -1812,7 +1820,8 @@
       "propext"
     ],
     "module": "Regime4Renaming",
-    "receipt": "dag/derivations/integration/evidence/lean_receipts/regime4_renaming_verification.json",
+    "receipt": "dag/derivations/integration/verification/aleph_wave2/regime4_renaming.json",
+    "scoped_project": true,
     "source": "fm/lean/AnomalonCosmos/Regime4Renaming.lean",
     "theorems_checked": 63
   },
@@ -8619,7 +8628,11 @@
       "propext"
     ],
     "module": "Reasoning.RegimeControls",
-    "receipt": "dag/derivations/integration/agent2_grade_one_remaining/RegimeControls.replay-2026-11-24.json",
+    "receipt": "dag/derivations/integration/verification/aleph_wave2/regime_controls.json",
+    "scoped_import_sources": {
+      "GenerativeHistoryCompression": "fm/lean/Archive/GenerativeHistoryCompression.lean",
+      "WitnessedDifference.Core": "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean"
+    },
     "scoped_project": true,
     "source": "fm/lean/Derivations/Reasoning/RegimeControls.lean",
     "theorems_checked": 8
@@ -8673,10 +8686,10 @@
       "Quot.sound",
       "propext"
     ],
-    "module": "Reasoning.ObserverResolution",
-    "receipt": "dag/derivations/integration/agent2_grade_one_remaining/ObserverResolution.json",
-    "source": "fm/lean/AnomalonCosmos/ObserverResolution.lean",
-    "standalone": true,
+    "module": "Aleph.«0.2.2.0.0.ObserverResolution»",
+    "receipt": "dag/derivations/integration/verification/aleph_wave2/observer_resolution/reasoning_observer_resolution.json",
+    "scoped_project": true,
+    "source": "fm/lean/Aleph/0.2.2.0.0.ObserverResolution.lean",
     "theorems_checked": 55
   },
   {

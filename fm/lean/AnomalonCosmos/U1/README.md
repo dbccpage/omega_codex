@@ -31,9 +31,8 @@ From the repository root, `lake -d fm/lean build GenesisFoundations` prepares bo
 | Source | Subject |
 | --- | --- |
 | [RelationFoundations](RelationFoundations.lean) | The maintained Genesis entry point |
-| [PartialObservation](PartialObservation.lean) | Partial observations and their readout |
+| [PartialObservation](PartialObservation.lean) | Partial readouts, conflicting requirements and computation descent |
 | [EncounterCollision](EncounterCollision.lean) | A collision at an encounter |
-| [ComputationDescent](ComputationDescent.lean) | When a computation survives the chosen report |
 | [ReciprocalHandoff](ReciprocalHandoff.lean) | Terms for handing an answer between parties |
 | [EncounterAlignment](EncounterAlignment.lean) | Matching the parties’ local encounter records |
 

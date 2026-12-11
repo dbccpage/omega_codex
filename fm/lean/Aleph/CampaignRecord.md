@@ -30,6 +30,32 @@ The three analytic host records now specialize the single role-indexed `Aleph.Tw
 
 The class ledger uses deduplicated need labels for its sharper bound. The existing finite-practice computation recovers the five corresponding fields of all three historic practice receipts. In the one-feature pool stream, execution finds three refusals, **two distinct retained residual pairs**, one resolved mistake, and four remaining ordered collisions. The literal historical tuple has a different residual count. The global verdict on the supplied three-edge integer cycle is true exactly when the cochain is exact.
 
+## Native semantic migration
+
+The new owners operate on finite reports, ordered histories, four-constructor extension syntax and integer cochains. This migration starts from the [comparison and receipt review](https://github.com/dbccpage/omega_codex/pull/1193). At its first native integration checkpoint, 47 of the 699 original Anomalon sources have been retired and 652 remain. The 47 comprise 20 semantic merges, seven moves, three duplicate sources and 17 wrappers. The ledger records the source blob, current owner and next obligation for each baseline file. Pending rows have an inventory entry and still require semantic review.
+
+| Family | Checked result | Scope and control |
+| --- | --- | --- |
+| Relations | 587 distinct compiler declarations, including private/generated names, resolve at the new owners. Lean compared all 550 expressions with bodies, the types of all 587, axiom sets and instance priorities. | The shared Beginning blob appeared at two paths. Eight substantive old files had 2,360 lines and their 24-file transitive source closure had 7,104. The revised owners have 2,365 lines and the 29-file closure has 8,002, including the added laws and controls. [Contract translations](../verification/aleph_relation_contracts.tsv) |
+| Original minimum | An actual two-item L extension and an anchored F extension attain the item minimum of 2 and lexicographic minimum of (2, 1) over the full language, including newRuleAll. | Infinitely many arities tie at item cost two. RT-09 retains the re-collapse of an unrequested distinction after a valid repair. RT-01 retains the zero price of extra unary terms under arity-only cost. [Original grammar interpretation](0.1.3.1.0.GrammarMinimum.lean) |
+| Report and practice | On a fixed ordered enumeration the first-occurrence word has exactly the original equality kernel, is invariant under equal kernels and is idempotent under re-embedding. The five-question learner stream retains two distinct residuals and four active ordered collisions. | An independent implementation replayed 9,331 inputs, including 8,832 inconsistent tables. The old four-residual pool total is recovered only after appending the full pair census. [Finite report normal form](0.2.2.0.1.FiniteReportNormalForm.lean) · [Practice receipts](0.3.3.1.1.PracticeReceipts.lean) |
+| Passage and diagnostics | An accepted indexed operation derives a real target, preserves the specified observations, and discharges its designated pair. Among nine previous classifier files, 425 of 438 elaborated types carry across the name map and 13 have explicit original-domain instantiations. | The initial reachable obstruction is directed. A forged diagonal obstruction is possible in a raw state. An operation can discharge one registered pair while another remains active. [Classifier crosswalk](../verification/repair-contracts.json) |
+| Restricted cochains | The two-vertex integer coboundary embeds into the three-edge cycle with vertices 0 and 2 identified. The dual certificate gives a lower bound and two attaining root-fixed gauges leave different residuals. | Multiplying integers by the same positive factor is injective. The stored objective pair alone certifies its gap. The constructive comparison with every competing gauge uses the actual finite minimization certificate. [Integer objectives](0.4.1.0.1.ObjectiveGap.lean) |
+| Bounded syntax | The evaluator returns a reachable halted word for the supplied machine and budget. Finite evidence for the eight Kleene constructors validates a particular input/output pair. | A timeout leaves existence of a later result open. The six separate finite controller/strategy theorems keep their source profile. [Bounded evaluator](0.8.4.0.0.BoundedMachineEvaluation.lean) · [Kleene certificates](0.8.4.0.1.KleeneEvaluationCertificates.lean) |
+
+The three old indexed host types and their 60 generated declarations specialize the role-indexed host. The independent reduction checks covered every projection and its recursor on a constructor at arbitrary role. Historical receipt keys denote the original edition. Live verification re-elaborates the current owner and checks registered theorem names, exact source paths, imports and transitive digests. Lean 4.33.0 checks the main package. The separately configured Init-only Math clients have also been compiled with their native Lean 4.34.1.
+
+From `fm/lean` the reproducible native checks include the following commands.
+
+```sh
+lake build Aleph +CosmosSpineChecks
+lake lean nf/NormalFormsCore.lean
+lake lean ProofChecks/Reasoning/GradeOne/CochainArithmetic.lean
+lake lean Derivations/Reasoning/GradeOne/ConstructiveBounds.lean
+lake env lean verification/RepairContracts.lean | python3 verification/check_repair_contracts.py
+lake env lean --run verification/ExportPassageCases.lean | python3 verification/check_passage_replays.py
+```
+
 ## Historical Wave 1 handoff
 
 The following records the published Wave 1 slice and its implementation session.

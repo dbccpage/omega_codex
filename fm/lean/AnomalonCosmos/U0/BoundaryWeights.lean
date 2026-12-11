@@ -2,9 +2,9 @@ import Derivation.BoundaryCancellation
 import Derivation.RenamingStructure
 import Derivation.WeightProfile
 import Derivation.TraceAlgebra
-import OmegaCodex.Core
-import WitnessedDifference.GeneralBoundaryCancellation
-import WitnessedDifference.HarmonicResidualL1
+import AnomalonCosmos.U1.«19L57G1».Core
+import GeneralBoundaryCancellation
+import Analysis.HarmonicResidualL1
 
 namespace OmegaCodexEschaton.BoundaryWeights
 open OmegaCodex.Core

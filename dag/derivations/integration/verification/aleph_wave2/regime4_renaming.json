@@ -1,0 +1,265 @@
+{
+  "verified": true,
+  "source": "lean4/Regime4Renaming.lean",
+  "source_sha256": "278ab236279292465bb2024fc06e34142a1bd89586e978ee68f6b9a3a5fbd4aa",
+  "direct_imports": {
+    "fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean": "29f08a9429ac9a3a5563d53665478e0c9604f32c6ae55f2888b9cce37feff6eb"
+  },
+  "import_closure": {
+    "fm/lean/Aleph/0.0.0.0.0.Mark.lean": "ff5a80f3c7661f23b8888a70447eaf69566ca13f51824971faaf97f15a126097",
+    "fm/lean/Aleph/0.0.0.0.1.Relation.lean": "fc3c515070efda4459440ef450878f7ae1733b37c5a2692fe6f1430b3e184967",
+    "fm/lean/Aleph/0.0.0.0.2.Reports.lean": "f7758acc637a651225690575617b5d30ef0f901a035c451ca69c87a930ffd04c",
+    "fm/lean/Aleph/0.0.0.0.3.Obstruction.lean": "276c44c77b782973f23166c9373fef3d76c535fd90807eeb79f75d3473218104",
+    "fm/lean/Aleph/0.0.1.1.0.BooleanDifference.lean": "ad1d943bd92c070b7b77928837f59d40b24e94ad64d8e1981524c49f382cef4b",
+    "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean": "ccb04159351e1bf5debcd6d94ce21303bce6288abcbceec1f30ece029acfd4b3",
+    "fm/lean/Aleph/0.0.2.1.1.ZeroEquivalence.lean": "43e283dc07d1a8d03934305d0a1f241b3b4f8e7db8f7a72c1dd5da5b33dc2acb",
+    "fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean": "29f08a9429ac9a3a5563d53665478e0c9604f32c6ae55f2888b9cce37feff6eb",
+    "fm/lean/Aleph/0.2.1.0.0.Collision.lean": "d98f7bcf6c625217fe93b1d5ee9bb61febf9a86225b0c677ce94b73bb3d38436",
+    "lean4/MirrorNonIdentification.lean": "24f7d68e8c67608d95274044f7c3038daf0bd4ad91eb9f97fbebb8ed3030387c",
+    "lean4/TorsorAndOperations.lean": "5f0d2561796e9efee71f2db48af156d39c12065502172f42e027b607aa071138"
+  },
+  "toolchain": "leanprover/lean4:v4.33.0",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "theorems_checked": 63,
+  "allowed_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "dependencies": {
+    "sortPair4_ordered": [
+      "propext",
+      "Quot.sound"
+    ],
+    "sortPair4_swap": [
+      "propext"
+    ],
+    "sortPair4_comp": [
+      "propext"
+    ],
+    "sortPair4_of_le": [
+      "propext"
+    ],
+    "plug4_iso4Cmap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wfCtx4_iso4Cmap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "plug4_args_lt": [
+      "propext",
+      "Quot.sound"
+    ],
+    "derivable4_iso4Imap": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collapsed4_iso4Fwd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "separable4_iff_not_collapsed4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collapsed4_symm": [
+      "propext"
+    ],
+    "separable4_symm": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collapsed4_iso4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "separable4_iso4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Ren4.f_inj": [],
+    "list_map_inj4": [
+      "propext"
+    ],
+    "mapInst4_inj": [
+      "propext"
+    ],
+    "plug4_mapCtx4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "derivable4_mapData": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wfCtx4_mapData": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mapCtx4_f_g": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collapsed4_mapData": [
+      "propext",
+      "Quot.sound"
+    ],
+    "separable4_mapData": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collapsedCount4_mapData": [
+      "propext",
+      "Quot.sound"
+    ],
+    "permForms4_length": [
+      "propext",
+      "Quot.sound"
+    ],
+    "permForms4_getD": [
+      "propext"
+    ],
+    "mapInstForm4_inj": [
+      "propext"
+    ],
+    "derivable4_renameForms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "wfCtx4_renameForms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mapCtxForm4_f_g": [
+      "propext"
+    ],
+    "collapsed4_renameForms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "separable4_renameForms": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collapsed4_relabel4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "separable4_relabel4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "padF4_lt": [
+      "propext"
+    ],
+    "padF4_ge": [
+      "propext"
+    ],
+    "padF4_lt_iff": [
+      "propext"
+    ],
+    "mapItem4_inv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "insertNew4_map": [
+      "propext",
+      "Quot.sound"
+    ],
+    "applyItem4_mapData": [
+      "propext",
+      "Quot.sound"
+    ],
+    "applyItem4_data_le": [
+      "propext"
+    ],
+    "applyDelta4_cons": [
+      "propext"
+    ],
+    "applyDelta4_data_le": [
+      "propext"
+    ],
+    "applyDelta4_mapData": [
+      "propext",
+      "Quot.sound"
+    ],
+    "respondStep4_validResponse4": [
+      "propext"
+    ],
+    "separable4_sortPair4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "respondStep4_rename_fwd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "respondStep4_image_total": [
+      "propext",
+      "Quot.sound"
+    ],
+    "mapData4_pad_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "respondStep4_rename_fwd_wf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iso4_reqs_fwd_ordered": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iso4_reqs_bwd_ordered": [
+      "propext",
+      "Quot.sound"
+    ],
+    "unordered_reqs_no_self_iso4": [
+      "propext",
+      "Quot.sound"
+    ],
+    "relabel4Iso_needs_ordered": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collapse_transport_without_ordered_reqs": [
+      "propext",
+      "Quot.sound"
+    ],
+    "non_injective_does_not_transport": [
+      "propext",
+      "Quot.sound"
+    ],
+    "least_pair_selection_not_congruent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iso4_transport_example": [
+      "propext",
+      "Quot.sound"
+    ],
+    "iso4_symm_trans_example": [
+      "propext",
+      "Quot.sound"
+    ],
+    "respondStep4_example": [
+      "propext",
+      "Quot.sound"
+    ],
+    "respondStep4_rename_example": [
+      "propext",
+      "Quot.sound"
+    ],
+    "image_total_iff_fails": [
+      "propext",
+      "Quot.sound"
+    ],
+    "collapsed4_iso4_bound_needed": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "scope": "Lean core module and theorem dependency census; no legacy project build, physical execution, or global minimality claim.",
+  "scoped_lakefile_sha256": "93d8c1d1b9140400c993cc231dc0cbb8d44bf6e30bfe87fab9e9cd5b11cbf101"
+}

@@ -65,7 +65,7 @@ theorem oriented_edge_does_not_cover :
     OmegaCodex.PrimitiveDifference.Irrefl r ∧ r 0 1 ∧ (0 : Fin 3) ≠ 1 ∧
       (¬ r 1 0) ∧ (2 : Fin 3) ≠ 0 ∧ (2 : Fin 3) ≠ 1 ∧
       ¬ FirstThings.TwoPointCarrier (Fin 3) := by
-  unfold OmegaCodex.PrimitiveDifference.Irrefl FirstThings.TwoPointCarrier
+  unfold OmegaCodex.PrimitiveDifference.Irrefl Aleph.Relation.Irrefl FirstThings.TwoPointCarrier
   decide
 
 /-- A per-occupant partial report is present, with just one defined occupant

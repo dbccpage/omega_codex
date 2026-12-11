@@ -1,4 +1,4 @@
-import WitnessedDifference.ContextParityCertificates
+import ContextParityCertificates
 
 /-!
 # Tseitin handshake parity: odd total charge is infeasible on any edge list

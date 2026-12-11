@@ -1,5 +1,5 @@
-import Derivation.ObsDescent
-import ZeroEquivalence
+import ObsDescent
+import Aleph.«0.0.2.1.1.ZeroEquivalence»
 
 /-! Unary descent for the frozen observer, using the maintained arbitrary-setoid theorem.
 The adapter only repackages the observer fields. The factorization proofs use its original setoid. -/

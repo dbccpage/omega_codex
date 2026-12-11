@@ -1,5 +1,5 @@
 import WitnessedDifference.LggrICountGap
-import ZeroEquivalence
+import Aleph.«0.0.2.1.1.ZeroEquivalence»
 
 /-! Exact E4 source kernel/proofs and an invertible adapter to current Omega. -/
 namespace WitnessedDifference.LggrILocalQuotient

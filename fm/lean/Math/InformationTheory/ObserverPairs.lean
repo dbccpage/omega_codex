@@ -1,4 +1,4 @@
-import OmegaCodexEschaton.Observation
+import AnomalonCosmos.U0.Observation
 
 /-! Which observations survive changes of representative in one or both inputs? -/
 set_option autoImplicit false

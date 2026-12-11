@@ -1,5 +1,5 @@
 import TorsorAndOperations
-import MinimalSeparation
+import Aleph.«0.1.4.0.0.SeparationProgress»
 import RetentionAndRefusal
 
 /-!

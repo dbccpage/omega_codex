@@ -128,6 +128,13 @@ fn test_allowed_set_is_gate_policy() {
     let expected: BTreeSet<String> = ["propext", "Quot.sound"].iter().map(|s| s.to_string()).collect();
     assert_eq!(allowed(), expected);
     assert!(m::allowed_in("{\"modules\": []}", m::GATE_MODULE).is_err());
+    let historical = serde_json::json!({"modules": [{"module": "MinimalSeparation", "allowed_axioms": ["propext"]}]});
+    assert_eq!(m::allowed_in(&historical.to_string(), m::GATE_MODULE).unwrap(), BTreeSet::from(["propext".to_owned()]));
+    let with_both = serde_json::json!({"modules": [
+        {"module": "MinimalSeparation", "allowed_axioms": ["propext"]},
+        {"module": m::GATE_MODULE, "allowed_axioms": ["Quot.sound"]}
+    ]});
+    assert_eq!(m::allowed_in(&with_both.to_string(), m::GATE_MODULE).unwrap(), BTreeSet::from(["Quot.sound".to_owned()]));
 }
 
 #[test]
@@ -177,7 +184,7 @@ fn test_control_sources() {
     assert_eq!(controls.iter().filter(|c| c.expected.is_none()).count(), 1);
     assert!(m::PREAMBLE.contains("import Lean\n"));
     assert!(!m::gate_preamble().contains("import Lean"));
-    assert!(m::gate_preamble().starts_with("import MinimalSeparation\nopen "));
+    assert!(m::gate_preamble().starts_with(&format!("import {}\nopen ", m::GATE_MODULE)));
     assert!(m::GUARD.contains(&format!("getConstInfo ``{}\n", m::ANCHOR)));
     assert!(m::GUARD.contains(&format!("(\"{}\" ++ \"\\t\" ++", m::MARKER.trim())));
     assert_eq!(m::REFUSAL_CODES.len(), 8);
@@ -379,7 +386,7 @@ fn test_build_missing_report_and_exit_code() {
     let out = Command::new(check_exe()).env("OMEGA_CODEX_ROOT", empty.path()).output().unwrap();
     assert_eq!(out.status.code(), Some(1));
     let stdout = String::from_utf8(out.stdout).unwrap().replace("\r\n", "\n");
-    let expected = "{\n \"controls\": [],\n \"gate_accepts\": [],\n \"kernel_controls_refused\": 0,\n \"label\": \"OPERATIONAL\",\n \"refusal_codes\": [\n  \"BUILD_MISSING\"\n ],\n \"refusals\": [\n  {\n   \"code\": \"BUILD_MISSING\",\n   \"module\": \"MinimalSeparation\"\n  }\n ],\n \"refused_by_gate\": [],\n \"refused_by_script_only\": []\n}\nREFUSED\n";
+    let expected = "{\n \"controls\": [],\n \"gate_accepts\": [],\n \"kernel_controls_refused\": 0,\n \"label\": \"OPERATIONAL\",\n \"refusal_codes\": [\n  \"BUILD_MISSING\"\n ],\n \"refusals\": [\n  {\n   \"code\": \"BUILD_MISSING\",\n   \"module\": \"Aleph.\\u00ab0.1.4.0.0.SeparationProgress\\u00bb\"\n  }\n ],\n \"refused_by_gate\": [],\n \"refused_by_script_only\": []\n}\nREFUSED\n";
     assert_eq!(stdout, expected);
 }
 

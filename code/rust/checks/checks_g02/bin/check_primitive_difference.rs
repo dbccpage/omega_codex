@@ -7,7 +7,7 @@
 //! receipt of the module (or with PATH) first. Exit codes: 0 success, 1 a failed build,
 //! census or comparison, 2 a usage error.
 
-use checks_g02::lean_checker::{check, modules, verify_receipt};
+use checks_g02::lean_checker::{check, modules, resolve_module, verify_receipt};
 use codex_check_common::repo_root;
 use std::path::PathBuf;
 
@@ -81,7 +81,7 @@ fn main() {
     }
 
     let table = modules().unwrap_or_else(|e| fail(&e));
-    let Some(config) = table.iter().find(|m| m.module == module) else {
+    let Some(config) = resolve_module(&table, &module) else {
         usage_error(&format!("argument --module: invalid choice: '{module}'"));
     };
     let root = repo_root();

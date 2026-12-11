@@ -57,7 +57,7 @@ files:
     provider: "fm/lean/U1/DiffInterface.lean"
     landings:
       - {kind: "definition", file: "DiffInterface.lean", path: "fm/lean/U1/DiffInterface.lean"}
-      - {kind: "consumer", file: "ComputationDescent.lean", path: "fm/lean/U1/ComputationDescent.lean", proof: "Eschaton.ComputationDescent.noDecoder", uses: "DiffInterface.ZeroRel"}
+      - {kind: "consumer", file: "PartialObservation.lean", path: "fm/lean/AnomalonCosmos/U1/PartialObservation.lean", former_path: "fm/lean/U1/ComputationDescent.lean", proof: "Eschaton.ComputationDescent.noDecoder", uses: "DiffInterface.ZeroRel"}
       - {kind: "consumer", file: "ContextProgram.lean", path: "fm/lean/U1/ContextProgram.lean", proof: "OmegaCodex.U1.Genesis.compiled_fixed_reader", uses: "DiffInterface.DiffObs", former_path: "fm/lean/U1/U1Genesis.lean"}
       - {kind: "consumer", file: "ContextReadings.lean", path: "fm/lean/U1/ContextReadings.lean", proof: "OmegaCodex.U1.GenesisReadings.readout_descends_iff", uses: "DiffInterface.ObsQuotient", former_path: "fm/lean/U1/GenesisReadings.lean"}
       - {kind: "consumer", file: "PartialObservation.lean", path: "fm/lean/U1/PartialObservation.lean", proof: "Eschaton.PartialObservation.kernelNoDecoder", uses: "DiffInterface.ZeroRel"}
@@ -116,7 +116,7 @@ files:
     provider: "fm/lean/U1/PrimDiff.lean"
     landings:
       - {kind: "definition", file: "PrimDiff.lean", path: "fm/lean/U1/PrimDiff.lean"}
-      - {kind: "consumer", file: "ComputationDescent.lean", path: "fm/lean/U1/ComputationDescent.lean", proof: "Eschaton.ComputationDescent.bystanderBlocksSingleView", uses: "PrimDiff.Sym"}
+      - {kind: "consumer", file: "PartialObservation.lean", path: "fm/lean/AnomalonCosmos/U1/PartialObservation.lean", former_path: "fm/lean/U1/ComputationDescent.lean", proof: "Eschaton.ComputationDescent.bystanderBlocksSingleView", uses: "PrimDiff.Sym"}
       - {kind: "consumer", file: "EncounterAlignment.lean", path: "fm/lean/U1/EncounterAlignment.lean", proof: "Eschaton.Encounter.TwoLogs.erasedKeyCollision", uses: "PrimDiff.CollapseCollision"}
       - {kind: "consumer", file: "EncounterCollision.lean", path: "fm/lean/U1/EncounterCollision.lean", proof: "Eschaton.Encounter.Collision.collision_of_identifying_witness", uses: "PrimDiff.collision_of_identifying_witness"}
       - {kind: "consumer", file: "PrimitiveCore.lean", path: "fm/lean/U1/PrimitiveCore.lean", proof: "PrimitiveCore.D_iff_ne", uses: "PrimDiff.factors_through_point_iff"}
@@ -132,7 +132,7 @@ files:
     provider: "fm/lean/U1/PrimitiveCore.lean"
     landings:
       - {kind: "definition", file: "PrimitiveCore.lean", path: "fm/lean/U1/PrimitiveCore.lean"}
-      - {kind: "consumer", file: "ComputationDescent.lean", path: "fm/lean/U1/ComputationDescent.lean", proof: "Eschaton.ComputationDescent.bystanderBlocksSingleView", uses: "PrimitiveCore.Cotrans"}
+      - {kind: "consumer", file: "PartialObservation.lean", path: "fm/lean/AnomalonCosmos/U1/PartialObservation.lean", former_path: "fm/lean/U1/ComputationDescent.lean", proof: "Eschaton.ComputationDescent.bystanderBlocksSingleView", uses: "PrimitiveCore.Cotrans"}
       - {kind: "consumer", file: "RelationFoundations.lean", path: "fm/lean/U1/RelationFoundations.lean", proof: "Eschaton.cotrans_on_bool", uses: "PrimitiveCore.cotrans_auto_on_two", former_path: "fm/lean/U1/Eschaton.lean"}
   - source_path: "lean4/Derivation/PrimitivePassage.lean"
     blob: "80563edc5922c64b193fbb86c88fb5546f22777d"
