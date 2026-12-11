@@ -1,8 +1,8 @@
 {
   "schema": "aleph_campaign_llr_bqnf_report/v1",
   "authority_effect": "None",
-  "generated_at_utc": "2026-12-11T20:03:31.120592+00:00",
-  "git_revision": "997ce931de1db823f76ac73c91e00a14f98778b1",
+  "generated_at_utc": "2026-12-11T20:19:30.044042+00:00",
+  "git_revision": "f37415b31739326d9a1617c5c2289d6a75284572",
   "sources_inspected": {
     "pr_1254_head_commit": "aa129acdffe5ef221a889f12daa186d6a3e129ab",
     "llr_modules": [
