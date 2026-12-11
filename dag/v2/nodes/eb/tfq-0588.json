@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/loose_files/LocalCompatibility.lean",
+      "file": "fm/lean/AnomalonCosmos/LocalCompatibility.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LocalCompatibility",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_compatibility_verification.json",

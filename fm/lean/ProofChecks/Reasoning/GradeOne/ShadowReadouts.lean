@@ -1,4 +1,4 @@
-import Imported.LegacyTopLevel.ShadowBoundary
+import ShadowBoundary
 
 namespace Reasoning.GradeOne.ShadowReadouts
 

@@ -34,7 +34,7 @@ obstructs: Inferring `UniqueFibers`, `TwoPointCarrier`, `beginningBill`, or an i
 
 | Stage / Item | Pinned Source | Role in Pre-Genesis Slice |
 | --- | --- | --- |
-| Frame recognition (`receive`) | `fm/lean/AnomalonCosmos/loose_files/BoundaryReceipt.lean` | Exact acceptance of `[0x3C, 0x3E]` (`<>`); refusal of `"<?"` (`[0x3C, 0x3F]`). |
+| Frame recognition (`receive`) | `fm/lean/AnomalonCosmos/BoundaryReceipt.lean` | Exact acceptance of `[0x3C, 0x3E]` (`<>`); refusal of `"<?"` (`[0x3C, 0x3F]`). |
 | Inscription underdetermination | `fm/lean/AnomalonCosmos/WitnessedDifference/FirstThings.lean` | `inscription_underdetermines_floor` separates `Bool` from `Unit` on `"<>"`. |
 | Scoped fiber license (`Licensed`) | `fm/lean/AnomalonCosmos/WitnessedDifference/ReceiptAdmission.lean` | `UniqueFibers report` + `receiptScope = reportScope` + `acceptsIndexed`. |
 | Singleton obstruction | `fm/lean/AnomalonCosmos/WitnessedDifference/BridgeObligationReductions.lean` | `indexed_unit_relation_and_profile_irrefl_obstruction` rules out `Unit` irreflexive edges. |

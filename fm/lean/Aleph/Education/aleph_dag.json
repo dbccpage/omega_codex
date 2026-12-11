@@ -187468,9 +187468,9 @@
         "kind": "external_import",
         "import_name": "ContextParityCertificates",
         "resolved_paths": [
-          "fm/lean/AnomalonCosmos/loose_files/ContextParityCertificates.lean"
+          "fm/lean/AnomalonCosmos/ContextParityCertificates.lean"
         ],
-        "resolved_path": "fm/lean/AnomalonCosmos/loose_files/ContextParityCertificates.lean"
+        "resolved_path": "fm/lean/AnomalonCosmos/ContextParityCertificates.lean"
       },
       {
         "from_external": "WitnessedDifference.DropOneImports",
@@ -187548,9 +187548,9 @@
         "kind": "external_import",
         "import_name": "EncounterPerformance",
         "resolved_paths": [
-          "fm/lean/AnomalonCosmos/loose_files/EncounterPerformance.lean"
+          "fm/lean/AnomalonCosmos/EncounterPerformance.lean"
         ],
-        "resolved_path": "fm/lean/AnomalonCosmos/loose_files/EncounterPerformance.lean"
+        "resolved_path": "fm/lean/AnomalonCosmos/EncounterPerformance.lean"
       },
       {
         "from_external": "PricedObservation",
@@ -187568,9 +187568,9 @@
         "kind": "external_import",
         "import_name": "TorsorAndOperations",
         "resolved_paths": [
-          "fm/lean/AnomalonCosmos/loose_files/TorsorAndOperations.lean"
+          "fm/lean/AnomalonCosmos/TorsorAndOperations.lean"
         ],
-        "resolved_path": "fm/lean/AnomalonCosmos/loose_files/TorsorAndOperations.lean"
+        "resolved_path": "fm/lean/AnomalonCosmos/TorsorAndOperations.lean"
       },
       {
         "from_external": "ReportFiberDescent",
@@ -187618,9 +187618,9 @@
         "kind": "external_import",
         "import_name": "EdgeWithoutNodes",
         "resolved_paths": [
-          "fm/lean/AnomalonCosmos/loose_files/EdgeWithoutNodes.lean"
+          "fm/lean/AnomalonCosmos/EdgeWithoutNodes.lean"
         ],
-        "resolved_path": "fm/lean/AnomalonCosmos/loose_files/EdgeWithoutNodes.lean"
+        "resolved_path": "fm/lean/AnomalonCosmos/EdgeWithoutNodes.lean"
       },
       {
         "from_external": "WitnessedDifference.ExternalWitness",
@@ -187648,9 +187648,9 @@
         "kind": "external_import",
         "import_name": "FClassDistinctness",
         "resolved_paths": [
-          "fm/lean/AnomalonCosmos/loose_files/FClassDistinctness.lean"
+          "fm/lean/AnomalonCosmos/FClassDistinctness.lean"
         ],
-        "resolved_path": "fm/lean/AnomalonCosmos/loose_files/FClassDistinctness.lean"
+        "resolved_path": "fm/lean/AnomalonCosmos/FClassDistinctness.lean"
       },
       {
         "from_external": "InformationTheory.RelativeCompression",
@@ -187678,9 +187678,9 @@
         "kind": "external_import",
         "import_name": "MirrorNonIdentification",
         "resolved_paths": [
-          "fm/lean/AnomalonCosmos/loose_files/MirrorNonIdentification.lean"
+          "fm/lean/AnomalonCosmos/MirrorNonIdentification.lean"
         ],
-        "resolved_path": "fm/lean/AnomalonCosmos/loose_files/MirrorNonIdentification.lean"
+        "resolved_path": "fm/lean/AnomalonCosmos/MirrorNonIdentification.lean"
       },
       {
         "from_external": "OmegaCodex.ReadoutDescent",
@@ -187828,9 +187828,9 @@
         "kind": "external_import",
         "import_name": "GeneralBoundaryCancellation",
         "resolved_paths": [
-          "fm/lean/AnomalonCosmos/loose_files/GeneralBoundaryCancellation.lean"
+          "fm/lean/AnomalonCosmos/GeneralBoundaryCancellation.lean"
         ],
-        "resolved_path": "fm/lean/AnomalonCosmos/loose_files/GeneralBoundaryCancellation.lean"
+        "resolved_path": "fm/lean/AnomalonCosmos/GeneralBoundaryCancellation.lean"
       },
       {
         "from_external": "Derivation.ControllerCategory",
@@ -188002,9 +188002,9 @@
         "kind": "external_import",
         "import_name": "PartnerOrbitCoverage",
         "resolved_paths": [
-          "fm/lean/AnomalonCosmos/loose_files/PartnerOrbitCoverage.lean"
+          "fm/lean/AnomalonCosmos/PartnerOrbitCoverage.lean"
         ],
-        "resolved_path": "fm/lean/AnomalonCosmos/loose_files/PartnerOrbitCoverage.lean"
+        "resolved_path": "fm/lean/AnomalonCosmos/PartnerOrbitCoverage.lean"
       },
       {
         "from_external": "ReaderCorpusReuse",
@@ -188012,9 +188012,9 @@
         "kind": "external_import",
         "import_name": "ReaderCorpusReuse",
         "resolved_paths": [
-          "fm/lean/AnomalonCosmos/loose_files/ReaderCorpusReuse.lean"
+          "fm/lean/AnomalonCosmos/ReaderCorpusReuse.lean"
         ],
-        "resolved_path": "fm/lean/AnomalonCosmos/loose_files/ReaderCorpusReuse.lean"
+        "resolved_path": "fm/lean/AnomalonCosmos/ReaderCorpusReuse.lean"
       },
       {
         "from_external": "EncounterPerformance",
@@ -188022,9 +188022,9 @@
         "kind": "external_import",
         "import_name": "EncounterPerformance",
         "resolved_paths": [
-          "fm/lean/AnomalonCosmos/loose_files/EncounterPerformance.lean"
+          "fm/lean/AnomalonCosmos/EncounterPerformance.lean"
         ],
-        "resolved_path": "fm/lean/AnomalonCosmos/loose_files/EncounterPerformance.lean"
+        "resolved_path": "fm/lean/AnomalonCosmos/EncounterPerformance.lean"
       },
       {
         "from_external": "Ignition",
@@ -188032,9 +188032,9 @@
         "kind": "external_import",
         "import_name": "Ignition",
         "resolved_paths": [
-          "fm/lean/AnomalonCosmos/loose_files/Ignition.lean"
+          "fm/lean/AnomalonCosmos/Ignition.lean"
         ],
-        "resolved_path": "fm/lean/AnomalonCosmos/loose_files/Ignition.lean"
+        "resolved_path": "fm/lean/AnomalonCosmos/Ignition.lean"
       },
       {
         "from_external": "CorrectionOrigins",
@@ -188042,9 +188042,9 @@
         "kind": "external_import",
         "import_name": "CorrectionOrigins",
         "resolved_paths": [
-          "fm/lean/AnomalonCosmos/loose_files/CorrectionOrigins.lean"
+          "fm/lean/AnomalonCosmos/CorrectionOrigins.lean"
         ],
-        "resolved_path": "fm/lean/AnomalonCosmos/loose_files/CorrectionOrigins.lean"
+        "resolved_path": "fm/lean/AnomalonCosmos/CorrectionOrigins.lean"
       },
       {
         "from_external": "EncounterPerformance",
@@ -188052,9 +188052,9 @@
         "kind": "external_import",
         "import_name": "EncounterPerformance",
         "resolved_paths": [
-          "fm/lean/AnomalonCosmos/loose_files/EncounterPerformance.lean"
+          "fm/lean/AnomalonCosmos/EncounterPerformance.lean"
         ],
-        "resolved_path": "fm/lean/AnomalonCosmos/loose_files/EncounterPerformance.lean"
+        "resolved_path": "fm/lean/AnomalonCosmos/EncounterPerformance.lean"
       },
       {
         "from_external": "Std.Data.HashSet.Basic",
@@ -188123,9 +188123,9 @@
         "kind": "external_import",
         "import_name": "AutonomousStepping",
         "resolved_paths": [
-          "fm/lean/AnomalonCosmos/loose_files/AutonomousStepping.lean"
+          "fm/lean/AnomalonCosmos/AutonomousStepping.lean"
         ],
-        "resolved_path": "fm/lean/AnomalonCosmos/loose_files/AutonomousStepping.lean"
+        "resolved_path": "fm/lean/AnomalonCosmos/AutonomousStepping.lean"
       },
       {
         "from_external": "Derivation.Erasure",
@@ -188153,9 +188153,9 @@
         "kind": "external_import",
         "import_name": "Ignition",
         "resolved_paths": [
-          "fm/lean/AnomalonCosmos/loose_files/Ignition.lean"
+          "fm/lean/AnomalonCosmos/Ignition.lean"
         ],
-        "resolved_path": "fm/lean/AnomalonCosmos/loose_files/Ignition.lean"
+        "resolved_path": "fm/lean/AnomalonCosmos/Ignition.lean"
       },
       {
         "from_external": "Derivation.CapacityBound",
@@ -188213,9 +188213,9 @@
         "kind": "external_import",
         "import_name": "LocalStrategyCapacity",
         "resolved_paths": [
-          "fm/lean/AnomalonCosmos/loose_files/LocalStrategyCapacity.lean"
+          "fm/lean/AnomalonCosmos/LocalStrategyCapacity.lean"
         ],
-        "resolved_path": "fm/lean/AnomalonCosmos/loose_files/LocalStrategyCapacity.lean"
+        "resolved_path": "fm/lean/AnomalonCosmos/LocalStrategyCapacity.lean"
       },
       {
         "from_external": "Std.Tactic",
@@ -188853,9 +188853,9 @@
         "kind": "external_import",
         "import_name": "BoundaryReceipt",
         "resolved_paths": [
-          "fm/lean/AnomalonCosmos/loose_files/BoundaryReceipt.lean"
+          "fm/lean/AnomalonCosmos/BoundaryReceipt.lean"
         ],
-        "resolved_path": "fm/lean/AnomalonCosmos/loose_files/BoundaryReceipt.lean"
+        "resolved_path": "fm/lean/AnomalonCosmos/BoundaryReceipt.lean"
       },
       {
         "from_external": "WitnessedDifference.F2.FundamentalCalculus",
@@ -188923,9 +188923,9 @@
         "kind": "external_import",
         "import_name": "BoundaryReceipt",
         "resolved_paths": [
-          "fm/lean/AnomalonCosmos/loose_files/BoundaryReceipt.lean"
+          "fm/lean/AnomalonCosmos/BoundaryReceipt.lean"
         ],
-        "resolved_path": "fm/lean/AnomalonCosmos/loose_files/BoundaryReceipt.lean"
+        "resolved_path": "fm/lean/AnomalonCosmos/BoundaryReceipt.lean"
       },
       {
         "from_external": "IncidenceIdentity",
@@ -188933,9 +188933,9 @@
         "kind": "external_import",
         "import_name": "IncidenceIdentity",
         "resolved_paths": [
-          "fm/lean/AnomalonCosmos/loose_files/IncidenceIdentity.lean"
+          "fm/lean/AnomalonCosmos/IncidenceIdentity.lean"
         ],
-        "resolved_path": "fm/lean/AnomalonCosmos/loose_files/IncidenceIdentity.lean"
+        "resolved_path": "fm/lean/AnomalonCosmos/IncidenceIdentity.lean"
       },
       {
         "from_external": "BoxSubdivision",
@@ -189003,9 +189003,9 @@
         "kind": "external_import",
         "import_name": "SummarySufficiency",
         "resolved_paths": [
-          "fm/lean/AnomalonCosmos/loose_files/SummarySufficiency.lean"
+          "fm/lean/AnomalonCosmos/SummarySufficiency.lean"
         ],
-        "resolved_path": "fm/lean/AnomalonCosmos/loose_files/SummarySufficiency.lean"
+        "resolved_path": "fm/lean/AnomalonCosmos/SummarySufficiency.lean"
       },
       {
         "from_external": "WitnessedDifference.Core",
@@ -189023,9 +189023,9 @@
         "kind": "external_import",
         "import_name": "FamilyKnowledge",
         "resolved_paths": [
-          "fm/lean/AnomalonCosmos/loose_files/FamilyKnowledge.lean"
+          "fm/lean/AnomalonCosmos/FamilyKnowledge.lean"
         ],
-        "resolved_path": "fm/lean/AnomalonCosmos/loose_files/FamilyKnowledge.lean"
+        "resolved_path": "fm/lean/AnomalonCosmos/FamilyKnowledge.lean"
       },
       {
         "from_external": "WitnessedDifference.ComponentReports",

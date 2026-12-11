@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/loose_files/CountingCost.lean",
+      "file": "fm/lean/AnomalonCosmos/CountingCost.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.CountingCost",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_counting_cost_verification.json",

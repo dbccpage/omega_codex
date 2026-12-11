@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/loose_files/SummarySufficiency.lean",
+      "file": "fm/lean/AnomalonCosmos/SummarySufficiency.lean",
       "kind": "lean_decl",
       "module": "Reasoning.SummarySufficiency",
       "receipt_path": "dag/derivations/12_reasoning/evidence/lean_receipts/reasoning_summary_sufficiency_verification.json",

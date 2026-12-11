@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/loose_files/ContextParityCertificates.lean",
+      "file": "fm/lean/AnomalonCosmos/ContextParityCertificates.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.ContextParityCertificates",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_context_parity_certificates_verification.json",

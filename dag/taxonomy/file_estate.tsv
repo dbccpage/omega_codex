@@ -76025,8 +76025,8 @@ fm/lean/AnomalonCosmos/CognitiveWarfare/TestCiv/WitnessIndependence.lean	lean	pa
 fm/lean/AnomalonCosmos/CosmosSpineChecks.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/Demo3ProtocolInvariants.lean	lean	pascal-case	direct-reference	DER-16560,DER-16561,DER-16562,OWE-4345,OWE-4346,OWE-4347	elementary-number-theory,enumeration,finite-state-behavior,order-theory,relational-structures
 fm/lean/AnomalonCosmos/Expressivity.lean	lean	pascal-case	direct-reference	DER-16569,OWE-4354	elementary-number-theory,functional-analysis
-fm/lean/AnomalonCosmos/ExternalHosts/ActivationReal.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/ExternalHosts/FixedInterpreter.lean	lean	pascal-case	no-direct-reference		
+fm/lean/AnomalonCosmos/ActivationReal.lean	lean	pascal-case	no-direct-reference		
+fm/lean/AnomalonCosmos/FixedInterpreter.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/Family.lean	lean	pascal-case	direct-reference	DER-24355,DER-24356,OWE-4355,OWE-4356	elementary-number-theory,inequalities
 fm/lean/AnomalonCosmos/FiniteConsequences.lean	lean	pascal-case	direct-reference	DER-24358,OWE-4358	formal-verification,type-theory
 fm/lean/AnomalonCosmos/GenesisCompTM.lean	lean	pascal-case	no-direct-reference		
@@ -76034,9 +76034,9 @@ fm/lean/AnomalonCosmos/GenesisCompUniv.lean	lean	pascal-case	no-direct-reference
 fm/lean/AnomalonCosmos/GenesisComputation.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/GenesisContextDecision.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/GrammarCeiling.lean	lean	pascal-case	direct-reference	DER-24359,OWE-4359	elementary-number-theory,inequalities
-fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/LGGR.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/LggrNonFactorization.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/ShadowBoundary.lean	lean	pascal-case	direct-reference	DER-24385,DER-24386,DER-24387,DER-24388,DER-24389,OWE-3336,OWE-3337,OWE-4385,OWE-4386,OWE-4387,OWE-4388,OWE-4389	category-theory,information-theory,sets-and-relations
+fm/lean/AnomalonCosmos/LGGR.lean	lean	pascal-case	no-direct-reference		
+fm/lean/AnomalonCosmos/LggrNonFactorization.lean	lean	pascal-case	no-direct-reference		
+fm/lean/AnomalonCosmos/ShadowBoundary.lean	lean	pascal-case	direct-reference	DER-24385,DER-24386,DER-24387,DER-24388,DER-24389,OWE-3336,OWE-3337,OWE-4385,OWE-4386,OWE-4387,OWE-4388,OWE-4389	category-theory,information-theory,sets-and-relations
 fm/lean/AnomalonCosmos/LGGR/LggrVIII.lean	lean	pascal-case	direct-reference	OWE-3271,OWE-3272,OWE-3273,OWE-3274,OWE-3275,OWE-4098,OWE-4099,OWE-4100,OWE-4101,OWE-4102,OWE-4103,OWE-4104,OWE-4105,OWE-4106,OWE-4107,OWE-4108,OWE-4109,OWE-4110,OWE-4111,OWE-4112,OWE-4113,OWE-4114,OWE-4115,OWE-4116,OWE-4117,OWE-4118,OWE-4119,OWE-4120,OWE-4121,OWE-4122,OWE-4123,OWE-4124,OWE-4125,OWE-4126,OWE-4127,OWE-4128,OWE-4129,OWE-4130,OWE-4131,OWE-4132,OWE-4133,OWE-4134,OWE-4135,OWE-4136,OWE-4137,OWE-4138,OWE-4139,OWE-4140,OWE-4141,OWE-4142,OWE-4143,OWE-4144,OWE-4145,OWE-4146,OWE-4147,OWE-4148,OWE-4149,OWE-4150,OWE-4151,OWE-4152,OWE-4153,OWE-4154,OWE-4155,OWE-4156,OWE-4157,OWE-4158,OWE-4159,OWE-4160,OWE-4161,OWE-4162,OWE-4163,OWE-4164,OWE-4165,OWE-4166,OWE-4167,OWE-4168,OWE-4169,OWE-4170,OWE-4171,OWE-4172,OWE-4173,OWE-4174,OWE-4175,OWE-4176,OWE-4177,OWE-4178,OWE-4179,OWE-4180,OWE-4181,OWE-4182	algebraic-topology,automata-and-languages,category-theory,chain-complexes,contextuality,differential-geometry,discrete-optimization,elementary-number-theory,enumeration,finite-state-behavior,formal-verification,game-theory,graph-theory,group-theory,inequalities,information-theory,linear-algebra,optimization,order-theory,ordered-fields,probability,quantum-channels,relational-structures,scheduling,sets-and-relations,topology
 fm/lean/AnomalonCosmos/LGGR/WorldLGGRWitness.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/LGGR/lakefile.lean	lean	mixed-or-other	no-direct-reference		
@@ -76592,61 +76592,61 @@ fm/lean/AnomalonCosmos/WitnessedDifference/WolandSuccessorRecheck.lean	lean	pasc
 fm/lean/AnomalonCosmos/WitnessedDifference/ZeroObstructionWithoutFidelity.lean	lean	pascal-case	direct-reference	DER-215	chain-complexes,discrete-optimization,formal-verification
 fm/lean/AnomalonCosmos/WorldLGGRWitness.lean	lean	pascal-case	no-direct-reference		
 fm/lean/AnomalonCosmos/WorldObserverDirectedColimitNoGo.lean	lean	pascal-case	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/AcceptanceLawCollision.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/AttestationControls.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/AutonomousStepping.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/BinaryChannel.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/BinaryCoordinates.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/BinaryLawDistinction.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/BinaryVariation.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/BoundaryReceipt.lean	lean	mixed-or-other	direct-reference	DER-9148	finite-state-behavior,formal-verification
-fm/lean/AnomalonCosmos/loose_files/CarrierDependentInterpretation.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/Checkpoint.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/CoherentPreparations.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/ComplexDimensionAndRungSymmetry.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/ContextParityCertificates.lean	lean	mixed-or-other	direct-reference	DER-116	chain-complexes,contextuality,enumeration
-fm/lean/AnomalonCosmos/loose_files/CorrectionCensus.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/CorrectionOrigins.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/CountingCost.lean	lean	mixed-or-other	direct-reference	DER-76	functional-analysis,inequalities
-fm/lean/AnomalonCosmos/loose_files/CoupledRelationalProjectors.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/DiagonalErasure.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/DiagonalTrace.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/DyadicThreadTopologyPrices.lean	lean	mixed-or-other	direct-reference	DER-14703	group-theory,pontryagin-duality,topology
-fm/lean/AnomalonCosmos/loose_files/EdgeWithoutNodes.lean	lean	mixed-or-other	direct-reference	DER-9167	graph-theory,relational-structures
-fm/lean/AnomalonCosmos/loose_files/EmpiricalModel.lean	lean	mixed-or-other	direct-reference	TFQ-0690	contextuality,probability
-fm/lean/AnomalonCosmos/loose_files/EmpiricalRepair.lean	lean	mixed-or-other	direct-reference	TFQ-0667	linear-algebra,optimization
-fm/lean/AnomalonCosmos/loose_files/EncounterAttestation.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/EncounterPerformance.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/FClassDistinctness.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/FamilyClosureNaturality.lean	lean	mixed-or-other	direct-reference	DER-130	category-theory,relational-structures
-fm/lean/AnomalonCosmos/loose_files/FamilyKnowledge.lean	lean	mixed-or-other	direct-reference	DER-101,DER-167	enumeration,information-theory,relational-structures,sets-and-relations
-fm/lean/AnomalonCosmos/loose_files/FixedReader.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/GeneralBoundaryCancellation.lean	lean	mixed-or-other	direct-reference	DER-91	algebraic-topology,chain-complexes
-fm/lean/AnomalonCosmos/loose_files/Ignition.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/IncidenceIdentity.lean	lean	mixed-or-other	direct-reference	DER-9140	graph-theory,relational-structures,sets-and-relations
-fm/lean/AnomalonCosmos/loose_files/LocalCompatibility.lean	lean	mixed-or-other	direct-reference	DER-52,TFQ-0588	chain-complexes,graph-theory,relational-structures,sets-and-relations
-fm/lean/AnomalonCosmos/loose_files/LocalReuse.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/LocalStrategyCapacity.lean	lean	mixed-or-other	direct-reference	DER-100	enumeration,finite-state-behavior,graph-theory,information-theory
-fm/lean/AnomalonCosmos/loose_files/LocalToGlobalConfluence.lean	lean	mixed-or-other	direct-reference	DER-89	proof-theory,rewriting
-fm/lean/AnomalonCosmos/loose_files/MirrorNonIdentification.lean	lean	mixed-or-other	direct-reference	DER-04	group-theory,relational-structures
-fm/lean/AnomalonCosmos/loose_files/OccasionNameBinding.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/OccasionNameVerdict.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/PartnerNameWarrant.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/PartnerOrbitCoverage.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/ReaderCorpusReuse.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/RegimeAndColon.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/ReportDescent.lean	lean	mixed-or-other	direct-reference	DER-13002	enumeration,information-theory,sets-and-relations
-fm/lean/AnomalonCosmos/loose_files/ReportReader.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/RetentionAndRefusal.lean	lean	mixed-or-other	direct-reference	DER-09,DER-10,DER-11,DER-12,TFQ-0539	enumeration,finite-state-behavior,formal-verification,relational-structures,sets-and-relations
-fm/lean/AnomalonCosmos/loose_files/RulerTransport.lean	lean	mixed-or-other	direct-reference	DER-12703	gauge-field-theory,group-theory,linear-algebra
-fm/lean/AnomalonCosmos/loose_files/SituatedInquiry.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/SummarySufficiency.lean	lean	mixed-or-other	direct-reference	DER-13010	formal-verification,information-theory,sets-and-relations
-fm/lean/AnomalonCosmos/loose_files/TorsorAndOperations.lean	lean	mixed-or-other	direct-reference	DER-02,DER-03,DER-29,OWE-02	enumeration,group-theory,relational-structures,sets-and-relations
-fm/lean/AnomalonCosmos/loose_files/TwoSidedCorrection.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/TwoSidedCorrectionControls.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/VerdictMinimum.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/WarrantHistories.lean	lean	mixed-or-other	no-direct-reference		
-fm/lean/AnomalonCosmos/loose_files/WitnessedComparison.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/AcceptanceLawCollision.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/AttestationControls.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/AutonomousStepping.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/BinaryChannel.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/BinaryCoordinates.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/BinaryLawDistinction.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/BinaryVariation.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/BoundaryReceipt.lean	lean	mixed-or-other	direct-reference	DER-9148	finite-state-behavior,formal-verification
+fm/lean/AnomalonCosmos/CarrierDependentInterpretation.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/Checkpoint.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/CoherentPreparations.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/ComplexDimensionAndRungSymmetry.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/ContextParityCertificates.lean	lean	mixed-or-other	direct-reference	DER-116	chain-complexes,contextuality,enumeration
+fm/lean/AnomalonCosmos/CorrectionCensus.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/CorrectionOrigins.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/CountingCost.lean	lean	mixed-or-other	direct-reference	DER-76	functional-analysis,inequalities
+fm/lean/AnomalonCosmos/CoupledRelationalProjectors.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/DiagonalErasure.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/DiagonalTrace.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/DyadicThreadTopologyPrices.lean	lean	mixed-or-other	direct-reference	DER-14703	group-theory,pontryagin-duality,topology
+fm/lean/AnomalonCosmos/EdgeWithoutNodes.lean	lean	mixed-or-other	direct-reference	DER-9167	graph-theory,relational-structures
+fm/lean/AnomalonCosmos/EmpiricalModel.lean	lean	mixed-or-other	direct-reference	TFQ-0690	contextuality,probability
+fm/lean/AnomalonCosmos/EmpiricalRepair.lean	lean	mixed-or-other	direct-reference	TFQ-0667	linear-algebra,optimization
+fm/lean/AnomalonCosmos/EncounterAttestation.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/EncounterPerformance.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/FClassDistinctness.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/FamilyClosureNaturality.lean	lean	mixed-or-other	direct-reference	DER-130	category-theory,relational-structures
+fm/lean/AnomalonCosmos/FamilyKnowledge.lean	lean	mixed-or-other	direct-reference	DER-101,DER-167	enumeration,information-theory,relational-structures,sets-and-relations
+fm/lean/AnomalonCosmos/FixedReader.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/GeneralBoundaryCancellation.lean	lean	mixed-or-other	direct-reference	DER-91	algebraic-topology,chain-complexes
+fm/lean/AnomalonCosmos/Ignition.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/IncidenceIdentity.lean	lean	mixed-or-other	direct-reference	DER-9140	graph-theory,relational-structures,sets-and-relations
+fm/lean/AnomalonCosmos/LocalCompatibility.lean	lean	mixed-or-other	direct-reference	DER-52,TFQ-0588	chain-complexes,graph-theory,relational-structures,sets-and-relations
+fm/lean/AnomalonCosmos/LocalReuse.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/LocalStrategyCapacity.lean	lean	mixed-or-other	direct-reference	DER-100	enumeration,finite-state-behavior,graph-theory,information-theory
+fm/lean/AnomalonCosmos/LocalToGlobalConfluence.lean	lean	mixed-or-other	direct-reference	DER-89	proof-theory,rewriting
+fm/lean/AnomalonCosmos/MirrorNonIdentification.lean	lean	mixed-or-other	direct-reference	DER-04	group-theory,relational-structures
+fm/lean/AnomalonCosmos/OccasionNameBinding.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/OccasionNameVerdict.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/PartnerNameWarrant.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/PartnerOrbitCoverage.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/ReaderCorpusReuse.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/RegimeAndColon.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/ReportDescent.lean	lean	mixed-or-other	direct-reference	DER-13002	enumeration,information-theory,sets-and-relations
+fm/lean/AnomalonCosmos/ReportReader.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/RetentionAndRefusal.lean	lean	mixed-or-other	direct-reference	DER-09,DER-10,DER-11,DER-12,TFQ-0539	enumeration,finite-state-behavior,formal-verification,relational-structures,sets-and-relations
+fm/lean/AnomalonCosmos/RulerTransport.lean	lean	mixed-or-other	direct-reference	DER-12703	gauge-field-theory,group-theory,linear-algebra
+fm/lean/AnomalonCosmos/SituatedInquiry.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/SummarySufficiency.lean	lean	mixed-or-other	direct-reference	DER-13010	formal-verification,information-theory,sets-and-relations
+fm/lean/AnomalonCosmos/TorsorAndOperations.lean	lean	mixed-or-other	direct-reference	DER-02,DER-03,DER-29,OWE-02	enumeration,group-theory,relational-structures,sets-and-relations
+fm/lean/AnomalonCosmos/TwoSidedCorrection.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/TwoSidedCorrectionControls.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/VerdictMinimum.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/WarrantHistories.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/AnomalonCosmos/WitnessedComparison.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Archive/Action.lean	lean	pascal-case	no-direct-reference		
 fm/lean/Archive/AdditiveTensorCompletion.lean	lean	pascal-case	direct-reference	DER-60,TFQ-0648	category-theory,universal-algebra
 fm/lean/Archive/AllDegreeCurvature.lean	lean	pascal-case	direct-reference	DER-24618,DER-24619,OWE-3042,OWE-3043,OWE-3422,OWE-3423,OWE-4618,OWE-4619	chain-complexes,rings-and-algebras,universal-algebra

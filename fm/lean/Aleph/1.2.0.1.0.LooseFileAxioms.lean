@@ -56,7 +56,8 @@ import Aleph.«1.2.0.0.53.ProfilePreorderBridge»
 # Aleph.«1.2.0.1.0.LooseFileAxioms»
 
 One `#print axioms` line for a headline theorem of each module absorbed from
-`AnomalonCosmos/Imported/LegacyTopLevel` and `AnomalonCosmos/loose_files`.
+the former `AnomalonCosmos/Imported/LegacyTopLevel` and `AnomalonCosmos/loose_files`
+sources, now flat files under `AnomalonCosmos/`.
 Terms: each printed line holds on that theorem.
 -/
 

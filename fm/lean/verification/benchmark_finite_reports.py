@@ -258,7 +258,7 @@ def measure(samples, task, method, threshold):
 
 
 def lean_sources(entry):
-    roots = [PACKAGE, PACKAGE / "Math", PACKAGE / "AnomalonCosmos", PACKAGE / "AnomalonCosmos/loose_files"]
+    roots = [PACKAGE, PACKAGE / "Math", PACKAGE / "AnomalonCosmos"]
     found = set()
     def locate(module):
         parts = [part.strip("«»") for part in re.findall(r"«[^»]+»|[^.]+", module)]

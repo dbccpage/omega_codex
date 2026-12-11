@@ -13,7 +13,7 @@ This dossier specifies the WDP cochain lifting discipline (`C^0 -> C^1+`), ancho
    - **Curved locus (`K = d1 * d0 != 0`):** `ExactCochainComplexQ::try_new` refuses flat quotient construction (`ExactGamma2Error::CochainIdentityViolation`) and routes [`Layer1Foc`](../../../code/rust/wdp/coda/layer1_foc.rs) to `solve_l1_curved_constrained`, emitting a `CurvedDualWitness` satisfying the coupled annihilator `d0^T y + K^T z = 0`.
 4. **Emit Certified Witnesses (`DualWitnessCertificate` & `SheafGluingObstruction`):**
    - **Quotient obstruction (`DualWitnessCertificate` / `QuotientCertificate` / `DualWitness`):** Certifies `Phi_1([h]) > 0` via exact primal repair `r = h - d0 f` and dual circulation `y` satisfying `d0^T y = 0`, `|y_e| <= w_e`, and `<h, y> = Phi_1` ([`obstruction.rs`](../../../code/rust/wdp/obstruction.rs), [`Obstruction.lean`](../../../fm/lean/Math/WitnessedDifference/Obstruction.lean)).
-   - **Overlap obstruction (`SheafGluingObstruction`):** Certifies failure of local sections to glue into a global section over a `CoveringSieve`, returning `(context_i, context_j, point, value_i, value_j)` ([`presheaf.rs`](../../../code/rust/wdp/presheaf.rs), [`LocalCompatibility.lean`](../../../fm/lean/AnomalonCosmos/loose_files/LocalCompatibility.lean), [`CechContextCohomology.lean`](../../../fm/lean/Math/WitnessedDifference/CechContextCohomology.lean)).
+   - **Overlap obstruction (`SheafGluingObstruction`):** Certifies failure of local sections to glue into a global section over a `CoveringSieve`, returning `(context_i, context_j, point, value_i, value_j)` ([`presheaf.rs`](../../../code/rust/wdp/presheaf.rs), [`LocalCompatibility.lean`](../../../fm/lean/AnomalonCosmos/LocalCompatibility.lean), [`CechContextCohomology.lean`](../../../fm/lean/Math/WitnessedDifference/CechContextCohomology.lean)).
 
 ---
 
@@ -47,7 +47,7 @@ Across [`wdp_discriminating_e2e.rs`](../../../code/rust/wdp/tests/wdp_discrimina
 - **Holds On (Terms)** `S0_lean_core_host`, `S4_retention_state_bit`, `S5_additive_cost_target`, `M1_carrier_multiplicity`, and finite discrete `CoveringSieve`.
 - **Discharges / Extends** Grounds [`der_52`](der_52_wdp_local_compatibility_and_overlap_frustration.md) and `CechContextCohomology.glues_iff_class_zero`.
 - **Counterexamples / Excluded Scope** countermodel: On the 3-window triangle cover `W01 = {x0, x1}`, `W12 = {x1, x2}`, `W20 = {x2, x0}`, sections `(0, 0)`, `(0, 0)`, `(0, 1)` satisfy each window and each pair of constraints admits a Boolean solution, yet the triple admits none (`SheafGluingObstruction` at `x0` with `0 != 1`, and `DualWitness = [1, 1, 1]` with `Phi_1 = 1`). obstructs: Inferring global section existence from individual window validity or pairwise overlap satisfiability.
-- **Lean / Rust / Receipt Pointers** [`der_52`](der_52_wdp_local_compatibility_and_overlap_frustration.md) · [`LocalCompatibility.lean`](../../../fm/lean/AnomalonCosmos/loose_files/LocalCompatibility.lean) · [`CechContextCohomology.lean`](../../../fm/lean/Math/WitnessedDifference/CechContextCohomology.lean) · [`presheaf.rs`](../../../code/rust/wdp/presheaf.rs)
+- **Lean / Rust / Receipt Pointers** [`der_52`](der_52_wdp_local_compatibility_and_overlap_frustration.md) · [`LocalCompatibility.lean`](../../../fm/lean/AnomalonCosmos/LocalCompatibility.lean) · [`CechContextCohomology.lean`](../../../fm/lean/Math/WitnessedDifference/CechContextCohomology.lean) · [`presheaf.rs`](../../../code/rust/wdp/presheaf.rs)
 
 ### Failed Route 3: Unsigned Triangle Face Coboundary (`(1, 1, 1)` vs `(1, 1, -1)` — `DER-56`)
 

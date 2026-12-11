@@ -663,8 +663,8 @@ roots = [
   "OntologyPrimitiveBridge",
   "FiniteConsequences",
   "Sweeper",
-  "Imported.LegacyTopLevel.LGGR",
-  "Imported.LegacyTopLevel.LggrNonFactorization",
+  "LGGR",
+  "LggrNonFactorization",
   "CosmosSpineChecks",
   "ObsDescent",
   "NoOutside",
@@ -731,7 +731,7 @@ roots = [
 
 [[lean_lib]]
 name = "AnomalonCosmosLoose"
-srcDir = "AnomalonCosmos/loose_files"
+srcDir = "AnomalonCosmos"
 roots = [
   "FamilyKnowledge",
   "RulerTransport",

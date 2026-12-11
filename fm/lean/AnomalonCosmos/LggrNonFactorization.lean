@@ -13,7 +13,7 @@
 so this import does not load `lean4/LGGR.lean`. That file's own imports are
 also absent.
 -/
-import Imported.LegacyTopLevel.LGGR
+import LGGR
 /-!
 # Paper 043, T2: LGGR non-factorization facade
 
