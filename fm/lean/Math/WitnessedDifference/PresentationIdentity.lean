@@ -1,4 +1,4 @@
-import WitnessedDifference.FamilyClosureNaturality
+import FamilyClosureNaturality
 
 /-!
 # Identity of presentations: record laws, and univalence relative to the host
