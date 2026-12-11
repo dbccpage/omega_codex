@@ -196,7 +196,7 @@ lean_lib AlephRelationImports where
     `Aleph.«0.0.1.1.0.BooleanDifference», `Aleph.«0.0.2.0.0.PointedInitiality»,
     `Aleph.«0.0.2.0.1.OccurrenceSupport», `Aleph.«0.0.2.1.0.PrimitiveDifference»,
     `Aleph.«0.0.2.1.1.ZeroEquivalence», `Aleph.«0.0.2.1.2.ApartnessSchemaPrices»,
-    `Aleph.«0.2.1.0.0.Collision», `AnomalonCosmos.PrimitiveDifference_sharedkernel_c90fbc22,
+    `Aleph.«0.2.1.0.0.Collision», `AnomalonCosmos.LGGRPrimitiveDifference,
     `Aleph.«0.2.4.0.6.Observation», `Aleph.«0.2.4.0.12.PrimitiveWitness»,
     `Aleph.«0.4.4.0.23.Core»
   ]
