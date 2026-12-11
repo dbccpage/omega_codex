@@ -45,10 +45,10 @@ fn profiles_gate_their_command_sets() {
         dispatch_profile(Profile::V012, "validate", &json!({})).unwrap_err(),
         "unknown command: validate"
     );
-    // The default profile accepts every v001-v012 command name.
+    // The default genome route is tested with an isolated store in genome_v005.rs.
     for cmd in [
         "validate", "canon", "mine-operads", "screen", "receipt", "budget",
-        "tape", "quarantine", "genome", "lean", "symbol", "roster", "tower",
+        "tape", "quarantine", "lean", "symbol", "roster", "tower",
         "collapse", "catalog",
     ] {
         if let Err(err) = dispatch(cmd, &json!(null)) {

@@ -5,6 +5,8 @@
 
 #![forbid(unsafe_code)]
 
+mod legacy_json;
+
 use std::io::{self, Read, Write};
 use std::process::ExitCode;
 use woland_v013::Profile;
@@ -18,7 +20,7 @@ fn main() -> ExitCode {
     if let Err(err) = io::stdin().read_to_string(&mut stdin) {
         return fail(profile, &format!("stdin read failed: {err}"));
     }
-    let envelope: serde_json::Value = match serde_json::from_str(&stdin) {
+    let envelope = match parse_envelope(profile, &stdin) {
         Ok(value) => value,
         Err(err) => return fail(profile, &format!("stdin is not JSON: {err}")),
     };
@@ -35,6 +37,24 @@ fn main() -> ExitCode {
         Ok(value) => write_json(profile, &value),
         Err(err) => fail(profile, &err),
     }
+}
+
+fn parse_envelope(profile: Profile, input: &str) -> Result<serde_json::Value, String> {
+    let envelope: serde_json::Value = serde_json::from_str(input).map_err(|err| err.to_string())?;
+    let arbitrary_precision = match profile {
+        Profile::V007 | Profile::V009 => true,
+        Profile::V013 => matches!(
+            envelope.get("cmd").and_then(serde_json::Value::as_str),
+            Some("symbol" | "tower")
+        ),
+        _ => false,
+    };
+    if !arbitrary_precision {
+        if let Some(normalized) = legacy_json::normalize(input)? {
+            return serde_json::from_str(&normalized).map_err(|err| err.to_string());
+        }
+    }
+    Ok(envelope)
 }
 
 fn parse_args() -> Result<Profile, String> {

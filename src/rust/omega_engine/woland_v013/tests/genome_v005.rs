@@ -29,8 +29,12 @@ impl Drop for Session {
 }
 
 fn call(dir: &Path, body: Value, success: bool) -> Value {
+    call_with_args(dir, &["--compat", "v005"], body, success)
+}
+
+fn call_with_args(dir: &Path, args: &[&str], body: Value, success: bool) -> Value {
     let mut child = Command::new(env!("CARGO_BIN_EXE_woland_v013"))
-        .args(["--compat", "v005"])
+        .args(args)
         .current_dir(dir)
         .stdin(Stdio::piped())
         .stdout(Stdio::piped())
@@ -136,4 +140,16 @@ fn concurrent_edges_are_not_lost_and_corrupt_history_is_refused() {
     let reply = call(&dir.0, json!({"op":"record","text":"third"}), false);
     assert_eq!(reply["error"], "invalid genome store");
     assert_eq!(fs::read(log).unwrap(), b"[null]");
+}
+
+#[test]
+fn default_profile_uses_the_v005_store() {
+    let dir = Session::new();
+    let body = json!({"op":"record","text":"a"});
+    let default = call_with_args(&dir.0, &[], body.clone(), true);
+    let compat = call(&dir.0, body, true);
+    assert_eq!(default, compat);
+    let events: Vec<Value> =
+        serde_json::from_slice(&fs::read(dir.0.join(".woland-v005.json")).unwrap()).unwrap();
+    assert_eq!(events.len(), 1);
 }

@@ -6,8 +6,11 @@ use std::io::Write;
 use std::process::{Command, Stdio};
 
 fn run(cmd: &str, body: Value) -> (i32, Value) {
+    run_raw(&serde_json::json!({"cmd": cmd, "body": body}).to_string())
+}
+
+fn run_raw(input: &str) -> (i32, Value) {
     let bin = env!("CARGO_BIN_EXE_woland_v013");
-    let input = serde_json::json!({"cmd": cmd, "body": body}).to_string();
     let mut child = Command::new(bin)
         .args(["--compat", "v001"])
         .stdin(Stdio::piped())
@@ -78,6 +81,23 @@ fn refuses_float_in_hashed_field() {
     assert_eq!(code, 1);
     assert_eq!(body["ok"], false);
     assert_eq!(body["error"], "float in hashed field");
+}
+
+#[test]
+fn refuses_negative_zero_as_a_float_in_hashed_fields() {
+    let (code, body) = run_raw(r#"{"cmd":"canon","body":{"n":-0}}"#);
+    assert_eq!(code, 1);
+    assert_eq!(body, json!({"ok":false,"error":"float in hashed field"}));
+}
+
+#[test]
+fn rejects_out_of_range_numbers_during_intake() {
+    let (code, body) = run_raw("{\"cmd\":\"canon\",\"body\":\n[1e400]}");
+    assert_eq!(code, 1);
+    assert_eq!(
+        body,
+        json!({"ok":false,"error":"stdin is not JSON: number out of range at line 2 column 6"})
+    );
 }
 
 #[test]

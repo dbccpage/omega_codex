@@ -59,4 +59,3 @@ pub fn symbol(body: &Value) -> Result<Value, String> {
     };
     Ok(success(outcome.row(candidate)))
 }
-

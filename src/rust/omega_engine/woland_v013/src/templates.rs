@@ -97,5 +97,3 @@ pub fn mine_operads_templated(body: &Value) -> Result<Value, String> {
         "operads": operads
     })))
 }
-
-

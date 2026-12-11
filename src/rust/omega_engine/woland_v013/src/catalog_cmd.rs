@@ -62,4 +62,3 @@ pub fn catalog_lookup(body: &Value) -> Result<Value, String> {
     };
     Ok(success_catalog(row))
 }
-

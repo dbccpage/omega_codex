@@ -35,4 +35,3 @@ pub fn tower(body: &Value) -> Result<Value, String> {
         "s":map["s"],"d":map["d"],"b":map["b"],"demand":next,"demand_step_written":write}),
     ))
 }
-

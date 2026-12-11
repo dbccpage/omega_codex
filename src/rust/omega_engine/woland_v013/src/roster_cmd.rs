@@ -24,4 +24,3 @@ pub fn roster_bind(body: &Value) -> Result<Value, String> {
                       "call_list":roster::ACTIVE}),
     ))
 }
-

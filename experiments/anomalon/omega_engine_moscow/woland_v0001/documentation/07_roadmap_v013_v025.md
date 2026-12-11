@@ -47,6 +47,11 @@ Per-profile wire differences are preserved: v001–v004 refusals emit
 accepts `traces` alone and refuses `prompt_template_id`, v011
 requires both, each profile rejects the other's input.
 
+The crate requires Rust 1.90 or later. The `lean` command invokes Lean 4.33.0
+with the caller's OS permissions. Its import check restricts the source
+syntax and the receipt records the compiler exit and output flags. Use
+trusted snippets when running the command on the host.
+
 v001–v012 remain available as compatibility oracles and recorded
 source versions. Their status as maintained implementations retires
 when callers select the v013 routes and the comparisons in the v013

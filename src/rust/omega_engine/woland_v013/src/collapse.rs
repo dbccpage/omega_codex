@@ -20,4 +20,3 @@ pub fn collapse(body: &Value) -> Result<Value, String> {
     labels.dedup();
     Ok(success(json!({"labels":labels})))
 }
-
