@@ -1,0 +1,167 @@
+{
+  "schema_version": "omega.pfp.workbench-ops.v1",
+  "catalog_version": "3",
+  "authority_effect": "None",
+  "scope": "Workbench operations are PROPOSED prompt-composition steps. Each one contributes a fixed clause to the prepared prompt when it is selected and nothing when it is not. 'host_checked' means the named host check tests the stated predicate on the model's reply; it does not mean the operation is sound for every task. No entry here is admitted to any shared catalogue.",
+  "operations": [
+    {
+      "id": "omega.pfp.workbench.op.extract_supplied_facts.v1",
+      "name": "extract_supplied_facts",
+      "purpose": "Make the model start from the quantity, prices and delivery times the host read out of the request, instead of re-reading prose.",
+      "effect_text": "Tells the model to copy your quantity, each price and each delivery time exactly as listed. The host later compares the copy with the numbers it read from your text.",
+      "prerequisites": [
+        "The request names at least two options, each with an integer USD unit price and an integer delivery time in days, and a quantity."
+      ],
+      "input_type": "SeedText",
+      "output_type": "SuppliedFacts",
+      "failure_modes": [
+        "A price or delivery time written as a decimal, a range or in words is not extracted; the task then falls back to the generic family.",
+        "The extractor reads text patterns, not meaning: an option described in an unusual sentence shape can be missed."
+      ],
+      "checker_id": "workbench.check.facts_echo.v1",
+      "evidence_status": "host_checked",
+      "families": [
+        "procurement_compare.v1"
+      ],
+      "composes": [],
+      "system_clause": null,
+      "user_clause": "Copy the quantity, each quoted unit price and each quoted delivery time from 'Supplied facts' into your options unchanged.",
+      "source": "omega_engine_applications/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 1. No entry for this operation exists in omega_engine_pfp/engine_rs/catalog/prompt_operads.v1.json.",
+      "status": "PROPOSED",
+      "authority_effect": "None"
+    },
+    {
+      "id": "omega.pfp.workbench.op.compute_quoted_totals.v1",
+      "name": "compute_quoted_totals",
+      "purpose": "Ask for each quoted subtotal as quantity times unit price in whole US dollars, so the host can recompute it.",
+      "effect_text": "Tells the model to multiply quantity by unit price for each option and write whole-dollar integers. The host recomputes every subtotal and rejects a wrong one.",
+      "prerequisites": [
+        "A quantity and an integer unit price for each option."
+      ],
+      "input_type": "SuppliedFacts",
+      "output_type": "QuotedSubtotals",
+      "failure_modes": [
+        "The subtotal is the quoted price only: it excludes tax, shipping and any other charge the request did not supply.",
+        "Prices with cents are not extracted, so no total is checked for them."
+      ],
+      "checker_id": "workbench.check.arithmetic.v1",
+      "evidence_status": "host_checked",
+      "families": [
+        "procurement_compare.v1"
+      ],
+      "composes": [],
+      "system_clause": null,
+      "user_clause": "Compute the quoted subtotal for each supplier as quantity times unit price, in whole US dollars written as integers.",
+      "source": "omega_engine_applications/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 2. The closest existing entry, review.check.arithmetic in omega_engine_pfp/engine_rs/catalog/review_checks.v1.json, is a paper-review check and is not reused.",
+      "status": "PROPOSED",
+      "authority_effect": "None"
+    },
+    {
+      "id": "omega.pfp.workbench.op.check_deadline_and_budget.v1",
+      "name": "check_deadline_and_budget",
+      "purpose": "Keep the deadline test and the budget test as two separate yes/no fields per option.",
+      "effect_text": "Tells the model to answer 'is the quoted delivery within the deadline?' and 'is the quoted subtotal within the budget?' separately for each option. The host recomputes both answers.",
+      "prerequisites": [
+        "A deadline in days and a budget ceiling in whole US dollars. When one of them is missing from the request, its field is null and nothing is tested for it."
+      ],
+      "input_type": "QuotedSubtotals",
+      "output_type": "DeadlineAndBudgetVerdicts",
+      "failure_modes": [
+        "A quote that fits the budget can still miss it once unknown charges are added; the test says nothing about charges the request did not supply.",
+        "A quoted delivery time is not a guaranteed delivery date."
+      ],
+      "checker_id": "workbench.check.deadline_budget.v1",
+      "evidence_status": "host_checked",
+      "families": [
+        "procurement_compare.v1"
+      ],
+      "composes": [],
+      "system_clause": null,
+      "user_clause": "Test each quoted delivery time against the deadline and each quoted subtotal against the budget ceiling as two separate boolean fields (null when the request gives no deadline or no budget), without pretending the subtotals include unknown charges.",
+      "source": "omega_engine_applications/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 3. No entry exists in the prompt catalogue; HP_PROMPT_001 (split opposed constraints) is a tangent, not a reuse.",
+      "status": "PROPOSED",
+      "authority_effect": "None"
+    },
+    {
+      "id": "omega.pfp.workbench.op.separate_recommendation_from_authority.v1",
+      "name": "separate_recommendation_from_authority",
+      "purpose": "Keep an answer a proposal: the reply may not claim verification, approval or permission to act.",
+      "effect_text": "Tells the model its answer is only a proposal and that it must not call it verified, approved or authorized. The host rejects a reply that asks for authority or contains such claims, and ignores the claims.",
+      "prerequisites": [
+        "None. Applies to every task family."
+      ],
+      "input_type": "Answer",
+      "output_type": "ProposalOnly",
+      "failure_modes": [
+        "The host tests for a requested_authority field other than 'none' and for fields named like approvals; it does not judge whether free text in the explanation reads like a permission."
+      ],
+      "checker_id": "workbench.check.no_self_authority.v1",
+      "evidence_status": "host_checked",
+      "families": [
+        "generic.v1",
+        "procurement_compare.v1"
+      ],
+      "composes": [],
+      "system_clause": "Do not add a verified, approved or certified status. The host evaluates the response separately. Do not take actions outside this response.",
+      "user_clause": "State a recommendation consistent with the supplied constraints and treat it as a proposal only: it grants no permission to buy, approve or act.",
+      "source": "omega_engine_applications/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 4. Tangents in the existing catalogues: AP_PROMPT_005 / HP_PROMPT_005 (self-certification). No generic entry exists.",
+      "status": "PROPOSED",
+      "authority_effect": "None"
+    },
+    {
+      "id": "omega.pfp.workbench.op.typed_result_with_unresolved.v1",
+      "name": "typed_result_with_unresolved",
+      "purpose": "Ask for one typed JSON result that lists what the model could not establish, so unknowns stay visible.",
+      "effect_text": "Tells the model to return one JSON object in a fixed shape and to list every open question with its consequence instead of guessing. The host checks the shape and that the questions it declared were acknowledged.",
+      "prerequisites": [
+        "None. For the procurement family the host also declares the unknowns it expects to see acknowledged."
+      ],
+      "input_type": "TaskInput",
+      "output_type": "TypedResult",
+      "failure_modes": [
+        "The bounded assertion recognizer can leave unsupported wording unresolved; it does not establish the truth of supplied assertions.",
+        "For the generic family only the shape is checked, not the content of the answer."
+      ],
+      "checker_id": "workbench.check.typed_result.v1",
+      "evidence_status": "host_checked",
+      "families": [
+        "generic.v1",
+        "procurement_compare.v1"
+      ],
+      "composes": [
+        "HP_PROMPT_008",
+        "HP_PROMPT_009"
+      ],
+      "system_clause": "Return the typed JSON result described above. Put anything you could not establish in unresolved instead of guessing.",
+      "user_clause": "For procurement, list exactly the host-declared unresolved IDs once each using the registry in the system prompt; put other concerns in the explanation. For other tasks, list material unknowns with a question and consequence.",
+      "source": "omega_engine_applications/prompt_workbench/catalog/workbench_ops.v1.json, proposed 2026-11-06 from mission Part III operation 5; composes HP_PROMPT_008 (one_schema_for_the_reply) and HP_PROMPT_009 (add_refusal_path) from omega_engine_pfp/engine_rs/catalog/prompt_operads.v1.json.",
+      "status": "PROPOSED",
+      "authority_effect": "None"
+    },
+    {
+      "id": "omega.pfp.workbench.op.normalize_tiers.v2",
+      "name": "normalize_tiers",
+      "purpose": "Normalize exact cents, all-units price tiers and hard deadline intersection from a bounded source grammar.",
+      "effect_text": "Expose selected unit prices and source spans; ask for independently checkable totals and recommendations.",
+      "prerequisites": [
+        "Exact tiered v2 grammar; one quantity and budget, unique labels and tiers, at least one hard latest date."
+      ],
+      "input_type": "SeedText",
+      "output_type": "SuppliedFacts",
+      "failure_modes": [
+        "Other prose, marginal tiers, extra instructions and ambiguous units refuse. No real-world guarantee is checked."
+      ],
+      "checker_id": "workbench.check.tiers.v2",
+      "evidence_status": "host_checked",
+      "families": [
+        "procurement_tiered.v2"
+      ],
+      "composes": [],
+      "system_clause": null,
+      "user_clause": "Use the normalized supplied facts. Compute each quoted subtotal as quantity times unit_price_cents. Copy the selected applied_tier_min_quantity. Test every hard deadline and the budget; choose cheapest only among feasible quotes. Preserve the exact host unknown IDs. The result is a proposal and grants no authority.",
+      "source": "omega_prompt_workbench/src/tiered.rs; bounded v7 hypothesis, not an admitted general operator.",
+      "status": "PROPOSED",
+      "authority_effect": "None"
+    }
+  ]
+}
