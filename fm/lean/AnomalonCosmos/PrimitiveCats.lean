@@ -1,4 +1,4 @@
-import PrimDiff
+import Aleph.«0.0.2.3.0.PrimDiff»
 
 /-!
 # Categories of primitive difference

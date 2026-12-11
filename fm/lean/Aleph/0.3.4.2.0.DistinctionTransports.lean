@@ -1,9 +1,9 @@
 import Aleph.«0.0.2.0.1.OccurrenceSupport»
-import FourStartingPoints
+import Aleph.«0.2.5.0.8.FourStartingPoints»
 import NoOutside
-import U0Beginning
-import KeepEndorsement
-import ContextProgram
+import Aleph.«0.2.4.0.22.U0Beginning»
+import Aleph.«0.3.5.0.3.KeepEndorsement»
+import Aleph.«0.2.5.0.3.ContextProgram»
 import Aleph.«0.3.4.0.0.LearnerRun»
 
 /-!

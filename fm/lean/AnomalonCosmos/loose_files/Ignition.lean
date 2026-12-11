@@ -1,11 +1,11 @@
-import DerivationBasic
-import Inertia
-import Mention
-import Progress
+import Aleph.«0.0.2.3.3.DerivationBasic»
+import Aleph.«0.4.4.0.64.Inertia»
+import Aleph.«0.4.4.0.76.Mention»
+import Aleph.«0.4.4.0.102.Progress»
 import Aleph.«0.1.3.1.0.GrammarMinimum»
-import Rounds
-import Compression
-import PresentationRelativity
+import Aleph.«0.4.4.0.116.Rounds»
+import Aleph.«0.4.4.0.17.Compression»
+import Aleph.«0.4.4.0.99.PresentationRelativity»
 import LocalReuse
 
 /-!
