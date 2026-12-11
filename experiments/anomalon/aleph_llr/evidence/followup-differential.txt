@@ -1,0 +1,119 @@
+exhaustive_cases 7381
+stress_cases 120
+adversarial_cases 7
+lean_agreement 7508
+caught invertConsistency expected=True actual=False input={"rows": [], "word": [], "dict": []}
+caught invertCanonicality expected=True actual=False input={"rows": [], "word": [], "dict": []}
+caught omitConsistency expected=False actual=True input={"rows": [[0, 0], [0, 1]], "word": [0, 0], "dict": [0]}
+caught orInsteadOfAnd expected=False actual=True input={"rows": [[0, 0], [0, 1]], "word": [0, 0], "dict": [0]}
+caught omitCanonicality expected=False actual=True input={"rows": [[0, 7], [1, 9], [2, 7]], "word": [0, 1, 0], "dict": [7, 9]}
+caught wordOnly expected=False actual=True input={"rows": [[0, 7], [1, 9], [2, 7]], "word": [1, 0, 1], "dict": [7, 9]}
+caught dictOnly expected=False actual=True input={"rows": [[0, 7], [1, 9], [2, 7]], "word": [2, 0, 2], "dict": [9, 7]}
+'Aleph.FiniteReport.IR.FactorsOn' does not depend on any axioms
+'Aleph.FiniteReport.IR.LLR' does not depend on any axioms
+'Aleph.FiniteReport.IR.payload' does not depend on any axioms
+'Aleph.FiniteReport.IR.dictOfClasses' does not depend on any axioms
+'Aleph.FiniteReport.IR.llrOfPresentation' does not depend on any axioms
+'Aleph.FiniteReport.IR.llrOfRows' does not depend on any axioms
+'Aleph.FiniteReport.IR.llrCheck' does not depend on any axioms
+'Aleph.FiniteReport.IR.posOf_get' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.dict_read' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.dict_length' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.llr_bounded' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.llr_classifies_pointwise' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.reembed' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.reembed_on' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.llr_idempotent' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.nat_bbq_self' does not depend on any axioms
+'Aleph.FiniteReport.IR.list_beq_self' does not depend on any axioms
+'Aleph.FiniteReport.IR.llrCheck_exact' does not depend on any axioms
+'Aleph.FiniteReport.IR.BoundLLR' does not depend on any axioms
+'Aleph.FiniteReport.IR.boundLLRCheck' does not depend on any axioms
+'Aleph.FiniteReport.IR.boundLLRCheck_exact' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.llrCheck_implies_check' does not depend on any axioms
+'Aleph.FiniteReport.IR.llr_reconstructs_row' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.replay_seven_nine_seven' does not depend on any axioms
+'Aleph.FiniteReport.IR.holdout_duplicate_rejected' does not depend on any axioms
+'Aleph.FiniteReport.IR.zeroStatus' does not depend on any axioms
+'Aleph.FiniteReport.IR.zeroStatus_on_unit_interval' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.holdout_shared_kernel_blocks_succ' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.decode' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.decode_eq_of_gets' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.labels_length' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.word_get?' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.word_at' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.decode_llrOfPresentation' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.domain_length' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.domain_map_read' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.llrCheck_iff_canonical' does not depend on any axioms
+'Aleph.FiniteReport.IR.llr_decode_rows' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.accepted_word_length' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.accepted_label_bounded' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.dedup_nodup' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.posOf_getElem' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.class_singleton' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.payload_singleton' does not depend on any axioms
+'Aleph.FiniteReport.IR.map_payload_nodup' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.dict_nodup' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.class_index_in_word' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.accepted_dict_distinct' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.accepted_slots_used' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.accepted_unique' does not depend on any axioms
+'Aleph.FiniteReport.IR.rows797' does not depend on any axioms
+'Aleph.FiniteReport.IR.reject_other_numbering' does not depend on any axioms
+'Aleph.FiniteReport.IR.reject_swapped_literals' does not depend on any axioms
+'Aleph.FiniteReport.IR.reject_padding' does not depend on any axioms
+'Aleph.FiniteReport.IR.reject_gap_class' does not depend on any axioms
+'Aleph.FiniteReport.IR.reject_out_of_range' does not depend on any axioms
+'Aleph.FiniteReport.IR.reject_truncated_word' does not depend on any axioms
+'Aleph.FiniteReport.IR.reject_extra_occurrence' does not depend on any axioms
+'Aleph.FiniteReport.IR.empty_certificate' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.missing_entry_does_not_default' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.consistent_duplicate_accepted' does not depend on any axioms
+'Aleph.FiniteReport.IR.normalization_does_not_validate_conflict' does not depend on any axioms
+'Aleph.FiniteReport.IR.same_column_different_sources' does not depend on any axioms
+'Aleph.FiniteReport.IR.agreeExceptTwo' does not depend on any axioms
+'Aleph.FiniteReport.IR.outside_enumeration_is_invisible' does not depend on any axioms
+'Aleph.FiniteReport.IR.columnRows' does not depend on any axioms
+'Aleph.FiniteReport.IR.lookup_shift' does not depend on any axioms
+'Aleph.FiniteReport.IR.normalizeColumn' does not depend on any axioms
+'Aleph.FiniteReport.IR.selectOccs' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.restrictColumn' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.restrictCert' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.column_lookup' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.column_mem_bound' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.column_consistent' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.column_values' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.column_domain_read' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.select_shift' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.select_range' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.restrict_agrees' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.restrict_identity' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.restrict_then_restrict' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.selectOccs_getElem?' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.selectOccs_flatten' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.restrict_flatten' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.IR.incrementalNormalize' does not depend on any axioms
+'Aleph.FiniteReport.IR.incremental_is_batch' does not depend on any axioms
+'Aleph.FiniteReport.IR.restrict_797' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.append_renumbers' does not depend on any axioms
+'Aleph.FiniteReport.IR.reversal_renumbers' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.injective_literal_example' does not depend on any axioms
+'Aleph.FiniteReport.IR.merge_renormalizes' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.row_order_changes_classes' depends on axioms: [propext]
+'Aleph.FiniteReport.IR.map_singleton' does not depend on any axioms
+'Aleph.FiniteReport.IR.sigs_mapped' does not depend on any axioms
+'Aleph.FiniteReport.IR.memB_map_inj' does not depend on any axioms
+'Aleph.FiniteReport.IR.dedup_map_inj' does not depend on any axioms
+'Aleph.FiniteReport.IR.map_payload_of_singletons' does not depend on any axioms
+'Aleph.FiniteReport.IR.observed_image_injective' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.ir_factorsOn_compression' does not depend on any axioms
+'Aleph.FiniteReport.ir_factorsOn_relative' does not depend on any axioms
+'Aleph.FiniteReport.accepted_llr_obstruction_iff' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.accepted_llr_factors_iff' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.accepted_llr_readout_iff' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.accepted_llr_adequate_iff' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.accepted_llr_row_obstruction_iff' depends on axioms: [propext, Quot.sound]
+'Aleph.FiniteReport.empty_decode_is_not_total_empty_decoder' depends on axioms: [propext]
+public_source_declarations 106
+historical_pending_declarations_audited 74

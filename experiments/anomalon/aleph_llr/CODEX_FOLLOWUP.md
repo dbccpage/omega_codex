@@ -2,20 +2,29 @@
 
 AuthorityEffect: None.
 
-Independent hostile testing remains pending. This note is the handoff, not a test result.
+The [follow-up receipt](evidence/receipt.v2.json) records the original draft
+build reproduction, the follow-up build, the Lean differential and mutation
+runs, and the declaration axiom census.
 
-## Still open
+## Formal results
 
-- Reproduce `lake build "Aleph.«0.8.1.0.4.LastLiteralReportReadout»"` from the root package `omega_codex` on the PR head, using Lean `v4.33.0`.
-- Differentially compare this reference script with the Lean `llrOfRows` and `llrCheck` definitions. The script does not call Lean.
-- Mutate the checker implementation. The seven candidate certificates in the reference script do not do that.
-- Stress inputs beyond length 4 and the alphabet `{0,1,2}`.
-- Prove restriction composition on one flattened occurrence-index list. `restrict_then_restrict` only chains decode, select, and normalize.
-- Add a wrapper if a swarm receipt or cache must bind the certificate to the ordered source list and the input identity. The Lean examples do not implement that wrapper.
-- Print axioms for the public declarations listed as pending in `evidence/receipt.v1.json`. The current log covers only declarations that already contain `#print axioms`.
-- Do not treat `incremental_is_batch` as an incremental algorithm or a performance result.
-- Do not treat acceptance of `normalizedRows` as acceptance of an inconsistent original table.
+- `selectOccs_flatten` and `restrict_flatten` compose two restrictions by
+  selecting the second indices from the first index list and normalizing
+  once. The first selection must succeed, even when the second index list
+  is empty. Reordering and repetition are allowed.
+- `BoundLLR` and `boundLLRCheck_exact` verify the expected input identity,
+  the exact ordered source list (including repetitions), and the underlying
+  LLR check. A caller must obtain the expected identity from its own trusted
+  context. No cache or receipt integration is required to use this checker.
+- `incremental_is_batch` expresses batch normalization by reflexivity.
+  Acceptance of a normalized table says nothing about the consistency of
+  the original table.
 
-## Superseded log
+## Evidence scope
 
-`evidence/superseded/llr-laws2-contains-sorryAx.txt`, when present, is an earlier failed elaboration. It is not acceptance evidence. Do not mix its axiom lines with the receipt.
+The axiom census covers explicit public source declarations in the three
+last-literal modules, including all 74 declarations listed as pending in
+the original receipt. The original reference-only sweep and the earlier
+failed elaboration retain their own evidence. The failed
+[Lean elaboration log](evidence/superseded/llr-laws2-contains-sorryAx.txt)
+is superseded.

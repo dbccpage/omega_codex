@@ -2,7 +2,7 @@
 
 AuthorityEffect: None.
 
-This directory records the reference checker and the import walk for the finite last-literal report modules. A hash in the receipt identifies bytes. It does not prove a theorem.
+This directory records the reference and Lean audits and the import walk for the finite last-literal report modules. A hash in the receipt identifies bytes. It does not prove a theorem.
 
 The Lean sources are:
 
@@ -16,6 +16,13 @@ fm/lean/Aleph/0.8.1.0.4.LastLiteralReportReadout.lean
 
 `import_audit.py` follows explicit `import` lines from `0.8.1.0.4.LastLiteralReportReadout.lean`. A path under `fm/lean/Math` is not a Mathlib import. The walk is not a census of every Aleph file.
 
-`llrCheck_iff_canonical` is the same statement as `llrCheck_exact`. `incrementalNormalize` delegates to batch normalization, and `incremental_is_batch` is `rfl`. `restrict_then_restrict` is sequential decode-and-normalize agreement. Composition through one flattened occurrence-index list is open. No wrapper here binds a certificate to a source list for a cache or receipt.
+From the root package with Lean 4.33.0, build and run the differential audit.
 
-Codex follow-up is `CODEX_FOLLOWUP.md`.
+```sh
+lake build 'Aleph.«0.8.1.0.4.LastLiteralReportReadout»'
+python3 -B experiments/anomalon/aleph_llr/differential_check.py
+```
+
+The differential audit runs `llrOfRows` and `llrCheck` in Lean against the Python oracle. It also runs alternate Lean checker implementations and records an input that exposes each changed behavior. The same command prints axioms for the explicit public declarations in the three modules.
+
+See the [follow-up note](CODEX_FOLLOWUP.md) for flattened restriction and source binding, and the [follow-up receipt](evidence/receipt.v2.json) for exact source and evidence hashes.
