@@ -68,7 +68,6 @@ defaultTargets = [
   "VarietyGraph",
   "ClassicalActionWave",
   "RaveraDfmTree",
-  "AlphaEngineFormal",
   "CompositionalAssurance"
 ]
 
@@ -1396,18 +1395,6 @@ roots = ["Proposal"]
 name = "RecoveredResidualNonCreation"
 srcDir = "fm/lean/Studies/Integration/RecoveredSources/PapersLeanRecovery/N027TheAuthorityFirewallAMachineCheckedSeparationOfEvidenceFromAuthorityInFiniteSystems/Lean4"
 roots = ["ResidualNonCreation"]
-
-[[lean_lib]]
-name = "AlphaEngineFormal"
-srcDir = "lean4"
-roots = [
-  "AlphaEngine.Kernel",
-  "AlphaEngine.Grades",
-  "AlphaEngine.Phases",
-  "AlphaEngine.Branch",
-  "AlphaEngine.Lift",
-  "AlphaEngineAxioms"
-]
 
 [[lean_lib]]
 name = "CompositionalAssuranceMath"
