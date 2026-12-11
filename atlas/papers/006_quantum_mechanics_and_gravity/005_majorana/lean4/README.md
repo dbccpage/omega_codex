@@ -2,7 +2,7 @@
 
 **AuthorityEffect:** None.
 
-The estate library to edit is [fm/lean/Sciences/Physics/Quantum/Majorana/](../../../../../fm/lean/Sciences/Physics/Quantum/Majorana/) (`MajoranaQuantum`, Lean `v4.33.0`, zero Mathlib in `fm/lean/lakefile.toml`). This directory keeps byte copies of those Core modules, the Ising and Kitaev imports, `Majorana/Recovery.lean`, the contract modules, and a Mathlib companion under `mathlib/`. Edit the estate library, then refresh the copies. From this directory:
+The estate library to edit is [fm/lean/Sciences/Physics/Quantum/Majorana/](../../../../../fm/lean/Sciences/Physics/Quantum/Majorana/) (`MajoranaQuantum`, Lean `v4.33.0`, zero Mathlib in `fm/lean/lakefile.toml`). This directory keeps byte copies of those modules as flat filenames. `MajoranaReadoutObstructions.lean` is the copy of the estate `ReadoutObstructions.lean`. The Mathlib companions `EvaluatorControls.lean`, `TetronHomology.lean`, and `MajoranaCliffordParity.lean` sit here too. Their Lake package remains `mathlib/` on Lean v4.36.0, with `srcDir = ".."`. Edit the estate library, then refresh the copies. From this directory:
 
 ```powershell
 lake build MajoranaPaper

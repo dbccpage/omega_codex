@@ -25,7 +25,7 @@ countermodel: Two declared states have the same first-coordinate reading and dif
 
 obstructs: Inferring a distinction from a reading that is constant across it. A parity signal, a conductance peak or a capacitance shift needs a model of the alternative states it excludes.
 
-**Lean / Rust / Receipt Pointers** `kernel_blocks_linear_decoder› accepts an arbitrary decoder and an equality of readings. `augmented_probe_separates› accepts an inequality of the additional readings. `DetectorAdequacyAudit› also checks exact finite measurement matrices. [Lean witnesses](lean4/Majorana/ExactWitnesses.lean) · [Python evaluator](code/majorana_transfer_bounds.py)
+**Lean / Rust / Receipt Pointers** `kernel_blocks_linear_decoder› accepts an arbitrary decoder and an equality of readings. `augmented_probe_separates› accepts an inequality of the additional readings. `DetectorAdequacyAudit› also checks exact finite measurement matrices. [Lean witnesses](lean4/ExactWitnesses.lean) · [Python evaluator](code/majorana_transfer_bounds.py)
 
 The Microsoft question arises at precisely this step. Interferometric single-shot parity measurement motivates the target observable. Connecting an instrument output to a Majorana zero mode further requires predictions for trivial alternatives, including an Andreev bound state, under the same measurement protocol. For binary edge events, a violated island relation can also result from readout error, scheduling, calibration drift or an incorrect carrier. Adjacent bilinears $i\gamma_a\gamma_b$ and $i\gamma_b\gamma_c$ anticommute. A joint record of their values needs a schedule and back-action model. [Aghaee et al., *Interferometric single-shot parity measurement in InAs–Al hybrid devices*](https://doi.org/10.1038/s41586-024-08445-2)
 
@@ -49,7 +49,7 @@ countermodel: With $D_0=D_1=[1]$ and $r=[1]$, the residual is both in the image 
 
 obstructs: Using the trichotomy before checking the cochain condition. The executable returns `RepresentationInvalid›.
 
-**Lean / Rust / Receipt Pointers** `trichotomy_pairwise_disjoint› proves the three exclusions given a complex. `nilpotency_refusal_sound› uses a vector witnessing failed composition. `gaussian_elimination_cubic_bound› unfolds a declared cost $n^3$ and proves reflexivity. The algorithmic argument above and the implementation supply the elimination result. [Core Lean](lean4/Majorana/Core.lean) · [Python terminalizer](code/python/omega_engine_majorana/engines/terminalizer.py)
+**Lean / Rust / Receipt Pointers** `trichotomy_pairwise_disjoint› proves the three exclusions given a complex. `nilpotency_refusal_sound› uses a vector witnessing failed composition. `gaussian_elimination_cubic_bound› unfolds a declared cost $n^3$ and proves reflexivity. The algorithmic argument above and the implementation supply the elimination result. [Core Lean](lean4/Core.lean) · [Python terminalizer](code/python/omega_engine_majorana/engines/terminalizer.py)
 
 ### A three-channel calculation
 
@@ -81,13 +81,13 @@ countermodel: On the $2\times2$ periodic grid the zero record and a nontrivial c
 
 obstructs: Recovering the logical class of an arbitrary closed record from its face syndrome alone.
 
-**Lean / Rust / Receipt Pointers** The equivalence above is a prose proof. The local Lean file proves `torus_no_syndrome_only_decoder› for the eight-edge carrier and verifies its finite counts. [Readout obstructions](lean4/Majorana/ReadoutObstructions.lean) · [Readout tests](code/python/omega_engine_majorana/tests/test_finite_readout.py)
+**Lean / Rust / Receipt Pointers** The equivalence above is a prose proof. The local Lean file proves `torus_no_syndrome_only_decoder› for the eight-edge carrier and verifies its finite counts. [Readout obstructions](lean4/MajoranaReadoutObstructions.lean) · [Readout tests](code/python/omega_engine_majorana/tests/test_finite_readout.py)
 
 ### Two loops, four classes, zero correction radius
 
 Four vertices, eight ordered edges and four faces give $2^8=256$ records. Both boundary matrices have rank three. Thus $Z$ contains 32 records, $B$ contains eight, and $Z/B$ has four classes of eight. Horizontal and vertical loop parities are invariant under adding a vertex coboundary. On closed records their simultaneous kernel is exactly $B$. Consequently they name each class. For the task of identifying all four classes, two binary readings suffice and one binary reading cannot encode four outcomes. The loops must actually be observable.
 
-For correction, let $d$ be the least weight in $Z\setminus B$. All weight-one records on this grid are open, and a weight-two closed loop is nontrivial. Hence $d=2$ and the guaranteed radius $\lfloor(d-1)/2\rfloor$ is zero. This follows from the criterion applied to a Hamming ball. Two errors of weight at most $t$ differ on at most $2t$ edges. Conversely a minimum logical vector of weight $d\le 2t$ can be split into two such errors. Reading out a class and correcting every single fault are thus different specifications on the same eight edges. [Distance proof](lean4/Majorana/TorusDistance.lean) · [Local finite readout](code/python/omega_engine_majorana/engines/finite_readout.py)
+For correction, let $d$ be the least weight in $Z\setminus B$. All weight-one records on this grid are open, and a weight-two closed loop is nontrivial. Hence $d=2$ and the guaranteed radius $\lfloor(d-1)/2\rfloor$ is zero. This follows from the criterion applied to a Hamming ball. Two errors of weight at most $t$ differ on at most $2t$ edges. Conversely a minimum logical vector of weight $d\le 2t$ can be split into two such errors. Reading out a class and correcting every single fault are thus different specifications on the same eight edges. [Distance proof](lean4/TorusDistance.lean) · [Local finite readout](code/python/omega_engine_majorana/engines/finite_readout.py)
 
 ## 4. Tetron arrays and the cost of a representative
 
@@ -111,7 +111,7 @@ countermodel: The superseded tetron builder fills each independent graph cycle w
 
 obstructs: Reading graph cycle rank as logical dimension, or claiming different minimizers for unweighted $\ell^1$ and $\ell^2$ on this alphabet. In particular $\|r\|_2=\sqrt{\operatorname{wt}(r)}$.
 
-**Lean / Rust / Receipt Pointers** `odd_parity_cut_weak_duality› proves the summed inequality after clearing denominators under the primal and dual inequalities. The local reporter computes ranks from entries. The Lean topology enumeration in `Core› returns the Betti numbers assigned to its tags. [Exact witnesses](lean4/Majorana/ExactWitnesses.lean) · [Search and LP verifier](code/python/omega_engine_majorana/engines/harmonic.py) · [Carrier construction](code/python/omega_engine_majorana/carriers/surface_carrier.py)
+**Lean / Rust / Receipt Pointers** `odd_parity_cut_weak_duality› proves the summed inequality after clearing denominators under the primal and dual inequalities. The local reporter computes ranks from entries. The Lean topology enumeration in `Core› returns the Betti numbers assigned to its tags. [Exact witnesses](lean4/ExactWitnesses.lean) · [Search and LP verifier](code/python/omega_engine_majorana/engines/harmonic.py) · [Carrier construction](code/python/omega_engine_majorana/carriers/surface_carrier.py)
 
 ## 5. Two Kitaev rings with the same spectrum
 
@@ -134,7 +134,7 @@ countermodel: The spectra agree even when measured separately at both twists. On
 
 obstructs: Identifying the parity product using spectroscopy alone or assigning a unique ground-state parity by this sign rule at a gap closing.
 
-**Lean / Rust / Receipt Pointers** `kitaev_ring_equal_sq_all_L› proves skew symmetry and the matrix-square identities. `kitaev_ring_parity_product_separates_all_L› computes the two products using the recursively defined Pfaffian. The independent integer replay checks $L=2,\ldots,12$ and the three-site controls. [Lean proofs](lean4/Majorana/ReadoutObstructions.lean) · [Python replay](code/python/readout_replay.py) · [Rust replay](code/rust/readout_replay.rs)
+**Lean / Rust / Receipt Pointers** `kitaev_ring_equal_sq_all_L› proves skew symmetry and the matrix-square identities. `kitaev_ring_parity_product_separates_all_L› computes the two products using the recursively defined Pfaffian. The independent integer replay checks $L=2,\ldots,12$ and the three-site controls. [Lean proofs](lean4/MajoranaReadoutObstructions.lean) · [Python replay](code/python/readout_replay.py) · [Rust replay](code/rust/readout_replay.rs)
 
 ## 6. Exact Ising algebra
 
@@ -142,7 +142,7 @@ obstructs: Identifying the parity product using spectroscopy alone or assigning 
 
 **Holds On (Terms)** Fix these fusion and phase conventions. Python reduces polynomials in $\zeta_{16}$ modulo $x^8+1$ with rational coefficients. Lean checks the identities in the integral presentation after clearing powers of two.
 
-**Discharges / Extends** The calculation supplies exact equality for the matrices used in the software. The CAR and Jordan–Wigner sources give a separate algebraic representation of Majorana generators. Their anticommutation and parity identities support bookkeeping of sectors and braids. The sign-cancellation argument pairs opposite signed contributions under a specified involution. Applying it to a sampling problem also requires that problem's measure and symmetry. [Jordan–Wigner proof](lean4/WitnessedDifference/CarJordanWigner.lean) · [Clifford parity](lean4/mathlib/MajoranaCliffordParity.lean) · [Sign and Kitaev controls](lean4/Majorana/GinAndKitaev.lean)
+**Discharges / Extends** The calculation supplies exact equality for the matrices used in the software. The CAR and Jordan–Wigner sources give a separate algebraic representation of Majorana generators. Their anticommutation and parity identities support bookkeeping of sectors and braids. The sign-cancellation argument pairs opposite signed contributions under a specified involution. Applying it to a sampling problem also requires that problem's measure and symmetry. [Jordan–Wigner proof](lean4/CarJordanWigner.lean) · [Clifford parity](lean4/MajoranaCliffordParity.lean) · [Sign and Kitaev controls](lean4/GinAndKitaev.lean)
 
 **Counterexamples / Excluded Scope**
 
@@ -150,7 +150,7 @@ countermodel: A finite matrix model supplies the same $F,R$ identities without a
 
 obstructs: Inferring a performed braid, a full modular tensor category, a universal gate set, or a generic solution of the fermion sign problem from these identities.
 
-**Lean / Rust / Receipt Pointers** `z16_ising_f_sq_eq_id›, `z16_ising_yang_baxter› and `z16_ising_hexagon_all› are the exact Lean statements. The last theorem has two Boolean channel indices. [Exact Lean witnesses](lean4/Majorana/ExactWitnesses.lean) · [Cyclotomic Python verifier](code/python/omega_engine_majorana/engines/exact_algebraic_verifier.py) · [Nayak et al., *Non-Abelian anyons and topological quantum computation*](https://doi.org/10.1103/RevModPhys.80.1083)
+**Lean / Rust / Receipt Pointers** `z16_ising_f_sq_eq_id›, `z16_ising_yang_baxter› and `z16_ising_hexagon_all› are the exact Lean statements. The last theorem has two Boolean channel indices. [Exact Lean witnesses](lean4/ExactWitnesses.lean) · [Cyclotomic Python verifier](code/python/omega_engine_majorana/engines/exact_algebraic_verifier.py) · [Nayak et al., *Non-Abelian anyons and topological quantum computation*](https://doi.org/10.1103/RevModPhys.80.1083)
 
 ## 7. Transfer to a device remains open
 
@@ -166,7 +166,7 @@ countermodel: A zero defect lies below a positive envelope at every duration. Fo
 
 obstructs: Inferring an unavoidable experimental error floor, a resolved phase, or device certification from those inputs. The declared finite resource schedules and the imported continuum electronic-structure hardness result concern different tasks. No conclusion on general quantum-computing viability or P versus NP follows here.
 
-**Lean / Rust / Receipt Pointers** `transfer_defect_lower_bound_pos› proves positivity of a product of two supplied positive naturals. `defect_zero_below_envelope› gives a numerical counterexample to the lower-bound inference. `m_r6_bridge_or_refuse› identifies missing terms and still requests a bridge lemma when all three slots are occupied. [Transfer models](code/majorana_transfer_bounds.py) · [Envelope controls](lean4/Majorana/ReadoutControls.lean) · [Finite schedules](lean4/Majorana/QcLimitsSchedules.lean) · [Readout bridge](code/python/omega_engine_majorana/engines/finite_readout.py)
+**Lean / Rust / Receipt Pointers** `transfer_defect_lower_bound_pos› proves positivity of a product of two supplied positive naturals. `defect_zero_below_envelope› gives a numerical counterexample to the lower-bound inference. `m_r6_bridge_or_refuse› identifies missing terms and still requests a bridge lemma when all three slots are occupied. [Transfer models](code/majorana_transfer_bounds.py) · [Envelope controls](lean4/ReadoutControls.lean) · [Finite schedules](lean4/QcLimitsSchedules.lean) · [Readout bridge](code/python/omega_engine_majorana/engines/finite_readout.py)
 
 ### What would change the result
 
