@@ -55,7 +55,7 @@ $$
 
 **Receipt.** Equal priors $w_1 = w_2 = 1/2$ and $g = 1$ give $V^2 = 1$ and $D^2 = 0$. Priors $(w_1, w_2) = (9/10, 1/10)$ and $g = 1$ give $V^2 = 9/25$ and $D^2 = 16/25$, hence $V = 3/5$ and $D = 4/5$. The cleared integers $(w_1, w_2, W, g) = (9, 1, 10, 1)$ give $36 + 64 = 100$. `slit_pythagorean_9_1_10` records that sum.
 
-**Mixed detector.** Scaling the visibility square by $1/4$ and keeping $D^2$ yields $V^2 = 9/100$, $D^2 = 64/100$, sum $73/100$, and a strict gap $27/100$. `mixed_detector_gap` is Witnessed [Python]. `slit_noisy_attenuation_gap` is Derived [Lean 4] for the same integers. The sum falls strictly below $1$. That is a finite gap, not a continuum decoherence theorem.
+**Mixed detector.** Priors $9/10$ and $1/10$, detector $\operatorname{diag}(3/4, 1/4)$, and a controlled phase flip give phase factor $\operatorname{Tr}(\rho Z) = 1/2$. Visibility comes from the interference formula with coherence square $1/4$, so $V^2 = 9/100$. Distinguishability comes from $D = \lVert w_1\rho - w_2\rho\rVert_1$, so $D^2 = 16/25 = 64/100$. The sum is $73/100$ and the gap is $27/100$. `controlled_phase_flip_gap` keeps those two calculations separate. `mixed_detector_gap` is the same arithmetic with the scale $1/4$ supplied directly. `slit_noisy_attenuation_gap` is Derived [Lean 4] for the integers $9 + 64 = 73$ and carries no detector hypothesis. The sum falls strictly below $1$. That is a finite gap, not a continuum decoherence theorem.
 
 Jaeger, Shimony, and Vaidman (Phys. Rev. A **51**, 54, 1995) and Englert (Phys. Rev. Lett. **77**, 2154, 1996, doi:10.1103/PhysRevLett.77.2154) are Supplied. Their full texts were not ingested. The package checks the rational identity above. It does not re-derive their continuum arguments.
 
@@ -79,7 +79,7 @@ $$
 (a + p b)^2 + (a - p b)^2 = 2(a^2 + p^2 b^2).
 $$
 
-**Derived [Lean 4].** `eraser_marginals_sum_flat`. **Witnessed [Rust].** `quantum_eraser_flat_sum` returns the plus term, the minus term, and the flat target $2 f_U$. For $a = b = p = 1$ the triple is $(4, 0, 4)$, and the two marginals sum to the flat target. **Witnessed [Python].** `eraser_marginals`.
+**Derived [Lean 4].** `eraser_marginals_sum_flat`, for every integer amplitude, partner, and phase. **Witnessed [Rust].** `quantum_eraser_flat_sum` returns the plus term, the minus term, and the flat target $2 f_U$. For $a = b = p = 1$ the triple is $(4, 0, 4)$, and the two marginals sum to the flat target. **Witnessed [Python].** `eraser_marginals`. The unconditional weight is $q I_+ + (1-q) I_-$. The outcome probability $q$ is an extra input. `eraser_unconditional` checks that $q = 1/2$ returns $f_U$ and that $q = 1/4$ does not.
 
 Scully, Englert, and Walther (Nature **351**, 111, 1991), Storey, Tan, Collett, and Walls (Nature **367**, 626, 1994), and Kim, Yu, Kulik, Shih, and Scully (Phys. Rev. Lett. **84**, 1, 2000, quant-ph/9903047) are Supplied. Full texts were not ingested. The local claim is the rational sum identity.
 

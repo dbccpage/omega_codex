@@ -3,7 +3,8 @@ use finite_qm::{
     channel_population_shadow, check::check_dag, check::check_join, competitor,
     double_slit_visibility_duality, dw_galois_counterexample, factors_on_declared_product,
     gate_triple, kernel_action, kraus_resolution, mix, mix_triple, path_sum_step, quarter_triple,
-    quarter_turn, quantum_eraser_flat_sum, reading_paths, sector_add, separable_half_mixture_population,
+    quarter_turn, quantum_eraser_flat_sum, reading_paths, rotation_population_split,
+    controlled_phase_factor, sector_add, separable_half_mixture_population,
     third_order, two_path_interference, Edge, Gauss, Kraus, MatrixRole, Rational, Sector, StructureCert,
     WitnessError, ZSqrt2,
 };
@@ -309,4 +310,30 @@ fn quantum_eraser_flat_sum_is_twice_the_unconditioned_weight() {
     let (plus, minus, flat) = quantum_eraser_flat_sum(1, 1, 1).unwrap();
     assert_eq!((plus, minus, flat), (4, 0, 4));
     assert_eq!(plus + minus, flat);
+    let equiprobable = (plus + minus) / 2;
+    assert_eq!(equiprobable, flat / 2);
+}
+
+#[test]
+fn rotation_population_split_is_49_576_and_one() {
+    let (plus_first, plus_second, minus_first, minus_second, cross_plus, cross_minus) =
+        rotation_population_split().unwrap();
+    assert_eq!((plus_first, plus_second), (-7, 24));
+    assert_eq!((minus_first, minus_second), (25, 0));
+    assert_eq!(plus_first * plus_first, 49);
+    assert_eq!(plus_second * plus_second, 576);
+    assert_eq!(49 + 576, 625);
+    assert_eq!(minus_first * minus_first + minus_second * minus_second, 625);
+    assert_eq!(cross_plus, -288);
+    assert_eq!(cross_minus, 288);
+    let diagonal = 3 * 3 * 3 * 3 + 4 * 4 * 4 * 4;
+    assert_eq!(diagonal, 337);
+    assert_eq!(diagonal + cross_plus, 49);
+    assert_eq!(diagonal + cross_minus, 625);
+}
+
+#[test]
+fn controlled_phase_factor_squares_to_four() {
+    let (factor, square) = controlled_phase_factor().unwrap();
+    assert_eq!((factor, square), (2, 4));
 }
