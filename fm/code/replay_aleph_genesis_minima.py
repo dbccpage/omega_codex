@@ -12,7 +12,7 @@ from pathlib import Path
 
 
 ORIGINAL = (
-    Path(__file__).resolve().parents[1]
+    Path(__file__).resolve().parents[2]
     / "atlas/papers/008_proposal_fidelity_protocol/pfp"
     / "011_recreated_demos_and_proposal_fidelity_evidence/code/native_genesis_g01/original"
 )

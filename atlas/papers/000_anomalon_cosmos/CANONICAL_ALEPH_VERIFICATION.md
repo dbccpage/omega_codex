@@ -48,7 +48,7 @@ Printed axiom lines from the second adapter build:
 - `lake build Aleph` for the whole aggregate
 - Rebuild of `ConstructionReceipts` (indexed collision and carrier inequality were read, not rechecked)
 - `#print axioms` inside `TeachingInterface.lean`
-- `fm/replay_aleph_genesis_minima.py` (the three-and-five class count stays conditional and unchecked here)
+- `fm/code/replay_aleph_genesis_minima.py` (the three-and-five class count stays conditional and unchecked here)
 - `lake env lean verification/RepairContracts.lean`
 - `lake env lean --run verification/ExportPassageCases.lean`
 - Cargo tests. `pregenesis_owe05_slice.rs` was not edited. Rust finite offers are not claimed equivalent to Lean types.

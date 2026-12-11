@@ -1,2 +1,2 @@
-/export_spine_declarations.py text eol=lf
+/code/export_spine_declarations.py text eol=lf
 /lean/mub/**/*.lean -text

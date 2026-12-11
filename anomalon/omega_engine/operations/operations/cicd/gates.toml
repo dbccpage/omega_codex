@@ -103,24 +103,24 @@ why = "Check the declared derivation folder roles, naming rules, and exact track
 [[gate]]
 id = "math_placements"
 disposition = "REQUIRED"
-run = ["python", "fm/audit_math_placements.py"]
-paths = ["fm/lean/Math/**", "fm/audit_math_placements.py"]
+run = ["python", "fm/code/audit_math_placements.py"]
+paths = ["fm/lean/Math/**", "fm/code/audit_math_placements.py"]
 timeout = 120
 why = "Check the math root inventory, pinned comparator pairings, reviewed placements and duplicate source files."
 
 [[gate]]
 id = "lean_licenses"
 disposition = "REQUIRED"
-run = ["python", "fm/audit_lean_licenses.py"]
-paths = ["fm/lean/**", "fm/audit_lean_licenses.py"]
+run = ["python", "fm/code/audit_lean_licenses.py"]
+paths = ["fm/lean/**", "fm/code/audit_lean_licenses.py"]
 timeout = 120
 why = "Check source attribution lines and the exact copies of recorded third-party terms."
 
 [[gate]]
 id = "cosmos_source_audit"
 disposition = "REQUIRED"
-run = ["python", "fm/audit_lean_sources.py"]
-paths = ["fm/lean/**", "fm/audit_lean_sources.py", "dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/**"]
+run = ["python", "fm/code/audit_lean_sources.py"]
+paths = ["fm/lean/**", "fm/code/audit_lean_sources.py", "dag/derivations/01_pregenesis/owe_05/reciprocal_witness_review/**"]
 timeout = 120
 why = "Verify source and evidence hashes, review pointers, imports and reachability."
 

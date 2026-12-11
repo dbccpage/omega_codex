@@ -92,7 +92,7 @@ The five Babel sources have 1,385 named source declarations and 5,264 compiled c
 
 The common obstruction theorem explains failed decoding in these examples. The operations, measurement prices, rational matrices and evolution laws are supplied. Held-out subset counts and exact finite costs answer the stated tasks. They give no general search-speed or physical-selection theorem.
 
-Run the physics, geometry and clock examples from `fm/lean` with `lake env lean --run verification/RunCosmosExperiments.lean | python3 verification/check_cosmos_experiments.py`. The grouped build is `lake build Aleph`. From the repository root, `python3 fm/replay_aleph_genesis_minima.py` reconstructs the original bounded minimum certificates. The exact wire protocol and mutation entry points are in [task-bound replay](../verification/task-bound-replay.md).
+Run the physics, geometry and clock examples from `fm/lean` with `lake env lean --run verification/RunCosmosExperiments.lean | python3 verification/check_cosmos_experiments.py`. The grouped build is `lake build Aleph`. From the repository root, `python3 fm/code/replay_aleph_genesis_minima.py` reconstructs the original bounded minimum certificates. The exact wire protocol and mutation entry points are in [task-bound replay](../verification/task-bound-replay.md).
 
 ## Historical Wave 1 handoff
 

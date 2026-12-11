@@ -14,7 +14,7 @@ import sys
 import tempfile
 from typing import NamedTuple
 
-MATH = Path(__file__).resolve().parent / "lean" / "Math"
+MATH = Path(__file__).resolve().parents[1] / "lean" / "Math"
 # Bound Git's pack windows and delta cache when inspecting the math source index.
 INDEX_GIT = ["git", "-c", "core.packedGitWindowSize=8m", "-c", "core.packedGitLimit=24m",
              "-c", "core.deltaBaseCacheLimit=16m"]
