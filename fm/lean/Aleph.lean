@@ -89,11 +89,14 @@ import Aleph.«0.4.1.4.0.ReplicaAdditivity»
 import Aleph.«0.4.1.5.0.ProjectionVisibility»
 import Aleph.«0.4.1.6.0.SignedCoordinateGauge»
 import Aleph.«0.4.1.7.0.GraphAutomorphisms»
+import Aleph.«0.4.1.7.1.OrbitWeights»
 import Aleph.«0.4.1.8.0.AlternatingRing»
+import Aleph.«0.4.1.8.1.IsingRingPurity»
 import Aleph.«0.4.1.9.0.QuotientDistance»
 import Aleph.«0.4.1.10.0.XiArithmetic»
 import Aleph.«0.4.1.10.1.ConditionalDensityLift»
 import Aleph.«0.4.1.10.2.DualWitnessXi»
+import Aleph.«0.4.1.11.0.WeightedDiscreteCoarea»
 import Aleph.«0.4.2.0.0.FiniteGenesisExamples»
 import Aleph.«0.4.2.1.0.LicensedFrames»
 import Aleph.«0.4.2.1.1.FiniteLadderReadings»
@@ -106,6 +109,7 @@ import Aleph.«0.4.2.6.0.ChartAffine»
 import Aleph.«0.4.2.7.0.SpectralSchatten»
 import Aleph.«0.4.2.8.0.ShortTimeFactors»
 import Aleph.«0.4.2.9.0.JordanQuaternion»
+import Aleph.«0.4.2.10.0.ProjectedEvolution»
 import Aleph.«0.4.3.0.0.PresentationTransport»
 import Aleph.«0.5.0.0.0.QubitReadout»
 import Aleph.«0.5.1.0.0.TorusReadoutCost»
