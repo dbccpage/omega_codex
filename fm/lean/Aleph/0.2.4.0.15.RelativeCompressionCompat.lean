@@ -1,4 +1,4 @@
-import ObsDescent
+import Aleph.«1.2.0.0.8.ObsDescent»
 import InformationTheory.RelativeCompression
 
 /-!

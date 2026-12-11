@@ -1,5 +1,5 @@
 import Aleph.«0.2.4.0.6.Observation»
-import ObsDescent
+import Aleph.«1.2.0.0.8.ObsDescent»
 
 /-!
 # Aleph.«0.2.4.0.7.ObservationCompat»

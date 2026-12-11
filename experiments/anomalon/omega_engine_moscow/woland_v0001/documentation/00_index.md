@@ -29,5 +29,8 @@ Three teams wrote the set. Each team had four roles: researchers, dev python, de
 2. `02_team_005_oewoland.md`, `03_team_woland_v0001.md`, and `04_team_woland_swarm.md` are the twelve role passes.
 3. `05_load_bearing.md` keeps WOL-01 through WOL-14, the v0001 review boundaries, and the woland_swarm winning stack, with source paths.
 4. `06_opponent_open.md` keeps the stage lists and the identity lists unmerged.
+5. `07_roadmap_v013_v025.md` is the active continuation: woland_v013 as the maintained implementation of the v001–v012 contracts, and one bounded milestone per version through v025.
+6. `08_op18_review.md` records the OP-18 prototype-oracle vs live Moscow operads mismatches.
+7. `09_moscow_coverage_retirement.md` records Moscow source coverage and the retirement disposition; retirement itself is a separate later change.
 
 `file_coverage_ledger.md` in the v0001 review and `file_inventory.tsv` in woland_swarm stay one source row each. Their external path bodies are not copied.

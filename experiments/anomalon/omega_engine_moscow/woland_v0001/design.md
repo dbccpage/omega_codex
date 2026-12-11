@@ -125,3 +125,33 @@ class WolandBoutRequestV1(BaseModel):
 2. **What it does not support:** Runtime pass status of Python or Rust test suites (not executed here), compile readiness of `C:\Users\a343o\source\repos\anomalon\omega_engine\crates_rs\omega_woland\` inside `omega_codex_1`, live LLM quality gains, or automated enforcement/promotion authority (`AuthorityEffect: None`).
 3. **Narrowest defensible claim:** On the declared inspection **terms**, Woland separates untrusted diagnostic/adversarial orchestration (`OmegaEngineWolandSwarm` / `AdversarySwarm`) from sovereign Rust verification and zero-socket HTTP mediation (`provider_http_file`), while active `OBS-02` digest drift, `D-wo_005-1` crate ownership rulings, and `woland_support` consolidation into `woland.exe` define concrete Phase 2 engineering targets.
 4. **Next test needed:** Execute offline `cargo test --offline --manifest-path code/rust/Cargo.toml -p checks_g08 -p checks_g09 -p engine_symbol_host_runtime` in `omega_codex_1` and trace `LiveOpenRouterSymbolGameTransport` -> `provider_http_file` against a local mock/fixture `omega_symbol_game` binary without live network spend.
+
+---
+
+## Appendix (2026-12-11): woland_v013, the maintained implementation
+
+**AuthorityEffect:** None. **authorized_by:** null.
+
+Current decision, superseding older descriptions above where they
+conflict (older text is preserved as dated observation):
+`src/rust/omega_engine/woland_v013/` is the single maintained Rust
+implementation of the callable Woland v001–v012 contracts — one
+library, one CLI, `--compat v001`–`--compat v012` profiles around
+one shared implementation, stdin `{"cmd":...,"body":...}` preserved
+per profile. The default contract (no `--compat`) makes every
+command callable, takes the v011 template-aware mining route, and
+refuses with `row: null`. Per-profile wire differences are preserved
+(v001–v004 refusals emit `ok`/`error` only; v005–v012 also emit
+`row: null`; v001 and v011 mining each reject the other's input).
+
+- Roadmap through v025, one bounded milestone per version:
+  `documentation/07_roadmap_v013_v025.md`.
+- OP-18 prototype-oracle vs live Moscow operads review, mismatches
+  recorded: `documentation/08_op18_review.md`.
+- Moscow source coverage and retirement disposition (retirement is a
+  separate later change; nothing is deleted by that document):
+  `documentation/09_moscow_coverage_retirement.md`.
+
+`woland_v001`–`woland_v012` remain compatibility oracles and recorded
+source versions. `RQ-WOL-04`, `DX1`, `OBS-04`, `OBS-11`, `CHAL-12`,
+and `NEXT-W-1` remain OPEN.
