@@ -16,10 +16,10 @@ The finite readout witnesses that used to live only in the workspace crate are b
 
 `gf2_terminalizer.rs`, `complexes.rs`, and `harmonic.rs` are the import closure of `lp_dual.rs`, `repair_limit.rs`, and `tetron.rs`. `complexes.rs` names `engine_homology` and `harmonic.rs` calls `engine_functional`. The tetron scaling test reads [src/fixtures/tetron_lattice_scaling.json](src/fixtures/tetron_lattice_scaling.json), SHA-256 `7A565BE0A73B25D8B1BA3B4D17E5F8FD9555594EE58FEF4AA5BD9B6F05BF8581`. `majorana_fock_algebra.rs` is the Kitaev-ring Pfaffian census. The integer replay [readout_replay.rs](readout_replay.rs) stays separate: `rustc readout_replay.rs`. It does not link this package.
 
-From this directory:
+From this directory in a checkout of the repository, run the locked test suite. The manifest resolves shared Rust dependencies through the repository’s `code/rust` tree. The offline command assumes the locked registry dependencies are cached.
 
 ```powershell
-cargo test --offline --manifest-path Cargo.toml --lib
+cargo test --offline --locked --manifest-path Cargo.toml --lib
 ```
 
 The estate suite, from the repository root, remains:
