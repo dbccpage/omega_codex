@@ -1,4 +1,28 @@
-# Change Log — Paper QM-212 (`qm_212_microsoft_majorana_problem.md`)
+# Majorana edition history
+
+**AuthorityEffect** · None.
+
+The 10 December 2026 [consolidated manuscript](paper.md) draws on the
+[Majorana monograph](the_majorana_problem.md) and the
+[Microsoft Majorana paper](microsoft_majorana_problem.md). The
+[claim ledger](paper_claim_ledger.md) maps their claim IDs to the consolidated
+statements and evidence. [10 December source revision](https://github.com/dbccpage/omega_codex/commit/2b98078079fd336adcab74856a84841947f87361)
+
+The 11 December 2026 update packages the finite Rust readout witnesses alongside
+the manuscript. The paper crate uses the engine's PolyForm Noncommercial 1.0.0
+license and the [Python engine](code/python/omega_engine_majorana/LICENSE) uses
+Apache 2.0. The Rust guide records the source paths, hashes and replay commands.
+The [original readout program](https://github.com/dbccpage/omega_codex/blob/fed4c097dd5d305e382ce0534662259d4cc45c0d/atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/finite_readout_program.md)
+and [YAML claim ledger](https://github.com/dbccpage/omega_codex/blob/fed4c097dd5d305e382ce0534662259d4cc45c0d/atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/claim_ledger.yaml)
+are available at their previous revision. [Rust evidence guide](code/rust/README.md)
+
+The 11 December review passed all 60 tests in the paper Rust crate and built the
+Core Lean `MajoranaPaper` target. The independent Python and Rust integer
+replays agreed on all twelve shared fields. [Lean evidence guide](lean4/README.md)
+
+## QM-212 source history
+
+The source edition recorded these changes before consolidation.
 
 | Date | Version | Change |
 |---|---|---|

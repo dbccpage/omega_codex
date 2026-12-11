@@ -7,7 +7,7 @@
 You are analyzing three linked technical questions inside `atlas/papers/006_quantum_mechanics_and_gravity/`:
 
 1. **Majorana / Microsoft Qubit Diagnostics (`005_majorana`):**
-   - Prose & claim ledgers: `005_majorana/the_majorana_problem.md`, `005_majorana/microsoft_majorana_problem.md`, `005_majorana/finite_readout_program.md`, `005_majorana/README.md`, `005_majorana/majorana_research_dag.md`
+   - Prose & claim ledgers: `005_majorana/the_majorana_problem.md`, `005_majorana/microsoft_majorana_problem.md`, `005_majorana/README.md`, `005_majorana/README.md`, `005_majorana/majorana_research_dag.md`
    - Canonical Rust crate: `code/rust/sciences/physics/quantum_physics/majorana/` (`engine_majorana`)
    - Canonical Lean 4 modules: `fm/lean/Sciences/Physics/Quantum/Majorana/` (`Core.lean`, `GinAndKitaev.lean`, `ReadoutControls.lean`, `ReadoutObstructions.lean`, `TorusDistance.lean`, `ExactWitnesses.lean`, `EvaluatorControls.lean`, `TetronHomology.lean`), plus `fm/lean/Math/Tfqm/IsingMajoranaBraiding.lean`
 2. **Sign Problem, Finite QM, MUB, & Continuum Bounds (`006_quantum_mechanics_and_gravity/`):**
