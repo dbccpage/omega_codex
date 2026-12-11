@@ -9,12 +9,12 @@ import KeepEndorsement
 import ThreePointMapInvalidation
 import BypassContact
 import ContextProgram
-import WitnessedDifference.FirstThings
-import WitnessedDifference.OccurrenceChartGluing
-import WitnessedDifference.ReceiptAdmission
+import Aleph.«1.1.0.0.29.FirstThings»
+import Aleph.«1.1.0.0.125.OccurrenceChartGluing»
+import Aleph.«1.1.0.0.143.ReceiptAdmission»
 import WitnessedDifference.Descent
 import WitnessedDifference.CechContextCohomology
-import WdpReasoning.ExecutableReasoning
+import Aleph.«1.1.3.0.1.ExecutableReasoning»
 
 /-!
 # Anomalon Cosmos Spine Verification & Cross-Language Parity Checks

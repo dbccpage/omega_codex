@@ -1,4 +1,4 @@
-import WitnessedDifference.LggrIDecomposition
+import Aleph.«1.1.0.0.97.LggrIDecomposition»
 
 /-! Audit-only replay of all four original E7 source proofs, outside the active registry. -/
 open WitnessedDifference LggrIMetricDefinitions.Source LggrIZeroGate.Source PaperAE004

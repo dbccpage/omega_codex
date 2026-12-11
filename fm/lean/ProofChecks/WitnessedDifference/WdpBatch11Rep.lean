@@ -8,7 +8,7 @@
   4. PGW-RUNG9-TWO-NESS-OBSERVATIONAL-CLASSES (GENESIS, TFQ-0472)
   5. PGW-RUNG10-RESPONDER-ADJACENCY-REACH (GENESIS, TFQ-0473)
 -/
-import WitnessedDifference.WdpBatch11
+import Aleph.«1.1.0.0.179.WdpBatch11»
 
 namespace WitnessedDifference.WdpBatch11Rep
 

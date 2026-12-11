@@ -165,9 +165,12 @@ Nor is institutional authorization a logical consequence of a valid proof.
 
 ## Evidence bindings
 
-The root library is `WdpReasoning`, under
-`lean4/research_programs/wdp_reasoning/`. It imports only Lean Init and is part
-of the root Lake package. Its 15 audited declarations are listed in
+The current canonical owner is `fm/lean/Aleph/1.1.3.0.0.WitnessedReasoning.lean`
+on toolchain `leanprover/lean4:v4.33.0`. It imports only Lean Init. The
+`#print axioms` audit is `fm/lean/Aleph/1.1.3.0.2.ReasoningAxioms.lean` and adds
+no theorems. The dated root library `WdpReasoning`, under
+`lean4/research_programs/wdp_reasoning/`, is the 2026-10-23 import edition, not
+the current Aleph implementation. Its 15 audited declarations are listed in
 `ReasoningAxioms.lean`. Fourteen have no axiom dependencies; `history_collision`
 uses the standard `Quot.sound` dependency through function extensionality. None
 uses `sorry` or a custom axiom. Local elaboration used Lean 4.34.1; the repository

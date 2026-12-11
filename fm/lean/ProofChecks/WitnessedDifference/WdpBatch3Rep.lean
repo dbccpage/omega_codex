@@ -1,4 +1,4 @@
-import WitnessedDifference.WdpBatch3
+import Aleph.«1.1.0.0.182.WdpBatch3»
 
 #print axioms WitnessedDifference.WdpBatch3.star_contraction_reaches_center
 #print axioms WitnessedDifference.WdpBatch3.star_shaped_swap_complex_connected

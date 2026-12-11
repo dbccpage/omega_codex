@@ -1,5 +1,5 @@
-import WitnessedDifference.NineReadings
-import WitnessedDifference.PointedInitiality
+import Aleph.«1.1.0.0.119.NineReadings»
+import Aleph.«0.0.2.0.0.PointedInitiality»
 
 /-!
 # WirPrimitiveChecks: what is primitive in the pointed witnessed irreflexive relation
@@ -34,7 +34,7 @@ namespace WirPrimitiveChecks
 
 open WitnessedDifference.ApartnessSchemaPrices (Cotrans Located located_of_decidable)
 open WitnessedDifference.NineReadings
-open WitnessedDifference.PointedInitiality (PtdRel Hom Initial d2 s2 D2 S2 d2_initial
+open Aleph.PointedRelations (PtdRel Hom Initial d2 s2 D2 S2 d2_initial
   swap_preserves_s2)
 
 /-! ## A. The price of `Bl` -/

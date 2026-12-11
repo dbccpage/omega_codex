@@ -104,7 +104,7 @@ roots = [
 [[lean_lib]]
 name = "QuantumPhysics"
 srcDir = "Sciences/Physics/Quantum"
-roots = ["AmplitudeBridge", "ComponentQuantum", "GleasonRationalPlane"]
+roots = ["AmplitudeBridge", "ComponentQuantum", "GleasonRationalPlane", "NoSignallingCore"]
 
 [[lean_lib]]
 name = "GleasonSpheres"
@@ -350,7 +350,7 @@ roots = [
   "NoCloningStorage",
   "NoOutside",
   "NoOutsideFidelity",
-  "NoSignallingCore",
+
   "NonabelianCurvatureShadow",
   "Nonseparation",
   "AnomalonCosmos.U0.Observation",
@@ -675,14 +675,6 @@ roots = [
   "StagingRecovery",
   "PrimitiveWitnessCompat",
   "PrimitiveCats",
-  "WitnessedDifference.OneWayReading",
-  "WitnessedDifference.LeftTailMinimality",
-  "WitnessedDifference.LggrILocalQuotient",
-  "WitnessedDifference.EvaluatorGluingDefect",
-  "WitnessedDifference.LawfulDiagonal",
-  "WitnessedDifference.LggrICountGap",
-  "WitnessedDifference.LggrIMetricDefinitions",
-  "WitnessedDifference.Succession",
   "OntologyBasic",
   "OntologyPrimitiveBridge",
   "FiniteConsequences",
@@ -693,35 +685,16 @@ roots = [
   "ObsDescent",
   "NoOutside",
   "ObservationIdentity",
-  "WitnessedDifference.FirstThings",
-  "WitnessedDifference.OccurrenceChartGluing",
-  "WitnessedDifference.OccurrenceCoverage",
-  "WitnessedDifference.ReceiptAdmission",
-  "WitnessedDifference.ReceiptPartnerIncidence",
-  "WitnessedDifference.NineReadings",
-  "WitnessedDifference.GenesisConstruction",
-  "WitnessedDifference.EngineReasoningGates",
-  "WitnessedDifference.SwarmClaimLedgerContract",
-  "WitnessedDifference.SelfUpdateAdoptionGate",
   "Research.UnnamedStructure",
-  "WdpReasoning.WitnessedReasoning",
-  "WdpReasoning.ExecutableReasoning",
-  "WdpReasoning.ReasoningAxioms",
-  "WdpReasoning.RefinementAxioms",
 
-  "WitnessedDifference.OmegaOneHandoff",
   "Regime4Renaming",
   "RuleCoverageBlindness",
-  "WitnessedDifference.IdentificationUndo",
-  "WitnessedDifference.TwoRelationChangeCost",
-  "WitnessedDifference.PairExcessCost",
-  "WitnessedDifference.WdpBatch4",
 ]
 
 [[lean_lib]]
 name = "AnomalonCosmosU0"
 srcDir = "AnomalonCosmos/U0"
-roots = ["U0Beginning", "KeepEndorsement", "ThreePointMapInvalidation"]
+roots = ["U0Beginning", "KeepEndorsement", "ThreePointMapInvalidation", "SuccessionDuration"]
 
 [[lean_lib]]
 name = "AnomalonCosmosU1"
@@ -771,12 +744,16 @@ roots = [
   "Represented",
   "TransitionAlphabet",
   "TransitionTransport",
+  "WirPrimitiveChecks",
 ]
 
 [[lean_lib]]
 name = "AnomalonCosmosLoose"
 srcDir = "AnomalonCosmos/loose_files"
 roots = [
+  "FamilyKnowledge",
+  "RulerTransport",
+  "SummarySufficiency",
   "WitnessedComparison",
   "EmpiricalModel",
   "EmpiricalRepair",
@@ -915,6 +892,20 @@ roots = [
   "Majorana.QcLimitsSchedules",
 ]
 
+
+
+# Lake builds an imported module only from a library whose srcDir owns that file.
+
+[[lean_lib]]
+name = "AlephSrcMath"
+srcDir = "Math"
+roots = ["Algebra.RawFractionArithmetic", "AlgebraicTopology.FiniteCochain", "LinearAlgebra.WeylCommutant", "Geometry.CayleyMengerSchlafli", "Reasoning.EncounterClocks", "Reasoning.EncounterTestimony", "WitnessedDifference.AreaSpectrumLadder", "WitnessedDifference.CoherentPresentation2Groupoid", "WitnessedDifference.ComponentHolonomy", "WitnessedDifference.FamilyRelations", "WitnessedDifference.IdentificationObstruction", "WitnessedDifference.LggrIKernelComposition", "WitnessedDifference.NaturalSectionHolonomy", "WitnessedDifference.NonabelianCurvatureShadow", "WitnessedDifference.RelatedFamily2Groupoid", "WitnessedDifference.CurvatureRefinement", "WitnessedDifference.FiniteGravityObstructions", "WitnessedDifference.GraphTallyCohomology"]
+
+[[lean_lib]]
+name = "AlephSrcProofChecks"
+srcDir = "ProofChecks"
+roots = ["WitnessedDifference.LggrITwoRateDashboard"]
+
 [[lean_lib]]
 name = "Aleph"
 srcDir = "."
@@ -928,6 +919,7 @@ roots = ["InformationTheory.RelativeCompression"]
 [[lean_lib]]
 name = "ReportFiberDescent"
 srcDir = "Math/InformationTheory"
+roots = ["PricedObservation", "ReportFiberDescent"]
 
 [[lean_lib]]
 name = "ObserverBridgeConsumers"
@@ -963,8 +955,18 @@ roots = ["Derivation.Attachment", "Derivation.BoundaryCancellation", "Derivation
 
 [[lean_lib]]
 name = "PassageClassifierReadouts"
-srcDir = "Tfqm"
-roots = ["PointedObstructionClassifier", "WorldPresentation", "WorldLiftExhaustion"]
+srcDir = "."
+roots = ["Aleph.«1.9.0.0.1.AbsorbedExternal»"]
+
+[[lean_lib]]
+name = "AlephAbsorbedInit"
+srcDir = "."
+roots = ["Aleph.«1.9.0.0.0.AbsorbedInit»"]
+
+[[lean_lib]]
+name = "AlephAbsorbedExternal"
+srcDir = "."
+roots = ["Aleph.«1.9.0.0.1.AbsorbedExternal»"]
 
 [[lean_lib]]
 name = "GradeTwoTreeSources"
@@ -1028,4 +1030,4 @@ roots = ["FiniteQM"]
 [[lean_lib]]
 name = "AlephReggeSource"
 srcDir = "Sciences/Physics/Relativity"
-roots = ["BoxReggeAction"]
+roots = ["BoxReggeAction", "BoxSubdivision", "HappyMincut"]

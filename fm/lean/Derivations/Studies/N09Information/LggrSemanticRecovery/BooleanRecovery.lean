@@ -1,5 +1,5 @@
 import WitnessedDifference.LggrIFiveTraceSource
-import WitnessedDifference.EvaluatorGluingDefect
+import Aleph.«1.1.0.0.21.EvaluatorGluingDefect»
 
 /- Recovery, not a new derivation: source Bool multiplication is transported
 to DER-162's conjunction. The existing source proofs are deliberately not used

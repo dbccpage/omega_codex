@@ -1,16 +1,16 @@
 import WitnessedDifference.LggrIFiveTrace
 import WitnessedDifference.LggrIKernelComposition
-import WitnessedDifference.LggrIEvaluatorResidual
-import WitnessedDifference.LggrIFullResidual
+import Aleph.«1.1.0.0.101.LggrIEvaluatorResidual»
+import Aleph.«1.1.0.0.102.LggrIFullResidual»
 import WitnessedDifference.LggrICancellation
-import WitnessedDifference.LggrIMetricDefinitions
-import WitnessedDifference.LggrICountGap
-import WitnessedDifference.LggrILocalDashboard
-import WitnessedDifference.EvaluatorGluingDefect
+import Aleph.«1.1.0.0.106.LggrIMetricDefinitions»
+import Aleph.«1.1.0.0.96.LggrICountGap»
+import Aleph.«1.1.0.0.104.LggrILocalDashboard»
+import Aleph.«1.1.0.0.21.EvaluatorGluingDefect»
 import WitnessedDifference.ProductOfExperts
-import WitnessedDifference.LggrINgdExposure
-import WitnessedDifference.LggrIGlobalFailure
-import WitnessedDifference.ExpertAggregation
+import Aleph.«1.1.0.0.107.LggrINgdExposure»
+import Aleph.«1.1.0.0.103.LggrIGlobalFailure»
+import Aleph.«1.1.0.0.22.ExpertAggregation»
 
 #check WitnessedDifference.LggrIFiveTrace.B2_exact_rates
 #print axioms WitnessedDifference.LggrIFiveTrace.B2_exact_rates

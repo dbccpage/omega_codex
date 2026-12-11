@@ -1,5 +1,24 @@
 # Aleph campaign record
 
+## Tfqm and WitnessedDifference absorption
+
+Resumption point for the migration off `4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4`.
+
+- Branch target: `feat/aleph-absorb-tfqm-wdp`
+- Source trees: `fm/lean/Tfqm` (40 Lean files), `fm/lean/AnomalonCosmos/WitnessedDifference` (202 Lean files), and `fm/lean/AnomalonCosmos/WdpReasoning` (4 Lean files)
+- Owners: `fm/lean/Aleph/TfqmWdpDisposition.tsv`
+- Init aggregate import: `Aleph.«1.9.0.0.0.AbsorbedInit»`
+- External target: `Aleph.«1.9.0.0.1.AbsorbedExternal»`
+- Mathlib surface: `fm/lean/AlephOptional` (Lean 4.35.0, Mathlib `56a005855e`), not imported by core `Aleph`
+- `GEN-WDP-O01` through `GEN-WDP-O05` stay open. `SourceTaxonomy.md` stays absent.
+- Imports use the Lake module name, the path relative to the owning library srcDir. Absorbed module docs follow the import block so Lean 4.33 accepts them.
+- Lake builds an imported module when a library root uses the srcDir that owns the file. `AlephSrcMath` and `AlephSrcProofChecks` hold roots that no existing library owned. Those libraries are not `needs` of `Aleph` or `AlephAbsorbedInit`, because that edge cycles through the imported roots.
+- `lake build AlephAbsorbedInit` completed 248 jobs on Lean 4.33.0 and exited 0. That build includes the four `WdpReasoning` modules at `Aleph.«1.1.3.0.0»` through `Aleph.«1.1.3.0.3»`. The two axiom-print modules add no theorems. `history_collision` depends on `Quot.sound`. The executable certificates depend on `propext` and `Quot.sound`.
+- `lake build Aleph CosmosSpineChecks Research.QuantumFork AnomalonCosmos.U0.PointedOccurrence SuccessionDuration WirPrimitiveChecks` completed 460 jobs on Lean 4.33.0 and exited 0. Log `aleph_aggregate4_ca8ac3af.log` starts `2026-12-11T05:36:03.6564737-05:00` and ends `Build completed successfully (460 jobs).` then `EXIT:0`. `Geometry.CayleyMengerSchlafli`, `WitnessedDifference.CurvatureRefinement`, and `MetricInducedReggeHolonomy` import `Aleph.«1.1.0.0.28.FiniteHermitianization»`. The Math copy of that module stays. An earlier aggregate stopped because both copies declared `WitnessedDifference.FiniteHermitianization.Plane`.
+- `Aleph.«1.9.0.0.1.AbsorbedExternal»` and `Aleph.«1.9.0.0.2.AbsorbedMathlib»` were not built on the core package. `fm/lean/AlephOptional` is the Mathlib surface and was not built. `SecondRun.Run` has no core Lake source directory, so `GenesisNoReturn` and `GenesisReplayRefinement` stay out of the init hub. `GenesisCarrierBridge`, `GenesisHottShadow`, `PromptGenesisImplementation`, `ProtectedAnswerTransport`, `GenesisProcessComparison`, and `GenesisDemandPolicy` stay out of the init hub.
+- This commit removes `fm/lean/Tfqm`, `fm/lean/AnomalonCosmos/WitnessedDifference`, and `fm/lean/AnomalonCosmos/WdpReasoning`. `fm/lean/Aleph/TfqmWdpDisposition.tsv` is the owner map. `fm/lean/Math/Tfqm`, `fm/lean/Math/WitnessedDifference`, and `fm/lean/ProofChecks` stay.
+
+
 ## Wave 2 naming migration
 
 The implementation starts at `9e03f5c3cdef0d5191edcbe3ee17a4a6f7f5e20e`. Its Aleph and Anomalon trees have the same Git objects as the reviewed `62385639f9391f9ec8278657e7e530770efa6e07`.

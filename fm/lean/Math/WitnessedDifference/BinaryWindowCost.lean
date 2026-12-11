@@ -1,5 +1,5 @@
 import TorsorAndOperations
-import WitnessedDifference.BridgeObligationReductions
+import Aleph.«1.1.0.0.4.BridgeObligationReductions»
 
 namespace WitnessedDifference.BinaryWindowCost
 open OmegaCodex.TorsorAndOperations WitnessedDifference.BridgeObligationReductions

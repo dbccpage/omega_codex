@@ -1,4 +1,4 @@
-import WitnessedDifference.LggrIZeroGate
+import Aleph.«1.1.0.0.112.LggrIZeroGate»
 
 /-! Audit-only replay of the unchanged historical proof, outside the active theorem registry. -/
 open WitnessedDifference LggrIMetricDefinitions.Source LggrICountGap.Source LggrIZeroGate.Source PaperAE004

@@ -8,7 +8,7 @@
   4. PGW-WDP-MERON-M3-SPECTRAL-GAP-BYPASS (WDP, TFQ-0584)
   5. PGW-WDP-MERON-SPACETIME-LIMIT (WDP, TFQ-0587)
 -/
-import WitnessedDifference.WdpBatch13
+import Aleph.«1.1.0.0.181.WdpBatch13»
 
 namespace WitnessedDifference.WdpBatch13Rep
 

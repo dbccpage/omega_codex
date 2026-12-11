@@ -1,8 +1,8 @@
-import BlackHoles.HappyMincut
+import HappyMincut
 import Reasoning.ReportDescent
 import Reasoning.ReportClosure
-import WitnessedDifference.LocalGlobalObstructionSchema
-import WitnessedDifference.FiniteHermitianization
+import Aleph.«1.1.0.0.114.LocalGlobalObstructionSchema»
+import Aleph.«1.1.0.0.28.FiniteHermitianization»
 
 /-!
 # HappyThreeReadings (`DER-15040..15042`, Hypothesis H Test 3 / `H_bridge`)

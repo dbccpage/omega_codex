@@ -1,4 +1,4 @@
-import WitnessedDifference.ProposalAdmissionBridge
+import Aleph.«1.1.0.0.141.ProposalAdmissionBridge»
 
 /-!
 # Action sufficiency on listed carriers, Helly-2 failure, acting costs 1 while identifying costs 11

@@ -1,4 +1,4 @@
-import WitnessedDifference.ObserverReadout
+import Aleph.«1.1.0.0.122.ObserverReadout»
 
 /-! Prints the rows checked independently by the Rust observer test. -/
 open WitnessedDifference.ObserverReadout

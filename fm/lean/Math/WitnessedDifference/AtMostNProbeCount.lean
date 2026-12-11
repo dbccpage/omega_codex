@@ -1,5 +1,5 @@
 import WitnessedDifference.ProbeAcquisition
-import WitnessedDifference.TranscriptEvaluatorConverse
+import Aleph.«1.1.0.0.172.TranscriptEvaluatorConverse»
 
 /-!
 # AtMostNProbeCount: Constructive Discharge of `OWE-19` (`DER-14850`)

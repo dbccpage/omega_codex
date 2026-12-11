@@ -1,4 +1,4 @@
-import WitnessedDifference.RulerTransport
+import RulerTransport
 import WitnessedDifference.FiniteGravityObstructions
 import WitnessedDifference.GraphTallyCohomology
 

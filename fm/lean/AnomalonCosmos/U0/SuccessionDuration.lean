@@ -1,4 +1,4 @@
-import WitnessedDifference.RungRoundCounts
+import Aleph.«1.1.0.0.154.RungRoundCounts»
 
 namespace OmegaCodexEschaton.SuccessionDuration
 

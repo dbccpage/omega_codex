@@ -1,4 +1,4 @@
-import WitnessedDifference.LggrISignedBalance
+import Aleph.«1.1.0.0.111.LggrISignedBalance»
 namespace WitnessedDifference.LggrITwoRateDashboard
 open WitnessedDifference LggrIMetricDefinitions LggrIMetricDefinitions.Source LggrICountGap.Source LggrIZeroGate.Source PaperAE004
 namespace Source

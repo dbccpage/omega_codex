@@ -1,4 +1,4 @@
-import WitnessedDifference.H3SeedThirdFourth
+import Aleph.«1.1.0.0.85.H3SeedThirdFourth»
 import WitnessedDifference.AreaSpectrumLadder
 
 /-! Integer subset incidence for OWE-10702. At length n a word describes a subset

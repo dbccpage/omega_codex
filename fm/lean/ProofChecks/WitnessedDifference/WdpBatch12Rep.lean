@@ -8,7 +8,7 @@
   4. PGW-WDP-BRIDGE-O02-OBSERVER-REPAIR (WDP, TFQ-0567)
   5. PGW-WDP-BRIDGE-O04-TENSOR-RECONSTRUCTION (WDP, TFQ-0569)
 -/
-import WitnessedDifference.WdpBatch12
+import Aleph.«1.1.0.0.180.WdpBatch12»
 
 namespace WitnessedDifference.WdpBatch12Rep
 

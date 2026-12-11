@@ -1,4 +1,4 @@
-import Reasoning.SummarySufficiency
+import SummarySufficiency
 
 /-!
 AST-03. A test plan fixes an observation map. Adequacy is evaluated against

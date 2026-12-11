@@ -1,4 +1,4 @@
-import WitnessedDifference.LggrIDecomposition
+import Aleph.«1.1.0.0.97.LggrIDecomposition»
 open WitnessedDifference LggrIMetricDefinitions LggrIMetricDefinitions.Source LggrICountGap.Source LggrIZeroGate LggrIZeroGate.Source
 
 def sample (n code : Nat) : List EvalTriple :=

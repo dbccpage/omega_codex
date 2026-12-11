@@ -1,4 +1,4 @@
-import WitnessedDifference.LggrICarrierKernel
+import Aleph.«1.1.0.0.95.LggrICarrierKernel»
 open WitnessedDifference.LggrICarrierKernel WitnessedDifference.LggrICarrierKernel.Source
 def require (v : Bool) (label : String) : IO Unit := if v then pure () else throw (IO.userError label)
 def b (v : Bool) : Nat := if v then 1 else 0

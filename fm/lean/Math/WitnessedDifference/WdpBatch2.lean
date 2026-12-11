@@ -1,5 +1,5 @@
 import WitnessedDifference.Core
-import WitnessedDifference.Difference
+import Aleph.«1.1.0.0.11.Difference»
 import WitnessedDifference.Obstruction
 
 /-!

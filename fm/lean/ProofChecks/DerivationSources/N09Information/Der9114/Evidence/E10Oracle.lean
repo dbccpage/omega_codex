@@ -1,4 +1,4 @@
-import WitnessedDifference.LggrIDefectMoments
+import Aleph.«1.1.0.0.99.LggrIDefectMoments»
 open WitnessedDifference LggrIMetricDefinitions LggrIMetricDefinitions.Source LggrICountGap.Source LggrIZeroGate.Source
 structure Moment where
   n : Nat

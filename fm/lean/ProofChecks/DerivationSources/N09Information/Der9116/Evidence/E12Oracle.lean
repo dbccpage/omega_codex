@@ -1,4 +1,4 @@
-import WitnessedDifference.LggrIDiagnosticQuotient
+import Aleph.«1.1.0.0.100.LggrIDiagnosticQuotient»
 open WitnessedDifference LggrIDiagnosticQuotient LggrIDiagnosticQuotient.Source
 open LggrIMetricDefinitions LggrIMetricDefinitions.Source LggrICountGap.Source
 
