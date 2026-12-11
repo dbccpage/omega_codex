@@ -3,7 +3,7 @@
 so this import does not load `lean4/LGGR.lean`. That file's own imports are
 also absent.
 -/
-import LGGR
+import Aleph.«1.2.0.0.0.LGGR»
 /-!
 # Paper 043, T2: LGGR non-factorization facade
 

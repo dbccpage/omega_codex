@@ -1,6 +1,6 @@
-import TorsorAndOperations
+import Aleph.«1.2.0.0.47.TorsorAndOperations»
 import Aleph.«0.1.4.0.0.SeparationProgress»
-import RetentionAndRefusal
+import Aleph.«1.2.0.0.43.RetentionAndRefusal»
 
 /-!
 # Constitutional initiality, no-outside dichotomy, interpreter diagonal, and acyclicity (Slice 5)

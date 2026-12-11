@@ -1,4 +1,4 @@
-import ShadowBoundary
+import Aleph.«1.2.0.0.2.ShadowBoundary»
 /-!
 # Paper 043, T1: finite-shadow factorization facade
 

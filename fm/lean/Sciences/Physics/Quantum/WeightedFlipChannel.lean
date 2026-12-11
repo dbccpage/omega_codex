@@ -1,5 +1,5 @@
 import RationalQubitCarrier
-import BinaryChannel
+import Aleph.«1.2.0.0.6.BinaryChannel»
 /-! Weighted identity/flip on the complete rational Hermitian carrier.
 Weights belong to the convex mixture, outside the conjugating operators. -/
 namespace OmegaCodex.Cosmos.WeightedFlipChannel

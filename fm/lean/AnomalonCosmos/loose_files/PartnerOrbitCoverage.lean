@@ -1,4 +1,4 @@
-import EncounterPerformance
+import Aleph.«1.2.0.0.22.EncounterPerformance»
 import Aleph.«1.1.0.0.115.MarkBytePositions»
 
 /-! OWE-05, Grade 5 rank 19. The anchor and partner operation are supplied.

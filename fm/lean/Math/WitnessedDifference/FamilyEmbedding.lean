@@ -1,4 +1,4 @@
-import FamilyClosureNaturality
+import Aleph.«1.2.0.0.24.FamilyClosureNaturality»
 
 /-!
 # Embedding a flat family into a heterogeneous family

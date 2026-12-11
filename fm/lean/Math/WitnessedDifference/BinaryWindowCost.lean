@@ -1,4 +1,4 @@
-import TorsorAndOperations
+import Aleph.«1.2.0.0.47.TorsorAndOperations»
 import Aleph.«1.1.0.0.4.BridgeObligationReductions»
 
 namespace WitnessedDifference.BinaryWindowCost
