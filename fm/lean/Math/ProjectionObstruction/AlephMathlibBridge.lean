@@ -28,10 +28,11 @@ The real Lie–Jordan splitting is
 The Schatten function is `OAI.CoordinateSweeps.TraceHolder.schatten`.
 The manifold chart theorem is
 `OAI.PolycyclicRecognition.locally_injective_open_of_manifold_mfderiv_equiv`.
-The sine calculus lemma is `OAI.sin_sub_mul_cos_nonneg`.
+The sine calculus lemma is `OAI.WeakHessian.sin_sub_mul_cos_nonneg`.
 
-`sin(4θ)^ℓ` is not a prior definition in this tree. `cycleSinePower` names that
-power here and matches the Aleph rational prefactors `1/8` and `-1/32`.
+`cycleSinePower` defines the analytic factor of the ring formula. The
+coefficient identities transport the square and hexagon prefactors into ℝ.
+The purity-gap equation also needs a physical model and its contraction proof.
 The double-angle step `sin(2t) cos(2t) = sin(4t) / 2` is the identity used
 inside `Probability.ParisiFinite.PhysicalGate`.
 
