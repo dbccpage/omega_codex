@@ -208,73 +208,64 @@ The census reports only Lean's standard `propext`, `Quot.sound`, and
 `Classical.choice` where used. [Woland](Woland/README.md) is reserved for future
 swarm Lean files and is not part of this port.
 
-## Legacy top-level and loose files
+## Supplied-field local calculus
+
+These three modules keep the native epsilon-delta development. A decidably
+linearly ordered field is supplied. `MeanValueOn` is a hypothesis. The real
+mean-value theorem stays in the Mathlib host
+`fm/lean/AnomalonCosmos/ExternalHosts/ActivationReal.lean`. The Math paths
+`fm/lean/Math/WitnessedDifference/LocalCalculus.lean`,
+`ActivationScore.lean`, and `SingleCrossing.lean` re-export these modules.
+
+| Module | Statement |
+| --- | --- |
+| `Aleph.«0.6.3.0.0.LocalCalculus»` | Punctured limits and difference quotients on a supplied ordered field, including the product rule and the interior maximum condition. |
+| `Aleph.«0.6.3.0.1.ActivationScore»` | The product score `C (1 - D)` differentiates by the product rule. The rational peak, bowl, and cusp separate a maximum, a non-maximum, and a maximum with no derivative. |
+| `Aleph.«0.6.3.0.2.SingleCrossing»` | A supplied mean-value witness and a strict sign change give a strict interior maximum. The rational peak meets the hypotheses. An endpoint spike does not. |
+
+`Aleph.«0.8.4.0.0.BoundedMachineEvaluation»` remains the bounded evaluator.
+`fm/lean/AnomalonCosmos/ExternalHosts/FixedInterpreter.lean` keeps the Mathlib
+machine and states `bounded_evaluation_agrees` from `interpreter_accepts_iff`.
+
+## Loose top-level AnomalonCosmos files
 
 These modules absorb `fm/lean/AnomalonCosmos/Imported/LegacyTopLevel` and `fm/lean/AnomalonCosmos/loose_files` into the Init aggregate. The source files stay on disk. `fm/lean/Math/FiniteToContinuum/DyadicDualThreads.lean` now imports `Aleph.«1.1.0.0.13.DyadicPresentation»`, which is the current owner of `WitnessedDifference.DyadicPresentation`.
 
-| Source | Result | Module | Headline |
-| --- | --- | --- | --- |
-| `fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/LGGR.lean` | absorbed | `Aleph.«1.2.0.0.0.LGGR»` | `PaperAE004.local_green_global_red_counterexample` |
-| `fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/LggrNonFactorization.lean` | absorbed | `Aleph.«1.2.0.0.1.LggrNonFactorization»` | `LggrFiniteConsequences.lggr_minimal_delta` |
-| `fm/lean/AnomalonCosmos/Imported/LegacyTopLevel/ShadowBoundary.lean` | absorbed | `Aleph.«1.2.0.0.2.ShadowBoundary»` | `SnPacketGame.shadow_value_descends_iff_fiber_invariant` |
-| `fm/lean/AnomalonCosmos/loose_files/AcceptanceLawCollision.lean` | absorbed | `Aleph.«1.2.0.0.3.AcceptanceLawCollision»` | `OmegaCodex.Cosmos.AcceptanceLawCollision.law_nonnegative` |
-| `fm/lean/AnomalonCosmos/loose_files/AttestationControls.lean` | absorbed | `Aleph.«1.2.0.0.4.AttestationControls»` | `OmegaCodex.Cosmos.AttestationControls.restriction_changes_warrant` |
-| `fm/lean/AnomalonCosmos/loose_files/AutonomousStepping.lean` | absorbed | `Aleph.«1.2.0.0.5.AutonomousStepping»` | `G015AutonomousStepping.inert_history_quiescent` |
-| `fm/lean/AnomalonCosmos/loose_files/BinaryChannel.lean` | absorbed | `Aleph.«1.2.0.0.6.BinaryChannel»` | `OmegaCodex.Cosmos.BinaryChannel.law` |
-| `fm/lean/AnomalonCosmos/loose_files/BinaryCoordinates.lean` | absorbed | `Aleph.«1.2.0.0.7.BinaryCoordinates»` | `OAI.BinPackingGames.Integration.BinaryCoordinates.pack_get` |
-| `fm/lean/AnomalonCosmos/loose_files/BinaryLawDistinction.lean` | absorbed | `Aleph.«1.2.0.0.8.BinaryLawDistinction»` | `OmegaCodex.Cosmos.BinaryLawDistinction.output_difference` |
-| `fm/lean/AnomalonCosmos/loose_files/BinaryVariation.lean` | absorbed | `Aleph.«1.2.0.0.9.BinaryVariation»` | `OmegaCodex.Cosmos.BinaryVariation.binaryTV_eq` |
-| `fm/lean/AnomalonCosmos/loose_files/BoundaryReceipt.lean` | absorbed | `Aleph.«1.2.0.0.10.BoundaryReceipt»` | `WitnessedDifference.BoundaryReceipt.receive_exact` |
-| `fm/lean/AnomalonCosmos/loose_files/CarrierDependentInterpretation.lean` | absorbed | `Aleph.«1.2.0.0.11.CarrierDependentInterpretation»` | `WTFATA.no_carrier_independent_interpretation` |
-| `fm/lean/AnomalonCosmos/loose_files/ContextParityCertificates.lean` | absorbed | `Aleph.«1.2.0.0.12.ContextParityCertificates»` | `WitnessedDifference.ContextParityCertificates.sum_flatten` |
-| `fm/lean/AnomalonCosmos/loose_files/CorrectionCensus.lean` | absorbed | `Aleph.«1.2.0.0.13.CorrectionCensus»` | `#guard` census on 576 windows |
-| `fm/lean/AnomalonCosmos/loose_files/CorrectionOrigins.lean` | absorbed | `Aleph.«1.2.0.0.14.CorrectionOrigins»` | `OmegaCodex.Cosmos.CorrectionOrigins.spliced_attack` |
-| `fm/lean/AnomalonCosmos/loose_files/CountingCost.lean` | absorbed | `Aleph.«1.2.0.0.15.CountingCost»` | `WitnessedDifference.CountingCost.iabs_nonneg` |
-| `fm/lean/AnomalonCosmos/loose_files/CoupledRelationalProjectors.lean` | absorbed | `Aleph.«1.2.0.0.16.CoupledRelationalProjectors»` | `CoupledRelationalProjectors.stage1_survivor_tower_and_retraction_eq` |
-| `fm/lean/AnomalonCosmos/loose_files/DyadicThreadTopologyPrices.lean` | absorbed | `Aleph.«1.2.0.0.17.DyadicThreadTopologyPrices»` | `WitnessedDifference.DyadicThreadTopologyPrices.Thread.ext` |
-| `fm/lean/AnomalonCosmos/loose_files/EdgeWithoutNodes.lean` | absorbed | `Aleph.«1.2.0.0.18.EdgeWithoutNodes»` | `WitnessedDifference.EdgeWithoutNodes.exchange_preserves_answer` |
-| `fm/lean/AnomalonCosmos/loose_files/EmpiricalModel.lean` | absorbed | `Aleph.«1.2.0.0.19.EmpiricalModel»` | `WitnessedDifference.EmpiricalModel.marginal_global` |
-| `fm/lean/AnomalonCosmos/loose_files/EmpiricalRepair.lean` | absorbed | `Aleph.«1.2.0.0.20.EmpiricalRepair»` | `WitnessedDifference.EmpiricalRepair.sum_add` |
-| `fm/lean/AnomalonCosmos/loose_files/EncounterAttestation.lean` | absorbed | `Aleph.«1.2.0.0.21.EncounterAttestation»` | `OmegaCodex.Cosmos.EncounterAttestation.witness_on_extension` |
-| `fm/lean/AnomalonCosmos/loose_files/EncounterPerformance.lean` | absorbed | `Aleph.«1.2.0.0.22.EncounterPerformance»` | `OmegaCodex.Cosmos.EncounterPerformance.warrantsAt_iff` |
-| `fm/lean/AnomalonCosmos/loose_files/FClassDistinctness.lean` | absorbed | `Aleph.«1.2.0.0.23.FClassDistinctness»` | `FClassDistinctness.isoDiagF'_exists` |
-| `fm/lean/AnomalonCosmos/loose_files/FamilyClosureNaturality.lean` | absorbed | `Aleph.«1.2.0.0.24.FamilyClosureNaturality»` | `WitnessedDifference.FamilyClosureNaturality.zeroRel_transport` |
-| `fm/lean/AnomalonCosmos/loose_files/FamilyKnowledge.lean` | absorbed | `Aleph.«1.2.0.0.25.FamilyKnowledge»` | `WitnessedDifference.FamilyKnowledge.sigEq_iff_sig` |
-| `fm/lean/AnomalonCosmos/loose_files/FixedReader.lean` | absorbed | `Aleph.«1.2.0.0.26.FixedReader»` | `OmegaCodex.Cosmos.EncounterPerformance.ReaderWarrantsAt.warrantsAt` |
-| `fm/lean/AnomalonCosmos/loose_files/GeneralBoundaryCancellation.lean` | absorbed | `Aleph.«1.2.0.0.27.GeneralBoundaryCancellation»` | `WitnessedDifference.GeneralBoundaryCancellation.sumTo_const_zero` |
-| `fm/lean/AnomalonCosmos/loose_files/Ignition.lean` | absorbed | `Aleph.«1.2.0.0.28.Ignition»` | `Ignition.inert_history` |
-| `fm/lean/AnomalonCosmos/loose_files/IncidenceIdentity.lean` | absorbed | `Aleph.«1.2.0.0.29.IncidenceIdentity»` | `OmegaCodex.IncidenceIdentity.local_identity_iff` |
-| `fm/lean/AnomalonCosmos/loose_files/LocalCompatibility.lean` | absorbed | `Aleph.«1.2.0.0.30.LocalCompatibility»` | `WitnessedDifference.LocalCompatibility.decoder_iff` |
-| `fm/lean/AnomalonCosmos/loose_files/LocalReuse.lean` | absorbed | `Aleph.«1.2.0.0.31.LocalReuse»` | `LocalReuse.replayE_suffix` |
-| `fm/lean/AnomalonCosmos/loose_files/LocalStrategyCapacity.lean` | absorbed | `Aleph.«1.2.0.0.32.LocalStrategyCapacity»` | `OmegaCodex.LocalStrategyCapacity.collision_of_lt` |
-| `fm/lean/AnomalonCosmos/loose_files/LocalToGlobalConfluence.lean` | absorbed | `Aleph.«1.2.0.0.33.LocalToGlobalConfluence»` | `WitnessedDifference.LocalToGlobalConfluence.reflTransStep_single` |
-| `fm/lean/AnomalonCosmos/loose_files/MirrorNonIdentification.lean` | absorbed | `Aleph.«1.2.0.0.34.MirrorNonIdentification»` | `OmegaCodex.MirrorNonIdentification.one_referent_assignment` |
-| `fm/lean/AnomalonCosmos/loose_files/OccasionNameBinding.lean` | absorbed | `Aleph.«1.2.0.0.35.OccasionNameBinding»` | `OmegaCodex.Cosmos.OccasionNameBinding.warrants_binding_iff` |
-| `fm/lean/AnomalonCosmos/loose_files/OccasionNameVerdict.lean` | absorbed | `Aleph.«1.2.0.0.36.OccasionNameVerdict»` | `OmegaCodex.Cosmos.OccasionNameVerdict.warrants_refutation_iff` |
-| `fm/lean/AnomalonCosmos/loose_files/PartnerNameWarrant.lean` | absorbed | `Aleph.«1.2.0.0.37.PartnerNameWarrant»` | `OmegaCodex.Cosmos.PartnerNameWarrant.accepted_and_licensed` |
-| `fm/lean/AnomalonCosmos/loose_files/PartnerOrbitCoverage.lean` | absorbed | `Aleph.«1.2.0.0.38.PartnerOrbitCoverage»` | `OmegaCodex.Cosmos.PartnerOrbitCoverage.walk_parity` |
-| `fm/lean/AnomalonCosmos/loose_files/ReaderCorpusReuse.lean` | absorbed | `Aleph.«1.2.0.0.39.ReaderCorpusReuse»` | `OmegaCodex.Cosmos.ReaderCorpusReuse.packed_reader_iff` |
-| `fm/lean/AnomalonCosmos/loose_files/RegimeAndColon.lean` | absorbed | `Aleph.«1.2.0.0.40.RegimeAndColon»` | `SpineBridgeWitness.selective_wf` |
-| `fm/lean/AnomalonCosmos/loose_files/ReportDescent.lean` | absorbed | `Aleph.«1.2.0.0.41.ReportDescent»` | `OmegaCodex.Reasoning.ReportDescent.pigeon` |
-| `fm/lean/AnomalonCosmos/loose_files/ReportReader.lean` | absorbed | `Aleph.«1.2.0.0.42.ReportReader»` | `OmegaCodex.Cosmos.ReaderCorpusReuse.reader_factors_iff` |
-| `fm/lean/AnomalonCosmos/loose_files/RetentionAndRefusal.lean` | absorbed | `Aleph.«1.2.0.0.43.RetentionAndRefusal»` | `OmegaCodex.RetentionAndRefusal.silent_eq_metaMarker` |
-| `fm/lean/AnomalonCosmos/loose_files/RulerTransport.lean` | absorbed | `Aleph.«1.2.0.0.44.RulerTransport»` | `WitnessedDifference.RulerTransport.plaq_onsite` |
-| `fm/lean/AnomalonCosmos/loose_files/SituatedInquiry.lean` | absorbed | `Aleph.«1.2.0.0.45.SituatedInquiry»` | `SituatedInquiry.enacted_coupling_breaks_static_readout` |
-| `fm/lean/AnomalonCosmos/loose_files/SummarySufficiency.lean` | absorbed | `Aleph.«1.2.0.0.46.SummarySufficiency»` | `OmegaCodex.Reasoning.SummarySufficiency.find_some_mem_and_pred` |
-| `fm/lean/AnomalonCosmos/loose_files/TorsorAndOperations.lean` | absorbed | `Aleph.«1.2.0.0.47.TorsorAndOperations»` | `OmegaCodex.TorsorAndOperations.offdiag_nonempty_iff` |
-| `fm/lean/AnomalonCosmos/loose_files/TwoSidedCorrection.lean` | absorbed | `Aleph.«1.2.0.0.48.TwoSidedCorrection»` | `OmegaCodex.Cosmos.TwoSidedCorrection.alignment_terms` |
-| `fm/lean/AnomalonCosmos/loose_files/TwoSidedCorrectionControls.lean` | absorbed | `Aleph.«1.2.0.0.49.TwoSidedCorrectionControls»` | `OmegaCodex.Cosmos.CorrectionReview.opposite_pulses_test_stationary` |
-| `fm/lean/AnomalonCosmos/loose_files/VerdictMinimum.lean` | absorbed | `Aleph.«1.2.0.0.50.VerdictMinimum»` | `OmegaCodex.Cosmos.VerdictMinimum.same_report_same_warrant` |
-| `fm/lean/AnomalonCosmos/loose_files/WarrantHistories.lean` | absorbed | `Aleph.«1.2.0.0.51.WarrantHistories»` | `OmegaCodex.Cosmos.EncounterPerformance.warrantsAt_pullback` |
-| `fm/lean/AnomalonCosmos/loose_files/WitnessedComparison.lean` | absorbed | `Aleph.«1.2.0.0.52.WitnessedComparison»` | `OmegaCodex.Cosmos.WitnessedComparison.detects_iff_no_zero_witness` |
-| `fm/lean/AnomalonCosmos/ProfilePreorderAndGenerator.lean` | bridge | `Aleph.«1.2.0.0.53.ProfilePreorderBridge»` | `OmegaCodex.ProfilePreorderAndGenerator.pigeonhole_inj_le` |
-| `fm/lean/AnomalonCosmos/loose_files/Checkpoint.lean` | skipped |  | Import-only aggregator. No declarations. |
-| `fm/lean/AnomalonCosmos/loose_files/ComplexDimensionAndRungSymmetry.lean` | already | `Aleph.«1.1.0.0.178.WdpBatch10»` | Same `WitnessedDifference.WdpBatch10` declarations. |
-| `fm/lean/AnomalonCosmos/loose_files/CoherentPreparations.lean` | skipped |  | `RationalQubitCarrier` imports a `FiniteStateEffectReadout` path that is not a module of this package. |
-| `fm/lean/AnomalonCosmos/loose_files/DiagonalErasure.lean` | skipped |  | Depends on `CoherentPreparations` and `WeightedFlipChannel`. |
-| `fm/lean/AnomalonCosmos/loose_files/DiagonalTrace.lean` | skipped |  | Depends on `RationalQubitCarrier` through the same missing import. |
+| Module | Source | Headline |
+| --- | --- | --- |
+| [`1.2.0.0.0.AntimorphicInvolution`](1.2.0.0.0.AntimorphicInvolution.lean) | `AntimorphicInvolution.lean` | `edge_involution_law`, `path_concatenation_contravariant_nil` |
+| [`1.2.0.0.1.Demo3Protocol`](1.2.0.0.1.Demo3Protocol.lean) | `Demo3ProtocolInvariants.lean` | `fuel_strictly_decreases`, `execution_bounded_by_fuel`, `toy_hash_has_collision` |
+| [`1.2.0.0.2.SymbolGrammarCeiling`](1.2.0.0.2.SymbolGrammarCeiling.lean) | `Expressivity.lean`, `Family.lean`, `GrammarCeiling.lean` | `expressivity_norm_le_grammar_ceiling` |
+| [`1.2.0.0.3.TokenFrontier`](1.2.0.0.3.TokenFrontier.lean) | `TokenFrontier.lean` | `support_partition_conservation` |
+| [`1.2.0.0.4.OntologyBasic`](1.2.0.0.4.OntologyBasic.lean) | `OntologyBasic.lean` | `no_authority_without_descent` |
+| [`1.2.0.0.5.OntologyPrimitiveBridge`](1.2.0.0.5.OntologyPrimitiveBridge.lean) | `OntologyPrimitiveBridge.lean` | `primitive_claim_no_authority_without_descent` |
+| [`1.2.0.0.6.NoOutside`](1.2.0.0.6.NoOutside.lean) | `NoOutside.lean` | `effectual_outside_dichotomy` |
+| [`1.2.0.0.8.ObsDescent`](1.2.0.0.8.ObsDescent.lean) | `ObsDescent.lean` | `obsQuotient_exact`, `collapseAllObs_no_view_descend` |
+| [`1.2.0.0.9.PrimitiveCats`](1.2.0.0.9.PrimitiveCats.lean) | `PrimitiveCats.lean` | `d2_initial`, `initials_iso` |
+| [`1.2.0.0.10.PrimitiveContact`](1.2.0.0.10.PrimitiveContact.lean) | `PrimitiveContact.lean` | `native_kernel_initial`. `native_interface_not_representable` stays in the source because `ContactBridge` does not elaborate. |
+| [`1.2.0.0.11.RuleCoverageBlindness`](1.2.0.0.11.RuleCoverageBlindness.lean) | `RuleCoverageBlindness.lean` | `full_coverage_no_rule_separation` |
+| [`1.2.0.0.12.Regime4Renaming`](1.2.0.0.12.Regime4Renaming.lean) | `Regime4Renaming.lean` | `collapsed4_iso4` |
+| [`1.2.0.0.13.ObservationIdentity`](1.2.0.0.13.ObservationIdentity.lean) | `ObservationIdentity.lean` | `count_le_bound` |
+| [`1.2.0.0.14.TerminalizerPolicy`](1.2.0.0.14.TerminalizerPolicy.lean) | `TerminalizerPolicy.lean` | `terminalizer_total`, `certificate_implies_every_gate` |
+| [`1.2.0.0.15.TriangleSpineChecks`](1.2.0.0.15.TriangleSpineChecks.lean) | `CosmosSpineChecks.lean` | `d1_comp_d0_eq_zero`, `u1_bypass_running_pair` |
 
-`Aleph.«1.2.0.0.0.LGGR»` reuses `b2i`, `localProduct`, `deltaEval`, and `local_green_global_red_counterexample` from `WitnessedDifference.LggrIFiveTraceSource` and adds the dashboard and sheaf comparison. Shadow examples use the in-package primitive-difference kernel. The atlas tower step law and S-level packetization are not imported.
+`Demo3Protocol` drops the source `import Std.Tactic`. `TerminalizerPolicy` drops the Mathlib `Fintype` instances; finiteness is `validator_report_exhaustive`. `SymbolGrammarCeiling` carries the norm and the ceiling bound. `Lib.lean` only imports those sources and declares nothing. `TriangleSpineChecks` keeps the integer triangle and the U1 bypass pair. The source receipt, Čech, and `#eval` lines call `WitnessedDifference` and stay in the source file.
 
-`1.2.0.1.0.LooseFileAxioms` prints one axiom line for each headline. Of those lines, 24 use no axioms, 15 use `propext` and `Quot.sound`, 8 use `propext`, 1 uses `Quot.sound`, and 4 use `propext`, `Classical.choice`, and `Quot.sound`: `law_nonnegative`, `BinaryChannel.law`, `output_difference`, and `binaryTV_eq`. There is no `sorry` and no `native_decide`.
+`NoOutsideFidelity.lean` is not in the aggregate. Its names `TranslationAttempt` and `FaithfulCommonDescent` live in `0.4.4.0.97.PresentationDescent`, whose import chain reaches `0.4.4.0.19.ContactBridge`. That module does not elaborate: the header records unresolved `ObsDescent`, `Apartness`, and `PrimitivePassage` imports, and the body still uses those names. `loose_files/ReaderCorpusReuse.lean` imports `1.2.0.0.8.ObsDescent` so the aggregate does not also load the loose `ObsDescent.lean`.
+
+Left in place, and not copied into Aleph:
+
+- Mathlib: `GenesisComputation.lean`, `GenesisCompTM.lean`, `GenesisCompUniv.lean`, `GenesisContextDecision.lean`, `LpWeakDuality_legacy.lean`, `ExternalHosts/ActivationReal.lean`. `LpWeakDuality_legacy.lean` repeats `Archive/LpWeakDuality.lean`. No Init core was split out of the Turing files or out of the real square-root and mean-value proofs. `ActivationReal.lean` stays the Mathlib host and imports `0.6.3.0.2.SingleCrossing`.
+- Broken or excluded imports: `FiniteConsequences.lean`, `LiftPatchSemantics.lean`, `OperationTreeFold.lean`, `RuntimeLimits.lean`, `Sweeper.lean`, `TriggerNotLicense.lean`, `TypedPacketShadow.lean` (`SLevel` or `Imported/LegacyTopLevel`), `OccurrenceLadder.lean`, `ProfilePreorderAndGenerator.lean`, `PencilReleaseTest.lean`, `RungSuccessionAndReachability.lean` (`loose_files`), `ExternalHosts/FixedInterpreter.lean` (Mathlib universal machine; it also imports `GenesisCompUniv` and `ExternalHosts.KleeneEvaluation`, so it stays out of this aggregate). `bounded_evaluation_agrees` calls `0.8.4.0.0.BoundedMachineEvaluation`. `WorldObserverDirectedColimitNoGo.lean` (`import PrimitiveDifference` does not resolve).
+- Historical copies: `PrimitiveDifference_legacy_8b0bfec5.lean`, `PrimitiveDifference_sharedkernel_c90fbc22.lean`, `PrimitiveDifference_tfqm_c10d4792.lean`, `LGGRPrimitiveDifference.lean`. Aleph already has `0.0.2.1.0.PrimitiveDifference` and `WorldLGGRWitness`. A second copy of that kernel in the aggregate would repeat `ZeroRel` and the quotient. `1.0.0.0.24`, `1.0.0.0.36`, and `1.0.0.0.38` still import the tfqm file by its loose name and are outside `AbsorbedInit`. `WdpReasoning/` is no longer in the tree; its Init modules are `1.1.3.0.0` through `1.1.3.0.3`.
+
+Already covered, so not copied again:
+
+| Source | Owner |
+| --- | --- |
+| `PrimitiveWitnessCompat.lean` | `0.2.4.0.13.PrimitiveWitnessCompat` |
+| `WorldLGGRWitness.lean` | `WorldLGGRWitness.lean` |
+| `RungRegimesAndSectorWeights.lean` | `1.1.0.0.189.WdpBatch9` |
+| `StagingRecovery.lean` | `fm/lean/Math/OmegaCodex/Recovery.lean` |
+| `StagingBridge.lean` | `fm/lean/Math/OmegaCodex/Bridge.lean` |
 

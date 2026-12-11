@@ -124,6 +124,9 @@ import Aleph.«0.5.1.0.0.TorusReadoutCost»
 import Aleph.«0.6.0.0.0.IntegerInterval»
 import Aleph.«0.6.1.0.0.RadialMesh»
 import Aleph.«0.6.2.0.0.ZoneStationarity»
+import Aleph.«0.6.3.0.0.LocalCalculus»
+import Aleph.«0.6.3.0.1.ActivationScore»
+import Aleph.«0.6.3.0.2.SingleCrossing»
 import Aleph.«0.7.2.0.0.FiniteArithmeticReadouts»
 import Aleph.«0.7.2.1.0.GaussianReadouts»
 import Aleph.«0.7.2.2.0.PricedReadouts»

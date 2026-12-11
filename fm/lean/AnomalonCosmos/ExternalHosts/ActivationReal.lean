@@ -3,10 +3,13 @@ import Mathlib.Analysis.SpecialFunctions.Sqrt
 import Mathlib.Tactic.Linarith
 import Mathlib.Tactic.FieldSimp
 import Mathlib.Tactic.Ring
-import WitnessedDifference.SingleCrossing
+import Aleph.«0.6.3.0.2.SingleCrossing»
 
 /-! External real host for the default curves in OWE-204. Mathlib v4.33.0
-provides the classical real numbers, the square root, and the real MVT. -/
+provides the classical real numbers, the square root, and the real MVT.
+The increment predicate, activation score, and single-crossing witness
+property are owned by `Aleph.«0.6.3.0.0.LocalCalculus»`,
+`Aleph.«0.6.3.0.1.ActivationScore»`, and `Aleph.«0.6.3.0.2.SingleCrossing»`. -/
 namespace ExternalHosts.ActivationReal
 
 open Set Filter

@@ -829,6 +829,7 @@ roots = [
   "OmegaCodex.Recovery",
   "OmegaCodex.Bridge",
   "WitnessedDifference.ActivationScore",
+  "WitnessedDifference.SingleCrossing",
   "WitnessedDifference.ClassicalCorner",
   "WitnessedDifference.ComponentReports",
   "WitnessedDifference.DaggerObserverPairing",
