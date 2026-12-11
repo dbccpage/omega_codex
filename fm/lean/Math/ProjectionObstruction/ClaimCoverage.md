@@ -160,7 +160,7 @@ module derives the criterion directly from Fréchet derivatives.
 [gsreal]: ../Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean
 [gsorbit]: GaugeRigidity/RealCoordinateAdditivity.lean
 [powergauge]: GaugeRigidity/PowerGauge.lean
-[coarea]: ../../Aleph/0.4.1.11.0.WeightedDiscreteCoarea.lean
+[coarea]: ../../Aleph/0.4.1.11.2.WeightedDiscreteCoarea.lean
 [realcoarea]: ../GroupTheory/SimpleAmenable/Amenability/FiniteCoarea.lean
 [affinedeposit]: ../../../../atlas/papers/003_projection_obstruction/010_projection_obstruction/lean4/po000_l002_affine_obstruction.lean
 [replicadeposit]: ../../../../atlas/papers/003_projection_obstruction/010_projection_obstruction/lean4/po000_l001_replica_hierarchy.lean

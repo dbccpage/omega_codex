@@ -1,7 +1,7 @@
 """Deterministic write-only machine simulator for stop-bit fiber collisions.
 
 Provides executable fixtures for the four operational dispositions
-(Completed, Refused, Cyclic, Productive) from `experiments/projection_obstruction`
+(Completed, Refused, Cyclic, Productive) from the pinned tree 13f5b5b248095eb2c63ad176ac8c1c916311d074:experiments/projection_obstruction
 sources PO-022, PO-023, and `computation/paper.md`, together with the
 1-state silent-cycle variant (`b_silent`, q -> q, no writes), bounded replay,
 finite cycle detection, stopping observation h, disposition mapping,

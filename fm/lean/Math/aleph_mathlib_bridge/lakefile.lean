@@ -172,12 +172,20 @@ lean_lib AlephMathlibBridge where
   roots := projectionSources
   globs := projectionSources.map Lake.Glob.one
 
+lean_lib GaugeClassificationMathlib where
+  srcDir := ".."
+  roots := #[
+    `ProjectionObstruction.GaugeClassificationMathlib,
+    `ProjectionObstruction.GaugeCycleBridge
+  ]
+
 lean_lib AlephInitSources where
   srcDir := "../.."
   roots := #[`Aleph]
   globs := #[
     .one `Aleph.«0.4.1.6.0.SignedCoordinateGauge»,
     .one `Aleph.«0.4.1.8.0.AlternatingRing»,
+    .one `Aleph.«0.4.1.12.2.CycleQuotient»,
     .one `Aleph.«0.4.2.4.0.LipschitzDefect»,
     .one `Aleph.«0.4.2.7.0.SpectralSchatten»,
     .one `Aleph.«0.4.2.9.0.JordanQuaternion»

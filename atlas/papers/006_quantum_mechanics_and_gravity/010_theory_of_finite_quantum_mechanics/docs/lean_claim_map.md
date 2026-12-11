@@ -16,6 +16,7 @@ Bidirectional mapping between monograph claim ledger IDs (`[TFQM-NN]`) and Lean 
 | `TFQM-56` | `FQ-INERT` | `inertMarkFence` | Scope-Fence Marker | None (marker only) |
 | `TFQM-09`, `TFQM-10` | `FQ-L1`, `FQ-BORN-VALUE` | `l1_total_is_sum_of_born_values`, `born_value_reencoding_3_4` | Mechanized Theorem | `propext`, `Classical.choice`, `Quot.sound`, `l1_total_is_sum_of_born_values._native.native_decide.ax_1_1` (`l1_total_is_sum_of_born_values` via `native_decide`); None (`born_value_reencoding_3_4` via `decide`) |
 | `TFQM-11` | `FQ-SUP`, `FQ-INT` | `phase_invisible_to_born`, `interference_not_l1` | Mechanized Theorem | None (`rfl` / `decide`) |
+| `TFQM-11` | population fiber of R | `rotation_population_split` | Mechanized Theorem | None (`decide`). Integer populations only. The split-surjective descent criterion stays in `fm/lean/Math/WitnessedDifference/Descent.lean`. |
 | `TFQM-20` | `FQ-MERMIN` | `no_noncontextual_assignment` | Mechanized Theorem | None (case split + `rfl`) |
 | `TFQM-22`, `TFQM-28` | `FQ-ENT`, `FQ-PATH`, `FQ-CPTP` | `product_factors_and_bell_does_not`, `path_sum_step_eq_kernel`, `population_shadow_columns` | Mechanized Theorem | None (`decide` / `rfl`) |
 

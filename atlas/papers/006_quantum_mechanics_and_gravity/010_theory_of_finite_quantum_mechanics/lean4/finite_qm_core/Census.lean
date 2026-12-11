@@ -40,5 +40,6 @@ import FiniteQM
 #print axioms slit_visibility_duality_polynomial
 #print axioms slit_pythagorean_9_1_10
 #print axioms slit_noisy_attenuation_gap
+#print axioms rotation_population_split
 #print axioms eraser_marginals_sum_flat
 #print axioms coherent_reversal_restores_offdiag
