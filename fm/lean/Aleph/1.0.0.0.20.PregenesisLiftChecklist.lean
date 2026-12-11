@@ -1,6 +1,6 @@
 import Mathlib.Tactic
-import Archive.Tfqm.Imported.PreGenesisToMssn.Paper
-import Tfqm.ChainRetraction
+import Aleph.«0.4.5.0.82.Paper»
+import ChainRetraction
 
 /-!
 Absorbed from `fm/lean/Tfqm/PregenesisLiftChecklist.lean` at `4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4`.

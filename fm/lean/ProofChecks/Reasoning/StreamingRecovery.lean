@@ -1,4 +1,4 @@
-import LGGR.LggrVIII
+import Aleph.LggrVIII
 
 /-! Named finite results from the pinned LGGR volume. Lean infers each complete
 statement from the source declaration. The arithmetic tactic proves inequalities

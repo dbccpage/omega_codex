@@ -1,7 +1,7 @@
 import Aleph.«0.0.1.2.0.Apartness»
 import Aleph.«0.0.2.2.0.DifferenceVocabulary»
-import RelationFoundations
-import EncounterAlignment
+import Aleph.«0.0.2.4.0.RelationFoundations»
+import Aleph.«0.2.5.0.5.EncounterAlignment»
 import EncounterPerformance
 
 /-!

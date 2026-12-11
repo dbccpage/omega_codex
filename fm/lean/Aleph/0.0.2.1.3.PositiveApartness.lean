@@ -1,5 +1,5 @@
 import Aleph.«0.0.1.2.0.Apartness»
-import PrimitiveCore
+import Aleph.«0.0.2.3.1.PrimitiveCore»
 
 /-!
 # Positive apartness, indistinguishability, and the retained orientation

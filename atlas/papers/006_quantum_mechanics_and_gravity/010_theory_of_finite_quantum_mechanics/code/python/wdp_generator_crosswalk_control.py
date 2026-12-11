@@ -108,6 +108,65 @@ def sample_pair() -> tuple[Mat, Mat]:
     return left, right
 
 
+def apply_rotation(
+    rotation: tuple[tuple[Fraction, Fraction], tuple[Fraction, Fraction]],
+    vector: tuple[Fraction, Fraction],
+) -> tuple[Fraction, Fraction]:
+    """Apply a 2 by 2 rational matrix to a rational pair."""
+    a, b = vector
+    return (
+        rotation[0][0] * a + rotation[0][1] * b,
+        rotation[1][0] * a + rotation[1][1] * b,
+    )
+
+
+def populations(vector: tuple[Fraction, Fraction]) -> tuple[Fraction, Fraction]:
+    """Replace amplitudes by their squares: the phase-blind population report."""
+    return (vector[0] * vector[0], vector[1] * vector[1])
+
+
+def rotation_population_witness() -> dict[str, object]:
+    """Paper-110 fiber-descent instance: shared report, split rotated populations.
+
+    The states ``psi± = (3, ±4)/5`` share the population report ``(9/25, 16/25)``.
+    The same rational rotation ``R`` with rows ``(3/5, -4/5)`` and ``(4/5, 3/5)``
+    sends ``psi-`` to ``(1, 0)`` — a deterministic next measurement in the rotated
+    basis — and ``psi+`` to ``(-7/25, 24/25)`` with populations ``(49/625, 576/625)``.
+    The decomposition of the first output population carries the interference term
+    ``±288/625 = 2·(3/5)(4/5)·(12/25)``, whose sign the population report loses.
+    """
+    rotation = (
+        (Fraction(3, 5), Fraction(-4, 5)),
+        (Fraction(4, 5), Fraction(3, 5)),
+    )
+    psi_plus = (Fraction(3, 5), Fraction(4, 5))
+    psi_minus = (Fraction(3, 5), Fraction(-4, 5))
+    shared_report = populations(psi_plus)
+    rotated_plus = apply_rotation(rotation, psi_plus)
+    rotated_minus = apply_rotation(rotation, psi_minus)
+    populations_plus = populations(rotated_plus)
+    populations_minus = populations(rotated_minus)
+    interference = (
+        Fraction(2) * rotation[0][0] * rotation[1][0] * psi_plus[0] * psi_plus[1]
+    )
+    diagonal_mass = (
+        populations(psi_plus)[0] * rotation[0][0] * rotation[0][0]
+        + populations(psi_plus)[1] * rotation[1][0] * rotation[1][0]
+    )
+    return {
+        "shared_report": shared_report,
+        "rotated_plus": rotated_plus,
+        "rotated_minus": rotated_minus,
+        "populations_plus": populations_plus,
+        "populations_minus": populations_minus,
+        "interference_term": interference,
+        "diagonal_mass": diagonal_mass,
+        "plus_decomposition": diagonal_mass - interference,
+        "minus_decomposition": diagonal_mass + interference,
+        "section_prediction": populations_plus,
+    }
+
+
 def evaluate_wdp_crosswalk() -> dict[str, object]:
     """Run the generator witnesses. ``ok`` is false when a checked relation fails."""
     generator = quarter_turn()
@@ -119,6 +178,7 @@ def evaluate_wdp_crosswalk() -> dict[str, object]:
         (Fraction(3, 5), Fraction(-4, 5)),
         (Fraction(4, 5), Fraction(3, 5)),
     )
+    rotation = rotation_population_witness()
     failures: list[str] = []
     if not leibniz_holds(generator, left, right):
         failures.append("leibniz")
@@ -131,6 +191,20 @@ def evaluate_wdp_crosswalk() -> dict[str, object]:
         failures.append("bell")
     if not at_most_one_nonzero_per_row(classical) or at_most_one_nonzero_per_row(mixing):
         failures.append("sparsity")
+    if rotation["shared_report"] != (Fraction(9, 25), Fraction(16, 25)):
+        failures.append("shared report")
+    if rotation["populations_minus"] != (Fraction(1), Fraction(0)):
+        failures.append("deterministic branch")
+    if rotation["populations_plus"] != (Fraction(49, 625), Fraction(576, 625)):
+        failures.append("mixed branch")
+    if rotation["interference_term"] != Fraction(288, 625):
+        failures.append("interference term")
+    if rotation["plus_decomposition"] != Fraction(49, 625):
+        failures.append("plus decomposition")
+    if rotation["minus_decomposition"] != Fraction(1):
+        failures.append("minus decomposition")
+    if rotation["section_prediction"] != rotation["populations_plus"]:
+        failures.append("section map")
     return {
         "receipt": "wdp_generator_crosswalk",
         "AuthorityEffect": "None",
@@ -139,6 +213,7 @@ def evaluate_wdp_crosswalk() -> dict[str, object]:
         "leibniz": leibniz_holds(generator, left, right),
         "defects": defects,
         "bounds": bounds,
+        "rotation": rotation,
     }
 
 

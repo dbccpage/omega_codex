@@ -1,4 +1,4 @@
-import AnomalonCosmos.U0.Observation
+import Aleph.«0.2.4.0.6.Observation»
 
 /-! Which observations survive changes of representative in one or both inputs? -/
 set_option autoImplicit false

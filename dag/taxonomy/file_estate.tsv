@@ -5727,14 +5727,6 @@ atlas/papers/000_anomalon_cosmos/CLAIM_LEDGER.md	atlas-archive		no-direct-refere
 atlas/papers/000_anomalon_cosmos/COSMOS_ASSEMBLY.md	atlas-archive		no-direct-reference		
 atlas/papers/000_anomalon_cosmos/ESTATE_INVENTORY.md	atlas-archive		no-direct-reference		
 atlas/papers/000_anomalon_cosmos/README.md	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/provenance/cosmos/Anomalon.lean	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/provenance/cosmos/cosmos.md	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/provenance/cosmos/cosmos.pdf	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/provenance/cosmos/cosmos.tex	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/provenance/cosmos/cosmos_checks.py	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/provenance/cosmos/genesis_math/GENESIS_MATH.md	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/provenance/cosmos/genesis_math/lean-toolchain	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/provenance/cosmos/genesis_math/verification.json	atlas-archive		no-direct-reference		
 atlas/papers/001_simplex_cosmos/000_normal_forms/GROK_NORMAL_FORMS_ENCYCLOPEDIA_PROMPT.md	atlas-archive		no-direct-reference		
 atlas/papers/001_simplex_cosmos/000_normal_forms/atlas/atlas.md	atlas-archive		no-direct-reference		
 atlas/papers/001_simplex_cosmos/000_normal_forms/atlas/atlas_change_log.md	atlas-archive		no-direct-reference		
@@ -6015,78 +6007,78 @@ atlas/papers/001_simplex_cosmos/001_simplex_autop/tests/test_autop_check_timeout
 atlas/papers/001_simplex_cosmos/001_simplex_autop/tests/test_verify_autop_coal_census.py	atlas-archive		no-direct-reference		
 atlas/papers/001_simplex_cosmos/002_simplex_cosmos/simplex_cosmos_architecture_ideas.md	atlas-archive		no-direct-reference		
 atlas/papers/001_simplex_cosmos/002_simplex_cosmos/simplex_cosmos_data_and_hardware_ideas.md	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/CITATION.cff	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/LICENSE-CODE	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/MANIFEST.sha256	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/README.md	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/SHA256SUMS	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/MANIFEST.sha256	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/README.md	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/SHA256SUMS	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/code/tests/test_release_envelope.py	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/density_lift.md	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/density_lift.tex	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/density_lift.zip.sha256	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/density_lift_change_log.md	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/docs/descriptions.md	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/docs/quick_start.md	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/release_identity.json	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/render_binding.json	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/tools/validate_release.py	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/zenodo_metadata.json	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/datacite_record.json	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/final_verification.txt	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/published_bytes/density_lift.pdf	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/published_bytes/density_lift.zip	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_rebuild.txt	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_repeat_build.txt	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_tests.txt	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_verification.txt	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/unchanged_lean_sources.json	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/verification.json	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/zenodo_record.json	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/history/previous_change_log.md	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/history/previous_claim_ledger.md	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/history/previous_code_init.py.txt	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/history/previous_manuscript.md	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/history/previous_metadata.json	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/history/previous_release.zip	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/history/registry_record.json	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/publication_review.md	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/_support/verification_results.json	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/code/mod_conditional_density_lift_core.py	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/code/tests/test_conditional_density_lift.py	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/code/tests/test_lp_solver_integration.py	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/code/tests/test_publication_boundaries.py	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/code/tests/test_release_envelope.py	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/density_lift.md	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/density_lift.pdf	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/density_lift.tex	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/density_lift.zip	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/density_lift.zip.sha256	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/density_lift_change_log.md	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/docs/descriptions.md	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/docs/keywords.md	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/docs/publication_record.json	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/docs/quick_start.md	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/docs/references.md	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/lean4/Census.lean	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/lean4/axiom_binding.json	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/lean4/axiom_report.txt	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/lean4/lake-manifest.json	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/lean4/lakefile.lean	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/pyproject.toml	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/release_identity.json	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/render_binding.json	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/scripts/build_pdf.py	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/scripts/paper_code_wrap.lua	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/scripts/regen_sha256sums.py	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/tools/rebuild_release.py	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/tools/replay_lean_axiom_census.py	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/tools/validate_release.py	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/verify_deposit.py	atlas-archive		no-direct-reference		
-atlas/papers/002_finite_obstruction_calculus/080_conditional_density_lift_and_dual_witness_xi_functional/zenodo_metadata.json	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/CITATION.cff	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/LICENSE-CODE	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/MANIFEST.sha256	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/README.md	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/SHA256SUMS	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/MANIFEST.sha256	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/README.md	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/SHA256SUMS	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/code/tests/test_release_envelope.py	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/density_lift.md	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/density_lift.tex	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/density_lift.zip.sha256	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/density_lift_change_log.md	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/docs/descriptions.md	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/docs/quick_start.md	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/release_identity.json	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/render_binding.json	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/tools/validate_release.py	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/before/zenodo_metadata.json	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/datacite_record.json	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/final_verification.txt	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/published_bytes/density_lift.pdf	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/published_bytes/density_lift.zip	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_rebuild.txt	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_repeat_build.txt	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_tests.txt	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/staged_verification.txt	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/unchanged_lean_sources.json	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/verification.json	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/doi_assignment_2026_10_23_23604860/zenodo_record.json	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/history/previous_change_log.md	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/history/previous_claim_ledger.md	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/history/previous_code_init.py.txt	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/history/previous_manuscript.md	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/history/previous_metadata.json	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/history/previous_release.zip	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/history/registry_record.json	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/publication_review.md	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/_support/verification_results.json	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/code/mod_conditional_density_lift_core.py	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/code/tests/test_conditional_density_lift.py	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/code/tests/test_lp_solver_integration.py	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/code/tests/test_publication_boundaries.py	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/code/tests/test_release_envelope.py	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/density_lift.md	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/density_lift.pdf	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/density_lift.tex	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/density_lift.zip	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/density_lift.zip.sha256	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/density_lift_change_log.md	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/docs/descriptions.md	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/docs/keywords.md	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/docs/publication_record.json	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/docs/quick_start.md	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/docs/references.md	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/lean4/Census.lean	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/lean4/Xi.lean	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/lean4/axiom_binding.json	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/lean4/axiom_report.txt	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/lean4/lake-manifest.json	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/lean4/lakefile.lean	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/pyproject.toml	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/release_identity.json	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/render_binding.json	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/scripts/build_pdf.py	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/scripts/paper_code_wrap.lua	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/scripts/regen_sha256sums.py	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/tools/rebuild_release.py	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/tools/replay_lean_axiom_census.py	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/tools/validate_release.py	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/verify_deposit.py	atlas-archive		no-direct-reference		
+atlas/papers/000_anomalon_cosmos/ANA-007-FIN-OBS-CALC/080_conditional_density_lift_and_dual_witness_xi_functional/zenodo_metadata.json	atlas-archive		no-direct-reference		
 atlas/papers/002_finite_obstruction_calculus/090_lggr_quantum_observer_presheaf/claim_ledger.md	atlas-archive		no-direct-reference		
 atlas/papers/002_finite_obstruction_calculus/090_lggr_quantum_observer_presheaf/lggr_and_the_quantum_observer_presheaf.md	atlas-archive		no-direct-reference		
 atlas/papers/002_finite_obstruction_calculus/090_representation_abundance_is_not_physical_authority/003_representation_abundance_is_not_physical_authority_2026-10-16.zip	atlas-archive		no-direct-reference		
@@ -76109,6 +76101,7 @@ fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean	lean	mixed-or-other	direct-refe
 fm/lean/Aleph/0.0.2.1.1.ZeroEquivalence.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.0.2.1.2.ApartnessSchemaPrices.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.0.2.1.3.PositiveApartness.lean	lean	mixed-or-other	direct-reference	DER-44914	relational-structures,sets-and-relations
+fm/lean/Aleph/0.0.2.1.4.RelationLabels.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.0.2.2.0.DifferenceVocabulary.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.0.2.2.1.PrimitiveVocabulary.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.1.0.0.0.ExtensionLabels.lean	lean	mixed-or-other	no-direct-reference		
@@ -76122,6 +76115,7 @@ fm/lean/Aleph/0.1.3.1.0.GrammarMinimum.lean	lean	mixed-or-other	no-direct-refere
 fm/lean/Aleph/0.1.3.2.0.ContextualRepair.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.1.3.3.0.InstrumentCosts.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean	lean	mixed-or-other	direct-reference	DER-06,DER-07,DER-08,DER-24	discrete-optimization,enumeration,order-theory,relational-structures,sets-and-relations
+fm/lean/Aleph/0.1.5.5.1.StageCapacityControls.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.2.0.0.0.ReportTerms.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.2.0.1.0.EmptyReportBoundary.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.2.0.1.1.RetainBoundary.lean	lean	mixed-or-other	no-direct-reference		
@@ -76131,6 +76125,7 @@ fm/lean/Aleph/0.2.0.1.4.InitialReportBoundary.lean	lean	mixed-or-other	no-direct
 fm/lean/Aleph/0.2.1.0.0.Collision.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.2.1.1.0.FiniteDecoder.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.2.1.2.0.FeatureReports.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.2.1.3.0.FiniteReportWidth.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.2.2.0.0.ObserverResolution.lean	lean	mixed-or-other	direct-reference	DER-31708	enumeration,information-theory,relational-structures
 fm/lean/Aleph/0.2.2.0.1.FiniteReportNormalForm.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.2.3.0.0.ObserverBridge.lean	lean	mixed-or-other	direct-reference	OWE-3338	information-theory,sets-and-relations
@@ -76152,11 +76147,14 @@ fm/lean/Aleph/0.3.3.0.0.Passage.lean	lean	mixed-or-other	no-direct-reference
 fm/lean/Aleph/0.3.3.0.1.PassageReports.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.3.3.1.0.PracticePassage.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.3.3.1.1.PracticeReceipts.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.3.6.1.0.FiniteExhaustion.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.4.1.0.0.IntegerCochains.lean	lean	mixed-or-other	direct-reference	DER-24362,DER-24363,OWE-4362,OWE-4363	chain-complexes,linear-algebra
 fm/lean/Aleph/0.4.1.0.1.ObjectiveGap.lean	lean	mixed-or-other	direct-reference	DER-24364,DER-24365,OWE-4364,OWE-4365	inequalities,optimization,order-theory,rings-and-algebras
 fm/lean/Aleph/0.4.1.1.0.CirculationBounds.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.4.2.0.1.BoundaryAndEdgeExamples.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.6.0.0.0.IntegerInterval.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.7.2.3.0.QuadraticAndModularReadouts.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.8.0.0.0.BilateralRecordChecker.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.8.1.0.0.FiniteReportIR.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.8.2.0.0.PassageCertificates.lean	lean	mixed-or-other	no-direct-reference		
@@ -76166,6 +76164,7 @@ fm/lean/Aleph/0.8.2.1.2.ReportedBoundaries.lean	lean	mixed-or-other	direct-refer
 fm/lean/Aleph/0.8.2.1.3.ReportedLifts.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.8.2.1.4.ReportedSpines.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.8.2.2.0.MeasuredRepairs.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.8.3.4.0.CosmosChecks.py	lean		no-direct-reference		
 fm/lean/Aleph/0.8.4.0.0.BoundedMachineEvaluation.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.8.4.0.1.KleeneEvaluationCertificates.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.8.4.1.0.UnaryGrammarWords.lean	lean	mixed-or-other	no-direct-reference		

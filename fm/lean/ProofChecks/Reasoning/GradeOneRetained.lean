@@ -2,7 +2,7 @@ import Derivation.PrimDiff
 import Derivation.Inertia
 import Derivation.HigherStructure
 import Derivation.InterpreterBoundary
-import CognitiveWarfare.Source.Institution
+import Aleph.«0.3.5.6.0.SourceInstitution»
 import AutoPFinite.Semantics
 import AutoPFinite.Boundary
 

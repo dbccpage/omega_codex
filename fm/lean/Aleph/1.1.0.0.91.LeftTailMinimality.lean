@@ -1,5 +1,5 @@
-import Research.OrientationPrice
-import Research.ApartnessFibres
+import Aleph.ResearchOrientationPrice
+import Aleph.ResearchApartnessFibres
 import Aleph.«1.1.0.0.29.FirstThings»
 
 /-!

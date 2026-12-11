@@ -1,6 +1,6 @@
 import Aleph.«0.0.0.0.3.Obstruction»
 import Aleph.«0.1.3.1.0.GrammarMinimum»
-import ContextReadings
+import Aleph.«0.2.5.0.4.ContextReadings»
 
 /-!
 # A contextual repair of one requested pair

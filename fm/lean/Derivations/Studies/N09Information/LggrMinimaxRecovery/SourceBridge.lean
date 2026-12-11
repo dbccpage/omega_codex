@@ -1,6 +1,6 @@
 import MinimaxRecovery
 import LggrVII
-import LggrVIII
+import Aleph.LggrVIII
 
 namespace LggrMinimaxRecovery
 open WitnessedDifference ComponentReports

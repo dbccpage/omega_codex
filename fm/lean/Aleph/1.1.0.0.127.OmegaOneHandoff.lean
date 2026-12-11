@@ -1,5 +1,5 @@
 import BoundaryReceipt
-import Research.UnnamedStructure
+import Aleph.ResearchUnnamedStructure
 
 /-!
 Absorbed from `fm/lean/AnomalonCosmos/WitnessedDifference/OmegaOneHandoff.lean` at `4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4`.

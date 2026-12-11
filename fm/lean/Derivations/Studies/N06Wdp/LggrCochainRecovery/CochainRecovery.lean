@@ -1,7 +1,7 @@
 import WitnessedDifference.CycleL1Minimum
 import WitnessedDifference.PrefixEndpointAdmissibility
 import LggrVII
-import LggrVIII
+import Aleph.LggrVIII
 
 namespace LggrCochainRecovery
 open WitnessedDifference Obstruction

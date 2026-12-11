@@ -1,5 +1,5 @@
 import LggrVII
-import LggrVIII
+import Aleph.LggrVIII
 import WorldLGGRWitness
 
 #print axioms LggrVII.collision_blocks_factorization
