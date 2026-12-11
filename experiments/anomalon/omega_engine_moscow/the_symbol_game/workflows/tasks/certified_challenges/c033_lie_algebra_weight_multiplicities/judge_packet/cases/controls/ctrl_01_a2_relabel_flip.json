@@ -1,9 +1,0 @@
-{
-  "case_id": "ctrl_01_a2_relabel_flip",
-  "algebra": "A2",
-  "query": "character",
-  "weight": [
-    0,
-    1
-  ]
-}

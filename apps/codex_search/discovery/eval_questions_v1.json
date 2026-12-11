@@ -1,0 +1,190 @@
+{
+  "schema": "aleph_eval_questions/v1",
+  "frozen": true,
+  "authority_effect": "None",
+  "description": "Frozen evaluation questions split into known_target and holdout sets across four mathematical discovery categories.",
+  "questions": [
+    {
+      "id": "Q-K01",
+      "split": "known_target",
+      "category": "exact_theorem_lookup",
+      "query": "obstruction_blocks_induced InducedTransition pi T",
+      "seed_fqns": ["Aleph.Discovery.ObservationalAdequacy.O"],
+      "structural_tags": ["obstruction_pattern"],
+      "expected_targets": ["Aleph.Discovery.ObservationalAdequacy.obstruction_blocks_induced"],
+      "expected_hypothesis_terms": ["InducedTransition", "pi"]
+    },
+    {
+      "id": "Q-K02",
+      "split": "known_target",
+      "category": "exact_theorem_lookup",
+      "query": "coarsest_adequate_refinement TAdequate piN",
+      "seed_fqns": ["Aleph.Discovery.ObservationalAdequacy.piN"],
+      "structural_tags": ["refinement_chain"],
+      "expected_targets": ["Aleph.Discovery.ObservationalAdequacy.coarsest_adequate_refinement"],
+      "expected_hypothesis_terms": ["TAdequate", "piN"]
+    },
+    {
+      "id": "Q-K03",
+      "split": "known_target",
+      "category": "structural_equivalence",
+      "query": "factors_iff_class_constant ObsQuotient ClassConstant",
+      "seed_fqns": ["Aleph.Obstruction.Factors"],
+      "structural_tags": ["factorization_pattern", "quotient_descent", "bidirectional_equiv"],
+      "expected_targets": ["factors_iff_class_constant", "induced_iff_factors"],
+      "expected_hypothesis_terms": ["ObsQuotient", "ClassConstant"]
+    },
+    {
+      "id": "Q-K04",
+      "split": "known_target",
+      "category": "exact_theorem_lookup",
+      "query": "combine_normalizeColumn combine LLR normalizeColumn append",
+      "seed_fqns": ["Aleph.FiniteReport.IR.combine"],
+      "structural_tags": ["canonical_normal_form"],
+      "expected_targets": ["Aleph.FiniteReport.IR.combine_normalizeColumn", "Aleph.FiniteReport.IR.combine_reconstructs"],
+      "expected_hypothesis_terms": ["normalizeColumn"]
+    },
+    {
+      "id": "Q-K05",
+      "split": "known_target",
+      "category": "alternative_proof_retrieval",
+      "query": "O_blocks_factors decoder recovers demand report",
+      "seed_fqns": ["Aleph.Obstruction.O"],
+      "structural_tags": ["obstruction_pattern", "factorization_pattern"],
+      "expected_targets": ["O_blocks_factors", "relWitness_blocks_decoder"],
+      "expected_hypothesis_terms": ["Factors"]
+    },
+    {
+      "id": "Q-K06",
+      "split": "known_target",
+      "category": "cross_disciplinary_connection",
+      "query": "Boundary-Quotient Normal Form coboundary defect exactness repair cache",
+      "seed_fqns": ["nf.change.bqnf"],
+      "structural_tags": ["canonical_normal_form", "cochain_exactness"],
+      "expected_targets": ["nf.change.bqnf", "nf.mssn.bqnf"],
+      "expected_hypothesis_terms": ["d0", "quotient"]
+    },
+    {
+      "id": "Q-K07",
+      "split": "known_target",
+      "category": "exact_theorem_lookup",
+      "query": "constant_question_decodes decode report answer",
+      "seed_fqns": ["Aleph.Mark"],
+      "structural_tags": ["factorization_pattern", "existential_witness"],
+      "expected_targets": ["Aleph.constant_question_decodes"],
+      "expected_hypothesis_terms": ["decode", "report"]
+    },
+    {
+      "id": "Q-K08",
+      "split": "known_target",
+      "category": "structural_equivalence",
+      "query": "partition_append_obstruction K [7] [8] no_partition_only_append_decoder",
+      "seed_fqns": ["Aleph.Discovery.PartitionAppendObstruction.K"],
+      "structural_tags": ["obstruction_pattern", "decidable_finite"],
+      "expected_targets": [
+        "Aleph.Discovery.PartitionAppendObstruction.partition_append_obstruction",
+        "Aleph.Discovery.PartitionAppendObstruction.no_partition_only_append_decoder"
+      ],
+      "expected_hypothesis_terms": ["List", "Nat"]
+    },
+    {
+      "id": "Q-H01",
+      "split": "holdout",
+      "category": "structural_equivalence",
+      "query": "when does a coarse observation report induce a well-defined quotient transition map without colliding distinct next states",
+      "seed_fqns": [],
+      "structural_tags": ["obstruction_pattern", "quotient_descent"],
+      "expected_targets": [
+        "Aleph.Discovery.ObservationalAdequacy.induced_iff_factors",
+        "Aleph.Discovery.ObservationalAdequacy.adequate_no_obstruction_decidable",
+        "Aleph.Discovery.ObservationalAdequacy.stabilization_implies_adequate"
+      ],
+      "expected_hypothesis_terms": ["TAdequate"]
+    },
+    {
+      "id": "Q-H02",
+      "split": "holdout",
+      "category": "cross_disciplinary_connection",
+      "query": "iterative horizon refinement sequence stabilizes on a finite carrier to form the coarsest behavioral congruence",
+      "seed_fqns": [],
+      "structural_tags": ["refinement_chain", "decidable_finite"],
+      "expected_targets": [
+        "Aleph.Discovery.ObservationalAdequacy.stabilization_all_steps",
+        "Aleph.Discovery.ObservationalAdequacy.coarsest_adequate_refinement"
+      ],
+      "expected_hypothesis_terms": ["piN"]
+    },
+    {
+      "id": "Q-H03",
+      "split": "holdout",
+      "category": "alternative_proof_retrieval",
+      "query": "restricting a normalized column certificate by an occurrence index selector preserves canonical normalization",
+      "seed_fqns": [],
+      "structural_tags": ["canonical_normal_form"],
+      "expected_targets": [
+        "Aleph.FiniteReport.IR.restrictCert_indices",
+        "Aleph.FiniteReport.IR.combine_reconstructs"
+      ],
+      "expected_hypothesis_terms": ["OccurrenceSelection"]
+    },
+    {
+      "id": "Q-H04",
+      "split": "holdout",
+      "category": "cross_disciplinary_connection",
+      "query": "MSS-N cycle repair exactness homology quotient Z1 mod image of external 2-cells",
+      "seed_fqns": [],
+      "structural_tags": ["cochain_exactness", "canonical_normal_form"],
+      "expected_targets": ["nf.mssn.bqnf"],
+      "expected_hypothesis_terms": ["Z1", "d2_ext"]
+    },
+    {
+      "id": "Q-H05",
+      "split": "holdout",
+      "category": "structural_equivalence",
+      "query": "witnessed irreflexive relation has unequal endpoints when irreflexive holds",
+      "seed_fqns": [],
+      "structural_tags": ["obstruction_pattern"],
+      "expected_targets": ["Aleph.irrefl_witness_ne", "irrefl_witness_ne"],
+      "expected_hypothesis_terms": ["Irrefl"]
+    },
+    {
+      "id": "Q-H06",
+      "split": "holdout",
+      "category": "alternative_proof_retrieval",
+      "query": "erasing literal dictionary from singleton words causes append collision that keeping dictionary resolves",
+      "seed_fqns": [],
+      "structural_tags": ["obstruction_pattern", "canonical_normal_form"],
+      "expected_targets": [
+        "Aleph.Discovery.PartitionAppendObstruction.llr_separates_singletons",
+        "Aleph.Discovery.PartitionAppendObstruction.llr_combine_concrete",
+        "Aleph.Discovery.PartitionAppendObstruction.partition_prepend_obstruction"
+      ],
+      "expected_hypothesis_terms": ["normalizeLLR"]
+    },
+    {
+      "id": "Q-H07",
+      "split": "holdout",
+      "category": "exact_theorem_lookup",
+      "query": "empty carrier has no relation witness because no elements exist",
+      "seed_fqns": [],
+      "structural_tags": ["obstruction_pattern"],
+      "expected_targets": ["Aleph.bare_no_witness", "no_witness"],
+      "expected_hypothesis_terms": ["Bare"]
+    },
+    {
+      "id": "Q-H08",
+      "split": "holdout",
+      "category": "cross_disciplinary_connection",
+      "query": "associativity and identity laws for combining canonical certificates on adjacent finite columns",
+      "seed_fqns": [],
+      "structural_tags": ["canonical_normal_form"],
+      "expected_targets": [
+        "Aleph.FiniteReport.IR.combine_assoc",
+        "Aleph.FiniteReport.IR.combine_empty_left",
+        "Aleph.FiniteReport.IR.combine_empty_right"
+      ],
+      "expected_hypothesis_terms": ["Structural"]
+    }
+  ]
+}
+

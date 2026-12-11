@@ -1,0 +1,73 @@
+Γ£ö [2/6] Built Aleph.┬½0.2.2.0.0.ObserverResolution┬╗ (1.1s)
+Γä╣ [3/6] Built Aleph.┬½0.2.2.0.1.FiniteReportNormalForm┬╗ (719ms)
+info: fm/lean/Aleph/0.2.2.0.1.FiniteReportNormalForm.lean:56:0: 'Aleph.FiniteReport.canonicalLabels_kernel' depends on axioms: [propext, Quot.sound]
+info: fm/lean/Aleph/0.2.2.0.1.FiniteReportNormalForm.lean:57:0: 'Aleph.FiniteReport.canonicalLabels_eq_iff' depends on axioms: [propext, Quot.sound]
+info: fm/lean/Aleph/0.2.2.0.1.FiniteReportNormalForm.lean:58:0: 'Aleph.FiniteReport.canonicalLabels_idempotent' depends on axioms: [propext, Quot.sound]
+info: fm/lean/Aleph/0.2.2.0.1.FiniteReportNormalForm.lean:59:0: 'Aleph.FiniteReport.question_labels_kernel' depends on axioms: [propext, Quot.sound]
+info: fm/lean/Aleph/0.2.2.0.1.FiniteReportNormalForm.lean:60:0: 'Aleph.FiniteReport.observer_does_not_fix_labels' depends on axioms: [propext, Quot.sound]
+Γä╣ [4/6] Built Aleph.┬½0.8.1.0.0.FiniteReportIR┬╗ (868ms)
+info: fm/lean/Aleph/0.8.1.0.0.FiniteReportIR.lean:101:0: 'Aleph.FiniteReport.IR.check_exact' depends on axioms: [propext, Quot.sound]
+info: fm/lean/Aleph/0.8.1.0.0.FiniteReportIR.lean:102:0: 'Aleph.FiniteReport.IR.check_sound' depends on axioms: [propext, Quot.sound]
+info: fm/lean/Aleph/0.8.1.0.0.FiniteReportIR.lean:103:0: 'Aleph.FiniteReport.IR.normalizedRows_consistent' depends on axioms: [propext, Quot.sound]
+info: fm/lean/Aleph/0.8.1.0.0.FiniteReportIR.lean:104:0: 'Aleph.FiniteReport.IR.normalizedRows_idempotent' depends on axioms: [propext, Quot.sound]
+Γä╣ [5/6] Built Aleph.┬½0.8.1.0.2.LastLiteralReport┬╗ (906ms)
+info: fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:234:0: 'Aleph.FiniteReport.IR.llr_classifies_pointwise' depends on axioms: [propext, Quot.sound]
+info: fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:235:0: 'Aleph.FiniteReport.IR.llr_idempotent' depends on axioms: [propext, Quot.sound]
+info: fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:236:0: 'Aleph.FiniteReport.IR.llrCheck_implies_check' does not depend on any axioms
+info: fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:237:0: 'Aleph.FiniteReport.IR.replay_seven_nine_seven' does not depend on any axioms
+info: fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:238:0: 'Aleph.FiniteReport.IR.holdout_duplicate_rejected' does not depend on any axioms
+info: fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:239:0: 'Aleph.FiniteReport.IR.holdout_shared_kernel_blocks_succ' depends on axioms: [propext, Quot.sound]
+Γ£û [6/6] Building Aleph.┬½0.8.1.0.3.LastLiteralReportLaws┬╗ (1.0s)
+trace: .> LEAN_PATH=C:\Users\a343o\.grok\worktrees\repos-omega-codex-1\grokaleph2\.lake\build\lib\lean c:\Users\a343o\source\repos\.elan\toolchains\leanprover--lean4---v4.33.0\bin\lean.exe C:\Users\a343o\.grok\worktrees\repos-omega-codex-1\grokaleph2\fm\lean\Aleph\0.8.1.0.3.LastLiteralReportLaws.lean -o C:\Users\a343o\.grok\worktrees\repos-omega-codex-1\grokaleph2\.lake\build\lib\lean\Aleph\0.8.1.0.3.LastLiteralReportLaws.olean -i C:\Users\a343o\.grok\worktrees\repos-omega-codex-1\grokaleph2\.lake\build\lib\lean\Aleph\0.8.1.0.3.LastLiteralReportLaws.ilean -c C:\Users\a343o\.grok\worktrees\repos-omega-codex-1\grokaleph2\.lake\build\ir\Aleph\0.8.1.0.3.LastLiteralReportLaws.c --setup C:\Users\a343o\.grok\worktrees\repos-omega-codex-1\grokaleph2\.lake\build\ir\Aleph\0.8.1.0.3.LastLiteralReportLaws.setup.json --json
+error: fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:59:4: failed to prove index is valid, possible solutions:
+  - Use `have`-expressions to prove the index is valid
+  - Use `a[i]!` notation instead, runtime check is performed, and 'Panic' error message is produced if index is not valid
+  - Use `a[i]?` notation instead, result is an `Option` type
+  - Use `a[i]'h` notation instead, where `h` is a proof that index is valid
+D : List Nat
+p : Presentation
+i : Nat
+hi : i < D.length
+Γèó i < (canonicalLabels D p).length
+warning: fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:60:2: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+error: fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:71:2: Type mismatch
+  dict_read (List.getElem_mem hiD)
+has type
+  (dictOfClasses D ?m.46)[fiberIdx D ?m.46 D[i]]? = some (?m.46 D[i])
+but is expected to have type
+  (dictOfClasses D p)[fiberIdx D p D[i]]? = some (List.map p D)[i]
+error: fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:107:15: Unknown identifier `cert.word`
+error: fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:108:4: Tactic `assumption` failed
+
+rows : Rows
+i : Nat
+leftΓ£¥ : consistent rows = true
+h : llrCheck rows (llrOfRows rows) = true
+hi : i < (llrOfRows rows).word.length
+hiD : i < (domain rows).length
+Γèó sorry () = canonicalLabels (domain rows) (read rows)
+error: fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:121:44: don't know how to synthesize placeholder for argument `left`
+context:
+s : List Nat
+t : List (List Nat)
+hm : memB s t = false
+Γèó ┬¼s Γêê dedupL t
+error: fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:329:6: Type mismatch: After simplification, term
+  hr
+ has type
+  r = (0, v) Γê¿ Γêâ a b, (a, b) Γêê columnRows vs Γêº (a + 1, b) = r
+but is expected to have type
+  r = (0, v) Γê¿ Γêâ a b, (a, b) Γêê columnRows vs Γêº r = (a + 1, b)
+info: fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:435:0: 'Aleph.FiniteReport.IR.llr_decode_rows' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:436:0: 'Aleph.FiniteReport.IR.accepted_dict_distinct' depends on axioms: [propext, sorryAx, Quot.sound]
+info: fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:437:0: 'Aleph.FiniteReport.IR.accepted_slots_used' depends on axioms: [propext, sorryAx, Quot.sound]
+info: fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:438:0: 'Aleph.FiniteReport.IR.normalization_does_not_validate_conflict' does not depend on any axioms
+info: fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:439:0: 'Aleph.FiniteReport.IR.restrict_agrees' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:440:0: 'Aleph.FiniteReport.IR.restrict_identity' depends on axioms: [propext, Quot.sound]
+info: fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:441:0: 'Aleph.FiniteReport.IR.column_domain_read' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+error: Lean exited with code 1
+Some required targets logged failures:
+- Aleph.┬½0.8.1.0.3.LastLiteralReportLaws┬╗
+error: build failed

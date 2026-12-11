@@ -1,1 +1,0 @@
-"""Finite-gauge workbench tests."""

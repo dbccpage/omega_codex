@@ -1,8 +1,0 @@
-{
-  "id": "c022_ex08_malformed_anticommuting",
-  "num_qubits": 5,
-  "generators": [
-    "+XIIII",
-    "+ZIIII"
-  ]
-}
