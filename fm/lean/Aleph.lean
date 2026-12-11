@@ -86,6 +86,9 @@ import Aleph.«0.4.1.6.0.SignedCoordinateGauge»
 import Aleph.«0.4.1.7.0.GraphAutomorphisms»
 import Aleph.«0.4.1.8.0.AlternatingRing»
 import Aleph.«0.4.1.9.0.QuotientDistance»
+import Aleph.«0.4.1.10.0.XiArithmetic»
+import Aleph.«0.4.1.10.1.ConditionalDensityLift»
+import Aleph.«0.4.1.10.2.DualWitnessXi»
 import Aleph.«0.4.2.0.0.FiniteGenesisExamples»
 import Aleph.«0.4.2.1.0.LicensedFrames»
 import Aleph.«0.4.2.1.1.FiniteLadderReadings»
