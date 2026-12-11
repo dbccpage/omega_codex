@@ -173,3 +173,115 @@ criterion-indexed sameness is presentation or primitive — the question
 MUSE-002 leaves open — without new architecture.
 
 AuthorityEffect: None.
+
+---
+
+# MUSE-003 addendum — final reconciliation
+
+AuthorityEffect: None. Continues PR #1264 from head 8577a320. MUSE-001/002
+records preserved above as history. New Lean: `Muse003Criterion.lean`
+(Init-only, standalone Lean 4.35.0 exit 0; repo pin 4.33.0 unavailable —
+fence). Controls: 63 passed, exit 0.
+
+## Criterion preorder and relational infimum — obligation closed
+
+`CriterionLE P Q := ∀ a b, P a b → Q a b` (stronger below weaker);
+reflexivity and transitivity proved. For a supplied family,
+`InfCriterion P a b := ∀ n, P n a b` satisfies both greatest-lower-bound
+properties: `InfCriterion P ≤ P n` for all n, and every common lower bound
+`Q` has `Q ≤ InfCriterion P`. All axiom-free. No metric, topology, or
+numerical tolerance: this is the order-theoretic infimum
+`inf_n P_n = ⋀_n P_n`, not a real-valued infimal distance. Epsilon, if
+wanted, is a downstream realization of criterion strength.
+
+Indexed sameness: `Aleph.Teaching.Sameness R := R → Prop`
+(TeachingInterface, fetched verbatim), so `S : A → Sameness R` needs no
+new primitive in the Lean host; each index yields a relation via a
+supplied comparison (`criterionRelation`, matching
+`Aleph.Relation.ofComparison`). Verdict: presentation, not primitive, at
+the level of Lean expressive power. Whether Genesis names the criterion
+argument explicitly remains a vocabulary decision for the owner; the
+mathematics does not force it.
+
+## DER-14703 nonattainment
+
+`PrefixCriterion n T U := ∀ j ≤ n, T.t j = U.t j`;
+`P_{n+1} ≤ P_n`; infimum iff levelwise agreement, iff identity given
+`Thread.ext`. `dyadic_nonattainment`: conditional on the two named
+DER-14703 theorems (`thirdThread_prefix_indistinguishable`,
+`not_isIntegerThread_thirdThread`) and `Thread.ext` as hypotheses —
+the module imports `FiniteToContinuum.DyadicDualThreads` and does not
+compile standalone here — every finite-prefix criterion admits an
+integer-thread witness, the infimum criterion does not, and the family
+{P_n} ∪ {P_∞} has no least attainable criterion. Axiom-free as a
+conditional. Discharging the hypotheses against the canonical module is
+the exact remaining instantiation obligation. The MUSE-002 example
+(`t = N`, `exact := False`) is relabelled weak logical consistency only.
+Woland reading: ∀n ∃a_n, P_n(a_n) does not establish ∃a ∀n, P_n(a) —
+improvement is not completion; progress must not be promoted to a
+completion certificate.
+
+## Defect/factorization bridge
+
+`universal_zero_defect_factors`: for π(x)=(E1(x),E2(x)),
+(∀x, EG x − E1 x·E2 x = 0) → Factors π EG via the product decoder
+([propext, Quot.sound]). Singleton counterexample retained: factorization
+does not imply zero defect for the specified decoder. Core document's
+"Δ=0 weaker than no-collision" corrected to the five-condition table
+(pointwise zero / universal zero / factorization / no collision / joint
+rejection).
+
+## Three-patch correction
+
+MUSE-002 control was wrong: scores computed as overlap minus itself.
+Rebuilt per LGGR V Theorem 3 (fetched): s(u_i)=λe_i ∈ ℤ³, s(x_ij)=0,
+six directed interfaces, identity translations, defect λe_i, watcher q_i
+deletes coordinate i. J=(0,0,0), I=6|λ| for λ ∈ {1, −2, 3/7, −5/3};
+same-scores collision with the consistent assignment retained.
+Positive detection added: s(u_0)=e_1 gives J=(2,0,0); mixed invisible +
+visible gives J=(2,0,0), I=14. An always-zero checker now fails the suite.
+
+## Mass / EGD correspondence
+
+Boolean defects: `mass_eq_countNonzero_of_boolean` —
+Σ|Δᵢ| = #{i : Δᵢ ≠ 0} for Δᵢ ∈ {−1,0,1} (axiom-free), and mass-zero iff
+all zero. The count is `EvaluatorGluingDefect.egd` (cnt nz), with
+`egd_eq_ngd_add_pgd`, `egd_eq_length_sub_zdr`, `egd_zero_iff_all_zdr`
+fetched verbatim; `LggrIDecomposition` restates the same partition. So on
+Boolean defects mass specializes to the existing EGD count — not new
+mathematics, no new LGGR owner. The general `List Int` mass residue, if
+absent from integer-aggregation owners (unfetched), belongs with that
+mathematics, not in a duplicate LggrCore. Recommendation stands: do not
+integrate `1.2.0.0.54.LggrCore.lean` as canonical owner; move the
+reconstruction experiment out of the canonical Aleph path if repository
+policy permits (parent/Jeremy decides layout; header warning retained
+meanwhile).
+
+## Verification reclassifications
+
+R3/R4 squared-norm identities: finite substitution (ARITHMETIC), not
+universal optimality. Priced policy: exhaustive over fixed read sequences
+length ≤2, not adaptive policies. Correspondence files restate canonical
+definitions source-equivalently; they are not imported correspondence
+theorems. Receipt updated with MUSE-002/003 state; historical counts
+preserved. CI for 8577a320 cancelled — not integration evidence.
+
+## KWIK (MUSE-003)
+
+- Relational infimum GLB and criterion preorder kernel-checked, axiom-free.
+- DER-14703 nonattainment order-closure kernel-checked conditional on two
+  named theorems + Thread.ext.
+- Universal-zero-defect ⇒ factorization proved; converse refuted.
+- Three-patch source construction verified executably incl. detection.
+- Boolean mass = EGD count proved.
+
+## KWIO (MUSE-003)
+
+- Discharge DER-14703 hypotheses by importing canonical module under repo
+  toolchain 4.33.0; lake build; import-boundary checker run.
+- Vol VI–VIII inventory; LggrVIII tail; integer-aggregation owner check
+  for general mass residue; LggrCore relocation decision.
+- Genesis vocabulary decision on explicit criterion argument (owner's).
+- Anthropic tower column still supplied/unverified.
+
+AuthorityEffect: None.

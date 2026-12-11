@@ -93,3 +93,9 @@ end Muse002Correspondence
 #print axioms Muse002Correspondence.singleton_defect_factors
 #print axioms Muse002Correspondence.empty_source_no_decoder
 #print axioms Muse002Correspondence.finite_criteria_without_exact_witness
+
+/- MUSE-003 relabel: `finite_criteria_without_exact_witness` above is a
+weak logical-consistency example only — its criteria `t = N` are not
+nested and `exact := False` is not an infimum of the family. The
+representative nonattainment statement is
+`Muse003Criterion.dyadic_nonattainment` (Muse003Criterion.lean). -/

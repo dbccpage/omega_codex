@@ -28,9 +28,17 @@ escalations below. That boundary is the principal finding.
   decoder fails; equal report / unequal demand = every deterministic
   report-only decoder fails; positive optimal reconstruction error = no
   decoder meets the declared accuracy; zero optimal error = infimum
-  statement; attained zero = a zero-error decoder exists. Δ=0 is also
-  weaker than no-collision: joint rejection (0,0,0) has Δ=0 with no
-  acceptance, and Δ is pointwise while obstruction is pairwise.
+  statement; attained zero = a zero-error decoder exists. Zero defect
+  needs the pointwise/universal distinction (corrected MUSE-003): for the
+  full local report π(x)=(E1(x),E2(x)), universal zero defect
+  ∀x, Δ(x)=0 implies Factors(π, EG) via the product decoder, hence no
+  obstructing pair (`universal_zero_defect_factors`, Muse003Criterion.lean).
+  The converse fails (singleton above). Five distinct conditions:
+  Δ(a)=0 — specified decoder succeeds at a; ∀a, Δ(a)=0 — specified
+  decoder succeeds everywhere; factorization — some decoder succeeds
+  everywhere; no witnessed collision — does not alone construct an
+  unrestricted total decoder; joint rejection (0,0,0) — zero defect
+  without acceptance.
 - `im(D) ∩ ker(Q)` — **conditional**: in Vol V, All-Green with nonzero
   inconsistency iff defects lie in watcher kernels; the intersection form
   needs linear fibers + contractivity + `hnorm_zero`. Not derivable from
