@@ -1572,7 +1572,7 @@ lean_lib NativeHistory where
 
 -- FQCD: Strong-coupling area law for finite gauge theories (TFQ-1052). Non-default target.
 lean_lib FQCD where
-  roots := #[`FQCD.StrongCouplingAreaLaw]
+  roots := #[`StrongCouplingAreaLaw]
 
 lean_lib BornGaussianParallelogramRigidity where
   roots := #[`BornGaussianParallelogramRigidity]
@@ -1628,7 +1628,7 @@ lean_lib VarietyGraph where
   roots := #[`VarietyGraph]
 
 lean_lib AuthIncompletenessMathlibBridge where
-  roots := #[`AuthIncompleteness.MathlibBridge]
+  roots := #[`MathlibBridge]
 
 lean_lib CyclicSelfDualityMu4Characters where
   roots := #[`CyclicSelfDualityMu4Characters]
