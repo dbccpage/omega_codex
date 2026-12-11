@@ -7905,7 +7905,6 @@ atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/theory_
 atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/theory_of_finite_fsp.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/004_sign_problem_fermions/theory_of_finite_fsp_audit.jsonl	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/README.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/claim_ledger.yaml	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/__init__.py	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/adjacency.py	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/code/airy_lefschetz_demo.py	atlas-archive		no-direct-reference		
@@ -8504,14 +8503,12 @@ atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/docs/finite_qc_repai
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/docs/majorana_play_qc_bridge_20260801.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/docs/majorana_problem_overview.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/docs/microsoft_bridge_note.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/finite_readout_program.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/lean4/README.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/majorana_consolidation_and_math_audit.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/majorana_files_inventory.yaml	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/majorana_research_dag.json	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/majorana_research_dag.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/microsoft_majorana_problem.md	atlas-archive		no-direct-reference		
-atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/qm_212_microsoft_majorana_problem_change_log.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/qm_212_microsoft_majorana_problem_claim_ledger.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/the_majorana_problem.md	atlas-archive		no-direct-reference		
 atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/the_majorana_problem_claim_ledger.md	atlas-archive		no-direct-reference		
