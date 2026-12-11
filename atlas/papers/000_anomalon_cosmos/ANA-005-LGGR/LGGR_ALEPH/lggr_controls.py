@@ -12,10 +12,10 @@ priced optimum), adds optimality arguments for R3/R4, replaces census
 arithmetic with the census itself, and adds two negative controls from the
 PR #1264 review: singleton defect with succeeding decoder, and empty-source
 no-decoder. Checking a reported answer is not checking the construction.
-MUSE-003 repairs the three-patch control to the source construction
-(LGGR V Theorem 3: s(u_i)=lam*e_i in Z^3, watcher q_i deletes coordinate
-i; the MUSE-002 version subtracted overlaps from themselves and could not
-detect anything), adds positive-detection controls, and reclassifies
+MUSE-003 rebuilds the three-patch control from LGGR V Theorem 3. The
+integration uses independent rational amplitudes at the three sites. Watcher
+q_i deletes coordinate i and positive-detection controls exercise the other
+coordinates. MUSE-003 also reclassifies
 R3/R4 squared-norm identities as finite substitution (ARITHMETIC) and the
 priced policy search as exhaustive only over fixed read sequences of
 length <= 2, not arbitrary adaptive policies.
@@ -29,7 +29,8 @@ def defect(e1, e2, eg): return eg - e1 * e2
 
 checks = []
 def check(name, cls, cond):
-    assert cond, name
+    if not cond:
+        raise AssertionError(name)
     checks.append((name, cls))
 
 # 1. Minimal collision; no decoder. EXHAUSTIVE over all decoders {0}->{0,1}.
@@ -44,7 +45,7 @@ check("no_decoder", "EXHAUSTIVE", all(any(f[pi[x]] != N[x] for x in X)
 #     product rule is not failure of every decoder.
 check("singleton_defect_minus_one", "CONSTRUCTION", defect(1, 1, 0) == -1)
 check("singleton_constant_decoder_factors", "CONSTRUCTION",
-      (lambda r: 0)(1) == 0)  # f(report)=0=EG on the sole case
+      (lambda report: 0)((1, 1)) == 0)  # f(E1, E2) = EG on the sole case
 
 # 1c. NEGATIVE CONTROL (review P1): empty source. No obstructing pair
 #     exists, yet no decoder R={*} -> A={} exists; choice cannot help.
@@ -64,11 +65,11 @@ check("trichotomy", "EXHAUSTIVE",
       {defect(*t) for t in product((0, 1), repeat=3)} == {-1, 0, 1})
 
 # 3. Invisible defect, CONSTRUCTION (LGGR V Theorem 3, source-faithful).
-#    Sites u_i (component) and x_ij (overlap), states in Z^3, l1 norm,
-#    identity translations. s(u_i) = lam*e_i, s(x_ij) = 0. Six directed
-#    interfaces e_ij^i = (x_ij, u_i); defect = s(u_i) - s(x_ij) = lam*e_i.
-#    Evaluator i watches the two interfaces into u_i via q_i deleting
-#    coordinate i, so q_i(lam*e_i) = 0: J = (0,0,0), raw mass I = 6|lam|.
+#    Sites u_i (component) and x_ij (overlap), states in Q^3, l1 norm,
+#    identity translations. s(u_i) = amplitudes[i]*e_i, s(x_ij) = 0. Each
+#    of the six directed interfaces has defect s(u_i) - s(x_ij). Evaluator
+#    i watches the two interfaces into u_i via q_i deleting coordinate i.
+#    Hence J = (0,0,0) and I = 2*sum(abs(a) for a in amplitudes).
 #    MUSE-002 error corrected: scores were over[k]-over[k], identically
 #    zero for any system; a broken always-zero checker passed. Positive
 #    detection controls below now fail such a checker.
@@ -84,16 +85,27 @@ def three_patch(components):
         raw_I += l1(defect_v)
         scores[comp] += l1(delete_coordinate(defect_v, comp))
     return tuple(scores), raw_I
-def invisible_family(lam):
-    return [tuple(lam if i == j else Fraction(0) for j in range(3)) for i in range(3)]
+def invisible_family(amplitudes):
+    return [
+        tuple(amplitude if i == j else Fraction(0) for j in range(3))
+        for i, amplitude in enumerate(amplitudes)
+    ]
+
 for lam in [Fraction(1), Fraction(-2), Fraction(3, 7), Fraction(-5, 3)]:
-    scores, raw_I = three_patch(invisible_family(lam))
+    scores, raw_I = three_patch(invisible_family((lam,) * 3))
     check(f"invisible_defect_lam{lam}", "CONSTRUCTION",
           scores == (0, 0, 0) and raw_I == 6 * abs(lam))
 check("invisible_same_scores_as_consistent", "CONSTRUCTION",
-      three_patch(invisible_family(Fraction(1)))[0]
-      == three_patch(invisible_family(Fraction(0)))[0]
-      and three_patch(invisible_family(Fraction(0)))[1] == 0)
+      three_patch(invisible_family((1, 1, 1)))[0]
+      == three_patch(invisible_family((0, 0, 0)))[0]
+      and three_patch(invisible_family((0, 0, 0)))[1] == 0)
+check("independent_rational_amplitudes", "CONSTRUCTION",
+      three_patch(invisible_family((Fraction(3, 7), Fraction(-5, 3), Fraction(0))))
+      == ((0, 0, 0), 2 * (Fraction(3, 7) + Fraction(5, 3))))
+check("independent_amplitude_census", "EXHAUSTIVE",
+      all(three_patch(invisible_family(amplitudes))
+          == ((0, 0, 0), 2 * sum(abs(a) for a in amplitudes))
+          for amplitudes in product(range(-2, 3), repeat=3)))
 # Positive detection: defect outside watcher kernel must be seen.
 # s(u_0) = e_1 (coordinate 1, not deleted by q_0): J^0 = 2, I = 2.
 det = [(Fraction(0), Fraction(1), Fraction(0)),
@@ -101,12 +113,12 @@ det = [(Fraction(0), Fraction(1), Fraction(0)),
 scores, raw_I = three_patch(det)
 check("positive_detection_outside_kernel", "CONSTRUCTION",
       scores == (2, 0, 0) and raw_I == 2)
-# Mixed: invisible lam*e_i plus visible e_{(i+1) mod 3} at u_0 only.
-mix = invisible_family(Fraction(2))
+# Mixed: independent hidden amplitudes plus a visible coordinate at u_0.
+mix = invisible_family((2, -3, 1))
 mix[0] = (Fraction(2), Fraction(1), Fraction(0))
 scores, raw_I = three_patch(mix)
 check("positive_detection_mixed", "CONSTRUCTION",
-      scores == (2, 0, 0) and raw_I == 6 * 2 + 2)
+      scores == (2, 0, 0) and raw_I == 2 * (2 + 3 + 1) + 2)
 # Always-zero checker must FAIL this suite: it disagrees on detection cases.
 check("always_zero_checker_fails", "CONSTRUCTION",
       three_patch(det)[0] != (0, 0, 0) and three_patch(mix)[0] != (0, 0, 0))

@@ -4,17 +4,17 @@
     {
       "id": "obstruction",
       "kind": "core",
-      "owner": "Aleph.Obstruction (statement-verified MUSE-002); LggrCore duplicate, retire"
+      "owner": "Aleph.Obstruction"
     },
     {
       "id": "defect_calculus",
       "kind": "core",
-      "owner": "LggrVIII.streaming_evalDefect_partition; LggrIDefectKindNormalForm; LggrCore duplicate"
+      "owner": "WitnessedDifference.EvaluatorGluingDefect"
     },
     {
       "id": "aggregation_mass",
       "kind": "core",
-      "owner": "LggrISignedBalance; LggrIZeroGate; mass criterion residue in LggrCore (see reconciliation)"
+      "owner": "WitnessedDifference.EvaluatorGluingDefect.abs_mass_zero_iff; WitnessedDifference.EvaluatorGluingDefect.abs_delta_mass_eq_egd"
     },
     {
       "id": "refinement_repair",
@@ -24,7 +24,7 @@
     {
       "id": "completion_descent",
       "kind": "unresolved",
-      "owner": "partial: 1.2.0.0.17.DyadicThreadTopologyPrices (DER-14703); R1lim unlocated"
+      "owner": "Open beyond DER-14703; inverse limits and R¹lim require separate results"
     },
     {
       "id": "seminormed_fibers",
@@ -50,6 +50,54 @@
       "id": "vol7_residuals_cf",
       "kind": "unresolved",
       "owner": null
+    },
+    {
+      "id": "criterion_order",
+      "kind": "core",
+      "owner": "Aleph.Relation",
+      "checks": [
+        "CriterionRefines",
+        "infCriterion_refines",
+        "refines_infCriterion",
+        "refines_supCriterion",
+        "supCriterion_refines",
+        "criterion_bounds_need_not_be_represented"
+      ]
+    },
+    {
+      "id": "criterion_nonattainment",
+      "kind": "core",
+      "owner": "Aleph.Relation.no_attainable_common_lower_bound"
+    },
+    {
+      "id": "finite_nested_candidates",
+      "kind": "core",
+      "owner": "Aleph.Relation.finite_nested_attains_infCriterion",
+      "terms": [
+        "fixed finite list",
+        "nested criteria",
+        "classical reasoning"
+      ]
+    },
+    {
+      "id": "dyadic_nonattainment",
+      "kind": "core",
+      "owner": "WitnessedDifference.DyadicThreadTopologyPrices.dyadic_nonattainment",
+      "inputs": [
+        "Thread.ext",
+        "thirdThread_prefix_indistinguishable",
+        "not_isIntegerThread_thirdThread"
+      ]
+    },
+    {
+      "id": "three_patch",
+      "kind": "executable_construction",
+      "owner": "lggr_controls.py",
+      "terms": [
+        "LGGR V Theorem 3 interfaces",
+        "rational coefficients",
+        "independent amplitudes"
+      ]
     }
   ],
   "edges": [
@@ -57,7 +105,7 @@
       "from": "obstruction",
       "to": "defect_calculus",
       "kind": "conditional_bridge",
-      "note": "CORRECTED MUSE-002: nonzero defect = specified product rule fails; does NOT imply nonfactorization (singleton counterexample). Bridge requires pairwise collision hypotheses."
+      "note": "Universal zero integer product defect supplies the product decoder. The singleton refutes the converse."
     },
     {
       "from": "defect_calculus",
@@ -110,7 +158,35 @@
       "to": "seminormed_fibers",
       "kind": "external",
       "note": "tags 086J/07KV cited in Vol IV"
+    },
+    {
+      "from": "criterion_order",
+      "to": "criterion_nonattainment",
+      "kind": "derivation"
+    },
+    {
+      "from": "criterion_order",
+      "to": "finite_nested_candidates",
+      "kind": "derivation"
+    },
+    {
+      "from": "criterion_nonattainment",
+      "to": "dyadic_nonattainment",
+      "kind": "instantiation"
+    },
+    {
+      "from": "dyadic_nonattainment",
+      "to": "completion_descent",
+      "kind": "conditional_bridge",
+      "note": "An exact obstruction on the original integer carrier is supplied by DER-14703."
+    },
+    {
+      "from": "seminormed_fibers",
+      "to": "three_patch",
+      "kind": "instantiation",
+      "note": "The rational control instantiates the source diagram and watcher projections."
     }
   ],
-  "muse002_corrections": "owners statement-verified where fetched; defect edge weakened"
+  "muse002_corrections": "owners statement-verified where fetched; defect edge weakened",
+  "integration_main": "4c7e3893dcec9bdf804f5c8da80f4bb0e79f3489"
 }
