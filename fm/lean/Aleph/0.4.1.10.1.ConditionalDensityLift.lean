@@ -1,4 +1,4 @@
-import Aleph.«0.4.1.6.0.XiArithmetic»
+import Aleph.«0.4.1.10.0.XiArithmetic»
 
 /-! # Exact symbolic density lift
 

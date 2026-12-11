@@ -1,4 +1,4 @@
-import Aleph.«0.4.1.6.1.ConditionalDensityLift»
+import Aleph.«0.4.1.10.1.ConditionalDensityLift»
 
 /-! # Finite alignment checks
 

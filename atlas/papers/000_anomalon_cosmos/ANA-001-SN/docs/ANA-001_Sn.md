@@ -49,7 +49,7 @@ The four terms are:
 3. **Preserve and distinguish:** any initial report keeps its earlier meaning; if the next repertoire contains a report, its count is the other label.
 4. **Renew successfully:** a report exists for that new count.
 
-If all four terms hold, the renewed report must differ from the retained report. One report cannot retain the first meaning and simultaneously serve as the distinct second meaning. This is `first_four_terms_force_second_distinct_report`.
+If all four terms hold, the renewed report must differ from the retained report. The retained report stays labelled `cZero` and the renewed report is labelled `cOne`. One report cannot retain the first meaning and simultaneously serve as the distinct second meaning. The integrated library proves this as `first_four_terms_force_second_distinct_report` in `../lean4/SnArithmetic.lean`.
 
 The theorem constrains the supplied carrier. It does not construct that carrier from emptiness. The first and fourth terms assert successful reporting, not merely requests that might remain unanswered.
 
@@ -64,7 +64,7 @@ The suite contains four one-term omission controls:
 | Meaning preservation/distinction | Rebinds the same report to the second meaning. | One carrier element is reused. |
 | Renewed successful report | Retains the initial report and its meaning in a one-element carrier. | No successful report of the renewed count exists. |
 
-The first row is a repair added in this suite. The uploaded empty-carrier example failed both reporting terms. It remains useful as an empty-carrier boundary, but it did not establish independence of just the first term. The repaired theorem is `cm_fa_drop_report_only_singleton`.
+The first row is a repair added in this suite. The uploaded empty-carrier example failed both the report term and the renew term. It remains the empty-carrier boundary `cm_fa_drop_report_empty`: retain and distinct hold, and both reporting terms fail. It does not isolate the report term. The one-element repair is `cm_fa_drop_report_only_singleton`: that carrier fails only the report term, while retain, distinct, and renew hold. The retain omission is `cm_fa_drop_retain_external`. It fails only retain, and it does not state that `T_report` of the empty carrier equals itself. The distinct and renew omissions are `cm_fa_drop_distinct_rebind` and `cm_fa_drop_renew_one_shot`; each fails only that one term on a one-element carrier. All five theorems are proved in the integrated `SnPresentation` module `../lean4/SnArithmetic.lean`.
 
 These omission tests concern the four bundled terms as stated. They are not a proof that this is the globally shortest possible axiomatization.
 
@@ -269,7 +269,7 @@ All substantive Lean declarations live under `Anomalon.ANA001`. Familiar child n
 | [PacketContracts.lean](Anomalon/ANA001/PacketContracts.lean) | Optional packet and counter contracts. |
 | [TowerProfiles.lean](Anomalon/ANA001/TowerProfiles.lean) | Optional arithmetic profiles and conditional wrappers. |
 
-For the central development, import `Anomalon.ANA001`. To include the optional examples, also import `Anomalon.ANA001.Optional`. The package uses Lean 4.33.0 and no Mathlib dependency. The Lake configuration is included for ordinary project use; `verify.py` supplies the recorded build and audit procedure.
+For the archived central development, import `Anomalon.ANA001`. To include the optional examples, also import `Anomalon.ANA001.Optional`. That archived suite was compiled with Lean `4.33.0` and has no Mathlib dependency. The integrated `SnPresentation` library in `../lean4` assigns `ANA-001` to `S(n)` and is pinned to `leanprover/lean4:v4.35.0`. `verify.py` supplies the recorded build and audit procedure for the archive.
 
 After extracting the package and making the pinned Lean compiler available, run:
 
@@ -300,9 +300,9 @@ The uploaded originals were left intact. The package is a new organized delivera
 
 The final recorded result is in [verification/receipt.json](verification/receipt.json). It identifies the compiler, source hashes, module build results, theorem inventory, dependency footprints, and finite checks. The audit covers public theorem declarations throughout both the central and optional modules, including same-line attributed theorems; it is not limited to the uploaded selection of 203 names.
 
-The uploaded arithmetic file contains 348 public theorem declarations. Reorganization alone does not change what their proofs establish. The changes described above add a genuine first-term independence witness, replace the vacuous empty-stage control, remove an irrelevant reflexive conjunct, and make several names or interfaces match their actual conclusions. The direct report-boundary proofs replace wrappers whose implementations were absent from the uploads.
+The uploaded arithmetic file contains 348 public theorem declarations. Reorganization alone does not change what their proofs establish. The changes described above add a genuine first-term independence witness, replace the vacuous empty-stage control, and make several names or interfaces match their actual conclusions. The integrated retain omission `cm_fa_drop_retain_external` does not state that `T_report` of the empty carrier equals itself. The direct report-boundary proofs replace wrappers whose implementations were absent from the uploads.
 
-**Fresh run status: PASS.** The delivered sources were compiled sequentially with Lean 4.33.0, commit `d8b18978322de05a8f3dba51ef03cf5461676c17`, and warnings treated as errors.
+**Fresh run status: PASS.** The archived sources recorded in this guide were compiled sequentially with Lean `4.33.0`, commit `d8b18978322de05a8f3dba51ef03cf5461676c17`, and warnings treated as errors. The integrated library in `../lean4` is a separate pin, `leanprover/lean4:v4.35.0`.
 
 | Verification item | Recorded result |
 | --- | --- |

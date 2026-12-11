@@ -1,4 +1,4 @@
-import Aleph.«0.4.1.6.2.DualWitnessXi»
+import Aleph.«0.4.1.10.2.DualWitnessXi»
 
 #print axioms Aleph.ConditionalDensity.nsum
 #print axioms Aleph.ConditionalDensity.weightSum
