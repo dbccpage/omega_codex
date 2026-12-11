@@ -1,3 +1,0 @@
-import os
-def f(p):
-    return os.open(p, os.O_RDONLY)

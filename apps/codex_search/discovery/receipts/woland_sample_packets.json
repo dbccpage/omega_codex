@@ -1,0 +1,444 @@
+{
+  "schema": "aleph_woland_sample_packets/v2",
+  "authority_effect": "None",
+  "generated_at_utc": "2026-12-11T20:19:34.477830+00:00",
+  "packets": [
+    {
+      "schema": "woland_discovery_packet/v1",
+      "authority_effect": "None",
+      "goal_id": "GOAL-OBS-ADEQ-001",
+      "frozen_statement": "Given a supplied carrier X, report codomain R with DecidableEq R, observation map pi : X -> R, and deterministic transition T : X -> X, formalize the obstruction O pi (fun x => pi (T x)) a b blocking an induced quotient transition Tbar : R -> R (Tbar (pi x) = pi (T x)), prove that the depth-n refinement family piN pi T n x = [pi x, pi (T x), ..., pi (T^n x)] is monotone, prove that any T-adequate refinement rho of pi refines every piN pi T n (coarsest adequate refinement theorem), and prove that one-step stabilization ker(piN n) <= ker(piN (n+1)) implies T-adequacy of piN pi T n and stabilization for all n + k.",
+      "trusted_environment": {
+        "lean_toolchain": "leanprover/lean4:v4.33.0",
+        "lake_package": "fm/lean (Eschaton)",
+        "target_file": "fm/lean/Aleph/Discovery/ObservationalAdequacy.lean",
+        "allowed_axioms": [
+          "propext"
+        ],
+        "forbidden_axioms": [
+          "sorryAx",
+          "Classical.choice (avoided in decidable theorems)"
+        ]
+      },
+      "required_terms": [
+        "Supplied carrier X (arbitrary Type for inductive core; Fin m for finite stabilization bounds)",
+        "Deterministic transition T : X -> X (no stochastic Markov transition weights)",
+        "Report equality and DecidableEq R for constructive obstruction equivalence",
+        "Declared exclusion: no stochastic, quantum, or continuum conclusions are drawn without additional terms"
+      ],
+      "relevant_aleph_declarations": [
+        {
+          "fqn": "Aleph.Obstruction.O",
+          "statement": "pi a = pi b /\\ need a != need b",
+          "file": "fm/lean/Aleph/0.0.0.0.3.Obstruction.lean"
+        },
+        {
+          "fqn": "Aleph.Obstruction.O_blocks_factors",
+          "statement": "O pi need a b -> Not (Factors pi need)",
+          "file": "fm/lean/Aleph/0.0.0.0.3.Obstruction.lean"
+        },
+        {
+          "fqn": "Aleph.QuotientDescent.factors_iff_class_constant",
+          "statement": "Factors (ObsQuotient.mk observer) need <-> ClassConstant observer need",
+          "file": "fm/lean/Aleph/0.2.3.1.0.QuotientDescent.lean"
+        },
+        {
+          "fqn": "Aleph.QuotientDescent.class_witness_iff",
+          "statement": "O (ObsQuotient.mk observer) need a b <-> ZeroRel observer a b /\\ need a != need b",
+          "file": "fm/lean/Aleph/0.2.3.1.0.QuotientDescent.lean"
+        },
+        {
+          "fqn": "Aleph.Discovery.ObservationalAdequacy.piN_succ_iff",
+          "statement": "piN pi T (n + 1) a = piN pi T (n + 1) b <-> pi a = pi b /\\ piN pi T n (T a) = piN pi T n (T b)",
+          "file": "fm/lean/Aleph/Discovery/ObservationalAdequacy.lean"
+        }
+      ],
+      "candidate_donor_declarations": [
+        {
+          "fqn": "Math.Algebra.Finitistic.Ordinary.OrdinaryRetainedCongruence",
+          "status": "source_parsed",
+          "reason": "Congruence preservation under algebraic quotients in fm/lean/Math"
+        },
+        {
+          "fqn": "Aleph.CapabilityAdequacy",
+          "status": "source_parsed",
+          "reason": "Aleph capability adequacy checks under restricted observations"
+        },
+        {
+          "fqn": "Aleph.Discovery.ObservationalAdequacy.coarsest_adequate_refinement",
+          "status": "kernel_verified",
+          "reason": "Direct structural induction pattern over piN"
+        }
+      ],
+      "relevant_paper_passages": [
+        {
+          "paper": "experiments/ana_000_to_chalmers/paper.md#L31",
+          "passage": "For histories H, coarse projection q : H -> R, and target O : H -> A, ReportDescent gives O factoring through q iff q(h1) = q(h2) -> O(h1) = O(h2). Witnessing q(h1) = q(h2) with O(h1) != O(h2) yields a projection obstruction refined by (q(h), D_C(h))."
+        },
+        {
+          "paper": "atlas/papers/002_finite_obstruction_calculus/090_lggr_quantum_observer_presheaf/lggr_and_the_quantum_observer_presheaf.md#L58-L60",
+          "passage": "The monograph observer presentation Pres_O = (X_O, P_O, q_O, C_O) separates the carrier X_O, report codomain P_O, and quotient map q_O; global extension fails when local compatibility collapses distinctions demanded by the global observable."
+        },
+        {
+          "paper": "atlas/papers/003_projection_obstruction/010_projection_obstruction/projection_obstruction.md#L39",
+          "passage": "Section 7 separates raw projection residuals, induced 1-cochains, and quotient cohomology classes; local edge zero defects (Local Green) can coexist with positive global obstruction (Global Red)."
+        }
+      ],
+      "known_counterexamples": [
+        "exPi/exT on Fin 3: exPi(0)=false, exPi(1)=false, exPi(2)=true with exT(0)=1, exT(1)=2, exT(2)=2. Depth-0 has O witness (0, 1); depth-1 stabilizes and becomes T-adequate.",
+        "Do not extrapolate deterministic adequacy to stochastic Markov lumpability without invariant transition probability sums across blocks.",
+        "Do not apply to [o_0, o_0] vs [o_0, o_1] freshness separation without explicit 1-bit write-on-read state."
+      ],
+      "suggested_proof_strategies": [
+        "Define piN pi T 0 x = [pi x] and piN pi T (n + 1) x = pi x :: piN pi T n (T x) so succ splits cleanly into head equality and tail equality at T.",
+        "Prove coarsest_adequate_refinement by induction on n using href for head and hadeq for recursive tail at (T a, T b).",
+        "For stabilization_all_steps, derive TAdequate (piN pi T n) T from one-step stabilization first, then induct on k."
+      ],
+      "available_certificates": [
+        "#print axioms check (expected: [propext] or empty)",
+        "lake env lean Aleph/Discovery/ObservationalAdequacy.lean"
+      ],
+      "remaining_obligations": [
+        "Prove an explicit Fin m -> n < m pigeonhole stabilization bound constructively without Classical.choice.",
+        "Connect finite deterministic adequacy to Markov lumpability via explicit transition-matrix row-sum hypotheses."
+      ],
+      "omitted": [],
+      "estimated_tokens": 1313,
+      "within_target_1000_2000_band": true
+    },
+    {
+      "schema": "woland_discovery_packet/v1",
+      "authority_effect": "None",
+      "goal_id": "GOAL-LLR-APPEND-002",
+      "frozen_statement": "Formalize the obstruction to appending or prepending partition-only words K(w): prove K [7] = K [8] while K [7, 7] != K [7, 8] and K [7, 7] != K [8, 7], derive the witnessed Obstruction.O witness blocking any partition-only append/prepend decoder, and demonstrate that retaining the ordered literal dictionary (word, dict) as in LLR (Aleph.FiniteReport.IR.combine) removes the obstruction and reconstructs u ++ v.",
+      "trusted_environment": {
+        "lean_toolchain": "leanprover/lean4:v4.33.0",
+        "lake_package": "fm/lean (Eschaton)",
+        "target_file": "fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean",
+        "allowed_axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "pr_1254_commit": "aa129acdffe5ef221a889f12daa186d6a3e129ab"
+      },
+      "required_terms": [
+        "Finite ordered List Nat columns",
+        "Exact list equality on List Nat",
+        "Constructive DecidableEq proofs without Classical.choice"
+      ],
+      "relevant_aleph_declarations": [
+        {
+          "fqn": "Aleph.FiniteReport.IR.LLR.Structural",
+          "statement": "(forall i in c.word, i < c.dict.length) /\\ c.dict.Nodup /\\ (forall i < c.dict.length, i in c.word) /\\ (lastOccurrences c.word).Pairwise (<)",
+          "source": "PR #1254 fm/lean/Aleph/0.8.1.0.5.LastLiteralCanonical.lean"
+        },
+        {
+          "fqn": "Aleph.FiniteReport.IR.combine_normalizeColumn",
+          "statement": "combine (normalizeColumn u) (normalizeColumn v) = normalizeColumn (u ++ v)",
+          "source": "PR #1254 fm/lean/Aleph/0.8.1.0.7.LastLiteralAppend.lean"
+        },
+        {
+          "fqn": "Aleph.FiniteReport.IR.combine_reconstructs",
+          "statement": "a.Structural -> b.Structural -> (combine a b).Structural /\\ decode (combine a b).word (combine a b).dict = pure (u ++ v)",
+          "source": "PR #1254 fm/lean/Aleph/0.8.1.0.7.LastLiteralAppend.lean"
+        },
+        {
+          "fqn": "Aleph.FiniteReport.IR.restrictCert_indices",
+          "statement": "restrictCert (normalizeColumn xs) s.indices = some (normalizeColumn (s.select xs))",
+          "source": "PR #1254 fm/lean/Aleph/0.8.1.0.6.OccurrenceSelection.lean"
+        }
+      ],
+      "candidate_donor_declarations": [
+        {
+          "fqn": "Aleph.FiniteReport.IR.lastOccurrences",
+          "status": "pr_1254_inspected",
+          "reason": "Deletes earlier occurrences while preserving final-position order"
+        },
+        {
+          "fqn": "nf.change.bqnf",
+          "status": "draft_contract_yaml",
+          "reason": "Comparison boundary-quotient contract over additive SPJA change streams"
+        },
+        {
+          "fqn": "nf.mssn.bqnf",
+          "status": "executable_contract_yaml",
+          "reason": "Comparison MSS-N boundary-quotient contract over pinned (d1, d2) incidence"
+        }
+      ],
+      "relevant_paper_passages": [
+        {
+          "paper": "experiments/anomalon/aleph_llr/README.md",
+          "passage": "combine_normalizeColumn proves that combining the normal forms of u and v equals the normal form of u ++ v. A literal found in the right dictionary takes its final-occurrence order from that dictionary; the left dictionary contributes its remaining literals in original order."
+        },
+        {
+          "paper": "normal_forms/nf.change.bqnf.yaml#L47-L61",
+          "passage": "A change stream is in boundary-quotient normal form when each write is classified against a declared boundary before any cache is patched; qualifies_as_true_normal_form is false because reconstruction is cache equality rather than a relational join."
+        }
+      ],
+      "known_counterexamples": [
+        "K([7]) = [0] = K([8]), yet K([7, 7]) = [0, 0] != [0, 1] = K([7, 8]) = K([8, 7]).",
+        "Minimal LLR structural counterexamples: dropping bounds or coverage fails at length 1; violating distinctness or order requires 2 entries.",
+        "Do not collapse LLR (ordered value columns) with BQNF (cochain repair omega = d0 alpha)."
+      ],
+      "suggested_proof_strategies": [
+        "Prove K_singleton_eq, K_prepend_ne, and K_append_ne directly by `decide`.",
+        "In no_partition_only_append_decoder, use `change K ([7] ++ [7]) = K ([8] ++ [7])` before rewriting with `hf` and `K_singleton_eq`."
+      ],
+      "available_certificates": [
+        "lake env lean Aleph/Discovery/PartitionAppendObstruction.lean",
+        "experiments/anomalon/aleph_llr/compiler_audit.py --composition"
+      ],
+      "remaining_obligations": [
+        "Formalize the shared partial-selection / boundary-adequacy interface between LLR and BQNF without erasing their distinct equivalence relations."
+      ],
+      "omitted": [],
+      "estimated_tokens": 1030,
+      "within_target_1000_2000_band": true
+    }
+  ],
+  "host_verification_receipts": [
+    {
+      "schema": "aleph_host_verification_receipt/v1",
+      "issued_by": "host_lean_verifier",
+      "issued_at_utc": "2026-12-11T20:19:32.848757+00:00",
+      "goal_id": "GOAL-OBS-ADEQ-001",
+      "frozen_statement_hash": "ddb905f2358a7713b6c6ea130b03828459e7442a4124946b9458c579ce42c215",
+      "repository_revision": "f37415b31739326d9a1617c5c2289d6a75284572",
+      "target_path": "fm/lean/Aleph/Discovery/ObservationalAdequacy.lean",
+      "source_blob_hash": "8db382b57b3f942c1e435ab6b873fdf5ddde4f45",
+      "proof_artifact_hash": "b7f5d6c99a5cacda9cd4f0cb1546d27b18d27d417038e472fe5a01bf00bb5d44",
+      "lean_toolchain": "leanprover/lean4:v4.33.0",
+      "dependency_environment_hash": "5fb70d0bd903c364df54122c34ed4db2886efd9ebe593e044225857abc201ae5",
+      "actual_verifier_command": "lake env lean Aleph/Discovery/ObservationalAdequacy.lean",
+      "actual_exit_code": 0,
+      "stdout_hash": "f31c4c159210b3ee8f99610b44b772b1b08e0f3e9fd49b1c9fba20bce1660bd9",
+      "stderr_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elaborated_theorem_identities": [
+        "Aleph.Discovery.ObservationalAdequacy.induced_iff_factors",
+        "Aleph.Discovery.ObservationalAdequacy.obstruction_blocks_induced",
+        "Aleph.Discovery.ObservationalAdequacy.adequate_no_obstruction_decidable",
+        "Aleph.Discovery.ObservationalAdequacy.induced_unique_on_image",
+        "Aleph.Discovery.ObservationalAdequacy.piN_monotone",
+        "Aleph.Discovery.ObservationalAdequacy.coarsest_adequate_refinement",
+        "Aleph.Discovery.ObservationalAdequacy.stabilization_implies_adequate",
+        "Aleph.Discovery.ObservationalAdequacy.stabilization_all_steps",
+        "Aleph.Discovery.ObservationalAdequacy.ex_depth0_not_induced",
+        "Aleph.Discovery.ObservationalAdequacy.ex_depth1_adequate",
+        "Aleph.Discovery.ObservationalAdequacy.strict_refinement_increases_classes",
+        "Aleph.Discovery.ObservationalAdequacy.classCount_le_card",
+        "Aleph.Discovery.ObservationalAdequacy.finite_stabilization_bound",
+        "Aleph.Discovery.ObservationalAdequacy.stabilized_eq_future_equivalence",
+        "Aleph.Discovery.ObservationalAdequacy.stabilized_coarsest_adequate",
+        "Aleph.Discovery.ObservationalAdequacy.induced_transition_exists_on_image",
+        "Aleph.Discovery.ObservationalAdequacy.stabilization_bound_sharp"
+      ],
+      "transitive_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_policy": {
+        "allowed_axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "forbid_sorry": true,
+        "disallowed_axioms_observed": [],
+        "missing_expected_theorems": []
+      },
+      "verification_disposition": "VERIFIED_BY_HOST",
+      "receipt_id": "VER-a673bb91ed079a4f"
+    },
+    {
+      "schema": "aleph_host_verification_receipt/v1",
+      "issued_by": "host_lean_verifier",
+      "issued_at_utc": "2026-12-11T20:19:33.784843+00:00",
+      "goal_id": "GOAL-LLR-APPEND-002",
+      "frozen_statement_hash": "2db84a12da4c85b1ce26262d840eec8618e48131ef1d5a06b122234e41b73a41",
+      "repository_revision": "f37415b31739326d9a1617c5c2289d6a75284572",
+      "target_path": "fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean",
+      "source_blob_hash": "996830570cd61a798f66227d81b394734cf80b01",
+      "proof_artifact_hash": "54addf5197c9ba9189190beed190cb2c467a08cf1ca377d4dd43b764a2b3cb8f",
+      "lean_toolchain": "leanprover/lean4:v4.33.0",
+      "dependency_environment_hash": "5fb70d0bd903c364df54122c34ed4db2886efd9ebe593e044225857abc201ae5",
+      "actual_verifier_command": "lake env lean Aleph/Discovery/PartitionAppendObstruction.lean",
+      "actual_exit_code": 0,
+      "stdout_hash": "31e8775d6bf1f9f35d0ace095fcd20b474eba71edd2a6b24cb48ec56452c433d",
+      "stderr_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elaborated_theorem_identities": [
+        "Aleph.Discovery.PartitionAppendObstruction.K_singleton_eq",
+        "Aleph.Discovery.PartitionAppendObstruction.partition_append_obstruction",
+        "Aleph.Discovery.PartitionAppendObstruction.no_partition_only_append_decoder",
+        "Aleph.Discovery.PartitionAppendObstruction.llr_separates_singletons",
+        "Aleph.Discovery.PartitionAppendObstruction.combineLLROption_normalizeLLR",
+        "Aleph.Discovery.PartitionAppendObstruction.combineLLROption_rejects_oob"
+      ],
+      "transitive_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_policy": {
+        "allowed_axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "forbid_sorry": true,
+        "disallowed_axioms_observed": [],
+        "missing_expected_theorems": []
+      },
+      "verification_disposition": "VERIFIED_BY_HOST",
+      "receipt_id": "VER-d90022a9552045bf"
+    },
+    {
+      "schema": "aleph_host_verification_receipt/v1",
+      "issued_by": "host_lean_verifier",
+      "issued_at_utc": "2026-12-11T20:19:34.477830+00:00",
+      "goal_id": "GOAL-TRANS-DESC-003",
+      "frozen_statement_hash": "80cc8b561ccbc6b51fe45d5387499cc58ec801046cc37933274dff021769d8cc",
+      "repository_revision": "f37415b31739326d9a1617c5c2289d6a75284572",
+      "target_path": "fm/lean/Aleph/Discovery/TransformationDescent.lean",
+      "source_blob_hash": "fc14081b85db89756d297d9422cc43a09f2e11af",
+      "proof_artifact_hash": "f9d935d6afccc6ee8247ba76e499f35e701358d791b90911ef6f3228e8c6798d",
+      "lean_toolchain": "leanprover/lean4:v4.33.0",
+      "dependency_environment_hash": "5fb70d0bd903c364df54122c34ed4db2886efd9ebe593e044225857abc201ae5",
+      "actual_verifier_command": "lake env lean Aleph/Discovery/TransformationDescent.lean",
+      "actual_exit_code": 0,
+      "stdout_hash": "ee44855217257c91b05b0216200dab4bb7ffc9a5546a936ee6df7ea9ad389b2e",
+      "stderr_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elaborated_theorem_identities": [
+        "Aleph.Discovery.TransformationDescent.obstruction_blocks_descent",
+        "Aleph.Discovery.TransformationDescent.descends_implies_adequate",
+        "Aleph.Discovery.TransformationDescent.behavioralEquiv_refines_base",
+        "Aleph.Discovery.TransformationDescent.behavioralEquiv_adequate",
+        "Aleph.Discovery.TransformationDescent.behavioralEquiv_coarsest",
+        "Aleph.Discovery.TransformationDescent.iterFamily_has_id",
+        "Aleph.Discovery.TransformationDescent.wordEditFamily_has_id"
+      ],
+      "transitive_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_policy": {
+        "allowed_axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "forbid_sorry": true,
+        "disallowed_axioms_observed": [],
+        "missing_expected_theorems": []
+      },
+      "verification_disposition": "VERIFIED_BY_HOST",
+      "receipt_id": "VER-8d042f9109988ffd"
+    }
+  ],
+  "recorded_verifier_outcomes": [
+    {
+      "schema": "woland_verifier_outcome/v2",
+      "recorded_at_utc": "2026-12-11T20:19:34.477830+00:00",
+      "goal_id": "GOAL-OBS-ADEQ-001",
+      "receipt_id": "VER-a673bb91ed079a4f",
+      "proof_artifact_hash": "b7f5d6c99a5cacda9cd4f0cb1546d27b18d27d417038e472fe5a01bf00bb5d44",
+      "repository_revision": "f37415b31739326d9a1617c5c2289d6a75284572",
+      "source_blob_hash": "8db382b57b3f942c1e435ab6b873fdf5ddde4f45",
+      "actual_verifier_command": "lake env lean Aleph/Discovery/ObservationalAdequacy.lean",
+      "actual_exit_code": 0,
+      "disposition": "VERIFIED_BY_HOST",
+      "self_promotion_blocked": true,
+      "used_premises": [
+        "piN_succ_iff",
+        "strict_refinement_increases_classes",
+        "finite_stabilization_bound"
+      ],
+      "failed_attempts": [
+        "Initial rw [<- hT a] needed dsimp only on fun x => pi (T x)"
+      ],
+      "axioms_observed": [
+        "Quot.sound",
+        "propext"
+      ],
+      "elaborated_theorem_identities": [
+        "Aleph.Discovery.ObservationalAdequacy.induced_iff_factors",
+        "Aleph.Discovery.ObservationalAdequacy.obstruction_blocks_induced",
+        "Aleph.Discovery.ObservationalAdequacy.adequate_no_obstruction_decidable",
+        "Aleph.Discovery.ObservationalAdequacy.induced_unique_on_image",
+        "Aleph.Discovery.ObservationalAdequacy.piN_monotone",
+        "Aleph.Discovery.ObservationalAdequacy.coarsest_adequate_refinement",
+        "Aleph.Discovery.ObservationalAdequacy.stabilization_implies_adequate",
+        "Aleph.Discovery.ObservationalAdequacy.stabilization_all_steps",
+        "Aleph.Discovery.ObservationalAdequacy.ex_depth0_not_induced",
+        "Aleph.Discovery.ObservationalAdequacy.ex_depth1_adequate",
+        "Aleph.Discovery.ObservationalAdequacy.strict_refinement_increases_classes",
+        "Aleph.Discovery.ObservationalAdequacy.classCount_le_card",
+        "Aleph.Discovery.ObservationalAdequacy.finite_stabilization_bound",
+        "Aleph.Discovery.ObservationalAdequacy.stabilized_eq_future_equivalence",
+        "Aleph.Discovery.ObservationalAdequacy.stabilized_coarsest_adequate",
+        "Aleph.Discovery.ObservationalAdequacy.induced_transition_exists_on_image",
+        "Aleph.Discovery.ObservationalAdequacy.stabilization_bound_sharp"
+      ]
+    },
+    {
+      "schema": "woland_verifier_outcome/v2",
+      "recorded_at_utc": "2026-12-11T20:19:34.477830+00:00",
+      "goal_id": "GOAL-LLR-APPEND-002",
+      "receipt_id": "VER-d90022a9552045bf",
+      "proof_artifact_hash": "54addf5197c9ba9189190beed190cb2c467a08cf1ca377d4dd43b764a2b3cb8f",
+      "repository_revision": "f37415b31739326d9a1617c5c2289d6a75284572",
+      "source_blob_hash": "996830570cd61a798f66227d81b394734cf80b01",
+      "actual_verifier_command": "lake env lean Aleph/Discovery/PartitionAppendObstruction.lean",
+      "actual_exit_code": 0,
+      "disposition": "VERIFIED_BY_HOST",
+      "self_promotion_blocked": true,
+      "used_premises": [
+        "K_singleton_eq",
+        "K_append_ne",
+        "relabel_map_checked"
+      ],
+      "failed_attempts": [
+        "Initial rw [<- hf [7]] needed change K ([7] ++ [7]) = K ([8] ++ [7])"
+      ],
+      "axioms_observed": [
+        "Quot.sound",
+        "propext"
+      ],
+      "elaborated_theorem_identities": [
+        "Aleph.Discovery.PartitionAppendObstruction.K_singleton_eq",
+        "Aleph.Discovery.PartitionAppendObstruction.partition_append_obstruction",
+        "Aleph.Discovery.PartitionAppendObstruction.no_partition_only_append_decoder",
+        "Aleph.Discovery.PartitionAppendObstruction.llr_separates_singletons",
+        "Aleph.Discovery.PartitionAppendObstruction.combineLLROption_normalizeLLR",
+        "Aleph.Discovery.PartitionAppendObstruction.combineLLROption_rejects_oob"
+      ]
+    },
+    {
+      "schema": "woland_verifier_outcome/v2",
+      "recorded_at_utc": "2026-12-11T20:19:34.477830+00:00",
+      "goal_id": "GOAL-TRANS-DESC-003",
+      "receipt_id": "VER-8d042f9109988ffd",
+      "proof_artifact_hash": "f9d935d6afccc6ee8247ba76e499f35e701358d791b90911ef6f3228e8c6798d",
+      "repository_revision": "f37415b31739326d9a1617c5c2289d6a75284572",
+      "source_blob_hash": "fc14081b85db89756d297d9422cc43a09f2e11af",
+      "actual_verifier_command": "lake env lean Aleph/Discovery/TransformationDescent.lean",
+      "actual_exit_code": 0,
+      "disposition": "VERIFIED_BY_HOST",
+      "self_promotion_blocked": true,
+      "used_premises": [
+        "obstruction_blocks_descent",
+        "behavioralEquiv_adequate",
+        "behavioralEquiv_coarsest"
+      ],
+      "failed_attempts": [],
+      "axioms_observed": [
+        "Quot.sound",
+        "propext"
+      ],
+      "elaborated_theorem_identities": [
+        "Aleph.Discovery.TransformationDescent.obstruction_blocks_descent",
+        "Aleph.Discovery.TransformationDescent.descends_implies_adequate",
+        "Aleph.Discovery.TransformationDescent.behavioralEquiv_refines_base",
+        "Aleph.Discovery.TransformationDescent.behavioralEquiv_adequate",
+        "Aleph.Discovery.TransformationDescent.behavioralEquiv_coarsest",
+        "Aleph.Discovery.TransformationDescent.iterFamily_has_id",
+        "Aleph.Discovery.TransformationDescent.wordEditFamily_has_id"
+      ]
+    }
+  ]
+}

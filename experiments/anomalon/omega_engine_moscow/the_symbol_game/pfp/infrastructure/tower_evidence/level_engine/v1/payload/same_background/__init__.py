@@ -1,1 +1,0 @@
-"""Payload package.  AuthorityEffect: None."""
