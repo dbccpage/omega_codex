@@ -11,7 +11,7 @@ Does not elaborate. It imports `LggrNonFactorization`, `LpWeakDuality`,
 Declarations in this file were not typechecked.
 -/
 import ShadowFactorization
-import LggrNonFactorization
+import Aleph.«1.2.0.0.1.LggrNonFactorization»
 import TypedPacketShadow
 import TriggerNotLicense
 import FidelityAdequacy

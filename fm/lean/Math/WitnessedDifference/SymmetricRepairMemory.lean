@@ -1,5 +1,5 @@
 import Computation.BinaryCoding
-import LocalStrategyCapacity
+import Aleph.«1.2.0.0.32.LocalStrategyCapacity»
 
 namespace WitnessedDifference.SymmetricRepairMemory
 open OmegaCodex.Computation.BinaryCoding OmegaCodex.LocalStrategyCapacity

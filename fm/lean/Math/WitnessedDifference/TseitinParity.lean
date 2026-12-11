@@ -1,4 +1,4 @@
-import ContextParityCertificates
+import Aleph.«1.2.0.0.12.ContextParityCertificates»
 
 /-!
 # Tseitin handshake parity: odd total charge is infeasible on any edge list

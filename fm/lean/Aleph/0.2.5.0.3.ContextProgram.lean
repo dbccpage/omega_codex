@@ -1,6 +1,6 @@
 import Aleph.«0.2.5.0.14.RosterPreparation»
 import Aleph.«0.2.5.0.5.EncounterAlignment»
-import ReaderCorpusReuse
+import Aleph.«1.2.0.0.39.ReaderCorpusReuse»
 import Aleph.«0.0.2.2.1.PrimitiveVocabulary»
 import Aleph.«0.2.5.0.7.FixedCueResponse»
 

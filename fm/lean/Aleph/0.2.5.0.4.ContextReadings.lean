@@ -1,8 +1,8 @@
 import Aleph.«0.2.5.0.8.FourStartingPoints»
-import Ignition
+import Aleph.«1.2.0.0.28.Ignition»
 import Aleph.«0.0.2.4.1.UnaryDescent»
 import Aleph.«0.3.3.0.1.PassageReports»
-import EncounterPerformance
+import Aleph.«1.2.0.0.22.EncounterPerformance»
 
 /-!
 # Aleph.«0.2.5.0.4.ContextReadings»

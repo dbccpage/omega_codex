@@ -229,7 +229,7 @@ machine and states `bounded_evaluation_agrees` from `interpreter_accepts_iff`.
 
 ## Loose top-level AnomalonCosmos files
 
-The modules below absorb Init-only material that was still a loose file directly under `fm/lean/AnomalonCosmos/`. Source files stay in place. The aggregate imports them through `1.9.0.0.0.AbsorbedInit`. None of these modules imports Mathlib. Checked theorems use only `propext` and `Quot.sound`, or no axioms.
+These modules absorb `fm/lean/AnomalonCosmos/Imported/LegacyTopLevel` and `fm/lean/AnomalonCosmos/loose_files` into the Init aggregate. The source files stay on disk. `fm/lean/Math/FiniteToContinuum/DyadicDualThreads.lean` now imports `Aleph.«1.1.0.0.13.DyadicPresentation»`, which is the current owner of `WitnessedDifference.DyadicPresentation`.
 
 | Module | Source | Headline |
 | --- | --- | --- |
@@ -269,4 +269,3 @@ Already covered, so not copied again:
 | `StagingRecovery.lean` | `fm/lean/Math/OmegaCodex/Recovery.lean` |
 | `StagingBridge.lean` | `fm/lean/Math/OmegaCodex/Bridge.lean` |
 
-`Expressivity.lean`'s norm is also in `fm/lean/Math/Tfqm/Expressivity.lean`, which adds append and negation. The grammar ceiling was not there.

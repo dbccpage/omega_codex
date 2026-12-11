@@ -1,4 +1,4 @@
-import EncounterPerformance
+import Aleph.«1.2.0.0.22.EncounterPerformance»
 
 /-! How a party's warrant depends on the histories its terms allow. -/
 

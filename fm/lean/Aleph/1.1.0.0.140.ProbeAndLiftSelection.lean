@@ -1,4 +1,4 @@
-import ProfilePreorderAndGenerator
+import Aleph.«1.2.0.0.53.ProfilePreorderBridge»
 import WitnessedDifference.Descent
 import Aleph.«1.1.0.0.171.TraceAndGluing»
 import Contextuality.ContextualModels

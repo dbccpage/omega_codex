@@ -1,6 +1,6 @@
 import Aleph.«0.2.2.0.0.ObserverResolution»
 import Aleph.«0.2.4.0.6.Observation»
-import RetentionAndRefusal
+import Aleph.«1.2.0.0.43.RetentionAndRefusal»
 
 /-! Relative compression on a supplied list of natural numbers. The ledger pins the archived proofs and identifies the maintained signature and decoder owners. -/
 set_option autoImplicit false

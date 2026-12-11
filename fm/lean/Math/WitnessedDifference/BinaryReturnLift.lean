@@ -1,4 +1,4 @@
-import TorsorAndOperations
+import Aleph.«1.2.0.0.47.TorsorAndOperations»
 import WitnessedDifference.FourReturnRepair
 
 namespace WitnessedDifference.BinaryReturnLift
