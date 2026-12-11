@@ -72,7 +72,7 @@ This note indexes the seven bounded steps above as `[FQW-01]` through `[FQW-07]`
 |---|---|---|
 | `FQW-01` | Opening sequence `(D, Z) -> g_L -> J` | Matches `TFQM-54` (§2.4) and `S0`–`S2` of [`u0_to_everettian_qm.md`](u0_to_everettian_qm.md); balance identities (`WDP §5.12`) stay separate from Noether. |
 | `FQW-02` | Algebraic generator $\delta = -i[H_0,\cdot]$ on $M_d(\mathbb{Q}(i))$ | Matches `TFQM-54` (§6.1) and `DYN-08`; supplies no clock, exponential flow, or physical energy; distinct from classical symplectic flow. |
-| `FQW-03` | Mixing non-descent for $\psi_\pm = (3, \pm 4)/5$ | Matches `TFQM-11`, `TFQM-54` (§2.4, §3.2), and `EVE-02`; row-sparsity iff descent (`PhaseBlindFiber`). |
+| `FQW-03` | Mixing non-descent for $\psi_\pm = (3, \pm 4)/5$ | Matches `TFQM-11`, `TFQM-54`, and `EVE-02`. §2.4 uses the transpose $U$ and separates $1$ from $49/625$. §3.2 uses the rotation $R$ and separates $(49/625, 576/625)$ from $(1, 0)$. Row-sparsity iff descent (`PhaseBlindFiber`). |
 | `FQW-04` | $(3/5)^p + (4/5)^p = 1$ ($p=2$) vs. effect additivity | Matches `TFQM-14` and `TFQM-16` (§4.1); projection-only rational frame additivity stays a weaker boundary (`TFQM-17`). |
 | `FQW-05` | Coherent records vs. mixture & branch-counting bound | Matches `TFQM-25`, `TFQM-29`, `TFQM-54`, and `TFQM-63` (`EVE-03`–`EVE-06`); worlds stay neither needed nor excluded. |
 | `FQW-06` | Bell hierarchy $2 < 14/5 < 2\sqrt{2}$ | Matches `TFQM-23` (§5.2) and `TFQM-54`; sign conventions agree up to local sign relabeling; locality & setting independence stay interpretive. |

@@ -522,6 +522,60 @@ pub fn double_slit_visibility_duality(
     Ok((visibility, distinguishability, mass))
 }
 
+/// Cleared rotation populations for `(3, ±4)` under rows `(3, -4)` and `(4, 3)`.
+///
+/// Returns `(plus_first, plus_second, minus_first, minus_second, cross_plus, cross_minus)`.
+/// The matrix and the vector are both cleared of the factor 5, so the products are
+/// the numerators over 25 and the population squares are the numerators over 625.
+pub fn rotation_population_split() -> Result<(i64, i64, i64, i64, i64, i64), WitnessError> {
+    let plus_first = 3_i64
+        .checked_mul(3)
+        .ok_or(WitnessError::Overflow)?
+        .checked_add((-4_i64).checked_mul(4).ok_or(WitnessError::Overflow)?)
+        .ok_or(WitnessError::Overflow)?;
+    let plus_second = 4_i64
+        .checked_mul(3)
+        .ok_or(WitnessError::Overflow)?
+        .checked_add(3_i64.checked_mul(4).ok_or(WitnessError::Overflow)?)
+        .ok_or(WitnessError::Overflow)?;
+    let minus_first = 3_i64
+        .checked_mul(3)
+        .ok_or(WitnessError::Overflow)?
+        .checked_add((-4_i64).checked_mul(-4).ok_or(WitnessError::Overflow)?)
+        .ok_or(WitnessError::Overflow)?;
+    let minus_second = 4_i64
+        .checked_mul(3)
+        .ok_or(WitnessError::Overflow)?
+        .checked_add(3_i64.checked_mul(-4).ok_or(WitnessError::Overflow)?)
+        .ok_or(WitnessError::Overflow)?;
+    let cross_plus = 2_i64
+        .checked_mul(3)
+        .ok_or(WitnessError::Overflow)?
+        .checked_mul(-4)
+        .ok_or(WitnessError::Overflow)?
+        .checked_mul(3)
+        .ok_or(WitnessError::Overflow)?
+        .checked_mul(4)
+        .ok_or(WitnessError::Overflow)?;
+    let cross_minus = 2_i64
+        .checked_mul(3)
+        .ok_or(WitnessError::Overflow)?
+        .checked_mul(-4)
+        .ok_or(WitnessError::Overflow)?
+        .checked_mul(3)
+        .ok_or(WitnessError::Overflow)?
+        .checked_mul(-4)
+        .ok_or(WitnessError::Overflow)?;
+    Ok((plus_first, plus_second, minus_first, minus_second, cross_plus, cross_minus))
+}
+
+/// Detector phase factor `3 - 1` on a cleared diagonal `(3, 1)`, and its square.
+pub fn controlled_phase_factor() -> Result<(i64, i64), WitnessError> {
+    let factor = 3_i64.checked_sub(1).ok_or(WitnessError::Overflow)?;
+    let square = factor.checked_mul(factor).ok_or(WitnessError::Overflow)?;
+    Ok((factor, square))
+}
+
 /// Eraser pair `(a+pb)²`, `(a-pb)²`, and the flat sum `2(a²+p²b²)`.
 pub fn quantum_eraser_flat_sum(amplitude: i64, partner: i64, phase: i64) -> Result<(i64, i64, i64), WitnessError> {
     let signed = phase.checked_mul(partner).ok_or(WitnessError::Overflow)?;

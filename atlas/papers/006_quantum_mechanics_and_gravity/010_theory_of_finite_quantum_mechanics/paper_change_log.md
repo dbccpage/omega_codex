@@ -17,6 +17,21 @@ Package-local witnesses for field classification, slit complementarity, the eras
 
 ---
 
+## Version 1.2.0 — 2026-12-11
+
+Same package edition. Claim identifiers TFQM-01 through TFQM-80 stay. This pass binds the fiber-descent, Born-weight, visibility, eraser, and generator sentences to the controls that check them.
+
+- Section 3.2 records the population fiber of `(3, ±4)/5` under the rotation with rows `(3/5, -4/5)` and `(4/5, 3/5)`. The next populations are `(49/625, 576/625)` and `(1, 0)`. `rotation_population_witness` checks the signed cross terms `-288/625` and `+288/625`. `EverettAndSlit.lean` `rotation_population_split` is a closed integer `decide` with no extra hypothesis. `Descent.lean` is cited with its section and `DecidableEq` hypotheses.
+- Section 4.2 states that equal-weight branch counting represents the sector weights when every weight is rational, and that conjugation on `\(\mathbb{Q}(\sqrt{2})\)` permits another unit-interval assignment. The golden weight stays the Python polynomial check `golden_polynomial`.
+- Section 5.4 derives \(V^{2}\) from the interference weight and \(D\) from the trace norm \(\lVert w_1\rho_1-w_2\rho_2\rVert_1/W\). Priors \(9/10\) and \(1/10\) with detector \(\mathrm{diag}(3/4,1/4)\) give \(V^{2}=9/100\), \(D^{2}=16/25\), and sum \(73/100\). The eraser's unconditional weight is the outcome-weighted mixture of the conditional intensities. Relative records predict the local expectation under a fixed measurement rule. An outcome, an observer register, and a physical clock are extra inputs.
+- Section 6.1 states that the product rule determines the generator up to a rational scalar and supplies no clock. `leibniz_holds` remains a Python witness on the recorded sample matrices.
+- The equation spine gains E0849 through E0866. `experiments/projection_obstruction` is removed from this tree. Its notes remain at commit `13f5b5b248095eb2c63ad176ac8c1c916311d074`. The earlier `sources/` trees remain at commit `50633c1e5bf1e8f16f48290dcf4a71a13d49c581`.
+- `axiom_report.txt` lists 37 declarations. On 2026-12-11, `lake build` and `lake env lean Census.lean` replayed the named census under Lean 4.35.0. `rotation_population_split` depends on no axioms, and the other dependency lines matched that replay.
+- Python `code/tests/test_everett_double_slit_wdp.py` passed (13 tests) with the debugging plugin disabled, because the package directory `code/` shadows the standard-library module of that name. Rust `cargo test --offline` in `code/rust/finite_qm` passed, including the 22 tests in `tests/witnesses.rs`. `lean` v4.35.0 accepted `EverettAndSlit.lean`.
+- AuthorityEffect: None.
+
+---
+
 ## Version 1.0.0-draft — 2026-12-03
 
 ### 1. Consolidated Monograph & Ledger Creation in Archive Band 006
