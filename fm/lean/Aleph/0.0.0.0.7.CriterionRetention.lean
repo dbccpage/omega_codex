@@ -39,6 +39,38 @@ def RetainsAt {X : Type u} {Y : Type v} {R : Type w} {A : Type x}
   ∀ a b, SameAt sourceCompare judge criterion a b →
     SameAt targetCompare judge criterion (up a) (up b)
 
+theorem retainsAt_iff_preserves {X : Type u} {Y : Type v} {R : Type w} {A : Type x}
+    (sourceCompare : X → X → R) (targetCompare : Y → Y → R)
+    (judge : A → R → Prop) (criterion : A) (up : X → Y) :
+    RetainsAt sourceCompare targetCompare judge criterion up ↔
+      Preserves (SameAt sourceCompare judge criterion)
+        (SameAt targetCompare judge criterion) up := Iff.rfl
+
+/-- Criterion-relative commutation of two supplied transformations. -/
+def JudgedCommutation {X : Type u} {Y : Type v} {R : Type w} {A : Type x}
+    (compare : Y → Y → R) (judge : A → R → Prop) (criterion : A)
+    (up : X → Y) (sourceOp : X → X) (targetOp : Y → Y) : Prop :=
+  ∀ a, SameAt compare judge criterion (targetOp (up a)) (up (sourceOp a))
+
+def RecoveredDynamics {X : Type u} {Y : Type v}
+    (up : X → Y) (down : Y → X) (sourceOp : X → X) (targetOp : Y → Y) : Prop :=
+  ∀ a, down (targetOp (up a)) = sourceOp a
+
+theorem exactRecovery_does_not_force_commutation :
+    ∃ (up : Bool → Bool × Bool) (down : Bool × Bool → Bool)
+      (sourceOp : Bool → Bool) (targetOp : Bool × Bool → Bool × Bool),
+      ExactRecovery up down ∧
+      RecoveredDynamics up down sourceOp targetOp ∧
+      ¬ JudgedCommutation (fun x y : Bool × Bool => x = y)
+        (fun _ r => r) () up sourceOp targetOp := by
+  refine ⟨(fun x => (x, false)), Prod.fst, (fun _ => false),
+    (fun p => (false, p.1)), ?_, ?_, ?_⟩
+  · intro x; rfl
+  · intro x; rfl
+  · intro h
+    have h1 := h true
+    exact Bool.noConfusion (congrArg Prod.snd h1)
+
 theorem exactRecovery_implies_judgedRecovery
     {X : Type u} {Y : Type v} {R : Type w} {A : Type x}
     {compare : X → X → R} {judge : A → R → Prop} {criterion : A}
@@ -90,5 +122,7 @@ theorem judgedRecovery_does_not_force_exact :
 #print axioms retainsAt_comp
 #print axioms judgedRecovery_comp
 #print axioms judgedRecovery_does_not_force_exact
+#print axioms retainsAt_iff_preserves
+#print axioms exactRecovery_does_not_force_commutation
 
 end Aleph.Relation

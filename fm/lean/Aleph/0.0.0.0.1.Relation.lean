@@ -42,6 +42,20 @@ def SameAt {X : Type u} {R : Type v} {A : Type w}
     (c : X → X → R) (judge : A → R → Prop) (criterion : A) (a b : X) : Prop :=
   judge criterion (c a b)
 
+theorem sameAt_ofComparison {X : Type u} {R : Type v} {A : Type w}
+    (c : X → X → R) (judge : A → R → Prop) (criterion : A) (a b : X) :
+    SameAt c judge criterion a b ↔ ofComparison c (judge criterion) a b := Iff.rfl
+
+/-- A map preserves a supplied relation. -/
+def Preserves {X : Type u} {Y : Type v}
+    (P : X → X → Prop) (Q : Y → Y → Prop) (f : X → Y) : Prop :=
+  ∀ a b, P a b → Q (f a) (f b)
+
+/-- A map reflects a supplied relation. -/
+def Reflects {X : Type u} {Y : Type v}
+    (P : X → X → Prop) (Q : Y → Y → Prop) (f : X → Y) : Prop :=
+  ∀ a b, Q (f a) (f b) → P a b
+
 /-- One criterion refines another when every result it accepts is accepted by the latter. -/
 def CriterionRefines {R : Type v} {A : Type w}
     (judge : A → R → Prop) (strong weak : A) : Prop :=
@@ -160,6 +174,7 @@ theorem directed_irrefl : Irrefl directed := by
 theorem directed_holds : directed false true := ⟨rfl, rfl⟩
 
 #print axioms trivialOnMark_holds
+#print axioms sameAt_ofComparison
 #print axioms markComparison_const
 #print axioms irrefl_witness_ne
 #print axioms witnessed_endpoints_ne
