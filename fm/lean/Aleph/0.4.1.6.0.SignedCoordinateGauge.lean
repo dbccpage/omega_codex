@@ -295,6 +295,15 @@ theorem rat_scalar (G : RatGauge) (hinv : ∀ a b, G.ν b a = G.ν a b) (a b : R
 def l2sq (x y : Int) : Nat :=
   x.natAbs ^ 2 + y.natAbs ^ 2
 
+/-- The ℓ¹ gauge and the square of the ℓ² gauge have the same zero kernel. -/
+theorem l1_and_l2sq_same_zero (x y : Int) :
+    x.natAbs + y.natAbs = 0 ↔ l2sq x y = 0 := by
+  simp [l2sq, Nat.pow_two, Nat.add_eq_zero_iff, Nat.mul_eq_zero]
+
+theorem equal_zero_kernel_different_geometry :
+    l2sq 1 1 ≠ ((1 : Int).natAbs + (1 : Int).natAbs) ^ 2 := by
+  decide
+
 theorem l2sq_not_abs_homogeneous :
     ¬ (∀ c x y : Int, l2sq (c * x) (c * y) = c.natAbs * l2sq x y) := by
   intro h

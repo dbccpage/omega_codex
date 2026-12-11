@@ -915,6 +915,7 @@ name = "ProjectionObstructionInit"
 srcDir = "Math"
 roots = [
   "ProjectionObstruction.Curvature.SU2Curvature",
+  "ProjectionObstruction.Factorization.IsingBond",
   "ProjectionObstruction.Factorization.ShortTimeJets",
   "ProjectionObstruction.Factorization.ProjectionFactor.Fibers.Core",
   "ProjectionObstruction.GaugeRigidity.DiscreteCoordinateL1",

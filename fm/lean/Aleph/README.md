@@ -103,6 +103,13 @@ The list example stays in `fm/lean/nf/NormalFormsCore.lean`.
 
 ## Projection obstruction and coordinate-wise gauges
 
+The [PO-000 and GS-000 claim coverage](../Math/ProjectionObstruction/ClaimCoverage.md)
+links the papers' registered claims to Lean declarations and records the
+remaining proof obligations. The Math bridge package also builds selected
+deposited proofs and the real coordinate and derivative results.
+The [Ising ring proof](0.4.1.8.1.IsingRingPurity.lean) checks the square and
+hexagon purity contractions at `θ = π/8`.
+
 These modules restate finite cores from
 `atlas/papers/003_projection_obstruction/010_projection_obstruction` and
 `atlas/papers/003_projection_obstruction/020_coordinate_wise_additivity`.
