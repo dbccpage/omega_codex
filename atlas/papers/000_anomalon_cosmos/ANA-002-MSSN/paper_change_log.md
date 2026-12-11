@@ -4,6 +4,17 @@
 
 ---
 
+## 2026-12-11 — Aleph crosswalk and bounded horizon certificate
+
+- Added a crosswalk that keeps the tuple-based circulation and four-gate owners,
+  and distinguishes conditional report collisions from grammar acceptance.
+- Added the Aleph `horizonCert` for the Ch04 unit-action system at `d ≤ T`,
+  a decoder refusal, and the existing `T + 1` strategy result. Added compatible
+  restriction and joint-report controls, including a non-surjective counterexample.
+- Checked the Aleph aggregate and the two new modules with the pinned Lean
+  toolchain. These results do not discharge `TFQ-0514`, the atlas verifier
+  specifications, a sheaf-theoretic ascent, or arithmetic/physical claims.
+
 ## 2026-12-07 — Initial Folder Skeleton
 
 - Created `atlas/papers/000_anomalon_cosmos/ANA-002-MSSN/` with `lean4/`, `code/`, `code/test/`, and `docs/` placeholders.

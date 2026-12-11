@@ -1,4 +1,4 @@
-import Research.UnnamedStructure
+import Aleph.ResearchUnnamedStructure
 import WitnessedDifference.TwonessSupply
 
 namespace Unnamed.ApartFirst

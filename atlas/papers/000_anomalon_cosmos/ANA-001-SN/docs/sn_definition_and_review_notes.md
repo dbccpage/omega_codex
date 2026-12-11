@@ -60,7 +60,7 @@ The alphabet in row 2 still has two glyph types; $\lceil \log_2 n \rceil$ counts
 
 $$2^L < n \implies \text{no injective encoding } \operatorname{Fin}(n) \to (\operatorname{Fin}(L) \to \mathrm{Bool}),$$
 
-which is a lower bound; establishing an attained optimum requires also supplying $n$ distinct words at the first adequate width. Conversely, [`Anomalon.lean`](../../../../../experiments/0_u0_u1_genesis_results/0_jeremys_insanity/cosmos/Anomalon.lean) (`listRep_injective`, `one_glyph_words_exceed_identity_capacity`) shows that a single glyph with distinguishable finite lengths ($a, aa, aaa$) yields an injective report map while violating `HasCapacity id`. A minimum depends on the grammar, the reader, and the resource being charged; one sequence does not refute the other.
+which is a lower bound; establishing an attained optimum requires also supplying $n$ distinct words at the first adequate width. Conversely, [stage capacity controls](../../../../../fm/lean/Aleph/0.1.5.5.1.StageCapacityControls.lean) (`listRep_injective`, `one_glyph_words_exceed_identity_capacity`) shows that a single glyph with distinguishable finite lengths ($a, aa, aaa$) yields an injective report map while violating `HasCapacity id`. A minimum depends on the grammar, the reader, and the resource being charged; one sequence does not refute the other.
 
 ### B. The cost-one theorem establishes one transition
 
@@ -91,7 +91,7 @@ Similarly, replacing a discrimination condition by $S'.g \ge n$ is inadequate be
 
 ### D. Zero glyph cost can accompany new report information
 
-In [`Anomalon.lean`](../../../../../experiments/0_u0_u1_genesis_results/0_jeremys_insanity/cosmos/Anomalon.lean), `zeroCost_can_gain_report_information` keeps $g = 2$ and $E = \mathrm{Bool}$ while changing $q(x) = \mathrm{false}$ to $q'(x) = x$, preserving the old constant report via a forgetting map and resolving a task the old report failed:
+In [stage capacity controls](../../../../../fm/lean/Aleph/0.1.5.5.1.StageCapacityControls.lean), `zeroCost_can_gain_report_information` keeps $g = 2$ and $E = \mathrm{Bool}$ while changing $q(x) = \mathrm{false}$ to $q'(x) = x$, preserving the old constant report via a forgetting map and resolving a task the old report failed:
 
 $$\boxed{\text{zero added glyphs does not imply zero new report information}.}$$
 
@@ -127,13 +127,13 @@ $$\boxed{m_{\mathcal A, c}(P, \nu) = \inf \left\{ c(L) : L : P \rightsquigarrow 
 | $k > 0$ | A resolving response of cost $k$ plus a proof that every admissible resolving response has cost $\ge k$ |
 | $\infty$ | A proof that no admissible resolving response exists |
 
-Exhausting a finite search budget without finding a witness establishes none of these three values; operationally, *unresolved within budget* stays a distinct status. This aligns with `EvolutionStep` (`eliminate`, `minimalLift`, `stuck`) in [`Anomalon.lean`](../../../../../experiments/0_u0_u1_genesis_results/0_jeremys_insanity/cosmos/Anomalon.lean). Attaching $n \mapsto m_{\mathcal A_n, c}(P_n, \nu_n)$ gives the local step profile, whereas minimizing total cost across complete permitted paths is a distinct path-level problem because equal immediate costs can lead to unequal downstream costs ([`ANA-001_Sn.md` §8](ANA-001_Sn.md#8-report-boundaries-and-factorization)).
+Exhausting a finite search budget without finding a witness establishes none of these three values; operationally, *unresolved within budget* stays a distinct status. This aligns with `EvolutionStep` (`eliminate`, `minimalLift`, `stuck`) in [stage capacity controls](../../../../../fm/lean/Aleph/0.1.5.5.1.StageCapacityControls.lean). Attaching $n \mapsto m_{\mathcal A_n, c}(P_n, \nu_n)$ gives the local step profile, whereas minimizing total cost across complete permitted paths is a distinct path-level problem because equal immediate costs can lead to unequal downstream costs ([`ANA-001_Sn.md` §8](ANA-001_Sn.md#8-report-boundaries-and-factorization)).
 
 ---
 
 ## 4. Mathematical Applications
 
-1. **Graph coloring for pairwise separation:** When a demand specifies pairs $D(x, y) \implies q(x) \neq q(y)$ (for finite symmetric, irreflexive $D$), a valid finite report is a proper coloring and the minimum width is the chromatic number. [`Anomalon.lean`](../../../../../experiments/0_u0_u1_genesis_results/0_jeremys_insanity/cosmos/Anomalon.lean) establishes `faithful_iff_proper`, `single_edge_minimum_two` (width `2`), and `c5_minimum_three` (a 5-cycle needs only `3` report values, showing that case count alone loses demand structure).
+1. **Graph coloring for pairwise separation:** When a demand specifies pairs $D(x, y) \implies q(x) \neq q(y)$ (for finite symmetric, irreflexive $D$), a valid finite report is a proper coloring and the minimum width is the chromatic number. [finite report widths](../../../../../fm/lean/Aleph/0.2.1.3.0.FiniteReportWidth.lean) establishes `faithful_iff_proper`, `single_edge_minimum_two` (width `2`), and `c5_minimum_three` (a 5-cycle needs only `3` report values, showing that case count alone loses demand structure).
 2. **Coarsest canonical refinement:** For finite $X$, $q^\star(x) = (q(x), \nu(x))$ preserves $q$ and resolves $\nu$. For any $r$ with $q = f \circ r$ and $\nu = g \circ r$, $q^\star = (f, g) \circ r$, forcing $|\operatorname{im} r| \ge |\operatorname{im}(q, \nu)|$. In the 3-case example $(a, b, c)$ above, $(q, \nu)$ takes `3` values and attains the bound, while actually obtaining $\nu(x)$ from an instrument or computation remains an operational obligation.
 3. **Structural minimality on the arithmetic ladder:** The ladder $\mathbb N \to \mathbb Z \to \mathbb Z[i] \to \mathbb Q(i)$ ([`ANA-001_Sn.md` §6](ANA-001_Sn.md#6-arithmetic-extensions-driven-by-specific-demands)) adjoins solutions to $a + x = b$, $x^2 + 1 = 0$, and $a \cdot z = b$ ($a \neq 0$) with characterizing extension maps in their comparison classes. Because all four carriers admit finite-word encodings over fixed alphabets, their algebraic distinctions persist even at zero fresh-glyph cost.
 
@@ -188,5 +188,5 @@ $$\boxed{\text{This obstruction, at this presentation, is resolved by this lawfu
 
 1. **What this note supports:** Under the inspected sources at commit `370f215ab3a57705c43fc4b6fc60e21d65e5dc09` and the verified local paths/declarations, `S(n)` is faithfully framed as an obstruction-guided development of presentations $(P_n, g_n, \delta_n)$ with demand-relative minimization $m_{\mathcal A, c}(P, \nu)$ fixed at the actual starting presentation $P$, reconciling the five ambiguities in the earlier review and distinguishing the `Init`-only `S(n)` suite from §7's separate analytic appendix.
 2. **What it does not support:** Executing or rebuilding `ANA-001-SN/lean4/`, auditing §7's imported critical-line proof, closing open obligations `Q-01..Q-07` or `TFQ-0510` / `TFQ-0526` (E20 Lean/Rust checks), or deriving one unparametrized global glyph-stock sequence across arbitrary grammars.
-3. **Narrowest defensible claim:** Separating presentation $P_n$, glyph stock $g_n$, increment $\delta_n$, word length, and observation procedures reconciles the cited `SnArithmetic.lean` / `Anomalon.lean` / `ANA-001_Sn.md` results without altering any theorem statements or archive receipts.
-4. **Next test needed:** Build [`../lean4/`](../lean4/lakefile.lean) (`lake build`) and [`Anomalon.lean`](../../../../../experiments/0_u0_u1_genesis_results/0_jeremys_insanity/cosmos/Anomalon.lean), and formalize the certified demand-response record (`Q-02` / `Q-03`) tying obstructed starting stages to their canonical repairs.
+3. **Narrowest defensible claim:** Separating presentation $P_n$, glyph stock $g_n$, increment $\delta_n$, word length, and observation procedures reconciles the cited `SnArithmetic.lean`, Aleph and `ANA-001_Sn.md` results without altering any theorem statements or archive receipts.
+4. **Next test needed:** Build [`../lean4/`](../lean4/lakefile.lean) (`lake build`) and [the Aleph aggregate](../../../../../fm/lean/Aleph.lean), and formalize the certified demand-response record (`Q-02` / `Q-03`) tying obstructed starting stages to their canonical repairs.

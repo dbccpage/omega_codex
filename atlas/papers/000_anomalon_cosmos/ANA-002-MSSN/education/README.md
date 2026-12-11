@@ -89,6 +89,13 @@ python education/003_mssn/code/check_mssn.py
 python -m pytest education/003_mssn/code/tests/test_mssn_codec.py education/003_mssn/code/tests/test_retraction_codec.py -q
 ```
 
+The 22 starts specify recognition interfaces. A successful parse, including a
+parse of a zero-denominator expression, does not by itself provide a semantic
+decoder or an equal-report, unequal-demand witness. Aleph's conditional
+report/demand laws and the checked horizon instance are compared in the
+[paper's Aleph crosswalk](../paper.md#aleph-crosswalk-and-limits); the grammar
+and its semantic side conditions remain separate obligations.
+
 The grammar checker replays 39 cases across 22 starts. The codec test suite
 includes non-ASCII digit refusals, the finite Unicode token inventory, raw glyphs,
 malformed directly constructed ASTs, retained postfix structure and rejection of

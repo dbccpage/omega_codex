@@ -1,10 +1,10 @@
 # Anomalon Cosmos (`atlas/papers/000_anomalon_cosmos/`)
 
 **AuthorityEffect:** None.  
-**Status:** Extended Cosmos Spine (`ANA-000-PREGEN` -> `ANA-001-SN` -> `ANA-002-MSSN` -> `ANA-003-GEN` -> `ANA-004-WDP` -> `ANA-005-LGGR` -> `ANA-006-COGOPS`), with historical provenance under `provenance/cosmos/` and active Moscow/swarm runtime track under `experiments/anomalon/`.  
-**Primary Sources:** [`ANA-003-GEN/`](ANA-003-GEN/README.md) *(8-chapter `GenesisAtlas`)*, [`ANA-004-WDP/`](ANA-004-WDP/README.md) *(WDP edition 2.4.5)*, [`ANA-005-LGGR/`](ANA-005-LGGR/README.md) *(LGGR Volumes I–VIII)*, [`ANA-006-COGOPS/`](ANA-006-COGOPS/README.md) *(cognitive operations, institutional warrant & inquiry)*, [`ANA-001-SN/lean4/SnArithmetic.lean`](ANA-001-SN/lean4/SnArithmetic.lean), [`provenance/cosmos/`](provenance/cosmos/cosmos.md), [`fm/lean/SourceTaxonomy.md`](../../../fm/lean/SourceTaxonomy.md), [`code/rust/ARCHITECTURE.md`](../../../code/rust/ARCHITECTURE.md), [`dag/`](../../../dag/README.md), [`experiments/0_u0_u1_genesis_results/GENESIS.md`](../../../experiments/0_u0_u1_genesis_results/GENESIS.md), and [`experiments/anomalon/README.md`](../../../experiments/anomalon/README.md).
+**Status:** Extended Cosmos Spine (`ANA-000-PREGEN` -> `ANA-001-SN` -> `ANA-002-MSSN` -> `ANA-003-GEN` -> `ANA-004-WDP` -> `ANA-005-LGGR` -> `ANA-006-COGOPS`), with the early Cosmos proofs in Aleph and the active Moscow/swarm runtime track under `experiments/anomalon/`.  
+**Primary Sources:** [`ANA-003-GEN/`](ANA-003-GEN/README.md) *(8-chapter `GenesisAtlas`)*, [`ANA-004-WDP/`](ANA-004-WDP/README.md) *(WDP edition 2.4.5)*, [`ANA-005-LGGR/`](ANA-005-LGGR/README.md) *(LGGR Volumes I–VIII)*, [`ANA-006-COGOPS/`](ANA-006-COGOPS/README.md) *(cognitive operations, institutional warrant & inquiry)*, [`ANA-001-SN/lean4/SnArithmetic.lean`](ANA-001-SN/lean4/SnArithmetic.lean), [Cosmos proofs in Aleph](../../../fm/lean/Aleph/README.md#cosmos-provenance), [`fm/lean/SourceTaxonomy.md`](../../../fm/lean/SourceTaxonomy.md), [`code/rust/ARCHITECTURE.md`](../../../code/rust/ARCHITECTURE.md), [`dag/`](../../../dag/README.md), [`experiments/0_u0_u1_genesis_results/GENESIS.md`](../../../experiments/0_u0_u1_genesis_results/GENESIS.md), and [`experiments/anomalon/README.md`](../../../experiments/anomalon/README.md).
 
-This folder houses the Anomalon Cosmos reconstruction from Pre-Genesis (`<>`) through the Witnessed Difference Programme (`ANA-004-WDP`), the Local Green, Global Red series (`ANA-005-LGGR`), and Cognitive Operations & Institutional Inquiry (`ANA-006-COGOPS`), plus the relocated genesis provenance studies inside their matching level `docs/` folders and `provenance/cosmos/`. All claims and transitions hold strictly **on terms** (`Terms`, `holds_on`, `supplies_terms`) and record what was checked in a typed `Receipt`. Nothing here assigns final standing off the declared terms, and every result keeps four layers separate: **(1) formal distinction**, **(2) structural obstruction**, **(3) operational specification**, and **(4) performed witnessing**.
+This folder houses the Anomalon Cosmos reconstruction from Pre-Genesis (`<>`) through the Witnessed Difference Programme (`ANA-004-WDP`), the Local Green, Global Red series (`ANA-005-LGGR`), and Cognitive Operations & Institutional Inquiry (`ANA-006-COGOPS`), plus the relocated genesis provenance studies inside their matching level `docs/` folders. All claims and transitions hold strictly **on terms** (`Terms`, `holds_on`, `supplies_terms`) and record what was checked in a typed `Receipt`. Nothing here assigns final standing off the declared terms, and every result keeps four layers separate: **(1) formal distinction**, **(2) structural obstruction**, **(3) operational specification**, and **(4) performed witnessing**.
 
 The `ANA-001` arithmetic appendix (§7) studies what a signed prime sum can detect about the zeros of zeta and where the independent cancellation argument stops: [Signed prime sums at modulus one](ANA-001-SN/docs/signed_sum_audit.md).
 
@@ -30,14 +30,14 @@ Starting from the raw two-byte mark `<>` (`[0x3C, 0x3E]`), **what must parties s
    - Witnessed Difference Programme (finite cochains, presheaves, observer completion, `Layer8Fda`, `authority_gap`, `authorization_incompleteness`, and source-bound replay): [`ANA-004-WDP`](ANA-004-WDP/README.md).
    - Local Green, Global Red (path kernels, gluing, completion-relative obstructions, projection residuals, and observer-fiber minimax error floors): [`ANA-005-LGGR`](ANA-005-LGGR/README.md).
    - Cognitive Operations & Limits of Knowing (contextual prediction, institutional warrant, bounded correction, and embedded observers): [`ANA-006-COGOPS`](ANA-006-COGOPS/README.md).
-   - Genesis provenance sources (`cosmos.md`, `Anomalon.lean`, early prototypes): [`provenance/cosmos/`](provenance/cosmos/cosmos.md).
+   - Early Cosmos proofs, finite checks and pinned editions: [Cosmos proofs in Aleph](../../../fm/lean/Aleph/README.md#cosmos-provenance).
    - Active runtime/swarm engineering companion track (Moscow 7-component architecture & Woland swarm replay): [`experiments/anomalon/`](../../../experiments/anomalon/README.md).
 
 ---
 
 ## 2. Resolved Disk Layout & Outline Reconciliation
 
-The prior draft outline stopped at `ANA-004-WDP` (`?` resolved as `ANA-003-GEN`, `tentative` resolved as `ANA-004-WDP`). The extended layout consolidates `ANA-005-LGGR`, `ANA-006-COGOPS`, level-matched `genesis_results` folders (`u0_eschaton_archive`, `u0_decision_memory`, `authorization_incompleteness`), and `provenance/cosmos/` alongside the five base levels:
+The prior draft outline stopped at `ANA-004-WDP` (`?` resolved as `ANA-003-GEN`, `tentative` resolved as `ANA-004-WDP`). The extended layout consolidates `ANA-005-LGGR`, `ANA-006-COGOPS`, and level-matched `genesis_results` folders (`u0_eschaton_archive`, `u0_decision_memory`, `authorization_incompleteness`) alongside the five base levels:
 
 ```text
 atlas/papers/000_anomalon_cosmos/
@@ -45,8 +45,6 @@ atlas/papers/000_anomalon_cosmos/
 ├── COSMOS_ASSEMBLY.md           # First working assembly route (engine_wdp --bin cosmos_assembly) & Star Map summary
 ├── CLAIM_LEDGER.md              # Unified Claim ID -> Terms -> Lean 4 -> Rust ledger (M6)
 ├── ESTATE_INVENTORY.md          # Tracked estate, crate retirement & provenance inventory
-├── provenance/
-│   └── cosmos/                  # Relocated 0_jeremys_insanity/cosmos provenance (cosmos.md, Anomalon.lean)
 ├── ANA-000-PREGEN/              # Level 0: Pre-Genesis (<> -> OWE-05 <-> Beginning.lean) + levels/ + education/ (41 files excl. .lake/)
 │   ├── paper.md
 │   ├── paper_claim_ledger.md

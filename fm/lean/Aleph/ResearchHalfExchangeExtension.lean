@@ -1,4 +1,4 @@
-import Research.QuantumFork
+import Aleph.ResearchQuantumFork
 
 namespace Unnamed.QuantumFork
 

@@ -1,4 +1,4 @@
-import Reasoning.SummarySufficiency
+import Aleph.«0.2.1.1.0.FiniteDecoder»
 
 /-!
 AST-03. A test plan fixes an observation map. Adequacy is evaluated against
@@ -9,16 +9,39 @@ not determine it.
 
 namespace CognitiveWarfare.CapabilityAdequacy
 
-open OmegaCodex.Reasoning.SummarySufficiency
-
 def Adequate {M R P : Type} (models : List M) (observe : M → R) (profile : M → P) : Prop :=
   ∀ a ∈ models, ∀ b ∈ models, observe a = observe b → profile a = profile b
+
+/-- On the declared model list, adequacy is precisely the absence of
+Aleph report/need collisions. Equality on profiles makes the converse decidable. -/
+theorem adequate_iff_no_collision_on_models {M R P : Type} [DecidableEq P]
+    (models : List M) (observe : M → R) (profile : M → P) :
+    Adequate models observe profile ↔
+      ∀ a ∈ models, ∀ b ∈ models, ¬ Aleph.Collision observe profile a b := by
+  constructor
+  · intro h a ha b hb collision
+    exact collision.2 (h a ha b hb collision.1)
+  · intro h a ha b hb same
+    by_cases equal : profile a = profile b
+    · exact equal
+    · exact False.elim (h a ha b hb ⟨same, equal⟩)
 
 theorem adequate_iff_decoder {M R P : Type} [DecidableEq R]
     (models : List M) (observe : M → R) (profile : M → P) (fallback : P) :
     Adequate models observe profile ↔
       ∃ decode : R → P, ∀ m ∈ models, decode (observe m) = profile m := by
-  exact (summary_descent_iff_fibre_constant models fallback observe id profile).symm
+  constructor
+  · intro h
+    refine ⟨Aleph.decodeOn models observe profile fallback, ?_⟩
+    intro m hm
+    obtain ⟨x, hx⟩ := Aleph.lookupByReport_some_of_mem (proj := id) (report := observe) hm
+    change Aleph.lookupByReport id observe models (observe m) = some x at hx
+    have spec := Aleph.lookupByReport_spec hx
+    unfold Aleph.decodeOn
+    rw [hx]
+    exact h x spec.1 m hm spec.2
+  · rintro ⟨decode, h⟩ a ha b hb same
+    exact (h a ha).symm.trans ((congrArg decode same).trans (h b hb))
 
 theorem adequate_iff_separates {M R P : Type} [DecidableEq P]
     (models : List M) (observe : M → R) (profile : M → P) :
@@ -106,6 +129,7 @@ theorem missing_source_distinct_from_negative_answer :
     viaSource false false ≠ viaSource true false := by
   decide
 
+#print axioms adequate_iff_no_collision_on_models
 #print axioms adequate_iff_decoder
 #print axioms adequate_iff_separates
 #print axioms clone_preserves_adequacy

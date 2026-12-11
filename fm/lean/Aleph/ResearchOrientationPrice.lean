@@ -1,6 +1,6 @@
-import Research.Rebuild
-import Research.Presentations
-import Research.ReflectionBridges
+import Aleph.ResearchRebuild
+import Aleph.ResearchPresentations
+import Aleph.ResearchReflectionBridges
 
 namespace Unnamed.Rebuild
 

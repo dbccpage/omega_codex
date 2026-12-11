@@ -5727,14 +5727,6 @@ atlas/papers/000_anomalon_cosmos/CLAIM_LEDGER.md	atlas-archive		no-direct-refere
 atlas/papers/000_anomalon_cosmos/COSMOS_ASSEMBLY.md	atlas-archive		no-direct-reference		
 atlas/papers/000_anomalon_cosmos/ESTATE_INVENTORY.md	atlas-archive		no-direct-reference		
 atlas/papers/000_anomalon_cosmos/README.md	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/provenance/cosmos/Anomalon.lean	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/provenance/cosmos/cosmos.md	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/provenance/cosmos/cosmos.pdf	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/provenance/cosmos/cosmos.tex	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/provenance/cosmos/cosmos_checks.py	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/provenance/cosmos/genesis_math/GENESIS_MATH.md	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/provenance/cosmos/genesis_math/lean-toolchain	atlas-archive		no-direct-reference		
-atlas/papers/000_anomalon_cosmos/provenance/cosmos/genesis_math/verification.json	atlas-archive		no-direct-reference		
 atlas/papers/001_simplex_cosmos/000_normal_forms/GROK_NORMAL_FORMS_ENCYCLOPEDIA_PROMPT.md	atlas-archive		no-direct-reference		
 atlas/papers/001_simplex_cosmos/000_normal_forms/atlas/atlas.md	atlas-archive		no-direct-reference		
 atlas/papers/001_simplex_cosmos/000_normal_forms/atlas/atlas_change_log.md	atlas-archive		no-direct-reference		
@@ -76109,6 +76101,7 @@ fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean	lean	mixed-or-other	direct-refe
 fm/lean/Aleph/0.0.2.1.1.ZeroEquivalence.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.0.2.1.2.ApartnessSchemaPrices.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.0.2.1.3.PositiveApartness.lean	lean	mixed-or-other	direct-reference	DER-44914	relational-structures,sets-and-relations
+fm/lean/Aleph/0.0.2.1.4.RelationLabels.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.0.2.2.0.DifferenceVocabulary.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.0.2.2.1.PrimitiveVocabulary.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.1.0.0.0.ExtensionLabels.lean	lean	mixed-or-other	no-direct-reference		
@@ -76122,6 +76115,7 @@ fm/lean/Aleph/0.1.3.1.0.GrammarMinimum.lean	lean	mixed-or-other	no-direct-refere
 fm/lean/Aleph/0.1.3.2.0.ContextualRepair.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.1.3.3.0.InstrumentCosts.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.1.4.0.0.SeparationProgress.lean	lean	mixed-or-other	direct-reference	DER-06,DER-07,DER-08,DER-24	discrete-optimization,enumeration,order-theory,relational-structures,sets-and-relations
+fm/lean/Aleph/0.1.5.5.1.StageCapacityControls.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.2.0.0.0.ReportTerms.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.2.0.1.0.EmptyReportBoundary.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.2.0.1.1.RetainBoundary.lean	lean	mixed-or-other	no-direct-reference		
@@ -76131,6 +76125,7 @@ fm/lean/Aleph/0.2.0.1.4.InitialReportBoundary.lean	lean	mixed-or-other	no-direct
 fm/lean/Aleph/0.2.1.0.0.Collision.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.2.1.1.0.FiniteDecoder.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.2.1.2.0.FeatureReports.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.2.1.3.0.FiniteReportWidth.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.2.2.0.0.ObserverResolution.lean	lean	mixed-or-other	direct-reference	DER-31708	enumeration,information-theory,relational-structures
 fm/lean/Aleph/0.2.2.0.1.FiniteReportNormalForm.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.2.3.0.0.ObserverBridge.lean	lean	mixed-or-other	direct-reference	OWE-3338	information-theory,sets-and-relations
@@ -76152,11 +76147,14 @@ fm/lean/Aleph/0.3.3.0.0.Passage.lean	lean	mixed-or-other	no-direct-reference
 fm/lean/Aleph/0.3.3.0.1.PassageReports.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.3.3.1.0.PracticePassage.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.3.3.1.1.PracticeReceipts.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.3.6.1.0.FiniteExhaustion.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.4.1.0.0.IntegerCochains.lean	lean	mixed-or-other	direct-reference	DER-24362,DER-24363,OWE-4362,OWE-4363	chain-complexes,linear-algebra
 fm/lean/Aleph/0.4.1.0.1.ObjectiveGap.lean	lean	mixed-or-other	direct-reference	DER-24364,DER-24365,OWE-4364,OWE-4365	inequalities,optimization,order-theory,rings-and-algebras
 fm/lean/Aleph/0.4.1.1.0.CirculationBounds.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.4.2.0.1.BoundaryAndEdgeExamples.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.6.0.0.0.IntegerInterval.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.7.2.3.0.QuadraticAndModularReadouts.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.8.0.0.0.BilateralRecordChecker.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.8.1.0.0.FiniteReportIR.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.8.2.0.0.PassageCertificates.lean	lean	mixed-or-other	no-direct-reference		
@@ -76166,6 +76164,7 @@ fm/lean/Aleph/0.8.2.1.2.ReportedBoundaries.lean	lean	mixed-or-other	direct-refer
 fm/lean/Aleph/0.8.2.1.3.ReportedLifts.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.8.2.1.4.ReportedSpines.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.8.2.2.0.MeasuredRepairs.lean	lean	mixed-or-other	no-direct-reference		
+fm/lean/Aleph/0.8.3.4.0.CosmosChecks.py	lean		no-direct-reference		
 fm/lean/Aleph/0.8.4.0.0.BoundedMachineEvaluation.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.8.4.0.1.KleeneEvaluationCertificates.lean	lean	mixed-or-other	no-direct-reference		
 fm/lean/Aleph/0.8.4.1.0.UnaryGrammarWords.lean	lean	mixed-or-other	no-direct-reference		

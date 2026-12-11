@@ -1,4 +1,4 @@
-import Research.UnnamedStructure
+import Aleph.ResearchUnnamedStructure
 import Aleph.«0.0.2.0.1.OccurrenceSupport»
 import WitnessedDifference.TwonessSupply
 

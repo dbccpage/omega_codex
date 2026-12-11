@@ -4,7 +4,7 @@
 - **Status:** `ACTIVE / SOURCE-POPULATED` (synthesized from `dag/derivations/05_mssn_sn/tfq_0528..0535`, `ANA-003-GEN/lean4/GenesisAtlas/Ch04_HorizonAndEndogenous.lean`, and relocated [`education/`](education/README.md); local `ANA-002-MSSN/lean4/` & `code/` extraction remains queued while compiled theorems reside in `Ch04_HorizonAndEndogenous.lean` and `Ch01_GroundAndDiff.lean`)
 - **Depends On:** [`ANA-000-PREGEN`](../ANA-000-PREGEN/paper.md), [`ANA-001-SN`](../ANA-001-SN/paper.md)
 - **Canonical Reading Path:** [Cosmos Index](../README.md) · Previous: [`ANA-001-SN`](../ANA-001-SN/paper.md) · Next: [`ANA-003-GEN`](../ANA-003-GEN/paper.md) · Ledger: [`paper_claim_ledger.md`](paper_claim_ledger.md)
-- **Holds On (Terms):** Explicitly bounded finite horizons, declared EBNF starts over `Gamma38`/`Sigma36`, eight-dimension grammar/semantic separation, Ascent Triad tags (`declared successor`, `candidate lift`, `licensed lift`), and `Ch04` `DynamicSystem` / `ReplySystem` contracts
+- **Holds On (Terms):** Explicitly bounded finite horizons, declared EBNF starts over `Gamma38`/`Sigma36`, eight-dimension grammar/semantic separation, Ascent Triad tags (`declared successor`, `candidate lift`, `licensed lift`), and `Ch04` `DynamicSystem` / `ReplySystem` contracts; grammar recognition, decoding and semantic validity are separate obligations
 - **Education Strand:** [`education/`](education/README.md) *(relocated from `education/003_mssn/`, `346` files)*
 - **AuthorityEffect:** None.
 
@@ -40,8 +40,24 @@
 
 Carrying the unified running pair `(x, y)` (`R(x) = R(y)`, `A(x) != A(y)`) from `ANA-001-SN` into `ANA-002-MSSN`:
 
-1. **Grammar / Start Level (`TFQ-0530`–`0532`):** Presenting two sequences whose bare token stream matches under `raw_glyphs` (`R(x) = R(y)`) while requiring distinct semantic/structural answers (`A(x) != A(y)`, such as `a:1/0>b:2` vs valid fraction or `a>b>c>a` vs `a0>b2>c1>a0`) fails decoding unless the explicit public start and semantic side-condition checker are supplied (`Terms`).
+1. **Grammar / Start Level (`TFQ-0530`–`0532`):** `a:1/0>b:2` is accepted by `scalar_path` even though the denominator is zero. This separates recognition from semantic validity; it is not by itself an `O` certificate. To claim a decoding collision, first supply a common report map, a demand map, and two inputs with equal reports and unequal demands. Declaring the public start and semantic checks remains a separate grammar obligation.
 2. **Horizon / Disturbance Level (`Ch04_HorizonAndEndogenous.lean`):** Embedding `(x, y)` as `((false, 0), (true, 0))` in `horizonSys T` yields identical depth-`T` report trees `R(x) = R(y)` (`SameReportTree`) while `A(x) = false != true = A(y)`; separating them requires increasing adaptive depth to `T + 1` (`strict_horizon_separation`). Similarly, embedding `(x, y)` as `(zeroPair, lostInput s)` in `disturbSys` gives identical `ReplyTree` trace `R(x) = R(y)` under any fixed strategy with opposite parity `A(x) != A(y)`, requiring either a non-erasing channel or a second copy.
+
+---
+
+## Aleph crosswalk and limits
+
+| Band | Checked connection | Boundary |
+| --- | --- | --- |
+| Grammar and ascent | [Obstruction](../../../../fm/lean/Aleph/0.0.0.0.3.Obstruction.lean): `O_blocks_factors` applies to a supplied equal-report, unequal-demand pair; [Refinement](../../../../fm/lean/Aleph/0.0.0.0.4.Refinement.lean): `Joint` retains both supplied coordinates. | Neither produces a grammar ambiguity, validates the 22 starts, or licenses a lift. A parse accepted with an undefined denominator is a recognition/validity distinction, not automatically an `O` pair. |
+| Circulation and gates | [CyclePeriod](../../../../fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean): `period_comp_d0_zero` and `nonzero_period_not_exact` prove the same oriented three-edge integer calculation as the detector's tuple formulation. | The detector's four gates are one Boolean conjunction on supplied stores and columns. They are not four proved failures of `Factors`; an `O` instance needs an actual report, demand and unequal-demand pair. The cycle non-exactness does not itself supply such a pair. |
+| Horizon | [HorizonCertificates](../../../../fm/lean/Aleph/0.3.6.0.0.HorizonCertificates.lean): for `d ≤ T`, `horizonCert T d` stores `(false, 0)` and `(true, 0)`, all unit-action trajectories of length at most `d`, and the first-bit demand; `bounded_report_blocks_decoder` rules out a decoder. `next_depth_separates` reuses Ch04 at depth `T + 1`. | This is the Ch04 unit-action system. `SameReportTree` at `d + 1` includes the current report and the reports after at most `d` actions; the certificate does not assert a bound for arbitrary systems or channels. |
+| Endogenous and transverse | [Obstruction](../../../../fm/lean/Aleph/0.0.0.0.3.Obstruction.lean) supplies the conditional decoder obstruction once the report and demanded bit are specified and an `O` pair is proved. | Ch04 remains the source of the actual one-copy, endogenous and mirror witnesses. No general decoder or physical implementation is added by this crosswalk. |
+| Cost and implementation | [Refinement](../../../../fm/lean/Aleph/0.0.0.0.4.Refinement.lean) is a retention construction without a cost order. | `TFQ-0514`, the MSS-8 exact `ℓ¹` verifier and MSS-18 `ℓ²` Hodge verifier remain separate obligations here. Existing results elsewhere must be linked and checked on their own terms; dispatcher and projector labels are not implementations. |
+
+[RestrictionTransport](../../../../fm/lean/Aleph/0.2.3.3.0.RestrictionTransport.lean) proves that a supplied restriction commuting with both report and demand preserves `O` exactly on the image pair. Its Bool/Unit counterexample shows that an obstruction outside that image need not lift. `joint_has_no_own_obstruction` shows that adjoining the demand itself makes it recoverable immediately. These results do not define a sheaf, a higher cochain, a repair-cost law, or an arithmetic local-to-global theorem. In particular, absence of a `Cert` is not itself a finite certificate of universal vanishing. No sheaf-theoretic characterization of licensed depth is asserted.
+
+The new horizon certificate and the restriction-transport equivalence use `propext`; the Ch04 horizon bridge also reports `Quot.sound`. The joint and non-surjective-restriction controls have no axiom dependencies in the pinned Lean check.
 
 ---
 
@@ -59,7 +75,7 @@ obstructs: Inferring `MSS-2 = S(2)` or reading row count `C(N)` / `CandidateLift
 
 #### `MSS-N` Alphabet, 22 Public Starts & Syntax-vs-Decoding Separation (`ANA002-GRAM-02`)
 - **Statement:** `MSS-N` operates on `Gamma38` (`26` letters, `10` digits, `<`, `>`) and `Sigma36` (`word`), requires declaring eight separate model dimensions (`TFQ-0530`) and an explicit public start among `22` starts (`TFQ-0531`), and separates syntactic recognition from semantic decoding (`TFQ-0532`).
-- **Holds On (Terms):** `mssn.ebnf` grammar declarations (`Gamma38`, `Sigma36`, `22` starts), explicit start selection per case, and three-way side-condition partition (lexical, context-free, semantic).
+- **Holds On (Terms):** `mssn.ebnf` grammar declarations (`Gamma38`, `Sigma36`, `22` starts), explicit start selection per case, and three-way side-condition partition (lexical, context-free, semantic); an `O` claim additionally requires an explicit report, demand and pair.
 - **Extends / Discharges:** Consolidates [`tfq_0530`](../../../../dag/derivations/05_mssn_sn/tfq_0530_mssn_alphabet_declarations.md)–[`tfq_0532`](../../../../dag/derivations/05_mssn_sn/tfq_0532_mssn_syntax_not_decoding.md); keeps Lean recognizer/parser-correspondence proofs `OPEN`.
 - **Counterexamples / Excluded Scope:** `a>b>c>a` vs `a0>b2>c1>a0` split `suffix_path` and `glyph_path`; `MSSN_020` (`a:1/0>b:2`) parses in `scalar_path` despite zero denominator; `MSSN_023` (`a>2<b`) is refused in `edge_weight_path`; `22` starts are syntax profiles, not `22` semantic adapters.
 - **Proof and Receipt Pointers:** [`tfq_0530`](../../../../dag/derivations/05_mssn_sn/tfq_0530_mssn_alphabet_declarations.md)–[`tfq_0532`](../../../../dag/derivations/05_mssn_sn/tfq_0532_mssn_syntax_not_decoding.md); `education/` `check_mssn.py` (`39` conformance cases).
@@ -72,7 +88,7 @@ obstructs: Treating syntactic acceptance under an implicit start as unique decod
 - **Holds On (Terms):** Declared `PState` witness/protected/column lists, `d_0` over `Z` on the 3-cycle, `Q`-weights `w_e` (`MSS-8`), and SPD `M_k` weights (`MSS-18`).
 - **Extends / Discharges:** Consolidates [`tfq_0533`](../../../../dag/derivations/05_mssn_sn/tfq_0533_mssn_rows_1_to_6_specified.md)–[`tfq_0535`](../../../../dag/derivations/05_mssn_sn/tfq_0535_mssn_l1_cuts_hodge_rows.md); keeps `ConcentricDispatcher`, `HodgeProjector`, and Lean `MSS-1..6`/`8`/`18` row formalizations `OPEN` (while full `l^1` duality lives in `ANA-004-WDP`).
 - **Counterexamples / Excluded Scope:** `candidateLiftCondition` consumes a supplied Boolean without verifying repair or authorization; `l^1` cut (`MSS-8`) is not an `l^2` Hodge orthogonal decomposition (`MSS-18`) nor a smooth de Rham-Hodge theorem.
-- **Proof and Receipt Pointers:** [`tfq_0533`](../../../../dag/derivations/05_mssn_sn/tfq_0533_mssn_rows_1_to_6_specified.md)–[`tfq_0535`](../../../../dag/derivations/05_mssn_sn/tfq_0535_mssn_l1_cuts_hodge_rows.md); [`Ch01_GroundAndDiff.lean`](../ANA-003-GEN/lean4/GenesisAtlas/Ch01_GroundAndDiff.lean).
+- **Proof and Receipt Pointers:** [`tfq_0533`](../../../../dag/derivations/05_mssn_sn/tfq_0533_mssn_rows_1_to_6_specified.md)–[`tfq_0535`](../../../../dag/derivations/05_mssn_sn/tfq_0535_mssn_l1_cuts_hodge_rows.md); [`Ch01_GroundAndDiff.lean`](../ANA-003-GEN/lean4/GenesisAtlas/Ch01_GroundAndDiff.lean); [Aleph CyclePeriod](../../../../fm/lean/Aleph/0.4.0.0.0.CyclePeriod.lean) (`period_comp_d0_zero`, `nonzero_period_not_exact`) for the corresponding finite function representation.
 
 countermodel: Cycle cochain `x = (1, 0, 0)` has `I(x) = 1` while `I(d_0 g) = 0` for all `g`; `l^1` minimum representative modulo `im(d_0)` differs from `l^2` Hodge component projection.
 obstructs: Solving unit cycle flux by scalar potentials, identifying `l^1` cuts with `l^2` Hodge splits, or crediting proposed evaluator names as verified implementations.
@@ -82,7 +98,7 @@ obstructs: Solving unit cycle flux by scalar potentials, identifying `l^1` cuts 
 - **Holds On (Terms):** **Task:** separate `(false, 0)` vs `(true, 0)` on `horizonSys T`; **Allowed reports:** `DynamicSystem.rep`; **Comparison class:** `AdaptiveStrategy Unit Bool Bool d`; **Cost measure:** query depth `d`.
 - **Extends / Discharges:** Consolidates `GCA-C4-01..02` from [`Ch04_HorizonAndEndogenous.lean`](../ANA-003-GEN/lean4/GenesisAtlas/Ch04_HorizonAndEndogenous.lean); separates static 1-step prediction from finite-horizon adaptive depth.
 - **Counterexamples / Excluded Scope:** `no_static_next_predictor`, `sameReportTree_blinds_strategy`, and `strict_horizon_separation` (`T = 0..4` verified in Python); unbounded/infinite horizon limits stay out of scope.
-- **Proof and Receipt Pointers:** [`Ch04_HorizonAndEndogenous.lean`](../ANA-003-GEN/lean4/GenesisAtlas/Ch04_HorizonAndEndogenous.lean); [`ANA-003-GEN/paper.md`](../ANA-003-GEN/paper.md) §§4.1–4.2.
+- **Proof and Receipt Pointers:** [`Ch04_HorizonAndEndogenous.lean`](../ANA-003-GEN/lean4/GenesisAtlas/Ch04_HorizonAndEndogenous.lean); [HorizonCertificates](../../../../fm/lean/Aleph/0.3.6.0.0.HorizonCertificates.lean) (`horizonCert`, `bounded_report_blocks_decoder`, `next_depth_separates`); [`ANA-003-GEN/paper.md`](../ANA-003-GEN/paper.md) §§4.1–4.2.
 
 countermodel: Every adaptive strategy of depth `d <= T` sees identical `SameReportTree` on `(false, 0)` and `(true, 0)` in `horizonSys T` (`strict_horizon_separation`).
 obstructs: Predicting next-step transitions or hidden states from depth-`1` or depth-`<= T` report trees alone.

@@ -1,4 +1,4 @@
-import Research.LocalDifference
+import Aleph.ResearchLocalDifference
 import WitnessedDifference.ChshRepairFloor
 
 namespace Unnamed.LocalDifference
