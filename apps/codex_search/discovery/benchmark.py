@@ -1,12 +1,13 @@
 """Hybrid retrieval benchmark over the declaration-aware Aleph/Math/LLR/BQNF pilot.
 
-Compares 5 retrieval methods on a frozen evaluation question set split into
-``known_target`` and ``holdout`` questions:
-  A. Identifier & lexical search (token + BM25-weighted scoring)
-  B. Dependency-neighborhood search (1-hop & 2-hop neighbors in aleph_declaration_dag_v1)
-  C. Structural fingerprint search (structural tags + skeleton similarity)
-  D. Vector search (BAAI/bge-small-en-v1.5 384-d cosine)
-  E. Hybrid ranking (Reciprocal Rank Fusion, k = 60)
+Fixes Section 4 retrieval & metric findings:
+1. Lanes abstain when score <= tau_i (no positive RRF contribution from
+   zero-evidence rankings).
+2. Strict exact/suffix FQN matching (removes loose substring ``exp in fqn``).
+3. Separates single-target ``hit_at_K`` from multi-target ``recall_at_K``,
+   evaluates ``matched_target_hypothesis_recall_at_10`` ONLY on matched target
+   declarations (not anywhere in 10 unrelated docs), and reports ``irrelevant_rate_at_10``.
+4. Reads append-only embedding shards via ``load_shard_cache``.
 
 AuthorityEffect: None.
 """
@@ -26,13 +27,14 @@ from typing import Any
 import numpy as np
 
 from apps.codex_search.atlas.domain.models.identifiers import estimate_tokens
+from apps.codex_search.discovery.embed_pilot import load_shard_cache
 from apps.codex_search.discovery.fingerprints import extract_structural_tags, structural_skeleton
 from apps.codex_search.pg_library.ingest import embed_texts_with_provider
 from apps.codex_search.pg_library.library_reader import PINNED_MODEL, RRF_K
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 CORPUS_PATH = REPO_ROOT / "apps" / "codex_search" / "state" / "pilot_corpus.jsonl"
-CACHE_PATH = REPO_ROOT / "apps" / "codex_search" / "state" / "pilot_embeddings_cache.npz"
+SHARDS_DIR = REPO_ROOT / "apps" / "codex_search" / "state" / "embed_shards"
 DAG_PATH = REPO_ROOT / "apps" / "codex_search" / "state" / "aleph_declaration_dag_v1.json"
 EMBED_RECEIPT_PATH = Path(__file__).resolve().parent / "receipts" / "embedding_pilot_receipt.json"
 DEFAULT_QUESTIONS = Path(__file__).resolve().parent / "eval_questions_v1.json"
@@ -40,12 +42,19 @@ DEFAULT_RECEIPT = Path(__file__).resolve().parent / "receipts" / "hybrid_benchma
 
 TOKEN_RE = re.compile(r"[A-Za-z0-9_]+")
 
+# Pre-registered abstention thresholds (not tuned on holdout).
+ABSTENTION_THRESHOLDS = {
+    "lexical": 0.0,
+    "dependency": 0.0,
+    "structural": 0.25,
+    "vector": 0.45,
+}
+
 
 def tokenize(text: str) -> list[str]:
     parts: list[str] = []
     for raw in TOKEN_RE.findall(text):
         parts.append(raw.lower())
-        # Split CamelCase sub-tokens for identifier search.
         for sub in re.findall(r"[A-Z]?[a-z]+|[A-Z]+(?=[A-Z]|$)|[0-9]+", raw):
             low = sub.lower()
             if low and low != raw.lower():
@@ -83,10 +92,12 @@ def _build_bm25_index(records: list[dict[str, Any]]) -> dict[str, Any]:
     }
 
 
-def rank_lexical(query: str, records: list[dict[str, Any]], bm25: dict[str, Any]) -> list[int]:
+def rank_lexical(
+    query: str, records: list[dict[str, Any]], bm25: dict[str, Any]
+) -> list[tuple[int, float]]:
     q_toks = tokenize(query)
     if not q_toks:
-        return list(range(len(records)))
+        return [(i, 0.0) for i in range(len(records))]
     n_docs = bm25["n_docs"]
     avg_dl = bm25["avg_dl"] or 1.0
     df = bm25["df"]
@@ -105,12 +116,11 @@ def rank_lexical(query: str, records: list[dict[str, Any]], bm25: dict[str, Any]
             idf = math.log(1.0 + (n_docs - df.get(qt, 0) + 0.5) / (df.get(qt, 0) + 0.5))
             denom = tf + k1 * (1.0 - b + b * dl / avg_dl)
             score += idf * (tf * (k1 + 1.0)) / denom
-        # Exact FQN sub-token overlap boost.
         fqn_overlap = len(q_set & bm25["fqn_tokens"][idx])
         score += 1.5 * fqn_overlap
         scores.append((score, idx))
     scores.sort(key=lambda x: (-x[0], x[1]))
-    return [idx for _, idx in scores]
+    return [(idx, sc) for sc, idx in scores]
 
 
 def _build_dep_graph(dag_path: Path) -> dict[str, set[str]]:
@@ -121,7 +131,7 @@ def _build_dep_graph(dag_path: Path) -> dict[str, set[str]]:
     for edge in dag.get("edges", []):
         src = str(edge.get("src") or "")
         dst = str(edge.get("dst") or "")
-        for prefix in ("fqn:", "mod:", "ir:", "sci:", "term:", "hyp:"):
+        for prefix in ("fqn:", "mod:", "ir:", "sci:", "term:", "hyp:", "elab:", "src:"):
             if src.startswith(prefix):
                 src = src[len(prefix) :]
             if dst.startswith(prefix):
@@ -138,12 +148,11 @@ def rank_dependency(
     bm25: dict[str, Any],
     adj: dict[str, set[str]],
     seed_fqns: list[str] | None = None,
-) -> list[int]:
-    """Expand 1-2 hops from query seed declarations (or top lexical anchors) in the DAG."""
+) -> list[tuple[int, float]]:
+    """Expand 1-2 hops ONLY from explicit seed FQNs (abstains with 0.0 when no seeds)."""
     seeds = list(seed_fqns or [])
     if not seeds:
-        top_lex = rank_lexical(query, records, bm25)[:5]
-        seeds = [records[i]["fqn"] for i in top_lex]
+        return [(idx, 0.0) for idx in range(len(records))]
     hop1: set[str] = set()
     hop2: set[str] = set()
     for s in seeds:
@@ -170,17 +179,16 @@ def rank_dependency(
                 score += 1.0
         scores.append((score, idx))
     scores.sort(key=lambda x: (-x[0], x[1]))
-    return [idx for _, idx in scores]
+    return [(idx, sc) for sc, idx in scores]
 
 
 def rank_structural(
     query: str,
     records: list[dict[str, Any]],
     query_tags: list[str] | None = None,
-) -> list[int]:
+) -> list[tuple[int, float]]:
     q_tags = set(query_tags or extract_structural_tags(query, "", query))
     q_toks = set(tokenize(query))
-    # Map query keywords to structural tags when natural-language query omits symbols.
     kw_tag_map = {
         "obstruction": "obstruction_pattern",
         "factor": "factorization_pattern",
@@ -209,29 +217,47 @@ def rank_structural(
         tag_jacc = len(q_tags & r_tags) / max(1, len(q_tags | r_tags)) if (q_tags or r_tags) else 0.0
         r_skel = set(structural_skeleton(fp.get("alpha_normalized_type") or "").split())
         skel_jacc = len(q_skel & r_skel) / max(1, len(q_skel | r_skel)) if q_skel else 0.0
-        # Slight bonus for kernel_verified and matching kind.
-        ver_bonus = 0.1 if rec.get("kernel_verified") else 0.0
-        score = 3.0 * tag_jacc + 1.0 * skel_jacc + ver_bonus
+        score = 3.0 * tag_jacc + 1.0 * skel_jacc
         scores.append((score, idx))
     scores.sort(key=lambda x: (-x[0], x[1]))
-    return [idx for _, idx in scores]
+    return [(idx, sc) for sc, idx in scores]
 
 
-def rank_vector(q_vec: np.ndarray, corpus_mat: np.ndarray) -> list[int]:
+def rank_vector(q_vec: np.ndarray, corpus_mat: np.ndarray) -> list[tuple[int, float]]:
     if corpus_mat.shape[0] == 0:
         return []
     sims = corpus_mat @ q_vec
     order = np.argsort(-sims, kind="stable")
-    return [int(i) for i in order]
+    return [(int(i), float(sims[i])) for i in order]
 
 
-def rank_hybrid_rrf(ranked_lists: list[list[int]], n_docs: int, *, k: int = RRF_K) -> list[int]:
+def rank_hybrid_rrf_abstaining(
+    lane_outputs: list[tuple[list[tuple[int, float]], float, float]],
+    n_docs: int,
+    *,
+    k: int = RRF_K,
+) -> list[tuple[int, float]]:
+    """Abstaining RRF fusion: S(d|q) = sum_i w_i * 1[s_i > tau_i] / (k + rank_i).
+
+    Lanes with no items exceeding ``tau_i`` contribute 0 rather than noisy ranks.
+    """
     scores = np.zeros(n_docs, dtype=np.float64)
-    for ranking in ranked_lists:
-        for rank_pos, idx in enumerate(ranking[:200], start=1):
-            scores[idx] += 1.0 / (k + rank_pos)
+    for scored_ranking, tau, weight in lane_outputs:
+        admitted_rank = 0
+        for idx, sc in scored_ranking:
+            if sc <= tau:
+                continue
+            admitted_rank += 1
+            if admitted_rank > 200:
+                break
+            scores[idx] += weight / (k + admitted_rank)
     order = np.argsort(-scores, kind="stable")
-    return [int(i) for i in order]
+    return [(int(i), float(scores[i])) for i in order]
+
+
+def _matches_target(fqn: str, expected_target: str) -> bool:
+    """Exact FQN or exact dot-suffix match (no loose substring matching)."""
+    return fqn == expected_target or fqn.endswith("." + expected_target)
 
 
 def _evaluate_method(
@@ -245,30 +271,49 @@ def _evaluate_method(
 
     for q in questions:
         t0 = time.perf_counter()
-        ranking = rank_fn(q)
+        scored = rank_fn(q)
         elapsed_ms = (time.perf_counter() - t0) * 1000.0
         latencies_ms.append(elapsed_ms)
 
-        expected = set(q["expected_targets"])
-        top5 = ranking[:5]
-        top10 = ranking[:10]
-        top5_names = [records[i]["fqn"] for i in top5]
-        top10_names = [records[i]["fqn"] for i in top10]
+        expected_list = list(q["expected_targets"])
+        top5 = [idx for idx, _ in scored[:5]]
+        top10 = [idx for idx, _ in scored[:10]]
+        top5_fqns = [records[i]["fqn"] for i in top5]
+        top10_fqns = [records[i]["fqn"] for i in top10]
 
-        def _matches(fqn: str) -> bool:
-            return any(fqn == exp or fqn.endswith("." + exp) or exp in fqn for exp in expected)
+        def _matched_targets(fqns: list[str]) -> set[str]:
+            return {exp for exp in expected_list if any(_matches_target(fqn, exp) for fqn in fqns)}
 
-        hit5 = any(_matches(n) for n in top5_names)
-        hit10 = any(_matches(n) for n in top10_names)
+        matched5 = _matched_targets(top5_fqns)
+        matched10 = _matched_targets(top10_fqns)
+        hit5 = len(matched5) > 0
+        hit10 = len(matched10) > 0
+        recall5 = len(matched5) / max(1, len(expected_list))
+        recall10 = len(matched10) / max(1, len(expected_list))
+
         rr = 0.0
-        for pos, fqn in enumerate(top10_names, start=1):
-            if _matches(fqn):
+        for pos, fqn in enumerate(top10_fqns, start=1):
+            if any(_matches_target(fqn, exp) for exp in expected_list):
                 rr = 1.0 / pos
                 break
 
+        # Premise/hypothesis check ONLY on matched target records in top-10 (not unrelated docs).
         hyp_terms = [t.lower() for t in (q.get("expected_hypothesis_terms") or [])]
-        top10_text = "\n".join(records[i]["fingerprints"]["retrieval_text"] for i in top10).lower()
-        hyp_hit = all(ht in top10_text for ht in hyp_terms) if hyp_terms else True
+        matched_indices = [
+            i for i in top10 if any(_matches_target(records[i]["fqn"], exp) for exp in expected_list)
+        ]
+        if hyp_terms and matched_indices:
+            hyp_hit = any(
+                all(ht in records[i]["fingerprints"]["retrieval_text"].lower() for ht in hyp_terms)
+                for i in matched_indices
+            )
+        elif not hyp_terms and matched_indices:
+            hyp_hit = True
+        else:
+            hyp_hit = False
+
+        relevant_docs_in_top10 = len(matched_indices)
+        irrelevant_rate_10 = (len(top10) - relevant_docs_in_top10) / max(1, len(top10))
 
         packet_text = "\n---\n".join(records[i]["fingerprints"]["retrieval_text"] for i in top10)
         toks = estimate_tokens(packet_text)
@@ -281,11 +326,14 @@ def _evaluate_method(
                 "category": q["category"],
                 "hit_at_5": hit5,
                 "hit_at_10": hit10,
-                "reciprocal_rank": rr,
-                "hypothesis_hit": hyp_hit,
+                "multi_target_recall_at_5": round(recall5, 4),
+                "multi_target_recall_at_10": round(recall10, 4),
+                "reciprocal_rank": round(rr, 4),
+                "matched_target_hypothesis_hit_at_10": hyp_hit,
+                "irrelevant_rate_at_10": round(irrelevant_rate_10, 4),
                 "packet_estimated_tokens": toks,
                 "distinct_subjects_in_top10": len(subjects),
-                "top5_fqns": top5_names,
+                "top5_fqns": top5_fqns,
             }
         )
 
@@ -293,10 +341,15 @@ def _evaluate_method(
         n = max(1, len(subset))
         return {
             "count": len(subset),
-            "recall_at_5": round(sum(1 for r in subset if r["hit_at_5"]) / n, 4),
-            "recall_at_10": round(sum(1 for r in subset if r["hit_at_10"]) / n, 4),
-            "mrr": round(sum(r["reciprocal_rank"] for r in subset) / n, 4),
-            "hypothesis_recall_at_10": round(sum(1 for r in subset if r["hypothesis_hit"]) / n, 4),
+            "hit_at_5": round(sum(1 for r in subset if r["hit_at_5"]) / n, 4),
+            "hit_at_10": round(sum(1 for r in subset if r["hit_at_10"]) / n, 4),
+            "multi_target_recall_at_5": round(sum(r["multi_target_recall_at_5"] for r in subset) / n, 4),
+            "multi_target_recall_at_10": round(sum(r["multi_target_recall_at_10"] for r in subset) / n, 4),
+            "mrr_at_10": round(sum(r["reciprocal_rank"] for r in subset) / n, 4),
+            "matched_target_hypothesis_recall_at_10": round(
+                sum(1 for r in subset if r["matched_target_hypothesis_hit_at_10"]) / n, 4
+            ),
+            "mean_irrelevant_rate_at_10": round(sum(r["irrelevant_rate_at_10"] for r in subset) / n, 4),
             "mean_packet_estimated_tokens": round(sum(r["packet_estimated_tokens"] for r in subset) / n, 1),
             "mean_distinct_subjects_top10": round(sum(r["distinct_subjects_in_top10"] for r in subset) / n, 2),
         }
@@ -324,7 +377,7 @@ def _evaluate_method(
 def run_benchmark(
     *,
     corpus_path: Path = CORPUS_PATH,
-    cache_path: Path = CACHE_PATH,
+    shards_dir: Path = SHARDS_DIR,
     dag_path: Path = DAG_PATH,
     questions_path: Path = DEFAULT_QUESTIONS,
     receipt_path: Path = DEFAULT_RECEIPT,
@@ -336,14 +389,12 @@ def run_benchmark(
     bm25 = _build_bm25_index(records)
     adj = _build_dep_graph(dag_path)
 
-    npz = np.load(cache_path, allow_pickle=False)
-    hash_to_vec = {str(h): v.astype(np.float32) for h, v in zip(npz["hashes"].tolist(), npz["vectors"])}
-    corpus_mat = np.stack([hash_to_vec[r["fingerprints"]["embedding_text_hash"]] for r in records])
+    vid_to_vec, _ = load_shard_cache(shards_dir)
+    corpus_mat = np.stack([vid_to_vec[r["fingerprints"]["vector_id"]] for r in records])
     norms = np.linalg.norm(corpus_mat, axis=1, keepdims=True)
     norms[norms == 0] = 1.0
     corpus_mat = corpus_mat / norms
 
-    # Pre-embed frozen questions in one bounded local batch.
     q_texts = [q["query"] for q in questions]
     q_vecs_raw, _ = embed_texts_with_provider(
         q_texts,
@@ -365,13 +416,21 @@ def run_benchmark(
         ("C_structural_fingerprint", lambda q: rank_structural(q["query"], records, q.get("structural_tags"))),
         ("D_vector_bge_small", lambda q: rank_vector(q_vecs[q["id"]], corpus_mat)),
         (
-            "E_hybrid_rrf",
-            lambda q: rank_hybrid_rrf(
+            "E_hybrid_rrf_abstaining",
+            lambda q: rank_hybrid_rrf_abstaining(
                 [
-                    rank_lexical(q["query"], records, bm25),
-                    rank_dependency(q["query"], records, bm25, adj, q.get("seed_fqns")),
-                    rank_structural(q["query"], records, q.get("structural_tags")),
-                    rank_vector(q_vecs[q["id"]], corpus_mat),
+                    (rank_lexical(q["query"], records, bm25), ABSTENTION_THRESHOLDS["lexical"], 1.0),
+                    (
+                        rank_dependency(q["query"], records, bm25, adj, q.get("seed_fqns")),
+                        ABSTENTION_THRESHOLDS["dependency"],
+                        1.0,
+                    ),
+                    (
+                        rank_structural(q["query"], records, q.get("structural_tags")),
+                        ABSTENTION_THRESHOLDS["structural"],
+                        0.5,
+                    ),
+                    (rank_vector(q_vecs[q["id"]], corpus_mat), ABSTENTION_THRESHOLDS["vector"], 1.0),
                 ],
                 n_docs,
             ),
@@ -384,7 +443,7 @@ def run_benchmark(
     )
 
     receipt = {
-        "schema": "aleph_hybrid_benchmark_receipt/v1",
+        "schema": "aleph_hybrid_benchmark_receipt/v2",
         "authority_effect": "None",
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "questions_file": str(questions_path.relative_to(REPO_ROOT)).replace("\\", "/"),
@@ -392,23 +451,23 @@ def run_benchmark(
         "known_target_count": sum(1 for q in questions if q["split"] == "known_target"),
         "holdout_count": sum(1 for q in questions if q["split"] == "holdout"),
         "pilot_corpus_occurrences": len(records),
+        "abstention_thresholds": ABSTENTION_THRESHOLDS,
+        "matching_rule": "exact_or_dot_suffix_only",
         "embedding_throughput_vectors_per_sec": embed_receipt.get("throughput_vectors_per_sec"),
-        "embeddings_cache_bytes": embed_receipt.get("embeddings_cache_bytes"),
-        "downstream_verified_proofs_in_pilot": {
-            "observational_adequacy_theorems_verified": 10,
-            "partition_append_obstruction_theorems_verified": 9,
-            "note": "Downstream verified Lean proofs constructed using Aleph Obstruction + LLR discovery targets; automatic closed-loop proof search not yet automated.",
-        },
+        "embeddings_shards_total_bytes": embed_receipt.get("embeddings_shards_total_bytes"),
         "summary_comparison": [
             {
                 "method": r["method"],
-                "overall_recall_at_5": r["overall"]["recall_at_5"],
-                "overall_recall_at_10": r["overall"]["recall_at_10"],
-                "overall_mrr": r["overall"]["mrr"],
-                "holdout_recall_at_5": r["holdout"]["recall_at_5"],
-                "holdout_recall_at_10": r["holdout"]["recall_at_10"],
-                "holdout_mrr": r["holdout"]["mrr"],
-                "hypothesis_recall_at_10": r["overall"]["hypothesis_recall_at_10"],
+                "overall_hit_at_5": r["overall"]["hit_at_5"],
+                "overall_hit_at_10": r["overall"]["hit_at_10"],
+                "overall_multi_target_recall_at_10": r["overall"]["multi_target_recall_at_10"],
+                "overall_mrr_at_10": r["overall"]["mrr_at_10"],
+                "holdout_hit_at_5": r["holdout"]["hit_at_5"],
+                "holdout_hit_at_10": r["holdout"]["hit_at_10"],
+                "holdout_multi_target_recall_at_10": r["holdout"]["multi_target_recall_at_10"],
+                "holdout_mrr_at_10": r["holdout"]["mrr_at_10"],
+                "matched_target_hypothesis_recall_at_10": r["overall"]["matched_target_hypothesis_recall_at_10"],
+                "mean_irrelevant_rate_at_10": r["overall"]["mean_irrelevant_rate_at_10"],
                 "mean_packet_estimated_tokens": r["overall"]["mean_packet_estimated_tokens"],
                 "median_latency_ms": r["median_latency_ms"],
             }
@@ -423,7 +482,7 @@ def run_benchmark(
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Run hybrid retrieval benchmark over pilot corpus")
+    parser = argparse.ArgumentParser(description="Run abstaining hybrid retrieval benchmark")
     parser.add_argument("--questions", default=str(DEFAULT_QUESTIONS))
     parser.add_argument("--receipt", default=str(DEFAULT_RECEIPT))
     args = parser.parse_args(argv)

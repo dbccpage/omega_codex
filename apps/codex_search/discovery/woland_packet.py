@@ -2,7 +2,9 @@
 
 Each worker packet targets 1,000-2,000 estimated tokens (using ``estimate_tokens``
 from ``apps.codex_search.atlas.domain.models.identifiers``) and enforces that
-Woland never self-promotes conjectures without a Lean/Rust verifier receipt.
+Woland never self-promotes conjectures or manufactures verification receipts:
+``record_verifier_outcome`` accepts only a host-executed ``VerificationReceipt``
+validated by ``verify_receipt_binding``.
 """
 
 from __future__ import annotations
@@ -13,6 +15,7 @@ from pathlib import Path
 from typing import Any
 
 from apps.codex_search.atlas.domain.models.identifiers import estimate_tokens
+from apps.codex_search.discovery.host_verifier import verify_receipt_binding
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 OUTCOME_LOG_DEFAULT = REPO_ROOT / "apps" / "codex_search" / "state" / "woland_verifier_outcomes.jsonl"
@@ -57,7 +60,6 @@ def build_worker_packet(
     def _tokens() -> int:
         return estimate_tokens(json.dumps(packet, ensure_ascii=False))
 
-    # Trim lower-priority candidate lists cleanly if over budget, recording omissions.
     trim_order = [
         "relevant_paper_passages",
         "candidate_donor_declarations",
@@ -85,31 +87,50 @@ def build_worker_packet(
 
 def record_verifier_outcome(
     *,
-    goal_id: str,
-    verifier_command: str,
-    exit_code: int,
+    receipt: dict[str, Any],
     used_premises: list[str],
     failed_attempts: list[str],
-    axioms_observed: list[str],
+    expected_goal_id: str | None = None,
+    expected_artifact_hash: str | None = None,
     log_path: Path = OUTCOME_LOG_DEFAULT,
 ) -> dict[str, Any]:
-    """Record a verifier-bound Woland outcome without self-promotion."""
-    if exit_code == 0 and "sorryAx" not in axioms_observed:
-        disposition = "VERIFIED_BY_HOST"
-    else:
-        disposition = "FAILED_OBLIGATION"
+    """Record a host-verified Woland outcome bound to a cryptographic VerificationReceipt.
+
+    Refuses with ``ValueError`` if ``receipt`` is not a genuine host receipt
+    (or was tampered with) so workers cannot assert exit codes or axioms directly.
+    """
+    if not isinstance(receipt, dict) or receipt.get("issued_by") != "host_lean_verifier":
+        raise ValueError("Refused: outcome must be bound to a receipt issued by host_lean_verifier.")
+    if "receipt_id" not in receipt or "proof_artifact_hash" not in receipt:
+        raise ValueError("Refused: receipt missing receipt_id or proof_artifact_hash.")
+
+    bound_valid = verify_receipt_binding(
+        receipt,
+        expected_goal_id=expected_goal_id,
+        expected_artifact_hash=expected_artifact_hash,
+    )
+    # Distinguish tampered receipts from genuine host REJECTED receipts.
+    if not bound_valid and receipt.get("verification_disposition") == "VERIFIED_BY_HOST":
+        raise ValueError("Refused: receipt failed cryptographic binding verification.")
+
+    disposition = "VERIFIED_BY_HOST" if bound_valid else "FAILED_OBLIGATION"
 
     entry = {
-        "schema": "woland_verifier_outcome/v1",
+        "schema": "woland_verifier_outcome/v2",
         "recorded_at_utc": datetime.now(timezone.utc).isoformat(),
-        "goal_id": goal_id,
-        "verifier_command": verifier_command,
-        "exit_code": int(exit_code),
+        "goal_id": receipt["goal_id"],
+        "receipt_id": receipt["receipt_id"],
+        "proof_artifact_hash": receipt["proof_artifact_hash"],
+        "repository_revision": receipt["repository_revision"],
+        "source_blob_hash": receipt["source_blob_hash"],
+        "actual_verifier_command": receipt["actual_verifier_command"],
+        "actual_exit_code": receipt["actual_exit_code"],
         "disposition": disposition,
         "self_promotion_blocked": True,
         "used_premises": list(used_premises),
         "failed_attempts": list(failed_attempts),
-        "axioms_observed": list(axioms_observed),
+        "axioms_observed": list(receipt.get("transitive_axioms") or []),
+        "elaborated_theorem_identities": list(receipt.get("elaborated_theorem_identities") or []),
     }
     log_path = log_path.resolve()
     log_path.parent.mkdir(parents=True, exist_ok=True)

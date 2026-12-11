@@ -6,21 +6,22 @@
 
 From `receipts/lean_inventory_receipt.json` and `receipts/embedding_pilot_receipt.json`:
 
-- **Tracked Lean estate:** `191,767` files (`191,762` distinct SHA-256 hashes), `4,100,629` source-parsed declarations across:
-  - `fm/lean/Aleph`: `711` files, `23,420` declarations
+- **Tracked Lean estate (at immutable revision `997ce931de`):** `191,769` files (`191,764` distinct SHA-256 hashes, `0` blob-byte mismatches), `4,100,669` source-parsed declarations across:
+  - `fm/lean/Aleph`: `713` files, `23,460` declarations
   - `fm/lean/Sciences`: `166` files, `5,918` declarations
   - `fm/lean/Math`: `190,890` files, `4,071,291` declarations
-- **Pilot embedding performance (`BAAI/bge-small-en-v1.5`, 384-d, CPU FastEmbed):**
-  - Cold pass (`1,072` vectors): `162.4 s` (`6.6 vecs/s`)
-  - Warm incremental batch (`39` new PR #1254 vectors + `1,072` cache hits): `3.51 s` (`11.11 vecs/s`)
-  - Compressed `.npz` cache footprint: `1,595,023` bytes for `1,111` vectors (`~1,436 bytes/vec`); raw PostgreSQL `halfvec(384)` payload is `768 bytes/vec` plus HNSW index overhead.
+- **Pilot embedding performance (`BAAI/bge-small-en-v1.5`, 384-d, CPU FastEmbed, append-only `.npz` shards):**
+  - `1,157` occurrences (`1,157` model/preprocessing/text-bound `vector_id`s across `19` append-only shards): `141.18 s` (`~8.2 vecs/s` on CPU).
+  - Append-only shards eliminate the $O(N^2 / B)$ full-cache rewrite bottleneck; PostgreSQL `math.*` tables remain the target durable store once `postgresql-x64-19` is running.
 
 ## 2. Benchmark Justification Before Scaling
 
-From `receipts/hybrid_benchmark_receipt.json` (`16` frozen questions: `8` `known_target`, `8` `holdout`):
+From `receipts/hybrid_benchmark_receipt.json` (`16` frozen questions: `8` `known_target`, `8` `holdout`, strict exact/dot-suffix matching, matched-target hypothesis recall):
 
-- `D_vector_bge_small` achieved the highest overall Recall@5 (`0.875` vs `0.8125` for `A_lexical`) and outperformed `A_lexical` on the holdout split (`0.75` vs `0.625` Recall@5, `0.5833` vs `0.5429` MRR, and `0.9375` vs `0.875` hypothesis recall@10).
-- `E_hybrid_rrf` with equal weights across all four lanes scored `0.75` Recall@5 and `0.8125` Recall@10 because `B_dependency_neighborhood` (`0.375`) and `C_structural_fingerprint` (`0.4375`) diluted lexical + vector ranks when holdout queries lacked explicit seed FQNs. Weighted or conditional RRF (using B/C when seeds/tags are explicit) should be evaluated on a separate second holdout set before adjusting weights.
+- `D_vector_bge_small`: overall Hit@5 `0.8125`, Hit@10 `0.8125`, multi-target Recall@10 `0.6146`; holdout Hit@5 `0.625`, MRR@10 `0.375`, matched-target hypothesis Recall@10 `0.75`.
+- `A_lexical`: overall Hit@5 `0.75`, Hit@10 `0.8125`, multi-target Recall@10 `0.5833`; holdout Hit@5 `0.50`, MRR@10 `0.3616`, matched-target hypothesis Recall@10 `0.75`.
+- `E_hybrid_rrf_abstaining` (with lane abstention thresholds): overall Hit@5 `0.75`, Hit@10 `0.8125`, holdout Hit@5 `0.625` (matching vector and beating lexical's `0.50`), MRR@10 `0.3063`, matched-target hypothesis Recall@10 `0.75`.
+- Next retrieval science step: build an independent second evaluation set and measure downstream verified proof completion before scaling beyond Tier 1.
 
 ## 3. Tiered Resumable Queue
 
@@ -37,3 +38,4 @@ Full-estate embedding (`4,071,291` Math declarations) at `6.6 vecs/s` on single-
 
 - Do **not** alter or re-embed existing `omega_library` literature works (`work.kind IN ('paper', 'lean', 'derivation')`).
 - Keep `apps/codex_search/state/pilot_embeddings_cache.npz` and `lean_source_inventory.jsonl.gz` in local gitignored state until a schema additive migration for declaration-level `omega_library` rows (carrying Git revision, `declaration_identity`, and `embedding_text_hash`) is explicitly approved and tested against live `postgresql-x64-19`.
+

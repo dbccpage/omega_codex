@@ -1,9 +1,13 @@
 {
-  "schema": "aleph_lean_source_inventory_receipt/v1",
+  "schema": "aleph_lean_source_inventory_receipt/v2",
   "authority_effect": "None",
-  "generated_at_utc": "2026-12-11T18:35:49.040555+00:00",
+  "generated_at_utc": "2026-12-11T19:59:39.975114+00:00",
   "repo": "omega_codex",
-  "git_revision": "409c0936f06b174e10f0f8d6d0060e7fbccbe924",
+  "git_revision": "997ce931de1db823f76ac73c91e00a14f98778b1",
+  "provenance_mode": "immutable_git_revision",
+  "source_manifest_sha256": "b1abd10c1e2224ee4fc17261dc5e0067f78b23655cf755c34dd0f263cf783d22",
+  "blob_byte_mismatches_count": 0,
+  "blob_byte_mismatches_sample": [],
   "target_specs": [
     "fm/lean/Aleph.lean",
     "fm/lean/Aleph",
@@ -11,10 +15,10 @@
     "fm/lean/Sciences"
   ],
   "inventory_jsonl_gz": "apps/codex_search/state/lean_source_inventory.jsonl.gz",
-  "elapsed_seconds": 6.91,
-  "workers": 1,
-  "total_files": 191767,
-  "distinct_sha256": 191762,
+  "elapsed_seconds": 167.49,
+  "workers": 10,
+  "total_files": 191769,
+  "distinct_sha256": 191764,
   "exact_duplicate_groups_count": 2,
   "exact_duplicate_extra_occurrences": 5,
   "top_exact_duplicate_groups": [
@@ -38,15 +42,15 @@
       ]
     }
   ],
-  "total_bytes": 2015164427,
-  "total_declarations": 4100629,
+  "total_bytes": 2015176497,
+  "total_declarations": 4100669,
   "by_package": {
     "Aleph": {
-      "files": 711,
-      "declarations": 23420,
-      "bytes": 10115537,
+      "files": 713,
+      "declarations": 23460,
+      "bytes": 10127607,
       "olean_present": 1,
-      "source_parsed": 710
+      "source_parsed": 712
     },
     "Math": {
       "files": 190890,
@@ -64,23 +68,23 @@
     }
   },
   "by_toolchain": {
-    "leanprover/lean4:v4.33.0": 877,
+    "leanprover/lean4:v4.33.0": 879,
     "leanprover/lean4:v4.34.1": 190890
   },
   "by_declaration_kind": {
     "abbrev": 49914,
     "class": 89,
-    "def": 1413016,
+    "def": 1413029,
     "inductive": 4583,
     "instance": 25420,
     "opaque": 1930,
-    "structure": 17570,
-    "theorem": 2588107
+    "structure": 17571,
+    "theorem": 2588133
   },
   "import_resolution": {
     "tracked_source": 399087,
     "toolchain_root": 504,
     "unresolved_external": 115713
   },
-  "note": "Exact duplicates share SHA-256 bytes across distinct tracked paths and are retained as separate source occurrences; no declarations were merged or deleted."
+  "note": "Immutable git revision mode reads bytes directly from git cat-file --batch at the pinned tree so revision, git_blob, and SHA-256 cannot disagree. Exact duplicates remain separate occurrences."
 }

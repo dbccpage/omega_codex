@@ -1,9 +1,10 @@
 {
-  "schema": "aleph_declaration_extraction_receipt/v1",
+  "schema": "aleph_declaration_extraction_receipt/v2",
   "authority_effect": "None",
-  "generated_at_utc": "2026-12-11T18:38:09.470831+00:00",
-  "git_revision": "409c0936f06b174e10f0f8d6d0060e7fbccbe924",
-  "elapsed_seconds": 75.14,
+  "generated_at_utc": "2026-12-11T20:00:37.948156+00:00",
+  "git_revision": "997ce931de1db823f76ac73c91e00a14f98778b1",
+  "dependency_environment_hash": "5fb70d0bd903c364df54122c34ed4db2886efd9ebe593e044225857abc201ae5",
+  "elapsed_seconds": 46.29,
   "compiled_olean_modules_probed": [
     "Aleph.«000_000_Mark»",
     "Aleph.«000_010_Relation»",
@@ -32,31 +33,32 @@
     "Aleph.ANA001.«013.Counting»"
   ],
   "elaborated_records": 555,
-  "elaborated_kernel_verified_no_sorry": 555,
+  "elaborated_axiom_audit_passed": 555,
   "elaborated_warnings_count": 0,
   "elaborated_warnings_sample": [],
-  "source_parsed_aleph_records": 23420,
+  "source_parsed_aleph_records": 23492,
+  "source_to_elaborated_correspondences": 79,
   "declaration_owners_rows": 1757,
-  "total_pilot_records": 23975,
-  "by_extraction_mode": {
-    "elaborated": 555,
-    "source_parsed": 23420
+  "total_pilot_records": 24047,
+  "by_extraction_method": {
+    "lean_environment": 555,
+    "source_parser": 23492
   },
   "by_kind": {
     "abbrev": 278,
     "class": 4,
     "constructor": 35,
-    "def": 8008,
+    "def": 8026,
     "inductive": 636,
     "instance": 116,
     "recursor": 24,
-    "structure": 800,
-    "theorem": 14074
+    "structure": 801,
+    "theorem": 14127
   },
   "transitive_axioms_observed_in_elaborated": {
     "Quot.sound": 12,
     "propext": 44
   },
   "output_jsonl": "apps/codex_search/state/aleph_declarations_pilot.jsonl",
-  "note": "Elaborated records come from prebuilt .olean closures; source_parsed records explicitly carry kernel_verified=false and must not be treated as kernel-checked."
+  "note": "Independent typed fields separate extraction_method, elaboration_status, axiom_audit_status, source_binding_status, verification_receipt_id, and admission_status. Source-parsed records stay candidate/unknown."
 }

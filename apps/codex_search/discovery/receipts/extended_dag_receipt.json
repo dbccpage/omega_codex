@@ -1,15 +1,16 @@
 {
-  "schema": "aleph_extended_dag_receipt/v1",
+  "schema": "aleph_extended_dag_receipt/v2",
   "authority_effect": "None",
-  "generated_at_utc": "2026-12-11T18:45:23.635512+00:00",
-  "git_revision": "409c0936f06b174e10f0f8d6d0060e7fbccbe924",
-  "elapsed_seconds": 3.03,
+  "generated_at_utc": "2026-12-11T20:00:41.432172+00:00",
+  "git_revision": "997ce931de1db823f76ac73c91e00a14f98778b1",
+  "elapsed_seconds": 3.26,
   "preserved_education_dag": {
     "path": "fm/lean/Aleph/Education/aleph_dag.json",
     "total_files": 636,
     "total_theorems": 12514
   },
-  "declaration_nodes": 23975,
+  "declaration_nodes": 24047,
+  "distinct_fqn_correspondences": 23927,
   "total_edges": 2629,
   "edges_by_kind": {
     "CERTIFIES": 1,
@@ -135,13 +136,31 @@
       "required_check": "Checked Lean equivalence/transport proof preserving declared Terms."
     }
   ],
-  "edges_per_graph_view": {
-    "compilation": 1161,
-    "declarations": 2615,
-    "mathematics": 1466,
-    "ir_contracts": 8,
-    "research_obligations": 7,
-    "scientific_interpretations": 5
+  "graph_views_summary": {
+    "compilation": {
+      "edges": 1161,
+      "acyclic_required": true
+    },
+    "declarations": {
+      "edges": 2615,
+      "acyclic_required": true
+    },
+    "mathematics": {
+      "edges": 1466,
+      "acyclic_required": false
+    },
+    "ir_contracts": {
+      "edges": 8,
+      "acyclic_required": false
+    },
+    "research_obligations": {
+      "edges": 7,
+      "acyclic_required": false
+    },
+    "scientific_interpretations": {
+      "edges": 5,
+      "acyclic_required": false
+    }
   },
   "output_dag_json": "apps/codex_search/state/aleph_declaration_dag_v1.json"
 }

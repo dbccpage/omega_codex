@@ -1,9 +1,15 @@
 """Deterministic source inventory for tracked Lean files under fm/lean/{Aleph,Math,Sciences}.
 
-Enumerates files strictly via ``git ls-files -s`` (never recursive worktree or
-``.lake`` walks), computes exact SHA-256, Git blob IDs, module names, imports,
-namespaces, declaration spans, license provenance, and verification status.
-Distinguishes exact byte duplicates from distinct source occurrences without
+Supports two explicitly labeled provenance modes:
+1. ``immutable_git_revision`` (default, ``--revision HEAD``): enumerates files via
+   ``git ls-tree -r --full-tree <revision>`` and reads exact bytes from immutable
+   Git blobs via ``git cat-file --batch``. Revision, blob hash, and SHA-256 are
+   bound to the same immutable tree.
+2. ``development_worktree`` (``--worktree``): reads working-tree files on disk
+   alongside ``git ls-files -s`` and explicitly computes ``worktree_matches_index``
+   by comparing ``sha1(b"blob <len>\\0" + bytes)`` against the index blob hash.
+
+Distinguishes exact SHA-256 duplicates from distinct source occurrences without
 deleting or merging any declaration. Zero LLM calls.
 """
 
@@ -46,9 +52,9 @@ TARGET_SPECS = [
 NAMESPACE_RE = re.compile(r"^\s*namespace\s+([A-Za-z_«][^\s]*)\s*$")
 
 
-def _git_head(root: Path = REPO_ROOT) -> str:
+def _resolve_revision(rev: str, root: Path = REPO_ROOT) -> str:
     proc = subprocess.run(
-        ["git", "rev-parse", "HEAD"],
+        ["git", "rev-parse", f"{rev}^{{commit}}"],
         cwd=root,
         capture_output=True,
         text=True,
@@ -119,12 +125,23 @@ def _extract_namespaces(blanked: str) -> list[str]:
     return found
 
 
-def _parse_single_file(item: tuple[str, str, str, str, str | None]) -> dict[str, Any]:
-    """Worker-safe deterministic Lean source parser."""
-    rel_path, git_blob, package, toolchain, olean_rel = item
-    abs_path = REPO_ROOT / rel_path
-    raw_bytes = abs_path.read_bytes()
+def _git_blob_sha1(raw_bytes: bytes) -> str:
+    header = f"blob {len(raw_bytes)}\0".encode("ascii")
+    return hashlib.sha1(header + raw_bytes).hexdigest()
+
+
+def _parse_bytes_record(
+    rel_path: str,
+    git_blob: str,
+    package: str,
+    toolchain: str,
+    olean_rel: str | None,
+    raw_bytes: bytes,
+    *,
+    provenance_mode: str,
+) -> dict[str, Any]:
     sha256 = hashlib.sha256(raw_bytes).hexdigest()
+    computed_blob = _git_blob_sha1(raw_bytes)
     text = raw_bytes.decode("utf-8", errors="replace")
     lines = text.splitlines()
     total_lines = len(lines)
@@ -142,6 +159,9 @@ def _parse_single_file(item: tuple[str, str, str, str, str | None]) -> dict[str,
     return {
         "path": rel_path,
         "git_blob": git_blob,
+        "computed_git_blob": computed_blob,
+        "bytes_match_git_blob": computed_blob == git_blob,
+        "provenance_mode": provenance_mode,
         "sha256": sha256,
         "owning_package": package,
         "toolchain": toolchain,
@@ -166,8 +186,64 @@ def _parse_single_file(item: tuple[str, str, str, str, str | None]) -> dict[str,
     }
 
 
+def _parse_git_batch(chunk: list[tuple[str, str, str, str, str | None]]) -> list[dict[str, Any]]:
+    """Worker: read exact Git object bytes via ``git cat-file --batch`` in bounded sub-batches."""
+    if not chunk:
+        return []
+    results: list[dict[str, Any]] = []
+    for start in range(0, len(chunk), 400):
+        sub = chunk[start : start + 400]
+        query = "".join(f"{blob}\n" for _, blob, _, _, _ in sub).encode("ascii")
+        proc = subprocess.run(
+            ["git", "cat-file", "--batch"],
+            cwd=REPO_ROOT,
+            input=query,
+            capture_output=True,
+            check=True,
+        )
+        buf = proc.stdout
+        pos = 0
+        for rel_path, git_blob, package, toolchain, olean_rel in sub:
+            nl = buf.find(b"\n", pos)
+            if nl < 0:
+                raise RuntimeError(f"Unexpected EOF from git cat-file --batch at {rel_path}")
+            hdr_line = buf[pos:nl].decode("utf-8", errors="replace").strip()
+            pos = nl + 1
+            parts = hdr_line.split()
+            if len(parts) < 3 or parts[1] != "blob":
+                raise RuntimeError(f"git cat-file --batch failed for {rel_path} ({git_blob}): {hdr_line!r}")
+            size = int(parts[2])
+            raw_bytes = buf[pos : pos + size]
+            pos += size + 1  # skip trailing LF
+            results.append(
+                _parse_bytes_record(
+                    rel_path,
+                    git_blob,
+                    package,
+                    toolchain,
+                    olean_rel,
+                    raw_bytes,
+                    provenance_mode="immutable_git_revision",
+                )
+            )
+    return results
+
+
+def _parse_worktree_file(item: tuple[str, str, str, str, str | None]) -> dict[str, Any]:
+    rel_path, git_blob, package, toolchain, olean_rel = item
+    raw_bytes = (REPO_ROOT / rel_path).read_bytes()
+    return _parse_bytes_record(
+        rel_path,
+        git_blob,
+        package,
+        toolchain,
+        olean_rel,
+        raw_bytes,
+        provenance_mode="development_worktree",
+    )
+
+
 def _collect_olean_map() -> dict[str, str]:
-    """Map module names to existing .olean relative paths without walking unrelated trees."""
     oleans: dict[str, str] = {}
     for base in (FM_LEAN / ".lake" / "build" / "lib" / "lean", FM_LEAN / "Math" / ".lake" / "build" / "lib" / "lean"):
         if not base.is_dir():
@@ -179,9 +255,32 @@ def _collect_olean_map() -> dict[str, str]:
     return oleans
 
 
-def _tracked_lean_items(root: Path = REPO_ROOT) -> list[tuple[str, str]]:
+def _tracked_items_from_tree(revision: str, specs: list[str], root: Path = REPO_ROOT) -> list[tuple[str, str]]:
     proc = subprocess.run(
-        ["git", "ls-files", "-s", "--", *TARGET_SPECS],
+        ["git", "ls-tree", "-r", "--full-tree", revision, "--", *specs],
+        cwd=root,
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        check=True,
+    )
+    items: list[tuple[str, str]] = []
+    for line in proc.stdout.splitlines():
+        if not line:
+            continue
+        meta, path = line.split("\t", 1)
+        if not path.endswith(".lean"):
+            continue
+        parts = meta.split()
+        # <mode> <type> <sha>
+        git_blob = parts[2] if len(parts) >= 3 else ""
+        items.append((path.replace("\\", "/"), git_blob))
+    return items
+
+
+def _tracked_items_from_index(specs: list[str], root: Path = REPO_ROOT) -> list[tuple[str, str]]:
+    proc = subprocess.run(
+        ["git", "ls-files", "-s", "--", *specs],
         cwd=root,
         capture_output=True,
         text=True,
@@ -205,17 +304,26 @@ def build_inventory(
     *,
     out_jsonl: Path = DEFAULT_JSONL,
     receipt_path: Path = DEFAULT_RECEIPT,
+    revision_ref: str = "HEAD",
+    worktree_mode: bool = False,
+    specs: list[str] | None = None,
     max_workers: int | None = None,
 ) -> dict[str, Any]:
     t0 = time.perf_counter()
-    revision = _git_head()
+    target_specs = specs or list(TARGET_SPECS)
+    revision = _resolve_revision(revision_ref)
+    provenance_mode = "development_worktree" if worktree_mode else "immutable_git_revision"
+
     root_tc = _read_toolchain(FM_LEAN / "lean-toolchain")
     math_tc = _read_toolchain(FM_LEAN / "Math" / "lean-toolchain")
     olean_map = _collect_olean_map()
     license_notices = _load_license_notices()
-    tracked = _tracked_lean_items()
+    tracked = (
+        _tracked_items_from_index(target_specs)
+        if worktree_mode
+        else _tracked_items_from_tree(revision, target_specs)
+    )
 
-    # Build module -> tracked path map first so every import can resolve to a source identity.
     module_to_paths: dict[str, list[str]] = collections.defaultdict(list)
     work_items: list[tuple[str, str, str, str, str | None]] = []
     for rel_path, git_blob in tracked:
@@ -227,8 +335,8 @@ def build_inventory(
 
     out_jsonl = out_jsonl.resolve()
     receipt_path = receipt_path.resolve()
-    workers = max_workers or min(12, max(2, (os.cpu_count() or 4)))
     out_jsonl.parent.mkdir(parents=True, exist_ok=True)
+    workers = max_workers or min(10, max(2, (os.cpu_count() or 4)))
 
     by_pkg: dict[str, dict[str, int]] = collections.defaultdict(
         lambda: {"files": 0, "declarations": 0, "bytes": 0, "olean_present": 0, "source_parsed": 0}
@@ -236,58 +344,75 @@ def build_inventory(
     by_toolchain: dict[str, int] = collections.Counter()
     by_decl_kind: dict[str, int] = collections.Counter()
     sha_to_paths: dict[str, list[str]] = collections.defaultdict(list)
+    manifest_entries: list[str] = []
     resolved_imports = 0
     toolchain_imports = 0
     unresolved_imports = 0
     total_decls = 0
     total_bytes = 0
+    dirty_mismatch_files: list[str] = []
 
-    with (
-        gzip.open(out_jsonl, "wt", encoding="utf-8") as gz_out,
-        concurrent.futures.ProcessPoolExecutor(max_workers=workers) as pool,
-    ):
-        for rec in pool.map(_parse_single_file, work_items, chunksize=500):
-            rel_path = rec["path"]
-            pkg = rec["owning_package"]
-            resolved: list[dict[str, Any]] = []
-            for imp in rec["imports"]:
-                root_seg = imp.split(".", 1)[0]
-                if imp in module_to_paths:
-                    resolved.append({"module": imp, "kind": "tracked_source", "paths": module_to_paths[imp]})
-                    resolved_imports += 1
-                elif root_seg in TOOLCHAIN_ROOTS:
-                    resolved.append({"module": imp, "kind": "toolchain_root", "paths": []})
-                    toolchain_imports += 1
-                else:
-                    resolved.append({"module": imp, "kind": "unresolved_external", "paths": []})
-                    unresolved_imports += 1
+    if worktree_mode:
+        with concurrent.futures.ProcessPoolExecutor(max_workers=workers) as pool:
+            records_iter = pool.map(_parse_worktree_file, work_items, chunksize=500)
+            parsed_batches = [list(records_iter)]
+    else:
+        chunk_size = max(1, (len(work_items) + workers * 2 - 1) // (workers * 2))
+        chunks = [work_items[i : i + chunk_size] for i in range(0, len(work_items), chunk_size)]
+        with concurrent.futures.ProcessPoolExecutor(max_workers=workers) as pool:
+            parsed_batches = list(pool.map(_parse_git_batch, chunks))
 
-            pkg_license = "Apache-2.0 (OAI math intake)" if pkg == "Math" else "omega_codex repository"
-            file_notices = license_notices.get(rel_path, [])
-            full_rec = {
-                "repo": "omega_codex",
-                "revision": revision,
-                **rec,
-                "resolved_source_identities": resolved,
-                "license_provenance": {
-                    "package_default": pkg_license,
-                    "source_notices": file_notices,
-                },
-            }
-            gz_out.write(json.dumps(full_rec, ensure_ascii=False) + "\n")
+    with gzip.open(out_jsonl, "wt", encoding="utf-8") as gz_out:
+        for batch in parsed_batches:
+            for rec in batch:
+                rel_path = rec["path"]
+                pkg = rec["owning_package"]
+                if not rec["bytes_match_git_blob"]:
+                    dirty_mismatch_files.append(rel_path)
+                manifest_entries.append(f"{rel_path}\t{rec['git_blob']}\t{rec['sha256']}")
 
-            decls = rec["declarations"]
-            n_decls = len(decls)
-            total_decls += n_decls
-            total_bytes += rec["byte_size"]
-            by_pkg[pkg]["files"] += 1
-            by_pkg[pkg]["declarations"] += n_decls
-            by_pkg[pkg]["bytes"] += rec["byte_size"]
-            by_pkg[pkg][rec["verification_status"]] += 1
-            by_toolchain[rec["toolchain"]] += 1
-            for d in decls:
-                by_decl_kind[d["kind"]] += 1
-            sha_to_paths[rec["sha256"]].append(rel_path)
+                resolved: list[dict[str, Any]] = []
+                for imp in rec["imports"]:
+                    root_seg = imp.split(".", 1)[0]
+                    if imp in module_to_paths:
+                        resolved.append({"module": imp, "kind": "tracked_source", "paths": module_to_paths[imp]})
+                        resolved_imports += 1
+                    elif root_seg in TOOLCHAIN_ROOTS:
+                        resolved.append({"module": imp, "kind": "toolchain_root", "paths": []})
+                        toolchain_imports += 1
+                    else:
+                        resolved.append({"module": imp, "kind": "unresolved_external", "paths": []})
+                        unresolved_imports += 1
+
+                pkg_license = "Apache-2.0 (OAI math intake)" if pkg == "Math" else "omega_codex repository"
+                file_notices = license_notices.get(rel_path, [])
+                full_rec = {
+                    "repo": "omega_codex",
+                    "revision": revision,
+                    **rec,
+                    "resolved_source_identities": resolved,
+                    "license_provenance": {
+                        "package_default": pkg_license,
+                        "source_notices": file_notices,
+                    },
+                }
+                gz_out.write(json.dumps(full_rec, ensure_ascii=False) + "\n")
+
+                decls = rec["declarations"]
+                n_decls = len(decls)
+                total_decls += n_decls
+                total_bytes += rec["byte_size"]
+                by_pkg[pkg]["files"] += 1
+                by_pkg[pkg]["declarations"] += n_decls
+                by_pkg[pkg]["bytes"] += rec["byte_size"]
+                by_pkg[pkg][rec["verification_status"]] += 1
+                by_toolchain[rec["toolchain"]] += 1
+                for d in decls:
+                    by_decl_kind[d["kind"]] += 1
+                sha_to_paths[rec["sha256"]].append(rel_path)
+
+    manifest_entries.sort()
+    source_manifest_sha256 = hashlib.sha256("\n".join(manifest_entries).encode("utf-8")).hexdigest()
 
     dup_groups = [
         {"sha256": sha, "count": len(paths), "paths": paths[:10]}
@@ -298,12 +423,16 @@ def build_inventory(
     elapsed = round(time.perf_counter() - t0, 2)
 
     receipt = {
-        "schema": "aleph_lean_source_inventory_receipt/v1",
+        "schema": "aleph_lean_source_inventory_receipt/v2",
         "authority_effect": "None",
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "repo": "omega_codex",
         "git_revision": revision,
-        "target_specs": TARGET_SPECS,
+        "provenance_mode": provenance_mode,
+        "source_manifest_sha256": source_manifest_sha256,
+        "blob_byte_mismatches_count": len(dirty_mismatch_files),
+        "blob_byte_mismatches_sample": dirty_mismatch_files[:20],
+        "target_specs": target_specs,
         "inventory_jsonl_gz": str(out_jsonl.relative_to(REPO_ROOT)).replace("\\", "/"),
         "elapsed_seconds": elapsed,
         "workers": workers,
@@ -323,102 +452,9 @@ def build_inventory(
             "unresolved_external": unresolved_imports,
         },
         "note": (
-            "Exact duplicates share SHA-256 bytes across distinct tracked paths and are "
-            "retained as separate source occurrences; no declarations were merged or deleted."
-        ),
-    }
-    receipt_path.parent.mkdir(parents=True, exist_ok=True)
-    receipt_path.write_text(json.dumps(receipt, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
-    return receipt
-
-
-def receipt_from_jsonl(
-    *,
-    jsonl_path: Path = DEFAULT_JSONL,
-    receipt_path: Path = DEFAULT_RECEIPT,
-) -> dict[str, Any]:
-    """Build the deterministic summary receipt from an existing complete inventory JSONL.gz."""
-    t0 = time.perf_counter()
-    jsonl_path = jsonl_path.resolve()
-    receipt_path = receipt_path.resolve()
-    by_pkg: dict[str, dict[str, int]] = collections.defaultdict(
-        lambda: {"files": 0, "declarations": 0, "bytes": 0, "olean_present": 0, "source_parsed": 0}
-    )
-    by_toolchain: dict[str, int] = collections.Counter()
-    by_decl_kind: dict[str, int] = collections.Counter()
-    sha_to_paths: dict[str, list[str]] = collections.defaultdict(list)
-    resolved_imports = 0
-    toolchain_imports = 0
-    unresolved_imports = 0
-    total_decls = 0
-    total_bytes = 0
-    total_files = 0
-    revision = _git_head()
-
-    with gzip.open(jsonl_path, "rt", encoding="utf-8") as gz_in:
-        for line in gz_in:
-            if not line.strip():
-                continue
-            rec = json.loads(line)
-            total_files += 1
-            revision = rec.get("revision", revision)
-            pkg = rec["owning_package"]
-            decls = rec["declarations"]
-            n_decls = len(decls)
-            total_decls += n_decls
-            total_bytes += int(rec["byte_size"])
-            by_pkg[pkg]["files"] += 1
-            by_pkg[pkg]["declarations"] += n_decls
-            by_pkg[pkg]["bytes"] += int(rec["byte_size"])
-            by_pkg[pkg][rec["verification_status"]] += 1
-            by_toolchain[rec["toolchain"]] += 1
-            for d in decls:
-                by_decl_kind[d["kind"]] += 1
-            sha_to_paths[rec["sha256"]].append(rec["path"])
-            for imp in rec.get("resolved_source_identities", []):
-                kind = imp.get("kind")
-                if kind == "tracked_source":
-                    resolved_imports += 1
-                elif kind == "toolchain_root":
-                    toolchain_imports += 1
-                else:
-                    unresolved_imports += 1
-
-    dup_groups = [
-        {"sha256": sha, "count": len(paths), "paths": paths[:10]}
-        for sha, paths in sha_to_paths.items()
-        if len(paths) > 1
-    ]
-    dup_groups.sort(key=lambda g: (-g["count"], g["sha256"]))
-    elapsed = round(time.perf_counter() - t0, 2)
-    receipt = {
-        "schema": "aleph_lean_source_inventory_receipt/v1",
-        "authority_effect": "None",
-        "generated_at_utc": datetime.now(timezone.utc).isoformat(),
-        "repo": "omega_codex",
-        "git_revision": revision,
-        "target_specs": TARGET_SPECS,
-        "inventory_jsonl_gz": str(jsonl_path.relative_to(REPO_ROOT)).replace("\\", "/"),
-        "elapsed_seconds": elapsed,
-        "workers": 1,
-        "total_files": total_files,
-        "distinct_sha256": len(sha_to_paths),
-        "exact_duplicate_groups_count": len(dup_groups),
-        "exact_duplicate_extra_occurrences": sum(g["count"] - 1 for g in dup_groups),
-        "top_exact_duplicate_groups": dup_groups[:15],
-        "total_bytes": total_bytes,
-        "total_declarations": total_decls,
-        "by_package": dict(sorted(by_pkg.items())),
-        "by_toolchain": dict(sorted(by_toolchain.items())),
-        "by_declaration_kind": dict(sorted(by_decl_kind.items())),
-        "import_resolution": {
-            "tracked_source": resolved_imports,
-            "toolchain_root": toolchain_imports,
-            "unresolved_external": unresolved_imports,
-        },
-        "note": (
-            "Exact duplicates share SHA-256 bytes across distinct tracked paths and are "
-            "retained as separate source occurrences; no declarations were merged or deleted."
+            "Immutable git revision mode reads bytes directly from git cat-file --batch "
+            "at the pinned tree so revision, git_blob, and SHA-256 cannot disagree. "
+            "Exact duplicates remain separate occurrences."
         ),
     }
     receipt_path.parent.mkdir(parents=True, exist_ok=True)
@@ -430,28 +466,27 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Deterministic tracked Lean source inventory")
     parser.add_argument("--out-jsonl", default=str(DEFAULT_JSONL))
     parser.add_argument("--receipt", default=str(DEFAULT_RECEIPT))
+    parser.add_argument("--revision", default="HEAD")
+    parser.add_argument("--worktree", action="store_true")
     parser.add_argument("--workers", type=int, default=None)
-    parser.add_argument("--from-existing-jsonl", action="store_true")
     args = parser.parse_args(argv)
-    if args.from_existing_jsonl:
-        receipt = receipt_from_jsonl(
-            jsonl_path=Path(args.out_jsonl),
-            receipt_path=Path(args.receipt),
-        )
-    else:
-        receipt = build_inventory(
-            out_jsonl=Path(args.out_jsonl),
-            receipt_path=Path(args.receipt),
-            max_workers=args.workers,
-        )
+    receipt = build_inventory(
+        out_jsonl=Path(args.out_jsonl),
+        receipt_path=Path(args.receipt),
+        revision_ref=args.revision,
+        worktree_mode=args.worktree,
+        max_workers=args.workers,
+    )
     print(
         json.dumps(
             {
+                "provenance_mode": receipt["provenance_mode"],
+                "git_revision": receipt["git_revision"],
+                "source_manifest_sha256": receipt["source_manifest_sha256"],
+                "blob_byte_mismatches_count": receipt["blob_byte_mismatches_count"],
                 "total_files": receipt["total_files"],
-                "distinct_sha256": receipt["distinct_sha256"],
                 "total_declarations": receipt["total_declarations"],
                 "elapsed_seconds": receipt["elapsed_seconds"],
-                "by_package": receipt["by_package"],
             },
             indent=2,
         )
@@ -461,4 +496,3 @@ def main(argv: list[str] | None = None) -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-

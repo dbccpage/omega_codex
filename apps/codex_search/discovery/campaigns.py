@@ -16,6 +16,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from apps.codex_search.discovery.host_verifier import execute_host_lean_verifier
 from apps.codex_search.discovery.woland_packet import (
     build_worker_packet,
     record_verifier_outcome,
@@ -658,30 +659,65 @@ def build_sample_woland_packets() -> dict[str, Any]:
         ],
     )
 
-    # Record initial verifier-bound outcomes for both verified Discovery modules (idempotent sample).
-    outcome1 = record_verifier_outcome(
+    # Execute the real host Lean verifier on each target artifact and bind receipts.
+    receipt1 = execute_host_lean_verifier(
         goal_id="GOAL-OBS-ADEQ-001",
-        verifier_command="lake env lean Aleph/Discovery/ObservationalAdequacy.lean",
-        exit_code=0,
-        used_premises=["piN_succ_iff", "piN_refines_base", "stabilization_implies_adequate"],
+        frozen_statement=pkt1["frozen_statement"],
+        target_rel_path="fm/lean/Aleph/Discovery/ObservationalAdequacy.lean",
+        allowed_axioms=("propext", "Quot.sound"),
+        expected_theorems=(
+            "finite_stabilization_bound",
+            "stabilized_coarsest_adequate",
+            "induced_transition_exists_on_image",
+        ),
+    )
+    receipt2 = execute_host_lean_verifier(
+        goal_id="GOAL-LLR-APPEND-002",
+        frozen_statement=pkt2["frozen_statement"],
+        target_rel_path="fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean",
+        allowed_axioms=("propext", "Quot.sound"),
+        expected_theorems=(
+            "partition_append_obstruction",
+            "combineLLROption_normalizeLLR",
+            "combineLLROption_rejects_oob",
+        ),
+    )
+    receipt3 = execute_host_lean_verifier(
+        goal_id="GOAL-TRANS-DESC-003",
+        frozen_statement=(
+            "Establish the common transformation-descent interface unifying IterFamily and WordEditFamily."
+        ),
+        target_rel_path="fm/lean/Aleph/Discovery/TransformationDescent.lean",
+        allowed_axioms=("propext", "Quot.sound"),
+        expected_theorems=("behavioralEquiv_adequate", "behavioralEquiv_coarsest"),
+    )
+
+    outcome1 = record_verifier_outcome(
+        receipt=receipt1,
+        used_premises=["piN_succ_iff", "strict_refinement_increases_classes", "finite_stabilization_bound"],
         failed_attempts=["Initial rw [<- hT a] needed dsimp only on fun x => pi (T x)"],
-        axioms_observed=["propext"],
+        expected_goal_id="GOAL-OBS-ADEQ-001",
     )
     outcome2 = record_verifier_outcome(
-        goal_id="GOAL-LLR-APPEND-002",
-        verifier_command="lake env lean Aleph/Discovery/PartitionAppendObstruction.lean",
-        exit_code=0,
-        used_premises=["K_singleton_eq", "K_prepend_ne", "K_append_ne"],
+        receipt=receipt2,
+        used_premises=["K_singleton_eq", "K_append_ne", "relabel_map_checked"],
         failed_attempts=["Initial rw [<- hf [7]] needed change K ([7] ++ [7]) = K ([8] ++ [7])"],
-        axioms_observed=["propext", "Quot.sound"],
+        expected_goal_id="GOAL-LLR-APPEND-002",
+    )
+    outcome3 = record_verifier_outcome(
+        receipt=receipt3,
+        used_premises=["obstruction_blocks_descent", "behavioralEquiv_adequate", "behavioralEquiv_coarsest"],
+        failed_attempts=[],
+        expected_goal_id="GOAL-TRANS-DESC-003",
     )
 
     return {
-        "schema": "aleph_woland_sample_packets/v1",
+        "schema": "aleph_woland_sample_packets/v2",
         "authority_effect": "None",
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "packets": [pkt1, pkt2],
-        "recorded_verifier_outcomes": [outcome1, outcome2],
+        "host_verification_receipts": [receipt1, receipt2, receipt3],
+        "recorded_verifier_outcomes": [outcome1, outcome2, outcome3],
     }
 
 
