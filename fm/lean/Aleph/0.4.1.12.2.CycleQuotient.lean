@@ -5,8 +5,9 @@ Source: `atlas/papers/003_projection_obstruction/040_so_k_invariant_gauge_classi
 Lemmas S5–S6 and `gs002_l003_03_weighted_cycle_quotient`. The paper states an
 `IsGLB` for a real norm on a finite edge set. This module states the integer
 reading: the greatest lower bound of the absolute-mass cost is the absolute
-value of the total circulation, and a single nonzero edge attains it. With
-positive weights the bound is the minimum weight times that absolute value.
+value of the total circulation, and placing it on a single edge attains the
+bound. With natural-number weights the bound is the minimum weight times that
+absolute value.
 The real `IsGLB` form is
 `ProjectionObstruction.GaugeClassificationMathlib.normalized_cycle_quotient`
 and `weighted_cycle_quotient`. This file does not import that module.

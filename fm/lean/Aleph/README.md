@@ -135,11 +135,14 @@ and imports Mathlib, so Aleph does not import it. The Init bridge is
 Papers `030_m_compatible_gauge_classification` and
 `040_so_k_invariant_gauge_classification` keep their deposited Lean under
 `atlas/papers/.../lean4`. Those files import Mathlib. The finite cores below
-are the Init reading. Weighted coordinate sums, orbit collapse, and CE1–CE5
-were already in `0.4.1.3.0.CoordinateWiseGauge`. Real normed spaces,
+build with Init. `0.4.1.3.0.CoordinateWiseGauge` already supplies weighted
+coordinate sums, orbit collapse, and finite arithmetic counterexamples. Real normed spaces,
 Hahn–Banach, and the cofinal density step stay in
 `fm/lean/Math/ProjectionObstruction/GaugeClassificationMathlib.lean`.
 The Init bridge is `fm/lean/Math/ProjectionObstruction/AlephBridge.lean`.
+The integer-to-real cycle comparison lives in
+[`GaugeCycleBridge.lean`](../Math/ProjectionObstruction/GaugeCycleBridge.lean)
+and builds with the `GaugeClassificationMathlib` Lake target.
 
 | Module | Statement |
 | --- | --- |

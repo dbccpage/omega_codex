@@ -1,5 +1,4 @@
 import Aleph.«0.4.1.6.0.SignedCoordinateGauge»
-import Aleph.«0.4.1.12.2.CycleQuotient»
 import Aleph.«0.4.1.8.0.AlternatingRing»
 import Aleph.«0.4.2.4.0.LipschitzDefect»
 import Aleph.«0.4.2.7.0.SpectralSchatten»
@@ -12,7 +11,7 @@ import GroupTheory.PolycyclicRecognition.Geometry.RealLieJordanDecomposition
 import Imported.CoordinateWiseAdditivity.Gs003CoordinateL1
 import Mathlib.Algebra.BigOperators.Ring.Finset
 import Mathlib.Basic.Real.Basic
-import ProjectionObstruction.GaugeClassificationMathlib
+import ProjectionObstruction.GaugeCycleBridge
 
 /-!
 # Mathlib bridge from the Init Aleph cores
@@ -39,14 +38,12 @@ The double-angle step `sin(2t) cos(2t) = sin(4t) / 2` is the identity used
 inside `Probability.ParisiFinite.PhysicalGate`.
 
 `GaugeClassificationMathlib.norming_functional_from_hahn_banach` is the
-Hahn–Banach step for papers 030 and 040. The natural-number comparison is
+real norming-functional step from paper 030. The natural-number comparison is
 `Aleph.MaximalGaugeEndpoint.direction_independence`.
 
-`integer_attainment_matches_real_glb` places the integer attainment theorem
-`Aleph.CycleQuotient.normalized_cycle_quotient` next to the real `IsGLB`
-`GaugeClassificationMathlib.normalized_cycle_quotient`. The single integer
-edge casts to the real greatest lower bound. The weighted form is
-`integer_weighted_attainment_matches_real_glb`.
+`GaugeCycleBridge` compares `Aleph.CycleQuotient` with the normalized and
+weighted real cost sets. An integer cochain supported on a single minimal
+edge attains the corresponding real greatest lower bound after casting.
 
 AuthorityEffect: None.
 -/
@@ -62,11 +59,13 @@ open Aleph.JordanQuaternion
 open PaperGS003
 open scoped Manifold ContDiff Topology
 
+export GaugeCycleBridge
+  (cast_natAbs hahn_banach_supplies_the_norming_functional finSum_cast finSumNat_cast
+    circulation_of_integer_cochain singleEdge_cast l1Cost_eq_normalizedCycleCost weightedCost_eq_real
+    integer_attainment_matches_real_glb integer_weighted_attainment_matches_real_glb)
+
 def realL1 {k : Nat} (x : Fin k → ℝ) : ℝ :=
   ∑ i : Fin k, |x i|
-
-theorem cast_natAbs (z : Int) : (z.natAbs : ℝ) = |(z : ℝ)| := by
-  rw [← Int.cast_natCast, Int.natCast_natAbs, Int.cast_abs]
 
 theorem realBasis_norm {k : Nat} (i : Fin k) : realL1 (realBasis i) = 1 := by
   unfold realL1 realBasis
@@ -215,103 +214,7 @@ theorem nat_transfer_uses_constant_three {E : Type} (D : Aleph.LipschitzDefect.D
       Aleph.LipschitzDefect.defect D P ρ + 3 * D.dist ρ σ :=
   Aleph.LipschitzDefect.transfer_K_three D P ρ σ hLip
 
-theorem hahn_banach_supplies_the_norming_functional
-    {V : Type} [NormedAddCommGroup V] [NormedSpace ℝ V]
-    (u : V) (hu : ‖u‖ = 1) :
-    ∃ f : V →L[ℝ] ℝ, ‖f‖ = 1 ∧ f u = 1 :=
-  GaugeClassificationMathlib.norming_functional_from_hahn_banach u hu
-
-open scoped BigOperators
-
-theorem finSum_cast {n : Nat} (η : Fin n → Int) :
-    (Aleph.CycleQuotient.finSum η : ℝ) = ∑ i : Fin n, (η i : ℝ) := by
-  induction n with
-  | zero => simp [Aleph.CycleQuotient.finSum]
-  | succ n ih =>
-    rw [Aleph.CycleQuotient.finSum, Int.cast_add, ih, Fin.sum_univ_succ]
-
-theorem finSumNat_cast {n : Nat} (f : Fin n → Nat) :
-    (Aleph.CycleQuotient.finSumNat f : ℝ) = ∑ i : Fin n, (f i : ℝ) := by
-  induction n with
-  | zero => simp [Aleph.CycleQuotient.finSumNat]
-  | succ n ih =>
-    rw [Aleph.CycleQuotient.finSumNat, Nat.cast_add, ih, Fin.sum_univ_succ]
-
-theorem circulation_of_integer_cochain {n : Nat} (η : Fin n → Int) :
-    GaugeClassificationMathlib.cycleCirculation (fun e : Fin n => (η e : ℝ)) =
-      (Aleph.CycleQuotient.finSum η : ℝ) := by
-  unfold GaugeClassificationMathlib.cycleCirculation
-  exact (finSum_cast η).symm
-
-theorem l1Cost_eq_normalizedCycleCost {n : Nat} (η : Fin n → Int) :
-    (Aleph.CycleQuotient.l1Cost η : ℝ) =
-      GaugeClassificationMathlib.normalizedCycleCost (fun e : Fin n => (η e : ℝ)) := by
-  rw [Aleph.CycleQuotient.l1Cost, finSumNat_cast]
-  unfold GaugeClassificationMathlib.normalizedCycleCost
-  refine Finset.sum_congr rfl ?_
-  intro e _
-  rw [cast_natAbs, Real.norm_eq_abs]
-
-theorem integer_attainment_matches_real_glb {n : Nat} (e0 : Fin n) (S : Int) :
-    IsGLB
-        (GaugeClassificationMathlib.normalizedCycleCostSet (E := Fin n) (S : ℝ))
-        ‖(S : ℝ)‖ ∧
-      (∀ η : Fin n → Int, Aleph.CycleQuotient.finSum η = S →
-        ‖(S : ℝ)‖ ≤ (Aleph.CycleQuotient.l1Cost η : ℝ)) ∧
-      (Aleph.CycleQuotient.l1Cost (Aleph.CycleQuotient.singleEdge e0 S) : ℝ) =
-        ‖(S : ℝ)‖ := by
-  refine ⟨GaugeClassificationMathlib.normalized_cycle_quotient e0 (S : ℝ), ?_, ?_⟩
-  · intro η hη
-    have hnat := (Aleph.CycleQuotient.normalized_cycle_quotient e0 S).1 η hη
-    have hcast : (S.natAbs : ℝ) ≤ (Aleph.CycleQuotient.l1Cost η : ℝ) :=
-      Nat.cast_le.mpr hnat
-    simpa [cast_natAbs, Real.norm_eq_abs] using hcast
-  · rw [Aleph.CycleQuotient.l1Cost_singleEdge, cast_natAbs, Real.norm_eq_abs]
-
-theorem weightedCost_eq_real {n : Nat} (w : Fin n → Nat) (η : Fin n → Int) :
-    (Aleph.CycleQuotient.weightedCost w η : ℝ) =
-      GaugeClassificationMathlib.weightedCycleCost (fun e => (w e : ℝ))
-        (fun e => (η e : ℝ)) := by
-  rw [Aleph.CycleQuotient.weightedCost, finSumNat_cast]
-  unfold GaugeClassificationMathlib.weightedCycleCost
-  refine Finset.sum_congr rfl ?_
-  intro e _
-  rw [Nat.cast_mul, cast_natAbs, Real.norm_eq_abs]
-
-theorem integer_weighted_attainment_matches_real_glb
-    {n : Nat} (w : Fin n → Nat) (eMin : Fin n) (S : Int)
-    (hmin : ∀ e, w eMin ≤ w e) :
-    IsGLB
-        (GaugeClassificationMathlib.cycleCostSet (fun e => (w e : ℝ)) (S : ℝ))
-        ((w eMin : ℝ) * ‖(S : ℝ)‖) ∧
-      (∀ η : Fin n → Int, Aleph.CycleQuotient.finSum η = S →
-        (w eMin : ℝ) * ‖(S : ℝ)‖ ≤ (Aleph.CycleQuotient.weightedCost w η : ℝ)) ∧
-      (Aleph.CycleQuotient.weightedCost w (Aleph.CycleQuotient.singleEdge eMin S) : ℝ) =
-        (w eMin : ℝ) * ‖(S : ℝ)‖ := by
-  have hnonneg : 0 ≤ (w eMin : ℝ) := Nat.cast_nonneg _
-  have hminR : ∀ e, (w eMin : ℝ) ≤ (w e : ℝ) := fun e => Nat.cast_le.mpr (hmin e)
-  refine ⟨GaugeClassificationMathlib.weighted_cycle_quotient _ eMin (S : ℝ) hnonneg hminR, ?_, ?_⟩
-  · intro η hη
-    have hnat := (Aleph.CycleQuotient.weighted_cycle_quotient w eMin S hmin).1 η hη
-    have hcast :
-        ((w eMin * S.natAbs : Nat) : ℝ) ≤
-          (Aleph.CycleQuotient.weightedCost w η : ℝ) :=
-      Nat.cast_le.mpr hnat
-    rw [Nat.cast_mul, cast_natAbs] at hcast
-    rw [Real.norm_eq_abs]
-    exact hcast
-  · have h := Aleph.CycleQuotient.weightedCost_singleEdge w eMin S
-    have hcast :
-        (Aleph.CycleQuotient.weightedCost w (Aleph.CycleQuotient.singleEdge eMin S) : ℝ) =
-          ((w eMin * S.natAbs : Nat) : ℝ) :=
-      congrArg (fun k : Nat => (k : ℝ)) h
-    rw [hcast, Nat.cast_mul, cast_natAbs]
-    rw [Real.norm_eq_abs]
-
 #print axioms real_l1_is_weighted
-#print axioms hahn_banach_supplies_the_norming_functional
-#print axioms integer_attainment_matches_real_glb
-#print axioms integer_weighted_attainment_matches_real_glb
 #print axioms absSum_eq_realL1
 #print axioms quaternion_anticommutes_and_jordan_map_splits
 #print axioms schatten_two_def

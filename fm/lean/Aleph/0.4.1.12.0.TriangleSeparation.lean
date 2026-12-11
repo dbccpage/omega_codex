@@ -3,7 +3,7 @@
 
 Source: `atlas/papers/003_projection_obstruction/040_so_k_invariant_gauge_classification`,
 Theorem 5.2 and `gs002_l003_01_triangle_separation`. The paper compares the
-rational numbers `2` and `√2` by their squares: the coordinate-separable cost
+costs `2` and `√2` by their squares. The coordinate-separable cost
 of the normalized triangle is `1 + 1 = 2`, its square is `4`, and the squared
 Euclidean cost is `1² + 1² = 2`.
 

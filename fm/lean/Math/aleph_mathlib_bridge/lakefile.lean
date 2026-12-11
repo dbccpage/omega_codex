@@ -161,7 +161,6 @@ def projectionSources : Array Lean.Name :=
     `Probability.CriticalPercolation.Nilpotent.LowerCentralFG,
     `Probability.CriticalPercolation.Nilpotent.NilpotentSubgroupFG,
     `ProjectionObstruction.AlephMathlibBridge,
-    `ProjectionObstruction.GaugeClassificationMathlib,
   ]
 
 @[default_target]
@@ -172,8 +171,10 @@ lean_lib AlephMathlibBridge where
 
 lean_lib GaugeClassificationMathlib where
   srcDir := ".."
-  roots := #[`ProjectionObstruction.GaugeClassificationMathlib]
-  globs := #[.one `ProjectionObstruction.GaugeClassificationMathlib]
+  roots := #[
+    `ProjectionObstruction.GaugeClassificationMathlib,
+    `ProjectionObstruction.GaugeCycleBridge
+  ]
 
 lean_lib AlephInitSources where
   srcDir := "../.."
@@ -181,8 +182,8 @@ lean_lib AlephInitSources where
   globs := #[
     .one `Aleph.«0.4.1.6.0.SignedCoordinateGauge»,
     .one `Aleph.«0.4.1.8.0.AlternatingRing»,
+    .one `Aleph.«0.4.1.12.2.CycleQuotient»,
     .one `Aleph.«0.4.2.4.0.LipschitzDefect»,
     .one `Aleph.«0.4.2.7.0.SpectralSchatten»,
-    .one `Aleph.«0.4.2.9.0.JordanQuaternion»,
-    .one `Aleph.«0.4.1.12.2.CycleQuotient»
+    .one `Aleph.«0.4.2.9.0.JordanQuaternion»
   ]
