@@ -1,0 +1,86 @@
+{
+  "schema": "aleph_lean_source_inventory_receipt/v1",
+  "authority_effect": "None",
+  "generated_at_utc": "2026-12-11T18:35:49.040555+00:00",
+  "repo": "omega_codex",
+  "git_revision": "409c0936f06b174e10f0f8d6d0060e7fbccbe924",
+  "target_specs": [
+    "fm/lean/Aleph.lean",
+    "fm/lean/Aleph",
+    "fm/lean/Math",
+    "fm/lean/Sciences"
+  ],
+  "inventory_jsonl_gz": "apps/codex_search/state/lean_source_inventory.jsonl.gz",
+  "elapsed_seconds": 6.91,
+  "workers": 1,
+  "total_files": 191767,
+  "distinct_sha256": 191762,
+  "exact_duplicate_groups_count": 2,
+  "exact_duplicate_extra_occurrences": 5,
+  "top_exact_duplicate_groups": [
+    {
+      "sha256": "8e4cf7be7fd2b3203bfea6d97aed2d3b56ffb3af60f05cfbfee864819b5413d6",
+      "count": 5,
+      "paths": [
+        "fm/lean/Math/Analysis/BiholderTransport/Convexity/ChartJensenFirstLimit.lean",
+        "fm/lean/Math/Analysis/BiholderTransport/Regularity/FirstActiveLimit.lean",
+        "fm/lean/Math/Analysis/KLS/Sobolev/Common.lean",
+        "fm/lean/Math/Probability/StrongRayleigh/Basic.lean",
+        "fm/lean/Math/Probability/SwitchChain/Prelude.lean"
+      ]
+    },
+    {
+      "sha256": "d89d5f2e3fb5220f78e53be11bf482ffa6e0930514bf5936cf37dfa84e8a4545",
+      "count": 2,
+      "paths": [
+        "fm/lean/Math/LinearAlgebra/Hadamard/Basic.lean",
+        "fm/lean/Math/MUB/OaiHadamard_Basic.lean"
+      ]
+    }
+  ],
+  "total_bytes": 2015164427,
+  "total_declarations": 4100629,
+  "by_package": {
+    "Aleph": {
+      "files": 711,
+      "declarations": 23420,
+      "bytes": 10115537,
+      "olean_present": 1,
+      "source_parsed": 710
+    },
+    "Math": {
+      "files": 190890,
+      "declarations": 4071291,
+      "bytes": 2002607448,
+      "olean_present": 5,
+      "source_parsed": 190885
+    },
+    "Sciences": {
+      "files": 166,
+      "declarations": 5918,
+      "bytes": 2441442,
+      "olean_present": 0,
+      "source_parsed": 166
+    }
+  },
+  "by_toolchain": {
+    "leanprover/lean4:v4.33.0": 877,
+    "leanprover/lean4:v4.34.1": 190890
+  },
+  "by_declaration_kind": {
+    "abbrev": 49914,
+    "class": 89,
+    "def": 1413016,
+    "inductive": 4583,
+    "instance": 25420,
+    "opaque": 1930,
+    "structure": 17570,
+    "theorem": 2588107
+  },
+  "import_resolution": {
+    "tracked_source": 399087,
+    "toolchain_root": 504,
+    "unresolved_external": 115713
+  },
+  "note": "Exact duplicates share SHA-256 bytes across distinct tracked paths and are retained as separate source occurrences; no declarations were merged or deleted."
+}

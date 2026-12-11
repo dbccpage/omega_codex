@@ -1,0 +1,147 @@
+{
+  "schema": "aleph_extended_dag_receipt/v1",
+  "authority_effect": "None",
+  "generated_at_utc": "2026-12-11T18:45:23.635512+00:00",
+  "git_revision": "409c0936f06b174e10f0f8d6d0060e7fbccbe924",
+  "elapsed_seconds": 3.03,
+  "preserved_education_dag": {
+    "path": "fm/lean/Aleph/Education/aleph_dag.json",
+    "total_files": 636,
+    "total_theorems": 12514
+  },
+  "declaration_nodes": 23975,
+  "total_edges": 2629,
+  "edges_by_kind": {
+    "CERTIFIES": 1,
+    "DEFINITION_DEPENDENCY": 347,
+    "FORGETS": 1,
+    "GENERALIZES": 1,
+    "INTERPRETS": 1,
+    "MODULE_IMPORT": 1161,
+    "OBSTRUCTS": 2,
+    "PRESERVES": 1,
+    "REFUTES": 1,
+    "REQUIRES_TERM": 1,
+    "SPECIALIZES": 1,
+    "STATEMENT_DEPENDENCY": 1107,
+    "SUPPLIES_TERM": 1,
+    "TRANSLATES_TO": 3
+  },
+  "edges_by_provenance": {
+    "generated_fact": 2621,
+    "proposed_semantic": 8
+  },
+  "conjunctive_inference_nodes": 3,
+  "comparison_obligations_emitted": 100,
+  "comparison_obligations_sample": [
+    {
+      "obligation_id": "CMP-e54bcfe72e25",
+      "basis": "alpha_normalized_type_hash",
+      "shared_hash": "ac60566e5bf97ee5b6428e898c8a21d96cd93cc199743d38d6f226d53d7f9031",
+      "left_fqn": "Aleph.EmptyCarrier.Presentation",
+      "right_fqn": "Aleph.Mark.Presentation",
+      "status": "candidate_unverified",
+      "authority_effect": "None",
+      "required_check": "Checked Lean equivalence/transport proof preserving declared Terms."
+    },
+    {
+      "obligation_id": "CMP-c1a0eb68563c",
+      "basis": "alpha_normalized_type_hash",
+      "shared_hash": "ac60566e5bf97ee5b6428e898c8a21d96cd93cc199743d38d6f226d53d7f9031",
+      "left_fqn": "Aleph.Mark.Presentation",
+      "right_fqn": "Aleph.Report.Occasion",
+      "status": "candidate_unverified",
+      "authority_effect": "None",
+      "required_check": "Checked Lean equivalence/transport proof preserving declared Terms."
+    },
+    {
+      "obligation_id": "CMP-d7eb52a0d39a",
+      "basis": "alpha_normalized_type_hash",
+      "shared_hash": "ac60566e5bf97ee5b6428e898c8a21d96cd93cc199743d38d6f226d53d7f9031",
+      "left_fqn": "Aleph.AlephZero.Kernel.KernelRecord",
+      "right_fqn": "Aleph.Mark.Presentation",
+      "status": "candidate_unverified",
+      "authority_effect": "None",
+      "required_check": "Checked Lean equivalence/transport proof preserving declared Terms."
+    },
+    {
+      "obligation_id": "CMP-420574637d25",
+      "basis": "alpha_normalized_type_hash",
+      "shared_hash": "ac60566e5bf97ee5b6428e898c8a21d96cd93cc199743d38d6f226d53d7f9031",
+      "left_fqn": "Aleph.AlephZero.Kernel.AuthorityEffect",
+      "right_fqn": "Aleph.Mark.Presentation",
+      "status": "candidate_unverified",
+      "authority_effect": "None",
+      "required_check": "Checked Lean equivalence/transport proof preserving declared Terms."
+    },
+    {
+      "obligation_id": "CMP-7c523771f5c8",
+      "basis": "alpha_normalized_type_hash",
+      "shared_hash": "ac60566e5bf97ee5b6428e898c8a21d96cd93cc199743d38d6f226d53d7f9031",
+      "left_fqn": "Aleph.AlephZero.Kernel.Stratum",
+      "right_fqn": "Aleph.Mark.Presentation",
+      "status": "candidate_unverified",
+      "authority_effect": "None",
+      "required_check": "Checked Lean equivalence/transport proof preserving declared Terms."
+    },
+    {
+      "obligation_id": "CMP-710ae2cea9dd",
+      "basis": "alpha_normalized_type_hash",
+      "shared_hash": "aad1d4ebaddf804d21ea0039fd3626d1c3a886322a473802fe82445e67d51952",
+      "left_fqn": "Aleph.ANA001.Ladder.Signed.empty_carrier_no_separated_pair",
+      "right_fqn": "Aleph.EmptyCarrier.no_witness",
+      "status": "candidate_unverified",
+      "authority_effect": "None",
+      "required_check": "Checked Lean equivalence/transport proof preserving declared Terms."
+    },
+    {
+      "obligation_id": "CMP-14e35d5304d7",
+      "basis": "alpha_normalized_type_hash",
+      "shared_hash": "aad1d4ebaddf804d21ea0039fd3626d1c3a886322a473802fe82445e67d51952",
+      "left_fqn": "Aleph.ANA001.Ladder.Ratio.empty_carrier_no_ratio_pair",
+      "right_fqn": "Aleph.EmptyCarrier.no_witness",
+      "status": "candidate_unverified",
+      "authority_effect": "None",
+      "required_check": "Checked Lean equivalence/transport proof preserving declared Terms."
+    },
+    {
+      "obligation_id": "CMP-52c93d43ba1a",
+      "basis": "alpha_normalized_type_hash",
+      "shared_hash": "b42d79cabb096e3df831696fa651f0a5b576199e5576e99770ad92548cd02307",
+      "left_fqn": "Aleph.ANA000.«000.PreGen».S2",
+      "right_fqn": "Aleph.Relation.directed",
+      "status": "candidate_unverified",
+      "authority_effect": "None",
+      "required_check": "Checked Lean equivalence/transport proof preserving declared Terms."
+    },
+    {
+      "obligation_id": "CMP-76da466e3555",
+      "basis": "alpha_normalized_type_hash",
+      "shared_hash": "b42d79cabb096e3df831696fa651f0a5b576199e5576e99770ad92548cd02307",
+      "left_fqn": "Aleph.ANA000.«000.PreGen».D2",
+      "right_fqn": "Aleph.Relation.directed",
+      "status": "candidate_unverified",
+      "authority_effect": "None",
+      "required_check": "Checked Lean equivalence/transport proof preserving declared Terms."
+    },
+    {
+      "obligation_id": "CMP-780d1bf88c69",
+      "basis": "alpha_normalized_type_hash",
+      "shared_hash": "b42d79cabb096e3df831696fa651f0a5b576199e5576e99770ad92548cd02307",
+      "left_fqn": "Aleph.ANA000.PreGenesis.S2",
+      "right_fqn": "Aleph.Relation.directed",
+      "status": "candidate_unverified",
+      "authority_effect": "None",
+      "required_check": "Checked Lean equivalence/transport proof preserving declared Terms."
+    }
+  ],
+  "edges_per_graph_view": {
+    "compilation": 1161,
+    "declarations": 2615,
+    "mathematics": 1466,
+    "ir_contracts": 8,
+    "research_obligations": 7,
+    "scientific_interpretations": 5
+  },
+  "output_dag_json": "apps/codex_search/state/aleph_declaration_dag_v1.json"
+}

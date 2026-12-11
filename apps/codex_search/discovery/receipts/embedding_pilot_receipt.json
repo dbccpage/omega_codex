@@ -1,0 +1,43 @@
+{
+  "schema": "aleph_embedding_pilot_receipt/v1",
+  "authority_effect": "None",
+  "generated_at_utc": "2026-12-11T18:43:49.989094+00:00",
+  "git_revision": "409c0936f06b174e10f0f8d6d0060e7fbccbe924",
+  "model_name": "BAAI/bge-small-en-v1.5",
+  "vector_dim": 384,
+  "storage_dtype": "float32_npz_content_addressed",
+  "total_occurrences": 1111,
+  "distinct_embedding_text_hashes": 1111,
+  "content_addressed_reused_occurrences": 0,
+  "newly_embedded_vectors": 39,
+  "cache_hits": 1072,
+  "embedding_wall_seconds": 3.51,
+  "total_wall_seconds": 13.78,
+  "throughput_vectors_per_sec": 11.11,
+  "corpus_jsonl_bytes": 3359011,
+  "embeddings_cache_bytes": 1595023,
+  "by_stratum": {
+    "aleph_core_closure": 290,
+    "aleph_elaborated": 300,
+    "llr_bqnf": 41,
+    "math_representative": 360,
+    "verified_donor": 120
+  },
+  "by_subject": {
+    "Aleph": 550,
+    "AlephDiscovery": 40,
+    "LLR": 39,
+    "Math.Algebra": 45,
+    "Math.Analysis": 45,
+    "Math.CategoryTheory": 45,
+    "Math.Combinatorics": 45,
+    "Math.Computation": 45,
+    "Math.Dynamics": 45,
+    "Math.GameTheory": 45,
+    "Math.GroupTheory": 45,
+    "Math.PhaseKernels": 120,
+    "NormalForms": 2
+  },
+  "corpus_out": "apps/codex_search/state/pilot_corpus.jsonl",
+  "cache_out": "apps/codex_search/state/pilot_embeddings_cache.npz"
+}

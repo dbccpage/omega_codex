@@ -1,0 +1,111 @@
+{
+  "schema": "aleph_paper_lean_connections/v1",
+  "authority_effect": "None",
+  "generated_at_utc": "2026-12-11T18:44:08.062433+00:00",
+  "git_revision": "409c0936f06b174e10f0f8d6d0060e7fbccbe924",
+  "triage_registry_entries_checked": 2,
+  "pg_library_status": "PG_UNAVAILABLE",
+  "pg_library_note": "Live omega_library vector packets were skipped because local postgresql-x64-19 is Stopped; connections below cite standing triage registry and primary manuscripts read directly on disk.",
+  "math_estate_campaign1_topic_counts": {
+    "Quotient": 2694,
+    "Congruence": 173,
+    "Automata": 148,
+    "Markov": 234,
+    "Bisimulation": 0
+  },
+  "connections": [
+    {
+      "connection_id": "PLA-001",
+      "source_channel": "local_triage_and_atlas_papers",
+      "paper_identity": "atlas/papers/003_projection_obstruction/010_projection_obstruction/projection_obstruction.md",
+      "exact_source_passage": "Lines 19 & 39: At the graph-state formation time t_* = pi/(4|J|) on an Ising ring (n >= 5), every two-body edge defect D_e(t_*) vanishes identically ('Local Green'), yet the ring cycle quotient class Phi(omega(t_*)) = 1 and product-state minimax defect remain strictly positive ('Global Red').",
+      "source_theorem_or_construction": "Higher-Degree Graph-State Minimax Theorem (Theorem 7.12) & Two-Site Defect Bound (Theorem 5.1)",
+      "explicit_assumptions": [
+        "Finite 1- and 2-local Hamiltonian with incident norm g",
+        "Product initial state family M with C^2 retraction Pi",
+        "Three-site stabilizer cochain adapter on d-regular graphs (d >= 2, girth >= 4)"
+      ],
+      "candidate_lean_declarations": [
+        "Aleph.Obstruction.O_blocks_factors",
+        "Aleph.QuotientDescent.factors_iff_class_constant",
+        "Aleph.Discovery.ObservationalAdequacy.obstruction_blocks_induced"
+      ],
+      "candidate_aleph_representation": "Aleph.Obstruction.O pi need a b specialized to local marginal report pi vs global observable need",
+      "missing_mathematical_structure": "Trace-norm oblique projection and L1 cochain norm Phi([omega]) over Hermitian operators (not present in bare Set/List Aleph core)",
+      "comparison_obligation": "CMP-PLA-001: Formalize witness pair between local edge-marginal report and global ring stabilizer parity in finite discrete setting",
+      "known_counterexamples": [
+        "n >= 5 Ising ring at t_* = pi/(4|J|) where all pair marginals equal I_4/4",
+        "Three-patch carrier with I(s) = 6 > 0 despite zero pairwise edge defect"
+      ],
+      "verification_status": "source_pinned_candidate"
+    },
+    {
+      "connection_id": "PLA-002",
+      "source_channel": "local_triage_and_atlas_papers",
+      "paper_identity": "atlas/papers/002_finite_obstruction_calculus/090_lggr_quantum_observer_presheaf/lggr_and_the_quantum_observer_presheaf.md",
+      "exact_source_passage": "Lines 46, 58-60: Observer presentation Pres_O = (X_O, P_O, q_O, C_O) (WDP-CH10-D01) and DescentOutcome::NoGlobalExtension in omega_category_theory/src/finite_report_descent.rs.",
+      "source_theorem_or_construction": "Observer Tuple & Presheaf Gluing Obstruction (FOC-035)",
+      "explicit_assumptions": [
+        "Finite carrier X_O, report codomain P_O, quotient map q_O",
+        "Three-role provenance separation (author, witness, verifier)"
+      ],
+      "candidate_lean_declarations": [
+        "Aleph.QuotientDescent.class_witness_iff",
+        "Aleph.QuotientDescent.pair_witness_iff",
+        "Aleph.Discovery.ObservationalAdequacy.coarsest_adequate_refinement"
+      ],
+      "candidate_aleph_representation": "Presheaf local sections modeled via finite report family pi_n and T-adequacy descent",
+      "missing_mathematical_structure": "Restriction maps across overlapping open covers (Čech 1-cocycle / presheaf sheafification)",
+      "comparison_obligation": "CMP-PLA-002: Connect QuotientDescent.pair_witness_iff to finite_report_descent.rs DescentOutcome::NoGlobalExtension",
+      "known_counterexamples": [
+        "collapseAllObs on Bool where zero relation collapses all points while exact delta distinguishes (false,false) from (true,false)"
+      ],
+      "verification_status": "source_pinned_candidate"
+    },
+    {
+      "connection_id": "PLA-003",
+      "source_channel": "local_triage_and_atlas_papers",
+      "paper_identity": "experiments/ana_000_to_chalmers/paper.md",
+      "exact_source_passage": "Lines 31 & 43-48: ReportDescent gives O factoring through q iff q(h1)=q(h2) -> O(h1)=O(h2); token-only machines 0/64 and 0/729 fail [o_0, o_0] vs [o_0, o_1] freshness separation without 1-bit held state.",
+      "source_theorem_or_construction": "ReportDescent & Acquiring a Second Occurrence as Fresh ([a, a] on W)",
+      "explicit_assumptions": [
+        "Finite state machine without external freshness bit vs 1-bit write-on-read stamp",
+        "Agreed Terms (supplies_terms, holds_on)"
+      ],
+      "candidate_lean_declarations": [
+        "Aleph.Discovery.ObservationalAdequacy.induced_iff_factors",
+        "Aleph.Discovery.ObservationalAdequacy.stabilization_implies_adequate",
+        "Aleph.Discovery.PartitionAppendObstruction.partition_append_obstruction"
+      ],
+      "candidate_aleph_representation": "Token-only collapse as O pi need on two histories with identical report [a, a] and unequal freshness count",
+      "missing_mathematical_structure": "Locus-addressed write-on-read state transition (a, false) -> (a, true)",
+      "comparison_obligation": "CMP-PLA-003: Prove 1-bit freshness state refinement removes the [a, a] token-only obstruction",
+      "known_counterexamples": [
+        "0/64 two-state and 0/729 three-state token-only automata fail to output (1, 2) on [o_0, o_1]"
+      ],
+      "verification_status": "source_pinned_candidate"
+    },
+    {
+      "connection_id": "PLA-004",
+      "source_channel": "standing_triage_registry",
+      "paper_identity": "LIB-001079 (Caru 2017) & LIB-020889 (source_triage_registry.jsonl)",
+      "exact_source_passage": "Standing triage shelf entries: LIB-020889 (Lean 4 transitive Classical.choice dependency-stratification reference) and LIB-001079 (Caru 2017 DEFECT_NOTE: (2,2,4) Table 1 counterexample, Section 4 subscript trap).",
+      "source_theorem_or_construction": "Transitive Classical.choice stratification & empirical-table subscript firewall",
+      "explicit_assumptions": [
+        "Checked via Lean.collectAxioms before promoting constructive proofs",
+        "Empirical tables verified against primary definitions before formalizing"
+      ],
+      "candidate_lean_declarations": [
+        "Aleph.Discovery.ObservationalAdequacy.adequate_no_obstruction_decidable",
+        "Aleph.FiniteReport.IR.structural_iff_range"
+      ],
+      "candidate_aleph_representation": "Constructive DecidableEq proofs avoiding Classical.choice (compare adequate_no_obstruction vs adequate_no_obstruction_decidable)",
+      "missing_mathematical_structure": "Automated axiom-stratification gate in CI for Discovery modules",
+      "comparison_obligation": "CMP-PLA-004: Keep Discovery theorems free of Classical.choice when finite decidability holds",
+      "known_counterexamples": [
+        "LIB-001079 Section 4 subscript omission: (a1, b1) -> (1, 0) absent from S_{a1, b1}"
+      ],
+      "verification_status": "triage_banked_verified"
+    }
+  ]
+}

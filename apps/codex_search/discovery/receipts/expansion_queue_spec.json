@@ -1,0 +1,77 @@
+{
+  "schema": "aleph_expansion_queue_spec/v1",
+  "authority_effect": "None",
+  "pinned_model": "BAAI/bge-small-en-v1.5",
+  "vector_dim": 384,
+  "measured_pilot_baseline": {
+    "pilot_occurrences": 1111,
+    "cold_throughput_vectors_per_sec": 6.6,
+    "warm_batch_throughput_vectors_per_sec": 11.11,
+    "compressed_bytes_per_vector": 1435.7,
+    "raw_halfvec_bytes_per_vector": 768
+  },
+  "policy": {
+    "content_addressed_key": "embedding_text_hash",
+    "uncontrolled_full_backfill_permitted": false,
+    "checkpoint_batch_size": 128,
+    "preserve_duplicate_occurrences": true,
+    "exclude_proof_bodies_from_embedding": true
+  },
+  "tiers": [
+    {
+      "tier": 1,
+      "name": "aleph_active_frontiers",
+      "scope": [
+        "fm/lean/Aleph/0.0.0.0.*",
+        "fm/lean/Aleph/0.2.3.1.0.*",
+        "fm/lean/Aleph/0.8.1.0.*",
+        "fm/lean/Aleph/1.1.0.0.*",
+        "fm/lean/Aleph/1.2.0.0.*",
+        "fm/lean/Aleph/Discovery/*"
+      ],
+      "estimated_declarations": 2500,
+      "estimated_cpu_minutes_at_6_6_vps": 6.3,
+      "estimated_cache_mb": 3.6,
+      "gate_to_advance": "Recall@5 >= 0.80 and Holdout MRR >= 0.55 on eval_questions_v1"
+    },
+    {
+      "tier": 2,
+      "name": "aleph_full_and_sciences",
+      "scope": [
+        "fm/lean/Aleph.lean",
+        "fm/lean/Aleph/**",
+        "fm/lean/Sciences/**"
+      ],
+      "estimated_declarations": 29338,
+      "estimated_cpu_minutes_at_6_6_vps": 74.1,
+      "estimated_cache_mb": 42.1,
+      "gate_to_advance": "Zero silent truncation of hypotheses; content-addressed reuse verified"
+    },
+    {
+      "tier": 3,
+      "name": "math_campaign_closures",
+      "scope": [
+        "fm/lean/Math/PhaseKernels/**",
+        "fm/lean/Math/*Quotient*",
+        "fm/lean/Math/*Congruence*",
+        "fm/lean/Math/*Automata*",
+        "fm/lean/Math/*Markov*"
+      ],
+      "estimated_declarations": 120000,
+      "estimated_cpu_minutes_at_6_6_vps": 303.0,
+      "estimated_cache_mb": 172.3,
+      "gate_to_advance": "Demonstrated cross-domain donor retrieval uplift over lexical baseline"
+    },
+    {
+      "tier": 4,
+      "name": "math_full_estate_gated",
+      "scope": [
+        "fm/lean/Math/**"
+      ],
+      "estimated_declarations": 4071291,
+      "estimated_cpu_hours_at_6_6_vps": 171.3,
+      "estimated_cache_gb": 5.84,
+      "gate_to_advance": "Explicit human authorization + DirectML/GPU provider or PostgreSQL embed_job worker scheduling"
+    }
+  ]
+}
