@@ -4,11 +4,24 @@ defaultTargets = ["AlephOptional"]
 
 [[require]]
 name = "mathlib"
-scope = "leanprover-community"
 git = "https://github.com/leanprover-community/mathlib4.git"
-rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+rev = "d13f23b723b8a846827a245b89c10fc7d3f11612"
+
+# The Core package is independently buildable. These companions use the
+# same Mathlib edition as Math/aleph_mathlib_bridge.
+[[lean_lib]]
+name = "AlephOptionalTfqmSources"
+srcDir = "../Math"
+roots = ["Tfqm.AdmissionFloor", "Tfqm.PregenConstructive"]
 
 [[lean_lib]]
 name = "AlephOptional"
-srcDir = ".."
-roots = ["Aleph.«1.9.0.0.2.AbsorbedMathlib»"]
+srcDir = "../Math"
+roots = [
+  "AlephExternal.«1.0.0.0.11.GenesisHottTruncation»",
+  "AlephExternal.«1.0.0.0.21.PregenesisPresentationLift»",
+  "AlephExternal.«1.0.0.0.26.SixOperations»",
+  "AlephExternal.«1.0.0.0.27.SnCarrierPfp»",
+  "AlephExternal.«1.0.0.0.33.WdpBridgeObligations»",
+  "AlephExternal.«1.0.0.0.34.WdpDiagnosticRouting»",
+]

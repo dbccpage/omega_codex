@@ -1,15 +1,15 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/WdpBatch8.lean",
-  "source_sha256": "89ad84fa8533034199c972967603c6f1e9c96f52162dd7abf1d74e5147aa8fa0",
+  "source": "fm/lean/Aleph/1.1.0.0.187.WdpBatch8.lean",
+  "source_sha256": "4c0040e3d046b01169ab43ac3e1e8eac633f214c3496d7dfdaf58a5b49b21a4c",
   "direct_imports": {
-    "fm/lean/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
+    "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean": "36e37dc59bf0c0e635a7cd1ca4a2fa654d02685865541602535c9acbd605f4bd"
   },
   "import_closure": {
-    "fm/lean/Core.lean": "178af77496fcb02a924582630e8ccffbe8a72b878fc4777713256ce5f88f0f11"
+    "fm/lean/Math/Imported/WitnessedDifference/WitnessedDifference/Core.lean": "36e37dc59bf0c0e635a7cd1ca4a2fa654d02685865541602535c9acbd605f4bd"
   },
   "toolchain": "leanprover/lean4:v4.33.0",
-  "lean_version": "Lean (version 4.33.0, x86_64-w64-windows-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
+  "lean_version": "Lean (version 4.33.0, x86_64-unknown-linux-gnu, commit d8b18978322de05a8f3dba51ef03cf5461676c17, Release)",
   "theorems_checked": 11,
   "allowed_axioms": [
     "Quot.sound",

@@ -292,7 +292,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.8.ClockComparison»",
-      "aliases": ["WitnessedDifference.ClockComparison"],,
+      "aliases": [
+        "WitnessedDifference.ClockComparison"
+      ],
       "namespace": "WitnessedDifference.ClockComparison",
       "allowed_axioms": [
         "Quot.sound",
@@ -307,7 +309,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.15.EffectAckCrash»",
-      "aliases": ["WitnessedDifference.EffectAckCrash"],,
+      "aliases": [
+        "WitnessedDifference.EffectAckCrash"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.EffectAckCrash",
       "allowed_axioms": [
@@ -318,7 +322,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.17.EngineEvidence»",
-      "aliases": ["WitnessedDifference.EngineEvidence"],,
+      "aliases": [
+        "WitnessedDifference.EngineEvidence"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.EngineEvidence",
       "allowed_axioms": [
@@ -399,7 +405,9 @@
     },
     {
       "module": "Aleph.«0.1.4.0.0.SeparationProgress»",
-      "aliases": ["MinimalSeparation"],
+      "aliases": [
+        "MinimalSeparation"
+      ],
       "namespace": "OmegaCodex.MinimalSeparation.",
       "allowed_axioms": [
         "Quot.sound",
@@ -478,13 +486,15 @@
     },
     {
       "module": "Aleph.«1.1.0.0.35.GenesisConstruction»",
-      "aliases": ["WitnessedDifference.GenesisConstruction"],,
+      "aliases": [
+        "WitnessedDifference.GenesisConstruction"
+      ],
       "namespace": "WitnessedDifference.GenesisConstruction.",
       "allowed_axioms": [
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.GenerativeHistoryCompression"
+        "GenerativeHistoryCompression"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_genesis_construction_verification.json"
     },
@@ -537,7 +547,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.163.Source25PairTransport»",
-      "aliases": ["WitnessedDifference.Source25PairTransport"],,
+      "aliases": [
+        "WitnessedDifference.Source25PairTransport"
+      ],
       "namespace": "WitnessedDifference.Source25PairTransport.",
       "allowed_axioms": [
         "Quot.sound",
@@ -606,7 +618,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.131.OriginalGenesisObserver»",
-      "aliases": ["WitnessedDifference.OriginalGenesisObserver"],,
+      "aliases": [
+        "WitnessedDifference.OriginalGenesisObserver"
+      ],
       "namespace": "WitnessedDifference.OriginalGenesisObserver.",
       "allowed_axioms": [
         "Quot.sound",
@@ -617,7 +631,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.138.PrimitiveTermsFloor»",
-      "aliases": ["WitnessedDifference.PrimitiveTermsFloor"],,
+      "aliases": [
+        "WitnessedDifference.PrimitiveTermsFloor"
+      ],
       "namespace": "WitnessedDifference.PrimitiveTermsFloor.",
       "allowed_axioms": [
         "propext"
@@ -627,7 +643,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.136.PrimitiveContextFloor»",
-      "aliases": ["WitnessedDifference.PrimitiveContextFloor"],,
+      "aliases": [
+        "WitnessedDifference.PrimitiveContextFloor"
+      ],
       "namespace": "WitnessedDifference.PrimitiveContextFloor.",
       "allowed_axioms": [
         "propext"
@@ -637,7 +655,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.149.RootGaugeNormalization»",
-      "aliases": ["WitnessedDifference.RootGaugeNormalization"],,
+      "aliases": [
+        "WitnessedDifference.RootGaugeNormalization"
+      ],
       "namespace": "WitnessedDifference.RootGaugeNormalization.",
       "allowed_axioms": [
         "Quot.sound",
@@ -667,7 +687,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.189.WdpBatch9»",
-      "aliases": ["WitnessedDifference.WdpBatch9"],,
+      "aliases": [
+        "WitnessedDifference.WdpBatch9"
+      ],
       "namespace": "WitnessedDifference.WdpBatch9.",
       "allowed_axioms": [
         "Quot.sound",
@@ -728,7 +750,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.4.BridgeObligationReductions»",
-      "aliases": ["WitnessedDifference.BridgeObligationReductions"],,
+      "aliases": [
+        "WitnessedDifference.BridgeObligationReductions"
+      ],
       "namespace": "WitnessedDifference.BridgeObligationReductions.",
       "allowed_axioms": [
         "Quot.sound",
@@ -739,7 +763,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.181.WdpBatch13»",
-      "aliases": ["WitnessedDifference.WdpBatch13"],,
+      "aliases": [
+        "WitnessedDifference.WdpBatch13"
+      ],
       "namespace": "WitnessedDifference.WdpBatch13.",
       "allowed_axioms": [
         "Quot.sound",
@@ -752,7 +778,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.180.WdpBatch12»",
-      "aliases": ["WitnessedDifference.WdpBatch12"],,
+      "aliases": [
+        "WitnessedDifference.WdpBatch12"
+      ],
       "namespace": "WitnessedDifference.WdpBatch12.",
       "allowed_axioms": [
         "Quot.sound",
@@ -765,7 +793,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.179.WdpBatch11»",
-      "aliases": ["WitnessedDifference.WdpBatch11"],,
+      "aliases": [
+        "WitnessedDifference.WdpBatch11"
+      ],
       "namespace": "WitnessedDifference.WdpBatch11.",
       "allowed_axioms": [
         "Quot.sound",
@@ -778,7 +808,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.178.WdpBatch10»",
-      "aliases": ["WitnessedDifference.WdpBatch10"],,
+      "aliases": [
+        "WitnessedDifference.WdpBatch10"
+      ],
       "namespace": "WitnessedDifference.WdpBatch10.",
       "allowed_axioms": [
         "Quot.sound",
@@ -801,7 +833,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.2.AdmissionCount»",
-      "aliases": ["WitnessedDifference.AdmissionCount"],,
+      "aliases": [
+        "WitnessedDifference.AdmissionCount"
+      ],
       "namespace": "WitnessedDifference.AdmissionCount.",
       "allowed_axioms": [
         "Quot.sound",
@@ -824,7 +858,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.158.SelfReferenceBridges»",
-      "aliases": ["WitnessedDifference.SelfReferenceBridges"],,
+      "aliases": [
+        "WitnessedDifference.SelfReferenceBridges"
+      ],
       "namespace": "WitnessedDifference.SelfReferenceBridges.",
       "allowed_axioms": [
         "Quot.sound",
@@ -835,7 +871,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.13.DyadicPresentation»",
-      "aliases": ["WitnessedDifference.DyadicPresentation"],,
+      "aliases": [
+        "WitnessedDifference.DyadicPresentation"
+      ],
       "namespace": "WitnessedDifference.DyadicPresentation.",
       "allowed_axioms": [
         "Quot.sound",
@@ -868,7 +906,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.116.MarkedGaugeTransport»",
-      "aliases": ["WitnessedDifference.MarkedGaugeTransport"],,
+      "aliases": [
+        "WitnessedDifference.MarkedGaugeTransport"
+      ],
       "namespace": "WitnessedDifference.MarkedGaugeTransport.",
       "allowed_axioms": [
         "Quot.sound",
@@ -892,7 +932,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.34.GaussianIntQuantumReadout»",
-      "aliases": ["WitnessedDifference.GaussianIntQuantumReadout"],,
+      "aliases": [
+        "WitnessedDifference.GaussianIntQuantumReadout"
+      ],
       "namespace": "WitnessedDifference.GaussianIntQuantumReadout.",
       "allowed_axioms": [
         "Quot.sound",
@@ -925,7 +967,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.121.ObserverAdapterCompleteness»",
-      "aliases": ["WitnessedDifference.ObserverAdapterCompleteness"],,
+      "aliases": [
+        "WitnessedDifference.ObserverAdapterCompleteness"
+      ],
       "namespace": "WitnessedDifference.ObserverAdapterCompleteness.",
       "allowed_axioms": [
         "Quot.sound",
@@ -936,7 +980,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.32.FoundationalBridges»",
-      "aliases": ["WitnessedDifference.FoundationalBridges"],,
+      "aliases": [
+        "WitnessedDifference.FoundationalBridges"
+      ],
       "namespace": "WitnessedDifference.FoundationalBridges.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1031,7 +1077,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.11.Difference»",
-      "aliases": ["WitnessedDifference.Difference"],,
+      "aliases": [
+        "WitnessedDifference.Difference"
+      ],
       "namespace": "WitnessedDifference.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1044,7 +1092,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.117.Measurement»",
-      "aliases": ["WitnessedDifference.Measurement"],,
+      "aliases": [
+        "WitnessedDifference.Measurement"
+      ],
       "namespace": "WitnessedDifference.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1057,7 +1107,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.120.Observer»",
-      "aliases": ["WitnessedDifference.Observer"],,
+      "aliases": [
+        "WitnessedDifference.Observer"
+      ],
       "namespace": "WitnessedDifference.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1082,7 +1134,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.133.PacketAdapter»",
-      "aliases": ["WitnessedDifference.PacketAdapter"],,
+      "aliases": [
+        "WitnessedDifference.PacketAdapter"
+      ],
       "namespace": "WitnessedDifference.PacketAdapter.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1139,7 +1193,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.168.Succession»",
-      "aliases": ["WitnessedDifference.Succession"],,
+      "aliases": [
+        "WitnessedDifference.Succession"
+      ],
       "namespace": "WitnessedDifference.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1164,7 +1220,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.185.WdpBatch6»",
-      "aliases": ["WitnessedDifference.WdpBatch6"],,
+      "aliases": [
+        "WitnessedDifference.WdpBatch6"
+      ],
       "namespace": "WitnessedDifference.WdpBatch6.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1634,13 +1692,16 @@
     },
     {
       "module": "Aleph.«1.1.0.0.28.FiniteHermitianization»",
-      "aliases": ["WitnessedDifference.FiniteHermitianization"],,
+      "aliases": [
+        "WitnessedDifference.FiniteHermitianization"
+      ],
       "namespace": "WitnessedDifference.FiniteHermitianization.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
+        "Algebra.RawFractionArithmetic",
         "WitnessedDifference.DaggerObserverPairing"
       ],
       "receipt": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_finite_hermitianization_verification.json"
@@ -1750,7 +1811,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.93.LegacyObserverAdapters»",
-      "aliases": ["WitnessedDifference.LegacyObserverAdapters"],,
+      "aliases": [
+        "WitnessedDifference.LegacyObserverAdapters"
+      ],
       "namespace": "WitnessedDifference.LegacyObserverAdapters.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1784,7 +1847,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.135.PolicyObserverAdapter»",
-      "aliases": ["WitnessedDifference.PolicyObserverAdapter"],,
+      "aliases": [
+        "WitnessedDifference.PolicyObserverAdapter"
+      ],
       "namespace": "WitnessedDifference.PolicyObserverAdapter.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1829,7 +1894,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.141.ProposalAdmissionBridge»",
-      "aliases": ["WitnessedDifference.ProposalAdmissionBridge"],,
+      "aliases": [
+        "WitnessedDifference.ProposalAdmissionBridge"
+      ],
       "namespace": "WitnessedDifference.ProposalAdmissionBridge.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1897,7 +1964,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.147.RejectionReuse»",
-      "aliases": ["WitnessedDifference.RejectionReuse"],,
+      "aliases": [
+        "WitnessedDifference.RejectionReuse"
+      ],
       "namespace": "WitnessedDifference.RejectionReuse.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1920,7 +1989,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.150.Routing»",
-      "aliases": ["WitnessedDifference.Routing"],,
+      "aliases": [
+        "WitnessedDifference.Routing"
+      ],
       "namespace": "WitnessedDifference.Routing.",
       "allowed_axioms": [
         "Quot.sound",
@@ -1965,7 +2036,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.173.TransferLaws»",
-      "aliases": ["WitnessedDifference.TransferLaws"],,
+      "aliases": [
+        "WitnessedDifference.TransferLaws"
+      ],
       "namespace": "WitnessedDifference.TransferLaws.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2004,7 +2077,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.182.WdpBatch3»",
-      "aliases": ["WitnessedDifference.WdpBatch3"],,
+      "aliases": [
+        "WitnessedDifference.WdpBatch3"
+      ],
       "namespace": "WitnessedDifference.WdpBatch3.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2017,7 +2092,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.183.WdpBatch4»",
-      "aliases": ["WitnessedDifference.WdpBatch4"],,
+      "aliases": [
+        "WitnessedDifference.WdpBatch4"
+      ],
       "namespace": "WitnessedDifference.WdpBatch4.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2030,7 +2107,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.184.WdpBatch5»",
-      "aliases": ["WitnessedDifference.WdpBatch5"],,
+      "aliases": [
+        "WitnessedDifference.WdpBatch5"
+      ],
       "namespace": "WitnessedDifference.WdpBatch5.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2043,7 +2122,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.186.WdpBatch7»",
-      "aliases": ["WitnessedDifference.WdpBatch7"],,
+      "aliases": [
+        "WitnessedDifference.WdpBatch7"
+      ],
       "namespace": "WitnessedDifference.WdpBatch7.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2056,7 +2137,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.187.WdpBatch8»",
-      "aliases": ["WitnessedDifference.WdpBatch8"],,
+      "aliases": [
+        "WitnessedDifference.WdpBatch8"
+      ],
       "namespace": "WitnessedDifference.WdpBatch8.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2126,7 +2209,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.134.PairExcessCost»",
-      "aliases": ["WitnessedDifference.PairExcessCost"],,
+      "aliases": [
+        "WitnessedDifference.PairExcessCost"
+      ],
       "namespace": "WitnessedDifference.PairExcessCost.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2201,7 +2286,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.124.ObstructionReadings»",
-      "aliases": ["WitnessedDifference.ObstructionReadings"],,
+      "aliases": [
+        "WitnessedDifference.ObstructionReadings"
+      ],
       "namespace": "WitnessedDifference.ObstructionReadings.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2214,7 +2301,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.123.ObstructionProtocolWitnesses»",
-      "aliases": ["WitnessedDifference.ObstructionProtocolWitnesses"],,
+      "aliases": [
+        "WitnessedDifference.ObstructionProtocolWitnesses"
+      ],
       "namespace": "WitnessedDifference.ObstructionProtocolWitnesses.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2228,7 +2317,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.33.GaugeCostDistance»",
-      "aliases": ["WitnessedDifference.GaugeCostDistance"],,
+      "aliases": [
+        "WitnessedDifference.GaugeCostDistance"
+      ],
       "namespace": "WitnessedDifference.GaugeCostDistance.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2252,7 +2343,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.175.TwoRelationChangeCost»",
-      "aliases": ["WitnessedDifference.TwoRelationChangeCost"],,
+      "aliases": [
+        "WitnessedDifference.TwoRelationChangeCost"
+      ],
       "namespace": "WitnessedDifference.TwoRelationChangeCost.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2309,13 +2402,15 @@
     },
     {
       "module": "Aleph.«1.1.0.0.130.OneWayReading»",
-      "aliases": ["WitnessedDifference.OneWayReading"],,
+      "aliases": [
+        "WitnessedDifference.OneWayReading"
+      ],
       "namespace": "WitnessedDifference.OneWayReading.",
       "allowed_axioms": [
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.ApartnessSchemaPrices",
+        "Aleph.«0.0.2.1.2.ApartnessSchemaPrices»",
         "Aleph.«1.1.0.0.119.NineReadings»"
       ],
       "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_one_way_reading_verification.json"
@@ -2363,13 +2458,15 @@
     },
     {
       "module": "Aleph.«1.1.0.0.119.NineReadings»",
-      "aliases": ["WitnessedDifference.NineReadings"],,
+      "aliases": [
+        "WitnessedDifference.NineReadings"
+      ],
       "namespace": "WitnessedDifference.NineReadings.",
       "allowed_axioms": [
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.ApartnessSchemaPrices"
+        "Aleph.«0.0.2.1.2.ApartnessSchemaPrices»"
       ],
       "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/wdp_nine_readings_verification.json"
     },
@@ -2401,7 +2498,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.153.RungIso»",
-      "aliases": ["WitnessedDifference.RungIso"],,
+      "aliases": [
+        "WitnessedDifference.RungIso"
+      ],
       "namespace": "WitnessedDifference.RungIso.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2603,20 +2702,24 @@
     },
     {
       "module": "Aleph.«1.1.0.0.156.ScopedAuthorization»",
-      "aliases": ["WitnessedDifference.ScopedAuthorization"],,
+      "aliases": [
+        "WitnessedDifference.ScopedAuthorization"
+      ],
       "namespace": "WitnessedDifference.ScopedAuthorization.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "WitnessedDifference.FamilyKnowledge"
+        "FamilyKnowledge"
       ],
       "receipt": "dag/derivations/integration/evidence/lean_receipts/wdp_scoped_authorization_verification.json"
     },
     {
       "module": "Aleph.«1.1.0.0.146.Regime4Uncollapse»",
-      "aliases": ["WitnessedDifference.Regime4Uncollapse"],,
+      "aliases": [
+        "WitnessedDifference.Regime4Uncollapse"
+      ],
       "namespace": "WitnessedDifference.Regime4Uncollapse.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2731,7 +2834,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.154.RungRoundCounts»",
-      "aliases": ["WitnessedDifference.RungRoundCounts"],,
+      "aliases": [
+        "WitnessedDifference.RungRoundCounts"
+      ],
       "namespace": "WitnessedDifference.RungRoundCounts.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2744,7 +2849,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.36.GenesisIsoTransport»",
-      "aliases": ["WitnessedDifference.GenesisIsoTransport"],,
+      "aliases": [
+        "WitnessedDifference.GenesisIsoTransport"
+      ],
       "namespace": "WitnessedDifference.GenesisIsoTransport.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2757,7 +2864,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.166.StakeDemandInertia»",
-      "aliases": ["WitnessedDifference.StakeDemandInertia"],,
+      "aliases": [
+        "WitnessedDifference.StakeDemandInertia"
+      ],
       "namespace": "WitnessedDifference.StakeDemandInertia.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2770,7 +2879,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.174.TwoNessFloor»",
-      "aliases": ["WitnessedDifference.TwoNessFloor"],,
+      "aliases": [
+        "WitnessedDifference.TwoNessFloor"
+      ],
       "namespace": "WitnessedDifference.TwoNessFloor.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2783,7 +2894,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.160.SeparationNeedsMention»",
-      "aliases": ["WitnessedDifference.SeparationNeedsMention"],,
+      "aliases": [
+        "WitnessedDifference.SeparationNeedsMention"
+      ],
       "namespace": "WitnessedDifference.SeparationNeedsMention.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2796,7 +2909,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.155.RungSuccessionCount»",
-      "aliases": ["WitnessedDifference.RungSuccessionCount"],,
+      "aliases": [
+        "WitnessedDifference.RungSuccessionCount"
+      ],
       "namespace": "WitnessedDifference.RungSuccessionCount.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2821,7 +2936,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.151.RungAutomorphismMeet»",
-      "aliases": ["WitnessedDifference.RungAutomorphismMeet"],,
+      "aliases": [
+        "WitnessedDifference.RungAutomorphismMeet"
+      ],
       "namespace": "WitnessedDifference.RungAutomorphismMeet.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2834,7 +2951,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.90.LawfulDiagonal»",
-      "aliases": ["WitnessedDifference.LawfulDiagonal"],,
+      "aliases": [
+        "WitnessedDifference.LawfulDiagonal"
+      ],
       "namespace": "WitnessedDifference.LawfulDiagonal.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2861,7 +2980,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.23.FeedbackRecordCost»",
-      "aliases": ["WitnessedDifference.FeedbackRecordCost"],,
+      "aliases": [
+        "WitnessedDifference.FeedbackRecordCost"
+      ],
       "namespace": "WitnessedDifference.FeedbackRecordCost.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2874,7 +2995,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.24.FeedbackRecordReach»",
-      "aliases": ["WitnessedDifference.FeedbackRecordReach"],,
+      "aliases": [
+        "WitnessedDifference.FeedbackRecordReach"
+      ],
       "namespace": "WitnessedDifference.FeedbackRecordReach.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2887,7 +3010,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.89.IdentificationUndo»",
-      "aliases": ["WitnessedDifference.IdentificationUndo"],,
+      "aliases": [
+        "WitnessedDifference.IdentificationUndo"
+      ],
       "namespace": "WitnessedDifference.IdentificationUndo.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2900,7 +3025,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.5.CarryingMapObstruction»",
-      "aliases": ["WitnessedDifference.CarryingMapObstruction"],,
+      "aliases": [
+        "WitnessedDifference.CarryingMapObstruction"
+      ],
       "namespace": "WitnessedDifference.CarryingMapObstruction.",
       "allowed_axioms": [
         "Quot.sound",
@@ -2913,7 +3040,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.26.FilledMarkCost»",
-      "aliases": ["WitnessedDifference.FilledMarkCost"],,
+      "aliases": [
+        "WitnessedDifference.FilledMarkCost"
+      ],
       "namespace": "WitnessedDifference.FilledMarkCost.",
       "allowed_axioms": [
         "Quot.sound",
@@ -3014,7 +3143,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.10.DetectorAdmissionLemmas»",
-      "aliases": ["WitnessedDifference.DetectorAdmissionLemmas"],,
+      "aliases": [
+        "WitnessedDifference.DetectorAdmissionLemmas"
+      ],
       "namespace": "WitnessedDifference.DetectorAdmissionLemmas.",
       "allowed_axioms": [
         "Quot.sound",
@@ -3073,7 +3204,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.21.EvaluatorGluingDefect»",
-      "aliases": ["WitnessedDifference.EvaluatorGluingDefect"],,
+      "aliases": [
+        "WitnessedDifference.EvaluatorGluingDefect"
+      ],
       "namespace": "WitnessedDifference.EvaluatorGluingDefect.",
       "allowed_axioms": [
         "Quot.sound",
@@ -3593,7 +3726,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.197.ZeroObstructionWithoutFidelity»",
-      "aliases": ["WitnessedDifference.ZeroObstructionWithoutFidelity"],,
+      "aliases": [
+        "WitnessedDifference.ZeroObstructionWithoutFidelity"
+      ],
       "namespace": "WitnessedDifference.ZeroObstructionWithoutFidelity.",
       "allowed_axioms": [
         "Quot.sound",
@@ -3661,14 +3796,16 @@
     },
     {
       "module": "Aleph.«1.1.0.0.137.PrimitivePassage»",
-      "aliases": ["WitnessedDifference.PrimitivePassage"],,
+      "aliases": [
+        "WitnessedDifference.PrimitivePassage"
+      ],
       "namespace": "WitnessedDifference.PrimitivePassage.",
       "allowed_axioms": [
         "Quot.sound",
         "propext"
       ],
       "imports": [
-        "PrimitiveDifference"
+        "Aleph.«0.0.2.1.0.PrimitiveDifference»"
       ],
       "receipt": "dag/derivations/08_succession/evidence/lean_receipts/wdp_primitive_passage_verification.json"
     },
@@ -3688,7 +3825,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.162.SignatureCensus»",
-      "aliases": ["WitnessedDifference.SignatureCensus"],,
+      "aliases": [
+        "WitnessedDifference.SignatureCensus"
+      ],
       "namespace": "WitnessedDifference.SignatureCensus.",
       "allowed_axioms": [
         "Quot.sound",
@@ -3859,7 +3998,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.161.ShadowPhaseBlindDescent»",
-      "aliases": ["WitnessedDifference.ShadowPhaseBlindDescent"],,
+      "aliases": [
+        "WitnessedDifference.ShadowPhaseBlindDescent"
+      ],
       "namespace": "WitnessedDifference.ShadowPhaseBlindDescent.",
       "allowed_axioms": [
         "Quot.sound",
@@ -3896,7 +4037,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.132.Owe41Counterexample»",
-      "aliases": ["WitnessedDifference.Owe41Counterexample"],,
+      "aliases": [
+        "WitnessedDifference.Owe41Counterexample"
+      ],
       "namespace": "WitnessedDifference.Owe41Counterexample.",
       "allowed_axioms": [
         "Quot.sound",
@@ -4006,7 +4149,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.0.AccountabilityInstances»",
-      "aliases": ["WitnessedDifference.AccountabilityInstances"],,
+      "aliases": [
+        "WitnessedDifference.AccountabilityInstances"
+      ],
       "namespace": "WitnessedDifference.AccountabilityInstances.",
       "allowed_axioms": [
         "Quot.sound",
@@ -4105,7 +4250,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.190.WitnessRoleAdapter»",
-      "aliases": ["WitnessedDifference.WitnessRoleAdapter"],,
+      "aliases": [
+        "WitnessedDifference.WitnessRoleAdapter"
+      ],
       "namespace": "WitnessedDifference.WitnessRoleAdapter.",
       "allowed_axioms": [
         "propext"
@@ -4196,7 +4343,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.122.ObserverReadout»",
-      "aliases": ["WitnessedDifference.ObserverReadout"],,
+      "aliases": [
+        "WitnessedDifference.ObserverReadout"
+      ],
       "namespace": "WitnessedDifference.ObserverReadout.",
       "allowed_axioms": [
         "propext"
@@ -4208,7 +4357,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.192.WolandFinalCandidate»",
-      "aliases": ["WitnessedDifference.WolandFinalCandidate"],,
+      "aliases": [
+        "WitnessedDifference.WolandFinalCandidate"
+      ],
       "namespace": "WitnessedDifference.WolandFinalCandidate.",
       "allowed_axioms": [],
       "imports": [
@@ -4218,7 +4369,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.191.WolandAcceptanceSuccessor»",
-      "aliases": ["WitnessedDifference.WolandAcceptanceSuccessor"],,
+      "aliases": [
+        "WitnessedDifference.WolandAcceptanceSuccessor"
+      ],
       "namespace": "WitnessedDifference.WolandAcceptanceSuccessor.",
       "allowed_axioms": [],
       "imports": [
@@ -4228,7 +4381,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.196.WolandSuccessorRecheck»",
-      "aliases": ["WitnessedDifference.WolandSuccessorRecheck"],,
+      "aliases": [
+        "WitnessedDifference.WolandSuccessorRecheck"
+      ],
       "namespace": "WitnessedDifference.WolandSuccessorRecheck.",
       "allowed_axioms": [],
       "imports": [
@@ -4252,7 +4407,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.101.LggrIEvaluatorResidual»",
-      "aliases": ["WitnessedDifference.LggrIEvaluatorResidual"],,
+      "aliases": [
+        "WitnessedDifference.LggrIEvaluatorResidual"
+      ],
       "namespace": "WitnessedDifference.LggrIEvaluatorResidual.",
       "allowed_axioms": [
         "propext",
@@ -4266,7 +4423,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.102.LggrIFullResidual»",
-      "aliases": ["WitnessedDifference.LggrIFullResidual"],,
+      "aliases": [
+        "WitnessedDifference.LggrIFullResidual"
+      ],
       "namespace": "WitnessedDifference.LggrIFullResidual.",
       "allowed_axioms": [
         "propext",
@@ -4289,7 +4448,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.106.LggrIMetricDefinitions»",
-      "aliases": ["WitnessedDifference.LggrIMetricDefinitions"],,
+      "aliases": [
+        "WitnessedDifference.LggrIMetricDefinitions"
+      ],
       "namespace": "WitnessedDifference.LggrIMetricDefinitions.",
       "allowed_axioms": [
         "propext",
@@ -4304,7 +4465,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.96.LggrICountGap»",
-      "aliases": ["WitnessedDifference.LggrICountGap"],,
+      "aliases": [
+        "WitnessedDifference.LggrICountGap"
+      ],
       "namespace": "WitnessedDifference.LggrICountGap.",
       "allowed_axioms": [
         "propext",
@@ -4317,7 +4480,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.104.LggrILocalDashboard»",
-      "aliases": ["WitnessedDifference.LggrILocalDashboard"],,
+      "aliases": [
+        "WitnessedDifference.LggrILocalDashboard"
+      ],
       "namespace": "WitnessedDifference.LggrILocalDashboard.",
       "allowed_axioms": [
         "propext"
@@ -4329,7 +4494,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.105.LggrILocalQuotient»",
-      "aliases": ["WitnessedDifference.LggrILocalQuotient"],,
+      "aliases": [
+        "WitnessedDifference.LggrILocalQuotient"
+      ],
       "namespace": "WitnessedDifference.LggrILocalQuotient.",
       "allowed_axioms": [
         "propext",
@@ -4337,13 +4504,15 @@
       ],
       "imports": [
         "Aleph.«1.1.0.0.96.LggrICountGap»",
-        "ZeroEquivalence"
+        "Aleph.«0.0.2.1.1.ZeroEquivalence»"
       ],
       "receipt": "dag/derivations/09_information/der_9108/evidence/lean.json"
     },
     {
       "module": "Aleph.«1.1.0.0.108.LggrINormalForms»",
-      "aliases": ["WitnessedDifference.LggrINormalForms"],,
+      "aliases": [
+        "WitnessedDifference.LggrINormalForms"
+      ],
       "namespace": "WitnessedDifference.LggrINormalForms.",
       "allowed_axioms": [
         "propext"
@@ -4355,7 +4524,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.112.LggrIZeroGate»",
-      "aliases": ["WitnessedDifference.LggrIZeroGate"],,
+      "aliases": [
+        "WitnessedDifference.LggrIZeroGate"
+      ],
       "namespace": "WitnessedDifference.LggrIZeroGate.",
       "allowed_axioms": [
         "propext",
@@ -4368,7 +4539,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.97.LggrIDecomposition»",
-      "aliases": ["WitnessedDifference.LggrIDecomposition"],,
+      "aliases": [
+        "WitnessedDifference.LggrIDecomposition"
+      ],
       "namespace": "WitnessedDifference.LggrIDecomposition.",
       "allowed_axioms": [
         "propext",
@@ -4381,7 +4554,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.111.LggrISignedBalance»",
-      "aliases": ["WitnessedDifference.LggrISignedBalance"],,
+      "aliases": [
+        "WitnessedDifference.LggrISignedBalance"
+      ],
       "namespace": "WitnessedDifference.LggrISignedBalance.",
       "allowed_axioms": [
         "propext",
@@ -4403,7 +4578,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.99.LggrIDefectMoments»",
-      "aliases": ["WitnessedDifference.LggrIDefectMoments"],,
+      "aliases": [
+        "WitnessedDifference.LggrIDefectMoments"
+      ],
       "namespace": "WitnessedDifference.LggrIDefectMoments.",
       "allowed_axioms": [
         "propext",
@@ -4416,7 +4593,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.107.LggrINgdExposure»",
-      "aliases": ["WitnessedDifference.LggrINgdExposure"],,
+      "aliases": [
+        "WitnessedDifference.LggrINgdExposure"
+      ],
       "namespace": "WitnessedDifference.LggrINgdExposure.",
       "allowed_axioms": [
         "propext",
@@ -4429,7 +4608,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.100.LggrIDiagnosticQuotient»",
-      "aliases": ["WitnessedDifference.LggrIDiagnosticQuotient"],,
+      "aliases": [
+        "WitnessedDifference.LggrIDiagnosticQuotient"
+      ],
       "namespace": "WitnessedDifference.LggrIDiagnosticQuotient.",
       "allowed_axioms": [
         "propext",
@@ -4443,7 +4624,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.110.LggrIPacketInsufficiency»",
-      "aliases": ["WitnessedDifference.LggrIPacketInsufficiency"],,
+      "aliases": [
+        "WitnessedDifference.LggrIPacketInsufficiency"
+      ],
       "namespace": "WitnessedDifference.LggrIPacketInsufficiency.",
       "allowed_axioms": [
         "propext",
@@ -4456,7 +4639,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.109.LggrIOneBitReconstruction»",
-      "aliases": ["WitnessedDifference.LggrIOneBitReconstruction"],,
+      "aliases": [
+        "WitnessedDifference.LggrIOneBitReconstruction"
+      ],
       "namespace": "WitnessedDifference.LggrIOneBitReconstruction.",
       "allowed_axioms": [
         "propext",
@@ -4469,7 +4654,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.98.LggrIDefectKindNormalForm»",
-      "aliases": ["WitnessedDifference.LggrIDefectKindNormalForm"],,
+      "aliases": [
+        "WitnessedDifference.LggrIDefectKindNormalForm"
+      ],
       "namespace": "WitnessedDifference.LggrIDefectKindNormalForm.",
       "allowed_axioms": [
         "propext",
@@ -4482,7 +4669,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.94.LggrIBoolKeyMinimality»",
-      "aliases": ["WitnessedDifference.LggrIBoolKeyMinimality"],,
+      "aliases": [
+        "WitnessedDifference.LggrIBoolKeyMinimality"
+      ],
       "namespace": "WitnessedDifference.LggrIBoolKeyMinimality.",
       "allowed_axioms": [
         "propext",
@@ -4495,7 +4684,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.95.LggrICarrierKernel»",
-      "aliases": ["WitnessedDifference.LggrICarrierKernel"],,
+      "aliases": [
+        "WitnessedDifference.LggrICarrierKernel"
+      ],
       "namespace": "WitnessedDifference.LggrICarrierKernel.",
       "allowed_axioms": [
         "propext",
@@ -4508,7 +4699,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.103.LggrIGlobalFailure»",
-      "aliases": ["WitnessedDifference.LggrIGlobalFailure"],,
+      "aliases": [
+        "WitnessedDifference.LggrIGlobalFailure"
+      ],
       "namespace": "WitnessedDifference.LggrIGlobalFailure.",
       "allowed_axioms": [
         "propext",
@@ -4521,7 +4714,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.194.WolandNewestRecheck»",
-      "aliases": ["WitnessedDifference.WolandNewestRecheck"],,
+      "aliases": [
+        "WitnessedDifference.WolandNewestRecheck"
+      ],
       "namespace": "WitnessedDifference.WolandNewestRecheck.",
       "allowed_axioms": [
         "propext"
@@ -4531,7 +4726,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.195.WolandSelectedRecheckVerdict»",
-      "aliases": ["WitnessedDifference.WolandSelectedRecheckVerdict"],,
+      "aliases": [
+        "WitnessedDifference.WolandSelectedRecheckVerdict"
+      ],
       "namespace": "WitnessedDifference.WolandSelectedRecheckVerdict.",
       "allowed_axioms": [
         "propext"
@@ -4569,7 +4766,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.193.WolandFirstBindingMismatch»",
-      "aliases": ["WitnessedDifference.WolandFirstBindingMismatch"],,
+      "aliases": [
+        "WitnessedDifference.WolandFirstBindingMismatch"
+      ],
       "namespace": "WitnessedDifference.WolandFirstBindingMismatch.",
       "allowed_axioms": [
         "propext"
@@ -4629,7 +4828,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.22.ExpertAggregation»",
-      "aliases": ["WitnessedDifference.ExpertAggregation"],,
+      "aliases": [
+        "WitnessedDifference.ExpertAggregation"
+      ],
       "namespace": "WitnessedDifference.ExpertAggregation",
       "allowed_axioms": [
         "propext",
@@ -4666,21 +4867,25 @@
     },
     {
       "module": "Aleph.«1.1.0.0.143.ReceiptAdmission»",
-      "aliases": ["WitnessedDifference.ReceiptAdmission"],,
+      "aliases": [
+        "WitnessedDifference.ReceiptAdmission"
+      ],
       "namespace": "WitnessedDifference.ReceiptAdmission.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "WitnessedDifference.BoundaryReceipt",
+        "BoundaryReceipt",
         "Aleph.«1.1.0.0.29.FirstThings»"
       ],
       "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/receipt_admission_verification.replay-2026-11-24.json"
     },
     {
       "module": "Aleph.«1.1.0.0.144.ReceiptPartnerIncidence»",
-      "aliases": ["WitnessedDifference.ReceiptPartnerIncidence"],,
+      "aliases": [
+        "WitnessedDifference.ReceiptPartnerIncidence"
+      ],
       "namespace": "WitnessedDifference.ReceiptPartnerIncidence.",
       "allowed_axioms": [
         "propext",
@@ -5138,7 +5343,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.76.H3SeedEleventhThirteenth»",
-      "aliases": ["WitnessedDifference.H3SeedEleventhThirteenth"],,
+      "aliases": [
+        "WitnessedDifference.H3SeedEleventhThirteenth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3SeedEleventhThirteenth.",
       "allowed_axioms": [
@@ -5150,7 +5357,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.78.H3SeedFourteenFifteenNineteen»",
-      "aliases": ["WitnessedDifference.H3SeedFourteenFifteenNineteen"],,
+      "aliases": [
+        "WitnessedDifference.H3SeedFourteenFifteenNineteen"
+      ],
       "standalone": true,
       "namespace": "H3SeedFourteenFifteenNineteen.",
       "allowed_axioms": [
@@ -5162,7 +5371,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.86.H3SeedTwentyfourthFifth»",
-      "aliases": ["WitnessedDifference.H3SeedTwentyfourthFifth"],,
+      "aliases": [
+        "WitnessedDifference.H3SeedTwentyfourthFifth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3SeedTwentyfourthFifth.",
       "allowed_axioms": [
@@ -5174,7 +5385,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.52.H3DischargeBase»",
-      "aliases": ["WitnessedDifference.H3DischargeBase"],,
+      "aliases": [
+        "WitnessedDifference.H3DischargeBase"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeBase.",
       "allowed_axioms": [
@@ -5186,7 +5399,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.62.H3DischargeSecond»",
-      "aliases": ["WitnessedDifference.H3DischargeSecond"],,
+      "aliases": [
+        "WitnessedDifference.H3DischargeSecond"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeSecond.",
       "allowed_axioms": [
@@ -5209,7 +5424,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.59.H3DischargeFourth»",
-      "aliases": ["WitnessedDifference.H3DischargeFourth"],,
+      "aliases": [
+        "WitnessedDifference.H3DischargeFourth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeFourth.",
       "allowed_axioms": [
@@ -5221,7 +5438,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.57.H3DischargeFifth»",
-      "aliases": ["WitnessedDifference.H3DischargeFifth"],,
+      "aliases": [
+        "WitnessedDifference.H3DischargeFifth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeFifth.",
       "allowed_axioms": [
@@ -5233,7 +5452,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.65.H3DischargeSixth»",
-      "aliases": ["WitnessedDifference.H3DischargeSixth"],,
+      "aliases": [
+        "WitnessedDifference.H3DischargeSixth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeSixth.",
       "allowed_axioms": [
@@ -5245,7 +5466,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.63.H3DischargeSeventh»",
-      "aliases": ["WitnessedDifference.H3DischargeSeventh"],,
+      "aliases": [
+        "WitnessedDifference.H3DischargeSeventh"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeSeventh.",
       "allowed_axioms": [
@@ -5257,7 +5480,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.54.H3DischargeEighth»",
-      "aliases": ["WitnessedDifference.H3DischargeEighth"],,
+      "aliases": [
+        "WitnessedDifference.H3DischargeEighth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeEighth.",
       "allowed_axioms": [
@@ -5269,7 +5494,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.61.H3DischargeNinth»",
-      "aliases": ["WitnessedDifference.H3DischargeNinth"],,
+      "aliases": [
+        "WitnessedDifference.H3DischargeNinth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeNinth.",
       "allowed_axioms": [
@@ -5281,7 +5508,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.66.H3DischargeTenth»",
-      "aliases": ["WitnessedDifference.H3DischargeTenth"],,
+      "aliases": [
+        "WitnessedDifference.H3DischargeTenth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeTenth.",
       "allowed_axioms": [
@@ -5293,7 +5522,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.55.H3DischargeEleventh»",
-      "aliases": ["WitnessedDifference.H3DischargeEleventh"],,
+      "aliases": [
+        "WitnessedDifference.H3DischargeEleventh"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeEleventh.",
       "allowed_axioms": [
@@ -5305,7 +5536,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.68.H3DischargeTwelfth»",
-      "aliases": ["WitnessedDifference.H3DischargeTwelfth"],,
+      "aliases": [
+        "WitnessedDifference.H3DischargeTwelfth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeTwelfth.",
       "allowed_axioms": [
@@ -5317,7 +5550,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.67.H3DischargeThirteenth»",
-      "aliases": ["WitnessedDifference.H3DischargeThirteenth"],,
+      "aliases": [
+        "WitnessedDifference.H3DischargeThirteenth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeThirteenth.",
       "allowed_axioms": [
@@ -5329,7 +5564,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.58.H3DischargeFourteenth»",
-      "aliases": ["WitnessedDifference.H3DischargeFourteenth"],,
+      "aliases": [
+        "WitnessedDifference.H3DischargeFourteenth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeFourteenth.",
       "allowed_axioms": [
@@ -5341,7 +5578,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.56.H3DischargeFifteenth»",
-      "aliases": ["WitnessedDifference.H3DischargeFifteenth"],,
+      "aliases": [
+        "WitnessedDifference.H3DischargeFifteenth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeFifteenth.",
       "allowed_axioms": [
@@ -5353,7 +5592,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.64.H3DischargeSixteenth»",
-      "aliases": ["WitnessedDifference.H3DischargeSixteenth"],,
+      "aliases": [
+        "WitnessedDifference.H3DischargeSixteenth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeSixteenth.",
       "allowed_axioms": [
@@ -5365,7 +5606,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.53.H3DischargeEighteenth»",
-      "aliases": ["WitnessedDifference.H3DischargeEighteenth"],,
+      "aliases": [
+        "WitnessedDifference.H3DischargeEighteenth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeEighteenth.",
       "allowed_axioms": [
@@ -5377,7 +5620,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.60.H3DischargeNineteenth»",
-      "aliases": ["WitnessedDifference.H3DischargeNineteenth"],,
+      "aliases": [
+        "WitnessedDifference.H3DischargeNineteenth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeNineteenth.",
       "allowed_axioms": [
@@ -5389,7 +5634,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.69.H3DischargeTwentieth»",
-      "aliases": ["WitnessedDifference.H3DischargeTwentieth"],,
+      "aliases": [
+        "WitnessedDifference.H3DischargeTwentieth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeTwentieth.",
       "allowed_axioms": [
@@ -5401,7 +5648,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.71.H3DischargeTwentyfirst»",
-      "aliases": ["WitnessedDifference.H3DischargeTwentyfirst"],,
+      "aliases": [
+        "WitnessedDifference.H3DischargeTwentyfirst"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeTwentyfirst.",
       "allowed_axioms": [
@@ -5413,7 +5662,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.73.H3DischargeTwentysecond»",
-      "aliases": ["WitnessedDifference.H3DischargeTwentysecond"],,
+      "aliases": [
+        "WitnessedDifference.H3DischargeTwentysecond"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeTwentysecond.",
       "allowed_axioms": [
@@ -5425,7 +5676,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.74.H3DischargeTwentythird»",
-      "aliases": ["WitnessedDifference.H3DischargeTwentythird"],,
+      "aliases": [
+        "WitnessedDifference.H3DischargeTwentythird"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeTwentythird.",
       "allowed_axioms": [
@@ -5437,7 +5690,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.72.H3DischargeTwentyfourth»",
-      "aliases": ["WitnessedDifference.H3DischargeTwentyfourth"],,
+      "aliases": [
+        "WitnessedDifference.H3DischargeTwentyfourth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeTwentyfourth.",
       "allowed_axioms": [
@@ -5449,7 +5704,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.70.H3DischargeTwentyfifth»",
-      "aliases": ["WitnessedDifference.H3DischargeTwentyfifth"],,
+      "aliases": [
+        "WitnessedDifference.H3DischargeTwentyfifth"
+      ],
       "standalone": true,
       "namespace": "WitnessedDifference.H3DischargeTwentyfifth.",
       "allowed_axioms": [
@@ -5798,7 +6055,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.37.H3AccountBase»",
-      "aliases": ["WitnessedDifference.H3AccountBase"],,
+      "aliases": [
+        "WitnessedDifference.H3AccountBase"
+      ],
       "namespace": "WitnessedDifference.H3AccountBase.",
       "allowed_axioms": [
         "propext",
@@ -5809,7 +6068,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.38.H3AccountEighteenth»",
-      "aliases": ["WitnessedDifference.H3AccountEighteenth"],,
+      "aliases": [
+        "WitnessedDifference.H3AccountEighteenth"
+      ],
       "namespace": "WitnessedDifference.H3AccountEighteenth.",
       "allowed_axioms": [
         "propext",
@@ -5820,7 +6081,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.39.H3AccountEleventh»",
-      "aliases": ["WitnessedDifference.H3AccountEleventh"],,
+      "aliases": [
+        "WitnessedDifference.H3AccountEleventh"
+      ],
       "namespace": "WitnessedDifference.H3AccountEleventh.",
       "allowed_axioms": [
         "propext",
@@ -5831,7 +6094,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.40.H3AccountFifteenth»",
-      "aliases": ["WitnessedDifference.H3AccountFifteenth"],,
+      "aliases": [
+        "WitnessedDifference.H3AccountFifteenth"
+      ],
       "namespace": "WitnessedDifference.H3AccountFifteenth.",
       "allowed_axioms": [
         "propext",
@@ -5842,7 +6107,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.41.H3AccountFourteenth»",
-      "aliases": ["WitnessedDifference.H3AccountFourteenth"],,
+      "aliases": [
+        "WitnessedDifference.H3AccountFourteenth"
+      ],
       "namespace": "WitnessedDifference.H3AccountFourteenth.",
       "allowed_axioms": [
         "propext",
@@ -5853,7 +6120,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.42.H3AccountFourth»",
-      "aliases": ["WitnessedDifference.H3AccountFourth"],,
+      "aliases": [
+        "WitnessedDifference.H3AccountFourth"
+      ],
       "namespace": "WitnessedDifference.H3AccountFourth.",
       "allowed_axioms": [
         "propext",
@@ -5864,7 +6133,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.43.H3AccountNineteenth»",
-      "aliases": ["WitnessedDifference.H3AccountNineteenth"],,
+      "aliases": [
+        "WitnessedDifference.H3AccountNineteenth"
+      ],
       "namespace": "WitnessedDifference.H3AccountNineteenth.",
       "allowed_axioms": [
         "propext",
@@ -5885,7 +6156,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.44.H3AccountSecond»",
-      "aliases": ["WitnessedDifference.H3AccountSecond"],,
+      "aliases": [
+        "WitnessedDifference.H3AccountSecond"
+      ],
       "namespace": "WitnessedDifference.H3AccountSecond.",
       "allowed_axioms": [
         "propext",
@@ -5896,7 +6169,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.45.H3AccountSeventh»",
-      "aliases": ["WitnessedDifference.H3AccountSeventh"],,
+      "aliases": [
+        "WitnessedDifference.H3AccountSeventh"
+      ],
       "namespace": "WitnessedDifference.H3AccountSeventh.",
       "allowed_axioms": [
         "propext",
@@ -5907,7 +6182,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.46.H3AccountSixteenth»",
-      "aliases": ["WitnessedDifference.H3AccountSixteenth"],,
+      "aliases": [
+        "WitnessedDifference.H3AccountSixteenth"
+      ],
       "namespace": "WitnessedDifference.H3AccountSixteenth.",
       "allowed_axioms": [
         "propext",
@@ -5928,7 +6205,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.47.H3AccountThirteenth»",
-      "aliases": ["WitnessedDifference.H3AccountThirteenth"],,
+      "aliases": [
+        "WitnessedDifference.H3AccountThirteenth"
+      ],
       "namespace": "WitnessedDifference.H3AccountThirteenth.",
       "allowed_axioms": [
         "propext",
@@ -5939,7 +6218,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.48.H3AccountTwelfth»",
-      "aliases": ["WitnessedDifference.H3AccountTwelfth"],,
+      "aliases": [
+        "WitnessedDifference.H3AccountTwelfth"
+      ],
       "namespace": "WitnessedDifference.H3AccountTwelfth.",
       "allowed_axioms": [
         "propext",
@@ -5950,7 +6231,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.49.H3AccountTwentieth»",
-      "aliases": ["WitnessedDifference.H3AccountTwentieth"],,
+      "aliases": [
+        "WitnessedDifference.H3AccountTwentieth"
+      ],
       "namespace": "WitnessedDifference.H3AccountTwentieth.",
       "allowed_axioms": [
         "propext",
@@ -5971,7 +6254,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.50.H3AccountTwentyfirst»",
-      "aliases": ["WitnessedDifference.H3AccountTwentyfirst"],,
+      "aliases": [
+        "WitnessedDifference.H3AccountTwentyfirst"
+      ],
       "namespace": "WitnessedDifference.H3AccountTwentyfirst.",
       "allowed_axioms": [
         "propext",
@@ -5982,7 +6267,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.51.H3AccountTwentyfourth»",
-      "aliases": ["WitnessedDifference.H3AccountTwentyfourth"],,
+      "aliases": [
+        "WitnessedDifference.H3AccountTwentyfourth"
+      ],
       "namespace": "WitnessedDifference.H3AccountTwentyfourth.",
       "allowed_axioms": [
         "propext",
@@ -5993,7 +6280,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.75.H3SeedBaseSecond»",
-      "aliases": ["WitnessedDifference.H3SeedBaseSecond"],,
+      "aliases": [
+        "WitnessedDifference.H3SeedBaseSecond"
+      ],
       "namespace": "WitnessedDifference.H3SeedBaseSecond.",
       "allowed_axioms": [
         "propext",
@@ -6008,7 +6297,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.77.H3SeedFifth»",
-      "aliases": ["WitnessedDifference.H3SeedFifth"],,
+      "aliases": [
+        "WitnessedDifference.H3SeedFifth"
+      ],
       "namespace": "WitnessedDifference.H3SeedFifth.",
       "allowed_axioms": [
         "propext",
@@ -6021,7 +6312,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.79.H3SeedNinthTenth»",
-      "aliases": ["WitnessedDifference.H3SeedNinthTenth"],,
+      "aliases": [
+        "WitnessedDifference.H3SeedNinthTenth"
+      ],
       "namespace": "WitnessedDifference.H3SeedNinthTenth.",
       "allowed_axioms": [
         "propext",
@@ -6034,7 +6327,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.80.H3SeedSeventeenFamily»",
-      "aliases": ["WitnessedDifference.H3SeedSeventeenFamily"],,
+      "aliases": [
+        "WitnessedDifference.H3SeedSeventeenFamily"
+      ],
       "namespace": "WitnessedDifference.H3SeedSeventeenFamily.",
       "allowed_axioms": [
         "propext",
@@ -6059,7 +6354,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.81.H3SeedSeventhEighth»",
-      "aliases": ["WitnessedDifference.H3SeedSeventhEighth"],,
+      "aliases": [
+        "WitnessedDifference.H3SeedSeventhEighth"
+      ],
       "namespace": "WitnessedDifference.H3SeedSeventhEighth.",
       "allowed_axioms": [
         "propext",
@@ -6070,7 +6367,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.82.H3SeedSixteenth»",
-      "aliases": ["WitnessedDifference.H3SeedSixteenth"],,
+      "aliases": [
+        "WitnessedDifference.H3SeedSixteenth"
+      ],
       "namespace": "WitnessedDifference.H3SeedSixteenth.",
       "allowed_axioms": [
         "propext",
@@ -6085,7 +6384,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.83.H3SeedSixth»",
-      "aliases": ["WitnessedDifference.H3SeedSixth"],,
+      "aliases": [
+        "WitnessedDifference.H3SeedSixth"
+      ],
       "namespace": "WitnessedDifference.H3SeedSixth.",
       "allowed_axioms": [
         "propext",
@@ -6096,7 +6397,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.84.H3SeedTenth»",
-      "aliases": ["WitnessedDifference.H3SeedTenth"],,
+      "aliases": [
+        "WitnessedDifference.H3SeedTenth"
+      ],
       "namespace": "WitnessedDifference.H3SeedTenth.",
       "allowed_axioms": [
         "propext",
@@ -6107,7 +6410,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.85.H3SeedThirdFourth»",
-      "aliases": ["WitnessedDifference.H3SeedThirdFourth"],,
+      "aliases": [
+        "WitnessedDifference.H3SeedThirdFourth"
+      ],
       "namespace": "WitnessedDifference.H3SeedThirdFourth.",
       "allowed_axioms": [
         "propext",
@@ -6120,7 +6425,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.87.H3SeedTwentysecond»",
-      "aliases": ["WitnessedDifference.H3SeedTwentysecond"],,
+      "aliases": [
+        "WitnessedDifference.H3SeedTwentysecond"
+      ],
       "namespace": "WitnessedDifference.H3SeedTwentysecond.",
       "allowed_axioms": [
         "propext",
@@ -6131,7 +6438,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.88.H3SeedTwentythird»",
-      "aliases": ["WitnessedDifference.H3SeedTwentythird"],,
+      "aliases": [
+        "WitnessedDifference.H3SeedTwentythird"
+      ],
       "namespace": "WitnessedDifference.H3SeedTwentythird.",
       "allowed_axioms": [
         "propext",
@@ -7298,7 +7607,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.30.FloorDependencyLedger»",
-      "aliases": ["WitnessedDifference.FloorDependencyLedger"],,
+      "aliases": [
+        "WitnessedDifference.FloorDependencyLedger"
+      ],
       "namespace": "WitnessedDifference.FloorDependencyLedger.",
       "allowed_axioms": [
         "propext",
@@ -7512,15 +7823,17 @@
     },
     {
       "module": "Aleph.«1.1.0.0.91.LeftTailMinimality»",
-      "aliases": ["WitnessedDifference.LeftTailMinimality"],,
+      "aliases": [
+        "WitnessedDifference.LeftTailMinimality"
+      ],
       "namespace": "WitnessedDifference.LeftTailMinimality.",
       "allowed_axioms": [
         "propext",
         "Quot.sound"
       ],
       "imports": [
-        "Research.UnnamedStructure.C6.OrientationPrice",
-        "Research.UnnamedStructure.C3.ApartnessFibres",
+        "Aleph.ResearchOrientationPrice",
+        "Aleph.ResearchApartnessFibres",
         "Aleph.«1.1.0.0.29.FirstThings»"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_left_tail_minimality_verification.replay-2026-11-24.json"
@@ -7577,7 +7890,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.169.SuccessionTranslationTotals»",
-      "aliases": ["WitnessedDifference.SuccessionTranslationTotals"],,
+      "aliases": [
+        "WitnessedDifference.SuccessionTranslationTotals"
+      ],
       "namespace": "WitnessedDifference.SuccessionTranslationTotals.",
       "allowed_axioms": [
         "propext",
@@ -7694,7 +8009,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.114.LocalGlobalObstructionSchema»",
-      "aliases": ["WitnessedDifference.LocalGlobalObstructionSchema"],,
+      "aliases": [
+        "WitnessedDifference.LocalGlobalObstructionSchema"
+      ],
       "namespace": "WitnessedDifference.LocalGlobalObstructionSchema.",
       "allowed_axioms": [
         "propext",
@@ -7832,7 +8149,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.27.FiniteCorrespondenceGate»",
-      "aliases": ["WitnessedDifference.FiniteCorrespondenceGate"],,
+      "aliases": [
+        "WitnessedDifference.FiniteCorrespondenceGate"
+      ],
       "namespace": "WitnessedDifference.FiniteCorrespondenceGate.",
       "allowed_axioms": [
         "propext",
@@ -7843,7 +8162,7 @@
         "Aleph.«1.1.0.0.114.LocalGlobalObstructionSchema»",
         "WitnessedDifference.NonabelianCurvatureShadow",
         "Aleph.«1.1.0.0.28.FiniteHermitianization»",
-        "BlackHoles.HappyMincut"
+        "HappyMincut"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_finite_correspondence_gate_verification.json"
     },
@@ -7900,7 +8219,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.20.EngineReasoningGates»",
-      "aliases": ["WitnessedDifference.EngineReasoningGates"],,
+      "aliases": [
+        "WitnessedDifference.EngineReasoningGates"
+      ],
       "namespace": "WitnessedDifference.EngineReasoningGates.",
       "allowed_axioms": [
         "propext",
@@ -7918,7 +8239,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.172.TranscriptEvaluatorConverse»",
-      "aliases": ["WitnessedDifference.TranscriptEvaluatorConverse"],,
+      "aliases": [
+        "WitnessedDifference.TranscriptEvaluatorConverse"
+      ],
       "namespace": "WitnessedDifference.TranscriptEvaluatorConverse.",
       "allowed_axioms": [
         "propext",
@@ -7931,7 +8254,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.176.UnaryCheckConverse»",
-      "aliases": ["WitnessedDifference.UnaryCheckConverse"],,
+      "aliases": [
+        "WitnessedDifference.UnaryCheckConverse"
+      ],
       "namespace": "WitnessedDifference.UnaryCheckConverse.",
       "allowed_axioms": [
         "propext",
@@ -7957,7 +8282,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.152.RungDemandAndClassCount»",
-      "aliases": ["WitnessedDifference.RungDemandAndClassCount"],,
+      "aliases": [
+        "WitnessedDifference.RungDemandAndClassCount"
+      ],
       "namespace": "WitnessedDifference.RungDemandAndClassCount.",
       "allowed_axioms": [
         "propext",
@@ -7972,7 +8299,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.170.SwarmClaimLedgerContract»",
-      "aliases": ["WitnessedDifference.SwarmClaimLedgerContract"],,
+      "aliases": [
+        "WitnessedDifference.SwarmClaimLedgerContract"
+      ],
       "namespace": "WitnessedDifference.SwarmClaimLedgerContract.",
       "allowed_axioms": [
         "propext",
@@ -7986,7 +8315,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.159.SelfUpdateAdoptionGate»",
-      "aliases": ["WitnessedDifference.SelfUpdateAdoptionGate"],,
+      "aliases": [
+        "WitnessedDifference.SelfUpdateAdoptionGate"
+      ],
       "namespace": "WitnessedDifference.SelfUpdateAdoptionGate.",
       "allowed_axioms": [
         "propext",
@@ -8001,7 +8332,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.142.ReachCheckerAsReach»",
-      "aliases": ["WitnessedDifference.ReachCheckerAsReach"],,
+      "aliases": [
+        "WitnessedDifference.ReachCheckerAsReach"
+      ],
       "namespace": "WitnessedDifference.ReachCheckerAsReach.",
       "allowed_axioms": [
         "propext",
@@ -8015,7 +8348,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.148.ResidueRefinement»",
-      "aliases": ["WitnessedDifference.ResidueRefinement"],,
+      "aliases": [
+        "WitnessedDifference.ResidueRefinement"
+      ],
       "namespace": "WitnessedDifference.ResidueRefinement.",
       "allowed_axioms": [
         "propext",
@@ -8024,7 +8359,7 @@
       "imports": [
         "Reasoning.ReportClosure",
         "Reasoning.ReportDescent",
-        "Reasoning.SummarySufficiency",
+        "SummarySufficiency",
         "Aleph.«1.1.0.0.28.FiniteHermitianization»"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_residue_refinement_verification.compat-4.33.json"
@@ -8047,7 +8382,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.18.EngineObstructionGate»",
-      "aliases": ["WitnessedDifference.EngineObstructionGate"],,
+      "aliases": [
+        "WitnessedDifference.EngineObstructionGate"
+      ],
       "namespace": "WitnessedDifference.EngineObstructionGate.",
       "allowed_axioms": [
         "propext",
@@ -8119,7 +8456,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.16.EngineCertificateBoundary»",
-      "aliases": ["WitnessedDifference.EngineCertificateBoundary"],,
+      "aliases": [
+        "WitnessedDifference.EngineCertificateBoundary"
+      ],
       "namespace": "WitnessedDifference.EngineCertificateBoundary.",
       "allowed_axioms": [
         "propext",
@@ -8156,7 +8495,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.92.LeftoverTotality»",
-      "aliases": ["WitnessedDifference.LeftoverTotality"],,
+      "aliases": [
+        "WitnessedDifference.LeftoverTotality"
+      ],
       "namespace": "WitnessedDifference.LeftoverTotality.",
       "allowed_axioms": [
         "Quot.sound",
@@ -8182,7 +8523,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.113.ListingAttainment»",
-      "aliases": ["WitnessedDifference.ListingAttainment"],,
+      "aliases": [
+        "WitnessedDifference.ListingAttainment"
+      ],
       "namespace": "WitnessedDifference.ListingAttainment.",
       "allowed_axioms": [
         "Quot.sound",
@@ -8207,7 +8550,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.31.FormExhaustionSteps»",
-      "aliases": ["WitnessedDifference.FormExhaustionSteps"],,
+      "aliases": [
+        "WitnessedDifference.FormExhaustionSteps"
+      ],
       "namespace": "WitnessedDifference.FormExhaustionSteps.",
       "allowed_axioms": [
         "Quot.sound",
@@ -8232,7 +8577,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.118.NamedRelationProjection»",
-      "aliases": ["WitnessedDifference.NamedRelationProjection"],,
+      "aliases": [
+        "WitnessedDifference.NamedRelationProjection"
+      ],
       "namespace": "WitnessedDifference.NamedRelationProjection.",
       "allowed_axioms": [
         "Quot.sound",
@@ -8246,7 +8593,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.25.FeedbackTransport»",
-      "aliases": ["WitnessedDifference.FeedbackTransport"],,
+      "aliases": [
+        "WitnessedDifference.FeedbackTransport"
+      ],
       "namespace": "WitnessedDifference.FeedbackTransport.",
       "allowed_axioms": [
         "Quot.sound",
@@ -8397,7 +8746,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.167.StakeMenuTransport»",
-      "aliases": ["WitnessedDifference.StakeMenuTransport"],,
+      "aliases": [
+        "WitnessedDifference.StakeMenuTransport"
+      ],
       "namespace": "WitnessedDifference.StakeMenuTransport.",
       "allowed_axioms": [
         "propext",
@@ -8412,7 +8763,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.171.TraceAndGluing»",
-      "aliases": ["WitnessedDifference.TraceAndGluing"],,
+      "aliases": [
+        "WitnessedDifference.TraceAndGluing"
+      ],
       "namespace": "WitnessedDifference.TraceAndGluing.",
       "allowed_axioms": [
         "propext",
@@ -8512,7 +8865,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.19.EnginePrefixSimulation»",
-      "aliases": ["WitnessedDifference.EnginePrefixSimulation"],,
+      "aliases": [
+        "WitnessedDifference.EnginePrefixSimulation"
+      ],
       "namespace": "WitnessedDifference.EnginePrefixSimulation.",
       "allowed_axioms": [
         "propext",
@@ -11475,19 +11830,23 @@
     },
     {
       "module": "Aleph.«1.1.0.0.29.FirstThings»",
-      "aliases": ["WitnessedDifference.FirstThings"],,
+      "aliases": [
+        "WitnessedDifference.FirstThings"
+      ],
       "namespace": "WitnessedDifference.FirstThings",
       "allowed_axioms": [
         "Quot.sound"
       ],
       "imports": [
-        "Research.UnnamedStructure.C2.UnnamedStructure"
+        "Aleph.ResearchUnnamedStructure"
       ],
       "receipt": "dag/derivations/01_pregenesis/evidence/lean_receipts/relocation/first_things_verification.replay-2026-11-24.json"
     },
     {
       "module": "Aleph.«1.1.0.0.177.ValidTimelikeJunction»",
-      "aliases": ["WitnessedDifference.ValidTimelikeJunction"],,
+      "aliases": [
+        "WitnessedDifference.ValidTimelikeJunction"
+      ],
       "namespace": "WitnessedDifference.ValidTimelikeJunction.",
       "allowed_axioms": [
         "propext",
@@ -11515,7 +11874,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.7.ChalmersCoreBridge»",
-      "aliases": ["WitnessedDifference.ChalmersCoreBridge"],,
+      "aliases": [
+        "WitnessedDifference.ChalmersCoreBridge"
+      ],
       "namespace": "WitnessedDifference.ChalmersCoreBridge.",
       "allowed_axioms": [
         "propext",
@@ -11530,7 +11891,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.6.CechToHolonomyBridge»",
-      "aliases": ["WitnessedDifference.CechToHolonomyBridge"],,
+      "aliases": [
+        "WitnessedDifference.CechToHolonomyBridge"
+      ],
       "namespace": "WitnessedDifference.CechToHolonomyBridge.",
       "allowed_axioms": [
         "propext",
@@ -11548,7 +11911,9 @@
     },
     {
       "module": "Aleph.«1.1.0.0.12.DyadicEncounterHandover»",
-      "aliases": ["WitnessedDifference.DyadicEncounterHandover"],,
+      "aliases": [
+        "WitnessedDifference.DyadicEncounterHandover"
+      ],
       "namespace": "WitnessedDifference.DyadicEncounterHandover.",
       "allowed_axioms": [
         "propext",
@@ -11558,14 +11923,16 @@
         "Reasoning.EncounterTestimony",
         "Reasoning.ReportDescent",
         "Aleph.«1.1.0.0.148.ResidueRefinement»",
-        "WitnessedDifference.NoSignallingCore",
+        "NoSignallingCore",
         "Aleph.«1.1.0.0.7.ChalmersCoreBridge»"
       ],
       "receipt": "dag/derivations/08_spine/evidence/lean_receipts/wdp_dyadic_encounter_handover_verification.compat-4.33.json"
     },
     {
       "module": "Aleph.«1.1.0.0.145.ReggeRenormalizationGate»",
-      "aliases": ["WitnessedDifference.ReggeRenormalizationGate"],,
+      "aliases": [
+        "WitnessedDifference.ReggeRenormalizationGate"
+      ],
       "namespace": "WitnessedDifference.ReggeRenormalizationGate.",
       "allowed_axioms": [
         "propext",
@@ -11575,7 +11942,7 @@
         "Reasoning.ReportDescent",
         "Aleph.«1.1.0.0.27.FiniteCorrespondenceGate»",
         "WitnessedDifference.CurvatureRefinement",
-        "WitnessedDifference.BoxSubdivision",
+        "BoxSubdivision",
         "Aleph.«1.1.0.0.114.LocalGlobalObstructionSchema»",
         "Aleph.«1.1.0.0.7.ChalmersCoreBridge»"
       ],

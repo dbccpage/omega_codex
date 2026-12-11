@@ -181,10 +181,16 @@ lean_lib OmegaCodexMathImports where
     `WitnessedDifference.WitnessedIdentityGroupoid, `WitnessedDifference.WitnessedUnivalencePrice
   ]
 
+lean_lib AlephBehavioralQuotientImports where
+  srcDir := "../Archive"
+  roots := #[`BehavioralQuotient]
+
 lean_lib AlephRelationImports where
   srcDir := ".."
   leanOptions := #[⟨`autoImplicit, true⟩]
   roots := #[
+    `Aleph.«1.1.0.0.28.FiniteHermitianization»,
+    `Aleph.«1.1.0.0.161.ShadowPhaseBlindDescent»,
     `Aleph.«0.0.0.0.0.Mark», `Aleph.«0.0.0.0.1.Relation», `Aleph.«0.0.0.0.2.Reports»,
     `Aleph.«0.0.0.0.3.Obstruction», `Aleph.«0.0.1.0.0.PointedRelations»,
     `Aleph.«0.0.1.1.0.BooleanDifference», `Aleph.«0.0.2.0.0.PointedInitiality»,

@@ -1,7 +1,7 @@
 {
   "verified": true,
-  "source": "fm/lean/WitnessedDifference/DetectorAdmissionLemmas.lean",
-  "source_sha256": "ff5d7033cf6c31f35ee03127c674954449e12e507c463af39999010f1bf1d8bf",
+  "source": "fm/lean/Aleph/1.1.0.0.10.DetectorAdmissionLemmas.lean",
+  "source_sha256": "464bc24e64b38eda698c6d7992a1a6b3860337c7b8fb52c33a87f109e423cbe4",
   "direct_imports": {},
   "import_closure": {},
   "toolchain": "leanprover/lean4:v4.33.0",

@@ -1,3 +1,4 @@
+import Aleph.«1.0.0.0.17.InertDiamond»
 import Aleph.«1.0.0.0.0.AdmitCore»
 import Aleph.«1.0.0.0.1.AdmitImport»
 import Aleph.«1.0.0.0.18.IntegralRefinementC3C6»
