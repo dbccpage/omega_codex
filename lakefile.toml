@@ -1663,8 +1663,6 @@ roots = [
   "OccurrenceLadder",
   "ProfilePreorderAndGenerator",
   "StagingRecovery",
-  "PrimitiveWitnessCompat",
-  "PrimitiveCats",
   "WitnessedDifference.GaussianIntQuantumReadout",
   "WitnessedDifference.OneWayReading",
   "WitnessedDifference.LeftTailMinimality",
@@ -1873,7 +1871,7 @@ roots = ["WitnessedDifference.Core"]
 name = "AnomalonCosmosRelationSources"
 srcDir = "fm/lean"
 roots = [
-  "AnomalonCosmos.PrimitiveDifference_sharedkernel_c90fbc22",
+  "AnomalonCosmos.LGGRPrimitiveDifference",
   "Aleph.«0.2.4.0.23.BoundaryWeights»",
   "Aleph.«0.4.4.0.23.Core»",
 ]
