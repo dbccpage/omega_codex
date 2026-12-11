@@ -37,3 +37,13 @@ Vol IV completion/descent, Vol V analytic layer, Vol VI–VIII entirely,
 statement-level equivalence with existing Aleph owners. See obstruction
 register. Strongest complete slice submitted per assignment §12 fallback,
 because the 429 hard stop made full absorption unverifiable in this run.
+
+## MUSE-002 correction (PR #1264 review)
+
+LggrCore is **not** to be integrated as a new canonical owner: its
+declarations duplicate statement-verified Aleph owners (Obstruction,
+Refinement, JointReports, LggrVIII, LggrI signed-balance/zero-gate).
+Joint refinement is least distinguishing (`joint_least`), not maximal.
+Nonzero defect does not imply nonfactorization (singleton
+counterexample). See `LGGR_RECONCILIATION_MUSE002.md`. Aggregate import
+proposal withdrawn pending residue decision.

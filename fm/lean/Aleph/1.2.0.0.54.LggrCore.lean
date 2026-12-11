@@ -1,7 +1,13 @@
 /-!
-# LggrCore — the reusable core of Local Green, Global Red
+# LggrCore — reconstruction experiment, NOT a canonical owner (MUSE-002)
 
 MUSE-001 absorption slice. Init only; no Mathlib, no axioms beyond core.
+MUSE-002 reconciliation: every declaration here duplicates a
+statement-verified Aleph owner except possibly `mass`/`mass_eq_zero_iff`
+in this exact List Int form (see LGGR_RECONCILIATION_MUSE002.md).
+Do not aggregate-import; canonical owners are Aleph.Obstruction,
+Aleph.Refinement, Aleph.JointReports, LggrVIII, LggrISignedBalance,
+LggrIZeroGate.
 
 Terms: holds_on an explicitly supplied carrier `X`, a report `π : X → R`
 and a demand `N : X → A` with independent codomains. No ambient container,
@@ -21,8 +27,10 @@ What this module derives from the elementary obstruction pattern
   (the Vol III criterion, here over `List Int`).
 
 What it deliberately does not claim: absence of a collision does not
-construct a decoder without a choice principle or a supplied section
-(`no_collision_no_decoder` is stated as the gap, not filled); metric,
+construct a decoder; the levels (no-collision / fiber constancy /
+descent onto realized reports / extension to all report values) are
+distinct, and the empty source refutes the choice framing
+(`Aleph.Obstruction.empty_source_no_factors`); metric,
 linear, completion, and probabilistic LGGR layers (Vol IV–VIII) need
 structure beyond this file and are registered as obstructions, not
 imported. AuthorityEffect: None.
@@ -71,8 +79,10 @@ def Refine (π : X → R) (q : X → A) : X → R × A :=
   fun x => (π x, q x)
 
 /-- The joint report (report paired with the demand itself) admits the
-    decoder `Prod.snd`. This is the maximal refinement, priced as such:
-    it buys factorization by reporting the answer. -/
+    decoder `Prod.snd`. Correction (MUSE-002): this is the LEAST
+    distinguishing refinement (`Aleph.Refinement.joint_least`), not
+    maximal; least separation is distinct from minimum encoding or
+    acquisition cost. -/
 theorem joint_factors (π : X → R) (N : X → A) :
     Factors (Refine π N) N :=
   ⟨Prod.snd, fun _ => rfl⟩

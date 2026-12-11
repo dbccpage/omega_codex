@@ -4,27 +4,27 @@
     {
       "id": "obstruction",
       "kind": "core",
-      "owner": "Aleph Obstruction.O / LggrCore.O"
+      "owner": "Aleph.Obstruction (statement-verified MUSE-002); LggrCore duplicate, retire"
     },
     {
       "id": "defect_calculus",
       "kind": "core",
-      "owner": "LggrCore.defect"
+      "owner": "LggrVIII.streaming_evalDefect_partition; LggrIDefectKindNormalForm; LggrCore duplicate"
     },
     {
       "id": "aggregation_mass",
       "kind": "core",
-      "owner": "LggrCore.mass"
+      "owner": "LggrISignedBalance; LggrIZeroGate; mass criterion residue in LggrCore (see reconciliation)"
     },
     {
       "id": "refinement_repair",
       "kind": "core",
-      "owner": "LggrCore.Refine"
+      "owner": "Aleph.Refinement (Joint, joint_least); Aleph.JointReports"
     },
     {
       "id": "completion_descent",
       "kind": "unresolved",
-      "owner": null
+      "owner": "partial: 1.2.0.0.17.DyadicThreadTopologyPrices (DER-14703); R1lim unlocated"
     },
     {
       "id": "seminormed_fibers",
@@ -39,7 +39,7 @@
     {
       "id": "streaming_prefix",
       "kind": "unresolved",
-      "owner": "LggrVIII (unverified)"
+      "owner": "LggrVIII (fetched truncated 415572/429590 B; named theorems verified present)"
     },
     {
       "id": "vol6_aggregation_adjoint",
@@ -56,8 +56,8 @@
     {
       "from": "obstruction",
       "to": "defect_calculus",
-      "kind": "derivation",
-      "note": "Delta!=0 is pointwise mismatch of product report vs demand"
+      "kind": "conditional_bridge",
+      "note": "CORRECTED MUSE-002: nonzero defect = specified product rule fails; does NOT imply nonfactorization (singleton counterexample). Bridge requires pairwise collision hypotheses."
     },
     {
       "from": "defect_calculus",
@@ -111,5 +111,6 @@
       "kind": "external",
       "note": "tags 086J/07KV cited in Vol IV"
     }
-  ]
+  ],
+  "muse002_corrections": "owners statement-verified where fetched; defect edge weakened"
 }

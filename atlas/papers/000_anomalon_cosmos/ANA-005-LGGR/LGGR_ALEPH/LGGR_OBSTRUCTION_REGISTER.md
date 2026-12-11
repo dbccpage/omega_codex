@@ -2,16 +2,22 @@
 
 **AuthorityEffect:** None. Obstructions preserved, not filled.
 
-1. **Decoder from absence.** ¬∃ collision does not construct a decoder in
-   Init-only Lean without choice or a supplied section. Aleph already
-   records this; LggrCore keeps it.
+1. **Decoder levels (corrected MUSE-002).** No-collision, fiber
+   constancy, descent onto realized reports, and extension to all report
+   values are four distinct levels. Empty source refutes the choice
+   framing: X=∅, R={*}, A=∅ has no pair and no decoder, and choice
+   cannot manufacture Unit→Empty (`empty_source_no_pair`,
+   `empty_source_no_factors`). Middle levels owned by QuotientDescent /
+   ObsDescent iff theorems.
 2. **Vol VI–VIII uninventoried.** HTTP 429 hard stop; claims not invented.
    Crosswalk carries OPEN placeholder rows.
-3. **Aleph module bodies unfetched.** Existing-owner column is by name/
-   listing/ledger, not verified statement equivalence. LggrVIII (429,590 B)
-   may already contain much of Vol VIII; unknown until fetched alone.
-4. **Completion layer absent.** No fetched Aleph owner for inverse-limit /
-   R¹lim / descent-from-completion (Vol IV). External tags cited in source.
+3. **Aleph bodies partially fetched (MUSE-002).** Ten named modules
+   fetched; core owners statement-verified. LggrVIII arrived truncated
+   (415,572 of 429,590 B); named theorems verified present, tail unseen.
+   Vol VI–VIII manuscripts still uninventoried.
+4. **Completion layer partial (corrected MUSE-002).** Dyadic-thread
+   nonattainment owned by DER-14703 module; inverse-limit / R¹lim /
+   descent-from-completion ownership still unlocated.
 5. **Analytic layer absent.** Seminormed fibers, compactness recovery
    constant, Minkowski repair distances need Mathlib or a declared bridge;
    Init-only core cannot state them. Not replaced by rational examples.

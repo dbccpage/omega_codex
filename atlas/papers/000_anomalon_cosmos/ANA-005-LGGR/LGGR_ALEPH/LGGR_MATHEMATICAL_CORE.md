@@ -20,12 +20,17 @@ escalations below. That boundary is the principal finding.
 ## The five expressions, related
 
 - `π(a)=π(b) ∧ N(a)≠N(b)` — the obstruction. Set-level, no structure.
-- `Δ_E = E_G − ∏E_i` — **specialization**: take π = local verdict vector,
-  N = global verdict; Δ≠0 at a point is a witnessed mismatch between the
-  product report's prediction and the demand. But Δ=0 is weaker than
-  no-collision: joint rejection (0,0,0) has Δ=0 with no acceptance, and
-  Δ is pointwise, while obstruction is pairwise. Identity: none.
-  Conditional bridge: Δ(a)≠0 ⇒ product report does not factor N at a.
+- `Δ_E = E_G − ∏E_i` — **specified-rule failure, not obstruction**
+  (corrected MUSE-002, review P1): Δ(a)≠0 says the product prediction
+  rule fails at `a`. It does not imply nonfactorization: singleton
+  X={a}, E1=E2=1, EG=0 gives Δ=−1 while the constant decoder f=0
+  recovers the global verdict. Hierarchy: nonzero defect = a specified
+  decoder fails; equal report / unequal demand = every deterministic
+  report-only decoder fails; positive optimal reconstruction error = no
+  decoder meets the declared accuracy; zero optimal error = infimum
+  statement; attained zero = a zero-error decoder exists. Δ=0 is also
+  weaker than no-collision: joint rejection (0,0,0) has Δ=0 with no
+  acceptance, and Δ is pointwise while obstruction is pairwise.
 - `im(D) ∩ ker(Q)` — **conditional**: in Vol V, All-Green with nonzero
   inconsistency iff defects lie in watcher kernels; the intersection form
   needs linear fibers + contractivity + `hnorm_zero`. Not derivable from
@@ -42,9 +47,16 @@ escalations below. That boundary is the principal finding.
 
 ## Core nodes (dependency order)
 
-1. **Obstruction / factorization.** Already in Aleph (`Obstruction.O`,
-   `Factors`, `O_blocks_factors`). New here: packaged with postprocessing,
-   refinement, restriction, joint-observer laws in one Init-only module.
+1. **Obstruction / factorization.** Already in Aleph, statement-verified
+   MUSE-002: `Aleph.Obstruction.O/Factors/O_blocks_factors/RelWitness`
+   (universe-polymorphic), `Aleph.Refinement.Joint/joint_adequate/
+   joint_eq_iff/joint_least/adequate_preserves`, `Aleph.JointReports`,
+   `LggrVIII.postprocessing_preserves_streaming_collision`,
+   `LggrVIII.streaming_evalDefect_partition`, `LggrISignedBalance`,
+   `LggrIZeroGate`. LggrCore duplicates these; see reconciliation report.
+   Joint refinement is the **least** distinguishing refinement
+   (`joint_least`), not maximal; least separation is distinct from
+   minimum encoding or acquisition cost.
 2. **Defect calculus.** Δ trichotomy, count identities, kernel composition
    under G1–G4. Needs: integers, order for signed residual. Aleph had the
    counterexample (`1.2.0.0.0.LGGR`); the calculus as reusable lemmas is new.
@@ -53,13 +65,24 @@ escalations below. That boundary is the principal finding.
    "aggregate green" splits from "pointwise green" — a distinction, kept.
 4. **Refinement / repair / witness.** Separating coordinate resolves a
    named collision; constant coordinate resolves nothing; joint report
-   factors at the price of reporting the answer. Decoder from mere
-   absence of collision: **not constructible** without choice/section —
-   preserved as obstruction, not filled.
+   is least distinguishing (`joint_least`). Decoder levels are distinct
+   (corrected MUSE-002): no witnessed collision / fiber constancy /
+   descent onto realized reports / extension to all report values.
+   Empty source (X=∅, R={*}, A=∅) has no pair and no decoder R→A;
+   choice cannot help (`empty_source_no_pair`,
+   `empty_source_no_factors`). Quotient descent machinery exists
+   (`QuotientDescent.factors_iff_class_constant`, `ObsDescent`
+   descend/deltaDescend iff theorems) and owns the middle levels.
 5. **Completion / descent (Vol IV).** Inverse systems, 2-adic thread
    3x_n+1=(−2)^n with no integral global solution, R¹lim. Needs: directed
    systems, abelian groups, metric completion, derived limits (external
-   tags 086J/07KV cited, not reproved). Nothing in fetched Aleph owns this.
+   tags 086J/07KV cited, not reproved). Correction MUSE-002: Aleph does
+   own a dyadic-thread nonattainment witness —
+   `1.2.0.0.17.DyadicThreadTopologyPrices` (DER-14703):
+   `thirdThread_prefix_indistinguishable` (every finite prefix matched
+   by an integer thread) with `not_isIntegerThread_thirdThread` (exact
+   recovery fails). Criterion-indexed sameness without distance/epsilon.
+   R¹lim ownership remains unlocated.
 6. **Seminormed fibers (Vol V).** J^a ≤ I, blind-spot characterization,
    no-recovery by scaling, finite-dim recovery constant (compactness —
    first analytic step, prose-only in source). Needs: linear + seminorm +
