@@ -2,6 +2,7 @@ import Aleph.«0.0.0.0.0.Mark»
 import Aleph.«0.0.0.0.1.Relation»
 import Aleph.«0.0.0.0.2.Reports»
 import Aleph.«0.0.0.0.3.Obstruction»
+import Aleph.«0.0.0.0.7.CriterionRetention»
 import Aleph.«0.0.0.0.4.Refinement»
 import Aleph.«0.0.1.0.0.PointedRelations»
 import Aleph.«0.0.1.1.0.BooleanDifference»
@@ -56,6 +57,7 @@ The original section identifiers below point into the Cosmos DAG.
 | `Aleph.«0.0.0.0.1.Relation»` | `ofComparison`, trivial relation on the mark, `Irrefl`, `Witnessed` |
 | `Aleph.«0.0.0.0.2.Reports»` | `Report`, `Demand`, one-valued occasion report |
 | `Aleph.«0.0.0.0.3.Obstruction»` | `O`, `Factors`, `Cert`, empty-source counterexample |
+| `Aleph.«0.0.0.0.7.CriterionRetention»` | criterion-relative retention, judged recovery, and composition; analysis-free bridge for tower constructions |
 | `Aleph.«0.0.0.0.4.Refinement»` | `Joint` pairs the report with the demanded answer |
 | `Aleph.«0.0.1.0.0.PointedRelations»` | `aleph:sec_0A` Pre-Genesis core |
 | `Aleph.«0.1.2.0.0.TwoPointIndexObstruction»` | PreGen carrier; inner product, completeness, bounded operators, ℓ², and closed subspaces are not supplied |

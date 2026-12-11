@@ -28,7 +28,7 @@ arbitrary comparison is not given symmetry or transitivity.
 
 namespace Aleph.Relation
 
-universe u v
+universe u v w
 
 /-- A binary relation on a carrier. -/
 abbrev On (X : Type u) : Type u := X → X → Prop
@@ -36,6 +36,54 @@ abbrev On (X : Type u) : Type u := X → X → Prop
 /-- Apply a comparison, then a criterion. -/
 def ofComparison {X : Type u} {R : Type v} (c : X → X → R) (s : R → Prop) : On X :=
   fun a b => s (c a b)
+
+/-- Criterion-indexed judgment of sameness over a supplied comparison. -/
+def SameAt {X : Type u} {R : Type v} {A : Type w}
+    (c : X → X → R) (judge : A → R → Prop) (criterion : A) (a b : X) : Prop :=
+  judge criterion (c a b)
+
+/-- One criterion refines another when every result it accepts is accepted by the latter. -/
+def CriterionRefines {R : Type v} {A : Type w}
+    (judge : A → R → Prop) (strong weak : A) : Prop :=
+  ∀ result, judge strong result → judge weak result
+
+/-- Criteria are equivalent when they make the same judgment on every result. -/
+def CriterionEquivalent {R : Type v} {A : Type w}
+    (judge : A → R → Prop) (left right : A) : Prop :=
+  CriterionRefines judge left right ∧ CriterionRefines judge right left
+
+theorem criterionRefines_refl {R : Type v} {A : Type w}
+    (judge : A → R → Prop) (criterion : A) : CriterionRefines judge criterion criterion :=
+  fun _ h => h
+
+theorem criterionRefines_trans {R : Type v} {A : Type w}
+    {judge : A → R → Prop} {first middle last : A}
+    (h₁ : CriterionRefines judge first middle) (h₂ : CriterionRefines judge middle last) :
+    CriterionRefines judge first last :=
+  fun result h => h₂ result (h₁ result h)
+
+theorem criterionEquivalent_iff {R : Type v} {A : Type w}
+    {judge : A → R → Prop} {left right : A} :
+    CriterionEquivalent judge left right ↔ ∀ result, judge left result ↔ judge right result := by
+  constructor
+  · intro h result
+    exact ⟨h.1 result, h.2 result⟩
+  · intro h
+    exact ⟨fun result hr => (h result).mp hr, fun result hr => (h result).mpr hr⟩
+
+theorem criterion_disagreement_no_unindexed {R : Type v} {A : Type w}
+    (judge : A → R → Prop) {left right : A} {result : R}
+    (accepted : judge left result) (refused : ¬ judge right result) :
+    ¬ ∃ unindexed : R → Prop,
+      (unindexed result ↔ judge left result) ∧ (unindexed result ↔ judge right result) := by
+  rintro ⟨unindexed, hleft, hright⟩
+  exact refused (hright.mp (hleft.mpr accepted))
+
+theorem sameAt_need_not_be_reflexive :
+    ¬ ∀ a : Unit,
+      SameAt (fun _ _ : Unit => false) (fun (_ : Unit) (_ : Bool) => False) () a a := by
+  intro h
+  exact h ()
 
 /-- Mark comparison. Both arguments are discarded. The result is the token. -/
 def markComparison (_ _ : Aleph.Mark.Presentation) : Aleph.Mark.Presentation :=

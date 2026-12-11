@@ -39,13 +39,24 @@ Terms: `pi` and `need` are supplied.
 
 namespace Aleph.Obstruction
 
-universe u v w
+universe u v w x y
 
 open Aleph.Report
 
 /-- Equal report and unequal demand at a supplied pair. -/
 abbrev O {X : Type u} {R : Type v} {Q : Type w} (pi : Report X R) (need : Demand X Q) (a b : X) : Prop :=
   pi a = pi b ∧ need a ≠ need b
+
+def CriterionO {X : Type u} {R : Type v} {A : Type w} {Q : Type x}
+    (compare : X → X → R) (judge : A → R → Prop) (criterion : A)
+    (need : Demand X Q) (a b : X) : Prop :=
+  Relation.SameAt compare judge criterion a b ∧ need a ≠ need b
+
+theorem O_iff_equality_criterion {X : Type u} {R : Type v} {Q : Type w}
+    (pi : Report X R) (need : Demand X Q) (a b : X) :
+    O pi need a b ↔ CriterionO (fun x y => (pi x, pi y))
+      (fun (_ : Unit) (pair : R × R) => pair.1 = pair.2) () need a b := by
+  simp [O, CriterionO, Relation.SameAt]
 
 /-- A pair agrees under the supplied report relation and fails the supplied need relation. -/
 def RelWitness {X : Type u} {R : Type v} {Q : Type w}
@@ -80,6 +91,55 @@ end RelWitnessLaws
 /-- Some decoder recovers the demand from the report at every source element. -/
 abbrev Factors {X : Type u} {R : Type v} {Q : Type w} (pi : Report X R) (need : Demand X Q) : Prop :=
   ∃ d : R → Q, ∀ a, d (pi a) = need a
+
+theorem criterionO_blocks_factors {X : Type u} {R : Type v} {A : Type w} {Q : Type x} {Y : Type y}
+    (compare : X → X → R) (judge : A → R → Prop) (criterion : A)
+    (need : Demand X Q) (report : Report X Y)
+    (sound : ∀ a b, Relation.SameAt compare judge criterion a b → report a = report b)
+    {a b : X} (h : CriterionO compare judge criterion need a b) : ¬ Factors report need := by
+  rintro ⟨decode, recovers⟩
+  obtain ⟨hsame, hneed⟩ := h
+  exact hneed ((recovers a).symm.trans ((congrArg decode (sound a b hsame)).trans (recovers b)))
+
+/-- Two source cases represent the same realized report when `pi` identifies them. -/
+def ReportKernel {X : Type u} {R : Type v} (pi : Report X R) : Setoid X where
+  r := fun a b => pi a = pi b
+  iseqv := {
+    refl := fun _ => rfl
+    symm := fun {_ _} h => Eq.symm h
+    trans := fun {_ _ _} h₁ h₂ => Eq.trans h₁ h₂
+  }
+
+/-- The report fiber quotient contains only reports realized by source cases. -/
+abbrev RealizedReportFiber {X : Type u} {R : Type v} (pi : Report X R) :=
+  Quotient (ReportKernel pi)
+
+/-- Fiber constancy is exactly the condition that a demand descend to realized reports. -/
+theorem demand_descends_to_realized_fibers {X : Type u} {R : Type v} {Q : Type w}
+    (pi : Report X R) (need : Demand X Q)
+    (constantOnFibers : ∀ a b, pi a = pi b → need a = need b) :
+    ∃ decode : RealizedReportFiber pi → Q,
+      ∀ a, decode (Quotient.mk (ReportKernel pi) a) = need a := by
+  refine ⟨Quotient.lift need ?_, ?_⟩
+  · intro a b hab
+    exact constantOnFibers a b hab
+  · intro a
+    rfl
+
+/-- A demand decodes from the realized-report quotient iff it is constant on report fibers. -/
+theorem realized_fiber_decode_iff {X : Type u} {R : Type v} {Q : Type w}
+    (pi : Report X R) (need : Demand X Q) :
+    (∃ decode : RealizedReportFiber pi → Q,
+      ∀ a, decode (Quotient.mk (ReportKernel pi) a) = need a) ↔
+    (∀ a b, pi a = pi b → need a = need b) := by
+  constructor
+  · rintro ⟨decode, hd⟩ a b hab
+    calc
+      need a = decode (Quotient.mk (ReportKernel pi) a) := (hd a).symm
+      _ = decode (Quotient.mk (ReportKernel pi) b) :=
+        congrArg decode (Quotient.sound hab)
+      _ = need b := hd b
+  · exact demand_descends_to_realized_fibers pi need
 
 /-- A witnessed `O` rules out a decoder for that report and demand. -/
 theorem O_blocks_factors {X : Type u} {R : Type v} {Q : Type w} (pi : Report X R) (need : Demand X Q)
@@ -213,5 +273,7 @@ theorem empty_source_no_factors :
 #print axioms directed_not_obstruction_relation
 #print axioms empty_source_no_pair
 #print axioms empty_source_no_factors
+#print axioms demand_descends_to_realized_fibers
+#print axioms realized_fiber_decode_iff
 
 end Aleph.Obstruction

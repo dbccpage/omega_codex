@@ -1,0 +1,94 @@
+import Aleph.«0.0.0.0.1.Relation»
+
+/-!
+# Criterion-relative retention and recovery
+
+This is the analysis-free interface suggested by the Hilbert-space tower
+construction.  It separates exact recovery of an element from recovery judged
+by a selected criterion.  The file does not mention norms, inner products,
+closedness, limits, or invariant subspaces; those remain obligations of the
+analytic development.
+
+`RetainsAt` says that a map transports one selected comparison judgment.
+`JudgedRecovery` says that an up/down pair recovers each source point under a
+selected judgment.  Neither definition supplies diagonal, symmetry, or
+transitivity laws.  The composition theorem therefore applies only to the
+explicit hypotheses supplied to it.
+-/
+
+set_option autoImplicit false
+
+namespace Aleph.Relation
+
+universe u v w x
+
+/-- Exact recovery of points by a supplied up/down pair. -/
+def ExactRecovery {X : Type u} {Y : Type v} (up : X → Y) (down : Y → X) : Prop :=
+  ∀ x, down (up x) = x
+
+/-- Recovery judged by one criterion of one comparison. -/
+def JudgedRecovery {X : Type u} {Y : Type v} {R : Type w} {A : Type x}
+    (compare : X → X → R) (judge : A → R → Prop) (criterion : A)
+    (up : X → Y) (down : Y → X) : Prop :=
+  ∀ x, SameAt compare judge criterion (down (up x)) x
+
+/-- A map retains a selected comparison judgment. -/
+def RetainsAt {X : Type u} {Y : Type v} {R : Type w} {A : Type x}
+    (sourceCompare : X → X → R) (targetCompare : Y → Y → R)
+    (judge : A → R → Prop) (criterion : A) (up : X → Y) : Prop :=
+  ∀ a b, SameAt sourceCompare judge criterion a b →
+    SameAt targetCompare judge criterion (up a) (up b)
+
+theorem exactRecovery_implies_judgedRecovery
+    {X : Type u} {Y : Type v} {R : Type w} {A : Type x}
+    {compare : X → X → R} {judge : A → R → Prop} {criterion : A}
+    {up : X → Y} {down : Y → X}
+    (diagonal : ∀ x, SameAt compare judge criterion x x)
+    (exact : ExactRecovery up down) :
+    JudgedRecovery compare judge criterion up down := by
+  intro x
+  rw [exact x]
+  exact diagonal x
+
+theorem retainsAt_comp
+    {X : Type u} {Y : Type v} {Z : Type w} {R : Type x} {A : Type u}
+    {sourceCompare : X → X → R} {middleCompare : Y → Y → R}
+    {targetCompare : Z → Z → R} {judge : A → R → Prop} {criterion : A}
+    {upXY : X → Y} {upYZ : Y → Z}
+    (hXY : RetainsAt sourceCompare middleCompare judge criterion upXY)
+    (hYZ : RetainsAt middleCompare targetCompare judge criterion upYZ) :
+    RetainsAt sourceCompare targetCompare judge criterion (fun x => upYZ (upXY x)) := by
+  intro a b hab
+  exact hYZ (upXY a) (upXY b) (hXY a b hab)
+
+theorem judgedRecovery_comp
+    {X : Type u} {Y : Type v} {Z : Type w} {R : Type x} {A : Type u}
+    {sourceCompare : X → X → R}
+    {judge : A → R → Prop} {criterion : A}
+    {upXY : X → Y} {downYX : Y → X} {upYZ : Y → Z} {downZY : Z → Y}
+    (hXY : JudgedRecovery sourceCompare judge criterion upXY downYX)
+    (middle_exact : ExactRecovery upYZ downZY) :
+    JudgedRecovery sourceCompare judge criterion
+      (fun x => upYZ (upXY x)) (fun z => downYX (downZY z)) := by
+  intro x
+  dsimp
+  rw [middle_exact]
+  exact hXY x
+
+theorem judgedRecovery_does_not_force_exact :
+    ∃ (compare : Bool → Bool → Unit) (judge : Unit → Unit → Prop)
+      (up : Bool → Unit) (down : Unit → Bool),
+      JudgedRecovery compare judge () up down ∧ ¬ ExactRecovery up down := by
+  refine ⟨fun _ _ => (), fun _ _ => True, fun _ => (), fun _ => false, ?_, ?_⟩
+  · intro x
+    trivial
+  · intro exact
+    have := exact true
+    cases this
+
+#print axioms exactRecovery_implies_judgedRecovery
+#print axioms retainsAt_comp
+#print axioms judgedRecovery_comp
+#print axioms judgedRecovery_does_not_force_exact
+
+end Aleph.Relation
