@@ -1,4 +1,4 @@
-import ProfilePreorderAndGenerator
+import Aleph.«1.2.0.0.53.ProfilePreorderBridge»
 
 /-!
 # Report-grounded strict improvement: collision lemma, finite-carrier bound, charged horizon

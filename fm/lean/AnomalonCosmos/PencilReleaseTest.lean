@@ -1,4 +1,4 @@
-import TwoSidedCorrection
+import Aleph.«1.2.0.0.48.TwoSidedCorrection»
 
 /-!
 # A pencil return with the finger drive released

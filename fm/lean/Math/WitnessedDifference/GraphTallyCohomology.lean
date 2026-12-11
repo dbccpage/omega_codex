@@ -1,5 +1,5 @@
 import Reasoning.WalkHolonomy
-import FamilyClosureNaturality
+import Aleph.«1.2.0.0.24.FamilyClosureNaturality»
 
 /-!
 # GraphTallyCohomology: degree-0 and degree-1 integer graph cohomology, constructive component count, and spanning-forest cycle-basis rank (DER-14500)

@@ -1,4 +1,4 @@
-import ProfilePreorderAndGenerator
+import Aleph.«1.2.0.0.53.ProfilePreorderBridge»
 
 /-!
 # Coloured window capacity and the finite-alphabet local strategy class

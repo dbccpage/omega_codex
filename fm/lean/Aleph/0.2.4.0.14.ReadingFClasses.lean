@@ -1,4 +1,4 @@
-import FClassDistinctness
+import Aleph.«1.2.0.0.23.FClassDistinctness»
 import Aleph.«0.2.4.0.18.ResponsePrices»
 
 /-!

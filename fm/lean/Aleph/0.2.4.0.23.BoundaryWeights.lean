@@ -3,7 +3,7 @@ import Derivation.RenamingStructure
 import Derivation.WeightProfile
 import Derivation.TraceAlgebra
 import Aleph.«0.4.4.0.23.Core»
-import GeneralBoundaryCancellation
+import Aleph.«1.2.0.0.27.GeneralBoundaryCancellation»
 import Analysis.HarmonicResidualL1
 
 /-!

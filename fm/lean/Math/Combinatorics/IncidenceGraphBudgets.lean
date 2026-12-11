@@ -1,4 +1,4 @@
-import IncidenceIdentity
+import Aleph.«1.2.0.0.29.IncidenceIdentity»
 import WitnessedDifference.ObserverResolution
 
 /-! Graph colourability as an instance of the incidence occupant budget. -/

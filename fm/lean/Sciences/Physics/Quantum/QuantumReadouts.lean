@@ -1,5 +1,5 @@
 import DerivationDagQMClosure
-import CoupledRelationalProjectors
+import Aleph.«1.2.0.0.16.CoupledRelationalProjectors»
 
 namespace Reasoning.GradeTwo.QuantumReadouts
 open QuantumMechanics.DerivationDagQMClosure

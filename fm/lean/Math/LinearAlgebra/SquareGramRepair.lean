@@ -1,7 +1,7 @@
 import RationalQubitCarrier
 import WeightedFlipChannel
 import ThreeIsNotARationalNorm
-import AcceptanceLawCollision
+import Aleph.«1.2.0.0.3.AcceptanceLawCollision»
 
 /-! An actual normalized Q4 square Gram can miss a channel output.
 The concrete three-row repair has trace four and represents that output.
