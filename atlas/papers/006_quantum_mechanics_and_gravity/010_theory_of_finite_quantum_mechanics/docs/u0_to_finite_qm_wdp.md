@@ -66,33 +66,14 @@ Balance, the algebraic generator, Born, records, and Bell remain inputs or obstr
 
 ## Consolidated Working-Paper Reconciliation (`FQW-01`–`FQW-07`)
 
-This note indexes the seven bounded steps above as `[FQW-01]` through `[FQW-07]`, matching this reading line and connecting directly to the sibling Everettian derivation in [`u0_to_everettian_qm.md`](u0_to_everettian_qm.md):
+The consolidated experiment working paper [`experiments/ana_001_to_finite_qm_wdp/paper.md`](../../../../../../experiments/ana_001_to_finite_qm_wdp/paper.md) and its ledger [`experiments/ana_001_to_finite_qm_wdp/paper_claim_ledger.md`](../../../../../../experiments/ana_001_to_finite_qm_wdp/paper_claim_ledger.md) index the seven bounded steps above as `[FQW-01]` through `[FQW-07]`, matching this reading line and connecting directly to the sibling Everettian derivation in [`u0_to_everettian_qm.md`](u0_to_everettian_qm.md):
 
 | Claim ID | Topic | Reconciled Scope in TFQM |
 |---|---|---|
 | `FQW-01` | Opening sequence `(D, Z) -> g_L -> J` | Matches `TFQM-54` (§2.4) and `S0`–`S2` of [`u0_to_everettian_qm.md`](u0_to_everettian_qm.md); balance identities (`WDP §5.12`) stay separate from Noether. |
 | `FQW-02` | Algebraic generator $\delta = -i[H_0,\cdot]$ on $M_d(\mathbb{Q}(i))$ | Matches `TFQM-54` (§6.1) and `DYN-08`; supplies no clock, exponential flow, or physical energy; distinct from classical symplectic flow. |
-| `FQW-03` | Mixing non-descent for $\psi_\pm = (3, \pm 4)/5$ | Matches `TFQM-11`, `TFQM-54`, and `EVE-02`. §2.4 uses the transpose $U$ and separates $1$ from $49/625$. §3.2 uses the rotation $R$ and separates $(49/625, 576/625)$ from $(1, 0)$. Row-sparsity iff descent (`PhaseBlindFiber`). |
+| `FQW-03` | Mixing non-descent for $\psi_\pm = (3, \pm 4)/5$ | Matches `TFQM-11`, `TFQM-54` (§2.4, §3.2), and `EVE-02`; row-sparsity iff descent (`PhaseBlindFiber`). |
 | `FQW-04` | $(3/5)^p + (4/5)^p = 1$ ($p=2$) vs. effect additivity | Matches `TFQM-14` and `TFQM-16` (§4.1); projection-only rational frame additivity stays a weaker boundary (`TFQM-17`). |
 | `FQW-05` | Coherent records vs. mixture & branch-counting bound | Matches `TFQM-25`, `TFQM-29`, `TFQM-54`, and `TFQM-63` (`EVE-03`–`EVE-06`); worlds stay neither needed nor excluded. |
 | `FQW-06` | Bell hierarchy $2 < 14/5 < 2\sqrt{2}$ | Matches `TFQM-23` (§5.2) and `TFQM-54`; sign conventions agree up to local sign relabeling; locality & setting independence stay interpretive. |
 | `FQW-07` | Later-source resolutions (`FQM §11.2–11.3`, `WDP §8.5`) & $\mathbb{Q}/\mathbb{Z} \to \mathbb{R}/\mathbb{Z}$ | Matches `TFQM-07`, `TFQM-08`, and `TFQM-54` (§2.3, §2.4, §3.3); target reading only, not a standalone Lean/Cargo run. |
-
----
-
-## Package witnesses (edition 1.2.0)
-
-**AuthorityEffect:** None. $\mathcal{W} \notin \operatorname{args}(\operatorname{Pred})$.
-
-Executable checks for this edition are [`code/python/wdp_generator_crosswalk_control.py`](../../code/python/wdp_generator_crosswalk_control.py), [`code/python/exact_carriers.py`](../../code/python/exact_carriers.py), and the slit and Everett controls linked from [`u0_to_everettian_qm.md`](u0_to_everettian_qm.md) and [`u0_to_double_slit.md`](u0_to_double_slit.md). The historical experiment paper remains an origin note.
-
-**Witnessed [Python].** On $H = \begin{pmatrix} 0 & -1 \\ 1 & 0 \end{pmatrix}$ one has $H^2 = -I$. The commutator $\delta(A) = HA - AH$ satisfies the Leibniz rule $\delta(AB) = \delta(A)B + A\delta(B)$ for the sample pair $A = \begin{pmatrix} 1 & 2 \\ 0 & 3 \end{pmatrix}$ and $B = \begin{pmatrix} 0 & 1 \\ 4 & 1 \end{pmatrix}$ (`leibniz_holds`). The power defect $3^p + 4^p - 5^p$ equals $2, 0, -34, -288$ at $p = 1, 2, 3, 4$. Only $p = 2$ vanishes inside that set (`power_family_defect`, `exponent_selects_two`). The rational Bell comparison satisfies $2 < 14/5$ and $(14/5)^2 = 196/25 < 8$ (`rational_chsh_bounds`). Row sparsity holds for the identity and fails for the $(3/5, -4/5; 4/5, 3/5)$ block.
-
-**Lamperti (Supplied; Derived [prose] for the separation actually checked).** Lamperti (Pacific J. Math. **8**, 459, 1958) and Li and So (1994) are external literature. Their full texts were not ingested. The cited statement is that a linear isometry of an $\ell^q$ space admits non-permutation isometric mixing with interference only for $q = 2$. This package does not formalize that classification. The in-repo separation is the power family above: inside $\{1, 2, 3, 4\}$ only the exponent $2$ has defect zero. OWE-3067 (the cases $p \in \{1, 3, 4\}$ as a general theorem) stays Open.
-
-**Paper 080, two issues (Supplied, already the later-source reading).** Issue 1: FQM §11.2 distinguishes scalar-identity vertex divergence, repaired by trace-zero data, from literal zero divergence of an unrestricted Hermitian. Issue 2: CPTP monotonicity alone leaves a positive scale free (080:C2); all-dimensional contractivity together with an embedding and a left inverse pins that scale (FQM §11.3). WDP §8.5 states strong disjoint additivity directly. No third issue is added.
-
-**Sakana routes and QM_091.** The route list (Lemma 0, Routes A, B1, B2, B3, and C) is written in [`u0_to_everettian_qm.md`](u0_to_everettian_qm.md). Route B2's conjugate is the Everett control, not a new WDP theorem. QM_091 is a scope fence: these witnesses do not decide Deutsch, Everett, or a threshold theorem. QM_094 stays the downgraded finite-overlap statement citing DER-24425 and DER-24440, which are not re-implemented here.
-
-**Receipt.** `receipt=wdp_generator_crosswalk`, `AuthorityEffect=None`.
-
