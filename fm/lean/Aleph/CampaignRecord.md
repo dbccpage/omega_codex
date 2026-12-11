@@ -79,7 +79,7 @@ lake env lean --run verification/ExportPassageCases.lean | python3 verification/
 
 ## Cosmos experiments
 
-The five Babel sources have 1,385 named source declarations and 5,264 compiled constants. All five are retired. The full crosswalk covers arithmetic, quotient and localization universal properties, reconstruction and finite readouts. Across the campaign 52 original Anomalon paths are retired and 647 remain. [Babel contracts](../verification/aleph_babel_contracts.tsv)
+The five Babel sources have 1,385 named source declarations and 5,264 compiled constants. All five are retired. The full crosswalk covers arithmetic, quotient and localization universal properties, reconstruction and finite readouts. Across the campaign 52 original Anomalon paths are retired and 647 remain. [Babel contracts](../verification/aleph_babel_contracts.tsv) The on-disk folder `fm/lean/AnomalonCosmos/TheLibraryOfBabel/` contained only the `cosmos_dag` census and has been removed. The live module graph is [aleph_dag.json](Education/aleph_dag.json).
 
 | Experiment | Result under the stated terms |
 | --- | --- |
