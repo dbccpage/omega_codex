@@ -183,5 +183,6 @@ lean_lib AlephInitSources where
     .one `Aleph.«0.4.1.8.0.AlternatingRing»,
     .one `Aleph.«0.4.2.4.0.LipschitzDefect»,
     .one `Aleph.«0.4.2.7.0.SpectralSchatten»,
-    .one `Aleph.«0.4.2.9.0.JordanQuaternion»
+    .one `Aleph.«0.4.2.9.0.JordanQuaternion»,
+    .one `Aleph.«0.4.1.12.2.CycleQuotient»
   ]

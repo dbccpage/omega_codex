@@ -1,7 +1,9 @@
+import Mathlib.Algebra.BigOperators.Group.Finset.Basic
 import Mathlib.Analysis.Normed.Module.Basic
 import Mathlib.Analysis.Normed.Module.HahnBanach
 import Mathlib.Analysis.Normed.Operator.Basic
 import Mathlib.Basic.Real.Basic
+import Mathlib.Order.Bounds.Basic
 
 /-!
 # Real gauge classification left outside Aleph
@@ -24,6 +26,12 @@ normed space.
 * `closure_bound_from_cofinal_scaled_repairs` and
   `dual_witness_bound_from_cofinal_repairs` use real density.
   `Aleph.ClosureDualBound` has the minimizer forms, which do not.
+* `normalized_cycle_quotient` and `weighted_cycle_quotient` are the real
+  `IsGLB` statements from paper 040. The integer attainment theorems are
+  `Aleph.CycleQuotient.normalized_cycle_quotient` and
+  `Aleph.CycleQuotient.weighted_cycle_quotient`. The agreement of the
+  attained integer value with this greatest lower bound is
+  `AlephMathlibBridge.integer_attainment_matches_real_glb`.
 
 AuthorityEffect: None.
 -/
@@ -161,5 +169,150 @@ theorem dual_witness_bound_from_cofinal_repairs
 #print axioms direction_independence_hahn_banach
 #print axioms closure_bound_from_cofinal_scaled_repairs
 #print axioms dual_witness_bound_from_cofinal_repairs
+
+/-!
+Real `IsGLB` cycle quotient from
+`gs002_l003_03_weighted_cycle_quotient`. The cost is real. The stalk is any
+normed additive group. `Aleph.CycleQuotient` is the integer special case:
+a lower bound together with a single-edge cochain that attains it.
+-/
+
+section CycleQuotient
+
+open scoped BigOperators
+
+variable {E W : Type*} [Fintype E] [DecidableEq E] [NormedAddCommGroup W]
+
+def cycleCirculation (η : E → W) : W :=
+  ∑ e : E, η e
+
+omit [DecidableEq E] in
+lemma cycleCirculation_sub (η θ : E → W) :
+    cycleCirculation (fun e => η e - θ e) =
+      cycleCirculation η - cycleCirculation θ := by
+  unfold cycleCirculation
+  rw [Finset.sum_sub_distrib]
+
+omit [DecidableEq E] in
+lemma cycleCirculation_sub_eq_zero_of_eq (η θ : E → W)
+    (h : cycleCirculation η = cycleCirculation θ) :
+    cycleCirculation (fun e => η e - θ e) = 0 := by
+  rw [cycleCirculation_sub, h, sub_self]
+
+omit [DecidableEq E] in
+lemma cycleCirculation_eq_of_sub_eq_zero (η θ : E → W)
+    (h : cycleCirculation (fun e => η e - θ e) = 0) :
+    cycleCirculation η = cycleCirculation θ := by
+  have hsub : cycleCirculation η - cycleCirculation θ = 0 := by
+    simpa [cycleCirculation_sub] using h
+  exact sub_eq_zero.mp hsub
+
+omit [DecidableEq E] in
+theorem same_cycle_circulation_iff_zero_difference (η θ : E → W) :
+    cycleCirculation η = cycleCirculation θ ↔
+      cycleCirculation (fun e => η e - θ e) = 0 := by
+  constructor
+  · exact cycleCirculation_sub_eq_zero_of_eq η θ
+  · exact cycleCirculation_eq_of_sub_eq_zero η θ
+
+def weightedCycleCost (w : E → ℝ) (η : E → W) : ℝ :=
+  ∑ e : E, w e * ‖η e‖
+
+def cycleCostSet (w : E → ℝ) (S : W) : Set ℝ :=
+  {q | ∃ η : E → W, cycleCirculation η = S ∧ q = weightedCycleCost w η}
+
+def singleEdgeCochain (e₀ : E) (S : W) : E → W :=
+  fun e => if e = e₀ then S else 0
+
+lemma circulation_singleEdgeCochain (e₀ : E) (S : W) :
+    cycleCirculation (singleEdgeCochain e₀ S) = S := by
+  unfold cycleCirculation singleEdgeCochain
+  rw [Fintype.sum_eq_single e₀]
+  · simp
+  · intro e he
+    simp [he]
+
+lemma cost_singleEdgeCochain (w : E → ℝ) (e₀ : E) (S : W) :
+    weightedCycleCost w (singleEdgeCochain e₀ S) = w e₀ * ‖S‖ := by
+  unfold weightedCycleCost singleEdgeCochain
+  rw [Fintype.sum_eq_single e₀]
+  · simp
+  · intro e he
+    simp [he]
+
+def normalizedCycleCost (η : E → W) : ℝ :=
+  ∑ e : E, ‖η e‖
+
+def normalizedCycleCostSet (S : W) : Set ℝ :=
+  {q | ∃ η : E → W, cycleCirculation η = S ∧ q = normalizedCycleCost η}
+
+lemma cost_singleEdgeCochain_normalized (e₀ : E) (S : W) :
+    normalizedCycleCost (singleEdgeCochain e₀ S) = ‖S‖ := by
+  unfold normalizedCycleCost singleEdgeCochain
+  rw [Fintype.sum_eq_single e₀]
+  · simp
+  · intro e he
+    simp [he]
+
+omit [DecidableEq E] in
+lemma normalized_cycle_lower_bound (S : W) (η : E → W)
+    (hη : cycleCirculation η = S) :
+    ‖S‖ ≤ normalizedCycleCost η := by
+  unfold normalizedCycleCost
+  rw [← hη]
+  exact norm_sum_le Finset.univ (fun e => η e)
+
+theorem normalized_cycle_quotient (e₀ : E) (S : W) :
+    IsGLB (normalizedCycleCostSet (E := E) S) ‖S‖ := by
+  refine ⟨?lower, ?greatest⟩
+  · intro q hq
+    rcases hq with ⟨η, hη, rfl⟩
+    exact normalized_cycle_lower_bound S η hη
+  · intro y hy
+    have hmem :
+        normalizedCycleCost (singleEdgeCochain e₀ S) ∈
+          normalizedCycleCostSet (E := E) S := by
+      exact ⟨singleEdgeCochain e₀ S, circulation_singleEdgeCochain e₀ S, rfl⟩
+    have hy_le : y ≤ normalizedCycleCost (singleEdgeCochain e₀ S) := hy hmem
+    simpa [cost_singleEdgeCochain_normalized] using hy_le
+
+omit [DecidableEq E] in
+lemma weighted_cycle_lower_bound
+    (w : E → ℝ) (eMin : E) (S : W) (η : E → W)
+    (hmin_nonneg : 0 ≤ w eMin)
+    (hmin : ∀ e : E, w eMin ≤ w e)
+    (hη : cycleCirculation η = S) :
+    w eMin * ‖S‖ ≤ weightedCycleCost w η := by
+  have hnorm : ‖S‖ ≤ ∑ e : E, ‖η e‖ := by
+    rw [← hη]
+    exact norm_sum_le Finset.univ (fun e => η e)
+  calc
+    w eMin * ‖S‖ ≤ w eMin * (∑ e : E, ‖η e‖) :=
+      mul_le_mul_of_nonneg_left hnorm hmin_nonneg
+    _ = ∑ e : E, w eMin * ‖η e‖ := by
+      rw [Finset.mul_sum]
+    _ ≤ ∑ e : E, w e * ‖η e‖ := by
+      exact Finset.sum_le_sum fun e _ =>
+        mul_le_mul_of_nonneg_right (hmin e) (norm_nonneg (η e))
+
+theorem weighted_cycle_quotient
+    (w : E → ℝ) (eMin : E) (S : W)
+    (hmin_nonneg : 0 ≤ w eMin)
+    (hmin : ∀ e : E, w eMin ≤ w e) :
+    IsGLB (cycleCostSet w S) (w eMin * ‖S‖) := by
+  refine ⟨?lower, ?greatest⟩
+  · intro q hq
+    rcases hq with ⟨η, hη, rfl⟩
+    exact weighted_cycle_lower_bound w eMin S η hmin_nonneg hmin hη
+  · intro y hy
+    have hmem : weightedCycleCost w (singleEdgeCochain eMin S) ∈ cycleCostSet w S := by
+      exact ⟨singleEdgeCochain eMin S, circulation_singleEdgeCochain eMin S, rfl⟩
+    have hy_le : y ≤ weightedCycleCost w (singleEdgeCochain eMin S) := hy hmem
+    simpa [cost_singleEdgeCochain] using hy_le
+
+#print axioms normalized_cycle_quotient
+#print axioms weighted_cycle_quotient
+
+end CycleQuotient
 
 end ProjectionObstruction.GaugeClassificationMathlib

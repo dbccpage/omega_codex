@@ -7,6 +7,9 @@ Lemmas S5–S6 and `gs002_l003_03_weighted_cycle_quotient`. The paper states an
 reading: the greatest lower bound of the absolute-mass cost is the absolute
 value of the total circulation, and a single nonzero edge attains it. With
 positive weights the bound is the minimum weight times that absolute value.
+The real `IsGLB` form is
+`ProjectionObstruction.GaugeClassificationMathlib.normalized_cycle_quotient`
+and `weighted_cycle_quotient`. This file does not import that module.
 
 AuthorityEffect: None.
 

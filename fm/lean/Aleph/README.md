@@ -147,7 +147,7 @@ The Init bridge is `fm/lean/Math/ProjectionObstruction/AlephBridge.lean`.
 | `Aleph.«0.4.1.11.1.GaugeIndependenceWitnesses»` | `max` fails additivity, the zero diagnostic fails faithfulness, and `x + 2y` separates the two square-sum units. The single-weight failure is `ce2`. |
 | `Aleph.«0.4.1.12.0.TriangleSeparation»` | The separable cost is 2, its square is 4, and the squared Euclidean cost is 2. |
 | `Aleph.«0.4.1.12.1.PlanarRotationGauge»` | Invariance under a unit-joining relation is constancy. An integer matrix with `a² + b² = 1` acts on the integer circle and preserves the square sum. |
-| `Aleph.«0.4.1.12.2.CycleQuotient»` | Absolute mass is at least the absolute circulation, and one edge attains it. The weighted bound is the minimum weight times that value. |
+| `Aleph.«0.4.1.12.2.CycleQuotient»` | Absolute mass is at least the absolute circulation, and one edge attains it. The weighted bound is the minimum weight times that value. The real `IsGLB` companion is `GaugeClassificationMathlib.normalized_cycle_quotient`. |
 | `Aleph.«0.4.1.12.3.EdgeDecomposition»` | Prefix splitting sums the diagnostic into singleton edges. |
 | `Aleph.«0.4.1.12.4.ClosureDualBound»` | `d1 ∘ d0 = 0` leaves `d1` fixed under an exact repair. A divergence-free witness is fixed under that repair. A minimizer passes a lower bound to the primal value. |
 | `Aleph.«0.4.1.12.5.AnchoredCycle»` | Circulation zero is an anchored tail. Equal circulation is an anchored difference. |
