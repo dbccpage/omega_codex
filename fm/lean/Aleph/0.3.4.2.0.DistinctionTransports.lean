@@ -1,6 +1,6 @@
 import Aleph.«0.0.2.0.1.OccurrenceSupport»
 import Aleph.«0.2.5.0.8.FourStartingPoints»
-import NoOutside
+import Aleph.«1.2.0.0.6.NoOutside»
 import Aleph.«0.2.4.0.22.U0Beginning»
 import Aleph.«0.3.5.0.3.KeepEndorsement»
 import Aleph.«0.2.5.0.3.ContextProgram»

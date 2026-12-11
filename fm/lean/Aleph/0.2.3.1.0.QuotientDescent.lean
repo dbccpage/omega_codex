@@ -1,4 +1,4 @@
-import ObsDescent
+import Aleph.«1.2.0.0.8.ObsDescent»
 import Aleph.«0.0.0.0.3.Obstruction»
 
 /-!

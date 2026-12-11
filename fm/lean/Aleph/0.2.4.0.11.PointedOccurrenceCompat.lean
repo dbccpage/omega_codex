@@ -1,7 +1,7 @@
 import Aleph.«0.2.4.0.10.PointedOccurrence»
 import Aleph.«0.4.4.0.9.Bridge»
 import Aleph.«0.4.4.0.8.Breaking»
-import PrimitiveCats
+import Aleph.«1.2.0.0.9.PrimitiveCats»
 
 /-!
 # Aleph.«0.2.4.0.11.PointedOccurrenceCompat»
