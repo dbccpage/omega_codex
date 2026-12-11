@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/loose_files/RetentionAndRefusal.lean",
+      "file": "fm/lean/AnomalonCosmos/RetentionAndRefusal.lean",
       "kind": "lean_decl",
       "module": "RetentionAndRefusal",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/retention_and_refusal_verification.json",

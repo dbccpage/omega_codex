@@ -4,7 +4,7 @@
       "allowed_axioms": [
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/loose_files/LocalToGlobalConfluence.lean",
+      "file": "fm/lean/AnomalonCosmos/LocalToGlobalConfluence.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.LocalToGlobalConfluence",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_local_to_global_confluence_verification.json",

@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/loose_files/FamilyKnowledge.lean",
+      "file": "fm/lean/AnomalonCosmos/FamilyKnowledge.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.FamilyKnowledge",
       "receipt_path": "dag/derivations/09_information/evidence/lean_receipts/wdp_family_knowledge_verification.json",

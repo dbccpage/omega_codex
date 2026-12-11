@@ -158,11 +158,11 @@ def _pick_lean_candidate(
         if matched:
             filtered = matched
 
-    # 3. Prefer active canonical homes over Archive/loose_files/Imported.
+    # 3. Prefer active canonical homes over Archive and Imported copies.
     active = [
         c
         for c in filtered
-        if not c.startswith(("fm/lean/Archive/", "fm/lean/AnomalonCosmos/loose_files/"))
+        if not c.startswith("fm/lean/Archive/")
         and "/Imported/" not in c
     ]
     if len(active) == 1:

@@ -26,7 +26,7 @@ roots = [
 
 [[lean_lib]]
 name = "RegisteredRequirements"
-srcDir = "fm/lean/AnomalonCosmos/loose_files"
+srcDir = "fm/lean/AnomalonCosmos"
 roots = [
   "MirrorNonIdentification",
   "RetentionAndRefusal",

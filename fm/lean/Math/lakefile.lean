@@ -212,7 +212,7 @@ lean_lib AnomalonPointingImports where
   ]
 
 lean_lib AnomalonLooseImports where
-  srcDir := "../AnomalonCosmos/loose_files"
+  srcDir := "../AnomalonCosmos"
   leanOptions := #[⟨`autoImplicit, true⟩]
   roots := #[
     `BoundaryReceipt, `LocalCompatibility, `ContextParityCertificates, `EmpiricalModel, `EmpiricalRepair, `LocalToGlobalConfluence,

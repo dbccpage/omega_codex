@@ -48,7 +48,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** Qualified per `GENESIS.md`: the 1,024 packets are bit-mask triples, NOT all `4^8 = 65,536` general Boolean maps `Bool^3 -> Bool^2`; no bijection or completeness claim over all 65,536 maps is made here. Also `packet (9, 2, 9)` satisfies two-step retention yet fails two consecutive idle steps (`rt02_idle_drift_flips_on_two_steps`).
 
-- **Lean / Rust / Receipt Pointers** [RetentionAndRefusal Lean](../../../fm/lean/AnomalonCosmos/loose_files/RetentionAndRefusal.lean) · [Lean receipt](../integration/evidence/lean_receipts/retention_and_refusal_verification.json) · [Rust sameness module](../../../code/rust/wdp/sameness_and_refinement.rs) · [Rust cochains/obstruction tests](../../../code/rust/tests/port/wdp/cochains_obstruction.rs)
+- **Lean / Rust / Receipt Pointers** [RetentionAndRefusal Lean](../../../fm/lean/AnomalonCosmos/RetentionAndRefusal.lean) · [Lean receipt](../integration/evidence/lean_receipts/retention_and_refusal_verification.json) · [Rust sameness module](../../../code/rust/wdp/sameness_and_refinement.rs) · [Rust cochains/obstruction tests](../../../code/rust/tests/port/wdp/cochains_obstruction.rs)
 
 countermodel: Memory packet `(9, 2, 9)` retains distinction over a single transition yet reverses `m` after two idle steps (`rt02_idle_drift_flips_on_two_steps`), and general `Bool^3 -> Bool^2` maps (65,536 total) lie outside the enumerated 1,024-packet bit-mask class.
 

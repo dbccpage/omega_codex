@@ -55,7 +55,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 - **Holds On (Terms)** `S0_lean_core_host`, `S4_retention_state_bit`, `S5_additive_cost_target`, and `M1_carrier_multiplicity`.
 - **Discharges / Extends** DER-11, DER-15, DER-43, and DER-51 feed this derivation. DER-73 uses it, and DER-117 extends it.
 - **Counterexamples / Excluded Scope** countermodel: In the three-window Boolean fixture, every pair admits an assignment and the triple admits none. obstructs: Pairwise satisfiability alone cannot supply a global assignment.
-- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../fm/lean/AnomalonCosmos/loose_files/LocalCompatibility.lean) · [Rust fixture](../../../code/rust/math/information_theory/information/local_observation.rs) · [WDP presheaf solver](../../../code/rust/wdp/presheaf.rs) · [Lean receipt](evidence/lean_receipts/wdp_local_compatibility_verification.json) · [Cochain discipline & failed routes](cochain_discipline_and_failed_routes.md)
+- **Lean / Rust / Receipt Pointers** [Lean declarations](../../../fm/lean/AnomalonCosmos/LocalCompatibility.lean) · [Rust fixture](../../../code/rust/math/information_theory/information/local_observation.rs) · [WDP presheaf solver](../../../code/rust/wdp/presheaf.rs) · [Lean receipt](evidence/lean_receipts/wdp_local_compatibility_verification.json) · [Cochain discipline & failed routes](cochain_discipline_and_failed_routes.md)
 
 ## §1. Mathematical Statement
 

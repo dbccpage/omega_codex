@@ -1,7 +1,7 @@
 {
   "artifacts": [
     {
-      "file": "fm/lean/AnomalonCosmos/loose_files/BoundaryReceipt.lean",
+      "file": "fm/lean/AnomalonCosmos/BoundaryReceipt.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.BoundaryReceipt",
       "receipt_path": "dag/derivations/01_pregenesis/evidence/lean_receipts/boundary_receipt_verification.json",

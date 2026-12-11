@@ -6,7 +6,7 @@ and scoped fiber license (`OWE-05`) to the pointed one-occurrence beginning mode
 `beginningBill`).
 
 Provenance (faithfully mirrored from pinned checkout files without Mathlib, `sorry`, or custom axioms):
-- `fm/lean/AnomalonCosmos/loose_files/BoundaryReceipt.lean` (lines 8-53):
+- `fm/lean/AnomalonCosmos/BoundaryReceipt.lean` (lines 8-53):
   `Receipt`, `markBytes`, `receive`, `receive_exact`, `refused_frame_none`.
 - `fm/lean/AnomalonCosmos/Research/UnnamedStructure.lean` (lines 12-39, 119-120):
   `Ends`, `U0`, `PairLabel`, `SamePair`, `UnorderedOccurrence`, `Ends.ofLabel`, `boolModel`.

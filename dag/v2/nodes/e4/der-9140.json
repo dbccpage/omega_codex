@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/loose_files/IncidenceIdentity.lean",
+      "file": "fm/lean/AnomalonCosmos/IncidenceIdentity.lean",
       "kind": "lean_decl",
       "module": "IncidenceIdentity",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/incidence_identity_verification.json",

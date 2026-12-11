@@ -128,7 +128,7 @@ srcDir = "fm/lean/AutoP"
 [[lean_lib]]
 name = "MirrorNonIdentification"
 roots = ["MirrorNonIdentification"]
-srcDir = "fm/lean/AnomalonCosmos/loose_files"
+srcDir = "fm/lean/AnomalonCosmos"
 
 [[lean_lib]]
 name = "IncidenceIdentity"
@@ -162,7 +162,7 @@ srcDir = "fm/lean"
 [[lean_lib]]
 name = "TorsorAndOperations"
 roots = ["TorsorAndOperations"]
-srcDir = "fm/lean/AnomalonCosmos/loose_files"
+srcDir = "fm/lean/AnomalonCosmos"
 
 [[lean_lib]]
 name = "MinimalSeparation"
@@ -172,7 +172,7 @@ roots = ["Aleph.«0.1.4.0.0.SeparationProgress»"]
 [[lean_lib]]
 name = "RetentionAndRefusal"
 roots = ["RetentionAndRefusal"]
-srcDir = "fm/lean/AnomalonCosmos/loose_files"
+srcDir = "fm/lean/AnomalonCosmos"
 
 [[lean_lib]]
 name = "LocalGlobalObstruction"
@@ -1758,7 +1758,7 @@ roots = [
 
 [[lean_lib]]
 name = "AnomalonCosmosLoose"
-srcDir = "fm/lean/AnomalonCosmos/loose_files"
+srcDir = "fm/lean/AnomalonCosmos"
 roots = [
   "WitnessedComparison",
   "EmpiricalModel",

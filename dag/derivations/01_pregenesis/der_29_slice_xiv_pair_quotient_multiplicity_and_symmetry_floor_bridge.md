@@ -44,7 +44,7 @@ claim_hygiene: "STRICT_COMPLIANT"
 
 - **Counterexamples / Excluded Scope** Because `pairToFin3` quotients a product `Bool x Bool` (`|Bool x Bool| = 4 -> 3`), it does not discharge single-copy carrier growth beyond 2 without product formation (`OWE-06`), and collapses either the diagonal or off-diagonal orbit into `0`.
 
-- **Lean / Rust / Receipt Pointers** [TorsorAndOperations Lean](../../../fm/lean/AnomalonCosmos/loose_files/TorsorAndOperations.lean) · [Lean receipt](evidence/lean_receipts/torsor_and_operations_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
+- **Lean / Rust / Receipt Pointers** [TorsorAndOperations Lean](../../../fm/lean/AnomalonCosmos/TorsorAndOperations.lean) · [Lean receipt](evidence/lean_receipts/torsor_and_operations_verification.json) · [Rust WDP module](../../../code/rust/wdp/genesis_and_sn.rs) · [Rust WDP tests](../../../code/rust/tests/port/wdp/modules.rs)
 
 countermodel: Under `pairToFin3`, diagonal pairs `(false, false)` and `(true, true)` map to the single `swap3`-fixed point `0` (`pairToFin3_kernel_iff`), erasing diagonal multiplicity without a dual quotient or unquotiented `Bool x Bool` carrier.
 

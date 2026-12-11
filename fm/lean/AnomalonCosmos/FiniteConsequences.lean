@@ -10,7 +10,7 @@
                     `PaperER006.symbol_game_lggr_authority_firewall` conjunction above `LggrFiniteConsequences`.
    Renamed        : 2026-10-27, directory and namespace names only (lean4/RENAMES.json).
    AuthorityEffect: None. -/
-import Imported.LegacyTopLevel.LGGR
+import LGGR
 import SLevel
 import Sweeper
 

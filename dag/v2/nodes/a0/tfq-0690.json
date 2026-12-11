@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/loose_files/EmpiricalModel.lean",
+      "file": "fm/lean/AnomalonCosmos/EmpiricalModel.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.EmpiricalModel",
       "receipt_path": "dag/derivations/06_wdp/evidence/lean_receipts/wdp_empirical_model_verification.json",

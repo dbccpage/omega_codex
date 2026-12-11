@@ -213,7 +213,7 @@ swarm Lean files and is not part of this port.
 These three modules keep the native epsilon-delta development. A decidably
 linearly ordered field is supplied. `MeanValueOn` is a hypothesis. The real
 mean-value theorem stays in the Mathlib host
-`fm/lean/AnomalonCosmos/ExternalHosts/ActivationReal.lean`. The Math paths
+`fm/lean/AnomalonCosmos/ActivationReal.lean`. The Math paths
 `fm/lean/Math/WitnessedDifference/LocalCalculus.lean`,
 `ActivationScore.lean`, and `SingleCrossing.lean` re-export these modules.
 
@@ -224,12 +224,12 @@ mean-value theorem stays in the Mathlib host
 | `Aleph.«0.6.3.0.2.SingleCrossing»` | A supplied mean-value witness and a strict sign change give a strict interior maximum. The rational peak meets the hypotheses. An endpoint spike does not. |
 
 `Aleph.«0.8.4.0.0.BoundedMachineEvaluation»` remains the bounded evaluator.
-`fm/lean/AnomalonCosmos/ExternalHosts/FixedInterpreter.lean` keeps the Mathlib
+`fm/lean/AnomalonCosmos/FixedInterpreter.lean` keeps the Mathlib
 machine and states `bounded_evaluation_agrees` from `interpreter_accepts_iff`.
 
 ## Loose top-level AnomalonCosmos files
 
-These modules absorb `fm/lean/AnomalonCosmos/Imported/LegacyTopLevel` and `fm/lean/AnomalonCosmos/loose_files` into the Init aggregate. The source files stay on disk. `fm/lean/Math/FiniteToContinuum/DyadicDualThreads.lean` now imports `Aleph.«1.1.0.0.13.DyadicPresentation»`, which is the current owner of `WitnessedDifference.DyadicPresentation`.
+These modules absorb the former `Imported/LegacyTopLevel` and `loose_files` sources, now flat files under `fm/lean/AnomalonCosmos/`, into the Init aggregate. The source files stay on disk. `fm/lean/Math/FiniteToContinuum/DyadicDualThreads.lean` now imports `Aleph.«1.1.0.0.13.DyadicPresentation»`, which is the current owner of `WitnessedDifference.DyadicPresentation`.
 
 | Module | Source | Headline |
 | --- | --- | --- |
@@ -251,12 +251,12 @@ These modules absorb `fm/lean/AnomalonCosmos/Imported/LegacyTopLevel` and `fm/le
 
 `Demo3Protocol` drops the source `import Std.Tactic`. `TerminalizerPolicy` drops the Mathlib `Fintype` instances; finiteness is `validator_report_exhaustive`. `SymbolGrammarCeiling` carries the norm and the ceiling bound. `Lib.lean` only imports those sources and declares nothing. `TriangleSpineChecks` keeps the integer triangle and the U1 bypass pair. The source receipt, Čech, and `#eval` lines call `WitnessedDifference` and stay in the source file.
 
-`NoOutsideFidelity.lean` is not in the aggregate. Its names `TranslationAttempt` and `FaithfulCommonDescent` live in `0.4.4.0.97.PresentationDescent`, whose import chain reaches `0.4.4.0.19.ContactBridge`. That module does not elaborate: the header records unresolved `ObsDescent`, `Apartness`, and `PrimitivePassage` imports, and the body still uses those names. `loose_files/ReaderCorpusReuse.lean` imports `1.2.0.0.8.ObsDescent` so the aggregate does not also load the loose `ObsDescent.lean`.
+`NoOutsideFidelity.lean` is not in the aggregate. Its names `TranslationAttempt` and `FaithfulCommonDescent` live in `0.4.4.0.97.PresentationDescent`, whose import chain reaches `0.4.4.0.19.ContactBridge`. That module does not elaborate: the header records unresolved `ObsDescent`, `Apartness`, and `PrimitivePassage` imports, and the body still uses those names. `ReaderCorpusReuse.lean` imports `1.2.0.0.8.ObsDescent` so the aggregate does not also load the loose `ObsDescent.lean`.
 
 Left in place, and not copied into Aleph:
 
-- Mathlib: `GenesisComputation.lean`, `GenesisCompTM.lean`, `GenesisCompUniv.lean`, `GenesisContextDecision.lean`, `LpWeakDuality_legacy.lean`, `ExternalHosts/ActivationReal.lean`. `LpWeakDuality_legacy.lean` repeats `Archive/LpWeakDuality.lean`. No Init core was split out of the Turing files or out of the real square-root and mean-value proofs. `ActivationReal.lean` stays the Mathlib host and imports `0.6.3.0.2.SingleCrossing`.
-- Broken or excluded imports: `FiniteConsequences.lean`, `LiftPatchSemantics.lean`, `OperationTreeFold.lean`, `RuntimeLimits.lean`, `Sweeper.lean`, `TriggerNotLicense.lean`, `TypedPacketShadow.lean` (`SLevel` or `Imported/LegacyTopLevel`), `OccurrenceLadder.lean`, `ProfilePreorderAndGenerator.lean`, `PencilReleaseTest.lean`, `RungSuccessionAndReachability.lean` (`loose_files`), `ExternalHosts/FixedInterpreter.lean` (Mathlib universal machine; it also imports `GenesisCompUniv` and `ExternalHosts.KleeneEvaluation`, so it stays out of this aggregate). `bounded_evaluation_agrees` calls `0.8.4.0.0.BoundedMachineEvaluation`. `WorldObserverDirectedColimitNoGo.lean` (`import PrimitiveDifference` does not resolve).
+- Mathlib: `GenesisComputation.lean`, `GenesisCompTM.lean`, `GenesisCompUniv.lean`, `GenesisContextDecision.lean`, `LpWeakDuality_legacy.lean`, `ActivationReal.lean`. `LpWeakDuality_legacy.lean` repeats `Archive/LpWeakDuality.lean`. No Init core was split out of the Turing files or out of the real square-root and mean-value proofs. `ActivationReal.lean` stays the Mathlib host and imports `0.6.3.0.2.SingleCrossing`.
+- Broken or excluded imports: `FiniteConsequences.lean`, `LiftPatchSemantics.lean`, `OperationTreeFold.lean`, `RuntimeLimits.lean`, `Sweeper.lean`, `TriggerNotLicense.lean`, `TypedPacketShadow.lean` (`SLevel` or `Imported/LegacyTopLevel`), `OccurrenceLadder.lean`, `ProfilePreorderAndGenerator.lean`, `PencilReleaseTest.lean`, `RungSuccessionAndReachability.lean` (imports `ComplexDimensionAndRungSymmetry`), `FixedInterpreter.lean` (Mathlib universal machine; it also imports `GenesisCompUniv` and `ExternalHosts.KleeneEvaluation`, so it stays out of this aggregate). `bounded_evaluation_agrees` calls `0.8.4.0.0.BoundedMachineEvaluation`. `WorldObserverDirectedColimitNoGo.lean` (`import PrimitiveDifference` does not resolve).
 - Historical copies: `PrimitiveDifference_legacy_8b0bfec5.lean`, `PrimitiveDifference_sharedkernel_c90fbc22.lean`, `PrimitiveDifference_tfqm_c10d4792.lean`, `LGGRPrimitiveDifference.lean`. Aleph already has `0.0.2.1.0.PrimitiveDifference` and `WorldLGGRWitness`. A second copy of that kernel in the aggregate would repeat `ZeroRel` and the quotient. `1.0.0.0.24`, `1.0.0.0.36`, and `1.0.0.0.38` still import the tfqm file by its loose name and are outside `AbsorbedInit`. `WdpReasoning/` is no longer in the tree; its Init modules are `1.1.3.0.0` through `1.1.3.0.3`.
 
 Already covered, so not copied again:

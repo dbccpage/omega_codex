@@ -1,5 +1,5 @@
-import Imported.LegacyTopLevel.LGGR
-import Imported.LegacyTopLevel.LggrNonFactorization
+import LGGR
+import LggrNonFactorization
 
 namespace Reasoning.GradeOne.SheafStatus
 

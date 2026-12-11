@@ -5,7 +5,7 @@
         "Quot.sound",
         "propext"
       ],
-      "file": "fm/lean/AnomalonCosmos/loose_files/FamilyClosureNaturality.lean",
+      "file": "fm/lean/AnomalonCosmos/FamilyClosureNaturality.lean",
       "kind": "lean_decl",
       "module": "WitnessedDifference.FamilyClosureNaturality",
       "receipt_path": "dag/derivations/integration/evidence/lean_receipts/wdp_family_closure_naturality_verification.json",
