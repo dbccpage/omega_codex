@@ -33,9 +33,8 @@ paths, sizes, and owners.
    - `experiments/anomalon/omega_engine_moscow/woland_v0001/grok.md`
 
 Kept, not retired: `woland_v0001/design.md`, the `documentation/`
-directory (including this file), the `archive/` sibling
-(`archive/woland_v001_design_and_build_review_prompt.md`, 38,402 B),
-the prototype `experiments/pfp/operads/code/pfp_operads/subcolours.rs`,
+directory (including this file), the prototype
+`experiments/pfp/operads/code/pfp_operads/subcolours.rs`,
 and the historical Rust versions `src/rust/omega_engine/woland_v001`
 through `woland_v012`. A name or basename match outside this
 allowlist is outside the retirement.
@@ -57,7 +56,7 @@ allowlist is outside the retirement.
 | `0_woland_retinue_solver.md` | 26,696 B | Retire after its finite pieces land. Retained contracts: explicit demand/report/witness/terms, exact arithmetic, repair-before-lift, refusal and `OracleNeeded`, loss/transport receipts, acyclic solution record. Imports and evidence classes (verifier-produced, model-proposed, fixture) documented separately. | v016, v020, v023 | Specification; no executable implementation claimed |
 | `woland_crate_boundary_review.md` | 21,757 B | Retire after WCB-01–08 and WCB-R1–R6 are tracked individually to closure or to a milestone ticket. Carried: thin dependency graph, opaque envelope, byte transport vs seat orchestration, budget hold, canonical float policy, immune port ownership. Live crate edges re-inspected at v013 base. | v013, v014, v017, v025 | Review record; HTTP/reviewer outputs keep their evidence limits |
 | `woland_retinue_v01_outline.md` | 28,995 B | Retire after the receipt decision lands. Preserved: five blind roles, stage/input matrix, continuation on the pending candidate, stop rules, receipt sealing, source-bound dry-run cases. The JSON-null receipt gap vs v001 `receipt` is a versioned decision under v015. | v015, v018 | Design outline; compared against Python host and Rust v001 |
-| `woland_v001_design_and_build_review_prompt.md` | 431 B | Retired pointer already: archived handoff and scorecard preserved at `archive/woland_v001_design_and_build_review_prompt.md`. Redirect still-used readers to the consolidated design or the immutable archived source after recording link disposition. | v025 (link check) | Pointer only; archive kept |
+| `woland_v001_design_and_build_review_prompt.md` | 431 B | Retired pointer. The archive copy `archive/woland_v001_design_and_build_review_prompt.md` was removed. Readers use the consolidated design. | v025 (link check) | Pointer only; archive removed |
 | `woland_v0001/V001_REVIEW_PACKET.md` | 5,331 B | Retire after receipt construction/replay lands. Preserved as historical record: canned five-seat dry-run, five mined groups, zero kept/dropped antibodies, zero calls, integer zero cost, recorded command results, MUB outcome "no progress". Not combined with the three-ID NEXT-W-1 replay. | v013, v015 | Historical observation, not a performed replay |
 | `woland_v0001/roadmap_v002_v010.md` | 10,300 B | Retire after the version crosswalk is recorded here and in `07_roadmap_v013_v025.md`. Each capability/demo/falsifier/open item preserved in the crosswalk; v008 records the superseded five-seat draft and the executable 22-seat Teamwork binding. | v013 (contracts), v014–v025 (continuation) | Roadmap record; superseded by 07_ |
 | `woland_v0001/grok.md` | 15,483 B | Retire after its instructions are routed. Retained: mock-free Rust-to-Python dry-run, file ownership, sealed evidence, small-slice review. Old timebox/provider run is historical; the new handoff uses offline evidence. | v015 (intake/replay gaps), v017 (durable transport recording) | Historical instructions |
