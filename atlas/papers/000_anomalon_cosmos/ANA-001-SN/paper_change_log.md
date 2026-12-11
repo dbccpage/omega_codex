@@ -57,6 +57,15 @@ Fugu’s final review enlarged the short-shift cutoff. The appendix now derives 
 - Moved `experiments/anomalon_cosmos/sn_arithmetic/SnArithmetic.lean` into [`lean4/SnArithmetic.lean`](lean4/SnArithmetic.lean), registered `` `SnArithmetic `` in [`lean4/lakefile.lean`](lean4/lakefile.lean), and deleted `experiments/anomalon_cosmos/sn_arithmetic/`.
 - Verified `lake build` inside `atlas/papers/000_anomalon_cosmos/ANA-001-SN/lean4/` (`leanprover/lean4:v4.35.0`, all 6 roots built, exit 0, zero `sorryAx`, zero `Classical.choice`, zero custom axioms) and updated active links across `education/README.md`, `education/code/README.md`, `education/docs/mirror_witnesses_20261204/README.md`, `../README.md`, `paper.md`, `paper_claim_ledger.md`, and `experiments/0_u0_u1_genesis_results/0_jeremys_insanity/README.md`.
 
+## 2026-12-11 — First-admission alignment with `Aleph.ANA001`
+
+- The integrated module [`lean4/SnArithmetic.lean`](lean4/SnArithmetic.lean) now assigns `ANA-001` to `S(n)` on `leanprover/lean4:v4.35.0`.
+- `first_four_terms_force_second_distinct_report` forces two distinct reports `r1 ≠ r0`, with the retained report still labelled `cZero` and the renewed report labelled `cOne`.
+- `cm_fa_drop_report_only_singleton` is the one-element repair: that carrier fails only the report term, while retain, distinct, and renew hold.
+- `cm_fa_drop_report_empty` is the empty-carrier boundary: report and renew both fail, and retain and distinct hold.
+- `cm_fa_drop_retain_external` fails only retain. It does not state that `T_report` of the empty carrier equals itself. `cm_fa_drop_distinct_rebind` and `cm_fa_drop_renew_one_shot` each fail only that one term on a one-element carrier.
+- [`paper.md`](paper.md), [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md), [`docs/sn_definition_and_review_notes.md`](docs/sn_definition_and_review_notes.md), and [`paper_claim_ledger.md`](paper_claim_ledger.md) cite those live theorems. Gaussian integers, Gaussian rationals, `heron_step_residual` at `x = 1/10`, `SubsetSchedule`, the signed prime-sum appendix, and the cost-one `LawfulLift` / `HasCapacity` step are unchanged.
+
 ## 2026-12-07 — `S(n)` Definition, Review Corrections & Applications Notes (`ANA-001-SN`)
 
 - Added [`docs/sn_definition_and_review_notes.md`](docs/sn_definition_and_review_notes.md) recording the obstruction-guided presentation formulation $(P_n, g_n, \delta_n, m_{\mathcal A, c})$, the five corrections to the earlier `S(n)` review (`g3_binary_width_lower_bound`, single-step `ch03_counting_forces_minimal_lift`, fixed-start `a/b/c` control, `zeroCost_can_gain_report_information`, and `TFQ-0510` parameter fixing), graph-coloring / canonical-refinement / arithmetic / physics (`TFQ-0526` E20) / agentic (`TFQ-0519`) applications, source-version drift across `paper.md` / `docs/ANA-001_Sn.md` / `lean4/SnArithmetic.lean`, the §7 vs. `MirrorWitnessTransport.lean` analytic boundary, and the four-part next mathematical slice.

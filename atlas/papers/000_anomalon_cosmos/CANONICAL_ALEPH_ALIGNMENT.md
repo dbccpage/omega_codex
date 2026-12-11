@@ -13,7 +13,7 @@ Reading order is not a proof dependency. The papers explain Aleph. They do not o
 
 The words mark, relation, comparison (`C`), sameness (`S`), report (`π`), need (`N`), obstruction (`O`), encoder, decoder, compression, and repair are the teaching names.
 
-`Aleph.Teaching` in `fm/lean/Aleph/0.0.0.0.5.TeachingInterface.lean` is the single-carrier specialization: one comparison and one sameness. `Aleph.Obstruction.O` still has independent report and need codomains. `Aleph.Obstruction.RelWitness` still takes one relation on each. The specialization does not replace those declarations.
+`Aleph.Teaching` in `fm/lean/Aleph/0.0.0.0.6.TeachingInterface.lean` is the single-carrier specialization: one comparison and one sameness. `Aleph.Obstruction.O` still has independent report and need codomains. `Aleph.Obstruction.RelWitness` still takes one relation on each. The specialization does not replace those declarations.
 
 ## Distinctions the rows keep
 

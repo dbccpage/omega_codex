@@ -1,12 +1,16 @@
 /-!
 # Anomalon `sn_arithmetic`: First Admission, `Ch03` Tower Bridge, and `S(n)` for `Nat`, `Int`, and `Z[i]`
 
-Standalone Lean 4.33.0 (`Init` only, zero Mathlib, zero `sorry`, zero `admit`, zero `Classical.choice`).
-`AuthorityEffect: None`. Working experimental formalization under `experiments/myasi/reports/sn_arithmetic/`.
+`ANA-001` is the `S(n)` development. This file is the integrated arithmetic module of the
+`SnPresentation` library.
 
-Working note (`ANA-000` is Pre-Genesis; `S(n)` is ANA-001; reusable arithmetic is `fm/lean/Aleph`):
+Standalone Lean 4.35.0 (`Init` only, zero Mathlib, zero `sorry`, zero `admit`, zero `Classical.choice`),
+matching `lean-toolchain` (`leanprover/lean4:v4.35.0`).
+`AuthorityEffect: None`.
+
+ANA-000 is Pre-Genesis. Reusable arithmetic lives in `fm/lean/Aleph`.
 Three separate ledgers are kept explicit throughout:
-- **Ledger 1 (Host metatheory):** Lean 4.33.0 dependent type theory (inductive types, structural recursion,
+- **Ledger 1 (Host metatheory):** Lean 4.35.0 dependent type theory (inductive types, structural recursion,
   `Eq`, `Setoid`, `Quotient`, `Quot.sound`, `propext`).
 - **Ledger 2 (Presentation grammar and operations):** Declared carriers and glyph grammars (`Tally`,
   `BalInt`, `SnGauss`, unary/signed/complex glyph encodings).
@@ -99,7 +103,8 @@ theorem first_four_terms_force_second_distinct_report (S : FirstAdmissionSystem)
 /-- Helper predicate: growth halts at ≤ 1 distinct report (`R` is a subsingleton). -/
 def HaltsAtMostOne (R : Type) : Prop := ∀ x y : R, x = y
 
-/-- Countermodel FA-1 (drop `T_report`): `R = Empty` never emits an initial absence report. -/
+/-- Countermodel FA-1 (empty carrier): `R = Empty` fails both the report term and the renew term.
+Retain and distinct hold, because both quantify over an empty carrier. -/
 def cmDropReportEmpty : FirstAdmissionSystem where
   R        := Empty
   M        := Bool
@@ -143,13 +148,12 @@ def cmDropRetainExternal : FirstAdmissionSystem where
   rep1     := []
 
 theorem cm_fa_drop_retain_external :
-    T_report cmDropReportEmpty = T_report cmDropReportEmpty ∧
     T_report cmDropRetainExternal ∧
     ¬ T_retain cmDropRetainExternal ∧
     T_distinct cmDropRetainExternal ∧
     T_renew cmDropRetainExternal ∧
     HaltsAtMostOne cmDropRetainExternal.R := by
-  refine ⟨rfl, ⟨(), rfl, rfl⟩, ?_, ⟨fun _ _ => rfl, ?_⟩, ⟨(), rfl⟩, fun () () => rfl⟩
+  refine ⟨⟨(), rfl, rfl⟩, ?_, ⟨fun _ _ => rfl, ?_⟩, ⟨(), rfl⟩, fun () () => rfl⟩
   · intro hRet
     exact nomatch (hRet () rfl)
   · intro _ hMem
@@ -208,6 +212,36 @@ theorem cm_fa_drop_renew_one_shot :
     | tail _ h => exact nomatch h
   · rintro ⟨_, hEq⟩
     exact Bool.noConfusion hEq
+
+/-- Countermodel FA-1b (drop only `T_report`): a one-element carrier emits no initial report.
+Its sole element still answers the renewed empty count, so retain, distinct, and renew hold
+and growth halts at one report. The empty carrier does not isolate this term: it fails renew as well. -/
+def cmDropReportOnly : FirstAdmissionSystem where
+  R        := Unit
+  M        := Bool
+  cZero    := false
+  cOne     := true
+  lblNe    := Bool.noConfusion
+  val0     := fun _ => false
+  val1     := fun _ => false
+  count    := fun _ => false
+  countNil := rfl
+  initRep  := none
+  rep1     := []
+
+theorem cm_fa_drop_report_only_singleton :
+    ¬ T_report cmDropReportOnly ∧
+    T_retain cmDropReportOnly ∧
+    T_distinct cmDropReportOnly ∧
+    T_renew cmDropReportOnly ∧
+    HaltsAtMostOne cmDropReportOnly.R := by
+  refine ⟨?_, ?_, ⟨fun _ _ => rfl, ?_⟩, ⟨(), rfl⟩, fun () () => rfl⟩
+  · rintro ⟨r0, hInit, _⟩
+    cases hInit
+  · intro _ hInit
+    cases hInit
+  · intro _ hMem
+    exact nomatch hMem
 
 /-! ## 1.2 Standalone `Ch03_SnMssnCapacity` Framework & First-Fragment Bridge -/
 
@@ -5732,6 +5766,7 @@ end SnTowerData
 #print axioms SnArithmetic.FirstAdmission.no_report_in_empty_expr
 #print axioms SnArithmetic.FirstAdmission.first_four_terms_force_second_distinct_report
 #print axioms SnArithmetic.FirstAdmission.cm_fa_drop_report_empty
+#print axioms SnArithmetic.FirstAdmission.cm_fa_drop_report_only_singleton
 #print axioms SnArithmetic.FirstAdmission.cm_fa_drop_retain_external
 #print axioms SnArithmetic.FirstAdmission.cm_fa_drop_distinct_rebind
 #print axioms SnArithmetic.FirstAdmission.cm_fa_drop_renew_one_shot

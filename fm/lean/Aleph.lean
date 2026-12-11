@@ -3,7 +3,7 @@ import Aleph.«0.0.0.0.1.Relation»
 import Aleph.«0.0.0.0.2.Reports»
 import Aleph.«0.0.0.0.3.Obstruction»
 import Aleph.«0.0.0.0.4.Refinement»
-import Aleph.«0.0.0.0.5.TeachingInterface»
+import Aleph.«0.0.0.0.6.TeachingInterface»
 import Aleph.«0.0.1.0.0.PointedRelations»
 import Aleph.«0.0.1.1.0.BooleanDifference»
 import Aleph.«0.0.1.2.0.Apartness»
@@ -80,10 +80,27 @@ import Aleph.«0.4.1.0.0.IntegerCochains»
 import Aleph.«0.4.1.0.1.ObjectiveGap»
 import Aleph.«0.4.1.1.0.CirculationBounds»
 import Aleph.«0.4.1.2.0.RelativeClocks»
+import Aleph.«0.4.1.3.0.CoordinateWiseGauge»
+import Aleph.«0.4.1.4.0.ReplicaAdditivity»
+import Aleph.«0.4.1.5.0.ProjectionVisibility»
+import Aleph.«0.4.1.6.0.SignedCoordinateGauge»
+import Aleph.«0.4.1.7.0.GraphAutomorphisms»
+import Aleph.«0.4.1.8.0.AlternatingRing»
+import Aleph.«0.4.1.9.0.QuotientDistance»
+import Aleph.«0.4.1.10.0.XiArithmetic»
+import Aleph.«0.4.1.10.1.ConditionalDensityLift»
+import Aleph.«0.4.1.10.2.DualWitnessXi»
 import Aleph.«0.4.2.0.0.FiniteGenesisExamples»
 import Aleph.«0.4.2.1.0.LicensedFrames»
 import Aleph.«0.4.2.1.1.FiniteLadderReadings»
 import Aleph.«0.4.2.2.0.CycleChecks»
+import Aleph.«0.4.2.3.0.SignedCutProducts»
+import Aleph.«0.4.2.4.0.LipschitzDefect»
+import Aleph.«0.4.2.5.0.ContractiveObservers»
+import Aleph.«0.4.2.6.0.ChartAffine»
+import Aleph.«0.4.2.7.0.SpectralSchatten»
+import Aleph.«0.4.2.8.0.ShortTimeFactors»
+import Aleph.«0.4.2.9.0.JordanQuaternion»
 import Aleph.«0.4.3.0.0.PresentationTransport»
 import Aleph.«0.5.0.0.0.QubitReadout»
 import Aleph.«0.5.1.0.0.TorusReadoutCost»
@@ -132,7 +149,7 @@ The original section identifiers below point into the Cosmos DAG.
 | `Aleph.«0.0.0.0.2.Reports»` | `Report`, `Demand`, one-valued occasion report |
 | `Aleph.«0.0.0.0.3.Obstruction»` | `O`, `Factors`, `Cert`, empty-source counterexample |
 | `Aleph.«0.0.0.0.4.Refinement»` | `Joint` pairs the report with the demanded answer |
-| `Aleph.«0.0.0.0.5.TeachingInterface»` | single-comparison specialization of `O`; not a replacement for separate codomains |
+| `Aleph.«0.0.0.0.6.TeachingInterface»` | single-comparison specialization of `O`; not a replacement for separate codomains |
 | `Aleph.«0.9.1.0.0.AnaPaperAdapters»` | paper-facing applications of canonical declarations |
 | `Aleph.«0.0.1.0.0.PointedRelations»` | `aleph:sec_0A` Pre-Genesis core |
 | `Aleph.«0.1.2.0.0.TwoPointIndexObstruction»` | PreGen carrier; inner product, completeness, bounded operators, ℓ², and closed subspaces are not supplied |
@@ -171,4 +188,20 @@ The original section identifiers below point into the Cosmos DAG.
 | `Aleph.«0.4.0.0.0.CyclePeriod»` | `aleph:sec_18` edge difference `d0` and loop sum `period` |
 | `Aleph.«0.8.0.0.0.BilateralRecordChecker»` | `aleph:sec_19` checker of supplied record fields |
 | `Aleph.«0.9.0.0.0.AxiomReport»` | `aleph:sec_20` axiom report |
+
+The projection and coordinate modules restate finite cores from
+`atlas/papers/003_projection_obstruction/010_projection_obstruction` and
+`atlas/papers/003_projection_obstruction/020_coordinate_wise_additivity`.
+`Aleph.CoordinateWiseGauge.coord_nat_l1_weighted` is the positive-coordinate
+decomposition. `Aleph.ReplicaAdditivity.replica_sum` is the mask decomposition.
+`Aleph.ProjectionVisibility.defect_transfer` is the integer reverse-triangle step.
+`Aleph.SignedCutProducts.agreementBelowShortestChangedCycle` is the sign-product
+bookkeeping step. `Aleph.SignedCoordinateGauge` adds absolute values on `Int`
+and the two-coordinate form on `Rat`. `Aleph.GraphAutomorphisms` derives equal
+edge weights from the path flip. `Aleph.LipschitzDefect.transfer_K_three` is the
+constant 3. `Aleph.QuotientDistance.phi_eq_two` is the quotient distance.
+`Aleph.SpectralSchatten`, `Aleph.ShortTimeFactors`, and `Aleph.JordanQuaternion`
+are the integer spectral, jet-coefficient, and quaternion-plaquette cores.
+The completion `ℝ`, Banach manifolds, and operator algebras are outside this
+Init target.
 -/

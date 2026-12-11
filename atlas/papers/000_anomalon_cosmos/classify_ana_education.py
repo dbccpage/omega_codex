@@ -45,14 +45,14 @@ def inventory(root: Path) -> list[tuple[str, str]]:
         base = root / rel_root
         if not base.exists():
             continue
-        for path in sorted(base.rglob("*")):
+        for path in base.rglob("*"):
             if not path.is_file():
                 continue
-            if ".lake" in path.parts:
+            if ".lake" in path.parts or "__pycache__" in path.parts:
                 continue
             rel = path.relative_to(root).as_posix()
             rows.append((rel, classify(rel)))
-    return rows
+    return sorted(rows, key=lambda row: (row[0].casefold(), row[0]))
 
 
 def main() -> int:

@@ -15,7 +15,7 @@ Counts below come from `verification/receipt.json` inside [`docs/ANA-001_Sn_Suit
 | Claim Band | Unified Spine ID | Owner Module | Key Theorems / Countermodels | Recorded Axiom Footprint | Rust Entry Point / Parity | Notes / Scope Terms |
 | --- | --- | --- | --- | --- | --- | --- |
 | `ANA001-PRE` | `AC-00-06` | `Prelude.lean` | `IsApart` | None | `MISSING: Lean apartness interface only; finite check in ANA-001_Sn_Suite.zip` | Constructive apartness relation interface. |
-| `ANA001-FR` | `AC-01-01` | `FirstReports.lean` | `first_four_terms_force_second_distinct_report`, `cm_fa_drop_report_only_singleton` | None | `MISSING: Python finite_checks.first_admission in verify.py` | Constrains supplied carrier under 4 terms; repaired 1-term singleton omission witness. |
+| `ANA001-FR` | `AC-01-01` | [`lean4/SnArithmetic.lean`](lean4/SnArithmetic.lean) `FirstAdmission` | `first_four_terms_force_second_distinct_report`, `cm_fa_drop_report_only_singleton`, `cm_fa_drop_report_empty`, `cm_fa_drop_retain_external`, `cm_fa_drop_distinct_rebind`, `cm_fa_drop_renew_one_shot` | None | `MISSING: Python finite_checks.first_admission in verify.py` | Four terms force `r1 ≠ r0` with the retained report labelled `cZero` and the renewed report labelled `cOne`. The one-element carrier fails only the report term. The empty carrier fails both report and renew. The retain omission fails only retain and does not state that `T_report` of the empty carrier equals itself. |
 | `ANA001-FRM` | `AC-01-02` | `Framework.lean` | `HasCapacity`, `LawfulLift`, `empty_expr_no_lawful_lift_to_unit`, `ch03_counting_forces_minimal_lift` | None / `propext` | `MISSING: Python finite controls in verify.py & test_chunk2_sn_endogenous.py` | Attained cost-1 lift on canonical `Fin (n+1) -> Fin (n+2)` under `cap(g) = g`; arbitrary-stage transport stays open (`Q-01`, `Q-02`). |
 | `ANA001-CNT` | `AC-01-03` | `Counting.lean` | `Tally`, `repCount_tower`, `tower_mem_iff`, `not_mem_tower`, `{0, 1, 3}` counterexample, `g1_exact_threshold`, 2-glyph unary encoder | None / `propext` / `Quot.sound` | `MISSING: Python finite_checks.repertoire_self_counting in verify.py` | Consecutive preserved construction; `{0, 1, 3}` blocks unrestricted self-counting growth claim. |
 | `ANA001-INT` | `AC-01-04` | `Integers.lean` | `BalInt`, `bInt_sufficient`, `neg_one_not_in_tally_image`, 2-glyph & 3-glyph encodings | None / `propext` / `Quot.sound` | `engine_kernel::exact` (`BigInt`/`BigRational` substrate) | Resolves `a + x = b`; `bInt_sufficient` takes explicit inverse data rather than deriving it from `I_inv` (`Q-05`). |
@@ -32,7 +32,7 @@ Counts below come from `verification/receipt.json` inside [`docs/ANA-001_Sn_Suit
 
 | Previous Upload Name / Issue | Updated Name / Fix in `ANA-001_Sn_Suite.zip` | Reason |
 | --- | --- | --- |
-| Empty-carrier omission example for term 1 | `cm_fa_drop_report_only_singleton` | Empty carrier failed both term 1 and term 4; singleton isolates term 1 alone. |
+| Empty-carrier omission example for term 1 | `cm_fa_drop_report_only_singleton` and `cm_fa_drop_report_empty` in [`lean4/SnArithmetic.lean`](lean4/SnArithmetic.lean) | The empty carrier fails both the report term and the renew term. The one-element carrier isolates the report term: retain, distinct, and renew hold. `cm_fa_drop_retain_external` fails only retain and does not state that `T_report` of the empty carrier equals itself. |
 | Empty-stage premise in lift example | `empty_expr_no_lawful_lift_to_unit` | Replaces untenable start premise with total-forgetting obstruction into `Empty`. |
 | Three zero-new-glyph impossibility names | `neg_one_not_in_tally_image`, `imaginary_unit_not_in_integer_image`, `half_not_in_gaussian_integer_image` | Actual theorems witness absence from earlier value carriers, not impossibility across all encodings. |
 | Unmarked input-carrying decoder | `witness_carrying_image_has_decoder` | Clarifies decoder reads bundled input rather than reconstructing from report alone. |
@@ -48,7 +48,7 @@ Counts below come from `verification/receipt.json` inside [`docs/ANA-001_Sn_Suit
 5. **`Q-05` Constructive inverse extraction:** Align `bInt_sufficient` assumptions with `I_inv` or extract inverse operations constructively.
 6. **`Q-06` Realized-report quotient decoding:** Supply explicit representative/output assumptions on actual realized reports without bundling input witnesses.
 7. **`Q-07` Separated analytic completion (future level):** Formalize seed, norm/order, and convergence bounds separately from the `Q(i)` algebraic identity.
-8. **`SnArithmetic.lean` header / suite-generation alignment:** [`lean4/SnArithmetic.lean`](lean4/SnArithmetic.lean) lines 5–7 still state `"S(n) level assignment deferred"`, predating [`paper.md`](paper.md) and [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md).
+8. **`SnArithmetic.lean` header:** [`lean4/SnArithmetic.lean`](lean4/SnArithmetic.lean) assigns `ANA-001` to `S(n)` on the pinned toolchain `leanprover/lean4:v4.35.0`, in agreement with [`paper.md`](paper.md) and [`docs/ANA-001_Sn.md`](docs/ANA-001_Sn.md). The first-admission theorems named in `ANA001-FR` are proved in that file.
 
 ## 3a. Review-Note Bindings (`docs/sn_definition_and_review_notes.md`)
 

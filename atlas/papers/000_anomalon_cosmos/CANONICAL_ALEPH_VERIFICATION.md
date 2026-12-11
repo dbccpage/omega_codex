@@ -12,7 +12,7 @@ A grammar PASS below is a conformance count. It is not an Aleph theorem, a decod
 
 | Command | cwd | Exit | What was counted |
 | --- | --- | --- | --- |
-| `lake build Aleph.«0.0.0.0.5.TeachingInterface»` | `fm/lean` | 0 | 7 jobs. No `#print axioms` in that module. |
+| `lake build Aleph.«0.0.0.0.6.TeachingInterface»` | `fm/lean` | 0 | 7 jobs. No `#print axioms` in that module. |
 | `lake build Aleph.«0.9.1.0.0.AnaPaperAdapters»` | `fm/lean` | 0 | 27 jobs, about 12s. Cone through grammar, licensed frames, and the adapter. |
 | same target, after adding `#print axioms` for `receive_exact` and `O` | `fm/lean` | 0 | 1.7s replay. No `warning:` lines in the log. |
 
