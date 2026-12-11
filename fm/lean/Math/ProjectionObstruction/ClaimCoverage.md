@@ -15,11 +15,72 @@ claim recorded in prose that still needs the matching Lean proof.
 record. **Open** follows the paper's stated research boundary. A finite replay
 is evidence for its supplied instance.
 
-The deposited replica, affine, defect transfer and uncertainty proofs build through
-`lake build ProjectionPaperCore` from `fm/lean/Math/aleph_mathlib_bridge`.
-The affine deposit uses supplied linear approximations. The Math calculus
-module derives the criterion directly from Fréchet derivatives.
-[Math paper bridge][papercore] · [LocalDifferentiableRetraction][localretraction]
+## Repository proof status · 2026-12-11
+
+The GS manuscript and claim ledger report the status of their deposited proof
+edition. The repository's Math modules now derive basis equality from
+coordinate permutations, construct the directed edge action and its orbit
+quotient, and verify the real power-gauge counterexample for every $0<p<1$.
+Under a fixed profile the full vector of local scores determines the weighted
+total. The single unweighted score determines it exactly when the edge
+weights are uniform. [Real coordinate additivity][gsorbit] ·
+[Directed classification and descent][gsdirected] · [PowerGauge][powergauge]
+
+GS-000 derives the local coordinate ℓ¹ form before summing weighted edge
+scores. PO-000 starts with a declared local gauge and derives replica
+aggregation on those terms. In its quantum application the local gauge is
+the Schatten-1 norm of the operator defect. The real unit-edge collision
+isolates the effect of discarding the edge labels. [GS descent][gsdirected] ·
+[PO-000 replica hierarchy][replicadeposit]
+
+In PO-000, the deposited affine proof uses supplied linear approximations.
+The Math calculus result starts from Fréchet derivatives on an open chart
+domain. The concrete matrix jets use the sum of absolute entries. For the
+all-ones $2×2$ matrix that sum is four, while its singular values are two and
+zero. To obtain Theorem 5.1 on the paper's terms, a proof must connect the
+complex density-state evolution to its partial traces, remove the product
+tangent terms, establish the support-sensitive trace-norm derivative bounds
+and apply Taylor's theorem to the resulting edge defect.
+[Math paper bridge][papercore] · [LocalDifferentiableRetraction][localretraction] ·
+[ShortTimeJets][jets]
+
+### Verification
+
+From the repository root with the toolchains pinned in each Lake package:
+
+```sh
+lake -d fm/lean build +Aleph +ProjectionObstruction.AlephBridge \
+  +ProjectionObstruction.Factorization.IsingBond
+lake -d fm/lean/Math/aleph_mathlib_bridge build ProjectionPaperCore \
+  GaugeClassificationMathlib +ProjectionObstruction.GaugeRigidity.DirectedCoordinateAdditivity \
+  +ProjectionObstruction.Factorization.LocalDifferentiableRetraction \
+  +ProjectionObstruction.GaugeRigidity.PowerGauge
+```
+
+Both commands passed on the sources in this update (442 and 2,412 jobs).
+The small Math bridge command explicitly includes the deposited replica,
+affine, defect-transfer and uncertainty proofs. The main Math package also
+registers the same deposit roots for its `ProjectionObstruction` modules.
+The broad Math package's compatibility bootstrap needs the patch tree and
+external checkouts. The explicit bridge verifies the proof sources here.
+
+Lean's `#print axioms` reports `propext`, `Classical.choice` and `Quot.sound`
+for `existsUnique_directed_orbit_weights`, `orbit_tally_faithful_of_positive`,
+`directed_path_unequal_weights`, `weighted_total_obstruction`,
+`weighted_total_factors_iff_uniform`, and
+`nonconstant_fderiv_obstructs_affine_on_open`.
+
+### Remaining proof sequence
+
+- **GS-000** needs the real CE1–CE3 witnesses on their retained terms and
+  weighted coarea on arbitrary real potentials. The finite threshold
+  identity would give existence of a binary minimizer for the two-terminal
+  problem. Cross-graph LGGR and the dynamical PCC question retain their own terms.
+- **PO-000** needs the operator and Taylor proof for Theorem 5.1, followed by
+  the real TFIM rate $2|J|$ and the all-time even-ring purity law. The
+  physical observer mapping and real repair quotient also need a common
+  carrier for the distance bound. Continuous numerical certificates need
+  controlled integration, quadrature, and arithmetic errors.
 
 ## PO-000 — Projection Obstruction
 
@@ -32,7 +93,7 @@ module derives the criterion directly from Fréchet derivatives.
 | B1, B2 | Partial | `cob` and `sumNu` construct the finite list model. `IntegerCochains` gives an integer cochain complex. The arbitrary covering-edge restriction diagram remains the more general paper definition. [ObserverVisibility][visibility] · [IntegerCochains][integer] |
 | B3 | Lean, discrete and rational | `swapStep_add` gives the finite model. `shear_add` and `diagonal_section` give an additive rational-time linear shear and a retraction. Both projected families fail composition at the displayed times. [ProjectedEvolution][evolution] |
 | B4 | Terms | The cochain complex in `IntegerCochains` explicitly supplies both differentials. A native edge record alone leaves the next differential unspecified. [IntegerCochains][integer] |
-| C1 | Lean for Theorem 3.1, partial for Proposition 3.B | `nonconstant_fderiv_obstructs_affine` proves the affine criterion from two distinct Fréchet derivatives. `nonconstant_jacobian_implies_non_affine` is the deposited algebraic criterion. `leftover_with_still_picture` covers the finite control for Proposition 3.B. [LocalDifferentiableRetraction][localretraction] · [Math paper bridge][papercore] · [ProjectionFactor][factor] |
+| C1 | Lean for Theorem 3.1, partial for Proposition 3.B | `nonconstant_fderiv_obstructs_affine` proves the affine criterion from two distinct Fréchet derivatives. `nonconstant_fderiv_obstructs_affine_on_open` gives its open-domain version for a supplied field. `nonconstant_jacobian_implies_non_affine` is the deposited algebraic criterion. `leftover_with_still_picture` covers the finite control for Proposition 3.B. [LocalDifferentiableRetraction][localretraction] · [Math paper bridge][papercore] · [ProjectionFactor][factor] |
 | C2 | Written | Constancy of parallel endomorphism tensors in a flat affine chart. |
 | C3 | Terms | Scope is affine-coordinate linearity. Smooth conjugacy is a separate comparison. [PO-000 ledger][po] |
 | C4 | Partial | `unqualified_chart_nonlinearity_fails` is the integer slope control. The full smooth retraction counterexample is Proposition 3.C. [ProjectionVisibility][projection] |
@@ -52,7 +113,7 @@ module derives the criterion directly from Fréchet derivatives.
 | P4-7 | Terms | Historical measurement counts, omitted from the current edition. The rank-nullity application has a written proof in the archived version. [PO-000 ledger][po] |
 | E1 | Partial | A supplied singular-value list gives the finite Schatten profiles, and the Mathlib bridge defines the actual Schatten mass at power 2. The paper's dimension comparison and all three defect normalizations still need a common Lean statement. [SpectralSchatten][spectral] · [Mathlib bridge][mathbridge] |
 | E2 | Partial | `concrete_4x4_kronecker_partial_trace_witness` and `concrete_8x8_multi_edge_partial_trace_and_degree_witness` give explicit finite partial-trace models. The product-tangent cancellation of general local and incident terms for quantum trace norms remains written. [ShortTimeJets][jets] |
-| E3, E4-commutator | Lean for factors, partial for inequalities | `double_factor_k1` and `double_factor_k2` prove 8 and 24. `ShortTimeJets` carries an explicit operator model and bounds supplied by that model. The paper's reduced-state trace-norm estimates need a general operator proof. [ShortTimeFactors][factors] · [ShortTimeJets][jets] |
+| E3, E4-commutator | Lean for factors, partial for inequalities | `double_factor_k1` and `double_factor_k2` prove 8 and 24. `ShortTimeJets` carries an integer entrywise ℓ¹ model and bounds on its supplied operator data. The paper's reduced-state trace-norm estimates need a general operator proof. [ShortTimeFactors][factors] · [ShortTimeJets][jets] |
 | E4 | Partial | `short_time_two_site_defect_lower_bound` gives the inequality for integer-scaled coefficients and time from a supplied remainder. The quantum evolution and trace-norm remainder derivation for general initial product states remain written. [ShortTimeJets][jets] |
 | E4-second | Paper Lean, partial in Math | `SecondDerivBound.product_rule_second_deriv_bound` combines the supplied reduced-state bounds. The Math finite model assembles the corresponding factor and the paper dates its own proof. [Second derivative deposit][seconddeposit] · [ShortTimeJets][jets] |
 | E3-general, E4-general | Partial | `factorial_normalization` and `integral_remainder_normalization` give the coefficient arithmetic. The all-orders derivative estimate and analytic remainder are additional results. [ShortTimeJets][jets] |
@@ -103,19 +164,19 @@ module derives the criterion directly from Fréchet derivatives.
 
 | Claim IDs | Coverage | Lean owner or remaining obligation |
 | --- | --- | --- |
-| C1 | Lean for finite incidence graphs | `graph_local_tally_factors_through_orbits` derives the real orbit-weighted formula from edge locality, coordinate-level terms and invariance on transported nonzero probes. The orbit action is constructed from the incidence relation. [GS real source][gsreal] · [RealCoordinateAdditivity][gsorbit] |
+| C1 | Lean for finite directed graphs | `existsUnique_directed_orbit_weights` derives the unique nonnegative weight per orbit from edge locality, the real coordinate terms and invariance under signed cochain pushforwards. Its generic form applies to a declared subgroup. [GS real source][gsreal] · [DirectedCoordinateAdditivity][gsdirected] |
 | C2, C3 | Terms | The finite edge-and-coordinate functions and the weighted tally are `edgeL1` and `edgeWeightedL1Total`. Edge locality is a supplied equality of the actual global gauge to a sum. [GS real source][gsreal] |
 | C4 | Lean | `basis_eq_of_permutation_invariance` derives real basis equality using a coordinate swap. `axiomsOfPermutations` passes the resulting equality to the gauge theorem. [SignedCoordinateGauge][signed] · [RealCoordinateAdditivity][gsorbit] |
 | C5, C7 | Terms | Real `disjoint_add` and `coord_hom` are fields of `CoordRealL1Axioms`. [GS real source][gsreal] |
-| C6 | Lean for finite incidence graphs | `graphAutomorphisms` constructs the incidence-preserving permutations of vertices and edges. `weight_invariant` uses the supplied probe isometry and tally invariance to derive invariance of the weights. [RealCoordinateAdditivity][gsorbit] · [OrbitWeights][orbits] |
+| C6 | Lean for finite directed graphs | `directedAutomorphisms` preserves source and target separately. `edgeL1_transport` proves the fiber isometry and `push_singleEdgeCochain` computes transport of an individual probe. The undirected incidence construction remains available separately. [DirectedCoordinateAdditivity][gsdirected] · [RealCoordinateAdditivity][gsorbit] |
 | C8 | Lean | `coord_real_l1_weighted_sum` gives the real decomposition and `coord_real_l1_norm_scalar_positive_succ` gives positivity under normhood. `edge_sum_is_weighted` derives the weighted sum over edges. [GS real source][gsreal] · [RealCoordinateAdditivity][gsorbit] |
-| C9, C10 | Lean | `total_factors_through_orbits` descends the real weights to their orbit quotient. `transitive_action_forces_uniform_total` derives a single weight when the action is transitive. Both apply to `graphEdgeAction`. [RealCoordinateAdditivity][gsorbit] · [OrbitWeights][orbits] |
+| C9, C10 | Lean | `orbit_weight_pos_of_faithful` and `orbit_tally_faithful_of_positive` identify faithfulness with strictly positive weights. `orbit_weights_uniform_of_transitive` gives a single weight under transitivity. `edgeWeightedL1Total_empty` gives zero for the empty edge set. [DirectedCoordinateAdditivity][gsdirected] · [OrbitWeights][orbits] |
 | C11 | Lean | `orbit_weighted_replay` gives weighted 13 and unweighted 10. [CoordinateWiseGauge][coord] |
-| C12a | Partial | `ce1_quadratic_not_l1_scalar` through `ce4_orbit_weighted_not_unweighted` give finite controls. The exact real Euclidean and cancellation seminorm witnesses with all retained hypotheses remain written. [CoordinateWiseGauge][coord] |
+| C12a | Lean for real CE4, partial for CE1–CE3 | `directed_path_unequal_weights` checks CE4 on the real directed path, where the weights 1 and 2 are invariant under all directed automorphisms and signed fiber reindexings. The real Euclidean, unequal-coordinate and cancellation counterexamples with all retained hypotheses remain written. [DirectedCoordinateAdditivity][gsdirected] · [CoordinateWiseGauge][coord] |
 | C12b | Lean for the weakened gauge terms | For every $0<p<1$, `powerGauge` on real coordinates is nonnegative, zero at zero, permutation-invariant, disjoint-additive and subadditive. `not_abs_homogeneous` gives the factor-two basis witness on every nonempty coordinate set. [PowerGauge][powergauge] |
 | C13, C17 | Open | Cross-graph LGGR and PCC returning-obstruction implications require the declared real graph transport and a separate prediction or transition model. |
 | C14 | Lean for finite totals | Under a fixed profile, equality of all local diagnostics implies equality of the weighted total by `fixed_profile_factors` and `fixed_profile_weighted_total_factors` for Nat and real totals, respectively. [CoordinateWiseGauge][coord] · [RealCoordinateAdditivity][gsorbit] |
-| C15 | Lean | The integer (13,17) pair has equal unweighted totals and distinct weighted totals. The coarser report has an obstruction certificate. [CoordinateWiseGauge][coord] |
+| C15, §3.5 total-only descent | Lean | `weighted_total_factors_iff_uniform` characterizes real factorization through the unweighted score on nonempty edge and coordinate sets. `weighted_total_obstruction` exhibits the two unit-edge probes when the weights differ. The integer (13,17) pair is a concrete obstruction certificate. [DirectedCoordinateAdditivity][gsdirected] · [CoordinateWiseGauge][coord] |
 | C16 | Lean, integer specialization | `l1_and_l2sq_same_zero` and `equal_zero_kernel_different_geometry` give the zero-kernel control for an integer pair. The scores differ at $(1,1)$. [SignedCoordinateGauge][signed] |
 | GS-000 | Terms | Paper identifier used for packaging. |
 | §3.1 and Remark 3.2 | Partial | `weighted_coarea` proves the natural-valued threshold sum with natural weights and counting multiplicity. The existing `finite_coarea` extracts an unweighted real-potential cut with small boundary-to-cardinality ratio. The real layer-cake identity, constrained binary-minimizer conclusion, graph-flow duality and coordinatewise real corollary remain separate. [WeightedDiscreteCoarea][coarea] · [FiniteCoarea][realcoarea] |
@@ -159,6 +220,7 @@ module derives the criterion directly from Fréchet derivatives.
 [duhamel]: CAQD/Duhamel.lean
 [gsreal]: ../Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean
 [gsorbit]: GaugeRigidity/RealCoordinateAdditivity.lean
+[gsdirected]: GaugeRigidity/DirectedCoordinateAdditivity.lean
 [powergauge]: GaugeRigidity/PowerGauge.lean
 [coarea]: ../../Aleph/0.4.1.11.2.WeightedDiscreteCoarea.lean
 [realcoarea]: ../GroupTheory/SimpleAmenable/Amenability/FiniteCoarea.lean

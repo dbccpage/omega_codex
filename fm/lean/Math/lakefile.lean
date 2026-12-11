@@ -288,6 +288,22 @@ lean_lib phase_kernels where
   leanOptions := #[⟨`autoImplicit, true⟩]
   roots := #[`PhaseKernels.CayleyStep, `PhaseKernels.QiMatrixCayley]
 lean_lib fqcd where globs := #[`FQCD.+]
+lean_lib CoordinateWiseAdditivityImports where
+  roots := #[
+    `Imported.CoordinateWiseAdditivity.Gs003CoordinateL1,
+    `Imported.CoordinateWiseAdditivity.PrimitiveDifference
+  ]
+
+lean_lib ProjectionPaperDepositSources where
+  leanOptions := #[⟨`autoImplicit, true⟩]
+  srcDir := "../../../atlas/papers/003_projection_obstruction/010_projection_obstruction/lean4"
+  roots := #[
+    `ProjectionBounds,
+    `po000_l001_projection_transfer,
+    `po000_l001_replica_hierarchy,
+    `po000_l002_affine_obstruction
+  ]
+
 lean_lib projection_obstruction where globs := #[`ProjectionObstruction.+]
 lean_lib tensor where globs := #[`Tensor.+]
 

@@ -6,7 +6,9 @@ import ProjectionObstruction.Factorization.ShortTimeJets
 The initial vector is |++⟩. In the X basis, Z interchanges the two
 basis states and X is diagonal. The commutator is a real skew matrix,
 with the phase -i omitted. Its two partial traces vanish, and its
-Gram matrix has the two diagonal entries J² on |++⟩ and |--⟩.
+Gram matrix has the two diagonal entries J² on |++⟩ and |--⟩. The
+entrywise gauge computations use integer matrices. The Schatten-1 rate
+requires a spectral interpretation on the complex operator carrier.
 
 AuthorityEffect: None.
 -/

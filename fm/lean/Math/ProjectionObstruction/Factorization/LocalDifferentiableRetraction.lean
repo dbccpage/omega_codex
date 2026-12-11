@@ -30,6 +30,23 @@ theorem nonconstant_fderiv_obstructs_affine
   exact hne ((hx.unique (linear.hasFDerivAt.add_const offset)).trans
     (hy.unique (linear.hasFDerivAt.add_const offset)).symm)
 
+/-- Two distinct derivatives in an open domain rule out an affine formula there. -/
+theorem nonconstant_fderiv_obstructs_affine_on_open
+    {f : E → F} {domain : Set E} {x y : E} {dx dy : E →L[𝕜] F}
+    (openDomain : IsOpen domain) (x_mem : x ∈ domain) (y_mem : y ∈ domain)
+    (hx : HasFDerivAt f dx x) (hy : HasFDerivAt f dy y) (hne : dx ≠ dy) :
+    ¬ ∃ (linear : E →L[𝕜] F) (offset : F),
+      Set.EqOn f (fun p => linear p + offset) domain := by
+  rintro ⟨linear, offset, equal⟩
+  have atX : f =ᶠ[𝓝 x] (fun p => linear p + offset) :=
+    Filter.Eventually.mono (openDomain.mem_nhds x_mem) (fun _ hp => equal hp)
+  have atY : f =ᶠ[𝓝 y] (fun p => linear p + offset) :=
+    Filter.Eventually.mono (openDomain.mem_nhds y_mem) (fun _ hp => equal hp)
+  have affineDeriv (p : E) : HasFDerivAt (fun q => linear q + offset) linear p :=
+    linear.hasFDerivAt.add_const offset
+  exact hne ((hx.unique ((affineDeriv x).congr_of_eventuallyEq atX)).trans
+    (hy.unique ((affineDeriv y).congr_of_eventuallyEq atY)).symm)
+
 theorem derivative_left_inverse
     {chart : E → F} {readout : F → E} {x : E}
     {dChart : E →L[𝕜] F} {dReadout : F →L[𝕜] E}

@@ -162,6 +162,7 @@ def projectionSources : Array Lean.Name :=
     `Probability.CriticalPercolation.Nilpotent.NilpotentSubgroupFG,
     `ProjectionObstruction.AlephMathlibBridge,
     `ProjectionObstruction.Factorization.LocalDifferentiableRetraction,
+    `ProjectionObstruction.GaugeRigidity.DirectedCoordinateAdditivity,
     `ProjectionObstruction.GaugeRigidity.PowerGauge,
     `ProjectionObstruction.GaugeRigidity.RealCoordinateAdditivity,
   ]
