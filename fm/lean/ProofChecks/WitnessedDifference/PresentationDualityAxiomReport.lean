@@ -1,4 +1,0 @@
-import WitnessedDifference.PresentationDuality
-
-#print axioms WitnessedDifference.PresentationDuality.character_pc_of_lipschitz
-#print axioms WitnessedDifference.PresentationDuality.unique_character_extension_to_completion
