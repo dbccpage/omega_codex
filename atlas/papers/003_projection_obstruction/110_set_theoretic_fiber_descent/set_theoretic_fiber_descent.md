@@ -14,7 +14,7 @@ The fiber relation of `p` — `x ~_p y` iff `p x = p y` — is always an equival
 
 ## The fiber-descent theorem
 
-**Theorem 1 (factorization criterion; Derived [prose]).** Let `p : X → M` and `T : X → X` be supplied. There is a map `T̄ : M → M` with `T̄ ∘ p = p ∘ T` if and only if `T` carries each `p`-fiber into a single `p`-fiber:
+**Theorem 1 (factorization criterion; Derived [prose], mechanized on origin/main).** Let `p : X → M` and `T : X → X` be supplied. There is a map `T̄ : M → M` with `T̄ ∘ p = p ∘ T` if and only if `T` carries each `p`-fiber into a single `p`-fiber:
 
 `p x = p y  implies  p (T x) = p (T y).`
 
@@ -22,9 +22,13 @@ When the fiber law holds, `T̄` is unique on the image of `p`, and unique on all
 
 *Proof.* If `T̄` exists and `p x = p y`, then `p (T x) = T̄ (p x) = T̄ (p y) = p (T y)`, so the fiber law holds. Conversely, suppose the fiber law holds and `m = p x` for some `x`; define `T̄ m := p (T x)`. The fiber law makes the value independent of the chosen preimage, so `T̄` is well defined on the image of `p`, and `T̄ (p x) = p (T x)` holds by construction. Any other `T̄'` with the same property satisfies `T̄' (p x) = p (T x) = T̄ (p x)` for every `x`, so `T̄'` and `T̄` agree on the image of `p`; if `p` is surjective, the image is all of `M` and the two functions are equal. ∎
 
-**Theorem 2 (a selected map is not descent; Derived [prose]).** If a section `i` is supplied, the selected map `S := p ∘ T ∘ i` always exists. It satisfies `S ∘ p = p ∘ T` — equivalently, `S` is the descended map of Theorem 1 — exactly when the fiber law holds. In particular, writing down some map on `M` is always possible and settles nothing about descent.
+*Lean receipt (origin/main).* The criterion and its uniqueness half are mechanized in [`fm/lean/Math/WitnessedDifference/Descent.lean`](../../../../fm/lean/Math/WitnessedDifference/Descent.lean) (`WitnessedDifference.Descent`): `function_descends_iff_fiber_constant` (given a supplied section `sect` with `present (sect value) = value`, `FactorsThrough present target ↔ FiberConstant present target` — instantiated with `target := p ∘ T`, where `FiberConstant p (p ∘ T)` is exactly the fiber law above), `obstruction_empty_iff_fiber_constant` and `obstruction_empty_iff_factors` (the obstruction-pair formulation `¬ ∃ x y, p x = p y ∧ (p ∘ T) x ≠ (p ∘ T) y`), `factor_unique_of_surjective` (uniqueness under surjectivity), and the four-part `presentation_descent_signature`. The module header states that no selected section is treated as canonical.
+
+**Theorem 2 (a selected map is not descent; Derived [prose], mechanized on origin/main).** If a section `i` is supplied, the selected map `S := p ∘ T ∘ i` always exists. It satisfies `S ∘ p = p ∘ T` — equivalently, `S` is the descended map of Theorem 1 — exactly when the fiber law holds. In particular, writing down some map on `M` is always possible and settles nothing about descent.
 
 *Proof.* `S` is a composition of given maps, so it exists. If the fiber law holds, then for every `x`, `p (i (p x)) = p x`, so `x` and `i (p x)` share a fiber, and the fiber law gives `p (T (i (p x))) = p (T x)`; hence `S (p x) = p (T (i (p x))) = p (T x)` and `S ∘ p = p ∘ T`. Conversely, if `S ∘ p = p ∘ T`, then `p x = p y` gives `p (T x) = S (p x) = S (p y) = p (T y)`, which is the fiber law. ∎
+
+*Lean receipt (origin/main).* `section_factorization_iff` states `target = target ∘ sect ∘ present ↔ ¬ ∃ x y, present x = present y ∧ target x ≠ target y` for each section, and `section_factorization_all_sections` states that one section's factorization transfers to every section — the selected map is never privileged.
 
 **Proposition 3 (the derived class map; Derived [prose] on recorded receipts).** Let a primitive difference be supplied and let `ZeroRel` be its zero relation. When `ZeroRel` is an equivalence, the class map `q : X → Q` of the quotient is surjective and satisfies `q x = q y` iff `ZeroRel x y`. No section of `q` is determined by the data: distinct collapse sections exist whenever the quotient identifies two marks, and a fiber residual does not supply split data. A supplied report `p` is separate from `q` unless it happens to equal it.
 
