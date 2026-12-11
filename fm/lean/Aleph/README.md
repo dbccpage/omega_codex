@@ -39,3 +39,31 @@ The list example stays in `fm/lean/nf/NormalFormsCore.lean`.
 - `two_deletion_misses_one_deletion_pair`: on `[10, 9]` and `[10, 2]`, `twoDeletionDemand` agrees and `maxL` after one `eraseMax` does not.
 
 `O` is `Aleph.Obstruction.O`. `Joint` is `Aleph.Refinement.Joint`.
+
+## Projection obstruction and coordinate-wise gauges
+
+These modules restate finite cores from
+`atlas/papers/003_projection_obstruction/010_projection_obstruction` and
+`atlas/papers/003_projection_obstruction/020_coordinate_wise_additivity`.
+They use the existing obstruction, report, and three-edge cycle vocabulary.
+Absolute values are stated on `Int` and `Rat`. The real `Fin k → ℝ` theorem
+already stands in `fm/lean/Math/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean`
+and imports Mathlib, so Aleph does not import it. The Init bridge is
+`fm/lean/Math/ProjectionObstruction/AlephBridge.lean`.
+
+| Module | Statement |
+| --- | --- |
+| `Aleph.«0.4.1.3.0.CoordinateWiseGauge»` | An opaque natural-number gauge with disjoint-support additivity and one-coordinate homogeneity equals the weighted coordinate sum. A shared basis value gives one scalar. The pair `(7,3)` and `(3,7)` is an `O` witness for the unweighted report and the weight-`(1,2)` demand. |
+| `Aleph.«0.4.1.4.0.ReplicaAdditivity»` | Additivity on disjoint Boolean masks decomposes each mask into one-hot values. A supplied gauge-one vector makes the natural-number aggregator linear. |
+| `Aleph.«0.4.1.5.0.ProjectionVisibility»` | The integer defect moves by at most `(1 + L) * ε`. On the three-edge cycle a positive raw tally occurs for an exact cochain and for a cochain that is not exact. At scale `lam` the three-axis observer sums are zero and the raw total is `6 * lam`. |
+| `Aleph.«0.4.1.6.0.SignedCoordinateGauge»` | Absolute homogeneity on `Int` gives `Σ \|x_i\| ν(e_i)`. Swaps equate basis weights. The two-coordinate form is stated on `Rat`. |
+| `Aleph.«0.4.1.7.0.GraphAutomorphisms»` | The path `0 → 1 → 2` has a vertex flip that swaps the edges. Invariance under that flip equates the edge weights and yields one absolute-value sum. |
+| `Aleph.«0.4.1.8.0.AlternatingRing»` | The square has no 3-cycle. Face signs are `±1`. The rational prefactors are `1/8` and `-1/32`. |
+| `Aleph.«0.4.1.9.0.QuotientDistance»` | The quotient distance of `(1, -1)` is 2. |
+| `Aleph.«0.4.2.3.0.SignedCutProducts»` | Agreement of integer sign products on the supplied pieces gives agreement on their concatenation. |
+| `Aleph.«0.4.2.4.0.LipschitzDefect»` | A 2-Lipschitz map transfers its defect with constant 3. |
+| `Aleph.«0.4.2.5.0.ContractiveObservers»` | A contractive reading is at most the raw sum. |
+| `Aleph.«0.4.2.6.0.ChartAffine»` | A nonzero second difference blocks an affine chart sample. |
+| `Aleph.«0.4.2.7.0.SpectralSchatten»` | The singular-value 1-norm adds on orthogonal concatenation. The square sum of `(3)` and `(4)` is 25. |
+| `Aleph.«0.4.2.8.0.ShortTimeFactors»` | The factors `2kg` and `4k(k+1)g²` specialise to `2g`, `4g`, `8g²`, and `24g²`. The product-rule sum is 48. |
+| `Aleph.«0.4.2.9.0.JordanQuaternion»` | On integer quaternions, `ij ≠ ji`, and the commutator loop has curvature defect 2. |
