@@ -129,7 +129,6 @@ defaultFacets = ["extraDep"]
 
 [[lean_lib]]
 name = "SpineReferenceModules"
-needs = ["ObserverBridgeConsumers"]
 roots = [
   "ActivationScore",
   "AdmissionReplay",
@@ -926,11 +925,6 @@ roots = ["InformationTheory.RelativeCompression"]
 name = "ReportFiberDescent"
 srcDir = "Math/InformationTheory"
 roots = ["PricedObservation", "ReportFiberDescent"]
-
-[[lean_lib]]
-name = "ObserverBridgeConsumers"
-srcDir = "Archive"
-roots = ["CarrierBridge", "WTFATA"]
 
 # Verified finite integer models sharing the three-edge Aleph interpretation.
 [[lean_lib]]

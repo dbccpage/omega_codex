@@ -34,6 +34,10 @@ def _source_home(tree, bindings, row, matched, duplicate):
             and _OID.fullmatch(row["source_blob"]) and _OID.fullmatch(row["current_blob"])
             and _SHA.fullmatch(row["source_sha256"])):
         return {**result, "status": "stale_placement"}
+    if placement == "removed_external_archive":
+        if blob is not None or not home.startswith("fm/lean/Archive/"):
+            return {**result, "status": "stale_placement"}
+        return {**result, "status": "removed_external_archive"}
 
     # The generator adds these suffixes when the reviewed cohort differs from the
     # Slice 2 checkpoint or its registered current edition, respectively.

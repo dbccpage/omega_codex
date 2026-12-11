@@ -1099,6 +1099,11 @@ def registered_study_sources(package: Path) -> set[Path]:
     owners = {}
     with inventory.open(encoding="utf-8", newline="") as stream:
         for row in csv.DictReader(stream, delimiter="\t"):
+            if row["placement"] == "removed_external_archive":
+                home = Path(row["current_home"])
+                if not home.is_relative_to("fm/lean/Archive") or (root / home).is_file():
+                    raise ValueError(f"Removed archive source must be an absent path under fm/lean/Archive: {home}")
+                continue
             home = Path(row["current_home"])
             if not home.is_relative_to("fm/lean"):
                 continue

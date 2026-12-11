@@ -1113,12 +1113,6 @@ name = "SnfRetirement"
 srcDir = "fm/lean/nf"
 roots = ["SnfRetirement.BqnfSlice", "SnfRetirement.ExternalBqnf", "SnfRetirement.SixNf", "SnfRetirement.SixNfDomains"]
 
-# Milestone 10.1 (DER-13000): engine claims checked by the DAG terms rules; core only.
-[[lean_lib]]
-name = "ArchivedReasoningSources"
-srcDir = "fm/lean/Archive"
-globs = ["Reasoning.AgentFour.Legacy.+"]
-
 [[lean_lib]]
 name = "Reasoning"
 srcDir = "lean4"
