@@ -1,5 +1,5 @@
-import UnaryDescent
-import Compression
+import Aleph.«0.0.2.4.1.UnaryDescent»
+import Aleph.«0.4.4.0.17.Compression»
 
 /-!
 # Observer descent: the quotient-descent layer over the native observer

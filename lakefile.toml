@@ -1677,8 +1677,8 @@ roots = ["EmbeddedLimits"]
 
 [[lean_lib]]
 name = "U0Studies"
-srcDir = "fm/lean/U0"
-roots = ["U0Beginning", "CueWindows", "Participation", "ConcernRetake", "KeepEndorsement", "DecisionMemory"]
+srcDir = "fm/lean"
+roots = ["Aleph.«0.2.4.0.22.U0Beginning»", "Aleph.«0.3.5.0.1.CueWindows»", "Aleph.«0.3.5.0.4.Participation»", "Aleph.«0.3.5.0.0.ConcernRetake»", "Aleph.«0.3.5.0.3.KeepEndorsement»", "Aleph.«0.3.5.0.2.DecisionMemory»"]
 
 [[lean_lib]]
 name = "OmittedEdgeTriangle"
@@ -1743,57 +1743,57 @@ roots = [
 
 [[lean_lib]]
 name = "AnomalonCosmosU0"
-srcDir = "fm/lean/AnomalonCosmos/U0"
-roots = ["U0Beginning", "KeepEndorsement", "ThreePointMapInvalidation"]
+srcDir = "fm/lean"
+roots = ["Aleph.«0.2.4.0.22.U0Beginning»", "Aleph.«0.3.5.0.3.KeepEndorsement»", "Aleph.«0.2.4.0.20.ThreePointMapInvalidation»"]
 
 [[lean_lib]]
 name = "AnomalonCosmosU1"
-srcDir = "fm/lean/AnomalonCosmos/U1"
+srcDir = "fm/lean"
 roots = [
-  "PrimDiff",
-  "PrimitiveCore",
-  "DerivationBasic",
-  "DiffInterface",
-  "UnaryDescent",
-  "RelationFoundations",
-  "EncounterAlignment",
-  "EncounterCollision",
-  "PartialObservation",
-  "ReciprocalHandoff",
-  "ContextReadings",
-  "PassageReadings",
-  "ColumnInstallation",
-  "RosterPreparation",
-  "ContextProgram",
-  "FourStartingPoints",
-  "LocalContactWarrant",
-  "ContactHandoff",
-  "FixedCueResponse",
-  "BypassContact",
+  "Aleph.«0.0.2.3.0.PrimDiff»",
+  "Aleph.«0.0.2.3.1.PrimitiveCore»",
+  "Aleph.«0.0.2.3.3.DerivationBasic»",
+  "Aleph.«0.0.2.3.2.DiffInterface»",
+  "Aleph.«0.0.2.4.1.UnaryDescent»",
+  "Aleph.«0.0.2.4.0.RelationFoundations»",
+  "Aleph.«0.2.5.0.5.EncounterAlignment»",
+  "Aleph.«0.2.5.0.6.EncounterCollision»",
+  "Aleph.«0.2.5.0.10.PartialObservation»",
+  "Aleph.«0.2.5.0.13.ReciprocalHandoff»",
+  "Aleph.«0.2.5.0.4.ContextReadings»",
+  "Aleph.«0.2.5.0.12.PassageReadings»",
+  "Aleph.«0.2.5.0.1.ColumnInstallation»",
+  "Aleph.«0.2.5.0.14.RosterPreparation»",
+  "Aleph.«0.2.5.0.3.ContextProgram»",
+  "Aleph.«0.2.5.0.8.FourStartingPoints»",
+  "Aleph.«0.2.5.0.9.LocalContactWarrant»",
+  "Aleph.«0.2.5.0.2.ContactHandoff»",
+  "Aleph.«0.2.5.0.7.FixedCueResponse»",
+  "Aleph.«0.2.5.0.0.BypassContact»",
 ]
 
 [[lean_lib]]
 name = "AnomalonCosmos19L57G1"
-srcDir = "fm/lean/AnomalonCosmos/U1/19L57G1"
+srcDir = "fm/lean"
 roots = [
-  "Breaking",
-  "Compression",
-  "Inertia",
-  "Erasure",
-  "Mention",
-  "Progress",
-  "Rounds",
-  "TraceAlgebra",
-  "Bridge",
-  "CountTransport",
-  "Counting",
-  "Generator",
-  "PresentationRelativity",
-  "Refusal",
-  "RefusalFrontier",
-  "Represented",
-  "TransitionAlphabet",
-  "TransitionTransport",
+  "Aleph.«0.4.4.0.8.Breaking»",
+  "Aleph.«0.4.4.0.17.Compression»",
+  "Aleph.«0.4.4.0.64.Inertia»",
+  "Aleph.«0.4.4.0.42.Erasure»",
+  "Aleph.«0.4.4.0.76.Mention»",
+  "Aleph.«0.4.4.0.102.Progress»",
+  "Aleph.«0.4.4.0.116.Rounds»",
+  "Aleph.«0.4.4.0.136.TraceAlgebra»",
+  "Aleph.«0.4.4.0.9.Bridge»",
+  "Aleph.«0.4.4.0.26.CountTransport»",
+  "Aleph.«0.4.4.0.27.Counting»",
+  "Aleph.«0.4.4.0.56.Generator»",
+  "Aleph.«0.4.4.0.99.PresentationRelativity»",
+  "Aleph.«0.4.4.0.108.Refusal»",
+  "Aleph.«0.4.4.0.109.RefusalFrontier»",
+  "Aleph.«0.4.4.0.114.Represented»",
+  "Aleph.«0.4.4.0.137.TransitionAlphabet»",
+  "Aleph.«0.4.4.0.138.TransitionTransport»",
 ]
 
 [[lean_lib]]
@@ -1911,8 +1911,8 @@ name = "AnomalonCosmosRelationSources"
 srcDir = "fm/lean"
 roots = [
   "AnomalonCosmos.PrimitiveDifference_sharedkernel_c90fbc22",
-  "AnomalonCosmos.U0.BoundaryWeights",
-  "AnomalonCosmos.U1.«19L57G1».Core",
+  "Aleph.«0.2.4.0.0.BoundaryWeights»",
+  "Aleph.«0.4.4.0.23.Core»",
 ]
 
 [[lean_lib]]

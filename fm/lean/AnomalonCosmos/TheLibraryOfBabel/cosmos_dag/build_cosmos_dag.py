@@ -326,32 +326,33 @@ def build_dag() -> dict[str, Any]:
         nid = "atlas." + ".".join(Path(*rel_atlas).with_suffix("").parts)
         add_file(f, "atlas", subgrp, rung, nid)
 
-    # 2. U0 (31 files)
-    for f in sorted(U0_DIR.rglob("*.lean")):
-        if ".lake" in f.parts:
-            continue
-        rung = U0_RUNG_MAP.get(f.stem, "R1")
-        add_file(f, "U0", "U0", rung, f"U0.{f.stem}")
+    # U0 and U1 were absorbed into fm/lean/Aleph. Scan the old directories only while they exist.
+    if U0_DIR.is_dir():
+        for f in sorted(U0_DIR.rglob("*.lean")):
+            if ".lake" in f.parts:
+                continue
+            rung = U0_RUNG_MAP.get(f.stem, "R1")
+            add_file(f, "U0", "U0", rung, f"U0.{f.stem}")
 
-    # 3. U1 (258 files)
-    for f in sorted(U1_DIR.rglob("*.lean")):
-        if ".lake" in f.parts:
-            continue
-        rel_u1 = f.relative_to(U1_DIR).parts
-        if len(rel_u1) == 1:
-            rung = U1_ROOT_RUNG_MAP.get(f.stem, "R3")
-            subgrp = "U1_root"
-            nid = f"U1.{f.stem}"
-        elif rel_u1[0] == "19L57G1":
-            rung = "R3"
-            subgrp = "U1_19L57G1"
-            nid = "U1." + ".".join(Path(*rel_u1).with_suffix("").parts)
-        else:
-            joined = "/".join(rel_u1)
-            rung = "R0" if "PreGenesisToMssn" in joined else "R3"
-            subgrp = "U1_Archive"
-            nid = "U1." + ".".join(Path(*rel_u1).with_suffix("").parts)
-        add_file(f, "U1", subgrp, rung, nid)
+    if U1_DIR.is_dir():
+        for f in sorted(U1_DIR.rglob("*.lean")):
+            if ".lake" in f.parts:
+                continue
+            rel_u1 = f.relative_to(U1_DIR).parts
+            if len(rel_u1) == 1:
+                rung = U1_ROOT_RUNG_MAP.get(f.stem, "R3")
+                subgrp = "U1_root"
+                nid = f"U1.{f.stem}"
+            elif rel_u1[0] == "19L57G1":
+                rung = "R3"
+                subgrp = "U1_19L57G1"
+                nid = "U1." + ".".join(Path(*rel_u1).with_suffix("").parts)
+            else:
+                joined = "/".join(rel_u1)
+                rung = "R0" if "PreGenesisToMssn" in joined else "R3"
+                subgrp = "U1_Archive"
+                nid = "U1." + ".".join(Path(*rel_u1).with_suffix("").parts)
+            add_file(f, "U1", subgrp, rung, nid)
 
     # Keep the historic “section” data shape for readers, now keyed by real owner addresses.
     aleph_sections = []
