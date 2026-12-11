@@ -11,6 +11,8 @@ Active modules are flat. Import a dotted stem as a single component, for example
 
 `presentation_not_empty_carrier` states that the two types differ. They are not substituted for each other.
 
+`Aleph.Teaching` in `0.0.0.0.5.TeachingInterface.lean` is one comparison and one sameness. It does not replace `Aleph.Obstruction.O` or `RelWitness`.
+
 `no_two_cases` is the mark-presentation fact: the token does not supply two distinct cases. `subsingleton_source_no_obstruction` is the demand-side refusal on a subsingleton source. It does not use the equal-report conjunct. `mark_source_no_obstruction` is that refusal at `Aleph.Mark.Presentation`. `O_blocks_factors` and `occasion_obstruction` use `pi a = pi b`.
 
 `Aleph.Relation.Witnessed` stores an irreflexive relation and a related pair. `Aleph.Obstruction.Cert` stores the report, the demand, and the pair. `ExistsPair` is only the proposition that a pair exists.

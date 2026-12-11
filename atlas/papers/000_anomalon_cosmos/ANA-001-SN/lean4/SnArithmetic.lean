@@ -4,7 +4,7 @@
 Standalone Lean 4.33.0 (`Init` only, zero Mathlib, zero `sorry`, zero `admit`, zero `Classical.choice`).
 `AuthorityEffect: None`. Working experimental formalization under `experiments/myasi/reports/sn_arithmetic/`.
 
-Working note on Anomalon structure (`ANA-000 = Pre-Genesis`; `S(n)` level assignment deferred):
+Working note (`ANA-000` is Pre-Genesis; `S(n)` is ANA-001; reusable arithmetic is `fm/lean/Aleph`):
 Three separate ledgers are kept explicit throughout:
 - **Ledger 1 (Host metatheory):** Lean 4.33.0 dependent type theory (inductive types, structural recursion,
   `Eq`, `Setoid`, `Quotient`, `Quot.sound`, `propext`).
