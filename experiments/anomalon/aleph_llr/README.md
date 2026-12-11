@@ -85,3 +85,36 @@ python3 -B experiments/anomalon/aleph_llr/differential_check.py
 | Combine canonical chunks | Structural characterization | Prove the append law, identity and associativity, including renumbering shared literals. |
 | Broader mutation campaign | Typed selection and combination for their respective mutants | Distinguish decoder, normalizer, dictionary, selector, binding and combination mutants and record each rejection class. |
 | Demand transport and broader IR | Checked transformations | Relate merged classes to existing obstruction and relative-compression results before proposing a shared BQNF contract. |
+
+## Typed selection and append
+
+`OccurrenceSelection n m` maps each of the `m` output positions to a
+`Fin n` input position. `OccurrenceSelection.select_comp` identifies
+successive selections with function composition, including reordered and
+repeated occurrences. `OccurrenceSelection.selectOccs_iff` characterizes
+successful partial selection by a typed selector with exactly the supplied
+index list. Both stages of an untyped composition still have to succeed
+before the typed law applies.
+
+`combine_normalizeColumn` proves that combining the normal forms of `u`
+and `v` equals the normal form of `u ++ v`. A literal found in the right
+dictionary takes its final-occurrence order from that dictionary. The left
+dictionary contributes its remaining literals in their original order.
+The operation builds a translation table for each dictionary and relabels the
+two words without expanding either value column. `combine_reconstructs`
+establishes structural validity and exact reconstruction from two structural
+certificates. `combine_assoc`, `combine_empty_left`, and `combine_empty_right`
+give associativity and identity on the same domain. The contract concerns
+ordered value columns. Source identity and consistency remain obligations of
+the row-binding checker.
+
+```sh
+lake build 'Aleph.«0.8.1.0.4.LastLiteralReportReadout»' 'Aleph.«0.8.1.0.6.OccurrenceSelection»' 'Aleph.«0.8.1.0.7.LastLiteralAppend»'
+python3 -B experiments/anomalon/aleph_llr/compiler_audit.py --composition
+```
+
+The compiler audit covers 26 project sources and 133 public declarations.
+The observed axioms are `propext` and `Quot.sound`.
+An independent Python last-position oracle agreed with the Lean combination
+on all 1,600 pairs of columns of length at most three over three literals.
+The earlier 7,508 row and 13,640 certificate comparisons also passed.

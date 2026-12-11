@@ -15,7 +15,7 @@ def lastOccurrences : List Nat → List Nat
   | [] => []
   | a :: t => if a ∈ t then lastOccurrences t else a :: lastOccurrences t
 
-private theorem mem_last {a : Nat} (w : List Nat) : a ∈ lastOccurrences w ↔ a ∈ w := by
+theorem mem_lastOccurrences {a : Nat} (w : List Nat) : a ∈ lastOccurrences w ↔ a ∈ w := by
   induction w with
   | nil => simp [lastOccurrences]
   | cons b w ih =>
@@ -75,10 +75,10 @@ private theorem structural_iff_range (c : LLR) :
   · rintro ⟨bounds, distinct, used, ordered⟩
     refine ⟨distinct, sorted_ext ordered (range_ordered _) ?_⟩
     intro i
-    simpa only [mem_last, List.mem_range] using (Iff.intro (bounds i) (used i))
+    simpa only [mem_lastOccurrences, List.mem_range] using (Iff.intro (bounds i) (used i))
   · rintro ⟨distinct, h⟩
     have hm (i : Nat) : i ∈ c.word ↔ i < c.dict.length := by
-      rw [← mem_last, h, List.mem_range]
+      rw [← mem_lastOccurrences, h, List.mem_range]
     exact ⟨fun i => (hm i).mp, distinct, fun i => (hm i).mpr, h ▸ range_ordered _⟩
 
 private theorem last_map (f : Nat → Nat) (w : List Nat)
@@ -110,7 +110,7 @@ private theorem dedup_singletons (w : List Nat) :
         simpa using (fun h => ha (hm.mp h))
       simp [lastOccurrences, dedupL_cons, hn, ha, ih]
 
-private theorem normalize_dict (v : List Nat) : (normalizeColumn v).dict = lastOccurrences v := by
+theorem normalizeColumn_dict (v : List Nat) : (normalizeColumn v).dict = lastOccurrences v := by
   let r := columnRows v
   change (dedupL ((domain r).map (sigList [read r]))).map payload = _
   have h : (domain r).map (read r) = v :=
@@ -163,21 +163,30 @@ private theorem last_decoded {w d v : List Nat} (hd : d.Nodup) (h : decode w d =
   obtain ⟨hw, rfl⟩ := (decode_spec w d v).mp h
   exact last_map _ _ fun i hi j hj => (List.getD_inj (hw i hi) (hw j hj) hd).mp
 
-private theorem normalize_distinct (v : List Nat) : (normalizeColumn v).dict.Nodup :=
-  dict_nodup _ _
+/-- Reading each normalized label through its dictionary recovers the input column. -/
+theorem normalizeColumn_read (v : List Nat) :
+    (normalizeColumn v).word.map (fun i => (normalizeColumn v).dict.getD i 0) = v :=
+  ((decode_spec _ _ _).mp (column_domain_read v)).2
+
+/-- The normalized word is obtained by indexing each literal in the normalized dictionary. -/
+theorem normalizeColumn_word (v : List Nat) :
+    (normalizeColumn v).word = v.map (normalizeColumn v).dict.idxOf := by
+  obtain ⟨bounds, values⟩ := (decode_spec _ _ _).mp (column_domain_read v)
+  have indexed := congrArg (List.map (normalizeColumn v).dict.idxOf) values
+  rwa [recover_indices (normalizeColumn v).dict _ (dict_nodup _ _) bounds] at indexed
 
 theorem normalize_structural (v : List Nat) : (normalizeColumn v).Structural := by
   let c := normalizeColumn v
-  have hd : c.dict.Nodup := normalize_distinct v
+  have hd : c.dict.Nodup := dict_nodup _ _
   have hdec : decode c.word c.dict = some v := column_domain_read v
   have bounds := ((decode_spec _ _ _).mp hdec).1
   have h : (lastOccurrences c.word).map (fun i => c.dict.getD i 0) =
       (List.range c.dict.length).map (fun i => c.dict.getD i 0) := by
-    rw [← last_decoded hd hdec, map_range_get, ← normalize_dict]
+    rw [← last_decoded hd hdec, map_range_get, ← normalizeColumn_dict]
   apply (structural_iff_range c).mpr
   refine ⟨hd, ?_⟩
   have he := congrArg (List.map c.dict.idxOf) h
-  rwa [recover_indices _ _ hd (fun i hi => bounds i ((mem_last _).mp hi)),
+  rwa [recover_indices _ _ hd (fun i hi => bounds i ((mem_lastOccurrences _).mp hi)),
     recover_indices _ _ hd (fun _ => List.mem_range.mp)] at he
 
 /-- Exact image of column normalization. The structural side only inspects labels,
@@ -190,7 +199,7 @@ theorem structural_iff_decode_normalize (c : LLR) :
     let v := c.word.map (fun i => c.dict.getD i 0)
     have dec : decode c.word c.dict = some v := (decode_spec _ _ _).mpr ⟨hc.1, rfl⟩
     have deq : (normalizeColumn v).dict = c.dict := by
-      rw [normalize_dict, last_decoded hd dec, order, map_range_get]
+      rw [normalizeColumn_dict, last_decoded hd dec, order, map_range_get]
     have norm := column_domain_read v
     rw [deq] at norm
     obtain ⟨bounded, same⟩ := (decode_spec _ _ _).mp norm
