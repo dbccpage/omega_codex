@@ -102,7 +102,8 @@ They use the existing obstruction, report, and three-edge cycle vocabulary.
 Absolute values are stated on `Int` and `Rat`. The real `Fin k → ℝ` theorem
 already stands in `fm/lean/Math/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean`
 and imports Mathlib, so Aleph does not import it. The Init bridge is
-`fm/lean/Math/ProjectionObstruction/AlephBridge.lean`.
+`fm/lean/Math/ProjectionObstruction/AlephBridge.lean`. The Mathlib bridge is
+`fm/lean/Math/ProjectionObstruction/AlephMathlibBridge.lean`.
 
 | Module | Statement |
 | --- | --- |
