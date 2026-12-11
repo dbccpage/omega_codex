@@ -1,0 +1,200 @@
+{
+  "schema_version": "woland.wire-pair-contracts.v1",
+  "authority_effect": "None",
+  "pairs": [
+    {
+      "pair": "runtime",
+      "consumer_crate": "omega_symbol_game_runtime",
+      "producer_crate": "pfp_runtime",
+      "owner": "anomalon:omega_symbol_game_runtime",
+      "reader_profile": "woland.wire-pair.runtime.v1",
+      "producer_revision": "ca4f799c44d96df8cd5d6f7efd96f00783821597",
+      "producer_path": "omega_engine/crates_rs/tests/omega_symbol_game_runtime/fixtures/pfp_task_turn_v1.json",
+      "producer_sha256": "f07f88c15313b85548624650d26bf2024992533324972ab2c17e96a78a743e4e",
+      "producer_evidence": "SOURCE_PINNED_SAVED_VECTORS",
+      "targets": [
+        "pfp_task_turn"
+      ],
+      "consumers": [
+        "PreparedTaskTurn::prepare",
+        "PreparedTaskTurn::check",
+        "PreparedTaskTurn::replay"
+      ],
+      "normalization": {
+        "woland-seat-string-v1": "woland-seat-string-v1",
+        "adversary-seat-string-v1": "adversary-seat-string-v1"
+      }
+    },
+    {
+      "pair": "symbol-game",
+      "consumer_crate": "omega_symbol_game",
+      "producer_crate": "pfp",
+      "owner": "anomalon:omega_symbol_game",
+      "reader_profile": "woland.wire-pair.symbol-game.v1",
+      "producer_revision": "ca4f799c44d96df8cd5d6f7efd96f00783821597",
+      "producer_path": "omega_engine/crates_rs/tests/omega_symbol_game/invoke_contract.rs",
+      "producer_sha256": "334e1887247c74c96a7a2cf04679712fe27434a7eda69b96f32478de0fd28d93",
+      "producer_evidence": "SOURCE_PINNED_CONTRACT_CASES",
+      "targets": [
+        "public-native-invoke"
+      ],
+      "consumers": [
+        "RustSymbolGameHost.invoke_runtime",
+        "RuntimeRequestV1::from_value",
+        "dispatch_runtime_request",
+        "native invoke"
+      ],
+      "normalization": {}
+    },
+    {
+      "pair": "intergates",
+      "consumer_crate": "omega_woland",
+      "producer_crate": "core_adversary",
+      "owner": "anomalon:omega_woland",
+      "reader_profile": "woland.wire-pair.intergates.v1",
+      "producer_revision": "ca4f799c44d96df8cd5d6f7efd96f00783821597",
+      "producer_path": "omega_engine/crates_rs/tests/omega_woland/source_contract_intergates.rs",
+      "producer_sha256": "d926f65ef869a6038357f4d7b58e240c99b2abf09fb0ce599f6f9adb983d75f2",
+      "producer_evidence": "SOURCE_PINNED_CONTRACT_CASES",
+      "targets": [
+        "source_contract_intergates",
+        "exact_wire"
+      ],
+      "consumers": [
+        "intergates::evaluate",
+        "Rational::deserialize",
+        "rational"
+      ],
+      "normalization": {
+        "AUTHORIZED": "CHECK_PASSED",
+        "CHECK_PASSED": "CHECK_PASSED",
+        "CHECK_FAILED": "CHECK_FAILED"
+      }
+    },
+    {
+      "pair": "eis",
+      "consumer_crate": "omega_epistemic_immune_system",
+      "producer_crate": "core_epistemic_immune_system",
+      "owner": "anomalon:omega_epistemic_immune_system",
+      "reader_profile": "woland.wire-pair.eis.v1",
+      "producer_revision": "ca4f799c44d96df8cd5d6f7efd96f00783821597",
+      "producer_path": "omega_engine/crates_rs/tests/omega_epistemic_immune_system/fixtures/python_signal_gate_v1.json",
+      "producer_sha256": "56b8e3aad251d98a44980231daba239558e83ff93718e273a260d3e8a5dc60ad",
+      "producer_evidence": "SOURCE_PINNED_SAVED_VECTORS",
+      "targets": [
+        "signal_gate_parity"
+      ],
+      "consumers": [
+        "CategorizedDangerEvidence::new",
+        "CategorizedDangerEvidence::from_bytes",
+        "CategorizedDangerEvidence::from_json"
+      ],
+      "normalization": {}
+    },
+    {
+      "pair": "pciv",
+      "consumer_crate": "omega_prompt_civilization",
+      "producer_crate": "core_prompt_civilization",
+      "owner": "anomalon:omega_prompt_civilization",
+      "reader_profile": "woland.wire-pair.pciv.v1",
+      "producer_revision": "ca4f799c44d96df8cd5d6f7efd96f00783821597",
+      "producer_path": "omega_engine/crates_rs/tests/omega_prompt_civilization/fixtures/python_prompt_family_v1.json",
+      "producer_sha256": "b357d05b0d970982937171c7971e80c2dccfe59ddc42cef1b619a0438c962e5d",
+      "producer_evidence": "SOURCE_PINNED_SAVED_VECTORS",
+      "targets": [
+        "prompt_family_parity"
+      ],
+      "consumers": [
+        "decode_family",
+        "validate_family",
+        "Shape::from_text"
+      ],
+      "normalization": {
+        "Repaired": "Repaired",
+        "saved_unevidenced_Repaired": "FAMILY_REPAIRED_UNEVIDENCED"
+      }
+    },
+    {
+      "pair": "operads",
+      "consumer_crate": "omega_operads",
+      "producer_crate": "core_operads",
+      "owner": "anomalon:omega_operads",
+      "reader_profile": "woland.wire-pair.operads.v1",
+      "producer_revision": "ca4f799c44d96df8cd5d6f7efd96f00783821597",
+      "producer_path": "omega_engine/crates_rs/tests/omega_operads/fixtures/python_planar_v1.json",
+      "producer_sha256": "cb3cf004d02c5ffa21a7ef0cb56be9cbfd4c1fec9317a24bb9563c976e60e02a",
+      "producer_evidence": "SOURCE_PINNED_SAVED_VECTORS",
+      "targets": [
+        "planar_parity"
+      ],
+      "consumers": [
+        "OperadOperation::new",
+        "OperadOperation::from_json",
+        "OperadOperation::deserialize"
+      ],
+      "normalization": {}
+    },
+    {
+      "pair": "canon",
+      "consumer_crate": "omega_operad_canon",
+      "producer_crate": "core_operad_canon",
+      "owner": "anomalon:omega_operad_canon",
+      "reader_profile": "woland.wire-pair.canon.v1",
+      "producer_revision": "ca4f799c44d96df8cd5d6f7efd96f00783821597",
+      "producer_path": "omega_engine/crates_rs/omega_operad_canon/src/lib.rs",
+      "producer_sha256": "9267aab957463ddac0979ba57d46e37ff6f8c68b9b49b9669ee4fc90f01d8daa",
+      "producer_evidence": "SOURCE_PINNED_CONTRACT_CASES",
+      "targets": [
+        "wire_reader"
+      ],
+      "consumers": [
+        "OperadColour::from_name",
+        "OperadColour::deserialize",
+        "OperadColour::as_str"
+      ],
+      "normalization": {}
+    },
+    {
+      "pair": "pfp-operads",
+      "consumer_crate": "pfp_operads",
+      "producer_crate": "pfp_operads",
+      "owner": "anomalon:pfp_operads",
+      "reader_profile": "woland.wire-pair.pfp-operads.v1",
+      "producer_revision": "ca4f799c44d96df8cd5d6f7efd96f00783821597",
+      "producer_path": "omega_engine/crates_rs/pfp_operads/tests/host.rs",
+      "producer_sha256": "4080c688acbb2e25aab55186d2eea2f2a31b76e2c82ac45035cacf6b107ede98",
+      "producer_evidence": "SOURCE_PINNED_CONTRACT_CASES",
+      "targets": [
+        "host",
+        "wire_reader"
+      ],
+      "consumers": [
+        "host::check",
+        "host::respond",
+        "Datum::parse",
+        "Datum::canonical"
+      ],
+      "normalization": {}
+    },
+    {
+      "pair": "pfp-immune",
+      "consumer_crate": "pfp_immune",
+      "producer_crate": "pfp_immune",
+      "owner": "anomalon:pfp_immune",
+      "reader_profile": "woland.wire-pair.pfp-immune.v1",
+      "producer_revision": "ca4f799c44d96df8cd5d6f7efd96f00783821597",
+      "producer_path": "omega_engine/crates_rs/pfp_immune/src/main.rs",
+      "producer_sha256": "e7f9125386497de9fc0c074759faa7137ce5f0c6587c1af04ee547481de804ed",
+      "producer_evidence": "SOURCE_PINNED_CONTRACT_CASES",
+      "targets": [
+        "wire_reader"
+      ],
+      "consumers": [
+        "decide",
+        "handle_decide",
+        "pfp_immune decide --input"
+      ],
+      "normalization": {}
+    }
+  ]
+}

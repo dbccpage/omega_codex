@@ -1,0 +1,27 @@
+{
+  "schema": "omega.woland-bench.spec.v1",
+  "seed": 0,
+  "sizes": [6, 10, 16],
+  "order": ["T3", "T4", "T5", "T6", "T7", "T9a"],
+  "tests": {
+    "T3": {"kind": "Clean", "count": 20, "disguises": ["Math", "Physics", "Alliances", "Ledger"], "arms": ["PlainCheap", "WCold"], "samples": 1},
+    "T4": {"kind": "Defect", "count": 20, "disguises": ["Math", "Physics", "Alliances", "Ledger"], "arms": ["PlainCheap", "WCold"], "samples": 1},
+    "T5": {"kind": "Clean", "count": 20, "disguises": ["Physics"], "arms": ["WWarm"], "samples": 1, "accumulate": true},
+    "T6": {"kind": "Clean", "count": 20, "disguises": ["Ledger", "Alliances"], "arms": ["WWarm", "WCold"], "samples": 1, "frozen_from": "T5", "transport": "relation_roles"},
+    "T7": {"kind": "Control", "count": 20, "arms": ["WWarm", "WCold"], "samples": 1, "frozen_from": "T5"},
+    "T9a": {"kind": "Composite", "count": 10, "arms": ["WCold"], "samples": 1, "reuse_from": "T3"}
+  },
+  "model": {
+    "router": "openai",
+    "model_id": "gpt-5.5-2026-04-23",
+    "dated": true,
+    "price_in": "5",
+    "price_out": "30",
+    "price_evidence": "FILL_ON_RUN_DAY",
+    "reasoning_effort": "low"
+  },
+  "cap_microusd": 25000000,
+  "max_calls_per_instance": 2,
+  "max_output_tokens": 1536,
+  "structured_output": true
+}

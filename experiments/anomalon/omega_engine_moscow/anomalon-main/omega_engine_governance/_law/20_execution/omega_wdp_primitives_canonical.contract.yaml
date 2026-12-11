@@ -1,0 +1,44 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_wdp:primitives_canonical:v1.0.0
+title: 'Primitive — **canonical key**: `⌊Γ⌋`, and `≅` defined as equal keys.  Crate
+  boundary: coda-iso.  Source: `iso.py::can...'
+kind: rust_file_contract
+status: active
+crate: omega_wdp
+file: crates_rs/omega_wdp/src/primitives/canonical.rs
+module: primitives::canonical
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_wdp
+  module: primitives::canonical
+  file: crates_rs/omega_wdp/src/primitives/canonical.rs
+symbols:
+- IsoBudgetError
+- refine
+- canonical_witness
+- canonical
+- try_canonical
+- canonical_bruteforce
+- portable_key_v1
+- PortableKeyError
+- encode_structural_key_v1
+- decode_portable_key_v1
+- isomorphic
+- find_iso
+- try_find_iso
+owns:
+- iso_budget_error
+- refine
+- canonical_witness
+- canonical
+- try_canonical
+- canonical_bruteforce
+- portable_key_v1
+- portable_key_error
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims

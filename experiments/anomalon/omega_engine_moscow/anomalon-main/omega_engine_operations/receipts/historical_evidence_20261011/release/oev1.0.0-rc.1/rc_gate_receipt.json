@@ -1,0 +1,547 @@
+{
+  "authority_effect": "None",
+  "blockers": [
+    {
+      "failed_gates": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "name": "OEWAS",
+      "reasons": {
+        "G1": "owning document not found: plans/specs/spec_oe_oewas_002_skill_compiler.md",
+        "G2": "no documented fixture command specified for surface",
+        "G3": "no cross-surface trace or receipt verifier specified",
+        "G4": "surface has no RUNBOOK.md (not measurable)",
+        "G5": "no fire_witness_ids declared for surface"
+      },
+      "surface": "OEWAS"
+    },
+    {
+      "failed_gates": [
+        "G1",
+        "G2",
+        "G3",
+        "G5"
+      ],
+      "name": "OEWOLAND",
+      "reasons": {
+        "G1": "owning document not found: plans/specs/spec_oe_woland_001.md",
+        "G2": "no documented fixture command specified for surface",
+        "G3": "no cross-surface trace or receipt verifier specified",
+        "G5": "no fire_witness_ids declared for surface"
+      },
+      "surface": "OEWOLAND"
+    },
+    {
+      "failed_gates": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "name": "PROVIDERS/OEARS",
+      "reasons": {
+        "G1": "no owning document specified for surface",
+        "G2": "no documented fixture command specified for surface",
+        "G3": "no cross-surface trace or receipt verifier specified",
+        "G4": "surface has no RUNBOOK.md (not measurable)",
+        "G5": "no fire_witness_ids declared for surface"
+      },
+      "surface": "PROVIDERS_OEARS"
+    },
+    {
+      "failed_gates": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "name": "OEWOLAND",
+      "reasons": {
+        "G1": "no owning document specified for surface",
+        "G2": "no documented fixture command specified for surface",
+        "G3": "no cross-surface trace or receipt verifier specified",
+        "G4": "surface has no RUNBOOK.md (not measurable)",
+        "G5": "no fire_witness_ids declared for surface"
+      },
+      "surface": "OEWOLAND"
+    },
+    {
+      "failed_gates": [
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "name": "OEOS",
+      "reasons": {
+        "G1": "no owning document specified for surface",
+        "G2": "no documented fixture command specified for surface",
+        "G3": "no cross-surface trace or receipt verifier specified",
+        "G4": "surface has no RUNBOOK.md (not measurable)",
+        "G5": "no fire_witness_ids declared for surface"
+      },
+      "surface": "OEOS"
+    }
+  ],
+  "commit_timestamp": "2026-09-26T14:36:02-04:00",
+  "deferred": {
+    "D2": [
+      {
+        "description": "FOC second-stage repairs (a2 != 0) deferred to next minor",
+        "id": "D2-FOC-01"
+      },
+      {
+        "description": "Xi density action deferred to next minor",
+        "id": "D2-XI-01"
+      },
+      {
+        "description": "LGGR IV and VI in the engine deferred to next minor",
+        "id": "D2-LGGR-01"
+      }
+    ],
+    "D3": [
+      {
+        "description": "10 cross-package references in coda_atlas root reconciliation deferred",
+        "id": "D3-ATLAS-01"
+      }
+    ],
+    "D5": [
+      {
+        "description": "run-turn, run-bout, run, --prompt live execution unversioned until providers exist",
+        "id": "D5-RUN-01"
+      },
+      {
+        "description": "Holes 3-5 of DDC AUTHORITY_STATUS.md typed CallerAttested until external attestation boundary",
+        "id": "D5-DDC-01"
+      }
+    ],
+    "D6": [
+      {
+        "description": "omega_contracts.v1.json lines 1729 & 1734 unreconciled DDA pins (discrete_deformation_algebra, mub_cochain) kept as RECONCILIATION_REQUIRED per human choice (a)",
+        "id": "D6-DDA-01"
+      }
+    ]
+  },
+  "head_commit": "47a55f13c8da385b6945007a24e41ac5514e163f",
+  "informational_surfaces": {
+    "CRATES_RS": {
+      "gates": {
+        "G1": {
+          "command": null,
+          "detail": "owning document verified and 0 cited path(s) exist at HEAD",
+          "evidence_path": "omega_engine/crates_rs/Cargo.toml",
+          "gate_id": "G1",
+          "status": "PASS"
+        },
+        "G2": {
+          "command": "cargo test -j 1 --manifest-path omega_engine/crates_rs/Cargo.toml -p omega_types",
+          "detail": "fixture command executed successfully (exit 0)",
+          "evidence_path": null,
+          "gate_id": "G2",
+          "status": "PASS"
+        },
+        "G3": {
+          "command": "python -m omega_engine_operations.use_cases.cicd.cargo_impacted_crate_tests",
+          "detail": "receipt verifier completed successfully (exit 0)",
+          "evidence_path": null,
+          "gate_id": "G3",
+          "status": "PASS"
+        },
+        "G4": {
+          "command": "runbook_execution --runbook omega_engine_product_planning_office/_project_anomalon_codename_woland/runbooks/rust/RUNBOOK.md",
+          "detail": "all runbook commands executed successfully",
+          "evidence_path": "omega_engine_product_planning_office/_project_anomalon_codename_woland/runbooks/rust/RUNBOOK.md",
+          "gate_id": "G4",
+          "status": "PASS"
+        },
+        "G5": {
+          "command": null,
+          "detail": "fire witness functions present for ['cargo_impacted_crate_tests_v1']",
+          "evidence_path": "omega_engine_operations/tests/cicd/test_gate_fire_witnesses.py",
+          "gate_id": "G5",
+          "status": "PASS"
+        }
+      },
+      "is_policy_surface": false,
+      "name": "CRATES_RS",
+      "notes": "Rust engine crates providing sovereign math and types; for information only.",
+      "ready": true,
+      "root_path": "omega_engine/crates_rs",
+      "surface_key": "CRATES_RS"
+    },
+    "SYMBOL_GAME": {
+      "gates": {
+        "G1": {
+          "command": null,
+          "detail": "owning document verified and 2 cited path(s) exist at HEAD",
+          "evidence_path": "omega_engine_symbol_game/_docs/RUNBOOK.md",
+          "gate_id": "G1",
+          "status": "PASS"
+        },
+        "G2": {
+          "command": "python -m omega_engine_symbol_game.entrypoints.cli.symbol_game gate11-self",
+          "detail": "fixture command executed successfully (exit 0)",
+          "evidence_path": null,
+          "gate_id": "G2",
+          "status": "PASS"
+        },
+        "G3": {
+          "command": "python -m omega_engine_operations.use_cases.cicd.theory_fixture_suite",
+          "detail": "receipt verifier completed successfully (exit 0)",
+          "evidence_path": null,
+          "gate_id": "G3",
+          "status": "PASS"
+        },
+        "G4": {
+          "command": "runbook_execution --runbook omega_engine_symbol_game/_docs/RUNBOOK.md",
+          "detail": "all runbook commands executed successfully",
+          "evidence_path": "omega_engine_symbol_game/_docs/RUNBOOK.md",
+          "gate_id": "G4",
+          "status": "PASS"
+        },
+        "G5": {
+          "command": null,
+          "detail": "fire witness functions present for ['theory_fixture_suite_v1']",
+          "evidence_path": "omega_engine_operations/tests/cicd/test_gate_fire_witnesses.py",
+          "gate_id": "G5",
+          "status": "PASS"
+        }
+      },
+      "is_policy_surface": false,
+      "name": "SYMBOL_GAME",
+      "notes": "Foundation surface built by release train PRs 1-7; for information only. Dossier SYMGAM-010-RELEASE-DOSSIER verdict: release_ready=false (LAYER_4_LEAN_CONCORDANCE unverifiable; test_module gap recorded).",
+      "ready": true,
+      "root_path": "omega_engine_symbol_game",
+      "surface_key": "SYMBOL_GAME"
+    }
+  },
+  "lggr_audit": {
+    "audit_passed": true,
+    "d1_failure_modes_covered": true,
+    "lggr1_evaluator_defect": {
+      "has_local_green_global_red": false,
+      "host_confirmed": true,
+      "policy_surface_comparisons": [
+        {
+          "defect_class": "ZeroDefect",
+          "delta_eval": 0,
+          "e1": false,
+          "e2": false,
+          "eg": false,
+          "has_local_green_global_red": false,
+          "host_confirmed": true,
+          "host_error": null,
+          "local_product": false,
+          "surface": "OEWAS"
+        },
+        {
+          "defect_class": "ZeroDefect",
+          "delta_eval": 0,
+          "e1": false,
+          "e2": false,
+          "eg": false,
+          "has_local_green_global_red": false,
+          "host_confirmed": true,
+          "host_error": null,
+          "local_product": false,
+          "surface": "OEWOLAND"
+        },
+        {
+          "defect_class": "ZeroDefect",
+          "delta_eval": 0,
+          "e1": false,
+          "e2": false,
+          "eg": false,
+          "has_local_green_global_red": false,
+          "host_confirmed": true,
+          "host_error": null,
+          "local_product": false,
+          "surface": "PROVIDERS_OEARS"
+        },
+        {
+          "defect_class": "ZeroDefect",
+          "delta_eval": 0,
+          "e1": false,
+          "e2": false,
+          "eg": false,
+          "has_local_green_global_red": false,
+          "host_confirmed": true,
+          "host_error": null,
+          "local_product": false,
+          "surface": "OEWOLAND"
+        },
+        {
+          "defect_class": "ZeroDefect",
+          "delta_eval": 0,
+          "e1": false,
+          "e2": false,
+          "eg": false,
+          "has_local_green_global_red": false,
+          "host_confirmed": true,
+          "host_error": null,
+          "local_product": false,
+          "surface": "OEOS"
+        }
+      ]
+    },
+    "lggr5_soundness": {
+      "cargo_impacted_crate_tests_v1": "not linear, not applied",
+      "cognitive_warfare_binding_v1": "not linear, not applied",
+      "contracts_import_boundary_v1": "not linear, not applied",
+      "dda_tape_native_v1": "not linear, not applied",
+      "module_shadow_scan_v1": "not linear, not applied",
+      "paper_deposit_verify_v1": "not linear, not applied",
+      "runbook_execution_v1": "not linear, not applied",
+      "rust_tautology_ratchet_v1": "not linear, not applied",
+      "rustfmt_changed_candidate_v1": "not linear, not applied",
+      "theory_fixture_suite_v1": "not linear, not applied"
+    }
+  },
+  "operator_acceptance": "NOT_GIVEN",
+  "policy_surfaces": {
+    "OEWOLAND": {
+      "gates": {
+        "G1": {
+          "command": null,
+          "detail": "no owning document specified for surface",
+          "evidence_path": null,
+          "gate_id": "G1",
+          "status": "FAIL"
+        },
+        "G2": {
+          "command": null,
+          "detail": "no documented fixture command specified for surface",
+          "evidence_path": null,
+          "gate_id": "G2",
+          "status": "FAIL"
+        },
+        "G3": {
+          "command": null,
+          "detail": "no cross-surface trace or receipt verifier specified",
+          "evidence_path": null,
+          "gate_id": "G3",
+          "status": "FAIL"
+        },
+        "G4": {
+          "command": null,
+          "detail": "surface has no RUNBOOK.md (not measurable)",
+          "evidence_path": null,
+          "gate_id": "G4",
+          "status": "NOT_MEASURED"
+        },
+        "G5": {
+          "command": null,
+          "detail": "no fire_witness_ids declared for surface",
+          "evidence_path": null,
+          "gate_id": "G5",
+          "status": "FAIL"
+        }
+      },
+      "is_policy_surface": true,
+      "name": "OEWOLAND",
+      "notes": "Generic runtime base; no owning spec or epic names this surface.",
+      "ready": false,
+      "root_path": "omega_engine_woland",
+      "surface_key": "OEWOLAND"
+    },
+    "OEOS": {
+      "gates": {
+        "G1": {
+          "command": null,
+          "detail": "no owning document specified for surface",
+          "evidence_path": null,
+          "gate_id": "G1",
+          "status": "FAIL"
+        },
+        "G2": {
+          "command": null,
+          "detail": "no documented fixture command specified for surface",
+          "evidence_path": null,
+          "gate_id": "G2",
+          "status": "FAIL"
+        },
+        "G3": {
+          "command": null,
+          "detail": "no cross-surface trace or receipt verifier specified",
+          "evidence_path": null,
+          "gate_id": "G3",
+          "status": "FAIL"
+        },
+        "G4": {
+          "command": null,
+          "detail": "surface has no RUNBOOK.md (not measurable)",
+          "evidence_path": null,
+          "gate_id": "G4",
+          "status": "NOT_MEASURED"
+        },
+        "G5": {
+          "command": null,
+          "detail": "no fire_witness_ids declared for surface",
+          "evidence_path": null,
+          "gate_id": "G5",
+          "status": "FAIL"
+        }
+      },
+      "is_policy_surface": true,
+      "name": "OEOS",
+      "notes": "Adapters only; neutral host and composition root remain NOT_IMPLEMENTED.",
+      "ready": false,
+      "root_path": "omega_engine_operating_system",
+      "surface_key": "OEOS"
+    },
+    "OEWAS": {
+      "gates": {
+        "G1": {
+          "command": null,
+          "detail": "owning document not found: plans/specs/spec_oe_oewas_002_skill_compiler.md",
+          "evidence_path": "plans/specs/spec_oe_oewas_002_skill_compiler.md",
+          "gate_id": "G1",
+          "status": "FAIL"
+        },
+        "G2": {
+          "command": null,
+          "detail": "no documented fixture command specified for surface",
+          "evidence_path": null,
+          "gate_id": "G2",
+          "status": "FAIL"
+        },
+        "G3": {
+          "command": null,
+          "detail": "no cross-surface trace or receipt verifier specified",
+          "evidence_path": null,
+          "gate_id": "G3",
+          "status": "FAIL"
+        },
+        "G4": {
+          "command": null,
+          "detail": "surface has no RUNBOOK.md (not measurable)",
+          "evidence_path": null,
+          "gate_id": "G4",
+          "status": "NOT_MEASURED"
+        },
+        "G5": {
+          "command": null,
+          "detail": "no fire_witness_ids declared for surface",
+          "evidence_path": null,
+          "gate_id": "G5",
+          "status": "FAIL"
+        }
+      },
+      "is_policy_surface": true,
+      "name": "OEWAS",
+      "notes": "No execution engine; compile and validate only. Runbook and fixture absent.",
+      "ready": false,
+      "root_path": "omega_engine_workflows_agents_skills",
+      "surface_key": "OEWAS"
+    },
+    "OEWOLAND": {
+      "gates": {
+        "G1": {
+          "command": null,
+          "detail": "owning document not found: plans/specs/spec_oe_woland_001.md",
+          "evidence_path": "plans/specs/spec_oe_woland_001.md",
+          "gate_id": "G1",
+          "status": "FAIL"
+        },
+        "G2": {
+          "command": null,
+          "detail": "no documented fixture command specified for surface",
+          "evidence_path": null,
+          "gate_id": "G2",
+          "status": "FAIL"
+        },
+        "G3": {
+          "command": null,
+          "detail": "no cross-surface trace or receipt verifier specified",
+          "evidence_path": null,
+          "gate_id": "G3",
+          "status": "FAIL"
+        },
+        "G4": {
+          "command": "runbook_execution --runbook omega_engine_product_planning_office/_project_anomalon_codename_woland/runbooks/woland_woland_fixture/RUNBOOK.md",
+          "detail": "all runbook commands executed successfully",
+          "evidence_path": "omega_engine_product_planning_office/_project_anomalon_codename_woland/runbooks/woland_woland_fixture/RUNBOOK.md",
+          "gate_id": "G4",
+          "status": "PASS"
+        },
+        "G5": {
+          "command": null,
+          "detail": "no fire_witness_ids declared for surface",
+          "evidence_path": null,
+          "gate_id": "G5",
+          "status": "FAIL"
+        }
+      },
+      "is_policy_surface": true,
+      "name": "OEWOLAND",
+      "notes": "Spec targets unbuilt versioned envelopes; bout outputs canned critique fixtures.",
+      "ready": false,
+      "root_path": "omega_engine_woland",
+      "surface_key": "OEWOLAND"
+    },
+    "PROVIDERS_OEARS": {
+      "gates": {
+        "G1": {
+          "command": null,
+          "detail": "no owning document specified for surface",
+          "evidence_path": null,
+          "gate_id": "G1",
+          "status": "FAIL"
+        },
+        "G2": {
+          "command": null,
+          "detail": "no documented fixture command specified for surface",
+          "evidence_path": null,
+          "gate_id": "G2",
+          "status": "FAIL"
+        },
+        "G3": {
+          "command": null,
+          "detail": "no cross-surface trace or receipt verifier specified",
+          "evidence_path": null,
+          "gate_id": "G3",
+          "status": "FAIL"
+        },
+        "G4": {
+          "command": null,
+          "detail": "surface has no RUNBOOK.md (not measurable)",
+          "evidence_path": null,
+          "gate_id": "G4",
+          "status": "NOT_MEASURED"
+        },
+        "G5": {
+          "command": null,
+          "detail": "no fire_witness_ids declared for surface",
+          "evidence_path": null,
+          "gate_id": "G5",
+          "status": "FAIL"
+        }
+      },
+      "is_policy_surface": true,
+      "name": "PROVIDERS/OEARS",
+      "notes": "Relocated from legacy omega_engine_agentic_research_swarm; no owning spec or epic exists.",
+      "ready": false,
+      "root_path": "omega_engine_providers",
+      "surface_key": "PROVIDERS_OEARS"
+    }
+  },
+  "rc_ready": false,
+  "schema_version": "omega.rc_gate_receipt.v1",
+  "target_version": "1.0.0-rc.1",
+  "toolchain": {
+    "cargo_version": "cargo 1.98.0 (797e8a9bc 2026-08-05)",
+    "lake_build_algos": "SUCCESS",
+    "lake_build_ddc": "SUCCESS",
+    "lake_version": "Lake version 5.0.0-src+5045d00 (Lean version 4.34.1)",
+    "pandoc_version": "pandoc 3.7.0.2",
+    "pdflatex_version": "MiKTeX-pdfTeX 4.23 (MiKTeX 25.12)",
+    "python_version": "Python 3.14.2"
+  }
+}

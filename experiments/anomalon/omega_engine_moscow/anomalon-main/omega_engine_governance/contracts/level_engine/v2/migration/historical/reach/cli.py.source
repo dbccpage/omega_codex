@@ -1,0 +1,114 @@
+"""Regenerate or check the committed reach files, and check one record.
+
+AuthorityEffect: None.
+
+Run from the repository root:
+
+    python -m research.mssn_sn_tower.code.python.reach.cli registry --check
+    python -m research.mssn_sn_tower.code.python.reach.cli ledger --check
+    python -m research.mssn_sn_tower.code.python.reach.cli check RECORD.json \\
+        --clone 19L57G1=C:/path/to/19L57G1 [--store]
+
+``--write`` rewrites a file from code; ``--check`` exits 1 naming any file
+whose committed bytes differ from regeneration.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+from typing import Any
+
+from . import ledger, stage_registry
+from .canonical import digest
+from .gates import GATED_STEPS
+from .pins import GitResolver
+from .receipt import Context, check_record, receipt_bytes
+
+REPO_ROOT = Path(__file__).resolve().parents[5]
+REACH_DIR = REPO_ROOT / "research" / "mssn_sn_tower" / "reach"
+
+
+def _load(path: Path) -> Any:
+    return json.loads(path.read_bytes().decode("ascii"))
+
+
+def load_context(reach_dir: Path, clones: dict[str, Path]) -> Context:
+    clones = dict(clones)
+    clones.setdefault(ledger.TARGET_CARRIER, REPO_ROOT)
+    carriers = _load(reach_dir / "registry" / "carriers.json")["carriers"]
+    # A carrier whose Mode E harness lives in this repository resolves its
+    # harness commits here, after any clone of its own (``harness_host``).
+    hosts = {repo: REPO_ROOT for repo, entry in carriers.items() if entry.get("harness_host") == ledger.TARGET_CARRIER}
+    return Context(
+        resolver=GitResolver(clones, hosts),
+        stage_registry=_load(reach_dir / "registry" / "stage_registry.json"),
+        checkers=_load(reach_dir / "registry" / "checkers.json")["checkers"],
+        carriers=carriers,
+        gated_steps=GATED_STEPS,
+        level_texts=stage_registry.level_texts(),
+    )
+
+
+def _sync(path: Path, data: bytes, write: bool) -> bool:
+    if write:
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(data)
+        return True
+    if not path.exists() or path.read_bytes() != data:
+        print(f"DIFFERS: {path.relative_to(REPO_ROOT).as_posix()} does not match regeneration")
+        return False
+    return True
+
+
+def _clones(values: list[str]) -> dict[str, Path]:
+    out: dict[str, Path] = {}
+    for value in values:
+        repo, _, path = value.partition("=")
+        out[repo] = Path(path)
+    return out
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(prog="reach")
+    sub = parser.add_subparsers(dest="command", required=True)
+    for name in ("registry", "ledger"):
+        command = sub.add_parser(name)
+        mode = command.add_mutually_exclusive_group(required=True)
+        mode.add_argument("--write", action="store_true")
+        mode.add_argument("--check", action="store_true")
+        command.add_argument("--clone", action="append", default=[])
+    check = sub.add_parser("check")
+    check.add_argument("record", type=Path)
+    check.add_argument("--clone", action="append", default=[])
+    check.add_argument("--store", action="store_true")
+    args = parser.parse_args(argv)
+
+    if args.command == "registry":
+        ok = _sync(REACH_DIR / "registry" / "stage_registry.json", stage_registry.build_bytes(), args.write)
+        return 0 if ok else 1
+    ctx = load_context(REACH_DIR, _clones(args.clone))
+    if args.command == "ledger":
+        ledger_data, numbers_data = ledger.build(REACH_DIR / "receipts", ctx)
+        ok = _sync(REACH_DIR / "ledger.jsonl", ledger_data, args.write)
+        ok = _sync(REACH_DIR / "derived" / "numbers.json", numbers_data, args.write) and ok
+        return 0 if ok else 1
+    result = check_record(args.record.read_bytes(), ctx)
+    data = receipt_bytes(result)
+    sys.stdout.write(data.decode("ascii"))
+    if args.store:
+        if result.terminal == "REFUSED":
+            print("not stored: the record is refused", file=sys.stderr)
+            return 1
+        carrier = result.receipt["carrier"]
+        key = ledger.carrier_key(carrier["repo"], carrier["part"])
+        level = f"{result.receipt['ladder']['level']:03d}"
+        name = digest(data).split(":", 1)[1] + ".json"
+        _sync(REACH_DIR / "receipts" / key / level / name, data, True)
+    return 1 if result.terminal == "REFUSED" else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

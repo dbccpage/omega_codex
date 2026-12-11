@@ -1,0 +1,98 @@
+# =============================================================================
+# OMEGA ENGINE CANONICAL SYSTEM CONTRACT
+# Schema Version: omega.contract.v2
+# AuthorityEffect: None
+# =============================================================================
+# COMPILE-TIME ENFORCED by omega_symbol_game/build.rs via the shared engine at
+# omega_engine/crates_rs/contract_shapes_build.rs. Adding, removing or renaming
+# a field without amending this contract is a COMPILE ERROR.
+# =============================================================================
+
+schema_version: omega.contract.v2
+contract_id: "urn:omega:packet:symbol_game:model_outcome:v1.0.0"
+title: "Model Outcome"
+kind: "packet_contract"
+layer: "40_packets"
+role: "PacketSpecification"
+status: active
+council_owner: "L3_logos_techne"
+
+descriptor:
+  authority_effect: None
+  evidence_ceiling: LocalReplay
+  runtime_enforcement: true
+  clean_architecture_layer: infrastructure
+  refusals:
+    may_emit: []
+
+doctrine:
+  summary: >-
+    The outcome of one model call through the host, including the lane and cost fields the ledger keeps.
+  invariants:
+    - "The shape declared here is the shape of ModelOutcome in omega_symbol_game/src/model.rs, enforced at compile time by an exhaustive destructure."
+    - "The type derives Serialize only: it is written, never read, so deny_unknown_fields does not apply and no undeclared-field test is generated."
+    - "Field usage carries #[serde(skip_serializing_if = \"Option::is_none\")]."
+    - "Field content carries #[serde(skip)]."
+    - "Field cost_microusd carries #[serde(skip)]."
+    - "Field funding_lane carries #[serde(skip_serializing_if = \"Option::is_none\")]."
+    - "Field provider carries #[serde(skip)]."
+    - "Field reserved_microusd carries #[serde(skip)]."
+    - "Field settled_microusd carries #[serde(skip)]."
+  non_roles:
+    - "authority_source"
+    - "promotion_granter"
+  required_negative_capabilities:
+    - no_self_certification
+    - no_implicit_authority_upgrade
+
+structure:
+  language: rust
+  rust_crate: omega_symbol_game
+  rust_module: model
+  rust_type: "ModelOutcome"
+  form: struct
+  serde:
+    deny_unknown_fields: false
+    field_attributes_checked: true
+  fields:
+    - name: status
+      rust_type: "String"
+    - name: model
+      rust_type: "String"
+    - name: served_by
+      rust_type: "Option<String>"
+    - name: http_status
+      rust_type: "Option<u16>"
+    - name: answer
+      rust_type: "Option<String>"
+    - name: raw_content
+      rust_type: "Option<String>"
+    - name: refusal
+      rust_type: "Option<Value>"
+    - name: normalization
+      rust_type: "Vec<String>"
+    - name: evidence
+      rust_type: "Option<Value>"
+    - name: usage
+      rust_type: "Option<Value>"
+      serde: ['skip_serializing_if="Option::is_none"']
+    - name: content
+      rust_type: "Option<String>"
+      serde: ['skip']
+    - name: cost_microusd
+      rust_type: "Option<u64>"
+      serde: ['skip']
+    - name: funding_lane
+      rust_type: "Option<&'static str>"
+      serde: ['skip_serializing_if="Option::is_none"']
+    - name: provider
+      rust_type: "Option<&'static str>"
+      serde: ['skip']
+    - name: reserved_microusd
+      rust_type: "Option<u64>"
+      serde: ['skip']
+    - name: settled_microusd
+      rust_type: "Option<u64>"
+      serde: ['skip']
+    - name: authority_effect
+      rust_type: "&'static str"

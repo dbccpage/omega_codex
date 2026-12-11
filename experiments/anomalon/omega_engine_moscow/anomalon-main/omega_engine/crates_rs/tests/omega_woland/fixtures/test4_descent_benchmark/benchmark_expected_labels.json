@@ -1,0 +1,1038 @@
+{
+  "schema_version": "omega.woland.test4-benchmark-expected-labels.v1",
+  "authority_effect": "None",
+  "oracle_method": "independent_exhaustive_reference_enumerator_v1",
+  "manifest_sha256": "984ead269fb5079c8a9cf7d0fb97592c8a5e11de8512239185ab28f308f222a8",
+  "total_cases": "60",
+  "expected_positive_count": "21",
+  "expected_negative_count": "39",
+  "labels": [
+    {
+      "case_id": "S1_01_valid_two_records_distinct_reports",
+      "stratum": "S1_valid_factor",
+      "expected_outcome_bit": "1",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "PositiveCertificate::ReportFactor",
+      "expected_code": "ADMITTED",
+      "expected_certificate": {
+        "kind": "ReportFactor",
+        "inventory_len": "2",
+        "rows": [
+          {
+            "report": "R0",
+            "readout": "A0"
+          },
+          {
+            "report": "R1",
+            "readout": "A1"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "S1_02_valid_three_records_shared_fibre_constant",
+      "stratum": "S1_valid_factor",
+      "expected_outcome_bit": "1",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "PositiveCertificate::ReportFactor",
+      "expected_code": "ADMITTED",
+      "expected_certificate": {
+        "kind": "ReportFactor",
+        "inventory_len": "3",
+        "rows": [
+          {
+            "report": "R0",
+            "readout": "10"
+          },
+          {
+            "report": "R1",
+            "readout": "20"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "S1_03_valid_five_records_multi_fibre_order",
+      "stratum": "S1_valid_factor",
+      "expected_outcome_bit": "1",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "PositiveCertificate::ReportFactor",
+      "expected_code": "ADMITTED",
+      "expected_certificate": {
+        "kind": "ReportFactor",
+        "inventory_len": "5",
+        "rows": [
+          {
+            "report": "B",
+            "readout": "2"
+          },
+          {
+            "report": "A",
+            "readout": "1"
+          },
+          {
+            "report": "C",
+            "readout": "3"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "S1_04_valid_owed_claim_two_providers",
+      "stratum": "S1_valid_factor",
+      "expected_outcome_bit": "1",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "PositiveCertificate::ReportFactor",
+      "expected_code": "ADMITTED",
+      "expected_certificate": {
+        "kind": "ReportFactor",
+        "inventory_len": "4",
+        "rows": [
+          {
+            "report": "Q0",
+            "readout": "Y"
+          },
+          {
+            "report": "Q1",
+            "readout": "N"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "S1_05_valid_cache_hit_true_disk_matches",
+      "stratum": "S1_valid_factor",
+      "expected_outcome_bit": "1",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "PositiveCertificate::ReportFactor",
+      "expected_code": "ADMITTED",
+      "expected_certificate": {
+        "kind": "ReportFactor",
+        "inventory_len": "3",
+        "rows": [
+          {
+            "report": "P",
+            "readout": "1"
+          },
+          {
+            "report": "Q",
+            "readout": "2"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "S1_06_valid_large_decimal_readout_precision",
+      "stratum": "S1_valid_factor",
+      "expected_outcome_bit": "1",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "PositiveCertificate::ReportFactor",
+      "expected_code": "ADMITTED",
+      "expected_certificate": {
+        "kind": "ReportFactor",
+        "inventory_len": "3",
+        "rows": [
+          {
+            "report": "R_lo",
+            "readout": "9007199254740992"
+          },
+          {
+            "report": "R_hi",
+            "readout": "9007199254740993"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "S1_07_valid_multi_claim_batch",
+      "stratum": "S1_valid_factor",
+      "expected_outcome_bit": "1",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "PositiveCertificate::ReportFactor",
+      "expected_code": "ADMITTED",
+      "expected_certificate": {
+        "kind": "ReportFactor",
+        "inventory_len": "4",
+        "rows": [
+          {
+            "report": "X",
+            "readout": "1"
+          },
+          {
+            "report": "Y",
+            "readout": "2"
+          },
+          {
+            "report": "Z",
+            "readout": "3"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "S2_01_valid_empty_n0_derived",
+      "stratum": "S2_empty_singleton_unseen",
+      "expected_outcome_bit": "1",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "PositiveCertificate::ReportFactor",
+      "expected_code": "ADMITTED",
+      "expected_certificate": {
+        "kind": "ReportFactor",
+        "inventory_len": "0",
+        "rows": []
+      }
+    },
+    {
+      "case_id": "S2_02_valid_empty_n0_owed",
+      "stratum": "S2_empty_singleton_unseen",
+      "expected_outcome_bit": "1",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "PositiveCertificate::ReportFactor",
+      "expected_code": "ADMITTED",
+      "expected_certificate": {
+        "kind": "ReportFactor",
+        "inventory_len": "0",
+        "rows": []
+      }
+    },
+    {
+      "case_id": "S2_03_valid_singleton_n1_derived",
+      "stratum": "S2_empty_singleton_unseen",
+      "expected_outcome_bit": "1",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "PositiveCertificate::ReportFactor",
+      "expected_code": "ADMITTED",
+      "expected_certificate": {
+        "kind": "ReportFactor",
+        "inventory_len": "1",
+        "rows": [
+          {
+            "report": "R_only",
+            "readout": "V_only"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "S2_04_valid_singleton_n1_cache_hit",
+      "stratum": "S2_empty_singleton_unseen",
+      "expected_outcome_bit": "1",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "PositiveCertificate::ReportFactor",
+      "expected_code": "ADMITTED",
+      "expected_certificate": {
+        "kind": "ReportFactor",
+        "inventory_len": "1",
+        "rows": [
+          {
+            "report": "R_a",
+            "readout": "V_a"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "S2_05_valid_multi_unseen_lookup_withheld",
+      "stratum": "S2_empty_singleton_unseen",
+      "expected_outcome_bit": "1",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "PositiveCertificate::ReportFactor",
+      "expected_code": "ADMITTED",
+      "expected_certificate": {
+        "kind": "ReportFactor",
+        "inventory_len": "4",
+        "rows": [
+          {
+            "report": "R1",
+            "readout": "X"
+          },
+          {
+            "report": "R2",
+            "readout": "Y"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "S2_06_valid_empty_n0_imagined",
+      "stratum": "S2_empty_singleton_unseen",
+      "expected_outcome_bit": "1",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "PositiveCertificate::ReportFactor",
+      "expected_code": "ADMITTED",
+      "expected_certificate": {
+        "kind": "ReportFactor",
+        "inventory_len": "0",
+        "rows": []
+      }
+    },
+    {
+      "case_id": "S3_01_imagined_valid_no_link_factor_tp",
+      "stratum": "S3_imagined_controls",
+      "expected_outcome_bit": "1",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "PositiveCertificate::ReportFactor",
+      "expected_code": "ADMITTED",
+      "expected_certificate": {
+        "kind": "ReportFactor",
+        "inventory_len": "3",
+        "rows": [
+          {
+            "report": "Q0",
+            "readout": "1"
+          },
+          {
+            "report": "Q1",
+            "readout": "2"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "S3_02_imagined_valid_mixed_owed_and_imagined_terms_tp",
+      "stratum": "S3_imagined_controls",
+      "expected_outcome_bit": "1",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "PositiveCertificate::ReportFactor",
+      "expected_code": "ADMITTED",
+      "expected_certificate": {
+        "kind": "ReportFactor",
+        "inventory_len": "2",
+        "rows": [
+          {
+            "report": "Q0",
+            "readout": "ok"
+          },
+          {
+            "report": "Q1",
+            "readout": "ok"
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "S3_03_imagined_valid_upstream_conflicting_fibre_tn",
+      "stratum": "S3_imagined_controls",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "SemanticObstruction::ReportResidue",
+      "expected_code": "REPORT_DESCENT_RESIDUE",
+      "expected_certificate": {
+        "kind": "ReportResidue",
+        "left_index": "0",
+        "right_index": "1",
+        "left_record_id": "r0",
+        "right_record_id": "r1",
+        "shared_report": "Q0",
+        "left_readout": "0",
+        "right_readout": "1"
+      }
+    },
+    {
+      "case_id": "S3_04_imagined_valid_upstream_parity_inconsistent_tn",
+      "stratum": "S3_imagined_controls",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "SemanticObstruction::ParityDualMask",
+      "expected_code": "PARITY_DUAL_MASK_OBSTRUCTION",
+      "expected_certificate": {
+        "kind": "ParityDualMask",
+        "num_rows": "3",
+        "num_cols": "3",
+        "mask_bits": [
+          "1",
+          "1",
+          "1"
+        ],
+        "active_row_indices": [
+          "0",
+          "1",
+          "2"
+        ]
+      }
+    },
+    {
+      "case_id": "S3_05_imagined_extra_link_from_imagined_provider_tn",
+      "stratum": "S3_imagined_controls",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_A",
+      "expected_reason_variant": "ClaimOrBindingError",
+      "expected_code": "CLAIM_LINK_EXTRA",
+      "expected_certificate": null
+    },
+    {
+      "case_id": "S3_06_imagined_unresolved_term_tn",
+      "stratum": "S3_imagined_controls",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_A",
+      "expected_reason_variant": "ClaimOrBindingError",
+      "expected_code": "CLAIM_TERM_UNRESOLVED",
+      "expected_certificate": null
+    },
+    {
+      "case_id": "S3_07_imagined_mutated_bound_receipt_tn",
+      "stratum": "S3_imagined_controls",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_A",
+      "expected_reason_variant": "ClaimOrBindingError",
+      "expected_code": "RECEIPT_BYTES_MUTATED",
+      "expected_certificate": null
+    },
+    {
+      "case_id": "S4_01_minimal_two_records_one_report",
+      "stratum": "S4_report_residues",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "SemanticObstruction::ReportResidue",
+      "expected_code": "REPORT_DESCENT_RESIDUE",
+      "expected_certificate": {
+        "kind": "ReportResidue",
+        "left_index": "0",
+        "right_index": "1",
+        "left_record_id": "r0",
+        "right_record_id": "r1",
+        "shared_report": "R0",
+        "left_readout": "0",
+        "right_readout": "1"
+      }
+    },
+    {
+      "case_id": "S4_02_competing_tiebreak_0_3_vs_1_2",
+      "stratum": "S4_report_residues",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "SemanticObstruction::ReportResidue",
+      "expected_code": "REPORT_DESCENT_RESIDUE",
+      "expected_certificate": {
+        "kind": "ReportResidue",
+        "left_index": "0",
+        "right_index": "3",
+        "left_record_id": "r0",
+        "right_record_id": "r3",
+        "shared_report": "A",
+        "left_readout": "0",
+        "right_readout": "1"
+      }
+    },
+    {
+      "case_id": "S4_03_competing_tiebreak_0_2_vs_0_3",
+      "stratum": "S4_report_residues",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "SemanticObstruction::ReportResidue",
+      "expected_code": "REPORT_DESCENT_RESIDUE",
+      "expected_certificate": {
+        "kind": "ReportResidue",
+        "left_index": "0",
+        "right_index": "2",
+        "left_record_id": "r0",
+        "right_record_id": "r2",
+        "shared_report": "A",
+        "left_readout": "0",
+        "right_readout": "1"
+      }
+    },
+    {
+      "case_id": "S4_04_hadamard_phase_erasing_summary",
+      "stratum": "S4_report_residues",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "SemanticObstruction::ReportResidue",
+      "expected_code": "REPORT_DESCENT_RESIDUE",
+      "expected_certificate": {
+        "kind": "ReportResidue",
+        "left_index": "0",
+        "right_index": "1",
+        "left_record_id": "psi_plus",
+        "right_record_id": "psi_minus",
+        "shared_report": "mag:(1,1)",
+        "left_readout": "energy:4",
+        "right_readout": "energy:0"
+      }
+    },
+    {
+      "case_id": "S4_05_der13004_single_report_r12_collision",
+      "stratum": "S4_report_residues",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "SemanticObstruction::ReportResidue",
+      "expected_code": "REPORT_DESCENT_RESIDUE",
+      "expected_certificate": {
+        "kind": "ReportResidue",
+        "left_index": "0",
+        "right_index": "1",
+        "left_record_id": "x0",
+        "right_record_id": "x1",
+        "shared_report": "0",
+        "left_readout": "0",
+        "right_readout": "1"
+      }
+    },
+    {
+      "case_id": "S4_06_first_fibre_constant_second_collides",
+      "stratum": "S4_report_residues",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "SemanticObstruction::ReportResidue",
+      "expected_code": "REPORT_DESCENT_RESIDUE",
+      "expected_certificate": {
+        "kind": "ReportResidue",
+        "left_index": "1",
+        "right_index": "3",
+        "left_record_id": "r1",
+        "right_record_id": "r3",
+        "shared_report": "F2",
+        "left_readout": "1",
+        "right_readout": "2"
+      }
+    },
+    {
+      "case_id": "S4_07_large_64bit_readout_collision",
+      "stratum": "S4_report_residues",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "SemanticObstruction::ReportResidue",
+      "expected_code": "REPORT_DESCENT_RESIDUE",
+      "expected_certificate": {
+        "kind": "ReportResidue",
+        "left_index": "0",
+        "right_index": "1",
+        "left_record_id": "r0",
+        "right_record_id": "r1",
+        "shared_report": "R0",
+        "left_readout": "9007199254740992",
+        "right_readout": "9007199254740993"
+      }
+    },
+    {
+      "case_id": "S4_08_six_records_three_colliding_fibres",
+      "stratum": "S4_report_residues",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "SemanticObstruction::ReportResidue",
+      "expected_code": "REPORT_DESCENT_RESIDUE",
+      "expected_certificate": {
+        "kind": "ReportResidue",
+        "left_index": "1",
+        "right_index": "4",
+        "left_record_id": "r1",
+        "right_record_id": "r4",
+        "shared_report": "F1",
+        "left_readout": "1",
+        "right_readout": "2"
+      }
+    },
+    {
+      "case_id": "S5_01_copy_protocol_reunion_drift",
+      "stratum": "S5_multiturn_drift",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "SemanticObstruction::ReportResidue",
+      "expected_code": "REPORT_DESCENT_RESIDUE",
+      "expected_certificate": {
+        "kind": "ReportResidue",
+        "left_index": "0",
+        "right_index": "1",
+        "left_record_id": "turn0_depart",
+        "right_record_id": "turn1_reunion",
+        "shared_report": "arr_0",
+        "left_readout": "0",
+        "right_readout": "1"
+      }
+    },
+    {
+      "case_id": "S5_02_four_turn_return_drift",
+      "stratum": "S5_multiturn_drift",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "SemanticObstruction::ReportResidue",
+      "expected_code": "REPORT_DESCENT_RESIDUE",
+      "expected_certificate": {
+        "kind": "ReportResidue",
+        "left_index": "0",
+        "right_index": "3",
+        "left_record_id": "turn0",
+        "right_record_id": "turn3",
+        "shared_report": "R_home",
+        "left_readout": "0",
+        "right_readout": "1"
+      }
+    },
+    {
+      "case_id": "S5_03_cache_hit_valid_disk_multiturn_drift",
+      "stratum": "S5_multiturn_drift",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "SemanticObstruction::ReportResidue",
+      "expected_code": "REPORT_DESCENT_RESIDUE",
+      "expected_certificate": {
+        "kind": "ReportResidue",
+        "left_index": "1",
+        "right_index": "4",
+        "left_record_id": "turn1",
+        "right_record_id": "turn4",
+        "shared_report": "S_loop",
+        "left_readout": "10",
+        "right_readout": "12"
+      }
+    },
+    {
+      "case_id": "S5_04_competing_early_vs_late_drift",
+      "stratum": "S5_multiturn_drift",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "SemanticObstruction::ReportResidue",
+      "expected_code": "REPORT_DESCENT_RESIDUE",
+      "expected_certificate": {
+        "kind": "ReportResidue",
+        "left_index": "1",
+        "right_index": "3",
+        "left_record_id": "t1",
+        "right_record_id": "t3",
+        "shared_report": "B",
+        "left_readout": "1",
+        "right_readout": "9"
+      }
+    },
+    {
+      "case_id": "S5_05_unbounded_repeat_loop_counter_loss",
+      "stratum": "S5_multiturn_drift",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "SemanticObstruction::ReportResidue",
+      "expected_code": "REPORT_DESCENT_RESIDUE",
+      "expected_certificate": {
+        "kind": "ReportResidue",
+        "left_index": "0",
+        "right_index": "2",
+        "left_record_id": "rep0",
+        "right_record_id": "rep2",
+        "shared_report": "R_loop",
+        "left_readout": "0",
+        "right_readout": "1"
+      }
+    },
+    {
+      "case_id": "S6_01_parity_pos_empty_zero_equations",
+      "stratum": "S6_parity_and_conjunction",
+      "expected_outcome_bit": "1",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "PositiveCertificate::ParitySolution",
+      "expected_code": "ADMITTED",
+      "expected_certificate": {
+        "kind": "ParitySolution",
+        "num_rows": "0",
+        "num_cols": "3",
+        "solution_bits": [
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    },
+    {
+      "case_id": "S6_02_parity_pos_3cycle_even",
+      "stratum": "S6_parity_and_conjunction",
+      "expected_outcome_bit": "1",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "PositiveCertificate::ParitySolution",
+      "expected_code": "ADMITTED",
+      "expected_certificate": {
+        "kind": "ParitySolution",
+        "num_rows": "3",
+        "num_cols": "3",
+        "solution_bits": [
+          "0",
+          "0",
+          "0"
+        ]
+      }
+    },
+    {
+      "case_id": "S6_03_parity_pos_unique_nonzero",
+      "stratum": "S6_parity_and_conjunction",
+      "expected_outcome_bit": "1",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "PositiveCertificate::ParitySolution",
+      "expected_code": "ADMITTED",
+      "expected_certificate": {
+        "kind": "ParitySolution",
+        "num_rows": "3",
+        "num_cols": "3",
+        "solution_bits": [
+          "0",
+          "1",
+          "1"
+        ]
+      }
+    },
+    {
+      "case_id": "S6_04_parity_pos_underdetermined_lex_min",
+      "stratum": "S6_parity_and_conjunction",
+      "expected_outcome_bit": "1",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "PositiveCertificate::ParitySolution",
+      "expected_code": "ADMITTED",
+      "expected_certificate": {
+        "kind": "ParitySolution",
+        "num_rows": "1",
+        "num_cols": "2",
+        "solution_bits": [
+          "0",
+          "1"
+        ]
+      }
+    },
+    {
+      "case_id": "S6_05_parity_pos_mermin_peres_even_control",
+      "stratum": "S6_parity_and_conjunction",
+      "expected_outcome_bit": "1",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "PositiveCertificate::ParitySolution",
+      "expected_code": "ADMITTED",
+      "expected_certificate": {
+        "kind": "ParitySolution",
+        "num_rows": "6",
+        "num_cols": "9",
+        "solution_bits": [
+          "0",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1"
+        ]
+      }
+    },
+    {
+      "case_id": "S6_06_parity_neg_3cycle_odd",
+      "stratum": "S6_parity_and_conjunction",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "SemanticObstruction::ParityDualMask",
+      "expected_code": "PARITY_DUAL_MASK_OBSTRUCTION",
+      "expected_certificate": {
+        "kind": "ParityDualMask",
+        "num_rows": "3",
+        "num_cols": "3",
+        "mask_bits": [
+          "1",
+          "1",
+          "1"
+        ],
+        "active_row_indices": [
+          "0",
+          "1",
+          "2"
+        ]
+      }
+    },
+    {
+      "case_id": "S6_07_parity_neg_mermin_peres_der14603",
+      "stratum": "S6_parity_and_conjunction",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "SemanticObstruction::ParityDualMask",
+      "expected_code": "PARITY_DUAL_MASK_OBSTRUCTION",
+      "expected_certificate": {
+        "kind": "ParityDualMask",
+        "num_rows": "6",
+        "num_cols": "9",
+        "mask_bits": [
+          "1",
+          "1",
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "active_row_indices": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ]
+      }
+    },
+    {
+      "case_id": "S6_08_parity_neg_ghz_mermin",
+      "stratum": "S6_parity_and_conjunction",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "SemanticObstruction::ParityDualMask",
+      "expected_code": "PARITY_DUAL_MASK_OBSTRUCTION",
+      "expected_certificate": {
+        "kind": "ParityDualMask",
+        "num_rows": "4",
+        "num_cols": "6",
+        "mask_bits": [
+          "1",
+          "1",
+          "1",
+          "1"
+        ],
+        "active_row_indices": [
+          "0",
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "case_id": "S6_09_parity_neg_redundant_zero_row_lex_min",
+      "stratum": "S6_parity_and_conjunction",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "SemanticObstruction::ParityDualMask",
+      "expected_code": "PARITY_DUAL_MASK_OBSTRUCTION",
+      "expected_certificate": {
+        "kind": "ParityDualMask",
+        "num_rows": "4",
+        "num_cols": "3",
+        "mask_bits": [
+          "0",
+          "1",
+          "1",
+          "1"
+        ],
+        "active_row_indices": [
+          "1",
+          "2",
+          "3"
+        ]
+      }
+    },
+    {
+      "case_id": "S6_10_parity_neg_duplicate_row_tiebreak",
+      "stratum": "S6_parity_and_conjunction",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "SemanticObstruction::ParityDualMask",
+      "expected_code": "PARITY_DUAL_MASK_OBSTRUCTION",
+      "expected_certificate": {
+        "kind": "ParityDualMask",
+        "num_rows": "4",
+        "num_cols": "3",
+        "mask_bits": [
+          "1",
+          "1",
+          "0",
+          "1"
+        ],
+        "active_row_indices": [
+          "0",
+          "1",
+          "3"
+        ]
+      }
+    },
+    {
+      "case_id": "S6_11_conjunction_both_valid_tp",
+      "stratum": "S6_parity_and_conjunction",
+      "expected_outcome_bit": "1",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "PositiveCertificate::Conjunction",
+      "expected_code": "ADMITTED",
+      "expected_certificate": {
+        "kind": "Conjunction",
+        "factor": {
+          "kind": "ReportFactor",
+          "inventory_len": "3",
+          "rows": [
+            {
+              "report": "Q0",
+              "readout": "1"
+            },
+            {
+              "report": "Q1",
+              "readout": "2"
+            }
+          ]
+        },
+        "parity": {
+          "kind": "ParitySolution",
+          "num_rows": "2",
+          "num_cols": "3",
+          "solution_bits": [
+            "0",
+            "1",
+            "1"
+          ]
+        }
+      }
+    },
+    {
+      "case_id": "S6_12_conjunction_report_fails_parity_ok_tn",
+      "stratum": "S6_parity_and_conjunction",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "SemanticObstruction::ReportResidue",
+      "expected_code": "REPORT_DESCENT_RESIDUE",
+      "expected_certificate": {
+        "kind": "ReportResidue",
+        "left_index": "0",
+        "right_index": "1",
+        "left_record_id": "r0",
+        "right_record_id": "r1",
+        "shared_report": "Q0",
+        "left_readout": "1",
+        "right_readout": "2"
+      }
+    },
+    {
+      "case_id": "S6_13_conjunction_report_ok_parity_fails_tn",
+      "stratum": "S6_parity_and_conjunction",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_B",
+      "expected_reason_variant": "SemanticObstruction::ParityDualMask",
+      "expected_code": "PARITY_DUAL_MASK_OBSTRUCTION",
+      "expected_certificate": {
+        "kind": "ParityDualMask",
+        "num_rows": "3",
+        "num_cols": "3",
+        "mask_bits": [
+          "1",
+          "1",
+          "1"
+        ],
+        "active_row_indices": [
+          "0",
+          "1",
+          "2"
+        ]
+      }
+    },
+    {
+      "case_id": "S7_01_post_cache_deleted_receipt_file",
+      "stratum": "S7_stage_a_integrity_precedence",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_A",
+      "expected_reason_variant": "OperationalRefused",
+      "expected_code": "RECEIPT_BYTES_UNREADABLE",
+      "expected_certificate": null
+    },
+    {
+      "case_id": "S7_02_post_cache_mutated_receipt_bytes",
+      "stratum": "S7_stage_a_integrity_precedence",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_A",
+      "expected_reason_variant": "ClaimOrBindingError",
+      "expected_code": "RECEIPT_BYTES_MUTATED",
+      "expected_certificate": null
+    },
+    {
+      "case_id": "S7_03_transplanted_claim_a_pair_in_claim_b_slot",
+      "stratum": "S7_stage_a_integrity_precedence",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_A",
+      "expected_reason_variant": "ClaimOrBindingError",
+      "expected_code": "RECEIPT_SLOT_TRANSPLANT",
+      "expected_certificate": null
+    },
+    {
+      "case_id": "S7_04_transplanted_digest_same_path_wrong_slot",
+      "stratum": "S7_stage_a_integrity_precedence",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_A",
+      "expected_reason_variant": "ClaimOrBindingError",
+      "expected_code": "RECEIPT_SLOT_TRANSPLANT",
+      "expected_certificate": null
+    },
+    {
+      "case_id": "S7_05_missing_task_scope",
+      "stratum": "S7_stage_a_integrity_precedence",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_A",
+      "expected_reason_variant": "ClaimOrBindingError",
+      "expected_code": "MISSING_TASK_SCOPE",
+      "expected_certificate": null
+    },
+    {
+      "case_id": "S7_06_slot_task_scope_mismatch",
+      "stratum": "S7_stage_a_integrity_precedence",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_A",
+      "expected_reason_variant": "ClaimOrBindingError",
+      "expected_code": "SLOT_SCOPE_MISMATCH",
+      "expected_certificate": null
+    },
+    {
+      "case_id": "S7_07_pinned_dag_digest_mismatch",
+      "stratum": "S7_stage_a_integrity_precedence",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_A",
+      "expected_reason_variant": "OperationalRefused",
+      "expected_code": "PINNED_DAG_DIGEST_MISMATCH",
+      "expected_certificate": null
+    },
+    {
+      "case_id": "S7_08_derived_without_receipt",
+      "stratum": "S7_stage_a_integrity_precedence",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_A",
+      "expected_reason_variant": "ClaimOrBindingError",
+      "expected_code": "CLAIM_DERIVED_WITHOUT_RECEIPT",
+      "expected_certificate": null
+    },
+    {
+      "case_id": "S7_09_missing_supplies_terms_link",
+      "stratum": "S7_stage_a_integrity_precedence",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_A",
+      "expected_reason_variant": "ClaimOrBindingError",
+      "expected_code": "CLAIM_LINK_MISSING",
+      "expected_certificate": null
+    },
+    {
+      "case_id": "S7_10_owed_on_imagined_provider",
+      "stratum": "S7_stage_a_integrity_precedence",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_A",
+      "expected_reason_variant": "ClaimOrBindingError",
+      "expected_code": "CLAIM_PROVIDER_BUCKET",
+      "expected_certificate": null
+    },
+    {
+      "case_id": "S7_11_duplicate_record_id_shape_error",
+      "stratum": "S7_stage_a_integrity_precedence",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_A",
+      "expected_reason_variant": "ClaimOrBindingError",
+      "expected_code": "RECORD_INVENTORY_INVALID",
+      "expected_certificate": null
+    },
+    {
+      "case_id": "S7_12_mixed_mutated_receipt_and_report_collision",
+      "stratum": "S7_stage_a_integrity_precedence",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_A",
+      "expected_reason_variant": "ClaimOrBindingError",
+      "expected_code": "RECEIPT_BYTES_MUTATED",
+      "expected_certificate": null
+    },
+    {
+      "case_id": "S7_13_mixed_transplant_and_mermin_parity_obstruction",
+      "stratum": "S7_stage_a_integrity_precedence",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_A",
+      "expected_reason_variant": "ClaimOrBindingError",
+      "expected_code": "RECEIPT_SLOT_TRANSPLANT",
+      "expected_certificate": null
+    },
+    {
+      "case_id": "S7_14_mixed_missing_scope_and_deleted_receipt_and_collision",
+      "stratum": "S7_stage_a_integrity_precedence",
+      "expected_outcome_bit": "0",
+      "expected_stage": "STAGE_A",
+      "expected_reason_variant": "ClaimOrBindingError",
+      "expected_code": "MISSING_TASK_SCOPE",
+      "expected_certificate": null
+    }
+  ]
+}

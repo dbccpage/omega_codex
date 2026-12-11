@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Council meetings and decisions</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-container">
+    <section class="panel full-panel" aria-labelledby="configured-heading">
+      <div class="panel-header">
+        <div>
+          <h1 id="configured-heading">Create a configured council meeting</h1>
+          <p>Load the profiles supplied by your host, select a council, and record the exact motion to consider.</p>
+          <p>Creation records a proposal. It does not cast votes or provision voting credentials. AuthorityEffect: None.</p>
+        </div>
+      </div>
+      <form id="configured-form" class="perturbation-controls">
+        <label for="configured-token">Operator credential</label>
+        <input id="configured-token" class="form-input" type="password" required maxlength="256" autocomplete="off">
+        <p>The credential is cleared after each request and is not saved by this page. Enter it again after loading profiles.</p>
+        <button class="btn btn-primary" id="configured-load" type="button">Load council profiles</button>
+        <label for="configured-profile">Council profile</label>
+        <select id="configured-profile" class="form-input" required disabled>
+          <option value="">Load profiles first</option>
+        </select>
+        <pre id="configured-profile-summary" class="minute-content"></pre>
+        <label for="configured-session">New session ID</label>
+        <input id="configured-session" class="form-input" required maxlength="256" autocomplete="off">
+        <label for="configured-topic">Topic</label>
+        <input id="configured-topic" class="form-input" required maxlength="1024" autocomplete="off">
+        <label for="configured-motion-id">Motion ID</label>
+        <input id="configured-motion-id" class="form-input" required maxlength="256" autocomplete="off">
+        <label for="configured-motion-revision">Motion revision</label>
+        <input id="configured-motion-revision" class="form-input" type="number" required min="1" step="1" value="1">
+        <label for="configured-motion-text">Exact motion text</label>
+        <textarea id="configured-motion-text" class="form-input" required maxlength="65536" rows="8"></textarea>
+        <p>The submitted text, including spaces and line breaks, is bound to this meeting.</p>
+        <label for="configured-evidence">Evidence SHA-256 digest</label>
+        <input id="configured-evidence" class="form-input" required minlength="64" maxlength="64" pattern="[0-9a-f]{64}" autocomplete="off" spellcheck="false">
+        <p>Use the digest of the evidence prepared for the motion. Recording its digest does not verify the evidence.</p>
+        <button class="btn btn-primary" id="configured-create" type="submit" disabled>Create meeting</button>
+      </form>
+      <p id="configured-message" role="status" aria-live="polite"></p>
+    </section>
+    <section class="panel full-panel">
+      <div class="panel-header">
+        <div>
+          <h2>Recorded council decisions</h2>
+          <p>Reopen a decision using the session ID and operator credential supplied by your host.</p>
+          <p>This view shows stored votes and proposal support. AuthorityEffect: None.</p>
+          <a href="/">Council dashboard</a>
+        </div>
+      </div>
+      <form id="directory-form" class="perturbation-controls">
+        <h3>Find a stored meeting</h3>
+        <p>This directory lists stored identifiers, council names and topics. Open a meeting to validate and inspect its full record. Refresh to see new IDs that sort before your current page.</p>
+        <label for="directory-token">Operator credential for this page request</label>
+        <input id="directory-token" class="form-input" type="password" required maxlength="256" autocomplete="off">
+        <p>The credential is cleared after each request. Selecting a row does not open it automatically.</p>
+        <button class="btn btn-primary" id="directory-load" type="submit">Refresh from first page</button>
+        <button class="btn btn-secondary" id="directory-next" type="button" disabled>Next page</button>
+        <p id="directory-message" role="status" aria-live="polite"></p>
+        <ul id="directory-list"></ul>
+      </form>
+      <form id="decision-form" class="perturbation-controls">
+        <label for="decision-session">Session ID</label>
+        <input id="decision-session" class="form-input" required maxlength="256" autocomplete="off">
+        <label for="decision-token">Operator credential</label>
+        <input id="decision-token" class="form-input" type="password" required maxlength="256" autocomplete="off">
+        <p>The credential is cleared when you submit and is not saved by this page.</p>
+        <button class="btn btn-primary" id="decision-open" type="submit">Open decision</button>
+      </form>
+      <p id="decision-message" role="status" aria-live="polite"></p>
+      <pre id="decision-record" class="minute-content"></pre>
+      <form id="statement-form" class="perturbation-controls" hidden>
+        <h3>Record a signed council statement</h3>
+        <pre id="statement-target" class="minute-content"></pre>
+        <p>Paste a complete host-prepared signed EVIDENCE, QUESTION, OPPOSITION or REPLY command. Do not paste the signing key. This page does not sign statements; the service verifies the configured credential and grant at admission. Speech casts no vote, records no attendance and requests no execution. AuthorityEffect: None.</p>
+        <label for="statement-token">Operator credential</label>
+        <input id="statement-token" class="form-input" type="password" required maxlength="256" autocomplete="off">
+        <p>The operator credential is cleared on each submission and is not saved by this page.</p>
+        <label for="statement-command">Signed statement JSON</label>
+        <textarea id="statement-command" class="form-input" required maxlength="65536" rows="12" spellcheck="false"></textarea>
+        <p>Keep all thirteen signed fields unchanged, including explicit null values and escaped line breaks inside the text. Limits: 65,536 UTF-8 bytes for the JSON input and 8,192 for the statement text. EVIDENCE requires an evidence digest; REPLY names an earlier statement request in this meeting. Digests identify supplied citations; their content is not verified here.</p>
+        <p>Fresh statements need an active meeting, its current revision and available ledger space. Exact retained commands can be retried after closure. If confirmation is interrupted, retry here with a fresh credential; the original request stays fixed. Reopen the meeting to inspect its current history before choosing another command.</p>
+        <button id="statement-submit" class="btn btn-primary" type="submit" disabled>Record signed statement</button>
+        <p id="statement-message" role="status" aria-live="polite"></p>
+      </form>
+      <form id="action-proposal-form" class="perturbation-controls" hidden>
+        <h3>Propose follow-up work</h3>
+        <pre id="action-proposal-target" class="minute-content"></pre>
+        <p>This records proposed work against the loaded decision. Proposing work does not itself record owner acceptance or request execution. Due conditions and scope are retained text.</p>
+        <label for="action-proposal-token">Operator credential</label>
+        <input id="action-proposal-token" class="form-input" type="password" required maxlength="256" autocomplete="off">
+        <p>The credential is cleared on each submission and is not saved by this page.</p>
+        <label for="action-proposal-request-id">Request ID</label>
+        <input id="action-proposal-request-id" class="form-input" required maxlength="256" autocomplete="off">
+        <label for="action-proposal-action-id">New action ID</label>
+        <input id="action-proposal-action-id" class="form-input" required maxlength="256" autocomplete="off">
+        <label for="action-proposal-owner">Proposed owner label</label>
+        <input id="action-proposal-owner" class="form-input" required maxlength="256" autocomplete="off">
+        <p>This supplied label does not verify the owner's identity or consent. Maximum 256 UTF-8 bytes.</p>
+        <label for="action-proposal-description">Proposed work</label>
+        <textarea id="action-proposal-description" class="form-input" required maxlength="8192" rows="4"></textarea>
+        <label for="action-proposal-due">Due condition</label>
+        <textarea id="action-proposal-due" class="form-input" required maxlength="4096" rows="2"></textarea>
+        <label for="action-proposal-scope">Declared execution scope</label>
+        <textarea id="action-proposal-scope" class="form-input" required maxlength="8192" rows="3"></textarea>
+        <p>Limits: 8,192 UTF-8 bytes for work and scope; 4,096 for the due condition. Browser text areas use LF line endings. If confirmation is interrupted, retry here with a fresh credential; the original request stays fixed. Reopen the meeting to choose a new request after inspecting its current history.</p>
+        <button id="action-proposal-submit" class="btn btn-primary" type="submit" disabled>Record proposed follow-up</button>
+        <p id="action-proposal-message" role="status" aria-live="polite"></p>
+      </form>
+      <form id="owner-response-form" class="perturbation-controls" hidden>
+        <h3>Record a signed owner response</h3>
+        <pre id="owner-response-target" class="minute-content"></pre>
+        <p>Paste the complete host-prepared ACCEPT or DECLINE command signed with the owner-response credential supplied by your host. Do not paste the signing key. The service verifies the signature and grant; this page checks the selected proposal. Acceptance does not request execution.</p>
+        <label for="owner-response-token">Operator credential</label>
+        <input id="owner-response-token" class="form-input" type="password" required maxlength="256" autocomplete="off">
+        <p>The operator credential is cleared on submit and is not saved by this page.</p>
+        <label for="owner-response-command">Signed response JSON</label>
+        <textarea id="owner-response-command" class="form-input" required maxlength="16384" rows="10" spellcheck="false"></textarea>
+        <p>Limit: 16,384 UTF-8 bytes. Keep the signed fields unchanged. If confirmation is interrupted, retry here with a fresh operator credential; the original request stays fixed. Reopen the meeting to inspect its current history before choosing another command.</p>
+        <button id="owner-response-submit" class="btn btn-primary" type="submit" disabled>Record owner response</button>
+        <p id="owner-response-message" role="status" aria-live="polite"></p>
+      </form>
+      <form id="action-attempt-form" class="perturbation-controls" hidden>
+        <h3>Capture action attempt evidence</h3>
+        <pre id="action-attempt-target" class="minute-content"></pre>
+        <p>Capture an existing queued-halt incident and fresh task readback for an accepted action. This records historical evidence; it does not dispatch, reconcile, review or establish fulfillment of the action. Your host must configure the read-only sources. The downstream request must already carry the source binding prepared by your host.</p>
+        <label for="action-attempt-token">Operator credential</label>
+        <input id="action-attempt-token" class="form-input" type="password" required maxlength="256" autocomplete="off">
+        <p>The credential is cleared on each submission and is not saved by this page.</p>
+        <label for="action-attempt-action-id">Accepted action</label>
+        <select id="action-attempt-action-id" class="form-input" required></select>
+        <label for="action-attempt-request-id">Local capture request ID</label>
+        <input id="action-attempt-request-id" class="form-input" required maxlength="256" autocomplete="off">
+        <label for="action-attempt-attempt-id">Attempt ID</label>
+        <input id="action-attempt-attempt-id" class="form-input" required maxlength="256" autocomplete="off">
+        <label for="action-attempt-downstream-request-id">Downstream queued-halt request ID</label>
+        <input id="action-attempt-downstream-request-id" class="form-input" required maxlength="128" autocomplete="off">
+        <label for="action-attempt-downstream-request-digest">Downstream request digest (sha256: followed by 64 lowercase hexadecimal characters)</label>
+        <input id="action-attempt-downstream-request-digest" class="form-input" required maxlength="71" autocomplete="off" spellcheck="false">
+        <label for="action-attempt-incident-revision">Expected incident revision</label>
+        <input id="action-attempt-incident-revision" class="form-input" type="text" inputmode="numeric" required maxlength="16" autocomplete="off">
+        <p>Use a positive decimal integer without spaces, leading zeros, decimals or exponents. After uncertain confirmation, retry here with a fresh credential; the exact request stays fixed. After reopening, an unchanged retained request uses its original meeting revision. A new observation needs a new local request ID; reusing an attempt ID keeps its source and downstream request fixed.</p>
+        <button id="action-attempt-submit" class="btn btn-primary" type="submit" disabled>Capture historical evidence</button>
+        <p id="action-attempt-message" role="status" aria-live="polite"></p>
+      </form>
+      <form id="action-review-form" class="perturbation-controls" hidden>
+        <h3>Retain a finalized council review</h3>
+        <pre id="action-review-target" class="minute-content"></pre>
+        <p>Choose an accepted action with retained attempt evidence. Prepare the exact motion below in a separate configured meeting, using the displayed evidence digest. After that meeting is voted on and finalized, enter its pins here. This form retains that review; FOLLOW_UP also creates the fresh child proceeding specified in the voted motion. It does not issue grants, cast votes, finalize a decision or request execution.</p>
+        <label for="action-review-action-id">Accepted action with retained evidence</label>
+        <select id="action-review-action-id" class="form-input" required></select>
+        <label for="action-review-request-id">Local review request ID</label>
+        <input id="action-review-request-id" class="form-input" required maxlength="256" autocomplete="off">
+        <label for="action-review-disposition">Council disposition</label>
+        <select id="action-review-disposition" class="form-input" required>
+          <option value="CLOSE">CLOSE</option>
+          <option value="DEFER">DEFER</option>
+          <option value="FOLLOW_UP">FOLLOW_UP</option>
+        </select>
+        <label for="action-review-reason">Exact review reason</label>
+        <textarea id="action-review-reason" class="form-input" required maxlength="4096" rows="4" spellcheck="false"></textarea>
+        <p>The reason must be nonblank and at most 4,096 UTF-8 bytes. Fresh text uses the browser's LF line endings. An unchanged historical retry preserves the original retained reason bytes, including CRLF or CR. CLOSE requires observed queued cancellation; institutional closure does not establish fulfillment of arbitrary work.</p>
+        <fieldset id="action-review-follow-up-fields" hidden>
+          <legend>Voted follow-up proceeding</legend>
+          <p>Enter the exact child specification before copying the review motion. Use an admitted profile from the configured council profiles shown above. The service checks its digest, council, contract and policy. The child starts a new motion at revision 1 and needs its own voting grants; no votes or execution authority are copied.</p>
+          <label for="action-review-child-session-id">Fresh child session ID</label>
+          <input id="action-review-child-session-id" class="form-input" maxlength="256" autocomplete="off" disabled>
+          <label for="action-review-child-profile-id">Child council profile ID</label>
+          <input id="action-review-child-profile-id" class="form-input" maxlength="256" autocomplete="off" disabled>
+          <label for="action-review-child-profile-digest">Child profile digest (64 lowercase hexadecimal characters)</label>
+          <input id="action-review-child-profile-digest" class="form-input" maxlength="64" autocomplete="off" spellcheck="false" disabled>
+          <label for="action-review-child-topic">Exact child topic</label>
+          <textarea id="action-review-child-topic" class="form-input" rows="3" spellcheck="false" disabled></textarea>
+          <label for="action-review-child-motion-id">Child motion ID</label>
+          <input id="action-review-child-motion-id" class="form-input" maxlength="256" autocomplete="off" disabled>
+          <label for="action-review-child-motion-text">Exact child motion text</label>
+          <textarea id="action-review-child-motion-text" class="form-input" rows="5" spellcheck="false" disabled></textarea>
+          <label for="action-review-child-evidence-digest">Child evidence digest (64 lowercase hexadecimal characters)</label>
+          <input id="action-review-child-evidence-digest" class="form-input" maxlength="64" autocomplete="off" spellcheck="false" disabled>
+          <p>The child ID must differ from the source and reviewing meeting IDs. Topic and motion text must be nonblank, with at most 1,024 and 65,536 Unicode characters respectively. The complete escaped review motion below must fit 65,536 characters, so the usable child text can be shorter. Unchanged historical retries preserve the original topic and motion line endings.</p>
+        </fieldset>
+        <p>Exact canonical review motion (available before reviewing-session pins are entered):</p>
+        <pre id="action-review-motion" class="minute-content"></pre>
+        <p>Review evidence digest (the selected attempt record digest):</p>
+        <pre id="action-review-evidence" class="minute-content"></pre>
+        <label for="action-review-review-session-id">Finalized reviewing session ID</label>
+        <input id="action-review-review-session-id" class="form-input" required maxlength="256" autocomplete="off">
+        <label for="action-review-review-context-digest">Review context digest (64 lowercase hexadecimal characters)</label>
+        <input id="action-review-review-context-digest" class="form-input" required maxlength="64" autocomplete="off" spellcheck="false">
+        <label for="action-review-review-receipt-digest">Review decision receipt digest (64 lowercase hexadecimal characters)</label>
+        <input id="action-review-review-receipt-digest" class="form-input" required maxlength="64" autocomplete="off" spellcheck="false">
+        <label for="action-review-review-revision">Expected reviewing-session storage revision</label>
+        <input id="action-review-review-revision" class="form-input" type="text" inputmode="numeric" required maxlength="16" autocomplete="off">
+        <p>Use an exact positive decimal integer without spaces, leading zeros, decimals or exponents. The service checks the separate finalized council decision and its source bindings. Browser shape checks do not authenticate votes or verify hashes.</p>
+        <label for="action-review-token">Operator credential</label>
+        <input id="action-review-token" class="form-input" type="password" required maxlength="256" autocomplete="off">
+        <p>The credential is cleared on every submission and is not saved by this page. After uncertain confirmation, retry with a fresh credential; the original request stays fixed. After reopening, use all the original editable fields and local request ID to retry a retained review, even after later reviews or closure.</p>
+        <button id="action-review-submit" class="btn btn-primary" type="submit" disabled>Retain finalized review</button>
+        <p id="action-review-message" role="status" aria-live="polite"></p>
+      </form>
+      <form id="fixture-form" class="perturbation-controls" hidden>
+        <h3>Run a scripted council fixture</h3>
+        <pre id="fixture-target" class="minute-content"></pre>
+        <p>This local fixture retains the motion, evidence, ballots and dissent with scripted dialogue. It does not cast votes, derive conclusions from the evidence or authorize actions. Your host must configure the native fixture runner.</p>
+        <label for="fixture-token">Operator credential</label>
+        <input id="fixture-token" class="form-input" type="password" required maxlength="256" autocomplete="off">
+        <p>The credential is cleared when you submit and is not saved by this page.</p>
+        <label for="fixture-request-id">Fixture request ID</label>
+        <input id="fixture-request-id" class="form-input" required maxlength="256" autocomplete="off">
+        <label for="fixture-evidence">Exact evidence text</label>
+        <textarea id="fixture-evidence" class="form-input" maxlength="65536" rows="8" spellcheck="false"></textarea>
+        <label for="fixture-evidence-file">Or select the original UTF-8 evidence file</label>
+        <input id="fixture-evidence-file" class="form-input" type="file">
+        <p id="fixture-file-message" role="status" aria-live="polite"></p>
+        <p>A selected file takes precedence and preserves its original UTF-8 bytes, including CRLF line endings and a byte-order mark. Text entered above uses the browser's LF line endings. Evidence must match the meeting's frozen digest; the limit is 65,536 bytes. If the response is interrupted, retry here with the original request and a fresh credential.</p>
+        <button class="btn btn-primary" id="fixture-run" type="submit" disabled>Run scripted fixture</button>
+        <p id="fixture-message" role="status" aria-live="polite"></p>
+      </form>
+      <form id="no-quorum-form" class="perturbation-controls" hidden>
+        <h3>Close without a decision</h3>
+        <p id="no-quorum-target"></p>
+        <p>Close this meeting at its current ballot record. The motion remains unfinished because ballot quorum was not reached. Attendance reports do not establish ballot quorum.</p>
+        <label for="no-quorum-token">Operator credential</label>
+        <input id="no-quorum-token" class="form-input" type="password" required maxlength="256" autocomplete="off">
+        <p>The credential is cleared when you submit and is not saved by this page.</p>
+        <label for="no-quorum-request-id">Closure request ID</label>
+        <input id="no-quorum-request-id" class="form-input" required maxlength="256" autocomplete="off">
+        <p>Keep this ID to retry the same closure if its response is interrupted.</p>
+        <button class="btn btn-primary" id="no-quorum-close" type="submit" disabled>Close without a decision</button>
+        <p id="no-quorum-message" role="status" aria-live="polite"></p>
+      </form>
+      <form id="appeal-form" class="perturbation-controls" hidden>
+        <h3>Request an appeal</h3>
+        <pre id="appeal-target" class="minute-content"></pre>
+        <p>Select a reviewing council profile above and a declared route below. An appeal preserves this decision and its evidence in a separate proceeding with fresh voting grants and ballots. It does not overturn the source decision or authorize execution. The service checks whether the source was finalized with a request ID and whether the reviewing council is eligible.</p>
+        <label for="appeal-route">Review route</label>
+        <select id="appeal-route" class="form-input">
+          <option value="ESCALATION">Parent council</option>
+          <option value="PEER_REVIEW">Peer council</option>
+        </select>
+        <label for="appeal-session">New appeal session ID</label>
+        <input id="appeal-session" class="form-input" required maxlength="256" autocomplete="off">
+        <label for="appeal-request-id">Appeal request ID</label>
+        <input id="appeal-request-id" class="form-input" required maxlength="256" autocomplete="off">
+        <label for="appeal-motion-id">New motion ID</label>
+        <input id="appeal-motion-id" class="form-input" required maxlength="256" autocomplete="off">
+        <label for="appeal-topic">Appeal topic (up to 1,024 UTF-8 bytes)</label>
+        <input id="appeal-topic" class="form-input" required maxlength="1024" autocomplete="off">
+        <label for="appeal-reason">Reason for review (up to 8,192 UTF-8 bytes)</label>
+        <textarea id="appeal-reason" class="form-input" required maxlength="8192" rows="3" spellcheck="false"></textarea>
+        <label for="appeal-evidence">New evidence (up to 65,536 UTF-8 bytes)</label>
+        <textarea id="appeal-evidence" class="form-input" required maxlength="65536" rows="8" spellcheck="false"></textarea>
+        <p>Text entered here uses the browser's LF line endings. Keep the new session and request IDs. If confirmation is interrupted, retry here with a fresh credential; the original request remains fixed. After reloading the page, open the new session ID to inspect whether the appeal was retained.</p>
+        <label for="appeal-token">Operator credential</label>
+        <input id="appeal-token" class="form-input" type="password" required maxlength="256" autocomplete="off">
+        <p>The credential is cleared on submission and is not saved by this page.</p>
+        <button id="appeal-create" class="btn btn-primary" type="submit" disabled>Request a separate appeal</button>
+        <p id="appeal-message" role="status" aria-live="polite"></p>
+      </form>
+      <form id="resume-form" class="perturbation-controls" hidden>
+        <h3>Resume the unfinished motion</h3>
+        <p id="resume-target"></p>
+        <p>Load and select a compatible council profile above. A new meeting will retain a link to this closed record and reconsider the same motion with a fresh roster. Voting requires new grants supplied by your host.</p>
+        <label for="resume-token">Operator credential</label>
+        <input id="resume-token" class="form-input" type="password" required maxlength="256" autocomplete="off">
+        <p>The credential is cleared when you submit and is not saved by this page.</p>
+        <label for="resume-session">New session ID</label>
+        <input id="resume-session" class="form-input" required maxlength="256" autocomplete="off">
+        <label for="resume-request-id">Resumption request ID</label>
+        <input id="resume-request-id" class="form-input" required maxlength="256" autocomplete="off">
+        <p>Keep both IDs to retry the same creation if its response is interrupted.</p>
+        <button class="btn btn-primary" id="resume-create" type="submit" disabled>Resume in a new meeting</button>
+        <p id="resume-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+  <script src="council_decisions.js"></script>
+</body>
+</html>

@@ -1,0 +1,326 @@
+{
+  "cases": [
+    {
+      "declared": {
+        "additionalProperties": false,
+        "properties": {
+          "$id": {
+            "type": "string"
+          },
+          "format": {
+            "format": "regex",
+            "type": "string"
+          },
+          "minimum": {
+            "minimum": 0,
+            "type": "integer"
+          },
+          "pattern": {
+            "pattern": "^a",
+            "type": "string"
+          }
+        },
+        "required": [
+          "pattern",
+          "minimum",
+          "format",
+          "$id"
+        ],
+        "type": "object"
+      },
+      "name": "property_names_that_are_keywords",
+      "projected": {
+        "additionalProperties": false,
+        "properties": {
+          "$id": {
+            "type": "string"
+          },
+          "format": {
+            "type": "string"
+          },
+          "minimum": {
+            "type": "integer"
+          },
+          "pattern": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "pattern",
+          "minimum",
+          "format",
+          "$id"
+        ],
+        "type": "object"
+      }
+    },
+    {
+      "declared": {
+        "$defs": {
+          "maxItems": {
+            "maxItems": 3,
+            "minItems": 2,
+            "type": "array"
+          },
+          "pattern": {
+            "maxLength": 4,
+            "type": "string"
+          }
+        },
+        "definitions": {
+          "minimum": {
+            "minimum": 1,
+            "type": "integer"
+          }
+        },
+        "properties": {
+          "a": {
+            "$ref": "#/$defs/pattern"
+          }
+        },
+        "type": "object"
+      },
+      "name": "definition_names_that_are_keywords",
+      "projected": {
+        "$defs": {
+          "maxItems": {
+            "type": "array"
+          },
+          "pattern": {
+            "type": "string"
+          }
+        },
+        "definitions": {
+          "minimum": {
+            "type": "integer"
+          }
+        },
+        "properties": {
+          "a": {
+            "$ref": "#/$defs/pattern"
+          }
+        },
+        "type": "object"
+      }
+    },
+    {
+      "declared": {
+        "$id": "urn:pfp:answer:x",
+        "items": {
+          "format": "date",
+          "minLength": 1,
+          "type": "string"
+        },
+        "maxItems": 9,
+        "minItems": 5,
+        "type": "array",
+        "uniqueItems": true
+      },
+      "name": "dropped_keywords",
+      "projected": {
+        "items": {
+          "format": "date",
+          "type": "string"
+        },
+        "type": "array"
+      }
+    },
+    {
+      "declared": {
+        "items": [
+          {
+            "multipleOf": 2,
+            "type": "number"
+          },
+          {
+            "format": "uri",
+            "type": "string"
+          }
+        ],
+        "minItems": 1,
+        "type": "array"
+      },
+      "name": "kept_min_items",
+      "projected": {
+        "items": [
+          {
+            "type": "number"
+          },
+          {
+            "format": "uri",
+            "type": "string"
+          }
+        ],
+        "minItems": 1,
+        "type": "array"
+      }
+    },
+    {
+      "declared": {
+        "anyOf": [
+          {
+            "properties": {
+              "exclusiveMinimum": {
+                "exclusiveMinimum": 0,
+                "type": "number"
+              }
+            },
+            "type": "object"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "name": "nested_combinators",
+      "projected": {
+        "anyOf": [
+          {
+            "properties": {
+              "exclusiveMinimum": {
+                "type": "number"
+              }
+            },
+            "type": "object"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      }
+    },
+    {
+      "declared": {
+        "const": {
+          "$id": "a data field",
+          "format": {
+            "nested": "data"
+          },
+          "minimum": 7,
+          "pattern": "literal"
+        },
+        "default": {
+          "$id": "a data field",
+          "format": {
+            "nested": "data"
+          },
+          "minimum": 7,
+          "pattern": "literal"
+        },
+        "enum": [
+          {
+            "$id": "a data field",
+            "format": {
+              "nested": "data"
+            },
+            "minimum": 7,
+            "pattern": "literal"
+          }
+        ],
+        "examples": [
+          {
+            "$id": "a data field",
+            "format": {
+              "nested": "data"
+            },
+            "minimum": 7,
+            "pattern": "literal"
+          }
+        ],
+        "properties": {
+          "payload": {
+            "minimum": 0,
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      },
+      "name": "literal_values_are_data",
+      "projected": {
+        "const": {
+          "$id": "a data field",
+          "format": {
+            "nested": "data"
+          },
+          "minimum": 7,
+          "pattern": "literal"
+        },
+        "default": {
+          "$id": "a data field",
+          "format": {
+            "nested": "data"
+          },
+          "minimum": 7,
+          "pattern": "literal"
+        },
+        "enum": [
+          {
+            "$id": "a data field",
+            "format": {
+              "nested": "data"
+            },
+            "minimum": 7,
+            "pattern": "literal"
+          }
+        ],
+        "examples": [
+          {
+            "$id": "a data field",
+            "format": {
+              "nested": "data"
+            },
+            "minimum": 7,
+            "pattern": "literal"
+          }
+        ],
+        "properties": {
+          "payload": {
+            "type": "integer"
+          }
+        },
+        "type": "object"
+      }
+    },
+    {
+      "declared": {
+        "dependencies": {
+          "minimum": {
+            "minimum": 1,
+            "type": "integer"
+          }
+        },
+        "dependentSchemas": {
+          "minimum": {
+            "minimum": 1,
+            "type": "integer"
+          }
+        },
+        "patternProperties": {
+          "minimum": {
+            "minimum": 1,
+            "type": "integer"
+          }
+        }
+      },
+      "name": "additional_schema_map_names",
+      "projected": {
+        "dependencies": {
+          "minimum": {
+            "type": "integer"
+          }
+        },
+        "dependentSchemas": {
+          "minimum": {
+            "type": "integer"
+          }
+        },
+        "patternProperties": {
+          "minimum": {
+            "type": "integer"
+          }
+        }
+      }
+    }
+  ],
+  "source": "omega_engine_woland.infrastructure.providers.anthropic_messages.provider_output_schema"
+}

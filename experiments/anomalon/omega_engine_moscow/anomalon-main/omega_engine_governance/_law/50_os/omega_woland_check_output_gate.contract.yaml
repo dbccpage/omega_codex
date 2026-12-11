@@ -1,0 +1,40 @@
+schema_version: omega.contract.v1
+contract_id: urn:omega:rust:omega_woland:check_output_gate:v1.0.0
+title: 'Typed check output: a declared contract over the verifier''s stdout receipt.
+  AuthorityEffect: None.'
+kind: rust_file_contract
+status: active
+crate: omega_woland
+file: crates_rs/omega_woland/src/check_output_gate.rs
+module: check_output_gate
+authority_effect: none
+evidence_ceiling: LocalReplay
+rust_binding:
+  crate: omega_woland
+  module: check_output_gate
+  file: crates_rs/omega_woland/src/check_output_gate.rs
+symbols:
+- Contract
+- Evaluation
+- GateReceipt
+- GateRefusal
+- Requirement
+- RequirementResult
+- Rule
+- ValueKind
+- VerifierRecord
+- decide
+- evaluate
+- exit_status
+- parse_contract
+- sha256_hex
+owns:
+- check_output_contract_v1
+- check_output_gate_receipt_v1
+relationships:
+  extends:
+  - urn:omega:governance:base_contract:v1.0.0
+does_not_own:
+- authority_promotion
+- unscoped_claims
+- mathematical_acceptance

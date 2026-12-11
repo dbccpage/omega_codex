@@ -1,0 +1,67 @@
+{
+  "schema": "omega.direct-cargo-boundary.migration.v1",
+  "authority_effect": "None",
+  "source_commit_before_changes": "3101042d666165894e52eca078833256428a84b9",
+  "scope": "omega_functional direct Cargo package dependencies only",
+  "implementation": "omega_engine/crates_rs/omega_functional/tests/dependency_boundary.rs",
+  "file_contract": "omega_engine_governance/contracts/contracts_omega_engine_crates/functional/dependency_boundary_tests.contract.yaml",
+  "historical_policy": "omega_engine/crates_rs/omega_contracts/src/contract_canonical_definitions/math/functional_layer_boundary.contract.yaml",
+  "forbidden_packages": [
+    "omega_solvers",
+    "omega_engines",
+    "omega_pipelines",
+    "omega_id_run",
+    "omega_lifts",
+    "omega_certifiers"
+  ],
+  "moved_tests": [
+    {
+      "from": "omega_engine/crates_rs/omega_functional/src/lib.rs",
+      "test": "functional_layer_boundary_tests::rejects_forbidden_solver_engine_pipeline_dependencies",
+      "to": [
+        "dependency_boundary::actual_functional_manifest_has_only_allowed_direct_packages",
+        "dependency_boundary::each_forbidden_package_is_rejected_even_through_an_inline_alias"
+      ],
+      "reason": "Replace a duplicate lexical scan; marker size is not behavioral evidence."
+    },
+    {
+      "from": "omega_engine/crates_rs/omega_functional/tests/functional_boundary.rs",
+      "test": "functional_boundary::functional_crate_has_no_solver_or_runtime_dependencies",
+      "to": [
+        "dependency_boundary::actual_functional_manifest_has_only_allowed_direct_packages",
+        "dependency_boundary::table_form_renames_cannot_hide_a_forbidden_package",
+        "dependency_boundary::inactive_target_build_dev_and_optional_declarations_are_still_checked",
+        "dependency_boundary::workspace_inheritance_is_resolved_to_the_actual_forbidden_package"
+      ],
+      "reason": "Resolve actual Cargo package identities in all direct declaration forms."
+    },
+    {
+      "from": "omega_engine/crates_rs/omega_functional/tests/functional_boundary.rs",
+      "test": "functional_boundary::functional_boundary_contract_names_the_same_forbidden_dependencies",
+      "to": [
+        "dependency_boundary::native_denylist_exactly_matches_the_existing_boundary_contract"
+      ],
+      "reason": "Move existing law parity with the gate and require exact, duplicate-free parity."
+    }
+  ],
+  "fixture_execution": "Cargo metadata and offline local-path lockfile generation only. Empty fixture sources are never compiled or executed.",
+  "source_count_delta": {
+    "rust_files": 1,
+    "removed_test_nodes": 3,
+    "new_test_nodes": 10
+  },
+  "retirement": "No legacy implementation or unrelated file was deleted. Inert lib composition retains a file binding; its source no longer claims to implement a Cargo gate.",
+  "open_obligations": [
+    "transitive Cargo dependency validation",
+    "robust complete source import graph enforcement",
+    "runtime actor licensing at real decision points",
+    "all remaining M1-M5 acceptance obligations"
+  ],
+  "nonclaims": [
+    "arbitrary source sandboxing",
+    "Linux portability from parsing inactive target declarations",
+    "authentication of untrusted Cargo tooling",
+    "mathematical or actor authority",
+    "whole native workload integration"
+  ]
+}

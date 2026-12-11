@@ -1,0 +1,58 @@
+{
+  "native": {
+    "passed": 146,
+    "failed_results": 0,
+    "binary_sha256": "659e96a539c23509ccbb380b1f1148b72e726065948fbfce759b9377fd68f316",
+    "source_commit": "e9e2c5ca6d17b7559cfd7cab3904ddcd8718f436",
+    "build_inputs": 5663,
+    "unchanged_during_build": true,
+    "dirty_rust_patch": false
+  },
+  "python": {
+    "archived_cli_suites": "isolated copies; repeated cases are not independent model trials",
+    "latest_pytest_passed": true,
+    "maintained_case_inventory": {
+      "test_bench.py": 10,
+      "test_hard.py": 5
+    }
+  },
+  "frontend": {
+    "passed": 45,
+    "failed": 0,
+    "scope": "Existing Workbench tests; dependencies resolved from original checkout, no install; no browser/HTTP smoke in this round."
+  },
+  "republication": "PASS",
+  "legacy_release_checker": "REFUSED: baseline omega_engine_atlas missing; no release certification",
+  "old_capsules": {
+    "v4": "50c41af2ff4dc4e751903cdae81308195c899c81439918bfef17a2fb6fcee5f5",
+    "v5": "e28ab57d6e8df4b5348d2bd2bcea7bb112b3c92857ad38012082009867eb4d90",
+    "v6": "4083b0ab58b657b8b26fb223453c9abefd12d655096dfc733dba35285da64a41"
+  },
+  "scope": "Validation of compiled native snapshot and harness; not a certification of prompt quality, supplier reality, billing or deployment.",
+  "integrated_native": {
+    "source_commit": "2ab8f5379084bf8f82cd6eaa62982b538ccdfc33",
+    "binary_sha256": "d24f6a9f54d284c7d46f7c9789ad53c71ba6ab5eee30f0846ba2c1b3814cb777",
+    "build_inputs": 5666,
+    "unchanged_during_build": true,
+    "dirty_rust_patch": false,
+    "passed": 146,
+    "failed_results": 0
+  },
+  "integration_replay": {
+    "prepared_tasks": 60,
+    "producer_prompts_byte_identical": true,
+    "task_bindings_identical": true,
+    "rechecked_replies": 586,
+    "acceptance_verdicts_identical": true,
+    "full_reports_structurally_identical": true,
+    "binary_sha256": "d24f6a9f54d284c7d46f7c9789ad53c71ba6ab5eee30f0846ba2c1b3814cb777",
+    "scope": "Offline integration replay after merging current main; no provider calls or replacement outcomes."
+  },
+  "distribution": {
+    "complete_capsules": 8,
+    "partial_archives": 2,
+    "zero_call_archives": 1,
+    "tests_passed": 2,
+    "scope": "ZIP digest/member checks plus isolated extraction and frozen-code replay; expanded copies retained locally."
+  }
+}

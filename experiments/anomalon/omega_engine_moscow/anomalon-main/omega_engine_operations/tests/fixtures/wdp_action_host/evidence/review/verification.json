@@ -1,0 +1,46 @@
+{
+  "commands": [
+    {
+      "command": [
+        "cargo",
+        "test",
+        "--manifest-path",
+        "omega_engine/crates_rs/omega_wdp/action_host/Cargo.toml",
+        "--locked",
+        "--offline"
+      ],
+      "exit_code": 0,
+      "output": "rust-tests.txt"
+    },
+    {
+      "command": [
+        ".venv\\Scripts\\python.exe",
+        "-B",
+        "-m",
+        "pytest",
+        "omega_engine_cognitive_operations/tests/test_action_observation_native.py",
+        "omega_engine_applications/tests/test_p4_adapter.py",
+        "omega_engine_applications/tests/test_wave2_runtime_bindings.py",
+        "-q",
+        "-o",
+        "addopts=",
+        "-p",
+        "no:cacheprovider"
+      ],
+      "exit_code": 0,
+      "output": "caller-and-legacy-tests.txt"
+    }
+  ],
+  "sha256": {
+    "omega_engine/crates_rs/omega_wdp/src/action_observation.rs": "4eed0c3c962706d4771914c65450e4ab5f89434a61f8699a743831ddbdf0378f",
+    "omega_engine/crates_rs/omega_wdp/action_host/src/main.rs": "a241e4945e2423a422c45b34ac889fac455d316844e652006e9c97b86e7ebfe3",
+    "omega_engine/crates_rs/omega_wdp/action_host/Cargo.toml": "f9f705b11aadeacaa9af3a6ded3b58db4b3da9bb31ac95c4ae4e34858c1df57b",
+    "omega_engine/crates_rs/omega_wdp/action_host/Cargo.lock": "95f31b58e58ee80eb8453e00799930a48d3d7bae8f40e361ea82c9c996ad2a0f",
+    "omega_engine_applications/wdp_products/p4_observation_budget/action_native.py": "902bba435e61eaa99f2548dc03df320a5216c7f7e0e9670c20a2fee833011b16",
+    "omega_engine_applications/wdp_products/p4_observation_budget/adapter.py": "e85bea1aaceef0f9c6709b0a594f82123c3939bf3fcbd61d41ee3bd91154d292",
+    "omega_engine_cognitive_operations/infrastructure/wdp_observation_budget_adapter.py": "b220ec39282448b04211d8f55d64635422b439330e056e86da26b701cf1556b4",
+    "omega_engine_cognitive_operations/use_cases/observation_budget_planner.py": "855802a50327d5da8fede43a8a9514c499dffb45d6b82a0751cf438e4fb3128a",
+    "omega_engine_cognitive_operations/tests/test_action_observation_native.py": "0be8a6b2abf0b731b3c51eb1e2cd713ebb6c822cb2ce88f7346ffa53817fc38a"
+  },
+  "scope": "focused owner, real caller and legacy P4 paths; not full-engine CI"
+}
