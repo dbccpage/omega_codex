@@ -2,18 +2,24 @@
 
 **AuthorityEffect:** None.
 
-All Core Lean 4 (`v4.33.0`, zero Mathlib) and Mathlib (`v4.36.0`) Majorana modules have been consolidated into [fm/lean/Sciences/Physics/Quantum/Majorana/](../../../../fm/lean/Sciences/Physics/Quantum/Majorana/):
+The estate library to edit is [fm/lean/Sciences/Physics/Quantum/Majorana/](../../../../../fm/lean/Sciences/Physics/Quantum/Majorana/) (`MajoranaQuantum`, Lean `v4.33.0`, zero Mathlib in `fm/lean/lakefile.toml`). This directory keeps byte copies of those Core modules, the Ising and Kitaev imports, `Majorana/Recovery.lean`, the contract modules, and a Mathlib companion under `mathlib/`. Edit the estate library, then refresh the copies. From this directory:
+
+```powershell
+lake build MajoranaPaper
+```
+
+The estate modules are:
 
 - **Lake library (`MajoranaQuantum`, `srcDir = "Sciences/Physics/Quantum"` in `fm/lean/lakefile.toml`):**
-  - `Majorana.Core` ([Core.lean](../../../../fm/lean/Sciences/Physics/Quantum/Majorana/Core.lean))
-  - `Majorana.GinAndKitaev` ([GinAndKitaev.lean](../../../../fm/lean/Sciences/Physics/Quantum/Majorana/GinAndKitaev.lean))
-  - `Majorana.ReadoutControls` ([ReadoutControls.lean](../../../../fm/lean/Sciences/Physics/Quantum/Majorana/ReadoutControls.lean))
-  - `Majorana.ReadoutObstructions` ([ReadoutObstructions.lean](../../../../fm/lean/Sciences/Physics/Quantum/Majorana/ReadoutObstructions.lean))
-  - `Majorana.TorusDistance` ([TorusDistance.lean](../../../../fm/lean/Sciences/Physics/Quantum/Majorana/TorusDistance.lean))
-  - `Majorana.ExactWitnesses` ([ExactWitnesses.lean](../../../../fm/lean/Sciences/Physics/Quantum/Majorana/ExactWitnesses.lean))
+  - `Majorana.Core` ([Core.lean](../../../../../fm/lean/Sciences/Physics/Quantum/Majorana/Core.lean))
+  - `Majorana.GinAndKitaev` ([GinAndKitaev.lean](../../../../../fm/lean/Sciences/Physics/Quantum/Majorana/GinAndKitaev.lean))
+  - `Majorana.ReadoutControls` ([ReadoutControls.lean](../../../../../fm/lean/Sciences/Physics/Quantum/Majorana/ReadoutControls.lean))
+  - `Majorana.ReadoutObstructions` ([ReadoutObstructions.lean](../../../../../fm/lean/Sciences/Physics/Quantum/Majorana/ReadoutObstructions.lean))
+  - `Majorana.TorusDistance` ([TorusDistance.lean](../../../../../fm/lean/Sciences/Physics/Quantum/Majorana/TorusDistance.lean))
+  - `Majorana.ExactWitnesses` ([ExactWitnesses.lean](../../../../../fm/lean/Sciences/Physics/Quantum/Majorana/ExactWitnesses.lean))
 - **Mathlib v4.36.0 companion modules:**
-  - [EvaluatorControls.lean](../../../../fm/lean/Sciences/Physics/Quantum/Majorana/EvaluatorControls.lean)
-  - [TetronHomology.lean](../../../../fm/lean/Sciences/Physics/Quantum/Majorana/TetronHomology.lean)
+  - [EvaluatorControls.lean](../../../../../fm/lean/Sciences/Physics/Quantum/Majorana/EvaluatorControls.lean)
+  - [TetronHomology.lean](../../../../../fm/lean/Sciences/Physics/Quantum/Majorana/TetronHomology.lean)
 
 Verify the Core library from `fm/lean` with:
 

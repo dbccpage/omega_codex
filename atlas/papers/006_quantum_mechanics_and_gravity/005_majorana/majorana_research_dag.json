@@ -209,7 +209,7 @@
         "MAJ-10"
       ],
       "evidence_paths": [
-        "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/finite_readout_program.md",
+        "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/README.md",
         "fm/lean/Sciences/Physics/Quantum/Majorana/TetronHomology.lean"
       ]
     },
@@ -227,7 +227,7 @@
         "MAJ-12"
       ],
       "evidence_paths": [
-        "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/finite_readout_program.md",
+        "atlas/papers/006_quantum_mechanics_and_gravity/005_majorana/README.md",
         "code/rust/sciences/physics/quantum_physics/majorana/dual_observer.rs"
       ]
     },

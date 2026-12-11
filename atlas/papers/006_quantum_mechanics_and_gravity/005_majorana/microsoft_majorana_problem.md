@@ -32,7 +32,6 @@ status: "DRAFT"
 authority_effect: "None"
 mechanization: "CODE_DEMO (omega_majorana surface_grid_2x2_* + GF2 classifier); Lean majorana_parity/ OPEN"
 claim_ledger: "qm_212_microsoft_majorana_problem_claim_ledger.md"
-change_log: "qm_212_microsoft_majorana_problem_change_log.md"
 provenance: "Archive rewrite of research_notes_000/.archive/023 - Majorana Topological QC/v003/majorana_topological_qc_v003.md under 003 honesty fences"
 
 ---
