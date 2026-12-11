@@ -46,8 +46,10 @@ These modules restate finite cores from
 `atlas/papers/003_projection_obstruction/010_projection_obstruction` and
 `atlas/papers/003_projection_obstruction/020_coordinate_wise_additivity`.
 They use the existing obstruction, report, and three-edge cycle vocabulary.
-Absolute values are stated on `Int` and `Rat`. The completion `ℝ`, Banach
-manifolds, and operator algebras are outside the Init-only target.
+Absolute values are stated on `Int` and `Rat`. The real `Fin k → ℝ` theorem
+already stands in `fm/lean/Math/Imported/CoordinateWiseAdditivity/Gs003CoordinateL1.lean`
+and imports Mathlib, so Aleph does not import it. The Init bridge is
+`fm/lean/Math/ProjectionObstruction/AlephBridge.lean`.
 
 | Module | Statement |
 | --- | --- |
