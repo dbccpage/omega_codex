@@ -79,10 +79,14 @@ import Aleph.«0.4.1.0.0.IntegerCochains»
 import Aleph.«0.4.1.0.1.ObjectiveGap»
 import Aleph.«0.4.1.1.0.CirculationBounds»
 import Aleph.«0.4.1.2.0.RelativeClocks»
+import Aleph.«0.4.1.3.0.CoordinateWiseGauge»
+import Aleph.«0.4.1.4.0.ReplicaAdditivity»
+import Aleph.«0.4.1.5.0.ProjectionVisibility»
 import Aleph.«0.4.2.0.0.FiniteGenesisExamples»
 import Aleph.«0.4.2.1.0.LicensedFrames»
 import Aleph.«0.4.2.1.1.FiniteLadderReadings»
 import Aleph.«0.4.2.2.0.CycleChecks»
+import Aleph.«0.4.2.3.0.SignedCutProducts»
 import Aleph.«0.4.3.0.0.PresentationTransport»
 import Aleph.«0.5.0.0.0.QubitReadout»
 import Aleph.«0.5.1.0.0.TorusReadoutCost»
@@ -167,4 +171,14 @@ The original section identifiers below point into the Cosmos DAG.
 | `Aleph.«0.4.0.0.0.CyclePeriod»` | `aleph:sec_18` edge difference `d0` and loop sum `period` |
 | `Aleph.«0.8.0.0.0.BilateralRecordChecker»` | `aleph:sec_19` checker of supplied record fields |
 | `Aleph.«0.9.0.0.0.AxiomReport»` | `aleph:sec_20` axiom report |
+
+The projection and coordinate modules restate finite cores from
+`atlas/papers/003_projection_obstruction/010_projection_obstruction` and
+`atlas/papers/003_projection_obstruction/020_coordinate_wise_additivity`.
+`Aleph.CoordinateWiseGauge.coord_nat_l1_weighted` is the positive-coordinate
+decomposition. `Aleph.ReplicaAdditivity.replica_sum` is the mask decomposition.
+`Aleph.ProjectionVisibility.defect_transfer` is the integer reverse-triangle step.
+`Aleph.SignedCutProducts.agreementBelowShortestChangedCycle` is the sign-product
+bookkeeping step. These statements do not include the real, Banach, or quantum
+theorems of those papers.
 -/
