@@ -158,6 +158,27 @@ theorem llrCheck_exact (rows : Rows) (cert : LLR) :
     rw [hcon, he]
     exact decide_eq_true rfl
 
+/-- A certificate paired with a caller-supplied input identity and the ordered
+source occurrences to which it applies. -/
+structure BoundLLR (InputId : Type) where
+  inputId : InputId
+  sources : List Nat
+  cert : LLR
+
+/-- Verify the supplied identity and exact source list before checking the LLR.
+The caller supplies the expected identity. -/
+def boundLLRCheck {InputId : Type} [DecidableEq InputId]
+    (expected : InputId) (rows : Rows) (bound : BoundLLR InputId) : Bool :=
+  decide (bound.inputId = expected ∧ bound.sources = domain rows) &&
+    llrCheck rows bound.cert
+
+theorem boundLLRCheck_exact {InputId : Type} [DecidableEq InputId]
+    (expected : InputId) (rows : Rows) (bound : BoundLLR InputId) :
+    boundLLRCheck expected rows bound = true ↔
+      bound.inputId = expected ∧ bound.sources = domain rows ∧
+      consistent rows = true ∧ bound.cert = llrOfRows rows := by
+  simp [boundLLRCheck, llrCheck_exact, and_assoc]
+
 theorem llrCheck_implies_check {rows : Rows} {cert : LLR}
     (h : llrCheck rows cert = true) : check rows cert.word = true := by
   unfold llrCheck at h

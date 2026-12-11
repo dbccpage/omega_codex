@@ -441,6 +441,64 @@ theorem restrict_then_restrict (vals ixs js : List Nat) :
   | some mid =>
     simp [restrictColumn, restrictCert, h, column_domain_read mid]
 
+/-- Lookup in a selected column is lookup through its occurrence indices. -/
+theorem selectOccs_getElem? {vals ixs mid : List Nat}
+    (h : selectOccs vals ixs = some mid) (j : Nat) :
+    mid[j]? = ixs[j]?.bind (fun i => vals[i]?) := by
+  induction ixs generalizing mid j with
+  | nil =>
+    simp [selectOccs] at h
+    subst mid
+    rfl
+  | cons i ixs ih =>
+    cases hi : vals[i]? with
+    | none => simp [selectOccs, hi] at h
+    | some v =>
+      cases ht : selectOccs vals ixs with
+      | none => simp [selectOccs, hi, ht] at h
+      | some tail =>
+        simp [selectOccs, hi, ht] at h
+        subst mid
+        cases j with
+        | zero => simpa using hi.symm
+        | succ j => simpa using ih ht j
+
+/-- After a successful first selection, the second selection can use the
+flattened indices in the original column. Invalid second indices fail in both routes. -/
+theorem selectOccs_flatten {vals ixs mid : List Nat}
+    (h : selectOccs vals ixs = some mid) (js : List Nat) :
+    selectOccs mid js = selectOccs ixs js >>= selectOccs vals := by
+  induction js with
+  | nil => rfl
+  | cons j js ih =>
+    have hj := selectOccs_getElem? h j
+    cases hij : ixs[j]? with
+    | none => simp [selectOccs, hij, hj]
+    | some i =>
+      cases hvi : vals[i]? with
+      | none =>
+        simp only [hij, Option.bind_some, hvi] at hj
+        cases hs : selectOccs ixs js <;> simp [selectOccs, hij, hj, hvi, hs]
+      | some v =>
+        simp only [hij, Option.bind_some, hvi] at hj
+        cases hs : selectOccs ixs js <;> simp [selectOccs, hij, hj, hvi, hs, ih]
+
+/-- Compose restrictions by selecting the second indices from the first list
+before renormalizing the original column once. Both stages retain failure
+on out-of-bounds indices, even when the second index list is empty. -/
+theorem restrict_flatten (vals ixs js : List Nat) :
+    (restrictColumn vals ixs >>= fun cert => restrictCert cert js) =
+      (selectOccs vals ixs >>= fun _ =>
+        selectOccs ixs js >>= restrictColumn vals) := by
+  rw [restrict_then_restrict]
+  cases h : selectOccs vals ixs with
+  | none => rfl
+  | some mid =>
+    change restrictColumn mid js = selectOccs ixs js >>= restrictColumn vals
+    unfold restrictColumn
+    rw [selectOccs_flatten h js]
+    cases selectOccs ixs js <;> rfl
+
 def incrementalNormalize (u v : List Nat) : LLR :=
   normalizeColumn (u ++ v)
 
