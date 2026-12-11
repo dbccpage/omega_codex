@@ -1,0 +1,516 @@
+{
+  "receipt_version": 1,
+  "authority_effect": "None",
+  "authenticity_note": "This receipt binds recorded bytes and a process exit. It does not prove the theorems, and it does not authenticate itself.",
+  "chronology": "Lean sources and harness scripts were committed as e6bb1a478c80149bf70828b53e20d35c4252b89e before this run. This receipt is written afterward. It does not contain the hash of the commit that adds the receipt.",
+  "tested_source_commit": "e6bb1a478c80149bf70828b53e20d35c4252b89e",
+  "base_commit": "1f954edb02650b6f3dc7de635d4c55ef083ed291",
+  "source_manifest": [
+    {
+      "path": "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean",
+      "git_blob": "60d689e7b9e9f2b2f0de6494200d773f76e5a766",
+      "sha256": "0f2b6d249fa9d8dbf620efb7d4611817928519608680c83c13b6c54664c20b89"
+    },
+    {
+      "path": "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean",
+      "git_blob": "682294ff22b72e7afed7ba940e9b1a9f7d544013",
+      "sha256": "bbffe3f4ad0fe583a3cd4dd205f461847e6cdcf8053da6a817d9b332aa1f3a5f"
+    },
+    {
+      "path": "fm/lean/Aleph/0.8.1.0.4.LastLiteralReportReadout.lean",
+      "git_blob": "1a8a274f43818c6414d85c05e69191c8d1b92854",
+      "sha256": "9a7f5e18609b6c023a6c31ed39cf52f8c94aaed153b4aaa4e9b7f49af7077921"
+    },
+    {
+      "path": "experiments/anomalon/aleph_llr/reference_sweep.py",
+      "git_blob": "0fcfba413bddb998d8e3f0f3ac025c363065d6df",
+      "sha256": "98b4ff8820c605fcbdc92097663f471429c387508902e44af5d667563516bfc4"
+    },
+    {
+      "path": "experiments/anomalon/aleph_llr/import_audit.py",
+      "git_blob": "f4a0a0b0b103d9b72ffa64356c570d8b958ed808",
+      "sha256": "25b94e7901f528a0866d7977db03b96049e97706cfe95c608d0f7f5cde4a86a9"
+    }
+  ],
+  "required_source_is_tracked_and_matches_manifest": true,
+  "worktree_blobs_matched_tested_commit_after_run": true,
+  "owning_package": "omega_codex",
+  "working_directory": "C:\\Users\\a343o\\.grok\\worktrees\\repos-omega-codex-1\\grokaleph2",
+  "lean_version": "4.33.0",
+  "lean_commit": "d8b18978322de05a8f3dba51ef03cf5461676c17",
+  "lake_version": "5.0.0-src+d8b1897",
+  "lean_toolchain_file": "fm/lean/lean-toolchain",
+  "lean_toolchain_text": "leanprover/lean4:v4.33.0",
+  "lean_toolchain_sha256": "302cd63c54178885b89e669f33b38f12f4dd7ae7e5cac537b3203e3768d8fb2b",
+  "lake_manifest": "lake-manifest.json",
+  "lake_manifest_git_blob": "06e59a9dcb7fae2cc873e31aba54ffbcbd97a60d",
+  "lake_manifest_sha256": "5d756095a6182b36249389628859e715ec266a935bd9047d5d755ac90cb6761a",
+  "exact_argv": [
+    "lake",
+    "build",
+    "Aleph.\u00ab0.8.1.0.4.LastLiteralReportReadout\u00bb"
+  ],
+  "rebuild": "Deleted olean, ilean, trace, and ir products for the three LLR modules, then built. The log records Built for those three modules. Dependencies were Replayed from the existing .lake cache. Unrelated dirty lakefiles were stashed and were not in the tree during the build.",
+  "started_at": "2026-12-11T10:57:48.5789142-05:00",
+  "completed_at": "2026-12-11T10:57:58.3026360-05:00",
+  "exit_status": 0,
+  "stdout_path": "experiments/anomalon/aleph_llr/evidence/lake-build.log",
+  "stderr_path": "experiments/anomalon/aleph_llr/evidence/lake-build.log",
+  "stderr_note": "PowerShell redirection merged stdout and stderr into one log.",
+  "log_hashes": {
+    "experiments/anomalon/aleph_llr/evidence/lake-build.log": "12f1555ab743438e46d4c59d1d2e0b6f452a30714d13c1bc43b36b6e4026c387",
+    "experiments/anomalon/aleph_llr/evidence/reference-sweep.log": "b9935328234086b77bd3f7a6648d636be882c1f1e33b9b64a1b9b60bc474affd",
+    "experiments/anomalon/aleph_llr/evidence/import-audit.log": "6d34c21fcee506372dd5048319d9f051ba7ebd57d74d350ccd54d15a6364511c"
+  },
+  "inspected_types": [
+    "Aleph.FiniteReport.IR.LLR",
+    "Aleph.FiniteReport.IR.Rows",
+    "decode : List Nat \u2192 List Nat \u2192 Option (List Nat)"
+  ],
+  "axioms_by_declaration": [
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:llr_classifies_pointwise",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:llr_idempotent",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:llrCheck_implies_check",
+      "axioms": []
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:replay_seven_nine_seven",
+      "axioms": []
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:holdout_duplicate_rejected",
+      "axioms": []
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:holdout_shared_kernel_blocks_succ",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:word_at",
+      "axioms": [
+        "propext"
+      ]
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:decode_llrOfPresentation",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:domain_map_read",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:llr_decode_rows",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:accepted_dict_distinct",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:accepted_slots_used",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:normalization_does_not_validate_conflict",
+      "axioms": []
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:column_consistent",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:column_domain_read",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:restrict_agrees",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:restrict_identity",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:observed_image_injective",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.4.LastLiteralReportReadout.lean:ir_factorsOn_compression",
+      "axioms": []
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.4.LastLiteralReportReadout.lean:ir_factorsOn_relative",
+      "axioms": []
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.4.LastLiteralReportReadout.lean:accepted_llr_obstruction_iff",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.4.LastLiteralReportReadout.lean:accepted_llr_factors_iff",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.4.LastLiteralReportReadout.lean:accepted_llr_readout_iff",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.4.LastLiteralReportReadout.lean:accepted_llr_adequate_iff",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.4.LastLiteralReportReadout.lean:accepted_llr_row_obstruction_iff",
+      "axioms": [
+        "propext",
+        "Quot.sound"
+      ]
+    },
+    {
+      "declaration": "fm/lean/Aleph/0.8.1.0.4.LastLiteralReportReadout.lean:empty_decode_is_not_total_empty_decoder",
+      "axioms": [
+        "propext"
+      ]
+    }
+  ],
+  "census_coverage": {
+    "declarations_in_three_modules": 100,
+    "declarations_with_print_axioms": 26,
+    "declarations_pending_axiom_print": [
+      "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:FactorsOn",
+      "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:LLR",
+      "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:payload",
+      "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:dictOfClasses",
+      "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:llrOfPresentation",
+      "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:llrOfRows",
+      "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:llrCheck",
+      "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:posOf_get",
+      "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:dict_read",
+      "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:dict_length",
+      "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:llr_bounded",
+      "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:reembed",
+      "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:reembed_on",
+      "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:nat_bbq_self",
+      "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:list_beq_self",
+      "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:llrCheck_exact",
+      "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:llr_reconstructs_row",
+      "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:zeroStatus",
+      "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean:zeroStatus_on_unit_interval",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:decode",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:decode_eq_of_gets",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:labels_length",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:word_get?",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:domain_length",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:llrCheck_iff_canonical",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:accepted_word_length",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:accepted_label_bounded",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:dedup_nodup",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:posOf_getElem",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:class_singleton",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:payload_singleton",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:map_payload_nodup",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:dict_nodup",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:class_index_in_word",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:accepted_unique",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:rows797",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:reject_other_numbering",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:reject_swapped_literals",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:reject_padding",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:reject_gap_class",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:reject_out_of_range",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:reject_truncated_word",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:reject_extra_occurrence",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:empty_certificate",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:missing_entry_does_not_default",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:consistent_duplicate_accepted",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:same_column_different_sources",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:agreeExceptTwo",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:outside_enumeration_is_invisible",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:columnRows",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:lookup_shift",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:normalizeColumn",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:selectOccs",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:restrictColumn",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:restrictCert",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:column_lookup",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:column_mem_bound",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:column_values",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:select_shift",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:select_range",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:restrict_then_restrict",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:incrementalNormalize",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:incremental_is_batch",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:restrict_797",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:append_renumbers",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:reversal_renumbers",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:injective_literal_example",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:merge_renormalizes",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:row_order_changes_classes",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:map_singleton",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:sigs_mapped",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:memB_map_inj",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:dedup_map_inj",
+      "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean:map_payload_of_singletons"
+    ],
+    "log_contains_sorryAx": false,
+    "log_contains_Classical_choice": false,
+    "policy": "propext and Quot.sound are the recorded axioms on the printed theorems that use them. Empty axiom lists are claimed only for the printed declarations whose log line says they depend on no axioms."
+  },
+  "alias_note": "llrCheck_iff_canonical is defined as llrCheck_exact. It is not a second proof.",
+  "incremental_note": "incrementalNormalize u v is normalizeColumn (u ++ v). incremental_is_batch is rfl. This is batch append, not an incremental algorithm.",
+  "restriction_note": "restrict_then_restrict chains decode, select, and normalize. Flattened occurrence-index composition is open.",
+  "oracle_script": "experiments/anomalon/aleph_llr/reference_sweep.py",
+  "oracle_script_git_blob": "0fcfba413bddb998d8e3f0f3ac025c363065d6df",
+  "oracle_script_sha256": "98b4ff8820c605fcbdc92097663f471429c387508902e44af5d667563516bfc4",
+  "oracle_command": [
+    "python",
+    "experiments/anomalon/aleph_llr/reference_sweep.py"
+  ],
+  "actual_implementation_exercised": false,
+  "oracle_mode": "reference-only",
+  "input_counts": {
+    "inputs": 7381,
+    "consistent": 1765,
+    "conflicting": 5616,
+    "by_length": {
+      "0": {
+        "inputs": 1,
+        "consistent": 1,
+        "conflicting": 0
+      },
+      "1": {
+        "inputs": 9,
+        "consistent": 9,
+        "conflicting": 0
+      },
+      "2": {
+        "inputs": 81,
+        "consistent": 63,
+        "conflicting": 18
+      },
+      "3": {
+        "inputs": 729,
+        "consistent": 333,
+        "conflicting": 396
+      },
+      "4": {
+        "inputs": 6561,
+        "consistent": 1359,
+        "conflicting": 5202
+      }
+    }
+  },
+  "assertions_by_property": {
+    "length": {
+      "passed": 1765,
+      "failed": 0
+    },
+    "decode": {
+      "passed": 1765,
+      "failed": 0
+    },
+    "distinct": {
+      "passed": 1765,
+      "failed": 0
+    },
+    "bounds": {
+      "passed": 1765,
+      "failed": 0
+    },
+    "slots": {
+      "passed": 1765,
+      "failed": 0
+    },
+    "references_agree": {
+      "passed": 1765,
+      "failed": 0
+    },
+    "example_cases": {
+      "count": 7,
+      "failed": 0
+    },
+    "candidate_certificate_mutations": {
+      "count": 7,
+      "distinct_from_reference": 7,
+      "equal_to_reference": 0,
+      "meaning": "These are candidate certificates, not mutations of the Lean checker."
+    }
+  },
+  "failures": [],
+  "skipped_cases": {
+    "reconstruction_on_conflicting_rows": 5616,
+    "checker_implementation_mutations": "not run; counted as 7 skipped slots in the sweep log, left for Codex"
+  },
+  "import_entry_point": "fm/lean/Aleph/0.8.1.0.4.LastLiteralReportReadout.lean",
+  "import_command": [
+    "python",
+    "experiments/anomalon/aleph_llr/import_audit.py"
+  ],
+  "resolver_configuration": "path suffix; guillemet name is one component; prefer fm/lean then shorter path; explicit import lines only",
+  "import_scope_note": "This is the closure of the readout entry point, not every Aleph file. A path under fm/lean/Math is not a Mathlib import.",
+  "resolved_paths_and_hashes": [
+    {
+      "path": "fm/lean/Aleph/0.8.1.0.4.LastLiteralReportReadout.lean",
+      "sha256": "9a7f5e18609b6c023a6c31ed39cf52f8c94aaed153b4aaa4e9b7f49af7077921"
+    },
+    {
+      "path": "fm/lean/Aleph/0.8.1.0.3.LastLiteralReportLaws.lean",
+      "sha256": "bbffe3f4ad0fe583a3cd4dd205f461847e6cdcf8053da6a817d9b332aa1f3a5f"
+    },
+    {
+      "path": "fm/lean/Aleph/0.8.1.0.1.FiniteReportReadouts.lean",
+      "sha256": "43a77a06571d69943259ebace898c57b444cf7da14fac23f0b767919cf56b7c0"
+    },
+    {
+      "path": "fm/lean/Aleph/0.4.4.0.17.Compression.lean",
+      "sha256": "45dc68e3c1be168226c91b9442183cafd7abd4be99bd3210988b342330263755"
+    },
+    {
+      "path": "fm/lean/Aleph/0.8.1.0.2.LastLiteralReport.lean",
+      "sha256": "0f2b6d249fa9d8dbf620efb7d4611817928519608680c83c13b6c54664c20b89"
+    },
+    {
+      "path": "fm/lean/Aleph/0.8.1.0.0.FiniteReportIR.lean",
+      "sha256": "934ee000988e3769ddf8d4c0dc2e9497ba6bba93f9b5a7fbdd4a2811676ca0a3"
+    },
+    {
+      "path": "fm/lean/Aleph/0.0.0.0.3.Obstruction.lean",
+      "sha256": "276c44c77b782973f23166c9373fef3d76c535fd90807eeb79f75d3473218104"
+    },
+    {
+      "path": "fm/lean/Math/InformationTheory/RelativeCompression.lean",
+      "sha256": "f2c391ec3964a94b63d2badca744af59df65bbcfed2ec77efb29271ca7735685"
+    },
+    {
+      "path": "fm/lean/Aleph/0.0.2.3.1.PrimitiveCore.lean",
+      "sha256": "1d4adf9d11aacac1070735f2cce246340791fa48f2e5883e9835038cc854abec"
+    },
+    {
+      "path": "fm/lean/Aleph/0.2.2.0.1.FiniteReportNormalForm.lean",
+      "sha256": "a3f25de62602e3032fd868d00e6c300e2f37f8673f03b3e8d5cd58509b6f37d0"
+    },
+    {
+      "path": "fm/lean/Aleph/0.0.0.0.2.Reports.lean",
+      "sha256": "f7758acc637a651225690575617b5d30ef0f901a035c451ca69c87a930ffd04c"
+    },
+    {
+      "path": "fm/lean/Aleph/0.2.2.0.0.ObserverResolution.lean",
+      "sha256": "3a5e6ad232d74e098157632ac250dfaf0ce8d6b77f14ffe33e81261a80e53c35"
+    },
+    {
+      "path": "fm/lean/Aleph/0.2.4.0.6.Observation.lean",
+      "sha256": "8befdb23cf11757da4b5948b1b6e50562a3a61ed9e510075120c4fedd7340936"
+    },
+    {
+      "path": "fm/lean/Aleph/1.2.0.0.43.RetentionAndRefusal.lean",
+      "sha256": "efe46e27d64ee5c8f5188e96baad7babcc9b43a349a25d9e59704b88b77a0068"
+    },
+    {
+      "path": "fm/lean/Aleph/0.0.2.3.0.PrimDiff.lean",
+      "sha256": "aedc66f491e78f76061052397e1fd3323aa39e5f7b0913d4fed01bdbfdcd3129"
+    },
+    {
+      "path": "fm/lean/Aleph/0.0.0.0.1.Relation.lean",
+      "sha256": "fc3c515070efda4459440ef450878f7ae1733b37c5a2692fe6f1430b3e184967"
+    },
+    {
+      "path": "fm/lean/Aleph/0.0.2.1.1.ZeroEquivalence.lean",
+      "sha256": "43e283dc07d1a8d03934305d0a1f241b3b4f8e7db8f7a72c1dd5da5b33dc2acb"
+    },
+    {
+      "path": "fm/lean/Aleph/1.2.0.0.47.TorsorAndOperations.lean",
+      "sha256": "6086418ab5dc83518ca96ab194f5c16e088fde095fdbfbb1c18839e95ea8aa01"
+    },
+    {
+      "path": "fm/lean/Aleph/0.0.0.0.0.Mark.lean",
+      "sha256": "ff5a80f3c7661f23b8888a70447eaf69566ca13f51824971faaf97f15a126097"
+    },
+    {
+      "path": "fm/lean/Aleph/0.0.2.1.0.PrimitiveDifference.lean",
+      "sha256": "ccb04159351e1bf5debcd6d94ce21303bce6288abcbceec1f30ece029acfd4b3"
+    },
+    {
+      "path": "fm/lean/Aleph/1.2.0.0.34.MirrorNonIdentification.lean",
+      "sha256": "084268d7f396a1da95611f67626b4a4a0e7160a1a600fa172fe04fa9b58edb26"
+    },
+    {
+      "path": "fm/lean/Aleph/0.0.1.1.0.BooleanDifference.lean",
+      "sha256": "ad1d943bd92c070b7b77928837f59d40b24e94ad64d8e1981524c49f382cef4b"
+    },
+    {
+      "path": "fm/lean/Aleph/0.2.1.0.0.Collision.lean",
+      "sha256": "d98f7bcf6c625217fe93b1d5ee9bb61febf9a86225b0c677ce94b73bb3d38436"
+    }
+  ],
+  "import_result": {
+    "files": 23,
+    "mathlib_hits": 0,
+    "ambiguous": 0,
+    "missing": 0
+  },
+  "superseded_run_ids": [
+    {
+      "id": "llr-laws2",
+      "path": "experiments/anomalon/aleph_llr/evidence/superseded/llr-laws2-contains-sorryAx.log",
+      "reason": "Earlier failed elaboration of an intermediate Laws file. Contains sorryAx. Not acceptance evidence."
+    }
+  ]
+}
