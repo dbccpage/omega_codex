@@ -977,6 +977,13 @@ name = "AlephAbsorbedInit"
 srcDir = "."
 roots = ["Aleph.«1.9.0.0.0.AbsorbedInit»"]
 
+[[lean_lib]]
+name = "FiniteDistinctionAlephCheck"
+srcDir = "."
+roots = [
+  "Aleph.«1.1.0.0.198.FiniteDistinction»",
+  "Aleph.FiniteDistinctionAlephCheck",
+]
 
 [[lean_lib]]
 name = "GradeTwoTreeSources"
