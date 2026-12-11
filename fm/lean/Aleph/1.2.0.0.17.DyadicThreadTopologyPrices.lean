@@ -1,4 +1,5 @@
 import FiniteToContinuum.DyadicDualThreads
+import Aleph.«0.0.0.0.1.Relation»
 
 /-!
 # Aleph.«1.2.0.0.17.DyadicThreadTopologyPrices»
@@ -226,6 +227,39 @@ theorem thirdThread_prefix_indistinguishable (N : Nat) :
   simp only [Int.ofNat_eq_natCast]
   rw [intThread_val_int]
   exact third_prefix_is_natural N j hj
+
+/-- Agreement through level `n`, including both endpoints. -/
+def PrefixCriterion (n : Nat) (a b : Thread) : Prop :=
+  ∀ j, j ≤ n → a.t j = b.t j
+
+theorem prefixCriterion_refines_succ (b : Thread) (n : Nat) :
+    Aleph.Relation.CriterionRefines (fun i a => PrefixCriterion i a b) (n + 1) n :=
+  fun _ h j hj => h j (Nat.le_succ_of_le hj)
+
+/-- Agreement through every finite prefix is equality of compatible threads. -/
+theorem infPrefixCriterion_iff_eq (a b : Thread) :
+    Aleph.Relation.infCriterion (fun n t => PrefixCriterion n t b) a ↔ a = b :=
+  ⟨fun h => Thread.ext (fun j => h j j (Nat.le_refl j)),
+    fun h _ j _ => congrArg (fun t : Thread => t.t j) h⟩
+
+/-- Each finite prefix of the third thread is matched by an integer thread.
+The full conjunction is unattainable on integer threads, as is every common lower bound. -/
+theorem dyadic_nonattainment :
+    let P := fun n t => PrefixCriterion n t thirdThread
+    (∀ n, Aleph.Relation.Attainable IsIntegerThread (P n)) ∧
+    ¬ Aleph.Relation.Attainable IsIntegerThread (Aleph.Relation.infCriterion P) ∧
+    ¬ ∃ Q, Aleph.Relation.Attainable IsIntegerThread Q ∧
+        ∀ n, Aleph.Relation.CriterionRefines id Q (P n) := by
+  have hinf : ¬ Aleph.Relation.Attainable IsIntegerThread
+      (Aleph.Relation.infCriterion (fun n t => PrefixCriterion n t thirdThread)) := by
+    rintro ⟨t, ht, hprefix⟩
+    exact not_isIntegerThread_thirdThread ((infPrefixCriterion_iff_eq t thirdThread).mp hprefix ▸ ht)
+  exact ⟨thirdThread_prefix_indistinguishable, hinf,
+    Aleph.Relation.no_attainable_common_lower_bound hinf⟩
+
+#print axioms prefixCriterion_refines_succ
+#print axioms infPrefixCriterion_iff_eq
+#print axioms dyadic_nonattainment
 
 /-! ## 2. Part (a2): 2-adically continuous vs discrete modular characters of `Int` -/
 
