@@ -82,11 +82,21 @@ import Aleph.«0.4.1.2.0.RelativeClocks»
 import Aleph.«0.4.1.3.0.CoordinateWiseGauge»
 import Aleph.«0.4.1.4.0.ReplicaAdditivity»
 import Aleph.«0.4.1.5.0.ProjectionVisibility»
+import Aleph.«0.4.1.6.0.SignedCoordinateGauge»
+import Aleph.«0.4.1.7.0.GraphAutomorphisms»
+import Aleph.«0.4.1.8.0.AlternatingRing»
+import Aleph.«0.4.1.9.0.QuotientDistance»
 import Aleph.«0.4.2.0.0.FiniteGenesisExamples»
 import Aleph.«0.4.2.1.0.LicensedFrames»
 import Aleph.«0.4.2.1.1.FiniteLadderReadings»
 import Aleph.«0.4.2.2.0.CycleChecks»
 import Aleph.«0.4.2.3.0.SignedCutProducts»
+import Aleph.«0.4.2.4.0.LipschitzDefect»
+import Aleph.«0.4.2.5.0.ContractiveObservers»
+import Aleph.«0.4.2.6.0.ChartAffine»
+import Aleph.«0.4.2.7.0.SpectralSchatten»
+import Aleph.«0.4.2.8.0.ShortTimeFactors»
+import Aleph.«0.4.2.9.0.JordanQuaternion»
 import Aleph.«0.4.3.0.0.PresentationTransport»
 import Aleph.«0.5.0.0.0.QubitReadout»
 import Aleph.«0.5.1.0.0.TorusReadoutCost»
@@ -179,6 +189,12 @@ The projection and coordinate modules restate finite cores from
 decomposition. `Aleph.ReplicaAdditivity.replica_sum` is the mask decomposition.
 `Aleph.ProjectionVisibility.defect_transfer` is the integer reverse-triangle step.
 `Aleph.SignedCutProducts.agreementBelowShortestChangedCycle` is the sign-product
-bookkeeping step. These statements do not include the real, Banach, or quantum
-theorems of those papers.
+bookkeeping step. `Aleph.SignedCoordinateGauge` adds absolute values on `Int`
+and the two-coordinate form on `Rat`. `Aleph.GraphAutomorphisms` derives equal
+edge weights from the path flip. `Aleph.LipschitzDefect.transfer_K_three` is the
+constant 3. `Aleph.QuotientDistance.phi_eq_two` is the quotient distance.
+`Aleph.SpectralSchatten`, `Aleph.ShortTimeFactors`, and `Aleph.JordanQuaternion`
+are the integer spectral, jet-coefficient, and quaternion-plaquette cores.
+The completion `ℝ`, Banach manifolds, and operator algebras are outside this
+Init target.
 -/
