@@ -1110,7 +1110,7 @@ roots = [
 # Simplex normal forms retirement m9: boundary-quotient slice and the external BQNF port; core only.
 [[lean_lib]]
 name = "SnfRetirement"
-srcDir = "fm/lean/nf"
+srcDir = "fm/lean/NormalForms"
 roots = ["SnfRetirement.BqnfSlice", "SnfRetirement.ExternalBqnf", "SnfRetirement.SixNf", "SnfRetirement.SixNfDomains"]
 
 # Milestone 10.1 (DER-13000): engine claims checked by the DAG terms rules; core only.
