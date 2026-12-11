@@ -232,6 +232,7 @@ lean_lib WitnessedRelationMathImports where
   roots := #[
     `BookedPhase.Kernel, `Contextuality.ContextualModels, `OmegaCodex.Presentation,
     `OmegaCodex.ReadoutDescent, `OmegaCodex.Recovery, `WitnessedDifference.ActivationScore,
+    `WitnessedDifference.SingleCrossing,
     `WitnessedDifference.ChoicePrinciplePrices, `WitnessedDifference.ChshRepairFloor,
     `WitnessedDifference.ClassicalCorner, `WitnessedDifference.ComponentReports,
     `WitnessedDifference.DaggerObserverPairing, `WitnessedDifference.DropOneImports,

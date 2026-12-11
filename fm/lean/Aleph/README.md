@@ -199,3 +199,22 @@ lake env lean Aleph/0.4.1.10.3.ConditionalDensityChecks.lean
 The census reports only Lean's standard `propext`, `Quot.sound`, and
 `Classical.choice` where used. [Woland](Woland/README.md) is reserved for future
 swarm Lean files and is not part of this port.
+
+## Supplied-field local calculus
+
+These three modules keep the native epsilon-delta development. A decidably
+linearly ordered field is supplied. `MeanValueOn` is a hypothesis. The real
+mean-value theorem stays in the Mathlib host
+`fm/lean/AnomalonCosmos/ExternalHosts/ActivationReal.lean`. The Math paths
+`fm/lean/Math/WitnessedDifference/LocalCalculus.lean`,
+`ActivationScore.lean`, and `SingleCrossing.lean` re-export these modules.
+
+| Module | Statement |
+| --- | --- |
+| `Aleph.«0.6.3.0.0.LocalCalculus»` | Punctured limits and difference quotients on a supplied ordered field, including the product rule and the interior maximum condition. |
+| `Aleph.«0.6.3.0.1.ActivationScore»` | The product score `C (1 - D)` differentiates by the product rule. The rational peak, bowl, and cusp separate a maximum, a non-maximum, and a maximum with no derivative. |
+| `Aleph.«0.6.3.0.2.SingleCrossing»` | A supplied mean-value witness and a strict sign change give a strict interior maximum. The rational peak meets the hypotheses. An endpoint spike does not. |
+
+`Aleph.«0.8.4.0.0.BoundedMachineEvaluation»` remains the bounded evaluator.
+`fm/lean/AnomalonCosmos/ExternalHosts/FixedInterpreter.lean` keeps the Mathlib
+machine and states `bounded_evaluation_agrees` from `interpreter_accepts_iff`.
