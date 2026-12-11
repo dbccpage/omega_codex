@@ -1,0 +1,39 @@
+{
+  "schema": "aleph_baseline_census_receipt/v1",
+  "authority_effect": "None",
+  "generated_at_utc": "2026-12-11T18:30:37.654193+00:00",
+  "git_revision": "409c0936f06b174e10f0f8d6d0060e7fbccbe924",
+  "pinned_expected_model": "BAAI/bge-small-en-v1.5",
+  "postgres_target": {
+    "configured": true,
+    "scheme": "postgresql",
+    "host": "127.0.0.1",
+    "port": 5432,
+    "database": "omega_codex"
+  },
+  "windows_postgres_services": {
+    "platform": "win32",
+    "services": [
+      {
+        "name": "postgresql-x64-19",
+        "status": "Stopped",
+        "start_type": "Manual"
+      }
+    ]
+  },
+  "offline_sqlite_cache": {
+    "present": true,
+    "path": "apps/codex_search/omega_memory.sqlite3",
+    "byte_size": 0,
+    "tables": [],
+    "counts": {},
+    "recent_snapshots": [],
+    "note": "Offline SQLite DAG cache only; not a substitute for live PostgreSQL omega_library/omega_memory."
+  },
+  "status": "PG_UNAVAILABLE",
+  "error_type": "ConnectionTimeout",
+  "error_message": "connection timeout expired",
+  "omega_library": null,
+  "omega_memory": null,
+  "rerun_instructions": "Start local PostgreSQL service (`Start-Service postgresql-x64-19` as Administrator) and re-run: py -3.12 -m apps.codex_search.discovery.census --out apps/codex_search/discovery/receipts/baseline_census_receipt.json"
+}

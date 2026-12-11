@@ -1,0 +1,62 @@
+{
+  "schema": "aleph_declaration_extraction_receipt/v1",
+  "authority_effect": "None",
+  "generated_at_utc": "2026-12-11T18:38:09.470831+00:00",
+  "git_revision": "409c0936f06b174e10f0f8d6d0060e7fbccbe924",
+  "elapsed_seconds": 75.14,
+  "compiled_olean_modules_probed": [
+    "Aleph.«000_000_Mark»",
+    "Aleph.«000_010_Relation»",
+    "Aleph.«000_020_Reports»",
+    "Aleph.«000_030_Obstruction»",
+    "Aleph.«000_040_Refinement»",
+    "Aleph.AlephZero.Kernel",
+    "Aleph.ANA000.«000.PreGen»",
+    "Aleph.ANA000.«001.Mark»",
+    "Aleph.ANA000.«002.Bare»",
+    "Aleph.ANA000.Mark",
+    "Aleph.ANA000.PreGenesis",
+    "Aleph.ANA001.«000.TwoRules»",
+    "Aleph.ANA001.«001.LadderApartness»",
+    "Aleph.ANA001.«002.LadderTally»",
+    "Aleph.ANA001.«003.LadderSigned»",
+    "Aleph.ANA001.«004.LadderRatio»",
+    "Aleph.ANA001.«005.Apartness»",
+    "Aleph.ANA001.«006.EmptyReport»",
+    "Aleph.ANA001.«007.FourTerms»",
+    "Aleph.ANA001.«008.EarlyReport»",
+    "Aleph.ANA001.«009.EarlyRetain»",
+    "Aleph.ANA001.«010.EarlyDistinct»",
+    "Aleph.ANA001.«011.EarlyRenew»",
+    "Aleph.ANA001.«012.EarlyReportOnly»",
+    "Aleph.ANA001.«013.Counting»"
+  ],
+  "elaborated_records": 555,
+  "elaborated_kernel_verified_no_sorry": 555,
+  "elaborated_warnings_count": 0,
+  "elaborated_warnings_sample": [],
+  "source_parsed_aleph_records": 23420,
+  "declaration_owners_rows": 1757,
+  "total_pilot_records": 23975,
+  "by_extraction_mode": {
+    "elaborated": 555,
+    "source_parsed": 23420
+  },
+  "by_kind": {
+    "abbrev": 278,
+    "class": 4,
+    "constructor": 35,
+    "def": 8008,
+    "inductive": 636,
+    "instance": 116,
+    "recursor": 24,
+    "structure": 800,
+    "theorem": 14074
+  },
+  "transitive_axioms_observed_in_elaborated": {
+    "Quot.sound": 12,
+    "propext": 44
+  },
+  "output_jsonl": "apps/codex_search/state/aleph_declarations_pilot.jsonl",
+  "note": "Elaborated records come from prebuilt .olean closures; source_parsed records explicitly carry kernel_verified=false and must not be treated as kernel-checked."
+}
