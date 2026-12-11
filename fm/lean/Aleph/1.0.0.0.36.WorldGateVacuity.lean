@@ -1,11 +1,9 @@
-import PrimitiveDifference_tfqm_c10d4792
+import Imported.CoordinateWiseAdditivity.PrimitiveDifference
 
 /-!
 Absorbed from `fm/lean/Tfqm/WorldGateVacuity.lean` at `4d1e6e58264779eabeadda9fa27fa1a9e8c8d2f4`.
 Declarations keep their statements. Imports of retired modules name the current owner.
-`PrimitiveDifference_tfqm_c10d4792` was `fm/lean/AnomalonCosmos/PrimitiveDifference_tfqm_c10d4792.lean`.
-`ObstructionCore.PrimitiveDifference` with this kernel is not in `fm/lean/Aleph/`.
-Copying that kernel is not a trivial Init patch. This module is not imported by `Aleph.lean`.
+The Root P quotient kernel is provided by the coordinate-wise additivity deposit.
 -/
 
 

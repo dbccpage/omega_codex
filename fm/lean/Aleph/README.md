@@ -4,7 +4,7 @@ Active modules are flat. Import a dotted stem as a single component, for example
 
 ## Module graph
 
-`Education/aleph_dag.json` is the module graph of `fm/lean/Aleph.lean` and every Lean file under `fm/lean/Aleph/`. Rebuild it with `python3 fm/lean/Aleph/Education/build_aleph_dag.py` from the repository root. The same command checks that the file is JSON, that both import graphs are acyclic, and that every node and edge matches a file or a header import. A formal edge runs from the imported module to the importer. Reading-address modules also have section ids `aleph:sec_<address>`. The rung on a numbered module is the display bucket for the second component of that address, the same buckets the retired cosmos census used. It is not a separate dependence proof.
+`Education/aleph_dag.json` is the module graph of `fm/lean/Aleph.lean` and every Lean file under `fm/lean/Aleph/`. Rebuild it with `python3 fm/lean/Aleph/Education/build_aleph_dag.py` from the repository root. The same command checks that the file is JSON, that both import graphs are acyclic, and that every node and edge matches a file or a header import. A formal edge runs from the imported module to the importer. Reading-address modules have section ids `aleph:sec_<address>`, with `:<module_id>` appended when a printed address is shared. The rung on a numbered module is the display bucket for the second component of that address, the same buckets the retired cosmos census used. It is not a separate dependence proof.
 
 `Education/AlephWords.lean` is in that graph and is not imported by the Lake root `Aleph`.
 
@@ -139,6 +139,8 @@ and imports Mathlib, so Aleph does not import it. The Init bridge is
 | `Aleph.«0.4.1.9.0.QuotientDistance»` | The quotient distance of `(1, -1)` is 2. |
 | `Aleph.«0.4.2.3.0.SignedCutProducts»` | Agreement of integer sign products on the supplied pieces gives agreement on their concatenation. |
 | [SignedCutMomentParity](0.4.2.3.1.SignedCutMomentParity.lean) | Repeated edge pairs cancel from the sign and preserve vertex parity. Odd vertex multiplicity gives a zero local moment. Supplied cycle partitions give agreement of the summed moment numerators below the first changed cycle. |
+| [SignedCutCyclePartition](0.4.2.3.2.SignedCutCyclePartition.lean) | Every distinct even-degree edge support partitions into graphic circuits. Endpoint coverage suffices to apply the partition to every surviving moment term. |
+| [SignedCutSquarePhase](0.4.2.3.3.SignedCutSquarePhase.lean) | The square's two-copy phase enumeration matches the ordered-edge moments through degree four. The quarter-turn contraction has the same rectangle phases. The formal cosine coefficient gap at degree four is 32. |
 | `Aleph.«0.4.2.4.0.LipschitzDefect»` | A 2-Lipschitz map transfers its defect with constant 3. |
 | `Aleph.«0.4.2.5.0.ContractiveObservers»` | A contractive reading is at most the raw sum. |
 | `Aleph.«0.4.2.6.0.ChartAffine»` | A nonzero second difference blocks an affine chart sample. |
