@@ -1,9 +1,12 @@
-"""Extended Aleph DAG (`aleph_declaration_dag_v1`) with declaration-level edges,
-joint-premise inference hyperedges, provenance separation, and six graph views.
+"""Extended Aleph typed mathematical knowledge multigraph (`aleph_declaration_dag_v2`).
 
 Preserves ``fm/lean/Aleph/Education/aleph_dag.json`` as the generated module-level
-Education view. Separates generated dependency facts from proposed semantic links.
-Permits legitimate cycles (e.g. mutual translations and equivalences).
+Education view. Keeps distinct layers separate:
+- Declaration nodes use environment/source-qualified identities (``elaborated_decl_id``
+  or ``source_occurrence_id``) alongside explicit ``fqn_ref`` correspondence.
+- Edges are deduplicated by ``(src, dst, kind, provenance_class, evidence, revision)``
+  so distinct observations are never collapsed into one edge.
+- Six graph projections declare explicit ``acyclic_required`` policies.
 """
 
 from __future__ import annotations
@@ -73,35 +76,59 @@ PROPOSED_SEMANTIC_KINDS = frozenset(
     }
 )
 
-GRAPH_VIEWS: dict[str, frozenset[str]] = {
-    "compilation": frozenset({"MODULE_IMPORT"}),
-    "declarations": frozenset(
-        {"MODULE_IMPORT", "STATEMENT_DEPENDENCY", "PROOF_DEPENDENCY", "DEFINITION_DEPENDENCY", "PROVES"}
-    ),
-    "mathematics": frozenset(
-        {
-            "STATEMENT_DEPENDENCY",
-            "PROOF_DEPENDENCY",
-            "DEFINITION_DEPENDENCY",
-            "REQUIRES_TERM",
-            "SUPPLIES_TERM",
-            "PROVES",
-            "SPECIALIZES",
-            "GENERALIZES",
-            "TRANSLATES_TO",
-            "PRESERVES",
-            "FORGETS",
-            "OBSTRUCTS",
-            "REFUTES",
-        }
-    ),
-    "ir_contracts": frozenset(
-        {"REQUIRES_TERM", "SUPPLIES_TERM", "PRESERVES", "FORGETS", "TRANSLATES_TO", "CERTIFIES"}
-    ),
-    "research_obligations": frozenset(
-        {"REQUIRES_TERM", "SUPPLIES_TERM", "OBSTRUCTS", "REFUTES", "SPECIALIZES", "GENERALIZES"}
-    ),
-    "scientific_interpretations": frozenset({"INTERPRETS", "REQUIRES_TERM", "SUPPLIES_TERM", "OBSTRUCTS"}),
+GRAPH_VIEWS: dict[str, dict[str, Any]] = {
+    "compilation": {
+        "edge_kinds": frozenset({"MODULE_IMPORT"}),
+        "acyclic_required": True,
+        "terms": "Acyclic module import hierarchy within a fixed Lake build environment.",
+    },
+    "declarations": {
+        "edge_kinds": frozenset(
+            {"MODULE_IMPORT", "STATEMENT_DEPENDENCY", "PROOF_DEPENDENCY", "DEFINITION_DEPENDENCY", "PROVES"}
+        ),
+        "acyclic_required": True,
+        "terms": "Directed elaboration-order dependency projection within one toolchain environment.",
+    },
+    "mathematics": {
+        "edge_kinds": frozenset(
+            {
+                "STATEMENT_DEPENDENCY",
+                "PROOF_DEPENDENCY",
+                "DEFINITION_DEPENDENCY",
+                "REQUIRES_TERM",
+                "SUPPLIES_TERM",
+                "PROVES",
+                "SPECIALIZES",
+                "GENERALIZES",
+                "TRANSLATES_TO",
+                "PRESERVES",
+                "FORGETS",
+                "OBSTRUCTS",
+                "REFUTES",
+            }
+        ),
+        "acyclic_required": False,
+        "terms": "Potentially cyclic mathematical multigraph permitting mutually inverse translations.",
+    },
+    "ir_contracts": {
+        "edge_kinds": frozenset(
+            {"REQUIRES_TERM", "SUPPLIES_TERM", "PRESERVES", "FORGETS", "TRANSLATES_TO", "CERTIFIES"}
+        ),
+        "acyclic_required": False,
+        "terms": "Typed multigraph of IR preservation, forgetting, and mutual translation pairs.",
+    },
+    "research_obligations": {
+        "edge_kinds": frozenset(
+            {"REQUIRES_TERM", "SUPPLIES_TERM", "OBSTRUCTS", "REFUTES", "SPECIALIZES", "GENERALIZES"}
+        ),
+        "acyclic_required": False,
+        "terms": "Stateful dependency graph linking obligations, obstructions, and refutations.",
+    },
+    "scientific_interpretations": {
+        "edge_kinds": frozenset({"INTERPRETS", "REQUIRES_TERM", "SUPPLIES_TERM", "OBSTRUCTS"}),
+        "acyclic_required": False,
+        "terms": "Candidate interdisciplinary bridges; never implies derivation without Terms.",
+    },
 }
 
 
@@ -130,20 +157,35 @@ def validate_edge(edge: dict[str, Any]) -> None:
 
 
 def filter_graph_view(dag: dict[str, Any], view_name: str) -> dict[str, Any]:
-    """Return a filtered view of the extended DAG without altering the stored graph."""
+    """Return a filtered view of the extended multigraph with its acyclicity policy."""
     if view_name not in GRAPH_VIEWS:
         raise ValueError(f"Unknown graph view {view_name!r}; expected one of {sorted(GRAPH_VIEWS)}")
-    allowed = GRAPH_VIEWS[view_name]
+    spec = GRAPH_VIEWS[view_name]
+    allowed = spec["edge_kinds"]
     edges = [e for e in dag.get("edges", []) if e.get("kind") in allowed]
     inferences = [
         inf for inf in dag.get("inference_nodes", []) if inf.get("view") == view_name or view_name in inf.get("views", [])
     ]
     return {
         "view": view_name,
+        "acyclic_required": spec["acyclic_required"],
+        "terms": spec["terms"],
         "allowed_edge_kinds": sorted(allowed),
         "edges": edges,
         "inference_nodes": inferences,
     }
+
+
+def edge_dedup_key(edge: dict[str, Any]) -> tuple[str, str, str, str, str, str]:
+    """Multigraph deduplication key preserving distinct revisions, provenance, and evidence."""
+    return (
+        str(edge["src"]),
+        str(edge["dst"]),
+        str(edge["kind"]),
+        str(edge["provenance_class"]),
+        str(edge["evidence"]),
+        str(edge.get("revision", "")),
+    )
 
 
 def _make_edge(
@@ -153,6 +195,7 @@ def _make_edge(
     *,
     provenance_class: str,
     evidence: str,
+    revision: str = "",
     authority_effect: str = "None",
     extra: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
@@ -163,6 +206,7 @@ def _make_edge(
         "provenance_class": provenance_class,
         "authority_effect": authority_effect,
         "evidence": evidence,
+        "revision": revision,
     }
     if extra:
         edge.update(extra)
@@ -179,7 +223,6 @@ def _make_inference_node(
     rule_description: str,
     provenance_class: str = "generated_fact",
 ) -> dict[str, Any]:
-    """Explicit conjunctive hyperedge: all `premises` are jointly required for `conclusion`."""
     if len(premises) < 2:
         raise ValueError("Conjunctive InferenceNode requires at least two premises")
     return {
@@ -204,7 +247,6 @@ def build_extended_dag(
     t0 = time.perf_counter()
     revision = _git_head()
 
-    # Read Education DAG strictly read-only to preserve it as the module-level baseline.
     edu_summary: dict[str, Any] = {}
     edu_edges: list[dict[str, Any]] = []
     if education_dag_path.is_file():
@@ -221,6 +263,7 @@ def build_extended_dag(
                         "MODULE_IMPORT",
                         provenance_class="generated_fact",
                         evidence="fm/lean/Aleph/Education/aleph_dag.json",
+                        revision=revision,
                     )
                 )
 
@@ -231,17 +274,20 @@ def build_extended_dag(
                 if line.strip():
                     raw_records.append(json.loads(line))
 
-    # Deduplicate by (extraction_mode, module, fqn) while keeping both elaborated & source_parsed distinct if needed.
     decl_nodes: list[dict[str, Any]] = []
     fingerprinted: list[dict[str, Any]] = []
-    edges: list[dict[str, Any]] = list(edu_edges)
-    seen_edge_keys: set[tuple[str, str, str]] = {(e["src"], e["dst"], e["kind"]) for e in edges}
+    edges: list[dict[str, Any]] = []
+    seen_edge_keys: set[tuple[str, str, str, str, str, str]] = set()
+    fqn_to_node_ids: dict[str, list[str]] = collections.defaultdict(list)
 
     def _add_edge(edge: dict[str, Any]) -> None:
-        key = (edge["src"], edge["dst"], edge["kind"])
+        key = edge_dedup_key(edge)
         if key not in seen_edge_keys:
             seen_edge_keys.add(key)
             edges.append(edge)
+
+    for ee in edu_edges:
+        _add_edge(ee)
 
     known_fqns = {r["fqn"] for r in raw_records}
 
@@ -249,15 +295,31 @@ def build_extended_dag(
         fp = compute_fingerprints(rec, repo="omega_codex", revision=revision)
         enriched = {**rec, "fingerprints": fp}
         fingerprinted.append(enriched)
-        node_id = f"decl:{rec['extraction_mode']}:{rec['module']}:{rec['fqn']}"
+        method = rec.get("extraction_method", "source_parser")
+        if method == "lean_environment" and rec.get("elaborated_decl_id"):
+            node_id = f"elab:{rec['elaborated_decl_id']}"
+        elif rec.get("source_occurrence_id"):
+            node_id = f"src:{rec['source_occurrence_id']}"
+        else:
+            node_id = f"decl:{method}:{rec['module']}:{rec['fqn']}"
+
+        fqn_ref = f"fqn:{rec['fqn']}"
+        fqn_to_node_ids[fqn_ref].append(node_id)
+
         decl_nodes.append(
             {
                 "id": node_id,
                 "fqn": rec["fqn"],
+                "fqn_ref": fqn_ref,
                 "module": rec["module"],
                 "kind": rec["kind"],
-                "extraction_mode": rec["extraction_mode"],
-                "kernel_verified": bool(rec.get("kernel_verified", False)),
+                "extraction_method": method,
+                "elaboration_status": rec.get("elaboration_status", "unknown"),
+                "axiom_audit_status": rec.get("axiom_audit_status", "unknown"),
+                "admission_status": rec.get("admission_status", "candidate"),
+                "source_occurrence_id": rec.get("source_occurrence_id"),
+                "elaborated_decl_id": rec.get("elaborated_decl_id"),
+                "elaborated_decl_ref": rec.get("elaborated_decl_ref"),
                 "declaration_identity": fp["declaration_identity"],
                 "alpha_normalized_type_hash": fp["alpha_normalized_type_hash"],
                 "structural_pattern_hash": fp["structural_pattern_hash"],
@@ -266,16 +328,19 @@ def build_extended_dag(
             }
         )
 
-        # Generated dependency facts from elaborated/source metadata.
+        # Link dependency edges both to the node_id when elaborated and to canonical fqn_ref.
+        target_ref = node_id if method == "lean_environment" else fqn_ref
         for dep in rec.get("statement_deps") or []:
             if dep in known_fqns and dep != rec["fqn"]:
                 _add_edge(
                     _make_edge(
                         f"fqn:{dep}",
-                        f"fqn:{rec['fqn']}",
+                        target_ref,
                         "STATEMENT_DEPENDENCY",
                         provenance_class="generated_fact",
                         evidence=f"elaborated:{rec['module']}",
+                        revision=revision,
+                        extra={"target_fqn_ref": fqn_ref},
                     )
                 )
         for dep in rec.get("proof_deps") or []:
@@ -284,21 +349,23 @@ def build_extended_dag(
                 _add_edge(
                     _make_edge(
                         f"fqn:{dep}",
-                        f"fqn:{rec['fqn']}",
+                        target_ref,
                         kind,
                         provenance_class="generated_fact",
                         evidence=f"elaborated:{rec['module']}",
+                        revision=revision,
+                        extra={"target_fqn_ref": fqn_ref},
                     )
                 )
 
-    # Explicit structural & semantic edges connecting Discovery proofs, Obstruction, Quotient, LLR, and BQNF.
-    curated_semantic_edges = [
+    curated_edges = [
         _make_edge(
             "fqn:Aleph.Obstruction.O",
             "fqn:Aleph.Discovery.ObservationalAdequacy.O",
             "TRANSLATES_TO",
             provenance_class="proposed_semantic",
             evidence="Equivalent witnessed functional obstruction definition across modules",
+            revision=revision,
         ),
         _make_edge(
             "fqn:Aleph.Discovery.ObservationalAdequacy.O",
@@ -306,20 +373,23 @@ def build_extended_dag(
             "TRANSLATES_TO",
             provenance_class="proposed_semantic",
             evidence="Inverse translation back to Aleph.Obstruction.O (legitimate equivalence cycle)",
+            revision=revision,
         ),
         _make_edge(
             "fqn:Aleph.Discovery.ObservationalAdequacy.ex_depth0_obstruction",
             "fqn:Aleph.Discovery.ObservationalAdequacy.ex_depth0_not_induced",
             "OBSTRUCTS",
             provenance_class="generated_fact",
-            evidence="Aleph/Discovery/ObservationalAdequacy.lean",
+            evidence="fm/lean/Aleph/Discovery/ObservationalAdequacy.lean",
+            revision=revision,
         ),
         _make_edge(
             "fqn:Aleph.Discovery.PartitionAppendObstruction.partition_append_obstruction",
             "fqn:Aleph.Discovery.PartitionAppendObstruction.no_partition_only_append_decoder",
             "OBSTRUCTS",
             provenance_class="generated_fact",
-            evidence="Aleph/Discovery/PartitionAppendObstruction.lean",
+            evidence="fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean",
+            revision=revision,
         ),
         _make_edge(
             "fqn:Aleph.FiniteReport.IR.combine_normalizeColumn",
@@ -327,6 +397,7 @@ def build_extended_dag(
             "CERTIFIES",
             provenance_class="generated_fact",
             evidence="PR #1254 Aleph/0.8.1.0.7.LastLiteralAppend.lean",
+            revision=revision,
         ),
         _make_edge(
             "ir:LLR",
@@ -334,6 +405,7 @@ def build_extended_dag(
             "FORGETS",
             provenance_class="proposed_semantic",
             evidence="Forgetting ordered literal dictionary yields partition-only word K(w)",
+            revision=revision,
         ),
         _make_edge(
             "ir:LLR",
@@ -341,6 +413,7 @@ def build_extended_dag(
             "TRANSLATES_TO",
             provenance_class="proposed_semantic",
             evidence="Candidate shared boundary-quotient vs last-literal exactness bridge (unverified)",
+            revision=revision,
         ),
         _make_edge(
             "fqn:Aleph.Discovery.ObservationalAdequacy.stabilization_implies_adequate",
@@ -348,6 +421,7 @@ def build_extended_dag(
             "INTERPRETS",
             provenance_class="proposed_semantic",
             evidence="Finite deterministic Moore/automaton bisimulation quotient interpretation",
+            revision=revision,
         ),
         _make_edge(
             "fqn:Aleph.QuotientDescent.factors_iff_class_constant",
@@ -355,6 +429,7 @@ def build_extended_dag(
             "SPECIALIZES",
             provenance_class="proposed_semantic",
             evidence="Quotient constancy specialized to N = pi o T transition demand",
+            revision=revision,
         ),
         _make_edge(
             "term:finite_carrier_and_deterministic_T",
@@ -362,6 +437,7 @@ def build_extended_dag(
             "SUPPLIES_TERM",
             provenance_class="generated_fact",
             evidence="Declared Terms header of ObservationalAdequacy.lean",
+            revision=revision,
         ),
         _make_edge(
             "fqn:Aleph.Discovery.ObservationalAdequacy.coarsest_adequate_refinement",
@@ -369,6 +445,7 @@ def build_extended_dag(
             "REQUIRES_TERM",
             provenance_class="generated_fact",
             evidence="Explicit hypotheses href and hadeq of coarsest_adequate_refinement",
+            revision=revision,
         ),
         _make_edge(
             "fqn:Aleph.Obstruction.O_blocks_factors",
@@ -376,6 +453,7 @@ def build_extended_dag(
             "GENERALIZES",
             provenance_class="proposed_semantic",
             evidence="General obstruction blocks any demand factorization; specialized to pi o T",
+            revision=revision,
         ),
         _make_edge(
             "fqn:Aleph.Discovery.ObservationalAdequacy.piN_refines_base",
@@ -383,6 +461,7 @@ def build_extended_dag(
             "PRESERVES",
             provenance_class="proposed_semantic",
             evidence="Refinement chain preserves base observation kernel",
+            revision=revision,
         ),
         _make_edge(
             "fqn:Aleph.Discovery.PartitionAppendObstruction.K_prepend_ne",
@@ -390,19 +469,16 @@ def build_extended_dag(
             "REFUTES",
             provenance_class="generated_fact",
             evidence="Concrete counterexample K([7])=K([8]) with K([7,7])!=K([7,8])",
+            revision=revision,
         ),
     ]
-    for ce in curated_semantic_edges:
+    for ce in curated_edges:
         _add_edge(ce)
 
-    # Conjunctive InferenceNodes (hyperedges): require ALL premises jointly.
     inference_nodes = [
         _make_inference_node(
             "INF-001",
-            premises=[
-                "hyp:refines_base(rho, pi)",
-                "hyp:T_adequate(rho, T)",
-            ],
+            premises=["hyp:refines_base(rho, pi)", "hyp:T_adequate(rho, T)"],
             conclusion="fqn:Aleph.Discovery.ObservationalAdequacy.coarsest_adequate_refinement",
             views=["mathematics", "research_obligations"],
             rule_description=(
@@ -412,20 +488,14 @@ def build_extended_dag(
         ),
         _make_inference_node(
             "INF-002",
-            premises=[
-                "hyp:LLR.Structural(a)",
-                "hyp:LLR.Structural(b)",
-            ],
+            premises=["hyp:LLR.Structural(a)", "hyp:LLR.Structural(b)"],
             conclusion="fqn:Aleph.FiniteReport.IR.combine_reconstructs",
             views=["mathematics", "ir_contracts"],
             rule_description="Structural validity of BOTH left and right LLR certificates is required for combine_reconstructs.",
         ),
         _make_inference_node(
             "INF-003",
-            premises=[
-                "hyp:pi_a_eq_pi_b",
-                "hyp:need_a_ne_need_b",
-            ],
+            premises=["hyp:pi_a_eq_pi_b", "hyp:need_a_ne_need_b"],
             conclusion="fqn:Aleph.Obstruction.O_blocks_factors",
             views=["mathematics", "research_obligations"],
             rule_description="Both equal report and distinct demand at the same pair (a,b) are jointly required.",
@@ -435,7 +505,7 @@ def build_extended_dag(
     comparison_obligations = find_comparison_obligations(fingerprinted, max_obligations=100)
 
     dag = {
-        "schema": "aleph_declaration_dag_v1",
+        "schema": "aleph_declaration_dag_v2",
         "authority_effect": "None",
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "git_revision": revision,
@@ -445,7 +515,15 @@ def build_extended_dag(
             "total_theorems": edu_summary.get("total_theorems"),
         },
         "edge_kinds": list(EDGE_KINDS),
-        "graph_views": {k: sorted(v) for k, v in GRAPH_VIEWS.items()},
+        "graph_views": {
+            k: {
+                "edge_kinds": sorted(v["edge_kinds"]),
+                "acyclic_required": v["acyclic_required"],
+                "terms": v["terms"],
+            }
+            for k, v in GRAPH_VIEWS.items()
+        },
+        "fqn_to_node_ids": dict(fqn_to_node_ids),
         "declaration_nodes_count": len(decl_nodes),
         "declaration_nodes": decl_nodes,
         "edges": edges,
@@ -459,23 +537,30 @@ def build_extended_dag(
 
     edge_kind_counts = collections.Counter(e["kind"] for e in edges)
     prov_counts = collections.Counter(e["provenance_class"] for e in edges)
-    view_counts = {v: len(filter_graph_view(dag, v)["edges"]) for v in GRAPH_VIEWS}
+    view_summary = {
+        v: {
+            "edges": len(filter_graph_view(dag, v)["edges"]),
+            "acyclic_required": GRAPH_VIEWS[v]["acyclic_required"],
+        }
+        for v in GRAPH_VIEWS
+    }
 
     receipt = {
-        "schema": "aleph_extended_dag_receipt/v1",
+        "schema": "aleph_extended_dag_receipt/v2",
         "authority_effect": "None",
         "generated_at_utc": datetime.now(timezone.utc).isoformat(),
         "git_revision": revision,
         "elapsed_seconds": round(time.perf_counter() - t0, 2),
         "preserved_education_dag": dag["preserved_education_dag"],
         "declaration_nodes": len(decl_nodes),
+        "distinct_fqn_correspondences": len(fqn_to_node_ids),
         "total_edges": len(edges),
         "edges_by_kind": dict(sorted(edge_kind_counts.items())),
         "edges_by_provenance": dict(sorted(prov_counts.items())),
         "conjunctive_inference_nodes": len(inference_nodes),
         "comparison_obligations_emitted": len(comparison_obligations),
         "comparison_obligations_sample": comparison_obligations[:10],
-        "edges_per_graph_view": view_counts,
+        "graph_views_summary": view_summary,
         "output_dag_json": str(out_path.relative_to(REPO_ROOT)).replace("\\", "/"),
     }
     receipt_path = receipt_path.resolve()
@@ -485,7 +570,7 @@ def build_extended_dag(
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Build extended Aleph declaration DAG and fingerprints")
+    parser = argparse.ArgumentParser(description="Build extended Aleph multigraph and fingerprints")
     parser.add_argument("--out", default=str(DEFAULT_OUT))
     parser.add_argument("--receipt", default=str(DEFAULT_RECEIPT))
     args = parser.parse_args(argv)
@@ -494,10 +579,10 @@ def main(argv: list[str] | None = None) -> int:
         json.dumps(
             {
                 "declaration_nodes": receipt["declaration_nodes"],
+                "distinct_fqn_correspondences": receipt["distinct_fqn_correspondences"],
                 "total_edges": receipt["total_edges"],
                 "edges_by_provenance": receipt["edges_by_provenance"],
-                "comparison_obligations_emitted": receipt["comparison_obligations_emitted"],
-                "edges_per_graph_view": receipt["edges_per_graph_view"],
+                "graph_views_summary": receipt["graph_views_summary"],
                 "elapsed_seconds": receipt["elapsed_seconds"],
             },
             indent=2,

@@ -1,8 +1,8 @@
 {
   "schema": "aleph_ir_families_and_bridges/v1",
   "authority_effect": "None",
-  "generated_at_utc": "2026-12-11T18:44:08.950063+00:00",
-  "git_revision": "409c0936f06b174e10f0f8d6d0060e7fbccbe924",
+  "generated_at_utc": "2026-12-11T20:03:31.148397+00:00",
+  "git_revision": "997ce931de1db823f76ac73c91e00a14f98778b1",
   "ir_families": [
     {
       "ir_id": "IR-OBS-ADEQ",

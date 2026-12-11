@@ -1,7 +1,7 @@
 {
-  "schema": "aleph_woland_sample_packets/v1",
+  "schema": "aleph_woland_sample_packets/v2",
   "authority_effect": "None",
-  "generated_at_utc": "2026-12-11T18:44:08.987186+00:00",
+  "generated_at_utc": "2026-12-11T20:03:34.619931+00:00",
   "packets": [
     {
       "schema": "woland_discovery_packet/v1",
@@ -196,46 +196,248 @@
       "within_target_1000_2000_band": true
     }
   ],
+  "host_verification_receipts": [
+    {
+      "schema": "aleph_host_verification_receipt/v1",
+      "issued_by": "host_lean_verifier",
+      "issued_at_utc": "2026-12-11T20:03:33.163526+00:00",
+      "goal_id": "GOAL-OBS-ADEQ-001",
+      "frozen_statement_hash": "ddb905f2358a7713b6c6ea130b03828459e7442a4124946b9458c579ce42c215",
+      "repository_revision": "997ce931de1db823f76ac73c91e00a14f98778b1",
+      "target_path": "fm/lean/Aleph/Discovery/ObservationalAdequacy.lean",
+      "source_blob_hash": "64112f6ffb6c7c97b0a803d0d5d88a57bb20a190",
+      "proof_artifact_hash": "b7f5d6c99a5cacda9cd4f0cb1546d27b18d27d417038e472fe5a01bf00bb5d44",
+      "lean_toolchain": "leanprover/lean4:v4.33.0",
+      "dependency_environment_hash": "5fb70d0bd903c364df54122c34ed4db2886efd9ebe593e044225857abc201ae5",
+      "actual_verifier_command": "lake env lean Aleph/Discovery/ObservationalAdequacy.lean",
+      "actual_exit_code": 0,
+      "stdout_hash": "f31c4c159210b3ee8f99610b44b772b1b08e0f3e9fd49b1c9fba20bce1660bd9",
+      "stderr_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elaborated_theorem_identities": [
+        "Aleph.Discovery.ObservationalAdequacy.induced_iff_factors",
+        "Aleph.Discovery.ObservationalAdequacy.obstruction_blocks_induced",
+        "Aleph.Discovery.ObservationalAdequacy.adequate_no_obstruction_decidable",
+        "Aleph.Discovery.ObservationalAdequacy.induced_unique_on_image",
+        "Aleph.Discovery.ObservationalAdequacy.piN_monotone",
+        "Aleph.Discovery.ObservationalAdequacy.coarsest_adequate_refinement",
+        "Aleph.Discovery.ObservationalAdequacy.stabilization_implies_adequate",
+        "Aleph.Discovery.ObservationalAdequacy.stabilization_all_steps",
+        "Aleph.Discovery.ObservationalAdequacy.ex_depth0_not_induced",
+        "Aleph.Discovery.ObservationalAdequacy.ex_depth1_adequate",
+        "Aleph.Discovery.ObservationalAdequacy.strict_refinement_increases_classes",
+        "Aleph.Discovery.ObservationalAdequacy.classCount_le_card",
+        "Aleph.Discovery.ObservationalAdequacy.finite_stabilization_bound",
+        "Aleph.Discovery.ObservationalAdequacy.stabilized_eq_future_equivalence",
+        "Aleph.Discovery.ObservationalAdequacy.stabilized_coarsest_adequate",
+        "Aleph.Discovery.ObservationalAdequacy.induced_transition_exists_on_image",
+        "Aleph.Discovery.ObservationalAdequacy.stabilization_bound_sharp"
+      ],
+      "transitive_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_policy": {
+        "allowed_axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "forbid_sorry": true,
+        "disallowed_axioms_observed": [],
+        "missing_expected_theorems": []
+      },
+      "verification_disposition": "VERIFIED_BY_HOST",
+      "receipt_id": "VER-f53e16f3233bb21b"
+    },
+    {
+      "schema": "aleph_host_verification_receipt/v1",
+      "issued_by": "host_lean_verifier",
+      "issued_at_utc": "2026-12-11T20:03:33.951521+00:00",
+      "goal_id": "GOAL-LLR-APPEND-002",
+      "frozen_statement_hash": "2db84a12da4c85b1ce26262d840eec8618e48131ef1d5a06b122234e41b73a41",
+      "repository_revision": "997ce931de1db823f76ac73c91e00a14f98778b1",
+      "target_path": "fm/lean/Aleph/Discovery/PartitionAppendObstruction.lean",
+      "source_blob_hash": "9044d0460a1f722906bc616cc4742e43993831d7",
+      "proof_artifact_hash": "54addf5197c9ba9189190beed190cb2c467a08cf1ca377d4dd43b764a2b3cb8f",
+      "lean_toolchain": "leanprover/lean4:v4.33.0",
+      "dependency_environment_hash": "5fb70d0bd903c364df54122c34ed4db2886efd9ebe593e044225857abc201ae5",
+      "actual_verifier_command": "lake env lean Aleph/Discovery/PartitionAppendObstruction.lean",
+      "actual_exit_code": 0,
+      "stdout_hash": "31e8775d6bf1f9f35d0ace095fcd20b474eba71edd2a6b24cb48ec56452c433d",
+      "stderr_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elaborated_theorem_identities": [
+        "Aleph.Discovery.PartitionAppendObstruction.K_singleton_eq",
+        "Aleph.Discovery.PartitionAppendObstruction.partition_append_obstruction",
+        "Aleph.Discovery.PartitionAppendObstruction.no_partition_only_append_decoder",
+        "Aleph.Discovery.PartitionAppendObstruction.llr_separates_singletons",
+        "Aleph.Discovery.PartitionAppendObstruction.combineLLROption_normalizeLLR",
+        "Aleph.Discovery.PartitionAppendObstruction.combineLLROption_rejects_oob"
+      ],
+      "transitive_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_policy": {
+        "allowed_axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "forbid_sorry": true,
+        "disallowed_axioms_observed": [],
+        "missing_expected_theorems": []
+      },
+      "verification_disposition": "VERIFIED_BY_HOST",
+      "receipt_id": "VER-390c1614fe0f57d2"
+    },
+    {
+      "schema": "aleph_host_verification_receipt/v1",
+      "issued_by": "host_lean_verifier",
+      "issued_at_utc": "2026-12-11T20:03:34.619931+00:00",
+      "goal_id": "GOAL-TRANS-DESC-003",
+      "frozen_statement_hash": "80cc8b561ccbc6b51fe45d5387499cc58ec801046cc37933274dff021769d8cc",
+      "repository_revision": "997ce931de1db823f76ac73c91e00a14f98778b1",
+      "target_path": "fm/lean/Aleph/Discovery/TransformationDescent.lean",
+      "source_blob_hash": "untracked",
+      "proof_artifact_hash": "f9d935d6afccc6ee8247ba76e499f35e701358d791b90911ef6f3228e8c6798d",
+      "lean_toolchain": "leanprover/lean4:v4.33.0",
+      "dependency_environment_hash": "5fb70d0bd903c364df54122c34ed4db2886efd9ebe593e044225857abc201ae5",
+      "actual_verifier_command": "lake env lean Aleph/Discovery/TransformationDescent.lean",
+      "actual_exit_code": 0,
+      "stdout_hash": "ee44855217257c91b05b0216200dab4bb7ffc9a5546a936ee6df7ea9ad389b2e",
+      "stderr_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "elaborated_theorem_identities": [
+        "Aleph.Discovery.TransformationDescent.obstruction_blocks_descent",
+        "Aleph.Discovery.TransformationDescent.descends_implies_adequate",
+        "Aleph.Discovery.TransformationDescent.behavioralEquiv_refines_base",
+        "Aleph.Discovery.TransformationDescent.behavioralEquiv_adequate",
+        "Aleph.Discovery.TransformationDescent.behavioralEquiv_coarsest",
+        "Aleph.Discovery.TransformationDescent.iterFamily_has_id",
+        "Aleph.Discovery.TransformationDescent.wordEditFamily_has_id"
+      ],
+      "transitive_axioms": [
+        "Quot.sound",
+        "propext"
+      ],
+      "axiom_policy": {
+        "allowed_axioms": [
+          "Quot.sound",
+          "propext"
+        ],
+        "forbid_sorry": true,
+        "disallowed_axioms_observed": [],
+        "missing_expected_theorems": []
+      },
+      "verification_disposition": "VERIFIED_BY_HOST",
+      "receipt_id": "VER-9d52f957e2d35945"
+    }
+  ],
   "recorded_verifier_outcomes": [
     {
-      "schema": "woland_verifier_outcome/v1",
-      "recorded_at_utc": "2026-12-11T18:44:08.985186+00:00",
+      "schema": "woland_verifier_outcome/v2",
+      "recorded_at_utc": "2026-12-11T20:03:34.619931+00:00",
       "goal_id": "GOAL-OBS-ADEQ-001",
-      "verifier_command": "lake env lean Aleph/Discovery/ObservationalAdequacy.lean",
-      "exit_code": 0,
+      "receipt_id": "VER-f53e16f3233bb21b",
+      "proof_artifact_hash": "b7f5d6c99a5cacda9cd4f0cb1546d27b18d27d417038e472fe5a01bf00bb5d44",
+      "repository_revision": "997ce931de1db823f76ac73c91e00a14f98778b1",
+      "source_blob_hash": "64112f6ffb6c7c97b0a803d0d5d88a57bb20a190",
+      "actual_verifier_command": "lake env lean Aleph/Discovery/ObservationalAdequacy.lean",
+      "actual_exit_code": 0,
       "disposition": "VERIFIED_BY_HOST",
       "self_promotion_blocked": true,
       "used_premises": [
         "piN_succ_iff",
-        "piN_refines_base",
-        "stabilization_implies_adequate"
+        "strict_refinement_increases_classes",
+        "finite_stabilization_bound"
       ],
       "failed_attempts": [
         "Initial rw [<- hT a] needed dsimp only on fun x => pi (T x)"
       ],
       "axioms_observed": [
+        "Quot.sound",
         "propext"
+      ],
+      "elaborated_theorem_identities": [
+        "Aleph.Discovery.ObservationalAdequacy.induced_iff_factors",
+        "Aleph.Discovery.ObservationalAdequacy.obstruction_blocks_induced",
+        "Aleph.Discovery.ObservationalAdequacy.adequate_no_obstruction_decidable",
+        "Aleph.Discovery.ObservationalAdequacy.induced_unique_on_image",
+        "Aleph.Discovery.ObservationalAdequacy.piN_monotone",
+        "Aleph.Discovery.ObservationalAdequacy.coarsest_adequate_refinement",
+        "Aleph.Discovery.ObservationalAdequacy.stabilization_implies_adequate",
+        "Aleph.Discovery.ObservationalAdequacy.stabilization_all_steps",
+        "Aleph.Discovery.ObservationalAdequacy.ex_depth0_not_induced",
+        "Aleph.Discovery.ObservationalAdequacy.ex_depth1_adequate",
+        "Aleph.Discovery.ObservationalAdequacy.strict_refinement_increases_classes",
+        "Aleph.Discovery.ObservationalAdequacy.classCount_le_card",
+        "Aleph.Discovery.ObservationalAdequacy.finite_stabilization_bound",
+        "Aleph.Discovery.ObservationalAdequacy.stabilized_eq_future_equivalence",
+        "Aleph.Discovery.ObservationalAdequacy.stabilized_coarsest_adequate",
+        "Aleph.Discovery.ObservationalAdequacy.induced_transition_exists_on_image",
+        "Aleph.Discovery.ObservationalAdequacy.stabilization_bound_sharp"
       ]
     },
     {
-      "schema": "woland_verifier_outcome/v1",
-      "recorded_at_utc": "2026-12-11T18:44:08.986203+00:00",
+      "schema": "woland_verifier_outcome/v2",
+      "recorded_at_utc": "2026-12-11T20:03:34.619931+00:00",
       "goal_id": "GOAL-LLR-APPEND-002",
-      "verifier_command": "lake env lean Aleph/Discovery/PartitionAppendObstruction.lean",
-      "exit_code": 0,
+      "receipt_id": "VER-390c1614fe0f57d2",
+      "proof_artifact_hash": "54addf5197c9ba9189190beed190cb2c467a08cf1ca377d4dd43b764a2b3cb8f",
+      "repository_revision": "997ce931de1db823f76ac73c91e00a14f98778b1",
+      "source_blob_hash": "9044d0460a1f722906bc616cc4742e43993831d7",
+      "actual_verifier_command": "lake env lean Aleph/Discovery/PartitionAppendObstruction.lean",
+      "actual_exit_code": 0,
       "disposition": "VERIFIED_BY_HOST",
       "self_promotion_blocked": true,
       "used_premises": [
         "K_singleton_eq",
-        "K_prepend_ne",
-        "K_append_ne"
+        "K_append_ne",
+        "relabel_map_checked"
       ],
       "failed_attempts": [
         "Initial rw [<- hf [7]] needed change K ([7] ++ [7]) = K ([8] ++ [7])"
       ],
       "axioms_observed": [
-        "propext",
-        "Quot.sound"
+        "Quot.sound",
+        "propext"
+      ],
+      "elaborated_theorem_identities": [
+        "Aleph.Discovery.PartitionAppendObstruction.K_singleton_eq",
+        "Aleph.Discovery.PartitionAppendObstruction.partition_append_obstruction",
+        "Aleph.Discovery.PartitionAppendObstruction.no_partition_only_append_decoder",
+        "Aleph.Discovery.PartitionAppendObstruction.llr_separates_singletons",
+        "Aleph.Discovery.PartitionAppendObstruction.combineLLROption_normalizeLLR",
+        "Aleph.Discovery.PartitionAppendObstruction.combineLLROption_rejects_oob"
+      ]
+    },
+    {
+      "schema": "woland_verifier_outcome/v2",
+      "recorded_at_utc": "2026-12-11T20:03:34.619931+00:00",
+      "goal_id": "GOAL-TRANS-DESC-003",
+      "receipt_id": "VER-9d52f957e2d35945",
+      "proof_artifact_hash": "f9d935d6afccc6ee8247ba76e499f35e701358d791b90911ef6f3228e8c6798d",
+      "repository_revision": "997ce931de1db823f76ac73c91e00a14f98778b1",
+      "source_blob_hash": "untracked",
+      "actual_verifier_command": "lake env lean Aleph/Discovery/TransformationDescent.lean",
+      "actual_exit_code": 0,
+      "disposition": "VERIFIED_BY_HOST",
+      "self_promotion_blocked": true,
+      "used_premises": [
+        "obstruction_blocks_descent",
+        "behavioralEquiv_adequate",
+        "behavioralEquiv_coarsest"
+      ],
+      "failed_attempts": [],
+      "axioms_observed": [
+        "Quot.sound",
+        "propext"
+      ],
+      "elaborated_theorem_identities": [
+        "Aleph.Discovery.TransformationDescent.obstruction_blocks_descent",
+        "Aleph.Discovery.TransformationDescent.descends_implies_adequate",
+        "Aleph.Discovery.TransformationDescent.behavioralEquiv_refines_base",
+        "Aleph.Discovery.TransformationDescent.behavioralEquiv_adequate",
+        "Aleph.Discovery.TransformationDescent.behavioralEquiv_coarsest",
+        "Aleph.Discovery.TransformationDescent.iterFamily_has_id",
+        "Aleph.Discovery.TransformationDescent.wordEditFamily_has_id"
       ]
     }
   ]
