@@ -100,7 +100,7 @@ The Markdown monograph, TeX and PDF editions, Genesis condensation, toolchain pi
 
 ## Maximum under deletion
 
-The list example stays in `fm/lean/nf/NormalFormsCore.lean`.
+The list example stays in `fm/lean/NormalForms/NormalFormsCore.lean`.
 
 - `scalar_max_fails_quotient_descent_witness_is_O`: `[10, 9]` and `[10, 2]` are an `O` witness for `maxL` and one deletion.
 - `extremum2Cochain_is_joint`: `extremum2Cochain` is `Joint` of `maxL` and that one-deletion demand.
