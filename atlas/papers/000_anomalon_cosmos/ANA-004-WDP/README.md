@@ -4,7 +4,7 @@
 - **Canonical Reading Path:** [Cosmos Index](../README.md) · Previous: [`ANA-003-GEN`](../ANA-003-GEN/paper.md) · Unified Ledger: [`../CLAIM_LEDGER.md`](../CLAIM_LEDGER.md) · Estate Inventory: [`../ESTATE_INVENTORY.md`](../ESTATE_INVENTORY.md) · Reading Path Epilogue: [06 · What the model supplies](../../../../experiments/0_u0_u1_genesis_results/reading_path/06_what_the_model_supplies.md)
 - **Toolchain Fence:** `ANA-004-WDP/lean4/` pins `leanprover/lean4:v4.35.0` and Mathlib `56a005855e` (per [`lean4/lean-toolchain`](lean4/lean-toolchain) and [`lean4/lakefile.lean`](lean4/lakefile.lean)), separate from the `v4.33.0` `Init`-only Cosmos spine (`ANA-000`..`ANA-003`).
 
-Current Lean for the former `fm/lean/Tfqm`, `fm/lean/AnomalonCosmos/WitnessedDifference`, and `fm/lean/AnomalonCosmos/WdpReasoning` sources is `fm/lean/Aleph` (toolchain `leanprover/lean4:v4.33.0`). Mathlib-backed modules are the optional `fm/lean/AlephOptional` surface. The `lean4/` package remains that dated edition. It is not the current Aleph implementation.
+Current Lean for the former `fm/lean/Tfqm`, `fm/lean/AnomalonCosmos/WitnessedDifference`, and `fm/lean/AnomalonCosmos/WdpReasoning` sources is `fm/lean/Aleph` (toolchain `leanprover/lean4:v4.33.0`). Mathlib-backed modules live in `fm/lean/Math` (`AlephExternal` and `Tfqm`). The `lean4/` package remains that dated edition. It is not the current Aleph implementation.
 
 Start with the [table of contents](CONTENTS.md) or [YAML map](contents.yaml).
 The contents cover the chapters, appendices, companion paper, claim ledgers,
